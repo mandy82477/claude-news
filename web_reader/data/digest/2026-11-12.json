@@ -455,11 +455,6 @@
       "id": "pricing-history",
       "name": "Anthropic 計費沿革：價格、方案與促銷怎麼變過來",
       "pageType": "entity"
-    },
-    {
-      "id": "ai-agent-safety",
-      "name": "AI Agent 安全與可靠性",
-      "pageType": "topic"
     }
   ],
   "reader": {

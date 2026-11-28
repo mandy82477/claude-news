@@ -513,11 +513,6 @@
   "preview": "Claude Code 實驗功能追蹤：2.1.332（自 2.1.331 起）新增 6 個候選旗標，皆第一階、無代號旗標；消失 1 個（CLAUDE_CODE_MCP_SERVE_MEMORY_WALKS_DEADLINE_MS，屬逾時類設定旗標，依蒐集邊界過濾不入表）。對帳僅命中來源條目自身，暫不升第二階。",
   "sedimentedToday": [
     {
-      "id": "claude-code-features",
-      "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-code-releases",
       "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
       "pageType": "entity"
@@ -545,11 +540,6 @@
     {
       "id": "community-interfaces",
       "name": "社群做法：手機遠端、介面與 agent 可視化",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
       "pageType": "topic"
     },
     {
