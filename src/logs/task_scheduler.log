@@ -1727,3 +1727,10 @@ ABORTED: gathered_items.json date=2026-11-27 items=44，非目標日期的新鮮
 ABORTED: gathered_items.json date=2026-11-27 items=44，非目標日期的新鮮資料
 [cloud daily-news-pipeline-cloud ABORTED 2026-11-28T17:09:08Z] Step 1a cp 失敗（src/gathered_archive/2026-11-28.json 不存在，GitHub Actions 抓料尚未落地）→ Step 1b 新鮮度防線擋下，未生成日報。此為本日第二班（17 UTC），等 22 UTC 班資料到齊再接手。
 [cloud daily-news-pipeline-cloud STARTED 2026-11-28T22:08:12Z]
+[週六 2026/11/28 22:54:14.40] === Agent pipeline start (2026-11-28) ===
+[週六 2026/11/28 22:54:14.40] Aggregator OK (GitHub Actions archive, cp replay)
+[週六 2026/11/28 22:54:14.40] Wiki ingest OK
+[週六 2026/11/28 22:54:14.40] Building web reader...
+測試全綠 - web build 放行
+[週六 2026/11/28 22:54:14.40] Single push done (news + wiki + web)
+[週六 2026/11/28 22:54:14.40] === Pipeline complete (agent) ===
