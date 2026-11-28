@@ -33,13 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-11-26
-**最後新聞更新：** 2026-11-25
+**最後更新：** 2026-11-28
+**最後新聞更新：** 2026-11-28
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-11-25）
-> - **桌面版文件**：新增「為所有使用者部署技能」管理功能，詳見 [[entities/claude-code-features#桌面版功能地圖|本頁桌面版功能地圖]]。
-> - **Claude Code v2.1.332**：新增從 MCP 伺服器讀取技能（beta）、`PreSkillShellCommand` hook，詳見 [[entities/claude-code-features#核心功能|本頁核心功能]]。已回報 [[feature-radar]]。
+> **最新動態**（2026-11-28）
+> **桌面版文件**：新增伺服器管理設定與電腦 managed settings 套用範圍、新 session 預設模型設定、SSH host allowlist 範圍說明，詳見 [[entities/claude-code-features#桌面版文件時序|本頁桌面版文件時序]]。
 
 ---
 
@@ -88,7 +87,7 @@ Build Flags 同日新增 `CLAUDE_CODE_DISABLE_SHIP`、`CLAUDE_CODE_DISABLE_DESKT
 
 Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少 10 家獨立媒體同日跟進報導。已回報 [[feature-radar]]。
 
-**11-24 增補**：Superpower Daily（僅標題）稱 Claude 的政策檢查（policy check）不能取代必要的人工 code owner 核准；Help Net Security、SiliconANGLE 等另有媒體同日跟進報導。熱度更新已回報 [[feature-radar]]。
+**11-24 增補**：Superpower Daily（僅標題，無法取得原文或官方佐證，僅供參考）稱 Claude 的政策檢查（policy check）不能取代人工 code owner 核准；Help Net Security、SiliconANGLE 等另有媒體同日跟進報導。熱度更新已回報 [[feature-radar]]。
 
 ### 桌面版功能地圖
 
@@ -101,6 +100,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 11-24：新增 Download for Windows、Download for macOS 兩個下載卡片；Windows ARM64 另提供獨立安裝版下載連結。
 
 **SSH 遠端與離線續跑**
+- 11-28：新增「SSH host allowlist 的套用範圍」小節（細節未載，原文截斷）。
 - 11-20：主機顯示按鈕或清單時皆可新增 SSH connection（清單方式在最下方選取）；連線名稱可選填，留空用 SSH host 值；SSH／WSL 檔案在 Browser pane 開啟時預覽不執行腳本，腳本繪製的圖表／表格會是空的。
 - 11-10：SSH session 讀取遠端主機上的 managed settings 檔（後半句截斷）；Linux／macOS 遠端在 Desktop 斷線時，worktree 內的編輯仍可繼續。
 - 11-09：新增 session 內預覽 HTML 檔案——session 內直接預覽不執行腳本，匯出後在本機瀏覽器開啟才會執行；組織可關閉此預覽的腳本執行。
@@ -112,6 +112,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 09-25：本機與 SSH session 自動載入帳號已啟用的 skills／plugins。
 
 **dev box 與受管裝置**
+- 11-28：新增「伺服器端管理設定與電腦 managed settings 分別套用哪些設定項」說明章節；新增「為新 session 設定起始模型」小節；使用者切換至另一組織或個人帳號、或 Desktop 尚未抓到伺服器設定前，電腦上該留存哪些清單的規則（細節未載，原文截斷）。
 - 11-25：新增「為所有使用者部署技能」管理功能；Desktop session 預設不開啟實驗性 Code Mode；本機 session 設定依各使用者電腦、SSH session 依各遠端主機分別載入；伺服器管理設定載入前，設定項目全部顯示灰色。
 - 11-18：桌面版內建 Claude Code 版本比組織設定上限還新時，顯示提示訊息。
 - 11-12：管理員提醒——`forceLoginOrgUUID` 不宜單獨搭配 Console 組織 ID。
@@ -157,6 +158,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-11-28）：桌面版文件字數由 229,480 增至 236,620，新增 43 段（移除段落未列出）。
+  - **新增內容（原文列出的）**：新增「哪些設定分別由伺服器端管理設定與電腦上的 managed settings 決定」「為新 session 設定起始模型」兩個管理章節；新增「SSH host allowlist 的套用範圍」小節；使用者切換至另一組織或個人帳號、或 Desktop 尚未抓到伺服器設定前，電腦上該留存哪些清單的規則（原文截斷）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-11-25）：桌面版文件字數由 228,099 增至 229,480，新增 13 段（移除段落未列出）。
   - **新增內容（原文列出的）**：新增「為所有使用者部署技能」管理員章節；Desktop session 預設不開啟實驗性 [[#核心功能|Code Mode]]；本機 session 的設定依使用者各自的電腦載入、SSH session 依各遠端主機載入；伺服器管理設定尚未載入完成前，所有設定項目顯示灰色（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-11-24）：桌面版文件字數持平（228,099→228,099），新增 3 段（移除段落未列出，淨增減互相抵銷）。

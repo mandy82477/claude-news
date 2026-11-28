@@ -32,10 +32,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
 **最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-26
+**最後新聞更新：** 2026-11-28
 
-> **Agent 規模化新增行動裝置 QA 案例：mobile-agent-testers 用 20 支並行 agent 測手機 App**（2026-11-26）
-> pierridotite/mobile-agent-testers 讓 20 支 Claude Code agent 同時在 GitHub 免費 Runner 的 iOS／Android 模擬器上並行跑，找跑版、翻譯、排版與無障礙 bug；2,488 星。
+> **Agent 規模化添跨帳號跨機器可見性：Fleetlayer 讓分散的 agent 互相看到彼此**（2026-11-28）
+> 開發者簽多個 Claude 訂閱帳號、在筆電／VM／家用伺服器上跑多個 session 卻原生互相看不到彼此；Fleetlayer 讓這些 agent 可見並能互相傳訊協作，同日至少 4 個來源報導。
 
 ---
 
@@ -56,13 +56,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **怎麼停下來**：「怎麼停」比「怎麼跑起來」更難，要寫顯式終止條件；目前只有一則做法（2026-08-19），之後兩個月沒有新做法，已移出概覽表。
 - **接下來看什麼：** 官方 agent teams 何時脫離實驗性、會不會補上隔離；社群控制平面（amux、cezar、Offrun 這一路）有沒有人拿出跨工具比較。
   - 十一月新增三個單一專案方向：Gravitas（11-19）把 Claude Code 的讀檔、規劃、測試、附證據紀律強制套在 Gemini 上；runner（11-10）讓四款 CLI agent 同一任務各保留原生終端機，Comma（11-07）主張自架常駐、與 10-21 的託管式 Omnara 相反；皆無第二方實測。
-  - 11-22 另有 facadecode，把協調拉到跨視窗、跨機器（515 星、單一作者）。
+  - 11-22 另有 facadecode，把協調拉到跨視窗、跨機器（515 星、單一作者）；11-28 另有 Fleetlayer，解決多帳號、多機器間 agent 互相看不到彼此的問題（4 個來源報導，尚無第三方覆核）。
 
 **機制細節**
 - **Multi-agent 架構**：ccteams 將驗證良好的 subagent 組合打包為可跨專案安裝的套件；OtoDock 將 Claude Code 與 Codex 組成協作團隊部署於自有伺服器
 - **Multi-agent 架構（續）**：omnigent 把協調邏輯與底層 harness（Claude Code／Codex／Cursor／Pi）解耦，換 harness 不必重寫協作邏輯；runner 讓四款 CLI agent 在同一任務裡協作並保留各自 TUI
 - **Multi-agent 架構（辯論式）**：roast-room 用多個固定人設互相詰問同一個決策，而非分工拆任務
-- **Agent 規模化**：工具範圍限制比角色描述更可靠的邊界守護；可觀測性層（live-log-viewer-next）補足協調盲點；agent-channels 提供跨 worktree 通訊；官方部落格指出規模化前提是驗證迴圈讓 agent 自證工作，不是單純加開更多 agent
+- **Agent 規模化**：工具範圍限制比角色描述更可靠的邊界守護；可觀測性層（live-log-viewer-next）補足協調盲點；agent-channels 提供跨 worktree 通訊；官方部落格指出規模化前提是驗證迴圈讓 agent 自證工作，不是單純加開更多 agent；Fleetlayer 解決多帳號、多機器間 agent 互相看不到彼此的問題
 - **確定性 Agent 框架**：Comma 主張自架常駐 agent 取代 Muse／Dots／Town 等託管服務，方向與 Omnara（託管式，2026-10-21）相反
 
 ---
@@ -141,6 +141,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-11
+
+#### Show HN: Fleetlayer——多 Claude 訂閱帳號、跨筆電／VM／家用伺服器的 agent 可彼此可見、互相傳訊（2026-11-28）
+
+- **主線：** 並行規模
+- **核心模式：** 開發者同時開多個 Claude 訂閱帳號、在多台機器（筆電、本機 VM、家用伺服器）上跑 Claude Code session，原生彼此不可見、也連不上 claude.ai artifacts（因瀏覽器只能登入單一帳號）；Fleetlayer 讓分散在這些機器上的 agent 互相看得到彼此、能傳訊協作，同日至少 4 個來源報導。
+- **與既有模式的關係：** 補上「Agent 規模化」一個「多帳號＋多機器」取向——既有代表技巧（facadecode 跨視窗跨機器協調、mobile-agent-testers 單機 20 支並行）多在單一帳號或單一機器範圍內擴並行規模，本則專解「同時掛多個訂閱帳號、分散到多台實體機器」時的可見性與協作問題；主線填並行規模。
+- **可信度註記：** Hacker News 23 分，另有 3 個獨立來源同日報導，共 4 家；作者自述起因是用量跑光後改簽多個訂閱帳號；具體協作協定與延遲未見報導（細節未載）。
+- **來源：** Hacker News（4 個來源）；[原文](https://fleetlayer.ai/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，Show HN 當日，尚無第三方覆核）
 
 #### pierridotite/mobile-agent-testers：20 支 Claude Code agent 並行跑 iOS／Android 模擬器找 App bug（2026-11-26）
 

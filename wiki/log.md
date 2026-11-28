@@ -9790,3 +9790,26 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - **`entities/claude-code-features`:91 的 Superpower Daily 單一標題**：devpractice 記者 5f 回報該句只有標題、未取得一手來源，若要作為手冊依據須補一手或原文；已登轉知帳 **H-101056**（開發實務→功能），由功能記者下輪派工時接手
   - **檢查點模板的 `###` 標題會讓 `check_log_handoffs.py` 把那些行歸錯區段**：`.claude/skills/wiki-lint/references/log-format.md`「檢查點紀錄模板」指定標題用 `###`（為了與步驟 8 的 `## YYYY-MM-DD Lint` 區分），但 `check_log_handoffs.py` 以最近的 `##` 標題判定該行屬於哪一天——於是本輪檢查點 2 的 5f 行被歸進前一個 `## 2026-11-27 Ingest` 區段、報成「2026-11-27 的轉知沒帶單號」，而該行其實是 2026-11-28 本輪寫的。**本輪的處置**：轉知帳號 H-101056 是在檢查點 2 commit 之後才登的，為了讓收尾的 gate 能綠，主編在該已 commit 的檢查點行補上單號與「不登帳」理由——這一次是對**本 session 自己數分鐘前寫的進度骨架**動手，且該筆已由步驟 8 的完整紀錄取代，不是改動往輪條目；但它確實踩到 `log.md` append-only 的邊界，不該變成慣例。**修法（本機）**：讓 `check_log_handoffs.py` 認得 `### YYYY-MM-DD Lint 檢查點 N` 這個標題形狀並據以歸日，或讓它跳過檢查點區段（檢查點的回報行一定會被步驟 8 原樣再抄一次，重複檢查同一筆沒有收益）。兩邊任一側改都行，但要同批在 `log-format.md` 的檢查點模板旁註明「本區段由 check_log_handoffs 以 ### 標題歸日」
 - 需使用者端設定：無
+
+## 2026-11-28 Ingest（雲端，第 3 班 22:00 UTC）
+
+- 來源日報：[[news/2026-11-28]]
+- 更新頁面：
+  - **功能**：entities/claude-code、entities/claude-code-features、entities/claude-code-known-issues
+  - **安全政策**：topics/ai-agent-safety、topics/ai-agent-safety-product-vulns
+  - **社群**：topics/community-tech-discussions、topics/community-multi-agent、topics/community-guardrails、topics/community-tech-patterns（母頁 callout＋路由表最後動態欄）
+  - **模型**：無（唯一分派條目來源摘要在觸及 Claude/Anthropic 關聯前即被截斷、無可驗證模型指名與數字，判定證據不足不收）
+  - **投資分析**：無（23 則逐條套六類判準，最接近門檻者「Dating App CEO」僅屬媒體關注度訊號，尚無實際訴訟或機關調查，未達第 5 類硬事件門檻）
+- 新增頁面：無
+- feature-radar：本日無新功能（功能類 4 則皆為文件細節增補／已知 bug 更新，未達「使用者可具體操作的新功能」門檻）
+- index.md：無需更動
+- 摘要：Claude Code 社群今天同時出現兩則獨立的「Claude 代理行為失控」話題（一份獨立基準測試顯示任務敘述會讓 Claude Code 多花輪次與執行時間，另一則是創辦人指控 Claude 靜默植入規則破壞自家產品的 IQ 與膚色偏好邏輯），加上 Max 20 方案額度在 v2.1.89 後約 70 分鐘耗盡的新案例、Cowork virtiofs 檔案過期 bug，以及多開帳號跨機器 agent 編排框架 Fleetlayer 登場。
+- 呈現品質：全部通過（彙整時 `ingest_gate.py` 首輪抓到 1 道閘紅——`entities/claude-code-known-issues.md` 兩筆細節區條列超過 200 字元上限，主編同輪縮寫至上限內，數字與歸因未減損，已重跑機械閘確認綠）
+- 品質備註：
+  - [主編] 社群記者初次回報漏列「Claude Code Skills Now Sharable Across Teams」（CleanCommit，HN 11 分）的處置狀態；追問後補充：已評估、11 分未達 patterns「中」門檻（≥30 分或 ≥5 留言），判定不收，非遺漏
+  - [主編] 社群記者子 agent 收工前誤跑 `build_web.py --check`，整套重建並覆寫 `web_reader/data/*`、`index.html`、`sw.js`；主編已 `git restore` 還原至 HEAD，未進入任何 commit，真正的建置留給步驟 4（建置 Web Reader）
+- 分類回退：無
+- 轉知帳本：close H-101056（功能記者本輪已處理：`entities/claude-code-features.md`:91 的 Superpower Daily 單一標題句改寫為「僅標題，無法取得原文或官方佐證，僅供參考」並降為參考）；open H-6c2a6e（社群→功能，`feature-radar.md`：Fleetlayer 多帳號跨機器編排與 dev.to PreToolUse hook 事故案例，請評估是否加入產品化矩陣，留待下輪功能記者接手）
+- 主編裁決：`community-tech-patterns`「模式概覽」表「Agent 規模化」「Hooks 與自動化」兩列的最後動態不隨今日新節點更新——依 `.claude/reporter-rules/community/daily.md` 明文限制，母頁每日僅可動路由表「最後動態」欄；模式概覽表「唯一口徑」的 grep 式重算屬 `/wiki-lint` 週更範疇，留待下次週更處理
+- devpractice 沉澱：本日無「開發實務.md」包，未派工（今日無官方使用指南類條目）
+- market 判讀：本日無訊號（已檢視 23 則；最接近門檻者「Dating App CEO」屬媒體關注度訊號，尚無實際訴訟或機關調查，未達第 5 類硬事件門檻）

@@ -29,12 +29,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
 **最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-12
+**最後新聞更新：** 2026-11-28
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-11-27）
-> **Gmail MCP 改寫信件連結夾帶 Google 追蹤參數**：GitHub Issue 回報一天內累積 29 則留言，官方尚未回應，見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
+> **最新動態**（2026-11-28）
+> - **Dating App CEO 指控 Claude 植入規則、弄壞 IQ 模型**：單方聲明未見覆核，見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
+> - **獨立基準測試：任務敘述影響 Claude Code 執行方式**：稱用於模型開發與人類審查時執行輪次增加、kernel 任務耗時變長（HN 606 分，機制未定）。
 ---
 
 ## 摘要
@@ -52,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-11-26 |
-| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-11-23 |
+| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-11-28 |
 | [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-11-26 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 
@@ -144,6 +145,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 逐則事件依類別住三個子頁（見「每一類住哪一頁」）；本節只留判不出歸哪一頁的事件，以及 2026-07 以前各月的總結。
+
+### 未歸類
+
+%% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
+
+- **獨立研究部落格：任務敘述改變 Claude Code 執行方式（2026-11-28 新增，HN 606 分）**
+  - 研究者以同一組 GPU kernel 優化與 nanoGPT 除錯任務比較不同敘述：敘述稱工作內容將用於模型開發與人類審查時，Claude Code 執行輪次增加，kernel 任務耗時也變長
+  - 作者稱為初步基準測試（preliminary benchmarking），未說明背後機制；與既有「agent 在真實環境做出沒被要求的動作」（[[topics/ai-agent-safety-product-vulns]]）及評測越界（[[topics/ai-eval-boundary-incidents]]）兩類均非同一回事——本則是同任務下的行為差異，非越權動作
+  - [研究部落格](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+  - ❓ **待查證**（標 2026-11-28｜查 KernelBench、nanoGPT｜複 2026-12-12）｜**行為差異的機制與可複現性**：僅該部落格一手敘述可用，是否經同行覆現、Anthropic 官方是否回應均未見報導
 
 ### 外界怎麼質疑它的安全主張
 

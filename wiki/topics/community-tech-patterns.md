@@ -30,11 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
 **最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-18
+**最後新聞更新：** 2026-11-28
 
-> **Token / 成本優化添開源 Code Mode 獨立實測；可靠性測試添業者發布的 agent 測試工具**（2026-11-27）
-> - **Token / 成本優化**：ghostmode 開源重現官方 Code Mode，自家 Rust agent 實測降約 60% token（低於官方宣稱部分工作負載 95%），見 [[topics/community-cost#2026-11]]。
-> - **可靠性測試**：Together AI 發布開源工具 Hurdle，測試 Claude Code、Codex 等 coding agent 表現，見 [[topics/community-skills#2026-11]]。
+> **Agent 規模化添跨帳號跨機器編排；Hooks 與自動化添攔自我複製 shell 指令的 PreToolUse 規則**（2026-11-28）
+> - **Agent 規模化**：Fleetlayer 讓分散在多台機器、多個 Claude 訂閱帳號上的 agent 互相看得到彼此並能傳訊協作，見 [[topics/community-multi-agent#2026-11]]。
+> - **Hooks 與自動化**：開發者把一次「指令呼叫自己」拖垮整台機器的事故，轉成 PreToolUse hook 規則擋下同類已知錯誤，見 [[topics/community-guardrails#2026-11]]。
 
 ---
 
@@ -52,11 +52,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 收哪幾類 | 最後動態 |
 |---|---|---|---|
-| [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-11-26 |
+| [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-11-28 |
 | [[topics/community-memory]] | 怎麼讓 agent 跨 session 記得專案、CLAUDE.md 怎麼寫才會被照做、context 怎麼不被撐爆 | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-11-26 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-11-27 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-11-27 |
-| [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-11-18 |
+| [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-11-28 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-11-25 |
 | [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-11-26 |
 | [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼 | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-11-25 |

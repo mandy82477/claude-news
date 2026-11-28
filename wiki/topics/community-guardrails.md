@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-11-22
-**最後新聞更新：** 2026-11-18
+**最後更新：** 2026-11-28
+**最後新聞更新：** 2026-11-28
 
-> **安全架構新增「外部沙盒」設計：agent 留在沙盒外，要執行的程式碼才進沙盒**（2026-11-18）
-> - **外部沙盒**：Simon Willison 與 Prime Radiant 合作，agent 本身不進沙盒、只有要跑的程式碼進沙盒，列出三種實作（其中一種用 v86 在 WebAssembly 裡跑 Alpine Linux）。
+> **Hooks 與自動化添一次「指令自我呼叫」事故，作者把已知錯誤從筆記搬進強制 hook**（2026-11-28）
+> 一個雙引號裡的 backtick 讓 Markdown 筆記被當成 shell 腳本執行、自己呼叫自己直到當機；作者把這類已知錯誤從給 agent 看的筆記改寫成 PreToolUse hook 規則直接擋下。
 
 ---
 
@@ -56,7 +56,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **你的選項：** 先把「必須遵守」的規則從 CLAUDE.md 搬到 hook；多 agent 的產出至少配一個只能讀、不能改的審查者；想擋「假完成」可試 Stop hook，但只當輔助，因為它只擋一次。
 
 **機制細節**
-- **Hooks 與自動化**：Stop Hook 要求可驗證完成證明；Pre-completion Hook 防模糊結束；hooks 可感知 agent 活躍狀態驅動環境副作用（螢幕喚醒、實體燈光顏色，見 Adrafinil、氛圍狀態燈）
+- **Hooks 與自動化**：Stop Hook 要求可驗證完成證明；Pre-completion Hook 防模糊結束；hooks 可感知 agent 活躍狀態驅動環境副作用（螢幕喚醒、實體燈光顏色，見 Adrafinil、氛圍狀態燈）；backtick 跳出雙引號觸發腳本自我呼叫事故，促成把已知錯誤從筆記改寫為 PreToolUse hook（11-28）
 - **安全架構**：Grepathy 偵測、追蹤 agent 自主做出但未經人工核准的決策行為；Spare Mac 隔離環境以備用實體裝置作為 agent 全權控制沙箱，降低主力工作機風險（`--dangerously-skip-permissions` 風險隔離）；OneCLI 在網路層攔截請求並代換真實憑證，agent 本身全程不接觸密鑰
   - **Skills 品質／合規稽核**：agent-scan 掃工具本身安全性；skillcrossroads 稽核 216 個公開 skill 的觸發條件，69% 寫法有問題，87 個 subagent 中 57% 未宣告 tools 清單，加計裸 Bash／萬用字元後 85% 不符最小權限（[[topics/community-guardrails#2026-09]]）
 
@@ -103,6 +103,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-11
+
+#### dev.to 第一手事故記錄：backtick 跳出雙引號讓 Markdown 筆記被當成 shell 腳本自我呼叫，作者把已知錯誤從筆記搬進 PreToolUse hook（2026-11-28）
+
+- **主線：** —
+- **核心模式：** 作者的機器曾因雙引號內的一個 backtick 被 shell 解析、把一份 Markdown 筆記當成腳本執行，而那份筆記又呼叫了自己，陷入遞迴直到當機；修法是把「已知會出錯的指令形態」從給 agent 看的筆記，改寫成 PreToolUse hook 規則直接擋下，再依實際殘留的邊界案例調整規則。
+- **與既有模式的關係：** 補上「Hooks 與自動化」一個「把筆記提醒升級成強制 hook」的事故案例，與既有「deny 規則擋不住換個寫法」（[[topics/community-guardrails#2026-10]]）同屬「守衛規則要覆蓋指令各種寫法」；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** dev.to 第一手事故記錄（2 讚，依本頁 dev.to 收錄規則以內容判斷不看讚數）；具體觸發指令與調整後殘留的邊界案例僅標題可用，原摘要於「調整規則」處截斷（細節未載）。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/maruhana/one-shell-command-kept-calling-itself-until-my-pc-froze-stopping-known-mistakes-with-claude-code-59fj)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者記錄，尚無第三方覆核）
 
 #### Simon Willison × Prime Radiant：外部沙盒讓 agent 留在沙盒外，實際執行的程式碼才跑進獨立沙盒（2026-11-17）
 

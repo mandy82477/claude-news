@@ -35,9 +35,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-11-28
 **最後新聞更新：** 2026-11-26
 
-> **最新動態**（2026-11-27）
-> - **已知問題**：新增 sub-agent 檔案建立回報失真、Office 365 外掛 macOS 消失等 bug，行動版多帳號訴求衝上 1,096 讚，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **現況**：TestingCatalog 報導 Anthropic 據稱準備 Claude 的 Google Drive 檔案瀏覽功能，尚待官方佐證。
+> **最新動態**（2026-11-28）
+> - **已知問題**：新增上傳圖片超過大小限制觸發持續 400 錯誤（#2939）；Max 20 額度耗盡個案、Cowork virtiofs 過期檔案互動數更新，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **功能**：桌面版文件新增管理設定套用範圍、新 session 預設模型、SSH host allowlist 範圍說明，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -47,9 +47,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-11-27 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-11-28 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-11-25 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-11-25 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-11-28 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的
