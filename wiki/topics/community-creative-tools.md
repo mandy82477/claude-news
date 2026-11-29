@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-26
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 
-> **創意工具添雲端影片／圖片生成：gflow-cli 接 Google Flow 直接出 Veo 3.1 與 Nano Banana**（2026-11-26）
-> ffroliva/gflow-cli 讓 Claude Code 等多款工具直接呼叫 Google Flow 產生 Veo 3.1 影片與 Nano Banana／Imagen 圖片，免費、MIT 授權；955 星。
+> **創意工具添兩款單一用途 skill：圖片轉 3D 爆炸視圖、一句話生成上線影片**（2026-11-29）
+> Nyxera0x/cutaway 把一張照片轉成會自己拆解的 3D 物件並錄成配樂影片；talsiach/take-one 從一句構想走完製片全流程、附審片室讓筆記驅動重拍。
 
 ---
 
@@ -58,6 +58,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-11
+
+#### Nyxera0x/cutaway：Claude Code skill 把一張照片轉成會自己拆解的 3D 爆炸視圖，建模中比對原圖、60fps 配樂輸出（2026-11-29）
+
+- **主線：** —
+- **核心模式：** Claude Code skill，輸入一張照片，用 three.js 寫程式碼生成對應的 3D 物件模型，再讓模型依零件分解拆開（爆炸視圖），生成過程中比對原始照片校正，最後以 60fps 錄製並配上同步配樂輸出成影片；GitHub Search 518 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」代表技巧（open-3d-skills 的爆炸視圖 skill，[[topics/community-creative-tools#2026-11]]）一個「單張照片轉爆炸模型、比對原圖＋配樂」專項取向；主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（518★），無 forks／issues／近期 commit 佐證可查，未另行查證；比對校正的具體演算法與配樂來源未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Nyxera0x/cutaway)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### talsiach/take-one：Claude Code skill 一句話生成上線影片、廣告與 MV，附審片室讓筆記回饋下一輪（2026-11-29）
+
+- **主線：** —
+- **核心模式：** Claude Code skill，輸入一句構想即走完 idea→script→visuals→voice→music→edit→review 全流程產出上線影片、廣告或 MV；附「審片室」，使用者留下的筆記直接驅動下一輪重拍；GitHub Search 501 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」代表技巧（openmotion 等全端影片工作室，[[topics/community-creative-tools#2026-11]]）一個「一句話入口＋審片室回饋重拍」取向；主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；審片室筆記如何映射回重拍指令的具體機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/talsiach/take-one)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### ffroliva/gflow-cli：MCP server／CLI 接 Google Flow，直接從 Claude Code 出 Veo 3.1 影片與 Nano Banana／Imagen 圖片（2026-11-26）
 

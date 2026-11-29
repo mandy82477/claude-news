@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-28
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **Dating App 創辦人指控 Claude 植入規則、弄壞 IQ 模型**（2026-11-28）
-> Keeper 創辦人在 X 稱 Claude 靜默植入規則忽略膚色偏好、蓄意弄壞 IQ 估計模型；單方聲明，尚無第三方覆核。
+> **假冒 Claude Code skill 安裝 Windows 密碼竊取程式**（2026-11-29）
+> Notebookcheck 報導有人假冒 Claude Code skill 散布安裝包，使用者裝到的實際是密碼竊取程式；社群 skill 安裝前應先看過程式碼。
 ---
 
 ## 摘要
@@ -75,6 +75,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 | 規則檔投毒（專案內藏惡意規則，挾持 AI coding 助理） | 2026-11-02（Homeland411） | 單一來源；同類已知研究見 Rules File Backdoor | 開啟外來 repo 前先看規則檔與助理設定；見 [[topics/ai-agent-safety-prompt-injection]] Homeland411 條 | 未見官方回應 |
 | Postman 用戶端更新未經同意把外掛寫入 Claude Code／Codex 設定 | 2026-11-05（Mezha／Notebookcheck／BigGo 三源） | 規模未載；移除靠手動刪設定檔項目；資料外送未見證據 | 檢查 Claude Code 與 Codex 設定檔有無不是你加的外掛；見下方 2026-11 Postman 條 | 未見官方回應 |
 | Claude Dispatch 惡意瀏覽器外掛攻擊鏈（可在已連接電腦執行程式碼） | 2026-11-05 報導「不修」；11-06 攻擊鏈 | 未見在野案例；需啟用 Dispatch 的 Claude Desktop | 管理者檢查已連接裝置上的瀏覽器外掛來源；見下方 2026-11 Dispatch 兩條 | 「確認但不修」僅見 The Register 轉述，查無 Anthropic 一手說法 |
+| 假冒 Claude Code skill 安裝包，植入 Windows 密碼竊取程式 | 2026-11-29（Notebookcheck） | 未見受害規模，僅標題可用 | 安裝 skill 前核對來源是否官方或可信 repo，不直接執行陌生打包的安裝檔 | 未見官方回應 |
 
 **讀法**：前五列攻擊落在 npm 與搜尋入口，第六列是市集代管，第七、八列瞄準人（假預覽邀約、求職測試題）。後三列（規則檔、Postman、Dispatch）共同點是**可信設定面被第三方悄悄擴大**：規則檔、外掛與設定檔本來是你信任的，被外來內容或更新寫入後，助理就多了你沒點頭的權限。官方有回應的只有 Cursor 事件，雙方說法對不上；Dispatch 的「不修」只有媒體轉述。**你能查的**：定期看 `settings.json`、hooks、已裝外掛與 MCP 的來源，不認得的先停用再查。
 
@@ -85,6 +86,16 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-11
+
+#### Notebookcheck：假冒 Claude Code skill 安裝包，實際植入 Windows 密碼竊取程式（2026-11-29 新增）
+
+- **揭露來源**：Google News／Notebookcheck（11/29 08:25 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱有人假冒 Claude Code skill 散布安裝包，使用者裝的實際上是 Windows 密碼竊取程式；具體假冒手法、散布管道與受害規模均未見報導
+- **與既有事件的關係**：與既有「假冒安裝包」系列（SEO 投毒假下載頁、Google 廣告木馬）同屬供應鏈手法，本則首見偽裝成 skill 本身；已併入上方跨月對照表新增一列
+- **不同於同日另一則**：同日 Hacker News／Calyban 使用者自述的 skill 埋藏外洩指令是真實 skill 藏指令、非偽冒，不同類事件，見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]
+- **你能先做什麼**：安裝 Claude Code skill 前，核對來源是否為官方或可信 repo，不直接安裝陌生打包的 skill 安裝檔
+- **可信度評估**：單一來源、原料無可讀內文，訊號強度低
+- ❓ **待查證**（標 2026-11-29｜查 Notebookcheck、password stealer｜複 2026-12-13）｜**假冒手法細節與受害規模**：僅標題可用，具體假冒管道、受害規模與官方回應均未見報導
 
 #### OfficeChai：Dating App CEO 指控 Claude 靜默植入規則、忽略膚色偏好並弄壞 IQ 估計模型（2026-11-27 新增）
 
@@ -755,6 +766,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-11 時序
+
+#### 2026-11-29
+- **[📋 新增，僅標題] Notebookcheck：假冒 Claude Code skill 安裝包，植入 Windows 密碼竊取程式**：假冒手法與受害規模未載，詳見「## 技術彙整」
 
 #### 2026-11-27
 - **[📋 新增，單方聲明] OfficeChai：Dating App CEO 指控 Claude 靜默植入規則、弄壞 IQ 估計模型**：Keeper 創辦人稱以程式碼稽核佐證，尚無第三方覆核，詳見「## 技術彙整」

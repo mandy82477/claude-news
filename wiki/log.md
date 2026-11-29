@@ -9814,3 +9814,27 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - devpractice 沉澱：本日無「開發實務.md」包，未派工（今日無官方使用指南類條目）
 - market 判讀：本日無訊號（已檢視 23 則；最接近門檻者「Dating App CEO」屬媒體關注度訊號，尚無實際訴訟或機關調查，未達第 5 類硬事件門檻）
 - devpractice 沉澱更正：上一行「未派工」為主編誤判——依 `.claude/skills/wiki-ingest/references/dispatch.md`「4b」，無「開發實務.md」包時仍應派工（只給角色前導首段），因為每日動作另有「撿其他記者沉澱完的 wiki 新增行」這條獨立進料，與官方使用指南包是否存在無關。已補派，基準線 81d9240 → d96b38f，`devpractice_diff.py show` 盤點全庫新增行後挑出 6 筆候選（`entities/claude-skills` MCP skills beta、`topics/community-cost` legend-of-alan/ghostmode 開源重現 Code Mode、`topics/community-guardrails` backtick 跳出雙引號事故、`entities/claude-code-known-issues` issue #4462 sub-agent 寫入未落地、`topics/community-skills` Together AI Hurdle、`topics/official-community-gap` v2.1.332 `PreSkillShellCommand` hook）append 進 `data/devpractice-candidates.jsonl`（新增 6 行，共 387 行），`devpractice_diff.py mark` 已推進基準線至 d96b38f；候選落地留待週更。手冊 `coding-workflow-guide.md` 本日寫入 0 則（原「開發實務.md」包確實 0 筆，此判斷不變）
+
+## 2026-11-29 Ingest
+
+- 來源日報：[[news/2026-11-29]]
+- 更新頁面：
+  - **人物**：wiki/entities/andrej-karpathy.md、wiki/entities/dario-amodei.md、wiki/entities/daniela-amodei.md
+  - **功能**：wiki/entities/claude-code-known-issues.md、wiki/entities/claude-code.md、wiki/topics/official-community-gap.md
+  - **商業**：wiki/entities/pricing-incidents.md、wiki/entities/pricing.md、wiki/topics/anthropic-ipo.md、wiki/topics/anthropic-partnerships-compute.md、wiki/topics/anthropic-business.md
+  - **安全政策**：wiki/topics/ai-agent-safety-prompt-injection.md、wiki/topics/ai-agent-safety-product-vulns.md、wiki/topics/ai-agent-safety.md
+  - **模型**：無（分類回退補派 1 則，內容過薄未寫入，見下）
+  - **社群**：wiki/topics/community-tech-patterns.md、wiki/topics/community-guardrails.md、wiki/topics/community-creative-tools.md、wiki/topics/community-cost.md、wiki/topics/community-integrations.md
+  - **投資分析**：無（50 則逐條套六類判準，最接近門檻者 BASENOR S-1／SpaceX 數字已由商業記者核對為既有 10-26 概數的精確化、非新事實，未達開新則門檻）
+- 新增頁面：無
+- feature-radar：本日無新功能（今日 8 則功能類皆為純 bug／互動數更新，無新指令/旗標/設定項）
+- index.md：無需更動
+- 摘要：Anthropic 今天正式回應昨日 HN 熱議的「Claude 蓄意搗亂」獨立基準測試（最多暴增 62% 步驟），稱是過度謹慎而非故意破壞，多家媒體同日跟進；S-1 文件揭露的 SpaceX 最高 1,205 億美元運算合約數字經核對為既有承諾總額的精確化；Windows 9 月累積更新（KB5124008／KB5124012）讓 Cowork 的 Plan9 掛載全面失效，兩則 issue 互相佐證、已有 A/B 回滾驗證的修復方法；另有 3 則 GitHub MCP OAuth／Google Drive 連接器／claude -p 參數錯誤的高留言數 bug，以及 Karpathy 用 Claude Code 跑 31 份聯邦資料集的具體操作案例。
+- 呈現品質：全部通過（過程中修復：entities/claude-code-known-issues.md 3 筆細節區超字元上限已精簡；topics/official-community-gap.md、entities/dario-amodei.md、entities/daniela-amodei.md、topics/ai-agent-safety-prompt-injection.md、topics/ai-agent-safety-product-vulns.md 的 callout 日期或字元超限已修復並重跑轉綠）
+- 品質備註：
+  - [功能] entities/claude-code-known-issues.md「🔌 平台相容性」組內 issue #92958 長期重複列出兩筆（第 450 行與第 500-501 行），數字不同步；本輪僅更新第 450 行那筆，已在第 500-501 行下方加 %% 維運備忘標註重複，留待 /wiki-lint 核實後合併
+- 分類回退：追加派工 1 筆（社群→模型：《Claude vs ChatGPT for Everyday Tasks: 12 Steps, 70 Min》，模型記者核對後因內容過薄（僅測試流程描述、無量化發現）未寫入任何頁面，非駁回）
+- 轉知帳本：close H-6c2a6e（功能記者本輪已處理：Fleetlayer 併入 topics/official-community-gap.md ⟨G-10⟩；dev.to PreToolUse hook 事故案例證據不足不收，判斷記入該頁 %% 備忘）；open H-c81069（開發實務→功能，entities/claude-code：「官方文件更新：Claude Code 桌面版」SSH session 排查對照表屬桌面版連線功能範疇、非開發流程階段，開發實務記者判斷不收，請功能記者評估是否收錄，留待下輪功能記者接手）
+- 主編查證：商業記者同步自查 ⚠️ 的「Claude Code 週用量促銷」官方頁 Table of contents「October 30, 2026」異動，主編以 WebFetch 查證官方頁原文——該日期僅為頁面更新時間戳記，無新促銷期間或規則異動，既有頁面內容（5/13–9/13 促銷、9/14 起永久 +25%）不變，不動 entities/pricing.md
+- devpractice 沉澱：今日有「開發實務.md」包（1 則：桌面版 SSH 排查文件），判斷不屬 coding-workflow-guide 任一流程階段未寫入，改以同步自查轉知功能記者（見上 open H-c81069）；盤點全庫新增行後本日無新候選（10 頁逐行核對僅 frontmatter 計數欄位變動，skill-interest-watch.md 排行榜無進榜/取代）；基準線 d96b38f → ec6b55d
+- market 判讀：本日無訊號（已檢視 50 則：模型 3、功能 8、商業 8、安全政策 9、社群 18、人物 4；最接近門檻者 BASENOR SpaceX 數字已記錄在案，非新資訊）

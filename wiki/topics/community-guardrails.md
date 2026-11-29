@@ -31,11 +31,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-28
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 
-> **Hooks 與自動化添一次「指令自我呼叫」事故，作者把已知錯誤從筆記搬進強制 hook**（2026-11-28）
-> 一個雙引號裡的 backtick 讓 Markdown 筆記被當成 shell 腳本執行、自己呼叫自己直到當機；作者把這類已知錯誤從給 agent 看的筆記改寫成 PreToolUse hook 規則直接擋下。
+> **安全架構添跨語言/lockfile 安全審查工具；多代理 PR Review 添內容生產線的獨立驗證 agent 案例**（2026-11-29）
+> - **安全架構**：safe-anything 以 110 條規則同時稽核程式碼與 AI agent 本身，涵蓋 9 種語言、15 種 lockfile 格式。
+> - **多代理 PR Review**：Venndetta 把「產出者 agent＋獨立驗證 agent 核對原始資料才能過關」的把關迴圈搬到猜謎題目生產，而非程式碼審查。
 
 ---
 
@@ -103,6 +104,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-11
+
+#### erkamyaman/safe-anything：100% Rust 安全審查工具，110 條規則掃 9 種語言／15 種 lockfile 格式，同時稽核程式碼與 AI agent 本身（2026-11-29）
+
+- **主線：** —
+- **核心模式：** 開源安全審查工具，100% Rust 實作，110 條規則覆蓋 9 種程式語言與 15 種 lockfile 格式，同時稽核一般程式碼漏洞與 AI agent 設定本身；提供 MCP server、Claude Code plugin 與 GitHub Action 三種介面；GitHub Search 867 星。
+- **與既有模式的關係：** 補上「安全架構」代表技巧（snyk/agent-scan 掃 agent／MCP／skill，[[topics/community-guardrails#2026-09]]）一個「程式碼依賴＋agent 設定一併掃描」取向；非大型 codebase 痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（867★），無 forks／issues／近期 commit 佐證可查，未另行查證；110 條規則的具體清單與觸發方式未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/erkamyaman/safe-anything)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Show HN: Venndetta——每日文氏圖猜謎遊戲，候選題由一個 agent 研究、另一個獨立 agent 比對原始數據源才能過關（2026-11-28）
+
+- **主線：** 除錯分工
+- **核心模式：** 每日文氏圖拖拉配對猜謎遊戲，題目生產線拆成兩個角色：一個 Claude agent 負責研究候選題目，另一個獨立的 Claude agent 比對該題目與原始數據源是否相符才能過關上線；HN 58 分，另有 1 個獨立來源同日報導。
+- **與既有模式的關係：** 補上「多代理 PR Review」代表技巧（Read-Only Reviewer 等，[[topics/community-guardrails#2026-11]]）一個「產出者 agent＋獨立驗證 agent」把關迴圈搬到內容生產；主線填除錯分工。
+- **可信度註記：** Hacker News 58 分，另有 1 個獨立來源同日報導；驗證 agent 具體比對方法與資料來源範圍未見報導（細節未載）。
+- **來源：** Hacker News（2 個來源）；[原文](https://trost.co/venndetta/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一產品案例，尚無第三方覆核）
 
 #### dev.to 第一手事故記錄：backtick 跳出雙引號讓 Markdown 筆記被當成 shell 腳本自我呼叫，作者把已知錯誤從筆記搬進 PreToolUse hook（2026-11-28）
 

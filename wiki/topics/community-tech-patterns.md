@@ -29,12 +29,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-28
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 
-> **Agent 規模化添跨帳號跨機器編排；Hooks 與自動化添攔自我複製 shell 指令的 PreToolUse 規則**（2026-11-28）
-> - **Agent 規模化**：Fleetlayer 讓分散在多台機器、多個 Claude 訂閱帳號上的 agent 互相看得到彼此並能傳訊協作，見 [[topics/community-multi-agent#2026-11]]。
-> - **Hooks 與自動化**：開發者把一次「指令呼叫自己」拖垮整台機器的事故，轉成 PreToolUse hook 規則擋下同類已知錯誤，見 [[topics/community-guardrails#2026-11]]。
+> **安全架構添跨語言安全審查工具；創意工具添圖片轉 3D 與一句話生成影片兩款 skill；Token / 成本優化添稽核浪費與整台換本機模型**（2026-11-29）
+> - **安全架構**：safe-anything 以 110 條規則同時稽核程式碼與 AI agent 本身，見 [[topics/community-guardrails#2026-11]]。
+> - **創意工具 Agent 整合**：cutaway 把照片轉成 3D 爆炸視圖並配樂成片，take-one 一句話生成上線影片附審片室重拍，見 [[topics/community-creative-tools#2026-11]]。
+> - **Token / 成本優化**：leanprompt 稽核 32 套開源專案的 token 浪費，另有教學示範把 Claude Code 指到本機 Ollama 模型，見 [[topics/community-cost#2026-11]]。
 
 ---
 
@@ -54,11 +55,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|---|
 | [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-11-28 |
 | [[topics/community-memory]] | 怎麼讓 agent 跨 session 記得專案、CLAUDE.md 怎麼寫才會被照做、context 怎麼不被撐爆 | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-11-26 |
-| [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-11-27 |
+| [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-11-28 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-11-27 |
-| [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-11-28 |
+| [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-11-29 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-11-25 |
-| [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-11-26 |
+| [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-11-29 |
 | [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼 | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-11-25 |
 
 一則做法若同時屬於兩類，住它第一個寫到的那一類的子頁；還分不出類的新做法，先放在本頁下方「技術彙整」的「未歸類」。
@@ -75,15 +76,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | ****Multi-agent 架構**** | Anthropic Projects、Claude Squad、ccteams、OtoDock、omnigent、y5ez3g/facadecode 等（[[topics/community-multi-agent#2026-11]]） | ✅ 成熟 | 2026-11-22 | orchestrator 分派 ＋ 獨立 git worktree，防答案塌縮 |
 | ****CLAUDE.md 管理**** | 精簡規則策略、Self-improving Rules、Gauge CLI、規則優先序對照實測等（[[topics/community-skills#2026-11]]） | ✅ 成熟 | 2026-11-21 | 寫成「規則」而非「建議」，CI 攔截違反架構的 PR |
 | ****Hooks 與自動化**** | PostToolUse 稽核、Git Hooks 品質門、精簡輸出外掛、routines 排程自動化、EricTechPro/super-board 等（[[topics/community-guardrails#2026-11]]） | ✅ 成熟 | 2026-11-12 | 強制執行勝過建議；CLAUDE.md 做偏好、Hooks 做邊界 |
-| ****Token / 成本優化**** | MCP Code Execution、穴居人模式、pxpipe、headless 冷啟動、Haiku 5.5 價格閘門、ghostmode（[[topics/community-cost#2026-11]]） | ⚡ 活躍 | 2026-11-27 | HTML 轉 Markdown 降 80% token；快取不跨 session 是費用主因 |
+| ****安全架構**** | Grepathy、OneCLI、agent-scan、safe-anything、外部沙盒等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-29 | 把 agent 與憑證、執行環境隔開，並追溯 agent 自己做的決策 |
+| ****Token / 成本優化**** | MCP Code Execution、穴居人模式、pxpipe、headless 冷啟動、ghostmode、leanprompt 等（[[topics/community-cost#2026-11]]） | ⚡ 活躍 | 2026-11-28 | HTML 轉 Markdown 降 80% token；快取不跨 session 是費用主因 |
+| ****多代理 PR Review**** | 4-agent Code Review、對抗性審查、Read-Only Reviewer、interns-review-plugin、Venndetta 等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-28 | 架構師代理協調 ＋ 跨廠商模型交叉審查 |
 | ****Plugin / MCP 整合**** | reverse-engineer-marketing、ask-search、pipeboard、hridaya423/phonedriver 等（[[topics/community-integrations#2026-11]]） | ⚡ 活躍 | 2026-11-21 | 避免不必要的 context 載入；Claude Code 主導 MCP 工具鏈 |
 | ****記憶與知識管理**** | claude-mem、projectmem、memory-forge-rs、itechmeat/open-second-brain、avenoxbeyin 等（[[topics/community-memory#2026-11]]） | ⚡ 活躍 | 2026-11-21 | 跨 session、跨工具、跨機器的持久記憶協定 |
 | ****模型使用策略**** | 分層模型、多模型路由、cheap-ag、antigravity-for-claude-code、jev-router、Atticus 等（[[topics/community-cost#2026-11]]） | ⚡ 活躍 | 2026-11-17 | 依任務複雜度路由；社群轉載數字 46% 成本／96% 效能（非官方基準，見 [[entities/fable-5]]） |
-| ****安全架構**** | Grepathy、OneCLI、agent-scan、外部沙盒等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-17 | 把 agent 與憑證、執行環境隔開，並追溯 agent 自己做的決策 |
-| ****多代理 PR Review**** | 4-agent Code Review、對抗性審查、Read-Only Reviewer、interns-review-plugin、PR 折疊呈現等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-15 | 架構師代理協調 ＋ 跨廠商模型交叉審查 |
 | ****Context 管理**** | Just-in-Time @-file、Repo-as-Memory、對話分支與合併、nightshift、context antipattern 診斷清單等（[[topics/community-memory#2026-11]]） | ⚡ 活躍 | 2026-11-02 | 即時取回優於預先載入；避免 context 過早飽和 |
+| ****創意工具 Agent 整合**** | guizang-game-skill、open-3d-skills、gflow-cli、cutaway、take-one 等（[[topics/community-creative-tools#2026-11]]） | ⏳ 新興 | 2026-11-29 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
 | ****可靠性測試**** | canary 失敗證據鏈、requirement failure／test coupling 判讀框架、Hurdle 等（[[topics/community-skills#2026-11]]） | ⏳ 新興 | 2026-11-27 | agent 測試失敗時先分清是需求沒做到、還是測試寫得太綁死實作細節 |
-| ****創意工具 Agent 整合**** | guizang-game-skill、open-3d-skills、blender-skills、gflow-cli 等（[[topics/community-creative-tools#2026-11]]） | ⏳ 新興 | 2026-11-26 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
 | ****Agent 規模化**** | Anthropic 官方驗證方法論、20-instance 崩潰分析、agent-channels、mobile-agent-testers（[[topics/community-multi-agent#2026-11]]） | ⏳ 新興 | 2026-11-26 | 超過 10 個並行 agent 需獨立 worktree ＋ orchestrator 協調層；官方指出驗證迴圈（測試證據）才是規模化前提 |
 | ****介面元件複用**** | prismantis、Brainless、statuslin.es 等（[[topics/community-interfaces#2026-11]]） | ⏳ 新興 | 2026-11-25 | 把 AI coding 工具的介面美學封裝成可一鍵安裝的前端元件 |
 | ****規格驅動開發**** | spec-kit、sharptoolbox/ontology-driven-dev、Innei/ryugi、fast-anything（[[topics/community-skills#2026-11]]） | ⏳ 新興 | 2026-11-22 | 先產出可審查的規格／計畫再讓 agent 依此實作（spec→plan→tasks→implement），取代直接下 vibe coding 提示 |
@@ -141,6 +142,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 每一則做法的原始證據依類別住在八個子頁（見上方「每一類做法住哪一頁」）。這裡只留還分不出類的新做法，以及早期月份的總結。
 
 ### 未歸類
+
+#### Andrej Karpathy 用 Claude Code 跑 31 份美國聯邦資料集，拼出「文明尺度」美國地圖（2026-11-29）
+
+- **主線：** —
+- **核心模式：** [[entities/andrej-karpathy]] 用 Claude Code 處理 31 份美國聯邦政府資料集，整合成一份「文明尺度」（civilization-style）的美國地圖；今日至少 2 家媒體同日報導。
+- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是單人用 Claude Code 做大規模公開資料整合的具體操作案例，不是既有 agent 協作／整合技巧，先放未歸類，週更時再判；資料集數量雖多但屬單一 agent 單次任務，非多 agent 並行或跨 session 記憶的大型 codebase 痛點，主線填 —。
+- **可信度註記：** Google News／BigGo Finance 轉引，至少 2 個來源同日報導；具體使用了哪些 Claude Code 功能（單一 session 或多次呼叫）、31 份資料集清單與地圖呈現方式均未見完整報導（細節未載）。
+- **來源：** Google News / BigGo Finance（2 個來源）；[原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE50RWFsMXpGWk5QTmNscmp5VnpLNEVnTFB1MFl6eFkycGZmTmdMYTJJVG9janlWTHVTcnZrR2dCMVJwMG5icEVYZkdMd2lvRXp0aWxHamZ0LWhWelZFQjVEUDZYai1XSFhkVmJ0cVZZS2lFM1dRVHc?oc=5)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一人物案例，尚無技術細節可複現）
 
 #### Simon Willison：用 Claude Fable 5.2 單一提示參考兩個既有外掛組合出新 Datasette 外掛；同日續推進 Datasette 1.0 里程碑（2026-11-15）
 

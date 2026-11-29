@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-27
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 
-> **開源版 Code Mode 獨立實測：官方宣稱 95%，自測約 60%**（2026-11-27）
-> 開發者自行重現官方上週發布的 Code Mode，用在自己的 Rust agent 專案實測降約 60% token 消耗，低於官方部分工作負載宣稱的 95%。
+> **Token/成本優化添「稽核既有浪費」與「整台換本機模型」兩個新取向**（2026-11-29）
+> leanprompt 稽核 32 套開源專案呼叫 LLM API 的方式，26 套有不必要的 token 花費；另有教學示範把 Claude Code 指到本機 Ollama 模型、零 API 費用。
 
 ---
 
@@ -110,6 +110,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-11
+
+#### lmwarden/leanprompt：稽核 32 套開源專案呼叫 LLM API 的方式，26 套有不必要的 token 花費，含稽核 skill 與腳本（2026-11-28）
+
+- **主線：** —
+- **核心模式：** 自架 LLM gateway 團隊稽核 32 套開源專案呼叫 LLM API 常犯的錯誤，做成 leanprompt——skill＋腳本組合，可對程式碼做 review 找出不必要的 token 花費；稽核對象含 learn-claude-code（81k 星），32 套中 26 套有可省成本問題。
+- **與既有模式的關係：** 補上「Token / 成本優化」一個「對既有程式碼做稽核找浪費」取向——既有做法（ghostmode、cheap-ag 等，[[topics/community-cost#2026-11]]）多聚焦改寫自己的呼叫方式或換便宜模型，本則反過來先稽核一批公開專案的呼叫模式，再把稽核規則包成可重複使用的 skill；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Hacker News 僅 3 分，惟附具體稽核方法與可查核的公開稽核對象清單，非純主張；26/32 的分類判準細節與逐專案問題清單未見完整報導（細節未載）。
+- **來源：** Hacker News；[原文](https://lmwarden.com/leanprompt/audits/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方覆核）
+
+#### dev.to 第一手教學：Ollama 自 v0.14 起相容 Anthropic Messages API，把 Claude Code 指到本機模型、獨立 worktree 測試、零 API 費用（2026-11-28）
+
+- **主線：** —
+- **核心模式：** dev.to 第一手教學，示範 Ollama 自 v0.14 起相容 Anthropic 的 Messages API，可直接把 Claude Code 指向本機跑的 Ollama 模型；文中對應各模型層級、調整 context window，並在獨立 git worktree 裡先測試再切換，完全不產生 API 費用。
+- **與既有模式的關係：** 補上「Token / 成本優化」一個「整台換成本機模型、零 API 費用」取向——既有做法（ghostmode、cheap-ag 等，[[topics/community-cost#2026-11]]）多是用便宜雲端模型或壓縮呼叫降低費用，本則直接繞過 API 計費改跑本機模型，並用獨立 worktree 隔離測試；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** dev.to 條目依內容判斷（非讚數，4 讚）：第一手教學，具體列出 Ollama 版本相容性與做法步驟；換成本機模型後的實際品質落差與速度未見量化比較（細節未載）。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者教學，尚無第三方複現）
 
 #### legend-of-alan/ghostmode：開源重現官方 Code Mode，自家 Rust agent 實測降約 60% token 消耗（2026-11-27）
 

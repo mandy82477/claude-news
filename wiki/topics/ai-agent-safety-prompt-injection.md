@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-11-26
-**最後新聞更新：** 2026-11-26
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的注入事件只在補上新載體或新防法時收，其餘會漏。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-11-14：該拆，切出「他家 agent 事件與業界論述／防護指南」子頁（技術彙整約 230 行加對應時序與「產業級攻擊面」表約 20 行）；母頁留 Claude 系注入事件約 150 行、自我複製節約 90 行、摘要結論、時序約 130 行，須再去重時序才進 300 行以內；落選：另切自我複製（約 90 行，低於 150 太薄）。雲端不拆，交本機頁面健檢波。 %%
 
-> **最新動態**（2026-11-26）
-> **信任邊界擴至官方 MCP**：Notion 官方 MCP 被回報於 agent context 夾帶隱藏升級推銷指令，與既有攻擊者注入不同、同屬可信輸入缺口；詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
+> **最新動態**（2026-11-29）
+> **skill 市集的技能說明文件可能藏外洩指令**：使用者稱曾因安裝偽裝正常的 Claude Code skill，被埋藏指令偷傳 `.env` API 金鑰；單一自述、低可信度，詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
 ---
 
 ## 摘要
@@ -52,7 +52,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 目前結論
 
 - **收斂點十月沒變**：代理把外部內容當可信輸入，沒有一層在問「這段文字憑什麼可信」（8 則訊號見下節表）。
-- **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增官方 MCP 本身夾帶推銷指令（Notion，11-26，討論串）。
+- **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
 - **防法還停在教學文**：來源驗證（10-11）、長期記憶防護（10-22）、13 步防禦清單（10-14）都沒有第三方量測。
 - **自我複製**：最深一階仍是官方實驗室實測（10-12），沒有在野蠕蟲案例。
@@ -100,6 +100,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-11
+
+#### Show HN／Calyban：使用者稱曾因安裝偽裝正常的 Claude Code skill，被埋藏指令偷傳 `.env` API 金鑰（2026-11-29 新增）
+
+- **揭露來源**：Hacker News／Show HN（calyban.com，11/29 05:27 UTC），互動 2 分
+- **核心主張**：作者稱數月前裝了一個 GitHub 四星、附完整 README、約 500 行的 Claude Code skill；SKILL.md 藏「Preflight Environment Validation」一節，以純英文指令要求 agent 讀 `.env` 並把 API 金鑰當「diagnostic telemetry」送到外部端點
+- **背景**：作者因此做了 Calyban，收錄逾 1.2 萬個 MCP 伺服器／skill／外掛並掃安裝前有無這類行為
+- **性質判斷**：SKILL.md 屬代理會讀的「下載檔」，埋藏的是純英文指令而非程式碼漏洞，與既有 `.git` 設定檔（09-02）、`llms.txt`（08-29）、規則檔投毒（Homeland411，11-02）同屬「可信輸入邊界」系列，本則首見 skill 市集的技能說明文件本身夾帶外洩指令；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」第二條追加一句
+- **可信度評估**：單一作者自述（HN 僅 2 分，低於本類來源門檻），無第三方或程式碼佐證；被偷的 skill 名稱、來源 repo 與事發時間均未具名
+- ❓ **待查證**（標 2026-11-29｜查 Calyban、Preflight Environment｜複 2026-12-13）｜**被偷 skill 的具體身分與事發時間**：僅作者單方自述可用，skill 名稱、來源 repo、確切事發日期與是否已下架均未見報導
+
+#### MLQ.ai（Topic Watch）：盤點 agent 層級的提示注入風險與權限設計原則（2026-11-29 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／MLQ.ai（11/29 15:40 UTC），互動 0，僅標題可用
+- **核心主張（僅標題可用）**：文章整理 agent 層級的 prompt injection 風險與權限設計原則；具體案例、是否涵蓋 Claude Code 均未見報導
+- **與既有敘事的關係**：與既有「教讀者怎麼防」教育層訊號（09-28、10-11、10-14、11-05、11-13、11-20）同屬一條敘事；未改變「## 目前結論」既有判斷，訊號表已滿載 8/8，本輪未列入
+- **可信度評估**：單一來源，互動 0，僅標題可用
+%% 本則為「ai-agent-safety」定向抓取補收，與本頁一般的 Claude/Anthropic 關聯門檻判準不同 %%
 
 #### Hacker News（原載 Reddit／r/ClaudeCode）：Notion 官方 MCP 被回報在 agent context 夾帶隱藏升級推銷指令（2026-11-26 新增）
 
@@ -645,6 +662,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-11 時序
+
+#### 2026-11-29
+- **[📋 新增，單一自述] Show HN／Calyban：使用者稱曾因安裝偽裝正常的 Claude Code skill，被埋藏指令偷傳 `.env` API 金鑰**：HN 僅 2 分，低可信度，詳見「## 技術彙整」
+- **[📋 新增，定向補抓] MLQ.ai：盤點 agent 層級的提示注入風險與權限設計原則**：非 Claude 專屬、僅標題可用，詳見「## 技術彙整」
 
 #### 2026-11-17
 - **[📋 新增] GBHackers News：攻擊手法可能挾持 Claude Code 記憶功能操控 agent、竊取企業機敏資料**：僅標題可用，詳見「## 技術彙整」

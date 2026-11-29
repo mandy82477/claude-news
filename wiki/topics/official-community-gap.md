@@ -30,12 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **開始日期：** 2026-05-17
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-14
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 
-> **官方補了沒更新**（2026-11-14）
-> - **把多 agent 工作流寫成能重跑的腳本**：Claude Code Projects 改版為對話式，自動拆解任務、指派執行、平行協調多工作線（beta），官方對應仍是 ✅。
-> - **它會不會跑出破壞性指令**：新增 v2.1.314 `permissions.blockWritesOutsideWorkingDirectories`，拒絕寫入工作目錄外路徑，官方在這題的對應仍是 ✅（git 層與寫入路徑都已補）。
+> **官方補了沒更新**（2026-11-29）
+> - **Agent 間直接通訊協定缺口再添佐證**：社群工具 Fleetlayer 顯示「跨機器已涵蓋」的前提其實是同一帳號——開多個 Claude 訂閱帳號時官方原語仍互相看不到；官方對應維持 🧪 部分產品化。
 
 ## 摘要
 
@@ -134,6 +133,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-08-09 官方文件確認跨 session 訊息功能，對應 issue #24798（[[entities/claude-code]] 已知問題轉 ✅ 已修復 v2.1.224）；留言持續累積（60→75→78），核心訴求其實是「依相依性排序高階流程步驟」的工作流編排。
   - 2026-09-19 查證：**跨機器已涵蓋**——同機走本機 socket（Windows 為 named pipe），他機與雲端 session 經 Remote Control 由 Anthropic 伺服器轉送，v2.1.225 起可主動發起。
   - 仍未涵蓋：issue #28300 要的 MCP 為底共享頻道／工作區（A2A 協定），文件只給純文字點對點訊息；自動依賴排序也沒有（`ListAgents`／`SendMessage` 僅是原語），故狀態維持 🧪 部分產品化。
+  - 11-28 社群佐證：Fleetlayer（多帳號跨機器 agent 可見與傳訊，詳見 [[topics/community-multi-agent]]）顯示「跨機器已涵蓋」的前提其實是同一帳號——開多個 Claude 訂閱帳號時 `ListAgents`／`SendMessage` 原語仍互相看不到；4 個來源報導，尚無第三方覆核。
   - 2026-08-24 issue #86069（Windows/MSIX 1.28929.0）：訊息送進目標 session 輸入框卻不會自動送出、該 session 無回應；文件載明原生 Windows 自 v2.1.234 起支援，但未載明桌面 MSIX 版是否適用，見 [[entities/claude-code]] 已知問題。
 - ⟨G-11⟩ 跨 harness 統一操作層：缺執行期統一操作面，非設定檔互通（⟨G-08⟩）。08-24 起密集湧現，官方僅涵蓋 CC 自身 session。09-10 再添 avibe、ccteam；09-12 再添 orca（ADE，7 天 +4,966★，日增最快），官方狀態不變，見 [[topics/community-tech-tools]]「多 agent 協調混亂」。
   - 10-03 再添 Offrun：跨廠商 agent 統一面板＋額度顯示，HN 22 分，官方狀態不變。
@@ -202,6 +202,8 @@ v2.1.196（2026-06-29）新增 org default model 功能，企業管理員可在 
 - [[entities/claude-code]] — Claude Code 現在有哪些毛病、哪些修了，以及每個 issue 的留言與讚數
 
 ## 時序
+
+%% 2026-11-29：H-6c2a6e 轉知評估——Fleetlayer（多帳號跨機器 agent 可見與傳訊，詳見 [[topics/community-multi-agent]]）已併入 ⟨G-10⟩ 細節（跨機器已涵蓋但跨帳號未涵蓋的證據）；dev.to PreToolUse hook 事故案例（單一作者第一手筆記改寫紀錄）無 ≥2 獨立案例佐證、亦非對應官方缺口痛點，且表已滿 18/18 列，不開新列、不併入既有列，維持現狀 %%
 
 %% 2026-11-20：H-03e408 轉知評估——NVIDIA/SkillEvaluator（skill 安裝前品質篩選工具）、product-launch-motion＋video-director（兩款 code-rendered 影片 skill）、openmotion（Claude Motion／CapCut 開源替代品）、Gravitas（把 Claude Code 讀檔-規劃-測試-證據流程移植到 Gemini）四者分屬不同主題：前三者均為單一工具（openmotion、SkillEvaluator）或非針對「Claude Code／Anthropic 產品行為缺口」（兩款影片 skill 是創意應用擴充，非官方功能缺口）；Gravitas 甚至是反向案例——證明 Claude Code 流程值得移植到別家模型，不是在指出 Claude 的缺口。四者均無 ≥2 獨立社群工具或 ≥100 讚 issue 佐證同一痛點，且表已滿 18/18 列，不開新列，維持現狀 %%
 

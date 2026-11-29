@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-28
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-11-28）
-> - **新增已知問題**：上傳圖片超過大小限制後，對話持續收到 400 錯誤（#2939，40 留言）。
-> - **互動數更新**：Max 20 額度 70 分鐘耗盡個案增至 61 留言（#41788）；Cowork virtiofs 過期檔案增至 55 留言（#38993）。
+> **最新動態**（2026-11-29）
+> - **新增已知問題**：GitHub 官方 remote MCP OAuth 連線持續失敗（#3433）、Bun v1.3.5 於 Windows 整數轉型崩潰無法安裝（#18567）。
+> - **互動數更新**：Cowork（Windows）Plan9 掛載失敗增至 122 留言（#92984）；Max 方案額度掉速故事線新增一則（#28537，45 留言）。
 
 ---
 
@@ -103,10 +103,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Gmail MCP connector 黑暗設計模式批評（2026-06-28 HN 討論）**：Anthropic 推出的 Claude Gmail MCP 整合（官方 Google connector，Pro/Max/Team/Enterprise beta 可用）被社群批評授權頁面採用「黑暗設計模式」，介面設計被認為誤導用戶授予比預期更廣泛的 Google 帳號存取權限；目前 HN score 僅 3，為早期批評訊號，Anthropic 尚未回應。參見 [官方文件](https://claude.com/docs/connectors/google/gmail)
 - 🔴 **未修復**｜**原始碼外洩與 DMCA 風波**（2026-05-04 持續延燒）：Anthropic 因人為疏失導致 Claude Code 原始碼外洩，已向各平台發出逾 8,100 次 DMCA 下架請求，引發 AI 生成程式碼版權歸屬的法律辯論；社群以外洩程式碼為基礎重建的「Claw-Code」分支隨之誕生，影響已超出技術層面。
 
-### 💰 計費與配額（32 條未修復）
+### 💰 計費與配額（33 條未修復）
 
 > 2026-06 下旬起配額/成本爭議集中爆發，多起獨立回報同時指向額度消耗與計費透明度問題。
 
+- 🔴 **未修復**｜**Max 方案額度掉得比以前快，延續 #41506（增 3–5 倍）、#41788（v2.1.89 版 70 分鐘吃光）同故事線（issue #28537，累積 45 則留言、36 個讚，2026-11-29）**：暫分列；官方尚未回應。見 [[entities/pricing-incidents]]。
 - 🔴 **未修復**｜**Max 方案 token 用量自 3 月底起增 3–5 倍，未改設定（issue #41506，58 則留言、33 讚，2026-11-26）**：與既有「額度自 3 月起異常快耗」（#38335）同屬 3 月起額度消耗異常訊號，成因待釐清，暫分列；官方未回應。見 [[entities/pricing-incidents]]。
 - 🔴 **未修復**｜**Max 方案啟用 1M context 被誤判為需要額外付費用量（GitHub issue #45390，累積 34 則留言、27 個讚，2026-11-18）**：選用 Opus 4.6（1M context）即使實際用量遠低於需要加購的量仍顯示「Extra usage required」；官方尚未回應。見 [[entities/pricing-incidents]]。
 - 🔴 **未修復**｜**Claude Code Analytics Admin API 查不到用訂閱方案或 OAuth 登入的使用者，只看得到 API Key 用量（GitHub issue #27780，累積 27 則留言、27 個讚，2026-11-06）**：靠此 API 彙整團隊整體用量報表的管理者，報表會系統性少算訂閱制使用者；官方尚未回應。
@@ -359,15 +360,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**MCP OAuth 於 `resource` 參數尾端多加一個斜線，導致 Microsoft Entra ID 驗證失敗（AADSTS9010010）（GitHub issue #52871，累積 54 則留言、33 個讚，首見 2026-08-02，2026-11-20 互動數更新）**：MCP OAuth 在 `resource` 參數尾端多加斜線，採 Microsoft Entra ID 的企業 SSO 驗證失敗並回 AADSTS9010010；issue 仍 open，官方尚未回應（11-22 查）。
 - 🔴 **未修復**｜**OAuth 登入逾時失敗，`auth.anthropic.com` 網域無法解析（GitHub issue #33238，累積 153 則留言、45 個讚，2026-07-14 首次記錄，2026-11-20 互動數更新）**：`auth.anthropic.com` 無法經 DNS 解析，OAuth 登入逾時失敗，無法完成驗證；issue 仍 open，官方尚未回應（11-22 查）。
 
-### 🔌 MCP 整合（15 條未修復、2 條已修復／已變更、1 條❓）
+### 🔌 MCP 整合（16 條未修復、2 條已修復／已變更、1 條❓）
 
+- 🔴 **未修復**｜**OAuth 認證連接 GitHub 官方 remote MCP 伺服器持續失敗（GitHub issue #3433，累積 59 則留言、154 個讚，2026-11-29 互動數更新）**：與既有自建 MCP Server 無法連線 Desktop（#5826）同類但對象為官方伺服器，暫分列；官方尚未回應。
 - ❓ **待查證**（標 2026-11-18｜查 105703、stdio｜複 2026-12-02）｜**MCP 回應逾 8MB 可能砍掉 stdio 伺服器（GitHub issue #105703）**：dev.to 文章提及此 issue，互動數與官方回應未載。
 - 🔴 **未修復**｜**功能請求：Gmail MCP 整合支援連結多個帳號（GitHub issue #36024，累積 36 則留言、88 個讚，2026-11-13）**：目前 Gmail MCP 整合一次僅可連結一個帳號，不少使用者同時有私人與公司 Gmail／Workspace 帳號，盼能同時連結多個；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Claude Desktop 顯示 MCP server 已連線、工具清單正常列出，但對話介面仍叫不到工具（GitHub issue #2682，累積 37 則留言、28 個讚，2026-10-23）**：`tools/list` 請求回應正常、連線顯示成功，但實際對話中無法呼叫任何已列出的工具；官方尚未回應。
 - ✅ **已變更 v2.1.292**｜**本機（stdio）MCP server 預設協商新協定**：[官方 Changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) 2.1.292 載明預設協商協定 2026-07-28，含 Bedrock、Vertex、Foundry 一律適用，設 `MCP_PROTOCOL_NEGOTIATION=legacy` 可退出（查證日 2026-10-24）。
   - 忽略新協定檢查的 stdio server，首次連線慢一次後會被記住 7 天改走舊方式；MIXED Reality News「仍為選用」的說法不成立。升級後連線異常可先設該變數退回。
 
-- 🔴 **未修復**｜**Google Drive connector 顯示已連結，Cowork 中卻未暴露對應工具（GitHub issue #30457，累積 43 個讚，2026-09-10）**：使用者回報 Google Drive connector 於介面顯示已連結成功，但在 Cowork 中無法呼叫任何對應工具，屬連結狀態與實際可用性不一致的缺口；官方尚未回應。
+- 🔴 **未修復**｜**Google Drive connector 顯示已連結，Cowork 中卻未暴露對應工具（GitHub issue #30457，累積 58 則留言、43 個讚，2026-09-10 首見，2026-11-29 互動數更新）**：連結狀態與實際可用性不一致；官方尚未回應。
 
 > 2026-07-13 集中爆發：連線認證（#5826 為當日全站互動最高條目）、token 生命週期（#5706）與計費透明度（#1785）三個面向同週同時升溫，加上既有的設定熱重載與 token 消耗問題，MCP 作為 Claude Code 核心整合機制的成熟度缺口成形。安全面的 Gmail MCP connector 黑暗設計模式批評另見「🛡️ 安全與隱私」分組。
 
@@ -402,8 +404,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔴 **未修復**｜**Cowork 顯示「Failed to start Claude's workspace」，VM service not running，重開機後依然（GitHub issue #27801，73 則留言、42 個讚，快照 2026-11-21）**：Windows 另有多起 Cowork VM 啟動失敗，見下方「平台相容性」組的 Windows 說明；官方尚未回應。
 
-### 🔌 平台相容性（108 條未修復、3 條已修復、3 條查無官方）
+### 🔌 平台相容性（109 條未修復、3 條已修復、3 條查無官方）
 
+- 🔴 **未修復**｜**Bun v1.3.5 在 Windows 上因「integer does not fit in destination type」整數轉型錯誤崩潰，安裝與啟動皆無法完成（GitHub issue #18567，累積 41 則留言、15 個讚，2026-11-29）**：在 Windows 上搭 Bun 跑 Claude Code 相關工具鏈的人會直接撞到；官方尚未回應。
 - 🔴 **未修復**｜**VSCode／Cursor 外掛開新分頁時，若已開其他檔案會建立新的鎖定分頁群組，影響分頁管理（GitHub issue #20324，累積 26 則留言、19 個讚，2026-11-24）**：習慣在 VS Code 同時開多個檔案搭配 Claude Code 的人會碰到，屬介面體驗問題，不影響功能本身；官方尚未回應。
 - 🔴 **未修復**｜**VS Code 擴充套件歷史 session 無故消失（GitHub issue #9258，累積 48 則留言、51 個讚，2026-11-23）**：在 VS Code 擴充套件裡仰賴歷史紀錄回溯對話的使用者，session 歷史會無預警消失；官方尚未回應。
 - 🔴 **未修復**｜**Windows（MSIX）版本更新跳出「另一個程式正在使用此檔案」，須重開機才能再啟動（GitHub issue #76357，累積 44 則留言、20 個讚，2026-11-22）**：每次更新皆重演；與既有 #51847 同類但此則需重開機才能恢復，暫分列；官方未說明成因或繞法。
@@ -416,7 +419,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**功能請求：Desktop app 聊天輸入框提供 Enter 換行、Ctrl+Enter（或 Cmd+Enter）送出的選項（GitHub issue #89673，累積 25 則留言、141 個讚，2026-11-14）**：目前 Enter 一律直接送出，常打多行訊息卻被提早送出的人反應集中（反應數遠高於留言數）；官方尚未回應或提供設定選項。
 - 🔴 **未修復**｜**Cowork 雲端沙盒 egress 允許清單收斂至約 5 個網域，即使帳號設定已選「All domains」（GitHub issue #93525，累積 35 則留言，2026-11-14）**：依賴存取自訂網域的工作流可能實際連不到預期網域，建議先手動確認實際能連到哪些網域；官方尚未回應。
 - 🔴 **未修復**｜**更新後操作檔案跳出「另一個程式正在使用此檔案」錯誤（GitHub issue #51847，累積 32 則留言、18 個讚，2026-11-14）**：剛更新完版本的使用者可能撞到此錯誤；官方尚未說明成因或提供繞法。
-- 🔴 **未修復**｜**`claude -p` 無頭模式一送 prompt 就回 API 400「tools.3.custom.input_examples: Extra inputs are not permitted」（GitHub issue #11678，累積 52 則留言、38 個讚，2025-11-15 回報，2026-11-12 互動數更新）**
+- 🔴 **未修復**｜**`claude -p` 無頭模式一送 prompt 就回 API 400「tools.3.custom.input_examples: Extra inputs are not permitted」（GitHub issue #11678，累積 53 則留言、38 個讚，2025-11-15 回報，2026-11-29 互動數更新）**
   - 用 `claude -p` 跑自動化腳本的人會直接撞到。
   - 標籤 bug、has repro、macOS，仍 open（[#11678](https://github.com/anthropics/claude-code/issues/11678)，2026-11-14 查）。
 - 🔴 **未修復**｜**tmux 內終端機渲染錯亂，文字疊字覆蓋先前輸出（Claude CLI 2.1.63，Ubuntu／alacritty 等終端機內跑 tmux，GitHub issue #29937，累積 30 則留言、72 個讚，2026-11-07）**：習慣在 tmux 裡跑 Claude Code 的使用者受影響；官方尚未回應或釐清觸發條件。
@@ -443,8 +446,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Cowork：Windows 下資料夾功能不支援 UNC 路徑（GitHub issue #45297，累積 31 則留言、32 個讚，2026-09-25）**：與 #76694 同屬 Chat／Cowork 合併後的資料夾功能退化，此則另回報 Windows 上資料夾選擇不支援 UNC（`\\server\share`）路徑格式；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：Claude Code 串接 Claude.ai Projects 知識庫（GitHub issue #2511，55 則留言、668 個讚，2026-11-06，全站讚數最高）**：盼 CLI 端可存取並運用 Projects 已整理的知識庫內容；官方尚未回應。
   %% 維運備忘：與「📂 Session 與資料管理」組同號重複列出，待主編於 lint 核實後擇一保留 %%
-- 🔴 **未修復（官方已識別成因）**｜**Cowork（Windows）Plan9 共用資料夾因 KB5124008 全數掛載失敗（issue #92984，121 則留言、61 讚，11-01 更新）**：移除該 KB 可恢復；Anthropic Status 確認成因為 09-08 Windows 更新，尚未修復；[來源](https://status.claude.com/incidents/r1pqn1kb4hvk)。
-- 🔴 **未修復**｜**Cowork（Windows）09 月累積更新致 device_bash 失效，ARM64／x64 皆受影響（GitHub issue #92958，累積 56 則留言，2026-09-20）**：與上列 Plan9 掛載失敗（#92984）同源不同現象；官方尚未回應。
+- 🔴 **未修復（官方已識別成因）**｜**Cowork（Windows）Plan9 共用資料夾因 KB5124008 全數掛載失敗（issue #92984，122 則留言、61 讚，2026-11-29 互動數更新）**：移除該 KB 可恢復；Anthropic Status 確認成因為 09-08 Windows 更新，尚未修復；[來源](https://status.claude.com/incidents/r1pqn1kb4hvk)。
+- 🔴 **未修復**｜**Cowork（Windows）09 月累積更新致 device_bash 失效，ARM64／x64 皆受影響（GitHub issue #92958，累積 60 則留言、11 個讚，2026-09-20 首見，2026-11-29 互動數更新）**：與上列 Plan9 掛載失敗（#92984）同源不同現象；官方尚未回應。
   - ARM64（KB5124012／28000.2954）、x64（KB5124008／26200.9445）皆受影響；回報者以五台機器 rollback A/B 測試確認。
 - 🔴 **未修復**｜**C# LSP（csharp-ls）在 Claude Code 中無法運作，缺少 `workspace/configuration` 等請求處理器（GitHub issue #16360，累積 34 個讚，長年未解）**：官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Claude Desktop（Windows）安裝程式因先前一次「顯示成功」實則套件狀態不一致的安裝，導致後續安裝以 HRESULT 0x80073CF6 失敗（GitHub issue #49917，累積 43 則留言、7 個讚，2026-11-16 互動數更新）**：官方尚未回應。
@@ -495,6 +498,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Windows 11 Pro：缺少 HCS 服務 vfpext 導致 Cowork 無法運作（GitHub issue #74649，累積 87 則留言、7 個讚，2026-10-23 互動數更新，今日 GitHub Issues 討論量最高）**：與 #29941 同屬 Windows Cowork 啟動障礙但成因不同；官方尚未回應。
 - 🔴 **未修復**｜**Desktop：macOS 無法啟用 Bypass Permissions，自動退回 Accept Edits（GitHub issue #61415，累積 65 則留言、29 個讚，2026-09-11，v2.1.148）**：畫面顯示「Permission mode couldn't be changed」；官方尚未回應。
 - 🔴 **未修復（範圍擴大）**｜**Cowork（Windows）九月累積更新破壞 device_bash，ARM64／x64 皆中，五機 A/B 回滾確認（GitHub issue #92958，累積 49 則留言、8 個讚，2026-09-12）**：與 #92984 同源，移除對應 KB 可恢復；官方尚未修復。
+  %% 維運備忘：與本組上方 #92958 條目重複列出（同一 issue 兩組數字不同步），2026-11-29 功能記者僅更新上方那筆至 60 則留言／11 讚，本筆數字保留原狀待主編於 lint 核實後合併 %%
 - 🔴 **未修復**｜**Claude Desktop（Windows 11）主視窗持續蓋在其他應用程式最上層，無設定可關閉（issue #85891，103 則留言、259 讚，09-16 更新）**：類似強制「always on top」，影響多視窗工作流程；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：Claude Code Web 支援從非預設分支啟動 session（GitHub issue #10018，累積 59 則留言、162 個讚，2026-08-29，今日全站互動量最高功能請求）**：使用者呼籲 Claude Code Web 支援從 default branch 以外的分支啟動 session，目前僅能從預設分支開始；與既有「功能請求：支援與 main 以外分支進行 diff 比較」（issue #23626，聚焦比較差異而非啟動 session）同屬「非預設分支」相關訴求但層面不同，暫分列追蹤；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Cowork VM 在 Windows ARM64（Samsung Galaxy Book4 Edge、Snapdragon）無法啟動（GitHub issue #40198，累積 68 則留言／反應，2026-07-28 首見，2026-08-20 互動數更新）**：使用者回報在搭載 Snapdragon 處理器的 Windows ARM64 裝置（Samsung Galaxy Book4 Edge）上，Cowork VM 無法啟動；顯示 Cowork 對 Windows ARM64 架構的支援尚不完整，互動量自 7/28 首見的 13 個讚大幅攀升，官方尚未回應。
@@ -529,7 +533,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   **09-22 補（HN 327 分）**：關掉 telemetry 讀不到本機 AGENTS.md 這件事（既有邊界）成因是載入器卡在遠端 feature flag 後、且無警告；官方 issue #95690 已追蹤並標記修復，版本號未見於 changelog，此邊界暫視為未解。
 - 🔴 **未修復**｜**Claude Desktop 無法在 Windows 上重啟（孤兒程序檔案鎖）（issue #42776，208 則留言、97 讚，2026-11-23 更新）**：先前程序未正常結束、殘留檔案鎖，導致無法 Relaunch；官方尚未回應
 - 🔴 **未修復**｜**Windows 版 Desktop 崩潰後留孤兒 Silo／Job Object，僅登出或重開機可復（HRESULT 0x80070020、AppModel-Runtime EventID 215/208，issue #53247，110 則留言、38 讚，11-13 更新）**：與 #42776 檔案鎖問題同類但成因為 OS 層 Silo，分列追蹤；官方尚未回應。
-- 🔴 **未修復**｜**Claude Desktop 1.1.4173 啟動後無視窗渲染，工作管理員仍可見進程（GitHub issue #28304，41 則留言、31 個讚，2026-10-09）**：更新至 1.1.4173 後啟動無畫面，但背景進程仍在執行；官方尚未回應。
+- 🔴 **未修復**｜**Claude Desktop 1.1.4173 啟動後無視窗渲染，工作管理員仍可見進程（GitHub issue #28304，44 則留言、31 個讚，2026-10-09 首見，2026-11-29 互動數更新）**：更新至 1.1.4173 後啟動無畫面，但背景進程仍在執行；官方尚未回應。
 - 🔴 **未修復**｜**Cowork virtiofs FUSE mount 檔案過期未同步（GitHub issue #38993，累積 55 則留言、33 個讚，2026-11-28 更新）**：Cowork 的 virtiofs FUSE 掛載出現檔案截斷或過期問題，host 端檔案變更未反映至 VM 內，可能導致 VM 內操作基於舊版檔案內容；官方尚未回應
 - ✅ **已修復**（2026-08-17 官方關閉）｜**功能請求：Claude Desktop App 遠端控制 Claude Code session（GitHub issue #29006，累積 36 則留言、158 個讚，首見 2026-07-12）**：官方答遠端控制已可用，在「設定 > Claude Code > 預設啟用遠端控制」打開。
 - ✅ **已修復**（2026-08-19 官方關閉）｜**既有 session 中 `/remote-control`（`/rc`）未被識別為內建指令（GitHub issue #28322，2026-07-13 回報）**：官方答 v2.1.76 修好「Unknown skill」、v2.1.206 起 `/remote-control` 一律解析得到。

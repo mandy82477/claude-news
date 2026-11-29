@@ -31,11 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-27
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 
-> **最新動態**（2026-11-27）
-> - **JERA 洽談在自家發電廠旁為 Anthropic 等 AI 業者建資料中心**，規模與時程未見報導（Nikkei Asia）
+> **最新動態**（2026-11-29）
+> - **S-1 具體數字：SpaceX 算力合約上限最高 $120.5 億美元**，較先前概數 $120 億更精確（媒體引 S-1）
 
 ---
 
@@ -68,7 +68,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 | Blackstone | 晶片融資，兩位數殖利率；併入銀行團 $630 億 Broadcom 晶片融資方案（10-26 更新），殖利率仍未見 | 規模已確認，利率條款未載 | 目前無可見後果。下一個觸發點：利率與條款公開 |
 | EverWind（加拿大新斯科舍省） | 資料中心供電給 Claude；規模、金額、時程未見（10-16） | 計畫報導，簽署未載 | 目前無可見後果。下一個觸發點：規模與上線時程 |
 | Samsung Foundry | 代工 Anthropic 設計 AI ASIC，2 奈米；金額、產能未見（10-07） | 較 07 月洽談階段具體化，簽約未載 | 目前無可見後果（未見 Claude 改在該晶片上服務的時程） |
-| SpaceX | 每月 $12.5 億運算容量（媒體稱，Anthropic 發言人向 Business Insider 證實；官方 [05-06 公告](https://www.anthropic.com/news/higher-limits-spacex) 載 Colossus 1 全部容量，逾 300MW、22 萬顆 GPU；10-31 查證） | 官方已證實合作與 Colossus 1 範圍；月費與期限為媒體稱 | 已見後果：05-06 官方隨 Colossus 1 容量提高用量上限。下一個觸發點：月費與期限的官方說法 |
+| SpaceX | 每月 $12.5 億運算容量（媒體稱）；S-1 揭露合約上限最高 $120.5 億美元（11-29，媒體引 S-1）；官方 [05-06 公告](https://www.anthropic.com/news/higher-limits-spacex) 載 Colossus 1 全部容量，逾 300MW、22 萬顆 GPU（10-31 查證） | 官方 S-1 揭露合約上限；月費與期限仍為媒體稱 | 已見後果：05-06 官方隨 Colossus 1 容量提高用量上限。下一個觸發點：月費與期限的官方說法 |
 | Broadcom | 貸款租賃晶片：最高 $420 億（10-01）；華爾街銀行＋Blackstone 安排 $630 億融資（10-26，較 10-02 的 $600 億更新） | 規模已確認，條款未見 | 目前無可見後果。下一個觸發點：條款或交付時程 |
 | Akamai | $116 億 7 年 CPU 算力，另有報導稱 $120 億（09-25） | 已簽，含認股權證約 770 萬股 | 目前無可見後果 |
 | Fluidstack | $500 億算力建置案，結構與時程未見（09-07） | 報導稱主導建置，簽署未載（僅標題） | 目前無可見後果 |
@@ -86,6 +86,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - Nscale 兩筆：官方 Nscale S-1/A（2026-11-12，2026-11-22 查證）；第二筆 CNBC、Reuters、Bloomberg（2026-10-20）；第一筆 Forbes、Financial Times（2026-08-28）。
 - Blackstone：Financial Times、Yahoo Finance（2026-10-17）；Reuters（630 億美元銀行＋Blackstone 聯合融資，2026-10-26）。EverWind：Global News、CBC（2026-10-16）。Samsung Foundry：TechPowerUp（2026-10-07）。
 - SpaceX：Barchart.com（2026-10-03）、Hacker News 轉 WSJ（2026-10-10）；WSJ 稱由共同創辦人 Tom Brown 透過共和黨人脈牽線（單一媒體說法，未獲第二家佐證；交易本身已獲 Anthropic 官方公告證實，2026-10-31 查）。
+- SpaceX（合約上限）：Google News/BASENOR（2026-11-29，引 S-1，最高 $120.5 億美元）。
 - Broadcom：Reuters 獨家引文件（2026-10-01）、Yahoo Finance、qz.com（2026-10-02）。
 - Akamai：Bloomberg、WSJ、IBD、Reddit（2026-09-25）。Fluidstack：AI Magazine（2026-09-07）。Lambda／Hut 8：多家媒體（2026-09-01／09-07）；24/7 Wall St. 質疑循環融資（09-02，評論）。
 - Volta：TechCrunch、The Telegraph（2026-08-04）。Riot Platforms：多家媒體（2026-08-11）。TeraWulf：WSJ、CNBC（2026-07-06）。AMD：Reuters、WSJ（2026-07-22）。
