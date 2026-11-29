@@ -12,7 +12,7 @@ days_since_news: 0
 parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 130
 attribution_count: 856
 attribution_last: "2026-11-26"
@@ -36,6 +36,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後新聞更新：** 2026-11-29
 
 > **最新動態**（2026-11-29）
+> - **Claude Ship**：三個 PR agent 的開通條件、計費與「Approvals 可能讓 PR 沒人看就合併」的風險已依官方文件寫明，詳見 [[entities/claude-code-features|功能用法]]。
 > - **已知問題**：新增 GitHub 官方 remote MCP OAuth 連線失敗、Bun v1.3.5 於 Windows 崩潰兩則；Cowork（Windows）Plan9 掛載失敗互動數增至 122 留言，詳見 [[entities/claude-code-known-issues|已知問題]]。
 > - **功能**：桌面版文件新增管理設定套用範圍、新 session 預設模型、SSH host allowlist 範圍說明，詳見 [[entities/claude-code-features|功能用法]]。
 

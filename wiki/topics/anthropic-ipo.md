@@ -81,7 +81,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 - **鎖定期**：一般既有股東最長 180 天；共同創辦人與發行前持股逾 0.5%（完全稀釋）者最長 365 天，自招股書日期起算（[S-1/A 第 2 次修訂](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)，2026-11-15 查 EDGAR）。到期日待最終招股書日期確定後換算。
 - **首份財報日期**：待公布。
 - **超額配售（greenshoe）行使**：已完成，全額行使，見上方「定價與首日結果」。
-- **股價相對 $83**：11-20 ANT 跌 9%，只比發行價高幾美元（[NBC](https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394)，11-20）；一手收盤價未取得，不用推算值。
+- **股價相對 $83**：11-24 首次跌破發行價（[Reuters](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)）；11-25 一度跌到 74 美元（[Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5)）；11-27 收復 83 美元（[Coinpaper](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjNzal9RMjVmcjNsZV9US214MmdJNExvdnlsSW9sQmhOTFU5LU9HWEdqdGxBeWI1M2RjNElfQ055TTZHVkt3QktkcE9jNlJ0ak9pR2VLNGRNNnVUdVpJWTNlcElPNFE2R2JERmpQWjJtU1VkaWpiY1lVSy15dUdpQnM0bVFoMkVZdGNCRUdpS3E0ODVGSlE?oc=5)；Yahoo Finance、IBD 標題同指站回發行價之上）。各日收盤價沒有一手來源，不寫數字；11-20 的「跌 9%」見上方首日結果表。
 - **同步私募**：七家公司買 313,253,007 股 N 類、約 $260 億，與公開發行同價 $83（[官方](https://www.anthropic.com/news/ipo-close)，11-20）。
 - **信評**：待公布；上市前僅有 FT 引 Blackstone 的 BB 級預期（見 [[#S-1 揭露了什麼]]），評等機構未公開評等。WSJ（2026-11-23）稱華爾街分析師預期公司約 $9,000 億資本支出承諾將使舉債評等落在垂圾級而非投資級，與 BB 級預期方向一致，仍非正式評等。
 - **指數納入**：待公布。

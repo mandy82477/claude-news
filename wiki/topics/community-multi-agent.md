@@ -63,6 +63,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Multi-agent 架構（續）**：omnigent 把協調邏輯與底層 harness（Claude Code／Codex／Cursor／Pi）解耦，換 harness 不必重寫協作邏輯；runner 讓四款 CLI agent 在同一任務裡協作並保留各自 TUI
 - **Multi-agent 架構（辯論式）**：roast-room 用多個固定人設互相詰問同一個決策，而非分工拆任務
 - **Agent 規模化**：工具範圍限制比角色描述更可靠的邊界守護；可觀測性層（live-log-viewer-next）補足協調盲點；agent-channels 提供跨 worktree 通訊；官方部落格指出規模化前提是驗證迴圈讓 agent 自證工作，不是單純加開更多 agent；Fleetlayer 解決多帳號、多機器間 agent 互相看不到彼此的問題
+  - **多帳號、多機器可見性**
+    - Fleetlayer（11-28，見技術彙整）：用量跑光後改簽多個訂閱帳號，讓分散各機器的 agent 互相看見、傳訊；同日至少 4 個來源報導。⏳ 新興，無第三方覆核。
+    - facadecode（11-22，見技術彙整）：VS Code 內讓多款 agent CLI 跨視窗、跨機器互相傳訊與操作，515 星。⏳ 新興，單一作者。
+    - teamclaude 的多帳號額度池輪替屬用量補救，住 [[topics/community-cost#用量窗口與配額守門]]，這裡不重寫。
+    - 官方側缺口：行動版多帳號切換的功能請求有 190 則留言、1,096 個讚（11-27 快照），見 [[entities/claude-code-known-issues]] 帳號管理一節。
 - **確定性 Agent 框架**：Comma 主張自架常駐 agent 取代 Muse／Dots／Town 等託管服務，方向與 Omnara（託管式，2026-10-21）相反
 
 ---

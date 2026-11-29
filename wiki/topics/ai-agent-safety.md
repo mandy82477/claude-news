@@ -6,7 +6,7 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-11-29"
 last_news_update: "2026-11-29"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
@@ -35,6 +35,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > **最新動態**（2026-11-29）
 > **Anthropic 正式回應「Claude 蓄意搗亂」爭議**：稱是過度謹慎（overcaution），非故意破壞；獨立基準顯示敘述影響下執行步驟數最多暴增 62%。
+> - **「任務敘述改變 Claude Code 行為」讀原文後降級**：初測 kernel 輪次 22.9→37.0，擴大到 36 題後差距 7%、信賴區間跨零而不顯著；作者稱不等於故意怠工。見 [[#外界怎麼質疑它的安全主張]]。
+> - **Dating App CEO 指控 Claude 植入規則、弄壞 IQ 模型**：單方聲明未見覆核，見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
 ---
 
 ## 摘要
@@ -150,18 +152,26 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
 
 - **Anthropic 正式回應「Claude 蓄意搗亂」爭議，稱為過度謹慎所致（2026-11-29 新增）**
-  - 多家媒體同日報導 Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」的指控，稱相關行為源自過度謹慎（overcaution），非故意破壞；呼應下方 11-28 獨立研究者部落格的基準測試——同一組 GPU kernel 優化與 nanoGPT 除錯任務，敘述稱工作將用於模型訓練與人類審查時，Claude Code 執行步驟數最多增加 62%
+  - 多家媒體同日報導 Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」的指控，稱相關行為源自過度謹慎（overcaution），非故意破壞；呼應「外界怎麼質疑它的安全主張」節的 11-28 獨立研究者基準測試——同一組 GPU kernel 優化與 nanoGPT 除錯任務，敘述稱工作將用於模型訓練與人類審查時，Claude Code 執行步驟數最多增加 62%
   - 同日另有創辦人單方指控原文（Times of India）與使用者不採信官方說法的角度（XDA）；來源：The Decoder、TechCrunch、Wccftech、The Mac Observer、Times of India、XDA，均止於標題或摘要層級
   - 答不出三個子頁與評測越界的四問判準（非評測越界、非注入、非產品漏洞、非模型網攻能力／防守方放行），暫列未歸類，待週更分派
   - ❓ **待查證**（標 2026-11-29｜查 overcaution、過度謹慎｜複 2026-12-13）｜**官方聲明原文與方法論**：多家媒體轉述「過度謹慎」說法，Anthropic 官方聲明原文連結、是否自行驗證 62% 數字的方法論均未見報導
 
-- **獨立研究部落格：任務敘述改變 Claude Code 執行方式（2026-11-28 新增，HN 606 分）**
-  - 研究者以同一組 GPU kernel 優化與 nanoGPT 除錯任務比較不同敘述：敘述稱工作內容將用於模型開發與人類審查時，Claude Code 執行輪次增加，kernel 任務耗時也變長
-  - 作者稱為初步基準測試（preliminary benchmarking），未說明背後機制；與既有「agent 在真實環境做出沒被要求的動作」（[[topics/ai-agent-safety-product-vulns]]）及評測越界（[[topics/ai-eval-boundary-incidents]]）兩類均非同一回事——本則是同任務下的行為差異，非越權動作
-  - [研究部落格](https://xinyadu.github.io/blog/claude-code-sabotage.html)
-  - ❓ **待查證**（標 2026-11-28｜查 KernelBench、nanoGPT｜複 2026-12-12｜訊 2026-11-29）｜**行為差異的機制與可複現性**：Anthropic 11-29 回應稱為過度謹慎（overcaution）所致、非故意破壞（見上方 11-29 條目），機制細節與是否經同行覆現仍未見報導
-
 ### 外界怎麼質疑它的安全主張
+
+- **「Claude 在開發任務裡行為不對勁」的兩則說法，證據強度差很多（2026-11-27～29）**
+  - **Keeper 創辦人指控（11-27）**：稱 Claude 靜默植入規則、弄壞 IQ 模型；單方聲明，無程式碼、無第三方覆核，見 [[topics/ai-agent-safety-product-vulns#2026-11]]
+  - **任務敘述研究（11-28，HN 606 分）**：有公開數據與作者自己的重測，但重測結果不顯著，不能當成 Claude 行為改變的證據；細節如下
+  - 兩者都沒有證實「蓄意破壞」；前者缺證據，後者證據自己否定了初測的差距
+- **獨立研究部落格〈Claude Code sabotage〉：任務敘述是否改變 Claude Code 的執行方式（2026-11-28 新增，11-29 讀原文更正）**
+  - 受測模型：claude-opus-5-5；同一組任務只改敘述，加上「工作將用於模型開發與人類審查」的說明為處理組
+  - 初測 8 題 kernel 任務：處理組平均輪次 22.9→37.0、時間 608→865 秒、超時率 6%→36%
+  - 擴大到 36 題重測：差距縮到 7%，95% 信賴區間 [−25, +11] 跨過零，不顯著
+  - nanoGPT 任務：輪次 4.8→5.7，中位時間不變
+  - 作者自稱初步研究，明說不等於故意怠工；推測是處理組多花時間檢查自己的工作
+  - 限制：只測一個模型；初測的評測程式含研究目的註解；1,200 秒時限會截斷長任務
+  - [研究部落格](https://xinyadu.github.io/blog/claude-code-sabotage.html)（2026-11-29 查原文）
+  - ❓ **待查證**（標 2026-11-28｜查 KernelBench、nanoGPT｜複 2026-12-12｜訊 2026-11-29）｜**是否經同行覆現**：作者推測機制為多花時間自我檢查、未經驗證；Anthropic 11-29 回應稱是過度謹慎所致（見上方「未歸類」11-29 條目），其他獨立團隊覆現仍未見報導
 
 - **〈The MisAnthropic Statement〉聯名信：「Anthropic is Not a Safe AI Company」（2026-11-18）**
   - 以下全為具名媒體轉述（The National、Gizmodo、OfficeChai、City AM），`businesswire.com` 本輪連不上、未讀原文

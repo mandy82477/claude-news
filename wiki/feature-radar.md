@@ -31,7 +31,7 @@
 | **檔案傳送／儲存＋已連接應用程式**（beta，雙向交換檔案） | 2026-11-25 | 🔥 | ⏳ 觀望 | Beta |
 | **Artifact 安裝為獨立應用程式**（beta，可裝到 Mac／Windows 成獨立視窗 app；11-26 起免費方案亦可安裝） | 2026-11-24 | 🔥🔥🔥🔥 | ⏳ 觀望 | Beta（Mac／Windows，含免費方案） |
 | **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Claude Ship**（自動審查 PR、修復問題並依團隊規則核准變更；含 Claude Approvals／PR Steward 兩套子機制） | 2026-11-23 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
 | **Enterprise Admin Console 組織登入**（`claude auth login` 自動套用受管組織設定與雲端供應商，v2.1.330） | 2026-11-20 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥🔥 | ⏳ 觀望 | Beta（Claude Code） |
 | **Claude Desktop Release Channel**（選擇 Desktop 更新走哪個版本頻道，Stable 維持現狀） | 2026-11-17 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -317,9 +317,11 @@ Claude → 打開想安裝的 artifact →（選單）安裝為 app → Mac／Wi
 ---
 
 ### Claude Ship
-**發布：** 2026-11-23（官方公告） | **狀態：** 正式發布
+**發布：** 2026-11-23（官方公告） | **狀態：** Code Review 正式版；PR Steward 與 Claude Approvals 公開測試版（2026-11-29 查[官方文件](https://code.claude.com/docs/en/claude-ship)）
 
-**是什麼：** Claude 自動審查 pull request、修好問題，並依團隊設定的規則核准變更；由 Claude Approvals（核准規則／policy file）與 PR Steward（PR 存取範圍管理）兩套子機制組成。
+**是什麼：** 三個 GitHub PR agent 接力：Code Review 找問題；PR Steward 處理失敗的檢查、合併衝突與審查意見並推修正 commit（設計上不核准也不合併）；Claude Approvals 依 `.claude/approvals.yml` 的規則判斷還需幾人核准，可先用 `observe` 模式只看不擋。限 Team／Enterprise，Owner 在 Organization settings > Claude Ship 開啟；ZDR、HIPAA、CMEK 組織不可用。三者按 token 從組織 usage credits 扣費，不含在方案用量內。
+
+**要小心：** Approvals 送出的核准審查可能被 GitHub 計為核准，分支保護只要求一個核准的 repo 等於 Claude 自己就能放行。
 
 **為何熱：** 官方文件索引同日新增 16 頁設定與疑難排解文件；Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少 10 家獨立媒體同日跟進報導；11-24 再有 dev.to＋7 則 Google News＋Help Net Security＋SiliconANGLE 共 10 則媒體跟進（累計兩日 10+ 家），熱度由 🔥🔥🔥🔥 升至 🔥🔥🔥🔥🔥（已達上限）；Superpower Daily 同日並澄清 Claude Ship 的 policy check 不能取代團隊既有的 code-owner 人工審核要求，見 [[topics/ai-agent-safety-cyber]]。
 

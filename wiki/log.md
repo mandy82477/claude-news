@@ -9838,3 +9838,30 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 主編查證：商業記者同步自查 ⚠️ 的「Claude Code 週用量促銷」官方頁 Table of contents「October 30, 2026」異動，主編以 WebFetch 查證官方頁原文——該日期僅為頁面更新時間戳記，無新促銷期間或規則異動，既有頁面內容（5/13–9/13 促銷、9/14 起永久 +25%）不變，不動 entities/pricing.md
 - devpractice 沉澱：今日有「開發實務.md」包（1 則：桌面版 SSH 排查文件），判斷不屬 coding-workflow-guide 任一流程階段未寫入，改以同步自查轉知功能記者（見上 open H-c81069）；盤點全庫新增行後本日無新候選（10 頁逐行核對僅 frontmatter 計數欄位變動，skill-interest-watch.md 排行榜無進榜/取代）；基準線 d96b38f → ec6b55d
 - market 判讀：本日無訊號（已檢視 50 則：模型 3、功能 8、商業 8、安全政策 9、社群 18、人物 4；最接近門檻者 BASENOR SpaceX 數字已記錄在案，非新資訊）
+## 2026-11-29 週度延伸回顧
+
+- 延伸（執行 7 項）：
+  - [功能／必做] [[entities/claude-code-features]] Claude Ship 節依官方文件重寫：三個 PR agent（Code Review 正式版；PR Steward、Claude Approvals 公開測試版）、限 Team／Enterprise、ZDR／HIPAA／CMEK 不可用、按 token 從 usage credits 扣、Approvals 核准可能讓 PR 無人審即合併。原頁把 Approvals 與 Steward 寫成「兩套子機制」、主編同輪更正 [[feature-radar]] 該列狀態（原標「正式發布」）與「PR Steward＝存取範圍管理」的錯誤
+  - [商業／必做] [[entities/pricing]] 加 Claude Ship 計費一條（[[entities/pricing-history]] 補 11-23）；[[topics/anthropic-ipo]]「股價相對 $83」更新到 11-24 跌破、11-25 一度 74 美元、11-27 收復（收盤價無一手來源，不寫數字）
+  - [安全政策／必做] [[topics/ai-agent-safety]] 11-28「改任務說明就多跑幾輪」補上主編讀原文的重測結果（36 題重測差距 7%、信賴區間跨零、不顯著），語氣由風險警示降為研究紀錄，與 Keeper CEO 指控並列並標證據強度；主編同輪更正 [[topics/community-tech-discussions]] 兩處只寫初測數字的段落
+  - [安全政策] [[topics/ai-agent-safety-cyber]] 11-24～11-26 三則官方逃逸測量（Siren／蜜罐／1,700 個陷阱）收成子區塊，加已知／未知對照
+  - [社群] [[topics/community-multi-agent]] 加「多帳號、多機器可見性」子區塊（Fleetlayer、facadecode、teamclaude 指路、行動版多帳號請求 1,096 讚）；[[topics/community-cost]] 加 Max 額度異常的上游指路
+  - [模型] [[entities/fable-5]]「最適合／不適合」兩列由「待補」改寫成目前有哪些回報、缺什麼（11-28 lint 交代）
+- 判定不做（6 項，理由）：
+  - [功能] Claude Ship 獨立頁——目前只有官方文件與媒體轉述，沒有社群實測；功能頁一節已足
+  - [模型] claude-research-results「聲稱 vs 可複驗材料」對照——頁內散文已區分，本週剛更新，等聲稱數再增加再做表
+  - [人物] Daniela Amodei 擴頁、Dario「AI 自主權論戰」子區塊、賣股另建區——記者自判維持：只有標題、無原話
+  - [安全政策] 假冒下載頁列首調整——單一來源、互動 0
+  - [社群] `#59248` 保留清理的社群做法——還沒有社群備份工具或貼文，事實住功能頁
+  - [讀者筆記] L35 維持 ⏳——功能與開發實務原料都沒有有名字、有規格的記憶格式提案
+  - 懸置「改說法多跑幾輪的同行覆現」維持 ❓——記者縮窄題目為「是否經第二團隊重現」，問題仍成立
+- 聚焦校準：11 月已於 11-01 執行，本次跳過
+- 本機補跑（`/weekly` 步驟 0）：
+  - 5b 跨家榜單週更：12 榜全取得。前三名幾乎未動；WebDev Fable 5.2 與 Opus 5.5 差距縮到 2 分；TTS 榜頁改名 Provider Voice Arena 後由 Qwen-Audio-3.1-TTS-Plus 居首，疑換計分版本，記入註記；改圖榜第一名信賴區間與第二名重疊
+  - lint 本機承接 12 項處置：
+    - 做：[[topics/recursive-self-improvement]] 拆出 [[topics/rsi-company-disclosures]]、[[topics/rsi-warnings-reactions]]（兩群皆過子故事三題；母頁 606 → 97 行）——記者為過讀者語言閘把引號內「我們判定已達到這個門檻」改寫，主編還原並把白名單改指新頁；registry 5c 配對 name 改為探測式；sweeps 5i 補 cyber 網攻表 25 列滿載條款、5g 與 log 格式加「宣告新鮮度豁免」；`check_log_handoffs.py` 以 `###` 檢查點標題為區段邊界；`lint_health.py` 月度步驟只計每月首輪、6i 列為「零命中即健康」不再警示；6d 刪節評估改每輪只問最舊 10 節；opus-4-7 那筆本機補讀 arXiv（仍 v2，結論不變）；fable-5 兩列由模型記者補；H-101056 雲端已結
+    - 不做：`.claude/reporter-rules/features/pages.md` 6h 規則蒸餾——該檔在另一個 session 的宣告範圍內，避免撞檔；636 組 coupling hint 維持 warn-only
+  - 5c：今日逾期 8 筆皆為今日剛到期，雲端 11-28 已清零 44 筆，留給 12-05 lint
+  - workaround 逾期 5 列（官方頁監看的已知取捨）全部移入已收斂：state 檔三個月 313 → 341 → 186 KB 未成長，其餘四項是設計時寫明不修的取捨，回頭條件有看守
+  - 開放迴路掃描（`open_loops.py`，收尾時）：見本次 `/weekly` 回報
+- 需使用者端設定：Reddit API 憑證（選配）、GitHub token（選配）、雲端 routine 多 repo session hook 未載入（建議移除 `anthropics/claude-code` 這個 source）

@@ -78,6 +78,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 中轉與 gateway 比價 | 換便宜管道或多帳號 | Folkbench、OmniRoute、teamclaude | ⏳ 星數待證 |
 | 成本拆解實測 | 找出額度被誰吃掉 | aidiveyt | ⏳ 單一樣本 |
 
+這張表的補救做法之所以存在，是因為上游額度異常沒有官方解：Max 方案額度異常本週 #16157 等 4 則 issue 同步升溫（最高 1,501 則留言，11-26 快照）；事實與最新互動數住 [[entities/pricing-incidents]]，issue 清單見 [[entities/claude-code-known-issues]]。
+
 - **事前攔截 hook**：[[topics/community-cost#rbartoli/agent-usage-guard：Claude Code hook 防用量窗口被幾分鐘內燒完（2026-10-23）|agent-usage-guard]] 在快取過期、內容過大時提示先壓縮，用量逾 80% 時擋下新子 agent；單次爆量 365 降到 27 是作者 75 天自述。
 - **選單列與儀表板**
   - [[topics/community-cost#Nanako0129/syrtis：macOS 選單列原生 Swift 用量監控，本地追蹤 25 種以上 agent（2026-10-24）|syrtis]]（10-24）
@@ -92,6 +94,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - [[topics/community-cost#Folkbench/folkbench：評測各家 AI API 中轉站可用率、延遲與價格並支援一鍵切換（2026-10-18）|Folkbench]] 量中轉站可用率與價格
   - [[topics/community-cost#cheaper-inference/OmniRoute：單一端點整合 375 家供應商、1,400+ 模型的免費 AI gateway，配額感知備援＋壓縮省 token（2026-10-22）|OmniRoute]] 的 79,703 星異常高，不當採用證據。
   - [[topics/community-cost#KarpelesLab/teamclaude：多帳號代理集中 Claude Max、Codex、API key 帳號池，額度用完自動輪替（2026-11-16）|teamclaude]] 多帳號額度池自動輪替
+  - 多帳號下 agent 互相看不到彼此的可見性問題，見 [[topics/community-multi-agent]]「多帳號、多機器可見性」
 - **成本拆解實測**
   - [[topics/community-cost#aidiveyt：逐 session 拆帳一個月用量，量出 subagent 佔全部 token 48.1%、寫了 64% 的輸出（2026-10-08）|aidiveyt]] 一個月 455 個 session 拆帳，subagent 佔 48.1%
   - [[topics/community-tech-patterns-archive#MCP Server 設計對每輪對話隱藏 token 成本的實測比較（2026-07-21）|MCP 隱藏成本]]：單一作者實測各設計每輪注入的 token

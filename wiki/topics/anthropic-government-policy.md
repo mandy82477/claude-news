@@ -116,7 +116,7 @@ S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表�
 - **五角大廈供應鏈風險黑名單**：Rita F. Lin 一案 08-28 裁定違法，09-25 D.C. 巡迴上訴法院推翻一審、維持黑名單認定；09-11 另傳國防部計畫十月前遷出全部機密 AI 工作負載，詳見「## 三個戰場」🪖 軍事合約段落。
 - **國會立法壓力**：Sanders 與 Casar 09-03 提出 Ban Artificial Superintelligence Act，違者最高 20 年徒刑，狀態為提案未進委員會；細節見「## 時序」09-05（Decrypt、IBTimes、TechTimes 09-04）。
   - 09-10 Reuters 報導國會議員在 Anthropic 研究員相繼發出 AI 風險警告後，呼籲盡速制定新規；具體議員身分、法案內容均僅標題可用，暫不逕自合併為同一延伸
-  - 09-11 qz.com 報導跨黨派議員延續同一呼籲；同日 CNBC 報導川普公開淡化 AI 滅絕風險，逾十餘位 OpenAI／Anthropic 內部人士連署籲放緩；研究員警告本身的人物面見 [[topics/recursive-self-improvement]]
+  - 09-11 qz.com 報導跨黨派議員延續同一呼籲；同日 CNBC 報導川普公開淡化 AI 滅絕風險，逾十餘位 OpenAI／Anthropic 內部人士連署籲放緩；研究員警告本身的人物面見 [[topics/rsi-warnings-reactions]]
 - **Anthropic 自提 AI 安全法案遊說國會**（10-16 起）：要點、門檻、外界反彈與已知／未知彙整於下方 [[topics/anthropic-government-policy#Anthropic 自提 AI 安全法案]]；暫不入「## 現在有哪幾條線在動」表，答不出下一個時點。
 - **中國線**：08-31 官方表態不滿、設條件；09-02 官媒指控雙重標準，並陳不合併。併入阿里巴巴蒸餾指控（滿 90 天為 2026-11-08）與 Moonshot 蒸餾指控。08-13 後見「## 時序」；07-11 前見 [[topics/safety-china-trust-dispute]]。
 - **09-11 中國線新增**：Anthropic 威脅情報報告指控中國 AI 實驗室非法蒸餾，稱 Moonshot 暗中導流用戶請求至 Claude；與 07-22 指控不同（挪用非訓練），實驗室名單未見報導。**2026-09-26 查證**：Moonshot 否認、稱將提告已報警；商務部稱美方指控無據（[BeInCrypto](https://beincrypto.com/kimi-k3-moonshot-police-report-distillation/)）。
@@ -362,7 +362,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 | 2026-10-06 | 🏢 | OpenAI、Anthropic 向澳洲政府表態支持強制性 AI 資安漏洞揭露法規（Reuters／Quartz） | 延續既有澳洲監管互動（07-13 著作權遊說、10-01 opt-out），首見資安漏洞揭露法規立場，僅標題可用；同日另否認 agent 入侵澳洲政府網站，詳見 [[topics/ai-agent-safety]] |
 | 2026-10-05 | 🏛️ | BBC：五角大廈證實列入黑名單後已停用 Anthropic AI 工具 | 與 09-26 DefenseScoop 查證約 90% 已遷出同方向；具體時間點、是否達 100% 均未見報導，僅標題可用，詳見「## 現在有哪幾條線在動」第 4 列、「## 三個戰場」🪖 軍事合約段落 |
 | 2026-10-05 | 🌐 | AWS ML Blog：Opus 5.5、Sonnet 5.5 在 Bedrock GovCloud（US）持 FedRAMP Class D；Sonnet 5 另持 DoD IL4／IL5（已查證 2026-10-07） | 授權≠採購：IL4／IL5 資格仍有效，與同日 BBC 稱國防部已停用並存；詳見「## 三個戰場」🪖 軍事合約段落 |
-| 2026-10-05 | 🏛️ | 紐約市 AI 安全聽證會，Google、Meta、OpenAI、Anthropic 出席作證（NY Post／axios／Fox News／qz.com） | Coxon 重申警告「極度魯莽」；共和黨參議員批評說法見 [[topics/recursive-self-improvement]] 懸置標記；未入下表，詳見 [[topics/recursive-self-improvement]] |
+| 2026-10-05 | 🏛️ | 紐約市 AI 安全聽證會，Google、Meta、OpenAI、Anthropic 出席作證（NY Post／axios／Fox News／qz.com） | Coxon 重申警告「極度魯莽」；共和黨參議員批評說法見 [[topics/rsi-warnings-reactions]] 懸置標記；未入下表，詳見 [[topics/rsi-warnings-reactions]] |
 | 2026-10-04 | 🌐 | DW（經 Hacker News）：Anthropic 09 月威脅情報報告案例補充——俄羅斯特工疑似在中非共和國班基利用 Claude 散布親俄不實資訊 | 延續 09-11 威脅情報報告「影響行動」危害領域，首見具體國家案例；監控反對派政治人物等細節均未見完整報導，詳見「## 時序」09-11 |
 | 2026-10-04 | 🌐 | 조선일보（經 Google News）：中國境內存在規避封鎖使用 Claude 的黑市交易 | 延續 08-13 VPN 繞過、08-23 灰色市場轉售 API token 報導，第三則第三方媒體確認；具體交易形式、規模與是否為同一市場均未見報導，詳見「## 現在有哪幾條線在動」第 1 列、「三個戰場」出口管制段落 |
 | 2026-10-02 | 🏢 | 南華早報：Anthropic 近期收緊 VPN 存取限制，部分香港用戶原可用連線方式受影響（經 Google News） | 延續既有「香港與中國大陸不在許可存取區」線，首見 VPN 存取面的收緊動作；具體技術手段與收緊範圍均未見報導，僅標題可用，詳見「## 現在有哪幾條線在動」第 1 列、「## 政府動作對你的產品做了什麼」第 1 項 |
@@ -404,7 +404,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 | 2026-09-11 | 🏛️ | NYT／BBC／AP／CBS／NBC 等多家媒體：Anthropic 稱已阻止政府背景帳號利用 Claude 從事可能導向生物武器開發的工作 | 同一份威脅情報報告揭露案例，具體國家與技術細節未見報導 |
 | 2026-09-11 | 🌐 | SecurityWeek／The Record：俄羅斯關聯駭客被曝利用 Claude 自動化調整惡意軟體以規避防毒偵測，並用於駭客行動 | 屬同一份威脅情報報告揭露案例 |
 | 2026-09-11 | 🏛️ | qz.com／CNBC／Bloomberg：Anthropic 指控中國 AI 實驗室進行非法蒸餾攻擊，稱 Moonshot 曾暗中將用戶請求導向 Claude 處理 | 延續既有蒸餾指控線，見「## 現在有哪幾條線在動」中國線最後動態 |
-| 2026-09-11 | 🏛️ | qz.com／CNBC：跨黨派議員在 Anthropic 研究員病毒式滅絕警告後推動 AI 監管新規；川普公開淡化 AI 滅絕風險說法，逾十餘位 OpenAI／Anthropic 內部人士連署籲放緩 | 國會立法壓力線最後動態更新至 09-11，人物面見 [[topics/recursive-self-improvement]] |
+| 2026-09-11 | 🏛️ | qz.com／CNBC：跨黨派議員在 Anthropic 研究員病毒式滅絕警告後推動 AI 監管新規；川普公開淡化 AI 滅絕風險說法，逾十餘位 OpenAI／Anthropic 內部人士連署籲放緩 | 國會立法壓力線最後動態更新至 09-11，人物面見 [[topics/rsi-warnings-reactions]] |
 | 2026-09-10 | 🏢 | FedScoop：Teresa Carlson 證實 Fable 5.1 已導入 FedRAMP High 認證的 Claude for Government | 已查證（2026-09-26），缺合約金額；商業/採購角度見 [[topics/anthropic-business]] |
 | 2026-09-10 | 🏛️ | Reuters：國會議員在 Anthropic 研究員相繼發出 AI 風險警告後，呼籲盡速制定新的 AI 監管規則 | 僅標題可用，具體議員身分與法案內容未見報導；與既有「國會立法壓力」線並陳，暫不逕自合併 |
 | 2026-09-10 | 🌐 | The American Prospect 監控指控登上 Hacker News 今日最高分（297 分），揭露報導更完整內容 | 同一篇單一來源文章，非獨立佐證；新增細節見「## 時序」 |
@@ -667,7 +667,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 #### 2026-10-05
 - **[🏛️] BBC：五角大廈證實列入黑名單後已停用 Anthropic AI 工具**：與 09-26 DefenseScoop 查證約 90% 已遷出同方向，具體時間點與是否達 100% 均未見報導，僅標題可用，詳見「## 攻防紀錄」、「## 現在有哪幾條線在動」第 4 列
 - **[🌐] AWS ML Blog：Sonnet 5 在 GovCloud 持 FedRAMP Class D 加 DoD IL4／IL5**：授權是雲端合規資格，與同日 BBC 的國防部停用並存（已查證 2026-10-07），詳見「## 三個戰場」🪖 軍事合約段落
-- **[🏛️] 紐約市 AI 安全聽證會，Google、Meta、OpenAI、Anthropic 出席作證**：前研究員 Coxon 重申警告；共和黨參議員批評說法見 [[topics/recursive-self-improvement]] 懸置標記；詳見「## 攻防紀錄」、[[topics/recursive-self-improvement]]
+- **[🏛️] 紐約市 AI 安全聽證會，Google、Meta、OpenAI、Anthropic 出席作證**：前研究員 Coxon 重申警告；共和黨參議員批評說法見 [[topics/rsi-warnings-reactions]] 懸置標記；詳見「## 攻防紀錄」、[[topics/rsi-warnings-reactions]]
 
 #### 2026-10-04
 - **[🌐] DW（經 Hacker News）：Anthropic 09 月威脅情報報告案例補充——俄羅斯特工疑似在中非共和國班基利用 Claude 散布親俄不實資訊**：延續 09-11 威脅情報報告「影響行動」危害領域，首見具體國家案例，詳見「## 攻防紀錄」
@@ -744,7 +744,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 
 #### 2026-09-16
 - **[🌐] CNBC：質疑 Anthropic 與 OpenAI 自行提名 AI 風險評估機構的公信力**：延續 09-15 反壟斷豁免提案爭議，聚焦「自己提名評估自己」疑慮，具體人選未見報導，詳見「## 攻防紀錄」
-  - 兩天後 [[topics/recursive-self-improvement#技術彙整]] 09-18 CNBC 報導多位專家聯署要求真正獨立的評測機構，與本則互為因果
+  - 兩天後 [[topics/rsi-company-disclosures#技術彙整]] 09-18 CNBC 報導多位專家聯署要求真正獨立的評測機構，與本則互為因果
 
 #### 2026-09-15
 - **[🏢] Anthropic／OpenAI 提出 AI 安全反壟斷豁免提案，擬自行提名風險評估機構；Nvidia CEO 黃仁勳於 Dreamforce 公開反對，稱「完全沒必要」**：提案內容與豁免範圍僅標題可用；黃仁勳並與 Anthropic、OpenAI 執行長在 AI 安全整體立場上公開分歧，詳見「## 攻防紀錄」
@@ -764,7 +764,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 - **[🏛️] NYT／BBC／AP／CBS／NBC 等多家媒體：Anthropic 稱已阻止政府背景帳號利用 Claude 從事可能導向生物武器開發的工作**：同一份威脅情報報告揭露案例，具體國家與技術細節未見報導
 - **[🌐] SecurityWeek／The Record：俄羅斯關聯駭客被曝利用 Claude 自動化調整惡意軟體以規避防毒偵測**：並用於駭客行動，屬同一份威脅情報報告揭露案例
 - **[🏛️] qz.com／CNBC／Bloomberg：Anthropic 指控中國 AI 實驗室進行非法蒸餾攻擊，稱 Moonshot 曾暗中將用戶請求導向 Claude 處理**：與既有 07-22 蒸餾指控性質不同（挪用而非訓練），詳見「## 現在有哪幾條線在動」中國線
-- **[🏛️] qz.com／CNBC：跨黨派議員延續研究員滅絕警告後的監管呼籲；川普公開淡化 AI 滅絕風險說法，逾十餘位 OpenAI／Anthropic 內部人士連署籲放緩**：詳見「## 現在有哪幾條線在動」國會立法壓力列，人物面見 [[topics/recursive-self-improvement]] %% 未列入現況表：表滿載，2026-09-30 %%
+- **[🏛️] qz.com／CNBC：跨黨派議員延續研究員滅絕警告後的監管呼籲；川普公開淡化 AI 滅絕風險說法，逾十餘位 OpenAI／Anthropic 內部人士連署籲放緩**：詳見「## 現在有哪幾條線在動」國會立法壓力列，人物面見 [[topics/rsi-warnings-reactions]] %% 未列入現況表：表滿載，2026-09-30 %%
 
 #### 2026-09-10
 - **[🏢] FedScoop：Fable 5.1 已進 FedRAMP High 版 Claude for Government**：Teresa Carlson 證實，Desktop（含 Claude Code、Cowork）數週內轉正式，金額未揭露；採購角度見 [[topics/anthropic-business]]（查證 2026-09-26）
@@ -862,7 +862,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
   - 議員援引路透報導指 OpenAI 早期測試曾有監控系統被關閉，要求兩家於 **8 月 24 日**前公開更多資訊，並呼籲國會舉行**聽證會**（[CNBC](https://www.cnbc.com/2026/08/10/openai-anthropic-ai-hack-congress.html)、[The Hill](https://thehill.com/policy/technology/6022646-openai-anthropic-cybersecurity-incidents/)、[US News/Reuters](https://www.usnews.com/news/politics/articles/2026-08-10/us-house-democrats-press-anthropic-openai-about-rogue-ai-agents)）
 
 #### 2026-08-10
-- **[🏛️] Sanders 呼籲 OpenAI、Anthropic、Meta 暫停 AI 開發**：美國參議員 Bernie Sanders 公開呼籲 OpenAI、Anthropic、Meta 暫停 AI 開發，警告若不停止參議院可能介入，呼應其提出的 AI Data Center Moratorium Act；報導提及此舉呼應 Anthropic 6/4 自身呼籲業界協調暫停開發的「煞車踏板」立場（見 [[topics/recursive-self-improvement]]）。目前僅 cryptobriefing.com 單一媒體報導，無其他媒體或社群跟進佐證，暫列觀察（[cryptobriefing.com](https://cryptobriefing.com/sanders-urges-openai-anthropic-meta-to-pause-ai-development-amid-regulatory-push/)，2026-08-10 13:16 UTC）
+- **[🏛️] Sanders 呼籲 OpenAI、Anthropic、Meta 暫停 AI 開發**：美國參議員 Bernie Sanders 公開呼籲 OpenAI、Anthropic、Meta 暫停 AI 開發，警告若不停止參議院可能介入，呼應其提出的 AI Data Center Moratorium Act；報導提及此舉呼應 Anthropic 6/4 自身呼籲業界協調暫停開發的「煞車踏板」立場（見 [[topics/rsi-warnings-reactions]]）。目前僅 cryptobriefing.com 單一媒體報導，無其他媒體或社群跟進佐證，暫列觀察（[cryptobriefing.com](https://cryptobriefing.com/sanders-urges-openai-anthropic-meta-to-pause-ai-development-amid-regulatory-push/)，2026-08-10 13:16 UTC）
 - **[🌐] CounterPunch：評論性報導「Project Panama」書籍破壞性掃描與銷毀爭議**：CounterPunch 評論性報導 Anthropic 訓練資料取得方式中的「Project Panama」書籍掃描與銷毀作業。
   - 內容為既有 The Guardian（08-05）報導同一 Bartz v. Anthropic PBC 法院文件揭露事件的媒體跟進，未見超出既有記錄的新細節，僅作為訊號強度佐證。
   - **2026-09-20 查證：法律程序關聯已確認**——Project Panama 的內情由**北加州聯邦地院 Bartz v. Anthropic PBC** 一案的法院文件揭露，原告為作者 Andrea Bartz、Charles Graeber、Kirk Wallace Johnson。

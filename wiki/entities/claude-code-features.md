@@ -33,12 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-28
+**最後更新：** 2026-11-29
+**最後新聞更新：** 2026-11-29
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-11-28）
-> **桌面版文件**：新增伺服器管理設定與電腦 managed settings 套用範圍、新 session 預設模型設定、SSH host allowlist 範圍說明，詳見 [[entities/claude-code-features#桌面版文件時序|本頁桌面版文件時序]]。
+> **最新動態**（2026-11-29）
+> - **Claude Ship**：官方文件確認三個 PR agent，Approvals 與 PR Steward 為測試版，按 token 計費，Approvals 核准可能被 GitHub 計為核准，見 [[#Claude Ship：自動審查、修復與核准 PR]]。
+> - **桌面版文件**：11-28 新增伺服器管理設定、新 session 預設模型與 SSH host allowlist 說明，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
 
 ---
 
@@ -77,9 +78,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### Claude Ship：自動審查、修復與核准 PR
 
-**2026-11-23 官方發布**：Claude 自動審查 pull request、修好問題，並依團隊設定的規則核准變更；由 **Claude Approvals**（核准規則／policy file）與 **PR Steward**（PR 存取範圍管理）兩套子機制組成（[官方文件](https://code.claude.com/docs/en/claude-ship.md)）。
+**2026-11-23 官方發布**：Claude 自動審查 pull request、修好問題，並依團隊設定的規則核准變更；把三個 GitHub PR agent 收在一處（[官方文件](https://code.claude.com/docs/en/claude-ship)）。
 
-官方文件索引同日新增 16 頁設定與疑難排解文件，含 [Approvals classifiers](https://code.claude.com/docs/en/approvals-classifiers.md)、[GitHub rules](https://code.claude.com/docs/en/approvals-github-rules.md)、[policy file reference](https://code.claude.com/docs/en/approvals-policy.md)、[在 PR 上使用 Approvals](https://code.claude.com/docs/en/approvals-pull-requests.md)、Set up／Troubleshoot Claude Approvals、Set up／What can access／Troubleshoot PR Steward；具體設定步驟、核准範圍與風險控管僅標題可用，內文未載。
+**三個 PR agent**（查證日 2026-11-29，來源：[Claude Ship](https://code.claude.com/docs/en/claude-ship)、[Approvals](https://code.claude.com/docs/en/approvals)、[PR Steward](https://code.claude.com/docs/en/pr-steward)）
+- **Code Review**：找出 PR 裡的問題；正式版。
+- **PR Steward**：處理失敗檢查、合併衝突與審查意見並推修正 commit；公開測試版。設計上不核准也不合併，略過草稿、fork、bot 開的 PR。
+- **Claude Approvals**：依 `.claude/approvals.yml` 判斷還需幾人核准；公開測試版。檔內 `mode` 設 `observe` 只看不擋；只有設成 GitHub required check 才會擋合併。
+
+**開通與限制**（查證日 2026-11-29）
+- 限 Team／Enterprise；Owner 在 Organization settings > Claude Ship 開啟。
+- ZDR、HIPAA、CMEK 組織不可用；Approvals 在 FERPA 或 Access Transparency 設定下無法啟動。
+
+**計費與風險**（查證日 2026-11-29）
+- 三者按 token 從組織 usage credits 扣，不含在方案用量內；Approvals 的 observe 模式也計費。PR Steward 沒設上限前沒有自己的花費上限。計費總覽見 [[entities/pricing]]。
+- ⚠️ Approvals 送出的核准審查可能被 GitHub 計為核准；只要求一個核准的分支保護等於 Claude 自己就能放行。
+
+**指令**：Claude Code 裡對自己的 PR 下 `/ship`；另有 `/steward`。
+
+官方文件索引同日新增 16 頁設定與疑難排解文件，含 [Approvals classifiers](https://code.claude.com/docs/en/approvals-classifiers.md)、[GitHub rules](https://code.claude.com/docs/en/approvals-github-rules.md)、[policy file reference](https://code.claude.com/docs/en/approvals-policy.md)、[在 PR 上使用 Approvals](https://code.claude.com/docs/en/approvals-pull-requests.md)、Set up／Troubleshoot Claude Approvals、Set up／What can access／Troubleshoot PR Steward。
 
 桌面版文件同日新增對應能力：「Walk through in changes」可逐筆走過 diff 裡的每個發現；Auto-verify 預設開啟，可在 `.claude/launch.json` 加 `"autoVerify": false` 關閉（見 [[#桌面版文件時序]]）。
 
@@ -87,7 +103,7 @@ Build Flags 同日新增 `CLAUDE_CODE_DISABLE_SHIP`、`CLAUDE_CODE_DISABLE_DESKT
 
 Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少 10 家獨立媒體同日跟進報導。已回報 [[feature-radar]]。
 
-**11-24 增補**：Superpower Daily（僅標題，無法取得原文或官方佐證，僅供參考）稱 Claude 的政策檢查（policy check）不能取代人工 code owner 核准；Help Net Security、SiliconANGLE 等另有媒體同日跟進報導。熱度更新已回報 [[feature-radar]]。
+**11-24 增補**：Superpower Daily 標題稱 Claude 的政策檢查（policy check）不能取代人工 code owner 核准（僅標題）；Help Net Security、SiliconANGLE 等另有媒體同日跟進報導。熱度更新已回報 [[feature-radar]]。
 
 ### 桌面版功能地圖
 

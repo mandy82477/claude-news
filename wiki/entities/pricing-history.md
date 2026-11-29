@@ -47,6 +47,7 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 
 官方已確認、會改到帳單的，新的在上；每條的現行規則住母頁，這裡只記什麼時候變。⚠️＝不必你操作就會改到帳單。
 
+- **11-23｜Claude Ship 的 Code Review、PR Steward、Approvals 按 token 從組織 usage credits 扣** ⚠️：不含在 Team／Enterprise 方案用量內，Approvals observe 模式也計費，PR Steward 未設上限前無自己的花費上限。見 [[entities/pricing#當前生效的計費規則]]
 - **11-11｜usage credits 說明頁再改版：購買一律不可退款（含取消訂閱或刪除帳戶）**；官方頁字數 10,373→10,786，「Monthly API credits for Max, Ultra, and Team plans」段落被移除。見 [[entities/pricing#當前生效的計費規則]]
 - **11-10｜Plans & Pricing 頁新增 Claude Data／Sheets／Whiteboards（beta）段落、移除 Dashboards（beta）段落**：官方頁字數 23,768→23,984；歸屬方案與是否另計費未載，見 [[entities/pricing#我的方案現在有什麼]]
 - **11-09｜Fable 5.2 發布，牌價 $8/$40（降兩成），Fast mode 擴及 Fable 5.2，Batch 示範模型換代**：見 [[entities/pricing#模型 API 定價現況]]
