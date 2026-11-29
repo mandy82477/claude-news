@@ -358,11 +358,5 @@
     }
   ],
   "preview": "Morgan Stanley 領投 Anthropic 德州資料中心／校園計畫，規模達 150 億美元。",
-  "sedimentedToday": [
-    {
-      "id": "andrej-karpathy",
-      "name": "Andrej Karpathy",
-      "pageType": "entity"
-    }
-  ]
+  "sedimentedToday": []
 }

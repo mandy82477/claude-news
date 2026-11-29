@@ -518,11 +518,6 @@
       "pageType": "entity"
     },
     {
-      "id": "daniela-amodei",
-      "name": "Daniela Amodei",
-      "pageType": "entity"
-    },
-    {
       "id": "opus-5-5",
       "name": "Claude Opus 5.5",
       "pageType": "entity"
@@ -530,11 +525,6 @@
     {
       "id": "claude-code-experimental",
       "name": "Claude Code 實驗功能追蹤",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-integrations",
-      "name": "社群做法：MCP、plugin 與外部工具整合",
       "pageType": "topic"
     },
     {

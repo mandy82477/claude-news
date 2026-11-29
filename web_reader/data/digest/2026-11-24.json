@@ -446,11 +446,6 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
-      "pageType": "entity"
-    },
-    {
       "id": "satya-nadella",
       "name": "Satya Nadella",
       "pageType": "entity"

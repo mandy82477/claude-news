@@ -429,18 +429,8 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：Max 用量異常同時衝上 4 份高熱度 Issue：#16157 累積 1,501 則留言全站最高；新增 #41506（token 用量 3 月底起增 3–5 倍，58 則留言）。",
   "sedimentedToday": [
     {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-skills",
       "name": "Claude Skills",
-      "pageType": "entity"
-    },
-    {
-      "id": "pricing-incidents",
-      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
       "pageType": "entity"
     },
     {
@@ -454,18 +444,8 @@
       "pageType": "topic"
     },
     {
-      "id": "ai-agent-safety-prompt-injection",
-      "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
-      "pageType": "topic"
-    },
-    {
       "id": "claude-research-results",
       "name": "Claude 原創科研成果與驗證狀態",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-creative-tools",
-      "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
       "pageType": "topic"
     },
     {
