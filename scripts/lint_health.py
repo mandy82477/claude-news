@@ -266,11 +266,25 @@ def cmd_hits_record(args, out) -> int:
     return 0
 
 
+# 月度步驟只在每月首輪 lint 執行，其餘週回報「月度，本週跳過」並記 0——
+# 那個 0 是「沒跑」不是「跑了沒抓到」，計入連續零命中會讓指標失真
+MONTHLY_STEPS = {"3d", "3f"}
+# 命中數本身就是「找到幾個毛病」、零代表健康的步驟：連續零命中不是失效訊號，不列警示。
+# 6i 的命中＝假看守數；它自身是否有效另由 6i 的月度人工突變驗證（2026-10-31 實測會紅）
+ZERO_IS_HEALTHY = {"6i"}
+
+
 def zero_streaks(rows: list[dict]) -> dict[str, int]:
-    """每步驟自最近一筆往回連續零命中的輪數（該步從未出現者不計）。"""
+    """每步驟自最近一筆往回連續零命中的輪數（該步從未出現者不計；月度步驟只看每月首輪）。"""
     by_step: dict[str, list[tuple[str, int]]] = defaultdict(list)
+    seen_month: dict[str, set[str]] = defaultdict(set)
     for r in sorted(rows, key=lambda x: x["date"]):
         for k, v in r.get("steps", {}).items():
+            if k in MONTHLY_STEPS:
+                month = r["date"][:7]
+                if month in seen_month[k]:
+                    continue
+                seen_month[k].add(month)
             by_step[k].append((r["date"], v))
     streaks = {}
     for k, seq in by_step.items():
@@ -291,10 +305,11 @@ def cmd_hits_report(args, out) -> int:
         return 0
     streaks = zero_streaks(rows)
     out.write(f"# lint 步驟命中帳（{len(rows)} 輪，最新 {max(r['date'] for r in rows)}）\n")
-    suspicious = {k: v for k, v in streaks.items() if v >= args.weeks}
+    suspicious = {k: v for k, v in streaks.items() if v >= args.weeks and k not in ZERO_IS_HEALTHY}
     for k, v in sorted(streaks.items()):
-        flag = "⚠️" if v >= args.weeks else "  "
-        out.write(f"  {flag} {k}: 連續零命中 {v} 輪\n")
+        flag = "⚠️" if k in suspicious else "  "
+        note = "（零命中＝健康，不列警示）" if k in ZERO_IS_HEALTHY else ""
+        out.write(f"  {flag} {k}: 連續零命中 {v} 輪{note}\n")
     if suspicious:
         out.write(f"\n⚠️ {len(suspicious)} 步連續 ≥{args.weeks} 輪零命中——疑似失效或可降頻，排入 6i 突變或 6h 汰除評估\n")
         return 2

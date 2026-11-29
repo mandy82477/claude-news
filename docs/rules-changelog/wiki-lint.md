@@ -101,3 +101,10 @@
 **2026-11-22**（5g 宣告句改為「有就更新、沒有才寫」）：11-14 lint 記「10-24／10-31 回報稱已宣告，本輪 grep 不到」，疑被後續 ingest 覆寫。本機以 `git log -S "無新動態"` 追兩頁歷史：從未被移除——10-24／10-31 把宣告寫在「最新」段句尾，11-14 用別的字串搜不到、另寫一句，11-21 又寫第三句，`sonnet-5`、`haiku-5-5` 各累積成兩到三份。刪去 11-14 那份、留 11-21 版；sweeps.md 5g 加「寫前先 grep 該頁的『無新動態』，已有就只更新查核日」。
 
 **2026-11-22**（雲端白名單裁定不改，egress 擋下的步驟固定本機做）：使用者裁定維持雲端環境預設網路白名單。`.claude/skills/wiki-lint-sweeps/references/sweeps.md` egress 探測節末句改為「只記本機承接、不記需使用者端設定」；`.claude/skills/wiki-lint/references/log-format.md`「需使用者端設定」欄移除雲端網路設定一類；`docs/workaround-register.md` 對應列移入已收斂。此前自 2026-09-19 起每週 lint 都把它列為需使用者端設定（累計 9 週），使用者 11-22 問清楚後裁定改本機。
+
+**2026-11-29**（11-28 lint 本機承接五項）：
+- `scripts/check_log_handoffs.py` 把 `### YYYY-MM-DD Lint 檢查點` 當區段邊界——之前檢查點的行被歸進前一天的 `## Ingest`，誤報「該日轉知沒帶單號」，逼得雲端主編回頭補已 commit 的檢查點行（踩到 log append-only 邊界）。補回歸測試；`.claude/skills/wiki-lint/references/log-format.md` 檢查點模板旁註明
+- `scripts/lint_health.py` `hits`：月度步驟（3d、3f）只計每月首輪，非月度輪的「本週跳過」不再累進連續零命中（11 輪 → 3 輪）；6i 的命中數是「找到幾個假看守」，零＝健康，列入 `ZERO_IS_HEALTHY` 不再警示——判定不降頻（mutate 成本秒級，自身有效性由月度人工突變驗證）。補兩條回歸測試
+- `.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5i 補 cyber 網攻表「上限 25 列、滿載時最舊者移出」（與 `.claude/reporter-rules/safety-policy/pages.md` 第 3 條對齊）；5g 回報格式與 log-format 同批加「宣告新鮮度豁免 d」
+- `.claude/review-registry.json` 5c 配對的 name 改為「兩側都必須是探測式、不得寫死雲端跳過」
+- 不做：`.claude/reporter-rules/features/pages.md` 6h 規則蒸餾——該檔在另一個 session 的宣告範圍內（網站連結改版），避免撞檔，留下輪；636 組 coupling hint 維持 warn-only，不建骨架配對（逐組登記成本遠高於它防的漂移，check_rules 檢查 4 已守住已登記的 141 組）；6d 逾 60 天 192 節的刪節評估改為每輪只對最舊的 10 節問（`.claude/skills/wiki-lint-rules-health/SKILL.md` 6d 節同步改），不一次做完

@@ -35,6 +35,9 @@ ENFORCE_FROM = "2026-09-25"
 HANDOFF_REF = re.compile(r"H-[0-9a-f]{6}|不登帳[：:]\s*\S")
 HANDOFF_ID = re.compile(r"H-[0-9a-f]{6}")
 INGEST_HEAD = re.compile(r"^## (\d{4}-\d{2}-\d{2}) Ingest\b")
+# lint 檢查點用 ### 標題（與步驟 8 的 ## Lint 區分），它也是區段邊界：不切的話，
+# 檢查點的行會被算進前一個 ## Ingest，報成「那天的轉知沒帶單號」
+CHECKPOINT_HEAD = re.compile(r"^### \d{4}-\d{2}-\d{2} Lint 檢查點")
 
 
 def ingest_sections(text: str) -> list[tuple[str, list[tuple[int, str]]]]:
@@ -42,6 +45,9 @@ def ingest_sections(text: str) -> list[tuple[str, list[tuple[int, str]]]]:
     out: list[tuple[str, list[tuple[int, str]]]] = []
     cur: list[tuple[int, str]] | None = None
     for no, line in enumerate(text.splitlines(), 1):
+        if CHECKPOINT_HEAD.match(line):
+            cur = None
+            continue
         if line.startswith("## "):
             m = INGEST_HEAD.match(line)
             if m:

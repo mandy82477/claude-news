@@ -837,7 +837,7 @@
       ]
     },
     {
-      "name": "wiki-lint.md <-> 雲端 weekly runbook：5c 逾期待查證清算兩側齊全且明載雲端跳過（記者無 web 工具，此步驟是 299 筆待查證的唯一消化端；只留一側會再次孤兒化）",
+      "name": "wiki-lint.md <-> 雲端 weekly runbook：5c 逾期待查證清算兩側齊全，且兩側都必須是探測式、不得寫死雲端跳過（記者無 web 工具，此步驟是唯一消化端；寫死跳過的條文在環境改好之後也不會自己好起來）",
       "assertion": "all_contain",
       "files": [
         ".claude/skills/wiki-lint-sweeps/references/sweeps.md",

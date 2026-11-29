@@ -87,6 +87,30 @@ class Hits(unittest.TestCase):
         self.assertEqual(s["5c"], 2)
         self.assertEqual(s["6a"], 0)
 
+    def test_月度步驟只看每月首輪(self):
+        """3d／3f 非月度輪記的 0 是「沒跑」，不得累進連續零命中。"""
+        rows = [
+            {"date": "2026-10-03", "steps": {"3d": 0}},
+            {"date": "2026-10-10", "steps": {"3d": 0}},
+            {"date": "2026-10-17", "steps": {"3d": 0}},
+            {"date": "2026-11-07", "steps": {"3d": 0}},
+            {"date": "2026-11-14", "steps": {"3d": 0}},
+        ]
+        self.assertEqual(lh.zero_streaks(rows)["3d"], 2)
+
+    def test_零命中即健康的步驟不列警示(self):
+        import io, types
+        rows = [{"date": f"2026-09-{d:02d}", "steps": {"6i": 0}} for d in range(1, 11)]
+        orig = lh._read_jsonl
+        lh._read_jsonl = lambda path: rows
+        try:
+            out = io.StringIO()
+            rc = lh.cmd_hits_report(types.SimpleNamespace(weeks=8), out)
+        finally:
+            lh._read_jsonl = orig
+        self.assertEqual(rc, 0)
+        self.assertIn("零命中＝健康", out.getvalue())
+
     def test_step_args_解析(self):
         self.assertEqual(lh.parse_step_args(["5c=9", "6a=1"]), {"5c": 9, "6a": 1})
 

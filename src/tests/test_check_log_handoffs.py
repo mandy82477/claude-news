@@ -40,6 +40,15 @@ class TestCheck(unittest.TestCase):
         problems, checked, _ = clh.check(LOG, {"H-aaaaaa"}, "2026-09-26")
         self.assertEqual((problems, checked), ([], 2))
 
+    def test_lint_checkpoint_heading_ends_ingest_section(self):
+        """### Lint 檢查點是區段邊界：其下的轉知行不得被算進前一個 ## Ingest。"""
+        log = (
+            "## 2026-11-27 Ingest\n\n- 轉知帳本：新開 1（H-aaaaaa 模型→功能）\n\n"
+            "### 2026-11-28 Lint 檢查點 2（進行中）\n\n- 5f：需主編轉知 3 筆\n"
+        )
+        problems, checked, _ = clh.check(log, {"H-aaaaaa"}, "2026-11-27")
+        self.assertEqual((problems, checked), ([], 1))
+
     def test_unknown_id_is_red(self):
         problems, _, _ = clh.check(LOG, set(), "2026-09-26")
         self.assertEqual(len(problems), 1)
