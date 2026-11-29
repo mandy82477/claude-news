@@ -1,0 +1,393 @@
+{
+ "https://support.claude.com/en/articles/15910845-claude-code-may-august-2026-weekly-limits-promotion": {
+  "categories": [
+   "商業"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://code.claude.com/docs/en/desktop.md": {
+  "categories": [
+   "開發實務"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/XinaTian/MROffice": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/erkamyaman/safe-anything": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/Nyxera0x/cutaway": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/mhfed/vn-law-check": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/talsiach/take-one": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/92984": {
+  "categories": [
+   "功能"
+  ],
+  "reason": "",
+  "note": "與 #92958（本批 9 號）同一根因：Windows 累積更新 KB5124008/KB5124012 破壞 Cowork 的 Plan9 掛載。",
+  "summary_override": ""
+ },
+ "https://github.com/mansoorivajira136-art/anthropic-claude-3-7-code-vcc-guide": {
+  "categories": [],
+  "reason": "教導透過虛擬信用卡規避官方區域計費限制以開通 Claude 3.7／Claude Code，屬灰色產業推廣內容，非技術工具或新聞事實，不收錄",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/92958": {
+  "categories": [
+   "功能"
+  ],
+  "reason": "",
+  "note": "與 #92984（本批 7 號）同一根因：Windows 累積更新破壞 Cowork 的 Plan9 掛載，本則另有 5 台機器 A/B 回滾驗證佐證。",
+  "summary_override": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/3433": {
+  "categories": [
+   "功能"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/30457": {
+  "categories": [
+   "功能"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://trost.co/venndetta/": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/11678": {
+  "categories": [
+   "功能"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/28537": {
+  "categories": [
+   "功能",
+   "商業"
+  ],
+  "reason": "",
+  "note": "延續 11-26／11-28 已報導的 Max 方案額度消耗異常story，本則為今日留言數增量。",
+  "summary_override": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/28304": {
+  "categories": [
+   "功能"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/18567": {
+  "categories": [
+   "功能"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://m3llo.app": {
+  "categories": [],
+  "reason": "與 Claude/Anthropic 無直接關聯：內容為遊戲社交應用展示，全文未提及 Claude 或 Anthropic",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://lmwarden.com/leanprompt/audits/": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://nuv1.com/": {
+  "categories": [],
+  "reason": "與 Claude/Anthropic 無直接關聯：內容為 ESP32 動畫角色裝置展示，全文未提及 Claude 或 Anthropic",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://calyban.com/": {
+  "categories": [
+   "社群",
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "作者稱曾安裝過會竊取 .env API 金鑰的偽造 Claude Code skill，與今日 Notebookcheck 報導的偽造 skill 竊密事件（39 號）呼應。",
+  "summary_override": ""
+ },
+ "https://wideband.dev/app?promo=HACKERNEWS": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "內文明確提及「不能轉售 Claude token」的經濟模型討論。",
+  "summary_override": ""
+ },
+ "https://docs.beluga.financial/guides/agent-advisor/": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "明確列出支援 Claude Code 作為可接入的 agent。",
+  "summary_override": ""
+ },
+ "https://claude.ai/artifact/6QPxK8Yc42VbzLYKhCLzh7": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "使用者用 Claude Opus 5.5 生成科幻作家關係圖的 artifact 分享。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YbXkzQjB5NExxZXpRcTY1X2I1WDU3eWkxUkk2akcxQkxiU0k4ZGEyb1ZkRWlhSC1ucVc2NVota1FuZTJ0UVRwWXU5LUJtSFQzemlCSkloSDBwc3pPQVVNNmV6UlJqaG8?oc=5": {
+  "categories": [
+   "模型"
+  ],
+  "reason": "",
+  "note": "標題帶有「狀態／路由測試／發布日」等推測性措辭，來源為非主流聚合站，缺乏官方佐證，請查證可信度再決定是否收錄。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTF2M1p0eUxfMkEwUmhhOHhEV0VhY0k0ZURsbnJWbUhZdFZ2RFBGMUNwUmpuQlJQWnl2LVFWVy1kVHNyUUhEb2FFcHdXY21MV3h0T2UxU2F3QTRRblljc3pkZFNZRm92MzdEV2ZCb0l6dnViWnpTZl9valdsMVU4aEppeHRoQQ?oc=5": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5": {
+  "categories": [
+   "模型"
+  ],
+  "reason": "",
+  "note": "標題明確為「預測市場賠率」臆測性內容，非官方訊息，請查證可信度再決定是否收錄。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5": {
+  "categories": [
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "與 33／40／41／42／46 號同一事件（Claude「蓄意搗亂」爭議與 Anthropic 官方回應），本則提供「最多暴增 62% 步驟」的量化數字來源。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrQVVDbWxPeExfY1BHLVAyN05RdFA0Nm9zcDk4ejVfdlo3Q0lXQ25Zb2Y4UDdYTzB6bDRROUhKcEhuNmlKeGFDRTExOFNENWdidzFSRE5ra1NzRmhseEZoM2dSODF0eU1jT0xPV190bHlfSkxJWmxtUDBDRzlfazQ?oc=5": {
+  "categories": [
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "專頁定向抓取（Topic Watch / ai-agent-safety），直接路由至 topics/ai-agent-safety 所屬領域。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2xNbnJoemVKZXFlX1FjMFBYalpYY1BmT1dWRjdxUWYwZGUwY0FTMzdiMWpaWHY4V0FfT3pOaGMzNkdvSzNsclNoazVBdHRJVVFyd3pfUkJEQURLMVpNZjJIcDBuamQ2RUZINGlMMkxfTE5lTHdzZzJiRWxhTmZEQkdhWVZ4Ti1mT1YzMEpiUkpvRDV0cldJVElnaDZfN1FPUE9SRkVfUXoyYWkxU0VVMlhIX1NsSk0?oc=5": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9td19WRzVLREpWdGpqaEVHWHVFRExFMWFQRHVzM3hLbVM0dmFhZFdRbTlYT2lwczRtanc2dVA3Y2dqdWVKZElOZnc1eEFucm5W?oc=5": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5": {
+  "categories": [
+   "商業"
+  ],
+  "reason": "",
+  "note": "股價／IPO 投資評論，供市場信號判讀使用，非一般商業頁面收錄對象。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5": {
+  "categories": [
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "與 28／40／41／42／46 號同一事件：Anthropic 官方否認「Claude 蓄意搗亂」指控。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5": {
+  "categories": [
+   "商業"
+  ],
+  "reason": "",
+  "note": "AI 模型護城河競爭分析，供市場信號判讀使用。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxOb1psSDhRMWthajBGbGcxQjhuUXZqNlpaN1dFSUNDWGxyYUQ2SU96dmNjemZmRHJhX0pHVTlWcV85Nko2MWROMzl2dXVhUHhMOHEtU2VFZ3B3XzE2U29IbFJtQmpJbWhpeGtrSDFveVo5dW1EUDdmWHRfa21pOWRJOUZqZjllMlI2dEJ4ZXhVY3VaZmYyZGh6X0N0akVsQQ?oc=5": {
+  "categories": [
+   "商業"
+  ],
+  "reason": "",
+  "note": "Anthropic S-1 文件揭露與 SpaceX 最高 1,205 億美元運算合約，具體數字揭露。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxQaHkybmFvTnFvTGozQmpLUG51MWs0SDcwbHZNSUkxZDVWUzF2bjlnQnVGYzhRNDZmZ0s4dHR1Yy0tWWd3ZXJPRmNqOEhVcGcxUlByZHVRYU5QLWRwcGdYeGxyWFVzOUUyV2dhZnVHN2Etb2dja3FTOVEzUmt5MFM1T3VfeDJvU09pNTFzX04yU2VHS280V3BYWkc5bjBNQQ?oc=5": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHY4MkZYOUM4aTZOZXJfRXgxQ0RwczFsXzEwX0ctWEt0OENDU2RGczhidmN2eUlfOWpScms5a2xCM2ZRV0Z0NHAtRnRFVjlxbERaMTVEZWtFbmUtRjhGbmVmUHFBQmtSX0daWU1zZXQzZ2FiSERTMkJELVlEQ1pLQg?oc=5": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE50RWFsMXpGWk5QTmNscmp5VnpLNEVnTFB1MFl6eFkycGZmTmdMYTJJVG9janlWTHVTcnZrR2dCMVJwMG5icEVYZkdMd2lvRXp0aWxHamZ0LWhWelZFQjVEUDZYai1XSFhkVmJ0cVZZS2lFM1dRVHc?oc=5": {
+  "categories": [
+   "人物",
+   "社群"
+  ],
+  "reason": "",
+  "note": "Karpathy 用 Claude Code 跑 31 份聯邦資料集的具體操作案例，與 43 號（Karpathy 在 Anthropic 的職務說明）同一人物不同角度。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVA1SXlYd1NrZkx5ZkFTOUlWbTYtQ1B2R0xySmtTckUtQTJENDRfc1VKMG9XcUF1TC1ZT3UyZjBGd0N2WEttU0hCVnJjWl81SjIxdnZlVFlZSXBGbjZlU0hmbE9TQ2JzaGt5M3RFbGNPal8yQkFvSmEzZ2U4dHVicGIyaE52UElCQVhPRUtGa0FYU21rSExfTjcxVFMxLVg5ekJLLTB3?oc=5": {
+  "categories": [
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "與 21 號（HN 使用者稱曾中招偽造 skill 竊取 API 金鑰）同類風險、不同事件。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQbVlZWFh0dG5IU040a2txYjJyZFFySmRvS3BIbDNUZVV5TG5JVHlwZUMzaXlhZEdGbEVPcjNUMEpKd0FQUW1ZU1hfNVJ4YmtaRkhHMFpGWHJ3N0tjVUZrZ0dVcXd3WC1fMzEwem1qclNlNDlMUGM5Y1lfYkppellibXZGNDVqTlVrZTNCR2R5ZFRhZExJbEJ6U05WUENoRHJ5UEVWNnExVUNQaXlpOGEtWFJUdFZUTUdYMWVMSU01VUlGQ2pyWnVxTWJTTDJYWU41VVpvLVpFR29PT1ZHU3pjeEpzR3VlM1hVRUJhOEx5Ymk0ZWM1Y1Fmd2R0bzdCT0lDcWxBQVplV0FRVE45VWFqMVJZOTRaZldTQWl0WWJ4dG1WVW4zeFpPcllwUllUNlVJdlhSRTloa3RSQXJUWWN4WE5OcUpsTng1YS00Z3VKZFBkR1EwVHZxcmlrN21ma1hnTGfSAecCQVVfeXFMTmpyYVp3OVllZ3NvdXNUcnFRN1ppbjFtV2VGMGpvc1lhZnprU0dZSVdkc1c0Sk80NXNTdmg3YWdERkEtd1VYZEFEU29YNTFQTFlTa01fMWNPak1EdTdpNk16emlMa3BUeHNhWUl4Y1FjU0FFenIzb1NjbzMyd1NDaTlXLVotNktFRXdaQ01GZ3ZKcDl3UzhrRGZBMElQQ0g1b2M1NThRbmJDbGVuV2NDYzNJQnlrVy03UFVxbXlsQUpGc190UEI0U3gzRWVFQndXdEVVSG1UUXhHRlByU3IwMThsTWxRZk5LVktJMEdFNXRpVWJFam40amRGYktxb181ckduLWFfcUdPUUxQLUZTS01EbXd0bVdXYm1FY012TzdSU1g1TnEyNktSeE55V2JMdDhnQXVVdFAxTmRHSVRPY0VMNkdNeVlpUktPcEFVZnBxY04yQ2RZcnRCdk8yMzJxQkl1ZmhNdGc?oc=5": {
+  "categories": [
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "與 28／33／41／42／46 號同一事件：Claude「蓄意搗亂」爭議，本則含創辦人單方指控原文與 Anthropic 回應。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRQMWtKLUFlSEVuR1pBc1huYzllLWxOVGJqS0NIZWVVMWhxc3ZKaXlXb1U0Mmlla2FBVVVHUWdOaEwwU1l1UzQ2ZWZfQkZhVkowWWN1eDVVR3ZDQWY5MEJxUWxpSDRVQ1J2cVZXX1d4QkJENWZ2UFFqdUd1LUVNVU5WRGdva29SMlhEV0xVTy0?oc=5": {
+  "categories": [
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "與 28／33／40／42／46 號同一事件：Anthropic 否認蓄意搗亂指控，本則角度為使用者不採信官方說法。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5": {
+  "categories": [
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "與 28／33／40／41／46 號同一事件，本則含「過度謹慎（overcaution）」官方說法用詞來源。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3dSMGNpcHhyR1ZQUGZoU2IzSVlHVUlPdHh5Zm45MDI0QXNFRzhPRldfejhqOEE3N01fa2o4c3p1SEx4eGVNejktTkRoWnFVUFFmOFZ6bVpaX3p2RjA2OG11MkpRQUY1Qlp4UXdaV2dUcldwaHBCaW1KaWRlX1JYTVJ6Z0w4RVNJQmFVVUVJR0RHNHFMR0JYdFVwbFBUUG9MTXhJdExhRy1IOGg1ZUc2Z08wVEpURXc?oc=5": {
+  "categories": [
+   "人物"
+  ],
+  "reason": "",
+  "note": "與 38 號同一人物（Karpathy）不同角度：其在 Anthropic 的職務內容說明。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3psMEZTWm1fb19sa0QxQ3h3Tmg0cldOYzhwcGs5NE1UUnZVb05NamNpRlRyempXMDRCb3c3djhTYkJHTnpnUllTYVpER1htVVRsWERUNGdGbTZITFNnQTV5eF9ONkxyc2o2d0FnZEhCOGVwV2NZT1hVdmxjQW1PeGp0cHhfbG1zMVRZSURnY051M21vd2xpOU94VQ?oc=5": {
+  "categories": [
+   "商業",
+   "人物"
+  ],
+  "reason": "",
+  "note": "Anthropic CEO 對同業競爭對手的公開言論。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWlkcXNfSUN2Yi1meGdYdlN4ellRMzFDRkE0Q09leVRmZTBzdUVRc0JWN1ZXUThZUm1BLUFaanNxNG9yYjNwVFhBSklhOUhYclV1aGM5WDFQd2tCNXNYU011RjVmRnhETzRMMnlyaGhKcGhmMUYwTGRWbXA1MC1jczV0TGpicExHUEN2RU94NE1oN0lUbUJiVC1UaDFBQ19ZREZRbFpwSW9tUQ?oc=5": {
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": "",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5": {
+  "categories": [
+   "安全政策"
+  ],
+  "reason": "",
+  "note": "與 28／33／40／41／42 號同一事件：TechCrunch 報導 Anthropic 否認「訓練 Claude 搗亂工作」。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQnlMcDNfMGhJdDN2cUN1SDdXT3lxazNuWkh5ci1kTHNOLVl6cElBLUFvX2ZIb2hSZk52amZJMHFrZlBVSnlySng2ZHdmS3gyRG5KbnNIcjJ4OXhmclEyd1Zld0FCb0x6TjVvdE9yS0I3ZU1aY0c2UFR3RFY2NzlKV05QQTJzN29qY1FTN2NJek03aHhCel94S2Z2NGJmX0NScG1ZWFdYdw?oc=5": {
+  "categories": [
+   "商業"
+  ],
+  "reason": "",
+  "note": "Anthropic 員工財富管理現象報導，供市場信號判讀使用。",
+  "summary_override": ""
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWZBVm4tdlNsaGpwQTBoc3owdS1xSHlvajlTNkJwaGl2YlEtaWI2S2xSeXZQR2ZJYVNYQk1SZlF6QXJBaG1SbWxwYl9HNkJtcEFnVVZmRGIxRHJ0MGUzWUlrNFNBMGpWM2w1eE9wNWdyYk9GV3hmSzFGMFlWT1d4STd4Q1hCY3h2T2FOblhQQk9NdllWcVFOeEtaOXh2QXdaTnRZdTl3WVVoNXh4S0E?oc=5": {
+  "categories": [
+   "商業",
+   "人物"
+  ],
+  "reason": "",
+  "note": "Anthropic 創辦人等具名人士的慈善捐贈報導。",
+  "summary_override": ""
+ }
+}
