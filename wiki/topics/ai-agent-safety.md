@@ -12,13 +12,13 @@ children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 't
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 134
-attribution_count: 305
-attribution_last: "2026-11-28"
+attribution_count: 310
+attribution_last: "2026-11-29"
 top_source: "google-news"
-pending_count: 1
+pending_count: 2
 pending_overdue: 0
 pending_next_review: "2026-12-12"
-pending_signalled: 0
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
