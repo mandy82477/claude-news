@@ -1737,3 +1737,4 @@ ABORTED: gathered_items.json date=2026-11-27 items=44，非目標日期的新鮮
 [cloud daily-news-pipeline-cloud STARTED 2026-11-29T12:08:12Z]
 [Sun 2026/11/29 12:09:24.86] ABORTED: gathered_items.json date=2026-11-28 items=23，非目標日期的新鮮資料
 [cloud daily-news-pipeline-cloud ABORTED 2026-11-29T12:09:24Z] TARGET_DATE=2026-11-29 reason=gather_data_not_ready: src/gathered_archive/2026-11-29.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-11-28 items=23，非目標日期的新鮮資料，交由下一班（17:00 或 22:00 UTC）或 GitHub Actions 補齊後接手
+[cloud daily STARTED 2026-11-29T17:07:53Z]
