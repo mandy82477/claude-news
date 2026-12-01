@@ -3307,3 +3307,157 @@ p.ppl-muted { margin: 8px 0; padding-inline: 8px; }
   .pmxl { display: block; }
   .pmx-panel { margin: 4px 0 8px; }
 }
+
+/* ============================================================
+   wiki 單頁的連結呈現（2026-11-28，示意頁 docs/mockups/wiki-page-links.html 定案）
+   五組新類名，全部住檔尾、不改既有規則順序：
+   .wfam  頁頂家族切換列（長相同 .domain-chips，但窄螢幕維持橫捲不換行，故另立類名）
+   .wkids 母頁「本頁的子題」列；.wrow 子題列與「往哪去」共用的一列
+   .wgo   頁底「往哪去」（取代連結鄰居小圖＋你可能也想看）
+   .wpeek 正文連結就地預覽；.wtoc／.wtoc-m 頁內目錄（桌機側欄／窄螢幕頂部下拉）
+   抬升只用 hairline 邊框＋底色，不用陰影。
+   ============================================================ */
+.wfam {
+  display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 0;
+  margin: 4px 0 18px;
+  border-bottom: 1px solid var(--border-2);
+  scrollbar-width: none;
+}
+.wfam::-webkit-scrollbar { display: none; }
+.wfam__tab {
+  flex: none; display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-sans); font-size: var(--fs-small); line-height: 1.5;
+  padding: 7px 14px; margin-bottom: -1px;
+  color: var(--ink-3); text-decoration: none; white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-bottom-color 0.15s;
+}
+.wfam__tab:hover { color: var(--ink-2); border-bottom-color: var(--ochre-5); }
+.wfam__tab.is-on, .wfam__tab.is-on:hover { color: var(--ochre-9); border-bottom-color: var(--ochre-9); }
+.wfam__tab small { font-size: var(--fs-small); color: var(--ink-4); }
+/* 「最新一期日報有更新」小圓點：圓形是唯一要表達的形狀，故用 pill 例外 99px */
+.wfam__dot {
+  display: inline-block; width: 5px; height: 5px; flex: none;
+  border-radius: 99px; background: var(--ochre-9);
+}
+
+.wkids { margin: 6px 0 28px; }
+.wkids__h, .wgo__h {
+  display: flex; align-items: baseline; gap: 10px;
+  font-family: var(--font-sans); font-size: var(--fs-small); font-weight: var(--fw-medium);
+  letter-spacing: 0.2em; color: var(--ink-2);
+  padding-bottom: 6px; border-bottom: 1px solid var(--border-2);
+}
+.wkids__h small, .wgo__h small { letter-spacing: 0; font-weight: var(--fw-regular); color: var(--ink-3); }
+
+.wrow {
+  display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr) auto;
+  gap: 2px 20px; align-items: baseline;
+  padding: 11px 4px; text-decoration: none; color: var(--ink-1);
+  border-bottom: 1px solid var(--border-1);
+}
+.wrow[hidden] { display: none; }
+.wrow:hover { background: var(--bg-1); color: var(--ink-1); border-bottom-color: var(--border-1); }
+.wrow__name { font-family: var(--font-body); font-size: var(--fs-body); font-weight: var(--fw-medium); line-height: 1.45; color: var(--ink-1); }
+.wrow:hover .wrow__name { color: var(--ochre-9); }
+.wrow__gist {
+  font-family: var(--font-body); font-size: var(--fs-small); line-height: 1.6; color: var(--ink-2);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+}
+.wrow__meta {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-mono); font-size: var(--fs-meta); color: var(--ink-3); white-space: nowrap;
+}
+.wrow__why { grid-column: 2 / -1; font-family: var(--font-sans); font-size: var(--fs-small); line-height: 1.5; color: var(--ink-3); }
+
+.wgo .wiki__section-h { margin-bottom: 4px; }
+.wgo__grp { margin-top: 18px; }
+.wgo__more {
+  margin-top: 10px; padding: 6px 0 2px;
+  font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ochre-9);
+  background: none; border: 0; border-bottom: 1px solid var(--ochre-5); border-radius: 0;
+  cursor: pointer;
+}
+.wgo__more:hover { border-bottom-color: var(--ochre-9); }
+
+/* 正文連結：預覽浮出時的狀態 */
+.detail__wikilink--link[aria-expanded="true"] { background: var(--ochre-tint); }
+.wpeek {
+  position: absolute; z-index: 120;
+  width: min(360px, calc(100vw - 32px)); box-sizing: border-box;
+  padding: 14px 16px;
+  background: var(--bg-1); color: var(--ink-1);
+  border: 1px solid var(--border-strong); border-radius: 2px;
+  font-family: var(--font-sans); font-size: var(--fs-small); line-height: 1.6; text-align: left;
+}
+.wpeek__kind { color: var(--ink-3); letter-spacing: 0.06em; }
+.wpeek__name { font-family: var(--font-cjk-serif); font-size: var(--fs-lead); font-weight: var(--fw-medium); line-height: 1.35; margin: 2px 0; color: var(--ink-1); }
+.wpeek__sec { color: var(--ochre-9); margin-bottom: 4px; overflow-wrap: anywhere; }
+.wpeek__gist {
+  color: var(--ink-2); margin: 6px 0 10px;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden;
+}
+.wpeek__foot {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  border-top: 1px solid var(--border-2); padding-top: 8px; margin-top: 8px;
+}
+.wpeek__date { color: var(--ink-3); }
+.wpeek__go {
+  flex: none; padding: 6px 0 2px;
+  font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ochre-9);
+  background: none; border: 0; border-bottom: 1px solid var(--ochre-5); border-radius: 0;
+  cursor: pointer; white-space: nowrap;
+}
+.wpeek__go:hover { border-bottom-color: var(--ochre-9); }
+
+/* 頁內目錄 */
+.detail.detail--wtoc { max-width: 1092px; }
+.wtoc-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 48px; align-items: start; }
+.wtoc-main { min-width: 0; }
+.wtoc {
+  position: sticky; top: calc(var(--wtoc-top, 114px) + 16px);
+  max-height: calc(100vh - var(--wtoc-top, 114px) - 32px); overflow-y: auto;
+  font-family: var(--font-sans); font-size: var(--fs-small); scrollbar-width: thin;
+}
+.wtoc__h { color: var(--ink-3); letter-spacing: 0.2em; margin-bottom: 8px; }
+.wtoc__a {
+  display: block; padding: 3px 0 3px 12px; line-height: 1.5;
+  color: var(--ink-3); text-decoration: none;
+  border-bottom: 0; border-left: 1px solid var(--border-2);
+}
+.wtoc__a--sub { padding-left: 24px; }
+.wtoc__a:hover { color: var(--ink-1); }
+.wtoc__a.is-on, .wtoc__a.is-on:hover { color: var(--ochre-9); border-left-color: var(--ochre-9); }
+.wtoc-m { display: none; }
+
+@media (max-width: 860px) {
+  .detail.detail--wtoc { max-width: 800px; }
+  .wtoc-wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .wtoc { display: none; }
+  .wtoc-m {
+    display: block; position: sticky; top: var(--wtoc-top, 114px); z-index: 80;
+    margin: 0 0 20px; background: var(--bg-0);
+    border-bottom: 1px solid var(--border-2);
+  }
+  .wtoc-m summary {
+    list-style: none; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    min-height: 44px; padding: 8px 0;
+    font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ink-2);
+  }
+  .wtoc-m summary::-webkit-details-marker { display: none; }
+  .wtoc-m__label { flex: none; }
+  .wtoc-m__cur { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-3); }
+  .wtoc-m__list { max-height: 60vh; overflow-y: auto; border-top: 1px solid var(--border-2); }
+  .wtoc-m .wtoc__a { border-left: 0; padding: 10px 0; border-top: 1px solid var(--border-1); color: var(--ink-2); }
+  .wtoc-m .wtoc__a:first-child { border-top: 0; }
+  .wtoc-m .wtoc__a--sub { padding-left: 14px; }
+  .wtoc-m .wtoc__a.is-on { color: var(--ochre-9); }
+}
+@media (max-width: 719px) {
+  .wfam__tab { min-height: 44px; padding: 10px 14px; }
+  .wrow { grid-template-columns: minmax(0, 1fr) auto; }
+  .wrow__name { grid-row: 1; grid-column: 1; }
+  .wrow__meta { grid-row: 1; grid-column: 2; }
+  .wrow__gist, .wrow__why { grid-column: 1 / -1; }
+}

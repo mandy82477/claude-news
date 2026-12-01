@@ -6,7 +6,8 @@
   const $ = s => document.querySelector(s);
   const $$ = s => document.querySelectorAll(s);
   let rendered = { today: false, wiki: false, archive: false, about: false, weekly: false, map: false };
-  let detailReturnView = 'wiki';
+  // 各分頁首次渲染的 promise（非同步渲染的分頁要等它完成才能還原捲動位置）
+  const viewReady = {};
 
   // ── On-demand fetch caches ───────────────────────────────────────────────────
   const _wikiCache   = {};   // id   → full wiki object
@@ -165,21 +166,174 @@
   };
 
   // ── Tab switch ──────────────────────────────────────────────────────────────
-  window.switchView = function (id, btn) {
+  // showView 只負責「顯示哪一個分頁」；換頁一律走下方 hash 路由（go → route），
+  // 公開的 switchView 也只是推一筆路由，網址、上一頁／下一頁與捲動還原才有單一入口。
+  function showView(id) {
     $$('.view').forEach(v => v.classList.remove('is-active'));
-    $$('.nav__link').forEach(l => l.classList.remove('is-active'));
+    $$('.nav__link').forEach(l => l.classList.toggle('is-active', l.dataset.view === id));
     const view = $('#view-' + id);
     if (view) view.classList.add('is-active');
-    if (btn && btn.classList) btn.classList.add('is-active');
     window.scrollTo(0, 0);
 
-    if (id === 'today'   && !rendered.today)   { renderLatestDigest(); rendered.today   = true; }
+    if (id === 'today'   && !rendered.today)   { viewReady.today  = renderLatestDigest(); rendered.today   = true; }
     if (id === 'wiki'    && !rendered.wiki)     { renderWiki();         rendered.wiki    = true; }
     if (id === 'archive' && !rendered.archive)  { renderArchive();      rendered.archive = true; }
     if (id === 'about'   && !rendered.about)    { renderTransparency(); rendered.about   = true; }
-    if (id === 'weekly'  && !rendered.weekly)   { renderWeekly();       rendered.weekly  = true; }
+    if (id === 'weekly'  && !rendered.weekly)   { viewReady.weekly = renderWeekly(); rendered.weekly  = true; }
     if (id === 'map'     && !rendered.map)      { renderMap();          rendered.map     = true; }
-  };
+    return viewReady[id];
+  }
+  window.switchView = function (id) { go('#/' + id); };
+
+  // ── Hash 路由 ────────────────────────────────────────────────────────────────
+  // #/today #/wiki #/archive #/weekly #/map #/about
+  // #/wiki/<頁id>[/<錨點>]（錨點＝標題原文，encodeURIComponent，可含中文與空白）
+  // #/daily/<YYYY-MM-DD>  #/weekly/<YYYY-Www>
+  // 舊式 #YYYY-MM-DD／#YYYY-Www（典藏與週報列原本的假 href）就地改寫成新路由。
+  // 每筆歷史紀錄的 state 帶 {k, depth, prev}：k 是捲動位置記憶的鍵（存 sessionStorage，
+  // 重新整理也還原）、depth 判斷「返回」鈕有沒有站內歷史可退、prev 是上一筆的名稱（返回鈕文字）。
+  const ROUTE_VIEWS = ['today', 'wiki', 'archive', 'weekly', 'map', 'about'];
+  const VIEW_LABEL = { today: '今日摘要', wiki: 'Wiki 知識庫', archive: '典藏', weekly: '週報', map: '地圖', about: '關於' };
+  const SCROLL_MEM_KEY = 'claude-news-scroll';
+
+  function parseRoute(hash) {
+    const h = String(hash || '').replace(/^#/, '');
+    if (!h || h === '/') return { view: 'today' };
+    if (/^\d{4}-\d{2}-\d{2}$/.test(h)) return { view: 'daily', id: h, legacy: true };
+    if (/^\d{4}-W\d{2}$/.test(h)) return { view: 'weekly-issue', id: h, legacy: true };
+    if (h[0] !== '/') return null;
+    const dec = s => { try { return decodeURIComponent(s); } catch (e) { return s; } };
+    const seg = h.slice(1).split('/');
+    const head = seg[0];
+    if (head === 'wiki' && seg[1]) {
+      return { view: 'page', id: dec(seg[1]), anchor: seg.length > 2 ? dec(seg.slice(2).join('/')) : '' };
+    }
+    if (head === 'daily' && /^\d{4}-\d{2}-\d{2}$/.test(seg[1] || '')) return { view: 'daily', id: seg[1] };
+    if (head === 'weekly' && /^\d{4}-W\d{2}$/.test(seg[1] || '')) return { view: 'weekly-issue', id: seg[1] };
+    if (ROUTE_VIEWS.includes(head) && seg.length === 1) return { view: head };
+    return null;
+  }
+
+  function routeHash(r) {
+    if (r.view === 'page') return '#/wiki/' + encodeURIComponent(r.id) + (r.anchor ? '/' + encodeURIComponent(r.anchor) : '');
+    if (r.view === 'daily') return '#/daily/' + r.id;
+    if (r.view === 'weekly-issue') return '#/weekly/' + r.id;
+    return '#/' + r.view;
+  }
+
+  let scrollMem = {};
+  try { scrollMem = JSON.parse(sessionStorage.getItem(SCROLL_MEM_KEY) || '{}') || {}; } catch (e) { scrollMem = {}; }
+  let curEntry = null;     // 目前這筆歷史紀錄 {k, depth, prev}
+  let curRoute = null;     // parseRoute 結果
+  let lastHash = null;     // 已處理過的 hash（hashchange 與 popstate 去重）
+  let routeSeq = 0;        // 非同步渲染的世代號：晚到的舊渲染一律作廢
+  let currentDetail = '';  // #detail-content 目前裝的是哪一頁（同頁換錨點不重畫）
+
+  function newEntryKey() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+  function saveScroll() { if (curEntry) scrollMem[curEntry.k] = Math.round(window.scrollY); }
+  function persistScroll() {
+    try {
+      const keys = Object.keys(scrollMem);
+      if (keys.length > 300) keys.slice(0, keys.length - 300).forEach(k => { delete scrollMem[k]; });
+      sessionStorage.setItem(SCROLL_MEM_KEY, JSON.stringify(scrollMem));
+    } catch (e) { /* 無痕模式等：只在本頁存活期間記得 */ }
+  }
+
+  function routeLabel(r) {
+    if (!r) return '';
+    if (r.view === 'page') return wikiPageName(r.id) || r.id;
+    if (r.view === 'daily') return `${r.id} 日報`;
+    if (r.view === 'weekly-issue') return r.id;
+    return VIEW_LABEL[r.view] || '';
+  }
+
+  function defaultBackView(r) {
+    return r && r.view === 'daily' ? 'archive' : r && r.view === 'weekly-issue' ? 'weekly' : 'wiki';
+  }
+
+  // 站內換頁的唯一入口。同一個 hash 再點一次＝重新落點（例如目錄同一節再點），不另推歷史。
+  function go(hash) {
+    if (!hash) return;
+    if (hash === location.hash) { route({ fresh: true }); return; }
+    saveScroll();
+    persistScroll();
+    const state = { k: newEntryKey(), depth: (curEntry ? curEntry.depth : 0) + 1, prev: routeLabel(curRoute) };
+    try { history.pushState(state, '', hash); } catch (e) { location.hash = hash; return; }
+    route({ fresh: true });
+  }
+
+  function restoreScroll(y, seq) {
+    const apply = () => { if (seq === routeSeq) window.scrollTo(0, y); };
+    apply();
+    // 非同步區塊（表格增強、頁底區塊）可能還在撐高度：差太多就補兩次
+    if (Math.abs(window.scrollY - y) > 2) { setTimeout(apply, 120); setTimeout(apply, 400); }
+  }
+
+  function route(opts = {}) {
+    const hash = location.hash;
+    lastHash = hash;
+    let st = history.state;
+    if (!st || !st.k) {
+      // 手動改網址、沒被攔到的 <a href="#/…">、或首次載入：補一筆 state
+      st = { k: newEntryKey(), depth: curEntry ? curEntry.depth + 1 : 0, prev: curEntry ? routeLabel(curRoute) : '' };
+      try { history.replaceState(st, ''); } catch (e) { /* ignore */ }
+    }
+    curEntry = { k: st.k, depth: st.depth || 0, prev: st.prev || '' };
+    const saved = opts.fresh ? null : scrollMem[st.k];
+    const r = parseRoute(hash) || { view: 'today' };
+    if (r.legacy) {
+      try { history.replaceState(st, '', routeHash(r)); } catch (e) { /* ignore */ }
+      lastHash = location.hash;
+    }
+    curRoute = r;
+    closePeek();
+    const seq = ++routeSeq;
+    const settle = () => {
+      if (seq !== routeSeq) return;
+      if (saved != null) restoreScroll(saved, seq);
+      else if (r.anchor && !scrollToAnchor(r.anchor)) setTimeout(() => { if (seq === routeSeq) scrollToAnchor(r.anchor); }, 80);
+    };
+    if (ROUTE_VIEWS.includes(r.view)) {
+      Promise.resolve(showView(r.view)).then(settle, settle);
+      return;
+    }
+    updateBackLabel(r);
+    let p;
+    if (r.view === 'page') p = renderWikiPage(r.id, wikiTypeOf(r.id), seq);
+    else if (r.view === 'daily') p = renderDigestPage(r.id, seq);
+    else p = renderWeeklyPage(r.id, seq);
+    Promise.resolve(p).then(settle, settle);
+  }
+
+  function updateBackLabel(r) {
+    const lbl = $('#detail-back-label');
+    if (!lbl) return;
+    const hasHistory = curEntry && curEntry.depth > 0;
+    const full = hasHistory ? (curEntry.prev || '上一頁') : VIEW_LABEL[defaultBackView(r)];
+    lbl.textContent = full.length > 14 ? full.slice(0, 13) + '…' : full;
+    lbl.parentElement && lbl.parentElement.setAttribute('title', `返回：${full}`);
+  }
+
+  window.addEventListener('hashchange', () => { if (location.hash !== lastHash) route(); });
+  window.addEventListener('popstate', () => {
+    const st = history.state;
+    if (st && curEntry && st.k !== curEntry.k && location.hash === lastHash) route();
+  });
+  window.addEventListener('scroll', saveScroll, { passive: true });
+  window.addEventListener('pagehide', () => { saveScroll(); persistScroll(); });
+
+  // 站內 <a href="#/…">：攔下來走 go（同步存捲動位置再換頁）；修飾鍵＝新分頁，交給瀏覽器。
+  // 非路由的頁內錨點（關於頁的 #how、#limits）只捲動、不動網址，免得把目前路由洗掉。
+  document.addEventListener('click', e => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a.target === '_blank') return;
+    const href = a.getAttribute('href');
+    if (href.startsWith('#/')) { e.preventDefault(); go(href); return; }
+    let t = null;
+    try { t = href.length > 1 && document.getElementById(decodeURIComponent(href.slice(1))); } catch (err) { t = null; }
+    if (t) { e.preventDefault(); t.scrollIntoView(); }
+  });
 
   // ── Helpers ─────────────────────────────────────────────────────────────────
   function esc(s) {
@@ -579,7 +733,13 @@
   function renderKbRows() {
     const container = $('#wiki-kb');
     if (!container) return;
-    const all = buildKbList();
+    // 母頁那一列的日期（與排序）取整個家族（母頁＋真子題）最新的 lastNewsUpdate：
+    // 子頁不在列表上，子題今天動了，母頁列卻停在舊日期，讀者就看不出這一族有新東西
+    const all = buildKbList().map(i => {
+      const fam = childKidsOf(i.id).map(k => k.lastNewsUpdate || '').concat(i.lastNewsUpdate || '');
+      const newest = fam.reduce((m, d) => (d > m ? d : m), '');
+      return newest && newest !== (i.lastNewsUpdate || '') ? { ...i, lastNewsUpdate: newest } : i;
+    });
     if (!all.length) return;
     const _d = new Date(); const today = `${_d.getFullYear()}-${String(_d.getMonth()+1).padStart(2,'0')}-${String(_d.getDate()).padStart(2,'0')}`;
     const sorted = sortItems(all, kbSort.key, kbSort.dir);
@@ -1408,7 +1568,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
         const dateObj = new Date(d.date + 'T00:00:00Z');
         const dow = isNaN(dateObj) ? '' : DOW_NAMES[dateObj.getUTCDay()];
         const dateCls = 'arch__row__date' + (isLatest ? ' arch__row__date--latest' : '');
-        parts.push(`<a href="#${esc(d.date)}" class="arch__row" onclick="event.preventDefault();openDigestPage('${esc(d.date)}')">
+        parts.push(`<a href="${esc(routeHash({ view: 'daily', id: d.date }))}" class="arch__row">
   <div class="${dateCls}">${esc(d.date.slice(5))}<span class="dow">${esc(dow)}</span></div>
   <div class="arch__row__focus">${esc(d.preview)}</div>
   <div class="arch__row__count">${d.kind === 'reader' ? (d.itemCount || 0) : (d.articleCount || 0)}<span class="unit">${d.kind === 'reader' ? 'pages' : 'items'}</span></div>
@@ -1551,30 +1711,58 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     };
   }
 
+  // 渲染出來的 wikilink 一律是帶 data-wl-* 的按鈕，不掛 onclick：點擊／滑過／鍵盤 focus
+  // 由下方「就地預覽」的委派處理器接手（點一下浮出預覽，預覽裡的「前往」才走路由換頁；
+  // 鍵盤 Enter 直接前往）。三種目標：
+  //   data-wl-page（＋data-wl-anchor） wiki 頁／某一段
+  //   data-wl-date                     站上有的日報（[[news/YYYY-MM-DD]]）
+  //   data-wl-self（＋data-wl-anchor） [[#本頁標題]]
   function wikilinkButtonHtml(raw, opts = {}) {
     const { page: p, anchor, alias } = parseWikilink(raw);
     const cls = 'detail__wikilink detail__wikilink--link' + (opts.short ? ' detail__wikilink--short' : '');
+    const aria = 'aria-expanded="false" aria-haspopup="dialog"';
     // [[#標題]] — 同頁段落跳轉，不離開目前頁面
     if (!p) {
       if (!anchor) return '';
-      return `<button class="${cls}" onclick="scrollToAnchor('${jsStr(anchor)}')">${esc(alias || anchor)}</button>`;
+      return `<button type="button" class="${cls}" data-wl-self="1" data-wl-anchor="${esc(anchor)}" ${aria}>${esc(alias || anchor)}</button>`;
     }
-    // news/ links have no detail page — render as plain span
-    if (p.startsWith('news/')) return `<span class="detail__wikilink">${esc(alias || p)}</span>`;
-    // resolve id + type from path prefix
-    let wiId, wiType;
-    if (p.startsWith('entities/')) { wiId = p.slice(9); wiType = 'entity'; }
-    else if (p.startsWith('topics/')) { wiId = p.slice(7); wiType = 'topic'; }
-    else if (p === 'feature-radar')  { wiId = 'feature-radar'; wiType = 'radar'; }
-    else if (p === 'overview' || p.startsWith('feature-radar-archive')) { wiId = p; wiType = 'overview'; }
-    else {
-      const wdata = window.WIKI_DATA || {};
-      wiId = p;
-      wiType = (wdata.topics || []).some(t => t.id === p) ? 'topic' : 'entity';
+    // news/ 連結：站上有那天的日報才變成真連結，沒有就維持純文字
+    if (p.startsWith('news/')) {
+      const date = p.slice(5);
+      if (digestEntry(date)) {
+        return `<button type="button" class="${cls} detail__wikilink--news" data-wl-date="${esc(date)}" ${aria}>${esc(alias || date + ' 日報')}</button>`;
+      }
+      return `<span class="detail__wikilink">${esc(alias || p)}</span>`;
     }
+    const wiId = wikilinkTargetId(p);
     const label = alias || wikiPageName(wiId) || (opts.short ? p.split('/').pop() : p);
-    const anchorArg = anchor ? `,'${jsStr(anchor)}'` : '';
-    return `<button class="${cls}" onclick="openWikiPage('${jsStr(wiId)}','${wiType}'${anchorArg})">${esc(label)}</button>`;
+    return `<button type="button" class="${cls}" data-wl-page="${esc(wiId)}"${anchor ? ` data-wl-anchor="${esc(anchor)}"` : ''} ${aria}>${esc(label)}</button>`;
+  }
+
+  // wikilink 路徑 → 頁 id（entities/x、topics/x、根頁 feature-radar／overview／feature-radar-archive-*）
+  function wikilinkTargetId(p) {
+    if (p.startsWith('entities/')) return p.slice(9);
+    if (p.startsWith('topics/')) return p.slice(7);
+    return p;
+  }
+
+  // 頁 id → openWikiPage 的 type（只影響詳頁的型別標籤 fallback）
+  function wikiTypeOf(id) {
+    if (id === 'feature-radar') return 'radar';
+    if (id === 'overview' || /^feature-radar-archive/.test(id)) return 'overview';
+    const wdata = window.WIKI_DATA || {};
+    return (wdata.topics || []).some(t => t.id === id) ? 'topic' : 'entity';
+  }
+
+  function digestIndexList() { return (window.WIKI_DATA || {}).digestIndex || []; }
+  let _digestByDate = null, _digestByDateSrc = null;
+  function digestEntry(date) {
+    const idx = digestIndexList();
+    if (_digestByDateSrc !== idx) { _digestByDate = new Map(idx.map(d => [d.date, d])); _digestByDateSrc = idx; }
+    return _digestByDate.get(date) || null;
+  }
+  function latestDigestDate() {
+    return digestIndexList().reduce((m, d) => (d.date > m ? d.date : m), '');
   }
 
   function linkifyWikilinks(html) {
@@ -1727,19 +1915,250 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
 
   // [[頁面#錨點]] 的落地點：錨點文字走 headingSlug 對上 addHeadingIds 產的 id。
   // 對不上就不捲（頁面標題改名是常態，讀者停在頁首仍讀得到內容）。
+  // 目錄對重名標題用的是 addHeadingIds 產的 id（如 `2026-11-1`），故 slug 對不上時再試原字串當 id。
   window.scrollToAnchor = function (anchorText) {
-    const id = headingSlug(String(anchorText || ''));
-    if (!id) return false;
-    const el = document.getElementById(id);
+    const raw = String(anchorText || '');
+    const id = headingSlug(raw);
+    const el = (id && document.getElementById(id)) || (raw && document.getElementById(raw));
     if (!el) return false;
     // 刻意用瞬移不用 smooth：跨頁跳段常是數千 px，平滑動畫既慢又暈。
-    // 扣掉 sticky topbar 高度，否則標題會被壓在工具列底下。
-    const bar = document.querySelector('.detail__topbar');
-    const pad = (bar ? bar.getBoundingClientRect().height : 0) + 12;
-    const top = el.getBoundingClientRect().top + window.scrollY - pad;
+    // 扣掉所有黏在頂部的列（導覽列＋詳頁工具列＋窄螢幕目錄列），否則標題會被壓在底下。
+    const top = el.getBoundingClientRect().top + window.scrollY - stickyOffset() - 12;
     window.scrollTo(0, Math.max(0, Math.round(top)));
     return true;
   };
+
+  // 視窗頂端被黏性元素蓋住的高度：詳頁工具列（它自己黏在導覽列下方）＋窄螢幕目錄列
+  function stickyOffset() {
+    const bar = document.querySelector('#view-detail.is-active .detail__topbar');
+    let y;
+    if (bar) y = (parseFloat(getComputedStyle(bar).top) || 0) + bar.offsetHeight;
+    else { const nav = document.querySelector('.nav'); y = nav ? nav.offsetHeight : 0; }
+    const m = document.querySelector('#view-detail.is-active .wtoc-m');
+    if (m && m.offsetHeight) { const s = m.querySelector('summary'); y += s ? s.offsetHeight : 0; }
+    return y;
+  }
+
+  // ── 頁內目錄（wiki 單頁）────────────────────────────────────────────────────
+  // 桌機：正文右側黏性目錄；≤860px：黏在工具列下方的下拉，摺疊時顯示目前所在節。
+  // h2 少於 3 個且標題總數少於 6 的短頁不顯示。目錄項是真的路由連結（#/wiki/<id>/<標題>），點擊走 go()。
+  // 內容一律不收合（全庫三百多個錨點指向月份標題，收合會打壞跳轉與頁內搜尋——已裁決）。
+  let toc = null;
+  function tocReset() {
+    toc = null;
+    const d = document.querySelector('#view-detail .detail');
+    if (d) d.classList.remove('detail--wtoc');
+  }
+  function tocTopVar() {
+    const bar = document.querySelector('#view-detail .detail__topbar');
+    if (!bar || !bar.offsetHeight) return;
+    const y = (parseFloat(getComputedStyle(bar).top) || 0) + bar.offsetHeight;
+    document.documentElement.style.setProperty('--wtoc-top', Math.round(y) + 'px');
+  }
+  function buildToc(id) {
+    const content = $('#detail-content');
+    const detail = document.querySelector('#view-detail .detail');
+    const body = content && content.querySelector('.detail__body');
+    if (!body || !detail) return;
+    const heads = Array.from(body.querySelectorAll(':scope > h2[id], :scope > h3[id]'));
+    // 短頁（h2 少於 3）不顯示；但 h2 少、底下 h3 一長串的長頁（如已知問題：2 個 h2、十幾組 h3）照樣要有
+    if (heads.filter(h => h.tagName === 'H2').length < 3 && heads.length < 6) return;
+    const items = heads.map(h => {
+      const text = h.textContent.replace(/\s+/g, ' ').trim();
+      return { el: h, id: h.id, text, anchor: headingSlug(text) === h.id ? text : h.id, sub: h.tagName === 'H3' };
+    });
+    const links = items.map(it =>
+      `<a class="wtoc__a${it.sub ? ' wtoc__a--sub' : ''}" href="${esc(routeHash({ view: 'page', id, anchor: it.anchor }))}" data-for="${esc(it.id)}">${esc(it.text)}</a>`).join('');
+    // 版面：原本全部內容進左欄，右欄放黏性目錄
+    const main = document.createElement('div');
+    main.className = 'wtoc-main';
+    while (content.firstChild) main.appendChild(content.firstChild);
+    const aside = document.createElement('aside');
+    aside.className = 'wtoc';
+    aside.setAttribute('aria-label', '本頁目錄');
+    aside.innerHTML = `<div class="wtoc__h">本頁目錄</div><nav class="wtoc__list">${links}</nav>`;
+    const wrap = document.createElement('div');
+    wrap.className = 'wtoc-wrap';
+    wrap.appendChild(main);
+    wrap.appendChild(aside);
+    content.appendChild(wrap);
+    const m = document.createElement('details');
+    m.className = 'wtoc-m';
+    m.innerHTML = `<summary><span class="wtoc-m__label">本頁目錄</span><span class="wtoc-m__cur"></span></summary><nav class="wtoc-m__list">${links}</nav>`;
+    m.addEventListener('click', e => { if (e.target.closest('a')) m.open = false; });
+    body.parentNode.insertBefore(m, body);
+    detail.classList.add('detail--wtoc');
+    toc = { items, aside, m, cur: null };
+    tocTopVar();
+    tocSpy();
+  }
+  function tocSpy() {
+    if (!toc || !document.querySelector('#view-detail.is-active')) return;
+    const line = stickyOffset() + 24;
+    let cur = toc.items[0];
+    for (const it of toc.items) { if (it.el.getBoundingClientRect().top <= line) cur = it; else break; }
+    if (toc.cur === cur.id) return;
+    toc.cur = cur.id;
+    [toc.aside, toc.m].forEach(box => box.querySelectorAll('.wtoc__a').forEach(a => {
+      const on = a.dataset.for === cur.id;
+      a.classList.toggle('is-on', on);
+      if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+    }));
+    const label = toc.m.querySelector('.wtoc-m__cur');
+    if (label) label.textContent = cur.text;
+    // 側欄自己會捲（長目錄）：讓目前節留在側欄可視範圍內，只捲側欄、不動視窗
+    const a = toc.aside.querySelector('.wtoc__a.is-on'), box = toc.aside;
+    if (a && box.scrollHeight > box.clientHeight + 2) {
+      if (a.offsetTop < box.scrollTop + 30 || a.offsetTop + a.offsetHeight > box.scrollTop + box.clientHeight - 30) {
+        box.scrollTop = Math.max(0, a.offsetTop - box.clientHeight / 3);
+      }
+    }
+  }
+  function tocRefresh() { if (toc) { toc.cur = null; tocSpy(); } }
+  let _tocTick = false;
+  window.addEventListener('scroll', () => {
+    if (!toc || _tocTick) return;
+    _tocTick = true;
+    setTimeout(() => { _tocTick = false; tocSpy(); }, 60);
+  }, { passive: true });
+  window.addEventListener('resize', () => { tocTopVar(); tocRefresh(); closePeek(); });
+
+  // ── 正文連結就地預覽 ─────────────────────────────────────────────────────────
+  // 對 wiki 單頁、日報、週報裡渲染出來的 wikilink（wikilinkButtonHtml 產的 data-wl-* 按鈕）生效。
+  // 可 hover 的裝置：滑過 180ms 浮出、離開 250ms 後關閉；點擊（含觸控）：點一下浮出並釘住，
+  // 浮層裡的「前往」才換頁；鍵盤：focus 浮出、Enter 直接前往。Esc 與點外面關閉。
+  // 內容只用已載入的 WIKI_DATA（不為預覽去抓整頁 markdown）。
+  const WL_SEL = '.detail__wikilink--link[data-wl-page], .detail__wikilink--link[data-wl-date], .detail__wikilink--link[data-wl-self]';
+  const WL_HOVER_MQ = window.matchMedia ? window.matchMedia('(hover: hover) and (pointer: fine)') : null;
+  const wlCanHover = () => !!(WL_HOVER_MQ && WL_HOVER_MQ.matches);  // 每次現查：平板接鍵鼠、裝置模擬會變
+  const peek = { el: null, for: null, pinned: false, openT: 0, closeT: 0 };
+
+  function closePeek() {
+    clearTimeout(peek.openT); clearTimeout(peek.closeT);
+    if (peek.el) peek.el.remove();
+    if (peek.for) { peek.for.setAttribute('aria-expanded', 'false'); peek.for.removeAttribute('aria-controls'); }
+    peek.el = null; peek.for = null; peek.pinned = false;
+  }
+
+  function wlHref(wl) {
+    const ds = wl.dataset;
+    if (ds.wlDate) return routeHash({ view: 'daily', id: ds.wlDate });
+    if (ds.wlPage) return routeHash({ view: 'page', id: ds.wlPage, anchor: ds.wlAnchor || '' });
+    if (ds.wlSelf && curRoute && curRoute.view === 'page') return routeHash({ view: 'page', id: curRoute.id, anchor: ds.wlAnchor || '' });
+    return '';
+  }
+  function wlActivate(wl) {
+    const h = wlHref(wl);
+    if (h) go(h);
+    else if (wl.dataset.wlAnchor) scrollToAnchor(wl.dataset.wlAnchor);
+  }
+
+  function peekData(wl) {
+    const ds = wl.dataset;
+    if (ds.wlDate) {
+      const e = digestEntry(ds.wlDate);
+      if (!e) return null;
+      const n = e.kind === 'reader' ? `當天更新 ${e.itemCount || 0} 頁` : `${e.articleCount || 0} 則新聞`;
+      return { kind: '日報', name: `${ds.wlDate} 日報`, sec: '', gist: e.preview || '', date: n, go: '前往這一天' };
+    }
+    const latest = latestDigestDate();
+    let id = ds.wlPage, self = false;
+    if (ds.wlSelf) {
+      if (!curRoute || curRoute.view !== 'page') {
+        return { kind: '本頁', name: ds.wlAnchor || '', sec: '', gist: '', date: '', go: '前往這一段' };
+      }
+      id = curRoute.id; self = true;
+    }
+    const info = pageInfo(id);
+    let kind;
+    const curPage = curRoute && curRoute.view === 'page' ? curRoute.id : null;
+    const fam = curPage ? familyOf(curPage) : null;
+    if (self || id === curPage) kind = '本頁';
+    else if (fam && fam.members.includes(id)) kind = id === fam.root ? '同家族 · 母頁' : '同家族 · 子題';
+    else if (info.role === 'archive') kind = '封存頁';
+    else kind = info.domain ? info.domain.replace(/^[^\s]+\s/, '') : 'wiki';
+    const date = info.date ? `更新 ${info.date}${info.date === latest ? ' · 最新' : ''}` : '';
+    return {
+      kind, name: info.name, sec: ds.wlAnchor ? `§ ${ds.wlAnchor}` : '',
+      gist: info.gist, date, go: ds.wlAnchor ? '前往這一段' : '前往這一頁',
+    };
+  }
+
+  function openPeek(wl, pinned) {
+    if (peek.for === wl) { if (pinned) peek.pinned = true; return; }
+    closePeek();
+    const d = peekData(wl);
+    if (!d) return;
+    const el = document.createElement('div');
+    el.className = 'wpeek';
+    el.id = 'wpeek';
+    el.setAttribute('role', 'dialog');
+    el.setAttribute('aria-label', `${d.name} 預覽`);
+    el.innerHTML = `<div class="wpeek__kind">${esc(d.kind)}</div>
+<div class="wpeek__name">${esc(d.name)}</div>
+${d.sec ? `<div class="wpeek__sec">${esc(d.sec)}</div>` : ''}
+${d.gist ? `<div class="wpeek__gist">${esc(d.gist)}</div>` : ''}
+<div class="wpeek__foot"><span class="wpeek__date">${esc(d.date)}</span><button type="button" class="wpeek__go">${esc(d.go)} →</button></div>`;
+    document.body.appendChild(el);
+    // 定位：夾在視窗內（不造成橫向捲動），下方放不下就翻到上方
+    const rects = wl.getClientRects();
+    const first = rects[0] || wl.getBoundingClientRect(), last = rects[rects.length - 1] || first;
+    const vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    const w = el.offsetWidth, h = el.offsetHeight;
+    const left = Math.max(8, Math.min(first.left, vw - w - 8));
+    let top = last.bottom + 6;
+    if (top + h > vh - 8 && first.top - h - 6 >= stickyOffset() + 4) top = first.top - h - 6;
+    el.style.left = Math.round(left + window.scrollX) + 'px';
+    el.style.top = Math.round(top + window.scrollY) + 'px';
+    peek.el = el; peek.for = wl; peek.pinned = !!pinned;
+    wl.setAttribute('aria-expanded', 'true');
+    wl.setAttribute('aria-controls', 'wpeek');
+  }
+
+  document.addEventListener('click', e => {
+    const goBtn = e.target.closest && e.target.closest('.wpeek__go');
+    if (goBtn && peek.for) { const wl = peek.for; closePeek(); wlActivate(wl); return; }
+    const wl = e.target.closest && e.target.closest(WL_SEL);
+    if (wl) {
+      e.preventDefault();
+      if (e.ctrlKey || e.metaKey) { const h = wlHref(wl); if (h) window.open(h, '_blank'); return; }
+      if (e.detail === 0) { closePeek(); wlActivate(wl); return; }  // 鍵盤 Enter／空白鍵：直接前往
+      if (peek.for === wl) { if (peek.pinned) closePeek(); else peek.pinned = true; return; }
+      openPeek(wl, true);
+      return;
+    }
+    if (peek.el && !peek.el.contains(e.target)) closePeek();
+  });
+  document.addEventListener('mouseover', e => {
+    if (!wlCanHover() || !e.target.closest) return;
+    const wl = e.target.closest(WL_SEL);
+    if (wl || (peek.el && peek.el.contains(e.target))) clearTimeout(peek.closeT);
+    if (wl && peek.for !== wl && !peek.pinned) {
+      clearTimeout(peek.openT);
+      peek.openT = setTimeout(() => openPeek(wl, false), 180);
+    }
+  });
+  document.addEventListener('mouseout', e => {
+    if (!wlCanHover() || !e.target.closest) return;
+    const wl = e.target.closest(WL_SEL);
+    const fromPeek = peek.el && peek.el.contains(e.target);
+    if (!wl && !fromPeek) return;
+    const to = e.relatedTarget;
+    if (to && ((wl && wl.contains(to)) || (peek.el && peek.el.contains(to)) || (peek.for && peek.for.contains(to)))) return;
+    clearTimeout(peek.openT);
+    if (peek.el && !peek.pinned) { clearTimeout(peek.closeT); peek.closeT = setTimeout(closePeek, 250); }
+  });
+  document.addEventListener('focusin', e => {
+    const wl = e.target.closest && e.target.closest(WL_SEL);
+    if (wl && wl.matches(':focus-visible')) { clearTimeout(peek.closeT); openPeek(wl, false); return; }
+    if (peek.el && !peek.pinned && !peek.el.contains(e.target)) closePeek();
+  });
+  // Esc 先關預覽（capture：搶在「Esc 關詳頁」之前，並擋下它）
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || !peek.el) return;
+    closePeek();
+    e.stopPropagation();
+  }, true);
 
   // ── Weekly reports — journal layout（期刊版面，見 web-reader-design.md）──────
   function weeklySectionHeader(labelChars, en) {
@@ -1986,7 +2405,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     container.innerHTML = `
 <div class="weekly-latest" id="weekly-latest-slot"></div>
 ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 · 最新一份預設展開</div><div class="weekly-list-h">歷週</div><div class="weekly-list">${older.map(w => `
-  <a href="#${esc(w.id)}" class="weekly-row" onclick="event.preventDefault();openWeeklyPage('${esc(w.id)}')">
+  <a href="${esc(routeHash({ view: 'weekly-issue', id: w.id }))}" class="weekly-row">
     <div class="weekly-row__id">${esc(w.id)}</div>
     <div class="weekly-row__preview">${esc(w.preview || '')}</div>
   </a>`).join('')}</div>` : ''}`;
@@ -2004,39 +2423,46 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     }
   }
 
-  window.openWeeklyPage = async function (id) {
-    detailReturnView = 'weekly';
-    const backLabel = $('#detail-back-label');
-    if (backLabel) backLabel.textContent = '週報';
+  // 詳頁的公開入口：全部只推一筆路由，實際渲染由 route() 呼叫 render*Page
+  window.openWeeklyPage = function (id) { go(routeHash({ view: 'weekly-issue', id })); };
+  window.openDigestPage = function (date) { go(routeHash({ view: 'daily', id: date })); };
+  window.openWikiPage = function (id, type, anchor) { go(routeHash({ view: 'page', id, anchor: anchor || '' })); };
+
+  // 詳頁換內容前的共同準備：顯示詳頁、清掉上一頁留下的目錄版面
+  function beginDetail(key, crumbText, mono) {
+    showView('detail');
+    if (currentDetail === key) return false;  // 同一頁（換錨點、從別頁返回）：不重畫
+    currentDetail = '';
     const crumb = $('#detail-breadcrumb');
-    if (crumb) { crumb.textContent = id; crumb.style.cssText = 'font-family:var(--font-mono);font-size:var(--fs-meta);color:var(--tan-7)'; }
-
-    switchView('detail', null);
+    if (crumb) {
+      crumb.textContent = crumbText;
+      crumb.style.cssText = mono ? 'font-family:var(--font-mono);font-size:var(--fs-meta);color:var(--tan-7)' : '';
+    }
+    tocReset();
     setDetailLoading('載入中…');
+    return true;
+  }
 
+  async function renderWeeklyPage(id, seq) {
+    if (!beginDetail('weekly:' + id, id, true)) return;
     let w;
     try {
       w = await fetchWeekly(id);
     } catch (e) {
-      setDetailLoading(`載入失敗：${esc(id)}.json`);
+      if (seq === routeSeq) setDetailLoading(`載入失敗：${esc(id)}.json`);
       console.error(e);
       return;
     }
-
+    if (seq !== routeSeq) return;
     $('#detail-content').innerHTML = renderWeeklyJournal(w);
     makeTablesSortable($('#detail-content'));
-  };
+    currentDetail = 'weekly:' + id;
+  }
 
   // ── Open wiki entity/topic as full page ──────────────────────────────────────
-  window.openWikiPage = async function (id, type, anchor) {
-    detailReturnView = 'wiki';
-    const backLabel = $('#detail-back-label');
-    if (backLabel) backLabel.textContent = 'Wiki 知識庫';
+  async function renderWikiPage(id, type, seq) {
+    if (!beginDetail('page:' + id, id, false)) return;
     const crumb = $('#detail-breadcrumb');
-    if (crumb) crumb.textContent = id;
-
-    switchView('detail', null);
-    setDetailLoading('載入中…');
 
     let item;
     // feature-radar is embedded in data.js — no fetch needed
@@ -2047,11 +2473,12 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
       try {
         item = await fetchWiki(id);
       } catch(e) {
-        setDetailLoading(`載入失敗：${esc(id)}.json`);
+        if (seq === routeSeq) setDetailLoading(`載入失敗：${esc(id)}.json`);
         console.error(e);
         return;
       }
     }
+    if (seq !== routeSeq) return;
 
     // strip H1 + front-matter metadata, render markdown + wikilinks
     const bodyHtml = renderMarkdownBody(item.markdown || '');
@@ -2097,14 +2524,22 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     const archiveKids = kids.filter(k => k.pageRole === 'archive');
     const subKids = kids.filter(k => k.pageRole !== 'archive' && k.pageRole !== 'redirect');
     const kidLink = k => `<button class="detail__kid-link" onclick="openWikiPage('${esc(k.id)}','${k._kbBaseType}')">${esc(k.name || k.id)}</button>`;
+    // 母頁的子題：每個子題一列＝頁名＋它自己的最新一句＋更新日（取代原本一行頁名連結）
+    const latestDay = latestDigestDate();
     const subHtml = subKids.length
-      ? `<div class="detail__subtopics"><span class="detail__subtopics-label">本頁的子題</span>${subKids.map(kidLink).join('')}</div>`
+      ? `<section class="wkids" aria-label="本頁的子題"><div class="wkids__h">本頁的子題<small>${subKids.length} 頁</small></div>${subKids.map(k => {
+          const info = pageInfo(k.id);
+          return wrowHtml(k.id, info.name, info.gist, info.date, '', false, !!latestDay && info.date === latestDay);
+        }).join('')}</section>`
       : '';
-    const olderHtml = archiveKids.length
-      ? `<section class="detail__older"><div class="wiki__section-h">更早的紀錄</div>
-<p class="detail__older-note">從本頁搬出的原始條目，一字未刪，只是不放在主頁上。</p>
+    const olderList = archiveKids.length
+      ? `<p class="detail__older-note">從本頁搬出的原始條目，一字未刪，只是不放在主頁上。</p>
 <ul class="detail__older-list">${archiveKids.map(k =>
-          `<li>${kidLink(k)}${k.lastNewsUpdate ? `<span class="detail__older-date">條目記到 ${esc(k.lastNewsUpdate)}</span>` : ''}</li>`).join('')}</ul></section>`
+          `<li>${kidLink(k)}${k.lastNewsUpdate ? `<span class="detail__older-date">條目記到 ${esc(k.lastNewsUpdate)}</span>` : ''}</li>`).join('')}</ul>`
+      : '';
+    // 人物頁維持原排列（更早的紀錄在關聯區之前）；其他頁「往回看」接在「往哪去」之後
+    const olderHtml = olderList
+      ? `<section class="detail__older"><div class="wiki__section-h">${isPerson ? '更早的紀錄' : '往回看 · 更早的紀錄'}</div>${olderList}</section>`
       : '';
 
     $('#detail-content').innerHTML = `
@@ -2115,42 +2550,38 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
   ${matrixRoleChipHtml(item)}
 </div>
 ${crumbHtml}
+${familyBarHtml(id)}
 <h1 class="detail__h1">${esc(item.name)}</h1>
 ${isPerson ? personHeadHtml(item) : (metaRows.length ? `<div class="detail__meta">${metaHtml}</div>` : '')}
 ${trackerHtml}
 ${subHtml}
 <div class="detail__body">${bodyHtml}</div>
-${olderHtml}
-<div class="detail__minimap" id="detail-minimap"></div>`;
+${isPerson ? olderHtml : ''}
+<div class="detail__minimap" id="detail-minimap"></div>
+${isPerson ? '' : olderHtml}`;
     if (isPerson) renderPersonRel(id, $('#detail-minimap'));
-    else renderMiniMap(id, $('#detail-minimap'));
+    else renderOnward(id, $('#detail-minimap'));
     makeTablesSortable($('#detail-content'));
     enhanceCallout($('#detail-content'));
     if (id === 'community-tech-tools') injectToolsInsights($('#detail-content'));
-    // innerHTML 是同步的，直接捲即可；表格增強改動高度時第一次可能落空，補一次重試。
-    // 不用 requestAnimationFrame——分頁在背景時 rAF 會被節流到不觸發。
-    if (anchor && !scrollToAnchor(anchor)) setTimeout(() => scrollToAnchor(anchor), 80);
-  };
+    familyBarScroll();
+    buildToc(id);
+    currentDetail = 'page:' + id;
+    // 錨點落點與捲動還原由 route() 在渲染完成後統一處理
+  }
 
   // ── Open archive digest as full page ─────────────────────────────────────────
-  window.openDigestPage = async function (date) {
-    detailReturnView = 'archive';
-    const backLabel = $('#detail-back-label');
-    if (backLabel) backLabel.textContent = '典藏';
-    const crumb = $('#detail-breadcrumb');
-    if (crumb) { crumb.textContent = date; crumb.style.cssText = 'font-family:var(--font-mono);font-size:var(--fs-meta);color:var(--tan-7)'; }
-
-    switchView('detail', null);
-    setDetailLoading('載入中…');
-
+  async function renderDigestPage(date, seq) {
+    if (!beginDetail('daily:' + date, date, true)) return;
     let d;
     try {
       d = await fetchDigest(date);
     } catch(e) {
-      setDetailLoading(`載入失敗：${esc(date)}.json`);
+      if (seq === routeSeq) setDetailLoading(`載入失敗：${esc(date)}.json`);
       console.error(e);
       return;
     }
+    if (seq !== routeSeq) return;
 
     const wrapper = document.createElement('div');
     wrapper.className = 'feed';
@@ -2159,13 +2590,217 @@ ${olderHtml}
     $('#detail-content').innerHTML = '';
     $('#detail-content').appendChild(wrapper);
     makeTablesSortable($('#detail-content'));
+    currentDetail = 'daily:' + date;
+  }
+
+  // ── Close detail — 走瀏覽歷史；沒有站內歷史（直接開網址進來）才退回預設分頁 ──
+  window.closeDetail = function () {
+    if (curEntry && curEntry.depth > 0) history.back();
+    else go('#/' + defaultBackView(curRoute));
   };
 
-  // ── Close detail — return to previous view ───────────────────────────────────
-  window.closeDetail = function () {
-    const returnBtn = document.querySelector(`.nav__link[data-view="${detailReturnView}"]`);
-    switchView(detailReturnView, returnBtn);
-  };
+  // ── wiki 頁的共用資料：頁名、最新一句、更新日、領域、家族 ─────────────────────
+  let _kbIdx = null, _kbIdxSrc = null;
+  function kbIndex() {
+    const src = window.WIKI_DATA || null;
+    if (_kbIdxSrc !== src || !_kbIdx) {
+      const list = buildKbList();
+      const byId = {}, kids = {};
+      list.forEach(i => { byId[i.id] = i; });
+      list.forEach(i => {
+        if (!i.parent) return;
+        const pid = i.parent.split('/').pop();
+        (kids[pid] = kids[pid] || []).push(i);
+      });
+      _kbIdx = { list, byId, kids };
+      _kbIdxSrc = src;
+    }
+    return _kbIdx;
+  }
+  // 真子題（排除封存頁與已併回母頁的殼；判準同詳頁 subKids）
+  function childKidsOf(id) {
+    return (kbIndex().kids[id] || []).filter(k => k.pageRole !== 'archive' && k.pageRole !== 'redirect');
+  }
+
+  // 去掉 wikilink 與 markdown 記號，留一句可讀的純文字
+  function plainMd(s) {
+    return String(s || '')
+      .replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
+        const w = parseWikilink(raw);
+        if (w.alias) return w.alias;
+        if (!w.page) return w.anchor;
+        if (w.page.startsWith('news/')) return w.page.slice(5);
+        const id = wikilinkTargetId(w.page);
+        return wikiPageName(id) || id;
+      })
+      .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/%%[\s\S]*?%%/g, '')
+      .replace(/\*\*|__|[*`]/g, '')
+      .replace(/^\s*(?:>|#+|[-+]\s)\s*/gm, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  let _graphData = null;  // loadGraph() 成功後留一份，給預覽查非 kb 頁（overview 等）的名字
+  function pageInfo(id) {
+    const kb = kbIndex().byId[id];
+    const radar = (window.WIKI_DATA || {}).radar;
+    if (kb) {
+      const person = isPersonPage(kb);
+      return {
+        id, name: kb.name || id,
+        gist: person ? (kb.identity || plainMd(kb.latestHeadline || kb.summary)) : plainMd(kb.latestHeadline || kb.summary),
+        date: kb.lastNewsUpdate || kb.lastUpdated || '',
+        domain: kb.domain || '', role: kb.pageRole || '', known: true,
+      };
+    }
+    if (id === 'feature-radar' && radar) {
+      return { id, name: radar.name || '功能熱度雷達', gist: plainMd(radar.summary), date: radar.lastUpdated || '', domain: '', role: '', known: true };
+    }
+    const g = _graphData && _graphData.nodes.find(n => n.id === id);
+    return { id, name: (g && g.name) || wikiPageName(id) || id, gist: '', date: (g && g.lastNewsUpdate) || '', domain: (g && g.domain) || '', role: '', known: !!g };
+  }
+
+  // 頁頂家族切換列：子題頁＝母頁家族；有子題的母頁＝自己的家族；其餘沒有
+  function familyOf(id) {
+    const item = kbIndex().byId[id];
+    if (!item) return null;
+    let root = null;
+    if (item.parent && item.pageRole !== 'archive' && item.pageRole !== 'redirect') {
+      root = item.parent.split('/').pop();
+    } else if (childKidsOf(id).length) {
+      root = id;
+    }
+    if (!root || !kbIndex().byId[root]) return null;
+    const kids = childKidsOf(root);
+    if (!kids.length) return null;
+    return { root, members: [root].concat(kids.map(k => k.id)) };
+  }
+
+  // 分頁標籤：子題名去掉母頁名前綴，取「：」前的短名；兄弟頁「：」前都一樣（如「社群做法：…」）時改取後半
+  function familyTabLabels(fam) {
+    const byId = kbIndex().byId;
+    const rootName = (byId[fam.root].name || fam.root);
+    const cut = s => (s.length > 18 ? s.slice(0, 17) + '…' : s);
+    const heads = {}, tails = {};
+    fam.members.forEach(m => {
+      let n = byId[m].name || m;
+      if (m !== fam.root && n.startsWith(rootName) && n.length > rootName.length) n = n.slice(rootName.length).replace(/^[\s：:·—-]+/, '');
+      const i = n.search(/[：:]/);
+      heads[m] = i > 0 ? n.slice(0, i).trim() : n;
+      tails[m] = i > 0 ? n.slice(i + 1).trim() : '';
+    });
+    const kidHeads = fam.members.slice(1).map(m => heads[m]);
+    const shared = kidHeads.length > 1 && kidHeads.every(h => h === kidHeads[0]);
+    const out = {};
+    fam.members.forEach(m => { out[m] = cut(m !== fam.root && shared && tails[m] ? tails[m] : heads[m]); });
+    return out;
+  }
+
+  function familyBarHtml(id) {
+    const fam = familyOf(id);
+    if (!fam) return '';
+    const byId = kbIndex().byId, latest = latestDigestDate(), labels = familyTabLabels(fam);
+    const tabs = fam.members.map(m => {
+      const it = byId[m], on = m === id;
+      const dot = latest && it.lastNewsUpdate === latest
+        ? `<span class="wfam__dot" role="img" aria-label="最新一期日報有更新" title="最新一期日報（${esc(latest)}）有更新"></span>` : '';
+      return `<a class="wfam__tab${on ? ' is-on' : ''}" href="${esc(routeHash({ view: 'page', id: m }))}"${on ? ' aria-current="page"' : ''} title="${esc(it.name || m)}">${esc(labels[m])}${m === fam.root ? '<small>母頁</small>' : ''}${dot}</a>`;
+    }).join('');
+    return `<nav class="wfam" aria-label="${esc(byId[fam.root].name || fam.root)}：家族頁">${tabs}</nav>`;
+  }
+  // 窄螢幕橫捲時把目前分頁捲進可視範圍（只捲分頁列本身，不動視窗）
+  function familyBarScroll() {
+    const bar = document.querySelector('#detail-content .wfam');
+    const on = bar && bar.querySelector('.is-on');
+    if (!bar || !on || bar.scrollWidth <= bar.clientWidth) return;
+    bar.scrollLeft = Math.max(0, on.offsetLeft - bar.offsetLeft - 16);
+  }
+
+  // 「本頁的子題」「往哪去」共用的一列
+  function wrowHtml(id, name, gist, date, why, hidden, fresh) {
+    const dot = fresh ? '<span class="wfam__dot" role="img" aria-label="最新一期日報有更新" title="最新一期日報有更新"></span>' : '';
+    return `<a class="wrow" href="${esc(routeHash({ view: 'page', id }))}"${hidden ? ' hidden' : ''}>
+  <span class="wrow__name">${esc(name)}</span>
+  ${gist ? `<span class="wrow__gist">${esc(gist)}</span>` : '<span class="wrow__gist"></span>'}
+  <span class="wrow__meta">${esc(date || '')}${dot}</span>
+  ${why ? `<span class="wrow__why">${esc(why)}</span>` : ''}
+</a>`;
+  }
+
+  // ── 頁底「往哪去」：互相引用／引用本頁／也談到同樣主題 ─────────────────────
+  // 資料：graph.json 的 edges {s,d,body}（body＝正文連結數）與節點 alsoSee。
+  // 不列：本頁、封存頁、redirect 殼、feature-radar 月封存、同家族（已在頁頂切換列）。
+  function onwardGroups(id, graph, kbById, exclude) {
+    const skip = x => x === id || exclude.has(x) || /^feature-radar-archive/.test(x) ||
+      !!(kbById[x] && (kbById[x].pageRole === 'archive' || kbById[x].pageRole === 'redirect'));
+    const nodes = new Set(graph.nodes.map(n => n.id));
+    const out = new Map(), inn = new Map();
+    graph.edges.forEach(e => {
+      if (!(e.body > 0) || e.s === e.d) return;
+      if (e.s === id) out.set(e.d, (out.get(e.d) || 0) + e.body);
+      else if (e.d === id) inn.set(e.s, (inn.get(e.s) || 0) + e.body);
+    });
+    const mutual = [], inbound = [];
+    inn.forEach((m, x) => {
+      if (skip(x) || !nodes.has(x)) return;
+      const o = out.get(x) || 0;
+      if (o > 0) mutual.push({ id: x, out: o, in: m });
+      else inbound.push({ id: x, out: 0, in: m });
+    });
+    mutual.sort((a, b) => (b.out + b.in) - (a.out + a.in) || (a.id < b.id ? -1 : 1));
+    inbound.sort((a, b) => b.in - a.in || (a.id < b.id ? -1 : 1));
+    const listed = new Set(mutual.concat(inbound).map(r => r.id));
+    const me = graph.nodes.find(n => n.id === id);
+    const topical = ((me && me.alsoSee) || [])
+      .filter(r => r && !listed.has(r.id) && !skip(r.id) && nodes.has(r.id))
+      .map(r => ({ id: r.id, out: out.get(r.id) || 0, shared: r.shared || [] }));
+    return { mutual, inbound, topical };
+  }
+
+  const ONWARD_SHOW = 5;
+  async function renderOnward(id, host) {
+    if (!host) return;
+    let data;
+    try { data = await loadGraph(); } catch (e) { host.remove(); return; }
+    if (!host.isConnected) return;
+    _graphData = data;
+    const fam = familyOf(id);
+    const exclude = new Set(fam ? fam.members : []);
+    childKidsOf(id).forEach(k => exclude.add(k.id));
+    const g = onwardGroups(id, data, kbIndex().byId, exclude);
+    const nameOf = x => (data.nodes.find(n => n.id === x) || {}).name || x;
+    const row = (r, why, i) => {
+      const info = pageInfo(r.id);
+      return wrowHtml(r.id, info.name, info.gist, info.date, why, i >= ONWARD_SHOW);
+    };
+    const group = (key, title, rows, whyOf) => {
+      if (!rows.length) return '';
+      const more = rows.length - ONWARD_SHOW;
+      return `<div class="wgo__grp" data-wgo="${key}">
+<div class="wgo__h">${esc(title)}<small>${rows.length} 頁${more > 0 ? `，列前 ${ONWARD_SHOW}` : ''}</small></div>
+${rows.map((r, i) => row(r, whyOf(r), i)).join('')}
+${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data-more="${more}">再列 ${more} 頁</button>` : ''}
+</div>`;
+    };
+    const inMap = data.nodes.some(n => n.id === id);
+    const body = group('mutual', '互相引用', g.mutual, r => (r.out === r.in ? `互相引用各 ${r.out} 處` : `本頁引用它 ${r.out} 處，它引用本頁 ${r.in} 處`))
+      + group('inbound', '引用本頁', g.inbound, r => `引用本頁 ${r.in} 處`)
+      + group('topical', '也談到同樣主題', g.topical, r => (r.shared.length ? `都談到 ${r.shared.map(nameOf).join('、')}` : `本頁引用它 ${r.out} 處`));
+    if (!body && !inMap) { host.remove(); return; }
+    host.classList.add('wgo');
+    host.innerHTML = `<div class="wiki__section-h">往哪去${inMap ? `<button class="map__link-btn" type="button" onclick="openMapAt('${esc(id)}')">在星圖上看 →</button>` : ''}</div>${body}`;
+    host.addEventListener('click', e => {
+      const b = e.target.closest('.wgo__more');
+      if (!b) return;
+      const grp = b.closest('.wgo__grp');
+      const open = b.getAttribute('aria-expanded') !== 'true';
+      grp.querySelectorAll('.wrow').forEach((el, i) => { if (i >= ONWARD_SHOW) el.hidden = !open; });
+      b.setAttribute('aria-expanded', String(open));
+      b.textContent = open ? '收合' : `再列 ${b.dataset.more} 頁`;
+    });
+    tocRefresh();
+  }
 
   // ── Search ───────────────────────────────────────────────────────────────────
   let _searchIdx  = -1;      // keyboard-selected result index
@@ -2716,7 +3351,7 @@ ${olderHtml}
     }
 
     // render today on load
-    renderLatestDigest();
+    viewReady.today = renderLatestDigest();
     rendered.today = true;
 
     // dynamically update ABOUT "last ingest" from digestIndex
@@ -2729,6 +3364,10 @@ ${olderHtml}
       if (lastEl) lastEl.innerHTML = `<em>${dateFmt}</em>`;
       if (subEl)  subEl.textContent = `${latest.articleCount} articles · 10 sources · curated daily`;
     }
+
+    // 依網址落到正確的頁（直接開網址、重新整理、PWA 啟動都走這裡）；捲動位置由路由自己還原
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    route();
   });
 
   // ── Map：wiki 連結地圖（data/graph.json，d3 首次開啟才載入）────────────────────
@@ -3585,7 +4224,7 @@ ${olderHtml}
     return s + '</svg>';
   }
 
-  // 頁底關聯（人物頁專用，非人物頁仍走 renderMiniMap）。
+  // 頁底關聯（人物頁專用，非人物頁走 renderOnward「往哪去」）。
   // 窗格寬 0 時載入（預覽窗格隱藏）：不畫圖、不除以 0；寬度回來靠四道保險補畫——
   //   ResizeObserver(host)＋IntersectionObserver(host)＋visibilitychange，再加 300ms 輪詢兜底
   //   （隱藏時瀏覽器暫停渲染，前三者可能遲遲不觸發）。輪詢只在「首次就是 0」時跑，host 離開 DOM 即停。
@@ -3681,68 +4320,6 @@ ${R.chips.length ? `<div class="pp-rel__chips"><span class="lbl">相關議題與
       const el = e.target.closest && e.target.closest('.pp-rel__node, .pp-rel__list li[data-id]');
       if (el) hi(el.dataset.id, t === 'mouseover' || t === 'focusin');
     }));
-  }
-
-  // ── 詳頁小星圖：這頁＋一跳鄰居，點鄰居直接跳頁 ─────────────────────────────
-  async function renderMiniMap(id, host) {
-    if (!host) return;
-    let d3, data;
-    try { [d3, data] = await Promise.all([loadD3(), loadGraph()]); } catch (e) { host.remove(); return; }
-    const me = data.nodes.find(n => n.id === id);
-    if (!me) { host.remove(); return; }
-    const byId = new Map(data.nodes.map(n => [n.id, n]));
-    let edges = data.edges.filter(e => (e.s === id || e.d === id) && e.body > 0);
-    if (!edges.length) edges = data.edges.filter(e => e.s === id || e.d === id);
-    if (!edges.length) { host.remove(); return; }
-    const nbIds = [...new Set(edges.map(e => e.s === id ? e.d : e.s))];
-    const nodes = [Object.assign({}, me, { _me: true })].concat(nbIds.map(x => Object.assign({}, byId.get(x))));
-    const links = edges.map(e => ({ source: e.s, target: e.d, n: e.body || e.n || 1 }));
-    const W = Math.min(host.clientWidth || 640, 760), H = nbIds.length > 14 ? 320 : 240;
-    host.innerHTML = `<div class="wiki__section-h">連結鄰居（${nbIds.length}）<button class="map__link-btn" onclick="openMapAt('${esc(id)}')">在星圖上看 →</button></div>`;
-    host.insertAdjacentHTML('beforeend', mapDomainMix(id, edges, byId));
-    const svg = d3.select(host).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('class', 'minimap__svg');
-    const link = svg.append('g').selectAll('line').data(links).join('line').attr('stroke', mapCss('--ink-4')).attr('stroke-opacity', 0.5).attr('stroke-width', l => 0.6 + Math.sqrt(l.n) * 0.5);
-    const node = svg.append('g').selectAll('circle').data(nodes).join('circle')
-      .attr('r', n => n._me ? 9 : 4 + Math.sqrt(n.inBody || 0) * 1.3)
-      .attr('fill', mapColor).attr('fill-opacity', n => n._me ? 1 : mapAgeOpacity(n.daysSinceNews))
-      .attr('stroke', n => n._me ? mapCss('--ochre-9') : 'none').attr('stroke-width', 2)
-      .attr('class', n => n._me ? 'minimap__node minimap__node--me' : 'minimap__node')
-      .on('click', (ev, n) => { if (!n._me && mapOpenable(n)) openWikiPage(n.id, n.pageType); });
-    node.append('title').text(n => n.name);
-    const label = svg.append('g').selectAll('text').data(nodes).join('text').attr('class', 'map__label').attr('text-anchor', 'middle')
-      .attr('font-size', 10.5).attr('dy', n => (n._me ? 9 : 4 + Math.sqrt(n.inBody || 0) * 1.3) + 11)
-      .text(n => n.name.length > 12 ? n.name.slice(0, 11) + '…' : n.name);
-    d3.forceSimulation(nodes)
-      .force('link', d3.forceLink(links).id(n => n.id).distance(nbIds.length > 14 ? 70 : 85))
-      .force('charge', d3.forceManyBody().strength(-160))
-      .force('center', d3.forceCenter(W / 2, H / 2))
-      .force('collide', d3.forceCollide().radius(18))
-      .force('x', d3.forceX(W / 2).strength(0.08)).force('y', d3.forceY(H / 2).strength(0.15))
-      .on('tick', () => {
-        nodes.forEach(n => { n.x = Math.max(14, Math.min(W - 14, n.x)); n.y = Math.max(14, Math.min(H - 18, n.y)); });
-        link.attr('x1', l => l.source.x).attr('y1', l => l.source.y).attr('x2', l => l.target.x).attr('y2', l => l.target.y);
-        node.attr('cx', n => n.x).attr('cy', n => n.y);
-        label.attr('x', n => n.x).attr('y', n => n.y);
-      });
-    // 你可能也想看：與本頁最相關的頁（build 端 related_pages 算好；達不到門檻就不顯示，不湊數）
-    // 卡片主文是那一頁自己的最新一句（讀者要的是「那頁在講什麼」），圖的理由只當底部輔助行
-    const recs = (me.alsoSee || []).map(r => Object.assign({ shared: r.shared, direct: r.direct }, byId.get(r.id))).filter(r => r && r.name);
-    if (recs.length) {
-      const kb = Object.fromEntries(buildKbList().map(i => [i.id, i]));
-      const plain = s => String(s || '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/[*`]/g, '');
-      host.insertAdjacentHTML('beforeend', `<div class="wiki__section-h" style="margin-top:18px">你可能也想看</div>
-<div class="alsosee">${recs.map(r => {
-        const k = kb[r.id] || {};
-        const gist = plain(k.latestHeadline || k.summary);
-        const date = k.lastNewsUpdate || r.lastNewsUpdate || '';
-        const shared = (r.shared || []).map(x => (byId.get(x) || {}).name || x).join('、');
-        return `<button type="button" class="alsosee__card" onclick="openWikiPage('${esc(r.id)}','${esc(r.pageType)}')">
-  <span class="alsosee__name">${esc(r.name)}</span>
-  ${gist ? `<span class="alsosee__gist">${esc(gist)}</span>` : ''}
-  <span class="alsosee__why">${date ? `<span class="alsosee__date">${esc(date)}</span>` : ''}${r.direct ? `與本頁互相引用 ${r.direct} 處` : shared ? `都談到 ${esc(shared)}` : ''}</span>
-</button>`;
-      }).join('')}</div>`);
-    }
   }
 
 })();

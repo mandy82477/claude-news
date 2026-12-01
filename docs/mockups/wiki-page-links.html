@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>示意：wiki 單頁的連結呈現</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-0:#F5F1E8; --bg-1:#EFEADD; --ink-1:#1A1814; --ink-2:#4A4640; --ink-3:#8A847A; --ink-4:#B8B2A4;
+  --border-2:rgba(26,24,20,.14); --border-strong:rgba(26,24,20,.32);
+  --ochre-9:#8E5F3D; --ochre-7:#B08968; --ochre-5:#C9A88A; --ochre-tint:rgba(176,137,104,.10);
+  --success:#6B8F6B;
+  --font-display:'Cormorant Garamond','Noto Serif TC',Georgia,serif;
+  --font-sans:'Inter','Noto Sans TC',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg-0:#14130F; --bg-1:#1C1A15; --ink-1:#EDE7D8; --ink-2:#B8B0A0; --ink-3:#807868; --ink-4:#4A463E;
+  --border-2:rgba(237,231,216,.10); --border-strong:rgba(237,231,216,.22);
+  --ochre-9:#D4A574; --ochre-7:#B08968; --ochre-5:#8E6B4F; --ochre-tint:rgba(176,137,104,.14); --success:#9DB89D; } }
+:root[data-theme="dark"] {
+  --bg-0:#14130F; --bg-1:#1C1A15; --ink-1:#EDE7D8; --ink-2:#B8B0A0; --ink-3:#807868; --ink-4:#4A463E;
+  --border-2:rgba(237,231,216,.10); --border-strong:rgba(237,231,216,.22);
+  --ochre-9:#D4A574; --ochre-7:#B08968; --ochre-5:#8E6B4F; --ochre-tint:rgba(176,137,104,.14); --success:#9DB89D; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg-0); color:var(--ink-1); font-family:var(--font-sans); font-size:16px; line-height:1.75; }
+button { font:inherit; color:inherit; background:none; border:none; padding:0; cursor:pointer; }
+.wrap { max-width:1080px; margin:0 auto; padding:0 16px 96px; }
+
+/* 示意說明列 */
+.demo { border-bottom:1px solid var(--border-2); background:var(--bg-1); }
+.demo__in { max-width:1080px; margin:0 auto; padding:10px 16px; display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; font-size:14px; color:var(--ink-2); }
+.demo__tag { font-family:var(--font-mono); font-size:12px; letter-spacing:.12em; color:var(--ochre-9); }
+.demo__btn { margin-left:auto; font-size:14px; color:var(--ink-2); border-bottom:1px solid var(--border-strong); }
+.demo__btn + .demo__btn { margin-left:0; }
+.note { display:none; font-size:14px; line-height:1.6; color:var(--ochre-9); border-left:2px solid var(--ochre-7); padding:2px 0 2px 10px; margin:10px 0; }
+.note b { font-family:var(--font-mono); font-weight:400; margin-right:6px; }
+body.show-notes .note { display:block; }
+
+/* 一、我在哪：麵包屑＋家族切換 */
+.where { padding-top:28px; }
+.crumbs { font-size:14px; color:var(--ink-3); }
+.crumbs button { color:var(--ink-2); border-bottom:1px solid var(--border-2); }
+.crumbs button:hover { color:var(--ochre-9); border-bottom-color:var(--ochre-5); }
+.family { display:flex; overflow-x:auto; border-bottom:1px solid var(--border-2); margin-top:14px; scrollbar-width:none; }
+.family::-webkit-scrollbar { display:none; }
+.family__tab { flex:none; font-size:14px; padding:7px 14px; color:var(--ink-3); border-bottom:2px solid transparent; margin-bottom:-1px; white-space:nowrap; }
+.family__tab:hover { color:var(--ink-2); border-bottom-color:var(--ochre-5); }
+.family__tab[aria-selected="true"] { color:var(--ochre-9); border-bottom-color:var(--ochre-9); }
+.family__tab small { font-family:var(--font-mono); font-size:12px; color:var(--ink-3); margin-left:6px; }
+.family__tab .dot { display:inline-block; width:5px; height:5px; border-radius:99px; background:var(--ochre-9); margin-left:6px; vertical-align:middle; }
+
+h1 { font-family:var(--font-display); font-weight:500; font-size:34px; line-height:1.25; margin:24px 0 6px; text-wrap:balance; }
+.lede { color:var(--ink-2); margin:0 0 6px; max-width:68ch; }
+.meta { font-family:var(--font-mono); font-size:12px; color:var(--ink-3); letter-spacing:.04em; }
+.pill { display:inline-block; font-size:14px; padding:0 8px; border:1px solid var(--success); color:var(--success); border-radius:2px; margin-right:6px; }
+.pill--gray { border-color:var(--border-strong); color:var(--ink-2); }
+
+/* 二、正文＋側欄目錄 */
+.layout { display:grid; grid-template-columns:minmax(0,1fr) 220px; gap:48px; margin-top:24px; }
+.body { min-width:0; max-width:70ch; }
+.body h2 { font-family:var(--font-display); font-weight:500; font-size:26px; margin:44px 0 10px; padding-top:14px; border-top:1px solid var(--border-2); scroll-margin-top:16px; }
+.body h3 { font-size:18px; font-weight:500; margin:28px 0 8px; scroll-margin-top:16px; }
+.body ul { padding-left:1.2em; margin:8px 0; }
+.body li { margin:8px 0; }
+.body b { font-weight:500; }
+.callout { border:1px solid var(--border-2); border-left:2px solid var(--ochre-7); background:var(--ochre-tint); padding:14px 18px; border-radius:2px; }
+.callout__h { font-size:14px; color:var(--ochre-9); margin-bottom:4px; }
+.callout ul { margin:0; }
+.quote { color:var(--ink-2); border-left:1px solid var(--border-strong); padding-left:14px; margin:10px 0; font-size:15px; }
+
+.toc { position:sticky; top:20px; align-self:start; font-size:14px; max-height:calc(100vh - 40px); overflow:auto; }
+.toc__h { font-family:var(--font-mono); font-size:12px; letter-spacing:.12em; color:var(--ink-3); margin-bottom:8px; }
+.toc a { display:block; color:var(--ink-3); text-decoration:none; padding:3px 0 3px 12px; border-left:1px solid var(--border-2); line-height:1.5; }
+.toc a.sub { padding-left:24px; }
+.toc a:hover { color:var(--ink-1); }
+.toc a.on { color:var(--ochre-9); border-left-color:var(--ochre-9); }
+.toc-m { display:none; }
+
+/* 正文連結＋就地預覽 */
+.wl { color:var(--ochre-9); border-bottom:1px solid var(--ochre-5); position:relative; text-align:left; }
+.wl:hover, .wl[aria-expanded="true"] { background:var(--ochre-tint); }
+.wl--news { font-family:var(--font-mono); font-size:13px; }
+.peek { position:absolute; z-index:20; width:min(360px, calc(100vw - 32px)); background:var(--bg-0); border:1px solid var(--border-strong); border-radius:2px; padding:14px 16px; font-size:14px; line-height:1.6; }
+.peek__kind { font-family:var(--font-mono); font-size:12px; letter-spacing:.1em; color:var(--ink-3); }
+.peek__name { font-family:var(--font-display); font-size:20px; font-weight:500; line-height:1.3; margin:2px 0; }
+.peek__sec { color:var(--ochre-9); margin-bottom:6px; }
+.peek__gist { color:var(--ink-2); margin:6px 0 10px; }
+.peek__foot { display:flex; justify-content:space-between; align-items:baseline; gap:12px; border-top:1px solid var(--border-2); padding-top:8px; }
+.peek__date { font-family:var(--font-mono); font-size:12px; color:var(--ink-3); }
+.peek__go { color:var(--ochre-9); border-bottom:1px solid var(--ochre-5); }
+
+/* 三、往哪去／往回看 */
+.onward { margin-top:56px; border-top:1px solid var(--border-strong); padding-top:20px; }
+.sec-h { display:flex; align-items:baseline; gap:12px; font-size:14px; letter-spacing:.3em; color:var(--ink-2); margin:28px 0 4px; }
+.sec-h small { letter-spacing:0; color:var(--ink-3); font-size:14px; }
+.sec-h .right { margin-left:auto; letter-spacing:0; color:var(--ochre-9); border-bottom:1px solid var(--ochre-5); }
+.rel { display:grid; grid-template-columns:minmax(0,15em) minmax(0,1fr) auto; gap:4px 20px; width:100%; text-align:left; padding:12px 0; border-bottom:1px solid var(--border-2); align-items:baseline; }
+.rel:hover { background:var(--bg-1); }
+.rel__name { font-weight:500; }
+.rel__gist { color:var(--ink-2); font-size:15px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.rel__meta { font-family:var(--font-mono); font-size:12px; color:var(--ink-3); white-space:nowrap; }
+.rel__why { grid-column:2 / -1; font-size:14px; color:var(--ink-3); }
+
+/* 母頁視圖：子題列 */
+.kids { margin-top:20px; border-top:1px solid var(--border-2); }
+#view-parent { display:none; }
+body.is-parent #view-parent { display:block; }
+body.is-parent #view-child { display:none; }
+
+.toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:var(--ink-1); color:var(--bg-0); font-size:14px; padding:8px 14px; border-radius:2px; opacity:0; pointer-events:none; transition:opacity .2s; max-width:calc(100vw - 32px); }
+.toast.on { opacity:1; }
+:focus-visible { outline:1px solid var(--ochre-9); outline-offset:2px; }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns:minmax(0,1fr); gap:0; }
+  .toc { display:none; }
+  .toc-m { display:block; position:sticky; top:0; z-index:10; background:var(--bg-0); border-bottom:1px solid var(--border-2); margin:16px -16px 0; padding:0 16px; }
+  .toc-m summary { list-style:none; padding:10px 0; font-size:14px; color:var(--ink-2); display:flex; justify-content:space-between; gap:12px; cursor:pointer; }
+  .toc-m summary::-webkit-details-marker { display:none; }
+  .toc-m summary span:last-child { color:var(--ink-3); font-family:var(--font-mono); font-size:12px; }
+  .toc-m a { display:block; padding:8px 0; color:var(--ink-2); text-decoration:none; border-top:1px solid var(--border-2); font-size:14px; }
+  .toc-m a.sub { padding-left:14px; }
+  h1 { font-size:28px; }
+  .body h2 { scroll-margin-top:52px; } .body h3 { scroll-margin-top:52px; }
+  .rel { grid-template-columns:minmax(0,1fr) auto; }
+  .rel__name { grid-row:1; grid-column:1; }
+  .rel__meta { grid-row:1; grid-column:2; }
+  .rel__gist, .rel__why { grid-column:1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .toast { transition:none; } }
+</style>
+</head>
+<body>
+
+<div class="demo"><div class="demo__in">
+  <span class="demo__tag">MOCKUP</span>
+  <span>wiki 單頁的連結呈現示意，內容取自 11-27 的「Claude Code 已知問題」頁。連結不會真的換頁。</span>
+  <button class="demo__btn" id="btn-notes">顯示改動說明</button>
+  <button class="demo__btn" id="btn-theme">切換明暗</button>
+</div></div>
+
+<div class="wrap">
+
+  <!-- 一、我在哪 -->
+  <div class="where">
+    <div class="crumbs"><button data-go="Wiki 知識庫">Wiki 知識庫</button> › <button data-view="parent">Claude Code</button> › <span id="crumb-here">已知問題</span></div>
+    <p class="note"><b>1</b>家族切換列：母頁與每個子頁頂端都是同一排，兄弟頁之間橫向切換，不必先退回母頁。小圓點＝今天有更新。現況只有母頁上一行頁名連結。</p>
+    <div class="family" role="tablist" aria-label="Claude Code 家族">
+      <button class="family__tab" role="tab" data-view="parent" aria-selected="false">Claude Code<small>母頁</small></button>
+      <button class="family__tab" role="tab" data-go="功能怎麼用" aria-selected="false">功能怎麼用</button>
+      <button class="family__tab" role="tab" data-view="child" aria-selected="true">已知問題<span class="dot" title="今天有更新"></span></button>
+      <button class="family__tab" role="tab" data-go="版本與發布通道" aria-selected="false">版本與發布通道</button>
+      <button class="family__tab" role="tab" data-go="Claude Mods" aria-selected="false">Mods</button>
+    </div>
+  </div>
+
+  <!-- ===== 子頁視圖 ===== -->
+  <div id="view-child">
+    <h1>Claude Code 已知問題：哪裡壞、修了沒、怎麼繞</h1>
+    <p class="lede">某個 bug 修了沒、誰會遇到、有沒有繞法：Claude Code 自身故障的逐條清單，依主題分十一組。</p>
+    <div><span class="pill">活躍</span><span class="pill pill--gray">產品</span><span class="meta">最後更新 2026-11-27 · 被 14 頁引用</span></div>
+
+    <details class="toc-m">
+      <summary><span>本頁目錄</span><span id="toc-m-cur">最新動態</span></summary>
+      <nav id="toc-m-list"></nav>
+    </details>
+
+    <div class="layout">
+      <article class="body" id="article">
+        <p class="note"><b>2</b>正文連結就地預覽：滑過或點一下，浮出目標頁（或那一段）的最新一句與更新日；要去再點「前往」。現況是一點就整頁換掉，回不到原本的閱讀位置。</p>
+
+        <div class="callout" id="s-latest" data-toc="最新動態">
+          <div class="callout__h">最新動態（2026-11-27）</div>
+          <ul>
+            <li><b>新增已知問題</b>：Sub-agent 回報檔案建立成功但實際未寫入（#4462，41 留言）；Office 365 外掛 macOS 裝完即消失（#111275，27 留言）。</li>
+            <li><b>互動數更新</b>：行動版多帳號切換衝上 1,096 讚、190 留言（#36151）；CLAUDE.md 強制規則被忽略增至 36 留言（#2544）。</li>
+            <li><b>新功能請求</b>：帳號層級設定跨裝置同步（#22648）；Gmail MCP 改寫連結夾帶 Google 追蹤參數（#66010，29 留言）。</li>
+          </ul>
+        </div>
+
+        <h2 id="s-summary" data-toc="摘要">摘要</h2>
+        <ul>
+          <li><b>先看母頁那張表</b>：現在還會發生、只發生在特定產品或平台的 8 條在 <button class="wl" data-peek="cc-open">Claude Code › 現在還沒修好的</button>，每列寫了誰會遇到、你能做什麼；本頁是全部的逐條清單。</li>
+          <li><b>額度掉得快</b>：計費組是逐條 issue 與互動數；官方認了沒、事故現在還在不在，見 <button class="wl" data-peek="pricing-now">訂閱方案與計費政策 › 事故現在還在發生嗎</button>。</li>
+          <li><b>安全漏洞</b>：安全組只記 Claude Code 版本上的修補狀態；攻擊手法與事件證據在 <button class="wl" data-peek="vulns">Claude Code／MCP 的漏洞、誤操作與帳號安全</button>。</li>
+          <li><b>修在哪一版</b>：見 <button class="wl" data-peek="releases">版本與發布通道</button>；issue 的留言數與讚數以本頁為準。</li>
+        </ul>
+
+        <h2 id="s-issues" data-toc="已知問題">已知問題</h2>
+        <p class="quote">按主題分組；各組內大致依回報時間倒序。每條開頭的狀態標記回答「現在還會發生嗎」。</p>
+
+        <h3 id="s-billing" data-toc="計費與配額" data-sub>計費與配額（32 條未修復）</h3>
+        <ul>
+          <li><b>未修復｜Max 方案 token 用量自 3 月底起增 3–5 倍，未改設定</b>（#41506，58 則留言、33 讚）：與既有「額度自 3 月起異常快耗」（#38335）同屬 3 月起額度消耗異常訊號，成因待釐清；官方未回應。事故全貌見 <button class="wl" data-peek="incidents">計費事故</button>。</li>
+          <li><b>未修復｜Max 方案啟用 1M context 被誤判為需要額外付費用量</b>（#45390，34 則留言）：實際用量遠低於加購門檻仍顯示「Extra usage required」；官方尚未回應。</li>
+        </ul>
+
+        <p class="note"><b>3</b>日報連結變成真的連結：全庫 367 個指向日報的連結，現況在網站上是點不了的純文字。</p>
+        <h3 id="s-behavior" data-toc="行為與品質" data-sub>行為與品質（89 條未修復）</h3>
+        <ul>
+          <li><b>未修復｜Sub-agent 回報檔案建立成功但實際未寫入</b>（#4462，41 留言）：主對話收到成功回報，磁碟上沒有檔案。首見於 <button class="wl wl--news" data-peek="news-1127">11-27 日報</button>。</li>
+          <li><b>未修復｜CLAUDE.md 強制規則被忽略</b>（#2544，36 留言）：長 session 後段規則遵循率下滑；是不是模型變差，見 <button class="wl" data-peek="decline">效能退步事件</button>。</li>
+        </ul>
+
+        <h3 id="s-session" data-toc="Session 與資料管理" data-sub>Session 與資料管理（31 條未修復）</h3>
+        <ul>
+          <li><b>未修復｜resume session 只能在當初啟動的目錄下進行</b>：換目錄後找不到既有對話。記於 <button class="wl wl--news" data-peek="news-1124">11-24 日報</button>。</li>
+          <li><b>未修復｜VS Code 擴充套件無故遺失對話紀錄</b>（#29017，35 則留言）。</li>
+        </ul>
+
+        <h3 id="s-mcp" data-toc="MCP 整合" data-sub>MCP 整合（15 條未修復）</h3>
+        <ul>
+          <li><b>未修復｜Gmail MCP 改寫信件連結夾帶 Google 追蹤參數</b>（#66010，29 留言）：一天內累積 29 則留言；官方尚未回應。</li>
+        </ul>
+
+        <h3 id="s-platform" data-toc="平台相容性" data-sub>平台相容性（108 條未修復）</h3>
+        <ul>
+          <li><b>未修復｜Office 365 外掛 macOS 裝完即消失</b>（#111275，27 留言）。</li>
+          <li><b>未修復｜Windows MSIX 更新常跳「檔案使用中」須重開機</b>（#76357）。</li>
+        </ul>
+
+        <h3 id="s-stability" data-toc="服務穩定性" data-sub>服務穩定性（15 條未修復、12 條已修復）</h3>
+        <ul>
+          <li><b>已修復｜Claude Mythos 5.2、Fable 5.2 錯誤率升高</b>：11-19 09:11 UTC 解決，約 15 分鐘。</li>
+        </ul>
+
+        <!-- 三、往哪去 -->
+        <section class="onward" id="s-onward" data-toc="往哪去">
+          <p class="note"><b>4</b>頁底三塊（手寫的相關頁面、連結鄰居小圖、你可能也想看）併成一塊，並把「誰引用了本頁」變成讀得到的清單。每列是那一頁自己的最新一句。</p>
+          <div class="sec-h">往哪去 <button class="right" data-go="星圖">在星圖上看 →</button></div>
+
+          <div class="sec-h"><small>互相引用 · 8 頁，列前 4</small></div>
+          <button class="rel" data-go="計費事故"><span class="rel__name">計費事故：誤扣、額度異常與帳號停用</span><span class="rel__gist">帳單出錯、額度掉得快、付了錢卻用不了：官方認了沒、現在還在不在，以及你能先做什麼。</span><span class="rel__meta">11-26</span><span class="rel__why">本頁引用它 13 處，它引用本頁 3 處</span></button>
+          <button class="rel" data-go="效能退步事件"><span class="rel__name">Claude Code 效能退步事件</span><span class="rel__gist">「Claude 變笨了」拆成三條線分開看：2026-04 那次是真的，官方認了也修了；06 月下旬起的 token 消耗異常官方到今天沒有說法。</span><span class="rel__meta">11-15</span><span class="rel__why">本頁引用它 5 處，它引用本頁 3 處</span></button>
+          <button class="rel" data-go="訂閱方案與計費政策"><span class="rel__name">訂閱方案與計費政策</span><span class="rel__gist">所有付費方案仍是訂閱配額制；週配額 09-14 換軌後約為加成期間的 83%。</span><span class="rel__meta">11-24</span><span class="rel__why">本頁引用它 7 處，它引用本頁 1 處</span></button>
+          <button class="rel" data-go="Claude Opus 5.5"><span class="rel__name">Claude Opus 5.5</span><span class="rel__gist">四個來源同日傳下一代 Opus 在 Claude Code 內 A/B 測試，是否屬實待查證。</span><span class="rel__meta">11-25</span><span class="rel__why">互相引用各 1 處</span></button>
+
+          <div class="sec-h"><small>引用本頁 · 6 頁，列前 3</small></div>
+          <button class="rel" data-go="程式開發實戰手冊"><span class="rel__name">程式開發實戰手冊</span><span class="rel__gist">用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案。</span><span class="rel__meta">11-21</span><span class="rel__why">引用本頁 4 處</span></button>
+          <button class="rel" data-go="Cowork"><span class="rel__name">Cowork</span><span class="rel__gist">官方查證：「用專案整理任務」功能存在，說明中心專文載明建立方式、帳號同步與方案門檻。</span><span class="rel__meta">11-22</span><span class="rel__why">引用本頁 3 處</span></button>
+          <button class="rel" data-go="官方功能熱度雷達"><span class="rel__name">官方功能熱度雷達</span><span class="rel__gist">這禮拜官方動了什麼、值不值得現在跟，以及跟上去會遇到什麼。</span><span class="rel__meta">11-28</span><span class="rel__why">引用本頁 2 處</span></button>
+
+          <div class="sec-h">往回看</div>
+          <button class="rel" data-go="原始條目封存"><span class="rel__name">Claude Code：原始條目封存</span><span class="rel__gist">從本頁搬出的原始條目，一字未刪：已解決的 Anthropic Status 事故 40 條在這裡。</span><span class="rel__meta">封存</span></button>
+          <button class="rel" data-go="近期日報"><span class="rel__name">最近動到本頁的日報</span><span class="rel__gist">11-27 · 11-26 · 11-24 · 11-22 · 11-20</span><span class="rel__meta">5 天</span></button>
+        </section>
+      </article>
+
+      <aside class="toc" aria-label="本頁目錄">
+        <p class="note"><b>5</b>側欄目錄跟著捲動標示目前位置；手機上收成頂部下拉。現況長頁沒有任何目錄。</p>
+        <div class="toc__h">本頁目錄</div>
+        <nav id="toc-list"></nav>
+      </aside>
+    </div>
+  </div>
+
+  <!-- ===== 母頁視圖 ===== -->
+  <div id="view-parent">
+    <h1>Claude Code</h1>
+    <p class="lede">Anthropic 的終端機程式開發 agent：現在到哪一版、哪些還沒修好、功能怎麼用。結論在本頁，逐條證據在四個子題。</p>
+    <div><span class="pill">活躍</span><span class="pill pill--gray">產品</span><span class="meta">最後更新 2026-11-26 · 子題最新 2026-11-27</span></div>
+
+    <p class="note"><b>1</b>母頁的子題列：每個子題一列，帶它自己的最新一句與日期，一眼看出今天哪個子題有動。現況只有一行頁名。Wiki 列表上母頁的日期也改取整個家族最新的。</p>
+    <div class="sec-h">本頁的子題 <small>4 頁</small></div>
+    <div class="kids">
+      <button class="rel" data-view="child"><span class="rel__name">已知問題：哪裡壞、修了沒、怎麼繞</span><span class="rel__gist">新增已知問題：Sub-agent 回報檔案建立成功但實際未寫入（#4462）；Office 365 外掛 macOS 裝完即消失（#111275）。</span><span class="rel__meta">11-27 今天</span></button>
+      <button class="rel" data-go="版本與發布通道"><span class="rel__name">版本與發布通道：現在到哪一版、該跟哪條</span><span class="rel__gist">2.1.332：MCP 伺服器可提供技能（beta），選單顯示 server:skill。</span><span class="rel__meta">11-25</span></button>
+      <button class="rel" data-go="功能怎麼用"><span class="rel__name">功能怎麼用：hooks、subagent、桌面版</span><span class="rel__gist">hook 能不能當防線：一觸發就是硬擋，但不保證會觸發；要保證一定擋，用沙箱。</span><span class="rel__meta">11-25</span></button>
+      <button class="rel" data-go="Claude Mods"><span class="rel__name">Claude Mods</span><span class="rel__gist">追蹤串 #91870 互動數更新：277 則留言、225 個讚。</span><span class="rel__meta">11-15</span></button>
+    </div>
+    <p class="lede" style="margin-top:28px">（母頁正文：版本現況、現在還沒修好的 8 條結論表……此處省略。）</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const PEEK = {
+  'cc-open':    { kind:'同家族 · 母頁', name:'Claude Code', sec:'§ 現在還沒修好的', gist:'現在還會發生、只發生在特定產品或平台的 8 條結論表，每列寫了誰會遇到、你能做什麼。', date:'更新 11-26' },
+  'pricing-now':{ kind:'工具/功能', name:'Anthropic 訂閱方案與計費政策', sec:'§ 事故現在還在發生嗎', gist:'額度掉得快、帳單對不上，先分清楚懷疑的是哪一種，再往對的頁走。', date:'更新 11-24' },
+  'vulns':      { kind:'政策/安全', name:'Claude Code／MCP 的漏洞、誤操作與帳號安全', sec:'', gist:'這頁答三題：哪些洞還開著、我的版本中不中；agent 會不會做出我沒叫它做的事；帳號與憑證怎麼被盜用。', date:'更新 11-27 今天' },
+  'releases':   { kind:'同家族 · 子題', name:'版本與發布通道：現在到哪一版、該跟哪條', sec:'', gist:'2.1.332：MCP 伺服器可提供技能（beta），選單顯示 server:skill。', date:'更新 11-25' },
+  'incidents':  { kind:'工具/功能', name:'計費事故：誤扣、額度異常與帳號停用', sec:'', gist:'帳單出錯、額度掉得快、付了錢卻用不了：官方認了沒、現在還在不在，以及你能先做什麼。', date:'更新 11-26' },
+  'decline':    { kind:'社群', name:'Claude Code 效能退步事件', sec:'', gist:'「Claude 變笨了」拆成三條線分開看：2026-04 那次是真的，官方認了也修了；之後兩條官方沒有完整說法。', date:'更新 11-15' },
+  'news-1127':  { kind:'日報', name:'2026-11-27 今天 wiki 學到什麼', sec:'§ 功能 › 已知問題', gist:'今日聚焦 2 則：Anthropic 股價收復發行價；行動版多帳號切換請求衝上 1,096 讚。當天更新 13 頁。', date:'11-27' },
+  'news-1124':  { kind:'日報', name:'2026-11-24 今天 wiki 學到什麼', sec:'§ 功能 › 已知問題', gist:'新回報：700 行 CLAUDE.md 規則在 4.5 小時 session 內被整套忽視；resume session 只能在啟動目錄下進行。當天更新 15 頁。', date:'11-24' },
+};
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// 示意用提示
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2200); }
+
+// 就地預覽
+let peekEl = null, peekFor = null, hoverT;
+function closePeek() { if (peekEl) { peekEl.remove(); peekEl = null; } if (peekFor) { peekFor.setAttribute('aria-expanded', 'false'); peekFor = null; } }
+function openPeek(btn) {
+  if (peekFor === btn) return;
+  closePeek();
+  const d = PEEK[btn.dataset.peek]; if (!d) return;
+  peekEl = document.createElement('div'); peekEl.className = 'peek'; peekEl.setAttribute('role', 'dialog');
+  peekEl.innerHTML = `<div class="peek__kind">${esc(d.kind)}</div><div class="peek__name">${esc(d.name)}</div>${d.sec ? `<div class="peek__sec">${esc(d.sec)}</div>` : ''}<div class="peek__gist">${esc(d.gist)}</div><div class="peek__foot"><span class="peek__date">${esc(d.date)}</span><button class="peek__go">${d.sec ? '前往這一段' : '前往這一頁'} →</button></div>`;
+  document.body.appendChild(peekEl);
+  const r = btn.getBoundingClientRect(), w = peekEl.offsetWidth, h = peekEl.offsetHeight;
+  let left = Math.min(Math.max(16, r.left), innerWidth - w - 16);
+  let top = r.bottom + 6; if (top + h > innerHeight - 8 && r.top - h - 6 > 8) top = r.top - h - 6;
+  peekEl.style.left = (left + scrollX) + 'px'; peekEl.style.top = (top + scrollY) + 'px';
+  peekFor = btn; btn.setAttribute('aria-expanded', 'true');
+  peekEl.querySelector('.peek__go').onclick = () => { toast('示意：會前往「' + d.name + '」，按上一頁回到這個位置'); closePeek(); };
+  peekEl.onmouseenter = () => clearTimeout(hoverT);
+  peekEl.onmouseleave = () => { hoverT = setTimeout(closePeek, 250); };
+}
+const canHover = matchMedia('(hover: hover)').matches;
+$$('.wl').forEach(b => {
+  b.setAttribute('aria-expanded', 'false');
+  b.onclick = e => { e.stopPropagation(); peekFor === b ? closePeek() : openPeek(b); };
+  if (canHover) {
+    b.onmouseenter = () => { clearTimeout(hoverT); hoverT = setTimeout(() => openPeek(b), 180); };
+    b.onmouseleave = () => { clearTimeout(hoverT); hoverT = setTimeout(closePeek, 250); };
+  }
+});
+document.addEventListener('click', e => { if (peekEl && !peekEl.contains(e.target)) closePeek(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closePeek(); });
+
+// 目錄（桌機側欄＋手機下拉）與捲動標示
+const heads = $$('#article [data-toc]');
+const tocHtml = heads.map(h => `<a href="#${h.id}" data-for="${h.id}" class="${h.hasAttribute('data-sub') ? 'sub' : ''}">${esc(h.dataset.toc)}</a>`).join('');
+$('#toc-list').innerHTML = tocHtml; $('#toc-m-list').innerHTML = tocHtml;
+$('#toc-m-list').addEventListener('click', () => { $('.toc-m').open = false; });
+function spy() {
+  let cur = heads[0];
+  for (const h of heads) { if (h.getBoundingClientRect().top <= 90) cur = h; }
+  $$('[data-for]').forEach(a => a.classList.toggle('on', a.dataset.for === cur.id));
+  $('#toc-m-cur').textContent = cur.dataset.toc;
+}
+addEventListener('scroll', spy, { passive: true }); spy();
+
+// 母頁／子頁切換、其餘連結
+function setView(v) {
+  closePeek();
+  document.body.classList.toggle('is-parent', v === 'parent');
+  $$('.family__tab').forEach(t => t.setAttribute('aria-selected', String(t.dataset.view === v)));
+  $('#crumb-here').textContent = v === 'parent' ? '（母頁）' : '已知問題';
+  scrollTo({ top: 0 });
+}
+document.addEventListener('click', e => {
+  const v = e.target.closest('[data-view]'); if (v) { setView(v.dataset.view); return; }
+  const g = e.target.closest('[data-go]'); if (g) toast('示意：會前往「' + g.dataset.go + '」');
+});
+
+$('#btn-notes').onclick = e => { const on = document.body.classList.toggle('show-notes'); e.target.textContent = on ? '隱藏改動說明' : '顯示改動說明'; };
+$('#btn-theme').onclick = () => {
+  const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = cur === 'dark' ? 'light' : 'dark';
+};
+</script>
+</body>
+</html>
