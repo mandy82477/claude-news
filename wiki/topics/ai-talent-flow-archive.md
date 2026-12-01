@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-11-22"
 last_news_update: "2026-06-29"
 status_main: "resolved"
-days_since_news: 153
+days_since_news: 155
 parent: "topics/ai-talent-flow"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 153
+days_since_news_subtree: 155
 inbound_links: 0
 attribution_count: 0
 attribution_last: null

@@ -7,18 +7,18 @@ domain: "💼 商業"
 last_updated: "2026-11-29"
 last_news_update: "2026-11-29"
 status_main: "active"
-days_since_news: 0
+days_since_news: 2
 parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
-days_since_news_subtree: 0
-inbound_links: 199
-attribution_count: 181
-attribution_last: "2026-11-24"
+days_since_news_subtree: 2
+inbound_links: 200
+attribution_count: 182
+attribution_last: "2026-11-29"
 top_source: "google-news"
 pending_count: 3
-pending_overdue: 0
-pending_next_review: "2026-12-01"
+pending_overdue: 1
+pending_next_review: "2026-12-03"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
