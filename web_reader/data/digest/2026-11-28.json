@@ -270,18 +270,8 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增已知問題：上傳圖片超過大小限制後，對話持續收到 400 錯誤（#2939，40 留言）。",
   "sedimentedToday": [
     {
-      "id": "claude-code-features",
-      "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
-      "pageType": "entity"
-    },
-    {
       "id": "community-multi-agent",
       "name": "社群做法：多 agent 怎麼分工與協調",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
       "pageType": "topic"
     },
     {

@@ -453,6 +453,11 @@
       "pageType": "entity"
     },
     {
+      "id": "claude-code-features",
+      "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
+      "pageType": "entity"
+    },
+    {
       "id": "claude-code-known-issues",
       "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
       "pageType": "entity"
@@ -533,6 +538,11 @@
       "pageType": "topic"
     },
     {
+      "id": "community-tech-discussions",
+      "name": "社群技術討論趨勢",
+      "pageType": "topic"
+    },
+    {
       "id": "community-tech-patterns",
       "name": "Claude Code 社群工作流模式",
       "pageType": "topic"
@@ -540,11 +550,6 @@
     {
       "id": "official-community-gap",
       "name": "官方功能 vs 社群痛點缺口分析",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

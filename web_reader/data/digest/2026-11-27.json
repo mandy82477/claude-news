@@ -387,6 +387,11 @@
       "id": "recursive-self-improvement",
       "name": "AI 遞歸自我改進與全球暫停呼籲",
       "pageType": "topic"
+    },
+    {
+      "id": "rsi-warnings-reactions",
+      "name": "AI 自我改進的示警與各方反應",
+      "pageType": "topic"
     }
   ],
   "reader": {

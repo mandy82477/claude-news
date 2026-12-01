@@ -455,6 +455,11 @@
       "id": "pricing-history",
       "name": "Anthropic 計費沿革：價格、方案與促銷怎麼變過來",
       "pageType": "entity"
+    },
+    {
+      "id": "rsi-company-disclosures",
+      "name": "Anthropic 的遞歸自我改進自我揭露與量測",
+      "pageType": "topic"
     }
   ],
   "reader": {

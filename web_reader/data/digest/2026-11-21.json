@@ -285,11 +285,6 @@
   "preview": "程式開發實戰手冊：「這份程式碼是你的」收斂重複碼但多耗 70–80% 輸出 token；effort 要重跑 sweep。見第 4、6 段。",
   "sedimentedToday": [
     {
-      "id": "fable-5",
-      "name": "Claude Fable 5、5.1 與 5.2",
-      "pageType": "entity"
-    },
-    {
       "id": "coding-workflow-guide",
       "name": "程式開發實戰手冊",
       "pageType": "topic"
