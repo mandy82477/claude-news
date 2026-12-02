@@ -452,13 +452,7 @@
     }
   ],
   "preview": "Claude Code：v2.1.292 新增 claude plugin install --marketplace <source>，安裝外掛時可一併加入所需市集來源。",
-  "sedimentedToday": [
-    {
-      "id": "mustafa-suleyman",
-      "name": "Mustafa Suleyman",
-      "pageType": "entity"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-10-07",
     "summary": "",

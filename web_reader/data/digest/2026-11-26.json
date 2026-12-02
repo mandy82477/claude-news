@@ -444,11 +444,6 @@
       "pageType": "entity"
     },
     {
-      "id": "ai-agent-safety-cyber",
-      "name": "模型網攻能力、濫用與防守方放行",
-      "pageType": "topic"
-    },
-    {
       "id": "claude-research-results",
       "name": "Claude 原創科研成果與驗證狀態",
       "pageType": "topic"

@@ -447,19 +447,9 @@
   "preview": "Managed Agents：❓ 待查證（標 2026-11-12｜查 Self-hosted Managed Agents、agent credentials）｜客戶自架 Managed Agents：Help Net Security 與 Unite.AI 標題稱 Anthropic 讓客戶自架，agent 憑證留",
   "sedimentedToday": [
     {
-      "id": "managed-agents",
-      "name": "Managed Agents",
-      "pageType": "entity"
-    },
-    {
       "id": "pricing-history",
       "name": "Anthropic 計費沿革：價格、方案與促銷怎麼變過來",
       "pageType": "entity"
-    },
-    {
-      "id": "rsi-company-disclosures",
-      "name": "Anthropic 的遞歸自我改進自我揭露與量測",
-      "pageType": "topic"
     }
   ],
   "reader": {
