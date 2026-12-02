@@ -34,11 +34,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 公開評論 Anthropic 對 Claude 類人化與 AI 意識的說法
 **首次出現：** 2026-09-16
-**最後更新：** 2026-11-04
-**最後新聞更新：** 2026-10-07
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **對 Anthropic 的成本立場**（2026-10-07）
-> 06-04 Bloomberg 專訪稱要「降低並最終消除」付給 Anthropic 的成本；10-05 報導 Microsoft 內部 Claude 支出已砍逾三分之一。
+> **稱 Claude 福祉做法「危險」**（2026-12-02）
+> 2026-12-01 稱 Anthropic 認真對待 Claude 福祉的做法「非常危險」，微軟不會跟進；為 09-16「misguided」批評的升級。
 
 ---
 
@@ -48,6 +48,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 他做的事 | 事實的家 |
 |---|---|
+| 稱 Anthropic 保護 Claude 福祉做法「完全走偏」且「非常危險」，微軟不會跟進（2026-12-01，Business Insider／Forward Future 播客） | [[topics/rsi-warnings-reactions]]（延續 09-16「misguided」批評的升級版） |
 | 批評 Anthropic 對 Claude 類人化與 AI 意識的論述（2026-09-16，Bloomberg／BBC／Axios） | [[topics/recursive-self-improvement]]（AI 自我改進與意識論述的風險框架） |
 | 要「降低並最終消除」付給 Anthropic 的成本（06-04 Bloomberg 專訪） | [[topics/anthropic-business]]（算力與客戶集中度）、[[topics/enterprise-tool-tracker]]（企業換用紀錄） |
 | Microsoft 內部 Claude 支出砍逾三分之一（2026-10-05 報導） | [[topics/competitor-landscape]]（對手動態）、[[topics/market-signals-customers]]（MSFT 判讀） |
