@@ -9865,3 +9865,25 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - workaround 逾期 5 列（官方頁監看的已知取捨）全部移入已收斂：state 檔三個月 313 → 341 → 186 KB 未成長，其餘四項是設計時寫明不修的取捨，回頭條件有看守
   - 開放迴路掃描（`open_loops.py`，收尾時）：見本次 `/weekly` 回報
 - 需使用者端設定：Reddit API 憑證（選配）、GitHub token（選配）、雲端 routine 多 repo session hook 未載入（建議移除 `anthropics/claude-code` 這個 source）
+
+## 2026-12-02 Ingest（雲端，第 1 班 12:00 UTC）
+
+- 來源日報：[[news/2026-12-02]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei、entities/mustafa-suleyman
+  - **功能**：topics/claude-code-experimental、entities/claude-code-releases、entities/claude-code-features、entities/claude-code-known-issues、entities/managed-agents、topics/anthropic-product-matrix、entities/claude-code
+  - **商業**：entities/pricing、entities/pricing-incidents、topics/anthropic-business-risks、topics/anthropic-ipo、topics/anthropic-business、topics/anthropic-partnerships-compute、topics/competitor-landscape
+  - **安全政策**：topics/ai-agent-safety、topics/ai-agent-safety-cyber、topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-prompt-injection、topics/recursive-self-improvement、topics/rsi-company-disclosures、topics/rsi-warnings-reactions
+  - **模型**：無（Claude Mythos／AMD GPU 軼事與既有 11-17 記錄同一事件，未重複寫入）
+  - **社群**：topics/community-cost、topics/community-multi-agent、topics/community-skills、topics/community-interfaces、topics/community-tech-patterns
+  - **投資分析**：topics/market-signals-ipo（＋母頁）、topics/market-signals-legal（＋母頁）、topics/market-signals-customers（＋母頁）
+- 新增頁面：無
+- feature-radar：本日無新功能（今日功能類條目皆為既有功能的 SDK／平台擴充或純 bug／互動數更新）
+- index.md：無需更動
+- 摘要：Anthropic 今天宣布在 lattice cryptography（抗量子加密）領域有重大理論發現，涉及 NIST 標準 ML-KEM／ML-DSA，同時宣布為此延後下一代模型開發至少六週，CEO Amodei 另提出 AI 自我改良「速限」主張與安全立法呼籲，獨立密碼學社群 CIRG 同日發表初步評估，CNBC 引述官方說法稱對實際系統尚無立即威脅；同一時段 Anthropic 股價重新站上並超越 IPO 發行價。另有兩則風險事件：一家電商客服 agent 公司主力模型遭無預警停權、近 500 個偽造 Claude Code 外掛竊取 Windows 密碼。微軟 AI 負責人 Suleyman 公開批評 Anthropic 的 Claude 福祉路線「非常危險」；AWS 宣布 Claude 首次支援地端部署；Claude App 登上 Apple Watch；Claude Code v2.1.334 的 `/model` 選單新增搜尋框，SDK 同步新增 Bedrock 上 Managed Agents 支援。
+- 呈現品質：全部通過（過程中修復：entities/pricing.md、topics/anthropic-business-risks.md、topics/community-cost.md 共 3 筆細節區超字元上限已精簡；topics/anthropic-business.md、topics/community-tech-patterns.md、topics/anthropic-agent-stack.md 的 callout／母頁最後新聞更新落後子頁已修復並重跑轉綠；topics/anthropic-partnerships-compute.md 2 筆表格操作句已改寫為讀者語言）
+- 分類回退：[人物] Ex-Anthropic Staffer Criticizes Company for Accelerating AI Race → 應屬安全政策（無具名人物）——原輪已含安全政策派工，不追加派工；[排除→商業] Netomi unlocks the agentic web for the enterprise → 分類複核記者判定屬 topics/competitor-landscape 觸發條件 1(c)「廠商自宣」，已 3c 補派商業記者寫入時序
+- 轉知帳本：open H-8e2cab（安全政策→功能，entities/claude-code-known-issues：近 500 個偽造 Claude Code 外掛竊取密碼、Docker Sandbox 漏洞外洩金鑰兩則涉及 Claude Code 外掛生態與 sandbox 功能面，請功能記者評估是否同步一行，留待下輪功能記者接手）；H-c81069（開發實務→功能，桌面版 SSH 排查文件）本輪功能記者判斷不適用：缺 11-29～12-01 當日逐段原文，無法補列，已在 entities/claude-code-features.md 以 `%% … %%` 維運備忘記下缺口
+- 主編查證：商業記者同步自查 ⚠️ 兩項表格已滿載（topics/anthropic-business-risks「還沒過去的風險」6/6、topics/anthropic-partnerships-compute「哪個合作會改到你用的 Claude」6/6），今日候選（weli.dev 停權案例、The Information 生技金融顧慮、AWS 地端部署）皆僅寫入細節區並標 `%% 未列入風險表 %%`，留待 `/wiki-lint` 5j 判斷換列
+- devpractice 沉澱：今日無「開發實務.md」包（0 則候選），本輪未派工
+- market 判讀：3 則開線（IPO 進程第 43 則標「基準不明」判 ⚖️ 兩面；後量子密碼突破＋自願延後模型開新線於 legal 子頁；Bedrock session 計費變更判〰 未定），其餘 weli.dev 停權、偽造外掛竊密、Docker Sandbox 漏洞等因無金額或非六類事件不開判讀
