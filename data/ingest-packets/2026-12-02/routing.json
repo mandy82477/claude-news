@@ -777,9 +777,11 @@
     "summary_override": ""
   },
   "https://openai.com/business/customer-stories/netomi-2026": {
-    "categories": [],
-    "reason": "OpenAI 客戶案例純行銷稿，未提及 Anthropic，與 Claude 無對比意義",
-    "note": "",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "分類回退自 排除（主編已核對）：分類複核記者判定 OpenAI 為模型層直接競品，Netomi 案例屬 topics/competitor-landscape 觸發條件 1(c)「廠商自宣」的具名競品案例，該頁不套用 Claude/Anthropic 關聯門檻",
     "summary_override": ""
   },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWTRyQ0ZkZHRCVVNxQUpsLUF2ckVHSkU1bXpNOTlyN0RGdE9QcWFYenBwVW0wclhTUE8zX3BhTzR0dklHUHRIanJ5ODRENl9FY0NYRVNmbFNFOC1JeDFISVdxVDc1NXVhYUhINHRfS0FDTk9SYlE?oc=5": {

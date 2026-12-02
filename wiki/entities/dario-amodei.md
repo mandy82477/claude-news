@@ -34,21 +34,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
 > **Fortune 評論內容已查實**（2026-08-24，2026-09-20 查證）
 > [Fortune 評論文章](https://fortune.com/2026/08/25/airline-industry-dario-amodei-ai-distrust-safety-association/)論點：Amodei 陷入公關界熟知的「問題聯想」陷阱——航空業數十年前即學到絕不把「safety」一詞用於行銷素材；信任必須來自長期行為紀錄，而非訊息傳播本身，航空業的信任是靠多年無趣但扎實的安全紀錄建立，不是靠強調重視安全的行銷活動。文章脈絡：Amodei 因不滿 OpenAI 不夠重視安全而出走創立 Anthropic，如今自家公司也在創辦使命與商業壓力間拉扯。
 
-> **今日動態**（2026-11-29）
-> - **同業競爭言論**：公開對 AI 同業甩出尖銳嘲諷，具體內容未見報導（僅標題可用）（Yahoo Finance，11-28）
-> - **慈善捐贈報導待查**：The Times 投書稱「說服 Anthropic 億萬富翁捐出財富」，是否包含本人未見確認（The Times，11-28）
+> **今日動態**（2026-12-02）
+> - **自我改良「速限」倡議**：為 AI 自我改良速度設限，同時宣布下一代模型訓練延後（Reuters／Axios，僅標題）
+> - **AI 安全立法呼籲**：呼籲訂立含 5 項關鍵特徵的 AI 安全立法，內容未載（Mashable，僅標題）
+> - **招募手法**：要求新進員工向拒絕的競爭對手說明選擇理由（Fortune）
 
 ---
 
 ## 現況
 
-2026-11-28，Yahoo Finance 報導 Amodei 公開對 AI 同業甩出尖銳嘲諷，具體言論未見報導（僅標題可用）；同日 The Times 刊出第三方投書〈I persuaded Anthropic billionaires to give away money like me〉，稱說服 Anthropic 億萬富翁捐出財富，是否包含本人未見確認（待查證，另見 [[entities/daniela-amodei]]）。
+2026-12-01，Amodei 宣布下一代模型訓練延後，並呼籲業界建立 AI 防護機制（Axios）。同日提出為 AI 自我改良速度設「速限」的主張（Reuters，11-30 起）；另要求新進員工向拒絕的競爭對手公司說明選擇理由（Fortune）。12-02 另呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體內容未見報導（Mashable）。
 
 Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities/chris-olah|Chris Olah]]、[[entities/daniela-amodei|Daniela Amodei]] 等人從 OpenAI 出走後創立 Anthropic。主導公司整體策略與安全定位，在 AI 治理、政府政策、企業文化三條線高度活躍。白宮一度對其失去信任、談判改由聯合創辦人 Tom Brown 接管一事已收斂（出口管制已解除，見 [[entities/tom-brown]]、[[entities/fable-5]]、下方歷史記錄）；09-27 白宮晚餐為本人與 Trump 首次公開重新互動的跡象，10-01 Trump 公開表態「喜歡」Amodei 本人，為關係解凍添一實質訊號，惟是否完全修復仍未見報導證實。
 
@@ -58,6 +59,10 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
+| 2026-12-02 | 公開呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導（僅標題可用） | Google News／Mashable |
+| 2026-12-01 | 宣布下一代模型訓練延後，並呼籲業界建立 AI 防護機制（guardrails，僅標題可用） | Google News／Axios |
+| 2026-12-01 | 要求新進員工向拒絕的競爭對手公司說明為何選擇 Anthropic | Google News／Fortune |
+| 2026-11-30 | 提出為 AI 自我改良（self-improvement）速度設「速限」（speed limit）的主張；CNBC 引官方說法稱現行系統無立即威脅 | Google News／Reuters |
 | 2026-11-28 | 公開對 AI 同業甩出尖銳嘲諷，具體言論未見報導（僅標題可用） | Google News／Yahoo Finance |
 | 2026-11-28 | ❓ **待查證**（標 2026-11-29｜查 億萬富翁、捐出財富）｜**身分未確認**：The Times 投書稱說服 Anthropic 億萬富翁捐款，是否指本人未載（另見 [[entities/daniela-amodei]]） | Google News／The Times |
 | 2026-11-26 | 投書 The Times〈Plato was wrong〉，公開反對「AI 暴政」式治理路線 | Google News／The Times |
@@ -162,6 +167,10 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ## 參考來源
 
+- [Anthropic's Dario Amodei calls for AI safety legislation with 5 key features - Mashable](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5) — Google News／Mashable，2026-12-02 03:06 UTC（僅標題可用）
+- [Anthropic CEO delays model training, urges AI guardrails - Axios](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5) — Google News／Axios，2026-12-01 16:56 UTC（僅標題可用）
+- [Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down - Fortune](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5) — Google News／Fortune，2026-12-01 15:47 UTC
+- [Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself - Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5) — Google News／Reuters，2026-11-30 17:25 UTC；與抗量子加密理論發現同時宣布，詳見 [[topics/recursive-self-improvement]]
 - [Anthropic's CEO just threw a sharp jab at his AI rivals - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3psMEZTWm1fb19sa0QxQ3h3Tmg0cldOYzhwcGs5NE1UUnZVb05NamNpRlRyempXMDRCb3c3djhTYkJHTnpnUllTYVpER1htVVRsWERUNGdGbTZITFNnQTV5eF9ONkxyc2o2d0FnZEhCOGVwV2NZT1hVdmxjQW1PeGp0cHhfbG1zMVRZSURnY051M21vd2xpOU94VQ?oc=5) — Google News／Yahoo Finance，2026-11-28 22:47 UTC（僅標題可用）
 - [I persuaded Anthropic billionaires to give away money like me - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWZBVm4tdlNsaGpwQTBoc3owdS1xSHlvajlTNkJwaGl2YlEtaWI2S2xSeXZQR2ZJYVNYQk1SZlF6QXJBaG1SbWxwYl9HNkJtcEFnVVZmRGIxRHJ0MGUzWUlrNFNBMGpWM2w1eE9wNWdyYk9GV3hmSzFGMFlWT1d4STd4Q1hCY3h2T2FOblhQQk9NdllWcVFOeEtaOXh2QXdaTnRZdTl3WVVoNXh4S0E?oc=5) — Google News／The Times，2026-11-28 17:51 UTC（僅標題可用，是否包含 Dario Amodei 本人未見確認，另見 [[entities/daniela-amodei]]）
 - [Anthropic boss: Plato was wrong. We mustn't succumb to AI tyranny - The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQng4Q2VPanJLNDZsQ1dNczNHRnAwRmxUZ09hOXdxQl9ibmZuN1lmSVVpNGhZbHo5Sm9ZWDNDaTQtTEhBTTRZWmpjcm01NlZNdml6Z2k3QUI5WmZYa2UtcGE3eGFuTWpVMXhOdHRickZBeUhUMUUyd0RsWWQ4NHctVWhJeG8wQmItSk1ZUThQN1I0UmllZzZvQTVCdElBYU91cHc?oc=5) — Google News／The Times，2026-11-26 19:16 UTC（僅標題可用）
