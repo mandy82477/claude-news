@@ -1,0 +1,799 @@
+{
+  "https://www.npmjs.com/package/@anthropic-ai/claude-code-linux-x64/v/2.1.334": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://support.claude.com/en/articles/12138966-release-notes": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://platform.claude.com/docs/en/about-claude/pricing": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://code.claude.com/docs/en/desktop.md": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://code.claude.com/docs/llms.txt": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://status.claude.com/incidents/fm226sc92blq": {
+    "categories": [
+      "功能",
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.334": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://cirg.org/statements/1/": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://scottaaronson.blog/?p=10405": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/higress-group/HiRoute": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/SantoshKurmi/antigem": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/boraoztunc/skills": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/muaaz9329/cheap-ag": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/JialaoLiu/dsh-baton": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://gomodel.enterpilot.io/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/23134": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/44243": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://twitter.com/OpenRouter/status/2127441848339988867": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/28791": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12": {
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/formal-math/tree/main/lattices": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/hazemdawahi/fewer": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://keepthread.jianlanzhiwei.com/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/getrunbase/gtm-skills": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/aattaran/subagents-mcp": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://app.trykilter.com/demo/us": {
+    "categories": [],
+    "reason": "與 Claude/Anthropic 生態無直接關聯，純個人理財模擬工具的 Show HN",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://contextpropagation.io/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "摘要提及 Heavy use of Anthropic models in building the harness，但核心內容是通用 observability context propagation 工具",
+    "summary_override": ""
+  },
+  "https://tweakable.app": {
+    "categories": [],
+    "reason": "標題與摘要全文未提及 Claude／Anthropic，純通用 AI 桌面應用改造專案",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/yershalom/claude-garmin-mcp": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/ssarfaroz/fliprr": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://prephabit.com/whats-happening": {
+    "categories": [],
+    "reason": "摘要雖提及 Anthropic（澄清加密烏龍），但該服務本體是通用網路攻擊/異常事件紀錄工具，非 Claude 生態工具",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/vicotrbb/cubebot": {
+    "categories": [],
+    "reason": "標題與摘要全文未提及 Claude／Anthropic，純通用自架多代理框架",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/theagentplane/tokenops/tree/main/integrations/claude-code": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://clay.site/": {
+    "categories": [],
+    "reason": "標題與摘要全文未提及 Claude／Anthropic，純通用網站架設服務的 Show HN",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/plexe-ai/pocketeng": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://howdunnit.com/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/YounndAI/savepoint": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOakRxTm1nZFhYYXNabENvOHRTcHJZMHVKblFSTkNEVEd2bXRPU1hPMDdrTVhnb09WR0VTbWJ5dm5DR3JYSms0Y245aWlOR0FWTXdFYnRCZ3ZxYkpXeEpFRWhHTkhRQ3RoTnViMEdVUkl2Q19qM2RzNnh2bmYxVW9WLW4zYVhmZC1KZHdkaHg4Q08yaGdJWjg2SmdDTjFTT1JMaGJPak1PNXp0LXp3TFRjQUY1ZTJxWklJZVNYZ1FGdFBsXzRmRWc?oc=5": {
+    "categories": [
+      "模型",
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5": {
+    "categories": [
+      "安全政策",
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUzRERmd1bDBNdS1pdllMSG56SkYyNUx5RUdVazVnYnRHMTc4aHlsV2tRR29RZHQwNDRtYk53NU0xZEc1TjdhM1VrXzF4UVhjT19idVZkSjdLQkQ4cUxiY1FtWUJSR1hFMlliREVDZHo3TUdGUWtwS3dvT19yYVQwS2YwcTE?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "專頁定向：ai-agent-safety",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2VYVkVmZGFDdXB1M3M4WU1Qc0dBNWgzWElpODZqR2dKVlpucWF0bDFMSy1wRXdRemQ2cThjRS1scEpwVWNUZlJHdE1Qb3lveHJwbWFFVDdOT0NmZlo2SXp0T2RNUV9YNWpHc0VEemVoZFY1aTVHY0p4N1dEcWtwb0hJR2ZrYTdKUUtld29ueGd3OGRuYTBwSm1Zd3NHVFhBZWlnOHFYbEZqWi1YS2M3Mmw1NWdSbnNtV2Y3c0ViXzdudEpxcldERGNxVHpvQQ?oc=5": {
+    "categories": [],
+    "reason": "飯店訂房平台導入通用 MCP 協議，與 Claude/Anthropic 無直接關聯",
+    "note": "",
+    "summary_override": "韓國訂房平台 Yanolja 推出 YCS API 並導入 MCP 模組，簡化飯店系統串接；通用 MCP 應用，未提及 Claude/Anthropic。"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0IwSzFJLTI5QkdEUUdPSk5vWk9uU295a1FOUGxVWS1QS25sd1Q0RVFiNGdKb2d5N1l1LU9LcUVCaW5EWWFjdjhDeUl3TmttWDhDWjBsXzNsTThKVVJvQ3hVYjN4VldlZUtvZTVobUh2amxnVWpVNzRLcEV0ZWhQR1lfNF9qYWtzWDFkNXl1OWdBeTlERldVOUVEajRodzFqR3p2Qjl6bldhdkt6d21hbWpBRjFBdw?oc=5": {
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbF9oTnh2Q1hBVjZyQ1d4Y3UtWlVjRzJKTFBfaTAxUGdzaWdzeTZROGVkRlVwMWw5M2YxZFVxeEtGWnZ6ZlpubG1ULVdjRXFXV3ZWSExkMF9oOTdpTmFFc25uamR2TDZBZEpSSU5Sc1NpNk16Q1FOYUthNEppRlFLcVVsSUdGamlUMlFtTjdMUms0WDJDb0tIS0FONVZpZzlUMTFxV0kycG9uck0?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jZ3ZZeDdOWEV2ZVJhTTVVelFLYVlrYnVyRm9QZnhFcklxa2ZLSmh5Y05RVXBKVjRQcDVoamNMaG0yM2QwQXZJdFMxeUlxVlJxUmJyX1F2M2EtcURvVTV5WWhfbG55ZkE0ekFCQQ?oc=5": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFRPTkVVOUxkM0NUd3lfb29sT2hXNFNjbHBEQTVuZnZTMEVvNnNIdE9ibHZpWW5DOXlCSUxJQ2JnM3lHamEwU29ORFRVWHA3QUcwZ1ZTSmRnaVNfVlRmYVFyRWtYU0pwMnZmMy10ank1QW03ZC04QmR4ZjVMOGFHeDMtQS1DY19RWkp6VE9sb1U4RTQ1R093RlRMVQ?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/": {
+    "categories": [],
+    "reason": "GitHub 命令面板重建純 UI 功能異動，與 Claude 選型/帳單/能力對比無關",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1NGT3pPRWN0X2FLaWJicElPeVZOVGpldERrcncxSnQxWjRlQ090QW5MSlQ3OTlxbjg4TmJvZ21WNC1rWXpzZnBDQkhZM0V6NVJTZjZWcTY1amdkc2c2YUJJZEdLUXM5TFRKZWotMVg1MWxaTWR0VFRFWUgwTkFPSVdmVjc1SHdQd2U3ZjJnOG56SG1zLXFRYmlIZk00dVFrQWROUQ?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXltcUFzLXAzR3M4WVozVmYzZm5IQ2xiRUtPWjNBRDljUXY1ZjN1MGV6WVRKa01VczVyRVRSZzdUOHhHdzdkRHJQMnNDUldhbWY1VEtVVEJkM09Dei05V3RCdkl6a3dCRzZNYzdSLUhrTDRDYXlaUkYyQWN2UzRSNnFHWnpUWUJxcEJBejJ0V1BPYUdCVjE5R0VRdFU?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "專頁定向：ai-agent-safety",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQVNOS2k4X1A2VERHM2MwVDJuRmR4X3VCOUdYaEM1OEcydTg3bkJqeV9VQUhuR1dacFA2YWZscWp4YVJkNEFYNDU4Nnp6eE1DRVZ2VGR2SUdCcWRJN0ZZTWNPekZUVHlUTW5sTWpCdE9uakxNWnQtY1VSbFo3TWZNSndvNXlVVGdqb2VTeVJMbERwWFNJWHBmV3BZbUVKbGY3TXVSOS15N3NveF9fcDRkUjZGbw?oc=5": {
+    "categories": [
+      "安全政策",
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaGVhVlYwaGlucmZzdnRfSk1vWE5pQjdMWHhCZWdTY0lxUnVCSEQ5NEUxT05vMlZHTU5UbjVjbHFLdVhBOFBfZFZaVkVsU2JRaG5lSGFBQ2tLeTBDRGRmZ1hKNHlkcFFSNTQyWGVTMjFtRE12bFpVTUhBMHBLRnpKWktB?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
+    "categories": [],
+    "reason": "Google DeepMind 細胞生物學模型公告，與 Claude 無能力對比或選型意義",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5": {
+    "categories": [
+      "安全政策",
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNLTd0dUdsMGg0X1ByZjRpMW1aZ0Z6NkJfQ1psdDV4YTVld0JZZFk1ekxRT3B3bzJWdEpNREY4eTFlRV91TXg4WnlkUEdnbFozWXRDYkRMRXZRSU5MU2lZMTg3SFZINGhXX25PLUpRLTJIaDEtTkVUcUNiSTJhWnQtOFBQcjVHR2tBd1NVcjdiNXBVU1hXME9Vd1NCa3dkcGlnN05OeGFSaDdUWEdyOXNHQTRaVXNBd2kybGpMUlFNd3A0R1ExUXZMRzM0YzZCVG9MWFNGN21lTlNGT0JkaHFsUG9rRGdPc3hfRUF1eFdQczdCUkEzY2tYQ9IB_gFBVV95cUxQZVpUNWloMXhRamJxeDZ6WHJJcy16dXVyYjltYUdWLWY3czZfODFxbUVmdGFHMGU5c2d1VmFkOXV5WkI5NDNpNXNXZkd4Ui1kcWY2ZVlzMlZzbE9SQ0FLeHJtX09uUmVDRHFGZWVIaGtfdkxpSW9QdEhqVlhjSWU3SUxxcGljV1Brbkx4bGlCYWd4NEpYTDBxWHVpNzk2bmR4Wlg3V0w4aTBiMXItWGtuT1BQQWJ2a0RNSWpSMHI4Ui16c3dXN0Q5dmd5Z1lUR1l1R0h0SW90MHhQZ2FFYTVCZXV0bkVHSzY5OFgxbEhkZFIwRlVjZ1MtLWlWRGZKQQ?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQTc2azZfQ1FRWjE0ajExSWUzb3dId3Q3d2plb1VnbnBWUmRJZTBwREk1S1FQT2ZGckpuWkIyaHI4SzZma1RhSElLdVhhLVpuME5GNFF2OGlIRWNYb2VuLXliSnVMOW9yR0hESXNKVWNXVjloUDhKNTFQdDhVNi1sX3NB?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://openai.com/index/openai-aws-reinvent-2026": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5": {
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/": {
+    "categories": [],
+    "reason": "Threads 社群功能公告，與 AI／Claude 生態完全無關",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WVzVDOUtXeDVWU2lHdXNIQjlUaE9fLVI4YUVoYkNqVUNVcEFLMXMtbENiTXZnUnFVb0J3?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM2QtMlNaUHFlZDhvMmpJV3hxMURnRDJLeEZSSGc3YWp2SzBQemw2VW5TdE5yTjdhNDZlUVQxeTF4RlR3dGphREpJQ3VMcDR3OTA4SmVsMnRWU2VYNmhBWWRUU2tYTU5lQ1JqTjhkZ2pwWTR1aFZmb1E4dlBXMXl1VjlaOHBsZGRDZ0s5c3dRV3lyMHdVS1RfT25n?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd3oxbVNsbHNzUk5wS3ZxU2I2QzlBU3p1eFlkbjN1ZldZeXc0eHZWZHpTWW13TmpOMlVpZThpeS0ybG9VVTdwU1VsZVNpSmx4N2h6bUtIWkxteEs3bmVxR25leklKMkdZY3BEZDdFMzNvSnlKQXlfN1N3SFhHd01sNFFwRkwwOTlUQUhUT1VpZ3NRR08wOXRDUUF6N0xxV05adGU0ZGFIMU5qTnZvSm0wYk1mYjNrZTkwcDNraU9SRTFrSURuQWVGQy1WS09KV3A5?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmV0TnQ3SkpXOXZPZk5hb3AxRUo1eDJlVkQ1aGIyMWtCdU9IdWVpeS1DNm5lU1k5eEtFZ0s1UEIwS2dNemhOZUhoSnBoMmdEU3RYQlN2c0xPMUEtczlHbEo0SnJDSGNBeXRGT256SmRmZzNxVlM0SVBDSFFDU0Y0dWN5cmpCaUN1ZTFTZjRDS3lIdTQ4azdmSkVIQjFFYVpM?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmbHNhbUxPam9nN1RCbVQxUUtfLU03LWlRZUFXWl92M2p6TkxWWjM0bjBiVVo0ajhJY1daazUxNERUeVJ1OVBGTU55dFRZOEphVzZzblZqUXpGTE5LLU1XWDkyZXpNY245VzhKT1NNQU4?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zbFg1R2tWTmlUZ2tSZUM5YmtMQ3FESHY3ZkZWVGR2akhxa0ZXUUtxNHpVaV9XbjB6ZWdnZDBBZnVfSDJ3Y1Q0UFFfUjV3UU9sRmJvV1BJY0RtM1MwcHF1RXdFRGVDOC1xRHJTMXJTRFl0Wmlyclhr0gF8QVVfeXFMT2Z6MHpjVzVfYUl4dzVEVGJ6YzZJR09HRWNIb0ZyUlRsUlQzWV9vVE96VFVKcUJtVzVfX2JlOFdQMHdtS1FnNjlrS2RONnE2aVp2UGZrN2xPT2JmY1pHbUpOWVR4UFZCVDN6WlJmT2lQdjJESW1hcWNsVVNaTQ?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZDhSV3RrbXc3YWlfcDdtVVVrbUdVUV9JczlsVFZIWkcxbFRiNU9xRGNVN09BeVYxUUZTRmI1dkdnUTRJTkVCQ2JObWhTTVA2cXBHZ1NHaDFOS3p2VjZ0TzhJSzk1cDZ6SWUtNVFn0gFzQVVfeXFMT3pHWmNNWDNLUkJhYjhoZlYtZUMyUjY2MS1tZ180VmhGZjRLUm5tR3hGX0lTNnEwT2JDQ2hLMUVVUEZNQTNsX3lSa3NXYl9iUnFrQUVZSFF5bUZyQlZpTktacmpfTndKM29JREctaUlmbFpkZw?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3J4a1dNTnBoR0FmN2w0ZjllN2xGclJYVFF2cTc3LUM5TTZrMm1wYUFYUmxsdjlHdlctYTJQRjg4U1hDSDlOS0ZLRmZHU3E1Z0VrZFBwOTgwWHBuSHBXQ1prbzZNYlJTX2xfWU9RaDRaZXBKUnBVRUxsQkV0OWV2OEx6cElQeVNYWk5HVGc3dElZYTc3VFHSAZYBQVVfeXFMTmRHdUFXZWZHemNtNW5PcUVHdVIxOEUtWFRmSDNMUWR6aERoN3hxN2Fma2tiTVBZREwxNHlRRURFWnMtcnp2SnRyaVpNV29DTWZIMTlNMWs5RWZpN1lfUUtiRXhPS2RjQ1RnS3J1dElKMk5YSjVXYlBPZDlHREFKcTBfZ1NYUU0yaktfYTBicFh2TjU5cVpB?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjR3UUhNU2NGU3MxbXVlTm4wMGZzVHJWaHZUSVpfVmhwb0RHc2pNR3ktTjQ1MHFnemRpaklEcDMxeGtNUUpmS3ZVaUxmZF9JX015WmlBRERSYzdFTXRTMmZtRDRDLVVzX0RxaUc4bUpPd1g0T0ZldG9wQnZXM3k5YnNHaU9LQ0RtaXZRYlhydGVuQ2R2RTBkaGphTmc1WktEeG5mcjR4am1rZ09V?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wYk0xTEFXWHg5eGNEVjU2dk5IY1FzaVRxa2xxVS1JUXJHT2hxOUJ0SFRpTG5TTU5JclRxV25mMG5Ddm83MGZNbkRnY01TS0dqQjJKYlJQc0paNzA?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FSWFuMzBsUUExdTAyOENQMTVBRy0yR3RuSEpudXBXNjFKUHR3V3hvbDNJcjVZbVFVd2V6YTZadlo5UWdqTU5oT3NvN3RHTHptZnVuVHpEaGpoNnZ5aWdDZ21EbWp4NDR4a1pZQ1hPY3lGMEtiRk15Y2VFQTXSAYIBQVVfeXFMUGVTdERsMXFzT3dvcldlMVlKLW9vSzdrejZrSjVnNE9yNE5QNE9uLUJxSnJfcXpWUFBORmZTV3M3SHU5aUxsNXJlNjh5alhIQTdhWFEyYmpTZ1E5TU5VRGZfWWoweU1CTExhRU1NWV9ncFFxeWhKV0JGUm1Tak1iU09SZw?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTBGTkd6S3hFLVVEc2pTM3lXaTlObnJWaWJVT3VaY0dURzJCamJSSDY4aFUwVFNqTlA0Z095c2VZTVlSSzVNcDM3ZGF3ZzNUQTFCS1RYLU5DN0pxdXZfa3dlVDlTVUNlMTBTc2lGajNCS0hrX1BldE9GZkFqNXJIb1lXdy1aOE1mMXh3OGFQNVNKYlBZT2xmNENZTXhWekNleUZma2MwQ2c?oc=5": {
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeE11MWhMM3ZSNE42MDRkWEtxWHBTRmxPQUY2WFRzUTZhWHVGeGJzTC1JdzVITnM0YzR5SkRFbV82b0swdmtKM0Vxa05sZkZqUTRtdkxRSTRmTDNSNU9ZckZEc2xWOVV0OFNQNWppLWNUY1ZoOGFqNUJVSmY1X1ZTTHluSdIBiAFBVV95cUxQRDFwbTMxc2R2NU0yWGw0VnFOc1BJNjR0elBPNGZDamR0b1VXVElod213N1Z3X1BZTkMzWG93MzlvcF9BSTRieFI1Q3RGRld3TGlIVDZUZTV6QlF3YlUyQjBfVmpCcFp6MU13ZXdiZ01INXhEVE9ZcHI5bHhfX2Y0QjNZWHcwRS1v?oc=5": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1RfZGJHY0djc2ZXYnJzemxadzVYZGdhMGlYbEtBTjBnUlFTcFJyZGZ0Qm9BVG5JcTVTS2VRQ19JaHkwTWNHbUlxelBULU1MUlN5aXJSUHdDNHBYY08yVlY2MVE5TmEwLWpDZXhlNXNkMjlPMHI2WlQ5TGV4WWpqeGliRHFUT1BUYWZkLTlhaVlEUlBwbHVZQg?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1lEYUZod2haVlBDVEZvUWZMdnR2ZnN0eTFBQnpMMTlCSFlxUkhiOHRrRTBITnVuMk1CX1owT0xPUFltS3V4LXFKeUhWVTcyZEw4V184a1ZranlPRTl6cHNieVJqVUoxZEFZeTh1ejZIRVdvWmpNZVN1cWQzR2J6cExJNUwtZExVS0NB?oc=5": {
+    "categories": [
+      "商業",
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFk3d19GNGFUMUpEX1ppTklLX0JfU0lPVERXOVlnbXNSVXRVOTJzelBncmoxRXFLc3BvdExoTWpIZUhYXzI1dUt1dF85OGlKUGJnRlF3bEtMaXdwSC15Zk1HZDFuX3plWXVkOWtBdFhpX19VX2pJWE56TjE2SWd1alhlSTE2a0Y2eExjVDBQcFdyUXFFbzV0Zks0WDJ4RFRaVEpZODFubEZIVmp5?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdnhERzVydWNmUEFGN2g4LWdoTVFnSlgyVFg0WXprelF2UFd6UTZiaHpHY3hGZ0xkdUhDd3hhdkRTcnJ0YldTcGsxa3F0MnBMRkVMSTMyczFzVVFhN1JHSGxMTXoySFBSWUJwTXFnam1JbXFtRU1QQlpjY24xY3p6bUgwZFZSb05l0gGOAUFVX3lxTE9zN1hkTzRKZGIxYXFGNzFqV2lxd3YwT1ozZjJuclZ6aFA4TDl2MEE3V0huNmd2aWFNWUtuc0N5eVQ3ekJFOC12XzNWZkJqcnY2dk5nRHQtT3JrVzU4QzdCdmx1cFBIUE5fcEVFVmxPUWVvNU9aYi1ySkRRNjJORkYxdW5tSlFRUEgtQTVpY1E?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjRKOVo2Vi02ajFkbGY3U0M5XzJRckhNQ1Y2OVlqYlhoeGd6cG1vQkRoVjJTNVBHcnpiZncyTkY1Z0ozMVFoMFJMMlJFWG44ekV3bTZOV0lIbWp1VDNVc21xOFFqSnQySEU2WDdmRm1pa2hCQUlhYXdhX2lkTm5CZDJIaE9odVF5cmdBTDRWcTVFaWZHeHVXSTFHLTBXRXNEdnNSWnd6eHZHOWRMUjV5WjBReXN1bk44OUFmTUo3T012RDExMzdPaWd4NWpQeEp5ME1VcEVfTVB4eVpQVWo5eGdWNVJydw?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVVDTzctbThyUHJQQ1F4Qk9nUDhPZEJsV1puX0VqQnFpX1QzWS1yem1jSW1RbXREaVlMTzhYcUQ5Vl92Q3N2YXliRmp3TXNoRHUxdF80MHVnaVMyeGNXbTczZld5aU1CNVlkLUNETHRhWGVBcVdKWTg2SVpvQ0ZDSzRfQXNQczJhUkFMWkNVUVE1UWNwbS0xZldxOEo?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://simonwillison.net/2026/Nov/30/week-progress/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFBmaTZwRmtfaVZVS2FwUS00Z3dpVGNsejhBSkUyempqVnQ2ZWhlbGxJMmRtX2lkZGV5Y0RLUlZLM2NSbW9LMFE0cm5PNUpJQXA2NTRqUzB1TlFLeFdFRnRuZ1VuVzhvX3hfaE5TTnQ5ZVRQVHlCSW5pcXRkRjhkd1dzSlJJVzFBOWtqblJrb195NG1zRzdHSm5aaXpveGpGR1NYWGRKSFVKcEdaMjZvZEg2VFVoNmVaTXhkeGJJOE45ZzlvalNYdmZfdTUwXzYwM09yOA?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1I2a3FEWXdoX0NNdFZuMk0xWi1KU0o3QTM4NGJZTGNDZWZfdHpMb2hqZGJpRTZGdmcycHFPakwyTUxzSmxyaEhQQWdiOHllLWN4SEVxQjF5cVhYQTVRWjBwSXpiNjNCSF9YQ3RncjFPQlFOOEtKTk03dWdBU0g5Ul9fLVBJSi0zNjJ1M29BS2VEQnUtYnkwTU83RF9yTGdkY1Z2ZWphNFhnNEpQQzBFRjYyMzJYZG1aVlB0WS1IVmYtZFUtTVhINFpROG4tZ0NPb0l6X0xkRjliaDRw?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5": {
+    "categories": [
+      "安全政策",
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHNPZTFlV2NTaW53c3hVdUFrRE14V0lCSzdjVUR2N3FHUjN0c3Z5ZVJweTdKTldzZ1B0RVF0T053UlBDV05lUGFmQVpqN1NjQ2IzZzgzX0dPOGNiZzd6bHRRMERveG1ieFd4MGN6UjRvNGI1NFJnSzFQUDlnenZJTVBRM0RLcnlFYjhZdXFBN2Zydjk2OTM3TDczM2paSVNQcTdiYWY5bE9Gekltc2VYTmNQU0lrWVl6SE9ZZXRqTEg3OXpRM3BWZHZRSjFRdUFNbnNxOFVn?oc=5": {
+    "categories": [
+      "功能",
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQbUwzTkk5dHVsb0txbzN1dTdhQXVRR1VLS2NWOW1kRGJvUHJpOWFSamNRNWVXdmlQZERKeUdIOXNQTFFMcXJpOG9SVGxCM0FkWTVzRzRTNnBWenVvdHVMejZ1MEx4N1pYZVJUem5sUGNiY1RHdU9pQ2UtNkhkYkQ1Q1NYdHpUdFd5SGJqM0tJZEc0RWtHSWc1eEs2bk8yZw?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "專頁定向：ai-agent-safety",
+    "summary_override": ""
+  },
+  "https://openai.com/business/customer-stories/netomi-2026": {
+    "categories": [],
+    "reason": "OpenAI 客戶案例純行銷稿，未提及 Anthropic，與 Claude 無對比意義",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWTRyQ0ZkZHRCVVNxQUpsLUF2ckVHSkU1bXpNOTlyN0RGdE9QcWFYenBwVW0wclhTUE8zX3BhTzR0dklHUHRIanJ5ODRENl9FY0NYRVNmbFNFOC1JeDFISVdxVDc1NXVhYUhINHRfS0FDTk9SYlE?oc=5": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/": {
+    "categories": [],
+    "reason": "寶萊塢明星活動娛樂報導，與 AI／Claude 生態完全無關",
+    "note": "",
+    "summary_override": ""
+  }
+}
