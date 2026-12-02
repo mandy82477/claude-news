@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-27
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **Amodei 投書反對「AI 暴政」式治理路線**（2026-11-27）
-> The Times 刊出 Dario Amodei 投書，標題稱反對以集中管控因應 AI 風險的治理路線；原文論點與具體提案均未見報導（僅標題可用）。
+> **微軟 AI 執行長稱 Anthropic 的 Claude 福祉路線「非常危險」**（2026-12-02）
+> Suleyman 升級 09-17 批評，稱完全走偏、非常危險，微軟不會跟進；同日另有前 Anthropic 員工公開批評公司加速 AI 競賽，Amodei 提出自我改良「速限」構想並呼籲立法。
 >
 > 詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
 ---
@@ -98,9 +98,38 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **2026-11-25，Gizmodo／Tom's Hardware 補上「與高層衝突」框架**：延續 11-24 Axios／Yahoo Finance 匿名爆料，兩家媒體同日跟進同一獨家，首次納入「員工與公司高層就 AI 安全起衝突」「高層脫節、恐選利潤優先於安全」的說法；僅轉述 Axios 獨家，未見具體衝突事件或高層回應，詳見「## 技術彙整」
 
+- **2026-11-30～12-02，Amodei 提出自我改良「速限」構想並呼籲立法**：同日公司宣布延後模型開發六週，見 [[topics/rsi-company-disclosures#目前結論]]
+
+- **2026-12-01，Suleyman 升級批評 Anthropic 的 Claude 福祉路線為「非常危險」**：延續 09-17 既有批評，首次有頭部實驗室 AI 負責人正面對撞表態
+
+- **同日，前 Anthropic 員工匿名批評公司加速 AI 競賽**：身分未具名，訊號強度弱於既有具名離職示警系列
+
 ---
 
 ## 技術彙整
+
+### Business Insider：微軟 AI 執行長 Suleyman 稱 Anthropic 的 Claude 福祉路線「非常危險」，微軟不會跟進（2026-12-01 新增，升級既有 09-17 條目）
+
+- **揭露來源**：Hacker News／Business Insider（12-01 18:58 UTC，21 分）；Google News／Business Insider 同日轉載（12-01 05:11 UTC）
+- **核心主張**：Suleyman 稱 Anthropic 認真對待 Claude 福祉的做法「完全走偏」且「非常危險」；被問微軟是否跟進時答「不，只要我還在」
+- **與既有敘事的關係**：延續本頁 09-17《Suleyman 批評 Anthropic 擬人化路線 misguided》條目，措辭升級為「completely misguided」「very dangerous」，是兩家公司 AI 負責人首次就模型福祉議題正面對撞
+- **可信度評估**：Hacker News＋Google News 兩個來源同日報導，Business Insider 一手專訪，Suleyman 原話具名引述，訊號強度高
+
+### Bloomberg.com：前 Anthropic 員工公開批評公司加速 AI 競賽（2026-12-01 新增）
+
+- **揭露來源**：Google News／Bloomberg.com（12-01 23:23 UTC），互動 0
+- **核心主張**：一名未具名的前 Anthropic 員工公開批評公司實際作為加速 AI 競賽，與對外標榜的安全優先立場有落差
+- **與既有敘事的關係**：與本頁既有「離職示警」系列（Coxon、Benton、Engels 等具名個案）性質相近，惟本則身分未具名，訊號強度較弱
+- **可信度評估**：單一來源，僅標題可用，當事人身分與具體指控內容均未見報導
+- ❓ **待查證**（標 2026-12-01｜查 ex-Anthropic staffer、accelerating｜複 2026-12-15）｜**當事人身分與具體指控**：Bloomberg 稱有前員工批評，身分與具體內容均未見報導全文
+
+### Reuters／Mashable：Amodei 提出為 AI 自我改良設「速限」，呼籲訂立含 5 項特徵的 AI 安全立法（2026-11-30～12-02 新增）
+
+- **揭露來源**：Reuters（11-30 17:25 UTC）；Mashable／Google News（12-02 03:06 UTC，殼層摘要）
+- **核心主張**：Amodei 提出為 AI 自我改良速度設「速限」構想；另呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導全文
+- **與既有敘事的關係**：延續本頁 Amodei 本人公開治理表態系列（09-12～13 減速呼籲、09-15 Clark 關閉開關、11-26 The Times 投書），同日公司宣布延後模型開發六週見 [[topics/rsi-company-disclosures#技術彙整]]
+- **可信度評估**：Reuters 一手報導速限構想，訊號中等；Mashable 的立法呼籲僅殼層摘要，互動 0，具體內容未見報導
+- ❓ **待查證**（標 2026-11-30｜查 speed limit、Pace the Frontier｜複 2026-12-14）｜**速限構想與立法 5 項特徵的具體內容**：兩者具體機制、門檻與立法條文均未見報導全文
 
 ### The Times：Dario Amodei 投書反對「AI 暴政」式治理路線（2026-11-26 新增）
 
@@ -328,6 +357,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 維運備忘：時序 09-24～10-03 多則「## 技術彙整」條目尚缺對應行，自母頁沿用的既有缺口，拆頁時不回填；11-12 非營利提告亦無時序行 %%
 
 ## 時序
+
+### 2026-12 時序
+
+#### 2026-12-01
+- **[新增，升級既有 09-17 條目] Business Insider：微軟 AI 執行長 Suleyman 稱 Anthropic 的 Claude 福祉路線「非常危險」**：微軟不會跟進，詳見「## 技術彙整」
+- **[新增，身分未具名] Bloomberg.com：前 Anthropic 員工公開批評公司加速 AI 競賽**：詳見「## 技術彙整」
+
+#### 2026-11-30
+- **[新增，官方個人表態] Reuters：Amodei 提出為 AI 自我改良設「速限」構想**：同日公司宣布延後模型開發六週，詳見「## 技術彙整」
 
 ### 2026-11 時序
 

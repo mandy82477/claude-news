@@ -31,11 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **最新動態**（2026-11-29）
-> - **S-1 具體數字：SpaceX 算力合約上限最高 $120.5 億美元**，較先前概數 $120 億更精確（媒體引 S-1）
+> **最新動態**（2026-12-02）
+> AWS 宣布 Claude 首次支援地端部署；Cisco 與 Anthropic 合作為企業版 Claude Cowork 加一層 AI Defense 防護，詳見下方「其餘合作」。
 
 ---
 
@@ -126,6 +126,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **資本支出的量級（本頁計算，2026-08-29）：** Nscale 單筆 450 億美元（08-28）是多年期合約總額、年期未見，不能拿去跟一年的營收（年化 650 億）直接相比；同月另有 AMD、Nvidia 兩筆算力布局、13 億美元私募信貸（08-19）與 Bastrop County 洽租（08-25）。循環融資質疑見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **其餘合作（新的在上）** — 未列入上表者每筆一行：
+- **AWS（Claude 地端部署）**（2026-12-01）：AWS 宣布 Anthropic Claude 首次支援地端（on-premises）部署，不再限定雲端；受資料落地或合規要求綁住、過去碰不到 Claude 的企業，這是新打開的選項，具體機型範圍與上線時程未見報導（Google News/Yahoo Tech）
+%% 候選升表：影響資料落地，「哪個合作會改到你用的 Claude」表已滿 6 列，留待主編於 /wiki-lint 5j 評估換列 %%
+- **Cisco（Claude Cowork 安全防護）**（2026-12-01）：Cisco 宣布與 Anthropic 合作，用 Cisco AI Defense 替企業版 Claude Cowork 加一層防護；延續 11-09／11-11 IBM／Cisco 的 Mythos 5.2 導入與紅隊測試計畫，具體防護範疇與上線時程未見報導（Google News/Cisco Blogs）
 - **AWS（模型上線）**（2026-09-02）：Claude Fable 5.1 已在 AWS 平台可用，不改價（本輪自上表讓位）%% 未列入合作表：表滿載，2026-11-28；留表優先序＝影響價格 ＞ 功能可用性 ＞ 資料落地，本列僅影響可用性且最後動態最舊 %%
 
 - **JERA**（2026-11-26）：日本電力公司 JERA 計畫在旗下發電廠附近為 Anthropic 等 AI 業者興建資料中心，規模與時程未見報導（Google News/Nikkei Asia）
@@ -302,6 +305,12 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ---
 
 ## 時序
+
+### 2026-12
+
+#### 2026-12-01
+- **[戰略合作] Yahoo Tech：AWS 宣布 Anthropic Claude 首次支援地端部署**：受資料落地或合規要求綁住的企業多一個新選項（Google News/Yahoo Tech）
+- **[戰略合作] Cisco Blogs：Cisco 與 Anthropic 合作，用 Cisco AI Defense 替企業版 Claude Cowork 加一層防護**：延續 11-09／11-11 IBM／Cisco 的 Mythos 5.2 導入與紅隊測試計畫（Google News/Cisco Blogs）
 
 ### 2026-11
 

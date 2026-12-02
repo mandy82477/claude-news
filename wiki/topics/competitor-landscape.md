@@ -33,11 +33,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 拆頁評估 2026-10-31：不拆（理由：分不出群／每群太薄）。正文約 585 行，未過 600；各節所答＝摘要／對手雷達／硬答案／競品定價對照／雷達細節＝「各家競品現在站哪、誰衝擊最大」（約 200 行）；查證快照＝一次性查證（到期日 2027-02-09 整節移除）；時序＝同一題的逐日證據（約 320 行，條目按對手分散在 10 餘家，每家不到 60 行，按對手切出來是 log 不是故事）。現況群與事件流答同一題，且雷達列的衝擊度靠時序支撐；30 天內無官方事件改變分法。時序已加月份分組層（日期錨點全庫無人連入）；2026-08 時段 11 月滿 3 個月後走蒸餾。 %%
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
 
-> **本週衝擊**（2026-11-27）
+> **本週衝擊**（2026-12-02）
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
 > - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但基準與第三方跑分未查證。
 > - 🟡 **GPT-6.2 Astra 速度與 API 成本勝過 Claude Fable 5.2，但 12 項任務中輸 7 項**（BigGo Finance 轉述）——多工向任務先別急著換，但成本敏感的人有理由找機會實測對照。
-> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]），皆非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。
+> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 OpenAI 客戶案例 Netomi（廠商自宣），皆非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。
 
 ---
 
@@ -77,7 +77,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Cursor 側有佐證（檢索摘要）：[Cursor 文件](https://cursor.com/docs/models/glm-5-3)列 GLM 5.3 為 Z.ai 最新開放權重編碼模型（需手動加入、計第三方額度池）；Cursor 10-01 的 X 貼文稱 GLM 5.3 Max 是其內部 CursorBench 4.0 得分最高的開放權重模型（SmartScope 轉述）。「雙重背書」只有 Cursor 一半有跡可循。
 
 %% 維運備忘：上表固定 12 列，⚪ 級一律不佔列，動態只在時序累積。2026-09-07：騰訊 Hy4（唯一 ⚪ 列）讓位給新進 xAI（Grok 4.5，🟡），移入下方未列入清單。 %%
-**未列入上表**（⚪ 級，動態仍記在下方時序）：Hob（FrigadeHQ，10-26，MIT 授權本地端桌面 app，比照 Claude／ChatGPT 桌面版但模型於本機執行，尚無對比對象）、Base44（Wix，09-28，Base Code 直接對標 Claude Code 與 Cursor，具體定價與能力未見）、騰訊 Hy4（08-29，開放權重 770B、不含視覺，尚無對比對象）、Slack Code（Salesforce，08-26 官方確認，整合 Claude 與 ChatGPT 而非取代）、Inherent（08-23，公司自宣）、Thinking Machines Inkling（07-20 首款開源權重模型）、Perplexity（07-07 傳聞開發中）、中國 360 Tulongfeng（06-28，網路安全 AI，對標 Mythos 5）、Sakana AI Fugu（06-28，宣稱對標 Fable 5）、Google 未命名競品（Sergey Brin 主導，04 月起無新動態）、Reflection（10-06，開源權重新創，NYT 稱崛起為 Anthropic 新挑戰者，模型與數字未見）；AgentConnect（新聞稿自宣）依准入不入表。
+**未列入上表**（⚪ 級，動態仍記在下方時序）：Amazon（12-01，推出新模型主打比 Anthropic 與 OpenAI 更低價，未見具體定價數字）、Hob（FrigadeHQ，10-26，MIT 授權本地端桌面 app，比照 Claude／ChatGPT 桌面版但模型於本機執行，尚無對比對象）、Base44（Wix，09-28，Base Code 直接對標 Claude Code 與 Cursor，具體定價與能力未見）、騰訊 Hy4（08-29，開放權重 770B、不含視覺，尚無對比對象）、Slack Code（Salesforce，08-26 官方確認，整合 Claude 與 ChatGPT 而非取代）、Inherent（08-23，公司自宣）、Thinking Machines Inkling（07-20 首款開源權重模型）、Perplexity（07-07 傳聞開發中）、中國 360 Tulongfeng（06-28，網路安全 AI，對標 Mythos 5）、Sakana AI Fugu（06-28，宣稱對標 Fable 5）、Google 未命名競品（Sergey Brin 主導，04 月起無新動態）、Reflection（10-06，開源權重新創，NYT 稱崛起為 Anthropic 新挑戰者，模型與數字未見）；AgentConnect（新聞稿自宣）依准入不入表。
 
 ## 硬答案
 
@@ -274,10 +274,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 時序
 
+### 2026-12
+
+#### 2026-12-01
+- **Amazon（分析文，無具體定價數字）**：Amazon 推出新模型，主打比 Anthropic 與 OpenAI 更低價；未見具體價格或 benchmark 數字，列入「對手雷達」表下「未列入上表」⚪ 級（Google News/The Telegraph）
+- **Microsoft／GitHub（治理政策，非編碼能力異動）**：GitHub Copilot Changelog 公告明年 1 月起關閉「指定組織可用哪些模型」規則預覽，企業需改用別的方式治理員工可用模型；不列入「對手雷達」表（Blog/GitHub Copilot Changelog）
+- **Microsoft／GitHub（平台政策，非編碼能力異動）**：GitHub 公告 2027-01-05 起對企業與組織關鍵功能引入平台限制，以維護平台穩定性與效能；不列入「對手雷達」表（Blog/GitHub Copilot Changelog）
+- **Google DeepMind（分析文，非編碼工具）**：官方發表 Google Antigravity 新增科學文獻精確資料彙整與引文驗證功能，供研究者使用；非編碼能力或定價異動，不列入「對手雷達」表（Blog/Google DeepMind Blog）
+- **OpenAI（分析文，非編碼能力異動）**：OpenAI 與 AWS 在 re:Invent 宣布擴大合作，協助企業強化資安防護並把 AI 帶進生產環境；廠商自宣，不列入「對手雷達」表（Blog/OpenAI News）
+
 ### 2026-11
 
 #### 2026-11-30
 - **OpenAI（客戶案例，廠商自宣）**：官方案例稱 Netomi 以 Agentic Digital Experience Studio 塑造品牌的數位世界體驗，陪同每位顧客探索；方法論與可複製性未見獨立驗證，不列入「對手雷達」表（Blog/OpenAI News）
+- **Google（第三方用量數據，僅標題可用）**：OpenRouter 官方稱前一日平台上花在 Google 模型的金額超過 Anthropic，討論串猜測因個人開發者多把 Anthropic 用量留在訂閱方案、僅拿 OpenRouter 轉接其他家模型；第三方流量視角數字，不列入「對手雷達」表（Hacker News）
 
 #### 2026-11-27
 - **Meta（分析文，非編碼工具）**：Instagram for TV 將登陸印度，主打與朋友一起觀看創作者 Reels 的社交看劇功能；非編碼能力或定價異動，不列入「對手雷達」表（Blog/Meta Newsroom）

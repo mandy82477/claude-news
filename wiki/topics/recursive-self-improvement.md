@@ -28,13 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-11-27
-**最後新聞更新：** 2026-11-27
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **Amodei 投書反對「AI 暴政」式治理路線**（2026-11-27）
-> The Times 刊出 Dario Amodei 投書，標題稱反對以集中管控因應 AI 風險的治理路線；原文論點與具體提案均未見報導（僅標題可用）。
->
-> 詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
+> **Anthropic 延後模型開發六週，Amodei 提速限構想；微軟 AI 執行長批 Claude 福祉路線「危險」**（2026-12-02）
+> 公司端見 [[topics/rsi-company-disclosures]]；外界端（Amodei 速限呼籲、Suleyman 升級批評、前員工匿名批評）見 [[topics/rsi-warnings-reactions]]。
 ---
 
 ## 摘要
@@ -72,8 +70,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-11-12（修訂版招股書稱已跨過 RSP 門檻） |
-| [[topics/rsi-warnings-reactions]] | 誰在示警、各方怎麼回：離職研究員、Amodei 與 Clark、川普與北京、批評者、非營利提告、匿名員工爆料 | 2026-11-27（Amodei 投書反對「AI 暴政」式治理路線） |
+| [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-11-30（宣布因密碼學研究延後下一代模型開發六週） |
+| [[topics/rsi-warnings-reactions]] | 誰在示警、各方怎麼回：離職研究員、Amodei 與 Clark、川普與北京、批評者、非營利提告、匿名員工爆料 | 2026-12-01（Suleyman 升級批評 Claude 福祉路線「非常危險」） |
 | [[topics/recursive-self-improvement-archive]] | 2026-06 原始條目全文 | 2026-06 |
 
 新事件依主角分流：公司自己的揭露、數字、門檻、評估者寫進前者；外界的示警、批評、政府與法律反應寫進後者；判不出的先放下方「未歸類」，週更時分派。本頁只留 2026-06 的歷史摘要與原始條目連結。

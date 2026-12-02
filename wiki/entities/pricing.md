@@ -32,13 +32,13 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-11-29）
-> - **Max 方案用量異常再增一則 GitHub Issue（#28537，45 留言）**：延續 11-26／11-28 同一條故事線，官方仍無回應，詳見 [[entities/pricing-incidents]]
-> - 最近三個月改了什麼，見 [[entities/pricing-history#最近三個月變了什麼]]；額度掉得快、帳單出錯，先看 [[entities/pricing#事故現在還在發生嗎]]。
+> **最新計費政策異動**（2026-12-02）
+> - **Amazon Bedrock 上的 Claude Managed Agents 改由 AWS 依 session 計費，本頁 Managed Agents 定價規則不適用於 Bedrock**（官方定價文件新增說明）
+> - 12-01～12-02 purchased credits 入帳延遲事故已解決，詳見 [[entities/pricing-incidents]]；最近三個月改了什麼見 [[entities/pricing-history#最近三個月變了什麼]]。
 
 ## 現況
 
@@ -179,6 +179,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
+- **✅ 2026-12-02 官方定價文件新增說明｜Bedrock 上 Managed Agents 改由 AWS 按 session 計費，本頁規則不適用**：透過 Bedrock 跑 Managed Agents 要看 AWS 帳單，非本頁 token＋session-hour 規則（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，12-02）
 - **✅ 2026-11-23 Claude Ship 三個 PR agent 按 token 扣組織 usage credits，不含在方案用量內**：Approvals observe 模式也計費；開之前先設 PR Steward 花費上限。見 [[entities/claude-code-features#Claude Ship：自動審查、修復與核准 PR]]（[官方](https://code.claude.com/docs/en/claude-ship)，11-29）
 - **✅ 2026-11-17 Linked Billing 公開測試上線**：第三方 app 的客戶可用自己的 Claude organization 付該 app 的 API 用量；SDK 同步支援，Railway、Harness（Cosmos）同日宣布採用（來源：[release notes](https://platform.claude.com/docs/en/release-notes/api)、[billing connections](https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections)，查證 2026-11-17）：
   - **流程**：客戶連結 organization 到你的 app → 你每次請求設 `billing_policy.bill_to`：`"user_profile"` 由客戶付、`"self"`／留空由你付 → 客戶在 Console 自設月度上限或解除連結
@@ -206,7 +207,8 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 - **✅ Managed Agents 計費＝token＋session runtime（官方定價頁，2026-09-06 查證）**：token 依模型牌價（快取乘數、web search $10／1,000 次、`inference_geo` 1.1×、fast mode 溢價皆照 API 規則）；runtime **$0.08／session-hour**，只計 `running`
 - 上條來源：[Managed Agents pricing](https://platform.claude.com/docs/en/about-claude/pricing#claude-managed-agents-pricing)；`idle`／`rescheduling`／`terminated` 不計時，毫秒計量
 - **自架版 Managed Agents 不公開定價（官方 API 定價頁，2026-11-12 新增）**：頁面寫請洽 Anthropic 客戶團隊；上條 $0.08／session-hour 是否適用自架版未載
-- **Managed Agents 不適用 Batch 折扣與 partner 雲端**（Bedrock／Vertex 無此產品）；runtime 取代 code execution 的 container-hour，不重複收
+- **Managed Agents 不適用 Batch 折扣**；partner 雲端自家代管定價不適用（Google Cloud／Vertex 無此產品）；runtime 取代 code execution 的 container-hour，不重複收
+- **Amazon Bedrock 例外（2026-12-02 官方定價文件新增）**：Bedrock 改由 AWS 依自己的 session 制計費 Managed Agents，本頁 token＋session-hour 規則不適用
 - **官方算例已換模型（2026-10-14 WebFetch 逐字查證）**：現以 Opus 5.5 為例，1 小時、50k 輸入／15k 輸出，無快取 ≈ **$0.58**、40k 輸入走快取 ≈ **$0.428**（舊版 Opus 5 同情境分別為 $0.705／$0.525，已被取代），見「一小時／一個月大概多少」表
 - **Managed Agents 框架整體仍 beta**（須 `managed-agents-2026-04-01` header；[overview](https://platform.claude.com/docs/en/managed-agents/overview)，2026-09-06 查證）；選型與零件成熟度見 [[entities/managed-agents]]
 - **✅ 2026-07-20 生效｜旗艦模型的訂閱分界（官方文件已確認）**：Max 方案、Team premium seats、舊制席位制 Enterprise premium seats — Fable 5 為標配，可用至多**每週用量上限的 50%**，不額外收費；Pro 方案、Team standard seats、Enterprise standard seats — Fable 5 **不計入方案用量**，需以 usage credits 按 API 費率（$10/$50 per Mtok）付費。合格 Pro 與 Team standard seats 另有**一次性過渡 credit $100**（Team 每 standard seat $100、每組織上限 $2,500），領取窗已於 2026-08-02 關閉、已領 credits 於 2026-09-17 到期，且可用於任何模型（[官方促銷條目](https://support.claude.com/en/articles/15862783)，2026-08-22 查證）。先前將 Fable 5 納入方案週用量的促銷結束於 2026-07-19 23:59:59 PT（來源：[Claude Fable 5 on your plan](https://support.claude.com/en/articles/15424964-claude-fable-5-on-your-plan)，2026-08-08 查證）
@@ -295,7 +297,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 它不是單純的 token 計價，是**兩軸**：token 照上方牌價計（快取乘數照舊、session 內觸發的 web search 照樣 $10／千次、`model.speed` 設 `"fast"` 時套 fast mode 價、`model.inference_geo` 釘 `"us"` 時套 ×1.1），**另加 session runtime $0.08／session-hour**，以毫秒計、只在狀態為 `running` 時累加——`idle`（等你回話或等工具確認）、`rescheduling`、`terminated` 都不計。
 
-- **兩個乘數在這裡不成立**：Batch 折扣不適用（session 是有狀態、互動式的，沒有批次模式）、合作方雲端平台定價不適用（Bedrock／Google 代管上沒有這個產品）
+- **兩個乘數在這裡不成立**：Batch 折扣不適用（session 是有狀態、互動式的，沒有批次模式）、Google 代管定價不適用（該平台無此產品）——**Amazon Bedrock 例外**：AWS 自己依 session 制計費，見「當前生效的計費規則」12-02 條
 - **它取代 code execution 的容器計時**：用 Managed Agents 時不會再另外被收容器小時費
 - **官方自己的試算**：Opus 5.5 跑 1 小時、5 萬輸入＋1.5 萬輸出 ＝ $0.20＋$0.30＋$0.08 ＝ **$0.58**；若 4 萬輸入是快取命中則降為 $0.428
 - 自架版本（self-hosted Managed Agents）的價格官方未公開，寫明要找客戶團隊談

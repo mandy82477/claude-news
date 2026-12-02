@@ -33,11 +33,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **最新動態**（2026-11-29）
-> - **Max 方案用量異常新增 issue #28537（45 留言）**，延續 11-26／11-28 同一條故事線，官方仍無回應
+> **最新動態**（2026-12-02）
+> - **Anthropic Status 官方通報：purchased credits 入帳延遲事故已解決**，影響區間 12-01 17:00 PT 起約一日
 
 ---
 
@@ -73,6 +73,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 事故與爭議（誤扣費、靜默計費改動、帳號安全）
+
+#### ✅ 2026-12-02：Anthropic Status 官方通報——購買的 credits 入帳延遲，事故已解決
+
+- **Anthropic Status（[incidents/fm226sc92blq](https://status.claude.com/incidents/fm226sc92blq)，2026-12-02 05:10 UTC，Resolved）**：官方通報 claude.ai 與 platform.claude.com 上購買的 credits 入帳延遲問題已解決；影響區間自 12-01 17:00 PT（12-02 01:00 UTC）起約一日。
+- **你能先做什麼**：這段時間購買 credits 但未入帳者，現在可確認已處理完成；若仍未見入帳，循官方客服申訴。
 
 #### 🔴 2026-11-29：新 GitHub Issue #28537——Max 方案用量異常抱怨持續，累積 45 則留言
 

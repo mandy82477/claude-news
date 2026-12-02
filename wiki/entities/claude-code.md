@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-29"
-last_news_update: "2026-11-29"
+last_updated: "2026-12-02"
+last_news_update: "2026-12-02"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 2
@@ -32,13 +32,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **最新動態**（2026-11-29）
-> - **Claude Ship**：三個 PR agent 的開通條件、計費與「Approvals 可能讓 PR 沒人看就合併」的風險已依官方文件寫明，詳見 [[entities/claude-code-features|功能用法]]。
-> - **已知問題**：新增 GitHub 官方 remote MCP OAuth 連線失敗、Bun v1.3.5 於 Windows 崩潰兩則；Cowork（Windows）Plan9 掛載失敗互動數增至 122 留言，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **功能**：桌面版文件新增管理設定套用範圍、新 session 預設模型、SSH host allowlist 範圍說明，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-02）
+> - **已知問題**：額度到帳延遲 Status 事故已修復；貼上收合／Slack 多工作區／CLI-Desktop 同步三則功能請求互動數更新，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **版本**：v2.1.334 新增 `/model` 搜尋框；SDK 同步新增 Amazon Bedrock 的 Managed Agents 支援，詳見 [[entities/claude-code-releases|版本]]。
+> - **功能**：桌面版文件新增 SSH host 上 MCP 伺服器登入等說明；文件索引移除「Claude Code in Slack」頁，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -48,9 +48,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-11-29 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-11-25 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-11-28 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-02 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-02 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-02 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的

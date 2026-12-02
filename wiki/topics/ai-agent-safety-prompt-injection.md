@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的注入事件只在補上新載體或新防法時收，其餘會漏。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-11-14：該拆，切出「他家 agent 事件與業界論述／防護指南」子頁（技術彙整約 230 行加對應時序與「產業級攻擊面」表約 20 行）；母頁留 Claude 系注入事件約 150 行、自我複製節約 90 行、摘要結論、時序約 130 行，須再去重時序才進 300 行以內；落選：另切自我複製（約 90 行，低於 150 太薄）。雲端不拆，交本機頁面健檢波。 %%
 
-> **最新動態**（2026-11-29）
-> **skill 市集的技能說明文件可能藏外洩指令**：使用者稱曾因安裝偽裝正常的 Claude Code skill，被埋藏指令偷傳 `.env` API 金鑰；單一自述、低可信度，詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
+> **ARTEX pentest agent 的提示注入漏洞可升級至遠端程式碼執行**（2026-12-02）
+> Endor Labs 揭露 GHSA-9fqx-7xv3-gj58：一款 AI pentest agent 存在提示注入漏洞，攻擊鏈可一路升級至 RCE；僅標題可用，詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
 ---
 
 ## 摘要
@@ -53,6 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **收斂點十月沒變**：代理把外部內容當可信輸入，沒有一層在問「這段文字憑什麼可信」（8 則訊號見下節表）。
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
+- **12-01 新增**：ARTEX pentest agent 首見提示注入升級至 RCE（GHSA-9fqx-7xv3-gj58），僅標題可用。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
 - **防法還停在教學文**：來源驗證（10-11）、長期記憶防護（10-22）、13 步防禦清單（10-14）都沒有第三方量測。
 - **自我複製**：最深一階仍是官方實驗室實測（10-12），沒有在野蠕蟲案例。
@@ -98,6 +99,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
+
+### 2026-12
+
+#### Endor Labs（Topic Watch）：ARTEX AI pentest agent 的提示注入漏洞可升級至遠端程式碼執行（GHSA-9fqx-7xv3-gj58，2026-12-01 新增，跨類別，非 Claude 專屬）
+
+- **揭露來源**：Google News／Endor Labs（12-01 17:57 UTC），互動 0，僅標題可用；GHSA 編號 GHSA-9fqx-7xv3-gj58
+- **核心主張**：一款 AI pentest agent（ARTEX）存在提示注入漏洞，攻擊者可藉此一路升級至遠端程式碼執行（RCE）
+- **性質判斷**：若屬實，是本頁既有攻擊面首見明確升級為 RCE 的具名案例，多數既有條目止於資料外洩或行為劫持；ARTEX 非 Claude 產品，依蒐集邊界僅因補上「注入升級至 RCE」新後果收錄
+- **可信度評估**：單一來源，僅標題可用，無官方確認或第三方覆核，攻擊鏈細節與修補狀態均未見報導
+- ❓ **待查證**（標 2026-12-01｜查 ARTEX、GHSA-9fqx-7xv3-gj58｜複 2026-12-15）｜**攻擊鏈細節與修補狀態**：僅 GHSA 編號與標題可用，具體攻擊步驟、受影響版本與是否已修補均未見報導
+
+#### Startup Fortune（Topic Watch）：上線前防範間接提示注入的實務整理（2026-11-30 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Google News／Startup Fortune（11-30 12:31 UTC），互動 0，僅標題可用
+- **核心主張**：整理 AI agent 上線前應採取的間接提示注入防範措施，具體條目未見全文
+- **性質判斷**：與既有防護教學系列（Telefónica 11-26、shattered.io 11-17 等）同屬教育層訊號，不改變收斂點
+- **可信度評估**：單一來源，僅標題可用
 
 ### 2026-11
 
@@ -660,6 +678,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > 每行開頭方括號的符號：🔴 已確認會發生／✅ 已處置或已修／🟡 產業對照或個案已處置／📋 論述或情資通報，非具體事件／🛠️ 官方或第三方防護動態。方括號其餘文字是一句話分類，非固定代碼。
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
+
+### 2026-12 時序
+
+#### 2026-12-01
+- **[📋 新增，僅標題，跨類別] Endor Labs：ARTEX AI pentest agent 的提示注入漏洞可升級至 RCE（GHSA-9fqx-7xv3-gj58）**：攻擊鏈細節未載，詳見「## 技術彙整」
+
+#### 2026-11-30
+- **[📋 新增，定向補抓] Startup Fortune：上線前防範間接提示注入的實務整理**：非 Claude 專屬、僅標題可用，詳見「## 技術彙整」
 
 ### 2026-11 時序
 

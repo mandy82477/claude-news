@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-27
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **Together AI 發布開源 agent 測試工具 Hurdle**（2026-11-27）
-> 專門測試 Claude Code、Codex 等 coding agent 表現，供評估自身 agent 工作流穩定性；至少 2 個來源同日報導。
+> **Skills 設計添行銷／內容垂直合輯：boraoztunc/skills**（2026-12-02）
+> 涵蓋文案、SEO、設計等用途的 Claude Code skills 合輯；GitHub Search 500 星。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
@@ -98,6 +98,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 技術彙整
+
+### 2026-12
+
+#### boraoztunc/skills：涵蓋文案、SEO、設計等用途的 Claude Code skills 合輯（2026-12-02）
+
+- **主線：** —
+- **核心模式：** Claude Code skills 合輯，涵蓋文案寫作、SEO、設計等多個用途；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集代表技巧（tradermonty/claude-trading-skills 交易、elementalsouls/Claude-BugHunter 抓漏等，[[topics/community-skills#2026-11]]）一個「行銷／內容創作」垂直取向；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；合輯內各 skill 的具體數量與個別品質未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/boraoztunc/skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者合輯，尚無社群採用回饋數據）
 
 ### 2026-11
 

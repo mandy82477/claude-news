@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-25
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **介面元件複用新增 15 主題色回覆外觀 mod**（2026-11-25）
-> - **NahumLitvin/prismantis**：把 Claude Code 回覆的表格、程式碼、圖表、工具列逐一套上 15 種主題色，附複製按鈕，502 星。
+> **行動裝置遠端控制添手機本機完整 IDE：antigem**（2026-12-02）
+> SantoshKurmi/antigem 把 antigravity、opencode、codex 與 Claude CLI 包進 Android 行動 IDE，502 星。
 
 ---
 
@@ -74,6 +74,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 技術彙整
+
+### 2026-12
+
+#### SantoshKurmi/antigem：Android 手機上的完整行動 IDE，包 antigravity、opencode、codex 與 Claude CLI（2026-12-02）
+
+- **主線：** —
+- **核心模式：** 行動 IDE，把 antigravity CLI、opencode、codex 與 Claude CLI 包進一個完整的 Android 編碼環境：進階程式碼編輯器、整合 AI 對話、內建 Git client、完整 Termux 終端機存取，供外出時開發；GitHub Search 502 星。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（t3code、ovis、fardesk 等，[[topics/community-interfaces#2026-11]]）一個「手機本機跑完整 IDE」取向——既有做法多是連回遠端電腦，本則直接在 Android 裝置上跑終端機與編輯器；主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；多款 CLI 整合的實際相容性與效能未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/SantoshKurmi/antigem)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 ### 2026-11
 

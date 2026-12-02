@@ -3,8 +3,8 @@ page: "topics/claude-code-experimental"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-25"
-last_news_update: "2026-11-25"
+last_updated: "2026-12-02"
+last_news_update: "2026-12-02"
 update_freq: "每日（有新版本才有新料；Claude Code 近期約一天一版）"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
@@ -32,20 +32,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **更新頻率：** 每日（有新版本才有新料；Claude Code 近期約一天一版）
-**最後更新：** 2026-11-25
-**最後新聞更新：** 2026-11-25
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 **蒐集邊界：** 每個新版本出貨後，比對程式本體裡新增與消失的 `CLAUDE_CODE_*` 旗標名稱（每版一次）。只看得到名字，看不到行為；逾時、識別碼一類的設定旗標不列。官方態度靠 issue、文件、changelog 的既有監看；社群反應靠本站已抓進來的 HN、Reddit、issue 摘要對名字。名字本身不是承諾。
 
 > **本頁是什麼**（快照 2026-09-16）
 > 出貨的 Claude Code 程式本體裡先出現、還沒有任何公告的功能旗標。旗標在這裡分四階：出現在 build、有人談論、官方承認、已出貨或已移除。**每往上一階都要證據連結**，沒證據就停在第一階，讀者一看就知道那只是名字。起因：`CLAUDE_CODE_ENABLE_FUNCTION_HOOKS` 在 09-04 的 build 就有了，官方 09-09 才在 issue 承諾出貨並更名 Claude Mods，changelog 到 09-14 仍未提——build 是實驗功能最早露臉的地方，changelog 是最晚的。
 
-> **最新動態**（2026-11-25）
-> 2.1.332（自 2.1.331 起）新增 6 個候選旗標，皆第一階、無代號旗標；消失 1 個（`CLAUDE_CODE_MCP_SERVE_MEMORY_WALKS_DEADLINE_MS`，屬逾時類設定旗標，依蒐集邊界過濾不入表）。對帳僅命中來源條目自身，暫不升第二階。
+> **最新動態**（2026-12-02）
+> 2.1.334（自 2.1.333 起）新增 8 個候選旗標，皆第一階、無代號旗標。對帳僅命中來源條目自身，暫不升第二階。
 
 ---
 
 ## 摘要
 
+- **2.1.334（12-01，自 2.1.333 起）新增 8 個候選旗標**（名單見追蹤表），皆第一階、無代號旗標；對帳僅命中來源條目自身，暫不升第二階。
 - **2.1.332（11-25，自 2.1.331 起）新增 6 個候選旗標**（名單見追蹤表），皆第一階、無代號旗標；消失的 `CLAUDE_CODE_MCP_SERVE_MEMORY_WALKS_DEADLINE_MS` 屬逾時類設定旗標，依蒐集邊界過濾不入表，故不列 4 階；對帳僅命中來源條目自身，暫不升第二階。
 - **2.1.331（11-23，自 2.1.330 起）新增 13 個候選旗標，原料僅列出 11 個名稱**（名單見追蹤表）；`CLAUDE_CODE_DISABLE_SHIP`、`CLAUDE_CODE_DISABLE_DESKTOP_SHIP` 升第三階，見本頁追蹤表；已回報 [[feature-radar]]。
 - **2.1.330（11-21，自 2.1.329 起）新增 10 個候選旗標**（名單見追蹤表），皆第一階、無代號旗標；另 1 個設定類旗標來源已過濾不列；對帳僅命中來源條目自身，暫不升第二階。
@@ -85,6 +86,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 旗標 | 首見 | 階 | 官方態度（證據） | 社群反應（證據） | 最後動靜 |
 |---|---|---|---|---|---|
+| `CLAUDE_CODE_ASKED_BY_CODE_TAB` | 2.1.334（12-01） | 1 | — | — | 2.1.334 仍在（比對日 12-01） |
+| `CLAUDE_CODE_AUTO_MODE_CLASSIFIER_TOOL_CALLS` | 2.1.334（12-01） | 1 | — | — | 2.1.334 仍在（比對日 12-01） |
+| `CLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBE` | 2.1.334（12-01） | 1 | — | — | 2.1.334 仍在（比對日 12-01） |
+| `CLAUDE_CODE_EMIT_STOP_HOOK_EVENTS` | 2.1.334（12-01） | 1 | — | — | 2.1.334 仍在（比對日 12-01） |
+| `CLAUDE_CODE_HOST_NARROWS_SERVED_SETTINGS` | 2.1.334（12-01） | 1 | — | — | 2.1.334 仍在（比對日 12-01） |
+| `CLAUDE_CODE_KEEP_LAUNCH_SIGN_IN` | 2.1.334（12-01） | 1 | — | — | 2.1.334 仍在（比對日 12-01） |
+| `CLAUDE_CODE_PLUGIN_RULES` | 2.1.334（12-01） | 1 | — | — | 2.1.334 仍在（比對日 12-01） |
+| `CLAUDE_CODE_RETRY_WATCHDOG_END_AT_ADMIN_LIMIT` | 2.1.334（12-01） | 1 | — | — | 2.1.334 仍在（比對日 12-01） |
 | `CLAUDE_CODE_DISABLE_POWERSHELL_LIBRARY_LOAD_GUARD` | 2.1.332（11-25） | 1 | — | — | 2.1.332 仍在（比對日 11-25） |
 | `CLAUDE_CODE_HOST_SHORT_SCRATCHPAD` | 2.1.332（11-25） | 1 | — | — | 2.1.332 仍在（比對日 11-25） |
 | `CLAUDE_CODE_INDEXED_SALAMANDER` | 2.1.332（11-25） | 1 | — | — | 2.1.332 仍在（比對日 11-25） |

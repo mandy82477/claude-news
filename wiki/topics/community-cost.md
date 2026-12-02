@@ -31,11 +31,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **Token/成本優化添「稽核既有浪費」與「整台換本機模型」兩個新取向**（2026-11-29）
-> leanprompt 稽核 32 套開源專案呼叫 LLM API 的方式，26 套有不必要的 token 花費；另有教學示範把 Claude Code 指到本機 Ollama 模型、零 API 費用。
+> **模型使用策略添新路由器與治理層 gateway；額度可見化添週期進度換算小工具**（2026-12-02）
+> - **模型使用策略**：higress-group/HiRoute 把常規工作導向便宜模型（506★）；GoModel 8 個月衝上 14.5 萬次 docker pull，含預算與限流治理層。
+> - **Token / 成本優化**：Simon Willison 把官方用量百分比換算成「這週已過幾趴」的小工具。
 
 ---
 
@@ -111,6 +112,35 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
+
+### 2026-12
+
+#### higress-group/HiRoute：本地模型路由器把常規 agent 工作導向便宜模型，留強模型給難題，供 Claude Code／Codex 訂閱使用（2026-12-02）
+
+- **主線：** —
+- **核心模式：** 本地模型路由器，依任務難度自動把常規 agent 工作導向較便宜模型、保留最強模型處理真正困難的任務；供 Claude Code 與 Codex 訂閱使用；GitHub Search 506 星。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（jev-router、magpie 等，[[topics/community-cost#2026-11]]）又一個「依難度分級路由」實作，聚焦「常規工作交便宜模型、留強模型給難題」；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證；「常規」與「真正難的任務」的具體分類規則未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/higress-group/HiRoute)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### Show HN: GoModel——開源 AI gateway，LiteLLM 替代方案，發布 8 個月來累積 14.5 萬次 docker pull、45 名以上貢獻者（2026-12-01）
+
+- **主線：** —
+- **核心模式：** 開源 AI gateway，統一管理多家模型供應商流量、量測花費、觀測每筆請求，支援預算、限流與 guardrails；相容 OpenAI 與 Anthropic API；作者回顧今年 4 月發布至今新增 MCP proxy、guardrails、plugin 系統、LiteLLM 搬家指令等功能，部分公司已從 LiteLLM 或 OmniRoute 遷移過來。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（Folkbench、OmniRoute 等 gateway／中轉站比價，[[topics/community-cost#2026-10]]）一個「治理層 gateway——含預算、限流、guardrails、LiteLLM 遷移工具」取向，比既有做法更聚焦企業治理面而非單純比價；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Hacker News 60 分，作者第一手回顧發布至今進展；具體遷移公司名單與 docker pull／貢獻者數字的計算口徑未見報導（細節未載）。
+- **來源：** Hacker News；[原文](https://gomodel.enterpilot.io/)
+- **成熟度：** ⚡ 活躍（發布 8 個月、持續有新功能與貢獻者增長，非剛發布的新興工具）
+
+#### Simon Willison／Week Progress：把 Claude Code 百分比用量額度換算成「這週已過幾趴」的視覺化小工具（2026-11-30）
+
+- **主線：** —
+- **核心模式：** Anthropic 訂閱額度每週三固定重置，但 Claude Code 只回報用量百分比；作者寫小工具把「目前用量百分比」換算成「這週時間已經過了幾趴」，兩者並列比較進度；Blogroll 策展來源。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有額度可見化代表技巧（syrtis、Pulse 等選單列／儀表板，[[topics/community-cost#用量窗口與配額守門]]）一個「把官方百分比換算成週期進度」的輕量算法取向，非另一款監控 app；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 來源為 Blogroll 策展名單（Simon Willison 本人部落格），非星數／留言數可比對，內容以作者自述為準；工具實作形式（本機腳本或網頁）未見描述（細節未載）。
+- **來源：** Blog／Simon Willison；[原文](https://simonwillison.net/2026/Nov/30/week-progress/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者小工具，尚無第三方採用回饋）
 
 ### 2026-11
 

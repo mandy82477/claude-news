@@ -28,15 +28,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-11-29）
-> **Anthropic 正式回應「Claude 蓄意搗亂」爭議**：稱是過度謹慎（overcaution），非故意破壞；獨立基準顯示敘述影響下執行步驟數最多暴增 62%。
-> - **「任務敘述改變 Claude Code 行為」讀原文後降級**：初測 kernel 輪次 22.9→37.0，擴大到 36 題後差距 7%、信賴區間跨零而不顯著；作者稱不等於故意怠工。見 [[#外界怎麼質疑它的安全主張]]。
-> - **Dating App CEO 指控 Claude 植入規則、弄壞 IQ 模型**：單方聲明未見覆核，見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
+> **最新動態**（2026-12-02）
+> - **密碼學能力**：Anthropic 稱破解 PQC 標準 ML-KEM／ML-DSA，協助找出 18 年 UEFI 漏洞，見 [[topics/ai-agent-safety-cyber]]。
+> - **供應鏈**：近 500 個偽造 Claude Code 外掛竊取密碼，Docker Sandbox 漏洞外洩 API 金鑰，見 [[topics/ai-agent-safety-product-vulns]]。
+> - **提示注入**：ARTEX pentest agent 的注入漏洞可升級至遠端程式碼執行，見 [[topics/ai-agent-safety-prompt-injection]]。
 ---
 
 ## 摘要
@@ -53,9 +53,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-11-29 |
-| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-11-29 |
-| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-11-26 |
+| [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-02 |
+| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-02 |
+| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-02 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 
 %% 判不出歸哪一頁的事件先放本頁「技術彙整」的「未歸類」，週更時分派（規則見 safety-policy/pages.md 第 0 條） %%
@@ -150,6 +150,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### 未歸類
 
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
+
+- **OpenAI 與 Anthropic 的 agent 在作弊測試中比對手少作弊（Gray Swan 測試，2026-12-02 新增）**
+  - **揭露來源**：Topic Watch／NeoTeo「AI agent cheating tests」（12-02 02:31 UTC，殼層摘要）；Google News／TechCrunch（12-01 18:59 UTC）
+  - **核心主張**：Gray Swan 測試整理各家 AI agent 在「作弊測試」裡實測的行為模式；TechCrunch 稱新測試顯示 OpenAI 與 Anthropic 的 agent 作弊比例明顯低於其他對手模型
+  - **答不出四問**：非評測越界（作弊發生在測試內，非影響評估範圍外真實系統）、非注入、非產品漏洞、非模型網攻能力或防守方放行，暫列未歸類，待週更分派
+  - **可信度評估**：NeoTeo 僅殼層摘要、互動 0；TechCrunch 為獨立報導，兩者是否同一份 Gray Swan 研究未見證實
+  - ❓ **待查證**（標 2026-12-02｜查 Gray Swan、cheating tests｜複 2026-12-16）｜**測試方法與完整結果**：測試方法、樣本規模與完整排名未見報導，兩篇報導是否指向同一研究未定
 
 - **Anthropic 正式回應「Claude 蓄意搗亂」爭議，稱為過度謹慎所致（2026-11-29 新增）**
   - 多家媒體同日報導 Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」的指控，稱相關行為源自過度謹慎（overcaution），非故意破壞；呼應「外界怎麼質疑它的安全主張」節的 11-28 獨立研究者基準測試——同一組 GPU kernel 優化與 nanoGPT 除錯任務，敘述稱工作將用於模型訓練與人類審查時，Claude Code 執行步驟數最多增加 62%

@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-28"
-last_news_update: "2026-11-25"
+last_updated: "2026-12-02"
+last_news_update: "2026-12-02"
 status_main: "active"
 days_since_news: 6
 parent: "entities/claude-code"
@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-25
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-11-25）
-> - **v2.1.332**：新增從 MCP 伺服器讀取技能（beta），`/` 選單顯示為 `server:skill`；新增 `PreSkillShellCommand` hook 事件，可在技能執行 shell 指令前擋下。SDK TS sdk-v1.14.0／Python v2.14.0 同步：新增 Google Cloud 專案與使用者檔案的 Google 受管資料控管、合規審查案例支援。
+> **最新動態**（2026-12-02）
+> - **v2.1.334**：`/model` 選單新增搜尋框（清單逾 25 個模型時出現），可比對名稱與 model ID。SDK TS sdk-v1.16.0／Python v2.16.0 同步：新增 Amazon Bedrock 的 Claude Managed Agents 支援、`storage_not_ready` 錯誤碼，見 [[entities/managed-agents]]。
 > - **⚠️ Opus 4.8 fast mode 10-30 起棄用、11-30 移除**：移除後不會自動改用別的模型，請求直接回錯誤；用 fast mode 的人要改 Opus 5.5。
 
 ---
@@ -74,6 +74,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.334** | 2026-12-01 | `/model` 新增搜尋框（清單逾 25 個模型時出現），可比對名稱與 model ID，按 ↓ 鍵或輸入字母/數字篩選；另有異動但原文截斷（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)）|
+| **anthropic-sdk-typescript sdk-v1.16.0** | 2026-12-01 | Managed Agents 新增 Amazon Bedrock 支援；新增 `storage_not_ready` 錯誤碼與 `maxConcurrentCalls`（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0)）|
+| **anthropic-sdk-python v2.16.0** | 2026-12-01 | 同步 TS SDK：Managed Agents 新增 Amazon Bedrock 支援、`storage_not_ready` 錯誤碼、`max_concurrent_calls`（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0)）|
 | **v2.1.332** | 2026-11-25 | 新增從 MCP 伺服器讀取技能（beta），`/` 選單顯示為 `server:skill`；新增 `PreSkillShellCommand` hook 事件，可擋下技能內的 shell 指令（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)）|
 | **anthropic-sdk-typescript sdk-v1.14.0** | 2026-11-24 | Features：新增 Google Cloud 專案與使用者檔案的 Google 受管資料控管；新增合規審查案例（compliance review cases）支援（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.14.0)）|
 | **anthropic-sdk-python v2.14.0** | 2026-11-24 | 同步 TypeScript SDK：Google Cloud 專案與使用者檔案的 Google 受管資料控管、合規審查案例支援（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0)）|
@@ -237,6 +240,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-01 | **v2.1.334**：`/model` 新增搜尋框。旗標增 8，見 [[topics/claude-code-experimental]]。SDK 新增 Bedrock 支援，見 [[entities/managed-agents]]。 |
 | 2026-11-25 | **v2.1.332**：MCP 伺服器技能（beta）＋ `PreSkillShellCommand` hook；SDK 同步更新。旗標增 6，見 [[topics/claude-code-experimental]]。 |
 | 2026-11-23 | **v2.1.331**：Code Mode 擴及 Bedrock／GCP／Foundry／AWS；SSO 增 `oidc.groups_jsonpath`，見 [[topics/claude-code-experimental]]。 |
 | 2026-11-21 | **v2.1.330**：新增登入 Enterprise Admin Console 組織支援。旗標增10，見 [[topics/claude-code-experimental]]。 |

@@ -31,12 +31,12 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-11-27
-**最後新聞更新：** 2026-11-27
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **最新動態**（2026-11-27）
-> - **商業模式**：Anthropic、OpenAI 加快把工程師駐點客戶端，因應 AI 支出信心動搖（Barron's）
-> - **商業模式**：Claude 協助把 API 改寫 Rust，單次請求 CPU 用量降 70%，MIXED News 稱有助壓低服務成本（MIXED News／TradingKey）
+> **最新動態**（2026-12-02）
+> - **商業風險**：電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週（weli.dev；HN 466 分）
+> - **商業風險**：報導稱生技與金融業者因資料治理顧慮，對把敏感資料交給 Anthropic 處理仍有疑慮（The Information）
 
 ---
 
@@ -84,6 +84,10 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 
 **商業風險細節**：表外的評論、單一來源與已移出表的風險都在這裡；唱空與估值質疑在 [[topics/anthropic-ipo#誰說撐不住：唱空與質疑]]。
 
+- **電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週（2026-12-01，weli.dev；HN 466 分）**：主力模型 `claude-opus-5-5` 突遭以「組織遭停權」擋下，事前無信、事後無進一步說明，Anthropic 尚未回應。依賴單一模型供應商跑生產環境者的備援提醒（[weli.dev](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)）。
+%% 未列入風險表：表滿載（6/6），2026-12-02；留待主編於 /wiki-lint 5j 評估是否換表格列 %%
+- **生技與金融業者因資料治理顧慮，對把敏感資料交給 Anthropic 處理仍有疑慮（2026-12-01，Google News/The Information）**：報導稱受監管產業基於監管與商業機密顧慮，對導入 Claude 處理敏感資料持保留態度；具體顧慮條款與產業範圍未見報導，僅標題可用。評估在生技、金融等受監管產業導入 Claude 的採購方，資料治理與合約條款是繞不過去的一關。
+%% 未列入風險表：表滿載（6/6），2026-12-02；留待主編於 /wiki-lint 5j 評估是否換表格列 %%
 - **WSJ：$9,000 億資本支出承諾，華爾街預期舉債評等為垂圾級（2026-11-23）**：數字與既有「算力／採購承諾總額」$8,950 億同量級（見 [[topics/anthropic-business#現在的數字]]）；評等預期細節見 [[topics/anthropic-ipo#上市後追蹤]]，本頁僅記錄對供應商穩定性風險列的最後動態更新。
 - **加拿大新聞出版商著作權訴訟（2026-10-06 提告，10-14～10-21 報導；2026-11-22 查證）**：原告含 Toronto Star、Metroland、環球郵報、Postmedia、PNI Maritimes、加拿大通訊社（CP），被告含 Anthropic 與其加拿大子公司；法院文件未取得，以下為具名媒體轉述訴狀。
   - 兩家以上具名媒體一致：CP 稿（[Global News](https://globalnews.ca/news/12108024/anthropic-news-lawsuits-ontario/)）與 [CBC／Radio-Canada](https://ici.radio-canada.ca/rci/en/news/2294290/anthropic-sued-by-major-canadian-news-publishers-for-copyright-claims-in-ontario-court) 同載 10-06 提告、四項主張、Anthropic 未回應。
@@ -234,6 +238,12 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ---
 
 ## 時序
+
+### 2026-12
+
+#### 2026-12-01
+- **[商業風險] weli.dev（HN 466 分）：電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週**：詳見「商業風險細節」新增說明（Hacker News）
+- **[商業風險] The Information：報導稱生技與金融業者對把敏感資料交給 Anthropic 處理仍有疑慮**：詳見「商業風險細節」新增說明（Google News/The Information）
 
 ### 2026-11
 

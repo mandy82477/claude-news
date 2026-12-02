@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-28
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **Agent 規模化添跨帳號跨機器可見性：Fleetlayer 讓分散的 agent 互相看到彼此**（2026-11-28）
-> 開發者簽多個 Claude 訂閱帳號、在筆電／VM／家用伺服器上跑多個 session 卻原生互相看不到彼此；Fleetlayer 讓這些 agent 可見並能互相傳訊協作，同日至少 4 個來源報導。
+> **Multi-agent 架構添個人轉型敘事：單一 session 到多 agent 團隊**（2026-12-02）
+> 作者整理從早期 Claude Code 摸索到同時操作多 agent 團隊的歷程，附 SeaCat Hello World 直播逐字稿；HN 59 分。
 
 ---
 
@@ -144,6 +144,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 技術彙整
+
+### 2026-12
+
+#### From one Claude Code session to a team of agents：作者從單一 session 摸索到操作多 agent 團隊的 SeaCat Hello World 直播逐字稿（2026-12-01）
+
+- **主線：** —
+- **核心模式：** 作者整理自己從早期 Claude Code 使用（一開始連基本功能都搭不起來）一路演進到同時操作一個多 agent 團隊的實際歷程，附帶「SeaCat Hello World」直播（從直播到遊戲試玩）的逐字稿，是第一手漸進式轉型敘事而非單一工具發布。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有代表技巧（ccteams、OtoDock、omnigent 等，[[topics/community-multi-agent#2026-11]]）之外的個人轉型敘事角度——既有做法多是具體工具或框架，本則記錄「單人到多 agent 團隊」這段過程本身怎麼走；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Hacker News 59 分，單一來源第一手敘事；具體用了哪些工具、團隊規模與分工方式未見詳述（細節未載）。
+- **來源：** Hacker News；[原文](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者敘事，無第三方覆核）
 
 ### 2026-11
 

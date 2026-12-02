@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-29"
-last_news_update: "2026-11-29"
+last_updated: "2026-12-02"
+last_news_update: "2026-12-02"
 status_main: "active"
 days_since_news: 2
 parent: "entities/claude-code"
@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-11-29）
-> - **Claude Ship**：官方文件確認三個 PR agent，Approvals 與 PR Steward 為測試版，按 token 計費，Approvals 核准可能被 GitHub 計為核准，見 [[#Claude Ship：自動審查、修復與核准 PR]]。
-> - **桌面版文件**：11-28 新增伺服器管理設定、新 session 預設模型與 SSH host allowlist 說明，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
+> **最新動態**（2026-12-02）
+> - **桌面版文件**：新增 SSH host 上對 MCP 伺服器完成登入、請 Claude 開另一個 session、終端機完成 `mcp-remote` 登入等說明，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
+> - **文件索引**：llms.txt 移除「Claude Code in Slack」頁，見 [[#核心功能]]。
 
 ---
 
@@ -66,6 +66,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Memories** — 跨 session 的持久記憶（Managed Agents Beta）
 - **Claude Artifacts 負向對照（訊號待驗）**：Show HN「r3, A local alternative to Claude Artifacts」（2026-09-26）主張本地替代方案優於官方 Artifacts；僅單一 HN 貼文、2 分，未附測試方法或具體指標，證據不足
 - **1Password 整合已確認**（查證日 2026-09-20，[Claude Help Center](https://support.claude.com/en/articles/15936181-get-started-with-1password-for-claude)）：「1Password for Claude」為 beta 功能，適用 Pro／Max／Team／Enterprise 付費方案，僅支援 macOS 版 Claude Desktop；於 Desktop「設定 > Connectors」連結 1Password 後，Claude 遇到登入頁面時向 1Password 請求憑證，1Password 顯示欲使用的項目並經生物辨識確認，憑證由 1Password 直接填入頁面，密碼與一次性驗證碼皆不進入模型的 context、記憶體或 Anthropic 系統；Team／Enterprise 組織預設關閉，須由 Owner 於組織設定手動開啟。
+- **官方文件索引移除「Claude Code in Slack」頁**（[文件索引](https://code.claude.com/docs/llms.txt)，2026-12-02）：獨立說明頁下架，功能是否仍可用未載（僅標題變動）。
 - **官方文件新增頁：Claude Code 接 Google Cloud（Anthropic managed）模型**（[文件索引](https://code.claude.com/docs/llms.txt) 新增 [claude-models-on-google-cloud-anthropic-managed.md](https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed.md)，2026-11-14）：具體設定步驟與可用範圍未載（僅標題可用）。
 - **Claude Desktop 新增 release channel 版本頻道設定**（[Help Center Release Notes](https://support.claude.com/en/articles/12138966-release-notes)，2026-11-17）：可選擇更新時走哪個版本頻道，Stable 頻道維持現狀；同一批文件移除「Organize your tasks with projects in Claude Cowork」一段。
 - **模型設定段落再變**（來源：[Claude Code model configuration](https://code.claude.com/docs/en/model-config)，查證 2026-11-21）
@@ -116,6 +117,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 11-24：新增 Download for Windows、Download for macOS 兩個下載卡片；Windows ARM64 另提供獨立安裝版下載連結。
 
 **SSH 遠端與離線續跑**
+- 12-02：新增 SSH host 上對 MCP 伺服器完成登入的說明、請 Claude 開另一個 session、終端機完成 `mcp-remote` 登入、SSH session 限制 hooks 執行（另有 49 段未列）。
 - 11-28：新增「SSH host allowlist 的套用範圍」小節（細節未載，原文截斷）。
 - 11-20：主機顯示按鈕或清單時皆可新增 SSH connection（清單方式在最下方選取）；連線名稱可選填，留空用 SSH host 值；SSH／WSL 檔案在 Browser pane 開啟時預覽不執行腳本，腳本繪製的圖表／表格會是空的。
 - 11-10：SSH session 讀取遠端主機上的 managed settings 檔（後半句截斷）；Linux／macOS 遠端在 Desktop 斷線時，worktree 內的編輯仍可繼續。
@@ -174,6 +176,9 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-02）：桌面版文件字數由 262,384 增至 269,467，新增 54 段、移除 9 段（移除段落僅存雜湊，無法列出原文）。
+  - **新增內容（原文列出的）**：新增「Sign in to an MCP server on an SSH host」節；可請 Claude 開另一個 session；終端機完成 `mcp-remote` 登入；SSH session 限制 hooks 執行（另有 49 段未列）（[原文](https://code.claude.com/docs/en/desktop.md)）。
+%% 字數缺口：前次彙整僅記錄至 236,620 字（11-28），本次原料前值為 262,384 字，2026-11-29～12-01 的異動內容本輪未取得原文，暫無法補列；對應轉知 H-c81069，本輪因資料不足列「不適用」 %%
 - **官方文件更新**（2026-11-28）：桌面版文件字數由 229,480 增至 236,620，新增 43 段（移除段落未列出）。
   - **新增內容（原文列出的）**：新增「哪些設定分別由伺服器端管理設定與電腦上的 managed settings 決定」「為新 session 設定起始模型」兩個管理章節；新增「SSH host allowlist 的套用範圍」小節；使用者切換至另一組織或個人帳號、或 Desktop 尚未抓到伺服器設定前，電腦上該留存哪些清單的規則（原文截斷）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-11-25）：桌面版文件字數由 228,099 增至 229,480，新增 13 段（移除段落未列出）。

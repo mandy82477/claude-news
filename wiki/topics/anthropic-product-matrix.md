@@ -3,8 +3,8 @@ page: "topics/anthropic-product-matrix"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-22"
-last_news_update: "2026-11-20"
+last_updated: "2026-12-02"
+last_news_update: "2026-12-02"
 status_main: "ongoing"
 days_since_news: 11
 parent: null
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **別名：** product matrix, 產品對照, product × feature
 **開始日期：** 2026-10-23
-**最後更新：** 2026-11-22
-**最後新聞更新：** 2026-11-20
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 
-> **最新動態**（2026-11-20）
-> 官方 release notes 新增「Computer use (beta) for Team and Enterprise plans」段；電腦操作列 Claude app 格新增 Team／Enterprise（beta），詳見 [[topics/anthropic-product-matrix#電腦操作（computer use）]]。
+> **最新動態**（2026-12-02）
+> Claude app 新增 Apple Watch 入口，可直接用語音在手錶上提問與對話（12-01，TechCrunch／MacRumors 等≥2家媒體報導，Help Center release notes 同步新增說明段），詳見 [[#產品]]。
 
 ---
 
@@ -66,7 +66,7 @@ claude.com 導覽列 Product 選單，2026-10-23 查證。
 
 | 產品 | 入口 | 誰起手 | 一句話 | 出處 |
 |---|---|---|---|---|
-| Claude app（網頁／桌面／手機） | 網頁、桌面、手機 | 你下令；也可交出去跑完 | 對話為主；09-17 起同一個對話也能把任務交出去在雲端跑（原 Cowork） | [[entities/cowork]] |
+| Claude app（網頁／桌面／手機／手錶） | 網頁、桌面、手機、Apple Watch（12-01 起） | 你下令；也可交出去跑完 | 對話為主；09-17 起同一個對話也能把任務交出去在雲端跑（原 Cowork） | [[entities/cowork]] |
 | Claude Code | 終端機、IDE、桌面、網頁 | 你每句下令 | 互動寫程式為主；/goal 與雲端排程任務可讓它自己跑完 | [[entities/claude-code]] |
 | Claude Tag | Slack 裡 @Claude | 你每句下令 | 公開 beta；在 Slack 頻道被 @ 就開工，也能設排程與監看 | [[entities/claude-tag]] |
 | Claude Platform | API、SDK、Console | 你的程式呼叫 | 開發者用 API 把 Claude 接進自己的產品，另計費 | [[entities/managed-agents]] |
@@ -74,6 +74,7 @@ claude.com 導覽列 Product 選單，2026-10-23 查證。
 
 - **Claude app 的 Cowork**：官方導覽列仍單列 Cowork，但說明中心寫「Claude Cowork is now just Claude」，新介面沒有模式切換，任務在同一個對話裡交出去（[來源](https://support.claude.com/en/articles/15520349)）。
 - **Claude Duet**：iOS／Android 獨立 app，電腦走 claude.ai 網頁；美國 Pro／Max 候補名單制，Team／Enterprise 尚未開放（[來源](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)）。
+- **Claude app × Apple Watch**：12-01 起可直接用語音在 Apple Watch 上提問與對話，不必先拿出手機；方案與功能範圍未載（僅標題可用，[Help Center](https://support.claude.com/en/articles/12138966-release-notes)）。
 
 ## 對照表
 
@@ -302,6 +303,7 @@ claude.com 導覽列 Product 選單，2026-10-23 查證。
 
 ## 時序
 
+- **2026-12-01**：Claude app 新增 Apple Watch 入口，可直接用語音提問與對話；Help Center release notes 同日新增對應說明段。產品表入口欄更新。
 - **2026-10-23**：建頁。逐格查證 75 格；說明中心有「哪裡可用」逐列段落的功能照段落填，只寫「在 Claude 裡」的標用詞籠統。同日更正：語音在 Claude app 為 beta（說明中心），Claude in Chrome 在 Claude app 為可用（只有 Chrome 側邊欄仍 beta），Skills 在 Platform 為 beta。
 - **2026-11-11**：官方文章宣布 Dashboards 轉正式版、更名 Claude Data；Dashboards 列 Claude app 格由 beta 改 available。Whiteboards、Sheets（beta）與 Meetings（見 [[entities/claude-meetings]]）暫列下方「未定項目」節，未增列。
 - **2026-11-20**：Help Center release notes 新增「Computer use (beta) for Team and Enterprise plans」段；電腦操作列 Claude app 格新增 Team／Enterprise（beta）。
