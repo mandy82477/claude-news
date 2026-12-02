@@ -8,14 +8,14 @@ last_news_update: "2026-12-02"
 update_freq: "每日（有新版本才有新料；Claude Code 近期約一天一版）"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 6
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 6
-inbound_links: 27
-attribution_count: 48
-attribution_last: "2026-11-25"
+days_since_news_subtree: 0
+inbound_links: 28
+attribution_count: 49
+attribution_last: "2026-12-02"
 top_source: "build-flags"
 pending_count: 0
 pending_overdue: 0
