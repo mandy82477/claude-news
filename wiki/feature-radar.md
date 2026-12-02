@@ -197,8 +197,9 @@
 
 | 日期 | 事件 | 到期後 | 你該做的決定 |
 |------|------|--------|------|
-| **2026-11-30** | Sonnet 4.5（`claude-sonnet-4-5-20250929`）API 退役 | 請求該模型將失敗 | 遷移至 `claude-sonnet-5-5`；Bedrock／GCP 另訂時程，詳見 [[entities/pricing]] |
+| 本表目前無進行中的倒數 | — | — | — |
 
+> Sonnet 4.5（`claude-sonnet-4-5-20250929`）API 退役已生效並移出本表（2026-12-02 複查官方[模型棄役頁](https://platform.claude.com/docs/en/about-claude/model-deprecations)：Claude API／AWS 上 Claude Platform／Microsoft Foundry 均已於 2026-11-30 如期退役，請求該模型現已回 404；Bedrock 仍可用但列為 deprecated、自訂時程）；仍在用的人遷移至 `claude-sonnet-5-5`，詳見 [[entities/pricing]]。
 > 11-20 的 Claude Data Enterprise 預設開啟已生效並移出本表：官方文章（[來源](https://claude.com/resources/articles/sheets-whiteboards-data)，2026-11-21 複查）確認「turns on by default on November 20, 2026」如期發生，未延期；Whiteboards、Sheets 仍預設關，細節見 [[entities/claude-workspace-suite]]。
 > 09-14 的週配額換軌已生效並移出本表：+50% 加成 09-13 到期，標準週配額改為永久 +25%，相對加成期間淨減約 17%，5 小時窗不受影響。官方說明中心當日確認換軌如期發生，完整規則與來源見 [[entities/pricing]]。
 > Fable 免費期限（原訂 7/19）已到期並移出本表；現在是常態分流：Max 與 Team premium 為標配（週用量 50% 內），Pro 與 standard 走 usage credits，5 與 5.1 同規則，詳見 [[entities/pricing]]。
