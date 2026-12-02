@@ -35,7 +35,7 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **最後新聞更新：** 2026-12-02
 
 > **最新動態**（2026-12-02）
-> AWS 宣布 Claude 首次支援地端部署；Cisco 與 Anthropic 合作為企業版 Claude Cowork 加一層 AI Defense 防護，詳見下方「其餘合作」。
+> AWS 宣布 Claude 首次支援地端部署；Cisco 與 Anthropic 合作為企業版 Claude Cowork 加一層 AI Defense 防護，兩案皆列在本頁「其餘合作」清單。
 
 ---
 

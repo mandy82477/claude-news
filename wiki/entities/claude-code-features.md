@@ -39,7 +39,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > **最新動態**（2026-12-02）
 > - **桌面版文件**：新增 SSH host 上對 MCP 伺服器完成登入、請 Claude 開另一個 session、終端機完成 `mcp-remote` 登入等說明，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
-> - **文件索引**：llms.txt 移除「Claude Code in Slack」頁，見 [[#核心功能]]。
+> - **文件索引**：llms.txt 移除「Claude Code in Slack」頁，見 [[entities/claude-code-features#核心功能]]。
 
 ---
 

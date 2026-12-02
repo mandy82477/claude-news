@@ -35,7 +35,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後新聞更新：** 2026-12-02
 
 > **最新動態**（2026-12-02）
-> Claude app 新增 Apple Watch 入口，可直接用語音在手錶上提問與對話（12-01，TechCrunch／MacRumors 等≥2家媒體報導，Help Center release notes 同步新增說明段），詳見 [[#產品]]。
+> Claude app 新增 Apple Watch 入口，可直接用語音在手錶上提問與對話（12-01，TechCrunch／MacRumors 等≥2家媒體報導，Help Center release notes 同步新增說明段），詳見 [[topics/anthropic-product-matrix#產品]]。
 
 ---
 

@@ -31,18 +31,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-08-26
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-22
+**最後更新：** 2026-12-02
+**最後新聞更新：** 2026-12-02
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：定價改版、企業採用等 16 條線 25 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-11-20）
-> - **Barclays、Citadel、BNY 將 Claude 導入金融業工作流**：Citadel、BNY 為本線新增具名金融機構，報導僅標題層級。
+> **最新判讀**（2026-12-02）
+> - **官方文件：Bedrock 上的 Managed Agents 改由 AWS 依 session 計費**：計費邏輯交給 AWS，Anthropic 自家定價規則不適用，實際費率未揭露。
 >
-> 前一輪（2026-11-19）：
-> - **Google DeepMind：Gemini 4 Neon 宣稱追平 Opus 5.5 編碼能力、API 價格低 25%**：同日 OpenAI Astra 6.2 稱更快更便宜但 12 項任務輸 7 項。
+> 前一輪（2026-11-20）：
+> - **Barclays、Citadel、BNY 將 Claude 導入金融業工作流**：Citadel、BNY 為本線新增具名金融機構，報導僅標題層級。
 
 ---
 
@@ -58,6 +58,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 近期判讀
+
+### 💰 官方文件：Bedrock 上的 Claude Managed Agents 改由 AWS 依 session 計費，不適用 Anthropic 一般定價規則（2026-12-02）
+
+**一眼**：〰 未定（數字型，動到計費單位本身——由 Anthropic 標準定價規則改為 AWS session 制，實際費率孰貴孰便宜未揭露）｜誰有感：Amazon（NASDAQ: AMZN，通路夥伴，已列標的）｜硬度：官方一手（Anthropic Platform Docs 定價文件更新）｜線：Bedrock 轉售通路計費 ▸ 開線
+
+**為什麼這樣判**：新資訊是 Anthropic 官方定價文件今天新增說明——在 Amazon Bedrock 上使用 Claude Managed Agents 時，計費改由 AWS 依 session 收費，Anthropic 自家一般定價規則不適用於 Bedrock 平台；此前本頁記錄的 Managed Agents 計費異動都是 Anthropic 自己調整的毫秒計費，這是首次出現「同一功能、換了通路、換了計費邏輯」的切割。判未定是因為 AWS session 制的實際費率、與既有計費相比孰貴孰便宜均未揭露，無法判斷這對經 Bedrock 通路使用的企業客戶是漲價還是降價；但計費邏輯分流呼應既有 10-09 Azure Marketplace 轉售帳務爭議那類「通路轉售記帳歸屬」議題，顯示雲端夥伴通路的計費規則正逐漸與 Anthropic 直營定價分家。事實見 [[entities/pricing]]。
+
+**下一個催化劑**：AWS 官方是否公布 Bedrock session 計費的具體費率；是否有企業用戶或媒體比較 Bedrock 通路與 Anthropic 直營定價的實際成本差異。
+
+**你的選項**：(a) 什麼都不做，session 費率未揭露，無法判斷對成本的實際影響；(b) 經由 Bedrock 跑 Managed Agents 的企業用戶，可直接向 AWS 業務窗口詢問 session 費率，不要假設沿用 Anthropic 官網定價換算。
+
+**一課｜同一功能換通路，計費邏輯可能整套換掉**
+- 概念：同一個產品功能透過不同雲端夥伴通路購買時，計費單位本身可能完全不同，不只是折扣幅度不同。
+- 機制：Anthropic 把 Bedrock 上的計費邏輯交給 AWS 自訂，等於把這塊通路的定價權讓給合作夥伴，直營與通路的費率之間可能無法直接換算比較。
+- 下次怎麼認：看到「本定價規則不適用於 X 平台」這類排除條款，先問 X 平台用的是什麼計費邏輯，不要假設只是打折。
 
 ### 💰 Barclays、Citadel、BNY 將 Claude 導入金融業工作流（2026-11-20）
 
@@ -524,6 +539,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 判讀日 | 線 | 當時判斷 | 催化劑（結算日） | 兩週後 | 對錯 |
 |---|---|---|---|---|---|
+| 2026-12-02 | Bedrock 轉售通路計費 | 本體不可買；AMZN 間接關聯 〰（開線） | AWS 官方是否公布 session 計費具體費率；是否有比較 Bedrock 與直營定價成本差異的報導（12-16） | ⏳ | ⏳ |
 | 2026-11-20 | 企業採用 | 本體不可買；BCS／BK 間接關聯 📈（第 6 則） | Citadel、BNY 官方是否說明導入範疇與規模；下一份財報是否拆分金融業客戶貢獻（12-04） | ⏳ | ⏳ |
 | 2026-11-19 | 競品定價對標 | GOOGL ⚖️（第 2 則） | 社群是否獨立複現 Gemini 4 Neon／Astra 6.2 測試結果；Anthropic 是否調整定價（12-03） | ⏳ | ⏳ |
 | 2026-11-13 | Schwab 自建 MCP 動搖獨家地位 | SCHW 📉（開線） | 獨家合作條款是否已變動、Schwab agentic AI 是否接入其他 LLM 供應商、RIA 何時納入（11-27） | 未出現（2026-11-27 查證：官方 Schwab Advisor Services 連接器頁無「獨家」措辭、未列具名 AI 平台）｜SCHW ～（$92.98→$94.06，+1.2%）| ❌（判跌，實際橫盤微漲）|
@@ -565,6 +581,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 追蹤中的里程碑
 
+- ❓ **待查證**（標 2026-12-02｜查 Bedrock、Managed Agents｜複 2026-12-16）｜**AWS 是否公布 Bedrock session 計費具體費率；是否有報導比較與直營定價的成本差異**：定價文件僅稱改由 AWS 依 session 收費、一般規則不適用，費率與比較均未見報導。
 - ❓ **待查證**（標 2026-11-21｜查 Schwab、獨家 LLM、MCP 伺服器｜複 2026-12-05）｜**Schwab 與 Anthropic 的獨家 LLM 供應商關係是否已實際變動**
   - 2026-11-21 WebSearch 補：媒體稱（FX News Group、Wealth Management 引 Schwab 11-12 公告）Schwab MCP 伺服器目前僅對選定 Claude 用戶試行，並計畫日後支援其他 AI 平台；「獨家」說法僅見 RIABiz 標題，條款與時程未載，Schwab 官網與 Anthropic 官方站本輪未查到對應說明。
 
