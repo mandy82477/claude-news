@@ -13,8 +13,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 14
-attribution_count: 37
-attribution_last: "2026-12-02"
+attribution_count: 38
+attribution_last: "2026-12-03"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0

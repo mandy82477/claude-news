@@ -13,9 +13,9 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 0
-inbound_links: 28
-attribution_count: 49
-attribution_last: "2026-12-02"
+inbound_links: 29
+attribution_count: 50
+attribution_last: "2026-12-03"
 top_source: "build-flags"
 pending_count: 0
 pending_overdue: 0

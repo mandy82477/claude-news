@@ -6,7 +6,7 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-02"
 last_news_update: "2026-12-02"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"

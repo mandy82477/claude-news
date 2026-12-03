@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-10-31"
 last_news_update: "2026-09-25"
 status_main: "monitoring"
-days_since_news: 68
+days_since_news: 69
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 68
+days_since_news_subtree: 69
 inbound_links: 6
 attribution_count: 8
 attribution_last: "2026-09-25"
