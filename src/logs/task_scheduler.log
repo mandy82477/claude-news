@@ -1787,3 +1787,5 @@ ABORTED: news/2026-12-02.md 已由本日第一班（12 UTC）產出並推送
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-03T12:09:04Z] TARGET_DATE=2026-12-03 reason=gather_data_not_ready: src/gathered_archive/2026-12-03.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-02 items=101，非目標日期的新鮮資料，此為本日第一班（12 UTC），交由下一班（17:00 UTC）或 GitHub Actions 補齊後接手
 [cloud daily-news-pipeline-cloud STARTED 2026-12-03T16:19:42Z]
 [cloud daily-news-pipeline-cloud STARTED 2026-12-03T17:08:56Z]
+ABORTED: pipeline lock held by cloud@vm
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-03T17:09:39Z] TARGET_DATE=2026-12-03 reason=pipeline_lock_held: scripts/pipeline_lock.py 回報鎖由 cloud@vm 持有（2026-12-03 開始，約 46 分鐘前），對應前次執行 STARTED 2026-12-03T16:19:42Z 無後續（疑似中途死亡，容器被回收），鎖未逾時（3 小時）故不強制解鎖，此為本日第二班（17 UTC）。交由鎖逾時後下一班（22:00 UTC）或本機 session 判定接手
