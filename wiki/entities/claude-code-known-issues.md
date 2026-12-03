@@ -33,13 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-03
+**最後新聞更新：** 2026-12-03
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-02）
-> - **Status 事故**：已購買額度到帳延遲（claude.ai／platform.claude.com）已修復，見 🌐 組。
-> - **互動數更新**：貼上文字自動收合（#23134）、Slack 多工作區（#44243）、CLI／Desktop 同步對話（#28791）三則功能請求留言與讚數更新。
+> **最新動態**（2026-12-03）
+> - **🛡️ 安全**：新增偽造外掛竊取密碼事件一行（12-03 確認 487 個 repo，Trojan），詳見 [[topics/ai-agent-safety-product-vulns#2026-12]]。
 
 ---
 
@@ -55,8 +54,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 按主題分組；各組內大致依回報時間倒序。每條開頭的狀態標記回答「現在還會發生嗎」：🔴 未修復 / ✅ 已修復（註明修復版本）/ ⛔ 官方拒修 / ❓ 待查證。
 %% 母頁「現在還沒修好的」是本頁各組的結論表，條目本身不搬 %%
 
-### 🛡️ 安全與隱私（20 條未修復、10 條已修復、1 條拒修、2 條查無官方）
+### 🛡️ 安全與隱私（21 條未修復、10 條已修復、1 條拒修、2 條查無官方）
 
+- 🔴 **未修復**｜**近 500 個 GitHub repo 植入偽造 Claude Code 外掛竊取 Windows 密碼，12-03 確認 487 個、分類為木馬程式（Trojan）**：安裝外掛前先核對來源與維護者；官方未見回應。證據見 [[topics/ai-agent-safety-product-vulns#2026-12]]。
 - 🔴 **未修復**｜**Gmail MCP 會把信件連結改寫成帶 Google 追蹤參數的網址（GitHub issue #66010，29 則留言、15 個讚，2026-11-27）**：轉寄或引用連結前宜手動核對；與既有 Gmail MCP 黑暗設計模式批評（06-28）現象不同，暫分列；官方尚未回應。
 - ✅ **已修復 v2.1.325**｜**zstd 壓縮回應解碼安全性問題**：官方 Release Notes 載明修補，成因與影響範圍未進一步公開（[Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.325)，2026-11-14）。
 - ✅ **已修復 v2.1.323**｜**「不再詢問」致密鑰外洩（11-07）**：2.1.323 起含密鑰的允許規則不寫檔，`settings.local.json` 改全域忽略（[CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，11-14 查）。已外洩的金鑰要換。證據見 [[topics/ai-agent-safety-product-vulns#2026-11]]。

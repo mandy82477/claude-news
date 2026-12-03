@@ -31,11 +31,11 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-03
+**最後新聞更新：** 2026-12-03
 
-> **最新動態**（2026-12-02）
-> - **股價 12-01 持續站穩發行價之上**：Reuters 稱擺脫上市後賣壓、重新站上並超越發行價；CNBC 稱交易員押注還會再漲
+> **最新動態**（2026-12-03）
+> - **漲勢規模與歷史高點**：Bloomberg 估算站穩發行價以來漲勢已達約 $5,000 億，Yahoo Finance 稱正逼近歷史高點（12-02）
 
 **怎麼讀這頁：** 上半是現況（五格表、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
 
@@ -49,7 +49,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 |---|---|---|---|
 | 成交價與股數 | **$83／股，1,127,000,000 股 A 類**（含超額配售 147,000,000 股）；11-19 以 ANT 在 Nasdaq 開始交易 | [Anthropic 官方公告](https://www.anthropic.com/news/ipo-close)（11-20） | 官方一手 |
 | 募到多少 | 毛額約 $935 億美元（扣承銷折扣前），約 $916 億歸 Anthropic；加同步私募 $260 億，合計約 $1,195 億 | Anthropic 官方（11-20） | 官方一手 |
-| 現在股價離 $83 多遠 | **12-01 持續站穩發行價之上**：Reuters 稱擺脫上市後賣壓、重新站上並超越發行價；CNBC 稱交易員押注還會再漲（延續 11-27 首度收復發行價，Forbes 稱當日大漲 11%；11-25 曾跌至 $74） | Reuters／CNBC（12-01） | 一級媒體 |
+| 現在股價離 $83 多遠 | **漲勢規模據 Bloomberg 估算已達約 $5,000 億**；Yahoo Finance 稱正逼近歷史高點（延續 12-01 站穩發行價之上、11-27 首度收復發行價） | Bloomberg／Yahoo Finance（12-02） | 一級媒體 |
 | 誰在賣 | 出售股東 23,648,646 股；其中 Dario／Daniela Amodei 合計出售約 $5.61 億美元（Forbes，11-24）；鎖定期尚未到期 | 官方（11-20）；WSJ／Axios／Reuters（11-21）；Forbes（11-24） | 官方一手／一級媒體 |
 | 下一個里程碑 | 鎖定期到期日、首份財報日期、信評、指數納入，皆待公布（見下方「上市後追蹤」） | — | — |
 
@@ -97,6 +97,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 
 ### 誰說撐不住：唱空與質疑
 
+- **Bloomberg 估算站穩發行價之上的漲勢規模已達約 $5,000 億；Yahoo Finance 稱股價正逼近歷史高點（2026-12-02）**：延續 12-01 站穩發行價之上的反轉走勢（[Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbk1QaEo0VXBRZENZQnJNVWhxS0VfSVd5amhVWTl2Qmp3ZkRlRXFEWEZQQ3ZGc0s4eHNsWE83UUtoR3d4WFA5ZmlaNG80UWdubFAzQTZMU2N4dFJpOS1DRnFpb3VneWNoY1RUTTZyeXo2U0tyZ0pWSU5FQ19JMnZNc0NLS3ViZVpJNU9EU0xvbWxGT0FwR1FENjR6empFZ2xhbXdUWkgtemVQLXV4Tk1GZV9nYw?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5)）
 - **股價持續站穩發行價之上，交易員押注後續還會再漲（2026-12-01）**：Reuters 報導股價「shakes off post-IPO slump to surpass debut opening price」；CNBC 另稱交易員押注後續還有更大漲幅；延續 11-27 首度收復發行價的反轉走勢，是目前為止最明確的持續站穩訊號（[Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5)、[CNBC](https://news.google.com/rss/articles/CBMid0FVX3lxTE9zbFg1R2tWTmlUZ2tSZUM5YmtMQ3FESHY3ZkZWVGR2akhxa0ZXUUtxNHpVaV9XbjB6ZWdnZDBBZnVfSDJ3Y1Q0UFFfUjV3UU9sRmJvV1BJY0RtM1MwcHF1RXdFRGVDOC1xRHJTMXJTRFl0Wmlyclhr0gF8QVVfeXFMT2Z6MHpjVzVfYUl4dzVEVGJ6YzZJR09HRWNIb0ZyUlRsUlQzWV9vVE96VFVKcUJtVzVfX2JlOFdQMHdtS1FnNjlrS2RONnE2aVp2UGZrN2xPT2JmY1pHbUpOWVR4UFZCVDN6WlJmT2lQdjJESW1hcWNsVVNaTQ?oc=5)）。
 - **股價全面收復 $83 發行價，為掛牌以來首次（2026-11-27）**：Forbes 稱單日大漲 11%；Investor's Business Daily、Yahoo Finance 稱重新站上發行價之上；Coinpaper 估單日漲幅約 7%（[Forbes](https://news.google.com/rss/articles/CBMinAFBVV95cUxNeW4tTWszM09YN2pmTl9ib2RndDFBODJEV0x6d2xOaGZCUW1mc09MR1RjWTZTUHdRNDBPUjJpTGFrQlRiU210bHZMRW9acVBlVnY0Qi1YbmxhMnJqeDlRVEIyNVdoRFppVjhvSXduV1puSjBTa1ZGOVBseVNEY0hQN0tXa181Y2tXV3ExUHNCcGZLdzI2T2owZUx5cTc?oc=5)、[IBD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclYxel8yMTAzRC1hZkxuOTllbXk0bS15RlBqWjBDTnBxc0ZmbkJfNlA1QlJYS3I3SWdIRURTWlFkNlI5aGh5ZnVmT2VIdDl2Q2JuQURUeGZLVXpKcFVxRTE0QTJleGUyWWhScm1ha2N0TXNaaEJmaFVvZWtiQnlGWmJURnM2RG5tMjNR?oc=5)、[Coinpaper](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjNzal9RMjVmcjNsZV9US214MmdJNExvdnlsSW9sQmhOTFU5LU9HWEdqdGxBeWI1M2RjNElfQ055TTZHVkt3QktkcE9jNlJ0ak9pR2VLNGRNNnVUdVpJWTNlcElPNFE2R2JERmpQWjJtU1VkaWpiY1lVSy15dUdpQnM0bVFoMkVZdGNCRUdpS3E0ODVGSlE?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNb21MeGpmMEZZNndhbHFpQktBSFhqWDB6cy1Zd3lSVmV0NjhLaGJwcE9WTHhDUWVyNGhEOEZuOUw0aDFmclh0SUxUbDBYQl9SSDhIUmU5eFdsaS1lVEZ0Y2gyQzJBS0ZNMXA0Ni1fTHktbS1tN2hDYTNBVzVNeU83NkhpdTVTVkdHWFdnOHhyakF5NkduQ3ZTb2puaW9hQXp1WXc?oc=5)）。
 - **股價連續第二天收在 $83 之下，Bloomberg 稱華爾街某機構內部對後續走勢出現罕見分歧（2026-11-26）**：Yahoo Finance 報導股價小幅回升但仍未收復發行價；Bloomberg 同日稱一家華爾街機構內部對後續走勢看法罕見分裂，具體機構名與分歧內容未見報導（Yahoo Finance／Bloomberg）。

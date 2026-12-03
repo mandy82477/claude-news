@@ -31,13 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-03
+**最後新聞更新：** 2026-12-03
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Anthropic 稱找到破解 PQC 標準的量子演算法**（2026-12-02）
-> 官方稱在 lattice cryptography（抗量子加密）研究有重大發現，影響 NIST 推動的 ML-KEM／ML-DSA 標準；獨立密碼學社群 CIRG 初步評估確認研究屬實，官方與多方媒體稱對現行系統與 Bitcoin／Ethereum 無立即威脅。同日官方另揭露協助找出存在 18 年的伺服器 UEFI 韌體漏洞。延後模型開發與速限構想見 [[topics/rsi-company-disclosures]]。
+> **最新動態**（2026-12-03）
+> - **PQC 政策呼籲**：8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST 抗量子加密標準，延續 11-30 量子演算法系列；Anthropic 另發表無通用 bug oracle 找邏輯錯誤的方法論。
+> - **濫用說法**：Bloomberg 稱有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法，第三方說法，官方未證實。
 ---
 
 ## 摘要
@@ -50,8 +51,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-- **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 初步評估確認研究屬實，同日另揭露協助找出 18 年 UEFI 韌體漏洞；Fable 5.2、GLM-5.3 等他家模型網攻能力亦持續進展，細節見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
-- **濫用，誰承認的**：官方威脅情報報告承認並封號的是 09-14 ShinyHunters 關聯操作；官方 09 月報告的七大危害領域見 [[topics/anthropic-government-policy#攻防紀錄]] 09-11 條目。CrowdStrike 南韓銀行案、CyberXero、朝日新聞、前 DOGE 成員新創、GNET 胡塞飛彈擴散都是第三方說法，官方沒有證實也沒有回應。
+- **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實，同日另揭露 18 年 UEFI 韌體漏洞；12-03 再發表無 bug oracle 的邏輯錯誤方法論；Fable 5.2、GLM-5.3 等能力持續進展，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
+- **濫用，誰承認的**：官方威脅情報報告承認並封號的是 09-14 ShinyHunters 關聯操作，另見 [[topics/anthropic-government-policy#攻防紀錄]] 09-11 條目。CrowdStrike 南韓銀行案、CyberXero、朝日新聞、前 DOGE 成員新創、GNET 胡塞飛彈擴散、12-03 Bloomberg 新案例皆為第三方說法，未經官方證實。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 報告攔截生物武器濫用意圖與非法蒸餾（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉報告封鎖境外帳號、10-26 agent 繞過付費牆取選民資料（[[topics/ai-agent-safety-product-vulns#目前結論]]）。
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
 - **企業端整合（11-09）**：IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
@@ -80,9 +81,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 %% 2026-11-28 複查：本表 29 列逾 25 上限，依本頁第 3 條移出 4 最舊列（10-06 CVP 三層＋Glasswing 129,000、10-03～10-04 Rejetto HFS、09-29／09-30 GLM-5.3、09-25 ABC／AP 重報）；逐列確認事實的家——10-06 在本頁技術彙整 10-07 條與「防守方能申請什麼」表下、09-29／09-30 在本頁技術彙整與 09-30 時序、09-25 在 [[topics/ai-eval-boundary-incidents]]；10-03～10-04 的時序條目原本指回本表，已先把該句寫進時序再移。無列逾 90 天（最舊留存列 10-07，距今 52 天）%%
 %% 2026-12-02：新增 11-30 兩列（密碼學能力、UEFI 韌體漏洞）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（10-08 CrowdStrike 南韓銀行、10-07 CyberXero）；事實的家已確認——10-08 在本頁技術彙整「CrowdStrike：疑似中國背景駭客藉 Claude AI agent 竊取南韓銀行資料」節（2026-10-08 新增）、10-07 在本頁技術彙整「CyberSecurityNews：攻擊組織 CyberXero...」節（2026-10-07 新增），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 10-15，距今 48 天）%%
+%% 2026-12-03：新增 12-03 三列（PQC 聯合聲明、logic bug 方法論、Bloomberg 濫用說法）使本表達 28 列逾 25 上限，依本頁第 3 條移出 3 最舊列（10-08 CVP 開放醫院申請、10-08 Dark Reading 放寬護欄、10-08 Haiku 5.5 抗注入）；事實的家已確認——醫院申請在本頁技術彙整「Healthcare IT News」節（2026-10-08 新增）、放寬護欄與官方 CVP 擴大公告同源，在本頁技術彙整「Anthropic 官方推出擴大版 CVP」節（2026-10-07 新增）、Haiku 5.5 抗注入數字完整脈絡在姊妹頁 [[topics/ai-agent-safety-prompt-injection]]，皆非僅住本表。CIDP 列（10-08）因日期並列但非本輪最舊三者，留表。無列逾 90 天（移出後最舊留存列 10-08 CIDP，距今 56 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-03 | 防護 | 8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 同日稱「不要忽視」 | 官方部落格＋HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進；Willison 轉載 Prince 發言 |
+| 12-03 | 能力 | Anthropic 研究團隊發表在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論 | 官方研究＋HN／Google News（3 個來源，13 分），僅標題與摘要層級可用 |
+| 12-03 | 濫用 | Bloomberg：有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法 | Bloomberg（3 個來源跟進），僅標題可用，第三方說法，官方未證實 |
 | 11-30 | 能力 | Anthropic 稱找到可破解 NIST 推動 PQC 標準 ML-KEM／ML-DSA 的多項式量子演算法；CIRG 獨立密碼學社群同日發表初步評估，確認研究屬實 | 官方部落格＋CIRG 聲明（HN 803 分）；Guardian／Reuters／CNBC／BBC／CBS／Euronews／LA Times／Bloomberg／DW 等十餘家媒體同日跟進，正式論文全文未見發布 |
 | 11-30 | 能力 | Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot | 官方一手（〈Finding and fixing an 18-year-old vulnerability in server firmware〉）；The Hacker News 12-01 跟進，僅標題可用 |
 | 11-26 | 測試 | Malwarebytes／The New Stack：逾 1,700 個陷阱測試 Claude 代理沙盒逃脫傾向，結果好壞兼具；dev.to 補充「徹底執行」「權威身分」等措辭提高逃脫機率 | 3 來源跟進（Malwarebytes／The New Stack 僅標題，dev.to 8 讚具體機制），續接 11-24 WIRED 蜜罐報導 |
@@ -105,9 +110,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 10-19 | 摩擦 | GitHub #84352 留言數持續攀升至 201 則、👍29，本日互動數最高的開發者回報 | Issue 一手回報；官方仍未公開回應或修復時程 |
 | 10-15 | 防護 | Bank of America 雇用 1000 名約聘人員，修補 Mythos 掃出的軟體漏洞 | CNBC 單一來源；Hacker News 討論 35 分，對是否為 Jevons paradox 案例意見兩極，另稱 Mythos 後續在新修補裡又找到新漏洞 |
 | 10-08 | 防護 | Anthropic Cyber Mission：關鍵基礎設施防禦計畫（CIDP，11 家創始夥伴）＋對開源專案免費漏洞掃描（官方稱真陽性率逾 90%） | 官方一手（2026-10-08 Anthropic Blog）；Axios、The Hacker News 補充；官方載明掃描報告未經人工審查 |
-| 10-08 | 防護 | 對通過審核的防禦團隊放寬護欄（Dark Reading 對 CVP 擴大的定性；原報導為 UTC 10-07 21:09） | Dark Reading，單一媒體框架；與官方公告同源，見 10-06 列 |
-| 10-08 | 防護 | CVP 開放醫院機構申請加入 | Healthcare IT News；官方列區域醫院為適用範例，首批名單未載 |
-| 10-08 | 防護 | Claude Haiku 5.5 抵抗隱藏指令注入防禦力較前代提升（詳見「技術彙整」同日條目，不重抄） | Help Net Security 等 3 家；官方數字 83.2%→7.1% |
 ---
 
 ## 技術彙整
@@ -115,6 +117,30 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明：呼籲加速轉向 NIST 抗量子加密標準（2026-12-03 新增）
+
+- **揭露來源**：Anthropic 官方部落格〈PQC 聯合聲明〉；HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進（僅標題可用）；[Willison 轉載 Prince 發言](https://simonwillison.net/2026/Dec/3/matthew-prince/)
+- **核心主張**：八家公司聯合聲明支持美國政府呼籲業界加速轉向 NIST 的 PQC（抗量子加密）標準；Matthew Prince 同日稱「不要忽視、不要低估」，並稱已被簡報過某件大事但尚不能公開細節
+- **與既有敘事的關係**：與 11-30 Anthropic 稱找到可破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法同屬 PQC 系列，本則是政策呼籲層級，非新技術揭露，見本頁技術彙整 11-30 條
+- **可信度評估**：官方一手聯合聲明＋HN；多家媒體轉述均僅標題可用，Prince 所指「被簡報的大事」以外的細節未見報導
+- ❓ **待查證**（標 2026-12-03｜查 post-quantum cryptography、Matthew Prince｜複 2026-12-17）｜**Prince 所指「被簡報的大事」內容**：僅稱「被簡報過」、「大事」，具體內容未見任何一方公開
+
+#### Anthropic 研究團隊：在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論（2026-12-03 新增）
+
+- **揭露來源**：Anthropic 官方研究〈Finding logic bugs without general-purpose bug oracles〉（Marius Fleischer、Alex Matrosov、Nicholas Carlini、Milad Nasr）；Hacker News＋Google News（3 個來源，13 分）
+- **核心主張**：官方說明邏輯錯誤因違反軟體隱含不變式而難以被通用錯誤判定工具（bug oracle）發現，提出不依賴通用 bug oracle 的偵測方法
+- **性質判斷**：屬官方漏洞研究方法論公開，與既有 10-27、10-22、11-30 UEFI 韌體漏洞等能力系列同類，本次聚焦方法論本身而非單一漏洞揭露
+- **可信度評估**：官方一手研究，具名作者；3 個來源同日報導，僅標題與摘要層級，方法論具體技術細節與是否已應用於實際漏洞發現均未見報導全文
+- ❓ **待查證**（標 2026-12-03｜查 bug oracle、logic bug｜複 2026-12-17）｜**方法論技術細節與實際應用案例**：官方僅發布研究說明，具體演算法、評測基準與是否已發現實際漏洞均未見報導全文
+
+#### Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法（2026-12-03 新增）
+
+- **揭露來源**：Google News／Bloomberg.com（12-03 05:01 UTC）；3 個來源跟進，互動 0，原料無可讀內文，僅標題可用
+- **核心主張（僅標題可用）**：報導稱有人把 Claude 當成犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法；具體手法、受害新創身分與 Claude 被利用的環節均未見報導
+- **性質判斷**：屬第三方拿 Claude 打第三方的濫用案例，與既有朝日新聞、CrowdStrike 南韓銀行案等濫用系列同類，官方未證實也未回應
+- **可信度評估**：3 個來源同日報導但均僅標題可用，Bloomberg 原文細節未公開，攻擊鏈與是否已有司法調查均未見報導
+- ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2026-12-17）｜**具體手法與司法調查進度**：僅標題可用，詳細犯案手法、受害新創身分與後續司法調查均未見報導
 
 #### Anthropic 稱找到破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法；CIRG 發表初步評估（2026-11-30 新增）
 
@@ -617,6 +643,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-03
+- **[🛠️ 新增，官方一手＋HN] 8 家公司聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 稱「不要忽視、不要低估」**：延續 11-30 PQC 量子演算法系列，詳見「## 技術彙整」
+- **[🛠️ 新增，官方一手] Anthropic 研究團隊發表無通用 bug oracle 找邏輯錯誤的方法論**：詳見「## 技術彙整」
+- **[📋 新增，單一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：官方未證實，詳見「## 技術彙整」
 
 #### 2026-11-30
 - **[🔴 新增，官方一手＋CIRG 確認] Anthropic 稱找到破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 發表初步評估**：CNBC／CoinDesk 稱對現行系統與 Bitcoin／Ethereum 無立即威脅，正式論文未見發布，詳見「## 技術彙整」

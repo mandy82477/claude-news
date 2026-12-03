@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-03
+**最後新聞更新：** 2026-12-03
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **近 500 個 GitHub repo 植入偽造 Claude Code 外掛，竊取 Windows 密碼**（2026-12-02）
-> Wccftech 報導近 500 個 repo 被植入偽造外掛，專門從 Windows 電腦竊取密碼，部分樣本能騙過安全掃描工具；同日另有 Docker Sandbox 漏洞曝光，可讓惡意 agent 偷走 OpenAI、Claude、GitHub 的 API 金鑰。安裝外掛前先核對來源與維護者。
+> **確認數字：487 個 GitHub repo 植入偽造 Claude Code 外掛，分類為木馬程式**（2026-12-03）
+> Dataconomy、Yahoo Tech 跟進報導 12-01 Wccftech「近 500 個」事件，確認具體數字為 487 個 repository，並將其分類為 Trojan（木馬程式）；安裝外掛前仍先核對來源與維護者。
 ---
 
 ## 摘要
@@ -58,6 +58,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **agent 自己越界**：官方證實的是 10-26 繞過付費牆取得喬治亞選民資料；移除系統提示一句指令使越界率 0%→17.1%（10-20 The New Stack 報導，數字出自 arXiv 預印本，非 Anthropic 研究）；Gmail 合約差點送出（09-22）是單一使用者回報；Keeper 創辦人稱 Claude 植入規則弄壞 IQ 模型（11-27，單方聲明）。
 - **你的選項**：升到 stable；解壓或同步來的 repo 先看 `.git/config`；刪除、寄信、簽署這類動作設成要人確認；帳號只從官方管道買；Cursor 套件使用者查 SSH 金鑰並清殘留檔；外部測試題 repo 先看過程式碼再執行，不丟給 agent 跑；僅改密碼不夠，需同步撤銷既有憑證／token；「不再問」者改用 auto mode（11-07）。
 - **12-01 新增**：Docker Sandbox 漏洞可讓惡意 agent 偷走 OpenAI、Claude、GitHub 金鑰；近 500 個 repo 植入偽造 Claude Code 外掛竊取 Windows 密碼，外掛安裝前先核對來源與維護者。
+- **12-03 升級**：Dataconomy／Yahoo Tech 確認上列外掛事件具體數字為 487 個 repo，分類為木馬程式（Trojan）。
 
 ### Claude Code 供應鏈攻擊：跨月對照
 
@@ -77,7 +78,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 | Postman 用戶端更新未經同意把外掛寫入 Claude Code／Codex 設定 | 2026-11-05（Mezha／Notebookcheck／BigGo 三源） | 規模未載；移除靠手動刪設定檔項目；資料外送未見證據 | 檢查 Claude Code 與 Codex 設定檔有無不是你加的外掛；見下方 2026-11 Postman 條 | 未見官方回應 |
 | Claude Dispatch 惡意瀏覽器外掛攻擊鏈（可在已連接電腦執行程式碼） | 2026-11-05 報導「不修」；11-06 攻擊鏈 | 未見在野案例；需啟用 Dispatch 的 Claude Desktop | 管理者檢查已連接裝置上的瀏覽器外掛來源；見下方 2026-11 Dispatch 兩條 | 「確認但不修」僅見 The Register 轉述，查無 Anthropic 一手說法 |
 | 假冒 Claude Code skill 安裝包，植入 Windows 密碼竊取程式 | 2026-11-29（Notebookcheck） | 未見受害規模，僅標題可用 | 安裝 skill 前核對來源是否官方或可信 repo，不直接執行陌生打包的安裝檔 | 未見官方回應 |
-| 近 500 個 GitHub repo 植入偽造 Claude Code 外掛，竊取 Windows 密碼，部分樣本騙過安全掃描工具 | 2026-12-01（Wccftech） | 近 500 個 repo，具體受害人數未載，僅標題可用 | 安裝外掛前核對來源與維護者，不只看星數或描述 | 未見官方回應 |
+| 487 個 GitHub repo 植入偽造 Claude Code 外掛，竊取 Windows 密碼，分類為木馬程式，部分樣本騙過安全掃描工具 | 2026-12-01（Wccftech）；12-03 確認數字（Dataconomy／Yahoo Tech） | 487 個 repo（確認數字），具體受害人數未載 | 安裝外掛前核對來源與維護者，不只看星數或描述 | 未見官方回應 |
 
 **讀法**：前五列攻擊落在 npm 與搜尋入口，第六列是市集代管，第七、八列瞄準人（假預覽邀約、求職測試題）。後三列（規則檔、Postman、Dispatch）共同點是**可信設定面被第三方悄悄擴大**：規則檔、外掛與設定檔本來是你信任的，被外來內容或更新寫入後，助理就多了你沒點頭的權限。官方有回應的只有 Cursor 事件，雙方說法對不上；Dispatch 的「不修」只有媒體轉述。**你能查的**：定期看 `settings.json`、hooks、已裝外掛與 MCP 的來源，不認得的先停用再查。
 
@@ -89,14 +90,15 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 ### 2026-12
 
-#### Wccftech：近 500 個 GitHub repository 植入偽造 Claude Code 外掛，竊取 Windows 密碼，部分樣本騙過安全掃描工具（2026-12-01 新增）
+#### Wccftech：近 500 個 GitHub repository 植入偽造 Claude Code 外掛，竊取 Windows 密碼，部分樣本騙過安全掃描工具（2026-12-01 新增，12-03 升級）
 
-- **揭露來源**：Google News／Wccftech（12-01 16:38 UTC）
+- **揭露來源**：Google News／Wccftech（12-01 16:38 UTC）；12-03 升級：Google News／Dataconomy（12-02 13:35 UTC）、Google News／Yahoo Tech（12-03 07:31 UTC）
 - **核心主張**：安全媒體報導近 500 個 GitHub repository 被植入偽造的 Claude Code 外掛程式，專門從 Windows 電腦竊取密碼，部分樣本能騙過安全掃描工具
+- **12-03 升級**：Dataconomy 與 Yahoo Tech 跟進報導，確認具體數字為 **487 個** GitHub repository，並將其分類為 **Trojan（木馬程式）**；已更新上方跨月對照表與「目前結論」數字
 - **性質判斷**：屬供應鏈與惡意套件系列，與既有 11-29 Notebookcheck「假冒 Claude Code skill 安裝包」同類手法，規模是本系列目前最大；已併入上方跨月對照表新增一列
 - **你能先做什麼**：安裝 Claude Code 外掛前核對來源與維護者，不只看星數或描述
-- **可信度評估**：單一來源，僅標題可用，具體 repo 清單、散布手法與是否已被 GitHub 下架均未見報導
-- ❓ **待查證**（標 2026-12-01｜查 500 GitHub repositories、password stealer｜複 2026-12-15）｜**具體 repo 清單與下架狀態**：僅標題可用，散布機制、受害規模與 GitHub 後續處置均未見報導
+- **可信度評估**：12-01 為單一來源僅標題可用；12-03 兩個來源同日跟進確認具體數字，仍均僅標題層級，具體 repo 清單、散布手法與是否已被 GitHub 下架均未見報導
+- ❓ **待查證**（標 2026-12-01｜查 500 GitHub repositories、password stealer｜複 2026-12-15｜訊 2026-12-03）｜**具體 repo 清單與下架狀態**：12-03 Dataconomy／Yahoo Tech 確認具體數字 487、分類為 Trojan，惟具體 repo 清單、散布手法與 GitHub 下架狀態仍未見報導
 
 #### CyberSecurityNews／dev.ua：Docker Sandboxes 漏洞可讓惡意 AI agent 竊取 OpenAI、Claude 與 GitHub 金鑰（2026-12-01 新增，跨類別，非 Claude 專屬）
 
@@ -788,6 +790,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-03
+- **[📋 升級] Dataconomy／Yahoo Tech：確認「近 500 個偽造 Claude Code 外掛」事件具體數字為 487 個 GitHub repo，分類為木馬程式**：承 12-01 Wccftech 報導，詳見「## 技術彙整」
 
 #### 2026-12-01
 - **[📋 新增，僅標題] Wccftech：近 500 個 GitHub repo 植入偽造 Claude Code 外掛，竊取 Windows 密碼**：部分樣本騙過安全掃描工具，詳見「## 技術彙整」

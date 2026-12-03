@@ -25,26 +25,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # AI 實驗室人才流動
 
-這頁追蹤 AI 前沿實驗室之間誰往哪走。最新一筆是 Google DeepMind 策略長 Jasjeet Sekhon 離職並加入 Anthropic；其餘多為 Google DeepMind 人才流向 Anthropic。要判斷各家實驗室的組織穩定度，先看下方「對各公司的影響」表。
+這頁追蹤 AI 前沿實驗室之間誰往哪走。最新一筆是前 Google 研究員創辦的 Discovery Loop 完成 12 億美元種子輪；其餘多為 Google DeepMind 人才流向 Anthropic。要判斷各家實驗室的組織穩定度，先看下方「對各公司的影響」表。
 
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-06-21
-**最後更新：** 2026-11-22
-**最後新聞更新：** 2026-11-18
+**最後更新：** 2026-12-03
+**最後新聞更新：** 2026-12-03
 
-> **最新動態**（2026-11-18）
-> NeoTeo 跟進報導 AMD 收購 World Labs 一案，稱此案為 AMD 帶來模型研究能力；延續既有 09-29 收購記錄，細節未附，僅標題可用。
+> **最新動態**（2026-12-03）
+> Discovery Loop（Jeff Dean 等前 Google AI 研究員創辦）完成 12 億美元種子輪募資，驗證出走團隊的市場信心（Yahoo Finance）。
 
 ## 摘要
 
+**12 月現況：** Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。
+
 **11 月現況：** Google DeepMind 策略長 Jasjeet Sekhon 離職並加入 Anthropic，新職位未載（The Information）。本月早些時候 Claude Code 產品負責人 Cat Wu 11-04 卸任並轉往 OpenAI，接任者尚無報導；同期 Addy Osmani 加入 Anthropic 但非接任者，細節見「時序」。
 
-**夏季主線是 Google DeepMind 淨流出：** 06-21 至 06-29 兩週內，至少 4–5 位頂尖研究員轉投 Anthropic。最矚目的是 2024 諾貝爾化學獎得主 John Jumper（06-19，蛋白質結構預測，DeepMind 近 9 年），另有 Jonas Adler（AI 編碼）、Alexander Pritzel（訓練）與 2 位資深研究員；一名未具名研究員轉投 OpenAI。08-05／08-06 Jeff Dean 等四人另創 Discovery Loop，09 月又有警告型離職。
-
-**市值與延期：** dev.to 標題稱市值蒸發約 $2,700 億美元；CNBC 記 07-16 延期消息當日 Alphabet 收跌 4.4%、蒸發約 $2,000 億（2026-09-13 查證，口徑不同）。Gemini 3.5 Pro 延期至七月屬實，Google 已確認仍在測試，但官方把原因指向程式能力未達內部預期，從未歸因於人才出走。
-
-**值得注意：** The Information 同期報導 Google 重組 AI 編碼突擊隊以追趕 Anthropic。流失的方向（AI coding）正是 Google 落後的方向，是這波人才戰最值得注意的一點。
+夏季主線（06-21～09）的 Google DeepMind 淨流出細節，與市值蒸發、Gemini 3.5 Pro 延期的查證結論，已收在下方「對各公司的影響細節」與「懸置細節」，不在此重複。
 
 本頁追蹤 AI 前沿實驗室之間的人才流動，重點放在**對各公司的影響**，而非單一公司視角。整體格局：人才明顯由 Google DeepMind 淨流出，Anthropic 為主要承接方，OpenAI 亦有斬獲。
 
@@ -61,6 +59,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **Meshy**（3D 生成新創，非 Anthropic 生態） | 人才承接方 | 電腦繪圖資深學者童欣（Dr. Xin Tong）加入出任首席科學家（09-09，只有標題，內文未取得，可信度低）| ℹ️ 3D 生成賽道人才強化；與 Google／Anthropic 人才戰無直接關聯，具體職責與履歷未見報導 |
 | **Vesoma**（慕尼黑人形機器人新創，非 Anthropic 生態） | 人才承接方 | 60 人團隊由前 DeepMind AI 主管領軍，走出隱身模式（09-24，Dealroom；只有標題，內文未取得，可信度低）| ℹ️ 人形機器人賽道人才強化；主管姓名、具體職稱與離職時間均未見報導 |
 | **AMD**（非 Google／Anthropic／OpenAI 生態） | 人才與技術承接方 | 以約 82 億美元收購 [[entities/fei-fei-li\|Fei-Fei Li]] 創立的 World Labs，Fei-Fei Li 出任 AMD 首席科學家（09-29）| ℹ️ 空間智慧／世界模型技術與頂尖學界人才同步併入 AMD；與既有 Google／Anthropic／OpenAI 人才戰無直接關聯，交易細節與整合規劃未見報導 |
+| **Discovery Loop**（Jeff Dean 等前 Google AI 研究員創辦，非 Google／Anthropic 生態） | 人才承接方 | 完成 12 億美元種子輪募資（Yahoo Finance，12-02），延續 08-05／08-06 創辦記錄 | ℹ️ 種子輪規模罕見龐大，驗證出走團隊的市場信心；具體投資人與估值未見報導 |
 
 **對各公司的影響細節**
 - **Google DeepMind**：兩週內連失 Jumper（科學/生物）、Adler（AI 編碼）、Pritzel（訓練）、額外 2 位資深研究員（6/28），另有一名研究員轉投 OpenAI；市值蒸發約 $2,700 億美元（dev.to 口徑，CNBC 另記當日 $2,000 億）；Gemini 3.5 Pro 延期至七月（延期屬實，歸因於人才出走則為推論）；被迫重組 AI 編碼突擊隊
@@ -86,6 +85,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 人才流動為**雙向洗牌**（Google 同期亦失人至 OpenAI），非單向崩塌。
 
 ## 時序
+
+### 2026-12
+
+#### 2026-12-02
+- **Discovery Loop（Jeff Dean 等前 Google AI 研究員創辦）完成 12 億美元種子輪募資**：Yahoo Finance 兩篇報導同一事件，投資人與估值未見報導；延續 08-05／08-06 創辦記錄（Google News/Yahoo Finance）。
 
 ### 2026-11
 

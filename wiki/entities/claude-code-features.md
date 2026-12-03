@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-02"
-last_news_update: "2026-12-02"
+last_updated: "2026-12-03"
+last_news_update: "2026-12-03"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,13 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-03
+**最後新聞更新：** 2026-12-03
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-02）
-> - **桌面版文件**：新增 SSH host 上對 MCP 伺服器完成登入、請 Claude 開另一個 session、終端機完成 `mcp-remote` 登入等說明，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
-> - **文件索引**：llms.txt 移除「Claude Code in Slack」頁，見 [[entities/claude-code-features#核心功能]]。
+> **最新動態**（2026-12-03）
+> - **桌面版文件**：新增 44 段，含 API key／Amazon Bedrock／Google 驗證方式下部分指令不可用、ARM64 Windows 需 v2.1.334 以上、瀏覽器網站授權三級說明，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
 
 ---
 
@@ -115,9 +114,15 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 **下載與安裝**
 - 11-24：新增 Download for Windows、Download for macOS 兩個下載卡片；Windows ARM64 另提供獨立安裝版下載連結。
+- 12-03：ARM64 Windows 需 Claude Code v2.1.334 以上版本。
+
+**驗證與網站授權**
+- 12-03：用 API key 驗證，或在 Amazon Bedrock／Google 驗證方式下，部分指令不可使用（原文未列出具體指令，截斷）。
+- 12-03：瀏覽器網站授權分三級——「本次 session」核准最長 24 小時（提早關閉 App 則提前失效）、「僅本次」只核准當次頁面、「永久允許」（原文另有段落未列）。
 
 **SSH 遠端與離線續跑**
 - 12-02：新增 SSH host 上對 MCP 伺服器完成登入的說明、請 Claude 開另一個 session、終端機完成 `mcp-remote` 登入、SSH session 限制 hooks 執行（另有 49 段未列）。
+- 11-29：新增 SSH session 卡住或連不上時的排查指南，列出錯誤卡片對照怎麼處理、何時該選「在雲端繼續」或改用本機編輯器開資料夾。
 - 11-28：新增「SSH host allowlist 的套用範圍」小節（細節未載，原文截斷）。
 - 11-20：主機顯示按鈕或清單時皆可新增 SSH connection（清單方式在最下方選取）；連線名稱可選填，留空用 SSH host 值；SSH／WSL 檔案在 Browser pane 開啟時預覽不執行腳本，腳本繪製的圖表／表格會是空的。
 - 11-10：SSH session 讀取遠端主機上的 managed settings 檔（後半句截斷）；Linux／macOS 遠端在 Desktop 斷線時，worktree 內的編輯仍可繼續。
@@ -176,9 +181,12 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-03）：桌面版文件字數由 269,467 增至 271,649，新增 44 段（移除段落未列出）。
+  - **新增內容（原文列出的）**：用 API key 驗證，或在 Amazon Bedrock／Google 驗證方式下部分指令不可用；ARM64 Windows 需 Claude Code v2.1.334 以上版本；瀏覽器網站授權分三級——「本次 session」核准最長 24 小時（提早關閉 App 則提前失效）、「僅本次」、「永久允許」（另有段落未列）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-02）：桌面版文件字數由 262,384 增至 269,467，新增 54 段、移除 9 段（移除段落僅存雜湊，無法列出原文）。
   - **新增內容（原文列出的）**：新增「Sign in to an MCP server on an SSH host」節；可請 Claude 開另一個 session；終端機完成 `mcp-remote` 登入；SSH session 限制 hooks 執行（另有 49 段未列）（[原文](https://code.claude.com/docs/en/desktop.md)）。
-%% 字數缺口：前次彙整僅記錄至 236,620 字（11-28），本次原料前值為 262,384 字，2026-11-29～12-01 的異動內容本輪未取得原文，暫無法補列；對應轉知 H-c81069，本輪因資料不足列「不適用」 %%
+- **官方文件更新**（2026-11-29）：新增 SSH session 卡住或連不上時的排查指南，列出錯誤卡片對照怎麼處理、何時該選「在雲端繼續」或改用本機編輯器開資料夾（[原文](https://code.claude.com/docs/en/desktop.md)）。
+%% H-c81069 部分解消：11-29 內容已由日報摘要（非逐段原文）補列，無字數欄；11-30、12-01 日報無 desktop.md 條目，查無法確認是否異動；262,384→269,467 的字數缺口因此仍無法精確拆分到日，不回溯更動 %%
 - **官方文件更新**（2026-11-28）：桌面版文件字數由 229,480 增至 236,620，新增 43 段（移除段落未列出）。
   - **新增內容（原文列出的）**：新增「哪些設定分別由伺服器端管理設定與電腦上的 managed settings 決定」「為新 session 設定起始模型」兩個管理章節；新增「SSH host allowlist 的套用範圍」小節；使用者切換至另一組織或個人帳號、或 Desktop 尚未抓到伺服器設定前，電腦上該留存哪些清單的規則（原文截斷）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-11-25）：桌面版文件字數由 228,099 增至 229,480，新增 13 段（移除段落未列出）。

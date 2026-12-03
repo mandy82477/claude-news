@@ -9887,3 +9887,25 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 主編查證：商業記者同步自查 ⚠️ 兩項表格已滿載（topics/anthropic-business-risks「還沒過去的風險」6/6、topics/anthropic-partnerships-compute「哪個合作會改到你用的 Claude」6/6），今日候選（weli.dev 停權案例、The Information 生技金融顧慮、AWS 地端部署）皆僅寫入細節區並標 `%% 未列入風險表 %%`，留待 `/wiki-lint` 5j 判斷換列
 - devpractice 沉澱：今日無「開發實務.md」包（0 則候選），本輪未派工
 - market 判讀：3 則開線（IPO 進程第 43 則標「基準不明」判 ⚖️ 兩面；後量子密碼突破＋自願延後模型開新線於 legal 子頁；Bedrock session 計費變更判〰 未定），其餘 weli.dev 停權、偽造外掛竊密、Docker Sandbox 漏洞等因無金額或非六類事件不開判讀
+
+## 2026-12-03 Ingest（雲端）
+
+- 來源日報：[[news/2026-12-03]]
+- 更新頁面：
+  - **功能**：entities/claude-code、entities/claude-code-features、entities/claude-code-known-issues、entities/claude-code-releases、topics/claude-code-experimental
+  - **商業**：topics/anthropic-business、topics/anthropic-ipo、topics/ai-talent-flow、topics/competitor-landscape
+  - **安全政策**：topics/ai-agent-safety-cyber、topics/ai-agent-safety-product-vulns、topics/ai-agent-safety（母頁 callout cascade）、topics/rsi-warnings-reactions、topics/recursive-self-improvement（母頁 callout cascade）、topics/anthropic-government-policy
+  - **社群**：無（32 則逐一核對均未達收錄門檻：GitHub 星數異常高但無防刷佐證、互動數低於門檻、GitHub Issues 屬功能領域、與 Claude 無直接關聯、主題不符頁面範疇等）
+  - **投資分析**：topics/market-signals-ipo（＋母頁 topics/market-signals）
+  - **開發實務**：無（本日無候選；2 則候選皆僅殼層摘要、第三方媒體轉述，不符「官方一手文件」放行門檻）
+- 新增頁面：無
+- feature-radar：新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案，v2.1.335），新開「🆕 最新功能（2026-12）」小節
+- index.md：無需更動
+- 摘要：今日最高討論量是 Dario Amodei 延續昨日「AI 自我改良速限」主張、提出 60–90 天等待期的具體機制（HN 779 分）；八家公司（Amazon／Anthropic／Apple／Cloudflare／Google／Microsoft／OpenAI／Oracle）發出抗量子加密聯合聲明；Bloomberg 報導一起 Claude 被用於協助竊取新創公司程式碼庫的案例，另有 Anthropic 因使用者炸彈玩笑話通報 FBI 導致南韓警方戰術小組出動；Anthropic 公開 2,000 人幸福感研究；股價漲勢規模首度被估算為約 5,000 億美元；487 個偽造 Claude Code 外掛木馬事件（既有 12-01 事件的確認升級）。
+- 呈現品質：全部通過（過程中修復：安全政策記者的 ai-agent-safety-cyber 曾超字元上限，修復後重跑轉綠；recursive-self-improvement 母頁 callout 落後子頁，已修復）
+- 分類回退：
+  - [商業→社群] Johnny Miller Rebuilt His App With Claude Code and No Coding Skills（BigGo Finance）→ 個人開發者使用心得＋營收數字，非具名企業案例，enterprise-tool-tracker 明文排除「個人開發者趨勢」。3c 追加派工社群記者：歸類正確，但判定不收錄（無技術內容，純行銷稿）
+  - [安全政策→商業] 3 則同一事件（Anthropic 2,000 人幸福感研究：Anthropic 官方／Al Jazeera／Anadolu Ajansı）→ 非政府互動、非 AI agent 攻擊安全、非 RSI 治理，不符安全政策任一頁觸發條件。3c 追加派工商業記者：已合併為 topics/anthropic-business `## 時序` 單一條目收錄
+- 轉知帳本：無新增；H-c81069、H-8e2cab 本輪已由功能記者部分處理（詳見其回報，未全部結案，留待下輪）
+- devpractice 沉澱：本日無候選寫入 coding-workflow-guide.md（基準線已推進 d279b01438→1fdc54f4fd；topics/skill-interest-watch.md 40 行新增純屬星數排名，依規則不收）。⚠️ 本機承接：XDA／Fello AI 兩則候選若有對應 Anthropic 官方一手文件（session 設定說明、prompt caching 定價頁），下次本機 session 查到一手來源後交開發實務記者補寫
+- market 判讀：1 則開線（IPO 進程線第 44 則：Bloomberg／Yahoo Finance 股價漲勢規模首度量化約 5,000 億美元、逼近歷史高點，「買得到的標的」同步覆寫）；印度實驗室、Discovery Loop、Motley Fool 選股、AWS/Bedrock 集群重複報導、wellbeing 研究、安全政策五則等因無具體財務數字或機關強制動作，不開新則。⚠️ 需主編查證（已記）：「約 5,000 億美元」與「逼近歷史高點」均未附具體收盤價或歷史高點定義，留待後續報導或官方數字核對

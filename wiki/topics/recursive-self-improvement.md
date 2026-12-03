@@ -31,8 +31,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-02
 **最後新聞更新：** 2026-12-02
 
-> **Anthropic 延後模型開發六週，Amodei 提速限構想；微軟 AI 執行長批 Claude 福祉路線「危險」**（2026-12-02）
-> 公司端見 [[topics/rsi-company-disclosures]]；外界端（Amodei 速限呼籲、Suleyman 升級批評、前員工匿名批評）見 [[topics/rsi-warnings-reactions]]。
+> **Amodei「速限」構想首見具體機制：60–90 天等待期**（2026-12-03）
+> 公司端見 [[topics/rsi-company-disclosures]]；外界端（Dwarkesh Patel 補上速限構想的具體時間窗與機制、Suleyman 升級批評、前員工匿名批評）見 [[topics/rsi-warnings-reactions]]。
 ---
 
 ## 摘要

@@ -28,16 +28,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-04
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-03
+**最後新聞更新：** 2026-12-03
 %% 拆頁評估 2026-10-31：不拆（理由：分不出群／每群太薄）。正文約 585 行，未過 600；各節所答＝摘要／對手雷達／硬答案／競品定價對照／雷達細節＝「各家競品現在站哪、誰衝擊最大」（約 200 行）；查證快照＝一次性查證（到期日 2027-02-09 整節移除）；時序＝同一題的逐日證據（約 320 行，條目按對手分散在 10 餘家，每家不到 60 行，按對手切出來是 log 不是故事）。現況群與事件流答同一題，且雷達列的衝擊度靠時序支撐；30 天內無官方事件改變分法。時序已加月份分組層（日期錨點全庫無人連入）；2026-08 時段 11 月滿 3 個月後走蒸餾。 %%
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
 
-> **本週衝擊**（2026-12-02）
+> **本週衝擊**（2026-12-03）
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
 > - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但基準與第三方跑分未查證。
 > - 🟡 **GPT-6.2 Astra 速度與 API 成本勝過 Claude Fable 5.2，但 12 項任務中輸 7 項**（BigGo Finance 轉述）——多工向任務先別急著換，但成本敏感的人有理由找機會實測對照。
-> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 OpenAI 客戶案例 Netomi（廠商自宣），皆非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。
+> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合，皆非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。
 
 ---
 
@@ -275,6 +275,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-02
+- **OpenAI（經濟研究，廠商自宣）**：OpenAI Economic Research 發布研究，分析企業使用前沿推理模型的成長趨勢與職能／能力差異；不列入「對手雷達」表（Blog/OpenAI News）
+- **OpenAI（客戶案例，廠商自宣）**：官方案例稱 Leave a Nest CIO George Yoshida 用其 ChatGPT「dot」抓出過時投影片、並協助處理 Slack 上的 IT 需求；方法論與可複製性未見獨立驗證，不列入「對手雷達」表（Blog/OpenAI News）
+- **Microsoft／GitHub（帳務 API 異動，非編碼能力異動）**：GitHub Copilot Changelog 同日公告三項帳務 API 調整——逐模型 token 拆解、user_id 欄位、帳務報表 2027-01-01 起僅留近 24 個月；不列入「對手雷達」表（Blog/GitHub Copilot Changelog）
+- **Meta（分析文，非編碼工具）**：Facebook Dating 深化與 Instagram 整合，用 IG 個人資料與興趣協助建立交友檔案；非編碼能力或定價異動，不列入「對手雷達」表（Blog/Meta Newsroom）
 
 #### 2026-12-01
 - **Amazon（分析文，無具體定價數字）**：Amazon 推出新模型，主打比 Anthropic 與 OpenAI 更低價；未見具體價格或 benchmark 數字，列入「對手雷達」表下「未列入上表」⚪ 級（Google News/The Telegraph）

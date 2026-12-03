@@ -32,13 +32,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-02
+**最後更新：** 2026-12-03
 **最後新聞更新：** 2026-12-02
 
-> **最新動態**（2026-12-02）
-> - **已知問題**：額度到帳延遲 Status 事故已修復；貼上收合／Slack 多工作區／CLI-Desktop 同步三則功能請求互動數更新，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **版本**：v2.1.334 新增 `/model` 搜尋框；SDK 同步新增 Amazon Bedrock 的 Managed Agents 支援，詳見 [[entities/claude-code-releases|版本]]。
-> - **功能**：桌面版文件新增 SSH host 上 MCP 伺服器登入等說明；文件索引移除「Claude Code in Slack」頁，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-03）
+> - **已知問題**：新增近 500 個偽造外掛竊取密碼事件一行（12-03 確認 487 個，Trojan），詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **版本**：v2.1.335 新增 `claude mcp add --web`（終端機加 MCP 連接器，付費方案）；Tab 自動完成，詳見 [[entities/claude-code-releases|版本]]。
+> - **功能**：桌面版文件新增 44 段，含 API key／Bedrock／Google 驗證限制、ARM64 Windows 版本需求、網站授權三級說明，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -48,9 +48,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-02 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-02 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-02 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-03 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-03 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-03 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的
