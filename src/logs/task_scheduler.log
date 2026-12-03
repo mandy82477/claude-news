@@ -1784,3 +1784,4 @@ ABORTED: news/2026-12-02.md 已由本日第一班（12 UTC）產出並推送
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-02T22:08:12Z] TARGET_DATE=2026-12-02 reason=digest_already_exists: news/2026-12-02.md 已由本日第一班（12 UTC）產出並推送，Step 0b 冪等閘中止，此為本日第三班（22 UTC，當日最後一班）
 [cloud watchdog-push STARTED 2026-12-03T01:31:56Z]
 [cloud daily-news-pipeline-cloud STARTED 2026-12-03T12:08:13Z]
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-03T12:09:04Z] TARGET_DATE=2026-12-03 reason=gather_data_not_ready: src/gathered_archive/2026-12-03.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-02 items=101，非目標日期的新鮮資料，此為本日第一班（12 UTC），交由下一班（17:00 UTC）或 GitHub Actions 補齊後接手
