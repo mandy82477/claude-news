@@ -1789,3 +1789,9 @@ ABORTED: news/2026-12-02.md 已由本日第一班（12 UTC）產出並推送
 [cloud daily-news-pipeline-cloud STARTED 2026-12-03T17:08:56Z]
 ABORTED: pipeline lock held by cloud@vm
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-03T17:09:39Z] TARGET_DATE=2026-12-03 reason=pipeline_lock_held: scripts/pipeline_lock.py 回報鎖由 cloud@vm 持有（2026-12-03 開始，約 46 分鐘前），對應前次執行 STARTED 2026-12-03T16:19:42Z 無後續（疑似中途死亡，容器被回收），鎖未逾時（3 小時）故不強制解鎖，此為本日第二班（17 UTC）。交由鎖逾時後下一班（22:00 UTC）或本機 session 判定接手
+[週四 2026/12/03 16:19:42.00] === Agent pipeline start (2026-12-03) ===
+[週四 2026/12/03 16:21:41.00] Aggregator OK（replay：cp gathered_archive/2026-12-03.json，72 則）
+[週四 2026/12/03 17:09:41.00] Wiki ingest OK（功能／商業／安全政策／社群／devpractice／market 六路全數回報，3b 分類回退 2 項已追加派工並收斂）
+[週四 2026/12/03 17:35:00.00] Building web reader...（gate_web_build 放行：測試全綠）
+[週四 2026/12/03 17:37:20.00] Single push done (news + wiki + web)
+[週四 2026/12/03 17:37:20.00] === Pipeline complete (agent) ===
