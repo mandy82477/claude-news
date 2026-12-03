@@ -1795,3 +1795,4 @@ ABORTED: pipeline lock held by cloud@vm
 [週四 2026/12/03 17:35:00.00] Building web reader...（gate_web_build 放行：測試全綠）
 [週四 2026/12/03 17:37:20.00] Single push done (news + wiki + web)
 [週四 2026/12/03 17:37:20.00] === Pipeline complete (agent) ===
+[cloud daily-news-pipeline-cloud STARTED 2026-12-03T22:07:38Z]
