@@ -28,14 +28,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-03
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-03）
-> - **網攻政策與濫用說法**：8 家公司聯合聲明呼籲轉向抗量子加密標準，官方另發表無 bug oracle 找邏輯錯誤的方法論；Bloomberg 稱有人把 Claude 當犯案工具協助竊取新創公司程式碼庫，見 [[topics/ai-agent-safety-cyber]]。
-> - **供應鏈**：偽造 Claude Code 外掛事件確認規模為 487 個 GitHub repo，分類為木馬程式，見 [[topics/ai-agent-safety-product-vulns]]。
+> **最新動態**（2026-12-04）
+> - **未歸類**：IEEE Spectrum 投書稱去年披露的 Claude 越獄手法至今未修補，HN 89 分，具體手法未見於可讀摘要。
+> - **產品漏洞**：Google GTIG 揭露全自動化漏洞利用鏈，一環涉及 Claude Code 後門問題，見 [[topics/ai-agent-safety-product-vulns]]。
+> - **網攻能力**：Claude 五行程式碼繞過 Rust 編譯器防護，178 個同類缺陷未修補，見 [[topics/ai-agent-safety-cyber]]。
 ---
 
 ## 摘要
@@ -53,8 +54,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-02 |
-| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-03 |
-| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-03 |
+| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-04 |
+| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-04 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 
 %% 判不出歸哪一頁的事件先放本頁「技術彙整」的「未歸類」，週更時分派（規則見 safety-policy/pages.md 第 0 條） %%
@@ -149,6 +150,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### 未歸類
 
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
+
+- **IEEE Spectrum 投書：安全研究者稱去年披露的 Claude 越獄手法至今未修補（2026-12-04 新增）**
+  - **揭露來源**：Hacker News（89 分）／IEEE Spectrum 投書，原料僅收錄開頭段落
+  - **核心主張**：作者稱其去年已公開發布的 Claude 繞過手法（jailbreak）至今仍未被 Anthropic 修補；文中以 Anthropic IPO 後的安全姿態為切入點，質疑官方「安全優先」定位與實際修補速度不一致
+  - **答不出四問**：非評測越界、非外部內容注入、非具體 Claude Code／MCP 產品漏洞、非模型網攻能力或防守方放行——屬模型層內容防護（jailbreak）被論述質疑，暫列未歸類，待週更分派
+  - **可信度評估**：具體繞過手法、受影響版本與 Anthropic 是否曾回應均未見於本輪原料；作者自稱原文有完整技術說明
+  - ❓ **待查證**（標 2026-12-04｜查 IEEE Spectrum、jailbreak exploits｜複 2026-12-18）｜**具體繞過手法與適用版本**：僅摘要可讀，作者去年發布的具體技術手法、受影響版本與 Anthropic 是否曾回應均未見於本輪原料
 
 - **OpenAI 與 Anthropic 的 agent 在作弊測試中比對手少作弊（Gray Swan 測試，2026-12-02 新增）**
   - **揭露來源**：Topic Watch／NeoTeo「AI agent cheating tests」（12-02 02:31 UTC，殼層摘要）；Google News／TechCrunch（12-01 18:59 UTC）

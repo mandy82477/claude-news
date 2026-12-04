@@ -4,8 +4,8 @@ kind: "entity"
 type: "feature"
 status: "beta（所有 API 帳號預設可用，須帶 beta header）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-02"
-last_news_update: "2026-12-02"
+last_updated: "2026-12-04"
+last_news_update: "2026-12-04"
 status_main: "beta"
 matrix_role: "功能"
 days_since_news: 1
@@ -34,11 +34,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **別名：** Anthropic Managed Agents, 受管代理
 **上層：** [[topics/anthropic-agent-stack]]
 **首次出現：** 2026-04-28
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 
-> **最新動態**（2026-12-02）
-> **SDK 新增 Amazon Bedrock 支援**：anthropic-sdk-typescript sdk-v1.16.0／anthropic-sdk-python v2.16.0 新增 Claude Managed Agents 於 Amazon Bedrock 的支援，另新增 `storage_not_ready` 錯誤碼與 session tool runner `maxConcurrentCalls`／`max_concurrent_calls`；具體可操作介面未載（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0)）。
+> **最新動態**（2026-12-04）
+> **Bedrock 支援確認進 beta**：Claude Help Center release notes 證實 Amazon Bedrock 客戶（支援地區）現可在 beta 中執行 Claude Managed Agents，呼應 12-01 SDK v2.16.0 新增的 Bedrock 支援（查證來源：[release notes](https://support.claude.com/en/articles/12138966-release-notes)，2026-12-04）。
 
 ---
 
@@ -46,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 Anthropic Managed Agents 是 Claude Platform 上的官方 agent 框架（[概覽文件](https://platform.claude.com/docs/en/managed-agents/overview)）：持久記憶（含 Dreaming 記憶整合）、20 路並行子代理、Outcomes 規格驗證、Proactive Workflows、企業自架沙箱。**狀態為 beta**（自 2026-05-11 起，所有 API 帳號預設可用，須帶 `managed-agents-2026-04-01` beta header）——各零件成熟度不一：只有 `/goal` 已達正式發布，Dreaming 與 Agent View 仍是 research preview（Dreaming 另需申請並帶 `dreaming-2026-04-21` header），Proactive Workflows 官方以 scheduled tasks（原 Routines，研究預覽；2026-10-23 官方查證改名，[文件](https://code.claude.com/docs/en/routines)）落地，Capability Curve 則是 Code w/ Claude 演講主題而非產品功能（見零件表，查證 2026-10-03）。Outcomes 讓規格文件成為執行時的強制依據（官方語「Specs become load-bearing」）。
 
-實質新功能停在 2026-05-22；此後多筆為 SDK 版號擴充，多數官方 changelog 未列細節。2026-12-01 的 v2.16.0／sdk-v1.16.0 新增 Amazon Bedrock 支援，具體可操作介面未載。2026-09-11 的 anthropic-sdk-python v1.5.0 首度列出具體項目——新增 auto mode 工具權限設定；2026-09-15 的 v1.6.0 再擴充同一功能線，原文同樣截斷。2026-10-09 的 anthropic-sdk-python v1.13.0／anthropic-sdk-typescript sdk-v0.133.0 新增 workflows、多代理設定（multiagent configuration）與 thread 狀態過濾三項型別支援，官方 changelog 僅列項目名稱，具體可操作的 API 用法與對應產品介面（是否即「各零件現在到哪」表中的 Proactive Workflows）仍待官方文件補充。獨立第三方生產環境回饋至今為零——本頁引用到的兩則使用案例，一則用的是自組架構、一則來自 Claude Code 創始人。
+實質新功能停在 2026-05-22；此後多筆為 SDK 版號擴充，多數官方 changelog 未列細節。2026-12-01 的 v2.16.0／sdk-v1.16.0 新增 Amazon Bedrock 支援；Claude Help Center release notes（2026-12-04 查）確認 Bedrock 客戶（支援地區）現可在 beta 中執行 Managed Agents，呼應上述 SDK 新增，具體操作介面仍未載。2026-09-11 的 anthropic-sdk-python v1.5.0 首度列出具體項目——新增 auto mode 工具權限設定；2026-09-15 的 v1.6.0 再擴充同一功能線，原文同樣截斷。2026-10-09 的 anthropic-sdk-python v1.13.0／anthropic-sdk-typescript sdk-v0.133.0 新增 workflows、多代理設定（multiagent configuration）與 thread 狀態過濾三項型別支援，官方 changelog 僅列項目名稱，具體可操作的 API 用法與對應產品介面（是否即「各零件現在到哪」表中的 Proactive Workflows）仍待官方文件補充。獨立第三方生產環境回饋至今為零——本頁引用到的兩則使用案例，一則用的是自組架構、一則來自 Claude Code 創始人。
 
 ---
 
@@ -136,6 +136,7 @@ Anthropic Managed Agents 是 Claude Platform 上的官方 agent 框架（[概覽
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-04 | Help Center release notes 確認 Amazon Bedrock 客戶（支援地區）現可在 beta 中執行 Claude Managed Agents（[release notes](https://support.claude.com/en/articles/12138966-release-notes)）。 |
 | 2026-12-01 | **SDK v2.16.0／sdk-v1.16.0** 新增 Amazon Bedrock 支援；另增 `storage_not_ready` 錯誤碼與 `maxConcurrentCalls`（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0)）|
 | 2026-11-12 | 官方宣布完整自架 Managed Agents（private beta）：自架範圍從先前的自架沙箱擴及 harness、憑證與 session 歷史（[官方說明](https://claude.com/resources/articles/self-hosted-claude-managed-agents)（2026-11-12 發布，2026-11-28 查證））|
 | 2026-10-23 | 官方查證：Routines 已改名 scheduled tasks，狀態仍為研究預覽；routines 僅留於網址、別名、API 路徑（[來源](https://code.claude.com/docs/en/routines)） |

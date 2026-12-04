@@ -32,13 +32,13 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-02）
-> - **Amazon Bedrock 上的 Claude Managed Agents 改由 AWS 依 session 計費，本頁 Managed Agents 定價規則不適用於 Bedrock**（官方定價文件新增說明）
-> - 12-01～12-02 purchased credits 入帳延遲事故已解決，詳見 [[entities/pricing-incidents]]；最近三個月改了什麼見 [[entities/pricing-history#最近三個月變了什麼]]。
+> **最新計費政策異動**（2026-12-04）
+> - **Amazon Bedrock 上的 Claude Managed Agents 改由 AWS 依 session 計費，本頁 Managed Agents 定價規則不適用於 Bedrock**（官方定價文件新增說明，12-02）
+> - 升級方案付款 bug（Issue #55982）留言數增至 82、延燒近 4 個月仍無官方回應，詳見 [[entities/pricing-incidents]]；最近三個月改了什麼見 [[entities/pricing-history#最近三個月變了什麼]]。
 
 ## 現況
 
@@ -50,7 +50,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[entities/pricing-incidents]] | 帳單出錯、額度掉得快：官方認了沒、現在還在不在、你能先做什麼 | 2026-11-29 |
+| [[entities/pricing-incidents]] | 帳單出錯、額度掉得快：官方認了沒、現在還在不在、你能先做什麼 | 2026-12-04 |
 | [[entities/pricing-history]] | 價格、方案與促銷什麼時候變的，最近三個月改了什麼 | 2026-11-12 |
 
 2026-04～06 的原始條目與已暫停的計費切割風波在 [[entities/pricing-archive]]。

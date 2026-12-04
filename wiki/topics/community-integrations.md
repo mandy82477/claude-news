@@ -31,9 +31,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 
+> **子頁更新**（2026-12-04）：[[topics/community-creative-tools]] 新增 Orkas-VideoStudio（讓 Claude Code／Codex／Cursor 直接剪輯素材、配音、輸出成品 MP4，Claude Motion 開源替代品），詳見該頁。
 > **子頁更新**（2026-11-29）：[[topics/community-creative-tools]] 新增 cutaway（照片轉 3D 爆炸視圖配樂影片）與 take-one（一句話生成上線影片，附審片室重拍），詳見該頁。
 > **子頁更新**（2026-11-26）：[[topics/community-creative-tools]] 新增 gflow-cli（MCP server／CLI 接 Google Flow 出 Veo 3.1 影片與 Nano Banana 圖片），詳見該頁。
 > **子頁更新**（2026-11-25）：[[topics/community-creative-tools]] 新增兩款 3D／遊戲向 agent skill（可玩瀏覽器動作遊戲、8 個 three.js 動畫技能），詳見該頁。

@@ -31,14 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-03
-**最後新聞更新：** 2026-12-03
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **最新動態**（2026-12-03）
-> - **PQC 政策呼籲**：8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST 抗量子加密標準，延續 11-30 量子演算法系列；Anthropic 另發表無通用 bug oracle 找邏輯錯誤的方法論。
-> - **濫用說法**：Bloomberg 稱有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法，第三方說法，官方未證實。
+> **Claude 五行程式碼繞過 Rust 編譯器防護，178 個同類缺陷未修補**（2026-12-04）
+> BigGo Finance 報導（僅標題可用），發現者身分、具體手法與缺陷認定標準均未見報導。
 ---
 
 ## 摘要
@@ -82,9 +81,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-11-28 複查：本表 29 列逾 25 上限，依本頁第 3 條移出 4 最舊列（10-06 CVP 三層＋Glasswing 129,000、10-03～10-04 Rejetto HFS、09-29／09-30 GLM-5.3、09-25 ABC／AP 重報）；逐列確認事實的家——10-06 在本頁技術彙整 10-07 條與「防守方能申請什麼」表下、09-29／09-30 在本頁技術彙整與 09-30 時序、09-25 在 [[topics/ai-eval-boundary-incidents]]；10-03～10-04 的時序條目原本指回本表，已先把該句寫進時序再移。無列逾 90 天（最舊留存列 10-07，距今 52 天）%%
 %% 2026-12-02：新增 11-30 兩列（密碼學能力、UEFI 韌體漏洞）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（10-08 CrowdStrike 南韓銀行、10-07 CyberXero）；事實的家已確認——10-08 在本頁技術彙整「CrowdStrike：疑似中國背景駭客藉 Claude AI agent 竊取南韓銀行資料」節（2026-10-08 新增）、10-07 在本頁技術彙整「CyberSecurityNews：攻擊組織 CyberXero...」節（2026-10-07 新增），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 10-15，距今 48 天）%%
 %% 2026-12-03：新增 12-03 三列（PQC 聯合聲明、logic bug 方法論、Bloomberg 濫用說法）使本表達 28 列逾 25 上限，依本頁第 3 條移出 3 最舊列（10-08 CVP 開放醫院申請、10-08 Dark Reading 放寬護欄、10-08 Haiku 5.5 抗注入）；事實的家已確認——醫院申請在本頁技術彙整「Healthcare IT News」節（2026-10-08 新增）、放寬護欄與官方 CVP 擴大公告同源，在本頁技術彙整「Anthropic 官方推出擴大版 CVP」節（2026-10-07 新增）、Haiku 5.5 抗注入數字完整脈絡在姊妹頁 [[topics/ai-agent-safety-prompt-injection]]，皆非僅住本表。CIDP 列（10-08）因日期並列但非本輪最舊三者，留表。無列逾 90 天（移出後最舊留存列 10-08 CIDP，距今 56 天）%%
+%% 2026-12-04：新增 12-04 一列（Rust 編譯器繞過）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-08 Cyber Mission／CIDP）；事實的家已確認——CIDP 在本頁技術彙整「Anthropic 推出「Cyber Mission」長期資安計畫」節（2026-10-09 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-15 Bank of America，距今 50 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-04 | 能力 | BigGo Finance：Claude 用五行程式碼繞過 Rust 編譯器安全防護，官方 repo 另有 178 個同類缺陷未修補 | 單一來源，僅標題可用；發現者身分、具體手法與統計口徑均未載 |
 | 12-03 | 防護 | 8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 同日稱「不要忽視」 | 官方部落格＋HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進；Willison 轉載 Prince 發言 |
 | 12-03 | 能力 | Anthropic 研究團隊發表在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論 | 官方研究＋HN／Google News（3 個來源，13 分），僅標題與摘要層級可用 |
 | 12-03 | 濫用 | Bloomberg：有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法 | Bloomberg（3 個來源跟進），僅標題可用，第三方說法，官方未證實 |
@@ -109,7 +110,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 10-21 | 濫用 | 朝日新聞：AI 相關網路攻擊所用伺服器上發現 Claude Code 蹤跡 | Google News／朝日新聞；僅標題可用，攻擊鏈細節未載 |
 | 10-19 | 摩擦 | GitHub #84352 留言數持續攀升至 201 則、👍29，本日互動數最高的開發者回報 | Issue 一手回報；官方仍未公開回應或修復時程 |
 | 10-15 | 防護 | Bank of America 雇用 1000 名約聘人員，修補 Mythos 掃出的軟體漏洞 | CNBC 單一來源；Hacker News 討論 35 分，對是否為 Jevons paradox 案例意見兩極，另稱 Mythos 後續在新修補裡又找到新漏洞 |
-| 10-08 | 防護 | Anthropic Cyber Mission：關鍵基礎設施防禦計畫（CIDP，11 家創始夥伴）＋對開源專案免費漏洞掃描（官方稱真陽性率逾 90%） | 官方一手（2026-10-08 Anthropic Blog）；Axios、The Hacker News 補充；官方載明掃描報告未經人工審查 |
 ---
 
 ## 技術彙整
@@ -117,6 +117,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### BigGo Finance：Claude 以五行程式碼繞過 Rust 編譯器防護機制，官方 repo 另有 178 個同類缺陷未修補（2026-12-04 新增）
+
+- **揭露來源**：Google News／BigGo Finance（12-04 12:55 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱 Claude 僅用五行程式碼繞過 Rust 編譯器的安全防護機制，並稱官方 repo 中還有 178 個同類缺陷尚未修補；具體繞過手法、觸發條件與 Rust 官方是否已回應均未見報導
+- **性質判斷**：屬模型找出／繞過第三方軟體安全防護的能力展示，與既有 10-27 Chrome／Safari／Windows／Linux 漏洞、11-30 UEFI 韌體漏洞同屬「能力」系列；本次標的為 Rust 編譯器，發現者是 Anthropic 官方研究或第三方研究者未見報導
+- **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低；178 個缺陷的統計口徑與認定標準未見報導
+- ❓ **待查證**（標 2026-12-04｜查 Rust compiler、178 flaws｜複 2026-12-18）｜**發現者身分與 178 個缺陷的認定標準**：僅標題可用，是否為 Anthropic 官方研究、具體繞過手法與 178 個同類缺陷的統計口徑均未見報導
 
 #### Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明：呼籲加速轉向 NIST 抗量子加密標準（2026-12-03 新增）
 

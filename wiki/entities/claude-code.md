@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-03"
-last_news_update: "2026-12-02"
+last_updated: "2026-12-04"
+last_news_update: "2026-12-04"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 1
@@ -32,13 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-03
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 
-> **最新動態**（2026-12-03）
-> - **已知問題**：新增近 500 個偽造外掛竊取密碼事件一行（12-03 確認 487 個，Trojan），詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **版本**：v2.1.335 新增 `claude mcp add --web`（終端機加 MCP 連接器，付費方案）；Tab 自動完成，詳見 [[entities/claude-code-releases|版本]]。
-> - **功能**：桌面版文件新增 44 段，含 API key／Bedrock／Google 驗證限制、ARM64 Windows 版本需求、網站授權三級說明，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-04）
+> - **已知問題**：升級付款 `PaymentIntent` 被作廢（#55982）留言衝上 82 則，今日單一 issue 最高；VS Code 擴充套件三則回報（diff、ide_selection、拖放）留言同步增加，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **版本**：v2.1.336 讓 Enterprise Admin Console 管理的組織設定新增套用 hooks 與 status line，詳見 [[entities/claude-code-releases|版本]]。
 
 ---
 
@@ -48,8 +47,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-03 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-03 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-04 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-04 |
 | hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-03 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
@@ -108,6 +107,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期報導（尚待官方佐證）：**
 
+- ❓ **待查證**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2026-12-18）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
+- ❓ **待查證**（標 2026-12-04｜查 400K、summarize｜複 2026-12-18）｜**The New Stack 報導 Claude Code 自動摘要 session 的門檻從 100 萬 token 降到 40 萬 token**（2026-12-04，僅標題）：官方尚未就此變更發布說明；官方文件與 changelog 未見對應項目。
+- ❓ **待查證**（標 2026-12-04｜查 Vercel、extraction｜複 2026-12-18）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
+- 🔎 **查無官方**（標 2026-12-04｜查 security-review、deprecated｜複 2026-12-18）｜**Release notes 大改版移除 `/security-review`、1M context 等段落**：新增段落見 [[entities/claude-science]]、[[entities/managed-agents]]；移除原因未載。
 - ❓ **待查證**（標 2026-11-26｜查 Google Drive、file browser｜複 2026-12-10）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：尚未正式開放；官方文件與 changelog 未見對應項目。
 - ❓ **待查證**（標 2026-11-17｜查 Claude Sheets｜訊 2026-11-24）｜**財經媒體稱 Anthropic 推出「Claude Sheets」**（Google News／The Motley Fool，2026-11-17，無可讀內文）：標題稱推出新產品並質疑 Microsoft 股價，未附產品細節；非官方來源，官方文件與 changelog 未見對應名稱。
 - 🔎 **查無官方**（標 2026-11-07｜查 自動設定、API 金鑰｜複 2026-12-21）｜**Claude Code Cloud 據報新增自動設定 repo 與 API 金鑰**（Google News／FourWeekMBA＋Pasquale Pillitteri，2026-11-07，僅標題）

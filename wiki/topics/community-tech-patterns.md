@@ -29,14 +29,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-02
+**最後更新：** 2026-12-04
 **最後新聞更新：** 2026-11-29
 
-> **Token/成本優化添模型路由與治理 gateway；Skills 設計添行銷合輯；Multi-agent 添個人轉型敘事；行動裝置遠端控制添手機本機 IDE**（2026-12-02）
-> - **模型使用策略**：higress-group/HiRoute 本地路由器、GoModel 治理層 gateway 同日收錄，見 [[topics/community-cost#2026-12]]。
-> - **Skills 設計**：boraoztunc/skills 文案／SEO／設計垂直合輯，見 [[topics/community-skills#2026-12]]。
-> - **Multi-agent 架構**：作者分享從單一 session 到多 agent 團隊的轉型歷程，見 [[topics/community-multi-agent#2026-12]]。
-> - **行動裝置遠端控制**：antigem 把多款 CLI 包進 Android 本機 IDE，見 [[topics/community-interfaces#2026-12]]。
+> **Skills 設計同日添三款垂直合輯；創意工具添 Claude Motion 開源替代**（2026-12-04）
+> - **Skills 設計**：BeautifulRust（Rust 慣用寫法）、claudeblattman（非技術專業人士入門）、fluent（語言學習）三款垂直合輯，見 [[topics/community-skills#2026-12]]。
+> - **創意工具 Agent 整合**：Orkas-VideoStudio 剪輯＋動態圖＋配音字幕，定位 Claude Motion 開源替代，見 [[topics/community-creative-tools#2026-12]]。
 
 ---
 
@@ -57,10 +55,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-02 |
 | [[topics/community-memory]] | 怎麼讓 agent 跨 session 記得專案、CLAUDE.md 怎麼寫才會被照做、context 怎麼不被撐爆 | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-11-26 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-02 |
-| [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-02 |
+| [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-04 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-11-29 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-11-25 |
-| [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-11-29 |
+| [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-12-04 |
 | [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼 | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-02 |
 
 一則做法若同時屬於兩類，住它第一個寫到的那一類的子頁；還分不出類的新做法，先放在本頁下方「技術彙整」的「未歸類」。
@@ -73,7 +71,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 類別 | 代表技巧 | 成熟度 | 最後動態 | 核心概念 |
 |---|---|---|---|---|
-| ****Skills 設計**** | oil-oil/draw-ui、cc-thingz、boraoztunc/skills 等（[[topics/community-skills#2026-12]]） | ✅ 成熟 | 2026-12-02 | description 自動觸發，把書籍與流程封裝成可複用 skill |
+| ****Skills 設計**** | BeautifulRust、boraoztunc/skills、claudeblattman 等（[[topics/community-skills#2026-12]]） | ✅ 成熟 | 2026-12-04 | description 自動觸發，把書籍與流程封裝成可複用 skill |
 | ****Multi-agent 架構**** | Anthropic Projects、Claude Squad、ccteams、OtoDock、omnigent、y5ez3g/facadecode 等（[[topics/community-multi-agent#2026-12]]） | ✅ 成熟 | 2026-12-02 | orchestrator 分派 ＋ 獨立 git worktree，防答案塌縮 |
 | ****CLAUDE.md 管理**** | 精簡規則策略、Self-improving Rules、Gauge CLI、規則優先序對照實測等（[[topics/community-skills#2026-11]]） | ✅ 成熟 | 2026-11-21 | 寫成「規則」而非「建議」，CI 攔截違反架構的 PR |
 | ****Hooks 與自動化**** | PostToolUse 稽核、Git Hooks 品質門、精簡輸出外掛、routines 排程自動化、EricTechPro/super-board 等（[[topics/community-guardrails#2026-11]]） | ✅ 成熟 | 2026-11-12 | 強制執行勝過建議；CLAUDE.md 做偏好、Hooks 做邊界 |
@@ -84,7 +82,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | ****記憶與知識管理**** | claude-mem、projectmem、memory-forge-rs、itechmeat/open-second-brain、avenoxbeyin 等（[[topics/community-memory#2026-11]]） | ⚡ 活躍 | 2026-11-21 | 跨 session、跨工具、跨機器的持久記憶協定 |
 | ****模型使用策略**** | 分層模型、多模型路由、cheap-ag、antigravity-for-claude-code、jev-router、Atticus 等（[[topics/community-cost#2026-11]]） | ⚡ 活躍 | 2026-11-17 | 依任務複雜度路由；社群轉載數字 46% 成本／96% 效能（非官方基準，見 [[entities/fable-5]]） |
 | ****Context 管理**** | Just-in-Time @-file、Repo-as-Memory、對話分支與合併、nightshift、context antipattern 診斷清單等（[[topics/community-memory#2026-11]]） | ⚡ 活躍 | 2026-11-02 | 即時取回優於預先載入；避免 context 過早飽和 |
-| ****創意工具 Agent 整合**** | guizang-game-skill、open-3d-skills、gflow-cli、cutaway、take-one 等（[[topics/community-creative-tools#2026-11]]） | ⏳ 新興 | 2026-11-29 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
+| ****創意工具 Agent 整合**** | cutaway、take-one、Orkas-VideoStudio 等（[[topics/community-creative-tools#2026-12]]） | ⏳ 新興 | 2026-12-04 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
 | ****可靠性測試**** | canary 失敗證據鏈、requirement failure／test coupling 判讀框架、Hurdle 等（[[topics/community-skills#2026-11]]） | ⏳ 新興 | 2026-11-27 | agent 測試失敗時先分清是需求沒做到、還是測試寫得太綁死實作細節 |
 | ****Agent 規模化**** | Anthropic 官方驗證方法論、20-instance 崩潰分析、agent-channels、mobile-agent-testers（[[topics/community-multi-agent#2026-11]]） | ⏳ 新興 | 2026-11-26 | 超過 10 個並行 agent 需獨立 worktree ＋ orchestrator 協調層；官方指出驗證迴圈（測試證據）才是規模化前提 |
 | ****介面元件複用**** | prismantis、Brainless、statuslin.es 等（[[topics/community-interfaces#2026-11]]） | ⏳ 新興 | 2026-11-25 | 把 AI coding 工具的介面美學封裝成可一鍵安裝的前端元件 |

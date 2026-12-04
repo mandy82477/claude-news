@@ -31,11 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 
-> **Skills 設計添行銷／內容垂直合輯：boraoztunc/skills**（2026-12-02）
-> 涵蓋文案、SEO、設計等用途的 Claude Code skills 合輯；GitHub Search 500 星。
+> **Skills 設計同日添三款垂直合輯：Rust 慣用寫法、非技術專業人士入門、語言學習**（2026-12-04）
+> - **Rust 慣用寫法**：morganlinton/BeautifulRust（2,220★）教 agent 寫／審查／搬移 idiomatic Rust，附測試過的 clippy 設定。
+> - **非技術專業人士入門**：chrisblattman/claudeblattman（502★）給不寫程式的人用的 Claude Code skills／agents／設定指南。
+> - **語言學習**：m98/fluent（500★）給 Claude Code 等 coding agent 用的語言學習工具包。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
@@ -100,6 +102,33 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### morganlinton/BeautifulRust：Agent Skills 套件教 coding agent 寫、審查、搬移 idiomatic Rust 程式碼，附測試過的 clippy 設定（2026-12-04）
+
+- **主線：** —
+- **核心模式：** 一套 Agent Skills，教 coding agent（相容 Claude Code、Codex、Copilot、Cursor、Gemini CLI）寫出、審查並搬移 idiomatic Rust 程式碼，附一份測試過的 clippy 設定；GitHub Search 2,220 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集（tradermonty/claude-trading-skills 交易、elementalsouls/Claude-BugHunter 抓漏等，[[topics/community-skills#2026-11]]）一個「特定語言慣用寫法／審查／搬移」專項取向；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（2,220★），遠高於星數「高」門檻（≥1,000★）；forks／issues／近期 commit 佐證本次無 API 權限，未查。
+- **來源：** GitHub Search；[GitHub](https://github.com/morganlinton/BeautifulRust)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者合輯，尚無社群採用回饋數據）
+
+#### chrisblattman/claudeblattman：給不寫程式的專業人士用的 Claude Code 入門合輯，含 Skills、agents 與設定指南（2026-12-04）
+
+- **主線：** —
+- **核心模式：** 一套針對「不寫程式的專業人士」設計的 Claude Code 入門合輯，含 Skills、agent 定義與環境設定指南；GitHub Search 502 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「非技術專業人士」讀者取向（既有合集多面向開發者本身，如行銷／內容的 boraoztunc/skills，[[topics/community-skills#2026-12]]）；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；合輯涵蓋的 Skills／agent 具體數量與個別品質未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/chrisblattman/claudeblattman)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者合輯，尚無社群採用回饋數據）
+
+#### m98/fluent：給 Claude Code 等 coding agent 用的 AI 語言學習工具包（2026-12-04）
+
+- **主線：** —
+- **核心模式：** 一套語言學習用的 Skills／工具包，供 Claude Code 與其他 coding agent 使用；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「語言學習」專項取向（既有垂直取向含交易、資安、創業等，[[topics/community-skills#2026-11]]）；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；套件內 Skills 的具體數量與語言學習機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/m98/fluent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具包，尚無社群採用回饋數據）
 
 #### boraoztunc/skills：涵蓋文案、SEO、設計等用途的 Claude Code skills 合輯（2026-12-02）
 

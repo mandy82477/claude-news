@@ -2,16 +2,20 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-03
+**最後更新：** 2026-12-04
+
+> **本日熱度更新**（2026-12-04）
+> 無新條目；兩條既有條目熱度／試用價值上修：Enterprise Admin Console 組織登入（v2.1.336 擴及組織端 hooks 與 status line，🔥→🔥🔥）、Personal Finance（官方今日公告確認唯讀存取與資金／廣告邊界，🔥🔥🔥→🔥🔥🔥🔥，⏳ 觀望→⚡ 有條件推薦）。
 
 > **本日熱度更新**（2026-12-03）
 > 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案，v2.1.335），目前僅見官方 release notes，尚無社群討論或媒體報導。
 
 ---
 
-## ⭐ 現在值得跟的三件（最後輪替 2026-11-09）
+## ⭐ 現在值得跟的三件（最後輪替 2026-12-04）
 
 - **Claude Fable 5.2／Mythos 5.2 發布**：新旗艦雙發布，Fable 5.2 已自動成為預設模型（1M context、降價兩成）。**怎麼開始：** `/model claude-fable-5-2` 確認版本，細節見 [[entities/fable-5]]、[[entities/mythos]]。
+- **Personal Finance（beta）**：連結銀行／信用卡帳戶，用自然語言問財務問題；官方今日確認唯讀存取、不能轉帳或投資、不收廣告與代銷費用。**怎麼開始：** 進 Claude 設定開啟 Personal Finance beta 並連接帳戶，細節見 [[entities/claude-personal-finance]]。
 
 %% 11-09 重算：候選池＝發布日距今 ≤30 天或本輪熱度/試用價值有變動者。原三件（Sonnet 5.5 09-28、Haiku 5.5 10-07、Mods 10-01）距今 33～42 天，均已出時間閘，且本輪熱度/試用價值皆未變動，不在候選池內；候選池內僅新發布的 Fable 5.2／Mythos 5.2（🔥🔥🔥🔥🔥、✅，今日發布）一項，故本節僅列 1 件，非湊滿三格。
 
@@ -19,7 +23,9 @@
 
 11-24 重算：Claude Ship 熱度升至 🔥🔥🔥🔥🔥（媒體跟進累計 10+ 家）但試用價值仍 ⏳ 觀望，不合格；Background Tasks GA（🔥🔥、⚡ 有條件推薦）、Artifact 安裝為 app（🔥、⏳ 觀望）、Reflect/Monthly Recap 轉正式發布（🔥、⚡ 有條件推薦）三者熱度均未達 🔥🔥🔥🔥 門檻，不進候選池；候選池內仍僅 Fable 5.2／Mythos 5.2 一項，維持現有推薦不動。距最後輪替已 15 天、逾 7 天霸榜檢查門檻，已連續第 3 次複查無合格替補（11-13、11-23、11-24），依規則標記：⚠️ 本節連續 3 次複查無替補，建議檢討 🔥🔥🔥🔥 門檻是否過高，轉知主編於下次 /weekly 覆核時評估。
 
-11-13 重算：今日新增 Code Mode（🔥、⏳ 觀望），熱度未達 🔥🔥🔥🔥 門檻，不進候選池；本輪掃過 10-14～11-12 全部 🆕 最新功能條目，🔥🔥🔥🔥 以上且 ✅／⚡ 者仍僅 Fable 5.2／Mythos 5.2 一項（Claude Duet 🔥🔥🔥🔥🔥 但試用價值 ⏳ 觀望、未達 ✅／⚡ 門檻，不合格），維持現有推薦不動；距最後輪替僅 4 天，未達 7 天霸榜檢查門檻。 %%
+11-13 重算：今日新增 Code Mode（🔥、⏳ 觀望），熱度未達 🔥🔥🔥🔥 門檻，不進候選池；本輪掃過 10-14～11-12 全部 🆕 最新功能條目，🔥🔥🔥🔥 以上且 ✅／⚡ 者仍僅 Fable 5.2／Mythos 5.2 一項（Claude Duet 🔥🔥🔥🔥🔥 但試用價值 ⏳ 觀望、未達 ✅／⚡ 門檻，不合格），維持現有推薦不動；距最後輪替僅 4 天，未達 7 天霸榜檢查門檻。
+
+12-04 重算：Personal Finance 今日試用價值 ⏳ 觀望→⚡ 有條件推薦（官方確認唯讀存取與資金／廣告邊界）、熱度升至 🔥🔥🔥🔥，進候選池並達標，換入第 2 格；Enterprise Admin Console 熱度今日亦升（🔥→🔥🔥）但未達 🔥🔥🔥🔥 門檻，不進候選池。候選池內達標者僅 2 項（Fable 5.2／Mythos 5.2、Personal Finance），時間閘放寬至 60 天後仍無第三項達 🔥🔥🔥🔥＋✅／⚡，依規則不補舊條目湊數，本節僅列 2 件。 %%
 
 ---
 
@@ -33,13 +39,13 @@
 | **Artifact 安裝為獨立應用程式**（beta，可裝到 Mac／Windows 成獨立視窗 app；11-26 起免費方案亦可安裝） | 2026-11-24 | 🔥🔥🔥🔥 | ⏳ 觀望 | Beta（Mac／Windows，含免費方案） |
 | **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
-| **Enterprise Admin Console 組織登入**（`claude auth login` 自動套用受管組織設定與雲端供應商，v2.1.330） | 2026-11-20 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **Enterprise Admin Console 組織登入**（`claude auth login` 自動套用受管組織設定與雲端供應商，v2.1.330；v2.1.336 擴及套用組織端 hooks 與一個 status line） | 2026-11-20 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥🔥 | ⏳ 觀望 | Beta（Claude Code） |
 | **Claude Desktop Release Channel**（選擇 Desktop 更新走哪個版本頻道，Stable 維持現狀） | 2026-11-17 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Code Mode**（v2.1.323，實驗性選項，預設關閉，Claude 改寫 JavaScript 呼叫自己的工具；v2.1.326 起可與 agent teams 同時開啟） | 2026-11-12 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Research Preview |
 | **Claude Fable 5.2／Mythos 5.2 發布**（Fable 5.2 為新預設模型，1M context，降價兩成；Mythos 5.2 信任機構限定） | 2026-11-09 | 🔥🔥🔥🔥🔥 | ✅ 強烈推薦（自動套用，無需操作） | 正式發布 |
 | **Claude Whiteboards／Sheets／Data**（Whiteboards、Sheets beta；Dashboards 轉正式版並更名 Claude Data） | 2026-11-10 | 🔥🔥🔥 | ⚡有條件推薦 | Beta／GA（全付費方案） |
-| **Personal Finance**（beta，連結銀行/信用卡/貸款/投資帳戶供分析消費） | 2026-11-05 | 🔥🔥🔥 | ⏳ 觀望 | Beta（範圍未載） |
+| **Personal Finance**（beta，連結銀行/信用卡/貸款/投資帳戶供分析消費；12-04 官方確認唯讀存取、不可轉帳投資、不收廣告代銷費用） | 2026-11-05 | 🔥🔥🔥🔥 | ⚡ 有條件推薦 | Beta（唯讀） |
 | **v2.1.314 `permissions.blockWritesOutsideWorkingDirectories`**（任何權限模式下拒絕寫入工作目錄外路徑） | 2026-10-30 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude apps gateway OIDC 自訂 id_token claim**（v2.1.312，`oidc.user_id_claim` 設定，非 `sub` 欄位可識別使用者，如 Entra ID `oid`） | 2026-10-27 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Self-hosted runner idle session 保留旗標**（v2.1.311，`--hold-idle-file`／`--max-hold-min`） | 2026-10-26 | 🔥 | ⏳ 觀望 | 正式發布 |

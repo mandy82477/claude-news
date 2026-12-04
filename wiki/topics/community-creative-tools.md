@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 
-> **創意工具添兩款單一用途 skill：圖片轉 3D 爆炸視圖、一句話生成上線影片**（2026-11-29）
-> Nyxera0x/cutaway 把一張照片轉成會自己拆解的 3D 物件並錄成配樂影片；talsiach/take-one 從一句構想走完製片全流程、附審片室讓筆記驅動重拍。
+> **創意工具添 Claude Motion 開源替代：Orkas-VideoStudio**（2026-12-04）
+> 讓 Claude Code／Codex／Cursor 直接剪輯素材、做動態圖、加旁白字幕並輸出成品 MP4，定位 Claude Motion、CapCut、Higgsfield 的開源替代方案，同時內建於 Orkas 桌面應用程式。
 
 ---
 
@@ -56,6 +56,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 技術彙整
+
+### 2026-12
+
+#### Orkas-AI/Orkas-VideoStudio：開源影片編輯器讓 Claude Code／Codex／Cursor 直接剪輯素材、做動態圖、配旁白字幕並輸出成品 MP4，定位 Claude Motion 開源替代品（2026-12-04）
+
+- **主線：** —
+- **核心模式：** 讓 coding agent（Claude Code、Codex 或 Cursor）直接驅動的影片編輯器，可剪輯使用者素材、產生動態圖、加旁白與字幕，並輸出經檢核的成品 MP4；定位為 Claude Motion、CapCut、Higgsfield 的開源替代方案，同時內建於 Orkas 桌面應用程式；GitHub Search 514 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片類代表技巧（Nyxera0x/cutaway 單張照片轉爆炸視圖、talsiach/take-one 一句話生成上線影片等，[[topics/community-creative-tools#2026-11]]）一個「官方商業工具（Claude Motion）開源替代」取向；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（514★），無 forks／issues／近期 commit 佐證可查，未另行查證；「輸出經檢核的 MP4」具體檢核機制與桌面應用整合細節未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
 
 ### 2026-11
 

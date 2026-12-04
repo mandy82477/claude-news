@@ -3,8 +3,8 @@ page: "topics/anthropic-agent-stack"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-02"
-last_news_update: "2026-11-17"
+last_updated: "2026-12-04"
+last_news_update: "2026-12-04"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
 days_since_news: 16
@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **對照角色：** 追蹤頁
 **別名：** agent stack, dynamic workflows, agent teams, cross-session messaging, agent view, self-hosted runner
 **開始日期：** 2026-09-10
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-11-17
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 
 > **這頁在回答什麼**
 > 官方把 agent 拆成八塊積木。每一塊這裡答三件事：沒有它之前你卡在哪、官方多給了什麼（附可貼上就跑的最小指令）、它現在還做不到什麼。
 
-> **最近變動**（2026-12-02）
-> - **SDK 新增 Amazon Bedrock 支援**：Managed Agents 的 TypeScript／Python SDK 同步新增 Bedrock 支援，詳見子頁 [[entities/managed-agents]]。
+> **最近變動**（2026-12-04）
+> - **Bedrock 支援確認進 beta**：Amazon Bedrock 客戶（支援地區）現可在 beta 中執行 Managed Agents，呼應先前 SDK 新增支援，詳見子頁 [[entities/managed-agents]]。
 > - **Agent teams 可與 Code Mode 同開**（v2.1.326）：已開啟 teams 的 session 升級後直接以 Code Mode 啟動，Code Mode 為 Claude 改寫 JavaScript 呼叫自己工具的實驗性選項，見 [[feature-radar]]。
 > - **新增積木：Claude Code Projects 改版**——描述目標後自動拆解任務、指派執行、平行協調多工作線，beta，見 [[feature-radar]]。
 > - **Managed Agents 可由客戶自架（private beta）**：官方 2026-11-12 宣布，harness、sandbox、憑證與 session 歷史都在客戶環境，經客戶團隊申請（[官方說明](https://claude.com/resources/articles/self-hosted-claude-managed-agents)，2026-11-28 查證）；細節見子頁 [[entities/managed-agents]]。

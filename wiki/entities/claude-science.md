@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "beta（公開測試版，2026-10-23 官方查證）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-06"
-last_news_update: "2026-11-06"
+last_updated: "2026-12-04"
+last_news_update: "2026-12-04"
 status_main: "beta"
 matrix_role: "專用版"
 days_since_news: 27
@@ -32,15 +32,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 專用版（獨立桌面 app）
 **首次出現：** 2026-07-01
-**最後更新：** 2026-11-06
-**最後新聞更新：** 2026-11-06
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 
-> **最新動態**（2026-11-06）
-> Anthropic 生物研究團隊 2026-11-04 發表首度解出原核生物 vault 顆粒 3D 結構（Claude 參與蛋白搜尋、DNA 設計、cryo-EM 處理），Benzinga 於 11-06 轉述；詳見下文與[官方頁](https://www.anthropic.com/news/investigating-vault-particles-with-claude)（查證 2026-11-21）。
+> **最新動態**（2026-12-04）
+> Claude Help Center release notes 新增段落：Claude Science（beta）現於 Claude 網頁版與桌面版內部開放存取，非僅原獨立桌面 app；存取路徑原文截斷未附（查證來源：[release notes](https://support.claude.com/en/articles/12138966-release-notes)，2026-12-04）。
 
 ---
 
 ## 現況
+
+**存取方式擴大（2026-12-04）：** Claude Help Center release notes 新增段落稱 Claude Science（beta）現「rolling out inside Claude, on the web and in the Claude desktop app」，不再侷限於原本的獨立桌面 app；存取路徑原文於此處截斷，完整範圍未附（查證來源：[release notes](https://support.claude.com/en/articles/12138966-release-notes)，2026-12-04）。
 
 **Claude 協助繪製神秘細胞結構**：Anthropic 生物研究團隊 2026-11-04 發表（官方頁「Investigating vault particles with Claude」），首度解出原核生物 vault 顆粒的 3D 結構（噬菌體蛋白 L05、96 份同蛋白、體積較哺乳類 vault 大約 25%）；Claude 負責蛋白搜尋、DNA 設計、cryo-EM 影像處理（RELION），並將純化由約三天縮至約 90 分鐘、34 小時內得初版模型；vault 生理功能仍未知。Benzinga 報導即此文。官方頁未使用「How scientists use Claude」標題，亦未提及 CRISPR，與 09-24 CRISPR 特徵酶系統無明示關聯（來源：[Investigating vault particles with Claude](https://www.anthropic.com/news/investigating-vault-particles-with-claude)，查證 2026-11-21）。
 
@@ -88,6 +90,7 @@ Claude Science 是 Anthropic 於 2026-07-01 發布的科學家專用 AI 工作�
 
 ## 參考來源
 
+- [Claude Help Center release notes](https://support.claude.com/en/articles/12138966-release-notes)（官方文件變更偵測，2026-12-04 查）
 - Google News / Benzinga："Anthropic Says Claude Helped Scientists Map a Mysterious Cell Structure"（2026-11-06，僅標題可用）
 - Google News / Anthropic："How scientists use Claude"（2026-11-05，3 個來源聚合，僅標題可用；官方 vault 頁未使用此標題，2026-11-21 查證）
 - [Anthropic Research: Claude designed protein binders against scorpion neurotoxins](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design)（2026-10-21，Hacker News 111 分，4 個來源）
@@ -121,6 +124,7 @@ Claude Science 是 Anthropic 於 2026-07-01 發布的科學家專用 AI 工作�
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-04 | Help Center release notes 新增段落：Claude Science（beta）rolling out 進 Claude 網頁版與桌面版內部，不再僅獨立 app；存取路徑原文截斷（[release notes](https://support.claude.com/en/articles/12138966-release-notes)）。 |
 | 2026-11-06 | **細胞結構報導**：Benzinga 轉述 Anthropic 2026-11-04 官方文章（vault 顆粒 3D 結構，見上文；[來源](https://www.anthropic.com/news/investigating-vault-particles-with-claude)，查證 2026-11-21） |
 | 2026-10-23 | 官方查證：產品頁標 beta；運算跑在本機／HPC／雲端 VM／Slurm／Modal，非動態調配的雲端運算（[來源](https://claude.com/product/claude-science)） |
 | 2026-10-21 | Anthropic 公布 Claude 自主設計可中和蠍毒神經毒素的蛋白質結合物；Citrini Research 測試 211 候選、篩出 17 個有效 binder，待實驗室驗證（HN 111 分，4 個來源） |
