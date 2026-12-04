@@ -522,18 +522,8 @@
   "preview": "Managed Agents：SDK 新增 Amazon Bedrock 支援：anthropic-sdk-typescript sdk-v1.16.0／anthropic-sdk-python v2.16.0 新增 Claude Managed Agents 於 Amazon Bedrock 的支援，另新增 stor",
   "sedimentedToday": [
     {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
       "id": "dario-amodei",
       "name": "Dario Amodei",
-      "pageType": "entity"
-    },
-    {
-      "id": "managed-agents",
-      "name": "Managed Agents",
       "pageType": "entity"
     },
     {
@@ -542,23 +532,8 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing-incidents",
-      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
-      "pageType": "entity"
-    },
-    {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
-      "pageType": "entity"
-    },
-    {
       "id": "ai-agent-safety-prompt-injection",
       "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
-      "pageType": "topic"
-    },
-    {
-      "id": "ai-agent-safety",
-      "name": "AI Agent 安全與可靠性",
       "pageType": "topic"
     },
     {
@@ -589,21 +564,6 @@
     {
       "id": "community-multi-agent",
       "name": "社群做法：多 agent 怎麼分工與協調",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-skills",
-      "name": "社群做法：Skills 怎麼寫",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals-customers",
-      "name": "定價、通路與客戶這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals-legal",
-      "name": "官司、監管與政府這則怎麼判",
       "pageType": "topic"
     },
     {

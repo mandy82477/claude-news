@@ -509,13 +509,7 @@
     }
   ],
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增已知問題／功能請求：tmux 內終端機渲染錯亂，疊字覆蓋先前輸出（#29937，30 則留言、72 個讚；🔌 組）、功能請求：skills 目錄支援子資料夾分層（#10238，55 則留言、168 個讚；🧠 組）、功能請求：把 Claude.ai 對話上下文",
-  "sedimentedToday": [
-    {
-      "id": "claude-personal-finance",
-      "name": "Claude Personal Finance",
-      "pageType": "entity"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-11-07",
     "summary": "",

@@ -458,18 +458,8 @@
       "pageType": "entity"
     },
     {
-      "id": "community-creative-tools",
-      "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
-      "pageType": "topic"
-    },
-    {
       "id": "community-guardrails",
       "name": "社群做法：規則強制、審查與安全",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-integrations",
-      "name": "社群做法：MCP、plugin 與外部工具整合",
       "pageType": "topic"
     },
     {

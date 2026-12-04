@@ -4,18 +4,18 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-02"
-last_news_update: "2026-12-02"
+last_updated: "2026-12-04"
+last_news_update: "2026-12-04"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/pricing"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 19
-attribution_count: 13
-attribution_last: "2026-12-02"
-top_source: "google-news"
+attribution_count: 14
+attribution_last: "2026-12-04"
+top_source: "github-issues"
 pending_count: 3
 pending_overdue: 1
 pending_next_review: "2026-12-14"

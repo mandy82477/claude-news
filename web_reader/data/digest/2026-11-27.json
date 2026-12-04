@@ -339,11 +339,6 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增已知問題：Sub-agent 回報檔案建立成功但實際未寫入（#4462，41 留言）；Office 365 外掛 macOS 裝完即消失（#111275，27 留言）。",
   "sedimentedToday": [
     {
-      "id": "boris-cherny",
-      "name": "Boris Cherny",
-      "pageType": "entity"
-    },
-    {
       "id": "cat-wu",
       "name": "Cat Wu",
       "pageType": "entity"

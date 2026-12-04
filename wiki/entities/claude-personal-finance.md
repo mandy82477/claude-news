@@ -8,21 +8,21 @@ last_updated: "2026-12-04"
 last_news_update: "2026-12-04"
 status_main: "beta"
 matrix_role: "功能"
-days_since_news: 26
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 26
-inbound_links: 2
-attribution_count: 6
-attribution_last: "2026-11-07"
+days_since_news_subtree: 0
+inbound_links: 3
+attribution_count: 7
+attribution_last: "2026-12-04"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "休眠"
+signal: "孤島"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Personal Finance

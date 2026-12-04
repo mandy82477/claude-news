@@ -470,11 +470,6 @@
   "preview": "程式開發實戰手冊：Help Center release notes 新增「Change the model, effort, and thinking settings」段；本頁「2a 官方的 session 經營建議」同步補上連結與摘要。",
   "sedimentedToday": [
     {
-      "id": "claude-science",
-      "name": "Claude Science",
-      "pageType": "entity"
-    },
-    {
       "id": "michael-burry",
       "name": "Michael Burry",
       "pageType": "entity"
