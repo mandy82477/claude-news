@@ -34,17 +34,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** Claude Code 設計理念與工程實務最主要的公開發言來源
 **首次出現：** 2026-04-23（事後報告發布）
-**最後更新：** 2026-11-27
-**最後新聞更新：** 2026-11-27
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 
-> **最新動態**（2026-11-27）
-> 36Kr 刊出對「Claude Code 核心負責人」的專訪，談 vibe coding 接下來走向；受訪者姓名未見報導，是否為本人尚未釐清（懸置標記見下）。
+> **最新動態**（2026-12-04）
+> BigGo Finance 報導稱一位「Claude Code 開發負責人」投書主張 AI agent 天花板取決於交派任務者的雄心；具名身分未載，候選為本人（標記見下）。
 
 > 🔎 **查無官方**（標 2026-10-26｜查 Boris Cherny、eu.36kr.com、正式辭職｜複 2026-12-14）｜**辭職傳聞**（2026-11-14 查證）：Google News／eu.36kr.com 標題稱「Claude Code 創作者正式辭職」；anthropic.com 新聞室與本人公開發文均未見離職說法，不作為已確認事實，本頁維持「現任」。
 
 ---
 
 ## 現況
+
+**2026-12-04**，BigGo Finance 轉載報導稱一位「Claude Code 開發負責人」投書主張 AI agent 能力的天花板取決於交派任務者的雄心（僅標題可用，具名身分未載，標記見下）。
+
+❓ **待查證**（標 2026-12-04｜查 Ambition of the Delegator、Ceiling on AI Agents｜複 2026-12-18）｜**投書者身分未載**（2026-12-04 報導）：BigGo Finance 報導稱一位「Claude Code 開發負責人」投書主張 AI agent 能力天花板取決於交派任務者的雄心；具名身分未見報導，候選為本人（現任 Head of Claude Code），待具名來源出現再收斂歸屬。
 
 **2026-11-27**，Google News 轉載 36Kr 報導稱其刊出對「Claude Code 核心負責人」的專訪，談 vibe coding 接下來走向；受訪者具體姓名未見報導，候選含本人與已轉任 OpenAI 的 [[entities/cat-wu|Cat Wu]]，標記見下。此前最近一次公開發言為 10-09 CTech 報導其提示工程心法——清楚說出需求、交給 AI 自行判斷，延續 10-07 Business Insider／Times of India「視 Claude 為同事」主張；技巧細節均未載，僅標題可用。
 
@@ -197,6 +201,7 @@ Boris Cherny 的公開言論呈現兩種截然不同的社群反應：
 
 ## 歷史記錄
 
+- 2026-12-04：❓ **待查證**（標 2026-12-04｜查 Ceiling on AI Agents、Ambition of the Delegator｜複 2026-12-18）｜BigGo Finance 稱「Claude Code 開發負責人」投書：agent 能力上限取決於指派者的野心；具名未載（Google News／BigGo Finance）
 - 2026-11-27：❓ **待查證**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-11）｜36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來；候選含本人與 [[entities/cat-wu|Cat Wu]]（Google News／36Kr，2026-11-27）
 - 2026-11-08：TechRadar 報導 Anthropic 工程師主張 AI 寫程式仍須人類負責、過度依賴流失技能；2026-11-14 經搜尋摘要確認發言人為 [[entities/addy-osmani]]，與本頁人物無關（TechRadar，2026-11-07）
 - 2026-10-26：🔎 **查無官方**（標 2026-10-26｜查 Boris Cherny、eu.36kr.com、正式辭職｜複 2026-12-14）｜**創作者辭職標題**：eu.36kr.com 標題稱創作者正式辭職；單一來源，官方與本人未見說法（Google News / eu.36kr.com，2026-10-26）
