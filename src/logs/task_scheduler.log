@@ -1798,3 +1798,4 @@ ABORTED: pipeline lock held by cloud@vm
 [cloud daily-news-pipeline-cloud STARTED 2026-12-03T22:07:38Z]
 ABORTED: news/2026-12-03.md 已由本日第二班（17 UTC）產出並推送
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-03T22:09:30Z] TARGET_DATE=2026-12-03 reason=digest_already_exists: news/2026-12-03.md 已由本日第二班（17 UTC，16:19:42 起跑、17:37:20 完成）產出並推送，Step 0b 冪等閘中止，此為本日第三班（22 UTC，當日最後一班）
+[cloud watchdog-push STARTED 2026-12-04T01:31:54Z]
