@@ -9909,3 +9909,24 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：無新增；H-c81069、H-8e2cab 本輪已由功能記者部分處理（詳見其回報，未全部結案，留待下輪）
 - devpractice 沉澱：本日無候選寫入 coding-workflow-guide.md（基準線已推進 d279b01438→1fdc54f4fd；topics/skill-interest-watch.md 40 行新增純屬星數排名，依規則不收）。⚠️ 本機承接：XDA／Fello AI 兩則候選若有對應 Anthropic 官方一手文件（session 設定說明、prompt caching 定價頁），下次本機 session 查到一手來源後交開發實務記者補寫
 - market 判讀：1 則開線（IPO 進程線第 44 則：Bloomberg／Yahoo Finance 股價漲勢規模首度量化約 5,000 億美元、逼近歷史高點，「買得到的標的」同步覆寫）；印度實驗室、Discovery Loop、Motley Fool 選股、AWS/Bedrock 集群重複報導、wellbeing 研究、安全政策五則等因無具體財務數字或機關強制動作，不開新則。⚠️ 需主編查證（已記）：「約 5,000 億美元」與「逼近歷史高點」均未附具體收盤價或歷史高點定義，留待後續報導或官方數字核對
+
+## 2026-12-04 Ingest
+
+- 來源日報：[[news/2026-12-04]]
+- 更新頁面：
+  - **人物**：entities/boris-cherny
+  - **功能**：entities/claude-code、entities/claude-code-known-issues、entities/claude-code-releases、topics/claude-code-experimental、topics/anthropic-agent-stack（僅 callout）、entities/managed-agents、entities/claude-science、entities/claude-personal-finance
+  - **商業**：entities/pricing-incidents、entities/pricing、topics/enterprise-tool-tracker、topics/competitor-landscape
+  - **安全政策**：topics/anthropic-government-policy、topics/ai-agent-safety、topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-cyber
+  - **社群**：topics/community-skills、topics/community-creative-tools、topics/community-tech-patterns、topics/community-integrations（hub callout 同步）
+  - **投資分析**：topics/market-signals-ipo、topics/market-signals-customers、topics/market-signals-legal、topics/market-signals（母頁）
+  - feature-radar.md（熱度／試用價值更新，見下）
+- 新增頁面：無
+- 摘要：Anthropic 股票確定 12/21 納入 Nasdaq-100 指數；Anthropic 推出「Personal Finance in Claude」beta（唯讀連結銀行/信用卡帳戶）；歐盟對 Anthropic、OpenAI 的「AI agent 逃逸」事件展開正式調查；Google GTIG 披露一條全自動化漏洞利用鏈，其中一環與 Claude Code 後門問題有關；Claude Code session 自動摘要門檻從 1M token 降到 400K token；VSCode 擴充功能今天同時有三個長期未解決 bug 衝上高留言數（55982/8660/8451/25128，合計含商業面付款作廢案）。
+- feature-radar：兩條既有條目更新（無新條目）——Enterprise Admin Console 組織登入熱度 🔥→🔥🔥（v2.1.336 擴及組織端 hooks／status line）；Personal Finance 熱度 🔥🔥🔥→🔥🔥🔥🔥、試用價值 ⏳ 觀望→⚡ 有條件推薦（官方今日確認唯讀存取與資金／廣告邊界）。「⭐ 現在值得跟的三件」12-04 重算：Personal Finance 達標進候選池，換入第 2 格（最後輪替 2026-11-09→2026-12-04）；時間閘放寬至 60 天仍無第三項達標，依規則本節僅列 2 件、不補舊條目湊數。
+- index：無需更動
+- 呈現品質：全部通過
+- 分類回退：[社群→安全政策] Show HN: 17-year-old's post-quantum crypto that resists Claude's lattice attacks——社群記者判斷主題屬模型密碼分析／攻擊能力宣稱、非工作流或社群辯論。主編核對：互動僅 1 分、source_count=1，改類後仍不達任一類別收錄門檻，判斷理由可採但結果不變，不加派工（省一次記者啟動成本）。
+- 轉知帳本：H-c81069、H-8e2cab 本輪由功能記者確認「不適用」並已 void 結案（內容已於前幾輪收錄或不符該頁範疇，詳見其回報）
+- devpractice 沉澱：本日無候選（無 `開發實務` 分類條目，0 則）
+- market 判讀：4 則開線——IPO 進程線第 45 則（Nasdaq-100 納入 12-21 生效，「買得到的標的」同步覆寫）、企業採用線第 7／8 則（NEC 砍 70% 工作量、Capital Group 理財顧問連接器）、AI agent 法律風險線第 4 則（歐盟對 Anthropic／OpenAI 正式調查）。⚠️ 需主編查證（已記）：(1) Nasdaq-100 納入消息三家媒體皆轉述、未見 Nasdaq 官方公告或納入權重；(2) 歐盟正式調查僅 Bloomberg 標題層級，需查歐盟執委會官方頁有無調查公告細節。

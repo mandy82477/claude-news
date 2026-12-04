@@ -30,20 +30,21 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-09-05
-**最後更新：** 2026-12-03
-**最後新聞更新：** 2026-12-03
+**最後更新：** 2026-12-04
+**最後新聞更新：** 2026-12-04
 **蒐集邊界：** 本頁只讀本庫日報——也就是以 Anthropic 為中心的消息面（官方公告、企業合作、融資與定價、社群實測）。因此三件事會漏：與 Anthropic 無關的產業消息不在範圍；利空型消息（財測下修、客戶流失）的覆蓋明顯弱於利多；沒有籌碼面與技術面資料。消息本身也慢一天——本庫抓料到日報有約一天延遲，盤中即時反應追不上。
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-03）
-> - **Bloomberg／Yahoo Finance：漲勢規模首度量化約 5,000 億美元，股價稱逼近歷史高點**：5,000 億美元為 Bloomberg 單方估算，具體收盤價與歷史高點定義仍未見標出（見 [[topics/market-signals-ipo]]）。
+> **最新判讀**（2026-12-04）
+> - **Nasdaq／Yahoo Finance／Benzinga：Anthropic 確定於 12-21 納入 Nasdaq-100 指數**：被動基金買盤規模未知（見 [[topics/market-signals-ipo]]）。
+> - **FF News：Capital Group 推出 AI 連接器，讓理財顧問用 Claude 存取公司資料**：資產管理業新垂直首次曝光（見 [[topics/market-signals-customers]]）。
+> - **BigGo Finance：日本 NEC 將用 Claude Code 全面改造系統，目標砍工作量 70%**：計算基準未見報導（見 [[topics/market-signals-customers]]）。
+> - **Bloomberg：歐盟對 Anthropic、OpenAI 展開正式調查，追查「AI agent 逃逸」事件**：監管光譜首次出現歐盟機關（見 [[topics/market-signals-legal]]）。
 >
-> 前一輪（2026-12-02）：
-> - **Anthropic 官方：抗量子加密突破涉及 NIST 標準，自願延後下一代模型開發至少六週**：CIRG 密碼學社群同日公開初步評估（見 [[topics/market-signals-legal]]）。
-> - **Reuters／CNBC：股價擺脫賣壓、「超越」11-27 首度收復，交易員押注再漲**：比較基準未寫清楚，具體收盤價未見報導（見 [[topics/market-signals-ipo]]）。
-> - **官方文件：Bedrock 上 Managed Agents 改由 AWS 依 session 計費**：計費邏輯交給 AWS，實際費率未揭露（見 [[topics/market-signals-customers]]）。
+> 前一輪（2026-12-03）：
+> - **Bloomberg／Yahoo Finance：漲勢規模首度量化約 5,000 億美元，股價稱逼近歷史高點**：5,000 億美元為 Bloomberg 單方估算（見 [[topics/market-signals-ipo]]）。
 
 ---
 
@@ -63,7 +64,7 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 
 | 標的 | 跟 Anthropic 的關係 | 相關判讀（所在子頁見「近期判讀」表） | 現在方向 | 下一個催化劑 |
 |---|---|---|---|---|
-| Anthropic（NASDAQ: ANT） | 本體，2026-11-19 以每股 $83 定價掛牌 Nasdaq，11-20 官方確認結算完成、發行量增至 1,127,000,000 股（超額配售權全數行使） | IPO 進程線 ▸ 第 32～44 則 | 📈 正面，12-03 Bloomberg 估這波漲勢約 5,000 億美元、Yahoo Finance 稱逼近歷史高點，但具體收盤價與歷史高點定義仍未標出，見細節 | 股價能否連續多個交易日維持在 $83 之上；標普／穆迪／惠譽是否正式給出評等；具體收盤價與歷史高點定義是否被標出以確認漲勢真實幅度 |
+| Anthropic（NASDAQ: ANT） | 本體，2026-11-19 以每股 $83 定價掛牌 Nasdaq，11-20 官方確認結算完成、發行量增至 1,127,000,000 股（超額配售權全數行使） | IPO 進程線 ▸ 第 32～45 則 | 📈 正面，12-04 三家財經媒體確認 12-21 將納入 Nasdaq-100 指數；12-03 漲勢規模估約 5,000 億美元，具體收盤價仍未標出，見細節 | 12-21 納入生效當天量能是否可驗證放大；標普／穆迪／惠譽是否正式給出評等；具體收盤價與歷史高點定義是否被標出 |
 | Salesforce（NYSE: CRM） | 合作夥伴，「Claudeforce」深度整合進 CRM | 08-26 Claudeforce 一則 | 📈 正面，動到全年營收預測 | 下一份季報是否拆分 Claudeforce 貢獻 |
 | Alphabet（NASDAQ: GOOGL） | Anthropic 的投資人，IPO 後約與 Amazon 合計持股近 30%（Google 自身比例未單獨列出）；亦為 09-19 反壟斷合謀訴訟被告之一 | IPO 線、反壟斷訴訟、客戶集中度、Gemini 4 競品定價、雲端承諾、11-13 AI軍備競賽凍結訴訟、11-18 雲端夥伴持股揭露、11-19 Gemini 4 Neon 定價對標共十則被點到 | ⚖️ 兩面，11-18 持股比例首度揭露但未單獨列出 Google 份額，部分來自低換股價可轉換票面 | 可轉換票面具體條款與 Google 自身持股比例是否單獨揭露；8,950 億美元總額與先前口徑關係是否釐清；Gemini 4 Neon 的定價與編碼能力宣稱是否經社群獨立複現 |
 | Reddit（NYSE: RDDT） | 原告，對 Anthropic 提起資料爬取／授權訴訟，聯邦法官裁定大部分可續行 | 09-19 Reddit 資料訴訟一則 | ⚖️ 兩面 | 具體裁定理由與被駁回部分披露；雙方是否進入和解談判 |
@@ -93,7 +94,7 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 
 其他具名採用 Claude 的上市公司（ICON、Globant、Rubrik 等）的採用事實在 [[topics/enterprise-tool-tracker]]，目前都沒有帶金額的消息，本頁未判讀。
 
-**細節（ANT 列）**：11-19 官方公告定價每股 $83、980,000,000 股，較 11-10 的 $70～78 區間與 825,000,000 股雙雙擴大，今日起於 Nasdaq 掛牌；掛牌首日開盤約 $110，市值版本在 1.2～2 兆美元間分歧，收盤價尚無統一數字，見 [[topics/market-signals-ipo#💰 掛牌首日：開盤約 $110，市值版本在 1.2～2 兆美元間分歧，社群稱已跌至約 $97（2026-11-19）]]。11-20 官方確認結算完成、發行量增至 1,127,000,000 股、毛額約 935 億美元、其中約 916 億美元歸 Anthropic（扣承銷費用前），見 [[topics/market-signals-ipo#💰 官方：IPO 結算完成，發行量增至 1,127,000,000 股、毛額約 935 億美元、其中約 916 億美元歸 Anthropic（扣承銷費用前）（2026-11-20）]]；同日股價重挫逾 11%、拖累那斯達克與大盤，見 [[topics/market-signals-ipo#💰 掛牌次日股價重挫逾 11%，那斯達克抹平全年漲幅、S&P 500／道瓊一度進入修正區間（2026-11-20）]]；11-21 WSJ／Hacker News 將跌幅定量為 AI 板塊市值蒸發 4 兆美元、Nvidia 同步重挫，見 [[topics/market-signals-ipo#💰 WSJ／Hacker News：掛牌後跌幅定量為 AI 板塊市值蒸發達 4 兆美元，Nvidia 同步重挫（2026-11-21）]]；同日 Reuters 另揭露承銷商曾平倉避險倉位以穩定股價，操作規模未載，見 [[topics/market-signals-ipo#💰 Reuters：Anthropic IPO 承銷商曾平倉一筆避險倉位以穩定 ANT 股價（2026-11-21）]]；11-24 股價首度跌破 $83 發行價，CNBC 稱當日重挫 8%、Reuters 估計市值蒸發近 2,000 億美元，見 [[topics/market-signals-ipo#💰 CNBC／Reuters：股價首度跌破 $83 發行價，CNBC 稱當日重挫 8%、Reuters 估計市值蒸發近 2,000 億美元（2026-11-24）]]；11-25 股價續探底至約 $74、較掛牌首日高點跌 33%，見 [[topics/market-signals-ipo#💰 Reuters／Forbes：股價續探底至約 $74，較首日高點跌 33%（2026-11-25）]]；同日 Forbes 揭露創辦人 Dario／Daniela Amodei 合計出售 5.61 億美元股票，見 [[topics/market-signals-ipo#💰 Forbes：Dario Amodei 與妹妹 Daniela 合計在 IPO 期間出售價值 5.61 億美元股票（2026-11-25）]]；11-26 股價單日上漲，但連續第二個交易日收在 $83 發行價之下，見 [[topics/market-signals-ipo#💰 Yahoo Finance：股價今日上漲，但連續第二個交易日收在 $83 發行價之下（2026-11-26）]]；11-27 股價收復 $83 發行價，各家估單日漲幅 7～11%，TradingKey 給出 $94 目標價預測，見 [[topics/market-signals-ipo#💰 Coinpaper／Forbes／IBD：股價收復 $83 發行價，各家估單日漲幅 7～11%（2026-11-27）]]；12-02 Reuters／CNBC 稱股價已擺脫賣壓並「超越」發行價、交易員押注再漲，但比較基準（發行價 $83 或掛牌開盤價 $110）未寫清楚，見 [[topics/market-signals-ipo#💰 Reuters／CNBC：股價擺脫上市後賣壓，「超越」11-27 的首度收復，交易員押注再漲（2026-12-02）]]；12-03 Bloomberg／Yahoo Finance 稱漲勢規模約 5,000 億美元、股價逼近歷史高點，具體收盤價與歷史高點定義仍未見標出，見 [[topics/market-signals-ipo#💰 Bloomberg／Yahoo Finance：漲勢規模首度量化約 5,000 億美元，股價稱逼近歷史高點（2026-12-03）]]。
+**細節（ANT 列）**：11-19 官方公告定價每股 $83、980,000,000 股，較 11-10 的 $70～78 區間與 825,000,000 股雙雙擴大，今日起於 Nasdaq 掛牌；掛牌首日開盤約 $110，市值版本在 1.2～2 兆美元間分歧，收盤價尚無統一數字，見 [[topics/market-signals-ipo#💰 掛牌首日：開盤約 $110，市值版本在 1.2～2 兆美元間分歧，社群稱已跌至約 $97（2026-11-19）]]。11-20 官方確認結算完成、發行量增至 1,127,000,000 股、毛額約 935 億美元、其中約 916 億美元歸 Anthropic（扣承銷費用前），見 [[topics/market-signals-ipo#💰 官方：IPO 結算完成，發行量增至 1,127,000,000 股、毛額約 935 億美元、其中約 916 億美元歸 Anthropic（扣承銷費用前）（2026-11-20）]]；同日股價重挫逾 11%、拖累那斯達克與大盤，見 [[topics/market-signals-ipo#💰 掛牌次日股價重挫逾 11%，那斯達克抹平全年漲幅、S&P 500／道瓊一度進入修正區間（2026-11-20）]]；11-21 WSJ／Hacker News 將跌幅定量為 AI 板塊市值蒸發 4 兆美元、Nvidia 同步重挫，見 [[topics/market-signals-ipo#💰 WSJ／Hacker News：掛牌後跌幅定量為 AI 板塊市值蒸發達 4 兆美元，Nvidia 同步重挫（2026-11-21）]]；同日 Reuters 另揭露承銷商曾平倉避險倉位以穩定股價，操作規模未載，見 [[topics/market-signals-ipo#💰 Reuters：Anthropic IPO 承銷商曾平倉一筆避險倉位以穩定 ANT 股價（2026-11-21）]]；11-24 股價首度跌破 $83 發行價，CNBC 稱當日重挫 8%、Reuters 估計市值蒸發近 2,000 億美元，見 [[topics/market-signals-ipo#💰 CNBC／Reuters：股價首度跌破 $83 發行價，CNBC 稱當日重挫 8%、Reuters 估計市值蒸發近 2,000 億美元（2026-11-24）]]；11-25 股價續探底至約 $74、較掛牌首日高點跌 33%，見 [[topics/market-signals-ipo#💰 Reuters／Forbes：股價續探底至約 $74，較首日高點跌 33%（2026-11-25）]]；同日 Forbes 揭露創辦人 Dario／Daniela Amodei 合計出售 5.61 億美元股票，見 [[topics/market-signals-ipo#💰 Forbes：Dario Amodei 與妹妹 Daniela 合計在 IPO 期間出售價值 5.61 億美元股票（2026-11-25）]]；11-26 股價單日上漲，但連續第二個交易日收在 $83 發行價之下，見 [[topics/market-signals-ipo#💰 Yahoo Finance：股價今日上漲，但連續第二個交易日收在 $83 發行價之下（2026-11-26）]]；11-27 股價收復 $83 發行價，各家估單日漲幅 7～11%，TradingKey 給出 $94 目標價預測，見 [[topics/market-signals-ipo#💰 Coinpaper／Forbes／IBD：股價收復 $83 發行價，各家估單日漲幅 7～11%（2026-11-27）]]；12-02 Reuters／CNBC 稱股價已擺脫賣壓並「超越」發行價、交易員押注再漲，但比較基準（發行價 $83 或掛牌開盤價 $110）未寫清楚，見 [[topics/market-signals-ipo#💰 Reuters／CNBC：股價擺脫上市後賣壓，「超越」11-27 的首度收復，交易員押注再漲（2026-12-02）]]；12-03 Bloomberg／Yahoo Finance 稱漲勢規模約 5,000 億美元、股價逼近歷史高點，具體收盤價與歷史高點定義仍未見標出，見 [[topics/market-signals-ipo#💰 Bloomberg／Yahoo Finance：漲勢規模首度量化約 5,000 億美元，股價稱逼近歷史高點（2026-12-03）]]；12-04 Nasdaq／Yahoo Finance／Benzinga 三家財經媒體確認將於 12-21 納入 Nasdaq-100 指數，官方納入權重與被動買盤規模均未見揭露，見 [[topics/market-signals-ipo#💰 Nasdaq／Yahoo Finance／Benzinga：Anthropic 確定於 12-21 納入 Nasdaq-100 指數（2026-12-04）]]。
 
 **細節（Amazon／Google 列）**：11-18 TechCrunch 披露申報文件細節，稱 IPO 後 Amazon 約持股 14.7%、與 Google 合計近 30%，部分來自換股價僅 $2.09～5.05 的可轉換票面，條款與 Google 單獨比例未見報導；11-19 GeekWire 另算出 Amazon 原 180 億美元投資掛牌後帳面市值衝上逾 2,000 億美元，見 [[topics/market-signals-ipo#💰 掛牌首日：開盤約 $110，市值版本在 1.2～2 兆美元間分歧，社群稱已跌至約 $97（2026-11-19）]]。
 
@@ -109,10 +110,10 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 
 | 你想知道 | 去哪頁 | 最新一則 |
 |---|---|---|
-| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-03 Bloomberg／Yahoo Finance：漲勢規模首度量化約 5,000 億美元，股價稱逼近歷史高點 |
-| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-02 Anthropic 官方：抗量子加密重大發現涉及 NIST 標準，同時自願延後下一代模型開發至少六週 |
+| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-04 Nasdaq／Yahoo Finance／Benzinga：確定於 12-21 納入 Nasdaq-100 指數 |
+| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-04 Bloomberg：歐盟對 Anthropic、OpenAI 展開正式調查，追查「AI agent 逃逸」事件 |
 | 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 11-25 官方：Messages API 改寫為 Rust，CPU 消耗降 70% |
-| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-02 官方文件：Bedrock 上的 Managed Agents 改由 AWS 依 session 計費 |
+| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-04 FF News：Capital Group 推出 AI 連接器，讓理財顧問用 Claude 存取公司資料 |
 | 學過哪些課、未上市的消息線各走到哪 | [[topics/market-lessons]] | 每週更新 |
 
 每則五段：**一眼**（正負、誰有感、硬度、線）／**為什麼這樣判**（新資訊在哪、動到哪個數字）／**下一個催化劑**／**你的選項**／**一課**。有關聯的前一則在「為什麼這樣判」裡順手提；各則的「一課」彙整成課程表在 [[topics/market-lessons]]。
