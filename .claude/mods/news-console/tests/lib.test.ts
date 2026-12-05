@@ -1,6 +1,6 @@
 import { expect, test } from 'claude-code/testing'
 import {
-  classifyShift, explainPullFailure, foreignHits, freshness, gitStageCalls, latestDigest, parseAheadBehind,
+  blockerOwners, classifyShift, explainPullFailure, foreignHits, parsePullFailure, freshness, gitStageCalls, latestDigest, parseAheadBehind,
   parsePorcelain, relTo, syncSummary, underSpec,
 } from '../hooks/lib.ts'
 
@@ -19,10 +19,42 @@ test('a diverged clone gets no ff-only button, and pull errors say why', async (
   expect(diverged.text).toContain('分岔')
   // 2026-10-04 實際的 stderr：第一行是 hint，不是原因
   expect(explainPullFailure('hint: Diverging branches can\'t be fast-forwarded\nfatal: Not possible to fast-forward, aborting.'))
-    .toBe('本機有未推的 commit，和遠端分岔了，ff-only 拉不了')
+    .toBe('本機有未推的 commit，和遠端分岔了，ff-only 拉不了，請 Claude 合併')
   expect(explainPullFailure('error: Your local changes to the following files would be overwritten by merge:\n\tsrc/gathered_items.json'))
     .toContain('未 commit')
   expect(explainPullFailure('hint: something\nfatal: unable to access remote')).toBe('fatal: unable to access remote')
+  expect(diverged.text).not.toContain('請請')
+})
+
+// 以下 stderr 皆為 2026-12-05 以 git 2.x 實際重現的輸出
+const LOCAL = 'error: Your local changes to the following files would be overwritten by merge:\n' +
+  '\tweb_reader/assets/app.js\n\tweb_reader/assets/design.css\n\twiki/index.md\n' +
+  'Please commit your changes or stash them before you merge.\nAborting'
+const UNTRACKED = 'error: The following untracked working tree files would be overwritten by merge:\n' +
+  '\tnew.txt\nPlease move or remove them before you merge.\nAborting'
+const LOCKED = "error: Unable to create 'C:/x/repo/.git/index.lock': File exists.\n\n" +
+  'Another git process seems to be running in this repository, e.g.'
+
+test('pull failures name the blocking files and who owns them', async () => {
+  expect(parsePullFailure(LOCAL)).toEqual({
+    kind: 'local', files: ['web_reader/assets/app.js', 'web_reader/assets/design.css', 'wiki/index.md'],
+  })
+  // untracked 的訊息同樣含「would be overwritten by merge」，曾被誤判成未 commit 的檔
+  expect(parsePullFailure(UNTRACKED)).toEqual({ kind: 'untracked', files: ['new.txt'] })
+  expect(explainPullFailure(UNTRACKED)).toContain('未追蹤')
+  expect(explainPullFailure(LOCKED)).toContain('index.lock')
+  expect(explainPullFailure(LOCKED)).not.toContain('C:/x/repo')
+
+  const noOwners = explainPullFailure(LOCAL)
+  expect(noOwners).toContain('web_reader/assets/app.js、web_reader/assets/design.css 等 3 個')
+  expect(noOwners).toContain('先 commit 或捨棄')
+
+  const foreign = new Map([['other', new Set(['web_reader/assets/app.js', 'web_reader/assets/design.css'])]])
+  const withOwners = explainPullFailure(LOCAL, { mine: new Set(['wiki/index.md']), foreign })
+  expect(withOwners).toContain('2 個屬另 1 個進行中的 session')
+  expect(withOwners).toContain('1 個是本 session 改的')
+  expect(withOwners).toContain('獨立 worktree')
+  expect(blockerOwners(['a', 'b'], new Set(), new Map())).toEqual({ own: 0, theirs: 0, sessions: 0, orphan: 2 })
 })
 
 test('designed aborts stay quiet', async () => {

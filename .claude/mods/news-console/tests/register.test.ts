@@ -3,7 +3,7 @@ import { expect, mock, test } from 'claude-code/testing'
 const ROOT = '/work/claude-news'
 
 // 一個假的 git：依 argv 回答，讓測試決定落後幾筆、髒檔有哪些
-function fakeGit(state: { behind: number; ahead?: number; dirty: string[]; staged?: string[]; log?: string }) {
+function fakeGit(state: { behind: number; ahead?: number; dirty: string[]; staged?: string[]; log?: string; pullErr?: string }) {
   return ($: any, e: any) => {
     const a = e.argv.slice(1).join(' ')
     const out = (stdout: string) => ({ value: { exitCode: 0, stdout, stderr: '' } })
@@ -15,12 +15,16 @@ function fakeGit(state: { behind: number; ahead?: number; dirty: string[]; stage
     if (a.startsWith('branch -r')) return out('')
     if (a.startsWith('status')) return out(state.dirty.map((p) => ' M ' + p).join('\n'))
     if (a.startsWith('diff --cached')) return out((state.staged ?? []).join('\n'))
-    if (a.startsWith('pull')) return out('')
+    if (a.startsWith('pull')) {
+      return state.pullErr ? { value: { exitCode: 1, stdout: '', stderr: state.pullErr } } : out('')
+    }
     return out('')
   }
 }
 
 const statusLines: unknown[] = []
+const toasts: string[] = []
+const logs: string[] = []
 
 function stubCommon(on: any, saved: Map<string, unknown>, inTree = true) {
   on('session.start', () => ({ cwd: ROOT }))
@@ -38,12 +42,18 @@ function stubCommon(on: any, saved: Map<string, unknown>, inTree = true) {
     return { value: undefined }
   })
   on('store.keys', () => ({ value: [...saved.keys()] }))
-  on('ui.toast', () => ({ value: undefined }))
+  on('ui.toast', ($: any, e: any) => {
+    toasts.push(e.text)
+    return { value: undefined }
+  })
   on('ui.status', ($: any, e: any) => {
     statusLines.push(e.text)
     return { value: undefined }
   })
-  on('ui.log', () => ({ value: undefined }))
+  on('ui.log', ($: any, e: any) => {
+    logs.push(e.text)
+    return { value: undefined }
+  })
   on('tool.call', () => ({ result: 'ok' }))
 }
 
@@ -70,6 +80,31 @@ test('behind origin: band with pull button, and one context line for Claude', as
 
   const sent: any = await $.prompt.submit({ text: 'wiki 裡 X 怎麼說' })
   expect(String(sent.context)).toMatch(/落後 origin\/master 54 筆/)
+})
+
+test('a blocked pull says which files and whose they are', async ($, on) => {
+  const now = Date.UTC(2026, 9, 3, 9)
+  const clock = mock.clock(on, { now })
+  const saved = new Map<string, unknown>([
+    ['alive:other', now - 60_000],
+    ['p:other:web_reader/assets/app.js', 1],
+  ])
+  stubCommon(on, saved)
+  on('process.run', fakeGit({
+    behind: 3, dirty: ['web_reader/assets/app.js'],
+    pullErr: 'error: Your local changes to the following files would be overwritten by merge:\n' +
+      '\tweb_reader/assets/app.js\nPlease commit your changes or stash them before you merge.\nAborting',
+  }))
+  on('ui.render', () => ({ type: 'Text', props: {}, children: ['engine'] }))
+
+  await $.session.start({ surface: 'desktop', isInteractive: true, cwd: ROOT })
+  await clock.advance(2000)
+  const ui = await $.ui.mount(BAND)
+  await ui.press({ key: 'pull' })
+  expect(toasts.at(-1)).toContain('web_reader/assets/app.js')
+  expect(toasts.at(-1)).toContain('1 個屬另 1 個進行中的 session')
+  expect(toasts.at(-1)).toContain('獨立 worktree')
+  expect(logs.some((l) => l.startsWith('拉取（ff-only）失敗'))).toBe(true)
 })
 
 test('synced: band draws nothing of its own', async ($, on) => {

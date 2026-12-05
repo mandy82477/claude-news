@@ -8,7 +8,7 @@
 
 import {
   classifyShift, explainPullFailure, foreignHits, freshness, gitStageCalls, isWikiPage, latestDigest,
-  LIVE_MS, parseAheadBehind, parsePorcelain, relTo, syncSummary, underSpec,
+  LIVE_MS, parseAheadBehind, parsePorcelain, parsePullFailure, relTo, syncSummary, underSpec,
 } from './lib.ts'
 
 type Sync = {
@@ -179,7 +179,21 @@ export function register(on: any) {
               $.ui.invalidate('ui.render')
               const r = await git($, ['pull', '--ff-only', '--quiet'], 120_000)
               pulling = false
-              $.ui.toast(r.exitCode === 0 ? '已拉取到最新' : '拉取失敗：' + explainPullFailure(r.stderr || String(r.exitCode)))
+              if (r.exitCode === 0) {
+                $.ui.toast('已拉取到最新')
+              } else {
+                let owners
+                try {
+                  owners = { mine: await touchedOf($, sessionId), foreign: await liveForeign($) }
+                } catch {
+                  owners = undefined // 歸屬查不到就只講原因
+                }
+                const why = explainPullFailure(r.stderr || String(r.exitCode), owners)
+                $.ui.toast('拉取失敗：' + why)
+                // toast 會消失；完整檔單留在 transcript，事後查得到當時卡在哪
+                const files = parsePullFailure(r.stderr || '').files
+                $.ui.log('拉取（ff-only）失敗：' + why + (files.length > 2 ? '｜全部：' + files.join(' ') : ''))
+              }
               await checkOrigin($)
             },
           }),

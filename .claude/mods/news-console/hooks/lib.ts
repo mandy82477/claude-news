@@ -18,23 +18,69 @@ export function parseAheadBehind(stdout: string): { ahead: number; behind: numbe
 export function syncSummary(ahead: number, behind: number): { text: string; canFastForward: boolean } {
   if (behind > 0 && ahead > 0) {
     return {
-      text: `本機與 origin 分岔：遠端多 ${behind} 筆、本機有 ${ahead} 筆未推。ff-only 拉不了，請請 Claude 合併`,
+      text: `本機與 origin 分岔：遠端多 ${behind} 筆、本機有 ${ahead} 筆未推。ff-only 拉不了，請 Claude 合併`,
       canFastForward: false,
     }
   }
   return { text: `本機落後 origin ${behind} 筆`, canFastForward: behind > 0 }
 }
 
-/** git pull 失敗時，從 stderr 挑出真正的原因並翻成一句人話（git 第一行常是 hint，不是原因） */
-export function explainPullFailure(stderr: string): string {
-  if (/would be overwritten by merge|Your local changes/i.test(stderr)) {
-    return '工作樹有未 commit 的檔和遠端改到同一批，先 commit 或捨棄那些檔'
+/** git pull 擋下的原因分類與被點名的檔（stderr 裡 tab 縮排的那幾行）。 */
+export type PullBlock = { kind: 'local' | 'untracked' | 'diverged' | 'locked' | 'other'; files: string[] }
+
+export function parsePullFailure(stderr: string): PullBlock {
+  const files = stderr.split('\n').filter((l) => /^\t\S/.test(l)).map((l) => l.trim())
+  // untracked 要先判：它的訊息同樣含「would be overwritten by merge」
+  if (/untracked working tree files would be/i.test(stderr)) return { kind: 'untracked', files }
+  if (/would be overwritten by merge|Your local changes/i.test(stderr)) return { kind: 'local', files }
+  if (/Not possible to fast-forward|divergent|Diverging/i.test(stderr)) return { kind: 'diverged', files: [] }
+  if (/index\.lock'?: File exists/i.test(stderr)) return { kind: 'locked', files: [] }
+  return { kind: 'other', files: [] }
+}
+
+/** 擋路的檔歸誰：本 session、別的進行中 session、或無主（多半是已結束 session 的遺留）。 */
+export function blockerOwners(files: string[], mine: Set<string>, foreign: Map<string, Set<string>>) {
+  let own = 0, theirs = 0
+  const sessions = new Set<string>()
+  for (const p of files) {
+    if (mine.has(p)) { own++; continue }
+    let hit = false
+    for (const [sid, paths] of foreign) if (paths.has(p)) { hit = true; sessions.add(sid) }
+    if (hit) theirs++
   }
-  if (/Not possible to fast-forward|divergent|Diverging/i.test(stderr)) {
-    return '本機有未推的 commit，和遠端分岔了，ff-only 拉不了'
+  return { own, theirs, sessions: sessions.size, orphan: files.length - own - theirs }
+}
+
+/**
+ * git pull 失敗時，從 stderr 挑出真正的原因並翻成一句人話（git 第一行常是 hint，不是原因）。
+ * owners 給了就說擋路的檔歸誰、該等誰——主樹常有別的 session 的半成品，「先 commit」不一定是你能做的事。
+ */
+export function explainPullFailure(
+  stderr: string,
+  owners?: { mine: Set<string>; foreign: Map<string, Set<string>> },
+): string {
+  const b = parsePullFailure(stderr)
+  const sample = b.files.slice(0, 2).join('、') + (b.files.length > 2 ? ` 等 ${b.files.length} 個` : '')
+  const who = owners && b.files.length ? blockerOwners(b.files, owners.mine, owners.foreign) : null
+  const whoText = who
+    ? '（' + [
+        who.theirs && `${who.theirs} 個屬另 ${who.sessions} 個進行中的 session`,
+        who.own && `${who.own} 個是本 session 改的`,
+        who.orphan && `${who.orphan} 個無主`,
+      ].filter(Boolean).join('、') + '）'
+    : ''
+  const advice = who?.theirs
+    ? '等那個 session commit 後再拉，或請 Claude 在獨立 worktree 合併'
+    : null
+  if (b.kind === 'untracked') {
+    return `未追蹤的檔和遠端新增的檔同名：${sample}${whoText}。` + (advice ?? '確認不要後移走或刪掉再拉')
   }
-  if (/untracked working tree files would be/i.test(stderr)) {
-    return '有未追蹤的檔和遠端新增的檔同名'
+  if (b.kind === 'local') {
+    return `工作樹有未 commit 的檔和遠端改到同一批：${sample}${whoText}。` + (advice ?? '先 commit 或捨棄那些檔再拉')
+  }
+  if (b.kind === 'diverged') return '本機有未推的 commit，和遠端分岔了，ff-only 拉不了，請 Claude 合併'
+  if (b.kind === 'locked') {
+    return '另一個 git 指令正在跑（.git/index.lock 存在），稍後再按；一直如此代表有 git 程序當掉，關掉它或刪掉該檔'
   }
   const line = stderr.split('\n').map((l) => l.trim()).find((l) => /^(fatal|error):/.test(l))
   return line ?? (stderr.split('\n').map((l) => l.trim()).find(Boolean) || '原因不明')
