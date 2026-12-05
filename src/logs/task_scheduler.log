@@ -1826,3 +1826,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-05T03:20:06Z] 1 A 段 1–5＋5a＋5b 已完成，下一步 5c
 [cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-05T03:39:02Z] 2 A 段＋B 段 5a–5o 全部完成（5c 清零 89 筆），下一步 C 段 6a–6l
 [週六 2026/12/05 03:58:01.00] Weekly lint OK - 修 24 頁（5c 清零 89 筆、5h 結算 15 列、5i 退 1 補 1＋未歸類 3 則分派、5a 降溫 11 條）、47 項本機承接、1 項需使用者端設定（Reddit 憑證）；測試全綠、build OK（斷鏈 WARN 25／錨點 WARN 0）、渲染層驗收 3 頁通過、push 單次
+[cloud daily-news-pipeline-cloud STARTED 2026-12-05T12:07:35Z]
