@@ -1827,3 +1827,9 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-05T03:39:02Z] 2 A 段＋B 段 5a–5o 全部完成（5c 清零 89 筆），下一步 C 段 6a–6l
 [週六 2026/12/05 03:58:01.00] Weekly lint OK - 修 24 頁（5c 清零 89 筆、5h 結算 15 列、5i 退 1 補 1＋未歸類 3 則分派、5a 降溫 11 條）、47 項本機承接、1 項需使用者端設定（Reddit 憑證）；測試全綠、build OK（斷鏈 WARN 25／錨點 WARN 0）、渲染層驗收 3 頁通過、push 單次
 [cloud daily-news-pipeline-cloud STARTED 2026-12-05T12:07:35Z]
+[週六 2026/12/05 12:08:30.99] === Agent pipeline start (2026-12-05) ===
+[週六 2026/12/05 12:08:30.99] Step 0 昨日缺跑檢查 OK（news/2026-12-04.md 存在，無缺失）
+[週六 2026/12/05 12:08:30.99] Step 0b 冪等閘 OK（news/2026-12-05.md 不存在，正常繼續）
+[週六 2026/12/05 12:08:30.99] Step 1a 新聞抓取 SKIPPED（雲端由 GitHub Actions 負責抓料）；src/gathered_archive/2026-12-05.json 尚未產出，cp 失敗
+[週六 2026/12/05 12:08:30.99] ABORTED: gathered_items.json date=2026-12-04 items=59，非目標日期的新鮮資料
+[週六 2026/12/05 12:08:30.99] === Pipeline complete (agent) ===
