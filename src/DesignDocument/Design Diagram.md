@@ -61,7 +61,7 @@ gate_web_build.py 代跑測試：已登記缺口放行；
 
 ```mermaid
 flowchart TD
-    GHA["① GitHub Actions —— .github/workflows/daily-gather.yml\n10:23 UTC / 18:23 台北（實測延遲可達 +4h）· 網路無限制 · 免 API\npython -m news_aggregator.main --gather-only\n→ archive_gathered.py → skill_interest_snapshot.py（興趣榜，continue-on-error）"]
+    GHA["① GitHub Actions —— .github/workflows/daily-gather.yml\n03:23 UTC / 11:23 台北（實測延遲中位 +7.1h、最大 +13.1h）· 網路無限制 · 免 API\npython -m news_aggregator.main --gather-only\n→ archive_gathered.py → skill_interest_snapshot.py（興趣榜，continue-on-error）"]
     GHA --> COMMIT["commit 回 master（指名路徑）\ngathered_items.json + gathered_archive + seen_urls.json\n+ emitted_items.json（未確認條目）+ 兩個 *_state.json\n+ source_funnel.jsonl + discovery_queue_history.csv\n+ repo_star_history.csv + wiki/topics/skill-interest-watch.md"]
 
     COMMIT -->|資料到了就做，沒到留給下一班| CLOUD

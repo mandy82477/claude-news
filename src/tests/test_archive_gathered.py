@@ -32,7 +32,7 @@ class TestArchive(unittest.TestCase):
     def test_same_day_regather_after_digest_does_not_overwrite(self):
         """日報已產出、副本已存在：同日較晚的抓料不得覆寫——副本是那天分類帳的原料，
         覆寫後 check_classification_log 對該日永遠對不上（2026-09-26 本機提早跑完、
-        GitHub Actions 10:23 UTC 再抓即此情境）。"""
+        GitHub Actions 03:23 UTC 再抓即此情境）。"""
         with TemporaryDirectory() as d:
             src, out, news = self._setup(d)
             self.assertIsNone(archive(src, out, news))

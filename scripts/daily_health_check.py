@@ -175,7 +175,7 @@ def check(target: date, repo: Path = REPO_ROOT, now: datetime | None = None) -> 
     d = target.isoformat()
     # 讀按日分檔的 archive，不讀單槽的 gathered_items.json。
     # 單槽檔會被下一班抓料覆寫：本檢查查的是**前一個 UTC 日**（01:00 執行），
-    # 而看門狗自己若被 GitHub 排程延遲 ≥ 9.4 小時就會跑在 10:23 的抓料之後，
+    # 而看門狗自己若被 GitHub 排程延遲 ≥ 2.4 小時就會跑在 03:23 的抓料之後，
     # 此時單槽檔已前進到 D+1，健康的 D 會被判成抓料缺件——而看門狗延遲正是
     # 本系統踩過的事故本身。archive 按日分檔、已進 git，不受覆寫影響。
     archive = repo / "src" / "gathered_archive" / f"{d}.json"

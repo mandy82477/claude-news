@@ -28,13 +28,16 @@ REPO_ROOT = Path(__file__).resolve().parent.parent.parent      # repo 根
 WORKFLOW = REPO_ROOT / ".github" / "workflows" / "daily-gather.yml"
 TRIGGER = REPO_ROOT / "docs" / "cloud-runbooks" / "triggers" / "daily-news-pipeline-cloud.json"
 
-# GitHub 排程延遲的實測最大值（2026-08-28，+11.2h）。最後一班必須涵蓋它。
-# 這個數字要調小，必須先有一段時間的實測支撐——調小它等於把賭注押得更近。
-OBSERVED_MAX_DELAY_H = 11.2
+# GitHub 排程延遲的實測最大值（2026-11-30，+13.1h；前一個紀錄 2026-08-28 +11.2h）。
+# 最後一班必須涵蓋它。這個數字要調小，必須先有一段時間的實測支撐——調小它等於把
+# 賭注押得更近。（整班延到隔日的情形另見 12-01，那種延遲任何時刻都蓋不住，不列入。）
+OBSERVED_MAX_DELAY_H = 13.1
 
-# 常態派工延遲（2026-08 連續 11 天觀測：+29 到 +42 分鐘）。第一班要排在它之後，
+# 常態派工延遲＝實測中位數（2026-10-05～12-04 共 60 次 schedule：+2.3～+13.1h，
+# 中位 +7.1h）。2026-08 曾量到 +29～+42 分鐘並以 0.75h 釘在這裡，兩個月後已不成立——
+# 照舊值排出的第一班天天空跑。抓料落地時刻＝cron＋這個值；第一班要排在它之後，
 # 否則常態日的第一班必然空跑，等於白費一班。
-NORMAL_DISPATCH_DELAY_H = 0.75
+NORMAL_DISPATCH_DELAY_H = 7.1
 
 # 常態日容許的空等時間：抓料落地到第一班之間。使用者 2026-08-29 明確要求「送達不能
 # 再被空等推遲」，這條就是那個要求的機械版本。
@@ -116,12 +119,12 @@ class TestRetryWindowCoversTheVariance(unittest.TestCase):
         self.assertGreater(len(self.attempts), 1, "只剩一班就是退回單班大緩衝")
 
     def test_the_first_attempt_does_not_idle(self):
-        """第一班與抓料的間隔就是常態日的空等時間，它不該比班距上限還大。"""
-        idle = self.attempts[0] - self.gather
+        """常態日料落地（抓料＋中位延遲）到第一班的間隔就是空等時間，不該超過上限。"""
+        idle = self.attempts[0] - (self.gather + NORMAL_DISPATCH_DELAY_H)
         self.assertLessEqual(
             idle, MAX_NORMAL_IDLE_H,
-            f"抓料 {self.gather:.2f}h、第一班 {self.attempts[0]:.2f}h，"
-            f"常態日空等 {idle:.2f}h 超過上限 {MAX_NORMAL_IDLE_H}h")
+            f"抓料 {self.gather:.2f}h（落地約 +{NORMAL_DISPATCH_DELAY_H}h）、"
+            f"第一班 {self.attempts[0]:.2f}h，常態日空等 {idle:.2f}h 超過上限 {MAX_NORMAL_IDLE_H}h")
 
     def test_the_first_attempt_is_after_the_normal_dispatch_delay(self):
         """第一班早於常態派工延遲的話，常態日它必然空跑，等於少一班。"""

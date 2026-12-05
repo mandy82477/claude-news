@@ -99,7 +99,7 @@ def archive(gathered: Path = GATHERED, archive_dir: Path = ARCHIVE_DIR,
     archive_dir.mkdir(parents=True, exist_ok=True)
     target = archive_dir / f"{stamp}.json"
     # 當天日報已產出、副本也已存在時，不覆寫：副本是「那天日報與分類帳的原料」，
-    # 之後同日再抓（本機提早跑完後 GitHub Actions 10:23 UTC 再跑、或 watchdog 重跑）
+    # 之後同日再抓（本機提早跑完後 GitHub Actions 03:23 UTC 再跑、或 watchdog 重跑）
     # 拿到的是不同視窗、已去掉 emitted-cache 的另一批條目，覆寫會讓
     # data/classification-log.jsonl 對該日永遠對不上帳（check_classification_log 紅）。
     # 這批較晚的條目沒進 emitted-cache，會在次日的抓料視窗再被看見，不會遺失。
