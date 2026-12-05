@@ -439,11 +439,6 @@
       "pageType": "entity"
     },
     {
-      "id": "simon-willison",
-      "name": "Simon Willison",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-research-results",
       "name": "Claude 原創科研成果與驗證狀態",
       "pageType": "topic"

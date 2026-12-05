@@ -4,17 +4,17 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-11-26"
-last_news_update: "2026-11-26"
+last_updated: "2026-12-05"
+last_news_update: "2026-11-30"
 status_main: "active"
-days_since_news: 8
+days_since_news: 5
 parent: null
 children: "['entities/simon-willison-archive']"
 page_role: "hub"
-days_since_news_subtree: 8
+days_since_news_subtree: 5
 inbound_links: 5
-attribution_count: 5
-attribution_last: "2026-11-26"
+attribution_count: 6
+attribution_last: "2026-11-30"
 top_source: "blog"
 pending_count: 0
 pending_overdue: 0

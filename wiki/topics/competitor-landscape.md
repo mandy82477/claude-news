@@ -3,21 +3,21 @@ page: "topics/competitor-landscape"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-04"
+last_updated: "2026-12-05"
 last_news_update: "2026-12-04"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 82
-attribution_count: 350
+attribution_count: 356
 attribution_last: "2026-12-04"
 top_source: "blog"
 pending_count: 10
-pending_overdue: 0
-pending_next_review: "2026-12-05"
+pending_overdue: 2
+pending_next_review: "2026-12-06"
 pending_signalled: 2
 staleness_exempt: null
 signal: "健康"

@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-11-28"
 last_news_update: "2026-11-26"
 status_main: "ongoing"
-days_since_news: 8
+days_since_news: 9
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 8
+days_since_news_subtree: 9
 inbound_links: 7
 attribution_count: 18
 attribution_last: "2026-11-26"

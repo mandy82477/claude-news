@@ -4,24 +4,24 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-11-22"
-last_news_update: "2026-11-12"
+last_updated: "2026-12-05"
+last_news_update: "2026-11-30"
 status_main: "active"
-days_since_news: 22
+days_since_news: 5
 parent: "entities/pricing"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 22
+days_since_news_subtree: 5
 inbound_links: 6
-attribution_count: 9
-attribution_last: "2026-11-12"
+attribution_count: 11
+attribution_last: "2026-11-30"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "休眠"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Anthropic 計費沿革：價格、方案與促銷怎麼變過來

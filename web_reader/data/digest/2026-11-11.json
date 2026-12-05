@@ -460,11 +460,6 @@
       "id": "claude-design",
       "name": "Claude Design",
       "pageType": "entity"
-    },
-    {
-      "id": "model-comparison",
-      "name": "Claude 模型選型對照",
-      "pageType": "topic"
     }
   ],
   "reader": {

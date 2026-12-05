@@ -6,12 +6,12 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-03"
 last_news_update: "2026-12-03"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 14
+days_since_news_subtree: 2
+inbound_links: 15
 attribution_count: 5
 attribution_last: "2026-12-03"
 top_source: "google-news"
