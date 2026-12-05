@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-12-04
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
@@ -81,6 +81,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **v2.1.334** | 2026-12-01 | `/model` 新增搜尋框（清單逾 25 個模型時出現），可比對名稱與 model ID，按 ↓ 鍵或輸入字母/數字篩選；另有異動但原文截斷（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)）|
 | **anthropic-sdk-typescript sdk-v1.16.0** | 2026-12-01 | Managed Agents 新增 Amazon Bedrock 支援；新增 `storage_not_ready` 錯誤碼與 `maxConcurrentCalls`（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0)）|
 | **anthropic-sdk-python v2.16.0** | 2026-12-01 | 同步 TS SDK：Managed Agents 新增 Amazon Bedrock 支援、`storage_not_ready` 錯誤碼、`max_concurrent_calls`（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0)）|
+| **v2.1.333** | 2026-11-30 | `/code-review` 新增 REVIEW.md 支援：本機審查依倉庫預設分支根目錄的 REVIEW.md 進行；新增讓 Claude 停止單一執行中 agent 的能力（官方原文截斷）（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)）|
+| **anthropic-sdk-python v2.15.0** | 2026-11-30 | Features：Admin API 新增 `api_key_requester_unconfirmed`、`user_profile_cleared` 與成本報表大小限制相關錯誤碼（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0)）|
+| **anthropic-sdk-typescript vertex-sdk-v1.1.4** | 2026-11-30 | Bug fix：`AnthropicVertex['beta']` 型別移除 `organization`，讀取會丟 `AnthropicError`，明確拒絕在 Vertex 上用 Admin API（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4)）|
 | **v2.1.332** | 2026-11-25 | 新增從 MCP 伺服器讀取技能（beta），`/` 選單顯示為 `server:skill`；新增 `PreSkillShellCommand` hook 事件，可擋下技能內的 shell 指令（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)）|
 | **anthropic-sdk-typescript sdk-v1.14.0** | 2026-11-24 | Features：新增 Google Cloud 專案與使用者檔案的 Google 受管資料控管；新增合規審查案例（compliance review cases）支援（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.14.0)）|
 | **anthropic-sdk-python v2.14.0** | 2026-11-24 | 同步 TypeScript SDK：Google Cloud 專案與使用者檔案的 Google 受管資料控管、合規審查案例支援（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0)）|
@@ -247,6 +250,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-12-03 | **v2.1.336**：Enterprise Admin Console 組織設定新增套用 hooks 與 status line，旗標增 12，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-03 | **v2.1.335**：新增 `claude mcp add --web`（終端機加 MCP 連接器，付費方案）；Tab 自動完成。旗標增3消1，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-01 | **v2.1.334**：`/model` 新增搜尋框。旗標增 8，見 [[topics/claude-code-experimental]]。SDK 新增 Bedrock 支援，見 [[entities/managed-agents]]。 |
+| 2026-11-30 | **v2.1.333**：`/code-review` 支援 REVIEW.md；可停止單一執行中 agent；旗標增 13（[[topics/claude-code-experimental]]）。 |
 | 2026-11-25 | **v2.1.332**：MCP 伺服器技能（beta）＋ `PreSkillShellCommand` hook；SDK 同步更新。旗標增 6，見 [[topics/claude-code-experimental]]。 |
 | 2026-11-23 | **v2.1.331**：Code Mode 擴及 Bedrock／GCP／Foundry／AWS；SSO 增 `oidc.groups_jsonpath`，見 [[topics/claude-code-experimental]]。 |
 | 2026-11-21 | **v2.1.330**：新增登入 Enterprise Admin Console 組織支援。旗標增10，見 [[topics/claude-code-experimental]]。 |

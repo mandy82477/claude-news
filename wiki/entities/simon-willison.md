@@ -35,8 +35,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 評論媒體
 **為何追蹤：** 多位 Anthropic 人士發言原文經他部落格逐字轉引，並做模型首日實測
 **首次出現：** 2026-05-20
-**最後更新：** 2026-11-26
-**最後新聞更新：** 2026-11-26
+**最後更新：** 2026-12-05
+**最後新聞更新：** 2026-11-30
 **蒐集邊界：** 本站只收錄他與 Claude／Anthropic 生態相關的公開發言——部落格對其他人聲明的轉引、模型實測心得、AI agent 資安事件的具名轉載。不收錄他的個人生活，也不收錄他在 Claude／Anthropic 之外的其他技術工作（如 Datasette、SQLite 相關獨立專案）。
 
 > **本站引用最多的第一手觀點來源**（2026-09-13 建頁）
@@ -45,7 +45,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > **Sonnet 5.5 首日實測**（2026-09-28）
 > 發布當日依例以鵜鶘測試，「max」思考強度下圖示輸出異常；**他稱與 Opus 5.5 那次同一個 bug，但那次的具體症狀本庫未見記載，故不引為對照**。完整發布資訊見 [[entities/sonnet-5-5]]。
 
-> **近日轉引**（2026-11-26）
+> **近日動態**（2026-11-30）
+> - 11-30 自製〈Week Progress〉小工具，把週期進度換算成百分比，對照 Claude Code 回報的訂閱額度用量（72%，週一 14:30）
 > - 11-26 轉引 Jack Despain Zhou 談 AI（含 Claude）造成的「去個體化」現象（僅摘要）
 > - 11-25 轉引 Scott Aaronson 談 LLM 對數學研究的影響（僅摘要）
 
@@ -92,6 +93,7 @@ Simon Willison 是獨立開發者與部落客（simonwillison.net），本身極
 
 ## 參考來源
 
+- [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)（2026-11-30，自製週進度對照額度小工具）
 - [Quoting Jack Despain Zhou](https://simonwillison.net/2026/Nov/26/jack-despain-zhou/)（2026-11-26，轉引談 AI 去個體化現象）
 - [Quoting Scott Aaronson](https://simonwillison.net/2026/Nov/25/scott-aaronson/)（2026-11-25，轉引談 LLM 對數學研究的影響）
 - [My obituary for programming](https://simonwillison.net/2026/Oct/19/my-obituary-for-programming/)（2026-10-19，轉引 Jeremy Scheff）
@@ -105,6 +107,7 @@ Simon Willison 是獨立開發者與部落客（simonwillison.net），本身極
 
 ### 2026-11
 
+- 2026-11-30：部落格〈Week Progress〉介紹自製小工具：其 Anthropic 訂閱額度每週三 11:00 重置，而 Claude Code 以百分比回報用量，他用此工具把「本週已過幾成」視覺化，與額度對照（當時週一 14:30、已用 72%）；僅開頭片段可用（來源：Blog／Simon Willison）
 - 2026-11-26：Link blog〈Spitting in the Face of Glaude〉轉引 Jack Despain Zhou，談 AI（含 Claude）造成大眾媒介內容「去個體化」的現象；僅開頭片段可用，餘未載（來源：Blog／Simon Willison）
 - 2026-11-25：轉引 Scott Aaronson 部落格文章，談 LLM 對數學研究／複雜度理論的影響；僅開頭片段可用，餘未載（來源：Blog／Simon Willison）
 

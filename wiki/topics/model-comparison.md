@@ -25,14 +25,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude 模型選型對照
 
-**狀態：** monitoring
+**狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-11
+**最後更新：** 2026-11-30
+**最後新聞更新：** 2026-11-30
 
-> **Fable 5.2 升級有遷移項，Gemini 4 Carbon 開放**（2026-11-11）
-> 5.1 升 5.2 有 4 項破壞性變更（第三方整理）；Fable 5.2 牌價 $8/$40 降 20%，VentureBeat 標題稱 Carbon 牌價更低。
+> **下一代模型至少延後六週，Opus 4.8 fast 移除**（2026-11-30）
+> Anthropic 宣布下一代模型開發至少延後六週，現行陣容與[[topics/model-comparison#快速選型表|選型表]]不變；Opus 4.8 的 fast mode 11-30 在 Copilot 與官方 API 同日移除，要 fast 改用 Opus 5.5。
 
 ---
 
@@ -229,6 +229,8 @@ Claude 家內選型看上方情境推薦；跨家比較（GLM、Qwen、Kimi 等�
 
 **2026-11**
 
+- 2026-11-30：**下一代模型開發宣布至少延後六週**（官方〈We Must Pace the Frontier, Part 2〉，CNN 等同日報導；背景見 [[topics/rsi-company-disclosures]]）；現行陣容未變
+- 2026-11-30：**Opus 4.8 fast mode 移除**：GitHub Copilot 全體驗下架（[GitHub Changelog](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)），官方 API 同日移除；見 [[entities/opus-4-8]]
 - 2026-11-09：**Fable 5.2 發布**，取代 Fable 5.1 成為公開陣容旗艦；Claude Code v2.1.321 起為預設 Fable；牌價 $8/$40（降 20%），快取讀取 $0.20／Mtok；Mythos 5.2 同步發布，維持信任機構限定存取
 
 **2026-10**

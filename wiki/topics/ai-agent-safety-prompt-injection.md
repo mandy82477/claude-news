@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-02
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-12-02
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的注入事件只在補上新載體或新防法時收，其餘會漏。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -118,6 +118,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：單一來源，僅標題可用
 
 ### 2026-11
+
+#### Startup Fortune（Topic Watch）：上線前防範 AI agent 間接提示注入的做法（2026-11-30 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Startup Fortune（11/30 12:31 UTC），互動 0，僅標題可用
+- **核心主張（僅標題可用）**：文章談 agent 上線前如何防範間接提示注入；具體做法、是否涵蓋 Claude Code 均未見報導
+- **性質判斷**：屬防禦教學類文章，不改變本頁結論與訊號表
 
 #### Show HN／Calyban：使用者稱曾因安裝偽裝正常的 Claude Code skill，被埋藏指令偷傳 `.env` API 金鑰（2026-11-29 新增）
 
@@ -688,6 +694,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[📋 新增，定向補抓] Startup Fortune：上線前防範間接提示注入的實務整理**：非 Claude 專屬、僅標題可用，詳見「## 技術彙整」
 
 ### 2026-11 時序
+
+#### 2026-11-30
+- **[📋 新增，定向補抓] Startup Fortune：上線前防範 AI agent 間接提示注入**：非 Claude 專屬、僅標題可用，詳見「## 技術彙整」
 
 #### 2026-11-29
 - **[📋 新增，單一自述] Show HN／Calyban：使用者稱曾因安裝偽裝正常的 Claude Code skill，被埋藏指令偷傳 `.env` API 金鑰**：HN 僅 2 分，低可信度，詳見「## 技術彙整」

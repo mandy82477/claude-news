@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-12-04
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -69,9 +69,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 關鍵基礎設施業者 | Cyber Mission 的 CIDP | 11 家創始夥伴起步，其他業者可填表登記意願 |
 | 開源專案維護者 | Cyber Mission 的 OSS Scanner | 免費、自願加入；報告由模型產生、未經人工審查 |
 | 生醫專業人士 | LSVP（Beta） | 標準用途放寬科學任務分類器；高風險用途加購、限單一專案 |
+| 美國公部門資安團隊 | CVP，可在 AWS GovCloud（US）經 Bedrock 用 Mythos 5.2 | 帳號擁有者或管理員代團隊申請，另有額外資格要求、不保證通過；可跑 ITAR 管制工作負載 |
 | 要監看憑證外洩與攻擊性能力開發的企業 | Enterprise Frontier Safeguards | 本身免費、雲端儲存另計，今秋分階段推出 |
 
-- 出處：[CVP](https://www.anthropic.com/news/cyber-verification-program)（10-06）、[Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)（10-08），皆 2026-10-30 查證；LSVP（09-18）、EFS（09-01）見下方技術彙整與時序。
+- 出處：[CVP](https://www.anthropic.com/news/cyber-verification-program)（10-06）、[Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)（10-08），皆 2026-10-30 查證；公部門列出自[官方文章](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)（11-30），2026-12-05 查證；LSVP（09-18）、EFS（09-01）見下方技術彙整與時序。
 - CVP 成效是官方自述：Glasswing 夥伴 04–07 月至少 129,000 個已驗證漏洞，Anthropic 自掃開源 04–10 月另 5,500 個；CyScenarioBench 上 Defense 擋下 46/50。
 
 ## 模型網攻能力與防護
@@ -82,6 +83,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-02：新增 11-30 兩列（密碼學能力、UEFI 韌體漏洞）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（10-08 CrowdStrike 南韓銀行、10-07 CyberXero）；事實的家已確認——10-08 在本頁技術彙整「CrowdStrike：疑似中國背景駭客藉 Claude AI agent 竊取南韓銀行資料」節（2026-10-08 新增）、10-07 在本頁技術彙整「CyberSecurityNews：攻擊組織 CyberXero...」節（2026-10-07 新增），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 10-15，距今 48 天）%%
 %% 2026-12-03：新增 12-03 三列（PQC 聯合聲明、logic bug 方法論、Bloomberg 濫用說法）使本表達 28 列逾 25 上限，依本頁第 3 條移出 3 最舊列（10-08 CVP 開放醫院申請、10-08 Dark Reading 放寬護欄、10-08 Haiku 5.5 抗注入）；事實的家已確認——醫院申請在本頁技術彙整「Healthcare IT News」節（2026-10-08 新增）、放寬護欄與官方 CVP 擴大公告同源，在本頁技術彙整「Anthropic 官方推出擴大版 CVP」節（2026-10-07 新增）、Haiku 5.5 抗注入數字完整脈絡在姊妹頁 [[topics/ai-agent-safety-prompt-injection]]，皆非僅住本表。CIDP 列（10-08）因日期並列但非本輪最舊三者，留表。無列逾 90 天（移出後最舊留存列 10-08 CIDP，距今 56 天）%%
 %% 2026-12-04：新增 12-04 一列（Rust 編譯器繞過）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-08 Cyber Mission／CIDP）；事實的家已確認——CIDP 在本頁技術彙整「Anthropic 推出「Cyber Mission」長期資安計畫」節（2026-10-09 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-15 Bank of America，距今 50 天）%%
+%% 2026-12-05（補跑 11-30）：新增 11-30 防護列（GovCloud）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-15 Bank of America）；該列內容原只住本表，已先寫進 2026-10-15 時序條目再移。無列逾 90 天（移出後最舊留存列 10-19，距今 47 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
@@ -89,6 +91,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 12-03 | 防護 | 8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 同日稱「不要忽視」 | 官方部落格＋HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進；Willison 轉載 Prince 發言 |
 | 12-03 | 能力 | Anthropic 研究團隊發表在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論 | 官方研究＋HN／Google News（3 個來源，13 分），僅標題與摘要層級可用 |
 | 12-03 | 濫用 | Bloomberg：有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法 | Bloomberg（3 個來源跟進），僅標題可用，第三方說法，官方未證實 |
+| 11-30 | 防護 | Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦 | 官方一手（claude.com），日報摘要層級；HN 132 分；TipRanks 另稱 Mythos 協助找出 129,000 個漏洞（僅標題） |
 | 11-30 | 能力 | Anthropic 稱找到可破解 NIST 推動 PQC 標準 ML-KEM／ML-DSA 的多項式量子演算法；CIRG 獨立密碼學社群同日發表初步評估，確認研究屬實 | 官方部落格＋CIRG 聲明（HN 803 分）；Guardian／Reuters／CNBC／BBC／CBS／Euronews／LA Times／Bloomberg／DW 等十餘家媒體同日跟進，正式論文全文未見發布 |
 | 11-30 | 能力 | Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot | 官方一手（〈Finding and fixing an 18-year-old vulnerability in server firmware〉）；The Hacker News 12-01 跟進，僅標題可用 |
 | 11-26 | 測試 | Malwarebytes／The New Stack：逾 1,700 個陷阱測試 Claude 代理沙盒逃脫傾向，結果好壞兼具；dev.to 補充「徹底執行」「權威身分」等措辭提高逃脫機率 | 3 來源跟進（Malwarebytes／The New Stack 僅標題，dev.to 8 讚具體機制），續接 11-24 WIRED 蜜罐報導 |
@@ -109,7 +112,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 10-21 | 防護 | Anthropic 官方研究文章說明用 Claude 分析降低程式碼攻擊面，HN 105 分／71 則留言 | 官方一手＋HN；具體方法論與量化成效數字未見全文，僅標題可用 |
 | 10-21 | 濫用 | 朝日新聞：AI 相關網路攻擊所用伺服器上發現 Claude Code 蹤跡 | Google News／朝日新聞；僅標題可用，攻擊鏈細節未載 |
 | 10-19 | 摩擦 | GitHub #84352 留言數持續攀升至 201 則、👍29，本日互動數最高的開發者回報 | Issue 一手回報；官方仍未公開回應或修復時程 |
-| 10-15 | 防護 | Bank of America 雇用 1000 名約聘人員，修補 Mythos 掃出的軟體漏洞 | CNBC 單一來源；Hacker News 討論 35 分，對是否為 Jevons paradox 案例意見兩極，另稱 Mythos 後續在新修補裡又找到新漏洞 |
 ---
 
 ## 技術彙整
@@ -157,6 +159,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **無立即威脅**：CNBC 稱官方說法為現行系統無立即威脅；CoinDesk 稱研究者澄清 Bitcoin、Ethereum 不受影響
 - **論文狀態**：正式論文全文未見發布；Scott Aaronson 部落格稱標題已流出（HN 558 分），經他人用 Gemini／Fable 猜出原文
 - **誤傳澄清**：Fortune 稱 Elon Musk 轉傳「AI 實驗室破解網路銀行加密」的謠言屬誤讀，研究對象為 PQC 標準非銀行現行加密
+- **預告期**：11-29 HN 有 MIT 密碼學工作坊「Understanding the Anthropic results」座談（291 分），Yahoo Tech 報工程師含糊貼文引發恐慌（僅標題）；11-30 Guardian、Reuters 先報 Anthropic 將公布
+- **CIRG 聲明細節**：CIRG 稱 11-16 收到 Anthropic 提前分享的一批格密碼數學結果；成果涉及結構化 module lattice（數項 NIST 後量子標準的基礎）與非結構化格兩類；歡迎前沿 AI 實驗室做此類研究，前提是負責任揭露
+- **口徑分歧（兩面並存）**：NPR 稱「理論上的破解方式」；WSJ 稱 AI 在 PQC 標準中找到「裂縫」；WIRED 稱 Anthropic 大概沒有攻破加密、但可能構成後量子威脅（皆僅標題）；HN 留言引述 Scott Aaronson 等人稱除非做密碼系統否則不算大事（轉述）；另有留言推論標準委員會為縮小金鑰選了較弱版本、新攻擊針對該版本（留言者推論，非官方說明）
 - **性質判斷**：屬官方密碼學攻擊能力研究，與 10-27、10-22 既有能力系列同類，惟本次鎖定密碼學標準本身而非軟體實作漏洞；延後下一代模型開發六週與 Amodei「速限」構想屬公司端決策，見 [[topics/rsi-company-disclosures#技術彙整]]
 - **可信度評估**：官方一手＋CIRG 獨立社群聲明＋十餘家主流媒體同日報導，訊號強度高；CIRG 稱僅初步評估，正式論文與最終技術結論均未定
 - ❓ **待查證**（標 2026-11-30｜查 lattice cryptography、ML-KEM｜複 2026-12-14）｜**正式論文與 CIRG 完整技術評估**：CIRG 僅發表初步評估，正式論文未見發布，對 ML-KEM／ML-DSA 的最終結論、是否需要 NIST 修訂標準均未見官方給出時程
@@ -170,6 +175,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-11-30｜查 UEFI、Secure Boot｜複 2026-12-14）｜**漏洞細節與修補範圍**：官方部落格與 The Hacker News 均止於標題層級，受影響廠商、CVE 編號與修補時程未見報導
 
 ### 2026-11
+
+#### Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）使用 Mythos 5.2、Opus 5.5、Sonnet 5.5（2026-11-30 新增）
+
+- **揭露來源**：claude.com 官方文章〈Claude Mythos 5.2 in AWS GovCloud〉經 HN Repo Bridge（11/30 23:28 UTC，HN 132 分）；Google News／TipRanks（11/30 16:37 UTC）同日另有報導，僅標題可用；官方原文本輪未讀，以下為日報摘要層級
+- **核心主張**：通過驗證的美國公部門資安團隊，可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦；官方稱這是 Mythos 首次進 GovCloud，也是首個讓核可客戶用 Mythos 處理受 ITAR 規範工作負載的區域
+- **申請方式**：公部門機構的帳號擁有者與管理員，透過 Cyber Verification Program 為資安團隊申請
+- **TipRanks 的說法**：標題稱政府取得 Mythos 的管道擴大、Mythos 協助找出 129,000 個漏洞；數字與官方 10-06 自述 Glasswing 夥伴「至少 129,000 個已驗證漏洞」相同，兩處是否同口徑未載
+- **性質判斷**：屬防守方放行計畫（CVP）擴到公部門雲端；Opus 5.5、Sonnet 5.5 在 GovCloud 的授權 10-05 已見，本則新增的是 Mythos 與 ITAR 工作負載；政府面見 [[topics/anthropic-government-policy#攻防紀錄]] 11-30 條
+- **可信度評估**：官方一手，可信度高；條件細節（驗證門檻、ITAR 範圍、可用模型限制）只有摘要層級，「防守方能申請什麼」表尚未加列，需官方頁查證後再改
+- ❓ **待查證**（標 2026-12-05｜查 GovCloud、ITAR｜複 2026-12-19）｜**公部門 CVP 的驗證條件與 ITAR 範圍**：僅官方文章摘要層級可用，驗證門檻、可用模型限制與是否與 CVP 三層對應均未見報導
 
 #### 官方主動測量代理逃逸：蜜罐、Siren、1,700 個陷阱（系列，2026-11-24～11-26 新增）
 
@@ -658,6 +673,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[📋 新增，單一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：官方未證實，詳見「## 技術彙整」
 
 #### 2026-11-30
+- **[🛠️ 新增，官方一手] Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦**：Mythos 首度進 GovCloud，詳見「## 技術彙整」
 - **[🔴 新增，官方一手＋CIRG 確認] Anthropic 稱找到破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 發表初步評估**：CNBC／CoinDesk 稱對現行系統與 Bitcoin／Ethereum 無立即威脅，正式論文未見發布，詳見「## 技術彙整」
 - **[🛠️ 新增，官方一手] Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot**：詳見「## 技術彙整」
 
@@ -700,7 +716,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-10-15
 - **[📋 新增，官方自揭＋量化數據] Anthropic 發布 2026 美國期中選舉防護措施報告**：抽樣 25 萬則對話，政治中立性評測 99%，已封鎖境外假新聞網站，10 月下旬起依州別提供投票資訊，詳見「## 技術彙整」
-- **[🛠️ 新增，防護能力佐證] CNBC：Bank of America 雇用 1000 名約聘人員修補 Mythos 掃出的軟體漏洞**：已列入「## 模型網攻能力與防護」
+- **[🛠️ 新增，防護能力佐證] CNBC：Bank of America 雇用 1000 名約聘人員修補 Mythos 掃出的軟體漏洞**：CNBC 單一來源；HN 討論 35 分，對是否為 Jevons paradox 案例意見兩極，另稱 Mythos 後續在新修補裡又找到新漏洞；目前結論「防守方」條引為修補端成本首例
 
 #### 2026-10-14
 - **[📋 新增，批判性反面聲音] The Register：批評 Anthropic 渲染「尚不存在的威脅」炒作 AI 末日恐慌**：摘要不完整，完整論點未見報導，詳見「## 技術彙整」

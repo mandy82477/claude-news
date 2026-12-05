@@ -9931,3 +9931,34 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - devpractice 沉澱：本日無候選（無 `開發實務` 分類條目，0 則）
 - market 判讀：4 則開線——IPO 進程線第 45 則（Nasdaq-100 納入 12-21 生效，「買得到的標的」同步覆寫）、企業採用線第 7／8 則（NEC 砍 70% 工作量、Capital Group 理財顧問連接器）、AI agent 法律風險線第 4 則（歐盟對 Anthropic／OpenAI 正式調查）。⚠️ 需主編查證（已記）：(1) Nasdaq-100 納入消息三家媒體皆轉述、未見 Nasdaq 官方公告或納入權重；(2) 歐盟正式調查僅 Bloomberg 標題層級，需查歐盟執委會官方頁有無調查公告細節。
 - 更正（同日 Ingest 記錄）：上行「devpractice 沉澱：本日無候選（無 `開發實務` 分類條目，0 則）」有誤——主編原漏派工開發實務記者（同 7341／9469 行先例的誤判：「無開發實務.md 派工包即不派工」）。補派後更正：候選 5 筆（entities/claude-code-known-issues：PaymentIntent #55982 留言衝 82 則＋VS Code 三則已知問題 #8660/#8451/#25128 留言增加；entities/claude-code-releases：`claude mcp add --web` 新 CLI 與 Tab 自動完成；entities/claude-code：三則待查證（session 摘要門檻 1M→400K token、Vercel 免金鑰呼叫模型、release notes 移除 `/security-review` 與 1M context 段落原因未載）；topics/ai-agent-safety-product-vulns：487 個偽造外掛木馬確認＋GTIG 疑涉 Claude Code 後門；topics/community-skills：BeautifulRust Rust agent skill 套件）；手冊寫入 0 則（今日無官方使用指南類條目）；基準線 b84467eb0c→563c0b4189。⚠️ 環境備註（不登帳：屬雲端 clone 深度的環境限制，非跨記者事實轉知）：`devpractice_diff.py show` 本輪印出「基準線被降級（fallback-shallow-48h）」——狀態檔記的 commit 不在雲端這份 clone 中，回退成只抓最近 48 小時新增，基準線與狀態檔 sha 之間這段時間的 wiki 新增可能漏撈（不會重撈）；建議雲端派工改用較深的 clone。
+
+## 2026-11-30 Ingest
+
+- 來源日報：[[news/2026-11-30]]（2026-12-05 本機補跑：當日 GitHub Actions 抓料延遲到 23:28 UTC，晚於雲端最後一班，原料留在 `src/gathered_archive/2026-11-30.json` 未成報；本輪以 archive replay 產出，84 則原料中 7 則已見於 [[news/2026-12-02]]，日報未重收）
+- 更新頁面：
+  - **人物**：entities/dario-amodei、entities/simon-willison
+  - **功能**：entities/claude-code-releases、topics/claude-code-experimental、entities/claude-code-features、entities/claude-code-known-issues、entities/claude-code、topics/official-community-gap
+  - **商業**：topics/anthropic-ipo、topics/competitor-landscape、entities/pricing-history
+  - **安全政策**：topics/ai-agent-safety-cyber、topics/anthropic-government-policy、topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-prompt-injection
+  - **模型**：entities/opus-4-8、topics/model-comparison
+  - **社群**：topics/community-tech-discussions
+  - **投資分析**：topics/market-signals-ipo、topics/market-signals（母頁）
+  - feature-radar.md（Projects 改版條目範圍，見下）
+- 新增頁面：無
+- 摘要：Anthropic 暫緩下一代模型至少六週、Amodei 呼籲立法約束前沿 AI，股價當日漲約 16% 首度站上 $100；官方預告破解抗量子加密標準 ML-KEM 的密碼分析成果（CIRG 初評屬實）；Mythos 5.2 經 CVP 開放給美國公部門資安團隊在 AWS GovCloud 使用；TrojanPony 偽造 Claude Code skill 擴散到逾 400 個 repo；Claude Code v2.1.333（`/code-review` 支援 REVIEW.md）。
+- feature-radar：無新條目；「Claude Code Projects 改版」全覽表狀態與條目補「2026-11-30 起 Team／Enterprise 也可試用新版 Projects」（Help Center 更新說明，官方未明寫與 Claude Code Projects 是否同一入口）
+- index：topics/model-comparison monitoring → ongoing
+- 呈現品質：全部通過（商業 pricing-history callout 超過 120 字元，記者已自修）
+- 品質備註：
+  - [全體] 補跑日各頁頂 callout 多已是 12-02～12-04 的較新狀態，記者依指示未覆寫，11-30 內容只進時序與細節區；讀者版 daily/2026-11-30 因此只投影到少數 callout 為 11-30 的頁
+  - [模型、人物、安全政策] 回報的 Google News 長 URL 有抄錯（如 Yahoo Finance 那則），主編以原料 archive 依標題回填正確 URL 後才落帳；安全政策記者把 topic-watch 條目的 slug 誤寫為 hacker-news，已更正
+  - [投資分析] 補跑條目在 IPO 進程線標「第 42.5 則」以避免改動既有序號，主編接受此寫法
+- 分類回退：[商業→功能] Projects Beta（Unite.AI）原輪已同派功能，不重派；Match-Trader 進 Claude Directory、Obot 治理環境兩則追加派工功能記者（一次合併），功能記者判兩則皆只有標題、非官方功能，Obot 建議改社群——已達一跳上限，主編判定兩則皆不收（僅標題、無可寫事實）
+- 未回應清單（收報腳本列出、記者回報散文已說明不收）：功能 TestingCatalog 記憶控制（僅標題、無對應頁）、BigGo Skills over MCP（11-25 已收事件的轉述）；商業 Benzinga 搜尋占比、OpenRouter 推文（併入 Yahoo Finance 那則）；社群 examprep／filetree（工具頁屬 lint）、CDX、How-To Geek；安全政策三則延後模型與工程師貼文（家在 rsi-company-disclosures，12-02 已建檔）；模型兩則（主責社群、安全政策）
+- 主編查證（2026-12-05）：
+  - 定價頁 diff（商業記者 ⚠️）：比對變更片段，無改價——「Opus 5／Opus 4.8」合併列改為只列 Opus 5（$10／$50 不變）、新增 Mythos 5.2 fast mode 可用通路說明、Sonnet 4.5 列為排版重排；方案頁 Enterprise 每席 $20 改寫為「+ tax」。不另動 entities/pricing
+  - GovCloud（安全政策記者 ⚠️）：讀 claude.com 官方文章，通過 CVP 驗證的美國公部門資安團隊由帳號擁有者或管理員申請、另有額外資格要求，Mythos 5.2 經 Bedrock 於 AWS GovCloud（US）提供、可跑 ITAR 工作負載；已補進 topics/ai-agent-safety-cyber「防守方能申請什麼」表一列
+  - TrojanPony 與 12-01 Wccftech 487 個 repo 是否同案：未查，留記者新增的待查證標記（複 2026-12-19）
+- 轉知帳本：模型→商業「定價頁 diff 新段落」不登帳：商業記者同輪已收到該則，主編已查證無改價
+- devpractice 沉澱：本日無候選（無 `開發實務` 分類條目）；基準線 563c0b4 → 92dfb91（本輪 wiki 改動未 commit，下輪 diff 會帶到）
+- market 判讀：1 則——IPO 進程線（股價單日漲約 16%、首度升到 $100 以上，三種歸因並存）；⚠️ $100 是盤中或收盤未查證，已登里程碑（複 2026-12-14）

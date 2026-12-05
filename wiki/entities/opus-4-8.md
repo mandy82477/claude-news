@@ -30,17 +30,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（官方已列 Legacy，退役不早於 2027-05-28；次旗艦地位先由 Opus 5 接手，現行 Opus 為 [[entities/opus-5-5|Opus 5.5]]）
 **領域：** 🤖 模型
 **首次出現：** 2026-05-28
-**最後更新：** 2026-11-24
-**最後新聞更新：** 2026-11-24
+**最後更新：** 2026-11-30
+**最後新聞更新：** 2026-11-30
 
-> **新 GitHub Issue 稱推理能力退化**（2026-11-24）
-> GitHub #68780 稱 Opus 4.8、5.0 推理能力明顯下滑，43 則留言、35 個 👍，完整記錄見 [[entities/opus-5]]。
+> **Fast mode 移除**（2026-11-30）
+> GitHub Copilot 11-30 起在所有體驗下架 Opus 4.8（fast）；官方 API 的 4.8 fast mode 同日移除，之後請求回錯誤、不退回標準 4.8。
 
 ---
 
 ## 現況
 
-**2026-11-24 最新**：GitHub Issue #68780 回報 Opus 4.8、5.0 推理能力明顯退化，即使 Max effort 仍嚴重下滑，43 則留言、35 個 👍，官方尚無回應；完整記錄見 [[entities/opus-5]]「歷史記錄」（GitHub Issue #68780，2026-11-24）。
+**2026-11-30**：Opus 4.8 的 fast mode 移除——GitHub Copilot 在所有體驗（Chat、行內編輯、ask 與 agent 模式、程式碼補全）下架 Opus 4.8（fast）（[GitHub Changelog](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)）；官方 API 側的移除日同為 11-30，見 [[entities/pricing]]。標準 Opus 4.8 不受影響。
+
+**2026-11-24**：GitHub Issue #68780 回報 Opus 4.8、5.0 推理能力明顯退化，即使 Max effort 仍嚴重下滑，43 則留言、35 個 👍，官方尚無回應；完整記錄見 [[entities/opus-5]]「歷史記錄」（GitHub Issue #68780，2026-11-24）。
 
 **2026-07-25**：[[entities/opus-5|Opus 5]] 發布並取代 Opus 4.8 成為次旗艦，並成為 Max／Team premium／Enterprise 隨用隨付／API 的預設 Opus（詳見 [[entities/opus-5#你現在拿到的是什麼]]）。近兩週的「Opus 5」傳聞（HackerNoon 07-24、TestingCatalog 07-23 等，見下方「下一代模型觀察」歷史記錄）就此獲得官方證實。Opus 4.8 本身能力與規格未變，仍是 Fable 5 護欄觸發時的 fallback 模型，但已不再是次高階公開模型的首選。官方模型總覽頁已將它標為 Legacy、載明退役不早於 **2027-05-28**，建議遷移至 [[entities/opus-5|Opus 5]]（2026-09-07 查證）
 
@@ -95,6 +97,8 @@ claude code "Migrate all legacy API endpoints in this monorepo"
 
 Opus 4.8 的 Fast Mode（2.5× 速度）費用降至前代的 **1/3**，顯著降低高速推論的成本門檻。
 
+**已於 2026-11-30 移除**：官方 2026-10-30 宣告淘汰、11-30 移除（[[entities/pricing]]），Copilot 同日下架（[GitHub Changelog](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)）；仍要 fast mode 者改用 [[entities/opus-5-5|Opus 5.5]]。
+
 ### 使用者可控任務努力程度
 
 claude.ai 用戶現可調節 Claude 在任務上投入的努力程度，不再完全由模型自行決定。
@@ -147,6 +151,8 @@ claude.ai 用戶現可調節 Claude 在任務上投入的努力程度，不再�
 - [[feature-radar]]（功能熱度追蹤）
 
 ## 參考來源
+- [GitHub Changelog：Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)（2026-11-30）
+- [[news/2026-11-30]]
 - [GitHub Issue #68780：Opus 4.8/5.0 reasoning degradation, speed and performance regression](https://github.com/anthropics/claude-code/issues/68780)（2026-11-24）
 - [[news/2026-11-24]]
 - [[news/2026-05-29]]
@@ -160,6 +166,7 @@ claude.ai 用戶現可調節 Claude 在任務上投入的努力程度，不再�
 
 | 日期 | 事件 |
 |------|------|
+| 2026-11-30 | Opus 4.8 fast mode 移除：GitHub Copilot 全體驗下架（[GitHub Changelog](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)）；官方 API 移除日同為 11-30 |
 | 2026-11-24 | GitHub Issue #68780（URGENT）：Opus 4.8、5.0 推理能力退化回報，43 則留言、35 個 👍，官方無回應；完整記錄見 [[entities/opus-5]] |
 
 **2026-08**

@@ -33,10 +33,11 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-11-22
-**最後新聞更新：** 2026-11-12
+**最後更新：** 2026-12-05
+**最後新聞更新：** 2026-11-30
 
-> **最新動態**（2026-11-12）
+> **最新動態**（2026-11-30）
+> - **11-30 定價頁兩處改動：Plans & Pricing 新增 Google Workspace（beta）段落、改寫 Enterprise 座位說明（數字不變）；API 定價頁新增 11 段**（官方 diff 偵測）
 > - **API 定價頁新增一句：自架版 Claude Managed Agents 的價格請洽 Anthropic 客戶團隊，頁面不公開**（官方 diff 偵測；全頁 30,550→30,638 字）
 > - **usage credits 說明頁再改：購買一律不可退款（含取消訂閱或刪除帳戶），原「Monthly API credits」段落被移除**（官方說明中心 diff 偵測；段落移除的實際影響待官方文逐字查證）
 > - **Whiteboards、Sheets（beta）與 Claude Data 官方介紹文出爐，日報摘要稱所有付費方案可用**；是否另計費未載
@@ -70,6 +71,12 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 ---
 
 ## 定價與促銷（模型定價、方案設計）
+
+#### 2026-11-30：Plans & Pricing 頁新增 Google Workspace（beta）段落、Enterprise 座位說明改寫；API 定價頁新增 11 段
+
+- **Official Docs 異動（diff 偵測）**：[claude.com/pricing](https://claude.com/pricing) 字數 24,064→24,174，新增 3 段（Claude for Google Workspace（beta）、Enterprise 座位價格說明改寫、年繳 20 席起說明）、移除 2 段；日報摘要稱數字仍為每席每月 $20 加稅、年繳、至少 20 席，與本頁 11-02 查證值一致。
+- **API 定價頁**：[platform.claude.com 定價](https://platform.claude.com/docs/en/about-claude/pricing) 字數 30,587→30,840，新增 11 段，抓取片段含 Mythos 5.2 fast mode 可用平台說明、Billing 頁購買 credits 的最低購買額；其餘片段（Opus 5 $10／$50、Sonnet 4.5 列）為 diff 片段，是否改價未載。
+- **現行牌價未因此改動**；逐字內容與是否改價待官方頁面查證。
 
 #### 2026-11-12：API 定價頁新增自架版 Managed Agents 定價說明——不公開，洽客戶團隊
 

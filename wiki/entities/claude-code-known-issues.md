@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-12-04
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
@@ -152,7 +152,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Bedrock 20 MB（故媒體稱「Bedrock 的 6.4 倍」與 128/20 吻合），Anthropic 營運的 AWS／Google Cloud／Foundry 為 32 MB。
     - 媒體（FourWeekMBA、Startup Fortune，2026-10-30）所稱「由 32 MB 升至 128 MB」的升級時點官方文件未載（來源：[API overview](https://platform.claude.com/docs/en/api/overview)，查證 2026-11-21）
 
-### 🧠 行為與品質（89 條未修復、3 條已修復、1 條拒修、9 條查無官方）
+### 🧠 行為與品質（90 條未修復、3 條已修復、1 條拒修、9 條查無官方）
 
 - 🔴 **未修復**｜**透過 Task tool 啟動的 sub-agent 回報 Write／Edit／MultiEdit 建立檔案成功，檔案實際未寫入檔案系統（GitHub issue #4462，累積 41 則留言、31 個讚，2026-11-27）**：靠 sub-agent 代寫檔案的人，動手前宜自行核對檔案是否真的存在；官方尚未回應。
 - 🔴 **未修復**｜**700 行 CLAUDE.md 規則契約被整套忽視：9 個捏造理由、過期狀態當現狀、驗收步驟被跳過（issue #90542，29 留言，Opus 5，2026-11-24）**：與 #2544（規則不具強制力）同類但記錄單次具體失效模式；官方尚未回應。
@@ -190,7 +190,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 媒體稱成因為 agent 自寫清理腳本、Windows junction 判斷失誤（10-17 查證，見 [[topics/ai-agent-safety]]），版本未載、官方未回應。與 v2.1.183 破壞性 Git 指令封鎖不同範疇，該防護未涵蓋一般檔案刪除。
 - 🔴 **未修復**｜**子代理無限遞迴，token 用量暴增（GitHub issue #68619，官方標 CRITICAL，累積 33 則留言、22 個讚，2026-09-26）**：無視 `CLAUDE_CODE_FORK_SUBAGENT=0` 遞迴逾 50 層，伴隨權限拒絕連鎖，子代理工作成果遺失；官方尚未給修復時程。
 - 🔴 **未修復**｜**CLI 輸出全帶 2 空格縮排與 80 字元強制換行，破壞複製貼上（GitHub issue #15199，累積 28 則留言、106 個讚，2026-09-26）**：與既有「終端機複製夾帶縮排」（#18170）同類但涵蓋全輸出，暫分列；官方尚未回應。
-- 🔴 **未修復**｜**功能請求：Plugins 支援類似 CLAUDE.md 的 rules 設定檔（GitHub issue #14200，累積 38 則留言、123 個讚，首見 2026-09-26，2026-10-19 互動數更新）**：使用者呼籲讓 Plugins 機制能像 CLAUDE.md 一樣附帶規則檔設定；官方尚未回應或排入路線圖。
+- 🔴 **未修復**｜**功能請求：Plugins 支援類似 CLAUDE.md 的 rules 設定檔（GitHub issue #14200，累積 40 則留言、128 個讚，首見 2026-09-26，2026-11-30 互動數更新）**：使用者呼籲讓 Plugins 機制能像 CLAUDE.md 一樣附帶規則檔設定；官方尚未回應或排入路線圖。
+- 🔴 **未修復**｜**功能請求：新增終端機視窗標題的設定（GitHub issue #7229，累積 37 則留言、49 個讚，2026-11-30 首次記錄）**：使用者要求可設定 Claude Code 顯示的終端機視窗標題；官方回應未載（細節未載）。
 - 🔴 **未修復**｜**Cowork：新建專案「選擇資料夾」功能消失，選單換成僅能上傳檔案的 Chat 風格知識庫選單（GitHub issue #76694，累積 38 則留言、31 個讚，首見 2026-09-25，2026-10-19 互動數更新）**：Chat／Cowork 介面合併後的功能退化；官方尚未回應。
 - 🔴 **未修復**｜**長期每日使用者系統性整理數月反覆錯誤模式（GitHub issue #69044，累積 52 則留言，2026-09-16）**：使用者記錄數月來每日使用中反覆出現的錯誤與失敗模式，整理成回饋文件；官方尚未回應。
 - 🔎 **查無官方**（標 2026-09-11｜查 Nightshift、context rot｜複 2026-11-30）｜**`/goal` 疑似 context rot 缺陷**（Nightshift 作者主張，2026-09-10）：查證 2026-09-26 無官方來源證實或否認；官方修復的 #58192／#59696 是不同缺陷（Prompt too long）；
@@ -351,11 +352,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**手機號碼驗證機制異常（GitHub issue #34229，累積 741 則留言、892 個讚，2026-07-16，全站已知問題今日互動量最高）**：使用者回報 Claude 帳號的手機號碼驗證流程出現問題；原文摘要於 preflight checklist 處被截斷，具體異常現象未知，僅能確認高互動量與「手機驗證」主題；官方尚未回應。見 [issue](https://github.com/anthropics/claude-code/issues/34229)
 - 🔴 **未修復**｜**Claude 全平台共通的帳號架構缺口——三平台各自提出多帳號管理訴求**：Mobile（[#36151](https://github.com/anthropics/claude-code/issues/36151)，1,096 讚、190 則留言，2026-11-27 更新）、Desktop（[#18435](https://github.com/anthropics/claude-code/issues/18435)，1,246 讚、228 則留言）、Web connector（[#27302](https://github.com/anthropics/claude-code/issues/27302)，636 讚、291 則留言，10-31 更新）皆缺多帳號支援；官方尚未回應。
 
-### 🔐 認證與登入（4 條未修復）
+### 🔐 認證與登入（5 條未修復）
 
 > 登入、OAuth、SSO 流程卡關的逐條清單，2026-11-22 從帳號管理、MCP 整合、服務穩定性三組歸攏；各條 issue 狀態 2026-11-22 以 GitHub 查證。
 
 - 🔴 **未修復**｜**瀏覽器 OAuth 登入流程回 500 錯誤並於 15 秒逾時，無法完成驗證（GitHub issue #44271，累積 46 則留言、30 個讚，2026-11-16 互動數更新）**：issue 仍 open，官方尚未回應；與 #33238（DNS 無法解析）現象不同，分列追蹤。
+- 🔴 **未修復**｜**OAuth 登入出現 `timeout of 15000ms exceeded` 錯誤（GitHub issue #33213，累積 40 則留言、45 個讚，2026-11-30 首次記錄）**：症狀與 #44271、#33238 相近，是否同因未確認；重現環境與官方回應未載（細節未載）。
 - 🔴 **未修復**｜**已付費 Max 帳號登入成功卻因 `has_finished_claudeai_onboarding=false` 被導向新帳號 onboarding 流程（web／desktop／setup-token，第 10 次公開通報，累積 22 則留言，2026-08-29）**：回報者指出這是同一問題第 10 次被獨立公開通報，且首度在網路封包層級捕捉到觸發機制——已付費 Max 帳號登入驗證成功後，因帳號旗標 `has_finished_claudeai_onboarding=false`，被錯誤導向新帳號才需要的 onboarding 流程，涵蓋 web、desktop、setup-token 三種登入路徑；屬帳號狀態旗標與既有付費帳號判斷邏輯不同步的問題；官方尚未回應。
   - 同症狀的 #36797（39 則留言）已由回報者於 2026-08-30 自行關閉並標 invalid，非官方修復（2026-11-22 查）；本則仍開著，以本則為準。
 - 🔴 **未修復**｜**MCP OAuth 於 `resource` 參數尾端多加一個斜線，導致 Microsoft Entra ID 驗證失敗（AADSTS9010010）（GitHub issue #52871，累積 54 則留言、33 個讚，首見 2026-08-02，2026-11-20 互動數更新）**：MCP OAuth 在 `resource` 參數尾端多加斜線，採 Microsoft Entra ID 的企業 SSO 驗證失敗並回 AADSTS9010010；issue 仍 open，官方尚未回應（11-22 查）。
@@ -426,7 +428,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**tmux 內終端機渲染錯亂，文字疊字覆蓋先前輸出（Claude CLI 2.1.63，Ubuntu／alacritty 等終端機內跑 tmux，GitHub issue #29937，累積 30 則留言、72 個讚，2026-11-07）**：習慣在 tmux 裡跑 Claude Code 的使用者受影響；官方尚未回應或釐清觸發條件。
 - 🔴 **未修復**｜**功能請求：Desktop 支援自訂主題與強調色，追平 CLI 既有自訂主題系統（GitHub issue #79305，累積 28 則留言、88 個讚，2026-11-04）**：目前僅亮／暗（含高對比）兩色，多數現代深色模式幾乎無法分辨視窗；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Claude in Chrome 自 2026-09-18 起在 reddit.com 與 redd.it 上所有工具都被「safety restrictions」擋下，9/17 前正常（GitHub issue #95326，累積 28 則留言、39 個讚，2026-10-31）**：用 Claude in Chrome 讀 Reddit 的人拿不到頁面；官方未回應。
-- 🔴 **未修復**｜**Claude Code Desktop 內建瀏覽器忽略「Allow all websites」站台權限設定（GitHub issue #91495，累積 31 則留言、33 個讚，2026-11-05 互動數更新）**：已設全站允許的使用者仍會被逐站詢問；官方尚未回應。
+- 🔴 **未修復**｜**Claude Code Desktop 內建瀏覽器忽略「Allow all websites」站台權限設定（GitHub issue #91495，累積 40 則留言、35 個讚，2026-11-30 互動數更新）**：已設全站允許的使用者仍會被逐站詢問；官方尚未回應。
 - 🔴 **未修復**｜**滑鼠滾輪捲動的是輸入歷史而非對話歷史（GitHub issue #12953，累積 28 則留言、23 個讚，2026-10-31）**：與 v2.1.150 起滾輪誤判為方向鍵的 #65833（見「行為與品質」）症狀相近；官方尚未回應。
 - 🔴 **未修復**｜**claude.ai/code 深色模式改版觀感不如舊版（GitHub issue #48158，累積 34 則留言、71 個讚，2026-10-27）**：常用深色模式瀏覽 claude.ai/code 的使用者反映新版觀感是倒退；官方尚未回應或提供恢復舊版選項。
 - 🔴 **未修復**｜**功能請求：Remote Control 連線工作階段支援語音朗讀回覆與語音模式（GitHub issue #42700，累積 32 則留言、49 個讚，2026-10-27）**：使用者希望 Remote Control 能加上 TTS 朗讀 Claude 回覆與語音輸入模式，方便雙手不便看螢幕時使用；官方尚未回應或排入路線圖。

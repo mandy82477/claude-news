@@ -40,7 +40,7 @@
 | **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
 | **Enterprise Admin Console 組織登入**（`claude auth login` 自動套用受管組織設定與雲端供應商，v2.1.330；v2.1.336 擴及套用組織端 hooks 與一個 status line） | 2026-11-20 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥🔥 | ⏳ 觀望 | Beta（Claude Code） |
+| **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥🔥 | ⏳ 觀望 | Beta（11-30 起含 Team／Enterprise） |
 | **Claude Desktop Release Channel**（選擇 Desktop 更新走哪個版本頻道，Stable 維持現狀） | 2026-11-17 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Code Mode**（v2.1.323，實驗性選項，預設關閉，Claude 改寫 JavaScript 呼叫自己的工具；v2.1.326 起可與 agent teams 同時開啟） | 2026-11-12 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Research Preview |
 | **Claude Fable 5.2／Mythos 5.2 發布**（Fable 5.2 為新預設模型，1M context，降價兩成；Mythos 5.2 信任機構限定） | 2026-11-09 | 🔥🔥🔥🔥🔥 | ✅ 強烈推薦（自動套用，無需操作） | 正式發布 |
@@ -388,7 +388,7 @@ claude auth login
 ---
 
 ### Claude Code Projects 改版：對話式多代理協調台
-**發布：** 2026-11-14（beta） | **狀態：** Beta（Claude Code）
+**發布：** 2026-11-14（beta） | **狀態：** Beta（Claude Code）；2026-11-30 起 Team／Enterprise 方案也可試用新版 Projects（[Help Center 更新說明](https://support.claude.com/en/articles/12138966-release-notes)，官方未明寫與 Claude Code Projects 是否同一入口）
 
 **是什麼：** Claude Code 的 Projects 從「資料夾」改版為「對話」：描述目標後 Claude 自動拆解任務、指派執行、平行協調多條工作線，檢視產出後組裝成果（[官方介紹](https://claude.com/resources/articles/projects-redesigned)）。
 

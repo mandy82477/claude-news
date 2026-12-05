@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **開始日期：** 2026-05-17
-**最後更新：** 2026-11-29
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-11-29
 
 > **官方補了沒更新**（2026-11-29）
@@ -104,7 +104,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ⟨G-02⟩ 把多 agent 工作流寫成能重跑的腳本：官方文件現在寫 Dynamic workflows「所有付費方案、Anthropic API、Bedrock、Google Cloud Agent Platform 與 Microsoft Foundry 皆可用」，Pro 要自己在 `/config` 的 Dynamic workflows 那一列打開——已不再標研究預覽。
   - **2026-11-14 改版**：Projects 從「資料夾」變成「對話」——描述目標後 Claude 自動拆解任務、指派執行、平行協調多條工作線、檢視產出後組裝成果，可從手機插話，人離開電腦後仍繼續跑；beta（[官方介紹](https://claude.com/resources/articles/projects-redesigned)）。
   - 同一份文件寫：某個 agent 撞到你的 claude.ai 用量上限時，那一次執行會暫停而不是讓該 agent 失敗。
-  - Claude Code Projects（public beta）讓一個對話協調多個平行雲端 session，目前只給 Pro 與 Max，Team 與 Enterprise 還沒有。
+  - Claude Code Projects（public beta）讓一個對話協調多個平行雲端 session，原只給 Pro 與 Max；Help Center release notes 2026-11-30 載明新版 Projects 開放 Team 與 Enterprise 方案 beta（官方摘要未註明是否即此產品）。
   - 手機遠端操控那條線已經收掉：issue #28322（`/rc` 不被辨識）官方 2026-08-19 關閉，答 v2.1.76 修好「Unknown skill」、v2.1.206 讓 `/remote-control` 一律解析得到。
   - issue #29006（Desktop 遠端控制 Claude Code session）2026-08-17 關閉，答遠端控制已可用，在「設定 > Claude Code > 預設啟用遠端控制」打開。
   - 代表社群工具：Gorchestra、TBD（agent-channels）、Superset。UltraCode 1.7M token 退款爭議官方沒有專文，這一輪查不到它現在算不算解決。

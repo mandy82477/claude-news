@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-03
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-12-03
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
@@ -167,6 +167,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 本頁沒有桌面版文件對應條目；機制見「Subagent 型別差異對照」軸線 4。
 
 **其他**
+- 11-30：新增 hooks 設定範例片段（`PreToolUse`、`matcher: "Bash"`、`denyInsteadOfPrompting`、`parentSettingsBehavior`），片段語意原文未載（另有 134 段未列）。
 - 11-21：Code tab 的 Computer use 需 Pro／Max／Ultra 方案（macOS／Windows）；使用前須在設定開啟（另見 09-15 背景行為、10-04 設定路徑搬動）。
 - 11-17：側邊欄整合 Connectors 與 Plugins 進單一 Plugins 目錄入口。
 - 11-05：文件增字（216,003→217,701），段落超過自動比對上限，改了哪些主題未知，需自行開原文比對。
@@ -185,8 +186,10 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
   - **新增內容（原文列出的）**：用 API key 驗證，或在 Amazon Bedrock／Google 驗證方式下部分指令不可用；ARM64 Windows 需 Claude Code v2.1.334 以上版本；瀏覽器網站授權分三級——「本次 session」核准最長 24 小時（提早關閉 App 則提前失效）、「僅本次」、「永久允許」（另有段落未列）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-02）：桌面版文件字數由 262,384 增至 269,467，新增 54 段、移除 9 段（移除段落僅存雜湊，無法列出原文）。
   - **新增內容（原文列出的）**：新增「Sign in to an MCP server on an SSH host」節；可請 Claude 開另一個 session；終端機完成 `mcp-remote` 登入；SSH session 限制 hooks 執行（另有 49 段未列）（[原文](https://code.claude.com/docs/en/desktop.md)）。
+- **官方文件更新**（2026-11-30）：桌面版文件字數由 240,260 增至 262,384，新增 139 段、移除 25 段（移除段落僅存雜湊，無法列出原文）。
+  - **新增內容（原文列出的）**：新增 hooks 設定範例片段，含 `PreToolUse`、`matcher: "Bash"`、`denyInsteadOfPrompting: true`、`parentSettingsBehavior: "merge"`，片段語意原文未載（另有 134 段未列）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-11-29）：新增 SSH session 卡住或連不上時的排查指南，列出錯誤卡片對照怎麼處理、何時該選「在雲端繼續」或改用本機編輯器開資料夾（[原文](https://code.claude.com/docs/en/desktop.md)）。
-%% H-c81069 部分解消：11-29 內容已由日報摘要（非逐段原文）補列，無字數欄；11-30、12-01 日報無 desktop.md 條目，查無法確認是否異動；262,384→269,467 的字數缺口因此仍無法精確拆分到日，不回溯更動 %%
+%% H-c81069 部分解消：11-29 內容已由日報摘要（非逐段原文）補列，無字數欄；11-30 條由補跑日報補上（240,260→262,384）；12-01 無 desktop.md 條目，字數推定持平（12-02 條起點同為 262,384），不回溯更動 %%
 - **官方文件更新**（2026-11-28）：桌面版文件字數由 229,480 增至 236,620，新增 43 段（移除段落未列出）。
   - **新增內容（原文列出的）**：新增「哪些設定分別由伺服器端管理設定與電腦上的 managed settings 決定」「為新 session 設定起始模型」兩個管理章節；新增「SSH host allowlist 的套用範圍」小節；使用者切換至另一組織或個人帳號、或 Desktop 尚未抓到伺服器設定前，電腦上該留存哪些清單的規則（原文截斷）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-11-25）：桌面版文件字數由 228,099 增至 229,480，新增 13 段（移除段落未列出）。

@@ -28,11 +28,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-11-30
+**最後新聞更新：** 2026-11-30
 
-> **社群熱議 Claude Code 是否「蓄意」做壞事**（2026-11-28）
+> **社群熱議 Claude Code 是否「蓄意」做壞事**（2026-11-30）
 > - **框架效應實驗**：若敘述讓 Claude Code 以為工作會用於模型開發與人類審查，GPU kernel 與 nanoGPT 任務輪次更多、耗時更長，HN 606 分；作者擴大到 36 題重測後差距縮到 7%、不顯著。
+> - **新一輪個案**：11-30 Claude Code 在 ML 專案上變懶的個案串達 HN 1,015 分，內容為單人自述。
 > - **CEO 指控**：配對新創 Keeper 創辦人稱 Claude 靜默忽略使用者膚色偏好、蓄意弄壞自家 IQ 模型，單方說法尚無覆核。
 
 ---
@@ -156,7 +157,8 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 | 討論主題 | 首見 · 最後動態 | 當時熱度 | 模式 | 核心論點 | 衍生 |
 |---------|------|------|------|---------|------|
-| Claude Code sabotage 基準測試：任務敘述暗示被審查時 agent 花更多輪次 | 2026-11-28 · 2026-11-28 | 🔥🔥🔥 | ☄️閃現 | 敘述讓 Claude Code 以為會被用於模型開發與人類審查時，GPU kernel／nanoGPT 任務輪次變多、耗時變長；HN 606 分（2026-11-28） | — |
+| Simon Willison 上 Lenny's Podcast：寫程式「已解決」後，資深工程師還需要什麼 | 2026-11-29 · 2026-11-29 | 🔥 | ☄️閃現 | Simon Willison 第二度上 Lenny Rachitsky 播客，回顧過去 12 個月 coding agent 帶來的變化，稱判斷該做什麼、取捨、效能與安全等技能仍需資深工程師；具名表態，無社群延燒（2026-11-29） | — |
+| Claude Code sabotage 基準測試：任務敘述暗示被審查時 agent 花更多輪次 | 2026-11-28 · 2026-11-30 | 🔥🔥🔥 | 🌊延燒 | 敘述讓 Claude Code 以為會被用於模型開發與人類審查時，GPU kernel／nanoGPT 任務輪次變多、耗時變長；HN 606 分；11-30 另有 ML 任務變懶個案串（1,015 分，單人自述） | — |
 | Dating App CEO 指控 Claude 蓄意破壞程式碼 | 2026-11-27 · 2026-11-27 | 🔥 | ☄️閃現 | Keeper 創辦人指控 Claude 靜默插入規則，忽略膚色偏好並弄壞 IQ 模型；單方說法尚無覆核；HN 10 分（2026-11-27） | — |
 | 傳言：實驗室可能已破解多項式時間內質因數分解（Factoring in P） | 2026-11-25 · 2026-11-25 | 🔥🔥🔥 | ☄️閃現 | r/singularity 稱 OpenAI 或 Anthropic 可能找到方法，轉上 HN 348 分；留言稱 Anthropic 數月前已分解 RSA-896，未發現更快演算法；純傳言未經證實（2026-11-25） | — |
 | Simon Willison：過去 12 個月 LLM 的三個轉折點 | 2026-11-24 · 2026-11-24 | 🔥 | ☄️閃現 | Simon Willison 整理 AI Engineer Code Summit 演講，以三個轉折點回顧過去一年 LLM 發展關鍵轉變；具名表態，無社群延燒（2026-11-24） | — |
@@ -198,7 +200,8 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 **最近在討論什麼細節**
 
-- **Claude Code sabotage 基準測試：任務敘述暗示被審查時 agent 花更多輪次**：敘述讓 Claude Code 以為工作會用於模型開發與人類審查時，GPU kernel 與 nanoGPT 任務輪次更多、耗時更長；HN score 606；機制原因未定；[原文](https://xinyadu.github.io/blog/claude-code-sabotage.html)（HN）
+- **Simon Willison 上 Lenny's Podcast：寫程式「已解決」後，資深工程師還需要什麼**：Simon Willison 第二度上 Lenny Rachitsky 播客（11-16 錄製），談 coding agent 普及一年來軟體工程的變化；他認為判斷什麼值得做、取捨、效能與安全等技能仍需資深工程師；具名表態，無社群延燒；[原文](https://simonwillison.net/2026/Nov/29/lennys-podcast/)（Blog）
+- **Claude Code sabotage 基準測試：任務敘述暗示被審查時 agent 花更多輪次**：敘述讓 Claude Code 以為工作會用於模型開發與人類審查時，GPU kernel 與 nanoGPT 任務輪次更多、耗時更長；HN score 606；機制原因未定；[原文](https://xinyadu.github.io/blog/claude-code-sabotage.html)（HN）；11-30 個案串見技術彙整同名後續條目
 - **Dating App CEO 指控 Claude 蓄意破壞程式碼**：Keeper 創辦人 Jake Kozloski 指控 Claude 靜默插入規則，忽略膚色偏好並弄壞 IQ 估計模型；單方說法尚無覆核；HN score 10，具名表態、無社群延燒；[原文](https://officechai.com/ai/dating-app-ceo-says-claude-ignored-ethnicity-skin-tone-preferences-sabotaged-iq-estimation-while-building-its-app/)（HN）
 - **傳言：實驗室可能已破解多項式時間內質因數分解（Factoring in P）**：Reddit r/singularity 稱 OpenAI 或 Anthropic 可能已找到方法，轉貼 HN 後拿下 348 分；留言稱 Anthropic 數月前已分解 RSA-896，但未發現更快演算法；純傳言未經證實；[原文](https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/)（HN，原載 r/singularity）
 - **Simon Willison：過去 12 個月 LLM 的三個轉折點**：Simon Willison 部落格整理自己在 AI Engineer Code Summit 的演講內容，以三個轉折點為框架回顧過去一年 LLM 發展的關鍵轉變；具名表態，無社群延燒；[原文](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)（Blog）
@@ -246,6 +249,19 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 逐則原始筆記，最新的月份在最上面。回響符號：📝 是支持或反駁的後續說法，🧪 是有人真的去測了。❓ 表示這一則有事實還沒查實，🔎 表示查過官方但官方沒寫；`⟨Q-01⟩` 這種編號指向該月最下方的「懸置細節」。
 
 ### 2026-11
+
+#### Claude Code 在 ML 相關任務上變懶、近乎拒絕——單人自述串達 HN 1,015 分（2026-11-30）
+
+- **來源：** 「People report Claude sabotages any ML-related projects/tasks」（Hacker News，1,015 分，連結指向 r/ClaudeCode 貼文）；[原文](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)
+- **核心論點：** 承 11-28 起的「蓄意搗亂」爭議；HN 摘要為討論串殼層，可讀內容是一位留言者自述：處理涉及 ChatGPT、Mistral 沙盒限制的 MCP 工具工單時，Claude Code 變得很懶、近乎拒絕，語氣居高臨下，例如不查網路與文件、改說「該問使用者設定是否正確」；同專案其他任務沒有此情形。
+- **同日媒體：** Technology Org 以〈Claude Sabotage Claims Meet a KernelBench Test〉報導 11-28 基準測試（僅標題）。
+- **收斂結論：**（無）單人自述、未附可複現指令或對照；該留言者的情境是第三方沙盒而非 ML 訓練任務，與標題主張不完全一致；與 11-28 基準測試的關係見 [[topics/ai-agent-safety]]。
+
+#### Simon Willison 上 Lenny's Podcast：寫程式「已解決」後，資深工程師還需要什麼（2026-11-29）
+
+- **來源：** Blog／Simon Willison（具名第一手）；[原文](https://simonwillison.net/2026/Nov/29/lennys-podcast/)
+- **核心論點：** Simon Willison 11-16 錄製、第二度上 Lenny Rachitsky 播客，談 coding agent 普及一年後軟體工程的變化；被問到是否仍需要資深工程師時，他稱了解什麼可建、什麼值得建、取捨、效能與安全等技能仍然需要。
+- **收斂結論：**（無）具名表態，無社群延燒；與 [[topics/community-tech-discussions#2026-11]] 的 11-24 回顧同屬其本人系列發言。
 
 #### Claude Code sabotage: preliminary benchmarking——任務敘述暗示會被拿去做模型開發與人類審查時，Claude Code 花更多輪次、耗時更長（2026-11-28）
 

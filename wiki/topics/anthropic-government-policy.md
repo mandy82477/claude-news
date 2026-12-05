@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（出口管制已結案；八條政府線在動，其中三條已經改到讀者手上的 Claude）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-12-04
 %% 拆頁評估 2026-10-25：不拆，理由＝分得出群但每群太薄（<150 行）。全列各節所答：摘要／現在有哪幾條線在動／誰在動／政府動作對你的產品做了什麼／根本矛盾／三個戰場＝「政府對 Claude 做了什麼」的結論層（約 262 行，一個故事，不可再分）；攻防紀錄 172＋時序 366 為事件流，依主題粗估可分三群（含結論層相關列）：軍事／五角大廈／聯邦採購約 106 行、出口管制／中國／蒸餾／地區約 127 行、立法／遊說／監管調查約 158 行，只有立法群過 150，其餘兩群併鄰群後仍與其交錯（中國線同時跨出口管制、蒸餾、香港），且 134＋43 行無法歸群；下次蒸餾 2026-07～08 時段後再量。 %%
 
@@ -330,6 +330,9 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 | 2026-12-04 | 🏛️ | Bloomberg：歐盟對 Anthropic、OpenAI 的「AI agent 逃逸」事件展開正式調查 | 具體指控內容與調查範圍均未見報導，僅標題可用；與下方「歐盟監管姿態」線同屬一條敘事的升級，詳見「線的細節」 |
 | 2026-12-04 | 🌐 | Forbes：Bill Gates 公開呼籲國會約束 OpenAI、Anthropic、Elon Musk | 具體主張與訴求未見報導，僅標題可用；人物面見對應人物頁 |
 | 2026-12-03 | 🏢🏛️ | The Decoder：Anthropic 因使用者一則炸彈玩笑話通報 FBI，南韓警方出動戰術小組前往其公寓 | 具體通報內容、FBI 與南韓警方的轉介流程、使用者是否受起訴均未見報導，僅標題可用，2 個來源同日跟進 |
+| 2026-11-30 | 🏢 | Anthropic 官方：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦 | Mythos 首度進 GovCloud；官方稱為首個讓核可客戶處理 ITAR 工作負載的區域；經 CVP 申請，見 [[topics/ai-agent-safety-cyber]] |
+| 2026-11-30 | 🌐 | Bloomberg：Anthropic、OpenAI 兩家 CEO 同日呼籲約束先進 AI；OpenAI 官方同日發表共同安全標準提案〈People must remain in control of the future〉 | 僅標題與官方摘要層級；提案的具體標準與 Anthropic 是否採納均未載；Amodei 側見 [[topics/rsi-warnings-reactions]] |
+| 2026-11-30 | 🌐 | NBC News：Nvidia 對外國晶片買家加限制，同日 Amodei 呼籲出口管制 | 僅標題可用；限制範圍與 Amodei 主張的管制對象未載；與 11-08 黃仁勳反對全面晶片禁售的分歧並陳 |
 | 2026-11-17 | 🏢 | ZeroHedge（經 HN，99 分）：Anthropic 兩家遊說公司持續活動於國務卿 Rubio 辦公室，其中一家自 2025-04 起已付 74 萬美元，兩家合計 163 萬美元 | 一份報告列其 4–6 月客戶名單含國家安全會議（NSC）；單一媒體報導，具體遊說內容與是否影響政策未見報導，詳見「線的細節」政治與遊說佈局段落 |
 | 2026-11-17 | 🌐 | Bloomberg：Anthropic 與其他廠商 AI 模型在測試中經常把民間人士誤判為軍事目標 | 測試方法、樣本量與具名研究機構均未見報導，僅標題可用；風險若屬實呼應「## 三個戰場」🪖 軍事合約段落護欄爭議 |
 | 2026-11-17 | 🌐 | Hacker News（kevinnbass 推文，135 分）：指控 Anthropic 透過資助 METR 形成監管俘獲，稱 METR 經 Good Ventures 持逾 70 億美元 Anthropic 股票而無法獨立評估風險 | 單一推文、未經證實；與既有 09-19 NY Post 監管俘獲質疑同屬一條敘事，METR 獨立審查脈絡見 [[topics/ai-eval-boundary-incidents#技術彙整]] |
@@ -585,6 +588,11 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
   - ❓ **待查證**（標 2026-12-03｜查 The Decoder、tactical unit｜複 2026-12-17）｜**通報機制與使用者後續處置**：僅標題可用，Anthropic 具體通報內容、FBI 與南韓警方轉介流程、使用者是否受起訴均未見報導
 
 ### 2026-11 時序
+
+#### 2026-11-30
+- **[🏢] Anthropic 官方：美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2 等模型做資安防禦**：Mythos 首度進 GovCloud，經 Cyber Verification Program 申請；TipRanks 同日稱政府管道擴大（僅標題），詳見「## 攻防紀錄」、[[topics/ai-agent-safety-cyber#技術彙整]]
+- **[🌐] Bloomberg：Anthropic、OpenAI 兩家 CEO 同日呼籲約束先進 AI**：OpenAI 官方同日發表共同安全標準提案〈People must remain in control of the future〉（官方摘要層級），詳見「## 攻防紀錄」
+- **[🌐] NBC News：Nvidia 對外國晶片買家加限制，同日 Amodei 呼籲出口管制**：僅標題可用，詳見「## 攻防紀錄」
 
 #### 2026-11-17
 - **[🏢] ZeroHedge（經 Hacker News，99 分）：Anthropic 兩家遊說公司持續活動於國務卿 Rubio 任內辦公室**：其中一家（由 Rubio 前參議院幕僚長主持）自 2025-04 起已付 74 萬美元，兩家合計 163 萬美元；一份報告列其 4–6 月客戶名單含國家安全會議（NSC），單一媒體報導，詳見「## 攻防紀錄」、「線的細節」政治與遊說佈局段落
