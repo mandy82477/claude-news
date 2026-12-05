@@ -721,7 +721,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Moonshot AI**：Kimi K3 07-17 發布；官方規格 2.8 兆參數、100 萬 token context，自陳仍落後 Fable 5 與 GPT-5.6 Sol（07-18）；The New Stack 實測效果與 Fable 5 相當、成本三分之一、速度慢 4 倍（07-21）；07-27 權重開源。
 - **Alibaba**：Qwen3.8 預覽宣稱能力僅次於 Fable 5（07-20）；Claude 自稱 Qwen 引發蒸餾雙標批評（07-22）。
 - **OpenAI**：ChatGPT Work＋GPT-5.6 主打價格與速度（07-09）；07-30 Luna 降 80%、Terra 降 20%、Sol 提速 2.5 倍，數字見「競品定價對照」。
-- **Microsoft**：SiliconANGLE／Bloomberg 報以自研模型取代部分 OpenAI 與 Anthropic 模型，官方無回應（07-08）；傳向客戶淡化兩家優勢（07-15）；Nadella 批評蒸餾（07-13）與 Fable「受編輯層面控制」（07-17）。
+- **Microsoft**：SiliconANGLE／Bloomberg 報以自研模型取代部分 OpenAI 與 Anthropic 模型，官方無回應（07-08）；傳向客戶淡化兩家優勢（07-15）；[[entities/satya-nadella|Nadella]] 批評蒸餾（07-13）與 Fable「受編輯層面控制」（07-17）。
 - **編碼工具圍攻**：Cursor「Sand」對標 Cowork（07-09、07-13）；Perplexity 低調開發編碼工具（07-08）；Z.ai 免費 ZCode（07-06）；Meta 進場（07-09）。
 - **成本實測**：Databricks 官方：GLM 5.2 與 Opus 4.8 品質持平，成本 $1.28 vs $1.94／任務（省約 34%）；Pi harness 因 context 傳遞量約 1/3 而便宜約 2.08 倍（07-10）。
 - **DeepSeek**：生態推出開源 agent 工具「Deep Code」對標 Claude Code（07-07，finance.biggo.com）。

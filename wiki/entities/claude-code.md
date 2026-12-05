@@ -77,12 +77,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **版本：**
 
-- npm `stable`＝**2.1.326**、`latest`＝**2.1.332**（dist-tags，查證 2026-11-28），差 6 個版號。stable 這週前進 3 個版號（2.1.323→2.1.326）。
-- **該不該升**：**本站核對過的破壞性變更已全部落在 stable 裡**（最高 v2.1.321）；2.1.324～326 無新增破壞性變更
+- npm `stable`＝**2.1.332**、`latest`＝**2.1.337**（dist-tags，查證 2026-12-05），差 5 個版號。stable 這週前進 6 個版號（2.1.326→2.1.332）。
+- **該不該升**：**本站核對過的破壞性變更已全部落在 stable 裡**（最高 v2.1.321）；2.1.327～332 無新增破壞性變更
   - 含先前只有 latest 才有的寫入邊界設定（`blockWritesOutsideWorkingDirectories`，2.1.314）
   - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設模型（2.1.321）
   - **升上 stable 這一步本身就會改到既有行為**，升之前先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
-  - latest 多出來的是 2.1.324–330 的新功能，沒有非升不可的理由。逐版與通道見 [[entities/claude-code-releases]]
+  - latest 多出來的是 2.1.333–337 的新功能（已收錄者：2.1.333 `/code-review` 可讀 REVIEW.md、2.1.335 `claude mcp add --web`、2.1.336 組織端 hooks 與 status line），沒有非升不可的理由。逐版與通道見 [[entities/claude-code-releases]]
 
 **近期平台與文件異動：**
 

@@ -45,16 +45,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現在該跟哪條
 
-- **stable＝2.1.326、latest＝2.1.332**（npm dist-tags，查證 2026-11-28），差 6 個版號；stable 本週由 2.1.323 前進到 2.1.326。
+- **stable＝2.1.332、latest＝2.1.337**（npm dist-tags，查證 2026-12-05），差 5 個版號；stable 本週由 2.1.326 前進到 2.1.332。
 - **留在 stable 已經夠**：本站核對過的破壞性變更（最高 v2.1.321）現在全在 stable 裡
   - 危險 `rm` 兩道修正（2.1.287／288）、bypass 改直接拒絕（2.1.309）
   - 寫入邊界設定（2.1.314）、auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）
   - Fable 5.2 成為預設 Fable（2.1.321），以及預設關閉的實驗性 Code Mode（2.1.323）
-- **這一輪升 stable 是無痛的**：2.1.324～326 沒有新增破壞性變更（上一輪由 2.1.311 跳到 2.1.323 才會一次吃下上面五項行為改變）；若你還停在 2.1.311 之前，升之前仍逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
-- **latest 現在多的是什麼**：2.1.327–332 的新功能，沒有破壞性變更非升不可。
-  - 2.1.331 起 Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 的終端機 session。
-  - 2.1.332 新增 MCP 伺服器技能（beta）與 `PreSkillShellCommand` hook。
-- **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）。
+- **這一輪升 stable 也是無痛的**：2.1.327～332 沒有新增破壞性變更（上一輪由 2.1.311 跳到 2.1.323 才會一次吃下上面五項行為改變）；若你還停在 2.1.311 之前，升之前仍逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
+- **latest 現在多的是什麼**：2.1.333–337 的新功能，沒有破壞性變更非升不可。
+  - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
+  - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
+  - 2.1.336 把 Enterprise Admin Console 管理的組織設定擴及組織端 hooks 與一個 status line。
+- **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）、Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
 - **升版會改到既有行為的**：破壞性變更與預設值改變見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
 
 ## 發布通道（stable／latest）

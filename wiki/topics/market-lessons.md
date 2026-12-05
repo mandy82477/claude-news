@@ -1,12 +1,12 @@
 ---
 page: "topics/market-lessons"
 kind: "topic"
-status: "monitoring"
+status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-11-28"
+last_updated: "2026-12-05"
 last_news_update: "2026-11-28"
 update_freq: "🗓️ 週更（每週從 [[topics/market-signals]] 的判讀與結算沉澱一次；更新日期停留數天屬正常節奏）"
-status_main: "monitoring"
+status_main: "ongoing"
 days_since_news: 7
 parent: null
 children: "[]"
@@ -26,11 +26,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 投資判讀教材（週更）
 
-**狀態：** monitoring
+**狀態：** ongoing
 **領域：** 💼 商業
 **更新頻率：** 🗓️ 週更（每週從 [[topics/market-signals]] 的判讀與結算沉澱一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-09-12
-**最後更新：** 2026-11-28
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-11-28
 
 > ⚠️ **教學型事件研究，非投資建議**

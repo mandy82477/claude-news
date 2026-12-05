@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **對照角色：** 追蹤頁
 **別名：** agent stack, dynamic workflows, agent teams, cross-session messaging, agent view, self-hosted runner
 **開始日期：** 2026-09-10
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-12-04
 
 > **這頁在回答什麼**
-> 官方把 agent 拆成八塊積木。每一塊這裡答三件事：沒有它之前你卡在哪、官方多給了什麼（附可貼上就跑的最小指令）、它現在還做不到什麼。
+> 官方把 agent 拆成九塊積木。每一塊這裡答三件事：沒有它之前你卡在哪、官方多給了什麼（附可貼上就跑的最小指令）、它現在還做不到什麼。
 
 > **最近變動**（2026-12-04）
 > - **Bedrock 支援確認進 beta**：Amazon Bedrock 客戶（支援地區）現可在 beta 中執行 Managed Agents，呼應先前 SDK 新增支援，詳見子頁 [[entities/managed-agents]]。
@@ -48,13 +48,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-官方 agent 積木在 2026 年中補上編排這一塊：dynamic workflows 讓計畫從 Claude 的逐回合判斷變成一支可存檔重跑的 script——先前分身之間只能互傳純文字、訊息不帶依賴語意，排不出誰先誰後。本頁把八塊積木一塊一塊拆開，每塊答「為什麼有它、讓你多做出什麼、還做不到什麼」；八塊怎麼疊、怎麼挑各有一節，原本的五種形態速查表與六層架構收在頁尾附錄。想知道「用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案」，那是流程視角，見 [[topics/coding-workflow-guide]]；Managed Agents 這個平台產品本身的現況、計費算式與零件成熟度在子頁 [[entities/managed-agents]]。
+官方 agent 積木在 2026 年中補上編排這一塊：dynamic workflows 讓計畫從 Claude 的逐回合判斷變成一支可存檔重跑的 script——先前分身之間只能互傳純文字、訊息不帶依賴語意，排不出誰先誰後。本頁把九塊積木一塊一塊拆開，每塊答「為什麼有它、讓你多做出什麼、還做不到什麼」；九塊怎麼疊、怎麼挑各有一節，原本的五種形態速查表與六層架構收在頁尾附錄。想知道「用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案」，那是流程視角，見 [[topics/coding-workflow-guide]]；Managed Agents 這個平台產品本身的現況、計費算式與零件成熟度在子頁 [[entities/managed-agents]]。
 
-社群這幾年自己長出來的做法收斂成九個方向，跟這八塊積木一塊一塊對得上——官方補了哪一塊、哪一塊還是只有社群解，見 [[topics/community-pattern-trends]]。
+社群這幾年自己長出來的做法收斂成九個方向，跟這些積木一塊一塊對得上——官方補了哪一塊、哪一塊還是只有社群解，見 [[topics/community-pattern-trends]]。
 
 ---
 
-## 八個積木：為什麼出、讓你多做出什麼
+## 九個積木：為什麼出、讓你多做出什麼
 
 按你多半會撞上的順序排。指令與 prompt 都取自官方文件，可以直接貼上改字。社群拿這些積木玩出什麼配置，逐則記錄在 [[topics/community-tech-patterns]]，現成的編排器與監看工具見 [[topics/community-tech-tools]]，本頁不重述。
 
@@ -211,7 +211,7 @@ claude self-hosted-runner
 
 ---
 
-## 這八塊怎麼疊
+## 這九塊怎麼疊
 
 「subagent 加 workflows」這個「加」字的答案在這裡。官方文件說得出口的只有這四條（2026-09-12 查證），其餘組合（含 agent teams 能不能搭跨 session 傳訊合用）官方沒寫，本頁不猜：
 
@@ -255,7 +255,7 @@ claude self-hosted-runner
 
 ## 附錄：六層架構怎麼疊起來
 
-上面八塊是一塊一塊看，這一節換個角度：按架構層級排，一層比一層外——你多半從第一層開始，撞到牆才往下一層走。層是可疊加的能力，同一套系統可以同時用好幾層；每層的官方細節在上面對應的積木卡，這裡只留位置與互動模式。社群在各層玩出的具體配置（147 個 subagent 的移植、殭屍 agent 偵測、Concord、cumora、brain.md、OzBrain、meta-harness），逐則記錄在 [[topics/community-tech-patterns]]。
+上面九塊是一塊一塊看，這一節換個角度：按架構層級排，一層比一層外——你多半從第一層開始，撞到牆才往下一層走。層是可疊加的能力，同一套系統可以同時用好幾層；每層的官方細節在上面對應的積木卡，這裡只留位置與互動模式。社群在各層玩出的具體配置（147 個 subagent 的移植、殭屍 agent 偵測、Concord、cumora、brain.md、OzBrain、meta-harness），逐則記錄在 [[topics/community-tech-patterns]]。
 
 1. **一個 agent 把事做完**（`/goal`）——沒有 agent 之間的互動可言，只有你和它。社群在這一層玩的是自主度邊界，不是架構。
 2. **開分身，但分身彼此不講話**（內建 subagent、Managed Agents 的 20 路並行子代理、agent view）——**單向扇出**：主 agent 分配、收回結果，分身之間沒有通道，所以不會協調也不會互相覆蓋，代價是重複工作。
@@ -272,7 +272,7 @@ claude self-hosted-runner
 
 | 頁 | 答什麼 | 最後動態 |
 |------|------|------|
-| 本頁 | 八塊官方積木各自為什麼出、讓你多做出什麼、怎麼疊、怎麼挑 | 2026-09-12 |
+| 本頁 | 九塊官方積木各自為什麼出、讓你多做出什麼、怎麼疊、怎麼挑 | 2026-09-12 |
 | [[entities/managed-agents]] | 代管平台這個產品本身：現況、計費算式、各零件成熟度、歷史 | 2026-09-11 |
 
 ---
@@ -297,3 +297,4 @@ claude self-hosted-runner
 - 2026-09-11：anthropic-sdk-python v1.5.0 為 Managed Agents 新增 auto mode 工具權限設定，積木層級無變動（細節見 [[entities/managed-agents]]）。
 - 2026-09-12：改以「一塊積木一張卡」重寫，補上八塊的官方存在理由與可貼上的指令、新增「怎麼疊」與官方三問決策樹；更正 `/goal` 官方專頁、MCP 隧道狀態（研究預覽須申請）與 issue #24798 現況（已關閉、84 則留言）。查證來源：[goal](https://code.claude.com/docs/en/goal)、[sub-agents](https://code.claude.com/docs/en/sub-agents)、[agent teams](https://code.claude.com/docs/en/agent-teams)、[managed agents](https://platform.claude.com/docs/en/managed-agents/overview)。
 - 2026-09-23：第二節補 Agent tool 20 路上限（`CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`）並釐清三處人數上限不互通；「你該用哪個」第 3 問補 worktree 實際指令。查證：[sub-agents](https://code.claude.com/docs/en/sub-agents)、[worktrees](https://code.claude.com/docs/en/worktrees)。
+- 2026-12-05：積木張數對齊——Claude Code Projects 卡（第九張）加入後，頁內「八塊」計數統一改為「九塊」。

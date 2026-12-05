@@ -3,7 +3,7 @@ page: "topics/anthropic-business"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-03"
+last_updated: "2026-12-05"
 last_news_update: "2026-12-03"
 status_main: "ongoing"
 days_since_news: 2
@@ -30,7 +30,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-03
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-12-03
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
@@ -82,8 +82,8 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/anthropic-ipo]] | 上市走到哪、S-1 寫了多少營收和虧損、這些數字是誰說的 | 2026-12-03 |
-| [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-11-29 |
-| [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-11-23 |
+| [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-02 |
+| [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-02 |
 
 #### 算力與資金從哪來
 這一節現在在 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]。
@@ -153,7 +153,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 - **[公司動態] Fast Company（2026-11-25）：Anthropic 報告稱員工有囤積自己摸出來的 AI 使用技巧的傾向，以維持團隊內競爭力**：具體研究方法與受訪規模未見報導（Google News/Fast Company）
 - **[公司動態] Bloomberg（2026-11-25）：Anthropic 擴編蘇黎世辦公室，搶當地 AI 人才**：擴編規模與時程未見報導（Google News/Bloomberg）
 - **[公司動態] Anthropic Research 發布訪談 58 家企業客戶的「Working with AI」報告（2026-11-24，HN 83 分）**：基於 66 次訪談，發現多數企業認為 AI 價值來自提升產出而非純省成本，coding agent 開始讓非技術員工也能寫程式（Anthropic Research；Hacker News）
-- **[公司動態，僅標題可用] Fierce Biotech（2026-11-19）：Anthropic 董事 Vas Narasimhan（Novartis 執行長）公開談用 AI 解決「生物學延遲」**：以 Anthropic 治理職務身分對外表態其本業公司如何應用 AI，具體作法與時程未見報導（Google News/Fierce Biotech）
+- **[公司動態，僅標題可用] Fierce Biotech（2026-11-19）：Anthropic 董事 [[entities/vas-narasimhan|Vas Narasimhan]]（Novartis 執行長）公開談用 AI 解決「生物學延遲」**：以 Anthropic 治理職務身分對外表態其本業公司如何應用 AI，具體作法與時程未見報導（Google News/Fierce Biotech）
 
 %% 2026-11-14：WSJ 疾病研究側寫原在 `### 未歸類`，本輪分派——屬「Anthropic 自己做了什麼」的定位層，非合作／上市／風險三子頁，故留母頁時序；未歸類節已空並移除 %%
 

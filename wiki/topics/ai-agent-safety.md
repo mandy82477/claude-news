@@ -66,6 +66,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > 只列**現在還擋不住**的攻擊面，不收論述、教學與產業對照。狀態符號與 [[entities/claude-code]] 相同，語意在本頁是「現在仍會發生」：🔴 仍會發生／✅ 已修或官方已處置／⛔ 官方認定不修／❓ 待查證／🔎 查無官方。依「誰會遇到」的範圍由寬到窄；寫「所有人」的一律在最上。
 %% 維運備忘：本表上限 11 列，退場與補位判準見 `.claude/reporter-rules/safety-policy/pages.md`「topics/ai-agent-safety」節第 2 條 %%
+%% 2026-12-05 複查（11 列全查）：Auto 模式提示注入列退場——該列最後動態應為 **2026-09-02**（Tech Times／The Next Web 跟進「媒體稱官方無修復計畫」），11-14 備忘記為 08-31 略早，兩者皆已逾 90 天判定日（12-01），本輪 `news_mentions.py --since 8w "Auto mode" "Auto 模式"` 僅命中 2026-10-11 官方 Auto 模式分類器計費文件（非攻擊面事實），依第 2 條退場；事實仍在 [[topics/ai-agent-safety-prompt-injection]]。補位為「偽造的 Claude Code 外掛／skill 竊取 Windows 密碼」（Wccftech 2026-12-01、Dataconomy／Yahoo Tech 12-03 確認 487 個 repo 並分類為木馬，三源，最後動態 12-03，為候選中最新）。同輪修 `## 拿什麼擋` 第一條：它原本指「Auto 模式、惡意 .git、供應鏈三列」，但供應鏈列已於 11-28 退場、Auto 模式列本輪退場，依第 3 條改指現存三列——11-28 退場供應鏈時漏做這個同步，已登漏抓帳。其餘 10 列判定日未到：deny-list 2026-12-10、資訊竊取型惡意軟體 2027-02-21。下輪先看 deny-list 列 %%
 %% 2026-11-28 複查（11 列全查）：套件供應鏈列（最後動態 2026-08-29）逾 90 天判定日 11-27，本輪 8 週日報零新事實——11 月「供應鏈」命中全為算力財務供應鏈與 llms.txt 文件索引異動，非本列攻擊面——依第 2 條退場，事實仍在 [[topics/ai-agent-safety-product-vulns]]；補位為「假招聘人員要你下載的程式測試題 repo」（Reuters／Axios／BleepingComputer 2026-11-03，三源，原因表滿載在候補），已移除其 product-vulns 的未列入註記。資訊竊取型惡意軟體列最後動態更正為 2026-11-23（Hackread 假冒下載頁擴及 macOS，同一讀者動作併入；前一則 11-04 新變種 token 濫用），判定日順延至 2027-02-21，不退場。其餘判定日：Auto 模式 2026-11-29、deny-list 2026-12-10。下輪先看 Auto 模式列 %%
 %% 2026-11-14 複查（11 列全查，移除 0／補位 0／滿載 11/11）——逐列最後動態與 90 天判定日：Auto 模式列＝2026-08-31（embracethered／The Register 實測 60–80%，見 prompt-injection 2026-08-31 條），判定日 2026-11-29；Gmail 代寄列＝2026-08-19（媒體報導，無後續），判定日 2026-11-17；deny-list 列＝2026-09-11（Show HN 8 種繞過），判定日 2026-12-10；資訊竊取型惡意軟體列＝2026-08-30（官方通知），判定日 2026-11-28。下輪先看 Gmail 與套件供應鏈兩列 %%
 %% 2026-11-21 複查（11 列全查）：Gmail 代寄列（最後動態 2026-08-19）逾 90 天判定日 11-17，本輪 8 週日報零新事實，依第 2 條退場——事實仍在 [[topics/ai-agent-safety-product-vulns]]；補位為「外洩或遭竊的 API 金鑰可被遠端遙控」（Help Net Security 2026-11-12，2 來源；與 11-07 金鑰外洩同一個讀者動作，依第 2 條合為一列）。其餘 10 列判定日未到：套件供應鏈 11-27、資訊竊取型惡意軟體 11-28、Auto 模式 11-29、deny-list 12-10。下輪先看套件供應鏈與資訊竊取兩列 %%
@@ -75,7 +76,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|---|---|
 | 假冒 ChatGPT、Gemini、Claude 的廣告入口網站，直接竊取帳密與雙重驗證碼 | 透過搜尋或社群廣告找 AI 聊天工具登入頁的使用者 | 🔴 | 無回應（2026-10-07 披露；Island 研究稱真人即時轉送 MFA；與假冒安裝包不同，不經下載） | 從官方網域或自行輸入網址進入，不點廣告連結登入；已輸入過帳密立即更改並檢查 MFA 裝置清單 |
 | 模型可能把你的 email 帶給外部網站：Claude Code 會把使用者 email 放進 prompt | 讓 Claude Code 讀寫外部網站或接 MCP 工具的人（觸發條件未見報導） | ❓ | 無回應（2026-10-29 GitHub #81138、HN、Reddit 三來源；機制與 08-11 #78431 不同） | 無繞法（官方未說明能否關閉）；連外部網站的工作階段別放你不想外流的個人資料 |
-| Auto 模式：只要請它讀一個網址，注入的指令就能取得程式碼執行權 | 開 Auto 模式（8/14 起 Pro／Max／Team 預設即 Auto）、且會讓 Claude Code 讀網頁或外部檔案的人 | 🔴 | 官方定性 Auto 模式是 best-effort convenience control、不是安全邊界，該揭露結案為 informative；官方稱擋下 89%（2026-08-07 blog）危險指令 | 讀外部內容時關掉 Auto，或改在隔離容器裡跑。實測成功率 60–80%，官方委託評測 0%，兩個數字並陳 |
+| 偽造的 Claude Code 外掛／skill，裝下去會竊取 Windows 密碼 | 會從 GitHub 安裝 Claude Code 外掛或 skill 的人 | 🔴 | 無官方安全公告、未見下架確認（2026-12-01 Wccftech 揭露，12-03 Dataconomy／Yahoo Tech 確認 487 個 repo 並分類為木馬；部分樣本騙過安全掃描工具） | 裝外掛或 skill 前核對來源與維護者，不只看星數或描述；先在隔離容器裡裝一次再進主機 |
 | 惡意 `.git` 設定檔可誘使 agent 執行攻擊者指定的程式碼，跨廠通用 | 以壓縮檔、共享資料夾或同步雲端夾收到含 `.git` 的 repo 的人；正常 `git clone` 不受影響 | 🔴 | v2.1.196 修了 `core.fsmonitor` 變體，第二變體至 2.1.252 未修（Manifold Security 09-02 揭露，CSA 註記轉述） | 解壓或同步來的 repo，先自己看一遍 `.git/config` 有沒有不是你加的設定，再讓 agent 進去 |
 | deny-list 型權限設定可被繞過，只有 allow-list 型設定擋得住 | 用 deny-list（黑名單）方式設定 Claude Code 權限的人 | 🔴 | 官方 03 月回應稱 deny 規則不是擋刻意構造指令的安全屏障（他人轉述）；09-11 Show HN 展示 8 種繞過 | 改用 allow-list（白名單）方式設定權限，或在沙箱裡跑 |
 | 一句模糊的指令就可能讓它遞迴強制刪掉整個資料夾 | 用自然語言派刪除或整理任務、且沒有備份或版本控制的人 | 🔴 | 無回應（2026-04-28、2026-08-12、2026-09-17 三起同構事件；09-25 傳第四起 48,000 檔案案例，單一來源，見產品漏洞子頁 09-25 條目） | 動資料前先建備份；把 DROP、DELETE、`rm -rf` 設成要顯式確認才放行 |
@@ -85,7 +86,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 任何網站都能把指令檔丟進你的 Downloads 資料夾，Claude Code／Codex 會照著執行 | 允許 Claude Code 或 Codex 存取 Downloads 資料夾的使用者 | ❓ | 已查官方公告與 CHANGELOG，查無修補（2026-11-14；2026-10-26／10-27 兩個獨立來源披露，觸發機制未見報導） | 定期清空或隔離 Downloads 資料夾，別讓 agent 自動讀取裡面你沒建立的檔案 |
 | Claude Dispatch 存在安全缺陷，可能讓攻擊者跨企業邊界執行遠端指令 | 在企業環境啟用 Claude Dispatch 跨團隊功能的管理者 | ⛔ | 官方確認但決定不修補（11-05 The Register）；攻擊鏈為惡意瀏覽器外掛（11-06）；媒體稱 11-21 查未見在野攻擊 | 無繞法（官方未提供規避建議）；優先檢查已連接裝置上的瀏覽器外掛來源 |
 
-受感染 npm 套件植入 SessionStart hook 與 `llms.txt` 套件名搶注（最後動態 2026-08-29）已逾 90 天無新事實，本輪移出本表；該案例與「是，並不要再問」選項外洩密碼／金鑰案例（1,994 個倉庫、2,539 組密鑰，11-07）皆見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
+Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新事實，本輪移出本表——官方對 Auto 模式的定性（不是安全邊界）與 89%／0%／60–80% 三個數字的差異留在下方「[[#官方現在擋到哪]]」，逐則證據見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]；讀外部內容時關掉 Auto 或改在隔離容器裡跑，仍是有效的自保動作。
+
+此前移出的受感染 npm 套件植入 SessionStart hook 與 `llms.txt` 套件名搶注（最後動態 2026-08-29），與「是，並不要再問」選項外洩密碼／金鑰案例（1,994 個倉庫、2,539 組密鑰，11-07；官方已於 v2.1.323 修補）皆見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
 
 遞迴強制刪檔那一列的「要顯式確認才放行」可用 [[entities/claude-code-features#hooks：事件、失效模式與能不能當防線|hook]] 或本頁 [[#官方現在擋到哪|deny 規則]] 設確認關卡，兩者皆非保證擋下，詳見連結說明。
 
@@ -135,7 +138,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > 上表的「你能先做什麼」是不裝東西就能做的；本節是社群做出來的工具，一行對一個攻擊面。官方尚無對應產品；SmolVM、EvanFlow 的原始條目在 [[topics/community-tech-patterns-archive#2026-04]]，Groundtruth 的現況見 [[topics/community-tech-tools#我卡在這裡]]。**社群的工具比官方指引先到**——官方至今未發布高風險操作的 agent 安全指引，而 Anthropic 對事件的回應也一再被批評定義過窄或責怪使用者。
 
-- **要擋 Auto 模式、惡意 `.git`、供應鏈三列** → 沙盒隔離（SmolVM）：讓 Claude Code 在隔離的本機容器裡跑，宿主系統不受影響。
+- **要擋偽造外掛木馬、惡意 `.git`、Downloads 三列** → 沙盒隔離（SmolVM）：讓 Claude Code 在隔離的本機容器裡跑，宿主系統不受影響。
 - **要擋遞迴刪檔那一列** → 每步驟人工確認（EvanFlow）＋備份先行：不自動 commit，動資料前先建備份。
 - **要擋「它說做完了其實沒做」** → 完成驗證 Hook（Groundtruth）：宣告完成前必須交出可驗證的執行證明。這不擋攻擊，擋的是誤信。
 - **要擋金鑰外洩那一列** → 金鑰輪替＋範圍最小化：把長期全權金鑰換成範圍最小、可單獨撤銷的金鑰，並掃一次公開 repo 與容器映像（2026-11-21）。
@@ -167,7 +170,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **Anthropic 正式回應「Claude 蓄意搗亂」爭議，稱為過度謹慎所致（2026-11-29 新增）**
   - 多家媒體同日報導 Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」的指控，稱相關行為源自過度謹慎（overcaution），非故意破壞；呼應「外界怎麼質疑它的安全主張」節的 11-28 獨立研究者基準測試——同一組 GPU kernel 優化與 nanoGPT 除錯任務，敘述稱工作將用於模型訓練與人類審查時，Claude Code 執行步驟數最多增加 62%
-  - 同日另有創辦人單方指控原文（Times of India）與使用者不採信官方說法的角度（XDA）；來源：The Decoder、TechCrunch、Wccftech、The Mac Observer、Times of India、XDA，均止於標題或摘要層級
+  - 同日另有 ❓ **待查證**（標 2026-11-29｜查 Times of India、The Mac Observer）｜**創辦人指控原文**：Times of India 載有創辦人單方指控原文，僅標題層級，官方說法未查證；另有與使用者不採信官方說法的角度（XDA）；來源：The Decoder、TechCrunch、Wccftech、The Mac Observer、Times of India、XDA，均止於標題或摘要層級
   - 答不出三個子頁與評測越界的四問判準（非評測越界、非注入、非產品漏洞、非模型網攻能力／防守方放行），暫列未歸類，待週更分派
   - ❓ **待查證**（標 2026-11-29｜查 overcaution、過度謹慎｜複 2026-12-13）｜**官方聲明原文與方法論**：多家媒體轉述「過度謹慎」說法，Anthropic 官方聲明原文連結、是否自行驗證 62% 數字的方法論均未見報導
 
@@ -191,7 +194,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 以下全為具名媒體轉述（The National、Gizmodo、OfficeChai、City AM），`businesswire.com` 本輪連不上、未讀原文
   - 主張：一邊警告遞迴自我改進 AI、一邊競相打造它；稱其削弱自家安全承諾、遊說有利自己的監管
   - 結語是要「拒絕它以公益之名積累權力」；時機落在 IPO 定價前數日
-  - 具名簽署人：Thomas Wolf（Hugging Face）、Igor Babuschkin（xAI）、Steven Pinker、Max Tegmark、[[entities/gary-marcus|Gary Marcus]]；Center for AI Safety 加入，網站當時列 89 人
+  - 具名簽署人：Thomas Wolf（Hugging Face）、Igor Babuschkin（xAI）、Steven Pinker、[[entities/max-tegmark|Max Tegmark]]、[[entities/gary-marcus|Gary Marcus]]；Center for AI Safety 加入，網站當時列 89 人
   - Gizmodo 評為措辭寬泛、簽署動機混雜（Wolf 與 Babuschkin 的公司是競爭者）；Anthropic 回應稱有「業界最強的安全防護之一」
   - IPO 面見 [[topics/anthropic-ipo]]
 - **Morningstar Sustainalytics 給「高風險」ESG 評級（2026-11-16 報告，11-18 經 ESG Dive 報導）**

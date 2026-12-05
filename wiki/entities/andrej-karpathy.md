@@ -80,7 +80,7 @@ Andrej Karpathy 為知名 AI 研究者，已於 2026-05-19 加入 Anthropic pre-
 
 ## 參考來源
 
-- [[news/2026-11-29]]（Claude Code 分析 31 份聯邦資料集建構美國地圖；Anthropic 職務說明報導，待查證，見上方歷史記錄）
+- [[news/2026-11-29]]（Claude Code 分析 31 份聯邦資料集建構美國地圖）；❓ **待查證**（標 2026-11-29｜查 pre-training 團隊、Nacionale）｜**Anthropic 職務說明**：Nacionale 報導稱其帶領以 Claude 加速 AI 訓練的團隊，是否與既有定位一致見歷史記錄首條
 - [[news/2026-05-17]]（CLAUDE.md 維護討論首次引用）
 - [[news/2026-05-22]]（engramx 工具引用 Karpathy 加入 Anthropic 後的規則）
 - [[news/2026-08-02]]（Karpathy 本人 X 貼文，Claude Opus 3D 建構案例；已查實，見上方 callout）

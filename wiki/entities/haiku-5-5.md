@@ -103,7 +103,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 項目 | 評分 |
 |------|------|
-| 社群熱度 | 🔥🔥🔥🔥（Hacker News＋Blog／Simon Willison＋HN Repo Bridge 合計 1,005 分，3 個來源，2026-10-08 查核；同步 [[feature-radar]]）|
+| 社群熱度 | 🔥🔥🔥（Hacker News＋Blog／Simon Willison＋HN Repo Bridge 合計 1,005 分，3 個來源，2026-10-08 查核；同步 [[feature-radar]]）|
 | 試用價值 | ⚡ 有條件推薦（精確牌價與 context 細節見上方表格）|
 | 最適合 | 官方稱：高流量成本敏感任務（摘要、壓縮、分類、DB 查詢）、Opus 5.5／Sonnet 5.5 的編碼 subagent、即時客服／瀏覽器操作 |
 | 不適合 | 待補 |

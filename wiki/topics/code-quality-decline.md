@@ -1,11 +1,11 @@
 ---
 page: "topics/code-quality-decline"
 kind: "topic"
-status: "ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應）"
+status: "monitoring（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-11-15 後日報無新社群訊號）"
 domain: "🌐 社群"
-last_updated: "2026-11-28"
+last_updated: "2026-12-05"
 last_news_update: "2026-11-15"
-status_main: "ongoing"
+status_main: "monitoring"
 days_since_news: 20
 parent: null
 children: "['topics/code-quality-decline-archive']"
@@ -25,10 +25,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Code 效能退步事件
 
-**狀態：** ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應）
+**狀態：** monitoring（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-11-15 後日報無新社群訊號，有新訊號即回 ongoing）
 **領域：** 🌐 社群
 **開始日期：** 2026-03（推測）
-**最後更新：** 2026-11-28
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-11-15
 
 > **Fable 5.2 上線後出現額度與 context 體感抱怨，皆為單一來源**（2026-11-15）

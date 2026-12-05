@@ -1,20 +1,42 @@
 {
   "tool": "scripts/audit_pending_markers.py",
-  "pages_scanned": 153,
+  "pages_scanned": 163,
   "totals": {
-    "legacy_total": 23,
-    "already_new_syntax": 265,
-    "P": 17,
-    "M": 4,
-    "R": 2,
-    "U": 0
+    "legacy_total": 19,
+    "already_new_syntax": 324,
+    "P": 10,
+    "M": 5,
+    "R": 3,
+    "U": 1
   },
   "records": [
+    {
+      "id": "b8616ec6",
+      "page": "entities/andrej-karpathy",
+      "file": "wiki/entities/andrej-karpathy.md",
+      "line": 83,
+      "word": "待查證",
+      "cls": "P",
+      "cls_reason": "",
+      "shape": "list",
+      "in_table_cell": false,
+      "cell_len": null,
+      "segment": "Anthropic 職務說明報導，待查證，見上方歷史記錄）",
+      "event_dates": [
+        "2026-11-29"
+      ],
+      "wikilinks": [
+        "news/2026-11-29"
+      ],
+      "domain": "👤 人物",
+      "reporter": "wiki-reporter-people",
+      "backfilled": false
+    },
     {
       "id": "47609bf0",
       "page": "entities/claude-code-known-issues",
       "file": "wiki/entities/claude-code-known-issues.md",
-      "line": 54,
+      "line": 55,
       "word": "待查證",
       "cls": "M",
       "cls_reason": "符號圖例",
@@ -23,28 +45,6 @@
       "cell_len": null,
       "segment": "每條開頭的狀態標記回答「現在還會發生嗎」：🔴 未修復 / ✅ 已修復（註明修復版本）/ ⛔ 官方拒修 / ❓ 待查證",
       "event_dates": [],
-      "wikilinks": [],
-      "domain": "🛠️ 工具/功能",
-      "reporter": "wiki-reporter-features",
-      "backfilled": false
-    },
-    {
-      "id": "cb5f2618",
-      "page": "entities/claude-code-known-issues",
-      "file": "wiki/entities/claude-code-known-issues.md",
-      "line": 83,
-      "word": "未證實",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "list",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "未修補**：CHANGELOG 與官方安全公告（2026-11-14 查）均無 fsmonitor 或第二變體條目，官方未證實",
-      "event_dates": [
-        "2026-09-02",
-        "2026-12-14",
-        "2026-11-14"
-      ],
       "wikilinks": [],
       "domain": "🛠️ 工具/功能",
       "reporter": "wiki-reporter-features",
@@ -71,31 +71,32 @@
       "backfilled": false
     },
     {
-      "id": "94be9fbf",
-      "page": "entities/mythos",
-      "file": "wiki/entities/mythos.md",
-      "line": 193,
-      "word": "官方未載",
+      "id": "5a85681f",
+      "page": "entities/daniela-amodei",
+      "file": "wiki/entities/daniela-amodei.md",
+      "line": 49,
+      "word": "待查證",
       "cls": "P",
       "cls_reason": "",
       "shape": "prose",
       "in_table_cell": false,
       "cell_len": null,
-      "segment": "Claude Mythos 5.1 導入 Wayfinder Frontier AI 資安服務**（Anthropic 官方未載",
+      "segment": "2026-11-28，The Times 投書稱「說服 Anthropic 億萬富翁捐出財富」，是否包含本人未見確認（待查證，另見 [[entities/dario-amodei]]）",
       "event_dates": [
-        "2026-10-29",
-        "2026-12-14"
+        "2026-11-28"
       ],
-      "wikilinks": [],
-      "domain": "🤖 模型",
-      "reporter": "wiki-reporter-models",
+      "wikilinks": [
+        "entities/dario-amodei"
+      ],
+      "domain": "👤 人物",
+      "reporter": "wiki-reporter-people",
       "backfilled": false
     },
     {
       "id": "31ad6471",
       "page": "entities/opus-5",
       "file": "wiki/entities/opus-5.md",
-      "line": 215,
+      "line": 218,
       "word": "官方未載",
       "cls": "P",
       "cls_reason": "",
@@ -105,27 +106,6 @@
       "segment": "傳聞：Opus 5.2 疑似秘密試行（官方未載 🔎查無官方⟨Q-03⟩）",
       "event_dates": [
         "2026-09-15"
-      ],
-      "wikilinks": [],
-      "domain": "🤖 模型",
-      "reporter": "wiki-reporter-models",
-      "backfilled": false
-    },
-    {
-      "id": "363e93ea",
-      "page": "entities/opus-5",
-      "file": "wiki/entities/opus-5.md",
-      "line": 262,
-      "word": "官方未載",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "list",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "**單一部落格稱 Opus 5.2 秘密試行，官方未載**：",
-      "event_dates": [
-        "2026-09-15",
-        "2026-11-30"
       ],
       "wikilinks": [],
       "domain": "🤖 模型",
@@ -242,6 +222,50 @@
       "backfilled": false
     },
     {
+      "id": "17cb4421",
+      "page": "metrics",
+      "file": "wiki/metrics.md",
+      "line": 33,
+      "word": "官方未載",
+      "cls": "M",
+      "cls_reason": "符號圖例（多狀態符號同行）",
+      "shape": "table",
+      "in_table_cell": true,
+      "cell_len": 1049,
+      "segment": "**本輪 5c 五度清零：53 筆 → 0（四組並行：查實 10／確認官方未載 29／失效移除 3／依日報或具名媒體收斂 11）**",
+      "event_dates": [
+        "2026-11-21",
+        "2026-11-14",
+        "2026-11-20"
+      ],
+      "wikilinks": [],
+      "domain": null,
+      "reporter": null,
+      "backfilled": false
+    },
+    {
+      "id": "27d34d36",
+      "page": "metrics",
+      "file": "wiki/metrics.md",
+      "line": 34,
+      "word": "官方未載",
+      "cls": "R",
+      "cls_reason": "POST「收斂」",
+      "shape": "table",
+      "in_table_cell": true,
+      "cell_len": 1185,
+      "segment": "查實 12／確認官方未載 26／依日報收斂 6**",
+      "event_dates": [
+        "2026-11-28",
+        "2026-11-14",
+        "2026-11-27"
+      ],
+      "wikilinks": [],
+      "domain": null,
+      "reporter": null,
+      "backfilled": false
+    },
+    {
       "id": "023a42af",
       "page": "topics/ai-agent-safety-archive",
       "file": "wiki/topics/ai-agent-safety-archive.md",
@@ -260,17 +284,17 @@
       "backfilled": false
     },
     {
-      "id": "2d08048a",
-      "page": "topics/ai-agent-safety-product-vulns",
-      "file": "wiki/topics/ai-agent-safety-product-vulns.md",
-      "line": 223,
+      "id": "e2b9c114",
+      "page": "topics/ai-agent-safety-cyber",
+      "file": "wiki/topics/ai-agent-safety-cyber.md",
+      "line": 93,
       "word": "未證實",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "list",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "一則韓文報導標題稱其嘗試共享 API 資料，未證實",
+      "cls": "U",
+      "cls_reason": "表格列無日期且無 wikilink，無從推探針",
+      "shape": "table",
+      "in_table_cell": true,
+      "cell_len": 38,
+      "segment": "Bloomberg（3 個來源跟進），僅標題可用，第三方說法，官方未證實",
       "event_dates": [],
       "wikilinks": [],
       "domain": "🏛️ 政策/安全",
@@ -278,17 +302,17 @@
       "backfilled": false
     },
     {
-      "id": "68ac3c0e",
-      "page": "topics/ai-agent-safety-product-vulns",
-      "file": "wiki/topics/ai-agent-safety-product-vulns.md",
-      "line": 417,
+      "id": "0a081969",
+      "page": "topics/ai-agent-safety-cyber",
+      "file": "wiki/topics/ai-agent-safety-cyber.md",
+      "line": 151,
       "word": "未證實",
       "cls": "P",
       "cls_reason": "",
       "shape": "list",
       "in_table_cell": false,
       "cell_len": null,
-      "segment": "後在 SECURITY.md 加註謹慎使用 STDIO（與讀到的 python-sdk 版本不符，可能指別的 repo，未證實），未改架構",
+      "segment": "*：屬第三方拿 Claude 打第三方的濫用案例，與既有朝日新聞、CrowdStrike 南韓銀行案等濫用系列同類，官方未證實也未回應",
       "event_dates": [],
       "wikilinks": [],
       "domain": "🏛️ 政策/安全",
@@ -296,39 +320,17 @@
       "backfilled": false
     },
     {
-      "id": "95f1f716",
-      "page": "topics/ai-agent-safety-product-vulns",
-      "file": "wiki/topics/ai-agent-safety-product-vulns.md",
-      "line": 776,
-      "word": "官方未載",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "list",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "**帳戶餘額遭歸零**：官方未載",
-      "event_dates": [
-        "2026-10-19",
-        "2026-11-22",
-        "2026-11-20"
-      ],
-      "wikilinks": [],
-      "domain": "🏛️ 政策/安全",
-      "reporter": "wiki-reporter-safety-policy",
-      "backfilled": false
-    },
-    {
-      "id": "f72bf470",
-      "page": "topics/ai-agent-safety-prompt-injection",
-      "file": "wiki/topics/ai-agent-safety-prompt-injection.md",
-      "line": 207,
+      "id": "1f7f02b2",
+      "page": "topics/ai-agent-safety-cyber",
+      "file": "wiki/topics/ai-agent-safety-cyber.md",
+      "line": 673,
       "word": "未證實",
       "cls": "P",
       "cls_reason": "",
       "shape": "list",
       "in_table_cell": false,
       "cell_len": null,
-      "segment": "Homeland411 是否即指此類，未證實",
+      "segment": "一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：官方未證實，詳見「## 技術彙整」",
       "event_dates": [],
       "wikilinks": [],
       "domain": "🏛️ 政策/安全",
@@ -339,7 +341,7 @@
       "id": "44135962",
       "page": "topics/ai-agent-safety",
       "file": "wiki/topics/ai-agent-safety.md",
-      "line": 65,
+      "line": 67,
       "word": "待查證",
       "cls": "M",
       "cls_reason": "符號圖例（多狀態符號同行）",
@@ -356,104 +358,28 @@
       "backfilled": false
     },
     {
-      "id": "929ec169",
-      "page": "topics/anthropic-government-policy",
-      "file": "wiki/topics/anthropic-government-policy.md",
-      "line": 267,
-      "word": "官方未載",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "prose",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "**全院重審聲請與裁定**：僅媒體轉述、官方未載",
-      "event_dates": [
-        "2026-09-26",
-        "2026-12-14",
-        "2026-11-14",
-        "2026-09-25",
-        "2026-10-13",
-        "2026-10-13",
-        "2026-12-14",
-        "2026-11-20"
-      ],
-      "wikilinks": [],
-      "domain": "🏛️ 政策/安全",
-      "reporter": "wiki-reporter-safety-policy",
-      "backfilled": false
-    },
-    {
-      "id": "929ec169",
-      "page": "topics/anthropic-government-policy",
-      "file": "wiki/topics/anthropic-government-policy.md",
-      "line": 705,
-      "word": "官方未載",
+      "id": "c8feca5f",
+      "page": "topics/ai-agent-safety",
+      "file": "wiki/topics/ai-agent-safety.md",
+      "line": 170,
+      "word": "單方指控",
       "cls": "P",
       "cls_reason": "",
       "shape": "list",
       "in_table_cell": false,
       "cell_len": null,
-      "segment": "**全院重審聲請與裁定**：僅媒體轉述、官方未載",
-      "event_dates": [
-        "2026-10-13",
-        "2026-12-14",
-        "2026-11-20"
-      ],
+      "segment": "- 同日另有創辦人單方指控原文（Times of India）與使用者不採信官方說法的角度（XDA）",
+      "event_dates": [],
       "wikilinks": [],
       "domain": "🏛️ 政策/安全",
       "reporter": "wiki-reporter-safety-policy",
-      "backfilled": false
-    },
-    {
-      "id": "ac75211a",
-      "page": "topics/code-quality-decline",
-      "file": "wiki/topics/code-quality-decline.md",
-      "line": 207,
-      "word": "官方未載",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "prose",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "文件只給現值、沒有版本沿革，所以「某個 CLI 版本前後有沒有動過」官方未載",
-      "event_dates": [
-        "2026-09-24",
-        "2026-11-14"
-      ],
-      "wikilinks": [
-        "entities/claude-code-known-issues"
-      ],
-      "domain": "🌐 社群",
-      "reporter": "wiki-reporter-community",
-      "backfilled": false
-    },
-    {
-      "id": "a3902be2",
-      "page": "topics/coding-workflow-guide",
-      "file": "wiki/topics/coding-workflow-guide.md",
-      "line": 414,
-      "word": "待查證",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "prose",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "丟給 agent 跑或裝依賴（Binance 63 億美元竊案源頭即偽裝面試的測試題 repo，主流媒體報導，攻擊鏈細節待查證，2026-11-03）",
-      "event_dates": [
-        "2026-11-03"
-      ],
-      "wikilinks": [
-        "entities/claude-code-releases"
-      ],
-      "domain": "💻 開發實務",
-      "reporter": "wiki-reporter-devpractice",
       "backfilled": false
     },
     {
       "id": "d093fead",
       "page": "topics/community-tech-tools",
       "file": "wiki/topics/community-tech-tools.md",
-      "line": 162,
+      "line": 167,
       "word": "存疑",
       "cls": "M",
       "cls_reason": "符號圖例（多狀態符號同行）",
@@ -465,24 +391,6 @@
       "wikilinks": [],
       "domain": "🌐 社群",
       "reporter": "wiki-reporter-community",
-      "backfilled": false
-    },
-    {
-      "id": "25ef6101",
-      "page": "topics/market-signals-ipo",
-      "file": "wiki/topics/market-signals-ipo.md",
-      "line": 800,
-      "word": "官方未載",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "list",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "六至七倍、10-20 倍等認購倍數仍僅見媒體，官方未載",
-      "event_dates": [],
-      "wikilinks": [],
-      "domain": "💼 商業",
-      "reporter": "wiki-reporter-market",
       "backfilled": false
     }
   ]

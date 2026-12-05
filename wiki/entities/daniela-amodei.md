@@ -46,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 Daniela Amodei 是 Anthropic 共同創辦人兼總裁（President），與兄長 [[entities/dario-amodei|Dario Amodei]] 等人從 OpenAI 出走後共同創立 Anthropic。2026-11-25，Forbes（經 Hacker News，51分）報導她與 Dario 在 IPO 期間合計出售價值 5.61 億美元股票；2026-11-21，WSJ 刊出兩人聯合側寫，描述他們在公司壯大、推動史上最大規模 IPO 之後仍想保留創辦初期的風格（僅標題可用）。
 
-2026-11-28，The Times 投書稱「說服 Anthropic 億萬富翁捐出財富」，是否包含本人未見確認（待查證，另見 [[entities/dario-amodei]]）。
+2026-11-28，The Times 投書稱「說服 Anthropic 億萬富翁捐出財富」，是否包含本人未見確認（❓ **待查證**（標 2026-11-28｜查 億萬富翁、捐出財富）｜**投書指涉對象**：僅標題可用；另見 [[entities/dario-amodei]]）。
 
 ## 核心論述
 

@@ -9962,3 +9962,33 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：模型→商業「定價頁 diff 新段落」不登帳：商業記者同輪已收到該則，主編已查證無改價
 - devpractice 沉澱：本日無候選（無 `開發實務` 分類條目）；基準線 563c0b4 → 92dfb91（本輪 wiki 改動未 commit，下輪 diff 會帶到）
 - market 判讀：1 則——IPO 進程線（股價單日漲約 16%、首度升到 $100 以上，三種歸因並存）；⚠️ $100 是盤中或收盤未查證，已登里程碑（複 2026-12-14）
+
+### 2026-12-05 Lint 檢查點 1（進行中）
+
+- 已完成：A 段 1–5（六記者派工與收報、兩層核對、月度蒸餾判定）、5a、5b
+- 下一步：5c（逾期待查證清算，清零制，89 筆）
+- 回報行（暫存）：
+  - 修正矛盾：功能 4 處（claude-code-known-issues #2511 與 #92958 重複條目各刪一筆、平台相容性組計數 109→107；anthropic-agent-stack「八塊積木」→九塊共 7 處；claude-code-experimental 摘要「其餘全在第一階」改為如實階別統計）；商業 3 處（anthropic-business 子線路由表 partnerships-compute 11-29→12-02、business-risks 11-23→12-02；pricing 子頁路由表 pricing-history 11-12→11-30）；模型 1 處（opus-4-8 現況帶日期舊事件改寫為無日期定位段）；人物／安全政策／社群：無
+  - 補連結：人物 3 頁（max-tegmark ← topics/ai-agent-safety、satya-nadella ← topics/competitor-landscape、vas-narasimhan ← topics/anthropic-business，三頁原入邊為 0）；其餘五類全庫入邊皆 ≥1
+  - 狀態更新：topics/market-lessons monitoring→ongoing（3c 回升邊，最後新聞更新 11-28 距今 7 天）；topics/code-quality-decline ongoing→monitoring（最後新聞更新 11-15 距今 20 天，11-15 後無新「變笨」社群訊號）
+  - resolved 收尾：無活頁 resolved；各類封存頁（人物 4、安全政策 4、商業 9、社群 4、模型 5、功能 1）callout 齊全、留原路徑不遷移
+  - 新增 entities：無（步驟 4 掃描未見被提及 3 次以上而無專頁者）
+  - 呈現品質：全部通過（過程中修復：功能 claude-code-known-issues 重複條目與計數、claude-code-experimental 摘要流水帳、anthropic-agent-stack 計數；商業 pricing／anthropic-business 路由表日期；模型 opus-4-8 現況；社群 community-tech-tools 兩處儲存格超長已縮限內）。📋 待辦 1 頁：entities/claude-code `## 現況` 的「近期平台與文件異動」約 20 筆帶日期條列侵蝕現況，屬結構性搬遷，本輪未動
+  - 入口層健檢：>500 行頁共 21 頁（安全政策 5、社群 10、商業 3、功能 2、人物 0、模型 0）皆已具 delta-first callout ＋ 概覽／月份分組，無補結構；無語意分岔或死案候選回報
+  - 待查證回訪：已更新 0 筆（六類探針回掃 11-21～12-04 日報，僅模型 Opus 5.6 一筆已帶 `訊 2026-11-26`，其餘命中皆為標記當日原報導，不構成後續）；已改註「日報無後續、官方未查證」0 筆；舊語法回填 6 筆（配額 6：安全政策 4＝ai-agent-safety-cyber 3／ai-agent-safety 1，人物 2＝andrej-karpathy 1／daniela-amodei 1；盲區 6→0）
+  - 蒸餾候選（3h）：提案 40 個時段（模型 8、功能 7＋1、商業 14、安全政策 6、社群 3、人物 2），已執行 0 個／例外待主編核（各類回報的錨點入邊皆 0，但例外 2「該時段是否為 callout 或摘要事實的唯一細節出處」記者未逐段驗證，交主編 C 段後裁決）
+  - 月度蒸餾／記者成長迴路（A 段，月度）：本輪為 2026-12 首次 lint（`wiki/metrics.md` 12 月尚無列），已執行——近 30 天 `wiki/log.md` 無「退回」記錄，品質備註 3 筆（11-30 補跑日：Google News 長 URL 抄錯〔模型／人物／安全政策〕、topic-watch slug 誤寫為 hacker-news〔安全政策〕、補跑日 callout 未覆寫〔全體〕）。按「記者類別 × 錯誤型態」統計：「來源 URL／slug 抄錯」型態 2 次（模型、人物、安全政策同輪）≥ 2 → 產出立法提案 1 條；其餘皆 1 次列觀察中
+  - lint 自我遵守率：6/6 位記者回報一次過（3a–3h 八項＋轉知處置共九項皆有明確結果），退回 0 位
+  - 行為層抽驗：擲骰 seed `2026-W49` → 20 項「已修復／已更新」宣稱中抽中第 2 項（功能記者：claude-code-known-issues #2511 重複條目刪除）。主編親自開檔核對：`grep 2511` 現僅 L317 一處（Session 組），平台相容性組該筆與兩條維運備忘已移除，組標頭 109→107 條，`git diff` 與宣稱一致 → **如實**
+  - 懸置語法 WARN：待 5c 完整報告處理
+  - 熱度降溫（5a）：檢查 25 條（熱度 ≥🔥🔥），降 11 條——Message Threads API 🔥🔥🔥→🔥🔥、Claude Duet 🔥🔥🔥🔥🔥→🔥🔥🔥🔥、Auto mode 設定 🔥🔥→🔥、Haiku 5.5 🔥🔥🔥🔥→🔥🔥🔥、Claude Mods 🔥🔥🔥→🔥🔥、Sonnet 5.5 🔥🔥🔥🔥→🔥🔥🔥、Opus 5.5 預設 🔥🔥🔥→🔥🔥、Fable 5.1 🔥🔥🔥🔥🔥→🔥🔥🔥🔥、Opus 5 🔥🔥🔥🔥→🔥🔥🔥、Sonnet 5 🔥🔥🔥🔥→🔥🔥🔥、Claude Tag 🔥🔥→🔥；同步 entities 頁 6 處（haiku-5-5、sonnet-5-5、opus-5-5、claude-mods、opus-5、sonnet-5；claude-tag 已在 🔥 下限不動，fable-5 對照現行世代 5.2 那一列故不同步 5.1）。⏳ 逾期：13 條，處置（升 0／降 0／加註 2＋刷新掃至日 4＋已加註本輪跳過 7）。另 5a 第 6 條 npm 通道現值已寫入：`stable`＝2.1.332、`latest`＝2.1.337（查證 2026-12-05，stable 本週前進 6 個版號），entities/claude-code 與 entities/claude-code-releases 同批更新
+  - 跨家榜單週更（5b）：雲端 egress 未開（leaderboard 組探測 PARTIAL 1/12，僅 github.com 通），跳過
+- 主編判定（至今）：
+  - 5a 別名品質：首輪以 wiki slug 當第二別名（如 `opus-5-5`）導致 6 條模型列假零命中，`news_mentions.py` 另對過寬詞（「Opus」「Fable」「外掛」）直接拒絕執行。改以官方 model id（`claude-opus-5-5` 等）與具體版號重跑後才定案降溫清單——判定：假零命中若照降，會把現行世代旗艦誤判為沒人討論，寧可多跑兩輪
+  - 5a L42 Enterprise Admin Console：首輪零命中但 12-04 日報實有 v2.1.336 事實，係別名未覆蓋；改用版號重查後命中 12-04，判定不降
+  - 5a L80 Auto mode 免計費 classifier：命中 11-15，逐條看原文行確認是該功能本身的 GitHub 缺陷回報（分類器誤擋帳號擁有者自己的排程任務），屬真命中，判定不降
+  - 月度判斷：`wiki/metrics.md` 2026-12 無列且 11 月首次為 11-14 → 本輪為 12 月首次 lint，3d／3f／月度蒸餾／6g 指標二／6i 月抽／6j 對抗輪全部執行
+- 本機承接（至今）：
+  - 跨家任務榜單週更（5b）因雲端 egress 未開（leaderboard）跳過，留待本機 `/weekly`
+  - 月度蒸餾立法提案 1 條（記者回報「來源 URL／slug 抄錯」型態近 30 天 2 次）：建議改寫 `.claude/reporter-rules/shared.md` 來源歸因節既有條文，要求記者回報 URL 時「從原料逐字複製，不得憑記憶重打或改寫 Google News 長 URL；slug 以 `data/source_registry.json` 既有值為準」。雲端不改規則檔，條文原文已記於此，下次本機 session 由主編依 `.claude/rules/claude-md-edit.md` 流程寫入並跑 `/review-commands`
+  - entities/claude-code `## 現況`「近期平台與文件異動」約 20 筆帶日期條列需搬遷至 features／releases／產品子頁（違反「現況不被時序侵蝕」）：屬頁面結構改動，雲端不動手；判定應搬、由下次本機頁面健檢波執行

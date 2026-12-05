@@ -90,7 +90,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 12-04 | 能力 | BigGo Finance：Claude 用五行程式碼繞過 Rust 編譯器安全防護，官方 repo 另有 178 個同類缺陷未修補 | 單一來源，僅標題可用；發現者身分、具體手法與統計口徑均未載 |
 | 12-03 | 防護 | 8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 同日稱「不要忽視」 | 官方部落格＋HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進；Willison 轉載 Prince 發言 |
 | 12-03 | 能力 | Anthropic 研究團隊發表在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論 | 官方研究＋HN／Google News（3 個來源，13 分），僅標題與摘要層級可用 |
-| 12-03 | 濫用 | Bloomberg：有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法 | Bloomberg（3 個來源跟進），僅標題可用，第三方說法，官方未證實 |
+| 12-03 | 濫用 | Bloomberg：有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法 | Bloomberg（3 個來源跟進），僅標題可用，第三方說法 ❓ 待查證 ⟨Q-01⟩ |
 | 11-30 | 防護 | Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦 | 官方一手（claude.com），日報摘要層級；HN 132 分；TipRanks 另稱 Mythos 協助找出 129,000 個漏洞（僅標題） |
 | 11-30 | 能力 | Anthropic 稱找到可破解 NIST 推動 PQC 標準 ML-KEM／ML-DSA 的多項式量子演算法；CIRG 獨立密碼學社群同日發表初步評估，確認研究屬實 | 官方部落格＋CIRG 聲明（HN 803 分）；Guardian／Reuters／CNBC／BBC／CBS／Euronews／LA Times／Bloomberg／DW 等十餘家媒體同日跟進，正式論文全文未見發布 |
 | 11-30 | 能力 | Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot | 官方一手（〈Finding and fixing an 18-year-old vulnerability in server firmware〉）；The Hacker News 12-01 跟進，僅標題可用 |
@@ -112,6 +112,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 10-21 | 防護 | Anthropic 官方研究文章說明用 Claude 分析降低程式碼攻擊面，HN 105 分／71 則留言 | 官方一手＋HN；具體方法論與量化成效數字未見全文，僅標題可用 |
 | 10-21 | 濫用 | 朝日新聞：AI 相關網路攻擊所用伺服器上發現 Claude Code 蹤跡 | Google News／朝日新聞；僅標題可用，攻擊鏈細節未載 |
 | 10-19 | 摩擦 | GitHub #84352 留言數持續攀升至 201 則、👍29，本日互動數最高的開發者回報 | Issue 一手回報；官方仍未公開回應或修復時程 |
+
+**懸置細節**
+- ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
 ---
 
 ## 技術彙整
@@ -148,7 +151,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **揭露來源**：Google News／Bloomberg.com（12-03 05:01 UTC）；3 個來源跟進，互動 0，原料無可讀內文，僅標題可用
 - **核心主張（僅標題可用）**：報導稱有人把 Claude 當成犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法；具體手法、受害新創身分與 Claude 被利用的環節均未見報導
-- **性質判斷**：屬第三方拿 Claude 打第三方的濫用案例，與既有朝日新聞、CrowdStrike 南韓銀行案等濫用系列同類，官方未證實也未回應
+- **性質判斷**：屬第三方拿 Claude 打第三方的濫用案例，與既有朝日新聞、CrowdStrike 南韓銀行案等濫用系列同類，❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）｜**官方回應**：日報未見 Anthropic 回應，官方說法未查證
 - **可信度評估**：3 個來源同日報導但均僅標題可用，Bloomberg 原文細節未公開，攻擊鏈與是否已有司法調查均未見報導
 - ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2026-12-17）｜**具體手法與司法調查進度**：僅標題可用，詳細犯案手法、受害新創身分與後續司法調查均未見報導
 
@@ -670,7 +673,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### 2026-12-03
 - **[🛠️ 新增，官方一手＋HN] 8 家公司聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 稱「不要忽視、不要低估」**：延續 11-30 PQC 量子演算法系列，詳見「## 技術彙整」
 - **[🛠️ 新增，官方一手] Anthropic 研究團隊發表無通用 bug oracle 找邏輯錯誤的方法論**：詳見「## 技術彙整」
-- **[📋 新增，單一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：官方未證實，詳見「## 技術彙整」
+- **[📋 新增，單一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）｜**官方說法**：日報未見官方回應，官方說法未查證；詳見「## 技術彙整」
 
 #### 2026-11-30
 - **[🛠️ 新增，官方一手] Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦**：Mythos 首度進 GovCloud，詳見「## 技術彙整」
