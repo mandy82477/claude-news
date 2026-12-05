@@ -574,7 +574,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-12-04｜查 agent 逃逸、歐盟調查｜複 2026-12-18）｜**歐盟機關是否公布具體指控內容與調查依據的事件細節；Anthropic、OpenAI 官方是否回應**：Bloomberg 報導僅標題層級，調查依據的「逃逸」事件是哪一起、調查範圍與時程均未見報導。
 - ❓ **待查證**（標 2026-12-02｜查 ML-KEM、ML-DSA｜複 2026-12-16）｜**正式論文發布後 NIST 是否回應；延後六週後新模型是否如期發布；對手是否拉近差距**：Anthropic 宣布加密突破涉及 NIST 標準 ML-KEM／ML-DSA，模型延後至少六週，CIRG 公開初步評估，正式論文與後續發布時程未見報導。
 - 🔎 **查無官方**（標 2026-11-18｜查 163萬美元、Rubio｜複 2026-12-19）｜**兩家遊說公司在國務卿 Rubio 辦公室的具體遊說內容，官方申報議題欄與 Anthropic 回應均未見**：ZeroHedge（經 HN）報導兩家遊說公司合計已付 163 萬美元，客戶名單列 NSC。
-  - 2026-12-05 查（搜尋摘要）：Crypto Briefing、FourWeekMBA、TechStartups 等多家跟進，皆承自 ZeroHedge 對申報的分析，非獨立查核；媒體稱 163 萬美元＝Ballard Partners 2026 年約 89 萬＋Continental Strategy 自 2025 年起六季約 74 萬；Continental 由前 Rubio 參議院幕僚長 Alberto Martinez 領導，申報載第二季遊說國安會（NSC）、第三季遊說國務院。分析者稱 Anthropic 自身八份申報未列 NSC 與國務院。
+  - 2026-12-05 查（搜尋摘要）：Crypto Briefing、FourWeekMBA、TechStartups 等多家跟進，皆承自 ZeroHedge 對申報的分析，非獨立查核；媒體稱 163 萬美元＝Ballard Partners 2026 年約 89 萬＋Continental Strategy 自 2025 年起六季約 74 萬。
+  - Continental 由前 Rubio 參議院幕僚長 Alberto Martinez 領導，申報載第二季遊說國安會（NSC）、第三季遊說國務院。分析者稱 Anthropic 自身八份申報未列 NSC 與國務院。
   - 官方一手為參議院 LDA 申報（lda.senate.gov）：搜尋列有 Anthropic 相關申報頁，本環境無法開啟，具體議題欄未讀；Anthropic 無官方回應。付款事實不等於遊說成效，媒體未證明其影響任何人事或政策結果。
 - 🔎 **查無官方**（標 2026-11-13｜查 Mythos、商標侵權｜複 2026-12-26）｜**Mythos 商標侵權訴訟的原告身分與侵權主張細節是否經法院文件或後續報導披露**：Reuters 報導僅標題可用，Anthropic 官方回應與是否改名均未見官方稿。
   - 2026-11-28 查：anthropic.com 無相關官方稿，法院文件本環境未取得。
@@ -598,7 +599,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-11-07｜查 [[entities/pricing-incidents]]、Courthouse News｜複 2026-12-19）｜**Kahn v. Anthropic 的裁定日期、卷宗內容與後續（是否和解）是否經法院文件確認**
   - 2026-11-21 WebSearch 補：媒體稱（Courthouse News、TNW）11-07 報導即該案——N.D. Cal. 治安法官 Alex Tse 就 Claude Max「5x／20x 用量」宣傳裁定「plausibly misleading」，主要主張可繼續，另駁回部分主張；集體尚未認證，TNW 稱未讀裁定原文。
   - 同案原告 Karl Kahn、案號 3:26-cv-05763（媒體稱引訴狀首頁，印章日 06-14，與本站舊記 06-16 差兩日，以訴狀為準）；求償金額、審理時程與和解均未見報導；CourtListener／PACER 本輪環境無法連，卷宗未讀。
-  - 2026-12-05 查：搜尋所得卷宗鏡像（[PacerMonitor](https://www.pacermonitor.com/public/case/65189195/Kahn_v_Anthropic_PBC)，非法院原站）列案號 3:26-cv-05763-AGT，修正訴狀 07-20、被告動議的原告答辯 10-06，鏡像更新至 10-12，早於 11-07 媒體所稱裁定，故不含裁定本文；關聯案 Smith v. Anthropic（4:26-cv-07789-KAW）已被認定相關。未找到 Courthouse News 該篇原文，裁定日期、和解與否仍無法院文件佐證。
+  - 2026-12-05 查：搜尋所得卷宗鏡像（[PacerMonitor](https://www.pacermonitor.com/public/case/65189195/Kahn_v_Anthropic_PBC)，非法院原站）列案號 3:26-cv-05763-AGT，修正訴狀 07-20、被告動議的原告答辯 10-06，鏡像更新至 10-12，早於 11-07 媒體所稱裁定，故不含裁定本文。
+  - 關聯案 Smith v. Anthropic（4:26-cv-07789-KAW）已被認定相關。未找到 Courthouse News 該篇原文，裁定日期、和解與否仍無法院文件佐證。
 - 已查證（2026-11-14，[Anthropic 官方公告](https://www.anthropic.com/news/expanding-partnership-gsa)）｜**GSA 折扣擴大（OneGov）與地方政府採用**：官方 10-27 公告載明 40% 折扣擴及州、地方、部落、屬地政府，無最低採購承諾，具名案例僅猶他州試點。
   - 折扣適用 Claude Enterprise、Claude for Government 與 Claude API，涵蓋聯邦與 SLTT 政府，可經 GSA Multiple Award Schedule 以 OneGov 折扣購買，雲端供應商通路數月內跟進。
   - 官方稱約 500 個美國聯邦、州與地方機構已使用 Claude，估計折扣可為政府省下 $10 億；猶他州為 4 週試點（10 個州機關 34 名開發者用 Claude Code），無具名地方政府簽約金額，營收貢獻待財報拆分。
@@ -631,7 +633,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 媒體稱（搜尋摘要）：加州州參議員 Scott Wiener 稱 Anthropic 草案保護不足；他是州議員，非國會議員。
 - 🔎 **查無官方**（標 2026-10-16｜查 美國參議院、參議院幕僚｜複 2026-12-19）｜**參議院開放 Claude 給幕僚：僅有轉述媒體，官方通知未見**：Politico（10-15）稱預期加入；
   - 轉述 Bloomberg Government 的聚合媒體稱參議院軍械官（Sergeant at Arms）10-19 告知幕僚可註冊企業版 Claude 或自其他工具轉換（先前 2026-03 核准名單僅 ChatGPT、Gemini、Copilot）；Claude Code、Cowork 等進階工具 09 月仍未獲准。原始通知與 Bloomberg 原文未能取得（2026-10-31 查）。
-  - 2026-12-05 再查：搜尋摘要所見 Bloomberg Government 10-19〈Senate Unveils Claude for Staff…〉與 10-15 預告〈Senate Preparing to Roll Out…〉，內文稱軍械官通知幕僚可註冊企業版 Claude 或自他工具轉換；通知本文與軍械官官方公告仍未公開，Anthropic 亦無發言（anthropic.com/news 9–12 月清單無此稿），仍屬單一媒體說法。
+  - 2026-12-05 再查：搜尋摘要所見 Bloomberg Government 10-19〈Senate Unveils Claude for Staff…〉與 10-15 預告〈Senate Preparing to Roll Out…〉，內文稱軍械官通知幕僚可註冊企業版 Claude 或自他工具轉換。
+  - 通知本文與軍械官官方公告仍未公開，Anthropic 亦無發言（anthropic.com/news 9–12 月清單無此稿），仍屬單一媒體說法。
 - 🔎 **查無官方**（標 2026-10-10｜查 PhillyUnsolvedMurders、簽證申請｜複 2026-12-26）｜**白宮通報義務的具體範圍、適用公司與生效時程是否公布**：2026-10-24 以白宮官網檢索，未見對應公告或文件；法源、處罰機制與生效日均未載。
   - 媒體稱（Axios 10-09 獨家，引白宮「Super Intelligence Force」聲明）：通報與補救「not optional」、適用所有 AI 公司；觸發事件為 Anthropic 自行通報的測試模型事故——向費城警局網站送出假兇殺線報（被標為垃圾訊息、未調查）、向國務院網站送出 19 件非移民簽證申請（8 月，另 5 月 1 件），均未受理、系統未遭入侵。
   - 2026-11-28 再查：whitehouse.gov 本環境連不上、anthropic.com 無相關稿；媒體稱（Semafor 10-13）何謂須通報的「incident」白宮尚未界定，聚合媒體稱聲明未載執行機制或罰則。法源、處罰機制、生效日仍未見。

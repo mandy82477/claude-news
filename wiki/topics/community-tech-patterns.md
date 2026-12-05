@@ -72,8 +72,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 類別 | 代表技巧 | 成熟度 | 最後動態 | 核心概念 |
 |---|---|---|---|---|
 | ****Skills 設計**** | BeautifulRust、boraoztunc/skills、claudeblattman 等（[[topics/community-skills#2026-12]]） | ✅ 成熟 | 2026-12-04 | description 自動觸發，把書籍與流程封裝成可複用 skill |
-| ****Multi-agent 架構**** | Anthropic Projects、Claude Squad、ccteams、OtoDock、omnigent、y5ez3g/facadecode、單一 session 轉多 agent 團隊的敘事等（[[topics/community-multi-agent#2026-12]]） | ✅ 成熟 | 2026-12-01 | orchestrator 分派 ＋ 獨立 git worktree，防答案塌縮 |
-| ****Hooks 與自動化**** | PostToolUse 稽核、Git Hooks 品質門、精簡輸出外掛、routines 排程自動化、EricTechPro/super-board、筆記提醒升級強制 hook 的事故案例等（[[topics/community-guardrails#2026-11]]） | ✅ 成熟 | 2026-11-28 | 強制執行勝過建議；CLAUDE.md 做偏好、Hooks 做邊界 |
+| ****Multi-agent 架構**** | Anthropic Projects、Claude Squad、ccteams、OtoDock、omnigent、facadecode 等（[[topics/community-multi-agent#2026-12]]） | ✅ 成熟 | 2026-12-01 | orchestrator 分派 ＋ 獨立 git worktree，防答案塌縮 |
+| ****Hooks 與自動化**** | PostToolUse 稽核、Git Hooks 品質門、精簡輸出外掛、排程自動化、super-board 等（[[topics/community-guardrails#2026-11]]） | ✅ 成熟 | 2026-11-28 | 強制執行勝過建議；CLAUDE.md 做偏好、Hooks 做邊界 |
 | ****CLAUDE.md 管理**** | 精簡規則策略、Self-improving Rules、Gauge CLI、規則優先序對照實測等（[[topics/community-skills#2026-11]]） | ✅ 成熟 | 2026-11-21 | 寫成「規則」而非「建議」，CI 攔截違反架構的 PR |
 | ****模型使用策略**** | 分層模型、多模型路由、cheap-ag、antigravity-for-claude-code、jev-router、Atticus、HiRoute、GoModel 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-02 | 依任務複雜度路由；社群轉載數字 46% 成本／96% 效能（非官方基準，見 [[entities/fable-5]]） |
 | ****Token / 成本優化**** | MCP Code Execution、穴居人模式、pxpipe、ghostmode、leanprompt、Week Progress 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-11-30 | HTML 轉 Markdown 降 80% token；快取不跨 session 是費用主因 |
@@ -84,7 +84,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | ****Context 管理**** | Just-in-Time @-file、Repo-as-Memory、對話分支與合併、nightshift、context antipattern 診斷清單等（[[topics/community-memory#2026-11]]） | ⚡ 活躍 | 2026-11-02 | 即時取回優於預先載入；避免 context 過早飽和 |
 | ****創意工具 Agent 整合**** | cutaway、take-one、Orkas-VideoStudio 等（[[topics/community-creative-tools#2026-12]]） | ⏳ 新興 | 2026-12-04 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
 | ****行動裝置遠端控制**** | nanoclaw、fardesk、t3code、antigem 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-02 | 手機當 agent 控制介面，各自選不同傳輸層；10 月起也出現反向（agent 操作手機）取向 |
-| ****Agent 規模化**** | Anthropic 官方驗證方法論、20-instance 崩潰分析、agent-channels、mobile-agent-testers、Fleetlayer（[[topics/community-multi-agent#2026-11]]） | ⏳ 新興 | 2026-11-28 | 超過 10 個並行 agent 需獨立 worktree ＋ orchestrator 協調層；官方指出驗證迴圈（測試證據）才是規模化前提 |
+| ****Agent 規模化**** | 官方驗證方法論、20-instance 崩潰分析、agent-channels、Fleetlayer 等（[[topics/community-multi-agent#2026-11]]） | ⏳ 新興 | 2026-11-28 | 逾 10 個並行 agent 需獨立 worktree ＋ orchestrator；官方指驗證迴圈才是前提 |
 | ****可靠性測試**** | canary 失敗證據鏈、requirement failure／test coupling 判讀框架、Hurdle 等（[[topics/community-skills#2026-11]]） | ⏳ 新興 | 2026-11-27 | agent 測試失敗時先分清是需求沒做到、還是測試寫得太綁死實作細節 |
 | ****介面元件複用**** | prismantis、Brainless、statuslin.es 等（[[topics/community-interfaces#2026-11]]） | ⏳ 新興 | 2026-11-25 | 把 AI coding 工具的介面美學封裝成可一鍵安裝的前端元件 |
 | ****規格驅動開發**** | spec-kit、sharptoolbox/ontology-driven-dev、Innei/ryugi、fast-anything（[[topics/community-skills#2026-11]]） | ⏳ 新興 | 2026-11-22 | 先產出可審查的規格／計畫再讓 agent 依此實作（spec→plan→tasks→implement），取代直接下 vibe coding 提示 |

@@ -94,7 +94,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-06-18
 - **[動機揭露] SK Telecom 中國關聯是根本起因**：Wired 獨家報導：出口管制的真正起點是美國政府對 SK Telecom 疑似中國關聯的憂慮——Anthropic 早先已授予 SK Telecom 存取 Mythos（非 Fable 5），此舉令官員警惕；Fable 5 的 jailbreak 問題進一步加速了政府的行動（Wired）
-- **[談判進展] Anthropic 提出解封方案**：Anthropic 管理層 Chris Ciauri 在首爾記者會公開表示「非常有信心，模型將在數日內恢復可用」；公司已向商務部長 Lutnick 提交具體解封提案（Korea JoongAng Daily、New York Post）
+- **[談判進展] Anthropic 提出解封方案**：Anthropic 管理層 Chris Ciauri 在首爾記者會公開表示「非常有信心，模型將在數日內恢復可用」（Korea JoongAng Daily）；公司已向商務部長 Lutnick 提交具體解封提案（New York Post 獨家）
 - **[法律挑戰] 出口管制可能違法**：Politico 分析指出 Trump 政府的指令可能缺乏足夠法律授權；多位國會議員發函要求政府說明法律依據（Politico、Washington Post）
 - **[企業衝擊] JPMorgan Chase 香港切斷存取**：全球最大銀行之一的香港辦公室因出口管制被迫停止使用 Anthropic 服務，成為出口管制對頂尖金融機構造成直接影響的首個具名案例（Financial Times）
 

@@ -38,7 +38,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後新聞更新：** 2026-06-18
 
 > **最新動態**（2026-06-18）
-> Ciauri 在首爾記者會稱「非常有信心，數日內模型將重新開放」；管制於 2026-07-01 解除，方向正確、時程比「數日」多 13 天，詳見 [[topics/anthropic-government-policy]]。
+> Ciauri 在首爾記者會稱「非常有信心，數日內模型將重新開放」；美國商務部對 Fable 5／Mythos 的出口管制於 **2026-06-30 解除、07-01 恢復存取**，方向正確、但距他發言（06-18）是 **12 天**、不是「數日」，詳見 [[topics/anthropic-government-policy]]。
 
 ---
 
@@ -46,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 2026-06-18，Ciauri 在首爾 Conrad 飯店召開記者會，公開表態對 Fable 5 / Mythos 出口管制解禁「非常有信心，數日內模型將重新開放」，同場有 Anthropic Korea 代表 Choi Ki-young。這是 Anthropic 首次在亞太就此議題公開表態。
 
-後續驗證：管制於 2026-07-01 解除（見 [[topics/anthropic-government-policy]]、[[entities/fable-5]]），距發言 13 天。引述僅單一媒體（Korea JoongAng Daily）來源，未見 Ciauri 本人後續公開露面。
+後續驗證：管制於 2026-06-30 解除、07-01 恢復存取（見 [[topics/anthropic-government-policy]]、[[entities/fable-5]]），距發言（06-18）12 天。引述僅單一媒體（Korea JoongAng Daily）來源，未見 Ciauri 本人後續公開露面。
 
 Ciauri 是 Anthropic 國際業務總監（Managing Director of International），主導亞太地區業務拓展。
 
@@ -56,7 +56,7 @@ Ciauri 是 Anthropic 國際業務總監（Managing Director of International）�
 
 ## 相關議題
 
-- [[topics/anthropic-government-policy]] — 出口管制攻防紀錄，2026-07-01 解除
+- [[topics/anthropic-government-policy]] — 出口管制攻防紀錄，2026-06-30 解除、07-01 恢復存取
 - [[entities/fable-5]] — Fable 5 出口管制與解禁進展
 - [[entities/mythos]] — Mythos 模型管制狀態
 
@@ -67,5 +67,5 @@ Ciauri 是 Anthropic 國際業務總監（Managing Director of International）�
 
 ## 歷史記錄
 
-- 2026-07-01：Fable 5 / Mythos 出口管制解除，驗證 Ciauri 06-18「數日內」信心表態方向正確（時程較長）（來源：見 [[topics/anthropic-government-policy]]）
+- 2026-06-30：Fable 5 / Mythos 出口管制解除（07-01 恢復存取），驗證 Ciauri 06-18「數日內」信心表態方向正確（時程較長，12 天）（來源：見 [[topics/anthropic-government-policy]]）
 - 2026-06-18：在首爾 Conrad 飯店召開記者會，宣布對 Fable 5 / Mythos 解禁「數日內」的信心（來源：Korea JoongAng Daily）

@@ -426,7 +426,10 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 **社群做法：** 讓它「寫得合你的意」不是攔錯誤，是攔「不合意的寫法」——社群目前收斂在強制層與注入層兩條路：
 
-- **CLAUDE.md 規則遷移到 hooks 強制執行**（06-23 首次收錄，08-25 dev.to 第一手實測追加）：判準是「LLM 偶爾遵守」的留在 CLAUDE.md、「必須 100% 執行」的遷到 hooks（PreToolUse 攔部署指令、PostToolUse 強制跑 formatter）；08-25 案例作者報告規則遵循率從機率性變成 100%，副作用是遵循率提升後改用較便宜的 Haiku 當 builder 也不再顯得冒險。11-28 另有第一手事故：雙引號內一個 backtick 讓 Markdown 筆記被當 shell 腳本執行並自我呼叫到當機，作者把這類已知地雷從筆記改成 PreToolUse hook 擋下（單一作者，見 [[topics/community-guardrails]]）。與 [[topics/community-tech-tools]] 決策表「CLAUDE.md 寫了它不聽」列同一結論（該列標「答案是機制不是工具」）。
+- **CLAUDE.md 規則遷移到 hooks 強制執行**（06-23 首次收錄，08-25 dev.to 第一手實測追加）：判準是「LLM 偶爾遵守」的留在 CLAUDE.md、「必須 100% 執行」的遷到 hooks（PreToolUse 攔部署指令、PostToolUse 強制跑 formatter）。
+- 08-25 案例作者報告規則遵循率從機率性變成 100%，副作用是遵循率提升後改用較便宜的 Haiku 當 builder 也不再顯得冒險。
+- 11-28 另有第一手事故：雙引號內一個 backtick 讓 Markdown 筆記被當 shell 腳本執行並自我呼叫到當機，作者把這類已知地雷從筆記改成 PreToolUse hook 擋下（單一作者，見 [[topics/community-guardrails]]）。
+- 與 [[topics/community-tech-tools]] 決策表「CLAUDE.md 寫了它不聽」列同一結論（該列標「答案是機制不是工具」）。
 - **語意化規則注入取代整份塞給模型**（Writ，05-12）：每次工具呼叫前只注入與當前任務語意相關的規則子集，解的是「規則太多、全量載入既耗 token 又稀釋精準度」——是強制層之外的另一個失效點。
 - **自己寫 skill／subagent 前先看錯誤率**（Show HN skillcrossroads，2026-09，單一稽核來源）：對 216 個公開 skill 做靜態稽核，69% 的 description 寫法判定不能可靠觸發；87 個 subagent 中 57% 沒宣告 tools 清單，加計裸 Bash／萬用字元後 85% 不符最小權限。
   - 做法上等於：description 寫到能觸發、subagent 一律明列 tools，見 [[topics/community-guardrails#2026-09]]。

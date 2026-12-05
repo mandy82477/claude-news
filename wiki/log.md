@@ -10030,3 +10030,104 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - `topics/community-multi-agent` 的「缺口追蹤」與「誰負責拆分」兩表查證日為 2026-10-09，2026-12-08 起逾 60 天；其「狀態」與「官方怎麼說」欄記者不得自填，須主編重查。判定：本輪未到期故不動，下輪（本機或雲端皆可）必須重查；若「通訊原語」「脈絡交接」兩列重查後仍標「已補」，即符合連續兩次「已補」可移除
   - 月度蒸餾立法提案 1 條（見檢查點 1）仍待本機寫入規則檔
   - entities/claude-code `## 現況`「近期平台與文件異動」約 20 筆帶日期條列需搬遷（見檢查點 1）
+
+## 2026-12-05 Lint
+
+- 修正矛盾：功能 4 處（claude-code-known-issues #2511 與 #92958 重複條目各刪一筆、平台相容性組計數 109→107；anthropic-agent-stack「八塊積木」→九塊共 7 處；claude-code-experimental 摘要「其餘全在第一階」改為如實階別統計）；商業 3 處（anthropic-business 子線路由表 partnerships-compute 11-29→12-02、business-risks 11-23→12-02；pricing 子頁路由表 pricing-history 11-12→11-30）；模型 1 處（opus-4-8 現況帶日期舊事件改寫為無日期定位段）；主編 6 處（**chris-ciauri 出口管制解除日與政策頁對不上**：該頁三處寫「07-01 解除、距發言 13 天」，政策頁查證口徑為「06-30 解除、07-01 恢復存取」，發言日 06-18 → 實為 12 天，四處已統一並補上「什麼管制」；anthropic-government-policy-archive 一條把 Ciauri 記者會引述與向 Lutnick 提交提案兩個事實併一條、兩個來源看不出各屬哪半，已拆明；**anthropic-government-policy「誰在動」表補 Cuéllar 一列**——主掌全球政府關係的人原本在政府政策頁完全不存在；5m 兩個 issue「最後更新」日已失效已更正）
+- 補連結：人物 3 頁（max-tegmark ← topics/ai-agent-safety、satya-nadella ← topics/competitor-landscape、vas-narasimhan ← topics/anthropic-business，三頁原入邊為 0）；商業人物表補 entities/eric-schmidt wikilink（已有專頁卻以純文字呈現）；其餘五類全庫入邊皆 ≥1
+- 狀態更新：topics/market-lessons monitoring→ongoing（3c 回升邊，最後新聞更新 11-28 距今 7 天）；topics/code-quality-decline ongoing→monitoring（最後新聞更新 11-15 距今 20 天）
+- resolved 收尾：無活頁 resolved；各類封存頁（人物 4、安全政策 4、商業 9、社群 4、模型 5、功能 1）callout 齊全、留原路徑不遷移
+- 新增 entities：無（步驟 4 掃描未見被提及 3 次以上而無專頁者）
+- 呈現品質：全部通過（過程中修復見檢查點 1；收尾另修 22 筆新增超限儲存格／條列與 4 筆讀者語言新增命中，其中 6 筆為主編本輪新寫的文字，詳見「主編判定」）
+- 入口層健檢：>500 行頁共 21 頁皆已具 delta-first callout ＋ 概覽／月份分組，無補結構；無語意分岔或死案候選回報
+- 待查證回訪：已更新 0 筆；已改註「日報無後續、官方未查證」0 筆；舊語法回填 6 筆（配額 6：安全政策 4、人物 2；盲區 6→0，收尾另新生 9 筆、抽查全為符號圖例／`%%` 維運備忘／短標記引用的誤報）
+- 蒸餾候選（3h）：提案 40 個時段（模型 8、功能 8、商業 14、安全政策 6、社群 3、人物 2）／已執行 0 個／例外擋下 40 個（例外 2「該時段是否為 callout 或摘要事實的唯一細節出處」各記者皆未逐段驗證，主編判定本輪不核准執行——蒸餾是不可逆的資訊壓縮，在「唯一出處」未逐段驗證前執行會把 callout 的證據基礎抽掉；已記本機承接）
+- 規則檔健檢：
+  - 矛盾：1 處——**「5i. 安全政策兩頁結論表退場複查」的名稱與實際範圍不符**：該步實際覆蓋四頁（ai-agent-safety、-prompt-injection、-cyber、anthropic-government-policy），回報格式也有四段，「兩頁」是舊範圍殘留；出現在 `.claude/skills/wiki-lint-sweeps/SKILL.md` 十五步表、`references/sweeps.md` 節標題、`.claude/skills/wiki-lint/references/log-format.md` 回報行、`docs/cloud-runbooks/weekly-lint.md` 步驟表四處。主編判定：改名為「安全與政策四表結論退場複查」，但該節標題是 registry 登記的錨點契約，四處與 registry 須同批改 → 雲端不改，記本機承接
+  - 引用驗證：全部通過（`check_rules.py` 檢查 3 錨點全綠；檢查 1–7 全綠，檢查 5 coupling hints 為 warn-only）
+  - 遵守率：全部通過（近 3 次 ingest 12-02／12-03／12-04：呈現品質審查 3/3、feature-radar 更新或明寫「本日無新功能」3/3、log 格式 3/3；決策表首選本輪無變動，不適用）
+  - 過期規則（> 60 天）：逾閾值 198 節／在閾值內 33 節（最舊 10 節已逐一確認行為仍吻合現狀，未提刪；198 節為觀測值）
+  - 來源健康：**⚠️ Reddit 連續 18 個資料日 count=0（2026-11-17～12-04），`ok=true` 故無例外告警**——`_fetch_rss()` 把 429 限流吞成 `[]`、`fetch()` 不拋例外，只有「社群來源連續 3 天 count=0」那條能抓，而 11-21／11-28 兩輪均未執行到；已登漏抓帳、`docs/workaround-register.md` 該列由 🟡 升 🔴 並順延複查日至 2026-12-15。其餘來源正常（Google News 僅 11-28 單日 0、未連續；官方型來源 ok=true count=0 屬正常）。發現窗產消對帳：四窗＋ interest 各窗至 12-04 皆有列，inventory 積壓 75→74（排空預估 < 30 天）、knowledge-curation 79（約 16 天），不觸發處置；`repo_star_history.csv` 33,430 行、最新 12-04，E 窗存活。來源記分卡：HHI 0.212、低信譽桶 0 筆，無樣本充足且雙低者，觀察名單空
+  - 跨檔案語意矛盾（6f）：**5 項實質矛盾**（① wiki-ingest checklist.md 用已改名的 radar 節名「從你現在的版本升上去，會遇到什麼」，現名為「升級前要知道的預設值與破壞性變更」；② weekly.md 補掃會改判事實 vs weekly-report SKILL「凍結存檔唯一例外」寫死；③ news-pipeline／wiki-ingest／daily.md 說「foreground 派工」vs guard_roles.py 實際只擋明寫 true，且該 hook docstring H8 與自己的程式碼打架；④ daily-contracts.md 寫 5c「三選一」vs sweeps.md「四選一」，缺的正是 Lane A 唯一合法寫法；⑤ reader-acceptance SKILL :29「❌ 可補頁」vs 同檔 :52「不在本步拆頁建頁、轉 5o」）＋5 項低度不一致＋多處失效交叉引用（sweeps.md 寫「registry 第 101 組」實為 #105／#106 等）。全部屬規則檔 → 雲端不改，判定與修訂文字記本機承接。覆蓋率交代：逐組全文比對約 70/141 組，契約字串型與純看守型做快速過，`build_web.py`／`app.js` 正則端與 `wiki/` 頁面端未驗（記本機承接）
+  - 規則密度（6h）：候選 1 檔（`.claude/reporter-rules/features/pages.md` 309 行／教訓 0.6%）。主編判定：該檔密度超門檻但教訓行比例極低，309 行幾乎全是八個頁面的表格契約與觸發條件，屬「必要長度」而非規則債；不提蒸餾，下輪若再超門檻且教訓比例仍低，評估改為按頁拆檔而非蒸餾。雲端不改規則檔，判定記本機承接
+  - 突變測試（6i）：`mutate` 133 組配對全部在突變後轉紅、無假看守；`hits report` 無步驟達 ≥8 輪警示門檻（6i 自身 9 輪零命中屬設計上的健康值，不列警示；5b 連續 5 輪零命中係 egress 長期未開所致，非檢查失效）。月度另抽 3 個非 registry 檢查做人工突變：`check_cell_limits.py` 本輪實測會紅（收尾 22 筆新增超限確實擋下收工，修完才轉綠）、`check_reader_language.py` 本輪實測會紅（4 筆新增命中，含主編自己寫的 3 筆）、`check_pending_markers.py` 本輪實測會紅（5c 移除標記後基線不符即 FAIL，須 `--rebuild-count`）——三支皆為真看守，非假綠
+  - 對抗輪（6j）：三 agent（冷讀者日報、冷讀者週報＋隨機 3 頁 wiki、prompt reviewer 規則檔）皆 Opus 並行，共 🔴 3／🟡 6／🟢 4＋兩份冷讀者各 8 維度。**wiki 事實缺陷當場修 6 處**（見「修正矛盾」的主編 6 處，其中 chris-ciauri 解除日／天數、archive 來源歸屬、政策頁缺 Cuéllar 三項由冷讀者 B 揭露；另補 john-jumper（162 天）與 tino-cuellar（122 天）兩頁正文的「無新動態」句——該狀態原本只存在於被 `build_web.py` 剝掉的 frontmatter，網站讀者看不到）。**規則檔缺陷 13 項雲端不改**，判定與 reviewer 修訂文字原文全文記本機承接。類型分佈：規格改了機器沒跟 3／承諾無執行點或看守 3／新舊打架與搬家殘留 3／措辭不可判定或已漂 2／指示—輸出混染 2／規格長度與注意力 2
+  - 連結缺口（6k）：相似候選 10 對（補連結 0／併頁候選 0／登記無需連結 0／**本輪未處置 10 對**）；同新聞候選 10 對（同上）。主編判定：兩張表的前 10 對有 7 對的一端是 `overview` 或跨領域樞紐（overview↔market-signals-legal／-customers／anthropic-commitments／rsi-company-disclosures），overview 是週更綜覽頁、刻意不與每個子題互連，屬 ignore 檔的正當候選；但本輪 5c 清零 89 筆已改動 22 頁的引用關係，圖譜分數尚未反映，**判定本輪不據舊分數登記 ignore（登錯會永久隱藏真缺口）**，留待下輪以重算後的分數處置。已忽略 130 對沿用。注意：連續 2 輪全是 c 才需調 `min_score`，本輪為「未處置」非「c」，不計入該計數
+  - 讀者語言（6l）：基線剩 4 頁／60 筆（anthropic-partnerships-compute 32、enterprise-tool-tracker 13、anthropic-ipo 9、anthropic-business-risks 6），本輪清 0 頁，**新增命中 4 筆（K>0）**——全部是本輪新寫的文字，且 3 筆出自主編自己：`topics/ai-agent-safety:125`「取代退場的 Auto 模式一列」、`overview:14`「讓……那一列退場」（「退場」是表格存續的內部判準）、`overview:22`「兩輪 lint 都沒抓到」（「lint」是維運動作名）、`topics/market-lessons:40` callout 寫「結算 15 列、本輪新增 1 課」（整理紀錄寫進 callout，而 callout 會被讀者版日報原樣抄上站）。四筆皆已改寫為讀者語言，閘轉綠
+- 月度蒸餾／記者成長迴路（A 段，月度）：立法提案 1 條／採納 1 條（雲端不改規則檔，條文原文記本機承接）／觀察中 2 條。近 30 天 `wiki/log.md` 無「退回」記錄；品質備註 3 筆，按「記者類別 × 錯誤型態」統計後「來源 URL／slug 抄錯」型態達 2 次（11-30 補跑日，模型／人物／安全政策同輪）→ 立法；另兩筆各 1 次列觀察中（補跑日 callout 未覆寫、topic-watch slug 誤寫為 hacker-news）
+- 品質指標（6g）：
+  - ref 覆蓋率（每週）：**100%**（11-28~12-04，23 條列/23 皆有歸因），缺 ref 日期：無（12-01 當日無日報檔，不計入分子分母）
+  - 採用驗證率（月度）：**radar 面 41 條中 1 條達成（2.4%，僅供判讀）**；tools 面新增 22 工具皆 ⏳、汰除 23 列、升級 0 列
+  - 外部死鏈（每週）：共 23 條疑似死鏈，已標註 23 條（checked_at 2026-12-04，距今 1 天，新鮮；較上輪 15 條增 8 條，新增集中在社群工具頁的偽造／短命 repo，社群記者本輪汰除 23 列時已處置同批來源；anti_bot 301／unverified 11 依規則不派工不標註）
+  - 趨勢判讀：⚠️ **惡化中**（採用驗證率 5.3%→2.4%，⏳ 池由 38 回脹到 41）；ref 覆蓋率連 18 期 ≥96%、持平
+- 跨家榜單週更（5b）：雲端 egress 未開（leaderboard 組 PARTIAL 1/12），跳過
+- 逾期待查證清算（5c）：盤點 89 筆，**清零 ✅**（七度清零，七組並行）；處置 查實 30／確認官方未載 55／失效移除 3／依日報收斂 1，結案回掃上修 22 頁。🎯 本輪目標行原樣抄：「清到 0（待清 89 筆；近 7 天新增 39 筆）」；📈 趨勢行原樣抄：「2026-11-28 0 筆 → 今日 89 筆（+89）」。⚠️ 舊語法盲區 收尾 9 筆（前三頁 ai-agent-safety 2、market-signals-ipo 2、claude-workspace-suite 1），抽查四頁命中全為誤報
+- 歸因忠實度抽查（5d）：抽 5 筆，相符 2／修正漂移 0／未刊出抓取條目 2／無對應 1
+- pricing 通路與乘數（5e）：資料截至 2026-11-21（距今 14 天，未逾 30 天不觸發）；本週無新世代；商業記者轉來 0 筆查證
+- devpractice 週彙整（5f）：候選 落地 4／不寫 7；本週亮點 3 條；缺口回訪 無；跨頁對帳 ✅ 一致；⚠️ 需主編轉知 0 筆
+- 投資訊號回顧（5h）：結算 15 列（✅ 5／❌ 5／～ 5／不可驗證 0），剩餘 ⏳ 15 列
+- 安全兩頁結論表退場（5i）：safety（複查 11 列，移除 1／補位 1／不動 10；三類結論改寫 3 類；未歸類分派 3 則）／injection（訊號表 8 列滿載未汰除、三處則數一致、階梯 7 階）／cyber（網攻表移出 0 列）／gov-policy（複查 8 列，移除 0／補位 0／不動 8；產品節 3 項對 3 列）
+- 商業健康度五表健檢（5j）：指標 10 列（移除 0／補位 0）／風險 6 列（移除 0／補位 0）／合作 6 列／人物 8 人（補 1 處 wikilink）／三大雲 ✅ 無異動／通路快照資料截至 2026-11-21
+- 社群模式概覽退場複查（5k）：列數 21／21（✅4／⚡7／⏳10）／最後動態已重算 21 列／退場 0 列／補位 0 列／合併 0 組／主線 tag 補填 0 則（累計 390/390）／滿載讓位：無
+- 社群討論兩表（5k）：爭論 8/10（還在吵 3／已共識 0／僵住 5）／討論 24/50（移出 12／改標 0）／最後動態已重算 36 列
+- 模型頁世代表（5l）：fable-5 資料截至 2026-11-09（重查 0 列）／護欄三類一致（12-05 對官方說明中心逐字複查）；opus-5 資料截至 2026-11-14（重查 0 列）／官方基準一致／社群獨立複測 無；熱度表 已覆寫 6 頁；跟它怎麼說話 5 頁齊全／補寫 0／重查 0
+- code-quality-decline 三條線（5m）：4 列比對／2 列已改／資料截至 2026-12-05
+- 官方補了沒表（5n）：18 列比對／0 列已改／核對日逾 30 天 0 列（CHANGELOG 已掃到 v2.1.337，2.1.333～337 未補任何一列缺口）
+- 厚頁清單（5o）：11 頁逾 600 行／0 頁逾 60 天未交代切法
+- 讀者模擬：3 題——① Claude Code 重度使用者「session 自動摘要門檻從 1M 降到 400K，會怎麼影響我」✅（index → entities/claude-code → 現況，2 跳；狀態仍為待查證，頁面已誠實標示）；② AI 系統開發者「有人散播偽造的 Claude Code 外掛，我怎麼確認裝的是真的」✅（index → topics/ai-agent-safety →「現在還擋不住的攻擊」表，2 跳，本輪新補該列，「你能先做什麼」給出核對來源與隔離容器兩個動作）；③ Anthropic 生態追蹤者「說要暫緩下一代模型六週，現在進展到哪」⚠️ 已修復（事實在 topics/rsi-company-disclosures callout、3 跳可達，但 index 對 recursive-self-improvement 的鉤子仍是 08-14 舊事實、讀者認不出該往那走 → 已改寫鉤子為 12-02 延後六週）
+- 質疑代打（7b）：seed `2026-W49`，抽中 Q1、Q6。**Q1 溯源 ✅**：近 7 天 wiki 新增帶單位數字 96 個，擲骰抽中「77%」→ 出處為 `wiki/topics/competitor-landscape.md` 的 `#### 2026-10-15` 條目「GPT-6.1 Sol 成為 Codex CLI 預設模型，宣稱成本降 77%」，回查命中 `news/2026-10-15.md:113`（Google News 標題〈Codex CLI Defaults to GPT-6.1 Sol, 77% Cheaper〉），且頁面已標「單一來源」＋來源 slug＋⟨Q-07⟩ 懸置標記，答得出「你哪來的」。**附帶發現（探針品質）**：Q1 步驟 1 的 `git diff` 會把「只是位移」的舊行也算成新增（本輪 5c 改動 22 頁造成大量位移），候選池因此混入舊數字——抽中的 77% 就是 2026-10-15 的舊條目而非近 7 天新增；建議 inquiry_bank 的 Q1 步驟 1 加 `--diff-filter=A` 或改以 `-U0` 比對新增行內容。**Q6 結構健檢 ✅**：擲骰抽中 `scripts/news_mentions.py`（出自 `docs/cloud-runbooks/weekly-lint.md`）→ 存在（8,990 bytes）且活著：本輪 5a／5g／5i 共實跑約 45 次，並於本輪實測正確拒絕過寬探針（「納入」不足 3 字元即拒絕執行而非警告），看守有效
+- lint 自我遵守率：6/6 位記者回報一次過（3a–3h 八項＋轉知處置共九項皆有明確結果），退回 0 位
+- 行為層抽驗：擲骰 seed `2026-W49` → 20 項「已修復／已更新」宣稱中抽中第 2 項（功能記者：claude-code-known-issues #2511 重複條目刪除）。主編親自開檔核對：`grep 2511` 現僅 1 處（Session 組 L317），平台相容性組該筆與兩條維運備忘已移除，組標頭 109→107 條，`git diff` 與宣稱一致 → **如實**
+- 懸置語法 WARN：完整報告的 WARN 全為「已逾期 N 天」即逾期佇列本身（89 筆），無語意反轉殘留、無探針偵測力退化；89 筆已由 5c 清零，收尾 `--rebuild-count` 後 `check_pending_markers.py` 轉綠
+- 熱度降溫（5a）：檢查 25 條（熱度 ≥🔥🔥），降 11 條（Message Threads API 🔥🔥🔥→🔥🔥、Claude Duet 5→4、Auto mode 設定 2→1、Haiku 5.5 4→3、Claude Mods 3→2、Sonnet 5.5 4→3、Opus 5.5 預設 3→2、Fable 5.1 5→4、Opus 5 4→3、Sonnet 5 4→3、Claude Tag 2→1）；同步 entities 頁 6 處；⏳ 逾期 13 條，處置（升 0／降 0／加註 2＋刷新掃描日 4＋已加註本輪跳過 7）。另 5a 第 6 條 npm 通道現值已寫入 `stable`＝2.1.332、`latest`＝2.1.337（查證 2026-12-05）
+- 高引用停滯（5g）：5 頁（處置：派記者確認 0／改引用方連結 0／主編親做寫明停滯 5／宣告新鮮度豁免 0）；另修 claude-security 一處既有矛盾（同頁兩句無新動態、起算日 10-23 vs 10-22 互相不合，已併為一句）
+- 渲染層驗收：見步驟 10
+- overview.md：已更新
+- 規則版本：`d837987f`
+- 漏抓帳：本輪 `misses add` 6 筆——① **Reddit 來源靜默歸零 18 天**（6e／考卷內抽樣不足）；② 5i 第 3 條同步漏做（5i／檢查失效）；③ 6g 指標二量測方法被 5a 自己的處置破壞（6g／檢查失效）；④ page-lifecycle `--thin` 旗標不存在使整節自我停用（6b／無對應檢查）；⑤ 懸置標記語法搬家後五個程式端仍指舊檔（6b／無對應檢查）；⑥ market/daily.md fence 缺兩列被靜默彙總成全綠（6c／無對應檢查）。累計 49 筆，最值得投資的步驟仍是 6f（9 次）
+- 主編判定：
+  - **5i Auto 模式列退場**：該列最後動態應為 2026-09-02（Tech Times／The Next Web 跟進「媒體稱官方無修復計畫」），11-14 備忘記為 08-31 略早，兩者皆已逾 90 天判定日（12-01）。判定退場而非留表：規則明文，且前兩輪對 Gmail／套件供應鏈兩列已照同一條執行，留它等於對同一條文兩套標準；官方對 Auto 模式的定性與 89%／0%／60–80% 三數字差異留在母頁「官方現在擋到哪」，逐則證據留在子頁，讀者不因退表而查不到
+  - **5i 補位選 487 個偽造外掛木馬**：候選中最後動態最新（12-03）且三條判準全過；原候選池僅剩的「是，並不要再問」註記已因 v2.1.323 修補而失格，該註記同批移除
+  - **5i 未歸類三則的分派**：三則原記「四問皆答不出」。判定 IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）皆入 `topics/ai-agent-safety-cyber`（前者屬模型層防護被繞過的濫用能力線、後者屬第②條明列的「官方非資安的安全政策表態」）；Gray Swan 作弊測試（12-02）入 `topics/ai-eval-boundary-incidents`（測試內的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍，但不是逾越評估範圍，已在該頁與母頁結論層都寫明這個區別）。三則的待查證標記隨條目搬家、複查日不動
+  - **5h ANT 六列的對錯口徑**：方向以實際收盤價序列結算，判 ⚖️／〰 而實際單向大漲者記 ❌ 而非 ～——規則的 ～ 限「判未定且**確實橫盤**」，兩週漲 24～42% 不是橫盤；不因「中性判斷看起來不算錯」而放寬，否則 ⚖️ 會變成永不計錯的安全答案
+  - **5h 新增一課**：本輪五列同因判錯屬結算產物、非當日判讀的「一課」欄，仍判定立為新課（「新上市頭兩週別用單日漲跌推方向」）——教材頁的用途是讓判準可被檢討，整齊的系統性錯誤正是最該入表的材料
+  - **5a 別名品質**：首輪以 wiki slug 當第二別名導致 6 條模型列假零命中，`news_mentions.py` 另對過寬詞直接拒絕執行；改以官方 model id 與具體版號重跑三輪後才定案降溫清單——假零命中若照降，會把現行世代旗艦誤判為沒人討論
+  - **5g 五頁由主編親做而非派記者**：六記者輪與 5c 七組皆已收工，而處置內容是單句事實；主編已自行跑完查證指令並逐頁核對，再起一波派工只增成本不增品質
+  - **3h 蒸餾 40 個時段全部不核准執行**：各記者的引用檢查只跑了錨點入邊（皆為 0），但例外 2（該時段是否為 callout 或摘要事實的唯一細節出處）無人逐段驗證。判定不執行——蒸餾是不可逆壓縮，在「唯一出處」未驗證前執行會把 callout 的證據基礎抽掉；下輪要執行須先補驗例外 2
+  - **6k 本輪不登記 ignore**：本輪 5c 清零改動 22 頁的引用關係，圖譜分數尚未反映；依舊分數登記 ignore 會永久隱藏真缺口，判定留待下輪以重算後分數處置
+  - **6h 不提蒸餾**：`features/pages.md` 309 行超門檻但教訓行僅 0.6%，內容幾乎全是八個頁面的表格契約與觸發條件，屬必要長度而非規則債；下輪若再超門檻且教訓比例仍低，評估按頁拆檔而非蒸餾
+  - **6l 的 4 筆新增命中有 3 筆是主編自己寫的**：本輪自己踩到「退場」「lint」「整理語」三個禁詞，其中 market-lessons 的 callout 寫成「結算 N 列、新增 N 課」——而 callout 會被讀者版日報原樣抄上站。已全部改寫。記下來是因為：寫規則的人和違規的人是同一個，機械閘才是真正擋住它的東西
+  - **5d 兩筆不計入 ❓**：10-29／11-05 兩筆日報查無，依 5d 第 3 條改開 `src/gathered_archive/`，該目錄最舊僅存 11-20，兩日原料已過 14 天保留窗
+  - **5b 不提請改網路設定**：leaderboard 組 12 網域僅 github.com 通，使用者已裁定白名單維持 Trusted，依 `_shared.md` 只記本機承接
+- 本機承接：
+  - **跨家任務榜單週更（5b）**因雲端 egress 未開（leaderboard PARTIAL 1/12）跳過，留待本機 `/weekly` 步驟 0
+  - **6j 規則檔缺陷 13 項，雲端不改 `.claude/`，以下為主編判定＋reviewer 修訂文字原文（接手時直接採用，不需重寫）**：
+    - 🔴① `.claude/reporter-rules/page-lifecycle.md:64` 要求跑 `check_page_thickness.py --thin`，該旗標不存在且條文自帶「腳本沒有 --thin 之前本節判準不生效」→ 整節自我停用。**採納**。修訂文字（取代 :64 整段）：『**偵測端（手算，腳本尚無 thin 模式）**：`/wiki-lint` 5o 跑完 `python scripts/check_page_thickness.py` 之後，對同一批 topics／entities 頁逐頁量一次薄度：`python -c "import sys;sys.path.insert(0,'scripts');from check_page_thickness import body_lines,target_files;from pathlib import Path;[print(f.relative_to(Path('wiki')),len(body_lines(f.read_text(encoding='utf-8-sig')))) for f in target_files() if len(body_lines(f.read_text(encoding='utf-8-sig')))<80]"`。輸出的每一頁再對它標頭「最後新聞更新」算天數，> 60 天且非 `-archive`／非 `page_role=redirect`／狀態非 `resolved（封存頁）` 者即候選；候選為空就回報「無併回候選」。**本節判準即日生效，不以腳本是否有 `--thin` 為條件**——手算版本是暫代，`check_page_thickness.py` 加上 thin 模式（輸出欄位：頁、行數、最後新聞更新天數）後把上面的 inline 指令換成 `--thin`，並同批在 `.claude/review-registry.json` 的 `sync_pairs` 登記本節與該腳本互相指認。』
+    - 🔴② 懸置標記語法規格已搬到 `daily-contracts.md`，五個程式端仍指 `page-templates.md`（該節已不存在），`wiki/_views/pending.md:5` 更指向不存在的 `wiki-ingest-format.md`。**採納**。逐字替換：`scripts/check_pending_markers.py:4`／`:25`／`:400`、`scripts/pending_markers.py:4`、`scripts/scan_pending_verifications.py:16`、`scripts/gen_wiki_frontmatter.py:170` 六處的 `page-templates.md` → `daily-contracts.md`（**其中 `:400` 是檢查失敗時印給記者看的訊息，優先改**）；`wiki/_views/pending.md:5` 取代為『> 語法規格見 `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」節，本頁 regex 是 `scripts/pending_markers.py` 的 `PENDING_RE` 翻譯版——改一邊要改另一邊。frontmatter 的 `pending_count` 等四欄只是本頁的彙總數字（`scripts/gen_wiki_frontmatter.py` 產出），要看**每一筆**懸置標記還是得來這頁。』；`src/DesignDocument/Design Diagram.md:375` 那一格取代為『| 改懸置標記語法／偵測 | `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」＋`scripts/scan_pending_verifications.py`／`check_pending_markers.py` |』；並在 registry `sync_pairs` 新增一筆，`assertion` 為 `all_contain`、`files` 為上述規格端＋四支腳本、`patterns` 為 `["daily-contracts\\.md`?「懸置標記語法」"]`
+    - 🔴③ `.claude/reporter-rules/market/daily.md:107-121` 回報 fence 缺「呈現品質審查」列與「機械自查」列，而 `collect_reporter_reports.py:443-445` 的 `bad_q` 以 `if v` 跳過空值、`:525` 缺欄警告只掃 `CORE_FIELDS` → 缺列被靜默彙總成「呈現品質：全部通過」。**採納**。fence 末尾補兩行：『| 呈現品質審查 | [每頁：✅ 通過 / ⚠️ 已修復（說明）/ 📋 已記錄待辦（說明）] |』與『機械自查：[指令 + 實際輸出行，每支一行]』；fence 上方補一句：『本記者少「分類回退」欄（`scripts/collect_reporter_reports.py:525` 對 MARKET 免除），**但「呈現品質審查」列與「機械自查」列一樣強制**——缺列時收報腳本不警告、彙總會印成「呈現品質：全部通過」，是靜默假綠。』並同批把這兩列納入 `collect_reporter_reports.py` 的缺欄警告
+    - 🟡④ `page-templates.md:145-153` 搬節後留兩行裸箭頭空殼，且正是程式端「指到 page-templates 也不算錯」的來源。**採納**，取代為一節『## 搬出本檔的兩節』，內含兩條指路（呈現品質標準、懸置標記語法 → `daily-contracts.md`）＋一句『**節名不在本檔**——有腳本以節名定位規格端時，釘 `daily-contracts.md`，不要釘這裡。』
+    - 🟡⑤ `community/daily.md:13` 硬編行號 `（L137）` 已漂（實為 138），而 `community/pages.md:49` 自己立了「引用符號名不引行號」。**採納**，兩處行號刪除、改引符號名（`check_hierarchy.py` 的 `hub 落後` 檢查；`check_pending_markers.py` 的「⟨Q-nn⟩ 雙向對帳」）
+    - 🟡⑥ `market/pages.md:39` 與 `market/weekly.md:45` 逐字重複同一段封存規則、擁有者看不出是記者還是主編。**採納**，規則單一家留 `weekly.md`，`pages.md:39` 取代為只留記者那一半＋指路（含明寫「兩週後／對錯兩欄由主編於 5h 回填，你不填」「封存搬遷由主編在 5h 執行、你不做」）
+    - 🟡⑦ `batch-edit.md:25`「old 少於 20 字元」無任何看守（`apply_edits.py` 只擋空字串），且 `apply_edits.py:6` 仍寫「試點中」而三處文件已寫「試點已結案」。**採納**，條文改為明寫「本條沒有腳本看守……自己量」並說明短 old 的真風險是「剛好只命中一次、但命中的是別處」；`apply_edits.py:6` docstring 改為「試點已結案；選用，只有功能記者的角色檔要求讀」
+    - 🟡⑧ `.claude/commands/pipeline-change-check.md:18` 說區塊 emoji 與 format.md「八個區塊一一對應」，但單一家 `build_web.py` 的 `SECTION_EMOJI` 有九鍵，且 📡 映到 `sourceStatusSection`——該鍵不在 digest JSON 裡。**採納**，該列取代為逐一列出七個真有 JSON key 的區塊，並明寫『📡 來源狀態**不在這一組**……📡 的量測走下一列的 `sourceStatus`（`digest_source_table.py` 另產），別重複計』
+    - 🟡⑨ `community/weekly.md:36` 空括號殘骸「（，見 …）」→ 刪逗號
+    - 🟢⑩ `community/weekly.md:93／:99／:101` 前導空格 1 個、兄弟行 3 個，四層模板對不齊；另 :99 句中疑漏字，改為『🧰 行裡每一對「」中間只放決策表症狀句——`scripts/check_tools_page.py` 的 `check_spokes()` 把 🧰 行上所有「」都當症狀句對帳，引號裡放別的字會轉紅』
+    - 🟢⑪ `daily-contracts.md:25` callout fence 缺「佔位字一律替換」護欄（callout 會被 `build_reader_digest.py` 一字不改抄進 `daily/`），改為『**頂部 delta-first callout 格式**（下方 fence 是骨架，`標籤`、`YYYY-MM-DD` 與第二行整句都是佔位字，一律換成本頁本次的實際內容；fence 的三個反引號本身不寫進頁面）：』
+    - 🟢⑫ `daily-contracts.md:61` 懸置標記範例擬真到可被整句抄進頁面（帶真來源、真日期、真議題），改為全角括號佔位字版本並在 fence 下補『角括號內全是佔位字，一律換成本筆的實際內容；探針至少 2 個、照下方「探針怎麼寫」挑。』
+    - 🟢⑬ `reporter-rules/README.md:23` 的節數查法對 people 不成立（無 `pages.md`），加括號排除；`pipeline-change-check.md:50` 自稱「本 skill」但它是 command，改「本指令」
+    - **reviewer 另給一條根治建議（主編採納，列為同批必做）**：`.claude/rules/claude-md-edit.md`「修改前：確認影響範圍」只掃 `.claude/` 與 `docs/rules-changelog/`，`check_rules.py` 的 globs 也不含 `scripts/`、`src/`、`wiki/`，所以**每次搬節都會留下一批指向舊檔的程式端字串**（callout 那組 2026-11 已補、懸置這組還在）。把第二個 grep 定為強制：`grep -rn "被搬動的節名" scripts/ src/ wiki/_views/ web_reader/assets/`
+  - **6f 五項實質矛盾的修法（雲端不改規則檔，判定如下）**：① checklist.md:12 兩處舊 radar 節名改為「升級前要知道的預設值與破壞性變更」（保留 pages.md 側，機械證據是 `wiki/feature-radar.md` 的實際標題）；② `weekly-report/SKILL.md:61` 的「唯一例外」改為兩個例外、補一句「`/weekly` 步驟 3.0 的涵蓋窗補掃是第二個例外，只改會誤導讀者的事實判定」，並把 registry #66 的 pattern 加上 `補掃`（保留 weekly.md 側，它有 W34 病例支撐）；③ 以 `guard_roles.py` 程式碼為準（只擋明寫 true），改四處「foreground／同步等待」為「最上層 session 派工、等完成通知」，並修該 hook docstring H8 與 L160 訊息（它們與自己的程式碼打架）；④ `daily-contracts.md:105` 的「三選一」補成四選一或改為「見 5c 寫回表」（保留 sweeps 側，它寫了第四列不可用 🔎 的理由）；⑤ `reader-acceptance/SKILL.md:29` 刪「補頁」只留「補 index 路由／callout／wikilink」（保留同檔 :52 的邊界）。另五項低度不一致與多處失效交叉引用（`sweeps.md:319` 寫「registry 第 101 組」實為 #105／#106、registry #84 名稱裡的「pair 45」已失效、`wiki-lint-sweeps/SKILL.md:37` 說 5a 抓 CHANGELOG 但 5a 條文只跑 `npm view`、`weekly.md` 稱 catchup「四項」實為 0–4 五項、`adversarial.md:9` 的「經使用者確認」與「取捨由主編判定」牴觸、`wiki-lint/SKILL.md` 檢查點第 2 步的 add 清單漏 `task_scheduler.log`、`weekly.md` 步驟 3 的 add 清單漏 data 帳本、`wiki/log.md:7` 檔頭格式與程式端正則不符）一併修
+  - **6f 覆蓋率缺口**：141 組中逐組全文比對約 70 組，`build_web.py`／`app.js` 的正則端（#57、#77、#80–88、#101–103、#107–112）、`scripts/` 各檢查器行為、`wiki/` 頁面端（#41、#42、#48、#64、#104）未驗；下輪或本機補
+  - **6j 冷讀者日報的三件修復（日報格式規則，雲端不改）**：① 凡「報導僅標題層級、具體內容未附」的條目不給整則版面，合併成一行帶連結的清單（12-04 有 11 處、媒體報導六則全是，可砍約 40% 篇幅且不損資訊，並讓 `[風險警示]` 標籤重新值錢）；② 今日聚焦改按「對寫程式的讀者的影響」排序，並把同一件事的碎片接起來（12-04 的 `:13` 摘要門檻 1M→400K 與 `:56` 官方文件移除 1M context 段落極可能同一件事、相隔 43 行互不相指）；③ 合併「重點話題」與「技術熱度討論」為一區並明寫排序依據，順手解決 VSCode 三則被拆兩處、版本與旗標拆兩則、兩期 issue 換區塊的不一致，並刪情緒標籤（Show HN 全 😊、無分辨力）與檔尾來源狀態表（15 列有 7 列全零、是內部報表），只留一行「今日官方部落格與 Reddit 無訊號」。另兩期一致性問題（「僅標題層級」措辭 12-03 為 0 次／12-04 為 11 次、方括號轉義相反、版本條目一期有連結一期沒有、情緒位置不同、12-03 重點話題有一半是前一天時間戳）與 12-03 一處簡體「说明」，皆屬 `.claude/skills/news-digest/` 規則與產出；`news/` 唯讀，只能從規則端修
+  - **6j 冷讀者週報的三件修復**：① `weekly/2026-W48.md:139` 的官方回應（Anthropic 稱「蓄意搗亂」是過度謹慎所致）搬進該篇專文結論（:84／:90），別留在素材涵蓋窗；② 首次出現的追蹤線名詞（Code Mode／Linked Billing／AGENTS.md／fast mode）各補一句括號定義，`:48` 補上「11-19 掛牌」（**全篇沒有這個日期**，三週沒看的讀者整篇財經專文建立在他不知道發生過的事件上）；③ `:94-99`「本週要動的事」移到最前當頂部摘要，並把 `:98`「重要對話自行匯出備份」寫成具體做法（四條行動裡後果最嚴重、卻是唯一沒給方法的）。另：🟡 與 ⏳ 兩符號標同一狀態且無符號說明表；「本週數字」整節 0 個連結（全篇唯一無從驗證的一節）
+  - **6j 隨機 3 頁 wiki 的規則面問題**：`entities/john-jumper` 頂部懸置標記把 `標／查／複` 三個維運欄位與「懸置」一詞直接呈現給讀者——這是 `daily-contracts.md`「懸置標記語法」規定的合法語法，不是違規，但冷讀者實測它讀不懂。判定：這是規則本身的取捨問題（機器可盤點 vs 讀者可讀），需使用者或本機主編裁決是否把維運欄位移進 `%%` 或改由 build 剝除；雲端不自行改語法
+  - **5c 受 egress 限制的結論（下輪同環境會得到同結論）**：`sec.gov`、`artificialanalysis.ai`、`techcrunch.com`、`status.opencode.ai`、`runtimewire.com`、`comptroller.nyc.gov`、`akamai.com`、`pressroom.aboutschwab.com`、`darkreading.com`、`metr.org`、`fedscoop.com`、`nextgov.com`、`scientificamerican.com`、`blackstone.com`、`dawn.com`、`news.bgov.com` 本輪皆連不上。受影響而只能寫 🔎 的主要是 IPO 的 S-1 內容五筆（997／1001／1009／1017／1042）、Copilot Fusion 測試條件、Cogent VR-1.1、OpenCode 餘額歸零、Akamai 財報日、Rubio 163 萬、Kahn v. Anthropic 裁定、Teresa Carlson 到任日、三位共同創辦人的 WSJ「另一位」未具名。判定：這些不是「沒查」而是「本環境查不到一手」；本機 `/weekly` 若能開這些網域，應優先複查 S-1 五筆（同一份文件、一次讀完可一併結案）
+  - **3h 蒸餾 40 個時段**：主編已判定本輪不執行（理由見「主編判定」），本機接手時先補驗例外 2（逐段確認該時段是否為 callout 或摘要事實的唯一細節出處）再執行
+  - **5i 步驟改名**：「安全政策兩頁結論表」→「安全與政策四表結論退場複查」，四處＋registry 錨點同批改（見「規則檔健檢—矛盾」）
+  - **月度蒸餾立法提案 1 條**：改寫 `.claude/reporter-rules/shared.md` 來源歸因節既有條文，要求記者回報 URL 時「從原料逐字複製，不得憑記憶重打或改寫 Google News 長 URL；slug 以 `data/source_registry.json` 既有值為準」
+  - **entities/claude-code `## 現況`「近期平台與文件異動」約 20 筆帶日期條列需搬遷**至 features／releases／產品子頁（違反「現況不被時序侵蝕」）：屬頁面結構改動，雲端不動手；判定應搬，由下次本機頁面健檢波執行
+  - **`topics/community-multi-agent` 兩表查證日 2026-10-09**，2026-12-08 起逾 60 天；其「狀態」與「官方怎麼說」欄記者不得自填，須主編重查。若「通訊原語」「脈絡交接」兩列重查後仍標「已補」，即符合連續兩次「已補」可移除
+  - **7b-Q1 探針品質**：`inquiry_bank.py` Q1 步驟 1 的 `git diff` 會把只是位移的舊行算成新增（本輪 5c 改動 22 頁造成大量位移），候選池混入舊數字；建議加 `--diff-filter=A` 或改以 `-U0` 比對新增行內容
+  - **6h／6a／6c 的規則改動**：本輪 6h 判定不蒸餾、6a 判定 5i 改名、6c 全部通過，無其他待改條文
+- 需使用者端設定：
+  - **建立 Reddit script app 憑證（`REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET`）**，於 reddit.com/prefs/apps 建立後設為 GitHub Actions secrets（`daily-gather.yml` 已接好環境變數，只缺 secrets 本身）。⏳ 已擱置 5 週（2026-11-08 查證即確認 secrets 尚未建立，複查日由 11-08→12-08→12-15 順延 2 次）。**本輪嚴重度升級**：此前僅影響互動分數（score 恆 0），自 2026-11-17 起該來源已完全歸零 18 個資料日，本庫等於沒有 Reddit 社群訊號；OAuth 路徑同時也是這次限流斷線的解

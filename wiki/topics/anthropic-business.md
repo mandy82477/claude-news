@@ -153,7 +153,8 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 - **[公司動態] Fast Company（2026-11-25）：Anthropic 報告稱員工有囤積自己摸出來的 AI 使用技巧的傾向，以維持團隊內競爭力**：具體研究方法與受訪規模未見報導（Google News/Fast Company）
 - **[公司動態] Bloomberg（2026-11-25）：Anthropic 擴編蘇黎世辦公室，搶當地 AI 人才**：擴編規模與時程未見報導（Google News/Bloomberg）
 - **[公司動態] Anthropic Research 發布訪談 58 家企業客戶的「Working with AI」報告（2026-11-24，HN 83 分）**：基於 66 次訪談，發現多數企業認為 AI 價值來自提升產出而非純省成本，coding agent 開始讓非技術員工也能寫程式（Anthropic Research；Hacker News）
-- **[公司動態，僅標題可用] Fierce Biotech（2026-11-19）：Anthropic 董事 [[entities/vas-narasimhan|Vas Narasimhan]]（Novartis 執行長）公開談用 AI 解決「生物學延遲」**：以 Anthropic 治理職務身分對外表態其本業公司如何應用 AI，具體作法與時程未見報導（Google News/Fierce Biotech）
+- **[公司動態，僅標題可用] Fierce Biotech（2026-11-19）：Anthropic 董事 [[entities/vas-narasimhan|Vas Narasimhan]]（Novartis 執行長）公開談用 AI 解決「生物學延遲」**：以治理職務身分談其本業公司如何應用 AI。
+- 具體作法與時程未見報導（Google News/Fierce Biotech）
 
 %% 2026-11-14：WSJ 疾病研究側寫原在 `### 未歸類`，本輪分派——屬「Anthropic 自己做了什麼」的定位層，非合作／上市／風險三子頁，故留母頁時序；未歸類節已空並移除 %%
 

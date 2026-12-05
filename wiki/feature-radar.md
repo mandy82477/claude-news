@@ -90,7 +90,7 @@
 | **maxEffortLevel 推理努力上限設定**（v2.1.267，跨供應商統一設定 effort 上限，含 Bedrock/Vertex/Foundry） | 2026-09-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **managedMcpServers 管理設定**（v2.1.259，組織可統一佈署 HTTP/SSE MCP 伺服器）（2026-09-02 公告，此後未見後續報導，掃至 2026-12-05） | 2026-09-02 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Fable 5.1**（新一代旗艦，取代 5.0；同步發布信任機構限定 Mythos 5.1） | 2026-09-01 | 🔥🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **使用者個人資料 API**（Beta，TS sdk-v0.123.0／Python v1.3.0，含 `external_user_onboarding` 欄位）（2026-09-01 公告，此後未見後續報導，掃至 2026-12-05） | 2026-09-01 | 🔥 | ⏳ 觀望 | Beta |
+| **使用者個人資料 API**（Beta，TS v0.123.0／Py v1.3.0，含 `external_user_onboarding`）（2026-09-01 公告，此後未見後續報導，掃至 12-05） | 2026-09-01 | 🔥 | ⏳ 觀望 | Beta |
 | **PreModelSwitch／PostModelSwitch Hook 事件**（v2.1.251，可攔截/確認/標註模型切換，SessionStart resume 回傳新鮮度） | 2026-08-28 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **SDK files／skills 命名空間轉正**（TypeScript sdk-v0.122.0／Python v1.2.0，beta 介面形狀改為 GA） | 2026-08-27 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **SendFeedback 工具**（v2.1.247，出錯時草擬回報、經 `/feedback` 送出）（2026-08-27 公告，此後未見後續報導） | 2026-08-27 | 🔥 | ⏳ 觀望 | 正式發布 |
