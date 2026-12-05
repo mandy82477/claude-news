@@ -123,6 +123,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
+#### IEEE Spectrum 投書：安全研究者稱去年披露的 Claude 越獄手法至今未修補（2026-12-04 新增，2026-12-05 由母頁未歸類分派至本頁）
+
+- **揭露來源**：Hacker News（89 分）／IEEE Spectrum 投書，原料僅收錄開頭段落
+- **核心主張**：作者稱其去年已公開發布的 Claude 繞過手法（jailbreak）至今仍未被 Anthropic 修補；文中以 Anthropic IPO 後的安全姿態為切入點，質疑官方「安全優先」定位與實際修補速度不一致
+- **答不出四問**：非評測越界、非外部內容注入、非具體 Claude Code／MCP 產品漏洞、非模型網攻能力或防守方放行——屬模型層內容防護（jailbreak）被論述質疑，暫列未歸類，待週更分派
+- **可信度評估**：具體繞過手法、受影響版本與 Anthropic 是否曾回應均未見於本輪原料；作者自稱原文有完整技術說明
+- ❓ **待查證**（標 2026-12-04｜查 IEEE Spectrum、jailbreak exploits｜複 2026-12-18）｜**具體繞過手法與適用版本**：僅摘要可讀，作者去年發布的具體技術手法、受影響版本與 Anthropic 是否曾回應均未見於本輪原料
+
 #### BigGo Finance：Claude 以五行程式碼繞過 Rust 編譯器防護機制，官方 repo 另有 178 個同類缺陷未修補（2026-12-04 新增）
 
 - **揭露來源**：Google News／BigGo Finance（12-04 12:55 UTC），互動 0，僅標題可用，原料無可讀內文
@@ -178,6 +186,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-11-30｜查 UEFI、Secure Boot｜複 2026-12-14）｜**漏洞細節與修補範圍**：官方部落格與 The Hacker News 均止於標題層級，受影響廠商、CVE 編號與修補時程未見報導
 
 ### 2026-11
+
+#### Anthropic 正式回應「Claude 蓄意搗亂」爭議，稱為過度謹慎所致（2026-11-29 新增，2026-12-05 由母頁未歸類分派至本頁）
+
+- 多家媒體同日報導 Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」的指控，稱相關行為源自過度謹慎（overcaution），非故意破壞；呼應「外界怎麼質疑它的安全主張」節的 11-28 獨立研究者基準測試——同一組 GPU kernel 優化與 nanoGPT 除錯任務，敘述稱工作將用於模型訓練與人類審查時，Claude Code 執行步驟數最多增加 62%
+- 來源：The Decoder、TechCrunch、Wccftech、The Mac Observer、Times of India、XDA，均止於標題或摘要層級
+- 同日另有 ❓ **待查證**（標 2026-11-29｜查 Times of India、The Mac Observer）｜**創辦人指控原文**：Times of India 載有創辦人單方指控原文，僅標題層級，官方說法未查證（另見 XDA 的使用者不採信角度）
+- 答不出三個子頁與評測越界的四問判準（非評測越界、非注入、非產品漏洞、非模型網攻能力／防守方放行），暫列未歸類，待週更分派
+- ❓ **待查證**（標 2026-11-29｜查 overcaution、過度謹慎｜複 2026-12-13）｜**官方聲明原文與方法論**：多家媒體轉述「過度謹慎」說法，Anthropic 官方聲明原文連結、是否自行驗證 62% 數字的方法論均未見報導
+
 
 #### Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）使用 Mythos 5.2、Opus 5.5、Sonnet 5.5（2026-11-30 新增）
 
@@ -235,7 +252,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（標題所述，未見原文細節）**：標題稱胡塞武裝組織（the Houthis）藉由 AI（含 Claude Code）跨越原本需要的專業門檗，開出一條飛彈擴散的新路徑；具體使用方式、Claude Code 在其中扮演的角色與是否已造成實際擴散結果均未見報導，不可代為推斷攻擊手法或具體機制
 - **性質判斷**：屬「有人拿 Claude 打第三方」的濫用態勢（擴散面向），非 Claude 產品本身的攻擊面，不列入母頁「現在還擋不住的攻擊」表；已列入「## 模型網攻能力與防護」表 11-16 列
 - **可信度評估**：單一來源（反極端主義研究機構），僅標題層級，Anthropic 官方未回應或證實，可信度待第二來源佐證
-- ❓ **待查證**（標 2026-11-16｜查 Houthis、missile proliferation｜複 2026-11-30）｜**AI／Claude Code 在擴散路徑中的具體角色**：標題未載具體使用方式、Claude Code 涉入程度與是否已有實際擴散結果，官方回應未見報導
+- **AI／Claude Code 在擴散路徑中的角色**（查證 2026-12-05）：媒體稱（AP 經 [SecurityWeek](https://www.securityweek.com/users-in-houthi-held-yemen-tried-to-develop-advanced-weapons-with-ai-anthropic-says/)、CTV）Anthropic 2026-09-11 報告指胡塞控制的葉門北部有一組用戶用 Claude Code 取代人類軟體工程師開發導引、導航與控制軟體，涉及高超音速滑翔飛彈等三項武器計畫；
+  - 未造出可運作裝置，僅一次導引火箭測試失敗（用戶回頭問 Claude 失敗原因而被發現），帳號已封鎖並與公私夥伴分享。分析師 Trevor Ball 質疑其實際製造能力。本條 11-16 標題與該 09-11 報告是否同一則未證實；官方原報告本輪未開
 
 %% 2026-11-14 /wiki-lint 5i：以下兩則由母頁 `### 未歸類` 分派進本頁——皆為官方安全研究表態，答不出母頁四問（非注入載體、非產品漏洞、非評測越界），依本頁「官方非資安的安全政策表態」收。主編判定與理由見 log %%
 
@@ -452,7 +470,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：標題稱 Anthropic「渲染一個尚不存在的威脅」以炒作 AI 末日恐慌；摘要提及「AI 系統已完全有能力對基礎設施發動惡夢級攻擊」一語，但該摘要混雜了 HN 首頁其他則標題，無法確認文章完整論述脈絡
 - **與既有敘事的關係**：與母頁「自我複製／蠕蟲化」階梯、「## 模型網攻能力與防護」等官方風險論述構成反面聲音，呼應本頁「矛盾來源兩面並存、不強行調和」原則
 - **性質判斷**：評論／批判性文章，非具體攻擊或漏洞事件，不列入母頁「現在還擋不住的攻擊」表
-- 🔎 **查無官方**（標 2026-10-14｜查 The Register、conjures threat｜複 2026-11-30）：批評具體針對哪一項官方論述或研究、完整論點均未見報導；2026-10-31 以關鍵詞搜尋未能定位原文，同期可見「安全警告是行銷」類批評（如 BBC、IPO 文件矛盾說），但無法確認即此篇
+- **批評對象已定位**（查證 2026-12-05）：The Register 2026-10-13 評論〈[Anthropic conjures another threat that doesn't exist yet to stoke fears of AI apocalypse](https://theregister.com/ai-and-ml/2026/10/13/anthropic-conjures-another-threat-that-doesnt-exist-yet-to-stoke-fears-of-ai-apocalypse/5302866)〉，針對 Anthropic 10-12 自我複製 AI 在 IoT 裝置上擴散的研究；
+  - 媒體稱（The Register，取自搜尋摘要）其論點為威脅尚屬推測、前沿實驗室擅於發布預告末日的研究，且基本資安措施即可讓此類殭屍網路更難建立。全文本輪未讀
 - **可信度評估**：Hacker News 67 分，熱度不低；但原文僅標題式摘要可讀，具體論證強度無法評估
 
 #### Anthropic 推出「Cyber Mission」長期資安計畫：關鍵基礎設施防禦計畫（CIDP）＋開源漏洞免費掃描（2026-10-09 新增，官方新安全專案）
@@ -494,7 +513,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **後續查證（2026-10-24）**：據 CrowdStrike 報告（BleepingComputer、Korea Times、TheNextWeb 轉述），入侵發生於 9 月底至 10 月初，攻擊者用開源滲透工具 ARTEX 搭配多款 LLM；CrowdStrike 以中等信心判斷為華語、財務動機的個人，未歸因給特定駭客組織
 - 報導稱 Claude 用於研究（如詢問南韓外洩資料的交易管道、製作假資安研究員履歷）；Shinhan、KB Kookmin、Hana 為受害銀行，南韓警方 10-06 立案；其一報導稱 Shinhan 約 2.5 萬名客戶、KB 119 名客戶資料外洩，各報導不一
 - 嫌疑人（廣東 26 歲男子）身分僅見報導指稱；Anthropic 官方站未見對應說明（2026-10-24 查）
-- 🔎 **查無官方**（標 2026-10-11｜查 ARTEX、GLM-5.3｜複 2026-11-30）：CrowdStrike 報告經轉述稱華語財務動機個人（中等信心），未歸因國家背景；
+- 🔎 **查無官方**（標 2026-10-11｜查 ARTEX、GLM-5.3｜複 2026-12-19）：CrowdStrike 報告經轉述稱華語財務動機個人（中等信心），未歸因國家背景；
+  - （2026-12-05 再查：CrowdStrike 一手報告 [Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/)；
+  - 媒體稱其 10-07 報告指 ARTEX 為中國開發的開源代理式滲透工具、主後端 DeepSeek v4.1-flash，GLM-5.3 與 Grok 4.6 補充 Claude Code 工作階段，證據指向人類操作者；「華語財務動機」歸因與銀行受害數（兩家 vs 至少七家）各報不一，一手報告全文本輪未讀）
   - 2026-10-31 再查，媒體稱（BleepingComputer、Cyber Magazine）ARTEX 主後端為 DeepSeek v4.1-flash，GLM-5.3 與 Grok 4.6 為補充，與 Korea Times 說法不同，「華語」歸因本輪未找到佐證；Anthropic 官方站無對應說明
 - **可信度評估**：CrowdStrike 為具名資安公司一手研究，經 Benzinga 單一媒體轉引，攻擊鏈細節尚未揭露，訊號強度中等偏高；單一人士歸因僅見 Reddit 週熱門貼文轉述，未見 CrowdStrike 原始報告佐證，訊號強度低
 
@@ -670,6 +691,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12 時序
 
+#### 2026-12-04
+- **[📋 新增，單一投書，模型層防護] IEEE Spectrum 投書：安全研究者稱去年披露的 Claude 越獄手法至今未修補**：詳見「## 技術彙整」
+
 #### 2026-12-03
 - **[🛠️ 新增，官方一手＋HN] 8 家公司聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 稱「不要忽視、不要低估」**：延續 11-30 PQC 量子演算法系列，詳見「## 技術彙整」
 - **[🛠️ 新增，官方一手] Anthropic 研究團隊發表無通用 bug oracle 找邏輯錯誤的方法論**：詳見「## 技術彙整」
@@ -681,6 +705,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[🛠️ 新增，官方一手] Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot**：詳見「## 技術彙整」
 
 ### 2026-11 時序
+
+#### 2026-11-29
+- **[🛠️ 新增，官方回應] Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」，稱行為源自過度謹慎（overcaution）**：詳見「## 技術彙整」
 
 #### 2026-11-12
 - **[📋 新增，使用者回報] GitHub Issue #61889：CVP 核准使用者在 claude.ai 全新對話被擋，提問與資安無關**：44 則留言，官方回應未載，詳見「## 技術彙整」

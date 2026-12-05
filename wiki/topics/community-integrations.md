@@ -76,7 +76,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### dev.to：MCP 三種隱性失效模式整理——schema token 膨脹、8MB 回應砍掉 stdio 伺服器、工具順序變動悄悄洗掉 prompt cache（2026-11-17）
 
 - **主線：** —
-- **核心模式：** dev.to 文章整理三種 MCP 隱性失效模式：①多伺服器掛載致 schema 塞爆每輪 context；②工具回應超過 8MB 讓 stdio 伺服器被砍、回報 `Connection closed`（對應 `anthropics/claude-code#105703`）；③工具順序變動悄悄洗掉 prompt cache。
+- **核心模式：** dev.to 整理三種 MCP 隱性失效：①多伺服器 schema 塞爆 context；②工具回應逾 8MB 殺掉 stdio 伺服器（`Connection closed`，`claude-code#105703` 仍開啟，見 [[entities/claude-code-known-issues]]）；③工具順序變動洗掉 prompt cache。
 - **與既有模式的關係：** 補上「MCP 長 Session 穩健化」（逾 60 天移出母頁概覽表，見 [[topics/community-integrations#2026-08]]）一份排查清單——既有做法聚焦心跳、重試、快照三種防護，本則補上診斷面；主線填 —。
 - **可信度註記：** dev.to 第一手技術整理，3 讚（依規則以內容判斷不看讚數）；8MB 崩潰對應官方 issue 編號具體可查，schema token 數與 prompt cache 失效機制未附獨立測試數據，未另行查證。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/framy2/how-an-8mb-mcp-tool-response-crashes-claude-code-and-how-to-debug-prompt-cache-misses-across-3kob)

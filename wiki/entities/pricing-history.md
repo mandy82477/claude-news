@@ -88,7 +88,8 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 - **Official Docs 異動（diff 偵測）**：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans) 字數 10,373→10,786；新增 2 段、移除 3 段。
 - **新增內容**：「Refunds」節載明 usage credits 購買不可退款，含取消訂閱或刪除帳戶的情況；帳戶刪除時剩餘額度作廢、不退款的句子同批重現（與 11-07 版本同義，位置有調整）。
 - **移除內容**：「Monthly API credits for Max, Ultra, and Team plans」段落。訂閱附帶 API credits 的現行規則見 [[entities/pricing#我的方案現在有什麼]]，該段移除是搬家還是規則改變，抓取內容未載（已知範圍：Max／Ultra／Team 每月附 API credits，見 11-02 查證）。
-- **同日官方介紹文**：[Claude Whiteboards、Sheets、Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data)（HN 273 分）稱 Whiteboards 與 Sheets 以 beta 推出、Dashboards 正式上線更名為 Claude Data；日報摘要稱三者所有付費方案可用，是否另計費、是否算進方案用量未載，承接下方 11-10 條目。
+- **同日官方介紹文**：[Claude Whiteboards、Sheets、Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data)（HN 273 分）稱 Whiteboards 與 Sheets 以 beta 推出、Dashboards 轉正式更名 Claude Data；三者付費方案皆可用。
+  - 介紹文未載用量；說明中心（[Sheets](https://support.claude.com/en/articles/18324300)、[Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)，2026-12-05 查證）載明兩者算進方案上限，承接下方 11-10 條目
 
 #### 2026-11-10：Plans & Pricing 頁新增 Claude Data／Sheets／Whiteboards（beta）段落，移除 Dashboards（beta）
 - 官方定價頁字數 23,768→23,984，新增 7 段（Claude Data，以及 Data 搭配 Motion、Sheets、Whiteboards 的組合），移除 3 段（Claude Dashboards、Claude Motion and Dashboards）（Official Docs 變更偵測）

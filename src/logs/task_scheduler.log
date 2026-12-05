@@ -1824,3 +1824,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Sat 2026/12/05 11:01:52.00] === Pipeline complete (agent) ===
 [cloud weekly-wiki-lint-cloud STARTED 2026-12-05T03:04:33Z]
 [cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-05T03:20:06Z] 1 A 段 1–5＋5a＋5b 已完成，下一步 5c
+[cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-05T03:39:02Z] 2 A 段＋B 段 5a–5o 全部完成（5c 清零 89 筆），下一步 C 段 6a–6l

@@ -55,7 +55,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
   - 2.1.336 把 Enterprise Admin Console 管理的組織設定擴及組織端 hooks 與一個 status line。
-- **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）、Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
+- **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）。
+- **本輪新進 stable 的**：Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
 - **升版會改到既有行為的**：破壞性變更與預設值改變見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
 
 ## 發布通道（stable／latest）

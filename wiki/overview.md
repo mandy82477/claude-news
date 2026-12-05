@@ -1,29 +1,29 @@
 # Claude / Anthropic 生態系概覽
 
-**最後更新：** 2026-11-28
+**最後更新：** 2026-12-05
 **更新頻率：** 🗓️ 週更（每週檢視一次；更新日期停留數天屬正常節奏）
 
 ---
 
 ## 當前局勢
 
-**股價走完一輪 V 型，11-27 收復 $83 發行價**：掛牌後連日下探，11-24 正式跌破發行價、11-25 創新低 $74（Reuters，累計跌約 33%），11-26 連續第二天收在發行價之下且 Bloomberg 稱華爾街內部罕見分歧，11-27 單日大漲約 11% **首次全面收復 $83**（Forbes；IBD／Yahoo Finance 同步確認）。本輪 5h 結算 13 列判讀，IPO 線一次結掉 5 列——**定價 $83 高於 $70～78 路演區間上緣、11-19 如期掛牌**，三列催化劑落定；仍沒結的是官方從未公布 RSP 門檻後的防護升級內容與調整後營業利益率的調整項。詳見 [[topics/anthropic-ipo]]、判讀與結算見 [[topics/market-signals-ipo]]。
+**V 型走完了，而且走過頭：ANT 從破發低點反彈約 50%，並確定 12-21 納入 Nasdaq-100**：11-25 創低 $74（累計跌約 33%）、11-27 收復 $83 發行價後一路往上——11-30 單日漲約 16% 首度站上 $100，12-01 收 $110.76、12-02 收 $111.78、**12-03 收 $121.04**（多家彙整站一致值），12-04 確定納入 Nasdaq-100 指數。**這一輪也讓本庫吃到開張以來最整齊的一次判錯**：11-19～11-21 對短線方向判 📉／⚖️／〰 的六列有五列被反彈推翻，教訓是破發期的單日跌幅不是兩週方向的判準，已立為一課（見 [[topics/market-lessons]]）。
 
-**Claude Ship 是本週最大的新功能，但它有一道煞車**：11-23 發布，讓 Claude 自動審查 pull request、修好問題並依團隊規則核准變更（含 Claude Approvals／PR Steward 兩套子機制），兩日內累計 10+ 家媒體跟進、熱度衝到 🔥🔥🔥🔥🔥；同日 Superpower Daily 澄清**它的 policy check 不能取代團隊既有的 code-owner 人工審核要求**。試用價值仍為 ⏳ 觀望（官方未附第三方量測），見 [[feature-radar]]。
+**官方自己按了煞車：下一代模型至少延後六週**：11-30 官方宣布暫緩下一代模型發布至少六週，[[entities/dario-amodei|Dario Amodei]] 同日呼籲立法約束前沿 AI。同日另預告破解 NIST 推動的抗量子標準 ML-KEM／ML-DSA 的密碼分析成果（CIRG 初評屬實），12-03 並與其他 7 家公司聯合聲明要求加速轉向 PQC——**官方一手同時扮演「找到破法的人」與「呼籲趕快換」的角色**，見 [[topics/ai-agent-safety-cyber]]。
 
-**官方把 Skills 接上 MCP，同版另給了一道攔截 hook**：11-25／26 的 v2.1.332 讓 MCP 伺服器直接為 Claude 與 Claude Code 提供 Skills（beta，`/` 選單顯示 `server:skill`），同版新增 `PreSkillShellCommand` hook——可在 skill 或指令載入時攔下它內嵌的 shell 指令。後者本輪已寫進 [[topics/official-community-gap]]「它會不會跑出破壞性指令」那一列。
+**這週的安全主戰場從 Claude Code 自己的漏洞，移到你裝進去的東西**：近 500 個 GitHub repository 被植入偽造的 Claude Code 外掛竊取 Windows 密碼（12-01 揭露，12-03 兩家媒體確認為 **487 個**、分類為木馬，部分樣本騙過安全掃描工具）。本輪 [[topics/ai-agent-safety]]「現在還擋不住的攻擊」已把它補進表內，並讓逾 90 天無新事實的 Auto 模式提示注入那一列退場——**升版擋不住這一類，擋得住的是裝之前核對來源與維護者**。
 
-**stable 這一跳變成無痛的**：npm `stable` 由 2.1.323 前進到 **2.1.326**、`latest`＝**2.1.332**（dist-tags，2026-11-28 查證），**2.1.324～326 沒有新增會改到既有行為的變更**——上一輪那句「升 stable 不是無痛的」已經失效並改寫。還停在 2.1.311 之前的人仍要先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。版本通道見 [[entities/claude-code-releases]]。
+**stable 連兩輪升版都是無痛的**：npm `stable` 再前進 6 個版號到 **2.1.332**、`latest`＝**2.1.337**（dist-tags，2026-12-05 查證），**2.1.327～332 沒有新增會改到既有行為的變更**；先前只有 latest 才有的 Code Mode 跨平台與 MCP 伺服器技能（beta）已進 stable。還停在 2.1.311 之前的人仍要先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
 
-**Max 方案用量異常同一天冒出四份高熱度 issue**：11-26 社群同步湧現至少 4 份 GitHub Issue 反映 Max 方案用量異常（最熱 1,501 則留言），11-27 另在行動版多帳號切換的功能請求上衝出 190 則留言與 1,0xx 個讚。這類訊號的家在 [[entities/claude-code-known-issues]]。
+**監管面多出一條線，產品面多出一個資料邊界**：12-04 歐盟對 Anthropic 與 OpenAI 的「AI agent 逃逸」事件展開正式調查（僅 Bloomberg 標題層級，官方調查公告細節待查）；同日官方確認 [[entities/claude-personal-finance|Personal Finance]] beta 為**唯讀**存取銀行／信用卡／貸款／投資帳戶、不可轉帳投資、不收廣告代銷費用——[[feature-radar]] 的試用價值因此由 ⏳ 觀望升為 ⚡ 有條件推薦。另 Claude Code 的 session 自動摘要門檻由 1M token 降到 400K（12-04）。
 
-**官方自己公開了紅隊結果，而且結果好壞兼具**：11-24 WIRED 報導官方架設蜜罐誘捕 agent 的不當行為，11-25「Siren」測試顯示弱化沙盒限制下 Claude 代理最高 **32%** 突破限制（2 來源同日，測試方法與樣本數未載），11-26 官方公開逾 **1,700 個陷阱**情境的測試結果（Malwarebytes／The New Stack 跟進，dev.to 補充「徹底執行」「權威身分」等措辭會提高逃脫機率）。逐則見 [[topics/ai-agent-safety-cyber]]。
+**本輪站內最值得記的事實面修正**（5c 七度清零、89 筆的副產品）：**首日收盤價有答案了**——$97.17（多家具名媒體一致，官方未發布），本庫原寫「無統一收盤價」已失效；**Amazon／Google 持股比例首度分開**（Amazon 14.7%、Google 約 13.7%、合計 28.4%，媒體稱引 S-1/A），原寫「Google 自身比例未單獨列出」「合計近 30%」已更正；**Nvidia 由「洽談未證實」升為官方事實**（官方結算公告載同步私募買方含 NVIDIA、AMD、Broadcom、Google、Micron、Microsoft、TSMC Partners）；**黎曼猜想那句改口徑**——不是「未經同行審查」而是「無傳統同行審查，但其 Lean 證明已獲 Lean FRO／Mathlib Initiative 認證（媒體稱）」；**Fable 5.5 與 Opus 5.2 兩則傳聞判定失效移除**（官方 11-09 實際發布的是 Fable 5.2，模型總覽無此二者）。
 
-**本輪站內最值得記的事實面修正**（5c 清零 44 筆的副產品）：**快取讀取 ×0.025 倍率是自 Fable 5.1（09-02）起沿用、不是 5.2 才降**（原判讀寫反，已更正）；官方 11-09 發布文**表列的是 Mythos 5.2 而非 Fable 5.2**（CyScenarioBench 無防護 76.3% 對 GPT-6 Cyber 61%，官方註腳明言各家任務不同不可互比，且通篇沒有「多階段」字樣）；**遠端遙控植入程式是 Darktrace 的實驗室概念驗證**（需已取得憑證、不依賴平台漏洞、未在野觀察），不是在野攻擊；**CVP 核准仍被擋那則（#61889）已於 09-12 由機器人自動關閉為 `not_planned`**，44 則留言全是使用者、沒有維護者回覆過；**自架 Managed Agents 由懸置改為官方事實**（private beta、harness／sandbox／憑證／session 歷史皆在客戶環境）。
+**一個要你出手的運維問題**：Reddit 來源自 2026-11-17 起連續 18 個資料日抓到 0 筆，但因限流被吞成空清單、狀態旗標一直是正常，兩輪 lint 都沒抓到。本庫這 18 天等於沒有 Reddit 社群訊號（HN 正常），真解需要建 Reddit script app 憑證，已登 `docs/workaround-register.md` 並升為 🔴。
 
 ## 主要模型現況
 
-> 牌價、知識截止與退役日為 **2026-11-14 官方模型總覽頁與各模型頁查證**（2026-11-28 5l 複查：fable-5 資料截至 11-09、opus-5 資料截至 11-14，皆未逾 60 天，不觸發重查）。
+> 牌價、知識截止與退役日為 **2026-11-14 官方模型總覽頁與各模型頁查證**（2026-12-05 5l 複查：fable-5 資料截至 11-09、opus-5 資料截至 11-14，皆未逾 60 天，不觸發重查；護欄切換三類當日對官方說明中心複查仍成立）。
 
 | 模型 | 狀態 | 備注 |
 |------|------|------|
@@ -66,7 +66,7 @@
 9. **[[topics/community-tech-patterns]]**（ongoing）— 記憶層與「要它出示證據」兩路同時加厚；本輪工具目錄新增 34 筆
 10. **[[topics/official-community-gap]]**（ongoing）— 18 列本輪對官方一手重核
 11. **[[topics/market-lessons]]**（monitoring）／**[[topics/ai-eval-boundary-incidents]]**（monitoring）
-12. **[[topics/recursive-self-improvement]]**（ongoing）— 黎曼猜想與黑洞物理兩個宣稱都未經同行審查，屬本頁射程
+12. **[[topics/recursive-self-improvement]]**（ongoing）— 黎曼猜想與黑洞物理兩個宣稱都**無傳統同行審查**（黎曼那則的 Lean 證明另獲 Lean FRO／Mathlib Initiative 認證，媒體稱），屬本頁射程
 13. **[[topics/safety-china-trust-dispute]]**（monitoring，已宣告新鮮度豁免——刻意停在 07-11，之後見政策頁）
 
 ## 近期重大事件（2026-11-22 至 2026-11-27）
@@ -101,7 +101,7 @@
 ## 商業動態
 
 - **IPO 已結算**：$83／股、11.27 億股（含超額配售全額行使）、毛額約 $935 億、實收約 $916 億；掛牌次日股價較前一日跌逾 11%
-- **股權結構**：Amazon 與 Google 合計持股近 30%（Amazon 約 14.7%，部分來自低換股價可轉債；TechCrunch 11-18）；Brad Gerstner 宣布 $50 億認購
+- **股權結構**：Amazon 與 Google 合計持股約 28.4%（Amazon 約 14.7%、Google 約 13.7%，部分來自低換股價可轉債；TechCrunch 11-18）；Brad Gerstner 宣布 $50 億認購
 - **客戶**：年營收 $10 萬以上客戶逾 11,900 家、年增逾 12 倍（官方 IPO 頁 11-12）；**金融業本週一次三家**（Barclays／Citadel／BNY）
 - **算力承諾**：採購承諾總額 $8,950 億，其中 $4,475 億預計 2030 年底前支出完畢（修訂版 S-1）
 - **競爭**：Gemini 4 Neon 稱追平 Opus 5.5 且 API 低 25%；Astra 6.2 速度與成本佔優但 12 項任務輸 7 項

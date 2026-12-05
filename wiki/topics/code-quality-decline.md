@@ -49,14 +49,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 三條線現在到哪
 
-> 資料截至 2026-11-28（四個 issue 以 `gh api` 實查，狀態與上輪全數相同：#41930 已關閉、#65687／#77136／#83510 仍開啟）。「現在還在嗎」看的是官方說明與 GitHub issue 的開關狀態，不看討論熱度。
+> 資料截至 2026-12-05（四個 issue 以 `gh api` 實查，狀態與上輪全數相同：#41930 已關閉、#65687／#77136／#83510 仍開啟；本輪另更正兩個已失效的「最後更新」日：#65687 09-25→11-21、#83510 09-10→11-20）。「現在還在嗎」看的是官方說明與 GitHub issue 的開關狀態，不看討論熱度。
 %% 維運備忘：上限 4 列、現有三列固定不移除、入口與退場判準見 .claude/rules/wiki-ingest-community.md「code-quality-decline 的三張表」第 1 條 %%
 
 | 線（最後動態） | 官方說了什麼（日期） | 現在還在嗎 | 你能先做什麼 |
 |---|---|---|---|
 | **2026-03～04 效能退步**（2026-04-24） | 官方〈An update on recent Claude Code quality reports〉2026-04-23：三件各自獨立的工程變更，各有各的修法（見表下） | 已結案（[#41930](https://github.com/anthropics/claude-code/issues/41930) 於 2026-04-24 關閉） | 還停在 2026-04 之前的版本就先升版；三個修法各自的版本見表下 |
-| **token 消耗異常**（2026-11-06） | 無官方專文 | 還在（[#65687](https://github.com/anthropics/claude-code/issues/65687) 仍開啟，最後更新 2026-09-25） | 先量一次自己的用量再判斷，見「怎麼自己量一次」；官方建議見表下；帳單面見 [[entities/pricing]] |
-| **Opus 5 上線後的品質觀感**（2026-11-05） | Boris Cherny 2026-08-17 在 #77136 回覆：屬模型行為回饋、不是 Claude Code 的 bug，已轉給模型調校；建議先用 custom output styles 壓住語氣 | 還在（[#77136](https://github.com/anthropics/claude-code/issues/77136) 10-03 發文者關閉、11-02 重開稱 Opus 5.5 同樣退步，官方無修復說明，最後更新 2026-11-09；[#83510](https://github.com/anthropics/claude-code/issues/83510) 仍開啟，最後更新 09-10；140／13 則留言，11-08 快照） | 十五則裡十三則是單一使用者觀感（不含已證偽的 effort dial 那一則），不足以據此換模型；逐則見 [[entities/opus-5]]「這些數字是誰量的」 |
+| **token 消耗異常**（2026-11-06） | 無官方專文 | 還在（[#65687](https://github.com/anthropics/claude-code/issues/65687) 仍開啟，最後更新 2026-11-21） | 先量一次自己的用量再判斷，見「怎麼自己量一次」；官方建議見表下；帳單面見 [[entities/pricing]] |
+| **Opus 5 上線後的品質觀感**（2026-11-05） | Boris Cherny 2026-08-17 在 #77136 回覆：屬模型行為回饋、不是 Claude Code 的 bug，已轉給模型調校；建議先用 custom output styles 壓住語氣 | 還在（[#77136](https://github.com/anthropics/claude-code/issues/77136) 10-03 發文者關閉、11-02 重開稱 Opus 5.5 同樣退步，官方無修復說明，最後更新 2026-11-09；[#83510](https://github.com/anthropics/claude-code/issues/83510) 仍開啟，最後更新 11-20；140／13 則留言，11-08 快照） | 十五則裡十三則是單一使用者觀感（不含已證偽的 effort dial 那一則），不足以據此換模型；逐則見 [[entities/opus-5]]「這些數字是誰量的」 |
 
 **這張表怎麼讀**
 

@@ -72,7 +72,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **近期退出／縮減：**
 
 - **Goldman Sachs**（❌ 新增，Claude Code／GitHub 全面禁用）：PYMNTS 報導禁止行員使用 Claude Code 與 GitHub，首見具名大型金融機構對 coding agent 下達禁用令；與既有 08-20 香港 Claude AI 存取權限切斷（不同案例）並列
-- **Replit**（⚠️ 有爭議）：執行長 10-16 台上稱不再與 Anthropic 合作，理由是成本、夥伴關係與效能；熟悉合作的匿名人士否認合作已結束，雙方無正式聲明
+- **Replit**（⚠️ 有爭議）：執行長 10-16 台上稱不再與 Anthropic 合作，理由是成本、夥伴關係與效能；熟悉合作的匿名人士否認合作已結束，雙方無正式聲明（媒體稱 12-05 查：Masad 事後稱客戶仍可選 Claude，同時把 OpenAI 列為 Replit Agent 的 preferred partner）
 - **Microsoft**（❌ 已停用 Claude Code）：成本考量；2026-06-21 確認於 Fable 5 封鎖期間加速退出，2026-06-22 The Jerusalem Post 跟進確認系統性降低對 Claude 依賴，GitHub Copilot 為主要替代方案
 - **JPMorgan Chase**（❌ 已退出）：香港分行因出口管制被迫退出
 - **Alibaba**（❌ 已禁用）：資安疑慮禁用 Claude Code，明確改用內部工具 Qoder

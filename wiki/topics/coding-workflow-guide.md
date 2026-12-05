@@ -3,7 +3,7 @@ page: "topics/coding-workflow-guide"
 kind: "topic"
 status: "ongoing"
 domain: "💻 開發實務"
-last_updated: "2026-11-28"
+last_updated: "2026-12-05"
 last_news_update: "2026-11-21"
 update_freq: "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）"
 status_main: "ongoing"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-08
 **領域：** 💻 開發實務
 **更新頻率：** 🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）
-**最後更新：** 2026-11-28
+**最後更新：** 2026-12-05
 **最後新聞更新：** 2026-11-21
 
 > **本頁在回答什麼**
@@ -412,11 +412,13 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 ⚠️ **security-guidance 不阻擋任何東西**：官方明寫「None of the layers block writes or commits」「not deterministic guardrails」「the review model can miss issues」。要硬性阻擋得自己配 hook 或 CI，而 hook 本身也會失靈，三件事先知道：command／HTTP hook 設 `onFailure: "block"`（v2.1.295 起），hook 起不來或逾時就擋下動作、不默默放行；沙箱自動放行（`autoAllowBashIfSandboxed`）遇到含 shell expansion 的指令不保證成立，無人值守前先自測；標為強制的 CLAUDE.md 規則被忽略是長期未解的已知問題，強制性要落在 hook 而不是措辭（最新一例：issue #90542，一份 700 行規則契約在單次 4.5 小時 session 內被整套忽視，Opus 5，官方未回應）。另有 Windows 回報 PreToolUse hook 回傳後工具不再派發、session 卡在半途（issue #95354，2.1.220，官方未回應），用 hook 當防線者升版後先自測。issue 狀態與其他失效模式見 [[entities/claude-code-features#hooks：事件、失效模式與能不能當防線]]。改了 hooks、MCP 或 plugin 設定後要完整重啟 session 才生效、沒有熱重載（GitHub issue #24057，未修復），改設定前先收尾手上的工作。
 
-想把寫入範圍鎖在工作目錄內，v2.1.314 起可開 `permissions.blockWritesOutsideWorkingDirectories`（預設關；`stable` 通道 2.1.323 已含（2026-11-21 查證），通道見 [[entities/claude-code-releases]]）：Write／Edit／NotebookEdit 在任何權限模式（含 bypass）都拒絕寫入工作目錄外的路徑，不必自己寫 hook；官方只列這三個工具，Bash 寫入不在其中（推論）。若依賴 sandboxed Bash 當隔離邊界，v2.1.309 之前的版本實際比預期鬆——指令執行前會先跑 shell 啟動檔而落在沙盒外，macOS 的 `denyWrite` glob 也比對不完全，兩者 v2.1.309 修復，見 [[entities/claude-code]]。
+想把寫入範圍鎖在工作目錄內，v2.1.314 起可開 `permissions.blockWritesOutsideWorkingDirectories`（預設關；`stable` 通道 2.1.332 已含（2026-12-05 查證），通道見 [[entities/claude-code-releases]]）：Write／Edit／NotebookEdit 在任何權限模式（含 bypass）都拒絕寫入工作目錄外的路徑，不必自己寫 hook；官方只列這三個工具，Bash 寫入不在其中（推論）。若依賴 sandboxed Bash 當隔離邊界，v2.1.309 之前的版本實際比預期鬆——指令執行前會先跑 shell 啟動檔而落在沙盒外，macOS 的 `denyWrite` glob 也比對不完全，兩者 v2.1.309 修復，見 [[entities/claude-code]]。
 
 「不再詢問」存進 repo 的密鑰已有官方修補：v2.1.323 起含密鑰的允許規則只在本次 session 有效、不寫檔，`settings.local.json` 改全域忽略；曾被存進 repo 的金鑰仍須換，見 [[topics/ai-agent-safety-product-vulns]]。
 
-兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 63 億美元竊案源頭即偽裝面試的測試題 repo，主流媒體報導，2026-11-03）。❓ **待查證**（標 2026-11-03｜查 Binance、偽裝面試｜複 2026-12-06）｜**攻擊鏈細節**：僅見媒體報導，細節未載；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史（v2.1.327 起，目前只在 `latest`，`stable` 2.1.323 沒有），見 [[entities/claude-code-releases]]。
+裝第三方 skill 或外掛前，GitHub 上近 500 個偽造 Claude Code 外掛（確認 487 個 repo、木馬、部分騙過掃描工具，2026-12-03）說明只看星數或描述不夠，要核對來源與維護者，見 [[topics/ai-agent-safety-product-vulns]]；v2.1.332 另新增 `PreSkillShellCommand` hook，可在 skill 載入時攔下它內嵌的 shell 指令（`stable` 已含），見 [[topics/official-community-gap]]。
+
+兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 63 億美元竊案源頭即偽裝面試的測試題 repo，主流媒體報導，2026-11-03）。❓ **待查證**（標 2026-11-03｜查 Binance、偽裝面試｜複 2026-12-06）｜**攻擊鏈細節**：僅見媒體報導，細節未載；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史（v2.1.327 起，`stable` 2.1.332 已含），見 [[entities/claude-code-releases]]。
 
 硬擋層還有兩個寫法上的坑：`permissions.deny` 要覆蓋同一動作的各種寫法——Reddit 一則回報稱對 `git push` 設的 deny 擋不住 `git -C . push`（單一來源，2026-10-14），見 [[topics/community-guardrails]]；v2.1.300 起 hook 回傳的 `updatedInput` 依 schema 驗證，靠 hook 改寫 schema 以外欄位的寫法，升版後會失效，見 [[entities/claude-code]]。
 
@@ -424,7 +426,7 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 **社群做法：** 讓它「寫得合你的意」不是攔錯誤，是攔「不合意的寫法」——社群目前收斂在強制層與注入層兩條路：
 
-- **CLAUDE.md 規則遷移到 hooks 強制執行**（06-23 首次收錄，08-25 dev.to 第一手實測追加）：判準是「LLM 偶爾遵守」的留在 CLAUDE.md、「必須 100% 執行」的遷到 hooks（PreToolUse 攔部署指令、PostToolUse 強制跑 formatter）；08-25 案例作者報告規則遵循率從機率性變成 100%，副作用是遵循率提升後改用較便宜的 Haiku 當 builder 也不再顯得冒險。與 [[topics/community-tech-tools]] 決策表「CLAUDE.md 寫了它不聽」列同一結論（該列標「答案是機制不是工具」）。
+- **CLAUDE.md 規則遷移到 hooks 強制執行**（06-23 首次收錄，08-25 dev.to 第一手實測追加）：判準是「LLM 偶爾遵守」的留在 CLAUDE.md、「必須 100% 執行」的遷到 hooks（PreToolUse 攔部署指令、PostToolUse 強制跑 formatter）；08-25 案例作者報告規則遵循率從機率性變成 100%，副作用是遵循率提升後改用較便宜的 Haiku 當 builder 也不再顯得冒險。11-28 另有第一手事故：雙引號內一個 backtick 讓 Markdown 筆記被當 shell 腳本執行並自我呼叫到當機，作者把這類已知地雷從筆記改成 PreToolUse hook 擋下（單一作者，見 [[topics/community-guardrails]]）。與 [[topics/community-tech-tools]] 決策表「CLAUDE.md 寫了它不聽」列同一結論（該列標「答案是機制不是工具」）。
 - **語意化規則注入取代整份塞給模型**（Writ，05-12）：每次工具呼叫前只注入與當前任務語意相關的規則子集，解的是「規則太多、全量載入既耗 token 又稀釋精準度」——是強制層之外的另一個失效點。
 - **自己寫 skill／subagent 前先看錯誤率**（Show HN skillcrossroads，2026-09，單一稽核來源）：對 216 個公開 skill 做靜態稽核，69% 的 description 寫法判定不能可靠觸發；87 個 subagent 中 57% 沒宣告 tools 清單，加計裸 Bash／萬用字元後 85% 不符最小權限。
   - 做法上等於：description 寫到能觸發、subagent 一律明列 tools，見 [[topics/community-guardrails#2026-09]]。
@@ -433,7 +435,7 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 訊號強度不同：hooks 遷移有兩個獨立時間點的案例（06-23 機制、08-25 量化重演），是本頁少數有重複驗證的社群結論；語意注入、開工訪談、慣例注入目前都只有單一來源，細節見 [[topics/community-tech-patterns]]。
 
-**還沒解掉的那一塊（範圍已縮小）**：強制層已有收斂結論，注入層與訪談前置仍是孤例。真正無人談過的只剩**一條新規則寫下來的當下，怎麼判斷它該留 CLAUDE.md 還是該直接做成 hook**——現有案例都是事後才發現某條規則被機率性忽略，沒有人給過事前判準。
+**還沒解掉的那一塊（範圍已縮小）**：強制層已有收斂結論，注入層與訪談前置仍是孤例。真正無人談過的只剩**一條新規則寫下來的當下，怎麼判斷它該留 CLAUDE.md 還是該直接做成 hook**——現有案例（含上述 backtick 事故）都是事後才發現某條規則被機率性忽略，沒有人給過事前判準。
 
 ---
 
@@ -501,9 +503,11 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 **升版檢查：`claude -p` 的預設權限模式變了。** v2.1.302 起，`claude -p`／Agent SDK 未指定權限模式時，在第三方供應商、關 telemetry 或全新安裝上改從 `default` 起跑（先前是 auto）；CI 或無人值守腳本若依賴舊行為，升版後要明寫 `--permission-mode auto`。同版起 fork subagent 在 `-p`／SDK／桌面版／VS Code 預設開啟，不想要就設 `CLAUDE_CODE_FORK_SUBAGENT=0`，見 [[entities/claude-code]]。同樣跑無人值守，v2.1.310 起停用 telemetry 或非必要流量時，長時間 foreground sleep 會被攔阻，腳本裡用 sleep 輪詢的寫法升版後可能中斷；同版新增官方 Monitor tool 可改走監控。另有 issue 回報 headless `claude -p` 相同工作負載耗用 5 小時額度約為互動式 CLI 的 1.8 倍（#97074，未修復、單一回報），批次排程前先把這個倍率算進成本，見 [[entities/claude-code]]。
 
-**升 stable 前逐項對照**：stable 現為 2.1.323（latest 2.1.330，2026-11-21），上一輪停在 2.1.311 的人這一跳會一次吃下 12 版。對 CI 與腳本有影響的：`DISABLE_COMPACT` 只能關不能再開（v2.1.311），靠它動態切換壓縮的腳本要改；`claude ultrareview` 需先信任工作區（v2.1.309），未信任的自動化流程會中斷；Read 工具重讀未變更檔案不再提示、直接回傳全文（v2.1.317），常重讀同檔的 hook 要重估 token；自架 runner 的 checkout hook 預設 30 分鐘停止（v2.1.307，`--checkout-hook-timeout-min` 可調）；`allowedMcpServers` 不再過濾只在 env 用 `${VAR}` 的 stdio 伺服器（v2.1.305），要停用改走 `deniedMcpServers`；新建 managed agent 預設改 auto 權限（v2.1.318）。Opus 4.8 fast mode 11-30 移除，之後請求直接報錯、不會退回標準 Opus 4.8，要先遷到 Opus 5.5。其餘（寫入邊界 2.1.314、auto mode 在 gateway 下不再退回舊分類 2.1.319、Fable 5.2 預設 2.1.321、Code Mode 2.1.323）逐列見 [[entities/claude-code-releases]]、[[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
+**升 stable 前逐項對照**：stable 現為 2.1.332（latest 2.1.337，2026-12-05）；2.1.327～332 沒有新增破壞性變更，停在 2.1.311 之前的人升之前才需逐項對照下列各項。對 CI 與腳本有影響的：`DISABLE_COMPACT` 只能關不能再開（v2.1.311），靠它動態切換壓縮的腳本要改；`claude ultrareview` 需先信任工作區（v2.1.309），未信任的自動化流程會中斷；Read 工具重讀未變更檔案不再提示、直接回傳全文（v2.1.317），常重讀同檔的 hook 要重估 token；自架 runner 的 checkout hook 預設 30 分鐘停止（v2.1.307，`--checkout-hook-timeout-min` 可調）；`allowedMcpServers` 不再過濾只在 env 用 `${VAR}` 的 stdio 伺服器（v2.1.305），要停用改走 `deniedMcpServers`；新建 managed agent 預設改 auto 權限（v2.1.318）。Opus 4.8 fast mode 11-30 移除，之後請求直接報錯、不會退回標準 Opus 4.8，要先遷到 Opus 5.5。其餘（寫入邊界 2.1.314、auto mode 在 gateway 下不再退回舊分類 2.1.319、Fable 5.2 預設 2.1.321、Code Mode 2.1.323）逐列見 [[entities/claude-code-releases]]、[[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
 
 **Fable 5.2 升級對 effort 與成本的影響**：v2.1.321（11-09）起 5.2 成預設 Fable，牌價 $8/$40；官方遷移指南稱「別多想」類提示在 medium 以上擋不住思考，xhigh／max 會自開子 agent 審查，成本要看 effort 而非提示措辭，見 [[entities/fable-5]]。官方 5.2 提示指南另有兩點：effort 級名跨模型不對應同樣的思考量，照搬 5.1 調好的值要重跑 sweep；長任務「還沒做完就收手」官方給了可貼進 system prompt 的段落（把逾時、報錯當成自己排除的阻礙、只有刻意的封鎖線留給人），代價是輸出 token 約多三成、它問你的次數變少，風險性動作的確認步驟要自己留，見 [[entities/fable-5#跟它怎麼說話]]。
+
+**測 agent 本身穩不穩**：Together AI 開源了 Hurdle，專門測 Claude Code、Codex 等 coding agent 的表現（2026-11-27，兩家媒體報導，測試方法與涵蓋範圍未載），採用前先自行查證，見 [[topics/community-skills]]。
 
 **`claude -p` 撞 API 400**：GitHub issue #11678（仍 open，52 則留言）回報無頭模式一送 prompt 即回 `tools.3.custom.input_examples` 400，CI 腳本先查此 issue，無官方修復，見 [[entities/claude-code-known-issues]]。
 
@@ -590,6 +594,8 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 **讓它自己驗完再交給你，一句話**：同一個 prompt 叫它跑檢查 → `/goal` 設可量測的完成條件 → `Stop` hook 跑你的 script、不過不放行 → 驗證 subagent，成本遞增；四級的寫法見[第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)。共同重點是**把裁決權從執行者手上拿走**。
 
 **同一批工具呼叫全標錯誤時，先找第一個真正失敗的**（推論）：單一訊息內的平行工具呼叫只要一個失敗，同批其餘會被自動取消並標為錯誤（GitHub issue #22264，2026-10-16，未修復、官方未回應）；依賴平行工具呼叫的流程不能假設批次內各自獨立，見 [[entities/claude-code]]。
+
+**sub-agent 回報「檔案已寫入」不等於檔案存在**：GitHub issue #4462（仍 open，41 則留言）回報 Task tool 啟動的 sub-agent 稱 Write／Edit／MultiEdit 成功、檔案實際未寫入，官方未回應；靠 sub-agent 代寫檔案時，動手前自己確認檔案真的在，見 [[entities/claude-code-known-issues]]。
 
 **某輪看起來沒回應或問題對話框前的說明消失，先別重送**：Fable 5 的回覆偶被誤顯示成 thinking 區塊（#74558），先展開確認；先輸出文字再呼叫 AskUserQuestion 時前面的文字不顯示（#65662，未修復），把說明放進問題本身，見 [[entities/claude-code-known-issues]]。
 
@@ -685,11 +691,11 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 ## 本週 coding 亮點
 
-- **官方 Claude Ship 與它的煞車**：自動審 PR 並依規則核准，但別拿來取代 code owner 核准，見 [第 5 段](#5-code-review-該用哪個入口怎麼審得起)
-- **防線有洞的三處**：Plan Mode 會被繞過、PreToolUse hook 在 Windows 可能卡住 session、長規則契約整套被忽視，見 [第 3 段](#3-規劃改動-先寫規格還是直接開工)與[第 4 段](#4-實際動手寫-錯誤何時被攔)
-- **沒叫用的 skill 也會蓋過 CLAUDE.md**：單一實測，見 [第 1 段](#東西該放哪一層)
+- **裝第三方 skill 前的兩道防線**：偽造外掛事件要核對來源，v2.1.332 的 `PreSkillShellCommand` hook 可在載入時攔內嵌 shell 指令，見 [第 4 段](#4-實際動手寫-錯誤何時被攔)
+- **sub-agent 說寫好了也要自己確認**：issue #4462，見 [第 9 段](#9-除錯-怎麼知道它真的做了)
+- **stable 追上 2.1.332**：升級對照與 `mcp add-json` 可用性已更新，見 [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)
 
-%% 亮點檢查日 2026-11-28；其餘候選（fast-anything、code-review-gate-skill、facadecode、用量監測工具潮、Postman 外掛事件、Opus 退化 issue、蒸餾誤判案例、Techzine 即時成本控管未經官方核對）不入本節。 %%
+%% 亮點檢查日 2026-12-05；其餘候選（ghostmode 單一作者自測、BeautifulRust 僅星數、MCP 伺服器技能 beta 未實測、`mcp add --web`、known-issues 付款與 VS Code 項、claude-code 三則待查證）不入本節。 %%
 
 ---
 
@@ -741,7 +747,7 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 社群與一手觀察：
 
-- [anthropics/skills](https://github.com/anthropics/skills) ／ [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — 官方技能清冊，2026-11-28 查證，近 7 天無增減
+- [anthropics/skills](https://github.com/anthropics/skills) ／ [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — 官方技能清冊，2026-11-28 查證，近 7 天無增減（2026-12-05 複查）
 - [Putting Spec Kit through its paces](https://blog.scottlogic.com/2025/11/26/putting-spec-kit-through-its-paces-radical-idea-or-reinvented-waterfall.html) — spec-driven 反方實測
 - [Cross-Model LLM Code Review（arXiv 2607.21656）](https://arxiv.org/abs/2607.21656) — 跨模型互審通過率方法論，[[topics/community-guardrails]]「查證備註」2026-08-13 查證
 - 熱門專案設定調查 — 14 個 repo，2026-08-08 一手觀察，樣本限制見該節

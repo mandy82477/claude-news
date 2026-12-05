@@ -42,6 +42,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
+- **自 2026-11-11 起無新動態**（2026-12-05 查核）：本頁被全庫 21 處引用，停滯是事實而非漏更新——近 4 週日報無本產品線新消息。
+
 **09-17 起整合進對話介面：** 官方部落格宣布（隨 [[entities/cowork|Cowork 與 Chat 合併]]同批），Claude Design 現整合進 claude.ai 對話中，可直接編輯、展示簡報，並下載為 PowerPoint／PDF；獨立設計介面保留到 2026-12-14 後關閉，見下方「Docs、Slides、Design 脫離 beta」。
 
 Claude Design 是 Anthropic 推出的 AI 設計工具功能，旨在讓 Claude 具備輔助 UI／視覺設計的能力。目前處於初期階段，社群評價以負面為主——幻覺嚴重、工具錯誤頻繁，且輸出設計風格過度貼近 Anthropic 自家品牌，忽略用戶提供的設計素材。初期問題是否已改善未見官方說明，但產品本身持續迭代（見下段官方同步能力）。

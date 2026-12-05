@@ -35,7 +35,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > **本週衝擊**（2026-12-04）
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
-> - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但基準與第三方跑分未查證。
+> - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查，見 [[topics/market-signals-customers]]）。
 > - 🟡 **GPT-6.2 Astra 速度與 API 成本勝過 Claude Fable 5.2，但 12 項任務中輸 7 項**（BigGo Finance 轉述）——多工向任務先別急著換，但成本敏感的人有理由找機會實測對照。
 > - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。
 
@@ -92,10 +92,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **跨模型路由（GitHub Copilot Fusion）會不會改變選 Claude Code 的成本論點？** 10-29 The New Stack 稱 Fusion 勝 Claude Code、成本減半。
   - 媒體稱數字源自 Artificial Analysis 的 Coding Agent Index：Fusion Max 60 分、每任務約 $5.59，對 Claude Code＋Opus 5.5 Max 62 分、約 $11.42（2026-11-14 查證）。
   - 「一半」是 API 每任務成本、不是訂閱價，不能拿來重算訂閱比價；見「對手雷達」Microsoft／GitHub 列。
-  - ❓ **待查證**（標 2026-11-01｜查 Copilot Fusion、The New Stack｜複 2026-12-05）｜**Fusion 成本與勝負的測試條件**：The New Stack、VentureBeat 皆稱出自 Artificial Analysis 指數（媒體稱，評測原頁未讀）
+  - 🔎 **查無官方**（標 2026-11-01｜查 Copilot Fusion、The New Stack｜複 2026-12-19）｜**Fusion 成本與勝負的測試條件**：The New Stack、VentureBeat 皆稱出自 Artificial Analysis 指數（媒體稱，評測原頁未讀）
     - 官方 changelog 只確認 10-28 GA
     - 11-21 搜尋摘要顯示 GitHub 11-17 changelog 稱 Fusion Max 在 Terminal-Bench 4.1 為 71.2%（GitHub 自稱）、Coding Agent Index 為 60 分、較 Claude Code＋Opus 5.5 Max 低約 2 分而每任務成本約一半
     - Artificial Analysis 10-28 評測用的是 Terminal-Bench 4.0（71 分），兩版本不可直接比較（github.blog、artificialanalysis.ai 本輪 egress 不通，原頁未讀，數字不升格為官方確認）
+    - 2026-12-05 複查：兩個原頁（github.blog、artificialanalysis.ai）egress 仍不通、仍未讀；以下為搜尋摘要層級、非官方確認
+    - 評測由 GitHub 委託並出資、非獨立；綜合指數等權計 Terminal-Bench 4.0、FrontierCode、SWE-Atlas-QnA-AA；FrontierCode 單項 Fusion 51 對 Opus 5.5 Max 56
+    - 每任務約 720 萬 token、約為 Opus 5.5 的一半；「快約 40%」為 GitHub 自稱、AA 未獨立驗證（[The New Stack](https://thenewstack.io/github-copilot-fusion/)；[Artificial Analysis 評測頁](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)，頁面存在、內文未讀）
 - **Claude Code 比 Codex 貴多少？** shattered.io 稱 Claude Code 每百萬 token 約 $8（輸入）／$40（輸出），Codex 約 $2／$10，價差達 4 倍；方法論、對應模型版本與是否與官方 Sonnet／Opus 牌價同一口徑均未載，單一來源（2026-11-26 查證）。
 
 %% 維運備忘 2026-11-26：本節累積上限 6 條，滿了依規則汰除查證日最舊者；汰除「GitHub Copilot Pro+ $39 比 Claude 便宜嗎」（2026-05-06 查證，此後未回訪），結論已見「競品定價細節」久未更新註記，未遺失事實。 %%
@@ -107,7 +110,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 工具/模型 | 定價 | vs Claude | vs Claude 定位 | 來源日期 |
 |---------|------|-----------|--------------|---------|
-| Gemini 4 Argon（Google） | $2／$10 per Mtok（API，input／output） | 1.0×／1.0×（與 Sonnet 5 $2/$10 per Mtok 同價） | 官方稱 Vals Index 多項財金/法務/程式基準排名第一，對標哪個 Claude 模型未載 | 2026-10-13（官方） |
+| Gemini 4 Argon（Google） | $2／$10 per Mtok（API，input／output） | 1.0×／1.0×（與 Sonnet 5 $2/$10 per Mtok 同價） | 官方稱 Vals Index 多項基準第一；Vals 榜 68.90% 居首、領先 Sonnet 5.5 的 67.04%（12-05 查） | 2026-10-13（官方） |
 | Muse Wonder Full（Meta） | $50／月（消費者訂閱） | —（訂閱制，非按 token 計費，不可比） | 主打法律、金融、健康等 agentic 任務；與編碼工具 Muse Code 定位不同，官方未掛牌獨立頁 | 2026-10-13（Google News/Kingy AI，僅標題可用）|
 | Muse Code / Muse Spark 1.2 / Muse Glimmer（Meta）| 按量計費：標準層 $1.25／$4.25、Contributor 層 $0.10／$0.20（每 M token）；Glimmer 開源免費 | 標準層≈0.43×、Contributor 層≈0.02×（對 Sonnet 5.5 $10/Mtok 輸出）；Glimmer 免費 | 明確對標 Claude Code 與 Codex，第一步策略是價格而非能力 | 2026-09-01（定價數字為媒體整理，2026-08-13 查證）|
 | DeepSeek（V4-Pro／V4 Flash／Lindy 案例）| 官方查證：V4-Pro 輸入 $0.66／輸出 $1.98（離峰，每 M token，快取未命中；尖峰時段雙倍）；V4 Flash（官方頁列「DeepSeek-Flash」）輸入 $0.15／輸出 $0.60（離峰） | V4-Pro 輸出≈0.198×、V4 Flash 輸出≈0.06×（對 Sonnet 5 $10/Mtok 輸出，離峰價） | 低價 Flash／高價 Pro 雙軌已證實；Lindy 全量切換每月省數百萬美元 | 2026-08-14 上線（Google News/VentureBeat）；定價 2026-09-20 查證（[DeepSeek 官方定價頁](https://api-docs.deepseek.com/quick_start/pricing/)）|
@@ -161,10 +164,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 11-10 **Gemini 4 Carbon** 對開發者、企業、科學家與消費者正式開放，官方稱資安與長程 agent 工作流達前沿水準；VentureBeat 標題稱 API 價低於 Claude Fable 5.2、Opus 5.5。上線價與 12-01 起翻倍的說法見「競品定價細節」。
 - 10-28 官方發布新一代前沿模型 **Gemini 4 Carbon**，稱 Artificial Analysis Intelligence Index v5.0 第一（59 分），資安攻防基準 SEC-bench Pro／ExploitGym／CWE-bench 大幅領先。
 - 10-13 Gemini 4 Argon 全面開放（API／AI Studio／Gemini app），定價 $2／$10 per Mtok 同 Sonnet 5；10-14 再 GA 上架 GitHub Copilot，進入 Claude Code 既有優勢的工具層戰場。
-- 官方稱 Argon 於 Vals Index 多項財金、法務、程式基準排名第一；評測方法論與對比的 Claude 模型均未載。
+- 官方稱 Argon 於 Vals Index 多項財金、法務、程式基準排名第一。
+- 2026-12-05 查 Vals 榜（第三方）：Argon 68.90% 居 41 個模型之首，領先 Sonnet 5.5（67.04%）、Opus 5.5（66.97%）；但兩兩對照頁順序反轉，細節見 [[topics/market-signals-customers]]。
 **還沒解決**
 - Carbon 與 Argon 兩代模型的對應關係（取代或並行）未見報導。
-- AA Intelligence Index v5.0、Vals Index 排名的具體方法論與第三方複測均未見報導。
+- AA Intelligence Index v5.0 的具體方法論與 Vals 兩種榜單口徑差異（綜合榜 vs 對照頁）未見說明；Vals 為第三方自測，社群另行複測未見。
 
 ### Meta（Muse Code／Muse Glimmer／Muse Wonder）
 **現在的答案**
@@ -207,7 +211,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 11-24：Visual Studio Magazine 報導 VS Code 正在補強電腦操作（computer use）能力以追上 Claude 等既有工具；具體功能與時程未見報導。
 - 11-17：Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%（ZDNET／GeekWire／Kingy AI 轉述；Fello AI 另整理 benchmark 與定價），官方牌價與第三方跑分未見。
 - 11-04：Copilot 正式整合進 Xcode 內建程式碼助理，公開預覽階段；Claude Code 目前無官方 Xcode 原生整合（GitHub 官方 changelog）。
-- 10-28／29：Copilot Fusion 跨模型智慧路由正式 GA；The New Stack 稱其基準測試勝 Claude Code、API 成本減半，測試條件未載。
+- 10-28／29：Copilot Fusion 跨模型智慧路由正式 GA；The New Stack 稱其基準測試勝 Claude Code、API 成本減半；12-05 複查：評測由 GitHub 委託出資、FrontierCode 單項 Fusion 落後 5 分，條件見上方 Fusion 條。
 - 10-22：VS 版 Copilot 新增聊天內瀏覽 PR、切換信任 AI 模型、偵測弱點套件自動修補；同日官方確認 09-24／25 公布之全域預設開啟政策現已正式 GA 生效——四者 Claude Code 在 VS 內均無對應。
 - 已查證（09-20）：自研模型取代已獲官方高層證實動機（Microsoft AI 執行長 Suleyman，Bloomberg 專訪 2026-06-04，[TNW](https://thenextweb.com/news/microsofts-ai-chief-says-the-company-wants-to-eliminate-what-it-pays-anthropic)），非僅傳聞，詳見 [[topics/anthropic-business-risks#還沒過去的風險]]。
 **還沒解決**
@@ -420,9 +424,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **OpenAI（分析文，非編碼工具）**：官方部落格宣布籌備下一輪內部安全衝刺，與 Cathedral Systems 合作測試並強化防禦；非編碼工具或定價異動，不列入「對手雷達」表（Blog/OpenAI News）
 - **OpenAI（分析文，非編碼工具）**：官方部落格宣布提高資安漏洞懸賞金額，新增報告品質、忠誠度與優先專案加成；非編碼工具或定價異動，不列入「對手雷達」表（Blog/OpenAI News）
 - **OpenAI（案例，透過 ChatGPT Enterprise／Codex，非編碼能力異動）**：官方部落格報導 Heimstaden 用 ChatGPT Enterprise 與 Codex 轉型房地產管理、降低成本；屬廠商客戶案例自宣，非編碼能力或定價對比，不列入「對手雷達」表（Blog/OpenAI News）
-- **Cogent Security**：❓ **待查證**（標 2026-11-03｜查 Cogent Security、VR-1.1｜複 2026-12-05）｜**VR-1.1 聲稱漏洞修補測試勝 Claude Code 與 Codex**：媒體稱（Unite.AI、RuntimeWire，11-21 搜尋摘要
+- **Cogent Security**：🔎 **查無官方**（標 2026-11-03｜查 Cogent Security、VR-1.1｜複 2026-12-19）｜**VR-1.1 聲稱漏洞修補測試勝 Claude Code 與 Codex**：媒體稱（Unite.AI、RuntimeWire，11-21 搜尋摘要
   - 公司原頁未讀）在 LiveCVEBench 190 題中 VR-1.1 修復 57.9%、Claude Code（Opus 5.5）與 Codex 各 45.3%，為 Cogent 自家執行，推論預算三方不同，且對手訓練截止日晚於部分 CVE 公布日、可能見過修補
   - 尚無獨立重現
+  - 2026-12-05 複查：搜尋摘要補到 SiliconANGLE 11-03 獨家報導（[原文](https://siliconangle.com/2026/11/03/exclusive-cogent-securitys-vr-1-1-model-outscores-claude-code-and-codex-on-vulnerability-repair/)）；對手為 Claude Code（Opus 5.5）與 Codex（GPT-5.6-Cyber）
+    - Cogent 稱三方輸入設定相同、每題三次、封鎖外網、評分測試隱藏，需漏洞與功能檢查皆過才算；公司原頁與方法論全文仍未讀，數字為自家執行、無獨立重現（媒體稱，不升格官方）
   %% 新進入者，是否開「對手雷達」新列待主編裁示：表已滿 12 列、無 ⚪ 可汰，記者不自行汰除 🟡 %%
 
 #### 2026-11-02

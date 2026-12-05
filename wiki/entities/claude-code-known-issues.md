@@ -194,7 +194,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**功能請求：新增終端機視窗標題的設定（GitHub issue #7229，累積 37 則留言、49 個讚，2026-11-30 首次記錄）**：使用者要求可設定 Claude Code 顯示的終端機視窗標題；官方回應未載（細節未載）。
 - 🔴 **未修復**｜**Cowork：新建專案「選擇資料夾」功能消失，選單換成僅能上傳檔案的 Chat 風格知識庫選單（GitHub issue #76694，累積 38 則留言、31 個讚，首見 2026-09-25，2026-10-19 互動數更新）**：Chat／Cowork 介面合併後的功能退化；官方尚未回應。
 - 🔴 **未修復**｜**長期每日使用者系統性整理數月反覆錯誤模式（GitHub issue #69044，累積 52 則留言，2026-09-16）**：使用者記錄數月來每日使用中反覆出現的錯誤與失敗模式，整理成回饋文件；官方尚未回應。
-- 🔎 **查無官方**（標 2026-09-11｜查 Nightshift、context rot｜複 2026-11-30）｜**`/goal` 疑似 context rot 缺陷**（Nightshift 作者主張，2026-09-10）：查證 2026-09-26 無官方來源證實或否認；官方修復的 #58192／#59696 是不同缺陷（Prompt too long）；
+- 🔎 **查無官方**（標 2026-09-11｜查 Nightshift、context rot｜複 2026-12-19）｜**`/goal` 疑似 context rot 缺陷**（Nightshift 作者主張，2026-09-10）：查證 2026-09-26 無官方來源證實或否認；官方修復的 #58192／#59696 是不同缺陷（Prompt too long）；
+  - 2026-12-05 再查：[/goal 官方文件](https://code.claude.com/docs/en/goal)全文無 context rot 說法，僅載「context overflow 且 auto-compaction 清不掉」會清除目標；維持查無官方。
   - 2026-10-31 複查：[/goal 官方文件](https://code.claude.com/docs/en/goal.md)與 changelog（2.1.316）僅見 /goal 重試、續跑、壓縮後保留目標等修復，無「context rot」說法，維持查無官方。
 - 🔴 **未修復**｜**Claude 4.7／4.8／5、Fable 日益預設重複修辭套路，難維持連貫散文（GitHub issue #77136，累積 552 個反應，2026-09-10 更新）**：跨代際共同問題；與「Claude 變笨了」爭論相關但聚焦文字風格，見 [[topics/code-quality-decline]]；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：CJK 輸入法確認輸入時 Enter 鍵常誤觸發送出訊息（GitHub issue #2054，累積 37 則留言、196 個讚，長年未解，2026-10-16 互動數更新）**：籲提供 Enter 僅換行不送出的選項；官方尚未回應或排入路線圖。
@@ -362,10 +363,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**MCP OAuth 於 `resource` 參數尾端多加一個斜線，導致 Microsoft Entra ID 驗證失敗（AADSTS9010010）（GitHub issue #52871，累積 54 則留言、33 個讚，首見 2026-08-02，2026-11-20 互動數更新）**：MCP OAuth 在 `resource` 參數尾端多加斜線，採 Microsoft Entra ID 的企業 SSO 驗證失敗並回 AADSTS9010010；issue 仍 open，官方尚未回應（11-22 查）。
 - 🔴 **未修復**｜**OAuth 登入逾時失敗，`auth.anthropic.com` 網域無法解析（GitHub issue #33238，累積 153 則留言、45 個讚，2026-07-14 首次記錄，2026-11-20 互動數更新）**：`auth.anthropic.com` 無法經 DNS 解析，OAuth 登入逾時失敗，無法完成驗證；issue 仍 open，官方尚未回應（11-22 查）。
 
-### 🔌 MCP 整合（16 條未修復、2 條已修復／已變更、1 條❓）
+### 🔌 MCP 整合（17 條未修復、2 條已修復／已變更）
 
 - 🔴 **未修復**｜**OAuth 認證連接 GitHub 官方 remote MCP 伺服器持續失敗（GitHub issue #3433，累積 59 則留言、154 個讚，2026-11-29 互動數更新）**：與既有自建 MCP Server 無法連線 Desktop（#5826）同類但對象為官方伺服器，暫分列；官方尚未回應。
-- ❓ **待查證**（標 2026-11-18｜查 105703、stdio｜複 2026-12-02）｜**MCP 回應逾 8MB 可能砍掉 stdio 伺服器（GitHub issue #105703）**：dev.to 文章提及此 issue，互動數與官方回應未載。
+- 🔴 **未修復**｜**單一 stdio MCP 工具結果逾約 8 MiB 會關閉連線並殺掉 server（GitHub issue #105703，累積 2 則留言、0 個讚，首見 2026-10-28）**：2026-12-05 查證，issue 仍開啟；官方尚未回應，CHANGELOG（至 2.1.337）未見修復。
+  - 留言（非官方人員）指 `MAX_MCP_OUTPUT_TOKENS` 攔不住：失敗在 stdio 傳輸層讀取、早於 JSON-RPC 解析；約 7.5M 字元以下走正常「結果存檔」路徑（[issue](https://github.com/anthropics/claude-code/issues/105703)）
 - 🔴 **未修復**｜**功能請求：Gmail MCP 整合支援連結多個帳號（GitHub issue #36024，累積 36 則留言、88 個讚，2026-11-13）**：目前 Gmail MCP 整合一次僅可連結一個帳號，不少使用者同時有私人與公司 Gmail／Workspace 帳號，盼能同時連結多個；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Claude Desktop 顯示 MCP server 已連線、工具清單正常列出，但對話介面仍叫不到工具（GitHub issue #2682，累積 37 則留言、28 個讚，2026-10-23）**：`tools/list` 請求回應正常、連線顯示成功，但實際對話中無法呼叫任何已列出的工具；官方尚未回應。
 - ✅ **已變更 v2.1.292**｜**本機（stdio）MCP server 預設協商新協定**：[官方 Changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) 2.1.292 載明預設協商協定 2026-07-28，含 Bedrock、Vertex、Foundry 一律適用，設 `MCP_PROTOCOL_NEGOTIATION=legacy` 可退出（查證日 2026-10-24）。

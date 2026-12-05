@@ -2,36 +2,14 @@
   "tool": "scripts/audit_pending_markers.py",
   "pages_scanned": 163,
   "totals": {
-    "legacy_total": 19,
-    "already_new_syntax": 324,
-    "P": 10,
+    "legacy_total": 17,
+    "already_new_syntax": 306,
+    "P": 9,
     "M": 5,
     "R": 3,
-    "U": 1
+    "U": 0
   },
   "records": [
-    {
-      "id": "b8616ec6",
-      "page": "entities/andrej-karpathy",
-      "file": "wiki/entities/andrej-karpathy.md",
-      "line": 83,
-      "word": "待查證",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "list",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "Anthropic 職務說明報導，待查證，見上方歷史記錄）",
-      "event_dates": [
-        "2026-11-29"
-      ],
-      "wikilinks": [
-        "news/2026-11-29"
-      ],
-      "domain": "👤 人物",
-      "reporter": "wiki-reporter-people",
-      "backfilled": false
-    },
     {
       "id": "47609bf0",
       "page": "entities/claude-code-known-issues",
@@ -71,29 +49,27 @@
       "backfilled": false
     },
     {
-      "id": "5a85681f",
-      "page": "entities/daniela-amodei",
-      "file": "wiki/entities/daniela-amodei.md",
-      "line": 49,
-      "word": "待查證",
+      "id": "d721d204",
+      "page": "entities/claude-workspace-suite",
+      "file": "wiki/entities/claude-workspace-suite.md",
+      "line": 78,
+      "word": "官方未載",
       "cls": "P",
       "cls_reason": "",
-      "shape": "prose",
+      "shape": "list",
       "in_table_cell": false,
       "cell_len": null,
-      "segment": "2026-11-28，The Times 投書稱「說服 Anthropic 億萬富翁捐出財富」，是否包含本人未見確認（待查證，另見 [[entities/dario-amodei]]）",
+      "segment": "Whiteboards 板面尺寸上限官方未載",
       "event_dates": [
-        "2026-11-28"
+        "2026-12-05"
       ],
-      "wikilinks": [
-        "entities/dario-amodei"
-      ],
-      "domain": "👤 人物",
-      "reporter": "wiki-reporter-people",
+      "wikilinks": [],
+      "domain": "🛠️ 工具/功能",
+      "reporter": "wiki-reporter-features",
       "backfilled": false
     },
     {
-      "id": "31ad6471",
+      "id": "4e5fe78f",
       "page": "entities/opus-5",
       "file": "wiki/entities/opus-5.md",
       "line": 218,
@@ -102,8 +78,8 @@
       "cls_reason": "",
       "shape": "table",
       "in_table_cell": true,
-      "cell_len": 116,
-      "segment": "傳聞：Opus 5.2 疑似秘密試行（官方未載 🔎查無官方⟨Q-03⟩）",
+      "cell_len": 108,
+      "segment": "傳聞：Opus 5.2 疑似秘密試行（官方未載，已失效）",
       "event_dates": [
         "2026-09-15"
       ],
@@ -284,53 +260,17 @@
       "backfilled": false
     },
     {
-      "id": "e2b9c114",
+      "id": "2e29cb64",
       "page": "topics/ai-agent-safety-cyber",
       "file": "wiki/topics/ai-agent-safety-cyber.md",
-      "line": 93,
-      "word": "未證實",
-      "cls": "U",
-      "cls_reason": "表格列無日期且無 wikilink，無從推探針",
-      "shape": "table",
-      "in_table_cell": true,
-      "cell_len": 38,
-      "segment": "Bloomberg（3 個來源跟進），僅標題可用，第三方說法，官方未證實",
-      "event_dates": [],
-      "wikilinks": [],
-      "domain": "🏛️ 政策/安全",
-      "reporter": "wiki-reporter-safety-policy",
-      "backfilled": false
-    },
-    {
-      "id": "0a081969",
-      "page": "topics/ai-agent-safety-cyber",
-      "file": "wiki/topics/ai-agent-safety-cyber.md",
-      "line": 151,
+      "line": 239,
       "word": "未證實",
       "cls": "P",
       "cls_reason": "",
       "shape": "list",
       "in_table_cell": false,
       "cell_len": null,
-      "segment": "*：屬第三方拿 Claude 打第三方的濫用案例，與既有朝日新聞、CrowdStrike 南韓銀行案等濫用系列同類，官方未證實也未回應",
-      "event_dates": [],
-      "wikilinks": [],
-      "domain": "🏛️ 政策/安全",
-      "reporter": "wiki-reporter-safety-policy",
-      "backfilled": false
-    },
-    {
-      "id": "1f7f02b2",
-      "page": "topics/ai-agent-safety-cyber",
-      "file": "wiki/topics/ai-agent-safety-cyber.md",
-      "line": 673,
-      "word": "未證實",
-      "cls": "P",
-      "cls_reason": "",
-      "shape": "list",
-      "in_table_cell": false,
-      "cell_len": null,
-      "segment": "一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：官方未證實，詳見「## 技術彙整」",
+      "segment": "本條 11-16 標題與該 09-11 報告是否同一則未證實",
       "event_dates": [],
       "wikilinks": [],
       "domain": "🏛️ 政策/安全",
@@ -358,28 +298,30 @@
       "backfilled": false
     },
     {
-      "id": "c8feca5f",
-      "page": "topics/ai-agent-safety",
-      "file": "wiki/topics/ai-agent-safety.md",
-      "line": 170,
-      "word": "單方指控",
+      "id": "51eb5233",
+      "page": "topics/coding-workflow-guide",
+      "file": "wiki/topics/coding-workflow-guide.md",
+      "line": 698,
+      "word": "待查證",
       "cls": "P",
       "cls_reason": "",
-      "shape": "list",
+      "shape": "prose",
       "in_table_cell": false,
       "cell_len": null,
-      "segment": "- 同日另有創辦人單方指控原文（Times of India）與使用者不採信官方說法的角度（XDA）",
-      "event_dates": [],
+      "segment": "實測、`mcp add --web`、known-issues 付款與 VS Code 項、claude-code 三則待查證）不入本節",
+      "event_dates": [
+        "2026-12-05"
+      ],
       "wikilinks": [],
-      "domain": "🏛️ 政策/安全",
-      "reporter": "wiki-reporter-safety-policy",
+      "domain": "💻 開發實務",
+      "reporter": "wiki-reporter-devpractice",
       "backfilled": false
     },
     {
       "id": "d093fead",
       "page": "topics/community-tech-tools",
       "file": "wiki/topics/community-tech-tools.md",
-      "line": 167,
+      "line": 169,
       "word": "存疑",
       "cls": "M",
       "cls_reason": "符號圖例（多狀態符號同行）",
@@ -391,6 +333,26 @@
       "wikilinks": [],
       "domain": "🌐 社群",
       "reporter": "wiki-reporter-community",
+      "backfilled": false
+    },
+    {
+      "id": "98003d10",
+      "page": "topics/market-signals-ipo",
+      "file": "wiki/topics/market-signals-ipo.md",
+      "line": 1069,
+      "word": "官方未載",
+      "cls": "P",
+      "cls_reason": "",
+      "shape": "list",
+      "in_table_cell": false,
+      "cell_len": null,
+      "segment": "、Broadcom、Google、Micron、Microsoft、TSMC Partners），Nvidia 個別金額官方未載",
+      "event_dates": [
+        "2026-12-05"
+      ],
+      "wikilinks": [],
+      "domain": "💼 商業",
+      "reporter": "wiki-reporter-market",
       "backfilled": false
     }
   ]

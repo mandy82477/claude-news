@@ -184,7 +184,10 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 - **✅ 2026-11-17 Linked Billing 公開測試上線**：第三方 app 的客戶可用自己的 Claude organization 付該 app 的 API 用量；SDK 同步支援，Railway、Harness（Cosmos）同日宣布採用（來源：[release notes](https://platform.claude.com/docs/en/release-notes/api)、[billing connections](https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections)，查證 2026-11-17）：
   - **流程**：客戶連結 organization 到你的 app → 你每次請求設 `billing_policy.bill_to`：`"user_profile"` 由客戶付、`"self"`／留空由你付 → 客戶在 Console 自設月度上限或解除連結
   - **限制**：客戶須直接付費 Anthropic（非雲端市集／僅訂閱制），否則 `403`；扣不到客戶款時 API 拒絕該請求、不轉嫁你；額度不足回 `402`
-  - **費用**：❓ **待查證**（標 2026-11-17｜查 billing_policy、Linked Billing｜複 2026-12-01）｜**額外平台費**：已掃日報至 11-20 無後續；官方頁面未查證；你的用量報表不計入客戶付的請求
+  - **另有限制（[官方 linked-billing 頁](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing)，2026-12-05）**：僅 `/v1/messages`、`/v1/chat/completions` 可記帳給客戶；Message Batches、Managed Agents 不行
+    - Max／Ultra／Team 隨附月度 API 點數與合作夥伴／VC／新創點數不能抵付；你自己的用量層級月上限仍適用；header `user-profiles-billing-2026-10-01`
+  - **費用**：🔎 **查無官方**（標 2026-11-17｜查 billing_policy、Linked Billing｜複 2026-12-19）｜**額外平台費**：2026-12-05 查 linked-billing 頁與 [Beta Terms](https://www.anthropic.com/legal/linked-billing-terms)，均未載平台費或抽成；客戶用量依客戶自己的費率向客戶計費
+    - **更正**先前「你的用量報表不計入客戶付的請求」：條款載 Anthropic「可能以牌價向你回報」Linked Usage，官方未保證排除，口徑實測前勿假設
 - **✅ 2026-11-11 官方 usage credits 說明頁｜購買一律不可退款**：新增「Refunds」節，載明 usage credits 購買不可退款，含取消訂閱或刪除帳戶；剩餘額度在刪除帳戶時作廢。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，diff 偵測，2026-11-11）
 - **✅ 2026-11-08 Help Center release notes｜Enterprise 新增收費代碼標記＋成本代碼追蹤（beta）**：專案可標既有收費代碼（charge code）／client-matter；另可依成本代碼（cost code）追蹤花費。操作細節未見完整說明（來源：Help Center release notes，連結待補，查證 2026-11-08）
 - **✅ 2026-11-07 官方 usage credits 說明頁改版｜刪除帳戶即沒收剩餘額度**：新增帳戶刪除不退 usage credits 規則；auto-reload 改寫為「餘額低於門檻自動加購」。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-11-07）
@@ -232,7 +235,8 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 - **✅ 內建工具的計費（官方定價頁，2026-09-06 查證）**：程式碼執行每月 1,550 小時免費，超出後 $0.05／小時；網頁搜尋 $10／1,000 次；網頁擷取免費
 - **✅ Claude Security 跑 Mythos 5＝標準 token 計費**（Enterprise 方案內，無須加購；官方 blog 2026-08-21）
 
-- ❓ **待查證**（標 2026-11-19｜查 Managed Agents、multiplier｜複 2026-12-03）｜**官方定價文件疑似移除 web search $10／1,000 次與舊版 Google Cloud 定價**：11-19 偵測到文件新增 Managed Agents 計費依據與各平台乘數規則，同批疑似移除上述兩項，是否仍適用待官方全文核對（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)）
+- **✅ 2026-12-05 官方定價文件核對｜web search 仍 $10／1,000 次，未被移除；Managed Agents 與各通路乘數規則並存**：web search 仍「$10 USD per 1,000 searches」；Managed Agents 為 token＋session runtime（$0.08／時）（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，2026-12-05）
+  - Google Cloud（Google managed）與 Bedrock 指向各自雲端定價頁；區域端點加價 10%、US 限定推論 1.1 倍。與下方「通路與乘數」11-21 更正一致，該區塊無須改
 
 > **已失效並移除的規則**：Fable 5 免費使用期（2026-07-19 到期，由上方 07-20 分界取代）；Claude Code 週用量 +50% 促銷（2026-09-13 到期，09-14 由上方永久 +25% 接手）。經過見 [[entities/pricing-history]]。
 

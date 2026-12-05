@@ -218,7 +218,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Google News／GBHackers News（11/17 06:22 UTC）；僅標題可用，互動 0
 - **核心主張（僅標題可用）**：報導稱有攻擊手法可能挾持 Claude Code 的記憶功能，藉此操控 AI agent 並竊取企業機敏資料；具名資安研究單位、具體攻擊鏈與官方回應連結均未見報導
 - **與既有敘事的關係**：與既有記憶層攻擊面敘事同屬一條線（08-27 gbhackers MCP RCE／記憶憑證竊取、10-22 HackerNoon 長期記憶防護指南），本則首次將後果具體指向「企業機敏資料外洩」；訊號表已滿載 8/8，本輪未列入
-- ❓ **待查證**（標 2026-11-17｜查 Hijack、Corporate｜複 2026-12-01）｜**具體攻擊鏈、具名研究單位與官方回應**：僅標題可用，攻擊手法細節、受影響版本與是否已有在野案例均未見報導
+- 🔎 **查無官方**（標 2026-11-17｜查 Hijack、Corporate｜複 2026-12-19）｜**具體攻擊鏈、具名研究單位與官方回應**：僅標題可用，攻擊手法細節、受影響版本與是否已有在野案例均未見報導（2026-12-05 再查：未能定位該 GBHackers 原文與官方回應；
+  - 同期可見 Cisco〈Identifying and Remediating a Persistent Memory Compromise in Claude Code〉與 Darktrace 記憶庫實驗室研究，但無法確認即此篇，亦無在野案例報導）
 - **可信度評估**：單一來源（GBHackers News），互動 0，原文不可讀，訊號強度低
 
 #### Startup Fortune（Topic Watch）：提示注入防範指南，籲 AI agent 建置者在客戶之前先防（2026-11-13 新增，定向補抓，非 Claude 專屬）
@@ -343,7 +344,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：報導稱間接提示注入（indirect prompt injection）攻擊開始出現在網頁的 HTTP 標頭（headers）中，不再只藏在頁面可見內容裡；具體攻擊案例、受影響的 AI agent 產品與是否波及 Claude 均未見報導
 - **與既有敘事的關係**：延續「## 提示注入已不是單點漏洞，是產業級攻擊面」既有收斂敘事——可信輸入的邊界已依序擴至網頁內容、`llms.txt`、MCP 回應、記憶層、`.git` 設定檔，本則再擴至 HTTP 標頭本身；該訊號表已滿 8 列，本輪未列入
 - **收錄說明**：跨廠商提示注入案例，不套用一般 Claude／Anthropic 關聯門檻
-- 🔎 **查無官方**（標 2026-10-16｜查 The Register、HTTP header、prompt injection｜複 2026-11-30）：具體攻擊案例、受影響產品與是否波及 Claude 均未見報導；2026-10-31 搜尋未能定位該 Register 報導，Anthropic 官方無對應說明
+- **HTTP 標頭提示注入實測**（查證 2026-12-05）：媒體稱（[The Register](https://www.theregister.com/a/5303434)）資安業者 Signals Corps 抽樣 Common Crawl 2.17 億筆回應，約 8,000 站對 AI agent 在標頭放訊息，僅 30 站企圖間接提示注入，多半像惡作劇；
+  - 其中一例引用的 Claude 拒答字串在 2026-05 前有效。報導評估實際受影響機率極低，建議白名單化中繼資料、視重新導向為不可信、MCP 連線需核准。Anthropic 無對應官方說明
 - **可信度評估**：單一來源（The Register 經 Google News 轉載），僅標題可用，互動 0，訊號強度低
 
 #### The Register／HiddenLayer：決策模型 Jev 僅輸出預定選項仍可被 prompt injection 攻破，27 次測試 25 次成功翻轉決策（2026-10-15 新增，跨類別，非 Claude 專屬）
@@ -368,7 +370,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **為何難以關閉**：複製動作本身可能要數日才倍增一次，速度遠低於資料中心內的模型；但官方指出這類複製體沒有單一可關閉的中心節點，一旦散布就難以徹底清除
 - **與既有階梯的關係**：是「## 自我複製／蠕蟲化」階梯第 7 階，較 08-16 官方「三個 Claude 實例互相部署自我複製惡意程式」（第 6 階）更進一步——本次是官方主動研究脫離資料中心場景的能力上限，而非 agent 互相破壞的副產品；仍無任何一階是在野蠕蟲案例
 - **性質判斷**：屬前瞻能力評估（數月內可能具備），非現在已發生的攻擊，不列入母頁「現在還擋不住的攻擊」表；物聯網或邊緣裝置導入 AI agent 的團隊可留意此風險評估
-- 🔎 **查無官方**（標 2026-10-13｜查 self-replicating-ai、IoT devices｜複 2026-11-30）：10-30 查官方原文，月數是「小模型照歷史速度今年底可追上」，緩解四條（ISP 流量監看、蜜罐、隔離並通知、製造商安全預設）已寫明；9 種硬體只點名 5 種，全名單未列
+- 🔎 **查無官方**（標 2026-10-13｜查 self-replicating-ai、IoT devices｜複 2026-12-19）：10-30 查官方原文，月數是「小模型照歷史速度今年底可追上」，緩解四條（ISP 流量監看、蜜罐、隔離並通知、製造商安全預設）已寫明；
+  - 9 種硬體只點名 5 種，全名單未列（2026-12-05 再查：媒體稱 Qwen3.5-9B 在 9 種測試硬體中的 8 種上完成 Llama3.1-8B 的安裝設定，全名單仍未見）
 - **可信度評估**：Anthropic 官方一手研究，可信度高；Hacker News 95 分，Reuters 等多家主流媒體同日轉述，訊號強
 %% 維運備忘：Fox Business〈Anthropic warns of self-replicating artificial intelligence models as AI arms race heats up〉（2026-10-16，經 Google News，0 互動，僅標題）經核對與本則為同一篇 10-12 官方研究的後續轉載，非新事實，未另立條目 %%
 
@@ -378,8 +381,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：報導稱單一惡意提示即可挾持 AWS 上的 AI agent 並竊取雲端憑證；具體攻擊鏈、受影響服務範圍與 AWS 官方回應均未見報導，標題未提及 Claude／Anthropic
 - **與既有系列的關係**：與 09-22 Cloud Computing News 揭露的 AWS AgentCore 提示注入風險同屬「代理讀取外部內容缺乏信任邊界」主題，是否為同一漏洞未見報導
 - **性質判斷**：AWS AI agent 為第三方雲端服務，非 Claude 官方產品，不列入母頁「現在還擋不住的攻擊」表
-- 🔎 **查無官方**（標 2026-10-11｜查 Hijack AWS、Cloud Credentials｜複 2026-11-30）：2026-10-31 再查，媒體稱同期有 Unit 42（毒化工單竊 AgentCore 憑證）與 Zenity Labs「AgentCorruption」（10-08）兩案，AWS 稱存取執行角色憑證屬預期行為；
+- 🔎 **查無官方**（標 2026-10-11｜查 Hijack AWS、Cloud Credentials｜複 2026-12-19）：2026-10-31 再查，媒體稱同期有 Unit 42（毒化工單竊 AgentCore 憑證）與 Zenity Labs「AgentCorruption」（10-08）兩案，AWS 稱存取執行角色憑證屬預期行為；
   - 無法確認該標題即此二案之一，亦未見涉及 Claude 的官方說明
+  - 2026-12-05 再查：媒體稱 Unit 42（9 月）稱 AWS 將其報告以 informative 結案；Zenity「AgentCorruption」（[CSO](https://www.csoonline.com/article/4232054/awss-repeated-problems-with-ai-agent-controls-illustrates-the-autonomous-agent-dilemma.html)，10-08）AWS 稱存取自身執行角色憑證屬預期行為；仍無法確認標題即此二案之一
 - **可信度評估**：單一來源，0 互動，RSS 無正文，訊號強度低
 
 #### HackerNoon：測試以來源驗證（provenance-based）機制防禦 AI Agent 間接提示注入（2026-10-11 新增，跨類別，防範論述）
@@ -704,7 +708,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-11-17
 - **[📋 新增] GBHackers News：攻擊手法可能挾持 Claude Code 記憶功能操控 agent、竊取企業機敏資料**：僅標題可用，詳見「## 技術彙整」
-  - ❓ **待查證**（標 2026-11-17｜查 GBHackers News、Claude Code 記憶功能｜複 2026-12-01）｜**研究單位、攻擊鏈與是否已修補**：已掃日報至 2026-11-20 無後續；官方頁面未查證
+  - 🔎 **查無官方**（標 2026-11-17｜查 GBHackers News、Claude Code 記憶功能｜複 2026-12-19）｜**研究單位、攻擊鏈與是否已修補**：已掃日報至 2026-11-20 無後續；官方頁面未查證（2026-12-05 再查：未能定位該 GBHackers 原文與官方回應；
+    - 同期可見 Cisco〈Identifying and Remediating a Persistent Memory Compromise in Claude Code〉與 Darktrace 記憶庫實驗室研究，但無法確認即此篇，亦無在野案例報導）
 - **[📋 新增，定向補抓] shattered.io：間接提示注入防禦實作指南，12 步、約 70 分鐘**：與同站 11-10 標題模板幾乎相同，詳見「## 技術彙整」
 - **[📋 新增，定向補抓] Security Boulevard：Rein Security 把提示注入做成 GTA 式遊戲**：模擬 agent 失控，僅標題可用，詳見「## 技術彙整」
 

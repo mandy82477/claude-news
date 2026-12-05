@@ -37,7 +37,7 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 **最後新聞更新：** 2026-11-26
 
 > **研究動態**（2026-11-21）
-> 黎曼猜想聲稱與黑洞物理兩題都未經同行審查，驗證狀態總表見 [[topics/claude-research-results]]。
+> 黎曼猜想聲稱無傳統同行審查（媒體稱 Lean FRO 與 Mathlib Initiative 11-21 已認證其 Lean 證明）、黑洞物理兩題未經同行審查，驗證狀態總表見 [[topics/claude-research-results]]。
 
 ---
 
@@ -51,18 +51,15 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 
 ## 下一代模型傳聞彙整
 
-三則關於下一代 Claude 模型的訊號：其中「更強、對齊更好的未發布模型」已於 2026-11-08 由 Anthropic 研究文證實存在，另兩則官方查無對應頁面（見下方兩筆 🔎 標記；單一來源、互動數近 0）；原回查日 2026-10-25，官方頁面 11-08 補查。
+兩則關於下一代 Claude 模型的訊號：「更強、對齊更好的未發布模型」已於 2026-11-08 由 Anthropic 研究文證實存在；另一則「更懂使用者意圖」官方查無對應頁面（見下方 🔎 標記；單一來源）。「Fable 5.5 下週發布」傳聞已失效：官方 2026-11-09 發布的是 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)（2026-12-05 查證）無 Fable 5.5；原傳聞見「歷史記錄」2026-10-18。
 
-- **Fable 5.5 下週發布**：TestingCatalog 2026-10-17 稱官方下週發布，可信度低（單一來源、無日期規格定價）；截至 10-24 無官方公告或第二來源。細節見「歷史記錄」2026-10-18。
 - **「更強、對齊更好」的未發布模型（官方證實）**：Anthropic 2026-10-23 研究文自述有一款未命名內部研究模型，能力高於 [[entities/mythos|Mythos 5.1]]，並在英國 AISI 網安評測中攻擊進行時自發停手 67%（Opus 5.5 為 10%）。
-  - 型號與發布時程未載，是否即傳聞中的 Fable 5.5 或「更懂意圖」模型無證據可判。來源與數據見 [[entities/mythos]] 2026-10-23。
+  - 型號與發布時程未載，是否即「更懂意圖」傳聞中的模型無證據可判。來源與數據見 [[entities/mythos]] 2026-10-23。
 - **更懂使用者意圖的模型**：The Information 2026-10-19 稱 Anthropic 正準備一款更擅長讀懂使用者真實意圖的模型；單一來源，可信度低，無型號與時程，也沒有其他媒體跟進。
 
-🔎 **查無官方**（標 2026-10-25｜查 Readies Model、Intentions Better｜複 2026-11-29）｜**The Information：Anthropic 準備更懂使用者意圖的模型**（2026-10-19 報導）：2026-11-08 查證，Anthropic 新聞室最新模型公告為 Haiku 5.5（[10-07](https://www.anthropic.com/news/claude-haiku-5-5)），無此款模型任何官方頁面；原文在付費牆內，媒體稱僅單一測試者說法、無型號、時程或規格，亦無第二來源獨立證實。
+🔎 **查無官方**（標 2026-10-25｜查 Readies Model、Intentions Better｜複 2026-12-19）｜**The Information：Anthropic 準備更懂使用者意圖的模型**（2026-10-19 報導）：2026-11-08 查證，Anthropic 新聞室最新模型公告為 Haiku 5.5（[10-07](https://www.anthropic.com/news/claude-haiku-5-5)），無此款模型任何官方頁面；原文在付費牆內，媒體稱僅單一測試者說法、無型號、時程或規格，亦無第二來源獨立證實。2026-12-05 複查：官方 11-09 已發布 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，發布文有客戶稱其「理解每個提示背後的意圖」，但未提此傳聞，亦無法證明 5.2 即傳聞所指，故仍屬查無官方。
 
-🔎 **查無官方**（標 2026-10-18｜查 TestingCatalog、Fable 5.5｜複 2026-11-29）｜**Fable 5.5 下週發布傳聞**（2026-10-17 報導）：單一來源稱官方下週發布，尚無其他媒體佐證；2026-11-01 查證：Anthropic 新聞室最新模型公告仍為 Haiku 5.5（10-07），無 Fable 5.5 任何官方頁面，現行 Fable 仍為 5.1；二手整理指「5.5」名稱源自社群類推、非官方，傳聞至 10-31 日報無後續。
-
-三則是否指同一款模型，目前無證據可判斷。
+兩則是否指同一款模型，目前無證據可判斷。
 
 ## 你現在拿到的是什麼
 
@@ -274,12 +271,12 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 ### 2026-11
 
 #### 2026-11-21
-**史丹佛發布與黎曼猜想聲稱競爭的全人類證明草稿**：兩份草稿均未經同行審查；細節與懸置標記見 [[topics/claude-research-results]]（The Decoder，2026-11-21）
+**史丹佛發布與黎曼猜想聲稱競爭的全人類證明草稿**：兩份草稿均無傳統同行審查（Alpöge 的 Lean 證明另獲 Lean FRO／Mathlib Initiative 認證，媒體稱）；細節與懸置標記見 [[topics/claude-research-results]]（The Decoder，2026-11-21）
 
 #### 2026-11-20
 **Anthropic 研究部落格：黑洞物理兩題補第二項發現並附兩篇預印本**：HN 分數升至 543；細節見 [[topics/claude-research-results]]（[Anthropic Research](https://www.anthropic.com/research/claude-black-hole-physics)，2026-11-20）
 
-**Anthropic 數學家稱與 Claude 合作得出黎曼猜想證明（未經同行審查）**：Levent Alpöge 在個人草稿中提出，多家媒體同日報導；聲稱內容、驗證狀態與懸置標記見 [[topics/claude-research-results]]（[Simon Willison](https://simonwillison.net/2026/Nov/20/levent-alpoge/)，2026-11-20）
+**Anthropic 數學家稱與 Claude 合作得出黎曼猜想證明（無傳統同行審查）**：Levent Alpöge 在個人草稿中提出，多家媒體同日報導；聲稱內容、驗證狀態與懸置標記見 [[topics/claude-research-results]]（[Simon Willison](https://simonwillison.net/2026/Nov/20/levent-alpoge/)，2026-11-20）
 
 **The New Stack：Anthropic 稱其工程團隊 90% 程式碼由 Claude 撰寫與審查（僅標題可用，弱訊號）**：報導標題稱 Anthropic 自家團隊 90% 程式碼由 Claude 撰寫與審查，重點在「如何檢查」而非撰寫本身；原料僅標題可讀，無法查證具體模型版本、方法論或數字定義，互動數 0、單一來源，與上述黎曼猜想宣稱、黑洞物理研究為獨立事件（[Google News/The New Stack](https://news.google.com/rss/articles/CBMiakFVX3lxTFBubFFkd0ZmODhXb3FwN2tYNTRHT2hLbTdDZ0taWDJncU1OdTBqTmJ0eDQ0UGlfSUtTb0FLdXNtcUdncnZiMW1hc1N4ejVPWVk2SkRGajRndFRkTjExMXZwU1dZQXhEaGQteUE?oc=5)，2026-11-20）
 
@@ -334,7 +331,7 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 #### 2026-10-18
 **傳聞：Anthropic 下週發布 Claude Fable 5.5（單一來源）**：TestingCatalog AI News 報導稱 Anthropic 準備於下週發布 Claude Fable 5.5，未見具體發布日、規格或定價（[Google News/TestingCatalog](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTdoZzVvZTJnVmNMLXF3cWFycWlnbHNPQ1VEamVCaHZqY1dmVXl2M182ZkRnNktmU0QxN0UxMDEtT2ZZbENuMTZqSkk3NmtSdHF5WWd0MEVZX1dVOERONk52XzhqdU5rOW93dGZITHhLU3ZRdGRxNGFRaU1GMHN0LU03T1dQUk00eVdfWnoweFQ4blR2?oc=5)，2026-10-17）。
 
-懸置標記已併入上方「下一代模型傳聞彙整」。
+懸置標記已併入上方「下一代模型傳聞彙整」。2026-12-05 清算：官方 11-09 發布 Fable 5.2、模型總覽無 Fable 5.5，「下週發布」時限已過，此傳聞失效移除。
 
 #### 2026-10-05
 **Anthropic 狀態頁：Mythos 5.1／Fable 5.1 錯誤率升高（同日 13:21 UTC 已解決，影響約 30 分鐘）**：

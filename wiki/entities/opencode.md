@@ -34,13 +34,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後新聞更新：** 2026-10-19
 
 > **最新動態**（2026-10-19）
-> 36Kr 報導 OpenCode 發生重大當機危機，使用者反映 GPT 與 Claude 帳戶餘額一覺醒來遭歸零；11-08 查證官方（狀態頁、GitHub）查無此事紀錄，僅 10-17 起的 Console 資安事件有跡可循，賠償方案亦未公布。
+> 36Kr 報導 OpenCode 發生重大當機危機，使用者反映 GPT 與 Claude 帳戶餘額一覺醒來遭歸零；11-08 查證官方（狀態頁、GitHub）查無此事紀錄，僅 10-17 起的 Console 資安事件有跡可循；12-05 複查：具名媒體與 OpenCode 聲明載的是金鑰遭盜刷、退款處理中，「歸零」較可能是盜刷結果而非當機。
 
 ---
 
 ## 現況
 
-**最新動態（2026-10-19）：** 36Kr 報導 OpenCode 發生重大當機危機，使用者反映 GPT 與 Claude 帳戶餘額一覺醒來遭歸零，36Kr 稱官方仍在搶修、尚未公告賠償或復原時程，僅標題可用（36Kr，單一來源；官方側結果見下方標記）。🔎 **查無官方**（標 2026-10-19｜查 [[entities/opencode]]、帳戶餘額歸零｜複 2026-11-29）｜**「餘額歸零」當機事故是否發生**：2026-11-08 查證，OpenCode 狀態頁（[status.opencode.ai](https://status.opencode.ai)）與 GitHub issues 均無餘額歸零或當機公告，歸零一說僅 36Kr 單一來源；同期可確認的是 10-17 起的 Console 資安事件（媒體稱影響約 1.4% 使用者、建議輪換供應商金鑰），GitHub 上有使用者反映官方未公布賠償政策（[issue #56833](https://github.com/anomalyco/opencode/issues/56833)，使用者自述）。
+**最新動態（2026-10-19）：** 36Kr 報導 OpenCode 發生重大當機危機，使用者反映 GPT 與 Claude 帳戶餘額一覺醒來遭歸零，36Kr 稱官方仍在搶修、尚未公告賠償或復原時程，僅標題可用（36Kr，單一來源；官方側結果見下方標記）。🔎 **查無官方**（標 2026-10-19｜查 [[entities/opencode]]、帳戶餘額歸零｜複 2026-12-19）｜**「餘額歸零」當機事故是否發生**：2026-11-08 查證，OpenCode 狀態頁（[status.opencode.ai](https://status.opencode.ai)）與 GitHub issues 均無餘額歸零或當機公告，歸零一說僅 36Kr 單一來源；同期可確認的是 10-17 起的 Console 資安事件（媒體稱影響約 1.4% 使用者、建議輪換供應商金鑰），GitHub 上有使用者反映官方未公布賠償政策（[issue #56833](https://github.com/anomalyco/opencode/issues/56833)，使用者自述）。 2026-12-05 複查：「當機致餘額歸零」仍僅 36Kr 單一說法；具名媒體（TechCrunch 10-19、BleepingComputer，經搜尋摘要，原頁本輪 egress 未開）報的是**資安入侵**——OpenCode 稱攻擊者入侵舊系統、約 1.4% 線上平台使用者受影響，使用者回報供應商帳戶遭盜刷或餘額被耗（個案約 $168～$1,700，媒體稱，自述金額），Anthropic 側稱已與 OpenCode 合作撤銷疑受影響的 Claude API 金鑰。所以「餘額歸零」較可能是金鑰遭盜用的結果、而非平台當機；OpenCode 聲明載退款處理中、未載歸零（見 [[topics/ai-agent-safety-product-vulns]] 11-22 查證）。status.opencode.ai 本輪 egress 不通，狀態頁未能重查。
 
 同一波事件中存放在 OpenCode 的 OpenAI、Anthropic、Google API 金鑰外洩風險，與其他第三方平台憑證事件並看，見 [[topics/ai-agent-safety-product-vulns]]，攻擊面總覽見 [[topics/ai-agent-safety]]。
 

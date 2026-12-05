@@ -405,11 +405,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-11-08｜查 gas-fired、天然氣發電｜複 2026-12-22）｜**燃氣發電採購合約的發電業者身分、合約期限與是否計入下一版 S-1/A 承諾總額是否經官方披露**：官方 S-1 僅概述部分資料中心採專屬天然氣發電，未載本案；anthropic.com/news 無相關貼文（2026-11-22 查）。
   - 媒體稱（FT，[Fortune 11-10](https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/) 轉述，2026-11-22 查證）：賣方是德州設備商 OnePWR Solutions，不是發電業者；Anthropic 接手其向 Caterpillar 訂的燃氣發電機組，約 34 億美元、1.7GW，含工程與施工，預計兩年內到位。
   - 合約期限未載；是否計入 S-1 的總承諾額 Fortune 亦未說明。
-- ❓ **待查證**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2026-12-05｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件是否經官方（Google 或 TeraWulf）證實披露**
+- ❓ **待查證**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2026-12-19｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件是否經官方（Google 或 TeraWulf）證實披露**
   - 2026-11-21 WebSearch 補：媒體稱（DCD、Blockspace、Crowdfund Insider 引 TeraWulf 11-04 8-K）Google 為 TeraWulf 肯塔基園區 CB-1／CB-2／CB-3 三份 Anthropic 租約提供信用支持，三份租約 20 年期合約租金合計約 $190 億。
   - 媒體稱：各擔保於對應租約最後一個資料機房啟用日生效（預計 2027 年底至 2028 Q2 分期交付）；Anthropic 付款違約或無力償債時，Google 可代付到期租金並承接租約，或在特定情形支付終止費。
   - 擔保金額上限與 Google 取得的對價均未見報導；sec.gov 與 TeraWulf 官網本輪環境無法連，8-K 原文未讀，不據此結案。
-- ❓ **待查證**（標 2026-11-02｜查 8,950億美元、租賃協議｜複 2026-12-05）｜**8,950 億美元採購承諾與租賃協議總額，與先前逾 5000 億美元／5,170 億美元口徑的涵蓋範圍差異是否經官方拆解**
+  - 依 2026-11-05 日報（CoinDesk，承 11-04 Reuters、Unite.AI 的擔保消息）：Anthropic 日後若違約，Google 可能依信用擔保條款取得 TeraWulf 這座約 190 億美元 AI 資料中心計畫的股權；日報稱仍未附擔保啟動的確切條件，11-04 日報兩篇報導亦均未附具體擔保金額。此「取得股權」說法與上方「代付租金並承接租約」口徑不同，未見官方文件拆解。本條依日報收斂，未查官方。
+  - 2026-12-05 WebSearch 再補：媒體稱（引 8-K 公開版）Kentucky 租約約 401MW（Hawesville），擔保於對應租約最後一個資料機房啟用時生效，Anthropic 或核准保證人連續三個月以上取得投資等級評等即終止；終止費金額與擔保上限於公開版為空白（媒體稱，未見第二來源）。sec.gov 本環境仍無法連，8-K 原文未讀，不據此結案。
+- 已查證（2026-12-05，S-1/A 經媒體轉述，sec.gov 原文本環境連不上未核）｜**8,950 億美元採購承諾與租賃協議總額：11-02 修訂版 S-1 以 09-30 為時點加總，與先前較低口徑的差異主要是時點與涵蓋項目**：
+  - 拆解（媒體稱，[Unite.AI](https://www.unite.ai/anthropic-details-long-term-compute-commitments-in-amended-ipo-filing/) 轉述 S-1/A、[sec-api.io 分析](https://sec-api.io/insights/anthropic-ant-s-1-and-s-1-a-ipo-filings-analysis-q3-2026-revenue-17-0bn-and-895bn-compute-commitments)）：09-30 合約義務表約 $3,200 億（營業租賃 $42.2 億＋融資租賃 $19.5 億＋採購承諾 $3,138 億）；表外另有已簽未起租租賃約 $4,512 億、09-30 後新增承諾約 $1,002 億、短期承諾約 $174 億與其後短期承諾約 $66 億，五項加總約 $8,954 億，與總額吻合。Google、Amazon 協議含不足額補差（true-up）條款，除對方未補正的重大違約外不可取消。
+  - 與舊口徑差異（媒體稱）：10-26 初版 S-1 為 06-30 時點（Bloomberg 稱表外採購協議約 $2,656 億、未起租租約約 $3,210 億；Fortune 稱含晶片租賃可達約 $7,500 億），是不同截止日與涵蓋項目；「5,170／5,180 億」為 Reuters 09-28 保密草稿口徑，三者不可混算。
   - 2026-11-21 WebSearch 補：媒體稱（DCD、CNBC 11-02、MLQ 轉述修訂版 S-1）總額約 $8,954 億、絕大部分為運算與基礎設施，約 $4,475 億預計 2030 年底前發生、其餘多在 2031～2045 年，自 09-30 起未來 12 個月約 $698 億。
   - 媒體稱該總額不含 2028～2031 年預計另購的 $1,250～1,500 億 TPU 容量；與舊口徑（Reuters 09-28 保密草稿 $5,180 億）的逐項對照未見官方拆解。
   - 個別對手方數字各報口徑不一，不互相加總：SpaceX 至多約 $1,205 億、AWS 至少約 $1,100 億、Broadcom 五年 TPU 租賃約 $1,252 億（Reuters 10-01 引文件）；單一媒體稱約 $2,138 億附終止權，未見第二家佐證。
@@ -431,7 +435,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Anthropic 與 Nscale 第二筆算力合作：官方已載行使權利與 60 天磋商期，簽署與金額未載**（2026-11-22 查證）：
   - Nscale [S-1/A](https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm)（11-12）載：08-25 簽 Anthropic GPU 服務協議，合計最多約 $446 億；Anthropic 09-29 行使第二棟（Building 2）權利，雙方有 60 天（可延長）善意磋商，破局則 Nscale 可另售；第三棟須第二棟簽署後 15 個工作日內行使。
   - 約 450 億美元為媒體稱（Bloomberg 10-19 起，[TNW](https://thenextweb.com/news/nscale-and-anthropic-reportedly-in-talks-over-second-45bn-deal) 轉述），S-1/A 未載第二棟金額；1,030 億為 Nscale 全部客戶總額，非 Anthropic 單筆。
-- 🔎 **查無官方**（標 2026-10-17｜查 Blackstone、殖利率｜複 2026-11-30）｜**Anthropic 向 Blackstone 開出的晶片融資條件僅有媒體數字，無官方確認**：
+- 🔎 **查無官方**（標 2026-10-17｜查 Blackstone、殖利率｜複 2026-12-19）｜**Blackstone 晶片融資：官方新聞稿已證實 630 億美元結構與各方角色，殖利率逾 10% 與各層金額仍僅有媒體數字**：
+  - 2026-12-05 查（搜尋摘要所見官方稿，原頁本環境連不上）：[Broadcom／Blackstone 官方新聞稿](https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce)（2026-10-26）載 Bank of America、Citi、Morgan Stanley 安排優先順位（first-lien）債，Blackstone 為次順位（second-lien）承諾部分的唯一提供者；以新設 SPV 購買 Broadcom 加速器與網通設備再租給 Anthropic，Broadcom 對相當於優先債金額的部分提供殘值支撐，預計 2027 年起交付。稿中未載殖利率與各層金額；Broadcom 投資人簡報（媒體所見）稱其峰值曝險約 430 億美元並遞減至零。
   - 媒體稱（FT，10-16；The Star、Devdiscourse 轉載）殖利率逾 10%、「Project North Star」總額約 600 億美元（Blackstone 旗下基金約 90 億美元次順位債、約 420 億美元由 Broadcom 擔保的優先債），支撐約 1.5GW Google TPU；
     - 皆引知情人士，雙方無官方確認（2026-10-31 查；anthropic.com/news 無相關公告）。
 - **SpaceX 每月 12.5 億美元運算交易已獲證實，「Tom Brown 牽線」仍為單一媒體說法**（2026-10-31 查證）：
@@ -445,21 +450,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 依 2026-10-27 日報（Reuters），後續改為銀行與 Blackstone 安排 630 億美元融資，Broadcom 直接貸款 420 億美元的結構是否保留日報未載，簽署仍未見報導。本條依日報收斂，未查官方。
   - 2026-11-14 WebSearch 補：媒體稱（依文件的報導）Broadcom 同意提供最高 $420 億貸款；10-26 起銀行與 Blackstone 的 630 億美元融資改由新設 SPV 購買 Broadcom 晶片與網通設備再租給 Anthropic。
   - 簽署、條款與利率仍未見報導，且口徑與 10-02 的 600 億融資不同；本輪未查官方。
-- ❓ **待查證**（標 2026-09-25｜查 Akamai、10-Q、營收指引｜複 2026-12-05）｜**Akamai 是否在下一份財報／10-Q 揭露此合約的營收認列時程或反映進全年指引**
+- 🔎 **查無官方**（標 2026-09-25｜查 Akamai、10-Q、營收指引｜複 2026-12-19）｜**Akamai 是否在下一份財報／10-Q 揭露此合約的營收認列時程或反映進全年指引**
   - 2026-11-21 WebSearch 補：媒體稱（Finviz 引 Earnings Whispers、StockStory，Akamai Q3 財報 11-06）全年營收指引收窄至 $44.40～44.65 億、Q4 $11.45～11.70 億
   - 2027 年 Cloud Infrastructure Services 營收目標 $11～13 億、2028 年逾 $70 億（不含另 $90 億選擇權）。
   - 媒體稱：簽約當時 Akamai 表示不影響 2026 營收指引、2026 資本支出增約 $17 億；執行長預期明年來自 Anthropic 營收 $1.5～3 億、2028 年年化約 $17 億。
   - 認列會計細節（10-Q 或財報電話會逐字稿）本輪未取得；Akamai 官網與 sec.gov 環境無法連，不宣稱查無；官方 [新聞室](https://www.anthropic.com/news) 至 11-20 貼文未就此發言。
   - Bloomberg／WSJ／IBD 同日報導合約簽署與認股權證條款，認股權證是否已行使仍未見報導。
+  - 2026-12-05 查（搜尋摘要所見 Akamai 官方稿，原頁本環境連不上）：[09-24 新聞稿](https://www.akamai.com/newsroom/press-release/2026/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand)載 7 年期、116 億美元承諾（可擴至約 200 億美元），稱預期不影響 2026 營收指引、2026 資本支出增約 17 億美元；[Q3 財報稿](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results)載全年營收指引 44.40～44.65 億美元、Q4 11.45～11.70 億美元、2027 年營收成長 17%～22%（匯率調整後）、2028 年逾 70 億美元；摘要所見段落未點名 Anthropic，認列時程與 10-Q 附註仍未取得（sec.gov 無法連）。財報日摘要稱 11-05，與上方媒體記的 11-06 差一日，待核。
 - 🔎 **查無官方**（標 2026-09-21｜查 Nscale、Microsoft、資料中心｜複 2026-12-14）｜**Anthropic 與 Microsoft 在 Nscale 1,030 億美元合約中的個別拆分金額是否披露**：11-14 重查官方 [新聞室](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
   - 2026-11-14：Nscale、Microsoft 官方揭露本輪環境無法連；媒體稱（Nscale IPO 文件，經 FT 等）Anthropic 對首棟建物的合約約 $446 億，與 Microsoft 的拆分仍未載。
   - 拆分金額與 450 億美元承諾是否變動均無官方數字。
   - Bloomberg 首度揭露合約總值與客戶排名，具體拆分與承諾變動均未見報導。
-- 🔎 **查無官方**（標 2026-09-16｜查 澳洲資料中心、Macquarie｜複 2026-11-30）｜**澳洲資料中心協議：Anthropic 官方站未載，媒體與州政府已有細節**：
+- 🔎 **查無官方**（標 2026-09-16｜查 澳洲資料中心、Macquarie｜複 2026-12-19）｜**澳洲資料中心協議：Anthropic 官方站未載，媒體與州政府已有細節**：
   - 查證 2026-10-31，anthropic.com 僅有 2026-03-10 [雪梨辦公室公告](https://www.anthropic.com/news/sydney-fourth-office-asia-pacific)稱「探索」擴充澳洲算力；
     - 媒體（iTnews、The Star 轉載 Reuters）稱 Anthropic 簽下昆士蘭 Western Downs 園區（Zerra DC，Dexus 與 Macquarie Capital 為開發夥伴，約 320 億澳幣）首期租約，用於推論、預計 2027 上線，部分報導稱待 FIRB 核准；Macquarie 是開發夥伴而非運算對手方。
   - 媒體稱（Real Estate Source、Converge Digest、ABC 等）：首期租約在昆士蘭 Western Downs Digital Park，由 Zerra DC 開發、Macquarie Capital 與 Dexus 旗下 Australian Data Centres 參與，規劃峰值 2.16GW，須經外國投資審查委員會等核准；
   - 園區總額約 319 億（各報幣別不一）為開發端口徑，非 Anthropic 承諾金額。Macquarie 官網稿因 egress 封鎖未能開啟。
+  - 2026-12-05 再查：anthropic.com/news（開啟 9–12 月貼文清單）無澳洲資料中心或昆士蘭租約稿，官方站仍只有 03-10 雪梨辦公室稿；搜尋摘要稱昆士蘭州長 Crisafulli 09-16 於州議會宣布簽約，Dexus 以 ASX 聲明確認（Zerra DC、Macquarie Capital 為聯合開發方，Macquarie 兼財務顧問），並稱 Anthropic 表示該園區僅作推論、不用於訓練大型語言模型（出處未載，待核）；另有媒體稱昆士蘭曾暫停審查 60 個營業日，未核。
 
 ---
 

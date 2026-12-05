@@ -62,7 +62,7 @@ Claude Meetings 於 2026-11-10 以 beta 推出，限 **Team／Enterprise** 方�
 
 ## 與 Whiteboards 的關係
 
-會議中產出的白板與文件屬 artifact 體系：Whiteboards 是 [[entities/claude-workspace-suite]] 的 beta 成員，Meetings 則是另一條產品線，不列為三件組成員。兩者的銜接細節（白板如何從通話建立、能否共編）官方介紹文之外未取得。
+會議中產出的白板與文件屬 artifact 體系：Whiteboards 是 [[entities/claude-workspace-suite]] 的 beta 成員，Meetings 則是另一條產品線，不列為三件組成員。白板本身可即時共編（[官方說明中心](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)，2026-12-05 查證）；白板如何從通話建立的銜接細節官方介紹文之外未取得。
 
 ## 時間線
 

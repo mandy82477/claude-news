@@ -202,9 +202,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有事件的關係（推論，待證實同源）**：症狀與本頁已記錄的多起「用量無明顯使用即耗盡」事故（08-14 Issue #38335 session 額度異常、08-04 Reddit 回報 Max 20x 半小時 0%→100%）同屬「配額計算是否準確」一類，惟本則互動規模遠超其餘各案，且問題描述為「幾乎立即觸頂」而非既有案例的「一段時間內耗盡」，是否同根因未見官方交叉確認，不可合併
 - **後續（2026-09-12）**：#38335 攀升至 850 留言、545 👍，重返事故總表，見上方 09-12 條目。
 - **同日 Reddit 疑似相關回報（單一貼文，score 0，非週熱門，未經證實）**：r/ClaudeCode 貼文稱收到「即將達上限」警告，但實際用量遠未接近門檻，與本則同屬「配額顯示是否準確」討論，惟訊號較弱（score 0、非週熱門標記），僅並列記錄不獨立成案（Reddit）
-- 🔎 **查無官方**（標 2026-09-07｜查 GitHub #16157、usage limits｜複 2026-11-30）：官方 09-17 只新增 usage／length limits 的一般性區別，未給觸頂成因或修復時程（2026-09-26 查 `support.claude.com`）。
+- 🔎 **查無官方**（標 2026-09-07｜查 GitHub #16157、usage limits｜複 2026-12-19）：官方 09-17 只新增 usage／length limits 的一般性區別，未給觸頂成因或修復時程（2026-09-26 查 `support.claude.com`）。
   - 2026-10-31 複查 [#16157](https://github.com/anthropics/claude-code/issues/16157)：仍 Open（標籤 bug、area:cost）；
     - 官方唯一實質回覆是 2026-01-26 置頂留言（稱限額未變、歸因 Opus 4.5 耗 token 更多，並調整 edge case 的 token 用量），之後僅有使用者留言，無新成因或修復時程。
+  - 2026-12-05 複查（`gh api` REST）：仍 Open，1,505 則留言、最後更新 12-03；標籤現含 area:api、oncall，指派 3 人；Anthropic 留言僅見 01-05～01-08 調查中說明，無成因或修復時程（[#16157](https://github.com/anthropics/claude-code/issues/16157)）。
 
 #### 🔴 2026-09-04：GitHub Issue 累積 184 則留言——Max 5x 續訂扣款後帳號遭停用
 

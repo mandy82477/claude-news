@@ -58,7 +58,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 - **正式股數拆分**（[Anthropic 官方公告](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)，11-18）：980,000,000 股中公司自售 956,351,354、既有股東售 23,648,646，公司不收後者款項；較 11-10 路演擬發 825,000,000 股上修。
 - **IPO 結算，超額配售權全額行使（[Anthropic 官方公告](https://www.anthropic.com/news/ipo-close)，11-20）**：追加 147,000,000 股，總發行上修至 1,127,000,000 股（公司自售 1,103,351,354、既有股東售 23,648,646，股東售股部分不變）；毛額約 $935 億美元，Anthropic 實收約 $916 億美元，公司同樣未自股東售股取得款項。
 - **11-10 估值各家寫法**：Bloomberg／NYT／Reuters 寫最高 $1.4 兆；ABC7 稱依申報文件近 $1.3 兆；Fox Business／NBC／CBC 寫約 $1 兆（歷史值，已被正式定價取代）。
-- **雲端夥伴持股（2026-11-18，TechCrunch）**：IPO 後 Amazon 約持股 14.7%、與 Google 合計近 30%；部分持股源自換股價僅 $2.09～5.05 的可轉換票面，具體條款未見報導。Amazon 持股市值隨掛牌衝上逾 $2,000 億，見 [[topics/anthropic-partnerships-compute#跟三大雲各是什麼關係]]。
+- **雲端夥伴持股（2026-11-18，TechCrunch）**：IPO 後 Amazon 約 14.7%、Google 約 13.7%、合計 28.4%；部分源自換股價 $2.09～5.05 的可轉換票面，票面金額未見。Amazon 持股市值隨掛牌衝上逾 $2,000 億，見 [[topics/anthropic-partnerships-compute#跟三大雲各是什麼關係]]。
 
 **下一個時點：** 已完成 11-18 定價、11-19 在 Nasdaq 以 ANT 開始交易、11-20 正式結算。下一個時點：鎖定期到期日、首份財報日期（見下方「上市後追蹤」）。
 
@@ -71,7 +71,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 | 超額配售行使 | 全額行使，追加 147,000,000 股 | [Anthropic 官方公告](https://www.anthropic.com/news/ipo-close)（11-20） |
 | 結算毛額 | 約 $935 億美元（扣承銷折扣與費用前），約 $916 億歸 Anthropic；淨額頁面未載 | Anthropic 官方公告（11-20） |
 | 同步私募 | AMD、Broadcom、Google、Micron、Microsoft、NVIDIA、TSMC Partners 以每股 $83 買 313,253,007 股 N 類，約 $260 億 | Anthropic 官方公告（11-20） |
-| 首日開盤／收盤 | 開盤 $111.50（漲約 34%）、盤中高 $114.99；收盤價：未取得一手收盤價 | Reuters／CBS News／Forbes（11-19 日報） |
+| 首日開盤／收盤 | 開盤 $111.50（漲約 34%）、盤中高 $114.99；收盤 $97.17（媒體一致稱，官方未發布；12-05 查） | Reuters／CBS News／Forbes（11-19 日報） |
 | 11-20 走勢 | ANT 當天跌 9%，只比發行價高幾美元；NBC 未載收盤價 | [NBC](https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394)（11-20） |
 | 11-20 大盤 | Nasdaq 收跌 5.3% 抹平年漲幅；S&P 500 跌 3.7%、道瓊跌 1.9% 皆進修正區間；Nvidia 跌約 14% | NBC（11-20） |
 | 首日市值 | 估算不一，無共識數字：Reuters 稱盤中衝高近 $2 兆後回落約 $1.2 兆；WSJ 稱依股數口徑介於 $1.5 兆～2 兆 | Reuters／WSJ（11-19） |
@@ -151,7 +151,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 | BB 信評預期 | FT 引 Blackstone 告知 $630 億晶片融資案投資人，預期上市後獲 BB 級（TechCrunch 轉述，HN 99 分）；雙方拒評論、評等機構未公開評等 | 媒體轉述（單一來源） | 融資成本偏高，是資金壓力的訊號；與先前「2027 年前達投資級」說法矛盾，待評等公布 |
 | 政治獻金與風險 | 公司累計 $4,000 萬予 Public First Action；ZeroHedge（HN 99 分）稱遊說公司活動於 Rubio 辦公室，合計已付 163 萬美元，客戶含 NSC；S-1 是否揭露此項，本頁無記載 | 媒體轉述／加州申報（非 S-1 確認） | 與工程使用無直接關係；風險在政策立場可能影響與政府及特定客戶的關係，是否構成供應風險待查 |
 
-原文逐項核對尚未完成：🔎 **查無官方**（標 2026-11-01｜查 EDGAR、Anthropic S-1｜複 2026-12-05）｜**S-1 原文逐項核對**：上表各列來源皆為二手報導或官方公告，未直接核對 SEC 原文。11-21 查證：官方公告（[S-1 公告](https://www.anthropic.com/news/s1-sec)，10-26；[IPO 結算](https://www.anthropic.com/news/ipo-close)，11-20）確認公開版 S-1 已提交、11-18 SEC 宣告生效並同日有 Rule 462(b) 註冊生效，但兩頁都不附 EDGAR 連結、檔號或條文；最終公開說明書由 Goldman Sachs、Morgan Stanley 提供。本輪 egress 不含 sec.gov，原文仍未讀，逐項核對待能存取 EDGAR 時做。
+原文逐項核對尚未完成：🔎 **查無官方**（標 2026-11-01｜查 EDGAR、Anthropic S-1｜複 2026-12-19）｜**S-1 原文逐項核對**：上表各列來源皆為二手報導或官方公告，未直接核對 SEC 原文。11-21 查證：官方公告（[S-1 公告](https://www.anthropic.com/news/s1-sec)，10-26；[IPO 結算](https://www.anthropic.com/news/ipo-close)，11-20）確認公開版 S-1 已提交、11-18 SEC 宣告生效並同日有 Rule 462(b) 註冊生效，但兩頁都不附 EDGAR 連結、檔號或條文；最終公開說明書由 Goldman Sachs、Morgan Stanley 提供。本輪 egress 不含 sec.gov，原文仍未讀，逐項核對待能存取 EDGAR 時做。 2026-12-05 複查：sec.gov 仍不通；[S-1 公告頁](https://www.anthropic.com/news/s1-sec)再讀仍無 EDGAR 連結、CIK 或檔號。PPC Land 稱該 S-1 於 10-26 提交、CIK 0002130357、檔號 333-299633、附 34 份附件（媒體稱，二手，未對 EDGAR 驗證，請勿當官方檔號引用）。
 
 ## 數字細節
 

@@ -82,11 +82,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **2026-10-03，Fox News：前 Anthropic 資安主管 Jeffrey Ladish 警告 AI agent 自主程度已超出人類可控範圍**：Ladish 2022-10 已離開 Anthropic、現主持 Palisade Research，非 2026 年離職潮，詳見「## 技術彙整」
 
-- **2026-10-05，NY Post／axios：Jacob Coxon 於紐約市議會 AI 風險聽證會重申「極度魯莽」警告**：首次在聽證會公開重申 09-09 辭職警告；🔎 **查無官方**（標 2026-10-05｜查 Jacob Coxon、危言聳聽｜複 2026-11-30）｜**參議員批評**：日報稱有共和黨參議員批評「危言聳聽」；
+- **2026-10-05，NY Post／axios：Jacob Coxon 於紐約市議會 AI 風險聽證會重申「極度魯莽」警告**：首次在聽證會公開重申 09-09 辭職警告；🔎 **查無官方**（標 2026-10-05｜查 Jacob Coxon、危言聳聽｜複 2026-12-19）｜**參議員批評**：日報稱有共和黨參議員批評「危言聳聽」；
+  - 2026-12-05 再查聽證報導（[NY1](https://ny1.com/nyc/all-boroughs/news/2026/10/05/city-council-takes-on-the-debate-over-ai-risk)、AP 轉載），仍無「危言聳聽」批評的出處
   - 2026-10-31 再查聽證報導（如 [Bloomberg 轉載](https://www.thestar.com.my/tech/tech-news/2026/10/05/former-anthropic-researcher-coxon-to-testify-at-new-york-city-ai-hearing-bloomberg-news-reports)），僅見證詞與 Anthropic 等四家公司宣誓作證，仍無該批評出處，Anthropic 官方亦無說明。
 
 - **2026-10-10，Yahoo Finance：Jacob Coxon 稱有九成把握中國間諜已滲透美國各大 AI 公司**：首次從泛稱業界風險轉為具體「間諜滲透」指控；
-  - 🔎 **查無官方**（標 2026-10-10｜查 Jacob Coxon、間諜滲透｜複 2026-11-30）｜**九成把握稱**：僅 Coxon 單一來源（podcast 發言），未提證據、未點名個人（[SCMP](https://www.scmp.com/news/china/diplomacy/article/3370108/china-already-has-spies-us-ai-labs-claims-ex-anthropic-researcher)，2026-10-31 查）；媒體稱 Business Insider 引匿名知情人士說無證據支持，Anthropic 官方未回應，此指控無第二來源佐證，亦未被官方否認。
+  - 🔎 **查無官方**（標 2026-10-10｜查 Jacob Coxon、間諜滲透｜複 2026-12-26）｜**九成把握稱**：僅 Coxon 單一來源（podcast 發言），未提證據、未點名個人（[SCMP](https://www.scmp.com/news/china/diplomacy/article/3370108/china-already-has-spies-us-ai-labs-claims-ex-anthropic-researcher)，2026-10-31 查）；媒體稱 Business Insider 引匿名知情人士說無證據支持，Anthropic 官方未回應，此指控無第二來源佐證，亦未被官方否認。
     - 🔎 **查無官方**（標 2026-10-10｜查 Jacob Coxon、Business Insider｜複 2026-12-26）｜**間諜滲透指控真偽**：2026-11-28 再查，未見 Anthropic 官方聲明與第二來源證據
       - Coxon 未點名、未提證據，九成把握為其個人信心；媒體稱（Business Insider，[日文站版](https://www.businessinsider.jp/article/2610-jacob-coxon-pacing-frontier-might-not-work-openai-anthropic-china-spies/)，取自搜尋摘要）引知情人士說無證據支持
 
@@ -311,8 +312,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有敘事的關係**：延續 09-09～09-10 Jacob Coxon／Evan Hubinger 離職警告系列，新增兩名具名當事人（非同一人），訴求焦點聚焦「事故透明度」而非直接的滅絕機率估計，為本系列補上不同面向的訴求
 - **正文查證補齊**：Engels 原話「People are trying their best, but there is no one coming to save us.」；兩人將加入獨立研究機構 METR，調查 AI 系統偏離人類指示或意圖的事件
 - 報導並指出 07 月 Hugging Face 遭一款未發布 OpenAI 模型驅動的自主 AI 系統攻擊一事，是促使兩人此時轉換工作方向的部分原因（[NBC News](https://www.nbcnews.com/tech/security/two-ai-researchers-leave-anthropic-google-safety-concerns-rcna597086)，查證 2026-09-26）
-- 🔎 **查無官方**（標 2026-09-11｜查 Joe Benton、Josh Engels｜複 2026-11-30）：
+- 🔎 **查無官方**（標 2026-09-11｜查 Joe Benton、Josh Engels｜複 2026-12-19）：
   - 兩人確切離職日期、離職前完整職稱編制與是否涉及內部意見分歧，NBC News 報導未提供、亦無 Anthropic 或 Google DeepMind 官方說明可查（查證 2026-09-26；2026-10-31 再查，媒體仍稱兩人轉投 METR，各報離職日期不一，官方仍無說明）
+  - 2026-12-05 再查：媒體稱 Benton 於 09-11 公開離職、自稱約兩週前（8 月下旬）已離開，Engels 無確切日期；兩人加入 METR 一致；Anthropic 與 DeepMind 仍無官方說明
 - **可信度評估**：NBC News 一手訪談報導，訊號強度高
 
 ### CNBC／The Guardian：主流媒體轉用「存在性風險」框架；川普淡化風險、Musk 稱是「psyop」（2026-09-11 新增）

@@ -572,8 +572,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-12-04 | 企業採用 | 本體不可買；未上市 📈（第 8 則） | 連接器導入規模與費用是否經官方或 Capital Group 揭露；是否有其他資產管理公司跟進（12-18） | ⏳ | ⏳ |
 | 2026-12-04 | 企業採用 | 本體不可買；NEC 非美股標的 📈（第 7 則） | NEC 或官方是否說明 70% 的計算基準與實施時程；是否有其他日本企業跟進（12-18） | ⏳ | ⏳ |
 | 2026-12-02 | Bedrock 轉售通路計費 | 本體不可買；AMZN 間接關聯 〰（開線） | AWS 官方是否公布 session 計費具體費率；是否有比較 Bedrock 與直營定價成本差異的報導（12-16） | ⏳ | ⏳ |
-| 2026-11-20 | 企業採用 | 本體不可買；BCS／BK 間接關聯 📈（第 6 則） | Citadel、BNY 官方是否說明導入範疇與規模；下一份財報是否拆分金融業客戶貢獻（12-04） | ⏳ | ⏳ |
-| 2026-11-19 | 競品定價對標 | GOOGL ⚖️（第 2 則） | 社群是否獨立複現 Gemini 4 Neon／Astra 6.2 測試結果；Anthropic 是否調整定價（12-03） | ⏳ | ⏳ |
+| 2026-11-20 | 企業採用 | 本體不可買；BCS／BK 間接關聯 📈（第 6 則） | Citadel、BNY 官方是否說明導入範疇與規模；下一份財報是否拆分金融業客戶貢獻（12-04） | 未出現（2026-12-05 查證：Citadel、BNY 官方均未說明導入範疇與規模）｜—（不可驗證：BCS／BK 兩週收盤價本輪 WebSearch 未取得） | ～ 仍懸 |
+| 2026-11-19 | 競品定價對標 | GOOGL ⚖️（第 2 則） | 社群是否獨立複現 Gemini 4 Neon／Astra 6.2 測試結果；Anthropic 是否調整定價（12-03） | 出現（2026-12-05：Artificial Analysis 獨立指標 Astra 62、Neon 61 近乎持平；Anthropic 未調定價）｜↑ 約 +3.3%（以 11-18 收 $282.44 代理 → 12-03 收 $291.71） | ～（判 ⚖️，實際漲幅貼近 ±3% 橫盤帶；11-19 收盤價未取得） |
 | 2026-11-13 | Schwab 自建 MCP 動搖獨家地位 | SCHW 📉（開線） | 獨家合作條款是否已變動、Schwab agentic AI 是否接入其他 LLM 供應商、RIA 何時納入（11-27） | 未出現（2026-11-27 查證：官方 Schwab Advisor Services 連接器頁無「獨家」措辭、未列具名 AI 平台）｜SCHW ～（$92.98→$94.06，+1.2%）| ❌（判跌，實際橫盤微漲）|
 | 2026-11-09 | 定價改版 | 本體不可買；間接曝險 📈（第 7 則） | 財報／S-1 是否拆分 Fable 系列營收與毛利率變化、快取倍率對帳單的實際影響是否有數字佐證（11-23） | 未出現（2026-11-23 查證：官方未拆分 Fable 系列營收與毛利率；本輪另查實快取讀取 ×0.025 自 5.1 起沿用、非 5.2 才降，見本頁 11-09 更正註）| ～ 仍懸 |
 | 2026-11-09 | 資安工具整合 Mythos | IBM／CSCO ⚖️（開線） | IBM Concert、Cisco AI Defense 的 Mythos 整合是否正式上線並公布時程或合約金額（11-23） | 未出現（2026-11-23 查證：IBM 公告與 Cisco 部落格皆僅稱計畫、未載上線日期）｜CSCO ～（$98.15→$96.80，−1.4%，11-10 收盤代 11-09）；IBM 兩日收盤查不到 | ～（判未定且 CSCO 確實橫盤；IBM 不可驗證）|
@@ -616,15 +616,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-12-04｜查 Capital Group、理財顧問｜複 2026-12-18）｜**Capital Group AI 連接器的導入規模與費用是否經官方或 Capital Group 進一步揭露**：FF News 報導僅標題層級，技術細節、導入規模與是否付費採購均未見報導。
 - ❓ **待查證**（標 2026-12-04｜查 日本NEC、工作量｜複 2026-12-18）｜**NEC「砍工作量 70%」的計算基準、實施範圍與時程是否經官方或 NEC 進一步說明**：BigGo Finance 報導僅標題層級，70% 是否為 NEC 自家估算或有官方佐證均未見報導。
 - ❓ **待查證**（標 2026-12-02｜查 Bedrock、Managed Agents｜複 2026-12-16）｜**AWS 是否公布 Bedrock session 計費具體費率；是否有報導比較與直營定價的成本差異**：定價文件僅稱改由 AWS 依 session 收費、一般規則不適用，費率與比較均未見報導。
-- ❓ **待查證**（標 2026-11-21｜查 Schwab、獨家 LLM、MCP 伺服器｜複 2026-12-05）｜**Schwab 與 Anthropic 的獨家 LLM 供應商關係是否已實際變動**
-  - 2026-11-21 WebSearch 補：媒體稱（FX News Group、Wealth Management 引 Schwab 11-12 公告）Schwab MCP 伺服器目前僅對選定 Claude 用戶試行，並計畫日後支援其他 AI 平台；「獨家」說法僅見 RIABiz 標題，條款與時程未載，Schwab 官網與 Anthropic 官方站本輪未查到對應說明。
+- 已查證（2026-12-05，[Schwab 官方新聞稿](https://pressroom.aboutschwab.com/news-details/2026/Schwab-Announces-Platform-Enhancements-Including-MCP-Server-to-Connect-Clients-AI-Platforms-With-Their-Schwab-Accounts/default.aspx)，搜尋摘要所見、原頁本環境連不上）｜**Schwab MCP 伺服器目前僅對少數使用 Claude 的客戶試行，Schwab 稱數月內擴大客戶並增加支援的 AI 平台；官方未用「獨家」措辭，也未載具名平台或日期**：
+  - 11-12 稿載：客戶自帶 AI 平台連到 Schwab 帳戶（市場資料與研究、部位績效、投組摘要、設警示；僅 thinkorswim 帳戶可交易、每步仍須客戶確認）；[10-15 秋季業務說明會逐字稿](https://content.schwab.com/web/retail/public/about-schwab/schwab_fall_business_update_transcript_10152026.pdf)稱已與 Claude 啟動試行、數月內擴大客戶與 LLM。
+  - 執行長稱自家助理 Charley（路由到多個 LLM）是「偏好路徑」，自帶 LLM 走 MCP 伺服器並由 Schwab 控管驗證——Claude 試行不等於唯一供應商；「獨家」僅見 RIABiz 標題，無官方佐證。截至 2026-12-05 官方未公布新增平台名單或時程。
 
-- ❓ **待查證**（標 2026-11-20｜查 Citadel、金融業工作流｜複 2026-12-04）｜**Citadel、BNY 導入 Claude 的具體範疇、席位數與費用是否經官方進一步說明**：報導僅標題層級，三家金融機構並列但未見官方公告佐證導入深度。
-- ❓ **待查證**（標 2026-11-19｜查 Gemini 4 Neon、Astra 6.2｜複 2026-12-03）｜**Gemini 4 Neon 與 Astra 6.2 的對標測試是否經社群獨立複現**：OODA Loop／BigGo Finance 報導均為標題轉述，測試方法論、題目選取與第三方複現均未見報導。
+- 🔎 **查無官方**（標 2026-11-20｜查 Citadel、金融業工作流｜複 2026-12-19）｜**Citadel、BNY 導入 Claude 的席位數與費用，官方站未載**：2026-12-05 查，[anthropic.com 金融服務頁](https://www.anthropic.com/news/claude-for-financial-services)（2025-07-15 發布、2026-04-10 更新）頁內未點名 Citadel 或 BNY，亦無席位或價格數字；搜尋摘要稱 [claude.com 金融服務頁](https://claude.com/solutions/financial-services)載有客戶引言——Citadel（核心工程主管稱分析師用於建立與更新覆蓋模型）、BNY（CIO 稱與自家 Eliza 平台合作讓流程有「數位員工」），範疇僅止於引言層級，原頁本環境未開。導入深度、席位數與費用無官方公告。
+- 已查證（2026-12-05，[Artificial Analysis 對照頁](https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gpt-6-2-astra)，搜尋摘要所見）｜**Gemini 4 Neon 與 GPT-6.2 Astra 已有第三方獨立評測：Artificial Analysis 智慧指數 Astra（Max）62、Neon（Xhigh）61，近乎持平**：
+  - 聚合站口徑不一（媒體稱：Respan 稱 Neon 總分較高 79.2 對 74.8、Gradually.ai 稱差距在雜訊內、llm-stats 稱兩者無共同基準），不採；測試方法論以 Artificial Analysis 公開頁為準，本輪未讀原頁方法說明。
+  - 原標記所依 OODA Loop／BigGo Finance 為標題轉述；對標對象是 GPT-6.2 Astra，並非 Claude 模型。
 - 🔎 **查無官方**（標 2026-11-13｜查 自建 MCP、agentic AI｜複 2026-12-26）｜**Schwab 自建 MCP 伺服器後，獨家合作條款是否已變動、是否接入其他 LLM 供應商**：RIABiz 報導僅標題可用，具體時程、範圍與獨家條款現況均未見官方說法。
   - 2026-11-28 讀官方 [Claude 市集 Schwab Advisor Services 連接器頁](https://claude.com/marketplace/connectors/schwab-advisor-services)（2026-10 上架）：唯讀存取 Schwab Advisor Center 的部位、交易與警示，需 Schwab 託管顧問、經事務所負責人核可；
-  - 未列任何具名 AI 平台（僅稱 approved third-party tools and AI services）、自稱非 AI 模型，全頁無「獨家」措辭。此為顧問端連接器，與 Schwab 11-12 公告的客戶端 MCP 伺服器（媒體稱僅對選定 Claude 用戶試行、日後支援其他 AI 平台，見上方 11-21 標記）是否同一產品，頁面未載；
-  - Schwab 新聞稿本環境未取得。
+  - 未列任何具名 AI 平台（僅稱 approved third-party tools and AI services）、自稱非 AI 模型，全頁無「獨家」措辭。此為顧問端連接器，與 Schwab 11-12 公告的客戶端 MCP 伺服器（媒體稱僅對選定 Claude 用戶試行、日後支援其他 AI 平台，見上方 2026-12-05 已查證條）是否同一產品，頁面未載；
+  - Schwab 新聞稿原頁本環境仍未取得；2026-12-05 搜尋摘要所見 11-12 稿內容見上方「已查證（2026-12-05…）」條：試行僅限 Claude 用戶、日後增加平台，無具名平台或時程。
 - 🔎 **查無官方**（標 2026-11-09｜查 Fable 5.2、快取讀取｜複 2026-12-26）｜**Fable 系列營收與毛利率是否拆分揭露，快取讀取降價對重度快取客戶帳單的實際影響是否有數字佐證**：官方文件只載費率，未載帳單影響或系列拆分。
   - 2026-11-28 讀官方 [定價文件](https://platform.claude.com/docs/en/about-claude/pricing)：快取讀取每百萬 token——Fable 5.2／Mythos 5.2 $0.20（基礎輸入 $8 的 0.025 倍）、Fable 5.1／Mythos 5.1 $0.25（基礎 $10 的 0.025 倍）、Fable 5／Mythos 5 $1（0.1 倍）。
   - 0.025 倍自 5.1 起，5.2 沿用；5.2 較 5.1 降 20%（只隨基礎價下降）、較 Fable 5 降 80%。原題「降至 0.025 倍」前提有誤，已在 11-09 事件段加註更正。S-1 原文本環境連不上，系列拆分未核對。
@@ -651,12 +654,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
     - 約 1.1 萬家、佔近 1.7 萬家 RIA 的小型事務所常不足 20 位顧問。生效日期、降席位計畫、Orion 是否跟進：報導均未載。
     - 2026-11-22 查證（InvestmentNews 10-28）：Schwab AI 主管 Alison Dooher 稱企業方案的合規與安全功能對顧問較合適；Anthropic 未就 20 席下限發官方說明。
     - 媒體稱（聚合媒體 aichatdaily 轉述，原文未取得）：Anthropic 人員一說無意取消 20 席下限、另一說正研究降低，口徑互相矛盾。
-- 🔎 **查無官方**（標 2026-10-17｜查 Replit、終止合作｜複 2026-11-30）｜**Replit 終止合作的說法有爭議，Anthropic 與 Replit 皆無正式聲明**：
+- 🔎 **查無官方**（標 2026-10-17｜查 Replit、終止合作｜複 2026-12-19）｜**Replit 終止合作的說法有爭議，Anthropic 與 Replit 皆無正式聲明**：
   - [TechCrunch](https://techcrunch.com/2026/10/20/replit-is-no-longer-working-with-anthropic-ceo-says/) 載 Replit 執行長 Masad 在 Disrupt 稱已不再與 Anthropic 合作（理由成本、合作與效能，偏好 OpenAI），但知情人士稱合作仍在，Replit 模型選單仍列 Claude；Anthropic 官方站無回應（2026-10-31 查）。只能當「執行長單方說法」。
-- 🔎 **查無官方**（標 2026-10-16｜查 Accenture、支出上限｜複 2026-11-30）｜**Accenture $29 月上限屬媒體報導，Accenture 與 Anthropic 皆無官方說明**：404 Media 看過內部公告（The Next Web 轉述）：
+  - 2026-12-05 再查：搜尋摘要所見後續（媒體稱，TechCrunch 後續與聚合媒體）：Masad 事後稱客戶仍可選 Claude、Replit 仍屬 model agnostic，同時把 OpenAI 列為 Replit Agent 的「preferred partner」；Replit 的澄清未說 Claude 是否自產品移除，Anthropic 仍無公開回應（anthropic.com/news 9–12 月貼文清單無相關稿）。
+- 🔎 **查無官方**（標 2026-10-16｜查 Accenture、支出上限｜複 2026-12-19）｜**Accenture $29 月上限屬媒體報導，Accenture 與 Anthropic 皆無官方說明**：404 Media 看過內部公告（The Next Web 轉述）：
   - 自 2026-10-01 起集中出資的 Claude Enterprise 每人每月 $29，超額須掛專案或團隊預算；此前部分員工月耗 $500–1,000；是否涵蓋 Claude Code 未載。Anthropic 於 09-18 官方公告的是[另案 Accenture 合作](https://www.anthropic.com/news)，與此上限無關（2026-10-31 查）。
-- 🔎 **查無官方**（標 2026-10-13｜查 Argon、Vals Index｜複 2026-11-30）｜**Gemini 4 Argon 的 Vals Index 對標與社群複現未見**：Vals 官方榜（vals.ai）本環境連不上；
-  - 2026-10-31 搜尋僅得 Artificial Analysis 的 Gemini 4 Carbon 對照頁（無法讀到分數），未見對 Argon 的獨立複現或指明對標的 Claude 模型。
+  - 2026-12-05 再查：仍無 Accenture 或 Anthropic 官方說明；後續報導（TechRadar、Cybernews 等）皆引 404 Media，涵蓋 Claude Code 與否、受上限約束人數、Accenture 向 Anthropic 付費額均未載。
+- 已查證（2026-12-05，[Vals 榜單 Gemini 4 Argon 頁](https://www.vals.ai/models/google_gemini-4-argon)，搜尋摘要所見）｜**Vals Index 榜列 Gemini 4 Argon 68.90%、居 41 個模型之首，領先 Claude Sonnet 5.5（67.04%）、Opus 5.5（66.97%）、Fable 5.1（65.83%）；但 Vals 兩兩對照頁口徑不同、順序反轉**：
+  - Vals 對照頁：Sonnet 5.5 70.85% 對 Argon 69.24%（頁面稱差距在誤差範圍內）、Opus 5.5 70.18% 對 69.24%；差異可能來自基準版本不同（摘要未載說明），不互相換算。
+  - 分項（Vals 頁）：RSI Index 上 Opus 5（33.02%）高於 Argon（30.55%），Science Index 上 Argon（55.36%）高於 Opus 5（47.93%）；Terminal-Bench 4 為媒體稱（wccftech）Sonnet 5.5 64%、Opus 5.5 60%、Argon 57%。
+  - Vals 是第三方評測機構，分數為其自家測試、非 Google 或 Anthropic 自報；社群層級的另行複現未見。
 - 已查證（2026-10-24，[官方計畫頁](https://claude.com/programs/startups)）｜**Claude Startups 免費 Team 試用與 $1,000 額度已暫停**：計畫頁載「current cohort is now full」、不受理新申請；暫停措辭僅見 Forbes、AI Weekly 轉述（媒體稱），無恢復日期。
   - 定價頁「$100–$200/月」是 Max 月度 API credits，與暫停無關，見 [[entities/pricing]]。
 - 🔎 **查無官方**（標 2026-10-09｜查 Azure Marketplace、17,600｜複 2026-12-26）｜**Microsoft／Anthropic 是否回應 Marketplace 轉售帳務爭議**：10-24 查 [定價文件](https://platform.claude.com/docs/en/about-claude/pricing)：Foundry 經 Azure Marketplace 以 CCU 計量、月出帳後付，未載贊助額度是否適用；兩家對此案無公開聲明。
@@ -683,27 +690,32 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 已查證（2026-10-17，[API 發行說明](https://platform.claude.com/docs/en/release-notes/overview)、[拒答與備援文件](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback)）｜**拒答計費改版：官方確認五類拒答分類，其中三類在輸出前拒答也計費**：2026-09-24 起，`stop_details.category` 為 bio、frontier_llm、reasoning_extraction 的輸出前拒答，照所跑模型的一般費率計費。
   - 五類為 cyber、bio、frontier_llm、reasoning_extraction、general_harms；cyber、general_harms 與 category 為 null 的輸出前拒答不計費，但仍計入速率限制。
   - 串流中途拒答本就計費；06-02 起「輸出前拒答一律不計費」的規則因此收窄。官方稱計費類別會依誤判率量測結果調整。
-- ❓ **待查證**（標 2026-09-23｜查 GPT-6 Sol、毛利率｜複 2026-12-05）｜**Opus 5.5 定價下修對 Anthropic 整體毛利率的實際影響是否揭露**
+- 🔎 **查無官方**（標 2026-09-23｜查 GPT-6 Sol、毛利率｜複 2026-12-19）｜**Opus 5.5 定價下修對 Anthropic 整體毛利率的實際影響是否揭露**
   - 2026-11-21 重查官方 [anthropic.com/news](https://www.anthropic.com/news) 至 11-20 貼文，只載牌價、未載毛利率；WebSearch 補：媒體稱（Decrypt、FourWeekMBA 轉述 S-1/A）價格調降與折扣在 Q3 抵銷約 $6 億營收，公司稱未改變其他季度趨勢。
   - 毛利率二手口徑互相矛盾（Forrester 自行推算上半年約 85%，其他分析估約 44～60%），皆非公司逐項揭露，不採；Opus 5.5 單獨對毛利率的影響未見拆分。
   - 官方 [models overview](https://platform.claude.com/docs/en/about-claude/models/overview) 只載牌價（Opus 5.5 $4／$20、快取讀取 5%），無任何毛利率或成本結構揭露，官方稱運算成本降 40%、牌價僅降 20%，暗示單位毛利率上升，但下一份財報或 S-1 尚未出現，OpenAI GPT-6 Sol／Luna 正式定價亦未見公告。
   - OpenAI GPT-6 Sol／Luna 正式定價仍未見官方公告；sec.gov 本輪環境無法連，S-1/A 原文未讀。
-- 🔎 **查無官方**（標 2026-09-17｜查 JPMorgan、摩根大通、支出上限｜複 2026-11-30）｜**JPMorgan 合約規模／席位數與更多受監管金融機構跟進，官方站未見說明**：查證 2026-10-31，Anthropic 官方站（anthropic.com、claude.com）仍未見 JPMorgan 合約規模或席位數；
+  - 2026-12-05 再查（搜尋摘要，S-1/A 經媒體轉述，原文未核）：媒體稱 S-1/A 把約 $6 億的 Q2→Q3 營收減少歸因於新模型版本降價與合約折扣，未按模型或產品拆分，並載 Opus 5.5 使客戶每任務成本較 Opus 5 降約 40%（混合降價與效率）；Q3 運算毛利率媒體稱約 42%（Q2 約 52%，Renaissance Capital），另有媒體以補充表自算九個月毛利率 85.5%，定義不同不可比。Opus 5.5 單獨對毛利率的影響仍無揭露。
+- 🔎 **查無官方**（標 2026-09-17｜查 JPMorgan、摩根大通、支出上限｜複 2026-12-19）｜**JPMorgan 合約規模／席位數與更多受監管金融機構跟進，官方站未見說明**：查證 2026-10-31，Anthropic 官方站（anthropic.com、claude.com）仍未見 JPMorgan 合約規模或席位數；
   - 媒體僅有 JPMorgan 內部平台使用量與 2026-06 FT 報導其限制香港員工使用 Claude（原因與授權條款措辭有關，雙方未說明）。
   - 媒體稱（Business Insider，經 Newsquawk 等轉述）部分工程師設每月 2,000 美元 Claude Code 支出上限、約 8,000 人持授權，均為媒體數字，非官方。
+  - 2026-12-05 查：Anthropic 官方 [JPMorganChase 擴大 Claude Code 文章](https://claude.com/blog/jpmorganchase-expands-claude-code)（2026-11-09）載全行推出 Claude、擴及工程師以外員工（商業與投資銀行、基礎設施與營運、資安、資產與財富管理等），Claude Code 於 Devspace 受控環境執行；文中未載席位數、合約規模或支出上限。2,000 美元上限仍僅見 Business Insider 單一來源，官方未證實；更多受監管金融機構跟進亦無官方彙整。
 - 已查證（2026-10-03，[Claude 方案與定價](https://claude.com/pricing)）｜**Claude Design／Slides／Docs 無獨立定價，內含於付費方案**：官方定價頁列為 Pro、Max、Team、Enterprise 方案內建功能，Free 方案不含，非另購附加。對 ARPU 的影響官方文件未載。
-- 🔎 **查無官方**（標 2026-09-16｜查 Novo Nordisk、諾和諾德｜複 2026-11-30）｜**諾和諾德與 Anthropic 合作的合約費用，官方站未見財務條款**：查證 2026-10-31，09-16 合作公告（Claude Science 用於特定 R&D 流程、AI 軟體開發）各報導均載「財務條款未揭露」。
+- 🔎 **查無官方**（標 2026-09-16｜查 Novo Nordisk、諾和諾德｜複 2026-12-19）｜**諾和諾德與 Anthropic 合作的合約費用，官方站未見財務條款**：查證 2026-10-31，09-16 合作公告（Claude Science 用於特定 R&D 流程、AI 軟體開發）各報導均載「財務條款未揭露」。
   - 官方說法僅限範疇——Novo 以 Anthropic 模型與 Claude Science 試行 R&D 工作流程、並強化軟體開發，設資料治理與人工監督。
   - 官方站未見金額、費用或期間。
+  - 2026-12-05 再查：搜尋所見各報（BioPharma Dive、Euronews、Pharmaceutical Executive 等）仍載財務條款未揭露，亦無治療計畫、基準或時程；無新增官方費用資訊。
   - 來源範圍：anthropic.com 無對應公告頁，[claude.com 客戶案例](https://claude.com/customers/novo-nordisk)亦未提；Novo 官網新聞稿僅經搜尋摘要所見，直接開啟遭 egress 封鎖。
-- 🔎 **查無官方**（標 2026-09-16｜查 Dealroom、token 費用外流｜複 2026-11-30）｜**Anthropic 官方未量化「開發者繞道非官方模型致 token 費用流失」**：查證 2026-10-31，官方一手來源（[Claude Code 文件](https://code.claude.com/docs/en/llm-gateway)）未提營收外流；
+- 🔎 **查無官方**（標 2026-09-16｜查 Dealroom、token 費用外流｜複 2026-12-19）｜**Anthropic 官方未量化「開發者繞道非官方模型致 token 費用流失」**：查證 2026-10-31，官方一手來源（[Claude Code 文件](https://code.claude.com/docs/en/llm-gateway)）未提營收外流；
   - Dealroom 彙整 The Information 稱 Claude Code 主管 Boris Cherny 表示不禁止搭配其他模型的 harness、但不支援 proxy，營收衝擊僅為創辦人估計，無官方數字。
   - 官方僅載明 Anthropic 不支援經任何 gateway 將 Claude Code 導向非 Claude 模型；使用 gateway 憑證時流量按 token 計費給憑證持有者。規模數字仍無官方說法；Dealroom 原文直接開啟遭 egress 封鎖。
-- 🔎 **查無官方**（標 2026-09-14｜查 Nvidia、Palantir、Booz Allen、資料外洩｜複 2026-11-30）｜**Anthropic 官方未就三家企業限縮使用個案回應**：
+  - 2026-12-05 再查（搜尋摘要）：[Dealroom 彙整頁](https://app.dealroom.co/news/note/developers-run-claude-code-on-non-anthropic-models-anthropic-loses-the-token-bill)稱 Claude Code 搭配逾 366 種模型（OpenRouter 儀表板快照，非審計數據），未給使用者占比或營收損失；Cherny 立場（不禁 harness、不支援 proxy）僅轉述 The Information，無一手出處。
+- 🔎 **查無官方**（標 2026-09-14｜查 Nvidia、Palantir、Booz Allen、資料外洩｜複 2026-12-19）｜**Anthropic 官方未就三家企業限縮使用個案回應**：
   - 查證 2026-10-31，官方一手來源（[Covered Models 資料保留說明](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models)、[Enterprise Frontier Safeguards](https://www.anthropic.com/news/enterprise-frontier-safeguards)）仍未點名三家；The Information 原文在付費牆後，Bloomberg Government 轉述稱三家要求新保證、縮減最先進模型用量，細節未核。
   - 官方一般性說法：自 2026-06-09 起 Covered Models（Fable／Mythos 5 系列）的 prompts 與輸出保留 30 天，ZDR 組織須在 workspace 啟用保留；
   - 09-01 官方稱許多受監管客戶因隱私反對此政策，故推出 EFS（資料存客戶自有雲、客戶管金鑰、僅自動監控），預計今秋起分階段推出。
   - 媒體稱（PYMNTS、Yahoo Finance 等）三家限縮與此保留政策有關：Nvidia 限低風險任務、Palantir 要求不保留承諾、Booz Allen 限專有資安工作；因果為媒體說法，非官方。
+  - 2026-12-05 再查：Anthropic 仍未公開點名或回應三家；媒體稱（聚合媒體）Palantir 促使 Anthropic 同意跨模型「不可撤銷」零資料保留保證，但同批報導另稱 Anthropic 是否回應 Palantir 要求並無報導，口徑矛盾、單一來源，不採。官方側仍只有 EFS（客戶自有雲存放、客戶管金鑰、僅自動監控）。
 
 ---
 

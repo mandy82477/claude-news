@@ -59,7 +59,7 @@ Anthropic 在 Claude 內建的三項團隊協作功能：共用白板、試算�
 
 - **Claude Data 前置條件**：先接資料 connector（資料倉儲或 CRM）；Dashboards 時期支援的來源清單見 [[entities/claude-design#Claude Dashboards 與 Claude Motion（beta，2026-10-08 發布）]]。
 - **Dashboards 沿革**：2026-10-08 以 beta 發布，2026-11-11 轉正式版並更名；查詢可稽核、用量算進方案上限的規則是否沿用，官方文章未再說。
-- **Sheets 細節**：官方文章細節本頁尚未取得，見下方「尚未取得的細節」節的懸置項。
+- **Sheets 與 Whiteboards 細節**：匯入匯出、共編、用量與容量規則見下方「尚未取得的細節」節首條（已查證官方說明中心）。
 
 ## 與 Claude Meetings 的關係
 
@@ -75,7 +75,11 @@ Claude Meetings 是另一條產品線，不列為三件組（Whiteboards／Sheet
 
 ## 尚未取得的細節
 
-- ❓ **待查證**（標 2026-11-15｜查 Claude Sheets、Claude Whiteboards、Claude Meetings｜訊 2026-11-24）｜**Sheets 與 Whiteboards 功能細節**：能否匯入匯出、與 Google Sheets 或 Excel 的關係、即時共編規則、用量是否算進方案額度，均未取得（官方說用量未載）
+- **Sheets 與 Whiteboards 功能細節（官方說明中心，2026-12-05 查證）**：用量（含 Claude 的修改）算進方案上限，兩者皆是；Whiteboards 板面尺寸上限官方未載
+  - [Sheets](https://support.claude.com/en/articles/18324300)：匯入 CSV、Google Sheets、Excel（含貼上）；匯出 .xlsx／CSV（PDF 尚無）；「Send to」轉其他工具
+  - Sheets 協作：Can edit 者與 Claude 同時編輯同一批儲存格；外部人員不能留言；「Anyone with the link」僅已登入者可檢視；單表逾 50 萬儲存格
+  - [Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)：不能從檔案匯入（可加圖片、影片）；匯出 PNG，「Send to」Lucid／Miro／Zoho Vani
+  - Whiteboards 協作：成員即時編輯、可跟隨他人視角；邀請組織外人員須開「Email invitations outside your organization」（Organization settings > Artifacts）
 - Claude Data 即時分享的對象權限與資料量上限：Dashboards 時期說明中心即未載，轉正式版後未見更新
 
 ## 相關實體

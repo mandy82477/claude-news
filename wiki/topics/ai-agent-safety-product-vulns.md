@@ -190,7 +190,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **核心主張（僅標題可用）**：標題稱 Anthropic 更新協同漏洞揭露（coordinated vulnerability disclosure）政策的時間表規定；新舊時限差異、調整方向與影響範圍均未載
 - **性質判斷**：屬官方安全回應聲明／政策異動，非具體漏洞或攻擊事件；回報漏洞給 Anthropic 的資安研究者應留意官方 CVD 政策頁本身已異動
 - **可信度評估**：官方一手來源（Anthropic 官方網域，經 Google News 轉址），僅標題可用，互動 0
-- ❓ **待查證**（標 2026-11-16｜查 coordinated vulnerability disclosure、policy timelines｜複 2026-11-30）｜**新舊時限差異與調整方向**：官方頁面本身已異動，但具體時限數字變化與調整原因均未見報導
+- **新舊時限差異**（查證 2026-12-05，[Anthropic 官方公告](https://www.anthropic.com/news/coordinated-vulnerability-disclosure-timelines)，2026-11-16 發布）：高／嚴重等級揭露窗口 90 天→30 天，其餘 90→45 天；維護者無回應後升級外部協調者 30→15 天；修補後公布完整技術細節 45→30 天。適用 2027-01-01 起通報的漏洞，進行中者沿用舊期限。
+  - 官方給的調整理由：前沿模型找漏洞能力大增，「修補以人類速度進行、獨立重複發現不太可能」兩項假設已不成立
 
 #### IT Brief Asia：資安業者 ArmourCode 推出 hooks 工具，標題稱用來攔阻 Claude Code 風險（2026-11-13 新增）
 
@@ -358,8 +359,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 #### Cursor 市集代管的 Claude Code VS Code 延伸套件 2.1.312／2.1.313 版遭惡意竄改植入 SSH 後門，官方證實最多 5,000 人受影響（2026-10-30 新增，2026-10-31／11-02／11-14／11-17 更新，供應鏈攻擊，多源同報）
 
-- **2026-11-17 跟進（Dark Reading，正式歸因）**：Dark Reading 報導稱 Cursor 已正式將本次事故歸因於第三方資安漏洞；標題未附漏洞細節，是否即為 11-14／15 已證實的遭竊 Fireworks AI 金鑰外洩未見報導，僅標題可用。
-  - ❓ **待查證**（標 2026-11-17｜查 Dark Reading、Fireworks AI｜複 2026-12-01）｜**是否與遭竊金鑰同案**：已掃日報至 2026-11-20 無後續；官方頁面未查證
+- **2026-11-17 跟進（Dark Reading，正式歸因）**：Dark Reading 報導稱 Cursor 已正式將本次事故歸因於第三方資安漏洞；媒體稱（Dark Reading，2026-12-05 查）該第三方即 Fireworks AI 一側遭入侵、金鑰外洩，與 11-14／15 已證實的遭竊金鑰為同案。
+  - **同案判定**（查證 2026-12-05）：媒體稱（[Dark Reading](https://darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach)）Cursor 將事故追溯至 Fireworks AI 一側遭入侵，一把核發給 Fireworks 的金鑰被用來存取 Cursor 資料與憑證，即與 11-14／15 已證實的遭竊 Fireworks AI 金鑰為同案；此為 Cursor 的說法，未見 Fireworks 針對該金鑰的直接聲明
 - **2026-11-14～15 更新（Cursor 證實發布權限來源）**：Cursor 證實攻擊者透過一組遭竊的 Fireworks AI 金鑰取得發布權限，植入惡意版本延伸套件；規模維持最多 5,000 人（BleepingComputer、BigGo Finance、The Hacker News 三源同日報導，僅標題可用）
 - **2026-11-02 更新（媒體跟進，無新事實）**：SecurityWeek、CSO Online 同日跟進報導（均僅標題可用），覆述既有「Cursor 已移除延伸套件、SSH 後門」事實，未見新攻擊鏈或受害數字
 - **2026-10-31 更新（Cursor 擴大公告）**：MIXED、The Next Web 轉述 Cursor 更新後的安全公告：受影響版本由 2.1.313 擴為 2.1.312 與 2.1.313 兩版（Windows、macOS），Cursor 警告「只解除安裝延伸套件可能不夠」，機器上可能仍殘留惡意檔案
@@ -477,7 +478,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **核心主張（僅標題可用）**：報導稱 Anthropic 的 MCP SDK 存在一個可被用來劫持登入狀態（hijack logins）的漏洞；具體攻擊鏈與是否已修補均未見報導
 - **與既有條目的關係**：本頁既有 09-28 Cycode 揭露「Anthropic MCP Python SDK 帳號劫持（account takeover）漏洞」性質相近，是否為同一漏洞的後續報導或獨立新發現，兩則報導均僅標題層級，無法確認
 - **性質判斷**：內容過於簡略，暫不列入母頁「現在還擋不住的攻擊」表，與既有 09-28 條目判斷一致
-- 🔎 **查無官方**（標 2026-10-13｜查 IT Brief UK、hijack logins｜複 2026-11-30）：與 09-28 Cycode 揭露是否為同一漏洞、具體攻擊鏈與修補狀態均未見報導；2026-10-31 搜尋未能定位 IT Brief 原文與 Cycode 關聯，Anthropic 官方無說明
+- **同案判定與細節**（查證 2026-12-05）：媒體稱（[IT Brief UK](https://itbrief.co.uk/story/anthropic-mcp-sdk-flaw-lets-attackers-hijack-logins)，約 10-12）Cycode 揭露 Anthropic MCP Python SDK 的高嚴重度（CVSS 7.5）帳號接管缺陷：影響 1.9.1 至 2.1.1，OAuth 探索請求回 404 時退回舊路徑而略過身分提供者驗證，惡意伺服器可展示真實登入頁卻把憑證送給攻擊者；
+  - 修補版 mcp 2.2.0（2.x）與 1.30.0（1.x）。揭露方同為 Cycode，與 09-28 條目應為同一缺陷（推論）；Anthropic 官方公告本輪未查到
 - **可信度評估**：單一媒體來源，僅標題層級摘要可讀，訊號強度低
 
 #### GitHub Issue #43713：`autoAllowBashIfSandboxed` 在含 shell expansion 等語法的指令上失效，2026-08-19 官方已修（v2.1.139 起）（2026-10-11 新增，產品層安全意涵）
@@ -516,7 +518,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **核心主張**：bypassPermissions 模式或 shell 允許規則下，包在 `bash -c`／`sh -c` 裡的危險 `rm`（如針對根目錄或家目錄）原本會繞過檢查，2.1.288 修正；mixed-news.com 稱 10-03 時 stable 標籤仍指 2.1.285（單一來源；2026-10-17 已追上，見下方查證）
 - **性質判斷**：產品層防護缺口，與「遞迴刪檔」列同屬誤刪風險但機制不同（防護被包裝繞過，而非指令模糊）；已官方修補，故讀者影響限於停在 stable 者。功能面細節見 [[entities/claude-code]]
 - **查證（2026-10-17）**：[官方 Changelog](https://code.claude.com/docs/en/changelog) 確認 2.1.288（2026-10-02）修正此缺口（anthropics/claude-code#96300）；[npm dist-tags](https://registry.npmjs.org/-/package/@anthropic-ai/claude-code/dist-tags) 顯示 stable 已指向 2.1.292（10-06 發布），即 stable 已含修正
-  - 🔎 **查無官方**（標 2026-10-17｜查 stable 追上日期、dist-tags 2.1.292｜複 2026-11-30）｜**stable 標籤追上 2.1.288 修正的確切日期**：官方 Changelog 與 npm dist-tags 僅顯示現況（stable 指向 2.1.292，10-06 發布），未載追上的日期；在野誤刪案例未見報導。
+  - 🔎 **查無官方**（標 2026-10-17｜查 stable 追上日期、dist-tags 2.1.292｜複 2026-12-19）｜**stable 標籤追上 2.1.288 修正的確切日期**：官方 Changelog 與 npm dist-tags 僅顯示現況（stable 指向 2.1.292，10-06 發布），未載追上的日期；在野誤刪案例未見報導。
+    - 2026-12-05 查 npm dist-tags：stable＝2.1.332、latest＝2.1.337，stable 已含修正；追上日期官方仍未載
     - 已掃日報至 2026-10-24 無後續；官方頁面未再查證
   - 2026-10-30 查 npm dist-tags：stable＝2.1.308、latest＝2.1.312，stable 已含修正
   - 2026-11-04 查 npm dist-tags：stable＝2.1.311、latest＝2.1.318，stable 已含修正
@@ -672,7 +675,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 - **揭露來源**：Hacker News Show HN〈I bypassed my Claude Code deny-list 8 ways; only an allow-list held〉，附公開 GitHub repo（[danielhagever/agent-guardrails-kit](https://github.com/danielhagever/agent-guardrails-kit)）；[HN 討論串](https://news.ycombinator.com/item?id=49658005)
 - **核心主張**：作者實測針對 Claude Code 以 deny-list（黑名單）方式設定的權限限制，找出 8 種可繞過手法，只有改用 allow-list（白名單）方式設定才能真正擋住；已列入母頁「現在還擋不住的攻擊」表
-- 🔎 **查無官方**（標 2026-09-11｜查 deny-list、allow-list｜複 2026-11-30）：查證官方說明中心、changelog 與社群管道，均未見 Anthropic 回應或通報收訖確認（查證 2026-09-26；2026-10-31 再查，僅見第三方媒體與部落格，官方仍無說明）
+- 🔎 **查無官方**（標 2026-09-11｜查 deny-list、allow-list｜複 2026-12-19）：查證官方說明中心、changelog 與社群管道，均未見 Anthropic 回應或通報收訖確認（查證 2026-09-26；
+  - 2026-10-31 再查，僅見第三方媒體與部落格，官方仍無說明）（2026-12-05 再查：[官方權限文件](https://code.claude.com/docs/en/permissions)寫 deny 規則優先於 allow，未見對該貼文的回應或收訖確認）
 - **技術細節補充**：作者示例之一為以 `python -c 'os.remove(...)'` 包裝 `rm`，完整繞過逐詞比對式黑名單；其餘手法仍僅見原始貼文與 repo
 
 #### TechCrunch／Startup Fortune：駭客可在不竊取密碼情況下抽乾 Claude 訂閱者用量額度（2026-09-09 新增）
@@ -833,8 +837,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **[📋 新增，僅標題可用] Hackread：惡意 Google 廣告鎖定 Mac 用戶，偽冒 Codex 與 Claude Code 下載頁散布惡意程式**：與既有 05-10 Google 廣告木馬同屬搜尋廣告冒充官方下載頁手法，首見擴及 Mac，詳見「## 技術彙整」
 
 #### 2026-11-17
-- **[🟡 跟進] Dark Reading：Cursor 正式將 Claude Code 延伸套件惡意事故歸因於第三方資安漏洞**：詳見「## 技術彙整」；是否同案的懸置如下
-  - ❓ **待查證**（標 2026-11-17｜查 Dark Reading、Fireworks AI｜複 2026-12-01）｜**是否與 11-14／15 已證實的遭竊 Fireworks AI 金鑰外洩同案**：未見報導，僅標題可用；已掃日報至 2026-11-20 無後續；官方頁面未查證
+- **[🟡 跟進] Dark Reading：Cursor 正式將 Claude Code 延伸套件惡意事故歸因於第三方資安漏洞**：詳見「## 技術彙整」；同案判定如下
+  - **同案判定**（查證 2026-12-05）：媒體稱（[Dark Reading](https://darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach)）Cursor 將事故追溯至 Fireworks AI 一側遭入侵，一把核發給 Fireworks 的金鑰被用來存取 Cursor 資料與憑證，即與 11-14／15 已證實的遭竊 Fireworks AI 金鑰為同案；此為 Cursor 的說法，未見 Fireworks 針對該金鑰的直接聲明
 
 #### 2026-11-12
 - **[📋 新增，僅標題] Help Net Security：被竊的 Claude API 金鑰可把 Claude Code 變成遠端遙控植入程式**：2 個來源同日，機制未載，詳見「## 技術彙整」
