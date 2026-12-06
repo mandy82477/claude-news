@@ -532,11 +532,6 @@
       "pageType": "entity"
     },
     {
-      "id": "ai-agent-safety-prompt-injection",
-      "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
-      "pageType": "topic"
-    },
-    {
       "id": "anthropic-business-risks",
       "name": "Anthropic 風險與商業模式：哪裡會出事、怎麼賺錢",
       "pageType": "topic"
@@ -564,11 +559,6 @@
     {
       "id": "community-multi-agent",
       "name": "社群做法：多 agent 怎麼分工與協調",
-      "pageType": "topic"
-    },
-    {
-      "id": "recursive-self-improvement",
-      "name": "AI 遞歸自我改進與全球暫停呼籲",
       "pageType": "topic"
     },
     {
