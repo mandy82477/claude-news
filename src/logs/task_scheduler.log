@@ -1857,3 +1857,12 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週日 2026/12/06 12:09:30.00] === Pipeline complete (agent) ===
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-06T12:09:30Z] TARGET_DATE=2026-12-06 reason=gather_data_not_ready: src/gathered_archive/2026-12-06.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-04 items=59，非目標日期的新鮮資料；另 news/2026-12-05.md（昨日）亦缺失，此為本日第一班（12 UTC），交由下一班（17:00 UTC）或 GitHub Actions 補齊後接手
 [cloud daily-news-pipeline-cloud STARTED 2026-12-06T17:07:39Z]
+[週日 2026/12/06 17:57:18.61] === Agent pipeline start (2026-12-06) ===
+[週日 2026/12/06 17:57:18.61] WARN: yesterday digest missing (2026-12-05)
+[週日 2026/12/06 17:57:18.61] Aggregator OK (replay: src/gathered_archive/2026-12-06.json)
+[週日 2026/12/06 17:57:18.61] Wiki ingest OK
+[週日 2026/12/06 17:57:18.61] Reader digest OK
+[週日 2026/12/06 17:57:18.61] Building web reader...
+[週日 2026/12/06 17:57:18.61] 測試全綠 - web build 放行
+[週日 2026/12/06 17:57:18.61] Single push done (news + wiki + web)
+[週日 2026/12/06 17:57:18.61] === Pipeline complete (agent) ===
