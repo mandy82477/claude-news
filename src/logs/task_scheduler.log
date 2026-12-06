@@ -1867,3 +1867,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週日 2026/12/06 17:57:18.61] Single push done (news + wiki + web)
 [週日 2026/12/06 17:57:18.61] === Pipeline complete (agent) ===
 [cloud daily-news-pipeline-cloud STARTED 2026-12-06T22:07:42Z]
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-06T22:08:52Z] TARGET_DATE=2026-12-06 reason=digest_already_exists: news/2026-12-06.md 已由本日較早班次（17:00 UTC）完成全流程（digest+wiki+web，單一 push 已完成，見 commit 1dec5b4），非 backfill 模式，Step 0b 冪等閘中止，本班（22:00 UTC）不重跑；news/2026-12-05.md（昨日）仍缺失，WARN 已於 17:07 班次記錄，本班不重複本機承接
