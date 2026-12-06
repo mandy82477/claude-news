@@ -3,19 +3,19 @@ page: "topics/claude-code-experimental"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-05"
-last_news_update: "2026-12-04"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 update_freq: "每日（有新版本才有新料；Claude Code 近期約一天一版）"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 31
-attribution_count: 52
-attribution_last: "2026-12-04"
+attribution_count: 53
+attribution_last: "2026-12-06"
 top_source: "build-flags"
 pending_count: 0
 pending_overdue: 0
@@ -32,23 +32,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **更新頻率：** 每日（有新版本才有新料；Claude Code 近期約一天一版）
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-12-04
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 **蒐集邊界：** 每個新版本出貨後，比對程式本體裡新增與消失的 `CLAUDE_CODE_*` 旗標名稱（每版一次）。只看得到名字，看不到行為；逾時、識別碼一類的設定旗標不列。官方態度靠 issue、文件、changelog 的既有監看；社群反應靠本站已抓進來的 HN、Reddit、issue 摘要對名字。名字本身不是承諾。
 
 > **本頁是什麼**（快照 2026-09-16）
 > 出貨的 Claude Code 程式本體裡先出現、還沒有任何公告的功能旗標。旗標在這裡分四階：出現在 build、有人談論、官方承認、已出貨或已移除。**每往上一階都要證據連結**，沒證據就停在第一階，讀者一看就知道那只是名字。起因：`CLAUDE_CODE_ENABLE_FUNCTION_HOOKS` 在 09-04 的 build 就有了，官方 09-09 才在 issue 承諾出貨並更名 Claude Mods，changelog 到 09-14 仍未提——build 是實驗功能最早露臉的地方，changelog 是最晚的。
 
-> **最新動態**（2026-12-04）
-> 2.1.336（自 2.1.335 起）新增 15 個候選旗標，原料僅列出 14 個名稱：10 個第一階＋2 個代號旗標（`JOYFUL_DOVE`、`MARL_SORREL`）；另 2 個（`MARL_SORREL_UNTIL`、`OWNER_TYPING_WAKE_AT`）屬逾時／時間戳類設定旗標，條目誤列、依蒐集邊界不入表。對帳僅命中來源條目自身，暫不升第二階。
+> **最新動態**（2026-12-06）
+> 2.1.337（自 2.1.336 起）新增 11 個第一階候選旗標；消失 3 個 artifact 預覽旗標，`ARTIFACT_PREVIEW_EMULATOR` 列 4 階、另 2 個首見早於追蹤範圍。僅命中來源自身，暫不升二階。
 
 ---
 
 ## 摘要
 
+- **2.1.337（12-06）新增 11 個第一階候選旗標**（名單見追蹤表），無代號旗標；消失 3 個 artifact 旗標：`ARTIFACT_PREVIEW_EMULATOR` 列 4 階，另 2 個首見早於追蹤範圍、未單獨列表；僅命中來源自身，暫不升二階。
 - **2.1.336（12-03，自 2.1.335 起）新增 15 個候選旗標，原料僅列出 14 個名稱**：10 個第一階＋2 個代號旗標；另 2 個設定類（逾時／時間戳）條目誤列不入表；對帳僅命中來源條目自身，暫不升第二階。
-- **2.1.335（12-03，自 2.1.334 起）新增 3 個候選旗標**（名單見追蹤表），皆第一階、無代號旗標；消失的 `CLAUDE_CODE_PROJECT_DOC_LOOK_TIMEOUT_MS` 屬逾時類設定旗標，依蒐集邊界過濾不入表；對帳僅命中來源條目自身，暫不升第二階。
-- **追蹤表現況**：323 個旗標在第一階（只有名字）、5 個在第三階（官方承認，如 `DISABLE_SHIP` 對上 Claude Ship）、17 個在第四階。
+- **追蹤表現況**：333 個旗標在第一階（只有名字）、5 個在第三階（官方承認，如 `DISABLE_SHIP` 對上 Claude Ship）、18 個在第四階。
 - **第四階已出貨**：`ENABLE_FUNCTION_HOOKS`（v2.1.287，產品名 [[entities/claude-mods|Claude Mods]]）、`DISABLE_WEB_FETCH`（v2.1.285）、`DISABLE_STRUCTURED_OUTPUTS`（v2.1.288）；其餘為旗標從 build 消失。每版逐筆異動見「時序」。
 - 第一階的「官方態度」「社群反應」兩欄空白代表本站來源裡還沒有證據，不代表沒有。
 
@@ -65,6 +65,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 旗標 | 首見 | 階 | 官方態度（證據） | 社群反應（證據） | 最後動靜 |
 |---|---|---|---|---|---|
+| `CLAUDE_CODE_COWORK_GUEST_WRITES_CONFIG` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_COWORK_MARKS_DISPATCH_SENDS` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_DISABLE_BOOT_IDLE_REPORT` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_DISABLE_STREAM_DAMAGE_CHECK` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_ENDPOINT_SERVES_WEB_SEARCH` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_RESUME_FILES_KEPT` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
+| `CLAUDE_CODE_STARTER_SAVES_NOTHING` | 2.1.337（12-06） | 1 | — | — | 2.1.337 仍在（比對日 12-06） |
 | `CLAUDE_CODE_COWORK_SAVE_CARDS` | 2.1.336（12-03） | 1 | — | — | 2.1.336 仍在（比對日 12-03） |
 | `CLAUDE_CODE_EVAL_AWAIT_SETTINGS` | 2.1.336（12-03） | 1 | — | — | 2.1.336 仍在（比對日 12-03） |
 | `CLAUDE_CODE_FLAG_SURFACE` | 2.1.336（12-03） | 1 | — | — | 2.1.336 仍在（比對日 12-03） |
@@ -300,7 +311,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | `CLAUDE_CODE_SUBAGENT_CONFIG_WARNING` | 2.1.295（10-09） | 1 | — | — | 2.1.295 仍在（比對日 10-09） |
 | `CLAUDE_CODE_WEBSEARCH_CITATIONS` | 2.1.295（10-09） | 1 | — | — | 2.1.295 仍在（比對日 10-09） |
 | `CLAUDE_CODE_DESKTOP_SKILL_SWITCHES` | 2.1.294（10-08） | 1 | — | — | 2.1.294 仍在（比對日 10-08） |
-| `CLAUDE_CODE_ARTIFACT_PREVIEW_EMULATOR` | 2.1.292（10-07） | 1 | — | — | 2.1.292 仍在（比對日 10-07） |
+| `CLAUDE_CODE_ARTIFACT_PREVIEW_EMULATOR` | 2.1.292（10-07） | 4 | — | — | 2.1.337（12-06）消失（來源條目消失清單） |
 | `CLAUDE_CODE_ARTIFACT_VERSIONS` | 2.1.292（10-07） | 1 | — | — | 2.1.292 仍在（比對日 10-07） |
 | `CLAUDE_CODE_HOST_SKILL_CATALOG` | 2.1.292（10-07） | 1 | — | — | 2.1.292 仍在（比對日 10-07） |
 | `CLAUDE_CODE_MANAGED_CONFIG_PREFETCH` | 2.1.292（10-07） | 1 | — | — | 2.1.292 仍在（比對日 10-07） |
@@ -475,6 +486,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - `CLAUDE_CODE_RETIRE_UNANSWERED_PARKED_PERMISSION`（2.1.274–2.1.276 之間，首見版本早於本頁基線，未曾單獨列於追蹤表）
 - `CLAUDE_CODE_ADOPT_UNDERIVABLE_PARKED_PERMISSION`（2.1.306–2.1.308 之間消失，首見版本早於本頁追蹤範圍，未曾單獨列於追蹤表）
 - `CLAUDE_CODE_SPARE_KEEPS_BOOT_SESSION_ID`（2.1.326–2.1.327 之間消失，首見版本早於本頁追蹤範圍，未曾單獨列於追蹤表）
+- `CLAUDE_CODE_ARTIFACT_PREVIEW`（2.1.336–2.1.337 之間消失，首見版本早於本頁追蹤範圍，未曾單獨列於追蹤表）
+- `CLAUDE_CODE_ARTIFACT_ROOM`（2.1.336–2.1.337 之間消失，首見版本早於本頁追蹤範圍，未曾單獨列於追蹤表）
 
 ## 靜默表
 
@@ -491,6 +504,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |---|---|
+| 2026-12-06 | 2.1.337 新增 11 個第一階候選旗標（名單見追蹤表）；消失 3 個 artifact 旗標，`ARTIFACT_PREVIEW_EMULATOR` 列 4 階、另 2 個首見早於範圍；僅命中來源自身，暫不升二階 |
 | 2026-12-04 | 2.1.336 新增 15 候選旗標，14 個已知名稱：10 第一階＋2 代號旗標；2 設定類條目誤列不入表；對帳僅命中來源條目自身，暫不升第二階 |
 | 2026-12-03 | 2.1.335 新增 3 個第一階候選旗標（名單見追蹤表），無代號旗標；消失 1 個（`PROJECT_DOC_LOOK_TIMEOUT_MS`，逾時類設定旗標，依蒐集邊界過濾不入表）；對帳僅命中來源條目自身，暫不升第二階 |
 | 2026-12-01 | 2.1.334 新增 8 個第一階候選旗標（名單見追蹤表），無代號旗標；本輪無消失旗標；對帳僅命中來源條目自身，暫不升第二階 |

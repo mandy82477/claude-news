@@ -3,14 +3,14 @@ page: "topics/recursive-self-improvement"
 kind: "topic"
 status: "ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-02"
-last_news_update: "2026-12-02"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: null
 children: "['topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 38
 attribution_count: 82
 attribution_last: "2026-11-27"
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 
-> **Amodei「速限」構想首見具體機制：60–90 天等待期**（2026-12-03）
-> 公司端見 [[topics/rsi-company-disclosures]]；外界端（Dwarkesh Patel 補上速限構想的具體時間窗與機制、Suleyman 升級批評、前員工匿名批評）見 [[topics/rsi-warnings-reactions]]。
+> **外界延燒 Anthropic 信任赤字：LessWrong 長文衝上 HN 369 分**（2026-12-06）
+> 公司端見 [[topics/rsi-company-disclosures]]；外界端（LessWrong 質疑 Anthropic 近期作為是否偏離安全理念，延續 Amodei「速限」構想等既有批評系列）見 [[topics/rsi-warnings-reactions]]。
 ---
 
 ## 摘要

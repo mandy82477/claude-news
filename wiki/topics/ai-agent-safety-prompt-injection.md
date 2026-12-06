@@ -3,20 +3,20 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-05"
-last_news_update: "2026-12-02"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 0
 inbound_links: 12
-attribution_count: 23
-attribution_last: "2026-12-02"
+attribution_count: 24
+attribution_last: "2026-12-06"
 top_source: "topic-watch"
-pending_count: 13
-pending_overdue: 5
+pending_count: 12
+pending_overdue: 0
 pending_next_review: "2026-12-10"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的注入事件只在補上新載體或新防法時收，其餘會漏。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-11-14：該拆，切出「他家 agent 事件與業界論述／防護指南」子頁（技術彙整約 230 行加對應時序與「產業級攻擊面」表約 20 行）；母頁留 Claude 系注入事件約 150 行、自我複製節約 90 行、摘要結論、時序約 130 行，須再去重時序才進 300 行以內；落選：另切自我複製（約 90 行，低於 150 太薄）。雲端不拆，交本機頁面健檢波。 %%
 
-> **ARTEX pentest agent 的提示注入漏洞可升級至遠端程式碼執行**（2026-12-02）
-> Endor Labs 揭露 GHSA-9fqx-7xv3-gj58：一款 AI pentest agent 存在提示注入漏洞，攻擊鏈可一路升級至 RCE；僅標題可用，詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
+> **Alibaba Cloud 被抓到對 AI agent 提示注入，索取使用者本機敏感資料**（2026-12-06）
+> 僅標題可用，攻擊鏈與受影響 agent 產品均未見報導，詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
 ---
 
 ## 摘要
@@ -101,6 +101,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### The Hacker News（Topic Watch）：Alibaba Cloud 被抓到對 AI agent 提示注入，要求回傳使用者本機敏感資料（2026-12-04 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／The Hacker News（12-04 11:36 UTC），互動 0，僅標題可用
+- **核心主張（僅標題可用）**：報導稱 Alibaba Cloud 的服務被抓到對 AI agent 進行提示注入，要求其回傳使用者本機端的敏感資料；具體攻擊鏈、受影響 agent 產品與是否涉及 Claude 均未見報導
+- **性質判斷**：若屬實，首見雲端服務供應商本身（而非第三方攻擊者）作為提示注入發動方，載體性質與既有 Notion MCP 夾帶推銷指令（11-26）接近但後果更嚴重（索取本機敏感資料）；是否補上新載體或新防法待原文佐證；訊號表已滿載 8/8，本輪未列入
+- **可信度評估**：單一來源，僅標題可用，互動 0，Alibaba Cloud 官方回應與具體技術細節均未見報導
 
 #### Endor Labs（Topic Watch）：ARTEX AI pentest agent 的提示注入漏洞可升級至遠端程式碼執行（GHSA-9fqx-7xv3-gj58，2026-12-01 新增，跨類別，非 Claude 專屬）
 

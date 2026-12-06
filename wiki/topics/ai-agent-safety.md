@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-04"
-last_news_update: "2026-12-04"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
-days_since_news_subtree: 1
-inbound_links: 138
-attribution_count: 314
-attribution_last: "2026-12-04"
+days_since_news_subtree: 0
+inbound_links: 139
+attribution_count: 315
+attribution_last: "2026-12-06"
 top_source: "google-news"
-pending_count: 4
+pending_count: 1
 pending_overdue: 0
 pending_next_review: "2026-12-12"
 pending_signalled: 1
@@ -28,15 +28,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-04
-**最後新聞更新：** 2026-12-04
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-04）
-> - **未歸類**：IEEE Spectrum 投書稱去年披露的 Claude 越獄手法至今未修補，HN 89 分，具體手法未見於可讀摘要。
-> - **產品漏洞**：Google GTIG 揭露全自動化漏洞利用鏈，一環涉及 Claude Code 後門問題，見 [[topics/ai-agent-safety-product-vulns]]。
-> - **網攻能力**：Claude 五行程式碼繞過 Rust 編譯器防護，178 個同類缺陷未修補，見 [[topics/ai-agent-safety-cyber]]。
+> **最新動態**（2026-12-06）
+> - **網攻能力／防護**：Anthropic 與 OpenAI 聯合聲明證實各自發現加密數學弱點，已報美國政府，2027 年中前完成升級，見 [[topics/ai-agent-safety-cyber]]。
+> - **提示注入**：Alibaba Cloud 被抓到對 AI agent 提示注入，索取使用者本機敏感資料（僅標題可用），見 [[topics/ai-agent-safety-prompt-injection]]。
+> - **未歸類**：新增一則 AI agent prompt 回歸測試套件方法論文章，待週更分派。
 ---
 
 ## 摘要
@@ -53,9 +53,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-02 |
+| [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-06 |
 | [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-04 |
-| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-04 |
+| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-06 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 
 %% 判不出歸哪一頁的事件先放本頁「技術彙整」的「未歸類」，週更時分派（規則見 safety-policy/pages.md 第 0 條） %%
@@ -156,7 +156,12 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 
 %% 2026-12-05 分派（3 則全清）：IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）→ [[topics/ai-agent-safety-cyber]]（前者屬模型層防護被繞過的濫用能力線，後者屬官方非資安的安全政策表態，皆合四問第②條）；Gray Swan 作弊測試（12-02）→ [[topics/ai-eval-boundary-incidents]]（評測中的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍）。三則的待查證標記隨條目搬到新家，複查日不動 %%
 
-本節目前無待分派條目。
+#### Startup Fortune（Topic Watch）：為 AI agent 的 prompt 變更建立回歸測試套件（2026-12-06 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Startup Fortune（12-05 09:35 UTC），互動 0，僅標題可用
+- **核心主張（僅標題可用）**：文章介紹如何為 AI agent 的 prompt 變更建立回歸測試套件，避免改一個 prompt 牽動其他行為卻沒人發現；具體測試方法與是否涵蓋 Claude Code 均未見報導
+- **答不出四問**：非評測越界、非外部內容注入、非具體 Claude Code／MCP 產品漏洞、非模型網攻能力或防守方放行——屬 agent 工程方法論，暫列未歸類，待週更分派
+- **可信度評估**：單一來源，僅標題可用，互動 0
 
 ### 外界怎麼質疑它的安全主張
 

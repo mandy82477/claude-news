@@ -3,14 +3,14 @@ page: "topics/community-tech-patterns"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-05"
-last_news_update: "2026-11-29"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 6
+days_since_news: 0
 parent: null
 children: "['topics/community-cost', 'topics/community-guardrails', 'topics/community-integrations', 'topics/community-interfaces', 'topics/community-memory', 'topics/community-multi-agent', 'topics/community-skills', 'topics/community-tech-patterns-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 53
 attribution_count: 273
 attribution_last: "2026-11-29"
@@ -29,12 +29,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 
-> **Skills 設計同日添三款垂直合輯；創意工具添 Claude Motion 開源替代**（2026-12-04）
-> - **Skills 設計**：BeautifulRust（Rust 慣用寫法）、claudeblattman（非技術專業人士入門）、fluent（語言學習）三款垂直合輯，見 [[topics/community-skills#2026-12]]。
-> - **創意工具 Agent 整合**：Orkas-VideoStudio 剪輯＋動態圖＋配音字幕，定位 Claude Motion 開源替代，見 [[topics/community-creative-tools#2026-12]]。
+> **未歸類添微軟 FreeHand、GitVolt 2.0 Opus 5.5 重寫案例與 LaTeX 編輯器 papilot**（2026-12-06）
+> - microsoft/FreeHand：極簡 harness（200 字提示＋單一 bash 工具），號稱評測贏過 Claude Code 等同類工具，2,903 星。
+> - GitVolt 2.0：開發者幾乎全程用 Opus 5.5 重寫 Git GUI 工具，架構改用 GPUI。
+> - PapilotAI/papilot：AI LaTeX 編輯器，相容 Claude Code、Codex、Cursor、Copilot，500 星。
 
 ---
 
@@ -143,6 +144,33 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 每一則做法的原始證據依類別住在八個子頁（見上方「每一類做法住哪一頁」）。這裡只留還分不出類的新做法，以及早期月份的總結。
 
 ### 未歸類
+
+#### microsoft/FreeHand：微軟推出極簡 agent harness，約 200 字提示＋一個 bash 工具＋模型自編輯 context，號稱評測贏過 Claude Code 等同類工具（2026-12-06）
+
+- **主線：** —
+- **核心模式：** 微軟發布的 agent harness 把設計決策盡量交還給模型本身：僅用約 200 字提示、一個 bash 工具，context 由模型自己編輯，並附成本／時間／context 監看儀表；號稱在多款前沿模型測試中分數高於 Codex、Claude Code、Gemini CLI、OpenCode 等同類工具，GitHub Search 2,903 星。
+- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是「刪減提示與工具清單、把判斷權交還模型」的極簡 agent harness 設計取向，與既有確定性框架（強調結構化流程）方向相反，先放未歸類，週更時再判是否另開類別；單一通用 harness，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 2,903★；評測方法、題目集與各工具實際分數差距僅摘要層級可讀，未見完整報告（細節未載）；拿 Claude Code 作對照組但未附第三方覆核。
+- **來源：** GitHub Search；[GitHub](https://github.com/microsoft/FreeHand)
+- **成熟度：** ⏳ 新興（本庫首次收錄，官方大廠發布但評測方法與數據未全載，無第三方覆核）
+
+#### PapilotAI/papilot：AI LaTeX 編輯器，支援 Claude Code、Codex、Cursor、Copilot 等多款 agent，可在 PDF 上註解並與 Overleaf 即時同步（2026-12-06）
+
+- **主線：** —
+- **核心模式：** AI LaTeX 編輯器，可在 PDF 上直接註解、比對排版後的差異，並與 Overleaf 即時同步；同時相容 Claude Code、Codex、Cursor、Copilot 等多款 coding agent，GitHub Search 500 星。
+- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是把 agent 整合進學術寫作／排版工具鏈的具體應用，與既有創意工具 Agent 整合（影片、3D、遊戲引擎、音效）取向不完全對應，先放未歸類，週更時再判是否併入既有頁或另開類別；主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；多款 agent 的實際相容程度與具體整合方式未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/PapilotAI/papilot)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### Show HN: GitVolt 2.0——幾乎全程用 Opus 5.5 重寫的 GitKraken 替代品，架構由 Tauri+CEF 換成 GPUI（2026-12-05）
+
+- **主線：** —
+- **核心模式：** 開發者把自製 Git GUI 工具 GitVolt 2.0 幾乎全程交給 Opus 5.5 重寫，架構從 Tauri+CEF 換成 GPUI 以換取效能；release notes 附具體效能數字。
+- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是單人用 Claude（Opus 5.5）大規模重寫既有專案架構的具體案例，不是既有 agent 協作或工具整合技巧，先放未歸類，週更時再判；單次個人專案重寫，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Hacker News 17 分，具名開發者自述；release notes 附效能數字可查，但「幾乎全程」的實際人工介入比例未見量化（細節未載）。
+- **來源：** Hacker News；[原文](https://gitvolt.com/)、[release notes](https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單次個人專案重寫，僅作者自述可用，無第三方複現）
 
 #### Andrej Karpathy 用 Claude Code 跑 31 份美國聯邦資料集，拼出「文明尺度」美國地圖（2026-11-29）
 

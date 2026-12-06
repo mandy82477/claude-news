@@ -4,20 +4,20 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-05"
-last_news_update: "2026-12-04"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 205
-attribution_count: 183
-attribution_last: "2026-12-02"
+attribution_count: 184
+attribution_last: "2026-12-06"
 top_source: "google-news"
 pending_count: 3
-pending_overdue: 2
+pending_overdue: 0
 pending_next_review: "2026-12-12"
 pending_signalled: 0
 staleness_exempt: null
@@ -32,13 +32,14 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-12-04
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-04）
+> **最新計費政策異動**（2026-12-06）
 > - **Amazon Bedrock 上的 Claude Managed Agents 改由 AWS 依 session 計費，本頁 Managed Agents 定價規則不適用於 Bedrock**（官方定價文件新增說明，12-02）
 > - 升級方案付款 bug（Issue #55982）留言數增至 82、延燒近 4 個月仍無官方回應，詳見 [[entities/pricing-incidents]]；最近三個月改了什麼見 [[entities/pricing-history#最近三個月變了什麼]]。
+> - 使用者閒置時間（「咖啡休息」）是否推高 API 帳單，官方具體機制未載（The New Stack，待查證）
 
 ## 現況
 
@@ -168,6 +169,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | 是否新增訂閱留存優惠應對競品追近 | 單一來源（Startup Fortune，2026-10-15）稱官方「現在付費留住訂閱者」，具體機制、金額與適用方案均未見，僅標題可用 | 官方公告或第二來源佐證 |
 | 拒答計費的類別清單 | 官方已載現行三類，但稱可能隨誤判率調整 | 下次官方文件改版 |
 | Claude Code Code Review GA 附帶 $50,000 美元點數方案 | 媒體稱 Code Review 2026-10-15 轉 GA 附帶 $50,000 點數方案；2026-10-16 查證官方 code-review／code-review-costs 頁僅載計費機制，均未提及此點數方案 | 官方點數方案細節公告 |
+| 使用者閒置時間（「咖啡休息」）是否推高 API 帳單 | ❓ **待查證**（標 2026-12-06｜查 coffee break、Anthropic explains）｜The New Stack 稱 Anthropic 解釋原因，機制未載，僅標題可用（2 來源） | 官方文件或完整報導解釋機制 |
 
 **Code Review 實際怎麼計費**：官方費用頁只給估算與封頂方法、沒有單次價格，整理見 [[topics/enterprise-cost-management#LLM code review 一次多少錢：官方給的是估法，不是單價]]。
 

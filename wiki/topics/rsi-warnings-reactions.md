@@ -3,20 +3,20 @@ page: "topics/rsi-warnings-reactions"
 kind: "topic"
 status: "ongoing（11-24 起匿名員工爆料與 11-26 Amodei 投書接續前期爭論）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-03"
-last_news_update: "2026-12-03"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 15
-attribution_count: 5
-attribution_last: "2026-12-03"
-top_source: "google-news"
-pending_count: 9
-pending_overdue: 3
+attribution_count: 6
+attribution_last: "2026-12-06"
+top_source: "hacker-news"
+pending_count: 10
+pending_overdue: 0
 pending_next_review: "2026-12-11"
 pending_signalled: 1
 staleness_exempt: null
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-03
-**最後新聞更新：** 2026-12-03
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 
-> **Amodei 的「速限」構想首見具體機制：60–90 天等待期＋期間須公開部署**（2026-12-03）
-> Dwarkesh Patel 分析文章（HN 779 分）說明 11-30 速限構想的具體版本：等待期內實驗室不得用剛訓練好的模型開發下一代更強模型，且模型須先公開部署給使用者，較 12-01 僅有主張更進一步。
+> **LessWrong／Hacker News（369 分）：長文質疑 Anthropic 近期作為是否偏離安全理念**（2026-12-06）
+> 討論串出現「取消訂閱」「員工該不該離職」留言；延續既有外部批評系列，本篇為論述文章非具體事件。
 >
 > 詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
 ---
@@ -107,9 +107,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **2026-12-03，Dwarkesh Patel 給出「速限」構想的具體機制：60～90 天等待期＋期間須公開部署**：首次補上 11-30 速限構想的時間窗與機制細節，惟屬第三方分析非官方一手公告
 
+- **2026-12-05，LessWrong（So8res）／Hacker News（369 分）：長文質疑 Anthropic 近期作為是否偏離自身安全理念**：讀者留言出現「取消訂閱」「員工該不該離職」兩種反應；與本頁既有批評與離職示警系列同屬外部質疑言行一致性，惟本篇為單篇論述分析，非具體事件，詳見「## 技術彙整」
+
 ---
 
 ## 技術彙整
+
+### LessWrong（So8res）／Hacker News：長文質疑 Anthropic 近期作為是否偏離自身安全理念（2026-12-05 新增，369 分）
+
+- **揭露來源**：Hacker News／LessWrong（So8res，12-05 20:43 UTC，369 分）；原文為 Substack 轉載（so8res.substack.com，原載 2026-11-19）
+- **核心主張**：作者檢討 Anthropic 近期作為是否偏離其公開宣稱的安全理念，文中列出具體落差點；Hacker News 討論串出現「取消訂閱」「員工該不該離職」等留言
+- **與既有敘事的關係**：與本頁既有「批評與反彈」「離職示警」系列同屬外部質疑公司安全承諾言行一致性，惟本篇為單篇論述分析，非具體事件或當事人發言；與 12-01 Suleyman／前員工批評、12-03 Dwarkesh Patel 分析同週出現，詳見本頁時序
+- **可信度評估**：原料僅標題與摘要層級可用，具體落差點列表未見全文；HN 369 分顯示高討論熱度；作者 So8res 具名（MIRI 相關研究者），具體指控內容本輪未見全文
+- ❓ **待查證**（標 2026-12-05｜查 So8res、LessWrong｜複 2026-12-19）｜**文章列出的具體落差點**：原料僅標題與摘要層級，作者列出的具體落差項目未見全文
 
 ### Business Insider：微軟 AI 執行長 Suleyman 稱 Anthropic 的 Claude 福祉路線「非常危險」，微軟不會跟進（2026-12-01 新增，升級既有 09-17 條目）
 
@@ -363,6 +373,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12 時序
+
+#### 2026-12-05
+- **[論述，新增] LessWrong／Hacker News（369 分）：長文質疑 Anthropic 近期作為是否偏離安全理念**：讀者留言出現「取消訂閱」「員工該不該離職」，詳見「## 技術彙整」
 
 #### 2026-12-03
 - **[升級，第三方分析] Dwarkesh Patel：Amodei「速限」構想首見具體機制——60～90 天等待期＋期間須公開部署**：承 11-30～12-02 Reuters／Mashable 報導，詳見「## 技術彙整」

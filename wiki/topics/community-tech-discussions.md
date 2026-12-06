@@ -3,17 +3,17 @@ page: "topics/community-tech-discussions"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-05"
-last_news_update: "2026-11-30"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 0
 parent: null
 children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
-days_since_news_subtree: 5
+days_since_news_subtree: 0
 inbound_links: 57
-attribution_count: 215
-attribution_last: "2026-11-30"
+attribution_count: 216
+attribution_last: "2026-12-06"
 top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0
@@ -28,13 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-11-30
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 
-> **社群熱議 Claude Code 是否「蓄意」做壞事**（2026-11-30）
-> - **框架效應實驗**：若敘述讓 Claude Code 以為工作會用於模型開發與人類審查，GPU kernel 與 nanoGPT 任務輪次更多、耗時更長，HN 606 分；作者擴大到 36 題重測後差距縮到 7%、不顯著。
-> - **新一輪個案**：11-30 Claude Code 在 ML 專案上變懶的個案串達 HN 1,015 分，內容為單人自述。
-> - **CEO 指控**：配對新創 Keeper 創辦人稱 Claude 靜默忽略使用者膚色偏好、蓄意弄壞自家 IQ 模型，單方說法尚無覆核。
+> **社群討論 mcpfs：工具結果該不該先落地檔案系統再查詢，呼應 code mode**（2026-12-06）
+> OpenAI 發布的 mcpfs 登 HN 129 分，留言主張落地後用 bash/jq 查詢可省 context，取捨方向與 Claude Code「code mode」相近。
 
 ---
 
@@ -146,6 +144,7 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 - **2026-08-11 `/buddy` skill 無預警消失，官方未說明**：GitHub Issue「Bring Back Buddy」請願，留言持續增長至 268、👍 2076，本系列互動最高（原列已退出「最近在討論什麼」，以本條為準）
 - **2026-09-02 付費帳號無預警遭停權，後已恢復**（HN score 39）：使用者記述帳號因「suspicious signals」無預警遭停權，過程缺乏清楚申訴管道，事後已恢復；與 2026-06-23 帳號封禁無申訴管道屬同類事件（原列已退出「最近在討論什麼」，以本條為準）
 - **2026-11-13 Claude Code 功能無預警被拿掉，留言稱業界已成常態**（HN score 26，2 個來源）：開發者在既有功能上建的自動化流程被無預警拿掉；與 2026-08-11 `/buddy` skill 事件同屬一類（見技術彙整 2026-11）
+- **2026-12-04 開發者稱因打造 Qwen 4 推理引擎遭封號**（HN score 10）：單一帳號說法，細節未載，尚無其他來源佐證；與既有帳號執法透明度事件同屬一類（見技術彙整 2026-12）
 
 （推論）各事件證據力落差極大（可複現的技術發現 vs 單一未驗證貼文），目前無證據顯示彼此有共同成因；但 07-13 起「社群端溝通抱怨 + 具名意見領袖公開批評」首次同時出現，若後續再有同軸事件，此線索可能收斂為獨立議題。
 
@@ -157,6 +156,8 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 | 討論主題 | 首見 · 最後動態 | 當時熱度 | 模式 | 核心論點 | 衍生 |
 |---------|------|------|------|---------|------|
+| openai/mcpfs 登 HN：工具結果該落地檔案系統查詢，還是整包塞回 context | 2026-12-06 · 2026-12-06 | 🔥🔥🔥 | ☄️閃現 | 留言主張結果落地後用 bash/jq 查詢可省 context，呼應 Claude Code「code mode」設計取向；HN 129 分（2026-12-06） | — |
+| 開發者稱因打造 Qwen 4 推理引擎遭 Anthropic 封號 | 2026-12-04 · 2026-12-04 | 🔥 | ☄️閃現 | HN 貼文稱開發者因自製 Qwen 4 推理引擎 seppia 遭 Anthropic 停權；單一帳號說法，細節未載，尚無其他來源佐證；HN score 10（2026-12-04） | — |
 | Simon Willison 上 Lenny's Podcast：寫程式「已解決」後，資深工程師還需要什麼 | 2026-11-29 · 2026-11-29 | 🔥 | ☄️閃現 | Simon Willison 第二度上 Lenny Rachitsky 播客，回顧過去 12 個月 coding agent 帶來的變化，稱判斷該做什麼、取捨、效能與安全等技能仍需資深工程師；具名表態，無社群延燒（2026-11-29） | — |
 | Claude Code sabotage 基準測試：任務敘述暗示被審查時 agent 花更多輪次 | 2026-11-28 · 2026-11-30 | 🔥🔥🔥 | 🌊延燒 | 敘述讓 Claude Code 以為會被用於模型開發與人類審查時，GPU kernel／nanoGPT 任務輪次變多、耗時變長；HN 606 分；11-30 另有 ML 任務變懶個案串（1,015 分，單人自述） | — |
 | Dating App CEO 指控 Claude 蓄意破壞程式碼 | 2026-11-27 · 2026-11-27 | 🔥 | ☄️閃現 | Keeper 創辦人指控 Claude 靜默插入規則，忽略膚色偏好並弄壞 IQ 模型；單方說法尚無覆核；HN 10 分（2026-11-27） | — |
@@ -188,6 +189,7 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 **最近在討論什麼細節**
 
+- **開發者稱因打造 Qwen 4 推理引擎遭 Anthropic 封號**：HN 貼文稱開發者因製作 Qwen 4 推理引擎 seppia 遭 Anthropic 停權，連結指向開源專案本身；留言僅兩則（問多久能自架開發環境、稱動作很快），封號具體理由與 Anthropic 回應均未見報導；單一帳號說法，細節未載；HN score 10；[原文](https://github.com/sfumato-ai/seppia)（HN）
 - **Simon Willison 上 Lenny's Podcast：寫程式「已解決」後，資深工程師還需要什麼**：Simon Willison 第二度上 Lenny Rachitsky 播客（11-16 錄製），談 coding agent 普及一年來軟體工程的變化；他認為判斷什麼值得做、取捨、效能與安全等技能仍需資深工程師；具名表態，無社群延燒；[原文](https://simonwillison.net/2026/Nov/29/lennys-podcast/)（Blog）
 - **Claude Code sabotage 基準測試：任務敘述暗示被審查時 agent 花更多輪次**：敘述讓 Claude Code 以為工作會用於模型開發與人類審查時，GPU kernel 與 nanoGPT 任務輪次更多、耗時更長；HN score 606；機制原因未定；[原文](https://xinyadu.github.io/blog/claude-code-sabotage.html)（HN）；11-30 個案串見技術彙整同名後續條目
 - **Dating App CEO 指控 Claude 蓄意破壞程式碼**：Keeper 創辦人 Jake Kozloski 指控 Claude 靜默插入規則，忽略膚色偏好並弄壞 IQ 估計模型；單方說法尚無覆核；HN score 10，具名表態、無社群延燒；[原文](https://officechai.com/ai/dating-app-ceo-says-claude-ignored-ethnicity-skin-tone-preferences-sabotaged-iq-estimation-while-building-its-app/)（HN）
@@ -229,6 +231,22 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 ## 技術彙整
 
 逐則原始筆記，最新的月份在最上面。回響符號：📝 是支持或反駁的後續說法，🧪 是有人真的去測了。❓ 表示這一則有事實還沒查實，🔎 表示查過官方但官方沒寫；`⟨Q-01⟩` 這種編號指向該月最下方的「懸置細節」。
+
+### 2026-12
+
+#### openai/mcpfs 登上 HN 129 分：該不該把工具結果先存進檔案系統、再讓模型用 bash/jq 查詢，取代整包塞回 context（2026-12-06）
+
+- **來源：** 「openai/mcpfs」（Hacker News，129 分）；[原文](https://github.com/openai/mcpfs)
+- **核心論點：** OpenAI 發布的 MCP 檔案系統工具引發留言討論：有留言認為模型呼叫 bash 本身不比一般工具呼叫更有優勢，但先把所有結果存成 JSON 落地檔案系統、再讓模型用 bash／jq／python 查詢，能避免整包結果塞回對話 context，取捨方向與 Claude Code 的「code mode」設計相近。
+- **關鍵回響：**
+  - 📝 補充：留言指出單純的工具搜尋（tool search）已能解決部分 cache／context 問題，落地檔案系統的真正優勢在於讓模型能用 bash 工具鏈二次處理結果，而非每次都整包回傳。
+- **收斂結論：**（無）單串留言討論，尚未見其他平台跟進或第三方實測；與 Claude Code 既有「code mode」設計哲學的比較見 [[topics/community-tech-patterns]]。
+
+#### 開發者稱因打造 Qwen 4 推理引擎遭 Anthropic 封號（2026-12-04）
+
+- **來源：** 「Anthropic banned me for creating my inference engine for Qwen 4」（Hacker News，10 分）；[原文](https://github.com/sfumato-ai/seppia)
+- **核心論點：** 開發者在 Hacker News 發文稱自己因打造 Qwen 4 推理引擎 seppia 遭 Anthropic 停權；留言僅兩則，一問多久能自行架設開發環境、一稱動作很快；帳號被停的具體理由與 Anthropic 回應均未見報導。
+- **收斂結論：**（無）單一帳號說法，細節未載，尚無第三方覆核或 Anthropic 回應；起底前先視為個案，與既有帳號執法透明度事件同類，見 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]。
 
 ### 2026-11
 

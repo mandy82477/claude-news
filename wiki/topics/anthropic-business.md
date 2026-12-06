@@ -3,17 +3,17 @@ page: "topics/anthropic-business"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-05"
-last_news_update: "2026-12-03"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: null
 children: "['topics/anthropic-business-archive', 'topics/anthropic-business-risks', 'topics/anthropic-ipo', 'topics/anthropic-partnerships-compute']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 136
-attribution_count: 525
-attribution_last: "2026-12-03"
+attribution_count: 526
+attribution_last: "2026-12-06"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0
@@ -30,14 +30,15 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-12-03
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-03）
+> **最新動態**（2026-12-06）
 > - **印度實驗室**：Anthropic 計畫 2027 年初於印度設立應用型前沿 AI 實驗室（Reuters）
 > - **股價**：站穩發行價之上的漲勢規模據 Bloomberg 估算已達約 $5,000 億，詳見 [[topics/anthropic-ipo]]
 > - **幸福感研究**：Anthropic 公開 2,000 人使用者幸福感研究，意圖明確使用者較高，整體與非 AI 使用者相當（Al Jazeera 等跟進）
+> - **訓練運算量**：共同創辦人稱今年多數 Claude 模型訓練所用運算量遠低於外界預期，具體數字未載（Business Insider）
 
 ---
 
@@ -147,6 +148,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 - **[公司動態] Anthropic（2026-12-02）：公開涵蓋 2,000 名使用者的幸福感研究**：意圖明確使用 Claude 者幸福感較高，整體使用者與非 AI 使用者相當；Al Jazeera、Anadolu Ajansı 同日跟進報導（Google News/Anthropic；Google News/Al Jazeera；Google News/Anadolu Ajansı）
 - **[公司動態] Reuters（2026-12-03）：Anthropic 計畫 2027 年初在印度設立應用型前沿 AI 實驗室**：具體地點、人力規模與招募計畫未見報導（Google News/Reuters）
+- **[公司動態，僅標題可用] Business Insider（2026-12-04）：Anthropic 共同創辦人稱今年大多數 Claude 模型訓練所用運算量遠低於外界預期**：具體數字與是哪位共同創辦人均未載（Google News/Business Insider）
 
 ### 2026-11
 

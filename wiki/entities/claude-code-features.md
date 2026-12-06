@@ -4,17 +4,17 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-05"
-last_news_update: "2026-12-03"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "active"
-days_since_news: 2
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 13
-attribution_count: 43
-attribution_last: "2026-12-03"
+attribution_count: 44
+attribution_last: "2026-12-06"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-12-03
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-03）
-> - **桌面版文件**：新增 44 段，含 API key／Amazon Bedrock／Google 驗證方式下部分指令不可用、ARM64 Windows 需 v2.1.334 以上、瀏覽器網站授權三級說明，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
+> **最新動態**（2026-12-06）
+> - **桌面版文件**：新增 18 段，外部瀏覽設定（`browserExternalPageTools`、`disableBrowserExternalNavigation`）同時適用於 Cowork 與一般對話；Code 分頁 computer use 在 Team／Enterprise 須搭配指定版本桌面版並具 Owner 權限，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
 
 ---
 
@@ -135,6 +135,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 09-25：本機與 SSH session 自動載入帳號已啟用的 skills／plugins。
 
 **dev box 與受管裝置**
+- 12-06：`browserExternalPageTools`、`disableBrowserExternalNavigation` 同時適用於 Cowork 與一般對話，不只內建瀏覽器本身。
 - 11-28：新增「伺服器端管理設定與電腦 managed settings 分別套用哪些設定項」說明章節；新增「為新 session 設定起始模型」小節；使用者切換至另一組織或個人帳號、或 Desktop 尚未抓到伺服器設定前，電腦上該留存哪些清單的規則（細節未載，原文截斷）。
 - 11-25：新增「為所有使用者部署技能」管理功能；Desktop session 預設不開啟實驗性 Code Mode；本機 session 設定依各使用者電腦、SSH session 依各遠端主機分別載入；伺服器管理設定載入前，設定項目全部顯示灰色。
 - 11-18：桌面版內建 Claude Code 版本比組織設定上限還新時，顯示提示訊息。
@@ -167,6 +168,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 本頁沒有桌面版文件對應條目；機制見「Subagent 型別差異對照」軸線 4。
 
 **其他**
+- 12-06：Team／Enterprise 須搭配指定版本以上的桌面版並具 Owner 權限，才能設定 Code 分頁的 computer use。
 - 11-30：新增 hooks 設定範例片段（`PreToolUse`、`matcher: "Bash"`、`denyInsteadOfPrompting`、`parentSettingsBehavior`），片段語意原文未載（另有 134 段未列）。
 - 11-21：Code tab 的 Computer use 需 Pro／Max／Ultra 方案（macOS／Windows）；使用前須在設定開啟（另見 09-15 背景行為、10-04 設定路徑搬動）。
 - 11-17：側邊欄整合 Connectors 與 Plugins 進單一 Plugins 目錄入口。
@@ -182,6 +184,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-06）：桌面版文件字數由 271,649 增至 274,026，新增 18 段（移除段落未列出）。
+  - **新增內容（原文列出的）**：`browserExternalPageTools`、`disableBrowserExternalNavigation` 同時適用於 Cowork 與一般對話；Code 分頁 computer use 在 macOS／Windows 需 Pro／Max／Ultra 方案，Team／Enterprise 須指定版本桌面版並具 Owner 權限（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-03）：桌面版文件字數由 269,467 增至 271,649，新增 44 段（移除段落未列出）。
   - **新增內容（原文列出的）**：用 API key 驗證，或在 Amazon Bedrock／Google 驗證方式下部分指令不可用；ARM64 Windows 需 Claude Code v2.1.334 以上版本；瀏覽器網站授權分三級——「本次 session」核准最長 24 小時（提早關閉 App 則提前失效）、「僅本次」、「永久允許」（另有段落未列）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-02）：桌面版文件字數由 262,384 增至 269,467，新增 54 段、移除 9 段（移除段落僅存雜湊，無法列出原文）。

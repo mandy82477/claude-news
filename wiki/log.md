@@ -10131,3 +10131,24 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - **6h／6a／6c 的規則改動**：本輪 6h 判定不蒸餾、6a 判定 5i 改名、6c 全部通過，無其他待改條文
 - 需使用者端設定：
   - **建立 Reddit script app 憑證（`REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET`）**，於 reddit.com/prefs/apps 建立後設為 GitHub Actions secrets（`daily-gather.yml` 已接好環境變數，只缺 secrets 本身）。⏳ 已擱置 5 週（2026-11-08 查證即確認 secrets 尚未建立，複查日由 11-08→12-08→12-15 順延 2 次）。**本輪嚴重度升級**：此前僅影響互動分數（score 恆 0），自 2026-11-17 起該來源已完全歸零 18 個資料日，本庫等於沒有 Reddit 社群訊號；OAuth 路徑同時也是這次限流斷線的解
+
+## 2026-12-06 Ingest（雲端）
+
+- 來源日報：[[news/2026-12-06]]
+- 更新頁面：
+  - **人物**：無
+  - **功能**：entities/claude-code、entities/claude-code-releases、entities/claude-code-features、entities/claude-code-known-issues、topics/claude-code-experimental
+  - **商業**：topics/competitor-landscape、topics/anthropic-business、entities/pricing
+  - **安全政策**：topics/ai-agent-safety-cyber、topics/ai-agent-safety-prompt-injection、topics/ai-agent-safety（母頁）、topics/rsi-warnings-reactions
+  - **模型**：無
+  - **社群**：topics/community-tech-patterns、topics/community-tech-discussions
+- 新增頁面：無
+- 摘要：Anthropic 與 OpenAI 就發現加密數學弱點發布聯合聲明並承諾加速後量子遷移（延續 12-02）；Claude Code VS Code 擴充功能工具併發錯誤與 Claude in Chrome 全面封鎖 amazon.com 兩起當日新增重大 bug；LessWrong〈Anthropic is not living up to its ideals〉衝上 HN 369 分，延燒 Anthropic 信任赤字討論。
+- feature-radar：本日無新功能
+- index：無需更動
+- 呈現品質：全部通過
+- 分類回退：
+  - [安全政策→社群] 「Anthropic banned me for creating my inference engine for Qwen 4」：單一帳號停權糾紛，非安全漏洞或政府政策。補派社群記者，核對後認定分類正確，已收錄進 topics/community-tech-discussions，不回退。
+  - [安全政策→模型] 「Anthropic wants to teach Claude morality. Religious scholars have doubts. - Vox」：教 Claude 道德屬模型對齊方法論。補派模型記者後二次回退判為社群（本記者六頁皆綁特定模型世代，無一頁可承接跨世代方法論敘事；`topics/community-tech-discussions` 已有 2026-10-03 同題材可接續）——**已達「一則最多一跳」上限，本輪不再派工。主編裁決：最終歸屬社群，留待下次 ingest 由社群記者依此判定與自己的收錄門檻處理。**
+- 轉知帳本：H-c3dcdf（社群→功能，microsoft/FreeHand 對 Claude Code 負向對照，證據等級僅摘要可讀、未見第三方覆核）本輪開立，留待下次功能記者派工時接手，尚未結案
+- 主編查證（2026-12-06，WebSearch）：商業記者標記「使用者閒置時間（咖啡休息）是否推高 API 帳單」待查證（The New Stack 僅標題層級）。查證結果：多個第三方技術媒體／部落格（The Register、dev.to、TechBytes 引用 requesty.ai 數據）指出機制疑似為 prompt caching 快取時效（約 5 分鐘），閒置超過該時效後下一輪對話需重建快取、成本高於快取命中；第三方估算快取重建約占 Claude 編碼類帳單 23%（對照 GPT 系約 9%，單一資料集，僅供參考）。**Anthropic 官方未對此正面回應**（The Register 稱請求置評未獲答覆），故 `entities/pricing.md` 的 ❓ 待查證標記維持不動（未查到官方一手來源，不符升級為 🔎 的條件；結案屬 `/wiki-lint` 5c，本輪不處理），此處僅留記錄供下次查證或 `/wiki-lint` 複查時參考。

@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active（官方已列 Legacy，退役不早於 2027-05-28；次旗艦地位先由 Opus 5 接手，現行 Opus 為 [[entities/opus-5-5|Opus 5.5]]）"
 domain: "🤖 模型"
-last_updated: "2026-11-30"
+last_updated: "2026-12-05"
 last_news_update: "2026-11-30"
 status_main: "active"
-days_since_news: 5
+days_since_news: 6
 parent: null
 children: "['entities/opus-4-8-archive']"
 page_role: "hub"
-days_since_news_subtree: 5
+days_since_news_subtree: 6
 inbound_links: 10
 attribution_count: 8
 attribution_last: "2026-11-30"

@@ -3,21 +3,21 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-05"
-last_news_update: "2026-12-04"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 17
-attribution_count: 59
-attribution_last: "2026-12-04"
+attribution_count: 63
+attribution_last: "2026-12-06"
 top_source: "google-news"
-pending_count: 28
+pending_count: 33
 pending_overdue: 3
-pending_next_review: "2026-12-06"
+pending_next_review: "2026-12-08"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-12-04
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Claude 五行程式碼繞過 Rust 編譯器防護，178 個同類缺陷未修補**（2026-12-04）
-> BigGo Finance 報導（僅標題可用），發現者身分、具體手法與缺陷認定標準均未見報導。
+> **Anthropic 與 OpenAI 聯合聲明：各自發現加密數學弱點，已報美國政府，2027 年中前完成升級**（2026-12-06）
+> 官方稱不影響 NIST 後量子標準、對公眾無立即威脅；The Decoder 稱促成具體遷移時程。
 ---
 
 ## 摘要
@@ -50,7 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-- **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實，同日另揭露 18 年 UEFI 韌體漏洞；12-03 再發表無 bug oracle 的邏輯錯誤方法論；Fable 5.2、GLM-5.3 等能力持續進展，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
+- **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實；12-05 Anthropic 與 OpenAI 聯合聲明證實 OpenAI 也獨立發現同類弱點，已報美國政府；12-03 另發表無 bug oracle 方法論，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
 - **濫用，誰承認的**：官方威脅情報報告承認並封號的是 09-14 ShinyHunters 關聯操作，另見 [[topics/anthropic-government-policy#攻防紀錄]] 09-11 條目。CrowdStrike 南韓銀行案、CyberXero、朝日新聞、前 DOGE 成員新創、GNET 胡塞飛彈擴散、12-03 Bloomberg 新案例皆為第三方說法，未經官方證實。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 報告攔截生物武器濫用意圖與非法蒸餾（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉報告封鎖境外帳號、10-26 agent 繞過付費牆取選民資料（[[topics/ai-agent-safety-product-vulns#目前結論]]）。
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
@@ -84,9 +84,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-03：新增 12-03 三列（PQC 聯合聲明、logic bug 方法論、Bloomberg 濫用說法）使本表達 28 列逾 25 上限，依本頁第 3 條移出 3 最舊列（10-08 CVP 開放醫院申請、10-08 Dark Reading 放寬護欄、10-08 Haiku 5.5 抗注入）；事實的家已確認——醫院申請在本頁技術彙整「Healthcare IT News」節（2026-10-08 新增）、放寬護欄與官方 CVP 擴大公告同源，在本頁技術彙整「Anthropic 官方推出擴大版 CVP」節（2026-10-07 新增）、Haiku 5.5 抗注入數字完整脈絡在姊妹頁 [[topics/ai-agent-safety-prompt-injection]]，皆非僅住本表。CIDP 列（10-08）因日期並列但非本輪最舊三者，留表。無列逾 90 天（移出後最舊留存列 10-08 CIDP，距今 56 天）%%
 %% 2026-12-04：新增 12-04 一列（Rust 編譯器繞過）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-08 Cyber Mission／CIDP）；事實的家已確認——CIDP 在本頁技術彙整「Anthropic 推出「Cyber Mission」長期資安計畫」節（2026-10-09 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-15 Bank of America，距今 50 天）%%
 %% 2026-12-05（補跑 11-30）：新增 11-30 防護列（GovCloud）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-15 Bank of America）；該列內容原只住本表，已先寫進 2026-10-15 時序條目再移。無列逾 90 天（移出後最舊留存列 10-19，距今 47 天）%%
+%% 2026-12-06：新增 12-05 一列（Anthropic／OpenAI PQC 聯合聲明）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-19 GitHub #84352）；該列事實的家為 [[entities/claude-code-known-issues]]（已收錄，非僅住本表）。無列逾 90 天（移出後最舊留存列 10-21，距今 46 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-05 | 防護 | Anthropic 與 OpenAI 聯合聲明：分別在測試未發布模型時發現同類加密數學弱點，已通報美國政府並協調揭露；The Decoder 稱促成 2027 年中前完成的加密升級時程 | 官方一手（Anthropic＋OpenAI）＋HN／Anthropic Blog／Blog／HN Repo Bridge（6 來源，1131 分）|
 | 12-04 | 能力 | BigGo Finance：Claude 用五行程式碼繞過 Rust 編譯器安全防護，官方 repo 另有 178 個同類缺陷未修補 | 單一來源，僅標題可用；發現者身分、具體手法與統計口徑均未載 |
 | 12-03 | 防護 | 8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 同日稱「不要忽視」 | 官方部落格＋HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進；Willison 轉載 Prince 發言 |
 | 12-03 | 能力 | Anthropic 研究團隊發表在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論 | 官方研究＋HN／Google News（3 個來源，13 分），僅標題與摘要層級可用 |
@@ -111,7 +113,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 10-22 | 防護 | TechRadar：Claude 標出近 500 個開源安全問題，一漏洞 21 年未被發現 | 官方一手（Anthropic〈attack surface reduction〉10-20，493 個問題／25 專案，2026-11-08 核實）；是否源自 10-08 CIDP 開源掃描計畫未見證實（推論） |
 | 10-21 | 防護 | Anthropic 官方研究文章說明用 Claude 分析降低程式碼攻擊面，HN 105 分／71 則留言 | 官方一手＋HN；具體方法論與量化成效數字未見全文，僅標題可用 |
 | 10-21 | 濫用 | 朝日新聞：AI 相關網路攻擊所用伺服器上發現 Claude Code 蹤跡 | Google News／朝日新聞；僅標題可用，攻擊鏈細節未載 |
-| 10-19 | 摩擦 | GitHub #84352 留言數持續攀升至 201 則、👍29，本日互動數最高的開發者回報 | Issue 一手回報；官方仍未公開回應或修復時程 |
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
@@ -122,6 +123,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Anthropic 與 OpenAI 聯合聲明：測試未發布模型時各自發現同一批加密數學弱點，已通報美國政府並協調揭露（2026-12-05 新增）
+
+- **揭露來源**：[Anthropic 官方部落格〈聯合聲明〉](https://www.anthropic.com/news/joint-statement-cryptography)／OpenAI 官方部落格同日聯合發布；Hacker News＋HN Repo Bridge（6 個來源，1131 分）；Simon Willison 轉載
+- **核心主張**：雙方稱近幾個月各自在測試未發布模型時，獨立發現保護網路的部分加密數學機制存在弱點；弱點存在於底層數學、並非新出現，已通報美國政府並持續協調揭露時程；官方強調不影響 NIST 的後量子加密標準，對公眾無立即威脅
+- **與既有敘事的關係**：延續 11-30 Anthropic 單方公告與 12-03 八家公司呼籲加速轉向 NIST PQC 標準；本則首見 OpenAI 具名確認獨立發現同類弱點，並首見 The Decoder 稱促成的 2027 年中遷移時程；模型延後六週見 [[topics/rsi-company-disclosures#技術彙整]]
+- **可信度評估**：官方一手聯合聲明（兩家公司同步發布）＋Hacker News／HN Repo Bridge 多來源轉載，訊號強度高；The Decoder 的「2027 年中」時程為媒體報導，官方原文是否逐字明載本輪未核對
+- ❓ **待查證**（標 2026-12-05｜查 joint statement、mid-2027｜複 2026-12-19）｜**官方原文是否明載 2027 年中這一具體時程**：The Decoder 報導稱促成此時程，官方聯合聲明原文的對應文字本輪未逐字核對
 
 #### IEEE Spectrum 投書：安全研究者稱去年披露的 Claude 越獄手法至今未修補（2026-12-04 新增，2026-12-05 由母頁未歸類分派至本頁）
 

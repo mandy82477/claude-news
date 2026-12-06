@@ -4,17 +4,17 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-05"
-last_news_update: "2026-12-04"
+last_updated: "2026-12-06"
+last_news_update: "2026-12-06"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 14
-attribution_count: 44
-attribution_last: "2026-12-04"
+days_since_news_subtree: 0
+inbound_links: 13
+attribution_count: 45
+attribution_last: "2026-12-06"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-12-04
+**最後更新：** 2026-12-06
+**最後新聞更新：** 2026-12-06
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-04）
-> - **v2.1.336**：新增套用 Enterprise Admin Console 管理組織設定的 hooks 與一個 status line，含組織端已存的 hooks。
+> **最新動態**（2026-12-06）
+> - **v2.1.337**：Mods 面板支援可捲動 `overflowY`、`ui.key` 未綁定按鍵組合、執行中 `Progress` 轉圈動畫，Markdown 檔案路徑可點擊。
 > - **⚠️ Opus 4.8 fast mode 10-30 起棄用、11-30 已移除**：移除後不會自動改用別的模型，請求直接回錯誤；用 fast mode 的人要改 Opus 5.5。
 
 ---
@@ -55,6 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
   - 2.1.336 把 Enterprise Admin Console 管理的組織設定擴及組織端 hooks 與一個 status line。
+  - 2.1.337 為 Mods 開發介面小幅更新（面板捲動、按鍵組合、Progress 動畫、Markdown 路徑可點擊），非破壞性變更。
 - **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）。
 - **本輪新進 stable 的**：Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
 - **升版會改到既有行為的**：破壞性變更與預設值改變見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
@@ -76,6 +77,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.337** | 2026-12-04 | mod 面板捲動、`ui.key` 按鍵組合、`Progress` 轉圈動畫、Markdown 路徑可點擊；另調整 `/plugin install` 行為（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)）|
 | **v2.1.336** | 2026-12-03 | 新增套用從 Enterprise Admin Console 管理的組織設定的 hooks 與一個 status line，含組織端已存的 hooks（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)）|
 | **anthropic-sdk-python v2.17.0** | 2026-12-03 | Features：新增 beta 版專案分析清單 API、`organization_url_fetch_disabled` 錯誤碼；Bug fix：修正用戶端特定情境下的重試邏輯（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0)）|
 | **anthropic-sdk-typescript vertex-sdk-v1.1.5** | 2026-12-03 | Chores：新增測試確認 API 錯誤訊息附上 Vertex client 實際請求的 URL，無使用者端功能異動（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5)）|
