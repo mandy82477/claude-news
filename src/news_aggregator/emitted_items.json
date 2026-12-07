@@ -3,26 +3,26 @@
     "first_emitted": "2026-09-16",
     "score_at_emit": 181,
     "digest_confirmed": true,
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "https://github.com/anthropics/claude-code/issues/69044#ef5799bf24b54d9c": {
     "first_emitted": "2026-09-16",
     "score_at_emit": 106,
     "digest_confirmed": true,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "last_emitted": "2026-10-21"
   },
   "https://github.com/anthropics/claude-code/issues/27302#874475726eb6b89b": {
     "first_emitted": "2026-09-18",
     "score_at_emit": 251,
     "digest_confirmed": true,
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-07"
   },
   "https://github.com/anthropics/claude-code/issues/18435#73894d3701890cfd": {
     "first_emitted": "2026-09-19",
     "score_at_emit": 192,
     "digest_confirmed": true,
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "https://github.com/anthropics/claude-code/issues/47509#e4c89751338ee303": {
     "first_emitted": "2026-09-19",
@@ -33,7 +33,7 @@
   "https://github.com/VoltAgent/awesome-openclaw-skills": {
     "first_emitted": "2026-09-25",
     "last_emitted": "2026-09-25",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 52792,
     "digest_confirmed": true
   },
@@ -47,22 +47,15 @@
   "https://github.com/openai/skills": {
     "first_emitted": "2026-09-26",
     "last_emitted": "2026-09-27",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 27678,
     "digest_confirmed": true
   },
   "https://github.com/JimLiu/baoyu-skills": {
     "first_emitted": "2026-09-26",
     "last_emitted": "2026-09-27",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 26184,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/28300#2770471d0a0faae1": {
-    "first_emitted": "2026-08-24",
-    "last_emitted": "2026-08-24",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 47,
     "digest_confirmed": true
   },
   "https://github.com/Arekejoker/qwen21-nsfw-pose-skill": {
@@ -86,24 +79,10 @@
     "score_at_emit": 39,
     "digest_confirmed": true
   },
-  "https://dev.to/helderberto/my-ai-coding-workflow-v3-3c4c": {
-    "first_emitted": "2026-10-26",
-    "last_emitted": "2026-10-26",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 5,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/97074#8a2806a39b1bec07": {
-    "first_emitted": "2026-10-27",
-    "last_emitted": "2026-10-27",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 52,
-    "digest_confirmed": true
-  },
   "https://github.com/anthropics/claude-code/issues/42700#4e9a858006546edd": {
     "first_emitted": "2026-10-27",
     "last_emitted": "2026-10-27",
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-12-07",
     "score_at_emit": 32,
     "digest_confirmed": true
   },
@@ -119,13 +98,6 @@
     "last_emitted": "2026-10-30",
     "last_seen": "2026-11-26",
     "score_at_emit": 12,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/45596#2317d3fee0152791": {
-    "first_emitted": "2026-11-01",
-    "last_emitted": "2026-11-01",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 283,
     "digest_confirmed": true
   },
   "https://github.com/anthropics/claude-code/issues/71542#0fe7a3994b899483": {
@@ -173,14 +145,14 @@
   "https://github.com/anthropics/claude-code/issues/84862#c8e415d653a6fe34": {
     "first_emitted": "2026-11-05",
     "last_emitted": "2026-11-24",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 52,
     "digest_confirmed": true
   },
   "https://github.com/anthropics/claude-code/issues/107757#66aca6ec07080b41": {
     "first_emitted": "2026-11-06",
     "last_emitted": "2026-11-06",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-07",
     "score_at_emit": 1485,
     "digest_confirmed": true
   },
@@ -208,7 +180,7 @@
   "https://github.com/anthropics/claude-code/issues/38005#8810427842b35fb5": {
     "first_emitted": "2026-11-10",
     "last_emitted": "2026-11-11",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-07",
     "score_at_emit": 47,
     "digest_confirmed": true
   },
@@ -222,21 +194,21 @@
   "https://dev.to/aheadkit/claude-fable-52-has-4-breaking-changes-i-read-the-migration-guide-and-grepped-my-own-code-5hi1": {
     "first_emitted": "2026-11-11",
     "last_emitted": "2026-11-12",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 2,
     "digest_confirmed": true
   },
   "https://dev.to/tiagovilasboas/como-economizar-tokens-no-claude-code-conheca-o-downshift-4f0m": {
     "first_emitted": "2026-11-12",
     "last_emitted": "2026-11-12",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 7,
     "digest_confirmed": true
   },
   "https://dev.to/gapmine/i-got-tired-of-claude-code-saying-its-fixed-when-nothing-had-run-1lkj": {
     "first_emitted": "2026-11-12",
     "last_emitted": "2026-11-12",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 6,
     "digest_confirmed": true
   },
@@ -278,7 +250,7 @@
   "https://github.com/anthropics/claude-code/issues/89673#de38240474135254": {
     "first_emitted": "2026-11-15",
     "last_emitted": "2026-11-15",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-07",
     "score_at_emit": 25,
     "digest_confirmed": true
   },
@@ -292,7 +264,7 @@
   "https://dev.to/joancomadran/ai-agent-memory-what-to-store-what-to-forget-1j64": {
     "first_emitted": "2026-11-16",
     "last_emitted": "2026-11-16",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 1,
     "digest_confirmed": true
   },
@@ -313,7 +285,7 @@
   "https://dev.to/amananandrai/matt-pococks-agent-skills-the-markdown-files-everyones-installing-and-whether-they-still-matter-122a": {
     "first_emitted": "2026-11-18",
     "last_emitted": "2026-11-18",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 8,
     "digest_confirmed": true
   },
@@ -334,7 +306,7 @@
   "https://github.com/anthropics/claude-code/issues/38335#e899aaf836ac5b30": {
     "first_emitted": "2026-11-20",
     "last_emitted": "2026-11-20",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 876,
     "digest_confirmed": true
   },
@@ -352,291 +324,11 @@
     "score_at_emit": 73,
     "digest_confirmed": true
   },
-  "https://keepplain.com/b/build-a-procedural-octopus-jar-escape-in-threejs/vs/build-a-procedural-octopus-jar-escape-in-threejs-cjma,build-a-procedural-octopus-escaping-a-jar-in-threejs,build-a-procedural-octopus-jar-escape-scene-in-threejs": {
-    "first_emitted": "2026-11-21",
-    "last_emitted": "2026-11-21",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 1,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZjl5ODZTYXRNU2pfRmhEdnR0ckVzdE9iVVhrX3ZmZzZTMl9acTJENHAyUUFJazdRNGw1a2pES2pjWEpuTG1qTmtfNjBCd1NTQkxXb0c0X2pwSzZtNDJpWS1HbUR6aU5PUC1Gc1N0cXNEZEV5cTd2ZnYtWk9oWU95d3lERkRUOHdSQXRFSTY2OUllVktJenpTODQzU2g?oc=5": {
-    "first_emitted": "2026-11-21",
-    "last_emitted": "2026-11-21",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZGJyNGh6cktKS0FsM3FIbF9LbjFqVThfY3MyRURJREVmd1JqVGtVX3pTV1FuQzBUUUI3VDdXVHdUYkpKTDk1Ml9vZzdoN1p5T0pVZ3g1eGpwQ1NfVFp6VlhJX1FSXzZ6ajVDYjVKazF5N2FGbXVHLUdjN05YRzVQZnRYaVZtMkE?oc=5": {
-    "first_emitted": "2026-11-21",
-    "last_emitted": "2026-11-21",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://support.claude.com/en/articles/12138966-release-notes#b4a35e0a2e5a546d": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://github.com/NiazMorshed2007/reanimate": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 2149,
-    "digest_confirmed": true
-  },
-  "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 543,
-    "digest_confirmed": true
-  },
-  "https://github.com/briiirussell/cybersecurity-skills": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 528,
-    "digest_confirmed": true
-  },
-  "https://github.com/wataru-maeda/react-native-boilerplate": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 524,
-    "digest_confirmed": true
-  },
-  "https://github.com/y5ez3g/facadecode": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 515,
-    "digest_confirmed": true
-  },
-  "https://github.com/amurgola/LumaBrowser": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 154,
-    "digest_confirmed": true
-  },
-  "https://github.com/EL4CTEO/fast-anything": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 136,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/80444#dde95eea92cef780": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 114,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/69238#7876901c0f40ef7e": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 69,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/76357#8b5133f7762ac9fc": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 44,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/30873#6128aaceaa4de68c": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 37,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/79808#cc3459282e656889": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 32,
-    "digest_confirmed": true
-  },
-  "https://github.com/anthropics/claude-code/issues/38255#73ce468b80da57c0": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 30,
-    "digest_confirmed": true
-  },
-  "https://github.com/android2linux/android2linux": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 5,
-    "digest_confirmed": true
-  },
   "https://dev.to/enjoy_kumawat/a-skill-i-never-invoked-overruled-my-claudemd-anyway-144c": {
     "first_emitted": "2026-11-22",
     "last_emitted": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 4,
-    "digest_confirmed": true
-  },
-  "https://nestdaddy.com/memory": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 3,
-    "digest_confirmed": true
-  },
-  "https://github.com/relaticle/relaticle": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 2,
-    "digest_confirmed": true
-  },
-  "https://jurakovic.github.io/passdroid": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 2,
-    "digest_confirmed": true
-  },
-  "https://github.com/mquan/llmao": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 1,
-    "digest_confirmed": true
-  },
-  "https://databasedmcp.com": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 1,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXRrZlEtWkVBV0hhMGRjMlVNalR3dlUtVUN4QzhDazFCWWNrQkxaWndTRGZkcWloajZsdkZmTlNvU3EzemlnZFAwa29WTnozcG1jUTFQOTAyM2hYbkM1c1ppcXRJTFUyRW9oTTgxYW84X3V5WUlZcm5YbExkWTFWdkhqUWMzZw?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnliTkVvRWFBQ3NScjZ6bUlDT1plNFM3d3hDcWFsLVF2dnhnQW05QWZEc2tuaU5Ha2Y1b3g1bFdlSUd1eXF2b2VvT3hrNHN2dTJrRmZhN2QyWkhtY053UTlZN3dfQlpkMVBEclkxU0ZnMDFZanI4YTRWQ1F2YXhBd2Z3RVR5MXptR0poX3hYN0lMUQ?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zOTRvWnNOVUtGRTU0ZlZTYzdlcENSU3ZaU3ZabUJnRXlRSDg5RkhId0pDVmxsMEExYmJFaEd1QlpxWVZxNTBlRU40ajNqNWhpdXF5cDhWcjJwa2hVbXBRRk53M19YcHJDX2pHeXhreURiaG9mYlhQWXlVMzY?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMGhQYy1TNTdJcnJDbUg5RFFZRl91OE1OZHNvdTFfYm81NTFTR1JGLXRsR1RFTnhnajZMT1ZjNEFIMjlJX2pfS092R2JGLUFZb2ZhVE5fRU5DUHhub1ZKb3VQUkJUSUpuX2wwZ2ZpdmR1M1BNcTVYb0pBQXlZMVFmNkNVbElaUEg0a2c?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMickFVX3lxTE5KV3d0a3JrWGI3N2pxT3A0ZklFdHlWbnVOcDNianRtNnNtQS1RNzdTU0FmQTBhZjA0OC1pRHRkTzNRb1JkRXpRczU0ZXhQR2ZZM1FQOU5LeHJvVVl4bGJxeFkwYUxzRVl2MkZVY1ZIVkRPZw?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hMUtBY1JVVkhTenFoNG5ndjRQU1dRRzVheU9sUFg3WXdQTFVXdG1HMnlhY0twWmcwb1VYcWE0STRTcENWM2NJcVN0UlVwdnNuR2J0WjJtMlp4eGttN1FrX0k4cnVOZkRvUHdmRVAtMTlVTnVEYTJ1UQ?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3M5SE00X0hicGN1TDJ0N3pJNVp3cGRJT1dDT2RpbG9mOXBWdWd1cl94TGZxY25YUnRUekIwOTN4RkpGYTFicEducWtsUnpJSnJmZXhDeXlmYTVOT2lWTFFkRnRWeE9yQ3VBQlRnUTBLMkpTc2dWeWJNZW9YZ3BFendzbEd5NFcwbWdLRzBiekFIRlhidXEwSFBQRGx5YUtEZUctVTlVdzVTb1pFTjAxbi1EMS1BdG9LSl9IWA?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkk4VjRnclRLMld0LUptUV9DUzd1MDIwYXJieGdUNWgwNlpJZzZEalBKbGU1Ql8wOFdkd1RnMm9obE1KTVRXaGhKbHl4TEVKSzhlQXA4aWVod3o5N3U5SVluR0JwRkdBZUw0T0VVajBxLWVIU1llOWw4VGVrT2w4MUV2OTMzMV9VUXQwY29iU1BoT2JuMjRtNVQxTUwyUWpjR3ZNVW02Wmx4d0VDcnNGd0JvZExvd1JQWmJGdm5zZERMU0lJcHlvWVV3?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxORFFLSnZVQWw1MWg5VUpyMUlUQ2drcDMwYnB3UWhFY29ZM0prNDNGTDBUa1Bpc0d2UXZGMmhRZXUyZ1BjQzZBVzk3QVowU3FmM0FEV0pzQjM3Z0QwRVNWNS1pb19qQXhFbHBhVTBKMEtHck83RFR6cEEzT0w4c0ZpZGpVbHBTcFh1UjhDQXRxRlJCUmRkSjVRRmoyMUlQNEl3N1c5V0U4RTQ5cU5IVzlrZVBsdHZnOG50c2o4bDBRemJ0dEQySzQzUjZVSFA?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSXBXdzVRdkJMZW1ESjJiZkdrVHAxWGlSc2FUUEs3bW1WRUFpajZRS1EzT1VENUxaeUdtdWY0LTRCOE1UQzU2YnVGMUZRaTVta1d0dzVWSk1PSThMZU9RQmVfTGxCSDYxN05UbGJsN0xJTlg4SDNNUGwzQXU1VnluRUtKVldPcWFVX2FxWVFoWHcxa1RCaVlLVjE3SlVyZFJwd3RsLXVHeG9sUE9uRFNYUUtwQ1FWQkc4OHRRSEJ1c2JFR00?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemFDcTcyNmVvMzhJeFdLX2VQNFdHdGZFX01XbjYyTDBYbE5OOUs4NllpdHlDalluUHR5eGhQZW44S2ZmdGh4ME1Fd0VLN2RHclpxLWU2OTNvM1RJUkwyQmQtTjQydUduM05rQ25PemdYNmYxdXgzOXZmTXk3S0tBMmIwUEtpTlBMZEs4RzB5UGd1RUR5LUM0?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaHhBWHBNUW00OXBvRGt4NUsyRjRxam5tcGlVR0hRV2Jaa1R1bmZpbnFiVjE3aWk0aE1na0Fmd0xpWXpqemx5UTRGN2VpWHFzc2NVSnpGVHRNRXRwcXdZajZSVnpoLWVYelB6b0VHZEc3ak1XR0E1a3JfYU9RSFFETGpfWjdXdW82VS1aU3pjeVQ2QVRidlpVbG1tSXpRVVdKUzdKUXp2X1RGYVJWVU5zVDVOb0hIemxuUDNoUDRhUjBueGFVZXJiWTdET1RkWWpmS25IZXh2OHRrbDRteF9RTUx5UVIxYjltZGcwREZPc0VwZGQw0gH6AUFVX3lxTFBYbjdwcVZwYnR1aTY4ZUhQTVZRX1ZDSDd5ejVwTjNNRERncF9IT2NRMGxHZ0tXUm1kUWZaRXcxM2pNeTFNeUJQMUdHeFpyUW00TS0taWNyTHZvZ2VVQVhFMGdnSnBXbTNBMGMzTW1xOVhKeVhIY0JvbWx5SnNrdlVudWRuaThTNEw2Q3I2dklNOHJpNENCWmdBZWlJVmZxMTZ3RGkxQnJnOHVrdjlpTFlqS3dTMGZtM1hKYXBNX1BXTXJJOTBvWl91VU51MHVubmVpYmpvbVdxYVpmX0NaYlFLLTNuM3FyWTRIZmpQSEtYM2ZWOUdkLW5Xc1E?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://openai.com/index/perplexity-and-intelligence": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://simonwillison.net/2026/Nov/21/muru": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjVQWHNJMWw0Y21HYTVDN0lhX0ZYQS1FdzFCLV9nbVRzS09jNFN5UXRaanhHM2tXbGJkVGtlZVdMMnlTa2RTR29MUU1KbXVkekg1X19VeU5ISGJCbG9FRU5nSkNrZG1MWFJBaVZWY3pGUm5vUmZUWl96aWl6TVNDcUFCOXFxRmlYTFhRLTlqdTQ2S2FWTjJ4RWNBbnlVS2dtemlUSF9nOVlpZFpONElOdUhB0gG3AUFVX3lxTFBNVVBhQ1VSV2VIc0Z5OTJfSU1FUmc2UVFZNDJPX19TSjgteXV4QWxmbDZQWGQwa0M3S0tLUTY1V3ZTRXhUTmVNLTNBSk15QTRuQ1ZzSDY5VkFVT3laUl9XemZJVWZBVG9TU21UaW1US3JvWGZ3dGpiakppUDJobkQ2NW5lVGxEZUdCTlBnaGhEVWNvRE43ZTEySTBZaDJ6VzFuY08xN2FJRkFWUzI1Rkg0eEljUHl0OA?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3UwVjJjanJYWGIwb3l2UEo4aHo3dFdDeVFyb1BBODlfbF9hU0N2cERseWxxU3QxNlZPRUZBQWFhQ0dJN1V3MEd4LW9XbnFYZTJuMmJvcVFtODM2alVmWXQ2bjBaSVZBWUQ4alpsaTJuOHlGaFROdzh4NTFBQWNUY1BmVnYyeGF5a1Y2cE9NMlBrOWlJUWo4X0dxNzlKSGs0YVhTXw?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
-    "digest_confirmed": true
-  },
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU96R3pxbVo0NDIzSUl5Szd6T0VkZzRUY1F3RE9NUnRPWU1tbnBRZkVPOWNDclpHX3hUTXo1QndXdENHb2Q1cFU2WnVwLWp0eG00dDFWcTBNR042Y3NFdUdtZGY4ODZUSnRTMFZGUnNFNFYyRGdvaHJCdVNra2k0T2NTeDZnbTdHcE83WQ?oc=5": {
-    "first_emitted": "2026-11-22",
-    "last_emitted": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "score_at_emit": 0,
     "digest_confirmed": true
   },
   "https://www.npmjs.com/package/@anthropic-ai/claude-code-linux-x64/v/2.1.331#2.1.331": {
@@ -1356,7 +1048,7 @@
   "https://dev.to/paullovelace/anthropic-claude-ship-lets-ai-agents-review-fix-and-approve-your-code-1pi4": {
     "first_emitted": "2026-11-24",
     "last_emitted": "2026-11-24",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 1,
     "digest_confirmed": true
   },
@@ -2301,7 +1993,7 @@
   "https://github.com/anthropics/claude-code/issues/41506#2676596d48c656a4": {
     "first_emitted": "2026-11-26",
     "last_emitted": "2026-11-26",
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-07",
     "score_at_emit": 58,
     "digest_confirmed": true
   },
@@ -2371,7 +2063,7 @@
   "https://dev.to/vpodk/ai-prompt-wording-increases-risk-of-sandbox-escapes-5dko": {
     "first_emitted": "2026-11-26",
     "last_emitted": "2026-11-26",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 8,
     "digest_confirmed": true
   },
@@ -2399,7 +2091,7 @@
   "https://dev.to/bennialencar/red-teaming-claude-code-in-ci-automated-prompt-injection-secret-exfiltration-and-hook-boundary-3k96": {
     "first_emitted": "2026-11-26",
     "last_emitted": "2026-11-26",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 2,
     "digest_confirmed": true
   },
@@ -2448,7 +2140,7 @@
   "https://dev.to/bennialencar/cicd-evals-for-claude-code-benchmarking-claudemd-mcp-tools-and-subagent-regressions-before-4agp": {
     "first_emitted": "2026-11-26",
     "last_emitted": "2026-11-26",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 1,
     "digest_confirmed": true
   },
@@ -3120,7 +2812,7 @@
   "https://dev.to/maruhana/one-shell-command-kept-calling-itself-until-my-pc-froze-stopping-known-mistakes-with-claude-code-59fj": {
     "first_emitted": "2026-11-28",
     "last_emitted": "2026-11-28",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 2,
     "digest_confirmed": true
   },
@@ -3148,7 +2840,7 @@
   "https://dev.to/zernonia/my-ai-agent-said-it-was-done-my-macs-fans-disagreed-3h8a": {
     "first_emitted": "2026-11-28",
     "last_emitted": "2026-11-28",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 1,
     "digest_confirmed": true
   },
@@ -3281,7 +2973,7 @@
   "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0": {
     "first_emitted": "2026-11-29",
     "last_emitted": "2026-11-29",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 4,
     "digest_confirmed": true
   },
@@ -5682,7 +5374,7 @@
   "https://github.com/anthropics/claude-code/issues/114233#ddef2ae2b0c0a8d8": {
     "first_emitted": "2026-12-06",
     "last_emitted": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "score_at_emit": 104,
     "digest_confirmed": true
   },
@@ -5986,5 +5678,390 @@
     "last_seen": "2026-12-06",
     "score_at_emit": 0,
     "digest_confirmed": true
+  },
+  "https://status.claude.com/incidents/ghh37vs48662": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://github.com/EricJujianZou/rederive": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 2314,
+    "digest_confirmed": false
+  },
+  "https://github.com/localixai/localix-code": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 510,
+    "digest_confirmed": false
+  },
+  "https://github.com/danjdewhurst/story-skills": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 501,
+    "digest_confirmed": false
+  },
+  "https://github.com/KettuAI/Kettu": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 500,
+    "digest_confirmed": false
+  },
+  "https://twitter.com/game00dev/status/2129709935953076495": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 500,
+    "digest_confirmed": false
+  },
+  "https://github.com/hridaya423/phonedriver": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 471,
+    "digest_confirmed": false
+  },
+  "https://github.com/ClickHouse/loom": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 294,
+    "digest_confirmed": false
+  },
+  "https://github.com/anthropics/claude-code/issues/44763#b5ad6e5f1bc38782": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 44,
+    "digest_confirmed": false
+  },
+  "https://github.com/anthropics/claude-code/issues/22931#16da3cfad336082f": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 43,
+    "digest_confirmed": false
+  },
+  "https://github.com/anthropics/claude-code/issues/57371#f67aecff1da10d2c": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 40,
+    "digest_confirmed": false
+  },
+  "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 11,
+    "digest_confirmed": false
+  },
+  "https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 9,
+    "digest_confirmed": false
+  },
+  "https://thomask.github.io/WaveformQL": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 8,
+    "digest_confirmed": false
+  },
+  "https://facescanlab.com": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 2,
+    "digest_confirmed": false
+  },
+  "https://github.com/qaml-ai/run": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 2,
+    "digest_confirmed": false
+  },
+  "https://twitter.com/adamhincu/status/2129702073843241006": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 2,
+    "digest_confirmed": false
+  },
+  "https://news.ycombinator.com/item?id=50793782": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 1,
+    "digest_confirmed": false
+  },
+  "https://github.com/tonylee2016/guardians_of_the_token": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 1,
+    "digest_confirmed": false
+  },
+  "https://github.com/aalquwayfili/camera-ready-skills": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 1,
+    "digest_confirmed": false
+  },
+  "https://github.com/danielyj147/imgpeek": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 1,
+    "digest_confirmed": false
+  },
+  "https://github.com/vrknetha/symphony-forge": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 1,
+    "digest_confirmed": false
+  },
+  "https://kuber.studio": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 1,
+    "digest_confirmed": false
+  },
+  "https://heyweb.ai": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 1,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTFBGejVaNEU1YmZBb2FhX2JBNjI2VTlJcHBNZUtydWt1UnUtNExvNGhUdm1oX25qbnE0aENHYWoyVURSNmVxUUI1S1ZQWDAzcjVOT29qMW1xZDFHeUx2X2FZMWxXdjNQaVN5UlFWY1N1Y1JFQQ?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUc2M2FOMGlrbHFXRkZMQm9TUUNEZFVfLWhBR1hFYk8zbG9YV2hlNTNVdFJmQzRFNGQ3NjZfcWtxbjZ1aklKMVVack82ZHkxQ05wLUlUUlZBZ0JvUWgwelhoMV9YX2FWNGJFYmhydDBPNTcyc2dqN2R1X2FKeGtweFhkUGlYQS1yVjdsTnQ0a2hkSEFkZkl6bVU3TlFEcnd1b2hN?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUdoSFNWb2xNSHBSQk55Q1AwRGMwcjFYbTZjd0dFbWxEbDIzUE1sTmh2X3kwYkgxeEJ3LW15bVNaWmNkRUM5QUFBVk5kSEVLYXBtQzA3OGlqT0Rnb0VaTmEwOU5Va0xySzVVd1JkdzU1QjBzT0xYc0lsOXpNWFBWOWVDV0xwVTlGVVV0a0hxMVhBbkpENVUwczJDVlRpeWpDMjB1SnpBX1REbmtwbHc?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE56WVFTS0RSNERhck01OWVBYmFQbzZPZ21KTmtianozbDhpcUdBMEVLc19vamlkZi00RHZrclFFTldDOTBrUWlMYy1UY1QzeWx6dFdva1paMGF1WVlaaHZtNk9fQkU5NGdUak9sUkhVYmwyWkRHTmkyVDNnZE1Sdw?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0RMMjYyYzZDb0ZQRklRczRyOWVvMTJ1ellwUGphUGlGaTBnS2tjc0pseENPNXJsSTgxbk5WdHhsLV82bEN4SVozb0VoUHlScm1UZFVRWHFzUHlIY2NIc08wQXI2b2hfMmRLaVE4SHA3elVPbnlxNHBHdGxibUJRMW5mNktXaWxSRThMcXBMVlJkNm5WTEhvSGRDVE1JZw?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY01YUl85bkxWMDBjN1lpeHhPS1JncFFaQXhrbDV6MXdjeWFNT3lfOWIzWldWU3RPM21YSE5vbkxYVjB6TGFDaXd5ZnBMSHNHX2ttaWJ1WlpweGgyX1hDbzJybmV2eEY0WlhzblJ1Z01GMmtvalY4RjVJOUhiX3J3SHNWN25tSy14dFpPZ3I2cw?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51Rl9BT2JiZnNBNWJXYWtzRk5rMDVuVlZyMGxmUUp6MlRuWUJCM1lQcXNSdDZtV1hfYVRj?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzR6TnBfT25YM1dXRjdJTlVGdGlJYlZ5YU41eEJFVWJBTXhPVFpjYkFyQ2lFZ1lNRGJVUjJfUEZrLVdCQmJGdkRvVkVqT3l3ajA4RTM0U3I4c0pSNTl6WnpLcV9YVzUwcmc2cVRCb3FhbEFtaFBkTlpIRjRHWGV3dW5fODJkdm1abUh3YnFIaEtTNkVpSXpVeHZPdEE5NUw0Sll0Mlk0QXJBNDBBVnRuRl9XQkw?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEtvcm9fMUt5Y3hVdmtGV3RTaUlNbVFZTXBXbmN0SmFBY0otUDhWbmpCUGxQSEI4ZTVZYnNteUdscUphbzRlS3VkTksxUmh3aFY3dTJTWFRCb0U3UzI1M1J5OFFaeGZoeHdjcmE1akpObnNjME1qdTFjaGJPU1pRZkpseU9mQWZlSkpmSEhMVzc5X1FVazZ5b2J3?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObFZBTFVkVlp3SWFKTExnMk5Fc3pFNlRsSlRqUHJlYXNJekQ1UjBEU013dTJxSWJwcWJqXzJYODM0cHZKRGRQSC1uOXVXdDFvM25MYlp0U19TQlJyU1lwSTFSX0JfQ1htSHNZb2RhZDVrOEFQbi1RRWZiUlY1UFdELUR2dXBVTEVIcmtXenhUT1Z3cW9NTkhQY1JMejl1ci05OXZvamkwWHc4bTZpSXUyMGIwMC1WbDZzeHlmWllZSGM1VDh6WDNkZWpvLVJ2Z2JUTEpyMnYzYw?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0FISnFVdXgyNjE3R0RNVHpJMF9zSmpudUxvdVZZN2VBSERKTUM1U1R4S0x5a2xNaHFzR1I2bzQ1d2UtcGZZeVJJTUJNeHNrd0U3MXZXOTRFRUpTWEg3X3NrUDRSb0o5VjhaN2RUMFJLSEpnX29UTHRzUThtQm9UR21LMDczaUNzeS0wWHVqekpKSERhb0gxTThHMGNDRWhLNnY2b0U1djJBQmxSaUFyLUpaWWpqdjBGYm9YTS1zTmc2QjJM?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbnNTTUJPSWY1c1NXSFJrR1NWbU01Y0ZNQ1RVZHRtUmxaLUNaeXRiQ0FYUXhrTWhCQXdSbl9mNy1uS09BQVpxZGc4MEFWTEZycTNCUFVwMF9rTWFDaDFNSVNWbG9vN01pamotdzNVcXh6MjlRbGJ1eGNUT0hGYUlKLVB1TE5wZ0ZsYTd6QnprYUJJc2Z1WTJhVGZseDdiUHBPQUZHU1dCb2RIajlIdzJOQ1JQdGhHenFmX2pWUWROU3J1aFNWbnM0aFBhWVh4M2poWGdrR0w0UWoyZDdVOS1aQUNxT29fakV3NjUwU0ozNExXTEl6?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3haaFVMd1gxcTJaaFhETXhzQ3NQVFNuX2I0bEFvYmd1RzRYVWVWbkY3akw0ZGYtSzNzNlJOQ1JiMjhuTzNTRDdBOWZjVkNCamNmalhESnZRQkZLZ2N6MHI5cW4wY2NTYWhKT2FjamVhZDl2c19oS0xPTkVOTE5zMzdLS2ZoMm1qckdHcTZ3?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQaWRQdWdoNVM3LWtWNFI2LVdiWVlSeUJQM2pWQ253Ty1LMzZUMDN6eDBXbWNGM3pwYV8tbUhhNnV5Tlc4Z3A4VzAtR0l4dmFHMXU3Ykp1OEZZTTBVLXN0VHotV3hoM2hKSVFyTHpFckpnUk1hZENZLUY2T0s0Yms?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1A0QzZOTnNJNEc5bnpyaXVxckN4LWtuMl9mRzFlSkxNYUVtZ0thdlVkeVZfdUZzR3BnVTQyWkltYjNaLXZSZmh1cDVJeFphZW16b2NLOTBqMzRlU3h6cmZldHRQdzVteVVNY3k0aFhHaTN2M0dNWFk5cjZLVkRhMWxiZzltbVYyMnc?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQWN2R05XTVBoSlZ5YjU3dkY0VVYtYngzMDRHOVdjSzlyMzJiWDVnckpHcUVxN2l2UmQ4UElOVWFXYzM5UDBvMEVYUTI0TEJUbE1YMU12aXhrM0VGS0lHaW5rS0Zscmo4Wm55OW42RVBVX1A2ZVRuTkRYS1p2OUpUMTdxUlo?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOeDl1a2FMRzFYVWdrS19heDhNQWdrMjBIQW5ZYTVfSksyaEkwSDd2MEtYTEYwaU1vaHhWU2NyMlFfaGJWRi1xZ0VtSm5JYURON3BkV0dfSmw5TTBsTWlZTlhqR25IRFpYOUpUM09sWnBGM1BERHYtaUJMWnJrYWRDbUlPOU41Mk9Wbjg5SEg4VjR2QnNlX1Jtbnd1c0swd3JPR2pZRExhcktsUkpMWUwzS3FlTnFFeC1BOTY1S3MwbTZzcUk0ckZ0alR2Q3ItMHkxYjVPLUdTS1loZWJoX19XQTJ3VjNVOE9IQ3pnQVJUTVNJVE1GQkxYNUVMMkRBV3VOWjBXY0E1M3hXYXFtV0dWWE1FMV9XbWhqdzE4NXVIT0JQekJUMEZDd1FLeEh2UDQxT3lJNWRhOVd4ajY1VmpwOXhBUENZVlEzSG9QNHVxT1hwZmNhMHhhUUp1OTFPRnAyT0t5b0ltdV80c1dCa3VNS0o0U3RDSFE3RkRHczFoZw?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWlaQjFTaE53WlF2V2lhOW1DOTFqbVpjbkJZRzVnVFYydXRpRmhHU09BM3dvaV8tSnJKVVQ4VVNJalFoZ1RIenF3MlAtLTJpcGlkNXhOUmtqak5DUWZrdk5ub3FZSkdhMi1YMHpLcE5jdUtqZnB5ZGVKQ3NKdHdLOTRETlV1SGlOeVl6dTFOMGJUX0lMS1BRTTl3?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1hjdXJGQ1RJeWVTZXZ3YnlWblN0MU5FeEdTSjI4SmZwY0p2U0llMm0tLTBGT3FVc2Y1c1hmNHpoWjIzSG1sTjFGOEwwb1dWQng2OTAzZ1A5QVplNGZGQXRZN0dJVUpkdzMwZHo2ZUxWY2RmVGo4ZjNXem02Qng3cW1pLW1UOXZGOF9sT0dZc2tZbVluMThQVFQ2T2QtQzR0cDlQNC1WSnp4OXd0cC1Ec2JnM3RYeV9uTDhBQWdRa0ZQNEF3?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEJMR0JQRWh2SjBTcjVoVUJ5c0NlREVKWXlUSkpSM216Wm9yYTgxSUhHLTF3NUdDNlNjOWJMS0Y4bUNzX3FKT2ZDb0xuRFhRNVZvYjdNUnIwNFpsUWtBMERJUVgtVVZMWm52TkdDTU53UFg4MzdIOHdDYTdrQXBtMmowMm0tWEVPUG91OG9FYXdJUHB0T2hCNlZB?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVVNWlBqX25BN181YmUyQVROM2FDMFF6WjVtWjczaTB2cTdYcFFZTmNtOHRpQTEwTkE3NG5DQUIzWDFxOHJ5bEhpblhaZjc4aEhvYmFsZDBvckY0c2hZb1p0d1dNenpKcFJrci01TERiRGsybXVJYUUxc1R1NXU5c1Jwd3dKc1NDRUJ1d2djWTV3a0NEZ2owOUhTMWJScWFoRzVvZkN3aDNuWjNP?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnQ1ZEcwVGZCakRvcl83bGVVcUhLNDB0RUtSUTFad0RIQ0pRUjJZU2k4dDBIUDV2dC15VzlMTVVmNnFMUG0xbXlxLVU5Ul9jeHpqTXJBTDFEbURtVmZYYTEtaVNacHdjeXNMc3I4ZlJkX094Rml6NHFGaUxIUUcySmR0NHpUb1FKem5OMHFvNHRIcjFCVERLNkdPT0dIa3o0NWxzTXJudk5kaTA5NVZEMG1pN2pDdmlzdzF6eno2Qk1Ya2VtTGfSAcsBQVVfeXFMTUZJRXJNbHlja2JwVURsY19rNDZRN0hIM2dSSFVTVzBmZm5aVmhLSUM4UTJ0Sk5uNC1uc3RiXy1kbFczVm1fU2RvUTU0bndNNVdkMjloX3JyRWVxcy1EVEFHclBfQTJkcEkzazhEWnlMUGxscl9ORFR3d1R4Y3ZEQkZqSHphN09WQW5oeVZBMUMwX2pTWjJnbFFJU09jSVBKTXBvTDdOTHhRU1M5bTJJLTQwb1FxNVRaSmpxa1hBb0hveUFLczgzMzFPbHc?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWU5cUwzbWpXX2ltOEpCSy1sOXQ5aUt3VVhMdzAxeDVWQ0VWeHVXYzMwZEQ3d3FxV3U1MFhuQXhHanltMW81elNJRF9YOGdyZ3BSVUhXQXRkNk9TNHBqLVlXQ3pmUE1iVFBUTFVBR0gyYzQ3Yl85MERCRzhDdlVuM25R?oc=5": {
+    "first_emitted": "2026-12-07",
+    "last_emitted": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "score_at_emit": 0,
+    "digest_confirmed": false
   }
 }
