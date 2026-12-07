@@ -1877,3 +1877,16 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Mon 2026/12/07 12:08:46.00] === Pipeline complete (agent) ===
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-07T12:08:46Z] TARGET_DATE=2026-12-07 reason=gather_data_not_ready: src/gathered_archive/2026-12-07.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-06 items=59，非目標日期的新鮮資料；此為本日第一班（12 UTC），交由下一班（17:00 UTC）或 GitHub Actions 補齊後接手
 [cloud daily-news-pipeline-cloud STARTED 2026-12-07T17:07:29Z]
+[Mon 2026/12/07 18:11:19.00] === Agent pipeline start (2026-12-07) ===
+[Mon 2026/12/07 18:11:19.00] Step 0 昨日缺跑檢查 OK（news/2026-12-06.md 存在，無缺失）
+[Mon 2026/12/07 18:11:19.00] Step 0b 冪等閘 OK（news/2026-12-07.md 不存在，正常繼續）
+[Mon 2026/12/07 18:11:19.00] Step 1a 新聞抓取 SKIPPED（雲端由 GitHub Actions 負責抓料）；replay: src/gathered_archive/2026-12-07.json（55 則）
+[Mon 2026/12/07 18:11:19.00] Aggregator OK
+[Mon 2026/12/07 18:11:19.00] Step 1c emitted-cache 確認 OK（55 則）
+[Mon 2026/12/07 18:11:19.00] Wiki ingest OK（9 agent：模型/功能/商業/安全政策/社群/人物/分類複核/開發實務/投資分析；分類回退 0；排除複核 6 則維持；轉知 1 筆結案＋1 筆新開 H-c34d6c）
+[Mon 2026/12/07 18:11:19.00] Reader digest OK
+[Mon 2026/12/07 18:11:19.00] Building web reader...
+[Mon 2026/12/07 18:11:19.00] 測試全綠 - web build 放行
+[Mon 2026/12/07 18:11:19.00] Single push done (news + wiki + web)
+[Mon 2026/12/07 18:11:19.00] === Pipeline complete (agent) ===
+[cloud daily-news-pipeline-cloud complete 2026-12-07]
