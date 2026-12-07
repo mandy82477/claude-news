@@ -3,18 +3,18 @@ page: "topics/community-interfaces"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-02"
-last_news_update: "2026-12-02"
+last_updated: "2026-12-07"
+last_news_update: "2026-12-07"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 4
+days_since_news_subtree: 0
 inbound_links: 1
-attribution_count: 31
-attribution_last: "2026-12-02"
-top_source: "hacker-news"
+attribution_count: 32
+attribution_last: "2026-12-07"
+top_source: "github"
 pending_count: 0
 pending_overdue: 0
 pending_next_review: null

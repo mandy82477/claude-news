@@ -1,19 +1,19 @@
 ---
 page: "topics/code-quality-decline"
 kind: "topic"
-status: "monitoring（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-11-15 後日報無新社群訊號，有新訊號即回 ongoing）"
+status: "ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）"
 domain: "🌐 社群"
-last_updated: "2026-12-05"
-last_news_update: "2026-11-15"
-status_main: "monitoring"
-days_since_news: 21
+last_updated: "2026-12-07"
+last_news_update: "2026-12-07"
+status_main: "ongoing"
+days_since_news: 0
 parent: null
 children: "['topics/code-quality-decline-archive']"
 page_role: "hub"
-days_since_news_subtree: 21
+days_since_news_subtree: 0
 inbound_links: 47
-attribution_count: 55
-attribution_last: "2026-11-15"
+attribution_count: 58
+attribution_last: "2026-12-07"
 top_source: "reddit"
 pending_count: 1
 pending_overdue: 1

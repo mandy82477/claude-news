@@ -4,24 +4,24 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-11-14"
-last_news_update: "2026-10-04"
+last_updated: "2026-12-07"
+last_news_update: "2026-12-07"
 status_main: "active"
-days_since_news: 63
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 63
+days_since_news_subtree: 0
 inbound_links: 3
-attribution_count: 2
-attribution_last: "2026-10-04"
+attribution_count: 3
+attribution_last: "2026-12-07"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0
 pending_next_review: "2026-12-14"
 pending_signalled: 0
 staleness_exempt: null
-signal: "休眠"
+signal: "孤島"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Sridhar Vembu

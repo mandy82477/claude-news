@@ -522,19 +522,9 @@
   "preview": "Managed Agents：SDK 新增 Amazon Bedrock 支援：anthropic-sdk-typescript sdk-v1.16.0／anthropic-sdk-python v2.16.0 新增 Claude Managed Agents 於 Amazon Bedrock 的支援，另新增 stor",
   "sedimentedToday": [
     {
-      "id": "dario-amodei",
-      "name": "Dario Amodei",
-      "pageType": "entity"
-    },
-    {
       "id": "mustafa-suleyman",
       "name": "Mustafa Suleyman",
       "pageType": "entity"
-    },
-    {
-      "id": "anthropic-business-risks",
-      "name": "Anthropic 風險與商業模式：哪裡會出事、怎麼賺錢",
-      "pageType": "topic"
     },
     {
       "id": "anthropic-partnerships-compute",
@@ -549,16 +539,6 @@
     {
       "id": "community-cost",
       "name": "社群做法：token、成本與模型路由",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-interfaces",
-      "name": "社群做法：手機遠端、介面與 agent 可視化",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-multi-agent",
-      "name": "社群做法：多 agent 怎麼分工與協調",
       "pageType": "topic"
     },
     {

@@ -437,11 +437,6 @@
       "id": "claude-workspace-suite",
       "name": "Claude 協作三件組（Whiteboards、Sheets、Data）",
       "pageType": "entity"
-    },
-    {
-      "id": "code-quality-decline",
-      "name": "Claude Code 效能退步事件",
-      "pageType": "topic"
     }
   ],
   "reader": {
