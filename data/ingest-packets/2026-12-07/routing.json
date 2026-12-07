@@ -1,0 +1,499 @@
+{
+  "https://status.claude.com/incidents/ghh37vs48662": {
+    "title": "[Status] Elevated errors for multiple models",
+    "source": "Anthropic Status",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/EricJujianZou/rederive": {
+    "title": "EricJujianZou/rederive",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/localixai/localix-code": {
+    "title": "localixai/localix-code",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/danjdewhurst/story-skills": {
+    "title": "danjdewhurst/story-skills",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/KettuAI/Kettu": {
+    "title": "KettuAI/Kettu",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://twitter.com/game00dev/status/2129709935953076495": {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "source": "Hacker News",
+    "categories": [
+      "社群",
+      "開發實務"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/hridaya423/phonedriver": {
+    "title": "hridaya423/phonedriver",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/ClickHouse/loom": {
+    "title": "ClickHouse/loom",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/44763": {
+    "title": "Show timestamps on conversation messages",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/22931": {
+    "title": "[BUG] I archived my Claude Cowork chats and they are nowhere to be found.",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/57371": {
+    "title": "Claude Desktop (Windows): provide a way to disable the bundled Cowork background service (CoworkVMService) for users who don't use Cowork",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d": {
+    "title": "Harry Potter publisher gets £7.2M payout from Anthropic",
+    "source": "Hacker News",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98": {
+    "title": "The AI said it added one line. The branch had zero changes.",
+    "source": "dev.to / #claudecode",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://thomask.github.io/WaveformQL/": {
+    "title": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://facescanlab.com/": {
+    "title": "Show HN: FaceScan Lab – 478-landmark facial anthropometry 100% in browser WASM",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "與 Claude/Anthropic 生態系無關，純人臉分析 WASM 工具",
+    "note": ""
+  },
+  "https://github.com/qaml-ai/run": {
+    "title": "Show HN: Open-Source Claude Managed Agents Built on Cloudflare Workers",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://twitter.com/adamhincu/status/2129702073843241006": {
+    "title": "Show HN: I made this video with Claude and Motion Crackers",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.ycombinator.com/item?id=50793782": {
+    "title": "Show HN: HK resellers are offering Claude/Codex offers 90% off",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/tonylee2016/guardians_of_the_token": {
+    "title": "Show HN: Guardians of the Token – save Claude Code tokens, keep secrets local",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/aalquwayfili/camera-ready-skills": {
+    "title": "Show HN: A Claude skill for a last check on your camera-ready submission",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/danielyj147/imgpeek": {
+    "title": "Show HN: Imgpeek – images and video frames in your terminal and in Claude Code",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/vrknetha/symphony-forge": {
+    "title": "Show HN: Symphony Forge – Claude builds, Codex reviews, Gemini reads the plan",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://kuber.studio/#/claude": {
+    "title": "Show HN: A static Unix-like website that runs Claude Code, Codex and Git",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://heyweb.ai/": {
+    "title": "Show HN: I built my wife a way to deploy Claude Code sites her clients can edit",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTFBGejVaNEU1YmZBb2FhX2JBNjI2VTlJcHBNZUtydWt1UnUtNExvNGhUdm1oX25qbnE0aENHYWoyVURSNmVxUUI1S1ZQWDAzcjVOT29qMW1xZDFHeUx2X2FZMWxXdjNQaVN5UlFWY1N1Y1JFQQ?oc=5": {
+    "title": "Anthropic shares guarded AI data as labs weigh development limits - The Rundown AI",
+    "source": "Google News / The Rundown AI",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUc2M2FOMGlrbHFXRkZMQm9TUUNEZFVfLWhBR1hFYk8zbG9YV2hlNTNVdFJmQzRFNGQ3NjZfcWtxbjZ1aklKMVVack82ZHkxQ05wLUlUUlZBZ0JvUWgwelhoMV9YX2FWNGJFYmhydDBPNTcyc2dqN2R1X2FKeGtweFhkUGlYQS1yVjdsTnQ0a2hkSEFkZkl6bVU3TlFEcnd1b2hN?oc=5": {
+    "title": "Two San Francisco AI firms raise $3 billion each as Anthropic's IPO cools and OpenAI stalls - The Business Journals",
+    "source": "Google News / The Business Journals",
+    "categories": [],
+    "reason": "純資本敘事，與 Claude/Anthropic 經營事實無關",
+    "note": "",
+    "summary_override": "報導稱兩家舊金山 AI 公司各募得 30 億美元，襯托 Anthropic IPO 熱度降溫、OpenAI 停滯。"
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUdoSFNWb2xNSHBSQk55Q1AwRGMwcjFYbTZjd0dFbWxEbDIzUE1sTmh2X3kwYkgxeEJ3LW15bVNaWmNkRUM5QUFBVk5kSEVLYXBtQzA3OGlqT0Rnb0VaTmEwOU5Va0xySzVVd1JkdzU1QjBzT0xYc0lsOXpNWFBWOWVDV0xwVTlGVVV0a0hxMVhBbkpENVUwczJDVlRpeWpDMjB1SnpBX1REbmtwbHc?oc=5": {
+    "title": "Premarket movers: Tesla drops; Nvidia, Anthropic slides - Investing.com",
+    "source": "Google News / Investing.com",
+    "categories": [],
+    "reason": "純資本敘事，個股盤前漫談",
+    "note": "",
+    "summary_override": "財經報導列今日盤前重點：Tesla 下跌，Nvidia 與 Anthropic 股價走弱。"
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE56WVFTS0RSNERhck01OWVBYmFQbzZPZ21KTmtianozbDhpcUdBMEVLc19vamlkZi00RHZrclFFTldDOTBrUWlMYy1UY1QzeWx6dFdva1paMGF1WVlaaHZtNk9fQkU5NGdUak9sUkhVYmwyWkRHTmkyVDNnZE1Sdw?oc=5": {
+    "title": "Anthropic tests Auto model router for Claude Enterprise in private beta - Crypto Briefing",
+    "source": "Google News / Crypto Briefing",
+    "categories": [
+      "商業",
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0RMMjYyYzZDb0ZQRklRczRyOWVvMTJ1ellwUGphUGlGaTBnS2tjc0pseENPNXJsSTgxbk5WdHhsLV82bEN4SVozb0VoUHlScm1UZFVRWHFzUHlIY2NIc08wQXI2b2hfMmRLaVE4SHA3elVPbnlxNHBHdGxibUJRMW5mNktXaWxSRThMcXBMVlJkNm5WTEhvSGRDVE1JZw?oc=5": {
+    "title": "Anthropic tests Auto router for Claude Enterprise in beta - TestingCatalog AI News",
+    "source": "Google News / TestingCatalog AI News",
+    "categories": [
+      "商業",
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5": {
+    "title": "Anthropic CEO backs AI pause on one condition - Fox Business",
+    "source": "Google News / Fox Business",
+    "categories": [
+      "安全政策",
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY01YUl85bkxWMDBjN1lpeHhPS1JncFFaQXhrbDV6MXdjeWFNT3lfOWIzWldWU3RPM21YSE5vbkxYVjB6TGFDaXd5ZnBMSHNHX2ttaWJ1WlpweGgyX1hDbzJybmV2eEY0WlhzblJ1Z01GMmtvalY4RjVJOUhiX3J3SHNWN25tSy14dFpPZ3I2cw?oc=5": {
+    "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes - Help Net Security",
+    "source": "Google News / Help Net Security",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5": {
+    "title": "Anthropic CEO says US should only pause AI development if China does too - Reuters",
+    "source": "Google News / Reuters",
+    "categories": [
+      "安全政策",
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51Rl9BT2JiZnNBNWJXYWtzRk5rMDVuVlZyMGxmUUp6MlRuWUJCM1lQcXNSdDZtV1hfYVRj?oc=5": {
+    "title": "The Bug Bounty Target That Tried to Hack the Hacker: Prompt Injection Against AI Pentest Agents + Video - Howl.Link",
+    "source": "Topic Watch / ai-agent-safety",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzR6TnBfT25YM1dXRjdJTlVGdGlJYlZ5YU41eEJFVWJBTXhPVFpjYkFyQ2lFZ1lNRGJVUjJfUEZrLVdCQmJGdkRvVkVqT3l3ajA4RTM0U3I4c0pSNTl6WnpLcV9YVzUwcmc2cVRCb3FhbEFtaFBkTlpIRjRHWGV3dW5fODJkdm1abUh3YnFIaEtTNkVpSXpVeHZPdEE5NUw0Sll0Mlk0QXJBNDBBVnRuRl9XQkw?oc=5": {
+    "title": "How OpenAI & Anthropic AI Models Exposed Encryption Flaws - AI Magazine",
+    "source": "Google News / AI Magazine",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEtvcm9fMUt5Y3hVdmtGV3RTaUlNbVFZTXBXbmN0SmFBY0otUDhWbmpCUGxQSEI4ZTVZYnNteUdscUphbzRlS3VkTksxUmh3aFY3dTJTWFRCb0U3UzI1M1J5OFFaeGZoeHdjcmE1akpObnNjME1qdTFjaGJPU1pRZkpseU9mQWZlSkpmSEhMVzc5X1FVazZ5b2J3?oc=5": {
+    "title": "AWS and Anthropic Bring Claude AI Models to Customers’ On-Premises Data Centres - TechAfrica News",
+    "source": "Google News / TechAfrica News",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObFZBTFVkVlp3SWFKTExnMk5Fc3pFNlRsSlRqUHJlYXNJekQ1UjBEU013dTJxSWJwcWJqXzJYODM0cHZKRGRQSC1uOXVXdDFvM25MYlp0U19TQlJyU1lwSTFSX0JfQ1htSHNZb2RhZDVrOEFQbi1RRWZiUlY1UFdELUR2dXBVTEVIcmtXenhUT1Z3cW9NTkhQY1JMejl1ci05OXZvamkwWHc4bTZpSXUyMGIwMC1WbDZzeHlmWllZSGM1VDh6WDNkZWpvLVJ2Z2JUTEpyMnYzYw?oc=5": {
+    "title": "Prediction: This Is What $15,000 Split Between Nvidia, SpaceX, and Anthropic Will Be Worth in 2028 - The Motley Fool",
+    "source": "Google News / The Motley Fool",
+    "categories": [],
+    "reason": "純資本敘事，個股配置預測",
+    "note": "",
+    "summary_override": "財經部落格文章預測若將 1.5 萬美元平均分配買 Nvidia、SpaceX、Anthropic，2028 年可能值多少錢。"
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0FISnFVdXgyNjE3R0RNVHpJMF9zSmpudUxvdVZZN2VBSERKTUM1U1R4S0x5a2xNaHFzR1I2bzQ1d2UtcGZZeVJJTUJNeHNrd0U3MXZXOTRFRUpTWEg3X3NrUDRSb0o5VjhaN2RUMFJLSEpnX29UTHRzUThtQm9UR21LMDczaUNzeS0wWHVqekpKSERhb0gxTThHMGNDRWhLNnY2b0U1djJBQmxSaUFyLUpaWWpqdjBGYm9YTS1zTmc2QjJM?oc=5": {
+    "title": "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement - Euronews.com",
+    "source": "Google News / Euronews.com",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbnNTTUJPSWY1c1NXSFJrR1NWbU01Y0ZNQ1RVZHRtUmxaLUNaeXRiQ0FYUXhrTWhCQXdSbl9mNy1uS09BQVpxZGc4MEFWTEZycTNCUFVwMF9rTWFDaDFNSVNWbG9vN01pamotdzNVcXh6MjlRbGJ1eGNUT0hGYUlKLVB1TE5wZ0ZsYTd6QnprYUJJc2Z1WTJhVGZseDdiUHBPQUZHU1dCb2RIajlIdzJOQ1JQdGhHenFmX2pWUWROU3J1aFNWbnM0aFBhWVh4M2poWGdrR0w0UWoyZDdVOS1aQUNxT29fakV3NjUwU0ozNExXTEl6?oc=5": {
+    "title": "Claude Says Issue Affecting Claude.AI, Claude API, Claude Code, Claude Cowork Has Been Resolved - TradingView",
+    "source": "Google News / TradingView",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5": {
+    "title": "Anthropic CEO Says US Shouldn’t Pause AI Unless China Joins - Bloomberg.com",
+    "source": "Google News / Bloomberg.com",
+    "categories": [
+      "安全政策",
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3haaFVMd1gxcTJaaFhETXhzQ3NQVFNuX2I0bEFvYmd1RzRYVWVWbkY3akw0ZGYtSzNzNlJOQ1JiMjhuTzNTRDdBOWZjVkNCamNmalhESnZRQkZLZ2N6MHI5cW4wY2NTYWhKT2FjamVhZDl2c19oS0xPTkVOTE5zMzdLS2ZoMm1qckdHcTZ3?oc=5": {
+    "title": "Claude Code Spends Your Tokens on Reports About Its Own Errors: The Feature Is Enabled by Default - Root-Nation.com",
+    "source": "Google News / Root-Nation.com",
+    "categories": [
+      "社群",
+      "開發實務"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQaWRQdWdoNVM3LWtWNFI2LVdiWVlSeUJQM2pWQ253Ty1LMzZUMDN6eDBXbWNGM3pwYV8tbUhhNnV5Tlc4Z3A4VzAtR0l4dmFHMXU3Ykp1OEZZTTBVLXN0VHotV3hoM2hKSVFyTHpFckpnUk1hZENZLUY2T0s0Yms?oc=5": {
+    "title": "Claude identifies cause of elevated errors as most models recover - Crypto Briefing",
+    "source": "Google News / Crypto Briefing",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1A0QzZOTnNJNEc5bnpyaXVxckN4LWtuMl9mRzFlSkxNYUVtZ0thdlVkeVZfdUZzR3BnVTQyWkltYjNaLXZSZmh1cDVJeFphZW16b2NLOTBqMzRlU3h6cmZldHRQdzVteVVNY3k0aFhHaTN2M0dNWFk5cjZLVkRhMWxiZzltbVYyMnc?oc=5": {
+    "title": "Agents Office manages Claude Code agents - Dynamic Business",
+    "source": "Google News / Dynamic Business",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": {
+    "title": "LLM UI Smells & How to Avoid Them",
+    "source": "Blog / Simon Willison",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQWN2R05XTVBoSlZ5YjU3dkY0VVYtYngzMDRHOVdjSzlyMzJiWDVnckpHcUVxN2l2UmQ4UElOVWFXYzM5UDBvMEVYUTI0TEJUbE1YMU12aXhrM0VGS0lHaW5rS0Zscmo4Wm55OW42RVBVX1A2ZVRuTkRYS1p2OUpUMTdxUlo?oc=5": {
+    "title": "Want an AI agent to do something it refused? Put the request in its plan - Help Net Security",
+    "source": "Topic Watch / ai-agent-safety",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOeDl1a2FMRzFYVWdrS19heDhNQWdrMjBIQW5ZYTVfSksyaEkwSDd2MEtYTEYwaU1vaHhWU2NyMlFfaGJWRi1xZ0VtSm5JYURON3BkV0dfSmw5TTBsTWlZTlhqR25IRFpYOUpUM09sWnBGM1BERHYtaUJMWnJrYWRDbUlPOU41Mk9Wbjg5SEg4VjR2QnNlX1Jtbnd1c0swd3JPR2pZRExhcktsUkpMWUwzS3FlTnFFeC1BOTY1S3MwbTZzcUk0ckZ0alR2Q3ItMHkxYjVPLUdTS1loZWJoX19XQTJ3VjNVOE9IQ3pnQVJUTVNJVE1GQkxYNUVMMkRBV3VOWjBXY0E1M3hXYXFtV0dWWE1FMV9XbWhqdzE4NXVIT0JQekJUMEZDd1FLeEh2UDQxT3lJNWRhOVd4ajY1VmpwOXhBUENZVlEzSG9QNHVxT1hwZmNhMHhhUUp1OTFPRnAyT0t5b0ltdV80c1dCa3VNS0o0U3RDSFE3RkRHczFoZw?oc=5": {
+    "title": "Zoho founder Sridhar Vembu on 'conspiracy theory' claiming Anthropic and OpenAI behind Jensen Huang 'scandal'; calls it 'core conflict'; says: Right way to go is old IBM and new Apple approach - The Times of India",
+    "source": "Google News / The Times of India",
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5": {
+    "title": "Claude Code is spending your tokens writing bug reports about itself, and it's on by default - Notebookcheck",
+    "source": "Google News / Notebookcheck",
+    "categories": [
+      "社群",
+      "開發實務"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/": {
+    "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+    "source": "Blog / Meta Newsroom",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWlaQjFTaE53WlF2V2lhOW1DOTFqbVpjbkJZRzVnVFYydXRpRmhHU09BM3dvaV8tSnJKVVQ4VVNJalFoZ1RIenF3MlAtLTJpcGlkNXhOUmtqak5DUWZrdk5ub3FZSkdhMi1YMHpLcE5jdUtqZnB5ZGVKQ3NKdHdLOTRETlV1SGlOeVl6dTFOMGJUX0lMS1BRTTl3?oc=5": {
+    "title": "Anthropic warns AI’s coding boom is coming for many companies - Yahoo Finance",
+    "source": "Google News / Yahoo Finance",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1hjdXJGQ1RJeWVTZXZ3YnlWblN0MU5FeEdTSjI4SmZwY0p2U0llMm0tLTBGT3FVc2Y1c1hmNHpoWjIzSG1sTjFGOEwwb1dWQng2OTAzZ1A5QVplNGZGQXRZN0dJVUpkdzMwZHo2ZUxWY2RmVGo4ZjNXem02Qng3cW1pLW1UOXZGOF9sT0dZc2tZbVluMThQVFQ2T2QtQzR0cDlQNC1WSnp4OXd0cC1Ec2JnM3RYeV9uTDhBQWdRa0ZQNEF3?oc=5": {
+    "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic - TIKR.com",
+    "source": "Google News / TIKR.com",
+    "categories": [
+      "模型",
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEJMR0JQRWh2SjBTcjVoVUJ5c0NlREVKWXlUSkpSM216Wm9yYTgxSUhHLTF3NUdDNlNjOWJMS0Y4bUNzX3FKT2ZDb0xuRFhRNVZvYjdNUnIwNFpsUWtBMERJUVgtVVZMWm52TkdDTU53UFg4MzdIOHdDYTdrQXBtMmowMm0tWEVPUG91OG9FYXdJUHB0T2hCNlZB?oc=5": {
+    "title": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - Yahoo Finance",
+    "source": "Google News / Yahoo Finance",
+    "categories": [],
+    "reason": "純資本敘事，個股一年後股價預測",
+    "note": "",
+    "summary_override": "財經報導整理華爾街分析師對 Anthropic 股價一年後走勢的預測。"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5": {
+    "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
+    "source": "Google News / The Information",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5": {
+    "title": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet - Barron's",
+    "source": "Google News / Barron's",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVVNWlBqX25BN181YmUyQVROM2FDMFF6WjVtWjczaTB2cTdYcFFZTmNtOHRpQTEwTkE3NG5DQUIzWDFxOHJ5bEhpblhaZjc4aEhvYmFsZDBvckY0c2hZb1p0d1dNenpKcFJrci01TERiRGsybXVJYUUxc1R1NXU5c1Jwd3dKc1NDRUJ1d2djWTV3a0NEZ2owOUhTMWJScWFoRzVvZkN3aDNuWjNP?oc=5": {
+    "title": "What the Anthropic IPO Really Means for the AI Trade - InvestorPlace",
+    "source": "Google News / InvestorPlace",
+    "categories": [],
+    "reason": "純資本敘事，IPO 對 AI 交易意義的市場評論",
+    "note": "",
+    "summary_override": "財經評論文章討論 Anthropic IPO 對整體 AI 概念股交易的意義。"
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnQ1ZEcwVGZCakRvcl83bGVVcUhLNDB0RUtSUTFad0RIQ0pRUjJZU2k4dDBIUDV2dC15VzlMTVVmNnFMUG0xbXlxLVU5Ul9jeHpqTXJBTDFEbURtVmZYYTEtaVNacHdjeXNMc3I4ZlJkX094Rml6NHFGaUxIUUcySmR0NHpUb1FKem5OMHFvNHRIcjFCVERLNkdPT0dIa3o0NWxzTXJudk5kaTA5NVZEMG1pN2pDdmlzdzF6eno2Qk1Ya2VtTGfSAcsBQVVfeXFMTUZJRXJNbHlja2JwVURsY19rNDZRN0hIM2dSSFVTVzBmZm5aVmhLSUM4UTJ0Sk5uNC1uc3RiXy1kbFczVm1fU2RvUTU0bndNNVdkMjloX3JyRWVxcy1EVEFHclBfQTJkcEkzazhEWnlMUGxscl9ORFR3d1R4Y3ZEQkZqSHphN09WQW5oeVZBMUMwX2pTWjJnbFFJU09jSVBKTXBvTDdOTHhRU1M5bTJJLTQwb1FxNVRaSmpxa1hBb0hveUFLczgzMzFPbHc?oc=5": {
+    "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business",
+    "source": "Google News / Fox Business",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWU5cUwzbWpXX2ltOEpCSy1sOXQ5aUt3VVhMdzAxeDVWQ0VWeHVXYzMwZEQ3d3FxV3U1MFhuQXhHanltMW81elNJRF9YOGdyZ3BSVUhXQXRkNk9TNHBqLVlXQ3pmUE1iVFBUTFVBR0gyYzQ3Yl85MERCRzhDdlVuM25R?oc=5": {
+    "title": "Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day. - Business Insider",
+    "source": "Google News / Business Insider",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  }
+}
