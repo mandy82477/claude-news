@@ -1890,3 +1890,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Mon 2026/12/07 18:11:19.00] Single push done (news + wiki + web)
 [Mon 2026/12/07 18:11:19.00] === Pipeline complete (agent) ===
 [cloud daily-news-pipeline-cloud complete 2026-12-07]
+[cloud daily-news-pipeline-cloud STARTED 2026-12-07T22:07:36Z]
