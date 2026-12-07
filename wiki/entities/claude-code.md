@@ -32,12 +32,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-06
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
-> **最新動態**（2026-12-06）
-> - **已知問題**：Claude in Chrome 全面封鎖 amazon.com（#114233，104 則留言）；VS Code「tool use concurrency」錯誤（#20571）留言衝上 134 則，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **版本**：v2.1.337 為 Mods 面板捲動、按鍵組合與 Markdown 連結等介面小幅更新，詳見 [[entities/claude-code-releases|版本]]。
+> **最新動態**（2026-12-07）
+> - **已知問題**：Anthropic Status 多模型錯誤率升高已於 08:21 UTC 解決；#22931 Cowork 存檔後對話消失留言衝上 43 則，詳見 [[entities/claude-code-known-issues|已知問題]]。
 
 ---
 
@@ -47,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-06 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-07 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-06 |
 | hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-06 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
@@ -110,6 +109,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期報導（尚待官方佐證）：**
 
+- ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21）｜**TestingCatalog、Crypto Briefing 同日報導 Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：路由依據與涵蓋模型未附。
 - ❓ **待查證**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2026-12-18）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
 - ❓ **待查證**（標 2026-12-04｜查 400K、summarize｜複 2026-12-18）｜**The New Stack 報導 Claude Code 自動摘要 session 的門檻從 100 萬 token 降到 40 萬 token**（2026-12-04，僅標題）：官方尚未就此變更發布說明；官方文件與 changelog 未見對應項目。
 - ❓ **待查證**（標 2026-12-04｜查 Vercel、extraction｜複 2026-12-18）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
@@ -192,6 +192,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **社群工具 token-savior 自測宣稱優於 Claude Code 原生編碼表現（2026-10-07，Mibayy/token-savior GitHub repo 自述）**：作者自測稱 Claude Code 原生（plain）基準正確率 78.3%，低於其工具版本；證據等級僅作者自測，未附第三方覆核方法論或測試環境細節，僅供參考。
 - **ZDNET 一篇文章稱實測改用免費本地 AI 工具組取代 Claude Code（2026-11-06，僅標題可用）**：報導僅標題層級資訊，未附測試方法、任務類型或結論方向，證據等級薄弱，不確定結果孰優孰劣。
+- **microsoft/FreeHand 自稱在多項前沿模型測試中打敗 Claude Code 等同類 agent harness（GitHub Search，2026-12-06）**：證據等級僅摘要可讀，評測方法與題目集未全載，未見第三方覆核。
 
 
 ---

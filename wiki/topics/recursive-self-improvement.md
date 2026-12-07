@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-06
+**最後更新：** 2026-12-07
 **最後新聞更新：** 2026-12-06
 
-> **外界延燒 Anthropic 信任赤字：LessWrong 長文衝上 HN 369 分**（2026-12-06）
-> 公司端見 [[topics/rsi-company-disclosures]]；外界端（LessWrong 質疑 Anthropic 近期作為是否偏離安全理念，延續 Amodei「速限」構想等既有批評系列）見 [[topics/rsi-warnings-reactions]]。
+> **Amodei 將「暫停 AI 開發」主張加上條件：美國只有中國同步才該暫停**（2026-12-07）
+> 公司端見 [[topics/rsi-company-disclosures]]；外界端（Reuters、Fox Business、Bloomberg 同日報導，延續 11-30 呼籲用法律放慢推進的既有批評系列）見 [[topics/rsi-warnings-reactions]]。
 ---
 
 ## 摘要

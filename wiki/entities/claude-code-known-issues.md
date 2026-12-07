@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-06
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-06）
-> - **🔌 平台相容性**：新增 Claude in Chrome 全面封鎖 amazon.com（#114233，104 則留言）；VS Code「tool use concurrency」錯誤（#20571）留言衝上 134 則。
-> - **🧠 行為與品質**：auto-memory 索引載入狀態無從判斷（#82056）留言來到 81 則。
+> **最新動態**（2026-12-07）
+> - **🌐 服務穩定性**：Anthropic Status 多模型錯誤率升高（12-07 07:16–08:21 UTC 已解決）新增一筆事故記錄。
+> - **🔌 平台相容性**：CoworkVMService 停用請求（#57371）留言衝上 40 則；對話時間戳記請求（#44763）留言衝上 44 則、👍120。
 
 ---
 
@@ -309,7 +309,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Routines 每次執行留下一個 session，Desktop app 僅能逐一刪除**（[naw103/claude-routine-cleanup](https://github.com/naw103/claude-routine-cleanup)，2026-10-03）：單一使用者回報一個 routine 累積 618 個未清理 session；社群 skill 用官方工具批次刪（每批 25 筆走核准卡）繞過；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：跨 session 交接與延續（GitHub issue #11455，累積 37 則留言、25 個讚，2026-10-03）**：提案者希望 Claude Code 支援 session 交接，讓工作能在新 session 接續；本站來源未見官方回應。與跨 session 記憶（#14227）同屬延續性缺口。
 - 🔴 **未修復**｜**功能請求：Cowork 專案可移除已加入的本機資料夾（GitHub issue #40043，累積 32 則留言、103 個讚，2026-10-01）**：使用者呼籲 Cowork 專案的 context 能移除已加入的本機資料夾，目前僅能新增無法移除；官方尚未回應或排入路線圖。
-- 🔴 **未修復**｜**靜默資料遺失：session 紀錄無預警消失、不可復原**：#22931 Cowork 存檔後對話消失；#26452 Desktop 登出重啟後全部消失；#59248 Cursor 擴充套件清理悄悄刪光紀錄（累積 68 則留言、49 讚，11-25 更新；#26452 最新 56 則留言、34 讚，11-23 更新）；官方未回應任一則。
+- 🔴 **未修復**｜**靜默資料遺失：session 紀錄無預警消失、不可復原**：#22931 Cowork 存檔後對話消失（43留言39讚）；#26452 Desktop 登出重啟後全部消失；#59248 Cursor 擴充套件清理悄悄刪光紀錄（累積 68 則留言、49 讚，11-25 更新；#26452 最新 56 則留言、34 讚，11-23 更新）；官方未回應任一則。
 - 🔴 **未修復**｜**功能請求：刪除 Claude Code session（GitHub issue #13514，累積 49 則留言、114 個讚，首見 2026-08-17，2026-10-24 互動數更新）**：使用者呼籲提供刪除既有 session 紀錄的機制，目前僅能保留或 resume，無法主動清除不需要的 session；長期未獲官方回應或排入路線圖的熱門請求之一。
 - ⛔ **官方拒修**（NOT_PLANNED，2026-05-25）｜**功能請求：跨 session 持久記憶（GitHub issue #14227，累積 34 則留言、11 個讚，2026-08-09）**：使用者反映 Claude Code 每次啟動皆從零開始，缺乏跨 session 記憶；與跨 compaction 記憶訴求（issue #34556）、彙整提案 #47023 同屬記憶延續性缺口；官方標記 NOT_PLANNED 不排入路線圖。
 - ✅ **已修復**（2026-08-17 CLOSED／COMPLETED）｜**提案：開放 compact／session 生命週期 hooks 供外部記憶層串接（GitHub issue #47023，累積 41 則留言、4 個讚，2026-08-04）**：彙整 5 個既有持久記憶 issue（含 #14227、#34556），呼籲官方開放 hook 供外部記憶層串接；官方答：`PreCompact`／`PostCompact`／`SessionStart`／`SessionEnd` 四個 hook 今天都有。
@@ -434,7 +434,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**滑鼠滾輪捲動的是輸入歷史而非對話歷史（GitHub issue #12953，累積 28 則留言、23 個讚，2026-10-31）**：與 v2.1.150 起滾輪誤判為方向鍵的 #65833（見「行為與品質」）症狀相近；官方尚未回應。
 - 🔴 **未修復**｜**claude.ai/code 深色模式改版觀感不如舊版（GitHub issue #48158，累積 34 則留言、71 個讚，2026-10-27）**：常用深色模式瀏覽 claude.ai/code 的使用者反映新版觀感是倒退；官方尚未回應或提供恢復舊版選項。
 - 🔴 **未修復**｜**功能請求：Remote Control 連線工作階段支援語音朗讀回覆與語音模式（GitHub issue #42700，累積 32 則留言、49 個讚，2026-10-27）**：使用者希望 Remote Control 能加上 TTS 朗讀 Claude 回覆與語音輸入模式，方便雙手不便看螢幕時使用；官方尚未回應或排入路線圖。
-- 🔴 **未修復**｜**功能請求：Windows 版 Claude Desktop 提供關閉內建 Cowork 背景服務（CoworkVMService）的選項（GitHub issue #57371，累積 33 則留言、67 個讚，2026-10-31 互動數更新）**：不使用 Cowork 的使用者希望能停用隨附啟動的 CoworkVMService 背景服務；官方尚未回應或提供設定選項。
+- 🔴 **未修復**｜**功能請求：Windows 版 Claude Desktop 提供關閉內建 Cowork 背景服務（CoworkVMService）的選項（GitHub issue #57371，累積 40 則留言、77 個讚，2026-12-07 互動數更新）**：不使用 Cowork 的使用者希望能停用隨附啟動的 CoworkVMService 背景服務；官方尚未回應或提供設定選項。
 - 🔴 **未修復**｜**Windows：VS Code 擴充功能編輯檔案時觸發當機，`_claude_fs_right:<file>` 相對路徑無法解析（GitHub issue #3381，累積 56 則留言、46 個讚，2026-10-24，今日互動量最高）**：PowerShell 安裝下讀檔正常，編輯檔案時擲出相對路徑解析錯誤並當機；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：支援 AGENTS.md 與 `.agents/skills/`（GitHub issue #31005，累積 38 則留言、643 個讚，2026-10-20 首見，2026-11-18 互動數更新）**：社群自 2025 年 8 月起持續要求，官方尚未回應或排入路線圖；相關脈絡見下方「已修復」issue #6235。
   - `.agents/skills/` 目錄慣例未涵蓋在 v2.1.277 AGENTS.md 支援範圍內，與既有 [[topics/official-community-gap]] ⟨G-08⟩ 缺口相符。
@@ -474,7 +474,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**GitHub connector 可連結帳號內所有 repository 卻無法讀取任何內容，回報為近期功能退化（GitHub issue #71542，累積 71 則留言、77 個讚，首見 2026-07-18，2026-11-01 互動數更新）**：帳號全域皆受影響，公開與私有 repo 皆然；官方尚未回應。
   - 標題明確標註為近期發生的功能退化（regression）；與既有「GitHub Connector 已在 Claude Desktop 連結卻未被識別」（issue #32479）同屬 GitHub connector 可靠性問題但現象不同，暫分列追蹤。
 - 🔴 **未修復**｜**個人帳號（非組織）GitHub repo 不顯示於 Claude web，僅組織帳號正常（GitHub issue #18467，38 則留言、86 個讚，2026-10-09）**：個人帳號名下 repo 在 claude.ai/code 清單中不會出現，組織帳號正常；獨立開發者會直接撞到此限制；官方尚未回應。
-- 🔴 **未修復**｜**功能請求：對話訊息加上時間戳記，方便監控長時間背景 agent 工作進度（GitHub issue #44763，累積 41 則留言、108 個讚，首見 2026-07-18，2026-11-01 互動數更新）**：使用者希望能在使用者與 assistant 訊息上顯示時間戳記，便於監控長時間執行的背景 worker 進度；官方尚未回應或排入路線圖。
+- 🔴 **未修復**｜**功能請求：對話訊息加上時間戳記，方便監控長時間背景 agent 工作進度（GitHub issue #44763，累積 44 則留言、120 個讚，首見 2026-07-18，2026-12-06 互動數更新）**：使用者希望能在使用者與 assistant 訊息上顯示時間戳記，便於監控長時間執行的背景 worker 進度；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**工作目錄追蹤暫存檔從未清理，`/tmp/claude-*-cwd` 持續累積（GitHub issue #8856，累積 71 個 reactions、111 則留言，首見 2026-07-17，2026-09-04 互動數更新）**：Claude Code 用來追蹤 Bash 執行間工作目錄變化的暫存檔（`/tmp/claude-*-cwd`）從未被清理，長期執行後持續累積佔用磁碟空間；官方尚未回應。
 - 🔴 **未修復**｜**Cowork 建立 10GB VM bundle 導致效能持續惡化（GitHub issue #22543，78 則留言、271 個讚，首見 2026-07-15，2026-10-10 更新，今日互動量最高）**：使用 Cowork 後 Desktop 啟動變慢、UI 延遲，效能隨時間持續惡化；官方尚未回應。
 - 🔴 **未修復**｜**Cowork Edit/Write 工具因緩衝區容量上限靜默截斷檔案（byte-conservation buffer cap，GitHub issue #53940，累積 44 則留言／16 個讚，原始回報 2026-04-27，2026-07-16 為作者持續維護的長篇更新摘要）**：使用者回報 Cowork 的 Edit/Write 工具會因緩衝區容量上限機制靜默截斷檔案內容，且此問題具確定性、在任何檔案大小下皆會觸發，並非邊緣情況；屬嚴重的資料完整性缺陷；官方尚未回應。
@@ -543,8 +543,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**帳號限制後申訴表單重新導向迴圈（GitHub issue #62503，累積 42 則留言、5 個讚，首見 2026-07-07，2026-09-21 留言數更新）**：帳號遭限制的使用者嘗試提交申訴表單時陷入重新導向迴圈，無法完成申訴流程，官方尚未回應。
 - 🔴 **未修復**｜**功能請求聚集：跨平台支援需求未滿足**：多項高反應數 feature request 顯示使用者對跨平台支援的強烈需求——官方 Linux（Ubuntu LTS / Debian）Desktop build（[issue #65697](https://github.com/anthropics/claude-code/issues/65697)，累積反應 655，2026-08-13 互動數更新）、Desktop 於 Windows 上改用 WSL 執行指令的選項（[issue #12506](https://github.com/anthropics/claude-code/issues/12506)，累積反應 134）、Desktop 與 CLI 之間同步 Skills（[issue #20697](https://github.com/anthropics/claude-code/issues/20697)，累積 50 則留言、174 個讚，2026-11-26 互動數更新）；均為社群高投票 feature request，官方尚未排入路線圖。多帳號管理相關訴求已獨立整併至「👤 帳號管理」分組
 
-### 🌐 服務穩定性（15 條未修復、13 條已修復）
+### 🌐 服務穩定性（15 條未修復、14 條已修復）
 
+- ✅ **已修復（服務已恢復）**｜**Anthropic Status：多個模型錯誤率升高，影響 claude.ai／API／Code／Cowork（2026-12-07 07:16–08:21 UTC，約 65 分鐘）**：該時段任務失敗或重試增多即屬此次事故；Crypto Briefing、TradingView 等財經媒體同日跟進轉載。[來源](https://status.claude.com/incidents/ghh37vs48662)
 - ✅ **已修復（服務已恢復）**｜**Anthropic Status：已購買額度到帳延遲，影響 claude.ai、platform.claude.com（2026-12-01 17:00 PT 起，2026-12-02 05:10 UTC 已解決）**：這段時間購買的額度可能尚未到帳即屬此次事故，現已恢復；帳務面影響見 [[entities/pricing]]。[來源](https://status.claude.com/incidents/fm226sc92blq)
 - ✅ **已修復（服務已恢復）**｜**Anthropic Status：Claude Fable 5.2 效能降級，影響 claude.ai（2026-11-27 10:20–10:40 UTC，約 20 分鐘）**：該時段任務失敗或重試增多即屬此次事故，10:40 UTC 部署修復、10:49 UTC 確認已解決。[來源](https://status.claude.com/incidents/0x1yvzkfmmxj)
 - ✅ **已修復（服務已恢復）**｜**多模型錯誤率升高：Fable 5.2、Mythos 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5（2026-11-24 20:52 PT 起，2026-11-25 05:32 UTC 已解決）**：與下方 11-24 的 Haiku 5.5 事故為不同批次的獨立事件。[來源](https://status.claude.com/incidents/yl30wkjblcm6)

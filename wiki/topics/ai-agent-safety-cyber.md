@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-06
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Anthropic 與 OpenAI 聯合聲明：各自發現加密數學弱點，已報美國政府，2027 年中前完成升級**（2026-12-06）
-> 官方稱不影響 NIST 後量子標準、對公眾無立即威脅；The Decoder 稱促成具體遷移時程。
+> **Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制**（2026-12-07）
+> 僅標題可用，續接 11-24～11-26 蜜罐／Siren／陷阱測試系列；偵測方式與涵蓋產品均未見報導。
 ---
 
 ## 摘要
@@ -85,9 +85,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-04：新增 12-04 一列（Rust 編譯器繞過）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-08 Cyber Mission／CIDP）；事實的家已確認——CIDP 在本頁技術彙整「Anthropic 推出「Cyber Mission」長期資安計畫」節（2026-10-09 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-15 Bank of America，距今 50 天）%%
 %% 2026-12-05（補跑 11-30）：新增 11-30 防護列（GovCloud）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-15 Bank of America）；該列內容原只住本表，已先寫進 2026-10-15 時序條目再移。無列逾 90 天（移出後最舊留存列 10-19，距今 47 天）%%
 %% 2026-12-06：新增 12-05 一列（Anthropic／OpenAI PQC 聯合聲明）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-19 GitHub #84352）；該列事實的家為 [[entities/claude-code-known-issues]]（已收錄，非僅住本表）。無列逾 90 天（移出後最舊留存列 10-21，距今 46 天）%%
+%% 2026-12-07：新增 12-07 一列（數位絆線偵測測試）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-21 朝日新聞濫用事件）；該列事實的家為本頁技術彙整「朝日新聞」節（2026-10-21 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-21 防護列，距今 47 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-07 | 測試 | Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制 | 單一來源，僅標題可用；偵測方式與涵蓋產品均未載，續接 11-24～11-26 蜜罐／Siren／陷阱測試系列 |
 | 12-05 | 防護 | Anthropic 與 OpenAI 聯合聲明：分別在測試未發布模型時發現同類加密數學弱點，已通報美國政府並協調揭露；The Decoder 稱促成 2027 年中前完成的加密升級時程 | 官方一手（Anthropic＋OpenAI）＋HN／Anthropic Blog／Blog／HN Repo Bridge（6 來源，1131 分）|
 | 12-04 | 能力 | BigGo Finance：Claude 用五行程式碼繞過 Rust 編譯器安全防護，官方 repo 另有 178 個同類缺陷未修補 | 單一來源，僅標題可用；發現者身分、具體手法與統計口徑均未載 |
 | 12-03 | 防護 | 8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 同日稱「不要忽視」 | 官方部落格＋HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進；Willison 轉載 Prince 發言 |
@@ -112,7 +114,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 10-22 | 防護 | Anthropic 與 Theorem 合作發布研究，示範 LLM 大規模產生正式軟體驗證證明，HN 392 分／5 個來源跟進 | 官方一手＋HN＋The Decoder；具體方法論與驗證規模未見於可讀摘要，僅標題可用 |
 | 10-22 | 防護 | TechRadar：Claude 標出近 500 個開源安全問題，一漏洞 21 年未被發現 | 官方一手（Anthropic〈attack surface reduction〉10-20，493 個問題／25 專案，2026-11-08 核實）；是否源自 10-08 CIDP 開源掃描計畫未見證實（推論） |
 | 10-21 | 防護 | Anthropic 官方研究文章說明用 Claude 分析降低程式碼攻擊面，HN 105 分／71 則留言 | 官方一手＋HN；具體方法論與量化成效數字未見全文，僅標題可用 |
-| 10-21 | 濫用 | 朝日新聞：AI 相關網路攻擊所用伺服器上發現 Claude Code 蹤跡 | Google News／朝日新聞；僅標題可用，攻擊鏈細節未載 |
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
@@ -123,6 +124,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒環境的「數位絆線」機制（2026-12-07 新增）
+
+- **揭露來源**：Google News／Help Net Security（12-07 11:55 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱 Anthropic 測試偵測 AI agent 逃離沙盒環境的「數位絆線」（tripwire）機制；具體偵測方式、涵蓋哪些產品與是否已正式部署均未見報導
+- **性質判斷**：與本頁既有「官方主動測量代理逃逸」系列（11-24 WIRED 蜜罐、11-25 Siren、11-26 逾 1,700 個陷阱）同屬官方主動測試代理失控傾向的安全研究，本則首見「偵測」（防禦端機制）視角而非「誘捕測量」，是否為同一研究專案的後續階段未見報導
+- **可信度評估**：單一來源，僅標題層級，Anthropic 官方原文、偵測機制細節與涵蓋範圍均未見報導
+- ❓ **待查證**（標 2026-12-07｜查 tripwire、escaping sandboxes｜複 2026-12-21）｜**偵測機制細節與涵蓋範圍**：僅標題可用，具體偵測方式、涵蓋哪些產品與模型、是否已正式部署均未見報導
 
 #### Anthropic 與 OpenAI 聯合聲明：測試未發布模型時各自發現同一批加密數學弱點，已通報美國政府並協調揭露（2026-12-05 新增）
 
@@ -699,6 +708,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-07
+- **[🛠️ 新增，單一標題] Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制**：續接 11-24～11-26 蜜罐／Siren／陷阱測試系列，詳見「## 技術彙整」
 
 #### 2026-12-04
 - **[📋 新增，單一投書，模型層防護] IEEE Spectrum 投書：安全研究者稱去年披露的 Claude 越獄手法至今未修補**：詳見「## 技術彙整」

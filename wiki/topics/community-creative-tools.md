@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-04
-**最後新聞更新：** 2026-12-04
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
-> **創意工具添 Claude Motion 開源替代：Orkas-VideoStudio**（2026-12-04）
-> 讓 Claude Code／Codex／Cursor 直接剪輯素材、做動態圖、加旁白字幕並輸出成品 MP4，定位 Claude Motion、CapCut、Higgsfield 的開源替代方案，同時內建於 Orkas 桌面應用程式。
+> **創意工具擴到故事寫作：story-skills**（2026-12-07）
+> danjdewhurst/story-skills 把從構思到完稿的故事寫作流程做成 Agent Skills，打包成 Codex 與 Claude Code plugin，501 星。
 
 ---
 
@@ -58,6 +58,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### danjdewhurst/story-skills：涵蓋構思到完稿的故事寫作 Agent Skills，打包成 Codex 與 Claude Code plugin（2026-12-07）
+
+- **主線：** —
+- **核心模式：** 一套以 Markdown 寫成的 Agent Skills，涵蓋端對端的故事寫作流程（從構思到完稿），打包成 Codex 與 Claude Code 兩種 plugin 格式；GitHub Search 501 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片／3D／遊戲引擎等代表技巧（Orkas-VideoStudio、cutaway 等，[[topics/community-creative-tools#2026-12]]）一個「純文字創作（故事寫作）」取向——既有做法多面向視聽素材，本則把創意工具的範圍擴到小說與劇本寫作；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；流程涵蓋的具體步驟與是否驗證過完稿品質未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/danjdewhurst/story-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者合輯，尚無社群採用回饋數據）
 
 #### Orkas-AI/Orkas-VideoStudio：開源影片編輯器讓 Claude Code／Codex／Cursor 直接剪輯素材、做動態圖、配旁白字幕並輸出成品 MP4，定位 Claude Motion 開源替代品（2026-12-04）
 

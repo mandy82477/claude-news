@@ -32,15 +32,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-08
 **領域：** 💻 開發實務
 **更新頻率：** 🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-11-21
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
 > **本頁在回答什麼**
 > 用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案——照階段查，不照工具查。
 > 只讀這頁就拿得到每一段可照做的答案與關鍵數字；細節與原始證據在各段指向的頁。官方做法在前（可查證、會更新），社群做法只在官方留白處補位，並標明證據強度。
 
-> **官方查證：Fable 5.2 提示指南**（2026-11-21）
-> 「這份程式碼是你的」收斂重複碼但多耗 70–80% 輸出 token；effort 要重跑 sweep。見第 4、6 段。
+> **官方確認：自動起草回報預設開啟，吃你自己的 token**（2026-12-07）
+> 工具失敗、它判斷做不到、或你抓到它的錯時，Claude 會自動起草一份回報卡片等你送出，v2.1.238 起預設開啟；不想耗 token → `/config` 關掉。見第 2 段。
 
 ---
 
@@ -292,6 +292,8 @@ Anthropic 官方部落格〈[Maximizing the value of your Claude Code sessions](
 **成本旋鈕再兩個**：`CLAUDE_CODE_SUBAGENT_EFFORT`（v2.1.316）固定 subagent 的 effort，與 `CLAUDE_CODE_SUBAGENT_MODEL` 並列，仍只能固定、不能動態路由，見 [[topics/official-community-gap]]；`CLAUDE_CODE_DISABLE_ULTRATHINK`（同版）讓 ultrathink 關鍵字不再觸發額外思考。
 
 **腳本／SDK 呼叫場景的省法：** 官方 headless 文件（2026-09-23 查）記載 `--bare` 旗標——「Add `--bare` to reduce startup time by skipping auto-discovery of hooks, skills, custom commands, subagents, plugins, MCP servers, auto memory, and CLAUDE.md」；官方稱這是 script 與 SDK 呼叫的建議模式，未來會成為 `-p` 的預設值。這與上方「分層 CLAUDE.md」「`claudeMdExcludes`」等互動式 session 的省法不同層級——後者省的是載入內容的量，`--bare` 省的是連自動發現這個動作本身都跳過，只適合不需要專案客製化行為的一次性腳本呼叫。
+
+**自動起草回報預設開啟，會耗用你自己的 token：** 工具持續失敗、Claude 判斷做不到你要的事、或你指出它的錯誤時，Claude 用 `SendFeedback` 工具自動起草一份回報，卡片顯示在輸入框上方，你可送出、編輯或捨棄，送出前不會傳到 Anthropic；此行為（俗稱「Claude-drafted feedback」）隨 v2.1.238 上線（[官方 Week 35 更新](https://code.claude.com/docs/en/whats-new/2026-w35.md)，2026-08-24～28；[SendFeedback 行為說明](https://code.claude.com/docs/en/tools-reference.md#sendfeedback-tool-behavior)）。功能上線三個月後才因一則 HN 推文（500 分，2026-12-06）被廣泛注意。要關閉 → `/config` 把「Claude-drafted feedback」設 off；`/feedback`（無參數）可開啟所有 session 的草稿佇列。
 
 以下三種做法常被提起，**不建議**：「hook 層設讀取上限」（Claude Code 本來就有硬編碼上限，CLI 25,000／Desktop 10,000 tokens，社群在 issue 求的是放寬不是收緊）；「已否決方案索引」（對應官方 issue 已關閉、0 reactions）；「本地小模型分流省 50–60% context」（生態只驗證成本不驗證 context）。
 

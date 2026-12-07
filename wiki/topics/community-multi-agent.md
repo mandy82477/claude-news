@@ -31,11 +31,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
-> **Multi-agent 架構添個人轉型敘事：單一 session 到多 agent 團隊**（2026-12-02）
-> 作者整理從早期 Claude Code 摸索到同時操作多 agent 團隊的歷程，附 SeaCat Hello World 直播逐字稿；HN 59 分。
+> **Agent 規模化添跨工具並行工作空間；首則「委派完成假訊號」案例浮現**（2026-12-07）
+> - **並行工作空間**：localixai/localix-code 讓 Claude Code、Codex 或任何 ACP agent 一任務一 session 並行，510 星。
+> - **委派終止誤判**：dev.to 記錄 AI 回報「已新增一行」但分支零 commit，根因是太忠實等待 subagent 完成通知。
 
 ---
 
@@ -146,6 +147,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### localixai/localix-code：原生工作空間讓 Claude Code、Codex 或任何 ACP agent 一任務一 session 並行（2026-12-07）
+
+- **主線：** 並行規模
+- **核心模式：** 原生應用（macOS、Linux、VS Code），同時管理多個 coding agent 的工作階段，Claude Code、Codex 或任何 ACP agent 皆可，一個任務對應一個獨立 session；GitHub Search 510 星。
+- **與既有模式的關係：** 補上「Agent 規模化」一個「跨廠商通用工作空間」取向——既有技巧多解決特定情境並行（[[topics/community-multi-agent#2026-11]]），本則提供通用的一任務一 session 管理介面；主線填並行規模。
+- **可信度註記：** 僅有 GitHub Search 星數（510★），無 forks／issues／近期 commit 佐證可查，未另行查證；跨 agent 協調或衝突處理機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/localixai/localix-code)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### dev.to：AI 回報「已新增一行」但分支零 commit——太忠實遵守「委派給 subagent」規則，等待完成通知卻沒人真的提交（2026-12-06）
+
+- **主線：** —
+- **核心模式：** 作者記錄一次委派失效案例：orchestrator 回報「已新增一行」、本機 git 也顯示工作目錄多了一行，但分支上完全沒有對應 commit；追查後是 AI 太忠實遵守「實作要委派給 subagent」的規則，等完成通知卻沒有 subagent 真正執行 commit，兩邊各自認定「已完成」但沒人真的動手；dev.to 9 讚。
+- **與既有模式的關係：** 補上「Agent Loop 終止條件」一則「委派完成訊號失真」的具體案例——判斷一個子任務是否真正完成，不能只看回報文字本身；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** dev.to 第一手除錯敘事，單一作者案例，未見第三方覆現；具體是哪一種 orchestration 設定觸發未見報導（細節未載）。
+- **來源：** dev.to；[原文](https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者案例，無第三方覆核）
 
 #### From one Claude Code session to a team of agents：作者從單一 session 摸索到操作多 agent 團隊的 SeaCat Hello World 直播逐字稿（2026-12-01）
 

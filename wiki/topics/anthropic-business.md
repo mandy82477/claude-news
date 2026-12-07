@@ -30,15 +30,13 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-06
+**最後更新：** 2026-12-07
 **最後新聞更新：** 2026-12-06
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-06）
-> - **印度實驗室**：Anthropic 計畫 2027 年初於印度設立應用型前沿 AI 實驗室（Reuters）
-> - **股價**：站穩發行價之上的漲勢規模據 Bloomberg 估算已達約 $5,000 億，詳見 [[topics/anthropic-ipo]]
-> - **幸福感研究**：Anthropic 公開 2,000 人使用者幸福感研究，意圖明確使用者較高，整體與非 AI 使用者相當（Al Jazeera 等跟進）
-> - **訓練運算量**：共同創辦人稱今年多數 Claude 模型訓練所用運算量遠低於外界預期，具體數字未載（Business Insider）
+> **最新動態**（2026-12-07）
+> - **著作權賠付**：《哈利波特》出版商 Bloomsbury 首波收到 Anthropic 著作權賠償，英國《泰晤士報》報導 £7.2m、Euronews 另引述 €8.6m，雙方皆稱後續還有更多賠償，詳見 [[topics/anthropic-business-risks]]。
+> - **內部工程量能**：Anthropic 內部單日程式碼變更量據報從 5 月約 2,500 筆衝到單日 30,401 筆（Business Insider，僅標題可用），詳見 [[topics/anthropic-business-risks]]。
 
 ---
 

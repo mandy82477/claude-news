@@ -10153,3 +10153,35 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：H-c3dcdf（社群→功能，microsoft/FreeHand 對 Claude Code 負向對照，證據等級僅摘要可讀、未見第三方覆核）本輪開立，留待下次功能記者派工時接手，尚未結案
 - 主編查證（2026-12-06，WebSearch）：商業記者標記「使用者閒置時間（咖啡休息）是否推高 API 帳單」待查證（The New Stack 僅標題層級）。查證結果：多個第三方技術媒體／部落格（The Register、dev.to、TechBytes 引用 requesty.ai 數據）指出機制疑似為 prompt caching 快取時效（約 5 分鐘），閒置超過該時效後下一輪對話需重建快取、成本高於快取命中；第三方估算快取重建約占 Claude 編碼類帳單 23%（對照 GPT 系約 9%，單一資料集，僅供參考）。**Anthropic 官方未對此正面回應**（The Register 稱請求置評未獲答覆），故 `entities/pricing.md` 的 ❓ 待查證標記維持不動（未查到官方一手來源，不符升級為 🔎 的條件；結案屬 `/wiki-lint` 5c，本輪不處理），此處僅留記錄供下次查證或 `/wiki-lint` 複查時參考。
 - 更正（同日 Ingest 記錄）：補記 devpractice 沉澱欄——本日無候選（無 `開發實務` 分類條目，0 則），基準線已以 `devpractice_diff.py mark` 推進至 233b1ac28f。
+
+## 2026-12-07 Ingest（雲端）
+
+- 來源日報：[[news/2026-12-07]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei、entities/sridhar-vembu
+  - **功能**：entities/claude-code-known-issues、entities/claude-code
+  - **商業**：topics/anthropic-business-risks、topics/competitor-landscape、topics/anthropic-business（hub callout 跟進子頁）
+  - **安全政策**：topics/rsi-warnings-reactions、topics/ai-agent-safety-cyber、topics/ai-agent-safety-prompt-injection、topics/ai-agent-safety（母頁）、topics/recursive-self-improvement（hub callout 跟進子頁）
+  - **模型**：無
+  - **社群**：topics/code-quality-decline、topics/community-skills、topics/community-multi-agent、topics/community-creative-tools、topics/community-interfaces、topics/community-tech-patterns（概覽表未改）、topics/community-integrations
+  - **開發實務**：topics/coding-workflow-guide（主編 WebSearch 查證官方來源後轉發，非候選帳本落地，見下）
+  - **投資分析**：topics/market-signals-legal（＋母頁 topics/market-signals 覆寫「買得到的標的」ANT 列）
+- 新增頁面：無
+- devpractice 沉澱：候選 0 筆（`skill-interest-watch.md` 機器星數快照不入帳）；手冊寫入 1 則——「Claude-drafted feedback」自動回報功能經主編 WebSearch 查證官方 Week 35 what's-new（v2.1.238，2026-08-24～28）後轉發，寫入 coding-workflow-guide 2a 段，內文明寫官方發布區間與「上線三個月後才因 HN 推文被廣泛注意」的落差
+- market 判讀：判讀 1 則——Bloomsbury 著作權和解首波賠付撥款（第 5 類，判兩面），里程碑登記 ❓ 待查證，複查日 2026-12-21；另五類包檔逐條套用六類判準均未達標
+- 摘要：Claude Code 自動錯誤回報功能預設耗用 token 一事今日經 HN 500 分與媒體跟進成為話題，經查證確認為官方 2026-08 既有功能（v2.1.238）；Bloomsbury 出版社取得 Anthropic 著作權賠付首波款項（£7.2m／€8.6m 兩種報導金額並陳）；Dario Amodei 將「暫停 AI 開發」主張加上「美國只在中國同步暫停才跟進」的條件，延續 11-30 既有批評系列；三則 GitHub Issues（時間戳記、Cowork 背景服務、封存對話遺失）互動數顯著上升。
+- feature-radar：本日無新功能
+- index：topics/code-quality-decline: monitoring → ongoing（社群記者回報今日新增 token 消耗異常訊號為實質新事件，已改）
+- 呈現品質：全部通過（entities/sridhar-vembu.md 一則「參考來源」連結文字因照抄原始長標題超過 200 字元上限，主編已改寫為精簡連結文字後通過 check_cell_limits.py；修法見本行，非記者疏漏——記者回報時機械自查顯示通過，疑為批次編輯後才產生超限，已由主編於彙整階段複查抓到並修正）
+- 品質備註：
+  - [模型] 回報含糊：唯一一則模型類條目判定不落在日報 ingest 範圍內（跨家 benchmark 數字），未寫入任何頁面，資訊完整告知主編，非回報品質問題（不登帳：僅記者對主編的同輪說明，非跨記者轉知，當場由主編裁決見下）
+  - [功能] 來源歸因一行誤用未註冊 slug「github-search」，主編彙整時依 `data/source_registry.json` 改為正確 slug「github」後再 append
+- 分類回退：無；排除複核：6 則全數維持排除（主編純資本敘事判斷皆成立，無誤排除）
+- 轉知帳本：H-c3dcdf（2026-12-06 社群→功能，microsoft/FreeHand 對 Claude Code 負向對照）本輪已結案，寫入 entities/claude-code「反向對照」段；H-c34d6c（社群→功能，community-tech-patterns 樹今日新增 5 則節點，建議評估是否值得記入 entities/claude-code 產品化矩陣）本輪開立，留待下次功能記者派工時接手
+- 主編判定：
+  - 社群記者回報「Agent Loop 終止條件」因今日新節點（dev.to 委派終止誤判案例）重新產生最後動態，詢問是否補回 `topics/community-tech-patterns` 模式概覽表（此前因逾 60 天移出）。**裁決：本輪不補回**——單一則個案報告（非框架或可複用模式本身的新進展）訊號偏弱，不足以推翻 60 天退場判定；事實已正確沉澱在 community-multi-agent 子頁，若近期再有第二則獨立訊號應重新評估
+  - 模型記者告知跨家數字「Qwen4 vs Claude Sonnet 5.5 會計任務成本 1/167」：單一殼層摘要來源、無測試方法與樣本、標題帶聳動措辭，**裁決：不逕自收錄為硬事實**，留待 `/wiki-lint` 複查後再議是否值得查證收入 topics/model-task-leaderboard 或 topics/competitor-landscape 雷達硬度欄，此處先記錄供下次複查線索（不登帳：主編當輪已裁決，非留待其他記者接手的跨記者轉知）
+  - `topics/anthropic-business`、`topics/recursive-self-improvement` 兩 hub 頁 callout 日期落後子頁最新新聞（`check_hierarchy.py` 本輪攔到），主編已補 2026-12-07 callout（各一句子頁摘要＋wikilink），`最後新聞更新` 依規則不因子頁動，維持原值
+- 本機承接：
+  - 投資分析記者回報 `topics/market-signals-compute` 既有懸置標記（:389/390）已逾複查日 1 天，非本輪動筆範圍，留待 `/weekly` 或 `/wiki-lint` 複查
+  - `wiki/reader-notes.md` 收件匣提醒：1 則 ⏳ 項目逾 14 天未結案——2026-08-08「codebase map／agent 記憶的格式規約」興趣主題，上次查核 2026-10-04 仍未達第三節點，距今約 64 天，留待 `/wiki-weekly-review` 複查

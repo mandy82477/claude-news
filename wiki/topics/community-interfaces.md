@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
-> **行動裝置遠端控制添手機本機完整 IDE：antigem**（2026-12-02）
-> SantoshKurmi/antigem 把 antigravity、opencode、codex 與 Claude CLI 包進 Android 行動 IDE，502 星。
+> **Agent 活動可視化添 40+ agent 併排比較介面：Kettu**（2026-12-07）
+> KettuAI/Kettu 把 Claude Code、Codex、OpenCode、Pi 等 40 多款 coding agent 並排顯示在同一視窗，500 星。
 
 ---
 
@@ -76,6 +76,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### KettuAI/Kettu：把 Claude Code、Codex、OpenCode、Pi 等 40 多款 coding agent 並排顯示在同一視窗（2026-12-07）
+
+- **主線：** —
+- **核心模式：** 介面工具，把 Claude Code、Codex、OpenCode、Pi 等 40 多款 coding agent 並排顯示在同一視窗，方便同時查看多個 agent 的輸出；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（遊戲化空間視覺化為主，[[topics/community-interfaces#2026-11]]）一個「原生多視窗併排比較」取向——本則回到直接並排原生介面、不做視覺化加工；主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；40 款 agent 的相容性與同步機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/KettuAI/Kettu)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 #### SantoshKurmi/antigem：Android 手機上的完整行動 IDE，包 antigravity、opencode、codex 與 Claude CLI（2026-12-02）
 

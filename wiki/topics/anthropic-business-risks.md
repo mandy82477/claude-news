@@ -31,12 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
-> **最新動態**（2026-12-02）
-> - **商業風險**：電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週（weli.dev；HN 466 分）
-> - **商業風險**：報導稱生技與金融業者因資料治理顧慮，對把敏感資料交給 Anthropic 處理仍有疑慮（The Information）
+> **最新動態**（2026-12-07）
+> - **商業風險**：Bloomsbury 證實收到 Anthropic 著作權和解首波賠償，《泰晤士報》稱 £7.2m、Euronews 稱 €8.6m，均稱史上紀錄，後續還有更多賠償
 
 ---
 
@@ -183,6 +182,8 @@ Anthropic 的收入來自兩條軌道。原定 2026-06-15 生效的程式化用�
 
 **2026-11-27 新增：Barron's 稱 Anthropic 與 OpenAI 加快把工程師派駐客戶端協助落地，因應市場對 AI 支出信心動搖**：報導稱兩家公司都在加速把工程師送到企業客戶現場協助導入，視為因應買氣疑慮的銷售策略；具體駐點規模、客戶名單未見報導，僅標題可用（Google News/Barron's）。
 
+**2026-12-06 新增：Anthropic 內部單日程式碼變更量從 5 月約 2,500 筆衝上單日 30,401 筆**：延續既有 10-27「Claude 現在寫下公司逾 90% 程式碼」、11-01／11-02「內部使用量換算價值超過員工薪資總額」等內部 AI 生產力系列訊號；是哪個系統、哪一天發生的單日峰值均未見報導，僅標題可用（Google News/Business Insider）。
+
 **資料使用政策（官方既有規則，2026-10-27 經 Hacker News 100 分重新聚焦）**：官方隱私文件載明，Claude for Work、Anthropic API 等商業方案預設不用輸入輸出訓練模型，但使用者透過 👍👎 按鈕主動回報意見或另外選擇同意時，當次對話與程式開發過程可能被納入訓練。常用意見回饋按鈕的商業方案團隊可留意這點（[官方說明](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)；Hacker News）。
 
 > 更多計費細節見 [[entities/pricing]]
@@ -217,7 +218,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 
 | 訊號 | 說明 | 來源 | 來源等級 |
 |------|------|------|------|
-| 著作權和解案再添細節：哈利波特出版商獲數百萬美元賠付 | The Guardian 等六媒體跟進和解案後續報導 | The Guardian 等六媒體，2026-07-22～25 | 一級媒體 |
+| 著作權和解案首波賠付金額確認：Bloomsbury 獲 £7.2m（泰晤士報）／€8.6m（Euronews）| The Times、Euronews 跟進報導首波具體賠付金額，均稱歷史紀錄，後續還有更多賠償 | The Times、Google News/Euronews.com，2026-12-07 | 一級媒體 |
 | 訂閱補貼社群估算 13–40 倍 | 三個方法論（token-xray／modelplane.ai／Quesma）指向同一量級，最新 2026-09-06；同數值見「現在的數字」表 | 社群計算，2026-05-28～09-06 | 社群估算 |
 | $30,983 tokens on $200/mo | 重度用戶單月在 Max 方案下消耗相當 $30,983 計算資源 | tokenflex.ing 排行榜，2026-05-23 | 社群估算 |
 | 定價強勢期 | 企業客戶即使面對成本上漲仍持續採用 | The Information，2026-05-13 | 一級媒體 |
@@ -229,6 +230,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 
 **這些數字是誰說的·細節**
 - **哈利波特出版商獲數百萬美元賠付**：The Guardian 報導《哈利波特》系列出版商為 15 億美元著作權集體訴訟和解案受益方之一，預期獲數百萬美元賠付；The Wenatchee World、Jurist.org、WXYZ Channel 7、NDTV（07-24 跟進）、CNN（07-25 跟進，標題稱「Anthropic to pay settlement to Harry Potter publisher」）同期跟進和解案後續報導。六則報導均未明確點名是否即為 07-22 的英國出版商 Bloomsbury，或美國《哈利波特》出版商 Scholastic，暫不逕自合併認定為同一實體；截至 07-25 仍未見具體賠付金額或新增細節，均屬同一事實的媒體擴散跟進，非新事實。
+- **2026-12-07 更新**：The Times、Euronews 證實受益方為 Bloomsbury（非 Scholastic），收到首波賠償 £7.2m／€8.6m，均稱史上紀錄，預期後續還有更多賠償，解除此前身份未明的懸置（The Times；Google News/Euronews.com；Hacker News）。
 - **著作權集體訴訟核准**：美國法官正式核准，Engadget 稱「創紀錄」和解金額，New York Post 稱「AI 著作權訴訟首宗達成和解的重大案件」；著作權訴訟風險首次獲司法定案結果，IPO 前瞻敘事整備背景下降低法律不確定性（推論）。
 - **著作權和解案執行細節**：逾 48.2 萬本受涵蓋書籍中約 91% 已由作者或出版商提出賠付申請（每本約 3,000 美元）；法院文件顯示法官將集體訴訟律師費比例削減至 6.8%；英國出版商 Bloomsbury 確認為受益方之一。原告律師 Justin Nelson 稱此為「史上最大宗已知著作權求償和解案」（經 Hacker News 討論；courtlistener.com 法院文件 PDF）。
 - **著作權和解案讀者反應報導**：NPR 報導作家群體對已核准的 15 億美元 Anthropic 著作權侵權集體訴訟和解案反應不一；與既有 91% 賠付申請率、6.8% 律師費削減、Bloomsbury 分潤等執行細節屬同一和解案的後續讀者反應報導，未見新增賠付金額或條款細節。
@@ -241,6 +243,11 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-07
+- **[商業風險] The Times／Euronews（Hacker News 11 分，3 來源）：Bloomsbury 著作權和解首波賠償金額確認為 £7.2m／€8.6m**：確認受益出版商為 Bloomsbury，解除此前身份未明的懸置，詳見「這些數字是誰說的」細節區更新（The Times；Google News/Euronews.com；Hacker News）
+- **[商業模式，僅標題可用] Yahoo Finance：Anthropic 警告 AI 寫程式風潮將衝擊許多公司**：具體產業範圍與影響程度未見報導（Google News/Yahoo Finance）
+- **[商業模式] Business Insider：Anthropic 內部單日程式碼變更量從 5 月約 2,500 筆衝上單日 30,401 筆**：詳見「商業模式」段新增說明（Google News/Business Insider）
 
 #### 2026-12-01
 - **[商業風險] weli.dev（HN 466 分）：電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週**：詳見「商業風險細節」新增說明（Hacker News）

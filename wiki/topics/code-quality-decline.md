@@ -25,15 +25,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Code 效能退步事件
 
-**狀態：** monitoring（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-11-15 後日報無新社群訊號，有新訊號即回 ongoing）
+**狀態：** ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）
 **領域：** 🌐 社群
 **開始日期：** 2026-03（推測）
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-11-15
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
-> **Fable 5.2 上線後出現額度與 context 體感抱怨，皆為單一來源**（2026-11-15）
-> - 11-09 起 r/ClaudeCode 有人稱 Fable 5.2 幾分鐘就壓縮一次，11-14 有人稱 5 小時額度 30 秒用完；官方未回應。
-> - 歸類與逐則見「Fable 5.2 額度與 context 體感」小節；Opus 5.5 被削弱彙整文（11-08，HN 23 分）仍無量化佐證。
+> **自動錯誤回報預設耗用你的 token**（2026-12-07）
+> - 工具失敗、你糾正錯誤或主動要求時，Claude Code 會自動送出 bug 回報給 Anthropic；官方文件證實為設計行為、預設開啟，推文今天衝上 HN 500 分。
+> - 歸入「Token 消耗異常訊號群」第十四則；要停用請在 `/config` 關閉 Claude-drafted feedback。
 
 ---
 
@@ -55,7 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 線（最後動態） | 官方說了什麼（日期） | 現在還在嗎 | 你能先做什麼 |
 |---|---|---|---|
 | **2026-03～04 效能退步**（2026-04-24） | 官方〈An update on recent Claude Code quality reports〉2026-04-23：三件各自獨立的工程變更，各有各的修法（見表下） | 已結案（[#41930](https://github.com/anthropics/claude-code/issues/41930) 於 2026-04-24 關閉） | 還停在 2026-04 之前的版本就先升版；三個修法各自的版本見表下 |
-| **token 消耗異常**（2026-11-06） | 無官方專文 | 還在（[#65687](https://github.com/anthropics/claude-code/issues/65687) 仍開啟，最後更新 2026-11-21） | 先量一次自己的用量再判斷，見「怎麼自己量一次」；官方建議見表下；帳單面見 [[entities/pricing]] |
+| **token 消耗異常**（2026-12-07） | 自動 bug-report 功能的觸發條件見官方文件（見下方「Token 消耗異常訊號群」第十四則），官方未就「06 月起用量異常」這條整批發說明 | 還在（[#65687](https://github.com/anthropics/claude-code/issues/65687) 仍開啟，最後更新 2026-11-21） | 先量一次自己的用量再判斷，見「怎麼自己量一次」；官方建議見表下；帳單面見 [[entities/pricing]] |
 | **Opus 5 上線後的品質觀感**（2026-11-05） | Boris Cherny 2026-08-17 在 #77136 回覆：屬模型行為回饋、不是 Claude Code 的 bug，已轉給模型調校；建議先用 custom output styles 壓住語氣 | 還在（[#77136](https://github.com/anthropics/claude-code/issues/77136) 10-03 發文者關閉、11-02 重開稱 Opus 5.5 同樣退步，官方無修復說明，最後更新 2026-11-09；[#83510](https://github.com/anthropics/claude-code/issues/83510) 仍開啟，最後更新 11-20；140／13 則留言，11-08 快照） | 十五則裡十三則是單一使用者觀感（不含已證偽的 effort dial 那一則），不足以據此換模型；逐則見 [[entities/opus-5]]「這些數字是誰量的」 |
 
 **這張表怎麼讀**
@@ -87,7 +87,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## Token 消耗異常訊號群（2026-06 下旬起）
 
-**表上 10 則，從 06-27 到 10-30。** 沒有一則帶測試方法或版本前後對照；最硬的兩則是 GitHub 上帶可重現標籤、留言破百的 issue，最弱的幾則是連互動數都取不到的單一貼文。三種解釋互不排斥，見下方假說表。
+**表上 10 則，從 06-27 到 12-07。** 沒有一則帶測試方法或版本前後對照；最硬的兩則是 GitHub 上帶可重現標籤、留言破百的 issue，最弱的幾則是連互動數都取不到的單一貼文。三種解釋互不排斥，見下方假說表。
 
 | 日期 | 訊號 | 來源 | 證據硬度 |
 |------|------|------|------|
@@ -99,8 +99,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-07-08 | 「Cache hit rate dropping by 20% doubles your agent's bills」：使用者以圖表分享 cache 命中率下降 20% 會讓 agent 帳單翻倍 | Reddit r/ClaudeCode（[原文](https://www.reddit.com/r/ClaudeCode/comments/1uqsah2/cache_hit_rate_dropping_by_20_doubles_your_agents_bills/)）| `單一貼文（圖為主，本群唯一機制解釋）` |
 | 2026-07-09 | 「Claude Max 20x: Why did 27% of one session consume 7% of my entire weekly limit?」：單一 session 27% 的時間即消耗掉整週額度 7% | Reddit r/ClaudeAI（[原文](https://www.reddit.com/r/ClaudeAI/comments/1urqgqx/claude_max_20x_why_did_27_of_one_session_consume/)）| `單一貼文（帶具體比例）` |
 | 2026-09-12 | Ask HN 討論串：Fable 對手機 App 規劃任務「大材小用」，4 個平行 agent 數分鐘內耗盡 session 額度，等 6 小時逾時後快取已失效 | Hacker News（[原文](https://news.ycombinator.com/item?id=49672966)）| `單一貼文（HN 57 分）` |
-| 2026-10-27 | 「Claude is performing 3.8x poorer...」：使用者稱依 token 分析，本週表現較上週差 3.8 倍 | Reddit r/ClaudeAI · 週熱門（[原文](https://www.reddit.com/r/ClaudeAI/comments/1xguw7r/claude_is_performing_38x_poorer_compared_to_last/)） | `單一貼文（無互動數）` |
 | 2026-10-30 | 「Claude Code session token cache invalidating faster」：session token cache 似乎比以前更快失效，約每 10 分鐘就重置一次 | Reddit r/ClaudeCode（[原文](https://www.reddit.com/r/ClaudeCode/comments/1xjjryu/claude_code_session_token_cache_invalidating/)） | `單一貼文（無互動數）` |
+| 2026-12-07 | Claude Code 的自動錯誤回報功能（工具失敗、使用者糾正等場景自動觸發）預設開啟，消耗使用者自己的 token | Hacker News（[原文](https://twitter.com/game00dev/status/2129709935953076495)），Notebookcheck 等媒體同日跟進 | `官方文件＋單一貼文（HN 500 分）` |
 
 **證據硬度五值（由來源決定，不由結論多強決定）：** 官方一手／GitHub issue（附留言數，可重現者標明）／具名個案／單一貼文（附真實互動數）／單一貼文（無互動數）。
 
@@ -121,6 +121,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 維運備忘：訊號表上限 10 列已滿，本則取單一貼文（無互動數）中最舊者讓位給 10-27 新訊號（3.8x 表現變差），見規則檔「code-quality-decline 的三張表」第 2 條 %%
 - **10-30「Claude Code session token cache invalidating faster」**：session token cache 似乎比以前更快失效，約每 10 分鐘就重置一次；無互動數可佐證，訊號方向與既有十一則一致。
 - **11-06「Usage issues again- depleting two times faster」**：稱週額度重置後幾乎沒用就耗掉 8%，消耗速度快兩倍；單一貼文、0 留言，無測試方法或版本號，只說明這個現象還在。
+- **10-27「Claude is performing 3.8x poorer...」**：未列入上表（2026-12-07 起）；原文已在 [[topics/code-quality-decline#2026-10]] 10-27 時序條目一併提及。
+%% 維運備忘：訊號表上限 10 列已滿，本則取單一貼文（無互動數）中最舊者讓位給 12-07 新訊號（自動 bug-report 功能消耗 token），見規則檔「code-quality-decline 的三張表」第 2 條 %%
 
 ### 三種解釋，目前各自站在哪
 
@@ -269,6 +271,11 @@ Fable 5.2 於 11-09 發布後，r/ClaudeCode 出現三則額度或 context 抱�
 - [Anthropic's definition of safety is too narrow](https://jonathannen.com/anthropic-safety-too-narrow/)
 
 ## 時序（最新在上，按月分組）
+
+### 2026-12
+
+#### 2026-12-07
+- **「Claude now burns your own tokens preparing bug reports for Anthropic」：Token 消耗異常訊號群第十四則**：Claude Code 自動送 bug 回報耗用 token，官方證實為設計行為，今天 HN 500 分（來源：[Hacker News](https://twitter.com/game00dev/status/2129709935953076495)）
 
 ### 2026-11
 

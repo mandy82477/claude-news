@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-06
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
-> **LessWrong／Hacker News（369 分）：長文質疑 Anthropic 近期作為是否偏離安全理念**（2026-12-06）
-> 討論串出現「取消訂閱」「員工該不該離職」留言；延續既有外部批評系列，本篇為論述文章非具體事件。
+> **Reuters／Fox Business／Bloomberg：Amodei 將「暫停 AI 開發」訴求加上條件——美國僅在中國同步暫停才該暫停**（2026-12-07）
+> 延續 11-30～12-02「速限」構想呼籲，首次綁定中國同步前提；三家媒體同日報導但均僅標題可用。
 >
 > 詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
 ---
@@ -109,9 +109,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **2026-12-05，LessWrong（So8res）／Hacker News（369 分）：長文質疑 Anthropic 近期作為是否偏離自身安全理念**：讀者留言出現「取消訂閱」「員工該不該離職」兩種反應；與本頁既有批評與離職示警系列同屬外部質疑言行一致性，惟本篇為單篇論述分析，非具體事件，詳見「## 技術彙整」
 
+- **2026-12-07，Reuters／Fox Business／Bloomberg：Amodei 將「暫停 AI 開發」訴求加上條件——美國僅在中國同步暫停才該暫停**：延續 11-30～12-02「速限」構想呼籲，首次把暫停主張綁定中國同步前提；三家媒體同日報導，均僅標題可用，詳見「## 技術彙整」
+
 ---
 
 ## 技術彙整
+
+### Reuters／Fox Business／Bloomberg：Amodei 將「暫停 AI 開發」訴求加上條件——美國僅在中國同步暫停才該暫停（2026-12-07 新增）
+
+- **揭露來源**：Google News／Reuters（12-07 11:29 UTC）、Google News／Fox Business（12-07 12:22 UTC）、Google News／Bloomberg.com（12-07 08:37 UTC），互動皆 0，原料均僅標題可用
+- **核心主張（僅標題可用）**：三家媒體同日報導，Dario Amodei 稱美國不應暫停 AI 開發，除非中國同步暫停；具體發言場合、論述全文與是否連動既有「速限」立法構想均未見報導
+- **與既有敘事的關係**：延續本頁 11-30～12-02「速限」構想與立法呼籲系列（見 12-03 Dwarkesh Patel 條），首次把「暫停」主張綁定中國同步前提，此前呼籲未見此條件
+- **可信度評估**：三家主流媒體（Reuters、Fox Business、Bloomberg）同日分別報導同一事實、標題用詞高度一致，三方確認層級高；惟互動數據皆 0（Google News RSS 轉載不反映真實熱度），原料均僅標題層級，Amodei 原話全文未見
+- ❓ **待查證**（標 2026-12-07｜查 Amodei、China｜複 2026-12-21）｜**發言全文與場合**：三家媒體標題一致但均僅標題可用，Amodei 原話全文、發表場合與是否連動既有速限立法構想均未見報導
 
 ### LessWrong（So8res）／Hacker News：長文質疑 Anthropic 近期作為是否偏離自身安全理念（2026-12-05 新增，369 分）
 
@@ -373,6 +383,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12 時序
+
+#### 2026-12-07
+- **[新增] Reuters／Fox Business／Bloomberg：Amodei 將「暫停 AI 開發」訴求加上條件——僅中國同步暫停才該暫停**：延續 11-30～12-02「速限」構想系列，首次綁定中國同步前提，詳見「## 技術彙整」
 
 #### 2026-12-05
 - **[論述，新增] LessWrong／Hacker News（369 分）：長文質疑 Anthropic 近期作為是否偏離安全理念**：讀者留言出現「取消訂閱」「員工該不該離職」，詳見「## 技術彙整」

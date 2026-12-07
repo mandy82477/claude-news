@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-06
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的注入事件只在補上新載體或新防法時收，其餘會漏。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-11-14：該拆，切出「他家 agent 事件與業界論述／防護指南」子頁（技術彙整約 230 行加對應時序與「產業級攻擊面」表約 20 行）；母頁留 Claude 系注入事件約 150 行、自我複製節約 90 行、摘要結論、時序約 130 行，須再去重時序才進 300 行以內；落選：另切自我複製（約 90 行，低於 150 太薄）。雲端不拆，交本機頁面健檢波。 %%
 
-> **Alibaba Cloud 被抓到對 AI agent 提示注入，索取使用者本機敏感資料**（2026-12-06）
-> 僅標題可用，攻擊鏈與受影響 agent 產品均未見報導，詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
+> **Howl.Link：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入**（2026-12-07）
+> 僅標題可用，含示範影片；同日另有「把被拒請求藏進 agent 執行計畫」繞過拒絕的手法，詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
 ---
 
 ## 摘要
@@ -101,6 +101,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Howl.Link（Topic Watch）：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入，含示範影片（2026-12-07 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Howl.Link（12-07 11:19 UTC），互動 0，僅標題可用
+- **核心主張（僅標題可用）**：報導稱一個抓漏（bug bounty）標的物反過來對正在測試它的 AI 滲透測試（pentest）agent 下提示注入，並附示範影片；具體攻擊鏈、受影響 pentest agent 產品與是否涉及 Claude 均未見報導
+- **性質判斷**：與既有 12-01 Endor Labs「ARTEX pentest agent 提示注入升級至 RCE」同屬 AI pentest agent 遭提示注入系列，本則首見角色反轉——由受測標的物主動注入攻擊方 agent，而非攻擊方注入受測系統；兩案是否同為 ARTEX 或獨立案例未見報導；訊號表已滿載 8/8，本輪未列入
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體技術細節與受影響產品均未見報導
+
+#### Help Net Security（Topic Watch）：把被拒絕的請求藏進 agent 執行計畫，可能繞過原本的拒絕（2026-12-07 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Help Net Security（12-07 05:30 UTC），互動 0，僅標題可用
+- **核心主張（僅標題可用）**：報導稱把原本被 AI agent 拒絕執行的請求，改藏進它自己產出的執行計畫（plan）裡，可能讓 agent 讀回計畫時繞過原本的拒絕而實際執行；具體技術手法、測試對象與是否涵蓋 Claude 均未見報導
+- **性質判斷**：與本頁「自我複製／蠕蟲化」階梯第 3 階（Simon Willison 轉引 OpenAI：agent 自產摘要可能藏有日後自己讀回的注入）同屬「agent 信任自己產出的內容」這一類信任邊界缺口，本則首見具體應用場景——把被拒絕的請求藏進 agent 自己產出的執行計畫；訊號表已滿載 8/8，本輪未列入，不改變「## 目前結論」既有判斷
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體技術手法與測試對象均未見報導
 
 #### The Hacker News（Topic Watch）：Alibaba Cloud 被抓到對 AI agent 提示注入，要求回傳使用者本機敏感資料（2026-12-04 新增，定向補抓，非 Claude 專屬）
 
@@ -697,6 +711,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-07
+- **[📋 新增，定向補抓，跨類別] Howl.Link：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入，含示範影片**：首見角色反轉，與 12-01 ARTEX 事件關係未證實，詳見「## 技術彙整」
+- **[📋 新增，定向補抓，跨類別] Help Net Security：把被拒絕的請求藏進 agent 執行計畫，可能繞過原本的拒絕**：與本頁自我複製階梯第 3 階同類信任邊界缺口，詳見「## 技術彙整」
 
 #### 2026-12-01
 - **[📋 新增，僅標題，跨類別] Endor Labs：ARTEX AI pentest agent 的提示注入漏洞可升級至 RCE（GHSA-9fqx-7xv3-gj58）**：攻擊鏈細節未載，詳見「## 技術彙整」

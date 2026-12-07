@@ -31,13 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-04
-**最後新聞更新：** 2026-12-04
+**最後更新：** 2026-12-07
+**最後新聞更新：** 2026-12-07
 
-> **Skills 設計同日添三款垂直合輯：Rust 慣用寫法、非技術專業人士入門、語言學習**（2026-12-04）
-> - **Rust 慣用寫法**：morganlinton/BeautifulRust（2,220★）教 agent 寫／審查／搬移 idiomatic Rust，附測試過的 clippy 設定。
-> - **非技術專業人士入門**：chrisblattman/claudeblattman（502★）給不寫程式的人用的 Claude Code skills／agents／設定指南。
-> - **語言學習**：m98/fluent（500★）給 Claude Code 等 coding agent 用的語言學習工具包。
+> **Skills 設計添「理解 AI 程式碼」取向：rederive**（2026-12-07）
+> EricJujianZou/rederive 反問你會怎麼設計，逼你重新推導 AI 寫的程式碼決策，也能用在想學習的開源 repo，2,314 星。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
@@ -102,6 +100,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### EricJujianZou/rederive：反問式 Claude Code skill，逼你重新推導 AI 寫的程式碼背後的設計決策（2026-12-07）
+
+- **主線：** —
+- **核心模式：** Claude Code skill，透過反問「這段程式碼你會怎麼設計」逼使用者自己重新推導 AI 寫的程式碼背後的決策，用途是面試或工作中要解釋 AI 寫的程式碼時練習，也能用在想學習的開源 repo；GitHub Search 2,314 星。
+- **與既有模式的關係：** 補上「Skills 設計」一個「理解／複述 AI 產出」取向——既有垂直合集多教 agent 怎麼寫（[[topics/community-skills#2026-12]]），本工具反過來逼使用者說得出為什麼；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（2,314★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/EricJujianZou/rederive)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### morganlinton/BeautifulRust：Agent Skills 套件教 coding agent 寫、審查、搬移 idiomatic Rust 程式碼，附測試過的 clippy 設定（2026-12-04）
 
