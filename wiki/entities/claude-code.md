@@ -32,11 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
-> **最新動態**（2026-12-07）
-> - **已知問題**：Anthropic Status 多模型錯誤率升高已於 08:21 UTC 解決；#22931 Cowork 存檔後對話消失留言衝上 43 則，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> **最新動態**（2026-12-08）
+> - **v2.1.339**：`/model` 新增 Bedrock／Vertex／Foundry 可選 Haiku 5.5，並新增跨帳號／組織接續對話前的確認提示，詳見 [[entities/claude-code-releases|版本]]。
+> - **已知問題**：CJK 輸入法 Enter 鍵誤送出需求（#2054）衝上 210 個反應，詳見 [[entities/claude-code-known-issues|已知問題]]。
 
 ---
 
@@ -46,8 +47,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-07 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-06 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-08 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-08 |
 | hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-06 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
@@ -81,7 +82,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 含先前只有 latest 才有的寫入邊界設定（`blockWritesOutsideWorkingDirectories`，2.1.314）
   - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設模型（2.1.321）
   - **升上 stable 這一步本身就會改到既有行為**，升之前先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
-  - latest 多出來的是 2.1.333–337 的新功能（已收錄者：2.1.333 `/code-review` 可讀 REVIEW.md、2.1.335 `claude mcp add --web`、2.1.336 組織端 hooks 與 status line），沒有非升不可的理由。逐版與通道見 [[entities/claude-code-releases]]
+  - latest 多出來的是 2.1.333–339 的新功能（含 2.1.339 Haiku 5.5 多平台支援與跨帳號確認提示），沒有非升不可的理由。逐版與通道見 [[entities/claude-code-releases]]
 
 **近期平台與文件異動：**
 
@@ -109,6 +110,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期報導（尚待官方佐證）：**
 
+- ❓ **待查證**（標 2026-12-08｜查 1.4x longer、hidden experimental mode｜複 2026-12-22）｜**XDA：開啟 Claude Code 隱藏實驗模式後用量額度撐 1.4 倍**（2026-12-08，僅標題）：未附官方開關名稱或是否人人可用；官方文件與 changelog 未見對應項目。
 - ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21）｜**TestingCatalog、Crypto Briefing 同日報導 Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：路由依據與涵蓋模型未附。
 - ❓ **待查證**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2026-12-18）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
 - ❓ **待查證**（標 2026-12-04｜查 400K、summarize｜複 2026-12-18）｜**The New Stack 報導 Claude Code 自動摘要 session 的門檻從 100 萬 token 降到 40 萬 token**（2026-12-04，僅標題）：官方尚未就此變更發布說明；官方文件與 changelog 未見對應項目。

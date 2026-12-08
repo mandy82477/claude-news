@@ -3,8 +3,8 @@ page: "topics/coding-workflow-guide"
 kind: "topic"
 status: "ongoing"
 domain: "💻 開發實務"
-last_updated: "2026-12-07"
-last_news_update: "2026-12-07"
+last_updated: "2026-12-08"
+last_news_update: "2026-12-08"
 update_freq: "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）"
 status_main: "ongoing"
 days_since_news: 0
@@ -32,15 +32,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-08
 **領域：** 💻 開發實務
 **更新頻率：** 🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
 > **本頁在回答什麼**
 > 用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案——照階段查，不照工具查。
 > 只讀這頁就拿得到每一段可照做的答案與關鍵數字；細節與原始證據在各段指向的頁。官方做法在前（可查證、會更新），社群做法只在官方留白處補位，並標明證據強度。
 
-> **官方確認：自動起草回報預設開啟，吃你自己的 token**（2026-12-07）
-> 工具失敗、它判斷做不到、或你抓到它的錯時，Claude 會自動起草一份回報卡片等你送出，v2.1.238 起預設開啟；不想耗 token → `/config` 關掉。見第 2 段。
+> **官方確認：CLI 與桌面版共用設定**（2026-12-08）
+> Claude Code 桌面版跑的是跟 CLI 相同底層引擎，只是多了圖形介面；CLAUDE.md 跨兩邊共用設定與專案記憶，兩邊都用不必擔心設定分裂。見第 1 段。
 
 ---
 
@@ -122,6 +122,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **別家 agent 也在用同一個 repo 的話，內容放 `AGENTS.md`。** 這是實務上的主流做法——14 個熱門專案裡 **9 個的 `CLAUDE.md` 只是個指標**（symlink 或 `@AGENTS.md`），真正內容在 `AGENTS.md`。**v2.1.277（2026-09-18）起，repo 內若沒有 `CLAUDE.md`，Claude Code 會原生改讀 `AGENTS.md`**（可在 `/config`「Project instructions」調整），不必再手動 import；兩者都要保留時，仍可在 `CLAUDE.md` 裡用 `@AGENTS.md` 把共用內容帶進來，底下補 Claude 專屬指示。
 
 **只給自己看的東西放 `CLAUDE.local.md`**（沙箱網址、偏好的測試資料），記得加進 `.gitignore`。跨 worktree 的個人設定則改成從家目錄 import。
+
+**CLI 與桌面版共用同一套引擎與設定。** 官方 Desktop 文件新增說明：桌面版跑的是跟 CLI 相同的底層引擎，只是多了圖形介面，CLAUDE.md 跨兩邊共用設定與專案記憶（[官方 Desktop 文件](https://code.claude.com/docs/en/desktop.md)，2026-12-08 查證）。兩邊都用的人不必擔心設定分裂。
 
 **多步驟程序不要放 md，做成 skill。** 官方判準很直接：當 `CLAUDE.md` 裡的某一節「已經長成一套程序而不是一項事實」，就該搬去 skill——它只在被用到時才載入，長篇參考資料因此幾乎不花成本。
 

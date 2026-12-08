@@ -32,21 +32,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：Slack 裡 @Claude；誰起手：你每句下令）
 **首次出現：** 2026-06-24
-**最後更新：** 2026-11-16
-**最後新聞更新：** 2026-11-16
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
-> **最新動態**（2026-11-16）
-> anthropic-sdk-python v2.9.0／TypeScript sdk-v1.9.0（2026-11-16）新增 Update Bundle，可設定並讀回 Claude Tag Bundle 的指示內容；RBAC Role 讀取端點同時新增 source／error codes 欄位。
+> **最新動態**（2026-12-08）
+> Help Center release notes 新增：Team／Enterprise 方案 Owner 現可讓 Slack 頻道裡的人向 Claude 詢問某個 GitHub repo 的問題，不必授予 Claude 完整 repo 存取權（具體設定路徑未載）。
 
 ---
 
 ## 現況
 
-**最新動態：** anthropic-sdk-python v2.9.0 與 TypeScript sdk-v1.9.0（2026-11-16）新增 Update Bundle，可設定並讀回 Claude Tag Bundle 的指示內容；RBAC Role 讀取端點同時新增 source 與 error codes 欄位（官方原文截斷，詳見 [[entities/claude-code-releases#最新版本]]）。
+**官方文件更新（2026-12-08，Help Center release notes）：** Team／Enterprise 方案的 Owner 現可讓 Slack 頻道裡的人向 Claude 詢問某個 GitHub repo 的問題，不必授予 Claude 完整 repo 存取權；具體設定路徑未載（[原文](https://support.claude.com/en/articles/12138966-release-notes)）。
+
+**最新動態（2026-11-16）：** anthropic-sdk-python v2.9.0 與 TypeScript sdk-v1.9.0 新增 Update Bundle，可設定並讀回 Claude Tag Bundle 的指示內容；RBAC Role 讀取端點同時新增 source 與 error codes 欄位（官方原文截斷，詳見 [[entities/claude-code-releases#最新版本]]）。
 
 Claude Tag 是 Anthropic 於 2026-06-24 發布的 Slack-native AI 協作工具，讓 AI 以隊友身份加入 Slack 頻道，可讀取頻道上下文、記憶資訊、主動完成任務，並連接程式碼庫、工具與資料。Anthropic 內部已有 **65% 產品程式碼**由 Claude Tag 生成，定位為 Claude Code 向「更主動、更團隊協作」方向的延伸。
 
-**方案與狀態（2026-10-23）：** 官方文件全站標 Public Beta，僅開放 Team、Enterprise（個人方案不可用）；由 Owner 在 admin-settings 配對 Slack 工作區（[官方文件](https://claude.com/docs/claude-tag/overview)）。
+方案與狀態（僅 Team／Enterprise，由 Owner 在 admin-settings 配對 Slack 工作區）見 [[#使用指南]]。
 
 ## 熱度與試用價值
 
@@ -92,3 +94,4 @@ https://www.anthropic.com/news/introducing-claude-tag
 | 2026-10-23 | 官方查證：文件全站標 Public Beta，僅 Team／Enterprise，Owner 於 admin-settings 配對 Slack（[來源](https://claude.com/docs/claude-tag/overview)） |
 | 2026-10-23 | anthropic-sdk-python v2.3.0 新增 Claude Tag endpoints，服務 Claude Enterprise 組織（[Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0)） |
 | 2026-11-16 | anthropic-sdk-python v2.9.0／TS sdk-v1.9.0 新增 Update Bundle；RBAC Role 讀取端點新增 source／error codes（原文截斷）（[Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.9.0)） |
+| 2026-12-08 | Help Center release notes：Team／Enterprise Owner 可讓 Slack 使用者向 Claude 詢問 GitHub repo 問題，不授予完整 repo 存取權（[原文](https://support.claude.com/en/articles/12138966-release-notes)） |

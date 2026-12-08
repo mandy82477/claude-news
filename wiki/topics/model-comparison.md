@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-11-30
-**最後新聞更新：** 2026-11-30
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
-> **下一代模型至少延後六週，Opus 4.8 fast 移除**（2026-11-30）
-> Anthropic 宣布下一代模型開發至少延後六週，現行陣容與[[topics/model-comparison#快速選型表|選型表]]不變；Opus 4.8 的 fast mode 11-30 在 Copilot 與官方 API 同日移除，要 fast 改用 Opus 5.5。
+> **Sonnet 4.6 疑似已從模型選單下架**（2026-12-08）
+> BigGo Finance 報導稱 Anthropic 已將 Sonnet 4.6 移出模型選單、導向 Sonnet 5.5，僅標題可讀、單一來源，待查證，見 [[topics/model-comparison#選型細節]]。
 
 ---
 
@@ -63,6 +63,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Sonnet 5.5**（2026-09-28 取代 Sonnet 5）：官方稱「界定清楚的日常任務」首選；TB 4.0 由 10.3%→70.6%（官方，2026-09-28）。CLI 是否同步預設見 [[entities/sonnet-5-5]]。不適合跨數十檔 refactor（改 Opus 5.5）或延遲敏感批量（改 Haiku 5.5）。
 - **Sonnet 5（已被取代）**：僅適合尚未遷移者的既有工作流延續，新採用一律改用 Sonnet 5.5。見 [[entities/sonnet-5]]。
 - **Sonnet 4.6**：**$3 / $15 per Mtok、1M context、128k 輸出**（官方模型總覽頁，2026-08-20 查證；legacy 仍可用）。適合既有穩定工作流；不適合新專案——Sonnet 5.5 更便宜且效能更高，新專案一律選 Sonnet 5.5。見 [[entities/pricing]]。
+  - ❓ **待查證**（標 2026-12-08｜查 Sonnet 4.6、Model Picker）｜**Sonnet 4.6 是否已從模型選單移除**：BigGo Finance 報導稱 Anthropic 已將 Sonnet 4.6 移出 Claude 模型選單、導向 Sonnet 5.5，僅標題可讀、單一來源、0 互動，未見官方公告佐證。
 - **Haiku 5.5**（2026-10-07 取代 Haiku 4.5）：官方定位最便宜、最快的小型模型，面向高流量成本敏感任務；與 Opus 5.5／Sonnet 5.5 搭配作編碼 subagent，平均成本比 Haiku 4.5 降約 75%（平均值，>100K 分段價見 [[entities/haiku-5-5#實付成本]]）；不適合多步驟深度推理（改 Sonnet 5.5）。
 - **Haiku 4.5（已被取代）**：官方載明退役不早於 2026-10-15，是下限而非確定停用日（[官方模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)，2026-10-03 查證）；僅適合尚未遷移者的既有工作流延續，新採用一律改用 Haiku 5.5。
 - **Opus 4.8 / Opus 4.7（已被取代）**：僅適合尚未遷移者的既有工作流延續，不建議新採用——次旗艦地位已由 Opus 5 接手，Fast Mode 亦非 4.8 獨佔優勢（官方文件確認 Opus 5 與 4.8 皆支援 fast mode）。Opus 4.7 另有 200K context 上限與思考深度議題，見 [[entities/opus-4-7]]。

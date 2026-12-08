@@ -28,16 +28,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-04
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 %% 拆頁評估 2026-10-31：不拆（理由：分不出群／每群太薄）。正文約 585 行，未過 600；各節所答＝摘要／對手雷達／硬答案／競品定價對照／雷達細節＝「各家競品現在站哪、誰衝擊最大」（約 200 行）；查證快照＝一次性查證（到期日 2027-02-09 整節移除）；時序＝同一題的逐日證據（約 320 行，條目按對手分散在 10 餘家，每家不到 60 行，按對手切出來是 log 不是故事）。現況群與事件流答同一題，且雷達列的衝擊度靠時序支撐；30 天內無官方事件改變分法。時序已加月份分組層（日期錨點全庫無人連入）；2026-08 時段 11 月滿 3 個月後走蒸餾。 %%
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
 
-> **本週衝擊**（2026-12-07）
+> **本週衝擊**（2026-12-08）
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
 > - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查，見 [[topics/market-signals-customers]]）。
 > - 🟡 **GPT-6.2 Astra 速度與 API 成本勝過 Claude Fable 5.2，但 12 項任務中輸 7 項**（BigGo Finance 轉述）——多工向任務先別急著換，但成本敏感的人有理由找機會實測對照。
-> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化；12-06 新增 OpenAI 與 Anthropic 聯合加密聲明（廠商自宣）；12-07 新增 Meta 澳洲社群媒體禁令週年合規報告（分析文）、Alibaba Qwen4 會計任務成本宣稱（單一來源分析文）、Google 新模型重返對手敘事（分析文，非新增事實），三者均非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。
+> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化；12-06 新增 OpenAI 與 Anthropic 聯合加密聲明（廠商自宣）；12-07 新增 Meta 澳洲社群媒體禁令週年合規報告（分析文）、Alibaba Qwen4 會計任務成本宣稱（單一來源分析文）、Google 新模型重返對手敘事（分析文，非新增事實），三者均非對手雷達等級變化；12-08 新增 GitHub Copilot Fusion 跟進報導（非新事實）、OpenAI 客戶案例 Millennium（廠商自宣）、Meta WhatsApp 詐騙警示／性勒索防治宣導／Close Friends Only 新集（三則皆非編碼工具），均非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。
 
 ---
 
@@ -281,6 +281,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-08
+- **Microsoft／GitHub（跟進，非新事實）**：MLQ.ai 報導 GitHub 推出 Copilot Fusion、宣稱基準測試拿下頂尖成績，與既有 10-28/29 Fusion GA 記錄同一事件，未見新增分數或細節，不列入「對手雷達」表（MLQ.ai）
+- **OpenAI（客戶案例，廠商自宣）**：避險基金 Millennium 依多年期協議擴大採用 ChatGPT 與 Codex，OpenAI 工程師持續與該機構團隊合作；不列入「對手雷達」表（Blog/OpenAI News）
+- **Meta（分析文，非編碼工具）**：WhatsApp 推出詐騙警示功能，並與印度證券交易委員會（SEBI）加強合作提升投資詐騙防範意識；非編碼能力或定價異動，不列入「對手雷達」表（Blog/Meta Newsroom）
+- **Meta（分析文，非編碼工具）**：推出新家長提醒與教育宣導，持續打擊「性勒索」（sextortion）詐騙，延續近期大規模下架可疑帳號與執法合作行動；非編碼能力或定價異動，不列入「對手雷達」表（Blog/Meta Newsroom）
+- **Meta（分析文，非編碼工具）**：Instagram 原創節目 Close Friends Only 推出首位國際嘉賓（印度演員 Aneet Padda、Ahaan Panday）新集；非編碼能力或定價異動，不列入「對手雷達」表（Blog/Meta Newsroom）
 
 #### 2026-12-07
 - **Meta（分析文，非編碼工具）**：發布澳洲社群媒體禁令一週年合規進度報告，列出帳號下架數據與今年新增防護措施；非編碼能力或定價異動，不列入「對手雷達」表（Blog/Meta Newsroom）

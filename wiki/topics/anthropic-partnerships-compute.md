@@ -31,11 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
-> **最新動態**（2026-12-02）
-> AWS 宣布 Claude 首次支援地端部署；Cisco 與 Anthropic 合作為企業版 Claude Cowork 加一層 AI Defense 防護，兩案皆列在本頁「其餘合作」清單。
+> **最新動態**（2026-12-08）
+> Intuit 與 Anthropic 擴大合作，將 QuickBooks 記帳功能整合進 Claude 外掛，財經媒體同日跟進；Tecan 合作案同日傳為 AI 藥物研發熱門選股。
 
 ---
 
@@ -126,6 +126,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **資本支出的量級（本頁計算，2026-08-29）：** Nscale 單筆 450 億美元（08-28）是多年期合約總額、年期未見，不能拿去跟一年的營收（年化 650 億）直接相比；同月另有 AMD、Nvidia 兩筆算力布局、13 億美元私募信貸（08-19）與 Bastrop County 洽租（08-25）。循環融資質疑見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **其餘合作（新的在上）** — 未列入上表者每筆一行：
+- **Intuit（QuickBooks plugin）**（2026-12-08）：Intuit 與 Anthropic 擴大合作，將 QuickBooks 記帳功能以外掛形式整合進 Claude，Investing.com、Unite.AI 同日跟進，開放對象與上線時程未見報導（Google News/TradingView；Google News/Yahoo Finance）
+%% 候選升表：影響功能可用性，「哪個合作會改到你用的 Claude」表已滿 6 列，留待主編於 /wiki-lint 5j 評估換列 %%
+- **Tecan**（2026-12-08）：Bloomberg 報導 Tecan 與 Anthropic 的合作案助其成為 AI 藥物研發題材熱門選股，合作細節未見報導；股價面判讀見 [[topics/market-signals]]
 - **AWS（Claude 地端部署）**（2026-12-01）：AWS 宣布 Anthropic Claude 首次支援地端（on-premises）部署，不再限定雲端；受資料落地或合規要求綁住、過去碰不到 Claude 的企業，這是新打開的選項，具體機型範圍與上線時程未見報導（Google News/Yahoo Tech）
 %% 候選升表：影響資料落地，「哪個合作會改到你用的 Claude」表已滿 6 列，留待主編於 /wiki-lint 5j 評估換列 %%
 - **Cisco（Claude Cowork 安全防護）**（2026-12-01）：Cisco 宣布與 Anthropic 合作，用 Cisco AI Defense 替企業版 Claude Cowork 加一層防護；延續 11-09／11-11 IBM／Cisco 的 Mythos 5.2 導入與紅隊測試計畫，具體防護範疇與上線時程未見報導（Google News/Cisco Blogs）
@@ -307,6 +310,10 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-08
+- **[戰略合作] TradingView／Yahoo Finance：Intuit 與 Anthropic 擴大合作，QuickBooks 記帳功能以外掛形式整合進 Claude**：Investing.com、Unite.AI 同日跟進，開放對象與上線時程未見報導，詳見「其餘合作」清單（Google News/TradingView；Google News/Yahoo Finance）
+- **[戰略合作，僅標題可用] Bloomberg.com：Tecan 與 Anthropic 合作案助其成為 AI 藥物研發題材熱門選股**：合作內容未載，詳見「其餘合作」清單；股價面判讀見 [[topics/market-signals]]（Google News/Bloomberg.com）
 
 #### 2026-12-01
 - **[戰略合作] Yahoo Tech：AWS 宣布 Anthropic Claude 首次支援地端部署**：受資料落地或合規要求綁住的企業多一個新選項（Google News/Yahoo Tech）

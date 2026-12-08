@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-26
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
-> **跨環境 Agent 記憶新增 session 本身的加密備份方案：session-vault.dev**（2026-11-26）
-> Claude Code plugin 用自有金鑰加密備份 session 逐字稿，避開官方 30 天自動清除，換機可還原接續對話；HN 10 分。
+> **記憶與知識管理添「資料夾結構當 agent 架構」做法：icm-architect**（2026-12-08）
+> RinDig/icm-architect 把流程、想法或問題設計成「ICM workspace」，用資料夾結構本身承載 agent 架構，近 2 天星速 +3,078（約 1,539 星/日）。
 
 ---
 
@@ -64,6 +64,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 技術彙整
+
+### 2026-12
+
+#### RinDig/icm-architect：把流程、想法或問題設計成「ICM workspace」，用資料夾結構本身當 agent 架構（2026-12-08）
+
+- **主線：** —
+- **核心模式：** Agent skill，把任何流程、想法或問題設計成一個「ICM workspace」——用資料夾結構本身承載 agent 架構，也能把既有資料夾重整成這種結構；近 2 天星速 +3,078（約 1,539 星/日）。
+- **與既有模式的關係：** 補上「記憶與知識管理」（claude-mem、projectmem 等，[[topics/community-memory#2026-11]]）之外的「資料夾結構本身承載 agent 架構」取向——既有做法多靠額外儲存層記知識，本則讓資料夾層級直接表達流程拆解；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 星速訊號為近 2 天 +3,078 星（約 1,539 星/日），非累積總星數；無 forks／issues／近期 commit 佐證可查，未另行查證，暴衝速度本身不足排除灌星可能。
+- **來源：** GitHub Search；[GitHub](https://github.com/RinDig/icm-architect)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，星速暴衝但無第三方採用回饋佐證）
 
 ### 2026-11
 

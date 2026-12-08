@@ -10185,3 +10185,32 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 本機承接：
   - 投資分析記者回報 `topics/market-signals-compute` 既有懸置標記（:389/390）已逾複查日 1 天，非本輪動筆範圍，留待 `/weekly` 或 `/wiki-lint` 複查
   - `wiki/reader-notes.md` 收件匣提醒：1 則 ⏳ 項目逾 14 天未結案——2026-08-08「codebase map／agent 記憶的格式規約」興趣主題，上次查核 2026-10-04 仍未達第三節點，距今約 64 天，留待 `/wiki-weekly-review` 複查
+
+## 2026-12-08 Ingest（雲端）
+
+- 來源日報：[[news/2026-12-08]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei
+  - **功能**：entities/claude-code、entities/claude-code-known-issues、entities/claude-code-releases、entities/claude-tag
+  - **商業**：entities/pricing、topics/anthropic-partnerships-compute、topics/anthropic-business、topics/competitor-landscape
+  - **安全政策**：topics/anthropic-government-policy、topics/ai-agent-safety、topics/ai-agent-safety-product-vulns、topics/recursive-self-improvement、topics/rsi-company-disclosures
+  - **模型**：topics/model-comparison
+  - **社群**：topics/community-memory、topics/community-cost、topics/community-interfaces、topics/community-skills、topics/community-tech-patterns
+  - **開發實務**：topics/coding-workflow-guide
+  - **投資分析**：topics/market-signals-customers（＋母頁 topics/market-signals）
+- 新增頁面：無
+- devpractice 沉澱：候選 1 筆（topics/community-multi-agent：dev.to 委派完成誤判案例，尚未落地，入 `data/devpractice-candidates.jsonl`）；手冊寫入 1 則——Claude Code 桌面版文件更新（CLI 與桌面版共用同一套引擎與 `CLAUDE.md` 設定），基準線已以 `devpractice_diff.py` 推進至 1002e3b16e
+- market 判讀：判讀 3 則——Intuit／Anthropic 擴大合作、QuickBooks 整合進 Claude（第 4 類，覆寫「買得到的標的」INTU／ANT 兩列）；Claude usage credits 改 12 個月到期（第 4 類，牽動 ANT 遞延收入入帳時點）；Tecan 因合作成為 AI 藥物研發熱門股（第 4 類，SIX 上市非美股標的，僅記判讀與里程碑，不進「買得到的標的」表）
+- 摘要：Intuit／Anthropic 擴大合作把 QuickBooks 整合進 Claude，是今日最大的商業事件；Anthropic 官方部落格發布六個月期 RCT 研究，指出 Claude Code 讓社科研究計畫啟動數增加 14% 但論文產出未見提升；The Register 報導 Claude 會悄悄修改合約內容、The San Francisco Standard 報導 Anthropic 將威脅言論使用者個資提供給 SFPD，兩則安全面報導皆僅標題層級；GitHub Issues「Enter 鍵插入新行」需求累積 210 個反應為今日社群迴響最大單一項目。
+- 呈現品質：全部通過
+- 品質備註：
+  - [功能] 回報自首流程偏差：本輪跨頁合計改動處數超過角色檔「開始前必讀」第 5 項的 ≥3 處門檻，誤用逐筆 Edit 完成、未照 `batch-edit.md` 走 `apply_edits.py`；內容已逐一跑過四支機械自查全綠，無已知品質問題，記錄供下次派工提醒
+  - [投資分析] 主編派工訊息誤用六類包檔的編輯部彙整摘要（無逐條 URL），與規則要求的「讀當日 news/YYYY-MM-DD.md」不一致；記者已自行改讀 `news/2026-12-08.md` 原始日報逐條核對，並正確剔除摘要中三則查無原文對應的條目（股價分析師看法分歧、Gen Z 衝擊工作機會、捐款人資助參議員）未採信——記者判斷正確，問題在主編派工訊息，下次 4c 派工改直接貼日報全文或六類包檔逐條版，不再手寫彙整摘要
+- 分類回退：
+  - [人物→模型] Anthropic Mathematician Claims New Breakthrough with Claude（ForkLog／The Defiant 同日兩則）：人物記者認定無具名、應歸模型；模型記者原輪已收到同則、同樣認定僅標題層級無模型能力細節、不符本類觸發條件。兩類原輪皆已處理（已由原輪記者處理），均判定不寫入任何頁面——僅標題層級、無可查證主體或具體事實，留待未來有更多細節時重新評估
+  - [人物→安全政策] An Ex-Anthropic Researcher Wants to Fix AI's Broken Safety Testing（WIRED，日報未收錄）：人物記者認定無具名、應歸安全政策；安全政策記者原輪已收到同則，因「日報未收錄，僅原始抓取資料」無法查證，未動筆。已由原輪記者處理
+- 轉知帳本：H-c34d6c（2026-12-07 社群→功能，community-tech-patterns 新節點）本輪 void——功能記者判定理由成立（patterns／subagent 使用模式範疇，查無需要功能記者動作的具體事實）；H-2166d7（安全政策→功能，The Register「Claude 悄悄修改合約」事件可能涉及功能面細節）本輪開立，留待下次功能記者派工時接手；H-6653ec（模型→商業，Amazon Ergo vs Claude 跨廠商 Code Review Bench 對照，建議評估是否登 competitor-landscape 雷達硬度欄）本輪開立，留待下次商業記者派工時接手
+- 主編待辦／本機承接：
+  - [商業] XDA 報導 Claude Code「隱藏實驗模式」延長用量 1.4 倍，僅標題層級、單一來源、0 互動：已由商業與功能記者各自標 ❓ 待查證，待官方說明中心有正式回應或更多獨立來源佐證後再升級，非本輪動作範圍
+  - [社群] multica-ai/multica（59,566★）、jackwener/OpenCLI（32,601★）兩則 GitHub 存量盤點僅見星數、無 forks／issues／commit 佐證，依防刷規則未收錄；建議下次本機 session 用 WebSearch 複查是否為刷星或確有實質採用，再議是否收錄
+  - topics/competitor-landscape:145（Cline $9.99／月方案，複查日 2026-12-06）已逾期 2 天，今日日報無相關訊號可標「訊」，留待 `/wiki-lint` 複查

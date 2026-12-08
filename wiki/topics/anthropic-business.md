@@ -30,11 +30,12 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-07）
+> **最新動態**（2026-12-08）
+> - **研究生產力實驗**：官方六個月隨機對照研究指出，取得 Claude Code 使用權的社會科學研究者新計畫啟動數比對照組多 14%，論文產出未見提升，AI Weekly 等媒體同日跟進。
 > - **著作權賠付**：《哈利波特》出版商 Bloomsbury 首波收到 Anthropic 著作權賠償，英國《泰晤士報》報導 £7.2m、Euronews 另引述 €8.6m，雙方皆稱後續還有更多賠償，詳見 [[topics/anthropic-business-risks]]。
 > - **內部工程量能**：Anthropic 內部單日程式碼變更量據報從 5 月約 2,500 筆衝到單日 30,401 筆（Business Insider，僅標題可用），詳見 [[topics/anthropic-business-risks]]。
 
@@ -81,7 +82,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/anthropic-ipo]] | 上市走到哪、S-1 寫了多少營收和虧損、這些數字是誰說的 | 2026-12-03 |
-| [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-02 |
+| [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-08 |
 | [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-02 |
 
 #### 算力與資金從哪來
@@ -144,6 +145,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 ### 2026-12
 
+- **[公司動態] Anthropic（2026-12-07）：六個月隨機對照研究指出，取得 Claude Code 使用權的社會科學研究者新計畫啟動數比對照組多 14%，論文產出未見提升**：AI Weekly、Digg、MLQ.ai、ForkLog、Unite.AI 同日跟進報導（Anthropic；Google News/AI Weekly）
 - **[公司動態] Anthropic（2026-12-02）：公開涵蓋 2,000 名使用者的幸福感研究**：意圖明確使用 Claude 者幸福感較高，整體使用者與非 AI 使用者相當；Al Jazeera、Anadolu Ajansı 同日跟進報導（Google News/Anthropic；Google News/Al Jazeera；Google News/Anadolu Ajansı）
 - **[公司動態] Reuters（2026-12-03）：Anthropic 計畫 2027 年初在印度設立應用型前沿 AI 實驗室**：具體地點、人力規模與招募計畫未見報導（Google News/Reuters）
 - **[公司動態，僅標題可用] Business Insider（2026-12-04）：Anthropic 共同創辦人稱今年大多數 Claude 模型訓練所用運算量遠低於外界預期**：具體數字與是哪位共同創辦人均未載（Google News/Business Insider）

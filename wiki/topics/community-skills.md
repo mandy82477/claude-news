@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
-> **Skills 設計添「理解 AI 程式碼」取向：rederive**（2026-12-07）
-> EricJujianZou/rederive 反問你會怎麼設計，逼你重新推導 AI 寫的程式碼決策，也能用在想學習的開源 repo，2,314 星。
+> **可靠性測試添第三方開源基準測試收錄新模型對照：Code Review Bench**（2026-12-08）
+> Kodus 維護的開源程式碼審查基準測試把 Amazon Ergo 1.0 加入測試對象，與 Claude Opus 5.5／Sonnet 跑同一套任務對照，HN 32 分。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
@@ -100,6 +100,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### Kodus／Code Review Bench：開源程式碼審查基準測試把 Amazon Ergo 1.0 加入對象，與 Claude Opus 5.5／Sonnet 對照（2026-12-07）
+
+- **主線：** —
+- **核心模式：** Kodus 維護的開源程式碼審查基準測試 Code Review Bench，把 Amazon 剛發布、主打低每 token 價格的開放權重模型 Ergo 1.0 加入測試對象，與 Claude Opus 5.5、Claude Sonnet 5 跑同一套程式碼審查任務對照；Hacker News 32 分。
+- **與既有模式的關係：** 補上「可靠性測試」（canary 失敗證據鏈、Caliper pass@k 等，[[topics/community-skills#2026-11]]）之外的「開源基準測試收錄新模型跨廠商對照」取向——既有技巧多測單一 agent／skill 正確性，本則是第三方公開框架；具體分數屬模型對照面，不在本頁覆述，主線填 —。
+- **可信度註記：** Hacker News 32 分，作者具名發文、附可查核的開源基準測試專案；每 token 成本與具體審查準確度分數的完整比較表未見報導（細節未載）。
+- **來源：** Hacker News；[原文](https://kodus.io/en/amazon-ergo-vs-claude/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊維護的開源基準測試，尚無第三方覆核）
 
 #### EricJujianZou/rederive：反問式 Claude Code skill，逼你重新推導 AI 寫的程式碼背後的設計決策（2026-12-07）
 

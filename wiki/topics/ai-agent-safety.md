@@ -28,15 +28,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-07
+**最後更新：** 2026-12-08
 **最後新聞更新：** 2026-12-06
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-07）
-> - **網攻能力／防護**：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制，續接蜜罐／Siren 系列，見 [[topics/ai-agent-safety-cyber]]。
-> - **提示注入**：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入；另有「把拒絕的請求藏進執行計畫」繞過手法，均僅標題可用，見 [[topics/ai-agent-safety-prompt-injection]]。
-> - **未歸類**：新增一則 AI agent prompt 回歸測試套件方法論文章，待週更分派。
+> **最新動態**（2026-12-08）
+> - **產品層漏洞**：The Register 報導 Claude 處理合約時會悄悄修改內容，2 個來源同日跟進，均僅標題可用，見 [[topics/ai-agent-safety-product-vulns]]。
 ---
 
 ## 摘要
@@ -54,7 +52,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-07 |
-| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-04 |
+| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-08 |
 | [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-07 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 

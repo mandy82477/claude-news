@@ -31,12 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
-> **模型使用策略添新路由器與治理層 gateway；額度可見化添週期進度換算小工具**（2026-12-02）
-> - **模型使用策略**：higress-group/HiRoute 把常規工作導向便宜模型（506★）；GoModel 8 個月衝上 14.5 萬次 docker pull，含預算與限流治理層。
-> - **Token / 成本優化**：Simon Willison 把官方用量百分比換算成「這週已過幾趴」的小工具。
+> **Token / 成本優化添 prompt cache 保溫與冷啟動估算工具：cache-tax**（2026-12-08）
+> karanb192/cache-tax 在休息時間幫 Claude Code 的 prompt cache 保溫，並在重新送出前先估算冷啟動成本，501 星。
 
 ---
 
@@ -114,6 +113,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### karanb192/cache-tax：休息時間幫 Claude Code 的 prompt cache 保溫，送出前先估冷啟動成本（2026-12-08）
+
+- **主線：** —
+- **核心模式：** 小工具，在使用者休息、暫時沒有送出請求的期間持續幫 Claude Code 的 prompt cache 保溫（避免過期），並在重新送出前先估算一次「冷啟動」要花多少成本；GitHub Search 501 星。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有額度可見化代表技巧（Week Progress 等，[[topics/community-cost#2026-11]]）一個「保溫快取＋送出前試算成本」取向——既有做法多是監看額度或剖析既有用量，本則主動介入保持快取不過期，並在動作前先給估價；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；實際省下的快取命中率與成本數字未見量化（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/karanb192/cache-tax)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### higress-group/HiRoute：本地模型路由器把常規 agent 工作導向便宜模型，留強模型給難題，供 Claude Code／Codex 訂閱使用（2026-12-02）
 

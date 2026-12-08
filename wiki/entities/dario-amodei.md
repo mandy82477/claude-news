@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-07"
+last_updated: "2026-12-08"
 last_news_update: "2026-12-07"
 status_main: "active"
 days_since_news: 0
@@ -34,14 +34,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
 > **Fortune 評論內容已查實**（2026-08-24，2026-09-20 查證）
 > [Fortune 評論文章](https://fortune.com/2026/08/25/airline-industry-dario-amodei-ai-distrust-safety-association/)論點：Amodei 陷入公關界熟知的「問題聯想」陷阱——航空業數十年前即學到絕不把「safety」一詞用於行銷素材；信任必須來自長期行為紀錄，而非訊息傳播本身，航空業的信任是靠多年無趣但扎實的安全紀錄建立，不是靠強調重視安全的行銷活動。文章脈絡：Amodei 因不滿 OpenAI 不夠重視安全而出走創立 Anthropic，如今自家公司也在創辦使命與商業壓力間拉扯。
 
-> **今日動態**（2026-12-07）
-> 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提（Reuters、Fox Business、Bloomberg 同日報導）。
+> **今日動態**（2026-12-08）
+> 承上，12-07 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發一事，今日再添 Yahoo Finance 第四個來源跟進報導（原已有 Reuters、Fox Business、Bloomberg）。
 
 ---
 
@@ -59,7 +59,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
-| 2026-12-07 | 主張美國僅在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提（僅標題可用） | Google News／Reuters、Google News／Fox Business、Google News／Bloomberg.com |
+| 2026-12-07 | 主張美國僅在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提（僅標題可用） | Google News／Reuters、Google News／Fox Business、Google News／Bloomberg.com、Google News／Yahoo Finance |
 | 2026-12-02 | 公開呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導（僅標題可用） | Google News／Mashable |
 | 2026-12-01 | 宣布下一代模型訓練延後，並呼籲業界建立 AI 防護機制（guardrails，僅標題可用） | Google News／Axios |
 | 2026-12-01 | 要求新進員工向拒絕的競爭對手公司說明為何選擇 Anthropic | Google News／Fortune |
@@ -173,6 +173,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 - [Anthropic CEO backs AI pause on one condition - Fox Business](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5) — Google News／Fox Business，2026-12-07 12:22 UTC（僅標題可用）
 - [Anthropic CEO says US should only pause AI development if China does too - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5) — Google News／Reuters，2026-12-07 11:29 UTC（僅標題可用）
 - [Anthropic CEO Says US Shouldn't Pause AI Unless China Joins - Bloomberg.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5) — Google News／Bloomberg.com，2026-12-07 08:37 UTC（僅標題可用）
+- [Anthropic CEO Says US Shouldn't Pause AI Unless China Joins - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdC04VXd6cEdXOG1pY19vMEJ2UG9CMU1IV01valZFS0tOd24taVlqck9FSnVHVDN5N2dxWE5GNm5nQ09Ic0FkV1dITy1zVFpFNFdnc240VXdMcE5XYVNMeEt2TWlvSUZwVTRubzJNQkd5Nmd5UkdkSVdjbGF1ZUNMT1o3ZzczSGdBWkduRFU5Q0lTX3d1NkE4eg?oc=5) — Google News／Yahoo Finance，2026-12-07 13:40 UTC（僅標題可用，與 Reuters／Fox Business／Bloomberg 同事件）
 - [Anthropic's Dario Amodei calls for AI safety legislation with 5 key features - Mashable](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5) — Google News／Mashable，2026-12-02 03:06 UTC（僅標題可用）
 - [Anthropic CEO delays model training, urges AI guardrails - Axios](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5) — Google News／Axios，2026-12-01 16:56 UTC（僅標題可用）
 - [Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down - Fortune](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5) — Google News／Fortune，2026-12-01 15:47 UTC

@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-06
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-06）
-> - **v2.1.337**：Mods 面板支援可捲動 `overflowY`、`ui.key` 未綁定按鍵組合、執行中 `Progress` 轉圈動畫，Markdown 檔案路徑可點擊。
-> - **⚠️ Opus 4.8 fast mode 10-30 起棄用、11-30 已移除**：移除後不會自動改用別的模型，請求直接回錯誤；用 fast mode 的人要改 Opus 5.5。
+> **最新動態**（2026-12-08）
+> - **v2.1.339**：`/model` 新增 Bedrock／Vertex／Foundry 可選 Haiku 5.5；新增跨帳號／組織接續對話前的終端機確認提示。
+> - **SDK**：TypeScript sdk-v1.18.0／Python v2.18.0 同步新增組織技能分析 `plugin_id`、beta 使用者資料政策確認與資格清單。
 
 ---
 
@@ -56,6 +56,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
   - 2.1.336 把 Enterprise Admin Console 管理的組織設定擴及組織端 hooks 與一個 status line。
   - 2.1.337 為 Mods 開發介面小幅更新（面板捲動、按鍵組合、Progress 動畫、Markdown 路徑可點擊），非破壞性變更。
+  - 2.1.339 把 Haiku 5.5 加入 Bedrock／Vertex／Foundry 的 `/model` 選單；新增跨帳號／組織接續對話前的終端機確認提示，非破壞性變更。
 - **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）。
 - **本輪新進 stable 的**：Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
 - **升版會改到既有行為的**：破壞性變更與預設值改變見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
@@ -77,6 +78,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.339** | 2026-12-07 | 新增 Haiku 5.5 至 Bedrock、Vertex、Foundry 的 `/model` 選單；對話若要在不同帳號或組織下繼續，終端機新增確認提示（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)）|
+| **anthropic-sdk-typescript sdk-v1.18.0** | 2026-12-07 | Features：組織技能分析新增 `plugin_id` 欄位；beta 版使用者資料新增政策確認與資格清單，該資源不再送出（原文截斷）（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0)）|
+| **anthropic-sdk-python v2.18.0** | 2026-12-07 | 同步 TypeScript SDK：組織技能分析新增 `plugin_id`、beta 使用者資料新增政策確認與資格清單（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0)）|
 | **v2.1.337** | 2026-12-04 | mod 面板捲動、`ui.key` 按鍵組合、`Progress` 轉圈動畫、Markdown 路徑可點擊；另調整 `/plugin install` 行為（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)）|
 | **v2.1.336** | 2026-12-03 | 新增套用從 Enterprise Admin Console 管理的組織設定的 hooks 與一個 status line，含組織端已存的 hooks（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)）|
 | **anthropic-sdk-python v2.17.0** | 2026-12-03 | Features：新增 beta 版專案分析清單 API、`organization_url_fetch_disabled` 錯誤碼；Bug fix：修正用戶端特定情境下的重試邏輯（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0)）|

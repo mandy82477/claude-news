@@ -31,11 +31,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-08
+**最後新聞更新：** 2026-12-08
 
-> **Agent 活動可視化添 40+ agent 併排比較介面：Kettu**（2026-12-07）
-> KettuAI/Kettu 把 Claude Code、Codex、OpenCode、Pi 等 40 多款 coding agent 並排顯示在同一視窗，500 星。
+> **行動裝置遠端控制添手機本機開發案例；Agent 活動可視化添人機共用任務板**（2026-12-08）
+> - **行動裝置遠端控制**：How-To Geek 實測舊 Android 手機裝 Termux 跑 Claude Code，當成真正的開發機。
+> - **Agent 活動可視化**：Frostbyte 是給人也給 Claude Code 一起用的輕量 Linear 替代品，HN 47 分。
 
 ---
 
@@ -76,6 +77,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### How-To Geek：把舊 Android 手機裝 Termux 跑 Claude Code，實測可當真正的開發機用（2026-12-08）
+
+- **主線：** —
+- **核心模式：** 作者把一支閒置的舊 Android 手機裝上 Termux 跑終端機環境，直接在手機上執行 Claude Code，實測可以當一台真正能寫程式、改檔、跑指令的開發機使用，不必另外接電腦。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（antigem、Mobile-Harness 等「手機本機跑完整 IDE」取向，[[topics/community-interfaces#2026-12]]）一個不需額外 App、只用 Termux＋官方 CLI 的最小化實作；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Google News 轉引 How-To Geek 原文，單一來源、無互動數據可查；具體 Termux 設定步驟與實際使用情境（跑多久、處理什麼任務）未見完整報導（細節未載）。
+- **來源：** Google News / How-To Geek；[原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGxrczdXVDBxdFlkZE56S0lJN0xwaVc2V0tyTzAtRGVoQ255anJ1WHhUZ2drcEhxS0RxT0FrMFVBcF91QVBGcElmbWE4bGRGUTJVZnV5ZjhzYnk5Xy1OZFB1clNNMm1qX3J3dXVNZm00cGg5LXNLQVYwMjFqc1phYWFGVkFSR2dwS3d4aWJ2a19mcllKWGc?oc=5)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一媒體報導，尚無社群採用回饋數據）
+
+#### Show HN: Frostbyte——給人也給 Claude Code 一起用的輕量 Linear 替代品（2026-12-07）
+
+- **主線：** —
+- **核心模式：** 開發者打造的輕量級專案管理工具，作為 Linear 的替代方案，訴求是讓人與 Claude Code 共用同一份任務／願景規劃；作者過去一年把專案的計畫與願景存在本機 Markdown 檔，改用 Frostbyte 取代；Hacker News 47 分（2 個來源）。
+- **與既有模式的關係：** 補上「Agent 活動可視化」（claude-office、ccdeck 等，[[topics/community-interfaces#2026-11]]）之外的「人與 agent 共用任務看板」取向——既有做法聚焦可視化進度，本則是人類與 agent 共同讀寫的任務規劃工具；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Hacker News 47 分、2 個來源，具名作者第一手發布；具體 Claude Code 讀寫 Frostbyte 資料的機制（MCP、API 或檔案格式）未見報導（細節未載）。
+- **來源：** Hacker News（2 個來源）；[原文](https://getfrostbyte.dev/?via=hn)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### KettuAI/Kettu：把 Claude Code、Codex、OpenCode、Pi 等 40 多款 coding agent 並排顯示在同一視窗（2026-12-07）
 

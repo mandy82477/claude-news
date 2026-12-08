@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-07
+**最後更新：** 2026-12-08
 **最後新聞更新：** 2026-12-06
 
-> **Amodei 將「暫停 AI 開發」主張加上條件：美國只有中國同步才該暫停**（2026-12-07）
-> 公司端見 [[topics/rsi-company-disclosures]]；外界端（Reuters、Fox Business、Bloomberg 同日報導，延續 11-30 呼籲用法律放慢推進的既有批評系列）見 [[topics/rsi-warnings-reactions]]。
+> **Fast Company：Anthropic 揭露一項先前未公開的衡量指標**（2026-12-08）
+> 呼應 Amodei「速限」主張，指標本身未載，公司端見 [[topics/rsi-company-disclosures]]。
 ---
 
 ## 摘要
@@ -70,7 +70,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-11-30（宣布因密碼學研究延後下一代模型開發六週） |
+| [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-12-08（揭露一項先前未公開的衡量指標） |
 | [[topics/rsi-warnings-reactions]] | 誰在示警、各方怎麼回：離職研究員、Amodei 與 Clark、川普與北京、批評者、非營利提告、匿名員工爆料 | 2026-12-01（Suleyman 升級批評 Claude 福祉路線「非常危險」） |
 | [[topics/recursive-self-improvement-archive]] | 2026-06 原始條目全文 | 2026-06 |
 
