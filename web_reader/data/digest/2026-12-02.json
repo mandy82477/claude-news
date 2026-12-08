@@ -527,23 +527,8 @@
       "pageType": "entity"
     },
     {
-      "id": "anthropic-partnerships-compute",
-      "name": "Anthropic 合作與算力：跟誰簽、算力從哪來",
-      "pageType": "topic"
-    },
-    {
       "id": "anthropic-product-matrix",
       "name": "Anthropic 產品 × 功能對照表",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-cost",
-      "name": "社群做法：token、成本與模型路由",
-      "pageType": "topic"
-    },
-    {
-      "id": "rsi-company-disclosures",
-      "name": "Anthropic 的遞歸自我改進自我揭露與量測",
       "pageType": "topic"
     }
   ],

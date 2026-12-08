@@ -4,18 +4,18 @@ kind: "entity"
 type: "product"
 status: "beta（公開測試版，2026-10-23 官方查證）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-16"
-last_news_update: "2026-11-16"
+last_updated: "2026-12-08"
+last_news_update: "2026-12-08"
 status_main: "beta"
 matrix_role: "產品"
-days_since_news: 21
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 21
+days_since_news_subtree: 0
 inbound_links: 4
-attribution_count: 4
-attribution_last: "2026-11-16"
+attribution_count: 5
+attribution_last: "2026-12-08"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0

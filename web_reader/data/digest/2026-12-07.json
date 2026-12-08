@@ -399,21 +399,6 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🌐 服務穩定性：Anthropic Status 多模型錯誤率升高（12-07 07:16–08:21 UTC 已解決）新增一筆事故記錄。",
   "sedimentedToday": [
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
-      "id": "dario-amodei",
-      "name": "Dario Amodei",
-      "pageType": "entity"
-    },
-    {
       "id": "sridhar-vembu",
       "name": "Sridhar Vembu",
       "pageType": "entity"
@@ -439,11 +424,6 @@
       "pageType": "topic"
     },
     {
-      "id": "coding-workflow-guide",
-      "name": "程式開發實戰手冊",
-      "pageType": "topic"
-    },
-    {
       "id": "community-creative-tools",
       "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
       "pageType": "topic"
@@ -454,23 +434,8 @@
       "pageType": "topic"
     },
     {
-      "id": "community-interfaces",
-      "name": "社群做法：手機遠端、介面與 agent 可視化",
-      "pageType": "topic"
-    },
-    {
       "id": "community-multi-agent",
       "name": "社群做法：多 agent 怎麼分工與協調",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-skills",
-      "name": "社群做法：Skills 怎麼寫",
-      "pageType": "topic"
-    },
-    {
-      "id": "competitor-landscape",
-      "name": "AI 編碼工具競品動態",
       "pageType": "topic"
     },
     {
@@ -479,18 +444,8 @@
       "pageType": "topic"
     },
     {
-      "id": "market-signals",
-      "name": "投資訊號判讀",
-      "pageType": "topic"
-    },
-    {
       "id": "rsi-warnings-reactions",
       "name": "AI 自我改進的示警與各方反應",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

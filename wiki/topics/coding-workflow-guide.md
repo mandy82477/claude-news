@@ -13,9 +13,9 @@ children: "[]"
 page_role: "root"
 days_since_news_subtree: 0
 inbound_links: 40
-attribution_count: 9
-attribution_last: "2026-12-07"
-top_source: "hacker-news"
+attribution_count: 10
+attribution_last: "2026-12-08"
+top_source: "official-docs"
 pending_count: 2
 pending_overdue: 1
 pending_next_review: "2026-12-14"

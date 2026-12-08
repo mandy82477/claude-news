@@ -408,11 +408,6 @@
       "pageType": "entity"
     },
     {
-      "id": "claude-tag",
-      "name": "Claude Tag",
-      "pageType": "entity"
-    },
-    {
       "id": "krishna-rao",
       "name": "Krishna Rao",
       "pageType": "entity"
