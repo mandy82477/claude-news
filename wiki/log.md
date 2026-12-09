@@ -10228,7 +10228,7 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - **開發實務**：無（本日無候選包）
   - 另主編自行修正兩處 hub 落後：entities/pricing、topics/anthropic-agent-stack（功能／商業記者未同步更新自己動過子頁的母頁 callout，見下「品質備註」）
 - 新增頁面：無
-- devpractice 沉澱：候選 0 筆／本日無候選（`開發實務.md` 包未產生）
+- devpractice 沉澱：候選 0 筆／本日無候選（`開發實務.md` 包未產生）；主編已跑 `devpractice_diff.py mark` 推進基準線至 HEAD（候選帳本仍有 1 行 2026-12-08 舊候選待消化，留給下次開發實務記者派工）
 - market 判讀：判讀 1 則——Anthropic 官方更新 Usage Policy 禁止用 Claude 研發突破主流加密新方法（第 5 類，官方一手＋NSA 據傳跟進動向），開新線「加密研究使用限制」寫入 market-signals-legal，覆寫 ANT 列與里程碑；Bloomsbury 和解總額（$1.5B／£1.1B）經查證本頁 07-21 已記錄過，今日僅換算英鎊、無新數字或新流程階段，判定不開新則；24/7 Wall St「Anthropic 剛募得 $107B」與既有已拒用的 Bloomberg $107.3B 疑似同一數字，判定不收錄
 - 摘要：今日最大事件是 Anthropic 官方更新 Usage Policy，明文禁止用 Claude 研發突破主流加密演算法或解其數學基礎的新方法，十餘家媒體同日跟進，The Guardian 並提及美國 NSA 據傳考慮限制 AI 協助密碼學研究；獨立研究者比對 FEC 獻金紀錄，指出參院銀行委員會 12/3 聽證會 23 名議員中 19 人收過合計約 120 萬美元 Anthropic 相關政治獻金；Bloomsbury 著作權和解案確認總額達 $1.5B／£1.1B（本頁查證後認定非新資訊，僅今日媒體換算英鎊）；GitHub Issue「手機驗證碼」bug 留言數衝至 744、部分使用者因此無法訂閱付費方案；GitHub Search 同日冒出 4 款雲端多代理執行工具（cloudroom 2,301★為首）。
 - feature-radar：新增 2 條——Security Center 正式發布（GA，🔥、⏳ 觀望）、Claude Code v2.1.340（self-hosted runner 帳單變更＋多項設定，🔥🔥、⚡ 有條件推薦）
