@@ -475,21 +475,6 @@
   "preview": "程式開發實戰手冊：Claude Code 桌面版跑的是跟 CLI 相同底層引擎，只是多了圖形介面；CLAUDE.md 跨兩邊共用設定與專案記憶，兩邊都用不必擔心設定分裂。見第 1 段。",
   "sedimentedToday": [
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code-releases",
-      "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-tag",
       "name": "Claude Tag",
       "pageType": "entity"
@@ -498,31 +483,6 @@
       "id": "dario-amodei",
       "name": "Dario Amodei",
       "pageType": "entity"
-    },
-    {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
-      "pageType": "entity"
-    },
-    {
-      "id": "ai-agent-safety-product-vulns",
-      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
-      "pageType": "topic"
-    },
-    {
-      "id": "anthropic-business",
-      "name": "Anthropic 商業健康度",
-      "pageType": "topic"
-    },
-    {
-      "id": "anthropic-government-policy",
-      "name": "Anthropic 政府與軍事政策",
-      "pageType": "topic"
-    },
-    {
-      "id": "anthropic-partnerships-compute",
-      "name": "Anthropic 合作與算力：跟誰簽、算力從哪來",
-      "pageType": "topic"
     },
     {
       "id": "coding-workflow-guide",
@@ -540,28 +500,13 @@
       "pageType": "topic"
     },
     {
-      "id": "community-memory",
-      "name": "社群做法：記憶、CLAUDE.md 與 context",
-      "pageType": "topic"
-    },
-    {
       "id": "community-skills",
       "name": "社群做法：Skills 怎麼寫",
       "pageType": "topic"
     },
     {
-      "id": "competitor-landscape",
-      "name": "AI 編碼工具競品動態",
-      "pageType": "topic"
-    },
-    {
       "id": "market-signals-customers",
       "name": "定價、通路與客戶這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals",
-      "name": "投資訊號判讀",
       "pageType": "topic"
     },
     {
@@ -572,11 +517,6 @@
     {
       "id": "rsi-company-disclosures",
       "name": "Anthropic 的遞歸自我改進自我揭露與量測",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

@@ -1,0 +1,826 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09 17:14 UTC",
+  "articleCount": 84,
+  "sourceCount": "15/15",
+  "bulletin": "",
+  "topStories": [
+    {
+      "title": "[BUG] Phone verification",
+      "url": "https://github.com/anthropics/claude-code/issues/34229",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/09 11:55",
+      "sentiment": "",
+      "body": "`claude-code` repo 裡一則 2026 年 3 月開的手機驗證碼 issue，今天留言數來到 744、按讚反應超過 820，許多人反映收不到驗證碼或換號碼後被鎖好幾小時，部分人因此無法訂閱付費方案或接受組織邀請；issue 已被標成「與 Claude Code 無關」，置頂回覆要受影響的人填一份 Google 表單回報。長期卡在手機驗證、想要補救的人，目前官方的解法只有走這個表單，建議先確認是否為 Anthropic 官方連結再填。",
+      "focusTags": []
+    },
+    {
+      "title": "Claude helped find dwarf planet candidate, Anthropic says",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5",
+      "source": "Google News / Reuters",
+      "time": "12/09 06:16",
+      "sentiment": "",
+      "body": "Anthropic 官方部落格與 Reuters、Scientific American 今天同日報導：一名天文學家用 Claude 分析公開望遠鏡資料，找到一顆候選矮行星，報導多為標題層級，具體分析方法未附。對用 AI 輔助科學研究有興趣的人，這是官方展示 Claude 用於實際天文發現的案例。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-research-results",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork - Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2xOTW56WTJ4NUdHcjFFNUhOdkNZRXl0clp6SjRoUXVBbS0wME5PUHY1Nzc1TEhBQTBRTGlJelh3eDZxdzh4V1RlUlVwOVE0eHZ3WlVqUUVPWlVGbW5FNEpPcjlUSjdDYWJsYlF5UnJRWmIwTmlybWpDS3lxVW54VDd1S19Jc0k3NXh2dGJXZlRWdEw1?oc=5",
+      "source": "Google News / Dark Reading",
+      "time": "12/09 15:59",
+      "sentiment": "",
+      "body": "Dark Reading 今天報導一個 Linux 漏洞能讓人從 Claude Cowork 的沙箱裡逃逸，報導僅標題層級，嚴重度、受影響版本與是否已修補都未附。在 Linux 上用 Claude Cowork 跑沙箱任務的人，建議留意官方是否接著發布修補公告。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "ai-agent-safety-product-vulns",
+          "pageType": "topic"
+        }
+      ]
+    }
+  ],
+  "techUpdates": [
+    {
+      "title": "[anthropics/claude-code] v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source": "GitHub / anthropics/claude-code",
+      "time": "12/08 22:05",
+      "sentiment": "",
+      "body": "新增 `lockedEffortLevel` 到 managed settings，讓管理員鎖定組織的 effort level；`/login` 也新增 Google 登入，給用 Vertex AI、且由 Anthropic Enterprise Admin Console 管理的組織使用（取代原本自己的 gcloud 憑證）。管企業 SSO 或 Vertex AI 帳號的管理員，可留意這兩項新設定。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-releases",
+          "pageType": "entity"
+        },
+        {
+          "id": "claude-code",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "[anthropics/claude-code] v2.1.340（Gateway 到期警告）",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source": "GitHub / anthropics/claude-code",
+      "time": "12/08 22:05",
+      "sentiment": "",
+      "body": "同一版的 Gateway 區塊新增開機警告：Claude Desktop 將從 2026 年 12 月 17 日起不再接受 4 個設定（例如 `chatTabEnabled`），用到這些設定的組織屆時要先處理。管理 Desktop 設定的管理員，這週內要確認是否受影響。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-releases",
+          "pageType": "entity"
+        },
+        {
+          "id": "claude-code",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "[anthropics/claude-code] v2.1.340（accept edits 模式變更）",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source": "GitHub / anthropics/claude-code",
+      "time": "12/08 22:05",
+      "sentiment": "",
+      "body": "同一版把 accept edits 模式改成每次 `mv` 都要先問過一次；headless、背景與排程執行若用這個模式，現在需要額外的允許規則（例如 `Bash(mv *)`）才能繼續動作，否則會卡住等確認。跑自動化腳本或排程任務的人，升級前記得補上這條規則。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-releases",
+          "pageType": "entity"
+        },
+        {
+          "id": "claude-code",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "官方 Changelog：M365 連結器寫入工具逐步預設開啟",
+      "url": "https://claude.com/changelog",
+      "source": "Official Docs",
+      "time": "12/09 16:57",
+      "sentiment": "",
+      "body": "官方 changelog 今天新增：Microsoft 365 連結器的寫入工具（write tools）將從「預設關閉」逐步改成「開啟」，但只套用在 11 月 9 日前就已建立連結的組織，開啟後動作預設仍是「每次都問」。用 M365 連結器的組織管理員，建議這幾天檢查一下連結器權限設定。",
+      "focusTags": []
+    },
+    {
+      "title": "官方 Changelog：Security Center 正式開放全面使用",
+      "url": "https://claude.com/changelog",
+      "source": "Official Docs",
+      "time": "12/09 16:57",
+      "sentiment": "",
+      "body": "官方 changelog 同日宣布：Security Center 轉為 GA，Enterprise 方案的 Owner 與其指定的成員，可以集中檢視 chat、Cowork 與 Claude Code 的安全設定。管企業帳號安全的人，現在有一個集中頁面可以看。",
+      "focusTags": []
+    },
+    {
+      "title": "[Status] Some users unable to make purchases in the Claude iOS app",
+      "url": "https://status.claude.com/incidents/9hy5kp9hjyd2",
+      "source": "Anthropic Status",
+      "time": "12/09 02:12",
+      "sentiment": "",
+      "body": "官方狀態頁顯示：Claude iOS App 的購買功能在美西時間 12/8 下午 4:18 到 5:57（UTC 12/9 00:18–01:57）故障，已於 02:12 UTC 排除。用 iOS App 訂閱或加購的人，這段時間若購買失敗，現在應已恢復正常。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    }
+  ],
+  "mediaReports": [
+    {
+      "title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models - Axios",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5",
+      "source": "Google News / Axios",
+      "time": "12/09 14:04",
+      "sentiment": "",
+      "body": "Axios 今天獨家報導 Google 讓 Gemini 的企業版 agent 能呼叫 OpenAI 與 Anthropic 的模型，報導僅標題層級，具體怎麼接、哪些方案能用都未附。比較企業級 agent 平台能不能用到 Claude 模型的人，可留意 Google 之後是否公開更多細節。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "anthropic-partnerships-compute",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+      "source": "Google News / WSJ",
+      "time": "12/09 02:00",
+      "sentiment": "",
+      "body": "WSJ 今天報導 OpenAI 與 Anthropic 正面臨使用者大規模轉向便宜的中國模型的壓力，報導僅標題層級，具體數據與時間線都未附。在意 Anthropic 長期市占與議價能力的人，可留意後續是否有更完整的數字佐證。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "competitor-landscape",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents - The Information",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0lFZlBrRURWYnBGMFY4eHRneW1DM1hDX1pfSWg3UjVabWN2bzhLY0VkN01keEZWb1VjdnZBVi0xeXo2X0ZTU2tXMkFRQnBwX1FXbkZrc21VVjJGQUlfX2VTTFBLbUo1aWJMX2ctMTVMS09ReVBSRGVZYVRITWdjRkVtZFBtWHhYWGFXTFg5QWl3QkppeXEw?oc=5",
+      "source": "Google News / The Information",
+      "time": "12/09 14:00",
+      "sentiment": "",
+      "body": "The Information 今天報導 Amazon 在「馴服失控 agent」這件事上走的路線跟 OpenAI、Anthropic 不一樣，報導僅標題層級，具體作法差異未附。評估不同雲端供應商 agent 安全模型的人，可留意後續技術細節。",
+      "focusTags": []
+    },
+    {
+      "title": "Copilot Code vs Claude Artifacts: Can You Keep the Apps You Build? - TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdE9xU0VTUjF1SkJramRfWlNmNVpzVjZSVTcwdWVTQVpfUm5KeVFLNUJqOTUzN050TUs3aDd3ZTYtMk5fWm9oUEZFNERORkZEdnBhVWl1Zk1SNDJXTDBqUzFlOFFjQnlWLW82SnBVUEtRZmJVMWd2dFl2UTZYVGEtaQ?oc=5",
+      "source": "Google News / TechRepublic",
+      "time": "12/09 11:33",
+      "sentiment": "",
+      "body": "TechRepublic 今天比較 Copilot Code 跟 Claude Artifacts 做出來的 App，能不能帶出平台自己留著用，報導僅標題層級，具體比較結果未附。在兩個平台間選型、在意 vendor lock-in 的人，可找原文看完整比較。",
+      "focusTags": []
+    },
+    {
+      "title": "Claude blocked from Amazon Seller Central in browser (API still works) - Tamebay",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaW5WRTh6ZDZtT1dSXy1UNHJVSm9ZZG5USDg3R1BtbWRHZko2cVA5bDdNbmZ4ckxZQXoxemE5SHhVOTZuTWI2Tmh6akhTOG15b3VoUnYyTTNsTFo3RXFhd2lmMy16eGlFTU8wdVdEWlEybDliY3hsRFRMTVpYcWFQNFMtTG9CeXVkNm9iMDl4R24tYnZ6SDF4NmpUV2xKNHpCSVE?oc=5",
+      "source": "Google News / Tamebay",
+      "time": "12/09 14:49",
+      "sentiment": "",
+      "body": "Tamebay 今天補上 12/6 日報報過的 Amazon 封鎖事件一個細節：Claude in Chrome 瀏覽器擴充功能仍封鎖 Amazon Seller Central，但走 API 存取不受影響。靠 API 串接 Amazon 賣家後台的人，目前還能繼續用 API 這條路繞過瀏覽器封鎖。",
+      "focusTags": []
+    },
+    {
+      "title": "Disgruntled Claude user gins up benchmark to nab nerfing AIs - The Register",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUk15bEFzelB3VXpUUkNjU3FHM2huU08wVFYwZVEzdTBrNFk5bE9XeTRSeWdGQzdqeTF3RHdSakdIdXU1b2dacHVKTGotVWY0eWlOSzA3aV9jUFJCek9iZ0E5bDZVSU5fUkFlNGgxTGxDNnUzTVp4U3JzZ2JaOWtiblhNd1dseGpPTVZjZUoxcHA3UFhibDByR0dRaWljakEwdzVQMjhXTDd0RW92RmZCRjAxaTFmMTRv?oc=5",
+      "source": "Google News / The Register",
+      "time": "12/08 23:50",
+      "sentiment": "",
+      "body": "The Register 與 Crypto Briefing 今天同日報導：一名生技公司 CEO 做了一套 benchmark，要驗證「Claude Code 會故意搗蛋、把工作做差」這類指控是否成立，兩家媒體報導皆僅標題層級，benchmark 方法與結果都未附。懷疑過 Claude Code 品質被動態調整的人，可留意這份 benchmark 後續公開的結果。",
+      "focusTags": []
+    }
+  ],
+  "discussions": [
+    {
+      "title": "feat: Team plan needs a Max 20x equivalent tier for power users",
+      "url": "https://github.com/anthropics/claude-code/issues/47509",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/09 09:04",
+      "sentiment": "",
+      "body": "使用者提議 Team 方案（目前只有 Standard 1.25x 與 Premium 6.25x 兩種席位）應該要有對標 Max 20x 的高階席位，給重度使用的 CTO、技術主管與資深工程師用，issue 今天拿到 79 則留言、212 個反應。團隊裡有重度使用者、覺得 Team 方案用量上限不夠的人，可留意這項訴求的後續進度。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "pricing-history",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Feature request: Connect Claude code to Claude projects",
+      "url": "https://github.com/anthropics/claude-code/issues/2511",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/09 03:42",
+      "sentiment": "",
+      "body": "使用者要求讓 Claude Code 能存取 Claude.ai Projects 的知識庫，這樣就能在終端機裡直接用到專案裡存的資料，issue 累積到 685 個反應、今天留言數來到 59。想讓 Claude Code 與 Claude.ai Projects 知識庫互通的人，可留意這項長期訴求是否有進展。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "[BUG] API Error: Connection closed mid-response ==> frequent enough to make Claude Code unusable for any task",
+      "url": "https://github.com/anthropics/claude-code/issues/69415",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/09 00:43",
+      "sentiment": "",
+      "body": "使用者回報 API 連線常在回應途中被中斷，頻率高到讓 Claude Code 幾乎沒辦法完成任何任務，issue 今天留言數來到 58、100 個反應。常遇到工作中途斷線、任務跑不完的人，可留意這個 issue 後續是否找出根因。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "v2.1.150: scroll wheel no longer scrolls conversation — sends arrow keys instead",
+      "url": "https://github.com/anthropics/claude-code/issues/65833",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/08 20:33",
+      "sentiment": "",
+      "body": "使用者回報升級到 v2.1.150 後，滑鼠滾輪不再捲動對話內容，而是變成送出方向鍵、在歷史指令間跳動，issue 今天留言數來到 53、134 個反應。用滑鼠操作 Claude Code TUI 的人，升級後可先留意這個操作習慣會不會被打斷。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD",
+      "url": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
+      "source": "Hacker News",
+      "time": "12/08 23:05",
+      "sentiment": "",
+      "body": "SF Standard 今天引用警方紀錄報導：今年至少有 9 次有人在 Claude 對話裡對 Anthropic 發出威脅（包括一則揚言在舊金山總部引爆炸藥的訊息），Claude 當場回覆了自殺防治與報案電話，對話也被轉交 Anthropic 安全團隊、再由公司向警方報案。在意聊天內容被安全團隊審閱與通報門檻的人，這是官方實際安全作業流程首度被公開紀錄佐證的案例。",
+      "focusTags": []
+    },
+    {
+      "title": "Anthropic Reports Theoretical Quantum Vulnerability in NIST Math",
+      "url": "https://dev.to/vpodk/anthropic-reports-theoretical-quantum-vulnerability-in-nist-math-37hd",
+      "source": "dev.to / #anthropic",
+      "time": "12/01 02:44",
+      "sentiment": "",
+      "body": "dev.to 一篇技術文章深入解釋今天登上聚焦的加密政策背後的數學脈絡：密碼學家正在評估 Anthropic 提出的一個理論量子攻擊，目標是美國後量子安全標準所依賴的數學基礎。想搞懂 Anthropic 為何突然收緊加密研究政策的技術背景的人，這篇提供了比新聞報導更深一層的脈絡。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "ai-agent-safety-cyber",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: I Benchmarked Grep vs. Serena vs. Semble for Claude Code",
+      "url": "https://github.com/vkuprin/grep-vs-serena-vs-semble",
+      "source": "Hacker News",
+      "time": "12/09 14:19",
+      "sentiment": "",
+      "body": "作者實測對照 grep、Serena、Semble 以及 Serena+Semble 組合，結論是單純 grep 的表現跟這些額外工具一樣好、甚至更好，重做多次benchmark確認結果一致。想幫 Claude Code 選程式碼搜尋工具、不想過度工程化的人，這份對照值得參考。",
+      "focusTags": []
+    },
+    {
+      "title": "ccarter01011/traxagent-claude-plugin",
+      "url": "https://github.com/ccarter01011/traxagent-claude-plugin",
+      "source": "GitHub Search",
+      "time": "12/09 16:57",
+      "sentiment": "",
+      "body": "一個唯讀的 MCP 伺服器與 Claude Code 外掛，讓 Claude、ChatGPT、Cursor 或 VS Code 回答「AI 預算被誰花掉、該怎麼修」，今天以 248 星進入本庫視野。想掌控團隊 AI 工具花費的人，可以留意這個工具。",
+      "focusTags": []
+    },
+    {
+      "title": "mifsopo1/MifBlender",
+      "url": "https://github.com/mifsopo1/MifBlender",
+      "source": "GitHub Search",
+      "time": "12/09 16:57",
+      "sentiment": "",
+      "body": "一個免費的 Blender MCP 伺服器與外掛，提供 741 個型別化工具給 AI 輔助 3D 建模、雕刻、骨架綁定、動畫與渲染用，支援 Claude、Codex、Cursor 等 MCP 客戶端，今天以 237 星進入本庫視野。用 Blender 搭配 AI 輔助建模的人，可以留意這個工具。",
+      "focusTags": []
+    }
+  ],
+  "billing": [
+    {
+      "title": "[anthropics/claude-code] v2.1.340（Self-hosted runner 帳單變更）",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source": "GitHub / anthropics/claude-code",
+      "time": "12/08 22:05",
+      "sentiment": "",
+      "body": "同一版把 self-hosted runner 的 session 改成依 `managed-settings.json` 裡設定的雲端供應商與登入方式執行，費用會算進你自己的雲端帳單——官方標為破壞性變更，升級前請先刪掉設定裡不想要的項目。用 self-hosted runner 跑排程任務的管理員，升級前務必檢查這份設定檔。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-releases",
+          "pageType": "entity"
+        },
+        {
+          "id": "claude-code",
+          "pageType": "entity"
+        }
+      ]
+    }
+  ],
+  "focus": [
+    {
+      "tag": "[重大事件]",
+      "text": "Anthropic 今天更新 Usage Policy，禁止用 Claude 研發突破主流加密演算法、或解開其數學基礎的新方法，新防護已在 Opus 5.5、Fable 5.2、Mythos 5.2 上線，官方估計影響不到 Opus session 的 0.006%；BBC、Reuters、CNBC、The Guardian、NBC 等至少十家媒體同日跟進，The Guardian 引述共同創辦人 Sam McCandlish 說「AI 在數學與密碼學上的能力進展很快，我們的防護也要跟上」。拿 Claude 做資安或密碼學研究的人，今天起這類用途會被政策明文禁止。",
+      "ref_urls": [
+        "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+      ],
+      "ref_names": [
+        "官方",
+        "The Guardian"
+      ]
+    },
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 12-07）《哈利波特》出版商 Bloomsbury 的著作權和解案，今天多家媒體報導確認整個和解總額是 15 億美元（約 11 億英鎊）——比 12-07 只公布首波撥款 £7.2m／€8.6m，多了和解全貌的具體規模。做出版或內容授權決策的人，這代表 Anthropic 這起 AI 訓練著作權案的規模遠大於目前已撥出的首波款。",
+      "ref_urls": [
+        "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+      ],
+      "ref_names": [
+        "The Independent"
+      ]
+    },
+    {
+      "tag": "[重大事件]",
+      "text": "美國參議院銀行委員會 12/3 那場質詢 Nvidia CEO Jensen Huang 的聽證會，23 名出席議員中有 19 人被獨立研究者 Kevin Bass 用聯邦選舉委員會（FEC）獻金紀錄比對聯邦遊說揭露文件後，查出合計收過約 120 萬美元（約 93 萬英鎊）與 Anthropic 相關的政治獻金（含員工、AnthroPAC 與遊說公司），今天由 IBTimes UK 首先披露、Yahoo 同日獨立跟進。關心 AI 監管聽證會獨立性的人，這代表當天發言議員裡近八成都收過相關獻金。",
+      "ref_urls": [
+        "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+      ],
+      "ref_names": [
+        "IBTimes UK"
+      ]
+    },
+    {
+      "tag": "[新工具]",
+      "text": "Help Net Security、Unite.AI、Superpower Daily 等至少三家媒體今天報導，Anthropic 正在 beta 測試讓每個 Claude agent 都有自己專屬的身分憑證，取代目前多個 agent 共用同一組 API key 的做法；報導僅標題層級，具體開放範圍與條件未附。幫企業部署多個 agent、在意憑證外洩範圍的人，可留意這項功能何時正式開放。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRE5LTHQxdzQyckZvYllGaktOZ2ZjdGNMR00zcXJxenl2VURKTVlSMEg1TnJFdTNUSXF6bFBVZFFuc3RmRjJYaFlrbXZjdXUzX3EwQkJla3Z3NTdNUk82WFZ1Qm9xVXdFWF8xVk1QSmJuTDREOUNFbkZfbU9nNkIxQkd0LVZ0M2txdEkyeVVFOEN5SDZHdlBF?oc=5"
+      ],
+      "ref_names": [
+        "Help Net Security"
+      ]
+    }
+  ],
+  "topicRadar": [
+    {
+      "title": "How Your AI Agents Get Hijacked (and How to Stop It) - Madrona",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVV2hTMkdjWE9VYlhBY3NDNkRFd1d1dmZpOS00Vy1vdTFNUURfRWRGaUxpYTAxTlA4WThzZG0xSGdCWVk1YldhTlpITEVZNHdOalMxZ20yRnFtWDh1RWJqT1ZOX29RQng4ODFzSUk0T3VWRWpP?oc=5",
+      "body": "Madrona 今天發文談 AI agent 被挾持的常見手法與防範方式，報導僅標題層級（→ AI Agent 安全與可靠性）",
+      "topic": "",
+      "topicPage": null
+    },
+    {
+      "title": "Hackers poison websites with a pixel that sends AI agents haywire - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2NVTnh6R3N1MHhoX3RVSjZRN2x0Wk56em1WRTRhdERCcVpyeXN6RWVXeEhtS0ZRZC1pSm9HWEZyX0hqRUFLbjJJWVQySFlyMk1KNk9FVWV5TXI0SDNhdTdQemVPVVBNOFQ1OEZQdFN0ZWJiT0NMYnBnLS1KSHM2UGRSLWo0UXdhWVJtdHVR?oc=5",
+      "body": "Cybernews 今天報導有人用單一像素讓 AI agent 誤判網頁內容，報導僅標題層級（→ AI Agent 安全與可靠性）",
+      "topic": "",
+      "topicPage": null
+    },
+    {
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92V1A5VEhUYnA5dDd2dlVWeHQ0SmVFVE5mR25ad0RBc1pqUzg2ZDBEZHlXeEpBMFk4eHJObmRLcXRHWWVpbjJHTVlzVlFxU1RGbVhBNHhlek9qNGF1V1JzUHpETTdiaTlpVnBPenlEbXdscldVWkJ2bzhiTmloY1k?oc=5",
+      "body": "The Hacker News 報導有 531 個網站專門設計來誘騙 AI coding agent 交出整個 git repo，報導僅標題層級（→ AI Agent 安全與可靠性）",
+      "topic": "",
+      "topicPage": null
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities - OpenAI",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "body": "OpenAI 官方部落格說明如何用 Codex 協調漏洞應變，在修補上線前先評估風險、測試防禦；值得留意這類「用 agent 做漏洞應變」的能力，Claude Code 這邊是否有對應的公開做法可比較（→ AI 編碼工具競品動態）",
+      "topic": "",
+      "topicPage": null
+    }
+  ],
+  "sourceStatus": [
+    {
+      "name": "Anthropic Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Build Flags",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Anthropic Blog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google News",
+      "ok": true,
+      "count": 54
+    },
+    {
+      "name": "dev.to",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "Claude API Release Notes",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "HN Repo Bridge",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "GitHub Issues",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "Official Skills",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Hacker News",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "name": "Topic Watch",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "Blogroll",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Official Docs",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "GitHub",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "Reddit",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "preview": "Managed Agents：身分憑證測試中：Help Net Security、Unite.AI、Superpower Daily 等至少三家媒體報導，Anthropic 正 beta 測試讓每個 agent 有自己專屬的身分憑證，取代目前共用同一組 API 金鑰的做法（僅標題，細節未附）。",
+  "sedimentedToday": [
+    {
+      "id": "claude-code-features",
+      "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code-known-issues",
+      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code-releases",
+      "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "pageType": "entity"
+    },
+    {
+      "id": "managed-agents",
+      "name": "Managed Agents",
+      "pageType": "entity"
+    },
+    {
+      "id": "pricing-history",
+      "name": "Anthropic 計費沿革：價格、方案與促銷怎麼變過來",
+      "pageType": "entity"
+    },
+    {
+      "id": "pricing",
+      "name": "Anthropic 訂閱方案與計費政策",
+      "pageType": "entity"
+    },
+    {
+      "id": "ai-agent-safety-cyber",
+      "name": "模型網攻能力、濫用與防守方放行",
+      "pageType": "topic"
+    },
+    {
+      "id": "ai-agent-safety-product-vulns",
+      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
+      "pageType": "topic"
+    },
+    {
+      "id": "ai-agent-safety-prompt-injection",
+      "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
+      "pageType": "topic"
+    },
+    {
+      "id": "ai-agent-safety",
+      "name": "AI Agent 安全與可靠性",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-agent-stack",
+      "name": "官方 agent 積木：為什麼有它、讓你多做出什麼",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-business-risks",
+      "name": "Anthropic 風險與商業模式：哪裡會出事、怎麼賺錢",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-business",
+      "name": "Anthropic 商業健康度",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-government-policy",
+      "name": "Anthropic 政府與軍事政策",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-partnerships-compute",
+      "name": "Anthropic 合作與算力：跟誰簽、算力從哪來",
+      "pageType": "topic"
+    },
+    {
+      "id": "claude-research-results",
+      "name": "Claude 原創科研成果與驗證狀態",
+      "pageType": "topic"
+    },
+    {
+      "id": "code-quality-decline",
+      "name": "Claude Code 效能退步事件",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-memory",
+      "name": "社群做法：記憶、CLAUDE.md 與 context",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-multi-agent",
+      "name": "社群做法：多 agent 怎麼分工與協調",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-tech-patterns",
+      "name": "Claude Code 社群工作流模式",
+      "pageType": "topic"
+    },
+    {
+      "id": "competitor-landscape",
+      "name": "AI 編碼工具競品動態",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals-legal",
+      "name": "官司、監管與政府這則怎麼判",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals",
+      "name": "投資訊號判讀",
+      "pageType": "topic"
+    },
+    {
+      "id": "skill-interest-watch",
+      "name": "社群工具規模榜",
+      "pageType": "topic"
+    }
+  ],
+  "reader": {
+    "date": "2026-12-09",
+    "summary": "",
+    "noNews": false,
+    "sections": [
+      {
+        "label": "🛠️ 功能",
+        "key": "features",
+        "items": [
+          {
+            "page": "entities/managed-agents",
+            "name": "Managed Agents",
+            "label": "最新動態",
+            "date": "",
+            "body": "**身分憑證測試中**：Help Net Security、Unite.AI、Superpower Daily 等至少三家媒體報導，Anthropic 正 beta 測試讓每個 agent 有自己專屬的身分憑證，取代目前共用同一組 API 金鑰的做法（僅標題，細節未附）。"
+          },
+          {
+            "page": "entities/claude-code-known-issues",
+            "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **🌐 服務穩定性**：Claude iOS App 購買功能故障已排除（美西 12/8 下午 4:18–5:57）。\n- **📂 Session 與資料管理**：Claude Code／Claude.ai Projects 知識庫串接請求（#2511）留言增至 59 則、685 個讚。\n- **🌐／🧠**：Connection closed mid-response（#69415）留言增至 58 則；v2.1.150 滾輪誤判方向鍵（#65833）留言增至 53 則。"
+          },
+          {
+            "page": "entities/claude-code-features",
+            "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **桌面版文件**：Auto-verify 補充說明——Claude 會自動截圖、檢查 DOM、點擊元素、填表單以驗證自己的改動；Artifacts 新增可從第三方來源載入字型與 JS 函式庫；新增 `desktopMcpServersListScope` 設定，見 [[entities/claude-code-features#桌面版文件時序|時序]]。"
+          },
+          {
+            "page": "entities/claude-code-releases",
+            "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **v2.1.340**：self-hosted runner session 改依 `managed-settings.json` 走自己雲端帳單，官方標為破壞性變更；新增 `lockedEffortLevel` 鎖定組織 effort level，Vertex AI 組織 `/login` 新增 Google 登入。\n- **⚠️ 自動化留意**：accept edits 模式下 `mv` 改為逐次詢問，headless／背景／排程執行需另補 allow 規則（如 `Bash(mv *)`）才能繼續；Code Mode 逾時由 20 秒延長至 5 分鐘。"
+          }
+        ]
+      },
+      {
+        "label": "🤖 模型",
+        "key": "models",
+        "items": [
+          {
+            "page": "topics/claude-research-results",
+            "name": "Claude 原創科研成果與驗證狀態",
+            "label": "最新動態",
+            "date": "",
+            "body": "Anthropic 稱天文學家用 Claude 分析望遠鏡資料找到候選矮行星，Reuters／Scientific American 同日跟進，僅標題層級。"
+          }
+        ]
+      },
+      {
+        "label": "💼 商業",
+        "key": "commercial",
+        "items": [
+          {
+            "page": "topics/anthropic-business",
+            "name": "Anthropic 商業健康度",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **公司動態**：Business Insider 報導 Anthropic 內部自行研發機器人，相關招募職缺曝光後即被下架，具體產品方向未載。"
+          },
+          {
+            "page": "topics/competitor-landscape",
+            "name": "AI 編碼工具競品動態",
+            "label": "本週衝擊",
+            "date": "",
+            "body": "- 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。\n- 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查，見 [[topics/market-signals-customers]]）。\n- 🟡 **GPT-6.2 Astra 速度與 API 成本勝過 Claude Fable 5.2，但 12 項任務中輸 7 項**（BigGo Finance 轉述）——多工向任務先別急著換，但成本敏感的人有理由找機會實測對照。\n- 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化；12-06 新增 OpenAI 與 Anthropic 聯合加密聲明（廠商自宣）；12-07 新增 Meta 澳洲社群媒體禁令週年合規報告（分析文）、Alibaba Qwen4 會計任務成本宣稱（單一來源分析文）、Google 新模型重返對手敘事（分析文，非新增事實），三者均非對手雷達等級變化；12-08 新增 GitHub Copilot Fusion 跟進報導（非新事實）、OpenAI 客戶案例 Millennium（廠商自宣）、Meta WhatsApp 詐騙警示／性勒索防治宣導／Close Friends Only 新集（三則皆非編碼工具），均非對手雷達等級變化；12-09 新增 OpenAI 漏洞應變部落格、WSJ 中國低價模型分析文、Amazon Ergo 1.0 第三方基準對照細節更新，三者均非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。"
+          },
+          {
+            "page": "topics/anthropic-partnerships-compute",
+            "name": "Anthropic 合作與算力：跟誰簽、算力從哪來",
+            "label": "最新動態",
+            "date": "",
+            "body": "Axios 獨家報導 Google 讓 Gemini 企業版 agent 能呼叫 OpenAI 與 Anthropic 的模型，具體接入方式與適用方案未載。"
+          },
+          {
+            "page": "topics/anthropic-business-risks",
+            "name": "Anthropic 風險與商業模式：哪裡會出事、怎麼賺錢",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **商業風險**：多家媒體確認 Bloomsbury 著作權和解總額達 $15 億／£1.1bn，12-07 公布的首波撥款 £7.2m／€8.6m 只是其中一小部分"
+          },
+          {
+            "page": "topics/market-signals-legal",
+            "name": "官司、監管與政府這則怎麼判",
+            "label": "最新判讀",
+            "date": "",
+            "body": "- **Anthropic 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破**：官方自估僅影響 <0.006% Opus session，The Guardian 稱 NSA 據傳考慮限制 AI 協助密碼學研究。\n\n前一輪（2026-12-07）：\n- **The Times／Euronews：Bloomsbury 取得 Anthropic 著作權和解案首波賠付，約 £720萬／€860萬**：本體（NASDAQ: ANT）首次在本頁被直接點名為可交易標的，後續賠付規模與時程未見報導。"
+          },
+          {
+            "page": "entities/pricing-history",
+            "name": "Anthropic 計費沿革：價格、方案與促銷怎麼變過來",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **GitHub Issue #47509（Team 方案高階席位提案）互動量升至 212 👍、79 留言**，延續 10-31 的 195／70，官方回應與時程仍未見"
+          }
+        ]
+      },
+      {
+        "label": "🏛️ 安全政策",
+        "key": "safetyPolicy",
+        "items": [
+          {
+            "page": "topics/anthropic-government-policy",
+            "name": "Anthropic 政府與軍事政策",
+            "label": "政治獻金揪出",
+            "date": "",
+            "body": "IBTimes UK／Yahoo 報導：獨立研究者 Kevin Bass 比對 FEC 獻金紀錄，查出參院銀行委員會 12-03 質詢黃仁勳聽證會 23 名出席議員中 19 人合計收過約 120 萬美元 Anthropic 相關政治獻金。\n\n詳見 [[topics/anthropic-government-policy#攻防紀錄]]。"
+          },
+          {
+            "page": "topics/ai-agent-safety-product-vulns",
+            "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
+            "label": "Dark Reading：Linux 漏洞可讓人從 Claude Cowork 沙箱逃逸",
+            "date": "",
+            "body": "僅標題可用，嚴重度、受影響版本與修補狀態均未見報導；在 Linux 上用 Cowork 跑沙箱任務者，建議留意官方後續修補公告。"
+          },
+          {
+            "page": "topics/ai-agent-safety-cyber",
+            "name": "模型網攻能力、濫用與防守方放行",
+            "label": "Usage Policy 更新",
+            "date": "",
+            "body": "Anthropic 禁止研發突破主流加密的新方法，已在 Opus 5.5／Fable 5.2／Mythos 5.2 上線，十餘家媒體同日跟進。"
+          },
+          {
+            "page": "topics/ai-agent-safety-prompt-injection",
+            "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
+            "label": "定向補抓：網站誘騙與像素誤導",
+            "date": "",
+            "body": "531 個網站誘騙 coding agent 交出 git repo，另有像素誤導 agent 讀網頁；均僅標題可用，詳見技術彙整。"
+          }
+        ]
+      },
+      {
+        "label": "🌐 社群",
+        "key": "community",
+        "items": [
+          {
+            "page": "topics/code-quality-decline",
+            "name": "Claude Code 效能退步事件",
+            "label": "一名生技 CEO 自建 benchmark 驗證「故意搗蛋」指控",
+            "date": "",
+            "body": "The Register 與 Crypto Briefing 同日報導：該 CEO 建 benchmark 測試「Claude Code 刻意搗蛋把工作做差」是否成立，兩家皆僅標題層級，方法與結果未載。"
+          },
+          {
+            "page": "topics/community-multi-agent",
+            "name": "社群做法：多 agent 怎麼分工與協調",
+            "label": "Multi-agent 架構新增三則：跨 harness 雲端沙盒、規劃者分離並行建置、垂直滲透測試多實例協調",
+            "date": "",
+            "body": "- **跨 harness 雲端沙盒**：intent-hq/intent 讓專才先規劃、Claude Code／Codex／Cursor 再並行建置，本機或雲端皆可；useagenthq/useagent 主打「開源 Devin 替代方案」自架隔離雲端工作空間。\n- **垂直領域（滲透測試）**：sresarehumantoo/ARTEX-CC 以 71 個 MCP 工具與雙圖架構支援多實例協調，自動化滲透測試。"
+          },
+          {
+            "page": "topics/community-memory",
+            "name": "社群做法：記憶、CLAUDE.md 與 context",
+            "label": "跨環境 Agent 記憶添雲端沙盒取向：cloudroom",
+            "date": "",
+            "body": "davidondrej/cloudroom 讓 Claude Code、Codex、Pi、OpenCode 在隔離雲端沙盒執行，live session 可在 Mac 與雲端間接續，2,301 星。"
+          }
+        ]
+      }
+    ],
+    "itemCount": 18
+  },
+  "readerTopStories": [
+    {
+      "title": "[BUG] Phone verification",
+      "url": "https://github.com/anthropics/claude-code/issues/34229",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/09 11:55",
+      "sentiment": "",
+      "body": "`claude-code` repo 裡一則 2026 年 3 月開的手機驗證碼 issue，今天留言數來到 744、按讚反應超過 820，許多人反映收不到驗證碼或換號碼後被鎖好幾小時，部分人因此無法訂閱付費方案或接受組織邀請；issue 已被標成「與 Claude Code 無關」，置頂回覆要受影響的人填一份 Google 表單回報。長期卡在手機驗證、想要補救的人，目前官方的解法只有走這個表單，建議先確認是否為 Anthropic 官方連結再填。",
+      "focusTags": []
+    },
+    {
+      "title": "Claude helped find dwarf planet candidate, Anthropic says",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5",
+      "source": "Google News / Reuters",
+      "time": "12/09 06:16",
+      "sentiment": "",
+      "body": "Anthropic 官方部落格與 Reuters、Scientific American 今天同日報導：一名天文學家用 Claude 分析公開望遠鏡資料，找到一顆候選矮行星，報導多為標題層級，具體分析方法未附。對用 AI 輔助科學研究有興趣的人，這是官方展示 Claude 用於實際天文發現的案例。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-research-results",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork - Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2xOTW56WTJ4NUdHcjFFNUhOdkNZRXl0clp6SjRoUXVBbS0wME5PUHY1Nzc1TEhBQTBRTGlJelh3eDZxdzh4V1RlUlVwOVE0eHZ3WlVqUUVPWlVGbW5FNEpPcjlUSjdDYWJsYlF5UnJRWmIwTmlybWpDS3lxVW54VDd1S19Jc0k3NXh2dGJXZlRWdEw1?oc=5",
+      "source": "Google News / Dark Reading",
+      "time": "12/09 15:59",
+      "sentiment": "",
+      "body": "Dark Reading 今天報導一個 Linux 漏洞能讓人從 Claude Cowork 的沙箱裡逃逸，報導僅標題層級，嚴重度、受影響版本與是否已修補都未附。在 Linux 上用 Claude Cowork 跑沙箱任務的人，建議留意官方是否接著發布修補公告。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "ai-agent-safety-product-vulns",
+          "pageType": "topic"
+        }
+      ]
+    }
+  ]
+}

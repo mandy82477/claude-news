@@ -14,8 +14,8 @@ children: "['entities/claude-code-archive', 'entities/claude-code-features', 'en
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 129
-attribution_count: 868
-attribution_last: "2026-12-08"
+attribution_count: 871
+attribution_last: "2026-12-09"
 top_source: "github-issues"
 pending_count: 12
 pending_overdue: 0

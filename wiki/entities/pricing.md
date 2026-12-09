@@ -4,8 +4,8 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-08"
-last_news_update: "2026-12-08"
+last_updated: "2026-12-09"
+last_news_update: "2026-12-09"
 status_main: "active"
 days_since_news: 0
 parent: null

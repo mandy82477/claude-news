@@ -12,9 +12,9 @@ parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 13
-attribution_count: 48
-attribution_last: "2026-12-08"
+inbound_links: 14
+attribution_count: 49
+attribution_last: "2026-12-09"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0

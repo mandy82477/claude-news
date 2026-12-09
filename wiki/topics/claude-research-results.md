@@ -3,17 +3,17 @@ page: "topics/claude-research-results"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-11-26"
-last_news_update: "2026-11-26"
+last_updated: "2026-12-09"
+last_news_update: "2026-12-09"
 status_main: "ongoing"
-days_since_news: 12
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 12
+days_since_news_subtree: 0
 inbound_links: 8
-attribution_count: 6
-attribution_last: "2026-11-26"
+attribution_count: 9
+attribution_last: "2026-12-09"
 top_source: "google-news"
 pending_count: 5
 pending_overdue: 1

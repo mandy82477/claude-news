@@ -439,11 +439,6 @@
       "pageType": "entity"
     },
     {
-      "id": "claude-research-results",
-      "name": "Claude 原創科研成果與驗證狀態",
-      "pageType": "topic"
-    },
-    {
       "id": "community-large-codebase-workflow",
       "name": "大型 Codebase 規模化開發：社群工作流主線",
       "pageType": "topic"

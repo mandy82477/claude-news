@@ -7,11 +7,11 @@ domain: "🤖 模型"
 last_updated: "2026-11-21"
 last_news_update: "2026-11-22"
 status_main: "active"
-days_since_news: 16
+days_since_news: 17
 parent: null
 children: "['entities/mythos-archive']"
 page_role: "hub"
-days_since_news_subtree: 16
+days_since_news_subtree: 17
 inbound_links: 51
 attribution_count: 45
 attribution_last: "2026-11-22"
