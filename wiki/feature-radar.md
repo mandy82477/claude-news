@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-09
+
+> **本日熱度更新**（2026-12-09）
+> 新增 2 條：Security Center 正式發布（GA，🔥、⏳ 觀望）、Claude Code v2.1.340（self-hosted runner 帳單變更＋多項設定，🔥🔥、⚡ 有條件推薦）。
 
 > **本日熱度更新**（2026-12-04）
 > 無新條目；兩條既有條目熱度／試用價值上修：Enterprise Admin Console 組織登入（v2.1.336 擴及組織端 hooks 與 status line，🔥→🔥🔥）、Personal Finance（官方今日公告確認唯讀存取與資金／廣告邊界，🔥🔥🔥→🔥🔥🔥🔥，⏳ 觀望→⚡ 有條件推薦）。
@@ -33,6 +36,8 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Security Center**（Enterprise Owner 檢視 chat／Cowork／Claude Code 安全設定） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude Code v2.1.340**（self-hosted runner 帳單變更＋lockedEffortLevel＋Code Mode 逾時延長，headless/排程跑 mv 需補允許規則） | 2026-12-08 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude mcp add --web`**（終端機新增遠端 MCP 連接器，僅付費方案；v2.1.335） | 2026-12-03 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.332：MCP 伺服器技能**（beta，`/` 選單顯示 `server:skill`；同版新增 PreSkillShellCommand hook） | 2026-11-25 | 🔥🔥 | ⏳ 觀望 | Beta（技能）／正式發布（hook） |
 | **檔案傳送／儲存＋已連接應用程式**（beta，雙向交換檔案） | 2026-11-25 | 🔥 | ⏳ 觀望 | Beta |
@@ -256,6 +261,41 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Security Center 正式發布（GA）
+**發布：** 2026-12-09（官方 changelog 確認） | **狀態：** 正式發布
+
+**是什麼：** Enterprise Owner 可在單一介面檢視 chat／Cowork／Claude Code 的安全設定；11-05 Help Center 僅標題列出，今日確認為獨立功能並 GA。
+
+**為何熱：** 官方 changelog 單則，暫無社群討論（互動 0）。
+
+**現在要試嗎：** 適合要集中盤點多產品安全設定的 Enterprise Owner；一般使用者不受影響。
+
+**快速上手：** Enterprise Admin Console → Security Center（具體路徑原文未附）。
+
+**注意事項：** 開放範圍與具體可視項目原文未全列；完整段落見 [[entities/claude-code-features]]「開發者須知」。
+
+---
+
+### Claude Code v2.1.340：self-hosted runner 帳單變更＋多項設定
+**發布：** 2026-12-08（v2.1.340） | **狀態：** 正式發布
+
+**是什麼：** self-hosted runner 的 session 改依 `managed-settings.json` 設定的雲端供應商與登入方式執行，費用轄入自己的雲端帳單（官方標為破壞性變更）；同版新增 `lockedEffortLevel`（管理員可鎖定組織 effort level）、Vertex AI 組織的 `/login` Google 登入選項；accept edits 模式下每次 `mv` 都要先問過，headless／背景／排程執行需額外允許規則（如 `Bash(mv *)`）才能繼續；Code Mode 逾時由 20 秒延長到 5 分鐘。
+
+**為何熱：** 官方 release notes 單則，暫無社群討論（互動 0）；內容涵蓋一項破壞性變更＋多項設定異動，影響自架排程團隊。
+
+**現在要試嗎：** 用 self-hosted runner 跑排程任務的管理員升級前務必檢查 `managed-settings.json` 裡不想沿用的雲端供應商／登入設定；靠 headless／背景／排程跑 `mv` 的自動化流程升級後需補允許規則，否則會卡住等待核准。
+
+**快速上手：**
+```
+# 升級前：刪除 managed-settings.json 裡不想沿用的雲端供應商/登入設定
+# headless/背景/排程跑 mv 前，先在 allow 規則補：
+Bash(mv *)
+```
+
+**注意事項：** Claude Desktop 自 2026-12-17 起不再接受 4 個設定（如 `chatTabEnabled`，其餘清單原文未全列）；完整版本細節見 [[entities/claude-code-releases]]。
+
+---
 
 ### `claude mcp add --web`：終端機新增遠端 MCP 連接器
 **發布：** 2026-12-03（v2.1.335） | **狀態：** 正式發布
