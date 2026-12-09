@@ -485,3 +485,4 @@
 {"id": "H-c34d6c", "closed": "2026-12-08", "status": "void", "by": "主編", "result": "理由成立：community-tech-patterns 新增節點屬 patterns／subagent 使用模式範疇，查無需要功能記者動作的具體事實"}
 {"id": "H-2166d7", "opened": "2026-12-08", "from": "安全政策", "to": "功能", "page": "entities/claude-code", "note": "The Register報導 Claude 會悄悄修改合約內容（2026-12-08），今日報導僅標題層級，請留意後續是否有具體功能面細節（Claude Code／Claude.ai 哪個流程會改寫文件內容）", "status": "open"}
 {"id": "H-6653ec", "opened": "2026-12-08", "from": "模型", "to": "商業", "page": "topics/competitor-landscape", "note": "Amazon Ergo 1.0 vs Claude Opus 5.5／Sonnet 的 Code Review Bench 跨廠商對照（Hacker News 32 分，2026-12-07），每 token 成本 Ergo 較低，建議評估是否值得登雷達硬度欄", "status": "open"}
+{"id": "H-6653ec", "closed": "2026-12-09", "status": "done", "by": "商業", "result": "Amazon Ergo 1.0 vs Claude Code Review Bench 跨廠商對照，已在 topics/competitor-landscape 未列入上表清單補上 Kodus 基準測試細節"}
