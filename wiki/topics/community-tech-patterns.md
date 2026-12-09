@@ -30,11 +30,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
 **最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-06
+**最後新聞更新：** 2026-12-09
 
 > **兩子頁同添新代表技巧**（2026-12-09）
 > - [[topics/community-multi-agent]] 添 intent-hq/intent（規劃者分離並行建置）、ARTEX-CC（滲透測試多實例協調）等三則。
 > - [[topics/community-memory]] 添 cloudroom：跨 harness 雲端沙盒，session 可在 Mac 與雲端間接續。
+> - 本頁「技術彙整」未歸類新增 Earshot：用 Opus 5.5 做語音轉文字模型 ONNX 移植＋量化的瀏覽器端工具。
 
 ---
 
@@ -143,6 +144,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 每一則做法的原始證據依類別住在八個子頁（見上方「每一類做法住哪一頁」）。這裡只留還分不出類的新做法，以及早期月份的總結。
 
 ### 未歸類
+
+#### Earshot：第三方開發者用 Opus 5.5 將語音轉文字模型移植至 ONNX 並量化，做出瀏覽器端 WebAssembly 即時轉錄工具（2026-12-08）
+
+- **主線：** —
+- **核心模式：** Simon Willison 前一日撰文介紹 Cohere Transcript 2 Nano（933MB，體積過大難以在瀏覽器 WebAssembly 中即時轉錄）；開發者 Robert Wittams 隨後用 Opus 5.5 協助將該模型移植至 ONNX 格式並量化，做出 Earshot——語音轉文字始終留在裝置端（瀏覽器）執行、不上傳音檔。
+- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是用 Claude 輔助既有 ML 模型做 ONNX 移植與量化、以縮小體積塞進瀏覽器 WebAssembly 的具體技術案例，不是既有 agent 協作或工具整合技巧，先放未歸類，週更時再判是否併入既有頁或另開類別；單次個人技術案例，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 來源為 Blogroll 策展名單（Simon Willison 本人部落格，「via」轉引 Robert Wittams 的實作），非星數／留言數可比對；量化後實際模型體積、轉錄準確度與瀏覽器效能實測數字未見完整報導（細節未載）。
+- **來源：** Blog／Simon Willison；[原文](https://simonwillison.net/2026/Dec/8/earshot/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單次個人技術案例，僅作者轉引可用，無第三方複現數據）
 
 #### microsoft/FreeHand：微軟推出極簡 agent harness，約 200 字提示＋一個 bash 工具＋模型自編輯 context，號稱評測贏過 Claude Code 等同類工具（2026-12-06）
 
