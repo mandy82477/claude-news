@@ -614,9 +614,11 @@
   "https://simonwillison.net/2026/Dec/8/earshot/": {
     "title": "Earshot: speech to text that stays on your device",
     "source": "Blog / Simon Willison",
-    "categories": [],
-    "reason": "主角為第三方語音辨識專案，Claude（Opus 5.5）僅被提及為輔助移植工具，非 Claude/Anthropic 本身動態",
-    "note": ""
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "分類回退自 排除（分類複核記者覆核後指出：第三方開發者 Robert Wittams 用 Opus 5.5 完成 ONNX 移植＋量化這一具體可複用技術任務，且出自社群重要人士具名表態，依分流鐵則社群類不限出處，主編已核對採信）"
   },
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPako2bzRPQVo5S1dPMTZQVGdMeUw2Q08wS3JhbHhieTAweGpyOHVMcUtaRlItWGY5djlIb0Z3bjBYcnBtR1VwVVFfS2N2UVMzN2VPZTRZN2ticVhrOWxtT1pEb1Z3anQzOHJjOWM5MVUtUUpla1ZVVlpldFZybmZQaXA0OEU0ZU1UQ0IzRzlwVDNMUWcxTDY4TlFXLVNYUFV5REcwYmNkaWtyZ2NnU3c?oc=5": {
     "title": "I used Claude Code to make my $1 NFC tags more useful than my smart home gadgets - XDA",
