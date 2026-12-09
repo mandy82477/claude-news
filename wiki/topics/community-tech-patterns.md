@@ -29,14 +29,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-08
+**最後更新：** 2026-12-09
 **最後新聞更新：** 2026-12-06
 
-> **四子頁同添新代表技巧**（2026-12-08）
-> - [[topics/community-memory]] 添 icm-architect：把流程／問題設計成資料夾結構的 agent 架構。
-> - [[topics/community-cost]] 添 cache-tax：Claude Code prompt cache 保溫與冷啟動成本估算。
-> - [[topics/community-skills]] 添 Code Review Bench：第三方開源基準測試收錄 Amazon Ergo 與 Claude 對照。
-> - [[topics/community-interfaces]] 添 Frostbyte（人機共用任務板）、Termux 手機開發機案例。
+> **兩子頁同添新代表技巧**（2026-12-09）
+> - [[topics/community-multi-agent]] 添 intent-hq/intent（規劃者分離並行建置）、ARTEX-CC（滲透測試多實例協調）等三則。
+> - [[topics/community-memory]] 添 cloudroom：跨 harness 雲端沙盒，session 可在 Mac 與雲端間接續。
 
 ---
 
@@ -54,8 +52,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 收哪幾類 | 最後動態 |
 |---|---|---|---|
-| [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-07 |
-| [[topics/community-memory]] | 怎麼讓 agent 跨 session 記得專案、CLAUDE.md 怎麼寫才會被照做、context 怎麼不被撐爆 | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-08 |
+| [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-09 |
+| [[topics/community-memory]] | 怎麼讓 agent 跨 session 記得專案、CLAUDE.md 怎麼寫才會被照做、context 怎麼不被撐爆 | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-09 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-08 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-08 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-11-29 |

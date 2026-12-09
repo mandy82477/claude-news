@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-08"
-last_news_update: "2026-12-08"
+last_updated: "2026-12-09"
+last_news_update: "2026-12-09"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 0
@@ -17,7 +17,7 @@ inbound_links: 129
 attribution_count: 868
 attribution_last: "2026-12-08"
 top_source: "github-issues"
-pending_count: 11
+pending_count: 12
 pending_overdue: 0
 pending_next_review: "2026-12-10"
 pending_signalled: 0
@@ -32,12 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 
-> **最新動態**（2026-12-08）
-> - **v2.1.339**：`/model` 新增 Bedrock／Vertex／Foundry 可選 Haiku 5.5，並新增跨帳號／組織接續對話前的確認提示，詳見 [[entities/claude-code-releases|版本]]。
-> - **已知問題**：CJK 輸入法 Enter 鍵誤送出需求（#2054）衝上 210 個反應，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> **最新動態**（2026-12-09）
+> - **v2.1.340**：self-hosted runner session 帳單改走自己雲端，官方標為破壞性變更，詳見 [[entities/claude-code-releases|版本]]。
+> - **服務事故**：Claude iOS App 購買功能故障已排除，詳見 [[entities/claude-code-known-issues|已知問題]]。
 
 ---
 
@@ -47,9 +47,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-08 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-08 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-06 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-09 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-09 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-09 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的
@@ -82,7 +82,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 含先前只有 latest 才有的寫入邊界設定（`blockWritesOutsideWorkingDirectories`，2.1.314）
   - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設模型（2.1.321）
   - **升上 stable 這一步本身就會改到既有行為**，升之前先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
-  - latest 多出來的是 2.1.333–339 的新功能（含 2.1.339 Haiku 5.5 多平台支援與跨帳號確認提示），沒有非升不可的理由。逐版與通道見 [[entities/claude-code-releases]]
+  - latest 多出來的是 2.1.333–340 的新功能（含 2.1.339 Haiku 5.5 多平台支援、v2.1.340 self-hosted runner 帳單改走自己雲端的破壞性變更），逐版與通道見 [[entities/claude-code-releases]]
 
 **近期平台與文件異動：**
 
@@ -110,6 +110,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期報導（尚待官方佐證）：**
 
+- ❓ **待查證**（標 2026-12-09｜查 system prompt、系統提示詞｜複 2026-12-23）｜**The New Stack（3 來源同日報導）：Anthropic 把 Claude Code 系統提示詞砍超過 80% 字數，程式測試分數無顯著下降**（2026-12-08，僅標題）：具體測試項目與砍法未附；官方尚未就此發布說明。
 - ❓ **待查證**（標 2026-12-08｜查 1.4x longer、hidden experimental mode｜複 2026-12-22）｜**XDA：開啟 Claude Code 隱藏實驗模式後用量額度撐 1.4 倍**（2026-12-08，僅標題）：未附官方開關名稱或是否人人可用；官方文件與 changelog 未見對應項目。
 - ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21）｜**TestingCatalog、Crypto Briefing 同日報導 Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：路由依據與涵蓋模型未附。
 - ❓ **待查證**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2026-12-18）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
@@ -150,6 +151,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **官方頁未見 Claude for Excel／Word／PowerPoint／Outlook 下架**（查證 2026-10-03）：[Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365) 頁載明 Excel、PowerPoint、Word 在所有付費方案正式可用，Outlook 在所有付費方案 beta，無下架聲明。
 - support.claude.com 仍有獨立文章（[Excel](https://support.claude.com/en/articles/12650343-use-claude-for-excel)、[Word](https://support.claude.com/en/articles/14465370-use-claude-for-word)）。09-15 五份文件移除相關段落的原因官方未說明，僅確認產品仍在架。
 - 同批新增 Salesforce in Claude（beta），09-16 Help Center release notes 另載 M365 connector 新增寫入工具（[release notes](https://support.claude.com/en/articles/12138966-release-notes)）。
+- **M365 連結器寫入工具逐步預設開啟**（查證日 2026-12-09，來源：官方 changelog）：僅適用 2026-11-09 前已建立連結的組織，原為選用功能現改自動套用。
   - 同日異動文件：Help Center release notes、Pro/Max plan 說明、usage limits、usage credits、Fable 5 on your plan 五份文件同步異動。
 - **Claude in Chrome 的 session 可由企業合規團隊經 Compliance API 調閱**（查證日 2026-10-17，來源：[Compliance API 官方文件](https://platform.claude.com/docs/en/manage-claude/compliance-api)）：Enterprise 組織以 Compliance Access Key 讀取 session 逐字稿。
   - 同一介面涵蓋 Cowork、Claude Code 等產品與 Activity Feed。**beta 之說已過時**（查證日 2026-10-31，來源：[Anthropic 部落格更新註記](https://claude.com/blog/compliance-api-cowork-and-claude-code)）：

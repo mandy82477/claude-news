@@ -4,14 +4,14 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-06"
-last_news_update: "2026-12-06"
+last_updated: "2026-12-09"
+last_news_update: "2026-12-09"
 status_main: "active"
-days_since_news: 2
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 13
 attribution_count: 44
 attribution_last: "2026-12-06"
@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-06
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-06）
-> - **桌面版文件**：新增 18 段，外部瀏覽設定（`browserExternalPageTools`、`disableBrowserExternalNavigation`）同時適用於 Cowork 與一般對話；Code 分頁 computer use 在 Team／Enterprise 須搭配指定版本桌面版並具 Owner 權限，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
+> **最新動態**（2026-12-09）
+> - **桌面版文件**：Auto-verify 補充說明——Claude 會自動截圖、檢查 DOM、點擊元素、填表單以驗證自己的改動；Artifacts 新增可從第三方來源載入字型與 JS 函式庫；新增 `desktopMcpServersListScope` 設定，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
 
 ---
 
@@ -110,6 +110,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 > 把下方「桌面版文件時序」的桌面版文件（`desktop.md`）異動依主題歸群；每條只收時序條目已記的事實，日期指向時序原條。官方文件 [desktop.md](https://code.claude.com/docs/en/desktop.md)，彙整日 2026-10-25。
 
 **Claude Ship／Auto-verify（桌面版）**
+- 12-09：Auto-verify 補充說明驗證方式，細節見時序。
 - 11-23：「Walk through in changes」逐筆走查 diff 裡的每個發現；Auto-verify 預設開啟，`.claude/launch.json` 設 `"autoVerify": false` 可關閉；本機安裝的 plugin 不帶入 cloud session；側邊聊天視窗提問不寫入主對話紀錄。
 
 **下載與安裝**
@@ -135,6 +136,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 09-25：本機與 SSH session 自動載入帳號已啟用的 skills／plugins。
 
 **dev box 與受管裝置**
+- 12-09：新增 `desktopMcpServersListScope` 設定，套用範圍見時序。
 - 12-06：`browserExternalPageTools`、`disableBrowserExternalNavigation` 同時適用於 Cowork 與一般對話，不只內建瀏覽器本身。
 - 11-28：新增「伺服器端管理設定與電腦 managed settings 分別套用哪些設定項」說明章節；新增「為新 session 設定起始模型」小節；使用者切換至另一組織或個人帳號、或 Desktop 尚未抓到伺服器設定前，電腦上該留存哪些清單的規則（細節未載，原文截斷）。
 - 11-25：新增「為所有使用者部署技能」管理功能；Desktop session 預設不開啟實驗性 Code Mode；本機 session 設定依各使用者電腦、SSH session 依各遠端主機分別載入；伺服器管理設定載入前，設定項目全部顯示灰色。
@@ -168,6 +170,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 本頁沒有桌面版文件對應條目；機制見「Subagent 型別差異對照」軸線 4。
 
 **其他**
+- 12-09：Artifacts 新增可從第三方來源載入字型與 JavaScript 函式庫，細節見時序。
 - 12-06：Team／Enterprise 須搭配指定版本以上的桌面版並具 Owner 權限，才能設定 Code 分頁的 computer use。
 - 11-30：新增 hooks 設定範例片段（`PreToolUse`、`matcher: "Bash"`、`denyInsteadOfPrompting`、`parentSettingsBehavior`），片段語意原文未載（另有 134 段未列）。
 - 11-21：Code tab 的 Computer use 需 Pro／Max／Ultra 方案（macOS／Windows）；使用前須在設定開啟（另見 09-15 背景行為、10-04 設定路徑搬動）。
@@ -184,6 +187,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-09）：桌面版文件字數由 274,361 減至 273,923，新增 3 段（原文列出，移除段落未列出）。
+  - **新增內容（原文列出的）**：Claude 會自動截圖、檢查 DOM、點擊元素、填表單並修正問題以驗證自己的改動；Artifacts 現在也能從第三方來源載入字型與 JavaScript 函式庫；新增 `desktopMcpServersListScope` 設定，可選擇管理的 `allowedMcpServers`／`deniedMcpServers` 清單套用範圍（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-06）：桌面版文件字數由 271,649 增至 274,026，新增 18 段（移除段落未列出）。
   - **新增內容（原文列出的）**：`browserExternalPageTools`、`disableBrowserExternalNavigation` 同時適用於 Cowork 與一般對話；Code 分頁 computer use 在 macOS／Windows 需 Pro／Max／Ultra 方案，Team／Enterprise 須指定版本桌面版並具 Owner 權限（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-03）：桌面版文件字數由 269,467 增至 271,649，新增 44 段（移除段落未列出）。
@@ -377,7 +382,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 - **Claude Misuse Beta（企業安全主控台新功能，2026-11-25 TechRepublic 報導）**：讓企業安全團隊檢視哪些使用行為被標記為濫用；標記準則、開放範圍與查證狀態見 [[topics/ai-agent-safety-cyber#2026-11]]。
 - **Help Center 新增「Preserved thinking」等三段（2026-11-10，Official Docs）**：標題稱 Messages API 調整處理 thinking blocks 的方式以防範蒸餾（僅標題）；另兩段為 Claude 如何標記 AI 生成內容、訓練資料更新程度。多輪帶 thinking blocks 的 API 使用者須開[原文](https://support.claude.com/en/articles/12138966-release-notes)確認行為。
-- **Help Center 新增 Enterprise 安全／管理功能段落（2026-11-05，Official Docs）**：新增標題僅列 security center、inference hooks、centralized management，僅標題可用，與既有 [[entities/claude-code#現況|Inference Hooks]] 的關係待開[原文](https://support.claude.com/en/articles/12138966-release-notes)確認。
+- **Security Center 正式發布（GA，查證日 2026-12-09，官方 changelog）**：Enterprise Owner 可檢視 chat／Cowork／Claude Code 安全設定；11-05 僅標題列出，今日確認為獨立功能，與既有 Inference Hooks 關係未載。
 - **桌面版官方文件新增關閉本機 session、改走指定 SSH host 的組織設定（2026-10-12 查證，Official Docs）**：新增 `disableDesktopLocalSessions` 與 `sshHost`／`sshHostAllowlist`，供組織關閉本機 session、集中走指定 SSH host；雲端 session 不受影響。見[官方文件](https://code.claude.com/docs/en/desktop.md)。
 - **hook `onFailure: "block"` 與官方安全建議有落差（2026-10-09，MIXED Reality News）**：媒體轉述的「不要只依賴 hook 做安全防護」不見於官方 hooks 文件（2026-10-11 查證）；官方原意見「hooks：事件、失效模式與能不能當防線」。
 - **HIPAA 合規部署路徑擴大（2026-10-05，Official Docs）**：桌面版文件新增「Desktop」「雲端 session」兩個組織管理開關，HIPAA 組織「Desktop」預設關閉須 Owner 開啟；文件索引同步新增 [local mode HIPAA 設定指南](https://code.claude.com/docs/en/hipaa-setup.md)。

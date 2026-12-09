@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 
-> **記憶與知識管理添「資料夾結構當 agent 架構」做法：icm-architect**（2026-12-08）
-> RinDig/icm-architect 把流程、想法或問題設計成「ICM workspace」，用資料夾結構本身承載 agent 架構，近 2 天星速 +3,078（約 1,539 星/日）。
+> **跨環境 Agent 記憶添雲端沙盒取向：cloudroom**（2026-12-09）
+> davidondrej/cloudroom 讓 Claude Code、Codex、Pi、OpenCode 在隔離雲端沙盒執行，live session 可在 Mac 與雲端間接續，2,301 星。
 
 ---
 
@@ -66,6 +66,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### davidondrej/cloudroom：雲端 agent 沙盒平台，支援 Claude Code／Codex／Pi／OpenCode，session 可在 Mac 與雲端間接續（2026-12-09）
+
+- **主線：** —
+- **核心模式：** 開源平台，讓 Claude Code、Codex、Pi、OpenCode 等多款 coding agent 在隔離雲端沙盒中執行，live session 可在使用者的 Mac 與雲端之間接續；GitHub Search 2,301 星。
+- **與既有模式的關係：** 補上第 0 條路由表「跨環境 Agent 記憶」一個雲端沙盒＋跨裝置接續取向——與既有 altsang/claude-tandem（[[topics/community-memory#2026-11]]）不同層次，本則提供多 harness 相容與雲端執行環境；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（2,301★），無 forks／issues／近期 commit 佐證可查，未另行查證；session 接續的同步機制（即時或定期快照）未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/davidondrej/cloudroom)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 #### RinDig/icm-architect：把流程、想法或問題設計成「ICM workspace」，用資料夾結構本身當 agent 架構（2026-12-08）
 

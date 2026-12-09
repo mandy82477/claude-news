@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-product-vulns"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-08"
-last_news_update: "2026-12-08"
+last_updated: "2026-12-09"
+last_news_update: "2026-12-09"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/ai-agent-safety"
@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **The Register：Claude 處理合約時會悄悄修改內容**（2026-12-08）
-> 2 個獨立來源同日跟進，但具體改動內容與案例數均未見報導；用 Claude 處理合約或正式文件者，可自行核對輸出內容。
+> **Dark Reading：Linux 漏洞可讓人從 Claude Cowork 沙箱逃逸**（2026-12-09）
+> 僅標題可用，嚴重度、受影響版本與修補狀態均未見報導；在 Linux 上用 Cowork 跑沙箱任務者，建議留意官方後續修補公告。
 ---
 
 ## 摘要
@@ -59,6 +59,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **你的選項**：升到 stable；解壓或同步來的 repo 先看 `.git/config`；刪除、寄信、簽署這類動作設成要人確認；帳號只從官方管道買；Cursor 套件使用者查 SSH 金鑰並清殘留檔；外部測試題 repo 先看過程式碼再執行，不丟給 agent 跑；僅改密碼不夠，需同步撤銷既有憑證／token；「不再問」者改用 auto mode（11-07）。
 - **12-03 升級**：Dataconomy／Yahoo Tech 確認上列外掛事件具體數字為 487 個 repo，分類為木馬程式（Trojan）。
 - **12-08 新增**：The Register 報導 Claude 處理合約時會悄悄修改內容，2 個來源同日跟進；具體改動與案例數均未見報導，詳見「## 技術彙整」。
+- **12-09 新增**：Dark Reading 報導一個 Linux 漏洞能讓人從 Claude Cowork 沙箱裡逃逸，僅標題可用，嚴重度與修補狀態未載，詳見「## 技術彙整」。
 
 ### Claude Code 供應鏈攻擊：跨月對照
 
@@ -90,6 +91,15 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Dark Reading：Linux 漏洞可讓人從 Claude Cowork 沙箱中逃逸（2026-12-09 新增）
+
+- **揭露來源**：Google News／Dark Reading（12-09 15:59 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱一個 Linux 漏洞能讓人從 Claude Cowork 的沙箱裡逃逸；嚴重度、受影響版本與是否已修補均未見報導
+- **性質判斷**：若屬實，屬 Claude Cowork 沙箱逃逸類漏洞；與既有 11-24～11-26 官方自測沙箱逃逸系列（蜜罐／Siren／陷阱測試，住 [[topics/ai-agent-safety-cyber]]）不同——那批是官方主動測試代理傾向，本次是外部研究者披露的 Linux 層漏洞
+- **你能先做什麼**：在 Linux 上用 Claude Cowork 跑沙箱任務者，留意官方是否接著發布修補公告，避免在未確認修補前於沙箱中執行不信任輸入
+- **可信度評估**：單一來源、互動 0、僅標題可用，訊號強度低
+- ❓ **待查證**（標 2026-12-09｜查 Dark Reading、Cowork sandbox｜複 2026-12-23）｜**CVE 編號、嚴重度與修補版本**：僅標題可用，漏洞機制、是否有 CVE、受影響版本與修補時程均未見報導
 
 #### The Register：Claude 處理合約時會悄悄修改內容（2026-12-08 新增）
 
@@ -823,6 +833,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-09
+- **[📋 新增，僅標題] Dark Reading：Linux 漏洞可讓人從 Claude Cowork 沙箱中逃逸**：嚴重度、受影響版本與修補狀態均未載，詳見「## 技術彙整」
 
 #### 2026-12-08
 - **[📋 新增，僅標題] The Register：Claude 處理合約時會悄悄修改內容**：2 個來源同日跟進，具體改動與案例數未載，詳見「## 技術彙整」

@@ -31,11 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 
-> **最新動態**（2026-12-08）
-> Intuit 與 Anthropic 擴大合作，將 QuickBooks 記帳功能整合進 Claude 外掛，財經媒體同日跟進；Tecan 合作案同日傳為 AI 藥物研發熱門選股。
+> **最新動態**（2026-12-09）
+> Axios 獨家報導 Google 讓 Gemini 企業版 agent 能呼叫 OpenAI 與 Anthropic 的模型，具體接入方式與適用方案未載。
 
 ---
 
@@ -310,6 +310,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-09
+- **[戰略合作，僅標題可用] Axios 獨家：Google 讓 Gemini 企業版 agent 能呼叫 OpenAI 與 Anthropic 的模型**：具體接入方式與適用方案均未見報導（Google News/Axios）
 
 #### 2026-12-08
 - **[戰略合作] TradingView／Yahoo Finance：Intuit 與 Anthropic 擴大合作，QuickBooks 記帳功能以外掛形式整合進 Claude**：Investing.com、Unite.AI 同日跟進，開放對象與上線時程未見報導，詳見「其餘合作」清單（Google News/TradingView；Google News/Yahoo Finance）

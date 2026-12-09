@@ -31,12 +31,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 
-> **Agent 規模化添跨工具並行工作空間；首則「委派完成假訊號」案例浮現**（2026-12-07）
-> - **並行工作空間**：localixai/localix-code 讓 Claude Code、Codex 或任何 ACP agent 一任務一 session 並行，510 星。
-> - **委派終止誤判**：dev.to 記錄 AI 回報「已新增一行」但分支零 commit，根因是太忠實等待 subagent 完成通知。
+> **Multi-agent 架構新增三則：跨 harness 雲端沙盒、規劃者分離並行建置、垂直滲透測試多實例協調**（2026-12-09）
+> - **跨 harness 雲端沙盒**：intent-hq/intent 讓專才先規劃、Claude Code／Codex／Cursor 再並行建置，本機或雲端皆可；useagenthq/useagent 主打「開源 Devin 替代方案」自架隔離雲端工作空間。
+> - **垂直領域（滲透測試）**：sresarehumantoo/ARTEX-CC 以 71 個 MCP 工具與雙圖架構支援多實例協調，自動化滲透測試。
 
 ---
 
@@ -147,6 +147,33 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### sresarehumantoo/ARTEX-CC：Claude Code 自動化滲透測試平台，71 個 MCP 工具＋雙圖架構支援多實例協調（2026-12-09）
+
+- **主線：** —
+- **核心模式：** 以 Claude Code 為核心的自動化滲透測試平台，提供 71 個 MCP 工具、雙圖（dual-graph）架構、多實例協調、網頁介面、流量錄製代理與證據擷取；GitHub Search 503 星。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個垂直領域（滲透測試）多實例協調實作，取向近 agentpit-io/hunter-community（[[topics/community-multi-agent#2026-09]]）——本則把 orchestrator 式協調套進資安攻防；與 codebase 規模無關，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證；「雙圖架構」與「多實例協調」具體機制未見詳述（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/sresarehumantoo/ARTEX-CC)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### intent-hq/intent：開源工作空間，專才規劃後交 Claude Code／Codex／Cursor 並行建置，本機或雲端皆可（2026-12-09）
+
+- **主線：** 並行規模
+- **核心模式：** 開源 coding agent 工作空間：由「專才」agent 先行規劃，再交由 Claude Code、Codex 與 Cursor 並行建置，可在使用者自己的機器或雲端執行；GitHub Search 501 星。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有 orchestrator 分派技巧（ccteams、OtoDock、cezar 等，[[topics/community-multi-agent#2026-11]]）一個「規劃者與多個跨廠商建置者分離」取向的具名實作；多個 coding agent 並行建置屬大型 codebase 下的直接痛點，主線填並行規模。
+- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；「專才」規劃階段與並行建置之間的交接機制未見詳述（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/intent-hq/intent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### useagenthq/useagent：開源自架雲端 agent 工作空間，主打 Devin 替代方案，隔離執行 Claude Code／Codex／OpenCode（2026-12-09）
+
+- **主線：** —
+- **核心模式：** 開源、可自架的雲端 agent 工作空間，標舉為「開源 Devin 替代方案」，在隔離雲端工作空間中執行 Claude Code、Codex 或 OpenCode；GitHub Search 500 星。
+- **與既有模式的關係：** 屬本頁已記錄多波的「meta-harness／自架跨代理平台」趨勢（Abilityai/trinity，[[topics/community-multi-agent#2026-09]]等）的後續案例，差異在於明確以「Devin 替代方案」定位行銷、並強調隔離工作空間；自架平台適用任何規模專案，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；隔離機制（容器／VM）具體實作未見詳述（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/useagenthq/useagent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 #### localixai/localix-code：原生工作空間讓 Claude Code、Codex 或任何 ACP agent 一任務一 session 並行（2026-12-07）
 

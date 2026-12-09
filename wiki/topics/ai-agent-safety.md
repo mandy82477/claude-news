@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-08"
-last_news_update: "2026-12-06"
+last_updated: "2026-12-09"
+last_news_update: "2026-12-09"
 status_main: "ongoing"
 days_since_news: 2
 parent: null
@@ -28,13 +28,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-08）
-> - **產品層漏洞**：The Register 報導 Claude 處理合約時會悄悄修改內容，2 個來源同日跟進，均僅標題可用，見 [[topics/ai-agent-safety-product-vulns]]。
+> **最新動態**（2026-12-09）
+> - **Usage Policy 更新**：Anthropic 禁止用 Claude 研發突破主流加密的新方法，十餘家媒體跟進，見 [[topics/ai-agent-safety-cyber]]。
+> - **產品層漏洞**：Dark Reading 報導一個 Linux 漏洞可讓人從 Claude Cowork 沙箱逃逸，僅標題可用；The Register 報導 Claude 處理合約時會悄悄修改內容，2 個來源同日跟進，均僅標題可用，見 [[topics/ai-agent-safety-product-vulns]]。
 ---
 
 ## 摘要

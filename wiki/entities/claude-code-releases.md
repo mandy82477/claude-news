@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-08"
-last_news_update: "2026-12-08"
+last_updated: "2026-12-09"
+last_news_update: "2026-12-09"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-08）
-> - **v2.1.339**：`/model` 新增 Bedrock／Vertex／Foundry 可選 Haiku 5.5；新增跨帳號／組織接續對話前的終端機確認提示。
-> - **SDK**：TypeScript sdk-v1.18.0／Python v2.18.0 同步新增組織技能分析 `plugin_id`、beta 使用者資料政策確認與資格清單。
+> **最新動態**（2026-12-09）
+> - **v2.1.340**：self-hosted runner session 改依 `managed-settings.json` 走自己雲端帳單，官方標為破壞性變更；新增 `lockedEffortLevel` 鎖定組織 effort level，Vertex AI 組織 `/login` 新增 Google 登入。
+> - **⚠️ 自動化留意**：accept edits 模式下 `mv` 改為逐次詢問，headless／背景／排程執行需另補 allow 規則（如 `Bash(mv *)`）才能繼續；Code Mode 逾時由 20 秒延長至 5 分鐘。
 
 ---
 
@@ -51,7 +51,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 寫入邊界設定（2.1.314）、auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）
   - Fable 5.2 成為預設 Fable（2.1.321），以及預設關閉的實驗性 Code Mode（2.1.323）
 - **這一輪升 stable 也是無痛的**：2.1.327～332 沒有新增破壞性變更（上一輪由 2.1.311 跳到 2.1.323 才會一次吃下上面五項行為改變）；若你還停在 2.1.311 之前，升之前仍逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
-- **latest 現在多的是什麼**：2.1.333–337 的新功能，沒有破壞性變更非升不可。
+- **latest 現在多的是什麼**：2.1.333–340 的新功能；**v2.1.340 例外**——self-hosted runner session 改依 `managed-settings.json` 走自己雲端帳單，官方標為破壞性變更，用 self-hosted runner 的團隊升級前先清掉設定裡不想沿用的雲端供應商／登入設定。
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
   - 2.1.336 把 Enterprise Admin Console 管理的組織設定擴及組織端 hooks 與一個 status line。
@@ -78,6 +78,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.340** | 2026-12-08 | ⚠️ self-hosted runner 帳單走破壞性變更；`mv` 需補 allow 規則，見 [[feature-radar]]（[Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)）|
 | **v2.1.339** | 2026-12-07 | 新增 Haiku 5.5 至 Bedrock、Vertex、Foundry 的 `/model` 選單；對話若要在不同帳號或組織下繼續，終端機新增確認提示（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)）|
 | **anthropic-sdk-typescript sdk-v1.18.0** | 2026-12-07 | Features：組織技能分析新增 `plugin_id` 欄位；beta 版使用者資料新增政策確認與資格清單，該資源不再送出（原文截斷）（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0)）|
 | **anthropic-sdk-python v2.18.0** | 2026-12-07 | 同步 TypeScript SDK：組織技能分析新增 `plugin_id`、beta 使用者資料新增政策確認與資格清單（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0)）|
@@ -238,6 +239,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 開發者須知
 
+- **Claude Desktop 自 2026-12-17 起停止接受 4 個設定項（含 `chatTabEnabled`），需改用對應新設定**（v2.1.340 release notes 警告，具體清單原文未全列，查證日 2026-12-09，見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)）：用 managed settings 推送這些設定的組織，期限前要換成新鍵名，否則該項設定失效。
 - **v2.1.321 起預設 Fable 模型換成 5.2**：換版後的牌價、與 5.1 的差異與遷移注意見 [[entities/fable-5#你現在拿到的是什麼]]。
 - **anthropic-sdk-typescript 修補 ID 路徑注入漏洞（2026-11-04）**：project／location／workspace ID（Vertex 另含 model）組路徑前先百分號編碼，值為 `.` 或 `..` 改丟 `AnthropicError`，防止路徑逃逸；用 GCP／Vertex 的開發者建議升級。
 - **底層 runtime 確認改用 Rust 版 Bun（2026-07-19 證實）**：Simon Willison 透過字串比對驗證 Jarred Sumner 的說法——Claude Code 自 **v2.1.181**（2026-06-17 發布）起，底層執行環境已改用 Rust 重寫版 Bun runtime，Linux 平台啟動速度提升約 10%，但屬底層基礎設施更新，多數使用者對此毫無察覺（作者以 `strings ~/.local/bin/claude | grep -m1 'Bun v1'` 等指令驗證，找到 563 個 `.rs` 檔名）。

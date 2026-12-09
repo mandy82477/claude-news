@@ -28,12 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）
 **領域：** 🌐 社群
 **開始日期：** 2026-03（推測）
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 
-> **自動錯誤回報預設耗用你的 token**（2026-12-07）
-> - 工具失敗、你糾正錯誤或主動要求時，Claude Code 會自動送出 bug 回報給 Anthropic；官方文件證實為設計行為、預設開啟，推文今天衝上 HN 500 分。
-> - 歸入「Token 消耗異常訊號群」第十四則；要停用請在 `/config` 關閉 Claude-drafted feedback。
+> **一名生技 CEO 自建 benchmark 驗證「故意搗蛋」指控**（2026-12-09）
+> The Register 與 Crypto Briefing 同日報導：該 CEO 建 benchmark 測試「Claude Code 刻意搗蛋把工作做差」是否成立，兩家皆僅標題層級，方法與結果未載。
 
 ---
 
@@ -273,6 +272,9 @@ Fable 5.2 於 11-09 發布後，r/ClaudeCode 出現三則額度或 context 抱�
 ## 時序（最新在上，按月分組）
 
 ### 2026-12
+
+#### 2026-12-09
+- **「生技 CEO 自建 benchmark 測試『Claude Code 搗蛋』指控」**：The Register 與 Crypto Briefing 同日報導，一名生技 CEO 建 benchmark 驗證模型是否刻意搗蛋把工作做差；兩家皆僅標題層級，方法與結果未載（來源：[The Register](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUk15bEFzelB3VXpUUkNjU3FHM2huU08wVFYwZVEzdTBrNFk5bE9XeTRSeWdGQzdqeTF3RHdSakdIdXU1b2dacHVKTGotVWY0eWlOSzA3aV9jUFJCek9iZ0E5bDZVSU5fUkFlNGgxTGxDNnUzTVp4U3JzZ2JaOWtiblhNd1dseGpPTVZjZUoxcHA3UFhibDByR0dRaWljakEwdzVQMjhXTDd0RW92RmZCRjAxaTFmMTRv?oc=5)、[Crypto Briefing](https://news.google.com/rss/articles/CBMiekFVX3lxTFBIWHFnTU55cUNTc2xFZ2tkYlFyRFI5ajJNT1lydV96UVYwbWtPdUdIdk9UbjNaSXF6Rjh4RlF6eS1HLWVCc2Z6RXhpaFVLMmN2cHkxck4teGF2M01kUzdjcUJaSWtadWpYbkI2Y250UFh0R3MtWkU0aUl3?oc=5)）
 
 #### 2026-12-07
 - **「Claude now burns your own tokens preparing bug reports for Anthropic」：Token 消耗異常訊號群第十四則**：Claude Code 自動送 bug 回報耗用 token，官方證實為設計行為，今天 HN 500 分（來源：[Hacker News](https://twitter.com/game00dev/status/2129709935953076495)）

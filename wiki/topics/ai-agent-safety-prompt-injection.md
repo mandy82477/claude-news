@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-07"
-last_news_update: "2026-12-07"
+last_updated: "2026-12-09"
+last_news_update: "2026-12-09"
 status_main: "ongoing"
 days_since_news: 1
 parent: "topics/ai-agent-safety"
@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的注入事件只在補上新載體或新防法時收，其餘會漏。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-11-14：該拆，切出「他家 agent 事件與業界論述／防護指南」子頁（技術彙整約 230 行加對應時序與「產業級攻擊面」表約 20 行）；母頁留 Claude 系注入事件約 150 行、自我複製節約 90 行、摘要結論、時序約 130 行，須再去重時序才進 300 行以內；落選：另切自我複製（約 90 行，低於 150 太薄）。雲端不拆，交本機頁面健檢波。 %%
 
-> **Howl.Link：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入**（2026-12-07）
-> 僅標題可用，含示範影片；同日另有「把被拒請求藏進 agent 執行計畫」繞過拒絕的手法，詳見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
+> **定向補抓：網站誘騙與像素誤導**（2026-12-09）
+> 531 個網站誘騙 coding agent 交出 git repo，另有像素誤導 agent 讀網頁；均僅標題可用，詳見技術彙整。
 ---
 
 ## 摘要
@@ -54,6 +54,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **收斂點十月沒變**：代理把外部內容當可信輸入，沒有一層在問「這段文字憑什麼可信」（8 則訊號見下節表）。
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
 - **12-01 新增**：ARTEX pentest agent 首見提示注入升級至 RCE（GHSA-9fqx-7xv3-gj58），僅標題可用。
+- **12-09 新增兩種載體（定向補抓）**：531 個誘騙網站誘使 coding agent 交出整個 git repo、單一像素誤導 agent 讀網頁；均僅標題可用，收斂點未變。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
 - **防法還停在教學文**：來源驗證（10-11）、長期記憶防護（10-22）、13 步防禦清單（10-14）都沒有第三方量測。
 - **自我複製**：最深一階仍是官方實驗室實測（10-12），沒有在野蠕蟲案例。
@@ -101,6 +102,28 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### The Hacker News（Topic Watch）：531 個網站誘騙 AI coding agent 交出整個 git repository（2026-12-09 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／The Hacker News（12-08 16:41 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱有 531 個網站經設計專門誘騙 AI coding agent 交出整個 git repository；具體誘騙手法、受影響 agent 產品與是否涉及 Claude 均未見報導
+- **性質判斷**：屬代理讀進外部網頁內容被塞指令的新載體——此次載體是整批設計過的誘騙網站而非單一個案；是否與既有 `.git` 設定檔系列（見本頁技術彙整 2026-09-02 條目）手法重疊未見報導；訊號表已滿載 8/8、收斂點未變，本輪未列入
+- **你能先做什麼**：讓 coding agent 瀏覽陌生網站或抓取外部內容前，先確認該網站不會觸發 agent 自動操作本地 git repo 的流程
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體清單與攻擊鏈均未見報導，訊號強度低
+
+#### Cybernews（Topic Watch）：駭客用單一像素讓 AI agent 誤判網頁內容（2026-12-09 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Cybernews（12-09 10:31 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱攻擊者在網頁中下毒，用單一像素讓讀取該網頁的 AI agent 誤判內容而行為失控；具體技術手法、受影響 agent 產品與是否涉及 Claude 均未見報導
+- **性質判斷**：若屬實，是代理讀進外部網頁內容被塞指令的新載體——以視覺/像素層資訊而非文字指令觸發；與既有網頁 HTTP 標頭（10-16）、Markdown 檔（10-28）等新載體系列同屬本頁收斂點；訊號表已滿載 8/8，本輪未列入
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體技術機制未見報導，訊號強度低
+
+#### Madrona（Topic Watch）：AI agent 被挾持的常見手法與防範整理（2026-12-09 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Madrona（12-09 16:18 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：創投機構 Madrona 發文整理 AI agent 被挾持的常見手法與防範方式；具體手法清單與防範建議內容均未見報導
+- **性質判斷**：屬產業論述層級的防範教育文章，非具體新事件；與既有 09-28 NH Business Review「提示注入類比社交工程」同屬教讀者怎麼防的論述脈絡
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體內容未見報導，訊號強度低
 
 #### Howl.Link（Topic Watch）：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入，含示範影片（2026-12-07 新增，定向補抓，非 Claude 專屬）
 
@@ -711,6 +734,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-09
+- **[📋 新增，定向補抓，跨類別] The Hacker News：531 個網站誘騙 AI coding agent 交出整個 git repository**：僅標題可用，誘騙手法與受影響產品未載，詳見「## 技術彙整」
+- **[📋 新增，定向補抓，跨類別] Cybernews：駭客用單一像素讓 AI agent 誤判網頁內容**：僅標題可用，技術機制未載，詳見「## 技術彙整」
+- **[📋 新增，定向補抓，跨類別] Madrona：整理 AI agent 被挾持的常見手法與防範**：論述層級，僅標題可用，詳見「## 技術彙整」
 
 #### 2026-12-07
 - **[📋 新增，定向補抓，跨類別] Howl.Link：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入，含示範影片**：首見角色反轉，與 12-01 ARTEX 事件關係未證實，詳見「## 技術彙整」
