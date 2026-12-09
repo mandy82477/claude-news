@@ -30,18 +30,18 @@ Claude 參與的科學與數學聲稱清單，逐項記錄是誰宣稱、有沒�
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-08-11
-**最後更新：** 2026-11-26
-**最後新聞更新：** 2026-11-26
+**最後更新：** 2026-12-09
+**最後新聞更新：** 2026-12-09
 **蒐集邊界：** 只收 Anthropic 官方或媒體報導過的 Claude 科研／數學聲稱；第三方實驗室的獨立複驗只有在媒體報導時才會進來，漏收是常態。
 
-> **最新動態**（2026-11-26）
-> 社群把 Anthropic 的 GRH（廣義黎曼猜想）Lean 形式化驗證從 1,700 萬行精簡到 7.6 萬行（-99.56%），仍通過 Lean 檢驗、HN 衝上 525 分；原始版本發布時間與審查狀態待查。
+> **最新動態**（2026-12-09）
+> Anthropic 稱天文學家用 Claude 分析望遠鏡資料找到候選矮行星，Reuters／Scientific American 同日跟進，僅標題層級。
 
 ---
 
 ## 摘要
 
-截至 2026-11-26，本站收到的八項聲稱中，沒有任何一項見到傳統同行審查完成的報導；黎曼猜想聲稱另有 Lean 形式化認證（媒體稱 Lean FRO 與 Mathlib Initiative 11-21 聯合聲明，2026-12-05 查證，非期刊審查）。費馬最後定理的形式化有領域專家公開回應，橢圓曲線 rank 紀錄有第三方題庫登錄，GRH 形式化驗證經社群獨立重寫並通過 Lean 檢驗，其餘五項只有宣稱方自己的說法。
+截至 2026-12-09，最新一項是 Anthropic 稱天文學家用 Claude 分析公開望遠鏡資料找到候選矮行星，報導僅標題層級、分析方法未載。既有八項聲稱中，沒有任何一項見到傳統同行審查完成的報導；黎曼猜想聲稱另有 Lean 形式化認證（媒體稱 Lean FRO 與 Mathlib Initiative 11-21 聯合聲明，2026-12-05 查證，非期刊審查）。費馬最後定理的形式化有領域專家公開回應，橢圓曲線 rank 紀錄有第三方題庫登錄，GRH 形式化驗證經社群獨立重寫並通過 Lean 檢驗，其餘五項只有宣稱方自己的說法。
 
 最新的是社群把 Anthropic 的 GRH（廣義黎曼猜想）Lean 形式化驗證從 1,700 萬行精簡到 7.6 萬行（-99.56%），仍通過 Lean 檢驗，HN 討論衝上 525 分（11-25）。VP≠VNP 代數複雜度猜想形式化證明方面，Anthropic 11-23 發布、OpenAI 11-24 稱自家更早完成，雙方互貼 GitHub commit 時間戳記；黎曼猜想聲稱（11-20）未見傳統同行審查，但媒體稱 Lean FRO 與 Mathlib Initiative 11-21 已認證其 Lean 證明；11-24 兩則標題的「25 萬頁」「是個笑話」，媒體稱是 Alpöge 11-23 自陳先前流傳的 25 萬頁說法為玩笑，並非撤回證明（2026-12-05 搜尋摘要，本環境未讀到原文）。
 
@@ -51,6 +51,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 | 日期 | 成果 | 誰宣稱 | 審查／驗證狀態 | 來源 |
 |---|---|---|---|---|
+| 2026-12-08／09（三方同日報導） | 候選矮行星發現（分析公開望遠鏡資料） | Anthropic 官方部落格；一名天文學家操作 Claude 完成分析 | 僅標題可用，分析方法未載；未見同行審查 | [Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5)、[Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5)、[Scientific American](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWpDNEhzb1JKc1AwQlNZZ1dUcWZ5X2hlbi1QRnhSMzBrb1JhQl9aNm80alNDSmE4V2phdXQzbnN4WUZ2SzhETlZ2WTdDZVl6YXlWbXlxbVg5aHFfNm9VdWY0Tml1eUZabVNoZk1aZWI1b2xjLTFSNEVnSnNWcDl4TjRIbTZDV1pCaHI3NHRQd0pFLVVENlFIM0ZaOGNvcV93TkNfcGU0Zw?oc=5) |
 | 2026-11-25（社群精簡版） | GRH（廣義黎曼猜想）Lean 形式化驗證，社群由 1,700 萬行精簡至 7.6 萬行（-99.56%） | 原證明 Anthropic；精簡版由社群 lsernau 完成 | Lean 編譯器檢驗通過；非同行審查，原始發布時間與審查狀態待查 | [GitHub](https://github.com/lsernau/grh-lean) |
 | 2026-11-23 | VP≠VNP 代數複雜度猜想形式化證明 | Anthropic（Claude 完成）；OpenAI 稱自家證明更早完成 | 雙方均未見同行審查；GitHub commit 時間戳記互為佐證、孰先有爭議 | [Anthropic](https://github.com/anthropics/formal-math/tree/main/vp-vnp)、[OpenAI](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026) |
 | 2026-08-11 | 黎曼 zeta 函數零點比例的下界紀錄（先前 87 年未破） | Anthropic 官方部落格 | 未見獨立驗證報導；僅媒體轉載 | [Anthropic](https://www.anthropic.com/research/riemann-zeta) |
@@ -62,6 +63,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 各項細節
 
+- **候選矮行星發現（12-08/09）**：Anthropic 部落格稱天文學家用 Claude 分析公開望遠鏡資料找到候選矮行星，Reuters、Scientific American 同日跟進，均僅標題層級、分析方法未載。（[Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5)、[Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5)，2026-12-08/09）
 - **GRH 社群精簡版（11-25）**：社群開發者 lsernau 把 Anthropic 原本約 1,700 萬行的 GRH（廣義黎曼猜想）Lean 形式化驗證重寫至約 7.6 萬行，仍通過 Lean 檢驗、縮減 99.56%，HN 討論衝上 525 分；原始版本發布時間與管道未見報導，待查。（[GitHub](https://github.com/lsernau/grh-lean)，2026-11-25）
 - **VP≠VNP（11-23 Anthropic 發布、11-24 OpenAI 跟進）**：Anthropic 稱 Claude 完成代數複雜度理論猜想 VP≠VNP 的形式化證明（Lean），OpenAI 翌日公開聲稱自家證明更早完成（[Anthropic](https://github.com/anthropics/formal-math/tree/main/vp-vnp)；[OpenAI](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026)，2026-11-23/24）。
 - **VP≠VNP 優先權的時間戳記佐證**：雙方於 Hacker News 互貼 GitHub commit 時間戳記（Anthropic 11-23 12:04、OpenAI 17:30，太平洋時間），討論串分別衝上 355 分與 77 分，孰先未有共識，均未見同行審查。
@@ -80,7 +82,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 目前結論
 
-- 兌現狀態：有同行審查結論的 0 項；有第三方登錄或領域專家公開回應的 2 項（rank 紀錄、費馬形式化）；其餘 5 項只有宣稱方自己的說法。
+- 兌現狀態：有同行審查結論的 0 項；有第三方登錄或領域專家公開回應的 2 項（rank 紀錄、費馬形式化）；其餘 6 項只有宣稱方自己的說法（含新增的候選矮行星發現，僅標題可用）。
 - 官方一手發布且附可查材料（預印本、Lean 程式碼）的，與個人草稿經媒體轉述的，驗證路徑不同：前者別人能查，後者要等審查。
 - 這條線的能力聲稱與 Fable 5 產品版是兩回事：多數用內部研究模型，產品版能做到什麼見 [[entities/fable-5]]。
 
@@ -103,6 +105,10 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 - [[entities/mythos]]：同世代的 Mythos 級模型
 
 ## 時序
+
+**2026-12**
+
+- **2026-12-08／09**：Anthropic 部落格稱天文學家用 Claude 分析公開望遠鏡資料找到候選矮行星，Reuters、Scientific American 同日跟進，均僅標題層級
 
 **2026-11**
 
