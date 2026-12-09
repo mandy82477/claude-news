@@ -10214,3 +10214,34 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - [商業] XDA 報導 Claude Code「隱藏實驗模式」延長用量 1.4 倍，僅標題層級、單一來源、0 互動：已由商業與功能記者各自標 ❓ 待查證，待官方說明中心有正式回應或更多獨立來源佐證後再升級，非本輪動作範圍
   - [社群] multica-ai/multica（59,566★）、jackwener/OpenCLI（32,601★）兩則 GitHub 存量盤點僅見星數、無 forks／issues／commit 佐證，依防刷規則未收錄；建議下次本機 session 用 WebSearch 複查是否為刷星或確有實質採用，再議是否收錄
   - topics/competitor-landscape:145（Cline $9.99／月方案，複查日 2026-12-06）已逾期 2 天，今日日報無相關訊號可標「訊」，留待 `/wiki-lint` 複查
+
+## 2026-12-09 Ingest（雲端）
+
+- 來源日報：[[news/2026-12-09]]
+- 更新頁面：
+  - **功能**：entities/claude-code、entities/claude-code-known-issues、entities/claude-code-releases、entities/claude-code-features、entities/managed-agents
+  - **商業**：entities/pricing、entities/pricing-history、topics/anthropic-business、topics/anthropic-business-risks、topics/anthropic-partnerships-compute、topics/competitor-landscape
+  - **安全政策**：topics/anthropic-government-policy、topics/ai-agent-safety-cyber、topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-prompt-injection、topics/ai-agent-safety（母頁，hub callout 跟進子頁）
+  - **模型**：topics/claude-research-results
+  - **社群**：topics/community-memory、topics/community-multi-agent、topics/code-quality-decline、topics/community-tech-patterns（母頁路由表＋補派 Earshot 一則）
+  - **投資分析**：topics/market-signals-legal（＋母頁 topics/market-signals）
+  - **開發實務**：無（本日無候選包）
+  - 另主編自行修正兩處 hub 落後：entities/pricing、topics/anthropic-agent-stack（功能／商業記者未同步更新自己動過子頁的母頁 callout，見下「品質備註」）
+- 新增頁面：無
+- devpractice 沉澱：候選 0 筆／本日無候選（`開發實務.md` 包未產生）
+- market 判讀：判讀 1 則——Anthropic 官方更新 Usage Policy 禁止用 Claude 研發突破主流加密新方法（第 5 類，官方一手＋NSA 據傳跟進動向），開新線「加密研究使用限制」寫入 market-signals-legal，覆寫 ANT 列與里程碑；Bloomsbury 和解總額（$1.5B／£1.1B）經查證本頁 07-21 已記錄過，今日僅換算英鎊、無新數字或新流程階段，判定不開新則；24/7 Wall St「Anthropic 剛募得 $107B」與既有已拒用的 Bloomberg $107.3B 疑似同一數字，判定不收錄
+- 摘要：今日最大事件是 Anthropic 官方更新 Usage Policy，明文禁止用 Claude 研發突破主流加密演算法或解其數學基礎的新方法，十餘家媒體同日跟進，The Guardian 並提及美國 NSA 據傳考慮限制 AI 協助密碼學研究；獨立研究者比對 FEC 獻金紀錄，指出參院銀行委員會 12/3 聽證會 23 名議員中 19 人收過合計約 120 萬美元 Anthropic 相關政治獻金；Bloomsbury 著作權和解案確認總額達 $1.5B／£1.1B（本頁查證後認定非新資訊，僅今日媒體換算英鎊）；GitHub Issue「手機驗證碼」bug 留言數衝至 744、部分使用者因此無法訂閱付費方案；GitHub Search 同日冒出 4 款雲端多代理執行工具（cloudroom 2,301★為首）。
+- feature-radar：新增 2 條——Security Center 正式發布（GA，🔥、⏳ 觀望）、Claude Code v2.1.340（self-hosted runner 帳單變更＋多項設定，🔥🔥、⚡ 有條件推薦）
+- index：無
+- 呈現品質：全部通過（功能記者 entities/claude-code-features.md／entities/claude-code-releases.md 兩處新增條目首版超字元上限，主編彙整時縮短通過；商業記者 topics/competitor-landscape 已自行修復 ⟨Q-12⟩ 標記與超限問題）
+- 品質備註：
+  - [功能] 回報全庫掃到 `topics/ai-agent-safety-cyber:137`「NSA」探針長度不合格（<4 字元），疑為安全政策記者尚在寫入時的中間狀態；核對安全政策記者最終回報已自行改為「National Security Agency」，`check_pending_markers.py` 全庫檢查通過，非遺留問題，不登帳
+  - [商業] 回報 entities/pricing、功能記者回報 entities/claude-code-releases／entities/claude-code-features 完成後，兩記者分別新增的子頁事實未同步更新各自母頁（entities/pricing、topics/anthropic-agent-stack）callout 日期，`check_hierarchy.py` 擋到 3 項 hub 落後；主編於彙整階段直接補寫兩個母頁的「最近變動」callout（各一句子頁摘要＋wikilink）與日期欄，`topics/ai-agent-safety` 母頁落後則待安全政策記者寫完後一併確認已自行覆寫，三項皆已解決
+- 分類回退：
+  - [排除→社群] Earshot: speech to text that stays on your device（Simon Willison）：分類複核記者指出主編原排除理由不成立——第三方開發者用 Opus 5.5 完成 ONNX 移植＋量化具體技術任務，出自社群重要人士具名表態，依分流鐵則社群不限出處；主編核對採信，當輪 3c 追加派工給社群記者，已寫入 topics/community-tech-patterns「技術彙整／未歸類」
+  - [功能→商業或社群] 功能記者回報 4 則建議改派：Tamebay「Amazon blocked (API works)」、TechRepublic「Copilot vs Claude Artifacts」兩則商業記者亦判「僅標題、無商業面可寫」，雙方皆認定內容過薄、非誤分類，本輪兩則不落地任何頁面；Crypto Briefing／The Register「biotech CEO benchmark」已由社群記者寫入 topics/code-quality-decline 時序，無需追加派工
+- 轉知帳本：結案 H-6653ec（2026-12-07 模型→商業，Amazon Ergo vs Claude Code Review Bench 跨廠商對照）——商業記者已補上 Kodus 基準測試細節至 topics/competitor-landscape；H-2166d7（2026-12-08 安全政策→功能，The Register「Claude 悄悄修改合約」）本輪功能記者判定證據仍不足，繼續開立，留待下次功能記者派工時接手
+- 主編待辦／本機承接：
+  - [商業] 官方 Help Center「How do usage and length limits work?」頁新增「What is the Team plan?」段、移除「Claude Fable 5.2 launch offers」段：已用 WebFetch 查證官方 claude.com/changelog 當日全文（Microsoft 365 連結器寫入工具逐步預設開啟、Security Center GA 兩筆），但「Team plan」FAQ 段落本身內容未見逐字差異、無具體方案結構變動，判定非計費政策異動，不補寫 entities/pricing
+  - [投資分析] Bloomberg「比特幣選擇權市場出現 $35,000 put 買盤」單一來源、0 互動的市場評論，記者已標注免責聲明（Bitcoin 與 Anthropic 無直接業務關聯），風險可控，暫不移除，留待 `/wiki-lint` 複查是否該頁長期收錄此類弱訊號
+  - [安全政策] Dark Reading「Linux 漏洞讓 Claude Cowork 沙箱逃逸」僅標題層級，CVE 編號、嚴重度與修補版本均未見報導，已標 ❓ 待查證（複查日 2026-12-23），待後續日報有修補版本資訊時由功能記者同步 entities/claude-code-known-issues
