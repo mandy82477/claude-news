@@ -1931,3 +1931,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Wed 2026/12/09 18:26:41.00] === Pipeline complete (agent) ===
 [cloud daily-news-pipeline-cloud STARTED 2026-12-09T22:07:52Z]
 [cloud routine ABORTED 2026-12-09] Step 0b 冪等閘：news/2026-12-09.md 已存在（前一班 18:26:41 UTC 已完成全流程），本班（22 UTC）直接中止，無需重跑
+[cloud daily-news-pipeline-cloud STARTED 2026-12-10T12:07:31Z]
