@@ -10245,3 +10245,35 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - [商業] 官方 Help Center「How do usage and length limits work?」頁新增「What is the Team plan?」段、移除「Claude Fable 5.2 launch offers」段：已用 WebFetch 查證官方 claude.com/changelog 當日全文（Microsoft 365 連結器寫入工具逐步預設開啟、Security Center GA 兩筆），但「Team plan」FAQ 段落本身內容未見逐字差異、無具體方案結構變動，判定非計費政策異動，不補寫 entities/pricing
   - [投資分析] Bloomberg「比特幣選擇權市場出現 $35,000 put 買盤」單一來源、0 互動的市場評論，記者已標注免責聲明（Bitcoin 與 Anthropic 無直接業務關聯），風險可控，暫不移除，留待 `/wiki-lint` 複查是否該頁長期收錄此類弱訊號
   - [安全政策] Dark Reading「Linux 漏洞讓 Claude Cowork 沙箱逃逸」僅標題層級，CVE 編號、嚴重度與修補版本均未見報導，已標 ❓ 待查證（複查日 2026-12-23），待後續日報有修補版本資訊時由功能記者同步 entities/claude-code-known-issues
+
+## 2026-12-10 Ingest（雲端）
+
+- 來源日報：[[news/2026-12-10]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei
+  - **功能**：entities/claude-code、entities/claude-code-known-issues、entities/claude-code-releases、entities/claude-code-features、entities/claude-duet、topics/anthropic-product-matrix、topics/claude-code-experimental
+  - **商業**：entities/pricing、entities/pricing-history、topics/anthropic-business、topics/anthropic-business-risks、topics/anthropic-partnerships-compute、topics/competitor-landscape、topics/ai-talent-flow
+  - **安全政策**：topics/anthropic-government-policy、topics/ai-agent-safety-cyber、topics/rsi-company-disclosures、topics/recursive-self-improvement（母頁 callout 跟進子頁）
+  - **模型**：entities/mythos
+  - **社群**：無（22 則逐一核對後皆未達收錄門檻；FolioWiki 另見下方主編查證）
+  - **投資分析**：topics/market-signals-compute、topics/market-signals-legal（＋母頁 topics/market-signals）
+  - **開發實務**：無（本日無候選包）
+  - 另主編查證社群記者提列的 Show HN「FolioWiki」，補第九種公開實作進 topics/llm-wiki-pattern（頁面狀態由 monitoring 回升 ongoing）
+- 新增頁面：entities/claude-explore（Anthropic 12-09 推出的 Claude artifacts 分享頁 Explore；已於 wiki/index.md 登記 🛠️ 工具/功能／beta）
+- devpractice 沉澱：候選 0 筆／本日無候選（`開發實務.md` 包未產生）
+- market 判讀：判讀 2 則——Nscale 因融資問題縮減 Anthropic 450 億美元資料中心案建置（第 3 類實際成交的資本事件，寫入 market-signals-compute）、CFTC 擬繞過公開競標經 Carahsoft 單一來源採購 Claude for Government（第 5 類機關監管與法律事件，寫入 market-signals-legal）；LibGen 訴訟文件稱 Amodei 本人批准大量下載書籍一案，經核對與 12-09 商業記者已寫入 anthropic-business-risks 的事實完全相同，判定非新資訊，未開新則
+- 摘要：今日最大兩條線是音樂出版商訴訟文件稱 Dario Amodei 本人批准從 LibGen 大量下載 500 萬本書籍（HN 1105 分，首度把訴訟觸及 CEO 個人決策責任）與 Anthropic 推出 Explore artifacts 分享頁（HN 155 分＋TechCrunch／9to5Mac 跟進）；另有 Anthropic Institute 公布 49 萬人全球意見調查、Nscale 傳因融資問題縮減 450 億美元資料中心案、CFTC 單一來源採購 Claude for Government（約 $950 萬）、Claude Code 記憶體洩漏（120GB+ OOM）與 Claude in Chrome 封鎖 amazon.com（208 留言，較 12-06 的 104 則倍增）兩則已知問題延燒。
+- feature-radar：新增 3 條——Claude Explore（🔥🔥🔥、⚡ 有條件推薦，Beta）、Claude Code v2.1.341 customHeadersHelper（🔥、⏳ 觀望，正式發布）、Claude Desktop 依 Cowork project tag 查用量（🔥、⏳ 觀望，Beta）
+- index：新增 entities/claude-explore 一列
+- 呈現品質：全部通過（功能、商業、安全政策、社群、人物、模型、投資分析七份回報機械自查皆綠）
+- 品質備註：
+  - [商業] 回報「7 頁均無新增超限」，但全庫層級 `check_cell_limits.py`（commit 前的 `ingest_gate.py` 全庫掃）仍抓到 entities/pricing、entities/pricing-history、topics/anthropic-business-risks、topics/anthropic-partnerships-compute 四處細節區條列超過 200 字元上限——與記者自報的 `--page` 結果不一致，原因待查（疑似記者最後一次編輯發生在自查之後）；主編已逐一縮短至通過，內容無刪減，僅去冗字
+  - [商業][安全政策][商業] 回報同批亦有 4 處內部用語外洩（`詳見「XX表」YY列更新`／`產品面見功能記者頁`），踩到「表格操作句」與「內部角色名」兩條讀者語言禁區；主編已改寫為 `[[#節標題]]` 錨點指路或直接點出列本身講的事，`check_reader_language.py` 全庫重跑通過
+  - [商業] 回報裡一筆來源歸因的 Google News URL 有一個字元貼錯（`SURRX1` vs 原文 `SURSX1`），對帳時 `collect_reporter_reports.py` 的「URL 不在原料」警示抓到；主編已核對原始 gathered_items 修正
+  - [功能] 回報的 feature-radar 新增欄首版用括號夾注寫法（`feature-radar 新增（三則，...）：`），未留在獨立的 `feature-radar 新增：` 欄首行，導致收報腳本判定缺欄；主編已改寫成腳本認得的 fenced block 格式後重跑收報通過
+- 分類回退：
+  - [排除→商業] 官方文件更新：API 模型定價（Platform Docs）：分類複核記者指出主編原排除理由不成立——新增與移除片段文字雖相同，但全文淨變化 +156 字遠超截斷片段本身能解釋的差異，且該段談 runtime 按毫秒計費、閒置不計費的機制，屬計費政策，應歸商業；主編核對採信，當輪補派商業記者寫入 entities/pricing「方案細節」與 entities/pricing-history
+- 轉知帳本：H-2166d7（2026-12-08 安全政策→功能，The Register「Claude 悄悄修改合約」）本輪功能記者判定今日 21 則條目仍未涉合約文件改寫的具體功能面細節，證據不足，繼續開立，留待下次功能記者派工時接手
+- 主編待辦／本機承接：
+  - [模型] 模型記者回報今日「Quoting Claude Model 4」（Simon Willison）＋Wccftech「隱藏思路」報導的「Model 4」命名非本庫既有世代（Fable/Mythos/Opus/Sonnet/Haiku 5），已暫記入 entities/mythos 時序並標 ❓ 待查證；主編以 WebSearch 查證「Gaberil」與論文《Pretraining Data Can Play a Large Role in Misalignment》，未能找到對應一手來源或確認其與 Mythos 世代的關係，❓ 標記維持，留待下次 session 用更多檢索詞或等後續報導補足再裁定歸屬或建新頁
+  - [功能] 回報 Build Flags 來源（2.1.341）原始資料疑似爬取異常——多個旗標名稱無分隔符黏連、混入非 `CLAUDE_CODE_*` 的系統環境變數（`OTEL_EXPORTER_*`、`BUN_*`、`CIRCLECI`、`COMSPEC` 等），且「消失 728 個」遠高於以往每版個位數量級；本輪未列入 topics/claude-code-experimental 追蹤表，僅時序記一行說明跳過原因。建議下次本機 session 排查 `src/news_aggregator/` 的 Build Flags 抓取邏輯，確認是否為上游頁面格式改版或解析器迴歸
