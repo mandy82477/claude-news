@@ -34,22 +34,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 
 > **Fortune 評論內容已查實**（2026-08-24，2026-09-20 查證）
 > [Fortune 評論文章](https://fortune.com/2026/08/25/airline-industry-dario-amodei-ai-distrust-safety-association/)論點：Amodei 陷入公關界熟知的「問題聯想」陷阱——航空業數十年前即學到絕不把「safety」一詞用於行銷素材；信任必須來自長期行為紀錄，而非訊息傳播本身，航空業的信任是靠多年無趣但扎實的安全紀錄建立，不是靠強調重視安全的行銷活動。文章脈絡：Amodei 因不滿 OpenAI 不夠重視安全而出走創立 Anthropic，如今自家公司也在創辦使命與商業壓力間拉扯。
 
-> **今日動態**（2026-12-08）
-> 承上，12-07 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發一事，今日再添 Yahoo Finance 第四個來源跟進報導（原已有 Reuters、Fox Business、Bloomberg）。
+> **今日動態**（2026-12-10）
+> Amodei 獲選 TIME「2026 年度風雲人物」，為今年高頻公開發言添一公眾認可里程碑（ABC7 Los Angeles，僅標題可用，單一來源待多源確認）。
 
 ---
 
 ## 現況
 
-2026-12-07，Amodei 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提（Reuters、Fox Business、Bloomberg 同日報導）。
+2026-12-10，Amodei 獲選 TIME「2026 年度風雲人物」（ABC7 Los Angeles，僅標題可用，單一來源待多源確認）。
 
-2026-12-01，Amodei 宣布下一代模型訓練延後，並呼籲業界建立 AI 防護機制（Axios）。同日提出為 AI 自我改良速度設「速限」的主張（Reuters，11-30 起）；另要求新進員工向拒絕的競爭對手公司說明選擇理由（Fortune）。12-02 另呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體內容未見報導（Mashable）。
+2026-12-07，Amodei 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提（Reuters、Fox Business、Bloomberg 同日報導）。
 
 Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities/chris-olah|Chris Olah]]、[[entities/daniela-amodei|Daniela Amodei]] 等人從 OpenAI 出走後創立 Anthropic。主導公司整體策略與安全定位，在 AI 治理、政府政策、企業文化三條線高度活躍。白宮一度對其失去信任、談判改由聯合創辦人 Tom Brown 接管一事已收斂（出口管制已解除，見 [[entities/tom-brown]]、[[entities/fable-5]]、下方歷史記錄）；09-27 白宮晚餐為本人與 Trump 首次公開重新互動的跡象，10-01 Trump 公開表態「喜歡」Amodei 本人，為關係解凍添一實質訊號，惟是否完全修復仍未見報導證實。
 
@@ -59,6 +59,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
+| 2026-12-10 | 獲選 TIME「2026 年度風雲人物」，具體入選理由未見報導（僅標題可用，單一來源） | Google News／ABC7 Los Angeles |
 | 2026-12-07 | 主張美國僅在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提（僅標題可用） | Google News／Reuters、Google News／Fox Business、Google News／Bloomberg.com、Google News／Yahoo Finance |
 | 2026-12-02 | 公開呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導（僅標題可用） | Google News／Mashable |
 | 2026-12-01 | 宣布下一代模型訓練延後，並呼籲業界建立 AI 防護機制（guardrails，僅標題可用） | Google News／Axios |
@@ -170,6 +171,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ## 參考來源
 
+- [Anthropic's Dario Amodei named TIME's 2026 Person of the Year - ABC7 Los Angeles](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGZZdmUwdXk3RlZJNE9XUnQzVTgwRHVJb2swNUd3UDVXT25ycEV4a2xTWmdMeGhDWVd4amtyaGZuN1R4V3l1dXJrWFpoUzhmWE53bDU3djVTRXBBc0hGcTFINFl5VGtqT0l6b215VFlhNWJDY2h0UE1IS0NYOWFvN1lYRWdFVDNKemVrdm1KUXU4RjdyUWZCOGtnOFY2cldJWU1wd05DQkQyeVBLeFE?oc=5) — Google News／ABC7 Los Angeles，2026-12-10 16:27 UTC（僅標題可用，單一來源）
 - [Anthropic CEO backs AI pause on one condition - Fox Business](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5) — Google News／Fox Business，2026-12-07 12:22 UTC（僅標題可用）
 - [Anthropic CEO says US should only pause AI development if China does too - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5) — Google News／Reuters，2026-12-07 11:29 UTC（僅標題可用）
 - [Anthropic CEO Says US Shouldn't Pause AI Unless China Joins - Bloomberg.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5) — Google News／Bloomberg.com，2026-12-07 08:37 UTC（僅標題可用）
@@ -260,7 +262,10 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ### 2026-12
 
+- 2026-12-10：ABC7 Los Angeles（經 Google News）報導 Amodei 獲選 TIME「2026 年度風雲人物」，具體入選理由未見報導；僅標題可用，單一來源（來源：Google News／ABC7 Los Angeles）
 - 2026-12-07：Amodei 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提，Reuters、Fox Business、Bloomberg 同日報導（僅標題可用）（來源：Google News／Reuters、Google News／Fox Business、Google News／Bloomberg.com）
+- 2026-12-02：Mashable 報導 Amodei 公開呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導（僅標題可用）（來源：Google News／Mashable）
+- 2026-12-01：Fortune 報導 Amodei 要求新進員工向拒絕 Anthropic 的競爭對手公司說明為何選擇本公司（來源：Google News／Fortune）
 
 ### 2026-11
 
