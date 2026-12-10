@@ -30,18 +30,19 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-09-05
-**最後更新：** 2026-12-09
+**最後更新：** 2026-12-10
 **最後新聞更新：** 2026-12-09
 **蒐集邊界：** 本頁只讀本庫日報——也就是以 Anthropic 為中心的消息面（官方公告、企業合作、融資與定價、社群實測）。因此三件事會漏：與 Anthropic 無關的產業消息不在範圍；利空型消息（財測下修、客戶流失）的覆蓋明顯弱於利多；沒有籌碼面與技術面資料。消息本身也慢一天——本庫抓料到日報有約一天延遲，盤中即時反應追不上。
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-09）
-> - **Anthropic 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破**：官方自估僅影響 <0.006% Opus session，The Guardian 稱 NSA 據傳考慮限制 AI 協助密碼學研究（見 [[topics/market-signals-legal]]）。
+> **最新判讀**（2026-12-10）
+> - **Fedscoop：CFTC 擬繞過公開競標、經 Carahsoft 單一來源採購 Claude for Government**：天花板約 950 萬美元、起始撥款 15 萬美元，本線第二個採用同一模式的聯邦機關（見 [[topics/market-signals-legal]]）。
+> - **Nscale 傳因融資問題，在 Anthropic 450 億美元資料中心案啟動「managed ramp-down」**：三家財經媒體同日報導，均僅標題層級，縮減規模與時程未附（見 [[topics/market-signals-compute]]）。
 >
-> 前一輪（2026-12-08）：
-> - **Intuit／Anthropic：QuickBooks 記帳功能以外掛形式整合進 Claude**：本頁「買得到的標的」首次收錄 Intuit（NASDAQ: INTU），合約金額與開放方案未見報導（見 [[topics/market-signals-customers]]）。
+> 前一輪（2026-12-09）：
+> - **Anthropic 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破**：官方自估僅影響 <0.006% Opus session，The Guardian 稱 NSA 據傳考慮限制 AI 協助密碼學研究（見 [[topics/market-signals-legal]]）。
 
 ---
 
@@ -109,8 +110,8 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 | 你想知道 | 去哪頁 | 最新一則 |
 |---|---|---|
 | IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-04 Nasdaq／Yahoo Finance／Benzinga：確定於 12-21 納入 Nasdaq-100 指數 |
-| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-09 Anthropic 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破 |
-| 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 11-25 官方：Messages API 改寫為 Rust，CPU 消耗降 70% |
+| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-10 Fedscoop：CFTC 擬繞過公開競標、經 Carahsoft 單一來源採購 Claude for Government |
+| 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-10 Nscale 傳因融資問題，在 Anthropic 450 億美元資料中心案啟動「managed ramp-down」 |
 | 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-08 Intuit／Anthropic：QuickBooks 記帳功能以外掛形式整合進 Claude |
 | 學過哪些課、未上市的消息線各走到哪 | [[topics/market-lessons]] | 每週更新 |
 
