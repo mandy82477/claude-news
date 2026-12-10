@@ -3,8 +3,8 @@ page: "topics/anthropic-partnerships-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/anthropic-business"
@@ -12,8 +12,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 34
-attribution_count: 43
-attribution_last: "2026-12-09"
+attribution_count: 48
+attribution_last: "2026-12-10"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0
@@ -31,11 +31,12 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 
-> **最新動態**（2026-12-09）
-> Axios 獨家報導 Google 讓 Gemini 企業版 agent 能呼叫 OpenAI 與 Anthropic 的模型，具體接入方式與適用方案未載。
+> **最新動態**（2026-12-10）
+> - **算力**：Nscale 傳因融資卡關，於 Anthropic 承諾投入 $450 億美元的資料中心啟動「managed ramp-down」（Yahoo Finance／Bloomberg／WSJ，僅標題可用）
+> - **政府採購**：CFTC 擬不經公開競標、經 Carahsoft 採購 Anthropic「Claude for Government」平台，天花板金額約 $950 萬（Fedscoop）
 
 ---
 
@@ -63,7 +64,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 | 對手方 | 金額與期限（日期） | 狀態 | 對可用性或價格的影響 |
 |---|---|---|---|
 | 發電業者（未具名，燃氣機組） | 約 $34 億，供應 AI 資料中心燃氣發電，期限未見（11-08） | 已簽（FT 報導，Reuters／Bloomberg 同日轉述） | 目前無可見後果。下一個觸發點：機組上線時程、供電方身分 |
-| Nscale（第二筆） | 約 $450 億（媒體稱，10-20），條款與年期未見 | 磋商中：Nscale S-1/A（11-12）載 09-29 已行使權利、60 天磋商，未簽 | 目前無可見後果。下一個觸發點：簽約與容量公告 |
+| Nscale（第二筆） | 約 $450 億（媒體稱，10-20），條款與年期未見 | 磋商中轉縮減：Nscale 傳因融資卡關於 12-09 啟動「managed ramp-down」（Yahoo Finance／Bloomberg／WSJ，12-10） | 目前無可見後果。下一個觸發點：是否簽約、撤回或恢復建置 |
 | Nscale（第一筆） | 合計最多約 $446 億（S-1/A，08-25 簽）；460 MW（媒體稱）；Nscale 全部客戶合約共 1,030 億，含 Microsoft | 已簽 | 目前無可見後果；第二筆金額同為 $450 億，與此筆獨立 |
 | Blackstone | 晶片融資，兩位數殖利率；併入銀行團 $630 億 Broadcom 晶片融資方案（10-26 更新），殖利率仍未見 | 規模與結構已獲官方新聞稿證實（10-26），殖利率條款仍僅媒體稱（12-05 查） | 目前無可見後果。下一個觸發點：利率與條款公開 |
 | EverWind（加拿大新斯科舍省） | 資料中心供電給 Claude；規模、金額、時程未見（10-16） | 計畫報導，簽署未載 | 目前無可見後果。下一個觸發點：規模與上線時程 |
@@ -89,6 +90,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - SpaceX（合約上限）：Google News/BASENOR（2026-11-29，引 S-1，最高 $120.5 億美元）。
 - Broadcom：Reuters 獨家引文件（2026-10-01）、Yahoo Finance、qz.com（2026-10-02）。
 - Akamai：Bloomberg、WSJ、IBD、Reddit（2026-09-25）。Fluidstack：AI Magazine（2026-09-07）。Lambda／Hut 8：多家媒體（2026-09-01／09-07）；24/7 Wall St. 質疑循環融資（09-02，評論）。
+- Nscale 融資卡關：Yahoo Finance、Bloomberg.com、WSJ（2026-12-10，三家僅標題可用，具體時程與影響規模未附）。
 - Volta：TechCrunch、The Telegraph（2026-08-04）。Riot Platforms：多家媒體（2026-08-11）。TeraWulf：WSJ、CNBC（2026-07-06）。AMD：Reuters、WSJ（2026-07-22）。
 - AWS：Currently.com、The Information（2026-09-06）。Google：2026-04-24 公告、FT（2026-08-04）。股權與信貸：官方（05-28）、Bloomberg、Yahoo Finance。
 
@@ -126,6 +128,8 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **資本支出的量級（本頁計算，2026-08-29）：** Nscale 單筆 450 億美元（08-28）是多年期合約總額、年期未見，不能拿去跟一年的營收（年化 650 億）直接相比；同月另有 AMD、Nvidia 兩筆算力布局、13 億美元私募信貸（08-19）與 Bastrop County 洽租（08-25）。循環融資質疑見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **其餘合作（新的在上）** — 未列入上表者每筆一行：
+- **Rivian（Claude＋Starbucks 點餐整合進車載助理）**（2026-12-09）：Electric Vehicles 報導 Rivian 將把 Claude 與 Starbucks 點餐功能帶進自家車載 AI 助理，整合方式與上線時間未見報導（Google News/Electric Vehicles）
+- **Horizon3（NodeZero MCP Server）**（2026-12-09）：marketscreener.com 報導資安公司 Horizon3 的 NodeZero MCP Server 成為 Claude Marketplace「Anthropic 已驗證」官方連結器，驗證標準與功能範圍未見報導（Google News/marketscreener.com）
 - **Intuit（QuickBooks plugin）**（2026-12-08）：Intuit 與 Anthropic 擴大合作，將 QuickBooks 記帳功能以外掛形式整合進 Claude，Investing.com、Unite.AI 同日跟進，開放對象與上線時程未見報導（Google News/TradingView；Google News/Yahoo Finance）
 %% 候選升表：影響功能可用性，「哪個合作會改到你用的 Claude」表已滿 6 列，留待主編於 /wiki-lint 5j 評估換列 %%
 - **Tecan**（2026-12-08）：Bloomberg 報導 Tecan 與 Anthropic 的合作案助其成為 AI 藥物研發題材熱門選股，合作細節未見報導；股價面判讀見 [[topics/market-signals]]
@@ -311,8 +315,14 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 ### 2026-12
 
+#### 2026-12-10
+- **[政府採購] Fedscoop：CFTC 於 SAM.gov 發布意向書，擬不經公開競標、經 Carahsoft 採購 Anthropic「Claude for Government」平台**：市場調查稱唯有 Claude 可滿足需求；合約基期一年、可展延四個一年期選項，天花板金額約 $950 萬、起始撥款 $15 萬（Google News/Fedscoop）
+- **[算力] Nscale 傳因融資問題，在 Anthropic 承諾投入 $450 億美元的資料中心啟動「managed ramp-down」**：Bloomberg 稱「現金吃緊」、WSJ 稱「融資卡關」，均僅標題層級，見 [[#算力與資金從哪來]] Nscale 列（Google News/Yahoo Finance；Bloomberg；WSJ）
+
 #### 2026-12-09
 - **[戰略合作，僅標題可用] Axios 獨家：Google 讓 Gemini 企業版 agent 能呼叫 OpenAI 與 Anthropic 的模型**：具體接入方式與適用方案均未見報導（Google News/Axios）
+- **[戰略合作] Electric Vehicles：Rivian 將把 Claude 與 Starbucks 點餐功能帶進車載 AI 助理**：整合方式與上線時間未見報導，詳見「其餘合作」清單（Google News/Electric Vehicles）
+- **[戰略合作] marketscreener.com：Horizon3 的 NodeZero MCP Server 成為 Claude Marketplace 官方驗證連結器**：驗證標準與功能範圍未見報導，詳見「其餘合作」清單（Google News/marketscreener.com）
 
 #### 2026-12-08
 - **[戰略合作] TradingView／Yahoo Finance：Intuit 與 Anthropic 擴大合作，QuickBooks 記帳功能以外掛形式整合進 Claude**：Investing.com、Unite.AI 同日跟進，開放對象與上線時程未見報導，詳見「其餘合作」清單（Google News/TradingView；Google News/Yahoo Finance）

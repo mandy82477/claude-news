@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 0
@@ -13,13 +13,13 @@ parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 129
-attribution_count: 871
-attribution_last: "2026-12-09"
+inbound_links: 130
+attribution_count: 874
+attribution_last: "2026-12-10"
 top_source: "github-issues"
-pending_count: 12
-pending_overdue: 0
-pending_next_review: "2026-12-10"
+pending_count: 13
+pending_overdue: 1
+pending_next_review: "2026-12-14"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -32,12 +32,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 
-> **最新動態**（2026-12-09）
-> - **v2.1.340**：self-hosted runner session 帳單改走自己雲端，官方標為破壞性變更，詳見 [[entities/claude-code-releases|版本]]。
-> - **服務事故**：Claude iOS App 購買功能故障已排除，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> **最新動態**（2026-12-10）
+> - **已知問題**：Chrome 封鎖 amazon.com（#114233）留言數倍增至 208，仍未修復，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **版本**：v2.1.341 新增 `customHeadersHelper` gateway 自訂 HTTP header 設定，詳見 [[entities/claude-code-releases|版本]]。
+> - **文件**：桌面版與 VS Code 擴充套件官方文件異動，詳見 [[entities/claude-code-features|功能]]。
 
 ---
 
@@ -47,9 +48,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-09 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-09 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-09 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-10 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-10 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-10 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的
@@ -59,7 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 現在還沒修好的 | 誰會遇到 | 狀態 | 你能做什麼 |
 |---|---|---|---|
 | Windows Desktop 崩潰／孤兒程序／session 消失，紀錄可能被靜默清除（#80444 #42776 #26302 #53247 #26452 #59248） | Windows Desktop（含 Cursor 擴充套件）使用者 | 🔴 | 升級前備份重要對話；當機後登出或重開機再試；別依賴自動保留機制 |
-| Cowork 的 Edit/Write 靜默截斷檔案（#53940） | Windows 上用 Cowork 的人 | 🔴 | 寫入後自行核對檔案長度；官方未給修復時程（44 則留言，可重現） |
+| Cowork 的 Edit/Write 靜默截斷檔案（#53940） | Windows 上用 Cowork 的人 | 🔴 | 寫入後自行核對檔案長度；官方未給修復時程（45 則留言，可重現） |
 | 進程增長至 120GB+ 遭 OOM killed（#4953 #11315） | Linux 上長時間執行的 session | 🔴 | 長工作分段、定期重開 session（98 則留言，可重現；07-19 社群回報 2.1.181／2.1.214 起安裝程式記憶體下降） |
 | Cowork VM bundle 膨脹至 10GB，啟動與 UI 持續變慢（#22543） | 用桌面版 Cowork 的人 | 🔴 | 近期避免在 Cowork 處理大型檔案或大量寫入（官方標高優先） |
 | 改 MCP／hooks／plugin 設定要重啟整個 session 才生效（#24057） | 用 MCP 的人 | 🔴 | 改設定前先收尾，重啟會失去現有內容 |
@@ -110,11 +111,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期報導（尚待官方佐證）：**
 
+- ❓ **待查證**（標 2026-12-10｜查 Rust rewrite、重寫成 Rust｜複 2026-12-24）｜**The New Stack：Anthropic 找到不須把 Claude Code 重寫成 Rust 就能加速的方法**（2026-12-10，僅標題）：具體技術手段與加速幅度未附；官方尚未就此發布說明。
+- ❓ **待查證**（標 2026-12-10｜查 Async Tools、Messages API｜複 2026-12-24）｜**Unite.AI 報導 Anthropic 將 Messages API 的 Async Tools 轉為正式發布（GA）**（2026-12-09，僅標題）：具體功能範圍與設定方式未附；官方 changelog 與文件尚未見對應項目。
 - ❓ **待查證**（標 2026-12-09｜查 system prompt、系統提示詞｜複 2026-12-23）｜**The New Stack（3 來源同日報導）：Anthropic 把 Claude Code 系統提示詞砍超過 80% 字數，程式測試分數無顯著下降**（2026-12-08，僅標題）：具體測試項目與砍法未附；官方尚未就此發布說明。
 - ❓ **待查證**（標 2026-12-08｜查 1.4x longer、hidden experimental mode｜複 2026-12-22）｜**XDA：開啟 Claude Code 隱藏實驗模式後用量額度撐 1.4 倍**（2026-12-08，僅標題）：未附官方開關名稱或是否人人可用；官方文件與 changelog 未見對應項目。
 - ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21）｜**TestingCatalog、Crypto Briefing 同日報導 Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：路由依據與涵蓋模型未附。
 - ❓ **待查證**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2026-12-18）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
-- ❓ **待查證**（標 2026-12-04｜查 400K、summarize｜複 2026-12-18）｜**The New Stack 報導 Claude Code 自動摘要 session 的門檻從 100 萬 token 降到 40 萬 token**（2026-12-04，僅標題）：官方尚未就此變更發布說明；官方文件與 changelog 未見對應項目。
+- ❓ **待查證**（標 2026-12-04｜查 400K、summarize｜訊 2026-12-10｜複 2026-12-18）｜**The New Stack 報導 Claude Code 自動摘要 session 的門檻從 100 萬 token 降到 40 萬 token**（2026-12-04，僅標題）：官方尚未就此變更發布說明；官方文件與 changelog 未見對應項目。
+  - 12-10 MakeUseOf 同向報導、認為「更快忘記」對 session 有益，僅標題層級，具體論點未附。
 - ❓ **待查證**（標 2026-12-04｜查 Vercel、extraction｜複 2026-12-18）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
 - 🔎 **查無官方**（標 2026-12-04｜查 security-review、deprecated｜複 2026-12-18）｜**Release notes 大改版移除 `/security-review`、1M context 等段落**：新增段落見 [[entities/claude-science]]、[[entities/managed-agents]]；移除原因未載。
 - ❓ **待查證**（標 2026-11-26｜查 Google Drive、file browser｜複 2026-12-10）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：尚未正式開放；官方文件與 changelog 未見對應項目。

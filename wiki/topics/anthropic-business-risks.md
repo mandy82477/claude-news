@@ -3,8 +3,8 @@ page: "topics/anthropic-business-risks"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/anthropic-business"
@@ -12,8 +12,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 22
-attribution_count: 34
-attribution_last: "2026-12-09"
+attribution_count: 36
+attribution_last: "2026-12-10"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0
@@ -31,11 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 
-> **最新動態**（2026-12-09）
-> - **商業風險**：多家媒體確認 Bloomsbury 著作權和解總額達 $15 億／£1.1bn，12-07 公布的首波撥款 £7.2m／€8.6m 只是其中一小部分
+> **最新動態**（2026-12-10）
+> - **商業風險**：音樂出版商訴訟文件稱 Dario Amodei 本人批准從 LibGen 下載 500 萬本書籍；11 月法官已駁回對他的直接侵權指控，「協助侵權」指控未見反駁（TorrentFreak，HN 1105 分）
 
 ---
 
@@ -72,6 +72,7 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 
 | 原告 | 主張 | 求償或禁制令 | 目前階段 | 對 Claude 使用者的影響 |
 |---|---|---|---|---|
+| Universal Music Publishing Group、Concord、ABKCO | 控 Anthropic 共同創辦人 Dario Amodei、Benjamin Mann 個人協助侵權；訴狀稱 Amodei 批准從 LibGen 大量下載 500 萬本書籍 | 金額未見報導 | 1 月提告；11 月法官駁回對 Amodei 的直接侵權指控，「協助侵權」指控未見反駁（12-09 TorrentFreak 引訴訟文件） | 無直接影響；首度觸及 CEO 個人決策責任（推論） |
 | Postmedia、Torstar、環球郵報、加拿大通訊社（CP） | 用其新聞內容訓練 Claude 侵權；另控違反網站條款、規避技術保護措施、不當得利 | 媒體稱：法定賠償每件最高 $2 萬（替代主張，未標幣別）、懲罰性賠償、永久禁制令 | 10-06 於安大略高等法院提告；Anthropic 未回應，尚未提答辯狀 | 目前無直接影響；禁制令若成立，Claude 取用加拿大新聞內容可能受限（推論） |
 | 訂閱用戶（具名未見；與 06-16 集體訴訟是否同案屬推論） | Claude Max「5 倍、20 倍」用量廣告是否誤導消費者 | 金額未見報導 | 11-09 Reuters：法院裁定須繼續面對訴訟，進入審理，非駁回 | Max 訂閱戶日後可能涉退款；現階段不改用量規則 |
 | Sony Music、Warner Chappell 等 | 經 BT 下載盜版音樂訓練 Claude | 每首歌最高 $15 萬 | 08-29 提告；11-12 Ars Technica 舊案重新浮上，引員工聊天紀錄，非新提告 | 商業發行 Claude 產出前自行做版權檢查 |
@@ -83,6 +84,7 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 
 **商業風險細節**：表外的評論、單一來源與已移出表的風險都在這裡；唱空與估值質疑在 [[topics/anthropic-ipo#誰說撐不住：唱空與質疑]]。
 
+- **音樂出版商訴訟文件稱 Dario Amodei 本人批准從 LibGen 大量下載 500 萬本書籍（2026-12-09，TorrentFreak；HN 1105 分）**：律師主張他未親自複製（非直接侵權），未反駁「協助侵權」指控，11 月法官已駁回對他的直接侵權指控；首度把訴訟觸及 CEO 個人決策責任（[TorrentFreak](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/)）。
 - **電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週（2026-12-01，weli.dev；HN 466 分）**：主力模型 `claude-opus-5-5` 突遭以「組織遭停權」擋下，事前無信、事後無進一步說明，Anthropic 尚未回應。依賴單一模型供應商跑生產環境者的備援提醒（[weli.dev](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)）。
 %% 未列入風險表：表滿載（6/6），2026-12-02；留待主編於 /wiki-lint 5j 評估是否換表格列 %%
 - **生技與金融業者因資料治理顧慮，對把敏感資料交給 Anthropic 處理仍有疑慮（2026-12-01，Google News/The Information）**：報導稱受監管產業基於監管與商業機密顧慮，對導入 Claude 處理敏感資料持保留態度；具體顧慮條款與產業範圍未見報導，僅標題可用。評估在生技、金融等受監管產業導入 Claude 的採購方，資料治理與合約條款是繞不過去的一關。
@@ -246,6 +248,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ### 2026-12
 
 #### 2026-12-09
+- **[商業風險] TorrentFreak（Hacker News 1105 分）：音樂出版商訴訟文件稱 Dario Amodei 本人批准從 LibGen 下載 500 萬本書籍，11 月法官已駁回對他的直接侵權指控**：律師主張未親自複製非直接侵權，未反駁協助侵權指控，見 [[#商業風險細節]]（TorrentFreak；Hacker News）
 - **[商業風險] The Independent（Hacker News 156 分）：多家媒體確認著作權和解總額達 $15 億／£1.1bn，12-07 公布的 £7.2m／€8.6m 僅是首波撥款一小部分**：詳見「這些數字是誰說的」細節區更新（The Independent）
 
 #### 2026-12-07

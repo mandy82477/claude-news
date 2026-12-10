@@ -4,17 +4,17 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 14
-attribution_count: 49
-attribution_last: "2026-12-09"
+inbound_links: 17
+attribution_count: 52
+attribution_last: "2026-12-10"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-09）
-> - **v2.1.340**：self-hosted runner session 改依 `managed-settings.json` 走自己雲端帳單，官方標為破壞性變更；新增 `lockedEffortLevel` 鎖定組織 effort level，Vertex AI 組織 `/login` 新增 Google 登入。
-> - **⚠️ 自動化留意**：accept edits 模式下 `mv` 改為逐次詢問，headless／背景／排程執行需另補 allow 規則（如 `Bash(mv *)`）才能繼續；Code Mode 逾時由 20 秒延長至 5 分鐘。
+> **最新動態**（2026-12-10）
+> - **v2.1.341**：新增 `customHeadersHelper`（gateway 自訂 HTTP header，供短期權杖使用）；修復 auto mode session 啟動問題。
+> - **SDK**：anthropic-sdk-python v2.20.0／typescript sdk-v1.20.0 同步升版，使用量與費用報表新增依 Project 篩選分組、beta 遙測新增 `delivery_health.traces`。
 
 ---
 
@@ -51,12 +51,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 寫入邊界設定（2.1.314）、auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）
   - Fable 5.2 成為預設 Fable（2.1.321），以及預設關閉的實驗性 Code Mode（2.1.323）
 - **這一輪升 stable 也是無痛的**：2.1.327～332 沒有新增破壞性變更（上一輪由 2.1.311 跳到 2.1.323 才會一次吃下上面五項行為改變）；若你還停在 2.1.311 之前，升之前仍逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
-- **latest 現在多的是什麼**：2.1.333–340 的新功能；**v2.1.340 例外**——self-hosted runner session 改依 `managed-settings.json` 走自己雲端帳單，官方標為破壞性變更，用 self-hosted runner 的團隊升級前先清掉設定裡不想沿用的雲端供應商／登入設定。
+- **latest 現在多的是什麼**：2.1.333–341 的新功能；**v2.1.340 例外**——self-hosted runner session 改依 `managed-settings.json` 走自己雲端帳單，官方標為破壞性變更，用 self-hosted runner 的團隊升級前先清掉設定裡不想沿用的雲端供應商／登入設定。
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
   - 2.1.336 把 Enterprise Admin Console 管理的組織設定擴及組織端 hooks 與一個 status line。
   - 2.1.337 為 Mods 開發介面小幅更新（面板捲動、按鍵組合、Progress 動畫、Markdown 路徑可點擊），非破壞性變更。
   - 2.1.339 把 Haiku 5.5 加入 Bedrock／Vertex／Foundry 的 `/model` 選單；新增跨帳號／組織接續對話前的終端機確認提示，非破壞性變更。
+  - 2.1.341 新增 `customHeadersHelper`（gateway 用指令為模型請求加自訂 HTTP header，供短期權杖使用）；修復 auto mode 下 session 啟動的一個問題，非破壞性變更。
 - **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）。
 - **本輪新進 stable 的**：Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
 - **升版會改到既有行為的**：破壞性變更與預設值改變見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
@@ -78,6 +79,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **anthropic-sdk-typescript sdk-v1.20.0** | 2026-12-10 | Features：使用量與費用報表新增依 claude.ai Project 篩選與分組；beta 版遙測目的地新增 `delivery_health.traces`；新增 Project 標籤篩選（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0)）|
+| **anthropic-sdk-python v2.20.0** | 2026-12-10 | 同步 TypeScript SDK：使用量與費用報表新增依 claude.ai Project 篩選與分組、beta 遙測新增 `delivery_health.traces`、新增 Project 標籤篩選（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0)）|
+| **v2.1.341** | 2026-12-09 | 新增 `customHeadersHelper`，可用指令為模型請求加自訂 HTTP header（供需短期權杖的 gateway 使用）；修復 auto mode 下 session 啟動的一個問題（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)）|
 | **v2.1.340** | 2026-12-08 | ⚠️ self-hosted runner 帳單走破壞性變更；`mv` 需補 allow 規則，見 [[feature-radar]]（[Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)）|
 | **v2.1.339** | 2026-12-07 | 新增 Haiku 5.5 至 Bedrock、Vertex、Foundry 的 `/model` 選單；對話若要在不同帳號或組織下繼續，終端機新增確認提示（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)）|
 | **anthropic-sdk-typescript sdk-v1.18.0** | 2026-12-07 | Features：組織技能分析新增 `plugin_id` 欄位；beta 版使用者資料新增政策確認與資格清單，該資源不再送出（原文截斷）（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0)）|
@@ -257,6 +261,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-10 | **v2.1.341**：新增 `customHeadersHelper`（gateway 自訂 header）；修復 auto mode session 啟動問題；SDK 同步升版。 |
 | 2026-12-03 | **v2.1.336**：Enterprise Admin Console 組織設定新增套用 hooks 與 status line，旗標增 12，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-03 | **v2.1.335**：新增 `claude mcp add --web`（終端機加 MCP 連接器，付費方案）；Tab 自動完成。旗標增3消1，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-01 | **v2.1.334**：`/model` 新增搜尋框。旗標增 8，見 [[topics/claude-code-experimental]]。SDK 新增 Bedrock 支援，見 [[entities/managed-agents]]。 |

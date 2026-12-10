@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 17
-attribution_count: 79
-attribution_last: "2026-12-09"
+inbound_links: 18
+attribution_count: 82
+attribution_last: "2026-12-10"
 top_source: "google-news"
-pending_count: 35
+pending_count: 36
 pending_overdue: 7
 pending_next_review: "2026-12-13"
 pending_signalled: 1
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Usage Policy 更新**（2026-12-09）
-> Anthropic 禁止研發突破主流加密的新方法，已在 Opus 5.5／Fable 5.2／Mythos 5.2 上線，十餘家媒體同日跟進。
+> **Usage Policy 更新持續延燒**（2026-12-10）
+> 12-09 禁止密碼學破解研究的政策，BBC 版 HN 討論達 233 分；紐約時報另以「點燃保護網路安全競賽」為題報導同一研究脈絡。
 ---
 
 ## 摘要
@@ -88,9 +88,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-06：新增 12-05 一列（Anthropic／OpenAI PQC 聯合聲明）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-19 GitHub #84352）；該列事實的家為 [[entities/claude-code-known-issues]]（已收錄，非僅住本表）。無列逾 90 天（移出後最舊留存列 10-21，距今 46 天）%%
 %% 2026-12-07：新增 12-07 一列（數位絆線偵測測試）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-21 朝日新聞濫用事件）；該列事實的家為本頁技術彙整「朝日新聞」節（2026-10-21 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-21 防護列，距今 47 天）%%
 %% 2026-12-09：新增 12-09 一列（Usage Policy 禁止密碼學破解研究）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-21 Anthropic 官方研究降低程式碼攻擊面）；該列事實的家為本頁技術彙整「Anthropic 官方研究文章說明用 Claude 分析降低程式碼攻擊面」節（2026-10-21 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-22，距今 48 天）%%
+%% 2026-12-10：新增 12-10 一列（Hirundo ActivationGuard）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-22 TechRadar 開源安全問題）；該列事實的家為本頁技術彙整「TechRadar：Claude 標出近 500 個開源安全問題」節（2026-10-23 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-22 Theorem 證明研究，距今 49 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-10 | 防護 | Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用 | 單一來源，僅標題可用；偵測機制與涵蓋模型均未載 |
 | 12-09 | 防護 | Anthropic 更新 Usage Policy：禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2 | 官方一手（changelog）＋The Guardian（引述共同創辦人 Sam McCandlish）；BBC／Reuters／CNBC／NBC／Washington Post 等十餘家媒體同日跟進，多為標題層級 |
 | 12-07 | 測試 | Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制 | 單一來源，僅標題可用；偵測方式與涵蓋產品均未載，續接 11-24～11-26 蜜罐／Siren／陷阱測試系列 |
 | 12-05 | 防護 | Anthropic 與 OpenAI 聯合聲明：分別在測試未發布模型時發現同類加密數學弱點，已通報美國政府並協調揭露；The Decoder 稱促成 2027 年中前完成的加密升級時程 | 官方一手（Anthropic＋OpenAI）＋HN／Anthropic Blog／Blog／HN Repo Bridge（6 來源，1131 分）|
@@ -115,7 +117,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 10-27 | 能力 | Anthropic 官方研究：未發布內部研究模型找出 Chrome、Safari、Windows、Linux 關鍵漏洞，公開 5 條攻擊鏈，含 RCE 與繞過 Android 鎖定畫面 | 官方一手（HN 15 分）；The Hacker News／CyberSecurityNews 同日跟進，僅標題可用 |
 | 10-26 | 防護 | Help Net Security：Anthropic 說明防止 agent 產品 Claude Duet「失控」的機制設計 | 官方 10-23 安全頁載明：核可門檻、獨立檢查器、明列禁止、機敏資料分類器、憑證隔離、獨立 VM |
 | 10-22 | 防護 | Anthropic 與 Theorem 合作發布研究，示範 LLM 大規模產生正式軟體驗證證明，HN 392 分／5 個來源跟進 | 官方一手＋HN＋The Decoder；具體方法論與驗證規模未見於可讀摘要，僅標題可用 |
-| 10-22 | 防護 | TechRadar：Claude 標出近 500 個開源安全問題，一漏洞 21 年未被發現 | 官方一手（Anthropic〈attack surface reduction〉10-20，493 個問題／25 專案，2026-11-08 核實）；是否源自 10-08 CIDP 開源掃描計畫未見證實（推論） |
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
@@ -127,6 +128,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
+#### Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用（2026-12-10 新增）
+
+- **揭露來源**：Google News／Help Net Security（12-10 08:33 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱資安新創 Hirundo 發布 ActivationGuard，用來偵測開源模型中的 prompt injection 與資安濫用；具體偵測機制、涵蓋哪些開源模型與是否含 Claude 均未見報導
+- **性質判斷**：屬第三方防護產品，與本頁「防守方能申請什麼」表列的官方放行計畫不同，是外部廠商自行推出的偵測工具，非 Anthropic 官方產品
+- **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低
+- ❓ **待查證**（標 2026-12-10｜查 ActivationGuard、Hirundo｜複 2026-12-24）｜**偵測機制與涵蓋模型**：僅標題可用，ActivationGuard 的具體偵測方式、涵蓋哪些開源模型與是否含 Claude 均未見報導
+
 #### Anthropic 官方：更新 Usage Policy，禁止研發突破主流加密的新方法（2026-12-09 新增）
 
 - **揭露來源**：Anthropic 官方 changelog（12-09，HN Repo Bridge 219 分）；The Guardian（3 源）；BBC／Reuters／CNBC／NBC／WaPo／upi／CoinDesk／PC Gamer／The Hacker News 等十餘家媒體跟進
@@ -134,6 +143,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **其他媒體補充**：The Guardian 引述共同創辦人 Sam McCandlish：「AI 在數學與密碼學能力進展很快，我們的防護也要跟上」；同篇稱美國 NSA 據傳考慮限制 AI 協助的密碼學研究
 - **性質判斷**：承接 11-30 官方自揭 PQC 量子演算法弱點與 12-05 Anthropic／OpenAI 聯合聲明通報美國政府，本次是政策／使用條款層級的正式跟進——從「發現並通報弱點」升級為「明文禁止用途」；dev.to（12-01，vpodk）技術文章補充本次政策背後的數學脈絡，解釋密碼學家正在評估的理論量子攻擊目標為美國後量子安全標準的數學基礎
 - **你能先做什麼**：拿 Claude 做資安或密碼學研究者，今天起研發突破主流加密的新方法已被使用政策明文禁止；受影響範圍僅標題層級可用，具體審核流程與申訴管道未見報導
+- **12-10 補充**：BBC 原文獨立經 Hacker News 收錄（233 分），互動量高於原記錄的 HN Repo Bridge（219 分）；紐約時報同日另以「Anthropic 一項發現點燃一場保護網路安全的競賽」為題報導，僅標題層級，與本則是否同一份研究未見報導明示
 - **可信度評估**：官方一手來源＋The Guardian 具名引述，另有十餘家媒體獨立跟進，訊號強度高；NSA 考慮限制的具體內容僅 The Guardian 單一轉述，未見官方證實
 - ❓ **待查證**（標 2026-12-09｜查 National Security Agency、cyber safeguards｜複 2026-12-23）｜**NSA 限制動向與審核流程細節**：The Guardian 稱 NSA 據傳考慮限制 AI 協助密碼學研究，具體內容未見官方證實；Usage Policy 違規審核流程與申訴管道均未見報導
 

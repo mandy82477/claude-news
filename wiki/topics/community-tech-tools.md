@@ -7,18 +7,18 @@ last_updated: "2026-12-05"
 last_news_update: "2026-12-04"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 6
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 5
+days_since_news_subtree: 6
 inbound_links: 58
 attribution_count: 21
 attribution_last: "2026-11-19"
 top_source: "github"
 pending_count: 1
-pending_overdue: 0
-pending_next_review: "2026-12-10"
+pending_overdue: 1
+pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"

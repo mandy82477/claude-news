@@ -3,17 +3,17 @@ page: "topics/ai-talent-flow"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-03"
-last_news_update: "2026-12-03"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "ongoing"
-days_since_news: 6
+days_since_news: 0
 parent: null
 children: "['topics/ai-talent-flow-archive']"
 page_role: "hub"
-days_since_news_subtree: 6
+days_since_news_subtree: 0
 inbound_links: 23
-attribution_count: 33
-attribution_last: "2026-12-03"
+attribution_count: 34
+attribution_last: "2026-12-10"
 top_source: "topic-watch"
 pending_count: 2
 pending_overdue: 0
@@ -30,15 +30,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-06-21
-**最後更新：** 2026-12-03
-**最後新聞更新：** 2026-12-03
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 
-> **最新動態**（2026-12-03）
-> Discovery Loop（Jeff Dean 等前 Google AI 研究員創辦）完成 12 億美元種子輪募資，驗證出走團隊的市場信心（Yahoo Finance）。
+> **最新動態**（2026-12-10）
+> Curium（Princeton、Sierra 與 DeepMind 校友創辦）脫離隱身模式、募得 900 萬美元種子輪，延續人才出走創業潮型態（Analytics India Magazine）。
 
 ## 摘要
 
-**12 月現況：** Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。
+**12 月現況：** Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。Curium（Princeton、Sierra 與 DeepMind 校友創辦）12-10 脫離隱身模式、募得 900 萬美元種子輪，延續人才出走創業潮型態（Analytics India Magazine）。
 
 **11 月現況：** Google DeepMind 策略長 Jasjeet Sekhon 離職並加入 Anthropic，新職位未載（The Information）。本月早些時候 Claude Code 產品負責人 Cat Wu 11-04 卸任並轉往 OpenAI，接任者尚無報導；同期 Addy Osmani 加入 Anthropic 但非接任者，細節見「時序」。
 
@@ -60,6 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **Vesoma**（慕尼黑人形機器人新創，非 Anthropic 生態） | 人才承接方 | 60 人團隊由前 DeepMind AI 主管領軍，走出隱身模式（09-24，Dealroom；只有標題，內文未取得，可信度低）| ℹ️ 人形機器人賽道人才強化；主管姓名、具體職稱與離職時間均未見報導 |
 | **AMD**（非 Google／Anthropic／OpenAI 生態） | 人才與技術承接方 | 以約 82 億美元收購 [[entities/fei-fei-li\|Fei-Fei Li]] 創立的 World Labs，Fei-Fei Li 出任 AMD 首席科學家（09-29）| ℹ️ 空間智慧／世界模型技術與頂尖學界人才同步併入 AMD；與既有 Google／Anthropic／OpenAI 人才戰無直接關聯，交易細節與整合規劃未見報導 |
 | **Discovery Loop**（Jeff Dean 等前 Google AI 研究員創辦，非 Google／Anthropic 生態） | 人才承接方 | 完成 12 億美元種子輪募資（Yahoo Finance，12-02），延續 08-05／08-06 創辦記錄 | ℹ️ 種子輪規模罕見龐大，驗證出走團隊的市場信心；具體投資人與估值未見報導 |
+| **Curium**（Princeton、Sierra 與 DeepMind 校友創辦，非 Google／Anthropic 生態） | 人才承接方 | 脫離隱身模式，募得 900 萬美元種子輪（Analytics India Magazine，12-10），報導僅標題層級 | ℹ️ 延續人才出走創業潮型態；DeepMind 校友占一席，具體人物與股權未見報導 |
 
 **對各公司的影響細節**
 - **Google DeepMind**：兩週內連失 Jumper（科學/生物）、Adler（AI 編碼）、Pritzel（訓練）、額外 2 位資深研究員（6/28），另有一名研究員轉投 OpenAI；市值蒸發約 $2,700 億美元（dev.to 口徑，CNBC 另記當日 $2,000 億）；Gemini 3.5 Pro 延期至七月（延期屬實，歸因於人才出走則為推論）；被迫重組 AI 編碼突擊隊
@@ -87,6 +88,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-10
+- **Curium（Princeton、Sierra 與 DeepMind 校友創辦）脫離隱身模式，募得 900 萬美元種子輪**：Analytics India Magazine 報導僅標題層級，具體投資人、各校友角色與估值未見報導（Google News/Analytics India Magazine）。
 
 #### 2026-12-02
 - **Discovery Loop（Jeff Dean 等前 Google AI 研究員創辦）完成 12 億美元種子輪募資**：Yahoo Finance 兩篇報導同一事件，投資人與估值未見報導；延續 08-05／08-06 創辦記錄（Google News/Yahoo Finance）。

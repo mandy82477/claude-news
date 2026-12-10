@@ -4,8 +4,8 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "active"
 days_since_news: 0
 parent: null
@@ -13,8 +13,8 @@ children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pr
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 206
-attribution_count: 185
-attribution_last: "2026-12-08"
+attribution_count: 186
+attribution_last: "2026-12-10"
 top_source: "google-news"
 pending_count: 4
 pending_overdue: 0
@@ -32,11 +32,12 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-09）
+> **最新計費政策異動**（2026-12-10）
+> - **Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：內含於 Pro、Max、Ultra、Team 方案，用量算進既有方案上限、無獨立計費，詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 > - **Team 方案 Max 20x 等級提案持續延燒**：GitHub Issue #47509 累積至 212 👍、79 則留言，官方未回應，詳見 [[entities/pricing-history#最近三個月變了什麼]]
 > - **usage credits 12 個月到期新規自 2026-12-07 起生效**：當日前買的不受影響，TechRepublic 今日跟進報導既有官方規則，本文見 [[entities/pricing#當前生效的計費規則]]
 > - Claude Code 疑似隱藏實驗模式可讓用量上限撐約 1.4 倍，官方未確認（XDA，待查證，見 [[entities/pricing#還沒確定的計費變動]]）
@@ -77,6 +78,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 ### 方案細節
 
+- **Plans & Pricing 頁新增「Claude Duet」段落（private beta，邀請制，2026-12-10）**：內含於 Pro、Max、Ultra、Team 方案，與其他 Claude 用量共用同一份方案上限，無獨立配額或額外計費（[claude.com/pricing](https://claude.com/pricing)，diff 偵測）
 - **定價頁文案重新列出既有規則（2026-11-23）**：Pro 條列寫明「Fable 以用量額度支付」、Max 寫明「Fable 內含（至多半週額度）」與「每月 $100 API 額度」；與本頁表格數字一致，屬文案重新確認、非新規則（[claude.com/pricing](https://claude.com/pricing)）
 - **Plans & Pricing 頁新增 Extensions「Claude in Chrome」段落（2026-10-21 diff，同日查證）**：僅「Claude for Chrome」改名，方案可用範圍（Pro 以上）與定價不變
 - **同次 diff：「Models Mythos」改名「Mythos (including Fable)」、新增 Managed Agents 連結**：均為命名／導覽調整，Managed Agents 費率仍是既載 $0.08／session-hour，非新費率

@@ -4,8 +4,8 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "active"
 days_since_news: 0
 parent: "entities/pricing"
@@ -13,8 +13,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 6
-attribution_count: 12
-attribution_last: "2026-12-09"
+attribution_count: 13
+attribution_last: "2026-12-10"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
@@ -33,10 +33,11 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 
-> **最新動態**（2026-12-09）
+> **最新動態**（2026-12-10）
+> - **Plans & Pricing 頁新增「Claude Duet」段落（private beta，邀請制）**：內含於 Pro、Max、Ultra、Team 方案，用量算進既有方案上限、無獨立計費
 > - **GitHub Issue #47509（Team 方案高階席位提案）互動量升至 212 👍、79 留言**，延續 10-31 的 195／70，官方回應與時程仍未見
 
 ---
@@ -45,6 +46,7 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 
 官方已確認、會改到帳單的，新的在上；每條的現行規則住母頁，這裡只記什麼時候變。⚠️＝不必你操作就會改到帳單。
 
+- **12-10｜Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：無獨立計費，用量算進既有方案上限——Pro、Max、Ultra、Team 名下使用都吃同一份既有額度，非額外配額。見 [[entities/pricing#我的方案現在有什麼]]
 - **11-23｜Claude Ship 的 Code Review、PR Steward、Approvals 按 token 從組織 usage credits 扣** ⚠️：不含在 Team／Enterprise 方案用量內，Approvals observe 模式也計費，PR Steward 未設上限前無自己的花費上限。見 [[entities/pricing#當前生效的計費規則]]
 - **11-11｜usage credits 說明頁再改版：購買一律不可退款（含取消訂閱或刪除帳戶）**；官方頁字數 10,373→10,786，「Monthly API credits for Max, Ultra, and Team plans」段落被移除。見 [[entities/pricing#當前生效的計費規則]]
 - **11-10｜Plans & Pricing 頁新增 Claude Data／Sheets／Whiteboards（beta）段落、移除 Dashboards（beta）段落**：官方頁字數 23,768→23,984；歸屬方案與是否另計費未載，見 [[entities/pricing#我的方案現在有什麼]]
@@ -68,6 +70,13 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 ---
 
 ## 定價與促銷（模型定價、方案設計）
+
+#### 2026-12-10：Plans & Pricing 頁新增「Claude Duet」段落——private beta，邀請制，無獨立計費
+
+- **Official Docs 異動（diff 偵測）**：[claude.com/pricing](https://claude.com/pricing) 字數 24,208→24,764，新增 9 段：Claude Duet private beta 說明、用量限制段、FAQ 等，細節見下「確認事實」。
+- **確認事實**：Claude Duet 內含於 Pro、Max、Ultra、Team 方案，與既有 Claude 用量共用同一份方案上限，無獨立配額或額外計費；開放方式為私測邀請制（on request），非公開自助申請。
+- **未載**：Claude Duet 本身是什麼功能（產品面見 [[entities/claude-duet]]）、邀請標準、private beta 期限。
+- 完整規則見 [[entities/pricing#方案細節]]。
 
 #### 2026-11-30：Plans & Pricing 頁新增 Google Workspace（beta）段落、Enterprise 座位說明改寫；API 定價頁新增 11 段
 

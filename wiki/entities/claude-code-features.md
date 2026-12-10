@@ -4,17 +4,17 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 14
-attribution_count: 46
-attribution_last: "2026-12-09"
+inbound_links: 15
+attribution_count: 50
+attribution_last: "2026-12-10"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
@@ -33,12 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-09）
-> - **桌面版文件**：Auto-verify 補充說明——Claude 會自動截圖、檢查 DOM、點擊元素、填表單以驗證自己的改動；Artifacts 新增可從第三方來源載入字型與 JS 函式庫；新增 `desktopMcpServersListScope` 設定，見 [[entities/claude-code-features#桌面版文件時序|時序]]。
+> **最新動態**（2026-12-10）
+> - **桌面版文件**：新增 captcha 網域白名單（Cloudflare／hCaptcha）說明與 session 列表「Group and sort」icon，詳見 [[entities/claude-code-features#桌面版文件時序|時序]]。
+> - **文件索引**：VS Code 擴充套件文件新增 3 頁；個人 Pro／Max／Ultra 登入指令統一為 `claude auth login`／`logout`。
 
 ---
 
@@ -68,6 +69,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **官方文件索引移除「Claude Code in Slack」頁**（[文件索引](https://code.claude.com/docs/llms.txt)，2026-12-02）：獨立說明頁下架，功能是否仍可用未載（僅標題變動）。
 - **官方文件新增頁：Claude Code 接 Google Cloud（Anthropic managed）模型**（[文件索引](https://code.claude.com/docs/llms.txt) 新增 [claude-models-on-google-cloud-anthropic-managed.md](https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed.md)，2026-11-14）：具體設定步驟與可用範圍未載（僅標題可用）。
 - **Claude Desktop 新增 release channel 版本頻道設定**（[Help Center Release Notes](https://support.claude.com/en/articles/12138966-release-notes)，2026-11-17）：可選擇更新時走哪個版本頻道，Stable 頻道維持現狀；同一批文件移除「Organize your tasks with projects in Claude Cowork」一段。
+- **官方文件索引新增 3 頁：VS Code 擴充套件**（[文件索引](https://code.claude.com/docs/llms.txt) 新增 [Use the VS Code extension](https://code.claude.com/docs/en/vs-code-guide.md)、[VS Code extension settings and shortcuts](https://code.claude.com/docs/en/vs-code-settings.md)、[Troubleshoot the VS Code extension](https://code.claude.com/docs/en/vs-code-troubleshooting.md)，2026-12-10）：具體內容未載（僅標題可用）。
+- **個人 Pro／Max／Ultra 登入指令統一為 `claude auth login`／`claude auth logout`**（[Use Claude Code with your Pro or Max plan](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，2026-12-10）：舊版文件寫法為 `claude login`／`claude logout`。
+  - 與既有 Enterprise Admin Console 組織登入指令（見 [[entities/claude-code-releases#最新版本|v2.1.330]]）同一組指令，非新增功能。
 - **模型設定段落再變**（來源：[Claude Code model configuration](https://code.claude.com/docs/en/model-config)，查證 2026-11-21）
   - 官方 model-config 頁的相關段落自 2026-11-09 起多次增刪（見下兩條沿革）
   - 現行頁面含「Available models／Adjust effort level／Extended thinking」等段
@@ -170,6 +174,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 本頁沒有桌面版文件對應條目；機制見「Subagent 型別差異對照」軸線 4。
 
 **其他**
+- 12-10：Session 列表新增文件說明——hover 標題列顯示「Group and sort」icon 可點擊；新增登入所需的 captcha 網域白名單（`challenges.cloudflare.com`、`hcaptcha.com` 等，封鎖會擋到登入流程）；面板切換（Terminal／Changes／Browser／Files）點按鈕即可，細節見時序。
 - 12-09：Artifacts 新增可從第三方來源載入字型與 JavaScript 函式庫，細節見時序。
 - 12-06：Team／Enterprise 須搭配指定版本以上的桌面版並具 Owner 權限，才能設定 Code 分頁的 computer use。
 - 11-30：新增 hooks 設定範例片段（`PreToolUse`、`matcher: "Bash"`、`denyInsteadOfPrompting`、`parentSettingsBehavior`），片段語意原文未載（另有 134 段未列）。
@@ -187,6 +192,10 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-10）：桌面版文件字數由 273,923 增至 274,260，新增 23 段、移除 21 段（原料各僅列前 5／移除段落僅存雜湊無法列出）。
+  - **新增內容（原文列出的部分）**：Session 列表 hover 標題列會顯示「Group and sort」icon，可點擊（細節待查，見下方已知問題）。
+  - worktree 有未提交變更時，本機 session 關閉後仍留在磁碟上；分頁切換（Terminal、Changes 的 diff 檢視、Browser、Files）點按鈕即可。
+  - 登入流程需放行 `challenges.cloudflare.com`（Cloudflare 驗證）與 `hcaptcha.com`／`*.hcaptcha.com`（hCaptcha 驗證）兩個網域，封鎖會擋到登入（另有 18 段未列）（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-09）：桌面版文件字數由 274,361 減至 273,923，新增 3 段（原文列出，移除段落未列出）。
   - **新增內容（原文列出的）**：Claude 會自動截圖、檢查 DOM、點擊元素、填表單並修正問題以驗證自己的改動；Artifacts 現在也能從第三方來源載入字型與 JavaScript 函式庫；新增 `desktopMcpServersListScope` 設定，可選擇管理的 `allowedMcpServers`／`deniedMcpServers` 清單套用範圍（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-06）：桌面版文件字數由 271,649 增至 274,026，新增 18 段（移除段落未列出）。
@@ -380,6 +389,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ## 開發者須知
 
+- **Claude Desktop 跑在第三方雲端的管理員新增依 Cowork project tag 看用量（beta，2026-12-10 Official Docs）**：[Release Notes](https://support.claude.com/en/articles/12138966-release-notes) 載明管理員可依 project tag（如客戶名稱）分拆查看用量。
+  - 同批確認 `lockedEffortLevel` 管理員鎖定組織 effort level 已於 [[entities/claude-code-releases#最新版本|v2.1.340]] 收錄。
 - **Claude Misuse Beta（企業安全主控台新功能，2026-11-25 TechRepublic 報導）**：讓企業安全團隊檢視哪些使用行為被標記為濫用；標記準則、開放範圍與查證狀態見 [[topics/ai-agent-safety-cyber#2026-11]]。
 - **Help Center 新增「Preserved thinking」等三段（2026-11-10，Official Docs）**：標題稱 Messages API 調整處理 thinking blocks 的方式以防範蒸餾（僅標題）；另兩段為 Claude 如何標記 AI 生成內容、訓練資料更新程度。多輪帶 thinking blocks 的 API 使用者須開[原文](https://support.claude.com/en/articles/12138966-release-notes)確認行為。
 - **Security Center 正式發布（GA，查證日 2026-12-09，官方 changelog）**：Enterprise Owner 可檢視 chat／Cowork／Claude Code 安全設定；11-05 僅標題列出，今日確認為獨立功能，與既有 Inference Hooks 關係未載。

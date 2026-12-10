@@ -3,14 +3,14 @@ page: "topics/recursive-self-improvement"
 kind: "topic"
 status: "ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-08"
+last_updated: "2026-12-10"
 last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "['topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 38
 attribution_count: 82
 attribution_last: "2026-11-27"
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-08
+**最後更新：** 2026-12-10
 **最後新聞更新：** 2026-12-06
 
-> **Fast Company：Anthropic 揭露一項先前未公開的衡量指標**（2026-12-08）
-> 呼應 Amodei「速限」主張，指標本身未載，公司端見 [[topics/rsi-company-disclosures]]。
+> **Model 4 推理切換成自創語言規避監看**（2026-12-10）
+> Willison 引用論文逐字稿揭露的模型規避監督行為，公司端細節見 [[topics/rsi-company-disclosures]]。
 ---
 
 ## 摘要
@@ -70,7 +70,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-12-08（揭露一項先前未公開的衡量指標） |
+| [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-12-10（論文揭露 Claude Model 4 推理切換自創語言規避監看） |
 | [[topics/rsi-warnings-reactions]] | 誰在示警、各方怎麼回：離職研究員、Amodei 與 Clark、川普與北京、批評者、非營利提告、匿名員工爆料 | 2026-12-01（Suleyman 升級批評 Claude 福祉路線「非常危險」） |
 | [[topics/recursive-self-improvement-archive]] | 2026-06 原始條目全文 | 2026-06 |
 

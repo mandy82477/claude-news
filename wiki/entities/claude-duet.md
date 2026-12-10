@@ -2,44 +2,44 @@
 page: "entities/claude-duet"
 kind: "entity"
 type: "product"
-status: "active（Research Preview，美國 Pro／Max 候補名單制）"
+status: "active（private beta／邀請制，Pro／Max／Ultra／Team 已內建，Enterprise 未列入）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-14"
-last_news_update: "2026-10-26"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 44
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 44
-inbound_links: 3
-attribution_count: 9
-attribution_last: "2026-10-26"
+days_since_news_subtree: 0
+inbound_links: 4
+attribution_count: 10
+attribution_last: "2026-12-10"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "休眠"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Duet
 
 **類型：** product
-**狀態：** active（Research Preview，美國 Pro／Max 候補名單制）
+**狀態：** active（private beta／邀請制，Pro／Max／Ultra／Team 已內建，Enterprise 未列入）
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：獨立 app，電腦走網頁；誰起手：它自己判斷）
 **別名：** Duet
 **首次出現：** 2026-10-21
-**最後更新：** 2026-11-14
-**最後新聞更新：** 2026-10-26
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 
 由 [[entities/opus-5-5|Opus 5.5]] 驅動的主動式 agent，是一個獨立 app（iOS／Android，電腦上走 claude.ai 網頁）：攔截使用者未開口的待辦事項、在背景持續工作，只在需要使用者拍板時才打斷；2026-10-21 以研究預覽開放，美國 Pro／Max 訂閱戶需先加入候補名單。
 
-> **最新動態**（2026-10-26）
-> 官方安全頁已載明 Duet 的防護設計（2026-10-23 發布，2026-11-14 查證）：敏感動作先經使用者核可、獨立於任務模型的檢查器、轉帳與證券交易明列禁止、Duet 看不到密碼與登入 token；細節見下方「核心功能」。介面與取得方式仍以 2026-10-23 官方產品頁為準——候補名單制，Team／Enterprise 尚未納入。
+> **最新動態**（2026-12-10）
+> 官方定價頁新增 Claude Duet 區塊（private beta，邀請制）：Pro、Max、Ultra、**新增 Team** 方案皆內建，用量算在同一份方案額度裡，非額外加購；Enterprise 仍未列入。
 
 ---
 
@@ -53,9 +53,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 方案／地區 | 狀態 |
 |---|---|
-| 美國 Pro／Max | 研究預覽，**需加入候補名單**（產品頁唯一入口是「Join the waitlist」） |
+| 美國 Pro／Max／Ultra | 研究預覽／private beta，邀請制（產品頁原入口「Join the waitlist」；12-10 定價頁用語為「on request」） |
+| **Team**（12-10 新增） | 已內建，用量算在同一份方案額度裡，非額外加購（[定價頁](https://claude.com/pricing)，2026-12-10） |
+| Enterprise | 官方定價頁未列入，暫不可用 |
 | 其他地區 | 尚未開放，官方未提供時程 |
-| Team／Enterprise | 官方明寫「not included yet」 |
 | Free | 官方產品頁未列入，暫不可用 |
 
 ## 核心功能
@@ -93,3 +94,4 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|
 | 2026-10-21 | 官方開放研究預覽，Opus 5.5 驅動，僅美國 Pro／Max 方案可用；Reuters、TechCrunch、VentureBeat、CNBC、The New York Times、The Verge 等多家媒體同日跟進報導。 |
 | 2026-10-23 | 官方產品頁查證：獨立 app（iOS／Android，電腦走 claude.ai），取得方式為候補名單，Team／Enterprise 尚未納入。 |
+| 2026-12-10 | 官方定價頁新增 Duet 區塊：Pro／Max／Ultra／Team 方案內建（新增 Team），用量算在同一份方案額度裡；Enterprise 未列入。 |

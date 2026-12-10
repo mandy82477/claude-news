@@ -3,14 +3,14 @@ page: "topics/anthropic-product-matrix"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-02"
-last_news_update: "2026-12-02"
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
 status_main: "ongoing"
-days_since_news: 7
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 7
+days_since_news_subtree: 0
 inbound_links: 3
 attribution_count: 46
 attribution_last: "2026-12-02"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **別名：** product matrix, 產品對照, product × feature
 **開始日期：** 2026-10-23
-**最後更新：** 2026-12-02
-**最後新聞更新：** 2026-12-02
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 
-> **最新動態**（2026-12-02）
-> Claude app 新增 Apple Watch 入口，可直接用語音在手錶上提問與對話（12-01，TechCrunch／MacRumors 等≥2家媒體報導，Help Center release notes 同步新增說明段），詳見 [[topics/anthropic-product-matrix#產品]]。
+> **最新動態**（2026-12-10）
+> 官方定價頁新增 Claude Duet 納入 **Team** 方案（原僅 Pro／Max／Ultra 候補名單），用量算在同一份方案額度裡；Enterprise 仍未列入，詳見 [[topics/anthropic-product-matrix#產品]]。
 
 ---
 
@@ -44,6 +44,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 2026-10-23 依官方產品頁、說明中心與 Claude Code 文件逐格查證，建立這張對照表。官方導覽列把 Claude、Claude Code、Cowork、Duet、Tag 並列為產品，Cowork 卻已併入聊天介面，Claude Platform 又放在開發者選單，所以「哪個產品能用哪個功能」很難從官網一眼看出。這頁把它攤成一張表：欄是產品，列是功能，產品專屬功能與專用版另列。
 
 最需要知道的三件事：Claude app 欄 15 項全部有官方寫明的狀態；Tag 與 Duet 有不少格只寫得出「用詞籠統」；Claude Platform 有一半功能官方文件完全沒提。
+
+%% 2026-12-10：Duet 方案欄已更新主表（「產品」節）與產品段，但下方「對照表」逐功能列的 Duet 註腳（約 10 列，涵蓋 memory、connectors、computer use 等）仍寫「美國 Pro／Max（候補名單）」，尚未套用 Team 已內建一事；下次 /wiki-lint 全表核對時一併更新。 %%
 
 ## 官方自己的分法
 
@@ -70,10 +72,10 @@ claude.com 導覽列 Product 選單，2026-10-23 查證。
 | Claude Code | 終端機、IDE、桌面、網頁 | 你每句下令 | 互動寫程式為主；/goal 與雲端排程任務可讓它自己跑完 | [[entities/claude-code]] |
 | Claude Tag | Slack 裡 @Claude | 你每句下令 | 公開 beta；在 Slack 頻道被 @ 就開工，也能設排程與監看 | [[entities/claude-tag]] |
 | Claude Platform | API、SDK、Console | 你的程式呼叫 | 開發者用 API 把 Claude 接進自己的產品，另計費 | [[entities/managed-agents]] |
-| Claude Duet | 獨立 app；電腦走網頁 | 它自己判斷 | 研究預覽、候補名單；主動攔待辦、每早簡報，發訊息前先問 | [[entities/claude-duet]] |
+| Claude Duet | 獨立 app；電腦走網頁 | 它自己判斷 | private beta／候補名單，Pro／Max／Ultra／Team 已含（12-10 新增 Team）；主動攔待辦、每早簡報，發訊息前先問 | [[entities/claude-duet]] |
 
 - **Claude app 的 Cowork**：官方導覽列仍單列 Cowork，但說明中心寫「Claude Cowork is now just Claude」，新介面沒有模式切換，任務在同一個對話裡交出去（[來源](https://support.claude.com/en/articles/15520349)）。
-- **Claude Duet**：iOS／Android 獨立 app，電腦走 claude.ai 網頁；美國 Pro／Max 候補名單制，Team／Enterprise 尚未開放（[來源](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)）。
+- **Claude Duet**：iOS／Android 獨立 app，電腦走 claude.ai 網頁；美國 Pro／Max／Ultra 候補名單制，**Team 已內建**（12-10 [定價頁](https://claude.com/pricing) 新增，用量算在同一份方案額度裡），Enterprise 尚未列入（[產品頁來源](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)）。
 - **Claude app × Apple Watch**：12-01 起可直接用語音在 Apple Watch 上提問與對話，不必先拿出手機；方案與功能範圍未載（僅標題可用，[Help Center](https://support.claude.com/en/articles/12138966-release-notes)）。
 
 ## 對照表

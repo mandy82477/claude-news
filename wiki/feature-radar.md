@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-09
+**最後更新：** 2026-12-10
+
+> **本日熱度更新**（2026-12-10）
+> 新增 3 條：Claude Explore 團隊與公開 Artifacts 分享頁（Beta，🔥🔥🔥、⚡ 有條件推薦）、Claude Code v2.1.341 customHeadersHelper（正式發布，🔥、⏳ 觀望）、Claude Desktop 依 Cowork project tag 查用量（Beta，🔥、⏳ 觀望）。
 
 > **本日熱度更新**（2026-12-09）
 > 新增 2 條：Security Center 正式發布（GA，🔥、⏳ 觀望）、Claude Code v2.1.340（self-hosted runner 帳單變更＋多項設定，🔥🔥、⚡ 有條件推薦）。
@@ -36,6 +39,9 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Desktop 依 Cowork project tag 查用量**（beta，限第三方雲端部署的管理員） | 2026-12-10 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude Explore**（同事／公開分享的 artifacts 瀏覽與複製頁，Team／Enterprise 有專屬頁；Enterprise 預設關閉，EU／UK 不開放公開頁） | 2026-12-09 | 🔥🔥🔥 | ⚡ 有條件推薦 | Beta（Web／Desktop） |
+| **Claude Code v2.1.341**（customHeadersHelper 自訂 HTTP header 設定＋auto mode session 啟動修復） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Security Center**（Enterprise Owner 檢視 chat／Cowork／Claude Code 安全設定） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.340**（self-hosted runner 帳單變更＋lockedEffortLevel＋Code Mode 逾時延長，headless/排程跑 mv 需補允許規則） | 2026-12-08 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude mcp add --web`**（終端機新增遠端 MCP 連接器，僅付費方案；v2.1.335） | 2026-12-03 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -261,6 +267,54 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Desktop 依 Cowork project tag 查看用量（beta）
+**發布：** 2026-12-10（Help Center release notes） | **狀態：** Beta
+
+**是什麼：** 在第三方雲端跑 Claude Desktop 的管理員，現在可依 Cowork project tag（如客戶名稱）分拆查看用量，屬 beta。
+
+**為何熱：** 官方 Help Center release notes 單一來源，暫無社群討論（互動 0）。
+
+**現在要試嗎：** 在第三方雲端部署 Desktop、需要依專案／客戶拆分用量的企業管理員可留意；一般使用者不受影響。
+
+**快速上手：** 官方 release notes 僅標題可用，具體查看路徑未載，待後續查證補齊。
+
+**注意事項：** 僅適用在第三方雲端跑的 Claude Desktop；一般（非第三方雲端）部署是否同步提供未載。
+
+---
+
+### Claude Explore：團隊與公開的 Artifacts 分享頁
+**發布：** 2026-12-09（官方公告） | **狀態：** Beta（Web／Desktop）
+
+**是什麼：** 新增 Explore 頁面，同事做的 Claude artifact 可直接瀏覽、使用或複製來改，不必從零開始；Team／Enterprise 方案有自己的 Explore 頁，任何人也能看公開頁。
+
+**為何熱：** Hacker News 155 分；TechCrunch、9to5Mac 同日跟進報導。
+
+**現在要試嗎：** 常靠同事分享的 artifact 加速開發的 Team／Enterprise 使用者可現在就逛逛公開頁試用；Enterprise 預設關閉，須 Owner 開啟；公開頁不對歐盟與英國開放。
+
+**快速上手：**
+```
+Claude 網頁或桌面版 → Explore 頁 → 瀏覽團隊或公開分享的 artifact → 使用或「製作我的版本」
+```
+
+**注意事項：** Enterprise 方案此功能預設關閉；公開頁不對歐盟與英國使用者開放；官方原文未附團隊 Explore 頁與公開頁權限範圍的完整細節。詳見 [[entities/claude-explore]]。
+
+---
+
+### Claude Code v2.1.341：customHeadersHelper gateway 自訂 HTTP header
+**發布：** 2026-12-09（v2.1.341） | **狀態：** 正式發布
+
+**是什麼：** 新增 `customHeadersHelper` 設定，讓需要短期權杖的 gateway 可用一個指令為模型請求加上自訂 HTTP header；同版修復 auto mode 下 session 啟動的一個問題。
+
+**為何熱：** 官方 GitHub Release 單一來源，暫無社群討論（互動 0）。
+
+**現在要試嗎：** 自架 LLM gateway、需要用短期權杖簽章請求的管理員可以現在設定；一般使用者不受影響。
+
+**快速上手：** 在設定中註冊 customHeadersHelper 指令，為每次模型請求動態產生自訂 HTTP header（如短期權杖）（官方 release notes 未附具體設定語法，僅能給出概念性用法，待官方文件補齊）
+
+**注意事項：** 官方 release notes 原文截斷，具體設定鍵名與可用 header 範圍未載；auto mode session 啟動修復細節未附；完整版本細節見 [[entities/claude-code-releases]]。
+
+---
 
 ### Security Center 正式發布（GA）
 **發布：** 2026-12-09（官方 changelog 確認） | **狀態：** 正式發布

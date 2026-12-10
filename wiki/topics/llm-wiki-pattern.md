@@ -1,40 +1,40 @@
 ---
 page: "topics/llm-wiki-pattern"
 kind: "topic"
-status: "monitoring（2026-09-25 後日報無新的 LLM wiki 實作或設計討論，轉低頻觀察；有新實作入日報即回升 ongoing）"
+status: "ongoing（2026-12-10 日報出現第九種公開實作，回升 ongoing）"
 domain: "🌐 社群"
-last_updated: "2026-10-31"
-last_news_update: "2026-09-25"
-status_main: "monitoring"
-days_since_news: 75
+last_updated: "2026-12-10"
+last_news_update: "2026-12-10"
+status_main: "ongoing"
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 75
+days_since_news_subtree: 0
 inbound_links: 6
-attribution_count: 8
-attribution_last: "2026-09-25"
+attribution_count: 9
+attribution_last: "2026-12-10"
 top_source: "user-query"
 pending_count: 0
 pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "休眠"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Karpathy 式 LLM wiki 模式
 
-**狀態：** monitoring（2026-09-25 後日報無新的 LLM wiki 實作或設計討論，轉低頻觀察；有新實作入日報即回升 ongoing）
+**狀態：** ongoing（2026-12-10 日報出現第九種公開實作，回升 ongoing）
 **領域：** 🌐 社群
 **別名：** LLM Wiki, Karpathy wiki
 **開始日期：** 2026-09-12
-**最後更新：** 2026-10-31
-**最後新聞更新：** 2026-09-25
+**最後更新：** 2026-12-10
+**最後新聞更新：** 2026-12-10
 **蒐集邊界：** 本頁的事實來自逐筆查證過的一手來源，加上 [[topics/skill-interest-watch]]「LLM 知識庫／文件策展／知識傳承」類的每日 GitHub 星數快照；不談 Claude 的 LLM wiki 專案，若既沒進那份榜、也沒被社群討論引用，本頁就會漏掉。
 
-> **最新動態**（2026-09-25）
-> 第八種路線 Tencent/WeKnora（29.9k 星，這一類最大）走反方向：wiki 由文件庫自動生成、是向量 RAG 的副產品，不是 agent 寫入時合成；與 Claude 只靠內建 MCP Server 相接。
+> **最新動態**（2026-12-10）
+> 第九種路線 Folio（122 星，MIT）：即時多人協作的 Git-based 團隊 wiki，人與 agent（含 Claude Code）透過 MCP 共編同一份 Markdown；寫入／查詢／整理三動作都有（agent 可建頁、搬頁、找孤兒頁與未解連結），但原始資料／schema 兩層未見文件明載。
 
 ---
 
@@ -76,6 +76,10 @@ Karpathy 於 2026-04 提出的三層 wiki 模式，五個月內長出至少八�
 - **Tencent/WeKnora**（企業知識平台，29.9k 星／4.0k fork，2025-07 建，README 稱 MIT；2026-09-25 查證）：同一批文件同時餵三種用法——帶引用的 RAG 問答、多步推理 agent、**自動生成的 wiki**（[GitHub](https://github.com/Tencent/WeKnora)）。
   - wiki 層從文件抽出人物、產品、概念成頁並附來源引用，按目錄組織；支援瀏覽器內編輯、版本 diff 與回滾。進料靠 Feishu／Confluence／GitLab／Notion／RSS 自動同步，不是人工投遞。
   - 與前七者的差別：wiki 是檢索系統的副產品——向量檢索是主路徑，wiki 只是同一份索引的另一種瀏覽面；Karpathy 模式反過來，寫入時合成、查詢不重推。與 Claude 的接點只有內建 MCP Server 可把知識庫發給 Claude 等 MCP 客戶端。本庫規模榜 09-25 起才撈得到它，見 [[topics/skill-interest-watch]]。
+
+- **Folio**（開源工具，122 星／MIT；2026-12-10 查證，Hacker News Show HN）：每頁、每個表格與白板都是 Git repo 裡的檔案，人與 coding agent（含 Claude Code）可透過 MCP 伺服器即時共編同一份 Markdown（[GitHub](https://github.com/evergreen-it-dev/folio)）。
+  - 三個動作都有對應：寫入（agent 經 MCP 建頁、編輯、更新表格，內建 Ask／Agent 兩種模式）、查詢（搜尋、問答、唯讀 Ask 模式）、整理（搬頁、改標籤、找孤兒頁與未解連結）；頁面格式靠 `.agent` 資料夾與 `_templates`，近似本頁 schema 層但官方未明確命名三層架構。
+  - 與前八者的差別：定位是「多人即時協作」而非單人或單 agent 維護，且可讀既有 Obsidian vault，兼作多人版 Obsidian；原始資料層是否不可改、矛盾並陳機制官方未附細節，待後續觀察。
 
 這一類現在誰大、誰在漲，本頁不抄榜——見 [[topics/skill-interest-watch]] 的「LLM 知識庫／文件策展／知識傳承」類每日快照。
 
@@ -123,8 +127,13 @@ Karpathy 於 2026-04 提出的三層 wiki 模式，五個月內長出至少八�
 - [Karpathy LLM wiki 六個月實錄](https://www.openaitoolshub.org/en/blog/karpathy-llm-wiki)——Jim Liu 的量測與四個失敗（2026-09-12 查證）
 - [AlmanacCode/codealmanac](https://github.com/AlmanacCode/codealmanac/)——增量寫入與 `garden` 指令（2026-09-12 查證）
 - [nex-crm/wuphf](https://github.com/nex-crm/wuphf)——多 agent 共腦的出處 metadata（2026-09-12 查證）
+- [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio)——即時多人協作的 Git-based wiki，MCP 給 agent 共編（2026-12-10 查證）
 
 ## 時序
+
+### 2026-12-10
+
+- 補第九種路線 Folio（今日日報的 Show HN 貼文，查證其 GitHub README）：即時多人協作的 Git-based 團隊 wiki，人與 coding agent 透過 MCP 共編同一份 Markdown，122 星、MIT；寫入／查詢／整理三動作皆有對應，但原始資料不可改與 schema 層官方未明載。狀態由 monitoring 回升 ongoing。
 
 ### 2026-09-25
 
