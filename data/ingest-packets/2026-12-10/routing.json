@@ -36,9 +36,11 @@
     "summary_override": ""
   },
   "https://platform.claude.com/docs/en/about-claude/pricing": {
-    "categories": [],
-    "reason": "官方文件新增與移除的文字完全相同，純格式調整，無實質變動",
-    "note": "",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "分類回退自[]（原判排除）：全文淨變化 +156 字遠超過截斷片段本身長度，代表截斷點後還有未呈現的新內容；且該段談 runtime 按毫秒計費、閒置不計費的機制，屬計費政策，應歸商業，由分類複核記者查出",
     "summary_override": ""
   },
   "https://claude.com/pricing": {
