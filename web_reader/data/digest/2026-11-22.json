@@ -394,11 +394,6 @@
       "pageType": "entity"
     },
     {
-      "id": "mythos",
-      "name": "Claude Mythos",
-      "pageType": "entity"
-    },
-    {
       "id": "ai-eval-boundary-incidents",
       "name": "AI 評測越界事件",
       "pageType": "topic"

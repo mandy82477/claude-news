@@ -480,11 +480,6 @@
       "pageType": "entity"
     },
     {
-      "id": "dario-amodei",
-      "name": "Dario Amodei",
-      "pageType": "entity"
-    },
-    {
       "id": "coding-workflow-guide",
       "name": "程式開發實戰手冊",
       "pageType": "topic"
@@ -512,11 +507,6 @@
     {
       "id": "model-comparison",
       "name": "Claude 模型選型對照",
-      "pageType": "topic"
-    },
-    {
-      "id": "rsi-company-disclosures",
-      "name": "Anthropic 的遞歸自我改進自我揭露與量測",
       "pageType": "topic"
     }
   ],
