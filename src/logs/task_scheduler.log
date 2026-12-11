@@ -1947,3 +1947,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週四 2026/12/10 23:30:25.00] 測試全綠 - web build 放行
 [週四 2026/12/10 23:30:25.00] Single push done (news + wiki + web)
 [週四 2026/12/10 23:30:25.00] === Pipeline complete (agent) ===
+[週五 2026/12/11 01:31:36.00] Watchdog push SENT - 每日新聞 2026-12-10 產出齊全，但 daily-news-pipeline-cloud 17:07 UTC 班開跑後無結果紀錄（中途斷，疑撞用量上限），查該班 run log
