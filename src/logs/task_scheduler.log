@@ -1949,3 +1949,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週四 2026/12/10 23:30:25.00] === Pipeline complete (agent) ===
 [週五 2026/12/11 01:31:36.00] Watchdog push SENT - 每日新聞 2026-12-10 產出齊全，但 daily-news-pipeline-cloud 17:07 UTC 班開跑後無結果紀錄（中途斷，疑撞用量上限），查該班 run log
 [cloud daily-news-pipeline-cloud STARTED 2026-12-11T12:07:45Z]
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-11T12:08:26Z] TARGET_DATE=2026-12-11 reason=gather_data_not_ready: src/gathered_archive/2026-12-11.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-10 items=85，非目標日期的新鮮資料；此為本日第一班（12 UTC），交由下一班（17:00 UTC）或 GitHub Actions 補齊後接手
