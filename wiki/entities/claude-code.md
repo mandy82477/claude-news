@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-10"
-last_news_update: "2026-12-10"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 0
@@ -32,13 +32,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-10
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
-> **最新動態**（2026-12-10）
-> - **已知問題**：Chrome 封鎖 amazon.com（#114233）留言數倍增至 208，仍未修復，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **版本**：v2.1.341 新增 `customHeadersHelper` gateway 自訂 HTTP header 設定，詳見 [[entities/claude-code-releases|版本]]。
-> - **文件**：桌面版與 VS Code 擴充套件官方文件異動，詳見 [[entities/claude-code-features|功能]]。
+> **最新動態**（2026-12-11）
+> - **已知問題**：XDG Base Directory 規範未遵循（#1455）增至 72 則留言、485 個讚，仍未修復，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **版本**：v2.1.345 新增 `/workflows` 恢復失敗或已停止的工作流程、全螢幕模式 Shift-click 選取文字，詳見 [[entities/claude-code-releases|版本]]。
+> - **文件**：官方文件索引新增 4 頁 Bash sandboxing 組織強制設定說明，詳見 [[entities/claude-code-features|功能]]。
 
 ---
 
@@ -48,9 +48,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-10 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-10 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-10 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-11 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-11 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-11 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的
@@ -83,7 +83,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 含先前只有 latest 才有的寫入邊界設定（`blockWritesOutsideWorkingDirectories`，2.1.314）
   - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設模型（2.1.321）
   - **升上 stable 這一步本身就會改到既有行為**，升之前先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
-  - latest 多出來的是 2.1.333–340 的新功能（含 2.1.339 Haiku 5.5 多平台支援、v2.1.340 self-hosted runner 帳單改走自己雲端的破壞性變更），逐版與通道見 [[entities/claude-code-releases]]
+  - latest 多出來的是 2.1.333–345 的新功能（含 2.1.339 Haiku 5.5 多平台支援、v2.1.340 self-hosted runner 帳單改走自己雲端的破壞性變更、v2.1.345 `/workflows` 恢復失敗工作流程），逐版與通道見 [[entities/claude-code-releases]]
 
 **近期平台與文件異動：**
 

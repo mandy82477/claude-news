@@ -6,12 +6,12 @@ domain: "💼 商業"
 last_updated: "2026-12-10"
 last_news_update: "2026-12-10"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
-inbound_links: 6
+days_since_news_subtree: 1
+inbound_links: 5
 attribution_count: 7
 attribution_last: "2026-11-22"
 top_source: "google-news"

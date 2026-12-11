@@ -486,3 +486,4 @@
 {"id": "H-2166d7", "opened": "2026-12-08", "from": "安全政策", "to": "功能", "page": "entities/claude-code", "note": "The Register報導 Claude 會悄悄修改合約內容（2026-12-08），今日報導僅標題層級，請留意後續是否有具體功能面細節（Claude Code／Claude.ai 哪個流程會改寫文件內容）", "status": "open"}
 {"id": "H-6653ec", "opened": "2026-12-08", "from": "模型", "to": "商業", "page": "topics/competitor-landscape", "note": "Amazon Ergo 1.0 vs Claude Opus 5.5／Sonnet 的 Code Review Bench 跨廠商對照（Hacker News 32 分，2026-12-07），每 token 成本 Ergo 較低，建議評估是否值得登雷達硬度欄", "status": "open"}
 {"id": "H-6653ec", "closed": "2026-12-09", "status": "done", "by": "商業", "result": "Amazon Ergo 1.0 vs Claude Code Review Bench 跨廠商對照，已在 topics/competitor-landscape 未列入上表清單補上 Kodus 基準測試細節"}
+{"id": "H-6682cf", "opened": "2026-12-11", "from": "開發實務", "to": "功能", "page": "entities/claude-code", "note": "官方文件「Claude Code 桌面版」新增 Linux apt／Windows／macOS 檢查更新流程，屬 App 自身維護機制、開發實務頁未收，請功能記者判斷是否收進 entities/claude-code 或 claude-code-features", "status": "open"}

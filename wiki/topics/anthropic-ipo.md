@@ -3,14 +3,14 @@ page: "topics/anthropic-ipo"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-05"
-last_news_update: "2026-12-03"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 7
+days_since_news: 0
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 7
+days_since_news_subtree: 0
 inbound_links: 128
 attribution_count: 179
 attribution_last: "2026-12-03"
@@ -31,11 +31,11 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-05
-**最後新聞更新：** 2026-12-03
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
-> **最新動態**（2026-12-03）
-> - **漲勢規模與歷史高點**：Bloomberg 估算站穩發行價以來漲勢已達約 $5,000 億，Yahoo Finance 稱正逼近歷史高點（12-02）
+> **最新動態**（2026-12-11）
+> - **市場氛圍**：Bloomberg 稱 Anthropic 即將迎來上市後華爾街的檢驗、市場疑慮正在消退，惟報導僅標題層級，未附新股價或分析師數字
 
 **怎麼讀這頁：** 上半是現況（五格表、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
 
@@ -401,6 +401,11 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
   - 延攬具公信力外部監督成員強化「獨立監督具公信力」敘事，是本鏈中首個從公司側主動補強治理面的事件（推論）
 
 ## 時序
+
+### 2026-12
+
+#### 2026-12-11
+- **[IPO前瞻，僅標題可用] Bloomberg：稱 Anthropic 即將迎來上市後華爾街的檢驗，市場疑慮正在消退**：報導僅標題層級，具體股價表現與分析師評論未附（Google News/Bloomberg.com）
 
 ### 2026-11
 

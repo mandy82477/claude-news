@@ -3,10 +3,10 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-10"
+last_updated: "2026-12-11"
 last_news_update: "2026-12-09"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
@@ -28,14 +28,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-10
+**最後更新：** 2026-12-11
 **最後新聞更新：** 2026-12-09
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-10）
-> - **Usage Policy 延燒＋第三方工具**：12-09 加密研究禁令跟進報導持續（BBC 版 HN 233 分、NYT 跟進），第三方新創 Hirundo 另發布開源模型注入偵測工具，見 [[topics/ai-agent-safety-cyber]]。
-> - **產品層漏洞**：Dark Reading 報導一個 Linux 漏洞可讓人從 Claude Cowork 沙箱逃逸，僅標題可用；The Register 報導 Claude 處理合約時會悄悄修改內容，2 個來源同日跟進，均僅標題可用，見 [[topics/ai-agent-safety-product-vulns]]。
+> **最新動態**（2026-12-11）
+> - **科學家點名加密研究禁令**：Scientific American 報導有科學家出面點名 Anthropic 與 OpenAI，認為禁止用 AI 破解加密演算法長期風險更高，呼應 12-09 禁令，見 [[topics/ai-agent-safety-cyber]]。
+> - **GitLab 自架版本內建隱藏提示注入**：GitLab 19.2 每個自架版本都內建了隱藏的 prompt injection 指令，有開發者的 AI agent 一度誤以為自己踩到外部注入，見 [[topics/ai-agent-safety-prompt-injection]]。
 ---
 
 ## 摘要

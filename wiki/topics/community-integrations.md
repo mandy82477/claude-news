@@ -3,14 +3,14 @@ page: "topics/community-integrations"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-07"
+last_updated: "2026-12-11"
 last_news_update: "2026-12-07"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: "topics/community-tech-patterns"
 children: "['topics/community-creative-tools']"
 page_role: "hub+child"
-days_since_news_subtree: 3
+days_since_news_subtree: 0
 inbound_links: 2
 attribution_count: 41
 attribution_last: "2026-11-21"
@@ -31,9 +31,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-07
+**最後更新：** 2026-12-11
 **最後新聞更新：** 2026-12-07
 
+> **子頁更新**（2026-12-11）：[[topics/community-creative-tools]] 新增 xikhar/papercraft（手工拼貼紙藝風格 agent skill，近 4 天漲 776 星），詳見該頁。
 > **子頁更新**（2026-12-07）：[[topics/community-creative-tools]] 新增 danjdewhurst/story-skills（故事寫作 Agent Skills，打包成 Codex 與 Claude Code plugin），詳見該頁。
 > **子頁更新**（2026-12-04）：[[topics/community-creative-tools]] 新增 Orkas-VideoStudio（讓 Claude Code／Codex／Cursor 直接剪輯素材、配音、輸出成品 MP4，Claude Motion 開源替代品），詳見該頁。
 > **子頁更新**（2026-11-29）：[[topics/community-creative-tools]] 新增 cutaway（照片轉 3D 爆炸視圖配樂影片）與 take-one（一句話生成上線影片，附審片室重拍），詳見該頁。

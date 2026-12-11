@@ -10277,3 +10277,34 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 主編待辦／本機承接：
   - [模型] 模型記者回報今日「Quoting Claude Model 4」（Simon Willison）＋Wccftech「隱藏思路」報導的「Model 4」命名非本庫既有世代（Fable/Mythos/Opus/Sonnet/Haiku 5），已暫記入 entities/mythos 時序並標 ❓ 待查證；主編以 WebSearch 查證「Gaberil」與論文《Pretraining Data Can Play a Large Role in Misalignment》，未能找到對應一手來源或確認其與 Mythos 世代的關係，❓ 標記維持，留待下次 session 用更多檢索詞或等後續報導補足再裁定歸屬或建新頁
   - [功能] 回報 Build Flags 來源（2.1.341）原始資料疑似爬取異常——多個旗標名稱無分隔符黏連、混入非 `CLAUDE_CODE_*` 的系統環境變數（`OTEL_EXPORTER_*`、`BUN_*`、`CIRCLECI`、`COMSPEC` 等），且「消失 728 個」遠高於以往每版個位數量級；本輪未列入 topics/claude-code-experimental 追蹤表，僅時序記一行說明跳過原因。建議下次本機 session 排查 `src/news_aggregator/` 的 Build Flags 抓取邏輯，確認是否為上游頁面格式改版或解析器迴歸
+
+## 2026-12-11 Ingest（雲端）
+
+- 來源日報：[[news/2026-12-11]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei、entities/tom-brown
+  - **功能**：entities/claude-code、entities/claude-code-releases、entities/claude-code-known-issues、entities/claude-code-features、entities/claude-duet、topics/anthropic-product-matrix
+  - **商業**：topics/competitor-landscape、topics/anthropic-ipo、topics/anthropic-partnerships-compute、topics/anthropic-business、entities/pricing
+  - **安全政策**：topics/anthropic-government-policy、topics/rsi-company-disclosures、topics/ai-agent-safety-cyber、topics/ai-agent-safety-prompt-injection
+  - **模型**：entities/mythos
+  - **社群**：topics/community-creative-tools、topics/community-memory、topics/community-guardrails、topics/community-tech-discussions、topics/community-tech-patterns（母頁：僅覆寫 callout＋路由表）
+  - **開發實務**：topics/coding-workflow-guide
+  - **投資分析**：topics/market-signals-legal、topics/market-signals（母頁）
+  - 另主編更新 wiki/feature-radar.md 與 wiki/index.md 的 Claude Duet 條目（候補名單制 → 正式發布、開放逾 150 國，依功能記者回報升格，非新條目）
+- 新增頁面：無
+- devpractice 沉澱：候選 1 筆／寫入 1 則——官方文件「Claude Code 桌面版」SSH 連遠端機器前先裝 git／gh 一句寫入 coding-workflow-guide 第 6 段＋頂部 callout；Linux/Windows/macOS 桌面版自身更新流程不對應任何流程階段，未收錄，已登帳 H-6682cf 轉知功能記者
+- market 判讀：判讀 1 則——Anthropic 官方更新 8 月 Risk Report、不對齊風險上修至「低」，歸入安全與治理爭議線第 3 則，寫入 market-signals-legal＋母頁「買得到的標的」覆寫 1 列；其餘條目（Claude Duet 開放、API 選模型建議、GitHub Copilot 競品動態、TRACE Act 指控、Tom Brown 捐股、Bloomberg Post-IPO 報導）逐一套用六類判準後排除，答不出動到哪個 S-1 數字或屬關注度訊號
+- 摘要：今日最大一條線是 Anthropic 更新 8 月 Risk Report、調升不對齊導致的災難性風險評估（4 來源跟進＋Reuters／Time 人物面報導），同日 Claude Duet 結束候補名單開放逾 150 國、Claude Code 官方文件新增 Bash sandboxing 強制沙盒化說明；另有 Dario Amodei 遭部落格指控推動 TRACE Act 限制開源模型（HN 1500 分）、Claude Model 4「Gaberil」隱藏推理語言事件延燒（原作者出面回應，HN 502 分）、Anthropic 共同創辦人 Tom Brown 捐股給近 2000 萬名兒童。
+- feature-radar：Claude Duet 既有條目升格——候補名單制 → 正式發布（開放逾 150 國，Enterprise 未列入），無新條目
+- index：Claude Duet 鉤子同步升格文字；其餘無
+- 呈現品質：全部通過（人物、功能、商業、安全政策、社群、模型六份回報與兩則分類回退補派機械自查皆綠）
+- 分類回退：追加派工 2 筆＋駁回 1 筆
+  - [排除→功能] Show HN: RuleCheck – does Claude Code follow your Claude.md and AGENTS.md?：分類複核記者指出標題＋URL 已清楚指向一則具體量化缺陷報告（18 條規則中 14 條有無指令檔同分），熱度低不是功能類收錄門檻；主編核對採信，當輪補派功能記者寫入 entities/claude-code-known-issues「🧠 行為與品質」組，作為既有 #2544 問題第三則獨立佐證
+  - [功能→商業] 官方文件更新：API 模型定價（Platform Docs）：功能記者指出本條屬計費政策（「如何選模型」建議由任務難度分級改為「先用 Opus 5.5、再降 effort level」），依分類表與 features/daily.md 不收錄範圍應投 entities/pricing；主編核對採信，當輪補派商業記者寫入 entities/pricing「模型 API 定價現況」
+  - [人物→排除] Anthropic, OpenAI employees with newfound wealth want family compounds - Fortune：人物記者指出原文僅泛稱「Anthropic、OpenAI 員工」，無具名個人可歸戶於任何人物頁，互動 0、僅標題、日報未收錄；主編核對後維持排除，未派給任何類別
+- 轉知帳本：H-2166d7（2026-12-08 安全政策→功能，The Register「Claude 悄悄修改合約」）本輪功能記者原始回報誤填「無待接手」（派工訊息實有附上此筆），`pending_handoffs.py list` 核對後仍顯示在帳、未結案，繼續開立，留待下次功能記者派工時接手並正確回報；新開 H-6682cf（開發實務→功能，頁面 entities/claude-code）——官方文件「Claude Code 桌面版」的 Linux apt／Windows／macOS 檢查更新流程，開發實務頁判定不對應任何流程階段、未收，請功能記者判斷是否收進 entities/claude-code 或 claude-code-features
+- 主編待辦／本機承接：
+  - [社群] 社群記者標注 BaaRai/ARTEX（HN Repo Bridge，188 分，日報已收錄）同步自查疑慮——摘要全文（含 FBI 威脅報告連結）未見任何 Claude／Anthropic／agent 字樣；主編檢視 `src/gathered_items.json` 原始條目後確認同樣查無關聯，核可維持排除（原文確無 Claude/Anthropic 關聯），日報 💬 區該則由主編判讀收錄時依「HN Repo Bridge 來源慣例多為 Claude Code 相關」誤判，提醒下次選材更嚴格核對摘要本文而非僅憑來源慣例
+  - [功能] 回報「轉知處置：無待接手」與實際派工附件不符（附件確有 H-2166d7），下次派工時提醒記者逐欄核對轉知附件後再填寫
+  - [投資分析] 記者回報 The Information「Vercel/Plaid IPO 腳步＋Anthropic『文化契合』併購流程」六類包檔摘要過薄（無 URL、無日報對應段落），無法判斷是否動到 S-1 數字；留待下次 session 查原文後決定是否補判讀
+  - [安全政策] devpractice 記者機械自查附帶測得 topics/coding-workflow-guide:425 既有待查證標記（Binance 偽裝面試攻擊鏈細節，標 2026-11-03）已逾複查日 2026-12-06、逾期 5 天，非本輪新增、記者無裁決權限，排入下次 `/wiki-lint` 複查

@@ -7,11 +7,11 @@ domain: "🤖 模型"
 last_updated: "2026-12-05"
 last_news_update: "2026-11-30"
 status_main: "active"
-days_since_news: 10
+days_since_news: 11
 parent: null
 children: "['entities/opus-4-8-archive']"
 page_role: "hub"
-days_since_news_subtree: 10
+days_since_news_subtree: 11
 inbound_links: 10
 attribution_count: 8
 attribution_last: "2026-11-30"

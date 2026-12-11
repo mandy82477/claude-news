@@ -3,17 +3,17 @@ page: "topics/anthropic-government-policy"
 kind: "topic"
 status: "ongoing（出口管制已結案；八條政府線在動，其中三條已經改到讀者手上的 Claude）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-10"
-last_news_update: "2026-12-10"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
 children: "['topics/anthropic-government-policy-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 173
-attribution_count: 228
-attribution_last: "2026-12-10"
+inbound_links: 176
+attribution_count: 229
+attribution_last: "2026-12-11"
 top_source: "google-news"
 pending_count: 17
 pending_overdue: 0
@@ -28,12 +28,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（出口管制已結案；八條政府線在動，其中三條已經改到讀者手上的 Claude）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-10
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 %% 拆頁評估 2026-10-25：不拆，理由＝分得出群但每群太薄（<150 行）。全列各節所答：摘要／現在有哪幾條線在動／誰在動／政府動作對你的產品做了什麼／根本矛盾／三個戰場＝「政府對 Claude 做了什麼」的結論層（約 262 行，一個故事，不可再分）；攻防紀錄 172＋時序 366 為事件流，依主題粗估可分三群（含結論層相關列）：軍事／五角大廈／聯邦採購約 106 行、出口管制／中國／蒸餾／地區約 127 行、立法／遊說／監管調查約 158 行，只有立法群過 150，其餘兩群併鄰群後仍與其交錯（中國線同時跨出口管制、蒸餾、香港），且 134＋43 行無法歸群；下次蒸餾 2026-07～08 時段後再量。 %%
 
-> **CFTC 擬繞過公開競標**（2026-12-10）
-> CFTC 在 SAM.gov 發布意向書，稱市場調查顯示唯有 Claude 能滿足需求，擬經 Carahsoft 單一來源採購；天花板約 950 萬美元。
+> **部落格指控 Amodei 推動 TRACE Act 限制開源模型**（2026-12-11）
+> Hacker News 1500 分熱議一篇部落格文章，稱 Dario Amodei 正推動國會 TRACE Act，意在限制開源權重模型；屬部落格觀點而非官方聲明，不入現況表。
 >
 > 詳見 [[topics/anthropic-government-policy#攻防紀錄]]。
 ---
@@ -175,6 +175,7 @@ S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表�
 - **員工聯名信**：OpenAI、Anthropic 員工聯名致信政府籲控管 AI 步調（07-28～07-29）；不入表（非政府動作）。
 - **Reddit 資料爬取／授權訴訟**：聯邦法官 09-19 裁定 Reddit 對 Anthropic 提起的訴訟大部分可繼續進行；不入表（僅標題可用，答不出會不會改到你的 Claude 或下一個時點），具體裁定理由與後續程序未見報導，詳見「## 攻防紀錄」。
 - **紐約市主計官要求暫緩 IPO**：10-17 致函 Dario Amodei，稱白宮與另五家公司所簽「道德約束力」AI 安全協議對風險回應不足；不入表（單一政府財務官員意見函，非監管機關執法動作，答不出下一個時點），Anthropic 回應與 IPO 時程均未見報導，僅標題可用（HN 14 分）。商業面見 [[topics/anthropic-business]]。
+- **開源權重立法指控（TRACE Act）**：Impidev Substack（經 HN 1500 分，12-11）稱 Amodei 推動國會 TRACE Act 限制開源權重模型；不入表（部落格觀點，非具名政府動作）。延續 07-27～07-29 Amodei 開放權重聲明與 Techdirt 批評（見「## 時序」07-29）同一條爭議線，官方尚未回應。
 
 ### Anthropic 自提 AI 安全法案
 
@@ -327,6 +328,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 
 | 日期 | 方 | 動作 | 效果 |
 |------|----|------|------|
+| 2026-12-11 | 🌐 | Impidev Substack（經 HN，1500 分）：部落格稱 Dario Amodei 推動國會 TRACE Act，意在限制開源權重模型發展 | 部落格觀點指控，非官方聲明或具名政府動作，不入「## 現在有哪幾條線在動」；呼應 07-27～07-29 既有開放權重爭議系列，詳見「線的細節」 |
 | 2026-12-10 | 🏛️ | Fedscoop（經 HN，12 分）：CFTC 於 SAM.gov 發布意向書，稱唯有 Claude 符合需求，擬經 Carahsoft 單一來源採購 | 合約基期一年、可展延四個一年期選項，天花板金額約 950 萬美元、起始撥款 15 萬美元；見「## 現在有哪幾條線在動」CFTC 採購線 |
 | 2026-12-08 | 🏢🏛️ | The San Francisco Standard：有人在 Claude 對話中發出威脅言論，Anthropic 將其個資提供給舊金山警方（SFPD） | 具體案例數與移交範圍均未見報導，僅標題可用；與 12-03 FBI／南韓警方通報案同屬安全通報案例系列 |
 | 2026-12-08 | 🏢🌐 | IBTimes UK／Yahoo：獨立研究者比對 FEC 紀錄，查出 12-03 參院聽證會 19/23 名議員合計收逾 120 萬美元 Anthropic 相關政治獻金 | 含員工、AnthroPAC、遊說公司獻金；分布與是否影響質詢立場均未見報導，兩獨立來源同日跟進，與 11-17 ZeroHedge 遊說支出線同屬政治佈局敘事 |
@@ -581,6 +583,9 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 > 每行開頭符號：🏛️ 政府或法院／🏢 Anthropic／🌐 媒體與社群。
 
 ### 2026-12 時序
+
+#### 2026-12-11
+- **[🌐] Impidev Substack（經 HN，1500 分）：部落格稱 Dario Amodei 推動國會 TRACE Act，意在限制開源權重模型**：部落格觀點非官方聲明，不入「## 現在有哪幾條線在動」；留言區多認為反映中國開源模型已追近前沿水準，延續 07-27～07-29 Amodei 開放權重聲明爭議系列，詳見「## 攻防紀錄」、「線的細節」
 
 #### 2026-12-10
 - **[🏛️] Fedscoop（經 HN，12 分）：CFTC 於 SAM.gov 發意向書，擬經 Carahsoft 單一來源採購 Claude**：稱唯有 Claude 符合需求，天花板約 950 萬美元、基期一年＋四年選項，詳見「## 攻防紀錄」CFTC 採購線

@@ -62,7 +62,7 @@
 | **Self-hosted runner idle session 保留旗標**（v2.1.311，`--hold-idle-file`／`--max-hold-min`） | 2026-10-26 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Monitor tool**（v2.1.310，Bedrock／Vertex／Foundry plugin 監控；停用 telemetry 時攔阻長 foreground sleep） | 2026-10-23 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Message Threads API＋依維度用量費用報表**（anthropic-sdk-python v2.2.0／typescript vertex-sdk-v1.1.0；11-02 公開測試） | 2026-10-23 | 🔥🔥 | ⚡有條件推薦 | Public Beta |
-| **Claude Duet**（Opus 5.5 驅動主動式 agent，美國 Pro／Max 研究預覽） | 2026-10-21 | 🔥🔥🔥🔥 | ⏳ 觀望（技術細節未公開） | Research Preview |
+| **Claude Duet**（Opus 5.5 驅動主動式 agent，現已開放逾 150 國，免候補名單） | 2026-10-21 | 🔥🔥🔥🔥 | ⏳ 觀望（技術細節未公開） | 正式發布（Enterprise 未列入） |
 | **Vertex SDK 1.0.0**（TypeScript，⚠️ Breaking Change，新版 API 2026-10-21） | 2026-10-21 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Auto mode 設定**（v2.1.304 `/auto-mode-setup`；v2.1.302 `CLAUDE_CODE_AUTO_MODE_MODEL`；v2.1.328 擴及 Opus 4.6／Sonnet 4.6 跨平台） | 2026-10-19 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`/claude-api managed-agents-secure`**（v2.1.304，對照官方安全指南檢查 Managed Agents 設定，唯讀） | 2026-10-19 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -669,22 +669,21 @@ SDK：anthropic-sdk-python ≥ v2.2.0 或 anthropic-sdk-typescript ≥ vertex-sd
 **注意事項：** 公開測試，現有速率限制照舊；可用於原生 Claude Platform、AWS 上的 Claude Platform、Microsoft Foundry 與 Google Cloud（Anthropic 託管）。thread 內容存在記憶體中加密、不落地（官方說明）。
 
 ### Claude Duet
-**發布：** 2026-10-21（Research Preview） | **狀態：** Research Preview
+**發布：** 2026-10-21（Research Preview）→ 2026-12-10 正式發布 | **狀態：** 正式發布
 
-**是什麼：** 由 Opus 5.5 驅動的主動式 agent，獨立 app（iOS／Android，電腦走 claude.ai 網頁），攔截使用者未開口的待辦事項、在背景持續工作，只在需要使用者拍板時才打斷。
+**是什麼：** 由 Opus 5.5 驅動的主動式 agent，獨立 app（iOS／Android，電腦走 claude.ai 網頁），攔截使用者未開口的待辦事項、在背景持續工作，只在需要使用者拍板時才打斷。官方文件描述為「主動幫忙檢查信箱、日曆等已連結工具，不用等你開口就先接手任務」。
 
-**為何熱：** Reuters、TechCrunch、VentureBeat、CNBC、The Verge 等十餘家媒體同日跟進報導；OrcaRouter 評論其與 Claude Code「同一模型，對『完成』定義不同」。
+**為何熱：** Reuters、TechCrunch、VentureBeat、CNBC、The Verge 等十餘家媒體同日跟進報導；OrcaRouter 評論其與 Claude Code「同一模型，對『完成』定義不同」；12-10 正式發布結束候補名單、開放逾 150 國，The Decoder、SiliconANGLE、The Rundown AI 同日報導。
 
-**現在要試嗎：** 美國 Pro／Max 訂閱戶可加入候補名單（不是開放即用，2026-10-23 官方產品頁查證）；其他地區、Team／Enterprise 暫無法取用，不必找。
+**現在要試嗎：** 不分地區的 Pro／Max／Ultra／Team 訂閱戶皆可直接使用，免候補名單；Enterprise 仍未列入。TechRadar 報導部分使用者不滿它是獨立 app，沒有整合進既有 Claude 介面。
 
 **快速上手：**
 ```
-# 美國 Pro／Max 帳號：claude.com/product/claude-duet →「Join the waitlist」
-# 獲准後：手機裝 iOS／Android app，電腦上在 claude.ai 網頁開啟
+# Pro／Max／Ultra／Team 帳號：手機裝 iOS／Android app，電腦上在 claude.ai 網頁開啟
 # 官方未提供 CLI／API 層級設定說明
 ```
 
-**注意事項：** 僅美國 Pro／Max 候補名單，官方未提供其他地區／方案時程；發訊息、付款前會先問。**防護設計官方已公開**（2026-10-23 安全頁：核可門檻、獨立檢查器、明列禁止、敏感資料分類器、憑證隔離與 VM），通知管道仍未載。詳見 [[entities/claude-duet]]。
+**注意事項：** Enterprise 方案暫未列入，官方未提供時程；發訊息、付款前會先問。**防護設計官方已公開**（2026-10-23 安全頁：核可門檻、獨立檢查器、明列禁止、敏感資料分類器、憑證隔離與 VM），通知管道仍未載。詳見 [[entities/claude-duet]]。
 
 ### anthropic-sdk-typescript Vertex SDK 1.0.0（Breaking Change）
 **發布：** 2026-10-21（vertex-sdk-v1.0.0） | **狀態：** 正式發布

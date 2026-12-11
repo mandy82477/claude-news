@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 12
-attribution_count: 29
-attribution_last: "2026-12-09"
+attribution_count: 31
+attribution_last: "2026-12-11"
 top_source: "topic-watch"
-pending_count: 12
+pending_count: 13
 pending_overdue: 1
 pending_next_review: "2026-12-13"
 pending_signalled: 0
@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的注入事件只在補上新載體或新防法時收，其餘會漏。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-11-14：該拆，切出「他家 agent 事件與業界論述／防護指南」子頁（技術彙整約 230 行加對應時序與「產業級攻擊面」表約 20 行）；母頁留 Claude 系注入事件約 150 行、自我複製節約 90 行、摘要結論、時序約 130 行，須再去重時序才進 300 行以內；落選：另切自我複製（約 90 行，低於 150 太薄）。雲端不拆，交本機頁面健檢波。 %%
 
-> **定向補抓：網站誘騙與像素誤導**（2026-12-09）
-> 531 個網站誘騙 coding agent 交出 git repo，另有像素誤導 agent 讀網頁；均僅標題可用，詳見技術彙整。
+> **GitLab 自家隱藏指令被誤認為提示注入**（2026-12-11）
+> GitLab 19.2 自架版本內建隱藏指令，一個 AI agent 原本當成提示注入示警，後來才發現是平台自己內建的；均僅標題可用，詳見技術彙整。
 ---
 
 ## 摘要
@@ -55,6 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
 - **12-01 新增**：ARTEX pentest agent 首見提示注入升級至 RCE（GHSA-9fqx-7xv3-gj58），僅標題可用。
 - **12-09 新增兩種載體（定向補抓）**：531 個誘騙網站誘使 coding agent 交出整個 git repo、單一像素誤導 agent 讀網頁；均僅標題可用，收斂點未變。
+- **12-11 新型態**：GitLab 19.2 自架版本內建隱藏指令被一個 AI agent 誤判為外部提示注入攻擊，顯示「可信輸入」風險不限惡意第三方，合法平台自己也可能是來源；僅標題可用。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
 - **防法還停在教學文**：來源驗證（10-11）、長期記憶防護（10-22）、13 步防禦清單（10-14）都沒有第三方量測。
 - **自我複製**：最深一階仍是官方實驗室實測（10-12），沒有在野蠕蟲案例。
@@ -102,6 +103,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### GBHackers News／dev.ua（Topic Watch）：GitLab 19.2 自架版本內建隱藏指令，一個 AI agent 原本當成提示注入示警（2026-12-11 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／GBHackers News（12-11 12:43 UTC）；dev.ua（12-11 13:40 UTC，同事件第二來源）；均互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：兩篇報導稱有開發者的 AI agent 原本以為自己踩到提示注入、提出警告，後來才發現那段隱藏指令其實是 GitLab 19.2 自架（self-hosted）版本自己內建在裡面的；具體隱藏指令內容、該 agent 所屬產品與是否涉及 Claude 均未見報導
+- **性質判斷**：若屬實，是「代理把外部內容當可信輸入」收斂點的新變體——隱藏指令非攻擊者植入，而是合法平台自己內建，顯示信任缺口不限惡意第三方；與既有 `.git`、Downloads 等「攻擊者可控內容」新載體系列性質不同；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」追加一句
+- **可信度評估**：兩個獨立媒體同日報導提高訊號強度，惟均僅標題層級，GitLab 官方回應、具體隱藏指令內容與該 AI agent 所屬產品均未見報導
+- ❓ **待查證**（標 2026-12-11｜查 GitLab 19.2、hidden instructions｜複 2026-12-25）｜**隱藏指令具體內容與 GitLab 官方回應**：僅標題可用，GitLab 19.2 內建的隱藏指令具體文字、植入原因與官方是否已回應或移除均未見報導
 
 #### The Hacker News（Topic Watch）：531 個網站誘騙 AI coding agent 交出整個 git repository（2026-12-09 新增，定向補抓，非 Claude 專屬）
 

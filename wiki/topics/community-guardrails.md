@@ -3,17 +3,17 @@ page: "topics/community-guardrails"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-11-29"
-last_news_update: "2026-11-29"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 11
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 11
+days_since_news_subtree: 0
 inbound_links: 19
-attribution_count: 25
-attribution_last: "2026-11-29"
+attribution_count: 26
+attribution_last: "2026-12-11"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -31,12 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-11-29
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
-> **安全架構添跨語言/lockfile 安全審查工具；多代理 PR Review 添內容生產線的獨立驗證 agent 案例**（2026-11-29）
-> - **安全架構**：safe-anything 以 110 條規則同時稽核程式碼與 AI agent 本身，涵蓋 9 種語言、15 種 lockfile 格式。
-> - **多代理 PR Review**：Venndetta 把「產出者 agent＋獨立驗證 agent 核對原始資料才能過關」的把關迴圈搬到猜謎題目生產，而非程式碼審查。
+> **規格驅動開發添 fresh-agent 覆核流程：Elephant-Goldfish Model**（2026-12-11）
+> Google 內部流程：全脈絡 agent 寫規格，多個沒看過討論的 fresh agent 單靠規格分五階段覆核，寫不出來即規格不夠完整。
 
 ---
 
@@ -102,6 +101,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
+
+### 2026-12
+
+#### Elephant-Goldfish Model：Google 內部規格驗證法——全脈絡 agent 寫規格，多個無對話記憶的 fresh agent 單靠規格分五階段覆核（2026-12-11）
+
+- **主線：** —
+- **核心模式：** dev.to 作者分享 Google 內部使用的「Elephant-Goldfish」規格驗證流程：Elephant 是掌握完整專案脈絡的 agent，先與人一起寫出規格；Goldfish 是多個全新、沒看過討論過程的 subagent，分五個階段只靠規格覆核並嘗試實作，寫不出來就代表規格不夠完整。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、Innei/ryugi 等，[[topics/community-guardrails#2026-11]]）一個「用沒有對話記憶的 fresh agent 當規格完整性測試」取向——既有做法多止於產出規格文件，本則把規格完整性驗證本身變成固定流程；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** dev.to 第一手分享（8 讚，依本頁 dev.to 收錄規則以內容判斷不看讚數）；五個驗證階段的具體檢查項目與是否已有外部採用回報未見報導（細節未載）。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/alexr/elephant-goldfish-model-design-with-an-elephant-review-with-a-goldfish-3h4h)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者轉述 Google 內部流程，尚無第三方採用或複現數據）
 
 ### 2026-11
 

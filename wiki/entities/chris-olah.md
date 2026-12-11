@@ -7,12 +7,12 @@ domain: "👤 人物"
 last_updated: "2026-11-14"
 last_news_update: "2026-10-10"
 status_main: "active"
-days_since_news: 61
+days_since_news: 62
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 61
-inbound_links: 8
+days_since_news_subtree: 62
+inbound_links: 7
 attribution_count: 3
 attribution_last: "2026-10-10"
 top_source: "hacker-news"

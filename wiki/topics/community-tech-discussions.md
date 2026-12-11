@@ -3,17 +3,17 @@ page: "topics/community-tech-discussions"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-06"
-last_news_update: "2026-12-06"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 0
 parent: null
 children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
-days_since_news_subtree: 4
+days_since_news_subtree: 0
 inbound_links: 57
-attribution_count: 216
-attribution_last: "2026-12-06"
+attribution_count: 217
+attribution_last: "2026-12-11"
 top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-06
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
-> **社群討論 mcpfs：工具結果該不該先落地檔案系統再查詢，呼應 code mode**（2026-12-06）
-> OpenAI 發布的 mcpfs 登 HN 129 分，留言主張落地後用 bash/jq 查詢可省 context，取捨方向與 Claude Code「code mode」相近。
+> **跨工具破壞測試再證「測試通過不等於功能完成」**（2026-12-11）
+> dev.to 作者讓 Claude Code、Codex、Antigravity 都通過自測後手動破壞程式碼 120 次，三者修復表現才出現差異。
 
 ---
 
@@ -233,6 +233,12 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 逐則原始筆記，最新的月份在最上面。回響符號：📝 是支持或反駁的後續說法，🧪 是有人真的去測了。❓ 表示這一則有事實還沒查實，🔎 表示查過官方但官方沒寫；`⟨Q-01⟩` 這種編號指向該月最下方的「懸置細節」。
 
 ### 2026-12
+
+#### Claude Code、Codex、Antigravity 都通過了同一組測試，作者手動找漏洞破壞程式碼 120 次後才看出修復表現差異（2026-12-05）
+
+- **來源：** 「Claude Code, Codex and Antigravity passed every test. Then I broke their code 120 times.」（dev.to / #claudecode，7 讚，原載作者部落格 field-notes 系列第 011 篇）；[原文](https://dev.to/sunilprakash/claude-code-codex-and-antigravity-passed-every-test-then-i-broke-their-code-120-times-170i)
+- **核心論點：** 作者讓 Claude Code、Codex、Antigravity 處理同一個有問題的 app、同樣的 bug 回報，再追加兩項任務，每項任務每款工具各跑兩次；三款工具在隱藏檢查項目上每次都過關，作者接著手動找漏洞破壞程式碼 120 次，三款工具的修復表現才開始出現差異（具體差異數字僅標題可用，細節未載）。
+- **收斂結論：** 呼應本頁已吵出共識、移出表的「測試通過不等於功能完成」（[[topics/community-tech-discussions#現在吵到哪]]）——本則提供一組跨三款工具、120 次人工破壞的量化對照案例，支持同一結論：測試全過不代表能分辨哪款工具更可靠。
 
 #### openai/mcpfs 登上 HN 129 分：該不該把工具結果先存進檔案系統、再讓模型用 bash/jq 查詢，取代整包塞回 context（2026-12-06）
 

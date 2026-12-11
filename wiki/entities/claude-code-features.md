@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-10"
-last_news_update: "2026-12-10"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,13 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-10
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-10）
-> - **桌面版文件**：新增 captcha 網域白名單（Cloudflare／hCaptcha）說明與 session 列表「Group and sort」icon，詳見 [[entities/claude-code-features#桌面版文件時序|時序]]。
-> - **文件索引**：VS Code 擴充套件文件新增 3 頁；個人 Pro／Max／Ultra 登入指令統一為 `claude auth login`／`logout`。
+> **最新動態**（2026-12-11）
+> - **文件索引**：Claude Code 文件索引新增 4 頁 Bash sandboxing 說明，含組織強制啟用設定，詳見 [[entities/claude-code-features#核心功能]]。
 
 ---
 
@@ -72,6 +71,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **官方文件索引新增 3 頁：VS Code 擴充套件**（[文件索引](https://code.claude.com/docs/llms.txt) 新增 [Use the VS Code extension](https://code.claude.com/docs/en/vs-code-guide.md)、[VS Code extension settings and shortcuts](https://code.claude.com/docs/en/vs-code-settings.md)、[Troubleshoot the VS Code extension](https://code.claude.com/docs/en/vs-code-troubleshooting.md)，2026-12-10）：具體內容未載（僅標題可用）。
 - **個人 Pro／Max／Ultra 登入指令統一為 `claude auth login`／`claude auth logout`**（[Use Claude Code with your Pro or Max plan](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，2026-12-10）：舊版文件寫法為 `claude login`／`claude logout`。
   - 與既有 Enterprise Admin Console 組織登入指令（見 [[entities/claude-code-releases#最新版本|v2.1.330]]）同一組指令，非新增功能。
+- **官方文件索引新增 4 頁：Bash sandboxing**（[文件索引](https://code.claude.com/docs/llms.txt) 新增 [Require](https://code.claude.com/docs/en/sandbox-admin-config.md)／[Reference](https://code.claude.com/docs/en/sandbox-reference.md)／[Setup](https://code.claude.com/docs/en/sandbox-setup.md)／[Troubleshoot](https://code.claude.com/docs/en/sandbox-troubleshooting.md)，2026-12-11）：新增管理員可組織強制啟用的 Bash 沙箱設定，步驟與規格未載。
 - **模型設定段落再變**（來源：[Claude Code model configuration](https://code.claude.com/docs/en/model-config)，查證 2026-11-21）
   - 官方 model-config 頁的相關段落自 2026-11-09 起多次增刪（見下兩條沿革）
   - 現行頁面含「Available models／Adjust effort level／Extended thinking」等段

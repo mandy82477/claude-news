@@ -3,17 +3,17 @@ page: "topics/community-creative-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-07"
-last_news_update: "2026-12-07"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: "topics/community-integrations"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
-inbound_links: 5
-attribution_count: 7
-attribution_last: "2026-12-07"
+days_since_news_subtree: 0
+inbound_links: 6
+attribution_count: 8
+attribution_last: "2026-12-11"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-07
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
-> **創意工具擴到故事寫作：story-skills**（2026-12-07）
-> danjdewhurst/story-skills 把從構思到完稿的故事寫作流程做成 Agent Skills，打包成 Codex 與 Claude Code plugin，501 星。
+> **創意工具擴到風格化全輸出類型：papercraft**（2026-12-11）
+> xikhar/papercraft 把手工拼貼紙藝風格套用到遊戲、場景、網頁與動畫四種輸出，近 4 天星速 +776（約 194 星/日）。
 
 ---
 
@@ -58,6 +58,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### xikhar/papercraft：Agent skill 把手工拼貼紙藝風格套用到遊戲、互動場景、網頁與動畫，近 4 天星速 +776（約 194 星/日）（2026-12-11）
+
+- **主線：** —
+- **核心模式：** Agent skill，把遊戲、互動場景、網頁與動畫統一套上手工拼貼紙藝（pop-up papercraft）風格；近 4 天星速 +776（約 194 星/日），今天以 4,422 星進入本庫視野。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（cutaway、Orkas-VideoStudio 等，[[topics/community-creative-tools#2026-12]]）之外的「單一視覺風格疊加到多種輸出類型」取向——既有做法多鎖定單一輸出格式，本則把同一套美術風格套到遊戲、場景、網頁、動畫四類；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 星速訊號為近 4 天 +776 星（約 194 星/日），GitHub Search 原始星數 4,422；無 forks／issues／近期 commit 佐證可查，未另行查證，漲速本身不足排除灌星可能。
+- **來源：** GitHub Search；[GitHub](https://github.com/xikhar/papercraft)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，星速偏高但無第三方採用回饋佐證）
 
 #### danjdewhurst/story-skills：涵蓋構思到完稿的故事寫作 Agent Skills，打包成 Codex 與 Claude Code plugin（2026-12-07）
 

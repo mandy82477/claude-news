@@ -3,8 +3,8 @@ page: "topics/anthropic-partnerships-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-10"
-last_news_update: "2026-12-10"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/anthropic-business"
@@ -31,12 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-10
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
-> **最新動態**（2026-12-10）
-> - **算力**：Nscale 傳因融資卡關，於 Anthropic 承諾投入 $450 億美元的資料中心啟動「managed ramp-down」（Yahoo Finance／Bloomberg／WSJ，僅標題可用）
-> - **政府採購**：CFTC 擬不經公開競標、經 Carahsoft 採購 Anthropic「Claude for Government」平台，天花板金額約 $950 萬（Fedscoop）
+> **最新動態**（2026-12-11）
+> - **收購**：The Information 稱 Anthropic 的 M&A 流程強調「文化契合度」，與 Vercel、Plaid 的 IPO 步驟一併提及，僅標題可用
 
 ---
 
@@ -314,6 +313,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-11
+- **[收購，僅標題可用] The Information：報導 Anthropic 的 M&A 流程強調「文化契合度」，與 Vercel、Plaid 的 IPO 步驟一同提及**：具體收購案例與評估標準細節未見報導（Google News/The Information）
 
 #### 2026-12-10
 - **[政府採購] Fedscoop：CFTC 於 SAM.gov 發布意向書，擬不經公開競標、經 Carahsoft 採購 Anthropic「Claude for Government」平台**：市場調查稱唯有 Claude 可滿足需求；合約基期一年、可展延四個一年期選項，天花板金額約 $950 萬、起始撥款 $15 萬（Google News/Fedscoop）

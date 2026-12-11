@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-10"
-last_news_update: "2026-12-10"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/ai-agent-safety"
@@ -12,10 +12,10 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 18
-attribution_count: 82
-attribution_last: "2026-12-10"
+attribution_count: 83
+attribution_last: "2026-12-11"
 top_source: "google-news"
-pending_count: 36
+pending_count: 37
 pending_overdue: 7
 pending_next_review: "2026-12-13"
 pending_signalled: 1
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-10
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Usage Policy 更新持續延燒**（2026-12-10）
-> 12-09 禁止密碼學破解研究的政策，BBC 版 HN 討論達 233 分；紐約時報另以「點燃保護網路安全競賽」為題報導同一研究脈絡。
+> **科學家反駁加密研究禁令：長期風險更高**（2026-12-11）
+> Scientific American 報導科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠來看風險反而更高；呼應 12-09 Usage Policy 禁令爭議，僅標題可用。
 ---
 
 ## 摘要
@@ -51,7 +51,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 目前結論
 
 - **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實；12-05 Anthropic 與 OpenAI 聯合聲明證實 OpenAI 也獨立發現同類弱點，已報美國政府；12-03 另發表無 bug oracle 方法論，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
-- **12-09 政策跟進**：Usage Policy 更新禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2，官方估計影響低於 0.006% 的 Opus session；承接 11-30／12-05 加密弱點揭露系列，詳見技術彙整。
+- **12-09 政策跟進**：Usage Policy 更新禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2，估計影響低於 0.006% 的 Opus session；承接 11-30／12-05 加密弱點揭露系列。
+- **12-11 反對聲音**：Scientific American 報導科學家反駁 12-09 禁令，稱長期禁止反而風險更高，僅標題可用，詳見技術彙整。
 - **濫用，誰承認的**：官方威脅情報報告承認並封號的是 09-14 ShinyHunters 關聯操作，另見 [[topics/anthropic-government-policy#攻防紀錄]] 09-11 條目。CrowdStrike 南韓銀行案、CyberXero、朝日新聞、前 DOGE 成員新創、GNET 胡塞飛彈擴散、12-03 Bloomberg 新案例皆為第三方說法，未經官方證實。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 報告攔截生物武器濫用意圖與非法蒸餾（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉報告封鎖境外帳號、10-26 agent 繞過付費牆取選民資料（[[topics/ai-agent-safety-product-vulns#目前結論]]）。
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
@@ -89,9 +90,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-07：新增 12-07 一列（數位絆線偵測測試）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-21 朝日新聞濫用事件）；該列事實的家為本頁技術彙整「朝日新聞」節（2026-10-21 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-21 防護列，距今 47 天）%%
 %% 2026-12-09：新增 12-09 一列（Usage Policy 禁止密碼學破解研究）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-21 Anthropic 官方研究降低程式碼攻擊面）；該列事實的家為本頁技術彙整「Anthropic 官方研究文章說明用 Claude 分析降低程式碼攻擊面」節（2026-10-21 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-22，距今 48 天）%%
 %% 2026-12-10：新增 12-10 一列（Hirundo ActivationGuard）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-22 TechRadar 開源安全問題）；該列事實的家為本頁技術彙整「TechRadar：Claude 標出近 500 個開源安全問題」節（2026-10-23 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-22 Theorem 證明研究，距今 49 天）%%
+%% 2026-12-11：新增 12-11 一列（Scientific American 加密研究禁令反駁）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-22 Theorem 證明研究）；該列事實的家為本頁技術彙整「Anthropic／Theorem 官方研究：LLM 可大規模產生正式軟體驗證證明」節（2026-10-23 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-26，距今 46 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-11 | 摩擦 | Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠風險更高 | 單一來源，僅標題可用；具體論點與是否呼籲政策調整均未載，呼應 12-09 Usage Policy 禁令 |
 | 12-10 | 防護 | Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用 | 單一來源，僅標題可用；偵測機制與涵蓋模型均未載 |
 | 12-09 | 防護 | Anthropic 更新 Usage Policy：禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2 | 官方一手（changelog）＋The Guardian（引述共同創辦人 Sam McCandlish）；BBC／Reuters／CNBC／NBC／Washington Post 等十餘家媒體同日跟進，多為標題層級 |
 | 12-07 | 測試 | Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制 | 單一來源，僅標題可用；偵測方式與涵蓋產品均未載，續接 11-24～11-26 蜜罐／Siren／陷阱測試系列 |
@@ -116,7 +119,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-02 | 濫用 | CyberSecurityNews：駭客假冒 ChatGPT、Claude、Perplexity 機器人獵密碼與金鑰 | 單一來源，僅標題可用 |
 | 10-27 | 能力 | Anthropic 官方研究：未發布內部研究模型找出 Chrome、Safari、Windows、Linux 關鍵漏洞，公開 5 條攻擊鏈，含 RCE 與繞過 Android 鎖定畫面 | 官方一手（HN 15 分）；The Hacker News／CyberSecurityNews 同日跟進，僅標題可用 |
 | 10-26 | 防護 | Help Net Security：Anthropic 說明防止 agent 產品 Claude Duet「失控」的機制設計 | 官方 10-23 安全頁載明：核可門檻、獨立檢查器、明列禁止、機敏資料分類器、憑證隔離、獨立 VM |
-| 10-22 | 防護 | Anthropic 與 Theorem 合作發布研究，示範 LLM 大規模產生正式軟體驗證證明，HN 392 分／5 個來源跟進 | 官方一手＋HN＋The Decoder；具體方法論與驗證規模未見於可讀摘要，僅標題可用 |
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
@@ -127,6 +129,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究、長遠風險更高（2026-12-11 新增）
+
+- **揭露來源**：Google News／Scientific American（12-11 17:30 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱有科學家出面點名 Anthropic 與 OpenAI，認為禁止用 AI 做破解加密演算法研究，長期來看風險反而更高；具體論點、是否呼籲政策調整與兩家公司官方回應均未見報導
+- **性質判斷**：呼應 12-09 本頁「Anthropic 官方：更新 Usage Policy，禁止研發突破主流加密的新方法」條目，是該政策公布兩天後首見第三方科學家的反面意見，屬政策與正當研究之間的摩擦，列入「## 模型網攻能力與防護」表 12-11 列（面向：摩擦）
+- **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低；具體論點與論據均未見報導
+- ❓ **待查證**（標 2026-12-11｜查 Scientific American、codebreaking｜複 2026-12-25）｜**科學家具體論點與官方回應**：僅標題可用，反駁的具體論據、具名科學家身分與 Anthropic／OpenAI 官方回應均未見報導
 
 #### Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用（2026-12-10 新增）
 
@@ -730,6 +740,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-11
+- **[📋 新增，單一標題，第三方說法] Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠風險更高**：呼應 12-09 Usage Policy 禁令，具體論點未載，詳見「## 技術彙整」
 
 #### 2026-12-09
 - **[🛠️ 新增，官方一手＋十餘家媒體] Anthropic 更新 Usage Policy：禁止研發突破主流加密的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2**：承接 11-30／12-05 加密弱點揭露系列，詳見「## 技術彙整」

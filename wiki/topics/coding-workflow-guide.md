@@ -3,18 +3,18 @@ page: "topics/coding-workflow-guide"
 kind: "topic"
 status: "ongoing"
 domain: "💻 開發實務"
-last_updated: "2026-12-08"
-last_news_update: "2026-12-08"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 40
-attribution_count: 10
-attribution_last: "2026-12-08"
+attribution_count: 11
+attribution_last: "2026-12-11"
 top_source: "official-docs"
 pending_count: 2
 pending_overdue: 1
@@ -32,15 +32,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-08
 **領域：** 💻 開發實務
 **更新頻率：** 🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
 > **本頁在回答什麼**
 > 用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案——照階段查，不照工具查。
 > 只讀這頁就拿得到每一段可照做的答案與關鍵數字；細節與原始證據在各段指向的頁。官方做法在前（可查證、會更新），社群做法只在官方留白處補位，並標明證據強度。
 
-> **官方確認：CLI 與桌面版共用設定**（2026-12-08）
-> Claude Code 桌面版跑的是跟 CLI 相同底層引擎，只是多了圖形介面；CLAUDE.md 跨兩邊共用設定與專案記憶，兩邊都用不必擔心設定分裂。見第 1 段。
+> **官方新增：桌面版 SSH 遠端建 PR 前要裝 git／gh**（2026-12-11）
+> 桌面版文件新增提醒：SSH 連線遠端機器時，按「Create PR」前要先在那台機器裝好 `git` 與 `gh`。見第 6 段。
 
 ---
 
@@ -507,6 +507,8 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 **用 Sonnet 5.5 跑 `low` effort 要自己補驗證指令**：官方 prompting 指南（2026-10-03 查證）指出它在 `low` 下可能沒跑真正的檢查就回報完成；在指示裡加「改到可執行的程式就要跑測試／型別檢查／build」，官方測得略增成本、品質無可測變化，見 [[entities/sonnet-5-5]]。
 
 **官方自己怎麼讓 agent 自證**（Anthropic 部落格，2026-11-17，HN 194 分）：Claude Code 團隊稱約 90% 程式碼由 Claude 寫也由 Claude 審，靠端對端、property、差異三種測試迴圈讓 agent 拿證據證明做對，才敢同時平行跑幾十到上百個；結論是並行規模的前提是驗證迴圈，不是多開 agent。細節見 [[topics/community-multi-agent]]。
+
+**桌面版用 SSH 連到遠端機器時，按「Create PR」前先裝好 `git` 與 `gh`**：官方 Desktop 文件新增此提醒（[官方 Desktop 文件](https://code.claude.com/docs/en/desktop.md)，2026-12-11 查證）；遠端機器沒裝全這兩個工具，建 PR 這步會卡住。
 
 **升版檢查：`claude -p` 的預設權限模式變了。** v2.1.302 起，`claude -p`／Agent SDK 未指定權限模式時，在第三方供應商、關 telemetry 或全新安裝上改從 `default` 起跑（先前是 auto）；CI 或無人值守腳本若依賴舊行為，升版後要明寫 `--permission-mode auto`。同版起 fork subagent 在 `-p`／SDK／桌面版／VS Code 預設開啟，不想要就設 `CLAUDE_CODE_FORK_SUBAGENT=0`，見 [[entities/claude-code]]。同樣跑無人值守，v2.1.310 起停用 telemetry 或非必要流量時，長時間 foreground sleep 會被攔阻，腳本裡用 sleep 輪詢的寫法升版後可能中斷；同版新增官方 Monitor tool 可改走監控。另有 issue 回報 headless `claude -p` 相同工作負載耗用 5 小時額度約為互動式 CLI 的 1.8 倍（#97074，未修復、單一回報），批次排程前先把這個倍率算進成本，見 [[entities/claude-code]]。
 

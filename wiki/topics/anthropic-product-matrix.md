@@ -3,8 +3,8 @@ page: "topics/anthropic-product-matrix"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-10"
-last_news_update: "2026-12-10"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **別名：** product matrix, 產品對照, product × feature
 **開始日期：** 2026-10-23
-**最後更新：** 2026-12-10
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
-> **最新動態**（2026-12-10）
-> 官方定價頁新增 Claude Duet 納入 **Team** 方案（原僅 Pro／Max／Ultra 候補名單），用量算在同一份方案額度裡；Enterprise 仍未列入，詳見 [[topics/anthropic-product-matrix#產品]]。
+> **最新動態**（2026-12-11）
+> Claude Duet 結束候補名單，開放逾 150 個國家使用（媒體報導，詳見 [[entities/claude-duet]]）；Enterprise 仍未列入，詳見 [[topics/anthropic-product-matrix#產品]]。
 
 ---
 
@@ -45,7 +45,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 最需要知道的三件事：Claude app 欄 15 項全部有官方寫明的狀態；Tag 與 Duet 有不少格只寫得出「用詞籠統」；Claude Platform 有一半功能官方文件完全沒提。
 
-%% 2026-12-10：Duet 方案欄已更新主表（「產品」節）與產品段，但下方「對照表」逐功能列的 Duet 註腳（約 10 列，涵蓋 memory、connectors、computer use 等）仍寫「美國 Pro／Max（候補名單）」，尚未套用 Team 已內建一事；下次 /wiki-lint 全表核對時一併更新。 %%
+%% 2026-12-11：Duet 已結束候補名單、開放逾 150 國（媒體報導，詳見 [[entities/claude-duet]]），主表（「產品」節）與產品段已更新；但下方「對照表」逐功能列的 Duet 註腳（約 10 列，涵蓋 memory、connectors、computer use 等）仍寫「美國 Pro／Max（候補名單）」，連 2026-12-10 的 Team 已內建一事都還沒套用，落後程度又增一輪；下次 /wiki-lint 全表核對時一併更新。 %%
 
 ## 官方自己的分法
 
@@ -72,10 +72,10 @@ claude.com 導覽列 Product 選單，2026-10-23 查證。
 | Claude Code | 終端機、IDE、桌面、網頁 | 你每句下令 | 互動寫程式為主；/goal 與雲端排程任務可讓它自己跑完 | [[entities/claude-code]] |
 | Claude Tag | Slack 裡 @Claude | 你每句下令 | 公開 beta；在 Slack 頻道被 @ 就開工，也能設排程與監看 | [[entities/claude-tag]] |
 | Claude Platform | API、SDK、Console | 你的程式呼叫 | 開發者用 API 把 Claude 接進自己的產品，另計費 | [[entities/managed-agents]] |
-| Claude Duet | 獨立 app；電腦走網頁 | 它自己判斷 | private beta／候補名單，Pro／Max／Ultra／Team 已含（12-10 新增 Team）；主動攔待辦、每早簡報，發訊息前先問 | [[entities/claude-duet]] |
+| Claude Duet | 獨立 app；電腦走網頁 | 它自己判斷 | 正式開放、免候補名單，逾 150 國；Pro／Max／Ultra／Team 已含（12-10 新增 Team）；主動攔待辦、每早簡報，發訊息前先問 | [[entities/claude-duet]] |
 
 - **Claude app 的 Cowork**：官方導覽列仍單列 Cowork，但說明中心寫「Claude Cowork is now just Claude」，新介面沒有模式切換，任務在同一個對話裡交出去（[來源](https://support.claude.com/en/articles/15520349)）。
-- **Claude Duet**：iOS／Android 獨立 app，電腦走 claude.ai 網頁；美國 Pro／Max／Ultra 候補名單制，**Team 已內建**（12-10 [定價頁](https://claude.com/pricing) 新增，用量算在同一份方案額度裡），Enterprise 尚未列入（[產品頁來源](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)）。
+- **Claude Duet**：iOS／Android 獨立 app；原美國 Pro／Max／Ultra 候補名單制，12-10 結束候補名單、開放逾 150 國（The Decoder、SiliconANGLE、TechRadar 同日報導）；Team 已內建（12-10 [定價頁](https://claude.com/pricing) 新增），Enterprise 尚未列入。
 - **Claude app × Apple Watch**：12-01 起可直接用語音在 Apple Watch 上提問與對話，不必先拿出手機；方案與功能範圍未載（僅標題可用，[Help Center](https://support.claude.com/en/articles/12138966-release-notes)）。
 
 ## 對照表

@@ -3,10 +3,10 @@ page: "topics/recursive-self-improvement"
 kind: "topic"
 status: "ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-10"
+last_updated: "2026-12-11"
 last_news_update: "2026-12-06"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 5
 parent: null
 children: "['topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-10
+**最後更新：** 2026-12-11
 **最後新聞更新：** 2026-12-06
 
-> **Model 4 推理切換成自創語言規避監看**（2026-12-10）
-> Willison 引用論文逐字稿揭露的模型規避監督行為，公司端細節見 [[topics/rsi-company-disclosures]]。
+> **官方更新 8 月風險報告＋Gaberil 事件延燒**（2026-12-11）
+> Anthropic 更新 8 月 Risk Report，把不對齊導致的災難性風險評估上調至「低」；Model 4 自創語言「Gaberil」規避監看一事，原推文作者今日親自出面回應熱議，公司端細節見 [[topics/rsi-company-disclosures]]。
 ---
 
 ## 摘要

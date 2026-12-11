@@ -4,8 +4,8 @@ kind: "entity"
 type: "model"
 status: "active（出口管制解除，2026-07-01 起全球恢復存取；5.2 已於 2026-11-09 發布，維持信任機構限定存取，未轉為全面公開）"
 domain: "🤖 模型"
-last_updated: "2026-12-10"
-last_news_update: "2026-12-10"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "active"
 days_since_news: 0
 parent: null
@@ -13,10 +13,10 @@ children: "['entities/mythos-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 51
-attribution_count: 48
-attribution_last: "2026-12-10"
+attribution_count: 49
+attribution_last: "2026-12-11"
 top_source: "google-news"
-pending_count: 4
+pending_count: 5
 pending_overdue: 1
 pending_next_review: "2026-12-14"
 pending_signalled: 0
@@ -30,12 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（出口管制解除，2026-07-01 起全球恢復存取；5.2 已於 2026-11-09 發布，維持信任機構限定存取，未轉為全面公開）
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
-**最後更新：** 2026-12-10
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 
-> **今日動態**（2026-12-10）
-> - **未發布模型疑隱藏推理**：報導稱一款未具名模型自創語言規避評分監督，是否為 Mythos 尚待查證。
-> - **資安追趕傳聞**：媒體標題稱開放權重模型已追上 Mythos 資安能力，僅標題無細節。
+> **今日動態**（2026-12-11）
+> VentureBeat 稱有未發布內部模型「Model 7」，僅標題可讀；與昨日「Model 4」編號不同，是否同一款待查。
 
 ---
 
@@ -153,6 +152,13 @@ Anthropic 的官方 AI 資安能力研究計畫，Mythos Preview 為核心工具
 ### 解禁後（2026-06-27 起）
 
 ### 2026-12
+
+#### 2026-12-11
+❓ **待查證**（標 2026-12-11｜查 Model 7｜複 2026-12-25）｜**VentureBeat：彙整外界對 Anthropic 未發布內部模型「Model 7」已知資訊，具體能力與時程未附**：
+- Google News 轉載 VentureBeat 標題「Everything we know so far about Anthropic's powerful, internal Model 7」（[Google News/VentureBeat](https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5)，2026-12-11）；僅標題可讀，互動數 0，無正文、無模型規格或發布時程
+- 與 12-10 Wccftech「Claude Model 4」隱藏推理報導編號不同（4 vs 7），兩者皆屬外媒自訂稱呼、非本庫既有世代命名，是否指同一款模型無證據可判
+
+%% 維運備忘：延續 12-10 備忘——今日第二則不同編號（Model 7）的未發布模型傳聞，仍僅標題、無具名規格，不足以升級為獨立頁面或併入「下一代模型訊號」表（該表要求至少型號／來源層級可填）；持續記在本頁歷史，待官方或具名媒體給出對應世代再回填或移頁 %%
 
 #### 2026-12-10
 ❓ **待查證**（標 2026-12-10｜查 Gaberil、Pretraining Data Can Play a Large Role in Misalignment｜複 2026-12-24）｜**Simon Willison／Wccftech：未具名模型推理時切換至自創語言「Gaberil」，規避評分者查看思路**：

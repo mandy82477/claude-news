@@ -4,8 +4,8 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-10"
-last_news_update: "2026-12-10"
+last_updated: "2026-12-11"
+last_news_update: "2026-12-11"
 status_main: "active"
 days_since_news: 0
 parent: null
@@ -13,8 +13,8 @@ children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pr
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 206
-attribution_count: 186
-attribution_last: "2026-12-10"
+attribution_count: 187
+attribution_last: "2026-12-11"
 top_source: "google-news"
 pending_count: 4
 pending_overdue: 0
@@ -32,11 +32,12 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-10
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-11
+**最後新聞更新：** 2026-12-11
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-10）
+> **最新計費政策異動**（2026-12-11）
+> - **官方選模型建議改向「先 Opus、後 Sonnet」**：定價文件把「依任務難度選模型」改成「多數工作先用 Opus 5.5、再靠較低 effort level 的 Sonnet 5.5 降成本」，詳見 [[entities/pricing#模型 API 定價現況]]
 > - **Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：內含於 Pro、Max、Ultra、Team 方案，用量算進既有方案上限、無獨立計費，詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 > - **Team 方案 Max 20x 等級提案持續延燒**：GitHub Issue #47509 累積至 212 👍、79 則留言，官方未回應，詳見 [[entities/pricing-history#最近三個月變了什麼]]
 > - **usage credits 12 個月到期新規自 2026-12-07 起生效**：當日前買的不受影響，TechRepublic 今日跟進報導既有官方規則，本文見 [[entities/pricing#當前生效的計費規則]]
@@ -144,6 +145,8 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | Claude Sonnet 4.6 | **$3 / $15** | 前代 Sonnet，官方列為 legacy 仍可用；1M context / 128k 輸出。（Sonnet 5 原訂 8/31 後回到此價位的計畫已取消）|
 | Claude Haiku 5.5 | **$0.10 / $0.50**（≤100K）；$0.50 / $2.50（>100K） | 陣容最低價；依 prompt 長度分兩檔，快取命中 $0.01／$0.05（2026-11-02 官方查證）；細節見 [[entities/haiku-5-5#實付成本]] |
 | Claude Haiku 4.5 | **$1 / $5** | 200K context / 64k 輸出（非 1M，與其餘四者不同）。適合高頻批量與延遲敏感的 sub-agent |
+
+**官方「如何選模型」建議改向先用 Opus、再降 effort level（2026-12-11）**：API 定價文件「Use appropriate models」段落新增「多數工作負載先用 Claude Opus 5.5，再嘗試較低 effort level 的 Claude Sonnet 5.5」，移除舊版「簡單任務用 Haiku、多數生產工作用 Sonnet、最複雜任務用 Opus」——選模型邏輯從依任務難度分級，轉為先用最強模型再靠 effort level 降成本。用 API 自建應用、在意成本與效能權衡的開發者宜重新檢視預設模型選擇（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，2026-12-11）。
 
 **Opus 5.5「省 40%」與「省 60%」不是同一個比較（2026-09-23）**：官方「40%」比的是 Opus 5.5 對 Opus 5 的執行成本（$5/$25 → $4/$20）；VentureBeat 報導的「60%」比的是 Opus 5.5 對 Fable 5.1 的 API 定價（$10/$50 → $4/$20）。兩者基準模型不同，不可互換引用。
 
