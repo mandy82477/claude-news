@@ -405,11 +405,6 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：新增 Claude in Chrome 全面封鎖 amazon.com（#114233，104 則留言）；VS Code「tool use concurrency」錯誤（#20571）留言衝上 134 則。",
   "sedimentedToday": [
     {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
-      "pageType": "topic"
-    },
-    {
       "id": "recursive-self-improvement",
       "name": "AI 遞歸自我改進與全球暫停呼籲",
       "pageType": "topic"
