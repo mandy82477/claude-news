@@ -4,19 +4,19 @@ kind: "entity"
 type: "model"
 status: "active（官方已改列 Legacy，仍可用；預設 Opus 已由 [[entities/opus-5-5|Opus 5.5]] 接手）"
 domain: "🤖 模型"
-last_updated: "2026-11-24"
+last_updated: "2026-12-12"
 last_news_update: "2026-11-24"
 status_main: "active"
-days_since_news: 17
+days_since_news: 18
 parent: null
 children: "['entities/opus-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 17
+days_since_news_subtree: 18
 inbound_links: 36
 attribution_count: 33
 attribution_last: "2026-11-24"
 top_source: "google-news"
-pending_count: 2
+pending_count: 3
 pending_overdue: 0
 pending_next_review: "2026-12-14"
 pending_signalled: 0
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（官方已改列 Legacy，仍可用；預設 Opus 已由 [[entities/opus-5-5|Opus 5.5]] 接手）
 **領域：** 🤖 模型
 **首次出現：** 2026-07-25
-**最後更新：** 2026-11-24
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-11-24
 
 > **新 GitHub Issue 回報推理能力退化**（2026-11-24）
@@ -215,7 +215,7 @@ Opus 5 官方 2026-07-24 發布（本站 07-25 收錄，兩個日期都會看到
 | 2026-09-18 | 資安新創 Hacktron AI 揭露：Opus 5 上線首日即做出前代做不到的 ARM64 exploit，同手法後續用於存取 OpenAI 內部系統 |
 | 2026-09-17 | Reddit r/artificial 週熱門：Opus 5 與 4.8 能力落差不均勻（「參差」）討論，無具體案例或分數 |
 | 2026-09-16 | Reddit 週熱門稱 Opus 4.6 為「使用兩年來的巔峰」、其後代際下滑，單一使用者觀感 |
-| 2026-09-15 | 傳聞：Opus 5.2 疑似秘密試行（官方未載，已失效）；CVP 審核後仍遭護欄標記；Max 5x 質疑縮減幅度超官方 25%；GitHub #56913 提案「Opus 決策、Sonnet 執行」（49 則留言）|
+| 2026-09-15 | Opus 5.2 疑似秘密試行傳聞 🔎查無官方⟨Q-03⟩；CVP 審核後仍遭護欄標記；Max 5x 質疑縮減幅度超官方 25%；GitHub #56913 提案「Opus 決策、Sonnet 執行」（49 則留言）|
 | 2026-09-12 | Reddit：「Hate Opus 5」，稱話多缺根據、比舊版更易離題下結論（單一觀感）|
 | 2026-09-03 | Anthropic 狀態頁：多款模型錯誤率升高，同日 16:16 UTC 已解決（2026-09-07 查證）|
 
@@ -250,7 +250,8 @@ Opus 5 官方 2026-07-24 發布（本站 07-25 收錄，兩個日期都會看到
   - 一名資安研究者稱已通過 Anthropic 的 Cyber Verification Program（CVP）審核，Opus 5 仍持續標記其研究相關訊息；單一貼文，後續 09-22 起有同類 GitHub Issue 佐證（[Reddit](https://www.reddit.com/r/ClaudeAI/comments/1wh010w/opus_5_is_flagging_all_my_messages_even_though_im/)，2026-09-15）
   - Max 5x 訂閱用戶質疑近期用量縮減幅度不只官方所稱的 25%，稱此前幾乎全程仰賴 Opus 5 規劃工作流程；單一使用者觀感，計費面完整脈絡見 [[entities/pricing]]（[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1wh2tzt/por_esto_me_voy_de_claude/)，2026-09-15）
   - GitHub Issue #56913 提案將 Claude Code 改為分層架構——Opus 負責統籌決策、Sonnet 負責執行、並搭配持久化狀態，累積 49 則留言，尚無官方回應（[GitHub Issue #56913](https://github.com/anthropics/claude-code/issues/56913)，2026-09-15）
-  - 傳聞：單一部落格稱 Opus 5.2 秘密試行。2026-12-05 查證：[Anthropic 模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)現行（Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5）與舊版清單皆無 Opus 5.2；官方 [09-22 發布 Opus 5.5](https://www.anthropic.com/news) 成為現行 Opus，傳聞失去意義而失效。
+  - 單一部落格稱 Opus 5.2 秘密試行（2026-09-15）
+    - ⟨Q-03⟩ 🔎 **查無官方**（標 2026-09-15｜查 Opus 5.2、秘密試行｜複 2026-12-19）——已掃日報至 2026-12-11 無後續；2026-12-05 查證：[Anthropic 模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)現行（Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5）與舊版清單皆無 Opus 5.2；官方 [09-22 發布 Opus 5.5](https://www.anthropic.com/news) 成為現行 Opus，傳聞失去意義而失效。
   - [anthropic.com/news](https://www.anthropic.com/news) 亦無相關公告。以下為媒體稱（BigGo Finance）：finance.biggo.com 稱回應更快、可自主迭代，並提及內部「RSI」模型；僅連結標記無內文，未見其他來源佐證（[Google News/finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE5tWk9uLU5DQVVDRElYODFqdk9NQlR2d3VmSk52MHlGbXBSeG9sa1dZX3NkNS04WlQ0NXk0MGNkT2pDcFJiQy0wTXZQQzI1LXV3cE1PMG1wT25zcC1TTEx6LTgzZTJwX3Fwbm1PX1RRa3lMbF9yTnc?oc=5)，2026-09-15）
 - **2026-09-12**：Reddit r/ClaudeCode 貼文「Hate Opus 5. Really dont know why they did this」，使用者抱怨 Opus 5 話變多但缺乏根據，比舊版本更容易離題下結論；單一使用者觀感，無量化數字佐證（[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1wecaw5/hate_opus_5_really_dont_know_why_they_did_this/)，2026-09-12）
 - **2026-09-03**：Opus 5／4.8／4.6 與 Fable、Mythos 全系列同時錯誤率升高。官方 13:41 UTC 鎖定原因，**同日 16:16 UTC 標記已解決**（2026-09-07 查證）。屬穩定性事件，非能力或定價變化；跨模型完整記錄見 [[entities/fable-5]]（[Anthropic Status](https://status.claude.com/incidents/461yvfrzpwtt)；[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1w69016/claude_code_server_down_for_a_long_time_now_will/)，2026-09-03）

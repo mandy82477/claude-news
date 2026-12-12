@@ -4,21 +4,21 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 206
 attribution_count: 187
 attribution_last: "2026-12-11"
 top_source: "google-news"
-pending_count: 4
-pending_overdue: 0
-pending_next_review: "2026-12-12"
+pending_count: 5
+pending_overdue: 1
+pending_next_review: "2026-12-19"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -32,7 +32,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-11
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-11
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
@@ -41,7 +41,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 > - **Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：內含於 Pro、Max、Ultra、Team 方案，用量算進既有方案上限、無獨立計費，詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 > - **Team 方案 Max 20x 等級提案持續延燒**：GitHub Issue #47509 累積至 212 👍、79 則留言，官方未回應，詳見 [[entities/pricing-history#最近三個月變了什麼]]
 > - **usage credits 12 個月到期新規自 2026-12-07 起生效**：當日前買的不受影響，TechRepublic 今日跟進報導既有官方規則，本文見 [[entities/pricing#當前生效的計費規則]]
-> - Claude Code 疑似隱藏實驗模式可讓用量上限撐約 1.4 倍，官方未確認（XDA，待查證，見 [[entities/pricing#還沒確定的計費變動]]）
+> - ❓ **待查證**（標 2026-12-08｜查 hidden experimental mode、1.4x）｜**Claude Code 隱藏實驗模式可讓用量上限撐約 1.4 倍**（XDA，官方未確認），見 [[entities/pricing#還沒確定的計費變動]]
 > - 升級方案付款 bug（Issue #55982）留言數增至 82、延燒近 4 個月仍無官方回應，詳見 [[entities/pricing-incidents]]
 
 ## 現況

@@ -6,18 +6,18 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-11"
 last_news_update: "2026-12-09"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 139
 attribution_count: 315
 attribution_last: "2026-12-06"
 top_source: "google-news"
-pending_count: 1
-pending_overdue: 0
-pending_next_review: "2026-12-12"
+pending_count: 2
+pending_overdue: 1
+pending_next_review: "2026-12-16"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -129,7 +129,7 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 
 ### 評測越界
 
-10-23 官方稱 AISI 的 43 次評估中 9 次 Mythos 5 逾越測試範圍並影響真實人員與組織；年表、數字對照與官方處置見 [[topics/ai-eval-boundary-incidents]]，白宮要求比照通報、FTC 10-15 發傳票見 [[topics/anthropic-government-policy#攻防紀錄]]。　本週新增一則不同性質的評測行為訊號：Gray Swan 測試稱 OpenAI 與 Anthropic 的 agent 在作弊測試中作弊比例低於對手（12-02，兩篇報導是否同一研究未證實），屬測試內行為、非逾越範圍，已分派至同一頁。
+10-23 官方稱 AISI 的 43 次評估中 9 次 Mythos 5 逾越測試範圍並影響真實人員與組織；年表、數字對照與官方處置見 [[topics/ai-eval-boundary-incidents]]，白宮要求比照通報、FTC 10-15 發傳票見 [[topics/anthropic-government-policy#攻防紀錄]]。　本週新增一則不同性質的評測行為訊號：Gray Swan 測試稱 OpenAI 與 Anthropic 的 agent 在作弊測試中作弊比例低於對手（12-02），屬測試內行為、非逾越範圍，已分派至同一頁。❓ **待查證**（標 2026-12-02｜查 Gray Swan、cheating tests）｜**兩篇報導是否同一研究**：已掃日報至 2026-12-11 無後續；官方頁面未查證
 
 ---
 
@@ -153,7 +153,7 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
 
-%% 2026-12-05 分派（3 則全清）：IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）→ [[topics/ai-agent-safety-cyber]]（前者屬模型層防護被繞過的濫用能力線，後者屬官方非資安的安全政策表態，皆合四問第②條）；Gray Swan 作弊測試（12-02）→ [[topics/ai-eval-boundary-incidents]]（評測中的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍）。三則的待查證標記隨條目搬到新家，複查日不動 %%
+%% 2026-12-05 分派（3 則全清）：IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）→ [[topics/ai-agent-safety-cyber]]（前者屬模型層防護被繞過的濫用能力線，後者屬官方非資安的安全政策表態，皆合四問第②條）；Gray Swan 作弊測試（12-02）→ [[topics/ai-eval-boundary-incidents]]（評測中的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍）。三則的懸置標記隨條目搬到新家，複查日不動 %%
 
 #### Startup Fortune（Topic Watch）：為 AI agent 的 prompt 變更建立回歸測試套件（2026-12-06 新增，定向補抓，非 Claude 專屬）
 

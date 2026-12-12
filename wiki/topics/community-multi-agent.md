@@ -3,14 +3,14 @@ page: "topics/community-multi-agent"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-09"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 11
 attribution_count: 15
 attribution_last: "2026-12-07"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-09
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-09
 
 > **Multi-agent 架構新增三則：跨 harness 雲端沙盒、規劃者分離並行建置、垂直滲透測試多實例協調**（2026-12-09）
@@ -186,9 +186,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### dev.to：AI 回報「已新增一行」但分支零 commit——太忠實遵守「委派給 subagent」規則，等待完成通知卻沒人真的提交（2026-12-06）
 
-- **主線：** —
+- **主線：** 除錯分工
 - **核心模式：** 作者記錄一次委派失效案例：orchestrator 回報「已新增一行」、本機 git 也顯示工作目錄多了一行，但分支上完全沒有對應 commit；追查後是 AI 太忠實遵守「實作要委派給 subagent」的規則，等完成通知卻沒有 subagent 真正執行 commit，兩邊各自認定「已完成」但沒人真的動手；dev.to 9 讚。
-- **與既有模式的關係：** 補上「Agent Loop 終止條件」一則「委派完成訊號失真」的具體案例——判斷一個子任務是否真正完成，不能只看回報文字本身；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent Loop 終止條件」一則「委派完成訊號失真」的具體案例——判斷一個子任務是否真正完成，不能只看回報文字本身；委派完成訊號失真屬「回報是否屬實」的把關缺口，主線填除錯分工。
 - **可信度註記：** dev.to 第一手除錯敘事，單一作者案例，未見第三方覆現；具體是哪一種 orchestration 設定觸發未見報導（細節未載）。
 - **來源：** dev.to；[原文](https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者案例，無第三方覆核）

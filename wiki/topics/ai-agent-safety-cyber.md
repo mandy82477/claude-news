@@ -6,17 +6,17 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-11"
 last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 18
 attribution_count: 83
 attribution_last: "2026-12-11"
 top_source: "google-news"
-pending_count: 37
-pending_overdue: 7
+pending_count: 38
+pending_overdue: 8
 pending_next_review: "2026-12-13"
 pending_signalled: 1
 staleness_exempt: null
@@ -303,7 +303,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **性質判斷**：屬「有人拿 Claude 打第三方」的濫用態勢（擴散面向），非 Claude 產品本身的攻擊面，不列入母頁「現在還擋不住的攻擊」表；已列入「## 模型網攻能力與防護」表 11-16 列
 - **可信度評估**：單一來源（反極端主義研究機構），僅標題層級，Anthropic 官方未回應或證實，可信度待第二來源佐證
 - **AI／Claude Code 在擴散路徑中的角色**（查證 2026-12-05）：媒體稱（AP 經 [SecurityWeek](https://www.securityweek.com/users-in-houthi-held-yemen-tried-to-develop-advanced-weapons-with-ai-anthropic-says/)、CTV）Anthropic 2026-09-11 報告指胡塞控制的葉門北部有一組用戶用 Claude Code 取代人類軟體工程師開發導引、導航與控制軟體，涉及高超音速滑翔飛彈等三項武器計畫；
-  - 未造出可運作裝置，僅一次導引火箭測試失敗（用戶回頭問 Claude 失敗原因而被發現），帳號已封鎖並與公私夥伴分享。分析師 Trevor Ball 質疑其實際製造能力。本條 11-16 標題與該 09-11 報告是否同一則未證實；官方原報告本輪未開
+  - 未造出可運作裝置，僅一次導引火箭測試失敗（用戶回頭問 Claude 失敗原因而被發現），帳號已封鎖並與公私夥伴分享。分析師 Trevor Ball 質疑其實際製造能力。❓ **待查證**（標 2026-11-16｜查 Trevor Ball、Houthis）｜**本條 11-16 標題與該 09-11 報告是否同一則**：已掃日報至 2026-12-11 無後續；官方頁面未查證；官方原報告本輪未開
 
 %% 2026-11-14 /wiki-lint 5i：以下兩則由母頁 `### 未歸類` 分派進本頁——皆為官方安全研究表態，答不出母頁四問（非注入載體、非產品漏洞、非評測越界），依本頁「官方非資安的安全政策表態」收。主編判定與理由見 log %%
 

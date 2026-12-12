@@ -7,11 +7,11 @@ last_updated: "2026-12-05"
 last_news_update: "2026-11-29"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 12
+days_since_news: 13
 parent: null
 children: "['topics/official-community-gap-archive']"
 page_role: "hub"
-days_since_news_subtree: 12
+days_since_news_subtree: 13
 inbound_links: 43
 attribution_count: 20
 attribution_last: "2026-11-14"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **開始日期：** 2026-05-17
-**最後更新：** 2026-12-05
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-11-29
 
 > **官方補了沒更新**（2026-11-29）
@@ -51,6 +51,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ✅ 官方有正式功能、能直接用｜🧪 官方有東西但受限（測試中、須申請、只給企業端）｜❌ 官方目前無對應
 > 「核對日」＝這一列最後一次對過官方文件或 CHANGELOG 的日期；`—` 代表還沒對過，要拿它做決定時建議自己再查一次官方文件。
 > 每個 issue 現在多少人在吵、官方回了什麼，見 [[entities/claude-code]]。
+> **2026-12-12 掃描**：官方 CHANGELOG 已掃到 **v2.1.346**，新版本（2.1.338～346）補上一列的一半——**「額度快用完、錢花到哪」那一列**：v2.1.345 把「每次請求的金額」送進 OpenTelemetry，本頁原寫「沒有逐次請求的金額」已失效（改寫見該列；仍非 `/usage` 內可見，故維持 🧪）。其餘各列逐列關鍵詞比對後未被補上：2.1.345 新增的自動換模型（安全護欄判定為密碼分析時 Fable 5.2→5.1、Opus 5.5→Opus 5）是官方端強制切換、不是「自己決定哪段用哪個模型」那一列要的使用者路由；`/workflows` 恢復失敗工作流程、`sandbox.allowNewRepositories`、auto mode 檢查 hook 會跑的腳本等，都落在已判 ✅ 的列上。issue 狀態沿用 2026-11-28 的 `gh api` 實查（未逾 30 天，本輪未逐列重查）。
+>
 > **2026-12-05 掃描**：官方 CHANGELOG 已掃到 **v2.1.337**，新版本（2.1.333～337）**沒有補上任何一列的缺口**——逐列關鍵詞比對後，新增項全落在外（`/plugin install <git 位址>`、mods 的 pane／process／picture card、`Interrupt` hook、`/claude-api harness-audit`、`/access` 查驗證計畫、Enterprise Admin Console 的 hooks 與 status line、`claude mcp add --web`、雲端 session 讀 repo 內 `.claude/skills`）。與既有列最接近的兩項也不構成補上：auto mode 改為「review more Bash and PowerShell commands」只是加強已判 ✅ 的破壞性指令那一列，`claude mcp add --web` 是新增連接器的途徑、不是「一個地方操作好幾家 agent」。issue 狀態沿用上輪 2026-11-28 的 `gh api` 實查（未逾 30 天，本輪未逐列重查）。
 
 | 你痛的是什麼 | 官方補了沒 | 官方給的是什麼 | 還缺什麼、你現在能怎麼辦 | 核對日 |
@@ -60,7 +62,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 用 AI 寫久了技能退化、技術債變快 | ❌ | 無——截至 2026-09-19 官方文件未見，官方公開說法的方向與此相反 | 你能做的是自己量，見下一節 | 2026-12-05 |
 | 想在一個地方操作好幾家 agent | ❌ | 無——官方只管 Claude Code 自己的 session，截至 2026-09-19 官方文件未見 | 只有社群工具，08-24 起一個月冒出 10 款 ⟨G-11⟩ | 2026-12-05 |
 | 新開一個 session 它就忘光 | 🧪 | Claude Code 的 auto memory（依你的更正與偏好自己寫筆記，`/memory` 管理，子代理也各有一份） | 跨工具、跨模型、團隊共享仍要靠社群工具；要自己接外部記憶層，四個 session／compact hook 都能用 ⟨G-05⟩ | 2026-12-05 |
-| 額度快用完、錢花到哪看不看得到 | 🧪 | `/usage` 拆到 skills／subagents／plugins／各 MCP server 的百分比與每個 loop 的 token、狀態列 `rate_limits`、VS Code 70% 警示橫幅 | 沒有逐次請求的金額，數字是本機估算、不含其他裝置與 claude.ai；告警門檻似乎不能自訂 ⟨G-07⟩ | 2026-12-05 |
+| 額度快用完、錢花到哪看不看得到 | 🧪 | `/usage` 拆到 skills／subagents／plugins／各 MCP server 的百分比與每個 loop 的 token、狀態列 `rate_limits`、VS Code 警示橫幅（v2.1.346 起門檻改與 claude.ai 一致）；**v2.1.345 起 OpenTelemetry 送出「每次請求的金額」與 context window 大小** | 逐次請求金額現在拿得到，但只在 OpenTelemetry 那條路上——要自建遙測管線才看得到，`/usage` 與狀態列仍只有本機估算、不含其他裝置與 claude.ai；告警門檻仍不能自訂 ⟨G-07⟩ | 2026-12-12 |
 | 想自己決定哪段用哪個模型、不被鎖住 | 🧪 | `opusplan`＋`CLAUDE_CODE_SUBAGENT_MODEL`、`CLAUDE_CODE_SUBAGENT_EFFORT`（v2.1.316）；企業端另有 org default model | 三者皆是**固定指定**，動態選模型的路由官方文件未見；細節見下方 ⟨G-13⟩ | 2026-12-05 |
 | 一堆 agent 在跑，看不到誰卡住 | 🧪 | Agent view（研究預覽）每個 session 一列，標出它在跑、在等你、還是做完了；提示列會顯示還有幾個 agent 在等你；`--forward-subagent-text` 可帶出子代理文字 | 看得到單一 session 的狀態，看不到誰在等誰這種依賴關係的全圖 ⟨G-09⟩ | 2026-12-05 |
 | Agent 之間直接傳訊 | 🧪 | 跨 session 訊息 `ListAgents`＋`SendMessage`（v2.1.224 起，原生 Windows v2.1.234），可達他機與雲端 | 點對點已跨機器；共享頻道式 A2A（issue #28300 仍開著）與自動依賴排序沒有 ⟨G-10⟩ | 2026-12-05 |

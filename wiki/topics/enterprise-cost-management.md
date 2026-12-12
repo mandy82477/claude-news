@@ -1,16 +1,16 @@
 ---
 page: "topics/enterprise-cost-management"
 kind: "topic"
-status: "ongoing"
+status: "monitoring"
 domain: "💼 商業"
-last_updated: "2026-11-23"
+last_updated: "2026-12-12"
 last_news_update: "2026-11-23"
-status_main: "ongoing"
-days_since_news: 18
+status_main: "monitoring"
+days_since_news: 19
 parent: null
 children: "['topics/enterprise-cost-management-archive']"
 page_role: "hub"
-days_since_news_subtree: 18
+days_since_news_subtree: 19
 inbound_links: 45
 attribution_count: 13
 attribution_last: "2026-11-23"
@@ -25,10 +25,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 企業規模 Claude 成本管理
 
-**狀態：** ongoing
+**狀態：** monitoring
 **領域：** 💼 商業
 **開始日期：** 2026-05-01
-**最後更新：** 2026-11-23
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-11-23
 
 > **Claude Code 傳新增即時成本控管功能**（2026-11-23）

@@ -2,7 +2,7 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-10
+**最後更新：** 2026-12-12
 
 > **本日熱度更新**（2026-12-10）
 > 新增 3 條：Claude Explore 團隊與公開 Artifacts 分享頁（Beta，🔥🔥🔥、⚡ 有條件推薦）、Claude Code v2.1.341 customHeadersHelper（正式發布，🔥、⏳ 觀望）、Claude Desktop 依 Cowork project tag 查用量（Beta，🔥、⏳ 觀望）。
@@ -61,7 +61,7 @@
 | **Claude apps gateway OIDC 自訂 id_token claim**（v2.1.312，`oidc.user_id_claim` 設定，非 `sub` 欄位可識別使用者，如 Entra ID `oid`） | 2026-10-27 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Self-hosted runner idle session 保留旗標**（v2.1.311，`--hold-idle-file`／`--max-hold-min`） | 2026-10-26 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Monitor tool**（v2.1.310，Bedrock／Vertex／Foundry plugin 監控；停用 telemetry 時攔阻長 foreground sleep） | 2026-10-23 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Message Threads API＋依維度用量費用報表**（anthropic-sdk-python v2.2.0／typescript vertex-sdk-v1.1.0；11-02 公開測試） | 2026-10-23 | 🔥🔥 | ⚡有條件推薦 | Public Beta |
+| **Message Threads API＋依維度用量費用報表**（anthropic-sdk-python v2.2.0／typescript vertex-sdk-v1.1.0；11-02 公開測試） | 2026-10-23 | 🔥 | ⚡有條件推薦 | Public Beta |
 | **Claude Duet**（Opus 5.5 驅動主動式 agent，現已開放逾 150 國，免候補名單） | 2026-10-21 | 🔥🔥🔥🔥 | ⏳ 觀望（技術細節未公開） | 正式發布（Enterprise 未列入） |
 | **Vertex SDK 1.0.0**（TypeScript，⚠️ Breaking Change，新版 API 2026-10-21） | 2026-10-21 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Auto mode 設定**（v2.1.304 `/auto-mode-setup`；v2.1.302 `CLAUDE_CODE_AUTO_MODE_MODEL`；v2.1.328 擴及 Opus 4.6／Sonnet 4.6 跨平台） | 2026-10-19 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
@@ -81,7 +81,7 @@
 | **`claude plugin install --marketplace`**（安裝外掛時自動補上所需市集來源，省去先手動 `marketplace add`） | 2026-10-06 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code HIPAA-ready 組織本地模式部署**（Enterprise HIPAA 組織，Desktop／Cloud sessions 管理開關） | 2026-10-05 | 🔥 | ⏳ 觀望 | 正式發布（Enterprise HIPAA 組織） |
 | **Claude Code v2.1.288**（`/code-review --max-findings`、`claude purge`；修正 `bash -c` 包住危險 `rm` 繞過檢查） | 2026-10-02 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Claude Mods**（外掛可修改 Claude Code 更深層行為；v2.1.287 GA，內建示範 mod「You should know」） | 2026-10-01 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Claude Mods**（外掛可修改 Claude Code 更深層行為；v2.1.287 GA，內建示範 mod「You should know」） | 2026-10-01 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code v2.1.285**（關閉 WebFetch 的 `CLAUDE_CODE_DISABLE_WEB_FETCH`；`claude --desktop` 指令；企業 API 供應商限制） | 2026-09-29 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Sonnet 5.5 成為 API 預設 Sonnet 模型**（v2.1.284，取代 Sonnet 5；模型本身見 [[entities/sonnet-5-5]]） | 2026-09-28 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **x-claude-code-prompt-id 閘道提示標頭**（v2.1.283，LLM gateway 依使用者提示分組請求；`CLAUDE_CODE_GATEWAY_HINT_HEADERS=1` 選擇加入） | 2026-09-25 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -96,11 +96,11 @@
 | **Salesforce in Claude**（beta，整合銷售機會、客戶帳號與 pipeline 資料進 Claude 對話） | 2026-09-15 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code 桌面版 `/resume`＋面板獨立視窗**（`/resume` 接續 CLI session；diff／終端機可拉出獨立視窗；macOS 背景 computer use 不再隱藏其他視窗） | 2026-09-15 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code 桌面版雲端 session**（多 repo 掛載；10-12 再補組織層 SSH 設定，細節見上方） | 2026-09-14 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
-| **`claude plugin eval`**（外掛評測 CLI，v2.1.269，6 種 grader＋no-plugin baseline，含 CI gate） | 2026-09-11 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Smart Reports**（Beta，團隊用量分析報表：使用狀況、完成工作與成本） | 2026-09-10 | 🔥 | ⏳ 觀望 | Beta |
-| **maxEffortLevel 推理努力上限設定**（v2.1.267，跨供應商統一設定 effort 上限，含 Bedrock/Vertex/Foundry） | 2026-09-09 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **`claude plugin eval`**（外掛評測 CLI，v2.1.269，6 種 grader＋no-plugin baseline，含 CI gate；2026-09-11 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-11 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **Smart Reports**（Beta，團隊用量分析報表：使用狀況、完成工作與成本；2026-09-10 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-10 | 🔥 | ⏳ 觀望 | Beta |
+| **maxEffortLevel 推理努力上限設定**（v2.1.267，跨供應商統一設定 effort 上限，含 Bedrock/Vertex/Foundry；2026-09-09 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **managedMcpServers 管理設定**（v2.1.259，組織可統一佈署 HTTP/SSE MCP 伺服器）（2026-09-02 公告，此後未見後續報導，掃至 2026-12-05） | 2026-09-02 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Fable 5.1**（新一代旗艦，取代 5.0；同步發布信任機構限定 Mythos 5.1） | 2026-09-01 | 🔥🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Claude Fable 5.1**（新一代旗艦，取代 5.0；同步發布信任機構限定 Mythos 5.1） | 2026-09-01 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **使用者個人資料 API**（Beta，TS v0.123.0／Py v1.3.0，含 `external_user_onboarding`）（2026-09-01 公告，此後未見後續報導，掃至 12-05） | 2026-09-01 | 🔥 | ⏳ 觀望 | Beta |
 | **PreModelSwitch／PostModelSwitch Hook 事件**（v2.1.251，可攔截/確認/標註模型切換，SessionStart resume 回傳新鮮度） | 2026-08-28 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **SDK files／skills 命名空間轉正**（TypeScript sdk-v0.122.0／Python v1.2.0，beta 介面形狀改為 GA） | 2026-08-27 | 🔥 | ⚡ 有條件推薦 | 正式發布 |

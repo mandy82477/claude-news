@@ -3,16 +3,16 @@ page: "topics/community-pattern-trends"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-11-28"
-last_news_update: "2026-11-27"
+last_updated: "2026-12-12"
+last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 14
+days_since_news: 1
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 14
-inbound_links: 23
+days_since_news_subtree: 1
+inbound_links: 24
 attribution_count: 0
 attribution_last: null
 top_source: null
@@ -30,13 +30,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-06-29
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-11-27
+**最後更新：** 2026-12-12
+**最後新聞更新：** 2026-12-11
 
-> **最新趨勢觀察**（2026-11-27）
-> - **對抗性設計回來了**：官方部落格（11/17，HN 194）把「agent 先自證工作」講成大規模平行委派的前提；code-review-gate-skill（11/15）用四道獨立探針加 JSON 合併關卡。這條原本逾 30 天沒有新做法。
-> - **隔離與協調延伸到官方介面與跨機器**：官方 Projects 重新設計（11/14，HN 93）、facadecode（11/22）；ghostmode（11/27）在自家 agent 上獨立重現官方 Code Mode，降約 60% token（作者自測）。
-> - **手機與路由各添新作**：fardesk（11/17）、Fuyu（11/21）補上手機讀取與核准推播；antigravity-for-claude-code（11/17）把跨廠商模型接成子 agent。
+> **最新趨勢觀察**（2026-12-12）
+> - **把關往兩頭延伸**：Venndetta（11/28，HN 58）讓第二個獨立 agent 比對原始資料才放行內容，Elephant-Goldfish（12/11）用沒看過討論的 fresh agent 驗規格是否完整；兩者都是單一來源。
+> - **協調與強制各添新做法**：Fleetlayer（11/28）把多訂閱帳號、多機器的 agent 串成彼此可見；一則 dev.to 事故（11/28）把筆記提醒升級成 PreToolUse hook。
+> - **成本控制多一招**：cache-tax（12/08）替 prompt cache 保溫並預估冷啟動成本。手機遠端、跨 session 記憶本週只有同類再多一個工具，不另列。
 
 ---
 
@@ -55,7 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 已收斂的方向
 
-### 趨勢一：強制層取代建議層　`方向已收斂`　最近一次動靜 2026-11-12
+### 趨勢一：強制層取代建議層　`方向已收斂`　最近一次動靜 2026-11-28
 
 **演進：**
 - 🔥🔥（估） **Hooks 強制執行機制**（5/06）：用 Hooks 在工具呼叫前後攔截行為，而非只在 CLAUDE.md 寫「請不要…」
@@ -68,6 +68,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔥（估） **claude-code-hooks 外掛市集**（9/6，525★）：把多個 hook 打包成可安裝的市集，從「單一 hook 各自維護」進到「市集化分享」，延伸 Hooks 強制執行路線的散布方式
 - 🔥（估） **agent-usage-guard**（10/22，Show HN）：把「別燒爆用量窗口」從提醒變成 hook 強制——快取過期、內容過大先擋，用量超過 80% 不准再生子 agent；作者自稱單次爆量 agent 數 365 降到 27（單一自測）
 - 🔥（估） **claude-code-claim-check**（11/12，dev.to 6 讚）：Stop hook 在「fixed」「tests pass」缺證據時退回一次；作者自測 0.2.0 擋 86 則、手查 24 則中 18 則屬實，僅單一作者
+- 🔥（估） **筆記提醒升級成 PreToolUse hook**（11/28，dev.to 2 讚）：作者因雙引號內一個 backtick 讓 Markdown 筆記被當腳本執行、遞迴到當機，把「已知會出錯的指令形態」從給 agent 看的筆記改寫成 hook 規則直接擋下；單一事故記錄，未見第三方覆現
 
 **代表模式：**
 - **Hooks 強制執行取代 CLAUDE.md 規則**：把 deploy 保護、formatter、migration 防寫等「必做」遷到 PreToolUse / PostToolUse hook，以 exit 2 攔截（見下方「Hook 怎麼擋」）
@@ -91,7 +92,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢二：Multi-agent 隔離工程化　`方向已收斂`　最近一次動靜 2026-11-22
+### 趨勢二：Multi-agent 隔離工程化　`方向已收斂`　最近一次動靜 2026-11-28
 
 **演進：**
 - 2026-04～2026-06：從零星嘗試到 git worktree 成為隔離原語，再到並行工作流轉型指南（3 個節點，原文見 [[topics/community-tech-patterns-archive]]）
@@ -108,6 +109,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔥🔥🔥 **Omnara**（10/21，HN 98，多家報導）：執行迴圈、沙盒、密鑰與權限整包交給託管平台，隔離從自己開 worktree 延伸到託管環境代管；定位為官方 Managed Agents 的開源替代，尚無使用回報
 - 🔥🔥🔥 **Claude Code Projects 重新設計（官方 beta）**（11/14，HN 93，2 個來源）：官方把「描述目標→Claude 自行拆解分工、同時管理多條平行工作線→組裝成果」包進產品層，可從手機插話；隔離與協調從社群編排工具延伸到官方介面，尚無社群使用回饋
 - 🔥（估） **facadecode**（11/22，GitHub Search 515★）：VS Code 內的多 agent 協調器，跨視窗、跨機器啟動並讓 Claude Code、Codex 等 CLI 互相發訊息；協調範圍從單機拉到跨機器，僅星數佐證，11 月近乎每日有合併
+- 🔥🔥（HN 23） **Fleetlayer**（11/28，Show HN，4 個來源）：把多個訂閱帳號、分散在筆電、VM、家用伺服器的 Claude Code session 串成彼此可見、能傳訊；協調範圍從單機、單帳號拉到多帳號多機器；僅 Show HN 當日討論，無使用回饋
 
 **代表模式：**
 - **Git Worktrees 隔離原語**：多 agent 各持獨立 worktree，根除共享目錄的覆蓋衝突
@@ -122,7 +124,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢三：Context 主權爭奪　`方向已收斂`　最近一次動靜 2026-11-27
+### 趨勢三：Context 主權爭奪　`方向已收斂`　最近一次動靜 2026-12-08
 
 **演進：**
 - 2026-05～2026-06：Context 是核心瓶頸與 Context Rot 修復五法兩個共識：天花板在 context 管理，越用越笨多半是 context 腐蝕（2 個節點，原文見 [[topics/community-tech-patterns-archive]]）
@@ -138,6 +140,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔥（估） **MCP 工具定義移出 context**（10/4、10/6）：mcptoon 壓縮 MCP 工具發現與 schema 的 context 佔用；Armin Ronacher 重申別把工具塞進 context、改用程式碼呼叫工具；兩者同一機制，皆無量化對照
 - 🔥（估） **context-mode**（11/02，GitHub Search 33,266★）：本機沙箱執行工具、輸出存成全文索引只回傳搜尋結果，稱省 99%（自述）；11-18 仍有真人 commit（11-21 查 GitHub），星數佐證
 - 🔥（HN 2） **ghostmode**（11/27）：開源重現官方實驗性 Code Mode（工具呼叫改寫成程式碼），作者在自家 Rust agent 實測降約 60% token；官方稱部分負載省 95%，作者另引的獨立研究稱 60–70%，三個數字互不相同，皆未經第三方覆核
+- 🔥（估） **cache-tax**（12/08）：休息時間替 Claude Code 的 prompt cache 保溫，送出前先估冷啟動要多花多少；把成本控制從「少送」推到「別讓快取冷掉」，作者未附量測，僅單一工具
 
 **代表模式：**
 - **Context 裁剪 Tool Output**：主動截斷或摘要化工具回應，而非全量塞入 context
@@ -192,7 +195,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢五：對抗性設計　`方向已收斂`　最近一次動靜 2026-11-17
+### 趨勢五：對抗性設計　`方向已收斂`　最近一次動靜 2026-11-28
 
 **演進：**
 - 🔥（估） **零星出現**（4/26）：對抗性審查概念初現，尚未系統化
@@ -203,6 +206,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔥🔥 **對抗式審查的「降階」變體（interns-review-plugin）**（9/5，HN 12）：與既有唯讀審查者、跨模型交叉審查不同角度——刻意把審查者意見包裝成「沒經驗實習生」等級，藉此降低使用者對審查意見的過度採信，屬對抗性設計延伸至「怎麼呈現審查結果」的社會工程變體
 - 🔥（估） **code-review-gate-skill**（11/15，GitHub Search 504★）：四道互相獨立的探針各自附證據，再由 JSON 合併關卡決定 PR 能否通過；既有做法多靠多模型互審，本則改成多道獨立檢查加規則關卡，僅星數佐證
 - 🔥🔥🔥🔥 **官方：Claude Code 團隊的驗證方法論**（11/17，HN 194）：團隊稱內部約 90% 程式碼由 Claude 自己寫、自己審，靠端對端、property、差異測試三種驗證迴圈讓 agent 拿證據自證；有這些迴圈才能同時平行跑幾十個 Claude，否則一次只顧一兩個。單一來源，對抗性從「誰來審」推進到「agent 先自證」
+- 🔥🔥🔥（HN 58） **Venndetta**（11/28，Show HN，2 個來源）：內容生產線拆成兩個角色，一個 agent 研究候選題，另一個獨立 agent 比對原始資料才放行；對抗性從程式碼審查搬到內容事實查核；驗證方法細節未載
 
 **代表模式：**
 - **對抗性審查設計**：引入對立角色打破 LLM 樂觀偏差；計畫前審查讓審查者讀真實 codebase，程式碼後審查在草稿階段挑模糊假設
@@ -222,7 +226,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢六：多 Agent 可觀測性儀表板化　`方向已收斂`　最近一次動靜 2026-11-11
+### 趨勢六：多 Agent 可觀測性儀表板化　`方向已收斂`　最近一次動靜 ↘ 淡出・2026-11-11
 
 **演進：**
 - 🔥（估） **live-log-viewer-next**（7/6）：讀取本機 JSONL transcript，呈現多個平行 agent 即時對話地圖，此線最早的獨立實作
@@ -249,7 +253,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢七：規格驅動開發（Spec-Driven Development）　`方向已收斂`　最近一次動靜 2026-11-15
+### 趨勢七：規格驅動開發（Spec-Driven Development）　`方向已收斂`　最近一次動靜 2026-12-11
 
 **演進：**
 - 🔥（估） **opsx spec-driven-development-toolkit**（6/19）：CLI 工具強制要求先寫規格文件才能執行 AI 代碼生成，早期單一嘗試，已被 HN flagged，社群接受度尚待觀察
@@ -259,6 +263,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔥🔥（估） **spec-kit**（9/12）：GitHub 官方帳號釋出規格驅動入門工具包，固定走 spec → plan → tasks → implement，中間產物（規格、計畫）可審查；一週新增兩千多星，尚無使用心得
 - 🔥（估） **nick-vels/skills**（10/23，GitHub Search 523★）：描述想法後自動寫規格、拆任務、實作並對照原始需求檢查，附進度儀表板；規格驅動時隔 6 週再現新實作，僅星數佐證
 - 🔥（估） **ryugi**（11/15，GitHub Search 501★）：mockup、設計文件、白板與驗證報告可直接留言，留言送回給產出它的 agent；規格之前的中間產出變成可回饋介面，僅星數佐證
+- 🔥（估） **Elephant-Goldfish**（12/11，dev.to 8 讚）：全脈絡 agent 與人寫規格，再由多個沒看過討論的 fresh agent 只靠規格分五階段覆核，寫不出來就代表規格不完整；規格完整性驗證變成固定流程；單一作者轉述 Google 內部做法，無外部覆現
 
 **代表模式：**
 - **ANMA YAML 合約**：架構邊界寫成合約 + Hook 強制驗證，讓便宜模型也能守規（0/20 vs 13/19 實測）
@@ -291,7 +296,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢九：跨 Session 記憶層／知識庫　`方向已收斂`　最近一次動靜 2026-11-07
+### 趨勢九：跨 Session 記憶層／知識庫　`方向已收斂`　最近一次動靜 ↘ 淡出・2026-11-07
 
 **演進：**
 - 2026-05～2026-08：早期四條路線——格式標準化、codebase 文件自動化、團隊共享、取代官方記憶——皆單例，無後續採用回饋（5 個節點，原文見 [[topics/community-tech-patterns-archive]]）
@@ -352,4 +357,4 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - [[entities/claude-code]]（多數趨勢圍繞的官方產品）
 - [[entities/boris-cherny]]（Loops 哲學影響多條趨勢的設計取向）
 
-%% 週更撈料水位：週更已收至 2026-11-27（規則：.claude/reporter-rules/community/weekly.md「community-pattern-trends 趨勢頁週更」）。2026-09-23 健檢：趨勢一曾於 07-02→08-15 44 天無新節點，08-25、09-06 又有新進展；agent-channels 在 patterns 無節點（只在概覽表列名，最早見 06-27 日報），不補進趨勢二；趨勢四 30 天檢查：patterns「模型使用策略」09-06 的 MaskShift（工具呼叫相容層）、magnitude（本地推論後端）不推進路由方向，故標淡出。 2026-10-17 淡出檢查：趨勢一對應的 Hooks 與自動化在 patterns 有 09-22（用未公開 function hooks 做輸出風格外掛）與 10-04（sloppy，PHP 債務掃描），皆是同類再多一個工具、不推進「強制取代建議」，不補節點；趨勢五、趨勢七對應類別 09-05、09-12 後無新節點。趨勢三 10-06〈Context Is Like a Fridge〉是任務分流判斷框架，不另列節點。趨勢二、趨勢九演進條列已逾 12 則，精簡屬使用者裁決。   2026-10-24 撈料：行動裝置遠端控制的 ios-mcp、iCTRL 是 agent 反向操作手機，不推進趨勢八；Claude Code 團隊官方 code review 部落格（10/16）談壓低人力審查時間，不推進趨勢五；memtrace-public、ai-data-extractor 只是記憶類再多一個工具，不寫進趨勢九。 2026-10-31 撈料（節點 10-20～10-30）：記憶三例 memory-forge-rs／scope-recall-hermes／open-second-brain（10/27～10/30）都以「記憶可檢視、可修正、來源可追溯」為賣點，屬趨勢九「同類再多一個工具」，不另立節點，下週若有第四個獨立實作再議；趨勢九演進現 13 節點已逾 12 上限，2026-11-01 主編裁示：最早 5 節點已壓成首條一行並搬 archive「趨勢九演進封存」；本機記憶工具群補為一個 ⏳（估）節點，不升等。 2026-11-14 撈料（節點 10-28～11-12；趨勢二演進 14 節點、趨勢三 13 節點，依上限精簡）：補進 claim-check（趨勢一）、context-mode（趨勢三）、Aq（趨勢六）、t3code／cc-desk-tunnel（趨勢八）、Anthropic 記憶三階段（趨勢九）；runner、downshift-ai、aido、rsc-harness 都是同類再多一個工具，不寫進趨勢；趨勢五對應的多代理 PR Review 11/09 是 PR 說明折疊呈現，不推進對抗性設計，維持淡出。 %%
+%% 週更撈料水位：週更已收至 2026-12-11（規則：.claude/reporter-rules/community/weekly.md「community-pattern-trends 趨勢頁週更」）。2026-09-23 健檢：趨勢一曾於 07-02→08-15 44 天無新節點，08-25、09-06 又有新進展；agent-channels 在 patterns 無節點（只在概覽表列名，最早見 06-27 日報），不補進趨勢二；趨勢四 30 天檢查：patterns「模型使用策略」09-06 的 MaskShift（工具呼叫相容層）、magnitude（本地推論後端）不推進路由方向，故標淡出。 2026-10-17 淡出檢查：趨勢一對應的 Hooks 與自動化在 patterns 有 09-22（用未公開 function hooks 做輸出風格外掛）與 10-04（sloppy，PHP 債務掃描），皆是同類再多一個工具、不推進「強制取代建議」，不補節點；趨勢五、趨勢七對應類別 09-05、09-12 後無新節點。趨勢三 10-06〈Context Is Like a Fridge〉是任務分流判斷框架，不另列節點。趨勢二、趨勢九演進條列已逾 12 則，精簡屬使用者裁決。   2026-10-24 撈料：行動裝置遠端控制的 ios-mcp、iCTRL 是 agent 反向操作手機，不推進趨勢八；Claude Code 團隊官方 code review 部落格（10/16）談壓低人力審查時間，不推進趨勢五；memtrace-public、ai-data-extractor 只是記憶類再多一個工具，不寫進趨勢九。 2026-10-31 撈料（節點 10-20～10-30）：記憶三例 memory-forge-rs／scope-recall-hermes／open-second-brain（10/27～10/30）都以「記憶可檢視、可修正、來源可追溯」為賣點，屬趨勢九「同類再多一個工具」，不另立節點，下週若有第四個獨立實作再議；趨勢九演進現 13 節點已逾 12 上限，2026-11-01 主編裁示：最早 5 節點已壓成首條一行並搬 archive「趨勢九演進封存」；本機記憶工具群補為一個 ⏳（估）節點，不升等。 2026-11-14 撈料（節點 10-28～11-12；趨勢二演進 14 節點、趨勢三 13 節點，依上限精簡）：補進 claim-check（趨勢一）、context-mode（趨勢三）、Aq（趨勢六）、t3code／cc-desk-tunnel（趨勢八）、Anthropic 記憶三階段（趨勢九）；runner、downshift-ai、aido、rsc-harness 都是同類再多一個工具，不寫進趨勢；趨勢五對應的多代理 PR Review 11/09 是 PR 說明折疊呈現，不推進對抗性設計，維持淡出。 2026-12-12 撈料（節點 11-24～12-11）：補進 PreToolUse 筆記升 hook（趨勢一）、Fleetlayer（趨勢二）、cache-tax（趨勢三）、Venndetta（趨勢五）、Elephant-Goldfish（趨勢七）；intent、localix-code、ARTEX-CC、useagent 是同類再多一個工具；HiRoute、Ollama 本機模型是路由／成本同類再多一個；antigem、Termux 老手機、icm-architect、clipy、cloudroom、session-vault 不推進趨勢八、九；趨勢六對應的 Kettu（12/07，並排顯示 40 多款 agent）與 Corgi 同為跨 agent 並排介面、不推進，趨勢六、九補完仍逾 30 天，標淡出。 %%

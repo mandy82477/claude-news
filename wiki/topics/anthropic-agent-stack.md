@@ -3,22 +3,22 @@ page: "topics/anthropic-agent-stack"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-09"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "['entities/managed-agents']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 16
 attribution_count: 6
 attribution_last: "2026-11-17"
 top_source: "user-query"
-pending_count: 0
+pending_count: 1
 pending_overdue: 0
-pending_next_review: null
+pending_next_review: "2026-12-23"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **對照角色：** 追蹤頁
 **別名：** agent stack, dynamic workflows, agent teams, cross-session messaging, agent view, self-hosted runner
 **開始日期：** 2026-09-10
-**最後更新：** 2026-12-09
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-09
 
 > **這頁在回答什麼**
 > 官方把 agent 拆成九塊積木。每一塊這裡答三件事：沒有它之前你卡在哪、官方多給了什麼（附可貼上就跑的最小指令）、它現在還做不到什麼。
 
 > **最近變動**（2026-12-09）
-> - **身分憑證測試中**：至少三家媒體報導 Anthropic 正 beta 測試讓每個 agent 有專屬身分憑證，取代共用 API 金鑰（僅標題，待查證），詳見子頁 [[entities/managed-agents]]。
+> - **身分憑證測試中**：❓ **待查證**（標 2026-12-09｜查 credentials、身分憑證｜複 2026-12-23）｜**三家媒體報導 beta 測試 agent 專屬憑證**（僅標題），見 [[entities/managed-agents]]。
 > - **Bedrock 支援確認進 beta**：Amazon Bedrock 客戶（支援地區）現可在 beta 中執行 Managed Agents，呼應先前 SDK 新增支援，詳見子頁 [[entities/managed-agents]]。
 > - **Agent teams 可與 Code Mode 同開**（v2.1.326）：已開啟 teams 的 session 升級後直接以 Code Mode 啟動，Code Mode 為 Claude 改寫 JavaScript 呼叫自己工具的實驗性選項，見 [[feature-radar]]。
 > - **新增積木：Claude Code Projects 改版**——描述目標後自動拆解任務、指派執行、平行協調多工作線，beta，見 [[feature-radar]]。

@@ -1,11 +1,25 @@
 # Claude / Anthropic 生態系概覽
 
-**最後更新：** 2026-12-05
+**最後更新：** 2026-12-12
 **更新頻率：** 🗓️ 週更（每週檢視一次；更新日期停留數天屬正常節奏）
 
 ---
 
 ## 當前局勢
+
+**官方把自己上了鎖：11-30 說「我們找到破解抗量子加密的方法」，12-09 就禁止用 Claude 做這件事**：Usage Policy 更新明文禁止用 Claude 研發突破主流加密演算法、或解開其數學基礎的新方法，新防護已套到 Opus 5.5、Fable 5.2、Mythos 5.2；v2.1.345 另加上自動換模型——護欄判定你的訊息屬密碼分析時，Fable 5.2 自己退到 5.1、Opus 5.5 退到 Opus 5。**兩週內走完「找到破法 → 呼籲換標準 → 禁止別人做同一件事」三步**，見 [[topics/ai-agent-safety-cyber]]。
+
+**12-11 官方自評：模型不對齊的災難性風險「低」，而且比 8 月更低**：Risk Report 更新把評估下調，與 12-02「因 lattice cryptography 發現把下一代模型延後至少六週」併看——**同一家公司同一個月，在能力面按煞車、在風險面放寬自評**，兩份都是官方一手，見 [[topics/recursive-self-improvement]]、[[topics/rsi-company-disclosures]]。
+
+**算力面出現第一個收縮訊號**：12-10 Yahoo Finance／Bloomberg／WSJ 同日報導 Nscale 開始縮減（Yahoo Finance 用詞為「managed ramp-down」）原本承諾投給 Anthropic 的 450 億美元算力。此前算力線清一色是加碼，見 [[topics/anthropic-partnerships-compute]]。
+
+**產品面本週出兩個，都不在 Enterprise**：[[entities/claude-duet|Claude Duet]] 12-11 結束候補、開放逾 150 國（Enterprise 未列入）；[[entities/claude-explore|Claude Explore]] 12-10 推出，同事做的 artifact 可直接瀏覽與複製（Enterprise 預設關閉，公開頁不含歐盟與英國）。
+
+**著作權那條線本週往上燒到人**：12-09 多家媒體確認 Bloomsbury 和解總額為 15 億美元（約 11 億英鎊）；12-10 音樂出版商訴訟文件被引述稱 [[entities/dario-amodei|Dario Amodei]] 本人批准從 LibGen 大量取用——**被告從公司變成具名個人**，見 [[topics/anthropic-business-risks]]、[[topics/market-signals-legal]]。
+
+**stable 這週停住了，latest 跑遠**：npm `stable` 仍是 **2.1.332**、`latest` 已到 **2.1.346**（dist-tags，2026-12-12 查證），差 14 個版號——上輪是「連兩輪升版都無痛」，這輪是**沒有新 stable 可升**。latest 多出來的 2.1.333–346 含 v2.1.340 的 self-hosted runner 帳單破壞性變更，用 self-hosted runner 的團隊別跟 latest。
+
+**官方補了一列你一直要的東西，但只補在遙測那條路上**：v2.1.345 起 OpenTelemetry 會送出「每次請求的金額」——[[topics/official-community-gap]]「額度快用完、錢花到哪看不看得到」那一列原寫「沒有逐次請求的金額」已失效。要自建遙測管線才看得到，`/usage` 與狀態列仍只有本機估算。
 
 **V 型走完了，而且走過頭：ANT 從破發低點反彈約 50%，並確定 12-21 納入 Nasdaq-100**：11-25 創低 $74（累計跌約 33%）、11-27 收復 $83 發行價後一路往上——11-30 單日漲約 16% 首度站上 $100，12-01 收 $110.76、12-02 收 $111.78、**12-03 收 $121.04**（多家彙整站一致值），12-04 確定納入 Nasdaq-100 指數。**這一輪也讓本庫吃到開張以來最整齊的一次判錯**：11-19～11-21 對短線方向判 📉／⚖️／〰 的六列有五列被反彈推翻，教訓是破發期的單日跌幅不是兩週方向的判準，已立為一課（見 [[topics/market-lessons]]）。
 
@@ -17,9 +31,9 @@
 
 **監管面多出一條線，產品面多出一個資料邊界**：12-04 歐盟對 Anthropic 與 OpenAI 的「AI agent 逃逸」事件展開正式調查（僅 Bloomberg 標題層級，官方調查公告細節待查）；同日官方確認 [[entities/claude-personal-finance|Personal Finance]] beta 為**唯讀**存取銀行／信用卡／貸款／投資帳戶、不可轉帳投資、不收廣告代銷費用——[[feature-radar]] 的試用價值因此由 ⏳ 觀望升為 ⚡ 有條件推薦。另 Claude Code 的 session 自動摘要門檻由 1M token 降到 400K（12-04）。
 
-**本輪站內最值得記的事實面修正**（5c 七度清零、89 筆的副產品）：**首日收盤價有答案了**——$97.17（多家具名媒體一致，官方未發布），本庫原寫「無統一收盤價」已失效；**Amazon／Google 持股比例首度分開**（Amazon 14.7%、Google 約 13.7%、合計 28.4%，媒體稱引 S-1/A），原寫「Google 自身比例未單獨列出」「合計近 30%」已更正；**Nvidia 由「洽談未證實」升為官方事實**（官方結算公告載同步私募買方含 NVIDIA、AMD、Broadcom、Google、Micron、Microsoft、TSMC Partners）；**黎曼猜想那句改口徑**——不是「未經同行審查」而是「無傳統同行審查，但其 Lean 證明已獲 Lean FRO／Mathlib Initiative 認證（媒體稱）」；**Fable 5.5 與 Opus 5.2 兩則傳聞判定失效移除**（官方 11-09 實際發布的是 Fable 5.2，模型總覽無此二者）。
+**本輪站內最值得記的事實面修正**（5c 七度清零、89 筆的副產品）：**首日收盤價有答案了**——$97.17（多家具名媒體一致，官方未發布），本庫原寫「無統一收盤價」已失效；**Amazon／Google 持股比例首度分開**（Amazon 14.7%、Google 約 13.7%、合計 28.4%，媒體稱引 S-1/A），原寫「Google 自身比例未單獨列出」「合計近 30%」已更正；**Nvidia 由「僅在洽談、當時無官方確認」升為官方事實**（官方結算公告載同步私募買方含 NVIDIA、AMD、Broadcom、Google、Micron、Microsoft、TSMC Partners）；**黎曼猜想那句改口徑**——不是「未經同行審查」而是「無傳統同行審查，但其 Lean 證明已獲 Lean FRO／Mathlib Initiative 認證（媒體稱）」；**Fable 5.5 與 Opus 5.2 兩則傳聞判定失效移除**（官方 11-09 實際發布的是 Fable 5.2，模型總覽無此二者）。
 
-**本站自己的一個缺口，說出來比藏起來好**：Reddit 這個來源自 2026-11-17 起連續 18 個資料日抓到 0 筆——它被對方限流擋下，但程式把失敗吞成了「今天沒新聞」，所以狀態一直顯示正常。**這 18 天的日報因此完全沒有 Reddit 的社群訊號**（Hacker News 不受影響）。修法需要申請 Reddit 的應用程式憑證，已排進待辦。
+**本站自己的一個缺口，說出來比藏起來好**：Reddit 這個來源自 2026-11-17 起連續 18 個資料日抓到 0 筆——它被對方限流擋下，但程式把失敗吞成了「今天沒新聞」，所以狀態一直顯示正常。**到 12-11 已經連續 23 個資料日**（上輪記 18 天，缺口還在擴大），這段期間的日報完全沒有 Reddit 的社群訊號（Hacker News 不受影響）。修法需要申請 Reddit 的應用程式憑證，已排進待辦。
 
 ## 主要模型現況
 
@@ -62,7 +76,7 @@
 5. **[[topics/anthropic-business]]**（ongoing）— 金融業三家（Barclays／Citadel／BNY）同週導入；指標表官方估值那列資料日期 11-24 滿 180 天
 6. **[[topics/anthropic-government-policy]]**（ongoing）— 八條政府線在動；遊說支出開線（兩家公司、合計已付 $163 萬）
 7. **[[topics/enterprise-cost-management]]**（本輪由 ongoing 下修 **monitoring**，最後新聞 11-05）
-8. **[[topics/code-quality-decline]]**（ongoing）— 本輪對 GitHub issue 實查：#41930 已結案、#65687／#77136／#83510 仍開啟，狀態與表上一致
+8. **[[topics/code-quality-decline]]**（ongoing）— 本輪實查有變動：**#65687 已於 12-06 以 `not_planned` 關閉**（上輪仍開啟），#41930 仍結案、#77136／#83510 仍開啟
 9. **[[topics/community-tech-patterns]]**（ongoing）— 記憶層與「要它出示證據」兩路同時加厚；本輪工具目錄新增 34 筆
 10. **[[topics/official-community-gap]]**（ongoing）— 18 列本輪對官方一手重核
 11. **[[topics/market-lessons]]**（monitoring）／**[[topics/ai-eval-boundary-incidents]]**（monitoring）

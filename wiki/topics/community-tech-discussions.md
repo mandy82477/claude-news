@@ -6,12 +6,12 @@ domain: "🌐 社群"
 last_updated: "2026-12-11"
 last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
-days_since_news_subtree: 0
-inbound_links: 57
+days_since_news_subtree: 1
+inbound_links: 58
 attribution_count: 217
 attribution_last: "2026-12-11"
 top_source: "hacker-news"

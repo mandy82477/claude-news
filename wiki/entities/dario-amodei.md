@@ -4,19 +4,19 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['entities/dario-amodei-archive']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 44
 attribution_count: 84
 attribution_last: "2026-12-11"
 top_source: "google-news"
-pending_count: 3
+pending_count: 6
 pending_overdue: 0
 pending_next_review: "2026-12-13"
 pending_signalled: 0
@@ -34,20 +34,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-11
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-11
 
 > **Fortune 評論內容已查實**（2026-08-24，2026-09-20 查證）
 > [Fortune 評論文章](https://fortune.com/2026/08/25/airline-industry-dario-amodei-ai-distrust-safety-association/)論點：Amodei 陷入公關界熟知的「問題聯想」陷阱——航空業數十年前即學到絕不把「safety」一詞用於行銷素材；信任必須來自長期行為紀錄，而非訊息傳播本身，航空業的信任是靠多年無趣但扎實的安全紀錄建立，不是靠強調重視安全的行銷活動。文章脈絡：Amodei 因不滿 OpenAI 不夠重視安全而出走創立 Anthropic，如今自家公司也在創辦使命與商業壓力間拉扯。
 
 > **今日動態**（2026-12-11）
-> Hacker News 熱議（1500 分）：部落格指控 Amodei 推動 TRACE Act 限制開源模型，與其既有開源立場潛在矛盾（待查證，單一來源）。
+> ❓ **待查證**（標 2026-12-11｜查 TRACE Act、Impidev）｜**部落格稱 Amodei 推動 TRACE Act 限制開源模型**：HN 1500 分，與其開源立場潛在矛盾，單一來源。
 
 ---
 
 ## 現況
 
-2026-12-11，Hacker News 一篇部落格文章（Impidev Substack，1500 分）指控 Amodei 正推動美國國會 TRACE Act 以限制開源權重模型，惟未附本人直接聲明，與其 07-28 官方部落格「從未主張禁止開源權重模型」的既有立場形成潛在矛盾（待查證，詳見下方核心論述與 [[topics/anthropic-government-policy]]）。
+2026-12-11，Hacker News 一篇部落格文章（Impidev Substack，1500 分）指控 Amodei 正推動美國國會 TRACE Act 以限制開源權重模型，惟未附本人直接聲明，與其 07-28 官方部落格「從未主張禁止開源權重模型」的既有立場形成潛在矛盾（❓ **待查證**（標 2026-12-11｜查 TRACE Act、Impidev）｜**TRACE Act 指控**：單一來源，詳見下方核心論述與 [[topics/anthropic-government-policy]]）。
 
 2026-12-10，Amodei 獲選 TIME「2026 年度風雲人物」（ABC7 Los Angeles，僅標題可用，單一來源待多源確認）。
 
@@ -172,7 +172,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ## 參考來源
 
-- [Dario Amodei wants to destroy open LLMs through the TRACE Act? - Impidev Substack](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — Hacker News（1500分），2026-12-11 12:28 UTC（部落格觀點，待查證見上方核心論述）
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act? - Impidev Substack](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — Hacker News（1500分），2026-12-11 12:28 UTC（部落格觀點；❓ **待查證**（標 2026-12-11｜查 TRACE Act、Impidev）｜見上方核心論述）
 - [Anthropic's Dario Amodei named TIME's 2026 Person of the Year - ABC7 Los Angeles](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGZZdmUwdXk3RlZJNE9XUnQzVTgwRHVJb2swNUd3UDVXT25ycEV4a2xTWmdMeGhDWVd4amtyaGZuN1R4V3l1dXJrWFpoUzhmWE53bDU3djVTRXBBc0hGcTFINFl5VGtqT0l6b215VFlhNWJDY2h0UE1IS0NYOWFvN1lYRWdFVDNKemVrdm1KUXU4RjdyUWZCOGtnOFY2cldJWU1wd05DQkQyeVBLeFE?oc=5) — Google News／ABC7 Los Angeles，2026-12-10 16:27 UTC（僅標題可用，單一來源）
 - [Anthropic CEO backs AI pause on one condition - Fox Business](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5) — Google News／Fox Business，2026-12-07 12:22 UTC（僅標題可用）
 - [Anthropic CEO says US should only pause AI development if China does too - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5) — Google News／Reuters，2026-12-07 11:29 UTC（僅標題可用）

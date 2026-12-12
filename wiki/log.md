@@ -10308,3 +10308,22 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - [功能] 回報「轉知處置：無待接手」與實際派工附件不符（附件確有 H-2166d7），下次派工時提醒記者逐欄核對轉知附件後再填寫
   - [投資分析] 記者回報 The Information「Vercel/Plaid IPO 腳步＋Anthropic『文化契合』併購流程」六類包檔摘要過薄（無 URL、無日報對應段落），無法判斷是否動到 S-1 數字；留待下次 session 查原文後決定是否補判讀
   - [安全政策] devpractice 記者機械自查附帶測得 topics/coding-workflow-guide:425 既有待查證標記（Binance 偽裝面試攻擊鏈細節，標 2026-11-03）已逾複查日 2026-12-06、逾期 5 天，非本輪新增、記者無裁決權限，排入下次 `/wiki-lint` 複查
+
+### 2026-12-12 Lint 檢查點 1（進行中）
+
+- 已完成：A 段 1–5（六記者派工、兩層收報核對、語意分岔判定、新實體頁判定、overview 週更）、5a、5b
+- 下一步：5c（逾期待查證清算，egress official OK 可執行）
+- 回報行（暫存）：
+  - 收報核對：**6/6 位一次過**（形狀層九項皆有明確結果，0 退回）；行為層抽驗 W50 擲骰 N=32 抽中 **#9**（功能記者：`topics/anthropic-agent-stack` L41 舊語法改寫）→ 主編開 `git diff` 親驗：原文「（僅標題，待查證）」確已改為 `❓ **待查證**（標 2026-12-09｜查 credentials、身分憑證｜複 2026-12-23）`，標記日＝原事件日、探針取自內文、未下結論未改狀態符號，**抽驗相符**
+  - 月度蒸餾：非本月首次 lint（本月首次 2026-12-05），跳過月度蒸餾
+  - 3g 舊語法回填：配額 16 筆分五記者（人物 3／安全政策 5／商業 3／功能 3／模型 2），**實清 17 筆；盲區 18 → 1**（主編另改寫 `overview` 的敘述性字樣 1 筆為非觸發措辭——「洽談未證實」是引述已被更正的舊說法，非活的懸置標記；剩餘 1 筆在 `topics/coding-workflow-guide`，屬開發實務記者，交 5f）
+  - 熱度降溫（5a）：檢查 25 條（🔥🔥 以上），降 **3 條**（Message Threads API 🔥🔥→🔥、Claude Mods 🔥🔥→🔥、Claude Fable 5.1 🔥🔥🔥🔥→🔥🔥🔥），同步 entities 頁 1 處（`entities/claude-mods` 社群熱度 🔥🔥→🔥；`entities/fable-5` 的熱度表對應世代為 Fable 5.2 那一列、與 radar 一致，不動）；⏳ 逾期：15 條逾 90 天，其中 12 條已帶等效註記本輪跳過、**處置 3 條**（加註 3：`claude plugin eval`、Smart Reports、maxEffortLevel，三者查日報自公告次日起零後續，熱度本已為 🔥 下限）。Claude Code 通道現值已更新：`npm view` 得 stable **2.1.332**（本週未前進）／latest **2.1.346**，已寫進 `entities/claude-code` 與 `entities/claude-code-releases` 並改查證日
+  - 跨家榜單週更（5b）：雲端 egress 未開，跳過（`EGRESS: leaderboard PARTIAL (1/12 個網域)`）
+- 主編判定（至今）：
+  - **A 段步驟 3（語意分岔／死案）**：本輪無候選——3f 為月度項、本月首次已於 12-05 執行，六記者本輪皆回報「月度，本週跳過」，無人回報語意分岔或死案段落。直接跳過，不產生判定項
+  - **A 段步驟 4（新實體頁）**：掃出兩個達「≥3 頁提及且無專頁」的名稱，判定一建一不建——**Claude Ship 建頁**（7 頁提及：feature-radar 6 次、claude-code-features 5 次、claude-code-experimental 4 次，另散在 pricing／pricing-history／coding-workflow-guide／overview；它是獨立產品線〔Code Review＋PR Steward＋Claude Approvals 三個 PR agent、限 Team／Enterprise、按 token 從 usage credits 扣〕，事實現在散在計價、功能、實驗旗標三個領域而沒有家）；**Code Mode 不建頁**（10 頁提及，但它是旗標／選項不是產品線，家已存在＝`entities/claude-code-features#核心功能` ＋ `topics/claude-code-experimental` 的四階狀態機，建頁會與實驗旗標追蹤頁重複）。建新頁屬雲端不動手，見本機承接
+  - **3h 蒸餾候選**：六記者共提約 47 個時段候選，且模型／安全政策／商業／社群四位記者都明寫「例外 2（唯一細節出處）未逐條判定，請主編核」。時段蒸餾與封存會動到頁面結構（封存），屬雲端不動手，本輪不執行；候選表與三條例外的核對交本機承接
+- 本機承接（至今）：
+  - **建 `entities/claude-ship`**：觸發標準＝步驟 4「≥3 次提及但無專頁」；主編判定「建」，理由與散落位置見上方主編判定；雲端不建新頁（頁面結構改動），由下次本機 `/weekly` 步驟 0 執行，建頁後在 feature-radar 該列、`entities/claude-code-features`、`entities/pricing` 補 wikilink
+  - **3h 時段蒸餾候選 47 項的三條例外核對與執行**：觸發標準＝`page-lifecycle.md`「時段蒸餾與封存」；主編判定「候選成立但本輪不動手」，理由＝蒸餾要把條目搬進 archive 頁＝頁面結構改動（封存），雲端不動手；候選表原樣存於本筆下方步驟 8 紀錄，本機執行時逐項核例外 2（唯一細節出處）後再搬
+  - **跨家任務榜單週更（5b）**：跨家榜單週更因雲端 egress 未開（leaderboard）跳過，留待本機 `/weekly`。另：模型記者回報 `topics/model-task-leaderboard` 快照仍停在 11-29、本月無 12-06 那一輪，本機承接時一併補兩週

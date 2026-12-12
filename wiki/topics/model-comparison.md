@@ -3,19 +3,19 @@ page: "topics/model-comparison"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-08"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-08"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 3
+days_since_news_subtree: 4
 inbound_links: 55
 attribution_count: 29
 attribution_last: "2026-12-08"
 top_source: "reddit"
-pending_count: 1
+pending_count: 2
 pending_overdue: 0
 pending_next_review: "2026-12-22"
 pending_signalled: 0
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-08
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-08
 
 > **Sonnet 4.6 疑似已從模型選單下架**（2026-12-08）
-> BigGo Finance 報導稱 Anthropic 已將 Sonnet 4.6 移出模型選單、導向 Sonnet 5.5，僅標題可讀、單一來源，待查證，見 [[topics/model-comparison#選型細節]]。
+> BigGo Finance 報導稱 Anthropic 已將 Sonnet 4.6 移出模型選單、導向 Sonnet 5.5，僅標題可讀、單一來源。❓ **待查證**（標 2026-12-08｜查 Sonnet 4.6、Model Picker）｜官方是否已下架未證實，見 [[topics/model-comparison#選型細節]]。
 
 ---
 

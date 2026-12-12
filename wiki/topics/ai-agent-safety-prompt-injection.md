@@ -6,16 +6,16 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-11"
 last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 12
 attribution_count: 31
 attribution_last: "2026-12-11"
 top_source: "topic-watch"
-pending_count: 13
+pending_count: 14
 pending_overdue: 1
 pending_next_review: "2026-12-13"
 pending_signalled: 0
@@ -750,7 +750,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[📋 新增，定向補抓，跨類別] Madrona：整理 AI agent 被挾持的常見手法與防範**：論述層級，僅標題可用，詳見「## 技術彙整」
 
 #### 2026-12-07
-- **[📋 新增，定向補抓，跨類別] Howl.Link：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入，含示範影片**：首見角色反轉，與 12-01 ARTEX 事件關係未證實，詳見「## 技術彙整」
+- **[📋 新增，定向補抓，跨類別] Howl.Link：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入，含示範影片**：首見角色反轉，詳見「## 技術彙整」。❓ **待查證**（標 2026-12-07｜查 Howl.Link、ARTEX）｜**與 12-01 ARTEX 事件的關係**：已掃日報至 2026-12-11 無後續；官方頁面未查證
 - **[📋 新增，定向補抓，跨類別] Help Net Security：把被拒絕的請求藏進 agent 執行計畫，可能繞過原本的拒絕**：與本頁自我複製階梯第 3 階同類信任邊界缺口，詳見「## 技術彙整」
 
 #### 2026-12-01

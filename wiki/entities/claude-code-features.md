@@ -4,17 +4,17 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 15
-attribution_count: 50
-attribution_last: "2026-12-10"
+attribution_count: 51
+attribution_last: "2026-12-11"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
@@ -33,12 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-11
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-11
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
 > **最新動態**（2026-12-11）
 > - **文件索引**：Claude Code 文件索引新增 4 頁 Bash sandboxing 說明，含組織強制啟用設定，詳見 [[entities/claude-code-features#核心功能]]。
+> - **桌面版文件**：新增三平台檢查更新方式（Linux 用 `apt`），並提醒 SSH 內按 Create PR 前須先在遠端設好 `git`、`gh`，見 [[#桌面版文件時序]]。
 
 ---
 
@@ -118,6 +119,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 11-23：「Walk through in changes」逐筆走查 diff 裡的每個發現；Auto-verify 預設開啟，`.claude/launch.json` 設 `"autoVerify": false` 可關閉；本機安裝的 plugin 不帶入 cloud session；側邊聊天視窗提問不寫入主對話紀錄。
 
 **下載與安裝**
+- 12-11：新增三平台檢查更新方式——Linux 用 `apt`、Windows 按 Alt 開選單「Help > Check for Updates」、macOS 選單列「Claude > Check for Updates」。
 - 11-24：新增 Download for Windows、Download for macOS 兩個下載卡片；Windows ARM64 另提供獨立安裝版下載連結。
 - 12-03：ARM64 Windows 需 Claude Code v2.1.334 以上版本。
 
@@ -126,6 +128,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 12-03：瀏覽器網站授權分三級——「本次 session」核准最長 24 小時（提早關閉 App 則提前失效）、「僅本次」只核准當次頁面、「永久允許」（原文另有段落未列）。
 
 **SSH 遠端與離線續跑**
+- 12-11：在 SSH session 按「Create PR」前，須先在遠端機器設好 `git` 與 `gh`。
 - 12-02：新增 SSH host 上對 MCP 伺服器完成登入的說明、請 Claude 開另一個 session、終端機完成 `mcp-remote` 登入、SSH session 限制 hooks 執行（另有 49 段未列）。
 - 11-29：新增 SSH session 卡住或連不上時的排查指南，列出錯誤卡片對照怎麼處理、何時該選「在雲端繼續」或改用本機編輯器開資料夾。
 - 11-28：新增「SSH host allowlist 的套用範圍」小節（細節未載，原文截斷）。
@@ -192,6 +195,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-11）：桌面版文件改版，新增三平台各自的檢查更新方式（Linux 用 `apt`；Windows 按 Alt 開選單「Help > Check for Updates」；macOS 選單列「Claude > Check for Updates」），以及 SSH session 內按「Create PR」前須先在遠端機器設好 `git` 與 `gh` 的提醒（字數與段數未載）。
 - **官方文件更新**（2026-12-10）：桌面版文件字數由 273,923 增至 274,260，新增 23 段、移除 21 段（原料各僅列前 5／移除段落僅存雜湊無法列出）。
   - **新增內容（原文列出的部分）**：Session 列表 hover 標題列會顯示「Group and sort」icon，可點擊（細節待查，見下方已知問題）。
   - worktree 有未提交變更時，本機 session 關閉後仍留在磁碟上；分頁切換（Terminal、Changes 的 diff 檢視、Browser、Files）點按鈕即可。

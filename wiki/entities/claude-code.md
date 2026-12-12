@@ -4,23 +4,23 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 130
 attribution_count: 874
 attribution_last: "2026-12-10"
 top_source: "github-issues"
-pending_count: 13
+pending_count: 14
 pending_overdue: 1
 pending_next_review: "2026-12-14"
-pending_signalled: 0
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-11
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-11
 
 > **最新動態**（2026-12-11）
@@ -78,12 +78,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **版本：**
 
-- npm `stable`＝**2.1.332**、`latest`＝**2.1.337**（dist-tags，查證 2026-12-05），差 5 個版號。stable 這週前進 6 個版號（2.1.326→2.1.332）。
+- npm `stable`＝**2.1.332**、`latest`＝**2.1.346**（dist-tags，查證 2026-12-12），差 14 個版號。stable 本週未前進（仍為 2.1.332，上週由 2.1.326 升上來）。
 - **該不該升**：**本站核對過的破壞性變更已全部落在 stable 裡**（最高 v2.1.321）；2.1.327～332 無新增破壞性變更
   - 含先前只有 latest 才有的寫入邊界設定（`blockWritesOutsideWorkingDirectories`，2.1.314）
   - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設模型（2.1.321）
   - **升上 stable 這一步本身就會改到既有行為**，升之前先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
-  - latest 多出來的是 2.1.333–345 的新功能（含 2.1.339 Haiku 5.5 多平台支援、v2.1.340 self-hosted runner 帳單改走自己雲端的破壞性變更、v2.1.345 `/workflows` 恢復失敗工作流程），逐版與通道見 [[entities/claude-code-releases]]
+  - latest 多出來的是 2.1.333–346 的新功能（含 2.1.339 Haiku 5.5 多平台支援、v2.1.340 self-hosted runner 帳單改走自己雲端的破壞性變更、v2.1.345 `/workflows` 恢復失敗工作流程），逐版與通道見 [[entities/claude-code-releases]]
 
 **近期平台與文件異動：**
 
@@ -117,7 +117,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-12-08｜查 1.4x longer、hidden experimental mode｜複 2026-12-22）｜**XDA：開啟 Claude Code 隱藏實驗模式後用量額度撐 1.4 倍**（2026-12-08，僅標題）：未附官方開關名稱或是否人人可用；官方文件與 changelog 未見對應項目。
 - ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21）｜**TestingCatalog、Crypto Briefing 同日報導 Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：路由依據與涵蓋模型未附。
 - ❓ **待查證**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2026-12-18）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
-- ❓ **待查證**（標 2026-12-04｜查 400K、summarize｜訊 2026-12-10｜複 2026-12-18）｜**The New Stack 報導 Claude Code 自動摘要 session 的門檻從 100 萬 token 降到 40 萬 token**（2026-12-04，僅標題）：官方尚未就此變更發布說明；官方文件與 changelog 未見對應項目。
+- ❓ **待查證**（標 2026-12-04｜查 400K、summarize｜複 2026-12-18｜訊 2026-12-10）｜**The New Stack 報導 Claude Code 自動摘要 session 的門檻從 100 萬 token 降到 40 萬 token**（2026-12-04，僅標題）：官方尚未就此變更發布說明；官方文件與 changelog 未見對應項目。
   - 12-10 MakeUseOf 同向報導、認為「更快忘記」對 session 有益，僅標題層級，具體論點未附。
 - ❓ **待查證**（標 2026-12-04｜查 Vercel、extraction｜複 2026-12-18）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
 - 🔎 **查無官方**（標 2026-12-04｜查 security-review、deprecated｜複 2026-12-18）｜**Release notes 大改版移除 `/security-review`、1M context 等段落**：新增段落見 [[entities/claude-science]]、[[entities/managed-agents]]；移除原因未載。

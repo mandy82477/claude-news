@@ -8,11 +8,11 @@ last_updated: "2026-11-15"
 last_news_update: "2026-11-15"
 status_main: "active"
 matrix_role: "功能"
-days_since_news: 26
+days_since_news: 27
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 26
+days_since_news_subtree: 27
 inbound_links: 13
 attribution_count: 7
 attribution_last: "2026-11-15"
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **別名：** Function Hooks, mods, `CLAUDE_CODE_ENABLE_FUNCTION_HOOKS`（這支旗標從 build 旗標升到出貨的四階歷程見 [[topics/claude-code-experimental]]）
 **上層：** [[entities/claude-code]]
 **首次出現：** 2026-09-04
-**最後更新：** 2026-11-15
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-11-15
 
 > **最新判讀**（2026-11-15）
@@ -52,7 +52,7 @@ v2.1.288 為 mods 加了 `$.ui.selection()`，回傳使用者在全螢幕模式�
 
 | 項目 | 評分 |
 |------|------|
-| 社群熱度 | 🔥🔥 |
+| 社群熱度 | 🔥 |
 | 試用價值 | ⚡ 有條件推薦 |
 | 最適合 | 想改 Claude Code 行為、介面或審核流程的外掛開發者 |
 | 不適合 | 沒有能力讀懂第三方 mod 原始碼、又在放真實 API key 的環境直接安裝陌生 mod 的人 |
