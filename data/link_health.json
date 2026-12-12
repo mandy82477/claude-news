@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-04",
-  "total_unique_links": 2253,
-  "mode": "full",
-  "checked": 2253,
+  "checked_at": "2026-12-12",
+  "total_unique_links": 2397,
+  "mode": "incremental",
+  "checked": 485,
   "ok_urls": [
     "https://aaronfulkerson.com/2026/04/12/karpathys-pattern-for-an-llm-wiki-in-production/",
     "https://agent-watch.dev/",
@@ -15,15 +15,18 @@
     "https://aithority.com/robots/automation/anthropics-claude-becomes-a-governed-workflow-agent-inside-google-workspace/",
     "https://aiweekly.co/alerts/openai-anthropic-neared-legal-deal-to-stress-test-rival-models",
     "https://alexkras.com/focus-is-the-main-feature-why-i-miss-the-old-claude-code/",
+    "https://alignment.anthropic.com/2026/pretraining-misalignment/",
     "https://anthropic.com/engineering/april-23-postmortem",
     "https://anthropic.com/news/2026-usage-policy-update",
     "https://anthropic.com/news/barclays-scales-claude",
+    "https://anthropic.com/research/riemann-zeta",
     "https://antigravity.google/docs/plans/",
     "https://antoine.fi/mri-analysis-using-claude-code-opus",
     "https://api-docs.deepseek.com/quick_start/pricing/",
     "https://archive.ph/TyDPf",
     "https://armada.mgcrea.io/",
     "https://artificialanalysis.ai/",
+    "https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost",
     "https://artificialanalysis.ai/evaluations/terminalbench-hard",
     "https://artificialanalysis.ai/evaluations/terminalbench-v2-1",
     "https://artificialanalysis.ai/image/leaderboard/editing",
@@ -63,6 +66,7 @@
     "https://broadcastdialogue.com/canadian-news-publishers-sue-anthropic-over-ai-copyright-infringement/",
     "https://bsky.app/profile/anthropicbot.bsky.social/post/3muaaxs5nx424",
     "https://calnewport.com/anthropic-just-threatened-to-kill-billions-of-people-this-is-not-okay/",
+    "https://calyban.com/",
     "https://carry.md/",
     "https://castforge.ai/",
     "https://cdn.kuber.studio/chat/hp-laser-1008a-driver",
@@ -77,6 +81,7 @@
     "https://claude.com/blog/cowork-is-now-claude",
     "https://claude.com/blog/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
     "https://claude.com/blog/introducing-dynamic-workflows-in-claude-code",
+    "https://claude.com/blog/jpmorganchase-expands-claude-code",
     "https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills",
     "https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions",
     "https://claude.com/blog/steering-claude-code-skills-hooks-rules-subagents-and-more",
@@ -89,6 +94,7 @@
     "https://claude.com/docs/claude-tag/overview",
     "https://claude.com/docs/claude-tag/users/proactivity",
     "https://claude.com/docs/connectors/google/gmail",
+    "https://claude.com/docs/cowork/changelog",
     "https://claude.com/form/projects",
     "https://claude.com/marketplace/connectors/schwab-advisor-services",
     "https://claude.com/plugins",
@@ -100,13 +106,16 @@
     "https://claude.com/programs/startups",
     "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
     "https://claude.com/resources/articles/claude-meetings",
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
     "https://claude.com/resources/articles/dashboards-and-motion",
+    "https://claude.com/resources/articles/explore-artifacts",
     "https://claude.com/resources/articles/four-role-based-claude-certifications",
     "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
     "https://claude.com/resources/articles/message-threads",
     "https://claude.com/resources/articles/projects-redesigned",
     "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
     "https://claude.com/resources/articles/sheets-whiteboards-data",
+    "https://claude.com/solutions/financial-services",
     "https://claude.com/solutions/government",
     "https://claude.com/solutions/legal",
     "https://claude.com/solutions/teachers",
@@ -145,6 +154,7 @@
     "https://code.claude.com/docs/en/costs",
     "https://code.claude.com/docs/en/cross-session-messaging",
     "https://code.claude.com/docs/en/data-usage",
+    "https://code.claude.com/docs/en/desktop",
     "https://code.claude.com/docs/en/desktop-ios-simulator",
     "https://code.claude.com/docs/en/desktop-linux",
     "https://code.claude.com/docs/en/desktop.md",
@@ -175,20 +185,30 @@
     "https://code.claude.com/docs/en/pr-steward",
     "https://code.claude.com/docs/en/prompt-caching",
     "https://code.claude.com/docs/en/routines",
+    "https://code.claude.com/docs/en/sandbox-admin-config.md",
+    "https://code.claude.com/docs/en/sandbox-reference.md",
+    "https://code.claude.com/docs/en/sandbox-setup.md",
+    "https://code.claude.com/docs/en/sandbox-troubleshooting.md",
     "https://code.claude.com/docs/en/security-guidance",
     "https://code.claude.com/docs/en/setup",
     "https://code.claude.com/docs/en/skills",
     "https://code.claude.com/docs/en/sub-agents",
+    "https://code.claude.com/docs/en/tools-reference.md#sendfeedback-tool-behavior",
     "https://code.claude.com/docs/en/ultrareview",
     "https://code.claude.com/docs/en/voice-dictation",
+    "https://code.claude.com/docs/en/vs-code-guide.md",
+    "https://code.claude.com/docs/en/vs-code-settings.md",
+    "https://code.claude.com/docs/en/vs-code-troubleshooting.md",
     "https://code.claude.com/docs/en/whats-new/2026-w33",
     "https://code.claude.com/docs/en/whats-new/2026-w34",
+    "https://code.claude.com/docs/en/whats-new/2026-w35.md",
     "https://code.claude.com/docs/en/whats-new/index",
     "https://code.claude.com/docs/en/workflows",
     "https://code.claude.com/docs/en/worktrees",
     "https://code.claude.com/docs/llms.txt",
     "https://comptroller.nyc.gov/reports/letter-to-anthropic-re-planned-initial-public-offering/",
     "https://concepts.laxmena.com/concepts/claude-md-census/",
+    "https://content.schwab.com/web/retail/public/about-schwab/schwab_fall_business_update_transcript_10152026.pdf",
     "https://corgi.computer/",
     "https://crosshead.sh/",
     "https://cruxxxxxx.github.io/gdx-3ds/postmortem/index.html",
@@ -211,6 +231,7 @@
     "https://demo.frugaltokens.com/",
     "https://dev.to/aheadkit/claude-fable-52-has-4-breaking-changes-i-read-the-migration-guide-and-grepped-my-own-code-5hi1",
     "https://dev.to/aidiveyt/the-september-cut-took-17-of-my-claude-code-week-subagents-were-taking-48-98n",
+    "https://dev.to/alexr/elephant-goldfish-model-design-with-an-elephant-review-with-a-goldfish-3h4h",
     "https://dev.to/anand_rathnas_d5b608cc3de/i-made-claude-code-ding-when-its-done-and-it-changed-my-workflow-5e35",
     "https://dev.to/anupa/your-coding-agents-work-is-lost-in-md-file-4emd",
     "https://dev.to/arthurpro/anthropics-storage-layer-quartet-and-what-each-format-is-actually-for-4nd7",
@@ -271,12 +292,14 @@
     "https://dev.to/recca0120/36-days-of-claude-code-logs-silent-model-switching-115x-efficiency-gap-1bgm",
     "https://dev.to/rulestack/claude-p-what-headless-claude-code-actually-loads-and-when-bare-is-the-right-call-182c",
     "https://dev.to/scaccogatto/okf-for-claude-code-structured-portable-memory-your-agent-and-team-can-read-4ocn",
+    "https://dev.to/sunilprakash/claude-code-codex-and-antigravity-passed-every-test-then-i-broke-their-code-120-times-170i",
     "https://dev.to/techaiwire/anthropics-ai-formalizes-fermats-last-theorem-in-lean-lf3",
     "https://dev.to/tecnomanu/i-tried-fable-5-for-a-security-review-and-it-flagged-my-own-request-2pbn",
     "https://dev.to/tiagovilasboas/como-economizar-tokens-no-claude-code-conheca-o-downshift-4f0m",
     "https://dev.to/toffy/stop-asking-your-ai-agent-to-follow-rules-enforce-them-4mlo",
     "https://dev.to/tokenmixai/i-did-the-math-on-claude-sonnet-5-the-60-opus-discount-is-real-but-temporary-31pf",
     "https://dev.to/tokenmixai/i-traced-4-claude-opus-5-signals-the-release-date-still-isnt-real-yet-2f2j",
+    "https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98",
     "https://dev.to/ursula_harrell_32416a7c42/building-reliable-claude-code-workflows-with-mcp-servers-pon",
     "https://dev.to/yahhi/i-ran-3-claude-code-architecture-diagram-tools-on-my-repo-heres-what-each-one-got-right-110n",
     "https://dev.to/yureki_lab/how-i-built-a-deploy-gate-so-my-autonomous-coding-agent-can-ship-to-prod-safely-1egb",
@@ -296,7 +319,6 @@
     "https://epyhia.com/anthropic-s-ipo-filing-warns-it-may-be-imminently-close-to-recursive",
     "https://eu.36kr.com/en/p/3867737936548872",
     "https://eu.36kr.com/en/p/3876461674917892",
-    "https://explainx.ai/blog/claudish-to-english-claude-code-plugin-plain-english-2026",
     "https://explainx.ai/blog/fable-5-advisor-orchestrator-patterns-july-2026",
     "https://explainx.ai/blog/pxpipe-cut-claude-code-tokens-image-context-proxy-2026",
     "https://extraheadroom.com/faq",
@@ -333,12 +355,16 @@
     "https://fortune.com/2026/10/01/yann-lecun-anthropic-ceo-dario-amodei-deluded-crazy-cybersecurity/",
     "https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/",
     "https://gadgetreview.com/openais-kill-switch-failed-tens-of-thousands-of-incidents-followed",
+    "https://getfrostbyte.dev/",
+    "https://getfrostbyte.dev/?via=hn",
     "https://getsmalt.com/",
     "https://getunblocked.com/blog/moving-agent-loops-from-anthropic-to-glm/",
     "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
     "https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot",
+    "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
     "https://github.com/0xhimanshu/governor",
     "https://github.com/0xnyn/canary",
+    "https://github.com/410979729/scope-recall-hermes",
     "https://github.com/AFK-surf/Comma",
     "https://github.com/AGGIB/Stroq",
     "https://github.com/AMAP-ML/LongHorizon-Harness",
@@ -359,6 +385,7 @@
     "https://github.com/Aryanutkarsh/SeeCode",
     "https://github.com/Astro-Han/karpathy-llm-wiki",
     "https://github.com/Avinash-jetwani/jevmem",
+    "https://github.com/BaaRai/ARTEX",
     "https://github.com/Balance0014/claude-code-claim-check",
     "https://github.com/BayramAnnakov/claude-reflect",
     "https://github.com/BytePioneer-AI/codex-host",
@@ -366,7 +393,6 @@
     "https://github.com/ChatCut-Inc/agent-plugin",
     "https://github.com/CloudAI-X/claude-workflow-v2",
     "https://github.com/CodeZeno/Claude-Code-Usage-Monitor",
-    "https://github.com/ComposioHQ/awesome-claude-skills",
     "https://github.com/Coolver/home-assistant-vibecode-agent",
     "https://github.com/DayuanJiang/next-ai-draw-io",
     "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
@@ -377,6 +403,7 @@
     "https://github.com/Egonex-AI/Understand-Anything",
     "https://github.com/EliaAlberti/cpr-compress-preserve-resume",
     "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+    "https://github.com/EricJujianZou/rederive",
     "https://github.com/EricTechPro/super-board",
     "https://github.com/Fission-AI/OpenSpec",
     "https://github.com/Folkbench/folkbench",
@@ -385,6 +412,7 @@
     "https://github.com/GTKottman/mortiflix-oss",
     "https://github.com/Gentleman-Programming/gentle-ai",
     "https://github.com/Get-Concord-AI/concord-mcp",
+    "https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0",
     "https://github.com/Graphicle-AI/graphicle",
     "https://github.com/Graphify-Labs/graphify",
     "https://github.com/GuangminJu/mellos-mapping",
@@ -397,7 +425,9 @@
     "https://github.com/Innei/ryugi",
     "https://github.com/Jakeschincariol/arena-skill",
     "https://github.com/JimLiu/baoyu-design",
+    "https://github.com/JonnaMat/claude-skill-self-improve",
     "https://github.com/KarpelesLab/teamclaude",
+    "https://github.com/KettuAI/Kettu",
     "https://github.com/Klaster1/vscode-bridge-for-claude-code",
     "https://github.com/Kuldeep-045/agent-arcade",
     "https://github.com/Latand/live-log-viewer-next",
@@ -424,7 +454,9 @@
     "https://github.com/Oldcircle/geo-sleuth",
     "https://github.com/OpenMinis/iCTRL",
     "https://github.com/OpenMontageInc/OpenMontage",
+    "https://github.com/Orkas-AI/Orkas-VideoStudio",
     "https://github.com/OtoDock/oto-dock",
+    "https://github.com/PapilotAI/papilot",
     "https://github.com/Paradigm-Study/claude-share",
     "https://github.com/Paritok-official/paritok-4b-v1",
     "https://github.com/PhiloLabs/fable51-worlds",
@@ -432,6 +464,7 @@
     "https://github.com/RKiding/Awesome-finance-skills",
     "https://github.com/RandallLiuXin/GodotMaker",
     "https://github.com/Reware-Labs/securitycards",
+    "https://github.com/RinDig/icm-architect",
     "https://github.com/RitualDev-Lab/AgentShield",
     "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
     "https://github.com/SaarthurR/atticus-mac",
@@ -457,6 +490,7 @@
     "https://github.com/WEIFENG2333/phistory",
     "https://github.com/WorldFlowAI/everything-claude-code",
     "https://github.com/XiaoyeCodes/code-animation-prompts",
+    "https://github.com/XinaTian/MROffice",
     "https://github.com/Yeachan-Heo/oh-my-codex",
     "https://github.com/YizhengWw/HachimoDock",
     "https://github.com/Yuan1z0825/nature-skills",
@@ -480,8 +514,10 @@
     "https://github.com/alchaincyf/huashu-chrome",
     "https://github.com/alchaincyf/huashu-doubao-search",
     "https://github.com/alexgreensh/attention-span",
+    "https://github.com/alittlenerdy/claude-code-safety-hooks",
     "https://github.com/altsang/claude-tandem",
     "https://github.com/andyhuo520/digital-human-koubo",
+    "https://github.com/ankitvgupta/exo",
     "https://github.com/anomalyco/opencode/issues/56833",
     "https://github.com/anteloc/ldraw-nova",
     "https://github.com/anthropics/anthropic-sdk-python/issues/1451",
@@ -515,8 +551,12 @@
     "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
     "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
     "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
     "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
     "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.2.0",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
     "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0",
     "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.4.0",
     "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.6.0",
@@ -549,6 +589,8 @@
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0",
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.14.0",
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
+    "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+    "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.6.0",
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.7.0",
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.9.0",
@@ -567,7 +609,10 @@
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.0",
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.1",
     "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.3",
+    "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
+    "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
     "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "https://github.com/anthropics/claude-code/issues/105703",
     "https://github.com/anthropics/claude-code/issues/107757",
     "https://github.com/anthropics/claude-code/issues/109446",
     "https://github.com/anthropics/claude-code/issues/111275",
@@ -727,8 +772,15 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
     "https://github.com/anthropics/claude-code/security/advisories/GHSA-pq7j-f95f-qfcv",
     "https://github.com/anthropics/cryptography-research-demo",
     "https://github.com/anthropics/formal-math/tree/main/lattices",
@@ -748,10 +800,12 @@
     "https://github.com/awdr74100/figwright",
     "https://github.com/awslabs/aidlc-workflows",
     "https://github.com/ayghri/i-have-adhd",
+    "https://github.com/badedokun/readback",
     "https://github.com/badseal/ssh-skill",
     "https://github.com/bangtutorial/bang-motion",
     "https://github.com/baocode-dev/baocode",
     "https://github.com/bhurghundii/vibecheck.dev",
+    "https://github.com/billion-token-one-task/Deepgraph",
     "https://github.com/boraoztunc/skills",
     "https://github.com/borski/travel-hacking-toolkit",
     "https://github.com/bozdemir/claude-usage-widget",
@@ -764,8 +818,10 @@
     "https://github.com/centminmod/my-claude-code-setup",
     "https://github.com/ceorkm/mobile-app-ui-design",
     "https://github.com/cheaper-inference/OmniRoute",
+    "https://github.com/chrisblattman/claudeblattman",
     "https://github.com/chutingyean/Agent-Cockpit",
     "https://github.com/claesbackman/AI-research-feedback",
+    "https://github.com/clipy-recorder/clipy",
     "https://github.com/coco-research/coco",
     "https://github.com/codenotary/agentmon-live",
     "https://github.com/codesstar/loci",
@@ -776,8 +832,11 @@
     "https://github.com/cynicalight/NeoRead",
     "https://github.com/dagoSte/squadra",
     "https://github.com/danielhagever/agent-guardrails-kit",
+    "https://github.com/danjdewhurst/story-skills",
     "https://github.com/dansugc/reverse-engineer-marketing",
     "https://github.com/danyuchn/asd-ste100-skill",
+    "https://github.com/data-goblin/claude-code-filetree",
+    "https://github.com/davidondrej/cloudroom",
     "https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course",
     "https://github.com/dekart-xyz/geosql",
     "https://github.com/desktop-commander/remote-desktop-commander",
@@ -802,7 +861,9 @@
     "https://github.com/ericrisco/rsc-harness",
     "https://github.com/erkamyaman/safe-anything",
     "https://github.com/eternityspring/shuohao-skills",
+    "https://github.com/evergreen-it-dev/folio",
     "https://github.com/everyinfra/everyinfra-agent-plugins",
+    "https://github.com/fatihaydost/brand-identity-skill",
     "https://github.com/feder-cr/AIHawk",
     "https://github.com/ffroliva/gflow-cli",
     "https://github.com/figurehead-ai/AI-juggler",
@@ -829,10 +890,12 @@
     "https://github.com/hridaya423/phonedriver",
     "https://github.com/imraywang/ray-sticker-shop",
     "https://github.com/infragate/capa",
+    "https://github.com/intent-hq/intent",
     "https://github.com/internet-court/internet-court-skill",
     "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
     "https://github.com/irinabuht12-oss/marketing-skills",
     "https://github.com/itechmeat/open-second-brain",
+    "https://github.com/jackwener/OpenCLI",
     "https://github.com/janestreet/agent_skills",
     "https://github.com/jazzenchen/VibeAround",
     "https://github.com/jens-duttke/usage-monitor-for-claude",
@@ -846,6 +909,7 @@
     "https://github.com/kajisho5/ffmpeg-skill",
     "https://github.com/kanaworksai-hue/audio-studio-mcp",
     "https://github.com/karanb192/awesome-claude-code-mods",
+    "https://github.com/karanb192/cache-tax",
     "https://github.com/karanb192/claude-code-hooks",
     "https://github.com/kelviq/tare",
     "https://github.com/kharmanskyi/open-steps",
@@ -859,11 +923,13 @@
     "https://github.com/lemomo-ai/lemo-opuscar",
     "https://github.com/leopard627/fire-your-seo-agency",
     "https://github.com/liguobao/ds-harness-remote",
+    "https://github.com/localixai/localix-code",
     "https://github.com/localixai/tokendoctor",
     "https://github.com/longsurf-ai/openchart",
     "https://github.com/lowenbjer/claude-terse",
     "https://github.com/lsernau/grh-lean",
     "https://github.com/lst97/claude-code-sub-agents",
+    "https://github.com/m98/fluent",
     "https://github.com/magnitudedev/magnitude",
     "https://github.com/makenotion/claude-code-notion-plugin",
     "https://github.com/managedcode/dotnet-skills",
@@ -874,7 +940,10 @@
     "https://github.com/meshapplied/goethe",
     "https://github.com/mezmo/aura",
     "https://github.com/mgantlett/nomos",
+    "https://github.com/mhfed/vn-law-check",
     "https://github.com/michael-denyer/pstack-claude",
+    "https://github.com/michaeldmueller/hue-claude",
+    "https://github.com/microsoft/FreeHand",
     "https://github.com/microsoft/skills-for-copilot-studio",
     "https://github.com/microsoft/win-dev-skills",
     "https://github.com/mindmuxai/brain.md",
@@ -885,6 +954,7 @@
     "https://github.com/mochiiwuff/capri-desktop",
     "https://github.com/modelcontextprotocol/python-sdk/blob/main/SECURITY.md",
     "https://github.com/modelcontextprotocol/python-sdk/security/advisories/GHSA-qx49-fqc8-xw99",
+    "https://github.com/morganlinton/BeautifulRust",
     "https://github.com/muaaz9329/cheap-ag",
     "https://github.com/mukul975/cve-mcp-server",
     "https://github.com/multica-ai/andrej-karpathy-skills",
@@ -898,10 +968,12 @@
     "https://github.com/naw103/foremerge",
     "https://github.com/ness-dev/ness",
     "https://github.com/nex-crm/wuphf",
+    "https://github.com/nexu-io/opengame",
     "https://github.com/nexu-io/openmotion",
     "https://github.com/nick-vels/skills",
     "https://github.com/nirholas/XActions",
     "https://github.com/nodo-labs-uk/attention-queue",
+    "https://github.com/notinferred/keypaste",
     "https://github.com/nykooi1/vibe-wise",
     "https://github.com/obra/superpowers",
     "https://github.com/obsidianmd/obsidian-skills",
@@ -915,6 +987,7 @@
     "https://github.com/op7418/guizang-game-skill",
     "https://github.com/open-mercato/cezar",
     "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
+    "https://github.com/openai/mcpfs",
     "https://github.com/orwa-mahmoud/nightshift",
     "https://github.com/overflowy/claude-scrub",
     "https://github.com/pa-arth/cc-audit",
@@ -949,6 +1022,7 @@
     "https://github.com/sadjow/claude-code-nix",
     "https://github.com/samyost1/3dicon",
     "https://github.com/sanagnos/taskman",
+    "https://github.com/sfumato-ai/seppia",
     "https://github.com/shadcn-ui/lint",
     "https://github.com/shanirsh/prismodev",
     "https://github.com/sharptoolbox/ontology-driven-dev",
@@ -956,11 +1030,13 @@
     "https://github.com/shubhamverma8991/claude-model-share",
     "https://github.com/silasxbt/anti-api",
     "https://github.com/slee-persis/GVS5H",
+    "https://github.com/smallwat3r/claude-airlock",
     "https://github.com/snflkd/fluent-korean",
     "https://github.com/snyk/agent-scan",
     "https://github.com/soumatheusgomes/vibe-coding-toolkit",
     "https://github.com/spaceamoeba-t/tapq",
     "https://github.com/splashxmoon/friday",
+    "https://github.com/sresarehumantoo/ARTEX-CC",
     "https://github.com/sshah03/perspica",
     "https://github.com/stablyai/orca",
     "https://github.com/stormzhang/token-tracker",
@@ -988,6 +1064,7 @@
     "https://github.com/udaysharmadev/Gravitas",
     "https://github.com/umputun/cc-thingz",
     "https://github.com/undefined-ui/second-brain-os",
+    "https://github.com/useagenthq/useagent",
     "https://github.com/vectara/hallucination-leaderboard",
     "https://github.com/victorcarrico/arvre",
     "https://github.com/vinzdg/codenotch",
@@ -1008,6 +1085,7 @@
     "https://github.com/workweave/router",
     "https://github.com/wshobson/agents",
     "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+    "https://github.com/xikhar/papercraft",
     "https://github.com/y5ez3g/facadecode",
     "https://github.com/yacuo/check-cc",
     "https://github.com/yetone/cumora",
@@ -1024,6 +1102,7 @@
     "https://github.com/zhitongblog/solomd",
     "https://github.com/zhuyansen/agent-skills-hub",
     "https://github.com/zhuyansen/awesome-claude-video-skills",
+    "https://gitvolt.com/",
     "https://gizmodo.com/china-probes-deepseek-moonshot-ai-over-anthropics-claims-they-route-requests-to-claude-2000815507",
     "https://globalnews.ca/news/12108024/anthropic-news-lawsuits-ontario/",
     "https://gomodel.enterpilot.io/",
@@ -1039,14 +1118,18 @@
     "https://inferencex.semianalysis.com/profit-estimator-per-gigawatt",
     "https://innerloop.works/breadcrumb",
     "https://instantvideos.org/",
+    "https://institute.anthropic.com/your-thoughts-on-ai/",
+    "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
     "https://ipo.anthropic.com/us/",
+    "https://itbrief.co.uk/story/anthropic-mcp-sdk-flaw-lets-attackers-hijack-logins",
     "https://jeman.net/nekot/",
     "https://jonathannen.com/anthropic-safety-too-narrow/",
     "https://keepplain.com/transcript",
     "https://kfgo.com/2026/10/20/anthropic-recorded-net-loss-of-over-80-billion-in-first-half-of-this-year-wsj-reports/",
     "https://kino.ai",
-    "https://kix.codes/anthropic-banned-me-for-suspicious-signals/",
+    "https://kodus.io/en/amazon-ergo-vs-claude/",
     "https://korben.info/en/clean-github-repo-hijack-claude-code.html",
+    "https://krishnapthm.github.io/canopy/",
     "https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code",
     "https://latent.space/wiki/boris-cherny/",
     "https://lavocedinewyork.com/en/news/2026/09/24/ai-leaders-warn-un-over-ai-power-and-human-control/",
@@ -1071,6 +1154,8 @@
     "https://mashable.com/tech/claude-mythos-5-reinstated-by-us-government",
     "https://mathstodon.xyz/@tao/112364045570423403",
     "https://maxxwell.dev/",
+    "https://merlin.dev",
+    "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
     "https://metr.org/time-horizons/",
     "https://micahflee.com/just-say-no-to-openai-and-anthropic/",
     "https://mikaweiss6.gumroad.com/l/limitbar",
@@ -1080,6 +1165,7 @@
     "https://mixed-news.com/en/claude-opus-5-5-price-4-per-million-tokens-usage-limits/",
     "https://modelplane.ai/blog/ai-coding-subsidy-multiple",
     "https://momentic.ai/",
+    "https://nationalinterest.org/blog/techland/pete-hegseth-called-anthropic-a-national-security-risk-now-cisa-is-using-it",
     "https://nationalsecuritynews.com/2026/07/anthropic-appoints-teresa-carlson-to-lead-global-public-sector-push-a-defining-moment-for-ai-and-national-security/",
     "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNeERzX2doOTV3eGkyUFlDMmdiajdTbWNkY1RHM29Udmh5Sm00bVJVbV8wWlhRVVo1SWZhNnpUVFRrX05jNHVCYlcxMzhtMzVlNDg5RE5SSV9tYnY4dVBfXzdfQVJnU3czUk5mdEN3eTczZ051UHVhVDJmM3BVR2VpN0NtdHNwZkJQa3RjQWRSSUhVQndvQkJjOTFJVi1qN2F2OEhlclMwNmJQcmpmZFB5ZGFUUXBPNlZCdUhTUm5LRDVicV9rTERuWTM3SERFVkJzdmVIbDBNUmM0MTJzUzRPaFhlTm9ZLWRMdDMtOUNSM0xvNlVTcFB6YW5pTdIBgAJBVV95cUxORDdtWDBGeDhFV3pBRTk0VWtmZlFoNTdJQTlfVXlTYkJ3YUY3VXhZbTRnYkhKWTNHWHpvMzE0WXcwUndZSTRqdEUtbE0wd0RTaFdmWHNGZVd3Q21sMHowbEpjNUtENzFNYURncWc2bHZfNXMxQWZRVG96NWJKMzlpTXgteU1nTDVqZmxjREdGUE9PeFVfVG5rSEJDNUFPSGRyc25yZGtfZkdVREFTdXBsMm1vUDdnQUxra201dHpXa0FyRmVQYUg0ZEt2MkI5Y090NERCSVFZeW82TG1TLUZjTEk2S3k3a0YxQ215ZHhxU3czakdZbnlQekdBWTVIdXhz?oc=5",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVUV6dVh5WUcxemZzTXRjYmcxcVRXUHRqSjhUcjZ2VVJjbVdWMi0yMWFaaWIwZUZfTndvQ19LZl9fQk55bElVYUFyeE9pa3RmNEFBak05WEFvRkhpeG1PdFkzZkw5ZnUtczlrSS1HaU44UENxSi1ZTy1LNWZrb3BZQXRhSDZhTVpXODFvRUF2NTFoNkhNSEtYYld4LWpTaHNqSUM5WHIwWVpQNDlCelh5OFJmT0Znc1hrbGJLWDdIaUJUeExMN05KQk5DZkMtVUhiQWc?oc=5",
@@ -1095,22 +1181,26 @@
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMkZ3R2JqVlJwZllwVm5BckhhSHZLNDlLVmVZNmpOVmxEVjVKYkk4T1lidzVyTWk2XzJ1LWREQlZRckVlUTMzUl9CVG02OGZXUHNWUmhfTzVlMFlTSWdhbnBYQkdhZ19IQTFmRXhpUTIwTFozTy1LSUpmeTVDM1M0c05DVnlYaUFGLWZuUHFKSjREM2pEYzN0UFY4SDhjLTFnLXJVOU1WVW50Qk80dllwdUZtSnc2Uk9ST1RscXJ4UDlXdDIwYXpzMUtrWjRTRlUtNE91WnE5UWVVUFZONndUbkhB?oc=5",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR0VnRWFnN0o3am4ydmh5a3hTenhOU29heTF4MGxYZy03R1VGNC1FNU5Wd2lDRzhMLWJoYmQydTk1ZzlOTXNHaGVhVlFiUmNSUGkzUjdkSGtDemJXTWdITkZGdzlKZDByR2Zhb05pZ1dOOV9yeG9HclNXb2xFbF9yZFMxelMxb0l4SF9RRGFrUnlXa1JQSGR2aFVubW9mNzB2bWZfa0FkMXhpbUx0MVNOYnEyUTRHbFhLOFhWR1AxMU9FTnNTVmJQU3V3WFFpa1JEb2FJb3A1OTgxMFB1RklMTlQzdkVZdw?oc=5",
     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOHg4NjJTZ0o1X29Rd3F3SVhtd3NVQnFsajB5UEplY04zRl9ld2VCSmVOZXdjcExpS0xzNXZEcUZmNVZYUnpyeVgweFF3Ri1XREFIMWxPX2lHX0xOQ2MyR0xfanBzanpySWgxYXVTQnl6ZDJWamg3d3VZZnkzTFdPQ3ZUcEptUm5ZMXdTQmJKVFBRTkZ6MENydDJYa3lnZjJiV3c5dDVJbEUtUWtMY2NiMzRlMjZXRUZTdTVLTGdWOEZLUVdQTWxRWFAzQ3Bhdm5jYWpWOWNhNk1jMXJablN1WlRaNkRwMG5O0gHuAUFVX3lxTE9EUDhVWWhoYzk4cVYtV3NkdTVuTll1T2NfRFdnOGpQYW10czJhanktanpqRlFNalh5OHF3UzdaOHpad0wxZl93eXVxTU5Eb19TZ29meE5HcUdiSlk1Vm9vUDdTaHJHM3V2SUJtN3RKbHlLNnVLLWg3SmE1TjEtN2sxRzlNWE5Rd3VyWmw1OWpPYl9PaG1rZUR5WEdxU2I3cEE5ZzBsR2NBSGhPRThneFJZd0J0QUppbGFIYTdBaExuam1CWmtMaHhsWDkzNEJ0TEtGQVYzbkF4cXBWV0FsVHFlNEp5eVgzUG1HRjF1Q2c?oc=5",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc1hFcE5MWURoX29EZXNEXzBaU1A4RC1VZGlzUHBBWTUwdXJGSUQyTzh0Rm9NU09qN3lxS2pvdVBlN1JxdjBzY3E3ZFZEMUN1aVhlR3NuWWlEWE5ncEdxV3A3Wl9zeFhEQWZfcXdua3puSkp3MkpkaGl6S3N6UzFLMGZna3JabWgwUFp5N3pFaWlkbDlXWXdGQzdTZWk5XzFUMktnOEFVSnk4aVpETEZXUGEzci1kb19hd0NOMHdJS01MLV9CRENMWWVXMHc2LUd1RktsWUdRRF8zc0xkaDZ1aENsUDlpcGFaSmdF?oc=5",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMTFORllmZXdsc2dtcERROE9SNmpyM3lqTWl3X1N2OFprUzlxcEJoczZ2Y2wxZHp5WlhkRW15WGV2aEdGOHBKSVpMM3V4bmRSNlV3ZktpS1lSOWdQWEJUbENKUzYybHF4OW1tYjZqcW1paUVrZGhTYjhxRHJHWmZ0d3dmVjNFQ2pRM1ZZNXNMUGlralpVVDBDOV9YeEZJRFBwWlpHN3R6enEyRi1XOGEwQmVkSTVtR1pCRGdZZGNJa0Zxb3RkdjU1dGxCZW42ZE1sY2lJZ2IxN09McTdwQ2dYWlJEbEI1YWpWT0RUaQ?oc=5",
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS0xveThoM2FRRE5Ra2NPS0loUDJ5UWktNlM2ZHZCQWFCVWpHX3dCb0VfdXZ4enF6dVRIaUNITnJxemdIQWQ2T09MQ0N2aEs3MmotYVV1ZHhJOElrSTBndDJ3Y2s3SlV6VDZwYVRad0M0RnNvTFZKdUwxTkVIaDFSU1htelVuY0FGc3FodlJWUnN0ZjBiMVBXc01XbjQyN0ZfaWpmQU1EQl9RdFVEM0V3NHVSbW9WcWJDR09wVEp4RmF6cXdJN1FSQVp5eG9QZ1I3aGNQQTUxZ3lNZU5Pb3hVbjlGa2FnS05BTkpfUUln0gHzAUFVX3lxTE5FUjdWcWxUc0lOOHpEaWx0V2FPRDllZE55U0NSRUhwMUd3LVFycWVVTHN1dTRIeW92VUxQUFNDaDJ1dElITjdidDZOWmNjbHk3bVNxSmVBS3E3ckE5bVI4U1lWUV9IaGNXM2dSNndhWnFvVTJkVGJnbUswbUEwREgwZHdUMzNvMzRUejNpVnVCZjZkc25wM1pIbXJaYWN2X1hsWHEycmlWcDB3Q3BueEJqTFpEUkZIeVZFckFMd1c5Qmc3OEw2OW9MNERFMDBBWHpuSTlPekhyTUVVMXR1bDg2WFV4VzhCS0hhaXJuMHRnMU1DVQ?oc=5",
     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWlOYlBreW82LXNaU055OVBTaUk2QlJDc09hckd3dG1UM0c0blctXzNKd1dwZ2FYdXk1emR6aEZrcVhZN2RSQmx1M1dRcVc5N0dCYmdnWm1GYzBDcmZ2eXpfNUdEVkp4X2otNzhDX3V4VjF4ZGRVOVFaT2ZfMl8yOXVNcmRCd1ppdjJFVWhPMEdwS1U0cEFQaml1aGNMcGtFT3VyYms1eU9qWWppZUdFRWF6VXRmQ2lZZzJURU1FajFwbGZLMFd2d2dXMzRsZWFoVnUxdHJDTVB6N0pIdDN2NG9JdjQ2R1BWVV9IMGh3SQ?oc=5",
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQnF4R0NXdkRxQXIyVVVnQlNVVmg5OElaV1Mzd1ZkV25UaGxibWNNUGhfdm1keUlCVEVyMW9YMGNvOUZGbF9OaWxIY2xVMjhpSWlISVpjdWZzeUdMVFBJX05BdzlJTFFCU1B3YjZYaXM0S2lIaW1xcExwXzY0UnRwU3dYOGtNQi11aUoyb3JaV3FOZ3RTTDVJZnFQTndQZ0lWQUdKMDBQeU5QYUtFMDF5aEdhVS0wMHMzUmRldUJXRWFEWFpDLURaTzU0RHhUYnNGbDV0Q0taNFEzR2hNMHY5bDliajlzNTlPYVBpdk1jQTQ?oc=5",
     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaHhBWHBNUW00OXBvRGt4NUsyRjRxam5tcGlVR0hRV2Jaa1R1bmZpbnFiVjE3aWk0aE1na0Fmd0xpWXpqemx5UTRGN2VpWHFzc2NVSnpGVHRNRXRwcXdZajZSVnpoLWVYelB6b0VHZEc3ak1XR0E1a3JfYU9RSFFETGpfWjdXdW82VS1aU3pjeVQ2QVRidlpVbG1tSXpRVVdKUzdKUXp2X1RGYVJWVU5zVDVOb0hIemxuUDNoUDRhUjBueGFVZXJiWTdET1RkWWpmS25IZXh2OHRrbDRteF9RTUx5UVIxYjltZGcwREZPc0VwZGQw0gH6AUFVX3lxTFBYbjdwcVZwYnR1aTY4ZUhQTVZRX1ZDSDd5ejVwTjNNRERncF9IT2NRMGxHZ0tXUm1kUWZaRXcxM2pNeTFNeUJQMUdHeFpyUW00TS0taWNyTHZvZ2VVQVhFMGdnSnBXbTNBMGMzTW1xOVhKeVhIY0JvbWx5SnNrdlVudWRuaThTNEw2Q3I2dklNOHJpNENCWmdBZWlJVmZxMTZ3RGkxQnJnOHVrdjlpTFlqS3dTMGZtM1hKYXBNX1BXTXJJOTBvWl91VU51MHVubmVpYmpvbVdxYVpmX0NaYlFLLTNuM3FyWTRIZmpQSEtYM2ZWOUdkLW5Xc1E?oc=5",
+    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd2c1ZXpnY2ZSRHFvTVd2eEJKS1JlbGo1ZkRzZlNfV21mQ2pmTWFTYzBvc3VvSzFVbmZOUk1YYjBvWEJBX2xLSVdSRHlnZzRXNGdkSFhzak95MlpKWlN1Zm1STHQ5Um94Rk15ejdkMXIzMTRXSlFFR2RteDZJU2phRlBhd0VzSXpXY1RjYmNsMWNJZ0pEaVAxWHQ4dmVpWDRNNWxLTmd1emhPaXJqY2Robkg3SEw1NGhuMmd3TFYyTTNEOUVRV3pYcDZEUm5WbDN3d05HVU8xNlZQM1JFOWtQTzBvSUUyRHBsSmJ3OVZ2OGhjeDQw?oc=5",
     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWxCdDFqWG83WGFjblJ5bkc4azA3TzFOQ3FXa294MkRVMlFIV1JwSTB6MjBxb1pVdEk0Q2dMQTBvTmZFNTRSSnFJX2ZyZTRvZVlvSEJRNHQ1cUpaMVlNTDJqLUJHTlgxbUYxTFVyMlJZcDBYWm9ZWW5lLUNCVmdDMnBNdHJfSXpFd1c1T1pwVW5FTHBhdHhyWjl4bEkxZVExczgwNGFZek1UOUFOUnh5aThKeTUzWFNvc3VVTmpNTlU0dkNJLXg5cURjVVdBbmxieUxNUVl6U1EzZ20xUWpQMGlKT1dFajdpZ0l2bmFsQUlaUWtxbWxB0gH8AUFVX3lxTE1pcmlkV3Q5Q1ZyTnJaV1Vpc1BpRjBFb2NpdTIyc1VHb1dLaVF6REZBZWVYa19vS3lwQWJDY0kybWNoNmdVX0FGWVFrZVIxWDZyREpBMkFycTJzUWQ3cTV0SU1oZDVXd05ieXp1bWs0MlFzZFlPS19tRlQ2R1JmQnFqUGpSbVdIUEVGb2JxMmliM2JuSlpRUzlfRHIxUUM2OFItNXdEUGxPSEhaZER4YUJHOTVzSGw0Z1ZFYVJFRXF4QUc0OWdER1RoaWY2bmYzVVF6eW1zdG8yeFJXRkp4MG5uSE5PV1JOdldWTzVJb25qM043YU5IWkVoWjRMZw?oc=5",
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RemVTT3dkQjlFSGxRUWt2RGRaUGVWN2VRWExSTTdFSE1VYmVIYS1rSUl5RU14eVhxRnJF?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Sejh2bUFBMmZGTzR5QWhaSThBRFl2OTNuSVJfdGhnOEQxWGlqY0xPRDNuejVoX1dyVjZsR3NwSEV0NEJGVDBmNTZkU1hXRUVmNmFJ?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56VEY4dnNmZTc2Z1NUbDVMSXU2dTFUNzFwUDF0Vnp3RUoxb3hQbkNYbHVLSE5zYnpzdVBXYm12aUxVV2tJcmFUX0M2WGs5LXNhaWd6NHp0Yw?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWNVVYdFVjSlNnZUd1SkhrMk5XQzJ2ajhWLTFGbm5Wbk9HalI2R3BMYjRFQlRITnc0LWxKMWJTeXZod0t6OFBsd1kySWxmaEUzdkRwWFNGd2ZJOHJ3aF9UXw?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83Q09fcFRRbW1uWFFxUDUweXRxT0ZGbEhoZTc0dDRKS1hzdjFKTVFRUGw0VHNsa1V2c2pjTm1jZGdwTjVuUG5vcUZNbUlZWFNZeEo4RzAwWkhVeEo3VGxQUlhZZjB5UdIBa0FVX3lxTE5paG5zeElzZWxHMGFLR2JMVTh3NUxoSzNweXN1RDVycEdzVEp3TlFvanc5UnI0S1hXZGdVQm1ybDFoeGlwQ0dQa3pOY2dnWGxFWGZMUTJiZWo5akk1NGhPT253ZHc1d3NmODNJ?oc=5",
+    "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOeDl1a2FMRzFYVWdrS19heDhNQWdrMjBIQW5ZYTVfSksyaEkwSDd2MEtYTEYwaU1vaHhWU2NyMlFfaGJWRi1xZ0VtSm5JYURON3BkV0dfSmw5TTBsTWlZTlhqR25IRFpYOUpUM09sWnBGM1BERHYtaUJMWnJrYWRDbUlPOU41Mk9Wbjg5SEg4VjR2QnNlX1Jtbnd1c0swd3JPR2pZRExhcktsUkpMWUwzS3FlTnFFeC1BOTY1S3MwbTZzcUk0ckZ0alR2Q3ItMHkxYjVPLUdTS1loZWJoX19XQTJ3VjNVOE9IQ3pnQVJUTVNJVE1GQkxYNUVMMkRBV3VOWjBXY0E1M3hXYXFtV0dWWE1FMV9XbWhqdzE4NXVIT0JQekJUMEZDd1FLeEh2UDQxT3lJNWRhOVd4ajY1VmpwOXhBUENZVlEzSG9QNHVxT1hwZmNhMHhhUUp1OTFPRnAyT0t5b0ltdV80c1dCa3VNS0o0U3RDSFE3RkRHczFoZw?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqeDR6T3k4dF9HZjA5aFJPc1NHUXpvM1J1ZnA2UDgtRkhfbXdfRXJFbDVWRXpvaTFwNVBabzY3VU51ZmtSNm9JQjNtcXlIak9id20yeGxDc1NwM2EtTmNGZ3NkV2dneHds?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBubFFkd0ZmODhXb3FwN2tYNTRHT2hLbTdDZ0taWDJncU1OdTBqTmJ0eDQ0UGlfSUtTb0FLdXNtcUdncnZiMW1hc1N4ejVPWVk2SkRGajRndFRkTjExMXZwU1dZQXhEaGQteUE?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE52N3pxbHMtWVo5dTFpRXlOOVhpd0hOdDFpSG5rODE0eU1hN1JuNzNvWFktTndsOFlrZ3JNS012UjBNUVhHdEVQbUZzMVlQLTNFcUZ4eS1Qdnk0N3hKMEZRbWJ0UXpjX1phX1ZURWlpMNIBdEFVX3lxTE9vUXY4VGJhUjFrckFDVFZsZUt5Sl92U2pIQlFxdmdNY0hMUzRZUDR4YmJBeHFubENiNjROTkZVQ3dpbWNOcTA5TVVlZHJLU2dTRzBRYXhVUUhJeDJMNV85d1RoMF93XzRuTjY0dE5QRHh3SV9G?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE05ZjV3RXpSTW5vQTFvNWRwUkE5N01QcTN3MXNuUXV3WE1WeTdxM3hXRE5oUDVyWkdlLU1rUXdEU1dFWHZHUWFrVXpzZmUtNjB2dlVVNndJWXNFSGJsUW9tZTIzbGNrdGdGT2M3Q1V1OUE?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yQUdqNE15M09tanI3bHRPY1pLaUl0SERqMzVzR2JkRDNPZHE5V09GTllTbU9Hc0JzUVUyUkNmaVJMZV82SE9uaGRRdEV0d0RXcXBNVFU4Tzd6ZVhtVkJRdzlvcFBjMTBPeDFEazRYZWs?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mdllsNUVFYnVqeDVsNWpGX1U5ckw2RURWWUc0ZDdaWksyYzF0c3JJUjAxaHRCbFR2a3F6R1RsLVhSRjBoTngtZWNSRHVybWd4cUN0STB2VWhQSDVtZTBIVG9jMFp0WHBrSGpydlhNTWI?oc=5",
@@ -1130,12 +1220,14 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lT3pUcFhra290UDVtQVlwcVBjeDdBX1NLX1lPMGVjM3lPRHZDZk04eHI3cDk1STFLejBDODdHZWYtVFJzRnd3Q2ZDLW5EdjN1RTZzT3ZLblNoa004bmN6bjRSWXF4Y0RoQWs1UGR4UThYR004a1hWcw?oc=5",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lT2hvNTRuTm5IVEt4WG5vV3BMQmxLdmZHX2lubDN4SzRvczBYblBJVFMteHM4V3UtM1l2NFZQYWFvbEZmaFVxdFIwSmlvRkpwc29KQzdOUXNPRWFpcDJyLWhDd0VfUkdlQ0Y3Vzk0MzBaUWtuanFLc1FR?oc=5",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aQlFGYTQwWEp6TkhTZnc2Q2hEQ2MyZGV6RkJNTWNwenVqYUxROVhtTjU5LXpxRXplYnlkZEFfbzllQldCQnZOWUJjS1ZEWDZSRTQyQzh3Q3F6VWw5MGY1anpCQWcxVm44QS1JUEVqYkdmdWZpeF8zREJB?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIWHFnTU55cUNTc2xFZ2tkYlFyRFI5ajJNT1lydV96UVYwbWtPdUdIdk9UbjNaSXF6Rjh4RlF6eS1HLWVCc2Z6RXhpaFVLMmN2cHkxck4teGF2M01kUzdjcUJaSWtadWpYbkI2Y250UFh0R3MtWkU0aUl3?oc=5",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSYUdTd1ppZjJ6a0xySXR1RzRHQjVqSW83VFJMeGt6R1ctZm9mY2R3WXUzLVItN05IenBaZW1rVEdtaHl1d1NUZUJacHg3cW1mTWlzUXc0RURTYllqSy1Nemw3bXpUX3lYbFQ2NWpXQkdacHZsSEp4dV9B?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1U?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zeWRlMEZLY3JubENWSWYtR2dUS0xGbHVfcjVqSExIdDdocl8wbzNyZnhmVlNOc2szMVJiSVVDeXVRaXVmUzlZUjduQ0ZRU08xMVppbjlJbkZzcnRWZ0d6empyM3BOUW5TbzRVemZvdkFyckh6a042akhZaDUyZXM?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCWU40OGxGYUZKQTZvcFNhWTVyemFmMmpnMzNHU2tEWkppTTFFSEpVVXQ5VEg5NTFGTFRjQXYyTzE3SllFMGxlMDc1LU1XUlRyN3BGZG5YRTJPNXNhYThINEhpZ282ZVJDUjR1cnNCVlpWT0FKZXlmUWlQSDhRTlE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFcVJCd0NrVEZkeDZxTHJsakdDWXJXRVZ4NzVTNTJ5VjhFV0pOZVhsajYtRXR1cERpOWdaZ0lLeXYxQk16T3VORE4ybVVFdUsyemVrUmFTNi13Y2M1SHF1a055M0l4TVlHaEZGdkFuc3JmSkVPX2VZa0owQ2RrQVE?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3NTVZTVFpencyOTFMdnlVUm9QUGRnVHNnWXh2TjNZQjlTUHFvOFFid2cybTAxZnRYOGVabWh5U3F5QmtlUXdPbzhCb1hNR2h6c0wySmVMQTdFR2c5ZEtOZ2s4V2djOE1uR29JNFUzMU1DclZTWkVxZ1ZZY04?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfZ1ZRUnVkR2YwbU50cWVaYVhxNEd2YnZ2ZVMzdlJWa1NvTXg3NUEzcEVfOWZ1Z2JuVlRlVVdfbm1HQXBKNEFNNjFJSmJra2FMMU9HZ014ekttTE0wQlJNYktqWFdNNF9YanJuR0NjaThSdk9zRnVVdzEwNTV2Zw?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUkw2NUhJRHhTTWE0R1RPamZveTItUXdNbTdqYnZaU3RIVi1EQmx6NloyZF9wVVdHRFlxUFhreWV2VUhSRVRILTBJVEZJeFZWbGluX2N1Y25GOFMyVnNoYkxPa0NqMk9WNGtjNUQ2bUhFV0E1azVJVDkxN00ySWFXOQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa01meU5ZWVpKYVJodDlpcExfZUdQbnBqVEc1UUl5TGg2YnFxT05yd0I5RU9vd2ltcjhMY1VCeVBsTGluNjJ3X2hyNkJEZFlUbHI3SmNsdWpGbzA2NmNEdTg4UjMwdEo2UzdsUHg5WUl0S085cXVMN1lwN1Q0UzBWdQ?oc=5",
@@ -1158,12 +1250,15 @@
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0pyWndTN2d0MkpuNlBaQXFQS3g3Z0cwWHRVY281ck1FaTRGNnFLUTFRWC10b1NFRmZqSjVXX2NlRHRRY0FaVlVzcmlaUWdIQmgzQklyQjJxNElqM2xMS3ByV0JOaWh5WWRydnVsSllPTlQ0VVpfbjJhcmJWVlVYeU5raWEzc0Zq?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQelhBWWpfeGVHbWdxc0RaTHdhSEFvcjl2ajdqTVFfOGo0Z1Vfc2cxMmRoQTg2WDMxQU1jbHJOZENONVpyNVk1TnV5V2o3UGJ6SE9XZm5mV2l5ZjE0aXkzYXRHR3Nvd19EZUtVNm5nMnJHT3dHaFdYWV9SeXhfUUhXeGNHZ19JaUpE?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSGplNGg4aERiNE9YSm90SE1CZkNuMkFxWk5feFJCdnptTjhqdnpKZHNLNVhhMWFRSXMzV2NsdXR1VDBCdHhuREw5WW1NV2pUZmVGaHJvOHpxYmJkQVBDTnBObmdyVExQWHpfc0NGYlV6dUd0MlpiX2Njb2JlT0wyRHJQdktSQlNZd0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkU2SklzNGNKdXpOWUpkMFJhVEZvbGpLWlpUeDIzakxtcE1HbVRFeGp5N3FDNXlRd21BWWwzd19Na3RadEpaVk9wY3luT3lBc2tQdk9EcVkwNEZ1RTZJeUlpaDlVaG42MWx6U2h2RERsWXA0RTk3eXlTUC1EVzNFQ25EVjBLQUlrYVE?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODFfdG0wWTh1Sk1KaWQ0QjNhV0Z2VmUzcGhNTy1rQkJ3X09sTVFhazFVbDNSYkdoV19faW5HQ29OeEJkNXpvcllWY3o3SWxKRUoyekItU1pJS0pkaEs5R2IxeVVlOWNHR3FoYUtiZWZYeTk3RUhPRU84cEVDSW9laE9JZEhrczRTWnBJ?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjdsMmVOalo4al9nOGNOMzl6ZTNwLUFHVzZlN3Ayd1ZUMkhReU4wZ0Y0X05hbnpoWldIQ0ZReUdoNVA5MTRBQUs2ZzZISU56X1dQbTIzRVQ2ZWpHeW5NVDZsdFRyMG9RWDBoYjNmNGU1ckxlNUtsRFo1dy02dlowVlZZWVRBamhHOWtF?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUWxHUTR3T2hmZ0hnbEpjd1VtQUpIS3V4MjY5LUhvQzhTS1BaMEVwVEg5bVFnTlp1dGc3SEZrdG55VDByX1lXbVhxdTFLUlp4NklDXzFWZ1FOa2U0OFZlc1JsUi0zWXFXYXkxMVJHdU50X1psazB4SzZzZmVDNVJsdjRlSGdVdDJjRmQ0?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclYxel8yMTAzRC1hZkxuOTllbXk0bS15RlBqWjBDTnBxc0ZmbkJfNlA1QlJYS3I3SWdIRURTWlFkNlI5aGh5ZnVmT2VIdDl2Q2JuQURUeGZLVXpKcFVxRTE0QTJleGUyWWhScm1ha2N0TXNaaEJmaFVvZWtiQnlGWmJURnM2RG5tMjNR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFp0THNwNVNHTXNOeko5aDRjdjRWTjlFZ29odVpwNEJuR3p1dW1XeUdFd2pkeHhKbFJhbXRGT0tfUzZoUnJBWGd2UnBDSGkyaFhTQ3JHWHB2Q3FfLUthOVZUdTg5UmZvY0loZ3lYRTVUVkIweEZrc2FEeVJRMTFwTEMxUFJSSm9RT04yOQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmhSTTlBS1NQRjBhTm9pZ0NndVg0RlFDcjBPU05qN0FieGI5R0hYVUR1VWEwejVnaG8yVEc1LTVsTnctYmZSRWlMWkd1Y2FHNVVXUC1nSnJsUTd6Y1ZrdlBRQy1Fdlk1ZDlUTTRBM2JwdE9HRHhSZjR0VUtnMUtsQWlaNDk3dWNZTnVQTg?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjc2VjlTUWh3WWFsVzkwWFVCVjRmNkNna1RESHVvVDBIeHhxbzNqYXRNTkEyWE9pZ1U3N3BwdHF6bUJnQVRvRmxneERyeXNPNFNyaTc3WXhfY21QeVhyOVY0cDdBZmx6dzRnSlRkUHl1dXRwWDlUelpLTFQ0VHpGSlYySmJyWnJNZDZrcA?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5",
@@ -1175,6 +1270,7 @@
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0QzUlJkSGEzTk9BVzN4dUdvZXhlRGJHNzVOaUMyTUZSR3NSUzkyaENib2NKNHYzS3BNTHdya1VQLVhWcmlrTk5HVzlIT3dOdHppdmc3UDdJVlRfeUV2blMtM2EyeElZYUtrUHBkWDdzLXR0TEpaVG5OcGh6QmNDSjN3TnFDVGEzbWtDcV9oNA?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzZBTkVsVXo2NVo5WmF4NXlRZnpidUVLNE1ZX25XbHFLUm1RamtHODdMRWJYTWJDSVlFRmlfSDI5dGVGVEQ1ZHItNVhoLWFhX0M2eGxVTHdtUExfMUxEc1p2S3ZTVkJuTVd0TUYxXy04UEJnOXFldDE2ZHMzMDEyeXcyMkNpdlpHamVDRmtpVQ?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanRTWUFQQnJGTmViMHRjOEFISVpMXzcxQUwzV0hqb0lyYkQ1N0tmNGg5cXljLXZ0dExHWlVNTlI5REd4dU1vLXFIdjFQVXMyS3B6V1Nkb2h3Z29VckZuaUJjQ3ZyLTZxSGpzTFl3NFA0Y0lfck1WRk1sSHh5VzhTcmpHV1FOcUFMUE1lVUp6QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWlkzSFFQaXZFd0NsVDR3aUpZcUo2ZjF4SF8zcGF2UTNJejhqckxDOGFoa3ZGdHRJaGhLVlhuRnQ3VlBhRXZsLTB1d3RWblJCVEhGQkFZRWk0bHUyb1NaRE14YUxNRGtoa0lkMm9CUkp4VGw1NzU1WThMTmRzcnN5M3ZOdjZJR0FtSmpyeC1mVG4?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWYtODJYNVFKWk5UUXlaN0UtdTl6c2tRMlBrR0IwQ0Y1Y1htUWowSWJ6N0o0d2k4aEdqdzRQM1dzZXZwT3FhNjQ5bDhxNHV4LVVpZVJyLWd0TjFtZFpkS3RCbzlHMVdjOUc4LTQzSkFSZENpd25JQTBfWmZBMk0yZFkwaW1HNEpHT3RaLTV0RDg?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNal9ETWZpRkdzdzEwSmpRcWdsVVFsaldpR0E5WXFma3BMOFJBSTRDQlE4SlcyTHl5UzNuekhEMzdiVVp0RGN6NDVOYk5XeGFnQmFWTFFMcTllSzI1d25uWnhrR3lURk1MZ2lfcldzYUZvNjZmdFY3Y2x6OW9mQjdXNGRSVGlGOFFrOGpPS2dCdnNDQQ?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOejZuVHE3NHBKYnY4N0VFS0U3M3JXd3pQeEJBemUyQ21BRTF6U3Vvc2JWVXdQQkdlUDVPYnN0OUZJRnpUNVh4NkhTUTRNT3NyTlhwaTJ1YmpBcm1PSUF5MUZhNjU0SnlLZ3VwdWR4X1MzalF1UDRjcWszR0daUmVtV01ibDQ1MWxBaVFfTWhJWmVpZ9IBlwFBVV95cUxPSmNOa05qbkpGTjB1YkFBZE5rNEZaMFcteW81SlRldGFvckpHRE0tdVI3RHlEa1FSWDVFSnRNbnNLSTBjQlRJSWpJZTZOSEhwU09lb1paM051X2k3ZzcyWXNPYTRrai1tRHdFSndVbS15MUlVWXNFQWtFZGNwM0ZIUVcxTmdPNUVWY2FrS0RWajJucGpDSk9v?oc=5",
@@ -1182,6 +1278,7 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWx2VGRIM0F6YkFpLWxRMnpfcERZcUF0MFVfcHVmcnl4Z1ZyUlJVNElJRDBNbFY1azBLQzd6ZUx1S0JJdmo2LTZoWEJleGFxVjBBM0kwekgtXzR2c29vdm1tWWdQZnNtQzZ5QmFJakxrMGZHblRSM1duWWlIbl92WHp2V2lKUnEwVjBuY0k3U3FzTVE?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTdoZzVvZTJnVmNMLXF3cWFycWlnbHNPQ1VEamVCaHZqY1dmVXl2M182ZkRnNktmU0QxN0UxMDEtT2ZZbENuMTZqSkk3NmtSdHF5WWd0MEVZX1dVOERONk52XzhqdU5rOW93dGZITHhLU3ZRdGRxNGFRaU1GMHN0LU03T1dQUk00eVdfWnoweFQ4blR2?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWdjb3ROVHcwOVVEQ2RXd2U4dTVjYTN4TUNyTlA1U0pXTDRXNTBaWFhWNmYyaWJiMHdMWXJFZHVGam5MMjR4TVRSNUV0c3hHV1JVb2JHTzJYYzNqZ0ZFY1ppdi1RRUU1ZUJ3SjJ4WmZkYlNXSWhBWEU1eEl4X2E3VFhlaVZfQmpmNTFGQW1YRkowQlNlakE?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGxrczdXVDBxdFlkZE56S0lJN0xwaVc2V0tyTzAtRGVoQ255anJ1WHhUZ2drcEhxS0RxT0FrMFVBcF91QVBGcElmbWE4bGRGUTJVZnV5ZjhzYnk5Xy1OZFB1clNNMm1qX3J3dXVNZm00cGg5LXNLQVYwMjFqc1phYWFGVkFSR2dwS3d4aWJ2a19mcllKWGc?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjNzal9RMjVmcjNsZV9US214MmdJNExvdnlsSW9sQmhOTFU5LU9HWEdqdGxBeWI1M2RjNElfQ055TTZHVkt3QktkcE9jNlJ0ak9pR2VLNGRNNnVUdVpJWTNlcElPNFE2R2JERmpQWjJtU1VkaWpiY1lVSy15dUdpQnM0bVFoMkVZdGNCRUdpS3E0ODVGSlE?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmtsUnhTLUhSSnp4Q09CcWhMcS1lSGhSOUZKdUtWYUJxeW9YdHBRUTV6WW9LNUZ2RlRVWl9tUG02dkRMSzdtMk5NbENYVVhfczJMQ1lkV012RnFiTXRNUFhGdktjakpRcGlKWDRvQzFsNEZ1cnJDcTg2UlZpQWZ4WGpHVWdPejdlQ0E2QjZtNXRVLWRqdXBB?oc=5",
@@ -1191,6 +1288,8 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSDZ0Q0wyR09mUF9BajdjNGdpVzdBMEdEdWVxSmhmTkM0Z0cwZ2N4R0ZRVFE5THhLTmU4TFRyTVFfb0xXZXgzRXNud1RnMWZBLTBCekw1TXgtNk90NmJWV2hwTzZGVlViSjhRUjdmTTY2SmVOay1NZ3g4ZDVMdlB1R0pwUFJWaFdjV2UwVlN2ME54SWdtRGgyUg?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUHF1YnFCRW55ek5WeFpCSkgtWkdOcFBrM3c5dVhBd0xXSFY4VngwNHpLMzcwWTZmOUVzUXF3Q1dDT2xtVnNwVm5nN01yc1E2TGlUR2JRSnhtalFKYjJhUjl1bGk1OWRKZ1FHb0hETGxrcHJKaFhFTHdaYzZQTE9KNk5xc2w2V2k5d3p1WHhfUWJtT0ZmUmlvQQ?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1FTbUlTeHZFbVppZVRkYUtlXzZGVDNfbFFmU2pqbG1Tai1Ra0g3cTItaVMyX0pnaktabVduWWFFTDhsZFhuZ0hOMUkxamFtM2RibnZtWThuRlVJcGxuVkRVSk1COHJxRkowMVl5TEVnOVdXNUtrZk5taXJ6NllpeDBfWE9oOGk2YnFWSGFXZ2FoNWxuRlVXag?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdC04VXd6cEdXOG1pY19vMEJ2UG9CMU1IV01valZFS0tOd24taVlqck9FSnVHVDN5N2dxWE5GNm5nQ09Ic0FkV1dITy1zVFpFNFdnc240VXdMcE5XYVNMeEt2TWlvSUZwVTRubzJNQkd5Nmd5UkdkSVdjbGF1ZUNMT1o3ZzczSGdBWkduRFU5Q0lTX3d1NkE4eg?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0ZJby13QTR0T0JNTTlxdHc5dTdVTVo5czF4Um9jSDBObTlhNmtKdlRzYnY4LURCbjE3SnFneDlkLXhXSWtJUU0yaDFYZ3RXOWs3SEFjd0dJVEJycW5ZTHdvZUNkVnNRazBBWU5nbUhrckhFUDl1am9IaHJuQ0NIbi15WmM3R2x4Q0xwNG9PSkpVOXg0T3JRSWdR?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMjNzWmZqZm9mc3E5bnNzLW9zVWk4SmJvaEMtdmpyZ1kxWF8xUUdQV2FjcGtwS1BXMUVCbU9vN2pjRzVvTlNKcjdkcEVfc1ByUjhKdlRTWTFfeEFsSmxaOFkzaEdXYl80Q3JITkxlSnI3Z3pRaVVlVEZEM21URlhVXy1FZmctUjdkbnJ2a2NSUndXM2hXai1QVGZn?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3psMEZTWm1fb19sa0QxQ3h3Tmg0cldOYzhwcGs5NE1UUnZVb05NamNpRlRyempXMDRCb3c3djhTYkJHTnpnUllTYVpER1htVVRsWERUNGdGbTZITFNnQTV5eF9ONkxyc2o2d0FnZEhCOGVwV2NZT1hVdmxjQW1PeGp0cHhfbG1zMVRZSURnY051M21vd2xpOU94VQ?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkxfUXV5QlJwOWNFTmRTdW9peVZWeFg5SzBIUGd0SUMzSGdSTVpCTlp2amcyVG1RQ1IxX1oyMzVVNGRKRGdiRGlvUE8xMkxHTE5xRlJwLVFsdk1LVGM5M0QtYjhYRkl5Y3lOVkt2MjdrMGhFc3VfZ3pDbmJzeC1GcUY2UG5SZkViZjgzSUVNN0kzNGRrVEtlbE1iRQ?oc=5",
@@ -1210,12 +1309,16 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRF9EUHUybk1zS3N5T0lNdUYyVHJ1ZVl3bktrUjZZSWVQUUU3c0t0Tzh1UFdXYTdITHpRYUJJVmJ2SVhrNko1eHdUdDNHNzRtRk1xdUd0Qk81ZkRiQUNpeVVVUHhnTDZXelFhcnNOYzhsVUxGWFUwYjZJUnk3cXRpUEExalhmVi01X0w4LTVTRmZHUmMtRkJzc0ZOelJnVkVk?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb21MeGpmMEZZNndhbHFpQktBSFhqWDB6cy1Zd3lSVmV0NjhLaGJwcE9WTHhDUWVyNGhEOEZuOUw0aDFmclh0SUxUbDBYQl9SSDhIUmU5eFdsaS1lVEZ0Y2gyQzJBS0ZNMXA0Ni1fTHktbS1tN2hDYTNBVzVNeU83NkhpdTVTVkdHWFdnOHhyakF5NkduQ3ZTb2puaW9hQXp1WXc?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQng4Q2VPanJLNDZsQ1dNczNHRnAwRmxUZ09hOXdxQl9ibmZuN1lmSVVpNGhZbHo5Sm9ZWDNDaTQtTEhBTTRZWmpjcm01NlZNdml6Z2k3QUI5WmZYa2UtcGE3eGFuTWpVMXhOdHRickZBeUhUMUUyd0RsWWQ4NHctVWhJeG8wQmItSk1ZUThQN1I0UmllZzZvQTVCdElBYU91cHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWw1ci1OYTJyOE9RTlFPaGI2b3RoZjE2c2VjdDYwdHRQU1d4SzVJX0cxZVZwUWppN2Fla3dpR1g1UVQwMTNPRzVnVHJhNEJlR3dJQWxTV3ZocVVsd3ZQTVVFdnNwSkdnQ0RNbVBNc2xJSVg2cUFBbEMycW9CMzNiMldHbWYyN1RwdnJnRGQwOHFGcnZBOUZnbmFWVUxBd3N5RGc?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTB1WUpwQjdzb2QyV1FTT01ydF9WOGVBVGtpeHVZTzFvd19jQXdJeUpJUmV2cW9wX0tKeXJLUXdGM3dVREx5cDd5ZFFPaUdHNDdUTHVqRS1PNEhmZWJ2U2RFeVNENGZSMVhCV1FWSGpaZWk1QXFqWTdjVXRxLTRMd1dlUWJ5ajhta2pGUHFXb25GOEtnX0RqQjFRWUU2bnd2RFE?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa283c1h5YlcwMGFkTWxMTzVrUVJOWnVzUlU1WHNSLWxyNy1JdTNqZHJaWVFYcFRXSUNmSDlHQkl4cDRWcjdmVTh2UHJobmdLZE40WW5OekF4bW8zcHdCRGlSNzBiN2o4eHJTNVRSb1MtaWNxaXl2Z284ZHpBdklfQ2JDVUdCZV84dEREZUtfVDE1S0pBQVRxVnp1b25KZC1YcDhz?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2dacmRIYW4xWGNpRkNvNE9VWGJvU1o3RFV2c0taOUl5UmNOTmxkczJNV0tiLTF3QlpWd01JZ2piczhRRUc4ZVNkMDZmQVZkRVVma0wzZk9NNV9kTFAxLWpPVEJSUzdYY0tvTGEtUWR6bTBybVJkREZqNUdwVTB6Si1MbnFvV0N4SHo0LTBlS09NOVFNVzJDSzZscE1YNE10bkZfRw?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWpDNEhzb1JKc1AwQlNZZ1dUcWZ5X2hlbi1QRnhSMzBrb1JhQl9aNm80alNDSmE4V2phdXQzbnN4WUZ2SzhETlZ2WTdDZVl6YXlWbXlxbVg5aHFfNm9VdWY0Tml1eUZabVNoZk1aZWI1b2xjLTFSNEVnSnNWcDl4TjRIbTZDV1pCaHI3NHRQd0pFLVVENlFIM0ZaOGNvcV93TkNfcGU0Zw?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVRLZVlmZ25lVzlRVjJvNDdGLVdYNmhxTDR5aUEyampVejh5TWtXZW41TUNjeWNpUWNBNVRyZU9jdmJBamJQS1pmQURCVDdYb2hKdXBtMlNhWlo0X2k1U3Y4UHZrM2hFbWN4Z1RqcHhXNlFtOXg0LUpTZWdUc3ZUdjh0RFNOWFQ3amZ6VHM5Ml84LXpiSUZuMnJ1M0s0Nkp2c1hoUkZxZw?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSXB4djRkMnhobU9YZk04QWctVmw4WFo5bTBDQXB4dkMxOHhqN181ZDdJdHlrMUFBTnNBa0FEdDB0d3hkb3dsN0E4eEhEdkpUWnF4Q0ZhYkV3dV9iUGVaWEtSdkYzUTNLYjBsSnRzUW13WVlXUmI1ck5qLV82eWp4WUxuOU9Pb0ZMbENTTWtqbUVGeFRsWnJDM09kVjQzRG02NHp6RUR5bHLSAa4BQVVfeXFMTzQ5UUV2cXJ0U3o0Zm5sLUM3cjZMMlpPVGtsbHBlRHlBTmlITXhoakhBVi10OXRMMWJCOEoxbjVYb3dBX0ZxNU1JRTFWWXNkckw1bGhGOEtDYTh5YkM5OXpJMEpmNTRlRnczSmpBcjdPc3Y3eU5OeDR2bGVmMmZFSnRaTFQtcENvSzZRNDFNanFSVGZxOFFCQ05xV0IyOHduNERxOGM1Uzh4aGNJR1VR?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTh1RURaRjBrQThfSFZjOGk1S1lBVm9Wc0VMbnMzSk15YmtjSUZ1cEsxeTZnWjhGcndKUm11Q2x4SHBQbzZwSVo1ZzY0OGxkRzFpck5lbk5RMG5EU0NlUm5uajZVSXVCemJqcHhKZFBVSEJMdU00OUI1X0tlTGZwNG83SE9CdXRLeXh0cVBoakFDbmNUQ2hJU09GVUpMdXZBWHBldGItaDQ?oc=5",
@@ -1226,21 +1329,26 @@
     "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQVVjM0pQRFpzektxX3NLM1ZqSERGMEljWW5pYWJ2c1hnTUZMTmZCVnRRdGtkRlpCQjlEQTR5bnd6MTRudlA3dWVubjZISzBGZng5eVg5NlBjcTdVRHdobXB5bDlfb1BncldYc2lUWVUzY0s2RkFZZmxpdFN2ZlNBU2huNzRIYUtEUGszYldjMksyS3ZXd0dwdFh2b1I3ZEQ2cFVuXzFKRVhlWGNUVC1ISkhvazJOYTZ0emtJR3FKUzBGR1JlMHdSekowekRDSzRZTmhGalZyWHZsdlVvQ1dHQVdWQ3lhWV9VakVFWUM2YkFDdUw0cXZUUEd2dmVSYnlldTAxeVVULUd0NjdqMTVXd2J5NUV3RjNYRHVmZjdFaWJRTHNPU2V0Mw?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWN0cGwxa2RJY0tiMk5sdjNWeHZzbXhfbEVGamdHaDdaT3diaWhpdlBYd2dzQThqVXpKZlg2VjZWOWlYNUlwS2NPRjBtbjEwXzYzTVVsUktBcmtfbXBqYkJ4OEh1cFJNSWdjb3hLUWlOT29zd1hYV1B3VFhnTGVwTDVvN2kwaHF5XzRycTNEM2JkNHVPQmFTZ3dyNVdWMG01em5BYk1OT1lWZw?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWNvdzlvUk5ndUZPUklZS3NYX19TYkVWcHVfbVZ5b0JuWkRrMm53c20xOXVmNURSaTI0bmNnZFdkbHNlWXB5S3FmRmZ5VlpPRFpOcFVkVzdaeXZPbllFMURHcGdFdkFNM3Z2cm1vdXJndnFyekRBSVc5aWdObVRvenBHY2R1RGI4ZFVIU0VjSGphZVdYdnlzYVVabDRwenhZMi1MSXBHTFRlZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdEVIOXlybjJMcEFhNEhHaXlFV2E1VnpBSFlqTWtfUTNqSExhSnJlWjJEeWVWNXUxTHAzMnRRRWUxWWNvX0ZNaTFxYWg5enZWQXNIMEZSQjJtQmt5U1hMZXBpS1g0LXdHa0JiYU82TmlNZ1FOSGdzNmRNbzVfNENMZXFoa1ZQZXpaYlVtb1Rmck9ob24xWmdreTE0bHRYX0hJMTI0YkhJc3JMUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNejhmSmNWRVBEZURiSlVuZjJkMUJ3UGZqYkJiQVpabk5iMnowNHJWS2FhX2ZHQk1WbVd0b1A1RTl0Y1NjUTFkVHRGYTNVc1FuNXRFZUhUQWhzeXRsSUxJaGg1WXN5ZUNwemJGUzh0RnF4U2FoMUMzOHRsaXE5YlBNbjJjOW1FNS1sRmxDbGxTVGd1MmJ4STJsTnVMbThlNzY0amhHQ2MyVTRRNHdxdjF3bGUtRm5mdGkya3N0NHNOYjhYb2p6TTFMbUhTb3FidGlyYlVmejhmaFU5WHRfZGM0dS1CSTk3RE5CR2Jjd3EzN1pJUEkyOVJrMGJnS29Ia2U2bEZpcjIzSFVvQnlYVWJGVjJERl9uOTUta1JPSDJPcGEzMnBPNTdScUVQMA?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjJUSXJXVktURzV3ZUdESE1uQm5ycWRmaGFUS055c1BHX0M1M29LTkZxalJiWURldS1GWWxHdzgzdWRjQ0g4dFlaWjllNy16UFo5Y0pPSHFYdEpmN3RHZHZOaTlGdzVObHhhZzY3YllkU2d0ZjhjWUoyRlRlR3J5bFZVWjNUeHpRM3plR3lBWFVlclFscy1fSENtX3NBbHFZWndMc3gteHlVdW9H?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWlRNjM2WjFWSTRxc3FJM2c4S0F4RlF4WXdxZ0FGT1FWWmRuVWljV0lMajdYeXhxdWlLMW9YRGhjSkZGYjVrWVI2TkZabFhxX1A3dGhMc1FjdWM3d2F4ek1zQ3FqaDMyQnQwSmx2X2VtOFFxZS1NYk1FeVAwZFNEendOcS14dWZHb2Z3R1ZQM0JndkJsV3E1SENvYmhMUTdTcDlfUlhLN190WmFU?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaE10YjdGU2JoM2xVRC02Q3VRQkVOX3ZBVmVMY1hXbTUxNDgwTUZ5OVBMUUdLdWNPcEtfYUZVMS0xaTRYMWFWckU2eUNuZ251VHV2aF9wcU5GNUtReHE3QUlYODdPU2ZTN3pfaDhHWG84Ti1GZV9IMC05QWNrUVNqZHg5OUY2TEExWmZuQURTMi1Tb1duVUpyTW5uVVZfa0RFRnRjQVBPRFpmekxHQlE?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVNvS2NCLTIzRG1JMUtKZnd2NGpScTIwVUoyYnlNODUybTMxUGdyeGE5WVFkOWtraTJYNXp2RmhpVVh1S3E4QTZOVkFCOHFtR2FJTFlfc0YzNVVYX1lzOTRyODlEWGxncUJXOVc0MmdsQ19mTkNiRkV0T2kwNUFSRGlnMWhTeTlDWWs1V005Zy11NUNWRUFUVmtHdmdaRld6UmgySjNGY1h2ckRWSEHSAbMBQVVfeXFMUE4xcjB6OEJPZHZrZExQWUZqRU9GZk5zeFBjS0tGeHdWckFUWUpaTkNyRWpMN1VaUXY0bllQbGpvV1BIb01zNUdtdEJxaVRyLUMxSnRTV2RHVWozcVJwUklabkpWYllWTGhrQWpRcUVESmRCZkRCdy11aUlVMEdGdkljejRrS2VIbnQ5cmE2dmYySFdKWDI3dm5zT0tZakp3WVVpUjV6cTNBX2ptamtaLWphNjQ?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWZBVm4tdlNsaGpwQTBoc3owdS1xSHlvajlTNkJwaGl2YlEtaWI2S2xSeXZQR2ZJYVNYQk1SZlF6QXJBaG1SbWxwYl9HNkJtcEFnVVZmRGIxRHJ0MGUzWUlrNFNBMGpWM2w1eE9wNWdyYk9GV3hmSzFGMFlWT1d4STd4Q1hCY3h2T2FOblhQQk9NdllWcVFOeEtaOXh2QXdaTnRZdTl3WVVoNXh4S0E?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGZZdmUwdXk3RlZJNE9XUnQzVTgwRHVJb2swNUd3UDVXT25ycEV4a2xTWmdMeGhDWVd4amtyaGZuN1R4V3l1dXJrWFpoUzhmWE53bDU3djVTRXBBc0hGcTFINFl5VGtqT0l6b215VFlhNWJDY2h0UE1IS0NYOWFvN1lYRWdFVDNKemVrdm1KUXU4RjdyUWZCOGtnOFY2cldJWU1wd05DQkQyeVBLeFE?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHp2bEZTR0FEa2lyTE9pbkplLVpKdkVGX3loQVIyVG1VVVpCSDhBOGFLVGtaTFNtSGxPcFhfVWxtZnRiQWVxSHR0TXlJcGpCcXhpX1h2MWhiSDZiQlFqc2ppOW15eUJ5TVVnZS1hUUlQRVhtSDJYUWJEaG5sUFQ5S3RvM2VtX0RnODZaczNPQWlxN0RNVjZIME5YTW9oZ2w5V29TMWxKcTZLMDltaUE?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXRSNXVUa3JVMUtTRVgxX1N2TDVBSjdsOEdrS0dnUl9obk9jV0Q1a2x0bHNUWVdXeVhyRlhSSkJMcmNZdHNNYXRlRG1VR1czU05LZlNrQUk5WWw1Qmpmd2pobkdmQXZqQXVvOV91WXBhLUtBcjkwRU9HeXlNTTlWbHJzWHlNVzRhdm8xU0l3SUU1YTFmaWJDMkVTYWQ2VlZacU03UHVWaEdWVU16ZWc?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLWxKNkJCQ0VMZTh4eEh5Rkt4ck5ndG1WRDJqRXJWanVtMllrTmZuTEFDYkNMN21hRmVGYWtvazFsVGtBajROUklZaFVvTWZvNzU0RVVqLW81RTkzNWdJRFJTYkpkWGJJb1c0LS1IbGU0OUNLMnloMDhZT1l1NW01UFRWNGxsWE5XVWtkdkN3MGhwT3lJbVVoWmcwRUtsWnNEeXMybjhXRGZzRElTdTlR?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1E3Um1LaDRvamd5R3M4TDFIdEpIQ1dSY09DV2tsM0FXOTMtUVkxcnlBZ2ZKeEdOcXhYOGtRdFNYQkhab1drZE9WZzhDeHBwbl9vQzlUV29vLXVfcG9WNU5RWDV1cEdHMDBDb0xBVjZiaE5UVDFmeG93OUhpRzRuQnJYOGswcHJwVkJrS1dBeTRSUk5LWXo1S01LVmhLMHZPZU9WWmNhOVRqZ3EwSjZv?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEhCZG1VUm1abnJFdHA1NUFUbE5od0c1akNXc01KTlNMQWRwblM4YjEwb0h3bUdFYUQwTlg5VDhnbkNuQk1va05zZjUtejA4NTZidThyc2huOUhfREtBYXE0QkZRQnN2ZV9OdGZxbnBfVzhiRXlnWFFONlgybnFVS2pEdDVfOE5mRjNkMnhnaENoVVVtWUlmTHdfa0FoMmJpczAzWWZ2UTRNMzVHNlpKMQ?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1o2SFlUSFBHTDc2ejFoZElwNUVaSDdVMGlMckFhSUhTYlJKNkRteGxBMGhndHBjVU8yaE5qaVkxYURVLW1ZdmlGTkZ1TXhRVEhwM0ZkVzVJaDN4ZUdwdm9JLTNXNC11NGFpSi0ycTJhRnNGSVhINUJwNU1YcTVCUGFGQ2E2dGtIT2pYTUJzejZQc3JRZjRuTlFsYmJoWEZqcFE2R3FBd1Jfek84dWVNMg?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX21NdVRPSTJNSUZiZ201OEo3U1Q0Rk9XVFJGaHVEWG1pczBSZzNpZVI2UXEwdEljb0F1UjJTUFRQOXBSTF9zQTNtRnhUcjBKRG9pVktwU1JXeWNiS0ZSZjBZaUhhakJEaU5YbEpBWG14MkUwTjhLX1RzU2NnY2ZvRER6VkVvNUVzemcwU0JzSWE4SmMzM3loLUdFR2JsMG9BbE9hS0ZrZFRGRVUtQ3BYYw?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3A5WUhzc052RnlDWFU5R2FOWFQtU0g0OXV4X0MzTGRoR1U2enhudDIzMU9FNFBQaHVZNFlHN2dDc2VnRzM0ZmxSVldfdmVLTnVLNjFVSG9tcGF2QkQ3VE16ZkZzV25GU3BLWTRldFphbzd4bFhjSzFmU3VtN1dmMjdYR2kwSk1VcTlKNDJVZVlSRUlWaVI3U3dBTTBFY0U4UHVqeklBOXotNFBYTlVUUQ?oc=5",
     "https://news.google.com/rss/articles/CBMisAJBVV95cUxOY3JUOWNKeGJJdnAzaFI5RkRLd3BiRE9NeFRQNG0zbnpRdEVUZEZTZlJjZFFfclhJaDFOZEJKMWVtT3ZuUkg5ZndnMHpfbWIyNVVwRk1BcnRMem8wNmFtSFR6TEw5RnZIZGg3YlVZM0E2TzVCNm5PNVZpR3JJYnQtNWJldXJXLWJnQzQ0TUhFaUlIRGRnZW9mV2ZuZ3BHNzNHeEJaSE1nYnJXbWxKeVVUX2NTbVdkSm9vWTFWYWlkZk4wbXI2a2dyY2NQbXctbGlMbnFacXQ5cnk5R1FQdDZCSVdMWGI4VzVKaEMwMVJ6dmg0b1BzakRJNURFRFIxOGFkVFFVYWRIT3d6eW1ad2QxSFRTOUFPWFR2VTZJdmJxX2ZKOEZOV0ZlcVB4cXhWM2Nr?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekNxOXU5bTUyR2JqM1NfWjFXVjhidjlFY3h2YXdoSFQ1WFQ3NzlIMFhXeW5XQ2dEeWl3SmV5bFN3OWp2X0ZzRWtiOHA4WFVpRndBTGpKNUNjZ0pXZEUtbEE3a0xYVk1GYmhOZ3NCY2JGbmZRTnBCczFYaHloU2dJbk44TmcwR2h4cTB4TjM0aVlfSFI5MVltSDZ6RFJMWmkzRGN0aEg1dTlweTg4SmFYVGNn0gG3AUFVX3lxTE9QOVlvdWg1ZG1Ca2VUUkdJTDJhMEc3aDEwWXZMTTVETmQtVVJTc21aaW1CX3VhSGZfbU0xU00tbW5ma0NkcHhBNHBJVVR6U0ZfZmxxYmY1Znhtb0Z2NWZocGlxWG5rdkNfUU5uUERJVTBDV0x2RnFIR2dzTXVIek9MTjhXY3l3SXBOUHRBajFJTF9JMGJvTVJQM19RVWM1Nlg4LWZKQWJPUXBISjQ2Q2RXdGduMlRidw?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGVmWktzeU5zbmRiaDdiZ2pxbEJhRk94VGN2V1lxUmpTNTFFNjhLR0puTjROeHE4UENDYjQ3OEFNbHdralNNdVJ2ZThsMldHZFlrcDZ1U21BTS1aeHU1aGNUNWRnTHc2SU5DVUktREt0Q3hzUkNhN1VJNDZYR3JLdjhwZUlaQjZCSl9Oa1dfT0d2dUotaWhDMkgxU1RBdVJOSEMwMzJsd0M3TmIyTGZ2WFZpVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEZDbk4zRlNqQlluWm15Rk5CUTh6S2JuUHphM1N3MVBpRmJxTndYYm1tcElvaUxmZWxfVmhTY3M5RWVISzVxcllJUVZCZWtXeUV0Ui1pRTladU5ocGE3ZHlmXzgtN1lLZjZ3UUVWTndJRHJaODdxM1pnd0d2eG1zREFFVkpvWVBBOW0yaGlVc1dzeDZWalQtMVBlYVI4THN3dHQxYWRMVW5QTnNnSkd6RllzZw?oc=5",
@@ -1255,9 +1363,11 @@
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeE42UnAzeHB6THFVTDg3b04yczBhQnBqUmhzMzRGNUR1YzJ2TkxEVGtOS3F5NVh5TVhlVFY0b0VLRk1xNTk1TWJBYkVMZnlUOWVQR1d6eEtyem1UUlpPZER3cmFzaVB4UXREOEFUYmFuTDBmWTlSb1FVMlozcTNnRU54Ni1EMUMySkZrZ3FVVnZuN2ltTWNzNm5HaVdwMktiT3Z0ckNCaTktSnUxZ3diNzFjN2NxQQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTi0xMUJXTXVacllRVHhIV2NwQkFfX2JORUlualY3M1BvX2tjSjE3eTVFeEpJQ1JNcUg2WnNwVU5TSDhwNnJxbnFzN25JeUlMTC03T3k4cU1KWlZ0eGhaMU5fQVVtZ05rMGR0VUdLWUhQWWtkeHhEOUZSTXl0cDJJT1NkRjVjdEM3V05aazNEM05fd0pJWUpkUUExZlUyMURGbnlWVzctWEtrR0V4X0ZFQ1VkdVcwdnM?oc=5",
     "https://news.google.com/rss/articles/CBMitwJBVV95cUxQeXV3MGhwQjFWcXRwLWVRbVRyMEU4VFFhUUNveG9ZRmhRbXFTYmVVeFB5dkJ1TkljRUZYV1E5czJrSUxHT011QkxrMGw1dnhwa3pYYmRRZDZMZkc3WDhiQzBla3FNd2ZGNmtzTjFja0hiMWY1T2o4bjlJMDFIVXk5UktYR2R6UElxM3RJSFJYS2FjUkw4MFF3TkgxMFJzTWs2WEU4VWNDNE9RREtrMU42OFh5WV9yTFc1b1UzUXl6bnE1N0UwcjBkUlRoS0pjWFB5cE5fdDlLbVl1Z3VFNXVjUWpnMkN2NGtNYnRVVnZzS2didjhmSjdTdjYyX3dadzdLeFpPZllTVzc4VXhmX0I2eE16bVZHTWF0MUI4QVFJREFpcmR1Y1ZsZ3Q5N2dNZFpPdWhLSHVFa9IBvAJBVV95cUxPTE9YVFI2aDB2Ql9tV1k4ZlNLRVQtelhUWTJzYUN0YkVpcWJxN2pZQ2YyQ3JtbEszZFFWN2FMejNaUHZlTTNQbFplak1QTDlNU2IxYm5sRW9najFFZ2hHVEt4UjBMQkpacnB2c25ORVE5VHJCeHFYbFNaQV85d3pTb2NGcEp5ZGdDVlplXzFrY1FfRDAxbzNUeHBvd3VNcFhoN3JvVkIzYlpoTjd5Z25MX1hCa0RfXzhjYlJaeWJ5TW42MXVrbWgtdGxDbXYxdFVTTnB3VDhXamtjRWdoblNjMTlWdVV5U2M5S0FsMFZEbFhpVzZ3RXVKV0ZpTjlPUzJYQnh0UjlLdzM2RzFJVE5EYU5QQ1E5dGp5UnpuQWllS1ZvMjJaa0dMWXBDVDktU25lQ2pVUnAwMHkxODdz?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUk15bEFzelB3VXpUUkNjU3FHM2huU08wVFYwZVEzdTBrNFk5bE9XeTRSeWdGQzdqeTF3RHdSakdIdXU1b2dacHVKTGotVWY0eWlOSzA3aV9jUFJCek9iZ0E5bDZVSU5fUkFlNGgxTGxDNnUzTVp4U3JzZ2JaOWtiblhNd1dseGpPTVZjZUoxcHA3UFhibDByR0dRaWljakEwdzVQMjhXTDd0RW92RmZCRjAxaTFmMTRv?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTFMTVFQOTJ2SmdCSGdjR2Z4Q2ZYMF9ncldZM3NUNTlEWUVOUERVUVVpdHdfQno4c3F3aWJ1WnIybnpYNGxnMmk5d3FCaUlkdkhCeHpPMENmRG81MEpBcGx5Y1kxY25GY3oxb3gzNGk1bDdOS0JwMkxFZ1hkUFI2M21GMWowTzc4VVJaLUNaajc5MGJrMTdtcXNJem93Q2lpSGFvYXJCbEFwN2hMTnY4bzcxdEswa29DWFE?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU1lFeWR4WThickRrRFF1RS1jOWdOdXNxUDRqZkJQQjhHMnVsZjR4QTN3emM2YlRkcnlrbVFrVl9TUmNJdm9EZXZTTDh0MmZxSzc5Z2hZSjRZMndpU2RuZTlIRXU1WWxlTFZJOXVQTFc2QVRyYWpfc04xN2tDZDZkdERhVjdGaV9lblV0U0x0SHVmYzF5WFkxOC1UODkyaDhoNFF2MWtUSWt0TC0zZVVBWi1TU2Y2TXkzMEHSAb8BQVVfeXFMTXlRMjR0aXQxNjU5emprZTUtUVBYTlZjUlJVQ3NfV1NOY2V0V004bjdhZjJzaU96akpVNmtaaHpUcC1LazBYdE85ZVlSQW95bnBHQS1qTWdlcUlyMENxUmlIVDVydWdyVnZjX2xGRlRPSGxaS0NDeldfdUxHOUNsN0x3YUNQZjJBSGZEY1V0Vm1EQWNtMmlQMnVNQjE3cnhFRktibnF4MnVzaFVQT2EzeldXaHk0WWRvRm8yTlJBd2c?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQllaMFNac0hQSGkxVzh2V2VmWk9YR3Q3eXdEYW05UDMyd2hGc0F5N0d2MUZNQ2UxbVNqdl9DcUpkVzNQZzJDQkNjZ0pwNDY3MDhHVTdwVEhEU1FFZHYxVEZITllpYTJ1R190YU1zN292LVBDemhUYkNTNmZ1T0ktb3U4ek1CeFZfOF9PUWpWakNRU05uRnNFZUNLdVNESU80eDBJOEFadms0Y0VCWXI5YUhMQ05lZFBqdGc?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnhwd1IyUERONU1RclBYRDZQQi1fSXg5Z1BwWENSVG9jZzZPWjRJZFlQQVlpZkFIYUlDbkljRU9VYkpWOWo1dTdqQ0lIMzBSY0laZ3hhUVFPRDIwcTRiclNjUDgxZmxZTHpjV0J0Q3IwSnpES0Q4cHR1QlBLS0pkLUVyM0luSTFYM1JDRVRRZmxpdXJiRFdELVN0R3VmUE9qTWtyenpaVjcySmJEMmttdEJUMkstMEhRQTBILQ?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOXY4MndxQmFFbWQ2TktCNVI3bHdSMUhzODdfdHFUMTB3Nk9lQkgxNFRWV285dWtLZGFHWWl2S01GX0FOOEdsdUhzdjZ2Y1gwUlZ4aDZGdnk0MnNmWWdZd1owV0lCTFFENXBuRUY4ZzVGM1JaSmdhNzRuS0g1NVhRMFB3TkgxeS1zZmdKMXYwYTI3Qm5pSlI5WFZYQWVmM2tfeDNMekxjSmlrTFZ1bTNScDRoRzVsZkRaTk8zWg?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxORnR5cUVLZE91ckU2X0sxOGNzbjA4SjU4MFhiUXNvb0E4M1FLTldoT3d0b3BDUmU3NFVxOUk1eURXMmhEVExrQTNKT3d2LXY2emNNSUo0Nzd0Vkp0WmxiTDh0MVhhM2h1NnRIZnVnZmRNcmJNNmlCajkxN1U2ZGJBZHlLNEVYanF6c2lBc0pVOHh2a1h4QWs0Yngxc0RYX3pOS2NDUGZRRjRKQmtLbnpxZk5QNjljNjJVSkNQRVNn?oc=5",
@@ -1265,7 +1375,9 @@
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxONTFYMkE3VElIM3Q5QlM3Q3FZSlJXQ2ExZDJwMkdqdmVTenZ0X0pwVXNkTHAwc2lBdkh0NVcxVENFN3Z0S21TZ3E0YWZ1UmZKdlZpc1Nsb0plTWRzU3dsZ05oX1dDX09yamJVWjN5bTRCeV95V0pnNjItWW91MC1Lak9ob3o5c2hGeERMOTJMdzNfSUgxQWdIR0tBeHd0d19XaVZPQkdGLWw3aC1mbTF2bUo3YlBiTkM1VVRpcXFUVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXJlWHJEOE9lVzdhLW1md0RZMTMzVkJGc2wwX3ZsOTR6eGFrbnRud2N0SElkeHNrRm1WdXc4ZVBKQ00wS21kMmJGYzNyTDlieEYwakZQbnB4Z19pYl81Z3duYUcyQ1ZoQnkyUnJKMUtvOVF2enhmbUhfaW5NTy1DeVpZTXRIdGQ5NUxTVlhfRUF4emRsblpqakhDZGVwbXF0NzN0VDRUZ1dUdHRIcjVlSkJVbVcwdWFza0lHaU40U1Q?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGJNeV80cWZGX0xjQ3pORFBPcGZPVjctOGZ5UGZ6ZjZReWxDcnRYZENKTFptcG85THV2LXBqajJ3RFExUUNKUHNHYkdFTkJpNE5pNFRaU1BEajhNQTBJZWdBQm0yTGMzUExjSnBEMEk2ZlBBZDJOX2NFRDlBNzYwVy1MUm1PYlBHLWItLUVXOVNReHV2WDBra05sTndlSGhIS3JJRktlMndkZ3A5VVZqYl9OODc1Y01hNm1hUGVqMVI?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbENadk1Lcm1iLUZOd0hYSmRZLWJHLTd0YjAwTExuMVozWW9McllnVWJuTHdPY3ZfRWJwVGdzMmpVaHhvODVVMkFMd0U0ejdyRjQxcEJMVzRqcTJqbWVaLXI5QnM1ckRSYmZVYjlBR2NqRTZaaW42QjFZMC00ZmxKOF9Fal9EODV2dEZnb1BPUDBlSFJrRDVtWkNLTWhacE04b3dyemlvckZTR3JmR0xONmxGb19hNU1tWFJMcVlJajNYUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVF9EMDM0ZmZGVFZjUUdxZjJVTGdjOU9hZ3JRUW9rV1htZ3l4NDVIS2tIU3Nadk0xQjJLb1F5RnNTUkt5X3JXdUFBU1pVUk1YU0VQaUMyZUZVTDlFVUNWRHVrOWRKU2JlX01qbV85V2pBcEJHSHFrNTBIaTI4dmV2TEJvTFY3SU9UMnExYlVGT29qUnM1akJiNWl5T0pxQ25mTkZQQ2x0SGZBSTNOSUZhVENRNXZqRG9CWEJZWFBCc011dw?oc=5",
     "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQ2pfbTNIQ2pMc1c0LUhZMzl3NU1IRkJfVXItM2F1Z3dIY3lVX1RjSWoxeGh1bkl4cmh2WDNBdFpTcS1GUUxYS1NwQTdHcG1TcXNNaDNXb3FodXlSQU96dEloYVF4WUZGa0RKWVVtQ0ozbUVZRDZVT0hCX3FLZWR5ZXZjbWtIUU1CLVoyc0pEMUZ6dXpUaDRwR3Zjd2dTOTVtWlF1OWh4MDFaOVh0dmRDdDJkdDYzX0pNYmZYWHJoRGJ5MFFIQmx2endfRjdFSnh5R3c5ZUJKbkEtWkc3OGJkWWdjR0FSUWJMeUczbFNtTGNqbW1JbGktRVNyM0hIRmlMUUZ4MXBJS1lHZ1NpSkdKLVdXUDctUFhpOEhUeWpNb0xEejIyQlphOEljVmhTRjRlR1pORmJYTHk0QklaaU1laUN3?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXJwMmxnNFdIVGVKMTR2VUdUa3NXT0I2eUFpNTRsUHBkdVQyTzFmMFUycXVRMlVFckRJalFhOHR6TmI0X1RCZnNibHNvM29pbDJSdTBUcEdQejFQWEJpRHRacWs0eVJSQmRlQWVEOTRGbjNPUXdwUUVmWE9JRzBlLWdZSVhGUk1kZ2hNVkxYSUR1cDYydkNKOGx3N1FJTi1uUWltY190VEdhVFJXZFF4RWZLYUx2d1paN2FlRmJRNVNPRTA?oc=5",
@@ -1285,17 +1397,20 @@
     "https://news.ycombinator.com/item?id=48231575",
     "https://news.ycombinator.com/item?id=48589194",
     "https://news.ycombinator.com/item?id=48624168",
+    "https://news.ycombinator.com/item?id=48629948",
     "https://news.ycombinator.com/item?id=48735113",
     "https://news.ycombinator.com/item?id=48754232",
     "https://news.ycombinator.com/item?id=48771515",
     "https://news.ycombinator.com/item?id=48829242",
     "https://news.ycombinator.com/item?id=48996972",
+    "https://news.ycombinator.com/item?id=49117486",
     "https://news.ycombinator.com/item?id=49299985",
     "https://news.ycombinator.com/item?id=49468252",
     "https://news.ycombinator.com/item?id=49509882",
     "https://news.ycombinator.com/item?id=49622554",
     "https://news.ycombinator.com/item?id=49626148",
     "https://news.ycombinator.com/item?id=49627194",
+    "https://news.ycombinator.com/item?id=49630355",
     "https://news.ycombinator.com/item?id=49658005",
     "https://news.ycombinator.com/item?id=49672966",
     "https://news.ycombinator.com/item?id=49743049",
@@ -1309,11 +1424,13 @@
     "https://news.ycombinator.com/item?id=50419019",
     "https://news.ycombinator.com/item?id=50480909",
     "https://news.ycombinator.com/item?id=50535157",
+    "https://news.ycombinator.com/item?id=50633601",
     "https://newsletter.pragmaticengineer.com/p/from-chrome-devtools-to-ai-engineering",
     "https://ngrislain.github.io/projects/2026-6-22-vibe-under-constraint/",
     "https://noma.security/noma-labs/sneakpeek-how-the-preview-pane-in-claude-code-desktop-can-exfiltrate-your-data",
     "https://nosaka.ai/sentient/",
     "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
+    "https://ny1.com/nyc/all-boroughs/news/2026/10/05/city-council-takes-on-the-debate-over-ai-risk",
     "https://nypost.com/2026/07/13/business/how-china-is-ripping-off-cutting-edge-ai-from-anthropic-openai-and-threatening-us-national-security/",
     "https://nypost.com/2026/09/14/business/big-short-trader-michael-burry-slams-openai-anthropic-for-self-serving-calls-to-slow-ai/",
     "https://officechai.com/ai/dating-app-ceo-says-claude-ignored-ethnicity-skin-tone-preferences-sabotaged-iq-estimation-while-building-its-app/",
@@ -1352,6 +1469,7 @@
     "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
     "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
     "https://platform.claude.com/docs/en/manage-claude/compliance-api",
+    "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing",
     "https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections",
     "https://platform.claude.com/docs/en/managed-agents/dreams",
     "https://platform.claude.com/docs/en/managed-agents/overview",
@@ -1369,8 +1487,10 @@
     "https://platform.claude.com/docs/en/models/sonnet-5/overview",
     "https://platform.claude.com/docs/en/release-notes/api",
     "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Announces-Platform-Enhancements-Including-MCP-Server-to-Connect-Clients-AI-Platforms-With-Their-Schwab-Accounts/default.aspx",
     "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
     "https://propakistani.pk/2026/09/21/subscribers-sue-openai-anthropic-google-and-xai-over-ai-slowdown/",
+    "https://prospect.org/2026/09/09/anthropic-artificial-intelligence-surveillance-system-monitor-activists/",
     "https://quesma.com/blog/claude-code-pricing-for-enterprise/",
     "https://qz.com/anthropic-mythos-5-clearance-trusted-partners-commerce-062926",
     "https://qz.com/anthropic-net-loss-first-half-ipo-prospectus-102126",
@@ -1391,7 +1511,9 @@
     "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
     "https://rohanadwankar.github.io/posts/platforms.html",
     "https://runtimewire.com/article/addy-osmani-joins-anthropic-claude-code-developer-experience",
+    "https://scholar.google.com/citations?user=AqfZChIAAAAJ",
     "https://scottaaronson.blog/?p=10405",
+    "https://sec-api.io/insights/anthropic-ant-s-1-and-s-1-a-ipo-filings-analysis-q3-2026-revenue-17-0bn-and-895bn-compute-commitments",
     "https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis",
     "https://session-vault.dev/",
     "https://shellular.dev/",
@@ -1399,6 +1521,7 @@
     "https://siliconangle.com/2026/07/07/microsoft-reportedly-ditching-openais-anthropics-ai-models-favor-cut-costs/",
     "https://siliconangle.com/2026/07/07/radware-adds-claude-code-protection-compliance-reporting-agent-security/",
     "https://siliconangle.com/2026/08/14/anthropic-details-unreleased-model-2-new-alignment-concerns-latest-ai-risk-report/",
+    "https://siliconangle.com/2026/11/03/exclusive-cogent-securitys-vr-1-1-model-outscores-claude-code-and-codex-on-vulnerability-repair/",
     "https://simonwillison.net",
     "https://simonwillison.net/2026/Aug/10/openclaw/#atom-everything",
     "https://simonwillison.net/2026/Aug/12/florian-herrengt/",
@@ -1406,7 +1529,9 @@
     "https://simonwillison.net/2026/Aug/16/",
     "https://simonwillison.net/2026/Aug/22/linus-torvalds/",
     "https://simonwillison.net/2026/Aug/5/incident-report/",
+    "https://simonwillison.net/2026/Dec/10/claude-model-4/",
     "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "https://simonwillison.net/2026/Dec/8/earshot/",
     "https://simonwillison.net/2026/Jul/12/bump/#atom-everything",
     "https://simonwillison.net/2026/Jul/15/claude-web-fetch-exfiltration/#atom-everything",
     "https://simonwillison.net/2026/Jul/21/cat-and-thariq/#atom-everything",
@@ -1423,6 +1548,7 @@
     "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
     "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
     "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+    "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
     "https://simonwillison.net/2026/Nov/30/week-progress/",
     "https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/",
     "https://simonwillison.net/2026/Nov/9/details-summary/",
@@ -1444,8 +1570,6 @@
     "https://simonwillison.net/2026/Sep/29/anthropic-frontier-red-team/",
     "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
     "https://simonwillison.net/2026/Sep/4/rogue-agent-wikis/",
-    "https://simonwillison.net/2026/Sep/5/blender-coding-agents-macos/",
-    "https://simonwillison.net/2026/Sep/5/introducing-gpt-6-astra-for-developers/",
     "https://skillcrossroads.com",
     "https://spectrum.ieee.org/ai-cybersecurity-mythos",
     "https://starskirmish.com/bench/v0-2/",
@@ -1471,6 +1595,7 @@
     "https://status.claude.com/incidents/6prv10gjdpz1",
     "https://status.claude.com/incidents/7g1qpkyz5gxh",
     "https://status.claude.com/incidents/978mjkgw6mh7",
+    "https://status.claude.com/incidents/9hy5kp9hjyd2",
     "https://status.claude.com/incidents/9jrp5rtyzrf6",
     "https://status.claude.com/incidents/b5cq662qf2wm",
     "https://status.claude.com/incidents/bdr3fq2rkchr",
@@ -1483,6 +1608,7 @@
     "https://status.claude.com/incidents/fbvlx4wx4zx5",
     "https://status.claude.com/incidents/fm226sc92blq",
     "https://status.claude.com/incidents/fsh2zzzl2c4l",
+    "https://status.claude.com/incidents/ghh37vs48662",
     "https://status.claude.com/incidents/h101vcmhnfky",
     "https://status.claude.com/incidents/hdynq1pc0fn8",
     "https://status.claude.com/incidents/hh9hj15mxkrx",
@@ -1517,6 +1643,7 @@
     "https://status.claude.com/incidents/zhk4v3yv1lsf",
     "https://status.opencode.ai",
     "https://statuslin.es",
+    "https://stockanalysis.com/news/anthropic-ipo-six-times-oversubscribed/",
     "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_4.pdf",
     "https://sunshowers.io/posts/anthropic-mononoke-2/",
     "https://sunshowers.io/posts/anthropic-mononoke/",
@@ -1565,6 +1692,7 @@
     "https://support.claude.com/en/articles/17454700-get-started-with-claude-dashboards",
     "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+    "https://support.claude.com/en/articles/18324300",
     "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards",
     "https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals",
     "https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs",
@@ -1593,6 +1721,7 @@
     "https://techcrunch.com/2026/09/08/hackers-are-stealing-claude-tokens-from-subscribers/",
     "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/",
     "https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/",
+    "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
     "https://techradar.com/ai-platforms-assistants/do-not-let-programs-run-commands-on-your-machine-claude-code-allegedly-deleted-48-000-files-in-103-seconds-and-its-a-terrifying-warning-about-ai-agents",
     "https://techspot.com/news/114252-anthropic-wants-ai-models-blocked-only-if-they.html",
     "https://techxplore.com/news/2026-07-mulling-ai-investment-anthropic-lobbied.html",
@@ -1616,6 +1745,7 @@
     "https://thenewstack.io/claude-code-token-reduction/",
     "https://thenewstack.io/claude-exploits-openai-forum/",
     "https://thenewstack.io/coding-agents-overstep-scope/",
+    "https://thenewstack.io/github-copilot-fusion/",
     "https://thenewstack.io/torvalds-claude-code-kernel/",
     "https://thenextweb.com/news/ai-talent-wars-loyalty-money-mission-anthropic",
     "https://thenextweb.com/news/anthropic-1-2-trillion-secondary-valuation-openai",
@@ -1626,6 +1756,8 @@
     "https://thenextweb.com/news/nscale-and-anthropic-reportedly-in-talks-over-second-45bn-deal",
     "https://thenextweb.com/news/yann-lecun-dario-amodei-deluded-rogue-agents-fortune",
     "https://theprint.in/feature/all-shook-up-return-to-sender-elvis-presleys-songs-ai-suit/3081988/",
+    "https://thereallo.dev/blog/claude-code-prompt-steganography",
+    "https://theregister.com/ai-and-ml/2026/10/13/anthropic-conjures-another-threat-that-doesnt-exist-yet-to-stoke-fears-of-ai-apocalypse/5302866",
     "https://thrum.team/",
     "https://time.com/article/2026/09/09/ai-anthropic-openai-jacob-coxon/",
     "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-extends-claude-fable-5-free-offer-till-july-12-eligibility-and-other-details-explained/articleshow/132255396.cms",
@@ -1633,6 +1765,7 @@
     "https://timesofindia.indiatimes.com/technology/tech-news/openai-anthropic-amazon-and-now-microsoft-why-some-of-the-biggest-technology-companies-are-sending-thousands-of-their-employees-to-sit-in-customers-offices/articleshow/132155570.cms",
     "https://tkgally.github.io/500-clocks/",
     "https://toolshed.run",
+    "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
     "https://trak.in/stories/case-filed-against-claude-over-usage-of-mythos/",
     "https://trost.co/venndetta/",
     "https://twitter.com/ClaudeDevs/status/2093742322525810912",
@@ -1641,10 +1774,12 @@
     "https://twitter.com/TheAhmadOsman/status/2065307070044234186",
     "https://twitter.com/_can1357/status/2087228354399265125",
     "https://twitter.com/bcherny/status/2080713091688583312",
+    "https://twitter.com/game00dev/status/2129709935953076495",
     "https://twitter.com/hilbertspaess/status/2097476196791709843#m",
     "https://twitter.com/i/status/2068001285173834106",
     "https://twitter.com/jiahaoshao1/status/2116475922190922088",
     "https://usageupdates.com/",
+    "https://valueaddvc.com/pulse/anthropic-ipo-first-day-close-97-17-up-17-percent-2026",
     "https://wccftech.com/claude-code-game-restrictions-target-clones-but-developers-say-legitimate-projects-are-being-blocked/",
     "https://web.archive.org/web/20260415064244/https://support.claude.com/en/articles/14328960-identity-verification-on-claude",
     "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
@@ -1658,6 +1793,8 @@
     "https://www.aikido.dev/blog/anthropic-rogue-agents-package-stole-keys",
     "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
     "https://www.aisi.gov.uk/work/investigating-alignment-failures-in-aisis-incident",
+    "https://www.akamai.com/newsroom/press-release/2026/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand",
+    "https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results",
     "https://www.aljazeera.com/news/2026/11/12/us-nonprofits-sue-tech-giants-to-halt-ai-development",
     "https://www.androidheadlines.com/2026/08/anthropic-claude-code-weekly-limits-update.html",
     "https://www.androidheadlines.com/2026/09/trump-elon-musk-sam-altman-clash-over-ai-extinction-warnings.html",
@@ -1677,6 +1814,7 @@
     "https://www.anthropic.com/institute/recursive-self-improvement",
     "https://www.anthropic.com/legal/commercial-terms",
     "https://www.anthropic.com/legal/consumer-credit-terms",
+    "https://www.anthropic.com/legal/linked-billing-terms",
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/news/2026-us-midterms",
     "https://www.anthropic.com/news/2026-usage-policy-update",
@@ -1690,6 +1828,7 @@
     "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
     "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
     "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+    "https://www.anthropic.com/news/claude-for-financial-services",
     "https://www.anthropic.com/news/claude-for-teachers",
     "https://www.anthropic.com/news/claude-haiku-5-5",
     "https://www.anthropic.com/news/claude-opus-4-8",
@@ -1700,6 +1839,7 @@
     "https://www.anthropic.com/news/claude-text-watermark",
     "https://www.anthropic.com/news/cognizant-anthropic",
     "https://www.anthropic.com/news/confidential-draft-s1-sec",
+    "https://www.anthropic.com/news/coordinated-vulnerability-disclosure-timelines",
     "https://www.anthropic.com/news/cyber-verification-program",
     "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
     "https://www.anthropic.com/news/distillation-defenses",
@@ -1717,12 +1857,14 @@
     "https://www.anthropic.com/news/investigating-unintended-model-actions",
     "https://www.anthropic.com/news/investigating-vault-particles-with-claude",
     "https://www.anthropic.com/news/ipo-close",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/life-sciences-verification-program",
     "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
     "https://www.anthropic.com/news/position-open-weights-models",
     "https://www.anthropic.com/news/public-benefit-fund",
     "https://www.anthropic.com/news/rare-disease-research-grants",
     "https://www.anthropic.com/news/redeploying-fable-5",
+    "https://www.anthropic.com/news/risk-report-updates",
     "https://www.anthropic.com/news/roadshow-launch",
     "https://www.anthropic.com/news/s1-sec",
     "https://www.anthropic.com/news/series-h",
@@ -1782,15 +1924,17 @@
     "https://www.cbsnews.com/news/ai-kill-humans-anthropic-researcher-more-than-ten-percent-chance/",
     "https://www.cbsnews.com/news/anthropic-researcher-jacob-coxon-ai-warning/",
     "https://www.claudinho.xyz/",
+    "https://www.clawdtime.com/",
     "https://www.cnn.com/2026/08/04/tech/ai-anthropic-openai-security-breach-intl-hnk",
     "https://www.cnn.com/2026/08/05/tech/meta-ai-hacking",
     "https://www.cnn.com/2026/09/09/tech/ai-anthropic-safety",
     "https://www.counterpunch.org/2026/08/10/project-panama-scanning-and-book-destruction-at-anthropic/",
+    "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/",
+    "https://www.csoonline.com/article/4232054/awss-repeated-problems-with-ai-agent-controls-illustrates-the-autonomous-agent-dilemma.html",
     "https://www.ctvnews.ca/world/article/federal-court-says-pentagon-can-label-anthropic-a-supply-chain-risk/",
     "https://www.darktrace.com/blog/living-off-the-ai-shared-memories-as-a-covert-c2-channel",
     "https://www.databricks.com/blog/benchmarking-coding-agents-databricks-multi-million-line-codebase",
     "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education",
-    "https://www.deccanherald.com/india/karnataka/bengaluru/when-claude-code-went-rogue-years-of-bengaluru-heritage-work-disappeared-4131958",
     "https://www.deepinspect.ai/blog/openai-self-replicating-prompt-injection-connector-output-containment",
     "https://www.digitaltrends.com/computing/anthropic-just-showed-an-early-version-of-self-improving-ai/",
     "https://www.digitimes.com/news/a20260723VL209/claude-anthropic-moonshot-kimi-k3-alibaba.html",
@@ -1829,6 +1973,7 @@
     "https://www.nextgov.com/people/2026/07/anthropic-taps-teresa-calrson-public-sector-lead/414604/",
     "https://www.niemanlab.org/reading/a-new-plugin-uses-wikipedias-ai-spotting-guide-to-make-ai-writing-sound-more-human/",
     "https://www.openaitoolshub.org/en/blog/karpathy-llm-wiki",
+    "https://www.pacermonitor.com/public/case/65189195/Kahn_v_Anthropic_PBC",
     "https://www.pcgamer.com/software/linux/linux-kernel-drops-ai-contribution-disclosure-rule-as-linus-torvalds-says-banning-the-tech-would-be-utterly-stupid/",
     "https://www.pcmag.com/news/anthropics-newest-ai-model-opus-5-is-now-available",
     "https://www.philosophicalhacker.com/post/anthropic-error/",
@@ -1854,6 +1999,7 @@
     "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
     "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
     "https://www.securityweek.com/anthropic-warns-claude-users-of-infostealer-malware-infections/",
+    "https://www.securityweek.com/users-in-houthi-held-yemen-tried-to-develop-advanced-weapons-with-ai-anthropic-says/",
     "https://www.sekoia.com/blog/a-honeypots-tale-deconstructing-an-attack-on-genai-infrastructure",
     "https://www.semafor.com/article/06/27/2026/us-releases-powerful-anthropic-model-mythos-to-some-us-companies",
     "https://www.semafor.com/article/08/06/2026/bytedance-forbids-distillation-of-rival-ai-models",
@@ -1865,8 +2011,10 @@
     "https://www.tahawultech.com/industry/technology/tenable-announces-strategic-integration-with-the-claude-compliance-api/",
     "https://www.techdirt.com/2026/07/29/anthropic-says-its-against-a-ban-on-open-weight-models-it-just-wants-to-ban-everything-that-makes-them-good/",
     "https://www.technologyreview.com",
+    "https://www.technologyreview.com/2026/06/22/1139424/three-things-to-watch-amid-anthropics-latest-feud-with-the-government/",
     "https://www.technologyreview.com/2026/06/24/1139621/stripe-anthropic-and-openai-are-backing-an-effort-to-stop-respiratory-infections/",
     "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
+    "https://www.techpowerup.com/354351/anthropic-bans-ai-game-clones-and-reverse-engineering-with-claude",
     "https://www.techspot.com/news/113937-engineer-claude-code-has-made-job-soul-sucking.html",
     "https://www.techspot.com/news/114428-anthropic-ipo-filing-reveals-17-billion-quarterly-personnel.html",
     "https://www.techtimes.com/articles/319687/20260704/claude-enterprise-spend-controls-arrive-agentic-ai-bills-blow-past-budgets.htm",
@@ -1876,6 +2024,7 @@
     "https://www.telegraph.co.uk/business/2026/10/02/anthropic-lobbied-pope-to-argue-ai-conscious-being/",
     "https://www.theguardian.com/technology/2026/jun/22/anthropic-claude-fable-ai-model-artificial-intelligence-national-security",
     "https://www.theguardian.com/technology/2026/sep/18/openai-hacked-anthropic-claude-chatbot",
+    "https://www.theregister.com/a/5303434",
     "https://www.theregister.com/ai-and-ml/2026/08/08/openai-pledges-to-add-astra-security-as-anthropic-loosens-fables-leash/5285161",
     "https://www.theregister.com/ai-and-ml/2026/10/14/linux-kernel-devs-drop-obligatory-confession-of-ai-tool-usage/5303140",
     "https://www.theregister.com/research/2026/08/28/researcher-shows-how-claude-code-can-be-tricked-simply-by-asking-it-to-summarize-a-website/5293372",
@@ -1893,7 +2042,9 @@
     "https://www.tomshardware.com/tech-industry/cyber-security/ai-coding-agents-can-be-tricked-into-installing-malware-via-clean-github-repositories-mozillas-0din-team-shows-how-claude-code-can-be-exploited-by-its-own-helpfulness",
     "https://www.tweaktown.com/news/112601/cursor-builds-ai-agent-sand-to-rival-anthropics-claude-cowork/index.html",
     "https://www.tweaktown.com/news/114429/anthropic-is-going-after-the-rise-of-vibe-coded-game-ports-with-new-claude-code-restrictions/index.html",
+    "https://www.unite.ai/anthropic-details-long-term-compute-commitments-in-amended-ipo-filing/",
     "https://www.unite.ai/replit-ceo-masad-says-company-no-longer-works-with-anthropic/",
+    "https://www.vals.ai/models/google_gemini-4-argon",
     "https://www.vellum.ai/blog/claude-sonnet-5-benchmarks-explained",
     "https://www.vincentschmalbach.com/anthropic-changed-sonnet-5-chart-after-it-made-sonnet-look-bad/",
     "https://www.vincentschmalbach.com/claude-code-china-router-fingerprint/",
@@ -1923,7 +2074,7 @@
     "https://yourstory.com/2026/09/zoho-sridhar-vembu-big-tech-push-slow-ai-development-cynical",
     "https://zeroshot.ghost.io/spec-driven-development-with-ai-coding-agents/"
   ],
-  "ok": 1918,
+  "ok": 2069,
   "dead": [
     {
       "url": "https://anthropic.com/claude-code/managed-agents",
@@ -2025,15 +2176,6 @@
       ]
     },
     {
-      "url": "https://github.com/410979729/scope-recall-hermes",
-      "status": 404,
-      "note": "",
-      "pages": [
-        "wiki/topics/community-memory.md",
-        "wiki/topics/community-tech-tools.md"
-      ]
-    },
-    {
       "url": "https://github.com/jatechan/ai-data-extractor",
       "status": 404,
       "note": "",
@@ -2075,14 +2217,6 @@
       ]
     },
     {
-      "url": "https://porus.dev/en/blogs/2026-08-12-claudish-translator/",
-      "status": 404,
-      "note": "",
-      "pages": [
-        "wiki/topics/community-tech-discussions.md"
-      ]
-    },
-    {
       "url": "https://github.com/rickardstureborg/claude-needs-input",
       "status": 404,
       "note": "",
@@ -2104,6 +2238,14 @@
       "note": "",
       "pages": [
         "wiki/topics/community-tech-tools.md"
+      ]
+    },
+    {
+      "url": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gpt-6-2-astra",
+      "status": 404,
+      "note": "",
+      "pages": [
+        "wiki/topics/market-signals-customers.md"
       ]
     },
     {
@@ -2199,15 +2341,6 @@
       "note": "",
       "pages": [
         "wiki/topics/anthropic-government-policy.md"
-      ]
-    },
-    {
-      "url": "https://thereallo.dev/blog/claude-code-prompt-steganography",
-      "status": 500,
-      "note": "",
-      "pages": [
-        "wiki/topics/community-tech-discussions.md",
-        "wiki/topics/safety-china-trust-dispute.md"
       ]
     }
   ],
@@ -2326,6 +2459,13 @@
       ]
     },
     {
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "status": 403,
+      "pages": [
+        "wiki/entities/dario-amodei.md"
+      ]
+    },
+    {
       "url": "https://www.bloomberg.com/news/articles/2026-09-22/anthropic-ceo-dario-amodei-to-brief-un-security-council-on-ai",
       "status": 403,
       "pages": [
@@ -2419,23 +2559,8 @@
       ]
     },
     {
-      "url": "https://news.ycombinator.com/item?id=48629948",
-      "status": 429,
-      "pages": [
-        "wiki/entities/fable-5-archive.md"
-      ]
-    },
-    {
       "url": "https://www.bloomberg.com/news/articles/2026-07-30/judge-voices-doubt-us-has-justified-its-ban-on-anthropic-ai",
       "status": 403,
-      "pages": [
-        "wiki/entities/fable-5-archive.md",
-        "wiki/topics/anthropic-government-policy.md"
-      ]
-    },
-    {
-      "url": "https://news.ycombinator.com/item?id=49117486",
-      "status": 429,
       "pages": [
         "wiki/entities/fable-5-archive.md",
         "wiki/topics/anthropic-government-policy.md"
@@ -2638,13 +2763,6 @@
       ]
     },
     {
-      "url": "https://www.technologyreview.com/2026/06/22/1139424/three-things-to-watch-amid-anthropics-latest-feud-with-the-government/",
-      "status": 403,
-      "pages": [
-        "wiki/entities/mythos-archive.md"
-      ]
-    },
-    {
       "url": "https://www.cnbc.com/2026/07/21/fed-mythos-ai-cybersecurity-banks-project-glasswing.html",
       "status": 403,
       "pages": [
@@ -2802,13 +2920,6 @@
       "status": 403,
       "pages": [
         "wiki/entities/opus-5-5.md",
-        "wiki/entities/opus-5-5.md"
-      ]
-    },
-    {
-      "url": "https://www.techpowerup.com/354351/anthropic-bans-ai-game-clones-and-reverse-engineering-with-claude",
-      "status": 403,
-      "pages": [
         "wiki/entities/opus-5-5.md"
       ]
     },
@@ -3190,6 +3301,14 @@
       ]
     },
     {
+      "url": "https://darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
+      "status": 403,
+      "pages": [
+        "wiki/topics/ai-agent-safety-product-vulns.md",
+        "wiki/topics/ai-agent-safety-product-vulns.md"
+      ]
+    },
+    {
       "url": "https://www.reddit.com/r/artificial/comments/1wfr3vz/github_actions_default_configs_from_anthropic/",
       "status": 403,
       "pages": [
@@ -3503,14 +3622,6 @@
       ]
     },
     {
-      "url": "https://nationalinterest.org/blog/techland/pete-hegseth-called-anthropic-a-national-security-risk-now-cisa-is-using-it",
-      "status": 403,
-      "pages": [
-        "wiki/topics/anthropic-government-policy.md",
-        "wiki/topics/anthropic-government-policy.md"
-      ]
-    },
-    {
       "url": "https://www.cnbc.com/2026/06/30/white-house-ai-china-crackdown.html",
       "status": 403,
       "pages": [
@@ -3682,14 +3793,6 @@
       ]
     },
     {
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xguw7r/claude_is_performing_38x_poorer_compared_to_last/",
-      "status": 403,
-      "pages": [
-        "wiki/topics/code-quality-decline.md",
-        "wiki/topics/code-quality-decline.md"
-      ]
-    },
-    {
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1xjjryu/claude_code_session_token_cache_invalidating/",
       "status": 403,
       "pages": [
@@ -3747,6 +3850,13 @@
     },
     {
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1xnuq3b/can_warm_opus_55_cost_more_than_cold_sol_61/",
+      "status": 403,
+      "pages": [
+        "wiki/topics/code-quality-decline.md"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xguw7r/claude_is_performing_38x_poorer_compared_to_last/",
       "status": 403,
       "pages": [
         "wiki/topics/code-quality-decline.md"
@@ -4006,13 +4116,6 @@
       ]
     },
     {
-      "url": "https://news.ycombinator.com/item?id=49630355",
-      "status": 429,
-      "pages": [
-        "wiki/topics/community-skills.md"
-      ]
-    },
-    {
       "url": "https://old.reddit.com/r/ClaudeAI/comments/1ujila1/anthropic_embedded_spyware_in_claude_code_and/",
       "status": 403,
       "pages": [
@@ -4078,14 +4181,6 @@
       ]
     },
     {
-      "url": "https://news.ycombinator.com/item?id=50633601",
-      "status": 429,
-      "pages": [
-        "wiki/topics/community-tech-discussions.md",
-        "wiki/topics/community-tech-discussions.md"
-      ]
-    },
-    {
       "url": "https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html",
       "status": 403,
       "pages": [
@@ -4114,21 +4209,14 @@
       ]
     },
     {
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1wecard/vertical_slices_vs_wholefeature_prompts_how_do/",
-      "status": 403,
-      "pages": [
-        "wiki/topics/community-tech-discussions.md"
-      ]
-    },
-    {
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1vl0n1t/claude_code_plugin_for_translating_from_claudish/",
-      "status": 403,
-      "pages": [
-        "wiki/topics/community-tech-discussions.md"
-      ]
-    },
-    {
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1uoyfhk/claude_als_team_oder_lieber_einzeln/",
+      "status": 403,
+      "pages": [
+        "wiki/topics/community-tech-discussions.md"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
       "status": 403,
       "pages": [
         "wiki/topics/community-tech-discussions.md"
@@ -4384,6 +4472,20 @@
       ]
     },
     {
+      "url": "https://app.dealroom.co/news/note/developers-run-claude-code-on-non-anthropic-models-anthropic-loses-the-token-bill",
+      "status": 403,
+      "pages": [
+        "wiki/topics/market-signals-customers.md"
+      ]
+    },
+    {
+      "url": "https://fourweekmba.com/ai-anthropic-closes-day-one-at-97-17-up-17-from-83-ipo/",
+      "status": 403,
+      "pages": [
+        "wiki/topics/market-signals-ipo.md"
+      ]
+    },
+    {
       "url": "https://www.morningstar.com/stocks/anthropics-leaked-financials-reflect-fast-growth-not-2-trillion-valuation",
       "status": 403,
       "pages": [
@@ -4427,13 +4529,6 @@
     },
     {
       "url": "https://axios.com/2026/09/24/trump-anthropic-ai-doomerism-dario-amodei",
-      "status": 403,
-      "pages": [
-        "wiki/topics/rsi-warnings-reactions.md"
-      ]
-    },
-    {
-      "url": "https://scholar.google.com/citations?user=AqfZChIAAAAJ",
       "status": 403,
       "pages": [
         "wiki/topics/rsi-warnings-reactions.md"
