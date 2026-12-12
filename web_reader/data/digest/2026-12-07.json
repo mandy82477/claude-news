@@ -409,6 +409,11 @@
       "pageType": "topic"
     },
     {
+      "id": "enterprise-cost-management",
+      "name": "企業規模 Claude 成本管理",
+      "pageType": "topic"
+    },
+    {
       "id": "rsi-warnings-reactions",
       "name": "AI 自我改進的示警與各方反應",
       "pageType": "topic"
