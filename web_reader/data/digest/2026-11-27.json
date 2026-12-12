@@ -342,11 +342,6 @@
       "id": "cat-wu",
       "name": "Cat Wu",
       "pageType": "entity"
-    },
-    {
-      "id": "community-pattern-trends",
-      "name": "社群趨勢觀察（週更）",
-      "pageType": "topic"
     }
   ],
   "reader": {

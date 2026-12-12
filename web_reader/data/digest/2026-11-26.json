@@ -437,11 +437,6 @@
       "id": "fable-5",
       "name": "Claude Fable 5、5.1 與 5.2",
       "pageType": "entity"
-    },
-    {
-      "id": "community-large-codebase-workflow",
-      "name": "大型 Codebase 規模化開發：社群工作流主線",
-      "pageType": "topic"
     }
   ],
   "reader": {
