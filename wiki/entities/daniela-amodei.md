@@ -17,8 +17,8 @@ attribution_count: 2
 attribution_last: "2026-11-29"
 top_source: "hacker-news"
 pending_count: 3
-pending_overdue: 1
-pending_next_review: "2026-12-13"
+pending_overdue: 0
+pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -52,7 +52,7 @@ Daniela Amodei 是 Anthropic 共同創辦人兼總裁（President），與兄長
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
-| 2026-11-28 | ❓ **待查證**（標 2026-11-29｜查 億萬富翁、捐出財富）｜**身分未確認**：The Times 投書稱說服 Anthropic 億萬富翁捐款，是否指本人未載（另見 [[entities/dario-amodei]]） | Google News／The Times |
+| 2026-11-28 | 🔎 **查無官方**（標 2026-11-29｜查 億萬富翁、捐出財富｜複 2026-12-26）｜**身分未確認**：投書稱說服億萬富翁捐款，是否指本人未載（另見 [[entities/dario-amodei]]） | Google News／The Times |
 | 2026-11-25 | 與兄長 Dario 合計出售 5.61 億美元 IPO 期間股票；HN 留言稱約為個人持股 1.4%（推論） | Hacker News（原載 Forbes） |
 | 2026-11-21 | WSJ 側寫：與 Dario 執掌公司，欲在壯大、史上最大 IPO 之後仍保留創辦初期風格（僅標題） | Google News／WSJ |
 
@@ -69,6 +69,6 @@ Daniela Amodei 是 Anthropic 共同創辦人兼總裁（President），與兄長
 
 ## 歷史記錄
 
-- ❓ **待查證**（標 2026-11-29｜查 億萬富翁、捐出財富）｜**身分未確認**：The Times 投書稱「說服 Anthropic 億萬富翁捐出財富」，是否包含本人未見確認（2026-11-28，僅標題可用；另見 [[entities/dario-amodei]]）
+- 🔎 **查無官方**（標 2026-11-29｜查 億萬富翁、捐出財富｜複 2026-12-26）｜**身分未確認**：The Times 投書稱「說服 Anthropic 億萬富翁捐出財富」，是否包含本人未見確認（2026-11-28，僅標題可用；2026-12-12 再搜與嘗試開啟原文仍未取得；另見 [[entities/dario-amodei]]）
 - 2026-11-25：Forbes（經 Hacker News，51分）報導 Daniela Amodei 與兄長 Dario Amodei 在 IPO 期間合計出售價值 5.61 億美元股票；HN 留言討論聚焦此佔其個人持股比例是否偏高（來源：Hacker News（原載 Forbes））
 - 2026-11-21：WSJ 刊出聯合側寫，描述 Daniela 與 Dario Amodei 在公司壯大、推動史上最大規模 IPO 之後仍想保留創辦初期風格；具體內容未見報導（僅標題可用）（來源：Google News／WSJ）

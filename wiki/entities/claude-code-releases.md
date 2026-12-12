@@ -4,7 +4,7 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "active"
 days_since_news: 1
@@ -209,20 +209,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **anthropic-sdk-typescript vertex-sdk v0.19.7** | 2026-09-04 | Chores：例行維護，官方 changelog 未列具體異動項目，無使用者端功能異動（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v0.19.7)）|
 | **v2.1.260** | 2026-09-02～04 | ⚠️ 預設值：subagent 背景指令的 1 小時上限移除（細節見下表格細節）|
 | **v2.1.259** | 2026-09-02 | 新增 `managedMcpServers` 管理設定，組織可統一為所有使用者佈署 HTTP/SSE MCP 伺服器，設定格式比照 `.mcp.json`；非 breaking change（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.259)）|
-| **v2.1.258** | 2026-09-01 | Bug fix：修復 macOS 12（Monterey）啟動失敗問題（v2.1.255 引入的回歸），並修復 remote／排程 session 因「使用者訊息不得為空」而失敗的問題；純 bug 修復，無新指令/旗標（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.258)）|
+| **v2.1.258** | 2026-09-01 | Bug fix：修復 macOS 12 啟動失敗（v2.1.255 回歸）與 remote／排程 session 空訊息失敗；純 bug 修復（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.258)）|
 | **anthropic-sdk-typescript sdk-v0.123.0** | 2026-09-01 | Features：新增 beta 版使用者個人資料（user profiles）API 支援，含 `external_user_onboarding` 等欄位（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v0.123.0)）|
 | **anthropic-sdk-python v1.3.0** | 2026-09-01 | Features：同步新增 beta 版使用者個人資料（user profiles）API 支援，含 `external_user_onboarding` 等欄位（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.3.0)）|
-| **v2.1.252** | 2026-08-31 | Bug fix：修復 Bash 指令因「task output swap refused」在部分 Mac 上失敗的問題，以及專案缺 `.claude/settings.local.json` 時「always allow」設定無法儲存的問題；純 bug 修復，無新指令/旗標（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.252)）|
-| **v2.1.251** | 2026-08-28 | 新增 `PreModelSwitch`／`PostModelSwitch` hook 事件，可攔截、確認或標註模型切換；`SessionStart` resume hook 現在回傳 session 新鮮度與估計流失的內容量（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.251)）|
+| **v2.1.252** | 2026-08-31 | Bug fix：修復部分 Mac 上 Bash 指令失敗與「always allow」設定無法儲存；純 bug 修復（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.252)）|
+| **v2.1.251** | 2026-08-28 | 新增 `PreModelSwitch`／`PostModelSwitch` hook 事件（攔截、確認或標註模型切換）；`SessionStart` resume hook 回傳 session 新鮮度（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.251)）|
 | **v2.1.250** | 2026-08-28 | Bug fixes and reliability improvements，官方 changelog 未列具體項目，純可靠性修正，無使用者端功能異動（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.250)）|
 | **anthropic-sdk-typescript sdk-v0.122.0** | 2026-08-27 | beta 版 files／skills 命名空間改用正式版（GA）介面形狀（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v0.122.0)）|
 | **anthropic-sdk-python v1.2.0** | 2026-08-27 | 同步將 beta 版 files／skills 命名空間改用正式版（GA）介面形狀（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.2.0)）|
 | **v2.1.247** | 2026-08-27 | 新增 `SendFeedback` 工具：session 中出錯時，Claude 可草擬一份回報供使用者於 `/feedback` 檢視後送出，可用 `feedbackDisabled` 設定關閉此功能（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.247)）|
-| **v2.1.246** | 2026-08-26 | 新增啟動警告：Bash 允許規則在子指令前使用萬用字元（如 `Bash(git * main)`）會意外比對插入在子指令前的選項參數，官方提示提醒使用者留意；官方 changelog 原文截斷，其餘變更項目未完整取得；無新指令/旗標（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.246)）|
+| **v2.1.246** | 2026-08-26 | 新增啟動警告：Bash 允許規則在子指令前用萬用字元（如 `Bash(git * main)`）的風險；changelog 原文截斷（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.246)）|
 | **v2.1.245** | 2026-08-25 | Bug fix：修復搭載 glibc 2.44 的 Linux 發行版（例如 Arch Linux、CachyOS、Fedora Rawhide）上啟動時發生的當機問題；純 bug 修復，無新指令/旗標（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.245)）|
 | **v2.1.241** | 2026-08-23 | Bug fixes and reliability improvements，官方 changelog 未列具體項目，純可靠性修正，無使用者端功能異動（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.241)）|
 
 **表格細節**
+- **v2.1.258**：macOS 12（Monterey）啟動失敗為 v2.1.255 引入的回歸；另修 remote／排程 session 因「使用者訊息不得為空」而失敗；無新指令/旗標。
+- **v2.1.252**：Bash 指令因「task output swap refused」在部分 Mac 上失敗；專案缺 `.claude/settings.local.json` 時「always allow」設定無法儲存；無新指令/旗標。
+- **v2.1.251**：`SessionStart` resume hook 現在回傳 session 新鮮度與估計流失的內容量。
+- **v2.1.246**：該警告指此類規則會意外比對插入在子指令前的選項參數，提醒使用者留意；官方 changelog 原文截斷，其餘變更項目未完整取得；無新指令/旗標。
 - **自升級變更表移入的預設值改變（2026-11-21，原住 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]）**：以下 10 版已因表上限 12 列移出該表。
 - **v2.1.318**：恢復對話（resume）不再保留先前 thinking 內容（復原 2.1.288 的修正）；新建的 managed agent 預設給 auto 權限政策，需自行確認權限模式。
 - **v2.1.317**：Read 工具移除「檔案未變更」提示，重讀未變更檔案直接回傳內容；大量重讀同檔的 hook／腳本留意 token 用量。
@@ -247,7 +251,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Claude Desktop 自 2026-12-17 起停止接受 4 個設定項（含 `chatTabEnabled`），需改用對應新設定**（v2.1.340 release notes 警告，具體清單原文未全列，查證日 2026-12-09，見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)）：用 managed settings 推送這些設定的組織，期限前要換成新鍵名，否則該項設定失效。
 - **v2.1.321 起預設 Fable 模型換成 5.2**：換版後的牌價、與 5.1 的差異與遷移注意見 [[entities/fable-5#你現在拿到的是什麼]]。
 - **anthropic-sdk-typescript 修補 ID 路徑注入漏洞（2026-11-04）**：project／location／workspace ID（Vertex 另含 model）組路徑前先百分號編碼，值為 `.` 或 `..` 改丟 `AnthropicError`，防止路徑逃逸；用 GCP／Vertex 的開發者建議升級。
-- **底層 runtime 確認改用 Rust 版 Bun（2026-07-19 證實）**：Simon Willison 透過字串比對驗證 Jarred Sumner 的說法——Claude Code 自 **v2.1.181**（2026-06-17 發布）起，底層執行環境已改用 Rust 重寫版 Bun runtime，Linux 平台啟動速度提升約 10%，但屬底層基礎設施更新，多數使用者對此毫無察覺（作者以 `strings ~/.local/bin/claude | grep -m1 'Bun v1'` 等指令驗證，找到 563 個 `.rs` 檔名）。
+- **底層 runtime 確認改用 Rust 版 Bun（2026-07-19 證實）**：Simon Willison 透過字串比對驗證 Jarred Sumner 的說法——Claude Code 自 **v2.1.181**（2026-06-17 發布）起，底層執行環境已改用 Rust 重寫版 Bun runtime。
+  - Linux 平台啟動速度提升約 10%，但屬底層基礎設施更新，多數使用者對此毫無察覺（作者以 `strings ~/.local/bin/claude | grep -m1 'Bun v1'` 等指令驗證，找到 563 個 `.rs` 檔名）。
 
 
 ## 歷史記錄
@@ -318,8 +323,30 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-09-08 | 新增已知問題：`MEMORY.md` 門檻可設定（#91188）。互動更新：#26224（131 留言，今日最高）、#32479（96 留言）、#62503（40 留言）。iOS 新增用量按鈕；HN 拆解雲端 microVM 架構。 |
 | 2026-09-06 | 查證懸置 6 筆結案，見已知問題頁與本表細節區。 |
 | 2026-09-05 | 新增已知問題 3 則：Windows Desktop 孤兒 Silo（#53247）、Cursor 悄刪紀錄（#59248）、Function Hooks 提案（#91870，本輪互動最高）。互動更新：Session 消失（#26452）。 |
-| 2026-09-04 |%% 補跑：09-04 排程抓料失敗，隔日現抓補齊 %%**v2.1.261** 發布，`/status` 與 `claude doctor` 新增「Organization policy」欄位，說明組織政策載入失敗原因（如代理伺服器未正確轉發 endpoint）。anthropic-sdk-python v1.4.0 新增 Claude Tag 分類與使用者用量分項 API 支援；anthropic-sdk-typescript vertex-sdk v0.19.7 為例行維護（chores），無使用者端功能異動。互動數更新 8 則：帳號多身份缺口三平台之一——Web connector 多帳號（#27302，227→240 則留言、480→523 讚）、Mobile 多帳號切換（#36151，164→170 則留言、879→944 讚，今日全站已知問題互動量最高）；CVP 核准組織仍遭資安防護誤擋（#84352，141→195 則留言）；付款訂閱 Max 5x 後帳號反遭停用（#5088，180→184 則留言）；幾乎每天須重新網頁驗證登入（#1757，79→83 則留言、69→70 讚）；內建 Slack MCP connector 多 workspace 功能請求（#44243，36→44 則留言、78→99 讚）；GitLab 整合功能請求（#12346，50→52 則留言、135→140 讚）；`/tmp/claude-*-cwd` 工作目錄暫存檔未清理（#8856，70→71 個 reactions）；Windows 11 Claude Desktop 主視窗持續蓋在最上層無設定可關（#85891，41→87 則留言、92→181 讚）；`/goal` stop-hook 模型行為模式回報（#60705，137→157 則留言）。Wired、Mashable 報導 Anthropic、OpenAI、xAI 三家模型服務同日上午發生罕見同步中斷，三方對外皆未說明確切成因。MacRumors 報導 Claude 據傳將支援 Apple CarPlay；另有 Anthropic 推出電商情境 Claude commerce agent 之報導，屬產品策略層動態，未見具體使用者端操作介面，暫不進 feature-radar。 |
-| 2026-09-01 | **v2.1.252** 發布：修復 Bash 指令因「task output swap refused」在部分 Mac 上失敗，以及專案缺 `.claude/settings.local.json` 時「always allow」設定無法儲存的問題，純 bug 修復。新增已知問題 1 則：Cowork 對話封存後完全消失、找不回（#22931，39 則留言、38 個讚）。互動數更新 4 則：Visual Studio 2026 整合支援（#15942，514→531 讚）；Desktop 與 CLI 間同步 Skills（#20697，補上 43 則留言、159 讚）；MCP OAuth `resource` 參數尾端多加斜線導致 Entra ID 驗證失敗（#52871，補上 41 則留言、26→28 讚）；Opus 5 Auto Mode 提示注入事件由 embracethered／The Register 補上首個量化數字（實測 60–80% 攻擊成功率 vs 官方委託評測 0%），嚴重度升級。Anthropic Status 通報 08-31 兩起服務降級（claude.ai／Claude Code 16:55–19:16 UTC；claude.ai 另一起 17:52 UTC 解決），均同日修復。HackerNoon 報導 Claude 隱形浮水印上線 24 小時即被開發者繞過，該系列爭議見 [[topics/anthropic-government-policy]]、[[topics/anthropic-business]]。 |
+| 2026-09-04 |%% 補跑：09-04 排程抓料失敗，隔日現抓補齊 %%**v2.1.261** 發布（`/status` 新增「Organization policy」欄）；SDK 兩項更新；互動數更新 8 則。細節見表下。 |
+| 2026-09-01 | **v2.1.252** 發布（修 Mac 上 Bash 指令失敗與 always allow 無法儲存）；新增已知問題 1 則；互動數更新 4 則；Status 兩起降級均已修復。細節見表下。 |
+
+**2026-09-04 細節**
+- **v2.1.261**：`/status` 與 `claude doctor` 新增「Organization policy」欄位，說明組織政策載入失敗原因（如代理伺服器未正確轉發 endpoint）。
+- **SDK**：anthropic-sdk-python v1.4.0 新增 Claude Tag 分類與使用者用量分項 API 支援；anthropic-sdk-typescript vertex-sdk v0.19.7 為例行維護（chores），無使用者端功能異動。
+- **互動數更新 8 則**：
+  - 帳號多身份缺口：Web connector 多帳號（#27302，227→240 則留言、480→523 讚）、Mobile 多帳號切換（#36151，164→170 則留言、879→944 讚，今日全站已知問題互動量最高）。
+  - CVP 核准組織仍遭資安防護誤擋（#84352，141→195 則留言）；付款訂閱 Max 5x 後帳號反遭停用（#5088，180→184 則留言）。
+  - 幾乎每天須重新網頁驗證登入（#1757，79→83 則留言、69→70 讚）；`/tmp/claude-*-cwd` 工作目錄暫存檔未清理（#8856，70→71 個 reactions）。
+  - 功能請求：內建 Slack MCP connector 多 workspace（#44243，36→44 則留言、78→99 讚）；GitLab 整合（#12346，50→52 則留言、135→140 讚）。
+  - Windows 11 Claude Desktop 主視窗持續蓋在最上層無設定可關（#85891，41→87 則留言、92→181 讚）；`/goal` stop-hook 模型行為模式回報（#60705，137→157 則留言）。
+- **同日事件**：Wired、Mashable 報導 Anthropic、OpenAI、xAI 三家模型服務同日上午發生罕見同步中斷，三方對外皆未說明確切成因。
+- **暫不列入**：MacRumors 報導 Claude 據傳將支援 Apple CarPlay；另有 Anthropic 推出電商情境 Claude commerce agent 之報導，屬產品策略層動態，未見具體使用者端操作介面，暫不進 feature-radar。
+
+**2026-09-01 細節**
+- **v2.1.252**：修復 Bash 指令因「task output swap refused」在部分 Mac 上失敗，以及專案缺 `.claude/settings.local.json` 時「always allow」設定無法儲存，純 bug 修復。
+- **新增已知問題 1 則**：Cowork 對話封存後完全消失、找不回（#22931，39 則留言、38 個讚）。
+- **互動數更新 4 則**：
+  - Visual Studio 2026 整合支援（#15942，514→531 讚）；Desktop 與 CLI 間同步 Skills（#20697，補上 43 則留言、159 讚）。
+  - MCP OAuth `resource` 參數尾端多加斜線導致 Entra ID 驗證失敗（#52871，補上 41 則留言、26→28 讚）。
+  - Opus 5 Auto Mode 提示注入事件由 embracethered／The Register 補上首個量化數字（實測 60–80% 攻擊成功率 vs 官方委託評測 0%），嚴重度升級。
+- **Anthropic Status**：08-31 兩起服務降級（claude.ai／Claude Code 16:55–19:16 UTC；claude.ai 另一起 17:52 UTC 解決），均同日修復。
+- HackerNoon 報導 Claude 隱形浮水印上線 24 小時即被開發者繞過，該系列爭議見 [[topics/anthropic-government-policy]]、[[topics/anthropic-business]]。
 
 - **v2.1.322 SDK**：python v2.8.0 新增 Claude Tag 指標與 `reply_mode`；TS vertex-sdk-v1.1.3、google-cloud-sdk-v1.1.4 加 ID 檢查。
 

@@ -16,8 +16,8 @@ inbound_links: 206
 attribution_count: 187
 attribution_last: "2026-12-11"
 top_source: "google-news"
-pending_count: 5
-pending_overdue: 1
+pending_count: 2
+pending_overdue: 0
 pending_next_review: "2026-12-19"
 pending_signalled: 0
 staleness_exempt: null
@@ -41,7 +41,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 > - **Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：內含於 Pro、Max、Ultra、Team 方案，用量算進既有方案上限、無獨立計費，詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 > - **Team 方案 Max 20x 等級提案持續延燒**：GitHub Issue #47509 累積至 212 👍、79 則留言，官方未回應，詳見 [[entities/pricing-history#最近三個月變了什麼]]
 > - **usage credits 12 個月到期新規自 2026-12-07 起生效**：當日前買的不受影響，TechRepublic 今日跟進報導既有官方規則，本文見 [[entities/pricing#當前生效的計費規則]]
-> - ❓ **待查證**（標 2026-12-08｜查 hidden experimental mode、1.4x）｜**Claude Code 隱藏實驗模式可讓用量上限撐約 1.4 倍**（XDA，官方未確認），見 [[entities/pricing#還沒確定的計費變動]]
+> - **「隱藏實驗模式」＝官方 Code Mode**（2026-12-12 查證）：開關為 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`，[官方文件](https://code.claude.com/docs/en/code-mode.md)未寫節省幅度；XDA 的「用量上限撐 1.4 倍」是單一作者實測，數字與細節見 [[feature-radar]]
 > - 升級方案付款 bug（Issue #55982）留言數增至 82、延燒近 4 個月仍無官方回應，詳見 [[entities/pricing-incidents]]
 
 ## 現況
@@ -171,7 +171,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 | 項目 | 現況 | 下一個時點 |
 |------|------|-----------|
-| Claude Code 隱藏實驗模式延長用量上限 | ❓ **待查證**（標 2026-12-08｜查 hidden experimental mode、1.4x）｜XDA 稱開啟隱藏實驗模式後用量上限撐 1.4 倍，未附開關名稱（僅標題） | 官方文件或第二來源佐證 |
+| Claude Code Code Mode（原稱「隱藏實驗模式」）延長用量上限 | 官方文件只載開法與開關，未寫節省幅度；實測數字僅 XDA 單一作者，見 [[feature-radar]] | 官方節省幅度，或第二來源實測 |
 | Ultra→Max 降級是否取消已存的 Claude Duet 額度重置 | 單一來源（Reddit，2026-11-02）稱降級後已存的重置機會被收回，官方未確認 | 官方說明或第二來源佐證 |
 | 是否新增訂閱留存優惠應對競品追近 | 單一來源（Startup Fortune，2026-10-15）稱官方「現在付費留住訂閱者」，具體機制、金額與適用方案均未見，僅標題可用 | 官方公告或第二來源佐證 |
 | 拒答計費的類別清單 | 官方已載現行三類，但稱可能隨誤判率調整 | 下次官方文件改版 |
@@ -189,7 +189,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
 - **✅ 2026-12-02 官方定價文件新增說明｜Bedrock 上 Managed Agents 改由 AWS 按 session 計費，本頁規則不適用**：透過 Bedrock 跑 Managed Agents 要看 AWS 帳單，非本頁 token＋session-hour 規則（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，12-02）
-- **✅ 2026-11-23 Claude Ship 三個 PR agent 按 token 扣組織 usage credits，不含在方案用量內**：Approvals observe 模式也計費；開之前先設 PR Steward 花費上限。見 [[entities/claude-code-features#Claude Ship：自動審查、修復與核准 PR]]（[官方](https://code.claude.com/docs/en/claude-ship)，11-29）
+- **✅ 2026-11-23 Claude Ship 三個 PR agent 按 token 扣組織 usage credits，不含在方案用量內**：Approvals observe 模式也計費；開之前先設 PR Steward 花費上限。見 [[entities/claude-ship#收費]]（[官方](https://code.claude.com/docs/en/claude-ship)，11-29）
 - **✅ 2026-11-17 Linked Billing 公開測試上線**：第三方 app 的客戶可用自己的 Claude organization 付該 app 的 API 用量；SDK 同步支援，Railway、Harness（Cosmos）同日宣布採用（來源：[release notes](https://platform.claude.com/docs/en/release-notes/api)、[billing connections](https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections)，查證 2026-11-17）：
   - **流程**：客戶連結 organization 到你的 app → 你每次請求設 `billing_policy.bill_to`：`"user_profile"` 由客戶付、`"self"`／留空由你付 → 客戶在 Console 自設月度上限或解除連結
   - **限制**：客戶須直接付費 Anthropic（非雲端市集／僅訂閱制），否則 `403`；扣不到客戶款時 API 拒絕該請求、不轉嫁你；額度不足回 `402`

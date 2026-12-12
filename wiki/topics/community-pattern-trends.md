@@ -328,14 +328,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 還在醞釀的方向
 
-目前沒有。
+- **託管式／雲端隔離的 agent 工作區**：四個互不相干的作者已到齊，還缺使用回報與量化數據，所以先不升為已收斂。細項見 [[topics/community-multi-agent]]。
+  - 來源：Omnara（10/21，見 [[topics/community-multi-agent#2026-10]]）、cloudroom（個人）、intent、useagent（後兩者為組織）。
+  - 時間：後三款 12/09 同日上榜（2,442／510／507 星，12/12 查），倉庫實為 6 至 9 月建立，同日上榜是星數衝榜、不是同日問世。
+  - 機制（只讀 README）：cloudroom 每個 harness 在獨立沙盒與 git 分支跑，session 可在 Mac 與雲端間切換。
+  - 機制（只讀 README）：useagent 每條對話一台獨立 Linux，沙盒取自 Daytona 或自備硬體，密鑰不進沙盒；intent 的雲端沙盒走 E2B，標「預覽」。
+  - 還缺：沒人回報實際跑過、無量化數據、機制沒人照做驗證；三款同日上榜也不算各自獨立的採用證據。
+
 
 ---
 
 ## 目前結論
 
 - **你的選項**：拿自己的設計對各條「對現有設計的啟示」逐條檢查；撞到的是大 repo 的四面牆，照 [[topics/community-large-codebase-workflow]] 的現在答案做；模型路由、手機遠端、跨 session 記憶三條先開官方零件，再看社群工具。
-- **接下來看什麼**：Omnara 之後託管式隔離有沒有第二個獨立實作、有沒有人回報實際使用；agent-usage-guard 的 hook 式用量煞車有沒有第二個來源；官方驗證方法論之後對抗性設計有沒有第二個獨立來源；跨廠商模型路由（antigravity-for-claude-code）有沒有人回報實際效果。
+- **接下來看什麼**：託管式隔離（cloudroom、intent、useagent 接在 Omnara 之後）有沒有人回報實際跑過或給出量化數據，有了才升為已收斂；agent-usage-guard 的 hook 式用量煞車有沒有第二個來源；官方驗證方法論之後對抗性設計有沒有第二個獨立來源；跨廠商模型路由（antigravity-for-claude-code）有沒有人回報實際效果。
 
 ---
 

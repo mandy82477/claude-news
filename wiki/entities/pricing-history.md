@@ -12,7 +12,7 @@ parent: "entities/pricing"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 2
-inbound_links: 6
+inbound_links: 7
 attribution_count: 13
 attribution_last: "2026-12-10"
 top_source: "official-docs"

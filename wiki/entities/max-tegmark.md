@@ -16,8 +16,8 @@ inbound_links: 1
 attribution_count: 1
 attribution_last: "2026-11-24"
 top_source: "hacker-news"
-pending_count: 1
-pending_overdue: 1
+pending_count: 0
+pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
@@ -48,7 +48,7 @@ Novara Media 專訪（經 Hacker News，179 分）引述 Tegmark 說法，稱 An
 
 ## 核心論述
 
-- **Anthropic 員工私下談論「奪取世界」**（2026-11-24 Novara Media 專訪，[原文](https://novaramedia.com/?p=70949)，查證 2026-12-12）：Tegmark 自述幾杯酒後與 Anthropic 員工的對話常談到推翻美國政府、「奪取世界」；此為 Tegmark 對私下談話的個人轉述，無對話紀錄、無第二方證實。
+- **Anthropic 員工私下談論「奪取世界」**（2026-11-24 Novara Media 專訪，[原文](https://novaramedia.com/?p=70949)，2026-12-12 原文已核；Novara Media 稱已向 Anthropic 求證、文中未載回應）：Tegmark 自述幾杯酒後與 Anthropic 員工的對話常談到推翻美國政府、「奪取世界」；此為 Tegmark 對私下談話的個人轉述，無對話紀錄、無第二方證實。
 - **查證補述**（2026-12-12）：經 WebSearch 確認該報導存在，原站本環境無法連線；檢索範圍內未見 Anthropic 實質回應；Futurism 等後續報導皆轉引自 Novara。
 
 ## 相關議題

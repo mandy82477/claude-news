@@ -3,7 +3,7 @@ page: "topics/market-signals-legal"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "ongoing"
 days_since_news: 1
@@ -11,7 +11,7 @@ parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 9
+inbound_links: 11
 attribution_count: 18
 attribution_last: "2026-12-11"
 top_source: "google-news"

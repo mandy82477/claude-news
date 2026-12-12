@@ -17,8 +17,8 @@ attribution_count: 45
 attribution_last: "2026-11-25"
 top_source: "google-news"
 pending_count: 3
-pending_overdue: 3
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2026-12-26"
 pending_signalled: 3
 staleness_exempt: null
 signal: "健康"

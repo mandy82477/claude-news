@@ -16,7 +16,7 @@ attribution_count: 9
 attribution_last: "2026-12-09"
 top_source: "google-news"
 pending_count: 5
-pending_overdue: 2
+pending_overdue: 0
 pending_next_review: "2026-12-19"
 pending_signalled: 0
 staleness_exempt: null
@@ -89,7 +89,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 懸置中的問題
 
-🔎 **查無官方**（標 2026-11-26｜查 grh-lean、lsernau｜複 2026-12-26）｜**原始 GRH Lean 證明的發布時間與管道**（2026-12-12 查證）：Anthropic 官方管道查無此份約 1,700 萬行的發布——[anthropics/formal-math](https://github.com/anthropics/formal-math) 只列 zeta23 等六個專案、無 GRH，[研究頁](https://www.anthropic.com/research/riemann-zeta)僅載 08-10 的 zeta 零點下界。搜尋結果稱（arXiv 2611.38553 等，未讀原文）原檔為 Alpöge 本人 11-20 經 alpo.ge 自站發布（17,374,215 行、175,187 檔，GitHub 為鏡像），非 Anthropic 官方頁；alpo.ge 本環境不可達，未直接讀。另有搜尋摘要稱 lsernau 版為 30 萬行，與本頁 7.6 萬行不一致，未查實
+🔎 **查無官方**（標 2026-11-26｜查 grh-lean、lsernau｜複 2026-12-26）｜**原始 GRH Lean 證明的發布時間與管道**（2026-12-12 查證）：Anthropic 官方管道查無此份約 1,700 萬行的發布——[anthropics/formal-math](https://github.com/anthropics/formal-math) 只列 zeta23 等六個專案、無 GRH，[研究頁](https://www.anthropic.com/research/riemann-zeta)僅載 08-10 的 zeta 零點下界。[arXiv 2611.38553](https://arxiv.org/abs/2611.38553) 摘要頁（2026-12-12 直讀）載證明於 2026-11-20 釋出、約 1,700 萬行 Lean，摘要頁未載精確行數、檔數與託管位置；搜尋摘要另稱原檔為 Alpöge 本人經 alpo.ge 自站發布（17,374,215 行、175,187 檔，GitHub 為鏡像），非 Anthropic 官方頁。alpo.ge 首頁可開（2026-12-12），僅列論文、演講與筆記，無 GRH 條目，精確數字與託管說法無法在原站核對。另有搜尋摘要稱 lsernau 版為 30 萬行，與本頁 7.6 萬行不一致，未查實
 
 🔎 **查無官方**（標 2026-11-24｜查 vp-vnp、formal-math｜複 2026-12-26）｜**VP≠VNP 證明優先權與同行審查狀態**（2026-12-12 查證：[anthropics/formal-math](https://github.com/anthropics/formal-math) README 有 vp-vnp 專案［Claude 署名、paper.pdf］，但無 commit 日期與審查結果；OpenAI 優先權說法搜尋未見官方頁面外的佐證，官方層面無法裁定孰先；搜尋稱 repo 聲明尚無人類數學家審查，屬二手轉述）：Anthropic 11-23 先發布，OpenAI 11-24 稱自家證明更早完成；HN 留言比對 GitHub commit 時間戳記（Anthropic 12:04、OpenAI 17:30，同日太平洋時間）結果互有解讀，孰先未有共識，雙方均未見同行審查報導
 

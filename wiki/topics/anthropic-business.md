@@ -11,7 +11,7 @@ parent: null
 children: "['topics/anthropic-business-archive', 'topics/anthropic-business-risks', 'topics/anthropic-ipo', 'topics/anthropic-partnerships-compute']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 135
+inbound_links: 136
 attribution_count: 534
 attribution_last: "2026-12-10"
 top_source: "google-news"
@@ -146,7 +146,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 - **[公司動態] Anthropic Institute（2026-12-10，HN 71 分）：公布涵蓋 49 萬人的全球意見調查，全球最多人要求更安全的 AI、低收入國家最多人要更好的近用性**：北美、歐洲與東亞把安全放第一，非洲與拉丁美洲把近用性放第一；撒哈拉以南非洲認為 AI 太貴的比例是北美的四倍（[Anthropic Institute](https://institute.anthropic.com/your-thoughts-on-ai/)；Hacker News）
 - **[公司動態，僅標題可用] Business Insider（2026-12-09）：Anthropic 內部籌組自研機器人團隊，相關招募職缺曝光後即被下架**：具體產品方向、團隊規模與時程均未見報導（Google News/Business Insider）
-- **[公司動態] Anthropic（2026-12-07）：六個月隨機對照研究指出，取得 Claude Code 使用權的社會科學研究者新計畫啟動數比對照組多 14%，論文產出未見提升**：AI Weekly、Digg、MLQ.ai、ForkLog、Unite.AI 同日跟進報導（Anthropic；Google News/AI Weekly）
+- **[公司動態] Anthropic（2026-12-07）：官方發布社會科學研究者使用 Claude Code 的隨機對照研究**：樣本、數字與限制見 [[topics/enterprise-cost-management]]「花了換到什麼」小節（Anthropic）
 - **[公司動態] Anthropic（2026-12-02）：公開涵蓋 2,000 名使用者的幸福感研究**：意圖明確使用 Claude 者幸福感較高，整體使用者與非 AI 使用者相當；Al Jazeera、Anadolu Ajansı 同日跟進報導（Google News/Anthropic；Google News/Al Jazeera；Google News/Anadolu Ajansı）
 - **[公司動態] Reuters（2026-12-03）：Anthropic 計畫 2027 年初在印度設立應用型前沿 AI 實驗室**：具體地點、人力規模與招募計畫未見報導（Google News/Reuters）
 - **[公司動態，僅標題可用] Business Insider（2026-12-04）：Anthropic 共同創辦人稱今年大多數 Claude 模型訓練所用運算量遠低於外界預期**：具體數字與是哪位共同創辦人均未載（Google News/Business Insider）

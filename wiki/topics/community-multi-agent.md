@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 3
-inbound_links: 11
+inbound_links: 14
 attribution_count: 15
 attribution_last: "2026-12-07"
 top_source: "github"
@@ -45,7 +45,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 拆頁評估 2026-12-12：不拆，理由＝分得出群但每群太薄。正文 632 行拆得出兩群——「學術對照」（含誰負責拆分、缺口追蹤）71 行與「技術彙整」事件流 511 行。① 學術對照切出去只有 71 行，遠低於 150 行門檻（太薄），且 `wiki/index.md`「💻 開發實務入口」與 `topics/coding-workflow-guide` 皆以錨點 `#缺口追蹤：文獻主張 × Claude Code 現況` 指它，切頁會斷既有錨點；② 技術彙整是證據層、不是第二個故事（全頁只答一個問題：多個 agent 怎麼分工、隔離，隔離後誰先合併、誰驗收），依「一頁一故事」不構成拆頁理由；③ 技術彙整若要按主題（分工／隔離／合併驗收）重切，511 行除三後每群約 170 行，但各月份內三個主題交錯，重切需重標約 100 則節點並打散現有月份錨點，成本遠高於收益。本頁的瘦身管道是時段蒸餾（3h 本輪已提案 2026-07／08 兩個時段，屬本機承接），不是拆頁。下次複查 2027-02-10（60 天）。 %%
 
 
-官方給了三條路：subagent 是做完回報的工人（官方原話「quick, focused workers that report back」）；agent teams 讓隊友彼此傳訊、自己協調，目前實驗性、預設關閉；cross-session 讓獨立 session 互傳文字（[sub-agents](https://code.claude.com/docs/en/sub-agents)、[agent teams](https://code.claude.com/docs/en/agent-teams) 官方文件，2026-10-09 查證）。社群這邊，每個 agent 一個 worktree 的隔離已經定案；隔離之後誰先合併、誰驗收，官方還沒有答案，社群用合併佇列和控制平面自己補。
+官方給了三條路：subagent 是做完回報的工人（官方原話「quick, focused workers that report back」）；agent teams 讓隊友彼此傳訊、自己協調，目前實驗性、預設關閉；cross-session 讓獨立 session 互傳文字（[sub-agents](https://code.claude.com/docs/en/sub-agents)、[agent teams](https://code.claude.com/docs/en/agent-teams) 官方文件，2026-12-12 查證）。社群這邊，每個 agent 一個 worktree 的隔離已經定案；隔離之後誰先合併、誰驗收，官方還沒有答案，社群用合併佇列和控制平面自己補。
 
 下方三節是官方機制與學術名詞的對照、「誰來拆任務」的五種來源、文獻主張的缺口補了沒；「技術彙整」是逐則證據。大型 repo 上並行互踩的現在答案見 [[topics/community-large-codebase-workflow]] 第 1 線，隔離這個方向怎麼走到今天見 [[topics/community-pattern-trends]] 趨勢二。角色檔（subagent 定義）怎麼寫、哪些合集不能整包裝，見 [[topics/community-skills#給 coding agent 的 Skill 與角色檔：數量、寫法與採用證據]]。
 
@@ -55,7 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **隔離已定案**：每個 agent 開一個 git worktree，官方已內建（subagent 設 `isolation: worktree` 就拿到一份獨立的 repo 副本）。agent teams 這邊沒有隔離（見下方缺口追蹤「協調與衝突解決」那一列）。
 - **戰線已經從「怎麼隔離」移到「隔離之後怎麼協調」**：worktree 解決了互相覆蓋，但沒有解決誰先合併、誰驗收（見下方缺口追蹤「協調與衝突解決」那一列）。**你的選項：** 用本地合併佇列（[[topics/community-tech-patterns-archive#2026-07]]）自己排序，或維持人工把關，或等官方補。
-- **開到多大**：超過 10 個並行 agent 要獨立 worktree 加一層協調；官方 session 預設同時跑到 20 個 subagent 時再開新的會失敗，上限可用 `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` 調（官方 sub-agents 文件，2026-10-09 查證）。
+- **開到多大**：超過 10 個並行 agent 要獨立 worktree 加一層協調；官方 session 預設同時跑到 20 個 subagent 時再開新的會失敗，上限可用 `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` 調（官方 sub-agents 文件，2026-12-12 查證）。
   - 社群最新的 20 支並行案例：mobile-agent-testers（11-26），在免費 CI runner 的模擬器上跑，單一作者、無成本細節。
 - **怎麼停下來**：「怎麼停」比「怎麼跑起來」更難，要寫顯式終止條件；目前只有一則做法（2026-08-19），之後兩個月沒有新做法，已移出概覽表。
 - **接下來看什麼：** 官方 agent teams 何時脫離實驗性、會不會補上隔離；社群控制平面（amux、cezar、Offrun 這一路）有沒有人拿出跨工具比較。
@@ -78,12 +78,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 學術對照：多智能體 orchestration 術語
 
-**資料截至 2026-10-09**（官方文件查證）。Claude Code 的多 agent 機制官方分成三層階梯：subagent（結果回報主 agent）→ agent teams（共享任務表、彼此傳訊，實驗性、預設關閉）→ cross-session（獨立 session 之間傳純文字）。
+**資料截至 2026-12-12**（官方文件查證）。Claude Code 的多 agent 機制官方分成三層階梯：subagent（結果回報主 agent）→ agent teams（共享任務表、彼此傳訊，實驗性、預設關閉）→ cross-session（獨立 session 之間傳純文字）。
 
 | Claude Code 機制 | 官方狀態 | Anthropic《Building Effective Agents》 | 控制流 | 通訊原語 |
 |---|---|---|---|---|
-| **Subagent** | 正式，預設可用 | Orchestrator–Workers；用於審查時為 Evaluator–Optimizer | Dynamic | 父子之間直接傳訊，單回合請求與回應 |
-| **Workflow** | 正式，預設可用 | Workflow 類：Prompt Chaining ＋ Parallelization | Static（腳本寫死、可重現） | 由程式碼中繼，agent 之間不通訊 |
+| **Subagent** | 正式，預設可用 | Orchestrator–Workers；用於審查時為 Evaluator–Optimizer | Dynamic | 結果回報呼叫者；Claude 命名的 subagent 之間也可互傳訊息 |
+| **Workflow** | 正式，付費方案可用（Pro 須在 `/config` 開啟） | Workflow 類：Prompt Chaining ＋ Parallelization | Static（腳本寫死、可重現） | 由程式碼中繼，agent 之間不通訊 |
 | **Agent Teams** | 實驗性，預設關閉 | Agent（autonomous）側的多 agent 協作 | Dynamic／emergent | 任務表當共享黑板、信箱直接傳訊、依賴自動解鎖 |
 | **Cross-session 傳訊** | 正式，預設開啟 | 不在該文分類內 | Dynamic | 獨立 session 之間傳純文字，不帶對話歷史或檔案 |
 
@@ -91,14 +91,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 誰負責拆分（decomposition）
 
-「誰來拆分任務」是選用機制的核心軸。五種來源對應不同場景，官方欄為 2026-10-09 查證的官方文件說法。
+「誰來拆分任務」是選用機制的核心軸。五種來源對應不同場景，官方欄為 2026-12-12 查證的官方文件說法。
 
-| 拆分來源 | 對應機制 | 官方怎麼說（2026-10-09 查證） | 應用場景 |
+| 拆分來源 | 對應機制 | 官方怎麼說（2026-12-12 查證） | 應用場景 |
 |---|---|---|---|
-| 模型自動委派 | **Subagent**（官方預設） | Claude 依你的要求、subagent 描述欄與當前脈絡自動決定何時委派 | 你不想管拆法，只想設好邊界 |
-| 人類事先凍結成確定性流程 | **Workflow / Skill** | 官方無自動化，靠你自己把流程寫成 skill | 同形狀改動批量、每個 PR 跑固定維度審查 |
-| 強模型當場動態拆 | **Subagent**（社群做法） | 官方未提供「編排者與工人分別指定模型」的預設，但可在 subagent 定義填 model 欄自行指定 | 進陌生子系統修 bug，人在旁隨時修正方向 |
-| lead 拆分後隊友自領 | **Agent Teams**（實驗性） | lead 把工作拆成任務並自動指派；隊友做完會自己認領下一個未指派、未卡住的任務 | 跨層 feature，拆法邊做邊長出來 |
+| 模型自動委派 | **Subagent**（官方預設） | Claude 依你的要求、subagent 描述欄與當前脈絡自動決定何時委派；描述欄寫「use proactively」可促成主動委派 | 你不想管拆法，只想設好邊界 |
+| 人類事先凍結成確定性流程 | **Workflow / Skill** | Claude 寫 JS 腳本由 runtime 執行，跑對後可存成指令重跑；也可把流程寫成 skill | 同形狀改動批量、每個 PR 跑固定維度審查 |
+| 強模型當場動態拆 | **Subagent**（社群做法） | 官方可分別指定模型：呼叫時參數、定義的 model 欄、環境變數依序決勝；agent teams 可在提示詞指名隊友模型 | 進陌生子系統修 bug，人在旁隨時修正方向 |
+| lead 拆分後隊友自領 | **Agent Teams**（實驗性，預設關閉） | lead 把工作拆成任務並自動指派；隊友做完會自己認領下一個未指派、未卡住的任務 | 跨層 feature，拆法邊做邊長出來 |
 | 不拆分 | 單一 session | — | 一句話描述得完的小改動 |
 
 **社群這邊實際跑出來的三則：**
@@ -120,20 +120,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 缺口追蹤：文獻主張 × Claude Code 現況
 
-**資料截至 2026-10-09**（官方文件查證；「通訊原語」「脈絡交接」兩列為 2026-09-06，「信任與驗證層」一列為 2026-10-04）。狀態三值：已補／部分補上／未補。
+**資料截至 2026-12-12**（官方文件查證）。狀態三值：已補／部分補上／未補。
 
 | 缺口 | 文獻主張 | 現況 | 狀態 |
 |---|---|---|---|
-| 通訊原語 | 共享黑板需補直接傳訊與事件驅動 | cross-session 傳訊 v2.1.224 起預設開啟，任意 session 皆可互傳，涵蓋跨機器；共享頻道式 A2A（issue #28300）仍缺，見 [[topics/official-community-gap]] | 已補（2026-09-06 查證；措辭於 2026-09-20 依 official-community-gap 對齊） |
-| 編排者與工人的脈絡交接 | 工人需承接編排者的上下文才接得住任務 | fork 型 subagent 繼承整段對話與工具集，互動 session 預設開啟 | 已補（2026-09-06 查證） |
-| 強拆分者勝過強執行者 | 應把強模型或人力投在拆分 | subagent 定義有 model 欄，呼叫時可另行指定，也有全域環境變數；官方 agent teams 文件的範例以 Sonnet 當隊友 | 已補（2026-10-09 查證） |
-| 動態粒度 | 拆分粒度應按執行者能力當場調整 | 官方只有工作流大小三檔靜態旋鈕，截至查證日未見動態粒度 | 未補（2026-10-09 查證） |
-| 共享計畫的雙向編輯 | 人類應能在共享計畫上持續協調並中途糾錯 | 可中途插話，但沒有雙方都能編輯的計畫載體 | 未補 |
-| 協調與衝突解決 | 多 agent 併行需要協調衝突的機制 | 官方答案是 git worktree 隔離——用不共用工作區迴避協調，不是解決協調；agent teams 連隔離都沒有，官方只建議每位隊友各管一組檔案 | 未補 |
-| 信任與驗證層 | 多 agent 產出需要信任與驗證機制 | 官方已有完成判定與攔截零件，仍無跨 agent 產出的信任機制，也不保證品質；零件與理由見下方細節 | 部分補上（2026-10-04 查證） |
+| 動態粒度 | 拆分粒度應按執行者能力當場調整 | 工作流大小建議值有四檔（unrestricted／small／medium／large，僅供 Claude 參考）；沒有依執行者能力自動調粒度 | 未補（2026-12-12 查證） |
+| 共享計畫的雙向編輯 | 人類應能在共享計畫上持續協調並中途糾錯 | 計畫核准前可按 Ctrl+G 在編輯器直接改；執行中只能插話，沒有持續共編的計畫載體 | 部分補上（2026-12-12 查證） |
+| 協調與衝突解決 | 多 agent 併行需要協調衝突的機制 | 官方答案是 git worktree 隔離——用不共用工作區迴避協調，不是解決協調；agent teams 連隔離都沒有，官方只建議每位隊友各管一組檔案 | 未補（2026-12-12 查證） |
+| 信任與驗證層 | 多 agent 產出需要信任與驗證機制 | 官方已有完成判定與攔截零件，仍無跨 agent 產出的信任機制，也不保證品質；零件與理由見下方細節 | 部分補上（2026-12-12 查證） |
 
-**信任與驗證層（2026-10-04 查證）**
-- 官方零件：`/goal` 判完成條件、`/code-review`（v2.1.218 起背景執行，v2.1.288 加 `--max-findings`）。
+**已補三項（兩次查證維持「已補」，移出表）**
+- 通訊原語：cross-session 傳訊預設開啟（macOS／Linux v2.1.224、原生 Windows v2.1.234 起），純文字、可跨機器與雲端；共享頻道式 A2A（issue #28300）仍缺，見 [[topics/official-community-gap]]。
+- 編排者與工人的脈絡交接：fork 型 subagent 繼承整段對話與工具集，fork 模式預設開啟；agent teams 隊友則不繼承 lead 的對話。
+- 強拆分者勝過強執行者：subagent 可在呼叫參數、定義 model 欄、環境變數三處指定模型；agent teams 文件範例以 Sonnet 當隊友。
+- 查證日：通訊原語與脈絡交接 2026-09-06、2026-12-12；強拆分者 2026-10-09、2026-12-12（官方 cross-session-messaging、sub-agents、agent-teams 文件）。
+
+**信任與驗證層（2026-12-12 查證）**
+- 官方零件：`/goal` 判完成條件、`/code-review`（v2.1.218 起背景執行，v2.1.288 加 `--max-findings`）；agent teams 另有 `TeammateIdle`、`TaskCreated`、`TaskCompleted` 三個 hook，可用結束碼 2 攔截並回饋。
 - v2.1.287 Mods 可掛旁觀 agent，內建 `cc-plugin-you-should-know`，預設停用。
 - 判「部分補上」：先前說的空白已不成立；但這些答的是做完沒、能不能攔，不保證品質，也沒有跨 agent 的信任機制。
 - `/code-review` 自 v2.1.215 起不自動觸發（見下方倒退項）。社群工具見 [[topics/community-guardrails]]「把關層彙整」。

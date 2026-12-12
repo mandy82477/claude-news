@@ -1,7 +1,7 @@
 {
-  "count": 341,
+  "count": 333,
   "updated": "2026-12-12",
-  "note": "5c 2026-12-12 安全政策：Siren/honeypot/EFS 查實移除 4 筆",
+  "note": "pricing 隱藏實驗模式待查證結案：官方 code-mode 文件載開關 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1（2026-12-12 查證）",
   "fingerprints": [
     {
       "key": "entities/andrej-karpathy::2026-11-29::pre-training 團隊、nacionale",
@@ -140,32 +140,12 @@
       "label": "entities/claude-code（標 2026-09-08｜查 iOS App、設定區塊）"
     },
     {
-      "key": "entities/claude-code::2026-12-10::rust rewrite、重寫成 rust",
-      "label": "entities/claude-code（標 2026-12-10｜查 Rust rewrite、重寫成 Rust）"
-    },
-    {
-      "key": "entities/claude-code::2026-12-10::async tools、messages api",
-      "label": "entities/claude-code（標 2026-12-10｜查 Async Tools、Messages API）"
-    },
-    {
-      "key": "entities/claude-code::2026-12-09::system prompt、系統提示詞",
-      "label": "entities/claude-code（標 2026-12-09｜查 system prompt、系統提示詞）"
-    },
-    {
-      "key": "entities/claude-code::2026-12-08::1.4x longer、hidden experimental mode",
-      "label": "entities/claude-code（標 2026-12-08｜查 1.4x longer、hidden experimental mode）"
-    },
-    {
       "key": "entities/claude-code::2026-12-07::auto router、testingcatalog",
       "label": "entities/claude-code（標 2026-12-07｜查 Auto router、TestingCatalog）"
     },
     {
       "key": "entities/claude-code::2026-12-04::sidebar、testingcatalog",
       "label": "entities/claude-code（標 2026-12-04｜查 sidebar、TestingCatalog）"
-    },
-    {
-      "key": "entities/claude-code::2026-12-04::400k、summarize",
-      "label": "entities/claude-code（標 2026-12-04｜查 400K、summarize）"
     },
     {
       "key": "entities/claude-code::2026-12-04::vercel、extraction",
@@ -192,6 +172,10 @@
       "label": "entities/claude-code（標 2026-10-01｜查 claude.dev、developer hub）"
     },
     {
+      "key": "entities/claude-meetings::2026-12-12::保存期限、retention",
+      "label": "entities/claude-meetings（標 2026-12-12｜查 保存期限、retention）"
+    },
+    {
       "key": "entities/claude-workspace-suite::2026-12-05::whiteboards、板面尺寸",
       "label": "entities/claude-workspace-suite（標 2026-12-05｜查 Whiteboards、板面尺寸）"
     },
@@ -208,28 +192,28 @@
       "label": "entities/daniela-amodei（標 2026-11-29｜查 億萬富翁、捐出財富）"
     },
     {
-      "key": "entities/dario-amodei::2026-12-11::trace act、impidev",
-      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Impidev）"
+      "key": "entities/dario-amodei::2026-12-11::trace act、gottheimer",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Gottheimer）"
     },
     {
-      "key": "entities/dario-amodei::2026-12-11::trace act、impidev",
-      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Impidev）"
+      "key": "entities/dario-amodei::2026-12-11::trace act、gottheimer",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Gottheimer）"
     },
     {
-      "key": "entities/dario-amodei::2026-12-11::trace act",
-      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act）"
+      "key": "entities/dario-amodei::2026-12-11::trace act、gottheimer",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Gottheimer）"
     },
     {
       "key": "entities/dario-amodei::2026-11-29::億萬富翁、捐出財富",
       "label": "entities/dario-amodei（標 2026-11-29｜查 億萬富翁、捐出財富）"
     },
     {
-      "key": "entities/dario-amodei::2026-12-11::trace act、impidev",
-      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Impidev）"
+      "key": "entities/dario-amodei::2026-12-12::investor warns、under human control",
+      "label": "entities/dario-amodei（標 2026-12-12｜查 investor warns、under human control）"
     },
     {
-      "key": "entities/dario-amodei::2026-12-11::trace act",
-      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act）"
+      "key": "entities/dario-amodei::2026-12-11::trace act、gottheimer",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Gottheimer）"
     },
     {
       "key": "entities/fable-5::2026-10-25::readies model、intentions better",
@@ -324,14 +308,6 @@
       "label": "entities/pricing-incidents（標 2026-08-10｜查 [[topics/ai-agent-safety]]、resale scope）"
     },
     {
-      "key": "entities/pricing::2026-12-08::hidden experimental mode、1.4x",
-      "label": "entities/pricing（標 2026-12-08｜查 hidden experimental mode、1.4x）"
-    },
-    {
-      "key": "entities/pricing::2026-12-08::hidden experimental mode、1.4x",
-      "label": "entities/pricing（標 2026-12-08｜查 hidden experimental mode、1.4x）"
-    },
-    {
       "key": "entities/pricing::2026-12-06::coffee break、anthropic explains",
       "label": "entities/pricing（標 2026-12-06｜查 coffee break、Anthropic explains）"
     },
@@ -378,10 +354,6 @@
     {
       "key": "topics/ai-agent-safety-cyber::2026-12-07::tripwire、escaping sandboxes",
       "label": "topics/ai-agent-safety-cyber（標 2026-12-07｜查 tripwire、escaping sandboxes）"
-    },
-    {
-      "key": "topics/ai-agent-safety-cyber::2026-12-05::joint statement、mid-2027",
-      "label": "topics/ai-agent-safety-cyber（標 2026-12-05｜查 joint statement、mid-2027）"
     },
     {
       "key": "topics/ai-agent-safety-cyber::2026-12-04::ieee spectrum、jailbreak exploits",
@@ -706,6 +678,10 @@
     {
       "key": "topics/anthropic-business-risks::2026-08-13::post-crescent、著作權訴訟",
       "label": "topics/anthropic-business-risks（標 2026-08-13｜查 Post-Crescent、著作權訴訟）"
+    },
+    {
+      "key": "topics/anthropic-government-policy::2026-12-12::trace act、gottheimer、moolenaar",
+      "label": "topics/anthropic-government-policy（標 2026-12-12｜查 TRACE Act、Gottheimer、Moolenaar）"
     },
     {
       "key": "topics/anthropic-government-policy::2026-09-25::aisi、withhold models",
@@ -1290,14 +1266,6 @@
     {
       "key": "topics/market-signals-legal::2026-09-10::american prospect、監控系統",
       "label": "topics/market-signals-legal（標 2026-09-10｜查 American Prospect、監控系統）"
-    },
-    {
-      "key": "topics/model-comparison::2026-12-08::sonnet 4.6、model picker",
-      "label": "topics/model-comparison（標 2026-12-08｜查 Sonnet 4.6、Model Picker）"
-    },
-    {
-      "key": "topics/model-comparison::2026-12-08::sonnet 4.6、model picker",
-      "label": "topics/model-comparison（標 2026-12-08｜查 Sonnet 4.6、Model Picker）"
     },
     {
       "key": "topics/rsi-company-disclosures::2026-09-21::stress-test each other、互相壓力測試",

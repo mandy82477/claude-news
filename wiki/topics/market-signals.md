@@ -3,7 +3,7 @@ page: "topics/market-signals"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "ongoing"
 days_since_news: 1
@@ -84,7 +84,7 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 | Sandisk（NASDAQ: SNDK） | 無直接業務關係；被歸類為 AI 記憶體晶片概念股，隨 Anthropic 營收增速放緩消息同步下跌 | 10-15 Q3 營收揭露一則 | 📉 負面，純粹歸類連動、非業務關係 | 後續財報是否顯示記憶體晶片需求受 AI 資本支出週期影響 |
 | Blackstone（NYSE: BX） | 供應商，提供私募信貸參與 Anthropic 晶片融資案，與銀行團共同安排 630 億美元融資規模 | 10-17 私募信貸晶片融資一則、10-27 併入 630 億美元融資案一則、10-31 轉述預期 BB 級信評一則 | ⚖️ 兩面，融資規模已知為 630 億美元，具體殖利率與利率仍未披露；10-31 其向投資人預期 Anthropic 上市後為 BB 級（單一標題，非機構評等） | 630 億美元融資定價發行；Blackstone 具體利率與規模拆分是否披露 |
 | Charles Schwab（NYSE: SCHW） | 通路夥伴，限 RIA 使用；20 席是 Anthropic 企業方案最低席位、小型顧問較難採用；4,800 美元額度由 Schwab 提供（11-14 查證），對其財報不具重大性 | 10-24 Schwab 通路門檻一則；10-29 Financial Advisors 額度優惠一則；11-13 自建 MCP 動搖獨家地位一則 | ⚖️ 兩面，門檻與補貼並存，11-13 新增自建基礎設施鬆動獨家關係訊號 | 獨家合作條款是否已變動；Schwab agentic AI 功能是否接入其他 LLM 供應商；門檻理由與補貼期限是否經官方說明 |
-| TeraWulf（NASDAQ: WULF） | 供應商，07-06 簽 190 億美元 20 年肯塔基資料中心租約；11-04 Google 提供信用擔保；11-05 CoinDesk稱違約情境下 Google 可能取得股權，金額與條件均未披露 | 11-04 TeraWulf 信用擔保一則、11-05 違約情境一則 | 〰 未定，違約情境揭露潛在稀釋風險但觸發條件未知 | 擔保啟動條件、股權比例與觸發門檻是否經官方（Google 或 TeraWulf）證實披露 |
+| TeraWulf（NASDAQ: WULF） | 供應商，07-06 簽 190 億美元 20 年肯塔基資料中心租約；11-04 Google 提供信用擔保；Google 付終止費可取得出租方 Raylan Data LLC 股權（8-K，非上市母公司） | 11-04 TeraWulf 信用擔保一則、11-05 違約情境一則 | 〰 未定，違約情境揭露潛在稀釋風險但觸發條件未知 | 擔保啟動條件、股權比例與觸發門檻是否經官方（Google 或 TeraWulf）證實披露 |
 
 **曝險多大**：表上 Anthropic（ANT）今日起可直接交易，其餘每一檔都是間接曝險，分三型看。
 - 持股型（GOOGL、AMZN、NVDA、AMD）：持股金額相對自身市值很小，股價主要由本業決定；持股金額的報導見 [[topics/anthropic-ipo]]。

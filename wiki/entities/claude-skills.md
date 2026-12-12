@@ -86,7 +86,7 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 |------|------|------|
 | 平台支援 | MCP 伺服器可提供技能（beta，v2.1.332），`/` 選單顯示 `server:skill`；機制與限制見 [[entities/claude-code-features#核心功能]] | 2026-11-25 |
 | 機制本身 | 可重複使用的任務封裝單元，Claude 依描述語意自動觸發，無需手動呼叫；採「漸進式揭露」三層架構（啟動只讀名稱+簡述，命中後才載入完整內容），兼顧 token 效率與觸發準確度 | 官方設計揭露 2026-05-31 |
-| 官方 skills bundle | 新增 `academy-guide`（2026-08-18 以 `claude-academy-guide` 之名新增，2026-08-19 改名，原名同步移除）、`discernment-nudge`；官方 repo 未附說明文字，用途待補 | 2026-08-19（改名） |
+| 官方 skills bundle | 新增 `academy-guide`（08-18 以 `claude-academy-guide` 新增、08-19 改名）、`discernment-nudge`；官方 repo 未附說明，用途待補 | 2026-08-19（改名） |
 | | 官方核心 11 個 Skills（代碼審查、安全審計、前端設計等），首見於社群移植而非官方公告本身 | 2026-04-27（移植事件） |
 | | 官方發布「31 個小企業 Skills」技能包，首日下載 38.2 萬次 | 2026-05-24 |
 | | Claude for Teachers 教學技能庫（美國認證 K-12 教師專用），詳見 [[entities/claude-for-teachers]] | 2026-07-15 |
@@ -101,16 +101,23 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 | | Google News 轉述 Claude Marketplace 上線，逾 2,000 個 connector／plugin，無官方公告連結；企業合作面見 [[topics/anthropic-business]] | 2026-09-27 |
 | | 文件索引新增 22 頁、移除 9 頁，新增自架市集／plugin 開發文件（僅標題可用，內容未載） | 2026-09-25 |
 | | Anthropic 開放 Claude Plugins 目錄自助提交入口，開發者可自行送件上架（Unite.AI 報導，僅標題可用，送審流程與審核標準未載） | 2026-09-25 |
-| | ✅ **已有官方市集**（2026-08-08 查證官方文件更正）：`claude-plugins-official`（Anthropic 策展，首次互動啟動時自動註冊）與 `claude-plugins-community`（第三方送審後上架，需自行 `/plugin marketplace add`）；目錄另可於 [claude.com/plugins](https://claude.com/plugins) 瀏覽，送審有自動驗證與安全篩查。**創作者變現機制仍缺** | 市集已就位；變現無官方時程 |
+| | ✅ **已有官方市集**（2026-08-08 查證）：`claude-plugins-official`（官方策展）與 `claude-plugins-community`（第三方送審）；**創作者變現機制仍缺** | 市集已就位；變現無官方時程 |
 | | Enterprise 方案可開啟 skill／plugin 安全掃描（beta），第三方 skill／plugin 上傳或編輯時自動檢查惡意內容 | 2026-08-06 |
-| 行為變更 | v2.1.215：`/verify` 與 `/code-review` 兩項官方技能不再由 Claude 自動觸發，須使用者手動呼叫指令才會執行；與上方「機制本身」列所述「依描述語意自動觸發、無需手動呼叫」的通則產生例外，依賴自動驗證/審查的既有工作流需改為顯式呼叫，無過渡期即刻生效。詳見 [[entities/claude-code]] 版本表 | 2026-07-19 |
+| 行為變更 | v2.1.215：`/verify`、`/code-review` 兩項官方技能改為須手動呼叫，不再自動觸發；詳見 [[entities/claude-code]] 版本表 | 2026-07-19 |
+
+**表格細節**
+- **官方 skills bundle**：`claude-academy-guide` 於 2026-08-19 改名為 `academy-guide`，原名同步移除。
+- **官方市集**：`claude-plugins-official` 由 Anthropic 策展，首次互動啟動時自動註冊；`claude-plugins-community` 為第三方送審後上架，需自行 `/plugin marketplace add`。
+- **官方市集（續）**：目錄另可於 [claude.com/plugins](https://claude.com/plugins) 瀏覽，送審有自動驗證與安全篩查。
+- **行為變更**：v2.1.215 起該兩項技能須使用者顯式呼叫、無過渡期即刻生效，與「機制本身」列「依描述語意自動觸發」的通則形成例外；依賴自動驗證／審查的既有工作流需改為顯式呼叫。
 
 ## 第三方生態動態
 
 - **OpenCode-power-pack**：2026-04-27 移植 Anthropic 官方 11 個 skills 至 OpenCode，打破官方插件僅限 Claude Code 環境的相容性限制，詳見 [[entities/opencode]]
 - **Claudinho**：2026-06-03 上線的 Claude Skills 探索與安裝介面，鎖定非技術用戶「技能難以發現、難以評估價值」的痛點；為第三方工具，非官方產物
 - **創作者變現缺口**：2026-05-20 社群開發者指出 Anthropic 建立了 skill runtime 卻無創作者變現機制，自製 skill 只能免費開源分享，無法商業化（推論：這是官方生態目前最明顯的結構性缺口之一）
-- **第三方索引工具揭露生態規模統計（訊號待驗）**：第三方索引工具 SkillWorks（skillworks.kynth.studio，非官方）2026-08-23 揭露其重建後（2026-08-22 rebuilt）的索引規模：503,570 筆 listings、392,227 個 skills、80,636 個 subagents、23,442 個 plugins、7,265 個 marketplaces，另有 48,190 個 skill 無法載入；Hacker News 討論僅 2 分，互動偏低，數字未經官方或獨立驗證，僅供讀者對生態規模量級參考，不代表已查證事實
+- **第三方索引工具揭露生態規模統計（訊號待驗）**：SkillWorks（非官方）2026-08-23 揭露其重建後（08-22）索引規模：503,570 筆 listings、392,227 個 skills、80,636 個 subagents、23,442 個 plugins、7,265 個 marketplaces，另有 48,190 個 skill 無法載入
+  - 來源：skillworks.kynth.studio；Hacker News 討論僅 2 分，互動偏低；數字未經官方或獨立驗證，僅供讀者對生態規模量級參考，不代表已查證事實。
 - **The New Stack 報導的 20 萬 token skill 已確認並修復**（查證日 2026-09-20）
   - 該 skill 是協助開發者串接 Anthropic API 的官方 skill，載入一次耗費逾 20 萬 token。
   - 這與本頁「漸進式揭露三層架構」的設計初衷相牴觸——**屬機制未生效，不是理論缺陷**。
@@ -137,7 +144,8 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 - [Claude Code v2.1.169 Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.169)（2026-06-09）
 - [Claude Code v2.1.178 Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.178)（2026-06-16）
 - [Show HN: Claudinho — Find and Install Claude Skills](https://www.claudinho.xyz/)（2026-06-03）
-- [[news/2026-04-27]]、[[news/2026-05-17]]、[[news/2026-05-20]]、[[news/2026-05-24]]、[[news/2026-05-27]]、[[news/2026-05-31]]、[[news/2026-06-05]]、[[news/2026-06-09]]、[[news/2026-06-16]]、[[news/2026-06-21]]、[[news/2026-07-15]]、[[news/2026-08-18]]、[[news/2026-08-19]]
+- [[news/2026-04-27]]、[[news/2026-05-17]]、[[news/2026-05-20]]、[[news/2026-05-24]]、[[news/2026-05-27]]、[[news/2026-05-31]]
+- [[news/2026-06-05]]、[[news/2026-06-09]]、[[news/2026-06-16]]、[[news/2026-06-21]]、[[news/2026-07-15]]、[[news/2026-08-18]]、[[news/2026-08-19]]
 - [[news/2026-09-25]]
 
 ## 歷史記錄
@@ -149,7 +157,7 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 | 2026-10-22 | Agent Skills 捐贈給新成立的 Agentic AI Foundation（AAIF），治理權轉移；逾 70 個平台已整合此標準 |
 | 2026-09-26 | Anthropic 開放 Claude Plugins 目錄自助提交入口，開發者可自行送件上架（Unite.AI，僅標題可用） |
 | 2026-09-25 | 桌面版文件新增段落：本機／SSH session 起自動載入帳號 skills／plugins，桌面裝的 plugin 不同步雲端；文件索引新增 22 頁（自架市集、plugin 開發文件，僅標題可用）、移除 9 頁 |
-| 2026-08-24 | 第三方索引工具 SkillWorks（非官方）08-23 揭露其索引規模統計（503,570 listings、392,227 skills、80,636 subagents、23,442 plugins、7,265 marketplaces，48,190 個 skill 無法載入，2026-08-22 rebuilt）；HN 僅 2 分，互動偏低，數字未經官方驗證，供生態規模參考 |
+| 2026-08-24 | 第三方索引工具 SkillWorks（非官方）08-23 揭露索引規模統計，數字未經官方驗證（數字見「第三方生態動態」）|
 | 2026-08-19 | 官方技能庫目錄核對：`claude-academy-guide`（08-18 新增）改名為 `academy-guide`，原名同步移除；20 萬 token skill 一案已查實並修復（見「已知問題」） |
 | 2026-08-18 | 官方技能庫（anthropics/skills）新增 2 項：`claude-academy-guide`、`discernment-nudge`；官方 repo 未附說明文字，用途待補 |
 | 2026-07-15 | Claude for Teachers 教學技能庫發布，向美國認證 K-12 教師免費開放（詳見 [[entities/claude-for-teachers]]） |

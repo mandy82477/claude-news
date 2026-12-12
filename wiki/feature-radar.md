@@ -4,6 +4,9 @@
 
 **最後更新：** 2026-12-12
 
+> **本日熱度更新**（2026-12-12）
+> 無新條目；Code Mode 試用價值 ⏳ 觀望→⚡ 有條件推薦：首次有使用者用官方版實測，工具呼叫多的工作省約 30%，搜程式碼反而貴約 10%。
+
 > **本日熱度更新**（2026-12-10）
 > 新增 3 條：Claude Explore 團隊與公開 Artifacts 分享頁（Beta，🔥🔥🔥、⚡ 有條件推薦）、Claude Code v2.1.341 customHeadersHelper（正式發布，🔥、⏳ 觀望）、Claude Desktop 依 Cowork project tag 查用量（Beta，🔥、⏳ 觀望）。
 
@@ -18,10 +21,11 @@
 
 ---
 
-## ⭐ 現在值得跟的三件（最後輪替 2026-12-04）
+## ⭐ 現在值得跟的三件（最後輪替 2026-12-12）
 
 - **Claude Fable 5.2／Mythos 5.2 發布**：新旗艦雙發布，Fable 5.2 已自動成為預設模型（1M context、降價兩成）。**怎麼開始：** `/model claude-fable-5-2` 確認版本，細節見 [[entities/fable-5]]、[[entities/mythos]]。
 - **Personal Finance（beta）**：連結銀行／信用卡帳戶，用自然語言問財務問題；官方今日確認唯讀存取、不能轉帳或投資、不收廣告與代銷費用。**怎麼開始：** 進 Claude 設定開啟 Personal Finance beta 並連接帳戶，細節見 [[entities/claude-personal-finance]]。
+- **Code Mode（實驗性，預設關閉）**：適合常撞額度、一次要呼叫很多工具的人；一位使用者實測省約 30%，搜程式碼則反而較貴。**怎麼開始：** 設 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1` 再開終端機 session，用 `/usage` 對照。
 
 %% 11-09 重算：候選池＝發布日距今 ≤30 天或本輪熱度/試用價值有變動者。原三件（Sonnet 5.5 09-28、Haiku 5.5 10-07、Mods 10-01）距今 33～42 天，均已出時間閘，且本輪熱度/試用價值皆未變動，不在候選池內；候選池內僅新發布的 Fable 5.2／Mythos 5.2（🔥🔥🔥🔥🔥、✅，今日發布）一項，故本節僅列 1 件，非湊滿三格。
 
@@ -31,7 +35,9 @@
 
 11-13 重算：今日新增 Code Mode（🔥、⏳ 觀望），熱度未達 🔥🔥🔥🔥 門檻，不進候選池；本輪掃過 10-14～11-12 全部 🆕 最新功能條目，🔥🔥🔥🔥 以上且 ✅／⚡ 者仍僅 Fable 5.2／Mythos 5.2 一項（Claude Duet 🔥🔥🔥🔥🔥 但試用價值 ⏳ 觀望、未達 ✅／⚡ 門檻，不合格），維持現有推薦不動；距最後輪替僅 4 天，未達 7 天霸榜檢查門檻。
 
-12-04 重算：Personal Finance 今日試用價值 ⏳ 觀望→⚡ 有條件推薦（官方確認唯讀存取與資金／廣告邊界）、熱度升至 🔥🔥🔥🔥，進候選池並達標，換入第 2 格；Enterprise Admin Console 熱度今日亦升（🔥→🔥🔥）但未達 🔥🔥🔥🔥 門檻，不進候選池。候選池內達標者僅 2 項（Fable 5.2／Mythos 5.2、Personal Finance），時間閘放寬至 60 天後仍無第三項達 🔥🔥🔥🔥＋✅／⚡，依規則不補舊條目湊數，本節僅列 2 件。 %%
+12-04 重算：Personal Finance 今日試用價值 ⏳ 觀望→⚡ 有條件推薦（官方確認唯讀存取與資金／廣告邊界）、熱度升至 🔥🔥🔥🔥，進候選池並達標，換入第 2 格；Enterprise Admin Console 熱度今日亦升（🔥→🔥🔥）但未達 🔥🔥🔥🔥 門檻，不進候選池。候選池內達標者僅 2 項（Fable 5.2／Mythos 5.2、Personal Finance），時間閘放寬至 60 天後仍無第三項達 🔥🔥🔥🔥＋✅／⚡，依規則不補舊條目湊數，本節僅列 2 件。
+
+12-12 重算：Code Mode（🔥🔥🔥🔥🔥，發布距今 30 天）試用價值 ⏳→⚡（XDA 作者用 2.1.337 官方版實測，官方文件已載開法），達標進榜，補上原本空著的第 3 格；Fable 5.2／Mythos 5.2 與 Personal Finance 無更新且達標的替補，維持。 %%
 
 ---
 
@@ -53,7 +59,7 @@
 | **Enterprise Admin Console 組織登入**（`claude auth login` 自動套用受管組織設定與雲端供應商，v2.1.330；v2.1.336 擴及套用組織端 hooks 與一個 status line） | 2026-11-20 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥🔥 | ⏳ 觀望 | Beta（11-30 起含 Team／Enterprise） |
 | **Claude Desktop Release Channel**（選擇 Desktop 更新走哪個版本頻道，Stable 維持現狀） | 2026-11-17 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Code Mode**（v2.1.323，實驗性選項，預設關閉，Claude 改寫 JavaScript 呼叫自己的工具；v2.1.326 起可與 agent teams 同時開啟） | 2026-11-12 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Research Preview |
+| **Code Mode**（v2.1.323，實驗性選項，預設關閉，Claude 改寫 JavaScript 呼叫自己的工具；v2.1.326 起可與 agent teams 同時開啟） | 2026-11-12 | 🔥🔥🔥🔥🔥 | ⚡ 有條件推薦 | Research Preview |
 | **Claude Fable 5.2／Mythos 5.2 發布**（Fable 5.2 為新預設模型，1M context，降價兩成；Mythos 5.2 信任機構限定） | 2026-11-09 | 🔥🔥🔥🔥🔥 | ✅ 強烈推薦（自動套用，無需操作） | 正式發布 |
 | **Claude Whiteboards／Sheets／Data**（Whiteboards、Sheets beta；Dashboards 轉正式版並更名 Claude Data） | 2026-11-10 | 🔥🔥🔥 | ⚡有條件推薦 | Beta／GA（全付費方案） |
 | **Personal Finance**（beta，連結銀行/信用卡/貸款/投資帳戶供分析消費；12-04 官方確認唯讀存取、不可轉帳投資、不收廣告代銷費用） | 2026-11-05 | 🔥🔥🔥🔥 | ⚡ 有條件推薦 | Beta（唯讀） |
@@ -441,7 +447,7 @@ Claude → 打開想安裝的 artifact →（選單）安裝為 app → Mac／Wi
 ### Claude Ship
 **發布：** 2026-11-23（官方公告） | **狀態：** Code Review 正式版；PR Steward 與 Claude Approvals 公開測試版（2026-11-29 查[官方文件](https://code.claude.com/docs/en/claude-ship)）
 
-**是什麼：** 三個 GitHub PR agent 接力：Code Review 找問題；PR Steward 處理失敗的檢查、合併衝突與審查意見並推修正 commit（設計上不核准也不合併）；Claude Approvals 依 `.claude/approvals.yml` 的規則判斷還需幾人核准，可先用 `observe` 模式只看不擋。限 Team／Enterprise，Owner 在 Organization settings > Claude Ship 開啟；ZDR、HIPAA、CMEK 組織不可用。三者按 token 從組織 usage credits 扣費，不含在方案用量內。
+**是什麼：** 三個 GitHub PR agent 接力：Code Review 找問題；PR Steward 處理失敗的檢查、合併衝突與審查意見並推修正 commit（設計上不核准也不合併）；Claude Approvals 依 `.claude/approvals.yml` 的規則判斷還需幾人核准，可先用 `observe` 模式只看不擋。限 Team／Enterprise，Owner 在 Organization settings > Claude Ship 開啟；ZDR、HIPAA、CMEK 組織不可用。三者按 token 從組織 usage credits 扣費，不含在方案用量內。完整說明見 [[entities/claude-ship]]。
 
 **要小心：** Approvals 送出的核准審查可能被 GitHub 計為核准，分支保護只要求一個核准的 repo 等於 Claude 自己就能放行。
 
@@ -525,15 +531,15 @@ Claude Desktop → 設定 → 選擇 release channel（Stable／其他）
 
 **為何熱：** 官方 v2.1.323 release notes 列為首項異動；v2.1.326（2026-11-16）新增與 agent teams 整合支援；11-18 MarkTechPost 與 36氪兩個獨立媒體來源跟進報導，稱 token 消耗最多可降 77%，熱度由單一官方來源升為有跨媒體佐證；11-27 社群首次出現開源重現實作（legend-of-alan/ghostmode，Rust agent），自測 token 降幅約 60%，雖低於官方宣稱部分工作負載 95%，但確認官方方向在社群端可獨立複現，熱度再升一格。
 
-**現在要試嗎：** 想嘗鮮新呼叫方式的人可在非關鍵專案先試；依賴既有工具呼叫行為的正式工作流先別開。
+**現在要試嗎：** 常撞額度、工作以大量工具呼叫為主的人值得開一個 session 試；搜程式碼為主的別開。XDA 作者用 Opus 5.5、v2.1.337 每項各跑兩次：27 次工具呼叫的資料工作從 0.82 美元降到 0.57 美元（省約 30%），18 次的省 18%，搜程式碼反而貴約 10%（[XDA](https://www.xda-developers.com/i-switched-on-claude-codes-hidden-experimental-mode-and-my-usage-limit-lasts-1-4x-longer/)，2026-12-12 查證）。單一作者的小測試，官方文件沒有寫節省幅度。
 
 **快速上手：**
-```
-官方 release notes 未附具體指令／設定鍵名稱，啟用／關閉方式見官方文件
-https://code.claude.com/docs/en/code-mode
+```bash
+CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude      # macOS／Linux／WSL
+$env:CLAUDE_CODE_EXPERIMENTAL_CODE_MODE = "1"; claude   # Windows PowerShell
 ```
 
-**注意事項：** 預設關閉，隨時可關掉；具體設定鍵與行為細節待官方文件或社群實測補齊。
+**注意事項：** 需 v2.1.323 以上的原生安裝版；只在終端機互動模式有效，VS Code 面板、桌面版與雲端 session 不支援；Windows 要先裝 Git for Windows。要長期開著，把變數寫進 `~/.claude/settings.json` 的 `env`，寫在專案設定裡無效（[官方文件](https://code.claude.com/docs/en/code-mode.md)，2026-12-12 查證）。
 
 ---
 

@@ -16,7 +16,7 @@ attribution_count: 31
 attribution_last: "2026-12-11"
 top_source: "topic-watch"
 pending_count: 14
-pending_overdue: 1
+pending_overdue: 0
 pending_next_review: "2026-12-13"
 pending_signalled: 0
 staleness_exempt: null
@@ -53,12 +53,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **收斂點十月沒變**：代理把外部內容當可信輸入，沒有一層在問「這段文字憑什麼可信」（8 則訊號見下節表）。
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
-- **12-01 新增**：ARTEX pentest agent 首見提示注入升級至 RCE（GHSA-9fqx-7xv3-gj58），僅標題可用。
-- **12-09 新增兩種載體（定向補抓）**：531 個誘騙網站誘使 coding agent 交出整個 git repo、單一像素誤導 agent 讀網頁；均僅標題可用，收斂點未變。
-- **12-11 新型態**：GitLab 19.2 自架版本內建隱藏指令被一個 AI agent 誤判為外部提示注入攻擊，顯示「可信輸入」風險不限惡意第三方，合法平台自己也可能是來源；僅標題可用。
+- **十二月新增四種來源（皆僅標題可用，收斂點未變）**：pentest agent ARTEX 由注入升級為遠端執行（12-01）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 自己內建的隱藏指令被 agent 當成攻擊（12-11）。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
-- **防法還停在教學文**：來源驗證（10-11）、長期記憶防護（10-22）、13 步防禦清單（10-14）都沒有第三方量測。
-- **自我複製**：最深一階仍是官方實驗室實測（10-12），沒有在野蠕蟲案例。
+- **防法還停在教學文**：來源驗證（10-11）、長期記憶防護（10-22）、13 步防禦清單（10-14）都沒有第三方量測。自我複製最深仍是官方實驗室實測（10-12），沒有在野案例。
 - **你的選項**：讀外部內容時關掉 Auto，或改在沙箱裡跑；別讓 agent 自動讀你沒建立的檔案（Downloads、解壓來的 repo、陌生 MCP 回應）。
 
 ## 提示注入已不是單點漏洞，是產業級攻擊面

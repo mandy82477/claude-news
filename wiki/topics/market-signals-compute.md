@@ -3,7 +3,7 @@ page: "topics/market-signals-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-10"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-10"
 status_main: "ongoing"
 days_since_news: 2
@@ -16,7 +16,7 @@ attribution_count: 7
 attribution_last: "2026-11-22"
 top_source: "google-news"
 pending_count: 17
-pending_overdue: 3
+pending_overdue: 0
 pending_next_review: "2026-12-14"
 pending_signalled: 3
 staleness_exempt: null
@@ -127,6 +127,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **下一個催化劑**：擔保啟動的具體條件、股權比例與觸發門檻是否經官方（Google 或 TeraWulf）證實披露；TeraWulf 下一份財報是否揭露此情境的會計處理。
 
 **你的選項**：(a) 什麼都不做，觸發機率與條件均未揭露，無法估算稀釋風險的實際機率；(b) 持有 TeraWulf 的讀者，留意這是否為換股性質的擔保條款，與單純信用擔保（不涉股權）區分開來看。
+
+**2026-12-12 更正**：8-K 原文載 Google 付終止費取得的是出租方 Raylan Data LLC（TeraWulf 子公司）的股權，不是上市的 TeraWulf Inc.；影響的是 TeraWulf 對該園區的持股，不是其上市股票股數。上文「TeraWulf 資料中心股權」「稀釋風險」兩處照此讀，見下方懸置細節 ⟨Q-01⟩。
 
 **一課｜違約觸發股權轉換**
 - 概念：信用擔保若附帶違約後轉換成股權的條款，本質接近可轉債，擔保人在違約時反而可能獲利。
@@ -403,11 +405,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-11-22｜查 TeraWulf、擔保啟動條件、股權比例｜複 2026-12-26）：TeraWulf 肯塔基園區融資的擔保啟動條件與股權比例。
-- Q-01 查證（2026-12-12 WebSearch）：媒體稱（Unite.AI、Crowdfund Insider，引 TeraWulf 11-04 簽署的 8-K）Anthropic 付不出租金或破產時，Google 可代付到期租金並接手承租
-- Q-01 續：或支付終止費而取得 Raylan Data（TeraWulf 子公司，非上市母公司）股權的選擇權，持股比例取決於終止費，未見官方載明比例；Anthropic 或其母／子公司連續 3 個月以上具投資等級信用評等時 Google 義務終止
-- Q-01 查證限制：8-K 原文（sec.gov）本環境 403 未核對，上述皆不升格為官方數字
+- Q-01 查證（2026-12-12 原文已核）：[TeraWulf 11-04 的 8-K](https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm) Item 1.01 載，Anthropic 付款違約或無力償債時，Google 可代付到期租金並承接租約
+- Q-01 續：或在特定情形支付終止費，取得出租方 Raylan Data LLC（TeraWulf 子公司，非上市母公司）的股權；擔保於最後一個資料機房啟用日生效，Anthropic 或保證其租約的關係企業連續 3 個月以上維持指定投資等級評等時終止
+- Q-01 續：[Exhibit 10.1](https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/exhibit101-googlexterawulf.htm) §4.e(c) 載持股為「終止費÷土地與建物開發總成本（含融資成本）」，無固定比例；8-K 未載終止費金額，故比例仍無數字
 - ⟨Q-02⟩ ❓ **待查證**（標 2026-11-22｜查 TeraWulf、擔保金額、信用擔保條件｜複 2026-12-26）：TeraWulf 肯塔基園區融資的擔保金額與條件。2026-12-12 WebSearch：媒體稱（DCD、Unite.AI）擔保支撐約 190 億美元（$19 billion）、20 年的 Anthropic 租約承諾
-- Q-02 續：由 3 份信用支持協議分別對應 CB-1／CB-2／CB-3 三棟建物，僅涵蓋部分租賃義務；Google 終止費的美元金額與債務定價媒體稱未揭露。8-K 原文 403 未核對，擔保金額不升格為官方數字
+- Q-02 續：3 份信用支持協議（11-04 簽）分別對應 CB-1／CB-2／CB-3，租約 20 年、約 401MW（肯塔基 Hawesville）；8-K 原文（2026-12-12 已核）未載擔保金額上限、終止費金額與租約總額，「約 190 億美元」僅為媒體口徑
 
 **2026-10-03 結算細節**（上表「兩週後」欄原文，搬位置不刪）
 - **結算 2026-09-16 澳洲算力布局**：未出現（結算日 09-30 前日報零命中）。**遲到的揭露**：2026-10-03 查證發現媒體稱（Real Estate Source／Converge Digest／ABC）夥伴與規模已公開，但晚於結算日，且 Anthropic 官方站仍未載，故本列仍記未出現
@@ -432,10 +434,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2026-12-19｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件是否經官方（Google 或 TeraWulf）證實披露**
   - 2026-11-21 WebSearch 補：媒體稱（DCD、Blockspace、Crowdfund Insider 引 TeraWulf 11-04 8-K）Google 為 TeraWulf 肯塔基園區 CB-1／CB-2／CB-3 三份 Anthropic 租約提供信用支持，三份租約 20 年期合約租金合計約 $190 億。
   - 媒體稱：各擔保於對應租約最後一個資料機房啟用日生效（預計 2027 年底至 2028 Q2 分期交付）；Anthropic 付款違約或無力償債時，Google 可代付到期租金並承接租約，或在特定情形支付終止費。
-  - 擔保金額上限與 Google 取得的對價均未見報導；sec.gov 與 TeraWulf 官網本輪環境無法連，8-K 原文未讀，不據此結案。
+  - 擔保金額上限與終止費金額均未見報導；8-K 原文已於 2026-12-12 讀取，亦未載這兩項數字，不據此結案。
   - 依 2026-11-05 日報（CoinDesk，承 11-04 Reuters、Unite.AI 的擔保消息）：Anthropic 日後若違約，Google 可能依信用擔保條款取得 TeraWulf 這座約 190 億美元 AI 資料中心計畫的股權。
-  - 日報稱仍未附擔保啟動的確切條件，11-04 日報兩篇報導亦均未附具體擔保金額。此「取得股權」說法與上方「代付租金並承接租約」口徑不同，未見官方文件拆解。本條依日報收斂，未查官方。
-  - 2026-12-05 WebSearch 再補：媒體稱（引 8-K 公開版）Kentucky 租約約 401MW（Hawesville），擔保於對應租約最後一個資料機房啟用時生效，Anthropic 或核准保證人連續三個月以上取得投資等級評等即終止；終止費金額與擔保上限於公開版為空白（媒體稱，未見第二來源）。sec.gov 本環境仍無法連，8-K 原文未讀，不據此結案。
+  - 日報稱仍未附擔保啟動的確切條件，11-04 日報兩篇報導亦均未附具體擔保金額。
+  - 2026-12-12 8-K 原文已核（[sec.gov](https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm)）：「取得股權」與「代付租金並承接租約」是 Google 的兩個選項，前者股權在出租方 Raylan Data LLC，不在上市的 TeraWulf Inc.；日報此處「取得 TeraWulf 股權」的說法不精確。
+  - 同一份原文：Kentucky 租約約 401MW（Hawesville）；擔保於最後一個資料機房啟用日生效，Anthropic 或保證其租約的關係企業連續三個月以上維持指定投資等級評等即終止；終止費金額與擔保上限均未載。
 - 已查證（2026-12-05，S-1/A 經媒體轉述，sec.gov 原文本環境連不上未核）｜**8,950 億美元採購承諾與租賃協議總額：11-02 修訂版 S-1 以 09-30 為時點加總，與先前較低口徑的差異主要是時點與涵蓋項目**：
   - 拆解（媒體稱，[Unite.AI](https://www.unite.ai/anthropic-details-long-term-compute-commitments-in-amended-ipo-filing/) 轉述 S-1/A、[sec-api.io 分析](https://sec-api.io/insights/anthropic-ant-s-1-and-s-1-a-ipo-filings-analysis-q3-2026-revenue-17-0bn-and-895bn-compute-commitments)）：09-30 合約義務表約 $3,200 億（營業租賃 $42.2 億＋融資租賃 $19.5 億＋採購承諾 $3,138 億）。
   - 表外另有已簽未起租租賃約 $4,512 億、09-30 後新增承諾約 $1,002 億、短期承諾約 $174 億與其後短期承諾約 $66 億，五項加總約 $8,954 億，與總額吻合。Google、Amazon 協議含不足額補差（true-up）條款，除對方未補正的重大違約外不可取消。

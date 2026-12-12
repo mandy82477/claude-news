@@ -4,14 +4,14 @@ kind: "topic"
 status: "monitoring"
 domain: "💼 商業"
 last_updated: "2026-12-12"
-last_news_update: "2026-11-23"
+last_news_update: "2026-12-07"
 status_main: "monitoring"
-days_since_news: 19
+days_since_news: 5
 parent: null
 children: "['topics/enterprise-cost-management-archive']"
 page_role: "hub"
-days_since_news_subtree: 19
-inbound_links: 45
+days_since_news_subtree: 5
+inbound_links: 46
 attribution_count: 13
 attribution_last: "2026-11-23"
 top_source: "google-news"
@@ -29,7 +29,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **開始日期：** 2026-05-01
 **最後更新：** 2026-12-12
-**最後新聞更新：** 2026-11-23
+**最後新聞更新：** 2026-12-07
 
 > **Claude Code 傳新增即時成本控管功能**（2026-11-23）
 > Techzine Global 報導開發者編碼過程中可即時監看並控制用量花費，不必等帳單才知道超支；是否即 10-29 TechCrunch 已報導但未載名稱的支出能見度新工具，待官方文件確認，詳見 [[topics/enterprise-cost-management#缺口 vs 官方對應]]。
@@ -112,6 +112,18 @@ Anthropic 企業採用率（43.5%，Ramp AI Index 8 月指數，2026-08-12 發�
 - **媒體說的 GA 附 $50,000 點數方案**：官方費用頁與總覽頁都沒寫，現況見 [[entities/pricing#還沒確定的計費變動]]。
 
 上限沒先設會怎樣，可對照下方「企業案例」的 Accenture：員工單月花到 $1,000 後，公司才把可報銷上限定在每月 $29。
+
+### 花了換到什麼：Anthropic 隨機對照研究，啟動多 14%、投稿數沒變（2026-12-07）
+
+前面各節回答「花多少」，這節回答「花了換到什麼」。官方一手來源是 Anthropic Economics 團隊 2026-12-07 發布的研究〈Can coding agents accelerate social science?〉（[官方文章](https://www.anthropic.com/research/social-science-rct)，查證 2026-12-12 讀原文；另附工作論文 PDF，本頁未讀）。
+
+- **怎麼做的**：2026-03 起以電郵招募尚未使用 coding agent 的量化社會科學研究者，合格 1,208 人；其中 248 人原本已在用，排除在隨機分組外。其餘 960 人隨機分成 400 人（給兩個月免費 Claude Max）與 560 人對照，追蹤六個月。
+- **樣本與立場**：限美、加研究者，招募時已告知實驗含 Claude 帳號，作者自述採用率可能因此偏高。結果事先註冊；兩位作者起自 MIT 研究計畫，Anthropic 提供帳號與 token，文章署名為 Anthropic Economics 團隊，非獨立第三方研究。
+- **產出有變的**：獲贈組六個月內自報**多啟動 14% 的實證研究計畫**；用 AI 做資料清理 34%（對照 25%）、分析 42%（35%）、穩健性檢查 39%（28%）；免費期結束後 31% 自費續訂 Claude Max（對照 14%）。
+- **產出沒變的**：獲贈組**投稿或公開發表的論文數沒有顯著增加**，自動評分器（Claude Opus 5.5）給的論文品質分與對照相當。官方自己列出的限制：只給六個月、論文可能還沒完成；研究者回報真正的瓶頸是資料取得與寫作，不是寫程式。
+- **別混在一起讀**：原本就自己用 coding agent 的 248 人，投稿數與品質分都高於對照，但官方明說這是自我選擇（本來就更積極），不能當作「給工具就會變多」的證據；同一份研究裡，隨機給工具的組沒有複製這個結果。
+- **對成本決策的意涵**：獲贈組多出來的是專案「啟動」，不是成品；以六個月、自報計畫數與投稿數衡量，工具費用沒有換到可見的產出增加（單一研究、單一領域，不能外推到軟體開發團隊）。報導未載研究者實際用量或 token 成本，本頁無法換算每單位產出的花費。
+- 媒體跟進（AI Weekly、Digg、MLQ.ai、Unite.AI、Dataconomy，12-08～12-11）無新增事實；公司動態一行見 [[topics/anthropic-business]]。
 
 ---
 
@@ -243,6 +255,11 @@ Anthropic 企業採用率（43.5%，Ramp AI Index 8 月指數，2026-08-12 發�
 - [[news/2026-05-22]]
 
 ## 時序
+
+### 2026-12
+
+#### 2026-12-07
+- **[官方研究] Anthropic：隨機對照研究顯示給 Claude Code 的社會科學研究者多啟動 14% 計畫，但投稿數未增**：詳見「花了換到什麼」小節（[Anthropic](https://www.anthropic.com/research/social-science-rct)，查證 2026-12-12）
 
 ### 2026-11
 

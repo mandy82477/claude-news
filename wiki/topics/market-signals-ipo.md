@@ -11,12 +11,12 @@ parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 8
-inbound_links: 7
+inbound_links: 9
 attribution_count: 48
 attribution_last: "2026-12-04"
 top_source: "google-news"
 pending_count: 29
-pending_overdue: 3
+pending_overdue: 0
 pending_next_review: "2026-12-14"
 pending_signalled: 0
 staleness_exempt: null

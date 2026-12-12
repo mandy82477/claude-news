@@ -13,14 +13,14 @@ parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 130
+inbound_links: 131
 attribution_count: 874
 attribution_last: "2026-12-10"
 top_source: "github-issues"
-pending_count: 14
-pending_overdue: 1
+pending_count: 9
+pending_overdue: 0
 pending_next_review: "2026-12-14"
-pending_signalled: 1
+pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -88,37 +88,30 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **近期平台與文件異動：**
 
 - 桌面版文件異動依主題歸群在 [[entities/claude-code-features#桌面版功能地圖]]，逐條時序在同頁。
-- **官方文件更新**（2026-12-06）：Help Center release notes 新增「為組織控管行動版 app 存取權」（12-02）與「用 Terraform 管理 Claude Platform」（12-03）兩頁管理功能說明（僅標題可用，操作細節未載）。
-- **官方文件更新**（2026-11-11）：文件索引（[llms.txt](https://code.claude.com/docs/llms.txt)）移除 25 頁每週頁面，起點為 Week 13（2026-03-23～27），其餘頁名日報未列全。本站引用的 whats-new 週報連結（如 W33、W34）是否仍可開啟未驗證。
-- **官方文件更新**（2026-10-16）：文件索引新增 6 頁 Code Review 細項文件（用量費用、自訂設定、本機 `/code-review`、PR 讀取與請求審查、設定教學、疑難排解），呼應 Code Review 功能同日轉為正式發布（GA），詳見 [[feature-radar]]（[索引](https://code.claude.com/docs/llms.txt)）。
-- **Claude Code Projects 進入 Beta**（[官方文件](https://code.claude.com/docs/en/claude-projects.md)，查證 2026-10-03）：Pro、Max 公開 beta、逐步開放，先從用過雲端 session 且在 claude.ai chat／Cowork 沒有既有 projects 的帳號開始，Team／Enterprise 2026-11-30 起也可試用新版 Projects（Help Center）。
-- Projects 運作：一個專案是一段持續對話，Claude 當協調者、每個任務開一條 thread（多為雲端 session，必要時可經 Remote Control 改派到自己的電腦）；用量計入與其他 Claude Code session 相同的方案額度且耗得更快，每天最多 200 個新 thread。
-- 六家科技媒體 2026-09-17 同日報導；09-30 r/ClaudeCode 貼文稱已對「擁有既有 projects 的 Max 用戶」開放，與官方文件的開放順序（先從沒有既有 projects 的帳號）不一致，以官方為準、單一貼文未獨立證實。
-- 與 [[topics/anthropic-agent-stack]] 積木的關係官方文件未專文論述。
-- **官方文件更新**（2026-09-17）：「Use Claude Code with your Pro or Max plan」頁內容變動（23117→23163 字），移除「Choose a Claude plan」段；與同日方案與定價文件大改版（見下方「市場與競爭」與 [[entities/pricing]]）同批發生，具體異動內容未完整取得。
-- **官方文件更新**（2026-09-16）：llms.txt 新增 Agent SDK「[Configure your agent](https://code.claude.com/docs/en/agent-sdk/configuration.md)」頁——依官方索引描述，說明如何組合 options 物件、設定 model、環境與上限，並指向各功能選項頁（查證 2026-10-03）；SDK 全貌見 [[topics/anthropic-agent-stack]]。
-- **[[entities/cowork|Cowork]] 與網頁／App 共用記憶**（Help Center release notes，2026-08-25）：記住的項目集中列在設定 > Memory 的 Topics，可個別編輯或刪除；健康、信仰等敏感主題預設不納入，須手動開啟「Include sensitive topics in memory」才會記錄。
-  - 原文於「記憶預設對部分方案開啟」處截斷，適用範圍未完整取得；八家媒體同步報導（TechCrunch、Silicon ANGLE、CNET、Engadget、SD Times、The Register、Techzine、ZDNET）。
-- **Skill／外掛安全掃描（beta）**（Help Center release notes，2026-08-06 標註日期）：Enterprise 方案的第三方 Skill 或外掛在上傳、編輯時自動檢查是否含惡意內容，屬背景自動掃描，無使用者端可執行操作。
-- **Inference Hooks**（Claude API Release Notes，2026-08-05）：進入 Enterprise 組織 beta，可將 claude.ai、Cowork、Claude Code 的受管治 prompt 導向企業自身安全伺服器。2026-12-02 起新增 File checks（beta），可拒絕受管治檔案上傳（判斷依據未載）。
-- 🔎 **查無官方**（標 2026-09-08｜查 iOS App、設定區塊｜複 2026-12-19）｜**iOS App 新增用量按鈕、Claude Code 設定區塊**（Pasquale Pillitteri，09-08，僅標題）
-  - `support.claude.com`／`code.claude.com` 週更與 changelog 均未見此項，僅媒體轉述；查證 2026-09-26，2026-12-05 再查仍無
-  - 官方僅見 Desktop 的「Your usage limits」卡與 Claude Code 設定頁，為不同介面（[Cowork changelog](https://claude.com/docs/cowork/changelog)）
-  - 2026-10-31 複查 Help Center release notes（9 月條目 09-01／10／15／16／22／25／28，無此項）、`code.claude.com/docs/en/mobile.md` 與 changelog 仍無，維持查無官方。
-- **雲端 session 底層架構**（Hacker News，58 分，2026-09-08）：技術部落格指出 Claude Code 雲端 session 各自跑在獨立 Firecracker microVM，開機直接進入 Rust 撰寫的自訂 init（`process_api` 為 PID 1，非 systemd）（[原文](https://rohanadwankar.github.io/posts/platforms.html)）。
+- 官方文件與平台功能的逐條異動（Projects、Inference Hooks、Cowork 記憶、文件索引變動等）住 [[entities/claude-code-features#開發者須知]]。
 - **年齡驗證政策升級（Yoti 第三方驗證，2026-09-11）**：Claude 消費版宣布不再開放未滿 18 歲使用者使用，改由第三方平台 Yoti 進行年齡驗證，偵測到疑似未成年使用跡象即停用帳號並要求驗證年齡才能恢復；共用帳號給青少年的家庭／教育場景會被擋。見[官方說明](https://support.claude.com/en/articles/15171100-age-assurance-on-claude)
 - **年齡驗證政策（Persona Identity Verification，2026-06-22）**：Anthropic 在特定使用情境下導入 Persona 第三方身分驗證，以落實年齡管控、使用政策與法規遵循。此政策屬平台使用條款異動，不影響 CLI 操作（09-11 起由 Yoti 年齡驗證接續，見上條）
+- **Messages API 推出 async tools（官方 release notes，2026-12-09）**：慢工具先回 `status: "running"`，Claude 繼續做事，結果好了再送；Managed Agents 另有 beta 版
+  - 媒體稱 GA，官方該條未標 GA 或 beta 字樣（[來源](https://platform.claude.com/docs/en/release-notes/overview)，2026-12-12 查證）
+- **Claude Code 執行檔改預先編譯（v2.1.339 CHANGELOG，2026-12-12 查證）**：各平台二進位檔改 ahead-of-time 編譯，忽略 `BUN_INSPECT` 與多數 `BUN_OPTIONS`，Linux／macOS 堆疊上限須 ≥ 540 KB
+  - The New Stack 稱此即「不重寫 Rust 的加速法」，加速幅度僅標題、官方未載；底層為 Bun 見 [[entities/claude-code-releases]]
+
+**縮 context／省 token（官方動向，2026-12-12 查證）：**
+
+- **auto-compact 約 400K 就壓縮**（2.1.334）：多數 1M 模型的 `auto` 窗口改為約 400K（約 367K 觸發），`-p` 與 SDK 也適用，為降低長 session 成本；預設開、分批推出
+  - 改回：`/autocompact 1M`（約 967K 才壓縮）；組織改 managed settings 的 `modelSettings`；腳本與雲端環境設 `CLAUDE_CODE_AUTO_COMPACT_WINDOW`（[文件](https://code.claude.com/docs/en/model-config.md)、[CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)）
+- **系統提示詞砍掉逾 80%**（官方工程文章，2026-07-24）：Opus 5、Fable 5 世代，官方稱編碼評測無可測損失；隨模型生效、無開關。想讓自己的 skills 與 CLAUDE.md 跟著瘦身，跑 `/doctor`（[原文](https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models)；12-08 The New Stack 為重報，細節見 [[entities/claude-code-releases]]）。
+- **Code Mode 讓工具呼叫變一段 JS**（實驗性）：預設關；開法 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`（shell 或使用者設定的 `env`），不設即關（[文件](https://code.claude.com/docs/en/code-mode.md)）
+  - XDA 稱用量撐約 1.4 倍，單一媒體實測；數字見 [[feature-radar#Code Mode]]，旗標階級見 [[topics/claude-code-experimental]]
 
 **近期報導（尚待官方佐證）：**
 
-- ❓ **待查證**（標 2026-12-10｜查 Rust rewrite、重寫成 Rust｜複 2026-12-24）｜**The New Stack：Anthropic 找到不須把 Claude Code 重寫成 Rust 就能加速的方法**（2026-12-10，僅標題）：具體技術手段與加速幅度未附；官方尚未就此發布說明。
-- ❓ **待查證**（標 2026-12-10｜查 Async Tools、Messages API｜複 2026-12-24）｜**Unite.AI 報導 Anthropic 將 Messages API 的 Async Tools 轉為正式發布（GA）**（2026-12-09，僅標題）：具體功能範圍與設定方式未附；官方 changelog 與文件尚未見對應項目。
-- ❓ **待查證**（標 2026-12-09｜查 system prompt、系統提示詞｜複 2026-12-23）｜**The New Stack（3 來源同日報導）：Anthropic 把 Claude Code 系統提示詞砍超過 80% 字數，程式測試分數無顯著下降**（2026-12-08，僅標題）：具體測試項目與砍法未附；官方尚未就此發布說明。
-- ❓ **待查證**（標 2026-12-08｜查 1.4x longer、hidden experimental mode｜複 2026-12-22）｜**XDA：開啟 Claude Code 隱藏實驗模式後用量額度撐 1.4 倍**（2026-12-08，僅標題）：未附官方開關名稱或是否人人可用；官方文件與 changelog 未見對應項目。
+- 🔎 **查無官方**（標 2026-09-08｜查 iOS App、設定區塊｜複 2026-12-19）｜**iOS App 新增用量按鈕、Claude Code 設定區塊**（Pasquale Pillitteri，09-08，僅標題）
+  - `support.claude.com`／`code.claude.com` 週更與 changelog 均未見此項，僅媒體轉述；查證 2026-09-26，2026-12-05 再查仍無
+  - 官方僅見 Desktop 的「Your usage limits」卡與 Claude Code 設定頁，為不同介面（[Cowork changelog](https://claude.com/docs/cowork/changelog)）
+  - 2026-10-31 複查 Help Center release notes（9 月條目 09-01／10／15／16／22／25／28，無此項）、`code.claude.com/docs/en/mobile.md` 與 changelog 仍無，結論不變。
 - ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21）｜**TestingCatalog、Crypto Briefing 同日報導 Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：路由依據與涵蓋模型未附。
 - ❓ **待查證**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2026-12-18）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
-- ❓ **待查證**（標 2026-12-04｜查 400K、summarize｜複 2026-12-18｜訊 2026-12-10）｜**The New Stack 報導 Claude Code 自動摘要 session 的門檻從 100 萬 token 降到 40 萬 token**（2026-12-04，僅標題）：官方尚未就此變更發布說明；官方文件與 changelog 未見對應項目。
-  - 12-10 MakeUseOf 同向報導、認為「更快忘記」對 session 有益，僅標題層級，具體論點未附。
 - ❓ **待查證**（標 2026-12-04｜查 Vercel、extraction｜複 2026-12-18）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
 - 🔎 **查無官方**（標 2026-12-04｜查 security-review、deprecated｜複 2026-12-18）｜**Release notes 大改版移除 `/security-review`、1M context 等段落**：新增段落見 [[entities/claude-science]]、[[entities/managed-agents]]；移除原因未載。
 - 🔎 **查無官方**（標 2026-11-26｜查 Google Drive、file browser｜複 2026-12-26）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：官方說明中心現只有挑檔器，獨立的檔案瀏覽介面官方未載。

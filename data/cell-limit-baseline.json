@@ -2,8 +2,8 @@
   "_note": "字元上限機械閘的存量基線（頁 → [{kind, anchor, max_len}]）。check_cell_limits.py 以「同頁同類型同錨點且長度 ≤ max_len」判存量，其餘判新增 FAIL。只准變緊：--rebuild 只能移除或收緊條目；要新增必須 --allow-grow --reason 並寫入 data/baseline-changes.jsonl，src/tests/test_baseline_ratchet.py 以 HEAD 版比對看守。記者不得 rebuild。",
   "_format": 2,
   "_baseline_set": "2026-09-05",
-  "_pages": 48,
-  "_hits": 492,
+  "_pages": 43,
+  "_hits": 396,
   "_migrated": "2026-09-25",
   "_migrated_from_hits": 915,
   "pages": {
@@ -81,7 +81,7 @@
       {
         "kind": "list_item",
         "anchor": "API Error: Connection cl",
-        "max_len": 316
+        "max_len": 303
       },
       {
         "kind": "list_item",
@@ -155,23 +155,13 @@
       },
       {
         "kind": "list_item",
-        "anchor": "Cowork Edit/Write 工具因緩衝區",
-        "max_len": 253
-      },
-      {
-        "kind": "list_item",
         "anchor": "Cowork VM 在 Windows ARM6",
-        "max_len": 299
+        "max_len": 286
       },
       {
         "kind": "list_item",
         "anchor": "Cowork 分頁在 Windows 11 de",
         "max_len": 214
-      },
-      {
-        "kind": "list_item",
-        "anchor": "Cowork 工作區啟動失敗「Failed to",
-        "max_len": 327
       },
       {
         "kind": "list_item",
@@ -196,7 +186,7 @@
       {
         "kind": "list_item",
         "anchor": "Fable 5 於 Max 方案自 2026-0",
-        "max_len": 542
+        "max_len": 503
       },
       {
         "kind": "list_item",
@@ -206,7 +196,7 @@
       {
         "kind": "list_item",
         "anchor": "HERMES.md 計費路由 bug（GitHu",
-        "max_len": 313
+        "max_len": 307
       },
       {
         "kind": "list_item",
@@ -216,17 +206,12 @@
       {
         "kind": "list_item",
         "anchor": "MCP OAuth 於 resource 參數尾",
-        "max_len": 290
-      },
-      {
-        "kind": "list_item",
-        "anchor": "Max 20（$200/月）方案升級至 v2.1",
-        "max_len": 312
+        "max_len": 269
       },
       {
         "kind": "list_item",
         "anchor": "Max 5x 升級至 Max 20x 失敗，顯示",
-        "max_len": 479
+        "max_len": 362
       },
       {
         "kind": "list_item",
@@ -236,7 +221,7 @@
       {
         "kind": "list_item",
         "anchor": "OAuth 登入逾時失敗，auth.anthro",
-        "max_len": 217
+        "max_len": 207
       },
       {
         "kind": "list_item",
@@ -272,11 +257,6 @@
         "kind": "list_item",
         "anchor": "Thinking summaries 在 Opu",
         "max_len": 434
-      },
-      {
-        "kind": "list_item",
-        "anchor": "VSCode 擴充套件 ide_selectio",
-        "max_len": 206
       },
       {
         "kind": "list_item",
@@ -330,11 +310,6 @@
       },
       {
         "kind": "list_item",
-        "anchor": "✅ 已修復 v2.1.224｜功能請求",
-        "max_len": 543
-      },
-      {
-        "kind": "list_item",
         "anchor": "✅ 已修復 v2.1.64｜CVE-2026-3",
         "max_len": 208
       },
@@ -381,7 +356,7 @@
       {
         "kind": "list_item",
         "anchor": "功能請求：Linear 整合——指派 issue",
-        "max_len": 325
+        "max_len": 242
       },
       {
         "kind": "list_item",
@@ -396,7 +371,7 @@
       {
         "kind": "list_item",
         "anchor": "功能請求：印度地區專屬定價方案（INR 計價）（",
-        "max_len": 231
+        "max_len": 224
       },
       {
         "kind": "list_item",
@@ -415,18 +390,8 @@
       },
       {
         "kind": "list_item",
-        "anchor": "功能請求：跨機器多 agent 協作（Agent",
-        "max_len": 288
-      },
-      {
-        "kind": "list_item",
         "anchor": "功能請求：送出前檢視並編輯「已貼上文字」區塊內容",
         "max_len": 479
-      },
-      {
-        "kind": "list_item",
-        "anchor": "升級方案付款失敗，PaymentIntent 於",
-        "max_len": 231
       },
       {
         "kind": "list_item",
@@ -480,105 +445,13 @@
       },
       {
         "kind": "list_item",
-        "anchor": "方案 5 小時用量限額在不到 1 小時 30 分",
-        "max_len": 252
-      },
-      {
-        "kind": "list_item",
-        "anchor": "畫面/終端機閃爍（GitHub issue #7",
-        "max_len": 210
-      },
-      {
-        "kind": "list_item",
         "anchor": "自建 OAuth 2.1 認證 MCP Serv",
         "max_len": 242
       },
       {
         "kind": "list_item",
-        "anchor": "記憶過多導致品質退步（2026-06-22 指控",
-        "max_len": 205
-      },
-      {
-        "kind": "list_item",
         "anchor": "選用 opus-plan 模型時，即使已達成 1",
         "max_len": 303
-      }
-    ],
-    "entities/claude-code-releases": [
-      {
-        "kind": "list_item",
-        "anchor": "底層 runtime 確認改用 Rust 版 B",
-        "max_len": 285
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "2026-09-01#c2",
-        "max_len": 681
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "2026-09-04#c2",
-        "max_len": 954
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "anthropic-sdk-python v0.#c3",
-        "max_len": 222
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "anthropic-sdk-python v0.#c3",
-        "max_len": 122
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.222#c3",
-        "max_len": 154
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.223#c3",
-        "max_len": 201
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.232#c3",
-        "max_len": 166
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.234#c3",
-        "max_len": 140
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.235#c3",
-        "max_len": 139
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.239#c3",
-        "max_len": 146
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.246#c3",
-        "max_len": 129
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.251#c3",
-        "max_len": 125
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.252#c3",
-        "max_len": 150
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "v2.1.258#c3",
-        "max_len": 122
       }
     ],
     "entities/claude-for-teachers": [
@@ -627,64 +500,7 @@
         "max_len": 135
       }
     ],
-    "entities/claude-skills": [
-      {
-        "kind": "list_item",
-        "anchor": "news/2026-04-27、news/202",
-        "max_len": 259
-      },
-      {
-        "kind": "list_item",
-        "anchor": "第三方索引工具揭露生態規模統計（訊號待驗）",
-        "max_len": 291
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "#c2",
-        "max_len": 210
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "2026-08-24#c2",
-        "max_len": 192
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "官方 skills bundle#c2",
-        "max_len": 121
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "行為變更#c2",
-        "max_len": 174
-      }
-    ],
     "entities/dario-amodei": [
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-03",
-        "max_len": 338
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-06",
-        "max_len": 291
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-07",
-        "max_len": 275
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-16",
-        "max_len": 594
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-24",
-        "max_len": 223
-      },
       {
         "kind": "list_item",
         "anchor": "Google News（2026-08-17）→",
@@ -741,11 +557,6 @@
         "kind": "list_item",
         "anchor": "範圍確認擴大：化學／生物提問同樣被拒（2026-",
         "max_len": 390
-      },
-      {
-        "kind": "list_item",
-        "anchor": "長期主導此形式化工作的 Xena Project",
-        "max_len": 251
       }
     ],
     "entities/google-investment": [
@@ -795,36 +606,6 @@
       }
     ],
     "entities/opus-5": [
-      {
-        "kind": "list_item",
-        "anchor": "2026-07-26",
-        "max_len": 627
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-07-29",
-        "max_len": 539
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-07",
-        "max_len": 405
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-08",
-        "max_len": 260
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-13",
-        "max_len": 210
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-14",
-        "max_len": 232
-      },
       {
         "kind": "list_item",
         "anchor": "2026-08-27",
@@ -1220,22 +1001,17 @@
       {
         "kind": "list_item",
         "anchor": "Fortune：新數據顯示 Google Dee",
-        "max_len": 334
+        "max_len": 281
       },
       {
         "kind": "list_item",
         "anchor": "Google DeepMind 高層轉任＋核心研",
-        "max_len": 1091
+        "max_len": 1008
       },
       {
         "kind": "list_item",
         "anchor": "The Times of India",
-        "max_len": 626
-      },
-      {
-        "kind": "list_item",
-        "anchor": "[跨界執行層人才，非典型 AI 實驗室流動] A",
-        "max_len": 562
+        "max_len": 614
       },
       {
         "kind": "list_item",
@@ -1245,7 +1021,7 @@
       {
         "kind": "list_item",
         "anchor": "加拿大 5.41 億美元研究計畫吸引美國常春藤學",
-        "max_len": 383
+        "max_len": 346
       }
     ],
     "topics/anthropic-business-risks": [
@@ -1464,7 +1240,7 @@
       {
         "kind": "list_item",
         "anchor": "[🏛️] Sanders 呼籲 OpenAI、A",
-        "max_len": 335
+        "max_len": 331
       },
       {
         "kind": "list_item",
@@ -1702,18 +1478,13 @@
       },
       {
         "kind": "list_item",
-        "anchor": "[戰略合作] crn.com",
-        "max_len": 201
-      },
-      {
-        "kind": "list_item",
         "anchor": "[戰略合作] 多家媒體",
-        "max_len": 208
+        "max_len": 204
       },
       {
         "kind": "list_item",
         "anchor": "[戰略合作，官方一手來源] Anthropic",
-        "max_len": 251
+        "max_len": 244
       },
       {
         "kind": "list_item",
@@ -1736,11 +1507,6 @@
         "kind": "list_item",
         "anchor": "Claude Code 成本暴漲討論爆發",
         "max_len": 207
-      },
-      {
-        "kind": "list_item",
-        "anchor": "LLM 無障礙偏差（Claude Code is",
-        "max_len": 258
       },
       {
         "kind": "list_item",
@@ -1791,11 +1557,6 @@
     "topics/coding-workflow-guide": [
       {
         "kind": "list_item",
-        "anchor": "CLAUDE.md 規則遷移到 hooks 強制",
-        "max_len": 303
-      },
-      {
-        "kind": "list_item",
         "anchor": "Stop prompt-hook 範式 —— 回",
         "max_len": 209
       },
@@ -1815,48 +1576,11 @@
         "max_len": 202
       }
     ],
-    "topics/community-cost": [
-      {
-        "kind": "list_item",
-        "anchor": "來源： GitHub Search（今日日報「⭐",
-        "max_len": 204
-      },
-      {
-        "kind": "list_item",
-        "anchor": "來源： 「claude -p: what hea",
-        "max_len": 312
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 呼應本頁「Token / 成",
-        "max_len": 211
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 為「Token / 成本優化",
-        "max_len": 230
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 直接對應本頁「Token /",
-        "max_len": 215
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 補充「Token / 成本優",
-        "max_len": 338
-      }
-    ],
     "topics/community-guardrails": [
       {
         "kind": "list_item",
         "anchor": "「Claude 審查 Codex 通過率 71.",
         "max_len": 310
-      },
-      {
-        "kind": "list_item",
-        "anchor": "來源： 「Claude Code plugin",
-        "max_len": 259
       },
       {
         "kind": "list_item",
@@ -1880,33 +1604,13 @@
       },
       {
         "kind": "list_item",
-        "anchor": "核心模式： thephw/claude-mese",
-        "max_len": 223
-      },
-      {
-        "kind": "list_item",
-        "anchor": "核心模式： 作者撰寫完整步驟教學，示範如何把備用",
-        "max_len": 209
-      },
-      {
-        "kind": "list_item",
         "anchor": "與既有模式的關係： 呼應 topics/comm",
         "max_len": 247
       },
       {
         "kind": "list_item",
-        "anchor": "與既有模式的關係： 延伸既有「Stop Hook",
-        "max_len": 216
-      },
-      {
-        "kind": "list_item",
         "anchor": "與既有模式的關係： 為本頁「多代理 PR Rev",
         "max_len": 237
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 與本頁「安全架構」類別（CL",
-        "max_len": 209
       },
       {
         "kind": "list_item",
@@ -1917,11 +1621,6 @@
         "kind": "list_item",
         "anchor": "與既有模式的關係： 補上本頁尚未涵蓋的「模糊敘述",
         "max_len": 214
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 補足本頁「安全架構」/「Ag",
-        "max_len": 224
       }
     ],
     "topics/community-integrations": [
@@ -1941,38 +1640,11 @@
         "max_len": 212
       }
     ],
-    "topics/community-interfaces": [
-      {
-        "kind": "list_item",
-        "anchor": "來源： Show HN: I built a w",
-        "max_len": 217
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 與 ccgram（2026-",
-        "max_len": 216
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 與 topics/commu",
-        "max_len": 202
-      }
-    ],
     "topics/community-memory": [
       {
         "kind": "list_item",
         "anchor": "核心模式： 作者指出 CLAUDE.md 會被自",
         "max_len": 218
-      },
-      {
-        "kind": "list_item",
-        "anchor": "核心模式： 作者指出「Claude Code 忽",
-        "max_len": 249
-      },
-      {
-        "kind": "list_item",
-        "anchor": "核心模式： 開發者釋出應用程式，讓使用者能從任一",
-        "max_len": 216
       },
       {
         "kind": "list_item",
@@ -2090,11 +1762,6 @@
         "kind": "list_item",
         "anchor": "與既有模式的關係： 補充本頁「Agent 規模化",
         "max_len": 258
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有模式的關係： 補充本頁「Multi-age",
-        "max_len": 218
       }
     ],
     "topics/community-skills": [
@@ -2162,21 +1829,6 @@
       },
       {
         "kind": "list_item",
-        "anchor": "Anthropic 潛在市場規模「30 兆美元」",
-        "max_len": 339
-      },
-      {
-        "kind": "list_item",
-        "anchor": "Ask HN：如何戒除 Claude Code「",
-        "max_len": 297
-      },
-      {
-        "kind": "list_item",
-        "anchor": "Claude Code 意外遺失印度 Mythi",
-        "max_len": 370
-      },
-      {
-        "kind": "list_item",
         "anchor": "Claude Code 無障礙偏差",
         "max_len": 219
       },
@@ -2192,33 +1844,8 @@
       },
       {
         "kind": "list_item",
-        "anchor": "HN 討論質疑 AISLE「curl 六個 CV",
-        "max_len": 275
-      },
-      {
-        "kind": "list_item",
         "anchor": "Loop Engineering 哲學完整文章",
         "max_len": 202
-      },
-      {
-        "kind": "list_item",
-        "anchor": "Opus 5.0 用語浮誇引爆「行話」批評，An",
-        "max_len": 610
-      },
-      {
-        "kind": "list_item",
-        "anchor": "Reddit r/ClaudeAI 週熱門",
-        "max_len": 410
-      },
-      {
-        "kind": "list_item",
-        "anchor": "Reddit r/ClaudeAI 週熱門",
-        "max_len": 263
-      },
-      {
-        "kind": "list_item",
-        "anchor": "Simon Willison 引述 Paul D",
-        "max_len": 235
       },
       {
         "kind": "list_item",
@@ -2234,11 +1861,6 @@
         "kind": "list_item",
         "anchor": "「Anthropic's War on open",
         "max_len": 326
-      },
-      {
-        "kind": "list_item",
-        "anchor": "使用者付費帳號無預警遭停權（後已恢復），引發社群",
-        "max_len": 261
       },
       {
         "kind": "list_item",
@@ -2307,11 +1929,6 @@
       },
       {
         "kind": "list_item",
-        "anchor": "用量限制驅動的「規劃用 Claude Code、",
-        "max_len": 472
-      },
-      {
-        "kind": "list_item",
         "anchor": "社群長期呼籲 Claude Code 支援 AG",
         "max_len": 454
       },
@@ -2322,23 +1939,8 @@
       },
       {
         "kind": "list_item",
-        "anchor": "隱形浮水印政策引發社群反彈——政策已上線，08-",
-        "max_len": 1053
-      },
-      {
-        "kind": "list_item",
         "anchor": "額度焦慮系列：Fable 5 集中爆發後跨方案／",
         "max_len": 1733
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "Claude Code 意外遺失印度 Mythi#c5",
-        "max_len": 125
-      },
-      {
-        "kind": "table_cell",
-        "anchor": "Claude Session URL 預設寫入 #c5",
-        "max_len": 139
       }
     ],
     "topics/community-tech-tools": [
@@ -2433,33 +2035,13 @@
       },
       {
         "kind": "list_item",
-        "anchor": "[✅ 升級為量化採用，跨 2 媒體] TechS",
-        "max_len": 301
-      },
-      {
-        "kind": "list_item",
         "anchor": "[❓ 未確認，新增追蹤] Shopify 執行長",
-        "max_len": 240
+        "max_len": 236
       },
       {
         "kind": "list_item",
         "anchor": "[四度確認，非新事實] Wccftech",
         "max_len": 214
-      },
-      {
-        "kind": "list_item",
-        "anchor": "[媒體三度跟進，非新增合作事實] The Cli",
-        "max_len": 233
-      },
-      {
-        "kind": "list_item",
-        "anchor": "[媒體後續報導，無新增具體事實，不改變既有狀態]",
-        "max_len": 335
-      },
-      {
-        "kind": "list_item",
-        "anchor": "[新增企業採用，具名高等教育機構] Duke U",
-        "max_len": 201
       },
       {
         "kind": "list_item",
@@ -2475,80 +2057,8 @@
       },
       {
         "kind": "list_item",
-        "anchor": "「Agent 間直接通訊協定」列官方文件確認（取",
-        "max_len": 269
-      },
-      {
-        "kind": "list_item",
-        "anchor": "「Agent 間直接通訊協定」列首度出現官方對應",
-        "max_len": 274
-      },
-      {
-        "kind": "list_item",
-        "anchor": "「跨 session 記憶持久化」新增兩個代表社",
-        "max_len": 440
-      },
-      {
-        "kind": "list_item",
         "anchor": "評估 dev.to「7 of My 8 Clau",
         "max_len": 247
-      }
-    ],
-    "topics/recursive-self-improvement": [
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-14，Anthropic《Ris",
-        "max_len": 263
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-29，Anthropic 官方部",
-        "max_len": 284
-      },
-      {
-        "kind": "list_item",
-        "anchor": "2026-08-31，The New Stack",
-        "max_len": 254
-      },
-      {
-        "kind": "list_item",
-        "anchor": "[公眾社會運動] 示威者要求 OpenAI、An",
-        "max_len": 392
-      },
-      {
-        "kind": "list_item",
-        "anchor": "[國會層級呼籲，單一媒體來源] Sanders",
-        "max_len": 338
-      },
-      {
-        "kind": "list_item",
-        "anchor": "[官方研究，新增] Anthropic",
-        "max_len": 383
-      },
-      {
-        "kind": "list_item",
-        "anchor": "[官方風險報告，新增] Anthropic《Ri",
-        "max_len": 422
-      },
-      {
-        "kind": "list_item",
-        "anchor": "揭露來源：Anthropic 官方部落格（經 G",
-        "max_len": 288
-      },
-      {
-        "kind": "list_item",
-        "anchor": "核心主張（數字並陳，不擇一）",
-        "max_len": 286
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有敘事的關係：為 08-29 已記錄條目的升",
-        "max_len": 213
-      },
-      {
-        "kind": "list_item",
-        "anchor": "與既有敘事的關係：與 06-04《When AI",
-        "max_len": 212
       }
     ],
     "topics/safety-china-trust-dispute": [

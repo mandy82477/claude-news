@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 4
-inbound_links: 9
+inbound_links: 10
 attribution_count: 25
 attribution_last: "2026-12-08"
 top_source: "github"

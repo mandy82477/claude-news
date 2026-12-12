@@ -1,8 +1,8 @@
 {
   "_note": "讀者語言閘的存量基線（頁 → 命中指紋）。check_reader_language.py 只對基線外的新增命中 FAIL，基線內的印為 WARN 摘要。清乾淨一頁就把該頁整筆移除——棘輪只能往下轉，不可為了轉綠而加回去。指紋 = 禁詞 + 該行正規化內容雜湊，改寫該行即失效。",
   "_baseline_set": "2026-09-05",
-  "_pages": 3,
-  "_hits": 17,
+  "_pages": 2,
+  "_hits": 15,
   "pages": {
     "topics/anthropic-business-risks": [
       "表格操作句:26fd5bb06ba1",
@@ -22,10 +22,6 @@
       "表格操作句:b24859ce82b9",
       "表格操作句:cc97ef2b3a7c",
       "表格操作句:deb97849ea6a"
-    ],
-    "topics/enterprise-tool-tracker-archive": [
-      "表格操作句:5319cbc90f7c",
-      "表格操作句:b332058d88fa"
     ]
   }
 }

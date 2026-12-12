@@ -3,7 +3,7 @@ page: "topics/code-quality-decline"
 kind: "topic"
 status: "ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）"
 domain: "🌐 社群"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-09"
 status_main: "ongoing"
 days_since_news: 3
@@ -16,8 +16,8 @@ attribution_count: 58
 attribution_last: "2026-12-07"
 top_source: "reddit"
 pending_count: 1
-pending_overdue: 1
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"

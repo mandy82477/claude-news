@@ -11,12 +11,12 @@ parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 82
+inbound_links: 85
 attribution_count: 379
 attribution_last: "2026-12-11"
 top_source: "blog"
-pending_count: 10
-pending_overdue: 1
+pending_count: 9
+pending_overdue: 0
 pending_next_review: "2026-12-14"
 pending_signalled: 2
 staleness_exempt: null
@@ -142,9 +142,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **久未更新（2026-10-13，表滿 12 列換手，讓位給 Gemini 4 Argon、Muse Wonder Full）**：Antigravity（Google）Free／Pro ~$20／Ultra ~$100／Ultra Max $200，依附 Google AI 訂閱框架（2026-07-23，2026-08-13 查證）。
 - **久未更新（2026-11-18，表滿 12 列換手，讓位給 MAI Code 2、GPT-6.2 Astra）**：GPT-5.6（OpenAI，07-30 查證，已被 GPT-6.2 世代取代）、Kiro（AWS，08-13 查證）、OpenCode（08-01，完整脈絡見 [[entities/opencode]]）。
 - Cline 免費工具、token 費用另計，介於 Claude Code 與 Copilot 間的免費替代（2026-07-22，Google News/tech-insider.org）。兩者均訂閱制／免費工具，不可按 token 換算 vs Claude。
-- **Cline $9.99／月 = ClinePass（2026-12-12 查證）**：Cline 官方 [ClinePass 頁](https://cline.bot/cline-pass)稱標準價 $9.99／月（前期促銷價 $4.99，來源間說法不一），為**選配的開源權重模型存取包**
+- **Cline $9.99／月 = ClinePass（2026-12-12 查證）**：Cline 官方 [ClinePass 頁](https://cline.bot/cline-pass)稱標準價 $9.99／月（頁面提到促銷期但未載促銷價；$4.99 僅見他處說法，官方頁沒有這個數字），為**選配的開源權重模型存取包**
 - ClinePass 補充：包含 Z.ai、Moonshot、DeepSeek、MiniMax、Qwen 等開源權重模型，宣稱用量為標準 API 的 2–5 倍；Cline 本體仍免費、不需 ClinePass，其他模型照 API 費率另計。shattered.io 稱「Cline 月費 $9.99」的說法不精確；與 09-20 官方 FAQ（免費＋token 費）不矛盾
-- ClinePass 查證限制：cline.bot／docs.cline.bot 本環境被擋，內容取自 WebSearch 對官方頁的摘要，未直接開頁
+- ClinePass 官方頁已於 2026-12-12 直讀：含 14 個開源權重模型，用量為標準 API 限額的 2～5 倍，可隨時取消、續約前仍可用至當期結束
 - **pi-coding-agent**：低成本編碼 agent 的成本數字已升格為「硬答案」條目（Databricks，2026-08-13 查證）。
 - **GLM-5.2 外部榜單佐證**：FrontierSWE 74.4 vs Opus 4.8 75.1、Terminal-Bench 2.1 81.0、SWE-bench Pro 62.1；單一外部來源、非日報進料，使用者 2026-07-17 手動查證，詳見 [[log]] 該日 Query 條目。
 

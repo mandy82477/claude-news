@@ -17,8 +17,8 @@ attribution_count: 21
 attribution_last: "2026-11-19"
 top_source: "github"
 pending_count: 1
-pending_overdue: 1
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"

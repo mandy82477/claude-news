@@ -3,7 +3,7 @@ page: "topics/claude-code-experimental"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-10"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-10"
 update_freq: "每日（有新版本才有新料；Claude Code 近期約一天一版）"
 status_main: "ongoing"
@@ -13,7 +13,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 2
-inbound_links: 31
+inbound_links: 33
 attribution_count: 54
 attribution_last: "2026-12-10"
 top_source: "build-flags"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **更新頻率：** 每日（有新版本才有新料；Claude Code 近期約一天一版）
-**最後更新：** 2026-12-10
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-10
 **蒐集邊界：** 每個新版本出貨後，比對程式本體裡新增與消失的 `CLAUDE_CODE_*` 旗標名稱（每版一次）。只看得到名字，看不到行為；逾時、識別碼一類的設定旗標不列。官方態度靠 issue、文件、changelog 的既有監看；社群反應靠本站已抓進來的 HN、Reddit、issue 摘要對名字。名字本身不是承諾。
 
@@ -207,7 +207,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | `CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES` | 2.1.318（11-04） | 1 | — | — | 2.1.318 仍在（比對日 11-04） |
 | `CLAUDE_CODE_DISABLE_STOP_OF_HELD_MESSAGES` | 2.1.318（11-04） | 1 | — | — | 2.1.318 仍在（比對日 11-04） |
 | `CLAUDE_CODE_DISABLE_TRANSCRIPT_READ_AHEAD` | 2.1.318（11-04） | 1 | — | — | 2.1.318 仍在（比對日 11-04） |
-| `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE` | 2.1.318（11-04） | 3 | 官方 v2.1.323 Release 宣布「Code Mode」功能（Claude 改寫 JS 呼叫工具，預設關閉），[官方文件](https://code.claude.com/docs/en/code-mode)；名稱吻合疑為對應旗標，Release 未逐字列出旗標名，暫不升第 4 階 | — | 2.1.323（11-12）官方宣布 Code Mode 功能，疑為對應旗標 |
+| `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE` | 2.1.318（11-04） | 3 | 官方 v2.1.323 宣布 Code Mode（Claude 改寫 JS 呼叫工具，預設關閉）；[官方文件](https://code.claude.com/docs/en/code-mode.md)載明旗標名，設為 `1` 開啟，2026-12-12 查證；仍實驗性，不升第 4 階 | — | 2.1.323（11-12）官方宣布 Code Mode；12-12 文件確認為對應旗標 |
 | `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTART` | 2.1.318（11-04） | 3 | 疑與上列 `CODE_MODE` 同批隨 v2.1.323 出貨，證據同上 | — | 2.1.323（11-12）疑同批出貨 |
 | `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTARTED_FROM` | 2.1.318（11-04） | 3 | 疑與上列 `CODE_MODE` 同批隨 v2.1.323 出貨，證據同上 | — | 2.1.323（11-12）疑同批出貨 |
 | `CLAUDE_CODE_MCP_SERVE_TUNNEL_BINARY_FRAMES` | 2.1.318（11-04） | 1 | — | — | 2.1.318 仍在（比對日 11-04） |

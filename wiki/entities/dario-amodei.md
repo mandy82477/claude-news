@@ -12,7 +12,7 @@ parent: null
 children: "['entities/dario-amodei-archive']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 44
+inbound_links: 45
 attribution_count: 84
 attribution_last: "2026-12-11"
 top_source: "google-news"
@@ -41,13 +41,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > [Fortune 評論文章](https://fortune.com/2026/08/25/airline-industry-dario-amodei-ai-distrust-safety-association/)論點：Amodei 陷入公關界熟知的「問題聯想」陷阱——航空業數十年前即學到絕不把「safety」一詞用於行銷素材；信任必須來自長期行為紀錄，而非訊息傳播本身，航空業的信任是靠多年無趣但扎實的安全紀錄建立，不是靠強調重視安全的行銷活動。文章脈絡：Amodei 因不滿 OpenAI 不夠重視安全而出走創立 Anthropic，如今自家公司也在創辦使命與商業壓力間拉扯。
 
 > **今日動態**（2026-12-11）
-> ❓ **待查證**（標 2026-12-11｜查 TRACE Act、Impidev）｜**部落格稱 Amodei 推動 TRACE Act 限制開源模型**：HN 1500 分，與其開源立場潛在矛盾，單一來源。
+> TRACE Act 是 12-09 由 Gottheimer（民主黨）與 Moolenaar（共和黨）提出的兩黨法案，要求登記下載／上傳受管制外國來源模型的人；部落格稱 Amodei 在背後推動，但無佐證。
+> ❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**Amodei／Anthropic 是否在背後推動 TRACE Act**：部落格依據是員工個人捐款與 Anthropic 資助倡議組織替 Gottheimer 宣傳，未找到 Anthropic 對法案的表態。
 
 ---
 
 ## 現況
 
-2026-12-11，Hacker News 一篇部落格文章（Impidev Substack，1500 分）指控 Amodei 正推動美國國會 TRACE Act 以限制開源權重模型，惟未附本人直接聲明，與其 07-28 官方部落格「從未主張禁止開源權重模型」的既有立場形成潛在矛盾（❓ **待查證**（標 2026-12-11｜查 TRACE Act、Impidev）｜**TRACE Act 指控**：單一來源，詳見下方核心論述與 [[topics/anthropic-government-policy]]）。
+2026-12-11，Hacker News 一篇部落格文章（Impidev Substack，12-12 快照 2,021 分）指控 Amodei 推動美國國會 TRACE Act。法案本身是真的：12-09 由眾議員 Gottheimer 與 Moolenaar 提出，要求平台登記下載／上傳受管制外國（主要中國）來源模型及其衍生版的人（[眾議員新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)，2026-12-12 查證）。尚無佐證的是「Amodei 在背後推動」：部落格依據員工個人捐款與 Anthropic 資助的倡議組織替 Gottheimer 宣傳，未找到 Anthropic 或本人表態，與其 07-28 官方部落格「從未主張禁止開源權重模型」的立場是否矛盾亦無法判斷（❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**Amodei／Anthropic 是否在背後推動 TRACE Act**：見 [[topics/anthropic-government-policy]]）。
 
 2026-12-10，Amodei 獲選 TIME「2026 年度風雲人物」（ABC7 Los Angeles，僅標題可用，單一來源待多源確認）。
 
@@ -59,7 +60,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
-| 2026-12-11 | ❓ **待查證**（標 2026-12-11｜查 TRACE Act）｜**部落格稱推動 TRACE Act 限制開源模型**（HN 1500分，未見本人回應） | Hacker News（原載 Impidev Substack） |
+| 2026-12-11 | ❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**是否推動 TRACE Act**：僅部落格說法 | Hacker News、眾議員新聞稿 |
 | 2026-12-10 | 獲選 TIME「2026 年度風雲人物」，具體入選理由未見報導（僅標題可用，單一來源） | Google News／ABC7 Los Angeles |
 | 2026-12-07 | 主張美國僅在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提（僅標題可用） | Google News／Reuters、Google News／Fox Business、Google News／Bloomberg.com、Google News／Yahoo Finance |
 | 2026-12-02 | 公開呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導（僅標題可用） | Google News／Mashable |
@@ -100,6 +101,11 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 | 2026-06-06 | 不知情 Claude 是否被用於伊朗學校打擊 | Bloomberg |
 | 2026-05-12 | 宣布 Pro/Max 速率翻倍 + 取消尖峰降速，SpaceX 算力合作首次落地 | Code with Claude 大會現場 |
 | 多次 | 聯署 AI CEO 生物武器防範信（與 Altman、Hassabis、Suleiman 共同發表） | Wired |
+
+### 2026 年 12 月立場線（12-07～12-11）
+
+- **暫停 AI 的條件式主張**（12-07，Reuters、Bloomberg、Fox Business、Yahoo Finance，僅標題可用）：美國只有在中國同步暫停時才該暫停。對照 11-30 單純呼籲以法律放慢推進，多了一個前提，暫停倡議不是單邊主張；政策面見 [[topics/recursive-self-improvement]]。
+- **開源權重指控**（12-11）：部落格把 Amodei 與 TRACE Act 連在一起，法案屬實但「他在推動」無佐證，詳見現況；不重複 [[topics/anthropic-government-policy]] 的政策判讀。
 
 ### IPO 路演期表態（2026 年 11 月）
 
@@ -172,7 +178,8 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ## 參考來源
 
-- [Dario Amodei wants to destroy open LLMs through the TRACE Act? - Impidev Substack](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — Hacker News（1500分），2026-12-11 12:28 UTC（部落格觀點；❓ **待查證**（標 2026-12-11｜查 TRACE Act、Impidev）｜見上方核心論述）
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act? - Impidev Substack](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — Hacker News（12-12 快照 2,021 分），2026-12-11 12:28 UTC（部落格觀點；「Amodei 在背後推動」的判定見現況）
+- [Gottheimer、Moolenaar 提出兩黨法案（TRACE Act）- 眾議員新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools) — 2026-12-09 提出，2026-12-12 查證（一手來源）
 - [Anthropic's Dario Amodei named TIME's 2026 Person of the Year - ABC7 Los Angeles](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGZZdmUwdXk3RlZJNE9XUnQzVTgwRHVJb2swNUd3UDVXT25ycEV4a2xTWmdMeGhDWVd4amtyaGZuN1R4V3l1dXJrWFpoUzhmWE53bDU3djVTRXBBc0hGcTFINFl5VGtqT0l6b215VFlhNWJDY2h0UE1IS0NYOWFvN1lYRWdFVDNKemVrdm1KUXU4RjdyUWZCOGtnOFY2cldJWU1wd05DQkQyeVBLeFE?oc=5) — Google News／ABC7 Los Angeles，2026-12-10 16:27 UTC（僅標題可用，單一來源）
 - [Anthropic CEO backs AI pause on one condition - Fox Business](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5) — Google News／Fox Business，2026-12-07 12:22 UTC（僅標題可用）
 - [Anthropic CEO says US should only pause AI development if China does too - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5) — Google News／Reuters，2026-12-07 11:29 UTC（僅標題可用）
@@ -264,7 +271,8 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ### 2026-12
 
-- 2026-12-11：❓ **待查證**（標 2026-12-11｜查 TRACE Act｜複 2026-12-25）｜Hacker News（1500分，原載 Impidev Substack）指控 Amodei 推動 TRACE Act 限制開源權重模型，未附本人聲明；政策面見 [[topics/anthropic-government-policy]]（來源：Hacker News）
+- 2026-12-05：❓ **待查證**（標 2026-12-12｜查 investor warns、under human control）｜**BBC「Anthropic 投資人」警告**：僅標題，投資人未具名，**不得視為本人**（來源：Google News／BBC）
+- 2026-12-11：HN 部落格指控推動 TRACE Act；法案為 12-09 兩黨提出屬實，❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**背後推動**：無佐證；見 [[topics/anthropic-government-policy]]（來源：Hacker News）
 - 2026-12-10：ABC7 Los Angeles（經 Google News）報導 Amodei 獲選 TIME「2026 年度風雲人物」，具體入選理由未見報導；僅標題可用，單一來源（來源：Google News／ABC7 Los Angeles）
 - 2026-12-07：Amodei 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提，Reuters、Fox Business、Bloomberg 同日報導（僅標題可用）（來源：Google News／Reuters、Google News／Fox Business、Google News／Bloomberg.com）
 - 2026-12-02：Mashable 報導 Amodei 公開呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導（僅標題可用）（來源：Google News／Mashable）

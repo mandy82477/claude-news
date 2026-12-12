@@ -85,18 +85,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **2026-11-23 官方發布**：Claude 自動審查 pull request、修好問題，並依團隊設定的規則核准變更；把三個 GitHub PR agent 收在一處（[官方文件](https://code.claude.com/docs/en/claude-ship)）。
 
-**三個 PR agent**（查證日 2026-11-29，來源：[Claude Ship](https://code.claude.com/docs/en/claude-ship)、[Approvals](https://code.claude.com/docs/en/approvals)、[PR Steward](https://code.claude.com/docs/en/pr-steward)）
-- **Code Review**：找出 PR 裡的問題；正式版。
-- **PR Steward**：處理失敗檢查、合併衝突與審查意見並推修正 commit；公開測試版。設計上不核准也不合併，略過草稿、fork、bot 開的 PR。
-- **Claude Approvals**：依 `.claude/approvals.yml` 判斷還需幾人核准；公開測試版。檔內 `mode` 設 `observe` 只看不擋；只有設成 GitHub required check 才會擋合併。
-
-**開通與限制**（查證日 2026-11-29）
-- 限 Team／Enterprise；Owner 在 Organization settings > Claude Ship 開啟。
-- ZDR、HIPAA、CMEK 組織不可用；Approvals 在 FERPA 或 Access Transparency 設定下無法啟動。
-
-**計費與風險**（查證日 2026-11-29）
-- 三者按 token 從組織 usage credits 扣，不含在方案用量內；Approvals 的 observe 模式也計費。PR Steward 沒設上限前沒有自己的花費上限。計費總覽見 [[entities/pricing]]。
-- ⚠️ Approvals 送出的核准審查可能被 GitHub 計為核准；只要求一個核准的分支保護等於 Claude 自己就能放行。
+完整說明（三個 agent 分工、誰能用、怎麼開、會不會沒人看就合併、收費）住 [[entities/claude-ship]]；本節只留與 Claude Code 本體的接點。
 
 **指令**：Claude Code 裡對自己的 PR 下 `/ship`；另有 `/steward`。
 
@@ -394,6 +383,20 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ## 開發者須知
 
+- **官方文件更新**（2026-12-06）：Help Center release notes 新增「為組織控管行動版 app 存取權」（12-02）與「用 Terraform 管理 Claude Platform」（12-03）兩頁管理功能說明（僅標題可用，操作細節未載）。
+- **官方文件更新**（2026-11-11）：文件索引（[llms.txt](https://code.claude.com/docs/llms.txt)）移除 25 頁每週頁面，起點為 Week 13（2026-03-23～27），其餘頁名日報未列全。本站引用的 whats-new 週報連結（如 W33、W34）是否仍可開啟未驗證。
+- **官方文件更新**（2026-10-16）：文件索引新增 6 頁 Code Review 細項文件（用量費用、自訂設定、本機 `/code-review`、PR 讀取與請求審查、設定教學、疑難排解），呼應 Code Review 功能同日轉為正式發布（GA），詳見 [[feature-radar]]（[索引](https://code.claude.com/docs/llms.txt)）。
+- **Claude Code Projects 進入 Beta**（[官方文件](https://code.claude.com/docs/en/claude-projects.md)，查證 2026-10-03）：Pro、Max 公開 beta、逐步開放，先從用過雲端 session 且在 claude.ai chat／Cowork 沒有既有 projects 的帳號開始，Team／Enterprise 2026-11-30 起也可試用新版 Projects（Help Center）。
+- Projects 運作：一個專案是一段持續對話，Claude 當協調者、每個任務開一條 thread（多為雲端 session，必要時可經 Remote Control 改派到自己的電腦）；用量計入與其他 Claude Code session 相同的方案額度且耗得更快，每天最多 200 個新 thread。
+- 六家科技媒體 2026-09-17 同日報導；09-30 r/ClaudeCode 貼文稱已對「擁有既有 projects 的 Max 用戶」開放，與官方文件的開放順序（先從沒有既有 projects 的帳號）不一致，以官方為準、單一貼文未獨立證實。
+- 與 [[topics/anthropic-agent-stack]] 積木的關係官方文件未專文論述。
+- **官方文件更新**（2026-09-17）：「Use Claude Code with your Pro or Max plan」頁內容變動（23117→23163 字），移除「Choose a Claude plan」段；與同日方案與定價文件大改版（見 [[entities/claude-code#現況]]市場與競爭、[[entities/pricing]]）同批發生，具體異動內容未完整取得。
+- **官方文件更新**（2026-09-16）：llms.txt 新增 Agent SDK「[Configure your agent](https://code.claude.com/docs/en/agent-sdk/configuration.md)」頁——依官方索引描述，說明如何組合 options 物件、設定 model、環境與上限，並指向各功能選項頁（查證 2026-10-03）；SDK 全貌見 [[topics/anthropic-agent-stack]]。
+- **[[entities/cowork|Cowork]] 與網頁／App 共用記憶**（Help Center release notes，2026-08-25）：記住的項目集中列在設定 > Memory 的 Topics，可個別編輯或刪除；健康、信仰等敏感主題預設不納入，須手動開啟「Include sensitive topics in memory」才會記錄。
+  - 原文於「記憶預設對部分方案開啟」處截斷，適用範圍未完整取得；八家媒體同步報導（TechCrunch、Silicon ANGLE、CNET、Engadget、SD Times、The Register、Techzine、ZDNET）。
+- **Skill／外掛安全掃描（beta）**（Help Center release notes，2026-08-06 標註日期）：Enterprise 方案的第三方 Skill 或外掛在上傳、編輯時自動檢查是否含惡意內容，屬背景自動掃描，無使用者端可執行操作。
+- **Inference Hooks**（Claude API Release Notes，2026-08-05）：進入 Enterprise 組織 beta，可將 claude.ai、Cowork、Claude Code 的受管治 prompt 導向企業自身安全伺服器。2026-12-02 起新增 File checks（beta），可拒絕受管治檔案上傳（判斷依據未載）。
+- **雲端 session 底層架構**（Hacker News，58 分，2026-09-08）：技術部落格指出 Claude Code 雲端 session 各自跑在獨立 Firecracker microVM，開機直接進入 Rust 撰寫的自訂 init（`process_api` 為 PID 1，非 systemd）（[原文](https://rohanadwankar.github.io/posts/platforms.html)）。
 - **Claude Desktop 跑在第三方雲端的管理員新增依 Cowork project tag 看用量（beta，2026-12-10 Official Docs）**：[Release Notes](https://support.claude.com/en/articles/12138966-release-notes) 載明管理員可依 project tag（如客戶名稱）分拆查看用量。
   - 同批確認 `lockedEffortLevel` 管理員鎖定組織 effort level 已於 [[entities/claude-code-releases#最新版本|v2.1.340]] 收錄。
 - **Claude Misuse Beta（企業安全主控台新功能，2026-11-25 TechRepublic 報導）**：讓企業安全團隊檢視哪些使用行為被標記為濫用；標記準則、開放範圍與查證狀態見 [[topics/ai-agent-safety-cyber#2026-11]]。

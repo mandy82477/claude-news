@@ -11,7 +11,7 @@ parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 35
+inbound_links: 36
 attribution_count: 49
 attribution_last: "2026-12-11"
 top_source: "google-news"
@@ -75,7 +75,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 | Nvidia（經 Lambda） | Lambda 簽 $350 億雲端運算合約；Hut 8 同額案推論為同一筆（09-01） | 已簽；11-10 修訂 S-1 媒體稱「可終止、公司無意終止」（11-28，見 [[topics/market-signals-compute]]） | 目前無可見後果；循環融資質疑屬評論 |
 | Volta | 六年 $100 億，算力在挪威 Tydal（08-04） | 已簽 | 目前無可見後果 |
 | Riot Platforms | $90 億 20 年雲端運算協議（08-11） | 已簽 | 目前無可見後果 |
-| TeraWulf | $190 億 20 年肯塔基州園區租約（07-06）；Google 信用擔保支應該計畫，違約時 Google 可能取得 TeraWulf 股權，機制細節未見（11-05） | 已簽；新增 Google 信用擔保（含違約股權條款） | 目前無可見後果。下一個觸發點：擔保啟動條件揭露 |
+| TeraWulf | $190 億 20 年肯塔基州園區租約（07-06）；Google 信用擔保支應該計畫，Google 付終止費可取得出租方 Raylan Data LLC 的股權（非上市的 TeraWulf Inc.；TeraWulf 8-K，11-04） | 已簽；新增 Google 信用擔保（含違約股權條款） | 目前無可見後果。下一個觸發點：擔保啟動條件揭露 |
 | AMD | 投資最高 $50 億並簽晶片協議；供應規模、股權比例未見（07-22） | 已簽 | 已見後果：Claude Mythos 3 天內幾乎全自主完成 AMD MI355X 核心運算 kernel 移植（11-17，Anthropic 向 IPO 投資人揭露）；對外計費與可用性細節未見 |
 | AWS | S-1 揭露承諾 $1,100 億（多家引 S-1，10-26）；先前報導逾 $1,000 億（09-06） | 已承諾 | 通路有價格後果：Bedrock 無 50% Batch 折扣，見 [[entities/pricing#通路：誰定價、怎麼開票]] |
 | Google | 直接投資最高 $400 億（04-24）；近 $2,000 億融資機制，結構未見（推論，08-04） | 投資已宣布，融資機制結構未見 | 融資無可見後果；Vertex AI 費率由 Google 自訂，見 [[entities/google-investment]] |
@@ -112,8 +112,8 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 | HubSpot | CRM 工作流裡用 Claude 或 ChatGPT 執行任務不另外加收費用（PPC Land，細節未附） | 其他 HubSpot 功能計費規則不變 | 2026-11-19 |
 | GSA（美國聯邦總務署，OneGov） | Claude Enterprise／Claude for Government／API 折扣提升至 40%，首度涵蓋全部採購管道（含日後透過雲端供應商採購），並延伸至州、地方、部落與屬地政府 | 非政府機構採購不適用 | 2026-10-27 |
 | Amazon Bedrock | 走 Bedrock 拿不到 50% Batch 折扣；compaction／context editing／task budgets 都不可用；首爾／新加坡新增境內推論；新增 structured outputs 支援 | 第一方 API 與訂閱席次不受影響 | 2026-10-20 |
-| Claude Platform on AWS | 組織固定在 Start 層不自動升級，月花費上限 $500，提額要聯繫客戶代表 | 費率仍是 Anthropic 標準價 | 2026-09-03 |
-| Google Cloud／Vertex AI | 新增走 GCP 帳單／帳戶權限的 Anthropic 代管 API 路線，處理器與功能選擇不同於標準 Vertex（MIXED News／OpenTools，10-26，單一來源各一）| 費率仍由 Google 自訂，第一方牌價不變 | 2026-10-26 |
+| Intuit（QuickBooks） | 在 Claude 內用 QuickBooks 記帳外掛（TradingView、Investing.com、Unite.AI、Yahoo Finance 多家報導，無官方原文；開放對象與上線時程未載） | 方案門檻與是否加價未載 | 2026-12-08 |
+| Rivian | Rivian 車載 AI 助理將內建 Claude 與 Starbucks 點餐（Electric Vehicles，單一來源；整合方式與時程未載） | Claude 訂閱與 API 計費報導未提 | 2026-12-09 |
 | Microsoft（Foundry／Copilot） | 走 CCU 後付，折扣以「同一筆用量換算出較少 CCU」呈現；Copilot 內的 Claude 模型資料處理新增納入歐盟資料邊界（EU Data Boundary） | 費率仍是 Anthropic 標準價 | 2026-11-05 |
 
 **通路的完整對照（誰營運、誰定價、計費單位）見 [[entities/pricing#通路：誰定價、怎麼開票]]，乘數見 [[entities/pricing#乘數：會互相疊乘]]。**
@@ -121,6 +121,8 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **AWS 上的模型上線（Claude Fable 5.1 已可用，2026-09-02）本輪讓位到下方「其餘合作」清單**——它只影響可用性、不改價，且最後動態最舊。
 
 **這張表講的是 API 通路。** 訂閱席次（Claude Code、Team、Enterprise）不走上面這幾條通路，雲端合作不改變席次價格或可用性；席次現在包含什麼見 [[entities/pricing#我的方案現在有什麼]]。
+
+%% 維運備忘：2026-12-12 主編裁示 Intuit（QuickBooks）、Rivian 進表（影響功能可用性），讓位者為 Google Cloud／Vertex（僅可用性、單一來源）與 Claude Platform on AWS（動態最舊），皆降為「其餘合作」清單並補 ## 時序。 %%
 
 %% 維運備忘：2026-10-27 新進 GSA（折扣，影響價格）進表，表滿載觸發讓位，依留表優先序（資料落地類最弱）讓位者為「Enterprise Frontier Safeguards」，已移出表、降為下方一行制清單條目。餘五列最後動態最舊為 2026-09-02，180 天到期日 2027-03-01。 %%
 
@@ -130,12 +132,13 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **Rivian（Claude＋Starbucks 點餐整合進車載助理）**（2026-12-09）：Electric Vehicles 報導 Rivian 將把 Claude 與 Starbucks 點餐功能帶進自家車載 AI 助理，整合方式與上線時間未見報導（Google News/Electric Vehicles）
 - **Horizon3（NodeZero MCP Server）**（2026-12-09）：marketscreener.com 報導資安公司 Horizon3 的 NodeZero MCP Server 成為 Claude Marketplace「Anthropic 已驗證」官方連結器，驗證標準與功能範圍未見報導（Google News/marketscreener.com）
 - **Intuit（QuickBooks plugin）**（2026-12-08）：Intuit 與 Anthropic 擴大合作，將 QuickBooks 記帳功能以外掛形式整合進 Claude，Investing.com、Unite.AI 同日跟進，開放對象與上線時程未見報導（Google News/TradingView；Google News/Yahoo Finance）
-%% 候選升表：影響功能可用性，「哪個合作會改到你用的 Claude」表已滿 6 列，留待主編於 /wiki-lint 5j 評估換列 %%
 - **Tecan**（2026-12-08）：Bloomberg 報導 Tecan 與 Anthropic 的合作案助其成為 AI 藥物研發題材熱門選股，合作細節未見報導；股價面判讀見 [[topics/market-signals]]
 - **AWS（Claude 地端部署）**（2026-12-01）：AWS 宣布 Anthropic Claude 首次支援地端（on-premises）部署，不再限定雲端；受資料落地或合規要求綁住、過去碰不到 Claude 的企業，這是新打開的選項，具體機型範圍與上線時程未見報導（Google News/Yahoo Tech）
 %% 候選升表：影響資料落地，「哪個合作會改到你用的 Claude」表已滿 6 列，留待主編於 /wiki-lint 5j 評估換列 %%
 - **Cisco（Claude Cowork 安全防護）**（2026-12-01）：Cisco 宣布與 Anthropic 合作，用 Cisco AI Defense 替企業版 Claude Cowork 加一層防護；延續 11-09／11-11 IBM／Cisco 的 Mythos 5.2 導入與紅隊測試計畫，具體防護範疇與上線時程未見報導（Google News/Cisco Blogs）
 - **AWS（模型上線）**（2026-09-02）：Claude Fable 5.1 已在 AWS 平台可用，不改價（本輪自上表讓位）%% 未列入合作表：表滿載，2026-11-28；留表優先序＝影響價格 ＞ 功能可用性 ＞ 資料落地，本列僅影響可用性且最後動態最舊 %%
+- **Google Cloud／Vertex AI（Anthropic 代管 API 路線）**（2026-10-26）：新增走 GCP 帳單／帳戶權限的 Anthropic 代管 API 路線，處理器與功能選擇不同於標準 Vertex，費率仍由 Google 自訂（MIXED News／OpenTools，單一來源各一；自上表讓位，僅影響功能可用性）
+- **Claude Platform on AWS（Start 層）**（2026-09-03）：組織固定在 Start 層不自動升級，月花費上限 $500，提額要聯繫客戶代表，費率仍是 Anthropic 標準價（自上表讓位，最後動態最舊）
 
 - **JERA**（2026-11-26）：日本電力公司 JERA 計畫在旗下發電廠附近為 Anthropic 等 AI 業者興建資料中心，規模與時程未見報導（Google News/Nikkei Asia）
 - **Tessera**（2026-11-17）：Business Wire 報導 Tessera 把 Linked Billing 接上 Claude Platform，為官方 beta 公開測試後首個具名落地的企業合作方；規模與條款未見報導（Google News/Business Wire）
@@ -402,6 +405,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作] Reuters：華爾街銀行與 Blackstone 安排 630 億美元融資，供應 Anthropic 向 Broadcom 採購 AI 晶片**：詳見「算力與資金從哪來」表 Broadcom／Blackstone 列更新（Google News/Reuters）
 
 #### 2026-10-26
+- **[戰略合作] MIXED News／OpenTools：Google Cloud 新增走 GCP 帳單的 Anthropic 代管 API 路線**：自「哪個合作會改到你用的 Claude」表讓位，細節見「其餘合作」清單（Google News）
 - **[戰略合作] SpaceX 再借 400 億美元，Anthropic 的運算合作被點名為關鍵因素**：Barron's 報導，具體牽連機制未見細節（Google News/Barron's）
 
 #### 2026-10-24
@@ -550,6 +554,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作，推論] Yahoo Finance：Hut 8 藉 350 億美元 Anthropic 合作案加速 AI 業務轉型**：金額與地點描述與 09-01 已記錄之 Lambda 交易相符，推論為同一筆，尚待其他來源確認，詳見「哪個合作會改到你用的 Claude」Lambda 細節（Google News/Yahoo Finance）
 
 #### 2026-09-03
+- **[戰略合作] Claude Platform on AWS：組織固定在 Start 層、月花費上限 $500**：自「哪個合作會改到你用的 Claude」表讓位，細節見「其餘合作」清單
 - **[戰略合作] Skift：Amadeus 將旅遊科技整合進 Claude Code 與 Cowork**：見「哪個合作會改到你用的 Claude」表（Google News/Skift）
 
 #### 2026-09-02
