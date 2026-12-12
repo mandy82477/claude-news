@@ -1963,3 +1963,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud weekly-wiki-lint-cloud STARTED 2026-12-12T03:04:43Z]
 [週六 2026/12/12 05:12:00.00] Weekly lint OK - 修 53 頁，5c 八度清零 44→0，3g 盲區首度全清 18→0，5h 結算 6 列（✅2/❌3/～1），5i 退 2 補 2，5j 退 1 補 1，6l 基線 4→3 頁（清 45 筆），6k 20 對全處置；6/6 記者一次過＋2 次追加退回補做；3 筆漏抓帳；20 項本機承接、2 項需使用者端設定（Reddit 憑證⏳6 週、本機 /weekly 已兩週未跑⏳2 週）；測試全綠、gate 放行、build OK（斷鏈 WARN 25／錨點 WARN 0）、渲染層驗收 2 頁通過、單一 push
 [cloud daily-news-pipeline-cloud STARTED 2026-12-12T12:07:54Z]
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-12T12:08:48Z] TARGET_DATE=2026-12-12 reason=gather_data_not_ready: src/gathered_archive/2026-12-12.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-11 items=71，非目標日期的新鮮資料；此為本日第一班（12 UTC），交由下一班（17:00 UTC）或 GitHub Actions 補齊後接手
