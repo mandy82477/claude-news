@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12 22:11 UTC",
+  "articleCount": 51,
+  "sourceCount": "15/15",
+  "bulletin": "",
+  "topStories": [],
+  "techUpdates": [
+    {
+      "title": "[anthropics/claude-code] v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "source": "GitHub / anthropics/claude-code",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "除了今日聚焦提到的 `sandbox.allowNewRepositories`，這版也在 `claude plugin uninstall` 加了一則新警告提示。管沙盒權限與插件生命週期的人，可留意這兩項異動。",
+      "focusTags": [
+        "[持續追蹤]"
+      ],
+      "sedimented": [
+        {
+          "id": "claude-code-releases",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code 2.1.346 build 新增 11 個功能候選旗標",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code-linux-x64/v/2.1.346",
+      "source": "Build Flags",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "這版 build 一口氣新增 11 個功能候選環境變數旗標（涵蓋 agents.md 讀取頻率、CCR 水合跳過、home 設定種子停用、MCP 子行程、egress gateway 等），目前都還是候選階段、非正式文件化功能。喜歡提前摸官方還沒公告功能的人，可留意這批旗標後續是否轉正。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-experimental",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "官方文件索引異動：llms.txt 新增 1 頁",
+      "url": "https://code.claude.com/docs/llms.txt",
+      "source": "Official Docs",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "官方文件索引新增「Test and tune code review with /eval-builder」一頁，新增頁通常代表新功能上線，具體內容需開啟原頁確認。想試試 `/eval-builder` 調校 code review 的人，可以去看這頁說明。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-ship",
+          "pageType": "entity"
+        }
+      ]
+    }
+  ],
+  "mediaReports": [
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5",
+      "source": "Google News / TechCrunch",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "TechCrunch 今天報導，部分曾任職 OpenAI 與 Anthropic 安全團隊的離職員工，正向國會議員遊說以約束前東家，報導僅標題層級，具體訴求與對象未附。追蹤 AI 安全政策走向、在意離職員工怎麼影響監管的人，可找原文看完整報導。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "rsi-warnings-reactions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
+      "source": "Google News / CBS News",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "CBS News 今天報導，Dario Amodei 公開表示不認為該訓練 Claude 去剝奪使用者的自主性或替他們做決定，今天有 2 個來源同日報導，但報導僅標題層級，完整訪談脈絡未附。在意 Anthropic 對 AI 自主性與使用者決策界線怎麼拿捏的人，可找原文看完整訪談。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "dario-amodei",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic's Interpretability Tools Translated Claude Mythos' Internal State Into Words Like 'WTF / I'm Livid' And 'Gaslighting' After A User Edited Its Memory - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcEJ5YTdVOHBuRGlpWmEzTUNncWU2OVZfWDZaUHRmd1A5TVg1ai1kSmRkbUZ2SEZNLU5EZGhZWXV4N1NTVmxrUnN4STBTbHdid0YxSTVKTXJWdWkxdEdfV0FRZ0pWQnZFYTNKa2JhXzVtVU9kUW83ZnlSZUxpc3lDeXl5NmgxWS1UWExOTENfNUtBdmE2VkVteUFFNm5qbm12RzhyUVdMUTRFRm1FWFhjaV9EMFdPLWl2RWo4TFViQ0VZZ3lrdFBPdVdrQTBSX2IwRUFoUkdNSXRLbVFhMW5MSlBEWUxlTllTZTZmSTd1aWdlNVg1Z2NwLUkwaXBpYzA00gGGAkFVX3lxTE4zcFotY1VJRXpiajh2N013LXFZc1A3X1Z2Vnpyb0dFQVB2WkVOUXUxb09tNGt1MDZNVGNhWWY0OFdUV0dzTWdGZW9NcmdYbnI3SWMwRHlNYTFPdmhjSFJMVXRnU0FfMUYyV2V4Y2laOGJHd19kdFhNQjhpQlZoNDE4OFBFSGVucHprN1lkbXdNY2J2Rmo1UTVwWGJMRlZyZ1MzRlZwVGRNN3VuSDJWUjRxOUJoWEdEMkJmQmZuS3c3ZXAxYjc3OHZ5UThmX1ZFQllKM05NQUI1X2pPc0I1em9LYzlmUjFjNEowLU5heExFZEpqYmdyNjdKQU8weUJqMmNTRy16dkE?oc=5",
+      "source": "Google News / Wccftech",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "Wccftech 今天報導，Anthropic 的可解釋性工具把 Claude Mythos 在使用者編輯其記憶後的內部狀態，翻譯成「WTF／我很火大」「被情緒勒索（gaslighting）」這類字眼，報導僅標題層級，完整研究方法與上下文未附。做可解釋性研究、或對模型內部狀態表徵有興趣的人，可找原文看完整細節。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "mythos",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzJUQnpjcFdDWk90R1UtR2xwWUhRZEFBd2JIQmNQVXJLS0RtMDBPak9YYUdhWTdwTld6cEFIcGVmTFZhcHhPRThvb2FNWnBEQWpoQmhaRmRpazNybjBLakVBeWtwaExxYzZqVHJ0ZlQzRUNaZUFGX1ZGdlRXeEVSNWxGWFB1Vkl0amxOU2NqbUtGZ1R0RWh1b2wtSENyeVNoZWt3?oc=5",
+      "source": "Google News / Yahoo Finance",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "Yahoo Finance 今天報導，Anthropic 即將納入納斯達克 100 指數、CoreWeave 同批被剔除，報導僅標題層級，生效日期與對追蹤型基金的實際影響未附。追蹤 Anthropic 上市後在主要指數裡地位的人，可找原文看完整細節。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "anthropic-ipo",
+          "pageType": "topic"
+        },
+        {
+          "id": "market-signals-ipo",
+          "pageType": "topic"
+        },
+        {
+          "id": "market-signals",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5",
+      "source": "Google News / Fortune",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "Fortune 今天報導，Anthropic 共同創辦人 Daniela Amodei 一方面收了 Nvidia 100 億美元投資，一方面仍與 Jensen Huang 在「晶片賣不賣中國」這件事上持續角力，報導僅標題層級，具體角力內容未附。追蹤 Nvidia／Anthropic 關係與美中晶片政策走向的人，可找原文看完整報導。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "daniela-amodei",
+          "pageType": "entity"
+        },
+        {
+          "id": "jensen-huang",
+          "pageType": "entity"
+        },
+        {
+          "id": "anthropic-partnerships-compute",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic Warns 'Catastrophic' AI Risks Have Grown - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGZxYjVMTENpZGp4T0JNcUNSNGliMmxmSEY3UG5MQ2ljZUd6RVVXTlpEQlNxRzZYN3RFazZ2dFFheXFxUjVLVjhLYThPaXpnQTB4bk55ZjZtWFJxVkFqekc5Q1FqdDAyZF8yUTJUTmNVRVNYWUx6eE5OeTJDWXN4RGVnR2JQU2RiN1E?oc=5",
+      "source": "Google News / Newsweek",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "承上，這是 12-11 日報提過的 Anthropic 風險報告上修事件，今天 Newsweek 與 The Hill 跟進報導，兩篇都僅標題層級、未附新數字或新狀態。已在意這起風險評估上修的人可略過，無需重讀。",
+      "focusTags": []
+    }
+  ],
+  "discussions": [
+    {
+      "title": "[BUG] Claude 4.7, 4.8, 5.0, 5.5, and Fable increasingly default to repetitive rhetorical tics and often struggle to produce coherent prose despite explicit style instructions",
+      "url": "https://github.com/anthropics/claude-code/issues/77136",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "使用者整理了橫跨多個模型版本的觀察，指出即使明確下了風格指令，近期模型仍愈來愈容易落入重複的修辭套路、文字連貫度下滑，issue 今天留言數來到 143、586 個反應。在意輸出文字品質跨版本是否持續走樣的人，可留意這項訴求的後續。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        },
+        {
+          "id": "opus-5",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "\\[BUG\\] In-progress Call causes Screen Flickering",
+      "url": "https://github.com/anthropics/claude-code/issues/769",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "使用者回報工具呼叫執行中時畫面會閃爍，issue 今天留言數來到 307、334 個反應。常盯著終端機看 Claude Code 跑工具呼叫的人，可留意這項長期畫面問題的後續。",
+      "focusTags": []
+    },
+    {
+      "title": "\\[FEATURE\\] Continue when the session limit reached",
+      "url": "https://github.com/anthropics/claude-code/issues/13354",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "使用者提議讓對話在撞到 session 用量上限時能夠接續，而不是整段中斷重來，issue 今天留言數來到 83、221 個反應。常把長任務跑到撞上用量上限的人，可留意這項訴求的後續進度。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "User feedback: Recurring errors documented over months of daily Claude Code use",
+      "url": "https://github.com/anthropics/claude-code/issues/69044",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "一名自稱每天使用 Claude Code 的使用者，整理了自己數個月來系統性記錄的重複錯誤與失敗模式，整份文件以個人回饋形式提出，issue 今天留言數來到 216。想知道重度日常使用者實際踩過哪些長期坑的人，可找原文看完整記錄。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Claude Account Disabled After Payment for Claude Code Max 5x Plan",
+      "url": "https://github.com/anthropics/claude-code/issues/5088",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "使用者回報付費升級 Claude Code Max 5x 方案後帳號反而被停用，issue 今天留言數來到 192、70 個反應。剛付費升級方案、擔心帳號狀態的人，可留意這項訴求的後續進度。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        },
+        {
+          "id": "pricing-incidents",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "source": "Hacker News",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "作者提問為何 Anthropic 不乾脆推出一套讓產品經理、工程經理與工程師協作用的「軟體工廠」訂閱服務，而不是任各家企業自己拼湊票證轉程式碼系統，今天在 Hacker News 拿到 27 分、2 個來源討論。想知道 Claude Code 企業化走向的人，可留意討論串裡的回應。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Workspace MCP at General Availability: Deploying and Configuring It With Claude Code",
+      "url": "https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl",
+      "source": "dev.to / #claudecode",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "作者整理 Workspace MCP 正式發布（GA）後的部署細節：每個 Workspace MCP client 都必須標記為 AI agent，且部署流程由 OAuth 主導——一個 console client、每台機器一組密鑰、每位使用者九次同意。用 Claude Code 串接 Google Workspace MCP 的人，可找原文看完整部署步驟。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-integrations",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "aiskillstore/marketplace",
+      "url": "https://github.com/aiskillstore/marketplace",
+      "source": "GitHub Search",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "一個經安全稽核的 skills 市集，涵蓋 Claude、Codex 與 Claude Code，主打一鍵安裝、品質已驗證，今天以 513 星進入本庫視野。想找現成、已過安全稽核的 skill 的人，可以留意這個市集。",
+      "focusTags": []
+    },
+    {
+      "title": "allswebtech/hoprig",
+      "url": "https://github.com/allswebtech/hoprig",
+      "source": "GitHub Search",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "一個幫 Claude Code／OpenCode 設定運算環境的工具，把每個 session 整合到同一個儀表板（含手機版），並能在撞到用量上限時把工作移到另一家供應商，今天以 503 星進入本庫視野。常撞用量上限、想要備援供應商的人，可以留意這個工具——恰好呼應上面「撞上限能否接續」那則訴求的另一種解法。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-cost",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "mutonby/openshorts-plugin",
+      "url": "https://github.com/mutonby/openshorts-plugin",
+      "source": "GitHub Search",
+      "time": "12/12",
+      "sentiment": "",
+      "body": "一個 Claude 用的 OpenShorts 外掛，能把長影片轉成帶字幕的直式短片，並透過託管的 OpenShorts MCP 伺服器發布到 TikTok、Reels 與 Shorts，今天以 142 星進入本庫視野。想把內容自動轉成短影音發布的人，可以留意這個外掛。",
+      "focusTags": []
+    }
+  ],
+  "billing": [
+    {
+      "title": "$200 Claude 方案月用 API 量「六千到一萬二美元」？——TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2paRE9YQVJvNDlVc2tnMmVXanJlaTltblRGRWVzeUFURXV4YUZ2NS1nVVBMbENaOExJcTZ6UTR5cmw0TVZ1YkctRUl2VXlVcU4wS0xkbjVNQWU2ZTZxYnNQWTZVZmJGSVJaZWZ3UXFsNURQZnB1S0NfTk1QRDJ1cDViUVUxbzhldjNINVFPc2xmQ3MxUjlPRlBRMWVsM01ZcGlobDZNcC1XRTlGVDFqUjg5NzFWTjJRVlZvWEZCenhxS1hLZTRpbEU5THo?oc=5",
+      "source": "Google News / TIKR.com",
+      "time": "12/12 18:06",
+      "sentiment": "",
+      "body": "TIKR.com 今天報導，一名播客來賓估算 200 美元的 Claude 方案用戶，平均每月消耗六千到一萬兩千美元的 API 用量，並以此推論 Anthropic 這類訂閱方案的獲利結構，報導僅標題層級，推算方法與數據來源未附。訂 $200 方案、想知道自己用量算不算「划算」的人，可找原文看完整推算依據。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "anthropic-business-risks",
+          "pageType": "topic"
+        }
+      ]
+    }
+  ],
+  "focus": [
+    {
+      "tag": "[重大事件]",
+      "text": "OpenAI 今天發布新一代旗艦模型 GPT‑6.3 Astra，主打 agentic coding 與長時間執行任務，並已同步上線 GitHub Copilot；獨立觀察者 Simon Willison 引述 OpenAI 自家公布的 Terminal-Bench 4.1 跑分，稱 GPT‑6.3 Astra 分數高於 Claude Fable 5.2 與 Gemini 4 Neon，且只要十分之一成本，OrcaRouter 同日另外整理它與 Claude Opus 5.5 的定價對照。同時用 Claude 與 GPT 系列做編碼任務、在意跑分與帳單怎麼權衡的人，這是今天最直接影響選型判斷的一則消息——跑分與定價數字均為業者/第三方自報，尚無獨立覆核。",
+      "ref_urls": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "https://openai.com/index/introducing-gpt-6-3-astra",
+        "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pc2tqdTVUMEc3ZGtwekJOVF9VSmV2LUtuQ1l0WTQzV1VWejdVTGpnZVNDdUdHM0l5VzBIRVNzd21yaEhXQnBXNTNnOXBxTHhUeFRFX1NHTzQycHFCd0ZsQTVCWUtnWF9B?oc=5"
+      ],
+      "ref_names": [
+        "Simon Willison",
+        "OpenAI 官方",
+        "GitHub Copilot Changelog",
+        "OrcaRouter"
+      ]
+    },
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 12-11）昨天官方文件索引新增 4 頁 Bash sandboxing 說明，今天 `claude-code` v2.1.346 正式把其中一項設定做成功能：新增 `sandbox.allowNewRepositories`（macOS），開啟後沙盒化指令才能在專案裡 clone 或新建 git repository；同版也為 `claude plugin uninstall` 加了一則警告提示。管企業沙盒政策、在意沙盒化指令能碰到哪些 git 操作的人，可以去看這個新設定。",
+      "ref_urls": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+      ],
+      "ref_names": [
+        "官方 Release"
+      ]
+    }
+  ],
+  "topicRadar": [],
+  "sourceStatus": [
+    {
+      "name": "Anthropic Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "dev.to",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Anthropic Blog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google News",
+      "ok": true,
+      "count": 28
+    },
+    {
+      "name": "Claude API Release Notes",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Official Skills",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Issues",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "HN Repo Bridge",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Topic Watch",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Blogroll",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "Official Docs",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Hacker News",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "Build Flags",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "GitHub",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "Reddit",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "preview": "Claude Code 實驗功能追蹤：2.1.346 的旗標清單原始資料連續第二版異常（多筆名稱黏連、且黏連片段含表內已存在的舊旗標名如 MCP_SERVE_TOOL_OUTPUT、MCP_SERVE_TUNNEL_BINARY_FRAMES），本輪仍不列入追蹤表。上一筆可信動態仍是 2026-12-06：2.1.33",
+  "sedimentedToday": [
+    {
+      "id": "claude-code-known-issues",
+      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code-releases",
+      "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-ship",
+      "name": "Claude Ship",
+      "pageType": "entity"
+    },
+    {
+      "id": "daniela-amodei",
+      "name": "Daniela Amodei",
+      "pageType": "entity"
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "pageType": "entity"
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "pageType": "entity"
+    },
+    {
+      "id": "mythos",
+      "name": "Claude Mythos",
+      "pageType": "entity"
+    },
+    {
+      "id": "opus-5",
+      "name": "Claude Opus 5",
+      "pageType": "entity"
+    },
+    {
+      "id": "pricing-incidents",
+      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
+      "pageType": "entity"
+    },
+    {
+      "id": "pricing",
+      "name": "Anthropic 訂閱方案與計費政策",
+      "pageType": "entity"
+    },
+    {
+      "id": "ai-agent-safety-prompt-injection",
+      "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-business-risks",
+      "name": "Anthropic 風險與商業模式：哪裡會出事、怎麼賺錢",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-government-policy",
+      "name": "Anthropic 政府與軍事政策",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-ipo",
+      "name": "Anthropic 上市與財報",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-partnerships-compute",
+      "name": "Anthropic 合作與算力：跟誰簽、算力從哪來",
+      "pageType": "topic"
+    },
+    {
+      "id": "claude-code-experimental",
+      "name": "Claude Code 實驗功能追蹤",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-cost",
+      "name": "社群做法：token、成本與模型路由",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-integrations",
+      "name": "社群做法：MCP、plugin 與外部工具整合",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-tech-discussions",
+      "name": "社群技術討論趨勢",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-tech-patterns",
+      "name": "Claude Code 社群工作流模式",
+      "pageType": "topic"
+    },
+    {
+      "id": "competitor-landscape",
+      "name": "AI 編碼工具競品動態",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals-customers",
+      "name": "定價、通路與客戶這則怎麼判",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals-ipo",
+      "name": "IPO 與財務揭露這則怎麼判",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals",
+      "name": "投資訊號判讀",
+      "pageType": "topic"
+    },
+    {
+      "id": "rsi-company-disclosures",
+      "name": "Anthropic 的遞歸自我改進自我揭露與量測",
+      "pageType": "topic"
+    },
+    {
+      "id": "rsi-warnings-reactions",
+      "name": "AI 自我改進的示警與各方反應",
+      "pageType": "topic"
+    },
+    {
+      "id": "skill-interest-watch",
+      "name": "社群工具規模榜",
+      "pageType": "topic"
+    }
+  ],
+  "reader": {
+    "date": "2026-12-12",
+    "summary": "",
+    "noNews": false,
+    "sections": [
+      {
+        "label": "🛠️ 功能",
+        "key": "features",
+        "items": [
+          {
+            "page": "topics/claude-code-experimental",
+            "name": "Claude Code 實驗功能追蹤",
+            "label": "最新動態",
+            "date": "",
+            "body": "2.1.346 的旗標清單原始資料連續第二版異常（多筆名稱黏連、且黏連片段含表內已存在的舊旗標名如 `MCP_SERVE_TOOL_OUTPUT`、`MCP_SERVE_TUNNEL_BINARY_FRAMES`），本輪仍不列入追蹤表。上一筆可信動態仍是 2026-12-06：2.1.337 新增 11 個第一階候選旗標、消失 3 個 artifact 預覽旗標。"
+          },
+          {
+            "page": "entities/claude-code-known-issues",
+            "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **💰 計費與配額**：付款後帳號反遭停用（#5088）增至 192 則留言、70 個讚；session 額度上限自動續行功能請求（#13354）增至 83 則留言、221 個讚。\n- **🧠 行為與品質**：長期每日使用者整理反覆錯誤模式（#69044）留言數增至 216 則（原 52 則）；跨模型重複修辭套路（#77136）增至 143 則留言、586 個反應；終端機閃爍（#1913）增至 188 則留言、322 個讚。\n- **🔌 平台相容性**：`/tmp/claude-*-cwd` 暫存檔未清理（#8856）增至 114 則留言；Windows 11 Pro 缺少 HCS vfpext 服務（#74649）增至 88 則留言。"
+          },
+          {
+            "page": "entities/claude-code-releases",
+            "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **v2.1.346**：新增 macOS 設定 `sandbox.allowNewRepositories`，開啟後沙盒化指令可在專案裡 clone 或新建 git repository；`claude plugin uninstall` 新增一則警告提示。"
+          },
+          {
+            "page": "entities/claude-ship",
+            "name": "Claude Ship",
+            "label": "最新動態",
+            "date": "",
+            "body": "官方文件索引新增 [`/eval-builder` 測試與調校 code review](https://code.claude.com/docs/en/eval-builder.md) 一頁（僅標題可用，具體操作與涵蓋範圍未載）；另 12-12 重讀三份官方文件：合併仍由你的分支規則決定，Claude Approvals 檢查設為 GitHub required check 才會擋合併，`seats: 0` 或自動合併設定會讓變更無人審就合併。"
+          }
+        ]
+      },
+      {
+        "label": "🤖 模型",
+        "key": "models",
+        "items": [
+          {
+            "page": "topics/model-comparison",
+            "name": "Claude 模型選型對照",
+            "label": "Sonnet 4.6 已於 2026-12-08 移出聊天與 Cowork 的模型選單",
+            "date": "",
+            "body": "（ 查證）\n官方 changelog 2026-11-24 預告：12-08 起 Free／Pro／Max／Ultra 方案的 chat 與 Claude Cowork 選單不再列 Sonnet 4.6，「Nothing is deleted」；部分既有對話、任務、排程任務不會自動切換，需自行改選 Sonnet 5.5。Claude Code、Team／Enterprise、API 不受影響；API 仍為 Active，最早 2027-02-17 才退役（[changelog](https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector)、[模型棄用頁](https://platform.claude.com/docs/en/about-claude/model-deprecations.md)）。"
+          },
+          {
+            "page": "entities/mythos",
+            "name": "Claude Mythos",
+            "label": "今日動態",
+            "date": "",
+            "body": "Wccftech 標題稱可解釋性工具將 Mythos 遭使用者編輯記憶後的內部狀態譯為「WTF」「被情緒勒索」等語；僅標題可讀、互動 0。"
+          },
+          {
+            "page": "entities/opus-5",
+            "name": "Claude Opus 5",
+            "label": "今日動態",
+            "date": "",
+            "body": "GitHub #77136（跨版本重複修辭套路）留言增至 143 則、反應增至 586 個；自 11-02 重開後持續累積，官方仍無新回應。"
+          },
+          {
+            "page": "topics/model-task-leaderboard",
+            "name": "任務 × 跨家模型領先者週快照",
+            "label": "本週快照重點",
+            "date": "",
+            "body": "做網頁的榜首換人：GPT-6.3 Astra 上榜居首，Claude Opus 5.5 與 Fable 5.2 退到第二、三名；影片榜首位也換成 Agnes Video 3.0 Preview。其餘 10 榜前三名大致不變。上次快照是 11-29，中間隔兩週。"
+          }
+        ]
+      },
+      {
+        "label": "💼 商業",
+        "key": "commercial",
+        "items": [
+          {
+            "page": "topics/anthropic-ipo",
+            "name": "Anthropic 上市與財報",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **指數納入**：Yahoo Finance 稱 12-21 納入 Nasdaq-100 屬指數重新平衡一環，CoreWeave 同批被剔除；權重與生效細節未見報導"
+          },
+          {
+            "page": "topics/competitor-landscape",
+            "name": "AI 編碼工具競品動態",
+            "label": "本週衝擊",
+            "date": "",
+            "body": "- 🔴 **OpenAI 發布新旗艦 GPT-6.3 Astra，官方稱 Terminal-Bench 4.1 贏過 Claude Fable 5.2 與 Gemini 4 Neon、只十分之一成本，同步 GA 上線 GitHub Copilot**（Simon Willison 轉述 OpenAI 官方；GitHub Copilot Changelog）——用 Fable 5.2 跑編碼任務、在意跑分與帳單的人直接受影響，但分數與成本比例均為業者自報，Simon Willison 僅轉述未獨立覆核。\n- 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。\n- 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查，見 [[topics/market-signals-customers]]）。\n- 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化；12-06 新增 OpenAI 與 Anthropic 聯合加密聲明（廠商自宣）；12-07 新增 Meta 澳洲社群媒體禁令週年合規報告（分析文）、Alibaba Qwen4 會計任務成本宣稱（單一來源分析文）、Google 新模型重返對手敘事（分析文，非新增事實），三者均非對手雷達等級變化；12-08 新增 GitHub Copilot Fusion 跟進報導（非新事實）、OpenAI 客戶案例 Millennium（廠商自宣）、Meta WhatsApp 詐騙警示／性勒索防治宣導／Close Friends Only 新集（三則皆非編碼工具），均非對手雷達等級變化；12-09 新增 OpenAI 漏洞應變部落格、WSJ 中國低價模型分析文、Amazon Ergo 1.0 第三方基準對照細節更新，三者均非對手雷達等級變化；12-10 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot 圖片生成功能轉正式版（GA），並新增 Proton 開源編碼代理 Lumo Code（⚪ 級新進入者，列入「未列入上表」清單）；12-10/12-11 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot CLI／VS Code／SDK 開放選用程式化工具呼叫公開預覽、OpenAI 列為官方案例研究 Mozilla 用 GPT-6 Cyber 抓 146 個 Firefox 漏洞，另新增 GitHub Copilot issue 狀態與看板預覽改進、issue artifacts 轉 GA（均非對手雷達等級變化）、BigGo Finance 跟進報導 Proton Lumo Code（非新事實）、Google DeepMind 電網壅塞 ML 模型發布（非編碼工具）；12-12 新增 GitHub Copilot usage reporting 兩項計數修正（非對手雷達等級變化），詳見 [[topics/competitor-landscape#時序]]。"
+          },
+          {
+            "page": "topics/anthropic-partnerships-compute",
+            "name": "Anthropic 合作與算力：跟誰簽、算力從哪來",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **戰略合作**：Fortune 報導 Anthropic 共同創辦人 Daniela Amodei 一方面取得 Nvidia 100 億美元投資，一方面仍與 Jensen Huang 在晶片賣不賣中國一事上持續角力，僅標題可用"
+          },
+          {
+            "page": "topics/anthropic-business-risks",
+            "name": "Anthropic 風險與商業模式：哪裡會出事、怎麼賺錢",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **商業模式**：播客來賓估算 $200 方案用戶月耗 API 用量達 $6,000–$12,000（約 30–60 倍），用以推論 Anthropic 獲利結構；推算方法與數據來源未附，僅標題可用（TIKR.com）"
+          },
+          {
+            "page": "entities/pricing-incidents",
+            "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **Max 5x 續訂扣款後遭停用（Issue #5088）留言數增至 192、👍 70，延燒逾 3 個月官方仍無回應**"
+          }
+        ]
+      },
+      {
+        "label": "🏛️ 安全政策",
+        "key": "safetyPolicy",
+        "items": [
+          {
+            "page": "topics/anthropic-government-policy",
+            "name": "Anthropic 政府與軍事政策",
+            "label": "TRACE Act 12-09 正式提案：下載或上傳「受管制模型」前要先登記",
+            "date": "",
+            "body": "12-09 眾議員 Gottheimer（民主黨）與 Moolenaar（共和黨）提出 TRACE Act（媒體稱 H.R. 11301，已交委員會、未表決）：平台要在使用者下載或上傳受關注外國實體（含中國）開發的模型前收登記資料，不是所有開放權重模型。HN 1500 分的部落格說「Amodei 推動」屬推論，Anthropic 本身的公開表態查無；已列入現況表第 7 列。\n\n詳見 [[topics/anthropic-government-policy#攻防紀錄]]。"
+          },
+          {
+            "page": "topics/ai-agent-safety",
+            "name": "AI Agent 安全與可靠性",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **GitLab 隱藏提示注入事件第三家媒體跟進**：The Register 12-12 同日報導 GitLab 19.2 自架版本內建隱藏 prompt injection 指令一事（12-11 已由 GBHackers、dev.ua 記錄），僅補第三來源與信度評估、無新數字或新狀態，見 [[topics/ai-agent-safety-prompt-injection]]。\n- **科學家點名加密研究禁令**：Scientific American 報導有科學家出面點名 Anthropic 與 OpenAI，認為禁止用 AI 破解加密演算法長期風險更高，呼應 12-09 禁令，見 [[topics/ai-agent-safety-cyber]]。"
+          },
+          {
+            "page": "topics/rsi-warnings-reactions",
+            "name": "AI 自我改進的示警與各方反應",
+            "label": "TechCrunch：多名 OpenAI、Anthropic 離職安全員工轉向國會議員遊說",
+            "date": "",
+            "body": "離職示警首次從公開受訪升級為直接遊說國會議員約束前東家；僅標題可用，具體訴求未附。\n\n詳見 [[topics/rsi-warnings-reactions#技術彙整]]。"
+          },
+          {
+            "page": "topics/rsi-company-disclosures",
+            "name": "Anthropic 的遞歸自我改進自我揭露與量測",
+            "label": "The Decoder：Anthropic 新論文多數情境模擬 2029 年前現 AI「智慧爆炸」（僅標題可用）",
+            "date": "",
+            "body": "單一來源、僅標題，論文名稱與方法論未見報導；官方 Risk Report 更新與 Gaberil 事件仍是本頁最強證據，見技術彙整。\n\n詳見 [[topics/rsi-company-disclosures#技術彙整]]。"
+          },
+          {
+            "page": "topics/ai-agent-safety-prompt-injection",
+            "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
+            "label": "GitLab 自家隱藏指令被誤認為提示注入",
+            "date": "",
+            "body": "GitLab 19.2 自架版本內建隱藏指令，一個 AI agent 原本當成提示注入示警，後來才發現是平台自己內建的；12-11 由 GBHackers、dev.ua 首報，12-12 The Register 第三家跟進，僅補信度佐證、無新數字或新狀態，均僅標題可用，詳見技術彙整。"
+          }
+        ]
+      },
+      {
+        "label": "🌐 社群",
+        "key": "community",
+        "items": [
+          {
+            "page": "topics/community-tech-discussions",
+            "name": "社群技術討論趨勢",
+            "label": "Ask HN 追問 Anthropic 為何不直接推出「軟體工廠」訂閱",
+            "date": "",
+            "body": "作者提問為何不乾脆做一套讓 PM、工程經理與工程師協作的票證轉程式碼訂閱服務；HN 27 分、2 個來源討論。"
+          },
+          {
+            "page": "topics/community-tech-tools",
+            "name": "社群工具目錄",
+            "label": "目錄新增 17 個工具、46 列舊條目加註「首見後未見後續」",
+            "date": "",
+            "body": "涵蓋 12-06～12-11 的 GitHub 新品與 Show HN，多為單一來源或僅星數，沒有使用回報，各症狀列首選都沒動。四款雲端多 agent 工作區同日冒出（12-09），OpenAI 的 mcpfs 與 context-mode 同思路，另有一份 grep 不輸索引工具的單人 benchmark，已寫進推薦細節。"
+          },
+          {
+            "page": "topics/community-large-codebase-workflow",
+            "name": "大型 Codebase 規模化開發：社群工作流主線",
+            "label": "並行規模與除錯分工兩條線各添新例，答案沒變；Context、索引記憶本週沒有新實作",
+            "date": "",
+            "body": "協調層又多三個實作：intent、localix-code 屬「統一容器」，Fleetlayer 把多訂閱帳號、多機器的 agent 串成互相可見，三者都只有星數或單日討論，沒有使用回饋。除錯分工添兩例同向做法：把規格交給沒看過討論的 fresh agent 覆核（Elephant-Goldfish），以及「回報完成但分支零 commit」的事故記錄，都是單一來源。"
+          },
+          {
+            "page": "topics/community-pattern-trends",
+            "name": "社群趨勢觀察（週更）",
+            "label": "最新趨勢觀察",
+            "date": "",
+            "body": "- **把關往兩頭延伸**：Venndetta（11/28，HN 58）讓第二個獨立 agent 比對原始資料才放行內容，Elephant-Goldfish（12/11）用沒看過討論的 fresh agent 驗規格是否完整；兩者都是單一來源。\n- **協調與強制各添新做法**：Fleetlayer（11/28）把多訂閱帳號、多機器的 agent 串成彼此可見；一則 dev.to 事故（11/28）把筆記提醒升級成 PreToolUse hook。\n- **成本控制多一招**：cache-tax（12/08）替 prompt cache 保溫並預估冷啟動成本。手機遠端、跨 session 記憶本週只有同類再多一個工具，不另列。"
+          },
+          {
+            "page": "topics/community-cost",
+            "name": "社群做法：token、成本與模型路由",
+            "label": "Agent 預算控制添撞限換供應商工具：hoprig",
+            "date": "",
+            "body": "allswebtech/hoprig 幫 Claude Code／OpenCode 設定運算環境、統一儀表板，撞到用量上限時自動換到另一家供應商接續執行，503 星。"
+          },
+          {
+            "page": "topics/community-integrations",
+            "name": "社群做法：MCP、plugin 與外部工具整合",
+            "label": "Plugin / MCP 整合新增 Workspace MCP 部署筆記",
+            "date": "",
+            "body": "- dev.to 作者整理 Workspace MCP 正式發布（GA）後的部署細節：client 須標記為 AI agent，OAuth 主導流程，含每台機器一組密鑰、每人九次同意。\n**子頁更新**：[[topics/community-creative-tools]] 新增 xikhar/papercraft（手工拼貼紙藝風格 agent skill，近 4 天漲 776 星），詳見該頁。\n**子頁更新**：[[topics/community-creative-tools]] 新增 danjdewhurst/story-skills（故事寫作 Agent Skills，打包成 Codex 與 Claude Code plugin），詳見該頁。\n**子頁更新**：[[topics/community-creative-tools]] 新增 Orkas-VideoStudio（讓 Claude Code／Codex／Cursor 直接剪輯素材、配音、輸出成品 MP4，Claude Motion 開源替代品），詳見該頁。\n**子頁更新**：[[topics/community-creative-tools]] 新增 cutaway（照片轉 3D 爆炸視圖配樂影片）與 take-one（一句話生成上線影片，附審片室重拍），詳見該頁。\n**子頁更新**：[[topics/community-creative-tools]] 新增 gflow-cli（MCP server／CLI 接 Google Flow 出 Veo 3.1 影片與 Nano Banana 圖片），詳見該頁。\n**子頁更新**：[[topics/community-creative-tools]] 新增兩款 3D／遊戲向 agent skill（可玩瀏覽器動作遊戲、8 個 three.js 動畫技能），詳見該頁。\n**Plugin / MCP 整合新增手機操控 MCP 伺服器**\n- **phonedriver**：MCP 伺服器＋CLI 讓 agent 讀手機畫面文字並操控 Android／iPhone。"
+          }
+        ]
+      },
+      {
+        "label": "👤 人物",
+        "key": "people",
+        "items": [
+          {
+            "page": "entities/dario-amodei",
+            "name": "Dario Amodei",
+            "label": "今日動態",
+            "date": "",
+            "body": "CBS News 報導 Amodei 受訪稱：不認為該訓練 Claude 剝奪人類自主性或替人類做決定，延續 11 月自主權論辯（僅標題可用）。"
+          },
+          {
+            "page": "entities/daniela-amodei",
+            "name": "Daniela Amodei",
+            "label": "今日動態",
+            "date": "",
+            "body": "Fortune：Daniela Amodei 主導接受 Nvidia 100 億美元投資，同時持續與黃仁勳在晶片賣中國議題上角力（僅標題可用）。"
+          },
+          {
+            "page": "entities/jensen-huang",
+            "name": "Jensen Huang",
+            "label": "今日動態",
+            "date": "",
+            "body": "Fortune：黃仁勳與 Anthropic 共同創辦人 [[entities/daniela-amodei|Daniela Amodei]] 持續在晶片賣中國議題上角力，即便 Nvidia 已投資 Anthropic 100 億美元（僅標題可用）。"
+          }
+        ]
+      }
+    ],
+    "itemCount": 27
+  },
+  "readerTopStories": []
+}

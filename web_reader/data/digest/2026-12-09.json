@@ -526,11 +526,6 @@
       "id": "community-multi-agent",
       "name": "社群做法：多 agent 怎麼分工與協調",
       "pageType": "topic"
-    },
-    {
-      "id": "community-tech-patterns",
-      "name": "Claude Code 社群工作流模式",
-      "pageType": "topic"
     }
   ],
   "reader": {

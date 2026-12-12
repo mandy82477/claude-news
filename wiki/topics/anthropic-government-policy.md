@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing（出口管制已結案；八條政府線在動，其中三條已經改到讀者手上的 Claude）"
 domain: "🏛️ 政策/安全"
 last_updated: "2026-12-12"
-last_news_update: "2026-12-11"
+last_news_update: "2026-12-12"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['topics/anthropic-government-policy-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
-inbound_links: 177
-attribution_count: 229
-attribution_last: "2026-12-11"
+days_since_news_subtree: 0
+inbound_links: 179
+attribution_count: 230
+attribution_last: "2026-12-12"
 top_source: "google-news"
 pending_count: 18
 pending_overdue: 0

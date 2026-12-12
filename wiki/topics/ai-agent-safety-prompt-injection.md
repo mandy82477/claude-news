@@ -3,17 +3,17 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-11"
-last_news_update: "2026-12-11"
+last_updated: "2026-12-12"
+last_news_update: "2026-12-12"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 12
-attribution_count: 31
-attribution_last: "2026-12-11"
+attribution_count: 32
+attribution_last: "2026-12-12"
 top_source: "topic-watch"
 pending_count: 14
 pending_overdue: 0

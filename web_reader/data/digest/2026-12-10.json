@@ -526,18 +526,8 @@
       "pageType": "topic"
     },
     {
-      "id": "anthropic-business-risks",
-      "name": "Anthropic 風險與商業模式：哪裡會出事、怎麼賺錢",
-      "pageType": "topic"
-    },
-    {
       "id": "anthropic-business",
       "name": "Anthropic 商業健康度",
-      "pageType": "topic"
-    },
-    {
-      "id": "claude-code-experimental",
-      "name": "Claude Code 實驗功能追蹤",
       "pageType": "topic"
     },
     {

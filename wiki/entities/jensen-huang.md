@@ -4,24 +4,24 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-10-04"
-last_news_update: "2026-10-04"
+last_updated: "2026-12-12"
+last_news_update: "2026-12-12"
 status_main: "active"
-days_since_news: 69
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 69
-inbound_links: 7
-attribution_count: 7
-attribution_last: "2026-10-04"
+days_since_news_subtree: 0
+inbound_links: 10
+attribution_count: 8
+attribution_last: "2026-12-12"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "休眠"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Jensen Huang

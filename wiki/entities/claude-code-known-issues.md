@@ -5,16 +5,16 @@ type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
 last_updated: "2026-12-12"
-last_news_update: "2026-12-11"
+last_news_update: "2026-12-12"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 32
-attribution_count: 169
-attribution_last: "2026-12-11"
+attribution_count: 176
+attribution_last: "2026-12-12"
 top_source: "github-issues"
 pending_count: 19
 pending_overdue: 0
