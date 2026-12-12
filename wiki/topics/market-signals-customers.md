@@ -31,21 +31,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-08-26
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-12
+**最後新聞更新：** 2026-12-12
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：定價改版、企業採用等 16 條線 25 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-08）
+> **最新判讀**（2026-12-12）
+> - **OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 贏過 Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot**：基準為 OpenAI 自報，未見第三方獨立複現。
+>
+> 前一輪（2026-12-08）：
 > - **Intuit／Anthropic：QuickBooks 記帳功能以外掛形式整合進 Claude**：四家財經媒體同日跟進，本頁首次收錄 Intuit（NASDAQ: INTU），合約金額與開放方案未見報導。
 > - **TechRepublic：Claude 使用額度（usage credits）改 12 個月後過期**：報導僅標題層級，適用方案與是否回溯既有額度未附。
 > - **Bloomberg：Tecan 因與 Anthropic 合作成為 AI 藥物研發熱門選股**：Tecan 在瑞士 SIX 交易所上市，非美股標的，不列入本頁標的表。
->
-> 前一輪（2026-12-04）：
-> - **FF News：Capital Group 推出 AI 連接器，讓理財顧問用 Claude 存取公司資料**：資產管理業新垂直首次曝光，技術細節與導入規模均未見報導。
-> - **BigGo Finance：日本 NEC 將用 Claude Code 全面改造系統，目標砍工作量 70%**：本線至今最高的量化效率宣稱，計算基準未見報導。
 
 ---
 
@@ -61,6 +60,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 近期判讀
+
+### 💰 GPT-6.3 Astra 發布：OpenAI 自報 Terminal-Bench 4.1 贏過 Fable 5.2 與 Gemini 4 Neon，成本僅十分之一，同步 GA 上線 GitHub Copilot（2026-12-12）
+
+**一眼**：📉 負面（數字型，動到競品成本效益基準，首次出現具體十倍價差宣稱）｜誰有感：Microsoft（NASDAQ: MSFT，GitHub Copilot GA 上線，已列標的）、Alphabet（NASDAQ: GOOGL，Gemini 4 Neon 同列對照）｜硬度：官方一手＋跨媒體（OpenAI／GitHub 官方部落格發布，OrcaRouter 另文比價，Simon Willison 獨立引述彙整；基準為 OpenAI 自報，未見第三方獨立複現）｜線：競品定價對標 ▸ 第 3 則
+
+**為什麼這樣判**：新資訊是 OpenAI 發布新旗艦模型 GPT-6.3 Astra，自報 Terminal-Bench 4.1 分數高於 Gemini 4 Neon 與 Claude Fable 5.2、且只要 Fable 十分之一的單任務成本，同日已同步 GA 上線 GitHub Copilot（GitHub 官方部落格證實）；此前 11-19（第 2 則）記錄的是前代 Astra 6.2 與 Fable 5.2 對標、12 項任務輸 7 項，本則首次出現「贏過」而非「輸多贏少」的宣稱，且首次附上具體十倍價差數字。判負面是因為若十分之一成本的宣稱屬實，直接壓縮 Claude Fable 系列在同價格帶的定價空間，且已經是可購買的 GA 產品、不是測試版；但 Terminal-Bench 4.1 分數為 OpenAI 自家公布，測試方法論、題目選取與第三方獨立複現均未見報導，OrcaRouter 的比價是否採用官方牌價或促銷價也未載。事實見 [[topics/competitor-landscape]]。
+
+**下一個催化劑**：社群或第三方評測站（如 Artificial Analysis）是否獨立複現 Terminal-Bench 4.1 分數與成本比較；Anthropic 是否調整 Fable 系列定價或推出對應回應。
+
+**你的選項**：(a) 什麼都不做，分數與成本比較均為 OpenAI 自報，獨立複現前不必當作定論；(b) 正在評估模型選型的開發者，留意第三方是否用同一測試集複現，再決定是否切換。
+
+**一課｜複習：自家基準測試先打折看**
+- 這一則跟 10-29 Copilot Fusion 那則不一樣在哪：那次是「以一半成本打敗」，這次是「十分之一成本＋分數更高」，宣稱幅度更大，且已是 GA 產品而非測試階段，但測試方法論一樣由發布方自己選。
+- 下次怎麼認：看到「十分之一成本」「打平還更便宜」這類放大版宣稱，先確認是不是已經 GA、能不能被第三方花錢驗證。
 
 ### 💰 Intuit／Anthropic 宣布擴大合作，QuickBooks 記帳功能以外掛形式整合進 Claude（2026-12-08）
 
@@ -615,6 +628,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 判讀日 | 線 | 當時判斷 | 催化劑（結算日） | 兩週後 | 對錯 |
 |---|---|---|---|---|---|
+| 2026-12-12 | 競品定價對標 | MSFT／GOOGL 📉（第 3 則） | 社群或第三方評測站是否獨立複現 Terminal-Bench 4.1 分數與成本比較；Anthropic 是否調整定價（12-26） | ⏳ | ⏳ |
 | 2026-12-08 | Intuit QuickBooks 整合 | INTU 〰（開線） | 整合開放的 Claude 方案範圍是否經官方進一步說明（12-22） | ⏳ | ⏳ |
 | 2026-12-08 | 使用額度到期規則 | ANT ⚖️（開線） | 官方是否說明適用方案範圍與是否回溯既有額度（12-22） | ⏳ | ⏳ |
 | 2026-12-08 | Tecan AI 藥物研發題材 | 本體不可買；Tecan 非美股標的 〰（開線） | 合作內容細節是否經官方或 Tecan 揭露（12-22） | ⏳ | ⏳ |
@@ -662,6 +676,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 追蹤中的里程碑
 
+- ❓ **待查證**（標 2026-12-12｜查 GPT-6.3、Terminal-Bench｜複 2026-12-26）｜**Terminal-Bench 4.1 分數與十分之一成本是否經第三方複現；Anthropic 是否調整定價**：OpenAI 自報 Astra 贏過 Fable 5.2，基準為自家公布。
 - ❓ **待查證**（標 2026-12-08｜查 Intuit、QuickBooks｜複 2026-12-22）｜**Intuit／Anthropic 整合開放的 Claude 方案範圍與時程是否經官方進一步說明**：TradingView、Yahoo Finance 等財經媒體同日轉述同一篇公告，方案範圍、合約金額與時程均未見報導。
 - ❓ **待查證**（標 2026-12-08｜查 usage credits、12 個月後過期｜複 2026-12-22）｜**Claude 使用額度改 12 個月到期適用的方案範圍、是否回溯既有額度是否經官方說明**：TechRepublic 報導僅標題層級，適用方案與回溯範圍均未附。
 - ❓ **待查證**（標 2026-12-08｜查 Tecan、藥物研發｜複 2026-12-22）｜**Tecan 與 Anthropic 的合作內容與是否有交易金額是否經官方揭露**：Bloomberg 報導僅標題層級，合作範疇未附。

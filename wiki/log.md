@@ -10476,6 +10476,7 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - **安全政策**：topics/rsi-warnings-reactions、topics/rsi-company-disclosures、topics/recursive-self-improvement（母頁路由表＋callout）、topics/anthropic-government-policy、topics/ai-agent-safety-prompt-injection
   - **模型**：entities/opus-5、entities/mythos
   - **社群**：wiki/topics/community-cost.md、wiki/topics/community-integrations.md、wiki/topics/community-tech-patterns.md、wiki/topics/community-tech-discussions.md
+  - **投資分析**：topics/market-signals-ipo、topics/market-signals-customers、topics/market-signals（母頁）
   - **feature-radar.md**：新增 1 條（Claude Code v2.1.346 macOS `sandbox.allowNewRepositories`）
 - 新增頁面：無
 - 摘要：今日最大訊號是 OpenAI 發布 GPT-6.3 Astra 並自報 Terminal-Bench 4.1 贏過 Claude Fable 5.2／Gemini 4 Neon、成本僅十分之一，收進 topics/competitor-landscape 對手雷達（衝擊度升 🔴）；Claude Code v2.1.346 新增 macOS 沙盒 git 權限設定延續昨日 Bash sandboxing 文件；其餘多為標題層級的人物／商業／安全政策跟進報導，無重大獨立事件。
@@ -10484,4 +10485,6 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：結案 H-6682cf（功能，桌面版三平台檢查更新流程已於 12-11 收進 entities/claude-code-features.md）；H-2166d7（The Register 合約悄悄修改）今日第二次判定證據仍不足，維持 open 留待後續日報，不 void、不改派
 - 主編判定（本機承接）：
   - [模型] GPT-6.3 Astra 在 Terminal-Bench 4.1 的跨家跑分（OpenAI 自報，Simon Willison 轉述）已收進 topics/competitor-landscape 對手雷達；topics/model-task-leaderboard 是週更頁、本輪不動，下次 /weekly 或 /wiki-weekly-review 評估是否補上這筆跨家數字
+- devpractice 沉澱：候選 11 筆（基準線 85423e0 → 2ac7286）；手冊寫入 0 則（今日無開發實務派工包，候選落帳留待每週沉澱）
+- market 判讀：2 則（Nasdaq-100 納入／CoreWeave 剔除 → topics/market-signals-ipo；GPT-6.3 Astra 跨家跑分對 Claude 定價空間的壓縮 → topics/market-signals-customers）
 - 📋 需使用者端設定：無

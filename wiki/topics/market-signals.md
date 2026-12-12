@@ -31,18 +31,18 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 **領域：** 💼 商業
 **開始日期：** 2026-09-05
 **最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-11
+**最後新聞更新：** 2026-12-12
 **蒐集邊界：** 本頁只讀本庫日報——也就是以 Anthropic 為中心的消息面（官方公告、企業合作、融資與定價、社群實測）。因此三件事會漏：與 Anthropic 無關的產業消息不在範圍；利空型消息（財測下修、客戶流失）的覆蓋明顯弱於利多；沒有籌碼面與技術面資料。消息本身也慢一天——本庫抓料到日報有約一天延遲，盤中即時反應追不上。
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-11）
-> - **Anthropic 官方更新 8 月風險報告，上修不對齊災難性風險評估為「低」**：官方稱上修理由非具體事件、而是整體能力進展，同篇更新 AI 研發自動化風險評估（見 [[topics/market-signals-legal]]）。
+> **最新判讀**（2026-12-12）
+> - **Yahoo Finance：Anthropic 納入 Nasdaq-100 同批剔除成分股首次點名為 CoreWeave**：12-21 生效，Nasdaq 官方納入權重仍未揭露（見 [[topics/market-signals-ipo]]）。
+> - **OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 贏過 Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot**：基準為 OpenAI 自報，未見第三方獨立複現（見 [[topics/market-signals-customers]]）。
 >
-> 前一輪（2026-12-10）：
-> - **Fedscoop：CFTC 擬繞過公開競標、經 Carahsoft 單一來源採購 Claude for Government**：天花板約 950 萬美元、起始撥款 15 萬美元，本線第二個採用同一模式的聯邦機關（見 [[topics/market-signals-legal]]）。
-> - **Nscale 傳因融資問題，在 Anthropic 450 億美元資料中心案啟動「managed ramp-down」**：三家財經媒體同日報導，均僅標題層級，縮減規模與時程未附（見 [[topics/market-signals-compute]]）。
+> 前一輪（2026-12-11）：
+> - **Anthropic 官方更新 8 月風險報告，上修不對齊災難性風險評估為「低」**：官方稱上修理由非具體事件、而是整體能力進展，同篇更新 AI 研發自動化風險評估（見 [[topics/market-signals-legal]]）。
 
 ---
 
@@ -62,17 +62,18 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 
 | 標的 | 跟 Anthropic 的關係 | 相關判讀（所在子頁見「近期判讀」表） | 現在方向 | 下一個催化劑 |
 |---|---|---|---|---|
-| Anthropic（NASDAQ: ANT） | 本體，2026-11-19 以每股 $83 定價掛牌 Nasdaq，11-20 官方確認結算完成、發行量增至 1,127,000,000 股（超額配售權全數行使） | IPO 進程線 ▸ 第 32～45 則；法律線 ▸ 著作權和解賠付 開線、加密研究使用限制 開線、安全與治理爭議 第 3 則；客戶線 ▸ 使用額度到期規則 開線 | ⚖️ 兩面，12-09 禁加密演算法研究（見細節）；12-08 使用額度改 12 個月到期；12-11 官方上修 misalignment 風險為「低」（見細節） | 12-21 納入生效當天量能是否可驗證放大；標普／穆迪／惠譽是否正式給出評等；NSA 或其他機關是否正式公布限制密碼學研究的政策；後續著作權和解賠付規模與時程是否揭露；風險上修是否引來機關或投資人正式回應 |
+| Anthropic（NASDAQ: ANT） | 本體，2026-11-19 以每股 $83 定價掛牌 Nasdaq，11-20 官方確認結算完成、發行量增至 1,127,000,000 股（超額配售權全數行使） | IPO 進程線 ▸ 第 32～46 則；法律線 ▸ 著作權和解賠付 開線、加密研究使用限制 開線、安全與治理爭議 第 3 則；客戶線 ▸ 使用額度到期規則 開線、競品定價對標 第 3 則 | ⚖️ 兩面，12-09 禁加密演算法研究（見細節）；12-08 使用額度改 12 個月到期；12-11 官方上修 misalignment 風險為「低」（見細節） | 12-21 納入生效當天量能是否可驗證放大；標普／穆迪／惠譽是否正式給出評等；NSA 或其他機關是否正式公布限制密碼學研究的政策；後續著作權和解賠付規模與時程是否揭露；風險上修是否引來機關或投資人正式回應 |
+| CoreWeave（NASDAQ: CRWV） | 被動剔除對象，Anthropic 納入 2026-12-21 生效的 Nasdaq-100 指數時同批被剔除，雙方無業務往來 | IPO 進程線 ▸ 第 46 則 | 📉 負面，12-21 起失去被動基金追蹤指數的資金流入 | 12-21 當日是否出現可驗證的被動賣壓量能；Nasdaq 官方是否公告納入權重 |
 | Intuit（NASDAQ: INTU） | 通路／生態夥伴，12-08 宣布擴大合作，QuickBooks 記帳功能以外掛形式整合進 Claude，合約金額未揭露 | 客戶線 ▸ Intuit QuickBooks 整合 開線 | 〰 未定，12-08 開線，整合內容與開放方案均未見報導 | 整合對哪些 Claude 方案開放是否經官方說明；是否有使用規模或營收貢獻數字揭露 |
 | Salesforce（NYSE: CRM） | 合作夥伴，「Claudeforce」深度整合進 CRM | 08-26 Claudeforce 一則 | 📈 正面，動到全年營收預測 | 下一份季報是否拆分 Claudeforce 貢獻 |
-| Alphabet（NASDAQ: GOOGL） | Anthropic 的投資人，IPO 後約與 Amazon 合計持股近 30%（Google 約 13.7%，媒體稱）；亦為 09-19 反壟斷合謀訴訟被告之一 | IPO 線、反壟斷訴訟、客戶集中度、Gemini 4 競品定價、雲端承諾、11-13 AI軍備競賽凍結訴訟、11-18 雲端夥伴持股揭露、11-19 Gemini 4 Neon 定價對標共十則被點到 | ⚖️ 兩面，11-18 持股比例揭露（Google 約 13.7%），部分來自低換股價可轉換票面 | 可轉換票面金額是否揭露；8,950 億美元總額與先前口徑關係是否釐清；Gemini 4 Neon 的定價與編碼能力宣稱是否經社群獨立複現 |
+| Alphabet（NASDAQ: GOOGL） | Anthropic 的投資人，IPO 後約與 Amazon 合計持股近 30%（Google 約 13.7%，媒體稱）；亦為 09-19 反壟斷合謀訴訟被告之一 | IPO 線、反壟斷訴訟、客戶集中度、Gemini 4 競品定價、雲端承諾、11-13 AI軍備競賽凍結訴訟、11-18 雲端夥伴持股揭露、11-19 起競品定價對標共十一則被點到 | ⚖️ 兩面，11-18 持股比例揭露（Google 約 13.7%），部分來自低換股價可轉換票面 | 可轉換票面金額是否揭露；8,950 億美元總額與先前口徑關係是否釐清；Gemini 4 Neon 的定價與編碼能力宣稱是否經社群獨立複現 |
 | Reddit（NYSE: RDDT） | 原告，對 Anthropic 提起資料爬取／授權訴訟，聯邦法官裁定大部分可續行 | 09-19 Reddit 資料訴訟一則 | ⚖️ 兩面 | 具體裁定理由與被駁回部分披露；雙方是否進入和解談判 |
 | Amazon（NASDAQ: AMZN） | 投資人，IPO 後約持股 14.7%，部分來自換股價僅 $2.09～5.05 的可轉換票面；非訴訟被告 | IPO 線與 09-30 客戶集中度、10-26 AWS 雲端承諾 1100 億、11-02 總額升至 8,950 億、11-18 持股揭露、11-19 帳面市值、12-02 Bedrock 計費共六則被點到 | ⚖️ 兩面，11-19 掛牌後原 180 億美元投資帳面市值衝上逾 2,000 億美元，但低換股價可轉換票面稀釋其他股東 | 可轉換票面金額是否披露；8,950 億美元總額與先前口徑關係是否釐清；AWS 是否公布 Bedrock session 計費費率 |
 | Nvidia（NASDAQ: NVDA） | 既有投資人＋硬體供應商，官方確認為 IPO 同步私募買方之一（11-20，個別金額未載）；10-30 另傳洽談為 Nscale 與 Anthropic 雲端協議提供信用支持；11-21 隨 AI 板塊賣壓股價同步重挫，持股佔市值極小 | 09-12 Nvidia 洽談投資 IPO 一則；10-30 Nscale 信用支持洽談一則；11-21 AI 板塊蒸發 4 兆美元一則 | ⚖️ 兩面，既有投資與信用支持方向未定，11-21 股價隨板塊賣壓同步重挫 | Nvidia 私募個別金額是否揭露；信用支持洽談對象、金額與條件是否披露；股價是否隨板塊止跌回穩 |
 | Novo Nordisk（NYSE: NVO） | 具名客戶，採用 Claude 加速藥物研發，合約範疇與費用未揭露 | 09-16 諾和諾德具名採用一則 | 〰 未定 | 合約範疇與費用披露；財報是否提及成本效益 |
 | JPMorgan Chase（NYSE: JPM） | 具名客戶，導入 Claude 並設 2,000 美元支出上限與額外安全管控 | 09-17 摩根大通導入一則 | 〰 未定 | 更多受監管金融機構是否跟進；上限適用範圍與席位數是否披露 |
 | Accenture（NYSE: ACN） | 09-19 獲選為 Anthropic 首位「內嵌評估者」，協助落實安全放緩提案，雙方各預期投入至少 10 億美元／五年、Anthropic 出資支應 Accenture 工作（官方稿，查證 2026-10-03） | 09-19 Accenture 內嵌評估者一則；10-16 員工支出上限一則 | ⚖️ 兩面，戰略合作持續但員工端支出轉嚴控 | 合約條款與付款時程披露；支出上限適用範圍與生效時間是否證實 |
-| Microsoft（NASDAQ: MSFT） | 算力採購方，Nscale 合約最大兩家客戶之一；內部用戶縮減三分之一（已查證 2026-10-07）；10-09 另曝 Azure 轉售帳務爭議，細節見下；10-29 GitHub Copilot Fusion 對標 Claude Code | 09-21 Nscale 算力合約規模一則；10-05 內部用量縮減一則；10-09 Marketplace 帳務爭議一則；10-29 Copilot Fusion 對標一則 | ⚖️ 兩面（算力採購方身分未定、內部用戶與轉售通路身分皆轉負面；Copilot Fusion 對標對 MSFT 自身財報不具重大性） | Anthropic／Microsoft 合約拆分金額披露；官方是否證實縮減金額口徑；Marketplace 轉售帳務責任歸屬是否釐清；Copilot Fusion 基準測試方法論是否公開 |
+| Microsoft（NASDAQ: MSFT） | 算力採購方，Nscale 合約最大兩家客戶之一；內部用戶縮減三分之一（已查證 2026-10-07）；10-09 另曝 Azure 轉售帳務爭議，細節見下；10-29 GitHub Copilot Fusion 對標 Claude Code | 09-21 Nscale 算力合約規模一則；10-05 內部用量縮減一則；10-09 Marketplace 帳務爭議一則；10-29 Copilot Fusion 對標一則；12-12 GPT-6.3 Astra 對標一則 | ⚖️ 兩面（算力採購方身分未定、內部用戶與轉售通路身分皆轉負面；競品對標對 MSFT 自身財報不具重大性） | Anthropic／Microsoft 合約拆分金額披露；官方是否證實縮減金額口徑；Marketplace 轉售帳務責任歸屬是否釐清；競品對標基準測試方法論是否公開 |
 | Meta（NASDAQ: META） | 具名企業，Claude Code 使用者約 6 萬降至約 3 萬，轉用自家 MetaCode，近 28 天仍花逾 1.05 億美元（已查證 2026-10-07） | 10-05 內部用量縮減一則 | 📉 負面 | Meta 或 Anthropic 官方是否回應並證實金額口徑 |
 | Akamai（NASDAQ: AKAM） | 供應商，簽 7 年 116 億美元運算合約供應 CPU 算力，並發行認股權證讓 Anthropic 可按每股 111.33 美元認購約 770 萬股 Akamai 普通股 | 09-25 Akamai 算力合約一則 | 📈 正面，動到未來多年期營收承諾 | 下一份財報／10-Q 是否揭露此合約認列時程或上修全年指引 |
 | Broadcom（NASDAQ: AVGO） | 華爾街銀行與 Blackstone 安排 630 億美元晶片融資案，金額較既有 600 億美元擴大，循環投資模式與 07-22 AMD、09-02 Nvidia-Lambda 同屬一類 | 10-01 開線、10-02 第 2 則、10-05 第 3 則、10-26 S-1 揭露 1610 億美元雲端承諾總額一則、10-27 第 4 則、11-02 總額升至 8,950 億美元一則 | ⚖️ 兩面，630 億美元融資持續推進，S-1/A 總承諾升至 8,950 億美元，認列關係未明 | 630 億美元融資定價發行；8,950 億美元 S-1/A 總承諾與既有融資案重疊關係是否釐清 |
@@ -89,17 +90,19 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 **曝險多大**：表上 Anthropic（ANT）今日起可直接交易，其餘每一檔都是間接曝險，分三型看。
 - 持股型（GOOGL、AMZN、NVDA、AMD）：持股金額相對自身市值很小，股價主要由本業決定；持股金額的報導見 [[topics/anthropic-ipo]]。
 - 供應商與通路型（AKAM、AVGO、BX、CRM、SCHW、WULF）：看合約金額何時認列進它們的財報。
-- 客戶與其他（MSFT、META、JPM、NVO、ACN、BCS、IBM、CSCO、INTU 是客戶／通路夥伴，RDDT 是訴訟原告，SNDK 只是被歸成同概念股）：多數沒有可量化的金額，只能當方向參考。
+- 客戶與其他（MSFT、META、JPM、NVO、ACN、BCS、IBM、CSCO、INTU 是客戶／通路夥伴，RDDT 是訴訟原告，SNDK 只是被歸成同概念股，CRWV 是指數同批被剔除的被動關聯股）：多數沒有可量化的金額，只能當方向參考。
 
 其他具名採用 Claude 的上市公司（ICON、Globant、Rubrik 等）的採用事實在 [[topics/enterprise-tool-tracker]]，目前都沒有帶金額的消息，本頁未判讀。
 
-**細節（ANT 列）**：11-19 官方公告定價每股 $83、980,000,000 股，較 11-10 的 $70～78 區間與 825,000,000 股雙雙擴大，今日起於 Nasdaq 掛牌；掛牌首日開盤約 $110，市值版本在 1.2～2 兆美元間分歧，首日收盤媒體一致稱 $97.17（12-05 查，官方未公布），見 [[topics/market-signals-ipo#💰 掛牌首日：開盤約 $110，市值版本在 1.2～2 兆美元間分歧，社群稱已跌至約 $97（2026-11-19）]]。11-20 官方確認結算完成、發行量增至 1,127,000,000 股、毛額約 935 億美元、其中約 916 億美元歸 Anthropic（扣承銷費用前），見 [[topics/market-signals-ipo#💰 官方：IPO 結算完成，發行量增至 1,127,000,000 股、毛額約 935 億美元、其中約 916 億美元歸 Anthropic（扣承銷費用前）（2026-11-20）]]；同日股價重挫逾 11%、拖累那斯達克與大盤，見 [[topics/market-signals-ipo#💰 掛牌次日股價重挫逾 11%，那斯達克抹平全年漲幅、S&P 500／道瓊一度進入修正區間（2026-11-20）]]；11-21 WSJ／Hacker News 將跌幅定量為 AI 板塊市值蒸發 4 兆美元、Nvidia 同步重挫，見 [[topics/market-signals-ipo#💰 WSJ／Hacker News：掛牌後跌幅定量為 AI 板塊市值蒸發達 4 兆美元，Nvidia 同步重挫（2026-11-21）]]；同日 Reuters 另揭露承銷商曾平倉避險倉位以穩定股價，操作規模未載，見 [[topics/market-signals-ipo#💰 Reuters：Anthropic IPO 承銷商曾平倉一筆避險倉位以穩定 ANT 股價（2026-11-21）]]；11-24 股價首度跌破 $83 發行價，CNBC 稱當日重挫 8%、Reuters 估計市值蒸發近 2,000 億美元，見 [[topics/market-signals-ipo#💰 CNBC／Reuters：股價首度跌破 $83 發行價，CNBC 稱當日重挫 8%、Reuters 估計市值蒸發近 2,000 億美元（2026-11-24）]]；11-25 股價續探底至約 $74、較掛牌首日高點跌 33%，見 [[topics/market-signals-ipo#💰 Reuters／Forbes：股價續探底至約 $74，較首日高點跌 33%（2026-11-25）]]；同日 Forbes 揭露創辦人 Dario／Daniela Amodei 合計出售 5.61 億美元股票，見 [[topics/market-signals-ipo#💰 Forbes：Dario Amodei 與妹妹 Daniela 合計在 IPO 期間出售價值 5.61 億美元股票（2026-11-25）]]；11-26 股價單日上漲，但連續第二個交易日收在 $83 發行價之下，見 [[topics/market-signals-ipo#💰 Yahoo Finance：股價今日上漲，但連續第二個交易日收在 $83 發行價之下（2026-11-26）]]；11-27 股價收復 $83 發行價，各家估單日漲幅 7～11%，TradingKey 給出 $94 目標價預測，見 [[topics/market-signals-ipo#💰 Coinpaper／Forbes／IBD：股價收復 $83 發行價，各家估單日漲幅 7～11%（2026-11-27）]]；11-30 CNBC 稱股價單日漲約 16%、首度升到 $100 以上，歸因分歧（類股反彈或暫緩下一代模型），見 [[topics/market-signals-ipo#💰 CNBC／Bloomberg／Forbes／Fortune：股價單日漲約 16%、首度升到 $100 以上，三種歸因並存（2026-11-30）]]；12-02 Reuters／CNBC 稱股價已擺脫賣壓並「超越」發行價、交易員押注再漲，但比較基準（發行價 $83 或掛牌開盤價 $110）未寫清楚，見 [[topics/market-signals-ipo#💰 Reuters／CNBC：股價擺脫上市後賣壓，「超越」11-27 的首度收復，交易員押注再漲（2026-12-02）]]；12-03 Bloomberg／Yahoo Finance 稱漲勢規模約 5,000 億美元、股價逼近歷史高點，具體收盤價與歷史高點定義仍未見標出，見 [[topics/market-signals-ipo#💰 Bloomberg／Yahoo Finance：漲勢規模首度量化約 5,000 億美元，股價稱逼近歷史高點（2026-12-03）]]；12-04 Nasdaq／Yahoo Finance／Benzinga 三家財經媒體確認將於 12-21 納入 Nasdaq-100 指數，官方納入權重與被動買盤規模均未見揭露，見 [[topics/market-signals-ipo#💰 Nasdaq／Yahoo Finance／Benzinga：Anthropic 確定於 12-21 納入 Nasdaq-100 指數（2026-12-04）]]；12-07 The Times／Euronews 報導 Bloomsbury 取得著作權和解案首波賠付，約 £720萬／€860萬，雙方皆稱後續還有更多賠償，見 [[topics/market-signals-legal#💰 The Times／Euronews：Bloomsbury 取得 Anthropic 著作權和解案首波賠付，約 £720萬／€860萬（2026-12-07）]]；12-08 TechRepublic 報導 Claude 使用額度改 12 個月後過期，報導僅標題層級、適用方案與是否回溯既有額度未附，見 [[topics/market-signals-customers#💰 TechRepublic：Claude 使用額度（usage credits）改為 12 個月後過期（2026-12-08）]]；12-09 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破，官方自估僅影響 <0.006% Opus session，The Guardian 稱 NSA 據傳考慮跟進限制，見 [[topics/market-signals-legal#💰 Anthropic 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破（2026-12-09）]]；12-11 官方更新 8 月風險報告，將不對齊災難性風險上修至「低」、判斷風險比 8 月增加，官方稱理由非具體事件而是整體能力進展，同篇更新 AI 研發自動化風險評估，見 [[topics/market-signals-legal#💰 Anthropic 官方更新 8 月風險報告：不對齊災難性風險上修至「低」，同步更新 AI 研發自動化風險評估（2026-12-11）]]。
+**細節（ANT 列）**：11-19 官方公告定價每股 $83、980,000,000 股，較 11-10 的 $70～78 區間與 825,000,000 股雙雙擴大，今日起於 Nasdaq 掛牌；掛牌首日開盤約 $110，市值版本在 1.2～2 兆美元間分歧，首日收盤媒體一致稱 $97.17（12-05 查，官方未公布），見 [[topics/market-signals-ipo#💰 掛牌首日：開盤約 $110，市值版本在 1.2～2 兆美元間分歧，社群稱已跌至約 $97（2026-11-19）]]。11-20 官方確認結算完成、發行量增至 1,127,000,000 股、毛額約 935 億美元、其中約 916 億美元歸 Anthropic（扣承銷費用前），見 [[topics/market-signals-ipo#💰 官方：IPO 結算完成，發行量增至 1,127,000,000 股、毛額約 935 億美元、其中約 916 億美元歸 Anthropic（扣承銷費用前）（2026-11-20）]]；同日股價重挫逾 11%、拖累那斯達克與大盤，見 [[topics/market-signals-ipo#💰 掛牌次日股價重挫逾 11%，那斯達克抹平全年漲幅、S&P 500／道瓊一度進入修正區間（2026-11-20）]]；11-21 WSJ／Hacker News 將跌幅定量為 AI 板塊市值蒸發 4 兆美元、Nvidia 同步重挫，見 [[topics/market-signals-ipo#💰 WSJ／Hacker News：掛牌後跌幅定量為 AI 板塊市值蒸發達 4 兆美元，Nvidia 同步重挫（2026-11-21）]]；同日 Reuters 另揭露承銷商曾平倉避險倉位以穩定股價，操作規模未載，見 [[topics/market-signals-ipo#💰 Reuters：Anthropic IPO 承銷商曾平倉一筆避險倉位以穩定 ANT 股價（2026-11-21）]]；11-24 股價首度跌破 $83 發行價，CNBC 稱當日重挫 8%、Reuters 估計市值蒸發近 2,000 億美元，見 [[topics/market-signals-ipo#💰 CNBC／Reuters：股價首度跌破 $83 發行價，CNBC 稱當日重挫 8%、Reuters 估計市值蒸發近 2,000 億美元（2026-11-24）]]；11-25 股價續探底至約 $74、較掛牌首日高點跌 33%，見 [[topics/market-signals-ipo#💰 Reuters／Forbes：股價續探底至約 $74，較首日高點跌 33%（2026-11-25）]]；同日 Forbes 揭露創辦人 Dario／Daniela Amodei 合計出售 5.61 億美元股票，見 [[topics/market-signals-ipo#💰 Forbes：Dario Amodei 與妹妹 Daniela 合計在 IPO 期間出售價值 5.61 億美元股票（2026-11-25）]]；11-26 股價單日上漲，但連續第二個交易日收在 $83 發行價之下，見 [[topics/market-signals-ipo#💰 Yahoo Finance：股價今日上漲，但連續第二個交易日收在 $83 發行價之下（2026-11-26）]]；11-27 股價收復 $83 發行價，各家估單日漲幅 7～11%，TradingKey 給出 $94 目標價預測，見 [[topics/market-signals-ipo#💰 Coinpaper／Forbes／IBD：股價收復 $83 發行價，各家估單日漲幅 7～11%（2026-11-27）]]；11-30 CNBC 稱股價單日漲約 16%、首度升到 $100 以上，歸因分歧（類股反彈或暫緩下一代模型），見 [[topics/market-signals-ipo#💰 CNBC／Bloomberg／Forbes／Fortune：股價單日漲約 16%、首度升到 $100 以上，三種歸因並存（2026-11-30）]]；12-02 Reuters／CNBC 稱股價已擺脫賣壓並「超越」發行價、交易員押注再漲，但比較基準（發行價 $83 或掛牌開盤價 $110）未寫清楚，見 [[topics/market-signals-ipo#💰 Reuters／CNBC：股價擺脫上市後賣壓，「超越」11-27 的首度收復，交易員押注再漲（2026-12-02）]]；12-03 Bloomberg／Yahoo Finance 稱漲勢規模約 5,000 億美元、股價逼近歷史高點，具體收盤價與歷史高點定義仍未見標出，見 [[topics/market-signals-ipo#💰 Bloomberg／Yahoo Finance：漲勢規模首度量化約 5,000 億美元，股價稱逼近歷史高點（2026-12-03）]]；12-04 Nasdaq／Yahoo Finance／Benzinga 三家財經媒體確認將於 12-21 納入 Nasdaq-100 指數，官方納入權重與被動買盤規模均未見揭露，見 [[topics/market-signals-ipo#💰 Nasdaq／Yahoo Finance／Benzinga：Anthropic 確定於 12-21 納入 Nasdaq-100 指數（2026-12-04）]]；12-07 The Times／Euronews 報導 Bloomsbury 取得著作權和解案首波賠付，約 £720萬／€860萬，雙方皆稱後續還有更多賠償，見 [[topics/market-signals-legal#💰 The Times／Euronews：Bloomsbury 取得 Anthropic 著作權和解案首波賠付，約 £720萬／€860萬（2026-12-07）]]；12-08 TechRepublic 報導 Claude 使用額度改 12 個月後過期，報導僅標題層級、適用方案與是否回溯既有額度未附，見 [[topics/market-signals-customers#💰 TechRepublic：Claude 使用額度（usage credits）改為 12 個月後過期（2026-12-08）]]；12-09 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破，官方自估僅影響 <0.006% Opus session，The Guardian 稱 NSA 據傳考慮跟進限制，見 [[topics/market-signals-legal#💰 Anthropic 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破（2026-12-09）]]；12-11 官方更新 8 月風險報告，將不對齊災難性風險上修至「低」、判斷風險比 8 月增加，官方稱理由非具體事件而是整體能力進展，同篇更新 AI 研發自動化風險評估，見 [[topics/market-signals-legal#💰 Anthropic 官方更新 8 月風險報告：不對齊災難性風險上修至「低」，同步更新 AI 研發自動化風險評估（2026-12-11）]]；12-12 Yahoo Finance 首次點名 12-21 Nasdaq-100 同批剔除的成分股為 CoreWeave，見 [[topics/market-signals-ipo#💰 Yahoo Finance：Anthropic 納入 Nasdaq-100，同批剔除的成分股首次點名為 CoreWeave（2026-12-12）]]。
 
 **細節（Amazon／Google 列）**：11-18 TechCrunch 披露申報文件細節，稱 IPO 後 Amazon 約持股 14.7%、Google 約 13.7%、合計 28.4%，部分來自換股價僅 $2.09～5.05 的可轉換票面（12-05 查：Amazon 持股超過 12% 即不轉換），票面金額未見報導；11-19 GeekWire 另算出 Amazon 原 180 億美元投資掛牌後帳面市值衝上逾 2,000 億美元，見 [[topics/market-signals-ipo#💰 掛牌首日：開盤約 $110，市值版本在 1.2～2 兆美元間分歧，社群稱已跌至約 $97（2026-11-19）]]。
 
 **細節（Microsoft 列）**：10-09 Azure Marketplace 轉售帳務爭議案例，見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **細節（Schwab 列）**：11-13 Schwab 自建 MCP 伺服器並跨入 agentic AI，RIABiz 稱動搖 Anthropic 作為其獨家 LLM 供應商的地位，報導未附時程、目前僅排除 RIA，見 [[topics/market-signals-customers#💰 RIABiz：Schwab 自建 MCP 伺服器並跨入 agentic AI，稱動搖 Anthropic 獨家 LLM 供應商地位（2026-11-13）]]。
+
+**細節（MSFT／GOOGL 列）**：12-12 OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 分數贏過 Gemini 4 Neon 與 Claude Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot，見 [[topics/market-signals-customers#💰 GPT-6.3 Astra 發布：OpenAI 自報 Terminal-Bench 4.1 贏過 Fable 5.2 與 Gemini 4 Neon，成本僅十分之一，同步 GA 上線 GitHub Copilot（2026-12-12）]]。
 
 ---
 
@@ -109,10 +112,10 @@ Anthropic 的消息放進市場框架怎麼讀：它動到哪個數字、碰到�
 
 | 你想知道 | 去哪頁 | 最新一則 |
 |---|---|---|
-| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-04 Nasdaq／Yahoo Finance／Benzinga：確定於 12-21 納入 Nasdaq-100 指數 |
+| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-12 Yahoo Finance：Anthropic 納入 Nasdaq-100 同批剔除成分股首次點名為 CoreWeave |
 | 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-11 Anthropic 官方上修不對齊災難性風險評估為「低」，同篇更新 AI 研發自動化風險評估 |
 | 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-10 Nscale 傳因融資問題，在 Anthropic 450 億美元資料中心案啟動「managed ramp-down」 |
-| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-08 Intuit／Anthropic：QuickBooks 記帳功能以外掛形式整合進 Claude |
+| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-12 OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 贏過 Fable 5.2，成本僅十分之一 |
 | 學過哪些課、未上市的消息線各走到哪 | [[topics/market-lessons]] | 每週更新 |
 
 每則五段：**一眼**（正負、誰有感、硬度、線）／**為什麼這樣判**（新資訊在哪、動到哪個數字）／**下一個催化劑**／**你的選項**／**一課**。有關聯的前一則在「為什麼這樣判」裡順手提；各則的「一課」彙整成課程表在 [[topics/market-lessons]]。
