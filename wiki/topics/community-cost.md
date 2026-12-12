@@ -393,7 +393,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心模式：** 國際／國內多帳號反向代理閘道，支援 Codex、Claude Code、DSH 與標準 OpenAI 客戶端；GitHub Search 505 星。
 - **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是帳號層級的網路代理閘道，機制與既有代表技巧不重疊，暫不併入既有列；非大型 codebase 特有痛點，主線填 —。
 - **可信度註記：** 僅有 GitHub Search 星數（505★），無 forks／issues／近期 commit 佐證可查，未另行查證；「多帳號反代」用途未載明是否涉及規避官方帳號政策，本庫不評論其合規性。
-- **來源：** GitHub Search；[GitHub](https://github.com/ardeyouxipianyi/workbuddy2api-hub)
+- **來源：** GitHub Search；[GitHub](https://github.com/ardeyouxipianyi/workbuddy2api-hub)（原文已失效）
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 #### gargpratyush/jev-router：Claude Code 中依任務路由到最便宜模型（2026-09-30）

@@ -633,7 +633,7 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 這些專案沒有出 PDF 或指南——**它們的檔案本身就是給 agent 讀的成品**，所以直接開 raw 連結看最準。按你想學什麼挑：
 
 - **極簡但夠用** → [uv](https://raw.githubusercontent.com/astral-sh/uv/HEAD/AGENTS.md)（25 行）。全部 23 條都是與預設不同的專案慣例，格式是 `PREFER #[expect()] over #[allow()]`、`AVOID shortening variable names`。沒有一句在描述結構，最接近官方理想。
-- **規則怎麼長出來** → [zed](https://raw.githubusercontent.com/zed-industries/zed/HEAD/.rules)（188 行）的 `# Rules Hygiene` 一節，細節見下方「調查發現」。
+- **規則怎麼長出來** → [zed](https://raw.githubusercontent.com/zed-industries/zed/HEAD/.rules)（原文已失效）（188 行）的 `# Rules Hygiene` 一節，細節見下方「調查發現」。
 - **踩過的坑怎麼寫** → [next.js](https://raw.githubusercontent.com/vercel/next.js/canary/AGENTS.md)（513 行）。`## Development Anti-Patterns` ＋ `### Test Gotchas` 整整 64 行，是 14 份裡坑清單最完整的；但同一份也把目錄結構寫了兩次，正反面都能看。另可對照 [deno](https://raw.githubusercontent.com/denoland/deno/HEAD/CLAUDE.md) 的 `## Troubleshooting`，分 Build／Test／Permission／Performance 四類。
 - **分層與團隊治理** → [grafana](https://raw.githubusercontent.com/grafana/grafana/HEAD/AGENTS.md)（169 行）：各目錄自帶 `AGENTS.md`，另有 `## Human Review Gates`。
 - **`.claude/` 結構最完整** → [bun](https://raw.githubusercontent.com/oven-sh/bun/HEAD/CLAUDE.md)（239 行）。skills、commands、docs、hooks（PreToolUse ＋ PostToolUse）全套。

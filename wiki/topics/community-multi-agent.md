@@ -457,7 +457,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心模式：** 開源 AI IDE，可同時執行 Claude Code、Codex、OpenCode 等多個 agent（本機或雲端皆可），並將常用操作組成可重複使用的工作流程
 - **與既有模式的關係：** 補上「Multi-agent 架構」類別一個「IDE 化」取向的實作——既有代表技巧（Claude Squad、ccteams、OtoDock、omnigent、avibe、ccteam、orca）多為 CLI 或後端 orchestrator，本則把多 agent 平行執行包進 IDE 介面並支援工作流程複用
 - **可信度註記：** 星速偵測收錄（500 星，屬正常成長區間），未見 forks／issues／近期 commit 佐證；功能敘述為專案自述
-- **來源：** GitHub Search；[GitHub](https://github.com/proliferate-ai/proliferate)
+- **來源：** GitHub Search；[GitHub](https://github.com/proliferate-ai/proliferate)（原文已失效）
 - **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
 
 #### stablyai/orca：用既有訂閱跑任意 coding agent 的多 agent ADE，桌面／行動／遠端執行環境皆支援，近 7 天新增 4,966 星（約 709 星/日）（2026-09-12）

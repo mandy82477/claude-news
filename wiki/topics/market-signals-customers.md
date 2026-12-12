@@ -674,7 +674,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔎 **查無官方**（標 2026-11-20｜查 Citadel、金融業工作流｜複 2026-12-19）｜**Citadel、BNY 導入 Claude 的席位數與費用，官方站未載**：2026-12-05 查，[anthropic.com 金融服務頁](https://www.anthropic.com/news/claude-for-financial-services)（2025-07-15 發布、2026-04-10 更新）頁內未點名 Citadel 或 BNY，亦無席位或價格數字。
 - 搜尋摘要稱 [claude.com 金融服務頁](https://claude.com/solutions/financial-services)載有客戶引言——Citadel（核心工程主管稱分析師用於建立與更新覆蓋模型）、BNY（CIO 稱與自家 Eliza 平台合作讓流程有「數位員工」），範疇僅止於引言層級，原頁本環境未開。導入深度、席位數與費用無官方公告。
-- 已查證（2026-12-05，[Artificial Analysis 對照頁](https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gpt-6-2-astra)，搜尋摘要所見）｜**Gemini 4 Neon 與 GPT-6.2 Astra 已有第三方獨立評測：Artificial Analysis 智慧指數 Astra（Max）62、Neon（Xhigh）61，近乎持平**：
+- 已查證（2026-12-05，[Artificial Analysis 對照頁](https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gpt-6-2-astra)（原文已失效），搜尋摘要所見）｜**Gemini 4 Neon 與 GPT-6.2 Astra 已有第三方獨立評測：Artificial Analysis 智慧指數 Astra（Max）62、Neon（Xhigh）61，近乎持平**：
   - 聚合站口徑不一（媒體稱：Respan 稱 Neon 總分較高 79.2 對 74.8、Gradually.ai 稱差距在雜訊內、llm-stats 稱兩者無共同基準），不採；測試方法論以 Artificial Analysis 公開頁為準，本輪未讀原頁方法說明。
   - 原標記所依 OODA Loop／BigGo Finance 為標題轉述；對標對象是 GPT-6.2 Astra，並非 Claude 模型。
 - 🔎 **查無官方**（標 2026-11-13｜查 自建 MCP、agentic AI｜複 2026-12-26）｜**Schwab 自建 MCP 伺服器後，獨家合作條款是否已變動、是否接入其他 LLM 供應商**：RIABiz 報導僅標題可用，具體時程、範圍與獨家條款現況均未見官方說法。
@@ -708,7 +708,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
     - 2026-11-22 查證（InvestmentNews 10-28）：Schwab AI 主管 Alison Dooher 稱企業方案的合規與安全功能對顧問較合適；Anthropic 未就 20 席下限發官方說明。
     - 媒體稱（聚合媒體 aichatdaily 轉述，原文未取得）：Anthropic 人員一說無意取消 20 席下限、另一說正研究降低，口徑互相矛盾。
 - 🔎 **查無官方**（標 2026-10-17｜查 Replit、終止合作｜複 2026-12-19）｜**Replit 終止合作的說法有爭議，Anthropic 與 Replit 皆無正式聲明**：
-  - [TechCrunch](https://techcrunch.com/2026/10/20/replit-is-no-longer-working-with-anthropic-ceo-says/) 載 Replit 執行長 Masad 在 Disrupt 稱已不再與 Anthropic 合作（理由成本、合作與效能，偏好 OpenAI），但知情人士稱合作仍在，Replit 模型選單仍列 Claude；Anthropic 官方站無回應（2026-10-31 查）。只能當「執行長單方說法」。
+  - [TechCrunch](https://techcrunch.com/2026/10/20/replit-is-no-longer-working-with-anthropic-ceo-says/)（原文已失效） 載 Replit 執行長 Masad 在 Disrupt 稱已不再與 Anthropic 合作（理由成本、合作與效能，偏好 OpenAI），但知情人士稱合作仍在，Replit 模型選單仍列 Claude；Anthropic 官方站無回應（2026-10-31 查）。只能當「執行長單方說法」。
   - 2026-12-05 再查：搜尋摘要所見後續（媒體稱，TechCrunch 後續與聚合媒體）：Masad 事後稱客戶仍可選 Claude、Replit 仍屬 model agnostic，同時把 OpenAI 列為 Replit Agent 的「preferred partner」。
   - Replit 的澄清未說 Claude 是否自產品移除，Anthropic 仍無公開回應（anthropic.com/news 9–12 月貼文清單無相關稿）。
 - 🔎 **查無官方**（標 2026-10-16｜查 Accenture、支出上限｜複 2026-12-19）｜**Accenture $29 月上限屬媒體報導，Accenture 與 Anthropic 皆無官方說明**：404 Media 看過內部公告（The Next Web 轉述）：

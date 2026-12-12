@@ -266,7 +266,7 @@ Fable 5.2 於 11-09 發布後，r/ClaudeCode 出現三則額度或 context 抱�
 - [[news/2026-07-30]]
 - [[news/2026-08-12]]
 - [[news/2026-08-26]]
-- [CC-Canary GitHub](https://github.com/delta-hq/cc-canary)
+- [CC-Canary GitHub](https://github.com/delta-hq/cc-canary)（原文已失效）
 - [Anthropic's definition of safety is too narrow](https://jonathannen.com/anthropic-safety-too-narrow/)
 
 ## 時序（最新在上，按月分組）

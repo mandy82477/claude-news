@@ -273,7 +273,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**kyy-logs/code-review-gate-skill**](https://github.com/kyy-logs/code-review-gate-skill) | 工作流 | ⏳ | 2026-11-15 | Claude Code／Codex 的可審查 code review skill：四個獨立探針、附證據發現項、由 JSON 推導的合併關卡；504 星；單一作者、無第三方採用回饋，未推薦 |
 | [**Innei/ryugi**](https://github.com/Innei/ryugi) | 工作流 | ⏳ | 2026-11-15 | 讓 agent 產出物（mockup、設計文件、白板、驗證報告）可逐條留言並回送給 agent；501 星，僅星數佐證 |
 | [**imraywang/ray-sticker-shop**](https://github.com/imraywang/ray-sticker-shop) | Skills | ⏳ | 2026-11-15 | 一張照片或角色圖生成風格一致的動態表情包與微信投稿素材；500 星，僅星數佐證 |
-| [**baiblinocun1986/blender-ai-copilot-hub**](https://github.com/baiblinocun1986/blender-ai-copilot-hub) | 整合工具 | ⏳ | 2026-11-15 | Blender 多供應商 AI 副駕駛中樞，內建 27 個受監督場景工具與 MCP server；466 星、2 個來源 |
+| [**baiblinocun1986/blender-ai-copilot-hub**](https://github.com/baiblinocun1986/blender-ai-copilot-hub)（原文已失效） | 整合工具 | ⏳ | 2026-11-15 | Blender 多供應商 AI 副駕駛中樞，內建 27 個受監督場景工具與 MCP server；466 星、2 個來源 |
 | [**memrohq/memro**](https://github.com/memrohq/memro) | 記憶工具 | ⏳ | 2026-11-14 | Show HN：PostgreSQL＋pgvector 的持久記憶，經 MCP 讓 Claude Code、Cursor、Codex 跨 session 共享上下文；HN 單來源 |
 | [**Cyberviber**](https://cyberviber.de/) | IDE/終端 | ⏳ | 2026-11-14 | Show HN：15 美元的 2.4 吋觸控螢幕，列出所有 Claude Code session 狀態、點一下切到對應終端機，靠 hook 回報；HN 單來源 |
 | [**dansugc/reverse-engineer-marketing**](https://github.com/dansugc/reverse-engineer-marketing) | 其他 | ⏳ | 2026-11-14 | 貼一個連結回推對方的行銷佈局（廣告、SEO、社群、創辦人背景），CLI／MCP／本機 web 三種形式；602 星，僅星數佐證 |
@@ -302,7 +302,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**toolshed**](https://toolshed.run) | 整合工具 | ⏳ | 2026-11-09 | Show HN：終端介面一處管理 Claude Code 與 Codex 共用的 MCP server，憑證存系統 keychain；HN 單來源（2026-11-09 首見，此後未見後續報導） |
 | [**microsoft/win-dev-skills**](https://github.com/microsoft/win-dev-skills) | Skills | ⏳ | 2026-11-08 | Microsoft 官方帳號發布的 Windows 應用開發外掛集，Copilot、Claude Code、Codex 共用；501 星（2026-11-08 首見，此後未見後續報導） |
 | [**Sentient**](https://nosaka.ai/sentient/) | 安全工具 | ⏳ | 2026-11-08 | Show HN：開源、全本機，在 agent 動作發生前先看清它要做什麼並可攔下；HN 單來源，無使用回報（2026-11-08 首見，此後未見後續報導） |
-| [**j-asefa/loop**](https://github.com/j-asefa/loop) | IDE/終端 | ⏳ | 2026-11-08 | Show HN：把本機 coding agent 的結果整理成手機可捲動的動態牆，不需帳號、不經伺服器；HN 單來源（2026-11-08 首見，此後未見後續報導） |
+| [**j-asefa/loop**](https://github.com/j-asefa/loop)（原文已失效） | IDE/終端 | ⏳ | 2026-11-08 | Show HN：把本機 coding agent 的結果整理成手機可捲動的動態牆，不需帳號、不經伺服器；HN 單來源（2026-11-08 首見，此後未見後續報導） |
 | [**OpenMontageInc/OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) | Skills | ⏳ | 2026-11-08 | agent 驅動的開源影片製作系統：12 套流程、百餘工具、700 多個 skill 與知識檔；78,559 星，僅星數佐證（2026-11-08 首見，此後未見後續報導） |
 | [**nateherkai/roast-room**](https://github.com/nateherkai/roast-room) | Skills | ⏳ | 2026-11-07 | 讓七位虛擬顧問（貝佐斯、Paul Graham、Buffett 等風格）圍桌辯論你的商業決策；1,963 星，僅星數佐證（2026-11-07 首見，此後未見後續報導） |
 | [**AFK-surf/Comma**](https://github.com/AFK-surf/Comma) | 其他 | ⏳ | 2026-11-07 | 開源、可自架的常駐 agent，具瀏覽器操作與遠端操控，相容 Codex 與 Claude Code；524 星，僅星數佐證（2026-11-07 首見，此後未見後續報導） |

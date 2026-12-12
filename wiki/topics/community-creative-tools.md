@@ -220,7 +220,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心模式：** Blender 用的多供應商 AI copilot 中樞：把 OpenAI、Anthropic Claude、Google Gemini、OpenRouter、OpenCode Zen、Ollama 與自訂端點都接進同一套已儲存連線管理中心，附 27 個受監督的場景操作工具與內建 MCP server；GitHub Search 466 星（2 個來源）。
 - **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧一個「多 LLM 供應商可切換」取向——既有 Blender 整合多綁單一供應商，本則讓使用者切換不同廠商模型，並對場景操作加監督把關；主線填 —。
 - **可信度註記：** 僅有 GitHub Search 星數（466★，2 個來源），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search（2 個來源）；[GitHub](https://github.com/baiblinocun1986/blender-ai-copilot-hub)
+- **來源：** GitHub Search（2 個來源）；[GitHub](https://github.com/baiblinocun1986/blender-ai-copilot-hub)（原文已失效）
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### Hainrixz/open-carrusel：與 Claude 對話設計 Instagram 輪播圖，匯出符合官方尺寸的 PNG（2026-11-14）
