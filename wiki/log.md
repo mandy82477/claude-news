@@ -10465,3 +10465,23 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - IPO 頁補無數字的標題級報導：不含可用事實。
   - `selection.md` 加免責語條文：既有條文已涵蓋，問題在沒照做。
 - 聚焦校準：條目層級 65.2%（15/23）、按故事去重 53.3%（8/15），較 11 月的 46.0%／42.5% 回升。誤報 5 條全是單一來源或單次公告，其中 4 條的說明句自己就寫了「疑似」或「未附細節」。
+
+## 2026-12-12 Ingest
+
+- 來源日報：[[news/2026-12-12]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei.md、entities/daniela-amodei.md、entities/jensen-huang.md
+  - **功能**：entities/claude-code.md、entities/claude-code-known-issues.md、entities/claude-code-releases.md、topics/claude-code-experimental.md、entities/claude-ship.md
+  - **商業**：entities/pricing-incidents、entities/pricing、topics/anthropic-business、topics/anthropic-business-risks、topics/anthropic-partnerships-compute、topics/anthropic-ipo、topics/competitor-landscape
+  - **安全政策**：topics/rsi-warnings-reactions、topics/rsi-company-disclosures、topics/recursive-self-improvement（母頁路由表＋callout）、topics/anthropic-government-policy、topics/ai-agent-safety-prompt-injection
+  - **模型**：entities/opus-5、entities/mythos
+  - **社群**：wiki/topics/community-cost.md、wiki/topics/community-integrations.md、wiki/topics/community-tech-patterns.md、wiki/topics/community-tech-discussions.md
+  - **feature-radar.md**：新增 1 條（Claude Code v2.1.346 macOS `sandbox.allowNewRepositories`）
+- 新增頁面：無
+- 摘要：今日最大訊號是 OpenAI 發布 GPT-6.3 Astra 並自報 Terminal-Bench 4.1 贏過 Claude Fable 5.2／Gemini 4 Neon、成本僅十分之一，收進 topics/competitor-landscape 對手雷達（衝擊度升 🔴）；Claude Code v2.1.346 新增 macOS 沙盒 git 權限設定延續昨日 Bash sandboxing 文件；其餘多為標題層級的人物／商業／安全政策跟進報導，無重大獨立事件。
+- 呈現品質：全部通過（主編於彙整時修正 topics/community-cost.md:121 一筆字元超限條列，縮寫後重跑 `check_cell_limits.py` 轉綠）
+- 分類回退：1 筆——[安全政策] Wccftech「Claude Mythos 可解釋性報導」→ 應屬模型；核對 `data/classification-log.jsonl` 該則 `categories` 已含模型、模型記者原輪已處理（entities/mythos），不追加派工，視同已處理
+- 轉知帳本：結案 H-6682cf（功能，桌面版三平台檢查更新流程已於 12-11 收進 entities/claude-code-features.md）；H-2166d7（The Register 合約悄悄修改）今日第二次判定證據仍不足，維持 open 留待後續日報，不 void、不改派
+- 主編判定（本機承接）：
+  - [模型] GPT-6.3 Astra 在 Terminal-Bench 4.1 的跨家跑分（OpenAI 自報，Simon Willison 轉述）已收進 topics/competitor-landscape 對手雷達；topics/model-task-leaderboard 是週更頁、本輪不動，下次 /weekly 或 /wiki-weekly-review 評估是否補上這筆跨家數字
+- 📋 需使用者端設定：無

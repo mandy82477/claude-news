@@ -31,11 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-11
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-12
+**最後新聞更新：** 2026-12-12
 
-> **最新動態**（2026-12-11）
-> - **收購**：The Information 稱 Anthropic 的 M&A 流程強調「文化契合度」，與 Vercel、Plaid 的 IPO 步驟一併提及，僅標題可用
+> **最新動態**（2026-12-12）
+> - **戰略合作**：Fortune 報導 Anthropic 共同創辦人 Daniela Amodei 一方面取得 Nvidia 100 億美元投資，一方面仍與 Jensen Huang 在晶片賣不賣中國一事上持續角力，僅標題可用
 
 ---
 
@@ -309,6 +309,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **身心福祉評測獎助計畫**：官方部落格公告：受獎助研究人員將完全獨立作業，開發開源評測工具衡量 AI 對使用者身心福祉的影響，成果以開源專案釋出。屬公益/CSR 性質研究資助，非新功能或商業合作，與既有 Economic Futures Research Fund（$2 億美元，07-23，聚焦經濟政策研究）、Claude Corps（$1.5 億美元非營利培力）同屬對外部研究/公益資助的軟性佈局路線，惟本次聚焦身心福祉評測工具開發（推論）；具體受獎助對象、審核機制、單筆金額未見公告細節。
 - **Raleigh 合資企業招聘**：Business Journals 報導 Anthropic 旗下合資企業（原文標題涉及「Claude」AI 採用相關業務）正在 Raleigh 招聘，其中一個職位薪資逾 60 萬美元；具體合資企業名稱、職位類型、整體招聘規模均未見報導，僅標題與導言層級資訊，反映公司持續擴大人才投資規模（推論）。
 - **Nvidia 約 700 億美元投資分析**：Yahoo Finance 分析 Nvidia 對包含 Anthropic 在內多家 AI 公司合計約 700 億美元的投資，評估對 Nvidia 股東的潛在回報；屬第三方投資分析，非新增融資事件，僅標題可用，具體投資結構、Anthropic 分得金額未見報導。
+  - **12-12 跟進（Fortune，僅標題可用）**：報導稱 Nvidia 對 Anthropic 本身的投資達 100 億美元；是否計入上述合計約 700 億美元組合、或為另一筆獨立投資，報導未附細節。
 - **Economic Futures Research Fund**：Anthropic Blog 公布研究議程，聚焦勞工衝擊、AI 轉型輔助、所得支持現代化、工作者在 AI 成長中的持股五大方向；原文：「We're committing $200 million to the fund to support ambitious external research on interventions to prepare society for the economic impacts of AI.」屬對外部研究的資助承諾，非公司內部融資或商業合作，性質與 Claude Corps（$1.5 億美元非營利培力）同屬經濟政策軟性佈局路線，但聚焦研究資助而非人才派遣（推論）；具體受助機構、審核機制未見報導。
 
 ---
@@ -316,6 +317,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-12
+- **[戰略合作，僅標題可用] Fortune：Daniela Amodei 取得 Nvidia 100 億美元投資，同時仍與 Jensen Huang 在晶片賣不賣中國一事上角力**：投資性質與角力進展均未見細節，見下方「這些數字是誰說的」；出口管制面見 [[topics/anthropic-government-policy]]（Google News/Fortune）
 
 #### 2026-12-11
 - **[收購，僅標題可用] The Information：報導 Anthropic 的 M&A 流程強調「文化契合度」，與 Vercel、Plaid 的 IPO 步驟一同提及**：具體收購案例與評估標準細節未見報導（Google News/The Information）

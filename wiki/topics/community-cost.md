@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-08
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-12
+**最後新聞更新：** 2026-12-12
 
-> **Token / 成本優化添 prompt cache 保溫與冷啟動估算工具：cache-tax**（2026-12-08）
-> karanb192/cache-tax 在休息時間幫 Claude Code 的 prompt cache 保溫，並在重新送出前先估算冷啟動成本，501 星。
+> **Agent 預算控制添撞限換供應商工具：hoprig**（2026-12-12）
+> allswebtech/hoprig 幫 Claude Code／OpenCode 設定運算環境、統一儀表板，撞到用量上限時自動換到另一家供應商接續執行，503 星。
 
 ---
 
@@ -113,6 +113,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### allswebtech/hoprig：幫 Claude Code 與 OpenCode 設定運算環境、統一儀表板（含手機），撞到用量上限時換到另一家供應商接續（2026-12-12）
+
+- **主線：** —
+- **核心模式：** 工具一次設定好 Claude Code 與 OpenCode 的運算環境，把每個 session 整合進同一個儀表板（含手機版），偵測到撞到用量上限時自動把工作移轉給另一家供應商接續執行；GitHub Search 503 星。
+- **與既有模式的關係：** 補上「Agent 預算控制」既有技巧（rbartoli/agent-usage-guard hook 攔截，[[topics/community-cost#用量窗口與配額守門]]）之外的取向：額度用盡後自動轉移到另一家供應商接續，而非擋下或監看；主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查（本次無 API 權限，未查）；涵蓋哪些供應商、切換當下 session 連續性如何維持未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/allswebtech/hoprig)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### karanb192/cache-tax：休息時間幫 Claude Code 的 prompt cache 保溫，送出前先估冷啟動成本（2026-12-08）
 

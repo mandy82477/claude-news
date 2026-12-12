@@ -5,7 +5,7 @@
 **最後更新：** 2026-12-12
 
 > **本日熱度更新**（2026-12-12）
-> 無新條目；Code Mode 試用價值 ⏳ 觀望→⚡ 有條件推薦：首次有使用者用官方版實測，工具呼叫多的工作省約 30%，搜程式碼反而貴約 10%。
+> 新增 1 條：Claude Code v2.1.346 macOS `sandbox.allowNewRepositories`（正式發布，🔥、⏳ 觀望）；另 Code Mode 試用價值 ⏳ 觀望→⚡ 有條件推薦：首次有使用者用官方版實測，工具呼叫多的工作省約 30%，搜程式碼反而貴約 10%。
 
 > **本日熱度更新**（2026-12-10）
 > 新增 3 條：Claude Explore 團隊與公開 Artifacts 分享頁（Beta，🔥🔥🔥、⚡ 有條件推薦）、Claude Code v2.1.341 customHeadersHelper（正式發布，🔥、⏳ 觀望）、Claude Desktop 依 Cowork project tag 查用量（Beta，🔥、⏳ 觀望）。
@@ -45,6 +45,7 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Code v2.1.346**（macOS `sandbox.allowNewRepositories`，沙盒化指令可 clone／新建 git repo；`claude plugin uninstall` 新增警告提示） | 2026-12-11 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Desktop 依 Cowork project tag 查用量**（beta，限第三方雲端部署的管理員） | 2026-12-10 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Explore**（同事／公開分享的 artifacts 瀏覽與複製頁，Team／Enterprise 有專屬頁；Enterprise 預設關閉，EU／UK 不開放公開頁） | 2026-12-09 | 🔥🔥🔥 | ⚡ 有條件推薦 | Beta（Web／Desktop） |
 | **Claude Code v2.1.341**（customHeadersHelper 自訂 HTTP header 設定＋auto mode session 啟動修復） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -273,6 +274,27 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Code v2.1.346：macOS `sandbox.allowNewRepositories`
+**發布：** 2026-12-11（v2.1.346） | **狀態：** 正式發布
+
+**是什麼：** 新增 macOS 設定 `sandbox.allowNewRepositories`，開啟後沙盒化指令可在專案裡 clone 或新建 git repository；同版為 `claude plugin uninstall` 加了一則新警告提示。
+
+**為何熱：** 官方 GitHub Release 單一來源，暫無社群討論（互動 0）。
+
+**現在要試嗎：** 在意沙盒化指令能碰到哪些 git 操作、管企業沙盒政策的人可以現在設定；一般使用者不受影響。
+
+**快速上手：**
+```
+{
+  "sandbox": { "allowNewRepositories": true }
+}
+```
+（官方 release notes 未附完整設定路徑與範例，此為依設定鍵名的概念性寫法，待官方文件補齊）
+
+**注意事項：** 僅 macOS；`claude plugin uninstall` 新增警告提示的觸發條件原文未載；完整版本細節見 [[entities/claude-code-releases]]。
+
+---
 
 ### Claude Desktop 依 Cowork project tag 查看用量（beta）
 **發布：** 2026-12-10（Help Center release notes） | **狀態：** Beta

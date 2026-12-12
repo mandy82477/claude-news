@@ -34,11 +34,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
 **最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-11
+**最後新聞更新：** 2026-12-12
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-11）
-> - **v2.1.345**：新增可在 `/workflows` 按 `p` 恢復失敗或已停止的工作流程，已完成的 agent 不重跑；全螢幕模式新增 Shift-click 選取文字。
+> **最新動態**（2026-12-12）
+> - **v2.1.346**：新增 macOS 設定 `sandbox.allowNewRepositories`，開啟後沙盒化指令可在專案裡 clone 或新建 git repository；`claude plugin uninstall` 新增一則警告提示。
 
 ---
 
@@ -58,6 +58,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2.1.339 把 Haiku 5.5 加入 Bedrock／Vertex／Foundry 的 `/model` 選單；新增跨帳號／組織接續對話前的終端機確認提示，非破壞性變更。
   - 2.1.341 新增 `customHeadersHelper`（gateway 用指令為模型請求加自訂 HTTP header，供短期權杖使用）；修復 auto mode 下 session 啟動的一個問題，非破壞性變更。
   - 2.1.345 新增可在 `/workflows` 按 `p` 恢復失敗或已停止的工作流程（已完成的 agent 不重跑）；全螢幕模式新增 Shift-click 選取文字，非破壞性變更。
+  - 2.1.346 新增 macOS 設定 `sandbox.allowNewRepositories`，開啟後沙盒化指令可在專案裡 clone 或新建 git repository；同版為 `claude plugin uninstall` 加了一則警告提示，非破壞性變更。
 - **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）。
 - **本輪新進 stable 的**：Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
 - **升版會改到既有行為的**：破壞性變更與預設值改變見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
@@ -79,6 +80,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.346** | 2026-12-11 | 新增 macOS 設定 `sandbox.allowNewRepositories`，沙盒化指令可 clone／新建 git repo；`claude plugin uninstall` 新增警告提示（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)）|
 | **v2.1.345** | 2026-12-10 | 新增可在 `/workflows` 按 `p` 恢復失敗或已停止的工作流程，已完成的 agent 不重跑；全螢幕模式新增 Shift-click 選取文字（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)）|
 | **anthropic-sdk-typescript sdk-v1.20.0** | 2026-12-10 | Features：使用量與費用報表新增依 claude.ai Project 篩選與分組；beta 版遙測目的地新增 `delivery_health.traces`；新增 Project 標籤篩選（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0)）|
 | **anthropic-sdk-python v2.20.0** | 2026-12-10 | 同步 TypeScript SDK：使用量與費用報表新增依 claude.ai Project 篩選與分組、beta 遙測新增 `delivery_health.traces`、新增 Project 標籤篩選（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0)）|

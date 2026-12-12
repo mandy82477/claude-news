@@ -33,9 +33,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-11）
+> **最新動態**（2026-12-12）
+> - **GitLab 隱藏提示注入事件第三家媒體跟進**：The Register 12-12 同日報導 GitLab 19.2 自架版本內建隱藏 prompt injection 指令一事（12-11 已由 GBHackers、dev.ua 記錄），僅補第三來源與信度評估、無新數字或新狀態，見 [[topics/ai-agent-safety-prompt-injection]]。
 > - **科學家點名加密研究禁令**：Scientific American 報導有科學家出面點名 Anthropic 與 OpenAI，認為禁止用 AI 破解加密演算法長期風險更高，呼應 12-09 禁令，見 [[topics/ai-agent-safety-cyber]]。
-> - **GitLab 自架版本內建隱藏提示注入**：GitLab 19.2 每個自架版本都內建了隱藏的 prompt injection 指令，有開發者的 AI agent 一度誤以為自己踩到外部注入，見 [[topics/ai-agent-safety-prompt-injection]]。
 ---
 
 ## 摘要

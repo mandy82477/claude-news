@@ -33,16 +33,16 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
 **最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-11
+**最後新聞更新：** 2026-12-12
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-11）
+> **最新計費政策異動**（2026-12-12）
 > - **官方選模型建議改向「先 Opus、後 Sonnet」**：定價文件把「依任務難度選模型」改成「多數工作先用 Opus 5.5、再靠較低 effort level 的 Sonnet 5.5 降成本」，詳見 [[entities/pricing#模型 API 定價現況]]
 > - **Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：內含於 Pro、Max、Ultra、Team 方案，用量算進既有方案上限、無獨立計費，詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 > - **Team 方案 Max 20x 等級提案持續延燒**：GitHub Issue #47509 累積至 212 👍、79 則留言，官方未回應，詳見 [[entities/pricing-history#最近三個月變了什麼]]
 > - **usage credits 12 個月到期新規自 2026-12-07 起生效**：當日前買的不受影響，TechRepublic 今日跟進報導既有官方規則，本文見 [[entities/pricing#當前生效的計費規則]]
 > - **「隱藏實驗模式」＝官方 Code Mode**（2026-12-12 查證）：開關為 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`，[官方文件](https://code.claude.com/docs/en/code-mode.md)未寫節省幅度；XDA 的「用量上限撐 1.4 倍」是單一作者實測，數字與細節見 [[feature-radar]]
-> - 升級方案付款 bug（Issue #55982）留言數增至 82、延燒近 4 個月仍無官方回應，詳見 [[entities/pricing-incidents]]
+> - **Max 5x 續訂扣款後遭停用（Issue #5088）留言數增至 192、👍 70**：延燒逾 3 個月官方仍無回應，詳見 [[entities/pricing-incidents]]
 
 ## 現況
 
@@ -54,7 +54,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[entities/pricing-incidents]] | 帳單出錯、額度掉得快：官方認了沒、現在還在不在、你能先做什麼 | 2026-12-04 |
+| [[entities/pricing-incidents]] | 帳單出錯、額度掉得快：官方認了沒、現在還在不在、你能先做什麼 | 2026-12-12 |
 | [[entities/pricing-history]] | 價格、方案與促銷什麼時候變的，最近三個月改了什麼 | 2026-12-09 |
 
 2026-04～06 的原始條目與已暫停的計費切割風波在 [[entities/pricing-archive]]。

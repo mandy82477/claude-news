@@ -31,9 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-11
-**最後新聞更新：** 2026-12-07
+**最後更新：** 2026-12-12
+**最後新聞更新：** 2026-12-12
 
+> **Plugin / MCP 整合新增 Workspace MCP 部署筆記**（2026-12-12）
+> - dev.to 作者整理 Workspace MCP 正式發布（GA）後的部署細節：client 須標記為 AI agent，OAuth 主導流程，含每台機器一組密鑰、每人九次同意。
 > **子頁更新**（2026-12-11）：[[topics/community-creative-tools]] 新增 xikhar/papercraft（手工拼貼紙藝風格 agent skill，近 4 天漲 776 星），詳見該頁。
 > **子頁更新**（2026-12-07）：[[topics/community-creative-tools]] 新增 danjdewhurst/story-skills（故事寫作 Agent Skills，打包成 Codex 與 Claude Code plugin），詳見該頁。
 > **子頁更新**（2026-12-04）：[[topics/community-creative-tools]] 新增 Orkas-VideoStudio（讓 Claude Code／Codex／Cursor 直接剪輯素材、配音、輸出成品 MP4，Claude Motion 開源替代品），詳見該頁。
@@ -63,6 +65,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
+
+### 2026-12
+
+#### dev.to：Workspace MCP 正式發布（GA）後的部署細節——每個 client 須標記為 AI agent，OAuth 主導整個流程（2026-12-11）
+
+- **主線：** —
+- **核心模式：** Workspace MCP 正式發布後，作者整理部署與設定細節：每個 Workspace MCP client 都必須標記為 AI-powered agent；部署流程由 OAuth 主導——需要一個 console client、每台機器各自一組密鑰，且每位使用者要完成九次同意。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「官方 GA 後的 OAuth 部署門檻清單」取向——既有代表技巧多是社群自架 MCP server，本則記錄串接官方 Workspace MCP 時的具體部署步驟與授權數量；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** dev.to 第一手部署筆記，13 讚（依規則以內容判斷不看讚數）；「九次同意」對應哪些權限範圍、能否經企業層級策略減免未見報導（細節未載）。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單篇部署筆記，尚無第三方覆核或採用回饋）
 
 ### 2026-11
 

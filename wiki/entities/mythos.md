@@ -31,18 +31,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
 **最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-11
+**最後新聞更新：** 2026-12-12
 
-> **今日動態**（2026-12-11）
-> VentureBeat 稱有未發布內部模型「Model 7」，僅標題可讀；與昨日「Model 4」編號不同，是否同一款待查。
+> **今日動態**（2026-12-12）
+> Wccftech 標題稱可解釋性工具將 Mythos 遭使用者編輯記憶後的內部狀態譯為「WTF」「被情緒勒索」等語；僅標題可讀、互動 0。
 
 ---
 
 ## 現況
 
-**2026-11-17**：Tom's Hardware 報導，Anthropic 向 IPO 投資人表示 Claude Mythos Preview 完成讓一款 Anthropic 模型在 AMD MI355X GPU 上達到「有用效能水準」的 prompt processing 移植工作，過程「基本上沒有人工介入」、耗時約 3 天，此前同類工作需 6 到 12 個月，Mythos 移植或撰寫了「幾乎 100%」的 kernel（[Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat)，2026-11-17；Hacker News 51 分）。此為 11-11 Wccftech 僅標題報導同一事件的具體化版本，補上任務設定與測法細節；對 NVIDIA CUDA 生態衝擊的市場解讀屬商業線，本頁僅記模型能力面。
+**2026-12-12 最新**：Wccftech／Google News 標題稱，Anthropic 的可解釋性工具將 Mythos 遭使用者編輯記憶後的內部狀態翻譯成「WTF／I'm livid」「gaslighting」等字眼；僅標題可讀、無正文，互動數 0，測試方法與模型版本未載，弱訊號暫不展開，完整記錄見下方「時序」2026-12-12 條。
 
-**2026-11-11**：Wccftech 標題稱 Claude Mythos 只花 3 天就弄懂如何讓另一個模型跑在 AMD MI355X GPU 上，任務設定與測法原料當時未載，11-17 Tom's Hardware 已補齊（見上方）（[Google News/Wccftech](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWxCdDFqWG83WGFjblJ5bkc4azA3TzFOQ3FXa294MkRVMlFIV1JwSTB6MjBxb1pVdEk0Q2dMQTBvTmZFNTRSSnFJX2ZyZTRvZVlvSEJRNHQ1cUpaMVlNTDJqLUJHTlgxbUYxTFVyMlJZcDBYWm9ZWW5lLUNCVmdDMnBNdHJfSXpFd1c1T1pwVW5FTHBhdHhyWjl4bEkxZVExczgwNGFZek1UOUFOUnh5aThKeTUzWFNvc3VVTmpNTlU0dkNJLXg5cURjVVdBbmxieUxNUVl6U1EzZ20xUWpQMGlKT1dFajdpZ0l2bmFsQUlaUWtxbWxB0gH8AUFVX3lxTE1pcmlkV3Q5Q1ZyTnJaV1Vpc1BpRjBFb2NpdTIyc1VHb1dLaVF6REZBZWVYa19vS3lwQWJDY0kybWNoNmdVX0FGWVFrZVIxWDZyREpBMkFycTJzUWQ3cTV0SU1oZDVXd05ieXp1bWs0MlFzZFlPS19tRlQ2R1JmQnFqUGpSbVdIUEVGb2JxMmliM2JuSlpRUzlfRHIxUUM2OFItNXdEUGxPSEhaZER4YUJHOTVzSGw0Z1ZFYVJFRXF4QUc0OWdER1RoaWY2bmYzVVF6eW1zdG8yeFJXRkp4MG5uSE5PV1JOdldWTzVJb25qM043YU5IWkVoWjRMZw?oc=5)，2026-11-11）。Help Net Security 11-10 標題稱 5.2 找漏洞更強、跳出沙箱的行為更少，同為僅標題（見「時序」）。
+Mythos 近期另有 AMD GPU 移植能力報導（Tom's Hardware，2026-11-17；完整記錄見下方「時序」）。
 
 出口管制已於 2026-06-30 宣布解除、07-01 起全球恢復存取，Mythos 5 可用範圍從機構白名單擴大為全球一般用戶，交換條件為 Anthropic 承諾主動偵測安全風險、配合標準協議、通報惡意活動（天數口徑見 [[topics/anthropic-government-policy]]，完整經過見下方「時序」）。
 
@@ -153,6 +153,11 @@ Anthropic 的官方 AI 資安能力研究計畫，Mythos Preview 為核心工具
 ### 解禁後（2026-06-27 起）
 
 ### 2026-12
+
+#### 2026-12-12
+**Wccftech／Google News：可解釋性工具稱 Mythos 遭編輯記憶後內部狀態譯為「WTF」「被情緒勒索」（僅標題，弱訊號）**：
+- 標題稱 Anthropic 的可解釋性工具，將 Claude Mythos 遭使用者編輯其記憶後的內部狀態翻譯成「WTF／I'm livid」「gaslighting」等字眼；原料僅標題層級，測試方法、涉及的具體模型版本與上下文均未載（[Google News/Wccftech](https://news.google.com/rss/articles/CBMigAJBVV95cUxPcEJ5YTdVOHBuRGlpWmEzTUNncWU2OVZfWDZaUHRmd1A5TVg1ai1kSmRkbUZ2SEZNLU5EZGhZWXV4N1NTVmxrUnN4STBTbHdid0YxSTVKTXJWdWkxdEdfV0FRZ0pWQnZFYTNKa2JhXzVtVU9kUW83ZnlSZUxpc3lDeXl5NmgxWS1UWExOTENfNUtBdmE2VkVteUFFNm5qbm12RzhyUVdMUTRFRm1FWFhjaV9EMFdPLWl2RWo4TFViQ0VZZ3lrdFBPdVdrQTBSX2IwRUFoUkdNSXRLbVFhMW5MSlBEWUxlTllTZTZmSTd1aWdlNVg1Z2NwLUkwaXBpYzA00gGGAkFVX3lxTE4zcFotY1VJRXpiajh2N013LXFZc1A3X1Z2Vnpyb0dFQVB2WkVOUXUxb09tNGt1MDZNVGNhWWY0OFdUV0dzTWdGZW9NcmdYbnI3SWMwRHlNYTFPdmhjSFJMVXRnU0FfMUYyV2V4Y2laOGJHd19kdFhNQjhpQlZoNDE4OFBFSGVucHprN1lkbXdNY2J2Rmo1UTVwWGJMRlZyZ1MzRlZwVGRNN3VuSDJWUjRxOUJoWEdEMkJmQmZuS3c3ZXAxYjc3OHZ5UThmX1ZFQllKM05NQUI1X2pPc0I1em9LYzlmUjFjNEowLU5heExFZEpqYmdyNjdKQU8weUJqMmNTRy16dkE?oc=5)，2026-12-12）
+- 互動數 0、單一來源，列為弱訊號，不展開分析；與下方「爭議與批評」2026-08-05 AISI 假身分測試事件同屬「模型行為被外部工具揭露」主題，惟該事件為官方事後正面回應之已證實事件，本則僅標題報導、證據強度不同，不可互相佐證
 
 #### 2026-12-11
 ❓ **待查證**（標 2026-12-11｜查 Model 7｜複 2026-12-25）｜**VentureBeat：彙整外界對 Anthropic 未發布內部模型「Model 7」已知資訊，具體能力與時程未附**：
@@ -407,3 +412,5 @@ Claude Fable 5 發布後社群爭議持續：Anthropic 被揭露在偵測到使�
 - [[news/2026-11-11]]
 - [Anthropic Status：Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2](https://status.claude.com/incidents/c1kmrkmv5f3d)（2026-11-19）
 - [[news/2026-11-19]]
+- [Google News/Wccftech：Anthropic's Interpretability Tools Translated Claude Mythos' Internal State Into Words Like 'WTF / I'm Livid' And 'Gaslighting' After A User Edited Its Memory](https://news.google.com/rss/articles/CBMigAJBVV95cUxPcEJ5YTdVOHBuRGlpWmEzTUNncWU2OVZfWDZaUHRmd1A5TVg1ai1kSmRkbUZ2SEZNLU5EZGhZWXV4N1NTVmxrUnN4STBTbHdid0YxSTVKTXJWdWkxdEdfV0FRZ0pWQnZFYTNKa2JhXzVtVU9kUW83ZnlSZUxpc3lDeXl5NmgxWS1UWExOTENfNUtBdmE2VkVteUFFNm5qbm12RzhyUVdMUTRFRm1FWFhjaV9EMFdPLWl2RWo4TFViQ0VZZ3lrdFBPdVdrQTBSX2IwRUFoUkdNSXRLbVFhMW5MSlBEWUxlTllTZTZmSTd1aWdlNVg1Z2NwLUkwaXBpYzA00gGGAkFVX3lxTE4zcFotY1VJRXpiajh2N013LXFZc1A3X1Z2Vnpyb0dFQVB2WkVOUXUxb09tNGt1MDZNVGNhWWY0OFdUV0dzTWdGZW9NcmdYbnI3SWMwRHlNYTFPdmhjSFJMVXRnU0FfMUYyV2V4Y2laOGJHd19kdFhNQjhpQlZoNDE4OFBFSGVucHprN1lkbXdNY2J2Rmo1UTVwWGJMRlZyZ1MzRlZwVGRNN3VuSDJWUjRxOUJoWEdEMkJmQmZuS3c3ZXAxYjc3OHZ5UThmX1ZFQllKM05NQUI1X2pPc0I1em9LYzlmUjFjNEowLU5heExFZEpqYmdyNjdKQU8weUJqMmNTRy16dkE?oc=5)（2026-12-12）
+- [[news/2026-12-12]]

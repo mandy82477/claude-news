@@ -31,11 +31,11 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-11
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-12
+**最後新聞更新：** 2026-12-12
 
-> **最新動態**（2026-12-11）
-> - **市場氛圍**：Bloomberg 稱 Anthropic 即將迎來上市後華爾街的檢驗、市場疑慮正在消退，惟報導僅標題層級，未附新股價或分析師數字
+> **最新動態**（2026-12-12）
+> - **指數納入**：Yahoo Finance 稱 12-21 納入 Nasdaq-100 屬指數重新平衡一環，CoreWeave 同批被剔除；權重與生效細節未見報導
 
 **怎麼讀這頁：** 上半是現況（五格表、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
 
@@ -84,7 +84,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 - **股價相對 $83**：11-24 首次跌破發行價（[Reuters](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)）；11-25 一度跌到 74 美元（[Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5)）；11-27 收復 83 美元（[Coinpaper](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjNzal9RMjVmcjNsZV9US214MmdJNExvdnlsSW9sQmhOTFU5LU9HWEdqdGxBeWI1M2RjNElfQ055TTZHVkt3QktkcE9jNlJ0ak9pR2VLNGRNNnVUdVpJWTNlcElPNFE2R2JERmpQWjJtU1VkaWpiY1lVSy15dUdpQnM0bVFoMkVZdGNCRUdpS3E0ODVGSlE?oc=5)；Yahoo Finance、IBD 標題同指站回發行價之上）。各日收盤價沒有一手來源，不寫數字；11-20 的「跌 9%」見上方首日結果表。
 - **同步私募**：七家公司買 313,253,007 股 N 類、約 $260 億，與公開發行同價 $83（[官方](https://www.anthropic.com/news/ipo-close)，11-20）。
 - **信評**：KBRA 已給非投資等級最高一級（FT，2026-10-17 報導）；三大信評機構尚未公布。上市前另有 FT 引 Blackstone 的 BB 級預期（見 [[#S-1 揭露了什麼]]）。WSJ（2026-11-23）稱華爾街分析師預期公司約 $9,000 億資本支出承諾將使舉債評等落在垂圾級而非投資級，與 BB 級預期方向一致，仍非正式評等。
-- **指數納入**：12-21 納入 Nasdaq-100（三家財經媒體，12-04；官方未公告權重），判讀見 [[topics/market-signals-ipo]]。
+- **指數納入**：12-21 納入 Nasdaq-100（三家財經媒體，12-04；官方未公告權重），判讀見 [[topics/market-signals-ipo]]。12-12 Yahoo Finance 跟進稱屬指數重新平衡的一環，CoreWeave 同批被剔除；具體權重調整與生效細節仍未見報導。
 
 **估值算術（本頁計算，2026-08-29）：**
 - 撐起 $2 兆估值反推需**第 10 年（約 2036）營收 $1.2 兆**（隱含稅後營業利益 $3,600 億），前提為稅後營業利益率 30%、資金成本 10%、10 年達成熟期；若成熟期拉長至 15 年，門檻升至接近 $2 兆（Yahoo Finance，08-21／08-23）
@@ -404,6 +404,9 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-12
+- **[IPO 追蹤，僅標題可用] Yahoo Finance：Anthropic 納入 Nasdaq-100、CoreWeave 同批被剔除，屬指數重新平衡一環**：與既有 12-04「12-21 納入 Nasdaq-100」記錄同一事件，新增「CoreWeave 同批被剔除」細節；生效日期與對追蹤型基金的實際影響未附（Google News/Yahoo Finance）
 
 #### 2026-12-11
 - **[IPO前瞻，僅標題可用] Bloomberg：稱 Anthropic 即將迎來上市後華爾街的檢驗，市場疑慮正在消退**：報導僅標題層級，具體股價表現與分析師評論未附（Google News/Bloomberg.com）
