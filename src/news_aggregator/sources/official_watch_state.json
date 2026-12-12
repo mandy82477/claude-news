@@ -59,6 +59,7 @@
       "https://code.claude.com/docs/en/ship-command.md": "Get a pull request ready with /ship and /steward",
       "https://code.claude.com/docs/en/ship-command-troubleshooting.md": "Troubleshoot /ship and /steward",
       "https://code.claude.com/docs/en/code-review-local.md": "Review locally with /code-review",
+      "https://code.claude.com/docs/en/eval-builder.md": "Test and tune code review with /eval-builder",
       "https://code.claude.com/docs/en/ultrareview.md": "Find bugs with ultrareview",
       "https://code.claude.com/docs/en/security-guidance.md": "Catch security issues as Claude writes code",
       "https://code.claude.com/docs/en/claude-security.md": "Scan your codebase for vulnerabilities",
@@ -228,17 +229,17 @@
       "https://code.claude.com/docs/en/agent-sdk/typescript-v2-preview.md": "TypeScript SDK V2 session API (removed)",
       "https://code.claude.com/docs/en/agent-sdk/python.md": "Agent SDK reference - Python",
       "https://code.claude.com/docs/en/legal-and-compliance.md": "Legal and compliance",
-      "https://code.claude.com/docs/_llms/fr.txt": "French (223 pages)",
-      "https://code.claude.com/docs/_llms/de.txt": "German (223 pages)",
-      "https://code.claude.com/docs/_llms/it.txt": "Italian (223 pages)",
-      "https://code.claude.com/docs/_llms/jp.txt": "Japanese (223 pages)",
-      "https://code.claude.com/docs/_llms/es.txt": "Spanish (223 pages)",
-      "https://code.claude.com/docs/_llms/ko.txt": "Korean (223 pages)",
-      "https://code.claude.com/docs/_llms/zh-cn.txt": "Simplified Chinese (223 pages)",
-      "https://code.claude.com/docs/_llms/zh-tw.txt": "Traditional Chinese (223 pages)",
-      "https://code.claude.com/docs/_llms/ru.txt": "Russian (223 pages)",
-      "https://code.claude.com/docs/_llms/id.txt": "Indonesian (223 pages)",
-      "https://code.claude.com/docs/_llms/pt-br.txt": "Brazilian Portuguese (223 pages)"
+      "https://code.claude.com/docs/_llms/fr.txt": "French (228 pages)",
+      "https://code.claude.com/docs/_llms/de.txt": "German (228 pages)",
+      "https://code.claude.com/docs/_llms/it.txt": "Italian (228 pages)",
+      "https://code.claude.com/docs/_llms/jp.txt": "Japanese (228 pages)",
+      "https://code.claude.com/docs/_llms/es.txt": "Spanish (228 pages)",
+      "https://code.claude.com/docs/_llms/ko.txt": "Korean (228 pages)",
+      "https://code.claude.com/docs/_llms/zh-cn.txt": "Simplified Chinese (228 pages)",
+      "https://code.claude.com/docs/_llms/zh-tw.txt": "Traditional Chinese (228 pages)",
+      "https://code.claude.com/docs/_llms/ru.txt": "Russian (228 pages)",
+      "https://code.claude.com/docs/_llms/id.txt": "Indonesian (228 pages)",
+      "https://code.claude.com/docs/_llms/pt-br.txt": "Brazilian Portuguese (228 pages)"
     }
   },
   "https://code.claude.com/docs/en/desktop.md": {
@@ -1849,8 +1850,8 @@
     ]
   },
   "https://claude.com/pricing": {
-    "hash": "00834d7a48168a299f474b7c8f0f410df4815605da7ab10845e86345df76c45b",
-    "length": 24784,
+    "hash": "0302c3d6458e083cff04f74556794ab38396a3db5355c997e3d12b9adb542fff",
+    "length": 24764,
     "segments": [
       "$0.01 / MTok",
       "$0.05 / MTok",
@@ -2759,8 +2760,8 @@
     ]
   },
   "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work": {
-    "hash": "3734b96fa43faf6399c0f756437a1eddb218653e3e73c8dbf25f6b0d975c79a2",
-    "length": 8464,
+    "hash": "ba3bdcdb6ea70e6f720369e02fe46493ade8aaf63679a67094e6bc239878082e",
+    "length": 8466,
     "segments": [
       "All Collections Claude Usage and limits How do usage and length limits work? How do usage and length limits work?",
       "Amazon Bedrock",
@@ -2821,8 +2822,8 @@
       "Weekly limits apply across all models, and some plans also have a separate weekly limit for Fable. Weekly limits reset at a fixed time each week that is assigned to your account. Your reset day and time stay the same regardless of when you start using Claude or when your subscription begins, and you receive your full weekly allowance each cycle. You can see your next reset time in Settings &gt; Usage .",
       "What are length limits?",
       "What are usage limits?",
-      "What is the Pro plan?",
       "What is the Team plan?",
+      "What is the Ultra plan?",
       "While you can&#x27;t increase the fixed context window size for your plan, you can use these strategies to maximize available context space and optimize both your context window and usage limits:",
       "Yes. We may adjust usage limits at our discretion to manage capacity and ensure fair access to all users. For example, we may limit your usage with weekly and monthly caps or model and feature usage. We don&#x27;t guarantee uninterrupted service.",
       "You can see how much you&#x27;ve used and the time remaining under Current session in Settings &gt; Usage .",
@@ -2937,8 +2938,8 @@
     ]
   },
   "https://support.claude.com/en/articles/12138966-release-notes": {
-    "hash": "deb7662066ed964df9c02a6ba54ddd34dcd6e327c8a9e1aeba9365b6867f6367",
-    "length": 9901,
+    "hash": "959920bac01d698cd7ba64aa5965953ae61cf5f4e8f1f5a4f729fd043e4f9ac2",
+    "length": 9881,
     "segments": [
       "Add to Preferred Sources English English",
       "Admins running Claude Desktop on a third-party cloud can now see usage by Cowork project tag, such as client, in beta.",
