@@ -20,7 +20,7 @@ wiki 記者 subagent 與 ingest／lint 主編**明文 Read** 的規則檔。**�
 **頁數不寫在這裡**（拆頁波次每改一次就全錯一輪）：
 - 明列頁數 → 讀該記者 `daily.md` 的「負責頁面」表（market 的在 `daily.md` 開頭的「負責頁面：」一句，不是表）
 - 實際認領頁數 → `python scripts/reporter_pages.py --all`（依頁面 `domain` ＋ `pending_handoffs.OWNER_OVERRIDES`，含子頁，是唯一權威口徑）
-- `pages.md` 的節數 → `grep -c '^## ' .claude/reporter-rules/<類別>/pages.md`
+- `pages.md` 的節數 → `grep -c '^## ' .claude/reporter-rules/<類別>/pages.md`（people 沒有 `pages.md`，不適用）
 
 「明列」與「概括覆蓋」的差別很重要：`wiki/CLAUDE.md`「搜尋策略」第 5 路規定，只被「領域＝X 的所有頁面歸本記者」概括條款覆蓋的頁，不算證實會被更新。
 

@@ -3,7 +3,7 @@ apply_edits.py — 一次套用多筆精確字串替換（批次修補，給記�
 
 每個 Edit 工具呼叫是一回合、每回合重算整個 context；同一輪要改多處時，
 把修改寫成一個 JSON 檔、用本腳本一次套用，回合數從幾十降到個位數。
-步驟與邊界見 `.claude/reporter-rules/batch-edit.md`（試點中）。
+步驟與邊界見 `.claude/reporter-rules/batch-edit.md`（試點已結案；選用，只有功能記者的角色檔要求讀）。
 
 用法：
     python scripts/apply_edits.py data/edit-batches/2026-10-11-features.json

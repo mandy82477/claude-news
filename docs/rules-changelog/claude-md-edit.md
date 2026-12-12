@@ -15,3 +15,8 @@
 weekly-report 契約表的右欄指著 `check_weekly_ledger.py` 已改名的 `HEADLINE_SECTION_RE`，`sync_pairs` 沒人登記這一組，靠派 reviewer 人工對照才抓到。這類漂移有固定形狀：規則檔同一行同時寫腳本檔名與 `UPPER_SNAKE`／`name()`。`check_rules.py` 新增 `script_symbols`：掃 `.claude/**/*.md` 與雲端 runbook，命中就查符號存不存在（先查該行點名的腳本，再查全庫腳本——契約表常一列寫腳本名、後幾列只寫符號），全庫都沒有才 FAIL。registry `script_symbols.ignore_symbols` 放 runbook 佔位符（`TARGET_DATE`、`REPO_ROOT`）。初次全庫掃描 0 命中（修完契約表後）。
 
 沒有機械化的三件事，仍靠派 reviewer：同一事實兩個家其中一個過時、「見 X.md」指到已刪的句子、刪 reference 檔後其內容有沒有新家。刪 reference 檔或搬動整節時，派 reviewer 拿舊檔逐段問「有沒有新家」。
+
+
+## 2026-12-12：搬節時的第二個 grep 改為強制
+
+12-05 lint 6j 發現懸置標記語法搬到 `daily-contracts.md` 後，五支程式端字串（含檢查失敗時印給記者看的訊息）與 `wiki/_views/pending.md` 仍指舊檔 `page-templates.md`：影響範圍的反向查詢只掃 `.claude/` 與 `docs/rules-changelog/`，`check_rules.py` 的掃描範圍也不含 `scripts/`、`src/`、`wiki/`，每次搬節都會留下這類殘骸（callout 那組 2026-11 補過一次、懸置這組又漏）。處置：條文加第二個 grep 為強制；懸置語法規格端與消費端各登記一組 `sync_pairs`，讓下次搬節時程式端字串由 `check_rules.py` 看守。

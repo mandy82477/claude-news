@@ -108,7 +108,7 @@ slug | 類別 | page路徑 | item_url | item_title
 - **來源欄含 `＋` 時每個來源各報一筆**：`` `Hacker News ＋Anthropic Blog、Google News / PCMag` `` 代表三個來源都報導了這則，各自轉成一行歸因（`hacker-news`、`anthropic-blog`、`google-news`）。只報勝出來源會讓低流量官方來源在來源記分卡上長期顯示零貢獻——它們幾乎必定在 dedup 輸給 HN／Google News
 - `類別`：你的記者類別（模型/功能/商業/安全政策/社群/人物）
 - `page路徑`：本次寫入的 wiki 相對路徑，不含 `.md`（如 `topics/ai-agent-safety`）
-- `item_url` / `item_title`：日報條目的原始連結與標題。URL 欄不得填「Google News 新聞連結」「CNBC 新聞連結」這類佔位字；原料只有 Google News 轉址時，填該轉址 URL 原文，不得以描述句代替
+- `item_url` / `item_title`：日報條目的原始連結與標題。URL 欄不得填「Google News 新聞連結」「CNBC 新聞連結」這類佔位字；原料只有 Google News 轉址時，填該轉址 URL 原文，不得以描述句代替。**URL 一律從原料逐字複製**，不得憑記憶重打或改寫（Google News 長 URL 尤其）；`slug` 以 `data/source_registry.json` 既有值為準
 
 僅對「今日新增的具體事實」回報歸因，不需回溯補歷史條目；一則事實有多個來源時每個來源各回報一筆。**wiki 正文不加任何 sources wikilink**（來源節點連結機制已於 2026-07-11 撤除）；歸因由主編 append 至 `data/source_attribution.jsonl`，不影響既有 `## 參考來源`（日報連結）寫法。
 

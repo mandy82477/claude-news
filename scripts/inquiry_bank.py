@@ -30,6 +30,18 @@ import random
 import sys
 from datetime import date
 
+_NUM_RE = "[0-9][0-9,.]*(%|倍|萬|億|美元|/Mtok|天)"
+_WIKI = "-- wiki/entities wiki/topics"
+_BASE = 'R=$(git rev-list -1 --before="7 days ago" HEAD)'
+Q1_NEW_NUMBERS_CMD = (
+    _BASE + "; comm -23 "
+    f"<(git diff $R {_WIKI} | grep '^+[^+]' | grep -oE '{_NUM_RE}' | sort -u) "
+    f"<(git diff $R {_WIKI} | grep '^-[^-]' | grep -oE '{_NUM_RE}' | sort -u)"
+)
+"""Q1 候選池指令。2026-12-12 實測（近 7 天）：舊寫法（只取 + 行）36 個數字，其中 19 個
+同時出現在 − 行（行被改寫／位移，非新增）；差集後 17 個。--diff-filter=A 對此為 0（本週無新頁），
+會把改既有頁加的數字全丟，不對症。"""
+
 BANK = [
     {
         "id": "Q1",
@@ -37,10 +49,10 @@ BANK = [
         "question": "近 7 天寫進 wiki 的具體數字，答得出「你哪來的」嗎？",
         "origin": "2026-08-08 pricing 官方查證（懸置 20 天）；CLAUDE_BIZ 96GB 事件同型",
         "probe": [
-            "列近 7 天 wiki 新增的帶單位數字：git diff $(git rev-list -1 --before=\"7 days ago\" HEAD) -- wiki/entities wiki/topics | grep '^+' | grep -oE '[0-9][0-9,.]*(%|倍|萬|億|美元|/Mtok|天)' | sort -u（不可用 reflog 語法——雲端 lint 是 fresh clone，reflog 為空）",
+            "列近 7 天 wiki 新增的帶單位數字（bash）：" + Q1_NEW_NUMBERS_CMD + "——只留「+ 行有、− 行沒有」的數字，被改寫或位移的舊行（− 與 + 各一次）不算新增；不可用 --diff-filter=A（只留整頁新檔，改既有頁加的數字全丟）、不可用 reflog 語法（雲端 lint 是 fresh clone，reflog 為空）",
             "用本週 seed 擲骰抽 1 個數字（同週重跑須同題）",
             "回查：該數字在 news/*.md 或該頁「參考來源」有沒有對應條目／官方連結",
-            "答不出來源 → 依 .claude/reporter-rules/page-templates.md 懸置標記語法標記，或退回對應記者",
+            "答不出來源 → 依 .claude/reporter-rules/daily-contracts.md 懸置標記語法標記，或退回對應記者",
         ],
     },
     {

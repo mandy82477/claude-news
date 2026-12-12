@@ -61,7 +61,7 @@ hierarchy 最自然的衰退是母頁退化成目錄——那正是本原則要�
 
 **判準**：真子頁正文（扣 frontmatter 與 `%%` 備忘）< 80 行，且「最後新聞更新」距今 > 60 天 → lint 當輪併回直接上層，log 記一行。
 
-**偵測端**：`/wiki-lint` 5o 跑 `python scripts/check_page_thickness.py` 的同一趟，一併跑 `python scripts/check_page_thickness.py --thin` 列出候選（欄位：頁、行數、最後新聞更新天數）；輸出為空就回報「無併回候選」。**腳本還沒有 `--thin` 之前，本節判準不生效**——規則與偵測端同批上線，不留手算版本。
+**偵測端（手算，腳本尚無 thin 模式）**：`/wiki-lint` 5o 跑完 `python scripts/check_page_thickness.py` 之後，對同一批 topics／entities 頁逐頁量一次薄度：`python -c "import sys;sys.path.insert(0,'scripts');from check_page_thickness import body_lines,content_pages,WIKI_DIR;[print(f.relative_to(WIKI_DIR),len(body_lines(f.read_text(encoding='utf-8-sig')))) for f in content_pages() if len(body_lines(f.read_text(encoding='utf-8-sig')))<80]"`。輸出的每一頁再對它標頭「最後新聞更新」算天數，> 60 天且非 `-archive`／非 `page_role=redirect`／狀態非 `resolved（封存頁）` 者即候選；候選為空就回報「無併回候選」。**本節判準即日生效，不以腳本是否有 `--thin` 為條件**——手算版本是暫代，`check_page_thickness.py` 加上 thin 模式（輸出欄位：頁、行數、最後新聞更新天數）後把上面的 inline 指令換成 `--thin`，並同批在 `.claude/review-registry.json` 的 `sync_pairs` 登記本節與該腳本互相指認。
 
 **併回必留 redirect 殼**：原 slug 保留標頭＋一行「已併回 [[母頁]]」（`page_role=redirect`），否則週報與外部連結永久斷。
 

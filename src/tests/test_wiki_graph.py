@@ -206,6 +206,30 @@ class CoLanded(unittest.TestCase):
             self.assertEqual(out, [])
             self.assertEqual(n_ign, 1)
 
+    def test_多產品文件URL不算同一則新聞(self):
+        import tempfile
+        rn = "https://support.claude.com/en/articles/12138966-release-notes"
+        rows = [
+            self._row(rn, "a"), self._row(rn, "b"),                 # 排除
+            self._row(rn + "?x=1#top", "a"), self._row(rn + "/", "b"),  # 變體也排除
+            self._row("https://claude.com/pricing", "a"), self._row("https://claude.com/pricing", "b"),
+            self._row("https://example.com/real", "a"), self._row("https://example.com/real", "c2"),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            g, pages, links, ledger, ig = self._fixture(tmp, rows)
+            pages = pages | {"c2"}
+            out, _ = g.co_landed_pairs(pages, links, attribution_path=ledger,
+                                       min_shared=1, ignore_path=ig)
+            self.assertEqual({(a, b) for a, b, *_ in out}, {("a", "c2")})
+            # 兩頁另有真共同新聞時仍列出，且只計真新聞
+            rows.append(self._row("https://example.com/real2", "a"))
+            rows.append(self._row("https://example.com/real2", "b"))
+            g2, pages, links, ledger, ig = self._fixture(tmp, rows)
+            out, _ = g2.co_landed_pairs(pages | {"c2"}, links, attribution_path=ledger,
+                                        min_shared=1, ignore_path=ig)
+            got = {(a, b): n for a, b, n, *_ in out}
+            self.assertEqual(got[("a", "b")], 1)
+
     def test_預設門檻為1_改動需連同docstring實測數字一起改(self):
         import wiki_graph as g
         self.assertEqual(g.CO_LANDED_MIN_DEFAULT, 1)

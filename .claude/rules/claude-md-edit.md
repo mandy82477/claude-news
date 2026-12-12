@@ -20,6 +20,11 @@ paths:
 grep -rn "被修改的檔名" .claude/ docs/rules-changelog/
 ```
 
+**搬節、改節名、改檔名時，第二個 grep 是強制的**——程式端與 `wiki/_views/` 的字串不在上面那條掃描範圍，搬動後會留下指向舊檔的訊息與註解：
+```
+grep -rn "被搬動的節名" scripts/ src/ wiki/_views/ web_reader/assets/
+```
+
 範圍要含 `.claude/agents/`（所有記者角色檔都引用 reporter-rules；**不寫死檔數**——角色檔會增減，寫死的數字必然漂掉）、`.claude/review-registry.json`（registry 登記的檔名與 pattern）與沿革檔。逐一確認每個引用方在修改後仍能正確找到所需規則。若不確定影響範圍，寧可先查、再動手。
 
 ---

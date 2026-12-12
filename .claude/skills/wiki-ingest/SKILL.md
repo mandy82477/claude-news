@@ -147,7 +147,7 @@ python scripts/ingest_metrics.py --date TARGET_DATE
 
 ## 邊界
 
-- 由主 session（本機）或頂層 session（雲端）執行並 foreground 派工；記者不可再呼叫 Agent tool 委派工作。
+- 由主 session（本機）或頂層 session（雲端）執行，記者派工由最上層 session 發出、等完成通知；記者不可再呼叫 Agent tool 委派工作。
 - 繁體中文為主，英文術語保留英文。
 - 所有 wiki 檔案只能建立或修改在 `wiki/`（repo 根下）路徑內；`news/` 目錄唯讀，不可修改日報內容。
 - `wiki/log.md`、`data/source_attribution.jsonl`、`data/pending-handoffs.jsonl` 皆為 append only，不可修改既有條目。

@@ -20,10 +20,10 @@ H7 不可再委派——子 agent 呼叫 Agent／Task 一律擋（shared.md「�
     唯一例外：派工 prompt 帶 `WEB_AUTH_MARK` 的記者放行——/wiki-lint 5c 逾期待查證清算是唯一
     授權記者查外部來源的派工（sweeps.md「5c」）。標記在派工 prompt 裡，只有派工者寫得進去
     （子 agent 不可再委派），記者自己加不了。
-H8 派工參數——主 session 派記者時必須明寫 `model` 與 `run_in_background: false`；
-    派 pipeline agent 必須明寫 `model`（wiki-ingest SKILL 步驟 3：未指定會繼承主 session
-    模型，六記者並行足以打穿配額；背景記者的完成通知回不來）。
-    2026-10-03 起 Agent 工具「未指定 run_in_background 預設背景」，所以只「沒寫 true」不夠，要明寫 false。
+H8 派工參數——主 session 派記者或 pipeline agent 必須明寫 `model`（wiki-ingest SKILL 步驟 3：
+    未指定會繼承主 session 模型，六記者並行足以打穿配額）。`run_in_background` 只擋明寫 `true`
+    的記者派工；欄位缺席或 false 一律放行（fail-open）。記者的完成通知只回得到最上層 session，
+    所以派工者必須是最上層 session、派完等完成通知，不可由背景 agent 代派。
 
 解析錯誤一律放行（fail-open）。
 """
@@ -157,7 +157,7 @@ def check_agent(tool_input: dict, who: str) -> str | None:
     # 「is not False」把 pipeline 的七位記者全擋掉；欄位缺席時放行（fail-open），查證中。
     if is_reporter and tool_input.get("run_in_background") is True:
         return (
-            "記者必須 foreground 派工：明寫 `run_in_background: false`（Agent 工具未指定時預設背景）。"
+            "記者派工不可設 `run_in_background: true`：由最上層 session 派工、等完成通知。"
             "背景記者的完成通知回不到派工 agent，會永久等待。規則：.claude/skills/wiki-ingest/SKILL.md 步驟 3。"
         )
     return None

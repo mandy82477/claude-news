@@ -185,7 +185,7 @@ class TestRetryWindowCoversTheVariance(unittest.TestCase):
         """同一個根因也存在於週更那條線：linkcheck 產報告 → weekly lint 讀它。
 
         linkcheck 延遲超過緩衝時，lint 會讀到上週的 link_health.json，而它的新鮮度
-        門檻是 10 天——7 天的舊報告照樣通過，於是拿上週資料標死鏈而不自知。
+        門檻是 8 天——7 天的舊報告照樣通過，於是拿上週資料標死鏈而不自知。
         （週更只有一班，沒有重試可言，所以這條仍是「一個夠久的緩衝」。）
         """
         linkcheck = REPO_ROOT / ".github" / "workflows" / "weekly-linkcheck.yml"

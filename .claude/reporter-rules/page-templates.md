@@ -144,11 +144,12 @@
 
 ---
 
-→ 見 `.claude/reporter-rules/daily-contracts.md`「Wiki 頁面呈現品質標準」
+## 搬出本檔的兩節
 
----
+- 呈現品質標準 → `.claude/reporter-rules/daily-contracts.md`「Wiki 頁面呈現品質標準」
+- 懸置標記語法 → `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」
 
-→ 見 `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」
+**節名不在本檔**——有腳本以節名定位規格端時，釘 `daily-contracts.md`，不要釘這裡。
 
 ---
 

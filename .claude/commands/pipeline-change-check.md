@@ -15,7 +15,7 @@ argument-hint: baseline | compare
 
 - `articleCount`（文章數）
 - `sourceStatus`：各來源 `{name, ok, count}`（來源分布；回報長度＋`ok=false` 的來源名）
-- 各區塊條目數（**與 `.claude/skills/news-digest/references/format.md` 的八個區塊 emoji 一一對應，新增區塊時兩邊同批加**）：`focus`(📌) / `topStories`(⭐) / `techUpdates`(🔧) / `billing`(💰) / `mediaReports`(📰) / `discussions`(💬) / `topicRadar`(🧭) / `sourceStatus`(📡，記長度)
+- 各區塊條目數（七個真有 JSON key 的區塊，與 `scripts/build_web.py` 的 `SECTION_EMOJI` 對應；新增區塊時兩邊同批加）：`focus`(📌) / `topStories`(⭐) / `techUpdates`(🔧) / `billing`(💰) / `mediaReports`(📰) / `discussions`(💬) / `topicRadar`(🧭)。📡 來源狀態**不在這一組**：`SECTION_EMOJI` 把它映到 `sourceStatusSection`，該鍵不在 digest JSON 裡；📡 的量測走下一列的 `sourceStatus`（`digest_source_table.py` 另產），別重複計
 - `sedimentedToday` 長度與 `bulletin` 是否非空（讀者版投影面，改版常忘）
 - `discussions` 條目中含 `sentiment` 非空值的比率（格式健康 proxy）
 - 各區塊條目中 `body` 非空的比率（解析健康 proxy）；`focus` 無 `body` 欄，改記 `ref_urls` 非空比率
@@ -47,6 +47,6 @@ argument-hint: baseline | compare
 
 ## 注意事項
 
-- 本 skill 不執行 `python -m news_aggregator.main`（不重新抓新聞），只讀既有 digest JSON
+- 本指令不執行 `python -m news_aggregator.main`（不重新抓新聞），只讀既有 digest JSON
 - `baseline` 檔案是工作狀態快照，不是內容產物，不進 git
 - 兩模式皆不修改 `wiki/`、`news/` 任何檔案

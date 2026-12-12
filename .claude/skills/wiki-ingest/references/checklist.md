@@ -9,7 +9,7 @@
 - 依 `.claude/reporter-rules/features/pages.md` 的條目格式寫入「最新功能」區塊
 - 同步更新全覽表的熱度與試用價值
 - 依 `.claude/reporter-rules/features/pages.md`「⭐ 現在值得跟的三件 自動更新規則」覆寫 `## ⭐ 現在值得跟的三件` section
-- 依 `.claude/reporter-rules/features/pages.md`「⚠️ 從你現在的版本升上去，會遇到什麼 自動更新規則」更新 `## ⚠️ 從你現在的版本升上去，會遇到什麼` section
+- 依 `.claude/reporter-rules/features/pages.md`「⚠️ 升級前要知道的預設值與破壞性變更 自動更新規則」更新 `## ⚠️ 升級前要知道的預設值與破壞性變更` section
 
 **`wiki/index.md`**
 - 彙整所有記者回報的 `index.md 狀態變更` 欄位，逐一更新

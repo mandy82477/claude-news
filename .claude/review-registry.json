@@ -845,7 +845,7 @@
       ],
       "patterns": [
         "逾期待查證清算",
-        "5i\\. 安全政策兩頁結論表退場複查",
+        "5i\\. 安全與政策四表結論退場複查",
         "5j\\. 商業健康度五表退場複查",
         "5k\\. 社群三張結論表退場複查",
         "5l\\. 模型頁世代表複查"
@@ -1033,7 +1033,8 @@
         ".claude/skills/weekly-report/SKILL.md"
       ],
       "patterns": [
-        "凍結(存檔|原則)"
+        "凍結(存檔|原則)",
+        "補掃"
       ],
       "_note": "2026-08-22 加入。W34 踩過：涵蓋窗只在開工當下盤點，雲端 pipeline 執行期間續產日報，週報遂以「這幾天沒有日報」對實際存在的新聞下「本週零命中」，並把 WIRED 浮水印繞過報導漏成「無人復現」的結案。weekly.md 步驟 3 第 0 步為此加入收尾補掃，並明文限定只修正會誤導讀者的事實判定、不回頭改選題與深挖——該限定直接引用 weekly-report.md 步驟 5 的凍結原則，兩者措辭失步會讓補掃的邊界失效。",
       "_mutate_note": "2026-09-04 lint_health mutate 判過寬（散文即可滿足），收緊"
@@ -1240,7 +1241,7 @@
       "_note": "pattern 容許規格表格的 \\| 逃逸與程式 regex 的 \\s*\\| 兩種寫法，只鎖欄名順序"
     },
     {
-      "name": "日報 emoji 看守補完：📌（今日聚焦）與 📡（來源狀態）在規格與 build_web 解析器必須同在（pair 45 因 app.js 無此二符號涵蓋不到）",
+      "name": "日報 emoji 看守補完：📌（今日聚焦）與 📡（來源狀態）在規格與 build_web 解析器必須同在（app.js 無此二符號，同族 emoji 配對涵蓋不到）",
       "assertion": "all_contain",
       "files": [
         ".claude/skills/news-digest/references/format.md",
@@ -1691,7 +1692,7 @@
         "5g\\. 高引用但停滯",
         "5h\\. 投資訊號回顧環",
         "5m\\. code-quality-decline",
-        "5i\\. 安全政策兩頁結論表退場複查",
+        "5i\\. 安全與政策四表結論退場複查",
         "5j\\. 商業健康度五表退場複查",
         "5k\\. 社群三張結論表退場複查",
         "5l\\. 模型頁世代表複查",
@@ -1991,6 +1992,29 @@
         "<!--\\s*查證|<!-- 查證"
       ],
       "_note": "2026-10-04 加入：只改規格不改閘，新形探針會被活性檢查靜默略過。"
+    },
+    {
+      "name": "懸置標記語法規格端：節名住 daily-contracts.md（程式端指路釘這個節名，搬節時同批改下一組）",
+      "assertion": "all_contain",
+      "files": [
+        ".claude/reporter-rules/daily-contracts.md"
+      ],
+      "patterns": [
+        "\\n## 懸置標記語法"
+      ]
+    },
+    {
+      "name": "懸置標記語法消費端：四支腳本的指路與檢查失敗訊息都指向 daily-contracts.md「懸置標記語法」（搬節時程式端字串會留在舊檔名）",
+      "assertion": "all_contain",
+      "files": [
+        "scripts/check_pending_markers.py",
+        "scripts/pending_markers.py",
+        "scripts/scan_pending_verifications.py",
+        "scripts/gen_wiki_frontmatter.py"
+      ],
+      "patterns": [
+        "daily-contracts\\.md`?「懸置標記語法"
+      ]
     }
   ],
   "coupling_hints": {

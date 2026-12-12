@@ -102,6 +102,38 @@ class TestProbesRunInCloud(unittest.TestCase):
                 )
 
 
+class TestQ1Candidates(unittest.TestCase):
+    """Q1 候選池指令：位移／改寫的舊數字不得算新增。用臨時 git repo，不讀真實 wiki。"""
+
+    def test_只留新增數字_位移舊行不算(self):
+        import shutil
+        import tempfile
+        bash = shutil.which("bash")
+        if not bash or not shutil.which("git"):
+            self.skipTest("需要 bash 與 git")
+        sys.path.insert(0, str(SCRIPTS))
+        import inquiry_bank as ib
+        with tempfile.TemporaryDirectory() as tmp:
+            def sh(cmd, env=None):
+                return subprocess.run([bash, "-c", cmd], cwd=tmp, capture_output=True,
+                                      text=True, encoding="utf-8", env=env)
+            sh("git init -q && git config user.email t@t && git config user.name t && mkdir -p wiki/topics")
+            old = ["第一行 50% 舊數字\n", "第二行 90天 舊數字\n"]
+            Path(tmp, "wiki/topics/p.md").write_text("".join(old), encoding="utf-8")
+            sh("git add -A && GIT_COMMITTER_DATE='2000-01-01T00:00:00' git commit -q --date='2000-01-01T00:00:00' -m a")
+            # 在最前面插一行新數字、改寫第一行（舊 50% 仍在 − 行），第二行不動
+            Path(tmp, "wiki/topics/p.md").write_text(
+                "新增 7.5倍 數字\n第一行 50% 舊數字（改寫）\n第二行 90天 舊數字\n", encoding="utf-8")
+            sh("git add -A && git commit -q -m b")
+            r = sh(ib.Q1_NEW_NUMBERS_CMD)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(r.stdout.split(), ["7.5倍"])
+
+    def test_probe_文字不含_diff_filter_A_建議(self):
+        q1 = next(q for q in __import__("inquiry_bank").BANK if q["id"] == "Q1")
+        self.assertIn("comm -23", q1["probe"][0])
+
+
 class TestCli(unittest.TestCase):
     def _run(self, *args):
         p = subprocess.run(

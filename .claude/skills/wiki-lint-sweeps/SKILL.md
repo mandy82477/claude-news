@@ -22,7 +22,7 @@ disable-model-invocation: true
 | 5f | devpractice 週彙整 | 主編派 devpractice 記者（明寫 `model`） |
 | 5g | 高引用但停滯（frontmatter signal 消費端） | 主編親做，逐頁二選一時派對應記者 |
 | 5h | 投資訊號回顧環（催化劑＋兩週方向結算） | 主編親查 |
-| 5i | 安全政策兩頁結論表退場複查 | 主編親做 |
+| 5i | 安全與政策四表結論退場複查 | 主編親做 |
 | 5j | 商業健康度五表退場複查 | 主編親做 |
 | 5k | 社群三張結論表＋討論兩表退場複查 | 主編派社群記者 |
 | 5l | 模型頁世代表複查（fable-5／opus-5） | 主編親做 |
@@ -34,7 +34,7 @@ disable-model-invocation: true
 
 - **5f 必須排在六記者收報之後**：社群記者的 tools 策展與 patterns 更新先完成，開發實務記者讀到的才是本週最終狀態。
 - **5e 與 5j 同批看 pricing 的「資料截至」**：5j 核對合作表快照日時以 5e 更新後的值為準。
-- 5n 與 5a 同批看官方 CHANGELOG：5a 抓下來的全文可直接給 5n grep，不必抓兩次。
+- 5n 的 CHANGELOG 全文自己抓（5a 只跑 `npm view`，不抓 CHANGELOG），抓法見 `.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5n。
 - 其餘各步互不相依，單步失敗只影響該步，其餘照跑。
 - 雲端執行 5b／5c／5e／5m／5n 前先跑 egress 探測（**不得未探測就跳過**）；5h 不需探測。5n 吃 GitHub，走 `--group github`，與 5m 同組；探測通了但 repo 未授權時照該節「repo 授權不足」段寫。判斷表見 `.claude/skills/wiki-lint-sweeps/references/sweeps.md`「雲端 egress 探測」節。
 

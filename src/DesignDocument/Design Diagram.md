@@ -372,7 +372,7 @@ flowchart LR
 | rebase 撞到 append-only 檔衝突 | `python scripts/resolve_append_only.py`（白名單內 union 自解；白名單外 abort 交人工） |
 | 改質疑題庫 | `scripts/inquiry_bank.py`（加題由主編判定；`--seed` 僅測試用） |
 | 改週報格式／帳本檢查 | `.claude/skills/weekly-report/SKILL.md`＋`scripts/check_weekly_ledger.py` |
-| 改懸置標記語法／偵測 | `.claude/reporter-rules/page-templates.md`「懸置標記語法」＋`scripts/scan_pending_verifications.py`／`check_pending_markers.py` |
+| 改懸置標記語法／偵測 | `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」＋`scripts/scan_pending_verifications.py`／`check_pending_markers.py` |
 | 查/結轉知帳本 | `python scripts/pending_handoffs.py list｜open｜close｜void`（`data/pending-handoffs.jsonl`） |
 | 改記者職責/規則 | `.claude/reporter-rules/<記者>/daily.md`（週更 `weekly.md`、頁面契約 `pages.md`）；三份跨記者共用檔 `shared.md`／`page-templates.md`／`page-lifecycle.md` |
 | 改 wiki ingest 分類表／派工 | `.claude/skills/wiki-ingest/references/classification.md`（分類與派工正典）／`dispatch.md`（prompt 模板）／`checklist.md`（收報核對） |

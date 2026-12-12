@@ -22,8 +22,11 @@ import argparse
 import csv
 import json
 import math
+import shutil
+import subprocess
 import sys
 from collections import defaultdict
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -33,6 +36,13 @@ REGISTRY_FILE = DATA_DIR / "source_registry.json"
 FUNNEL_FILE = DATA_DIR / "source_funnel.jsonl"
 ATTRIBUTION_FILE = DATA_DIR / "source_attribution.jsonl"
 DOMAIN_PC1_FILE = DATA_DIR / "external" / "domain_pc1.csv"
+
+LINK_HEALTH_FILE = DATA_DIR / "link_health.json"
+LINKCHECK_WORKFLOW = "weekly-linkcheck.yml"
+# 與 .github/workflows/weekly-linkcheck.yml 的 cron "17 10 * * 5" 同步（週五 10:17 UTC）
+LINKCHECK_SLOT_WEEKDAY, LINKCHECK_SLOT_HOUR, LINKCHECK_SLOT_MIN = 4, 10, 17
+# GitHub 排程實測最大延遲（小時）：2026-12-12 實測 +17.2h（先前 +13.1h）。超過它仍沒落地才算漏跑
+LINKCHECK_MAX_DELAY_H = 18.0
 
 PSEUDO_K_EMIT = 20   # 收錄率平滑假票數
 PSEUDO_K_WIKI = 10   # wiki 率平滑假票數
@@ -217,6 +227,84 @@ def compute(registry: list[dict], funnel: dict, attribution: list[dict],
     }
 
 
+def last_linkcheck_slot(now: datetime) -> datetime:
+    """now 之前（含）最近一次 weekly-linkcheck 排定時刻（UTC）。"""
+    now = now.astimezone(timezone.utc)
+    slot = now.replace(hour=LINKCHECK_SLOT_HOUR, minute=LINKCHECK_SLOT_MIN, second=0, microsecond=0)
+    slot -= timedelta(days=(now.weekday() - LINKCHECK_SLOT_WEEKDAY) % 7)
+    if slot > now:
+        slot -= timedelta(days=7)
+    return slot
+
+
+def _gh_latest_success(runner=None) -> dict | None:
+    """最近一次成功的 weekly-linkcheck run（{"createdAt": ISO}）；沒有 gh／無權限／逾時一律回 None。"""
+    if runner is None:
+        if not shutil.which("gh"):
+            return None
+
+        def runner():
+            p = subprocess.run(
+                ["gh", "run", "list", "--workflow", LINKCHECK_WORKFLOW, "--status", "success",
+                 "--limit", "1", "--json", "createdAt,updatedAt"],
+                capture_output=True, text=True, encoding="utf-8", timeout=20, cwd=str(REPO_ROOT))
+            return p.stdout if p.returncode == 0 else None
+    try:
+        raw = runner()
+        rows = json.loads(raw) if raw else []
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return None
+    return rows[0] if rows else None
+
+
+def linkcheck_landing(now: datetime | None = None, health_file: Path = LINK_HEALTH_FILE,
+                      gh_runner=None, use_gh: bool = True) -> dict:
+    """weekly-linkcheck 本週有沒有落地。判準看 link_health.json 的 checked_at（lint 實際讀的就是它），
+    gh 的最近成功 run 只用來補充原因；沒有 gh 時退化成只看 checked_at。
+
+    status：landed（本週已落地）／pending（排定時刻後尚在實測最大延遲內，還沒到）／missed（超過仍沒有）／
+    no_report（檔案不存在或讀不出）。非 landed 一律表示 lint 讀到的是上週（或更舊）的報告。
+    """
+    now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    slot = last_linkcheck_slot(now)
+    age_h = (now - slot).total_seconds() / 3600
+    out = {"slot": slot.strftime("%Y-%m-%dT%H:%MZ"), "hours_since_slot": round(age_h, 1),
+           "checked_at": None, "gh": "unavailable", "status": "no_report"}
+    try:
+        out["checked_at"] = json.loads(health_file.read_text(encoding="utf-8")).get("checked_at")
+        checked = datetime.strptime(out["checked_at"], "%Y-%m-%d").date()
+    except (OSError, ValueError, TypeError):
+        return out
+    gh_run = _gh_latest_success(gh_runner) if use_gh else None
+    if gh_run:
+        out["gh"] = gh_run.get("createdAt")
+    if checked >= slot.date():
+        out["status"] = "landed"
+    else:
+        out["status"] = "pending" if age_h < LINKCHECK_MAX_DELAY_H else "missed"
+        if gh_run and gh_run.get("createdAt", "") >= slot.strftime("%Y-%m-%dT%H:%M"):
+            out["note"] = "gh 顯示本週 run 已成功，但本地 link_health.json 還沒同步（先 git pull）"
+    return out
+
+
+def render_linkcheck_landing(r: dict) -> str:
+    head = "## 外部死鏈報告落地檢查（weekly-linkcheck）"
+    base = (f"排定時刻 {r['slot']}（距今 {r['hours_since_slot']} 小時）｜checked_at={r['checked_at']}｜"
+            f"gh 最近成功 run：{r['gh'] if r['gh'] != 'unavailable' else '無法查（未裝 gh 或無權限，只看 checked_at）'}")
+    verdict = {
+        "landed": "✅ 本週報告已落地。",
+        "pending": (f"⏳ 本週報告尚未落地，**讀到的是上週報告**；排定後未滿 {LINKCHECK_MAX_DELAY_H:g} 小時"
+                    "（實測最大延遲），可能仍在延遲內——6g 指標三不得據此標死鏈，結論要寫明讀取時點。"),
+        "missed": (f"⚠️ 排定後已逾 {LINKCHECK_MAX_DELAY_H:g} 小時仍未落地，**讀到的是上週報告**——"
+                   "查 weekly-linkcheck workflow 是否漏跑；6g 指標三本輪不據以標註。"),
+        "no_report": "⚠️ data/link_health.json 不存在或讀不出 checked_at。",
+    }[r["status"]]
+    lines = [head, "", base, "", verdict]
+    if r.get("note"):
+        lines += ["", f"- {r['note']}"]
+    return "\n".join(lines)
+
+
 def render_markdown(result: dict) -> str:
     w, t = result["window"], result["totals"]
     lines = [
@@ -307,10 +395,12 @@ def main() -> int:
     args = parser.parse_args()
 
     result = compute(load_registry(), load_funnel(), load_attribution(), load_domain_scores())
+    landing = linkcheck_landing()
     if args.json:
+        result["linkcheck_landing"] = landing
         out = json.dumps(result, ensure_ascii=False, indent=2)
     else:
-        out = render_markdown(result)
+        out = render_markdown(result) + "\n\n" + render_linkcheck_landing(landing)
 
     # Windows console 常為 cp950，強制 UTF-8 避免中文/emoji 壞掉（同 run_tests.py 做法）
     if hasattr(sys.stdout, "buffer"):

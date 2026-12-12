@@ -186,5 +186,58 @@ class TestRegistryIntegrity(unittest.TestCase):
         self.assertNotIn("sec-edgar", result["unknown_slugs"])
 
 
+class TestLinkcheckLanding(unittest.TestCase):
+    """weekly-linkcheck 落地檢查：重現 2026-12-12 事故（lint 03:04Z 讀到 12-04 的上週報告）。"""
+
+    @staticmethod
+    def _utc(s):
+        from datetime import datetime, timezone
+        return datetime.strptime(s, "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc)
+
+    def _land(self, now, checked_at, gh=None, use_gh=True):
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "lh.json"
+            if checked_at is not None:
+                f.write_text(json.dumps({"checked_at": checked_at}), encoding="utf-8")
+            runner = (lambda: json.dumps(gh)) if gh is not None else (lambda: None)
+            return sc.linkcheck_landing(self._utc(now), f, gh_runner=runner, use_gh=use_gh)
+
+    def test_slot_是最近一個週五1017(self):
+        self.assertEqual(sc.last_linkcheck_slot(self._utc("2026-12-12T03:04")).strftime("%F %H:%M"), "2026-12-11 10:17")
+        self.assertEqual(sc.last_linkcheck_slot(self._utc("2026-12-11T10:16")).strftime("%F"), "2026-12-04")
+        self.assertEqual(sc.last_linkcheck_slot(self._utc("2026-12-11T10:17")).strftime("%F"), "2026-12-11")
+
+    def test_事故重現_讀到上週報告_不斷言失敗(self):
+        r = self._land("2026-12-12T03:04", "2026-12-04")  # 距排定 16.8h，仍在實測最大延遲內
+        self.assertEqual(r["status"], "pending")
+        text = sc.render_linkcheck_landing(r)
+        self.assertIn("讀到的是上週報告", text)
+        self.assertNotIn("漏跑", text)
+
+    def test_超過實測最大延遲仍未落地_為missed(self):
+        r = self._land("2026-12-12T09:00", "2026-12-04")
+        self.assertEqual(r["status"], "missed")
+        self.assertIn("讀到的是上週報告", sc.render_linkcheck_landing(r))
+
+    def test_checked_at_屬本週_為landed(self):
+        r = self._land("2026-12-12T09:00", "2026-12-12")
+        self.assertEqual(r["status"], "landed")
+
+    def test_gh已成功但本地未同步_補充說明(self):
+        r = self._land("2026-12-12T09:00", "2026-12-04", gh=[{"createdAt": "2026-12-12T03:28:45Z"}])
+        self.assertEqual(r["status"], "missed")
+        self.assertIn("git pull", r["note"])
+
+    def test_沒有gh或gh失敗_退化成只看checked_at(self):
+        r = self._land("2026-12-12T09:00", "2026-12-12", gh=None)
+        self.assertEqual(r["gh"], "unavailable")
+        self.assertEqual(r["status"], "landed")
+        self.assertIn("只看 checked_at", sc.render_linkcheck_landing(r))
+        self.assertEqual(self._land("2026-12-12T09:00", "2026-12-12", use_gh=False)["gh"], "unavailable")
+
+    def test_檔案不存在_no_report(self):
+        self.assertEqual(self._land("2026-12-12T09:00", None)["status"], "no_report")
+
+
 if __name__ == "__main__":
     unittest.main()

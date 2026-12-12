@@ -108,3 +108,11 @@
 - `.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5i 補 cyber 網攻表「上限 25 列、滿載時最舊者移出」（與 `.claude/reporter-rules/safety-policy/pages.md` 第 3 條對齊）；5g 回報格式與 log-format 同批加「宣告新鮮度豁免 d」
 - `.claude/review-registry.json` 5c 配對的 name 改為「兩側都必須是探測式、不得寫死雲端跳過」
 - 不做：`.claude/reporter-rules/features/pages.md` 6h 規則蒸餾——該檔在另一個 session 的宣告範圍內（網站連結改版），避免撞檔，留下輪；636 組 coupling hint 維持 warn-only，不建骨架配對（逐組登記成本遠高於它防的漂移，check_rules 檢查 4 已守住已登記的 141 組）；6d 逾 60 天 192 節的刪節評估改為每輪只對最舊的 10 節問（`.claude/skills/wiki-lint-rules-health/SKILL.md` 6d 節同步改），不一次做完
+
+## 2026-12-12：六項規則落地（雲端 lint 判定、本機改條文）
+
+- **5i 改名**「安全政策兩頁結論表退場複查」→「安全與政策四表結論退場複查」：步驟實際管四張表，舊名只剩兩頁；registry 錨點與雲端 runbook 同批改。
+- **5d 降頻節奏**：原條文「隔週抽」沒定義起算輪是抽或跳，11-28 宣告降頻後 12-05 與 12-12 兩輪都照抽、沒有任何檢查抓到。改為綁 ISO 週奇偶（奇數週抽、偶數週跳），不再靠記憶推算輪到誰。
+- **5g 增設「已核免處置」出口**：處置 (a)「確實沒新聞可寫」不會讓 signal 消失，12-12 七頁全判 (a)、下輪必然再入列，條文對「反覆 a」無出口。清單由 `scripts/gen_wiki_frontmatter.py --list-signal` 產出（只改條文、未動腳本，因為門檻的家在腳本）；現況段已明寫無新動態且查核日距今 ≤ 14 天者不列入待處置，只計 e。
+- **5l 護欄由四類改三類**：依官方 2026-11-21 文件（資安／雙重用途生物／窄範圍前沿 LLM 開發）。
+- **併回偵測端**：`.claude/reporter-rules/page-lifecycle.md` 的併回判準原寫「腳本沒有 `--thin` 之前不生效」，整節自我停用；改為手算指令即日生效（腳本尚無 thin 模式，加上後換成旗標並登記 sync_pairs）。

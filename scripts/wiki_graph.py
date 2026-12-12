@@ -539,6 +539,28 @@ Anthropic to nerf its models this hard?」，兩頁講的顯然是同一件事�
 """
 
 
+MULTI_PRODUCT_DOC_URLS = frozenset({
+    # 「一份文件列多個產品」的常態文件：同一 URL 落多頁是文件本身的結構，不是同一則新聞。
+    # 2026-12-12 實測：release-notes 一個 URL 貢獻 33／64 對候選（每次更新列 Cowork、Tag、
+    # Slides、pricing…各一條，記者各歸各頁），pricing 兩份合計 7 對。
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/pricing",
+    "https://platform.claude.com/docs/en/about-claude/pricing",
+    # 以下兩份目前零貢獻，但結構相同（changelog 逐版列多功能、llms.txt 是全站索引）
+    "https://code.claude.com/docs/en/changelog",
+    "https://code.claude.com/docs/llms.txt",
+})
+"""co-landed 排除的共同來源 URL（精確比對，已去 query／fragment／結尾斜線）。
+
+只排除「此 URL 本身是共同來源」的那一則；兩頁若另有別的共同新聞 URL，仍照常列出。
+新增條目前先用 `co-landed --top 999` 看該 URL 貢獻幾對、確認它是多產品文件而非單一事件。
+"""
+
+
+def _norm_url(url: str) -> str:
+    return url.split("#", 1)[0].split("?", 1)[0].rstrip("/")
+
+
 def co_landed_pairs(pages, links, attribution_path=None, top: int = 10,
                     min_shared: int = CO_LANDED_MIN_DEFAULT, ignore_path=None):
     """同一則新聞落地多頁 → 兩頁應互連。回傳 ([(a, b, n, 例標題, 例日期)], 已忽略對數)。
@@ -549,6 +571,7 @@ def co_landed_pairs(pages, links, attribution_path=None, top: int = 10,
         相關實體欄裡有連結就不算缺）
       - 兩頁都仍存在於圖上（帳本會留下已改名／已刪頁的歷史列）
       - 封存頁不列（證據層，原文照搬、不改寫）
+      - 共同來源是 `MULTI_PRODUCT_DOC_URLS`（release notes、定價頁等一份文件列多產品）者不計
     """
     import json
     ledger = Path(attribution_path or (WIKI_DIR.parent / "data" / "source_attribution.jsonl"))
@@ -565,6 +588,8 @@ def co_landed_pairs(pages, links, attribution_path=None, top: int = 10,
                 continue
             url, pg = r.get("item_url"), r.get("page")
             if not url or pg not in pages or _ARCHIVE_RE.search(pg):
+                continue
+            if _norm_url(url) in MULTI_PRODUCT_DOC_URLS:
                 continue
             by_url[url][pg] = (r.get("date", ""), r.get("item_title", "—"))
     tally: dict[frozenset, list] = defaultdict(list)

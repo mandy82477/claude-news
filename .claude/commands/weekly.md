@@ -37,7 +37,7 @@ argument-hint: [YYYY-Wnn]
 
 ### 0. 本機專屬步驟補跑（先做，不可略過）
 
-讀 `.claude/skills/weekly-local-catchup/SKILL.md` 並依其四項執行（5b/5c 等探測式補跑、lint 遺留事項清理、開放迴路掃描與三個數字）。第 3、4 項的輸出原樣抄進本指令的回報；四項產出一律併入步驟 3 的單一 push，不自行 commit。
+讀 `.claude/skills/weekly-local-catchup/SKILL.md` 並依其五項（0–4）執行（5b/5c 等探測式補跑、lint 遺留事項清理、開放迴路掃描與三個數字）。第 3、4 項的輸出原樣抄進本指令的回報；各項產出一律併入步驟 3 的單一 push，不自行 commit。
 
 ### 1. 週報產出（對外交付）
 
@@ -60,7 +60,7 @@ argument-hint: [YYYY-Wnn]
 0. **重掃涵蓋窗與預告探針（在 commit 之前，不可略過）**——重列一次 `news/` 目錄，與步驟 1 寫進週報檔尾的涵蓋窗比對：
    - **有新日報**（開工後才產出者）→ 對這幾份補跑第 (3) 段所有續盯／新開條的查證關鍵字（`<!-- 查證：… -->`，W40 以前為 `｜查證：…`）grep。命中且足以改變某列判定 → **改判該列，並在該列與檔尾標明更正緣由**；命中但不足以改判 → 檔尾註明已補掃。**選題與深挖不回頭改**（`.claude/skills/weekly-report/SKILL.md` 步驟 5 凍結原則），補掃只修正「會讓讀者被誤導的事實判定」
    - **無新日報** → 什麼都不做，繼續第 1 步
-1. commit 範圍與訊息（無變更則跳過）：`git -C REPO_ROOT add weekly/ wiki/ data/source_attribution.jsonl` → `git -C REPO_ROOT commit -m "weekly: YYYY-Wnn 週報＋週度延伸回顧"`；web commit 訊息用 `"web: rebuild YYYY-Wnn（週報＋週度回顧上站）"`
+1. commit 範圍與訊息（無變更則跳過）：`git -C REPO_ROOT add weekly/ wiki/ data/source_attribution.jsonl`，加上本輪步驟寫過的其他 data 帳本（`git -C REPO_ROOT status --short data/` 逐一指名，不整個 add `data/`）→ `git -C REPO_ROOT commit -m "weekly: YYYY-Wnn 週報＋週度延伸回顧"`；web commit 訊息用 `"web: rebuild YYYY-Wnn（週報＋週度回顧上站）"`
 2. **其餘照 `.claude/skills/web-publish/SKILL.md` 的 `Step 4`／`Step 5` 做，本檔不另寫一套**：build 前的閘是 `PYTHON REPO_ROOT\scripts\gate_web_build.py`（**不另外自己跑 `run_tests.py` 再判斷**），擋下時走該檔「gate 擋下時的修復迴圈」、放行後的衍生資料重算與 build、web commit、**單一 push** 與 push 失敗重試，全部以該檔為準；完成回報的 gate 欄抄 gate 輸出的最後一行摘要，不自己改寫措辭
 
 - **Step 5 的 push 重試若帶進新的 `news/*.md`，回第 0 步重跑補掃**——rebase 正是新日報最常進入本機的路徑（W34 病例見沿革檔 `docs/rules-changelog/weekly.md` 2026-08-22）

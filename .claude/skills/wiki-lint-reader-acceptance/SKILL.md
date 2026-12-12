@@ -26,7 +26,7 @@ disable-model-invocation: true
 
 - ✅ 3 跳內找到 → 通過
 - ⚠️ 找得到但超過 3 跳或散在多頁 → 修復：在最相關頁面補 callout / wikilink，或補 index.md 摘要欄
-- ❌ 找不到 → 主編判定是不是結構性缺口：是 → 補頁或補 index 路由（建新頁在雲端記「本機承接」）；否 → 補 callout／wikilink；判定與理由記 log.md
+- ❌ 找不到 → 主編判定是不是結構性缺口：是 → 補 index 路由／callout／wikilink（需建新頁者不在本步，只記頁名，轉 5o 或記「本機承接」）；否 → 補 callout／wikilink；判定與理由記 log.md
 
 **回報格式：**
 ```

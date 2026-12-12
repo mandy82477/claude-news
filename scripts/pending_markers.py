@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """懸置標記的共用解析庫 — audit / scan / check 三支腳本的單一事實來源。
 
-語法規格見 `.claude/reporter-rules/page-templates.md`「懸置標記語法」節。**規格與本檔
+語法規格見 `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」節。**規格與本檔
 的 regex 必須一致**，改一邊要改另一邊。
 
 設計的關鍵決定：**識別錨點不是「待查證」這個詞，而是散文裡不可能出現的 metadata
@@ -31,7 +31,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 WIKI_DIR = REPO_ROOT / "wiki"
 
-# ── 語法 regex（與 .claude/reporter-rules/page-templates.md 規格逐字對應）────────────────────
+# ── 語法 regex（與 .claude/reporter-rules/daily-contracts.md 規格逐字對應）────────────────────
 
 PENDING_RE = re.compile(
     r"(?P<sym>[❓🔎])[ 　]*"
