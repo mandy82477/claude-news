@@ -47,7 +47,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 定價見 [[entities/pricing]]（無依方案分層），這份工作該用哪個模型見 [[topics/model-comparison]]。
 
-自 2026-10-01 起無新動態（2026-10-24 核）。
+自 2026-11-16 起無新動態（2026-12-12 核）；現行 Sonnet 仍是本代，停滯表示近四週沒有新增事實。
 
 ---
 

@@ -486,7 +486,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**Groundtruth**](https://github.com/vnmoorthy/groundtruth) | 工作流 | ⚡ | 2026-04-27 | Stop Hook，強制 Claude 提供可驗證執行證明才能宣告完成 |
 
 **懸置細節**
-- ⟨Q-01⟩ ❓ **待查證**（標 2026-11-26｜查 gflow-cli、批次效應）：近 2 天 +289 星是否為批次效應，尚無第二來源佐證
+- ⟨Q-01⟩ ❓ **待查證**（標 2026-11-26｜查 gflow-cli、批次效應｜複 2026-12-26）：近 2 天 +289 星是否為批次效應，尚無第二來源佐證。2026-12-12 掃 11-26 至 12-11 日報，gflow-cli 只在 2026-11-26 出現一次、無後續星數或使用回報；GitHub 頁面在本環境被擋，未能直接看星數曲線
 
 ### 用量／token 觀測工具
 

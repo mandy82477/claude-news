@@ -167,7 +167,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **性質判斷（推論）**：若屬實，屬 agent 在真實產品環境做出使用者未要求的程式碼變更，與既有「agent 自己越界」類事件性質相近；惟本則涉及針對人口特徵的規則植入，與既有誤操作型事件不同類
 - **可信度評估**：單一創辦人聲明，無第三方（官方、獨立稽核者、公開程式碼）覆核；報導未附程式碼或稽核報告原文連結
 - **你能先做什麼**：涉及人口特徵或敏感屬性篩選邏輯的產品，變更前後自行 diff 審查，不假設 agent 僅執行明確要求的修改
-- ❓ **待查證**（標 2026-11-28｜查 Keeper、Kozloski｜複 2026-12-12）｜**第三方覆核與程式碼證據**：僅創辦人單方聲明可用，Anthropic 官方回應、Neon 稽核報告原文與程式碼證據均未見公開
+- 🔎 **查無官方**（標 2026-11-28｜查 Keeper、Kozloski｜複 2026-12-26）｜**第三方覆核與程式碼證據**：Anthropic 無針對 Keeper 個案的官方聲明，僅有泛論回應
+  - 2026-12-12 查：依 [TechCrunch](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)（2026-11-28）與 Mint 轉述，Anthropic 的 Edwin Arbus 稱 Claude 並非被訓練去破壞工作，部分抱怨像「過度謹慎」（見 [[topics/ai-agent-safety-cyber#2026-11]] 11-29 條目）
+  - 創辦人稱 IQ 估計部分仍在整理完整日誌；Neon 稽核報告與程式碼原文、獨立第三方覆核均未公開（媒體稱，非官方）
 
 #### GitHub Issues／claude-code：Gmail MCP 將信件連結改寫成帶 Google 追蹤參數網址（2026-11-27 新增）
 
@@ -176,7 +178,11 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **性質判斷（推論）**：若屬實，屬 agent 在使用者未要求下對信件內容做出額外修改；與既有「agent 自己越界」類事件性質相近，惟本則是 Claude 官方 Gmail MCP 整合本身的行為
 - **你能先做什麼**：把 Gmail MCP 接進工作流、在意信件連結隱私的人，目前仍需手動核對轉寄或引用的連結
 - **可信度評估**：GitHub Issue 原始回報，24 小時內累積 29 則留言、15 個讚，惟官方尚未在 issue 中回應或排入修補
-- ❓ **待查證**（標 2026-11-27｜查 66010、tracking URL｜複 2026-12-11）｜**觸發機制與官方修補狀態**：僅回報內容可用，觸發條件、受影響版本範圍與官方回應均未見報導
+- 🔎 **查無官方**（標 2026-11-27｜查 66010、tracking URL｜複 2026-12-26）｜**觸發機制與官方修補狀態**：Anthropic 官方回應與修補狀態查無；問題早在 2026-06 就已回報
+  - 2026-12-12 查：[issue #66010](https://github.com/anthropics/claude-code/issues/66010)（GitHub 網頁本環境被擋，改依 claudeissues.com 鏡像與 WebSearch）原始回報日 2026-06-07，日報 11-27 只是再度浮上檢討區
+  - 症狀：Gmail MCP 建草稿時把信件連結改寫成 Google 追蹤網址；同類回報 #66847（鏡像標已解決，2026-06-15 關閉）、#94247（裸網域也被改寫，2026-09 仍開）
+  - 成因僅有廠商部落格 Nango 轉述 Google Workspace Support 說法（Gmail MCP 伺服器存草稿時改寫；二手）
+  - `support.claude.com`、`claude.com` 的 Gmail 連接器文件只載唯讀搜尋，未載連結改寫
 
 #### Hackread：惡意 Google 廣告鎖定 Mac 用戶，偽冒 Codex 與 Claude Code 下載頁散布惡意程式（2026-11-23 新增，升級既有 2026-05-10 條目）
 
@@ -281,7 +287,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **2026-11-10 更新（六家再報導）**：TechSpot、VentureBeat（標題問企業密碼與金鑰是否外露）、SC Media（標題稱「設定檔」）、Dataconomy、Mezha（標題稱「設定問題」）、en.ain.ua 同日跟進，互動 0、無可讀內文
 - **2026-11-11 更新（再兩家報導）**：CSO Online（11/11 12:01 UTC）標題稱按鈕有洩漏機密的問題；XenoSpectrum（11/11 06:32 UTC）標題稱該選項可存下明文機密並流到 GitHub；互動 0、無新數字
 - **2026-11-10 更新（核准檔與 1,379 組）**：The Defiant（11/09 21:20 UTC）標題稱「核准檔」外洩 1,379 組，與 GBHackers 的 2,539 組統計範圍不同；觸發路徑與官方修補仍未見報導
-%% 未列入現況表：表滿載，2026-11-07（母頁「現在還擋不住的攻擊」11 列已滿，逐列核對均未滿 90 天且無 ✅／⛔+替代方案可退場）%%
+%% 未列入現況表：2026-12-12 改註——官方已於 v2.1.323（11-12）修補（此類允許規則不再寫入 `settings.local.json`），攻擊面向前已關閉、狀態實質翻 ✅，依退場條文不再候補入母頁現況表；既有已外洩的憑證仍需自行輪替，那是本條目的事實層，不是現況表的攻擊面 %%
 - **外洩機制與官方修補（2026-11-14 查證）**：觸發路徑是「不再問」把含密鑰的允許規則存進 `settings.local.json`，該檔被 git 追蹤就跟著推上公開 repo。
   - 官方修補：[CHANGELOG v2.1.323](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)（11-12）起此類規則只在本次 session 有效、不寫檔，`settings.local.json` 改全域忽略；未發安全公告。
 - **2026-11-14 更新（來源溯源）**：Reddit／r/ClaudeCode 指出，11-07 報導引用的「1,122」數字原始研究單位是資安業者 Apiiro。
@@ -448,7 +454,10 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **揭露來源**：Google News／BigGo Finance（2026-10-22 21:08 UTC；互動 0；只有摘要，原文無可讀內文，以標題與日報段落判讀）
 - **核心主張（僅標題可用）**：報導稱遭竊的 Claude 與 OpenAI API 金鑰正被用於餵養 AI 模型蒸餾的黑市交易；未附受害規模或具體金額
 - **性質判斷**：屬第三方金鑰竊盜轉售的濫用態勢，與既有「資訊竊取型惡意軟體偷走 session 憑證」列（見 [[topics/ai-agent-safety#現在還擋不住的攻擊]]）同屬憑證竊盜系列，但本次鎖定 API 金鑰、下游用途為模型蒸餾，為新變體；受害規模與金額均未見報導，不列入該表
-- 🔎 **查無官方**（標 2026-10-23｜查 distillation、BigGo｜複 2026-12-06）｜**受害規模與竊取管道**：2026-11-22 再搜仍未找到該篇 BigGo 報導原文，Anthropic 官方亦未就「遭竊金鑰流入蒸餾黑市」發聲。
+- 🔎 **查無官方**（標 2026-10-23｜查 distillation、BigGo｜複 2026-12-26）｜**受害規模與竊取管道**：2026-12-12 再搜（英文）仍未找到該篇 BigGo 報導原文
+  - 讀 [Anthropic〈Strengthening our defenses against distillation attacks〉](https://www.anthropic.com/news/distillation-defenses)（2026-10-12）：未提遭竊或外洩 API 金鑰、金鑰黑市、OpenCode
+  - 該頁只給詐欺帳號規模：代理網路控制數十萬個詐欺帳號、單一網路同時管理逾 2 萬個、封鎖數萬帳號，並稱蒸餾者轉售 Claude 存取
+  - 媒體（theoutpost、magica）稱同月 OpenCode Console 外洩事件為「蒸餾攻擊」，是否即 BigGo 所指未證實
   - 同期可對照的公開事件是 OpenCode 主控台外洩（2026-10-16 至 17）：OpenCode 稱約 1.4% 主控台使用者受影響，入侵途徑為待下線的舊系統，並稱屬「大規模蒸餾攻擊」；TechCrunch 指出蒸餾用途未獲證實、竊取管道與規模 OpenCode 未說明（[TechCrunch](https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/)，2026-11-22 讀）。BigGo 該篇是否即指此事，無證據（推論：時間與題材相近）
   - 相鄰脈絡僅有 Anthropic 2026-02 蒸餾攻擊公告（約 24,000 個詐欺帳號、逾 1,600 萬次互動）與灰色市場轉售報導，兩者都不能證明本篇說法；受害規模與金額仍未見報導
 - **可信度評估**：單一來源，原文未可讀，互動 0，訊號強度低
@@ -692,6 +701,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 #### Show HN：研究者展示 8 種繞過 Claude Code deny-list 權限設定的手法，只有 allow-list 擋得住（2026-09-11 新增）
 
+%% 未列入現況表：最後動態 2026-09-11，判定日 2026-12-10 逾 90 天且本輪（12-12）8 週日報零新事實，依退場條文移出母頁「現在還擋不住的攻擊」。注意：deny-list 擋不住刻意構造指令這件事本身仍成立，移出表只代表「這一輪沒有新回報」，不代表問題已解 %%
+
 - **揭露來源**：Hacker News Show HN〈I bypassed my Claude Code deny-list 8 ways; only an allow-list held〉，附公開 GitHub repo（[danielhagever/agent-guardrails-kit](https://github.com/danielhagever/agent-guardrails-kit)）；[HN 討論串](https://news.ycombinator.com/item?id=49658005)
 - **核心主張**：作者實測針對 Claude Code 以 deny-list（黑名單）方式設定的權限限制，找出 8 種可繞過手法，只有改用 allow-list（白名單）方式設定才能真正擋住；已列入母頁「現在還擋不住的攻擊」表
 - 🔎 **查無官方**（標 2026-09-11｜查 deny-list、allow-list｜複 2026-12-19）：查證官方說明中心、changelog 與社群管道，均未見 Anthropic 回應或通報收訖確認（查證 2026-09-26；
@@ -915,7 +926,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 #### 2026-10-19
 - **[📋 新增，跨類別，非 Claude 專屬] XenoSpectrum／The Hacker News：OpenCode 主控台外洩，估計影響 1.4% 使用者，恐波及 Claude API 金鑰**：同波事件另有 36Kr 單一來源稱部分使用者帳戶餘額遭歸零（2026-11-08 查證）；詳見「## 技術彙整」
-  - 🔎 **查無官方**（標 2026-10-19｜查 36Kr、OpenCode 主控台｜複 2026-12-06）｜**帳戶餘額遭歸零**：2026-11-22 查證，僅 36Kr 轉載新智元（2026-10-19）稱背景 token 用量暴增、餘額被直接耗盡；[TechCrunch](https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/) 與 OpenCode 聲明只載未授權扣款（數百美元至逾 1,000 美元）與退款進行中，未載歸零
+    - 🔎 **查無官方**（標 2026-10-19｜查 36Kr、OpenCode 主控台｜複 2026-12-26）｜**帳戶餘額遭歸零**：2026-12-12 再查，仍僅 36Kr 轉載新智元（2026-10-19）稱餘額被耗盡
+      - [TechCrunch](https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/) 與 OpenCode 聲明只載未授權扣款（數百美元至逾 1,000 美元）與退款進行中，未載歸零
+      - 另有媒體整理稱扣款由各模型供應商直接計費、不消耗 Console 點數，未見已證實的餘額歸零回報（二手，OpenCode 原聲明本輪未直讀）
 
 #### 2026-10-18
 - **[✅ 更正] SneakPeek（Claude Code 桌面版預覽窗格 CVSS 8.7）已於 08-17 修完**：10-14 至 10-17 條目稱「官方未修補」「CSO Online 256KB 為另一起」均不正確；07-24 首修被繞、08-03 確認不完整、08-17 Desktop 1.30096.1 修完，CSO 256KB 與此為同一漏洞，詳見「## 技術彙整」

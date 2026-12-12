@@ -207,7 +207,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
   - **唯一例外**：Claude Meetings 通話中建立的 artifact 至 **2027-02-10** 前免費（[官方說明](https://claude.com/resources/articles/claude-meetings)）
   - **方案範圍**：Pro／Max／Ultra／Team／Enterprise 的 beta；Team 預設開啟，Enterprise 需管理員開啟
 - **usage credits 到期規則（官方說明中心 [Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-11-14 查證）**：**2026-12-07 之前買的不會到期**；該日起買的在購買日後 **12 個月**到期，到期未用的從餘額移除
-  - 🔎 **查無官方**（標 2026-11-07｜查 usage credits、Japan、expiration｜複 2026-12-12）：官方只寫「部分國家到期日可能不同」「某些司法管轄區到期日有別」，**未點名日本、未載 6 個月數字**，細節指向 [Consumer Credit Terms](https://www.anthropic.com/legal/consumer-credit-terms)（本輪未逐條讀該條款）
+  - **地區例外（2026-12-12 查證）**：[Consumer Credit Terms §B.2](https://www.anthropic.com/legal/consumer-credit-terms) 載明**居住日本者 2026-09-10 起購買的 usage credits 於購買日後 6 個月到期**（早於全球 12 個月規則）；加拿大、台灣居民的 credits 不到期。說明中心頁面本身僅寫「部分國家到期日不同」，未點名國家
 - **✅ 2026-11-06 官方定價文件新增｜web search 用量計費規則補充**：每次 web search 使用只算一次，不論回傳結果數；執行過程中出錯的 web search 不計入用量。同批自頁面移除 Claude Haiku 3.5 定價列（來源：[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，2026-11-06）
 - **✅ 2026-10-30 官方定價頁新增｜Enterprise／API 可依用量與承諾支出談客製折扣**：官方 Plans & Pricing 頁新增問答，載明 Enterprise 與 API 定價可依用量與承諾支出（committed-spend）客製化、提供數量折扣；具體折扣門檻與幅度未公開，需洽業務（來源：[claude.com/pricing](https://claude.com/pricing)，diff 偵測，2026-10-30）
 - **✅ 2026-10-16 查證｜Fast mode 不再標記「research preview」**：官方定價頁拿掉「in research preview」字樣，價格數字不變（來源：[官方定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測）

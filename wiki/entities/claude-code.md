@@ -121,7 +121,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 12-10 MakeUseOf 同向報導、認為「更快忘記」對 session 有益，僅標題層級，具體論點未附。
 - ❓ **待查證**（標 2026-12-04｜查 Vercel、extraction｜複 2026-12-18）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
 - 🔎 **查無官方**（標 2026-12-04｜查 security-review、deprecated｜複 2026-12-18）｜**Release notes 大改版移除 `/security-review`、1M context 等段落**：新增段落見 [[entities/claude-science]]、[[entities/managed-agents]]；移除原因未載。
-- ❓ **待查證**（標 2026-11-26｜查 Google Drive、file browser｜複 2026-12-10）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：尚未正式開放；官方文件與 changelog 未見對應項目。
+- 🔎 **查無官方**（標 2026-11-26｜查 Google Drive、file browser｜複 2026-12-26）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：官方說明中心現只有挑檔器，獨立的檔案瀏覽介面官方未載。
+- 挑檔器用法：聊天按「+」選「Add from Google Drive」、可選最近檔案或貼連結；專案 Files 區可加 Drive（僅私人專案）（[來源](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)，2026-12-12 查證）。
 - **財經媒體（The Motley Fool，2026-11-17）稱 Anthropic 推出「Claude Sheets」屬實**：官方說明中心已有 [Get started with Claude Sheets](https://support.claude.com/en/articles/18324300)（beta，2026-11-10 起，2026-12-05 查證）；非 Claude Code 功能，細節見 [[entities/claude-workspace-suite]]。
 - 🔎 **查無官方**（標 2026-11-07｜查 自動設定、API 金鑰｜複 2026-12-21）｜**Claude Code Cloud 據報新增自動設定 repo 與 API 金鑰**（Google News／FourWeekMBA＋Pasquale Pillitteri，2026-11-07，僅標題）
   - 兩篇低流量轉述來源稱雲端開新任務可自動配置 repo 與 API 金鑰，省去手動初始化

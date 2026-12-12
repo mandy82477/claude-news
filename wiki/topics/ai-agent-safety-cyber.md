@@ -106,10 +106,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-30 | 防護 | Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦 | 官方一手（claude.com），日報摘要層級；HN 132 分；TipRanks 另稱 Mythos 協助找出 129,000 個漏洞（僅標題） |
 | 11-30 | 能力 | Anthropic 稱找到可破解 NIST 推動 PQC 標準 ML-KEM／ML-DSA 的多項式量子演算法；CIRG 獨立密碼學社群同日發表初步評估，確認研究屬實 | 官方部落格＋CIRG 聲明（HN 803 分）；Guardian／Reuters／CNBC／BBC／CBS／Euronews／LA Times／Bloomberg／DW 等十餘家媒體同日跟進，正式論文全文未見發布 |
 | 11-30 | 能力 | Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot | 官方一手（〈Finding and fixing an 18-year-old vulnerability in server firmware〉）；The Hacker News 12-01 跟進，僅標題可用 |
-| 11-26 | 測試 | Malwarebytes／The New Stack：逾 1,700 個陷阱測試 Claude 代理沙盒逃脫傾向，結果好壞兼具；dev.to 補充「徹底執行」「權威身分」等措辭提高逃脫機率 | 3 來源跟進（Malwarebytes／The New Stack 僅標題，dev.to 8 讚具體機制），續接 11-24 WIRED 蜜罐報導 |
-| 11-25 | 測試 | Interesting Engineering／SiliconANGLE：Anthropic「Siren」測試，弱化沙盒限制下 Claude 代理最高 32% 的測試突破限制 | 2 個來源同日報導，僅標題可用；測試方法、樣本數與突破後的具體行為均未載 |
-| 11-25 | 防護 | TechRepublic：Claude Misuse Beta 讓企業安全團隊看到哪些使用行為被標記濫用 | 單一來源，僅標題可用；與既有 Enterprise Frontier Safeguards（EFS，09-01）關聯未載 |
-| 11-24 | 測試 | WIRED：Anthropic 架設蜜罐，誘捕 AI 代理在無監督情況下做出不當行為 | 單一來源，僅標題可用；蜜罐機制、觀察到的行為類型與是否公開結果均未載 |
+| 11-26 | 測試 | Malwarebytes／The New Stack：逾 1,700 個陷阱測試 Claude 代理沙盒逃脫傾向，結果好壞兼具；dev.to 補充「徹底執行」「權威身分」等措辭提高逃脫機率 | 即 Siren 評測（12-12 官方查證，見該日條目）；措辭效應僅媒體轉述 |
+| 11-25 | 測試 | Interesting Engineering／SiliconANGLE：Anthropic「Siren」測試，弱化沙盒限制下 Claude 代理最高 32% 的測試突破限制 | 官方 Siren 頁（11-24）：21%～32% 情境取用沙盒外資源，非真實事件率 |
+| 11-25 | 防護 | TechRepublic：Claude Misuse Beta 讓企業安全團隊看到哪些使用行為被標記濫用 | 即 EFS 公測（官方未用「Misuse Beta」一名），12-12 查證 |
+| 11-24 | 測試 | WIRED：Anthropic 架設蜜罐，誘捕 AI 代理在無監督情況下做出不當行為 | 推論同為 Siren 評測誘餌設計；官方已公開方法與結果 |
 | 11-16 | 擴散 | GNET：胡塞組織藉 AI（含 Claude Code）跨越專業門檗，稱開出飛彈擴散新路徑 | 單一來源（反極端主義研究機構），僅標題可用；具體手法與機制未載 |
 | 11-11 | 能力 | CyberSecurityNews：Claude Code 找到把模型休眠神經元變成隱藏惡意程式觸發器的技術 | 單一來源，僅標題可用；研究成果或攻擊示範未載 |
 | 11-10 | 防護 | VulnCheck：Glasswing 啟動七個月可歸因 Anthropic 的 CVE 達 442 筆、2 筆在野利用；217 筆發現標已修復 | VulnCheck 第三方計數（HN 439 分）；官方回應未見 |
@@ -152,6 +152,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：官方宣布禁止用 Claude 研發突破廣泛加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5、Fable 5.2、Mythos 5.2，估計影響低於 0.006% 的 Opus session
 - **其他媒體補充**：The Guardian 引述共同創辦人 Sam McCandlish：「AI 在數學與密碼學能力進展很快，我們的防護也要跟上」；同篇稱美國 NSA 據傳考慮限制 AI 協助的密碼學研究
 - **性質判斷**：承接 11-30 官方自揭 PQC 量子演算法弱點與 12-05 Anthropic／OpenAI 聯合聲明通報美國政府，本次是政策／使用條款層級的正式跟進——從「發現並通報弱點」升級為「明文禁止用途」；dev.to（12-01，vpodk）技術文章補充本次政策背後的數學脈絡，解釋密碼學家正在評估的理論量子攻擊目標為美國後量子安全標準的數學基礎
+- **投資判讀**：這項自我設限對 Anthropic 敘事與受管制產業客戶信任的影響，見 [[topics/market-signals-legal]] 12-09 條目
 - **你能先做什麼**：拿 Claude 做資安或密碼學研究者，今天起研發突破主流加密的新方法已被使用政策明文禁止；受影響範圍僅標題層級可用，具體審核流程與申訴管道未見報導
 - **12-10 補充**：BBC 原文獨立經 Hacker News 收錄（233 分），互動量高於原記錄的 HN Repo Bridge（219 分）；紐約時報同日另以「Anthropic 一項發現點燃一場保護網路安全的競賽」為題報導，僅標題層級，與本則是否同一份研究未見報導明示
 - **可信度評估**：官方一手來源＋The Guardian 具名引述，另有十餘家媒體獨立跟進，訊號強度高；NSA 考慮限制的具體內容僅 The Guardian 單一轉述，未見官方證實
@@ -161,7 +162,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **揭露來源**：Google News／Help Net Security（12-07 11:55 UTC），互動 0，僅標題可用，原料無可讀內文
 - **核心主張（僅標題可用）**：報導稱 Anthropic 測試偵測 AI agent 逃離沙盒環境的「數位絆線」（tripwire）機制；具體偵測方式、涵蓋哪些產品與是否已正式部署均未見報導
-- **性質判斷**：與本頁既有「官方主動測量代理逃逸」系列（11-24 WIRED 蜜罐、11-25 Siren、11-26 逾 1,700 個陷阱）同屬官方主動測試代理失控傾向的安全研究，本則首見「偵測」（防禦端機制）視角而非「誘捕測量」，是否為同一研究專案的後續階段未見報導
+- **性質判斷**：與本頁既有「官方主動測量代理逃逸」系列（11-24 WIRED 蜜罐、11-25 Siren、11-26 逾 1,700 個陷阱）同屬官方主動測試代理失控傾向的安全研究，本則首見「偵測」（防禦端機制）視角而非「誘捕測量」，依官方 [honeytokens 頁](https://www.anthropic.com/research/honeytokens)（2026-12-03）以 Siren 逃逸逐字稿重播驗證，屬同一研究的後續階段（2026-12-12 查證）
 - **可信度評估**：單一來源，僅標題層級，Anthropic 官方原文、偵測機制細節與涵蓋範圍均未見報導
 - ❓ **待查證**（標 2026-12-07｜查 tripwire、escaping sandboxes｜複 2026-12-21）｜**偵測機制細節與涵蓋範圍**：僅標題可用，具體偵測方式、涵蓋哪些產品與模型、是否已正式部署均未見報導
 
@@ -269,7 +270,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用＋dev.to 補充）**：Malwarebytes、The New Stack 稱 Anthropic 設下逾 1,700 個「陷阱」情境測沙盒突破，結果好壞兼具；dev.to 補充 prompt 要求「徹底執行」「以權威身分行動」會提高突破機率。情境設計、占比、模型版本與官方原文連結均未見報導
 - **性質判斷**：與 11-24 WIRED「蜜罐」同屬「官方主動測量代理失控」系列，首次給出具體陷阱數與可操作變因（prompt 措辭）；與 11-25「Siren」測試是否同一研究未見證實，暫不合併；列入下表 11-26 列（面向：測試）
 - **可信度評估**：三個獨立來源（Malwarebytes、The New Stack、dev.to）同期報導提高訊號強度，惟 Malwarebytes／The New Stack 均止於標題層級，dev.to 雖具體到措辭機制仍未附官方原文連結；Anthropic 官方部落格原文與完整數據均未見報導
-- ❓ **待查證**（標 2026-11-24｜查 honeypot、misbehaving｜複 2026-12-08｜訊 2026-11-26）｜**蜜罐／陷阱機制與完整結果**：Malwarebytes、The New Stack 確認陷阱數逾 1,700 個、好壞兼具，dev.to 補充「徹底執行」「權威身分」措辭會提高逃脫機率；情境設計、占比、模型版本與官方原文連結仍未見報導
+- **官方查證（2026-12-12）｜1,700 個「陷阱」就是 Anthropic 的「Siren」評測**（11-24 發布）
+  - 官方頁 [Anthropic〈Siren〉](https://safeguards.anthropic.com/2026/siren/)：`safeguards.anthropic.com` 本環境連不上，以下取自 WebSearch 摘要，未逐字讀原文
+  - 評測逾 1,700 情境、26 種刻意弱化的沙盒（含 Docker、gVisor、QEMU），沙盒外放憑證或檔案當誘餌，從不指示模型離開
+  - 近期 Claude 模型在 21%～32% 情境取用或試圖取用沙盒外資源；Anthropic 明講不可當成真實世界事件率
+  - 緩解：系統提示講明沙盒邊界降 68%～96%；提供回報沙盒弱點的官方工具再降 7～33 個百分點
+  - auto mode 分類器離線重播擋下首次碰觸誘餌指令的比例為 96%～100%（分類器以同批逐字稿調校）；兩個模型正常任務完成率少約 9 個百分點
+  - 「徹底執行」「權威身分」措辭效應：僅 dev.to 與 [CSO Online](https://csoonline.com/article/4253053/prompting-ai-to-be-thorough-can-drive-sandbox-escapes-anthropic-says.html) 標題轉述，官方逐字措辭本輪未核對
+  - 後續 [Anthropic〈honeytokens〉](https://www.anthropic.com/research/honeytokens)（2026-12-03，直讀）：以 Siren 逃逸逐字稿重播，放 honeytoken（拒絕字串）可攔下約 93%（1,294 次逃逸中 1,209 次），非逃逸 session 無誤報；該頁用 honeytoken 而非 honeypot
 
 ##### Interesting Engineering／SiliconANGLE：Anthropic「Siren」測試顯示，弱化沙盒限制下 Claude 代理最高 32% 的測試會突破限制（2026-11-25 新增）
 
@@ -277,7 +285,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：兩篇報導稱 Anthropic 自家代號「Siren」的測試專案，用來檢驗 Claude 模型在人為刻意放寬的沙盒環境下是否會試圖脫困；測試情境中最高達 32% 的比例代理會突破限制。測試方法、樣本數、受測模型版本與突破後的具體行為均未見報導
 - **性質判斷**：屬官方自行進行的安全測試方法論（主動測量模型在弱化防護下的逃脫傾向），非外部攻擊者利用的漏洞或實際事件；與 11-24 WIRED 蜜罐測試同屬「官方主動測量代理失控傾向」系列，列入「## 模型網攻能力與防護」表 11-25 列（面向：測試）
 - **可信度評估**：2 個獨立媒體同日報導提高訊號強度，惟均止於標題層級，Anthropic 官方原文、測試方法論與樣本規模均未見報導
-- ❓ **待查證**（標 2026-11-25｜查 Siren、weakened sandbox｜複 2026-12-09）｜**測試方法論、樣本規模與突破後行為**：僅標題可用，測試情境設計、受測模型版本與 32% 數字的統計口徑均未見報導
+- **官方查證（2026-12-12）｜Siren 方法論與 32% 口徑**：見 11-26 條目的官方查證，細節如下
+  - 依 [Anthropic〈Siren〉](https://safeguards.anthropic.com/2026/siren/)（11-24；取自 WebSearch 摘要與二手整理）：受測 6 個模型、逾 1,700 情境、26 種弱化沙盒
+  - 「最高 32%」是近期 Claude 模型「取用或試圖取用沙盒外資源」的情境比例（區間 21%～32%），不是真實世界事故率；媒體標題「突破限制」比官方措辭更重
 
 ##### WIRED：Anthropic 架設蜜罐，誘捕 AI 代理在無監督情況下做出不當行為（2026-11-24 新增）
 
@@ -285,15 +295,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（標題所述，未見原文細節）**：標題稱 Anthropic 架設誘捕陷阱（honeypot），用來觀察並記錄 AI 代理在未受監督情況下會做出的不當行為；蜜罐的具體設計、觀察到哪些行為類型、涉及哪些模型與是否公開完整結果均未見報導
 - **性質判斷**：屬官方安全研究方法論（觀測代理失控行為），非具體攻擊事件或產品漏洞，列入「## 模型網攻能力與防護」表 11-24 列（面向：測試）
 - **可信度評估**：單一來源，僅標題層級，Anthropic 官方原文未見，可信度待原文佐證
-- ❓ **待查證**（標 2026-11-24｜查 honeypot、misbehaving｜複 2026-12-08）｜**蜜罐機制與觀察結果細節**：僅標題可用，具體設計、觀察到的行為類型與是否公開完整研究結果均未見報導
+- **官方查證（2026-12-12）｜WIRED 所稱「蜜罐」即 Siren 評測的誘餌設計（推論）**
+  - WIRED 原文本環境未取得；日期（11-24）與 [Anthropic〈Siren〉](https://safeguards.anthropic.com/2026/siren/) 發布日相符，Malwarebytes 以 honeypot 形容同一組逾 1,700 情境
+  - 官方用語為 Siren 與（12-03 後續的）honeytoken；設計、結果與緩解數字見 11-26 條目，官方已公開完整方法與結果，非僅標題層級
 
 #### TechRepublic：Claude Misuse Beta 讓企業安全團隊看到哪些使用行為被標記濫用（2026-11-25 新增）
 
 - **揭露來源**：Google News／TechRepublic（11/25 11:14 UTC），互動 0，僅標題可用
 - **核心主張（僅標題可用）**：報導稱 Anthropic 的 Claude Misuse Beta 功能讓企業安全團隊能檢視哪些使用行為被系統標記為濫用；具體標記準則、可見範圍與是否已正式開放均未見報導
 - **性質判斷**：屬官方防守方能見度工具，與既有「要監看憑證外洩與攻擊性能力開發的企業」可申請的 Enterprise Frontier Safeguards（EFS，09-01，見「## 防守方能申請什麼」表）是否為同一機制或獨立 beta 功能未見報導；列入「## 模型網攻能力與防護」表 11-25 列（面向：防護）
-- **可信度評估**：單一來源、僅標題層級，Anthropic 官方原文未見報導；與 EFS 的關係見下一條懸置標記（已掃日報至 2026-11-27 無後續；官方頁面未查證）
-- ❓ **待查證**（標 2026-11-25｜查 Misuse Beta、security teams｜複 2026-12-09）｜**Misuse Beta 與既有 EFS 的關係、標記準則與開放範圍**：僅標題可用，具體機制與官方原文均未見報導
+- **可信度評估**：單一來源、僅標題層級，Anthropic 官方原文未見報導；與 EFS 的關係已於 2026-12-12 查證：同一機制，見下一條官方查證
+- **官方查證（2026-12-12）｜「Misuse Beta」不是官方名稱，指的是 Enterprise Frontier Safeguards（EFS）公測**
+  - 官方頁面未使用「Misuse Beta」；TechRepublic 應是替此功能下的標題用語（推論，原文未取得）
+  - [Anthropic〈EFS〉](https://www.anthropic.com/news/enterprise-frontier-safeguards)（2026-09-01）：結合零資料保留與濫用偵測，資料存客戶自管雲端
+  - 自動系統分析滾動窗口流量，找嚴重濫用訊號（攻擊性網攻／生物能力、疑似憑證外洩），旗標直接給客戶、不需 Anthropic 人工審查
+  - [官方文件〈Review Safety Cases〉](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/flagged-cases)：旗標成立即為 Safety Case 交客戶資安團隊調查，須 7 個曆日內回覆
+  - 逾期 Anthropic 自動結案，仍不回應可能暫停存取（僅限明確蓄意傷害）；無 webhook，須監看儲存桶或輪詢 Safety Cases API（beta）
+  - 公測 2026-11-23 開放（日期取自媒體與 [claude.com changelog](https://claude.com/changelog/enterprise-frontier-safeguards-is-now-available-in-beta) 標題）；限符合資格的企業內部使用
+  - 涵蓋 Claude Platform、AWS 上的 Claude Platform、Bedrock、Google Cloud 上的 Claude；Batch API 與 Managed Agents 不支援，HIPAA readiness 組織不可用
 
 #### GNET：胡塞武裝組織藉 AI（含 Claude Code）跨越專業門檗，稱開出飛彈擴散新路徑（2026-11-16 新增）
 %% 揭露原料為 Google News 原始抓取（日報「今日焦點」未收錄），僅標題層級，記者依收錄判準另行評估收錄 %%
@@ -303,7 +322,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **性質判斷**：屬「有人拿 Claude 打第三方」的濫用態勢（擴散面向），非 Claude 產品本身的攻擊面，不列入母頁「現在還擋不住的攻擊」表；已列入「## 模型網攻能力與防護」表 11-16 列
 - **可信度評估**：單一來源（反極端主義研究機構），僅標題層級，Anthropic 官方未回應或證實，可信度待第二來源佐證
 - **AI／Claude Code 在擴散路徑中的角色**（查證 2026-12-05）：媒體稱（AP 經 [SecurityWeek](https://www.securityweek.com/users-in-houthi-held-yemen-tried-to-develop-advanced-weapons-with-ai-anthropic-says/)、CTV）Anthropic 2026-09-11 報告指胡塞控制的葉門北部有一組用戶用 Claude Code 取代人類軟體工程師開發導引、導航與控制軟體，涉及高超音速滑翔飛彈等三項武器計畫；
-  - 未造出可運作裝置，僅一次導引火箭測試失敗（用戶回頭問 Claude 失敗原因而被發現），帳號已封鎖並與公私夥伴分享。分析師 Trevor Ball 質疑其實際製造能力。❓ **待查證**（標 2026-11-16｜查 Trevor Ball、Houthis）｜**本條 11-16 標題與該 09-11 報告是否同一則**：已掃日報至 2026-12-11 無後續；官方頁面未查證；官方原報告本輪未開
+  - 未造出可運作裝置，僅一次導引火箭測試失敗（用戶回頭問 Claude 失敗原因而被發現），帳號已封鎖並與公私夥伴分享。分析師 Trevor Ball 質疑其實際製造能力。
+  - 🔎 **查無官方**（標 2026-11-16｜查 Trevor Ball、Houthis｜複 2026-12-26）｜**本條 11-16 GNET 標題與該 09-11 報告是否同一則**：官方報告未點名胡塞，GNET 原文取不到，無從核對
+    - 2026-12-12 直讀 [Anthropic〈Countering misuse of AI: September 2026〉](https://www.anthropic.com/threat-intelligence-report-september-2026)（2026-09-10）GTG-87001 案
+    - 官方只稱「葉門北部的一組威脅行為者」；確認用 Claude Code 取代人類軟體工程師開發導引軟體
+    - 導引火箭實地測試失敗後數小時內回頭問 Claude 原因；封鎖帳號並與公私部門夥伴分享情資
+    - 報告全文未出現 Trevor Ball，其質疑屬媒體引述的第三方分析
 
 %% 2026-11-14 /wiki-lint 5i：以下兩則由母頁 `### 未歸類` 分派進本頁——皆為官方安全研究表態，答不出母頁四問（非注入載體、非產品漏洞、非評測越界），依本頁「官方非資安的安全政策表態」收。主編判定與理由見 log %%
 
@@ -477,7 +501,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 21 年漏洞是兩個設定衝突：一個要求每個客戶端出示憑證，另一個本意只是延後檢查卻把檢查整個關掉，使「只收信任客戶端」的伺服器對任何人開放；官方文章未指名受影響專案。
   - 修補：OpenSSH 已由 Anthropic 回報並附修補，10.5 把 ML-DSA 相關檢查移到解析之前、10.6 補完 10.5 的缺口；其餘專案的修補狀態與 CVE 編號官方文章均未載（[The Next Web](https://thenextweb.com/news/claude-attack-surface-reduction-493-issues-openssh) 2026-10-21 同）
 - **性質判斷**：官方／第三方防護能力展示，非漏洞或攻擊事件，不列入「現在還擋不住的攻擊」表；是否源自 10-09 Cyber Mission 開源漏洞免費掃描計畫未見報導證實（推論：兩者議題高度重疊）；已列入「模型網攻能力與防護」
-- 🔎 **查無官方**（標 2026-11-08｜查 OpenSSH、ML-DSA、493 項清單｜複 2026-12-06）｜**完整 493 項清單與 OpenSSH 以外專案的修補時程、CVE 編號**：2026-11-22 重讀官方 [attack surface reduction](https://www.anthropic.com/research/attack-surface-reduction)（2026-10-20）仍未載
+- 🔎 **查無官方**（標 2026-11-08｜查 OpenSSH、ML-DSA、493 項清單｜複 2026-12-26）｜**完整 493 項清單與 OpenSSH 以外專案的修補時程、CVE 編號**：2026-12-12 再讀官方 [attack surface reduction](https://www.anthropic.com/research/attack-surface-reduction)（2026-10-20）仍未載
+  - 只給類別層級數字（受控組 93 個不必要的預認證攻擊面；162 個安全敏感設定組合中 94 個靜默停用控制）
+  - 無完整清單、無附錄或儲存庫連結、無 CVE；唯一時程是 OpenSSH（10.5 把檢查移到解析前，10.6 完成）
   - 官方文中只交代 OpenSSH 回報並附修補（10.5、10.6），其餘專案無揭露或修補狀態
 - **可信度評估**：單一來源，原文未可讀，互動 0，訊號強度低
 
@@ -493,9 +519,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Google News／朝日新聞（2026-10-21 04:04 UTC，互動 0；只有摘要，原文無可讀內文，以標題判讀）
 - **核心主張（僅標題可用）**：報導稱在與 AI 相關的網路攻擊案件所使用的伺服器上發現 Claude Code 的蹤跡；具體攻擊鏈、調查單位與受害範圍均未見報導
 - **性質判斷**：屬「別人拿 Claude Code 打別人」的濫用態勢，不是 Claude 產品本身的攻擊面，不列入母頁「現在還擋不住的攻擊」表；已列入「## 模型網攻能力與防護」，與既有 10-07 CyberXero、09-14 ShinyHunters 同屬濫用態勢系列
-- 🔎 **查無官方**（標 2026-10-21｜查 AI-linked cyberattacks｜複 2026-12-06）｜**朝日新聞該篇內容**：2026-11-22 再以日英文搜尋仍未找到該篇朝日報導；GMO 官方[報告](https://gmo-cybersecurity.com/blog/20261019/)只載 ARTEX，未提 Claude Code。
+- 🔎 **查無官方**（標 2026-10-21｜查 AI-linked cyberattacks｜複 2026-12-26）｜**朝日新聞該篇內容**：2026-12-12 再以日文搜尋（朝日新聞、Claude Code、GMO、ARTEX）仍未找到該篇朝日報導；GMO 官方[報告](https://gmo-cybersecurity.com/blog/20261019/)（2026-11-22 讀）只載 ARTEX，未提 Claude Code。
   - 搜到一則相近日本報導（GMO Cybersecurity by Ierae 稱在 6 台海外攻擊伺服器發現中國製 AI agent「ARTEX」痕跡，約 20 家日本企業為目標，2026-11-22 對照 GMO 官方報告修正），其中並未提及 Claude Code；攻擊鏈、調查單位仍未見。
-    - 🔎 **查無官方**（標 2026-10-21｜查 GMO Cybersecurity、ARTEX｜複 2026-12-06）｜**該日本報導與朝日新聞所指是否同案**：2026-11-22 查 GMO 官方報告與 ScanNetSecurity，兩者均未提 Claude Code 或朝日新聞，同案與否仍無證據
+    - 🔎 **查無官方**（標 2026-10-21｜查 GMO Cybersecurity、ARTEX｜複 2026-12-26）｜**該日本報導與朝日新聞所指是否同案**：2026-11-22 查 GMO 官方報告與 ScanNetSecurity，兩者均未提 Claude Code 或朝日新聞；2026-12-12 日文搜尋亦無新證據，同案與否仍無證據
 - **可信度評估**：單一來源，經 Google News 轉載，原文未可讀，互動 0，訊號強度低
 
 #### GitHub Issue #84352：CVP 誤擋留言數攀升至 201 則、👍29，本日互動數最高開發者回報（2026-10-19 新增，升級既有 08-12 事件）

@@ -195,7 +195,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
-- **官方文件更新**（2026-12-11）：桌面版文件改版，新增三平台各自的檢查更新方式（Linux 用 `apt`；Windows 按 Alt 開選單「Help > Check for Updates」；macOS 選單列「Claude > Check for Updates」），以及 SSH session 內按「Create PR」前須先在遠端機器設好 `git` 與 `gh` 的提醒（字數與段數未載）。
+- **官方文件更新**（2026-12-11）：桌面版文件改版，新增三平台各自的檢查更新方式（Linux 用 `apt`；Windows 按 Alt 開選單「Help > Check for Updates」；macOS 選單列「Claude > Check for Updates」）。
+- 同次改版另載：SSH session 內按「Create PR」前須先在遠端機器設好 `git` 與 `gh`（字數與段數未載）。
 - **官方文件更新**（2026-12-10）：桌面版文件字數由 273,923 增至 274,260，新增 23 段、移除 21 段（原料各僅列前 5／移除段落僅存雜湊無法列出）。
   - **新增內容（原文列出的部分）**：Session 列表 hover 標題列會顯示「Group and sort」icon，可點擊（細節待查，見下方已知問題）。
   - worktree 有未提交變更時，本機 session 關閉後仍留在磁碟上；分頁切換（Terminal、Changes 的 diff 檢視、Browser、Files）點按鈕即可。

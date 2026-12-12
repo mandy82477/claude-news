@@ -74,8 +74,10 @@ Claude Meetings 於 2026-11-10 以 beta 推出，限 **Team／Enterprise** 方�
 
 ## 尚未取得的細節
 
-- ❓ **待查證**（標 2026-11-22｜查 Claude Meetings、Auto-join、Google Meet）｜**Zoom、Microsoft Teams 是否支援**：僅見 Google Meet，其他平台官方介紹文未取得
-- ❓ **待查證**（標 2026-11-22｜查 Claude Meetings、Auto-join、Google Meet）｜**錄音與逐字稿保存、與會者同意提示、用量是否算進方案額度**：官方介紹文細節未取得
+- **平台支援**：官方說明中心目前只寫 Google Meet，其他平台「coming soon」、未列日期，Zoom 與 Teams 皆未載（[Use Claude Meetings](https://support.claude.com/en/articles/18325154-use-claude-meetings)，2026-12-12 查證）。
+- **保存**：只存逐字稿、摘要與畫面描述，不存音訊；逐字稿與摘要的**保存期限**另標：🔎 **查無官方**（標 2026-12-12｜查 保存期限、retention｜複 2026-12-26）｜說明中心該頁通篇未載保留天數，亦未指向其他保留政策頁。
+- **同意機制**：Claude 加入時在通話聊天室貼通知，但不跳同意視窗，官方要求使用者自行確認與會者同意再加入或開 Auto-join（同上來源，2026-12-12 查證）。
+- **用量**：筆記、逐字稿與不用連接工具的回答含在 Team／Enterprise 方案內；用到連接的工具算入個人用量、組織可能被收費；會中產出的文件與白板至 2027-02-10 前免費（同上來源，2026-12-12 查證）。
 
 ## 相關議題
 

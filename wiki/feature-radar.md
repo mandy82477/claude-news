@@ -397,7 +397,7 @@ claude mcp add --web <server-url>
 
 **為何熱：** 官方 Claude Help Center release notes 首發，單一官方來源，尚無社群討論。
 
-**現在要試嗎：** 有串接外部應用、需要雙向交換檔案的人可現在就試，建議先在非關鍵資料上測試。❓ **待查證**（標 2026-11-25｜查 已連接的應用程式、檔案傳送、儲存對方提供的檔案）｜**涵蓋哪些已連接應用程式與檔案類型限制**：已掃日報至 2026-11-28 無後續；官方頁面未查證。
+**現在要試嗎：** 有串接外部應用、需要雙向交換檔案的人可現在就試，建議先在非關鍵資料上測試。官方說明中心（[Send files to connected apps](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)，2026-12-12 查證）：僅限連接器目錄內且開發者已加檔案支援的應用，自訂連接器與自架 MCP 不支援；只能傳檔案不能傳資料夾；Claude Code 本機單檔 500 MB、一次 8 檔，聊天與網頁版 Claude Code 一次 10 檔、合計 500 MB，應用可設更低上限或限制類型；Claude Code 拒絕送 .env、.pem 等憑證類檔案；首次傳給每個應用必先徵求同意。Pro／Max／Ultra 逐步開放，Team／Enterprise 需 owner 啟用；無痕聊天、排程任務、Remote Control 工作階段與 HIPAA／ZDR／CMEK 組織不可用。
 
 **快速上手：** 官方 release notes 僅標題可用，具體操作路徑與涵蓋範圍待補。
 

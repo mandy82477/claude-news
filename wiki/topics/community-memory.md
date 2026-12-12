@@ -235,7 +235,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### codesstar/loci：Memory Palace，持久記憶延伸到身分與多專案協調（2026-10-11）
 
-- **主線：** —
+- **主線：** 索引記憶
 - **核心模式：** 開源 Memory Palace 工具，為 Claude Code 提供跨 session 持久記憶、身分（identity）與多專案（multi-project）協調；GitHub Search 508 星。
 - **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（claude-mem、projectmem 等）一個「身分＋多專案協調」取向——既有做法多止於單一專案記住決策，本則額外處理跨多個專案的身分一致性；僅標題與簡短摘要可用，細節未載，主線暫填 —。
 - **可信度註記：** 僅 GitHub Search 508 星，無 forks／issues／近期 commit 佐證可查；星數未見異常增長，暫依現有數字收錄。

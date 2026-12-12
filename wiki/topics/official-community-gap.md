@@ -62,7 +62,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 用 AI 寫久了技能退化、技術債變快 | ❌ | 無——截至 2026-09-19 官方文件未見，官方公開說法的方向與此相反 | 你能做的是自己量，見下一節 | 2026-12-05 |
 | 想在一個地方操作好幾家 agent | ❌ | 無——官方只管 Claude Code 自己的 session，截至 2026-09-19 官方文件未見 | 只有社群工具，08-24 起一個月冒出 10 款 ⟨G-11⟩ | 2026-12-05 |
 | 新開一個 session 它就忘光 | 🧪 | Claude Code 的 auto memory（依你的更正與偏好自己寫筆記，`/memory` 管理，子代理也各有一份） | 跨工具、跨模型、團隊共享仍要靠社群工具；要自己接外部記憶層，四個 session／compact hook 都能用 ⟨G-05⟩ | 2026-12-05 |
-| 額度快用完、錢花到哪看不看得到 | 🧪 | `/usage` 拆到 skills／subagents／plugins／各 MCP server 的百分比與每個 loop 的 token、狀態列 `rate_limits`、VS Code 警示橫幅（v2.1.346 起門檻改與 claude.ai 一致）；**v2.1.345 起 OpenTelemetry 送出「每次請求的金額」與 context window 大小** | 逐次請求金額現在拿得到，但只在 OpenTelemetry 那條路上——要自建遙測管線才看得到，`/usage` 與狀態列仍只有本機估算、不含其他裝置與 claude.ai；告警門檻仍不能自訂 ⟨G-07⟩ | 2026-12-12 |
+| 額度快用完、錢花到哪看不看得到 | 🧪 | `/usage` 的分項百分比與每 loop token、狀態列 `rate_limits`、VS Code 警示橫幅；**v2.1.345 起 OpenTelemetry 送出每次請求的金額** | 逐次請求金額現在拿得到，但只在 OpenTelemetry 那條路上——要自建遙測管線才看得到，`/usage` 與狀態列仍只有本機估算、不含其他裝置與 claude.ai；告警門檻仍不能自訂 ⟨G-07⟩ | 2026-12-12 |
 | 想自己決定哪段用哪個模型、不被鎖住 | 🧪 | `opusplan`＋`CLAUDE_CODE_SUBAGENT_MODEL`、`CLAUDE_CODE_SUBAGENT_EFFORT`（v2.1.316）；企業端另有 org default model | 三者皆是**固定指定**，動態選模型的路由官方文件未見；細節見下方 ⟨G-13⟩ | 2026-12-05 |
 | 一堆 agent 在跑，看不到誰卡住 | 🧪 | Agent view（研究預覽）每個 session 一列，標出它在跑、在等你、還是做完了；提示列會顯示還有幾個 agent 在等你；`--forward-subagent-text` 可帶出子代理文字 | 看得到單一 session 的狀態，看不到誰在等誰這種依賴關係的全圖 ⟨G-09⟩ | 2026-12-05 |
 | Agent 之間直接傳訊 | 🧪 | 跨 session 訊息 `ListAgents`＋`SendMessage`（v2.1.224 起，原生 Windows v2.1.234），可達他機與雲端 | 點對點已跨機器；共享頻道式 A2A（issue #28300 仍開著）與自動依賴排序沒有 ⟨G-10⟩ | 2026-12-05 |
@@ -75,6 +75,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 它會不會跑出破壞性指令 | ✅ | auto mode 封鎖破壞性 git（v2.1.183）、Sandboxing、`hard_deny`、worktree 隔離（v2.1.222）、擋跨目錄寫入（v2.1.314）、skill 內嵌 shell 可攔（2.1.332） | git 層與寫入路徑已補；更廣的資源限制仍靠社群沙盒 ⟨G-04⟩ | 2026-12-05 |
 | Slack 裡要一個 AI 隊友 | ✅ | [[entities/claude-tag\|Claude Tag]]（2026-06-24，Slack 原生） | 這一列的社群前驅稀薄、官方主導色彩強，放在這裡只供對照 | 2026-12-05 |
 | 把 Linear 工單指派給 Claude Code 就觸發雲端 agent | ❌ | 無——僅 GitHub Issues 可指派觸發雲端工作流；截至 2026-09-24 官方文件未見 Linear 對應支援，issue 見 [[entities/claude-code]] | 社群自接官方 Linear MCP＋本地 Lanes MCP 橋接 issue-to-code；官方尚未排入路線圖，issue #12925 累積 156 讚（11-28 快照，仍 open） | 2026-12-05 |
+
+- **「錢花到哪」那一列的細節（2026-12-12 查官方 CHANGELOG）**：v2.1.345 把每次請求的金額與 context window 大小送進 OpenTelemetry trace span；v2.1.346 另把 VS Code 用量橫幅的警示門檻改成與 claude.ai 一致。
 
 ---
 

@@ -41,7 +41,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 報告同時呼籲業界在遞歸自我改進成真之前建立全球協調的暫停機制（「煞車踏板」），引發 WSJ、NYT、BBC、Bloomberg、CNN、Reuters 等全球主流媒體同步報導。Jack Clark（Anthropic 政策主管）稱需要「brake pedal」。
 
-核心矛盾：Anthropic 同時正在 IPO 路上（$965B 估值），被社群廣泛質疑是否是競爭策略。
+核心矛盾：Anthropic 同時正在 IPO 路上（$965B 估值；S-1 的 RSI 揭露見 [[topics/anthropic-ipo#S-1 揭露了什麼]]），被社群廣泛質疑是否是競爭策略。
 
 2026-06-22，五眼聯盟（Five Eyes：美、英、加、澳、紐）罕見發表聯合聲明，警告能癱瘓政府與企業的 AI 模型將在數月內出現——與 Anthropic 報告的「煞車踏板」呼籲形成直接呼應，但立場從「業界自我協調暫停」升級為「五國情報聯盟主動預警」。同日，CNA 評論質疑 Anthropic 呼籲暫停的立場是否言行一致（見下方時序）。
 

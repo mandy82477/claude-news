@@ -89,7 +89,7 @@
 |------|------|------|
 | 11-27 | **股價首次收復 $83 發行價**（單日 +11%）；行動版多帳號切換功能請求衝出 190 則留言 | IPO 線本週收尾 |
 | 11-26 | **MCP 伺服器可直接提供 Skills**（公開測試）；官方公開逾 1,700 個紅隊陷阱測試結果；Max 方案用量異常同日 4 份高熱 issue | 擴充面與用量爭議同週 |
-| 11-25 | **Artifacts 可安裝成 macOS／Windows 獨立 app**；官方部落格說明 Messages API 改寫為 Rust（CPU 每請求降 70%）；股價創新低 $74；「Siren」測試稱弱化沙盒下 32% 突破限制 | 產品、工程與風險三面 |
+| 11-25 | **Artifacts 可裝成 macOS／Windows 獨立 app**；Messages API 改寫為 Rust（CPU 每請求降 70%）；股價創新低 $74；官方 Siren 評測 21%～32%（非真實事件率）| 產品、工程與風險三面 |
 | 11-24 | 股價正式跌破 $83；**Claude 完成 VP≠VNP 形式化證明**；**MCP SDK 單月下載破 7 億次**、Background Tasks 轉 GA；WIRED 報導官方蜜罐 | 數學宣稱與生態規模 |
 | 11-23 | **Claude Ship 發布**（自動審 PR、修問題、依規則核准）；Hackread 揭惡意 Google 廣告偽冒 Codex／Claude Code 下載頁鎖定 Mac | 本週最大新功能＋新攻擊面 |
 | 11-22 | IPO 財富效應具體數字（Business Insider 報導七位高階主管持股）；reanimate 動畫逐格拆解 skill | 商業與社群工具 |

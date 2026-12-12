@@ -45,6 +45,8 @@ Anthropic 在 Claude 內建的三項團隊協作功能：共用白板、試算�
 
 ## 現況
 
+- **自 2026-11-15 起無新動態**（2026-12-12 查核）：本頁被全庫 15 處引用，停滯是事實而非漏更新——12-05 查證的 Whiteboards 板面尺寸官方文章未載，屬查無結果而非新消息；Enterprise 預設開啟已於 11-20 生效。
+
 官方文章（[Claude Whiteboards, Claude Sheets, and Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data)）把三項功能一起介紹：Whiteboards 與 Sheets 以 beta 推出，原 Claude Dashboards 轉正式版並更名 Claude Data。三項所有付費方案都能用，網頁、桌面、手機都有（2026-11-14 查證）。
 
 管理員在 Organization settings > Artifacts 開關三項。Enterprise 的 Claude Data 已於 11-20 起預設開啟（已生效，不再列於 [[feature-radar]] 倒數表）。

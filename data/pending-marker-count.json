@@ -1,7 +1,7 @@
 {
-  "count": 302,
-  "updated": "2026-12-05",
-  "note": "5c 2026-12-05 清零 89 筆（七組並行）＋3g 舊語法回填 6 筆",
+  "count": 341,
+  "updated": "2026-12-12",
+  "note": "5c 2026-12-12 安全政策：Siren/honeypot/EFS 查實移除 4 筆",
   "fingerprints": [
     {
       "key": "entities/andrej-karpathy::2026-11-29::pre-training 團隊、nacionale",
@@ -140,6 +140,26 @@
       "label": "entities/claude-code（標 2026-09-08｜查 iOS App、設定區塊）"
     },
     {
+      "key": "entities/claude-code::2026-12-10::rust rewrite、重寫成 rust",
+      "label": "entities/claude-code（標 2026-12-10｜查 Rust rewrite、重寫成 Rust）"
+    },
+    {
+      "key": "entities/claude-code::2026-12-10::async tools、messages api",
+      "label": "entities/claude-code（標 2026-12-10｜查 Async Tools、Messages API）"
+    },
+    {
+      "key": "entities/claude-code::2026-12-09::system prompt、系統提示詞",
+      "label": "entities/claude-code（標 2026-12-09｜查 system prompt、系統提示詞）"
+    },
+    {
+      "key": "entities/claude-code::2026-12-08::1.4x longer、hidden experimental mode",
+      "label": "entities/claude-code（標 2026-12-08｜查 1.4x longer、hidden experimental mode）"
+    },
+    {
+      "key": "entities/claude-code::2026-12-07::auto router、testingcatalog",
+      "label": "entities/claude-code（標 2026-12-07｜查 Auto router、TestingCatalog）"
+    },
+    {
       "key": "entities/claude-code::2026-12-04::sidebar、testingcatalog",
       "label": "entities/claude-code（標 2026-12-04｜查 sidebar、TestingCatalog）"
     },
@@ -172,12 +192,8 @@
       "label": "entities/claude-code（標 2026-10-01｜查 claude.dev、developer hub）"
     },
     {
-      "key": "entities/claude-meetings::2026-11-22::claude meetings、auto-join、google meet",
-      "label": "entities/claude-meetings（標 2026-11-22｜查 Claude Meetings、Auto-join、Google Meet）"
-    },
-    {
-      "key": "entities/claude-meetings::2026-11-22::claude meetings、auto-join、google meet",
-      "label": "entities/claude-meetings（標 2026-11-22｜查 Claude Meetings、Auto-join、Google Meet）"
+      "key": "entities/claude-workspace-suite::2026-12-05::whiteboards、板面尺寸",
+      "label": "entities/claude-workspace-suite（標 2026-12-05｜查 Whiteboards、板面尺寸）"
     },
     {
       "key": "entities/daniela-amodei::2026-11-28::億萬富翁、捐出財富",
@@ -192,8 +208,28 @@
       "label": "entities/daniela-amodei（標 2026-11-29｜查 億萬富翁、捐出財富）"
     },
     {
+      "key": "entities/dario-amodei::2026-12-11::trace act、impidev",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Impidev）"
+    },
+    {
+      "key": "entities/dario-amodei::2026-12-11::trace act、impidev",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Impidev）"
+    },
+    {
+      "key": "entities/dario-amodei::2026-12-11::trace act",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act）"
+    },
+    {
       "key": "entities/dario-amodei::2026-11-29::億萬富翁、捐出財富",
       "label": "entities/dario-amodei（標 2026-11-29｜查 億萬富翁、捐出財富）"
+    },
+    {
+      "key": "entities/dario-amodei::2026-12-11::trace act、impidev",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act、Impidev）"
+    },
+    {
+      "key": "entities/dario-amodei::2026-12-11::trace act",
+      "label": "entities/dario-amodei（標 2026-12-11｜查 TRACE Act）"
     },
     {
       "key": "entities/fable-5::2026-10-25::readies model、intentions better",
@@ -220,12 +256,20 @@
       "label": "entities/john-jumper（標 2026-08-10｜查 Alphabet、Gemini 3.5）"
     },
     {
-      "key": "entities/max-tegmark::2026-11-24::tegmark、novara media",
-      "label": "entities/max-tegmark（標 2026-11-24｜查 Tegmark、Novara Media）"
+      "key": "entities/managed-agents::2026-12-09::credentials、身分憑證",
+      "label": "entities/managed-agents（標 2026-12-09｜查 credentials、身分憑證）"
     },
     {
       "key": "entities/mythos::2026-11-07::claude mythos 5.5、testingcatalog",
       "label": "entities/mythos（標 2026-11-07｜查 Claude Mythos 5.5、TestingCatalog）"
+    },
+    {
+      "key": "entities/mythos::2026-12-11::model 7",
+      "label": "entities/mythos（標 2026-12-11｜查 Model 7）"
+    },
+    {
+      "key": "entities/mythos::2026-12-10::gaberil、pretraining data can play a large role in misalignment",
+      "label": "entities/mythos（標 2026-12-10｜查 Gaberil、Pretraining Data Can Play a Large Role in Misalignment）"
     },
     {
       "key": "entities/mythos::2026-11-01::hugging face、mythos-class",
@@ -256,6 +300,10 @@
       "label": "entities/opus-5-5（標 2026-11-25｜查 Opus 5.6、TestingCatalog）"
     },
     {
+      "key": "entities/opus-5::2026-09-15::opus 5.2、秘密試行",
+      "label": "entities/opus-5（標 2026-09-15｜查 Opus 5.2、秘密試行）"
+    },
+    {
       "key": "entities/opus-5::2026-08-29::1w0uyu7、code review",
       "label": "entities/opus-5（標 2026-08-29｜查 1w0uyu7、code review）"
     },
@@ -276,12 +324,20 @@
       "label": "entities/pricing-incidents（標 2026-08-10｜查 [[topics/ai-agent-safety]]、resale scope）"
     },
     {
-      "key": "entities/pricing::2026-11-17::billing_policy、linked billing",
-      "label": "entities/pricing（標 2026-11-17｜查 billing_policy、Linked Billing）"
+      "key": "entities/pricing::2026-12-08::hidden experimental mode、1.4x",
+      "label": "entities/pricing（標 2026-12-08｜查 hidden experimental mode、1.4x）"
     },
     {
-      "key": "entities/pricing::2026-11-07::usage credits、japan、expiration",
-      "label": "entities/pricing（標 2026-11-07｜查 usage credits、Japan、expiration）"
+      "key": "entities/pricing::2026-12-08::hidden experimental mode、1.4x",
+      "label": "entities/pricing（標 2026-12-08｜查 hidden experimental mode、1.4x）"
+    },
+    {
+      "key": "entities/pricing::2026-12-06::coffee break、anthropic explains",
+      "label": "entities/pricing（標 2026-12-06｜查 coffee break、Anthropic explains）"
+    },
+    {
+      "key": "entities/pricing::2026-11-17::billing_policy、linked billing",
+      "label": "entities/pricing（標 2026-11-17｜查 billing_policy、Linked Billing）"
     },
     {
       "key": "entities/robert-mahari::2026-09-13::robert mahari、claude for legal",
@@ -304,12 +360,28 @@
       "label": "entities/tom-brown（標 2026-10-09｜查 woke、另一位共同創辦人）"
     },
     {
-      "key": "feature-radar::2026-11-25::已連接的應用程式、檔案傳送、儲存對方提供的檔案",
-      "label": "feature-radar（標 2026-11-25｜查 已連接的應用程式、檔案傳送、儲存對方提供的檔案）"
-    },
-    {
       "key": "topics/ai-agent-safety-cyber::2026-12-03::bloomberg.com、codebase",
       "label": "topics/ai-agent-safety-cyber（標 2026-12-03｜查 Bloomberg.com、codebase）"
+    },
+    {
+      "key": "topics/ai-agent-safety-cyber::2026-12-11::scientific american、codebreaking",
+      "label": "topics/ai-agent-safety-cyber（標 2026-12-11｜查 Scientific American、codebreaking）"
+    },
+    {
+      "key": "topics/ai-agent-safety-cyber::2026-12-10::activationguard、hirundo",
+      "label": "topics/ai-agent-safety-cyber（標 2026-12-10｜查 ActivationGuard、Hirundo）"
+    },
+    {
+      "key": "topics/ai-agent-safety-cyber::2026-12-09::national security agency、cyber safeguards",
+      "label": "topics/ai-agent-safety-cyber（標 2026-12-09｜查 National Security Agency、cyber safeguards）"
+    },
+    {
+      "key": "topics/ai-agent-safety-cyber::2026-12-07::tripwire、escaping sandboxes",
+      "label": "topics/ai-agent-safety-cyber（標 2026-12-07｜查 tripwire、escaping sandboxes）"
+    },
+    {
+      "key": "topics/ai-agent-safety-cyber::2026-12-05::joint statement、mid-2027",
+      "label": "topics/ai-agent-safety-cyber（標 2026-12-05｜查 joint statement、mid-2027）"
     },
     {
       "key": "topics/ai-agent-safety-cyber::2026-12-04::ieee spectrum、jailbreak exploits",
@@ -356,20 +428,8 @@
       "label": "topics/ai-agent-safety-cyber（標 2026-12-05｜查 GovCloud、ITAR）"
     },
     {
-      "key": "topics/ai-agent-safety-cyber::2026-11-24::honeypot、misbehaving",
-      "label": "topics/ai-agent-safety-cyber（標 2026-11-24｜查 honeypot、misbehaving）"
-    },
-    {
-      "key": "topics/ai-agent-safety-cyber::2026-11-25::siren、weakened sandbox",
-      "label": "topics/ai-agent-safety-cyber（標 2026-11-25｜查 Siren、weakened sandbox）"
-    },
-    {
-      "key": "topics/ai-agent-safety-cyber::2026-11-24::honeypot、misbehaving",
-      "label": "topics/ai-agent-safety-cyber（標 2026-11-24｜查 honeypot、misbehaving）"
-    },
-    {
-      "key": "topics/ai-agent-safety-cyber::2026-11-25::misuse beta、security teams",
-      "label": "topics/ai-agent-safety-cyber（標 2026-11-25｜查 Misuse Beta、security teams）"
+      "key": "topics/ai-agent-safety-cyber::2026-11-16::trevor ball、houthis",
+      "label": "topics/ai-agent-safety-cyber（標 2026-11-16｜查 Trevor Ball、Houthis）"
     },
     {
       "key": "topics/ai-agent-safety-cyber::2026-11-12::#61889、cvp approved",
@@ -434,6 +494,14 @@
     {
       "key": "topics/ai-agent-safety-cyber::2026-12-03::bloomberg.com、codebase",
       "label": "topics/ai-agent-safety-cyber（標 2026-12-03｜查 Bloomberg.com、codebase）"
+    },
+    {
+      "key": "topics/ai-agent-safety-product-vulns::2026-12-09::dark reading、cowork sandbox",
+      "label": "topics/ai-agent-safety-product-vulns（標 2026-12-09｜查 Dark Reading、Cowork sandbox）"
+    },
+    {
+      "key": "topics/ai-agent-safety-product-vulns::2026-12-08::silently change、your contracts",
+      "label": "topics/ai-agent-safety-product-vulns（標 2026-12-08｜查 silently change、your contracts）"
     },
     {
       "key": "topics/ai-agent-safety-product-vulns::2026-12-04::gtig、claude code backdoor",
@@ -548,6 +616,10 @@
       "label": "topics/ai-agent-safety-product-vulns（標 2026-08-12｜查 deep_think、_can1357）"
     },
     {
+      "key": "topics/ai-agent-safety-prompt-injection::2026-12-11::gitlab 19.2、hidden instructions",
+      "label": "topics/ai-agent-safety-prompt-injection（標 2026-12-11｜查 GitLab 19.2、hidden instructions）"
+    },
+    {
       "key": "topics/ai-agent-safety-prompt-injection::2026-12-01::artex、ghsa-9fqx-7xv3-gj58",
       "label": "topics/ai-agent-safety-prompt-injection（標 2026-12-01｜查 ARTEX、GHSA-9fqx-7xv3-gj58）"
     },
@@ -592,8 +664,16 @@
       "label": "topics/ai-agent-safety-prompt-injection（標 2026-08-27｜查 Ars Technica、unowned code、Hermes）"
     },
     {
+      "key": "topics/ai-agent-safety-prompt-injection::2026-12-07::howl.link、artex",
+      "label": "topics/ai-agent-safety-prompt-injection（標 2026-12-07｜查 Howl.Link、ARTEX）"
+    },
+    {
       "key": "topics/ai-agent-safety-prompt-injection::2026-11-17::gbhackers news、claude code 記憶功能",
       "label": "topics/ai-agent-safety-prompt-injection（標 2026-11-17｜查 GBHackers News、Claude Code 記憶功能）"
+    },
+    {
+      "key": "topics/ai-agent-safety::2026-12-02::gray swan、cheating tests",
+      "label": "topics/ai-agent-safety（標 2026-12-02｜查 Gray Swan、cheating tests）"
     },
     {
       "key": "topics/ai-agent-safety::2026-11-28::kernelbench、nanogpt",
@@ -618,6 +698,10 @@
     {
       "key": "topics/ai-talent-flow::2026-08-10::[[entities/teresa-carlson]]",
       "label": "topics/ai-talent-flow（標 2026-08-10｜查 [[entities/teresa-carlson]]）"
+    },
+    {
+      "key": "topics/anthropic-agent-stack::2026-12-09::credentials、身分憑證",
+      "label": "topics/anthropic-agent-stack（標 2026-12-09｜查 credentials、身分憑證）"
     },
     {
       "key": "topics/anthropic-business-risks::2026-08-13::post-crescent、著作權訴訟",
@@ -650,6 +734,10 @@
     {
       "key": "topics/anthropic-government-policy::2026-07-26::india today、矽谷對中國 ai 模型",
       "label": "topics/anthropic-government-policy（標 2026-07-26｜查 India Today、矽谷對中國 AI 模型）"
+    },
+    {
+      "key": "topics/anthropic-government-policy::2026-12-08::sfpd、san francisco standard",
+      "label": "topics/anthropic-government-policy（標 2026-12-08｜查 SFPD、San Francisco Standard）"
     },
     {
       "key": "topics/anthropic-government-policy::2026-12-03::the decoder、tactical unit",
@@ -724,6 +812,10 @@
       "label": "topics/coding-workflow-guide（標 2026-11-03｜查 Binance、偽裝面試）"
     },
     {
+      "key": "topics/coding-workflow-guide::2026-12-05::400k、summarize",
+      "label": "topics/coding-workflow-guide（標 2026-12-05｜查 400K、summarize）"
+    },
+    {
       "key": "topics/community-integrations::2026-08-10::auto-undo、rollback",
       "label": "topics/community-integrations（標 2026-08-10｜查 auto-undo、rollback）"
     },
@@ -768,10 +860,6 @@
       "label": "topics/competitor-landscape（標 2026-08-13｜查 DeepSeek V4 Pro、Claude 3 Opus）"
     },
     {
-      "key": "topics/competitor-landscape::2026-11-22::cline、9.99",
-      "label": "topics/competitor-landscape（標 2026-11-22｜查 Cline、9.99）"
-    },
-    {
       "key": "topics/competitor-landscape::2026-08-22::codex、評測方法論",
       "label": "topics/competitor-landscape（標 2026-08-22｜查 Codex、評測方法論）"
     },
@@ -810,6 +898,10 @@
     {
       "key": "topics/market-signals-compute::2026-11-22::terawulf、擔保金額、信用擔保條件",
       "label": "topics/market-signals-compute（標 2026-11-22｜查 TeraWulf、擔保金額、信用擔保條件）"
+    },
+    {
+      "key": "topics/market-signals-compute::2026-12-10::managed ramp-down、融資卡關",
+      "label": "topics/market-signals-compute（標 2026-12-10｜查 managed ramp-down、融資卡關）"
     },
     {
       "key": "topics/market-signals-compute::2026-11-25::messages api、rust",
@@ -866,6 +958,18 @@
     {
       "key": "topics/market-signals-compute::2026-09-16::澳洲資料中心、macquarie",
       "label": "topics/market-signals-compute（標 2026-09-16｜查 澳洲資料中心、Macquarie）"
+    },
+    {
+      "key": "topics/market-signals-customers::2026-12-08::intuit、quickbooks",
+      "label": "topics/market-signals-customers（標 2026-12-08｜查 Intuit、QuickBooks）"
+    },
+    {
+      "key": "topics/market-signals-customers::2026-12-08::usage credits、12 個月後過期",
+      "label": "topics/market-signals-customers（標 2026-12-08｜查 usage credits、12 個月後過期）"
+    },
+    {
+      "key": "topics/market-signals-customers::2026-12-08::tecan、藥物研發",
+      "label": "topics/market-signals-customers（標 2026-12-08｜查 Tecan、藥物研發）"
     },
     {
       "key": "topics/market-signals-customers::2026-12-04::capital group、理財顧問",
@@ -958,6 +1062,10 @@
     {
       "key": "topics/market-signals-ipo::2026-11-20::1,127,000,000、承銷費用淨額",
       "label": "topics/market-signals-ipo（標 2026-11-20｜查 1,127,000,000、承銷費用淨額）"
+    },
+    {
+      "key": "topics/market-signals-ipo::2026-12-05::承銷折扣、承銷費用",
+      "label": "topics/market-signals-ipo（標 2026-12-05｜查 承銷折扣、承銷費用）"
     },
     {
       "key": "topics/market-signals-ipo::2026-11-30::above $100、surges 16%",
@@ -1060,8 +1168,28 @@
       "label": "topics/market-signals-ipo（標 2026-09-30｜查 Amazon、Google、customer concentration、calcalistech）"
     },
     {
+      "key": "topics/market-signals-ipo::2026-12-05::class n、nvidia 認購金額",
+      "label": "topics/market-signals-ipo（標 2026-12-05｜查 Class N、NVIDIA 認購金額）"
+    },
+    {
       "key": "topics/market-signals-ipo::2026-09-08::標普全球、穆迪評等、投資級信評",
       "label": "topics/market-signals-ipo（標 2026-09-08｜查 標普全球、穆迪評等、投資級信評）"
+    },
+    {
+      "key": "topics/market-signals-legal::2026-12-11::risk report、risk-report-updates",
+      "label": "topics/market-signals-legal（標 2026-12-11｜查 Risk Report、risk-report-updates）"
+    },
+    {
+      "key": "topics/market-signals-legal::2026-12-10::cftc、carahsoft",
+      "label": "topics/market-signals-legal（標 2026-12-10｜查 CFTC、Carahsoft）"
+    },
+    {
+      "key": "topics/market-signals-legal::2026-12-09::cryptanalysis、usage policy",
+      "label": "topics/market-signals-legal（標 2026-12-09｜查 cryptanalysis、Usage Policy）"
+    },
+    {
+      "key": "topics/market-signals-legal::2026-12-07::bloomsbury、著作權和解",
+      "label": "topics/market-signals-legal（標 2026-12-07｜查 Bloomsbury、著作權和解）"
     },
     {
       "key": "topics/market-signals-legal::2026-12-04::agent 逃逸、歐盟調查",
@@ -1164,8 +1292,28 @@
       "label": "topics/market-signals-legal（標 2026-09-10｜查 American Prospect、監控系統）"
     },
     {
+      "key": "topics/model-comparison::2026-12-08::sonnet 4.6、model picker",
+      "label": "topics/model-comparison（標 2026-12-08｜查 Sonnet 4.6、Model Picker）"
+    },
+    {
+      "key": "topics/model-comparison::2026-12-08::sonnet 4.6、model picker",
+      "label": "topics/model-comparison（標 2026-12-08｜查 Sonnet 4.6、Model Picker）"
+    },
+    {
       "key": "topics/rsi-company-disclosures::2026-09-21::stress-test each other、互相壓力測試",
       "label": "topics/rsi-company-disclosures（標 2026-09-21｜查 Stress-Test Each Other、互相壓力測試）"
+    },
+    {
+      "key": "topics/rsi-company-disclosures::2026-12-11::risk-report-updates、catastrophic risk",
+      "label": "topics/rsi-company-disclosures（標 2026-12-11｜查 risk-report-updates、catastrophic risk）"
+    },
+    {
+      "key": "topics/rsi-company-disclosures::2026-12-10::gaberil、pretraining data can play",
+      "label": "topics/rsi-company-disclosures（標 2026-12-10｜查 Gaberil、Pretraining Data Can Play）"
+    },
+    {
+      "key": "topics/rsi-company-disclosures::2026-12-08::closely guarded metric、push to slow down",
+      "label": "topics/rsi-company-disclosures（標 2026-12-08｜查 closely guarded metric、push to slow down）"
     },
     {
       "key": "topics/rsi-company-disclosures::2026-11-11::safety alarm、rsi threshold",
@@ -1186,6 +1334,14 @@
     {
       "key": "topics/rsi-warnings-reactions::2026-10-10::jacob coxon、business insider",
       "label": "topics/rsi-warnings-reactions（標 2026-10-10｜查 Jacob Coxon、Business Insider）"
+    },
+    {
+      "key": "topics/rsi-warnings-reactions::2026-12-07::amodei、china",
+      "label": "topics/rsi-warnings-reactions（標 2026-12-07｜查 Amodei、China）"
+    },
+    {
+      "key": "topics/rsi-warnings-reactions::2026-12-05::so8res、lesswrong",
+      "label": "topics/rsi-warnings-reactions（標 2026-12-05｜查 So8res、LessWrong）"
     },
     {
       "key": "topics/rsi-warnings-reactions::2026-12-01::ex-anthropic staffer、accelerating",

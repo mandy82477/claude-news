@@ -418,11 +418,13 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 想把寫入範圍鎖在工作目錄內，v2.1.314 起可開 `permissions.blockWritesOutsideWorkingDirectories`（預設關；`stable` 通道 2.1.332 已含（2026-12-05 查證），通道見 [[entities/claude-code-releases]]）：Write／Edit／NotebookEdit 在任何權限模式（含 bypass）都拒絕寫入工作目錄外的路徑，不必自己寫 hook；官方只列這三個工具，Bash 寫入不在其中（推論）。若依賴 sandboxed Bash 當隔離邊界，v2.1.309 之前的版本實際比預期鬆——指令執行前會先跑 shell 啟動檔而落在沙盒外，macOS 的 `denyWrite` glob 也比對不完全，兩者 v2.1.309 修復，見 [[entities/claude-code]]。
 
+沙盒與 auto mode 的新行為（官方 CHANGELOG，2026-12-12 查證）：v2.1.346 起 auto mode 會檢查 Claude 對你 `PreToolUse`／`PermissionRequest` hook 所執行腳本的編輯，不能靠改 hook 腳本繞過審查；沙盒在 macOS 與 Linux 讓 Claude Code 自身程式唯讀，專案若把 Claude Code 或 Agent SDK 裝在專案內，更新要在沙盒外跑 `npm ci`；macOS 沙盒內要 clone 或建 git repo，需另開 `sandbox.allowNewRepositories`。管理員另有 v2.1.345 的 `sandbox.allowManagedExcludedCommandsOnly`（只有管理員能把指令排除在沙盒外）與 `permissions.webFetchAllowRulesSkipAsk`（允許清單內的網站免詢問），個人開發者不用管。
+
 「不再詢問」存進 repo 的密鑰已有官方修補：v2.1.323 起含密鑰的允許規則只在本次 session 有效、不寫檔，`settings.local.json` 改全域忽略；曾被存進 repo 的金鑰仍須換，見 [[topics/ai-agent-safety-product-vulns]]。
 
 裝第三方 skill 或外掛前，GitHub 上近 500 個偽造 Claude Code 外掛（確認 487 個 repo、木馬、部分騙過掃描工具，2026-12-03）說明只看星數或描述不夠，要核對來源與維護者，見 [[topics/ai-agent-safety-product-vulns]]；v2.1.332 另新增 `PreSkillShellCommand` hook，可在 skill 載入時攔下它內嵌的 shell 指令（`stable` 已含），見 [[topics/official-community-gap]]。
 
-兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 63 億美元竊案源頭即偽裝面試的測試題 repo，主流媒體報導，2026-11-03）。❓ **待查證**（標 2026-11-03｜查 Binance、偽裝面試｜複 2026-12-06）｜**攻擊鏈細節**：僅見媒體報導，細節未載；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史（v2.1.327 起，`stable` 2.1.332 已含），見 [[entities/claude-code-releases]]。
+兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 63 億美元竊案源頭即偽裝面試的測試題 repo，主流媒體報導，2026-11-03）。🔎 **查無官方**（標 2026-11-03｜查 Binance、偽裝面試｜複 2026-12-26）｜**攻擊鏈細節**：Anthropic 官方頁面未載（2026-12-12 查）；Binance 自述僅見媒體轉述（BleepingComputer 等），原文本輪連不上未讀，與 agent 自動執行的關聯未見報導，細節見 [[topics/ai-agent-safety-product-vulns]]；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史（v2.1.327 起，`stable` 2.1.332 已含），見 [[entities/claude-code-releases]]。
 
 硬擋層還有兩個寫法上的坑：`permissions.deny` 要覆蓋同一動作的各種寫法——Reddit 一則回報稱對 `git push` 設的 deny 擋不住 `git -C . push`（單一來源，2026-10-14），見 [[topics/community-guardrails]]；v2.1.300 起 hook 回傳的 `updatedInput` 依 schema 驗證，靠 hook 改寫 schema 以外欄位的寫法，升版後會失效，見 [[entities/claude-code]]。
 
@@ -604,7 +606,7 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 **同一批工具呼叫全標錯誤時，先找第一個真正失敗的**（推論）：單一訊息內的平行工具呼叫只要一個失敗，同批其餘會被自動取消並標為錯誤（GitHub issue #22264，2026-10-16，未修復、官方未回應）；依賴平行工具呼叫的流程不能假設批次內各自獨立，見 [[entities/claude-code]]。
 
-**sub-agent 回報「檔案已寫入」不等於檔案存在**：GitHub issue #4462（仍 open，41 則留言）回報 Task tool 啟動的 sub-agent 稱 Write／Edit／MultiEdit 成功、檔案實際未寫入，官方未回應；靠 sub-agent 代寫檔案時，動手前自己確認檔案真的在，見 [[entities/claude-code-known-issues]]。
+**sub-agent 回報「檔案已寫入」不等於檔案存在**：GitHub issue #4462（仍 open，41 則留言）回報 Task tool 啟動的 sub-agent 稱 Write／Edit／MultiEdit 成功、檔案實際未寫入，官方未回應；靠 sub-agent 代寫檔案時，動手前自己確認檔案真的在，見 [[entities/claude-code-known-issues]]。同型的另一個案例是 orchestrator 回報「已新增一行」但分支零 commit，根因是規則要求實作委派給 subagent、沒人真的提交（dev.to，單一作者，2026-12-06）；完成與否看 `git diff`／`git log`，不看回報文字，見 [[topics/community-multi-agent]]。
 
 **某輪看起來沒回應或問題對話框前的說明消失，先別重送**：Fable 5 的回覆偶被誤顯示成 thinking 區塊（#74558），先展開確認；先輸出文字再呼叫 AskUserQuestion 時前面的文字不顯示（#65662，未修復），把說明放進問題本身，見 [[entities/claude-code-known-issues]]。
 
@@ -700,11 +702,11 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 ## 本週 coding 亮點
 
-- **裝第三方 skill 前的兩道防線**：偽造外掛事件要核對來源，v2.1.332 的 `PreSkillShellCommand` hook 可在載入時攔內嵌 shell 指令，見 [第 4 段](#4-實際動手寫-錯誤何時被攔)
-- **sub-agent 說寫好了也要自己確認**：issue #4462，見 [第 9 段](#9-除錯-怎麼知道它真的做了)
-- **stable 追上 2.1.332**：升級對照與 `mcp add-json` 可用性已更新，見 [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)
+- **sub-agent 完成要看 git 不看回報**：補上零 commit 案例，見 [第 9 段](#9-除錯-怎麼知道它真的做了)
+- **沙盒與 auto mode 收緊**：hook 腳本編輯受審查、Claude Code 自身程式唯讀，見 [第 4 段](#4-實際動手寫-錯誤何時被攔)
 
-%% 亮點檢查日 2026-12-05；其餘候選（ghostmode 單一作者自測、BeautifulRust 僅星數、MCP 伺服器技能 beta 未實測、`mcp add --web`、known-issues 付款與 VS Code 項、claude-code 三則待查證）不入本節。 %%
+%% 亮點檢查日 2026-12-12（覆寫；/workflows 恢復失敗工作流程、Bash sandboxing 四頁文件索引未讀原文，不寫）；其餘候選（ghostmode 單一作者自測、BeautifulRust 僅星數、MCP 伺服器技能 beta 未實測、`mcp add --web`、known-issues 付款與 VS Code 項、claude-code 頁的懸置項見下方標記）。
+❓ **待查證**（標 2026-12-05｜查 400K、summarize｜複 2026-12-26）｜**claude-code 頁的懸置項是否值得入手冊**：12-05 當時三則未列名、無從回溯；現行懸置項見 [[entities/claude-code]]（例：自動摘要門檻 400K 報導）。已掃日報至 2026-12-11 無後續；官方頁面未查證。 %%
 
 ---
 

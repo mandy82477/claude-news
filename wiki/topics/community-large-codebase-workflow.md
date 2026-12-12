@@ -69,11 +69,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|---|
 | 隔離 | OS 帳號隔離 → git worktree 成共識，並工具化、動態化；官方也已內建 | Claudette、Superset、cc-fleet 等，見 [[topics/community-tech-patterns-archive]] | 多來源 |
 | 規模上限 | 4→20 崩潰主因：git lock／DB 競爭、context 洩漏、無協調層；147 個 subagent（09-04）；tmux 第四個觸頂（10-19）；20 支跑模擬器 QA（11-26，僅星數） | 《Why 20 Instances Break Down》、F-Zero X 移植、mobile-agent-testers 等 | 單一深度分析 |
-| 統一容器 | 08-05 起一批接一批，至 12-09 仍有新品（intent 把規劃者與多廠商建置者分開、localix-code 一任務一 session，皆僅星數）；換底層 agent 不必重寫協作邏輯；官方 Projects beta（11-14）見 [[topics/anthropic-agent-stack]] | omnigent、intent、localix-code 等，見 [[topics/community-multi-agent]] | 已成趨勢 |
+| 統一容器 | 08-05 起一批接一批，至 12-09 仍有新品（皆僅星數）；換底層 agent 不必重寫協作邏輯；官方 Projects beta（11-14）見 [[topics/anthropic-agent-stack]] | omnigent、intent、localix-code 等，見 [[topics/community-multi-agent]] | 已成趨勢 |
 | 任務脈絡互通 | 讓獨立 agent 共享任務脈絡；09-16 有跨終端傳訊第二例，09-20 另有「planner 先產結構化規格合約」的交接做法；11-28 第三例把多訂閱帳號、多台機器上的 agent 串成互相可見、能傳訊（HN 23，無使用回饋） | Concord（MCP）、hcom、Fleetlayer | 單一實測 |
 | 隱藏重傳成本 | 官方 agents 面板約每 30 秒重送各背景 agent 逐字稿（10-29，HN 527 分），agent 越多越貴；作者用 Bun preload 腳本停用 | no-agent-summary.js | 單一實測 |
 | 可觀測性 | 多款儀表板分「讀官方 event stream」與「自解析 transcript」兩路；10-03～10-10 再添並排 worktree 管理與視訊通話介面；11-11 起另有依注意力排程的等待佇列 | HUD、episko（原名 Cockpit）、Aq 等，見 [[topics/community-pattern-trends]] 趨勢六 | 已成趨勢 |
 | 落地整合 | 兩個時點：寫完後本地合併佇列讓 commit 依序落地（4–5 agent／日 90 commit）；寫碼前先廣播意圖偵測衝突（09-22，HN 44） | Merge Queue、Foremerge | 單一實測 |
+
+- **統一容器**：12-09 新品的做法——intent 把規劃者與多廠商建置者分開、localix-code 一任務一 session，皆僅星數。
 
 **為什麼會這樣**：規模一大，共享資源（git、DB）與 context 邊界最先破，所以隔離原語最早收斂；協調層分岔成「統一容器」與「脈絡互通」兩條互補的路線；git 只在改到同一行才發現衝突，才有人把偵測前移到寫碼前；人工盯進度撐不住，才催生一批儀表板。
 
@@ -88,7 +90,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 長對話的整理手段官方都給了：`/clear` 清空、`/rewind` 回溯、拆 subagent；社群 10-06、10-13 兩篇同向，主張易腐的當下工作留主對話、其餘移出去，皆無數據
 - CLAUDE.md 每行都是對每個請求課的「context 稅」：依觸發頻率決定放 CLAUDE.md／skill／hook／docs 哪一層（官方建議同方向）
 
-**🧰 現在就能下的解**：見 [[topics/community-tech-tools]]「我卡在這裡」——「context 一直被工具輸出撐爆」列（首選 pxpipe）與「帳單爆了，看不到錢花在哪」列（首選 tare）
+**🧰 現在就能下的解**：見 [[topics/community-tech-tools]]「我卡在這裡」——「context 一直被工具輸出撐爆」列（首選 pxpipe）與「帳單爆了，看不到錢花在哪」列（首選 tare）；錢實際花在哪、各做法省多少的逐則證據見 [[topics/community-cost]]
 
 **還沒解決**：「該裁多少」沒有跨案例統一標準，圖片化 context（pxpipe）與 grep 輸出裁剪（Graft）都只有單一案例，Graft 的降幅還遭質疑（查證見頁末）。fork 子代理繼承父對話，裁掉的是工具輸出、放大的卻是對話歷史本身，這種撐爆來源還沒人好好量過。
 
@@ -154,9 +156,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 對抗式審查 | 計畫前／程式碼後兩做法；唯讀審查者；跨模型交叉審查（論文，解題測試）；另有把審查意見刻意「降階」以免過度採信的單一提案；11-15 起另有四道獨立探針＋JSON 合併關卡決定 PR 能否通過（星數佐證） | Read-Only Reviewer、Agent-plan-review-loop、code-review-gate-skill 等，見 [[topics/community-guardrails]] | 多來源 |
 | 規劃分層 | 規劃層「做什麼」／執行層「怎麼做」；把關前移；12-11 另有把規格交給無對話記憶的 fresh agent 覆核、寫不出來即規格不完整（單一作者轉述 Google 內部流程） | beads 兩層架構、Elephant-Goldfish | 單一實測 |
 | 長 session 穩健化 | 心跳／超時重試／狀態快照，從 MCP 層擴到 session（工具失敗、API 500、用量限制各有自動接續） | auto-undo、nightshift、resume-on-ratelimit | 多來源 |
-| 回報驗證 | 靜默失敗 → 證據紀錄＋可驗證交接；Stop hook 缺證據時退回（11-12，自測）；證據鏈白板（11-16）；官方 11-17 稱驗證迴圈是大規模委派前提；12-06 另有 orchestrator 回報完成、分支卻零 commit 的單一事故記錄；11-28 以第二個獨立 agent 比對原始資料才放行的內容生產線 | Groundtruth、claim-check、Agent-Cockpit 等 | 單一實測 |
+| 回報驗證 | 靜默失敗 → 證據紀錄＋可驗證交接；Stop hook 缺證據時退回（11-12，自測）；官方 11-17 稱驗證迴圈是大規模委派前提；另有單一事故與比對放行案例，見下 | Groundtruth、claim-check、Agent-Cockpit 等 | 單一實測 |
 | 確定性把關 | 不呼叫 LLM 的靜態分析，專抓 AI agent 留下的技術債（26 條規則、可掛 hooks） | sloppy（PHP） | 單一實測 |
 | 相鄰案例 | 六秒 CI 測語意漂移；同形狀 bug 跨 repo 批修 28 PR；PR 協作健康度視覺化 | 語意漂移 CI、批量 OSS 修復、Devthropology | 推論 |
+
+- **回報驗證**：證據鏈白板（11-16）；12-06 有 orchestrator 回報完成、分支卻零 commit 的單一事故記錄。
+- **回報驗證（比對放行）**：11-28 以第二個獨立 agent 比對原始資料才放行的內容生產線。
 
 **為什麼會這樣**：單一 Claude 自審自批會照單全收（affirmative bias），多 agent 又需要一致邊界，所以社群先用「權限」而非「人設」約束；Boris Cherny 的心法「給它略難的任務、確保它能沿途驗證自己」（[[entities/boris-cherny]]）是這些做法的上位原則——而「回報是否屬實」是沿途驗證裡最後一塊還沒補上的（推論）。
 

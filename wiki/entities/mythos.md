@@ -58,10 +58,11 @@ Mythos 5.1 之後的下一代模型，目前只有一筆官方證實，其餘為
 |---|---|---|---|
 | 未命名內部模型，能力高於 Mythos 5.1（詳見下方時序 10-23） | Anthropic 研究文（一手） | 已證實；型號、時程未載 | 無需複查 |
 | 更懂使用者意圖的新模型（[[entities/fable-5]]） | The Information（付費牆，單一來源） | 查無官方（12-05 複查） | 2026-12-19 |
-| Anthropic 準備發布 Mythos 5.5（11-02）| TestingCatalog（僅標題） | 🔎 查無官方 ⟨Q-01⟩ | 2026-12-06 |
+| Anthropic 準備發布 Mythos 5.5（11-02）| TestingCatalog（僅標題） | 🔎 查無官方 ⟨Q-01⟩ | 2026-12-26 |
 
 **懸置細節**
-- ⟨Q-01⟩ 🔎 **查無官方**（標 2026-11-07｜查 Claude Mythos 5.5、TestingCatalog｜複 2026-12-06）：TestingCatalog 11-01 稱準備發布 Mythos 5.5；11-22 查 [anthropic.com/news](https://www.anthropic.com/news)，最新 Mythos 公告為 11-09 的 5.2，無 5.5。
+- ⟨Q-01⟩ 🔎 **查無官方**（標 2026-11-07｜查 Claude Mythos 5.5、TestingCatalog｜複 2026-12-26）：TestingCatalog 11-01 稱準備發布 Mythos 5.5；11-22 查 [anthropic.com/news](https://www.anthropic.com/news)，最新 Mythos 公告為 11-09 的 5.2，無 5.5。
+- 12-12 複查 [anthropic.com/news](https://www.anthropic.com/news)（11-09 後無新 Mythos 公告）與[模型總覽](https://platform.claude.com/docs/en/models/overview)（Mythos 僅列 5.2／5.1／5），仍無 5.5。
   - 來源：[Google News/TestingCatalog](https://news.google.com/rss/articles/CBMijgFBVV95cUxNczIyQkU5ZzFYU2RPU0dZODhTNzNFd3ZfNTV4eTlJYzR6akVTVmhUM21sbzFQQnNaOVZBd2RhUnlOZXA1UFJ0X0NUbnEwWnNjX3lzUFN5WDJueE44MkJodVZRRHlncHBrQ2E2cGl0bmQyMzhKRW1nb3lMaDRxUnNXYlA4LUw1RWlSbHNEZmxn?oc=5)
 
 ---

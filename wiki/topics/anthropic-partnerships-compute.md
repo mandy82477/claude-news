@@ -365,13 +365,13 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作，僅標題可用] CRN／Cisco：Cisco AI Defense 將以 Claude Mythos 做 AI 紅隊測試**：承接 11-09 IBM／Cisco 導入計畫，上線時程未載（Google News/CRN；Google News/Cisco Systems）
 
 #### 2026-11-05
-- **[資本支出] CoinDesk：若 Anthropic 違約，Google 可能依信用擔保條款取得 TeraWulf 這筆 190 億美元資料中心計畫的股權**：承接 11-04 Google 信用擔保報導，擔保啟動條件未見報導，詳見「算力與資金從哪來」TeraWulf 列更新（Google News/CoinDesk）
+- **[資本支出] CoinDesk：若 Anthropic 違約，Google 可能依信用擔保條款取得 TeraWulf 這筆 190 億美元資料中心計畫的股權**：承接 11-04 Google 信用擔保報導，擔保啟動條件未見報導，見「算力與資金從哪來」TeraWulf 列（Google News/CoinDesk）
 - **[企業合作] ADWEEK：Anthropic 與 AP 達成首個內容授權合作，供選舉報導使用**：僅標題可用，授權範圍與費用未見報導，詳見「其餘合作」清單（Google News/ADWEEK）
 - **[企業合作] Yahoo Finance：教育出版商 McGraw Hill 將 K-12 課程整合進 Claude for Teachers**：僅標題可用，開放對象與上線時間未見報導，詳見「其餘合作」清單（Google News/Yahoo Finance）
 - **[企業合作] The Business Journals：非營利生物材料存放機構 Addgene 與 Anthropic 合作，將質體目錄整合進 Claude**：僅標題可用，開放對象未見報導，詳見「其餘合作」清單（Google News/The Business Journals）
 
 #### 2026-11-04
-- **[資本支出] Reuters／Unite.AI：TeraWulf 取得 Google 信用擔保，支應其為 Anthropic 肯塔基州資料中心計畫**：兩篇報導均未附具體擔保金額，詳見「算力與資金從哪來」TeraWulf 列更新（Reuters；Unite.AI）
+- **[資本支出] Reuters／Unite.AI：TeraWulf 取得 Google 信用擔保，支應其為 Anthropic 肯塔基州資料中心計畫**：兩篇報導均未附具體擔保金額，見「算力與資金從哪來」TeraWulf 列（Reuters；Unite.AI）
 
 #### 2026-11-03
 - **[企業合作] Google News：醫療 IT 供應商 athenahealth 推出 athenaPatient MCP，將病患病歷接入 Claude**：Healthcare IT News 等 3 家媒體同日報導，見上方「其餘合作」清單（Google News/HIT Consultant；Google News/Healthcare IT News）
@@ -388,15 +388,15 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作] Reuters 引《The Information》：Nvidia 洽談為 Nscale 與 Anthropic 間雲端合約提供信用支持**：背景為既有 Nscale 兩筆合計約 900 億美元算力交易（見「算力與資金從哪來」表），具體金額與條件未見報導，僅標題可用（Google News/Reuters）
 
 #### 2026-10-29
-- **[重大事件] Anthropic：AI for Science 擴大至 20 個基金會與研究機構，提供免費 Claude 額度**：涵蓋生物、醫學、物理、化學、氣候科學與數學，詳見「哪個合作」清單新增列（Anthropic）
-- **[戰略合作，僅標題可用] The Paypers：荷蘭金融科技公司 Mollie 推出 AI plugins 與 MCP server，供 Claude 與 ChatGPT 使用**：具體功能與計費未見報導，詳見「哪個合作」清單新增列（Google News/The Paypers）
+- **[重大事件] Anthropic：AI for Science 擴大至 20 個基金會與研究機構，提供免費 Claude 額度**：涵蓋生物、醫學、物理、化學、氣候科學與數學，見「哪個合作」清單（Anthropic）
+- **[戰略合作，僅標題可用] The Paypers：荷蘭金融科技公司 Mollie 推出 AI plugins 與 MCP server，供 Claude 與 ChatGPT 使用**：具體功能與計費未見報導，見「哪個合作」清單（Google News/The Paypers）
 
 #### 2026-10-28
-- **[重大事件] Anthropic／FedScoop：GSA 擴大 OneGov 協議，Claude Enterprise／for Government／API 折扣提升至 40%，首度涵蓋全部採購管道並延伸至州地方部落屬地政府**：詳見「哪個合作會改到你用的 Claude」表新增列（Anthropic；Google News/FedScoop；Hacker News）
-- **[重大事件] Anthropic 官方：生命科學團隊公開近況，與 BigHat、BMS、Divergence Labs、Enveda、Generate Biomedicines、The Column Group 六組織展開藥物開發合作**：詳見「哪個合作」清單新增列（Anthropic；HN 294 分）
-- **[戰略合作] Endpoints News／R&D World：Anthropic 收購一人神秘生技新創 Mithril Medicine**：一人生技新創（創辦人 Cody Tranbarger，官方 10-27 具名），詳見「哪個合作」清單新增列（Google News/Endpoints News；R&D World）
-- **[戰略合作，僅標題可用] Reuters／Law.com：Anthropic 推出「Claude for Legal Artifacts」法律工具組**：延續 08-07 設立 Claude for Legal 部門（[[entities/robert-mahari|Robert Mahari]]），詳見「哪個合作」清單新增列（Google News/Reuters；Law.com）
-- **[戰略合作，僅標題可用] Yahoo Finance：資安治理平台 Lumia Security 整合 Claude Compliance API**：延續 Surf AI、Cyberhaven、Orca Security 等資安夥伴生態擴張模式，詳見清單新增列（Google News/Yahoo Finance）
+- **[重大事件] Anthropic／FedScoop：GSA 擴大 OneGov 協議，Claude Enterprise／for Government／API 折扣提升至 40%，首度涵蓋全部採購管道並延伸至州地方部落屬地政府**：見「哪個合作會改到你用的 Claude」表（Anthropic；Google News/FedScoop；Hacker News）
+- **[重大事件] Anthropic 官方：生命科學團隊公開近況，與 BigHat、BMS、Divergence Labs、Enveda、Generate Biomedicines、The Column Group 六組織展開藥物開發合作**：見「哪個合作」清單（Anthropic；HN 294 分）
+- **[戰略合作] Endpoints News／R&D World：Anthropic 收購一人神秘生技新創 Mithril Medicine**：一人生技新創（創辦人 Cody Tranbarger，官方 10-27 具名），見「哪個合作」清單（Google News/Endpoints News；R&D World）
+- **[戰略合作，僅標題可用] Reuters／Law.com：Anthropic 推出「Claude for Legal Artifacts」法律工具組**：延續 08-07 設立 Claude for Legal 部門（[[entities/robert-mahari|Robert Mahari]]），見「哪個合作」清單（Google News/Reuters；Law.com）
+- **[戰略合作，僅標題可用] Yahoo Finance：資安治理平台 Lumia Security 整合 Claude Compliance API**：延續 Surf AI、Cyberhaven、Orca Security 等資安夥伴生態擴張模式，見清單（Google News/Yahoo Finance）
 
 #### 2026-10-27
 - **[戰略合作] Reuters：華爾街銀行與 Blackstone 安排 630 億美元融資，供應 Anthropic 向 Broadcom 採購 AI 晶片**：詳見「算力與資金從哪來」表 Broadcom／Blackstone 列更新（Google News/Reuters）
@@ -409,7 +409,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 #### 2026-10-23
 - **[戰略合作] Anthropic Blog／Simon Willison：將 Agent Skills 開放標準捐贈予新設 Agentic AI Foundation（AAIF）**：官方稱已有逾 70 平台整合（含 ChatGPT、Cursor、Copilot、VS Code），治理權轉移後相容性未見報導（[Anthropic Blog](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation)；Blog/Simon Willison）
-- **[戰略合作，僅標題可用] Financial Times／SQ Magazine：Anthropic 與私募基金 Hg 合作，於歐洲推出 AI 顧問服務供當地企業導入 AI**：合作細節與服務範疇未見報導，詳見「哪個合作會改到你用的 Claude」清單新增列（Google News/Financial Times；Google News/SQ Magazine）
+- **[戰略合作，僅標題可用] Financial Times／SQ Magazine：Anthropic 與私募基金 Hg 合作，於歐洲推出 AI 顧問服務供當地企業導入 AI**：合作細節與服務範疇未見報導，見「哪個合作會改到你用的 Claude」清單（Google News/Financial Times；Google News/SQ Magazine）
 - **[戰略合作，僅標題可用] Google Cloud 官方部落格：宣布擴大 Claude 在該平台的可用性與部署選項**：具體新增區域或服務細節未見報導（Google News/Google Cloud）
 
 #### 2026-10-21
@@ -420,10 +420,10 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[重大事件] CNBC／Reuters／Bloomberg：Anthropic 傳與 Nscale 洽談第二筆雲端合作，規模同樣約 450 億美元，尚未定案**：首筆見「哪個合作」清單 08-28 列，本次為獨立第二筆，條款與時程未見報導（Google News/CNBC；Reuters；Bloomberg.com）
 
 #### 2026-10-17
-- **[戰略合作，僅標題可用] Financial Times／Yahoo Finance：Anthropic 在最新一輪晶片融資交易中，向 Blackstone 提供兩位數殖利率**：具體利率、金額與交易條件未見報導，詳見「算力與資金從哪來」表新增列（Google News/Financial Times；Google News/Yahoo Finance）
+- **[戰略合作，僅標題可用] Financial Times／Yahoo Finance：Anthropic 在最新一輪晶片融資交易中，向 Blackstone 提供兩位數殖利率**：具體利率、金額與交易條件未見報導，見「算力與資金從哪來」表（Google News/Financial Times；Google News/Yahoo Finance）
 
 #### 2026-10-16
-- **[戰略合作] Anthropic Blog／Global News／CBC：EverWind 在加拿大新斯科舍省興建的大型資料中心將供電予 Claude**：規模、金額與上線時程未見報導，詳見「算力與資金從哪來」表新增列（Google News/Global News；Google News/CBC）
+- **[戰略合作] Anthropic Blog／Global News／CBC：EverWind 在加拿大新斯科舍省興建的大型資料中心將供電予 Claude**：規模、金額與上線時程未見報導，見「算力與資金從哪來」表（Google News/Global News；Google News/CBC）
 
 #### 2026-10-14
 - **[戰略合作，官方一手] Anthropic 在新加坡開設亞太區第五個辦公室，並與新加坡數位發展與資訊部簽署 MOU**：官方點名 GovTech Singapore、Grab、DBS 為既有 Claude 使用方，具體採用規模與產品線未見報導，詳見「哪個合作會改到你用的 Claude」一行制清單（Anthropic Blog）
@@ -433,7 +433,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[併購，僅標題可用] CTech：Amazon 可能以 55 億美元收購 Decart，稱 Anthropic 已退出該筆收購談判**：具體退出原因、交易條款與結案時程均未見報導（Google News/CTech）
 
 #### 2026-10-10
-- **[戰略合作] WSJ：共同創辦人 Tom Brown 利用共和黨人脈牽線促成每月 $12.5 億 SpaceX 運算容量交易**（Hacker News 135 分）：繼 Broadcom 晶片租賃融資案後又一筆牽動算力到位時程的資金動作，詳見「算力與資金從哪來」表 SpaceX 列更新；WSJ 原文付費牆，僅標題與 HN 摘要可用（Hacker News/WSJ）
+- **[戰略合作] WSJ：共同創辦人 Tom Brown 利用共和黨人脈牽線促成每月 $12.5 億 SpaceX 運算容量交易**（Hacker News 135 分）：繼 Broadcom 晶片租賃融資案後又一筆牽動算力到位時程的資金動作，見「算力與資金從哪來」表 SpaceX 列；WSJ 原文付費牆，僅標題與 HN 摘要可用（Hacker News/WSJ）
 
 #### 2026-10-08
 - **[戰略合作，僅標題可用] DevOps.com：Aditi Consulting 達成 Anthropic「Select Tier」夥伴資格**：稱已在自家業務與客戶環境全面導入 Claude 投入生產，詳見「哪個合作會改到你用的 Claude」一行制清單（Google News/DevOps.com）
@@ -444,7 +444,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 #### 2026-10-07
 - **[戰略合作] The Next Web／9to5Mac：xAI 旗下 Grok Bot 整合 Anthropic Claude、Midjourney、Suno 模型**：範疇與計費未見報導（2026-10-24 查證：僅見 Musk 在 X 的計畫，Anthropic 無聲明），見「哪個合作會改到你用的 Claude」（Google News/The Next Web；9to5Mac）
-- **[戰略合作] TechPowerUp：三星晶圓代工將以 2 奈米製程生產 Anthropic 設計 AI ASIC 晶片**：較 07-02／07-06 代工洽談階段具體化，詳見「算力與資金從哪來」新增列（Google News/TechPowerUp）
+- **[戰略合作] TechPowerUp：三星晶圓代工將以 2 奈米製程生產 Anthropic 設計 AI ASIC 晶片**：較 07-02／07-06 代工洽談階段具體化，見「算力與資金從哪來」表（Google News/TechPowerUp）
 - **[戰略合作，僅標題可用] Yahoo Finance／GlobeNewswire：Anthropic 將 Intuitive.ai 列為 Claude Partner Network 優先夥伴**：資格門檻與具體權益未見報導，詳見「哪個合作會改到你用的 Claude」一行制清單（Google News/Yahoo Finance；Google News/GlobeNewswire）
 
 #### 2026-10-05
@@ -471,15 +471,15 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 #### 2026-09-30
 - **[戰略合作，官方一手來源] AWS 官方部落格：Amazon Bedrock 新增首爾、新加坡境內推論**：企業客戶資料可留在當地處理，詳見「哪個合作會改到你用的 Claude」表 Amazon Bedrock 列更新（Google News/Amazon Web Services (AWS)）
-- **[生態合作，僅標題可用] EIN News：Pureinsights Discovery 2.12 新增 Claude 整合，涵蓋文件擷取與查詢管線**：具體功能與計費未見報導，詳見「哪個合作會改到你用的 Claude」一行制清單新增列（Google News/EIN News）
+- **[生態合作，僅標題可用] EIN News：Pureinsights Discovery 2.12 新增 Claude 整合，涵蓋文件擷取與查詢管線**：具體功能與計費未見報導，見「哪個合作會改到你用的 Claude」一行制清單（Google News/EIN News）
 
 #### 2026-09-29
 - **[戰略合作] Fierce Healthcare：OpenEvidence 偕 Penn Medicine 擴大合作，將醫師 AI 取得管道推向非洲、亞洲**：與 09-22 已記錄之 OpenEvidence 結盟同一事件後續，詳見「哪個合作會改到你用的 Claude」清單更新（Google News/Fierce Healthcare）
-- **[戰略合作] Bloomberg：避險基金 ExodusPoint 加入與 Anthropic 合作的機構陣容**：具體技術範疇與商業條款未見報導，詳見一行制清單新增列（Google News/Bloomberg.com）
+- **[戰略合作] Bloomberg：避險基金 ExodusPoint 加入與 Anthropic 合作的機構陣容**：具體技術範疇與商業條款未見報導，見一行制清單（Google News/Bloomberg.com）
 - **[公司動態，僅標題可用] The Boston Globe：地方媒體角度回顧 Anthropic-Akamai 合約對波士頓地區經濟的影響**：未見新增合約細節，屬 09-25 已記錄事件的地方媒體延伸報導（Google News/The Boston Globe）
 
 #### 2026-09-28
-- **[生態合作] 官方推出 Claude Marketplace，收錄逾 2,000 個 connector 與 plugin；同日 Fabric 加入 Claude Partner Network**：具體合作範疇與計費均未見報導，詳見「哪個合作會改到你用的 Claude」清單新增列（Google News/gHacks；Google News/EIN News）
+- **[生態合作] 官方推出 Claude Marketplace，收錄逾 2,000 個 connector 與 plugin；同日 Fabric 加入 Claude Partner Network**：具體合作範疇與計費均未見報導，見「哪個合作會改到你用的 Claude」清單（Google News/gHacks；Google News/EIN News）
 
 #### 2026-09-26
 - **[戰略合作，跟進] Yahoo Finance：分析 Accenture 能否把加入 Anthropic AI 安全評測合作轉化為新營收線**：與 09-19 已記錄之 Accenture 內嵌評估者合作屬同一事件，本則新增「評測服務能否商業化」角度，具體營收數字未見報導（Google News/finance.yahoo.com）
@@ -489,16 +489,16 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作] Bloomberg：Anthropic 與 Akamai 簽署 7 年、116 億美元運算合約，取得 CPU 算力**：認股權證可認購約 770 萬股 Akamai 股票，另有報導以「120 億美元」總值呈現；詳見一行制清單（Hacker News；Google News/WSJ；Reddit）
 
 #### 2026-09-24
-- **[戰略合作] BioSpace：AI 製藥新創 Basecamp 獲 NVIDIA、Anthropic 領投 1.4 億美元融資**：用於推進 AI 輔助藥物設計，詳見「哪個合作會改到你用的 Claude」清單新增列（Google News/BioSpace）
-- **[戰略合作] 9to5mac.com：Adobe 把 Acrobat 帶進 Claude 生態，同批對 Google Gemini 開放存取**：具體整合範疇與計費未見報導，詳見「哪個合作會改到你用的 Claude」清單新增列（Google News/9to5mac.com）
+- **[戰略合作] BioSpace：AI 製藥新創 Basecamp 獲 NVIDIA、Anthropic 領投 1.4 億美元融資**：用於推進 AI 輔助藥物設計，見「哪個合作會改到你用的 Claude」清單（Google News/BioSpace）
+- **[戰略合作] 9to5mac.com：Adobe 把 Acrobat 帶進 Claude 生態，同批對 Google Gemini 開放存取**：具體整合範疇與計費未見報導，見「哪個合作會改到你用的 Claude」清單（Google News/9to5mac.com）
 
 #### 2026-09-23
-- **[戰略合作] Reuters 獨家：Anthropic 與醫療 AI 服務 OpenEvidence 結盟，推向全球醫療 AI 服務**：合約範疇與費用未見報導，詳見「哪個合作會改到你用的 Claude」清單新增列（Google News/Reuters；PYMNTS）
-- **[戰略合作] GeekWire／About Amazon：Amazon 開放賣家工具予外部 AI 代理人，首波合作對象為 Claude**：同步升級 Seller Assistant 並推出結合 Amazon Quick 與 Claude 的新外掛，具體功能與計費未見報導，詳見「哪個合作會改到你用的 Claude」清單新增列（Google News/GeekWire；About Amazon）
+- **[戰略合作] Reuters 獨家：Anthropic 與醫療 AI 服務 OpenEvidence 結盟，推向全球醫療 AI 服務**：合約範疇與費用未見報導，見「哪個合作會改到你用的 Claude」清單（Google News/Reuters；PYMNTS）
+- **[戰略合作] GeekWire／About Amazon：Amazon 開放賣家工具予外部 AI 代理人，首波合作對象為 Claude**：同步升級 Seller Assistant 並推出結合 Amazon Quick 與 Claude 的新外掛，具體功能與計費未見報導，見「哪個合作會改到你用的 Claude」清單（Google News/GeekWire；About Amazon）
 - **[資本支出，僅標題可用] The Information：Anthropic 洽談加強對更多資料中心的控制權**：具體規模、對象未見報導（Google News/The Information）
 
 #### 2026-09-22
-- **[戰略合作，僅標題可用] Yahoo Finance：Palo Alto Networks 推出結合 Claude、GPT 模型的 AI 資安服務**：具體整合規模與費用未見報導，詳見「哪個合作會改到你用的 Claude」清單新增列（Google News/Yahoo Finance）
+- **[戰略合作，僅標題可用] Yahoo Finance：Palo Alto Networks 推出結合 Claude、GPT 模型的 AI 資安服務**：具體整合規模與費用未見報導，見「哪個合作會改到你用的 Claude」清單（Google News/Yahoo Finance）
 
 #### 2026-09-21
 - **[資本支出] Bloomberg：Nscale 總值 1,030 億美元資料中心合約中，Anthropic 與 Microsoft 為最大兩家客戶**：首度揭露 Nscale 整體合約規模與客戶排名，此前僅知 08-28 Anthropic 自身一筆 450 億美元；詳見「哪個合作會改到你用的 Claude」清單 Nscale 條目更新（Google News/Bloomberg.com）
@@ -520,7 +520,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[基礎設施，僅標題可用] TechCrunch：Google、Nvidia、Anthropic 支持 Emerald AI，為更多資料中心在電網找空間**：具體投入規模、合作條件均未見報導
 
 #### 2026-09-16
-- **[戰略合作] Reuters／Bloomberg／WSJ／politico.eu：Novo Nordisk 與 Anthropic 合作，用 Claude 加速藥物研發**：四家媒體同步報導（Ozempic 藥廠），合約範疇與費用未見報導，詳見「哪個合作會改到你用的 Claude」清單新增列
+- **[戰略合作] Reuters／Bloomberg／WSJ／politico.eu：Novo Nordisk 與 Anthropic 合作，用 Claude 加速藥物研發**：四家媒體同步報導（Ozempic 藥廠），合約範疇與費用未見報導，見「哪個合作會改到你用的 Claude」清單
 - **[基礎設施] finance.yahoo.com：Anthropic 簽署首份澳洲資料中心協議**：資料中心版圖首次擴及大洋洲。媒體稱（Real Estate Source、Converge Digest、ABC，2026-10-03 查證）首期租約位於昆士蘭 Western Downs Digital Park
   - 媒體稱該園區由 Zerra DC 開發、Macquarie Capital 與 Dexus 參與，園區峰值 2.16GW、總額約 319 億屬園區開發規模，**不是 Anthropic 的承諾金額**；Anthropic 官方站未載此協議（僅 2026-03-10 雪梨辦公室公告稱「探索」資料中心）
 
@@ -536,8 +536,8 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作，已查證] Fable 5.1 已進 FedRAMP High 版 Claude for Government**：公共部門負責人 Teresa Carlson 證實；Desktop（含 Claude Code、Cowork）數週內轉正式，金額未揭露（FedScoop 2026-09-09；查證 09-26）
 
 #### 2026-09-09
-- **[戰略合作] Crowdfund Insider：Anthropic 推出 Claude Commerce Agents，與 Visa、Mastercard 建立合作關係**：詳見「哪個合作會改到你用的 Claude」一行制清單新增列（Google News/Crowdfund Insider）
-- **[戰略合作] citybiz：LoanPro 採用 AWS＋Claude AI 原生客服介面，通話時間最多縮短 15%**：詳見一行制清單新增列（Google News/citybiz）
+- **[戰略合作] Crowdfund Insider：Anthropic 推出 Claude Commerce Agents，與 Visa、Mastercard 建立合作關係**：見「哪個合作會改到你用的 Claude」一行制清單（Google News/Crowdfund Insider）
+- **[戰略合作] citybiz：LoanPro 採用 AWS＋Claude AI 原生客服介面，通話時間最多縮短 15%**：見一行制清單（Google News/citybiz）
 - **[戰略合作] Aviation Week：跟進報導 Amadeus 與 Anthropic 合作**：與 09-03 已記錄事件為同一合作案，未見新增整合範疇，詳見一行制清單 Amadeus 列（Google News/Aviation Week）
 - **[戰略合作] Demand Gen Report：Salesforce 與 Anthropic 擴大 Claudeforce 合作**：與 08-26 已記錄之 Claudeforce 發布為同一合作線的擴大報導，具體擴大範疇未見報導，詳見一行制清單 Salesforce 列（Google News/Demand Gen Report）
 
@@ -546,20 +546,20 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 #### 2026-09-07
 - **[戰略合作] Currently.com：Anthropic 對 AWS 承諾金額已逾 1,000 億美元，招股書可能揭露更多合約細節**：屬前述 5,170 億美元總額中的單一夥伴分項，詳見「現在的數字」表細節（Google News/Currently.com）
-- **[戰略合作] AI Magazine：Fluidstack 主導 Anthropic 一筆 500 億美元算力建置案**：詳見「哪個合作會改到你用的 Claude」一行制清單新增列（Google News/AI Magazine）
+- **[戰略合作] AI Magazine：Fluidstack 主導 Anthropic 一筆 500 億美元算力建置案**：見「哪個合作會改到你用的 Claude」一行制清單（Google News/AI Magazine）
 - **[戰略合作，推論] Yahoo Finance：Hut 8 藉 350 億美元 Anthropic 合作案加速 AI 業務轉型**：金額與地點描述與 09-01 已記錄之 Lambda 交易相符，推論為同一筆，尚待其他來源確認，詳見「哪個合作會改到你用的 Claude」Lambda 細節（Google News/Yahoo Finance）
 
 #### 2026-09-03
-- **[戰略合作] Skift：Amadeus 將旅遊科技整合進 Claude Code 與 Cowork**：詳見「哪個合作會改到你用的 Claude」表新增列（Google News/Skift）
+- **[戰略合作] Skift：Amadeus 將旅遊科技整合進 Claude Code 與 Cowork**：見「哪個合作會改到你用的 Claude」表（Google News/Skift）
 
 #### 2026-09-02
-- **[戰略合作，官方一手來源] Anthropic 官方部落格：推出 Enterprise Frontier Safeguards（EFS，公告日 09-01）**：結合零資料留存（ZDR）與濫用偵測技術，**EFS 免費**，今秋起分階段開放；由 100+ 企業客戶共同開發，並與 AWS、Google Cloud、Microsoft Azure 合作，詳見「哪個合作會改到你用的 Claude」表新增列與細節（[Anthropic Blog](https://www.anthropic.com/news/enterprise-frontier-safeguards)；csoonline.com；SecurityWeek）
-- **[戰略合作] AWS 官方部落格：Claude Fable 5.1 上線 AWS 平台**：雲端夥伴角度公告，詳見「哪個合作會改到你用的 Claude」表新增列（Google News/Amazon Web Services (AWS)）
+- **[戰略合作，官方一手來源] Anthropic 官方部落格：推出 Enterprise Frontier Safeguards（EFS，公告日 09-01）**：結合零資料留存（ZDR）與濫用偵測技術，**EFS 免費**，今秋起分階段開放；由 100+ 企業客戶共同開發，並與 AWS、Google Cloud、Microsoft Azure 合作，見「哪個合作會改到你用的 Claude」表（[Anthropic Blog](https://www.anthropic.com/news/enterprise-frontier-safeguards)；csoonline.com；SecurityWeek）
+- **[戰略合作] AWS 官方部落格：Claude Fable 5.1 上線 AWS 平台**：雲端夥伴角度公告，見「哪個合作會改到你用的 Claude」表（Google News/Amazon Web Services (AWS)）
 
 #### 2026-09-01
-- **[戰略合作] 多家媒體：Anthropic 與 Lambda 簽署 350 億美元雲端運算合約**：Lambda 為 Nvidia 支持之雲端業者，資金牽涉德州一座由比特幣礦商營運的資料中心園區；延續本頁近期密集的算力布局系列（Nscale $450 億、Riot Platforms $90 億、Volta $100 億等），詳見「哪個合作會改到你用的 Claude」表新增列（多家媒體，2026-09-01）
-- **[戰略合作] crn.com：Claude 認證累計 8.5 萬張，Anthropic 擬擴大夥伴培訓規模**：延續既有 DXC（06-12，訓練數萬名認證工程師）、Cognizant（07-28，Global Premier Partner 認證人才梯隊）等培訓型合作訊號，本次首見公司層級累計認證數字，詳見「哪個合作會改到你用的 Claude」表新增列（Google News/crn.com）
-- **[戰略合作] Morningstar：Trifecta Technologies 與 Anthropic 合作導入 Claude 服務**：詳見「哪個合作會改到你用的 Claude」表新增列（Google News/Morningstar）
+- **[戰略合作] 多家媒體：Anthropic 與 Lambda 簽署 350 億美元雲端運算合約**：Lambda 為 Nvidia 支持之雲端業者，資金牽涉德州一座由比特幣礦商營運的資料中心園區；延續本頁近期密集的算力布局系列（Nscale $450 億、Riot Platforms $90 億、Volta $100 億等），見「哪個合作會改到你用的 Claude」表（多家媒體，2026-09-01）
+- **[戰略合作] crn.com：Claude 認證累計 8.5 萬張，Anthropic 擬擴大夥伴培訓規模**：延續既有 DXC（06-12，訓練數萬名認證工程師）、Cognizant（07-28，Global Premier Partner 認證人才梯隊）等培訓型合作訊號，本次首見公司層級累計認證數字，見「哪個合作會改到你用的 Claude」表（Google News/crn.com）
+- **[戰略合作] Morningstar：Trifecta Technologies 與 Anthropic 合作導入 Claude 服務**：見「哪個合作會改到你用的 Claude」表（Google News/Morningstar）
 
 2026-08 以前的條目見 [[topics/anthropic-business#時序]] 的時段總結。
 

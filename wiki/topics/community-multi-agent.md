@@ -42,6 +42,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
+%% 拆頁評估 2026-12-12：不拆，理由＝分得出群但每群太薄。正文 632 行拆得出兩群——「學術對照」（含誰負責拆分、缺口追蹤）71 行與「技術彙整」事件流 511 行。① 學術對照切出去只有 71 行，遠低於 150 行門檻（太薄），且 `wiki/index.md`「💻 開發實務入口」與 `topics/coding-workflow-guide` 皆以錨點 `#缺口追蹤：文獻主張 × Claude Code 現況` 指它，切頁會斷既有錨點；② 技術彙整是證據層、不是第二個故事（全頁只答一個問題：多個 agent 怎麼分工、隔離，隔離後誰先合併、誰驗收），依「一頁一故事」不構成拆頁理由；③ 技術彙整若要按主題（分工／隔離／合併驗收）重切，511 行除三後每群約 170 行，但各月份內三個主題交錯，重切需重標約 100 則節點並打散現有月份錨點，成本遠高於收益。本頁的瘦身管道是時段蒸餾（3h 本輪已提案 2026-07／08 兩個時段，屬本機承接），不是拆頁。下次複查 2027-02-10（60 天）。 %%
+
+
 官方給了三條路：subagent 是做完回報的工人（官方原話「quick, focused workers that report back」）；agent teams 讓隊友彼此傳訊、自己協調，目前實驗性、預設關閉；cross-session 讓獨立 session 互傳文字（[sub-agents](https://code.claude.com/docs/en/sub-agents)、[agent teams](https://code.claude.com/docs/en/agent-teams) 官方文件，2026-10-09 查證）。社群這邊，每個 agent 一個 worktree 的隔離已經定案；隔離之後誰先合併、誰驗收，官方還沒有答案，社群用合併佇列和控制平面自己補。
 
 下方三節是官方機制與學術名詞的對照、「誰來拆任務」的五種來源、文獻主張的缺口補了沒；「技術彙整」是逐則證據。大型 repo 上並行互踩的現在答案見 [[topics/community-large-codebase-workflow]] 第 1 線，隔離這個方向怎麼走到今天見 [[topics/community-pattern-trends]] 趨勢二。角色檔（subagent 定義）怎麼寫、哪些合集不能整包裝，見 [[topics/community-skills#給 coding agent 的 Skill 與角色檔：數量、寫法與採用證據]]。
@@ -413,7 +416,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### aannoo/hcom：跨終端機讓 AI agent 互相傳訊、監看、生成彼此的工具，支援 8 種 coding agent CLI（2026-09-16）
 
-- **主線：** —
+- **主線：** 並行規模
 - **核心模式：** 開源工具讓執行中的 AI agent 跨終端機互相傳訊、監看彼此執行進度、動態生成新 agent 實例，支援 Claude Code、Codex、Antigravity CLI、Cursor CLI、OpenCode、Kilo、Pi、Kimi 共 8 種 coding agent CLI。
 - **與既有模式的關係：** 延伸本表「Multi-agent 架構」既有的跨廠商跨終端協作技巧（firstintent/ccteam，2026-09-10），同屬讓多個獨立 CLI agent 互通訊息的做法，本則涵蓋 CLI 種類更廣；是否屬大型 codebase 特有痛點拿不準，跨終端通訊對任何規模專案皆適用（推論），暫填 —。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
@@ -422,7 +425,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### pizza-bot-app/pizza-bot：把背景執行的 AI agent 工作彙整成 email 式收件匣（2026-09-15）
 
-- **主線：** —
+- **主線：** 並行規模
 - **核心模式：** 自架桌面應用，把背景執行的 AI agent 工作彙整成 email 式收件匣，依 Unread／Action 分類；Apache 2.0 授權，無需註冊、無遙測，支援 Anthropic、Bedrock、Gemini、OpenAI、OpenRouter 或本地 Ollama 模型。
 - **與既有模式的關係：** 與「Agent 規模化」類別細節提到的可觀測性層（live-log-viewer-next）同屬檢視背景 agent 產出的做法，差異在於本則用「收件匣＋已讀/待處理」分類取代即時日誌流；非大型 codebase 特有痛點。
 - **可信度註記：** HN 52 分，4 個來源同日報導，跨平台驗證強於單純 GitHub 星數；Apache 2.0 開源可查證授權與遙測宣稱。

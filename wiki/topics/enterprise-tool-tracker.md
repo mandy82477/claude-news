@@ -245,10 +245,10 @@ Claude Code 是工程師日常編碼工具（CLI），成本隨使用量線性�
 - **[媒體跟進，非新事實] NDTV Profit：高盛封鎖 Claude Code／GitHub 範圍涉及數千名員工，與 11-06 Times of India 說法一致**：報導未附精確人數，與 11-02 PYMNTS 首報、11-06 Times of India 跟進同屬同一禁令的規模補充，跨 3 媒體確認「數千名」規模但無精確數字（Google News/NDTV Profit）
 
 #### 2026-11-06
-- **[媒體跟進，補充規模] The Times of India：高盛禁用 Claude Code／GitHub 一說涉及數千名行員**：延續 11-02 PYMNTS 首報之全面禁用令，首次提供規模描述；標題另稱「after a period」，原文不可讀，時間點未見報導，詳見上方使用現況表 Goldman Sachs 列更新（Google News/The Times of India）
+- **[媒體跟進，補充規模] The Times of India：高盛禁用 Claude Code／GitHub 一說涉及數千名行員**：延續 11-02 PYMNTS 首報之全面禁用令，首次提供規模描述；標題另稱「after a period」，原文不可讀，時間點未見報導，見上方使用現況表 Goldman Sachs 列（Google News/The Times of India）
 
 #### 2026-11-02
-- **[新增具名企業，❌ 已退出] PYMNTS：高盛全面禁止行員使用 Claude Code 與 GitHub**：首見具名大型金融機構對 coding agent 下達禁用令；與 08-20 香港 Claude AI 存取權限切斷（區域存取政策）為不同案例，僅標題可用，禁令範圍與生效時間未見報導，詳見上方使用現況表新增列（Google News/PYMNTS.com）
+- **[新增具名企業，❌ 已退出] PYMNTS：高盛全面禁止行員使用 Claude Code 與 GitHub**：首見具名大型金融機構對 coding agent 下達禁用令；與 08-20 香港 Claude AI 存取權限切斷（區域存取政策）為不同案例，僅標題可用，禁令範圍與生效時間未見報導，見上方使用現況表（Google News/PYMNTS.com）
 
 ### 2026-10
 
@@ -257,13 +257,13 @@ Claude Code 是工程師日常編碼工具（CLI），成本隨使用量線性�
 
 #### 2026-10-16
 - **[新增具名企業，⚠️ 有爭議] TechCrunch：Replit 執行長表示已不再與 Anthropic 合作**：匿名知情人士否認合作已結束，雙方無正式聲明；10-18 由「已退出」改標「有爭議」，詳見上方使用現況表（Google News/TechCrunch；Unite.AI）
-- **[新增具名企業，✅ 使用中] Accenture 將員工可報銷的 Claude 支出上限設在每月 $29，此前單月花費高達 $1,000**：詳見上方使用現況表新增列與 [[topics/enterprise-cost-management]]（Google News/Startup Fortune；24/7 Wall St.；The Times of India）
+- **[新增具名企業，✅ 使用中] Accenture 將員工可報銷的 Claude 支出上限設在每月 $29，此前單月花費高達 $1,000**：見上方使用現況表與 [[topics/enterprise-cost-management]]（Google News/Startup Fortune；24/7 Wall St.；The Times of India）
 
 #### 2026-10-15
-- **[新增具名機構，❓ 未確認] Bloomberg Government：美國參議院準備讓幕僚開始使用 Claude**：尚未確認已上線，詳見上方使用現況表新增列（Google News/Bloomberg Government News）
+- **[新增具名機構，❓ 未確認] Bloomberg Government：美國參議院準備讓幕僚開始使用 Claude**：尚未確認已上線，見上方使用現況表（Google News/Bloomberg Government News）
 
 #### 2026-10-12
-- **[新增具名企業，✅ 使用中] Epic Games 官方 GitHub 帳號釋出 Unreal Engine skills，供 Claude Code 外掛使用**：527 星，遊戲引擎廠商官方生態系支持信號；內部採用規模、使用範疇未見報導細節，詳見上方使用現況表新增列（GitHub Search）
+- **[新增具名企業，✅ 使用中] Epic Games 官方 GitHub 帳號釋出 Unreal Engine skills，供 Claude Code 外掛使用**：527 星，遊戲引擎廠商官方生態系支持信號；內部採用規模、使用範疇未見報導細節，見上方使用現況表（GitHub Search）
 
 #### 2026-10-09
 - **[既有企業新產品線，補充來源] Business Wire：Rubrik 擴大「Project Hourglass」計畫，納入 Rubrik Code Guardian**：與 09-15 首發同一產品，本則首次點名所屬計畫名稱，未見額外效能數字，詳見上方使用現況表 Rubrik 列（Google News/Business Wire）
@@ -272,7 +272,7 @@ Claude Code 是工程師日常編碼工具（CLI），成本隨使用量線性�
 - **[⚠️ 縮減中，狀態更新] The Information：Meta 的 Claude Code 使用者約 6 萬降至約 3 萬，Microsoft 內部 Claude 支出砍逾三分之一**：4 家媒體跟進，兩家均未取消合約；與同週 Barclays 擴大導入對比，已查證 2026-10-07，詳見上方使用現況細節（The Information）
 
 #### 2026-10-01
-- **[新增具名企業，✅ 使用中] Barclays 擴大導入 Claude Code 全行，目標 2026 年底採用率達 50%**：2027 年擴及多數工程師，詳見上方使用現況表新增列（Anthropic Blog；Bloomberg；PYMNTS）
+- **[新增具名企業，✅ 使用中] Barclays 擴大導入 Claude Code 全行，目標 2026 年底採用率達 50%**：2027 年擴及多數工程師，見上方使用現況表（Anthropic Blog；Bloomberg；PYMNTS）
 
 ### 2026-09
 
@@ -283,17 +283,17 @@ Claude Code 是工程師日常編碼工具（CLI），成本隨使用量線性�
 - **[既有企業新產品線，補充來源] TNGlobal：Rubrik Code Guardian 另支援 MCP，用於 AI agent 情境**：與 09-15 marketscreener.com 首發同一產品，本則首次點名 MCP 整合，未見額外效能數字，詳見上方使用現況表 Rubrik 列（Google News/TNGlobal）
 
 #### 2026-09-15
-- **[新增具名企業，✅ 使用中] Business Insider：Google 開放全體工程師使用 Anthropic 的 Claude**：具體工具範疇（是否限 Claude Code）、部門、上線時程均未見報導細節，詳見上方使用現況表新增列（Google News/Business Insider）
-- **[既有企業新產品線] marketscreener.com：Rubrik 發布 Rubrik Code Guardian，用 Claude Mythos 5 做程式碼紅隊測試**：既有 Claude Code agent（06-30）之外另一產品線，效能數字未見報導，詳見上方使用現況表新增列（Google News/marketscreener.com）
+- **[新增具名企業，✅ 使用中] Business Insider：Google 開放全體工程師使用 Anthropic 的 Claude**：具體工具範疇（是否限 Claude Code）、部門、上線時程均未見報導細節，見上方使用現況表（Google News/Business Insider）
+- **[既有企業新產品線] marketscreener.com：Rubrik 發布 Rubrik Code Guardian，用 Claude Mythos 5 做程式碼紅隊測試**：既有 Claude Code agent（06-30）之外另一產品線，效能數字未見報導，見上方使用現況表（Google News/marketscreener.com）
 
 #### 2026-09-10
-- **[新增具名企業，✅ 使用中] PR Newswire：T. Rowe Price 宣布擴大在投資流程中使用 Claude 與 Claude Code**：資產管理公司官方新聞稿宣布，marketscreener.com 同日獨立跟進報導；具體整合部門、規模、應用場景均未見細節，詳見上方使用現況表新增列（Google News/PR Newswire）
+- **[新增具名企業，✅ 使用中] PR Newswire：T. Rowe Price 宣布擴大在投資流程中使用 Claude 與 Claude Code**：資產管理公司官方新聞稿宣布，marketscreener.com 同日獨立跟進報導；具體整合部門、規模、應用場景均未見細節，見上方使用現況表（Google News/PR Newswire）
 
 #### 2026-09-07
-- **[既有企業擴大採用] FF News：PicPay 整合 Claude 擴大對話式 AI 金融服務**：延續 09-04 已記錄之銀行客服詢問導入，本則報導擴大整合範疇，具體技術細節未見報導，詳見上方使用現況表 PicPay 列更新（Google News/FF News）
+- **[既有企業擴大採用] FF News：PicPay 整合 Claude 擴大對話式 AI 金融服務**：延續 09-04 已記錄之銀行客服詢問導入，本則報導擴大整合範疇，具體技術細節未見報導，見上方使用現況表 PicPay 列（Google News/FF News）
 
 #### 2026-09-04
-- **[新增具名企業，✅ 使用中] PYMNTS.com：巴西金融科技公司 PicPay 導入 Claude 處理銀行客服詢問**：拉丁美洲市場首見具名金融科技採用案例，詳見上方使用現況表新增列與細節（Google News/PYMNTS.com）
+- **[新增具名企業，✅ 使用中] PYMNTS.com：巴西金融科技公司 PicPay 導入 Claude 處理銀行客服詢問**：拉丁美洲市場首見具名金融科技採用案例，見上方使用現況表（Google News/PYMNTS.com）
 
 #### 2026-09-02
 - **[四度確認，非新事實] Wccftech：Samsung 押注以 Claude Code 進行晶片設計**：與 08-14／08-15／08-25 既有記錄同一事實的第四次媒體確認，同篇報導並提及 Claude Fable 5.1 定價（見 [[entities/pricing]]），未見新增晶片設計時程或準確度數字，詳見上方使用現況表 Samsung 列（Google News/Wccftech，2026-09-02）
@@ -301,10 +301,10 @@ Claude Code 是工程師日常編碼工具（CLI），成本隨使用量線性�
 ### 2026-08
 
 #### 2026-08-26
-- **[❓ 未確認，新增追蹤] Shopify 執行長 Tobi Lütke 揚言封殺 Claude Code；The New Stack 指出 Anthropic 早已關閉相關功能請求**：analyticsindiamag.com、The New Stack 報導，僅標題層級可用，具體爭議緣由未見報導；尚未見官方確認實際執行封鎖，詳見上方使用現況表新增列（Google News/analyticsindiamag.com；Google News/The New Stack）
+- **[❓ 未確認，新增追蹤] Shopify 執行長 Tobi Lütke 揚言封殺 Claude Code；The New Stack 指出 Anthropic 早已關閉相關功能請求**：analyticsindiamag.com、The New Stack 報導，僅標題層級可用，具體爭議緣由未見報導；尚未見官方確認實際執行封鎖，見上方使用現況表（Google News/analyticsindiamag.com；Google News/The New Stack）
 
 #### 2026-08-25
-- **[三度確認，非新事實] TechRadar：Samsung 認為 Claude Code 有助晶片設計，惟仍會犯重大錯誤**：與 08-14/08-15 既有記錄同一事實的第三方媒體再確認，未見新增數字或細節，詳見上方使用現況表 Samsung 列更新（Google News/TechRadar）
+- **[三度確認，非新事實] TechRadar：Samsung 認為 Claude Code 有助晶片設計，惟仍會犯重大錯誤**：與 08-14/08-15 既有記錄同一事實的第三方媒體再確認，未見新增數字或細節，見上方使用現況表 Samsung 列（Google News/TechRadar）
 
 #### 2026-08-04～08-22（時段總結）
 

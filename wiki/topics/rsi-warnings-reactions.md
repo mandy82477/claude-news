@@ -160,7 +160,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：The Times 刊出 Dario Amodei 投書，標題稱其引柏拉圖並表示不能向「AI 暴政」式治理路線妥協；具體治理主張、是否回應既有「煞車踏板」暫停呼籲均未見報導
 - **與既有敘事的關係（推論）**：延續本頁 Amodei 本人公開治理表態系列（09-12～13《We Must Pace the Frontier》減速呼籲、09-15 Jack Clark「緊急關閉開關」立法化提案）；本則標題聚焦反對集中式治理，與既有暫停呼籲方向是否一致，僅標題可用無法判斷
 - **可信度評估**：單一來源，僅標題可用，互動 0；原文論點、篇幅與是否回應既有監管俘獲質疑（09-24 Axios）均未見報導
-- ❓ **待查證**（標 2026-11-27｜查 Plato、tyranny｜複 2026-12-11）｜**投書具體論點與治理提案內容**：僅標題可用，反對的具體治理路徑與是否提出替代方案均未見報導
+- 🔎 **查無官方**（標 2026-11-27｜查 Plato、tyranny｜複 2026-12-26）｜**投書具體論點與治理提案內容**：The Times 原文被擋、Anthropic 官方網站也未轉載該投書
+  - 2026-12-12 查：二手說法（Substack〈The Philosopher-King Will Arrive by Instalments〉；Digit 報導 Amodei 於 X 長文稱向 AI 交出自由意志之說荒謬）
+  - Amodei 反駁柏拉圖式論點（不受民主拖延的統治者決策更好），稱即使成立也沒有理由把自治權交給 AI，主張人類保留決定權，並援引〈The Adolescence of Technology〉對抗 AI 暴政的段落
+  - 未見具體治理條文或替代方案，亦無逐字原文（標題與論點歸屬待原文）
 
 ### Axios／Yahoo Finance：逾 24 位匿名消息來源稱 Anthropic、OpenAI 員工不信任未發布模型能安全釋出（2026-11-24 新增）
 

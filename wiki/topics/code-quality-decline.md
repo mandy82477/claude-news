@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）
 **領域：** 🌐 社群
 **開始日期：** 2026-03（推測）
-**最後更新：** 2026-12-09
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-09
 
 > **一名生技 CEO 自建 benchmark 驗證「故意搗蛋」指控**（2026-12-09）
@@ -38,7 +38,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-「Claude 變笨了」在本頁拆成三條線分開看：2026-04 那次是真的，官方認了也修了；06 月下旬起的 token 消耗異常官方到今天沒有說法；07-25 起的 Opus 5 品質觀感，官方只回過一句「這是模型行為、已轉給模型調校」，沒有修法。三條線沒有一條有版本前後的對照實驗，你能拿到最硬的證據是自己的 session log。
+「Claude 變笨了」在本頁拆成三條線分開看：2026-04 那次是真的，官方認了也修了；06 月下旬起的 token 消耗異常官方到今天沒有說法，**而且追這條線的 issue #65687 已於 2026-12-06 被機器人以「not planned」自動關閉、全程沒有官方維護者回覆**（關閉不等於解決）；07-25 起的 Opus 5 品質觀感，官方只回過一句「這是模型行為、已轉給模型調校」，沒有修法。三條線沒有一條有版本前後的對照實驗，你能拿到最硬的證據是自己的 session log。
 
 **在你量任何東西之前，先知道一件事：你釘不住你選的模型。** `--model` 只吃 family 名（opus／sonnet），不接受帶日期的版本 id，`.claude/settings.json` 也沒有鎖版設定；官方 2026-02-23 的 issue #27892 以 not planned 關閉。所以「換個模型就好」「回舊版就好」這兩個直覺，機制上都不成立——四種機制見下方「模型釘選：你選的不一定算數」。
 
@@ -48,13 +48,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 三條線現在到哪
 
-> 資料截至 2026-12-05（四個 issue 以 `gh api` 實查，狀態與上輪全數相同：#41930 已關閉、#65687／#77136／#83510 仍開啟；本輪另更正兩個已失效的「最後更新」日：#65687 09-25→11-21、#83510 09-10→11-20）。「現在還在嗎」看的是官方說明與 GitHub issue 的開關狀態，不看討論熱度。
+> 資料截至 2026-12-12（四個 issue 以 `gh api` 實查）。**本輪有一列狀態翻轉：#65687 已於 2026-12-06 關閉，但關的人是 `github-actions[bot]`、理由是 `not_planned`，15 則留言中沒有任何一則來自官方維護者（COLLABORATOR／MEMBER／OWNER）**——這是機器人逾時自動關閉，不是問題被解決，與 2026-11-28 查到的 #61889 同型。#41930 仍為已關閉（completed），#77136（最後更新 11-09）與 #83510（最後更新 11-20）仍開啟。「現在還在嗎」看的是官方說明與 GitHub issue 的開關狀態，不看討論熱度。
 %% 維運備忘：上限 4 列、現有三列固定不移除、入口與退場判準見 .claude/rules/wiki-ingest-community.md「code-quality-decline 的三張表」第 1 條 %%
 
 | 線（最後動態） | 官方說了什麼（日期） | 現在還在嗎 | 你能先做什麼 |
 |---|---|---|---|
 | **2026-03～04 效能退步**（2026-04-24） | 官方〈An update on recent Claude Code quality reports〉2026-04-23：三件各自獨立的工程變更，各有各的修法（見表下） | 已結案（[#41930](https://github.com/anthropics/claude-code/issues/41930) 於 2026-04-24 關閉） | 還停在 2026-04 之前的版本就先升版；三個修法各自的版本見表下 |
-| **token 消耗異常**（2026-12-07） | 自動 bug-report 功能的觸發條件見官方文件（見下方「Token 消耗異常訊號群」第十四則），官方未就「06 月起用量異常」這條整批發說明 | 還在（[#65687](https://github.com/anthropics/claude-code/issues/65687) 仍開啟，最後更新 2026-11-21） | 先量一次自己的用量再判斷，見「怎麼自己量一次」；官方建議見表下；帳單面見 [[entities/pricing]] |
+| **token 消耗異常**（2026-12-07） | 自動 bug-report 功能的觸發條件見官方文件（見下方「Token 消耗異常訊號群」第十四則），官方未就「06 月起用量異常」這條整批發說明 | **issue 被機器人關掉了，問題沒有被處理**（[#65687](https://github.com/anthropics/claude-code/issues/65687) 於 2026-12-06 由 `github-actions[bot]` 以 `not_planned` 關閉，15 則留言全無官方維護者回覆；官方說法仍是沒有）| 先量一次自己的用量再判斷，見「怎麼自己量一次」；官方建議見表下；帳單面見 [[entities/pricing]]。**issue 關了不代表問題沒了**——要繼續追這條線只能靠自己的 session log |
 | **Opus 5 上線後的品質觀感**（2026-11-05） | Boris Cherny 2026-08-17 在 #77136 回覆：屬模型行為回饋、不是 Claude Code 的 bug，已轉給模型調校；建議先用 custom output styles 壓住語氣 | 還在（[#77136](https://github.com/anthropics/claude-code/issues/77136) 10-03 發文者關閉、11-02 重開稱 Opus 5.5 同樣退步，官方無修復說明，最後更新 2026-11-09；[#83510](https://github.com/anthropics/claude-code/issues/83510) 仍開啟，最後更新 11-20；140／13 則留言，11-08 快照） | 十五則裡十三則是單一使用者觀感（不含已證偽的 effort dial 那一則），不足以據此換模型；逐則見 [[entities/opus-5]]「這些數字是誰量的」 |
 
 **這張表怎麼讀**
@@ -205,7 +205,7 @@ Fable 5.2 於 11-09 發布後，r/ClaudeCode 出現三則額度或 context 抱�
 
 **這件事會改到你的成本估算**：[[topics/model-comparison]] 的實付成本換算假設你跑在你選的模型上，而 #46221 記錄的正是「選定狀態無法保持」。在那頁做模型或 context 的成本比較之前，先確認釘選成不成立。
 
-**同類但標的不同：effort 也不保証（2026-09-24）**：Reddit 貼文稱 Opus 5 預設 effort 在 CLI 版本未更新下疑似悄悄調高，作者以自建 33 題基準測試佐證，籲測試時 `--effort` 釘住等級；與上述四項同屬「你宣告的設定不被保証」的疑慮，標的是 effort 而非模型版本，且為首見「疑似上調」（既有訊號多為疑降）。**官方文件不支持「被調高」（2026-11-14 複核）**：[Opus 5 模型頁](https://platform.claude.com/docs/en/models/opus-5/overview)規格表與 [effort 文件](https://platform.claude.com/docs/en/build-with-claude/effort)都寫 Opus 5 的預設是 `high`；[Claude Code 模型設定頁](https://code.claude.com/docs/en/model-config)的預設規則則只把 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 列為 `medium`，Opus 5 歸在「其他模型」即 `high`。官方文件載明的調降發生在**換代**——Opus 5.5 預設改為 `medium`，比 Opus 5 低一級。文件只給現值、沒有版本沿革。🔎 **查無官方**（標 2026-11-22｜查 default effort、--effort、effort level）｜**CLI 版本前後預設 effort 有沒有動過**：官方文件未載。那則貼文的 33 題基準是作者自建、非第三方驗證（[Reddit 原文](https://www.reddit.com/r/ClaudeCode/comments/1wp462o/claude_codes_default_effort_for_opus_5_went_up/)）。要比較不同模型或不同時間的結果，仍建議用 `--effort` 釘住同一檔；官方預設值整理見 [[entities/claude-code-known-issues]]「Opus 5 預設 effort 官方為 `high`」。
+**同類但標的不同：effort 也不保証（2026-09-24）**：Reddit 貼文稱 Opus 5 預設 effort 在 CLI 版本未更新下疑似悄悄調高，作者以自建 33 題基準測試佐證，籲測試時 `--effort` 釘住等級；與上述四項同屬「你宣告的設定不被保証」的疑慮，標的是 effort 而非模型版本，且為首見「疑似上調」（既有訊號多為疑降）。**官方文件不支持「被調高」（2026-11-14 複核）**：[Opus 5 模型頁](https://platform.claude.com/docs/en/models/opus-5/overview)規格表與 [effort 文件](https://platform.claude.com/docs/en/build-with-claude/effort)都寫 Opus 5 的預設是 `high`；[Claude Code 模型設定頁](https://code.claude.com/docs/en/model-config)的預設規則則只把 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 列為 `medium`，Opus 5 歸在「其他模型」即 `high`。官方文件載明的調降發生在**換代**——Opus 5.5 預設改為 `medium`，比 Opus 5 低一級。文件只給現值、沒有版本沿革。🔎 **查無官方**（標 2026-11-22｜查 default effort、--effort、effort level｜複 2026-12-26）｜**CLI 版本前後預設 effort 有沒有動過**：官方文件未載；2026-12-12 再查，[Claude Code 模型設定頁](https://code.claude.com/docs/en/model-config)仍只給現值（Opus 5 為 `high`、Opus 5.5 為 `medium`），官方 [CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)（v2.1.346 前）在 Opus 5 上線的 2.1.219 起至今，也沒有任何一條寫 Opus 5 預設 effort 被調高或調低；CHANGELOG 只載 Opus 4.7／4.8／Fable 5 的「launch-default effort 不再壓過 `/effort`」（2.1.280）與 `--effort` 僅本次解除新模型預設鎖（2.1.257），兩者都不是 Opus 5。那則貼文的 33 題基準是作者自建、非第三方驗證（[Reddit 原文](https://www.reddit.com/r/ClaudeCode/comments/1wp462o/claude_codes_default_effort_for_opus_5_went_up/)）。要比較不同模型或不同時間的結果，仍建議用 `--effort` 釘住同一檔；官方預設值整理見 [[entities/claude-code-known-issues]]「Opus 5 預設 effort 官方為 `high`」。
 
 ---
 

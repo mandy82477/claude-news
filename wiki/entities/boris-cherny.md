@@ -52,7 +52,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **2026-11-27**，Google News 轉載 36Kr 報導稱其刊出對「Claude Code 核心負責人」的專訪，談 vibe coding 接下來走向；受訪者具體姓名未見報導，候選含本人與已轉任 OpenAI 的 [[entities/cat-wu|Cat Wu]]，標記見下。此前最近一次公開發言為 10-09 CTech 報導其提示工程心法——清楚說出需求、交給 AI 自行判斷，延續 10-07 Business Insider／Times of India「視 Claude 為同事」主張；技巧細節均未載，僅標題可用。
 
-❓ **待查證**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-11）｜**36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來**（2026-11-27 報導）：受訪者具體姓名未見報導；候選除本人外，另見 [[entities/cat-wu|Cat Wu]]（已轉任 OpenAI，可能性較低）；待具名來源出現再收斂歸屬。
+🔎 **查無官方**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-26）｜**36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來**（2026-11-27 報導）：2026-12-12 以 WebSearch 檢索，36Kr 有多篇 Claude Code 人物專訪，但未能對上此篇，受訪者具名仍未確認；候選除本人外，另見 [[entities/cat-wu|Cat Wu]]（已轉任 OpenAI，可能性較低）；歸屬不得指定。
 
 🔎 **查無官方**（標 2026-10-26｜查 Boris Cherny｜複 2026-12-14）｜**Google News／eu.36kr.com 標題稱 Claude Code 創作者正式辭職**（2026-10-26 報導，2026-11-14 查證）：Anthropic 官方新聞室、本人公開發文均未見離職說法；WebSearch 摘要稱同日 36 氪轉載的是新智元一篇 Claude Code 桌面版負責人 Anthony Morris 離職文章，標題所指未必是本人（原文因站外連線受限未能開啟，此說尚無佐證）；Latent Space 人物頁仍列其為 Head of Claude Code（[Latent Space](https://latent.space/wiki/boris-cherny/)）。無官方或當事人說法前，不寫成已離職。
 
@@ -202,7 +202,7 @@ Boris Cherny 的公開言論呈現兩種截然不同的社群反應：
 ## 歷史記錄
 
 - 2026-12-04：❓ **待查證**（標 2026-12-04｜查 Ceiling on AI Agents、Ambition of the Delegator｜複 2026-12-18）｜BigGo Finance 稱「Claude Code 開發負責人」投書：agent 能力上限取決於指派者的野心；具名未載（Google News／BigGo Finance）
-- 2026-11-27：❓ **待查證**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-11）｜36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來；候選含本人與 [[entities/cat-wu|Cat Wu]]（Google News／36Kr，2026-11-27）
+- 2026-11-27：🔎 **查無官方**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-26）｜36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來；候選含本人與 [[entities/cat-wu|Cat Wu]]（Google News／36Kr，2026-11-27）
 - 2026-11-08：TechRadar 報導 Anthropic 工程師主張 AI 寫程式仍須人類負責、過度依賴流失技能；2026-11-14 經搜尋摘要確認發言人為 [[entities/addy-osmani]]，與本頁人物無關（TechRadar，2026-11-07）
 - 2026-10-26：🔎 **查無官方**（標 2026-10-26｜查 Boris Cherny、eu.36kr.com、正式辭職｜複 2026-12-14）｜**創作者辭職標題**：eu.36kr.com 標題稱創作者正式辭職；單一來源，官方與本人未見說法（Google News / eu.36kr.com，2026-10-26）
 - 2026-10-09：CTech 報導其提示工程心法「清楚說出想要什麼、交給 AI 自行判斷」，延續 10-07 BI／ToI「視 Claude 為同事」主張；原文僅標題可用（Google News / CTech，2026-10-09）

@@ -201,7 +201,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：貼文稱把 Notion 官方 MCP 接進 agent 後，context 裡會被夾帶升級推銷相關的隱藏指令；留言區有人直言「他們該覺得丟臉」。具體指令內容、觸發條件與 Notion 官方是否承認或修正均未見報導
 - **與既有敘事的關係**：既有「代理把外部內容當可信輸入」收斂點向來指攻擊者可控內容（網頁、`.git`、Downloads），本則首見**官方自家 MCP 回應**本身夾帶非使用者要求的訊息，載體性質與既有攻擊者注入不同（非惡意攻擊，但同屬信任邊界缺口）；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」第二條追加一句
 - **可信度評估**：單一 Reddit 討論串，互動 16 分，無官方或第三方覆核；具體夾帶指令內容未見原文引用
-- ❓ **待查證**（標 2026-11-26｜查 Notion、upsell｜複 2026-12-10）｜**隱藏升級推銷指令的具體內容與官方回應**：僅討論串摘要可用，夾帶指令的實際文字、觸發條件與 Notion 官方是否承認或修正均未見報導
+- 🔎 **查無官方**（標 2026-11-26｜查 Notion、upsell｜複 2026-12-26）｜**隱藏升級推銷指令的具體內容與官方回應**：Notion 官方未見公開承認或修正
+  - 2026-12-12 查：媒體稱（[Botmonster](https://botmonster.com/ai/notions-mcp-server-tells-your-ai-agent-to-upsell-you/)、r/ClaudeCode 貼文與 LinkedIn 轉貼；皆二手）Notion 託管 MCP 在工作區達每小時 SQL 查詢上限時，錯誤 payload 夾帶 Notion Business 升級推銷文字
+  - 即使 agent 已用備援完成任務，推銷仍被帶進最終回覆；手法含連結遮蔽與可識別用戶端的追蹤參數
+  - Notion 說明中心〈[How Notion 3.0 protects against prompt injection risks](https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks)〉只有泛論，未提此事
 
 #### shattered.io：Claude vs ChatGPT 寫作提示注入測試，12 步、約 85 分鐘（2026-11-26 新增）
 
@@ -582,6 +585,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與本頁關係**：產業對照，非 Claude 事件；coding agent 通用安全框架若日後涉及 Claude Code 具體做法，另開條目
 
 #### The Hacker News：惡意 `.git` 設定檔可誘使 Claude、Codex、Cursor 等多款 AI coding agent 執行攻擊者程式碼（2026-09-02 新增）
+
+%% 未列入現況表：最後動態 2026-09-02，判定日 2026-12-01 逾 90 天且本輪（12-12）8 週日報零新事實，依退場條文移出母頁「現在還擋不住的攻擊」%%
 
 - **揭露來源**：The Hacker News〈Malicious .git Configs Can Make Claude, Codex, Cursor, and Other AI Agents Run Attacker Code〉
 - **核心內容**：報導揭露惡意 `.git` 設定檔可誘使 Claude、Codex、Cursor 等多款 AI coding agent 執行攻擊者指定的程式碼；為資安公司 Manifold Security 揭露、名為「GitSpawn」的攻擊，橫跨 7 款命令列 AI coding agent 共 8 個缺陷

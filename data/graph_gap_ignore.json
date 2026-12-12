@@ -1040,6 +1040,110 @@
       ],
       "reviewed": "2026-11-28",
       "why": "同上，共同落地僅 India INR 定價功能請求一則"
+    },
+    {
+      "pages": [
+        "entities/claude-code-features",
+        "entities/claude-science"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "共同落地的是 Claude Help Center release notes 這一份官方文件，一份文件同時列多個產品屬常態；claude-code-features 管 Claude Code 功能，不需為文件同頁互連到獨立產品線 Claude Science"
+    },
+    {
+      "pages": [
+        "entities/claude-code-features",
+        "entities/claude-tag"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "共同落地的是 Claude Help Center release notes 這一份官方文件，一份文件同時列多個產品屬常態；claude-code-features 管 Claude Code 功能，不需為文件同頁互連到Claude Tag"
+    },
+    {
+      "pages": [
+        "entities/claude-code-features",
+        "entities/managed-agents"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "共同落地的是 Claude Help Center release notes 這一份官方文件，一份文件同時列多個產品屬常態；claude-code-features 管 Claude Code 功能，不需為文件同頁互連到Managed Agents（兩頁各自已有正確的家與上游）"
+    },
+    {
+      "pages": [
+        "entities/claude-design",
+        "entities/claude-duet"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "共同落地的是官方「方案與定價」頁，一頁列多個產品方案屬常態；Design 是設計工具、Duet 是主動式 agent app，使用情境無交集，價格事實的家是 entities/pricing-history"
+    },
+    {
+      "pages": [
+        "entities/claude-duet",
+        "entities/claude-workspace-suite"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "結構相似只來自共享 pricing-history、feature-radar、product-matrix 三個樞紐；Duet 是獨立主動式 agent app，工作區套件是 Whiteboards／Sheets／Data，無語意依賴，互連只會是相關實體欄塞連結"
+    },
+    {
+      "pages": [
+        "entities/claude-duet",
+        "entities/claude-meetings"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "結構相似只來自 pricing-history 與 product-matrix 兩個樞紐；Meetings 是進視訊會議的 Team／Enterprise beta、Duet 是背景待辦 app，官方未述兩者有銜接，不憑推測互連"
+    },
+    {
+      "pages": [
+        "entities/jamie-dimon",
+        "entities/tom-brown"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "共享鄰居只是 dario-amodei／mythos-archive／政策頁的樞紐效應；Dimon 是外部觀察者（評論 Mythos 風險、IPO 直播同列），Brown 是內部算力與出口管制談判者，兩人沒有同一件事，互連只會長出無語意的人物對人物連結"
+    },
+    {
+      "pages": [
+        "entities/gary-marcus",
+        "topics/rsi-company-disclosures"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "Marcus 批的是 IPO 估值敘事與 agent 濫用事件的官方回應（家在 anthropic-ipo、ai-eval-boundary-incidents，兩者已連）；rsi-company-disclosures 記的是 Anthropic 自揭的 RSP 門檻與風險報告，他沒評論過這些內容"
+    },
+    {
+      "pages": [
+        "entities/yann-lecun",
+        "topics/market-signals-legal"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "LeCun 的 IPO 風險警語爭論已由 market-signals／market-signals-ipo 承接；legal 子頁追蹤訴訟與監管催化劑，與他的『滅絕警告是行銷』論點無交集"
+    },
+    {
+      "pages": [
+        "entities/yann-lecun",
+        "topics/market-signals-compute"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "同上：他與 IPO 輿論交鋒的落點是 market-signals／market-signals-ipo；compute 子頁追蹤算力合約與資金來源，他未涉及"
+    },
+    {
+      "pages": [
+        "entities/chris-olah",
+        "topics/rsi-warnings-reactions"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "共享鄰居是 dario-amodei／jack-clark／政策頁的樞紐效應；Olah 頁的主軸是可解釋性與 AI 意識／宗教對話，rsi-warnings-reactions 收的是離職者示警與批評者反應，頁內從未提及 Olah"
+    },
+    {
+      "pages": [
+        "topics/community-interfaces",
+        "topics/community-memory"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "兩頁同為 community-tech-patterns 樹的兄弟子頁，共享鄰居來自母頁與兄弟頁互引的樣板效應；介面類（終端／行動／可視化）與記憶類（跨 session 記憶）回答不同問題，頁內無交集條目"
+    },
+    {
+      "pages": [
+        "topics/ai-agent-safety-prompt-injection",
+        "topics/rsi-company-disclosures"
+      ],
+      "reviewed": "2026-12-12",
+      "why": "共享鄰居來自 ai-agent-safety／recursive-self-improvement 等樞紐；注入頁收「外部內容被塞指令」與蠕蟲化階梯，rsi-company-disclosures 收 Anthropic 自揭的 RSP 門檻與 AI 研究量測，正文無共同事件，自我複製階梯已指向母頁 recursive-self-improvement"
     }
   ]
 }
