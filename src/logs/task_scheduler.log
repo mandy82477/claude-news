@@ -1965,3 +1965,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-news-pipeline-cloud STARTED 2026-12-12T12:07:54Z]
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-12T12:08:48Z] TARGET_DATE=2026-12-12 reason=gather_data_not_ready: src/gathered_archive/2026-12-12.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-11 items=71，非目標日期的新鮮資料；此為本日第一班（12 UTC），交由下一班（17:00 UTC）或 GitHub Actions 補齊後接手
 [cloud daily-news-pipeline-cloud STARTED 2026-12-12T17:07:36Z]
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-12T17:08:09Z] TARGET_DATE=2026-12-12 reason=gather_data_not_ready: src/gathered_archive/2026-12-12.json 不存在（cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-11 items=71，非目標日期的新鮮資料；此為本日第二班（17 UTC，第一班 12 UTC 已同理中止），交由下一班（22:00 UTC）或 GitHub Actions 補齊後接手
