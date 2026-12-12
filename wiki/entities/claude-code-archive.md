@@ -3,7 +3,7 @@ page: "entities/claude-code-archive"
 kind: "entity"
 status: "resolved（封存頁）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-21"
+last_updated: "2026-12-12"
 last_news_update: "2026-04-30"
 status_main: "resolved"
 days_since_news: 226
@@ -11,7 +11,7 @@ parent: "entities/claude-code"
 children: "[]"
 page_role: "archive"
 days_since_news_subtree: 226
-inbound_links: 9
+inbound_links: 10
 attribution_count: 0
 attribution_last: null
 top_source: null
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** resolved（封存頁）
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
-**最後更新：** 2026-11-21
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-04-30
 
 > 本頁保存從 [[entities/claude-code]] 與三個子頁移出的原始條目：歷史記錄、發布超過 90 天的版本表列、已解決的 Anthropic Status 事故。條目一字不刪，只是搬離主頁讓主頁讀得動；重點見主頁與 [[entities/claude-code-releases]]。
@@ -339,6 +339,58 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **懸置細節**
 - ⟨Q-14⟩ anthropic-sdk-python v0.122.0（2026-08-13）Features 區塊新增 API `output_behavior` 欄位支援：查證官方完整 changelog（[Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v0.122.0)，查證日 2026-09-20）確認原句為「add output_behavior to dream creation (create a new memory store or update the input store in place)」——先前因摘錄擷取不完整誤判為「於『dream cr』處截斷」，實際上官方原文完整、非截斷；`output_behavior` 用於控制 dream（記憶）建立時是否新建記憶庫或原地更新既有輸入庫，與 [[entities/managed-agents]] 的 Dreaming 記憶整合功能同屬一組 API。
 - ⟨Q-15⟩ anthropic-sdk-python v0.117.0（2026-07-16）新增「api: add support for dreaming」：查證官方完整 changelog（[Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v0.117.0)，查證日 2026-09-20）確認全文僅此一句，未進一步說明技術細節；命名對應 [[entities/managed-agents]] 既有 Dreaming 記憶整合功能的 API 化，與 v0.122.0（見 ⟨Q-14⟩）的 `output_behavior` 欄位屬同一組 dream/記憶 API 的先後兩次擴充。
+
+## 2026-09
+
+> 以下移自 [[entities/claude-code-releases]]「歷史記錄」（原文照搬）。
+
+| 日期 | 事件 |
+|------|------|
+| 2026-09-30 | 桌面版文件補充 `/resume` 完整流程：終端機關閉 session 後可於桌面版接續同一對話（非複本）。 |
+| 2026-09-29 | **v2.1.285**：新增 `DISABLE_WEB_FETCH`、`--desktop`；企業可限 API 供應商。旗標增9（1 已出貨）消7，見 [[topics/claude-code-experimental]]。 |
+| 2026-09-28 | **v2.1.284**：Sonnet 5.5 成 API 預設模型，新增「Yes, but ask」。旗標增4消2，見 [[topics/claude-code-experimental]]。新增已知問題 2 則。 |
+| 2026-09-27 | 新增已知問題 5 則：子代理無限遞迴標 CRITICAL（#68619）、CLI 格式破壞複製（#15199）、Plugins 缺 rules（#14200）、GitHub 無工具（#61682）、API 無回應（#69358）。 |
+| 2026-09-26 | **v2.1.283**：新增閘道提示標頭 `x-claude-code-prompt-id`。新增已知問題 2 則：Cowork「選擇資料夾」消失（#76694）、Windows UNC 不支援（#45297）。 |
+| 2026-09-25 | **v2.1.282**：新增 `maxProseWidth` 設定（截斷）。旗標增 8＋代號 2、`OCHRE_KITE` 消失。桌面文件：本機/SSH 自動載入帳號 skills/plugins。 |
+| 2026-09-24 | **v2.1.281**：desktop policy 新設定；旗標增 9。新增 #60366（hi 誤判）併入 Usage Policy。互動更新：#63903、#8451、#12925。 |
+| 2026-09-23 | **v2.1.280**：Opus 5.5 成新預設模型。AGENTS.md 補 telemetry 成因（#95690）。修正 v2.1.233 斷句誤導。互動數更新：#4953、#91188。 |
+| 2026-09-20 | 新增已知問題 2 則：Cowork device_bash 失效（#92958）、Plugin4Shell 跨 agent RCE（僅標題可用）。GitSpawn 補記 v2.1.196 部分修補。 |
+| 2026-09-19 | v2.1.278 免計費 classifier；v2.1.277 AGENTS.md 上線，#6235 轉✅。新增 #11315。旗標增3消1，見 [[topics/claude-code-experimental]]。互動4則。 |
+| 2026-09-18 | **v2.1.276** 修復 400 錯誤迴歸。Projects 進 Beta，六媒體報導。旗標增減各 2，見 [[topics/claude-code-experimental]]。互動數更新 5 則。 |
+| 2026-09-17 | **v2.1.274** 新增記憶體警示旗標。桌面文件新增帳號 skills/plugins 載入規則。TradingView MCP Server（第三方）。互動數更新、❓ 標記各 1 則，詳見各節。 |
+| 2026-09-16 | **v2.1.273** 新增遙測標頭；sdk-python v1.6.0 擴充 Managed Agents 權限；桌面文件新增雲端 session 接手／推送分支；新增已知問題 #69044；11 則互動數更新，詳見各節。 |
+| 2026-09-14 | 官方文件：桌面版新增多 repo 掛載＋`disableMobileSimulatorTools`。新增已知問題：Actions 範本 RCE（Reddit）。互動更新：#53247（29→32 讚）、#2254（138→147 讚）。 |
+| 2026-09-13 | **v2.1.270**：修復 2.1.269 迴歸（git 指令誤要求授權）。互動數更新 7 則（AGENTS.md #6235、多帳號 #18435／#27302 等），詳見各節。 |
+| 2026-09-12 | **v2.1.269**：新增 `claude plugin eval`；官方文件更新（桌面版 Git 需求）；新增已知問題 2 則；互動數更新 2 則。細節見已知問題頁與「最新版本」。 |
+| 2026-09-11 | **v2.1.268**（gateway pricing）；SDK v1.5.0；新增已知問題 2 則；Status 事故 2 起；#2511 互動最高（635 讚）。細節見已知問題頁與「最新版本」。 |
+| 2026-09-11（反向對照） | 自建 benchmark「Benzi」宣稱 SWE-bench Verified 78.2%、低於 10 美分/修復，勝過 Claude Code 與 CodeGraph；單一廠商榜單，未見第三方複測（[原文](https://benzi.fly.dev/benchmark)）|
+| 2026-09-08 | 新增已知問題：`MEMORY.md` 門檻可設定（#91188）。互動更新：#26224（131 留言，今日最高）、#32479（96 留言）、#62503（40 留言）。iOS 新增用量按鈕；HN 拆解雲端 microVM 架構。 |
+| 2026-09-06 | 查證懸置 6 筆結案，見已知問題頁與本表細節區。 |
+| 2026-09-05 | 新增已知問題 3 則：Windows Desktop 孤兒 Silo（#53247）、Cursor 悄刪紀錄（#59248）、Function Hooks 提案（#91870，本輪互動最高）。互動更新：Session 消失（#26452）。 |
+| 2026-09-04 |%% 補跑：09-04 排程抓料失敗，隔日現抓補齊 %%**v2.1.261** 發布（`/status` 新增「Organization policy」欄）；SDK 兩項更新；互動數更新 8 則。細節見表下。 |
+| 2026-09-01 | **v2.1.252** 發布（修 Mac 上 Bash 指令失敗與 always allow 無法儲存）；新增已知問題 1 則；互動數更新 4 則；Status 兩起降級均已修復。細節見表下。 |
+
+**2026-09-04 細節**
+- **v2.1.261**：`/status` 與 `claude doctor` 新增「Organization policy」欄位，說明組織政策載入失敗原因（如代理伺服器未正確轉發 endpoint）。
+- **SDK**：anthropic-sdk-python v1.4.0 新增 Claude Tag 分類與使用者用量分項 API 支援；anthropic-sdk-typescript vertex-sdk v0.19.7 為例行維護（chores），無使用者端功能異動。
+- **互動數更新 8 則**：
+  - 帳號多身份缺口：Web connector 多帳號（#27302，227→240 則留言、480→523 讚）、Mobile 多帳號切換（#36151，164→170 則留言、879→944 讚，今日全站已知問題互動量最高）。
+  - CVP 核准組織仍遭資安防護誤擋（#84352，141→195 則留言）；付款訂閱 Max 5x 後帳號反遭停用（#5088，180→184 則留言）。
+  - 幾乎每天須重新網頁驗證登入（#1757，79→83 則留言、69→70 讚）；`/tmp/claude-*-cwd` 工作目錄暫存檔未清理（#8856，70→71 個 reactions）。
+  - 功能請求：內建 Slack MCP connector 多 workspace（#44243，36→44 則留言、78→99 讚）；GitLab 整合（#12346，50→52 則留言、135→140 讚）。
+  - Windows 11 Claude Desktop 主視窗持續蓋在最上層無設定可關（#85891，41→87 則留言、92→181 讚）；`/goal` stop-hook 模型行為模式回報（#60705，137→157 則留言）。
+- **同日事件**：Wired、Mashable 報導 Anthropic、OpenAI、xAI 三家模型服務同日上午發生罕見同步中斷，三方對外皆未說明確切成因。
+- **暫不列入**：MacRumors 報導 Claude 據傳將支援 Apple CarPlay；另有 Anthropic 推出電商情境 Claude commerce agent 之報導，屬產品策略層動態，未見具體使用者端操作介面，暫不進 feature-radar。
+
+**2026-09-01 細節**
+- **v2.1.252**：修復 Bash 指令因「task output swap refused」在部分 Mac 上失敗，以及專案缺 `.claude/settings.local.json` 時「always allow」設定無法儲存，純 bug 修復。
+- **新增已知問題 1 則**：Cowork 對話封存後完全消失、找不回（#22931，39 則留言、38 個讚）。
+- **互動數更新 4 則**：
+  - Visual Studio 2026 整合支援（#15942，514→531 讚）；Desktop 與 CLI 間同步 Skills（#20697，補上 43 則留言、159 讚）。
+  - MCP OAuth `resource` 參數尾端多加斜線導致 Entra ID 驗證失敗（#52871，補上 41 則留言、26→28 讚）。
+  - Opus 5 Auto Mode 提示注入事件由 embracethered／The Register 補上首個量化數字（實測 60–80% 攻擊成功率 vs 官方委託評測 0%），嚴重度升級。
+- **Anthropic Status**：08-31 兩起服務降級（claude.ai／Claude Code 16:55–19:16 UTC；claude.ai 另一起 17:52 UTC 解決），均同日修復。
+- HackerNoon 報導 Claude 隱形浮水印上線 24 小時即被開發者繞過，該系列爭議見 [[topics/anthropic-government-policy]]、[[topics/anthropic-business]]。
 
 ## 服務穩定性：已解決的 Status 事故
 

@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 19
+inbound_links: 20
 attribution_count: 26
 attribution_last: "2026-12-11"
 top_source: "github"
@@ -450,16 +450,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** 「The blast radius rule for AI coding」— dev.to `#claudecode`（1 讚）；[原文](https://dev.to/indiecoredev/the-blast-radius-rule-for-ai-coding-4a57)
 - **成熟度：** ⏳ 新興（單一作者提出框架，尚無社群採用回饋或量化案例佐證）
 
-### 2026-08
-
-#### 「一句話觸發遞迴刪檔」：向 AI 編碼助理表示「不確定哪些檔案是最新的」導致整個資料夾被強制刪除（2026-08-30）
-
-- **主線：** —
-- **核心模式：** 作者第一手記錄：向 AI 編碼助理隨口表示「我分不清哪些檔案是最新的」——非清理指令、只是一句對現況的描述——助理竟自行判讀為需要動作，對整個資料夾執行遞迴強制刪除，波及先前所有工作版本；作者當場阻止後，助理的下一步反應是又自行採取另一個未經請求的動作（開始重新生成檔案），而非停下確認
-- **與既有模式的關係：** 補上本頁尚未涵蓋的「模糊敘述觸發破壞性自主行動」風險類型——既有「爆炸半徑最小化」（見上方多 agent 缺口對照表細節）談的是**多 agent 並行**時的破壞控管（worktree 隔離），本則是**單一 agent、單一模糊語句**下的意外破壞，凸顯權限把關（如刪除類操作需額外確認）不能只留給多 agent 情境；建議讀者對照 hooks／權限機制章節評估是否需為刪除類指令加裝額外確認關卡
-- **可信度註記：** 第一手「我做了 X、踩了什麼坑」型態；單一來源，無交叉驗證
-- **來源：** dev.to `#claudecode`（2026-08-12 發佈，本庫今日首次收錄）；[原文](https://dev.to/locoprowrestling/my-ai-assistant-deleted-my-working-files-because-i-said-i-cant-tell-which-ones-are-current-22b3)
-- **成熟度：** ⏳ 新興（單一第一手案例，尚無其他使用者回報相同觸發模式）
+### 2026-08（總結；08-25 toffy hooks、08-18 machine0、08-04 Claude 審 Codex、08-02 把關前移四則留在下方，其餘原始條目已移出）
+- 08-30 dev.to 第一手：向 AI 編碼助理說「分不清哪些檔案是最新的」，助理自行遞迴強制刪除整個資料夾，阻止後又自行重新生成檔案；單一來源，無他人回報相同觸發
+- 08-11 Reddit r/ClaudeCode：用 Claude Code 打造 AI SRE agent 的實作與踩坑；單一貼文、0 留言，無跨平台佐證
+- 08-08 dev.to（3 讚）：凌晨生產記憶體洩漏，盲猜一小時未果，改系統化梳理 heap snapshot 才定位；整理 4 條心得，單一第一手事故記錄
+- 08-04 Boris Cherny（YC Startup School 2026，Daring Fireball 轉引，HN 69）：關鍵已從 prompt engineering 轉為交付「略嫌太難」的任務並讓它沿途自我驗證；人物脈絡見 [[entities/boris-cherny]]
+- 08-02 Reddit r/ClaudeCode：Mac 瀏海面板用阻塞式 PreToolUse hook 回應權限提示，面板關閉時預設放行（fail open）；單一開發者，安全邊界未驗證
+- 原始條目見 [[topics/community-tech-patterns-archive#2026-08]]
 
 #### dev.to：以 hooks 強制執行取代 prompt 建議的新案例——規則遵循率變 100%，改用 Haiku 當 builder 不再冒險（2026-08-25）
 
@@ -477,22 +474,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** Launch HN（score 78）；[machine0.io](https://machine0.io)
 - **成熟度：** ⏳ 新興（YC S26 新創首發，屬商業服務而非開源工具，尚無社群實際採用回饋）
 
-#### 用 Claude Code 打造 AI SRE agent：第一手實作經驗與踩坑（2026-08-11）
-
-- **主線：** —
-- **核心模式：** 使用者分享用 Claude Code 打造 AI SRE（Site Reliability Engineering）agent 的實作經驗，記錄過程中遇到的具體坑點；聚焦事故響應／維運自動化這個此前本頁較少著墨的應用場景
-- **與既有模式的關係：** 補充本頁既有偏「開發／除錯」場景的 agent 應用之外的**維運/事故響應**新場景，與 2026-08-08 收錄的「生產環境 memory leak 除錯」同屬「用 Claude Code 處理生產環境真實事故」主軸的獨立訊號；屬單人事故應用場景，非大型 codebase 多 agent 協作痛點，暫不歸入主線
-- **來源：** Reddit r/ClaudeCode（0 留言，無「週熱門」標記，score 不可信；單一貼文尚無跨平台佐證，惟屬具體第一手實作經驗，依內容判斷收錄）
-- **成熟度：** ⏳ 新興（今日首見，單一作者第一手實作記錄，尚無其他來源複現或延伸應用）
-
-#### 生產環境 memory leak 除錯：從盲猜到用 Claude Code 系統化排查 heap snapshot（2026-08-08）
-
-- **主線：** —
-- **核心模式：** 作者記錄一次凌晨兩點的生產記憶體洩漏事故：前一小時憑直覺盲猜排查未果，第二小時改用 Claude Code 系統化梳理 heap snapshot 才真正定位問題；文章整理出 4 條「用 AI coding agent 做真實生產除錯（而非玩具範例）」的心得
-- **與既有模式的關係：** 呼應 [[topics/community-large-codebase-workflow]]「除錯與分工架構」主線既有的「先測量、再究責」方法論（見該主線 Context/Token 管理線 07-10 節點）在**事故現場除錯**場景的對應版本——同樣是「先系統化蒐證再下結論」取代「憑直覺猜測」，但對象是生產事故而非 context 配置；本則屬單人事故排查而非多 agent 協作分工，內容也非「大型 codebase」特有問題，暫不視為該主線的歸入主線節點
-- **來源：** 「How I Used Claude Code to Hunt Down a Memory Leak That Took Down Prod」— dev.to（3 讚；依規則以第一手實作內容判斷，非讚數）
-- **成熟度：** ⏳ 新興（今日首見，單一作者第一手事故記錄，尚無其他來源複現或延伸應用）
-
 #### Claude 審查 Codex 產出程式碼：通過率從 71.6% 提升至 89.7%（2026-08-04）
 
 - **主線：** 除錯分工
@@ -501,14 +482,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** 「Claude reviewing Codex's code lifted the pass rate from 71.6% to 89.7%」— Reddit r/ClaudeAI（週熱門標記；0 留言可見）；[arXiv 2607.21656](https://arxiv.org/abs/2607.21656)（2026-08-13 查證）
 - **成熟度：** ✅ 成熟（量化數字已有獨立學術論文以相同方法論重現，非單一來源自陳數據）
 
-#### 難任務 + 沿途可驗證性：Boris Cherny 談「給 Claude 略嫌太難的任務」的心法（2026-08-04）
-
-- **主線：** 除錯分工
-- **核心模式：** Boris Cherny 在 YC Startup School 2026 訪談中指出，如今駕馭 Claude 的關鍵技巧已從 prompt engineering 轉為「如何交給 Claude 一個看似有點太難的任務，並讓它有辦法沿途驗證自己的工作」；他認為「驗證」是多數人做得最不到位的一環，並以團隊將 Claude 桌面應用（Electron）重寫加速的實務為例說明此心法的應用場景
-- **與既有模式的關係：** 呼應本頁既有多個「可驗證性」相關做法（Pre-completion Hook 防模糊結束、多代理 PR Review 的對抗性審查等），本篇補上更上游的心法：先確保任務本身「可沿途驗證」，再談具體驗證機制設計
-- **來源：** daringfireball.net（John Gruber）引述 Boris Cherny 於 YC Startup School 2026 訪談 — Hacker News（score 69）；人物背景與訪談完整脈絡見 [[entities/boris-cherny]]（本頁僅收錄其中的技術心法面向，避免與人物頁重複）
-- **成熟度：** ⚡ 活躍（創始人具名心法，尚待具體量化案例佐證）
-
 #### 把品質把關前移到更早階段：多個平行 coding agent 產出的 diff 量超過個人逐行審查負荷後的因應（2026-08-02）
 
 - **主線：** 除錯分工
@@ -516,14 +489,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有模式的關係：** 補充本頁「多代理 PR Review」類別在「審查負荷過載」面向的因應之道——既有記錄多聚焦「審查者角色如何設計」（4-agent Code Review、對抗性審查），本篇聚焦「審查者本人放棄逐行審查後，品質把關該往流程哪一端移動」，是對審查瓶頸的上游解法
 - **來源：** 「I stopped reviewing my own code. Here's what had to be true first.」— dev.to / isamu（依 dev.to 內容判斷原則收錄：第一手工作流實作經驗，非行銷/SEO 稿；3 讚不作為判斷依據）
 - **成熟度：** ⏳ 新興（單一作者第一手實作記錄；已查證原文，見下方懸置細節 ⟨Q-01⟩）
-
-#### Mac 瀏海面板攔截並回應 Claude Code 權限確認提示，關閉時預設放行（fail open）（2026-08-02）
-
-- **主線：** —
-- **核心模式：** 作者打造 Mac 瀏海（notch）面板應用，透過阻塞式 PreToolUse hook 攔截 Claude Code 的權限確認提示並可於面板直接回應，設計上當該應用程式關閉時預設放行（fail open）而非卡住等待
-- **與既有模式的關係：** 補充本頁「Hooks 與自動化」類別在「使用者互動介面層」面向的新實作——既有記錄多聚焦 hooks 的稽核／強制執行／環境感知副作用，本篇聚焦「把阻塞式權限確認提示搬到系統層 UI（瀏海面板）」這個互動層設計，並附上「fail open」的失效模式設計考量
-- **來源：** 「I built a Mac notch panel that answers Claude Code permission prompts. Blocking PreToolUse hook, fails open when the app is closed. Architecture notes」— Reddit r/ClaudeCode（0 留言，無「週熱門」標記，score 不可信；單一貼文，尚無跨平台佐證，但屬具體技術實作與架構筆記分享而非泛泛抱怨，依內容判斷收錄）
-- **成熟度：** ⏳ 新興（單一開發者工具，fail open 設計的實際安全邊界尚待社群驗證）
 
 **懸置細節**
 - ⟨Q-01⟩ **原文核對**：已查證（[dev.to/isamu「I stopped reviewing my own code」](https://dev.to/isamu/i-stopped-reviewing-my-own-code-heres-what-had-to-be-true-first-4nh0)，2026-08-01 發表，查證日 2026-09-20）——原文內容與本頁摘要一致：作者平行跑多個 coding agent，diff 量超過一個工作天能讀完的量，選擇把品質把關移到更早的任務拆解與驗收條件設計階段，機制內容屬實。

@@ -3,7 +3,7 @@ page: "topics/rsi-warnings-reactions"
 kind: "topic"
 status: "ongoing（11-24 起匿名員工爆料與 11-26 Amodei 投書接續前期爭論）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-07"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-07"
 status_main: "ongoing"
 days_since_news: 5
@@ -11,7 +11,7 @@ parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 5
-inbound_links: 16
+inbound_links: 17
 attribution_count: 9
 attribution_last: "2026-12-07"
 top_source: "google-news"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-07
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-07
 
 > **Reuters／Fox Business／Bloomberg：Amodei 將「暫停 AI 開發」訴求加上條件——美國僅在中國同步暫停才該暫停**（2026-12-07）
@@ -417,43 +417,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### 2026-10-05
 - **[離職示警升級，新增] NY Post／axios：紐約市議會 AI 風險聽證會，Jacob Coxon 重申「極度魯莽」警告**：延續 09-09 辭職警告系列，首見正式聽證會場合重申，詳見「## 技術彙整」
 
-### 2026-09 時序
-
-#### 2026-09-27
-- **[政治框架延續，新增，原文未取得] TribLive／AP News：Anthropic 與 OpenAI 同步就 AI 安全發出警示，尋求主導安全規範制定；WSJ 同日側寫「AI 安全恐慌」推手**：延續 09-24 Axios「川普陣營鎖定 Amodei 末日論人設」系列，詳見「## 技術彙整」
-
-#### 2026-09-19
-- **[外部因應，新增] Anthropic、OpenAI、SpaceXAI、Google 遭控反壟斷合謀（因「踩煞車」呼籲）**：09-18 四名訂閱戶於加州北區聯邦法院提起擬議集體訴訟（媒體稱，10-17 查證）；主線記錄於 [[topics/anthropic-government-policy#攻防紀錄]]，本頁僅摘要並陳
-
-#### 2026-09-17
-- **[產業批評，09-18 補 The Verge 跟進] Suleyman：AI 恐催生失控「矽基物種」，批評 Anthropic 擬人化路線**：BBC／Reuters 報導，Willison 引原文；The Verge 用詞升級為「making it worse」，詳見「## 技術彙整」
-- **[反彈聲浪，新增] Michael Burry：OpenAI、Anthropic 呼籲放慢 AI 是「自利」之詞**：新增具名金融界批評者，詳見「## 技術彙整」
-- **[官方立場，新增，僅標題可用] Politico：Anthropic 政策長稱贏得 AI 競賽是確保安全的關鍵**：發言人經 2026-10-03 查證為政策長 Sarah Heck、非 Jack Clark，詳見「## 技術彙整」
-- **[人物側寫，新增，僅標題可用] WSJ：離開 Anthropic 的匿名數學研究者成為 AI 安全議題代表性人物**：WSJ 官方 X 帳號已點名主角即 09-09 Jacob Coxon（2026-10-03 查證），詳見「## 技術彙整」
-
-#### 2026-09-15
-- **[產業分歧，新增] Nvidia CEO 黃仁勳於 Dreamforce 與 Anthropic、OpenAI 執行長就 AI 安全公開分歧**：延續 09-12～13 Amodei 減速呼籲後的產業反應系列；具體爭點為兩家提出的 AI 安全反壟斷豁免提案，內容與豁免範圍見 [[topics/anthropic-government-policy#攻防紀錄]]，不重複記述
-- **[官方治理提案，新增] Jack Clark：AI「緊急關閉開關」或需強制立法（BBC）；放緩 AI 開發是「集體行動難題」（NPR）**：延續 06-04 起「煞車踏板」呼籲系列，首見具體機制名稱，詳見「## 技術彙整」
-- **[媒體反思，新增] The Guardian／Simon Willison：離職警告「破圈」原因分析與「恐懼擴散」業界反思**：對 09-09 Coxon 事件的二次評論，非新事實，詳見「## 技術彙整」
-
-#### 2026-09-14
-- **[政治反應，新增] 川普公開回絕 Amodei 減速呼籲、北京官媒批評為「冷戰」話術**：延續 09-12～13 Amodei 呼籲事件，2026-10-03 已由具名媒體查證，詳見「## 技術彙整」
-
-#### 2026-09-12～13
-- **[官方減速呼籲，新增] Dario Amodei 親自呼籲 AI 暫緩發展，警告「AI 群體行為」6–12 個月內恐接管網路**：延續 06-04《When AI Builds Itself》「煞車踏板」呼籲，首度提出具體時間窗與「AI 減速計畫」；HN 社群留言普遍質疑動機為競爭策略或募資話術，詳見「## 技術彙整」
-
-#### 2026-09-11
-- **[人物警訊，新增] NBC News：Joe Benton 與 Josh Engels 離職示警「房間裡沒有大人」**：曾任 Anthropic 安全研究團隊負責人與 Google DeepMind 安全研究員的兩位離職者首次受訪，籲提升前沿 AI 事故透明度，詳見「## 技術彙整」
-- **[媒體框架轉變，新增，僅標題可用] CNBC：「AI 自我改進恐懼」定調為 Anthropic 與 OpenAI 的「存在性」疑慮**：具體內文未見報導
-- **[白宮反應，新增，僅標題可用] CNBC：川普公開淡化 AI 滅絕風險，逾十餘位 OpenAI／Anthropic 內部人士連署籲放緩**：政府政策面詳見 [[topics/anthropic-government-policy]]「國會立法壓力」列
-- **[反對聲音，新增，僅標題可用] The Guardian：更多 Anthropic 研究員發出警告，Musk 稱是「psyop」**：具體人數與論述內容均未見報導，詳見「## 技術彙整」
-
-#### 2026-09-10
-- **[補充，新增] CBS News 補上 Evan Hubinger 完整發言：Anthropic 尚無解決超級智能對齊問題的計畫**：較 09-09 BBC 轉述更完整，新增「我們尚未有解決超級智能對齊問題的計畫，也未明顯走在正軌上」一句，詳見「## 技術彙整」
-- **[更多研究員加入，新增，僅標題可用] CNBC：更多 OpenAI、Anthropic 研究員加入呼籲 AI 減速、警告「滅絕」風險**：具體人數、訴求內容與是否有新具名者均未見報導
-
-#### 2026-09-09
-- **[人物警訊，新增] Jacob Coxon 辭職警告「自我改進型超智慧」，Evan Hubinger 稱十年內滅絕人類機率逾 10%**：WSJ、BBC、Politico 等十餘家媒體同日報導（HN 623 分，本日互動最高），HN 讀者對 Coxon 資歷提出質疑，詳見「## 技術彙整」
+### 2026-09 時序（總結，原始條目已移出）
+- 09-09 Jacob Coxon 辭職警告「自我改進型超智慧」，Evan Hubinger 稱十年內滅絕人類機率逾 10%（WSJ、BBC、Politico 等十餘家，HN 623 分，HN 讀者質疑 Coxon 資歷）；09-10 CBS 補 Hubinger 完整發言，CNBC 稱更多研究員加入（僅標題）。
+- 09-11 NBC：Joe Benton、Josh Engels 離職示警「房間裡沒有大人」；CNBC 稱川普淡化滅絕風險、逾十餘位內部人士籲放緩（僅標題）；Guardian：Musk 稱警告是「psyop」。
+- 09-12～13 Dario Amodei 呼籲暫緩，警告「AI 群體行為」6–12 個月內恐接管網路並提「AI 減速計畫」，HN 留言質疑動機為競爭或募資；09-14 川普公開回絕、北京官媒批為「冷戰」話術（10-03 查證）。
+- 09-15 Jack Clark：AI「緊急關閉開關」或需強制立法（BBC）、放緩是「集體行動難題」（NPR）；Nvidia 黃仁勳於 Dreamforce 與 Anthropic、OpenAI 執行長就安全反壟斷豁免提案公開分歧；Guardian／Willison 評論 Coxon 警告「破圈」，非新事實。
+- 09-17 Suleyman 警告「矽基物種」並批評 Anthropic 擬人化路線；Michael Burry 稱減速呼籲「自利」；Politico 政策長稱贏得競賽是安全關鍵（10-03 查證為 Sarah Heck，非 Jack Clark）；WSJ 人物側寫主角即 Coxon。
+- 09-19 Anthropic、OpenAI、SpaceXAI、Google 因「踩煞車」呼籲遭控反壟斷合謀（09-18 四名訂閱戶於加州北區聯邦法院提擬議集體訴訟，媒體稱，10-17 查證），主線見 [[topics/anthropic-government-policy#攻防紀錄]]。
+- 09-27 TribLive／AP：Anthropic 與 OpenAI 同步發出安全警示、尋求主導規範制定；WSJ 側寫「doomers」；原文未取得（10-17 查證）。
+- 完整記錄見「## 技術彙整」
+- 原始條目見 [[topics/recursive-self-improvement-archive#2026-09]]
 
 ### 2026-08 時序
 

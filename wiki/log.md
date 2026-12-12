@@ -10465,3 +10465,37 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - IPO 頁補無數字的標題級報導：不含可用事實。
   - `selection.md` 加免責語條文：既有條文已涵蓋，問題在沒照做。
 - 聚焦校準：條目層級 65.2%（15/23）、按故事去重 53.3%（8/15），較 11 月的 46.0%／42.5% 回升。誤報 5 條全是單一來源或單次公告，其中 4 條的說明句自己就寫了「疑似」或「未附細節」。
+
+## 2026-12-12 時段蒸餾與 prompt-injection 拆頁（承接 12-12 Lint 3h／5o）
+
+- **重算結果**：依 `page-lifecycle.md` 重掃六類頁面，逐項核對 60 個時段（雲端提案約 47；差額是本輪把有錨點入邊的時段也逐一列出）。執行 29 個（全蒸 16、部分蒸 13），不蒸 31 個。原文一字不刪搬進 archive，搬後逐行比對 HEAD：主頁加 archive 涵蓋全部原行，只少了被總結取代的月份標題與「最後更新」欄。
+- **全蒸 16**：
+  - 模型：`fable-5` 09、`mythos` 09
+  - 功能：`claude-code-releases` 09
+  - 商業：`pricing-history` 08／09、`ai-talent-flow` 08／09、`anthropic-ipo` IPO 細節 07、`enterprise-tool-tracker` 09
+  - 安全政策：`ai-agent-safety-cyber` 技術彙整 08 與時序 08、`ai-agent-safety-prompt-injection` 時序 08、`ai-eval-boundary-incidents` 時序 08、`rsi-company-disclosures` 技術彙整 08、`rsi-warnings-reactions` 時序 09、`safety-china-trust-dispute` 時序 07
+- **部分蒸 13（括號內是留在原處的條目：結論層直接指向它，或它是唯一細節出處）**：
+  - 模型：`fable-5` 08（08-26 未結案標記）、`mythos` 08（08-05）、`opus-5` 09（09-12、09-15、09-17）
+  - 功能：`official-community-gap` 09（09-20，Slack 列的 90 天計時起點）
+  - 商業：`anthropic-ipo` 08（08-15 Q2 營收、08-18 ARR、2028 營收預測查證）、`anthropic-business-risks` 09（09-17）、`anthropic-partnerships-compute` 09（09-15，合作清單寫「詳見下方時序」）、`competitor-landscape` 09（09-01、09-19、09-25）
+  - 安全政策：`anthropic-government-policy` 攻防紀錄 07（07-22 Public First、07-26 India Today）與時序 07（07-14、07-16、07-22、07-29）
+  - 社群：`community-guardrails` 08（四則）、`community-skills` 08（08-04、08-11）、`community-interfaces` 09（四則）
+- **不蒸 31**：
+  - 例外 1，別頁或本頁的錨點直接指著該月份（19）：`ai-agent-safety-product-vulns` 技術彙整 08／09、時序 08；`ai-agent-safety-prompt-injection` 技術彙整 08／09；`code-quality-decline` 07／08／09；`community-tech-discussions` 07／08／09（同時屬例外 3）；`community-multi-agent` 08／09；`community-cost`、`community-creative-tools`、`community-guardrails`、`community-skills`、`market-signals-ipo` 各 09；`community-integrations` 08
+  - 例外 2，留下的條目過半（5）：`community-memory` 08／09、`rsi-warnings-reactions` 技術彙整 09、`ai-eval-boundary-incidents` 技術彙整 07／08
+  - 扣掉必留條目後不足 15 行（6）：`pricing-incidents` 事故 08 與配額 08、`community-integrations` 07、`community-interfaces` 08、`opus-5` 08、`rsi-company-disclosures` 時序 08
+  - 不是按時間疊加的區塊（1）：`safety-china-trust-dispute` 外交／企業線 07
+  - 人物頁與其餘小時段多在 15 行以下，不列
+- **拆頁**：`topics/ai-agent-safety-prompt-injection` 910 行 → 原頁約 460 行＋新頁 `topics/ai-agent-safety-injection-defense` 約 520 行（41 則節點），掛在 `topics/ai-agent-safety` 下當姊妹頁。
+  - 切法：主角是非 Claude 產品，或在講防法、教學、評測 → 新頁；新載體、點名 Claude 會中、自我擴散 → 原頁。
+  - 冷讀者考題：「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」「防提示注入的做法裡，哪一種有實測數字？」
+  - 落選：當 prompt-injection 的子頁（母頁契約要求事件流全部下沉、正文不逾 300 行）；只切防法教學（拆完仍近 600 行）；另切自我複製（約 90 行，太薄）。
+  - 同步：母頁路由表與小節、`wiki/index.md`、安全政策記者負責頁面表與頁面契約、`wiki-lint-sweeps` 5i 兩張表、規則沿革。
+- **新鮮度檢查補一個漏洞**：新頁一建，`check_wiki_freshness.py` 就報「無從對照」。根因是它只認「節點從母頁搬下來」，沒想到節點會從姊妹頁平行切出，而歸因帳本只記原頁名。改成同上層的姊妹頁也算，條件不變（那則新聞的網址要真的在本頁），加三個測試；新頁 Madrona 條目補上原始連結。
+- **冷讀者驗收**：從 `wiki/index.md` 走三題，每題 2 跳拿到答案，兩個子頁的分工看得懂。第三題誤以為 Jev 的數字是廠商自測，原因是防法表沒寫測試者；已補上是第三方 HiddenLayer 測的
+- **後續（本輪不做）**：
+  - 開發實務基準線沒有推進：基準線停在 12-11 ingest 前，中間還有 12-12 週度回顧的新增沒人判讀，現在推會讓那批永遠看不到。合併進 master 後照 `devpractice/daily.md` 先判讀再 `mark`；本輪搬家的行（各 archive 頁與新頁）不是新料。
+  - 3h 的引用檢查用 `wiki_graph.py explain --section "技術彙整"`，查不到指向 `#2026-08` 這種月份標題的錨點，19 個例外 1 幾乎都會被漏判；派工指令應改成逐月份標題查入邊。
+  - `topics/ai-agent-safety-injection-defense` 11-30 有兩則 Startup Fortune 疑為同一篇，原文都保留，未合併。
+  - `topics/safety-china-trust-dispute` 07-10 聲明一條，正文已查證與後門爭議無關，封存原文仍寫「屬推論」。
+  - 下次 lint 一週回訪新頁：歸因有沒有落地、母頁 callout 有沒有跟上、兩個提示注入子頁有沒有收錯家。

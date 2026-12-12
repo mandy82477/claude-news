@@ -3,7 +3,7 @@ page: "topics/community-interfaces"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-08"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-08"
 status_main: "ongoing"
 days_since_news: 4
@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 4
-inbound_links: 1
+inbound_links: 2
 attribution_count: 34
 attribution_last: "2026-12-08"
 top_source: "hacker-news"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-08
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-08
 
 > **行動裝置遠端控制添手機本機開發案例；Agent 活動可視化添人機共用任務板**（2026-12-08）
@@ -426,34 +426,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** GitHub Search；[GitHub](https://github.com/Louis-CFM/coucou)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
-### 2026-09
-
-#### alexgreensh/attention-span：ADHD 友善輸出風格外掛（2026-09-30）
-
-- **主線：** —
-- **核心模式：** 讓 Claude Code、Codex 等 agent 輸出更「人話」的 ADHD 友善 output-style 外掛；GitHub Search 1,149 星。
-- **與既有模式的關係：** 與既有 2026-09-29 snflkd/fluent-korean（語言在地化 output-style 客製）同屬「輸出風格客製」做法，本則鎖定可讀性／專注力面而非語言；屬單一工具、非可複用機制，暫不併入既有代表技巧列；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（1,149★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/alexgreensh/attention-span)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### Nanako0129/coralline：仿 Powerlevel10k 風格的 Claude Code 狀態列外掛，貼提示詞由 AI 訪談後自動安裝（2026-09-29）
-
-- **主線：** —
-- **核心模式：** Powerlevel10k 風格的 Claude Code statusline 外掛，使用者貼一段提示詞即由 AI 訪談使用者需求後自動安裝與設定；GitHub Search 542 星。
-- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es、dsh-TUI、better-agent-terminal）一個「AI 訪談式自動安裝設定」取向，既有做法多是預先封裝好的元件庫，本則多了安裝流程本身的 agent 化；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（542★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/Nanako0129/coralline)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### snflkd/fluent-korean：讓 Claude Code 講出流暢韓文的 output-style 外掛（2026-09-29）
-
-- **主線：** —
-- **核心模式：** Claude Code output-style 外掛，讓輸出使用更清晰道地的韓文；GitHub Search 1,349 星。
-- **與既有模式的關係：** 現有 21 類聚焦工作流／記憶／協作／介面等面向，皆非本則核心；本則是單一語言在地化 output-style 客製，屬單一工具、非可複用機制，暫不併入既有代表技巧列；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（1,349★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/snflkd/fluent-korean)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+### 2026-09（總結；claude-office 09-27、Orchestrator、dsh-TUI、better-agent-terminal 09-10 四則留在下方，其餘原始條目已移出）
+- 輸出風格與狀態列外掛皆僅 GitHub Search 星數佐證、無採用回饋：09-30 attention-span（ADHD 友善 output-style，1,149 星）；09-29 fluent-korean（韓文 output-style，1,349 星）、coralline（仿 Powerlevel10k 狀態列，貼提示詞由 AI 訪談後自動安裝，542 星）
+- 09-25 Whiteboard（YC W26，Show HN，HN 358 分、2 個來源同日報導）：人類與 agent 共用畫布討論架構，整合 Claude Code、Codex 等 CLI agent 並附 SDK；原型由 HTML artifact 改建在 CodeOSS 上；repo 可查，無獨立採用回饋
+- 09-07 rabbithole：MCP 驅動的無限畫布學習工具，選取文字提問後以文件形式延伸分支，310 星；與 coding workflow 的關聯僅在支援 Claude Code 作後端
+- 原始條目見 [[topics/community-tech-patterns-archive#2026-09]]
 
 #### paulrobello/claude-office：即時像素風辦公室模擬視覺化 Claude Code 操作（新類別：Agent 活動可視化）（2026-09-27）
 
@@ -464,15 +441,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** claude-office 僅有 GitHub Search 星數（530★），無 forks／issues／近期 commit 佐證可查，未另行查證；The City 僅 HN 標題可讀（貼文已下架），實際功能未經驗證，本節僅記錄其存在。
 - **來源：** GitHub Search；[claude-office](https://github.com/paulrobello/claude-office)（530★）；Hacker News（已下架）；[The City](https://github.com/Slaymish/theCity)
 - **成熟度：** ⏳ 新興（本庫首次收錄，兩者皆單一團隊／個人專案，尚無社群採用回饋數據）
-
-#### Show HN: Whiteboard（YC W26）——人類與 agent 共用畫布討論架構，整合既有 CLI coding agent（2026-09-25）
-
-- **主線：** —
-- **核心模式：** 開源桌面應用，讓人類與 agent 共用一塊畫布討論系統架構；直接整合 Claude Code、Codex 等既有 CLI agent，並提供 SDK 讓 agent 把工作畫到畫布上；原型曾用 HTML artifact，因規格圖與程式碼難連動而改建在 CodeOSS 之上；團隊 Sid、Alex、Ketan、Milan；HN 358 分，2 個來源同日報導。
-- **與既有模式的關係：** 現有代表技巧聚焦 agent 之間或 agent 與工具鏈協作，本則是「人類與 agent 共用視覺化畫布」取向，機制不重疊，暫不併入既有列；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** HN 358 分、2 個來源同日報導，訊號扎實；GitHub repo 可查，YC W26 團隊具名，未見獨立第三方復現或採用回饋數據。
-- **來源：** Hacker News；[GitHub](https://github.com/devdotfast/whiteboard)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊產品發表，尚無社群採用回饋數據）
 
 #### markusbug/Orchestrator：手機遠端生成、下指令、終止並管理多個 Claude Code 實例，關閉 App 後任務仍在背景執行（2026-09-10）
 
@@ -500,15 +468,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** GitHub Search 星數 502，僅取得星數，無 forks／issues／近期 commit 佐證可查，未另行查證
 - **來源：** GitHub Search（502★）；[GitHub](https://github.com/tony1223/better-agent-terminal)
 - **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
-#### shlokkhemani/rabbithole：MCP 驅動的無限畫布學習工具，選取文字提問後以文件形式延伸分支（2026-09-07）
-
-- **主線：** —
-- **核心模式：** MCP 驅動的無限畫布學習工具，選取文字提問後答案以文件形式延伸分支，支援 Claude Code、Codex 等 agent；GitHub Search 累積 310 星
-- **與既有模式的關係：** 與「介面元件複用」既有代表技巧（Brainless、statuslin.es）同屬把 agent 互動封裝成特定介面形態的取向，本則鎖定學習用的分支式文件畫布；與 coding workflow 關聯薄弱
-- **可信度註記：** 僅取得 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證
-- **來源：** GitHub Search（310★）；[GitHub](https://github.com/shlokkhemani/rabbithole)
-- **成熟度：** ⏳ 新興（本庫首次收錄，與 coding workflow 的關聯僅為支援 Claude Code 作為 agent 後端）
 
 ### 2026-08
 

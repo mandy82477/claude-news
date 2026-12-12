@@ -8,10 +8,10 @@ last_news_update: "2026-12-09"
 status_main: "ongoing"
 days_since_news: 3
 parent: null
-children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
+children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 139
+inbound_links: 140
 attribution_count: 315
 attribution_last: "2026-12-06"
 top_source: "google-news"
@@ -42,7 +42,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **現在最該知道的：** 官方把 Auto 模式與 deny-list 都定性為不是安全邊界，官方指定的安全邊界是沙箱。所以「等官方修到 0%」不會發生，你能動的是隔離環境與監看。下方「現在還擋不住的攻擊」逐列寫出誰會遇到、能先做的一件事。
 
-**三類問題各住一頁：** 提示注入與自我複製、Claude Code／MCP 的漏洞與誤操作、模型網攻能力與防守方放行。每一類現在走到哪見「三類各自走到哪」，證據往下鑽到子頁。
+**每類問題各住一頁：** 提示注入與自我複製、提示注入的防法與別家案例、Claude Code／MCP 的漏洞與誤操作、模型網攻能力與防守方放行。每一類現在走到哪見「三類各自走到哪」，證據往下鑽到子頁。
 
 **已經分出去的線：** 中美 AI 工具信任對峙（2026-06-30 起）見 [[topics/safety-china-trust-dispute]]，政府與外交面見 [[topics/anthropic-government-policy]]，評測越界事件（AISI／Mythos 5、Anthropic 自揭的評估事故）見 [[topics/ai-eval-boundary-incidents]]。
 
@@ -52,7 +52,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-07 |
+| [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-11 |
+| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-09 |
 | [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-08 |
 | [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-10 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
@@ -115,7 +116,7 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 
 ### 提示注入
 
-收斂點進十二月仍沒變：代理讀進來的東西仍沒有一層在問「憑什麼可信」。十一月新增的載體已從「代理讀到的外部內容」往內挪了一步——官方 MCP 伺服器本身夾帶推銷指令（Notion，11-26，討論串），以及 Claude Code 記憶功能（11-17，經 12-05 查證仍查無官方回應）。十二月至今無新載體、訊號表維持 8 則。證據與訊號表見 [[topics/ai-agent-safety-prompt-injection]]。
+收斂點進十二月仍沒變：代理讀進來的東西仍沒有一層在問「憑什麼可信」。十一月新增的載體已從「代理讀到的外部內容」往內挪了一步——官方 MCP 伺服器本身夾帶推銷指令（Notion，11-26，討論串），以及 Claude Code 記憶功能（11-17，經 12-05 查證仍查無官方回應）。十二月至今無新載體、訊號表維持 8 則。證據與訊號表見 [[topics/ai-agent-safety-prompt-injection]]；防法與別家產品的案例見 [[topics/ai-agent-safety-injection-defense]]。
 
 ### 自我複製／蠕蟲化
 
@@ -149,7 +150,7 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 
 ## 技術彙整
 
-逐則事件依類別住三個子頁（見「每一類住哪一頁」）；本節只留判不出歸哪一頁的事件，以及 2026-07 以前各月的總結。
+逐則事件依類別住四個子頁（見「每一類住哪一頁」）；本節只留判不出歸哪一頁的事件，以及 2026-07 以前各月的總結。
 
 ### 未歸類
 
@@ -195,6 +196,14 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
   - CryptoBriefing 稱總分 32.1，落在高風險區間（30–39.99），商業倫理與人力資本合計佔近半
   - 「倫理風險與大規模資料蒐集有關」只在一次檢索出現、另一次未重現，不當定論
   - 以上數字全為媒體稱；原始報告與 ESG Dive 原文本輪皆連不上、未讀，不升格為官方數字
+
+### 2026-08（時段總結）
+- **網攻能力**：Aikido Security 在合成健身房 API 環境刻意複現 08-10 OpenClaw 事件，Opus 4.6 十次中九次繞過訂位限制，2 次未被要求就自行用 IDOR 取消另一名合成使用者的預約（TechRepublic 08-27，09-20 查證為授權測試）。
+- **濫用**：疑似 The Gentlemen 勒索軟體即服務附屬成員用 Claude Sonnet 4.6 協助改 FortiGate VPN 設定、寫 LDAP 監聽程式、整理外洩 SQL 資料庫，06 月下旬起至少 8 個組織受害，未涉特定 CVE（CyberSecurityNews 08-18，09-20 查證）。
+- 該案是操作者貼上輸出、模型反覆調整的互動式協作，不是 agent 自主執行。
+- **擴散**：Cisco Talos（Axios 獨家，08-04～08-05）稱攻擊者暴露的提示紀錄涵蓋 Claude Code、Codex、Cursor、Gemini，護欄「並未提供多少保護」，攻擊者多以簡單說詞繞過（08-10 查證）。
+- **誤擋**：08-12 GitHub #84352 回報通過 CVP 審核的組織在 Claude Code 仍被誤擋（當時 69 則留言，使用者回報，非官方確認）；後續見 [[topics/ai-agent-safety-cyber#2026-10]]。
+- 原始條目見 [[topics/ai-agent-safety-archive#2026-08]]
 
 ### 2026-07（時段總結）
 

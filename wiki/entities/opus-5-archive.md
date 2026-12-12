@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "resolved（封存頁）"
 domain: "🤖 模型"
-last_updated: "2026-11-22"
+last_updated: "2026-12-12"
 last_news_update: "2026-08-20"
 status_main: "resolved"
 days_since_news: 114
@@ -31,10 +31,38 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **上層：** [[entities/opus-5]]
 **首次出現：** 2026-07-25
-**最後更新：** 2026-11-22
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-08-20
 
 > 本頁是 [[entities/opus-5]] 的原始條目封存，現在還成立的答案（哪一代、價格、官方怎麼說）都在主頁；2026-08-26 以後的條目仍留在主頁。
+
+## 2026-09
+
+> 以下移自 [[entities/opus-5]]「歷史記錄（表列）」（原文照搬）。
+
+| 日期 | 事件 |
+|------|------|
+| 2026-09-21 | 傳聞：Opus 5.5 週二發布、降價 20%——09-22 官方發布證實 |
+| 2026-09-23 | **Opus 5.5 正式發布**，取代 Opus 5 成為預設 Opus，Opus 5 改列 Legacy；完整記錄見 [[entities/opus-5-5]] |
+| 2026-09-24 | Reddit 單一貼文稱 Opus 5 的預設 effort 在未更新 CLI 下被調高，跑基準應 pin `--effort`（單一來源、無官方佐證，[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1wp462o/claude_codes_default_effort_for_opus_5_went_up/)） |
+| 2026-09-18 | 資安新創 Hacktron AI 揭露：Opus 5 上線首日即做出前代做不到的 ARM64 exploit，同手法後續用於存取 OpenAI 內部系統 |
+| 2026-09-16 | Reddit 週熱門稱 Opus 4.6 為「使用兩年來的巔峰」、其後代際下滑，單一使用者觀感 |
+| 2026-09-03 | Anthropic 狀態頁：多款模型錯誤率升高，同日 16:16 UTC 已解決（2026-09-07 查證）|
+
+> 以下移自 [[entities/opus-5]]「歷史記錄（細節）」（原文照搬）。
+
+- **2026-09-21**：單一部落格（Pasquale Pillitteri）稱 Opus 5.5 將於週二發布、降價 20%（[Google News/Pasquale Pillitteri](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0QzUlJkSGEzTk9BVzN4dUdvZXhlRGJHNzVOaUMyTUZSR3NSUzkyaENib2NKNHYzS3BNTHdya1VQLVhWcmlrTk5HVzlIT3dOdHppdmc3UDdJVlRfeUV2blMtM2EyeElZYUtrUHBkWDdzLXR0TEpaVG5OcGh6QmNDSjN3TnFDVGEzbWtDcV9oNA?oc=5)，2026-09-21）
+  - **已證實（官方發布文、官方 GitHub changelog，編輯查證 2026-09-23／09-25；
+    - 2026-10-10 結案）**：Anthropic 於 2026-09-22（週二）發布 [Opus 5.5](https://www.anthropic.com/claude-opus-5-5)，牌價 $5／$25 降為 $4／$20 每百萬 token（降 20%，[Claude Code v2.1.280 changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.280)），傳聞的「週二」「降 20%」皆與官方一致；
+    - 完整記錄見 [[entities/opus-5-5]]
+- **2026-09-23**：Anthropic 發布 [[entities/opus-5-5|Claude Opus 5.5]]，取代 Opus 5 成為預設 Opus；Opus 5 改列 Legacy，仍可用（官方 models overview（2026-09-23 查證），2026-09-23）
+  - 牌價、基準與定位完整記錄見 [[entities/opus-5-5]]，本頁不重複（[Anthropic](https://www.anthropic.com/claude-opus-5-5)；[GitHub](https://github.com/anthropics/claude-code/releases/tag/v2.1.280)，2026-09-23）
+- **2026-09-18**：資安新創 Hacktron AI 揭露，同一記憶體毀損漏洞 Opus 4.8 須先關閉系統 ASLR 才利用成功，換 Opus 5 後約 3 小時做出標準環境下可用的 ARM64 exploit（[The New Stack](https://thenewstack.io/claude-exploits-openai-forum/)，2026-09-19）
+  - 研究團隊隨後以同一手法，經 OpenAI 內部員工論壇帳號與一個 GitHub pull request 摸清可存取 OpenAI 軟體庫的路徑，已依規範通報；屬單一資安新創的示範性測試、非官方基準複測，該新創有展示能力的商業誘因（[The Guardian](https://www.theguardian.com/technology/2026/sep/18/openai-hacked-anthropic-claude-chatbot)，2026-09-18）
+
+- **2026-09-16**：Reddit 週熱門稱使用兩年餘的使用者認為 Opus 4.6 是巔峰、此後（含 Opus 5）回應更難理解、更不照指示；單一觀感無數字佐證，另見 [[topics/code-quality-decline]]（[Reddit](https://www.reddit.com/r/ClaudeAI/comments/1whzlzz/claude_46_was_peak_and_its_downhill_since_then/)，週熱門，2026-09-16）
+
+- **2026-09-03**：Opus 5／4.8／4.6 與 Fable、Mythos 全系列同時錯誤率升高。官方 13:41 UTC 鎖定原因，**同日 16:16 UTC 標記已解決**（2026-09-07 查證）。屬穩定性事件，非能力或定價變化；跨模型完整記錄見 [[entities/fable-5]]（[Anthropic Status](https://status.claude.com/incidents/461yvfrzpwtt)；[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1w69016/claude_code_server_down_for_a_long_time_now_will/)，2026-09-03）
 
 ## 2026-08
 

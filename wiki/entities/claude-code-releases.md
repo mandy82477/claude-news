@@ -12,7 +12,7 @@ parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 17
+inbound_links: 18
 attribution_count: 53
 attribution_last: "2026-12-11"
 top_source: "github"
@@ -254,7 +254,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **底層 runtime 確認改用 Rust 版 Bun（2026-07-19 證實）**：Simon Willison 透過字串比對驗證 Jarred Sumner 的說法——Claude Code 自 **v2.1.181**（2026-06-17 發布）起，底層執行環境已改用 Rust 重寫版 Bun runtime。
   - Linux 平台啟動速度提升約 10%，但屬底層基礎設施更新，多數使用者對此毫無察覺（作者以 `strings ~/.local/bin/claude | grep -m1 'Bun v1'` 等指令驗證，找到 563 個 `.rs` 檔名）。
 
-
 ## 歷史記錄
 
 **2026-09-06 懸置查證備忘**
@@ -302,53 +301,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-10-04 | **v2.1.289**：deny/ask 規則與終端機凍結修正；桌面文件 Computer use 設定搬遷。新增已知問題 2 則，互動更新 1 則。 |
 | 2026-10-03 | **v2.1.288**：`rm` 防護缺口修正、`--max-findings`、`claude purge`。旗標增 7，見 [[topics/claude-code-experimental]]。新增已知問題 1 則。 |
 | 2026-10-01 | **v2.1.287**：Claude Mods 出貨（#91870 轉✅）。旗標增 7，見 [[topics/claude-code-experimental]]。新增已知問題 1 則，互動更新 1 則。 |
-| 2026-09-30 | 桌面版文件補充 `/resume` 完整流程：終端機關閉 session 後可於桌面版接續同一對話（非複本）。 |
-| 2026-09-29 | **v2.1.285**：新增 `DISABLE_WEB_FETCH`、`--desktop`；企業可限 API 供應商。旗標增9（1 已出貨）消7，見 [[topics/claude-code-experimental]]。 |
-| 2026-09-28 | **v2.1.284**：Sonnet 5.5 成 API 預設模型，新增「Yes, but ask」。旗標增4消2，見 [[topics/claude-code-experimental]]。新增已知問題 2 則。 |
-| 2026-09-27 | 新增已知問題 5 則：子代理無限遞迴標 CRITICAL（#68619）、CLI 格式破壞複製（#15199）、Plugins 缺 rules（#14200）、GitHub 無工具（#61682）、API 無回應（#69358）。 |
-| 2026-09-26 | **v2.1.283**：新增閘道提示標頭 `x-claude-code-prompt-id`。新增已知問題 2 則：Cowork「選擇資料夾」消失（#76694）、Windows UNC 不支援（#45297）。 |
-| 2026-09-25 | **v2.1.282**：新增 `maxProseWidth` 設定（截斷）。旗標增 8＋代號 2、`OCHRE_KITE` 消失。桌面文件：本機/SSH 自動載入帳號 skills/plugins。 |
-| 2026-09-24 | **v2.1.281**：desktop policy 新設定；旗標增 9。新增 #60366（hi 誤判）併入 Usage Policy。互動更新：#63903、#8451、#12925。 |
-| 2026-09-23 | **v2.1.280**：Opus 5.5 成新預設模型。AGENTS.md 補 telemetry 成因（#95690）。修正 v2.1.233 斷句誤導。互動數更新：#4953、#91188。 |
-| 2026-09-20 | 新增已知問題 2 則：Cowork device_bash 失效（#92958）、Plugin4Shell 跨 agent RCE（僅標題可用）。GitSpawn 補記 v2.1.196 部分修補。 |
-| 2026-09-19 | v2.1.278 免計費 classifier；v2.1.277 AGENTS.md 上線，#6235 轉✅。新增 #11315。旗標增3消1，見 [[topics/claude-code-experimental]]。互動4則。 |
-| 2026-09-18 | **v2.1.276** 修復 400 錯誤迴歸。Projects 進 Beta，六媒體報導。旗標增減各 2，見 [[topics/claude-code-experimental]]。互動數更新 5 則。 |
-| 2026-09-17 | **v2.1.274** 新增記憶體警示旗標。桌面文件新增帳號 skills/plugins 載入規則。TradingView MCP Server（第三方）。互動數更新、❓ 標記各 1 則，詳見各節。 |
-| 2026-09-16 | **v2.1.273** 新增遙測標頭；sdk-python v1.6.0 擴充 Managed Agents 權限；桌面文件新增雲端 session 接手／推送分支；新增已知問題 #69044；11 則互動數更新，詳見各節。 |
-| 2026-09-14 | 官方文件：桌面版新增多 repo 掛載＋`disableMobileSimulatorTools`。新增已知問題：Actions 範本 RCE（Reddit）。互動更新：#53247（29→32 讚）、#2254（138→147 讚）。 |
-| 2026-09-13 | **v2.1.270**：修復 2.1.269 迴歸（git 指令誤要求授權）。互動數更新 7 則（AGENTS.md #6235、多帳號 #18435／#27302 等），詳見各節。 |
-| 2026-09-12 | **v2.1.269**：新增 `claude plugin eval`；官方文件更新（桌面版 Git 需求）；新增已知問題 2 則；互動數更新 2 則。細節見已知問題頁與「最新版本」。 |
-| 2026-09-11 | **v2.1.268**（gateway pricing）；SDK v1.5.0；新增已知問題 2 則；Status 事故 2 起；#2511 互動最高（635 讚）。細節見已知問題頁與「最新版本」。 |
-| 2026-09-11（反向對照） | 自建 benchmark「Benzi」宣稱 SWE-bench Verified 78.2%、低於 10 美分/修復，勝過 Claude Code 與 CodeGraph；單一廠商榜單，未見第三方複測（[原文](https://benzi.fly.dev/benchmark)）|
-| 2026-09-08 | 新增已知問題：`MEMORY.md` 門檻可設定（#91188）。互動更新：#26224（131 留言，今日最高）、#32479（96 留言）、#62503（40 留言）。iOS 新增用量按鈕；HN 拆解雲端 microVM 架構。 |
-| 2026-09-06 | 查證懸置 6 筆結案，見已知問題頁與本表細節區。 |
-| 2026-09-05 | 新增已知問題 3 則：Windows Desktop 孤兒 Silo（#53247）、Cursor 悄刪紀錄（#59248）、Function Hooks 提案（#91870，本輪互動最高）。互動更新：Session 消失（#26452）。 |
-| 2026-09-04 |%% 補跑：09-04 排程抓料失敗，隔日現抓補齊 %%**v2.1.261** 發布（`/status` 新增「Organization policy」欄）；SDK 兩項更新；互動數更新 8 則。細節見表下。 |
-| 2026-09-01 | **v2.1.252** 發布（修 Mac 上 Bash 指令失敗與 always allow 無法儲存）；新增已知問題 1 則；互動數更新 4 則；Status 兩起降級均已修復。細節見表下。 |
-
-**2026-09-04 細節**
-- **v2.1.261**：`/status` 與 `claude doctor` 新增「Organization policy」欄位，說明組織政策載入失敗原因（如代理伺服器未正確轉發 endpoint）。
-- **SDK**：anthropic-sdk-python v1.4.0 新增 Claude Tag 分類與使用者用量分項 API 支援；anthropic-sdk-typescript vertex-sdk v0.19.7 為例行維護（chores），無使用者端功能異動。
-- **互動數更新 8 則**：
-  - 帳號多身份缺口：Web connector 多帳號（#27302，227→240 則留言、480→523 讚）、Mobile 多帳號切換（#36151，164→170 則留言、879→944 讚，今日全站已知問題互動量最高）。
-  - CVP 核准組織仍遭資安防護誤擋（#84352，141→195 則留言）；付款訂閱 Max 5x 後帳號反遭停用（#5088，180→184 則留言）。
-  - 幾乎每天須重新網頁驗證登入（#1757，79→83 則留言、69→70 讚）；`/tmp/claude-*-cwd` 工作目錄暫存檔未清理（#8856，70→71 個 reactions）。
-  - 功能請求：內建 Slack MCP connector 多 workspace（#44243，36→44 則留言、78→99 讚）；GitLab 整合（#12346，50→52 則留言、135→140 讚）。
-  - Windows 11 Claude Desktop 主視窗持續蓋在最上層無設定可關（#85891，41→87 則留言、92→181 讚）；`/goal` stop-hook 模型行為模式回報（#60705，137→157 則留言）。
-- **同日事件**：Wired、Mashable 報導 Anthropic、OpenAI、xAI 三家模型服務同日上午發生罕見同步中斷，三方對外皆未說明確切成因。
-- **暫不列入**：MacRumors 報導 Claude 據傳將支援 Apple CarPlay；另有 Anthropic 推出電商情境 Claude commerce agent 之報導，屬產品策略層動態，未見具體使用者端操作介面，暫不進 feature-radar。
-
-**2026-09-01 細節**
-- **v2.1.252**：修復 Bash 指令因「task output swap refused」在部分 Mac 上失敗，以及專案缺 `.claude/settings.local.json` 時「always allow」設定無法儲存，純 bug 修復。
-- **新增已知問題 1 則**：Cowork 對話封存後完全消失、找不回（#22931，39 則留言、38 個讚）。
-- **互動數更新 4 則**：
-  - Visual Studio 2026 整合支援（#15942，514→531 讚）；Desktop 與 CLI 間同步 Skills（#20697，補上 43 則留言、159 讚）。
-  - MCP OAuth `resource` 參數尾端多加斜線導致 Entra ID 驗證失敗（#52871，補上 41 則留言、26→28 讚）。
-  - Opus 5 Auto Mode 提示注入事件由 embracethered／The Register 補上首個量化數字（實測 60–80% 攻擊成功率 vs 官方委託評測 0%），嚴重度升級。
-- **Anthropic Status**：08-31 兩起服務降級（claude.ai／Claude Code 16:55–19:16 UTC；claude.ai 另一起 17:52 UTC 解決），均同日修復。
-- HackerNoon 報導 Claude 隱形浮水印上線 24 小時即被開發者繞過，該系列爭議見 [[topics/anthropic-government-policy]]、[[topics/anthropic-business]]。
 
 - **v2.1.322 SDK**：python v2.8.0 新增 Claude Tag 指標與 `reply_mode`；TS vertex-sdk-v1.1.3、google-cloud-sdk-v1.1.4 加 ID 檢查。
+
+### 2026-09 時段總結
+- 版本主線：v2.1.252（09-01）→ v2.1.261（09-04，`/status` 新增 Organization policy 欄）→ v2.1.268（09-11，gateway pricing）→ v2.1.269（09-12，`claude plugin eval`）→ v2.1.270（09-13，修 2.1.269 迴歸）。
+- 09-16 v2.1.273 新增遙測標頭；09-17 v2.1.274 記憶體警示旗標；09-18 v2.1.276 修 400 迴歸，Projects 進 Beta；09-19 v2.1.277 AGENTS.md 上線（#6235 轉✅）、v2.1.278 免計費 classifier。
+- 09-23 v2.1.280 Opus 5.5 成新預設模型；09-25 v2.1.282 `maxProseWidth`；09-26 v2.1.283 `x-claude-code-prompt-id` 閘道標頭；09-28 v2.1.284 Sonnet 5.5 成 API 預設、新增「Yes, but ask」。
+- 09-29 v2.1.285：`DISABLE_WEB_FETCH`、`--desktop`、企業可限 API 供應商。SDK 同期：sdk-python v1.6.0 擴充 Managed Agents 權限（09-16）。
+- 桌面版文件：09-14 多 repo 掛載＋`disableMobileSimulatorTools`；09-16 雲端 session 接手／推送分支；09-17、09-25 帳號 skills/plugins 載入；09-30 `/resume` 可在桌面版接續同一對話。
+- 已知問題新增：09-05 Windows Desktop 孤兒 Silo（#53247）、Function Hooks 提案（#91870）；09-27 子代理無限遞迴標 CRITICAL（#68619）；09-20 Plugin4Shell 跨 agent RCE（僅標題可用）。
+- 09-04 排程抓料失敗，隔日補跑；同日 Anthropic、OpenAI、xAI 三家服務同步中斷（Wired、Mashable），三方未說明成因。
+- 09-06 查證懸置 6 筆結案，結果見本節上方「2026-09-06 懸置查證備忘」。09-11 自建 benchmark「Benzi」（SWE-bench Verified 78.2%）為單一廠商榜單，未見第三方複測。
+- 互動數單日最高：#36151（944 讚，09-04）、#2511（635 讚，09-11）。
+- 原始條目見 [[entities/claude-code-archive#2026-09]]
 
 ### 2026-08 時段總結
 - 08-01～08-05：v2.1.221 VS Code Focus view；v2.1.222 修補 worktree 隔離 session 可對主 checkout 下破壞性 git 指令；Claude API 新增 Inference Hooks（Enterprise beta）。
@@ -397,6 +363,5 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 2026-04（月）：Google 被指秘密開發競品。
 - ~2026-03：效能退步開始，社群陸續察覺。
 - 原始條目見 [[entities/claude-code-archive#2026-04]]
-
 
 文中「已知問題頁」指 [[entities/claude-code-known-issues]]。

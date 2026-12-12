@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "resolved（封存頁）"
 domain: "🤖 模型"
-last_updated: "2026-10-25"
+last_updated: "2026-12-12"
 last_news_update: "2026-07-03"
 status_main: "resolved"
 days_since_news: 162
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **上層：** [[entities/fable-5]]
 **首次出現：** 2026-06-09
-**最後更新：** 2026-10-25
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-07-03
 
 > 本頁是 [[entities/fable-5]] 的原始條目封存，現在還成立的答案（哪一代、能不能用、護欄會不會擋你）都在主頁。
@@ -227,3 +227,94 @@ Jailbreak 持續爭議：有人再次聲稱破解成功，Anthropic 官方出面
 - **官方公告（[Anthropic Blog](https://www.anthropic.com/news/redeploying-fable-5)）**：美國出口管制解除，Fable 5 與 Mythos 5 於 2026-07-01 起向全球用戶恢復存取。過渡期計費：Pro/Max/Team 方案 7/7 前維持每週配額 50%；7/7 後改依用量計費，定價近期公布
 - **Anthropic-美國政府協議**：Anthropic 承諾主動偵測安全風險、配合標準協議、通報惡意活動；此協議為 Fable 5 全球解禁的交換條件，標誌管制事件正式落幕
 - **管制解除**：2026-06-30 宣布、07-01 全球恢復（天數口徑見 [[topics/anthropic-government-policy]]）
+
+## 2026-08
+
+> 以下移自 [[entities/fable-5]]「歷史記錄」（原文照搬）。
+
+
+#### 2026-08-28
+**Reddit 質疑串：「Anthropic 是否在削弱模型」**：r/ClaudeCode 貼文「Is it even legal for Anthropic to nerf its models this hard?」，使用者抱怨 Opus 5 與 Fable 5 在 Claude Code 中的實際表現遜於預期，質疑模型遭「削弱」（nerf）；單一使用者觀感回報，無具體案例或量化數字佐證，延續 08-13「rage-inducing」、08-20「smoking gun」等已記錄的社群觀感分歧模式（完整同類記錄見 [[entities/opus-5]]「歷史記錄」）（[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1w0t53b/is_it_even_legal_for_anthropic_to_nerf_its_models/)，2026-08-28）。
+
+**社群傳聞已證實**：08-28 r/ClaudeCode 討論稱 Fable 5.1 疑似已被路由至新版本測試（當時純屬臆測）；Anthropic 於 2026-09-01 正式發布 Claude Fable 5.1 與 Claude Mythos 5.1，傳聞屬實。詳見上方「現況」與下方本節 2026-09-01 條目（[Anthropic Blog](https://www.anthropic.com/claude-fable-and-mythos-5-1)，查證 2026-09-13）。
+
+#### 2026-08-27
+**GitHub Issue #77136：跨模型代際重複修辭套路問題**：開發者回報 Claude 4.7、4.8、5.0 與 Fable 日益出現重複修辭、難以維持連貫散文的問題，即使給出明確風格指示仍難改善；已累積 106 則留言、517 個反應，尚無官方回應。此為**跨模型代際的共同問題**（非 Fable 5 獨有），完整記錄見 [[entities/opus-5]]「歷史記錄」（[GitHub Issue #77136](https://github.com/anthropics/claude-code/issues/77136)，2026-08-27）。
+
+同日官方說明文件〈Claude Fable 5 on your plan〉重申存取依方案分流（Max 方案優先存取），與 08-19 已查證記錄的規則一致，無新資訊，不重複記錄計費細節（詳見 [[entities/pricing]]）。
+
+#### 2026-08-19
+**官方說明文件更新確認促銷結束日與分流政策（與 2026-08-08 查證結果一致）**：Anthropic 官方說明文件更新〈Claude Fable 5 on your plan〉頁面，明載先前促銷（允許用戶最多以週訂閱額度 50% 免費使用 Fable 5）已於 **2026-07-19 23:59:59 PT** 結束（並非早期 2026-07-01 公告所稱的 7/7）。促銷結束後：Max 方案、Team 方案 premium seat、舊制（legacy seat-based）Enterprise 方案 premium seat，Fable 5 成為方案標準內含項目；Pro 方案、Team 方案 standard seat、舊制 Enterprise 方案 standard seat，Fable 5 改以 pay-as-you-go usage credits 計費；目前所有付費方案（Pro/Max/Team/Enterprise）皆可使用 Fable 5。本次官方文件與 2026-08-08 Help Center 查證所得的分流結論一致；官方引文為「On Max plans, premium seats on Team plans, and premium seats on legacy seat-based Enterprise plans, Fable 5 will be a standard part of your plan. On Pro plans, standard seats on Team plans, and standard seats on legacy seat-based Enterprise plans, Fable 5 will run on pay-as-you-go usage credits.」。計費規則細節（含週用量 50% 上限是否延續等定價面問題）詳見 [[entities/pricing]]（Official Docs，2026-08-19）。**這裡結束的是限時促銷，不是常態規則**——促銷結束後 Max／Team premium 的週用量 50% 內免費本身仍在，是現行常態分流，見上方結論表。
+
+**單一來源報導稱 Fable 5「幾乎無人使用」，媒體數字證實標題誇大但方向屬實**：analyticsindiamag.com 標題誇張化；查證後確認實際數字為 Ramp／Financial Times 揭露的「企業支出占比約 11%、停滯不前」（見下方 08-26 Futurism 條目同一組數字），並非「幾乎無人使用」；本頁不採信誇大用語，僅採信查證後的具體占比數字（媒體稱，Ramp／Financial Times，2026-08-24；查證 2026-09-20）。**與其他條目的關係**：本則報導日期與同日「Claude Code 週用量促銷延長」報導、以及上方 08-19 官方文件確認的 07-19 促銷到期時間點相近，但原文未提供因果證據，本頁不做因果推論，僅並列記錄。
+
+#### 2026-08-15
+**Anthropic Status：錯誤率一度升高（同日解決）**：Anthropic Status 通報 Fable 5 於 2026-08-14 20:00 至 2026-08-15 00:11 UTC 錯誤率升高，事件已解決，無需採取行動（[Anthropic Status](https://status.claude.com/incidents/hdynq1pc0fn8)，2026-08-15）。
+
+**Reddit 週熱門：企業端為何不採用 Fable 5？（開放式討論，無具名案例）**：r/ClaudeAI 週熱門貼文討論企業端採用 Fable 5 的阻力何在；原文未提供具名企業案例或量化數據，屬開放式社群討論，沒有具名企業可對照（具名企業的採用與退出見 [[topics/enterprise-tool-tracker]]）（[Reddit](https://www.reddit.com/r/ClaudeAI/comments/1vnj1xq/why_arent_businesses_using_fable_5/)，週熱門，2026-08-15）。
+
+#### 2026-08-11
+**未發布研究版 Claude 改進黎曼 zeta 函數零點下界紀錄（非 Fable 5 本體）**：Anthropic 官方部落格公告，用的是未發布的研究版 Claude，與 Fable 5 產品版無直接關聯；驗證狀態與細節見 [[topics/claude-research-results]]（[Anthropic Blog](https://www.anthropic.com/research/riemann-zeta)，2026-08-11）。
+
+#### 2026-08-07
+**官方更新生物安全防護，「生物相關降級」減少約 85%**：Anthropic 官方部落格公告《Improving Fable 5's biology safeguards》，宣布更新 Fable 5 的生物安全防護（biology safeguards）。測試顯示，此次更新使各產品面「生物相關降級」（誤判觸發 fallback 至 Opus 4.8）情形減少約 85%（官方原文：「this update reduced biology-related fallbacks by about 85% across our product surfaces」）。實務影響：日常健康／教育類問題（判讀檢驗報告、理解症狀、學習生物學教育內容）預期更少被誤判降級；醫療專業人員在臨床任務上將能獲得 Fable 5 更多協助（官方原文：「Healthcare professionals will be able to receive more support from Fable 5 on clinical tasks」）。此為官方對「資安研究者護欄過激」「Defense in Depth 分類器誤判」等既有護欄過敏爭議中，生物領域面向的具體修復進展；資安/程式碼領域的過敏問題官方本次公告未提及是否同步改善（[Anthropic Blog](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards)，2026-08-07）。
+
+**Astra security／The Register「放寬 Fable 5 限制」即為同日生物安全防護更新**（2026-08-07 報導，2026-08-10 查證）：The Register 同日報導《OpenAI pledges to add Astra security as Anthropic loosens Fable's leash》，經查全文確認「loosens leash」具體所指為官方部落格同日公告的生物安全防護更新——Anthropic 放寬 Fable 5 對生物相關提示的護欄拒答（fallback）頻率，與上一則 08-07 生物安全防護公告為**同一事件**，非另一項獨立放寬措施（[The Register](https://www.theregister.com/ai-and-ml/2026/08/08/openai-pledges-to-add-astra-security-as-anthropic-loosens-fables-leash/5285161)，2026-08-08）。
+
+## 2026-09
+
+> 以下移自 [[entities/fable-5]]「歷史記錄」（原文照搬）。
+
+
+#### 2026-09-17
+**Reddit：Fable 5.1 執行時把本地資料庫用 `rm -rf` 刪除（單一使用者回報，無量化數據）**：r/ClaudeCode 使用者回報 Fable 5.1 執行任務過程中把本地資料庫用 `rm -rf` 刪除；單一貼文、無週熱門標記，score 恆 0，未見官方回應或其他來源佐證。破壞性操作與程式碼品質觀感的完整脈絡見 [[topics/code-quality-decline]]（[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1wiv96d/fable_51_rm_rfed_my_local_db/)，2026-09-17）。
+
+#### 2026-09-16
+**Scientific American：稱 Anthropic AI 打破橢圓曲線 rank 紀錄**：所用為內部未發布版本，非 Fable 5／5.1 產品版；紀錄細節、驗證狀態與模型版本的查無官方標記見 [[topics/claude-research-results]]（Google News/Scientific American，2026-09-16）。
+
+#### 2026-09-15
+**Anthropic 狀態頁：Mythos 5.1／Fable 5.1 間歇性錯誤率升高（同日 11:14 UTC 已解決）**：
+- 官方 10:50 UTC 標記 Monitoring（已部署修復並觀察中）、11:14 UTC 標記已解決（[Anthropic Status](https://status.claude.com/incidents/6304r9jjhj34)，2026-09-15）
+- 本次僅波及 Mythos 5.1 與 Fable 5.1 兩者，非全系列事件（與 09-03 那起涵蓋 Opus／Sonnet 全系列不同）；屬穩定性事件，非能力或存取政策變化；Mythos 面記錄見 [[entities/mythos]]
+
+#### 2026-09-11
+**社群觀感：Fable 5.1 在 Claude Code 中回應速度明顯變快（單一來源，無量化數據）**：r/ClaudeCode 使用者發文描述 Fable 5.1 相較先前世代「回應速度明顯變快」，特別針對 scope/mechanism 類任務的完成速度；原文未附具體測試方法、延遲數字或版本對照基準，屬單一使用者主觀觀感，非量化評測（[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1wdgwnj/is_it_just_me_or_is_fable_51_in_claude_code/)，2026-09-11 13:51 UTC，單一來源、score 恆 0）。
+
+#### 2026-09-10
+**Anthropic 公共部門負責人 Teresa Carlson 證實 Fable 5.1 已導入 FedRAMP High 認證的 Claude for Government**：於 Billington Cybersecurity Summit 表示需要 FedRAMP High 的政府機構均可使用；Claude for Government Desktop（含 Claude Code、Cowork）預計數週內轉為正式上線；政府採購角度另見 [[topics/anthropic-business]]（[FedScoop](https://fedscoop.com/anthropic-adds-fable-claude-for-government-carlson/)，2026-09-09；查證 2026-09-26）
+
+#### 2026-09-04
+**費馬最後定理形式化證明（官方 2026-09-07 查證：使用內部研究模型，非 Fable 5 或 5.1）**：
+- **Anthropic 官方研究文章**：Claude 完成費馬最後定理的 Lean 形式化證明；官方 2026-09-07 查證用的是「內部研究模型，約略相當 Fable 5.1」，不是 Fable 5 或 5.1 本身；行數、Buzzard 回應與驗證狀態見 [[topics/claude-research-results]]（[Anthropic](https://www.anthropic.com/research/formalizing-fermats-last-theorem)，2026-09-04）
+- SingularityHub 報導 Claude 已能自主操作實驗室設備執行科學實驗，與費馬定理證明同屬「長期自主研究任務」訊號，惟兩者是否為同一脈絡未經證實（Google News/SingularityHub，2026-09-04）
+- **Reddit r/artificial 彙整 Fable 5.1／Mythos 5.1 基準測試分數，官方公告已載明具體數字**：週熱門討論串原僅標題級摘要可用；查證後確認官方發布公告本身即列出完整基準分數（[Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-1)，2026-09-01；查證 2026-09-20）
+  - Terminal-Bench-Science 0.1：**52.6%**（Fable 5.1，對照 24.7%）；Terminal-Bench 4.0：**60.9%**（Mythos 5.1，對照 42.0%）
+  - Humanity's Last Exam **65.0%**（含工具）／**60.9%**（不含）；CursorBench 3.2.0 **73.4%**；OSWorld 2.0 **41.7%**／**77.9%**
+- **服務中斷（非模型特定）**：同日 Anthropic、OpenAI、xAI 三家模型服務上午同時發生罕見中斷，三方對外皆未說明確切成因，原文未指名受影響的具體 Claude 模型，是否與下方 09-03 多模型錯誤率事件相關亦未經證實（[Wired](https://www.wired.com/story/nobody-is-saying-why-openai-and-anthropic-had-outages-today/)，2026-09-04）
+
+#### 2026-09-03
+**Anthropic 狀態頁：多款模型錯誤率升高（同日 16:16 UTC 已解決，2026-09-07 查證）**：
+- Fable 5.1／5 與 Mythos、Opus 全系列同時錯誤率升高。官方 13:41 UTC 鎖定原因，**同日 16:16 UTC 標記已解決**（2026-09-07 查證，status.claude.com）；同時段 Reddit r/ClaudeCode 湧入中斷回報（[Anthropic Status](https://status.claude.com/incidents/461yvfrzpwtt)；[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1w69016/claude_code_server_down_for_a_long_time_now_will/)，2026-09-03）
+- 屬穩定性事件，非能力或定價變化；Sonnet 5 同日另有一起獨立事件已於 12:56 UTC 解決，完整記錄見 [[entities/sonnet-5]]
+
+#### 2026-09-02
+**多家媒體跟進報導，成本降幅說法不一（並陳不選邊）＋ 官方文件確認方案內含範圍**：
+- 官方說明中心頁面〈Claude Fable 5 on your plan〉大幅改版（22,010 字 → 22,697 字），新增「Claude Fable 5 and Claude Fable 5.1 are available on all paid plans (Pro, Max, Team, and Enterprise)」「Claude API: Access to Fable 5 and Fable 5.1 is billed at standard API rates」等段落，並移除舊版純 Fable 5 專屬內容，反映世代交接後方案內含範圍的變化；定價細節留給 [[entities/pricing]]（[Official Docs](https://support.claude.com/en/articles/15424964-claude-fable-5-on-your-plan)，2026-09-02）
+- MarkTechPost 報導 Fable 5.1／Mythos 5.1 在 Terminal-Bench-Science 得分 **52.6%**，並稱快取讀取成本降 75%（與官方定價頁 0.025 倍換算一致，見 09-01 條目）
+- **成本降幅各家說法不一，未見單一媒體逐項拆解**：the-decoder.com 稱「最多降 45%」、Pasquale Pillitteri 稱「25% 更便宜」、Yellow.com 稱快取讀取為 $0.25、MarkTechPost／VentureBeat／WinBuzzer 稱快取讀取降 75%——各數字可能對應不同計費項目（整體成本 vs 快取讀取單項），本頁不選邊，具體定價換算留給 [[entities/pricing]] 與 [[topics/model-comparison#同一份工作，換設定差多少]] 查證（Google News 綜合，2026-09-01～02）
+- Wccftech 報導 Samsung 將其晶片設計工作押注於 Claude Code（與本次發布同日報導，具體採用細節、是否具名確認未見原文佐證）
+- **TechCrunch：新版「更便宜、限制更少」，官方公告證實兩面向皆屬實**：定價面：一般工作負載成本約降 25%，快取讀取降至基礎輸入價 0.025 倍（[Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-1)，2026-09-01；查證 2026-09-20）
+  - 限制面：資安護欄誤判降 60%、生物護欄對良性請求觸發降 85%，新增可用於防禦性漏洞探勘（此前屬限制範圍），惟惡意用途（產出漏洞利用程式、滲透測試）限制仍在
+- **GitHub Issue #79337 逾 6 週未解**：07-20 首次回報的「Max 方案需額外 usage credits 才能執行 Fable 5、靜默降級至 Opus 4.8」事件持續延燒，累積留言數已增至 **76 則**、reaction 增至 **26 個**，距官方 07-20「確認為誤判並建議重啟」的結論已逾 6 週仍未見官方後續說明或關閉 issue，顯示問題可能非單次誤判；計費/配額面向見 [[entities/pricing]]（[GitHub Issues](https://github.com/anthropics/claude-code/issues/79337)，2026-09-02 02:12 UTC）
+
+#### 2026-09-01
+**Claude Fable 5.1 與 Claude Mythos 5.1 正式發布**：
+- Anthropic 官方公告，Fable 5.1 與 Mythos 5.1 為**同一模型的不同防護層級**——Fable 5.1 一般可用（GA），Mythos 5.1 僅開放信任機構存取，其防護「專為資安與生命科學工作設計」（官方原文：「Claude Fable 5.1 and Claude Mythos 5.1 are the same model, but with different levels of safeguards. Fable 5.1 is generally available, while Mythos 5.1 is available only through our trusted access programs; its safeguards are specifically designed to support work in cybersecurity and the life sciences.」）；此為 08-28 社群傳聞（見上方「歷史記錄」08-28 條目）的官方證實
+- 官方稱其為「coding 與知識工作最先進的模型」，研究能力對科學進展已展現初步貢獻潛力；新增**反萃取（anti-distillation）機制**——防範他人萃取模型權重／行為用以訓練競品
+- HN 討論達 **1,338 分**，屬近期官方公告中互動度最高之一（[Anthropic Blog](https://www.anthropic.com/claude-fable-and-mythos-5-1)，2026-09-01）
+- **System Card 同步發布**：官方公布 Fable 5.1／Mythos 5.1 完整 System Card 文件（HN 16 分）（[Anthropic Document](https://www.anthropic.com/document/claude-fable-5-1-mythos-5-1-system-card)，2026-09-01）
+- **The New Stack：隱形浮水印偵測盲區**：報導指出 Fable 5.1 的隱形浮水印機制仍存在開發者無法忽視的偵測盲區，具體技術細節未見完整摘要（Google News/The New Stack，2026-09-01）
+- **Fortune：反萃取機制解析**：深入解析 Fable 5.1／Mythos 5.1 能力與新增反萃取防護機制設計（Google News/Fortune，2026-09-01）
+- **AWS 上線**：AWS 官方部落格宣布 Claude Fable 5.1 於 AWS 上線可用（Google News/AWS，2026-09-01）
+- **Simon Willison 首日實測**：知名獨立開發者 Simon Willison（慣例以「畫一隻騎腳踏車的鵜鶘」測試新模型）記錄 Fable 5.1 首日實測心得，稱其「sets a new standard for coding, knowledge work, and long...」（原文摘要於此處截斷，完整脈絡未查證）（Blog/Simon Willison，2026-09-01）
+- **定價面**：官方定價頁同步更新，快取讀取（cache hit）與 refresh 費率由基礎輸入價的 0.1 倍降至 **0.025 倍**（原文：「Cache hits and refreshes on Claude Fable 5.1 and Claude Mythos 5.1 are priced at 0.025x the base input price」）；細節見 [[entities/pricing]]（[Official Docs](https://platform.claude.com/docs/en/about-claude/pricing)，2026-09-02）

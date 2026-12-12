@@ -3,7 +3,7 @@ page: "topics/competitor-landscape"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "ongoing"
 days_since_news: 1
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-04
-**最後更新：** 2026-12-11
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-11
 %% 拆頁評估 2026-10-31：不拆（理由：分不出群／每群太薄）。正文約 585 行，未過 600；各節所答＝摘要／對手雷達／硬答案／競品定價對照／雷達細節＝「各家競品現在站哪、誰衝擊最大」（約 200 行）；查證快照＝一次性查證（到期日 2027-02-09 整節移除）；時序＝同一題的逐日證據（約 320 行，條目按對手分散在 10 餘家，每家不到 60 行，按對手切出來是 log 不是故事）。現況群與事件流答同一題，且雷達列的衝擊度靠時序支撐；30 天內無官方事件改變分法。時序已加月份分組層（日期錨點全庫無人連入）；2026-08 時段 11 月滿 3 個月後走蒸餾。 %%
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
@@ -613,96 +613,27 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **OpenAI**：發布 Albertsons Cos. 導入 ChatGPT Enterprise 與 OpenAI API 案例，用於加速內部團隊工作與零售流程；廠商自宣客戶案例，具體規模與效益數字未見報導，不進「對手雷達」（Blog/OpenAI News）
 - **OpenAI（透過比較報導）**：TechRepublic 發表 Claude Code vs OpenAI Codex 選型比較文，主張優劣不只看跑分；具體論點與數字未見報導，僅標題可用（Google News/TechRepublic）
 
-### 2026-09
-
-#### 2026-09-30
-- **Google DeepMind**：發布 SynthID Bio 概念驗證，為 AI 生成蛋白質嵌入浮水印同時保留生物功能；非編碼／模型層競品，不進「對手雷達」表（Blog/Google DeepMind Blog）
-- **OpenAI**：官方部落格宣布與美國 SBDC 合作擴大中小企業 AI 培訓與在地支援，並發布中小企業 AI 使用報告，非產品或定價異動（Blog/OpenAI News）
-
-#### 2026-09-29
-- **OpenAI**：發布 GPT-6.1 Sol，以 Astra 五分之一標準價逼近其智能水準，快取輸入降至 $0.10/M tokens；OpenAI 列見「對手雷達」與「雷達細節」（Blog/Simon Willison）
-- **Microsoft／GitHub**：GitHub Copilot 官方 changelog 宣布 GPT-6.1 Sol 全面開放，用於 agentic coding 與終端機工作流；OpenAI 列見「對手雷達」（Blog/GitHub Copilot Changelog）
-- **Microsoft／GitHub**：GitHub 官方 changelog 宣布 [[entities/sonnet-5-5|Claude Sonnet 5.5]] 全面開放於 GitHub Copilot，供開發者日常編碼工作直接選用，屬 Claude 經競品平台擴大觸及而非競品自身能力異動，不列入「對手雷達」表（Blog/GitHub Copilot Changelog）
-- **Meta**：官方部落格推出 Forum，Facebook Groups 專用獨立 app，非 AI 產品或定價異動（Blog/Meta Newsroom）
-- **Meta**：官方部落格擴大 Instagram School Partnership Program，協助青少年掌握資訊安全，非 AI 產品或定價異動（Blog/Meta Newsroom）
-- **Meta（Muse）**：官方推出 Muse for Small Business，為既有個人 AI agent Muse 新增技能與連接器協助中小企業營運，與既有「對手雷達」列之 Muse Code／Muse Glimmer（編碼與影像生成）為不同子產品，暫不更新雷達表（Blog/Meta Newsroom）
-- **OpenAI**：官方部落格就澳洲政府網站相關事故致歉，並說明強化澳洲網路防禦的安全措施，非 AI 產品或定價異動（Blog/OpenAI News）
-- **OpenAI**：官方部落格發布前沿 AI 訓練安全案例（safety cases）初版指引，涵蓋技術防護、營運實務與異常對齊事件調查，非產品或定價異動（Blog/OpenAI News）
-
-#### 2026-09-28
-- **Meta**：官方推出 Meta Enterprise Platform，將 Muse Code 導入企業客戶服務；Meta 列見「對手雷達」與「雷達細節」（Blog/Meta Newsroom）
-- **Base44（Wix）**：官方推出新產品 Base Code，報導定位為直接對標 Claude Code 與 Cursor 的競品；同日 CDOTrends 另一篇報導稱有替代方案以約十二分之一成本達到相近效果，惟未點名具體產品，價格與能力對比均未見報導細節（Google News/calcalistech.com；Google News/CDOTrends）
-- **OpenAI**：官方部落格宣布擴大 Lenfest AI Collaborative 新聞業合作計畫，追加 500 萬美元資金與最高 500 萬美元軟體額度及工程支援，非產品或定價異動（Blog/OpenAI News）
-
-#### 2026-09-27
-- **MarkTechPost**：發表企業導入 AI coding agent 比較文，聚焦智財賠償（IP indemnity）、資料落地與 500 人規模成本差異，未指名具體工具或數字，僅標題可用
-- **OpenAI（GPT-6 Astra）**：Kingy AI 發表 GPT-6 Astra 與 Claude Opus 5.5 效能與費用比較文，2 個來源同日報導，具體數字未見（Google News/Kingy AI）
-- **OpenAI（ChatGPT Pro）**：Kingy AI 發表 ChatGPT Pro（$100）與 Claude Max（$200）訂閱方案比較文，2 個來源同日報導，具體差異未見報導細節（Google News/Kingy AI）
-
-#### 2026-09-26
-- **Meta（Muse Code）**：tech-insider.org 發表 Muse Code、Claude Code、Cursor 三方比較文，具體數字未見，僅標題可用
-- **Jev（TypeSafe AI）**：FT 報導低價新模型 Jev 意圖挑戰 OpenAI 與 Anthropic，具體定價與效能數據未見，僅標題與 HN 討論可用（Google News/Financial Times；Hacker News）
-- **OpenAI**：官方發布車隊管理新創 Proaction 導入 Codex 案例，稱月省 40–60 工程時數、銷售成長 60%；詳見「雷達細節」更新（Blog/OpenAI News）
-- **Microsoft／GitHub**：Copilot 新增 enterprise managed settings 驗證器，偵測畸形 JSON、不支援設定與無效團隊對應（Blog/GitHub Copilot Changelog）
-- **Microsoft／GitHub**：Usage metrics API 新增 pull request review 各階段耗時拆解（`pull_request_review_times`）（Blog/GitHub Copilot Changelog）
-- **Microsoft／GitHub**：Agentic autofix 導入 Copilot Memory，修復安全告警時可參考既有記憶脈絡（Blog/GitHub Copilot Changelog）
+### 2026-09（總結；09-25、09-19、09-01 三則留在下方，其餘原始條目已移出）
+- **OpenAI**：09-05 GPT-6 Astra 全面上線 Pro、Enterprise、API（原文未取得）；09-29 GPT-6.1 Sol 以 Astra 五分之一價逼近智能，快取輸入 $0.10/M；官方案例 09-13 Perplexity、09-21 V7 機構記憶、09-26 Proaction。
+- **xAI**：09-07 Grok 4.5 定價 $2/$6 per Mtok，宣稱優於 GPT-5 與 Claude（單一來源）；09-21 Grok 4.7 上線 GitHub Copilot。
+- **Meta**：09-28 Meta Enterprise Platform 將 Muse Code 導入企業客戶服務；09-15 Meta One 為消費訂閱，非編碼工具。
+- **Microsoft／GitHub**：09-29 GPT-6.1 Sol 與 Claude Sonnet 5.5 同日開放於 Copilot；09-23 code review 全面 GA、Copilot app 本地沙箱與 OpenTelemetry；09-17 預算增加請求 GA、用量指標 API；09-15 auto model selection 三檔。
+- **Google**：09-16 Gemini 3.8 Live；09-12 HN 單一討論串稱 Gemini 2.5 Pro／Flash 十月停用，長文件利基無替代（19 分，無官方佐證）。
+- **中國與新進者**：09-23 Gizmodo 報中國當局調查 DeepSeek、Moonshot，起因是 Anthropic 指控其請求轉發給 Claude（推論）；09-18 中國頭部模型營收僅 OpenAI 與 Anthropic 合計的 10%；09-26 FT 報低價新模型 Jev，數據未見。
+- **編碼工具與募資**：09-28 Base44（Wix）推出 Base Code 對標 Claude Code；09-08 Cognition 完成 $20 億 Series E，估值 $480 億，年化營收近 $9 億（09-26 查證）；09-04 Cursor 斷供傳聞（Reddit 單一來源）。
+- **比較文（多僅標題）**：09-27 Kingy AI 的 GPT-6 Astra 對 Opus 5.5、ChatGPT Pro 對 Claude Max；09-26 Muse Code、Claude Code、Cursor 三方比較。
+- 原始條目見 [[topics/competitor-landscape-archive#2026-09]]
 
 #### 2026-09-25
 - **Microsoft／GitHub**：CNBC／GeekWire 報導 Microsoft 推出 all-in-one Copilot app，整合旗下商用 AI 功能，劍指 Anthropic 與 OpenAI，盼加速企業採用；詳見「對手雷達」與「雷達細節」更新（Google News/CNBC；Google News/GeekWire）
 - **Microsoft／GitHub**：GitHub 官方 changelog 宣布 Copilot Business／Enterprise 帳號推出全域預設開啟政策，涵蓋已 GA 功能與支援的用戶端能力；詳見「對手雷達」與「雷達細節」更新（Blog/GitHub Copilot Changelog）
 - **Google（Gemini）**：DeepMind 官方部落格發布 Gemini 3.8 Live 的 Live Avatar 即時視覺化身功能，鎖定企業客服與互動導覽情境；見「對手雷達」（Blog/Google DeepMind Blog）
 
-#### 2026-09-23
-- **Microsoft／GitHub**：Copilot code review 新增個人化設定選項、擴大適用方案並提供企業層級預設，全面 GA；詳見「對手雷達」與「雷達細節」更新（Blog/GitHub Copilot Changelog）
-- **Google DeepMind**：官方部落格說明 Private AI Compute 架構如何在裝置端隱私標準下提供跨裝置持久記憶，屬技術說明非新產品發布，未併入「對手雷達」表（Blog/Google DeepMind Blog）
-- **Microsoft／GitHub**：Copilot app 新增本地沙箱，限制未預期指令對檔案／網路／憑證的存取；詳見「對手雷達」與「雷達細節」更新（Blog/GitHub Copilot Changelog）
-- **Microsoft／GitHub**：Copilot app 新增 OpenTelemetry 設定，透過企業管理設定開放；詳見「對手雷達」與「雷達細節」更新（Blog/GitHub Copilot Changelog）
-- **Microsoft／GitHub**：Copilot for JetBrains 1.18.0 新增 AI 工具核准、agent 對話更多控制、組織層級共享技能與指令；詳見「對手雷達」與「雷達細節」更新（Blog/GitHub Copilot Changelog）
-- **DeepSeek／Moonshot AI**：Gizmodo 報導中國當局調查兩家公司，起因是 Anthropic 先前指控其將部分請求轉發給 Claude 處理——若屬實顯示部分中國模型的實測能力可能部分借道 Claude，衝擊本頁既有「低價可用替代」判讀的可信度（推論，安全政策面詳見 [[topics/ai-agent-safety]]）（Google News/Gizmodo）
-
-#### 2026-09-21
-- **OpenAI**：官方部落格發布 V7，讓 AI agent 具備「機構記憶」，把公司檔案轉為 agent context；GPT-6 Astra 於其最難圖查詢測試達 89% 準確率；OpenAI 列見「對手雷達」與「雷達細節」（Blog/OpenAI News）
-- **xAI（透過 GitHub Copilot）**：Grok 4.7（基於 4.6，主打 agentic coding／複雜工作流）於 GitHub Copilot 上線；見「對手雷達」（Blog/GitHub Copilot Changelog）
-
 #### 2026-09-19
 - **Microsoft／GitHub**：Copilot code review 改版——版本演進呈現更清楚、自動解決建議更聰明、accept 時產生 commit 訊息；詳見「對手雷達」與「雷達細節」更新（Blog/GitHub Copilot Changelog）
 - **Microsoft／GitHub**：官方公告 10/19 起停用部分 Copilot 模型，涵蓋 Chat、inline edits、ask／agent 模式與程式碼補全；詳見「雷達細節」（Blog/GitHub Copilot Changelog）
 - **Microsoft／GitHub**：09-14 週報彙整——新增模型選擇選項、code review 更新、App 內 Sentry 整合，另有 agent 新功能（Blog/GitHub Copilot Changelog）
 - **OpenAI**：官方發布《澳洲青少年安全藍圖》（Australian Youth Safety Blueprint），六大支柱路線圖，聚焦青少年 AI 使用安全，非產品或定價異動（Blog/OpenAI News）
-
-#### 2026-09-18
-- **中國頭部模型（整體）**：報告稱其營收合計僅為 OpenAI 與 Anthropic 合計營收的 10%（南華早報引述報告）
-
-#### 2026-09-17
-- **Microsoft／GitHub**：Copilot 新增功能採用儀表板（Impact Dashboard）與 agentic CLI 用量指標 API（涵蓋 skills、custom agents、MCP、slash commands、plugins）；詳見「對手雷達」列與「雷達細節」更新（Blog/GitHub Copilot Changelog）
-- **Microsoft／GitHub**：Copilot 預算增加請求正式開放（GA），額度用盡後可申請提高預算而非被完全鎖住；見「對手雷達」（Blog/GitHub Copilot Changelog）
-- **OpenAI**：官方部落格發布「模型不對齊回報框架」，含 6 份異常模型行為報告，非產品或定價異動（Blog/OpenAI News）
-
-#### 2026-09-16
-- **Google（Gemini）**：DeepMind 官方部落格發布 Gemini 3.8 Live 與 3.8 Live Extended Thinking，主打語音 agent、對話智慧與近即時多步推理；見「對手雷達」（Blog/Google DeepMind Blog）
-
-#### 2026-09-15
-- **Microsoft／GitHub**：Copilot auto model selection 新增效率／平衡／智慧三檔，讓使用者自訂成本與品質取捨；見「對手雷達」（Blog/GitHub Copilot Changelog）
-- **Meta（Meta One）**：官方發布新訂閱服務 Meta One，整合更多功能與 AI 能力，定位為一般消費訂閱而非編碼工具，與 Muse Code 為不同產品線（Blog/Meta Newsroom）
-
-#### 2026-09-13
-- **OpenAI（透過 Perplexity 案例）**：Perplexity 用 GPT-6 Astra 自主寫通訊、改軟體、監控正式環境，人工複查頻率大減；OpenAI 列見「對手雷達」與「雷達細節」（Blog/OpenAI News）
-
-#### 2026-09-12
-- **Google（Gemini）**：HN 討論稱 Gemini 2.5 Pro／Flash 十月停用、尚無 GA 版 Pro 級後繼；長文件利基（千頁僅需 30 萬 tokens）Anthropic／OpenAI 均無同等方案，代價逾 10 倍 → 需要此利基的工程師暫無替代可轉。僅單一 HN 討論串（19 分），無官方公告佐證（Hacker News）
-
-#### 2026-09-08
-- **Cognition**（Devin 開發商）：The Tech Buzz 報導完成新一輪募資，估值達 480 億美元（Topic Watch）。**2026-09-26 查證**：09-08 完成 20 億美元 Series E，a16z、Accel 等領投；年化營收近 9 億美元（[TechCrunch](https://techcrunch.com/2026/09/08/cognition-hits-48b-valuation-signaling-investors-believe-ai-coding-is-far-from-a-winner-take-all-market/)）
-- **Logitech**：推出可自訂快捷鍵的 MX Keypad，鎖定開發者作為多應用 AI 控制中心，廠商自宣性質，無 Claude 對比（Topic Watch）
-
-#### 2026-09-07
-- **xAI（Grok 4.5）**：官方定價 $2/$6 per Mtok，宣稱優於 GPT-5 與 Claude；相關列見「對手雷達」與「競品定價對照」（Google News/shattered.io）
-
-#### 2026-09-05
-- **OpenAI**：Google News/Pasquale Pillitteri 報導稱 GPT-6 Astra 全面上線 Pro、Enterprise、API，副標提及「Anthropic 重置 Claude 用量限制」，原文全文未能取得（Google News/Pasquale Pillitteri）
-
-#### 2026-09-04
-- **Cursor**：斷供傳聞理由指向控制權變更（Reddit/r/artificial · 週熱門）
 
 #### 2026-09-01
 - **Meta**：另一篇報導聚焦其「20x」折扣層對比 Claude Code 加購方案（Google News/The New Stack；Google News/Intelligent Living）
@@ -746,14 +677,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 原始條目見 [[topics/competitor-landscape-archive#2026-08]]
 
-
 #### 2026-08-13（懸置：xAI／Grok）
 - ❓ **待查證**（標 2026-08-13｜查 Grok、SpaceX｜複 2026-12-14｜訊 2026-09-21）｜**xAI/Grok 新版發布，加壓 Anthropic 與 OpenAI**：Barron's 僅標題可用，能力提升內容仍未見（Google News/Barron's）
   - 09-21 日報：Grok 4.7 已上線 GitHub Copilot（GitHub changelog），主打 agentic coding——新版確有發布；媒體稱（Decrypt 等，2026-11-14 查）定價 $2／$6 per Mtok、context 50 萬 token，能力數字為 xAI 自報，xAI 官方頁 2026-11-14 連不上，未查證
 - 後續（依 09-07 日報）：版本號為 **Grok 4.5**，shattered.io 稱定價每百萬 token 輸入 2 美元／輸出 6 美元、優於 GPT-5 與 Claude；該說法僅見媒體標題，xAI 官方頁面未查
 - **訊 2026-09-07**：Grok 4.5 官方定價 $2/$6 per Mtok，宣稱優於 GPT-5 與 Claude（shattered.io，單一來源），為此前訊號補上版本號與定價，相關列見「競品定價對照」與「對手雷達」。
 - **訊 2026-09-21**：Grok 4.7（基於 4.6，主打 agentic coding／複雜工作流）於 GitHub Copilot 上線，官方一手來源（GitHub Copilot Changelog），惟未提供 benchmark 或定價，未直接證實 Barron's 稱「加壓 Anthropic 與 OpenAI」的具體效果，相關列見「對手雷達」。
-
 
 ---
 
