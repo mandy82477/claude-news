@@ -424,18 +424,8 @@
   "preview": "Claude Code 實驗功能追蹤：2.1.346 的旗標清單原始資料連續第二版異常（多筆名稱黏連、且黏連片段含表內已存在的舊旗標名如 MCP_SERVE_TOOL_OUTPUT、MCP_SERVE_TUNNEL_BINARY_FRAMES），本輪仍不列入追蹤表。上一筆可信動態仍是 2026-12-06：2.1.33",
   "sedimentedToday": [
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-code-releases",
       "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
       "pageType": "entity"
     },
     {
@@ -514,26 +504,6 @@
       "pageType": "topic"
     },
     {
-      "id": "community-integrations",
-      "name": "社群做法：MCP、plugin 與外部工具整合",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-patterns",
-      "name": "Claude Code 社群工作流模式",
-      "pageType": "topic"
-    },
-    {
-      "id": "competitor-landscape",
-      "name": "AI 編碼工具競品動態",
-      "pageType": "topic"
-    },
-    {
       "id": "market-signals-customers",
       "name": "定價、通路與客戶這則怎麼判",
       "pageType": "topic"
@@ -556,11 +526,6 @@
     {
       "id": "rsi-warnings-reactions",
       "name": "AI 自我改進的示警與各方反應",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

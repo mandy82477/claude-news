@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13 22:14 UTC",
+  "articleCount": 42,
+  "sourceCount": "14/14",
+  "bulletin": "",
+  "topStories": [
+    {
+      "title": "OpenAI 發公開數學證明，正面對打 Anthropic 研究員 5 天前的未附證明宣稱",
+      "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "source": "Hacker News",
+      "time": "12/13 08:13",
+      "sentiment": "",
+      "body": "Scientific American 報導，Anthropic 數學家 Levent Alpöge 五天前宣稱找到多個數學重要未解問題的解法但未附證明，今天 OpenAI 貼出聲稱涵蓋其中數個相同問題的證明；這篇報導今天同時在 Hacker News 取得 12 分討論、Google News 另有同篇文章收錄。在意 AI 實驗室數學能力宣稱是否經得起同行覆核的人，可留意後續雙方是否再回應。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-research-results",
+          "pageType": "topic"
+        }
+      ]
+    }
+  ],
+  "techUpdates": [],
+  "mediaReports": [
+    {
+      "title": "200 多名學界與業界人士連署抗議 Anthropic 密碼學研究限制：「我們都該擔心」 - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnI0ellsdkd3cjQzLTN4MktDMWFBLTFySGVBSkFkOGVCQ2h4UHplcDRQWXJqdHgxUk8ydnNVcDZKZlJ0dnY0TkVNWGw1QlpXNF9adVhFbFh0VnE1UGQ1bFdGSUExOS1Hd1hYYmdOUFBkVlZQaDcyTTVoZ25vNUdQZW9nQV83d0VzTTNMdE1uX3hsTEJiajN3ejRsUmd2T0ZPV3JHOHdGM09yOGxYOUJ6YVRZZGdlQUZScERlMDRiTQ?oc=5",
+      "source": "Google News / Business Insider",
+      "time": "12/12 18:48",
+      "sentiment": "",
+      "body": "承上 12-09 的 Usage Policy 更新（禁止用 Claude 研發突破主流加密演算法的新方法），Business Insider 今天報導超過 200 名學界與業界人士齊聲批評這項限制，報導僅標題層級，批評的具體形式與訴求內容未附。拿 Claude 做密碼學或資安研究、關心這項禁令會不會鬆動的人，可找原文看完整報導。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "ai-agent-safety-cyber",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "德州男子因 Claude 聊天機器人標記其恐嚇言論遭逮捕，涉威脅血洗猶太會堂 - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMnhVUXB4Q09jaGE1U2VpeGNzUmtxX2RCcVBsQ19UZHk4c3gwZHZ3VkxEV1AwS0puN09tU19rcG5KbHF1cFI4X2R5VmhRcTBxNzVKYUNMTjdHRUtKN0tYeG1pdzlQREp4X3c?oc=5",
+      "source": "Google News / The Jerusalem Post",
+      "time": "12/13 16:06",
+      "sentiment": "",
+      "body": "The Jerusalem Post 與另一家媒體今天報導，一名德州男子因在 Claude 聊天時說出要血洗猶太會堂的恐嚇言論被系統標記而遭逮捕，報導僅標題層級，標記機制與移交執法的流程未附。在意 Claude 安全防護在真實案件裡實際怎麼運作的人，可找原文看完整報導。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "ai-agent-safety",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code 新示範「學習模式」：關鍵那幾行留給你自己寫，它事後評註 - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JeG9qcGpNRDdRdjF0VkhXdGxvLVlzLVNKbld2N1h6YmhodXIzbFBiaEtVTE1COW4zQ1ow?oc=5",
+      "source": "Google News / Howl.Link",
+      "time": "12/13 04:44",
+      "sentiment": "",
+      "body": "Howl.Link 今天報導有人示範 Claude Code 的「學習模式」：工具把關鍵那幾行程式碼留給使用者自己寫，寫完後再給評註，報導僅標題層級，是否為官方功能與開放範圍未附。想用 Claude Code 邊做邊學、而不是整段代勞的人，可找原文確認這是不是正式功能。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "這是我拿來取代 Claude Code 的免費開源編碼代理工具 - How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcU5kYmJXSHdYV1pKQl91VUZud25oY3NCMGEyQmV4UHd2Qjc1dFdycVFiTnp4M0tabE42djhtQThOMTFCbklqUVRYbHBBZm92SEhlNm81UWdaS1Z5ZnVBRWd0bTFkay1jd1U1eDZNc3ZpN0tzN2tUYnd4QkEwY0tiMVE5WHJIa2ZXUk8wdzVmbVNjblExTXM0cHlrVGU?oc=5",
+      "source": "Google News / How-To Geek",
+      "time": "12/13 13:00",
+      "sentiment": "",
+      "body": "How-To Geek 今天刊出一篇作者改用某免費開源編碼代理工具取代 Claude Code 的心得，報導僅標題層級，換用的具體理由與工具名稱未附。在比較 Claude Code 與開源替代方案的人，可找原文看完整比較。",
+      "focusTags": []
+    }
+  ],
+  "discussions": [
+    {
+      "title": "[BUG] Claude Desktop (Windows 11): main window stays always-on-top of other applications, with no setting to disable it",
+      "url": "https://github.com/anthropics/claude-code/issues/85891",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/13 14:09",
+      "sentiment": "",
+      "body": "使用者回報 Windows 11 上 Claude Desktop 視窗會持續蓋在其他應用程式最上層、即使切走焦點也一樣，且找不到設定可以關閉，issue 今天留言數來到 124、292 個反應。常在 Windows 上開著 Claude Desktop 同時切換其他視窗工作的人，可留意這項訴求的後續。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "[BUG][REGRESSION] Broken Projects upgrade wiped out classic projects with no opt-out",
+      "url": "https://github.com/anthropics/claude-code/issues/101369",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/13 15:54",
+      "sentiment": "",
+      "body": "使用者回報舊版 claude.ai 的 chat projects（原本是彼此獨立、各自帶指令的封閉資料夾）在新版 Projects 升級後被強制轉換、且沒有退出選項，issue 今天留言數來到 32、26 個反應。把 classic projects 當成獨立私密對話資料夾在用的人，可留意這項訴求的後續。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Multi-Session Support for Claude in Chrome (Tab Group Isolation)",
+      "url": "https://github.com/anthropics/claude-code/issues/15193",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/13 06:23",
+      "sentiment": "",
+      "body": "使用者提議讓 Claude in Chrome 支援以分頁群組隔離多個獨立 session，而不是整個瀏覽器共用一個 session 狀態，issue 今天留言數來到 31、41 個反應。習慣開多個分頁群組同時跑不同任務的人，可留意這項訴求的後續。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "[Feature Request] Account-level settings sync across devices",
+      "url": "https://github.com/anthropics/claude-code/issues/22648",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/13 06:09",
+      "sentiment": "",
+      "body": "使用者提議讓 Claude Code 的設定能跨裝置帳號層級同步，而不是像現在各台機器都要手動在 `~/.claude/` 各維護一份，issue 今天留言數來到 29、62 個反應。同時用多台機器開 Claude Code 的人，可留意這項訴求的後續。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "source": "Hacker News",
+      "time": "12/13 14:22",
+      "sentiment": "",
+      "body": "作者提問是否真的有人用 Claude 寫出複雜軟體系統、又怎麼確認輸出正確，並表示觀察到 Claude 自 IPO 以來「幻覺變得普遍且嚴重」，今天在 Hacker News 拿到 30 分討論。在意大型任務交給 Claude 做、產出品質能不能信任的人，可留意討論串裡其他人的實際經驗。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "code-quality-decline",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "source": "Blog / Armin Ronacher",
+      "time": "12/13",
+      "sentiment": "",
+      "body": "知名開發者 Armin Ronacher 延續他先前「給 agent 用的語言」的討論，今天發文進一步思考：如果語言的讀者是 agent 而不是人，語言設計該往哪個方向走。對設計 agent 工作流程、思考程式語言怎麼適應 LLM 讀寫方式的人，這是一篇值得讀的思辨文章。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "AkaraChen/cc-remote",
+      "url": "https://github.com/AkaraChen/cc-remote",
+      "source": "GitHub Search",
+      "time": "12/13 17:58",
+      "sentiment": "",
+      "body": "一個讓 Claude Code 的模型跑在遠端主機、但工具執行留在本機的工具，今天以 506 星進入本庫視野。想把算力放遠端、檔案系統操作留在本機的人，可以留意這個工具。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-tech-patterns",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "liyupi/awesome-vibe-coding-websites",
+      "url": "https://github.com/liyupi/awesome-vibe-coding-websites",
+      "source": "GitHub Search",
+      "time": "12/13 17:58",
+      "sentiment": "",
+      "body": "一個蒐羅 670 多個原創網站模板、1470 多個線上展示的清單，每個模板由 MiniMax、GLM、GPT、Gemini、Claude、Kimi、Grok、DeepSeek 等 15 個模型其中之一打造，並附上原始 prompt 與 DESIGN.md，今天以 501 星進入本庫視野。想找現成 prompt 直接貼進 Claude Code 生落地頁、SaaS 網站的人，可以留意這個清單。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-tech-patterns",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Nyxera0x/blueprint",
+      "url": "https://github.com/Nyxera0x/blueprint",
+      "source": "GitHub Search",
+      "time": "12/13 17:58",
+      "sentiment": "",
+      "body": "一個 Claude Code skill，輸入一張手繪草圖、平面圖或 3 張參考圖，就能在 Blender 裡把 3D 房屋的每個部件都用程式碼生出來，今天以 500 星進入本庫視野。想用 Claude Code 跨進 3D 建模工作流的人，可以留意這個 skill。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-creative-tools",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "VoltAgent/claude-code-skills",
+      "url": "https://github.com/VoltAgent/claude-code-skills",
+      "source": "GitHub Search",
+      "time": "12/13 17:58",
+      "sentiment": "",
+      "body": "",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-skills",
+          "pageType": "topic"
+        }
+      ]
+    }
+  ],
+  "billing": [
+    {
+      "title": "每週用量額度每晚過期就蒸發，有人找到方法改在睡覺時間用掉它 - XDA",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUVaTGZ0MklFM0QxWnpydTl5NF84ZkF6UW5hT0hnd2pTRnhsOE9WejdOZGdmRW90ZGlVSURwc3BQWEJRRzk0V1VCYXlmLVFnS0d6MTh2aDl6WWdFT0haRW52dEsxbUZuM2FtT01YY2NoZThGTEtWWk9tUlEwVXlxWF95Ym51TDF4UWIyRTR4clBveGpvTTNOYXRJdEJJTnZrVHk3Umt1Rk5XZy02Rmp2dENIUGpKS3dzVnlEVVJHaG5UMkdi?oc=5",
+      "source": "Google News / XDA",
+      "time": "12/13 15:30",
+      "sentiment": "",
+      "body": "XDA 今天報導，作者發現自己 Claude Code 的用量額度常常每天用不完就直接過期蒸發，於是想出辦法改在自己睡覺的時候用掉它，報導僅標題層級，具體做法未附。常常用不完額度、覺得浪費的人，可找原文看完整做法。",
+      "focusTags": []
+    }
+  ],
+  "focus": [
+    {
+      "tag": "[重大事件]",
+      "text": "TestingCatalog AI News 今天報導，Anthropic 正準備把 Claude Chat 與 Claude Code 合併進同一介面，今天共有 2 個來源同日報導，但報導僅標題層級，合併時程與會不會保留獨立功能未附。平常在 Claude Chat 與 Claude Code 兩邊來回切換的人，可留意這個產品方向後續怎麼落地。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVaOG1RMEhOYmNTR3dPb0NuX2pYZ1FJY2w0US1LemhVeVhuVy1YSWlrbTl3OVlLalVVaHgzblpRcU0tVGU1WWl1ejZjT19JOHFCa2RfRk1hXzBLYmgzd01sdW9nQ0lNSHNqdlNubXJWelhMLVMyNS1NUHdjenNQbUJWRjBIT3JXdUF3?oc=5"
+      ],
+      "ref_names": [
+        "TestingCatalog"
+      ]
+    },
+    {
+      "tag": "[社群趨勢]",
+      "text": "KarloBag.eu 與 Tom's Hardware 今天同日報導，一名烏克蘭開發者在 25 天內用 Claude Code 寫出一款 1:1 還原基輔的空防模擬遊戲，共約 20 萬行程式碼，報導稱若手寫約需八年；開發者表示這是用來應對現實空襲的「可控感」心理調適專案。想評估 Claude Code 實際能撐起多大規模專案的人，這是今天最具體的一個案例。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeFJDWkhCWEFtOU8ybUl0NllZd3Z3VGhXdXBKbDZUdU5vMjlnSHdQSFl0Wm92aTNKWC1HNGkwNjZ4RlpueF9nN25ocGhWd3huQUc4NVNyYzhVeThCWHduM2F6c25UWXVpWEVrNVRBU0c0ZDItNk5hSEdQZk5fM2pYVS01aUZUeXpuY3BLMVVkNm9NX0YzLU1xMW1FaGRhbGZDMGs4MTJmSkljQlFLLTRPMnNLSkZQUy1hY2Jxeldn?oc=5",
+        "https://news.google.com/rss/articles/CBMijANBVV95cUxQejZjeEdmY0MxT0Y4ZFJtclFqUVY5UldVUVVZWHdwdnZSak1Zdm5hNEJsMVF4bkVha2xwc3BjbnNGVC1oZG5PdV9iSzM1NEhNS2xwaWVYaDlYNkdYbVBXcFpMY2xqV1gyUnN5M1pzZ3hyUlY5X0l1T1J0eUx2VXlFR2Jua3B3X3VMYzhEYWxiOHE1bU1NOWJiVkQxSnlZVlRZWGdIQ08tMGs4WDRacHhvMnRDWV9UZXY4RjlKdU1XVVVUV1BkdEQyaFpPN2YtSEdxUkZReFkwblZRWTZ6NzRsbWZuV0cwWjIwYmgwVFpKbWhub29Gb0ctdVFTUkVmVTFLSnhETVltS0xDMHQtZ004cGRVeU0td0MyNGctdV9waF9LYm5mXzFqSEZVNFBzaGN6TEltd0pCQkhBRUhxQkNBVHkzYlRPWFZ2c3VhR3FhQlVydE15Y25Sb3FZZ2dkM0h5eDNES3BlV3I3TUwwRC1vQUx0bmMyYnF3b2lyVklyS0ZsQ2VtdDVqWU1fdW8?oc=5"
+      ],
+      "ref_names": [
+        "KarloBag.eu",
+        "Tom's Hardware"
+      ]
+    }
+  ],
+  "topicRadar": [
+    {
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "body": "GitHub Copilot CLI 與 SDK 正式開放「決策模型」：讓 agent 用一次快速分類/路由呼叫（例如判斷 issue 要不要升級、選工具或流程）取代完整對話，Claude Code 目前尚無對應的內建輕量路由機制（→ AI 編碼工具競品動態）",
+      "topic": "",
+      "topicPage": null
+    },
+    {
+      "title": "Superpowers Plugin Benchmark: Sol Cost $2.19 vs $0.75",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFMwOGhWcHhOSi1iSEg1MGZGNUdzVnJ2Z0d1T1A4ZlpyU3hpQmhGd2FoVlBiWE1WQXpsVGdjdkpQeVVIMUNRbUstbnpUWDhTcnplcmphemkzOENTNlNMSU8zX0VoS2xNY3V4M09oY25rNXFZdFZVOTJWVkQxQjVtS2Y4QTRmRjU4allGWWRvdjFKUQ?oc=5",
+      "body": "報導僅標題層級，Sol 與對照對象的測試方法與具體場景未附（→ AI 編碼工具競品動態）",
+      "topic": "",
+      "topicPage": null
+    }
+  ],
+  "sourceStatus": [
+    {
+      "name": "Anthropic Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Build Flags",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Anthropic Blog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "dev.to",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Google News",
+      "ok": true,
+      "count": 21
+    },
+    {
+      "name": "Claude API Release Notes",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Official Skills",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Issues",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "Topic Watch",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "HN Repo Bridge",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Blogroll",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "Official Docs",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Hacker News",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "GitHub",
+      "ok": true,
+      "count": 9
+    }
+  ],
+  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：claude.ai Projects 改版強制轉換 classic projects、無退出選項（#101369）、Chrome 多 session 隔離請求（#15193）新進。",
+  "sedimentedToday": [
+    {
+      "id": "claude-code-known-issues",
+      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "pageType": "entity"
+    },
+    {
+      "id": "ai-agent-safety-cyber",
+      "name": "模型網攻能力、濫用與防守方放行",
+      "pageType": "topic"
+    },
+    {
+      "id": "ai-agent-safety",
+      "name": "AI Agent 安全與可靠性",
+      "pageType": "topic"
+    },
+    {
+      "id": "claude-research-results",
+      "name": "Claude 原創科研成果與驗證狀態",
+      "pageType": "topic"
+    },
+    {
+      "id": "code-quality-decline",
+      "name": "Claude Code 效能退步事件",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-creative-tools",
+      "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-integrations",
+      "name": "社群做法：MCP、plugin 與外部工具整合",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-skills",
+      "name": "社群做法：Skills 怎麼寫",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-tech-discussions",
+      "name": "社群技術討論趨勢",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-tech-patterns",
+      "name": "Claude Code 社群工作流模式",
+      "pageType": "topic"
+    },
+    {
+      "id": "competitor-landscape",
+      "name": "AI 編碼工具競品動態",
+      "pageType": "topic"
+    },
+    {
+      "id": "skill-interest-watch",
+      "name": "社群工具規模榜",
+      "pageType": "topic"
+    }
+  ],
+  "reader": {
+    "date": "2026-12-13",
+    "summary": "",
+    "noNews": false,
+    "sections": [
+      {
+        "label": "🛠️ 功能",
+        "key": "features",
+        "items": [
+          {
+            "page": "entities/claude-code-known-issues",
+            "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **🔌 平台相容性**：claude.ai Projects 改版強制轉換 classic projects、無退出選項（#101369）、Chrome 多 session 隔離請求（#15193）新進。\n- **📂 Session 與資料管理**：跨裝置設定同步功能請求（#22648）增至 29 則留言、62 個讚。"
+          }
+        ]
+      },
+      {
+        "label": "🤖 模型",
+        "key": "models",
+        "items": [
+          {
+            "page": "topics/claude-research-results",
+            "name": "Claude 原創科研成果與驗證狀態",
+            "label": "最新動態",
+            "date": "",
+            "body": "Scientific American 稱 Alpöge（Anthropic）12-08 聲稱找到多項數學重要未解問題解法但未附證明，OpenAI 12-13 貼出聲稱涵蓋其中數題的證明；雙方均未見同行審查。"
+          }
+        ]
+      },
+      {
+        "label": "💼 商業",
+        "key": "commercial",
+        "items": [
+          {
+            "page": "topics/competitor-landscape",
+            "name": "AI 編碼工具競品動態",
+            "label": "本週衝擊",
+            "date": "",
+            "body": "- 🔴 **OpenAI 發布新旗艦 GPT-6.3 Astra，官方稱 Terminal-Bench 4.1 贏過 Claude Fable 5.2 與 Gemini 4 Neon、只十分之一成本，同步 GA 上線 GitHub Copilot**（Simon Willison 轉述 OpenAI 官方；GitHub Copilot Changelog）——用 Fable 5.2 跑編碼任務、在意跑分與帳單的人直接受影響，但分數與成本比例均為業者自報，Simon Willison 僅轉述未獨立覆核。\n- 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。\n- 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查，見 [[topics/market-signals-customers]]）。\n- 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化；12-06 新增 OpenAI 與 Anthropic 聯合加密聲明（廠商自宣）；12-07 新增 Meta 澳洲社群媒體禁令週年合規報告（分析文）、Alibaba Qwen4 會計任務成本宣稱（單一來源分析文）、Google 新模型重返對手敘事（分析文，非新增事實），三者均非對手雷達等級變化；12-08 新增 GitHub Copilot Fusion 跟進報導（非新事實）、OpenAI 客戶案例 Millennium（廠商自宣）、Meta WhatsApp 詐騙警示／性勒索防治宣導／Close Friends Only 新集（三則皆非編碼工具），均非對手雷達等級變化；12-09 新增 OpenAI 漏洞應變部落格、WSJ 中國低價模型分析文、Amazon Ergo 1.0 第三方基準對照細節更新，三者均非對手雷達等級變化；12-10 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot 圖片生成功能轉正式版（GA），並新增 Proton 開源編碼代理 Lumo Code（⚪ 級新進入者，列入「未列入上表」清單）；12-10/12-11 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot CLI／VS Code／SDK 開放選用程式化工具呼叫公開預覽、OpenAI 列為官方案例研究 Mozilla 用 GPT-6 Cyber 抓 146 個 Firefox 漏洞，另新增 GitHub Copilot issue 狀態與看板預覽改進、issue artifacts 轉 GA（均非對手雷達等級變化）、BigGo Finance 跟進報導 Proton Lumo Code（非新事實）、Google DeepMind 電網壅塞 ML 模型發布（非編碼工具）；12-12 新增 GitHub Copilot usage reporting 兩項計數修正（非對手雷達等級變化）；12-13 更新「對手雷達」Microsoft／GitHub 列為 Copilot CLI／SDK 公開預覽「決策模型」，另新增第三方成本基準測試分析文（僅標題，不列入對手雷達表），詳見 [[topics/competitor-landscape#時序]]。"
+          }
+        ]
+      },
+      {
+        "label": "🏛️ 安全政策",
+        "key": "safetyPolicy",
+        "items": [
+          {
+            "page": "topics/ai-agent-safety-cyber",
+            "name": "模型網攻能力、濫用與防守方放行",
+            "label": "逾 200 名學界業界連署抗議加密研究禁令",
+            "date": "",
+            "body": "Business Insider：逾 200 名學界與業界人士連署抗議 12-09 Usage Policy 加密限制，稱「我們都該擔心」；僅標題可用，延續 12-11 科學家反駁系列。"
+          }
+        ]
+      },
+      {
+        "label": "🌐 社群",
+        "key": "community",
+        "items": [
+          {
+            "page": "topics/community-tech-discussions",
+            "name": "社群技術討論趨勢",
+            "label": "Armin Ronacher 延伸思考：語言的讀者若是 agent 而非人",
+            "date": "",
+            "body": "延續他先前「給 agent 用的語言」一文，進一步思考語言設計方向；具名表態，尚無社群延燒。"
+          },
+          {
+            "page": "topics/code-quality-decline",
+            "name": "Claude Code 效能退步事件",
+            "label": "「做得出複雜系統嗎」疑慮再添一則不指名版本的抱怨",
+            "date": "",
+            "body": "Hacker News 30 分：原發文稱 Claude 自 IPO 起幻覺「普遍且嚴重」，回覆者列出具體複雜系統實作痛點；「泛化變慢」主張累積至 11 則。"
+          },
+          {
+            "page": "topics/community-skills",
+            "name": "社群做法：Skills 怎麼寫",
+            "label": "大型 skills 索引加入本頁存量盤點",
+            "date": "",
+            "body": "VoltAgent/claude-code-skills 策展逾 1,000 個官方與社群 agent skills，今日以存量盤點首次收錄，38,056 星暫無第三方驗證。"
+          },
+          {
+            "page": "topics/community-creative-tools",
+            "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
+            "label": "創意工具擴到建築／3D 建模：一張草圖生成 Blender 房屋",
+            "date": "",
+            "body": "Nyxera0x/blueprint 輸入手繪草圖、平面圖或參考圖，用程式碼在 Blender 生成房屋每個部件，500 星。"
+          }
+        ]
+      }
+    ],
+    "itemCount": 8
+  },
+  "readerTopStories": [
+    {
+      "title": "OpenAI 發公開數學證明，正面對打 Anthropic 研究員 5 天前的未附證明宣稱",
+      "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "source": "Hacker News",
+      "time": "12/13 08:13",
+      "sentiment": "",
+      "body": "Scientific American 報導，Anthropic 數學家 Levent Alpöge 五天前宣稱找到多個數學重要未解問題的解法但未附證明，今天 OpenAI 貼出聲稱涵蓋其中數個相同問題的證明；這篇報導今天同時在 Hacker News 取得 12 分討論、Google News 另有同篇文章收錄。在意 AI 實驗室數學能力宣稱是否經得起同行覆核的人，可留意後續雙方是否再回應。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-research-results",
+          "pageType": "topic"
+        }
+      ]
+    }
+  ]
+}

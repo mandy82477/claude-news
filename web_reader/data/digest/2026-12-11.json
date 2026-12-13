@@ -483,11 +483,6 @@
       "pageType": "entity"
     },
     {
-      "id": "ai-agent-safety-cyber",
-      "name": "模型網攻能力、濫用與防守方放行",
-      "pageType": "topic"
-    },
-    {
       "id": "anthropic-product-matrix",
       "name": "Anthropic 產品 × 功能對照表",
       "pageType": "topic"
@@ -495,11 +490,6 @@
     {
       "id": "coding-workflow-guide",
       "name": "程式開發實戰手冊",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-creative-tools",
-      "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
       "pageType": "topic"
     },
     {
