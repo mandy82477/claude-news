@@ -53,5 +53,24 @@ class FreshnessHierarchy(unittest.TestCase):
                             [("entities/hub", "2026-10-12", "https://x/parent-own")], "2026-10-12")
         self.assertEqual(rc, 1); self.assertIn("entities/kid", out)
 
+    def _sibling(self, url_on_new, last_news):
+        return self._run({"topics/hub": _page("母", "2026-10-07"),
+                          "topics/old": _page("原", "2026-10-11", "topics/hub"),
+                          "topics/new": _page("新", last_news, "topics/hub", f"[n]({url_on_new})")},
+                         [("topics/hub", "2026-10-07", "https://x/h"), ("topics/old", "2026-10-09", "https://x/moved"),
+                          ("topics/old", "2026-10-11", "https://x/stay")], "2026-10-12")
+
+    def test_6_從姊妹頁平行切出的新頁不紅(self):
+        rc, out = self._sibling("https://x/moved", "2026-10-09")
+        self.assertEqual(rc, 0, out)
+
+    def test_7_姊妹頁有歸因但網址不在本頁仍紅(self):
+        rc, out = self._sibling("https://x/unreported", "2026-10-09")
+        self.assertEqual(rc, 1); self.assertIn("topics/new", out)
+
+    def test_8_宣稱日晚於搬來那筆歸因仍紅(self):
+        rc, out = self._sibling("https://x/moved", "2026-10-10")
+        self.assertEqual(rc, 1); self.assertIn("topics/new", out)
+
 if __name__ == "__main__":
     unittest.main()

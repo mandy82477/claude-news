@@ -949,7 +949,7 @@ WEEKLY_FORECAST_HEADER_RE = re.compile(r'^\|\s*類型\s*\|\s*預告\s*\|\s*判�
 WEEKLY_RECAP_HEADER_RE = re.compile(r'^\|\s*上週預告\s*\|\s*判準\s*\|\s*本週結果\s*\|\s*$', re.MULTILINE)
 # 回收小標與回收表之間那行盤點摘要（幾條活著／幾條死了／幾筆判錯）。2026-08-30 新增：
 # 新順序（新開在上、回收在下）下，節導言與新開導言併入 intro，回收導言需獨立欄位才進得了網站。
-WEEKLY_RECAP_HEADING_RE = re.compile(r"^###\s*上週的線怎麼了（\d{4}-W\d{2}）\s*$", re.MULTILINE)
+WEEKLY_RECAP_HEADING_RE = re.compile(r"^###\s*上週的線怎麼了（(\d{4}-W\d{2})）\s*$", re.MULTILINE)
 WEEKLY_STAT_RE = re.compile(r'^-\s*\*\*(.+?)\*\*\s*——\s*(.+)$', re.MULTILINE)
 
 
@@ -1184,7 +1184,7 @@ def parse_weekly(f: Path) -> dict:
                 result["sections"]["discussion"] = disc
 
             elif kind == "nextweek":
-                nw = {"title": title, "body": body, "forecasts": [], "recap": [], "intro": "", "recapIntro": ""}
+                nw = {"title": title, "body": body, "forecasts": [], "recap": [], "intro": "", "recapIntro": "", "recapFrom": ""}
                 try:
                     nw["forecasts"] = _parse_weekly_forecasts(body)
                 except Exception as e:
@@ -1196,6 +1196,9 @@ def parse_weekly(f: Path) -> dict:
                 try:
                     nw["intro"] = _parse_weekly_nextweek_intro(body)
                     nw["recapIntro"] = _parse_weekly_recap_intro(body)
+                    # 上一期未必是週次減一（W49 缺刊時 W50 回收的是 W48），以回收小標寫的期別為準
+                    recap_from = WEEKLY_RECAP_HEADING_RE.search(body)
+                    nw["recapFrom"] = recap_from.group(1) if recap_from else ""
                 except Exception as e:
                     print(f"  [warn] weekly {f.name}: nextweek intro 解析失敗：{e}")
                 result["sections"]["nextweek"] = nw

@@ -229,5 +229,26 @@ class TestWeeklyEmptyState(unittest.TestCase):
         self.assertIn("2026-W30", ids)
 
 
+class TestRecapFrom(unittest.TestCase):
+    """上一期的期別取自回收小標，不用週次減一（缺刊時兩者不同）。"""
+
+    def test_skipped_week_uses_heading(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = _write_weekly(d, "2026-W50.md", """
+                # 週報
+
+                ## 三、下週看什麼
+
+                ### 上週的線怎麼了（2026-W48）
+
+                | 上週預告 | 判準 | 本週結果 |
+                |---|---|---|
+                | 甲 | 乙 | ✅ 丙 |
+                """)
+            nw = build_web.parse_weekly(p)["sections"]["nextweek"]
+        self.assertEqual(nw["recapFrom"], "2026-W48")
+        self.assertEqual(len(nw["recap"]), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

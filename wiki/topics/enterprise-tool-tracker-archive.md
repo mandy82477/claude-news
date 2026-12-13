@@ -3,14 +3,14 @@ page: "topics/enterprise-tool-tracker-archive"
 kind: "topic"
 status: "resolved（封存頁）"
 domain: "💼 商業"
-last_updated: "2026-11-22"
+last_updated: "2026-12-12"
 last_news_update: "2026-05-27"
 status_main: "resolved"
-days_since_news: 199
+days_since_news: 200
 parent: "topics/enterprise-tool-tracker"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 199
+days_since_news_subtree: 200
 inbound_links: 0
 attribution_count: 0
 attribution_last: null
@@ -29,10 +29,37 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/enterprise-tool-tracker]]
 **開始日期：** 2026-05-26
-**最後更新：** 2026-11-22
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-05-27
 
 > 本頁是 [[topics/enterprise-tool-tracker]] 的原始條目封存，重點層（企業工具使用現況表、摘要）都在主頁。
+
+## 2026-09
+
+> 以下移自 [[topics/enterprise-tool-tracker]]「時序」（原文照搬）。
+
+
+#### 2026-09-17
+- **[新增具名企業細節，✅ 使用中] Business Insider：JPMorgan Chase 美國本部Claude Code 設每月 $2,000 支出上限，並推 Devspace 沙箱**：與香港分行退出（06-18）為不同辦公室，已查證 2026-10-07，詳見上方使用現況表（Google News/Business Insider）
+
+#### 2026-09-16
+- **[既有企業新產品線，補充來源] TNGlobal：Rubrik Code Guardian 另支援 MCP，用於 AI agent 情境**：與 09-15 marketscreener.com 首發同一產品，本則首次點名 MCP 整合，未見額外效能數字，詳見上方使用現況表 Rubrik 列（Google News/TNGlobal）
+
+#### 2026-09-15
+- **[新增具名企業，✅ 使用中] Business Insider：Google 開放全體工程師使用 Anthropic 的 Claude**：具體工具範疇（是否限 Claude Code）、部門、上線時程均未見報導細節，見上方使用現況表（Google News/Business Insider）
+- **[既有企業新產品線] marketscreener.com：Rubrik 發布 Rubrik Code Guardian，用 Claude Mythos 5 做程式碼紅隊測試**：既有 Claude Code agent（06-30）之外另一產品線，效能數字未見報導，見上方使用現況表（Google News/marketscreener.com）
+
+#### 2026-09-10
+- **[新增具名企業，✅ 使用中] PR Newswire：T. Rowe Price 宣布擴大在投資流程中使用 Claude 與 Claude Code**：資產管理公司官方新聞稿宣布，marketscreener.com 同日獨立跟進報導；具體整合部門、規模、應用場景均未見細節，見上方使用現況表（Google News/PR Newswire）
+
+#### 2026-09-07
+- **[既有企業擴大採用] FF News：PicPay 整合 Claude 擴大對話式 AI 金融服務**：延續 09-04 已記錄之銀行客服詢問導入，本則報導擴大整合範疇，具體技術細節未見報導，見上方使用現況表 PicPay 列（Google News/FF News）
+
+#### 2026-09-04
+- **[新增具名企業，✅ 使用中] PYMNTS.com：巴西金融科技公司 PicPay 導入 Claude 處理銀行客服詢問**：拉丁美洲市場首見具名金融科技採用案例，見上方使用現況表（Google News/PYMNTS.com）
+
+#### 2026-09-02
+- **[四度確認，非新事實] Wccftech：Samsung 押注以 Claude Code 進行晶片設計**：與 08-14／08-15／08-25 既有記錄同一事實的第四次媒體確認，同篇報導並提及 Claude Fable 5.1 定價（見 [[entities/pricing]]），未見新增晶片設計時程或準確度數字，詳見上方使用現況表 Samsung 列（Google News/Wccftech，2026-09-02）
 
 ## 2026-08
 

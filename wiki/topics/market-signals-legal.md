@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 11
 attribution_count: 18
 attribution_last: "2026-12-11"
@@ -137,6 +137,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **一眼**：⚖️ 兩面（數字型，動到下一代模型開發時程至少六週；加密突破本身未判定影響現有系統）｜誰有感：無（未上市）｜硬度：官方一手（Anthropic 官方聲明／CEO Dario Amodei 表態；CIRG 獨立密碼學研究社群同日公開初步評估）｜線：後量子密碼突破與自願延後模型 ▸ 開線
 
 **為什麼這樣判**：新資訊是 Anthropic 官方宣布在 lattice cryptography（抗量子加密）領域有重大理論發現，涉及 NIST 標準採用的 ML-KEM／ML-DSA 加密機制，同時宣布將下一代模型開發至少延後六週以做風險評估，CEO Dario Amodei 同步提出為 AI 自我改良速度設「速限」的立法主張；此前本頁未記錄過涉及加密研究或自願延後模型時程的消息。判兩面是因為自願揭露與延後強化 Anthropic 作為安全領先業者的敘事、呼應同日 Biotech／Banks 對交付敏感資料給 Anthropic 仍有疑慮的報導，對受管制產業客戶的信任是加分；但延後六週是具體的時程代價，若競爭對手不跟進放慢，Anthropic 在模型能力賽局的領先優勢可能被壓縮，CNBC 另引官方說法稱對實際系統目前無立即威脅，加密突破本身不直接動到既有營收或成本數字。決定者是 Anthropic 自己（自願披露與自願延後），非機關要求；目前只有官方聲明與一個獨立密碼學研究社群（CIRG）的初步評估，尚無監管機關正式回應或動作。事實見 [[topics/anthropic-government-policy]]。
+
+**事實更正（2026-12-13）**：延後的是下一個模型的預訓練，理由是權重防護與對齊，與密碼學發現是兩件事（[原文](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)）；上方判讀保留當時寫法，方向不改判。
 
 **下一個催化劑**：正式論文發布後，NIST 或其他標準制定機構是否對 ML-KEM／ML-DSA 做出官方回應或啟動標準修訂；延後六週後（約 2027 年 1 月中）新一代模型是否如期發布；OpenAI、Google 是否在這六週內發布可比擬的旗艦模型，拉近能力差距。
 

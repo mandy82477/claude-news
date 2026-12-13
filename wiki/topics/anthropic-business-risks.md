@@ -6,12 +6,12 @@ domain: "💼 商業"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-12"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
-inbound_links: 23
+days_since_news_subtree: 1
+inbound_links: 24
 attribution_count: 37
 attribution_last: "2026-12-12"
 top_source: "google-news"
@@ -85,7 +85,7 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 **商業風險細節**：表外的評論、單一來源與已移出表的風險都在這裡；唱空與估值質疑在 [[topics/anthropic-ipo#誰說撐不住：唱空與質疑]]。
 
 - **音樂出版商訴訟文件稱 Dario Amodei 本人批准從 LibGen 大量下載 500 萬本書籍（2026-12-09，TorrentFreak；HN 1105 分）**：律師主張他未親自複製（非直接侵權），未反駁「協助侵權」指控，11 月法官已駁回對他的直接侵權指控；首度把訴訟觸及 CEO 個人決策責任（[TorrentFreak](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/)）。
-- **電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週（2026-12-01，weli.dev；HN 466 分）**：主力模型 `claude-opus-5-5` 突遭以「組織遭停權」擋下，事前無信、事後無進一步說明，Anthropic 尚未回應。依賴單一模型供應商跑生產環境者的備援提醒（[weli.dev](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)）。
+- **電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週（2026-12-01，weli.dev；HN 466 分）**：主力模型 `claude-opus-5-5` 突遭停用，停用當下沒有通知；一週前推論供應商曾來信指流量疑似違反使用政策，業者回覆後沒有下文（單方說法，2026-12-13 查證）。單一供應商跑生產環境者應備援（[weli.dev](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)）。
 %% 未列入風險表：表滿載（6/6），2026-12-02；留待主編於 /wiki-lint 5j 評估是否換表格列 %%
 - **生技與金融業者因資料治理顧慮，對把敏感資料交給 Anthropic 處理仍有疑慮（2026-12-01，Google News/The Information）**：報導稱受監管產業基於監管與商業機密顧慮，對導入 Claude 處理敏感資料持保留態度；具體顧慮條款與產業範圍未見報導，僅標題可用。評估在生技、金融等受監管產業導入 Claude 的採購方，資料治理與合約條款是繞不過去的一關。
 %% 未列入風險表：表滿載（6/6），2026-12-02；留待主編於 /wiki-lint 5j 評估是否換表格列 %%
@@ -364,65 +364,22 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 #### 2026-10-01
 - **[商業風險] Reuters 獨家：Broadcom 考慮貸款 Anthropic 最高 420 億美元租賃晶片**：循環投資疑慮再起，Barron's 同日報導 Broadcom 股價應聲上漲，詳見「還沒過去的風險」細節區（Google News/Reuters；Google News/Barron's；Google News/Yahoo Finance）
 
-### 2026-09
-
-#### 2026-09-28
-- **[定價，官方一手來源] Anthropic 官方：Claude Sonnet 5.5 上線，取代 Sonnet 5 為 API／Claude Code 預設**：牌價維持 $2/$10 per Mtok，完整定價見 [[entities/pricing]]（Reuters；[Anthropic Blog](https://www.anthropic.com/claude-sonnet-5-5)）
-
-#### 2026-09-26
-- **[商業風險] 上訴法院維持五角大廈認定 Anthropic 為政府採購供應鏈風險**：判決與政策細節見 [[topics/anthropic-government-policy]]；未見具名企業因此調整對 Anthropic 採購的報導（Hacker News 426 分；Google News/CNBC）
-
-#### 2026-09-23
-- **[定價，官方一手來源] Anthropic 官方：Claude Opus 5.5 發布，$4/$20 per Mtok，較 Opus 5 執行成本省 40%**：完整定價與快取折扣詳見 [[entities/pricing]]（Hacker News，1,674 分；[Anthropic Blog](https://www.anthropic.com/claude-opus-5-5)）；這一版本身見 [[entities/opus-5-5]]。
-
-#### 2026-09-22
-- **[商業風險，跟進] Hacker News（32 分）＋AP News：反壟斷合謀訴訟原告身分曝光——四名 Claude／ChatGPT／Grok／Gemini 訂閱用戶提集體訴訟**：主張協議始於 2026-07、降低訂閱者所獲價值，詳見「還沒過去的風險」細節區更新（Hacker News；Google News/AP News）
-- **[商業風險，跟進，僅標題可用] Bloomberg：報導聚焦新創因 OpenAI、Anthropic 成本壓力轉向較便宜開源模型**：與 09-04 已記錄之企業轉單同屬一類，改換新創視角，具體個案未見報導，詳見「還沒過去的風險」細節區更新（Google News/bloomberg.com）
-
-#### 2026-09-21
-- **[產品策略，僅標題可用，單一來源] citybiz：Anthropic 據報考慮推出新款 Claude 模型，背景是 OpenAI 於潛在 IPO 前持續拉近差距**：具體模型規格、時程均未見報導，僅單一來源標題可用（Google News/citybiz）
-
-#### 2026-09-19
-- **[商業風險] The Hill、Politico、Bloomberg Law News 同日報導：新提告指控 Anthropic 與 OpenAI、SpaceXAI、Google 就「踩煞車」呼籲構成反壟斷合謀**（Google News/The Hill；Google News/Politico；Google News/Bloomberg Law News）
+### 2026-09（總結；09-17 一則留在下方，其餘原始條目已移出）
+- **定價與模型**：09-23 Opus 5.5 發布（$4/$20 per Mtok，稱較 Opus 5 執行成本省 40%，HN 1,674 分）；09-28 Sonnet 5.5 上線，牌價 $2/$10；完整定價見 [[entities/pricing]]。
+- **反壟斷合謀訴訟**：09-19 The Hill、Politico、Bloomberg Law 報導新提告；09-22 具名原告為四名訂閱用戶，主張協議始於 2026-07，金額未見報導。
+- **政府與大客戶**：09-12 DefenseScoop 報國防部計畫十月前遷出機密 AI 工作負載；09-26 上訴法院維持採購供應鏈風險認定；09-14 The Information 稱 Nvidia、Palantir、Booz Allen 限縮內部使用範圍。
+- **企業分流**：09-04 NYT 報企業轉向開源模型（HN 274 分）；09-22 Bloomberg 改述新創視角，僅標題可用；09-16 Dealroom 稱開發者將 Claude Code 導向非 Anthropic 模型，Anthropic 收不到 token 費（對政策影響屬推論）。
+- **循環融資質疑**：09-02 24/7 Wall St. 質疑 Nvidia-Lambda-Anthropic $350 億雲端合約，與 09-01 Lambda 合約為同一筆（推論）。
+- **著作權**：09-01 Sony、Warner Chappell 等出版商正式提告，未見新增求償金額；09-07 NDTV、TechCrunch 報 $15 億和解金分配引發出版商與作者陣營爭執。
+- **計費**：09-09 Verge 等三家跟進 Max 20x 集體訴訟；TechCrunch 報駭客可抽乾訂閱用量額度，細節見 [[entities/pricing]]。
+- **商業模式**：09-04 The Information 稱自建支付技術、傳分食 Stripe 市場；09-17 Cowork 與 chat 合併為單一 Claude，同步推出 Docs、Slides（beta）。
+- **僅標題或單一來源**：09-10 NDTV Profit 稱 2030 年五分之一工作消失；09-16 Business Insider 稱衝刺中小企業；09-21 citybiz 稱考慮新款模型（單一來源）；09-14 TestingCatalog 稱籌備「Claude Money」。
+- 原始條目見 [[topics/anthropic-business-archive#2026-09]]
 
 #### 2026-09-17
 - **[商業風險] The New Stack：Claude Code Projects 多 agent 併行長時間運行，容易讓方案用量短時間衝上限**：詳見「還沒過去的風險」表新增列（Google News/The New Stack）
 - **[產品策略] Claude Cowork 與 chat 合併為單一 Claude，同步推出 [[entities/claude-docs|Docs]]、[[entities/claude-slides|Slides]]（beta），[[entities/claude-design|Design]] 整合進對話**：官方部落格公告，先在 Pro、Max 開放；HN 226 分，多家媒體同步報導
 - **[產品策略] 媒體框架：Axios 稱衝擊 Microsoft、Fortune 稱意在打造「superapp」**：同日官方 Plans & Pricing 頁大改版，納入 Docs／Slides／Design／Claude Academy 說明，詳見 [[entities/pricing#方案細節]]
-
-#### 2026-09-16
-- **[市場策略，僅標題可用] Business Insider：Anthropic 全力衝刺把 Claude 賣進中小企業市場**：具體通路、方案與預算未見報導
-- **[商業風險] Dealroom（2 源）：開發者把 Claude Code 導向非 Anthropic 模型執行，Anthropic 收不到對應 token 費用**：若官方為堵漏收緊政策，重度混用第三方模型的用戶路由彈性可能受限（推論）；讀者端見 [[topics/official-community-gap#🧪 部分對應：多模型路由 / 鎖定防禦]]
-
-#### 2026-09-14
-- **[產品線擴張，僅標題可用] TestingCatalog AI News：據報 Anthropic 籌備個人理財工具「Claude Money」**：與同日 Schwab／Orion 金融顧問通路布局呼應，顯示金融領域產品線持續擴張
-  - **後續已明朗（2026-11-14 查證）：官方 2026-11-05 推出 [Personal Finance](https://claude.com/resources/articles/introducing-personal-finance-in-claude) beta（美國 Pro／Max／Ultra，唯讀），官方頁未用「Claude Money」此名**。原報導的上線時間、功能範疇均未見報導
-- **[商業風險，跨類別] The Information：Nvidia、Palantir、Booz Allen 因資料外洩疑慮限縮 Anthropic 模型內部使用範圍**：背景對上官方 06-09 起 covered models 30 天保留政策（2026-10-03 查證）
-  - 各家限縮範圍見 [[topics/ai-agent-safety]]；安全政策面另見 [[topics/ai-agent-safety]]，本頁不展開安全機制細節
-
-#### 2026-09-12
-- **[商業風險] DefenseScoop：美國國防部計畫十月前將全部機密 AI 工作負載自 Anthropic 遷出**：具體原因、替代供應商均未見報導，詳見「還沒過去的風險」表細節區（Google News/DefenseScoop）
-
-#### 2026-09-10
-- **[公司動態，媒體延伸解讀] NDTV Profit：報導稱 Anthropic 警告至 2030 年將有五分之一工作消失、薪資受壓**：與本頁 09-09 記錄之 NPR「Anthropic 推出新模型測試 AI 對美國經濟的可能衝擊」可能為同一經濟情境模型的媒體延伸解讀，具體模型方法論、預測依據均未見報導，僅標題可用（Google News/NDTV Profit）
-
-#### 2026-09-09
-- **[商業風險，詳見 pricing] Verge／Startup Fortune／The New Stack 三家媒體跟進 Max 20x 集體訴訟**：New Stack 點名「20 倍用量」實為週用量上限機制，詳見 [[entities/pricing]]「事故現在還在發生嗎」表（Google News/The Verge；Startup Fortune；The New Stack）
-- **[商業風險，詳見 pricing] TechCrunch／Startup Fortune：駭客可在不竊取密碼情況下抽乾訂閱者用量額度**：本頁不記攻擊手法（見 [[topics/ai-agent-safety]]），計費衝擊面詳見 [[entities/pricing]]「事故與爭議」（Google News/TechCrunch；Google News/Startup Fortune）
-
-#### 2026-09-07
-- **[商業風險] NDTV／TechCrunch：出版商、經紀人與作者陣營為 15 億美元著作權和解金分配方式爭執，作者方公開反彈**：與既有和解案執行細節不同面向，詳見「還沒過去的風險」表細節區（Google News/NDTV；Google News/TechCrunch）
-- **[商業風險] Yahoo Finance：五角大廈維持 Anthropic 採購黑名單，分析亞馬遜與 Alphabet 投資人為何該留意**：政府動作本身見 [[topics/anthropic-government-policy]]；本則聚焦投資人風險視角，本頁不重複記錄政策細節（Google News/Yahoo Finance）
-
-#### 2026-09-04
-- **[商業風險] NYT：企業界正轉向開源模型，分流 OpenAI／Anthropic 訂單**：HN 討論達 274 分，留言指若兩者不大幅降價恐面臨更大轉單壓力，詳見「還沒過去的風險」表新增列與細節（[NYT](https://www.nytimes.com/2026/09/04/technology/open-source-ai-anthropic-openai.html)）
-- **[商業模式] The Information：Anthropic 自建支付技術，傳分食 Stripe 市場**：詳見「商業模式」新增細節（Google News/The Information）
-
-#### 2026-09-02
-- **[商業風險，推論] 24/7 Wall St.：質疑 Nvidia-Lambda-Anthropic $350 億雲端合約構成循環融資**：與本頁 09-01 的 Lambda 合約為同一筆交易，非新交易，詳見「哪個合作會改到你用的 Claude」Lambda 相關細節與「還沒過去的風險」表新增列
-
-#### 2026-09-01
-- **[商業風險] Sony、Warner Chappell 等音樂出版商正式提告**：09-01 報導聚焦訴訟正式提交面，與 08-29/08-31 已記錄事件同一案，未見新增求償金額或新原告，不改變既有「還沒過去的風險」表記錄
 
 2026-08 以前的條目見 [[topics/anthropic-business#時序]] 的時段總結。
 

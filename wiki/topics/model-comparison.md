@@ -6,11 +6,11 @@ domain: "🤖 模型"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-08"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 5
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 4
+days_since_news_subtree: 5
 inbound_links: 55
 attribution_count: 29
 attribution_last: "2026-12-08"
@@ -242,7 +242,7 @@ Claude 家內選型看上方情境推薦；跨家比較（GLM、Qwen、Kimi 等�
 
 **2026-11**
 
-- 2026-11-30：**下一代模型開發宣布至少延後六週**（官方〈We Must Pace the Frontier, Part 2〉，CNN 等同日報導；背景見 [[topics/rsi-company-disclosures]]）；現行陣容未變
+- 2026-11-30：**下一個模型的預訓練宣布至少延後六週**（官方〈We Must Pace the Frontier, Part 2〉，CNN 等同日報導；背景見 [[topics/rsi-company-disclosures]]）；現行陣容未變
 - 2026-11-30：**Opus 4.8 fast mode 移除**：GitHub Copilot 全體驗下架（[GitHub Changelog](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)），官方 API 同日移除；見 [[entities/opus-4-8]]
 - 2026-11-09：**Fable 5.2 發布**，取代 Fable 5.1 成為公開陣容旗艦；Claude Code v2.1.321 起為預設 Fable；牌價 $8/$40（降 20%），快取讀取 $0.20／Mtok；Mythos 5.2 同步發布，維持信任機構限定存取
 

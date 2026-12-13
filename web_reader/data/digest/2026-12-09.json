@@ -498,6 +498,11 @@
       "pageType": "entity"
     },
     {
+      "id": "ai-agent-safety-injection-defense",
+      "name": "別家 agent 怎麼中招、提示注入怎麼防",
+      "pageType": "topic"
+    },
+    {
       "id": "ai-agent-safety-product-vulns",
       "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
       "pageType": "topic"

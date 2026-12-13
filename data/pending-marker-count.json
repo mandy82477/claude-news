@@ -1,7 +1,7 @@
 {
   "count": 333,
   "updated": "2026-12-12",
-  "note": "pricing 隱藏實驗模式待查證結案：官方 code-mode 文件載開關 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1（2026-12-12 查證）",
+  "note": "2026-12-12 拆出 topics/ai-agent-safety-injection-defense，3 筆懸置標記原文隨節點搬頁，總數不變",
   "fingerprints": [
     {
       "key": "entities/andrej-karpathy::2026-11-29::pre-training 團隊、nacionale",
@@ -468,6 +468,18 @@
       "label": "topics/ai-agent-safety-cyber（標 2026-12-03｜查 Bloomberg.com、codebase）"
     },
     {
+      "key": "topics/ai-agent-safety-injection-defense::2026-12-01::artex、ghsa-9fqx-7xv3-gj58",
+      "label": "topics/ai-agent-safety-injection-defense（標 2026-12-01｜查 ARTEX、GHSA-9fqx-7xv3-gj58）"
+    },
+    {
+      "key": "topics/ai-agent-safety-injection-defense::2026-10-11::hijack aws、cloud credentials",
+      "label": "topics/ai-agent-safety-injection-defense（標 2026-10-11｜查 Hijack AWS、Cloud Credentials）"
+    },
+    {
+      "key": "topics/ai-agent-safety-injection-defense::2026-10-06::github copilot cli、encrypted prompt injection",
+      "label": "topics/ai-agent-safety-injection-defense（標 2026-10-06｜查 GitHub Copilot CLI、encrypted prompt injection）"
+    },
+    {
       "key": "topics/ai-agent-safety-product-vulns::2026-12-09::dark reading、cowork sandbox",
       "label": "topics/ai-agent-safety-product-vulns（標 2026-12-09｜查 Dark Reading、Cowork sandbox）"
     },
@@ -592,10 +604,6 @@
       "label": "topics/ai-agent-safety-prompt-injection（標 2026-12-11｜查 GitLab 19.2、hidden instructions）"
     },
     {
-      "key": "topics/ai-agent-safety-prompt-injection::2026-12-01::artex、ghsa-9fqx-7xv3-gj58",
-      "label": "topics/ai-agent-safety-prompt-injection（標 2026-12-01｜查 ARTEX、GHSA-9fqx-7xv3-gj58）"
-    },
-    {
       "key": "topics/ai-agent-safety-prompt-injection::2026-11-29::calyban、preflight environment",
       "label": "topics/ai-agent-safety-prompt-injection（標 2026-11-29｜查 Calyban、Preflight Environment）"
     },
@@ -618,14 +626,6 @@
     {
       "key": "topics/ai-agent-safety-prompt-injection::2026-10-13::self-replicating-ai、iot devices",
       "label": "topics/ai-agent-safety-prompt-injection（標 2026-10-13｜查 self-replicating-ai、IoT devices）"
-    },
-    {
-      "key": "topics/ai-agent-safety-prompt-injection::2026-10-11::hijack aws、cloud credentials",
-      "label": "topics/ai-agent-safety-prompt-injection（標 2026-10-11｜查 Hijack AWS、Cloud Credentials）"
-    },
-    {
-      "key": "topics/ai-agent-safety-prompt-injection::2026-10-06::github copilot cli、encrypted prompt injection",
-      "label": "topics/ai-agent-safety-prompt-injection（標 2026-10-06｜查 GitHub Copilot CLI、encrypted prompt injection）"
     },
     {
       "key": "topics/ai-agent-safety-prompt-injection::2026-09-17::bragjack、claude in chrome",

@@ -3,14 +3,14 @@ page: "topics/official-community-gap-archive"
 kind: "topic"
 status: "resolved（封存頁）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-22"
+last_updated: "2026-12-12"
 last_news_update: "2026-06-30"
 status_main: "resolved"
-days_since_news: 165
+days_since_news: 166
 parent: "topics/official-community-gap"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 165
+days_since_news_subtree: 166
 inbound_links: 0
 attribution_count: 0
 attribution_last: null
@@ -30,12 +30,43 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[topics/official-community-gap]]
 **開始日期：** 2026-05-17
-**最後更新：** 2026-11-22
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-06-30
 
 > 本頁保存 [[topics/official-community-gap]] 被搬離主頁的原始 `## 時序` 條目。條目一字不刪，只是搬離主頁讓主頁讀得動；重點層見主頁。
 
 ---
+
+## 2026-09
+
+> 以下移自 [[topics/official-community-gap]]「時序」（原文照搬）。
+
+### 2026-09-24
+- **新增一列：Linear 整合觸發雲端 agent**：GitHub issue #12925 累積 152 讚（本日反應數最高功能請求），僅 GitHub Issues 支援指派觸發雲端工作流，Linear 官方尚無對應；社群已有 Linear 官方 MCP＋本地 Lanes MCP 的橋接做法。表由 16 列增為 17 列。
+
+### 2026-09-23
+- **`## 對照矩陣`併入『官方補了沒』表（使用者裁決）**：CLAUDE.md 規則失效、AI 輔助開發副作用兩個 ❌ 與平台可及性 1 個 🧪，從獨立矩陣改插進主表，表由 13 列增為 16 列；獨立節移除，平台可及性的細節仍留在下方「技術彙整」一節。
+- **⟨G-13⟩ 模型路由列補上 `CLAUDE_CODE_SUBAGENT_MODEL`**：官方文件確認可統一指定 subagent 預設模型，與既有 `opusplan` 同屬「固定指定」。
+  - 文件同時明載並無 automatic difficulty-based model routing，「依成本或任務動態選模型」缺口判定不變，僅核對日與說明更新。
+
+### 2026-09-19
+- **「Agent 間直接通訊協定」列查證更新（使用者提問）**：⟨Q-01⟩ 結案——跨機器已涵蓋、原生 Windows 自 v2.1.234 起支援；v2.1.224 release notes 本就載明此功能（08-08、08-09 條目稱「changelog 未見」為漏看）。#28300 的共享頻道式 A2A 仍缺，維持 🧪。
+- **AGENTS.md 原生支援還沒涵蓋的一塊**：`.agents/skills` 資料夾不在內（HN 討論指出，社群回報，官方文件未提）。
+
+### 2026-09-16
+- **多模型路由/鎖定防禦再添佐證**：Dealroom（2 個來源同日報導）稱開發者傾向讓 Claude Code 接到非 Anthropic 模型後端執行，與 09-15 The Information 報導方向一致；矩陣狀態維持 ⚡ 部分對應，未見具體規模數字，不升級。
+
+### 2026-09-12
+- **orca**（stablyai/orca，多 agent ADE，用既有訂閱跑任意 coding agent，7 天 +4,966★）併入既有 ⟨G-11⟩ 跨 harness 統一操作層代表工具清單，非新模式。
+- **spec-kit**（github/spec-kit，Spec-Driven Development 入門工具包，7 天 +2,311★）與官方 Outcomes 規格驗證＋`/goal` 概念重疊，不新增矩陣列。
+- **comet**（rpamis/comet，把想法轉成可評測工作流程的 agent skill harness，3,023★，今日首次收錄）僅一行摘要、缺動能數據，證據不足暫不處置，待更多案例佐證再評估。
+
+### 2026-09-11
+- 評估 09-10 社群新增 9 筆 agent 工作模式條目：avibe、ccteam 併入 ⟨G-11⟩；OtoDock 屬既有工具細節；Nightshift 記於 [[entities/claude-code]]（09-26 查無官方一手來源）；其餘五筆密度不足以新增缺口列。
+
+### 2026-09-03
+- **新增矩陣列「Agent 間商業/支付基礎設施」**：internet-court-skill（2026-08-18 首見，5,317★）提出 agent-to-agent 經濟往來信任層方案（自然語言協議＋ERC-7710＋x402 支付＋爭議仲裁），官方無任何對應，新增 ❌ 無官方對應列；工具星數缺乏 forks/issues 佐證，證據強度標注保留。
+- **評估 dev.to「7 of My 8 Claude Code Agents Had Zero Calls」不新增矩陣列**：作者盤點自訂 subagent 使用紀錄、建立殭屍 agent 自動偵測機制，屬單一使用者第一手實測而非工具/repo，證據密度不足以獨立成列；與 ⟨G-09⟩ 多平行 agent 即時可觀測性談的「執行中誰卡住」不同層（本則談的是「哪些配置的 agent 從未被呼叫」），暫不歸入任何既有列，待更多獨立案例佐證同類「agent 使用率/生命週期監控」需求再評估。
 
 ## 2026-08
 

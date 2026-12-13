@@ -8,11 +8,11 @@ last_updated: "2026-11-26"
 last_news_update: "2026-11-26"
 status_main: "active"
 matrix_role: "功能"
-days_since_news: 16
+days_since_news: 17
 parent: null
 children: "['entities/claude-skills-archive']"
 page_role: "hub"
-days_since_news_subtree: 16
+days_since_news_subtree: 17
 inbound_links: 12
 attribution_count: 20
 attribution_last: "2026-11-26"

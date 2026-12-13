@@ -2298,7 +2298,7 @@ ${d.gist ? `<div class="wpeek__gist">${esc(d.gist)}</div>` : ''}
     // 凍結與逐條結算機制零改動；螢幕上只留「待回收 · Wnn」那一句——那是本節對讀者的承諾。
     if (s.nextweek) {
       const nextId = weeklyNextWeekId(w.id);
-      const prevId = weeklyPrevWeekId(w.id);
+      const prevId = s.nextweek.recapFrom || weeklyPrevWeekId(w.id);
       const recap = s.nextweek.recap || [];
       parts.push(`
   <div class="weekly-section">
