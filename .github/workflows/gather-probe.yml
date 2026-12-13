@@ -1,0 +1,12 @@
+# 一次性探針：驗證雲端 session 的 push 能否觸發 workflow。只印文字，跑完即可刪除分支。
+name: gather-probe
+on:
+  push:
+    branches: [gather-probe]
+permissions:
+  contents: read
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "probe actor=${{ github.actor }} sha=${{ github.sha }}"
