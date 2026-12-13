@@ -90,15 +90,24 @@ jobs:
         # 這個 job 的**正常產出**，不是執行失敗。若讓它紅燈，紅燈就變成背景雜訊，
         # 真正該告警的事（抓取整個掛掉、timeout）反而沒人分辨得出來。
         # 真正的失敗由下一步「報告是否產出」把關。
-        run: python scripts/check_links.py ${{ steps.gate.outputs.mode == 'incremental' && '--incremental' || '' }} --report data/link_health.json || true
+        # 先留一個開掃時戳，下一步靠它分辨報告是不是這次寫的。
+        run: |
+          touch "$RUNNER_TEMP/scan-start"
+          python scripts/check_links.py ${{ steps.gate.outputs.mode == 'incremental' && '--incremental' || '' }} --report data/link_health.json || true
 
       - name: Verify report was produced
         if: steps.gate.outputs.needed == 'true'
         working-directory: .
         # 沒有報告＝這個 job 實質失敗（腳本崩潰、網路整段不通）。此時要紅燈寄信，
         # 因為 lint 下游會讀到過期報告卻以為是新的——與 daily 的新鮮度防線同理。
+        # 只看檔案在不在沒有用：repo 裡一直有上週那份，腳本一開始就崩潰也會綠燈
+        # （上一步的 `|| true` 又把 exit code 吞了）。所以比對「有沒有比開掃時戳新」。不比
+        # checked_at：它只到日期，同一天重掃失敗分不出來。
         run: |
-          test -f data/link_health.json || { echo "報告未產出，視為失敗"; exit 1; }
+          if [ ! data/link_health.json -nt "$RUNNER_TEMP/scan-start" ]; then
+            echo "::error::本次掃描沒有寫出 data/link_health.json（repo 裡的是舊報告），視為失敗"
+            exit 1
+          fi
           python -c "import json,sys; d=json.load(open('data/link_health.json',encoding='utf-8')); print(f\"checked_at={d['checked_at']} mode={d['mode']} 檢查 {d['checked']}/{d['total_unique_links']} 條，死鏈 {len(d['dead'])}、擋機器人 {len(d['anti_bot'])}、無法判定 {len(d['unverified'])}\")"
 
       - name: Commit link health report

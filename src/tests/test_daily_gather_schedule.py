@@ -27,10 +27,16 @@
 現在釘的是：「**班次真的會觸發抓料、重複觸發會被略過、班次之間不會撞在一起**」。
 """
 import json
+import os
 import re
+import subprocess
 import sys
+import textwrap
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from tests.test_settings_hooks import _bash as find_bash  # Windows 上要避開 WSL 的 bash
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent      # repo 根
 WORKFLOW = REPO_ROOT / ".github" / "workflows" / "daily-gather.yml"
@@ -217,6 +223,41 @@ class TestLinkcheckIsTriggeredNotAwaited(unittest.TestCase):
     def test_gate_sees_the_previous_runs_push(self):
         self.assertIn("ref: ${{ github.ref_name }}", self.workflow)
         self.assertRegex(self.workflow, r"concurrency:\n  group: weekly-linkcheck\n  cancel-in-progress: false")
+
+    def test_a_crashed_scan_turns_the_job_red(self):
+        """repo 裡一直有上週的報告，只驗檔案存在的話，掃描腳本崩潰仍是綠燈、沒人收到信。
+
+        直接跑 workflow 裡「掃描」「驗報告」兩步的 shell，只把掃描腳本換成假的。
+        """
+        bash = find_bash()
+        if not bash:
+            self.skipTest("找不到 bash")
+        steps = re.split(r"(?m)^      - name: ", self.workflow)
+        scan, verify = (textwrap.dedent(next(s for s in steps if s.startswith(n)).split("        run: |\n", 1)[1])
+                        for n in ("Check external links", "Verify report was produced"))
+        scan = re.sub(r"python scripts/check_links\.py .*? --report", "python fake_scan.py --report", scan)
+        self.assertIn("fake_scan.py", scan)
+        report = ("{'checked_at':'2026-12-12','mode':'full','checked':1,'total_unique_links':1,"
+                  "'dead':[],'anti_bot':[],'unverified':[]}")
+        # 睡 1.1 秒：舊版 bash 的 -nt 只比到秒。真實掃描至少一分鐘，不受影響
+        write = f"import json, time; time.sleep(1.1); json.dump({report}, open('data/link_health.json','w'))\n"
+        for name, body, expect_ok in (("寫完報告、因有死鏈 exit 1", write + "raise SystemExit(1)\n", True),
+                                      ("沒寫報告就崩潰", "raise RuntimeError('boom')\n", False)):
+            with self.subTest(name), TemporaryDirectory() as t:
+                root = Path(t)
+                (root / "data").mkdir()
+                old = root / "data" / "link_health.json"
+                old.write_text(report.replace("'", '"'), encoding="utf-8")
+                os.utime(old, (1_000_000_000, 1_000_000_000))      # 上週那份
+                (root / "fake_scan.py").write_text(body, encoding="utf-8")
+                env = {**os.environ, "RUNNER_TEMP": root.as_posix(), "PYTHONUTF8": "1",
+                       "PATH": str(Path(sys.executable).parent) + os.pathsep + os.environ["PATH"]}
+                runs = [subprocess.run([bash, "-e", "-c", s], cwd=root, env=env, capture_output=True)
+                        for s in (scan, verify)]
+                rcs = [r.returncode for r in runs]
+                outs = [(r.stdout + r.stderr).decode("utf-8", "replace") for r in runs]
+                self.assertEqual(rcs[0], 0, "掃描步驟本身不紅，紅燈由驗報告那步決定")
+                self.assertEqual(rcs[1] == 0, expect_ok, "\n".join(outs))
 
     def test_week_boundary_matches_the_cron(self):
         """「本週」由 source_scorecard 的排定時刻起算；只改 cron 一邊，gate 會擋錯週。"""

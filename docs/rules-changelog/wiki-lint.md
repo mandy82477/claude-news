@@ -118,3 +118,5 @@
 - **5g 增設「已核免處置」出口**：處置 (a)「確實沒新聞可寫」不會讓 signal 消失，12-12 七頁全判 (a)、下輪必然再入列，條文對「反覆 a」無出口。清單由 `scripts/gen_wiki_frontmatter.py --list-signal` 產出（只改條文、未動腳本，因為門檻的家在腳本）；現況段已明寫無新動態且查核日距今 ≤ 14 天者不列入待處置，只計 e。
 - **5l 護欄由四類改三類**：依官方 2026-11-21 文件（資安／雙重用途生物／窄範圍前沿 LLM 開發）。
 - **併回偵測端**：`.claude/reporter-rules/page-lifecycle.md` 的併回判準原寫「腳本沒有 `--thin` 之前不生效」，整節自我停用；改為手算指令即日生效（腳本尚無 thin 模式，加上後換成旗標並登記 sync_pairs）。
+
+**2026-12-13**（`weekly-linkcheck.yml` 掃描崩潰時改為紅燈）：「Verify report was produced」原本只驗檔案存在，而 repo 裡一直有上週那份；前一步又用 `|| true` 吞掉 exit code（有死鏈也是 exit 1，不能當失敗），所以腳本崩潰時 job 仍是綠燈、不寄信。改為比對報告是否比開掃時戳新。不比 `checked_at`：它只到日期，同一天重掃失敗分不出來。`test_a_crashed_scan_turns_the_job_red` 直接跑 workflow 兩步的 shell 看守。
