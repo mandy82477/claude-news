@@ -13,7 +13,8 @@
   2. 無從對照  頁面宣稱近期有新聞更新，歸因卻從無任何一筆
                → 要嘛記者漏報歸因，要嘛這頁根本不吃新聞（衍生頁，須明文宣告）
                有上層的頁，若上層某筆歸因的網址出現在本頁、且宣稱日不晚於那筆的日期，
-               也算有對照（拆頁搬下來的節點，歸因記在上層）
+               也算有對照（拆頁搬下來的節點，歸因記在上層）；平行切出的頁，同上層的
+               姊妹頁歸因也照同一條件認（2026-12-12，injection-defense 從姊妹頁切出）
   3. 欄位缺失  標頭根本沒有「最後新聞更新」
 
 第 2 類的白名單即**觸發邊清冊的機器可讀版本**：一個頁面若不吃新聞條目，它就必須吃
@@ -199,14 +200,16 @@ def main(argv: list[str]) -> int:
     att_urls = load_attribution_urls()
 
     def ancestor_att(slug: str) -> str:
-        """上層的歸因只在「那則新聞的網址現在住在本頁」時才算數（拆頁搬下來的節點）。
+        """上層（與同上層姊妹頁）的歸因只在「那則新聞的網址現在住在本頁」時才算數（拆頁搬下來的節點）。
         不比網址的話，任何有上層、上層天天有歸因的新子頁漏報歸因都會被放過。"""
         text = (WIKI_DIR / f"{slug}.md").read_text(encoding="utf-8")
         best, cur, guard = "", parent_of.get(slug), 0
         while cur and guard < 50:
-            for d, url in att_urls.get(cur, ()):
-                if url and url in text:
-                    best = max(best, d)
+            # 同上層的姊妹頁一起認：平行切頁時節點來自姊妹，歸因記在姊妹名下；網址條件不變
+            for src in (cur, *(s for s in children.get(cur, ()) if s != slug)):
+                for d, url in att_urls.get(src, ()):
+                    if url and url in text:
+                        best = max(best, d)
             cur, guard = parent_of.get(cur), guard + 1
         return best
 

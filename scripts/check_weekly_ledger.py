@@ -12,6 +12,7 @@
   5. 湊數    硬湊條數，混進沒把握怎麼驗的題目
 
 檢查對象是 weekly/ 內**最新兩期**（更早的已凍結，不重複檢查）。
+補寫期（下一期已發布後才補的舊週次）不在帳本鏈上，見 BACKFILL_HEADING_RE。
 規格見 `.claude/skills/weekly-report/references/forecast.md` 第 (3) 段；欄名與標題為兩者共用錨點。
 """
 
@@ -37,6 +38,11 @@ RECAP_HEADER_RE = re.compile(r"^\|\s*上週預告\s*\|\s*判準\s*\|\s*本週結
 FORECAST_HEADER_RE = re.compile(r"^\|\s*類型\s*\|\s*預告\s*\|\s*判準\s*\|\s*$", re.MULTILINE)
 RECAP_HEADING_RE = re.compile(r"^###\s*上週的線怎麼了（(\d{4}-W\d{2})）", re.MULTILINE)
 SEPARATOR_RE = re.compile(r"^\|[-: |]+\|$")
+
+# 補寫期：帳本鏈是「發布順序」，檔名排序只在每期準時出刊時才等於它。W49 在 W50 發布後才補，
+# 照檔名排序會被當成 W50 的上一期，把 W50（正確回收 W48）誤判成跳期。補寫期以這個小標自報，
+# 從鏈上跳過；代價是它不得有預告表或回收表——鏈上沒有人會回收它立的帳。
+BACKFILL_HEADING_RE = re.compile(r"^###\s*本期補寫，不開預告\s*$", re.MULTILINE)
 
 # 結案 vs 未結案：結果欄首字元決定。
 # ⏰（到期日未到）算未結案——它必須一路帶到期限那週才結，否則會在中途靜默消失；
@@ -115,11 +121,33 @@ def _issues() -> list[Path]:
     return sorted(WEEKLY_DIR.glob("[0-9][0-9][0-9][0-9]-W[0-9][0-9].md"))
 
 
+def _is_backfill(path: Path) -> bool:
+    return bool(BACKFILL_HEADING_RE.search(path.read_text(encoding="utf-8-sig")))
+
+
+def check_backfill(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
+    """補寫期的兩個前提：後面已有正常出刊的一期、自己不帶帳。缺一就不准跳過帳本鏈。"""
+    ok = True
+    files = sorted(weekly_dir.glob("[0-9][0-9][0-9][0-9]-W[0-9][0-9].md")) if weekly_dir.exists() else []
+    regular = [f.stem for f in files if not _is_backfill(f)]
+    for path in files:
+        if path.stem in regular:
+            continue
+        if not regular or path.stem > regular[-1]:
+            report.append(f"  ❌ {path.stem}：標為補寫，但後面沒有已發布的期別——最新一期要照常回收與開預告")
+            ok = False
+        text = path.read_text(encoding="utf-8-sig")
+        if FORECAST_HEADER_RE.search(text) or RECAP_HEADER_RE.search(text):
+            report.append(f"  ❌ {path.stem}：補寫期不得有預告表或回收表——它不在帳本鏈上，立的帳沒有人回收")
+            ok = False
+    return ok
+
+
 def check(report: list[str]) -> bool:
     if not WEEKLY_DIR.exists():
         return True  # 尚未啟用週報體裁
 
-    files = _issues()
+    files = [f for f in _issues() if not _is_backfill(f)]
     if len(files) < 2:
         report.append(f"  ℹ️ 週報僅 {len(files)} 期，無上一期可比對，跳過帳本檢查")
         return True
@@ -389,6 +417,7 @@ def check_probe_liveness(report: list[str], weekly_dir: Path = WEEKLY_DIR,
                          news_dir: Path = NEWS_DIR) -> bool:
     """新開預告的探針，在立案當週的日報至少要有一個命中——全滅即硬擋。"""
     files = sorted(weekly_dir.glob("[0-9][0-9][0-9][0-9]-W[0-9][0-9].md")) if weekly_dir.exists() else []
+    files = [f for f in files if not _is_backfill(f)]
     if not files:
         return True
     curr = files[-1]
@@ -524,6 +553,7 @@ def check_shape(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
 def main() -> int:
     report: list[str] = []
     ok = check(report)
+    ok = check_backfill(report) and ok
     ok = check_weekly_numbers(report) and ok
     ok = check_deepdive(report) and ok
     ok = check_headline(report) and ok

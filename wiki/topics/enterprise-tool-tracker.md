@@ -3,14 +3,14 @@ page: "topics/enterprise-tool-tracker"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-04"
+last_updated: "2026-12-12"
 last_news_update: "2026-12-04"
 status_main: "ongoing"
-days_since_news: 8
+days_since_news: 9
 parent: null
 children: "['topics/enterprise-tool-tracker-archive']"
 page_role: "hub"
-days_since_news_subtree: 8
+days_since_news_subtree: 9
 inbound_links: 58
 attribution_count: 57
 attribution_last: "2026-12-04"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-26
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-12-04
 **蒐集邊界：** 僅涵蓋 Claude 相關報導所帶出的企業案例。未提及 Claude 的企業工具決策不在自動蒐集範圍——公開報導本就少見具名企業的內部工具決策，本表為已見報者的彙整，非市場全貌。
 
@@ -274,29 +274,12 @@ Claude Code 是工程師日常編碼工具（CLI），成本隨使用量線性�
 #### 2026-10-01
 - **[新增具名企業，✅ 使用中] Barclays 擴大導入 Claude Code 全行，目標 2026 年底採用率達 50%**：2027 年擴及多數工程師，見上方使用現況表（Anthropic Blog；Bloomberg；PYMNTS）
 
-### 2026-09
-
-#### 2026-09-17
-- **[新增具名企業細節，✅ 使用中] Business Insider：JPMorgan Chase 美國本部Claude Code 設每月 $2,000 支出上限，並推 Devspace 沙箱**：與香港分行退出（06-18）為不同辦公室，已查證 2026-10-07，詳見上方使用現況表（Google News/Business Insider）
-
-#### 2026-09-16
-- **[既有企業新產品線，補充來源] TNGlobal：Rubrik Code Guardian 另支援 MCP，用於 AI agent 情境**：與 09-15 marketscreener.com 首發同一產品，本則首次點名 MCP 整合，未見額外效能數字，詳見上方使用現況表 Rubrik 列（Google News/TNGlobal）
-
-#### 2026-09-15
-- **[新增具名企業，✅ 使用中] Business Insider：Google 開放全體工程師使用 Anthropic 的 Claude**：具體工具範疇（是否限 Claude Code）、部門、上線時程均未見報導細節，見上方使用現況表（Google News/Business Insider）
-- **[既有企業新產品線] marketscreener.com：Rubrik 發布 Rubrik Code Guardian，用 Claude Mythos 5 做程式碼紅隊測試**：既有 Claude Code agent（06-30）之外另一產品線，效能數字未見報導，見上方使用現況表（Google News/marketscreener.com）
-
-#### 2026-09-10
-- **[新增具名企業，✅ 使用中] PR Newswire：T. Rowe Price 宣布擴大在投資流程中使用 Claude 與 Claude Code**：資產管理公司官方新聞稿宣布，marketscreener.com 同日獨立跟進報導；具體整合部門、規模、應用場景均未見細節，見上方使用現況表（Google News/PR Newswire）
-
-#### 2026-09-07
-- **[既有企業擴大採用] FF News：PicPay 整合 Claude 擴大對話式 AI 金融服務**：延續 09-04 已記錄之銀行客服詢問導入，本則報導擴大整合範疇，具體技術細節未見報導，見上方使用現況表 PicPay 列（Google News/FF News）
-
-#### 2026-09-04
-- **[新增具名企業，✅ 使用中] PYMNTS.com：巴西金融科技公司 PicPay 導入 Claude 處理銀行客服詢問**：拉丁美洲市場首見具名金融科技採用案例，見上方使用現況表（Google News/PYMNTS.com）
-
-#### 2026-09-02
-- **[四度確認，非新事實] Wccftech：Samsung 押注以 Claude Code 進行晶片設計**：與 08-14／08-15／08-25 既有記錄同一事實的第四次媒體確認，同篇報導並提及 Claude Fable 5.1 定價（見 [[entities/pricing]]），未見新增晶片設計時程或準確度數字，詳見上方使用現況表 Samsung 列（Google News/Wccftech，2026-09-02）
+### 2026-09（總結，原始條目已移出）
+- **金融**：09-17 JPMorgan Chase 美國本部 Claude Code 每月 $2,000 支出上限並推 Devspace 沙箱（已查證 10-07，與香港分行退出屬不同辦公室）；09-10 T. Rowe Price 擴大使用 Claude 與 Claude Code；09-04 PicPay 導入，09-07 擴大。
+- **Google（09-15）**：Business Insider 稱開放全體工程師使用 Claude，工具範疇與部門未見報導。
+- **Rubrik（09-15、09-16）**：Code Guardian 用 Claude Mythos 5 做程式碼紅隊測試；09-16 TNGlobal 稱另支援 MCP，未見效能數字。
+- **Samsung（09-02）**：Wccftech 為晶片設計案的第四次媒體確認，非新事實，未見新增時程或準確度數字。
+- 原始條目見 [[topics/enterprise-tool-tracker-archive#2026-09]]
 
 ### 2026-08
 
@@ -309,7 +292,7 @@ Claude Code 是工程師日常編碼工具（CLI），成本隨使用量線性�
 #### 2026-08-04～08-22（時段總結）
 
 - **新增具名採用**：Syracuse University 擴大 Claude Enterprise 並納入 Claude Code 與 Cowork（08-07）；Duke University 推出 pay-as-you-go 師生方案（08-18）；Payward（Kraken 母公司）採用受限模型 Mythos 5（08-19）；ReliaQuest 深化技術整合（08-22）。
-- **Samsung 晶片設計（08-14～08-15）**：08-14 Digital Trends 首報（❓），08-15 跨 2 媒體升級為量化採用（「數週壓縮到數天」「驗證一個月縮到兩天」，兩數字並陳），均稱仍會犯嚴重錯誤；後續再確認見 08-25 與 09-02 條目。
+- **Samsung 晶片設計（08-14～08-15）**：08-14 Digital Trends 首報（❓），08-15 跨 2 媒體升級為量化採用（「數週壓縮到數天」「驗證一個月縮到兩天」，兩數字並陳），均稱仍會犯嚴重錯誤；後續再確認見 08-25 條目與上方 2026-09 總結。
 - **退出**：Goldman Sachs、OKX 於香港被切斷 Claude AI 存取（08-20），與 06-18 JPMorgan 香港案同類但成因不同源，見 ⟨Q-03⟩。
 - **ICON 臨床試驗（08-04、08-10）**：Fierce Biotech 二次確認、Clinical Trial Vanguard 評論，均無新增合作規模。
 - **Microsoft（08-06）**：Times of India 稱內部備忘錄再傳對 Anthropic 壞消息，僅標題層級，不改變既有 ❌ 狀態。

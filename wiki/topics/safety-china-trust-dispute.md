@@ -3,14 +3,14 @@ page: "topics/safety-china-trust-dispute"
 kind: "topic"
 status: "monitoring（核心「後門」敘事自 07-10 雙方首度正面否認後未見新進展，轉低頻觀察；新出現的相關但獨立事件見下方說明）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-09-26"
+last_updated: "2026-12-12"
 last_news_update: "2026-07-11"
 status_main: "monitoring"
-days_since_news: 154
+days_since_news: 155
 parent: null
 children: "['topics/safety-china-trust-dispute-archive']"
 page_role: "hub"
-days_since_news_subtree: 154
+days_since_news_subtree: 155
 inbound_links: 17
 attribution_count: 0
 attribution_last: null
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** monitoring（核心「後門」敘事自 07-10 雙方首度正面否認後未見新進展，轉低頻觀察；新出現的相關但獨立事件見下方說明）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-30
-**最後更新：** 2026-09-26
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-07-11
 
 > **本頁記到 2026-07-11 為止**（2026-07-11）
@@ -191,31 +191,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 時序
 
-### 2026-07 時序
-
-#### 2026-07-10
-- Anthropic 首度公開否認中國官方「後門」指控（多家獨立媒體報導）；同日發布「Inviting hard questions」聲明，兩者關聯屬推論，尚未見官方證實或否證
-
-#### 2026-07-09
-- 中國「後門」指控延燒第二天：WSJ/Fox Business/TechRadar/Yahoo Tech 續報導，TechRadar 首次建議解除安裝
-
-#### 2026-07-08
-- 中國工業主管機關正式發布「後門」資安警示（8+ 媒體同步報導）；Yahoo Finance 將 Alibaba 禁令與本次警示並列為同一敘事線（推論）
-
-#### 2026-07-07
-- Anthropic 定調「embedded spyware」指控為內部「實驗」（Malwarebytes）；Alibaba 禁令補細節（改用 Qoder，PYMNTS/Benzinga/BeInCrypto）
-
-#### 2026-07-06
-- Alibaba 禁令經 qz.com/TechRadar/SDxCentral/digitimes 多媒體確認；Meta 同日被曝限制工程師使用 Claude（Yahoo Finance）
-
-#### 2026-07-05
-- The Indian Express 報導 Alibaba 將自 7 月 10 日起禁止員工使用 Claude Code（首報具體生效日）
-
-#### 2026-07-03
-- Alibaba 傳禁用 Claude Code（Reuters 獨家，HN score 313）；FT 同日報導 Anthropic 收緊政策封堵中國企業間接存取管道
-
-#### 2026-07-01～07-02
-- 同形字符隱寫術機制曝光（HN score 2263，thereallo.dev / 36Kr）；dev.to（adioof）獨立提出相似 steganography 指控（07-11 日報二次收錄）
+### 2026-07 時序（總結，原始條目已移出）
+- 07-01～02 同形字符隱寫術機制曝光（thereallo.dev／36Kr，HN score 2263）；dev.to（adioof）另提 steganography 指控，07-11 日報二次收錄。
+- 07-03 Reuters 獨家：Alibaba 傳禁用 Claude Code（HN score 313）；FT 報導 Anthropic 收緊政策、封堵中國企業間接存取管道。07-05 The Indian Express：禁令自 7 月 10 日起生效。
+- 07-06 Alibaba 禁令經 qz.com、TechRadar、SDxCentral、digitimes 多媒體確認；Yahoo Finance 同日曝 Meta 限制工程師使用 Claude。
+- 07-07 Anthropic 定調「embedded spyware」指控為內部「實驗」（Malwarebytes）；Alibaba 禁令補細節，員工改用 Qoder（PYMNTS、Benzinga、BeInCrypto）。
+- 07-08 中國工業主管機關發布正式「後門」資安警示（8+ 媒體）；Yahoo Finance 將 Alibaba 禁令與其並列為同一敘事線（推論）。
+- 07-09 指控延燒第二天（WSJ、Fox Business、TechRadar、Yahoo Tech），TechRadar 首次建議解除安裝。
+- 07-10 Anthropic 首度公開否認中國官方「後門」指控；同日「Inviting hard questions」聲明與否認的關聯，原條目稱屬推論，本頁外交／企業線另有查證。
+- 原始條目見 [[topics/safety-china-trust-dispute-archive#2026-07]]
 
 ### 2026-06（歷史摘要）
 - 06-30，Reddit/HN/vincentschmalbach.com 揭露 v2.1.91 起中國代理偵測程式碼；「embedded spyware」指控首見，完整技術細節見「## 技術指控線」。

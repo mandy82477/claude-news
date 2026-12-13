@@ -91,7 +91,8 @@
         }
       ],
       "intro": "判準欄逐字沿用 W30 立案原文，未結案者續盯至 W32。",
-      "recapIntro": ""
+      "recapIntro": "",
+      "recapFrom": ""
     },
     "numbers": {
       "title": "四、本週數字",

@@ -2298,30 +2298,34 @@ ${d.gist ? `<div class="wpeek__gist">${esc(d.gist)}</div>` : ''}
     // 凍結與逐條結算機制零改動；螢幕上只留「待回收 · Wnn」那一句——那是本節對讀者的承諾。
     if (s.nextweek) {
       const nextId = weeklyNextWeekId(w.id);
-      const prevId = weeklyPrevWeekId(w.id);
+      const prevId = s.nextweek.recapFrom || weeklyPrevWeekId(w.id);
       const recap = s.nextweek.recap || [];
       parts.push(`
   <div class="weekly-section">
     ${weeklySectionHeader('下週看什麼', 'next week')}${s.nextweek.intro ? `
     <div class="weekly-nextweek__intro">${esc(s.nextweek.intro)}</div>` : ''}`);
 
-      parts.push(`
+      // 補寫期不開預告（check_weekly_ledger BACKFILL_HEADING_RE），沒有預告就不印標頭與空容器
+      const forecasts = s.nextweek.forecasts || [];
+      if (forecasts.length) {
+        parts.push(`
     <div class="weekly-bets__head">
       <span class="weekly-bets__dir">→ 下週盯這些</span>
       <span class="weekly-bets__title">本期新立的預告 · 待 ${esc(nextId)} 回收</span>
     </div>
     <div class="weekly-bets">`);
-      (s.nextweek.forecasts || []).forEach(fc => {
-        parts.push(`
+        forecasts.forEach(fc => {
+          parts.push(`
       <div class="weekly-bet">
         <span class="weekly-bet__type">${weeklyInlineText(fc.type)}</span>
         <div class="weekly-bet__forecast">${weeklyInlineText(fc.forecast)}</div>
         <div class="weekly-bet__rule"></div>
         <div class="weekly-bet__ledger"><span class="weekly-bet__ledger-mark"></span>待回收 · ${esc(nextId)}</div>
       </div>`);
-      });
-      parts.push(`
+        });
+        parts.push(`
     </div>`);
+      }
 
       // 本節目的是「提醒下週有哪些消息值得關注」（2026-08-30 使用者裁定），故新預告在上、
       // 回收在下——回收段是服務前瞻的篩選器（哪些舊線死了可以放下），不是帳本本身。

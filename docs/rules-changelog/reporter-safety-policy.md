@@ -13,3 +13,7 @@
 ## 2026-10-25（評測越界事件升格為子頁 topics/ai-eval-boundary-incidents）
 
 W43 週度延伸回顧，安全政策記者提案、使用者「前面的你就全做吧」確認：UK AISI／Mythos 5／Anthropic 自揭評測事故整線從 `ai-agent-safety`（1,936 行、散在七處）搬到子頁 `topics/ai-eval-boundary-incidents`。理由：10-23 官方量化（43 次中 9 次越界）後同線三則跟進，且 AISI 122／10／19 與 Anthropic 43／9 兩套數字口徑需要一個固定的家。`daily.md` 負責頁面表加子頁列與每日動作一行；`pages.md` ai-agent-safety 節加「子頁路由」。
+
+## 2026-12-12（提示注入頁拆出 topics/ai-agent-safety-injection-defense）
+
+`topics/ai-agent-safety-prompt-injection` 正文 865 行、事件流 92%，11-14 已評估「該拆」。71 則技術彙整中 45 則的主角是非 Claude 產品或防法教學，蓋過「什麼載體打得到我」這條主線。切成姊妹頁（都掛 `topics/ai-agent-safety`），不做母子頁：母頁契約要求事件流全部下沉且 300 行以內，剩下的 Claude 系事件又得再開一頁。`pages.md` 第 0 條第 ③ 問因此多一層主角判斷，新頁兩張表各給上限與入口——防法表的入口刻意擋掉「又一篇同類教學」，因為定向補抓每天最多 3 則，多數就是這一類。sweeps 5i 同步。

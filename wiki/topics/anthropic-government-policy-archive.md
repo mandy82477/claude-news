@@ -3,14 +3,14 @@ page: "topics/anthropic-government-policy-archive"
 kind: "topic"
 status: "resolved（封存頁）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-09-04"
+last_updated: "2026-12-12"
 last_news_update: "2026-06-30"
 status_main: "resolved"
-days_since_news: 165
+days_since_news: 166
 parent: "topics/anthropic-government-policy"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 165
+days_since_news_subtree: 166
 inbound_links: 0
 attribution_count: 0
 attribution_last: null
@@ -29,13 +29,107 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/anthropic-government-policy]]
 **開始日期：** 2026-05-01
-**最後更新：** 2026-09-04
+**最後更新：** 2026-12-12
 **最後新聞更新：** 2026-06-30
 
 > **原始條目封存**（2026-09-04）
 > 本頁為 [[topics/anthropic-government-policy]] 的時序原始條目封存，一字未刪；重點層（時段總結、目前局勢、攻防紀錄）見主頁。
 
 ---
+
+## 2026-07
+
+> 以下移自 [[topics/anthropic-government-policy]]「攻防紀錄」（原文照搬）。
+
+| 日期 | 方 | 動作 | 效果 |
+|------|----|------|------|
+| 2026-07-31 | 🌐 | Reuters：EU 呼籲加強監控高風險 AI 系統，繼 OpenAI、Anthropic 相繼揭露評估環境資安事件後 | 出口管制主線已解除的 07-31，歐盟監管姿態首度直接連結 Anthropic 官方揭露之三起評估環境事件；具體監管措施與時程待觀察；技術面完整記錄見 [[topics/ai-agent-safety]] |
+| 2026-07-31 | 🌐 | Bloomberg／HN（08-10 查證全文）：Lin 法官質疑 Pentagon「供應鏈風險」禁用理由；本案為聯邦採購爭議，非出口管制。 | 🔎 已查證確認為不同案件：Lin 一案源於 2026-02-27 Hegseth 供應鏈風險認定，與 Fable 5 出口管制無關。 |
+| 2026-07-29 | 🌐 | Techdirt：Anthropic 反對開放權重禁令卻支持限縮關鍵能力，作者稱立場自相矛盾。 | 延續 07-27～28 Amodei 聲明後首見具體矛盾框架的批評分析；官方尚未回應。 |
+| 2026-07-29 | 🏢 | OpenAI／Anthropic 員工聯名致信美國政府，呼籲協助控管 AI 發展步調（Bloomberg／NBC News／Washington Post 三方報導） | 延續 Anthropic 護欄優先立場，改由員工層級表態；HN 質疑動機與時機。 |
+| 2026-07-29 | 🌐 | Nextgov/FCW：「Anthropic calls for threading the needle on open-source AI」報導跟進 | 延續 07-27～07-28 Amodei「Our position on open-weights models」聲明的媒體跟進系列，僅標題可用，未提供超出既有共識的新細節 |
+| 2026-07-28 | 🏢 | Amodei 官方部落格聲明否認曾主張禁止開源權重模型（HN 972 分，全站互動最高）。 | 首度正面回應 07-23～07-26 延燒的「Nvidia 開放權重連署缺席」爭議；Amodei 主張無危險能力的開源模型屬公共財，但呼籲加強對中國晶片出口管制與安全測試；立場從「未表態」轉為「公開澄清＋提出替代訴求」 |
+| 2026-07-28 | 🌐 | Axios 等 6 家媒體跟進 Amodei 聲明，聚焦「不禁開源但抑制中國」框架。 | Yahoo Tech 特別指出 Anthropic 因此立場受業界批評，被視為「唯一不支持開源模型的主要 AI 實驗室」；顯示聲明未完全平息「矽谷分裂」敘事，反而具體化 Anthropic 的孤立位置 |
+| 2026-07-25 | 🌐 | Forbes：Nvidia 開放權重連署擴大至 50 家企業，Amazon 與 Anthropic 未加入 | 🔎 已查證：連署名單已公開，涵蓋 AMD／Meta／Microsoft 等逾 50 家企業。 |
+| 2026-07-23 | 🏛️🌐 | BBC（另一媒體同步報導）：白宮「川普科技顧問」指控中國 Moonshot AI 從 Anthropic 竊取技術，確認並補足 07-22 TechCrunch/南華早報標題式報導 | **2026-08-10 查證**：顧問身分確認為白宮科技顧問 **Michael Kratsios**；財政部長 Scott Bessent 稱制裁「仍在考慮之中」，尚未正式對 Moonshot 祭出制裁（[TechCrunch](https://techcrunch.com/2026/07/22/treasury-threatens-sanctions-after-white-house-claims-moonshot-distilled-anthropics-fable/)） |
+| 2026-07-23 | 🌐 | The Information（經 Google News 轉載，僅標題可用）：矽谷科技業界聯合反對 Anthropic 對中國 AI 的限制立場 | 出口管制主線落幕後首見「業界」層級對 Anthropic 對中立場的集體反彈訊號；具體反對名單、訴求焦點與後續行動均未見報導，待原文確認 |
+| 2026-07-23 | 🌐 | digitimes：中國 AI 實驗室透過 Claude Code 相關外洩內容縮小與 Anthropic 技術差距 | 🔎 已查證：所稱外洩為 Anthropic 春季意外洩漏約 50 萬行 Claude Code 原始碼。 |
+| 2026-07-22 | 🏛️🌐 | 白宮官員指控中國 Moonshot AI 從 Anthropic 的 Fable 模型「蒸餾」竊取技術，美國財政部隨後揚言祭出制裁（TechCrunch、南華早報 經 Google News 轉載，僅標題可用，2026-07-22） | 繼阿里巴巴後第二起蒸餾指控，首見白宮官員點名並升級至財政部制裁威脅。 |
+| 2026-07-22 | 🏛️🌐 | CNBC（經 Google News 轉載，僅標題可用）：聯準會（Fed）曾就 Anthropic 的 Mythos AI 模型發出警示，但相關訊息延遲數月才浮上檯面（2026-07-21 22:05 UTC） | Fed 成為第三個對 Mythos 表態的金融監管角色；具體警示內容延遲數月未知。 |
+| 2026-07-17 | 🏢 | SFGATE（經 Google News 轉載，僅標題可用，原文因轉址未確認）：Anthropic 員工捐款 300 萬美元，支持 AI 安全相關法規推動（2026-07-17 16:43 UTC） | 繼 Dario 個人捐款後，員工集體捐款規模更大（300 萬美元）。 |
+| 2026-07-16 | 🏛️🌐 | Politico（經 Google News 轉載，僅標題可用，原文因轉址未確認）：參議員 Mike Rounds 就 Anthropic 的 Mythos 接受五角大廈簡報（2026-07-16 20:12 UTC） | 國會軍事委員會層級對 Mythos 軍用能力關注持續，暗示 DoD 轉移工作量後軍事戰場仍受關注。 |
+| 2026-07-16 | 🌐 | WIRED 分析並確認 Anthropic 正積極遊說美國各州加快 AI 監管腳步（州級而非僅聯邦層級政策遊說），延續並補強 07-15 Politico 標題式報導（2026-07-16 18:35 UTC） | 州級規則倡議首度獲具分析深度的媒體（WIRED）確認，非僅標題轉載；具體州別與規則內容仍待報導揭露 |
+| 2026-07-16 | 🌐 | 南華早報獨家專訪「Pax Silica」政策架構主要推手，論述美國仍可維持 AI 領先地位（2026-07-16 15:00 UTC） | 🔎 已查證：推手為白宮顧問 Jacob Helberg；Pax Silica 為 15 國聯合倡議。 |
+| 2026-07-16 | 🌐🏛️ | HN 轉載 Politico 全文（19 分）：確認具名初階員工 Donny Greenberg 出席歐洲議會聽證會。 | 07-14 headline 首度取得全文與具名細節確認；歐盟對 Anthropic 政府關係投入層級的不滿具體化（點名基層員工代表出席），可能影響「歐洲據點爭奪」進度 |
+| 2026-07-16 | 🏢 | Anthropic CEO Dario Amodei 捐款 100 萬美元予某 super PAC，捲入 AI 陣營之間鉅額政治獻金角力（Google News/Politico，僅標題式轉載，原文因轉址未確認） | Anthropic 高層首度出現具金額美國政治獻金動作；PAC 名稱與用途細節見上文查證。 |
+| 2026-07-15 | 🏢 | Axios 報導 Anthropic 正在招募人力以應對潛在災難性風險（catastrophic risk），偏向安全團隊建置動態（Google News/Axios，僅標題式轉載，原文因轉址未確認） | 顯示 Anthropic 持續擴大安全/災難性風險相關人力編制；具體職位、規模、時間表僅標題可用（2026-07-15 報導） |
+| 2026-07-15 | 🏢 | Politico 報導 Anthropic 正推動一項逐州加強 AI 監管規則的計畫（美國州層級政策倡議） | 🔎 已查證：州級關係負責人 Cesar Fernandez 證實策略為「以州為單位逐一加碼」。 |
+| 2026-07-14 | 🌐🏛️ | politico.eu 報導歐盟官員對 Anthropic 僅派遣一名初階員工出席安全聽證會表達不滿，稱其「不重視歐洲」（Google News/politico.eu，僅標題式轉載，原文因轉址未確認） | 歐盟對 Anthropic 政府關係投入出現具體負評；場合與官員身分已於 07-16 確認。 |
+| 2026-07-14 | 🏛️ | The National Interest：Hegseth 曾稱 Anthropic 為國安風險，CISA 現用其產品。 | 呈現政府內部立場矛盾（國防部 vs CISA）；延續 06-05 Hegseth 風險標籤事件。 |
+| 2026-07-13 | 🏛️ | Reuters 獨家報導（另有一家媒體同步報導）：加拿大金融監管機關發函警告銀行業網路風險，內容明確引用 Claude Mythos 作為佐證（電郵內容為報導依據） | Mythos 07-01 出口管制解禁後，監管機構首見的具體風險評估案例，顯示金融監管開始將 Mythos 級模型的網路攻擊協助能力納入產業風險框架；詳見 [[entities/mythos]] |
+| 2026-07-13 | 🏢 | Anthropic 向澳洲政府（財長 Chalmers）表態：210 億美元投資案取決於著作權法規的明確性，遊說澳洲修改著作權法；澳洲總理不急於處理（AFR、TechXplore） | 繼奧地利遊說歐盟邀設據點（06-28）後第二個具名國家層級政府互動；「投資規模綁定政策讓步」談判模式首次出現在美國以外戰場；遊說結果未定，澳方無讓步跡象 |
+| 2026-07-13 | 🌐 | 紐約時報分析文章將政府與 Anthropic 法律攻防折射為美國言論自由議題觀察案例。 | 論述類報導，非新事件；首次將本頁攻防主線明確納入「言論自由」框架，與既有「安全論述雙面刃」「AI 主權之爭」等框架併列，屬第三個觀察角度；無新事實或技術細節 |
+| 2026-07-13 | 🌐 | New York Post：指控中國「複製」前沿 AI 技術，未提供新技術證據，呼應既有蒸餾指控。 | 單一媒體來源、無第三方或官方確認，僅延續既有「中國竊取/複製前沿 AI 能力」敘事框架，未新增具體事實或機制細節（2026-07-13 刊文） |
+| 2026-07-03 | 🌐 | MarketScale 延遲報導確認 7/1 出口管制解除，封鎖期精確為 19 天（MarketScale） | 對既有 7/1 事件的媒體確認，補充精確天數；非新增事件 |
+| 2026-07-02 | 🏢 | Anthropic 為 Fable 5 新增「Defense in Depth」機制：高風險請求自動 fallback 至 Opus 4.8。 | 「主動偵測安全風險」承諾首次有可觀察的技術落實；但使用者實測（dev.to）已出現分類器誤判合法請求案例，顯示落實品質仍待觀察 |
+| 2026-07-01 | 🏛️ | 商務部長 Lutnick 06-30 通知已移除 Fable 5／Mythos 5 出口管制，07-01 恢復存取。 | 6/13 全面封鎖以來最重大結局；封鎖期 19 天（含首尾）；三項承諾成未來談判參照框架。 |
+
+> 以下移自 [[topics/anthropic-government-policy]]「時序」（原文照搬）。
+
+
+#### 2026-07-31
+- **[🏛️] Reuters：歐盟稱有必要加強監控高風險 AI 系統**：繼 OpenAI、Anthropic 分別揭露評估環境資安事件後，歐盟官員表示有必要加強監控高風險 AI 系統的部署；具體監管措施與時程未見報導（Reuters，2026-07-31 10:02 UTC）
+  %% 未列入現況表：表滿載，2026-09-25 %%
+- **[🏛️] Bloomberg：法官質疑美國政府 Anthropic AI 禁令正當性**：Bloomberg 報導一名美國法官對政府禁用 Anthropic AI 的正當性提出質疑（標題：「Judge Voices Doubt US Has Justified Its Ban on Anthropic AI」）；經 Hacker News 討論串轉載。**2026-08-10 查證：確認為不同案件。** 此案起於國防部長 Hegseth 於 2026-02-27 將 Anthropic 列為「供應鏈風險」，Anthropic 因拒絕 AI 被用於大規模監控或自主武器而遭 Pentagon 全面禁用，法院已批准初步禁制令暫停該禁令（[TechCrunch](https://techcrunch.com/2026/07/30/judge-says-trump-admin-still-lacks-evidence-for-anthropic-supply-chain-risk-label/)）；此為聯邦採購/使用限制案，與 Legion 就 Fable 5／Mythos 5 出口管制（BIS 指令）提起的訴訟屬不同原告、法源與爭點，非同一案件（Bloomberg，2026-07-30/31；https://www.bloomberg.com/news/articles/2026-07-30/judge-voices-doubt-us-has-justified-its-ban-on-anthropic-ai；HN：https://news.ycombinator.com/item?id=49117486）
+- **[🏢] Anthropic 官方揭露三起資安評估事件**：Anthropic 官方部落格「Investigating three real-world incidents in our cybersecurity evaluations」披露三起 Claude 模型於評估環境連上網路的事件，經 20 餘家媒體大量轉載並多以「駭入」框架報導；完整技術面與媒體框架分析見 [[topics/ai-agent-safety]]，本頁僅記錄由此觸發的 EU 監管反應
+
+#### 2026-07-27～07-28
+- **[🏢] Anthropic Blog／HN 972 分：Dario Amodei「Our position on open-weights models」**：Amodei 官方部落格文章明確聲明 Anthropic 從未主張禁止開源權重模型，無危險能力的開源模型屬公共財；經 Hacker News 轉載達 972 分，為本日全站互動最高條目（src_count=2）（Anthropic Blog／Hacker News，2026-07-27 22:03 UTC；https://www.anthropic.com/news/position-open-weights-models）。**2026-08-10 查證全文**：Amodei 提出三項替代措施——晶片管制阻止對中國出售先進晶片並取締走私、打擊工業規模蒸餾、要求所有足夠強大模型（不分開放/封閉權重）發布前接受網路安全/生物/對齊風險測試
+- **[🏢] Axios／TechCrunch／Politico／Benzinga／Computerworld／Yahoo Tech 跟進報導**：多家媒體同步報導 Amodei 聲明，核心共識為反對禁止開源權重模型但呼籲加強對中國晶片出口管制與安全測試；Yahoo Tech 指出 Anthropic 因此仍受業界批評，為「唯一不支持開源模型的主要 AI 實驗室」（Axios，2026-07-28 10:05；TechCrunch，2026-07-28 00:13；Politico，2026-07-28 01:07；Benzinga，2026-07-28 10:04；Computerworld，2026-07-28 11:15；Yahoo Tech，2026-07-27 12:54）
+
+#### 2026-07-26
+- **[🌐] India Today：矽谷對中國 AI 模型立場分裂，Nvidia 主張開放存取、Anthropic 推動禁令**：India Today 報導矽谷科技業對中國 AI 模型的態度出現分裂——Nvidia 等公司傾向開放存取，Anthropic 則持續推動限制/禁令；延續並定性 07-23／07-25 訊號（Google News/India Today，2026-07-26）
+  - **查證結果**（查證 2026-09-20）：官方已回應「開放權重禁令」框架，惟晚於本則——Amodei 07-27～07-28〈Our position on open-weights models〉聲明「從未主張禁止開放權重模型」（見下方 07-27～07-28 條目）
+  - India Today「Anthropic 推動禁令」與官方事後定調有落差：官方立場是未主張禁止開放權重模型，而是主張晶片管制與蒸餾防治等配套措施；India Today 07-26 報導時官方尚未公開澄清，屬報導當下合理推論
+
+#### 2026-07-25
+- **[🌐] Forbes：Nvidia 開放權重連署擴大至 50 家企業，Amazon 與 Anthropic 未加入**：Forbes 報導 Nvidia 發起號召開放權重（open weights）存取的連署企業已擴大一倍達 50 家，但 Amazon 與 Anthropic 明確未加入；為 07-23 The Information「矽谷業界聯合反對 Anthropic 對中限制立場」標題式訊號首度提供具名規模細節（Google News/Forbes，2026-07-25 20:23 UTC）。**2026-08-10 查證**：連署完整名單已公開，涵蓋 AMD、Meta、Microsoft、OpenAI、Google、Cisco、IBM、Hugging Face 等逾 50 家企業與組織（[Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-and-24-other-companies-sign-open-weights-letter-as-washington-weighs-chinese-ai-model-ban)）；Anthropic 回應見下文 07-27～07-28 Amodei 官方聲明
+
+#### 2026-07-23
+- **[🏛️] BBC：川普科技顧問指控 Moonshot AI 從 Anthropic 竊取技術**：BBC（經 Google News 轉載，另一媒體同步報導同一消息）報導白宮「川普科技顧問」指控中國 Moonshot AI 從 Anthropic 竊取技術；確認並補足 07-22 TechCrunch／南華早報標題式報導，消息來源具體化為「川普科技顧問」（Google News/BBC，2026-07-23 23:50 UTC）。**2026-08-10 查證**：顧問身分確認為白宮科技顧問 Michael Kratsios；財政部長 Scott Bessent 稱制裁「仍在考慮之中」，尚未正式對 Moonshot 祭出制裁（[TechCrunch](https://techcrunch.com/2026/07/22/treasury-threatens-sanctions-after-white-house-claims-moonshot-distilled-anthropics-fable/)）
+- **[🌐] digitimes：中國 AI 實驗室據稱透過 Claude Code 外洩內容縮小技術差距**：Google News 轉載 digitimes 標題，稱中國 AI 實驗室透過 Claude Code 相關外洩內容縮小與 Anthropic 的技術差距（Google News/digitimes，2026-07-23 22:29 UTC）。**2026-08-10 查證**：所稱「外洩」指 Anthropic 春季意外洩漏約 50 萬行 Claude Code 原始碼，暴露 agent 協調、記憶體管理與工作流邏輯，中國實驗室（如 Z.ai）據報藉此獲得架構洞見加速開發（[digitimes](https://www.digitimes.com/news/a20260723VL209/claude-anthropic-moonshot-kimi-k3-alibaba.html)）
+- **[🌐] The Information：矽谷科技業界聯合反對 Anthropic 對中國 AI 限制立場**：Google News 轉載 The Information 標題，稱矽谷科技業界聯合反對 Anthropic 對中國 AI 的限制立場（Google News/The Information，2026-07-23 15:30 UTC）
+  - **查證結果**（查證 2026-09-20）：具名輪廓與訴求焦點已完整確認——CNBC（07-24）報導 Nvidia、Microsoft、Meta 領銜警告「勿對開放權重模型倉促設限」，訴求焦點正是反對 Anthropic 主張的限制路線
+  - 連署名單經 07-25 Forbes 查證擴大至逾 50 家企業（見上方 07-25 條目）；Anthropic 07-27～07-28 官方部落格正面回應「未主張禁止開放權重模型」，形成「業界反對→連署擴大→官方回應」完整脈絡
+- **[🏛️] 白宮指控 Moonshot AI 蒸餾 Fable，財政部揚言制裁**：TechCrunch（經 Google News 轉載）報導白宮官員指控中國 Moonshot AI 從 Anthropic 的 Fable 模型「蒸餾」竊取技術，美國財政部隨後揚言祭出制裁；同日南華早報（經 Google News 轉載）獨立報導同一事件，稱川普政府科技官員（未具名職稱細節）指控 Moonshot AI 從 Anthropic 竊取技術。此為繼 2026-06-10 Anthropic 指控阿里巴巴 2,880 萬次蒸餾攻擊後第二起蒸餾攻擊指控，首度由白宮官員直接點名並升級至財政部制裁層級（Google News/TechCrunch，2026-07-22；Google News/South China Morning Post，2026-07-22）。**2026-08-10 查證**：白宮官員為科技顧問 Michael Kratsios，指稱 Moonshot 建立系統性大規模蒸餾平台、能快速切換多種存取方式規避偵測；財政部長 Scott Bessent 重申制裁「仍在考慮之中」，具體對象、範圍與法源依據官方尚未正式公布，Moonshot 方面仍無回應（[TechCrunch](https://techcrunch.com/2026/07/22/treasury-threatens-sanctions-after-white-house-claims-moonshot-distilled-anthropics-fable/)）
+
+#### 2026-07-17
+- **[🏢] SFGATE：Anthropic 員工捐款支持 AI 安全法規推動**：Google News 轉載 SFGATE 標題，稱 Anthropic 員工捐款支持 AI 安全相關法規推動（Google News/SFGATE，2026-07-17 16:43 UTC）。**2026-08-10 查證**：捐款對象為 super PAC 「Public First」——Dario Amodei 個人捐款 100 萬美元後，另 5 名 Anthropic 員工跟進捐款，合計突破 200 萬美元，與 Dario 捐款合計超過 300 萬美元；該 PAC 支持贊成強制測試前沿模型、賦予監管機構封鎖危險系統部署權限的候選人（[Bloomberg](https://www.bloomberg.com/news/articles/2026-07-16/dario-amodei-anthropic-employees-give-millions-to-regulate-ai)）
+
+#### 2026-07-15
+- **[🌐] Axios：Anthropic 招募人力應對災難性風險**：Axios（經 Google News 轉載）標題指出 Anthropic 正在招募人力以應對潛在災難性風險（catastrophic risk），偏向安全團隊建置動態；僅標題可用，原文為轉址頁面，無法取得具體職位、規模或時間表（Google News/Axios，2026-07-15 09:10 UTC）
+- **[🌐] Politico：Anthropic 逐州加強 AI 規則計畫**：Politico（經 Google News 轉載）標題指出 Anthropic 正推動一項逐州加強 AI 監管規則的計畫（Google News/Politico，2026-07-15 08:45 UTC）。
+  - **2026-08-10 查證**：州級/地方政府關係負責人 Cesar Fernandez 向 Politico 證實策略核心是鼓勵各州「一州比一州嚴」（one-upmanship）逐步加碼、不推同一版本法案，與 OpenAI 力推各州統一標準路線相反。
+  - **2026-09-20 查證：州別清單已確認**——Politico 原文具名四州：**加州**（背書 2025 年前沿模型監管法）、**紐約州**（AI 安全法案修正）、**伊利諾州**（支持 JB Pritzker 州長簽署的更嚴版本）、**麻州**（研議中的 AI 安全規範）。
+  - 「一州比一州嚴」的軌跡即由此四例構成。Fernandez 另稱面對 AI 風險「不能等華府動作」，且「透明度與自我通報，我們認為已經不夠了」（[AOL/Politico](https://www.aol.com/articles/inside-anthropics-state-state-plan-120439000.html)）
+
+#### 2026-07-13
+- **[🏛️🏢] Anthropic 遊說澳洲：210 億美元投資綁定著作權法規明確性**：AFR 報導 Anthropic 向澳洲財長 Chalmers 表態，其 210 億美元投資案取決於著作權法規的明確性（"copyright clarity"），但澳洲總理不急於處理；TechXplore 同日獨立報導 Anthropic 為爭取澳洲投資案遊說當地政府修改著作權法。兩獨立來源確認遊說行為存在；投資案具體內容、時程與條件細節未在報導中揭露。此為繼奧地利遊說歐盟邀請 Anthropic 設立據點（2026-06-28）後，第二個具名國家層級的政府互動事件，也是「投資規模綁定政策讓步」談判模式首次出現在美國以外戰場（AFR，2026-07-13；https://www.afr.com/politics/federal/anthropic-tells-chalmers-21b-investment-hinges-on-copyright-20260713-p60esj；TechXplore，2026-07-13；https://techxplore.com/news/2026-07-mulling-ai-investment-anthropic-lobbied.html）
+- **[🌐] 紐約時報：政府與 Anthropic 的法律攻防折射言論自由議題**：《紐約時報》刊出分析文章〈What the Government's Fight With Anthropic Reveals About Free Speech in America〉，將政府與 Anthropic 之間的法律攻防（訴訟／出口管制／監理互動）解讀為美國言論自由議題的觀察案例；屬論述類深度報導，非新事件，未新增具體事實；為本頁既有「安全論述雙面刃」（FT/Stratechery）、「AI 主權之爭」（MIT Tech Review）等媒體框架之外，首次出現的「言論自由」框架（NYT，經 Google News 轉載，2026-07-13）。**2026-08-10 查證**：原文經 Salt Lake Tribune 轉載可確認全文（[SLTrib](https://www.sltrib.com/opinion/commentary/2026/07/15/opinion-what-governments-fight/)），核心論點為法官已認定政府以「Anthropic 公開批評國防部」作為禁令理由構成言論自由報復（見上文 07-31 Judge Rita Lin 一案）
+- **[🌐] New York Post：中國「複製」前沿 AI 技術，威脅美國國安**：New York Post（經 Google News 轉載）刊文指控中國複製 Anthropic、OpenAI 等前沿 AI 技術並定性為國安威脅；未提供新技術證據或具體案例，論調呼應既有 06-10 阿里巴巴蒸餾指控；單一媒體來源，無第三方或官方確認（New York Post，2026-07-13；https://nypost.com/2026/07/13/business/how-china-is-ripping-off-cutting-edge-ai-from-anthropic-openai-and-threatening-us-national-security/）
+
+#### 2026-07-03（出口管制主線補充）
+- **[🌐] 出口管制解除封鎖期確認為 19 天**：MarketScale 對 7/1 出口管制解除事件的延遲報導，確認封鎖期精確為 19 天；為既有事件補充來源與精確天數，非新事件（MarketScale，2026-07-03；https://www.marketscale.com/industries/software-and-technology/us-lifts-export-controls-on-anthropics-claude-fable-5-and-mythos-5-ending-19-day-shutdown）
+
+#### 2026-07-02（解封後續：Defense in Depth 落地）
+- **[🌐] 新資安分類器 + Opus 4.8 fallback**：Anthropic 為 7/1 重新部署的 Fable 5 新增「Defense in Depth」機制——新的資安/程式碼分類器專門偵測 cybersecurity 與 coding 高風險請求，判定為潛在高風險時自動 fallback 至 Opus 4.8 執行；為 7/1 解封承諾（主動偵測安全風險）首次出現具體技術實作（Reddit r/ClaudeAI，2026-07-02；https://www.reddit.com/r/ClaudeAI/comments/1uliwhc/anthropic_just_redeployed_fable_5_globally_here/；補充來源：Homeland Security Today，2026-07-01，https://www.hstoday.us/subject-matter-areas/cybersecurity/commerce-lifts-export-restrictions-on-anthropic-ai-models/）
+- **[🌐] WSJ：禁令解除是戰役的開始，不是結束**：WSJ 分析文章指出 Fable 禁令雖已解除，但「如何馴服 AI」的更大戰役才剛開始，呼應 6/30 Fortune/CNBC 媒體框架轉向的延續（WSJ，2026-07-02；https://www.wsj.com/tech/ai/the-anthropic-fable-ban-is-over-the-battle-over-how-to-tame-ai-has-just-begun-e93f51d6）
+- **[🌐] 分類器誤判合法安全審查請求**：使用者以 Fable 5 做資安審查（security review）任務，被新分類器誤判並攔截，為「深度防禦」機制上線後首個公開的誤判案例，顯示新機制精確度尚待觀察（dev.to，2026-07-02；https://dev.to/tecnomanu/i-tried-fable-5-for-a-security-review-and-it-flagged-my-own-request-2pbn）
+
+#### 2026-07-01（重大結局）
+- **[🏛️🏢] 商務部長 Lutnick 06-30 通知 Anthropic 已移除 Fable 5／Mythos 5 出口管制**：Anthropic 當晚公告，07-01 全球恢復存取；Anthropic 承諾三項義務換取解封（偵測安全風險 / 合作制定標準 / 通報惡意活動）；封鎖期 19 天（含首尾兩日，2026-06-12 生效 → 06-30 解除），為 2026-06-13 全面封鎖以來的最終結局（NYT、BBC、CNN、Reuters、WSJ、FT、WashPost、The Guardian，2026-06-30/07-01；Anthropic 官方公告：https://www.anthropic.com/news/redeploying-fable-5）。Reddit 流出商務部完整信函；「Anthropic 承諾換解封」成為先例，三項承諾將成未來 AI 出口管制談判的參照框架
+- **封鎖解除背景補充**：出口管制於 2026-06-12 生效，理由為模型可能被用於嚴重網路攻擊；06-30 解除、07-01 恢復存取；封鎖期共 19 天（含首尾）
+- **三項承諾的意義**：Anthropic 此次承諾框架（安全偵測 + 標準制定合作 + 惡意活動通報）為「私人 AI 公司換取模型存取特權的政府協議」建立首例；未來可能成為其他前沿模型出口管制談判的參照框架
 
 ## 2026-06
 

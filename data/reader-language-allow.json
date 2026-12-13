@@ -191,6 +191,12 @@
    "term": "表格操作句",
    "line_contains": "詳見上方使用現況表",
    "reason": "封存頁原文照搬，「上方使用現況表」指主頁該表；2026-11-22 蒸餾 2026-08 時段搬入 archive 時新位置新增命中，原文於主頁時已在基線（一字不刪原則）"
+  },
+  {
+   "page": "topics/anthropic-business-archive",
+   "term": "表格操作句",
+   "line_contains": "「還沒過去的風險」表新增列",
+   "reason": "封存頁原文照搬，指主頁 topics/anthropic-business-risks 該表；2026-12-12 蒸餾 2026-09 時段搬入 archive 時新位置新增命中，原文於主頁時已在基線（一字不刪原則）"
   }
  ]
 }
