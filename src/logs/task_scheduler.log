@@ -1975,3 +1975,5 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Sat 2026/12/12 22:59:10.00] Single push done (news + wiki + web)
 [Sat 2026/12/12 22:59:10.00] === Pipeline complete (agent) ===
 [cloud daily-news-pipeline-cloud STARTED 2026-12-13T12:07:40Z]
+[週日 2026/12/13 12:08:29.00] === Agent pipeline start (2026-12-13) ===
+[週日 2026/12/13 12:08:29.00] ABORTED: src/gathered_archive/2026-12-13.json 不存在（Step 1a cp 失敗），src/gathered_items.json 仍為舊資料 date=2026-12-12 items=51，非目標日期的新鮮資料，正確中止（非 backfill，不自動重抓，交下一班或資料到齊後接手）
