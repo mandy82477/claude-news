@@ -12,8 +12,8 @@ children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 86
-attribution_count: 383
-attribution_last: "2026-12-12"
+attribution_count: 385
+attribution_last: "2026-12-13"
 top_source: "blog"
 pending_count: 9
 pending_overdue: 0

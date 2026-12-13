@@ -12,8 +12,8 @@ children: "['topics/community-cost', 'topics/community-guardrails', 'topics/comm
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 53
-attribution_count: 274
-attribution_last: "2026-12-09"
+attribution_count: 278
+attribution_last: "2026-12-13"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0

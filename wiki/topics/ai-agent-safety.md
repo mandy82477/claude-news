@@ -12,8 +12,8 @@ children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 't
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 140
-attribution_count: 315
-attribution_last: "2026-12-06"
+attribution_count: 316
+attribution_last: "2026-12-13"
 top_source: "google-news"
 pending_count: 3
 pending_overdue: 0
