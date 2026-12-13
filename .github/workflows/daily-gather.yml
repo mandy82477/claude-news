@@ -18,8 +18,6 @@ on:
     # 10–11 小時導致的下游中止。它被移除，因為那是在**增加生產者**來繞開根因——
     # 根因是下游只排一班、又用時鐘猜資料到了沒。改法是讓下游一天排三班重試
     # （12/17/22 UTC），資料到了就做、沒到留給下一班——不是在這裡加班次。
-    # 若哪天「同日送達」變成硬需求，加回 `- cron: "17 0 * * *"` 即可——但要先確認
-    # 兩班的**最晚**那班仍蓋得過變異（src/tests/test_daily_gather_schedule.py 會驗）。
     #
     # 分鐘刻意避開整點（2026-08-29）：GitHub 官方文件明載 schedule 事件會在高負載
     # 時延遲，而「每個整點的開始」正是高負載時段，並建議把排程移到整點以外的分鐘。
@@ -27,25 +25,25 @@ on:
     # 站在最擠的隊伍裡。改為 :17 / :23 不保證解決 10 小時級的延遲（官方事件記錄
     # 顯示 08-27／08-28 的延遲期間並無未結案的 Actions 事件，成因未明），但這是
     # 官方指名的緩解手段且零成本。
-    # 03:23 UTC = 11:23 Asia/Taipei（2026-12-05 由 10:23 提早 7 小時）。GitHub 對本 repo
-    # 的排程派工延遲已是常態而非偶發：2026-10-05～12-04 共 60 次 schedule 無一準時，
-    # 延遲 +2.3～+13.1 小時（中位 +7.1、p90 +10.0），另有一天整班延到隔日（12-01 那班
-    # 12-02 08:06 才派）。10:23 起跑時中位數落地 17:30 UTC，第一班 12:00 幾乎天天空跑，
-    # 11-30 延遲 +13.1h 更晚過最後一班 22:00，整天沒日報。提早後中位數落地 10:30 UTC，
-    # 由 12:00 班接手；最後一班涵蓋 +18.6 小時。這不是加大緩衝：送達反而提早（多數日
-    # 台北 20:00 前後），常態日空等由 src/tests/test_daily_gather_schedule.py 以實測中位
-    # 延遲計算並設上限。
-    # 下游雲端 routine 一天排三班重試（12/17/22 UTC），資料到了就做、沒到留給下一班；
-    # 但料若晚過最後一班，該日仍會整天沒日報（11-30 實例），所以本班的時間點**仍是**
-    # 正確性依賴：它必須早到讓「抓料 + 實測最大延遲」落在最後一班之前。
-    # 註：這裡曾經一路加大緩衝——30 分鐘（12:30 UTC）→ 3 小時（10:00 UTC，2026-07-11
-    # 實測延遲 1.5–2.7h）→ 11.6 小時（2026-08-29，實測 10–11h 穿透）。最後一版在常態日
-    # 是純空等，把送達推到隔日 06:00，故改為下游重試。緩衝式的思路到此為止。
+    # 本班只是備援，不是送達時間的依據（2026-12-13）。主路徑是雲端班次開工時用
+    # workflow_dispatch 當場觸發本檔（scripts/ensure_gathered.py），因為 GitHub 對本 repo 的
+    # 排程派工延遲沒有可用的上限：2026-10-05～12-04 為 +2.3～+13.1 小時，12-06～12-12 由
+    # +8.8 逐日拉長到 +16.4。**不要再調這個時刻來對抗延遲**——緩衝（30 分鐘→3 小時→11.6
+    # 小時）、提早 cron（10:23→03:23）都試過，每次都被下一個延遲紀錄穿透。
+    # 留著排程的理由：雲端 routine 整天沒開工時，當日原料仍會歸檔，事後補跑得回來。
+    # 改這個值的當天會少一班：新時刻已過、舊時刻被移除，GitHub 不會補派（2026-12-05 整天
+    # 沒抓料就是這樣）。改完要手動觸發一次。
     - cron: "23 3 * * *"
 
-  workflow_dispatch: {}  # 允許手動觸發（測試用）
+  workflow_dispatch:  # 雲端班次觸發（主路徑）與人工觸發
+    inputs:
+      force:
+        description: 當日資料已存在仍重抓
+        type: boolean
+        default: false
 
-# 同一時間只跑一個，避免排程與手動觸發重疊造成 push 衝突。
+# 同一時間只跑一個，避免排程與手動觸發重疊造成 push 衝突。後到的排隊，輪到時由下方
+# gate 步驟判斷當日資料是否已存在。
 concurrency:
   group: daily-gather
   cancel-in-progress: false
@@ -62,16 +60,40 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          # 取分支最新狀態，不是事件建立當下的 commit：排隊等前一班跑完的 run，要看得到
+          # 前一班剛推上去的資料，gate 才擋得住重複抓料。
+          ref: ${{ github.ref_name }}
+
+      # 當日資料已存在就略過後面全部步驟（遲到的排程班、兩班同時觸發）。重抓的代價不只是
+      # 浪費：單槽檔與去重快取會被另一批條目覆寫。
+      - name: Gate (skip when today's data already landed)
+        id: gate
+        working-directory: .
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE" = "true" ]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          else
+            # 不可接 `| tee`：本步驟的 shell 沒開 pipefail，腳本掛掉會變成 needed 空值、
+            # 後面全部略過、job 卻是綠的
+            python3 scripts/ensure_gathered.py --check --date "$(date -u +%F)" >> "$GITHUB_OUTPUT"
+            tail -1 "$GITHUB_OUTPUT"
+          fi
 
       - name: Setup Python
+        if: steps.gate.outputs.needed == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
 
       - name: Install dependencies
+        if: steps.gate.outputs.needed == 'true'
         run: python -m pip install --upgrade pip && pip install -r requirements_news.txt
 
       - name: Gather news (Python only, no LLM)
+        if: steps.gate.outputs.needed == 'true'
         # GITHUB_TOKEN 是 Actions 每次 run 自帶的臨時 token（額度 1,000 次/小時/repo，
         # 匿名只有 60），config.py 讀同名環境變數，GitHub Issues / releases / Official
         # Skills 三個來源自動帶上；本機執行才需要自己的 PAT。
@@ -94,6 +116,7 @@ jobs:
       # 保留 14 天，與 emitted-cache 的 TTL 一致。
       # 實作在 scripts/archive_gathered.py（本機 Step 1a 呼叫同一支，行為一致）
       - name: Archive today's gathered items (for backfill replay)
+        if: steps.gate.outputs.needed == 'true'
         working-directory: .
         run: python scripts/archive_gathered.py
 
@@ -101,6 +124,7 @@ jobs:
       # 放在 gather 之後：共用 GITHUB_TOKEN 額度與 repo_star_history.csv（E 窗記錄端）。
       # 失敗不阻擋後續 commit（continue-on-error）——榜是附加價值，不是日報的前置。
       - name: Skill interest snapshot (GitHub category boards, no LLM)
+        if: steps.gate.outputs.needed == 'true'
         working-directory: .
         continue-on-error: true
         env:
@@ -108,6 +132,7 @@ jobs:
         run: python scripts/skill_interest_snapshot.py
 
       - name: Commit gathered data + dedup caches
+        if: steps.gate.outputs.needed == 'true'
         working-directory: .  # repo root
         run: |
           git config user.name "github-actions[bot]"

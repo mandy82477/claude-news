@@ -6,9 +6,9 @@
 
 **本 routine 一天排三班（12/17/22 UTC），你是其中一班，三班的行為完全相同。**
 
-常態日第一班就把日報做完，另外兩班撞 `Step 0b：冪等閘` 直接結束（照常寫心跳，見 `_shared.md`「無人值守原則」——**沒有為多班次開任何例外**）。上游抓料（03:23 UTC）常態被 GitHub 延遲數小時（實測中位 +7.1、最多 +13.1 小時），多由第一班接手；延遲較大時資料到齊的那一班接手，日報晚幾小時上站但不會消失。**沒有一班需要「等」**——這取代了 2026-08-29 短暫用過的「單班 + 11.6 小時緩衝」，那個緩衝在常態日是純粹空等，卻讓送達由台北 21:00 變成隔日 06:00。
+常態日第一班就把日報做完，另外兩班撞 `Step 0b：冪等閘` 直接結束（照常寫心跳，見 `_shared.md`「無人值守原則」——**沒有為多班次開任何例外**）。當日抓料還沒到時，**由你這一班當場觸發並等它落地**（見下表 `Step 1a`，實測約 3 分鐘），不等 GitHub 的排程——它的派工延遲量到過 +16.4 小時。觸發失敗才留給下一班。這取代了 2026-08-29 短暫用過的「單班 + 11.6 小時緩衝」，那個緩衝在常態日是純粹空等，卻讓送達由台北 21:00 變成隔日 06:00。
 
-你執行的是「GitHub Actions 抓料 + 雲端 routine 做 LLM」分裂架構的**第二段**（架構全貌見 `docs/daily-automation.md`）。第一段（抓新聞）已由 GitHub Actions 完成並把資料 commit 進 repo，**你不重複抓料**——雲端 egress 被封鎖，抓也抓不到。
+你執行的是「GitHub Actions 抓料 + 雲端 routine 做 LLM」分裂架構的**第二段**（架構全貌見 `docs/daily-automation.md`）。第一段（抓新聞）在 GitHub Actions 跑並把資料 commit 進 repo，**你只負責觸發，不自己抓**——雲端 egress 被封鎖，抓也抓不到。
 
 TARGET_DATE = `date -u +%F`，**開工時求值一次後固定，全程不得重算**（最後一班 22:00 UTC 開跑、實測需 30–60 分鐘，重算落在午夜後就會拿到 D+1，commit 訊息與檔名對不上；其餘班次雖不跨午夜，行為仍一致）。
 
@@ -56,7 +56,7 @@ git push        # 失敗時照 Step 5 的 push 重試程序處理
 |------|------|
 | `Step 0：昨日缺跑檢查` | TARGET_DATE 為今日時照做；補上前一天的日報時 TARGET_DATE 非今日，該步驟本就跳過 |
 | `Step 0b：冪等閘` | 照做。非 backfill 模式，所以「日報已存在」一律中止——這正是「這批資料已經變成日報了」的判斷 |
-| `Step 1a：新聞抓取` | **跳過**，改跑一行 `cp src/gathered_archive/TARGET_DATE.json src/gathered_items.json`（`TARGET_DATE` 是佔位符，代入實際日期；本 repo 的 runbook 一律不用 `$` shell 變數，Bash 工具每次呼叫是獨立 shell、變數不跨呼叫存活）——GitHub Actions 已抓完並把當日原料按日歸檔。**不可直接吃現成的 `gathered_items.json`**：它是單槽的，會被下一班抓料、本機補跑、或亂序落地的延遲 run 覆寫（2026-08-29 現場即如此：單槽檔停在 08-28，而 08-29 的 archive 與日報都在）。此檔不存在（cp 失敗）即代表當日確實沒抓到料，交給 Step 1b 開頭的新鮮度防線擋下，正確。**push 前必須把單槽檔還原**——見 `.claude/skills/web-publish/SKILL.md` Step 5 的「replay 路徑收尾」 |
+| `Step 1a：新聞抓取` | **不在雲端抓**，改跑兩步。① `python3 scripts/ensure_gathered.py --date TARGET_DATE`（Bash 呼叫的 `timeout` 設 `600000`；資料沒到就觸發 `daily-gather` 並等它落地，已到齊或已有一班在跑就不重複觸發。exit 1 也照做下一步，它的最後一行抄進 Step 6 log）。② `cp src/gathered_archive/TARGET_DATE.json src/gathered_items.json`（`TARGET_DATE` 是佔位符，代入實際日期；本 repo 的 runbook 一律不用 `$` shell 變數，Bash 工具每次呼叫是獨立 shell、變數不跨呼叫存活）——GitHub Actions 把當日原料按日歸檔在那裡。**不可直接吃現成的 `gathered_items.json`**：它是單槽的，會被下一班抓料、本機補跑、或亂序落地的延遲 run 覆寫（2026-08-29 現場即如此：單槽檔停在 08-28，而 08-29 的 archive 與日報都在）。此檔不存在（cp 失敗）即代表當日確實沒抓到料，交給 Step 1b 開頭的新鮮度防線擋下，正確。**push 前必須把單槽檔還原**——見 `.claude/skills/web-publish/SKILL.md` Step 5 的「replay 路徑收尾」 |
 | `Step 1b：生成日報` | 照做，完成後 commit（**不 push**） |
 | `Step 1c：確認 emitted-cache` | **照做，不可跳過，且必須 commit `src/news_aggregator/emitted_items.json`**（該 Step 已明文要求）——你是全新 checkout、結束後容器銷毀，不 commit 等於沒改過。2026-07-14～07-24 雲端每日確認率幾乎為 0 就是漏了這個 commit。失敗只記警告，繼續後續步驟 |
 | `Step 2：Wiki Ingest` | 照做，但規範在別的檔案，見下方「Wiki Ingest」段落 |

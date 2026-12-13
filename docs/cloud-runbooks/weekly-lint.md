@@ -8,6 +8,24 @@
 
 ---
 
+## 開工：先讓本週死鏈報告落地
+
+`_shared.md` 的環境補丁與 STARTED 標記推上去之後、下表任何一步之前執行（Bash 呼叫的 `timeout` 設 `600000`）：
+
+```
+python3 scripts/ensure_linkcheck.py
+```
+
+本週報告沒到就觸發 `weekly-linkcheck` 並等它落地；已到齊或已有一班在跑就不重複觸發。依 exit code：
+
+- **exit 0**：本週的 `data/link_health.json` 已在工作樹，照常往下做。
+- **exit 2**：掃描還在跑（每月一次的全量約 13 分鐘，超過單次等待）→ 再執行一次接著等，連同第一次至多 4 次。
+- **exit 1，或第 4 次仍是 exit 2**：不再等，lint 照常往下做，但工作樹裡是上週報告——`wiki-lint-rules-health` 指標三本輪不據以標註頁面，該行改寫「⚠️ 本週死鏈報告未落地」並抄上腳本最後一行。
+
+必須在開工時做，不能留到指標三才等：那時本機已有未推的 commit，報告快轉不進工作樹。
+
+---
+
 ## 執行原則
 
 **模型 `[改版: 2026-09-04]`：** 主編（本 routine 的 session）為 `claude-opus-5`——6 系列規則健檢、7b 質疑代打、6k 處置判斷是「判斷淺」最吃虧的地方，一週一次換旗艦配額影響小（使用者裁決）。記者派工仍一律 明寫 `model`，不隨主編升級。trigger 設定的副本在 `docs/cloud-runbooks/triggers/weekly-wiki-lint-cloud.json`，改模型要用 RemoteTrigger 改雲端本體再同步副本，只改副本不生效。
@@ -60,7 +78,7 @@
 
 判斷依據是該檔子項的實際措辭，不是本表的記憶——措辭改了以該檔為準。
 
-**✅ 外部死鏈檢查已移交 GitHub Actions，雲端照常執行 `[改版: 2026-08-20]`**：不再自己連網——改讀 `data/link_health.json`（由 `.github/workflows/weekly-linkcheck.yml` 於本 routine 之前產出並 commit 回 repo），因此雲端可完整執行指標三、不需跳過、不需留待辦。**唯一要守的是新鮮度防線**：`checked_at` 距今 > 8 天視為報告過期，本輪不據以標註頁面，改回報「⚠️ link_health.json 過期」——過期報告比沒有報告更危險，它看起來像剛檢查過。（原設計在雲端跑 `check_links.py` 會把全部連結誤判為死鏈並污染頁面，故當時標為跳過；移交 Actions 後該風險消失。）月度蒸餾的立法提案要改規則檔 → 照上表記「本機承接」；採用驗證率是本地檔案統計，雲端可自主執行。
+**✅ 外部死鏈檢查已移交 GitHub Actions，雲端照常執行 `[改版: 2026-08-20]`**：不再自己連網——改讀 `data/link_health.json`（由 `.github/workflows/weekly-linkcheck.yml` 產出並 commit 回 repo，本 routine 開工時確保它是本週的，見上方「開工」），因此雲端可完整執行指標三、不需跳過、不需留待辦。**要守的是新鮮度**：「開工」那步沒拿到本週報告就不標註；另有兜底，`checked_at` 距今 > 8 天視為報告過期，本輪不據以標註頁面，改回報「⚠️ link_health.json 過期」——過期報告比沒有報告更危險，它看起來像剛檢查過。（原設計在雲端跑 `check_links.py` 會把全部連結誤判為死鏈並污染頁面，故當時標為跳過；移交 Actions 後該風險消失。）月度蒸餾的立法提案要改規則檔 → 照上表記「本機承接」；採用驗證率是本地檔案統計，雲端可自主執行。
 
 ## 本機承接寫法
 

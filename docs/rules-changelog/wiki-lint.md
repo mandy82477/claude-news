@@ -4,6 +4,8 @@
 
 本檔是**歷史敘事，不是待執行規則**——條文已在上方，執行時不必讀本檔。存放於此的原因：條文本身已能獨立執行，敘事只在有人想問「為什麼有這條」時才需要。考古鏈為 `[加入: 日期]` → 本檔 → `wiki/log.md` 同日 Query 條目。
 
+**2026-12-13**（週更 lint 自己觸發死鏈掃描，不再靠緩衝）：2026-12-11 的 `weekly-linkcheck` 排程班延遲 +17.2 小時，12-12 03:30 UTC 才落地；lint 03:00 開工，讀到 12-04 的報告，事後補標 9 條。緩衝由 7、13 調到 16.7 小時，每次都被下一個延遲紀錄穿透，與每日抓料同一個根因（見 `news-pipeline-steps.md` 2026-12-13）。8 天的新鮮度門檻也攔不住：上週報告剛好 7–8 天。做法：runbook 加「開工」一步跑 `scripts/ensure_linkcheck.py`，觸發與等待的本體由 `ensure_gathered.py` 抽到 `scripts/dispatch_and_wait.py` 共用；workflow 加 gate，本週報告已存在就略過。兩處與每日線不同：（1）全量掃描 10～12 月為 8.7、10.5、13.3 分鐘，超過 Bash 單次 10 分鐘上限，所以等到上限回 exit 2、再執行一次接著等；（2）全量或分層改看該週的週五而不是執行當天，否則週五 7 號、週六 8 號才跑的月份（如 2027-05）整月沒有全量。「緩衝大於實測變異」的測試換成驗觸發、gate 與週界一致。雲端 routine 設定沒有改。
+
 **2026-11-14**（6a 規則矛盾）：`.claude/skills/wiki-lint-sweeps/SKILL.md` 邊界節同時要求「明寫 `run_in_background: false`」與「背景派出就得等完成通知」，而 Agent 工具 2.1.288 起已無該參數、子 agent 一律背景，`guard_roles.py` 實際只擋明寫 `true`；`.claude/skills/wiki-ingest/SKILL.md` 步驟 3 早已是新寫法。改成指向步驟 3 的單一說法，不再在兩處各寫一份。
 
 **2026-10-11**（5c 派工的 web 授權標記）：`guard_roles.py` H7（2026-10-03 落地）無條件擋記者的 WebFetch／WebSearch，而 5c 自 2026-09-20 起是「六記者並行清零、唯一授權記者查外部來源」——兩條規則各自正確、合起來互斥。10-10 雲端 lint 六記者全被擋，58 筆只清 25；10-11 `/weekly` 補跑同樣卡住，逾期從 33 漲到 35。根因在 hook 的判定只看身分、看不到派工目的。修法：派工 prompt 帶一行 `【5c 查證授權】` 才放行，hook 讀的是派工 prompt（子 agent transcript 第一則 user 訊息），記者不能再委派、也寫不進自己的派工 prompt，所以授權只能來自派工者。同步改掉兩處與 09-20 裁示不一致的舊字（sweeps SKILL 表的「主編親查」、shared.md 的「主編層工作」）。
@@ -116,3 +118,5 @@
 - **5g 增設「已核免處置」出口**：處置 (a)「確實沒新聞可寫」不會讓 signal 消失，12-12 七頁全判 (a)、下輪必然再入列，條文對「反覆 a」無出口。清單由 `scripts/gen_wiki_frontmatter.py --list-signal` 產出（只改條文、未動腳本，因為門檻的家在腳本）；現況段已明寫無新動態且查核日距今 ≤ 14 天者不列入待處置，只計 e。
 - **5l 護欄由四類改三類**：依官方 2026-11-21 文件（資安／雙重用途生物／窄範圍前沿 LLM 開發）。
 - **併回偵測端**：`.claude/reporter-rules/page-lifecycle.md` 的併回判準原寫「腳本沒有 `--thin` 之前不生效」，整節自我停用；改為手算指令即日生效（腳本尚無 thin 模式，加上後換成旗標並登記 sync_pairs）。
+
+**2026-12-13**（`weekly-linkcheck.yml` 掃描崩潰時改為紅燈）：「Verify report was produced」原本只驗檔案存在，而 repo 裡一直有上週那份；前一步又用 `|| true` 吞掉 exit code（有死鏈也是 exit 1，不能當失敗），所以腳本崩潰時 job 仍是綠燈、不寄信。改為比對報告是否比開掃時戳新。不比 `checked_at`：它只到日期，同一天重掃失敗分不出來。`test_a_crashed_scan_turns_the_job_red` 直接跑 workflow 兩步的 shell 看守。

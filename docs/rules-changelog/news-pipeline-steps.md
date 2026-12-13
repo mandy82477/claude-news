@@ -4,6 +4,20 @@
 
 本檔是**歷史敘事，不是待執行步驟**——步驟已在上方，執行 pipeline 時不必讀本檔。存放於此的原因：步驟本身已能獨立執行，敘事只在有人想問「為什麼有這條」時才需要。考古鏈為 `[加入: 日期]` → 本檔 → `wiki/log.md` 同日 Query 條目。
 
+## 2026-12-13
+
+**雲端班次自己觸發抓料，不再等 GitHub 排程（`docs/cloud-runbooks/daily.md` Step 1a、`daily-gather.yml`）。**
+
+根因：抓料時刻由 GitHub 的 schedule 佇列決定，而它的延遲沒有上限可用。2026-10-05～12-04 為 +2.3～+13.1 小時；12-05 依這組數字把 cron 由 10:23 提早到 03:23 UTC，隨後七天實測 +8.8、+10.4、+11.2、+13.6、+15.1、+16.4、+15.1。緩衝、提早、加班次都是在猜這個數字，所以每次都只撐到下一個紀錄。
+
+探針（`docs/cloud-runbooks/probe-trigger-gather-2026-12-13.md`）：雲端 session 用 `gh api` 發 `workflow_dispatch`，1 秒後 run 建立；push 到側分支也能觸發。選 dispatch，因為 workflow 本來就支援，不必多養一個觸發分支。
+
+做法：`scripts/ensure_gathered.py` 在班次開工時看 origin/master 有沒有當日 archive，沒有就觸發並等落地；workflow 第一步用同一個判準，已有資料就略過後面全部步驟，遲到的排程班因此不會覆寫單槽檔與去重快取。排程保留為備援：雲端整天沒開工時原料仍會歸檔。雲端 routine 的設定沒有改。
+
+測試跟著換依據：「第一班不早於中位延遲」「最後一班蓋得過最大延遲」兩類斷言移除，改驗「runbook 先觸發再 cp」「gate 之後每一步都有條件」「排隊的 run 看得到前一班的 push」。
+
+**12-05 為什麼沒有日報：** 改 cron 的 push 於 06:23:37 UTC 落地。新時刻 03:23 當天已過，舊時刻 10:23 同時被移除，GitHub 不補派，所以當天 `daily-gather` 一次都沒跑（Actions 當日 run 清單只有 Pages 與 watchdog），三班雲端都正確中止。是改排程本身造成的缺口，不是延遲。改 cron 當天要手動觸發一次，這句已寫在 workflow 的 cron 註解裡。
+
 ## 2026-10-04
 
 **本機跑過 Step 1a 時，抓料產出跟著 Step 1c 一起 commit（news-gather Step 1c）**。10-03 GitHub Actions 抓料延遲到 14:48 UTC，12Z 雲端班等料中止，使用者改在本機 13:50 UTC 跑完整條 pipeline：本機抓 52 則、ingest、推上 wiki，但抓料產出沒 commit（Step 1c 只 add `emitted_items.json`）。14:48 UTC GitHub Actions 再抓一次，拿到另外 27 則；`scripts/archive_gathered.py` 本有「當日日報已產出且副本存在就不覆寫」的防護，可是全新 checkout 裡看不到本機那份沒進 repo 的副本，防護失效，同名 `2026-10-03.json` 被 27 則版本寫進 repo，分類帳本對帳紅。本機遺留的 10 個抓料檔又和 GitHub Actions 的 commit 撞同一批檔，本機 `git pull --ff-only` 失敗。10-04 手動合併：原料副本還原成實際 ingest 的版本、三份歷史檔補回本機獨有列。
