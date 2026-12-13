@@ -61,12 +61,13 @@ gate_web_build.py 代跑測試：已登記缺口放行；
 
 ```mermaid
 flowchart TD
-    GHA["① GitHub Actions —— .github/workflows/daily-gather.yml\n03:23 UTC / 11:23 台北（實測延遲中位 +7.1h、最大 +13.1h）· 網路無限制 · 免 API\npython -m news_aggregator.main --gather-only\n→ archive_gathered.py → skill_interest_snapshot.py（興趣榜，continue-on-error）"]
+    GHA["① GitHub Actions —— .github/workflows/daily-gather.yml\n由 ② 觸發（workflow_dispatch），03:23 UTC 排程為備援 · 網路無限制 · 免 API\ngate：當日資料已存在就略過\npython -m news_aggregator.main --gather-only\n→ archive_gathered.py → skill_interest_snapshot.py（興趣榜，continue-on-error）"]
     GHA --> COMMIT["commit 回 master（指名路徑）\ngathered_items.json + gathered_archive + seen_urls.json\n+ emitted_items.json（未確認條目）+ 兩個 *_state.json\n+ source_funnel.jsonl + discovery_queue_history.csv\n+ repo_star_history.csv + wiki/topics/skill-interest-watch.md"]
 
-    COMMIT -->|資料到了就做，沒到留給下一班| CLOUD
+    COMMIT -->|落地後同一班接著做| CLOUD
+    CLOUD -.->|當日沒有料：ensure_gathered.py 觸發並等待| GHA
 
-    CLOUD["② 雲端 routine —— daily-news-pipeline-cloud\n12/17/22 UTC 三班（常態 12:00＝台北 20:00；抓料延遲則下一班接手）· 訂閱 LLM · 不需上網\n跑 Step 0/1b/1c/2（含 4b devpractice）/3/4/5/6"]
+    CLOUD["② 雲端 routine —— daily-news-pipeline-cloud\n12/17/22 UTC 三班（常態 12:00＝台北 20:00；觸發失敗則下一班接手）· 訂閱 LLM · 不需上網\n跑 Step 0/1b/1c/2（含 4b devpractice）/3/4/5/6"]
     CLOUD --> FRESH{"新鮮度防線\ngathered 非今日 / 0 條？"}
     FRESH -->|是| ABORT["中止，不生假日報"]
     FRESH -->|否| RUN["生日報 → 六記者 ingest → build\n→ 單一 push 上站\n（只寫 emitted_items.json 的確認欄位）"]
@@ -79,7 +80,7 @@ flowchart TD
     FAIL -.->|人工補救| MANUAL["/news-pipeline YYYY-MM-DD\n本機補跑，--date 不碰去重快取"]
 ```
 
-**寫者分工（避免競態）：** ① 寫 `gathered_items.json` / `seen_urls.json` / `emitted_items.json`（新增未確認條目）；② **只寫 `emitted_items.json` 的確認欄位**，與日報同批 push。兩者時間錯開至少 1.6 小時且都走 push 重試。**第三個寫者是本機 session `[加入: 2026-09-03]`**：使用者白天在本機 commit（wiki/log.md、規則檔）與雲端班次重疊時會撞 rebase——2026-09-02 17:00 UTC 班因此放棄整輪、22:00 班重做。現行解法：append-only 檔（`wiki/log.md`、各 jsonl 帳本、task_scheduler.log）的 append-append 衝突由 `scripts/resolve_append_only.py` 以 `git merge-file --union` 自解，白名單外仍 abort 交人工。
+**寫者分工（避免競態）：** ① 寫 `gathered_items.json` / `seen_urls.json` / `emitted_items.json`（新增未確認條目）；② **只寫 `emitted_items.json` 的確認欄位**，與日報同批 push。② 等 ① 落地後才動筆，且兩者都走 push 重試。**第三個寫者是本機 session `[加入: 2026-09-03]`**：使用者白天在本機 commit（wiki/log.md、規則檔）與雲端班次重疊時會撞 rebase——2026-09-02 17:00 UTC 班因此放棄整輪、22:00 班重做。現行解法：append-only 檔（`wiki/log.md`、各 jsonl 帳本、task_scheduler.log）的 append-append 衝突由 `scripts/resolve_append_only.py` 以 `git merge-file --union` 自解，白名單外仍 abort 交人工。
 
 **為何快取檔必須 commit：** GitHub Actions 每次全新 checkout，`seen_urls.json` / `emitted_items.json` 不 commit 回去隔天跨日去重就失效、重複出舊聞（`CLAUDE.md` 說資料檔「不需 commit」是指手動流程無此義務，非禁止）。
 
