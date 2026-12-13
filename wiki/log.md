@@ -10550,3 +10550,5 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - [商業→社群] 「Claude Code's unused limits used to vanish every night...XDA」：內容為個人用量額度 workaround 敘事，屬社群類工作流模式判準。已補派社群記者；社群記者核對後判定原文僅標題層級、互動 0、單一來源，未達收錄門檻，最終：不收錄。
 - 轉知帳本：無新增、無結案；H-2166d7（The Register 合約修改報導）今日無相關條目，標記不動。
 - 其他備註：社群記者對「This is the free, open-source coding agent I use instead of Claude Code - How-To Geek」的處置（原文僅標題層級、未附具體工具名稱，不構成可查證事實，不收錄）未落在收報腳本的字面比對規則內（腳本比對用的是原始英文標題/URL，社群記者在補充說明段落以意譯帶過），經主編人工核對回報全文確認已處理，非遺漏。
+- devpractice 沉澱：本日無候選（已檢視 3 頁新增：reader-notes.md 選題候選與 coding 無關、claude-research-results.md 與開發實務無關、skill-interest-watch.md 僅星數/排名變動無新行為描述），基準線推進 0522682→8beaf9f。
+- market 判讀：本日無訊號（逐則核對 25 條，最接近門檻者為「200+ 學界業界連署批評 Anthropic 加密研究限制政策」，但屬輿論壓力非機關出手，未達門檻），`wiki/topics/market-signals.md` 與四子頁本日未動。
