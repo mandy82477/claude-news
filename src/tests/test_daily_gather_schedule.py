@@ -20,24 +20,22 @@
 2026-12-13 起連「等排程」也不等了：抓料的派工延遲由 +8.8 逐日拉長到 +16.4 小時，提早 cron
 只是又猜了一次。雲端班次發現當日沒有料就用 workflow_dispatch 當場觸發並等它落地
 （scripts/ensure_gathered.py），所以本檔**不再把任何延遲數字當成每日線的正確性依據**——
-原本「第一班不早於中位延遲」「最後一班蓋得過最大延遲」兩類斷言隨之移除。
+原本「第一班不早於中位延遲」「最後一班蓋得過最大延遲」兩類斷言隨之移除。週更線
+（weekly-linkcheck → weekly lint）同日改成同一個做法（scripts/ensure_linkcheck.py），
+「緩衝大於實測變異」的斷言也一併移除。
 
 現在釘的是：「**班次真的會觸發抓料、重複觸發會被略過、班次之間不會撞在一起**」。
 """
 import json
 import re
+import sys
 import unittest
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent      # repo 根
 WORKFLOW = REPO_ROOT / ".github" / "workflows" / "daily-gather.yml"
+LINKCHECK = REPO_ROOT / ".github" / "workflows" / "weekly-linkcheck.yml"
 TRIGGER = REPO_ROOT / "docs" / "cloud-runbooks" / "triggers" / "daily-news-pipeline-cloud.json"
-
-# 只給週更那條線用（linkcheck → weekly lint 仍靠緩衝）。2026-11-30 的 daily-gather 實測值。
-# ⚠️ 已知被穿透：2026-12-11 的 linkcheck 延遲 +17.2h（落地 12-12 03:30），超過緩衝 16.7h。
-# 沒有把它調成 17.2 是因為那會讓本檔紅在一個尚未動工的修法上；缺口登記在
-# docs/workaround-register.md，修法是比照每日線改成當場觸發。
-WEEKLY_BUFFER_FLOOR_H = 13.1
 
 # 一輪 pipeline 的實測執行時間上限（30–60 分鐘，取 2 小時當保守值）。
 # 最後一班 + 這個值不得跨過 UTC 午夜——跨了的話後半段重算 `date -u +%F` 會拿到
@@ -94,6 +92,18 @@ def _crons():
     return re.findall(CRON_RE, WORKFLOW.read_text(encoding="utf-8"), flags=re.M)
 
 
+def assert_gated(case, workflow, gate_command):
+    """gate 用指定指令判斷，且它之後每一步都只在 needed=true 時執行。"""
+    steps = re.split(r"(?m)^      - name: ", workflow)[1:]
+    names = [s.splitlines()[0] for s in steps]
+    gate = next(i for i, s in enumerate(steps) if "id: gate" in s)
+    case.assertIn(gate_command, steps[gate])
+    case.assertNotRegex(steps[gate], r"(?m)^\s+python3 .*\|\s*tee", "沒有 pipefail，腳本掛掉會變綠燈空跑")
+    case.assertGreater(len(steps), gate + 1)
+    for name, body in zip(names[gate + 1:], steps[gate + 1:]):
+        case.assertIn("if: steps.gate.outputs.needed == 'true'", body, name)
+
+
 class TestAttempts(unittest.TestCase):
     """多班重試：抓料觸發失敗或 pipeline 中途死掉時，下一班接手。"""
 
@@ -143,23 +153,6 @@ class TestAttempts(unittest.TestCase):
         self.assertIn("date -u -d yesterday", body,
                       "看門狗必須查前一個 UTC 日——最後一班 22:00 起跑、跨到午夜才收尾")
 
-    def test_the_weekly_line_also_outlasts_the_variance(self):
-        """同一個根因也存在於週更那條線：linkcheck 產報告 → weekly lint 讀它。
-
-        linkcheck 延遲超過緩衝時，lint 會讀到上週的 link_health.json，而它的新鮮度
-        門檻是 8 天——7 天的舊報告照樣通過，於是拿上週資料標死鏈而不自知。
-        （週更只有一班，沒有重試可言，所以這條仍是「一個夠久的緩衝」。）
-        """
-        linkcheck = REPO_ROOT / ".github" / "workflows" / "weekly-linkcheck.yml"
-        produced = _hour(re.findall(CRON_RE, linkcheck.read_text(encoding="utf-8"),
-                                    flags=re.M)[0])
-        lint = _hour(json.loads(
-            (TRIGGER.parent / "weekly-wiki-lint-cloud.json").read_text(encoding="utf-8")
-        )["cron_expression"]) + 24        # 週五產出 → 週六消費
-        self.assertGreater(lint - produced, WEEKLY_BUFFER_FLOOR_H,
-                           f"linkcheck {produced:.2f}h → weekly lint {lint - 24:.2f}h(+1d)，"
-                           f"緩衝 {lint - produced:.2f}h 未蓋過實測變異 {WEEKLY_BUFFER_FLOOR_H}h")
-
 
 class TestGatherIsTriggeredNotAwaited(unittest.TestCase):
     """每日線的正確性依據：班次自己觸發抓料，重複的 run 安全略過。"""
@@ -184,19 +177,54 @@ class TestGatherIsTriggeredNotAwaited(unittest.TestCase):
 
     def test_every_step_after_the_gate_is_conditional(self):
         """漏掛一步，遲到的排程班就會在日報寫完後重抓、覆寫單槽檔與去重快取。"""
-        steps = re.split(r"(?m)^      - name: ", self.workflow)[1:]
-        names = [s.splitlines()[0] for s in steps]
-        gate = next(i for i, s in enumerate(steps) if "id: gate" in s)
-        self.assertIn("ensure_gathered.py --check", steps[gate])
-        self.assertNotRegex(steps[gate], r"(?m)^\s+python3 .*\|\s*tee", "沒有 pipefail，腳本掛掉會變綠燈空跑")
-        self.assertGreater(len(steps), gate + 1)
-        for name, body in zip(names[gate + 1:], steps[gate + 1:]):
-            self.assertIn("if: steps.gate.outputs.needed == 'true'", body, name)
+        assert_gated(self, self.workflow, "ensure_gathered.py --check")
 
     def test_gate_sees_the_previous_runs_push(self):
         """排隊的 run 預設 checkout 事件當下的 commit，看不到前一班剛推的資料。"""
         self.assertIn("ref: ${{ github.ref_name }}", self.workflow)
         self.assertRegex(self.workflow, r"concurrency:\n  group: daily-gather\n  cancel-in-progress: false")
+
+
+class TestLinkcheckIsTriggeredNotAwaited(unittest.TestCase):
+    """週更線同一個根因、同一個做法：lint 開工時自己觸發死鏈掃描，不靠緩衝猜延遲。
+
+    2026-12-11 的排程班延遲 +17.2 小時，穿透 16.7 小時緩衝，lint 讀到上週報告；而它的
+    新鮮度門檻是 8 天，7 天的舊報告照樣通過。
+    """
+
+    def setUp(self):
+        self.workflow = LINKCHECK.read_text(encoding="utf-8")
+        self.runbook = (REPO_ROOT / "docs" / "cloud-runbooks" / "weekly-lint.md").read_text(encoding="utf-8")
+
+    def test_runbook_ensures_the_report_before_any_lint_step(self):
+        ensure = self.runbook.find("python3 scripts/ensure_linkcheck.py")
+        table = self.runbook.find("| skill ＋步驟標題 |")
+        self.assertGreaterEqual(ensure, 0, "lint 沒有觸發死鏈掃描，又退回被動等排程")
+        self.assertGreater(table, ensure, "要在 lint 各步之前：之後本機有未推的 commit，報告快轉不進來")
+
+    def test_runbook_handles_a_scan_longer_than_one_bash_call(self):
+        """全量掃描已到 13.3 分鐘，超過 Bash 單次 10 分鐘；沒有這句，每月全量週就讀不到新報告。"""
+        line = next(l for l in self.runbook.splitlines() if "exit 2" in l)
+        self.assertIn("再執行一次", line)
+
+    def test_workflow_can_be_dispatched_and_keeps_the_schedule(self):
+        self.assertRegex(self.workflow, r"(?m)^  workflow_dispatch:")
+        self.assertTrue(re.findall(CRON_RE, self.workflow, flags=re.M))
+
+    def test_every_step_after_the_gate_is_conditional(self):
+        assert_gated(self, self.workflow, "ensure_linkcheck.py --check")
+
+    def test_gate_sees_the_previous_runs_push(self):
+        self.assertIn("ref: ${{ github.ref_name }}", self.workflow)
+        self.assertRegex(self.workflow, r"concurrency:\n  group: weekly-linkcheck\n  cancel-in-progress: false")
+
+    def test_week_boundary_matches_the_cron(self):
+        """「本週」由 source_scorecard 的排定時刻起算；只改 cron 一邊，gate 會擋錯週。"""
+        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+        import source_scorecard as sc
+        cron = re.findall(CRON_RE, self.workflow, flags=re.M)[0]
+        self.assertEqual(
+            cron, f"{sc.LINKCHECK_SLOT_MIN} {sc.LINKCHECK_SLOT_HOUR} * * {sc.LINKCHECK_SLOT_WEEKDAY + 1}")
 
 
 class TestReplayCannotSilentlyCopyTheWrongDay(unittest.TestCase):

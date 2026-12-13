@@ -24,29 +24,17 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
-import subprocess
 import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dispatch_and_wait as dw  # noqa: E402  觸發與等待的本體，與 ensure_linkcheck.py 共用
+from dispatch_and_wait import repo_slug  # noqa: E402,F401
+
 REPO = Path(__file__).resolve().parent.parent
-WORKFLOW = "daily-gather.yml"
-WAIT_SECONDS = 480   # 抓料實測 2.5 分鐘；留三倍。須小於 Bash 工具單次上限 10 分鐘
-POLL_SECONDS = 20
-
-
-def _run(cmd: list[str], timeout: int = 60) -> subprocess.CompletedProcess:
-    try:
-        return subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8",
-                              errors="replace", timeout=timeout)
-    except (OSError, subprocess.TimeoutExpired) as e:
-        return subprocess.CompletedProcess(cmd, 1, "", f"{type(e).__name__}: {e}")
-
-
-def _git(repo: Path, *args: str) -> subprocess.CompletedProcess:
-    return _run(["git", "-C", str(repo), *args])
+WAIT_SECONDS = dw.WAIT_SECONDS   # 抓料實測 2.5 分鐘；8 分鐘留三倍
 
 
 def has_data(text: str | None, date: str) -> bool:
@@ -58,98 +46,22 @@ def has_data(text: str | None, date: str) -> bool:
     return isinstance(data, dict) and data.get("date") == date and bool(data.get("items"))
 
 
+def _target(date: str) -> dw.Target:
+    return dw.Target(workflow="daily-gather.yml", path=f"src/gathered_archive/{date}.json",
+                     ready=lambda text: has_data(text, date), label="當日抓料")
+
+
 def in_worktree(repo: Path, date: str) -> bool:
-    try:
-        return has_data((repo / "src" / "gathered_archive" / f"{date}.json").read_text(encoding="utf-8"), date)
-    except OSError:
-        return False
-
-
-def on_origin(repo: Path, date: str) -> bool:
-    _git(repo, "fetch", "--quiet", "origin", "master")
-    r = _git(repo, "show", f"origin/master:src/gathered_archive/{date}.json")
-    return r.returncode == 0 and has_data(r.stdout, date)
-
-
-def repo_slug(repo: Path) -> str | None:
-    m = re.search(r"([\w.-]+/[\w.-]+?)(?:\.git)?/?$", _git(repo, "remote", "get-url", "origin").stdout.strip())
-    return m.group(1) if m else None
-
-
-class Actions:
-    """daily-gather 的觸發與查詢。走 REST（雲端環境擋 GraphQL，`gh workflow run` 不可用）。"""
-
-    def __init__(self, slug: str):
-        self.base = f"repos/{slug}/actions/workflows/{WORKFLOW}"
-
-    def runs(self) -> list[dict] | None:
-        """近期 run 的 [{id, status, conclusion}]；查不到回 None。"""
-        r = _run(["gh", "api", f"{self.base}/runs?per_page=10"])
-        try:
-            return json.loads(r.stdout)["workflow_runs"] if r.returncode == 0 else None
-        except (ValueError, KeyError, TypeError):
-            return None
-
-    def dispatch(self) -> str | None:
-        """觸發一次；成功回 None，失敗回錯誤訊息。"""
-        r = _run(["gh", "api", "-X", "POST", f"{self.base}/dispatches", "-f", "ref=master"])
-        return None if r.returncode == 0 else ((r.stderr or r.stdout).strip()[:200] or f"gh exit {r.returncode}")
-
-
-def _land(repo: Path, date: str) -> int:
-    r = _git(repo, "merge", "--ff-only", "origin/master")
-    if r.returncode != 0 or not in_worktree(repo, date):
-        print(f"❌ 抓料已在 origin/master，但本機 master 無法快轉：{(r.stderr or '').strip()[:200]}")
-        return 1
-    print(f"✅ 當日抓料已就緒：src/gathered_archive/{date}.json")
-    return 0
+    return dw.in_worktree(repo, _target(date))
 
 
 def ensure(repo: Path, date: str, actions=None, wait: float = WAIT_SECONDS,
-           poll: float = POLL_SECONDS, sleep=time.sleep, today: str | None = None) -> int:
-    if _git(repo, "symbolic-ref", "-q", "--short", "HEAD").stdout.strip() != "master":
-        print("❌ 目前不在 master，不觸發抓料（分支歸位見 scripts/cloud_bootstrap.py）")
-        return 1
-    if on_origin(repo, date):
-        return _land(repo, date)
+           poll: float = dw.POLL_SECONDS, sleep=time.sleep, today: str | None = None) -> int:
     # daily-gather 抓的是它執行當下的 UTC 日，觸發它補不了別天
-    if date != (today or datetime.now(timezone.utc).date().isoformat()):
-        print(f"❌ {date} 不是今天（UTC），daily-gather 只能抓當日，不觸發")
-        return 1
-    if actions is None:
-        slug = repo_slug(repo)
-        if not slug:
-            print("❌ 從 origin 讀不出 owner/repo，無法觸發抓料")
-            return 1
-        actions = Actions(slug)
-
-    before = actions.runs() or []
-    watching = {r["id"] for r in before if r.get("status") != "completed"}
-    known = {r["id"] for r in before}
-    if watching:
-        print("⏳ daily-gather 已有一班在排隊或執行，不重複觸發，等它落地")
-    else:
-        err = actions.dispatch()
-        if err:
-            print(f"❌ 觸發 daily-gather 失敗：{err}")
-            return 1
-        print("🚀 已觸發 daily-gather，等抓料落地")
-
-    waited = 0.0
-    while waited < wait:
-        sleep(poll)
-        waited += poll
-        # 先查 run 再 fetch：push 發生在 run 結束之前，順序反過來會把剛落地的誤判成失敗
-        runs = actions.runs() or []
-        if on_origin(repo, date):
-            return _land(repo, date)
-        mine = [r for r in runs if r["id"] in watching or r["id"] not in known]
-        if mine and all(r.get("status") == "completed" for r in mine):
-            print(f"❌ daily-gather 已結束（{mine[0].get('conclusion')}）但當日抓料沒有落地，"
-                  f"run id {mine[0]['id']}")
-            return 1
-    print(f"❌ 等了 {int(waited)} 秒，daily-gather 仍未落地，留給下一班")
-    return 1
+    other_day = date != (today or datetime.now(timezone.utc).date().isoformat())
+    refuse = f"{date} 不是今天（UTC），daily-gather 只能抓當日，不觸發" if other_day else None
+    rc = dw.ensure(repo, _target(date), actions, wait, poll, sleep, refuse)
+    return 0 if rc == dw.LANDED else 1   # 沒等到就留給下一個雲端班次，不分失敗與仍在跑
 
 
 def main(argv: list[str] | None = None) -> int:

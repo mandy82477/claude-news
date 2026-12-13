@@ -30,7 +30,7 @@
    → 生日報 → 六記者 ingest → build → 單一 push → 上站
 ```
 
-兩段的耦合用**消費者觸發生產者**化解，不猜延遲 `[改版: 2026-12-13]`：② 開工時發現當日沒有料，就用 `workflow_dispatch` 觸發 ① 並等它落地（`scripts/ensure_gathered.py`），同一班接著做。三班（12/17/22 UTC）保留為重試：觸發失敗或中途死掉由下一班接手。遲到的排程班、同時觸發的兩班，由 ① 第一步的 gate 擋下——當日 `gathered_archive/<date>.json` 已有內容就略過後面全部步驟。雲端觸發權限的實證見 `docs/cloud-runbooks/probe-trigger-gather-2026-12-13.md`。
+兩段的耦合用**消費者觸發生產者**化解，不猜延遲 `[改版: 2026-12-13]`：② 開工時發現當日沒有料，就用 `workflow_dispatch` 觸發 ① 並等它落地（`scripts/ensure_gathered.py`），同一班接著做。三班（12/17/22 UTC）保留為重試：觸發失敗或中途死掉由下一班接手。遲到的排程班、同時觸發的兩班，由 ① 第一步的 gate 擋下——當日 `gathered_archive/<date>.json` 已有內容就略過後面全部步驟。雲端觸發權限的實證見 `docs/cloud-runbooks/probe-trigger-gather-2026-12-13.md`。週更 lint 對 `weekly-linkcheck` 也是同一套（`scripts/ensure_linkcheck.py`；兩支共用 `scripts/dispatch_and_wait.py`）。
 
 > 2026-08-29～12-12 靠的是「抓料時刻＋三班重試」：讓抓料加上實測延遲落在最後一班前。12-05 把 cron 由 10:23 提早到 03:23 UTC，隨後一週延遲由 +8.8 逐日拉長到 +16.4 小時，餘裕只剩兩小時多。
 
