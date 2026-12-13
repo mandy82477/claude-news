@@ -3,14 +3,14 @@ page: "topics/competitor-landscape"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 86
 attribution_count: 383
 attribution_last: "2026-12-12"
@@ -28,16 +28,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-04
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 %% 拆頁評估 2026-10-31：不拆（理由：分不出群／每群太薄）。正文約 585 行，未過 600；各節所答＝摘要／對手雷達／硬答案／競品定價對照／雷達細節＝「各家競品現在站哪、誰衝擊最大」（約 200 行）；查證快照＝一次性查證（到期日 2027-02-09 整節移除）；時序＝同一題的逐日證據（約 320 行，條目按對手分散在 10 餘家，每家不到 60 行，按對手切出來是 log 不是故事）。現況群與事件流答同一題，且雷達列的衝擊度靠時序支撐；30 天內無官方事件改變分法。時序已加月份分組層（日期錨點全庫無人連入）；2026-08 時段 11 月滿 3 個月後走蒸餾。 %%
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
 
-> **本週衝擊**（2026-12-12）
+> **本週衝擊**（2026-12-13）
 > - 🔴 **OpenAI 發布新旗艦 GPT-6.3 Astra，官方稱 Terminal-Bench 4.1 贏過 Claude Fable 5.2 與 Gemini 4 Neon、只十分之一成本，同步 GA 上線 GitHub Copilot**（Simon Willison 轉述 OpenAI 官方；GitHub Copilot Changelog）——用 Fable 5.2 跑編碼任務、在意跑分與帳單的人直接受影響，但分數與成本比例均為業者自報，Simon Willison 僅轉述未獨立覆核。
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
 > - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查，見 [[topics/market-signals-customers]]）。
-> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化；12-06 新增 OpenAI 與 Anthropic 聯合加密聲明（廠商自宣）；12-07 新增 Meta 澳洲社群媒體禁令週年合規報告（分析文）、Alibaba Qwen4 會計任務成本宣稱（單一來源分析文）、Google 新模型重返對手敘事（分析文，非新增事實），三者均非對手雷達等級變化；12-08 新增 GitHub Copilot Fusion 跟進報導（非新事實）、OpenAI 客戶案例 Millennium（廠商自宣）、Meta WhatsApp 詐騙警示／性勒索防治宣導／Close Friends Only 新集（三則皆非編碼工具），均非對手雷達等級變化；12-09 新增 OpenAI 漏洞應變部落格、WSJ 中國低價模型分析文、Amazon Ergo 1.0 第三方基準對照細節更新，三者均非對手雷達等級變化；12-10 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot 圖片生成功能轉正式版（GA），並新增 Proton 開源編碼代理 Lumo Code（⚪ 級新進入者，列入「未列入上表」清單）；12-10/12-11 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot CLI／VS Code／SDK 開放選用程式化工具呼叫公開預覽、OpenAI 列為官方案例研究 Mozilla 用 GPT-6 Cyber 抓 146 個 Firefox 漏洞，另新增 GitHub Copilot issue 狀態與看板預覽改進、issue artifacts 轉 GA（均非對手雷達等級變化）、BigGo Finance 跟進報導 Proton Lumo Code（非新事實）、Google DeepMind 電網壅塞 ML 模型發布（非編碼工具）；12-12 新增 GitHub Copilot usage reporting 兩項計數修正（非對手雷達等級變化），詳見 [[topics/competitor-landscape#時序]]。
+> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化；12-06 新增 OpenAI 與 Anthropic 聯合加密聲明（廠商自宣）；12-07 新增 Meta 澳洲社群媒體禁令週年合規報告（分析文）、Alibaba Qwen4 會計任務成本宣稱（單一來源分析文）、Google 新模型重返對手敘事（分析文，非新增事實），三者均非對手雷達等級變化；12-08 新增 GitHub Copilot Fusion 跟進報導（非新事實）、OpenAI 客戶案例 Millennium（廠商自宣）、Meta WhatsApp 詐騙警示／性勒索防治宣導／Close Friends Only 新集（三則皆非編碼工具），均非對手雷達等級變化；12-09 新增 OpenAI 漏洞應變部落格、WSJ 中國低價模型分析文、Amazon Ergo 1.0 第三方基準對照細節更新，三者均非對手雷達等級變化；12-10 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot 圖片生成功能轉正式版（GA），並新增 Proton 開源編碼代理 Lumo Code（⚪ 級新進入者，列入「未列入上表」清單）；12-10/12-11 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot CLI／VS Code／SDK 開放選用程式化工具呼叫公開預覽、OpenAI 列為官方案例研究 Mozilla 用 GPT-6 Cyber 抓 146 個 Firefox 漏洞，另新增 GitHub Copilot issue 狀態與看板預覽改進、issue artifacts 轉 GA（均非對手雷達等級變化）、BigGo Finance 跟進報導 Proton Lumo Code（非新事實）、Google DeepMind 電網壅塞 ML 模型發布（非編碼工具）；12-12 新增 GitHub Copilot usage reporting 兩項計數修正（非對手雷達等級變化）；12-13 更新「對手雷達」Microsoft／GitHub 列為 Copilot CLI／SDK 公開預覽「決策模型」，另新增第三方成本基準測試分析文（僅標題，不列入對手雷達表），詳見 [[topics/competitor-landscape#時序]]。
 
 ---
 
@@ -52,7 +52,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 對手 | 最新動態（日期） | 衝擊面 | 衝擊度 | 這個消息有多硬 |
 |---|---|---|---|---|
 | **Google（Gemini）** 🏢 | 11-19 **Gemini 4 Neon** 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25% → 成本與能力都有感，該重新比價 | 定價 | 🔴 | DeepMind 官方一手（AA 智慧指數 61 分列第 3）；API 價格對比僅 OODA Loop 轉述，官方牌價頁與基準未查證 |
-| **Microsoft／GitHub** 🏢 | 12-10 **GitHub Copilot CLI／VS Code／Copilot SDK 開放選用「程式化工具呼叫」公開預覽**，工具呼叫可寫成程式邏輯串接 → 比較兩邊代理工具呼叫體驗的人可留意 | 能力 | 🟡 | 官方 changelog 一手來源，公開預覽，惟無第三方對比數字 |
+| **Microsoft／GitHub** 🏢 | 12-13 **GitHub Copilot 公開預覽「決策模型」**，agent 可用一次分類／路由呼叫取代完整對話 → Claude Code 無對應內建輕量路由機制，多一個官方選項可比較 | 能力 | 🟡 | 官方 changelog 一手來源，公開預覽，惟無第三方對比數字 |
 | **DeepSeek** 🏢 | 11-01 發布自主程式開發「超級 agent」挑戰 Claude Code；11-02 Techzine Global 稱為開源版替代品 → 權重開放範圍與發布規模待觀察 | 能力 | 🔴 | 跨 5 媒體同報（Bloomberg／南華早報／Investing.com／Stocktwits／Techzine Global），功能細節與定價均未附；V4-Pro 費率已查證 ⟨Q-01⟩（見「競品定價對照」） |
 | **OpenAI（Codex CLI／ChatGPT Work・GPT-6.3 Astra）** 🏢 | 12-11 發布新旗艦 **GPT-6.3 Astra**，官方稱 Terminal-Bench 4.1 贏過 Fable 5.2、Neon，成本僅十分之一，同步 GA 上線 Copilot → 用 Fable 5.2 編碼者直接受影響 | 定價 | 🔴 | 官方確認發布與上線；跑分與成本比例為 OpenAI 自報，Willison 僅轉述未覆核；OrcaRouter 定價對照僅標題可用 |
 | **Zhipu Z.AI** | GLM-5.3 主打資安、稱抓 bug 優於 Anthropic 與 OpenAI（08-17）→ 靠 Claude 做安全審查的人值得找機會實測對照 | 能力 | 🔴 | 2 家媒體，無方法論；10-05 另傳獲 Anthropic 背書，Anthropic 側查無官方 🔎 查無官方 ⟨Q-08⟩ |
@@ -290,6 +290,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-13
+- **Microsoft／GitHub（GitHub Copilot Changelog，官方一手）**：CLI／SDK 公開預覽「決策模型」，agent 用一次分類／路由呼叫取代完整對話，Claude Code 尚無對應機制，已更新「對手雷達」列，見 [[#對手雷達]]（Blog/GitHub Copilot Changelog）
+- **OpenAI（Sol，explainx.ai 基準測試，單一來源）**：explainx.ai 稱「Superpowers」plugin 測試顯示 Sol 執行成本 $2.19、對照方案 $0.75，比較對象與測試方法均未載（Sol 疑為既有追蹤的 GPT-6.1 Sol，未經確認），不列入「對手雷達」表（Topic Watch）
 
 #### 2026-12-12
 - **OpenAI（GPT-6.3 Astra 發布，官方一手）**：新旗艦官方稱 Terminal-Bench 4.1 贏過 Fable 5.2、Neon，成本僅十分之一，同步 GA 上線 Copilot，已更新「對手雷達」OpenAI 列，見 [[#對手雷達]]（Blog/OpenAI News；Blog/GitHub Copilot Changelog；Blog/Simon Willison）

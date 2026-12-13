@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 0
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 140
 attribution_count: 315
 attribution_last: "2026-12-06"
 top_source: "google-news"
-pending_count: 2
+pending_count: 3
 pending_overdue: 0
 pending_next_review: "2026-12-16"
 pending_signalled: 1
@@ -28,14 +28,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-12）
-> - **GitLab 隱藏提示注入事件第三家媒體跟進**：The Register 12-12 同日報導 GitLab 19.2 自架版本內建隱藏 prompt injection 指令一事（12-11 已由 GBHackers、dev.ua 記錄），僅補第三來源與信度評估、無新數字或新狀態，見 [[topics/ai-agent-safety-prompt-injection]]。
-> - **科學家點名加密研究禁令**：Scientific American 報導有科學家出面點名 Anthropic 與 OpenAI，認為禁止用 AI 破解加密演算法長期風險更高，呼應 12-09 禁令，見 [[topics/ai-agent-safety-cyber]]。
+> **最新動態**（2026-12-13）
+> - **德州男子因 Claude 標記恐嚇言論遭逮捕**：涉威脅血洗猶太會堂，僅標題可用，標記機制與執法移交流程未附，列入本頁「技術彙整」未歸類。
+> - **學界業界連署抗議加密研究禁令擴大**：逾 200 名學界與業界人士連署反對 12-09 政策「我們都該擔心」，見 [[topics/ai-agent-safety-cyber]]。
 ---
 
 ## 摘要
@@ -55,7 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-11 |
 | [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-09 |
 | [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-08 |
-| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-10 |
+| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-13 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 
 %% 判不出歸哪一頁的事件先放本頁「技術彙整」的「未歸類」，週更時分派（規則見 safety-policy/pages.md 第 0 條） %%
@@ -157,6 +157,14 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
 
 %% 2026-12-05 分派（3 則全清）：IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）→ [[topics/ai-agent-safety-cyber]]（前者屬模型層防護被繞過的濫用能力線，後者屬官方非資安的安全政策表態，皆合四問第②條）；Gray Swan 作弊測試（12-02）→ [[topics/ai-eval-boundary-incidents]]（評測中的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍）。三則的懸置標記隨條目搬到新家，複查日不動 %%
+
+#### The Jerusalem Post：德州男子因 Claude 標記恐嚇言論，涉威脅血洗猶太會堂遭逮捕（2026-12-13 新增）
+
+- **揭露來源**：Google News／The Jerusalem Post（12-13 16:06 UTC，2 個來源），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱一名德州男子與 Claude 對話時說出血洗猶太會堂的恐嚇言論，遭系統標記後被捕；標記機制、是否自動通報執法與具體對話內容均未見報導
+- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非 Claude 產品本身漏洞或帳密被盜用、非模型網攻能力／防守方放行／非資安政策表態——屬使用者向 Claude 透露暴力意圖後遭安全機制攔截並移交執法的事件類型，本庫尚無對應子頁，暫列未歸類，待週更分派
+- **可信度評估**：單一報導鏈（Google News 聚合 2 個來源）、互動 0、原料無可讀內文，訊號強度低；標記機制、執法介入細節與是否起訴均未見報導
+- ❓ **待查證**（標 2026-12-13｜查 Jerusalem Post、massacre threat｜複 2026-12-27）｜**標記機制與移交執法流程**：僅標題可用，Claude 如何標記此類威脅、是否自動通報執法或經人工審核後通報、後續起訴結果均未見報導
 
 #### Startup Fortune（Topic Watch）：為 AI agent 的 prompt 變更建立回歸測試套件（2026-12-06 新增，定向補抓，非 Claude 專屬）
 

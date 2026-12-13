@@ -3,19 +3,19 @@ page: "topics/claude-research-results"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-09"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 4
+days_since_news_subtree: 0
 inbound_links: 10
 attribution_count: 9
 attribution_last: "2026-12-09"
 top_source: "google-news"
-pending_count: 5
+pending_count: 6
 pending_overdue: 0
 pending_next_review: "2026-12-19"
 pending_signalled: 0
@@ -43,7 +43,7 @@ Claude 參與的科學與數學聲稱清單，逐項記錄是誰宣稱、有沒�
 
 截至 2026-12-13，最新一輪是 Alpöge（Anthropic）12-08 聲稱找到多項數學重要未解問題解法但未附證明，OpenAI 12-13 貼出聲稱涵蓋其中數題的證明，雙方均未見同行審查。既有九項聲稱中，沒有任何一項見到傳統同行審查完成的報導；黎曼猜想聲稱另有 Lean 形式化認證（媒體稱 Lean FRO 與 Mathlib Initiative 11-21 聯合聲明，2026-12-05 查證，非期刊審查）。費馬最後定理的形式化有領域專家公開回應，橢圓曲線 rank 紀錄有第三方題庫登錄，GRH 形式化驗證經社群獨立重寫並通過 Lean 檢驗，其餘六項只有宣稱方自己的說法。
 
-最新的是社群把 Anthropic 的 GRH（廣義黎曼猜想）Lean 形式化驗證從 1,700 萬行精簡到 7.6 萬行（-99.56%），仍通過 Lean 檢驗，HN 討論衝上 525 分（11-25）。VP≠VNP 代數複雜度猜想形式化證明方面，Anthropic 11-23 發布、OpenAI 11-24 稱自家更早完成，雙方互貼 GitHub commit 時間戳記；黎曼猜想聲稱（11-20）未見傳統同行審查，但媒體稱 Lean FRO 與 Mathlib Initiative 11-21 已認證其 Lean 證明；11-24 兩則標題的「25 萬頁」「是個笑話」，媒體稱是 Alpöge 11-23 自陳先前流傳的 25 萬頁說法為玩笑，並非撤回證明（2026-12-05 搜尋摘要，本環境未讀到原文）。
+再之前一輪是社群把 Anthropic 的 GRH（廣義黎曼猜想）Lean 形式化驗證從 1,700 萬行精簡到 7.6 萬行（-99.56%），仍通過 Lean 檢驗，HN 討論衝上 525 分（11-25）。VP≠VNP 代數複雜度猜想形式化證明方面，Anthropic 11-23 發布、OpenAI 11-24 稱自家更早完成，雙方互貼 GitHub commit 時間戳記；黎曼猜想聲稱（11-20）未見傳統同行審查，但媒體稱 Lean FRO 與 Mathlib Initiative 11-21 已認證其 Lean 證明；11-24 兩則標題的「25 萬頁」「是個笑話」，媒體稱是 Alpöge 11-23 自陳先前流傳的 25 萬頁說法為玩笑，並非撤回證明（2026-12-05 搜尋摘要，本環境未讀到原文）。
 
 zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠VNP 三項未見點名版本；都不能直接當成 [[entities/fable-5]] 產品版的能力。
 
@@ -51,6 +51,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 | 日期 | 成果 | 誰宣稱 | 審查／驗證狀態 | 來源 |
 |---|---|---|---|---|
+| 2026-12-08／13 | Alpöge 稱找到多項數學重要未解問題解法（未附證明）；OpenAI 五天後貼出聲稱涵蓋其中數題的證明 | Alpöge（Anthropic）；OpenAI | 雙方均未見同行審查；具體題目清單與重疊程度僅標題可用 | [Scientific American](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) |
 | 2026-12-08／09（三方同日報導） | 候選矮行星發現（分析公開望遠鏡資料） | Anthropic 官方部落格；一名天文學家操作 Claude 完成分析 | 僅標題可用，分析方法未載；未見同行審查 | [Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5)、[Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5)、[Scientific American](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWpDNEhzb1JKc1AwQlNZZ1dUcWZ5X2hlbi1QRnhSMzBrb1JhQl9aNm80alNDSmE4V2phdXQzbnN4WUZ2SzhETlZ2WTdDZVl6YXlWbXlxbVg5aHFfNm9VdWY0Tml1eUZabVNoZk1aZWI1b2xjLTFSNEVnSnNWcDl4TjRIbTZDV1pCaHI3NHRQd0pFLVVENlFIM0ZaOGNvcV93TkNfcGU0Zw?oc=5) |
 | 2026-11-25（社群精簡版） | GRH（廣義黎曼猜想）Lean 形式化驗證，社群由 1,700 萬行精簡至 7.6 萬行（-99.56%） | 原證明 Alpöge（Anthropic 技術人員，自站發布，非 Anthropic 官方頁）；精簡版由社群 lsernau 完成 | Lean 編譯器檢驗通過；非同行審查，原始發布 11-20（搜尋稱 Alpöge 自站） | [GitHub](https://github.com/lsernau/grh-lean) |
 | 2026-11-23 | VP≠VNP 代數複雜度猜想形式化證明 | Anthropic（Claude 完成）；OpenAI 稱自家證明更早完成 | 雙方均未見同行審查；GitHub commit 時間戳記互為佐證、孰先有爭議 | [Anthropic](https://github.com/anthropics/formal-math/tree/main/vp-vnp)、[OpenAI](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026) |
@@ -63,6 +64,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 各項細節
 
+- **數學宣稱新一輪對打（12-08/13）**：Alpöge（Anthropic）12-08 聲稱找到多項數學重要未解問題解法，未附證明；OpenAI 12-13 貼出聲稱涵蓋其中數題的證明。報導稱是雙方數學宣稱對打最新一回，題目清單未見列出，僅標題層級（[Scientific American](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/)，HN 12 分，2026-12-13）。
 - **候選矮行星發現（12-08/09）**：Anthropic 部落格稱天文學家用 Claude 分析公開望遠鏡資料找到候選矮行星，Reuters、Scientific American 同日跟進，均僅標題層級、分析方法未載。（[Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5)、[Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5)，2026-12-08/09）
 - **GRH 社群精簡版（11-25）**：社群開發者 lsernau 把 Alpöge（Anthropic 技術人員）11-20 發布的約 1,700 萬行 GRH（廣義黎曼猜想）Lean 形式化驗證重寫至約 7.6 萬行，仍通過 Lean 檢驗、縮減 99.56%，HN 討論衝上 525 分。
 - 原始版本發布管道：搜尋稱 Alpöge 自站，Anthropic 官方頁查無（2026-12-12 查證，見懸置區）。（[GitHub](https://github.com/lsernau/grh-lean)，2026-11-25）
@@ -83,11 +85,13 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 目前結論
 
-- 兌現狀態：有同行審查結論的 0 項；有第三方登錄或領域專家公開回應的 2 項（rank 紀錄、費馬形式化）；其餘 6 項只有宣稱方自己的說法（含新增的候選矮行星發現，僅標題可用）。
+- 兌現狀態：有同行審查結論的 0 項；有第三方登錄或領域專家公開回應的 2 項（rank 紀錄、費馬形式化）；其餘 7 項只有宣稱方自己的說法（含候選矮行星發現與 12-08/13 新一輪數學宣稱對打，均僅標題可用）。
 - 官方一手發布且附可查材料（預印本、Lean 程式碼）的，與個人草稿經媒體轉述的，驗證路徑不同：前者別人能查，後者要等審查。
 - 這條線的能力聲稱與 Fable 5 產品版是兩回事：多數用內部研究模型，產品版能做到什麼見 [[entities/fable-5]]。
 
 ## 懸置中的問題
+
+❓ **待查證**（標 2026-12-13｜查 Alpöge、proof claims｜複 2026-12-27）｜**Alpöge 12-08 多題未附證明聲稱與 OpenAI 12-13 證明的具體題目及驗證狀態**：Scientific American 僅摘要層級報導雙方聲稱重疊，未列出具體題目清單；OpenAI 證明內容是否與 Alpöge 所稱題目一致、是否經任何審查，均未見官方頁面確認
 
 🔎 **查無官方**（標 2026-11-26｜查 grh-lean、lsernau｜複 2026-12-26）｜**原始 GRH Lean 證明的發布時間與管道**（2026-12-12 查證）：Anthropic 官方管道查無此份約 1,700 萬行的發布——[anthropics/formal-math](https://github.com/anthropics/formal-math) 只列 zeta23 等六個專案、無 GRH，[研究頁](https://www.anthropic.com/research/riemann-zeta)僅載 08-10 的 zeta 零點下界。[arXiv 2611.38553](https://arxiv.org/abs/2611.38553) 摘要頁（2026-12-12 直讀）載證明於 2026-11-20 釋出、約 1,700 萬行 Lean，摘要頁未載精確行數、檔數與託管位置；搜尋摘要另稱原檔為 Alpöge 本人經 alpo.ge 自站發布（17,374,215 行、175,187 檔，GitHub 為鏡像），非 Anthropic 官方頁。alpo.ge 首頁可開（2026-12-12），僅列論文、演講與筆記，無 GRH 條目，精確數字與託管說法無法在原站核對。另有搜尋摘要稱 lsernau 版為 30 萬行，與本頁 7.6 萬行不一致，未查實
 
@@ -109,6 +113,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 **2026-12**
 
+- **2026-12-13**：OpenAI 貼出聲稱涵蓋多題的證明，正面對打 Alpöge（Anthropic）12-08 未附證明的數學宣稱
 - **2026-12-08／09**：Anthropic 部落格稱天文學家用 Claude 分析公開望遠鏡資料找到候選矮行星，Reuters、Scientific American 同日跟進，均僅標題層級
 
 **2026-11**

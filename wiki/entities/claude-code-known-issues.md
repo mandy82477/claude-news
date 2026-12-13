@@ -4,14 +4,14 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 32
 attribution_count: 176
 attribution_last: "2026-12-12"
@@ -33,14 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-12）
-> - **💰 計費與配額**：付款後帳號反遭停用（#5088）增至 192 則留言、70 個讚；session 額度上限自動續行功能請求（#13354）增至 83 則留言、221 個讚。
-> - **🧠 行為與品質**：長期每日使用者整理反覆錯誤模式（#69044）留言數增至 216 則（原 52 則）；跨模型重複修辭套路（#77136）增至 143 則留言、586 個反應；終端機閃爍（#1913）增至 188 則留言、322 個讚。
-> - **🔌 平台相容性**：`/tmp/claude-*-cwd` 暫存檔未清理（#8856）增至 114 則留言；Windows 11 Pro 缺少 HCS vfpext 服務（#74649）增至 88 則留言。
+> **最新動態**（2026-12-13）
+> - **🔌 平台相容性**：claude.ai Projects 改版強制轉換 classic projects、無退出選項（#101369）、Chrome 多 session 隔離請求（#15193）新進。
+> - **📂 Session 與資料管理**：跨裝置設定同步功能請求（#22648）增至 29 則留言、62 個讚。
 
 ---
 
@@ -292,7 +291,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 Windows Desktop 靜默清除紀錄：見母頁「現在還沒修好的」表列（#80444 等）與下方靜默資料遺失條目。
 - 讀者可做的事：靠 session 歷史回溯過去工作的人，自行定期備份 `~/.claude/projects`。
 
-- 🔴 **未修復**｜**功能請求：Claude Code 設定可跨裝置同步，而非只存在本機 `~/.claude/`（GitHub issue #22648，累積 27 則留言、58 個讚，2026-11-27）**：多機作業者須手動同步設定檔；與 #7075、#25739 同屬延續性缺口但聚焦設定檔，暫分列；官方尚未回應。
+- 🔴 **未修復**｜**功能請求：Claude Code 設定可跨裝置同步，而非只存在本機 `~/.claude/`（GitHub issue #22648，累積 29 則留言、62 個讚，2026-12-13 互動數更新）**：多機作業者須手動同步設定檔；與 #7075、#25739 同屬延續性缺口但聚焦設定檔，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**Resume session 只能在當初啟動 session 的那個目錄下進行，換到別的目錄後無法恢復（GitHub issue #5768，累積 26 則留言、63 個讚，Claude CLI 1.0.80，2026-11-24）**：常切換專案目錄、靠 session 恢復接續工作的人要留在原目錄才能續；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：團隊共享記憶（Shared Team Memory），取代現行僅限個人的記憶系統（GitHub issue #38536，累積 34 則留言、14 個讚，2026-11-14）**：多人共用同一 repo 的團隊無法互通知識，須反覆向 Claude 重新說明；官方尚未回應。
   - 備註：與既有跨 session 持久記憶（⛔ #14227）同屬記憶延續性缺口，但聚焦多人共享而非單人跨 session，暫分列。
@@ -410,8 +409,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔴 **未修復**｜**Cowork 顯示「Failed to start Claude's workspace」，VM service not running，重開機後依然（GitHub issue #27801，73 則留言、42 個讚，快照 2026-11-21）**：Windows 另有多起 Cowork VM 啟動失敗，見下方「平台相容性」組的 Windows 說明；官方尚未回應。
 
-### 🔌 平台相容性（108 條未修復、3 條已修復、3 條查無官方）
+### 🔌 平台相容性（110 條未修復、3 條已修復、3 條查無官方）
 
+- 🔴 **未修復（regression）**｜**claude.ai Projects 改版強制轉換 classic chat projects、無退出選項（GitHub issue #101369，累積 32 則留言、26 個讚，2026-12-13）**：原本彼此獨立、各自帶指令的封閉對話資料夾被強制轉換成新版 Projects，無法保留舊版結構；官方尚未回應。
 - 🔴 **未修復**｜**Bun v1.3.5 在 Windows 上因「integer does not fit in destination type」整數轉型錯誤崩潰，安裝與啟動皆無法完成（GitHub issue #18567，累積 41 則留言、15 個讚，2026-11-29）**：在 Windows 上搭 Bun 跑 Claude Code 相關工具鏈的人會直接撞到；官方尚未回應。
 - 🔴 **未修復**｜**VSCode／Cursor 外掛開新分頁時，若已開其他檔案會建立新的鎖定分頁群組，影響分頁管理（GitHub issue #20324，累積 26 則留言、19 個讚，2026-11-24）**：習慣在 VS Code 同時開多個檔案搭配 Claude Code 的人會碰到，屬介面體驗問題，不影響功能本身；官方尚未回應。
 - 🔴 **未修復**｜**VS Code 擴充套件歷史 session 無故消失（GitHub issue #9258，累積 48 則留言、51 個讚，2026-11-23）**：在 VS Code 擴充套件裡仰賴歷史紀錄回溯對話的使用者，session 歷史會無預警消失；官方尚未回應。
@@ -500,7 +500,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Windows 11 Pro：CoworkVMService 因「signature verification initialization failed: failed to get service executable path」無法啟動（GitHub issue #29941，累積 39 則留言，首見 2026-07-23）**：使用者回報 Windows 11 Pro 上 CoworkVMService 因簽章驗證初始化失敗（找不到服務執行檔路徑）而無法啟動，導致 Cowork 功能在該平台完全無法使用；官方尚未回應。
 - 🔴 **未修復**｜**Windows 11 Pro：缺少 HCS 服務 vfpext 導致 Cowork 無法運作（GitHub issue #74649，累積 88 則留言、7 個讚，2026-12-12 互動數更新）**：與 #29941 同屬 Windows Cowork 啟動障礙但成因不同；官方尚未回應。
 - 🔴 **未修復**｜**Desktop：macOS 無法啟用 Bypass Permissions，自動退回 Accept Edits（GitHub issue #61415，累積 65 則留言、29 個讚，2026-09-11，v2.1.148）**：畫面顯示「Permission mode couldn't be changed」；官方尚未回應。
-- 🔴 **未修復**｜**Claude Desktop（Windows 11）主視窗持續蓋在其他應用程式最上層，無設定可關閉（issue #85891，103 則留言、259 讚，09-16 更新）**：類似強制「always on top」，影響多視窗工作流程；官方尚未回應。
+- 🔴 **未修復**｜**Claude Desktop（Windows 11）主視窗持續蓋在其他應用程式最上層，無設定可關閉（issue #85891，124 則留言、292 讚，12-13 更新）**：類似強制「always on top」，影響多視窗工作流程；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：Claude Code Web 支援從非預設分支啟動 session（GitHub issue #10018，累積 59 則留言、162 個讚，2026-08-29，今日全站互動量最高功能請求）**：使用者呼籲 Claude Code Web 支援從 default branch 以外的分支啟動 session，目前僅能從預設分支開始；與既有「功能請求：支援與 main 以外分支進行 diff 比較」（issue #23626，聚焦比較差異而非啟動 session）同屬「非預設分支」相關訴求但層面不同，暫分列追蹤；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Cowork VM 在 Windows ARM64（Samsung Galaxy Book4 Edge、Snapdragon）無法啟動（GitHub issue #40198，累積 70 則留言、13 個讚，2026-07-28 首見，2026-12-11 互動數更新）**：使用者回報在搭載 Snapdragon 處理器的 Windows ARM64 裝置（Samsung Galaxy Book4 Edge）上，Cowork VM 無法啟動；顯示 Cowork 對 Windows ARM64 架構的支援尚不完整，留言數持續增加，官方尚未回應。
 - 🔴 **未修復**｜**Cowork 在 ARM64（Snapdragon X）裝置上，即使通過環境就緒檢查仍失敗（GitHub issue #50674，累積 44 則留言，2026-10-11）**：與上列 #40198 同屬 Windows ARM64／Snapdragon 相容性問題，此則回報環境已通過 readiness check 仍失敗，暫分列追蹤；官方尚未回應。
@@ -550,11 +550,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | amazon.com（含 Ads、KDP、賣家後台） | 2026-12-05 | 一律回「safety restrictions」，12-04 前正常（#114233） | 🔴 未修復 |
 | reddit.com、redd.it | 2026-09-18 | 所有工具被同一訊息擋下，9/17 前正常（#95326） | 🔴 未修復 |
 
-同一種「safety restrictions」整站封鎖已發生兩次，官方皆未回應；要靠 Claude in Chrome 處理這些站的流程，先備好其他瀏覽器。另兩條是同一擴充功能的非封鎖問題。
+同一種「safety restrictions」整站封鎖已發生兩次，官方皆未回應；要靠 Claude in Chrome 處理這些站的流程，先備好其他瀏覽器。另三條是同一擴充功能的非封鎖問題。
 
 - 🔴 **未修復**｜**Claude in Chrome 自 2026-12-05 起封鎖 amazon.com，一律回「safety restrictions」，12-04 前正常（GitHub issue #114233，累積 227 則留言、335 個反應，2026-12-05 首見，2026-12-12 查證仍 open）**：暫改用其他瀏覽器處理 Amazon；官方未回應。
   - Tamebay（2026-12-09）稱經 API 存取賣家後台不受影響（僅標題）。
 - 🔴 **未修復**｜**Claude in Chrome 自 2026-09-18 起在 reddit.com 與 redd.it 上所有工具都被「safety restrictions」擋下，9/17 前正常（GitHub issue #95326，累積 28 則留言、39 個讚，2026-10-31）**：用 Claude in Chrome 讀 Reddit 的人拿不到頁面；官方未回應。
+- 🔴 **未修復**｜**功能請求：Claude in Chrome 支援以分頁群組隔離多個獨立 session（Multi-Session Support，GitHub issue #15193，累積 31 則留言、41 個讚，2026-12-13）**：目前整個瀏覽器共用同一個 session 狀態；習慣開多個分頁群組同時跑不同任務的人會受限；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Claude in Chrome 擴充套件在 macOS 上的 Microsoft Edge 切換或開新分頁時側邊面板會自動關閉（GitHub issue #30873，累積 37 則留言、47 個讚，2026-11-22）**：在 macOS 用 Edge 搭配此擴充套件的使用者，操作分頁會中斷側邊面板顯示；官方尚未回應。
 - 🔴 **未修復**｜**Claude in Chrome 瀏覽器擴充功能無法連接本機 Claude Code CLI（GitHub issue #20298，累積 51 則留言、41 個讚，環境：Claude Code v2.1.17，2026-08-12）**：使用者回報 Claude in Chrome 瀏覽器擴充功能無法與本機執行的 Claude Code CLI 建立連線；官方尚未回應。
 

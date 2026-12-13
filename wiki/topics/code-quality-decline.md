@@ -3,14 +3,14 @@ page: "topics/code-quality-decline"
 kind: "topic"
 status: "ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）"
 domain: "🌐 社群"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 0
 parent: null
 children: "['topics/code-quality-decline-archive']"
 page_role: "hub"
-days_since_news_subtree: 4
+days_since_news_subtree: 0
 inbound_links: 49
 attribution_count: 58
 attribution_last: "2026-12-07"
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）
 **領域：** 🌐 社群
 **開始日期：** 2026-03（推測）
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 
-> **一名生技 CEO 自建 benchmark 驗證「故意搗蛋」指控**（2026-12-09）
-> The Register 與 Crypto Briefing 同日報導：該 CEO 建 benchmark 測試「Claude Code 刻意搗蛋把工作做差」是否成立，兩家皆僅標題層級，方法與結果未載。
+> **「做得出複雜系統嗎」疑慮再添一則不指名版本的抱怨**（2026-12-13）
+> Hacker News 30 分：原發文稱 Claude 自 IPO 起幻覺「普遍且嚴重」，回覆者列出具體複雜系統實作痛點；「泛化變慢」主張累積至 11 則。
 
 ---
 
@@ -161,14 +161,14 @@ Fable 5.2 於 11-09 發布後，r/ClaudeCode 出現三則額度或 context 抱�
 
 ## Opus 5 上線後品質觀感（2026-07-25 起）
 
-[[entities/opus-5]] 於 2026-07-24 上線後，本頁累積 **25 則**訊號：下表六種主張收 24 則，另一則（effort 旋鈕非單調）已證偽，見表下。收料起點是 Opus 5 的上線日，不是「這些抱怨都指向 Opus 5」——其中六則沒有指名模型版本。十七則裡十五則是單一使用者觀感，另兩則有外部依據（一則第三方基準已查證屬實、附重要但書、一則 GitHub issue 已查證屬實）。逐則原文與 Opus 5 這個模型自己的官方基準見 [[entities/opus-5]]「這些數字是誰量的」；本頁只記它作為第三條退步線的狀態。
+[[entities/opus-5]] 於 2026-07-24 上線後，本頁累積 **26 則**訊號：下表六種主張收 25 則，另一則（effort 旋鈕非單調）已證偽，見表下。收料起點是 Opus 5 的上線日，不是「這些抱怨都指向 Opus 5」——其中六則沒有指名模型版本。十七則裡十五則是單一使用者觀感，另兩則有外部依據（一則第三方基準已查證屬實、附重要但書、一則 GitHub issue 已查證屬實）。逐則原文與 Opus 5 這個模型自己的官方基準見 [[entities/opus-5]]「這些數字是誰量的」；本頁只記它作為第三條退步線的狀態。
 
 > 一種主張一列，同一批貼文不會在兩列各算一次。
 %% 維運備忘：上限 6 列、新貼文只改最後動態與則數、逾 90 天無新事實即移出，逐則原文留時序，見規則檔第 4 條 %%
 
 | 主張 | 則數 | 最後動態 | 證據硬度 |
 |---|---|---|---|
-| **泛化變慢／變囉唆**（不指名模型版本）| 10 | 2026-11-08「Tell HN: A flood of reports of Opus 5.5 being nerfed」| 單一貼文（HN 25 分、HN 23 分）＋八則無互動數貼文 |
+| **泛化變慢／變囉唆**（不指名模型版本）| 11 | 2026-12-13「Has anyone written a complex software system with Claude?」| 單一貼文（HN 30 分、HN 25 分、HN 23 分）＋八則無互動數貼文 |
 | **Opus 5 過度自信、難以調教** | 4 | 2026-09-12「Hate Opus 5. Really dont know why they did this」 | 單一貼文（其中一則登上該週熱門榜）|
 | **懷疑正在被 A/B 測試降 effort** | 7 | 2026-10-01「Opus 5.5 nerfing - how to measure, how to spot, how to sue」 | 單一貼文（其中三則登上該週熱門榜，查證過程無法覆核）|
 | **第三方工具評測** | 1 | 2026-08-25 Sonar benchmark（已查證，見表下）| 唯一第三方量化評測：正確性上升但輸出量暴增（Sonar 原文＋HackerNoon 轉載） |
@@ -272,6 +272,9 @@ Fable 5.2 於 11-09 發布後，r/ClaudeCode 出現三則額度或 context 抱�
 ## 時序（最新在上，按月分組）
 
 ### 2026-12
+
+#### 2026-12-13
+- **「Has anyone written a complex software system with Claude?」：「泛化變慢／變囉唆」主張第十一則**：HN 討論串原發文稱無法確定複雜系統的產出是否正確、自 IPO 起幻覺「普遍且嚴重」；回覆者列出多個具體實作痛點（原文截斷，細節未載）；單一貼文，不指名模型版本，方向與既有十則一致，HN 30 分（來源：[Hacker News](https://news.ycombinator.com/item?id=50876719)）
 
 #### 2026-12-09
 - **「生技 CEO 自建 benchmark 測試『Claude Code 搗蛋』指控」**：The Register 與 Crypto Briefing 同日報導，一名生技 CEO 建 benchmark 驗證模型是否刻意搗蛋把工作做差；兩家皆僅標題層級，方法與結果未載（來源：[The Register](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUk15bEFzelB3VXpUUkNjU3FHM2huU08wVFYwZVEzdTBrNFk5bE9XeTRSeWdGQzdqeTF3RHdSakdIdXU1b2dacHVKTGotVWY0eWlOSzA3aV9jUFJCek9iZ0E5bDZVSU5fUkFlNGgxTGxDNnUzTVp4U3JzZ2JaOWtiblhNd1dseGpPTVZjZUoxcHA3UFhibDByR0dRaWljakEwdzVQMjhXTDd0RW92RmZCRjAxaTFmMTRv?oc=5)、[Crypto Briefing](https://news.google.com/rss/articles/CBMiekFVX3lxTFBIWHFnTU55cUNTc2xFZ2tkYlFyRFI5ajJNT1lydV96UVYwbWtPdUdIdk9UbjNaSXF6Rjh4RlF6eS1HLWVCc2Z6RXhpaFVLMmN2cHkxck4teGF2M01kUzdjcUJaSWtadWpYbkI2Y250UFh0R3MtWkU0aUl3?oc=5)）

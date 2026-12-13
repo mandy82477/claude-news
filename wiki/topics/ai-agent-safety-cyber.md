@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-11"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 25
 attribution_count: 83
 attribution_last: "2026-12-11"
 top_source: "google-news"
-pending_count: 33
+pending_count: 34
 pending_overdue: 2
 pending_next_review: "2026-12-14"
 pending_signalled: 0
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **科學家反駁加密研究禁令：長期風險更高**（2026-12-11）
-> Scientific American 報導科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠來看風險反而更高；呼應 12-09 Usage Policy 禁令爭議，僅標題可用。
+> **逾 200 名學界業界連署抗議加密研究禁令**（2026-12-13）
+> Business Insider：逾 200 名學界與業界人士連署抗議 12-09 Usage Policy 加密限制，稱「我們都該擔心」；僅標題可用，延續 12-11 科學家反駁系列。
 ---
 
 ## 摘要
@@ -52,7 +52,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實；12-05 Anthropic 與 OpenAI 聯合聲明證實 OpenAI 也獨立發現同類弱點，已報美國政府；12-03 另發表無 bug oracle 方法論，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
 - **12-09 政策跟進**：Usage Policy 更新禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2，估計影響低於 0.006% 的 Opus session；承接 11-30／12-05 加密弱點揭露系列。
-- **12-11 反對聲音**：Scientific American 報導科學家反駁 12-09 禁令，稱長期禁止反而風險更高，僅標題可用，詳見技術彙整。
+- **12-11～13 反對聲音擴大**：Scientific American（12-11）稱科學家反駁 12-09 禁令長期風險更高；Business Insider（12-13）稱逾 200 名學界與業界人士連署「我們都該擔心」；皆僅標題可用，詳見技術彙整。
 - **濫用，誰承認的**：官方威脅情報報告承認並封號的是 09-14 ShinyHunters 關聯操作，另見 [[topics/anthropic-government-policy#攻防紀錄]] 09-11 條目。CrowdStrike 南韓銀行案、CyberXero、朝日新聞、前 DOGE 成員新創、GNET 胡塞飛彈擴散、12-03 Bloomberg 新案例皆為第三方說法，未經官方證實。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 報告攔截生物武器濫用意圖與非法蒸餾（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉報告封鎖境外帳號、10-26 agent 繞過付費牆取選民資料（[[topics/ai-agent-safety-product-vulns#目前結論]]）。
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
@@ -91,9 +91,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-09：新增 12-09 一列（Usage Policy 禁止密碼學破解研究）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-21 Anthropic 官方研究降低程式碼攻擊面）；該列事實的家為本頁技術彙整「Anthropic 官方研究文章說明用 Claude 分析降低程式碼攻擊面」節（2026-10-21 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-22，距今 48 天）%%
 %% 2026-12-10：新增 12-10 一列（Hirundo ActivationGuard）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-22 TechRadar 開源安全問題）；該列事實的家為本頁技術彙整「TechRadar：Claude 標出近 500 個開源安全問題」節（2026-10-23 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-22 Theorem 證明研究，距今 49 天）%%
 %% 2026-12-11：新增 12-11 一列（Scientific American 加密研究禁令反駁）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-22 Theorem 證明研究）；該列事實的家為本頁技術彙整「Anthropic／Theorem 官方研究：LLM 可大規模產生正式軟體驗證證明」節（2026-10-23 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-26，距今 46 天）%%
+%% 2026-12-13：新增 12-12 一列（Business Insider 200 多名學界業界連署抗議加密禁令）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-26 Claude Duet「失控」機制說明）；該列事實的家為本頁技術彙整「Help Net Security：Anthropic 說明防止 agent 產品 Claude Duet「失控」的機制設計」節（2026-10-26 新增，含 2026-11-14 官方查證細節），非僅住本表。無列逾 90 天（移出後最舊留存列 11-02，距今 41 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-12 | 摩擦 | Business Insider：逾 200 名學界與業界人士連署抗議 Anthropic 12-09 加密研究使用限制，稱「我們都該擔心」 | 單一來源（Google News 聚合 2 個來源），僅標題可用；連署名單與具體訴求均未載，延續 12-11 Scientific American 反對系列 |
 | 12-11 | 摩擦 | Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠風險更高 | 單一來源，僅標題可用；具體論點與是否呼籲政策調整均未載，呼應 12-09 Usage Policy 禁令 |
 | 12-10 | 防護 | Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用 | 單一來源，僅標題可用；偵測機制與涵蓋模型均未載 |
 | 12-09 | 防護 | Anthropic 更新 Usage Policy：禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2 | 官方一手（changelog）＋The Guardian（引述共同創辦人 Sam McCandlish）；BBC／Reuters／CNBC／NBC／Washington Post 等十餘家媒體同日跟進，多為標題層級 |
@@ -118,17 +120,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-04 | 防護 | CERT-In 取得 Claude Mythos 存取權測試資安漏洞；同日專訪談 AI agent 事故通報義務與提示注入歸責 | Moneycontrol／MediaNama，匿名官員說法 |
 | 11-02 | 濫用 | CyberSecurityNews：駭客假冒 ChatGPT、Claude、Perplexity 機器人獵密碼與金鑰 | 單一來源，僅標題可用 |
 | 10-27 | 能力 | Anthropic 官方研究：未發布內部研究模型找出 Chrome、Safari、Windows、Linux 關鍵漏洞，公開 5 條攻擊鏈，含 RCE 與繞過 Android 鎖定畫面 | 官方一手（HN 15 分）；The Hacker News／CyberSecurityNews 同日跟進，僅標題可用 |
-| 10-26 | 防護 | Help Net Security：Anthropic 說明防止 agent 產品 Claude Duet「失控」的機制設計 | 官方 10-23 安全頁載明：核可門檻、獨立檢查器、明列禁止、機敏資料分類器、憑證隔離、獨立 VM |
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
-### 加密弱點事件時間軸（11-30 至 12-11）
+### 加密弱點事件時間軸（11-30 至 12-13）
 
 - **11-30**：Anthropic 稱找到可破解 NIST 後量子標準 ML-KEM／ML-DSA 的演算法，CIRG 同日初步確認；12-03 八家公司聯合呼籲加速轉向 PQC。
 - **12-05**：[Anthropic 與 OpenAI 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)，兩家各自在測試未發布模型時發現底層數學弱點，聲明稱不影響 NIST 後量子標準，自家系統遷移提前到 2027 上半年。
 - **12-08**：[官方 changelog 新增密碼學分析防護](https://claude.com/changelog/cyber-safeguards-cryptanalysis)：禁止研發突破主流加密的新方法，通過 Cyber Verification Program 的客戶也適用；替 app 加加密、找加密程式碼 bug、換掉過時演算法不受限；可能誤擋新加密法設計與數論研究，影響低於 0.006% 的 Opus session。媒體 12-09 起大量跟進。
 - **被標記訊息的降級**：依 CHANGELOG 2.1.345，被標記的訊息由 Opus 5.5 改交 Opus 5、Fable 5.2 改交 Fable 5.1 處理。
 - **12-11**：Scientific American 報導科學家反駁，稱長期禁止風險更高（僅標題可用）；兩面並存，不調和。
+- **12-12**：Business Insider 報導逾 200 名學界與業界人士連署抗議，稱「我們都該擔心」（僅標題可用）。
 
 ---
 
@@ -137,6 +139,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Business Insider：逾 200 名學界與業界人士連署抗議 Anthropic 加密研究使用限制，稱「我們都該擔心」（2026-12-12 新增）
+
+- **揭露來源**：Google News／Business Insider（12-12 18:48 UTC，2 個來源），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱逾 200 名學界與業界人士連署抗議 Anthropic 12-09 更新 Usage Policy、禁止研發突破主流加密演算法的新方法，稱「我們都該擔心」；具體連署名單、訴求內容與 Anthropic 官方回應均未見報導
+- **與既有敘事的關係**：承接 12-09 政策公布與 12-11 Scientific American 單篇科學家反駁，本則首見具規模（逾 200 人）、跨學界與業界的組織化連署，列入「## 模型網攻能力與防護」表 12-12 列（面向：摩擦）
+- **可信度評估**：單一來源（Google News 聚合 2 個來源）、互動 0、原料無可讀內文，訊號強度低；連署名單與具體訴求均未見報導
+- ❓ **待查證**（標 2026-12-13｜查 Business Insider、cryptography research｜複 2026-12-27）｜**連署學者名單與具體訴求**：僅標題可用，具名連署者、訴求內容與 Anthropic 官方回應均未見報導
 
 #### Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究、長遠風險更高（2026-12-11 新增）
 
@@ -740,6 +750,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-12
+- **[📋 新增，單一來源，第三方說法] Business Insider：逾 200 名學界與業界人士連署抗議加密研究使用限制，稱「我們都該擔心」**：承接 12-09 政策公布與 12-11 科學家反駁，連署名單與訴求未載，詳見「## 技術彙整」
 
 #### 2026-12-11
 - **[📋 新增，單一標題，第三方說法] Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠風險更高**：呼應 12-09 Usage Policy 禁令，具體論點未載，詳見「## 技術彙整」

@@ -4,20 +4,20 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 132
 attribution_count: 874
 attribution_last: "2026-12-10"
 top_source: "github-issues"
-pending_count: 9
+pending_count: 11
 pending_overdue: 0
 pending_next_review: "2026-12-14"
 pending_signalled: 0
@@ -32,12 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 
-> **最新動態**（2026-12-12）
-> - **版本**：v2.1.346 新增 macOS 設定 `sandbox.allowNewRepositories`，開啟後沙盒化指令可在專案裡 clone 或新建 git repository，詳見 [[entities/claude-code-releases|版本]]。
-> - **已知問題**：付款後帳號反遭停用（#5088）增至 192 則留言；長期使用者整理反覆錯誤模式（#69044）留言數增至 216 則，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> **最新動態**（2026-12-13）
+> - **已知問題**：claude.ai Projects 改版強制轉換 classic projects、無退出選項（#101369）新進，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **傳聞**：TestingCatalog 報導 Anthropic 擬合併 Claude Chat 與 Claude Code 介面，尚待官方佐證。
 
 ---
 
@@ -47,7 +47,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-12 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-13 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-12 |
 | hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-11 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
@@ -105,6 +105,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期報導（尚待官方佐證）：**
 
+- ❓ **待查證**（標 2026-12-13｜查 統一介面、TestingCatalog｜複 2026-12-27）｜**TestingCatalog 報導 Anthropic 準備把 Claude Chat 與 Claude Code 合併進同一介面**（2026-12-13，2 個來源同日報導，僅標題）：合併時程與是否保留獨立功能未附。
+- ❓ **待查證**（標 2026-12-13｜查 學習模式、Howl.Link｜複 2026-12-27）｜**Howl.Link 報導 Claude Code 示範「學習模式」：關鍵程式碼留給使用者自己寫，寫完後再給評註**（2026-12-13，僅標題）：是否為官方功能與開放範圍未附。
 - 🔎 **查無官方**（標 2026-09-08｜查 iOS App、設定區塊｜複 2026-12-19）｜**iOS App 新增用量按鈕、Claude Code 設定區塊**（Pasquale Pillitteri，09-08，僅標題）
   - `support.claude.com`／`code.claude.com` 週更與 changelog 均未見此項，僅媒體轉述；查證 2026-09-26，2026-12-05 再查仍無
   - 官方僅見 Desktop 的「Your usage limits」卡與 Claude Code 設定頁，為不同介面（[Cowork changelog](https://claude.com/docs/cowork/changelog)）

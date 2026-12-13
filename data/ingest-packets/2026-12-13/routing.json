@@ -58,10 +58,8 @@
     "summary_override": ""
   },
   "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds": {
-    "categories": [
-      "人物"
-    ],
-    "reason": "",
+    "categories": [],
+    "reason": "分類回退自 人物：內容僅泛稱 Anthropic employees、無具名個人或職稱，不符人物類判準；比對商業類判準（融資/收購/合作/企業採用退出/計費政策/成本案例）亦不符，純生活方式／文化軼事報導，非商業決策相關事實，最終判定：不收錄",
     "note": "",
     "summary_override": ""
   },
@@ -191,10 +189,10 @@
   },
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUVaTGZ0MklFM0QxWnpydTl5NF84ZkF6UW5hT0hnd2pTRnhsOE9WejdOZGdmRW90ZGlVSURwc3BQWEJRRzk0V1VCYXlmLVFnS0d6MTh2aDl6WWdFT0haRW52dEsxbUZuM2FtT01YY2NoZThGTEtWWk9tUlEwVXlxWF95Ym51TDF4UWIyRTR4clBveGpvTTNOYXRJdEJJTnZrVHk3Umt1Rk5XZy02Rmp2dENIUGpKS3dzVnlEVVJHaG5UMkdi?oc=5": {
     "categories": [
-      "商業"
+      "社群"
     ],
     "reason": "",
-    "note": "",
+    "note": "分類回退自 商業：內容為個人用量額度工作流/workaround 敘事，屬社群類工作流模式判準，不限出處",
     "summary_override": ""
   },
   "https://news.google.com/rss/articles/CBMijANBVV95cUxQejZjeEdmY0MxT0Y4ZFJtclFqUVY5UldVUVVZWHdwdnZSak1Zdm5hNEJsMVF4bkVha2xwc3BjbnNGVC1oZG5PdV9iSzM1NEhNS2xwaWVYaDlYNkdYbVBXcFpMY2xqV1gyUnN5M1pzZ3hyUlY5X0l1T1J0eUx2VXlFR2Jua3B3X3VMYzhEYWxiOHE1bU1NOWJiVkQxSnlZVlRZWGdIQ08tMGs4WDRacHhvMnRDWV9UZXY4RjlKdU1XVVVUV1BkdEQyaFpPN2YtSEdxUkZReFkwblZRWTZ6NzRsbWZuV0cwWjIwYmgwVFpKbWhub29Gb0ctdVFTUkVmVTFLSnhETVltS0xDMHQtZ004cGRVeU0td0MyNGctdV9waF9LYm5mXzFqSEZVNFBzaGN6TEltd0pCQkhBRUhxQkNBVHkzYlRPWFZ2c3VhR3FhQlVydE15Y25Sb3FZZ2dkM0h5eDNES3BlV3I3TUwwRC1vQUx0bmMyYnF3b2lyVklyS0ZsQ2VtdDVqWU1fdW8?oc=5": {

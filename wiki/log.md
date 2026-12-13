@@ -10529,3 +10529,24 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **更正「六週延後」的原因**：本庫與日報寫「因密碼學研究延後下一代模型開發」。核對 Amodei 原文（11-30），延後的是下一個模型的預訓練，理由是先補強模型權重防護與對齊，通篇沒有提到密碼學；兩件事同日公布，被接成因果。已改 `rsi-company-disclosures`、`rsi-warnings-reactions`、`ai-agent-safety-cyber`、`model-comparison`、`index`、`overview`；`market-signals-legal` 加更正句、判讀不改判。`news/` 唯讀不改。
 - **更正客服業者停用案**：原寫「事前無信」，業者自己的文章寫一週前收過推論供應商的來信，已改 `anthropic-business-risks`。
 - 網站回收區的期別改讀週報回收小標，不再用週次減一（W50 原誤標 W49，實為 W48）。
+
+## 2026-12-13 Ingest
+
+- 來源日報：[[news/2026-12-13]]
+- 更新頁面：
+  - **人物**：無
+  - **功能**：entities/claude-code-known-issues、entities/claude-code
+  - **商業**：topics/competitor-landscape
+  - **安全政策**：topics/ai-agent-safety、topics/ai-agent-safety-cyber
+  - **模型**：topics/claude-research-results
+  - **社群**：topics/community-tech-patterns、topics/community-skills、topics/community-creative-tools、topics/community-tech-discussions、topics/code-quality-decline、topics/community-integrations（hub callout 跟上子頁 community-creative-tools）
+- 新增頁面：無
+- feature-radar：本日無新功能
+- index：無
+- 摘要：今日無官方發布（🔧 空），重點是 Claude Chat／Code 合併傳聞、Windows 11 Claude Desktop 置頂視窗 bug（124 留言）、烏克蘭開發者 25 天用 Claude Code 寫出 20 萬行基輔空防模擬遊戲、OpenAI 對打 Anthropic 數學證明聲稱的「math war」，以及 12-09 密碼學研究限制政策延燒出 200+ 學界連署反對；16 則排除（3 則虛擬卡行銷內容農場濫用 Claude/IPO 關鍵字刷星、多則低分 Show HN、3 則純資本敘事）經分類複核記者逐條覆核維持排除。
+- 呈現品質：全部通過；ingest_gate 9 道內容閘首輪紅 3（hub 落後、讀者語言外洩 3 筆、字元上限超限 2 筆），主編同輪修到全線通過。
+- 分類回退（共 2 筆，皆主編當輪處理）：
+  - [人物→] 「Anthropic employees using newfound wealth to build sprawling doomsday compounds」：泛稱員工、無具名個人，不符人物類判準；比對商業類判準（融資/收購/合作/企業採用退出/計費政策/成本案例）亦不符。判定：不收錄。
+  - [商業→社群] 「Claude Code's unused limits used to vanish every night...XDA」：內容為個人用量額度 workaround 敘事，屬社群類工作流模式判準。已補派社群記者；社群記者核對後判定原文僅標題層級、互動 0、單一來源，未達收錄門檻，最終：不收錄。
+- 轉知帳本：無新增、無結案；H-2166d7（The Register 合約修改報導）今日無相關條目，標記不動。
+- 其他備註：社群記者對「This is the free, open-source coding agent I use instead of Claude Code - How-To Geek」的處置（原文僅標題層級、未附具體工具名稱，不構成可查證事實，不收錄）未落在收報腳本的字面比對規則內（腳本比對用的是原始英文標題/URL，社群記者在補充說明段落以意譯帶過），經主編人工核對回報全文確認已處理，非遺漏。

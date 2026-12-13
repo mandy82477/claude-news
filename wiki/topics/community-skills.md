@@ -3,14 +3,14 @@ page: "topics/community-skills"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-08"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 5
+days_since_news_subtree: 0
 inbound_links: 20
 attribution_count: 45
 attribution_last: "2026-12-08"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 
-> **可靠性測試添第三方開源基準測試收錄新模型對照：Code Review Bench**（2026-12-08）
-> Kodus 維護的開源程式碼審查基準測試把 Amazon Ergo 1.0 加入測試對象，與 Claude Opus 5.5／Sonnet 跑同一套任務對照，HN 32 分。
+> **大型 skills 索引加入本頁存量盤點**（2026-12-13）
+> VoltAgent/claude-code-skills 策展逾 1,000 個官方與社群 agent skills，今日以存量盤點首次收錄，38,056 星暫無第三方驗證。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
@@ -100,6 +100,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### VoltAgent/claude-code-skills：策展逾 1,000 個官方與社群 agent skills 合輯，本庫存量盤點今日首次收錄（2025-10-28 出生、38,056 星）（2026-12-13）
+
+- **主線：** —
+- **核心模式：** 策展超過 1,000 個來自官方開發團隊與社群的 agent skills 合輯，相容 Claude Code、Codex、Gemini CLI、Cursor 等多款 coding agent。
+- **與既有模式的關係：** 補上「Skills 設計」一個「大規模跨工具 skills 索引／市集」取向——既有垂直合集多聚焦單一領域（BeautifulRust、claude-trading-skills 等，[[topics/community-skills#2026-11]]），本則是橫跨多工具、多來源的總目錄；創作領域索引與 codebase 規模無關，主線填 —。
+- **可信度註記：** 本庫存量盤點通道首次收錄（已成名但本庫未報導過的 repo，2025-10-28 出生）；38,056 星為本庫近期收錄中同類最高，未見 forks／issues／近期 commit 佐證，星數真實性未經第三方驗證；1,000+ skills 的具體清單與品質篩選標準未見報導（細節未載）。
+- **來源：** GitHub Search（存量盤點）；[GitHub](https://github.com/VoltAgent/claude-code-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
 
 #### Kodus／Code Review Bench：開源程式碼審查基準測試把 Amazon Ergo 1.0 加入對象，與 Claude Opus 5.5／Sonnet 對照（2026-12-07）
 

@@ -3,14 +3,14 @@ page: "topics/community-integrations"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "['topics/community-creative-tools']"
 page_role: "hub+child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 2
 attribution_count: 42
 attribution_last: "2026-12-12"
@@ -31,9 +31,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 
+> **子頁更新**（2026-12-13）：[[topics/community-creative-tools]] 新增 Nyxera0x/blueprint（Claude Code skill，把手繪草圖、平面圖或參考圖轉成 Blender 裡逐部件生成的 3D 房屋），詳見該頁。
 > **Plugin / MCP 整合新增 Workspace MCP 部署筆記**（2026-12-12）
 > - dev.to 作者整理 Workspace MCP 正式發布（GA）後的部署細節：client 須標記為 AI agent，OAuth 主導流程，含每台機器一組密鑰、每人九次同意。
 > **子頁更新**（2026-12-11）：[[topics/community-creative-tools]] 新增 xikhar/papercraft（手工拼貼紙藝風格 agent skill，近 4 天漲 776 星），詳見該頁。

@@ -3,15 +3,15 @@ page: "topics/community-creative-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-11"
-last_news_update: "2026-12-11"
+last_updated: "2026-12-13"
+last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: "topics/community-integrations"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
-inbound_links: 5
+days_since_news_subtree: 0
+inbound_links: 6
 attribution_count: 8
 attribution_last: "2026-12-11"
 top_source: "github"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-11
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-13
+**最後新聞更新：** 2026-12-13
 
-> **創意工具擴到風格化全輸出類型：papercraft**（2026-12-11）
-> xikhar/papercraft 把手工拼貼紙藝風格套用到遊戲、場景、網頁與動畫四種輸出，近 4 天星速 +776（約 194 星/日）。
+> **創意工具擴到建築／3D 建模：一張草圖生成 Blender 房屋**（2026-12-13）
+> Nyxera0x/blueprint 輸入手繪草圖、平面圖或參考圖，用程式碼在 Blender 生成房屋每個部件，500 星。
 
 ---
 
@@ -58,6 +58,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### Nyxera0x/blueprint：Claude Code skill 把手繪草圖、平面圖或參考圖轉成 Blender 裡逐部件生成的 3D 房屋（2026-12-13）
+
+- **主線：** —
+- **核心模式：** Claude Code skill，輸入一張手繪草圖、一份平面圖或三張參考圖，就能在 Blender 裡把 3D 房屋的每個部件都用程式碼生成出來；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有 Blender 技巧（[[topics/community-creative-tools#2026-11]]）一個「從草圖／平面圖生成 3D 模型」取向；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★）可查；forks／issues／近期 commit 未查；草圖辨識的具體演算法與生成房屋的精確度未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Nyxera0x/blueprint)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### xikhar/papercraft：Agent skill 把手工拼貼紙藝風格套用到遊戲、互動場景、網頁與動畫，近 4 天星速 +776（約 194 星/日）（2026-12-11）
 
