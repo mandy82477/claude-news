@@ -6,7 +6,7 @@
 # 生成日報 / wiki / 網站。
 #
 # 為何要在這裡跑而不是雲端 routine：雲端 routine 的沙盒 egress 政策封鎖一般
-# 外部網域（Reddit / HN / Google News …回 403），抓不到新聞；GitHub Actions
+# 外部網域（HN / Google News …回 403），抓不到新聞；GitHub Actions
 # runner 網路無限制，且抓取步驟不需 LLM，正好補上缺口。
 #
 # 手動補救路徑（/news-pipeline）完全不受影響：本檔只是「加上去」的自動路徑。
@@ -97,11 +97,8 @@ jobs:
         # GITHUB_TOKEN 是 Actions 每次 run 自帶的臨時 token（額度 1,000 次/小時/repo，
         # 匿名只有 60），config.py 讀同名環境變數，GitHub Issues / releases / Official
         # Skills 三個來源自動帶上；本機執行才需要自己的 PAT。
-        # REDDIT_* 未設定時 reddit.py 自動走 RSS 路徑，設定後走 OAuth 拿真實讚數。
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
-          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
         run: python -m news_aggregator.main --gather-only
 
       # 把當日抓到的原料存一份按日期分檔的副本。

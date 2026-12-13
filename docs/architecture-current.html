@@ -196,7 +196,6 @@
           <span class="dgm-step" style="border: 1px solid var(--border-2); border-radius: 2px; padding: 4px 9px; font-family: var(--font-sans); font-size: 11px; color: var(--ink-2);">GitHub Issues</span>
           <span class="dgm-step" style="border: 1px solid var(--border-2); border-radius: 2px; padding: 4px 9px; font-family: var(--font-sans); font-size: 11px; color: var(--ink-2);">Hacker News</span>
           <span class="dgm-step" style="border: 1px solid var(--border-2); border-radius: 2px; padding: 4px 9px; font-family: var(--font-sans); font-size: 11px; color: var(--ink-2);">HN Repo Bridge（D 窗：≥100 分帶 GitHub 連結，repo 描述關鍵字閘，每日 ≤3）</span>
-          <span class="dgm-step" style="border: 1px solid var(--border-2); border-radius: 2px; padding: 4px 9px; font-family: var(--font-sans); font-size: 11px; color: var(--ink-2);">Reddit（含 r/ClaudeCode）</span>
           <span class="dgm-step" style="border: 1px solid var(--border-2); border-radius: 2px; padding: 4px 9px; font-family: var(--font-sans); font-size: 11px; color: var(--ink-2);">Google News（category=media）</span>
           <span class="dgm-step" style="border: 1px solid var(--border-2); border-radius: 2px; padding: 4px 9px; font-family: var(--font-sans); font-size: 11px; color: var(--ink-2);">dev.to（API + reactions）</span>
           <span class="dgm-step" style="border: 1px solid var(--border-2); border-radius: 2px; padding: 4px 9px; font-family: var(--font-sans); font-size: 11px; color: var(--ink-2);">Claude API Release Notes</span>
@@ -262,7 +261,7 @@
       <div class="mt-6" style="font-family: var(--font-sans); font-size: 12px; color: var(--ink-2); line-height: 1.7;">
         <div style="color: var(--ink-3); font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.04em; margin-bottom: 4px;">關鍵欄位</div>
         <ul style="padding-left: 16px; list-style: disc;">
-          <li><code style="font-family: var(--font-mono);">score_unit</code>：分（HN）／讚（Reddit、dev.to）／留言 —— 跨來源比熱度時單位不同，不可直接比大小</li>
+          <li><code style="font-family: var(--font-mono);">score_unit</code>：分（HN）／讚（dev.to）／留言 —— 跨來源比熱度時單位不同，不可直接比大小</li>
           <li><code style="font-family: var(--font-mono);">source_count</code>：同一事件被幾個獨立來源報導，&gt; 1 視為重要度加權</li>
           <li><code style="font-family: var(--font-mono);">topic</code>：專頁定向抓取（Topic Watch）的豁免鑰匙——帶此欄的條目繞過 <code style="font-family: var(--font-mono);">filter.py</code> 的 Claude/Anthropic 標題閘，去重時會傳染給被併掉的同事件條目；日報中獨立成「🧭 專頁雷達」區，不混入正文六區塊</li>
           <li><code style="font-family: var(--font-mono);">source_status</code>：每個來源本次抓到幾筆（餵給日報「📡 來源狀態」表 + wiki-lint 6f 來源健康檢查）</li>

@@ -119,17 +119,13 @@ slug | 類別 | page路徑 | item_url | item_title
 來源清單以 `src/news_aggregator/main.py` 的 `sources` 為準，各規則檔的互動門檻以下表為準（規則檔寫「高/中/低門檻」即引用此表）；
 gathered_items.json 的 score_unit 標明單位（分/讚/留言），不可跨單位直接比大小。
 
-| 強度 | HN | Reddit | GitHub Issue | GitHub repo（星）| dev.to | 其他 |
-|------|----|----|----|----|----|----|
-| **高**（精選層/重點話題）| ≥50 分 | ≥100 讚 | ≥50 留言 | ≥1000 星 | — | source_count ≥ 3 |
-| **中**（tools/patterns 收錄）| ≥30 分 或 ≥5 留言 | ≥50 讚 或 ≥10 留言 | ≥20 留言 | ≥300 星 | ≥20 讚 | source_count ≥ 2 |
-| **低**（discussions 收錄）| ≥10 分 | ≥20 讚 或 明顯互動 | ≥10 留言且跨平台延燒 | ≥100 星 | ≥10 讚 | Blogroll 收錄即算（策展名單，量少質精）|
+| 強度 | HN | GitHub Issue | GitHub repo（星）| dev.to | 其他 |
+|------|----|----|----|----|----|
+| **高**（精選層/重點話題）| ≥50 分 | ≥50 留言 | ≥1000 星 | — | source_count ≥ 3 |
+| **中**（tools/patterns 收錄）| ≥30 分 或 ≥5 留言 | ≥20 留言 | ≥300 星 | ≥20 讚 | source_count ≥ 2 |
+| **低**（discussions 收錄）| ≥10 分 | ≥10 留言且跨平台延燒 | ≥100 星 | ≥10 讚 | Blogroll 收錄即算（策展名單，量少質精）|
 
 **GitHub repo 星數防刷註記：** 星數可以刷，單憑星數達標不足採信——收錄前確認至少一項難造假的佐證：forks 數（約星數 1/10 以上為正常）、open issues 有真實往來、或近 30 天有實質 commit。三者全無而星數異常高 → 標「待查證」不收。GitHub Search 條目的 `score_unit` 為「星」，不可與分/讚/留言跨單位比大小。
-
-**Reddit 分數限制與「週熱門」標記：** Reddit 走匿名 RSS 抓取時 `score` 恆為 0（RSS 天生不帶讚數，非真實低互動），故 **Reddit 條目不可用上表數字門檻機械式判定**。改用 source 標記：
-- source 含 **「· 週熱門」**（來自 top-of-week 抓取）→ 該貼文已通過 Reddit 一週熱度排序，**視為達「低」門檻**，可收 discussions；仍須套用主題相關性判斷，非無條件收錄。
-- source 為純 **「Reddit / r/X」**（無標記，來自 sort=new）→ score 不可信，除非跨 2 來源（source_count ≥ 2）或有其他平台延燒佐證，否則不因單一 Reddit 貼文收錄。
 
 ## 同步自查表
 

@@ -39,6 +39,8 @@ disable-model-invocation: true
 
 **選題素材**（決定寫什麼）固定涵蓋窗：**近 7 日** `news/*.md`（唯讀，不可修改）＋ `wiki/log.md` 同期 ingest 紀錄＋ `wiki/feature-radar.md`＋ **`wiki/reader-notes.md` 狀態 ⏳ 的 🔍 興趣主題**。
 
+**社群熱度補掃**（每期必做）：日報的社群來源只有 Hacker News 與 dev.to，看不到其他平台在吵什麼。用 WebSearch（`mode: "extended"`）查三題，各一次：本週 Claude／Claude Code 的社群討論、本週官方新產品的使用者反應、本週別家 coding agent 或模型的大新聞；再用 `https://hn.algolia.com/api/v1/search` 查本週高分串核對。搜到而日報沒有的題，列為選題候選；引用只用打得開的頁面，搜尋摘要本身不是出處。別家的消息只在會改變 Claude 使用者選擇時寫。搜不到就在檔尾註明「社群補掃無新增」。
+
 **內容素材**（決定深度）不受此窗限制——`wiki/` 既有頁面、歷史日報、官方文件、外查的第三方來源都可用，只要連結可點。
 
 ### 3. 防重複

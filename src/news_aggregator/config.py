@@ -16,8 +16,6 @@ DATA_DIR = REPO_ROOT / "data"                 # CLAUDE_NEWS/data/
 FUNNEL_FILE = DATA_DIR / "source_funnel.jsonl"
 
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
-REDDIT_CLIENT_ID = os.getenv("REDDIT_CLIENT_ID", "")
-REDDIT_CLIENT_SECRET = os.getenv("REDDIT_CLIENT_SECRET", "")
 
 REQUEST_TIMEOUT = 15
 MAX_ITEMS_PER_SOURCE = 20

@@ -11,7 +11,6 @@
   | 變數 | 必要 | 用途 |
   |---|---|---|
   | `GITHUB_TOKEN` | 建議 | GitHub Releases / Issues 來源，避免匿名速率限制 |
-  | `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET` | 可選 | Reddit 來源 |
 
 ## 安裝
 

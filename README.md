@@ -42,14 +42,14 @@ wiki 依 👤 人物、🛠️ 工具/功能、💼 商業、🌐 社群、🏛�
 | | 主軸 | 內容 |
 |---|---|---|
 | i. | **官方核心** | Anthropic 公告、GitHub Changelog、SDK 與 API 迭代、定價結構變化。這是 source of truth。 |
-| ii. | **社群實測** | Hacker News 與 Reddit 上工程師驗證過的工作流、agent 設計、Bug 回報與變通。 |
+| ii. | **社群實測** | Hacker News 與 dev.to 上工程師驗證過的工作流、agent 設計、Bug 回報與變通。 |
 | iii. | **生態動態** | 融資、人事、大型企業合作（AWS / Google）、政策趨勢與周邊工具。只收會改變工程師決策的那些：定價、可用性、法規強制、供應商鎖定。 |
 
-**取捨是穩定而非即時**：26–30 小時延遲是設計，不追 X / Discord 的秒級訊號。社交平台首發訊號請另尋管道。另外兩個抓不到的：NDA 保護下的企業內部實測與未公開路線圖；以及 IG / Discord 擴散的實用型 Claude Code skill（財務分析、前端設計那類不走 HN / Reddit）。收錄門檻的實作版在 `.claude/rules/collection-scope.md`。
+**取捨是穩定而非即時**：26–30 小時延遲是設計，不追 X / Discord 的秒級訊號。社交平台首發訊號請另尋管道。另外兩個抓不到的：NDA 保護下的企業內部實測與未公開路線圖；以及 IG / Discord 擴散的實用型 Claude Code skill（財務分析、前端設計那類不走 HN）。Reddit 自 2026-11-13 起停止對外提供 RSS，本站已停用這個來源，改由週報以網路搜尋補社群討論。收錄門檻的實作版在 `.claude/rules/collection-scope.md`。
 
 ## 一天怎麼歸檔
 
-1. **多來源抓取**：Anthropic Blog、Anthropic Status、GitHub Releases、GitHub Issues、Hacker News、Reddit、Google News、dev.to、API Release Notes、官方文件變動、技術部落格 RSS、出貨 build 裡的實驗旗標差異等。管道數量會隨新來源加入而變動，即時數字見上方徽章，完整清單見 `src/news_aggregator/sources/`。
+1. **多來源抓取**：Anthropic Blog、Anthropic Status、GitHub Releases、GitHub Issues、Hacker News、Google News、dev.to、API Release Notes、官方文件變動、技術部落格 RSS、出貨 build 裡的實驗旗標差異等。管道數量會隨新來源加入而變動，即時數字見上方徽章，完整清單見 `src/news_aggregator/sources/`。
 2. **去重過濾**：URL 與標題模糊比對。
 3. **相關性評分**：1 到 5 分，3 分以上保留。
 4. **LLM 摘要**：繁中 Markdown 日報，落在 `news/YYYY-MM-DD.md`。

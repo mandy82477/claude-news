@@ -106,7 +106,6 @@ flowchart TD
         S5b["HN Repo Bridge
 (D 窗：≥100 分帶 GitHub 連結
 repo 描述關鍵字補撈)"]
-        S6["Reddit\n(含 r/ClaudeCode)"]
         S7["Google News\n(category=media)"]
         S8["dev.to\n(API + reactions)"]
         S9["Claude API\nRelease Notes"]
@@ -138,7 +137,7 @@ repo 描述關鍵字補撈)"]
 ```
 
 **關鍵欄位：**
-- `score_unit`：分（HN）/ 讚（Reddit、dev.to）/ 留言 —— 跨來源比熱度時單位不同，不可直接比大小
+- `score_unit`：分（HN）/ 讚（dev.to）/ 留言 —— 跨來源比熱度時單位不同，不可直接比大小
 - `source_count`：同一事件被幾個獨立來源報導，> 1 視為重要度加權
 - `topic`：專頁定向抓取（Topic Watch）的豁免鑰匙——帶此欄的條目繞過 `filter.py` 的 Claude/Anthropic 標題閘，去重時會傳染給被併掉的同事件條目；日報中獨立成「🧭 專頁雷達」區，不混入正文六區塊
 **GitHub 發現機制：四窗一記錄端 `[加入: 2026-08-28，改版: 2026-09-03]`：** A 新星窗（90 天內出生、≥100 星）＋ B 穿越窗（500–5000 星、升冪取剛越過門檻者；上限與 C 刻意重疊防接縫漏球）是**發現期偵測器**；C 存量盤點窗（>3000 星、每日至多 2 則）補既存大 repo 的洞，「已報導」判準＝`news/*.md` 全文＋`data/inventory_clearance.md` 清倉帳本（2026-09-02 一次清倉 154 個候選，佇列歸零），此閘 09-03 起為所有窗共用。**D 窗 `hn_repo_bridge.py`**：HN 26h 內 ≥100 分且連到 GitHub 的故事，對 repo description＋topics＋homepage 做確定性關鍵字閘後補撈（每日 ≤3）——接住「標題不含 claude 的 in-scope 工具」（Understand-Anything 曾以 169 分漏掉）；母體為 0 即拋例外（HN 每天必有高分故事，0＝介面壞了）。**E 窗記錄端**：各窗看到的 repo 星數逐日記 `repo_star_history.csv`（零額外 API），吐出端待 ≥2 週資料校準閾值——GitHub 公開事件流 2026 年已結構性退化（WatchEvent 佔比 2.19%→0.09%），OSS Insight 等吃事件流的第三方全數陣亡，「快照輪詢自算差值」是市面倖存者收斂的唯一做法。每窗每日寫 `discovery_queue_history.csv` 一列（D7 產消對帳：「窗沒跑」與「沒候選」分得開），`/wiki-lint` 6e 逐窗判讀。A/B 各 3、來源總量 16 為硬上限（壞掉時的爆炸半徑）。skills 生態 scope **只掛 C 窗**——100–3000 星帶實測被內容型 skill 洗版。

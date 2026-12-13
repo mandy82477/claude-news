@@ -69,11 +69,11 @@
     {
       "name": "Reddit",
       "slug": "reddit",
-      "active": true,
+      "active": false,
       "category": "community",
       "score_reliability": "untrusted",
       "curation_mode": "content",
-      "notes": "匿名 RSS 路徑 score 恆 0（非真實低互動）；「· 週熱門」標記＝通過 Reddit 一週熱度排序，視為達低門檻。OAuth 憑證上線後（見 docs/workaround-register.md）可改 trusted。"
+      "notes": "2026-12-13 移出 pipeline：Reddit 官方於 2026-11-13 終止 RSS、公開 API 2027-03 前結束且不收新申請，匿名抓取 11-17 起全數被擋。fetcher 已刪（見 git history）。歷史條目的「· 週熱門」＝當時通過一週熱度排序。重啟條件：Reddit 重新提供站外讀取管道。"
     },
     {
       "name": "Google News",

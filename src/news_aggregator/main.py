@@ -32,7 +32,28 @@ from news_aggregator.sources.github_issues import GitHubIssues
 from news_aggregator.sources.google_news import GoogleNews
 from news_aggregator.sources.hackernews import HackerNews
 from news_aggregator.sources.hn_repo_bridge import HNRepoBridge
-from news_aggregator.sources.reddit import Reddit
+
+
+class _FetchErrorCounter(logging.Handler):
+    """數每個來源模組在抓取期間記了幾次 WARNING 以上。
+
+    各來源的契約是「失敗就記 warning 並回 []」（見 sources/base.py），所以光看回傳值
+    分不出「查過、真的沒新聞」與「全部請求都被擋」——Reddit 因此靜默歸零 26 天、
+    2026-11-28 的 Google News 全數 503 也顯示成功。掛在 logger 上而不是改每個來源，
+    新來源不必記得做任何事就受保護。
+    """
+
+    def __init__(self) -> None:
+        super().__init__(level=logging.WARNING)
+        self.counts: dict[str, int] = {}
+
+    def emit(self, record: logging.LogRecord) -> None:
+        self.counts[record.name] = self.counts.get(record.name, 0) + 1
+
+
+def fetch_succeeded(items: list, errors: int) -> bool:
+    """0 則且期間有抓取錯誤 → 失敗。有抓到東西的部分失敗仍算成功（其餘查詢有覆蓋）。"""
+    return bool(items) or errors == 0
 
 
 def setup_logging() -> None:
@@ -315,7 +336,6 @@ def main() -> None:
         ("GitHub Issues", GitHubIssues()),
         ("Hacker News", HackerNews()),
         ("HN Repo Bridge", HNRepoBridge()),
-        ("Reddit", Reddit()),
         ("Google News", GoogleNews()),
         ("dev.to", DevTo()),
         ("Claude API Release Notes", ApiDocs()),
@@ -333,6 +353,11 @@ def main() -> None:
         name, source = name_source
         return name, source.fetch()
 
+    source_modules = {name: type(source).__module__ for name, source in sources}
+    fetch_errors = _FetchErrorCounter()
+    sources_logger = logging.getLogger("news_aggregator.sources")
+    sources_logger.addHandler(fetch_errors)
+
     with ThreadPoolExecutor(max_workers=len(sources)) as pool:
         futures = {pool.submit(_fetch_source, ns): ns[0] for ns in sources}
         for fut in as_completed(futures):
@@ -340,12 +365,18 @@ def main() -> None:
             try:
                 _, items = fut.result()
                 all_items.extend(items)
-                source_status[name] = {"ok": True, "count": len(items)}
+                errors = fetch_errors.counts.get(source_modules[name], 0)
+                ok = fetch_succeeded(items, errors)
+                source_status[name] = {"ok": ok, "count": len(items)}
+                if not ok:
+                    logger.warning("%s: 0 則且有 %d 次抓取錯誤，標為來源失敗", name, errors)
                 logger.info("%s: %d item(s)", name, len(items))
                 _warn_if_scores_all_zero(name, items, logger)
             except Exception as e:
                 source_status[name] = {"ok": False, "count": 0}
                 logger.warning("%s: fetch raised unexpected exception: %s", name, e)
+
+    sources_logger.removeHandler(fetch_errors)
 
     blocked: list[tuple] = []  # (item, layer, detail) — 每個丟條目的步驟都記一筆
     deduped = deduplicate(all_items, dropped=blocked)

@@ -53,7 +53,9 @@ class FeedItem:
 class BaseSource(ABC):
     @abstractmethod
     def fetch(self) -> list[FeedItem]:
-        """Return items from the last LOOKBACK_HOURS. Never raise — return [] on failure."""
+        """Return items from the last LOOKBACK_HOURS. Never raise — on failure return []
+        **and log a WARNING via the module logger**: main.py marks a source as failed
+        when it returns nothing while its module logged warnings."""
 
 
 def parse_feed_time(entry) -> datetime | None:

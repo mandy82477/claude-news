@@ -3,7 +3,6 @@
 Priority per item type:
   HN link post  → fetch external article via trafilatura
   HN thread     → Firebase API text + top-2 comment texts
-  Reddit post   → Reddit JSON API selftext
   Other         → trafilatura on the article URL (only if summary is thin)
 """
 import html
@@ -133,12 +132,6 @@ def _enrich_one(item: FeedItem) -> FeedItem:
     if hn_id:
         return _enrich_hn(item, hn_id)
 
-    # ── Reddit items ──────────────────────────────────────────────────────────
-    if "reddit.com/r/" in item.url and "/comments/" in item.url:
-        text = _fetch_reddit(item.url)
-        if text:
-            return _with_summary(item, text)
-
     # ── Generic articles (only if existing summary is thin) ───────────────────
     # 量可見文字，不量原始字串：RSS 摘要常是半截 HTML 標籤（Google News 的 <a href=…>），
     # 原始長度過門檻但沒有一個字是內容，會讓整個來源永遠不被加值。
@@ -199,30 +192,6 @@ def _hn_api(item_id: str) -> dict | None:
 def _extract_hn_id(text: str) -> str | None:
     m = _HN_ITEM_RE.search(text or "")
     return m.group(1) if m else None
-
-
-# ── Reddit ────────────────────────────────────────────────────────────────────
-
-def _fetch_reddit(url: str) -> str:
-    """Fetch post selftext via Reddit JSON API."""
-    try:
-        # Strip trailing slash, append .json
-        json_url = url.rstrip("/") + ".json"
-        resp = _session.get(
-            json_url,
-            timeout=REQUEST_TIMEOUT,
-            headers={"User-Agent": "ClaudeNewsBot/1.0"},
-        )
-        resp.raise_for_status()
-        data = resp.json()
-        # data[0] = post listing, data[0]["data"]["children"][0]["data"]["selftext"]
-        selftext = (
-            data[0]["data"]["children"][0]["data"].get("selftext", "").strip()
-        )
-        return selftext
-    except Exception as e:
-        logger.debug("Reddit JSON fetch failed for %s: %s", url, e)
-        return ""
 
 
 # ── Generic article ───────────────────────────────────────────────────────────

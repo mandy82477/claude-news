@@ -112,3 +112,5 @@ W43 初稿頭條選了「2.1.309 補了沙盒與 deny 規則擋不住的洞」�
 
 
 **2026-11-22**（⏰ 語意對齊程式）：W47 回收「Claude Data 11-20 預設開啟」時照 `.claude/skills/weekly-report/references/forecast.md` 生命週期表寫「⏰ 到期日已過 → 結案」，`check_weekly_ledger.py` 判為「未結案卻未寫續盯去向」。查證：程式自 2026-08-02（774d6f0b）起就把 ⏰ 定義為「到期日未到、倒數中」，列在 OPEN_MARKS 並豁免殭屍規則；W31～W36 的實際用法也都是「⏰ 剩 N 天 → 續盯至 Wnn」。寫錯的是規格兩處（`.claude/skills/weekly-report/references/contracts.md` 狀態符號列、`forecast.md` 範例列與生命週期表），改為 ⏰＝續盯、到期那週依判準改判 ✅／❌。程式不動。
+
+**2026-12-13**（社群熱度補掃）：使用者問「本周感覺 MUSE DUET GROK 討論熱度很高」，庫內日報 Muse、Grok 零則，Reddit 又自 11-17 起歸零、X 不收，週報看不到自己看不到什麼。步驟 2 加三題網路搜尋。
