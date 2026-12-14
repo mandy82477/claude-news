@@ -252,6 +252,43 @@ def check_gap_lookback(target_date: date, news_dir=NEWS_DIR) -> str | None:
     return None
 
 
+GATHER_OVERLAP_HOURS = 2        # 與上次抓料重疊，容納文章晚一點才進索引；重複的由 emitted-cache 擋
+MAX_GATHER_LOOKBACK_HOURS = 168
+
+
+def hours_since_last_gather(now: datetime, funnel_file=None) -> float | None:
+    """距上一次 gather 幾小時（讀 source_funnel.jsonl 的 run_ts）；沒有可用紀錄回 None。
+
+    backfill 只抓指定日、不更新 emitted-cache，不算數。壞行略過。
+    """
+    try:
+        lines = Path(funnel_file or _cfg.FUNNEL_FILE).read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return None
+    for line in reversed(lines):
+        try:
+            record = json.loads(line)
+            if record["mode"] != "gather":
+                continue
+            hours = (now - datetime.fromisoformat(record["run_ts"])).total_seconds() / 3600
+        except (ValueError, KeyError, TypeError):
+            continue
+        if hours >= 0:
+            return hours
+    return None
+
+
+def gather_lookback(base: int, gap_reason: str | None, since_last: float | None) -> int:
+    """本次抓料要回看幾小時：至少 base，且一定蓋到上一次抓料的時間點。
+
+    抓料的觸發時間不固定（排程延遲、雲端班次重試），固定時窗在間隔變長時會漏掉中間那段。
+    """
+    hours = max(base, 50) if gap_reason else base
+    if since_last is not None:
+        hours = max(hours, min(math.ceil(since_last) + GATHER_OVERLAP_HOURS, MAX_GATHER_LOOKBACK_HOURS))
+    return hours
+
+
 def main() -> None:
     args = parse_args()
     setup_logging()
@@ -323,9 +360,13 @@ def main() -> None:
         # to cover the hole) was therefore silently unprotected. Covered by
         # tests/test_gap_lookback.py so it cannot regress into the same shape.
         gap_reason = check_gap_lookback(target_date)
-        if gap_reason and _cfg.LOOKBACK_HOURS < 50:
-            _cfg.LOOKBACK_HOURS = 50
-            logger.info("失敗補撈：%s → LOOKBACK_HOURS 延長為 50h", gap_reason)
+        since_last = None if args.date else hours_since_last_gather(datetime.now(tz=timezone.utc))
+        lookback = gather_lookback(_cfg.LOOKBACK_HOURS, gap_reason, since_last)
+        if lookback > _cfg.LOOKBACK_HOURS:
+            logger.info("回看時窗 %dh → %dh（%s；距上次抓料 %s）", _cfg.LOOKBACK_HOURS, lookback,
+                        gap_reason or "昨日日報正常",
+                        "不明" if since_last is None else f"{since_last:.1f}h")
+            _cfg.LOOKBACK_HOURS = lookback
 
     NEWS_DIR.mkdir(parents=True, exist_ok=True)
 

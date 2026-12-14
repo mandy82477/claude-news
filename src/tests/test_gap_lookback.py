@@ -12,12 +12,13 @@
      產生錯誤結果，它只是不會執行。
 """
 import ast
+import json
 import unittest
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from news_aggregator.main import check_gap_lookback
+from news_aggregator.main import check_gap_lookback, gather_lookback, hours_since_last_gather
 
 MAIN_PY = Path(__file__).resolve().parent.parent / "news_aggregator" / "main.py"
 
@@ -42,6 +43,48 @@ class TestCheckGapLookback(unittest.TestCase):
             p = Path(d) / "2026-07-24.md"
             p.write_text("# 日報\n\n**[某則新聞](https://example.com)**\n", encoding="utf-8")
             self.assertIsNone(check_gap_lookback(date(2026, 7, 25), news_dir=Path(d)))
+
+
+class TestLookbackCoversLastGather(unittest.TestCase):
+    """時窗必須蓋到上一次抓料；固定 26h 在 153 次抓料裡漏過 21 次（最長 35h 間隔）。"""
+
+    NOW = datetime(2026, 12, 15, 22, 8, tzinfo=timezone.utc)
+
+    def _since(self, *lines):
+        with TemporaryDirectory() as d:
+            p = Path(d) / "funnel.jsonl"
+            p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+            return hours_since_last_gather(self.NOW, p)
+
+    @staticmethod
+    def _rec(ts, mode="gather"):
+        return json.dumps({"mode": mode, "run_ts": ts})
+
+    def test_late_retry_shift_covers_gap(self):
+        since = self._since(self._rec("2026-12-14T12:08:00+00:00"))
+        self.assertAlmostEqual(since, 34.0)
+        self.assertEqual(gather_lookback(26, None, since), 36)
+
+    def test_normal_interval_keeps_base(self):
+        self.assertEqual(gather_lookback(26, None, 24.0), 26)
+        self.assertEqual(gather_lookback(26, None, 1.0), 26)
+
+    def test_gap_reason_still_50_and_not_shrunk(self):
+        self.assertEqual(gather_lookback(26, "昨日日報不存在", 20.0), 50)
+        self.assertEqual(gather_lookback(26, "昨日日報不存在", 60.0), 62)
+        self.assertEqual(gather_lookback(26, "昨日日報不存在", None), 50)
+
+    def test_backfill_and_broken_lines_skipped(self):
+        since = self._since(self._rec("2026-12-14T22:08:00+00:00"),
+                            self._rec("2026-12-15T20:00:00+00:00", "backfill"), "{壞行")
+        self.assertAlmostEqual(since, 24.0)
+
+    def test_no_record_falls_back_to_base(self):
+        self.assertIsNone(hours_since_last_gather(self.NOW, Path("no/such/file.jsonl")))
+        self.assertEqual(gather_lookback(26, None, None), 26)
+
+    def test_capped(self):
+        self.assertEqual(gather_lookback(26, None, 1000.0), 168)
 
 
 class TestGapRecoveryReachable(unittest.TestCase):

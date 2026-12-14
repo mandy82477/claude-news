@@ -29,6 +29,7 @@ from datetime import datetime, timezone
 
 import requests
 
+import news_aggregator.config as _cfg
 from news_aggregator.config import GITHUB_TOKEN, REQUEST_TIMEOUT
 from news_aggregator.sources.base import BaseSource, FeedItem
 from news_aggregator.sources.github_releases import _emitted_repo_urls, _record_queue
@@ -36,7 +37,6 @@ from news_aggregator.sources.github_releases import _emitted_repo_urls, _record_
 logger = logging.getLogger(__name__)
 
 MIN_POINTS = 100        # 入場券：HN 人類集體訊號門檻
-WINDOW_HOURS = 26       # 與全管線 LOOKBACK 對齊的取樣窗
 DAILY_CAP = 3           # 每日上限（塞車優先序第 1——HN 頭條明天就冷了）
 
 # 主題閘 allow-list：對 description+topics+homepage 小寫串接測試，命中任一即 in-scope。
@@ -65,12 +65,13 @@ _GH_NON_REPO_OWNERS = {
 class HNRepoBridge(BaseSource):
     def fetch(self) -> list[FeedItem]:
         now = datetime.now(tz=timezone.utc)
-        cutoff = int(time.time()) - WINDOW_HOURS * 3600
+        window_hours = _cfg.LOOKBACK_HOURS   # 執行時讀：main 會依距上次抓料的時間加長
+        cutoff = int(time.time()) - window_hours * 3600
         resp = requests.get(
             "https://hn.algolia.com/api/v1/search_by_date",
             params={
                 "tags": "story",
-                "hitsPerPage": 50,
+                "hitsPerPage": 200,   # 26h 母體約 36–50 則；時窗加長時 50 會截掉最舊的
                 "numericFilters": f"created_at_i>{cutoff},points>={MIN_POINTS}",
             },
             timeout=REQUEST_TIMEOUT,
@@ -82,7 +83,7 @@ class HNRepoBridge(BaseSource):
             # 存在性斷言：HN 每天必有 ≥100 分故事，母體為 0 就是介面壞了，
             # 不是「今天沒新聞」。拋出去讓 sourceStatus 記 ok=false。
             raise RuntimeError(
-                f"HN high-score population is empty (>= {MIN_POINTS} pts in {WINDOW_HOURS}h) "
+                f"HN high-score population is empty (>= {MIN_POINTS} pts in {window_hours}h) "
                 "— Algolia empty-query interface likely broken")
 
         emitted = _emitted_repo_urls()
