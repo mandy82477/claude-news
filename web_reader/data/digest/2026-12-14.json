@@ -1,0 +1,658 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14 12:13 UTC",
+  "articleCount": 38,
+  "sourceCount": "14/14",
+  "bulletin": "",
+  "topStories": [
+    {
+      "title": "Feature Request: India-Specific Pricing Plans (INR) for Claude & Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/17432",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/14 10:52",
+      "sentiment": "",
+      "body": "有人今天在 claude-code repo 提案，要求 Anthropic 推出印度盧比（INR）定價的 Claude 與 Claude Code 方案，比照 OpenAI、Google 已有的做法，這則提案累積到 649 個反應、215 則留言。在印度用 Claude 的人，這代表同溫層訴求量很大，但 Anthropic 目前還沒正式回應。",
+      "focusTags": []
+    },
+    {
+      "title": "[BUG] Headless `claude -p`（entrypoint `sdk-cli`）uses ~1.8× more of the 5-hour window per token than interactive `cli`, same workload",
+      "url": "https://github.com/anthropics/claude-code/issues/97074",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/14 04:18",
+      "sentiment": "",
+      "body": "有工程師今天在 claude-code repo 回報，headless 模式（也就是 `claude -p`）跑同一份工作量，耗用的 5 小時配額是互動式 CLI 的約 1.8 倍，這則回報累積到 225 個反應、78 則留言。大量用 SDK／headless 跑批次任務的人，可能已經在不知不覺間多燒了快一倍的配額。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "[BUG] Claude Desktop spawns 1.8 GB Hyper-V VM on every launch, even for chat-only use",
+      "url": "https://github.com/anthropics/claude-code/issues/29045",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/14 08:43",
+      "sentiment": "",
+      "body": "也有人回報 Claude Desktop 在 Windows 上每次啟動都會生出一個 1.8 GB 的 Hyper-V 虛擬機，即使只是純聊天也一樣，這則回報累積 81 個反應、31 則留言。只拿 Claude Desktop 聊天、在意開機資源被吃掉的人，可留意這個問題何時修。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Blog / Simon Willison",
+      "time": "12/13 22:16",
+      "sentiment": "",
+      "body": "獨立觀察者 Simon Willison 昨天發文稱，OpenAI 兩天前上線的 GPT-6.3 Astra 在影片生成與 3D 建模上的表現相當突出；同日 OrcaRouter 另外整理它與 Claude Mythos 5.2 在購買管道、價格上的對照。同時評估 Claude 與 GPT 系列能力與帳單的人，這是今天最新的一組對照角度。",
+      "focusTags": []
+    }
+  ],
+  "techUpdates": [
+    {
+      "title": "官方文件更新：Claude Help Center release notes",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "source": "Official Docs",
+      "time": "12/14 12:08",
+      "sentiment": "",
+      "body": "官方 Help Center 的 release notes 頁面今天更動內容，新增 9 段，包括 Admin controls 新增 Claude Team 相關設定、Claude Code IDE Engineering 說明、12/10 Organization settings 新增選單、12/11 Claude Cowork 的 Dispatch 功能正式下線，以及 12/12 當週其他已出貨功能的彙整清單。管理 Claude Team 組織帳號、或在做 Claude Code IDE 整合的人，可去看這批新增的頁面內容。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-features",
+          "pageType": "entity"
+        },
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    }
+  ],
+  "mediaReports": [
+    {
+      "title": "Claude users' biggest request is AI safety",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
+      "source": "Google News / TechCrunch",
+      "time": "12/13 19:33",
+      "sentiment": "",
+      "body": "TechCrunch 昨天報導，Claude 用戶最常提出的要求是「更安全的 AI」，僅標題層級，調查方法與具體佔比未附。在意 Anthropic 用戶實際在乎什麼的人，可找原文看完整調查結果。",
+      "focusTags": []
+    },
+    {
+      "title": "Anthropic Builds an App Store for Vibe-Coded Apps With Claude Explore",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UYkdOZ2loVXk1VkdSU3NZcVJQbXdiaHFNT0oyUG9JOFNOTjF0RmI2cHdIblY5ZWdRQl9hN1pDaENsVVNfWVJFN3JDY0I3MV9HZkFPUWhuVjdwbnNVckVjZlhNU0wxb2xWUzZtLTdSdkxWVTYzMmc?oc=5",
+      "source": "Google News / www.trendingtopics.eu",
+      "time": "12/14 10:43",
+      "sentiment": "",
+      "body": "承上 12-10 上線的 Explore，www.trendingtopics.eu 今天把它定位成「給 vibe-coded apps 用的 App Store」，報導僅標題層級，店面陳列規則與審核機制未附。想知道同事做的 artifact 之後會怎麼被更大範圍瀏覽的人，可找原文看完整報導。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-explore",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "When Anthropic reports your Claude chats to the police",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbkVkQmVlcTZRRjdBOUNtWGdiQWUtRHE2ZW5GSDRlRnRKNFdLYUVmMjNzc1ZJNS1DTjd3TFhMSFFndEhqS3pVUFpOUkkwLVM5a3dEc0tKNkdVbEFhNlB3ckh3Q2pOelFVVjNSc2s4SjVsZW05LWtqUFR2T1BoRzhXSTYtV0txLVIxdWRtWHZ4M3ByLXVBaGthZUs0Tmg3Zm1V?oc=5",
+      "source": "Google News / Notebookcheck",
+      "time": "12/14 07:56",
+      "sentiment": "",
+      "body": "Notebookcheck 今天發文談 Anthropic 在什麼情況下會把使用者的 Claude 對話紀錄通報給警方，報導僅標題層級，觸發通報的具體條件未附。在意自己聊天紀錄隱私邊界的人，可找原文看完整說明。",
+      "focusTags": []
+    },
+    {
+      "title": "New York City's $7.5 billion windfall rides on AI as Anthropic's IPO brought in $60 million in a day",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbF9IZndRMm4wWHduTEptRWRRN21JWkpTcnhwQmZPVFQ1NVdjT1dPX2NuejF2dzBzTkt5RU1EaHFuMEJqQ0RQbjBicXpXU3ZyWjNxLUlnRFpCYkZoZHo0TFhtT2FCUk5WdWZ1M0hSdlk1cTZyVkFVRHhlR2tHakRfVURGNXVaQ1BSZUE?oc=5",
+      "source": "Google News / Fortune",
+      "time": "12/14 07:00",
+      "sentiment": "",
+      "body": "Fortune 今天報導，受惠於 Anthropic IPO，紐約市光一天就進帳 6,000 萬美元，帶動全市因 AI 累積到 75 億美元的「意外之財」，報導僅標題層級，這筆收入的性質與計算方式未附。關心 Anthropic 上市對地方財政實際影響的人，可找原文看完整分析。",
+      "focusTags": []
+    },
+    {
+      "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2x4eEVmb1dSdnNfV0NRVTlVUFQ1Z3A4b0tqYUhqWmZ1V2hJR042d0JlZVBCVXMxQTlrOE5IMktmTjREeFFSaGQtb2Q0YngwWTFJM0dVdkJFeFk1QmQzX3BSNS1meVplMEpFcnpvWnZENkdxbXZqaFFobw?oc=5",
+      "source": "Google News / ABC News & Headlines – Australian Broadcasting Corporation",
+      "time": "12/14 02:21",
+      "sentiment": "",
+      "body": "澳洲總理 Albanese 今天與 OpenAI、Anthropic 執行長會面、爭取前沿模型的使用權，ABC News 報導；同日 The Guardian 報導澳洲綠黨議員批評此舉是「拿我們的存續去賭」（[The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbXBBZlRsR2VfSEN2VF9rNjFhcFVTYkpKd25ZSjd5X29ZaVZGWkloYU0zZm9STmtRbXRzNGR4RThaaENqa25jTkNXcEhMUnlxMEUxbW4tMWVselhwYjNUNndJaVc2Snd5NDR2LVpTa1hPQmYzUHJtV1lNRHoyVEZWUnlVWmktblRpNDlyay1GcFBtVG0wVzVqMm1ybGg0SmJObVJ6U3MwUXV2N0swRFl4LW5IWDVIUW4xclZKZUhFQnRqUQ?oc=5)），要求政府立即加強 AI 管制，兩篇皆僅標題層級。追蹤各國政府與 Anthropic 互動、以及當地政治反應的人，這是今天在澳洲的最新進展。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic Engineer Explains How to Automate Claude Code Reviews",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85T0ZaS0U0SXA2SC1kS3c0cnRwMHp5SjBYRDhWS2VrT3kxYVphTng4OEhnTlY0VWt5dlRLNUF5eG9NRGpQenZvUXAxUlpNNmc1VWRWTUs0dExESDA2RlRTdWxURDZrQmctb0lDZVY3Q1hFdw?oc=5",
+      "source": "Google News / Geeky Gadgets",
+      "time": "12/13 15:02",
+      "sentiment": "",
+      "body": "Geeky Gadgets 昨天發文，引述一名 Anthropic 工程師說明如何用 Claude Code 自動化程式碼審查，報導僅標題層級，具體做法與工具鏈未附。想把 code review 流程交給 Claude Code 代勞的人，可找原文看完整教學。",
+      "focusTags": []
+    }
+  ],
+  "discussions": [
+    {
+      "title": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "source": "GitHub Search",
+      "time": "12/14 12:08",
+      "sentiment": "",
+      "body": "還原 100 多個爆紅 YouTube 3D／動畫頻道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的視覺風格，用純 Three.js 與 Canvas 程式碼、零 AI 影片成本，是給 Claude Code、Codex、Antigravity 與 Cursor 用的 skill，今天累積到 512 顆星。情緒：😊",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-creative-tools",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "cristicretu/diri",
+      "url": "https://github.com/cristicretu/diri",
+      "source": "GitHub Search",
+      "time": "12/14 12:08",
+      "sentiment": "",
+      "body": "一個原生 app，把 Claude Code、Codex、Gemini 這些工具用自己的帳號整合進同一個介面、開啟只要 80 毫秒，今天累積到 508 顆星。情緒：😊",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-interfaces",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "ghorbelhamdi/buddy-android",
+      "url": "https://github.com/ghorbelhamdi/buddy-android",
+      "source": "GitHub Search",
+      "time": "12/14 12:08",
+      "sentiment": "",
+      "body": "一款 Android 浮動泡泡 AI 助理，讓 Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 讀螢幕、幫你點擊與打字操作手機，用自己的方案跑、開源、不用 root 或 adb，今天累積到 504 顆星。情緒：🤔",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-interfaces",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "adam0307a/freemux",
+      "url": "https://github.com/adam0307a/freemux",
+      "source": "GitHub Search",
+      "time": "12/14 12:08",
+      "sentiment": "",
+      "body": "一個用 Rust 寫的 MCP 伺服器／CLI／TUI，把 Antigravity、Claude Desktop 或 Codex 變成調度器，把簡單到中等的任務轉包給 OpenCode、Kilo、Gemini CLI、Claude 與 Codex，省下昂貴 AI IDE 的額度，今天累積到 138 顆星。情緒：🤔",
+      "focusTags": []
+    },
+    {
+      "title": "HeyPCB/heypcb-mcp",
+      "url": "https://github.com/HeyPCB/heypcb-mcp",
+      "source": "GitHub Search",
+      "time": "12/14 12:08",
+      "sentiment": "",
+      "body": "一個 MCP 伺服器，讓 Claude Code、Codex、Cursor 與 claude.ai 多一個「PCB 工程師」可用，`npx -y @heypcb/mcp` 就能裝，今天累積到 116 顆星。情緒：😊",
+      "focusTags": []
+    },
+    {
+      "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+      "url": "https://superglass.dev/",
+      "source": "Hacker News",
+      "time": "12/13 23:15",
+      "sentiment": "",
+      "body": "作者說做了一個給 agent 用的畫圖工具：有 CLI、MCP 與 skill 可操作，本機跑成一個網站，支援 2D／3D 圖層畫架構圖，今天在 Hacker News 拿到 4 分。情緒：😊",
+      "focusTags": []
+    },
+    {
+      "title": "Show HN: ShipSite – agentic, headless web hosting",
+      "url": "https://shipsite.sh/",
+      "source": "Hacker News",
+      "time": "12/13 20:16",
+      "sentiment": "",
+      "body": "一個主打以 agent 為主要操作介面的靜態網站代管服務，使用者可以透過 agent 買網域、代管內容、把生意搬上線，今天在 Hacker News 拿到 4 分。情緒：😐",
+      "focusTags": []
+    },
+    {
+      "title": "Show HN: Taset Neo – your coding agents know what you did yesterday",
+      "url": "https://github.com/taset-neo/taset",
+      "source": "Hacker News",
+      "time": "12/14 00:54",
+      "sentiment": "",
+      "body": "作者說自己的 AI agent 不知道自己不在線時做了什麼事，於是把原本要為每個 app 各接一個 connector、還要另外訂閱的追蹤服務整合成一個，今天在 Hacker News 拿到 3 分。情緒：🤔",
+      "focusTags": []
+    },
+    {
+      "title": "Show HN: Compiled – Cute 2026 Recap for Claude Code",
+      "url": "https://sukipark.com/compiled/",
+      "source": "Hacker News",
+      "time": "12/14 00:05",
+      "sentiment": "",
+      "body": "作者是非技術背景者，今年第一次接觸 vibecoding，做了一個 Claude Code 年度使用量的可愛版回顧（像年度 Wrapped），今天在 Hacker News 拿到 5 分。情緒：😊",
+      "focusTags": []
+    },
+    {
+      "title": "Cross-session coordination for independently-launched Claude Code sessions",
+      "url": "https://github.com/anthropics/claude-code/issues/76727",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/14 02:12",
+      "sentiment": "",
+      "body": "有重度使用者在 claude-code repo 指出，很多人會對同一個 repo、同一份共用工作樹同時開多個互不相知的 Claude Code session，官方目前沒有任何第一方的跨 session 協調機制，這則提案累積 28 則留言。常同時開多個 session 對同一份程式碼動手的人，這代表目前只能自己想辦法避免互相覆蓋。情緒：😤",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    }
+  ],
+  "billing": [
+    {
+      "title": "Claude Team Plan: Cost per Seat, Limits, Admin Access and Your Data",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uUlJWWHdqMHBlUDZtR3BJakxHNkdLM0xIMXBBd09fUTdMQklId2FNUjA5WXBtbldMb3p1QU83V1pHbEtqWFJaZVFBSkFxQQ?oc=5",
+      "source": "Google News / Fello AI",
+      "time": "12/14 06:06",
+      "sentiment": "",
+      "body": "Fello AI 今天整理 Claude Team Plan 的每席位費用、用量上限、管理權限與資料處理方式，報導僅標題層級，實際數字未附。正在評估要不要幫團隊開 Team 方案的人，可找原文看完整比較。",
+      "focusTags": []
+    }
+  ],
+  "focus": [
+    {
+      "tag": "[風險警示]",
+      "text": "資安媒體今天報導，駭客正利用前端建置工具 Vite 的一個漏洞竊取 Claude Code、Codex 與 Antigravity 的登入憑證，另一篇報導稱攻擊者藉同一個漏洞植入後門、鎖定 Claude Code 與 Codex；兩篇報導皆僅標題層級，具體攻擊鏈細節未附。用這些工具存過登入憑證的人，現在就該檢查有沒有中標。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZUQwZklaOEZFd1ZRdzE2Tzlra0hpS2VfZmI4ZUFiWXJ0dUJob3ZfaU1qM1Y1cWExOW1taEJ6QUozWWQ3T21yREhsQmRjNGF3WmxMMFJHcEVrcnYwbzRqLXVHVmdWTWRCOW9GRkl0T1liX20wc0UzeFpkWDY2UnBUV1BVMEFNLWFBWF9VWE5tRmFpTXl5NXJQd2E0Z0dMb0NQOVliSExGc1YtZ1NVSXhUdzhtUmxxYzJEQUZlRlFudnRYaXBCakE?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVlqTUlacnNyUmJ4dGV5VEN6bGRldGV4TmZLQUZreUJMTHREUGlYaEJMNV82Nzg0eUZBWGlwUU9vLUVjYm1Od0FDejQ5WkdQWno4Q1ZLMjZ3Q2M3dl9BblRVWmlhQnhpM2JXZ0FBQk85OHZzRjluMVVjbmZ6WTB4U2lCMA?oc=5"
+      ],
+      "ref_names": [
+        "CSO Online",
+        "The Hacker News"
+      ]
+    },
+    {
+      "tag": "[重大事件]",
+      "text": "CBS《60 Minutes》今天刊出 Anthropic CEO Dario Amodei 的專訪全文，他說「我們不知道 AI 模型是怎麼運作的」，並估計 AI 導致人類滅絕的風險「遠低於 10%」，也說目前沒有任何一款模型危險到不能發布；BBC、Bloomberg、Forbes 等多家媒體同日引用專訪片段跟進報導，皆僅標題層級轉述。追蹤 Anthropic CEO 如何公開定位自家風險的人，這是今天最直接的一手說法。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5"
+      ],
+      "ref_names": [
+        "CBS News",
+        "BBC",
+        "Bloomberg",
+        "Forbes"
+      ]
+    },
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 12-09）Axios 今天報導，OpenAI 與 Anthropic 上月各自發出的加密研究限制警告，其實被 NSA 的協調工作拖延了最多七週才對外公布；報導僅標題層級，拖延期間細節未附。拿 Claude 做密碼學研究、關心這項禁令時間軸的人，這是比 12-09 公布禁令本身多出的一段幕後時間差。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5"
+      ],
+      "ref_names": [
+        "Axios"
+      ]
+    },
+    {
+      "tag": "[重大事件]",
+      "text": "Barron's、Yahoo Finance、Bloomberg 三家財經媒體今天同日報導，Anthropic 股價正因公司內部鎖定期到期與 OpenAI 推出新模型的雙重壓力下跌，但同時又迎來一波新的「買入」評級（研究限制期結束後法人恢復發布研究報告）；三篇報導皆僅標題層級，實際跌幅與評級家數未附。關心 Anthropic 股價走勢與法人動向的人，這是今天最新的一組訊號。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE85eFM3NHM4WkxlLXBoZDNHYXpNczl2TDVYVUdxZVVRTFN3WlhkVWhPN2Fia2NGeFlfbURiUUlGNnBOT1lsZC1lNGtBbnppWTVVVEd4LVpHUTVEN2RTTlMxYVRtUlBZLXFiU0tHejk5NGdUakU?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVRaQ0hhTzFHMXRXdzlMc00yUjY1QkM4ZUUxcG1aNjlNX0k1dm9NYzBkLW1ZNVVLZm5TMXdnQWlxc25uQ0hfV3l6LXBTV0hqX3NKdmlsblMzN3hTSFpGSEk2UUJjTGg1SUtxQnJtejUwdmNaeDI0ZFJfZ3JMQzd0bHJLZW90aDk2T2FrQ0I4d25MZkpPOTBXSDc1Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5"
+      ],
+      "ref_names": [
+        "Barron's",
+        "Yahoo Finance",
+        "Bloomberg"
+      ]
+    }
+  ],
+  "topicRadar": [
+    {
+      "title": "Harness Engineering Takes Center Stage as AI Agents Face Prompt Injection and Permission Risks + Video",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUbklXel9sU1kxckNMY1BIZUx0amxXLWdYWkgyT3NRUjRnZFk3eTFuMjZYTTU3U2JlTUZF?oc=5",
+      "body": "Howl.Link 報導談「harness engineering」如何應對 AI agent 面臨的提示注入與權限風險（→ 別家 agent 怎麼中招、提示注入怎麼防）",
+      "topic": "",
+      "topicPage": null
+    }
+  ],
+  "sourceStatus": [
+    {
+      "name": "Anthropic Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Build Flags",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Anthropic Blog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Claude API Release Notes",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "dev.to",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Official Skills",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google News",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "GitHub Issues",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "HN Repo Bridge",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Hacker News",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "Topic Watch",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Blogroll",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Official Docs",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "GitHub",
+      "ok": true,
+      "count": 9
+    }
+  ],
+  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：Windows 版 Claude Desktop 每次啟動皆生成 1.8GB Hyper-V VM，純聊天也觸發（#29045）新進。",
+  "sedimentedToday": [
+    {
+      "id": "claude-code-features",
+      "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code-known-issues",
+      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-explore",
+      "name": "Claude Explore",
+      "pageType": "entity"
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "pageType": "entity"
+    },
+    {
+      "id": "ai-agent-safety-cyber",
+      "name": "模型網攻能力、濫用與防守方放行",
+      "pageType": "topic"
+    },
+    {
+      "id": "ai-agent-safety-injection-defense",
+      "name": "別家 agent 怎麼中招、提示注入怎麼防",
+      "pageType": "topic"
+    },
+    {
+      "id": "ai-agent-safety-product-vulns",
+      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
+      "pageType": "topic"
+    },
+    {
+      "id": "anthropic-government-policy",
+      "name": "Anthropic 政府與軍事政策",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-creative-tools",
+      "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-interfaces",
+      "name": "社群做法：手機遠端、介面與 agent 可視化",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals-ipo",
+      "name": "IPO 與財務揭露這則怎麼判",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals",
+      "name": "投資訊號判讀",
+      "pageType": "topic"
+    },
+    {
+      "id": "rsi-warnings-reactions",
+      "name": "AI 自我改進的示警與各方反應",
+      "pageType": "topic"
+    },
+    {
+      "id": "skill-interest-watch",
+      "name": "社群工具規模榜",
+      "pageType": "topic"
+    }
+  ],
+  "reader": {
+    "date": "2026-12-14",
+    "summary": "",
+    "noNews": false,
+    "sections": [
+      {
+        "label": "🛠️ 功能",
+        "key": "features",
+        "items": [
+          {
+            "page": "entities/claude-code-known-issues",
+            "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **🔌 平台相容性**：Windows 版 Claude Desktop 每次啟動皆生成 1.8GB Hyper-V VM，純聊天也觸發（#29045）新進。\n- **💰 計費與配額**：headless `claude -p` 耗用 5 小時額度比互動式 CLI 多約 1.8 倍（#97074）互動數大增至 78 則留言、225 個讚。"
+          },
+          {
+            "page": "entities/claude-code-features",
+            "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **文件索引**：Help Center release notes 新增「Claude Code IDE Engineering」頁，細節未載，見 [[#核心功能]]。\n- **Dispatch 退役**：Cowork 的 Dispatch 功能 12-11 正式下線，已知問題頁 #40283、#45937 隨之失效，見 [[#桌面版功能地圖]]。"
+          },
+          {
+            "page": "entities/claude-explore",
+            "name": "Claude Explore",
+            "label": "最新動態",
+            "date": "",
+            "body": "www.trendingtopics.eu 報導將 Explore 定位為「給 vibe-coded apps 的 App Store」，陳列規則與審核機制未載（僅標題）。"
+          }
+        ]
+      },
+      {
+        "label": "💼 商業",
+        "key": "commercial",
+        "items": [
+          {
+            "page": "topics/market-signals-ipo",
+            "name": "IPO 與財務揭露這則怎麼判",
+            "label": "最新判讀",
+            "date": "",
+            "body": "- **Barron's／Bloomberg／Yahoo Finance：鎖定期憂慮與 OpenAI 新模型雙重壓力股價走弱，同時迎新一波買入評級**：三篇報導均僅標題層級，具體跌幅與評等機構家數未附。\n\n前一輪（2026-12-12）：\n- **Yahoo Finance：12-21 納入 Nasdaq-100 同批剔除成分股首次點名為 CoreWeave**：Nasdaq 官方納入權重與被動買盤規模仍未揭露。"
+          }
+        ]
+      },
+      {
+        "label": "🏛️ 安全政策",
+        "key": "safetyPolicy",
+        "items": [
+          {
+            "page": "topics/anthropic-government-policy",
+            "name": "Anthropic 政府與軍事政策",
+            "label": "ABC News／The Guardian：澳洲總理 Albanese 會晤 Anthropic、OpenAI 執行長爭取前沿模型存取；綠黨批評「拿存續去賭」",
+            "date": "",
+            "body": "兩篇皆僅標題可用，會談內容與綠黨具體管制訴求均未見報導。\n\n詳見 [[topics/anthropic-government-policy#攻防紀錄]]。"
+          },
+          {
+            "page": "topics/ai-agent-safety-product-vulns",
+            "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
+            "label": "CSO Online／The Hacker News：攻擊者利用 Vite 漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門",
+            "date": "",
+            "body": "僅標題可用，攻擊鏈細節、CVE 編號與修補狀態均未見報導；用這些工具存過登入憑證的人，現在就該檢查有沒有中標。"
+          },
+          {
+            "page": "topics/ai-agent-safety-cyber",
+            "name": "模型網攻能力、濫用與防守方放行",
+            "label": "Axios：NSA 協調工作拖延 Anthropic、OpenAI 的加密警告最多七週",
+            "date": "",
+            "body": "雙方上月各自發出的加密研究限制警告其實被 NSA 的協調工作拖延，最多七週才對外公布；僅標題可用，拖延期間細節未附。"
+          },
+          {
+            "page": "topics/rsi-warnings-reactions",
+            "name": "AI 自我改進的示警與各方反應",
+            "label": "CBS《60 Minutes》：Amodei 稱「不知道模型怎麼運作」、滅絕風險「遠低於 10%」",
+            "date": "",
+            "body": "專訪全文稱現役模型皆非危險到不能發布；BBC／Bloomberg／Forbes 同日跟進，均僅標題層級轉述。\n\n詳見 [[topics/rsi-warnings-reactions#技術彙整]]。"
+          },
+          {
+            "page": "topics/ai-agent-safety-injection-defense",
+            "name": "別家 agent 怎麼中招、提示注入怎麼防",
+            "label": "最新動態",
+            "date": "",
+            "body": "Howl.Link 報導談 harness engineering 如何因應 AI agent 的提示注入與權限風險，僅標題可用。防法教學文沒有一篇附第三方量測；有第三方數字的是資安公司 HiddenLayer 測 Jev，結果是擋不住。要選防法先看下方「防法與有沒有人量過」。"
+          }
+        ]
+      },
+      {
+        "label": "🌐 社群",
+        "key": "community",
+        "items": [
+          {
+            "page": "topics/community-creative-tools",
+            "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
+            "label": "three.js skill 再添一款：複刻知名 YouTube 動畫頻道視覺風格",
+            "date": "",
+            "body": "doorlessai/explainer-video 用純 Three.js／Canvas 程式碼還原 100 多個爆紅頻道（Vox、Kurzgesagt、3Blue1Brown 等）畫風，零 AI 影片成本，512 星。"
+          },
+          {
+            "page": "topics/community-interfaces",
+            "name": "社群做法：手機遠端、介面與 agent 可視化",
+            "label": "行動裝置遠端控制添「讀螢幕操作手機」案例；Agent 活動可視化添 80ms 原生整合介面",
+            "date": "",
+            "body": "- **行動裝置遠端控制**：ghorbelhamdi/buddy-android 讓 Claude Code 等多款 agent 讀螢幕、幫你點擊打字操作手機，504 星。\n- **Agent 活動可視化**：cristicretu/diri 原生 app 把 Claude Code、Codex、Gemini 整合進同一介面，80 毫秒開啟，508 星。"
+          }
+        ]
+      },
+      {
+        "label": "👤 人物",
+        "key": "people",
+        "items": [
+          {
+            "page": "entities/dario-amodei",
+            "name": "Dario Amodei",
+            "label": "今日動態",
+            "date": "",
+            "body": "CBS《60 Minutes》刊出專訪全文：稱不知道 AI 模型如何運作，估計人類滅絕風險「遠低於 10%」，稱無模型危險到不能發布。"
+          }
+        ]
+      }
+    ],
+    "itemCount": 12
+  },
+  "readerTopStories": [
+    {
+      "title": "Feature Request: India-Specific Pricing Plans (INR) for Claude & Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/17432",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/14 10:52",
+      "sentiment": "",
+      "body": "有人今天在 claude-code repo 提案，要求 Anthropic 推出印度盧比（INR）定價的 Claude 與 Claude Code 方案，比照 OpenAI、Google 已有的做法，這則提案累積到 649 個反應、215 則留言。在印度用 Claude 的人，這代表同溫層訴求量很大，但 Anthropic 目前還沒正式回應。",
+      "focusTags": []
+    },
+    {
+      "title": "[BUG] Headless `claude -p`（entrypoint `sdk-cli`）uses ~1.8× more of the 5-hour window per token than interactive `cli`, same workload",
+      "url": "https://github.com/anthropics/claude-code/issues/97074",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/14 04:18",
+      "sentiment": "",
+      "body": "有工程師今天在 claude-code repo 回報，headless 模式（也就是 `claude -p`）跑同一份工作量，耗用的 5 小時配額是互動式 CLI 的約 1.8 倍，這則回報累積到 225 個反應、78 則留言。大量用 SDK／headless 跑批次任務的人，可能已經在不知不覺間多燒了快一倍的配額。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "[BUG] Claude Desktop spawns 1.8 GB Hyper-V VM on every launch, even for chat-only use",
+      "url": "https://github.com/anthropics/claude-code/issues/29045",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/14 08:43",
+      "sentiment": "",
+      "body": "也有人回報 Claude Desktop 在 Windows 上每次啟動都會生出一個 1.8 GB 的 Hyper-V 虛擬機，即使只是純聊天也一樣，這則回報累積 81 個反應、31 則留言。只拿 Claude Desktop 聊天、在意開機資源被吃掉的人，可留意這個問題何時修。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Blog / Simon Willison",
+      "time": "12/13 22:16",
+      "sentiment": "",
+      "body": "獨立觀察者 Simon Willison 昨天發文稱，OpenAI 兩天前上線的 GPT-6.3 Astra 在影片生成與 3D 建模上的表現相當突出；同日 OrcaRouter 另外整理它與 Claude Mythos 5.2 在購買管道、價格上的對照。同時評估 Claude 與 GPT 系列能力與帳單的人，這是今天最新的一組對照角度。",
+      "focusTags": []
+    }
+  ]
+}

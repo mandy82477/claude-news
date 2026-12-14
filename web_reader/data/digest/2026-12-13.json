@@ -356,21 +356,6 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：claude.ai Projects 改版強制轉換 classic projects、無退出選項（#101369）、Chrome 多 session 隔離請求（#15193）新進。",
   "sedimentedToday": [
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
-      "id": "ai-agent-safety-cyber",
-      "name": "模型網攻能力、濫用與防守方放行",
-      "pageType": "topic"
-    },
-    {
       "id": "ai-agent-safety",
       "name": "AI Agent 安全與可靠性",
       "pageType": "topic"
@@ -383,11 +368,6 @@
     {
       "id": "code-quality-decline",
       "name": "Claude Code 效能退步事件",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-creative-tools",
-      "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
       "pageType": "topic"
     },
     {
@@ -413,11 +393,6 @@
     {
       "id": "competitor-landscape",
       "name": "AI 編碼工具競品動態",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

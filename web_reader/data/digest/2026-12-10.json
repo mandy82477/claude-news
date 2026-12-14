@@ -511,11 +511,6 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：Chrome 封鎖 amazon.com（#114233）留言倍增至 208 則；桌面版「Group by」分組被移除（#102088）增至 64 則；記憶體洩漏 120GB+（#4953）讚數增至 80；Cowork 緩衝區截斷檔案（#5394",
   "sedimentedToday": [
     {
-      "id": "claude-explore",
-      "name": "Claude Explore",
-      "pageType": "entity"
-    },
-    {
       "id": "pricing-history",
       "name": "Anthropic 計費沿革：價格、方案與促銷怎麼變過來",
       "pageType": "entity"

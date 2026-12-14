@@ -480,11 +480,6 @@
       "pageType": "entity"
     },
     {
-      "id": "community-interfaces",
-      "name": "社群做法：手機遠端、介面與 agent 可視化",
-      "pageType": "topic"
-    },
-    {
       "id": "model-comparison",
       "name": "Claude 模型選型對照",
       "pageType": "topic"
