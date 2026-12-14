@@ -8,11 +8,11 @@ last_updated: "2026-12-11"
 last_news_update: "2026-12-11"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 8
 attribution_count: 13
 attribution_last: "2026-12-11"

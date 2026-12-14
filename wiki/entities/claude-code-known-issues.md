@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-13"
-last_news_update: "2026-12-13"
+last_updated: "2026-12-14"
+last_news_update: "2026-12-14"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -13,12 +13,12 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 32
-attribution_count: 180
-attribution_last: "2026-12-13"
+attribution_count: 184
+attribution_last: "2026-12-14"
 top_source: "github-issues"
 pending_count: 19
-pending_overdue: 0
-pending_next_review: "2026-12-14"
+pending_overdue: 14
+pending_next_review: "2026-12-19"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"

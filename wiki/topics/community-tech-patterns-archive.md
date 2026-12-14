@@ -6,18 +6,18 @@ domain: "🌐 社群"
 last_updated: "2026-12-12"
 last_news_update: "2026-06-30"
 status_main: "resolved"
-days_since_news: 166
+days_since_news: 167
 parent: "topics/community-tech-patterns"
 children: "['topics/community-tech-timeline']"
 page_role: "archive"
-days_since_news_subtree: 166
+days_since_news_subtree: 167
 inbound_links: 28
 attribution_count: 0
 attribution_last: null
 top_source: null
 pending_count: 5
-pending_overdue: 0
-pending_next_review: "2026-12-14"
+pending_overdue: 1
+pending_next_review: "2026-12-26"
 pending_signalled: 1
 staleness_exempt: "本頁是封存頁（`status: resolved`），收的是主頁搬離的原始條目與已結束時段的流水帳——它的維護動作是「接收搬離的條目」，不是「追新聞」，所以「最後新聞更新」永遠停在最後一批被搬入條目的日期，不代表漏更新。要看社群模式的現況去 [[topics/community-tech-patterns]]。"
 signal: "🗓️ 非新聞驅動"
