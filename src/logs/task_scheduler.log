@@ -1997,3 +1997,6 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Mon 2026/12/14 17:08:18.00] Step 0b 冪等閘：news/2026-12-14.md 已存在（12:07 UTC 班次已完成全流程，單一 push 已完成，見 commit da73622/bca572a），非 backfill 模式，中止不重跑
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-14T17:08:18Z] TARGET_DATE=2026-12-14 reason=digest_already_exists: news/2026-12-14.md 已由本日較早班次（12:07 UTC）完成全流程（digest+wiki+web，單一 push 已完成，見 commit da73622/bca572a），非 backfill 模式，Step 0b 冪等閘中止，本班（17:07 UTC）不重跑；news/2026-12-13.md（昨日）存在無缺失，Step 0 OK
 [cloud daily-news-pipeline-cloud STARTED 2026-12-14T22:07:45Z]
+[Mon 2026/12/14 22:07:59.00] Step 0 昨日缺跑檢查：news/2026-12-13.md 存在，無缺失
+[Mon 2026/12/14 22:07:59.00] Step 0b 冪等閘：news/2026-12-14.md 已存在（12:07 UTC 班次已完成全流程，17:07 UTC 班次已正確中止，見 commit a3d4e94 之前的 log），非 backfill 模式，中止不重跑
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-14T22:07:59Z] TARGET_DATE=2026-12-14 reason=digest_already_exists: news/2026-12-14.md 已由本日較早班次（12:07 UTC）完成全流程（digest+wiki+web，單一 push 已完成），17:07 UTC 班次已同理中止；本班（22:07 UTC）為本日第三班，Step 0b 冪等閘中止，不重跑；news/2026-12-13.md（昨日）存在無缺失，Step 0 OK
