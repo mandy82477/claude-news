@@ -1986,3 +1986,10 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週日 2026/12/13 22:42:20.00] Single push done (news + wiki + web)
 [週日 2026/12/13 22:42:20.00] === Pipeline complete (agent) ===
 [cloud daily-news-pipeline-cloud STARTED 2026-12-14T12:07:47Z]
+[週一 2026/12/14 12:07:47.00] === Agent pipeline start (2026-12-14) ===
+[週一 2026/12/14 12:07:47.00] Aggregator OK
+[週一 2026/12/14 12:53:00.00] Wiki ingest OK
+[週一 2026/12/14 12:53:30.00] Building web reader...
+[週一 2026/12/14 12:54:10.00] 測試全綠 - web build 放行
+[週一 2026/12/14 12:55:29.00] Single push done (news + wiki + web)
+[週一 2026/12/14 12:55:29.00] === Pipeline complete (agent) ===
