@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-13
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-14
+**最後新聞更新：** 2026-12-14
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-13）
-> - **🔌 平台相容性**：claude.ai Projects 改版強制轉換 classic projects、無退出選項（#101369）、Chrome 多 session 隔離請求（#15193）新進。
-> - **📂 Session 與資料管理**：跨裝置設定同步功能請求（#22648）增至 29 則留言、62 個讚。
+> **最新動態**（2026-12-14）
+> - **🔌 平台相容性**：Windows 版 Claude Desktop 每次啟動皆生成 1.8GB Hyper-V VM，純聊天也觸發（#29045）新進。
+> - **💰 計費與配額**：headless `claude -p` 耗用 5 小時額度比互動式 CLI 多約 1.8 倍（#97074）互動數大增至 78 則留言、225 個讚。
 
 ---
 
@@ -115,7 +115,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**背景 agent 每隔約 30 秒重送完整對話記錄，僅為更新狀態列，疑增加隱性 token 用量（社群分析＋繞過腳本，Hacker News 527 分，2026-10-29）**：單一社群來源，官方無公開回應。
   - 作者（Flamerix AI，MIT License）發布 `no-agent-summary.js`（Bun `--preload`）可停用此計時器而不改 Claude Code 本體，在 Linux v2.1.257–2.1.312 測試過，macOS 據稱亦可運作。同時跑多個背景 agent 的使用者可留意 token 用量。
   - 這類「官方介面自己在耗 token」的社群偵測案例，與其他省 token 做法並列於 [[topics/community-cost]]。
-- 🔴 **未修復**｜**無介面 `claude -p`（SDK CLI 入口）相同工作負載下，每 token 耗用的 5 小時額度比互動式 CLI 多約 1.8 倍（GitHub issue #97074，累積 52 則留言、96 個讚，2026-10-27）**：headless／SDK 模式批次跑 Claude Code 的使用者可能在相同用量下更快撞到額度上限；官方尚未回應。
+- 🔴 **未修復**｜**無介面 `claude -p`（SDK CLI 入口）相同工作負載下，每 token 耗用的 5 小時額度比互動式 CLI 多約 1.8 倍（GitHub issue #97074，累積 78 則留言、225 個讚，2026-12-14 互動數更新）**：headless／SDK 模式批次跑 Claude Code 的使用者可能在相同用量下更快撞到額度上限；官方尚未回應。
 - 🔴 **未修復**｜**Max 20x 升級未反映在週額度，消耗速度仍按 Max 5x 或更低計算（GitHub issue #79773，31 則留言、5 讚，2026-10-21）**：7 月已升級 Max 20x，額度消耗速度仍以 Max 5x 計算；與既有額度異常回報同類，聚焦升級未反映換算；官方未回應。見 [[entities/pricing-incidents]]。
 - 🔴 **未修復**｜**v2.1.100+ 伺服器端 cache_creation 多算約 2 萬 tokens，同一請求 v2.1.98 無此現象（GitHub issue #46917，42 則留言、219 個讚，2026-10-03）**：成因疑在伺服器端快取計算，非用戶端送出內容變化；官方尚未回應。
 - 🔴 **未修復**｜**設定 `ANTHROPIC_API_KEY` 蓋過 Max／Pro 訂閱後遭「Organization has been disabled」擋下（GitHub issue #8327，122 則留言、22 讚，2026-10-02）**：與既有 ANTHROPIC_API_KEY 計費陷阱同屬該變數蓋過訂閱路徑問題，現象不同；官方尚未回應。
@@ -279,7 +279,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 查證確認：該 issue 2026-06-19 由 `github-actions[bot]` 自動關閉並標 `state_reason: not_planned`，全程無官方／協作者留言，屬 stale-issue 自動關閉而非人工判定拒修。
 - 🔴 **未修復**｜**Fable 5 advisor（Opus 4.8 主模型）跨全部 session 持續顯示「unavailable」（GitHub issue #73365，累積 87 則留言、176 個讚，首見 2026-07-10，2026-08-10 互動數更新，v2.1.198 起出現）**：使用者回報自 v2.1.198 起，搭配 Opus 4.8 作為主模型時，Fable 5 advisor 功能在所有 session 中皆顯示無法使用；官方尚未回應。Advisor 功能面涉及 Fable 5 模型行為，另見 [[entities/fable-5]]。
 
-### 📂 Session 與資料管理（32 條未修復、2 條已修復、3 條拒修、1 條查無官方）
+### 📂 Session 與資料管理（33 條未修復、2 條已修復、3 條拒修、1 條查無官方）
 
 **Session 保存與記憶生命週期（彙整，細節見各原條目）**
 
@@ -297,6 +297,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 備註：與既有跨 session 持久記憶（⛔ #14227）同屬記憶延續性缺口，但聚焦多人共享而非單人跨 session，暫分列。
 - 🔴 **未修復**｜**功能請求：讓 Claude 可在自動化工作流程中視狀況自行呼叫 `/compact`（conditional /compact，GitHub issue #19877，累積 26 則留言、25 個讚，2026-11-15）**：跑長時間自動化流程、常被 context 塞滿打斷的人目前只能靠人手動觸發；官方尚未回應。
   - 備註：與既有 `/compact` 檔案化摘要訴求（#17428）同屬 compact 機制缺口，但聚焦自動觸發而非儲存格式，暫分列。
+- 🔴 **未修復**｜**功能請求：同一 repo、同一份共用工作樹下，多個互不相知啟動的 Claude Code session 缺乏第一方跨 session 協調機制（GitHub issue #76727，累積 28 則留言，2026-12-14）**：常同時對同一份程式碼開多個 session 的人，目前只能自行想辦法避免互相覆蓋；官方尚未回應。
+  - 與跨機器多 agent 協作（#28300）、已修復的跨 session 傳訊（#24798）同屬多 session 協調缺口，但聚焦同機共享工作樹，暫分列。
 - 🔴 **未修復**｜**功能請求：把 claude.ai 網頁版對話的上下文帶進 Claude Code 繼續工作（GitHub issue #13843，累積 30 則留言、174 個讚，2026-11-07）**：目前只能手動複製貼上；與跨 session 交接（#11455）、CLI／Desktop 對話同步（#28791）同屬延續性缺口，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：`/compact` 改為檔案化摘要並可選擇性還原（GitHub issue #17428，累積 45 則留言、117 個讚，2026-10-31）**：提議參考 Cursor 的 Dynamic Context Discovery，把摘要存成檔案、需要時再還原細節；官方尚未回應。
   - 備註：候選：記憶／context 格式取向，尚非有名字有規格的 format。
@@ -409,8 +411,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔴 **未修復**｜**Cowork 顯示「Failed to start Claude's workspace」，VM service not running，重開機後依然（GitHub issue #27801，73 則留言、42 個讚，快照 2026-11-21）**：Windows 另有多起 Cowork VM 啟動失敗，見下方「平台相容性」組的 Windows 說明；官方尚未回應。
 
-### 🔌 平台相容性（110 條未修復、3 條已修復、3 條查無官方）
+### 🔌 平台相容性（111 條未修復、3 條已修復、3 條查無官方）
 
+- 🔴 **未修復**｜**Claude Desktop 在 Windows 上每次啟動皆生成一個 1.8GB Hyper-V 虛擬機，即使只是純聊天也一樣（GitHub issue #29045，累積 31 則留言、81 個讚，2026-12-14）**：只拿 Claude Desktop 聊天、在意開機資源被吃掉的人會直接撞到；官方尚未回應。
 - 🔴 **未修復（regression）**｜**claude.ai Projects 改版強制轉換 classic chat projects、無退出選項（GitHub issue #101369，累積 32 則留言、26 個讚，2026-12-13）**：原本彼此獨立、各自帶指令的封閉對話資料夾被強制轉換成新版 Projects，無法保留舊版結構；官方尚未回應。
 - 🔴 **未修復**｜**Bun v1.3.5 在 Windows 上因「integer does not fit in destination type」整數轉型錯誤崩潰，安裝與啟動皆無法完成（GitHub issue #18567，累積 41 則留言、15 個讚，2026-11-29）**：在 Windows 上搭 Bun 跑 Claude Code 相關工具鏈的人會直接撞到；官方尚未回應。
 - 🔴 **未修復**｜**VSCode／Cursor 外掛開新分頁時，若已開其他檔案會建立新的鎖定分頁群組，影響分頁管理（GitHub issue #20324，累積 26 則留言、19 個讚，2026-11-24）**：習慣在 VS Code 同時開多個檔案搭配 Claude Code 的人會碰到，屬介面體驗問題，不影響功能本身；官方尚未回應。
@@ -444,6 +447,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Windows 11 Insider（MSIX）Cowork VM 完全無法使用，EXDEV 跨裝置重新命名錯誤未解（v1.1.4010，GitHub issue #27897，累積 36 則留言、15 個讚，2026-10-16）**：MSIX 封裝 EXDEV rename 錯誤，與既有 Cowork VM 啟動失敗同屬平台不穩定訊號；官方尚未回應。
 - 🔴 **未修復**｜**VS Code 擴充套件更新後所有工具呼叫跳出「tool use concurrency」400 錯誤（GitHub issue #20571，累積 134 則留言、183 個讚，2026-10-13，2026-12-05 互動數更新）**：CLI 版不受影響，可暫時切換繞過；官方尚未回應。
 - 🔴 **未修復**｜**Cowork Dispatch 在 macOS 無回應（GitHub issue #40283，累積 32 則留言、14 個讚，2026-10-08）**：使用者回報 Cowork Dispatch 功能在 macOS 上無回應；官方尚未回應。
+  - Dispatch 已於 12-11 正式下線，見 [[entities/claude-code-features#桌面版功能地圖]]。
 - 🔴 **未修復**｜**功能請求：VS Code 擴充套件支援刪除與重新命名對話（GitHub issue #10747，累積 42 則留言、52 個讚，2026-10-07）**：VS Code 擴充套件目前無法刪除或重新命名既有對話，長期管理多個對話的使用者只能任由清單累積；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Claude Desktop（Windows）視窗永遠置頂（Always on Top）（GitHub issue #87895，累積 30 則留言、88 個讚，2026-09-30）**：使用者回報 Windows 版 Claude Desktop 視窗出現異常「永遠置頂」行為，無法如一般視窗般切換至背景；官方尚未回應。
 - 🔴 **未修復**｜**Windows：app 視窗永遠置頂，無設定可關閉（GitHub issue #89467，累積 40 則留言、77 個讚，2026-10-10）**：與既有 #87895、#85891 同屬置頂問題但為獨立 issue，暫分列；需視窗退到背景者目前無法自行解決；官方尚未回應。
@@ -469,6 +473,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Cowork：儲存 Global instructions 後靜默還原成舊版本（GitHub issue #40175，38 則留言、23 個讚，首見 2026-08-01，2026-10-10 更新）**：儲存後會悄悄退回舊版本，不會跳出任何警示，屬資料遺失類 bug；官方尚未回應。
 - 🔴 **未修復**｜**Claude Code 未遵循 XDG Base Directory 規範（GitHub issue #1455，累積 72 則留言、485 個讚，2026-12-11 互動數更新）**：快取與設定寫入 `~/.claude.json`、`~/.claude`，未依循 XDG 標準路徑；官方尚未回應。
 - 🔴 **未修復**｜**Dispatch 主對話持續顯示離線，儘管 Cowork 任務正常運作（GitHub issue #45937，累積 37 則留言，2026-07-26）**：使用者回報 Dispatch 主對話在行動裝置端持續顯示「This desktop appears offline」，即使直接從桌面端發起提示也一樣；然而個別 Cowork 任務仍能正常運作，顯示問題限於主對話的連線狀態顯示；官方尚未回應。
+  - Dispatch 已於 12-11 正式下線，見 [[entities/claude-code-features#桌面版功能地圖]]。
 - 🔴 **未修復**｜**功能請求：VS Code 擴充套件支援終端機 CLI 已有的 `/btw` 指令（GitHub issue #37323，累積 35 則留言、216 個讚，首見 2026-07-23，2026-08-09 互動數更新，今日日報互動量最高）**：使用者呼籲 VS Code 擴充套件比照終端機 CLI 版本支援 `/btw` 指令；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**GitHub connector 可連結帳號內所有 repository 卻無法讀取任何內容，回報為近期功能退化（GitHub issue #71542，累積 71 則留言、77 個讚，首見 2026-07-18，2026-11-01 互動數更新）**：帳號全域皆受影響，公開與私有 repo 皆然；官方尚未回應。
   - 標題明確標註為近期發生的功能退化（regression）；與既有「GitHub Connector 已在 Claude Desktop 連結卻未被識別」（issue #32479）同屬 GitHub connector 可靠性問題但現象不同，暫分列追蹤。

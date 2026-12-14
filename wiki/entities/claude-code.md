@@ -32,12 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-13
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-14
+**最後新聞更新：** 2026-12-14
 
-> **最新動態**（2026-12-13）
-> - **已知問題**：claude.ai Projects 改版強制轉換 classic projects、無退出選項（#101369）新進，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **傳聞**：TestingCatalog 報導 Anthropic 擬合併 Claude Chat 與 Claude Code 介面，尚待官方佐證。
+> **最新動態**（2026-12-14）
+> - **已知問題**：Windows 版 Claude Desktop 每次啟動皆生成 1.8GB Hyper-V VM，純聊天也觸發（#29045）新進，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **功能用法**：Cowork 的 Dispatch 功能 12-11 正式下線，已知問題頁 #40283、#45937 隨之失效，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -47,9 +47,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-13 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-14 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-12 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-11 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-14 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的

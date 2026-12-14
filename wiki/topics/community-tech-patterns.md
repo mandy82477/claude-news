@@ -29,13 +29,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-13
+**最後更新：** 2026-12-14
 **最後新聞更新：** 2026-12-13
 
-> **三則未歸類新案例＋兩子頁添新代表技巧**（2026-12-13）
-> - 未歸類：AkaraChen/cc-remote（模型留遠端、工具留本機）、烏克蘭開發者 25 天寫出 20 萬行基輔空防模擬遊戲、liyupi 網站模板與 prompt 合輯。
-> - [[topics/community-skills]] 添 VoltAgent/claude-code-skills：存量盤點收錄，策展逾 1,000 個 agent skills。
-> - [[topics/community-creative-tools]] 添 Nyxera0x/blueprint：手繪草圖轉 Blender 3D 房屋。
+> **兩子頁添新代表技巧：影片 skill 複刻知名頻道風格、手機與桌面介面各添一例**（2026-12-14）
+> - [[topics/community-creative-tools]] 添 doorlessai/explainer-video：Three.js／Canvas 複刻 100 多個爆紅 YouTube 動畫頻道視覺風格。
+> - [[topics/community-interfaces]] 添 ghorbelhamdi/buddy-android（讀螢幕操作手機）與 cristicretu/diri（多 agent 原生整合介面，80ms 開啟）。
 
 ---
 
@@ -59,8 +58,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-13 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-12-11 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-12-12 |
-| [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-12-13 |
-| [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼 | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-08 |
+| [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-12-14 |
+| [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼 | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-14 |
 
 一則做法若同時屬於兩類，住它第一個寫到的那一類的子頁；還分不出類的新做法，先放在本頁下方「技術彙整」的「未歸類」。
 

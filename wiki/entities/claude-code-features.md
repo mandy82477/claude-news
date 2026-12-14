@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-14
+**最後新聞更新：** 2026-12-14
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-11）
-> - **文件索引**：Claude Code 文件索引新增 4 頁 Bash sandboxing 說明，含組織強制啟用設定，詳見 [[entities/claude-code-features#核心功能]]。
-> - **桌面版文件**：新增三平台檢查更新方式（Linux 用 `apt`），並提醒 SSH 內按 Create PR 前須先在遠端設好 `git`、`gh`，見 [[#桌面版文件時序]]。
+> **最新動態**（2026-12-14）
+> - **文件索引**：Help Center release notes 新增「Claude Code IDE Engineering」頁，細節未載，見 [[#核心功能]]。
+> - **Dispatch 退役**：Cowork 的 Dispatch 功能 12-11 正式下線，已知問題頁 #40283、#45937 隨之失效，見 [[#桌面版功能地圖]]。
 
 ---
 
@@ -73,6 +73,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **個人 Pro／Max／Ultra 登入指令統一為 `claude auth login`／`claude auth logout`**（[Use Claude Code with your Pro or Max plan](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，2026-12-10）：舊版文件寫法為 `claude login`／`claude logout`。
   - 與既有 Enterprise Admin Console 組織登入指令（見 [[entities/claude-code-releases#最新版本|v2.1.330]]）同一組指令，非新增功能。
 - **官方文件索引新增 4 頁：Bash sandboxing**（[文件索引](https://code.claude.com/docs/llms.txt) 新增 [Require](https://code.claude.com/docs/en/sandbox-admin-config.md)／[Reference](https://code.claude.com/docs/en/sandbox-reference.md)／[Setup](https://code.claude.com/docs/en/sandbox-setup.md)／[Troubleshoot](https://code.claude.com/docs/en/sandbox-troubleshooting.md)，2026-12-11）：新增管理員可組織強制啟用的 Bash 沙箱設定，步驟與規格未載。
+- **Help Center release notes 新增「Claude Code IDE Engineering」頁**（[原文](https://support.claude.com/en/articles/12138966-release-notes)，2026-12-14）：具體內容未載（僅標題可用）。
 - **模型設定段落再變**（來源：[Claude Code model configuration](https://code.claude.com/docs/en/model-config)，查證 2026-11-21）
   - 官方 model-config 頁的相關段落自 2026-11-09 起多次增刪（見下兩條沿革）
   - 現行頁面含「Available models／Adjust effort level／Extended thinking」等段
@@ -146,6 +147,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 10-05：HIPAA 組織「Desktop」「雲端 session」兩個管理開關，Desktop 預設關閉（見「開發者須知」）。
 
 **Dispatch 與 Claude 建議的任務**
+- **12-11：Dispatch 功能正式下線**（[Help Center release notes](https://support.claude.com/en/articles/12138966-release-notes) 確認退役，細節未載）：已知問題頁 #40283、#45937 兩則回報隨功能撤除不再適用。
 - Dispatch：10-22 桌面文件增 Dispatch 說明（細節未載，見 [[entities/claude-code-releases#歷史記錄]]）；相關未修問題見已知問題頁 #40283、#45937。
 - 11-21：Dispatch 不開放給新使用者；未出現於 Claude app 時另有替代做法（連結文字截斷，見上方時序）。
 - Claude 建議的任務：本頁尚無對應的時序條目。

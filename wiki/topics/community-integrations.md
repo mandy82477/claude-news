@@ -31,9 +31,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-13
+**最後更新：** 2026-12-14
 **最後新聞更新：** 2026-12-13
 
+> **子頁更新**（2026-12-14）：[[topics/community-creative-tools]] 新增 doorlessai/explainer-video（Claude Code skill，用純 Three.js／Canvas 程式碼還原 100 多個爆紅 YouTube 動畫頻道視覺風格），詳見該頁。
 > **子頁更新**（2026-12-13）：[[topics/community-creative-tools]] 新增 Nyxera0x/blueprint（Claude Code skill，把手繪草圖、平面圖或參考圖轉成 Blender 裡逐部件生成的 3D 房屋），詳見該頁。
 > **Plugin / MCP 整合新增 Workspace MCP 部署筆記**（2026-12-12）
 > - dev.to 作者整理 Workspace MCP 正式發布（GA）後的部署細節：client 須標記為 AI agent，OAuth 主導流程，含每台機器一組密鑰、每人九次同意。

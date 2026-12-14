@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-14
+**最後新聞更新：** 2026-12-14
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
 
-> **最新動態**（2026-12-09）
-> 創投 Madrona 整理 agent 被挾持的常見手法與防範，僅標題可用。防法教學文沒有一篇附第三方量測；有第三方數字的是資安公司 HiddenLayer 測 Jev，結果是擋不住。要選防法先看下方「防法與有沒有人量過」。
+> **最新動態**（2026-12-14）
+> Howl.Link 報導談 harness engineering 如何因應 AI agent 的提示注入與權限風險，僅標題可用。防法教學文沒有一篇附第三方量測；有第三方數字的是資安公司 HiddenLayer 測 Jev，結果是擋不住。要選防法先看下方「防法與有沒有人量過」。
 
 ---
 
@@ -96,6 +96,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上。2026-12-12 以前的條目寫在 [[topics/ai-agent-safety-prompt-injection]]，條目內說的「本頁結論」「訊號表」「既有攻擊面」都指那一頁。
 
 ### 2026-12
+
+#### Howl.Link（Topic Watch）：「Harness Engineering」如何因應 AI agent 的提示注入與權限風險（2026-12-14 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Howl.Link（12-14 08:08 UTC），互動 0，僅標題可用，原料無可讀內文，含影片
+- **核心主張（僅標題可用）**：報導談「harness engineering」（agent 執行環境工程）如何因應 AI agent 面臨的提示注入與權限風險；具體做法與是否含量測數字均未見報導
+- **性質判斷**：屬產業論述層級的防範教育內容，非具體新事件；與既有 12-09 Madrona「常見手法與防範整理」同屬教讀者怎麼防的論述脈絡，暫不入「防法與有沒有人量過」表（無量測數字）
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體內容未見報導，訊號強度低
 
 #### Madrona（Topic Watch）：AI agent 被挾持的常見手法與防範整理（2026-12-09 新增，定向補抓，非 Claude 專屬）
 
@@ -442,6 +449,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-14
+- **[📋 新增，定向補抓，跨類別] Howl.Link：「Harness Engineering」如何因應 AI agent 的提示注入與權限風險**：論述層級，僅標題可用，含影片，詳見「## 技術彙整」
 
 #### 2026-12-09
 - **[📋 新增，定向補抓，跨類別] Madrona：整理 AI agent 被挾持的常見手法與防範**：論述層級，僅標題可用，詳見「## 技術彙整」

@@ -31,12 +31,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-14
+**最後新聞更新：** 2026-12-14
 
-> **行動裝置遠端控制添手機本機開發案例；Agent 活動可視化添人機共用任務板**（2026-12-08）
-> - **行動裝置遠端控制**：How-To Geek 實測舊 Android 手機裝 Termux 跑 Claude Code，當成真正的開發機。
-> - **Agent 活動可視化**：Frostbyte 是給人也給 Claude Code 一起用的輕量 Linear 替代品，HN 47 分。
+> **行動裝置遠端控制添「讀螢幕操作手機」案例；Agent 活動可視化添 80ms 原生整合介面**（2026-12-14）
+> - **行動裝置遠端控制**：ghorbelhamdi/buddy-android 讓 Claude Code 等多款 agent 讀螢幕、幫你點擊打字操作手機，504 星。
+> - **Agent 活動可視化**：cristicretu/diri 原生 app 把 Claude Code、Codex、Gemini 整合進同一介面，80 毫秒開啟，508 星。
 
 ---
 
@@ -77,6 +77,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### ghorbelhamdi/buddy-android：Android 浮動泡泡 AI 助理讓 Claude Code 等多款 agent 讀螢幕、幫你點擊打字操作手機（2026-12-14）
+
+- **主線：** —
+- **核心模式：** Android 浮動泡泡 app，讓 Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 讀取手機螢幕內容，直接幫使用者點擊與打字操作手機，用自己的方案跑、開源、不需 root 或 adb、不需另接電腦；GitHub Search 504 星。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（antigem 等「手機本機跑完整 IDE」取向，[[topics/community-interfaces#2026-12]]）一個反向取向——既有做法是在手機上跑開發環境，本則是讓 agent 讀螢幕、操作手機本身的 UI；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（504★），無 forks／issues／近期 commit 佐證可查，未另行查證；讀螢幕與自動點擊的準確率、是否會誤觸未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/ghorbelhamdi/buddy-android)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### cristicretu/diri：原生 app 把 Claude Code、Codex、Gemini 用自己帳號整合進同一介面，80 毫秒開啟（2026-12-14）
+
+- **主線：** —
+- **核心模式：** 原生桌面 app，把 Claude Code、Codex、Gemini 這些既有 CLI 工具用使用者自己的帳號整合進同一個介面查看與操作，開啟速度 80 毫秒；GitHub Search 508 星。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有「多 agent 並排比較」代表技巧（KettuAI/Kettu，[[topics/community-interfaces#2026-12]]）一個原生 app、強調開啟速度的取向——Kettu 走並排顯示多款 agent 輸出，本則走單一原生介面整合、未強調同時並排；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（508★），無 forks／issues／近期 commit 佐證可查，未另行查證；「用自己帳號」的實際驗證機制與跨 3 款 agent 的整合深度未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/cristicretu/diri)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### How-To Geek：把舊 Android 手機裝 Termux 跑 Claude Code，實測可當真正的開發機用（2026-12-08）
 

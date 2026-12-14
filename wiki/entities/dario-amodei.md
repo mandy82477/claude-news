@@ -34,20 +34,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-14
+**最後新聞更新：** 2026-12-14
 
 > **Fortune 評論內容已查實**（2026-08-24，2026-09-20 查證）
 > [Fortune 評論文章](https://fortune.com/2026/08/25/airline-industry-dario-amodei-ai-distrust-safety-association/)論點：Amodei 陷入公關界熟知的「問題聯想」陷阱——航空業數十年前即學到絕不把「safety」一詞用於行銷素材；信任必須來自長期行為紀錄，而非訊息傳播本身，航空業的信任是靠多年無趣但扎實的安全紀錄建立，不是靠強調重視安全的行銷活動。文章脈絡：Amodei 因不滿 OpenAI 不夠重視安全而出走創立 Anthropic，如今自家公司也在創辦使命與商業壓力間拉扯。
 
-> **今日動態**（2026-12-12）
-> CBS News 報導 Amodei 受訪稱：不認為該訓練 Claude 剝奪人類自主性或替人類做決定，延續 11 月自主權論辯（僅標題可用）。
+> **今日動態**（2026-12-14）
+> CBS《60 Minutes》刊出專訪全文：稱不知道 AI 模型如何運作，估計人類滅絕風險「遠低於 10%」，稱無模型危險到不能發布。
 
 ---
 
 ## 現況
 
-2026-12-12，CBS News 報導 Amodei 受訪表示：「I don't think we should train Claude to take away people's agency or tell them what to do.」（2 個來源同日報導，僅標題可用）。此語延續 11-25／26 對「人類自主權」批評的反駁基調，完整辯論脈絡見 [[topics/rsi-warnings-reactions]]。
+2026-12-14，CBS《60 Minutes》刊出 Amodei 專訪全文，稱不知道 AI 模型如何運作、估計人類滅絕風險「遠低於 10%」、且無模型危險到不能發布（三項發言詳見下方核心論述）。BBC、Bloomberg、Forbes 同日引用專訪片段跟進，均僅標題層級轉述，完整風險論辯脈絡見 [[topics/recursive-self-improvement]]。
 
 2026-12-11，Hacker News 一篇部落格文章（Impidev Substack，12-12 快照 2,021 分）指控 Amodei 推動美國國會 TRACE Act。法案本身是真的：12-09 由眾議員 Gottheimer 與 Moolenaar 提出，要求平台登記下載／上傳受管制外國（主要中國）來源模型及其衍生版的人（[眾議員新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)，2026-12-12 查證）。尚無佐證的是「Amodei 在背後推動」：部落格依據員工個人捐款與 Anthropic 資助的倡議組織替 Gottheimer 宣傳，未找到 Anthropic 或本人表態，與其 07-28 官方部落格「從未主張禁止開源權重模型」的立場是否矛盾亦無法判斷（❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**Amodei／Anthropic 是否在背後推動 TRACE Act**：見 [[topics/anthropic-government-policy]]）。
 
@@ -59,6 +59,10 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
+| 2026-12-14 | CBS《60 Minutes》專訪原文：AI 技術「不可預測」，業界領袖須深度憂心 | Google News／CBS News |
+| 2026-12-14 | 同篇專訪：估計 AI 導致人類滅絕的風險「遠低於 10%」 | Google News／Forbes |
+| 2026-12-14 | 同篇專訪：稱「我們不知道 AI 模型是怎麼運作的」 | Google News／BBC |
+| 2026-12-14 | 同篇專訪：稱目前沒有一款模型危險到不能發布 | Google News／Bloomberg.com |
 | 2026-12-12 | 受訪稱不認為該訓練 Claude 剝奪人類自主性或替人類做決定，延續 11-25／26 自主權論辯（僅標題可用） | Google News／CBS News |
 | 2026-12-11 | ❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**是否推動 TRACE Act**：僅部落格說法 | Hacker News、眾議員新聞稿 |
 | 2026-12-10 | 獲選 TIME「2026 年度風雲人物」，具體入選理由未見報導（僅標題可用，單一來源） | Google News／ABC7 Los Angeles |
@@ -179,6 +183,10 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ## 參考來源
 
+- [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5) — Google News／CBS News，2026-12-14 00:00 UTC（60 Minutes 專訪全文，原文稱 AI「不可預測」，業界領袖須深度憂心）
+- [Anthropic's Billionaire CEO Dario Amodei Says Risk Of AI Causing Human Extinction Is 'Much Lower' Than 10% - Forbes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5) — Google News／Forbes，2026-12-14 06:47 UTC（僅標題可用，內文與 CBS 專訪同源）
+- [Anthropic boss says 'we don't know how' AI models work - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5) — Google News／BBC，2026-12-14 04:45 UTC（僅標題可用，內文與 CBS 專訪同源）
+- [Anthropic CEO Says None of Its Models Are Too Risky to Release - Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5) — Google News／Bloomberg.com，2026-12-14 04:43 UTC（僅標題可用，內文與 CBS 專訪同源）
 - [Anthropic's Dario Amodei: "I don't think we should train Claude to take away people's agency or tell them what to do" - CBS News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5) — Google News／CBS News，2026-12-12 12:49 UTC（2 個來源同日報導，僅標題可用）
 - [Dario Amodei wants to destroy open LLMs through the TRACE Act? - Impidev Substack](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — Hacker News（12-12 快照 2,021 分），2026-12-11 12:28 UTC（部落格觀點；「Amodei 在背後推動」的判定見現況）
 - [Gottheimer、Moolenaar 提出兩黨法案（TRACE Act）- 眾議員新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools) — 2026-12-09 提出，2026-12-12 查證（一手來源）
@@ -273,6 +281,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ### 2026-12
 
+- 2026-12-14：CBS《60 Minutes》刊出 Amodei 專訪全文，稱不知道 AI 模型如何運作、人類滅絕風險「遠低於 10%」、無模型危險到不能發布；BBC、Bloomberg、Forbes 同日轉述（僅標題）（來源：Google News／CBS News、BBC、Bloomberg.com、Forbes）
 - 2026-12-12：CBS News 報導 Amodei 受訪稱不認為該訓練 Claude 剝奪人類自主性或替人類做決定，延續 11-25／26 自主權論辯，完整脈絡見 [[topics/rsi-warnings-reactions]]；2 個來源同日報導，僅標題可用（來源：Google News／CBS News）
 - 2026-12-05：❓ **待查證**（標 2026-12-12｜查 investor warns、under human control）｜**BBC「Anthropic 投資人」警告**：僅標題，投資人未具名，**不得視為本人**（來源：Google News／BBC）
 - 2026-12-11：HN 部落格指控推動 TRACE Act；法案為 12-09 兩黨提出屬實，❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**背後推動**：無佐證；見 [[topics/anthropic-government-policy]]（來源：Hacker News）

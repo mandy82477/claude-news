@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-09
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-14
+**最後新聞更新：** 2026-12-14
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **Dark Reading：Linux 漏洞可讓人從 Claude Cowork 沙箱逃逸**（2026-12-09）
-> 僅標題可用，嚴重度、受影響版本與修補狀態均未見報導；在 Linux 上用 Cowork 跑沙箱任務者，建議留意官方後續修補公告。
+> **CSO Online／The Hacker News：攻擊者利用 Vite 漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門**（2026-12-14）
+> 僅標題可用，攻擊鏈細節、CVE 編號與修補狀態均未見報導；用這些工具存過登入憑證的人，現在就該檢查有沒有中標。
 ---
 
 ## 摘要
@@ -60,6 +60,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **12-03 升級**：Dataconomy／Yahoo Tech 確認上列外掛事件具體數字為 487 個 repo，分類為木馬程式（Trojan）。
 - **12-08 新增**：The Register 報導 Claude 處理合約時會悄悄修改內容，2 個來源同日跟進；具體改動與案例數均未見報導，詳見「## 技術彙整」。
 - **12-09 新增**：Dark Reading 報導一個 Linux 漏洞能讓人從 Claude Cowork 沙箱裡逃逸，僅標題可用，嚴重度與修補狀態未載，詳見「## 技術彙整」。
+- **12-14 新增**：CSO Online／The Hacker News 報導攻擊者利用 Vite 建置工具漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門，僅標題可用，詳見「## 技術彙整」。
 
 ### Claude Code 供應鏈攻擊：跨月對照
 
@@ -81,6 +82,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 | 假冒 Claude Code skill 安裝包，植入 Windows 密碼竊取程式 | 2026-11-29（Notebookcheck） | 未見受害規模，僅標題可用 | 安裝 skill 前核對來源是否官方或可信 repo，不直接執行陌生打包的安裝檔 | 未見官方回應 |
 | 逾 480 個 GitHub repo 植入假 Claude Code skill；Howl.Link 稱 TrojanPony 含逾 400 個惡意 skill fork，目標 Windows 憑證與 GitHub token | 2026-11-30（PC Guide／Howl.Link／Digital Trends） | 480＋ repo、400＋ fork，口徑不同；受害人數未載 | 從 GitHub 搜尋裝的 skill 先核對來源；Windows 裝過不明 skill 者換掉 GitHub token 與憑證 | 未見官方回應 |
 | 487 個 GitHub repo 植入偽造 Claude Code 外掛，竊取 Windows 密碼，分類為木馬程式，部分樣本騙過安全掃描工具 | 2026-12-01（Wccftech）；12-03 確認數字（Dataconomy／Yahoo Tech） | 487 個 repo（確認數字），具體受害人數未載 | 安裝外掛前核對來源與維護者，不只看星數或描述 | 未見官方回應 |
+| Vite 建置工具漏洞，攻擊者藉此竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門 | 2026-12-14（CSO Online／The Hacker News） | 規模未載，僅標題可用 | 用過 Vite 建置且曾用這些工具登入過的人，檢查有無中標並更換憑證 | 未見官方回應 |
 
 **讀法**：前五列攻擊落在 npm 與搜尋入口，第六列是市集代管，第七、八列瞄準人（假預覽邀約、求職測試題）。後三列（規則檔、Postman、Dispatch）共同點是**可信設定面被第三方悄悄擴大**：規則檔、外掛與設定檔本來是你信任的，被外來內容或更新寫入後，助理就多了你沒點頭的權限。官方有回應的只有 Cursor 事件，雙方說法對不上；Dispatch 的「不修」只有媒體轉述。**你能查的**：定期看 `settings.json`、hooks、已裝外掛與 MCP 的來源，不認得的先停用再查。
 
@@ -91,6 +93,15 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### CSO Online／The Hacker News：攻擊者利用 Vite 建置工具漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門（2026-12-14 新增）
+
+- **揭露來源**：Google News／CSO Online（12-14 11:57 UTC）；Google News／The Hacker News（12-14 07:57 UTC），互動皆 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：兩篇報導稱攻擊者正利用前端建置工具 Vite 的一個漏洞竊取 Claude Code、Codex 與 Antigravity 的登入憑證；The Hacker News 另稱同一漏洞被用來植入後門，鎖定 Claude Code 與 Codex；具體攻擊鏈、CVE 編號與是否已修補均未見報導
+- **性質判斷**：若屬實，屬供應鏈／建置工具漏洞導致憑證外洩系列，與既有 12-01～12-03 偽造外掛竊取 Windows 密碼事件手法不同（本次是開發環境建置工具漏洞，非偽造外掛），已併入上方「Claude Code 供應鏈攻擊：跨月對照」表新增一列
+- **你能先做什麼**：用過 Vite 建置且曾用 Claude Code、Codex 或 Antigravity 登入過的人，現在檢查有無中標跡象，必要時更換憑證
+- **可信度評估**：兩個獨立媒體同日報導同一事件的不同面向（憑證竊取／後門植入），但均僅標題層級，攻擊鏈細節、受影響版本與修補狀態均未見報導，訊號強度中等
+- ❓ **待查證**（標 2026-12-14｜查 Vite、Antigravity｜複 2026-12-28）｜**攻擊鏈細節與修補狀態**：僅標題可用，Vite 漏洞的 CVE 編號、具體攻擊手法、受影響版本與是否已修補均未見報導
 
 #### Dark Reading：Linux 漏洞可讓人從 Claude Cowork 沙箱中逃逸（2026-12-09 新增）
 
@@ -844,6 +855,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-14
+- **[📋 新增，僅標題，2 來源] CSO Online／The Hacker News：攻擊者利用 Vite 漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門**：攻擊鏈細節與修補狀態均未載，詳見「## 技術彙整」
 
 #### 2026-12-09
 - **[📋 新增，僅標題] Dark Reading：Linux 漏洞可讓人從 Claude Cowork 沙箱中逃逸**：嚴重度、受影響版本與修補狀態均未載，詳見「## 技術彙整」

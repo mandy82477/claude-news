@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-13
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-14
+**最後新聞更新：** 2026-12-14
 
-> **創意工具擴到建築／3D 建模：一張草圖生成 Blender 房屋**（2026-12-13）
-> Nyxera0x/blueprint 輸入手繪草圖、平面圖或參考圖，用程式碼在 Blender 生成房屋每個部件，500 星。
+> **three.js skill 再添一款：複刻知名 YouTube 動畫頻道視覺風格**（2026-12-14）
+> doorlessai/explainer-video 用純 Three.js／Canvas 程式碼還原 100 多個爆紅頻道（Vox、Kurzgesagt、3Blue1Brown 等）畫風，零 AI 影片成本，512 星。
 
 ---
 
@@ -58,6 +58,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### doorlessai/explainer-video：Claude Code skill 用純 Three.js／Canvas 程式碼還原 100 多個爆紅 YouTube 3D／動畫頻道視覺風格（2026-12-14）
+
+- **主線：** —
+- **核心模式：** Claude Code（同時供 Codex、Antigravity、Cursor 使用）skill，收錄 100 多個爆紅 YouTube 3D／動畫頻道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的視覺樣板，用純 Three.js 與 Canvas 程式碼還原，不產生 AI 影片、零 AI 影片成本；GitHub Search 512 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有 three.js／3D 動畫 skill 技巧（open-3d-skills 等，[[topics/community-creative-tools#2026-11]]）一個「複刻特定知名頻道視覺風格」取向——既有做法多是通用動畫場景生成，本則鎖定可辨識的知名頻道樣板；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（512★），無 forks／issues／近期 commit 佐證可查，未另行查證；100 多個頻道樣板的實際還原精確度與跨 4 款 agent 的相容性未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/doorlessai/explainer-video)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### Nyxera0x/blueprint：Claude Code skill 把手繪草圖、平面圖或參考圖轉成 Blender 裡逐部件生成的 3D 房屋（2026-12-13）
 

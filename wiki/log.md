@@ -10552,3 +10552,30 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 其他備註：社群記者對「This is the free, open-source coding agent I use instead of Claude Code - How-To Geek」的處置（原文僅標題層級、未附具體工具名稱，不構成可查證事實，不收錄）未落在收報腳本的字面比對規則內（腳本比對用的是原始英文標題/URL，社群記者在補充說明段落以意譯帶過），經主編人工核對回報全文確認已處理，非遺漏。
 - devpractice 沉澱：本日無候選（已檢視 3 頁新增：reader-notes.md 選題候選與 coding 無關、claude-research-results.md 與開發實務無關、skill-interest-watch.md 僅星數/排名變動無新行為描述），基準線推進 0522682→8beaf9f。
 - market 判讀：本日無訊號（逐則核對 25 條，最接近門檻者為「200+ 學界業界連署批評 Anthropic 加密研究限制政策」，但屬輿論壓力非機關出手，未達門檻），`wiki/topics/market-signals.md` 與四子頁本日未動。
+
+## 2026-12-14 Ingest
+
+- 來源日報：[[news/2026-12-14]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei
+  - **功能**：entities/claude-code-known-issues、entities/claude-code-features、entities/claude-code、entities/claude-explore
+  - **商業**：無
+  - **安全政策**：topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-cyber、topics/ai-agent-safety-injection-defense、topics/ai-agent-safety（母頁）、topics/anthropic-government-policy、topics/rsi-warnings-reactions、topics/recursive-self-improvement（母頁）
+  - **模型**：無
+  - **社群**：topics/community-creative-tools、topics/community-interfaces、topics/community-tech-patterns（母頁 callout＋路由表）、topics/community-integrations（母頁 callout 跟進）
+  - **投資分析**：topics/market-signals-ipo、topics/market-signals（母頁）
+- 新增頁面：無
+- feature-radar：本日無新功能（功能記者提出 Dispatch 退役一事，主編核對後判定不進本表，不登帳：主編當輪自行查證裁決，非需要另一位記者接手的跨類別轉知——見下方備註）
+- index：無
+- 摘要：今天最重要的是 Vite 建置工具漏洞遭利用竊取 Claude Code／Codex／Antigravity 登入憑證並植入後門（CSO Online、The Hacker News），以及 CBS《60 Minutes》Dario Amodei 專訪稱「不知道 AI 模型如何運作」、人類滅絕風險「遠低於 10%」、無模型危險到不能發布（BBC／Bloomberg／Forbes 跟進）；另有 Axios 報導 NSA 協調拖延 OpenAI／Anthropic 加密警告公布最多七週（續 12-09）、Anthropic 股價因鎖定期疑慮與 OpenAI 新模型雙重壓力下跌但同時迎來新一波買入評級、印度盧比定價訴求（649 👍／215 留言，但與 11-23 既有記錄相比互動持平）、headless `claude -p` 耗用配額為互動模式 1.8 倍的回報，以及 3 款社群 GitHub 工具（explainer-video／diri／buddy-android，各 500+ 星）；2 則排除（虛擬卡行銷內容農場、HN [dead] 討論串）經分類複核記者逐條覆核維持排除。
+- 呈現品質：全部通過；安全政策記者兩頁字元上限首輪超限、功能記者四頁合計四則條列超限，皆同輪修復到全線通過；ingest_gate 9 道內容閘一輪全綠。
+- 分類回退（1 筆，主編當輪處理）：
+  - [安全政策→] 「Claude users' biggest request is AI safety - TechCrunch」：安全政策記者判斷非具體安全事件或政策動作，屬使用者調查／產品回饋意向，建議轉功能或商業。核對功能類（CC 版本/指令/旗標/SDK變更）與商業類（融資/收購/合作/採用退出/計費政策/成本案例）判準皆不符——內容僅標題層級、無調查方法或具體佔比數字，六類任一頁面皆無合適落點。判定：不收錄。
+- 轉知帳本：新開 2 筆——H-46b0f4（社群→功能，頁面 topics/anthropic-product-matrix，評估今日 patterns 樹新增 3 節點是否補入產品化矩陣）；H-d2848e（安全政策→功能，頁面 entities/claude-code-known-issues，請功能記者留意 Vite 漏洞事件的官方修補進度並同步「🛡️ 安全與隱私」）。H-2166d7（The Register 合約修改報導）今日無相關條目，標記不動。
+- 其他備註：
+  - 功能記者提出 Dispatch（Claude Cowork）12-11 正式退役是否應補入 feature-radar「⚠️ 升級前要知道的預設值與破壞性變更」表；主編查證該表結構為「依 Claude Code CLI 版本號逐列」，Dispatch 退役不綁定任何 CLI 版本號，結構不合，且事實已由功能記者寫入 entities/claude-code-known-issues／claude-code 備註，判定不補入該表。不登帳：主編當輪自行查證裁決，非需要另一位記者接手的跨類別轉知。
+  - 商業記者請主編 WebFetch 查證 Help Center release notes「Admin controls Claude Team」段與 Fello AI〈Claude Team Plan〉文章是否涉及計費/權限異動；主編以 WebFetch 讀 https://claude.com/changelog 確認「Admin controls Claude Team」實為 12-10「Organization settings 新選單」同一段落（Team/Enterprise 選單改版為可折疊分節＋搜尋＋通知鈴），純介面導覽改版、非計費或權限變動；[[entities/pricing]] 不更新。
+  - 社群記者標記 topics/community-integrations 頂部 callout 已違反「單則、更新時覆寫」規則、長年堆疊成逐日清單（現達 10+ 行），留列下次 wiki-lint 待辦。
+  - 人物記者標記 entities/dario-amodei 既有 ⟨11-28 億萬富翁⟩ 待查證標記複查日 2026-12-13 已逾期 1 天，非本輪日報命中，留供下次 /wiki-lint 複查。
+- devpractice 沉澱：本日無候選（已檢視本輪全部頁面 diff，10 頁僅 attribution 計數欄位更新、skill-interest-watch.md 為每日星數快照機械改寫，均非新事實；Geeky Gadgets〈Anthropic Engineer Explains How to Automate Claude Code Reviews〉僅標題層級、無官方原文連結，不符收錄門檻），基準線推進 8beaf9f→578e2ef。
+- market 判讀：新增 1 則（Anthropic 股價因鎖定期疑慮＋OpenAI 新模型雙重壓力走弱、同時迎新一波買入評級，計入 topics/market-signals-ipo「IPO 進程」第 47 則，並更新「買得到的標的」列與回顧結算 ⏳），其餘商業/功能/模型分類包條目逐一核對六類判準後判定不寫（印度定價訴求屬請求非已成交事件、NYC 稅收效應非 Anthropic 自身財報數字、Team Plan 費用整理與 GPT-6.3 比價皆無具體新數字）。
