@@ -4,23 +4,23 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-14"
-last_news_update: "2026-12-14"
+last_updated: "2026-12-15"
+last_news_update: "2026-12-15"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 132
-attribution_count: 876
-attribution_last: "2026-12-13"
+attribution_count: 878
+attribution_last: "2026-12-15"
 top_source: "github-issues"
 pending_count: 11
 pending_overdue: 1
 pending_next_review: "2026-12-18"
-pending_signalled: 0
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"

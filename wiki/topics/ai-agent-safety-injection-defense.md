@@ -3,17 +3,17 @@ page: "topics/ai-agent-safety-injection-defense"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-14"
-last_news_update: "2026-12-14"
+last_updated: "2026-12-15"
+last_news_update: "2026-12-15"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 8
-attribution_count: 1
-attribution_last: "2026-12-14"
+attribution_count: 2
+attribution_last: "2026-12-15"
 top_source: "topic-watch"
 pending_count: 3
 pending_overdue: 1

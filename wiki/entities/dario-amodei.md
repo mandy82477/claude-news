@@ -13,8 +13,8 @@ children: "['entities/dario-amodei-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 46
-attribution_count: 89
-attribution_last: "2026-12-14"
+attribution_count: 92
+attribution_last: "2026-12-15"
 top_source: "google-news"
 pending_count: 7
 pending_overdue: 1

@@ -3,19 +3,19 @@ page: "topics/claude-code-experimental"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-15"
+last_news_update: "2026-12-15"
 update_freq: "每日（有新版本才有新料；Claude Code 近期約一天一版）"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 3
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 3
+days_since_news_subtree: 0
 inbound_links: 33
-attribution_count: 55
-attribution_last: "2026-12-12"
+attribution_count: 56
+attribution_last: "2026-12-15"
 top_source: "build-flags"
 pending_count: 0
 pending_overdue: 0

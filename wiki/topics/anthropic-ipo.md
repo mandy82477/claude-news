@@ -11,7 +11,7 @@ parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 3
-inbound_links: 133
+inbound_links: 134
 attribution_count: 181
 attribution_last: "2026-12-12"
 top_source: "google-news"
