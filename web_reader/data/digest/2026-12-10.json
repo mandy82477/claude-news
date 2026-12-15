@@ -521,18 +521,8 @@
       "pageType": "topic"
     },
     {
-      "id": "anthropic-business",
-      "name": "Anthropic 商業健康度",
-      "pageType": "topic"
-    },
-    {
       "id": "llm-wiki-pattern",
       "name": "Karpathy 式 LLM wiki 模式",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals-compute",
-      "name": "算力與融資這則怎麼判",
       "pageType": "topic"
     }
   ],

@@ -408,28 +408,8 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：Windows 版 Claude Desktop 每次啟動皆生成 1.8GB Hyper-V VM，純聊天也觸發（#29045）新進。",
   "sedimentedToday": [
     {
-      "id": "claude-code-features",
-      "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-explore",
       "name": "Claude Explore",
-      "pageType": "entity"
-    },
-    {
-      "id": "dario-amodei",
-      "name": "Dario Amodei",
       "pageType": "entity"
     },
     {
@@ -438,23 +418,8 @@
       "pageType": "topic"
     },
     {
-      "id": "ai-agent-safety-injection-defense",
-      "name": "別家 agent 怎麼中招、提示注入怎麼防",
-      "pageType": "topic"
-    },
-    {
-      "id": "ai-agent-safety-product-vulns",
-      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
-      "pageType": "topic"
-    },
-    {
       "id": "anthropic-government-policy",
       "name": "Anthropic 政府與軍事政策",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-creative-tools",
-      "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
       "pageType": "topic"
     },
     {
@@ -463,23 +428,8 @@
       "pageType": "topic"
     },
     {
-      "id": "market-signals-ipo",
-      "name": "IPO 與財務揭露這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals",
-      "name": "投資訊號判讀",
-      "pageType": "topic"
-    },
-    {
       "id": "rsi-warnings-reactions",
       "name": "AI 自我改進的示警與各方反應",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],
