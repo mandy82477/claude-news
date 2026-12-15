@@ -7,11 +7,11 @@ domain: "🛠️ 工具/功能"
 last_updated: "2026-12-14"
 last_news_update: "2026-12-14"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 17
 attribution_count: 52
 attribution_last: "2026-12-14"
@@ -33,13 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-14
-**最後新聞更新：** 2026-12-14
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-14）
-> - **文件索引**：Help Center release notes 新增「Claude Code IDE Engineering」頁，細節未載，見 [[#核心功能]]。
-> - **Dispatch 退役**：Cowork 的 Dispatch 功能 12-11 正式下線，已知問題頁 #40283、#45937 隨之失效，見 [[#桌面版功能地圖]]。
+> **最新動態**（2026-12-15）
+> - **HIPAA 合規範圍擴大**：桌面版文件新增說明，HIPAA 組織下 Cloud sessions 與 Remote Control 預設關閉，與既有 Desktop 總開關一致（見本頁「開發者須知」段）。
 
 ---
 
@@ -133,6 +132,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 09-25：本機與 SSH session 自動載入帳號已啟用的 skills／plugins。
 
 **dev box 與受管裝置**
+- 12-15：HIPAA 組織下 Cloud sessions 與 Remote Control 同樣預設關閉，與既有 Desktop 總開關一致（見「開發者須知」）。
 - 12-09：新增 `desktopMcpServersListScope` 設定，套用範圍見時序。
 - 12-06：`browserExternalPageTools`、`disableBrowserExternalNavigation` 同時適用於 Cowork 與一般對話，不只內建瀏覽器本身。
 - 11-28：新增「伺服器端管理設定與電腦 managed settings 分別套用哪些設定項」說明章節；新增「為新 session 設定起始模型」小節；使用者切換至另一組織或個人帳號、或 Desktop 尚未抓到伺服器設定前，電腦上該留存哪些清單的規則（細節未載，原文截斷）。
@@ -186,6 +186,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-15）：桌面版文件字數由 272,098 增至 272,300，新增 2 段、移除 1 段（移除段落僅存雜湊，無法列出原文）。
+  - **新增內容（原文列出的）**：在啟用 HIPAA 的 Enterprise 組織裡，Cloud sessions 與 Remote Control 預設關閉；Desktop 總開關本身也預設關閉，須由 Owner 另外開啟（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-11）：桌面版文件改版，新增三平台各自的檢查更新方式（Linux 用 `apt`；Windows 按 Alt 開選單「Help > Check for Updates」；macOS 選單列「Claude > Check for Updates」）。
 - 同次改版另載：SSH session 內按「Create PR」前須先在遠端機器設好 `git` 與 `gh`（字數與段數未載）。
 - **官方文件更新**（2026-12-10）：桌面版文件字數由 273,923 增至 274,260，新增 23 段、移除 21 段（原料各僅列前 5／移除段落僅存雜湊無法列出）。
@@ -406,7 +408,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - **Security Center 正式發布（GA，查證日 2026-12-09，官方 changelog）**：Enterprise Owner 可檢視 chat／Cowork／Claude Code 安全設定；11-05 僅標題列出，今日確認為獨立功能，與既有 Inference Hooks 關係未載。
 - **桌面版官方文件新增關閉本機 session、改走指定 SSH host 的組織設定（2026-10-12 查證，Official Docs）**：新增 `disableDesktopLocalSessions` 與 `sshHost`／`sshHostAllowlist`，供組織關閉本機 session、集中走指定 SSH host；雲端 session 不受影響。見[官方文件](https://code.claude.com/docs/en/desktop.md)。
 - **hook `onFailure: "block"` 與官方安全建議有落差（2026-10-09，MIXED Reality News）**：媒體轉述的「不要只依賴 hook 做安全防護」不見於官方 hooks 文件（2026-10-11 查證）；官方原意見「hooks：事件、失效模式與能不能當防線」。
-- **HIPAA 合規部署路徑擴大（2026-10-05，Official Docs）**：桌面版文件新增「Desktop」「雲端 session」兩個組織管理開關，HIPAA 組織「Desktop」預設關閉須 Owner 開啟；文件索引同步新增 [local mode HIPAA 設定指南](https://code.claude.com/docs/en/hipaa-setup.md)。
+- **HIPAA 合規部署路徑擴大（2026-10-05，Official Docs；12-15 補充）**：桌面版文件新增「Desktop」「雲端 session」兩個組織管理開關，HIPAA 組織「Desktop」預設關閉須 Owner 開啟，12-15 起 Cloud sessions、Remote Control 亦同；文件索引同步新增 [local mode HIPAA 設定指南](https://code.claude.com/docs/en/hipaa-setup.md)。
+- **官方文件索引異動（2026-12-15，llms.txt）**：[文件索引](https://code.claude.com/docs/llms.txt)移除「Communications kit」頁，移除原因未載。
 - **桌面版官方文件：Auto Mode 模型門檻與 Extended Thinking 預設開啟（2026-09-02 查證，Official Docs）**：官方 Claude Code 桌面版文件新增／異動段落載明，Auto mode 現開放給所有 Anthropic API 使用者，但需 **Claude Opus 4.6 以上或 Sonnet 4.6 以上**版本方可使用；文件同時說明 adaptive reasoning 模式下 `MAX_THINKING_TOKENS` 的行為，並明確標註 **Extended thinking 現為預設開啟**。屬既有功能的門檻／預設行為澄清（文件未附具體生效版本號或日期），非新指令旗標；見 [官方文件](https://code.claude.com/docs/en/desktop.md)。
 - **任務之間執行 `/clear` 提升 token 效益（2026-08-14 官方部落格，HN 268 分，今日互動最高）**：Anthropic 官方部落格談如何讓每個 token 發揮最大價值，具體建議包含在不相關任務之間執行 `/clear`——可避免先前無關的 context 被送回模型、佔用預算與拉低訊噪比；屬使用建議而非新功能或新指令。
 - **Extended Thinking 輸出為加密摘要，非原始推理（2026-06-22）**：session log 中的 thinking blocks 文字是推理的摘要版本，真實推理過程被 Anthropic 加密後存在 600 字元 signature 中，用戶端無法解密。需做審計追蹤或對推理過程有完整性要求的工程師，應避免以 thinking blocks 內容作為事實依據（見已知問題）

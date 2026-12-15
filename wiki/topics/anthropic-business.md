@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-10"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 5
 parent: null
 children: "['topics/anthropic-business-archive', 'topics/anthropic-business-risks', 'topics/anthropic-ipo', 'topics/anthropic-partnerships-compute']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 140
 attribution_count: 534
 attribution_last: "2026-12-10"
@@ -30,12 +30,13 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-12）
-> - **子線更新**：[[topics/anthropic-ipo]] 新增 Nasdaq-100 重組細節（CoreWeave 同批剔除）；[[topics/anthropic-partnerships-compute]] 新增 Nvidia 100 億美元投資一句報導；[[topics/anthropic-business-risks]] 新增播客來賓對訂閱補貼倍數的估算，三頁均僅標題可用，詳見各自「最新動態」。
+> **最新動態**（2026-12-15）
+> - **子線更新**：[[topics/anthropic-partnerships-compute]] 新增南韓／日本經銷商計畫、三星與 LG 合作擴展、資料中心債務利息成本補貼機制；[[topics/anthropic-business-risks]] 新增著作權和解金部分出版社轉讓作者的報導，均僅標題可用，詳見各自「最新動態」。
+> - 本頁另新增 12 月版 Anthropic Economic Index 資料與主題報告發布，僅標題可用。
 
 ---
 
@@ -143,6 +144,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 ### 2026-12
 
+- **[公司動態，僅標題可用] Google News/Anthropic（2026-12-15）：發布 12 月版 Anthropic Economic Index 資料與主題報告「Undercurrents」**：具體內容與方法論未見報導（Google News/Anthropic）
 - **[公司動態] Anthropic Institute（2026-12-10，HN 71 分）：公布涵蓋 49 萬人的全球意見調查，全球最多人要求更安全的 AI、低收入國家最多人要更好的近用性**：北美、歐洲與東亞把安全放第一，非洲與拉丁美洲把近用性放第一；撒哈拉以南非洲認為 AI 太貴的比例是北美的四倍（[Anthropic Institute](https://institute.anthropic.com/your-thoughts-on-ai/)；Hacker News）
 - **[公司動態，僅標題可用] Business Insider（2026-12-09）：Anthropic 內部籌組自研機器人團隊，相關招募職缺曝光後即被下架**：具體產品方向、團隊規模與時程均未見報導（Google News/Business Insider）
 - **[公司動態] Anthropic（2026-12-07）：官方發布社會科學研究者使用 Claude Code 的隨機對照研究**：樣本、數字與限制見 [[topics/enterprise-cost-management]]「花了換到什麼」小節（Anthropic）

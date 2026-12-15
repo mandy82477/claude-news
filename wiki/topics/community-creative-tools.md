@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-12-14"
 last_news_update: "2026-12-14"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/community-integrations"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 6
 attribution_count: 10
 attribution_last: "2026-12-14"
@@ -31,11 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-14
-**最後新聞更新：** 2026-12-14
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 
-> **three.js skill 再添一款：複刻知名 YouTube 動畫頻道視覺風格**（2026-12-14）
-> doorlessai/explainer-video 用純 Three.js／Canvas 程式碼還原 100 多個爆紅頻道（Vox、Kurzgesagt、3Blue1Brown 等）畫風，零 AI 影片成本，512 星。
+> **三款新代表技巧：像素假 3D、跨引擎記憶體疊加、展示影片重錄**（2026-12-15）
+> - sprite-stacking：像素視角圖轉可旋轉假 3D sprite（2,443★）
+> - Universal-Dear-ImGui-Hook：跨引擎 ImGui 疊加，Claude 透過 MCP 看遊戲畫面、操作 Unity／Unreal 物件
+> - TabRetake：說一句話用 Playwright＋ffmpeg 自動重錄 app 展示影片（HN 46 分）
 
 ---
 
@@ -50,6 +52,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **影片是最熱的一類**：十一月新節點以影片剪輯與生成工具為主（openmotion、ChatCut、ghost-editor、Kino AI 等），取向從「生成」延伸到「人機共用同一條時間軸」。
 - **輸出從素材延伸到整款遊戲與雲端生成**：2026-11-25 歸藏 Game Skill 讓 agent 從零產出可玩的瀏覽器 3D 遊戲、同日 open-3d-skills 收 8 個 three.js 動畫 skill；11-26 gflow-cli 讓 agent 直接呼叫 Google Flow 出 Veo 3.1 影片與圖片（955 星、近 2 天星速偏高，疑似批次效應）。
 - **3D 與遊戲引擎已三大引擎齊備**：Godot（GodotMaker）、Unity（unity-mcp-server）、Unreal（Epic 官方 skills）；Blender 生態最擠，也最常見疑似刷星的重複發布。
+- **範圍再往兩端擴：2D 像素美術與執行期遊戲記憶體**：sprite-stacking 把像素視角圖轉可旋轉假 3D（12-15）；Universal-Dear-ImGui-Hook 讓 Claude 透過 MCP 在執行中的遊戲畫面查記憶體、操作 Unity／Unreal 物件（12-15）——後者跳出引擎編輯器層級，直接碰執行期狀態。
 - **採用證據仍薄**：全部節點皆為首次收錄、單一作者為主，未見採用回饋；看星數前先查帳號歷史與連結是否仍有效。
 - **你的選項：** 想讓 agent 碰創作軟體，先找該軟體官方或最多實作的那一款，再看它是 MCP 還是 skill 形態、會載入多少工具定義進 context。
 
@@ -58,6 +61,33 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### danielwh2/sprite-stacking：agent skill 把四張像素視角圖轉成可旋轉的假 3D sprite（2026-12-15）
+
+- **主線：** —
+- **核心模式：** Agent skill，把四張像素風格視角圖轉成可以旋轉展示的假 3D sprite（sprite stacking 技法），相容 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Pi；GitHub Search 2,443 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有技巧（three.js 動畫、Blender 建模等，[[topics/community-creative-tools#2026-12]]）一個「2D 像素美術轉可旋轉假 3D 素材」取向——既有做法多是 3D 建模或影片生成，本則鎖定像素遊戲美術這類較輕量的輸出格式；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（2,443★），無 forks／issues／近期 commit 佐證可查，未另行查證；sprite stacking 的具體演算法與輸出檔案格式未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/danielwh2/sprite-stacking)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### Sh0ckFR/Universal-Dear-ImGui-Hook：跨引擎 ImGui 疊加層，讓 Claude 透過 MCP 看遊戲畫面、查記憶體並操作 Unity／Unreal 物件（2026-12-15）
+
+- **主線：** —
+- **核心模式：** 通用 Dear ImGui 疊加層，支援 D3D9–12／Vulkan／OpenGL，跨 Windows／Linux；透過 MCP 讓 Claude 看遊戲畫面、查記憶體、操作 Unity／Unreal 物件，並附遊戲內聊天介面；GitHub Search 518 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有遊戲引擎技巧一個「跨引擎執行期記憶體疊加」取向——既有做法多在編輯器內操作，本則從執行中的畫面直接疊加；主線填 —。
+- **可信度註記：** GitHub Search 518★；forks／issues／近期 commit 未查；記憶體存取範圍是否受限、是否可能被用於作弊等風險未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Sh0ckFR/Universal-Dear-ImGui-Hook)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### Show HN: TabRetake——用 JSON 或跟 Codex／Claude Code 說一句話，自動重錄網頁 app 展示影片（2026-12-14）
+
+- **主線：** —
+- **核心模式：** 改幾行 JSON、或直接跟 Codex 或 Claude Code 說一句話，就能用 Playwright 加 ffmpeg 自動重錄一次網頁 app 的展示影片；純本機執行、開源免費，作者因自己維護的網頁 app 每次更新都要重錄展示素材、常耗一個下午而做此工具；Hacker News 46 分，今日 2 個來源同時報導。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片類代表技巧（Orkas-VideoStudio、cutaway 等，[[topics/community-creative-tools#2026-12]]）一個「針對既有 app 展示影片自動重錄」取向——既有做法多從零生成素材，本則處理既有展示影片的維護與重錄；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Hacker News 46 分、2 個來源同日報導；具體 Playwright 腳本格式與 ffmpeg 轉檔參數未見完整報導（細節未載）。
+- **來源：** Hacker News；[GitHub](https://github.com/gnawbit/tabretake)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### doorlessai/explainer-video：Claude Code skill 用純 Three.js／Canvas 程式碼還原 100 多個爆紅 YouTube 3D／動畫頻道視覺風格（2026-12-14）
 

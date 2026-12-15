@@ -7,11 +7,11 @@ domain: "🛠️ 工具/功能"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-12"
 status_main: "active"
-days_since_news: 2
+days_since_news: 3
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 19
 attribution_count: 54
 attribution_last: "2026-12-12"
@@ -33,12 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-12）
-> - **v2.1.346**：新增 macOS 設定 `sandbox.allowNewRepositories`，開啟後沙盒化指令可在專案裡 clone 或新建 git repository；`claude plugin uninstall` 新增一則警告提示。
+> **最新動態**（2026-12-15）
+> - **v2.1.347**：新增 `/eval-builder`（beta，限付費方案），可直接用過去的 PR 測試 `/code-review` 規則調整有沒有用；同版新增一則允許特定動作的提示（原文截斷）。
+> - **SDK**：anthropic-sdk-python v2.21.0 刪除回應新增 `skill_id`／`message_batch_id` 並棄用 `id`；vertex-sdk-v1.2.1 修復 Google 憑證載入失敗時的未處理 rejection。
 
 ---
 
@@ -50,7 +51,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 寫入邊界設定（2.1.314）、auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）
   - Fable 5.2 成為預設 Fable（2.1.321），以及預設關閉的實驗性 Code Mode（2.1.323）
 - **這一輪升 stable 也是無痛的**：2.1.327～332 沒有新增破壞性變更（上一輪由 2.1.311 跳到 2.1.323 才會一次吃下上面五項行為改變）；若你還停在 2.1.311 之前，升之前仍逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
-- **latest 現在多的是什麼**：2.1.333–346 的新功能；**v2.1.340 例外**——self-hosted runner session 改依 `managed-settings.json` 走自己雲端帳單，官方標為破壞性變更，用 self-hosted runner 的團隊升級前先清掉設定裡不想沿用的雲端供應商／登入設定。
+- **latest 現在多的是什麼**：2.1.333–347 的新功能；**v2.1.340 例外**——self-hosted runner session 改依 `managed-settings.json` 走自己雲端帳單，官方標為破壞性變更，用 self-hosted runner 的團隊升級前先清掉設定裡不想沿用的雲端供應商／登入設定。
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
   - 2.1.336 把 Enterprise Admin Console 管理的組織設定擴及組織端 hooks 與一個 status line。
@@ -59,6 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2.1.341 新增 `customHeadersHelper`（gateway 用指令為模型請求加自訂 HTTP header，供短期權杖使用）；修復 auto mode 下 session 啟動的一個問題，非破壞性變更。
   - 2.1.345 新增可在 `/workflows` 按 `p` 恢復失敗或已停止的工作流程（已完成的 agent 不重跑）；全螢幕模式新增 Shift-click 選取文字，非破壞性變更。
   - 2.1.346 新增 macOS 設定 `sandbox.allowNewRepositories`，開啟後沙盒化指令可在專案裡 clone 或新建 git repository；同版為 `claude plugin uninstall` 加了一則警告提示，非破壞性變更。
+  - 2.1.347 新增 `/eval-builder`（beta，限付費方案），可直接用過去的 PR 測試 `/code-review` 規則調整有沒有用；同版新增一則允許特定動作的提示（原文截斷），非破壞性變更。
 - **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）。
 - **本輪新進 stable 的**：Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
 - **升版會改到既有行為的**：破壞性變更與預設值改變見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
@@ -80,6 +82,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.347** | 2026-12-14 | 新增 `/eval-builder`（beta，限付費方案），可直接用過去的 PR 測試 `/code-review` 規則調整有沒有用；同版新增一則允許特定動作的提示（原文截斷）（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)）|
+| **anthropic-sdk-typescript vertex-sdk-v1.2.1** | 2026-12-14 | Bug fix：避免 Google 憑證載入失敗時產生未處理的 rejection，改以 `APIConnectionError` 回報至第一個請求（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1)）|
+| **anthropic-sdk-python v2.21.0** | 2026-12-14 | Features：⚠️ 刪除回應新增 `skill_id`／`message_batch_id` 並棄用 `id`；Project tag keys 新增 `allow_on_chats_and_sessions`（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0)）|
 | **v2.1.346** | 2026-12-11 | 新增 macOS 設定 `sandbox.allowNewRepositories`，沙盒化指令可 clone／新建 git repo；`claude plugin uninstall` 新增警告提示（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)）|
 | **v2.1.345** | 2026-12-10 | 新增可在 `/workflows` 按 `p` 恢復失敗或已停止的工作流程，已完成的 agent 不重跑；全螢幕模式新增 Shift-click 選取文字（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)）|
 | **anthropic-sdk-typescript sdk-v1.20.0** | 2026-12-10 | Features：使用量與費用報表新增依 claude.ai Project 篩選與分組；beta 版遙測目的地新增 `delivery_health.traces`；新增 Project 標籤篩選（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0)）|
@@ -268,6 +273,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-15 | **v2.1.347**：新增 `/eval-builder`（beta）；SDK 棄用 `id`、修 vertex rejection。旗標資料異常未列。互動更新 #36151／#22543／#50270。 |
 | 2026-12-10 | **v2.1.341**：新增 `customHeadersHelper`（gateway 自訂 header）；修復 auto mode session 啟動問題；SDK 同步升版。 |
 | 2026-12-03 | **v2.1.336**：Enterprise Admin Console 組織設定新增套用 hooks 與 status line，旗標增 12，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-03 | **v2.1.335**：新增 `claude mcp add --web`（終端機加 MCP 連接器，付費方案）；Tab 自動完成。旗標增3消1，見 [[topics/claude-code-experimental]]。 |

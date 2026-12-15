@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-12"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 37
 attribution_count: 50
 attribution_last: "2026-12-12"
@@ -31,11 +31,12 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 
-> **最新動態**（2026-12-12）
-> - **戰略合作**：Fortune 報導 Anthropic 共同創辦人 Daniela Amodei 一方面取得 Nvidia 100 億美元投資，一方面仍與 Jensen Huang 在晶片賣不賣中國一事上持續角力，僅標題可用
+> **最新動態**（2026-12-15）
+> - **戰略合作**：Anthropic 推出南韓、日本經銷商（reseller）計畫，並擴大與三星、LG 的合作，均僅標題可用
+> - **算力**：Bloomberg 報導 Anthropic 為資料中心相關債務提供罕見的利息成本補貼，延續 12-10 Nscale 融資卡關報導，首度出現具體應對機制，僅標題可用
 
 ---
 
@@ -128,6 +129,10 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **資本支出的量級（本頁計算，2026-08-29）：** Nscale 單筆 450 億美元（08-28）是多年期合約總額、年期未見，不能拿去跟一年的營收（年化 650 億）直接相比；同月另有 AMD、Nvidia 兩筆算力布局、13 億美元私募信貸（08-19）與 Bastrop County 洽租（08-25）。循環融資質疑見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **其餘合作（新的在上）** — 未列入上表者每筆一行：
+- **Anthropic（南韓、日本經銷商計畫）**（2026-12-15）：Kyodo News 旗下 Japan Wire 報導 Anthropic 在南韓與日本推出 Claude AI 經銷商（reseller）計畫，實際經銷夥伴與條款未見報導（Google News/Japan Wire by Kyodo News）
+- **Samsung、LG**（2026-12-15）：The Korea Herald 報導 Anthropic 透過與三星、LG 的合作擴大 Claude 觸及範圍，合作產品線與時程未見報導（Google News/The Korea Herald）
+- **Zocks**（2026-12-15）：The Paypers 報導 Zocks 服務正式上架 Anthropic 的 Claude Marketplace，功能範圍與上線時程未見報導（Google News/The Paypers）
+- **PROLIM**（2026-12-14）：The Des Moines Register 報導工程軟體顧問公司 PROLIM 取得 Anthropic Select 夥伴資格，延續 Simform、Tenth Revolution Group 等同系列認證，具體權益未見報導（Google News/The Des Moines Register）
 - **Rivian（Claude＋Starbucks 點餐整合進車載助理）**（2026-12-09）：Electric Vehicles 報導 Rivian 將把 Claude 與 Starbucks 點餐功能帶進自家車載 AI 助理，整合方式與上線時間未見報導（Google News/Electric Vehicles）
 - **Horizon3（NodeZero MCP Server）**（2026-12-09）：marketscreener.com 報導資安公司 Horizon3 的 NodeZero MCP Server 成為 Claude Marketplace「Anthropic 已驗證」官方連結器，驗證標準與功能範圍未見報導（Google News/marketscreener.com）
 - **Intuit（QuickBooks plugin）**（2026-12-08）：Intuit 與 Anthropic 擴大合作，將 QuickBooks 記帳功能以外掛形式整合進 Claude，Investing.com、Unite.AI 同日跟進，開放對象與上線時程未見報導（Google News/TradingView；Google News/Yahoo Finance）
@@ -316,6 +321,15 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-15
+- **[戰略合作] Japan Wire by Kyodo News：Anthropic 在南韓與日本推出 Claude AI 經銷商（reseller）計畫**：詳見「其餘合作」清單，實際夥伴與條款未見報導（Google News/Japan Wire by Kyodo News）
+- **[戰略合作] The Korea Herald：Anthropic 透過三星、LG 合作擴大 Claude 觸及範圍**：詳見「其餘合作」清單，合作產品線與時程未見報導（Google News/The Korea Herald）
+- **[戰略合作] The Paypers：Zocks 服務正式上架 Claude Marketplace**：詳見「其餘合作」清單，功能範圍未見報導（Google News/The Paypers）
+
+#### 2026-12-14
+- **[算力] Bloomberg：Anthropic 為資料中心相關債務提供罕見的利息成本補貼**：延續 12-10 Nscale 融資卡關報導，首度出現具體應對機制，補貼規模與涵蓋範圍未見報導，見 [[#算力與資金從哪來]] Nscale 列（Google News/Bloomberg.com）
+- **[戰略合作] The Des Moines Register：工程軟體顧問公司 PROLIM 取得 Anthropic Select 夥伴資格**：詳見「其餘合作」清單，官方稱展現企業規模 Claude 導入，具體權益未見報導（Google News/The Des Moines Register）
 
 #### 2026-12-12
 - **[戰略合作，僅標題可用] Fortune：Daniela Amodei 取得 Nvidia 100 億美元投資，同時仍與 Jensen Huang 在晶片賣不賣中國一事上角力**：投資性質與角力進展均未見細節，見下方「這些數字是誰說的」；出口管制面見 [[topics/anthropic-government-policy]]（Google News/Fortune）

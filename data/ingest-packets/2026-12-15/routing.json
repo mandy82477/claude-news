@@ -1,0 +1,624 @@
+{
+  "https://www.npmjs.com/package/@anthropic-ai/claude-code-linux-x64/v/2.1.347": {
+    "title": "Claude Code 2.1.347 build 新增 16 個功能候選旗標（自 2.1.346 起）",
+    "source": "Build Flags",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://support.claude.com/en/articles/12138966-release-notes": {
+    "title": "官方文件更新：Claude Help Center release notes",
+    "source": "Official Docs",
+    "categories": [
+      "功能",
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://code.claude.com/docs/en/desktop.md": {
+    "title": "官方文件更新：Claude Code 桌面版",
+    "source": "Official Docs",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://code.claude.com/docs/llms.txt": {
+    "title": "官方文件索引異動：Claude Code 文件索引（llms.txt）（移除 1 頁）",
+    "source": "Official Docs",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1": {
+    "title": "[anthropics/anthropic-sdk-typescript] vertex-sdk-v1.2.1",
+    "source": "GitHub / anthropics/anthropic-sdk-typescript",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0": {
+    "title": "[anthropics/anthropic-sdk-python] v2.21.0",
+    "source": "GitHub / anthropics/anthropic-sdk-python",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.347": {
+    "title": "[anthropics/claude-code] v2.1.347",
+    "source": "GitHub / anthropics/claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/KnowifyLab/Understand-Anything": {
+    "title": "KnowifyLab/Understand-Anything",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/danielwh2/sprite-stacking": {
+    "title": "danielwh2/sprite-stacking",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/agent-sh/agnix": {
+    "title": "agent-sh/agnix",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/Piebald-AI/claude-code-lsps": {
+    "title": "Piebald-AI/claude-code-lsps",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/Sh0ckFR/Universal-Dear-ImGui-Hook": {
+    "title": "Sh0ckFR/Universal-Dear-ImGui-Hook",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/36151": {
+    "title": "[FEATURE] Multi-account switching in Claude Mobile app without shared email",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/midasmatterhorn/artcraft-skills": {
+    "title": "midasmatterhorn/artcraft-skills",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/PedroBronwyn4251/anthropic-claude-3-7-applepay-vcc-guide": {
+    "title": "PedroBronwyn4251/anthropic-claude-3-7-applepay-vcc-guide",
+    "source": "GitHub Search",
+    "categories": [],
+    "reason": "行銷性質的付款方式教學，疑似規避官方計費政策或內容農場，非技術新聞事件",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/22543": {
+    "title": "Cowork feature creates 10GB VM bundle that severely degrades performance",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/50270": {
+    "title": "v2.1.113+ broken on Termux/Android: native binary requires glibc, no JS fallback",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.ycombinator.com/item?id=50891739": {
+    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/gnawbit/tabretake": {
+    "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://math.mit.edu/~drew/alpoge-anon-claude/": {
+    "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+    "source": "Hacker News",
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://www.bbc.com/news/articles/cr0qjxl5dkwdo": {
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "source": "Hacker News",
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/skillland-io/skill-validator": {
+    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant": {
+    "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+    "source": "Hacker News",
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://henrymichaelson1.substack.com/p/anthropic-update-a-short-note-about": {
+    "title": "A Short Note About Dario, His Horse, and the End of the World",
+    "source": "Hacker News",
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face": {
+    "title": "Anthropic CEO Dario Amodei says he talks to his horse when making big decisions",
+    "source": "Hacker News",
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://dev.to/alexr/flamerix-a-bun-preload-that-stops-claude-code-burning-tokens-on-status-lines-1j0d": {
+    "title": "Flamerix: a Bun preload that stops Claude Code burning tokens on status lines",
+    "source": "dev.to / #claudecode",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/Mischou01/penultimate": {
+    "title": "Show HN: Penultimate, a FOSS note-taking app",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/Getorquesta/orquesta-mesh": {
+    "title": "Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/maystudios/Transcribber": {
+    "title": "Show HN: Use the Claude/Codex dictation you pay for in every Windows app",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk": {
+    "title": "Show HN: ChatFerret – local full-text search for your claude.ai history",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://popcode.beny.io": {
+    "title": "Show HN: Quizzes on your own code while Claude Code works. BYOK",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/JulioLabs/walkthrough": {
+    "title": "Show HN: Walkthrough, a human in the loop UI review skill for Claude",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://exopack.dev": {
+    "title": "Show HN: Exopack – Make Claude Code Match the Figma Design",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUE9iWFNxOWNRMmduWEYyUU9kaklvRFYxNFVTUjQzclptbFZZZnAyc1ZvOFgycWdxeFBfSjJWX05LWkdoVzU3ZUVvcGJsSURnMGk5MkRJajZWVGNMXzJlOWFLOUNFT3gxTXY2T1BmRnlNcXBfemtDVFVFdUNMa2ZNYzRjWC1SVmZiY3pnUnY4VWxySzE5cnZV?oc=5": {
+    "title": "Zocks becomes available on Anthropic's Claude Marketplace - The Paypers",
+    "source": "Google News / The Paypers",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5": {
+    "title": "Anthropic Economic Index data release: December 2026 - Anthropic",
+    "source": "Google News / Anthropic",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5": {
+    "title": "Anthropic Economic Index report: Undercurrents - Anthropic",
+    "source": "Google News / Anthropic",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE0xQktRZnAxa0pObVZ6X05ubl9mX1RiaTlDaXVUcmZkaVFIcm1kNHM0Rko1RXhJTThnZkRkaWZ1U05PSGxibG1UOElOS0ZPWkRCTE4zTnVfb1NXVTVKWnBoaVB0U0sydjdkTHZzWFRoWHl5Uml2WlI1Nk13SmJQRk4wOTVKa2Z1XzMwME9LcHR0RXJsZjJMYUhQaXBKUjJ0ZU55Zg?oc=5": {
+    "title": "How to Prevent Prompt Injection in AI Agents That Read Email and Web Pages - Startup Fortune",
+    "source": "Topic Watch / ai-agent-safety",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4ZE5kNDZwOE9RQkIxWUJHLVZCTTg4Zkd0Q3lHaDRNcWFVM1E1Q2YzVmtjbTdvdkhMQnhVcE9mem5fc2FCMlZ0U3Q5aVg0RlJXSDNOeFpiTlJjSVFpSzFRRDhXSFNpTWJucEhfQ2oyUGhFQlJpTFE?oc=5": {
+    "title": "Anthropic's Claude Code Adds MCP Server Route to Metabase, Skipping Terminal Setup for Data Analysis - BigGo Finance",
+    "source": "Google News / BigGo Finance",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1dpU0xNU3ZJZ2taY0ZJN3VuVEVDLWpMY1ROMkxEZ0Myak9wV2Z6bHJnX1NIMWJnMVByTG9PZ0xaQXp3LTdUd1hKeC1ZY19Ha2lUei1HUWhfYm94dGJrTnVqLWVDRzFZOFZkb295MXN0WlExRlR4eEVQUnpveWZITml5SEpwV3NB?oc=5": {
+    "title": "Anthropic Finds Larger Claude Agent Teams Speed Up Research - Unite.AI",
+    "source": "Google News / Unite.AI",
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOFBaV1JsQ3RPbTR4SkpBMWpzbUZpdGI3NUVRbEZ1UUlvcWM1N3NnenpzaFdvYWFOVi1Ea1lCOXJ2WVUtX1psaHpQYTJqSEJTLUkyejc5VTF5OVhZUnBrTVc2RktLZFhfYTEwVkFLbmEwVng2NE5fNjVsdzZMc2VIUWJzdHBOUVBOeTNzRml3X0hYaTRRNVk4TWJYemhiUFpOeHFLNm9MVm0wQmhBRVJoZGlfekFIVEg1YnBZ?oc=5": {
+    "title": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years? - The Motley Fool",
+    "source": "Google News / The Motley Fool",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wR2JSZmlEVFZQSXZoVmFVS0g2R0UzWXFWamtNNFlVZ2E5aGFDSW1nVHc4Qk5ObEpkbFpZU1VieUYxRnV0ZDZNUFo3UEhzZDhfdy1EUnowSHlRQQ?oc=5": {
+    "title": "Anthropic launches reseller program for Claude AI in S. Korea, Japan - Japan Wire by Kyodo News",
+    "source": "Google News / Japan Wire by Kyodo News",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5": {
+    "title": "Evidence from scaling agents at Anthropic - Anthropic",
+    "source": "Google News / Anthropic",
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbGZaQUd3OHQ1ZGpIb0RxY05mUGFhLUhoOHB5ZjJ2STYzUWVET293d1BVTWJrT2N4T3JGVWRUYno5ajJLZG90Q3J4V0NFNjZlc0h1TnR5R2pfY1kwM3ptNzNWSEFkN1psaUlLS0toM1R3Vm0xT1VNYWhuWEpac3V2YWw2bHBYcUdJS0VNRHNjZHRzbjhNYlVyVA?oc=5": {
+    "title": "Anthropic Makes Claude Plugins API Generally Available For Enterprise - Dataconomy",
+    "source": "Google News / Dataconomy",
+    "categories": [
+      "商業",
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0tEVHRCUTFyeWVQV2ktT1dkZjV4RGlKNE9fdTJ2UlVGQTB4LTA1Z3c2MmZVaS1GN1pJTUJ3YXdNejY0YmFEV1dYTXRXTjBZR1hVUmRzNzZqcE93bGY2OU1ISzNtZHo5ZW13NDRtMzFxSTFsRG1Rc3BBVkk5elhKRkhVRmtpNTM5NkV0S0loalA0bjNlSFE?oc=5": {
+    "title": "Attackers Use a Critical Vite Flaw to Steal Claude Code and Codex Logins - DevOps.com",
+    "source": "Google News / DevOps.com",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ld0M3ZE82ZnZkU0UzMGtzY3Npbk9BekwxWW1NaElfZno0NUt5RUQxWXB4N1VzVUhuYTBHb0JRSWNpZ1NfQ0VlTk9fWUY4dkpBUU81SklZUQ?oc=5": {
+    "title": "Anthropic expands Claude’s reach through Samsung, LG partnerships - The Korea Herald",
+    "source": "Google News / The Korea Herald",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGp3WnpOVEU3dktKUWY4OVBjY1JPbXNsNjVJV1FXZWdaZnRyZkJMakFjbGxicHE1dzR6SUtLMDliX1RoWWJLUVZGQkpwdzRGdWNOTHdVQlRRRFV2V0Z2Y2Jwbm5BM3JYdUlaZXdNZ1ZsbXFmUHVhNTFBM3hxcVMwZi0zVlh3Y24xbjNYVmdiZVEwNjBaRjhERHBQMA?oc=5": {
+    "title": "How Anthropic (ANT) Is Using AI to Make the Internet More Secure - Yahoo Finance",
+    "source": "Google News / Yahoo Finance",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDB6d25uZUllYmdzNlVxelNBTHZ5MGFxY25mR3hqZDJTaDBjV21keUt6ZFlrdi1Dalcya1REWDRZT01vdGN0b2g5NzIwMmtLenphekY3QTF1N0tud0FhblpKRVhVWTJrbGhXSGVMdUc3YVhhbm5SU09CNDBNcU1XQ3R3UlpCYVRodUdVNkZObWc2NUFPU1ZyUGV6bTdodXYtMEpj?oc=5": {
+    "title": "Anthropic co-founder: AI in 2027 will 'feel like 10 times this year' - Sky News",
+    "source": "Google News / Sky News",
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiQkFVX3lxTE50ZF9fY1pYV0JLZDNxNE90Ry1kd1FuaV9ZSnRZbVdfeEhCZDZha1d1OUVlbzFUVGVVQTFNb1J2SDMtUQ?oc=5": {
+    "title": "Anthropic says Claude helped rewrite its Messages API in Rust. Passing tests wasn’t enough. - Digg",
+    "source": "Google News / Digg",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZmh6eXVRY0d1RjI2aG5VMjExX0k4WHNtclV2ckZVSWV5RzVwNVNGbnVGbnczSkczTWVTRHB3Q0luZldQUVVsRzVvQnlGRDB5cnU0cktBU3pOVG5wTEs2dGxHQkxvVU83dGVudDhmUlJ6UkJYamlzRC1wbTJ4SlNNM0diMmkzZDAxWDlTeldVbk9oRE1tNWhXaQ?oc=5": {
+    "title": "Vite Attacks Target Claude Code and Codex Credentials: What Developers Should Check - eSecurity Planet",
+    "source": "Google News / eSecurity Planet",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNekZFMHdMU1JjUlo4YlFSRnczYzBwXzR2bmhMdmVMR0tWSGI0T0tPNl9MQ0J3MUM2MHRNamFZeDhBLVRKWV9wdTlQX2xoMnpzZUpSVkhPTG9SRTM3MUxxenhQSDZDZ3A0TjNqalBTUDJuN3AyV1FreTFDV0pldi1CTDVZUnRlZmlQNUtDWVJTU0tzWkl1ak8zZkZqN0dQMVYtaFo5ZjBzR3dnYUtwcDBFMVpKYTlLMkt1TkYtNW15dUp2NlhNRmRBOUNsVUc2RzRKZzlLM2JEaWlYLUo3Sk9rajdn?oc=5": {
+    "title": "PROLIM Achieves Anthropic Select Status, Demonstrating Enterprise-Scale Claude Adoption - The Des Moines Register",
+    "source": "Google News / The Des Moines Register",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sVUJKYTd5dTc1YXJVSzNkSHBhZFZFUzhlbm02MnkxbXBNazVNTjhXODJIVmk5YjFfa1hGejY5TWFaNno1bnM3Zk1ELXdteV9oQ0FwcUZkcTF3TkZEUllrRHNvWXVZeHlHOVJmLUFKQl82ZlJVZ3FOQQ?oc=5": {
+    "title": "Anthropic makes its Plugins API generally available for Claude Enterprise - Crypto Briefing",
+    "source": "Google News / Crypto Briefing",
+    "categories": [
+      "商業",
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/": {
+    "title": "npm to end direct publishing with bypass-2FA tokens",
+    "source": "Blog / GitHub Copilot Changelog",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://openai.com/index/norad-tracks-santa-2026": {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "source": "Blog / OpenAI News",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdy1IV2dDcHpHNG11YWp0NHBPSG5OMDVEaFZhWm1fcFo0Y3JJQzZBLWJjMnozTFRGOTVuN3l5VHR2X1R1R2dNSExaeEFZS0U1Rk5oS25UQVY4MDc5bFRHSU5uaHoyWk5VVDA3Mm1KT1pxSGdKcEhhNjZnZFlHM3d2ME5FaWhZZFFXa2ZkdWE5QTEyWERQcE05YTVma2pzZEJCbUVzbFpxNW9sMXRISDlBbmwzb2k?oc=5": {
+    "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt - Bloomberg.com",
+    "source": "Google News / Bloomberg.com",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbTZiQ3lIYVczMVBNQl9PUGJhUFVoSS1kN0Zycmx6M0s5Y1g5bUthbzRiS0pXRjZNSUhXQlRKWldUd2ZGOGhHMzUzUHdqU0NMRHZNaGQ3M0NGR1loZmNNU0Y4VEk4dnZfMk1EaVBVVTlNSEpvckdoM3ZOU0ZleWZuUlNMNXFQek5HMERnazBSRTZEVTV1WThUWDNPZHJXckRObVJ2dGI1Zy1tSGwtYzl6dzUwRlp0TG12VEZZ?oc=5": {
+    "title": "Anthropic’s game-changing math results verified by independent mathematician - Scientific American",
+    "source": "Google News / Scientific American",
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTVoSHNoRWQ2VGpBcjJIRmlSVWZ6ellaMEIxNTFPbXQzZC1ZZmZINEZBd1JCTnotVHZndVlWdnNmNHNJY0hUNVBlNUVkV3RvNFZ1SXZMS0h1QmRiTjFoc3pJSHBodG55QjM3TlNJZkc1ZUVEeGhpbjZQTXR6dkh0ZXpzSjF0U2JSSlp0RjAyV2wwZFJJT05ySnN4dURqZWFueFFkVDgwT3FYOVp2TDBpWU5kSVdRbXN3YkE?oc=5": {
+    "title": "I kept hitting my Claude Code limit, so I gave the boring half of the work to a local model - XDA",
+    "source": "Google News / XDA",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/": {
+    "title": "Package firewall now supports Python packages",
+    "source": "Blog / GitHub Copilot Changelog",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://openai.com/index/meet-skydive": {
+    "title": "Meet Skydive",
+    "source": "Blog / OpenAI News",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRcXlKbl9RYTFDUExkX2JVOXRINk9ZWUxPSENtOVZFRkRnTzZjSm5aa2JRVURYM1RqZkJYYzlTWWplUGlvTjBHdUU5TDBTd0NVUUM4QkhwY2lqc3phczBuT185QXdwQS1ldTZLbngyelVCc0NBMFNlUWszRnc?oc=5": {
+    "title": "Claude can now make custom iPhone Home Screen widgets - 9to5Mac",
+    "source": "Google News / 9to5Mac",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQLUtGZWtmWndXSlhHczh2LWVIc1l2M29YdjJSdDkxR2xKVmZCXy1ORndnci1qS2xHZ280N0JNOFBYSlNRRnBUSHZxNmNFcEt3eXo3WHFKSHFqWUxOT29JWjRsM0JNQl9iclZkRU5jMGVuaHpNZ3FFOHlVaUhUTHZzWTlZUGxlZnQ0VWZvdmRQUXk0NUpoVDVZZ3FERVNDLUVlZ3hFM2hZSDViZmJ5dlBiT1dBNW56dFVheTNTRnpGckNiQXRHZWIwZ05JTmVCMy1BaktjMlZ4bnV3Y0dCc3gwS2R1MVJvaHNHYk44YlBMZUdabGJpY2c?oc=5": {
+    "title": "Some Publishers to Give Their Share of Anthropic Settlement to Authors - Publishers Weekly",
+    "source": "Google News / Publishers Weekly",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWdMc1d1aEpLVThfNjJsZ0hxNVkxcDFOblBIc3cwSnNMSnNBWjNqNVNXS0dQS2Jxc0hDUUdoTUVSaUF6S19JVFd6Z0trR2hHUnEwTHptbV8wdFNFQWVfXzFPc25WUFFmR1NZLVctS0ZIOEI3V2lPcFJYQ3pkTDN5QUNRMElabEpOZ2xkLUJiZElDQTVIR2RYaXR5akJYZw?oc=5": {
+    "title": "SneakPeek: Claude Code Desktop preview flaw, CVSS 8.7 - OrcaRouter",
+    "source": "Google News / OrcaRouter",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmQta1RkeEJpREY2Tk9QcW1PTDJnNnZ5ZVRRYnlmemhtdTBPeXNTZE56bzYxMzNsc0lYLWMwc1JNQUFHZnpJVmtCTTZwVVlLMTBadHh6Zy1oZ2JTU051SEhTRDFBRnJWakF3VGlMQzV0N2lZNERsWmNVakVzNFVlX1NKUXVzajlaa1l6SVB6NEhKWWgyTVdVRmFGVmVtVE9FTHc?oc=5": {
+    "title": "An $88,000 Invoice Hid a Prompt Injection for Email Agents - OrcaRouter",
+    "source": "Topic Watch / ai-agent-safety",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjZxREtfd0tXanFFbmk4aVdDLUZkZnc5bGVmbVI2YnRobk84X255b3lRaTdjS3dCZDlxSDd1Mmd6cFhNbFZVamFZUWhWUzB3NTl3OTV1cmdwT013SG1wM3RRdHlsbjJjWl9UVHZLQVFJUWhFZFB2UmpELTU4bzlPVjBrUDJMNHZIM2ZOTEdtNlBaZw?oc=5": {
+    "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code - KDnuggets",
+    "source": "Google News / KDnuggets",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2FIQnhHeGV5RlZVNHhLYm44TzFWQUdSd0d3bWxlZFcyTWVRVlJGb3lQT21rQURJTXBVTWY3NXUydms5b3k1YWpLUGxYV1VBaWlfYW5Mc1hIaElmNDFfbFZ0ODI5eUdLYmZXcjJkYVc5MFhiN0JEd3drS0RiNG9zR055MVVOc1g0NFB2SzBQcWFvTzNJcW5iRENlRjBRZl85OGt1c3BvckZZcW5Dc0QySTA0eVplOTJUTmV3T2xIWHJoMk0?oc=5": {
+    "title": "I give Claude Code, Codex, and Google Antigravity paragraphs of instructions by saying just a few words - XDA",
+    "source": "Google News / XDA",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkdabHhzdnVnZ2FZa3M2VTV1R2lXX1hRWnQ2MTljMmVBZnF5Z2ZONGI4OThXQ01xOGlxdTlqamxBWU5Ra2hwLXpPY0wzR1dkNHdPZzdFUXF5NDRCRENwbkRvUTlpdmNxaGlKbm5PaVA1WWVLUXlTNTB2T0xNSlJGa0ttVmFIakdMX3QxMUQtZGZaTUdTSVZDZ3JZUEFKY2RJeUhKMno1eU1jWTVLVTg4TGU4SzJQR1RuZnhxY3lBWXRFb1Z1UjBCeUVn?oc=5": {
+    "title": "Anthropic stock rises ahead of lockup release as OpenAI closes the gap - Yahoo Finance",
+    "source": "Google News / Yahoo Finance",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX3dCQXVFZjd4SGltN1BVeG1FaVhvZlpmX2g4dm5PZEtYVkFScTNTajY0enNtQmtVZWxaTUJMZXZlaDhRdm5CczZtWHlXdGxVREduQUhoMHk4RV9mQk15NWd1LUk2aXpZRldvMmwwZURNNjFLaEhZYnBCMjhfOW9BOTc5LUlXWTlVX2JLTF9aZUtCdFF2UDduZnlB?oc=5": {
+    "title": "Legal AI Insider: Anthropic courts the vibe-coding lawyers - Business Insider",
+    "source": "Google News / Business Insider",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0JjZEZ5T0psTUU1SGRNREVmYjJYaVEwZ05SRDRkamEycTB5UFR5X3QwbzFBdzFyMjJWUDNIUFp6THMyVi1fYmFDRGEtMHFDQXdCMmdGX1czeU5VVkhZYVFjbjFRdUQxbWJpX2JPeVgyWk5qZEF2U1VmbWlWQWNnck1DWTJ2d2NhR1BJbVRSb2JYbkZWc1dXd2JJX0RUQkEzYlJkQU1scmY?oc=5": {
+    "title": "Anthropic Builds on MCP With Standard Governing Agent Access to Enterprise Data - Cloud Wars",
+    "source": "Google News / Cloud Wars",
+    "categories": [
+      "功能",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFYbWt6czlDNnFjSDRzN0ZBRmR3V0d0RWpJRWxKY2Y2NExPOGxPU3k2R2NlNFJoTDdMZkt2Z2RWaElJdTI0QWlFQ1dXWG8tNHJkT0pCUUNwc3FlOFpIYkEyVnlLN3Z6ckZNQ1UzZ0JUTDBnVkQyZFRMS2huaHRmTXVrWl8zbkhFUzBtUmdzVXhsLThsOVpWV3ZmUFc4c2VVbW1zd0RhWXBmempOd2NwOVRTSWlfUQ?oc=5": {
+    "title": "What is Anthropic’s Model 7? Alignment Risks and AI Safety - AI Magazine",
+    "source": "Google News / AI Magazine",
+    "categories": [],
+    "reason": "推測性／SEO 內容，臆測不存在的「Model 7」，無官方依據，非新聞事件",
+    "note": "",
+    "summary_override": "AI Magazine 以「Anthropic 的 Model 7 是什麼？」為題討論對齊風險與 AI 安全，但 Anthropic 官方從未發布或提及名為 Model 7 的產品，內容屬推測性報導，僅標題層級。"
+  },
+  "https://openai.com/index/preserving-human-understanding": {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "source": "Blog / OpenAI News",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  }
+}

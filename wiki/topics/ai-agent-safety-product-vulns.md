@@ -6,18 +6,18 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-14"
 last_news_update: "2026-12-14"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 30
 attribution_count: 88
 attribution_last: "2026-12-14"
 top_source: "google-news"
 pending_count: 31
-pending_overdue: 8
-pending_next_review: "2026-12-15"
+pending_overdue: 10
+pending_next_review: "2026-12-18"
 pending_signalled: 3
 staleness_exempt: null
 signal: "健康"
@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-14
-**最後新聞更新：** 2026-12-14
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **CSO Online／The Hacker News：攻擊者利用 Vite 漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門**（2026-12-14）
-> 僅標題可用，攻擊鏈細節、CVE 編號與修補狀態均未見報導；用這些工具存過登入憑證的人，現在就該檢查有沒有中標。
+> **Vite 漏洞竊取 Claude Code、Codex 登入憑證，12-15 追加兩家來源**（2026-12-15）
+> DevOps.com、eSecurity Planet 跟進 CSO Online／The Hacker News 的 Vite 建置工具漏洞報導，仍僅標題可用，攻擊鏈與修補狀態未見報導；用這些工具存過登入憑證的人，現在就該檢查有沒有中標。
 ---
 
 ## 摘要
@@ -94,14 +94,14 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 ### 2026-12
 
-#### CSO Online／The Hacker News：攻擊者利用 Vite 建置工具漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門（2026-12-14 新增）
+#### CSO Online／The Hacker News／eSecurity Planet／DevOps.com：攻擊者利用 Vite 建置工具漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門（2026-12-14 新增，12-15 追加兩家來源）
 
-- **揭露來源**：Google News／CSO Online（12-14 11:57 UTC）；Google News／The Hacker News（12-14 07:57 UTC），互動皆 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：兩篇報導稱攻擊者正利用前端建置工具 Vite 的一個漏洞竊取 Claude Code、Codex 與 Antigravity 的登入憑證；The Hacker News 另稱同一漏洞被用來植入後門，鎖定 Claude Code 與 Codex；具體攻擊鏈、CVE 編號與是否已修補均未見報導
+- **揭露來源**：Google News／CSO Online、The Hacker News（12-14）；eSecurity Planet（12-14 23:06 UTC）、DevOps.com（12-15 06:23 UTC，12-15 補抓）四家皆互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：CSO Online、The Hacker News 稱 Vite 漏洞遭用於竊取 Claude Code、Codex、Antigravity 憑證並植入後門；eSecurity Planet、DevOps.com 12-15 跟進同事件；攻擊鏈、CVE 與修補狀態均未見報導
 - **性質判斷**：若屬實，屬供應鏈／建置工具漏洞導致憑證外洩系列，與既有 12-01～12-03 偽造外掛竊取 Windows 密碼事件手法不同（本次是開發環境建置工具漏洞，非偽造外掛），已併入上方「Claude Code 供應鏈攻擊：跨月對照」表新增一列
 - **你能先做什麼**：用過 Vite 建置且曾用 Claude Code、Codex 或 Antigravity 登入過的人，現在檢查有無中標跡象，必要時更換憑證
-- **可信度評估**：兩個獨立媒體同日報導同一事件的不同面向（憑證竊取／後門植入），但均僅標題層級，攻擊鏈細節、受影響版本與修補狀態均未見報導，訊號強度中等
-- ❓ **待查證**（標 2026-12-14｜查 Vite、Antigravity｜複 2026-12-28）｜**攻擊鏈細節與修補狀態**：僅標題可用，Vite 漏洞的 CVE 編號、具體攻擊手法、受影響版本與是否已修補均未見報導
+- **可信度評估**：四個獨立媒體兩日內先後報導同一事件的不同面向（憑證竊取／後門植入／開發者應對），但均僅標題層級，攻擊鏈細節、受影響版本與修補狀態均未見報導，訊號強度中等
+- ❓ **待查證**（標 2026-12-14｜查 Vite、Antigravity｜複 2026-12-28｜訊 2026-12-15）｜**攻擊鏈細節與修補狀態**：12-15 DevOps.com、eSecurity Planet 追加報導仍僅標題可用，Vite 漏洞的 CVE 編號、具體攻擊手法、受影響版本與是否已修補均未見報導
 
 #### Dark Reading：Linux 漏洞可讓人從 Claude Cowork 沙箱中逃逸（2026-12-09 新增）
 
@@ -855,6 +855,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-15
+- **[📋 升級，僅標題，追加 2 來源] DevOps.com／eSecurity Planet：跟進 Vite 漏洞竊取 Claude Code、Codex 登入憑證報導**：攻擊鏈細節與修補狀態仍未載，詳見「## 技術彙整」
 
 #### 2026-12-14
 - **[📋 新增，僅標題，2 來源] CSO Online／The Hacker News：攻擊者利用 Vite 漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門**：攻擊鏈細節與修補狀態均未載，詳見「## 技術彙整」

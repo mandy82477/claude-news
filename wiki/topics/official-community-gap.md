@@ -7,11 +7,11 @@ last_updated: "2026-12-12"
 last_news_update: "2026-11-29"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 15
+days_since_news: 16
 parent: null
 children: "['topics/official-community-gap-archive']"
 page_role: "hub"
-days_since_news_subtree: 15
+days_since_news_subtree: 16
 inbound_links: 44
 attribution_count: 20
 attribution_last: "2026-11-14"
@@ -30,11 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **開始日期：** 2026-05-17
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 
-> **官方補了沒更新**（2026-11-29）
-> - **Agent 間直接通訊協定缺口再添佐證**：社群工具 Fleetlayer 顯示「跨機器已涵蓋」的前提其實是同一帳號——開多個 Claude 訂閱帳號時官方原語仍互相看不到；官方對應維持 🧪 部分產品化。
+> **官方補了沒更新**（2026-12-15）
+> - **它說做完了，但品質夠不夠**：v2.1.347 新增 `/eval-builder`（beta），可測試 REVIEW.md 調整後 `/code-review` 準確度；仍是自評，非多模型對抗審查的公開對照數據。
 
 ## 摘要
 
@@ -122,6 +122,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 它們解的不是 auto memory 解的那一題，所以 auto memory 上線後數量沒有下降。
 - ⟨G-06⟩ 它說做完了，但品質夠不夠：官方的 Outcomes 規格驗證現在標 Beta，跟 Managed Agents 共用同一個 beta header；`/goal` 文件沒有預覽或 beta 標示，但它的 check-ins 要 v2.1.234 以上。`/code-review` 自 v2.1.218 起改在背景以子代理執行。
   - 這幾個答的是「任務條件成不成立」，不是「這段程式碼寫得好不好」。社群的 adamsreview、Mira、Read-Only Reviewer Agent 補的是後者，但「多模型對抗審查抓到更多真 bug」的說法雙方都沒有公開對照數據。
+  - **12-15 補**：v2.1.347 新增 `/eval-builder`（beta，限付費方案），可用過去 PR 測試 REVIEW.md 調整後 `/code-review` 準確度有沒有提升；仍是自評，非多模型對抗審查的公開對照數據。
 - ⟨G-07⟩ 額度快用完、錢花到哪看不看得到：官方 `/usage` 現在會拆到 skills、子代理、外掛與個別 MCP server 各佔幾成，標出佔比 ≥10% 的行為旗標，也給每個 loop 的 token 數；狀態列可讀 `rate_limits.five_hour.used_percentage` 與 `seven_day` 自己做顯示。
   - VS Code 另有額度警示橫幅，門檻 70%；企業端有 Spend Controls（2026-07-04 宣布，控管粒度未公開，見 [[topics/enterprise-cost-management]]）。
   - 官方自己註明：這些數字是從這台機器的本機 session 紀錄算出來的近似值，不含你其他裝置或 claude.ai 的用量。

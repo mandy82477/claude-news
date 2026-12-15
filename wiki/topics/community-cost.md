@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-12"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 10
 attribution_count: 26
 attribution_last: "2026-12-12"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 
-> **Agent 預算控制添撞限換供應商工具：hoprig**（2026-12-12）
-> allswebtech/hoprig 幫 Claude Code／OpenCode 設定運算環境、統一儀表板，撞到用量上限時自動換到另一家供應商接續執行，503 星。
+> **no-agent-summary.js 後續：Flamerix 量到狀態列重傳吃掉 16.4% 花費**（2026-12-15）
+> 同一作者以「Flamerix」為名在 dev.to 發表完整版，量到自己 session 裡該計時器佔 16.4% 花費、19.7% API 請求（96% 落在 Opus），其他人測出約 8–26%。
 
 ---
 
@@ -276,6 +276,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心模式：** 社群發現 [[entities/claude-code]] 每約 30 秒把每個背景 agent 的完整逐字稿重送給模型，只為更新 agents 面板狀態列；作者發布 `no-agent-summary.js`（Bun `--preload`）可停用此計時器、不改本體二進位檔；2.1.257–2.1.312（Linux）實測，macOS 據稱可行。
 - **與既有模式的關係：** Token / 成本優化——既有做法多在「送得少」（穴居人）或「送得晚」（MCP Code Execution），本則揭露的是官方 agents 面板本身的隱藏重傳成本；同時跑的背景 agent 數越多，影響越大，主線填並行規模。
 - **可信度註記：** 單一作者分析＋腳本，於 2.1.257–2.1.312（Linux）實測，macOS 可行性為他人回報、未附對照數字，無第三方獨立覆核；HN 累積 527 分，為今日討論度最高條目。
+- **後續（2026-12-15）**：同一作者以「Flamerix」為名發表完整版（[dev.to](https://dev.to/alexr/flamerix-a-bun-preload-that-stops-claude-code-burning-tokens-on-status-lines-1j0d)），量到自己 session 裡該計時器吃掉 16.4% 花費與 19.7% API 請求數（96% 落在 Opus，作者自估、非帳單數字），其他人測出的範圍約 8–26%；工具本身約 70 行 Bun preload，官方更新可能讓它失效，升級後須重新確認；dev.to 7 讚。
 - **來源：** Hacker News；[Gist](https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者腳本，無第三方覆核）
 

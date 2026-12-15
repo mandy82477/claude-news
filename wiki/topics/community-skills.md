@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-12-13"
 last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 20
 attribution_count: 46
 attribution_last: "2026-12-13"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-13
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 
-> **大型 skills 索引加入本頁存量盤點**（2026-12-13）
-> VoltAgent/claude-code-skills 策展逾 1,000 個官方與社群 agent skills，今日以存量盤點首次收錄，38,056 星暫無第三方驗證。
+> **兩款同日出現的 agent 設定檔 linter：agnix 與 skill-validator**（2026-12-15）
+> agnix 驗證 CLAUDE.md／AGENTS.md／SKILL.md／hooks／MCP 並附自動修復；skill-validator 專注 SKILL.md、61 條規則皆附官方文件出處，掃 4,000+ 熱門 skill 發現 100+ 個會把下載內容直接 pipe 進 shell。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
@@ -54,8 +54,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **描述字數有預算**：單一 skill 的 description 加 when_to_use 上限 1,536 字元，整份清單的預算約為 context 的 1%；skill 裝多了，舊的會被悄悄擠出清單、不報錯。出處：〈Claude Code Skills 清單字元預算機制：description 超額會讓既有 skill 悄悄失效〉（2026-07-28，見下方 2026-07）。
 - **公開 skill 多數觸發寫法不可靠**：一份對 216 個公開 skill 的靜態檢查，判 69% 的觸發條件寫法不可靠。出處：〈Show HN：Linting 216 個公開 Claude Code skills——69% 觸發條件寫法不可靠〉（2026-09-17，單一作者工具，見 [[topics/community-guardrails#2026-09]]）。
 - **品質量得出來，但只有個案**：用 linter 掃一個高星 repo 的 24 個 skill 得 84/100，歸納出邊界不明、指令模糊等共通問題。出處：〈Skill Linter 對 52k-Star Repo 的 84/100 診斷案例：Skill 品質共通模式〉（2026-07-12，見下方 2026-07）。
+- **部分公開 skill 會把下載內容直接 pipe 進 shell 執行**：對 4,000 多個熱門 skill 跑 61 條規則掃描，發現逾 1,000 個沒寫「何時該用」、100 多個會把下載內容直接 pipe 進 shell。出處：〈agent-sh/agnix 與 skillland-io/skill-validator〉（2026-12-15，見下方 2026-12）。
 
-證據強度：三條地雷各只有一位作者的第一手拆解或工具，沒有第二方重現；慣例兩條也都是單一作者的說明或「沒人反對」，不是量測。
+證據強度：四條地雷各只有一位作者的第一手拆解或工具，沒有第二方重現；慣例兩條也都是單一作者的說明或「沒人反對」，不是量測。
 
 ---
 
@@ -100,6 +101,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### agent-sh/agnix 與 skillland-io/skill-validator：兩款同日出現的 agent 設定檔 linter，各自驗證 SKILL.md／CLAUDE.md／hooks／MCP（2026-12-15）
+
+- **主線：** —
+- **核心模式：** agnix 是 CLAUDE.md／AGENTS.md／SKILL.md／hooks／MCP 的 linter 與 LSP，附自動修復，521 星；同日 skill-validator 是 61 條附官方出處的 MIT SKILL.md linter，掃 4,000+ skill 發現 100+ 個把下載內容 pipe 進 shell，HN 30 分、2 來源。
+- **與既有模式的關係：** 補上「可靠性測試」既有單次靜態檢查（216 個 skill 觸發條件掃描、NVIDIA SkillEvaluator）之外的「常駐 linter／LSP」取向——這兩款可重複執行、附自動修復或逐條官方出處；主線填 —。
+- **可信度註記：** agnix 僅有 GitHub Search 星數（521★），無 forks／issues／近期 commit 佐證可查，未另行查證；skill-validator 為 Hacker News 30 分、2 個來源同日報導，作者自述掃描 4,000+ skill 的結果未附第三方覆核的抽樣方法或原始清單（細節未載）。
+- **來源：** GitHub Search（agnix）；[agnix GitHub](https://github.com/agent-sh/agnix)；Hacker News（skill-validator）；[skill-validator GitHub](https://github.com/skillland-io/skill-validator)
+- **成熟度：** ⏳ 新興（本庫首次收錄兩款工具，皆單一作者／團隊發布，尚無第三方採用或覆核數據）
 
 #### VoltAgent/claude-code-skills：策展逾 1,000 個官方與社群 agent skills 合輯，本庫存量盤點今日首次收錄（2025-10-28 出生、38,056 星）（2026-12-13）
 

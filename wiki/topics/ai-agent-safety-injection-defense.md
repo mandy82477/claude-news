@@ -6,18 +6,18 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-14"
 last_news_update: "2026-12-14"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 8
 attribution_count: 1
 attribution_last: "2026-12-14"
 top_source: "topic-watch"
 pending_count: 3
-pending_overdue: 0
-pending_next_review: "2026-12-15"
+pending_overdue: 1
+pending_next_review: "2026-12-19"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-14
-**最後新聞更新：** 2026-12-14
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
 
-> **最新動態**（2026-12-14）
-> Howl.Link 報導談 harness engineering 如何因應 AI agent 的提示注入與權限風險，僅標題可用。防法教學文沒有一篇附第三方量測；有第三方數字的是資安公司 HiddenLayer 測 Jev，結果是擋不住。要選防法先看下方「防法與有沒有人量過」。
+> **最新動態**（2026-12-15）
+> Startup Fortune 報導談如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊，僅標題可用。防法教學文沒有一篇附第三方量測；有第三方數字的是資安公司 HiddenLayer 測 Jev，結果是擋不住。要選防法先看下方「防法與有沒有人量過」。
 
 ---
 
@@ -55,7 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **縮小輸出格式擋不住**：只輸出預定選項的決策模型 Jev，資安公司 HiddenLayer 測 27 次有 25 次被翻轉決策（2026-10-15）。
 - **用另一個模型把關，把關的也會被騙**：LM Studio Bionic 的審查模型可被注入騙過（2026-08-31，僅標題可用）。
 - **各家的防禦數字不能互比**：Anthropic、OpenAI、Google、Meta 的評測指標沒有任兩家相同（2026-09-20 查證）。
-- **教學文很多、量測幾乎沒有**：08-26 至 12-09 的防法文章多半只拿得到標題，沒有一篇附第三方量測。
+- **教學文很多、量測幾乎沒有**：08-26 至 12-15 的防法文章多半只拿得到標題，沒有一篇附第三方量測。
 - **你的選項**：給 agent 獨立身分與限時的最小權限、放進沙箱、先擋寫入動作，並把安全控制放在模型之外（Microsoft，2026-10-19）。
 
 ## 誰中招、廠商怎麼說
@@ -96,6 +96,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上。2026-12-12 以前的條目寫在 [[topics/ai-agent-safety-prompt-injection]]，條目內說的「本頁結論」「訊號表」「既有攻擊面」都指那一頁。
 
 ### 2026-12
+
+#### Startup Fortune（Topic Watch）：如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊（2026-12-15 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Startup Fortune（12-15 10:06 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：教學文章談如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊；具體做法與是否含量測數字均未見報導
+- **性質判斷**：屬產業論述層級的防範教育內容，非具體新事件；與既有 12-14 Howl.Link「harness engineering」同屬教讀者怎麼防的論述脈絡，不入「防法與有沒有人量過」表（無量測數字）
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體內容未見報導，訊號強度低
 
 #### Howl.Link（Topic Watch）：「Harness Engineering」如何因應 AI agent 的提示注入與權限風險（2026-12-14 新增，定向補抓，非 Claude 專屬）
 
@@ -449,6 +456,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-15
+- **[📋 新增，定向補抓，跨類別] Startup Fortune：如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊**：論述層級，僅標題可用，詳見「## 技術彙整」
 
 #### 2026-12-14
 - **[📋 新增，定向補抓，跨類別] Howl.Link：「Harness Engineering」如何因應 AI agent 的提示注入與權限風險**：論述層級，僅標題可用，含影片，詳見「## 技術彙整」

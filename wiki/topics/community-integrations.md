@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-12-14"
 last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/community-tech-patterns"
 children: "['topics/community-creative-tools']"
 page_role: "hub+child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 2
 attribution_count: 42
 attribution_last: "2026-12-12"
@@ -31,21 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-14
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 
-> **子頁更新**（2026-12-14）：[[topics/community-creative-tools]] 新增 doorlessai/explainer-video（Claude Code skill，用純 Three.js／Canvas 程式碼還原 100 多個爆紅 YouTube 動畫頻道視覺風格），詳見該頁。
-> **子頁更新**（2026-12-13）：[[topics/community-creative-tools]] 新增 Nyxera0x/blueprint（Claude Code skill，把手繪草圖、平面圖或參考圖轉成 Blender 裡逐部件生成的 3D 房屋），詳見該頁。
-> **Plugin / MCP 整合新增 Workspace MCP 部署筆記**（2026-12-12）
-> - dev.to 作者整理 Workspace MCP 正式發布（GA）後的部署細節：client 須標記為 AI agent，OAuth 主導流程，含每台機器一組密鑰、每人九次同意。
-> **子頁更新**（2026-12-11）：[[topics/community-creative-tools]] 新增 xikhar/papercraft（手工拼貼紙藝風格 agent skill，近 4 天漲 776 星），詳見該頁。
-> **子頁更新**（2026-12-07）：[[topics/community-creative-tools]] 新增 danjdewhurst/story-skills（故事寫作 Agent Skills，打包成 Codex 與 Claude Code plugin），詳見該頁。
-> **子頁更新**（2026-12-04）：[[topics/community-creative-tools]] 新增 Orkas-VideoStudio（讓 Claude Code／Codex／Cursor 直接剪輯素材、配音、輸出成品 MP4，Claude Motion 開源替代品），詳見該頁。
-> **子頁更新**（2026-11-29）：[[topics/community-creative-tools]] 新增 cutaway（照片轉 3D 爆炸視圖配樂影片）與 take-one（一句話生成上線影片，附審片室重拍），詳見該頁。
-> **子頁更新**（2026-11-26）：[[topics/community-creative-tools]] 新增 gflow-cli（MCP server／CLI 接 Google Flow 出 Veo 3.1 影片與 Nano Banana 圖片），詳見該頁。
-> **子頁更新**（2026-11-25）：[[topics/community-creative-tools]] 新增兩款 3D／遊戲向 agent skill（可玩瀏覽器動作遊戲、8 個 three.js 動畫技能），詳見該頁。
-> **Plugin / MCP 整合新增手機操控 MCP 伺服器**（2026-11-21）
-> - **phonedriver**：MCP 伺服器＋CLI 讓 agent 讀手機畫面文字並操控 Android／iPhone。
+> **Plugin / MCP 整合新增 LSP 伺服器市集：claude-code-lsps**（2026-12-15）
+> Piebald-AI/claude-code-lsps 把多款 LSP（language server）伺服器彙整成 Claude Code 外掛市集，補上特定語言的語意分析能力，518 星；子頁 [[topics/community-creative-tools]] 同日新增三款代表技巧，詳見該頁。
 
 ---
 
@@ -69,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### Piebald-AI/claude-code-lsps：Claude Code 外掛市集收錄多款 LSP（language server）伺服器（2026-12-15）
+
+- **主線：** —
+- **核心模式：** 一個 Claude Code Plugin Marketplace，彙整多款 LSP（language server）伺服器供使用者挑選安裝，補上特定語言的語意分析能力；GitHub Search 518 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」（既有做法多是一個 plugin 對一個外部服務，hridaya423/phonedriver 等，[[topics/community-integrations#2026-11]]）一個「LSP 伺服器集中市集」取向——本則把多款語言伺服器彙整成單一可挑選安裝的市集，而非單點整合；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 518★；forks／issues／近期 commit 未查；市集收錄的 LSP 語言清單與安裝後的語意分析品質未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Piebald-AI/claude-code-lsps)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者市集，尚無第三方採用或複現數據）
 
 #### dev.to：Workspace MCP 正式發布（GA）後的部署細節——每個 client 須標記為 AI agent，OAuth 主導整個流程（2026-12-11）
 

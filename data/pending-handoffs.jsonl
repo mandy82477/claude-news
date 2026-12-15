@@ -490,3 +490,7 @@
 {"id": "H-6682cf", "closed": "2026-12-12", "status": "done", "by": "功能", "result": "桌面版三平台檢查更新流程已於 2026-12-11 收進 entities/claude-code-features.md「桌面版文件時序」與「下載與安裝」兩處，核對內容與轉知描述一致，視為已處理，不再重複寫入"}
 {"id": "H-46b0f4", "opened": "2026-12-14", "from": "社群", "to": "功能", "page": "topics/anthropic-product-matrix", "note": "今日 ingest（社群）新增 3 個 community-tech-patterns 樹節點（doorlessai/explainer-video→創意工具Agent整合；cristicretu/diri→Agent活動可視化；ghorbelhamdi/buddy-android→行動裝置遠端控制），請評估是否需補進產品化矩陣", "status": "open"}
 {"id": "H-d2848e", "opened": "2026-12-14", "from": "安全政策", "to": "功能", "page": "entities/claude-code-known-issues", "note": "Vite 建置工具漏洞遭利用竊取 Claude Code/Codex/Antigravity 登入憑證並植入後門（2026-12-14 CSO Online／The Hacker News 報導，已收錄 topics/ai-agent-safety-product-vulns），請留意官方後續修補版本與回應，同步補進「🛡️ 安全與隱私」", "status": "open"}
+{"id": "H-d80fd2", "opened": "2026-12-15", "from": "社群", "to": "功能", "page": "entities/claude-code-known-issues", "note": "Claude Code 背景 agent 面板狀態列更新機制（每 30 秒重傳完整逐字稿）出現負向對照（來源：dev.to／Flamerix，2026-12-15；證據等級：作者自估 16.4% 花費／19.7% API 請求，非帳單數字，無第三方獨立覆核），請評估是否列入已知問題", "status": "open"}
+{"id": "H-2166d7", "closed": "2026-12-15", "status": "void", "by": "主編", "result": "今日條目無 The Register 合約修改事件的功能面細節後續"}
+{"id": "H-46b0f4", "closed": "2026-12-15", "status": "void", "by": "主編", "result": "community-tech-patterns 三個新節點皆為第三方社群工具，不符 anthropic-product-matrix 收錄範圍"}
+{"id": "H-d2848e", "closed": "2026-12-15", "status": "void", "by": "主編", "result": "今日條目無 Vite 漏洞官方修補版本後續"}

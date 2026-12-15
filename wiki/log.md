@@ -10579,3 +10579,23 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - 人物記者標記 entities/dario-amodei 既有 ⟨11-28 億萬富翁⟩ 待查證標記複查日 2026-12-13 已逾期 1 天，非本輪日報命中，留供下次 /wiki-lint 複查。
 - devpractice 沉澱：本日無候選（已檢視本輪全部頁面 diff，10 頁僅 attribution 計數欄位更新、skill-interest-watch.md 為每日星數快照機械改寫，均非新事實；Geeky Gadgets〈Anthropic Engineer Explains How to Automate Claude Code Reviews〉僅標題層級、無官方原文連結，不符收錄門檻），基準線推進 8beaf9f→578e2ef。
 - market 判讀：新增 1 則（Anthropic 股價因鎖定期疑慮＋OpenAI 新模型雙重壓力走弱、同時迎新一波買入評級，計入 topics/market-signals-ipo「IPO 進程」第 47 則，並更新「買得到的標的」列與回顧結算 ⏳），其餘商業/功能/模型分類包條目逐一核對六類判準後判定不寫（印度定價訴求屬請求非已成交事件、NYC 稅收效應非 Anthropic 自身財報數字、Team Plan 費用整理與 GPT-6.3 比價皆無具體新數字）。
+
+## 2026-12-15 Ingest
+
+- 來源日報：[[news/2026-12-15]]
+- 更新頁面：
+  - **人物**：wiki/entities/dario-amodei.md、wiki/entities/daniela-amodei.md
+  - **功能**：wiki/entities/claude-code.md、wiki/entities/claude-code-known-issues.md、wiki/entities/claude-code-releases.md、wiki/entities/claude-code-features.md、wiki/topics/claude-code-experimental.md、wiki/topics/official-community-gap.md
+  - **商業**：topics/anthropic-business、topics/anthropic-partnerships-compute、topics/anthropic-business-risks、topics/competitor-landscape
+  - **安全政策**：wiki/topics/ai-agent-safety-prompt-injection.md、wiki/topics/ai-agent-safety-injection-defense.md、wiki/topics/ai-agent-safety-product-vulns.md、wiki/topics/ai-agent-safety.md（母頁）
+  - **投資分析**：topics/market-signals-ipo、topics/market-signals-compute（＋母頁 topics/market-signals）
+  - **模型**：wiki/topics/claude-research-results.md
+  - **社群**：topics/community-creative-tools、topics/community-skills、topics/community-integrations、topics/community-cost、topics/community-tech-patterns（母頁路由表／模式概覽／callout 同步覆寫）、topics/community-tech-discussions（分類回退補派）
+- 新增頁面：無
+- 摘要：今天最重要的是 MIT 數學家獨立覆核 15 個 Alpöge—匿名者—Claude 的 Lean 形式化證明專案（14,577,554 行、HN 34 分）與 Claude Code v2.1.347 新增 `/eval-builder`（beta）；另有三則 GitHub Issues 高互動回報（Claude Mobile 多帳號切換 1,097👍、Cowork 10GB VM 效能、Termux/Android glibc 斷線）、Anthropic 為資料中心債務提供利息補貼（續 12-10）、ANT 股價鎖定期解禁前回升（續 12-14）；安全政策側新增提示注入防禦教學與既有 Vite 漏洞事件追加報導。
+- 呈現品質：全部通過
+- 品質備註：主編彙整時修復 2 處機械閘：`topics/anthropic-partnerships-compute.md:135`（PROLIM 條列超 200 字元）、`wiki/feature-radar.md`（新條目表格儲存格超 120 字元＋讀者語言閘誤用「達…門檻」句式），皆已改寫轉綠。
+- 分類回退：1 筆（[功能→社群]「Anthropic says Claude helped rewrite its Messages API in Rust. Passing tests wasn't enough.」(Digg)，功能記者判斷非具體使用者端功能、應屬工程敘事；主編核對分流鐵則後補派社群記者，已寫入 topics/community-tech-discussions）
+- 轉知帳本：新開 1 筆——H-d80fd2（社群→功能，頁面 entities/claude-code-known-issues，請功能記者評估 Flamerix 回報的背景 agent 狀態列 token 燒耗機制是否列入已知問題）；結案 3 筆——H-2166d7（The Register 合約修改事件今日無後續，void）、H-46b0f4（community-tech-patterns 三節點皆第三方社群工具不符 anthropic-product-matrix 收錄範圍，void）、H-d2848e（Vite 漏洞今日無官方修補版本後續，void）。
+- devpractice 沉澱：候選 3 筆（entities/claude-code-known-issues #76727 跨 session 協調缺口；topics/community-tech-patterns AkaraChen/cc-remote 模型推理遠端架構；topics/community-skills VoltAgent/claude-code-skills 大型 skills 索引），本日無開發實務包檔、手冊寫入 0 則，基準線推進 b2ffe64→68ac164。
+- market 判讀：新增 2 則（IPO 進程第 48 則：ANT 股價鎖定期解禁前回升、與 OpenAI 差距縮小敘事並列；Nscale 算力合約規模第 5 則：Anthropic 為資料中心債務提供利息補貼），其餘商業/功能/模型分類包條目逐一核對六類判準後判定不寫（Plugins API GA、南韓日本經銷商、三星/LG 合作、Zocks 上架、Economic Index、Motley Fool 個股比較皆僅標題層級、無具體數字）。

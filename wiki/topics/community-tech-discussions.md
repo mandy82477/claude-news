@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-12-13"
 last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 58
 attribution_count: 219
 attribution_last: "2026-12-13"
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-13
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 
-> **Armin Ronacher 延伸思考：語言的讀者若是 agent 而非人**（2026-12-13）
-> 延續他先前「給 agent 用的語言」一文，進一步思考語言設計方向；具名表態，尚無社群延燒。
+> **Anthropic 稱 Claude 協助重寫 Messages API 為 Rust**（2026-12-15）
+> 官方案例印證社群共識：測試全過不足以判定 AI 輔助重寫是否安全（僅標題，驗證方法未載）。
 
 ---
 
@@ -225,6 +225,12 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 逐則原始筆記，最新的月份在最上面。回響符號：📝 是支持或反駁的後續說法，🧪 是有人真的去測了。❓ 表示這一則有事實還沒查實，🔎 表示查過官方但官方沒寫；`⟨Q-01⟩` 這種編號指向該月最下方的「懸置細節」。
 
 ### 2026-12
+
+#### Anthropic 稱 Claude 協助把 Messages API 重寫為 Rust，強調測試全過不足以判定安全（2026-12-15）
+
+- **來源：** 「Anthropic says Claude helped rewrite its Messages API in Rust. Passing tests wasn't enough.」（Google News / Digg）；[原文](https://news.google.com/rss/articles/CBMiQkFVX3lxTE50ZF9fY1pYV0JLZDNxNE90Ry1kd1FuaV9ZSnRZbVdfeEhCZDZha1d1OUVlbzFUVGVVQTFNb1J2SDMtUQ?oc=5)
+- **核心論點：** Anthropic 表示 Claude 協助把自家 Messages API 重寫成 Rust，官方強調測試全部通過不足以判定這次重寫是否安全（僅標題，具體驗證方法未載）。
+- **收斂結論：** 呼應本頁已吵出共識、移出表的「測試通過不等於功能完成」（[[topics/community-tech-discussions#現在吵到哪]]）——這次由 Anthropic 自己提供官方一手案例，佐證同一結論：測試全過不足以判定大型 AI 輔助重寫是否安全可上線。
 
 #### Armin Ronacher：《A Language For Nobody》——若程式語言的讀者是 agent 而非人，設計該往哪走（2026-12-13）
 

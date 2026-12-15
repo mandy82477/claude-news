@@ -6,11 +6,11 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-14"
 last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 140
 attribution_count: 316
 attribution_last: "2026-12-13"
@@ -28,15 +28,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-14
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-14）
-> - **NSA 協調拖延加密警告最多七週**：Axios 稱 Anthropic、OpenAI 上月的加密研究警告被 NSA 協調拖延最多七週才公布，見 [[topics/ai-agent-safety-cyber]]。
-> - **Vite 漏洞遭利用竊取 Claude Code、Codex、Antigravity 憑證並植入後門**：僅標題可用，攻擊鏈細節未附，見 [[topics/ai-agent-safety-product-vulns]]。
-> - **Howl.Link 談 harness engineering 因應提示注入與權限風險**：論述層級，僅標題可用，見 [[topics/ai-agent-safety-injection-defense]]。
+> **最新動態**（2026-12-15）
+> - **發票裡藏提示注入，鎖定信件處理 agent**：新載體案例，僅標題可用，見 [[topics/ai-agent-safety-prompt-injection]]。
+> - **Vite 漏洞竊取 Claude Code、Codex 憑證，追加兩家來源**：DevOps.com、eSecurity Planet 跟進，見 [[topics/ai-agent-safety-product-vulns]]。
+> - **Startup Fortune 談防範信件與網頁內容提示注入**：論述層級，僅標題可用，見 [[topics/ai-agent-safety-injection-defense]]。
 ---
 
 ## 摘要
@@ -53,9 +53,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-11 |
-| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-14 |
-| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-14 |
+| [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-15 |
+| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-15 |
+| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-15 |
 | [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-14 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 
@@ -158,6 +158,14 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
 
 %% 2026-12-05 分派（3 則全清）：IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）→ [[topics/ai-agent-safety-cyber]]（前者屬模型層防護被繞過的濫用能力線，後者屬官方非資安的安全政策表態，皆合四問第②條）；Gray Swan 作弊測試（12-02）→ [[topics/ai-eval-boundary-incidents]]（評測中的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍）。三則的懸置標記隨條目搬到新家，複查日不動 %%
+
+#### Cloud Wars：Anthropic 在 MCP 之上建立治理標準，規範 agent 怎麼存取企業資料（2026-12-15 新增）
+
+- **揭露來源**：Google News／Cloud Wars（12-14 15:00 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱 Anthropic 在 MCP 協定之上建立一套治理標準，規範 agent 怎麼存取企業資料；標準的具體條文、發布狀態與適用範圍均未見報導
+- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非 Claude 產品本身漏洞或帳密被盜用——是否屬「官方非資安的政策表態」不確定，也可能純屬產品治理框架公告，本庫尚無對應子頁，暫列未歸類，待週更分派
+- **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低
+- ❓ **待查證**（標 2026-12-15｜查 Cloud Wars、Governing Agent Access｜複 2026-12-29）｜**標準具體條文與適用範圍**：僅標題可用，治理標準的具體規範內容、發布狀態與是否已有企業採用均未見報導
 
 #### The Jerusalem Post：德州男子因 Claude 標記恐嚇言論，涉威脅血洗猶太會堂遭逮捕（2026-12-13 新增）
 

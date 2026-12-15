@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-07"
 status_main: "monitoring"
-days_since_news: 7
+days_since_news: 8
 parent: null
 children: "['topics/enterprise-cost-management-archive']"
 page_role: "hub"
-days_since_news_subtree: 7
+days_since_news_subtree: 8
 inbound_links: 46
 attribution_count: 13
 attribution_last: "2026-11-23"

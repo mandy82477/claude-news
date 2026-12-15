@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-15
+
+> **本日熱度更新**（2026-12-15）
+> 新增 2 條：Claude Code `/eval-builder`（v2.1.347，beta、限付費方案，可用過去 PR 測 `/code-review` 規則調整效果，🔥、⏳ 觀望）、anthropic-sdk-python v2.21.0（刪除回應棄用 `id`、改用 `skill_id`／`message_batch_id`，🔥、⏳ 觀望）。兩者熱度皆僅 🔥，不夠格進榜，「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-12）
 > 新增 1 條：Claude Code v2.1.346 macOS `sandbox.allowNewRepositories`（正式發布，🔥、⏳ 觀望）；另 Code Mode 試用價值 ⏳ 觀望→⚡ 有條件推薦：首次有使用者用官方版實測，工具呼叫多的工作省約 30%，搜程式碼反而貴約 10%。
@@ -45,6 +48,8 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Code `/eval-builder`**（v2.1.347，beta，限付費方案，可用過去 PR 測 `/code-review` 規則調整效果） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta（限付費方案） |
+| **anthropic-sdk-python v2.21.0**（⚠️ 刪除回應棄用 `id`，改用 `skill_id`／`message_batch_id`） | 2026-12-14 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.346**（macOS `sandbox.allowNewRepositories`，沙盒化指令可 clone／新建 git repo；`claude plugin uninstall` 新增警告提示） | 2026-12-11 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Desktop 依 Cowork project tag 查用量**（beta，限第三方雲端部署的管理員） | 2026-12-10 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Explore**（同事／公開分享的 artifacts 瀏覽與複製頁，Team／Enterprise 有專屬頁；Enterprise 預設關閉，EU／UK 不開放公開頁） | 2026-12-09 | 🔥🔥🔥 | ⚡ 有條件推薦 | Beta（Web／Desktop） |
@@ -274,6 +279,43 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Code `/eval-builder`
+**發布：** 2026-12-14（v2.1.347） | **狀態：** Beta（限付費方案）
+
+**是什麼：** 新指令，讓你直接用自己過去的 pull request 跑 `/code-review` 測試，驗證調整 `REVIEW.md` 規則後審查結果有沒有變準。
+
+**為何熱：** 官方 GitHub Release 首發，尚無社群報導或實測；同版另新增一則允許特定動作的提示，官方原文截斷、細節未附。
+
+**現在要試嗎：** 已在用 `/code-review`／`REVIEW.md` 調整審查規則、想量化調整有沒有用的人可試；免費方案使用者目前用不到。
+
+**快速上手：**
+```
+/eval-builder
+```
+
+**注意事項：** 官方原文於「新增一則允許某動作的提示」處截斷，具體情境未附；完整版本細節見 [[entities/claude-code-releases]]。
+
+---
+
+### anthropic-sdk-python v2.21.0：刪除回應棄用 `id`
+**發布：** 2026-12-14（v2.21.0） | **狀態：** 正式發布
+
+**是什麼：** 刪除類回應（delete responses）新增 `skill_id`、`message_batch_id` 等具名欄位，並棄用原本泛用的 `id` 欄位；Project tag keys 新增 `allow_on_chats_and_sessions` 選項。
+
+**為何熱：** 官方 GitHub Release 首發，尚無社群報導或實測。
+
+**現在要試嗎：** 有程式碼讀取 skill 或 message batch 刪除回應 `id` 欄位的人應改讀對應具名欄位；官方未附 `id` 何時移除的時程。
+
+**快速上手：**
+```
+pip install --upgrade anthropic  # v2.21.0+
+# 刪除回應改讀 skill_id / message_batch_id，不要再讀 id
+```
+
+**注意事項：** ⚠️ 官方原文未附 `id` 欄位棄用後的移除時程；Project tag keys 新增項目細節未附完整範圍。
+
+---
 
 ### Claude Code v2.1.346：macOS `sandbox.allowNewRepositories`
 **發布：** 2026-12-11（v2.1.346） | **狀態：** 正式發布

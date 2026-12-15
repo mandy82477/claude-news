@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-12-12"
 last_news_update: "2026-12-12"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 24
 attribution_count: 37
 attribution_last: "2026-12-12"
@@ -31,11 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-15
+**最後新聞更新：** 2026-12-15
 
-> **最新動態**（2026-12-12）
-> - **商業模式**：播客來賓估算 $200 方案用戶月耗 API 用量達 $6,000–$12,000（約 30–60 倍），用以推論 Anthropic 獲利結構；推算方法與數據來源未附，僅標題可用（TIKR.com）
+> **最新動態**（2026-12-15）
+> - **商業風險／著作權**：Publishers Weekly 報導部分出版社將著作權和解金份額轉給作者，延續 15 億美元著作權集體訴訟和解案後續分配爭議，涉及出版社名單與金額比例未附，僅標題可用
 
 ---
 
@@ -235,6 +235,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 - **哈利波特出版商獲數百萬美元賠付**：The Guardian 報導《哈利波特》系列出版商為 15 億美元著作權集體訴訟和解案受益方之一，預期獲數百萬美元賠付；The Wenatchee World、Jurist.org、WXYZ Channel 7、NDTV（07-24 跟進）、CNN（07-25 跟進，標題稱「Anthropic to pay settlement to Harry Potter publisher」）同期跟進和解案後續報導。六則報導均未明確點名是否即為 07-22 的英國出版商 Bloomsbury，或美國《哈利波特》出版商 Scholastic，暫不逕自合併認定為同一實體；截至 07-25 仍未見具體賠付金額或新增細節，均屬同一事實的媒體擴散跟進，非新事實。
 - **2026-12-07 更新**：The Times、Euronews 證實受益方為 Bloomsbury（非 Scholastic），收到首波賠償 £7.2m／€8.6m，均稱史上紀錄，預期後續還有更多賠償，解除此前身份未明的懸置（The Times；Google News/Euronews.com；Hacker News）。
 - **2026-12-09 跟進**：The Independent 等多家媒體確認和解總額為 $15 億／£1.1bn，與既有 07-20「著作權集體訴訟 15 億美元和解獲法院核准」同一數字，首度以英鎊表述；12-07 公布的 £7.2m／€8.6m 首波撥款僅為全部和解金的一小部分（The Independent）。
+- **2026-12-14 跟進**：Publishers Weekly 報導部分出版社決定把自己分到的和解金份額轉給作者，呼應既有「和解金分配方式引發原告陣營內鬥」一事（見下方商業風險細節 09-06/07 條），涉及的出版社名單與金額比例未見報導，僅標題可用（Google News/Publishers Weekly）。
 - **著作權集體訴訟核准**：美國法官正式核准，Engadget 稱「創紀錄」和解金額，New York Post 稱「AI 著作權訴訟首宗達成和解的重大案件」；著作權訴訟風險首次獲司法定案結果，IPO 前瞻敘事整備背景下降低法律不確定性（推論）。
 - **著作權和解案執行細節**：逾 48.2 萬本受涵蓋書籍中約 91% 已由作者或出版商提出賠付申請（每本約 3,000 美元）；法院文件顯示法官將集體訴訟律師費比例削減至 6.8%；英國出版商 Bloomsbury 確認為受益方之一。原告律師 Justin Nelson 稱此為「史上最大宗已知著作權求償和解案」（經 Hacker News 討論；courtlistener.com 法院文件 PDF）。
 - **著作權和解案讀者反應報導**：NPR 報導作家群體對已核准的 15 億美元 Anthropic 著作權侵權集體訴訟和解案反應不一；與既有 91% 賠付申請率、6.8% 律師費削減、Bloomsbury 分潤等執行細節屬同一和解案的後續讀者反應報導，未見新增賠付金額或條款細節。
@@ -247,6 +248,9 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-14
+- **[商業風險] Publishers Weekly：部分出版社將著作權和解金份額轉給作者**：呼應既有和解金分配爭議，詳見「這些數字是誰說的」細節區更新，涉及的出版社名單與金額比例未見報導（Google News/Publishers Weekly）
 
 #### 2026-12-12
 - **[商業模式] TIKR.com：播客來賓估算 $200 方案用戶月耗 API 用量達 $6,000–$12,000（約 30–60 倍），據此討論 Anthropic 獲利結構**：與既有社群估算 13–40 倍同屬訂閱補貼量級訊號，推算方法與數據來源未附，僅標題可用，詳見「這些數字是誰說的」（Google News/TIKR.com）
