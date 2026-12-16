@@ -408,28 +408,8 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：Windows 版 Claude Desktop 每次啟動皆生成 1.8GB Hyper-V VM，純聊天也觸發（#29045）新進。",
   "sedimentedToday": [
     {
-      "id": "claude-explore",
-      "name": "Claude Explore",
-      "pageType": "entity"
-    },
-    {
-      "id": "ai-agent-safety-cyber",
-      "name": "模型網攻能力、濫用與防守方放行",
-      "pageType": "topic"
-    },
-    {
-      "id": "anthropic-government-policy",
-      "name": "Anthropic 政府與軍事政策",
-      "pageType": "topic"
-    },
-    {
       "id": "community-interfaces",
       "name": "社群做法：手機遠端、介面與 agent 可視化",
-      "pageType": "topic"
-    },
-    {
-      "id": "rsi-warnings-reactions",
-      "name": "AI 自我改進的示警與各方反應",
       "pageType": "topic"
     }
   ],

@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-14"
-last_news_update: "2026-12-14"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 25
-attribution_count: 85
-attribution_last: "2026-12-14"
+attribution_count: 88
+attribution_last: "2026-12-16"
 top_source: "google-news"
-pending_count: 34
+pending_count: 35
 pending_overdue: 10
 pending_next_review: "2026-12-17"
 pending_signalled: 1

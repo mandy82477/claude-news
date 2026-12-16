@@ -449,23 +449,8 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
-      "pageType": "entity"
-    },
-    {
-      "id": "anthropic-ipo",
-      "name": "Anthropic 上市與財報",
-      "pageType": "topic"
-    },
-    {
       "id": "market-signals-customers",
       "name": "定價、通路與客戶這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "rsi-company-disclosures",
-      "name": "Anthropic 的遞歸自我改進自我揭露與量測",
       "pageType": "topic"
     }
   ],

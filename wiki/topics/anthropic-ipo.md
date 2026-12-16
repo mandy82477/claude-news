@@ -3,17 +3,17 @@ page: "topics/anthropic-ipo"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 0
 inbound_links: 134
-attribution_count: 181
-attribution_last: "2026-12-12"
+attribution_count: 183
+attribution_last: "2026-12-16"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0

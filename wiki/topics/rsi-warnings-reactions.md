@@ -3,19 +3,19 @@ page: "topics/rsi-warnings-reactions"
 kind: "topic"
 status: "ongoing（11-24 起匿名員工爆料與 11-26 Amodei 投書接續前期爭論）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-14"
-last_news_update: "2026-12-14"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 19
-attribution_count: 14
-attribution_last: "2026-12-14"
+days_since_news_subtree: 0
+inbound_links: 20
+attribution_count: 15
+attribution_last: "2026-12-16"
 top_source: "google-news"
-pending_count: 13
+pending_count: 14
 pending_overdue: 3
 pending_next_review: "2026-12-19"
 pending_signalled: 1

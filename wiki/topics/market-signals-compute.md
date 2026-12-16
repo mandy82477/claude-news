@@ -3,8 +3,8 @@ page: "topics/market-signals-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-15"
-last_news_update: "2026-12-15"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/market-signals"
@@ -15,7 +15,7 @@ inbound_links: 5
 attribution_count: 8
 attribution_last: "2026-12-15"
 top_source: "google-news"
-pending_count: 18
+pending_count: 19
 pending_overdue: 4
 pending_next_review: "2026-12-19"
 pending_signalled: 3
