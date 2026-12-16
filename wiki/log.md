@@ -10632,3 +10632,14 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **冷讀者試讀**：兩位（新手上班族、八年經驗散戶）各兩輪。第一輪 4／10、5／10；重排後 7／10、7／10。第二輪抓到並已修正：導言把 5 月寫成大股東解禁（實為一般股東）、「第一份季報」應為全年財報且可能晚到 3 月、12-21 列漏了 Nasdaq-100 ETF 持有人。未處理：頁首 callout 仍在事件表之前、子頁判讀多為無數字的股價標題、回顧結算說明段太長、標的表「現在方向」多為「兩面」。
 - **W50 頭條**：由「Anthropic 禁止用 Claude 找主流加密的新破法」換為「Claude Duet 取消等候名單」。並排的候選：Duet（Pro／Max／Ultra／Team 內建、用量與 Claude Code 共用額度，三家媒體加官方）、加密禁令（官方自估影響不到 0.006% 的 Opus session）、TRACE Act（Hacker News 2,021 分，但仍是提案、影響限於下載中國來源模型的人）。加密禁令的事實與連結全數保留，降為「本週官方出了什麼」第一條；預告表與回收表未動。新頭條只用原涵蓋窗（12-06～12-11）內的素材。
 - **規則**：`.claude/skills/weekly-report/references/headline.md` 加「候選並排」與否決條件、`SKILL.md` 凍結加第三個例外；`.claude/reporter-rules/market/` 三檔配合事件表與新版面修訂。沿革見 `docs/rules-changelog/weekly-report.md`、`docs/rules-changelog/reporter-market.md` 同日條目。
+
+## 2026-12-16 Query：`/buddy` 回歸漏報與發行紀錄摘要截斷（使用者回饋）
+
+- **使用者原話**：「buddy 不是有出嗎」「最近又回來了，你確認下」「為什麼沒收到更新」。
+- **事實**：Help Center release notes 12-15 新增「/buddy is back」，原文「Now hatching on Pro, Max, and Ultra accounts through Jan 3.」。來源是本站 12-16 12:08 UTC 抓料時存進 `official_watch_state.json` 的該頁段落原文（官方頁，本輪未另行開頁複核）。WebSearch 另見 Claude Code 團隊成員在 X 稱這次有 26 個物種、4 月的舊 buddy 可沿用——本站不收 X，未核對原文，未寫入頁面。Claude Code CHANGELOG（抓到 2.1.348）沒有記這次回歸。
+- **為什麼漏**：抓料有偵測到。`official_docs_watch.py` 的摘要只列前 5 段、依字母序，當天新增 28 段裡排在前面的全是分類標籤（「Beta Admin controls Usage and billing +3」），七條以日期開頭的條目標題全落在「另有 23 段未列」。日報拿到的摘要裡沒有 buddy 一字，同日還報了「Bring Back Buddy」請願「官方尚未回應」。
+- **修法**：以日期開頭的段落視為發行紀錄條目標題，排最前、新增方向名額 20 條（移除方向維持 5 條）；頁面重複印出的日期只留一次。`src/tests/test_official_watch_diff.py` 加四條回歸測試；以 12-15 與 12-16 兩版狀態檔重算，七條條目標題全數列出。
+- **補登（同一頁同日被截掉的其他條目）**：`feature-radar` 新增五則——`/buddy` 限時回歸、Claude Code 回應 MCP 伺服器事件（beta）、Claude 個人檔案開放 Max（beta）、Salesforce in Claude 正式發布、手機主畫面 widget（beta，12-14）；既有「桌面版語音通話」一則依官方原文改為 beta、網頁與桌面版、Pro／Max／Ultra／Team。
+- **更正**：`entities/claude-code-known-issues` 的 `/buddy` 請願由「未修復、官方尚未回應」改為「已恢復（限時到 2027-01-03）」，該節計數 91→90 未修復、3→4 已修復；`entities/claude-code-features` 頁首加一則；`topics/community-tech-discussions` 2026-08-11 條補一句。
+- **未處理**：同頁 12-14「Model router now available in beta」的官方原文（Enterprise 管理員可開啟 Auto，替每則新對話選模型與 effort）可回答 12-16 商業記者列的待查證「Claude Auto 路由器存在性」，留給主編下次查證時結案；12-01～12-13 之間被同一截斷吃掉的條目未回溯。
+- **完工定義第 4 條**：改前已寫 `src/logs/pipeline_baseline.json`（digest 2026-12-16）；本環境無法跑完整抓料，compare 留待下一班 pipeline 之後。

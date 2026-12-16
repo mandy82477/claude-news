@@ -130,6 +130,16 @@ SEG_HASH_CHARS = 10
 BOILERPLATE_MIN_PAGES = 3
 MAX_LISTED_SEGMENTS = 5  # 摘要裡列幾條就夠了——目的是讓人知道往哪看，不是重現 diff
 SEGMENT_PREVIEW_CHARS = 120
+# 以日期開頭的段落是發行紀錄（release notes）的**條目標題**，一條就是一則官方更新，
+# 不能跟一般段落共用 5 條的名額。2026-12-16：Help Center release notes 當天新增 28 段，
+# 字母序排在前 5 的全是分類標籤（"Beta Admin controls Usage and billing +3"），
+# 「Dec 15, 2026 /buddy is back」落在「另有 23 段未列」裡；同一天日報還在報「Bring Back
+# Buddy」請願官方未回應。條目標題因此排最前、另給較大的名額，且只對新增方向放寬——
+# 移除的多半是舊條目滾出頁面，不是新聞。
+MAX_LISTED_DATED = 20
+_DATED_ENTRY_RE = re.compile(
+    r"^((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2}, \d{4}"
+    r"|\d{4}-\d{2}-\d{2})\b")
 
 
 class OfficialDocsWatch(BaseSource):
@@ -351,19 +361,33 @@ def _head(name: str, prev: dict, text: str) -> str:
     return f"{name} 內容有變動（前次 {int(prev.get('length', 0))} 字 → 本次 {len(text)} 字）。"
 
 
+def _dedup_date(seg: str) -> str:
+    """「Dec 12, 2026 Dec 12, 2026 標題」→「Dec 12, 2026 標題」（頁面把日期同時放在標籤與標題）。"""
+    m = _DATED_ENTRY_RE.match(seg)
+    if m and seg[m.end():].lstrip().startswith(m.group(1)):
+        return m.group(1) + seg[m.end():].lstrip()[len(m.group(1)):]
+    return seg
+
+
 def _diff_summary(head: str, added: list[str], removed: list[str], unnamed: int = 0) -> str:
     """把段落差異講成人話。移除型變動最容易被忽略——「9/1 漲價取消」在頁面上
     就是少了一句話，所以兩個方向都要列。"""
-    def _fmt(label: str, rows: list[str]) -> str:
-        shown = "；".join(r[:SEGMENT_PREVIEW_CHARS] for r in rows[:MAX_LISTED_SEGMENTS])
-        more = f"（另有 {len(rows) - MAX_LISTED_SEGMENTS} 段未列）" if len(rows) > MAX_LISTED_SEGMENTS else ""
+    def _fmt(label: str, rows: list[str], dated_cap: int) -> str:
+        dated = [r for r in rows if _DATED_ENTRY_RE.match(r)]
+        other = [r for r in rows if not _DATED_ENTRY_RE.match(r)]
+        listed = dated[:dated_cap]
+        listed += other[:max(0, MAX_LISTED_SEGMENTS - len(listed))] if dated_cap <= MAX_LISTED_SEGMENTS \
+            else other[:MAX_LISTED_SEGMENTS]
+        shown = "；".join(_dedup_date(r)[:SEGMENT_PREVIEW_CHARS] for r in listed)
+        hidden = len(rows) - len(listed)
+        more = f"（另有 {hidden} 段未列）" if hidden > 0 else ""
         return f"{label} {len(rows)} 段：{shown}{more}"
 
     parts = []
     if added:
-        parts.append(_fmt("新增", added))
+        parts.append(_fmt("新增", added, MAX_LISTED_DATED))
     if removed:
-        parts.append(_fmt("移除", removed))
+        parts.append(_fmt("移除", removed, MAX_LISTED_SEGMENTS))
     if unnamed:
         parts.append(f"另移除 {unnamed} 段（前版僅存雜湊，無法列出原文）")
     return head + "；".join(parts) + "。（官方一手文件的變更偵測，非新聞報導）"
