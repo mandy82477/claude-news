@@ -10622,3 +10622,13 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：結案 1 筆——H-d80fd2（功能記者確認，背景 agent 狀態列 token 燒耗已知問題補入 2026-12-15 dev.to 後續量化證據）；新開 1 筆——H-7abd8f（社群→功能，請功能記者評估 3 個新 MCP/agent 節點是否補進 official-community-gap.md 產品化矩陣）
 - devpractice 沉澱：候選 4 筆（entities/claude-code-releases v2.1.347 `/eval-builder`；topics/community-integrations Piebald-AI/claude-code-lsps；topics/community-skills agent-sh/agnix＋skillland-io/skill-validator；topics/community-cost Flamerix 背景 agent 面板重傳後續），本日無開發實務包檔、手冊寫入 0 則，基準線推進 68ac164→9e4f3af
 - market 判讀：新增 3 則（州政府訴訟求法院叫停前沿 AI 開發；METR 嵌入＋2027 立法呼籲；澳洲 19 億美元資料中心交易帶動股價），ANT 標的列當日覆寫；其餘商業/功能/模型分類包條目逐一核對六類判準後判定不寫（Fable Next 傳聞、43,000-agent 內部規模、Reseller Program／Partner Network 官方文件、Pipe17 OMS 認證、Copilot Fusion Max 成本宣稱、$125B 燒錢媒體估算、IPO 帳單推測、川普網安主管投資皆非本頁六類收錄範圍或證據強度不足）
+
+## 2026-12-16 Query：投資頁重排與 W50 頭條重選（使用者回饋）
+
+- **使用者原話**：「最近投資頁面可以再改善，我感覺這樣的設計沒辦法幫助我很快了解到現在上市後有哪些事件是我該關注的」；「上禮拜的資安頭條我也覺得選的不好，太冷門」；「請回頭改 w50」；「投資的也幫我重新設計，派想投資的冷讀者給評語」。
+- **投資頁**：`topics/market-signals` 新增 `## 接下來要盯的事件`（7 列）並置於第一個節；摘要縮為一段；蒐集範圍與寫作規則移到頁尾「這頁的範圍與限制」；「買得到的標的」拿掉「相關判讀」欄、依關係分三張表，ANT 獨立成區塊，原「細節（ANT 列）」逐日紀錄刪除（事實仍在 `topics/anthropic-ipo` 與 IPO 子頁）；頁首 callout 的「前一輪」移除；回顧結算較早兩輪的股價半邊註記收進維運備忘。
+- **事件表的日期出處**：12-21 納入 Nasdaq-100（三家財經媒體 12-04，Nasdaq 未公告權重）；2027-01-01 紐約州 AI 安全法（具名律所 11-25）；鎖定期 2027-05-17／2027-11-18 為推算（修訂版申報文件載最長 180／365 天，以 11-18 定價日起算，招股書日期未核對）；第一份財報「約 2027-02 至 03」為推論，公司未公告。**本輪未做網路查證**，這三列待主編下次週更以 WebSearch 複查。
+- **子頁更正**：`topics/market-signals-ipo` 里程碑一行原寫鎖定期「媒體說法不一……不採信」，與 `topics/anthropic-ipo#上市後追蹤` 引修訂版申報文件的 180／365 天上限矛盾；改為上限以申報文件為準，不採信的只有提前解禁條款。
+- **冷讀者試讀**：兩位（新手上班族、八年經驗散戶）各兩輪。第一輪 4／10、5／10；重排後 7／10、7／10。第二輪抓到並已修正：導言把 5 月寫成大股東解禁（實為一般股東）、「第一份季報」應為全年財報且可能晚到 3 月、12-21 列漏了 Nasdaq-100 ETF 持有人。未處理：頁首 callout 仍在事件表之前、子頁判讀多為無數字的股價標題、回顧結算說明段太長、標的表「現在方向」多為「兩面」。
+- **W50 頭條**：由「Anthropic 禁止用 Claude 找主流加密的新破法」換為「Claude Duet 取消等候名單」。並排的候選：Duet（Pro／Max／Ultra／Team 內建、用量與 Claude Code 共用額度，三家媒體加官方）、加密禁令（官方自估影響不到 0.006% 的 Opus session）、TRACE Act（Hacker News 2,021 分，但仍是提案、影響限於下載中國來源模型的人）。加密禁令的事實與連結全數保留，降為「本週官方出了什麼」第一條；預告表與回收表未動。新頭條只用原涵蓋窗（12-06～12-11）內的素材。
+- **規則**：`.claude/skills/weekly-report/references/headline.md` 加「候選並排」與否決條件、`SKILL.md` 凍結加第三個例外；`.claude/reporter-rules/market/` 三檔配合事件表與新版面修訂。沿革見 `docs/rules-changelog/weekly-report.md`、`docs/rules-changelog/reporter-market.md` 同日條目。
