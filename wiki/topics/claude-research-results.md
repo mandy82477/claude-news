@@ -3,8 +3,8 @@ page: "topics/claude-research-results"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-15"
-last_news_update: "2026-12-15"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
@@ -30,18 +30,18 @@ Claude 參與的科學與數學聲稱清單，逐項記錄是誰宣稱、有沒�
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-08-11
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 **蒐集邊界：** 只收 Anthropic 官方或媒體報導過的 Claude 科研／數學聲稱；第三方實驗室的獨立複驗只有在媒體報導時才會進來，漏收是常態。
 
-> **最新動態**（2026-12-15）
-> MIT 數學家 Sutherland 完成 15 個 Alpöge—匿名者—Claude 的 Lean 證明獨立覆核，是現有最大規模的外部驗證（HN 34 分）。
+> **最新動態**（2026-12-16）
+> Business Insider 今日追問：Claude 數小時找出候選矮行星，科學家查核跟不跟得上；矮行星案例本身僅標題層級、未見同行審查。
 
 ---
 
 ## 摘要
 
-截至 2026-12-15，最新一輪是 MIT 數學家 Andrew Sutherland 完成對 15 個由 Alpöge—匿名者—Claude 合作、刻意打亂寫法的 Lean 形式化證明專案之獨立覆核，逐一比對 12-07 公布的 41 條聲稱陳述；15 個專案合計約 10 萬模組、14,577,554 行 Lean 程式碼（疊於 Mathlib），檢查於沙盒建置、經多個獨立證明檢查器複查，2026-12-14 全數完成，逐條通過／失敗明細未見列出（HN 34 分，[MIT 驗證頁](https://math.mit.edu/~drew/alpoge-anon-claude/)）。
+截至 2026-12-16，Business Insider 追問候選矮行星這類數小時級發現，科學家的查核速度跟不跟得上，直指本頁核心命題：聲稱快、驗證慢（僅標題層級，2 個來源同日報導，2026-12-16）。再上一輪，MIT 數學家 Andrew Sutherland 完成對 15 個由 Alpöge—匿名者—Claude 合作、刻意打亂寫法的 Lean 形式化證明專案之獨立覆核，逐一比對 12-07 公布的 41 條聲稱陳述；15 個專案合計約 10 萬模組、14,577,554 行 Lean 程式碼（疊於 Mathlib），檢查於沙盒建置、經多個獨立證明檢查器複查，2026-12-14 全數完成，逐條通過／失敗明細未見列出（HN 34 分，[MIT 驗證頁](https://math.mit.edu/~drew/alpoge-anon-claude/)）。
 
 再之前一輪，Alpöge（Anthropic）12-08 聲稱找到多項數學重要未解問題解法但未附證明，OpenAI 12-13 貼出聲稱涵蓋其中數題的證明，雙方均未見同行審查。
 
@@ -68,6 +68,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 - **MIT 獨立覆核 Lean 證明專案（12-14）**：Sutherland（MIT）用 Claude Code 檢查 15 個刻意打亂寫法的 Lean 專案，沙盒建置並經多重證明檢查器比對 12-07 公布的 41 條聲稱陳述；合計 14,577,554 行 Lean，全數完成，逐條結果未列（[MIT 驗證頁](https://math.mit.edu/~drew/alpoge-anon-claude/)，HN 34 分）。
 - **數學宣稱新一輪對打（12-08/13）**：Alpöge（Anthropic）12-08 聲稱找到多項數學重要未解問題解法，未附證明；OpenAI 12-13 貼出聲稱涵蓋其中數題的證明。報導稱是雙方數學宣稱對打最新一回，題目清單未見列出，僅標題層級（[Scientific American](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/)，HN 12 分，2026-12-13）。
 - **候選矮行星發現（12-08/09）**：Anthropic 部落格稱天文學家用 Claude 分析公開望遠鏡資料找到候選矮行星，Reuters、Scientific American 同日跟進，均僅標題層級、分析方法未載。（[Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5)、[Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5)，2026-12-08/09）
+- **候選矮行星發現的後續追問（12-16）**：Business Insider 追問 Claude 數小時找出候選矮行星這類發現，科學家的查核速度是否跟得上，呼應本頁「聲稱快、驗證慢」的命題；候選天體本身的後續驗證狀態仍未見報導，僅標題層級、互動數 0（[Google News/Business Insider](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWZ1NUlTVUswdm80WVlrd002M2RiRDB4M0RGN1pWc1lJMWZrbHJWU1pwNGxUYVJSVkZTeVZZSHJIR3FiaXRWLXV6ZnFVUGZfcG05ZWhBcDZWdi1VeWxlcnNYMFZlY1EtelE5Z1pLeU8tWVg4cTBrYWxxdnFna0g3emxiRDhUTGZOc01uWEpGRjJLTU5wSmZLeg?oc=5)，2026-12-16）
 - **GRH 社群精簡版（11-25）**：社群開發者 lsernau 把 Alpöge（Anthropic 技術人員）11-20 發布的約 1,700 萬行 GRH（廣義黎曼猜想）Lean 形式化驗證重寫至約 7.6 萬行，仍通過 Lean 檢驗、縮減 99.56%，HN 討論衝上 525 分。
 - 原始版本發布管道：搜尋稱 Alpöge 自站，Anthropic 官方頁查無（2026-12-12 查證，見懸置區）。（[GitHub](https://github.com/lsernau/grh-lean)，2026-11-25）
 - **VP≠VNP（11-23 Anthropic 發布、11-24 OpenAI 跟進）**：Anthropic 稱 Claude 完成代數複雜度理論猜想 VP≠VNP 的形式化證明（Lean），OpenAI 翌日公開聲稱自家證明更早完成（[Anthropic](https://github.com/anthropics/formal-math/tree/main/vp-vnp)；[OpenAI](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026)，2026-11-23/24）。
@@ -117,6 +118,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 **2026-12**
 
+- **2026-12-16**：Business Insider 追問 Claude 數小時找出候選矮行星這類發現，科學家查核速度是否跟得上（僅標題層級）
 - **2026-12-14**：MIT 數學家 Sutherland 完成對 15 個 Alpöge—匿名者—Claude 的 Lean 證明專案獨立覆核，比對 12-07 公布的 41 條聲稱陳述，全數檢查完成（HN 34 分）
 - **2026-12-13**：OpenAI 貼出聲稱涵蓋多題的證明，正面對打 Alpöge（Anthropic）12-08 未附證明的數學宣稱
 - **2026-12-08／09**：Anthropic 部落格稱天文學家用 Claude 分析公開望遠鏡資料找到候選矮行星，Reuters、Scientific American 同日跟進，均僅標題層級

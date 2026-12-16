@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **Plugin / MCP 整合新增 LSP 伺服器市集：claude-code-lsps**（2026-12-15）
-> Piebald-AI/claude-code-lsps 把多款 LSP（language server）伺服器彙整成 Claude Code 外掛市集，補上特定語言的語意分析能力，518 星；子頁 [[topics/community-creative-tools]] 同日新增三款代表技巧，詳見該頁。
+> **Plugin / MCP 整合新增 CAD 整合：mcp-server-solidworks**（2026-12-16）
+> eyfel/mcp-server-solidworks 把 SolidWorks API 包成 MCP server，CAD 操作轉成 Claude 相容的 context stream，550 星。
 
 ---
 
@@ -59,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### eyfel/mcp-server-solidworks：把 SolidWorks API 包成 MCP server，CAD 操作轉為 Claude 相容 context stream（2026-12-16）
+
+- **主線：** —
+- **核心模式：** MCP server 把 SolidWorks API 包裝起來，將 CAD 操作整理成 Claude 相容的 context stream；GitHub Search 550 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「CAD 軟體整合」取向——既有做法多接生產力服務、創作軟體或資安情報源，本則把工程 CAD 軟體（SolidWorks）的操作介面包成 MCP 供 agent 直接使用；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（550★），無 forks／issues／近期 commit 佐證可查，未另行查證；CAD 操作具體支援範圍與 context stream 格式未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/eyfel/mcp-server-solidworks)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### Piebald-AI/claude-code-lsps：Claude Code 外掛市集收錄多款 LSP（language server）伺服器（2026-12-15）
 

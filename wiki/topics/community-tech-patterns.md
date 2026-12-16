@@ -29,14 +29,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **四子頁添新代表技巧：創意工具、可靠性測試、Plugin／MCP 整合、成本優化各添一則**（2026-12-15）
-> - [[topics/community-creative-tools]] 添 sprite-stacking（像素轉假 3D）、Universal-Dear-ImGui-Hook（跨引擎記憶體疊加）、TabRetake（展示影片重錄）。
-> - [[topics/community-skills]] 添 agnix 與 skill-validator：兩款同日出現的 agent 設定檔 linter。
-> - [[topics/community-integrations]] 添 claude-code-lsps：LSP 伺服器市集。
-> - [[topics/community-cost]] 的 no-agent-summary.js 後續：Flamerix 量到狀態列重傳吃掉 16.4% 花費。
+> **Plugin／MCP 整合添 CAD 整合；母頁未歸類添企業部署平台與在地化 MCP 集合兩則**（2026-12-16）
+> - [[topics/community-integrations]] 添 mcp-server-solidworks：把 SolidWorks API 包成 MCP server。
+> - 母頁未歸類添 trina-app/trina-ax（公司級共用 Claude Code／Codex 平台）與 sepehr071/iran-mcp（147 個伊朗在地網站 MCP server＋29 組工具包）。
 
 ---
 
@@ -59,7 +57,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-15 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-15 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-12-11 |
-| [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-12-15 |
+| [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-12-16 |
 | [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-12-15 |
 | [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼 | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-14 |
 
@@ -77,7 +75,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | ****Skills 設計**** | BeautifulRust、boraoztunc/skills、claudeblattman、rederive 等（[[topics/community-skills#2026-12]]） | ✅ 成熟 | 2026-12-07 | description 自動觸發，把書籍與流程封裝成可複用 skill |
 | ****Hooks 與自動化**** | PostToolUse 稽核、Git Hooks 品質門、精簡輸出外掛、排程自動化、super-board 等（[[topics/community-guardrails#2026-11]]） | ✅ 成熟 | 2026-11-28 | 強制執行勝過建議；CLAUDE.md 做偏好、Hooks 做邊界 |
 | ****CLAUDE.md 管理**** | 精簡規則策略、Self-improving Rules、Gauge CLI、規則優先序對照實測等（[[topics/community-skills#2026-11]]） | ✅ 成熟 | 2026-11-21 | 寫成「規則」而非「建議」，CI 攔截違反架構的 PR |
-| ****Plugin / MCP 整合**** | claude-code-lsps、Workspace MCP 部署筆記、reverse-engineer-marketing、phonedriver 等（[[topics/community-integrations#2026-12]]） | ⚡ 活躍 | 2026-12-15 | 避免不必要的 context 載入；Claude Code 主導 MCP 工具鏈 |
+| ****Plugin / MCP 整合**** | mcp-server-solidworks、claude-code-lsps、reverse-engineer-marketing 等（[[topics/community-integrations#2026-12]]） | ⚡ 活躍 | 2026-12-16 | 避免不必要的 context 載入；Claude Code 主導 MCP 工具鏈 |
 | ****Context 管理**** | Just-in-Time @-file、Repo-as-Memory、nightshift、context antipattern 診斷清單、clipy 等（[[topics/community-memory#2026-12]]） | ⚡ 活躍 | 2026-12-11 | 即時取回優於預先載入；避免 context 過早飽和 |
 | ****Token / 成本優化**** | MCP Code Execution、穴居人模式、ghostmode、leanprompt、Week Progress、cache-tax 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-08 | HTML 轉 Markdown 降 80% token；快取不跨 session 是費用主因 |
 | ****記憶與知識管理**** | claude-mem、projectmem、memory-forge-rs、avenoxbeyin、icm-architect 等（[[topics/community-memory#2026-12]]） | ⚡ 活躍 | 2026-12-08 | 跨 session、跨工具、跨機器的持久記憶協定；也有直接把資料夾結構本身當 agent 架構的取向 |
@@ -147,6 +145,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 每一則做法的原始證據依類別住在八個子頁（見上方「每一類做法住哪一頁」）。這裡只留還分不出類的新做法，以及早期月份的總結。
 
 ### 未歸類
+
+#### trina-app/trina-ax：讓整間公司共用同一份 Claude Code／Codex 設定、team skills 與共用 AI session（2026-12-16）
+
+- **主線：** —
+- **核心模式：** 自架平台，讓公司一次設定、全員共用同一份 Claude Code 與 Codex 環境，整合公司內部檔案、team skills、MCP、共用 AI session，並支援依人分配的資料夾權限；GitHub Search 526 星。
+- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是把 Claude Code／Codex 的設定、skills 與 session 整個做成公司級共用平台的取向，不是單一 MCP 整合或單一 Skill 設計，先放未歸類，週更時再判是否另開類別或併入 Plugin／MCP 整合；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 526★；forks／issues／近期 commit 未查；「per-person 資料夾權限」與「共用 AI session」實際隔離機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/trina-app/trina-ax)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
+
+#### sepehr071/iran-mcp：147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，鎖定伊朗在地網站（2026-12-16）
+
+- **主線：** —
+- **核心模式：** 集合 147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，涵蓋 Digikala／Torob 比價、Divar 搜尋、Jajiga 訂房等伊朗在地網站，附波斯文與英文雙語 Agent Skills；GitHub Search 329 星。
+- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是鎖定單一市場、大量垂直網站的 MCP／Skills 打包集合，不是單一可複用的整合機制，先放未歸類，週更時再判是否併入 Plugin／MCP 整合；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 329★；forks／issues／近期 commit 未查；147 個 MCP server 的個別品質與維護狀態未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/sepehr071/iran-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者打包集合，尚無第三方採用或複現數據）
 
 #### 烏克蘭開發者 25 天內用 Claude Code 寫出 1:1 還原基輔的空防模擬遊戲，約 20 萬行程式碼（2026-12-13）
 

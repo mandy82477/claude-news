@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-14
-**最後新聞更新：** 2026-12-14
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Axios：NSA 協調工作拖延 Anthropic、OpenAI 的加密警告最多七週**（2026-12-14）
-> 雙方上月各自發出的加密研究限制警告其實被 NSA 的協調工作拖延，最多七週才對外公布；僅標題可用，拖延期間細節未附。
+> **Anthropic 官方：與 OpenAI、Meta 聯合阻斷一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動**（2026-12-16）
+> 2026 年內三家公司各自在自家服務上偵測並阻斷同一招募行動，首度聯合公布細節；Hacker News 同日跟進討論。
 ---
 
 ## 摘要
@@ -54,8 +54,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **12-09 政策跟進**：Usage Policy 更新禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2，估計影響低於 0.006% 的 Opus session；承接 11-30／12-05 加密弱點揭露系列。
 - **12-11～13 反對聲音擴大**：Scientific American（12-11）稱科學家反駁 12-09 禁令長期風險更高；Business Insider（12-13）稱逾 200 名學界與業界人士連署「我們都該擔心」；皆僅標題可用，詳見技術彙整。
 - **12-14 新增**：Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用，詳見技術彙整。
-- **濫用，誰承認的**：官方威脅情報報告承認並封號的是 09-14 ShinyHunters 關聯操作，另見 [[topics/anthropic-government-policy#攻防紀錄]] 09-11 條目。CrowdStrike 南韓銀行案、CyberXero、朝日新聞、前 DOGE 成員新創、GNET 胡塞飛彈擴散、12-03 Bloomberg 新案例皆為第三方說法，未經官方證實。
-- **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 報告攔截生物武器濫用意圖與非法蒸餾（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉報告封鎖境外帳號、10-26 agent 繞過付費牆取選民資料（[[topics/ai-agent-safety-product-vulns#目前結論]]）。
+- **12-16 新增**：Anthropic 與 OpenAI、Meta 聯合公布，2026 年內三家各自在自家服務上偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動，首度聯合公布細節；官方一手＋HN 45 分，詳見技術彙整。
+- **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。
+- **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 攔截生物武器意圖（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉封鎖、10-26 agent 繞付費牆（[[topics/ai-agent-safety-product-vulns#目前結論]]）、12-16 俄羅斯招募操作。
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
 - **企業端整合（11-09）**：IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
 - **誤擋**：通過 CVP 仍被擋（GitHub #84352，201 則留言）自 08-12 起未解，官方有申訴表單、沒有修復時程；11-12 另有 claude.ai 端回報（#61889，44 則留言）：CVP 核准用戶在全新對話問無害問題也被擋。
@@ -94,9 +95,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-11：新增 12-11 一列（Scientific American 加密研究禁令反駁）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-22 Theorem 證明研究）；該列事實的家為本頁技術彙整「Anthropic／Theorem 官方研究：LLM 可大規模產生正式軟體驗證證明」節（2026-10-23 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 10-26，距今 46 天）%%
 %% 2026-12-13：新增 12-12 一列（Business Insider 200 多名學界業界連署抗議加密禁令）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-26 Claude Duet「失控」機制說明）；該列事實的家為本頁技術彙整「Help Net Security：Anthropic 說明防止 agent 產品 Claude Duet「失控」的機制設計」節（2026-10-26 新增，含 2026-11-14 官方查證細節），非僅住本表。無列逾 90 天（移出後最舊留存列 11-02，距今 41 天）%%
 %% 2026-12-14：新增 12-14 一列（Axios：NSA 協調拖延加密警告最多七週）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-27 Chrome／Safari／Windows／Linux 關鍵漏洞）；該列事實的家為本頁技術彙整「Anthropic 官方研究：未發布內部研究模型找出 Chrome、Safari、Windows、Linux 等軟體關鍵漏洞」節（2026-10-28 新增）與 2026-10-28 時序條目，非僅住本表。無列逾 90 天（移出後最舊留存列 11-02，距今 42 天）%%
+%% 2026-12-16：新增 12-16 一列（俄羅斯招募操作三家聯合公布）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-02 駭客假冒 ChatGPT／Claude／Perplexity 機器人）；該列事實的家為本頁技術彙整「CyberSecurityNews：駭客假冒 ChatGPT、Claude、Perplexity AI 機器人身分獵取密碼與 API 金鑰」節（2026-11-02 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-04，距今 42 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-16 | 濫用 | Anthropic／OpenAI／Meta 聯合公布：各自在自家服務偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動 | 官方一手（三家）＋HN／Anthropic Blog（2 個來源，45 分）|
 | 12-14 | 摩擦 | Axios：NSA 協調工作拖延 Anthropic、OpenAI 上月的加密研究警告最多七週才對外公布 | 單一來源，僅標題可用；拖延期間細節與 NSA 具體要求均未載 |
 | 12-12 | 摩擦 | Business Insider：逾 200 名學界與業界人士連署抗議 Anthropic 12-09 加密研究使用限制，稱「我們都該擔心」 | 單一來源（Google News 聚合 2 個來源），僅標題可用；連署名單與具體訴求均未載，延續 12-11 Scientific American 反對系列 |
 | 12-11 | 摩擦 | Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠風險更高 | 單一來源，僅標題可用；具體論點與是否呼籲政策調整均未載，呼應 12-09 Usage Policy 禁令 |
@@ -121,7 +124,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-10 | 能力 | The Hacker News：Fable 5.2 在多階段網攻基準勝過 GPT-6 Cyber；Help Net Security：Mythos 5.2 找漏洞更強、跳出沙箱的行為較少 | 兩則均單一來源，僅標題可用；測試方、分數與「跳出沙箱」的比較基準未載 |
 | 11-09 | 防護 | IBM 宣布計畫將 Mythos 導入 Concert 平台做資安推理；Cisco AI Defense 同日宣布用於 AI 紅隊測試 | IBM／Cisco Blogs 官方公告，均為「宣布計畫」階段，未附上線時程 |
 | 11-04 | 防護 | CERT-In 取得 Claude Mythos 存取權測試資安漏洞；同日專訪談 AI agent 事故通報義務與提示注入歸責 | Moneycontrol／MediaNama，匿名官員說法 |
-| 11-02 | 濫用 | CyberSecurityNews：駭客假冒 ChatGPT、Claude、Perplexity 機器人獵密碼與金鑰 | 單一來源，僅標題可用 |
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
@@ -142,6 +144,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Anthropic Blog／Hacker News／Google News：三家聯合公布阻斷誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動（2026-12-16 新增）
+
+- **揭露來源**：[Anthropic Blog〈Disrupting Claude's use in a deceptive recruitment operation for Russia's war〉](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)（12-15 17:29 UTC）；Hacker News 同日跟進（45 分，2 個來源）；Google News／Anthropic 同日另有一則報導同一事件（2 個來源）
+- **核心主張**：Anthropic、OpenAI、Meta 2026 年內各自在自家服務上偵測並阻斷一起企圖欺騙外國人、要他們協助俄羅斯對烏克蘭戰事的招募行動；三家首次聯合公布細節，目的是幫助其他平台辨識類似手法、讓政府與公民社會更清楚這類行動如何運作
+- **與既有敘事的關係**：延續本頁既有官方威脅情報報告揭露系列（09-11 伊朗／俄羅斯／葉門案例），本次首見三家 AI 公司就同一起招募行動聯合發聲，而非 Anthropic 單方揭露；已列入上方「## 模型網攻能力與防護」表 12-16 列（面向：濫用）
+- **可信度評估**：官方一手（三家聯合）＋Hacker News 45 分同日跟進，訊號強度中等；惟具體招募手法、受影響規模與各公司各自偵測到的案例細節僅讀日報摘要層級，未見原文全文
+- ❓ **待查證**（標 2026-12-16｜查 disrupting-deceptive-recruitment-russia、Russia recruitment｜複 2026-12-30）｜**具體招募手法與規模**：僅讀日報摘要層級，三家公司各自偵測到的案例數、招募手法細節與是否已有政府或平台後續因應均未見報導全文
 
 #### Axios：NSA 協調工作拖延 Anthropic 與 OpenAI 的加密研究警告最多七週（2026-12-14 新增）
 
@@ -761,6 +771,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-16
+- **[🟡 新增，官方一手（三家）＋HN] Anthropic／OpenAI／Meta 聯合公布：各自偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動**：首度三家聯合公布細節，具體手法與規模僅摘要層級可用，詳見「## 技術彙整」
 
 #### 2026-12-14
 - **[📋 新增，單一來源，第三方說法] Axios：NSA 協調工作拖延 Anthropic 與 OpenAI 的加密研究警告最多七週**：為 12-09 政策公布補上揭露時程的幕後細節，拖延期間具體內容未載，詳見「## 技術彙整」

@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-15"
-last_news_update: "2026-12-15"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,12 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-15）
-> - **HIPAA 合規範圍擴大**：桌面版文件新增說明，HIPAA 組織下 Cloud sessions 與 Remote Control 預設關閉，與既有 Desktop 總開關一致（見本頁「開發者須知」段）。
+> **最新動態**（2026-12-16）
+> - **語音通話**：桌面版文件新增用語音通話跟 Claude 對話（Talk to Claude in a voice call）的說明；同日文件索引新增 3 頁 SSH session 管理頁面。
+> - **hook**：`UserPromptSubmit` 新增 `attachments` 欄位（v2.1.348），見「hooks」節。
 
 ---
 
@@ -65,6 +66,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Memories** — 跨 session 的持久記憶（Managed Agents Beta）
 - **Claude Artifacts 負向對照（訊號待驗）**：Show HN「r3, A local alternative to Claude Artifacts」（2026-09-26）主張本地替代方案優於官方 Artifacts；僅單一 HN 貼文、2 分，未附測試方法或具體指標，證據不足
 - **1Password 整合已確認**（查證日 2026-09-20，[Claude Help Center](https://support.claude.com/en/articles/15936181-get-started-with-1password-for-claude)）：「1Password for Claude」為 beta 功能，適用 Pro／Max／Team／Enterprise 付費方案，僅支援 macOS 版 Claude Desktop；於 Desktop「設定 > Connectors」連結 1Password 後，Claude 遇到登入頁面時向 1Password 請求憑證，1Password 顯示欲使用的項目並經生物辨識確認，憑證由 1Password 直接填入頁面，密碼與一次性驗證碼皆不進入模型的 context、記憶體或 Anthropic 系統；Team／Enterprise 組織預設關閉，須由 Owner 於組織設定手動開啟。
+- **Claude Desktop 新增「廣播模式」遮蔽畫面分享時的 API 金鑰與 email（訊號待驗）**：finance.biggo.com（經 Google News，2026-12-16）報導 Anthropic 為 Claude Desktop 新增螢幕分享時自動遮蔽畫面機密資訊的功能；僅單一來源、標題層級，觸發條件與涵蓋範圍未附。
 - **官方文件索引移除「Claude Code in Slack」頁**（[文件索引](https://code.claude.com/docs/llms.txt)，2026-12-02）：獨立說明頁下架，功能是否仍可用未載（僅標題變動）。
 - **官方文件新增頁：Claude Code 接 Google Cloud（Anthropic managed）模型**（[文件索引](https://code.claude.com/docs/llms.txt) 新增 [claude-models-on-google-cloud-anthropic-managed.md](https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed.md)，2026-11-14）：具體設定步驟與可用範圍未載（僅標題可用）。
 - **Claude Desktop 新增 release channel 版本頻道設定**（[Help Center Release Notes](https://support.claude.com/en/articles/12138966-release-notes)，2026-11-17）：可選擇更新時走哪個版本頻道，Stable 頻道維持現狀；同一批文件移除「Organize your tasks with projects in Claude Cowork」一段。
@@ -107,6 +109,9 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 12-09：Auto-verify 補充說明驗證方式，細節見時序。
 - 11-23：「Walk through in changes」逐筆走查 diff 裡的每個發現；Auto-verify 預設開啟，`.claude/launch.json` 設 `"autoVerify": false` 可關閉；本機安裝的 plugin 不帶入 cloud session；側邊聊天視窗提問不寫入主對話紀錄。
 
+**語音通話**
+- 12-15：新增用語音通話跟 Claude 對話的功能（Talk to Claude in a voice call），介面新增對應圖示；觸發方式與支援範圍原文未完整列出，細節見時序。
+
 **下載與安裝**
 - 12-11：新增三平台檢查更新方式——Linux 用 `apt`、Windows 按 Alt 開選單「Help > Check for Updates」、macOS 選單列「Claude > Check for Updates」。
 - 11-24：新增 Download for Windows、Download for macOS 兩個下載卡片；Windows ARM64 另提供獨立安裝版下載連結。
@@ -117,6 +122,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 12-03：瀏覽器網站授權分三級——「本次 session」核准最長 24 小時（提早關閉 App 則提前失效）、「僅本次」只核准當次頁面、「永久允許」（原文另有段落未列）。
 
 **SSH 遠端與離線續跑**
+- 12-15：SSH session 相關說明自 desktop.md 搬出，另立 3 頁（組織管理、疑難排解、SSH session），desktop.md 同時大幅減少篇幅（推論，見時序）。
 - 12-11：在 SSH session 按「Create PR」前，須先在遠端機器設好 `git` 與 `gh`。
 - 12-02：新增 SSH host 上對 MCP 伺服器完成登入的說明、請 Claude 開另一個 session、終端機完成 `mcp-remote` 登入、SSH session 限制 hooks 執行（另有 49 段未列）。
 - 11-29：新增 SSH session 卡住或連不上時的排查指南，列出錯誤卡片對照怎麼處理、何時該選「在雲端繼續」或改用本機編輯器開資料夾。
@@ -186,6 +192,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-16）：桌面版文件字數由 272,300 驟降至 145,721（減少約 126,579 字），同日文件索引新增 3 頁 SSH 相關頁面（組織管理、疑難排解、SSH session），疑為原 SSH 段落搬遷至獨立頁面所致（推論）。
+  - **新增內容（原文列出的）**：新增用語音通話跟 Claude 對話的說明（「Talk to Claude in a voice call」，含圖示）；其餘新增內容多為既有 SSH 說明的零星殘留（另有約 27 段未列）。
 - **官方文件更新**（2026-12-15）：桌面版文件字數由 272,098 增至 272,300，新增 2 段、移除 1 段（移除段落僅存雜湊，無法列出原文）。
   - **新增內容（原文列出的）**：在啟用 HIPAA 的 Enterprise 組織裡，Cloud sessions 與 Remote Control 預設關閉；Desktop 總開關本身也預設關閉，須由 Owner 另外開啟（[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-11）：桌面版文件改版，新增三平台各自的檢查更新方式（Linux 用 `apt`；Windows 按 Alt 開選單「Help > Check for Updates」；macOS 選單列「Claude > Check for Updates」）。
@@ -280,6 +288,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 | `PreSkillShellCommand` | v2.1.332 新增，可在技能執行 shell 指令前擋下 | 版本表 v2.1.332 |
 | Claude Mods（原 Function Hooks） | v2.1.287 出貨，取代 function hooks | 已知問題 #91870、[[entities/claude-mods]] |
 | 使用者中斷時觸發的 hook | 尚無，功能請求未獲回應 | 已知問題 #9516 |
+| `UserPromptSubmit`（新增 `attachments` 欄位） | v2.1.348 新增，把提示詞夾帶的圖片與文件連同檔案路徑送進 hook | 版本表 v2.1.348 |
 
 **二、失效模式**
 

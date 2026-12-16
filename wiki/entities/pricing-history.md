@@ -33,10 +33,11 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-10
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **最新動態**（2026-12-10）
+> **最新動態**（2026-12-16）
+> - **Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落**：同日 CRN 報導 Claude reseller 方案於亞洲首波上線，兩者時間點相符，推測為同一發布的官方頁面與媒體報導兩種呈現（推論）
 > - **Plans & Pricing 頁新增「Claude Duet」段落（private beta，邀請制）**：內含於 Pro、Max、Ultra、Team 方案，用量算進既有方案上限、無獨立計費
 > - **GitHub Issue #47509（Team 方案高階席位提案）互動量升至 212 👍、79 留言**，延續 10-31 的 195／70，官方回應與時程仍未見
 
@@ -46,6 +47,7 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 
 官方已確認、會改到帳單的，新的在上；每條的現行規則住母頁，這裡只記什麼時候變。⚠️＝不必你操作就會改到帳單。
 
+- **12-16｜Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落**：CRN 同日報導 reseller 方案亞洲首波上線，資格門檻、佣金與 reseller 地區清單均未載。見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **12-10｜Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：無獨立計費，用量算進既有方案上限——Pro、Max、Ultra、Team 名下使用都吃同一份既有額度，非額外配額。見 [[entities/pricing#我的方案現在有什麼]]
 - **11-23｜Claude Ship 的 Code Review、PR Steward、Approvals 按 token 從組織 usage credits 扣** ⚠️：不含在 Team／Enterprise 方案用量內，Approvals observe 模式也計費，PR Steward 未設上限前無自己的花費上限。見 [[entities/pricing#當前生效的計費規則]]
 - **11-11｜usage credits 說明頁再改版：購買一律不可退款（含取消訂閱或刪除帳戶）**；官方頁字數 10,373→10,786，「Monthly API credits for Max, Ultra, and Team plans」段落被移除。見 [[entities/pricing#當前生效的計費規則]]
@@ -71,6 +73,13 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 ---
 
 ## 定價與促銷（模型定價、方案設計）
+
+#### 2026-12-16：Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落
+
+- **Official Docs 異動（diff 偵測）**：[claude.com/pricing](https://claude.com/pricing) 字數 24,743→24,803，新增 2 段：「More for enterprises」下的 Claude Partner Network（企業經銷商／reseller 方案）；Startup program。
+- **同日來源**：CRN 報導 Anthropic 推出 Claude 經銷商（reseller）方案、首波先在亞洲上線（Google News/CRN，2026-12-15，僅標題可用）；與官方頁面異動時間點相符，推測為同一發布的官方頁面與媒體報導兩種呈現（推論）。
+- **未載**：Partner Network／Startup program 的具體資格門檻、佣金或折扣結構、reseller 地區清單；CRN 報導除標題外無其他細節。
+- 現行事實若查證屬實，將移入 [[entities/pricing#我的方案現在有什麼]] 或當前生效的計費規則。
 
 #### 2026-12-10：Plans & Pricing 頁新增「Claude Duet」段落——private beta，邀請制，無獨立計費
 

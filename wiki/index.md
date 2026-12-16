@@ -93,6 +93,7 @@
 | [[entities/amir-salek]] | person | 👤 人物 | active | Google TPU 專案創辦人（2013–2022，經手前七代）；2026-08 加入 Anthropic compute 團隊，向 James Bradbury 匯報（Bloomberg 查證 2026-09-06）|
 | [[entities/evan-hubinger]] | person | 👤 人物 | active | Anthropic 安全研究員；2026-09-09 公開估計 AI 十年內導致人類全滅機率逾 10%（BBC 具名報導） |
 | [[entities/jack-clark]] | person | 👤 人物 | active（單一來源）| Anthropic 共同創辦人；2026-09-15 向 BBC 稱 AI「緊急關閉開關」未來或需強制、向 NPR 稱放緩開發是「集體行動難題」；10-09 WSJ 稱「另一位共同創辦人」修補形象，未具名、不指向本人（詳見頁內標記） |
+| [[entities/david-sacks]] | person | 👤 人物 | active（單一來源）| 川普政府 AI 與密碼貨幣事務負責人；2026-12-15 向 Fox News 稱 Anthropic 的「AI 偽善需要被點名」（政策論辯另一方） |
 | [[entities/jacob-coxon]] | person | 👤 人物 | active（單一來源）| 前 OpenAI／Anthropic pretraining 研究員；2026-09-09 指控兩家公司衝向自我改進超級智能，2026-10-10 稱九成把握中國間諜已滲透美國 AI 公司 |
 | [[entities/joe-benton]] | person | 👤 人物 | active | 前 Anthropic 安全研究團隊負責人；2026-09-10 接受 NBC News 首次專訪，警告先進 AI 研究進展恐失控 |
 | [[entities/josh-engels]] | person | 👤 人物 | active | 前 Google DeepMind AI 安全研究員；2026-09-10 接受 NBC News 首次專訪，稱「這裡面沒有大人在把關」|

@@ -494,3 +494,5 @@
 {"id": "H-2166d7", "closed": "2026-12-15", "status": "void", "by": "主編", "result": "今日條目無 The Register 合約修改事件的功能面細節後續"}
 {"id": "H-46b0f4", "closed": "2026-12-15", "status": "void", "by": "主編", "result": "community-tech-patterns 三個新節點皆為第三方社群工具，不符 anthropic-product-matrix 收錄範圍"}
 {"id": "H-d2848e", "closed": "2026-12-15", "status": "void", "by": "主編", "result": "今日條目無 Vite 漏洞官方修補版本後續"}
+{"id": "H-d80fd2", "closed": "2026-12-16", "status": "done", "by": "功能", "result": "背景 agent 狀態列每 30 秒重傳逐字稿的已知問題，entities/claude-code-known-issues.md 既有條目補入 2026-12-15 dev.to 後續量化證據：自估省 16.4% 花費／19.7% API 請求，非帳單數字、單一來源、無第三方覆核，未變更狀態符號"}
+{"id": "H-7abd8f", "opened": "2026-12-16", "from": "社群", "to": "功能", "page": "entities/claude-code-features", "note": "評估 topics/community-integrations、topics/community-tech-patterns 今日新增 3 個 MCP/agent 節點（eyfel/mcp-server-solidworks、trina-app/trina-ax、sepehr071/iran-mcp）是否該補進 official-community-gap.md 產品化矩陣", "status": "open"}

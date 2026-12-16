@@ -31,12 +31,12 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **最新動態**（2026-12-15）
-> - **戰略合作**：Anthropic 推出南韓、日本經銷商（reseller）計畫，並擴大與三星、LG 的合作，均僅標題可用
-> - **算力**：Bloomberg 報導 Anthropic 為資料中心相關債務提供罕見的利息成本補貼，延續 12-10 Nscale 融資卡關報導，首度出現具體應對機制，僅標題可用
+> **最新動態**（2026-12-16）
+> - **算力**：Decrypt 報導 Anthropic 敲定約 19 億美元的澳洲資料中心交易，消息帶動股價上揚，僅標題可用；股價面判讀見 [[topics/market-signals]]
+> - **戰略合作**：Pipe17 取得 Anthropic 已驗證訂單管理系統（OMS）資格；CRN 另行報導南韓／日本 reseller 方案（與 12-15 既有記錄疑為同一事件的另一來源），均僅標題可用
 
 ---
 
@@ -62,6 +62,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 | 對手方 | 金額與期限（日期） | 狀態 | 對可用性或價格的影響 |
 |---|---|---|---|
+| 澳洲資料中心（未具名業者） | 約 $19 億美元，期限未見（12-15） | 已簽（Decrypt 報導，僅標題可用） | 目前無可見後果。下一個觸發點：交易對象身分、完工時程 |
 | 發電業者（未具名，燃氣機組） | 約 $34 億，供應 AI 資料中心燃氣發電，期限未見（11-08） | 已簽（FT 報導，Reuters／Bloomberg 同日轉述） | 目前無可見後果。下一個觸發點：機組上線時程、供電方身分 |
 | Nscale（第二筆） | 約 $450 億（媒體稱，10-20），條款與年期未見 | 磋商中轉縮減：Nscale 傳因融資卡關於 12-09 啟動「managed ramp-down」（Yahoo Finance／Bloomberg／WSJ，12-10） | 目前無可見後果。下一個觸發點：是否簽約、撤回或恢復建置 |
 | Nscale（第一筆） | 合計最多約 $446 億（S-1/A，08-25 簽）；460 MW（媒體稱）；Nscale 全部客戶合約共 1,030 億，含 Microsoft | 已簽 | 目前無可見後果；第二筆金額同為 $450 億，與此筆獨立 |
@@ -129,7 +130,8 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **資本支出的量級（本頁計算，2026-08-29）：** Nscale 單筆 450 億美元（08-28）是多年期合約總額、年期未見，不能拿去跟一年的營收（年化 650 億）直接相比；同月另有 AMD、Nvidia 兩筆算力布局、13 億美元私募信貸（08-19）與 Bastrop County 洽租（08-25）。循環融資質疑見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **其餘合作（新的在上）** — 未列入上表者每筆一行：
-- **Anthropic（南韓、日本經銷商計畫）**（2026-12-15）：Kyodo News 旗下 Japan Wire 報導 Anthropic 在南韓與日本推出 Claude AI 經銷商（reseller）計畫，實際經銷夥伴與條款未見報導（Google News/Japan Wire by Kyodo News）
+- **Pipe17**（2026-12-15）：The Des Moines Register 報導 Pipe17 成為首家「Anthropic 已驗證」訂單管理系統（OMS），使 Claude 能取得完整訂單脈絡，具體整合範圍未見報導（Google News/The Des Moines Register）
+- **Anthropic（南韓、日本經銷商計畫）**（2026-12-15）：Kyodo News／Japan Wire 報導推出 Claude AI 經銷商計畫，夥伴與條款未載；CRN 同日報導同一波方案，稱亞洲首波上線（推論為同一事件）（Google News/Japan Wire by Kyodo News；Google News/CRN）
 - **Samsung、LG**（2026-12-15）：The Korea Herald 報導 Anthropic 透過與三星、LG 的合作擴大 Claude 觸及範圍，合作產品線與時程未見報導（Google News/The Korea Herald）
 - **Zocks**（2026-12-15）：The Paypers 報導 Zocks 服務正式上架 Anthropic 的 Claude Marketplace，功能範圍與上線時程未見報導（Google News/The Paypers）
 - **PROLIM**（2026-12-14）：The Des Moines Register 報導工程軟體顧問公司 PROLIM 取得 Anthropic Select 夥伴資格，延續 Simform、Tenth Revolution Group 等同系列認證，具體權益未見報導（Google News/The Des Moines Register）
@@ -323,9 +325,11 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ### 2026-12
 
 #### 2026-12-15
-- **[戰略合作] Japan Wire by Kyodo News：Anthropic 在南韓與日本推出 Claude AI 經銷商（reseller）計畫**：詳見「其餘合作」清單，實際夥伴與條款未見報導（Google News/Japan Wire by Kyodo News）
+- **[算力] Decrypt：Anthropic 敲定約 19 億美元澳洲資料中心交易，消息帶動股價上揚**：交易對象與完工時程未見報導，見 [[#算力與資金從哪來]]；股價面判讀見 [[topics/market-signals]]（Google News/Decrypt）
+- **[戰略合作] Japan Wire by Kyodo News：Anthropic 在南韓、日本推出 Claude 經銷商計畫**：詳見「其餘合作」清單；CRN 同日報導同一波方案稱亞洲首波上線，疑同一事件（推論）（Google News/Japan Wire by Kyodo News；Google News/CRN）
 - **[戰略合作] The Korea Herald：Anthropic 透過三星、LG 合作擴大 Claude 觸及範圍**：詳見「其餘合作」清單，合作產品線與時程未見報導（Google News/The Korea Herald）
 - **[戰略合作] The Paypers：Zocks 服務正式上架 Claude Marketplace**：詳見「其餘合作」清單，功能範圍未見報導（Google News/The Paypers）
+- **[戰略合作] The Des Moines Register：Pipe17 成為首家「Anthropic 已驗證」訂單管理系統（OMS），使 Claude 取得完整訂單脈絡**：詳見「其餘合作」清單，具體整合細節未見報導（Google News/The Des Moines Register）
 
 #### 2026-12-14
 - **[算力] Bloomberg：Anthropic 為資料中心相關債務提供罕見的利息成本補貼**：延續 12-10 Nscale 融資卡關報導，首度出現具體應對機制，補貼規模與涵蓋範圍未見報導，見 [[#算力與資金從哪來]] Nscale 列（Google News/Bloomberg.com）

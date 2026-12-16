@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "beta（Web／Desktop）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-14"
-last_news_update: "2026-12-14"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "beta"
 matrix_role: "功能"
 days_since_news: 1
@@ -35,11 +35,11 @@ Anthropic 的 artifacts 分享頁，讓同事做的東西能直接瀏覽、使�
 **對照角色：** 功能（Claude Artifacts 專屬，入口：Explore 頁）
 **別名：** Explore
 **首次出現：** 2026-12-09
-**最後更新：** 2026-12-14
-**最後新聞更新：** 2026-12-14
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **最新動態**（2026-12-14）
-> www.trendingtopics.eu 報導將 Explore 定位為「給 vibe-coded apps 的 App Store」，陳列規則與審核機制未載（僅標題）。
+> **最新動態**（2026-12-16）
+> 9to5Mac（2026-12-15）報導 Explore 新增可認領個人使用者名稱的功能，僅標題層級，細節未附。
 
 ---
 
@@ -76,11 +76,13 @@ Anthropic 的 artifacts 分享頁，讓同事做的東西能直接瀏覽、使�
 - Hacker News（155 分，經 HN Repo Bridge 二次收錄，2026-12-09）
 - TechCrunch、9to5Mac（2026-12-09 同日跟進報導，僅標題層級）
 - www.trendingtopics.eu（經 Google News 轉載，2026-12-14，僅標題層級）
+- 9to5Mac（2026-12-15 追蹤報導「claim your username」，僅標題層級）
 
 ## 歷史記錄
 
 | 日期 | 事件 |
 |---|---|
+| 2026-12-15 | 9to5Mac 追蹤報導新增可認領個人使用者名稱功能，僅標題層級，細節未附。 |
 | 2026-12-14 | www.trendingtopics.eu 報導定位為「給 vibe-coded apps 的 App Store」，陳列規則與審核機制未載（僅標題）。 |
 | 2026-12-09 | 官方推出 Explore，Team／Enterprise 有團隊專屬頁（Enterprise 預設關閉），另有不對歐盟／英國開放的公開頁；Web／Desktop beta。 |
 | 2026-12-09 | Hacker News 155 分；TechCrunch、9to5Mac 同日跟進報導。 |

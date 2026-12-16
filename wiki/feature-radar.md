@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-15
+**最後更新：** 2026-12-16
+
+> **本日熱度更新**（2026-12-16）
+> 新增 2 條：Claude Code 桌面版「用語音通話跟 Claude 對話」（官方文件新增說明＋TradingView 跟進報導，🔥、⏳ 觀望）、`UserPromptSubmit` hook 新增 `attachments` 欄位（v2.1.348，🔥、⚡ 有條件推薦）。兩者熱度皆僅 🔥，不夠格進榜，「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-15）
 > 新增 2 條：Claude Code `/eval-builder`（v2.1.347，beta、限付費方案，可用過去 PR 測 `/code-review` 規則調整效果，🔥、⏳ 觀望）、anthropic-sdk-python v2.21.0（刪除回應棄用 `id`、改用 `skill_id`／`message_batch_id`，🔥、⏳ 觀望）。兩者熱度皆僅 🔥，不夠格進榜，「⭐ 現在值得跟的三件」維持不動。
@@ -48,6 +51,8 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Code 桌面版語音通話**（Talk to Claude in a voice call，官方文件新增說明，觸發方式未載） | 2026-12-15 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **UserPromptSubmit hook `attachments` 欄位**（v2.1.348，傳入提示詞夾帶的圖片與文件路徑） | 2026-12-15 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code `/eval-builder`**（v2.1.347，beta，限付費方案，可用過去 PR 測 `/code-review` 規則調整效果） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta（限付費方案） |
 | **anthropic-sdk-python v2.21.0**（⚠️ 刪除回應棄用 `id`，改用 `skill_id`／`message_batch_id`） | 2026-12-14 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.346**（macOS `sandbox.allowNewRepositories`，沙盒化指令可 clone／新建 git repo；`claude plugin uninstall` 新增警告提示） | 2026-12-11 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -279,6 +284,43 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Code 桌面版：用語音通話跟 Claude 對話
+**發布：** 2026-12-15（官方文件新增說明） | **狀態：** 正式發布
+
+**是什麼：** 在 Claude Code 桌面版用語音通話直接跟 Claude 對話，不必打字。
+
+**為何熱：** 官方桌面版文件（desktop.md）新增專節說明；TradingView（經 Google News）同日跟進報導；同批文件索引新增 3 篇 SSH session 管理頁面（組織層級管理與疑難排解）。
+
+**現在要試嗎：** 想用講的跟 Claude 互動、不想打字的人可以試；官方原文僅片段可用，觸發方式、支援語言與涵蓋平台未載。
+
+**快速上手：**
+```
+Claude Code 桌面版 → 點擊介面上的「Talk to Claude」語音圖示（五條直向線）→ 開始語音通話
+```
+
+**注意事項：** 官方原文僅標題與一段可用，觸發條件、支援語言與是否計入額度未載；Beta／GA 狀態未明示。
+
+---
+
+### UserPromptSubmit hook 新增 attachments 欄位
+**發布：** 2026-12-15（v2.1.348） | **狀態：** 正式發布
+
+**是什麼：** `UserPromptSubmit` hook 的輸入新增 `attachments` 欄位，把提示詞夾帶的圖片與文件、以及每張圖片的檔案路徑一併送進 hook。
+
+**為何熱：** 隨 v2.1.348 release notes 公告；對寫 `UserPromptSubmit` hook、需要讀取使用者附件的開發者是直接可用的新能力。
+
+**現在要試嗎：** 已在寫或維護 `UserPromptSubmit` hook 的人可直接用；不寫 hook 的一般使用者無感。
+
+**快速上手：**
+```bash
+# UserPromptSubmit hook 腳本，讀 stdin JSON
+jq '.attachments'   # 取得本次提示詞夾帶的圖片／文件路徑
+```
+
+**注意事項：** 官方 release notes 僅提及欄位新增，未附完整 JSON schema；同版新增的幾個快捷鍵原文在列出「選取文字」相關項目後截斷，細節未附。
+
+---
 
 ### Claude Code `/eval-builder`
 **發布：** 2026-12-14（v2.1.347） | **狀態：** Beta（限付費方案）

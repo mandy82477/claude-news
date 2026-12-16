@@ -4,8 +4,8 @@ kind: "entity"
 type: "model"
 status: "active（現行世代為 Fable 5.2，2026-11-09 取代 5.1 成為預設；5.1 官方仍列 Active、退役不早於 2027-09-01（2026-11-14 查證）；Fable 5 仍為 Legacy，官方載明退役不早於 2027-06-09）"
 domain: "🤖 模型"
-last_updated: "2026-12-12"
-last_news_update: "2026-11-26"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "active"
 days_since_news: 19
 parent: null
@@ -33,11 +33,12 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 **領域：** 🤖 模型
 **別名：** Fable 5, Fable 5.1, Fable 5.2, Claude Fable 5.2
 **首次出現：** 2026-06-09
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-11-26
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **研究動態**（2026-11-21）
-> 黎曼猜想聲稱無傳統同行審查（媒體稱 Lean FRO 與 Mathlib Initiative 11-21 已認證其 Lean 證明）、黑洞物理兩題未經同行審查，驗證狀態總表見 [[topics/claude-research-results]]。
+> **研究動態與下一代傳聞**（2026-12-16）
+> - **研究動態**：黎曼猜想聲稱無傳統同行審查、黑洞物理兩題未經同行審查，驗證狀態總表見 [[topics/claude-research-results]]。
+> - **下一代傳聞**：部分使用者稱請求被導向未發布模型「Fable Next」，僅標題層級、待查證（見「下一代模型傳聞彙整」）。
 
 ---
 
@@ -51,15 +52,18 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 
 ## 下一代模型傳聞彙整
 
-兩則關於下一代 Claude 模型的訊號：「更強、對齊更好的未發布模型」已於 2026-11-08 由 Anthropic 研究文證實存在；另一則「更懂使用者意圖」官方查無對應頁面（見下方 🔎 標記；單一來源）。「Fable 5.5 下週發布」傳聞已失效：官方 2026-11-09 發布的是 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)（2026-12-05 查證）無 Fable 5.5；原傳聞見「歷史記錄」2026-10-18。
+三則關於下一代 Claude 模型的訊號：「更強、對齊更好的未發布模型」已於 2026-11-08 由 Anthropic 研究文證實存在；「更懂使用者意圖」官方查無對應頁面（見下方 🔎 標記；單一來源）；新增「Fable Next」路由傳聞待查證（見下方 ❓ 標記）。「Fable 5.5 下週發布」傳聞已失效：官方 2026-11-09 發布的是 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)（2026-12-05 查證）無 Fable 5.5；原傳聞見「歷史記錄」2026-10-18。
 
 - **「更強、對齊更好」的未發布模型（官方證實）**：Anthropic 2026-10-23 研究文自述有一款未命名內部研究模型，能力高於 [[entities/mythos|Mythos 5.1]]，並在英國 AISI 網安評測中攻擊進行時自發停手 67%（Opus 5.5 為 10%）。
   - 型號與發布時程未載，是否即「更懂意圖」傳聞中的模型無證據可判。來源與數據見 [[entities/mythos]] 2026-10-23。
 - **更懂使用者意圖的模型**：The Information 2026-10-19 稱 Anthropic 正準備一款更擅長讀懂使用者真實意圖的模型；單一來源，可信度低，無型號與時程，也沒有其他媒體跟進。
+- **「Fable Next」路由傳聞**：Crypto Briefing 與 TestingCatalog AI News 2026-12-16 各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型；兩篇報導僅標題層級，觸發條件與規模未附（見下方 ❓ 標記）。
 
 🔎 **查無官方**（標 2026-10-25｜查 Readies Model、Intentions Better｜複 2026-12-19）｜**The Information：Anthropic 準備更懂使用者意圖的模型**（2026-10-19 報導）：2026-11-08 查證，Anthropic 新聞室最新模型公告為 Haiku 5.5（[10-07](https://www.anthropic.com/news/claude-haiku-5-5)），無此款模型任何官方頁面；原文在付費牆內，媒體稱僅單一測試者說法、無型號、時程或規格，亦無第二來源獨立證實。2026-12-05 複查：官方 11-09 已發布 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，發布文有客戶稱其「理解每個提示背後的意圖」，但未提此傳聞，亦無法證明 5.2 即傳聞所指，故仍屬查無官方。
 
-兩則是否指同一款模型，目前無證據可判斷。
+❓ **待查證**（標 2026-12-16｜查 Fable Next｜複 2026-12-30）｜**部分使用者請求被導向未發布模型「Fable Next」**（2026-12-16 報導）：Crypto Briefing 與 TestingCatalog AI News 同日各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型，觸發條件、規模與官方說法均未見報導，僅標題層級、互動數 0。
+
+三則是否指同一款模型，目前無證據可判斷。
 
 ## 你現在拿到的是什麼
 
@@ -262,10 +266,18 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 - [Google News/Unite.AI：Levent Alpöge's Unverified Riemann Claim Puts Claude's Lean Code in Focus](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGlMcGRpVnRlX1BvLTV2eUp1U2VsRTR2RWNUekVld3BNekxoNWJLS0RMMExibkJKMzhjTm9aN1JIX0RSMzlSTTg1TnRMVzhrRVJYOWRKeWFlX3dIeVF6RlN2aWE2NDRDTzRJQ1hXa3h4d1BwcUY4QTR0My16cWFJdGZhbmdFaUlGbWFyNmo5MU9MeEMxMjNWTg?oc=5)（2026-11-20）
 - [Google News/The New Stack：Anthropic says Claude writes and reviews 90% of its team's code](https://news.google.com/rss/articles/CBMiakFVX3lxTFBubFFkd0ZmODhXb3FwN2tYNTRHT2hLbTdDZ0taWDJncU1OdTBqTmJ0eDQ0UGlfSUtTb0FLdXNtcUdncnZiMW1hc1N4ejVPWVk2SkRGajRndFRkTjExMXZwU1dZQXhEaGQteUE?oc=5)（2026-11-20）
 - [[news/2026-11-20]]
+- [Google News/Crypto Briefing：Claude Code users report requests routed to unreleased Anthropic model 'Fable Next'](https://news.google.com/rss/articles/CBMicEFVX3lxTE1RZzRnd0JXNnF3RGV0X1NhR2JtNTc1alJEUklRRTRybVBVM3o2QThNVEMwWWNYLUpUTVpzZEFmLWc3SWZ4dmJsWjhFdDItRmpVc1ByZVJOa3VmSGpfdnhrekt4WG9aRFpoa2RvbWxNZ18?oc=5)（2026-12-16，僅標題可用）
+- [Google News/TestingCatalog AI News：Testers say Anthropic is routing Fable 5.2 to Fable Next](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzhDSkYtSkNGbnRtUEtuLW9PNFRGWWdRU3ZfeXc3UkNqcFZpN3g4bnJpeGNKQWVRYkRSR1dheGd1LWlpTkZkblZKRGRJeENjNVMydzBEbGtWUE9YVFk0WW9pQVAtMWtydHZBWXhoRHZfZ0xOMWZUVHZIZXJrRkFFc1h3VW9QWWExUV9KbVpKaWNfZw?oc=5)（2026-12-16，僅標題可用）
+- [[news/2026-12-16]]
 
 ## 歷史記錄
 
 ### 解禁後（2026-07-01 起）
+
+### 2026-12
+
+#### 2026-12-16
+**「Fable Next」路由傳聞（兩家媒體同日報導，僅標題層級）**：Crypto Briefing 與 TestingCatalog AI News 各自報導部分 Claude Code 使用者發現請求被導向一個尚未發布的模型「Fable Next」；觸發條件與規模均未附，官方未回應，待查證見「下一代模型傳聞彙整」（[Crypto Briefing](https://news.google.com/rss/articles/CBMicEFVX3lxTE1RZzRnd0JXNnF3RGV0X1NhR2JtNTc1alJEUklRRTRybVBVM3o2QThNVEMwWWNYLUpUTVpzZEFmLWc3SWZ4dmJsWjhFdDItRmpVc1ByZVJOa3VmSGpfdnhrekt4WG9aRFpoa2RvbWxNZ18?oc=5)、[TestingCatalog](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzhDSkYtSkNGbnRtUEtuLW9PNFRGWWdRU3ZfeXc3UkNqcFZpN3g4bnJpeGNKQWVRYkRSR1dheGd1LWlpTkZkblZKRGRJeENjNVMydzBEbGtWUE9YVFk0WW9pQVAtMWtydHZBWXhoRHZfZ0xOMWZUVHZIZXJrRkFFc1h3VW9QWWExUV9KbVpKaWNfZw?oc=5)，2026-12-16）
 
 ### 2026-11
 

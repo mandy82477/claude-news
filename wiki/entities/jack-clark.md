@@ -34,24 +34,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 政策治理
 **為何追蹤：** Anthropic 對 AI 監管、緊急關閉開關與減速協調的政策說法
 **首次出現：** 2026-09-15
-**最後更新：** 2026-10-25
-**最後新聞更新：** 2026-10-25
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **AI 自我改進時間點預測提前至 2027 年**（2026-10-25）
-> The Decoder 報導，Jack Clark 將「AI 自我改進」出現時間點的預測提前到 2027 年；僅標題可用，原先說法未見報導。
+> **公開回擊「監管俘虜」指控**（2026-12-16）
+> Fortune 報導，Jack Clark 公開回擊外界指控 Anthropic 從事「監管俘虜」（regulatory capture）的批評；具體政策論辯見 [[topics/anthropic-government-policy]]，僅標題可用。
 
 ---
 
 ## 現況
 
-2026-10-25，The Decoder 報導（經 Google News），Jack Clark 將他對「AI 自我改進」出現時間點的預測，從原先說法提前到 2027 年（僅標題可用，原先說法與完整論述未見報導）。
-
-2026-10-17，Jack Clark 向政策制定者表示，AI 正快速進步，可能大幅提升美國 GDP（僅標題可用，Reuters，經 Google News）。
+2026-12-15，Fortune 報導，Jack Clark 公開回擊外界指控 Anthropic 從事「監管俘虜」（regulatory capture）的批評，具體論點未見報導（僅標題可用，政策論辯脈絡見 [[topics/anthropic-government-policy]]）。
 
 Jack Clark 現任 Anthropic 政策主管，此前已在 Anthropic 呼籲全球建立遞歸自我改進暫停機制時提出需要「brake pedal」（煞車踏板）的說法，完整脈絡見 [[topics/recursive-self-improvement]]。
 
 ## 核心論述
 
+- **回擊「監管俘虜」指控**（Fortune，2026-12-15）：公開回擊外界指控 Anthropic 以安全論述換取有利監管的批評，具體論點未見報導（僅標題可用）。
 - **AI 自我改進時間點預測提前至 2027 年**（The Decoder，經 Google News，2026-10-25）：將他對「AI 自我改進」出現時間點的預測，從原先說法提前到 2027 年（僅標題可用，原先說法與完整論述未見報導）。
 - **稱 AI 快速進步可能大幅推升美國 GDP**（Reuters，經 Google News，2026-10-17）：向政策制定者表示 AI 正快速進步、可能大幅提升美國 GDP（僅標題可用，完整論述未見報導）。
 - **AI 緊急關閉開關或需強制立法**（BBC 專訪，2026-09-15）：稱可由第三方查核的 AI「緊急關閉開關」未來或許需要強制實施；多數實驗室（含 Anthropic）已有各自的「拔插頭」方式，但立法者或許需要強制規範。
@@ -59,6 +58,7 @@ Jack Clark 現任 Anthropic 政策主管，此前已在 Anthropic 呼籲全球�
 
 ## 相關議題
 
+- [[entities/david-sacks]] — 白宮 AI 與加密貨幣事務顧問，同日（2026-12-16）公開指控 Anthropic 在 AI 政策立場上「偽善」
 - [[topics/recursive-self-improvement]] — AI 遞歸自我改進與全球暫停呼籲；本人先前提出「brake pedal」呼籲，10-25 將「AI 自我改進」出現時間點預測提前至 2027 年
 - [[topics/anthropic-government-policy]] — Anthropic 政府關係與 AI 監管立場
 - [[entities/dario-amodei]] — Anthropic CEO，2026-09-13 曾親自呼籲全球暫緩 AI 模型能力提升步調，論述方向與本人一致
@@ -66,6 +66,7 @@ Jack Clark 現任 Anthropic 政策主管，此前已在 Anthropic 呼籲全球�
 
 ## 參考來源
 
+- [Anthropic cofounder Jack Clark hits back at critics who accuse the company of 'regulatory capture' - Fortune](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWm85dTk0SU4ybldGLW5rQWVINTFLZGluSUQ4d3pscmdBclpqLUpVcHhfenhkLUtuakZlNWJONmVJOWUwYlJEcTl2bFU3ek5mYm9PUFVwYUVmR2tScjlaX2tiWjlBLVQ5RDNfV2pxVThkZE0yVWFmSGxnVG9VRWo1SWo4aEdzWVM5dldSTW9YYlBad1l0T0ZjV25WSl8zb1h0TTN1MS0tb2djTWJfYXBDSWx2aEJESTU5U1dVZkFJWTBKQQ?oc=5) — Google News／Fortune，2026-12-15 18:26 UTC（僅標題可用）
 - [Anthropic co-founder Jack Clark moves his prediction for self-improving AI forward to 2027](https://news.google.com/rss/articles/CBMitgFBVV95cUxQeE42UnAzeHB6THFVTDg3b04yczBhQnBqUmhzMzRGNUR1YzJ2TkxEVGtOS3F5NVh5TVhlVFY0b0VLRk1xNTk1TWJBYkVMZnlUOWVQR1d6eEtyem1UUlpPZER3cmFzaVB4UXREOEFUYmFuTDBmWTlSb1FVMlozcTNnRU54Ni1EMUMySkZrZ3FVVnZuN2ltTWNzNm5HaVdwMktiT3Z0ckNCaTktSnUxZ3diNzFjN2NxQQ?oc=5) — Google News／The Decoder，2026-10-25（僅標題可用）
 - [AI rapidly improving, could vastly boost US GDP, Anthropic's Clark tells policymakers](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbk9CdFVPN2k3VV9iLUx0SGxFc184WkJQSDVpNGhBTkxVUElnNmFvRk5YeHJNVjloYlFXZWY1MC1TQjBaT3RMSmJXQjl4YUU4X0ZDVllhRGR5T09ncE1vRTVhZVBqZGZYeE1kRG9jRVFram83dWZSd3N1eU9jeWpPckdNTTFyYV9jN1kxTHBWR3YycW1DRlVMU095QzMxVnVNb1RULVZPaXYtVlRaMlF4TEFEd1U4aFpySG83R3BMaDNXYlpPclE?oc=5) — Google News／Reuters，2026-10-17（僅標題可用）
 - [AI 'kill switch' may need to be mandatory, Anthropic co-founder tells BBC](https://www.bbc.com/news/articles/cqgk5e2j0gg8o) — BBC（經 Hacker News），2026-09-15
@@ -74,6 +75,7 @@ Jack Clark 現任 Anthropic 政策主管，此前已在 Anthropic 呼籲全球�
 
 ## 歷史記錄
 
+- 2026-12-15：Fortune 報導 Jack Clark 公開回擊外界指控 Anthropic 從事「監管俘虜」的批評，具體論點未見報導（僅標題可用，政策論辯脈絡見 [[topics/anthropic-government-policy]]）（來源：Google News／Fortune）
 - 2026-10-25：將「AI 自我改進」出現時間點預測提前至 2027 年（僅標題可用，來源：The Decoder／Google News）
 - 2026-10-17：向政策制定者表示 AI 正快速進步，可能大幅提升美國 GDP（僅標題可用，來源：Google News／Reuters）
 - 2026-10-09：🔎 **查無官方**（標 2026-10-09｜查 woke、另一位共同創辦人｜複 2026-12-19）｜**WSJ：匿名共同創辦人修補「覺醒」形象**：2026-10-24 查證、12-05 複查：anthropic.com/company 未載共同創辦人的政府公關角色，亦無具名媒體點名；**未具名者不得視為三人中任何一位**。

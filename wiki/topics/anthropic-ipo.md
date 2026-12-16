@@ -31,11 +31,12 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **最新動態**（2026-12-12）
-> - **指數納入**：Yahoo Finance 稱 12-21 納入 Nasdaq-100 屬指數重新平衡一環，CoreWeave 同批被剔除；權重與生效細節未見報導
+> **最新動態**（2026-12-16）
+> - **財務，僅標題可用**：Yahoo Finance 稱 Anthropic 燒錢規模達 1,250 億美元，問題被外界對 AI 的熱潮蓋過未受充分關注，燒錢組成與現金儲備均未附
+> - **治理與股權，僅標題可用**：CNBC 稱川普政府網路安全主管人選，曾協助五角大廈將 Anthropic 列入黑名單，後來卻投資了 Anthropic，投資時間點與金額均未附；監管面見 [[topics/anthropic-government-policy]]
 
 **怎麼讀這頁：** 上半是現況（五格表、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
 
@@ -364,6 +365,10 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-15
+- **[財務，僅標題可用] Yahoo Finance：Anthropic 燒錢規模達 1,250 億美元，問題被外界對 AI 的熱潮蓋過未受充分關注**：燒錢組成與現金儲備均未附（Google News/Yahoo Finance）
+- **[治理與股權，僅標題可用] CNBC：川普政府網路安全主管人選，曾協助五角大廈將 Anthropic 列入黑名單，後來卻投資了 Anthropic**：投資時間點與金額均未附，監管與黑名單面見 [[topics/anthropic-government-policy]]（Google News/CNBC）
 
 #### 2026-12-12
 - **[IPO 追蹤，僅標題可用] Yahoo Finance：Anthropic 納入 Nasdaq-100、CoreWeave 同批被剔除，屬指數重新平衡一環**：與既有 12-04「12-21 納入 Nasdaq-100」記錄同一事件，新增「CoreWeave 同批被剔除」細節；生效日期與對追蹤型基金的實際影響未附（Google News/Yahoo Finance）

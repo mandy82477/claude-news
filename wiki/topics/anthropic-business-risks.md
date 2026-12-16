@@ -31,11 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **最新動態**（2026-12-15）
-> - **商業風險／著作權**：Publishers Weekly 報導部分出版社將著作權和解金份額轉給作者，延續 15 億美元著作權集體訴訟和解案後續分配爭議，涉及出版社名單與金額比例未附，僅標題可用
+> **最新動態**（2026-12-16）
+> - **商業模式，僅標題可用**：CNBC 報導第三方 AI agent 測試新創完成 2 億美元融資輪，與 OpenAI、Anthropic 的 rogue agent 安全事件相關，公司名稱與融資細節未附；安全事件面見 [[topics/ai-agent-safety]]
 
 ---
 
@@ -220,6 +220,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 
 | 訊號 | 說明 | 來源 | 來源等級 |
 |------|------|------|------|
+| 第三方 AI agent 測試新創完成 2 億美元融資輪，與 OpenAI、Anthropic 的 rogue agent 安全事件相關 | CNBC 報導該新創與兩家公司的 rogue agent 安全事件有關聯，公司名稱與融資細節未附；安全事件面見 [[topics/ai-agent-safety]] | Google News/CNBC，2026-12-15 | 一級媒體 |
 | 著作權和解案首波賠付金額確認：Bloomsbury 獲 £7.2m（泰晤士報）／€8.6m（Euronews）| The Times、Euronews 跟進報導首波具體賠付金額，均稱歷史紀錄，後續還有更多賠償 | The Times、Google News/Euronews.com，2026-12-07 | 一級媒體 |
 | 訂閱補貼社群估算 13–40 倍 | 三個方法論（token-xray／modelplane.ai／Quesma）指向同一量級，最新 2026-09-06 | 社群計算，2026-05-28～09-06 | 社群估算 |
 | $200 方案月耗 API 用量 $6,000–$12,000（約 30–60 倍） | 播客來賓推算 Anthropic 獲利結構；推算方法與數據來源未附，僅標題可用 | Google News/TIKR.com，2026-12-12 | 傳聞 |
@@ -248,6 +249,9 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-15
+- **[商業模式，僅標題可用] CNBC：第三方 AI agent 測試新創完成 2 億美元融資輪，與 OpenAI、Anthropic 的 rogue agent 安全事件相關**：公司名稱與融資細節未見報導，安全事件面見 [[topics/ai-agent-safety]]，詳見「這些數字是誰說的」（Google News/CNBC）
 
 #### 2026-12-14
 - **[商業風險] Publishers Weekly：部分出版社將著作權和解金份額轉給作者**：呼應既有和解金分配爭議，詳見「這些數字是誰說的」細節區更新，涉及的出版社名單與金額比例未見報導（Google News/Publishers Weekly）

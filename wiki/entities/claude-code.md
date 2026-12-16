@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-15"
-last_news_update: "2026-12-15"
+last_updated: "2026-12-16"
+last_news_update: "2026-12-16"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 0
@@ -32,12 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-16
+**最後新聞更新：** 2026-12-16
 
-> **最新動態**（2026-12-15）
-> - **版本**：v2.1.347 新增 `/eval-builder`（beta，限付費方案），可直接用過去 PR 測 `/code-review` 規則調整有沒有用，詳見 [[entities/claude-code-releases|版本]]。
-> - **功能用法**：桌面版文件新增 HIPAA 組織下 Cloud sessions、Remote Control 預設關閉的說明，與既有 Desktop 總開關一致，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-16）
+> - **版本**：v2.1.348 新增 `UserPromptSubmit` hook 的 `attachments` 欄位（提示詞夾帶的圖片與文件路徑），詳見 [[entities/claude-code-releases|版本]]。
+> - **功能用法**：桌面版文件新增用語音通話跟 Claude 對話（Talk to Claude in a voice call）的說明，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -47,9 +47,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-15 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-15 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-15 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-16 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-16 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-16 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的
@@ -82,7 +82,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 含先前只有 latest 才有的寫入邊界設定（`blockWritesOutsideWorkingDirectories`，2.1.314）
   - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設模型（2.1.321）
   - **升上 stable 這一步本身就會改到既有行為**，升之前先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
-  - latest 多出來的是 2.1.333–347 的新功能（含 v2.1.340 自家雲端帳單破壞性變更、v2.1.346 macOS `sandbox.allowNewRepositories`、v2.1.347 新增 `/eval-builder`），逐版與通道見 [[entities/claude-code-releases]]
+  - latest 多出來的是 2.1.333–348 的新功能（含 v2.1.340 自家雲端帳單破壞性變更、v2.1.346 macOS `sandbox.allowNewRepositories`、v2.1.347 新增 `/eval-builder`），逐版與通道見 [[entities/claude-code-releases]]
 
 **近期平台與文件異動：**
 

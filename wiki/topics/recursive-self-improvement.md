@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-14
+**最後更新：** 2026-12-16
 **最後新聞更新：** 2026-12-06
 
-> **外界端：CBS《60 Minutes》Amodei 專訪稱「不知道模型怎麼運作」、滅絕風險「遠低於 10%」**（2026-12-14）
-> BBC／Bloomberg／Forbes 同日跟進，均僅標題層級轉述，見 [[topics/rsi-warnings-reactions]]。
+> **公司端：官方發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者；外界端：Amodei 稱失控 AI 最快 2027 年可能接管網際網路**（2026-12-16）
+> 兩則見 [[topics/rsi-company-disclosures]]、[[topics/rsi-warnings-reactions]]。
 ---
 
 ## 摘要
@@ -70,8 +70,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-12-12（The Decoder 稱新論文多數情境模擬 2029 年前現 AI「智慧爆炸」，僅標題可用） |
-| [[topics/rsi-warnings-reactions]] | 誰在示警、各方怎麼回：離職研究員、Amodei 與 Clark、川普與北京、批評者、非營利提告、匿名員工爆料 | 2026-12-14（CBS《60 Minutes》：Amodei 稱「不知道模型怎麼運作」、滅絕風險「遠低於 10%」） |
+| [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-12-16（官方發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者） |
+| [[topics/rsi-warnings-reactions]] | 誰在示警、各方怎麼回：離職研究員、Amodei 與 Clark、川普與北京、批評者、非營利提告、匿名員工爆料 | 2026-12-16（Axios：Amodei 稱失控 AI 最快 2027 年可能接管網際網路，僅標題可用） |
 | [[topics/recursive-self-improvement-archive]] | 2026-06 原始條目全文 | 2026-06 |
 
 新事件依主角分流：公司自己的揭露、數字、門檻、評估者寫進前者；外界的示警、批評、政府與法律反應寫進後者；判不出的先放下方「未歸類」，週更時分派。本頁只留 2026-06 的歷史摘要與原始條目連結。

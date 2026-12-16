@@ -10599,3 +10599,26 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：新開 1 筆——H-d80fd2（社群→功能，頁面 entities/claude-code-known-issues，請功能記者評估 Flamerix 回報的背景 agent 狀態列 token 燒耗機制是否列入已知問題）；結案 3 筆——H-2166d7（The Register 合約修改事件今日無後續，void）、H-46b0f4（community-tech-patterns 三節點皆第三方社群工具不符 anthropic-product-matrix 收錄範圍，void）、H-d2848e（Vite 漏洞今日無官方修補版本後續，void）。
 - devpractice 沉澱：候選 3 筆（entities/claude-code-known-issues #76727 跨 session 協調缺口；topics/community-tech-patterns AkaraChen/cc-remote 模型推理遠端架構；topics/community-skills VoltAgent/claude-code-skills 大型 skills 索引），本日無開發實務包檔、手冊寫入 0 則，基準線推進 b2ffe64→68ac164。
 - market 判讀：新增 2 則（IPO 進程第 48 則：ANT 股價鎖定期解禁前回升、與 OpenAI 差距縮小敘事並列；Nscale 算力合約規模第 5 則：Anthropic 為資料中心債務提供利息補貼），其餘商業/功能/模型分類包條目逐一核對六類判準後判定不寫（Plugins API GA、南韓日本經銷商、三星/LG 合作、Zocks 上架、Economic Index、Motley Fool 個股比較皆僅標題層級、無具體數字）。
+
+## 2026-12-16 Ingest
+
+- 來源日報：[[news/2026-12-16]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei.md、entities/jack-clark.md
+  - **功能**：entities/claude-code.md、entities/claude-code-known-issues.md、entities/claude-code-releases.md、entities/claude-code-features.md、topics/claude-code-experimental.md、entities/claude-explore.md
+  - **商業**：entities/pricing.md、entities/pricing-history.md、topics/anthropic-business.md、topics/anthropic-ipo.md、topics/anthropic-partnerships-compute.md、topics/anthropic-business-risks.md、topics/competitor-landscape.md
+  - **安全政策**：topics/rsi-company-disclosures、topics/rsi-warnings-reactions、topics/recursive-self-improvement（母頁）、topics/ai-agent-safety-cyber、topics/ai-agent-safety（母頁）、topics/anthropic-government-policy
+  - **模型**：entities/fable-5.md、topics/claude-research-results.md
+  - **社群**：topics/community-tech-patterns、topics/community-integrations、topics/community-tech-discussions
+  - **投資分析**：topics/market-signals-legal（＋母頁）、topics/market-signals-compute（＋母頁）、topics/market-signals
+- 新增頁面：entities/david-sacks.md
+- 摘要：今天最重要的是 Anthropic 官方政策部落格公布已把 METR 嵌入公司內部並呼籲 2027 年前立法強制全產業跟進、與 OpenAI／Meta 聯合揭露一起針對外籍人士的俄烏戰爭欺騙性招募行動；功能面新增 Claude Code 桌面版語音通話與 UserPromptSubmit hook attachments 欄位；社群端「Bring Back Buddy」請願累積 267 留言／2,136 讚；另有多家媒體報導部分使用者請求被導向未發布模型「Fable Next」、Anthropic 內部 agent 數量達員工 8 倍、澳洲 19 億美元資料中心交易。
+- 呈現品質：全部通過（人物記者 2 頁首次超限已修復；社群記者 1 頁首次超限已修復）
+- 品質備註：
+  - [人物] 記者驗證階段誤跑 `python scripts/build_web.py`，重寫建置產物；已隨 Step 4 正式 build 覆蓋，非資料問題
+  - [功能] Build Flags 原始資料連續第四版「名稱黏連」異常（2.1.341／346／347／348），6 個疑似未收錄旗標經 `build_flags_mentions.py` 驗證其實早於 2.1.262–301 已入表，本輪不列入追蹤表；真正新旗標名稱因摘要截斷無法辨識
+  - [商業] 回報 5 項待主編查證官方一手來源（Claude Auto 路由器存在性與省錢幅度、Partner Network／Startup program 資格門檻、AI 測試新創 2 億美元融資關聯、川普網安主管投資細節、Anthropic 1,250 億美元燒錢組成），本機承接：下次本機 session 視需要 WebFetch 查證
+- 分類回退：無
+- 轉知帳本：結案 1 筆——H-d80fd2（功能記者確認，背景 agent 狀態列 token 燒耗已知問題補入 2026-12-15 dev.to 後續量化證據）；新開 1 筆——H-7abd8f（社群→功能，請功能記者評估 3 個新 MCP/agent 節點是否補進 official-community-gap.md 產品化矩陣）
+- devpractice 沉澱：候選 4 筆（entities/claude-code-releases v2.1.347 `/eval-builder`；topics/community-integrations Piebald-AI/claude-code-lsps；topics/community-skills agent-sh/agnix＋skillland-io/skill-validator；topics/community-cost Flamerix 背景 agent 面板重傳後續），本日無開發實務包檔、手冊寫入 0 則，基準線推進 68ac164→9e4f3af
+- market 判讀：新增 3 則（州政府訴訟求法院叫停前沿 AI 開發；METR 嵌入＋2027 立法呼籲；澳洲 19 億美元資料中心交易帶動股價），ANT 標的列當日覆寫；其餘商業/功能/模型分類包條目逐一核對六類判準後判定不寫（Fable Next 傳聞、43,000-agent 內部規模、Reseller Program／Partner Network 官方文件、Pipe17 OMS 認證、Copilot Fusion Max 成本宣稱、$125B 燒錢媒體估算、IPO 帳單推測、川普網安主管投資皆非本頁六類收錄範圍或證據強度不足）
