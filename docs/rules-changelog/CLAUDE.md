@@ -69,3 +69,17 @@ Claude Code 程式本體裡先出現、未公告的 `CLAUDE_CODE_*` 旗標（每
 ## 2026-12-16（official_docs_watch：發行紀錄條目標題不受 5 條名額限制）
 
 使用者問「buddy 不是又回來了，為什麼沒收到更新」。Help Center release notes 12-15 的「/buddy is back」抓料有偵測到，但摘要只列字母序前 5 段，全是分類標籤，條目標題落在「另有 23 段未列」；日報同日還報請願「官方尚未回應」。`_diff_summary` 改為以日期開頭的段落排最前、新增方向另給 20 條名額。同頁同日被截掉的另外四條一併補登 `wiki/feature-radar.md`。詳見 `wiki/log.md` 同日 Query 條目。
+
+## 2026-12-17（全規則冗餘審查後，先修互相矛盾與斷鏈）
+
+使用者要求整體審查規則有無冗餘；六位審查員平行讀完全部規則，回報 70 處冗餘、27 處互相矛盾、11 處斷鏈。使用者裁定先修矛盾與過期的設計說明，冗餘之後再說。逐條對原文後改了 30 多處，重點：
+
+- 設計 skill 的 README 還在描述已退役的深色／紫色系統（漸層、8–12px 圓角、陰影），與 `.claude/rules/web-reader-design.md` 相反，且指向不存在的 `fonts/`、`assets/`、`source/`。整份改寫成指路，13.8KB 縮到約 3KB。
+- 日報 🔧 區塊沒內容時，`selection.md` 說省略、`format.md` 與 `check_digest_layout.py` 要求照寫；改成照寫 `> 本日無官方發布。`
+- 社群線月度蒸餾 `.claude/reporter-rules/community/weekly.md` 寫「轉呈使用者確認後才執行」，通用契約是主編核過直接執行；改成後者。
+- 數字與名稱跟不上現況：patterns 七個子頁→八個、八個積木→九個、週報凍結例外兩個→三個、lint 四段→五段、`/review-commands` 寫死 6 項檢查（實際 7 項，改為以腳本輸出為準）、模型頁「現行世代」寫死 Fable 5.1 與 Opus 5。
+- 指到搬走的節：`check_cell_limits.py`、`inquiry_bank.py`、`check_feature_radar.py` 的提示文字；`build_web.py` 行號；已不存在的 React 備份檔；已廢除的 `[加入:]` 版本戳。
+- `claude-md-edit.md` 自己對「沿革指路句」前後矛盾，統一成「至多留一句『沿革檔 日期』指路」。
+- 完成摘要的區塊名：`reader-digest` 還寫「📋 待使用者裁示」，現行只有「📋 需使用者端設定」；WARN 改交主編當輪處理。
+
+審查員回報但查證後沒改的：`.claude/reporter-rules/safety-policy/daily.md` 的「三樣」與 pages.md 的「五樣」不矛盾（五樣＝callout＋未歸類＋其餘三樣）；社群滿載讓位、功能熱度降溫由誰做兩條屬措辭差異；頁面長度 200／500／600 行三個門檻對應三個不同動作，留待使用者裁定要不要併。

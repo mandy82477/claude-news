@@ -48,7 +48,7 @@
 
 ## 🔧 技術更新
 
-僅 category=official 的條目（GitHub release、Anthropic Blog）。**若今日無任何 official 條目，完全省略此區塊，不可用 community 條目填充。**
+僅 category=official 的條目（GitHub release、Anthropic Blog）。**若今日無任何 official 條目，區塊標題照寫、下一行寫 `> 本日無官方發布。`（常設區塊不省略，`scripts/check_digest_layout.py` 會擋），不可用 community 條目填充。**
 
 ## 💰 付費方案動態
 

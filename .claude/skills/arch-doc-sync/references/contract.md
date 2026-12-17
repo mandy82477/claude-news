@@ -11,8 +11,6 @@
 | `docs/architecture-evolution.html` | 演進敘事（時間軸事件 + diagram A–F）| 只有「里程碑級」變動才加一筆事件 |
 | `docs/architecture.css` | 兩頁共用樣式（token + class）| **只有改設計（顏色/字體/間距）才動；改內容不碰** |
 
-> `docs/architecture-evolution-react.bak.html` 是舊 React 版備份，唯讀，不要拿它當範本。
-
 ## `.dgm-*` class 契約（`docs/architecture-current.html`）
 
 5 張圖各是一個 `#dgm-<key>` panel（overview / agg / ingest / lint / artifacts），用 `architecture.css` 的 class 畫：`.dgm-box`、`.dgm-step`、`.dgm-arrow`、`.phase--a/b/c`（a/c=success 綠、b=ochre）、`.dgm-row`。
