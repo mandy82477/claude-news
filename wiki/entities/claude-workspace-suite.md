@@ -8,12 +8,12 @@ last_updated: "2026-12-12"
 last_news_update: "2026-11-15"
 status_main: "beta"
 matrix_role: "功能"
-days_since_news: 31
+days_since_news: 32
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 31
-inbound_links: 15
+days_since_news_subtree: 32
+inbound_links: 14
 attribution_count: 2
 attribution_last: "2026-11-15"
 top_source: "anthropic-official"
@@ -22,7 +22,7 @@ pending_overdue: 0
 pending_next_review: "2026-12-19"
 pending_signalled: 0
 staleness_exempt: null
-signal: "⚠️ 高引用但停滯"
+signal: "休眠"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude 協作三件組（Whiteboards、Sheets、Data）

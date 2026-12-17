@@ -4,7 +4,7 @@ kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
 last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_news_update: "2026-12-17"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/community-tech-patterns"
