@@ -113,4 +113,4 @@
 
 ## topics/ai-eval-boundary-incidents
 
-評測越界事件（定義見 `topics/ai-agent-safety` 第 0 條路由表）的條目 prepend 進本頁 `## 技術彙整` 與 `## 時序`；母頁不留指標行，callout 需要時一句指過來。
+評測越界事件（定義見 `topics/ai-agent-safety` 第 0 條路由表）的條目 prepend 進本頁 `## 技術彙整` 與 `## 時序`；母頁 callout 需要時一句指過來。

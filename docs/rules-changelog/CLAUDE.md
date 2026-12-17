@@ -83,3 +83,24 @@ Claude Code 程式本體裡先出現、未公告的 `CLAUDE_CODE_*` 旗標（每
 - 完成摘要的區塊名：`reader-digest` 還寫「📋 待使用者裁示」，現行只有「📋 需使用者端設定」；WARN 改交主編當輪處理。
 
 審查員回報但查證後沒改的：`.claude/reporter-rules/safety-policy/daily.md` 的「三樣」與 pages.md 的「五樣」不矛盾（五樣＝callout＋未歸類＋其餘三樣）；社群滿載讓位、功能熱度降溫由誰做兩條屬措辭差異；頁面長度 200／500／600 行三個門檻對應三個不同動作，留待使用者裁定要不要併。
+
+## 2026-12-17（冗餘精簡：70 處審查發現的後續）
+
+同日矛盾修完後，使用者裁定冗餘也一併處理。分六區逐條對原文後精簡，45 個檔、淨刪約 9,000 字；做法是上層留完整版、下層改一句指路，被腳本、測試或 `.claude/review-registry.json` 依賴的字句不動。70 處中實作約 52 處。
+
+沒做的與原因：
+- 被 registry 同步配對看守的三處（`log-format.md` 與 `sweeps.md` 的回報行、`classification.md` 與 `dispatch.md` 的派工方式、`classification.md` 的回報九欄）：要先放寬配對才能刪，留待另案。
+- 改成指路後反而變長、或兩邊其實各有對方沒有的內容：四個 wiki skill 的「邊界」節、安全政策兩張現況表的共通條款、四線 daily 的「領域欄歸屬」句、週報編輯守則、`market/daily.md` 回報骨架。
+- `collection-scope.md` 被判重述根規則，查證後它才是被指路的本家，不動。
+- `scripts/weekly_stats.py`「後續規劃」是未做的計畫，不是過期規則，留給使用者決定。
+
+從規則正文移除、在此留底的沿革：
+- `shared-when.md` 大型頁面讀取策略：2026-10 拆頁前 `claude-code.md` 實測 86K token（「已知問題」節 41K）、2026-11 `claude-code-known-issues.md` 138K，以及寫死的大頁清單（改為現場用 `ls -S` 查）。
+- `daily-contracts.md`「表格放結論」：2026-08-27 可讀性掃描發現政策／商業／功能頁多表同病，自模型線 G/H 條提升為全站通用。
+- `web-reader-design.md`：`.search-modal` 陰影 2026-05-15 寫入、2026-09-20 移除；entity 清單 2026-07-04 改表格列；週報判準移除時刪掉的三個 CSS class 與 `weeklyCriterionText()`。
+- `news-pipeline` Phase C：2026-09-24 起改由本 session 執行，原因是派 agent 讀測試輸出實測 162k token，安靜模式後本 session 約 10k。
+- `selection.md` 選材門檻：檔尾附錄經冷讀者實測「存活率 0/9」後廢除。
+- `sweeps.md` 5c 清零制：2026-09-20 使用者裁示取消配額（原 Lane A 10／B 8，清完要 92 天、超過 30 天複查窗）；當日六記者一輪清掉 109 筆。
+- `community/weekly.md` tools 策展：2026-09-02 兩層併為單一決策表；2026-09-22 實測 6 處違規、第 15 波一次清掉 43 列（152→113）、Harness 與 Omar 由 ✅ 降 ⚡；2026-09-23 使用者裁決榜不再抄決策表；⚡ 過去無移出條件，80 列裡 74 列停在 2026-04／05。
+- `community/pages.md`、`models/pages.md`、`commercial/pages.md`、`market/weekly.md`：已執行完的封存與重判進度（2026-05～07 各月封存、opus-5 archive 建頁、公開版 S-1 於 2026-10-26 觸發並於 2026-11-02 重判 IPO 五格、計費切割風波 2026-11-02 死案歸檔、2026-09-12 回顧表改版的舊列處理）。
+- `wiki-reporter-features.md`：「近期單輪平均 14 次 Edit」。

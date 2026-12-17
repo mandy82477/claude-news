@@ -2,7 +2,7 @@
 
 改本目錄或 `.claude/agents/` 任何檔前，先 Read `.claude/rules/claude-md-edit.md` 與 `.claude/rules/dev-done.md`（這兩處不會自動載入它們）。
 
-wiki 記者 subagent 與 ingest／lint 主編**明文 Read** 的規則檔。**沒有自動載入**——放在這裡就不會佔用每個 session 的開場預算，要用的人自己讀。不帶 `paths:`（那裡沒有自動載入機制，帶了只是裝飾）。
+wiki 記者 subagent 與 ingest／lint 主編**明文 Read** 的規則檔。**沒有自動載入**——放在這裡就不會佔用每個 session 的開場預算，要用的人自己讀。不帶 `paths:`（理由見 `.claude/rules/claude-md-edit.md`「rules 檔必須有 `paths:` 範圍」）。
 
 ## 記者 × 檔案
 
@@ -33,12 +33,10 @@ wiki 記者 subagent 與 ingest／lint 主編**明文 Read** 的規則檔。**�
 | `shared-when.md` | 碰到才讀：大型頁面讀取策略、事實更正必回掃、待查證命中處置、轉知接手處置 |
 | `page-templates.md` | 建頁與格式：決策框架、蒐集邊界欄位、entities／topics 模板、命名與分類 |
 | `page-lifecycle.md` | 頁面活著以後：節名凍結、頁面拆分與階層、時段蒸餾與封存、警示觸發重構 |
-| `batch-edit.md` | 批次修改（`scripts/apply_edits.py`）的步驟與禁令。選用：目前只有功能記者在每日派工被要求讀（觸發條件在 `.claude/agents/wiki-reporter-features.md`「開始前必讀」第 5 項：本輪跨頁合計 ≥ 3 處）。試點已結案、不推其他記者，量測與結論在 `docs/workaround-register.md`「已收斂」段 |
+| `batch-edit.md` | 批次修改（`scripts/apply_edits.py`）的步驟與禁令。選用，觸發條件見 `.claude/agents/wiki-reporter-features.md`「開始前必讀」第 5 項 |
 
 ## 誰讀哪裡
 
-記者由 `.claude/agents/wiki-reporter-*.md` 的「開始前必讀」清單指名（`shared.md` ＋ `daily-contracts.md` ＋自己資料夾的 `daily.md`／`pages.md`／`weekly.md`，建頁時另加 `page-templates.md`，本輪改動 ≥ 3 處時另加 `batch-edit.md`；`pages.md` 一頁一節，只讀本次要動的頁的那幾節，不整檔讀）；ingest／lint 主編由 `.claude/skills/wiki-ingest/SKILL.md`、`.claude/skills/wiki-lint*/SKILL.md`、`.claude/commands/wiki-backfill.md` 等 command／skill 內文指名（分類與派工正典住 `.claude/skills/wiki-ingest/references/classification.md`，不在本資料夾）。教訓敘事一律住 `docs/rules-changelog/reporter-*.md`，不進 agent 讀取範圍。
-
-與 `.claude/rules/` 的分工：那裡放**主 session 自己會用到**、由 `paths:` frontmatter 觸發載入的規則（`claude-md-edit.md`、`web-reader-design.md`、`collection-scope.md`、`dev-done.md`）。
+記者的讀單以各自角色檔 `.claude/agents/wiki-reporter-*.md` 的「開始前必讀」為準，本檔不重抄（角色檔同時註冊為自訂 agent，供本機手動呼叫；派工入口見 `.claude/skills/wiki-ingest/references/classification.md`「派工方式」）；ingest／lint 主編由 `.claude/skills/wiki-ingest/SKILL.md`、`.claude/skills/wiki-lint*/SKILL.md`、`.claude/commands/wiki-backfill.md` 等 command／skill 內文指名（分類與派工正典住 `.claude/skills/wiki-ingest/references/classification.md`，不在本資料夾）。教訓敘事一律住 `docs/rules-changelog/reporter-*.md`，不進 agent 讀取範圍。
 
 改動這裡的檔案後照樣跑 `/review-commands`——`scripts/check_rules.py` 與 `.claude/review-registry.json` 的 glob（`.claude/reporter-rules/**/*.md`）已涵蓋本資料夾與子資料夾。

@@ -156,7 +156,7 @@ radar 全覽表同時有多個 Fable 世代的列時，本表對照的一律是*
 
 ### fable-5 的封存
 
-照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」，archive 子頁為 `entities/fable-5-archive`，對象為 `## 歷史記錄` 的 `#### YYYY-MM-DD` 條目（以月為時段）。**2026-06 一個時段已於 2026-09-07 封存**（同批另有兩處死案歸檔：出口管制雙方立場兩張表、配額與計費過渡整節）；2026-07 於 2026-10 起達門檻。
+照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」，archive 子頁為 `entities/fable-5-archive`，對象為 `## 歷史記錄` 的 `#### YYYY-MM-DD` 條目（以月為時段）。
 
 ---
 
@@ -182,4 +182,4 @@ radar 全覽表同時有多個 Fable 世代的列時，本表對照的一律是*
 
 `## 歷史記錄` 表為累積式（每則 prepend），**上限 20 列**；逾上限時最舊時段先走下方封存條文整段搬走，**不逐列汰除**（逐列汰會把同一個月拆成兩半，讀者在兩個地方各看到半段）。同一天的多則合為一列，日期欄逐字寫出每個日期。**圖例一行固定放表下方，不重寫。** 已有查證結果的列直接把結果寫進事件欄（「已證偽」「查證屬實」「不採信」），不另立符號——本表的 ❓ 只表示「還沒查到答案」。
 
-照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」，archive 子頁為 `entities/opus-5-archive`（**2026-09-07 尚未建立**），對象為 `## 歷史記錄` 的表列與細節條目（以月為時段）。最舊時段 2026-07 於 2026-10 起達 3 個月門檻，屆時才建 archive 頁。
+照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」，archive 子頁為 `entities/opus-5-archive`，對象為 `## 歷史記錄` 的表列與細節條目（以月為時段）。

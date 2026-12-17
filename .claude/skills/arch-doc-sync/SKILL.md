@@ -64,16 +64,11 @@ python scripts/check_arch_docs.py
 
 ## 🚫 不變式（違反必出事；立法理由見沿革檔 `docs/rules-changelog/arch-doc-sync.md` 2026-07-05/06）
 
-1. **charset meta 必備**：每個 HTML 檔 `<html>` 後必須有 `<meta charset="utf-8">`。
-2. **設計 token 單一來源**：顏色/字體/圓角只在 `architecture.css` 的 `:root` 改；HTML 內不寫死色碼。
-3. **獨立驗證**：改完一定親自查渲染後的實際值，不靠肉眼、不靠「已完成」回報。
-4. **派工要重驗最終狀態**：把機械式 HTML 編輯派給 agent 時，主 session 必須在最後重新驗證 disk 上的最終檔。
-5. **先事實來源、後 HTML**：永遠先改 `Design Diagram.md`，HTML 跟著它。
+**設計 token 單一來源**：顏色/字體/圓角只在 `architecture.css` 的 `:root` 改；HTML 內不寫死色碼（`scripts/check_arch_docs.py` 只驗 token 存在，不驗寫死色碼）。其餘要求寫在各步驟與 `.claude/skills/arch-doc-sync/references/contract.md`「驗證檢查表」。
 
 ---
 
 ## 邊界
 
 - 由主 session 執行；步驟 3／4 的機械式 HTML 鏡射可派 agent，判斷與驗證不外包。
-- 截圖工具此環境會逾時，不要用 screenshot，一律 eval/inspect。
 - `python scripts/check_arch_docs.py` 零錯誤＋步驟 5 的 A 或 B 全項通過才算完成，否則不得 commit。

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # 收尾與發布（Step 3 / 4 / 5 / 6）
 
-由 `.claude/skills/news-pipeline/SKILL.md` 的 Phase C 執行者讀取執行——2026-09-24 起預設是本 session 自己，備用才派 agent。REPO_ROOT／PYTHON／TARGET_DATE 見 `.claude/skills/news-pipeline/references/dispatch.md`「設定」節。**本 skill 不 spawn 子 agent。** 跑 `run_tests.py` 與 `build_web.py` 時把輸出導進檔案、只讀 exit code 與最後一行，紅了才 grep 那個檔——整包讀進 context 是 Phase C 曾經一天燒 162k token 的原因。
+由 `.claude/skills/news-pipeline/SKILL.md` 的 Phase C 執行者讀取執行（預設本 session，備用才派 agent，見該檔 Phase C）。REPO_ROOT／PYTHON／TARGET_DATE 見 `.claude/skills/news-pipeline/references/dispatch.md`「設定」節。**本 skill 不 spawn 子 agent。** 跑 `run_tests.py` 與 `build_web.py` 時把輸出導進檔案、只讀 exit code 與最後一行，紅了才 grep 那個檔——整包讀進 context 只是白耗 token。
 
 ---
 
@@ -162,8 +162,6 @@ REPO_ROOT\src\logs\task_scheduler.log
 
 **本步驟由 Phase C 執行者執行**（預設本 session；備用 agent 時 Step 0/1a/1b 與 Step 2 的結果由呼叫 session 透過 spawn prompt「已知結果」欄位傳入（見 `.claude/skills/news-pipeline/references/dispatch.md` Phase C），Phase C agent 不需重新查證，直接引用即可；Step 3/4/5 的結果則是 Phase C agent 自己執行後得知。
 
-**例外：若 Phase A 的 Step 1a 失敗**，pipeline 不會進入 Phase C（見 Phase B 的失敗處理），此時 Step 6 log 改由呼叫 session 直接 append，格式相同。
-
 格式（依各步驟結果填入 OK / FAILED / SKIPPED）：
 
 ```
@@ -176,7 +174,7 @@ REPO_ROOT\src\logs\task_scheduler.log
 ```
 
 - Step 0 昨日缺跑時，額外寫一行 `WARN: yesterday digest missing (YESTERDAY)`
-- Step 1 失敗時，寫 `Aggregator FAILED - stopping`，之後不繼續（此情況下由呼叫 session 直接寫入，見上方例外）
+- Step 1 失敗時，寫 `Aggregator FAILED - stopping`，之後不繼續（此時不進 Phase C，由呼叫 session 直接寫入，見 `.claude/skills/news-pipeline/SKILL.md` Phase A）
 - Step 2 失敗時，寫 `Wiki ingest FAILED`
 - Step 2b 失敗時，寫 `Reader digest FAILED - falling back to news/`
 - Step 4 gate 判定時，抄 `scripts/gate_web_build.py` 輸出的最後一行摘要（放行與擋下都要寫，例如 `測試全綠 - web build 放行`／`測試失敗含未登記案例（...）- web build 擋下`）
@@ -218,11 +216,7 @@ REPO_ROOT\src\logs\task_scheduler.log
 ## 本 skill 的邊界
 
 - 所有 Bash 指令使用絕對路徑，不依賴 PATH 環境變數
-- Step 3 內容閘紅且修不好時，wiki 停泊到 `cloud-daily-TARGET_DATE-unmerged`，不進 master（hook 強制）
-- Step 4 web build gate（`scripts/gate_web_build.py`）擋下時跳過 web build 與 web commit，仍須執行 Step 5 的統一 push；gate 放行（含「失敗全屬已登記缺口」）時照常 build
-- Step 4（web build）失敗時跳過 web commit，但仍須執行 Step 5 的統一 push（推送已完成的 news / wiki commit）
-- **所有 git push 集中在 Step 5 一次完成**；中途步驟（1b、3）一律只 commit 不 push，避免 Pages 部署並發競爭
-- **Step 6 log 寫入必須執行**，即使前面步驟失敗也不能跳過
+- 各步失敗時的退路（Step 3 停泊、Step 4 跳過 build、Step 5 單一 push、Step 6 必寫）以上方各 Step 條文為準，不在此重列
 - 繁體中文輸出
 
 ---

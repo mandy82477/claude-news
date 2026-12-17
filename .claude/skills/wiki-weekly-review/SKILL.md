@@ -31,7 +31,7 @@ disable-model-invocation: true
 
 ### 2. 六位記者並行判斷（同一訊息中平行呼叫全部）
 
-沿用 `.claude/skills/wiki-ingest/references/dispatch.md` 的類別對應表與派工方式（`subagent_type: "general-purpose"`＋prompt 首段角色前導導向 `.claude/agents/wiki-reporter-[category].md`）。每個 Agent 呼叫必須明寫 `model`（未指定會繼承主 session 模型，六記者並行足以打穿訂閱配額）。
+沿用 `.claude/skills/wiki-ingest/references/dispatch.md` 的類別對應表與派工方式（`subagent_type: "general-purpose"`＋prompt 首段角色前導導向 `.claude/agents/wiki-reporter-[category].md`）。每個 Agent 呼叫必須明寫 `model`。
 
 prompt 全文見 `.claude/skills/wiki-weekly-review/references/dispatch.md`「六記者派工 prompt」。
 
@@ -63,14 +63,9 @@ prompt 全文見 `.claude/skills/wiki-weekly-review/references/dispatch.md`「�
 
 > **由 `/weekly` 帶起時跳過本步驟**（`.claude/commands/weekly.md` 會在兩個子流程都跑完後統一收尾）。只有單獨執行本 skill 時才執行以下內容。
 
-**僅當步驟 4 實際執行了頁面修改時才需要**（主編判定全數不做且無 log 以外變更 → 仍須 commit log.md 這一筆，照走本步）。理由同 `.claude/skills/wiki-lint/SKILL.md` 步驟 10：本 skill 改 `wiki/*.md` 不會自動上站，web build 僅發生於本步與 `/news-pipeline`。
+**僅當步驟 4 實際執行了頁面修改時才需要**（主編判定全數不做且無 log 以外變更 → 仍須 commit log.md 這一筆，照走本步）。本 skill 改 `wiki/*.md` 不會自動上站，web build 僅發生於本步與 `/news-pipeline`。
 
-依序執行（`REPO_ROOT` = `git rev-parse --show-toplevel` 所得，`PYTHON` = PATH 上的 `python`（雲端為 `python3`））：
-
-1. `git -C REPO_ROOT add wiki/` → `git -C REPO_ROOT commit -m "wiki: weekly review YYYY-MM-DD"`（無變更則跳過）
-2. `PYTHON REPO_ROOT\scripts\gate_web_build.py`（**不另外自己跑 `run_tests.py` 再判斷**；擋下時走 `.claude/skills/web-publish/SKILL.md` Step 4「gate 擋下時的修復迴圈」，至多 2 輪仍擋下則跳過 build 與 web commit，仍執行步驟 4 推送 wiki commit）
-3. `PYTHON REPO_ROOT\scripts\build_web.py` → `git -C REPO_ROOT add web_reader/` → `git -C REPO_ROOT commit -m "web: rebuild YYYY-MM-DD（週度回顧上站）"`
-4. `git -C REPO_ROOT push`（單一 push，理由見 `.claude/skills/web-publish/SKILL.md` Step 5）
+照 `.claude/skills/wiki-lint/SKILL.md` 步驟 10 的 1、2、3、5 執行（commit wiki → `scripts/gate_web_build.py` → build web 並 commit → 單一 push），不做 3b、4、4b（不寫心跳、不記命中帳）。與該節的差異只有兩處：步驟 1 只 add `wiki/`；commit 訊息用 `wiki: weekly review YYYY-MM-DD` 與 `web: rebuild YYYY-MM-DD（週度回顧上站）`。
 
 ---
 

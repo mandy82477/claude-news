@@ -2,6 +2,8 @@
 
 一頁一節，節名＝頁名。每張表的上限、覆寫／累積、退場、補位、index 鉤子與蒸餾住這裡；每日該做什麼在 `.claude/reporter-rules/community/daily.md`，週更在 `.claude/reporter-rules/community/weekly.md`。
 
+**index 鉤子通則：** 各節「index 鉤子失效轉知」條列的觸發條件成立時，在回報「同步自查」欄寫 `⚠️ 需主編同步 index 鉤子：[新的一句鉤子]`。`wiki/index.md` 不自行編輯（`.claude/reporter-rules/shared.md`「邊界限制」）——該格後半段的 `　↳ 子故事：` 是機器投影，手改會讓 `run_tests.py` 紅。
+
 ---
 
 ## topics/llm-wiki-pattern
@@ -18,7 +20,7 @@
 
 ## topics/community-tech-patterns
 
-母頁回答「社群拿 Claude Code 玩出哪些做法、哪些已經站住腳、哪些還在試」，是 patterns 這棵樹的入口：結論層是母頁的 `## 模式概覽`、`## 每一類做法住哪一頁`（子頁路由表）與 `## 現在收斂到哪、哪些還在試`；逐則節點住八個子頁的 `## 技術彙整`（每日 prepend，不受本節拘束）。學術對照、誰負責拆分、缺口追蹤三張表住 `topics/community-multi-agent`（第 2–4 條）。**第 2–4 條的欄位規定取代原「multi-agent orchestration 學術對照維護」節；該節的「屬非新聞性更新，只動最後更新、不動最後新聞更新」與「論文查證屬主編、記者無 web 工具不得自行補文獻」兩條紀律繼續適用。**
+母頁回答「社群拿 Claude Code 玩出哪些做法、哪些已經站住腳、哪些還在試」，是 patterns 這棵樹的入口：結論層是母頁的 `## 模式概覽`、`## 每一類做法住哪一頁`（子頁路由表）與 `## 現在收斂到哪、哪些還在試`；逐則節點住八個子頁的 `## 技術彙整`（每日 prepend，不受本節拘束）。學術對照、誰負責拆分、缺口追蹤三張表住 `topics/community-multi-agent`（第 2–4 條）。
 
 ### 0. patterns 樹的路由表（寫節點前先查）
 
@@ -81,7 +83,7 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 
 ### 6. index 鉤子失效轉知
 
-`## 模式概覽` 的**列數、✅ 類別的組成、或 ⏳ 類別數**改變時，在回報「同步自查」欄寫 `⚠️ 需主編同步 index 鉤子：[新的一句鉤子]`。**不可自行編輯 `wiki/index.md`**——該格後半段的 `　↳ 子故事：` 是機器投影，手改會讓 `run_tests.py` 紅。子頁增減或改名也算鉤子失效。
+`## 模式概覽` 的**列數、✅ 類別的組成、或 ⏳ 類別數**改變時，照檔首「index 鉤子通則」轉知。子頁增減或改名也算鉤子失效。
 
 ### 7. 懸置標記的條列變體
 
@@ -89,7 +91,7 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 
 ### 8. 蒸餾
 
-照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」。**patterns 樹（母頁＋八個子頁）共用一個 archive：`topics/community-tech-patterns-archive`，掛母頁下**——archive 按月封存，與分群無關，不每個子頁各開一個。對象為八個子頁 `## 技術彙整` 的 `### YYYY-MM` 分組：同一個月份八個子頁一起蒸，原文都 append 進 archive 同一個 `## YYYY-MM`；各子頁該月份改成 ≤15 行時段總結，末行 `原始條目見 [[topics/community-tech-patterns-archive#YYYY-MM]]`；母頁 `### YYYY-MM` 分住段同批改成指 archive 的一行。**2026-05／06 已封存，2026-07 於 2026-10 起達 3 個月門檻**——搬走之前先做兩件事：(a) `## 模式概覽` 與表下段指向任一子頁 `#2026-07` 的錨點同批改指 archive；(b) 母頁 `## 摘要` 那句官方 context engineering 指路（現指 `topics/community-memory#2026-07`）同批改指 archive 對應錨點，本樹唯一的官方一手引用不能失去入口。
+照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」。**patterns 樹（母頁＋八個子頁）共用一個 archive：`topics/community-tech-patterns-archive`，掛母頁下**——archive 按月封存，與分群無關，不每個子頁各開一個。對象為八個子頁 `## 技術彙整` 的 `### YYYY-MM` 分組：同一個月份八個子頁一起蒸，原文都 append 進 archive 同一個 `## YYYY-MM`；各子頁該月份改成 ≤15 行時段總結，末行 `原始條目見 [[topics/community-tech-patterns-archive#YYYY-MM]]`；母頁 `### YYYY-MM` 分住段同批改成指 archive 的一行。母頁 `## 模式概覽`、表下段與 `## 摘要` 指向子頁該月的錨點同批改指 archive。
 
 ### 9. 技術彙整書寫規則
 
@@ -135,7 +137,7 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 - **判準句（三條全過才入表）：** ① 它是一個「該怎麼想」的觀念問題，寫得出正反兩方各主張什麼——單則工具發布、單一產品事件、廠商公告、缺陷回報一律不入表（缺陷的家是 [[entities/claude-code-known-issues]]）；② 「最後一則證據」欄填得出一個本頁或封存頁找得到的日期與錨點，填不出者不入表；③ 「現在狀態」欄的三值寫得出一句依據（誰說的、幾家、哪一天）。
 - **一場爭論永遠只有一列**，同一場的多起事件合為一列，新證據只覆寫「最後一則證據」與「現在狀態」。
 - **狀態三值（唯一口徑）：** 還在吵＝距最後一則證據 ≤ 60 天且正反兩方都還有人出手；已吵出共識＝多方指向同一結論且本輪無新的反方證據；僵住＝距最後一則證據 > 60 天且雙方都未再推進。**狀態由證據日期與正反方是否出手決定，不由熱度決定。**
-- **「最後一則證據」的定義（判定與撈法同一句）：** 本頁或封存頁中，論點屬於這一場爭論的條目裡日期最新的那一則；**來源限三處**——`## 技術彙整` 的 `### YYYY-MM` 分組、`## 🌊 持續關注中的長期議題` 的子節條目、`## 最近在討論什麼` 的表列。**錨點指到那一則真正住的節**：住技術彙整寫 `[[topics/community-tech-discussions#YYYY-MM]]`，住長期議題寫 `[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]`，住封存頁寫 `[[topics/community-tech-discussions-archive#YYYY-MM]]`。**不可寫同頁簡寫 `[[#…]]`**——`scripts/build_web.py` 的 `ANCHORED_WIKILINK_RE`要求 `#` 前至少一個字元，同頁簡寫不會被 `check_wikilink_anchors()` 檢查到，等於沒有看守。證據住別頁者（如人物頁）寫該頁的 wikilink。
+- **「最後一則證據」的定義（判定與撈法同一句）：** 本頁或封存頁中，論點屬於這一場爭論的條目裡日期最新的那一則；**來源限三處**——`## 技術彙整` 的 `### YYYY-MM` 分組、`## 🌊 持續關注中的長期議題` 的子節條目、`## 最近在討論什麼` 的表列。**錨點指到那一則真正住的節**：住技術彙整寫 `[[topics/community-tech-discussions#YYYY-MM]]`，住長期議題寫 `[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]`，住封存頁寫 `[[topics/community-tech-discussions-archive#YYYY-MM]]`。**不可寫同頁簡寫 `[[#…]]`**（理由同「topics/community-tech-patterns」第 1 條的錨點款）。證據住別頁者（如人物頁）寫該頁的 wikilink。
 - **欄內必須寫出被引條目標題的前八個字**，讓下一次重算可以用 grep 定位；grep 不到即視為算不出，該列重判。同一句形式套到 `## 最近在討論什麼` 的「最後動態」。**沒有這一條，狀態三值就是兩個人兩個答案**——月份錨點只說得出「那個月」，說不出「哪一則」。
 - **「證據硬度」由來源決定，不由結論多強決定**，五值：官方一手／官方文件／跨媒體與社群多來源／具名表態／單次高互動討論。同一列可疊寫兩項，以 `＋` 連。**表格列內不得寫「二手」二字**（讀者語言禁詞，改寫「媒體轉述」）。
 - **「官方怎麼說」欄由主編查證官方文件後填，記者不得自填**；官方無對應說法時寫「無官方回應」或「無官方立場」，不留白。事實的家在他頁者只寫 wikilink，不複製。
@@ -173,7 +175,7 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 
 ### 3. community-tech-discussions 的 index 鉤子失效轉知
 
-`## 現在吵到哪` 的**列數、三種狀態的組成、或第一列換人**時，**先同批改寫 `## 摘要` 首句的三個數字**（幾場還在吵／幾場已吵出共識／幾場僵住），再在回報「同步自查」欄寫 `⚠️ 需主編同步 index 鉤子：[新的一句鉤子]`。**不可自行編輯 `wiki/index.md`**——該格後半段的 `　↳ 子故事：` 是機器投影，手改會讓 `run_tests.py` 紅。
+`## 現在吵到哪` 的**列數、三種狀態的組成、或第一列換人**時，**先同批改寫 `## 摘要` 首句的三個數字**（幾場還在吵／幾場已吵出共識／幾場僵住），再照檔首「index 鉤子通則」轉知。
 
 ### 4. community-tech-discussions 的蒸餾
 
@@ -221,8 +223,8 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 
 ### 5. code-quality-decline 的 index 鉤子失效轉知
 
-「三條線現在到哪」任一列的「現在還在嗎」欄翻面時，在回報「同步自查」欄寫 `⚠️ 需主編同步 index 鉤子：[新的一句鉤子]`。**不可自行編輯 `wiki/index.md`**。
+「三條線現在到哪」任一列的「現在還在嗎」欄翻面時，照檔首「index 鉤子通則」轉知。
 
 ### 6. code-quality-decline 的封存
 
-照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」，archive 子頁為 `topics/code-quality-decline-archive`，對象為 `## 時序` 的 `### YYYY-MM` 分組。**2026-03～04（合為一個時段）與 2026-05 已於 2026-09-07 封存**；2026-06 於 2026-10 起達門檻——搬走前先確認 `### 三種解釋，目前各自站在哪` 表第 3 列引用的 06-26「自訂編排路由失效」在正文或 `## 技術彙整` 留有一句。
+照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」，archive 子頁為 `topics/code-quality-decline-archive`，對象為 `## 時序` 的 `### YYYY-MM` 分組。2026-03～04 合為一個時段。
