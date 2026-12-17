@@ -2027,3 +2027,16 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Wed 2026/12/16 22:08:01.00] Step 0b 冪等閘：news/2026-12-16.md 已存在（12:07 UTC 班次已完成全流程 digest+wiki+web，單一 push 已完成，見 commit 875f1b0/9e4f3af/c5409c5/c14368d/daf470e；17:07 UTC 班次已正確中止，見 commit 0ee8006/19727d2），非 backfill 模式，中止不重跑
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-16T22:08:01Z] TARGET_DATE=2026-12-16 reason=digest_already_exists: news/2026-12-16.md 已由本日較早班次（12:07 UTC）完成全流程（digest+wiki+web，單一 push 已完成，見 commit daf470e），17:07 UTC 班次已同理中止；本班（22:07 UTC）為本日第三班（當日排程三班之末班），Step 0b 冪等閘中止，不重跑；news/2026-12-15.md（昨日）存在無缺失，Step 0 OK
 [cloud daily-news-pipeline-cloud STARTED 2026-12-17T12:07:31Z]
+[Thu 2026/12/17 12:07:31.00] === Agent pipeline start (2026-12-17) ===
+[Thu 2026/12/17 12:07:31.00] Step 0 昨日缺跑檢查：news/2026-12-16.md 存在，無缺失
+[Thu 2026/12/17 12:07:31.00] Step 0b 冪等閘：news/2026-12-17.md 不存在，正常繼續
+[Thu 2026/12/17 12:08:30.00] Step 1a 新聞抓取：當日抓料已就緒 src/gathered_archive/2026-12-17.json（41 則），cp 進單槽檔
+[Thu 2026/12/17 12:16:49.00] Aggregator OK
+[Thu 2026/12/17 12:16:49.00] Step 1b 生成日報：news/2026-12-17.md 完成並 commit（13/14 來源正常，41 則）
+[Thu 2026/12/17 12:16:49.00] Step 1c 確認 emitted-cache：OK，41 則標記 digest_confirmed，已 commit
+[Thu 2026/12/17 12:58:00.00] Wiki ingest OK（人物/功能/商業/安全政策/社群/分類複核六路＋分類回退補派 1 筆＋market 判讀，ingest_gate 9 道全綠）
+[Thu 2026/12/17 12:58:00.00] Reader digest OK：daily/2026-12-17.md（16 頁，WARN 0）
+[Thu 2026/12/17 12:58:30.00] Building web reader...
+[Thu 2026/12/17 12:58:30.00] 測試全綠 - web build 放行
+[Thu 2026/12/17 12:58:59.00] Single push done (news + wiki + web)
+[Thu 2026/12/17 12:58:59.00] === Pipeline complete (agent) ===
