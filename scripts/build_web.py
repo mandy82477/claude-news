@@ -920,6 +920,59 @@ def parse_market_signal(pages: Path | list[Path]) -> dict | None:
     return best
 
 
+MARKET_EVENTS_HEADING = "## 接下來要盯的事件"
+_MARKET_WHEN_RE = re.compile(r"^(約\s*)?(\d{4})-(\d{2})(?:-(\d{2}))?(?:\s*至\s*(\d{2}))?")
+_TICKER_RE = re.compile(r"^[A-Z]{2,5}$")
+
+
+def parse_market_events(page: Path = MARKET_SIGNALS_PAGE) -> list[dict]:
+    """母頁 `## 接下來要盯的事件` 那張表 → 網站頁頂時間軸用的結構化事件。
+
+    表的契約住 `.claude/reporter-rules/market/pages.md`「接下來要盯的事件」：四欄
+    （什麼時候｜事件｜為什麼重要、到時候看什麼｜誰有感），日期格括號寫出處。
+    precision 三值：exact＝有年月日且沒寫「約」（可以倒數）；approx＝只到月份或寫「約」；
+    tbd＝未定。節或表不存在回空 list——網站就不畫時間軸，正文的表照常顯示。
+    """
+    if not page.exists():
+        return []
+    raw = re.sub(r"%%.*?%%", "", read_md(page), flags=re.S)
+    m = re.search(r"^" + re.escape(MARKET_EVENTS_HEADING) + r"\s*$", raw, flags=re.M)
+    if not m:
+        return []
+    section = re.split(r"^##\s", raw[m.end():], maxsplit=1, flags=re.M)[0]
+    events: list[dict] = []
+    for line in section.splitlines():
+        line = line.strip()
+        if not line.startswith("|") or re.match(r"^\|[\s:|-]+\|$", line):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) != 4 or cells[0].startswith("什麼時候"):
+            continue
+        when = readable_inline(cells[0].replace("**", ""))
+        src = re.search(r"（([^）]*)）", when)
+        label = re.sub(r"（[^）]*）", "", when).strip()
+        wm = _MARKET_WHEN_RE.match(label)
+        ev = {"when": label, "source": src.group(1) if src else "",
+              "title": readable_inline(cells[1]), "why": readable_inline(cells[2]),
+              "precision": "tbd", "date": "", "who": [], "tickers": []}
+        if wm:
+            approx, y, mo, dd, mo_to = wm.groups()
+            if dd and not approx:
+                ev["precision"], ev["date"] = "exact", f"{y}-{mo}-{dd}"
+            else:
+                ev["precision"], ev["date"] = "approx", f"{y}-{mo}"
+                if mo_to:
+                    ev["dateTo"] = f"{y}-{mo_to}"
+        for who in re.split(r"[、,，]", readable_inline(cells[3])):
+            who = who.strip()
+            if who:
+                ev["who"].append(who)
+                if _TICKER_RE.match(who):
+                    ev["tickers"].append(who)
+        events.append(ev)
+    return events
+
+
 def attach_market_signal(digest_all: dict, signal: dict | None) -> None:
     """最新判讀的日期若等於某日日報，該日 digest JSON 掛上 marketSignal。
 
@@ -1906,6 +1959,18 @@ def build():
             if t["id"] == "enterprise-tool-tracker":
                 t["enterpriseTracker"] = tracker_data
                 break
+
+    # ── 投資訊號母頁：頁頂時間軸的事件；子頁列表的一句話改取最新一則判讀 ──────
+    market_events = parse_market_events()
+    _market_ids = {f.stem for f in market_signal_pages()}
+    for t in topics:
+        if t["id"] == "market-signals" and market_events:
+            t["marketEvents"] = market_events
+        if t["id"] in _market_ids and t["id"] != "market-signals" and not t.get("latestHeadline"):
+            _sig = parse_market_signal(ROOT / "wiki" / "topics" / f"{t['id']}.md")
+            if _sig:
+                # 這幾頁沒有時序節，原本退回頁首第一段——五頁全是同一句免責聲明
+                t["latestHeadline"] = f"{_sig['date'][5:]} {_sig['title']}"
 
     # ── Write per-wiki JSON files (full content including markdown) ──────────
     OUT_WIKI_DIR.mkdir(parents=True, exist_ok=True)

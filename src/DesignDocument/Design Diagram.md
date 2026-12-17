@@ -94,7 +94,7 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    subgraph SRC["14 個來源（ThreadPoolExecutor 並行抓取）"]
+    subgraph SRC["15 個來源（ThreadPoolExecutor 並行抓取）"]
         direction LR
         S1["Anthropic Blog\n(/news + /engineering)"]
         S2["Anthropic Status\n(status RSS)"]
@@ -109,6 +109,7 @@ repo 描述關鍵字補撈)"]
         S7["Google News\n(category=media)"]
         S8["dev.to\n(API + reactions)"]
         S9["Claude API\nRelease Notes"]
+        S9b["Claude Changelog\n(claude.com/changelog RSS\n＋公告連到的官方說明頁條列)"]
         S10["Blogroll\n(權威部落客 RSS)"]
         S11["Official Docs\n(官方靜態頁 hash diff\n方案/配額/計費)"]
         S12["Official Skills\n(官方技能 repo 目錄差異\nskills / knowledge-work-plugins)"]

@@ -22,6 +22,12 @@
       "why": "桌面 app 功能（並行 session、session 管理）。桌面版功能不進 CLI changelog 也不發部落格，11 個既有來源零覆蓋"
     },
     {
+      "name": "Claude Code 指令總表",
+      "url": "https://code.claude.com/docs/en/commands.md",
+      "status": "active",
+      "why": "每個斜線指令的可用方案、期間與最低版本都寫在這張表的一列裡。文件索引只比對頁面增減，舊頁內文多一列不會觸發；發行說明也不一定寫——2026-12-15 `/buddy` 限時回歸「終端機需 v2.1.347 以上、要開全螢幕模式」只出現在本頁與 /en/buddy，後者當時不在索引內，CHANGELOG 2.1.347～2.1.351 都沒提（2026-12-17 讀者追問才查到）"
+    },
+    {
       "name": "方案與定價（Plans & Pricing）",
       "url": "https://claude.com/pricing",
       "status": "active",

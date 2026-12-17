@@ -130,6 +130,11 @@ SEG_HASH_CHARS = 10
 BOILERPLATE_MIN_PAGES = 3
 MAX_LISTED_SEGMENTS = 5  # 摘要裡列幾條就夠了——目的是讓人知道往哪看，不是重現 diff
 SEGMENT_PREVIEW_CHARS = 120
+# 只變動少數幾段時，每段給長一點的名額：120 字裝不下表格的一整列。2026-12-17 實測
+# 指令總表新增 `/buddy` 那一列，120 字剛好切在「In the terminal, use Claude Code v2.1.347
+# or later」之前——偵測到了變動，卻把讀者要的那一句切掉。被切的段落一律以「…」標明。
+FEW_SEGMENTS = 5
+SEGMENT_PREVIEW_CHARS_FEW = 500
 # 以日期開頭的段落是發行紀錄（release notes）的**條目標題**，一條就是一則官方更新，
 # 不能跟一般段落共用 5 條的名額。2026-12-16：Help Center release notes 當天新增 28 段，
 # 字母序排在前 5 的全是分類標籤（"Beta Admin controls Usage and billing +3"），
@@ -369,6 +374,10 @@ def _dedup_date(seg: str) -> str:
     return seg
 
 
+def _preview(seg: str, limit: int) -> str:
+    return seg if len(seg) <= limit else seg[:limit].rstrip() + "…"
+
+
 def _diff_summary(head: str, added: list[str], removed: list[str], unnamed: int = 0) -> str:
     """把段落差異講成人話。移除型變動最容易被忽略——「9/1 漲價取消」在頁面上
     就是少了一句話，所以兩個方向都要列。"""
@@ -378,7 +387,8 @@ def _diff_summary(head: str, added: list[str], removed: list[str], unnamed: int 
         listed = dated[:dated_cap]
         listed += other[:max(0, MAX_LISTED_SEGMENTS - len(listed))] if dated_cap <= MAX_LISTED_SEGMENTS \
             else other[:MAX_LISTED_SEGMENTS]
-        shown = "；".join(_dedup_date(r)[:SEGMENT_PREVIEW_CHARS] for r in listed)
+        limit = SEGMENT_PREVIEW_CHARS_FEW if len(listed) <= FEW_SEGMENTS else SEGMENT_PREVIEW_CHARS
+        shown = "；".join(_preview(_dedup_date(r), limit) for r in listed)
         hidden = len(rows) - len(listed)
         more = f"（另有 {hidden} 段未列）" if hidden > 0 else ""
         return f"{label} {len(rows)} 段：{shown}{more}"

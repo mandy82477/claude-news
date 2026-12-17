@@ -424,5 +424,28 @@ class TestDatedEntriesAreNeverTruncated(unittest.TestCase):
         self.assertIn("另有 3 段未列", item.summary)
 
 
+
+class TestFewSegmentsKeepTheirFullRow(unittest.TestCase):
+    """只變動幾段時不能把一整列表格切在關鍵句之前（2026-12-17 指令總表 `/buddy` 列）。"""
+
+    ROW = ("| `/buddy` | From December 15 through January 3 UTC, hatch or pick a [virtual pet]"
+           "(https://code.claude.com/docs/en/buddy) that sits beside the message box. Requires a Pro, Max, "
+           "or Ultra plan. In the terminal, use Claude Code v2.1.347 or later and [fullscreen mode]"
+           "(https://code.claude.com/docs/en/fullscreen.md) |")
+
+    def test_single_added_row_keeps_version_requirement(self):
+        s = mod._diff_summary("頭。", [self.ROW], [])
+        self.assertIn("v2.1.347 or later", s)
+
+    def test_cut_segment_is_marked(self):
+        s = mod._diff_summary("頭。", ["x" * 900], [])
+        self.assertIn("x" * mod.SEGMENT_PREVIEW_CHARS_FEW + "…", s)
+
+    def test_many_segments_stay_short(self):
+        rows = [f"Dec {i:02d}, 2026 " + "y" * 300 for i in range(1, 13)]
+        s = mod._diff_summary("頭。", rows, [])
+        self.assertLess(len(s), 12 * (mod.SEGMENT_PREVIEW_CHARS + 20) + 100)
+
+
 if __name__ == "__main__":
     unittest.main()

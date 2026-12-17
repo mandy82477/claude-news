@@ -40,6 +40,15 @@
       "notes": "官方 changelog，無分數。"
     },
     {
+      "name": "Claude Changelog",
+      "slug": "claude-changelog",
+      "active": true,
+      "category": "official",
+      "score_reliability": "none",
+      "curation_mode": "whitelist",
+      "notes": "claude.com/changelog 產品更新公告（RSS），一則一事，無分數。摘要含公告 Related links 指向的官方說明頁條列（2026-12-17 起；/buddy 的版本條件只寫在說明頁）。"
+    },
+    {
       "name": "GitHub",
       "slug": "github", "aliases": ["GitHub Search"],
       "active": true,

@@ -304,10 +304,16 @@
 
 **快速上手：**
 ```
-Claude Code 互動模式 → 輸入 /buddy
+終端機：先更新到 v2.1.347 以上 → 輸入 /tui fullscreen → 輸入 /buddy
+桌面版 Code 分頁、claude.ai/code：直接輸入 /buddy
 ```
 
-**注意事項：** 官方只寫 Pro、Max、Ultra 帳號可用到 1 月 3 日，Team 與 Enterprise 未列；1 月 3 日之後是否保留未載。Claude Code 的 CHANGELOG（到 2.1.348）沒有記這次回歸。
+**使用條件（[官方說明頁](https://code.claude.com/docs/en/buddy)，2026-12-17 查）：**
+- 終端機要 Claude Code v2.1.347 以上，而且要開全螢幕模式（`/tui fullscreen`）；桌面版 Code 分頁與 claude.ai/code 沒有寫版本要求。
+- 方案限 Pro、Max、Ultra；期間是 12-15 到 1-03（UTC）。
+- 終端機看不到 `/buddy` 的四種情況：用 API 金鑰或 Bedrock 這類雲端供應商登入、`ANTHROPIC_BASE_URL` 指到非 Anthropic 位址、開了螢幕閱讀器模式、設了 `DISABLE_TELEMETRY` 或 `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`。
+
+**注意事項：** Team 與 Enterprise 未列；1 月 3 日之後是否保留未載。Claude Code 的 CHANGELOG（2.1.347 到 2.1.351）沒有記這次回歸，版本條件只寫在說明頁與指令總表。
 
 ---
 

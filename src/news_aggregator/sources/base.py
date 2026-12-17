@@ -67,3 +67,37 @@ def parse_feed_time(entry) -> datetime | None:
     except Exception:
         pass
     return None
+
+
+# ── 清單型來源的摘要 ─────────────────────────────────────────────────────────
+# 一則文章只講一件事，摘要截前 200 字不會少掉事情；發行說明這類「一則裡包很多項」的
+# 來源不一樣——截掉後半段等於丟掉幾條新聞，而且下游只讀摘要、不知道後面還有東西
+# （2026-12-16 `/buddy is back` 即此類漏報，見 official_docs_watch.MAX_LISTED_DATED）。
+# 所以清單型來源一律逐項列出開頭；真的超過名額時明寫還有幾項沒列，讓下游知道要回原頁。
+OUTLINE_MAX_ITEMS = 40
+OUTLINE_ITEM_CHARS = 140
+PROSE_SUMMARY_CHARS = 200
+
+
+def outline_summary(entries, max_items: int = OUTLINE_MAX_ITEMS, item_chars: int = OUTLINE_ITEM_CHARS) -> str:
+    """把多項條目寫成「共 N 項｜1. …｜2. …」；超過名額的項數明寫，不靜默丟棄。"""
+    import re as _re
+    clean = [_re.sub(r"\s+", " ", e).strip() for e in entries]
+    clean = [e for e in clean if e]
+    if not clean:
+        return ""
+    parts = [f"共 {len(clean)} 項"]
+    for i, e in enumerate(clean[:max_items], 1):
+        parts.append(f"{i}. {e if len(e) <= item_chars else e[:item_chars].rstrip() + '…'}")
+    if len(clean) > max_items:
+        parts.append(f"另有 {len(clean) - max_items} 項未列，見原頁")
+    return "｜".join(parts)
+
+
+def prose_summary(text: str, limit: int = PROSE_SUMMARY_CHARS) -> str:
+    """非清單內文的截斷：截掉時寫明全文長度，不讓下游以為這就是全部。"""
+    import re as _re
+    flat = _re.sub(r"\s+", " ", text or "").strip()
+    if len(flat) <= limit:
+        return flat
+    return f"{flat[:limit].rstrip()}…（內文共 {len(flat)} 字，已截斷，見原頁）"
