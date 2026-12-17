@@ -10643,3 +10643,11 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **更正**：`entities/claude-code-known-issues` 的 `/buddy` 請願由「未修復、官方尚未回應」改為「已恢復（限時到 2027-01-03）」，該節計數 91→90 未修復、3→4 已修復；`entities/claude-code-features` 頁首加一則；`topics/community-tech-discussions` 2026-08-11 條補一句。
 - **未處理**：同頁 12-14「Model router now available in beta」的官方原文（Enterprise 管理員可開啟 Auto，替每則新對話選模型與 effort）可回答 12-16 商業記者列的待查證「Claude Auto 路由器存在性」，留給主編下次查證時結案；12-01～12-13 之間被同一截斷吃掉的條目未回溯。
 - **完工定義第 4 條**：改前已寫 `src/logs/pipeline_baseline.json`（digest 2026-12-16）；本環境無法跑完整抓料，compare 留待下一班 pipeline 之後。
+
+## [2026-12-17] Query | `/buddy` 要哪一版：補使用條件，並把指令總表納入內容監看
+
+- **起因**：讀者問 `/buddy` 要哪一版才有。12-16 補登時只查了公告頁，沒順著連結讀說明頁，版本條件沒寫進來。
+- **補登**：`feature-radar`「Claude Code `/buddy` 限時回歸」加使用條件——終端機需 v2.1.347 以上並開全螢幕模式、方案與期間、終端機看不到指令的四種情況；快速上手改寫；出處 code.claude.com/docs/en/buddy（由讀網頁的助手讀回，引文未二次核對）。
+- **為什麼沒自動收到**：說明頁 12-16 抓取時不在文件索引（241 頁）內；指令總表在索引內但索引模式只比對頁面增減；CHANGELOG 2.1.347～2.1.351 都沒提。
+- **改動**：`official_watch.json` 新增「Claude Code 指令總表」（內容比對模式）；第一次抓只記基線，之後表格多一列或改一列才會出現在日報。
+- **未處理**：新說明頁若沒進文件索引，仍然偵測不到；本環境連不到 code.claude.com，新監看頁未實跑。
