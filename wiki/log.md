@@ -10643,3 +10643,26 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **更正**：`entities/claude-code-known-issues` 的 `/buddy` 請願由「未修復、官方尚未回應」改為「已恢復（限時到 2027-01-03）」，該節計數 91→90 未修復、3→4 已修復；`entities/claude-code-features` 頁首加一則；`topics/community-tech-discussions` 2026-08-11 條補一句。
 - **未處理**：同頁 12-14「Model router now available in beta」的官方原文（Enterprise 管理員可開啟 Auto，替每則新對話選模型與 effort）可回答 12-16 商業記者列的待查證「Claude Auto 路由器存在性」，留給主編下次查證時結案；12-01～12-13 之間被同一截斷吃掉的條目未回溯。
 - **完工定義第 4 條**：改前已寫 `src/logs/pipeline_baseline.json`（digest 2026-12-16）；本環境無法跑完整抓料，compare 留待下一班 pipeline 之後。
+
+## 2026-12-17 Ingest
+
+- 來源日報：[[news/2026-12-17]]
+- 更新頁面：
+  - **人物**：entities/jack-clark
+  - **功能**：topics/claude-code-experimental、entities/claude-code、entities/claude-code-known-issues、entities/claude-code-releases、entities/claude-code-features、entities/claude-design、entities/claude-slides
+  - **商業**：topics/anthropic-business、topics/anthropic-partnerships-compute、entities/pricing-incidents、topics/competitor-landscape
+  - **安全政策**：topics/rsi-warnings-reactions（＋母頁 topics/recursive-self-improvement）、topics/ai-agent-safety-cyber（＋母頁 topics/ai-agent-safety）
+  - **社群**：topics/community-memory、topics/community-guardrails、topics/community-creative-tools、topics/community-tech-patterns
+- 新增頁面：entities/levent-alpoge.md
+- feature-radar：本日無新功能（v2.1.351 僅錯誤修復、sdk-python v2.22.0 無 breaking change、build flags 連續第 5 版解析異常，皆未達進榜門檻）
+- 摘要：今天最受關注的是數學界就 12-15 已報導的 Lean 形式化證明專案爆發具名公開爭議——一篇部落格呼籲譴責 Anthropic 數學家 Levent Alpöge「反科學行為」並發起連署；另有一名自稱前 Anthropic 員工在個人部落格稱因訴訟被要求具結作證、質疑公司可信度（HN 134 分），以及共同創辦人 Jack Clark 向 BBC 稱「奇點已於今夏啟動」；官方面 Anthropic 與 Arm 擴大 Model Hardware Standard 合作、發布最新 Economic Index 勞動市場報告，GitHub Copilot 正式 GA 支援 Xcode 為今日對手雷達最大變化；功能面無新功能，僅版本與文件例行更新；一則既有計費事故（Apple Max 20x 誤判 Pro）留言數更新。
+- 呈現品質：全部通過（人物記者 1 頁首次超限、社群記者 1 頁首次超限，皆已修復後複跑通過）
+- 品質備註：
+  - [主編] `ingest_gate.py` 初跑 3 道閘紅：feature-radar.md 本日熱度更新行內部用語外洩（「進榜門檻」「升榜」）、topics/anthropic-partnerships-compute.md 2 則細節區條列超過 200 字元上限、entities/pricing 與 topics/community-integrations 兩母頁 callout 日期落後子頁（pricing-incidents／community-creative-tools 今日更新）。同輪修復（改寫讀者語言、縮短條列、母頁 callout 補今日動態並更新日期）後複跑：`✅ ingest_gate：9 道內容閘全綠`
+  - 量測：`ingest_metrics.py` 記入 8 個 agent run（含分類回退補派、分類複核、market）；功能記者 112 turns／75.3K output 明顯高於其他記者，與其負責包裹條目數最多（10 則，另含待查證命中覆核與帳本核對）相符，非異常
+- 分類回退：無需追加派工——社群記者提出 6 筆分類回退（issue #60705／#2254／#38536 歸功能；Alpöge 爭議歸人物；Claude's Constitution 歸安全政策；Economic Index 歸商業），經核對 `data/classification-log.jsonl` 確認皆為主編原輪已雙重路由的目標類別，原輪記者已各自處理，不追加派工；另分類複核記者指出「排除」清單中 Monologue.events 誤排除、應歸社群，已於同輪補派，社群記者覆核後判定互動量（3 分）低於收錄門檻，未寫入頁面
+- 轉知帳本：結案 0 筆；void 1 筆——H-7abd8f（功能記者查核後認定 3 個新節點皆非入口等級）；新開 1 筆——H-c84830（社群→功能，請功能記者評估今日新增 4 個 agent 工作模式節點〔RooAGI/Membrick、Druthulu/ProjectArchitect、PopostAI/popost、icodehq/icode-dive〕是否補進 official-community-gap.md 產品化矩陣）
+- 待查證命中：entities/claude-code-known-issues:277「三種模型行為模式」（#60705）留言數 298→362、訊 2026-12-17，內容與原懸置一致，未結案
+- devpractice 沉澱：本日無開發實務包檔，未派工
+- market 判讀：本日無訊號（已逐條核對六分類包去重後 34 則條目，無一符合市場六類正面表列判準，母頁與四子頁未動）
+- 本機承接：entities/jack-clark、entities/levent-alpoge 的待查證項（Jack Clark 奇點言論依據、黎曼猜想聲稱）與 mrinank.substack.com 訴訟案號，皆已標準語法標記 ❓，等後續官方或具名來源更新時複查，不需本機主動 WebFetch（複查日見各頁標記）

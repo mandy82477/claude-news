@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-12-11
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 
-> **Context 管理添錄影取代文字取向：clipy**（2026-12-11）
-> clipy-recorder/clipy 邊錄螢幕邊講話，讓 Claude Code、Codex、Cursor 等 agent 拿到逐字稿、關鍵畫面與截圖當 context，2,534 星。
+> **記憶與知識管理添「只檢索目前還成立狀態」取向：Membrick**（2026-12-17）
+> RooAGI/Membrick 持久記憶層，讓 coding agent 檢索時只拿到當下還成立的狀態、不用重新翻全部歷史，511 星。
 
 ---
 
@@ -66,6 +66,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### RooAGI/Membrick：coding agent 用持久記憶層，專注檢索「目前還成立」的狀態而非全部歷史（2026-12-17）
+
+- **主線：** 索引記憶
+- **核心模式：** 持久記憶層，供 Claude Code、Codex、Gemini CLI 等 coding agent 使用，檢索時只回傳「目前還成立」的當下狀態，而非把所有歷史紀錄都丟給模型；GitHub Search 511 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（claude-mem、projectmem 等，[[topics/community-memory#2026-12]]）一個「只檢索當下仍成立狀態」取向——既有做法多存決策供日後讀取，本則額外過濾「舊決策是否已被推翻」；大型 codebase 常見 agent 記不住跨 session 決策，主線填索引記憶。
+- **可信度註記：** 僅有 GitHub Search 星數（511★），無 forks／issues／近期 commit 佐證可查，未另行查證；「目前還成立」的判定機制（如何偵測舊決策已被推翻）未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/RooAGI/Membrick)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
 
 #### clipy-recorder/clipy：開源 AI 原生螢幕錄影工具，邊錄邊講話即可把逐字稿、關鍵畫面與截圖餵給 coding agent（2026-12-11）
 

@@ -31,12 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 
-> **最新動態**（2026-12-16）
-> - **算力**：Decrypt 報導 Anthropic 敲定約 19 億美元的澳洲資料中心交易，消息帶動股價上揚，僅標題可用；股價面判讀見 [[topics/market-signals]]
-> - **戰略合作**：Pipe17 取得 Anthropic 已驗證訂單管理系統（OMS）資格；CRN 另行報導南韓／日本 reseller 方案（與 12-15 既有記錄疑為同一事件的另一來源），均僅標題可用
+> **最新動態**（2026-12-17）
+> - **戰略合作**：Anthropic 與 HHMI Janelia Research Campus、Arm 合作一年後，宣布擴大「Model Hardware Standard」至感測器、機器人等更廣泛實體裝置，仍在研究預覽階段
 
 ---
 
@@ -130,6 +129,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **資本支出的量級（本頁計算，2026-08-29）：** Nscale 單筆 450 億美元（08-28）是多年期合約總額、年期未見，不能拿去跟一年的營收（年化 650 億）直接相比；同月另有 AMD、Nvidia 兩筆算力布局、13 億美元私募信貸（08-19）與 Bastrop County 洽租（08-25）。循環融資質疑見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **其餘合作（新的在上）** — 未列入上表者每筆一行：
+- **Arm／HHMI Janelia（MHS 擴大適用）**（2026-12-17）：合作一年後擴大 Model Hardware Standard 到感測器、機器人等設備，Arm 協助連網功能，研究預覽階段，安全面見 [[topics/ai-agent-safety]]（Hacker News；Anthropic Blog）
 - **Pipe17**（2026-12-15）：The Des Moines Register 報導 Pipe17 成為首家「Anthropic 已驗證」訂單管理系統（OMS），使 Claude 能取得完整訂單脈絡，具體整合範圍未見報導（Google News/The Des Moines Register）
 - **Anthropic（南韓、日本經銷商計畫）**（2026-12-15）：Kyodo News／Japan Wire 報導推出 Claude AI 經銷商計畫，夥伴與條款未載；CRN 同日報導同一波方案，稱亞洲首波上線（推論為同一事件）（Google News/Japan Wire by Kyodo News；Google News/CRN）
 - **Samsung、LG**（2026-12-15）：The Korea Herald 報導 Anthropic 透過與三星、LG 的合作擴大 Claude 觸及範圍，合作產品線與時程未見報導（Google News/The Korea Herald）
@@ -323,6 +323,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-17
+- **[戰略合作] Hacker News／Anthropic Blog：擴大「Model Hardware Standard」至感測器、機器人等設備，讓 AI agent 安全操作實體裝置**：Arm 協助連網功能，研究預覽階段，詳見「其餘合作」清單（Hacker News；Anthropic Blog）
 
 #### 2026-12-15
 - **[算力] Decrypt：Anthropic 敲定約 19 億美元澳洲資料中心交易，消息帶動股價上揚**：交易對象與完工時程未見報導，見 [[#算力與資金從哪來]]；股價面判讀見 [[topics/market-signals]]（Google News/Decrypt）

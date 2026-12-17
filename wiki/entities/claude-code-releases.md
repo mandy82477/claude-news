@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,12 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-16）
-> - **v2.1.348**：`UserPromptSubmit` hook 的輸入新增 `attachments` 欄位，把提示詞夾帶的圖片與文件連同每張圖片的檔案路徑送進 hook；同版新增數個快捷鍵（官方說明截斷，細節未附）。
+> **最新動態**（2026-12-17）
+> - **v2.1.351**：官方 release notes 僅標「Bug fixes and reliability improvements」，無具體功能異動，細節未附。
+> - **anthropic-sdk-python v2.22.0**：新增 Bedrock IAM／root caller types、plugin analytics 的 plugin ID。
 
 ---
 
@@ -82,6 +83,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.351** | 2026-12-16 | Bug fixes and reliability improvements；官方 release notes 未附具體細節（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.351)）|
+| **anthropic-sdk-python v2.22.0** | 2026-12-16 | Features：Bedrock 新增 IAM／root caller types；plugin analytics 新增 plugin ID；telemetry destinations 擴大（原文截斷）（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0)）|
 | **v2.1.348** | 2026-12-15 | `UserPromptSubmit` hook 的輸入新增 `attachments` 欄位，把提示詞夾帶的圖片與文件連同檔案路徑送進 hook；同版新增數個快捷鍵（原文截斷，細節未附）（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.348)）|
 | **v2.1.347** | 2026-12-14 | 新增 `/eval-builder`（beta，限付費方案），可直接用過去的 PR 測試 `/code-review` 規則調整有沒有用；同版新增一則允許特定動作的提示（原文截斷）（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)）|
 | **anthropic-sdk-typescript vertex-sdk-v1.2.1** | 2026-12-14 | Bug fix：避免 Google 憑證載入失敗時產生未處理的 rejection，改以 `APIConnectionError` 回報至第一個請求（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1)）|

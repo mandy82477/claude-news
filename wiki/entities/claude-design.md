@@ -4,8 +4,8 @@ kind: "entity"
 type: "feature"
 status: "active（初期，體驗粗糙）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-11"
-last_news_update: "2026-11-11"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "active"
 matrix_role: "功能"
 days_since_news: 35
@@ -32,17 +32,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（產出物；含 Dashboards、Motion）
 **首次出現：** 2026-04-27
-**最後更新：** 2026-11-11
-**最後新聞更新：** 2026-11-11
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 
-> **最新工具動態**（2026-11-11）
-> Dashboards 轉正式版更名 Claude Data，新增 Whiteboards、Sheets 兩項 beta，三項改由 [[entities/claude-workspace-suite]] 專頁追蹤。
+> **最新工具動態**（2026-12-17）
+> Help Center release notes 新增一條（12-15）：Design 與 Slides 在 Claude Desktop 的第三方整合全面開放使用；官方未附範圍細節。
 
 ---
 
 ## 現況
 
-- **自 2026-11-11 起無新動態**（2026-12-12 查核）：本頁被全庫 21 處引用，停滯是事實而非漏更新——近 4 週日報無本產品線新消息；獨立設計介面 12-14 關閉已是 09-17 公告的既定事項，非新動態。
+- **12-15 新增一條官方 release notes**：[Help Center](https://support.claude.com/en/articles/12138966-release-notes) 稱 Design、Slides 在 Claude Desktop 第三方整合全面開放使用（GA）；涵蓋範圍未附，待補。
+- 11-11～12-14 間無新動態（2026-12-12 查核），獨立設計介面 12-14 關閉已是 09-17 公告的既定事項。
 
 **09-17 起整合進對話介面：** 官方部落格宣布（隨 [[entities/cowork|Cowork 與 Chat 合併]]同批），Claude Design 現整合進 claude.ai 對話中，可直接編輯、展示簡報，並下載為 PowerPoint／PDF；獨立設計介面保留到 2026-12-14 後關閉，見下方「Docs、Slides、Design 脫離 beta」。
 

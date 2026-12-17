@@ -4,8 +4,8 @@ kind: "entity"
 type: "feature"
 status: "active（2026-10-08 起脫離 beta，所有方案含 Free 可用；2026-10-23 官方查證）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-28"
-last_news_update: "2026-10-23"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "active"
 matrix_role: "功能"
 days_since_news: 54
@@ -32,15 +32,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（產出物）
 **首次出現：** 2026-09-17
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-10-23
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 
-> **最新動態**（2026-10-23）
-> 官方確認 2026-10-08 起脫離 beta，所有方案（含 Free）皆可用 Claude Slides。
+> **最新動態**（2026-12-17）
+> Help Center release notes 新增一條（12-15）：Design 與 Slides 在 Claude Desktop 的第三方整合全面開放使用；官方未附範圍細節。
 
 ---
 
 ## 現況
+
+- **12-15 新增一條官方 release notes**：[Help Center](https://support.claude.com/en/articles/12138966-release-notes) 稱 Design 與 Slides 在 Claude Desktop 的第三方整合（3P）全面開放使用（GA）；是否與既有「10-08 脫離 beta」同屬一次轉正、具體涵蓋範圍，官方未附，待補。
 
 Claude Slides 是 Anthropic 於 2026-09-17 隨 [[entities/cowork|Claude Cowork 與 Chat 合併]]同步推出的官方簡報工具（2026-10-08 起已脫離 beta，見 [[entities/claude-design]]）。搭配整合進對話的 [[entities/claude-design|Claude Design]]，使用者可直接在 Claude 對話中編輯、展示簡報，並下載為 PowerPoint 或 PDF 格式。首波僅 Pro、Max 方案可用，2026-10-17 查官方說明頁已改載所有方案、預設開啟。
 

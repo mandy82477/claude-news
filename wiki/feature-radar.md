@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-16
+**最後更新：** 2026-12-17
+
+> **本日熱度更新**（2026-12-17）
+> 本日無新功能：v2.1.351 官方 release notes 僅標「錯誤修復與穩定性改進」；anthropic-sdk-python v2.22.0 新增 Bedrock IAM 呼叫類型等項目，但無破壞性變更；build flags 連續第 5 版出現名稱解析異常，暫無法判讀新旗標內容。「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-16）
 > 新增 2 條：Claude Code 桌面版「用語音通話跟 Claude 對話」（官方文件新增說明＋TradingView 跟進報導，🔥、⏳ 觀望）、`UserPromptSubmit` hook 新增 `attachments` 欄位（v2.1.348，🔥、⚡ 有條件推薦）。兩者熱度皆僅 🔥，不夠格進榜，「⭐ 現在值得跟的三件」維持不動。

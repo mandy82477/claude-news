@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 0
@@ -32,12 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 
-> **最新動態**（2026-12-16）
-> - **版本**：v2.1.348 新增 `UserPromptSubmit` hook 的 `attachments` 欄位（提示詞夾帶的圖片與文件路徑），詳見 [[entities/claude-code-releases|版本]]。
-> - **功能用法**：桌面版文件新增用語音通話跟 Claude 對話（Talk to Claude in a voice call）的說明，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-17）
+> - **版本**：v2.1.351 官方僅標「錯誤修復與穩定性改進」，細節未附，詳見 [[entities/claude-code-releases|版本]]。
+> - **功能用法**：桌面版文件新增多個 MCP 工具類別說明（瀏覽器操作、電腦操作、Chrome 外掛等）與「從置中的提示框開始一個 session」操作，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -47,9 +47,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-16 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-16 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-16 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-17 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-17 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-17 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的
@@ -88,6 +88,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 桌面版文件異動依主題歸群在 [[entities/claude-code-features#桌面版功能地圖]]，逐條時序在同頁。
 - 官方文件與平台功能的逐條異動（Projects、Inference Hooks、Cowork 記憶、文件索引變動等）住 [[entities/claude-code-features#開發者須知]]。
+- **Help Center release notes（12-15～12-16）**：PowerPoint 新增平行產生投影片、Word 把修訂紀錄集中列出，來源 [release notes](https://support.claude.com/en/articles/12138966-release-notes)。
+- 同批公告：Design、Slides 在 Claude Desktop 第三方整合全面開放使用（12-15），見 [[entities/claude-design]]、[[entities/claude-slides]]。
 - **年齡驗證政策升級（Yoti 第三方驗證，2026-09-11）**：Claude 消費版宣布不再開放未滿 18 歲使用者使用，改由第三方平台 Yoti 進行年齡驗證，偵測到疑似未成年使用跡象即停用帳號並要求驗證年齡才能恢復；共用帳號給青少年的家庭／教育場景會被擋。見[官方說明](https://support.claude.com/en/articles/15171100-age-assurance-on-claude)
 - **年齡驗證政策（Persona Identity Verification，2026-06-22）**：Anthropic 在特定使用情境下導入 Persona 第三方身分驗證，以落實年齡管控、使用政策與法規遵循。此政策屬平台使用條款異動，不影響 CLI 操作（09-11 起由 Yoti 年齡驗證接續，見上條）
 - **Messages API 推出 async tools（官方 release notes，2026-12-09）**：慢工具先回 `status: "running"`，Claude 繼續做事，結果好了再送；Managed Agents 另有 beta 版

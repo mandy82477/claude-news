@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,14 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-16）
-> - **語音通話**：桌面版文件新增用語音通話跟 Claude 對話（Talk to Claude in a voice call）的說明；同日文件索引新增 3 頁 SSH session 管理頁面。
-> - **hook**：`UserPromptSubmit` 新增 `attachments` 欄位（v2.1.348），見「hooks」節。
-> - **`/buddy` 限時回歸**：4 月下架的終端機小生物回來了，Pro、Max、Ultra 可用到 2027-01-03，見 [[feature-radar]]。
+> **最新動態**（2026-12-17）
+> - **桌面版文件**：新增多個 MCP 工具類別說明（瀏覽器操作、電腦操作、Chrome 外掛、iOS 模擬器、MCP registry 等）與「從置中的提示框開始一個 session」操作說明（另有 91 段未列）。
 
 ---
 
@@ -175,6 +173,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 本頁沒有桌面版文件對應條目；機制見「Subagent 型別差異對照」軸線 4。
 
 **其他**
+- 12-17：新增多個 MCP 工具類別說明（瀏覽器操作、電腦操作、Chrome 外掛、iOS 模擬器、MCP registry 等）；新增「從置中的提示框開始一個 session」操作說明。
 - 12-10：Session 列表新增文件說明——hover 標題列顯示「Group and sort」icon 可點擊；新增登入所需的 captcha 網域白名單（`challenges.cloudflare.com`、`hcaptcha.com` 等，封鎖會擋到登入流程）；面板切換（Terminal／Changes／Browser／Files）點按鈕即可，細節見時序。
 - 12-09：Artifacts 新增可從第三方來源載入字型與 JavaScript 函式庫，細節見時序。
 - 12-06：Team／Enterprise 須搭配指定版本以上的桌面版並具 Owner 權限，才能設定 Code 分頁的 computer use。
@@ -193,6 +192,9 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-17）：桌面版文件字數由 145,721 增至 152,582，新增 96 段、移除 53 段。
+  - **新增內容（原文列出的部分）**：新增多個 MCP 工具類別說明（`mcp__Claude_Browser`、`mcp__computer-use`、`mcp__claude-in-chrome`、`mcp__mcp-registry` 等 9 類）；新增「從置中的提示框開始一個 session」等 2 個章節標題（另有 91 段未列）。
+  - 移除段落含「新增環境」操作步驟（原文截斷，另有未列，[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-16）：桌面版文件字數由 272,300 驟降至 145,721（減少約 126,579 字），同日文件索引新增 3 頁 SSH 相關頁面（組織管理、疑難排解、SSH session），疑為原 SSH 段落搬遷至獨立頁面所致（推論）。
   - **新增內容（原文列出的）**：新增用語音通話跟 Claude 對話的說明（「Talk to Claude in a voice call」，含圖示）；其餘新增內容多為既有 SSH 說明的零星殘留（另有約 27 段未列）。
 - **官方文件更新**（2026-12-15）：桌面版文件字數由 272,098 增至 272,300，新增 2 段、移除 1 段（移除段落僅存雜湊，無法列出原文）。
