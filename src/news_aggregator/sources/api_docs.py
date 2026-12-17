@@ -19,7 +19,7 @@ import requests
 
 import news_aggregator.config as _cfg
 from news_aggregator.config import REQUEST_TIMEOUT
-from news_aggregator.sources.base import BaseSource, FeedItem
+from news_aggregator.sources.base import BaseSource, FeedItem, outline_summary, prose_summary
 
 logger = logging.getLogger(__name__)
 
@@ -30,6 +30,16 @@ _SECTION_RE = re.compile(
     r"\s*<ul[^>]*>(.*?)</ul>",
     re.S,
 )
+
+
+_LI_RE = re.compile(r"<li\b[^>]*>(.*?)(?=<li\b|</ul>|\Z)", re.S)
+
+
+def _notes_summary(ul_html: str) -> str:
+    """一天的更新說明 → 摘要。逐項列出每個 <li>（同一天公告多件事時，只留前 200 字會漏掉後面的）。"""
+    entries = [_strip_html(li) for li in _LI_RE.findall(ul_html)]
+    entries = [e for e in entries if e]
+    return outline_summary(entries) if entries else prose_summary(_strip_html(ul_html))
 
 
 def _strip_html(fragment: str) -> str:
@@ -65,7 +75,7 @@ class ApiDocs(BaseSource):
                 # 下一輪抓取看見。
                 if day + timedelta(hours=23, minutes=59, seconds=59) < cutoff:
                     continue
-                summary = _strip_html(body)[:200]
+                summary = _notes_summary(body)
                 items.append(FeedItem(
                     title=f"[API Docs] {date_str} 異動",
                     url=f"{RELEASE_NOTES_URL}#{anchor}",

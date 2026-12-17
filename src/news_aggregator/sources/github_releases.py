@@ -9,7 +9,7 @@ import requests
 
 import news_aggregator.config as _cfg
 from news_aggregator.config import GITHUB_TOKEN, MAX_ITEMS_PER_SOURCE, NEWS_DIR, REQUEST_TIMEOUT
-from news_aggregator.sources.base import BaseSource, FeedItem
+from news_aggregator.sources.base import BaseSource, FeedItem, outline_summary, prose_summary
 
 logger = logging.getLogger(__name__)
 
@@ -125,6 +125,23 @@ def _search_throttle() -> None:
     _last_search_ts = time.monotonic()
 
 
+_RELEASE_BULLET_RE = re.compile(r"^[-*+]\s+(.*\S)\s*$")
+
+
+def release_body_summary(body: str) -> str:
+    """發行說明內文 → 摘要。有條列就逐項列出（一版改十幾項很常見，只留前 200 字會漏掉後面的）。
+
+    只認頂層條列（行首就是 `-`／`*`／`+`）；縮排的子項是上一項的補充，不另計。
+    沒有條列的內文才退回截斷，並寫明全文長度。
+    """
+    bullets = []
+    for line in body.replace("\r\n", "\n").split("\n"):
+        m = _RELEASE_BULLET_RE.match(line)
+        if m:
+            bullets.append(m.group(1))
+    return outline_summary(bullets) if bullets else prose_summary(body)
+
+
 class GitHubReleases(BaseSource):
     def fetch(self) -> list[FeedItem]:
         try:
@@ -157,7 +174,7 @@ class GitHubReleases(BaseSource):
                             pub = datetime.now(tz=timezone.utc)
                         if pub < cutoff:
                             continue
-                        body = (rel.get("body") or "")[:200].replace("\r\n", " ").replace("\n", " ")
+                        body = release_body_summary(rel.get("body") or "")
                         items.append(FeedItem(
                             title=f"[{repo}] {rel.get('name') or rel.get('tag_name', '')}",
                             url=rel.get("html_url", ""),
