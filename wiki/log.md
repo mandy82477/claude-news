@@ -10660,9 +10660,10 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 品質備註：
   - [主編] `ingest_gate.py` 初跑 3 道閘紅：feature-radar.md 本日熱度更新行內部用語外洩（「進榜門檻」「升榜」）、topics/anthropic-partnerships-compute.md 2 則細節區條列超過 200 字元上限、entities/pricing 與 topics/community-integrations 兩母頁 callout 日期落後子頁（pricing-incidents／community-creative-tools 今日更新）。同輪修復（改寫讀者語言、縮短條列、母頁 callout 補今日動態並更新日期）後複跑：`✅ ingest_gate：9 道內容閘全綠`
   - 量測：`ingest_metrics.py` 記入 8 個 agent run（含分類回退補派、分類複核、market）；功能記者 112 turns／75.3K output 明顯高於其他記者，與其負責包裹條目數最多（10 則，另含待查證命中覆核與帳本核對）相符，非異常
+  - [主編] 4b 派工 prompt 誤要求 devpractice 記者「今日無開發實務包檔時改用 diff 機制自行寫入 coding-workflow-guide.md」，與 `.claude/reporter-rules/devpractice/daily.md`「紀律」（候選一律等週更才落地）牴觸；devpractice 記者依規則檔為準、僅記候選未寫頁，並回報牴觸——這是主編派工習慣問題，下次 4b 派工 prompt 不再附加該要求，只照 dispatch.md 範本首段＋日期
 - 分類回退：無需追加派工——社群記者提出 6 筆分類回退（issue #60705／#2254／#38536 歸功能；Alpöge 爭議歸人物；Claude's Constitution 歸安全政策；Economic Index 歸商業），經核對 `data/classification-log.jsonl` 確認皆為主編原輪已雙重路由的目標類別，原輪記者已各自處理，不追加派工；另分類複核記者指出「排除」清單中 Monologue.events 誤排除、應歸社群，已於同輪補派，社群記者覆核後判定互動量（3 分）低於收錄門檻，未寫入頁面
 - 轉知帳本：結案 0 筆；void 1 筆——H-7abd8f（功能記者查核後認定 3 個新節點皆非入口等級）；新開 1 筆——H-c84830（社群→功能，請功能記者評估今日新增 4 個 agent 工作模式節點〔RooAGI/Membrick、Druthulu/ProjectArchitect、PopostAI/popost、icodehq/icode-dive〕是否補進 official-community-gap.md 產品化矩陣）
 - 待查證命中：entities/claude-code-known-issues:277「三種模型行為模式」（#60705）留言數 298→362、訊 2026-12-17，內容與原懸置一致，未結案
-- devpractice 沉澱：本日無開發實務包檔，未派工
+- devpractice 沉澱：候選 7 筆（UserPromptSubmit hook attachments 欄位、RooAGI/Membrick、Druthulu/ProjectArchitect、icodehq/icode-dive、trina-app/trina-ax、Go SDK 二進位暴增踩坑、MCP 伺服器事件 beta）；手冊寫入 0 則——daily 僅記候選並以 `devpractice_diff.py mark` 推進基準線 196f10c5→5264fa9b，候選落地為週更專屬步驟（`.claude/reporter-rules/devpractice/daily.md`「紀律」）
 - market 判讀：本日無訊號（已逐條核對六分類包去重後 34 則條目，無一符合市場六類正面表列判準，母頁與四子頁未動）
 - 本機承接：entities/jack-clark、entities/levent-alpoge 的待查證項（Jack Clark 奇點言論依據、黎曼猜想聲稱）與 mrinank.substack.com 訴訟案號，皆已標準語法標記 ❓，等後續官方或具名來源更新時複查，不需本機主動 WebFetch（複查日見各頁標記）
