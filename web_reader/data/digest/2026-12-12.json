@@ -444,11 +444,6 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing-incidents",
-      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
-      "pageType": "entity"
-    },
-    {
       "id": "market-signals-customers",
       "name": "定價、通路與客戶這則怎麼判",
       "pageType": "topic"

@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/ai-agent-safety"
@@ -12,12 +12,12 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 25
-attribution_count: 88
-attribution_last: "2026-12-16"
+attribution_count: 90
+attribution_last: "2026-12-17"
 top_source: "google-news"
-pending_count: 35
-pending_overdue: 10
-pending_next_review: "2026-12-17"
+pending_count: 36
+pending_overdue: 16
+pending_next_review: "2026-12-18"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Anthropic 官方：與 OpenAI、Meta 聯合阻斷一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動**（2026-12-16）
-> 2026 年內三家公司各自在自家服務上偵測並阻斷同一招募行動，首度聯合公布細節；Hacker News 同日跟進討論。
+> **Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard，規範 AI agent 安全操作實體裝置**（2026-12-17）
+> 合作一年後宣布適用範圍擴大到感測器、機器人等設備，仍屬研究預覽階段；Hacker News 同日跟進，僅標題可用。
 ---
 
 ## 摘要
@@ -55,6 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **12-11～13 反對聲音擴大**：Scientific American（12-11）稱科學家反駁 12-09 禁令長期風險更高；Business Insider（12-13）稱逾 200 名學界與業界人士連署「我們都該擔心」；皆僅標題可用，詳見技術彙整。
 - **12-14 新增**：Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用，詳見技術彙整。
 - **12-16 新增**：Anthropic 與 OpenAI、Meta 聯合公布，2026 年內三家各自在自家服務上偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動，首度聯合公布細節；官方一手＋HN 45 分，詳見技術彙整。
+- **12-17 新增**：Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽階段，詳見技術彙整。
 - **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 攔截生物武器意圖（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉封鎖、10-26 agent 繞付費牆（[[topics/ai-agent-safety-product-vulns#目前結論]]）、12-16 俄羅斯招募操作。
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
@@ -96,9 +97,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-13：新增 12-12 一列（Business Insider 200 多名學界業界連署抗議加密禁令）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-26 Claude Duet「失控」機制說明）；該列事實的家為本頁技術彙整「Help Net Security：Anthropic 說明防止 agent 產品 Claude Duet「失控」的機制設計」節（2026-10-26 新增，含 2026-11-14 官方查證細節），非僅住本表。無列逾 90 天（移出後最舊留存列 11-02，距今 41 天）%%
 %% 2026-12-14：新增 12-14 一列（Axios：NSA 協調拖延加密警告最多七週）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-27 Chrome／Safari／Windows／Linux 關鍵漏洞）；該列事實的家為本頁技術彙整「Anthropic 官方研究：未發布內部研究模型找出 Chrome、Safari、Windows、Linux 等軟體關鍵漏洞」節（2026-10-28 新增）與 2026-10-28 時序條目，非僅住本表。無列逾 90 天（移出後最舊留存列 11-02，距今 42 天）%%
 %% 2026-12-16：新增 12-16 一列（俄羅斯招募操作三家聯合公布）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-02 駭客假冒 ChatGPT／Claude／Perplexity 機器人）；該列事實的家為本頁技術彙整「CyberSecurityNews：駭客假冒 ChatGPT、Claude、Perplexity AI 機器人身分獵取密碼與 API 金鑰」節（2026-11-02 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-04，距今 42 天）%%
+%% 2026-12-17：新增 12-17 一列（Anthropic／Arm／HHMI Janelia：Model Hardware Standard 擴大）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-04 CERT-In 取得 Mythos 存取權）；該列事實的家為本頁技術彙整「Moneycontrol／MediaNama：CERT-In 取得 Claude Mythos 存取權測試資安漏洞」節（2026-11-04 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-09，距今 38 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-17 | 防護 | Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard（MHS）適用範圍至感測器、機器人等實體裝置，規範 agent 安全操作實體裝置 | 官方一手（Anthropic Blog）＋HN（2 個來源，10 分），僅標題可用，研究預覽階段 |
 | 12-16 | 濫用 | Anthropic／OpenAI／Meta 聯合公布：各自在自家服務偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動 | 官方一手（三家）＋HN／Anthropic Blog（2 個來源，45 分）|
 | 12-14 | 摩擦 | Axios：NSA 協調工作拖延 Anthropic、OpenAI 上月的加密研究警告最多七週才對外公布 | 單一來源，僅標題可用；拖延期間細節與 NSA 具體要求均未載 |
 | 12-12 | 摩擦 | Business Insider：逾 200 名學界與業界人士連署抗議 Anthropic 12-09 加密研究使用限制，稱「我們都該擔心」 | 單一來源（Google News 聚合 2 個來源），僅標題可用；連署名單與具體訴求均未載，延續 12-11 Scientific American 反對系列 |
@@ -123,7 +126,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-10 | 防護 | VulnCheck：Glasswing 啟動七個月可歸因 Anthropic 的 CVE 達 442 筆、2 筆在野利用；217 筆發現標已修復 | VulnCheck 第三方計數（HN 439 分）；官方回應未見 |
 | 11-10 | 能力 | The Hacker News：Fable 5.2 在多階段網攻基準勝過 GPT-6 Cyber；Help Net Security：Mythos 5.2 找漏洞更強、跳出沙箱的行為較少 | 兩則均單一來源，僅標題可用；測試方、分數與「跳出沙箱」的比較基準未載 |
 | 11-09 | 防護 | IBM 宣布計畫將 Mythos 導入 Concert 平台做資安推理；Cisco AI Defense 同日宣布用於 AI 紅隊測試 | IBM／Cisco Blogs 官方公告，均為「宣布計畫」階段，未附上線時程 |
-| 11-04 | 防護 | CERT-In 取得 Claude Mythos 存取權測試資安漏洞；同日專訪談 AI agent 事故通報義務與提示注入歸責 | Moneycontrol／MediaNama，匿名官員說法 |
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
@@ -144,6 +146,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Anthropic Blog／Hacker News：Anthropic 與 Arm、HHMI Janelia 擴大 Model Hardware Standard，規範 AI agent 安全操作實體裝置（2026-12-17 新增）
+
+- **揭露來源**：Hacker News＋Anthropic Blog（2 個來源，12-16 16:00 UTC，HN 10 分）
+- **核心主張**：Anthropic 與 HHMI Janelia Research Campus、Arm 合作一年後，宣布把 Model Hardware Standard（MHS）——一套讓 AI agent 安全操作實體裝置的規格——擴大適用到更廣泛的設備，從感測器到機器人；Arm 身為共同開發者，協助打造標準中的連網功能，目前仍在研究預覽階段
+- **性質判斷**：答不出母頁四問（非評測越界、非外部內容注入或自我擴散、非 Claude 產品本身漏洞或帳密被盜用、非模型網攻能力或防守方放行）——是官方針對 AI agent 操作實體裝置安全性的政策表態，非資安攻防，歸「官方非資安的安全政策表態」；已列入上方「## 模型網攻能力與防護」表 12-17 列（面向：防護）
+- **可信度評估**：官方一手（Anthropic Blog）＋Hacker News 同日轉載，2 個來源；互動僅 10 分，原料僅標題與摘要層級，具體規格條文與研究預覽涵蓋範圍均未見報導
+- ❓ **待查證**（標 2026-12-17｜查 Model Hardware Standard、Janelia｜複 2026-12-31）｜**規格條文與研究預覽範圍**：僅標題與摘要層級，MHS 的具體技術規格、研究預覽涵蓋哪些設備類型與是否有時程表均未見報導
 
 #### Anthropic Blog／Hacker News／Google News：三家聯合公布阻斷誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動（2026-12-16 新增）
 

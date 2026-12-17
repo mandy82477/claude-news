@@ -3,8 +3,8 @@ page: "topics/anthropic-business"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
@@ -12,8 +12,8 @@ children: "['topics/anthropic-business-archive', 'topics/anthropic-business-risk
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 140
-attribution_count: 537
-attribution_last: "2026-12-16"
+attribution_count: 538
+attribution_last: "2026-12-17"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0
@@ -30,13 +30,13 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-16）
-> - **公司動態，僅標題可用**：Tom's Hardware 稱 Anthropic 內部 AI agent 數量已達員工 8 倍、累計約 4.3 萬個，稱可把原本需數年的專案壓縮至數月完成、內部訊息 99% 由 agent 產生；統計方法與涵蓋範圍未見報導
-> - **子線更新**：[[topics/anthropic-partnerships-compute]] 新增約 19 億美元澳洲資料中心交易、Pipe17 取得 Anthropic 已驗證訂單管理系統（OMS）資格；[[topics/anthropic-ipo]] 新增燒錢規模報導、政府官員投資爭議報導；[[topics/anthropic-business-risks]] 新增第三方 AI agent 測試新創融資報導，均僅標題可用，詳見各自「最新動態」
+> **最新動態**（2026-12-17）
+> - **公司動態**：Economic Index 主題報告「Undercurrents」公布具體數據——AI 曝險最高的四分之一產業勞動生產力年化成長比其他產業快 6 個百分點，惟曝險高低職缺間的失業率與薪資差距疫情後維持穩定、未見拉開（Hacker News 47 分）
+> - **子線更新**：[[topics/anthropic-partnerships-compute]] 新增與 Arm、HHMI Janelia 合作擴大 Model Hardware Standard 至感測器、機器人等實體裝置，仍研究預覽階段，詳見其「最新動態」
 
 ---
 
@@ -81,7 +81,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/anthropic-ipo]] | 上市走到哪、S-1 寫了多少營收和虧損、這些數字是誰說的 | 2026-12-16 |
-| [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-16 |
+| [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-17 |
 | [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-16 |
 
 #### 算力與資金從哪來
@@ -145,7 +145,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 ### 2026-12
 
 - **[公司動態，僅標題可用] Tom's Hardware（2026-12-15）：Anthropic 內部 AI agent 數量已達員工 8 倍、累計約 4.3 萬個，稱可把原本需數年的專案壓縮至數月完成、內部訊息 99% 由 agent 產生**：統計方法與涵蓋範圍均未見報導（Google News/Tom's Hardware）
-- **[公司動態，僅標題可用] Google News/Anthropic（2026-12-15）：發布 12 月版 Anthropic Economic Index 資料與主題報告「Undercurrents」**：具體內容與方法論未見報導（Google News/Anthropic）
+- **[公司動態] Anthropic（2026-12-15）：發布 12 月版 Economic Index 主題報告「Undercurrents」**：AI 曝險最高的四分之一產業勞動生產力年化成長比其他產業快 6 個百分點，曝險高低職缺間的失業率與薪資差距疫情後維持穩定、未見拉開（Anthropic；Hacker News 47 分，2026-12-16）
 - **[公司動態] Anthropic Institute（2026-12-10，HN 71 分）：公布涵蓋 49 萬人的全球意見調查，全球最多人要求更安全的 AI、低收入國家最多人要更好的近用性**：北美、歐洲與東亞把安全放第一，非洲與拉丁美洲把近用性放第一；撒哈拉以南非洲認為 AI 太貴的比例是北美的四倍（[Anthropic Institute](https://institute.anthropic.com/your-thoughts-on-ai/)；Hacker News）
 - **[公司動態，僅標題可用] Business Insider（2026-12-09）：Anthropic 內部籌組自研機器人團隊，相關招募職缺曝光後即被下架**：具體產品方向、團隊規模與時程均未見報導（Google News/Business Insider）
 - **[公司動態] Anthropic（2026-12-07）：官方發布社會科學研究者使用 Claude Code 的隨機對照研究**：樣本、數字與限制見 [[topics/enterprise-cost-management]]「花了換到什麼」小節（Anthropic）

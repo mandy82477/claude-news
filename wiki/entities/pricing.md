@@ -5,7 +5,7 @@ type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
 last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_news_update: "2026-12-17"
 status_main: "active"
 days_since_news: 0
 parent: null
@@ -33,10 +33,11 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
 **最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後新聞更新：** 2026-12-17
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-16）
+> **最新計費政策異動**（2026-12-17）
+> - **蘋果內購 Max 20x 訂閱被誤判為 Pro 方案，額度未正確套用**：事故細節與處理進度見 [[entities/pricing-incidents]]
 > - **Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落**：同日 CRN 報導 Claude 經銷商（reseller）方案於亞洲首波上線，兩者時間點相符，推測為同一發布的官方頁面與媒體報導兩種呈現（推論），詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 > - **Claude Auto（模型路由器）讀前 2,000 字元自動選模型是否省錢，尚無官方文件可查證**：單一來源（dev.to，1 讚）稱 12-14 於 Claude Enterprise beta 上線，詳見 [[entities/pricing#還沒確定的計費變動]]
 > - **官方選模型建議改向「先 Opus、後 Sonnet」**：定價文件把「依任務難度選模型」改成「多數工作先用 Opus 5.5、再靠較低 effort level 的 Sonnet 5.5 降成本」，詳見 [[entities/pricing#模型 API 定價現況]]

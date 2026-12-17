@@ -3,17 +3,17 @@ page: "topics/community-guardrails"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-11"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 5
+days_since_news_subtree: 0
 inbound_links: 20
-attribution_count: 26
-attribution_last: "2026-12-11"
+attribution_count: 27
+attribution_last: "2026-12-17"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 
-> **規格驅動開發添 fresh-agent 覆核流程：Elephant-Goldfish Model**（2026-12-11）
-> Google 內部流程：全脈絡 agent 寫規格，多個沒看過討論的 fresh agent 單靠規格分五階段覆核，寫不出來即規格不夠完整。
+> **規格驅動開發添「想法到路線圖」前置流程：ProjectArchitect**（2026-12-17）
+> Druthulu/ProjectArchitect 把從模糊想法到產出路線圖、到完成專案的流程固定成步驟，510 星。
 
 ---
 
@@ -103,6 +103,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### Druthulu/ProjectArchitect：Claude Code 工作流，把「想法→路線圖→完成專案」固定成可依循步驟（2026-12-17）
+
+- **主線：** —
+- **核心模式：** Claude Code 工作流工具，把從模糊想法到產出路線圖、再到完成專案的流程固定成一套可依循的步驟；GitHub Search 510 星。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、Innei/ryugi、Elephant-Goldfish Model 等，[[topics/community-guardrails#2026-12]]）一個「從模糊想法產出路線圖」的前置階段取向——既有做法多從已有規格開始驗證或覆核，本則把規格產生本身也框進固定流程；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（510★），無 forks／issues／近期 commit 佐證可查，未另行查證；GitHub 描述僅一句話，固定步驟的具體內容與是否有驗收機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Druthulu/ProjectArchitect)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，描述僅標題層級，尚無第三方採用或複現數據）
 
 #### Elephant-Goldfish Model：Google 內部規格驗證法——全脈絡 agent 寫規格，多個無對話記憶的 fresh agent 單靠規格分五階段覆核（2026-12-11）
 

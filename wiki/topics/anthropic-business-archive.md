@@ -7,11 +7,11 @@ domain: "💼 商業"
 last_updated: "2026-12-12"
 last_news_update: "2026-06-14"
 status_main: "resolved"
-days_since_news: 185
+days_since_news: 186
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 185
+days_since_news_subtree: 186
 inbound_links: 7
 attribution_count: 0
 attribution_last: null

@@ -455,13 +455,7 @@
     }
   ],
   "preview": "Claude Code：官方文件索引（llms.txt）移除 25 頁每週頁面，最早為 Week 13（2026-03-23～27）；連過去的週報連結可能失效。11-10 的 v2.1.322 與 SDK 更新見 entities/claude-code-releases。",
-  "sedimentedToday": [
-    {
-      "id": "claude-design",
-      "name": "Claude Design",
-      "pageType": "entity"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-11-11",
     "summary": "",

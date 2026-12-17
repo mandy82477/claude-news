@@ -7,12 +7,12 @@ last_updated: "2026-12-05"
 last_news_update: "2026-11-28"
 update_freq: "🗓️ 週更（每週從 [[topics/market-signals]] 的判讀與結算沉澱一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 18
+days_since_news: 19
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 18
-inbound_links: 13
+days_since_news_subtree: 19
+inbound_links: 12
 attribution_count: 0
 attribution_last: null
 top_source: null

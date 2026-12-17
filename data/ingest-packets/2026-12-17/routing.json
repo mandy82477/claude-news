@@ -1,0 +1,289 @@
+{
+ "https://www.npmjs.com/package/@anthropic-ai/claude-code-linux-x64/v/2.1.351": {
+  "title": "Claude Code 2.1.351 build 新增 6 個功能候選旗標（自 2.1.348 起）",
+  "source": "Build Flags",
+  "categories": ["功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://support.claude.com/en/articles/12138966-release-notes": {
+  "title": "官方文件更新：Claude Help Center release notes",
+  "source": "Official Docs",
+  "categories": ["功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://code.claude.com/docs/en/desktop.md": {
+  "title": "官方文件更新：Claude Code 桌面版",
+  "source": "Official Docs",
+  "categories": ["功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.351": {
+  "title": "[anthropics/claude-code] v2.1.351",
+  "source": "GitHub / anthropics/claude-code",
+  "categories": ["功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2": {
+  "title": "[anthropics/anthropic-sdk-typescript] vertex-sdk-v1.2.2",
+  "source": "GitHub / anthropics/anthropic-sdk-typescript",
+  "categories": ["功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0": {
+  "title": "[anthropics/anthropic-sdk-python] v2.22.0",
+  "source": "GitHub / anthropics/anthropic-sdk-python",
+  "categories": ["功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/PopostAI/popost": {
+  "title": "PopostAI/popost",
+  "source": "GitHub Search",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/icodehq/icode-dive": {
+  "title": "icodehq/icode-dive",
+  "source": "GitHub Search",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/RooAGI/Membrick": {
+  "title": "RooAGI/Membrick",
+  "source": "GitHub Search",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/Druthulu/ProjectArchitect": {
+  "title": "Druthulu/ProjectArchitect",
+  "source": "GitHub Search",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/60705": {
+  "title": "Model behavior: /goal Stop-hook directive cited as authorization for unrequested actions; absence-from-search treated as evidence of absence; structure-as-substance under pushback",
+  "source": "GitHub Issues / claude-code",
+  "categories": ["社群", "功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/muaaz9329/cheap-ag": {
+  "title": "muaaz9329/cheap-ag",
+  "source": "GitHub Search",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/JialaoLiu/dsh-baton": {
+  "title": "JialaoLiu/dsh-baton",
+  "source": "GitHub Search",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://wisdomtable.ai/": {
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "source": "Hacker News",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/": {
+  "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+  "source": "Hacker News",
+  "categories": ["人物", "社群"],
+  "reason": "",
+  "note": "承12-15 Sutherland對同批Lean證明專案的獨立覆核報導；今日為針對Alpöge個人行為的公開指控與連署呼籲"
+ },
+ "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": {
+  "title": "Why I believe Anthropic is not trustworthy",
+  "source": "Hacker News",
+  "categories": ["安全政策", "人物"],
+  "reason": "",
+  "note": "作者自稱曾任職Anthropic、現已離職，11月因訴訟被要求具結作證；原文未附具體訴訟案號"
+ },
+ "https://github.com/anthropics/claude-code/issues/2254": {
+  "title": "Disable the welcome banner",
+  "source": "GitHub Issues / claude-code",
+  "categories": ["社群", "功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://www.anthropic.com/research/economic-index-december-2026-report": {
+  "title": "Anthropic Economic Index report: Undercurrents",
+  "source": "Hacker News",
+  "categories": ["商業", "社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/38536": {
+  "title": "Feature Request: Shared Team Memory for Claude Code",
+  "source": "GitHub Issues / claude-code",
+  "categories": ["功能", "社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/98134": {
+  "title": "[BUG] Active Apple Max 20x subscription still recognized as Pro",
+  "source": "GitHub Issues / claude-code",
+  "categories": ["商業", "功能"],
+  "reason": "",
+  "note": ""
+ },
+ "https://www.anthropic.com/constitution": {
+  "title": "Claude's Constitution",
+  "source": "Hacker News",
+  "categories": ["安全政策", "社群"],
+  "reason": "",
+  "note": "HN討論既有官方文件（非今日新發布），互動量偏低（19分）"
+ },
+ "https://github.com/arden-hq/arden": {
+  "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "與 Claude/Anthropic 無直接關聯之通用 agent 工具，標題與摘要皆未提及 Claude，不符蒐集範圍",
+  "note": ""
+ },
+ "https://news.ycombinator.com/item?id=50924910": {
+  "title": "Ask HN: What happened to Anthropic's C compiler?",
+  "source": "Hacker News",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://www.anthropic.com/news/model-hardware-standard-arm": {
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "source": "Hacker News",
+  "categories": ["商業", "安全政策"],
+  "reason": "",
+  "note": "source_count=2，contributors含Anthropic Blog（官方部落格同日同文，HN為勝出來源）"
+ },
+ "https://www.bbc.com/news/articles/cq1436k00yvlo": {
+  "title": "Anthropic co-founder Jack Clark says the singularity has begun",
+  "source": "Hacker News",
+  "categories": ["人物", "安全政策"],
+  "reason": "",
+  "note": ""
+ },
+ "https://relayhttp.com": {
+  "title": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "通用 API client 工具，摘要未提及 Claude/Anthropic 或 AI agent 相關工作流，不符蒐集範圍",
+  "note": ""
+ },
+ "https://threads.swerdlow.dev/": {
+  "title": "Show HN: Agent Threads",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "通用 agent 通訊工具，僅標題外提及一次 Claude，非 Claude 特定技術內容，互動量低（4分）",
+  "note": ""
+ },
+ "https://murmuration.watch/": {
+  "title": "Show HN: Starling murmuration simulator that follows your local time and weather",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "與 Claude/Anthropic 無關之興趣專案（椋鳥群飛模擬器）",
+  "note": ""
+ },
+ "https://www.monologue.events/": {
+  "title": "Show HN: Track what all your AI agents did in one feed",
+  "source": "Hacker News",
+  "categories": ["社群"],
+  "reason": "",
+  "note": "分類回退自 排除（分類複核記者誤判，主編已核對：摘要明寫 Claude Code 為排序第一的追蹤對象，屬多 agent 可觀測性工作流模式，符合社群類「不限出處」判準；熱度門檻留給社群記者自行把關）"
+ },
+ "https://github.com/markdorofeev/megareviewer": {
+  "title": "Show HN: Megareviewer – Code Review Harness",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "通用 AI code review 工具，摘要未提及 Claude/Anthropic，互動量低（3分）",
+  "note": ""
+ },
+ "https://khubaibkhan4.github.io/Perch/": {
+  "title": "Show HN: Perch – approve Claude Code and Codex commands from the Mac notch",
+  "source": "Hacker News",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/JanyKoulen/Varys": {
+  "title": "Show HN: Varys – Claude Code, out of the terminal and into your home",
+  "source": "Hacker News",
+  "categories": ["社群"],
+  "reason": "",
+  "note": ""
+ },
+ "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/": {
+  "title": "GitHub Copilot is now generally available in Xcode",
+  "source": "Blog / GitHub Copilot Changelog",
+  "categories": ["商業"],
+  "reason": "",
+  "note": "專頁定向（topic=competitor-landscape），路由給商業記者，不套用Claude/Anthropic關聯門檻"
+ },
+ "https://openai.com/business/customer-stories/perfectted": {
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "source": "Blog / OpenAI News",
+  "categories": ["商業"],
+  "reason": "",
+  "note": "專頁定向（topic=competitor-landscape），路由給商業記者，不套用Claude/Anthropic關聯門檻"
+ },
+ "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/": {
+  "title": "xkcd 3338: Internet Friends",
+  "source": "Blog / Simon Willison",
+  "categories": [],
+  "reason": "與 Claude/Anthropic 無直接關聯之一般科技趣聞連結（xkcd 漫畫），不符蒐集範圍",
+  "note": ""
+ },
+ "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/": {
+  "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+  "source": "Blog / GitHub Copilot Changelog",
+  "categories": ["商業"],
+  "reason": "",
+  "note": "專頁定向（topic=competitor-landscape），路由給商業記者，不套用Claude/Anthropic關聯門檻"
+ },
+ "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/": {
+  "title": "Enterprise teams now support up to 15,000 members",
+  "source": "Blog / GitHub Copilot Changelog",
+  "categories": ["商業"],
+  "reason": "",
+  "note": "專頁定向（topic=competitor-landscape），路由給商業記者，不套用Claude/Anthropic關聯門檻"
+ },
+ "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "source": "Blog / Google DeepMind Blog",
+  "categories": ["商業"],
+  "reason": "",
+  "note": "專頁定向（topic=competitor-landscape），路由給商業記者，不套用Claude/Anthropic關聯門檻"
+ },
+ "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "source": "Blog / Google DeepMind Blog",
+  "categories": ["商業"],
+  "reason": "",
+  "note": "專頁定向（topic=competitor-landscape），路由給商業記者，不套用Claude/Anthropic關聯門檻"
+ },
+ "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/": {
+  "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+  "source": "Blog / Meta Newsroom",
+  "categories": ["商業"],
+  "reason": "",
+  "note": "專頁定向（topic=competitor-landscape），路由給商業記者，不套用Claude/Anthropic關聯門檻"
+ },
+ "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/": {
+  "title": "Tell Your Story With New Muse Image and Video Features",
+  "source": "Blog / Meta Newsroom",
+  "categories": ["商業"],
+  "reason": "",
+  "note": "專頁定向（topic=competitor-landscape），路由給商業記者，不套用Claude/Anthropic關聯門檻"
+ }
+}

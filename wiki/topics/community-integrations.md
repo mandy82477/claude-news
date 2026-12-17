@@ -4,7 +4,7 @@ kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
 last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_news_update: "2026-12-17"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/community-tech-patterns"
@@ -32,10 +32,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
 **最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後新聞更新：** 2026-12-17
 
-> **Plugin / MCP 整合新增 CAD 整合：mcp-server-solidworks**（2026-12-16）
-> eyfel/mcp-server-solidworks 把 SolidWorks API 包成 MCP server，CAD 操作轉成 Claude 相容的 context stream，550 星。
+> **Plugin / MCP 整合新增 CAD 整合：mcp-server-solidworks**（2026-12-17）
+> eyfel/mcp-server-solidworks 把 SolidWorks API 包成 MCP server，CAD 操作轉成 Claude 相容的 context stream，550 星。子頁 [[topics/community-creative-tools]] 今日新增創意工具整合節點 PopostAI/popost。
 
 ---
 

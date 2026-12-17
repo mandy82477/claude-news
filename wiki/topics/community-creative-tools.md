@@ -3,17 +3,17 @@ page: "topics/community-creative-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-15"
-last_news_update: "2026-12-15"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/community-integrations"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 5
-attribution_count: 13
-attribution_last: "2026-12-15"
+days_since_news_subtree: 0
+inbound_links: 6
+attribution_count: 14
+attribution_last: "2026-12-17"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -31,13 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 
-> **三款新代表技巧：像素假 3D、跨引擎記憶體疊加、展示影片重錄**（2026-12-15）
-> - sprite-stacking：像素視角圖轉可旋轉假 3D sprite（2,443★）
-> - Universal-Dear-ImGui-Hook：跨引擎 ImGui 疊加，Claude 透過 MCP 看遊戲畫面、操作 Unity／Unreal 物件
-> - TabRetake：說一句話用 Playwright＋ffmpeg 自動重錄 app 展示影片（HN 46 分）
+> **創意工具 Agent 整合添社群貼文重製取向：PopostAI**（2026-12-17）
+> PopostAI/popost 把 TikTok、Instagram、YouTube 等平台的爆紅貼文連結轉成可編輯專案重新製作，200 多個範本，3,202 星，今日 GitHub Search 類星數最高。
 
 ---
 
@@ -61,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### PopostAI/popost：用 AI agent 重製爆紅短影音與圖文貼文，10 多個平台連結轉可編輯專案，200 多個範本（2026-12-17）
+
+- **主線：** —
+- **核心模式：** 工具把 TikTok、Instagram、YouTube 等 10 多個平台的爆紅短影音與圖文貼文連結，轉成可編輯專案重新製作，內建 200 多個範本，支援包含 Codex 與 Claude Code 在內的 20 多種 agent，可在本機免費執行；GitHub Search 3,202 星，今日 GitHub Search 類條目星數最高。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片類代表技巧（Orkas-VideoStudio、TabRetake 等，[[topics/community-creative-tools#2026-12]]）一個「複製既有爆紅素材重新產製」取向——既有做法多是從零生成或編輯使用者自己的素材，本則鎖定重製他人已爆紅的社群貼文；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（3,202★），無 forks／issues／近期 commit 佐證可查，未另行查證；200 多個範本的具體內容與是否涉及原創作者授權爭議未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/PopostAI/popost)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
 
 #### danielwh2/sprite-stacking：agent skill 把四張像素視角圖轉成可旋轉的假 3D sprite（2026-12-15）
 

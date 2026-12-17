@@ -4,17 +4,17 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-17"
+last_news_update: "2026-12-17"
 status_main: "active"
-days_since_news: 4
+days_since_news: 0
 parent: "entities/pricing"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 4
-inbound_links: 19
-attribution_count: 15
-attribution_last: "2026-12-12"
+days_since_news_subtree: 0
+inbound_links: 20
+attribution_count: 16
+attribution_last: "2026-12-17"
 top_source: "github-issues"
 pending_count: 3
 pending_overdue: 1
@@ -33,11 +33,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-17
+**最後新聞更新：** 2026-12-17
 
-> **最新動態**（2026-12-12）
-> - **Max 5x 續訂扣款後遭停用（Issue #5088）留言數增至 192、👍 70，延燒逾 3 個月官方仍無回應**
+> **最新動態**（2026-12-17）
+> - **Apple 內購升級 Max 20x 後仍判定 Pro 方案（Issue #98134）留言數增至 41、👍 1，官方仍無回應**
 
 ---
 
@@ -54,9 +54,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 7 月帳務錯誤：南韓免費用戶收到 $16.6M 無效帳單；審計稱企業多收 $1.7M | 🔴 未解 | 2026-07-20 | 核對 7 月帳單有無異常扣款；補救方式見下方細節 |
 | HERMES.md 字串觸發靜默切 API 計費 | ⛔ 官方拒修 | 2026-04-25，官方確認為 bug 但拒絕退款 | commit 訊息避開該大寫字串；已被扣費者官方不退 |
 | Max 20x 實際用量與廣告宣稱落差 | ⚖️ 司法中 | 2026-11-09，Reuters／shattered.io 跟進確認 11-07 裁定（須面對訴訟程序）；另見 Issue #79773（10-21） | 依現況估算用量，不要以「20 倍」為預算基準 |
-| 升級方案付款流程 PaymentIntent 遭提前作廢 | 🔴 未解 | 2026-12-04，Issue #55982（82 則留言），延續 08-12 首次記錄，官方仍無回應 | 升級時保留付款過程截圖，PaymentIntent 遭作廢前勿重複送出付款 |
-| Apple 內購升級 Max 20x 後仍被判定為 Pro 方案 | 🔴 未解 | 2026-11-24，Issue #98134（32 則留言），官方尚無回應 | 升級後先核對 `Settings > Usage` 方案狀態是否正確，異常時保留購買憑證向客服申訴 |
+| Apple 內購升級 Max 20x 後仍被判定為 Pro 方案 | 🔴 未解 | 2026-12-17，Issue #98134（41 則留言、👍 1），官方尚無回應 | 升級後先核對 `Settings > Usage` 方案狀態是否正確，異常時保留購買憑證向客服申訴 |
 | Max 5x 續訂扣款後帳號遭停用 | 🔴 未解 | 2026-12-12，Issue #5088（192 則留言），官方仍無回應；同模式另見 #80872、#64480、#90531 | 續訂前保留付款證明；遭停用時留扣款紀錄向客服與發卡行申訴 |
+| 升級方案付款流程 PaymentIntent 遭提前作廢 | 🔴 未解 | 2026-12-04，Issue #55982（82 則留言），延續 08-12 首次記錄，官方仍無回應 | 升級時保留付款過程截圖，PaymentIntent 遭作廢前勿重複送出付款 |
 
 **還在發生、沒進上表的**（同一排序，新的在前）：#28537 Max 用量異常抱怨新 issue（11-29 新見，45 留言、36 👍）、#41788 Max 20 升至 2.1.89 版後 70 分鐘耗盡額度（11-28，見 [[entities/claude-code-known-issues]]）、#45390 Max 方案 1M context 誤判需加購用量（11-18，單一 issue，34 留言）、Fable 成 Max 標準模型起被誤判要先買 usage credits（#79337，10-24，07-20 起未修，單一 issue）、#56281 Max 5x 升 Max 20x 付款持續失敗（10-24 最後動態，39 留言，延續 #55266）、#16157 Max 幾乎一開工就撞上用量上限（11-26 更新至 1,501 留言、728 👍）、#6457 Max 用量異常回報（11-26 新見，122 留言，內容待查）、#38335 Max session 額度加速耗盡（09-16）、#37394 Max 觸頂過快（11-26 更新至 95 留言）；只有單一社群來源的：#62466 圖片處理失敗仍扣用量（11-02）、Reddit 用量暴增 8 倍（10-27）、Console 小數點多扣 100 倍（10-16）、成本顯示把 Haiku 5.5 算成 Opus 價（10-11）、#8327 設 API key 後組織遭停用（10-02）、Reddit Max 20x 半小時 0%→100%（08-04）、Reddit Max 升級誤購 credits（07-02）。每件見下方「事故與爭議」同日條目。
 
@@ -96,6 +96,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **GitHub Issue #98134（32 則留言，2026-11-24）**：使用者回報透過 Apple 內購升級至 Max 20x 後，帳號方案狀態仍顯示為 Pro，可能影響配額與功能判斷；官方尚無回應（[GitHub #98134](https://github.com/anthropics/claude-code/issues/98134)）。
 - **你能先做什麼**：透過 Apple 內購升級 Max 方案後，先自行核對 `Settings > Usage` 的方案狀態是否正確，異常時保留購買憑證向客服申訴。
+- **後續（2026-12-17）**：留言數增至 41（+9），新增 1 個 👍 reaction；官方仍無回應（[GitHub #98134](https://github.com/anthropics/claude-code/issues/98134)）。
 
 #### 🔴 2026-11-18：新 GitHub Issue #45390——Max 方案啟用 1M context 視窗被誤判為需要加購用量
 
