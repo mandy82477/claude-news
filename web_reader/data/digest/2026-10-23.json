@@ -459,11 +459,6 @@
       "id": "claude-security",
       "name": "Claude Security",
       "pageType": "entity"
-    },
-    {
-      "id": "claude-slides",
-      "name": "Claude Slides",
-      "pageType": "entity"
     }
   ],
   "reader": {
