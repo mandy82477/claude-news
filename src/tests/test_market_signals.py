@@ -207,6 +207,96 @@ class TestParseMarketEvents(unittest.TestCase):
             self.assertTrue(ev["title"] and ev["why"] and ev["who"], ev)
 
 
+class TestParseMarketRoadmap(unittest.TestCase):
+    """母頁「上市路線圖」→ 網站頁頂步驟圖。"""
+
+    PAGE = """# 頁
+
+## 上市路線圖
+
+十步。
+
+| 第幾步 | 這一步是什麼、要注意什麼 | Anthropic 的情況 | 狀態 |
+|---|---|---|---|
+| 1 機密遞件 | 草稿交給證管會 | 2026-06-01 送交 | 已完成 |
+| 2 公開招股書（S-1） | 第一份真實財報 | 2026-10-26 提交 | 下一步 |
+| 3 定價 | 掛牌前一晚定價 | 未定 | 還沒到 |
+| 沒有步驟號 | x | y | 已完成 |
+
+## 接下來要盯的事件
+
+| 什麼時候 | 事件 | 為什麼 | 誰 |
+|---|---|---|---|
+| 4 假列 | 別節的表 | 不算 | 已完成 |
+"""
+
+    def _steps(self, text):
+        f = Path(tempfile.mkdtemp()) / "market-signals.md"
+        f.write_text(text, encoding="utf-8")
+        return build_web.parse_market_roadmap(f)
+
+    def test_steps_in_order_with_status(self):
+        steps = self._steps(self.PAGE)
+        self.assertEqual([(s["n"], s["name"], s["status"]) for s in steps],
+                         [(1, "機密遞件", "done"), (2, "公開招股書（S-1）", "next"), (3, "定價", "todo")])
+        self.assertEqual((steps[0]["what"], steps[0]["case"]), ("草稿交給證管會", "2026-06-01 送交"))
+
+    def test_missing_section_gives_empty_list(self):
+        self.assertEqual(self._steps("# 頁\n\n## 摘要\n"), [])
+
+    def test_real_page_has_exactly_one_next_step(self):
+        steps = build_web.parse_market_roadmap()
+        self.assertGreaterEqual(len(steps), 6)
+        self.assertEqual([s["n"] for s in steps], list(range(1, len(steps) + 1)))
+        self.assertEqual(sum(1 for s in steps if s["status"] == "next"), 1,
+                         "路線圖同時只能有一列是「下一步」——網站靠它標出現在在哪")
+        nxt = next(i for i, s in enumerate(steps) if s["status"] == "next")
+        self.assertTrue(all(s["status"] == "done" for s in steps[:nxt]))
+        self.assertTrue(all(s["status"] == "todo" for s in steps[nxt + 1:]))
+
+
+class TestParseMarketLatest(unittest.TestCase):
+    """母頁頁頂「最新判讀」：跨子頁取最新幾則的全文。"""
+
+    def _pages(self, **files):
+        d = Path(tempfile.mkdtemp())
+        out = []
+        for name, text in files.items():
+            f = d / f"{name}.md"
+            f.write_text(text, encoding="utf-8")
+            out.append(f)
+        return out
+
+    A = ("# 算力頁\n\n## 近期判讀\n\n### 💰 新的（2026-12-16）\n\n**一眼**：📈 正面\n\n**一課｜先問是不是同一筆**\n\n- 概念：甲\n\n"
+         "### 💰 舊的（2026-12-01）\n\n**一眼**：〰 未定\n\n---\n\n## 追蹤中的里程碑\n\n不該被讀進來\n")
+    B = "# 法律頁\n\n### 💰 中間（2026-12-10）\n\n**一眼**：📉 負面\n%% 註解 %%\n\n#### 💰 殼（2026-12-17）\n\n搬走了\n"
+
+    def test_newest_first_across_pages(self):
+        got = build_web.parse_market_latest(self._pages(a=self.A, b=self.B))
+        self.assertEqual([(e["date"], e["title"], e["page"]) for e in got],
+                         [("2026-12-16", "新的", "a"), ("2026-12-10", "中間", "b"), ("2026-12-01", "舊的", "a")])
+
+    def test_body_is_the_whole_entry_and_stops_at_next_heading(self):
+        got = build_web.parse_market_latest(self._pages(a=self.A, b=self.B))
+        self.assertIn("一課｜先問是不是同一筆", got[0]["markdown"])
+        self.assertIn("- 概念：甲", got[0]["markdown"])
+        self.assertNotIn("舊的", got[0]["markdown"])
+        self.assertNotIn("不該被讀進來", got[2]["markdown"])
+        self.assertNotIn("註解", got[1]["markdown"])
+        self.assertEqual(got[0]["pageName"], "算力頁")
+
+    def test_h4_shell_is_not_an_entry_and_n_caps(self):
+        pages = self._pages(a=self.A, b=self.B)
+        self.assertNotIn("殼", [e["title"] for e in build_web.parse_market_latest(pages)])
+        self.assertEqual(len(build_web.parse_market_latest(pages, n=2)), 2)
+
+    def test_real_subtree_has_latest_entries_with_a_lesson(self):
+        got = build_web.parse_market_latest(build_web.market_signal_pages())
+        self.assertEqual(len(got), build_web.MARKET_LATEST_N)
+        self.assertEqual(got, sorted(got, key=lambda e: e["date"], reverse=True))
+        self.assertTrue(any("一課" in e["markdown"] for e in got))
+
+
 class TestOwnership(unittest.TestCase):
     """懸置命中與轉知帳都要派給投資分析記者——領域欄是商業，沒有覆寫就會派給商業記者
     （第 22 波查到 data/pending-signals.jsonl 本頁 285 筆命中全記在商業記者名下）。"""

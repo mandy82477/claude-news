@@ -1020,6 +1020,71 @@ def parse_market_signal(pages: Path | list[Path]) -> dict | None:
     return best
 
 
+MARKET_ROADMAP_HEADING = "## 上市路線圖"
+_ROADMAP_STATUS = {"已完成": "done", "下一步": "next", "還沒到": "todo"}
+
+
+def parse_market_roadmap(page: Path = MARKET_SIGNALS_PAGE) -> list[dict]:
+    """母頁 `## 上市路線圖` 的表 → 網站頁頂的步驟圖。
+
+    契約住 `.claude/reporter-rules/market/pages.md`「上市路線圖」：四欄
+    （第幾步｜這一步是什麼、要注意什麼｜Anthropic 的情況｜狀態），狀態三值。
+    狀態寫了別的詞就當 todo；節或表不存在回空 list，網站不畫、正文的表照常顯示。
+    """
+    if not page.exists():
+        return []
+    raw = re.sub(r"%%.*?%%", "", read_md(page), flags=re.S)
+    m = re.search(r"^" + re.escape(MARKET_ROADMAP_HEADING) + r"\s*$", raw, flags=re.M)
+    if not m:
+        return []
+    section = re.split(r"^##\s", raw[m.end():], maxsplit=1, flags=re.M)[0]
+    steps: list[dict] = []
+    for line in section.splitlines():
+        line = line.strip()
+        if not line.startswith("|") or re.match(r"^\|[\s:|-]+\|$", line):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        sm = re.match(r"^(\d+)\s*(.+)$", cells[0]) if len(cells) == 4 else None
+        if not sm:
+            continue
+        steps.append({"n": int(sm.group(1)), "name": sm.group(2).strip(),
+                      "what": readable_inline(cells[1]), "case": readable_inline(cells[2]),
+                      "status": _ROADMAP_STATUS.get(cells[3], "todo")})
+    return steps
+
+
+MARKET_LATEST_N = 5
+
+
+def parse_market_latest(pages: list[Path], n: int = MARKET_LATEST_N) -> list[dict]:
+    """子樹裡最新的 n 則判讀**全文**（跨頁、新到舊）→ 母頁頁頂「最新判讀」。
+
+    讀者打開母頁要先讀到的是判讀本身（一眼／為什麼這樣判／下一個催化劑／你的選項／一課），
+    不是導覽——判讀住四個子頁，母頁只有一張指路表，所以由 build 把最新幾則投影上來。
+    一則的範圍：`### 💰 標題（日期）` 到下一個標題（任何層級）或分隔線之前。
+    """
+    out: list[dict] = []
+    for order, f in enumerate(pages):
+        if not f.exists():
+            continue
+        raw = re.sub(r"%%.*?%%", "", read_md(f), flags=re.S)
+        name_m = re.search(r"^#\s+(.+)$", raw, flags=re.M)
+        marks = list(MARKET_SIGNAL_RE.finditer(raw))
+        for m in marks:
+            rest = raw[m.end():]
+            stop = re.search(r"^(#{1,6}\s|---\s*$)", rest, flags=re.M)
+            body = (rest[:stop.start()] if stop else rest).strip()
+            if not body:
+                continue
+            out.append({"title": m.group(1).strip(), "date": m.group(2), "page": f.stem,
+                        "pageName": name_m.group(1).strip() if name_m else f.stem,
+                        "markdown": body, "_order": order})
+    out.sort(key=lambda e: (e["date"], -e["_order"]), reverse=True)
+    for e in out:
+        del e["_order"]
+    return out[:n]
+
+
 MARKET_EVENTS_HEADING = "## 接下來要盯的事件"
 _MARKET_WHEN_RE = re.compile(r"^(約\s*)?(\d{4})-(\d{2})(?:-(\d{2}))?(?:\s*至\s*(\d{2}))?")
 _TICKER_RE = re.compile(r"^[A-Z]{2,5}$")
@@ -2066,6 +2131,13 @@ def build():
     for t in topics:
         if t["id"] == "market-signals" and market_events:
             t["marketEvents"] = market_events
+        if t["id"] == "market-signals":
+            _roadmap = parse_market_roadmap()
+            if _roadmap:
+                t["marketRoadmap"] = _roadmap
+            _latest = parse_market_latest(market_signal_pages())
+            if _latest:
+                t["marketLatest"] = _latest
         if t["id"] in _market_ids and t["id"] != "market-signals" and not t.get("latestHeadline"):
             _sig = parse_market_signal(ROOT / "wiki" / "topics" / f"{t['id']}.md")
             if _sig:
