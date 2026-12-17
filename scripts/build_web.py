@@ -756,6 +756,104 @@ def build_matrix_tracking(pm: dict, entities: list, topics: list, radar_file: Pa
     return rows, warns
 
 
+RADAR_TABLE_HEADING_RE = re.compile(r"^##\s.*功能全覽表.*$", re.M)
+RADAR_MONTH_HEADING_RE = re.compile(r"^##\s.*最新功能（(\d{4}-\d{2})）\s*$", re.M)
+_RADAR_FIELD_RE = re.compile(r"^\*\*(發布|是什麼|為何熱|現在要試嗎|快速上手|注意事項|要小心|使用條件)[^*]*?[：:]\*\*[ \t]*", re.M)
+_RADAR_FIELD_KEYS = {"是什麼": "what", "現在要試嗎": "fit", "快速上手": "how", "注意事項": "notes",
+                     "要小心": "warn", "使用條件": "req"}
+
+
+def _radar_verdict(cell: str) -> str:
+    """試用價值格 → 四值。全覽表裡寫法不只四種（「✅ 強烈推薦」「⚡有條件推薦」「⏳ 觀察中」…），以記號為準。"""
+    if "❌" in cell:
+        return "no"
+    if "✅" in cell:
+        return "yes"
+    if "⚡" in cell:
+        return "maybe"
+    return "wait"
+
+
+def _radar_product(name: str) -> str:
+    low = name.lower()
+    if re.search(r"sdk|\bapi\b|bedrock|vertex|foundry|opentelemetry", low):
+        return "api"
+    if re.search(r"claude code|v2\.\d+\.\d+|hook|code review|`/|mcp|plugin|agents\.md|auto mode", low):
+        return "code"
+    return "app"
+
+
+def _radar_norm(name: str) -> str:
+    return re.sub(r"[`\s：:（）()＋+／/]", "", name).lower()
+
+
+def parse_radar_features(raw: str) -> list[dict]:
+    """功能雷達 → 網站頁頂「最新功能怎麼用」與可篩選清單用的結構化資料。
+
+    兩個來源合併：全覽表的每一列（名稱、日期、熱度、試用價值、狀態）是骨架；
+    `## 🆕 最新功能（YYYY-MM）` 底下的詳細條目提供「是什麼／怎麼用／適合誰／注意事項」。
+    表格列名與條目標題不是逐字相同（條目常多帶副標），所以同月內用名稱相似度配對；
+    配不到的列照樣輸出，只是沒有詳細欄位（較早月份的條目住在封存頁）。
+    """
+    import difflib
+    raw = re.sub(r"%%.*?%%", "", raw, flags=re.S)
+    feats: list[dict] = []
+    m = RADAR_TABLE_HEADING_RE.search(raw)
+    if m:
+        section = re.split(r"^##\s", raw[m.end():], maxsplit=1, flags=re.M)[0]
+        for line in section.splitlines():
+            if not line.startswith("| **"):
+                continue
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) != 5:
+                continue
+            nm = re.match(r"\*\*(.+?)\*\*\s*(.*)$", cells[0])
+            dm = re.match(r"\d{4}-\d{2}-\d{2}", cells[1])
+            if not nm or not dm:
+                continue
+            gist = re.sub(r"^（(.*)）$", r"\1", nm.group(2).strip())
+            feats.append({
+                "name": nm.group(1).strip(), "gist": gist, "date": dm.group(0),
+                "heat": cells[2].count("🔥"), "verdict": _radar_verdict(cells[3]),
+                "verdictText": re.sub(r"[✅⚡⏳❌]\s*", "", cells[3]).strip(),
+                "status": cells[4], "product": _radar_product(nm.group(1)),
+            })
+
+    months = list(RADAR_MONTH_HEADING_RE.finditer(raw))
+    for i, mh in enumerate(months):
+        end = months[i + 1].start() if i + 1 < len(months) else len(raw)
+        body = re.split(r"^##\s", raw[mh.end():end], maxsplit=1, flags=re.M)[0]
+        for chunk in re.split(r"^###\s+", body, flags=re.M)[1:]:
+            title, _, rest = chunk.partition("\n")
+            title = title.strip()
+            rest = re.split(r"^---\s*$", rest, maxsplit=1, flags=re.M)[0]
+            entry: dict = {"anchor": title}
+            marks = list(_RADAR_FIELD_RE.finditer(rest))
+            for j, fm in enumerate(marks):
+                val = rest[fm.end():marks[j + 1].start() if j + 1 < len(marks) else len(rest)].strip()
+                key = fm.group(1)
+                if key == "發布":
+                    dm = re.search(r"\d{4}-\d{2}-\d{2}", val)
+                    entry["date"] = dm.group(0) if dm else ""
+                elif key in _RADAR_FIELD_KEYS and val:
+                    entry[_RADAR_FIELD_KEYS[key]] = val
+            # 配對：同月、還沒配過的列裡名稱最像的；同一天的優先
+            cands = [f for f in feats if f["date"][:7] == mh.group(1) and "anchor" not in f]
+            best, best_score = None, 0.0
+            for f in cands:
+                a, b = _radar_norm(f["name"]), _radar_norm(title)
+                score = 1.0 if (a in b or b in a) else difflib.SequenceMatcher(None, a, b).ratio()
+                if f["date"] == entry.get("date"):
+                    score += 0.15
+                if score > best_score:
+                    best, best_score = f, score
+            if best is not None and best_score >= 0.5:
+                best.update({k: v for k, v in entry.items() if k != "date"})
+                best["product"] = _radar_product(best["name"] + " " + title)
+    feats.sort(key=lambda f: f["date"], reverse=True)
+    return feats
+
+
 def parse_radar(f: Path) -> dict:
     raw = read_md(f)
     lines = raw.splitlines()
@@ -780,6 +878,8 @@ def parse_radar(f: Path) -> dict:
         "lastUpdated": last_updated,
         "markdown": strip_llm_sections(raw),
         "summary": "這禮拜官方動了什麼、值不值得現在跟，以及跟上去會遇到什麼。",
+        # 只有主頁有全覽表；月度封存頁回空 list，網站就不畫頁頂的功能清單
+        "radarFeatures": parse_radar_features(raw),
     }
 
 

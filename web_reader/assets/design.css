@@ -3611,3 +3611,96 @@ button.mboard__who:hover { border-color: var(--ochre-7); color: var(--ochre-9); 
   .mtl__name { grid-column: 3; grid-row: 1; -webkit-line-clamp: 2; }
   .mcards { grid-template-columns: 1fr; }
 }
+
+
+/* ── 功能雷達：最新功能怎麼用＋可篩選清單（app.js renderRadarBoard / enhanceRadarPage）──
+   試用價值標籤沿用 .mcard__dir；熱度用五格小方塊，不用火焰表情。 */
+.rboard { margin: 6px 0 36px; }
+.rcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 14px 0 28px; }
+.rcard {
+  display: flex; flex-direction: column; gap: 10px; min-width: 0;
+  padding: 16px 18px 14px; border: 1px solid var(--border-2); border-radius: 2px; background: var(--bg-0);
+}
+.rcard__head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding-bottom: 10px; border-bottom: 1px solid var(--border-1); }
+.rcard__name { flex: 1 1 100%; margin: 0; font-family: var(--font-body); font-size: var(--fs-lead); font-weight: var(--fw-medium); line-height: 1.45; color: var(--ink-1); }
+.rcard__head .mcard__dir { margin-left: 0; }
+.rfeat__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ink-3); }
+.rfeat__date { font-family: var(--font-mono); font-size: var(--fs-meta); letter-spacing: 0.04em; color: var(--ink-2); }
+.rfeat__status { padding: 0 6px; border: 1px solid var(--border-2); border-radius: 2px; line-height: 1.6; }
+.rheat { display: inline-flex; gap: 2px; align-items: center; }
+.rheat i { display: block; width: 6px; height: 10px; border: 1px solid var(--ochre-7); border-radius: 1px; }
+.rheat i.on { background: var(--ochre-9); border-color: var(--ochre-9); }
+.rfeat__row, .rfeat__how { display: grid; grid-template-columns: 4.6em minmax(0, 1fr); gap: 4px 10px; align-items: start; }
+.rfeat__k { font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ink-3); line-height: 1.75; white-space: nowrap; }
+.rfeat__v, .rfeat__how > :not(.rfeat__k) { grid-column: 2; min-width: 0; font-size: var(--fs-small); line-height: 1.75; color: var(--ink-1); }
+.rfeat__v > :first-child, .rfeat__how > :nth-child(2) { margin-top: 0; }
+.rfeat__v > :last-child, .rfeat__how > :last-child { margin-bottom: 0; }
+.rfeat__v p, .rfeat__how p { margin: 0 0 6px; font-size: var(--fs-small); }
+.rfeat__v ul { margin: 0; padding-left: 1.2em; }
+.rfeat__how pre {
+  margin: 0 0 6px; padding: 10px 12px; border: 1px solid var(--border-2); border-left: 2px solid var(--ochre-9);
+  border-radius: 2px; background: var(--bg-1); overflow-x: auto; white-space: pre-wrap; word-break: break-word;
+  font-size: var(--fs-small); line-height: 1.6;
+}
+.rfeat__notes { font-size: var(--fs-small); }
+.rfeat__notes summary, .rboard__older summary {
+  cursor: pointer; font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ink-3); padding: 2px 0;
+}
+.rfeat__notes summary:hover, .rboard__older summary:hover { color: var(--ochre-9); }
+.rfeat__notes .rfeat__v { padding: 6px 0 0 0; color: var(--ink-2); }
+.rfeat__more, .rboard__morebtn {
+  align-self: flex-start; padding: 0; border: none; border-bottom: 1px solid var(--ochre-5); border-radius: 0;
+  background: transparent; font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ochre-9); cursor: pointer;
+}
+.rfeat__more:hover, .rboard__morebtn:hover { border-bottom-color: var(--ochre-9); }
+.rfeat__none { font-size: var(--fs-small); color: var(--ink-3); margin: 0; padding: 10px 4px; list-style: none; }
+
+.rboard__vchips { margin: 12px 0 10px; }
+.rboard__tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 4px; }
+.rboard__pchips { display: flex; flex-wrap: wrap; gap: 6px; }
+.rboard__pchip {
+  font-family: var(--font-sans); font-size: var(--fs-small); line-height: 1.6; padding: 2px 12px;
+  border: 1px solid var(--border-2); border-radius: 99px; /* 可切換的篩選膠囊 */
+  background: transparent; color: var(--ink-2); cursor: pointer;
+}
+.rboard__pchip:hover { border-color: var(--ochre-7); color: var(--ochre-9); }
+.rboard__pchip[aria-pressed="true"] { border-color: var(--ochre-9); background: var(--ochre-tint); color: var(--ochre-9); }
+.rboard__search {
+  flex: 1 1 14em; min-width: 0; margin-left: auto; max-width: 22em;
+  font-family: var(--font-body); font-size: var(--fs-small); color: var(--ink-1);
+  padding: 5px 10px; border: 1px solid var(--border-2); border-radius: 2px; background: var(--bg-0);
+}
+.rboard__search:focus { outline: none; border-color: var(--ochre-9); }
+.rlist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border-1); }
+.rrow { border-bottom: 1px solid var(--border-1); }
+.rrow__btn {
+  width: 100%; display: grid; grid-template-columns: 3.4em minmax(0, 1fr) auto; gap: 4px 14px; align-items: baseline;
+  padding: 10px 4px; border: none; border-radius: 0; background: transparent; color: var(--ink-1);
+  text-align: left; cursor: pointer;
+}
+.rrow__btn:hover { background: var(--bg-1); }
+.rrow__btn .mcard__dir { margin-left: 0; align-self: start; }
+.rrow__date { font-family: var(--font-mono); font-size: var(--fs-meta); color: var(--ink-3); letter-spacing: 0.04em; }
+.rrow__main { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.rrow__name { font-family: var(--font-body); font-size: var(--fs-body); font-weight: var(--fw-medium); line-height: 1.5; }
+.rrow__btn:hover .rrow__name, .rrow--open .rrow__name { color: var(--ochre-9); }
+.rrow__gist {
+  font-family: var(--font-body); font-size: var(--fs-small); line-height: 1.6; color: var(--ink-2);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden;
+}
+.rrow--open .rrow__gist { display: block; }
+.rrow__panel { display: flex; flex-direction: column; gap: 10px; padding: 4px 4px 16px calc(3.4em + 18px); }
+.rboard__foot { display: flex; align-items: baseline; gap: 16px; margin-top: 10px; font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ink-3); }
+.rboard__morebtn[hidden] { display: none; }
+.rboard__older { margin: 8px 0 16px; }
+.rboard__older > blockquote:first-of-type { margin-top: 10px; }
+
+@media (max-width: 700px) {
+  .rcards { grid-template-columns: 1fr; }
+  .rfeat__row, .rfeat__how { grid-template-columns: 1fr; gap: 0; }
+  .rfeat__v, .rfeat__how > :not(.rfeat__k) { grid-column: 1; }
+  .rboard__search { max-width: none; margin-left: 0; flex-basis: 100%; }
+  .rrow__btn { grid-template-columns: 3em minmax(0, 1fr); min-height: 44px; }
+  .rrow__btn .mcard__dir { grid-column: 2; justify-self: start; }
+  .rrow__panel { padding-left: 4px; }
+}
