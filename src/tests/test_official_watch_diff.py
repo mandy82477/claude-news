@@ -372,5 +372,57 @@ class TestOversizedPagesStillDiff(unittest.TestCase):
         self.assertEqual(state[URL]["segments"], segs)
 
 
+class TestDatedEntriesAreNeverTruncated(unittest.TestCase):
+    """2026-12-16：release notes 當天新增 28 段，字母序前 5 全是分類標籤，
+    「Dec 15, 2026 /buddy is back」落在「另有 23 段未列」——日報因此沒報 /buddy 回歸，
+    還在同一天報請願「官方未回應」。以日期開頭的條目標題必須排最前、不受 5 條名額限制。"""
+
+    CHIPS = [f"Beta Admin controls Usage and billing +{i} extra" for i in range(1, 9)]
+    ENTRIES = ["Dec 15, 2026 /buddy is back",
+               "Dec 15, 2026 Claude profiles now available on Max plans",
+               "Dec 15, 2026 MCP events are now in beta in Claude Code",
+               "Dec 15, 2026 SSH sessions in Claude Desktop are now generally available",
+               "Dec 15, 2026 Salesforce in Claude is now generally available",
+               "Dec 14, 2026 Dec 14, 2026 Claude Design is now built into Claude",
+               "2026-12-14 Model router now available in beta"]
+
+    def _run(self, before, after):
+        prev = {"hash": "old", "length": 10, "segments": before}
+        return mod._hash_item("Release notes", URL, "x" * 900, prev, {},
+                              segments=after, boilerplate=set())
+
+    def test_every_dated_entry_is_named_even_behind_many_other_segments(self):
+        base = ["An older paragraph that stays on the page."]
+        item = self._run(base, base + self.CHIPS + self.ENTRIES)
+        for title in ("/buddy is back", "Claude profiles now available", "MCP events are now in beta",
+                      "Salesforce in Claude", "Model router now available"):
+            self.assertIn(title, item.summary)
+        # 條目標題排在分類標籤之前（下游封包只取摘要前 400 字）
+        self.assertLess(item.summary.index("/buddy is back"), item.summary.index("Beta Admin controls"))
+        # 頁面重複印出的日期只留一次
+        self.assertIn("Dec 14, 2026 Claude Design is now built", item.summary)
+        self.assertNotIn("Dec 14, 2026 Dec 14, 2026", item.summary)
+
+    def test_the_hidden_count_is_honest(self):
+        base = ["An older paragraph that stays on the page."]
+        item = self._run(base, base + self.CHIPS + self.ENTRIES)
+        # 15 段新增：7 條目全列＋其他段落 5 條 → 還有 3 段沒列
+        self.assertIn("新增 15 段", item.summary)
+        self.assertIn("另有 3 段未列", item.summary)
+
+    def test_removed_entries_do_not_get_the_larger_quota(self):
+        """舊條目滾出頁面不是新聞：移除方向維持 5 條名額。"""
+        base = ["An older paragraph that stays on the page."]
+        item = self._run(base + self.ENTRIES, base)
+        removed_part = item.summary.split("移除", 1)[1]
+        self.assertIn("另有 2 段未列", removed_part)
+
+    def test_pages_without_dated_entries_keep_the_old_shape(self):
+        base = ["An older paragraph that stays on the page."]
+        item = self._run(base, base + self.CHIPS)
+        self.assertIn("新增 8 段", item.summary)
+        self.assertIn("另有 3 段未列", item.summary)
+
+
 if __name__ == "__main__":
     unittest.main()

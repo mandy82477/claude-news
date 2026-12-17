@@ -65,3 +65,7 @@ Claude Code 程式本體裡先出現、未公告的 `CLAUDE_CODE_*` 旗標（每
 ## 2026-11-18（check_rules 檢查 6：`/home/` pattern 排除純數字 URL 路徑段）
 
 11-18 抓料裡一則 Business Wire 新聞連結（`.../news/home/20261118974464/en/...`）的網址路徑慣例剛好撞上 `/home/[A-Za-z0-9_-]+/` pattern，`src/gathered_items.json` 與 `src/gathered_archive/` 當日歸檔（2026-11-18.json，已依 14 天保留輪替移除）被判外洩，與 11-09 的 gmail 事故同一類根因：規則比對「任何看起來像 `/home/X/` 的字串」而非「真的是本機使用者家目錄」。此次**不**重蹈「把抓料檔整份加進 `exclude_globs`」——那條路已在 11-09 被判定削弱防護而駁回，對路徑類 pattern 同樣適用：抓料檔之後仍可能夾帶真實洩漏，整份排除等於拔掉這道閘。改為收斂 pattern 本身：真實 Unix 使用者名稱幾乎不會是純數字，而這類新聞連結的路徑 ID 幾乎都是純數字，於是把 `/home/[A-Za-z0-9_-]+/` 改成 `/home/(?=[A-Za-z0-9_-]*[A-Za-z])[A-Za-z0-9_-]+/`——要求片段至少含一個字母才算命中，真實洩漏（`/home/someone/`、`/home/ubuntu/`）照樣抓得到，純數字的 URL 路徑段不再誤判。`exclude_globs` 不加。回歸測試 `src/tests/test_check_rules_personal_paths.py::TestHomePatternExcludesNumericUrlIds`。
+
+## 2026-12-16（official_docs_watch：發行紀錄條目標題不受 5 條名額限制）
+
+使用者問「buddy 不是又回來了，為什麼沒收到更新」。Help Center release notes 12-15 的「/buddy is back」抓料有偵測到，但摘要只列字母序前 5 段，全是分類標籤，條目標題落在「另有 23 段未列」；日報同日還報請願「官方尚未回應」。`_diff_summary` 改為以日期開頭的段落排最前、新增方向另給 20 條名額。同頁同日被截掉的另外四條一併補登 `wiki/feature-radar.md`。詳見 `wiki/log.md` 同日 Query 條目。

@@ -51,7 +51,12 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
-| **Claude Code 桌面版語音通話**（Talk to Claude in a voice call，官方文件新增說明，觸發方式未載） | 2026-12-15 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude Code `/buddy` 限時回歸**（4 月下架的終端機小生物，Pro／Max／Ultra 可用到 2027-01-03） | 2026-12-15 | 🔥🔥🔥 | ⚡ 有條件推薦 | 限時開放 |
+| **Claude Code 回應 MCP 伺服器事件**（beta，官方徵求回饋，開啟方式未載） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude 個人檔案與使用者名稱開放 Max**（beta，原僅 Ultra） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
+| **Salesforce in Claude 正式發布**（Team／Enterprise，新增 Marketing、Revenue Cloud、B2B Commerce skills） | 2026-12-15 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **請 Claude 做手機主畫面 widget**（beta，iPhone／iPad／Android，Pro／Max／Ultra） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude Code 語音對話**（網頁與桌面版，beta，Pro／Max／Ultra／Team） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
 | **UserPromptSubmit hook `attachments` 欄位**（v2.1.348，傳入提示詞夾帶的圖片與文件路徑） | 2026-12-15 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code `/eval-builder`**（v2.1.347，beta，限付費方案，可用過去 PR 測 `/code-review` 規則調整效果） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta（限付費方案） |
 | **anthropic-sdk-python v2.21.0**（⚠️ 刪除回應棄用 `id`，改用 `skill_id`／`message_batch_id`） | 2026-12-14 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -110,7 +115,7 @@
 | **Claude Code Projects**（雲端並行 agent session，協調多執行緒，Beta） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Cowork 與 Chat 合併＋Claude Docs／Slides 上線**（Design 整合進對話，可輸出 PPT／PDF） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code v2.1.274**（記憶體用量警示；`CLAUDE_CODE_MCP_STARTUP_WAIT_MS` 旗標） | 2026-09-17 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Salesforce in Claude**（beta，整合銷售機會、客戶帳號與 pipeline 資料進 Claude 對話） | 2026-09-15 | 🔥 | ⏳ 觀望 | Beta |
+| **Salesforce in Claude**（beta，整合銷售機會、客戶帳號與 pipeline 資料進 Claude 對話） | 2026-09-15 | 🔥 | ⏳ 觀望 | Beta（12-15 轉正式發布，見上） |
 | **Claude Code 桌面版 `/resume`＋面板獨立視窗**（`/resume` 接續 CLI session；diff／終端機可拉出獨立視窗；macOS 背景 computer use 不再隱藏其他視窗） | 2026-09-15 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code 桌面版雲端 session**（多 repo 掛載；10-12 再補組織層 SSH 設定，細節見上方） | 2026-09-14 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
 | **`claude plugin eval`**（外掛評測 CLI，v2.1.269，6 種 grader＋no-plugin baseline，含 CI gate；2026-09-11 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-11 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -285,8 +290,92 @@
 
 ## 🆕 最新功能（2026-12）
 
+### Claude Code `/buddy` 限時回歸
+**發布：** 2026-12-15（Help Center release notes） | **狀態：** 限時開放（到 2027-01-03）
+
+**是什麼：** 在 Claude Code 輸入 `/buddy` 孵一隻陪你寫程式的小生物。它是 4 月 1 日推出的彩蛋功能，4 月 9 日隨 v2.1.97 下架，這次限時回來。
+
+**為何熱：** 下架後社群請願「Bring Back Buddy」累積 267 則留言、2,136 個讚（[#45596](https://github.com/anthropics/claude-code/issues/45596)，12-16 快照），是 Claude Code issue 區規模最大的一次連署。官方發行紀錄 12-15 寫「/buddy is back」（[release notes](https://support.claude.com/en/articles/12138966-release-notes)）。
+
+**現在要試嗎：** 想玩的人要在 1 月 3 日前試；它不影響寫程式的功能，不試也沒有損失。
+
+**快速上手：**
+```
+Claude Code 互動模式 → 輸入 /buddy
+```
+
+**注意事項：** 官方只寫 Pro、Max、Ultra 帳號可用到 1 月 3 日，Team 與 Enterprise 未列；1 月 3 日之後是否保留未載。Claude Code 的 CHANGELOG（到 2.1.348）沒有記這次回歸。
+
+---
+
+### Claude Code 回應 MCP 伺服器事件（beta）
+**發布：** 2026-12-15（Help Center release notes） | **狀態：** Beta
+
+**是什麼：** 讓 Claude Code 對 MCP 伺服器送來的事件做出反應，不必等你下指令才去問伺服器。官方稱還在測試、徵求回饋。
+
+**為何熱：** 官方 Help Center release notes 單一來源，暫無社群討論。
+
+**現在要試嗎：** 自己寫 MCP 伺服器、想讓 Claude Code 在外部狀態改變時自動接手的人可留意；一般使用者先觀望。
+
+**快速上手：** 官方 release notes 只有一句說明，開啟方式與支援的事件類型未載。
+
+**注意事項：** 適用方案、是否預設開啟、事件觸發會不會計入額度都未載。
+
+---
+
+### Claude 個人檔案與使用者名稱開放 Max 方案（beta）
+**發布：** 2026-12-15（Help Center release notes） | **狀態：** Beta
+
+**是什麼：** Claude 的個人檔案（profile）與使用者名稱原本只有 Ultra 方案有，現在 Max 方案也能設定。
+
+**為何熱：** 官方 Help Center release notes 單一來源，暫無社群討論。
+
+**現在要試嗎：** Max 訂閱者想要公開的個人頁與使用者名稱可以去設定；Pro 還沒有。
+
+**快速上手：** 官方 release notes 只有一句說明，設定路徑未載。
+
+**注意事項：** 個人檔案會公開哪些內容、能不能關閉未載。
+
+---
+
+### Salesforce in Claude 正式發布
+**發布：** 2026-12-15（Help Center release notes） | **狀態：** 正式發布（Team／Enterprise）
+
+**是什麼：** 9 月以 beta 推出的 Salesforce 整合轉為正式發布，限 Team 與 Enterprise 方案，並新增 Marketing、Revenue Cloud、B2B Commerce 三組 skills。
+
+**為何熱：** 官方 Help Center release notes 單一來源；beta 階段的說明見本頁「Salesforce in Claude（beta）」。
+
+**現在要試嗎：** 公司已用 Salesforce、又在 Team 或 Enterprise 方案的團隊可以正式導入；個人方案不適用。
+
+**快速上手：**
+```
+Claude 設定 > Connectors／外掛頁面啟用「Salesforce in Claude」，依畫面指示完成 Salesforce 帳號授權
+```
+
+**注意事項：** 三組新 skills 的具體能力與是否另外計費未載。
+
+---
+
+### 請 Claude 做手機主畫面 widget（beta）
+**發布：** 2026-12-14（Help Center release notes） | **狀態：** Beta（Pro／Max／Ultra）
+
+**是什麼：** 在 iPhone、iPad 與 Android 的 Claude app 裡，直接請 Claude 做一個放在主畫面的個人 widget。
+
+**為何熱：** 官方 Help Center release notes 單一來源，暫無社群討論。
+
+**現在要試嗎：** 用手機版 Claude、想把常看的資訊放上主畫面的 Pro 以上使用者可以試。
+
+**快速上手：**
+```
+Claude 手機 app → 對話中請 Claude 做一個主畫面 widget
+```
+
+**注意事項：** widget 能顯示哪些資料、多久更新一次未載；Team 與 Enterprise 未列。
+
+---
+
 ### Claude Code 桌面版：用語音通話跟 Claude 對話
-**發布：** 2026-12-15（官方文件新增說明） | **狀態：** 正式發布
+**發布：** 2026-12-15（官方文件新增說明） | **狀態：** Beta（Pro／Max／Ultra／Team）
 
 **是什麼：** 在 Claude Code 桌面版用語音通話直接跟 Claude 對話，不必打字。
 
@@ -299,7 +388,7 @@
 Claude Code 桌面版 → 點擊介面上的「Talk to Claude」語音圖示（五條直向線）→ 開始語音通話
 ```
 
-**注意事項：** 官方原文僅標題與一段可用，觸發條件、支援語言與是否計入額度未載；Beta／GA 狀態未明示。
+**注意事項：** 官方發行紀錄 12-15 載明這是 beta，網頁與桌面版都有，Pro、Max、Ultra、Team 可用（[release notes](https://support.claude.com/en/articles/12138966-release-notes)）；支援語言與是否計入額度未載。
 
 ---
 

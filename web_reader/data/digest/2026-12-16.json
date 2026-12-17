@@ -88,6 +88,10 @@
         {
           "id": "claude-code-features",
           "pageType": "entity"
+        },
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
         }
       ]
     },
@@ -642,7 +646,7 @@
             "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
             "label": "最新動態",
             "date": "",
-            "body": "- **語音通話**：桌面版文件新增用語音通話跟 Claude 對話（Talk to Claude in a voice call）的說明；同日文件索引新增 3 頁 SSH session 管理頁面。\n- **hook**：`UserPromptSubmit` 新增 `attachments` 欄位（v2.1.348），見「hooks」節。"
+            "body": "- **語音通話**：桌面版文件新增用語音通話跟 Claude 對話（Talk to Claude in a voice call）的說明；同日文件索引新增 3 頁 SSH session 管理頁面。\n- **hook**：`UserPromptSubmit` 新增 `attachments` 欄位（v2.1.348），見「hooks」節。\n- **`/buddy` 限時回歸**：4 月下架的終端機小生物回來了，Pro、Max、Ultra 可用到 2027-01-03，見 [[feature-radar]]。"
           },
           {
             "page": "entities/claude-explore",
