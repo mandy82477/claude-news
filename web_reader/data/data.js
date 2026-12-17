@@ -4768,7 +4768,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "",
+      "latestHeadline": "12-16 Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -4789,7 +4789,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "",
+      "latestHeadline": "12-12 GPT-6.3 Astra 發布：OpenAI 自報 Terminal-Bench 4.1 贏過 Fable 5.2 與 Gemini 4 Neon，成本僅十分之一，同步 GA 上線 GitHub Copilot",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -4810,7 +4810,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "",
+      "latestHeadline": "12-15 Yahoo Finance：鎖定期解禁前股價回升，與 OpenAI「差距縮小」敘事並列",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -4831,7 +4831,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "",
+      "latestHeadline": "12-16 Anthropic 官方：METR 已實際嵌入公司內部，呼籲 2027 年前立法強制全產業跟進",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -4854,6 +4854,124 @@ window.WIKI_DATA = {
       "summary": "**現在**：Anthropic 已於 2026-11-19 以每股 $83 掛牌 Nasdaq: ANT。最近一個查到的官方收盤價是 12-10 的 $116.20，約為發行價 1.4 倍；本頁沒有即時股價（事實見 anthropic-ipo）。 ---",
       "latestHeadline": "現在：Anthropic 已於 2026-11-19 以每股 $83 掛牌 Nasdaq: ANT。最近一個查到的官方收盤價是 12-10 的 $116.20，約為發行價 1.4 倍；本頁沒有即時股價（事實見 anthropic-ipo）。",
       "pageRole": "",
+      "marketEvents": [
+        {
+          "when": "2026-12-21",
+          "source": "媒體一致，Nasdaq 未公告細節",
+          "title": "ANT 納入 Nasdaq-100 指數",
+          "why": "追蹤這個指數的基金必須持有 ANT，多半在前一個交易日 12-18 收盤調整。看 12-18 成交量有沒有放大、Nasdaq 有沒有公告權重",
+          "precision": "exact",
+          "date": "2026-12-21",
+          "who": [
+            "ANT",
+            "CRWV",
+            "持有 Nasdaq-100 ETF 的人"
+          ],
+          "tickers": [
+            "ANT",
+            "CRWV"
+          ]
+        },
+        {
+          "when": "2027-01-01",
+          "source": "具名律所確認",
+          "title": "紐約州 AI 安全法生效",
+          "why": "開發最先進 AI 的公司開始受州政府監督，罰款上限 100 萬美元對公司規模很小，重點在監督義務。看監督辦公室的第一個動作",
+          "precision": "exact",
+          "date": "2027-01-01",
+          "who": [
+            "ANT"
+          ],
+          "tickers": [
+            "ANT"
+          ]
+        },
+        {
+          "when": "約 2027-02 至 03",
+          "source": "本頁推論，公司未公告",
+          "title": "上市後第一份財報（2026 全年）",
+          "why": "第一次由公司自己定期公布營收增速、毛利率與算力支出。看財報日何時公告、有沒有給全年預測",
+          "precision": "approx",
+          "date": "2027-02",
+          "who": [
+            "ANT",
+            "AMZN",
+            "GOOGL",
+            "NVDA",
+            "AMD"
+          ],
+          "tickers": [
+            "ANT",
+            "AMZN",
+            "GOOGL",
+            "NVDA",
+            "AMD"
+          ],
+          "dateTo": "2027-03"
+        },
+        {
+          "when": "約 2027-05 中旬",
+          "source": "本頁推算",
+          "title": "一般股東鎖定期到期",
+          "why": "鎖定期是上市後既有股東不能賣股的期間，最長 180 天；到期後可賣的股數一次變多。看解禁股數多大、有沒有提前解禁",
+          "precision": "approx",
+          "date": "2027-05",
+          "who": [
+            "ANT"
+          ],
+          "tickers": [
+            "ANT"
+          ]
+        },
+        {
+          "when": "約 2027-11 中旬",
+          "source": "本頁推算",
+          "title": "創辦人與大股東鎖定期到期",
+          "why": "持股最多的一批人最長要等 365 天才能賣。看 Amazon、Google 與創辦人有沒有申報出售",
+          "precision": "approx",
+          "date": "2027-11",
+          "who": [
+            "ANT",
+            "AMZN",
+            "GOOGL"
+          ],
+          "tickers": [
+            "ANT",
+            "AMZN",
+            "GOOGL"
+          ]
+        },
+        {
+          "when": "未定",
+          "source": "",
+          "title": "標普、穆迪、惠譽首次給信用評等",
+          "why": "評等是借錢的信用分數，決定舉債買算力的利率。看落在投資級還是非投資級",
+          "precision": "tbd",
+          "date": "",
+          "who": [
+            "ANT",
+            "BX"
+          ],
+          "tickers": [
+            "ANT",
+            "BX"
+          ]
+        },
+        {
+          "when": "未定",
+          "source": "",
+          "title": "多州政府提告求法院叫停最先進 AI 開發的下一步",
+          "why": "法院若下令暫停，會直接限制模型開發。看哪幾州、法律依據、有沒有聲請暫停令",
+          "precision": "tbd",
+          "date": "",
+          "who": [
+            "ANT"
+          ],
+          "tickers": [
+            "ANT"
+          ]
+        }
+      ],
       "readerDomains": [
         "💼 商業"
       ]

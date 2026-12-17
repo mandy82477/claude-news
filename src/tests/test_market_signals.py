@@ -139,6 +139,74 @@ class TestRealPage(unittest.TestCase):
                 self.assertIn("非投資建議", first_callout)
 
 
+EVENTS_PAGE = """# 投資訊號判讀
+
+## 接下來要盯的事件
+
+先看這張表。
+
+| 什麼時候 | 事件 | 為什麼重要、到時候看什麼 | 誰有感 |
+|---|---|---|---|
+| **2026-12-21**（媒體一致） | 納入指數 | 基金必須買。看成交量 | ANT、CRWV、持有 ETF 的人 |
+| 約 2027-02 至 03（本頁推論） | 第一份財報 | 第一次定期公布。看財報日 | ANT、AMZN |
+| 約 2027-05 中旬（本頁推算） | 鎖定期到期 | 可賣股數變多。看解禁股數 | ANT |
+| 未定 | 信用評等 | 決定借錢利率。看評等 | ANT、BX |
+
+%% | 2099-01-01 | 註解裡的假列 | 不該被讀到 | ANT | %%
+
+## 摘要
+
+| 標的 | 關係 | 方向 | 催化劑 |
+|---|---|---|---|
+| 2030-01-01 | 別節的表 | 不算 | ANT |
+"""
+
+
+class TestParseMarketEvents(unittest.TestCase):
+    """母頁事件表 → 網站頁頂時間軸的資料（app.js renderMarketBoard 吃這個形狀）。"""
+
+    def _events(self, text):
+        d = Path(tempfile.mkdtemp())
+        f = d / "market-signals.md"
+        f.write_text(text, encoding="utf-8")
+        return build_web.parse_market_events(f)
+
+    def test_reads_only_rows_of_the_events_section(self):
+        evs = self._events(EVENTS_PAGE)
+        self.assertEqual([e["title"] for e in evs], ["納入指數", "第一份財報", "鎖定期到期", "信用評等"])
+
+    def test_exact_date_can_be_counted_down(self):
+        ev = self._events(EVENTS_PAGE)[0]
+        self.assertEqual((ev["precision"], ev["date"], ev["when"], ev["source"]),
+                         ("exact", "2026-12-21", "2026-12-21", "媒體一致"))
+
+    def test_approximate_month_is_not_an_exact_date(self):
+        evs = self._events(EVENTS_PAGE)
+        self.assertEqual((evs[1]["precision"], evs[1]["date"], evs[1]["dateTo"]), ("approx", "2027-02", "2027-03"))
+        self.assertEqual((evs[2]["precision"], evs[2]["date"]), ("approx", "2027-05"))
+        self.assertNotIn("dateTo", evs[2])
+
+    def test_undated_event_is_tbd(self):
+        ev = self._events(EVENTS_PAGE)[3]
+        self.assertEqual((ev["precision"], ev["date"]), ("tbd", ""))
+
+    def test_tickers_are_split_from_other_audiences(self):
+        ev = self._events(EVENTS_PAGE)[0]
+        self.assertEqual(ev["who"], ["ANT", "CRWV", "持有 ETF 的人"])
+        self.assertEqual(ev["tickers"], ["ANT", "CRWV"])
+
+    def test_missing_section_or_file_gives_empty_list(self):
+        self.assertEqual(self._events("# 頁\n\n## 摘要\n\n沒有事件表\n"), [])
+        self.assertEqual(build_web.parse_market_events(Path("no-such-file.md")), [])
+
+    def test_real_page_has_events_the_site_can_draw(self):
+        evs = build_web.parse_market_events()
+        self.assertGreaterEqual(len(evs), 1)
+        for ev in evs:
+            self.assertIn(ev["precision"], ("exact", "approx", "tbd"))
+            self.assertTrue(ev["title"] and ev["why"] and ev["who"], ev)
+
+
 class TestOwnership(unittest.TestCase):
     """懸置命中與轉知帳都要派給投資分析記者——領域欄是商業，沒有覆寫就會派給商業記者
     （第 22 波查到 data/pending-signals.jsonl 本頁 285 筆命中全記在商業記者名下）。"""

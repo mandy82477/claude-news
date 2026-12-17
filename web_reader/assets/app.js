@@ -2509,6 +2509,9 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     if (id === 'enterprise-tool-tracker' && item.enterpriseTracker) {
       trackerHtml = renderEnterpriseMatrix(item.enterpriseTracker);
     }
+    // ── 投資訊號母頁：事件時間軸放最上面（讀者要先看到「接下來盯什麼」）────
+    const hasMarketBoard = id === 'market-signals' && Array.isArray(item.marketEvents) && item.marketEvents.length > 0;
+    if (hasMarketBoard) trackerHtml = renderMarketBoard(item.marketEvents);
 
     // ── 子故事階層：麵包屑（往上）＋子頁連結（往下）——子頁不在列表，只從這裡到 ──
     const kbAll = buildKbList();
@@ -2531,7 +2534,7 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     // 母頁的子題：每個子題一列＝頁名＋它自己的最新一句＋更新日（取代原本一行頁名連結）
     const latestDay = latestDigestDate();
     const subHtml = subKids.length
-      ? `<section class="wkids" aria-label="本頁的子題"><div class="wkids__h">本頁的子題<small>${subKids.length} 頁</small></div>${subKids.map(k => {
+      ? `<section class="wkids${id === 'market-signals' ? ' wkids--tight' : ''}" aria-label="本頁的子題"><div class="wkids__h">本頁的子題<small>${subKids.length} 頁</small></div>${subKids.map(k => {
           const info = pageInfo(k.id);
           return wrowHtml(k.id, info.name, info.gist, info.date, '', false, !!latestDay && info.date === latestDay);
         }).join('')}</section>`
@@ -2568,6 +2571,7 @@ ${isPerson ? '' : olderHtml}`;
     makeTablesSortable($('#detail-content'));
     enhanceCallout($('#detail-content'));
     if (id === 'community-tech-tools') injectToolsInsights($('#detail-content'));
+    if (id === 'market-signals') enhanceMarketPage($('#detail-content'), hasMarketBoard ? item.marketEvents : []);
     familyBarScroll();
     buildToc(id);
     currentDetail = 'page:' + id;
@@ -2722,6 +2726,250 @@ ${isPerson ? '' : olderHtml}`;
   }
 
   // 「本頁的子題」「往哪去」共用的一列
+  // ── 投資訊號母頁：事件時間軸＋倒數＋標的卡 ─────────────────────────────────
+  // 資料：build_web.py parse_market_events() 從母頁「接下來要盯的事件」表讀出的 marketEvents。
+  // 沒有資料時整組不畫，正文的表格照常顯示（enhanceMarketPage 只在有時間軸時才藏表）。
+  const MARKET_DIR_ICON = {
+    '正面': '<path d="M3 11l4-4 3 3 4-5"/><path d="M11 5h3v3"/>',
+    '負面': '<path d="M3 5l4 4 3-3 4 5"/><path d="M11 11h3V8"/>',
+    '兩面': '<path d="M3 6h10M10 3l3 3-3 3"/><path d="M13 11H3M6 8l-3 3 3 3"/>',
+    '未定': '<path d="M2 9c1.5-3 3-3 4.5 0s3 3 4.5 0 2-2 3-1"/>',
+  };
+  function marketDirIcon(dir) {
+    return `<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${MARKET_DIR_ICON[dir] || MARKET_DIR_ICON['未定']}</svg>`;
+  }
+
+  // 距今多久：exact 算天數；approx 只到月份，算月數；tbd 沒有日期
+  function marketCountdown(ev, now) {
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    if (ev.precision === 'exact') {
+      const [y, m, d] = ev.date.split('-').map(Number);
+      const days = Math.round((new Date(y, m - 1, d) - today) / 86400000);
+      if (days > 0) return { num: String(days), unit: '天後', past: false, sort: days };
+      if (days === 0) return { num: '今', unit: '天', past: false, sort: 0 };
+      return { num: String(-days), unit: '天前', past: true, sort: days };
+    }
+    if (ev.precision === 'approx') {
+      const [y, m] = ev.date.split('-').map(Number);
+      const months = (y - today.getFullYear()) * 12 + (m - 1 - today.getMonth());
+      // 「約 02 至 03」這種區間，以結束月判斷過了沒
+      const endM = ev.dateTo ? Number(ev.dateTo.split('-')[1]) : m;
+      const endMonths = (y - today.getFullYear()) * 12 + (endM - 1 - today.getMonth());
+      if (endMonths < 0) return { num: String(-endMonths), unit: '個月前', past: true, sort: endMonths * 30 };
+      if (months <= 0) return { num: '本', unit: '月', past: false, sort: 1 };
+      return { num: '約 ' + months, unit: '個月後', past: false, sort: months * 30 };
+    }
+    return { num: '未定', unit: '', past: false, sort: Infinity };
+  }
+
+  function marketEventHero(ev, cd, idx) {
+    // 「為什麼重要。看 X」→ 拆成兩行；拆不出來就整段當一行
+    const cut = ev.why.lastIndexOf('。看');
+    const why = cut > 0 ? ev.why.slice(0, cut + 1) : ev.why;
+    const watch = cut > 0 ? ev.why.slice(cut + 1).replace(/^看\s*/, '') : '';
+    const who = (ev.who || []).map(w => (ev.tickers || []).includes(w)
+      ? `<button type="button" class="mboard__who" data-mticker="${esc(w)}" title="跳到 ${esc(w)} 的標的卡">${esc(w)}</button>`
+      : `<span class="mboard__who mboard__who--plain">${esc(w)}</span>`).join('');
+    return `<div class="mboard__count${cd.past ? ' mboard__count--past' : ''}${ev.precision === 'tbd' ? ' mboard__count--tbd' : ''}">
+  <span class="mboard__num">${esc(cd.num)}</span><span class="mboard__unit">${esc(cd.unit)}</span>
+</div>
+<div class="mboard__detail">
+  <div class="mboard__when"><span class="mboard__date">${esc(ev.when)}</span>${ev.source ? `<span class="mboard__src">${esc(ev.source)}</span>` : (ev.precision === 'tbd' ? '<span class="mboard__src">日期還沒公布</span>' : '')}</div>
+  <h3 class="mboard__title">${esc(ev.title)}</h3>
+  <dl class="mboard__dl">
+    <dt>為什麼重要</dt><dd>${esc(why)}</dd>
+    ${watch ? `<dt>到時候看</dt><dd>${esc(watch)}</dd>` : ''}
+    ${who ? `<dt>誰有感</dt><dd class="mboard__whos">${who}</dd>` : ''}
+  </dl>
+</div>`;
+  }
+
+  function renderMarketBoard(events) {
+    const now = new Date();
+    const cds = events.map(ev => marketCountdown(ev, now));
+    // 預設選最近一件還沒發生、有日期的事；都沒有就選第一件
+    let sel = -1;
+    cds.forEach((cd, i) => { if (!cd.past && isFinite(cd.sort) && (sel < 0 || cd.sort < cds[sel].sort)) sel = i; });
+    if (sel < 0) sel = 0;
+    const nodes = events.map((ev, i) => {
+      const cd = cds[i];
+      const short = ev.precision === 'exact' ? ev.date.slice(5)
+        : ev.precision === 'approx' ? ev.date.slice(2).replace('-', '/') + (ev.dateTo ? '–' + ev.dateTo.slice(5) : '')
+        : '未定';
+      return `<li class="mtl__item mtl__item--${ev.precision}${cd.past ? ' mtl__item--past' : ''}">
+  <button type="button" class="mtl__btn${i === sel ? ' mtl__btn--on' : ''}" data-mev="${i}" aria-pressed="${i === sel}">
+    <span class="mtl__date">${esc(short)}</span>
+    <span class="mtl__dot" aria-hidden="true"></span>
+    <span class="mtl__name">${esc(ev.title)}</span>
+  </button>
+</li>`;
+    }).join('');
+    return `<section class="mboard" id="mboard" aria-label="接下來要盯的事件">
+<div class="wkids__h">接下來要盯的事件<small>${events.length} 件，點時間軸換一件看</small></div>
+<div class="mboard__hero" id="mboard-hero" aria-live="polite">${marketEventHero(events[sel], cds[sel], sel)}</div>
+<ol class="mtl" id="mboard-tl">${nodes}</ol>
+<p class="mboard__legend"><span class="mtl__dot mtl__dot--exact"></span>日期已確定<span class="mtl__dot mtl__dot--approx"></span>大約時間<span class="mtl__dot mtl__dot--tbd"></span>還沒有日期</p>
+</section>`;
+  }
+
+  // 渲染後接線：時間軸點選、正文事件表收起、「買得到的標的」三張表改成卡片＋方向篩選
+  function enhanceMarketPage(root, events) {
+    if (!root) return;
+    const body = root.querySelector('.detail__body');
+    const board = root.querySelector('#mboard');
+    const now = new Date();
+
+    function selectEvent(i, scroll) {
+      if (!board || !events[i]) return;
+      board.querySelector('#mboard-hero').innerHTML = marketEventHero(events[i], marketCountdown(events[i], now), i);
+      board.querySelectorAll('.mtl__btn').forEach(b => {
+        const on = Number(b.dataset.mev) === i;
+        b.classList.toggle('mtl__btn--on', on);
+        b.setAttribute('aria-pressed', String(on));
+      });
+      if (scroll) board.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function gotoCard(ticker) {
+      const card = root.querySelector(`.mcard[data-ticker="${CSS.escape(ticker)}"]`) || root.querySelector('#mcard-ant');
+      if (!card) return;
+      const bar = root.querySelector('.mcards__filter');
+      if (card.hidden && bar) bar.querySelector('[data-mdir=""]').click();
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      card.classList.add('mcard--flash');
+      setTimeout(() => card.classList.remove('mcard--flash'), 1800);
+    }
+    if (board) {
+      board.addEventListener('click', e => {
+        const btn = e.target.closest('.mtl__btn');
+        if (btn) { selectEvent(Number(btn.dataset.mev), false); return; }
+        const who = e.target.closest('[data-mticker]');
+        if (who) gotoCard(who.dataset.mticker);
+      });
+    }
+    if (!body) return;
+
+    const h2s = [...body.querySelectorAll('h2')];
+    const sectionEls = h2 => {
+      const out = [];
+      for (let el = h2.nextElementSibling; el && el.tagName !== 'H2'; el = el.nextElementSibling) out.push(el);
+      return out;
+    };
+
+    // 正文的事件表已由頁頂時間軸取代：收起表格，留說明句與細節段
+    const evH2 = h2s.find(h => h.textContent.trim().startsWith('接下來要盯的事件'));
+    if (board && evH2) {
+      const tbl = sectionEls(evH2).find(el => el.tagName === 'TABLE');
+      if (tbl) {
+        tbl.hidden = true;
+        const back = document.createElement('p');
+        back.className = 'mboard__back';
+        back.innerHTML = '<button type="button" class="wikilink">事件表在頁頂的時間軸</button>，下面是各件事的細節。';
+        back.querySelector('button').addEventListener('click', () => board.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+        tbl.after(back);
+      }
+    }
+
+    // 標的表 → 卡片
+    const tkH2 = h2s.find(h => h.textContent.trim().startsWith('買得到的標的'));
+    if (!tkH2) return;
+    const els = sectionEls(tkH2);
+    const byTicker = {};
+    events.forEach((ev, i) => (ev.tickers || []).forEach(tk => (byTicker[tk] = byTicker[tk] || []).push(i)));
+    const evLinks = tk => (byTicker[tk] || []).map(i =>
+      `<button type="button" class="mcard__ev" data-mev="${i}">${esc(events[i].when.replace(/^約\s*/, '約 '))}　${esc(events[i].title)}</button>`).join('');
+    const counts = {};
+    const grids = [];
+    els.filter(el => el.tagName === 'TABLE').forEach(tbl => {
+      const rows = [...tbl.querySelectorAll('tbody tr')].filter(tr => tr.children.length === 4);
+      if (!rows.length) return;
+      const grid = document.createElement('div');
+      grid.className = 'mcards';
+      rows.forEach(tr => {
+        const [c0, c1, c2, c3] = [...tr.children];
+        const label = c0.textContent.trim();
+        const m = label.match(/^(.*?)（[^：:）]*[：:]\s*([A-Z.]{1,6})）/);
+        const name = m ? m[1].trim() : label;
+        const ticker = m ? m[2] : '';
+        const dm = c2.textContent.match(/(正面|負面|兩面|未定)/);
+        const dir = dm ? dm[1] : '未定';
+        counts[dir] = (counts[dir] || 0) + 1;
+        // 方向格：「⚖️ 兩面，說明…」→ 記號與方向詞改由標籤呈現，留下說明
+        const note = c2.innerHTML.replace(/^[^正負兩未]*(正面|負面|兩面|未定)[，,、；;：:\s]*/, '');
+        const card = document.createElement('article');
+        card.className = 'mcard';
+        card.dataset.dir = dir;
+        if (ticker) card.dataset.ticker = ticker;
+        card.innerHTML = `<header class="mcard__head">
+  <span class="mcard__ticker">${esc(ticker || name)}</span>
+  ${ticker ? `<span class="mcard__name">${esc(name)}</span>` : ''}
+  <span class="mcard__dir mcard__dir--${dir === '正面' ? 'up' : dir === '負面' ? 'down' : dir === '兩面' ? 'mix' : 'tbd'}">${marketDirIcon(dir)}${dir}</span>
+</header>
+<div class="mcard__body">
+  <p class="mcard__row"><span class="mcard__k">關係</span><span class="mcard__v">${c1.innerHTML}</span></p>
+  ${note.trim() ? `<p class="mcard__row"><span class="mcard__k">現在</span><span class="mcard__v">${note}</span></p>` : ''}
+  <p class="mcard__row"><span class="mcard__k">接著看</span><span class="mcard__v">${c3.innerHTML}</span></p>
+</div>
+${ticker && byTicker[ticker] ? `<div class="mcard__evs"><span class="mcard__k">相關事件</span>${evLinks(ticker)}</div>` : ''}
+<button type="button" class="mcard__more" aria-expanded="false">展開</button>`;
+        grid.appendChild(card);
+      });
+      tbl.replaceWith(grid);
+      grids.push(grid);
+    });
+    if (!grids.length) return;
+
+    // ANT 本體區塊：給錨點，讓時間軸的「ANT」跳得到
+    const antH3 = els.find(el => el.tagName === 'H3' && /ANT/.test(el.textContent));
+    if (antH3) { antH3.id = antH3.id || 'mcard-ant'; if (antH3.id !== 'mcard-ant') antH3.insertAdjacentHTML('beforebegin', '<span id="mcard-ant"></span>'); }
+
+    // 方向篩選列（沿用 .domain-chips 的分頁樣式），放在第一組卡片所屬的 h3 之前
+    const total = grids.reduce((n, g) => n + g.children.length, 0);
+    const bar = document.createElement('div');
+    bar.className = 'domain-chips mcards__filter';
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', '依現在方向篩選標的');
+    bar.innerHTML = `<button type="button" class="domain-chip domain-chip--active" data-mdir="">全部 ${total}</button>` +
+      ['正面', '兩面', '負面', '未定'].filter(d => counts[d]).map(d =>
+        `<button type="button" class="domain-chip" data-mdir="${d}">${marketDirIcon(d)}${d} ${counts[d]}</button>`).join('');
+    let firstH3 = grids[0].previousElementSibling;
+    while (firstH3 && firstH3.tagName !== 'H3') firstH3 = firstH3.previousElementSibling;
+    (firstH3 || grids[0]).before(bar);
+    bar.addEventListener('click', e => {
+      const chip = e.target.closest('.domain-chip');
+      if (!chip) return;
+      const dir = chip.dataset.mdir;
+      bar.querySelectorAll('.domain-chip').forEach(c => c.classList.toggle('domain-chip--active', c === chip));
+      grids.forEach(g => {
+        let shown = 0;
+        [...g.querySelectorAll('.mcard')].forEach(c => { c.hidden = !!dir && c.dataset.dir !== dir; if (!c.hidden) shown++; });
+        let empty = g.querySelector('.mcards__empty');
+        if (!shown && !empty) { empty = document.createElement('p'); empty.className = 'mcards__empty'; empty.textContent = '這一組沒有符合的標的'; g.appendChild(empty); }
+        if (empty) empty.hidden = shown > 0;
+      });
+    });
+
+    // 卡片：長文預設收三行，「展開」才全開；相關事件點了回頁頂時間軸
+    grids.forEach(g => {
+      g.addEventListener('click', e => {
+        const ev = e.target.closest('.mcard__ev');
+        if (ev) { selectEvent(Number(ev.dataset.mev), true); return; }
+        const more = e.target.closest('.mcard__more');
+        if (more) {
+          const open = more.closest('.mcard').classList.toggle('mcard--open');
+          more.textContent = open ? '收起' : '展開';
+          more.setAttribute('aria-expanded', String(open));
+        }
+      });
+    });
+    // 內容本來就不到三行的卡片不需要「展開」
+    requestAnimationFrame(() => {
+      root.querySelectorAll('.mcard').forEach(c => {
+        const clipped = [...c.querySelectorAll('.mcard__v')].some(v => v.scrollHeight > v.clientHeight + 2);
+        if (!clipped) c.querySelector('.mcard__more').hidden = true;
+      });
+    });
+  }
+
   function wrowHtml(id, name, gist, date, why, hidden, fresh) {
     const dot = fresh ? '<span class="wfam__dot" role="img" aria-label="最新一期日報有更新" title="最新一期日報有更新"></span>' : '';
     return `<a class="wrow" href="${esc(routeHash({ view: 'page', id }))}"${hidden ? ' hidden' : ''}>
