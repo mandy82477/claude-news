@@ -22,21 +22,17 @@
 
 > **`wiki/topics/model-task-leaderboard.md` 例外**：此頁為跨家榜單週快照，吃外部榜單網站而非新聞條目，由 `/wiki-lint` 步驟 5b（主編派 Haiku 抓取）維護；每日 ingest **不更新**此頁，模型記者僅在 lint 時做呈現品質檢查、不自行抓榜（記者無 web 工具）。
 
-> `wiki/entities/pricing.md` 由**商業記者主責**（見 `.claude/reporter-rules/commercial/daily.md`）。模型記者遇模型定價時，將定價細節留給商業記者，僅在模型頁記能力並加 wikilink 至 pricing。
-
 新模型發布時，依 `.claude/reporter-rules/page-templates.md` 建立新 entities/ 頁。
 
 ---
 
 ## 更新規則
 
-**模型頁基本欄位：** 每次更新必須同步「最後更新」日期。若狀態改變（如 `beta` → `active`），標記回報讓主編同步 `wiki/index.md`。
-
 **評測數據：** 優先記錄官方或三方確認來源，補注測試日期。若有相互矛盾的評測結果，保留兩者並標注來源。
 
 **版本號：** 模型版本號視為元資訊（`entities/` 標頭），不另建頁面。若版本迭代有重大能力差異，加入 `## 歷史記錄` 條目。
 
-**定價歸屬：** 模型本身（能力、評測）進模型頁；定價細節進 `wiki/entities/pricing.md`（**商業記者主責**，模型記者不直接維護該頁）。同一事件有兩面向時，模型記者記能力面、商業記者記定價面，互相加 wikilink。
+**定價歸屬：** 模型本身（能力、評測）進模型頁；定價細節進 `wiki/entities/pricing.md`（**商業記者主責**，見 `.claude/reporter-rules/commercial/daily.md`；模型記者不直接維護該頁）。同一事件有兩面向時，模型記者記能力面、商業記者記定價面，互相加 wikilink。
 
 **prompt 特性同步：** 新模型發布、或日報條目帶到官方 prompting／migration 指南更新時，更新該模型頁 `## 跟它怎麼說話`（契約見 `.claude/reporter-rules/models/pages.md`「各現行模型頁共用」節）；同批打開被取代那一代的頁，有相反傾向的句子兩頁互指。日報沒帶官方內容就留待查證行並回報主編，不自填。
 

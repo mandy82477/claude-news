@@ -12,19 +12,19 @@
 
 | 頁面 | 觸發條件 |
 |------|---------|
-| `wiki/entities/claude-code.md` | 母頁：callout、路由表「最後動態」、`## 現況`（帳號／年齡政策、尚待官方佐證的傳聞、定位與市場、版本兩條）、`## 現在還沒修好的`；寫條目前先查 `.claude/reporter-rules/features/pages.md` 第 0 條路由表 |
+| `wiki/entities/claude-code.md` | 母頁：寫條目前先查 `.claude/reporter-rules/features/pages.md`「entities/claude-code」第 0 條路由表；母頁准動範圍見同節第 1 條 |
 | `wiki/entities/claude-code-known-issues.md` | GitHub Issues 高互動 bug／功能請求、互動數更新、Anthropic Status 事故 |
 | `wiki/entities/claude-code-releases.md` | Claude Code 與 SDK 版本更新、新指令／旗標、Breaking change；歷史記錄每日一列 |
 | `wiki/entities/claude-code-features.md` | 官方文件的功能用法異動（桌面版文件、hooks、subagent） |
 | `wiki/entities/bugcrawl.md` | BugCrawl 漏洞偵測工具動態 |
-| `wiki/topics/anthropic-agent-stack.md` | 官方 agent 積木總覽（母頁）：九張積木卡（為什麼出／多給了什麼／還做不到什麼）、「怎麼疊」、決策樹與兩份附錄。agent 架構相關功能經「多標三件事」寫入本頁（見 `.claude/reporter-rules/features/pages.md`）；官方查證欄位由主編維護 |
+| `wiki/topics/anthropic-agent-stack.md` | 官方 agent 積木總覽（母頁）。agent 架構相關功能經「多標三件事」寫入本頁（見 `.claude/reporter-rules/features/pages.md`）；官方查證欄位由主編維護 |
 | `wiki/entities/managed-agents.md` | Managed Agents 框架更新（[[topics/anthropic-agent-stack]] 的子頁，收代管平台產品事實：現況、計費、零件成熟度、歷史） |
 | `wiki/entities/claude-design.md` | Claude Design 工具更新 |
 | `wiki/entities/claude-ship.md` | Claude Ship（Code Review、PR Steward、Claude Approvals）的官方文件、定價與 Beta／GA 狀態變動 |
 | `wiki/entities/claude-security.md` | Claude Security 資安產品動態 |
 | `wiki/entities/claude-skills.md` | Skills 官方產品線與生態：官方技能包、平台支援、分享機制、第三方移植（設計面歸社群記者 patterns 頁） |
 | `wiki/topics/official-community-gap.md` | 官方功能 vs 社群痛點缺口變化 |
-| `wiki/topics/claude-code-experimental.md` | 「Build Flags」來源條目（每版至多一則）：條目列的功能候選旗標各入追蹤表第一階；同輪跑 `python scripts/build_flags_mentions.py` 對社群提及，有命中才升第二階；官方承認、出貨、消失各要對應證據——頁面契約見 `.claude/reporter-rules/features/pages.md` |
+| `wiki/topics/claude-code-experimental.md` | 「Build Flags」來源條目（每版至多一則）；四階追蹤表的升階證據與紀律見 `.claude/reporter-rules/features/pages.md`「topics/claude-code-experimental」 |
 | `wiki/topics/anthropic-product-matrix.md` | 產品 × 功能對照表（衍生頁，類別路由接不到，以下觸發邊明文登記）：日報出現官方導覽列 Product 選單或訂價頁分組變動、新增產品頁、說明中心「哪裡可用」段落變動（某功能新增或移除某介面、beta 轉正）時，更新對應格（狀態｜方案｜說明｜來源｜查證日｜來源種類）與頁頂 callout；格子事實以官方一手來源為準，日報只是觸發。**每週核對一次**：對照頁「對照表」各功能的來源 URL 抽查，與標頭 `對照角色：` 欄的 🛠️ 頁是否一致。🛠️ 頁新增或改角色時，同步標頭 `**對照角色：**`（四選一規則見 `.claude/reporter-rules/page-templates.md`） |
 | `wiki/feature-radar.md` | 新增/更新功能條目（**須回報主編彙整**，不直接寫入） |
 
@@ -65,7 +65,6 @@ feature-radar 只收**使用者可實際取用、呼叫、設定或執行的官�
 | 出現多個正面使用案例 | 試用價值升級（⏳→⚡→✅），回報主編 |
 | 出現重大 bug 或集中負評 | 試用價值降級，回報主編 |
 | 功能從 Preview 升格正式 | 官方公告 GA／正式發布當輪把條目標頭與全覽表的「狀態」改為 `正式發布`；公告同時載明範圍限制（僅某方案、某平台）則在條目「注意事項」寫出範圍。「試用價值」不因升格自動升 ✅，照上方「正面使用案例」列的證據另判。回報主編 |
-| 已追蹤功能連續 4 週未在日報出現 | 熱度 **−1 格**（下限 🔥），回報主編並同步對應 entities 頁的熱度表 |
 
 條目與表列的格式、上限、退場與同步規則見 `.claude/reporter-rules/features/pages.md`「feature-radar」節。
 

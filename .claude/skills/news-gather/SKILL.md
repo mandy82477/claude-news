@@ -118,15 +118,14 @@ PYTHON -m news_aggregator.main --confirm-digest --date TARGET_DATE
 
 ## Step 2：Wiki Ingest（不在本檔案）
 
-Step 2 由呼叫 `/news-pipeline` 的 session 親自執行，**也不可包進任何背景 agent**，完整步驟見 `.claude/skills/wiki-ingest/SKILL.md`（不在此重複，避免兩份副本失步）。執行方式與失敗處理原則見 `.claude/skills/news-pipeline/SKILL.md` Phase B：Step 2 失敗時記錄但仍進入 Phase C（web build 不依賴 wiki）。
+Step 2 由呼叫 `/news-pipeline` 的 session 親自執行，**也不可包進任何背景 agent**，完整步驟見 `.claude/skills/wiki-ingest/SKILL.md`（不在此重複，避免兩份副本失步）。執行方式與失敗處理原則見 `.claude/skills/news-pipeline/SKILL.md` Phase B。
 
 ---
 
 ## 本 skill 的邊界
 
 - 所有 Bash 指令使用絕對路徑，不依賴 PATH 環境變數
-- Step 0 僅在 TARGET_DATE 為今日時執行；backfill 模式（TARGET_DATE 非今日）跳過
-- Step 1 失敗時停止整個 pipeline（Phase A agent 立即停止，不進入 Phase B / Phase C，Step 6 log 改由呼叫 session 直接寫入）
+- Step 1a 失敗後的收尾（不進 Phase B／C、誰寫 log）見 `.claude/skills/news-pipeline/SKILL.md` Phase A
 - 中途步驟一律只 commit 不 push，所有 git push 集中在 `.claude/skills/web-publish/SKILL.md` 的 Step 5 一次完成
 - 繁體中文輸出
 

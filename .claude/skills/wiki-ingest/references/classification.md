@@ -42,7 +42,7 @@
 python scripts/check_classification_log.py --date TARGET_DATE
 ```
 
-它核對原料的每個 URL 都在帳本裡、排除的都有理由與可讀的摘要（殼層標記不算可讀）、排除理由不是「重複」、類別名合法；同一 URL 多行以最後一行為準（寫錯就改 routing 重跑，腳本 append 更正行，不改舊行；URL 打錯、壞行只警示不阻斷）。**殼層摘要與重複理由這兩條規則只對腳本常數 `ENFORCE_FROM` 起的日期阻斷，生效日前的舊行降為警示**——帳本 append only，生效日前已寫死的舊行改不了，阻斷等於死鎖；`--enforce-all` 供追溯稽核強制全開。exit 2 代表腳本判定原料已逾 14 天保留窗（逾期 backfill 會遇到）：跳過對帳，帳本每行 `reason` 註明「原料已逾保留窗，未對帳」，照常派工。exit 3 代表原料在窗內卻缺檔或損毀，是抓料缺件不是逾窗，不得跳過對帳。
+它核對原料的每個 URL 都在帳本裡、排除的都有理由與可讀的摘要（殼層標記不算可讀）、排除理由不是「重複」、類別名合法；同一 URL 多行以最後一行為準（URL 打錯、壞行只警示不阻斷）。**殼層摘要與重複理由這兩條規則只對腳本常數 `ENFORCE_FROM` 起的日期阻斷，生效日前的舊行降為警示**——帳本 append only，生效日前已寫死的舊行改不了，阻斷等於死鎖；`--enforce-all` 供追溯稽核強制全開。改判重跑與 exit 2（逾保留窗，帳本每行 `reason` 註明「原料已逾保留窗，未對帳」）、exit 3（窗內缺檔，不得跳過對帳）的處置見 `.claude/skills/wiki-ingest/SKILL.md` 步驟 2。
 
 ### 分類回退（記者／複核記者）與轉知（記者間）的分界
 
@@ -73,7 +73,7 @@ python scripts/check_classification_log.py --date TARGET_DATE
 
 ## 派工方式（本機與雲端唯一正典路徑）
 
-每位記者一律以 **`subagent_type: "general-purpose"` + 明寫 `model`** 派出（未指定會繼承主 session 模型，六記者並行足以打穿訂閱配額），prompt **第一段固定為角色前導**，把記者導向自己的角色檔：
+每位記者一律以 **`subagent_type: "general-purpose"` + 明寫 `model`** 派出，prompt **第一段固定為角色前導**，把記者導向自己的角色檔：
 
 ```
 你是 CLAUDE_NEWS wiki 的「[類別]」記者。開工前先 Read `.claude/agents/wiki-reporter-[category].md`——那是你的角色定義（含「開始前必讀」規則清單與回報契約），逐條照做後再處理下面的任務。

@@ -75,7 +75,7 @@ python scripts/build_ingest_packets.py --date TARGET_DATE --routing data/ingest-
 
 ### 3. 派工（Agent tool）
 
-**對六類中每個有條目的類別，呼叫 Agent tool**（`開發實務.md` 不在這一步派，見 4b），同批**加派分類複核記者**（覆核步驟 2 產出的 `排除.md`，prompt 見 `.claude/skills/wiki-ingest/references/dispatch.md`「3b」；當日排除 0 則則不派，完成摘要記「排除 0 則，未派複核」）。有多個類別時，在同一訊息中同時發出所有 Agent 呼叫（並行執行）。每個呼叫一律 **`subagent_type: "general-purpose"` + 明寫 `model`**（本機與雲端唯一正典派工路徑，理由見 `.claude/skills/wiki-ingest/references/classification.md`「派工方式」；未指定會繼承主 session 模型，六記者並行足以打穿訂閱配額）。
+**對六類中每個有條目的類別，呼叫 Agent tool**（`開發實務.md` 不在這一步派，見 4b），同批**加派分類複核記者**（覆核步驟 2 產出的 `排除.md`，prompt 見 `.claude/skills/wiki-ingest/references/dispatch.md`「3b」；當日排除 0 則則不派，完成摘要記「排除 0 則，未派複核」）。有多個類別時，在同一訊息中同時發出所有 Agent 呼叫（並行執行）。每個呼叫一律 **`subagent_type: "general-purpose"` + 明寫 `model`**（本機與雲端唯一正典派工路徑，理由見 `.claude/skills/wiki-ingest/references/classification.md`「派工方式」；未指定會繼承主 session 模型，六記者並行足以打穿訂閱配額，由 `.claude/hooks/guard_roles.py` H8 強制）。
 
 > ⚠️ **記者的完成通知只回得到最上層 session**：派工者必須是最上層 session（本機主 session 或雲端頂層），不可由背景 agent 代派。Agent 工具還有 `run_in_background` 參數時明寫 `false`；2.1.288 起已無此參數、子 agent 一律背景，等完成通知即可。`.claude/hooks/guard_roles.py` 只擋明確設 `true` 的派工。
 

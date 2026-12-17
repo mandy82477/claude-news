@@ -2,7 +2,7 @@
 
 `/wiki-lint` 步驟 5h 由**主編親做**（記者無 web 工具，查不了兩週後的股價方向，這是本步不派工的唯一理由）。每日 ingest 不讀此檔（每日規則見 `.claude/reporter-rules/market/daily.md`，表格契約見 `.claude/reporter-rules/market/pages.md`）。
 
-**⚠️ 雲端兩半都做**：催化劑那一半只查本庫日報；股價那一半用 **WebSearch**（下方執行步驟第 3 步），而 WebSearch 由 Anthropic 端執行、**不經沙盒 egress**，因此不受雲端網路白名單（Trusted／Custom，見 `docs/cloud-runbooks/_shared.md`「egress 限制」）影響——`python scripts/cloud_egress_check.py --group market` 的 market 組刻意為空、恆印 `EGRESS: market OK`，本步不需探測。唯一的跳過理由是該環境根本沒有 WebSearch 工具可用，此時寫待辦「投資訊號股價結算因該環境無 WebSearch 跳過，留待本機 `/weekly` 承接」記進 lint 紀錄的「本機承接」行。日後若本步改用 WebFetch 直抓行情站，須把那些網域填進 market 組並改為探測式。
+**⚠️ 雲端兩半都做、不需探測**：股價那一半用 WebSearch（下方執行步驟第 3 步），不經沙盒 egress；理由、唯一的跳過條件（該環境沒有 WebSearch 工具）與跳過時的記法見 `.claude/skills/wiki-lint-sweeps/references/sweeps.md`「雲端 egress 探測」節末「5h 不受此限」段。
 
 ---
 
@@ -40,13 +40,11 @@
 
 ## 紀律
 
-- **不得回頭改寫「當時判斷」與「催化劑」欄**——那是被結算的宣稱，改了就沒有結算可言（同 `wiki/log.md` append-only 精神）。2026-09-12 改版前的 8 列「當時判斷」欄保留原字串，催化劑欄由改版時從各則「下一個催化劑」補入，此後不再動
+- **不得回頭改寫「當時判斷」與「催化劑」欄**——那是被結算的宣稱，改了就沒有結算可言（同 `wiki/log.md` append-only 精神）。格式改版前留下的舊列同樣保留原字串，不為統一格式回頭改
 - **對錯欄不得為了好看留白**：查得到就填，查不到就寫 `～ 仍懸` 或 `—（不可驗證：一句理由）`；空白視同未執行
 - **教材頁例題的前提被結算推翻**（該則判為 ❌ 或不可驗證，且錯在前提而非結果）→ 當輪換成同一課其他已結算的例題；同課沒有別的例題就把那一列改成「課名保留、例題待補」並在下次新判讀命中時補回
 - 已結算列**永久保留**（表是判準的紀錄，不是待辦清單）。**本表不走「時段蒸餾與封存」**——那節只處理按時間 prepend 的事件流，明文排除決策表。某子頁表長超過 20 列時：把判讀日距今 ≥ 6 個月、且「對錯」已定案（非 ⏳、非 `～ 仍懸`）的列，整批逐字搬進封存頁 `topics/market-signals-archive` 的 `## 回顧結算（已結案）`（頁不存在時照 `.claude/reporter-rules/page-lifecycle.md` 的 archive 頁規則建立），原表留一行「YYYY-MM 以前的 N 列見 [[topics/market-signals-archive#回顧結算（已結案）]]」；合計表的數字含已搬的列（命中率不因搬家變好看）
 
 ## 回報格式（納入 `/wiki-lint` 步驟 8 的 lint 紀錄）
 
-```
-投資訊號回顧（5h）：結算 N 列（✅ a／❌ b／～ c／不可驗證 d），剩餘 ⏳ M 列／股價半邊該環境無 WebSearch，跳過
-```
+格式見 `.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5h 節「回報格式」。
