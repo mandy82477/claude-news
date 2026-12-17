@@ -102,9 +102,9 @@ BANK = [
         "origin": "2026-07-28 網站 review 15 項修正；2026-08-05 model-comparison 表格爆版",
         "probe": [
             "列近 7 天有改動的頁：git diff --name-only $(git rev-list -1 --before=\"7 days ago\" HEAD) -- wiki/entities wiki/topics，擲骰抽 1 頁（不可用 reflog 語法，雲端 reflog 為空）",
-            "跑儲存格量測（>120 字元即違規，指令見 .claude/reporter-rules/page-templates.md「表格放結論，細節下沉」）",
+            "跑儲存格量測（>120 字元即違規，指令見 .claude/reporter-rules/daily-contracts.md「表格放結論，細節下沉」）",
             "讀該頁前 160 字：能否不看背景就懂（delta-first ＋ 可獨立閱讀）",
-            "違規依 .claude/reporter-rules/page-templates.md 修復；修不動記待辦",
+            "違規依 .claude/reporter-rules/daily-contracts.md 修復；修不動記待辦",
         ],
     },
     {

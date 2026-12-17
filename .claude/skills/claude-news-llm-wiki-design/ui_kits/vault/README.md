@@ -8,4 +8,4 @@ A pixel-leaning recreation of how the **CLAUDE_NEWS LLM-WIKI** appears inside Ob
 - `FileTree.jsx` — left sidebar
 - `EditorPane.jsx` — center reading view
 - `BacklinksPane.jsx` — right "Linked mentions"
-- `Callout.jsx` / `Wikilink.jsx` / `Frontmatter.jsx` / `MermaidPanel.jsx` — primitives
+- `Primitives.jsx` — callout, wikilink, frontmatter and diagram-panel primitives

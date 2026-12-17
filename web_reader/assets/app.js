@@ -1967,9 +1967,25 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
       const text = h.textContent.replace(/\s+/g, ' ').trim();
       return { el: h, id: h.id, text, anchor: headingSlug(text) === h.id ? text : h.id, sub: h.tagName === 'H3' };
     });
-    const links = items.map(it =>
-      `<a class="wtoc__a${it.sub ? ' wtoc__a--sub' : ''}" href="${esc(routeHash({ view: 'page', id, anchor: it.anchor }))}" data-for="${esc(it.id)}">${esc(it.text)}</a>`).join('');
-    // 版面：原本全部內容進左欄，右欄放黏性目錄
+    // 一個 h2 底下的 h3 一多（判讀頁一節幾十則），目錄就長到沒辦法掃：
+    // 每組只先列前 TOC_SUB_MAX 個，其餘收在「還有 N 則」後面；判讀標題改成「日期 標題」。
+    const TOC_SUB_MAX = 5;
+    let grp = 0, nth = 0;
+    const counts = {};
+    items.forEach(it => {
+      if (!it.sub) { grp++; nth = 0; return; }
+      it.grp = grp; it.nth = nth++; counts[grp] = nth;
+      const m = it.text.match(/^💰\s*(.+?)（\d{4}-(\d{2}-\d{2})）$/);
+      if (m) it.label = `${m[2]} ${m[1]}`;
+    });
+    const links = items.map((it, k) => {
+      const extra = it.sub && it.nth >= TOC_SUB_MAX;
+      const a = `<a class="wtoc__a${it.sub ? ' wtoc__a--sub' : ''}${extra ? ' wtoc__a--extra' : ''}"${extra ? ` data-grp="${it.grp}"` : ''} href="${esc(routeHash({ view: 'page', id, anchor: it.anchor }))}" data-for="${esc(it.id)}" title="${esc(it.text)}">${esc(it.label || it.text)}</a>`;
+      const lastOfGrp = it.sub && (!items[k + 1] || !items[k + 1].sub);
+      const more = lastOfGrp && counts[it.grp] > TOC_SUB_MAX
+        ? `<button type="button" class="wtoc__more" data-grp="${it.grp}">還有 ${counts[it.grp] - TOC_SUB_MAX} 則</button>` : '';
+      return a + more;
+    }).join('');
     const main = document.createElement('div');
     main.className = 'wtoc-main';
     while (content.firstChild) main.appendChild(content.firstChild);
@@ -1986,11 +2002,26 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     m.className = 'wtoc-m';
     m.innerHTML = `<summary><span class="wtoc-m__label">本頁目錄</span><span class="wtoc-m__cur"></span></summary><nav class="wtoc-m__list">${links}</nav>`;
     m.addEventListener('click', e => { if (e.target.closest('a')) m.open = false; });
+    const tocReveal = e => {
+      const btn = e.target.closest('.wtoc__more');
+      if (!btn) return;
+      e.preventDefault();
+      tocOpenGroup(btn.dataset.grp);
+    };
+    aside.addEventListener('click', tocReveal);
+    m.addEventListener('click', tocReveal);
     body.parentNode.insertBefore(m, body);
     detail.classList.add('detail--wtoc');
     toc = { items, aside, m, cur: null };
     tocTopVar();
     tocSpy();
+  }
+  function tocOpenGroup(g) {
+    if (!toc) return;
+    [toc.aside, toc.m].forEach(box => {
+      box.querySelectorAll(`.wtoc__a--extra[data-grp="${g}"]`).forEach(a => a.classList.remove('wtoc__a--extra'));
+      box.querySelectorAll(`.wtoc__more[data-grp="${g}"]`).forEach(b => b.remove());
+    });
   }
   function tocSpy() {
     if (!toc || !document.querySelector('#view-detail.is-active')) return;
@@ -1999,6 +2030,8 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     for (const it of toc.items) { if (it.el.getBoundingClientRect().top <= line) cur = it; else break; }
     if (toc.cur === cur.id) return;
     toc.cur = cur.id;
+    // 讀到被收起來的那一則時，把它那一組攤開，目錄才標得出「你在這裡」
+    if (cur.sub && cur.nth >= 5) tocOpenGroup(cur.grp);
     [toc.aside, toc.m].forEach(box => box.querySelectorAll('.wtoc__a').forEach(a => {
       const on = a.dataset.for === cur.id;
       a.classList.toggle('is-on', on);
@@ -2511,7 +2544,14 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     }
     // ── 投資訊號母頁：事件時間軸放最上面（讀者要先看到「接下來盯什麼」）────
     const hasMarketBoard = id === 'market-signals' && Array.isArray(item.marketEvents) && item.marketEvents.length > 0;
-    if (hasMarketBoard) trackerHtml = renderMarketBoard(item.marketEvents);
+    // 順序：先給最新幾則判讀全文（讀者來這頁是要讀判讀、學一課），再給事件時間軸
+    if (id === 'market-signals' && Array.isArray(item.marketRoadmap) && item.marketRoadmap.length) {
+      trackerHtml = renderMarketRoadmap(item.marketRoadmap);
+    }
+    if (id === 'market-signals' && Array.isArray(item.marketLatest) && item.marketLatest.length) {
+      trackerHtml += renderMarketLatest(item.marketLatest);
+    }
+    if (hasMarketBoard) trackerHtml += renderMarketBoard(item.marketEvents);
     // ── 功能雷達：頁頂先給「最新功能怎麼用」，全覽表改成可篩選清單 ──────────
     const hasRadarBoard = id === 'feature-radar' && Array.isArray(item.radarFeatures) && item.radarFeatures.length > 0;
     if (hasRadarBoard) trackerHtml = renderRadarBoard(item.radarFeatures);
@@ -2788,6 +2828,50 @@ ${isPerson ? '' : olderHtml}`;
 </div>`;
   }
 
+  // 上市路線圖：一間公司從準備上市到上市之後依序走過的步驟。
+  // 已完成的步驟收成一行（點了才展開），「下一步」與還沒到的攤開——讀者照著由上往下讀。
+  function renderMarketRoadmap(steps) {
+    const label = { done: '已完成', next: '現在在這', todo: '還沒到' };
+    const done = steps.filter(s => s.status === 'done').length;
+    const cur = steps.find(s => s.status === 'next');
+    const items = steps.map(s => {
+      const body = `<div class="mroad__body"><p class="mroad__what">${esc(s.what)}</p><p class="mroad__case"><span class="mroad__k">Anthropic</span>${esc(s.case)}</p></div>`;
+      const head = `<span class="mroad__n" aria-hidden="true">${s.status === 'done' ? '<svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 5"/></svg>' : s.n}</span>
+<span class="mroad__name">${s.status === 'done' ? `<span class="mroad__num">${s.n}</span>` : ''}${esc(s.name)}</span>
+<span class="mroad__st">${label[s.status]}</span>`;
+      return s.status === 'done'
+        ? `<li class="mroad__step mroad__step--done"><details><summary class="mroad__head">${head}<span class="mroad__brief">${esc(s.case)}</span></summary>${body}</details></li>`
+        : `<li class="mroad__step mroad__step--${s.status}"><div class="mroad__head">${head}</div>${body}</li>`;
+    }).join('');
+    return `<section class="mroad" id="mroad" aria-label="上市路線圖">
+<div class="wkids__h">上市路線圖<small>一間公司從準備上市到上市之後的 ${steps.length} 步，Anthropic 走完 ${done} 步${cur ? `，現在在第 ${cur.n} 步` : ''}</small></div>
+<ol class="mroad__list">${items}</ol>
+</section>`;
+  }
+
+  // 最新判讀：第一則全文攤開，其餘收成標題＋方向，點了才展開
+  function renderMarketLatest(list) {
+    const dirOf = md => { const m = (md.split('\n')[0] || '').match(/(正面|負面|兩面|未定)/); return m ? m[1] : ''; };
+    const dirCls = d => d === '正面' ? 'up' : d === '負面' ? 'down' : d === '兩面' ? 'mix' : 'tbd';
+    const items = list.map((e, i) => {
+      const dir = dirOf(e.markdown);
+      const tag = dir ? `<span class="mcard__dir mcard__dir--${dirCls(dir)}">${marketDirIcon(dir)}${dir}</span>` : '';
+      return `<details class="mlatest__item"${i === 0 ? ' open' : ''}>
+<summary class="mlatest__sum">
+  <span class="mlatest__date">${esc(e.date.slice(5))}</span>
+  <span class="mlatest__title">${esc(e.title)}</span>
+  ${tag}
+</summary>
+<div class="mlatest__body">${renderMarkdownBody(e.markdown)}
+<p class="mlatest__from">這則住在 <a class="wikilink" href="${esc(routeHash({ view: 'page', id: e.page }))}">${esc(e.pageName)}</a>，同一頁還有更早的判讀。</p></div>
+</details>`;
+    }).join('');
+    return `<section class="mlatest" id="mlatest" aria-label="最新判讀">
+<div class="wkids__h">最新判讀<small>最近 ${list.length} 則，每則最後有「一課」</small></div>
+${items}
+</section>`;
+  }
+
   function renderMarketBoard(events) {
     const now = new Date();
     const cds = events.map(ev => marketCountdown(ev, now));
@@ -2842,6 +2926,16 @@ ${isPerson ? '' : olderHtml}`;
       card.classList.add('mcard--flash');
       setTimeout(() => card.classList.remove('mcard--flash'), 1800);
     }
+    // 最新判讀裡的「一課」：連同後面的條列包成一塊，讓「這則學什麼」一眼找得到
+    root.querySelectorAll('.mlatest__body').forEach(b => {
+      const p = [...b.querySelectorAll(':scope > p')].find(x => /^一課/.test(x.textContent.trim()));
+      if (!p) return;
+      const box = document.createElement('div');
+      box.className = 'mlatest__lesson';
+      p.before(box);
+      let el = p;
+      while (el && !el.classList.contains('mlatest__from')) { const next = el.nextElementSibling; box.appendChild(el); el = next; }
+    });
     if (board) {
       board.addEventListener('click', e => {
         const btn = e.target.closest('.mtl__btn');
@@ -2859,6 +2953,20 @@ ${isPerson ? '' : olderHtml}`;
       return out;
     };
 
+    // 正文的路線圖表已由頁頂步驟圖取代
+    const roadH2 = h2s.find(h => h.textContent.trim().startsWith('上市路線圖'));
+    const road = root.querySelector('#mroad');
+    if (road && roadH2) {
+      const tbl = sectionEls(roadH2).find(el => el.tagName === 'TABLE');
+      if (tbl) {
+        tbl.hidden = true;
+        const back = document.createElement('p');
+        back.className = 'mboard__back';
+        back.innerHTML = '<button type="button" class="wikilink">十步的內容在頁頂的路線圖</button>。';
+        back.querySelector('button').addEventListener('click', () => road.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+        tbl.after(back);
+      }
+    }
     // 正文的事件表已由頁頂時間軸取代：收起表格，留說明句與細節段
     const evH2 = h2s.find(h => h.textContent.trim().startsWith('接下來要盯的事件'));
     if (board && evH2) {

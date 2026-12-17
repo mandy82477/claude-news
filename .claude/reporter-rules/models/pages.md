@@ -148,7 +148,7 @@ E 條管的是**能力**骨架跟著陣容換代，本條管**成本**。兩者�
 
 ### fable-5 的 `## 熱度與試用價值`：同步 feature-radar 全覽表現行世代那一列，不一致即覆寫
 
-radar 全覽表同時有 Fable 5 與 Fable 5.1 兩列時，本表對照的一律是**現行世代**那一列（2026-09-07 起為 Fable 5.1），不一致時以 radar 為準**覆寫**本表並更新判定日；舊世代那一列的熱度不同步過來。
+radar 全覽表同時有多個 Fable 世代的列時，本表對照的一律是**現行世代**那一列（哪一代現行以 `wiki/entities/fable-5.md` 的 callout 為準），不一致時以 radar 為準**覆寫**本表並更新判定日；舊世代那一列的熱度不同步過來。
 
 ### fable-5 的 `## 爭議`（上限 12 條）
 
@@ -166,7 +166,7 @@ radar 全覽表同時有 Fable 5 與 Fable 5.1 兩列時，本表對照的一律
 
 ### opus-5 的 `## 你現在拿到的是什麼`
 
-照上方「模型頁兩代對照表」，對照軸為 Opus 4.8（Legacy）vs Opus 5（現行），七列見該節。
+照上方「模型頁兩代對照表」，對照軸為 Opus 4.8 vs Opus 5（兩代在官方是現行還是 Legacy，照官方模型頁當下的標示寫），七列見該節。
 
 ### opus-5 的 `## 這些數字是誰量的`（覆寫式，官方基準表上限 6 列）
 
@@ -174,7 +174,7 @@ radar 全覽表同時有 Fable 5 與 Fable 5.1 兩列時，本表對照的一律
 
 ### opus-5 的 `## 熱度與試用價值`：同步 feature-radar 全覽表 Opus 5 那一列，不一致即覆寫
 
-照本檔「熱度降溫」對應規則與 `.claude/reporter-rules/features/pages.md` 的同步規則，對照 [[feature-radar]] 全覽表 Opus 5 那一列；不一致以 radar 為準覆寫本表並更新判定日。
+照 `.claude/reporter-rules/features/pages.md`「熱度降溫」與同步規則，對照 [[feature-radar]] 全覽表 Opus 5 那一列；不一致以 radar 為準覆寫本表並更新判定日。
 
 > h3 標題必須自己帶「覆寫」與 slug：`table_census.py` 的 `_mechanism()` 只認**命中行本身或其所屬最近標題**，把機制詞留在內文而標題只寫節名，該表會判「無機制」。
 

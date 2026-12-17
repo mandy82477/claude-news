@@ -17,7 +17,7 @@
 | `wiki/entities/claude-code-releases.md` | Claude Code 與 SDK 版本更新、新指令／旗標、Breaking change；歷史記錄每日一列 |
 | `wiki/entities/claude-code-features.md` | 官方文件的功能用法異動（桌面版文件、hooks、subagent） |
 | `wiki/entities/bugcrawl.md` | BugCrawl 漏洞偵測工具動態 |
-| `wiki/topics/anthropic-agent-stack.md` | 官方 agent 積木總覽（母頁）：八張積木卡（為什麼出／多給了什麼／還做不到什麼）、「怎麼疊」、決策樹與兩份附錄。agent 架構相關功能經「多標三件事」寫入本頁（見 `.claude/reporter-rules/features/pages.md`）；官方查證欄位由主編維護 |
+| `wiki/topics/anthropic-agent-stack.md` | 官方 agent 積木總覽（母頁）：九張積木卡（為什麼出／多給了什麼／還做不到什麼）、「怎麼疊」、決策樹與兩份附錄。agent 架構相關功能經「多標三件事」寫入本頁（見 `.claude/reporter-rules/features/pages.md`）；官方查證欄位由主編維護 |
 | `wiki/entities/managed-agents.md` | Managed Agents 框架更新（[[topics/anthropic-agent-stack]] 的子頁，收代管平台產品事實：現況、計費、零件成熟度、歷史） |
 | `wiki/entities/claude-design.md` | Claude Design 工具更新 |
 | `wiki/entities/claude-ship.md` | Claude Ship（Code Review、PR Steward、Claude Approvals）的官方文件、定價與 Beta／GA 狀態變動 |

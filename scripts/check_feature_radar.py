@@ -8,7 +8,7 @@
 互通與 Auto 模式預設化，當月最重要的兩條，且雙雙已進「現在值得跟的三件」與「⏰ 倒數中」，唯獨
 索引查無。
 
-規則已寫進 `.claude/reporter-rules/features/daily.md`，但當初失敗的正是「靠記者記得補」這一層，
+規則已寫進 `.claude/reporter-rules/features/pages.md`，但當初失敗的正是「靠記者記得補」這一層，
 所以再補一道機械檢查。
 
 **只對帳當月**：舊月份的詳細條目會被封存或裁撤（見 `feature-radar-archive-*.md`），
@@ -154,9 +154,9 @@ def main(argv: list[str]) -> int:
         stream.write(f"  - 詳細條目：{title}\n")
     stream.write(
         "  修法：詳細條目與全覽表列必須一一對應。缺列 → 依 "
-        ".claude/reporter-rules/features/daily.md\n"
-        "        「新條目必須同時補全覽表一列」補上（五欄，依發布日期插入，熱度／試用價值\n"
-        "        須與詳細條目標頭逐字一致）；表列多於詳細條目 → 確認是否誤把舊月份條目\n"
+        ".claude/reporter-rules/features/pages.md\n"
+        "        「新條目必須同時補全覽表一列」補上（五欄，依發布日期插入；熱度／試用價值\n"
+        "        只寫在全覽表，不寫進詳細條目標頭）；表列多於詳細條目 → 確認是否誤把舊月份條目\n"
         "        寫進當月區塊\n"
     )
     stream.flush()

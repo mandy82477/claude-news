@@ -52,7 +52,7 @@ description: 系統架構變動時，快速同步更新架構文件（Design Dia
 ```
 python scripts/check_arch_docs.py
 ```
-涵蓋來源清單一致、日期三處同步、charset meta、CSS token 存在性四類，不管走哪條驗證路徑都必須通過。
+涵蓋來源清單一致、日期三處同步、charset meta、CSS token 存在性、cron 字面值等檢查（類數以腳本輸出為準），不管走哪條驗證路徑都必須通過。
 
 接著照 `.claude/skills/arch-doc-sync/references/contract.md`「驗證檢查表」走 A（preview 可用，首選）或 B（靜態 fallback）。
 
@@ -69,7 +69,6 @@ python scripts/check_arch_docs.py
 3. **獨立驗證**：改完一定親自查渲染後的實際值，不靠肉眼、不靠「已完成」回報。
 4. **派工要重驗最終狀態**：把機械式 HTML 編輯派給 agent 時，主 session 必須在最後重新驗證 disk 上的最終檔。
 5. **先事實來源、後 HTML**：永遠先改 `Design Diagram.md`，HTML 跟著它。
-6. **原 React 備份唯讀**：`docs/architecture-evolution-react.bak.html` 不當範本、不修改。
 
 ---
 

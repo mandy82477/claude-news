@@ -9,7 +9,7 @@ disable-model-invocation: true
 
 ## 怎麼用
 
-`/news-pipeline` 跑今天，`/news-pipeline 2026-09-01` 補跑指定日。**要準備什麼：** 無，設定值由派工 prompt 自帶。**會被問什麼：** 不問；主編當輪判定並處理，完成摘要末尾的「📋 需使用者端設定」區只列只有你能做的設定（雲端網路、權限、憑證、付費），無則寫「無」。**拿到什麼：** 當日日報、更新過的 wiki、讀者版日報、重建並推送的網站，加一份完成摘要。**成本：** 兩個背景 agent（Phase A、Phase C）＋本 session 前景跑六記者 ingest。
+`/news-pipeline` 跑今天，`/news-pipeline 2026-09-01` 補跑指定日。**要準備什麼：** 無，設定值由派工 prompt 自帶。**會被問什麼：** 不問；主編當輪判定並處理，完成摘要末尾的「📋 需使用者端設定」區只列只有你能做的設定（權限、憑證、付費；雲端網路白名單已裁定不改，不列），無則寫「無」。**拿到什麼：** 當日日報、更新過的 wiki、讀者版日報、重建並推送的網站，加一份完成摘要。**成本：** 一個背景 agent（Phase A）＋本 session 前景跑六記者 ingest 與 Phase C 收尾。
 
 TARGET_DATE 取 UTC 日期（`date -u +%F`）或 `$ARGUMENTS`。**判準：** 雲端 routine 用的就是 UTC，本機時區的「今天」會與雲端對不上（`docs/cloud-runbooks/daily.md`）。
 
