@@ -21,6 +21,7 @@ from news_aggregator.git_push import GitError, commit_and_push
 from news_aggregator.sources.anthropic_blog import AnthropicBlog
 from news_aggregator.sources.anthropic_status import AnthropicStatus
 from news_aggregator.sources.api_docs import ApiDocs
+from news_aggregator.sources.claude_changelog import ClaudeChangelog
 from news_aggregator.sources.official_docs_watch import OfficialDocsWatch
 from news_aggregator.sources.build_flags_watch import BuildFlagsWatch
 from news_aggregator.sources.official_skills_repos import OfficialSkillsRepos
@@ -380,6 +381,7 @@ def main() -> None:
         ("Google News", GoogleNews()),
         ("dev.to", DevTo()),
         ("Claude API Release Notes", ApiDocs()),
+        ("Claude Changelog", ClaudeChangelog()),
         ("Blogroll", Blogroll()),
         ("Official Docs", OfficialDocsWatch()),
         ("Official Skills", OfficialSkillsRepos()),

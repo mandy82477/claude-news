@@ -10651,3 +10651,12 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **為什麼沒自動收到**：說明頁 12-16 抓取時不在文件索引（241 頁）內；指令總表在索引內但索引模式只比對頁面增減；CHANGELOG 2.1.347～2.1.351 都沒提。
 - **改動**：`official_watch.json` 新增「Claude Code 指令總表」（內容比對模式）；第一次抓只記基線，之後表格多一列或改一列才會出現在日報。
 - **未處理**：新說明頁若沒進文件索引，仍然偵測不到；本環境連不到 code.claude.com，新監看頁未實跑。
+
+## [2026-12-17] Query | 補齊 `/buddy` 漏報的三個洞：新增「Claude 更新公告」來源
+
+- **實測更正**：本環境連得到 code.claude.com 與 claude.com，前一則「連不到、未實跑」不成立；`/buddy` 使用條件已直接對 `buddy.md` 與 `commands.md` 原文核對，與 `feature-radar` 寫的一致。
+- **查到的事實**：`/en/buddy` 不在 `llms.txt`（241 頁）也不在 `sitemap.xml`；唯一指向它的是 claude.com/changelog 那則公告的 Related links 與指令總表的 `/buddy` 列。
+- **新來源**：`sources/claude_changelog.py` 讀 claude.com/changelog 的 RSS，一則公告一筆，並順著 Related links 讀官方說明頁、把條列寫進摘要；實測 `/buddy` 那則帶出「v2.1.347 or later」與全螢幕模式。來源數 14→15。
+- **補抓**：此來源回看 10 天、已出過的靠 emitted cache 擋。上線後第一班會一次出現 12-10～12-16 共 43 則公告，其中多數站上已有；關鍵字粗比至少 10 則站上沒有（手機限制、對話移進專案、SharePoint／OneNote、VS Code 讀終端機等）。
+- **指令總表監看**：實測以「去掉 `/buddy` 列」當前版重播，會報新增 1 段；原本每段只留 120 字，剛好切在版本條件之前，已改為變動 5 段以內時每段留 500 字，被切的以「…」標明。
+- **仍然偵測不到的**：沒有公告、不在索引、也沒被指令總表連到的新說明頁。
