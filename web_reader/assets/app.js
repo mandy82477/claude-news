@@ -2512,6 +2512,9 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     // ── 投資訊號母頁：事件時間軸放最上面（讀者要先看到「接下來盯什麼」）────
     const hasMarketBoard = id === 'market-signals' && Array.isArray(item.marketEvents) && item.marketEvents.length > 0;
     if (hasMarketBoard) trackerHtml = renderMarketBoard(item.marketEvents);
+    // ── 功能雷達：頁頂先給「最新功能怎麼用」，全覽表改成可篩選清單 ──────────
+    const hasRadarBoard = id === 'feature-radar' && Array.isArray(item.radarFeatures) && item.radarFeatures.length > 0;
+    if (hasRadarBoard) trackerHtml = renderRadarBoard(item.radarFeatures);
 
     // ── 子故事階層：麵包屑（往上）＋子頁連結（往下）——子頁不在列表，只從這裡到 ──
     const kbAll = buildKbList();
@@ -2572,6 +2575,7 @@ ${isPerson ? '' : olderHtml}`;
     enhanceCallout($('#detail-content'));
     if (id === 'community-tech-tools') injectToolsInsights($('#detail-content'));
     if (id === 'market-signals') enhanceMarketPage($('#detail-content'), hasMarketBoard ? item.marketEvents : []);
+    if (hasRadarBoard) enhanceRadarPage($('#detail-content'), item.radarFeatures);
     familyBarScroll();
     buildToc(id);
     currentDetail = 'page:' + id;
@@ -2968,6 +2972,183 @@ ${ticker && byTicker[ticker] ? `<div class="mcard__evs"><span class="mcard__k">�
         if (!clipped) c.querySelector('.mcard__more').hidden = true;
       });
     });
+  }
+
+  // ── 功能雷達：最新功能怎麼用＋可篩選的全部功能 ─────────────────────────────
+  // 資料：build_web.py parse_radar_features()（全覽表每列＋同月詳細條目配對）。
+  const RADAR_VERDICT = {
+    yes:   { label: '推薦',   cls: 'up',   icon: '<path d="M3 8.5l3.2 3.2L13 5"/>' },
+    maybe: { label: '有條件', cls: 'mix',  icon: '<path d="M9 2L4 9h4l-1 5 5-7H8l1-5z"/>' },
+    wait:  { label: '觀望',   cls: 'tbd',  icon: '<circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.2l2 1.3"/>' },
+    no:    { label: '不推薦', cls: 'down', icon: '<path d="M4 4l8 8M12 4l-8 8"/>' },
+  };
+  const RADAR_PRODUCT = { code: 'Claude Code', app: 'Claude 應用', api: 'API／SDK' };
+  const RADAR_NEW_DAYS = 14, RADAR_NEW_MAX = 8, RADAR_PAGE = 15;
+
+  function radarVerdictTag(v) {
+    const d = RADAR_VERDICT[v] || RADAR_VERDICT.wait;
+    return `<span class="mcard__dir mcard__dir--${d.cls}"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d.icon}</svg>${d.label}</span>`;
+  }
+  function radarHeat(n) {
+    const k = Math.max(0, Math.min(5, n || 0));
+    return `<span class="rheat" role="img" aria-label="熱度 ${k}／5" title="熱度 ${k}／5">${'<i class="on"></i>'.repeat(k)}${'<i></i>'.repeat(5 - k)}</span>`;
+  }
+  // 「快速上手」欄：第一個程式碼區塊是指令，其餘文字是補充
+  function radarHow(f) {
+    if (!f.how) return '';
+    return `<div class="rfeat__how"><div class="rfeat__k">怎麼用</div>${renderMarkdownBody(f.how)}</div>`;
+  }
+  function radarDetail(f, withGist) {
+    const row = (k, md) => md ? `<div class="rfeat__row"><div class="rfeat__k">${k}</div><div class="rfeat__v">${renderMarkdownBody(md)}</div></div>` : '';
+    const body = [
+      row('是什麼', f.what || (withGist ? f.gist : '')),
+      radarHow(f),
+      row('使用條件', f.req),
+      row('適合誰', f.fit),
+      row('要小心', f.warn),
+    ].join('');
+    const notes = f.notes ? `<details class="rfeat__notes"><summary>注意事項</summary><div class="rfeat__v">${renderMarkdownBody(f.notes)}</div></details>` : '';
+    const more = f.anchor ? `<button type="button" class="rfeat__more" data-ranchor="${esc(f.anchor)}">看完整說明</button>` : '';
+    if (!body && !notes) return `<p class="rfeat__none">這一項只有一行摘要，沒有詳細說明（較早的條目在封存頁）。</p>`;
+    return body + notes + more;
+  }
+  function radarMeta(f) {
+    return `<span class="rfeat__date">${esc(f.date)}</span><span class="rfeat__prod">${esc(RADAR_PRODUCT[f.product] || '')}</span>${f.status ? `<span class="rfeat__status">${esc(f.status)}</span>` : ''}`;
+  }
+
+  function renderRadarBoard(features) {
+    const latest = features[0].date;
+    const [y, m, d] = latest.split('-').map(Number);
+    const cut = new Date(y, m - 1, d - RADAR_NEW_DAYS);
+    const cutStr = `${cut.getFullYear()}-${String(cut.getMonth() + 1).padStart(2, '0')}-${String(cut.getDate()).padStart(2, '0')}`;
+    // 最新功能：近兩週、有詳細說明的；同一天裡熱度高的排前面
+    const fresh = features.map((f, i) => ({ f, i })).filter(x => x.f.date >= cutStr && x.f.anchor)
+      .sort((a, b) => (a.f.date < b.f.date ? 1 : a.f.date > b.f.date ? -1 : b.f.heat - a.f.heat)).slice(0, RADAR_NEW_MAX);
+    const cards = fresh.map(({ f, i }) => `<article class="rcard" data-ridx="${i}">
+<div class="rfeat__meta">${radarMeta(f)}</div>
+<header class="rcard__head"><h3 class="rcard__name">${inlineMd(f.name)}</h3>${radarVerdictTag(f.verdict)}${radarHeat(f.heat)}</header>
+${radarDetail(f, true)}
+</article>`).join('');
+    const counts = {};
+    features.forEach(f => { counts[f.verdict] = (counts[f.verdict] || 0) + 1; });
+    const vchips = ['yes', 'maybe', 'wait', 'no'].filter(v => counts[v]).map(v =>
+      `<button type="button" class="domain-chip" data-rv="${v}">${RADAR_VERDICT[v].label} ${counts[v]}</button>`).join('');
+    const pchips = ['code', 'app', 'api'].map(p =>
+      `<button type="button" class="rboard__pchip" data-rp="${p}" aria-pressed="false">${RADAR_PRODUCT[p]}</button>`).join('');
+    return `<section class="rboard" id="rboard" aria-label="功能雷達">
+<div class="wkids__h">最新功能怎麼用<small>近 ${RADAR_NEW_DAYS} 天，${fresh.length} 個</small></div>
+<div class="rcards">${cards || '<p class="rfeat__none">近兩週沒有新功能。</p>'}</div>
+<div class="wkids__h rboard__allh">全部功能<small>${features.length} 個，點一列看怎麼用</small></div>
+<div class="domain-chips rboard__vchips" role="group" aria-label="依試用價值篩選">
+  <button type="button" class="domain-chip domain-chip--active" data-rv="">全部 ${features.length}</button>${vchips}
+</div>
+<div class="rboard__tools">
+  <div class="rboard__pchips" role="group" aria-label="依產品篩選">${pchips}</div>
+  <input type="search" class="rboard__search" id="rboard-q" placeholder="找功能名稱或關鍵字" aria-label="搜尋功能">
+</div>
+<ul class="rlist" id="rboard-list"></ul>
+<div class="rboard__foot"><span id="rboard-count"></span><button type="button" class="rboard__morebtn" id="rboard-more">再看 ${RADAR_PAGE} 個</button></div>
+</section>`;
+  }
+
+  // 單行文字的 markdown（行內碼、粗體）：功能名稱常帶 `/指令`
+  function inlineMd(s) {
+    return esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
+  }
+
+  function enhanceRadarPage(root, features) {
+    const board = root && root.querySelector('#rboard');
+    if (!board) return;
+    const body = root.querySelector('.detail__body');
+    const list = board.querySelector('#rboard-list');
+    const state = { v: '', p: '', q: '', shown: RADAR_PAGE, open: -1 };
+
+    function matches(f) {
+      if (state.v && f.verdict !== state.v) return false;
+      if (state.p && f.product !== state.p) return false;
+      if (state.q) {
+        const hay = (f.name + ' ' + (f.gist || '') + ' ' + (f.what || '') + ' ' + (f.status || '')).toLowerCase();
+        if (!state.q.split(/\s+/).every(w => hay.includes(w))) return false;
+      }
+      return true;
+    }
+    function draw() {
+      const hits = features.map((f, i) => ({ f, i })).filter(x => matches(x.f));
+      const page = hits.slice(0, state.shown);
+      list.innerHTML = page.map(({ f, i }) => {
+        const open = i === state.open;
+        return `<li class="rrow${open ? ' rrow--open' : ''}">
+<button type="button" class="rrow__btn" data-ridx="${i}" aria-expanded="${open}">
+  <span class="rrow__date">${esc(f.date.slice(5))}</span>
+  <span class="rrow__main"><span class="rrow__name">${inlineMd(f.name)}</span>${f.gist ? `<span class="rrow__gist">${inlineMd(f.gist)}</span>` : ''}</span>
+  ${radarVerdictTag(f.verdict)}
+</button>
+${open ? `<div class="rrow__panel"><div class="rfeat__meta">${radarMeta(f)}${radarHeat(f.heat)}</div>${radarDetail(f, false)}</div>` : ''}
+</li>`;
+      }).join('') || '<li class="rfeat__none">沒有符合的功能，換個條件試試。</li>';
+      board.querySelector('#rboard-count').textContent = hits.length ? `顯示 ${page.length}／${hits.length} 個` : '';
+      board.querySelector('#rboard-more').hidden = hits.length <= state.shown;
+    }
+    function gotoEntry(anchor) {
+      if (!body) return;
+      const norm = s => s.replace(/\s+/g, '');
+      const h = [...body.querySelectorAll('h3')].find(x => norm(x.textContent) === norm(anchor.replace(/`/g, '')));
+      if (h) { h.style.scrollMarginTop = '110px'; h.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }
+    board.addEventListener('click', e => {
+      const anchor = e.target.closest('[data-ranchor]');
+      if (anchor) { gotoEntry(anchor.dataset.ranchor); return; }
+      const vchip = e.target.closest('[data-rv]');
+      if (vchip) {
+        state.v = vchip.dataset.rv; state.shown = RADAR_PAGE; state.open = -1;
+        board.querySelectorAll('[data-rv]').forEach(c => c.classList.toggle('domain-chip--active', c === vchip));
+        draw(); return;
+      }
+      const pchip = e.target.closest('[data-rp]');
+      if (pchip) {
+        state.p = state.p === pchip.dataset.rp ? '' : pchip.dataset.rp; state.shown = RADAR_PAGE; state.open = -1;
+        board.querySelectorAll('[data-rp]').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.rp === state.p)));
+        draw(); return;
+      }
+      const rowBtn = e.target.closest('.rrow__btn');
+      if (rowBtn) { const i = Number(rowBtn.dataset.ridx); state.open = state.open === i ? -1 : i; draw(); return; }
+      if (e.target.closest('#rboard-more')) { state.shown += RADAR_PAGE; draw(); }
+    });
+    board.querySelector('#rboard-q').addEventListener('input', e => {
+      state.q = e.target.value.trim().toLowerCase(); state.shown = RADAR_PAGE; state.open = -1; draw();
+    });
+    draw();
+    if (!body) return;
+
+    // 頁首一疊「本日熱度更新」：留最新一則，其餘收進「更早的更新」
+    const quotes = [];
+    for (let el = body.firstElementChild; el && el.tagName !== 'H2'; el = el.nextElementSibling) {
+      if (el.tagName === 'BLOCKQUOTE') quotes.push(el);
+    }
+    if (quotes.length > 1) {
+      const box = document.createElement('details');
+      box.className = 'rboard__older';
+      box.innerHTML = `<summary>更早的更新（${quotes.length - 1} 則）</summary>`;
+      quotes[0].after(box);
+      quotes.slice(1).forEach(q => box.appendChild(q));
+    }
+    // 全覽表（上百列）已由上面的清單取代：預設收起，要看原表再展開
+    const tblH2 = [...body.querySelectorAll('h2')].find(h => h.textContent.includes('功能全覽表'));
+    if (tblH2) {
+      let tbl = tblH2.nextElementSibling;
+      while (tbl && tbl.tagName !== 'TABLE' && tbl.tagName !== 'H2') tbl = tbl.nextElementSibling;
+      if (tbl && tbl.tagName === 'TABLE') {
+        const box = document.createElement('details');
+        box.className = 'rboard__older';
+        box.innerHTML = `<summary>展開原始表格（${features.length} 列）</summary>`;
+        const note = document.createElement('p');
+        note.className = 'mboard__back';
+        note.innerHTML = '這張表已改成<button type="button" class="wikilink">頁頂可篩選的功能清單</button>。';
+        note.querySelector('button').addEventListener('click', () => board.querySelector('.rboard__allh').scrollIntoView({ behavior: 'smooth', block: 'start' }));
+        tbl.before(note, box);
+        box.appendChild(tbl);
+      }
+    }
   }
 
   function wrowHtml(id, name, gist, date, why, hidden, fresh) {
