@@ -29,7 +29,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-18
 **最後新聞更新：** 2026-12-17
 
 > **記憶、規格驅動開發、創意工具三子頁各添一則；母頁未歸類添語音操作電腦 harness**（2026-12-17）
@@ -42,11 +42,38 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-社群拿 Claude Code 玩出哪些做法、哪些已經站住腳、哪些還在試。二十一類做法依讀者會問的問題分成八個子頁，每頁有自己的目前結論與逐則證據，入口在下方「每一類做法住哪一頁」；本頁只留總覽：模式概覽表標每一類的成熟度與最後動態，「現在收斂到哪」寫跨類的結論。
-
 已經定案的四類是 Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化，定案的是四句話：隔離用 worktree、規則用 Hooks 強制、流程封裝成 skill、CLAUDE.md 寫規則不寫建議。還在試的十七類全數在 2026-10-01 起有新動靜（Agent 預算控制於 2026-10-23、可靠性測試於 2026-11-03、確定性 Agent 框架於 2026-11-07、跨 Repo 依賴可視化於 2026-11-06、安全架構於 2026-11-17 回到概覽表）。官方唯一一則一手依據是 Anthropic 2026-07-26 移除逾 80% Claude Code 系統提示詞那則，住 [[topics/community-tech-patterns-archive#2026-07]]。
 
 已經收斂成方向的做法怎麼一步步走到今天、你現有設計可以回頭檢查什麼，見 [[topics/community-pattern-trends]]（那頁是策展過的結論，本頁與子頁是原始證據）。工具該裝哪個見 [[topics/community-tech-tools]]，**社群在吵哪些觀念、哪些吵出共識**見 [[topics/community-tech-discussions]]「現在吵到哪」，大型 codebase 的四條主線見 [[topics/community-large-codebase-workflow]]。
+
+這頁是總覽：二十一類做法依讀者會問的問題分成八個子頁，每頁有自己的目前結論與逐則證據。下方依序是跨類的結論「現在收斂到哪」、子頁入口「每一類做法住哪一頁」，以及標出每一類成熟度與最後動態的模式概覽表。
+
+---
+
+## 現在收斂到哪、哪些還在試
+
+- **已經定案的四類**（Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化）：隔離用 worktree、規則用 Hooks 強制而非建議、流程封裝成 skill，近三個月沒出現反對意見。
+  **接下來看什麼：** 各子頁之後的新做法是否還在複述這幾句，複述停了就是真的定案。
+- **多 agent**：隔離已定案，隔離之後誰先合併、誰驗收還沒有官方答案，社群自己補。見 [[topics/community-multi-agent]]「目前結論」。
+- **記憶、CLAUDE.md 與 context**：方向收斂成兩層（官方 auto memory＋把決策寫回 repo），工具與格式還沒收斂。見 [[topics/community-memory]]「目前結論」。
+- **成本控制仍是多 agent 最大的未解項**：四個平行子代理耗掉約 200 萬 token（[[topics/community-multi-agent#2026-08]]），但把純 I/O 工作路由給便宜模型可降 90% token（[[topics/community-cost#2026-09]]）。
+  - 同一個問題兩個相反答案，還沒收斂。官方數量級參照見 ⟨Q-06⟩：多 agent 系統約耗一般對話 15 倍 token。
+- **Skills**：觸發寫法是最大的地雷，慣例與地雷整理在 [[topics/community-skills]]「慣例與地雷」。
+- **規則、把關與安全**：強制勝過建議；「檢查型」與「強制型」把關的分界與各自破口見 [[topics/community-guardrails]]「目前結論」；agent 因一句模糊指令誤刪整個資料夾這類事故本身，與備份、確認閘門的建議見 [[topics/ai-agent-safety]]。
+- **外部整合**：十月新做法最多的一群，但還沒有人篩過「哪個值得裝」；該裝哪個看 [[topics/community-tech-tools]]，逐則證據見 [[topics/community-integrations]]；接進影片、3D、遊戲引擎等創作工具的見 [[topics/community-creative-tools]]。
+- **手機、介面與可視化**：先試官方的遠端控制；社群走 bot、MCP、web-app 三條路，沒有逐項比較。見 [[topics/community-interfaces]]「目前結論」。
+- **還在試的十七類全數在 2026-10-01 起有新動靜**：最後動態最舊的是 Agent 預算控制（2026-10-23）；Agent Loop 終止條件逾 60 天已移出概覽表，確定性 Agent 框架、跨 Repo 依賴可視化、安全架構回到有新動靜的名單，架構邊界合約暫時讓位到表外。
+
+**懸置細節**
+- ⟨Q-06⟩ **「多 agent 約耗 15 倍 token」官方原文**：已查證（[Anthropic 官方部落格](https://www.anthropic.com/engineering/built-multi-agent-research-system)，2025-06-13 發布，查證日 2026-09-20）。
+  - 原文：「agents typically use about 4× more tokens than chat interactions, and multi-agent systems use about 15× more tokens than chats」。
+  - [[topics/community-tech-patterns-archive]] 先前的轉述屬實。
+
+> 概念辯論與設計哲學見 [[topics/community-tech-discussions]]
+
+### 缺口追蹤：文獻主張 × Claude Code 現況
+
+文獻主張的多 agent 機制，Claude Code 補了哪幾項、哪幾項還沒補，逐列見 [[topics/community-multi-agent#缺口追蹤：文獻主張 × Claude Code 現況]]。
 
 ---
 
@@ -112,33 +139,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 未列入概覽表：表滿載，2026-11-22。架構邊界合約讓位給安全架構（主編採納 11-21 lint 5k 第一組；⏳→⚡ 成熟度較高、最後動態 11-17 較新，依留表優先序）。 %%
 
 %% 未列入概覽表：表滿載，2026-11-14。Agent 記憶保護與安全架構讓位給重新出現代表技巧的跨 Repo 依賴可視化、架構邊界合約（同為 ⏳，最後動態較新），依 pages.md 第 1 條留表優先序。確定性 Agent 框架補位 1 列。 %%
-
----
-
-## 現在收斂到哪、哪些還在試
-
-- **已經定案的四類**（Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化）：隔離用 worktree、規則用 Hooks 強制而非建議、流程封裝成 skill，近三個月沒出現反對意見。
-  **接下來看什麼：** 各子頁之後的新做法是否還在複述這幾句，複述停了就是真的定案。
-- **多 agent**：隔離已定案，隔離之後誰先合併、誰驗收還沒有官方答案，社群自己補。見 [[topics/community-multi-agent]]「目前結論」。
-- **記憶、CLAUDE.md 與 context**：方向收斂成兩層（官方 auto memory＋把決策寫回 repo），工具與格式還沒收斂。見 [[topics/community-memory]]「目前結論」。
-- **成本控制仍是多 agent 最大的未解項**：四個平行子代理耗掉約 200 萬 token（[[topics/community-multi-agent#2026-08]]），但把純 I/O 工作路由給便宜模型可降 90% token（[[topics/community-cost#2026-09]]）。
-  - 同一個問題兩個相反答案，還沒收斂。官方數量級參照見 ⟨Q-06⟩：多 agent 系統約耗一般對話 15 倍 token。
-- **Skills**：觸發寫法是最大的地雷，慣例與地雷整理在 [[topics/community-skills]]「慣例與地雷」。
-- **規則、把關與安全**：強制勝過建議；「檢查型」與「強制型」把關的分界與各自破口見 [[topics/community-guardrails]]「目前結論」；agent 因一句模糊指令誤刪整個資料夾這類事故本身，與備份、確認閘門的建議見 [[topics/ai-agent-safety]]。
-- **外部整合**：十月新做法最多的一群，但還沒有人篩過「哪個值得裝」；該裝哪個看 [[topics/community-tech-tools]]，逐則證據見 [[topics/community-integrations]]；接進影片、3D、遊戲引擎等創作工具的見 [[topics/community-creative-tools]]。
-- **手機、介面與可視化**：先試官方的遠端控制；社群走 bot、MCP、web-app 三條路，沒有逐項比較。見 [[topics/community-interfaces]]「目前結論」。
-- **還在試的十七類全數在 2026-10-01 起有新動靜**：最後動態最舊的是 Agent 預算控制（2026-10-23）；Agent Loop 終止條件逾 60 天已移出概覽表，確定性 Agent 框架、跨 Repo 依賴可視化、安全架構回到有新動靜的名單，架構邊界合約暫時讓位到表外。
-
-**懸置細節**
-- ⟨Q-06⟩ **「多 agent 約耗 15 倍 token」官方原文**：已查證（[Anthropic 官方部落格](https://www.anthropic.com/engineering/built-multi-agent-research-system)，2025-06-13 發布，查證日 2026-09-20）。
-  - 原文：「agents typically use about 4× more tokens than chat interactions, and multi-agent systems use about 15× more tokens than chats」。
-  - [[topics/community-tech-patterns-archive]] 先前的轉述屬實。
-
-> 概念辯論與設計哲學見 [[topics/community-tech-discussions]]
-
-### 缺口追蹤：文獻主張 × Claude Code 現況
-
-文獻主張的多 agent 機制，Claude Code 補了哪幾項、哪幾項還沒補，逐列見 [[topics/community-multi-agent#缺口追蹤：文獻主張 × Claude Code 現況]]。
 
 ---
 

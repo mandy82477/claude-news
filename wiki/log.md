@@ -10697,3 +10697,9 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **起因**：`.claude/reporter-rules/market/weekly.md`「教材頁週更」第 3 步要求公開版 S-1 出現時改寫這一段；S-1 於 2026-10-26 提交，這段一直停在通用寫法，「對照最新一則」也還停在 10-21。
 - **改了什麼**：`topics/market-lessons` 的五個地方改成五句，各帶 Anthropic 的實際數字（前九個月營收、帳列與現金虧損的拆分、資產對負債與採購承諾、客戶集中度、投票權與風險章節）；「對照最新一則」改成「Anthropic 現在走到哪」（六格走完五格），並指向母頁的上市路線圖。
 - **來源層級**：數字全部取自 `topics/anthropic-ipo`「S-1 揭露了什麼」，該節原文逐項核對尚未完成，教材頁已照實標「媒體引 S-1」；估值倍數一句標為本頁推算。
+
+## [2026-12-18] Query | 盤點像索引頁的母頁並修正，加機械檢查
+
+- **盤點**：35 個母頁中 28 個只掛封存子頁；7 個有兩個以上活子頁，逐節量指路文字佔比。
+- **改了五頁**：`entities/claude-code` 把結論表移到路由表之前、表下補核對日（8 列對照 known-issues 皆仍未修復）、刪掉已無入邊的 hooks 指路殼；`topics/community-tech-patterns` 摘要改成結論先行，「現在收斂到哪」移到路由表之前；`topics/recursive-self-improvement` 摘要補「現在走到哪」（事實取自同頁目前結論與子頁路由表），原 2026-06 內容標為起點；`topics/ai-agent-safety` 摘要補官方定性的日期與表的複查日；`topics/anthropic-government-policy` 刪掉把摘要切成兩半的殘片節名。五頁都沒有新增事實，「最後新聞更新」不動。
+- **防再犯**：`scripts/check_hierarchy.py` 新增三條檢查並掛在測試套件，規則寫進 `.claude/reporter-rules/page-lifecycle.md` 母頁契約。
