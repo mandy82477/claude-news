@@ -2048,3 +2048,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Thu 2026/12/17 22:07:54.00] Step 0b 冪等閘：news/2026-12-17.md 已存在（12:07 UTC 班次已完成全流程 digest+wiki+web，單一 push 已完成），非 backfill 模式，中止不重跑
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-17T22:07:54Z] TARGET_DATE=2026-12-17 reason=digest_already_exists: news/2026-12-17.md 已由本日較早班次（12:07 UTC）完成全流程（digest+wiki+web，單一 push 已完成），本班（22:07 UTC）為本日第三班（排程 12/17/22 UTC），Step 0b 冪等閘中止，不重跑
 [cloud watchdog-push STARTED 2026-12-18 01:31:27]
+[cloud daily-news-pipeline-cloud STARTED 2026-12-18T12:07:29Z]
