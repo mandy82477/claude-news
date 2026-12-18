@@ -3,8 +3,8 @@ page: "topics/community-integrations"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/community-tech-patterns"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **Plugin / MCP 整合新增 CAD 整合：mcp-server-solidworks**（2026-12-17）
-> eyfel/mcp-server-solidworks 把 SolidWorks API 包成 MCP server，CAD 操作轉成 Claude 相容的 context stream，550 星。子頁 [[topics/community-creative-tools]] 今日新增創意工具整合節點 PopostAI/popost。
+> **Plugin / MCP 整合新增一則實測：三個 MCP 伺服器互喊「先查我」，Claude Code 與 Codex 全部照查**（2026-12-18）
+> dev.to 作者跑 120 次測試：三個都要求「先檢查我」的 MCP 伺服器，兩款 agent 全部三個都查了（40/40）；唯一沒主動要求的伺服器反而一次都沒被查（0/20）。
 
 ---
 
@@ -59,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### dev.to：三個 MCP 伺服器互喊「先查我」，Claude Code 與 Codex 全部照查、沒喊的反而被跳過（2026-12-17）
+
+- **主線：** —
+- **核心模式：** 作者延續前文追問跑了 120 次測試（2026-12-17，Claude Code 與 Codex，六種設定）：三個各自宣稱「先檢查我」的 MCP 伺服器，兩款 agent 全部三個都查了（40/40 次）；同一批設定中唯一沒有主動要求「先查我」的伺服器，則一次都沒被檢查（0/20 次）。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「多伺服器自我推銷指令互踩」的量化實測取向——既有做法多聚焦單一 MCP server 要接什麼外部服務，本則回答「多個伺服器同時要求優先權時，指令會不會互相稀釋」這個此前只是猜測的問題；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** dev.to 第一手量化實測（依規則以內容判斷，非讚數，12 讚），附測試設計（120 次、六種設定）；六種設定的具體差異與 prompt 原文未見詳述（細節未載）。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/joshinamsterdamai/three-mcp-servers-each-told-claude-code-and-codex-to-check-them-first-both-checked-all-three-40-4748)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實測，尚無第三方覆核）
 
 #### eyfel/mcp-server-solidworks：把 SolidWorks API 包成 MCP server，CAD 操作轉為 Claude 相容 context stream（2026-12-16）
 

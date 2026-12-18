@@ -3,15 +3,15 @@ page: "topics/anthropic-partnerships-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-17"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 39
+inbound_links: 40
 attribution_count: 60
 attribution_last: "2026-12-17"
 top_source: "google-news"
@@ -31,11 +31,12 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-17
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **最新動態**（2026-12-17）
-> - **戰略合作**：Anthropic 與 HHMI Janelia Research Campus、Arm 合作一年後，宣布擴大「Model Hardware Standard」至感測器、機器人等更廣泛實體裝置，仍在研究預覽階段
+> **最新動態**（2026-12-18）
+> - **戰略合作**：Salesforce in Claude 轉為正式發布，新增 Marketing／Revenue Cloud／B2B Commerce skills；Claude Desktop 新增 AWS、Google Cloud 推論供應商選項
+> - **政府採購**：Claude Mythos 5.2 開放美國公部門資安團隊經 AWS GovCloud (US) 申請使用
 
 ---
 
@@ -129,6 +130,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **資本支出的量級（本頁計算，2026-08-29）：** Nscale 單筆 450 億美元（08-28）是多年期合約總額、年期未見，不能拿去跟一年的營收（年化 650 億）直接相比；同月另有 AMD、Nvidia 兩筆算力布局、13 億美元私募信貸（08-19）與 Bastrop County 洽租（08-25）。循環融資質疑見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **其餘合作（新的在上）** — 未列入上表者每筆一行：
+- **Salesforce（Claudeforce GA，新增 Marketing／Revenue Cloud／B2B Commerce skills）**（2026-12-15）：延續 08-26 發布，GA 後新增三類產業 skills，Team／Enterprise 可用（[Claude Changelog](https://claude.com/changelog/salesforce-in-claude-is-generally-available)）
+- **Claude Mythos 5.2（AWS GovCloud (US) 開放）**（2026-12-10）：經驗證的美國公部門資安團隊可申請透過 Amazon Bedrock 於 AWS GovCloud 使用 Mythos 5.2 做資安弱點找修，規模與審核標準未見報導（[Claude Changelog](https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud)）
+- **Claude Desktop（新增 AWS／Google Cloud 推論提供者）**（2026-12-14）：跑在第三方主機（3P）的組織可選 Claude Platform on AWS 或 Google Cloud 上 Anthropic 代管的 Claude Models 作為推論提供者，影響資料落地選項（[Claude Changelog](https://claude.com/changelog/desktop-two-new-inference-providers)）
 - **Arm／HHMI Janelia（MHS 擴大適用）**（2026-12-17）：合作一年後擴大 Model Hardware Standard 到感測器、機器人等設備，Arm 協助連網功能，研究預覽階段，安全面見 [[topics/ai-agent-safety]]（Hacker News；Anthropic Blog）
 - **Pipe17**（2026-12-15）：The Des Moines Register 報導 Pipe17 成為首家「Anthropic 已驗證」訂單管理系統（OMS），使 Claude 能取得完整訂單脈絡，具體整合範圍未見報導（Google News/The Des Moines Register）
 - **Anthropic（南韓、日本經銷商計畫）**（2026-12-15）：Kyodo News／Japan Wire 報導推出 Claude AI 經銷商計畫，夥伴與條款未載；CRN 同日報導同一波方案，稱亞洲首波上線（推論為同一事件）（Google News/Japan Wire by Kyodo News；Google News/CRN）
@@ -137,7 +141,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **PROLIM**（2026-12-14）：The Des Moines Register 報導工程軟體顧問公司 PROLIM 取得 Anthropic Select 夥伴資格，延續 Simform、Tenth Revolution Group 等同系列認證，具體權益未見報導（Google News/The Des Moines Register）
 - **Rivian（Claude＋Starbucks 點餐整合進車載助理）**（2026-12-09）：Electric Vehicles 報導 Rivian 將把 Claude 與 Starbucks 點餐功能帶進自家車載 AI 助理，整合方式與上線時間未見報導（Google News/Electric Vehicles）
 - **Horizon3（NodeZero MCP Server）**（2026-12-09）：marketscreener.com 報導資安公司 Horizon3 的 NodeZero MCP Server 成為 Claude Marketplace「Anthropic 已驗證」官方連結器，驗證標準與功能範圍未見報導（Google News/marketscreener.com）
-- **Intuit（QuickBooks plugin）**（2026-12-08）：Intuit 與 Anthropic 擴大合作，將 QuickBooks 記帳功能以外掛形式整合進 Claude，Investing.com、Unite.AI 同日跟進，開放對象與上線時程未見報導（Google News/TradingView；Google News/Yahoo Finance）
+- **Intuit（QuickBooks plugin）**（2026-12-08）：QuickBooks 記帳功能以外掛形式整合進 Claude，開放對象未見報導（Google News/TradingView）**訊 2026-12-11**：官方稱新 plugin 取代舊版 connector，舊版 2027-01 停用（[Claude Changelog](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)）
 - **Tecan**（2026-12-08）：Bloomberg 報導 Tecan 與 Anthropic 的合作案助其成為 AI 藥物研發題材熱門選股，合作細節未見報導；股價面判讀見 [[topics/market-signals]]
 - **AWS（Claude 地端部署）**（2026-12-01）：AWS 宣布 Anthropic Claude 首次支援地端（on-premises）部署，不再限定雲端；受資料落地或合規要求綁住、過去碰不到 Claude 的企業，這是新打開的選項，具體機型範圍與上線時程未見報導（Google News/Yahoo Tech）
 %% 候選升表：影響資料落地，「哪個合作會改到你用的 Claude」表已滿 6 列，留待主編於 /wiki-lint 5j 評估換列 %%
@@ -323,6 +327,11 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-18
+- **[戰略合作] Claude Changelog：Salesforce in Claude 轉為正式發布，新增 Marketing／Revenue Cloud／B2B Commerce skills**：延續 08-26 Claudeforce 發布，詳見「其餘合作」清單（[Claude Changelog](https://claude.com/changelog/salesforce-in-claude-is-generally-available)）
+- **[戰略合作] Claude Changelog：Claude Desktop 新增 AWS、Google Cloud 兩個推論提供者**：跑在第三方主機的組織多了資料落地選項，詳見「其餘合作」清單（[Claude Changelog](https://claude.com/changelog/desktop-two-new-inference-providers)）
+- **[政府採購] Claude Changelog：Claude Mythos 5.2 開放美國公部門資安團隊經 AWS GovCloud (US) 申請使用**：詳見「其餘合作」清單（[Claude Changelog](https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud)）
 
 #### 2026-12-17
 - **[戰略合作] Hacker News／Anthropic Blog：擴大「Model Hardware Standard」至感測器、機器人等設備，讓 AI agent 安全操作實體裝置**：Arm 協助連網功能，研究預覽階段，詳見「其餘合作」清單（Hacker News；Anthropic Blog）

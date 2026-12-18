@@ -4,16 +4,16 @@ kind: "entity"
 type: "product"
 status: "active（09-17 起與 Claude 聊天介面合併為單一 Claude，介面選擇不再需要；先於 Pro／Max 開放，數週內擴及更多方案）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-22"
-last_news_update: "2026-11-22"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 25
+days_since_news: 0
 parent: null
 children: "['entities/cowork-archive']"
 page_role: "hub"
-days_since_news_subtree: 25
-inbound_links: 16
+days_since_news_subtree: 0
+inbound_links: 17
 attribution_count: 12
 attribution_last: "2026-11-22"
 top_source: "official-docs"
@@ -22,7 +22,7 @@ pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "⚠️ 高引用但停滯"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Cowork
@@ -32,16 +32,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（已併入 Claude app）
 **首次出現：** 2026-05（本庫日報最早提及 2026-05-03；官方正式推出日期未見報導）
-**最後更新：** 2026-11-22
-**最後新聞更新：** 2026-11-22
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 **蒐集邊界：** 官方一手來源（Help Center release notes、Anthropic Blog、Claude API Release Notes、Anthropic Status）＋日報路由到的社群回報（GitHub Issues／HN／Reddit）為主；Windows 平台不穩定事件叢集的完整清單住 [[entities/claude-code-known-issues]]「已知問題」，本頁不重複列出；企業採用與商業合作案例住 [[topics/anthropic-business]]，本頁只留指路，不逐筆收錄。
 
-> **最新動態**（2026-11-20）
-> Cowork 專案（projects）功能經官方說明中心文章證實存在（2026-11-22 查證）：每個專案有獨立檔案、指示、排程任務與記憶。
+> **最新動態**（2026-12-18）
+> 兩項 Enterprise 管理功能進入 beta（12-14～12-17 Claude Changelog）：Model router（Auto 自動選模型與推理強度）、Smart Reports MCP（管理員可在一般對話問 Claude「組織怎麼用 Claude」）。
 
 ---
 
 ## 現況
+
+**12-14～12-17 兩項 Enterprise 管理功能進入 beta（官方 Claude Changelog）：**
+- **Model router**：符合資格的 Claude Enterprise 組織管理員可在 Organization settings > Models 開啟 Auto，由系統替每個新對話挑模型與推理強度，目前僅限整合後的 Claude 體驗介面（[來源](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
+- **Smart Reports MCP**：Claude Enterprise 管理員可在一般對話問 Claude「組織怎麼用 Claude」，並對照 CRM 等既有連接器資料核對；須 Owner 在組織設定開啟、個別使用者再各自開啟才看得到數據，啟用後數據約需幾天才到齊（[來源](https://claude.com/changelog/smart-reports-mcp)，2026-12-17）。
 
 **10-06 官方工程師說明架構轉雲端原因：** Simon Willison 部落格轉引 Anthropic 工程師 Felix Rieseberg：舊版 Cowork 推論雖在雲端，工具呼叫卻在使用者電腦上的 Anthropic VM 執行（考量能力與安全隔離），但犧牲硬碟、電池與效能，闔上筆電即中斷；新版推論與 VM 皆移至雲端，每個 session 各自獨立沙箱。r/ClaudeAI 使用者追問本機殘留 VM 是否會被自動移除以拿回硬碟空間，官方文件尚未表態。
 
@@ -103,6 +107,8 @@ Anthropic 的圖形化協作介面讓使用者指派任務給 Claude 在獨立 V
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-17 | Smart Reports MCP 進入 beta：Enterprise 管理員可在一般對話問 Claude 組織用量概況（[來源](https://claude.com/changelog/smart-reports-mcp)） |
+| 2026-12-14 | Model router（Auto）進入 beta：符合資格的 Enterprise 組織可開啟自動選模型與推理強度（[來源](https://claude.com/changelog/auto-model-router-beta)） |
 | 2026-11-22 | 官方查證：「用專案整理任務」功能存在，說明中心專文載明建立方式、帳號同步與方案門檻（[來源](https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork)），release notes 段落反覆增減僅屬文件編排 |
 | 2026-11-20 | Help Center release notes「用專案整理任務」段第五度新增 |
 | 2026-11-10 | Help Center release notes「用專案整理任務」段再度移除（與「模型設定」「模型切換」兩段同批） |

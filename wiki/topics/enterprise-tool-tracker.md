@@ -3,14 +3,14 @@ page: "topics/enterprise-tool-tracker"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-04"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 13
+days_since_news: 0
 parent: null
 children: "['topics/enterprise-tool-tracker-archive']"
 page_role: "hub"
-days_since_news_subtree: 13
+days_since_news_subtree: 0
 inbound_links: 58
 attribution_count: 57
 attribution_last: "2026-12-04"
@@ -28,13 +28,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-26
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-04
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 **蒐集邊界：** 僅涵蓋 Claude 相關報導所帶出的企業案例。未提及 Claude 的企業工具決策不在自動蒐集範圍——公開報導本就少見具名企業的內部工具決策，本表為已見報者的彙整，非市場全貌。
 
-> **最新企業採用異動**（2026-12-04）
-> - **NEC：BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%**（僅標題可用，官方佐證待補）
-> - **Capital Group：FF News 報導推出 AI 連接器，讓理財顧問經 Claude 存取公司內部資料**（僅標題可用）
+> **最新企業採用異動**（2026-12-18）
+> - **Amazon：CryptoSlate 報導用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天**（僅標題可用，驗證規模未附）
 
 ## 摘要
 
@@ -46,6 +45,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期新增／擴大採用：**
 
+- **Amazon**：CryptoSlate 報導用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天，僅標題可用，驗證規模與專案範圍未見報導
 - **NEC**：BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%，僅標題可用，實施範圍與時程未見報導
 - **Capital Group**：FF News 報導推出 AI 連接器，讓理財顧問經 Claude 存取公司內部資料，僅標題可用，技術細節未附
 - **Citadel**：PYMNTS 報導已將 Claude 導入工作流程，具體工具與規模未見報導
@@ -96,6 +96,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 企業 | 規模 | AI 編碼工具 | 狀態 | 事件日期 | 備註 | 確認日期 |
 |------|------|-----------|------|---------|------|---------|
+| Amazon | 頂尖 | Claude（通用，用於驗證後量子加密程式碼） | ✅ | — | CryptoSlate 報導 Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天；僅標題可用，驗證規模與專案範圍未見報導 | 2026-12-17 |
 | NEC | 頂尖（日本大型 IT／系統整合商） | Claude Code | ✅ | — | BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%；僅標題可用，實施範圍與時程未見官方佐證 | 2026-12-04 |
 | Capital Group | 頂尖（全球資產管理公司） | Claude（AI 連接器，工具細節未載） | ✅ | — | FF News 報導推出 AI 連接器，讓理財顧問經 Claude 存取公司內部資料；僅標題可用，技術細節未附 | 2026-12-04 |
 | Citadel | 頂尖（對沖基金） | Claude（通用，工具細節未載） | ✅ | — | PYMNTS 報導已導入 Claude 工作流程，與 Barclays、BNY 同篇報導；僅標題可用，規模未見報導 | 2026-11-20 |
@@ -228,6 +229,9 @@ Claude Code 是工程師日常編碼工具（CLI），成本隨使用量線性�
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-18
+- **[既有企業，使用面擴大] CryptoSlate：Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天**：僅標題可用，驗證規模與專案範圍未見報導，見上方使用現況表 Amazon 列（Google News/CryptoSlate）
 
 #### 2026-12-04
 - **[新增具名企業，✅ 使用中] BigGo Finance：NEC 將用 Claude Code 全面改造系統，目標砍工作量 70%**：僅標題可用，實施範圍與時程未見報導（Google News/BigGo Finance）

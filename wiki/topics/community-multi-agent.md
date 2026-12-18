@@ -3,14 +3,14 @@ page: "topics/community-multi-agent"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-09"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 8
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 8
+days_since_news_subtree: 0
 inbound_links: 14
 attribution_count: 15
 attribution_last: "2026-12-07"
@@ -31,12 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-09
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **Multi-agent 架構新增三則：跨 harness 雲端沙盒、規劃者分離並行建置、垂直滲透測試多實例協調**（2026-12-09）
-> - **跨 harness 雲端沙盒**：intent-hq/intent 讓專才先規劃、Claude Code／Codex／Cursor 再並行建置，本機或雲端皆可；useagenthq/useagent 主打「開源 Devin 替代方案」自架隔離雲端工作空間。
-> - **垂直領域（滲透測試）**：sresarehumantoo/ARTEX-CC 以 71 個 MCP 工具與雙圖架構支援多實例協調，自動化滲透測試。
+> **Multi-agent 架構新增一則：雙 Claude 實例分工實作與驗證，一週完成原估兩年的逆向工程**（2026-12-18）
+> 開發者用一個負責實作、一個負責驗證比對的 Claude 實例組合，重現 Apple IIe ROM（99% 相容、MIT 授權），原本預期要約百萬美元、數名工程師、兩年才做得到。
 
 ---
 
@@ -153,6 +152,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### Show HN: 99% 相容、MIT 授權的 Apple IIe ROM cleanroom 複刻——兩個 Claude 實例分工實作與驗證（2026-12-17）
+
+- **主線：** 除錯分工
+- **核心模式：** 開發者用兩個分工的 Claude 實例完成 Apple IIe ROM 的 cleanroom 重新實作：一個負責撰寫實作，另一個負責驗證比對；8-bit Apple II ROM 須處理逾 250 個未必公開文件的進入點，業界過去估計需約百萬美元、數名工程師、兩年才做得出高相容複刻；作者一週內完成，達 99% 相容；HN 58 分。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個「實作者＋驗證者」雙 agent 分工取向的具體案例——既有代表技巧（ccteams、OtoDock、omnigent 等）多聚焦任務分派與並行規模，本則把分工切在「寫」與「核對」兩個角色之間，用於高難度逆向工程；驗證比對屬把關／除錯性質，主線填除錯分工。
+- **可信度註記：** Hacker News 58 分，單一來源第一手敘述，成品可下載查核（openii.gs）；兩個 Claude 實例之間如何交換驗證結果、驗證失敗後的處理流程未見詳述（細節未載）。
+- **來源：** Hacker News；[原文](https://openii.gs/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者案例，尚無第三方複現）
 
 #### sresarehumantoo/ARTEX-CC：Claude Code 自動化滲透測試平台，71 個 MCP 工具＋雙圖架構支援多實例協調（2026-12-09）
 

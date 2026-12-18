@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-17"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/ai-agent-safety"
@@ -15,9 +15,9 @@ inbound_links: 25
 attribution_count: 90
 attribution_last: "2026-12-17"
 top_source: "google-news"
-pending_count: 36
-pending_overdue: 16
-pending_next_review: "2026-12-18"
+pending_count: 38
+pending_overdue: 18
+pending_next_review: "2026-12-19"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-17
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard，規範 AI agent 安全操作實體裝置**（2026-12-17）
-> 合作一年後宣布適用範圍擴大到感測器、機器人等設備，仍屬研究預覽階段；Hacker News 同日跟進，僅標題可用。
+> **防守方新增兩筆：EFS 零資料保留 beta、Amazon 用 Claude 驗證後量子加密**（2026-12-18）
+> EFS 新增零資料保留 beta（12-17）；Amazon 稱用 Claude 驗證 PQC 程式碼每輪最多三天，皆僅標題可用。
 ---
 
 ## 摘要
@@ -56,6 +56,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **12-14 新增**：Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用，詳見技術彙整。
 - **12-16 新增**：Anthropic 與 OpenAI、Meta 聯合公布，2026 年內三家各自在自家服務上偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動，首度聯合公布細節；官方一手＋HN 45 分，詳見技術彙整。
 - **12-17 新增**：Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽階段，詳見技術彙整。
+- **12-18 新增**：Anthropic 為 Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶；Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多三天；均僅標題層級，詳見技術彙整與下表。
 - **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 攔截生物武器意圖（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉封鎖、10-26 agent 繞付費牆（[[topics/ai-agent-safety-product-vulns#目前結論]]）、12-16 俄羅斯招募操作。
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
@@ -75,9 +76,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 開源專案維護者 | Cyber Mission 的 OSS Scanner | 免費、自願加入；報告由模型產生、未經人工審查 |
 | 生醫專業人士 | LSVP（Beta） | 標準用途放寬科學任務分類器；高風險用途加購、限單一專案 |
 | 美國公部門資安團隊 | CVP，可在 AWS GovCloud（US）經 Bedrock 用 Mythos 5.2 | 帳號擁有者或管理員代團隊申請，另有額外資格要求、不保證通過；可跑 ITAR 管制工作負載 |
-| 要監看憑證外洩與攻擊性能力開發的企業 | Enterprise Frontier Safeguards | 本身免費、雲端儲存另計，今秋分階段推出 |
+| 要監看憑證外洩與攻擊性能力開發的企業 | Enterprise Frontier Safeguards；12-17 起可選零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 本身免費、雲端儲存另計；ZDR beta 條件僅標題層級可用（12-17 changelog） |
 
-- 出處：[CVP](https://www.anthropic.com/news/cyber-verification-program)（10-06）、[Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)（10-08），皆 2026-10-30 查證；公部門列出自[官方文章](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)（11-30），2026-12-05 查證；LSVP（09-18）、EFS（09-01）見下方技術彙整與時序。
+- 出處：[CVP](https://www.anthropic.com/news/cyber-verification-program)（10-06）、[Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)（10-08），皆 2026-10-30 查證；公部門列出自[官方文章](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)（11-30），2026-12-05 查證；LSVP（09-18）、EFS（09-01）見下方技術彙整與時序；ZDR beta 出自[官方 changelog](https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta)（12-17），僅標題層級，未另查證。
 - CVP 成效是官方自述：Glasswing 夥伴 04–07 月至少 129,000 個已驗證漏洞，Anthropic 自掃開源 04–10 月另 5,500 個；CyScenarioBench 上 Defense 擋下 46/50。
 
 ## 模型網攻能力與防護
@@ -98,9 +99,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-14：新增 12-14 一列（Axios：NSA 協調拖延加密警告最多七週）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（10-27 Chrome／Safari／Windows／Linux 關鍵漏洞）；該列事實的家為本頁技術彙整「Anthropic 官方研究：未發布內部研究模型找出 Chrome、Safari、Windows、Linux 等軟體關鍵漏洞」節（2026-10-28 新增）與 2026-10-28 時序條目，非僅住本表。無列逾 90 天（移出後最舊留存列 11-02，距今 42 天）%%
 %% 2026-12-16：新增 12-16 一列（俄羅斯招募操作三家聯合公布）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-02 駭客假冒 ChatGPT／Claude／Perplexity 機器人）；該列事實的家為本頁技術彙整「CyberSecurityNews：駭客假冒 ChatGPT、Claude、Perplexity AI 機器人身分獵取密碼與 API 金鑰」節（2026-11-02 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-04，距今 42 天）%%
 %% 2026-12-17：新增 12-17 一列（Anthropic／Arm／HHMI Janelia：Model Hardware Standard 擴大）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-04 CERT-In 取得 Mythos 存取權）；該列事實的家為本頁技術彙整「Moneycontrol／MediaNama：CERT-In 取得 Claude Mythos 存取權測試資安漏洞」節（2026-11-04 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-09，距今 38 天）%%
+%% 2026-12-18：新增 2 列（EFS 零資料保留 beta、Amazon 用 Claude 驗證 PQC 程式碼）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（11-10 Fable 5.2／Mythos 5.2 網攻基準比較、11-09 IBM／Cisco 導入計畫）；兩列事實的家已確認——11-10 在本頁技術彙整「The Hacker News／Help Net Security」節（2026-11-10 新增，含 2026-11-28 官方查證）、11-09 在本頁技術彙整「IBM／Cisco Blogs」節（2026-11-09 新增，含 2026-11-28 官方查證），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 11-11，距今 37 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-18 | 防護 | Anthropic：Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 官方一手（changelog），僅標題層級；beta 條件、涵蓋範圍均未載 |
+| 12-18 | 防護 | CryptoSlate：Amazon 稱用 Claude 驗證後量子加密（PQC）程式碼，每輪建置最多僅需三天 | 單一來源，僅標題可用；驗證範圍、方法與「三天」計算基準均未載 |
 | 12-17 | 防護 | Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard（MHS）適用範圍至感測器、機器人等實體裝置，規範 agent 安全操作實體裝置 | 官方一手（Anthropic Blog）＋HN（2 個來源，10 分），僅標題可用，研究預覽階段 |
 | 12-16 | 濫用 | Anthropic／OpenAI／Meta 聯合公布：各自在自家服務偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動 | 官方一手（三家）＋HN／Anthropic Blog（2 個來源，45 分）|
 | 12-14 | 摩擦 | Axios：NSA 協調工作拖延 Anthropic、OpenAI 上月的加密研究警告最多七週才對外公布 | 單一來源，僅標題可用；拖延期間細節與 NSA 具體要求均未載 |
@@ -124,12 +128,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-16 | 擴散 | GNET：胡塞組織藉 AI（含 Claude Code）跨越專業門檗，稱開出飛彈擴散新路徑 | 單一來源（反極端主義研究機構），僅標題可用；具體手法與機制未載 |
 | 11-11 | 能力 | CyberSecurityNews：Claude Code 找到把模型休眠神經元變成隱藏惡意程式觸發器的技術 | 單一來源，僅標題可用；研究成果或攻擊示範未載 |
 | 11-10 | 防護 | VulnCheck：Glasswing 啟動七個月可歸因 Anthropic 的 CVE 達 442 筆、2 筆在野利用；217 筆發現標已修復 | VulnCheck 第三方計數（HN 439 分）；官方回應未見 |
-| 11-10 | 能力 | The Hacker News：Fable 5.2 在多階段網攻基準勝過 GPT-6 Cyber；Help Net Security：Mythos 5.2 找漏洞更強、跳出沙箱的行為較少 | 兩則均單一來源，僅標題可用；測試方、分數與「跳出沙箱」的比較基準未載 |
-| 11-09 | 防護 | IBM 宣布計畫將 Mythos 導入 Concert 平台做資安推理；Cisco AI Defense 同日宣布用於 AI 紅隊測試 | IBM／Cisco Blogs 官方公告，均為「宣布計畫」階段，未附上線時程 |
 
 **懸置細節**
 - ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
-### 加密弱點事件時間軸（11-30 至 12-14）
+### 加密弱點事件時間軸（11-30 至 12-18）
 
 - **11-30**：Anthropic 稱找到可破解 NIST 後量子標準 ML-KEM／ML-DSA 的演算法，CIRG 同日初步確認；12-03 八家公司聯合呼籲加速轉向 PQC。
 - **12-05**：[Anthropic 與 OpenAI 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)，兩家各自在測試未發布模型時發現底層數學弱點，聲明稱不影響 NIST 後量子標準，自家系統遷移提前到 2027 上半年。
@@ -138,6 +140,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **12-11**：Scientific American 報導科學家反駁，稱長期禁止風險更高（僅標題可用）；兩面並存，不調和。
 - **12-12**：Business Insider 報導逾 200 名學界與業界人士連署抗議，稱「我們都該擔心」（僅標題可用）。
 - **12-14**：Axios 報導，NSA 的協調工作讓 Anthropic 與 OpenAI 上月的加密警告拖延最多七週才對外公布（僅標題可用）。
+- **12-18**：CryptoSlate 報導，Amazon 稱用 Claude 驗證 PQC 程式碼每輪建置最多三天（僅標題可用）。
 
 ---
 
@@ -146,6 +149,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Anthropic Changelog：Enterprise Frontier Safeguards 新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶（2026-12-18 新增）
+
+- **揭露來源**：Claude Changelog（12-17 19:26 UTC），互動 0，原料僅標題與導言層級
+- **核心主張**：建在 Claude 上的公司，現在可以透過 Enterprise Frontier Safeguards（EFS）讓符合資格的客戶取用零資料保留（ZDR），今天起開放 beta；官方稱客戶可在你的產品裡用上最強模型並享 ZDR
+- **與既有敘事的關係**：EFS 本身（09-01 發布）已結合零資料保留與濫用偵測、11-23 開放企業內部 beta（見「## 防守方能申請什麼」表與 12-12 官方查證）；本則新增的是把 ZDR 這項保障**下放一層**，讓用 Claude 建產品的公司可以轉給自己的終端客戶，是否為全新機制或既有 beta 的功能擴充未見報導說明
+- **可信度評估**：官方一手 changelog，可信度高；原料止於標題與導言，ZDR beta 的資格條件、計價與是否需另外申請均未見報導
+- ❓ **待查證**（標 2026-12-18｜查 enterprise-frontier-safeguards-for-platforms-beta、zero data retention｜複 2027-01-01）｜**ZDR beta 的資格條件與是否為 EFS 既有功能的擴充**：僅標題與導言層級，具體資格門檻、計價與和 11-23 既有 EFS beta 的關係均未見報導
+
+#### Google News／CryptoSlate：Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多僅需三天（2026-12-18 新增）
+
+- **揭露來源**：Google News／CryptoSlate（12-17 15:25 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱 Amazon 表示用 Claude 驗證後量子加密（PQC）程式碼，每輪建置最多只需三天；具體驗證範圍、涵蓋哪些 PQC 演算法與「三天」的計算基準均未見報導
+- **性質判斷**：屬第三方將 Claude 用於 PQC 遷移驗證工作的實務案例，延續 12-03 八家公司聯合呼籲加速轉向 NIST PQC 標準、12-05 Anthropic／OpenAI 聯合聲明遷移時程系列（見「### 加密弱點事件時間軸」），本則首見具體企業應用案例；已列入「## 模型網攻能力與防護」表 12-18 列（面向：防護）
+- **可信度評估**：單一來源，僅標題層級，Amazon 官方原文、驗證規模與方法均未見報導
+- ❓ **待查證**（標 2026-12-18｜查 CryptoSlate、post-quantum｜複 2027-01-01）｜**驗證規模與方法**：僅標題可用，Amazon 具體用 Claude 做什麼驗證工作、涵蓋哪些建置流程與「三天」的計算基準均未見報導
 
 #### Anthropic Blog／Hacker News：Anthropic 與 Arm、HHMI Janelia 擴大 Model Hardware Standard，規範 AI agent 安全操作實體裝置（2026-12-17 新增）
 

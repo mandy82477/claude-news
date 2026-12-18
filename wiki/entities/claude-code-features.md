@@ -4,15 +4,15 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-17"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 17
+inbound_links: 16
 attribution_count: 60
 attribution_last: "2026-12-17"
 top_source: "official-docs"
@@ -33,12 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-17
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-17）
-> - **桌面版文件**：新增多個 MCP 工具類別說明（瀏覽器操作、電腦操作、Chrome 外掛、iOS 模擬器、MCP registry 等）與「從置中的提示框開始一個 session」操作說明（另有 91 段未列）。
+> **最新動態**（2026-12-18）
+> - **桌面版文件**：新增「Move a chat to Claude Code」搬移對話說明（Add the chat／Move the chat 兩種方式）與整合終端機改寫段，另明確說明聊天副本的本機留存與刪除方式。
+> - **Quick Write（口述打字，beta）**：Claude Desktop 新增口述輸入，說的話轉文字打在其他 App 游標處，開放 Free／Pro／Max／Ultra 方案。
 
 ---
 
@@ -65,7 +66,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Memories** — 跨 session 的持久記憶（Managed Agents Beta）
 - **Claude Artifacts 負向對照（訊號待驗）**：Show HN「r3, A local alternative to Claude Artifacts」（2026-09-26）主張本地替代方案優於官方 Artifacts；僅單一 HN 貼文、2 分，未附測試方法或具體指標，證據不足
 - **1Password 整合已確認**（查證日 2026-09-20，[Claude Help Center](https://support.claude.com/en/articles/15936181-get-started-with-1password-for-claude)）：「1Password for Claude」為 beta 功能，適用 Pro／Max／Team／Enterprise 付費方案，僅支援 macOS 版 Claude Desktop；於 Desktop「設定 > Connectors」連結 1Password 後，Claude 遇到登入頁面時向 1Password 請求憑證，1Password 顯示欲使用的項目並經生物辨識確認，憑證由 1Password 直接填入頁面，密碼與一次性驗證碼皆不進入模型的 context、記憶體或 Anthropic 系統；Team／Enterprise 組織預設關閉，須由 Owner 於組織設定手動開啟。
+- **Claude Platform 基礎設施同週多項轉正式發布（12-15～12-16，Claude Changelog）**：Rust SDK 公開測試（`cargo add anthropic`）；OpenTelemetry 追蹤全面 GA（含 AWS／Google Cloud 代管版）。
+  - 同批：MCP tunnels GA（Claude Enterprise，免開防火牆連接埠）；SSH sessions GA（桌面版 Code 分頁，跑遠端機器上的 Claude Code）。
 - **Claude Desktop 新增「廣播模式」遮蔽畫面分享時的 API 金鑰與 email（訊號待驗）**：finance.biggo.com（經 Google News，2026-12-16）報導 Anthropic 為 Claude Desktop 新增螢幕分享時自動遮蔽畫面機密資訊的功能；僅單一來源、標題層級，觸發條件與涵蓋範圍未附。
+- **Quick Write 口述打字新增（beta，2026-12-17 公告）**：Claude Desktop 於 macOS／Windows／Linux X11 新增口述輸入，說的話轉文字打在其他 App 游標處；開放 Free／Pro／Max／Ultra 方案（[Changelog](https://claude.com/changelog/dictate-with-quick-write)）。
+  - 開啟路徑 Settings > Desktop app > Quick write > Dictate anywhere；macOS 需另外核准 Accessibility 與麥克風權限。
+  - 裝置政策（Claude device policy）管控的電腦預設關閉，開啟條件原文截斷。
 - **官方文件索引移除「Claude Code in Slack」頁**（[文件索引](https://code.claude.com/docs/llms.txt)，2026-12-02）：獨立說明頁下架，功能是否仍可用未載（僅標題變動）。
 - **官方文件新增頁：Claude Code 接 Google Cloud（Anthropic managed）模型**（[文件索引](https://code.claude.com/docs/llms.txt) 新增 [claude-models-on-google-cloud-anthropic-managed.md](https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed.md)，2026-11-14）：具體設定步驟與可用範圍未載（僅標題可用）。
 - **Claude Desktop 新增 release channel 版本頻道設定**（[Help Center Release Notes](https://support.claude.com/en/articles/12138966-release-notes)，2026-11-17）：可選擇更新時走哪個版本頻道，Stable 頻道維持現狀；同一批文件移除「Organize your tasks with projects in Claude Cowork」一段。
@@ -110,6 +116,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 **語音通話**
 - 12-15：新增用語音通話跟 Claude 對話的功能（Talk to Claude in a voice call），介面新增對應圖示；觸發方式與支援範圍原文未完整列出，細節見時序。
+- 另有口述打字功能 Quick Write（beta，12-17 公告，轉文字打進其他 App）：見[[#核心功能|核心功能]]。
 
 **下載與安裝**
 - 12-11：新增三平台檢查更新方式——Linux 用 `apt`、Windows 按 Alt 開選單「Help > Check for Updates」、macOS 選單列「Claude > Check for Updates」。
@@ -173,6 +180,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 本頁沒有桌面版文件對應條目；機制見「Subagent 型別差異對照」軸線 4。
 
 **其他**
+- 12-18：新增「Move a chat to Claude Code」——把一般聊天搬進 Claude Code session，Add the chat（保留原聊天）或 Move the chat（移走）兩種方式；本機存一份聊天副本，資料保留與刪除方式另有說明；整合終端機說明改寫。
 - 12-17：新增多個 MCP 工具類別說明（瀏覽器操作、電腦操作、Chrome 外掛、iOS 模擬器、MCP registry 等）；新增「從置中的提示框開始一個 session」操作說明。
 - 12-10：Session 列表新增文件說明——hover 標題列顯示「Group and sort」icon 可點擊；新增登入所需的 captcha 網域白名單（`challenges.cloudflare.com`、`hcaptcha.com` 等，封鎖會擋到登入流程）；面板切換（Terminal／Changes／Browser／Files）點按鈕即可，細節見時序。
 - 12-09：Artifacts 新增可從第三方來源載入字型與 JavaScript 函式庫，細節見時序。
@@ -192,6 +200,9 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-18）：桌面版文件字數由 152,582 增至 154,043，新增 7 段、移除 1 段。
+  - **新增內容**：新增「Move a chat to Claude Code」一節——把聊天搬進 Claude Code session，分 Add the chat（保留原聊天）、Move the chat（移走）兩種方式；Claude Code 會在本機存一份聊天副本，說明資料保留與刪除方式；整合終端機說明改寫（[原文](https://code.claude.com/docs/en/desktop.md)）。
+  - 移除段落為舊版整合終端機說明文字，已改寫為新版本（非功能移除）。
 - **官方文件更新**（2026-12-17）：桌面版文件字數由 145,721 增至 152,582，新增 96 段、移除 53 段。
   - **新增內容（原文列出的部分）**：新增多個 MCP 工具類別說明（`mcp__Claude_Browser`、`mcp__computer-use`、`mcp__claude-in-chrome`、`mcp__mcp-registry` 等 9 類）；新增「從置中的提示框開始一個 session」等 2 個章節標題（另有 91 段未列）。
   - 移除段落含「新增環境」操作步驟（原文截斷，另有未列，[原文](https://code.claude.com/docs/en/desktop.md)）。

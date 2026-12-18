@@ -4,14 +4,14 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/pricing"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 9
 attribution_count: 15
 attribution_last: "2026-12-16"
@@ -33,13 +33,11 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **最新動態**（2026-12-16）
-> - **Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落**：同日 CRN 報導 Claude reseller 方案於亞洲首波上線，兩者時間點相符，推測為同一發布的官方頁面與媒體報導兩種呈現（推論）
-> - **Plans & Pricing 頁新增「Claude Duet」段落（private beta，邀請制）**：內含於 Pro、Max、Ultra、Team 方案，用量算進既有方案上限、無獨立計費
-> - **GitHub Issue #47509（Team 方案高階席位提案）互動量升至 212 👍、79 留言**，延續 10-31 的 195／70，官方回應與時程仍未見
+> **最新動態**（2026-12-18）
+> - **Plans & Pricing 頁正式收錄 Claude Sheets，Whiteboards／Motion 不再標示「(beta)」**：對應官方同日公告兩者轉為正式發布
 
 ---
 
@@ -47,6 +45,7 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 
 官方已確認、會改到帳單的，新的在上；每條的現行規則住母頁，這裡只記什麼時候變。⚠️＝不必你操作就會改到帳單。
 
+- **12-18｜Plans & Pricing 頁 Whiteboards／Motion 不再標示「(beta)」，Claude Sheets 首度獨立列名**：對應官方同日公告兩者轉為正式發布，計費規則是否因此改動未載。見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **12-16｜Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落**：CRN 同日報導 reseller 方案亞洲首波上線，資格門檻、佣金與 reseller 地區清單均未載。見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **12-10｜Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：無獨立計費，用量算進既有方案上限——Pro、Max、Ultra、Team 名下使用都吃同一份既有額度，非額外配額。見 [[entities/pricing#我的方案現在有什麼]]
 - **11-23｜Claude Ship 的 Code Review、PR Steward、Approvals 按 token 從組織 usage credits 扣** ⚠️：不含在 Team／Enterprise 方案用量內，Approvals observe 模式也計費，PR Steward 未設上限前無自己的花費上限。見 [[entities/pricing#當前生效的計費規則]]
@@ -73,6 +72,12 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 ---
 
 ## 定價與促銷（模型定價、方案設計）
+
+#### 2026-12-18：Plans & Pricing 頁正式收錄 Claude Sheets、Claude Motion，Whiteboards／Motion 不再標示「(beta)」
+
+- **Official Docs 異動（diff 偵測）**：[claude.com/pricing](https://claude.com/pricing) 字數 24,803→24,620，新增 7 段（Claude Motion／Claude Sheets 各自補「More information」段），移除 11 段（過渡期的「(beta)」組合敘述）。
+- **對照既有紀錄**：11-10 條目曾記錄 Claude Data／Sheets／Whiteboards 以（beta）形式新增；本次「(beta)」字樣自頁面消失，Claude Motion 首度被獨立列名。
+- **未載**：各項是否因此另計費或產生新用量規則；官方未發布對應的獨立計費公告，現行「算進既有方案用量、無獨立配額」規則（見 [[entities/pricing#當前生效的計費規則]]）是否沿用未經逐字確認。
 
 #### 2026-12-16：Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落
 

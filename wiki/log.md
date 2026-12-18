@@ -10703,3 +10703,22 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **盤點**：35 個母頁中 28 個只掛封存子頁；7 個有兩個以上活子頁，逐節量指路文字佔比。
 - **改了五頁**：`entities/claude-code` 把結論表移到路由表之前、表下補核對日（8 列對照 known-issues 皆仍未修復）、刪掉已無入邊的 hooks 指路殼；`topics/community-tech-patterns` 摘要改成結論先行，「現在收斂到哪」移到路由表之前；`topics/recursive-self-improvement` 摘要補「現在走到哪」（事實取自同頁目前結論與子頁路由表），原 2026-06 內容標為起點；`topics/ai-agent-safety` 摘要補官方定性的日期與表的複查日；`topics/anthropic-government-policy` 刪掉把摘要切成兩半的殘片節名。五頁都沒有新增事實，「最後新聞更新」不動。
 - **防再犯**：`scripts/check_hierarchy.py` 新增三條檢查並掛在測試套件，規則寫進 `.claude/reporter-rules/page-lifecycle.md` 母頁契約。
+
+## 2026-12-18 Ingest
+
+- 來源日報：[[news/2026-12-18]]
+- 更新頁面：
+  - **人物**：entities/daniela-amodei、entities/jack-clark
+  - **功能**：topics/claude-code-experimental、entities/claude-code-releases、entities/claude-code-known-issues、entities/claude-code、entities/claude-code-features、entities/managed-agents、entities/claude-design、entities/claude-workspace-suite、entities/claude-skills、entities/claude-docs、entities/cowork
+  - **商業**：entities/pricing、entities/pricing-history、topics/anthropic-partnerships-compute、topics/anthropic-business-risks、topics/anthropic-ipo、topics/anthropic-business、topics/competitor-landscape、topics/enterprise-tool-tracker
+  - **安全政策**：topics/ai-agent-safety-cyber、topics/ai-agent-safety-prompt-injection、topics/ai-agent-safety
+  - **模型**：topics/claude-research-results、entities/mythos
+  - **社群**：topics/community-multi-agent、topics/community-integrations、topics/community-tech-patterns（僅 callout／路由表）
+  - **主編**：wiki/feature-radar.md（4 條新功能＋1 條既有條目補開啟方式＋倒數中新增 QuickBooks 列）、wiki/index.md（claude-design／claude-workspace-suite 狀態句同步）
+- 新增頁面：無
+- 摘要：Claude Conjectures（$100M 科研獎助）、Claude Code v2.1.352 與本週語音功能密集上線為三條主線，另有 /buddy 限時回歸與 Jack Clark 2027 警語延續前幾日追蹤
+- 呈現品質：全部通過
+- 分類回退：追加派工 2 筆（Why Is Anthropic Hiding This Werner Herzog Interview from Us? 人物→商業；Anthropic's AI agents make tens of thousands of possible biology breakthroughs - Fortune 人物→模型＋商業，模型面僅補來源歸因、商業面確認無內容可寫）
+- 轉知帳本：結案 H-c84830（功能，評估結果為不新增列）；新開 H-3085ab（社群→功能，供下一輪功能記者接手評估 official-community-gap.md 產品化矩陣）
+- market 判讀：本日無訊號（已檢視 36 條，含今日聚焦 5 則；topics/market-signals-ipo 懸置標記 301f1f99ccc5 今日機械命中 CryptoSlate Amazon 後量子加密條目，經查證為探針字串誤判，證據不足不動，未加訊）
+- 補派：讀者版日報收尾核對發現「📌 今日聚焦」第 4 條（本週語音功能密集上線）引用的 Dictate with quick write 在原功能記者批次被歸為低優先未寫入、wiki 零命中，補派功能記者寫入 entities/claude-code-features.md「核心功能」節＋ feature-radar 新增 1 條

@@ -4,15 +4,15 @@ kind: "entity"
 type: "feature"
 status: "active（2026-10-08 起脫離 beta，所有方案含 Free 可用；2026-10-23 官方查證）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-28"
-last_news_update: "2026-10-23"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
 matrix_role: "功能"
-days_since_news: 55
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 55
+days_since_news_subtree: 0
 inbound_links: 6
 attribution_count: 3
 attribution_last: "2026-10-23"
@@ -22,7 +22,7 @@ pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "休眠"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Docs
@@ -32,11 +32,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（產出物）
 **首次出現：** 2026-09-17
-**最後更新：** 2026-11-28
-**最後新聞更新：** 2026-10-23
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **最新動態**（2026-10-23）
-> 官方確認 2026-10-08 起脫離 beta，所有方案（含 Free）皆可用 Claude Docs。
+> **最新動態**（2026-12-18）
+> 官方近期兩項分享異動：多數新建 Claude Docs 的「Anyone with the link」連結現在不需要帳號也能開（12-16）；收到分享的任何權限層級的人現在都能匯出 doc（Word／PDF／Markdown／HTML／純文字／Google Docs，12-10）。
 
 ---
 
@@ -66,7 +66,9 @@ Claude Docs 是 Anthropic 於 2026-09-17 隨 [[entities/cowork|Claude Cowork 與
 ## 核心功能
 
 - **對話內建立與編輯文件**：不需離開 Claude 對話介面。
-- 其餘功能細節（版本歷史、協作、匯出格式）官方摘要未載明，待補。
+- **連結無帳號也能開（2026-12-16）**：多數新建的 Claude Docs 以「Anyone with the link」分享時，沒有 Claude 帳號的人也能開啟閱讀，組織外的人不必先建帳號。
+- **任何權限層級皆可匯出（2026-12-10）**：被分享 doc 的人（viewer、commenter、editor，含組織外受邀者）現在都能點 Export，存成 Word、PDF、Markdown、HTML、純文字或 Google Docs。
+- 其餘功能細節（版本歷史、協作）官方摘要未載明，待補。
 
 ## 相關議題
 
@@ -84,6 +86,8 @@ Claude Docs 是 Anthropic 於 2026-09-17 隨 [[entities/cowork|Claude Cowork 與
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-16 | 多數新建 Claude Docs 的「Anyone with the link」連結，沒有 Claude 帳號的人也能開啟（[Claude Changelog](https://claude.com/changelog/claude-docs-links-open-without-an-account)） |
+| 2026-12-10 | 被分享 doc 的任何權限層級（含組織外受邀者）皆可匯出 Word／PDF／Markdown／HTML／純文字／Google Docs（[Claude Changelog](https://claude.com/changelog/docs-export-any-access)） |
 | 2026-10-23 | 官方查證：2026-10-08 起脫離 beta，所有方案含 Free 可用，頁頭狀態同步更正（[來源](https://claude.com/resources/articles/dashboards-and-motion)） |
 | 2026-09-25 | Help Center release notes 新增段落：可在任何對話（含 Claude Code、Artifact 介面）直接要求文件；輸出格式與跟 Artifacts 邊界仍未載明 |
 | 2026-09-17 | 建頁。官方隨 Cowork／Chat 合併同步推出 Claude Docs（beta），先開放 Pro、Max 方案 |

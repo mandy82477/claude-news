@@ -3,14 +3,14 @@ page: "topics/claude-research-results"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 17
 attribution_count: 13
 attribution_last: "2026-12-16"
@@ -30,20 +30,20 @@ Claude 參與的科學與數學聲稱清單，逐項記錄是誰宣稱、有沒�
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-08-11
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 **蒐集邊界：** 只收 Anthropic 官方或媒體報導過的 Claude 科研／數學聲稱；第三方實驗室的獨立複驗只有在媒體報導時才會進來，漏收是常態。
 
-> **最新動態**（2026-12-16）
-> Business Insider 今日追問：Claude 數小時找出候選矮行星，科學家查核跟不跟得上；矮行星案例本身僅標題層級、未見同行審查。
+> **最新動態**（2026-12-18）
+> Anthropic 公布「Claude Conjectures」：兩個月掃描公開數據得數萬筆生物候選發現，開放目錄＋最高 $100M 獎助金徵求外部驗證，尚無一筆完成驗證（HN 592 分）。
 
 ---
 
 ## 摘要
 
-截至 2026-12-16，Business Insider 追問候選矮行星這類數小時級發現，科學家的查核速度跟不跟得上，直指本頁核心命題：聲稱快、驗證慢（僅標題層級，2 個來源同日報導，2026-12-16）。再上一輪，MIT 數學家 Andrew Sutherland 完成對 15 個由 Alpöge—匿名者—Claude 合作、刻意打亂寫法的 Lean 形式化證明專案之獨立覆核，逐一比對 12-07 公布的 41 條聲稱陳述；15 個專案合計約 10 萬模組、14,577,554 行 Lean 程式碼（疊於 Mathlib），檢查於沙盒建置、經多個獨立證明檢查器複查，2026-12-14 全數完成，逐條通過／失敗明細未見列出（HN 34 分，[MIT 驗證頁](https://math.mit.edu/~drew/alpoge-anon-claude/)）。
+2026-12-17，Anthropic 公布「Claude Conjectures」：分子生物學團隊兩個月內用 Claude 掃描公開科學數據，整理出數萬筆生物學候選發現，開放目錄並提供最高 $100M 獎助金供外部科學家驗證。目前目錄內候選發現尚無一筆完成同行審查或獨立驗證——驗證本身即是獎助金徵求的對象。HN 592 分，Reuters、BBC、《紐約時報》、《科學美國人》、Mashable、Endpoints News 同日跟進報導（均僅標題或摘要層級）。
 
-再之前一輪，Alpöge（Anthropic）12-08 聲稱找到多項數學重要未解問題解法但未附證明，OpenAI 12-13 貼出聲稱涵蓋其中數題的證明，雙方均未見同行審查。
+再上一輪，Business Insider 12-16 追問候選矮行星這類數小時級發現，科學家的查核速度跟不跟得上，直指本頁核心命題：聲稱快、驗證慢（僅標題層級，2 個來源同日報導）。更早的 MIT 獨立覆核（12-14）與 Alpöge／OpenAI 數學宣稱對打（12-08/13）完整記錄見下方「時序」與「驗證總表」。
 
 zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠VNP 三項未見點名版本；都不能直接當成 [[entities/fable-5]] 產品版的能力。
 
@@ -51,6 +51,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 | 日期 | 成果 | 誰宣稱 | 審查／驗證狀態 | 來源 |
 |---|---|---|---|---|
+| 2026-12-17 | Claude Conjectures：生物學候選發現開放目錄（數萬筆），另提供最高 $100M 獎助金徵求外部驗證 | Anthropic 官方（分子生物學團隊） | 尚無一筆完成同行審查或獨立驗證；驗證本身即是獎助金徵求的對象 | [Anthropic](https://www.anthropic.com/conjectures)、[Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5)、[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5) |
 | 2026-12-14 | Sutherland（MIT）獨立覆核 15 個 Alpöge—匿名者—Claude 的 Lean 證明專案，比對 12-07 公布的 41 條聲稱陳述 | Alpöge、匿名者、Claude（證明方）；Andrew Sutherland／MIT（獨立驗證） | 全數完成：沙盒建置＋多重證明檢查器複查，合計 14,577,554 行 Lean；逐條通過／失敗明細未見列出 | [MIT 驗證頁](https://math.mit.edu/~drew/alpoge-anon-claude/) |
 | 2026-12-08／13 | Alpöge 稱找到多項數學重要未解問題解法（未附證明）；OpenAI 五天後貼出聲稱涵蓋其中數題的證明 | Alpöge（Anthropic）；OpenAI | 雙方均未見同行審查；具體題目清單與重疊程度僅標題可用 | [Scientific American](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) |
 | 2026-12-08／09（三方同日報導） | 候選矮行星發現（分析公開望遠鏡資料） | Anthropic 官方部落格；一名天文學家操作 Claude 完成分析 | 僅標題可用，分析方法未載；未見同行審查 | [Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5)、[Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5)、[Scientific American](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWpDNEhzb1JKc1AwQlNZZ1dUcWZ5X2hlbi1QRnhSMzBrb1JhQl9aNm80alNDSmE4V2phdXQzbnN4WUZ2SzhETlZ2WTdDZVl6YXlWbXlxbVg5aHFfNm9VdWY0Tml1eUZabVNoZk1aZWI1b2xjLTFSNEVnSnNWcDl4TjRIbTZDV1pCaHI3NHRQd0pFLVVENlFIM0ZaOGNvcV93TkNfcGU0Zw?oc=5) |
@@ -65,6 +66,8 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 各項細節
 
+- **Claude Conjectures 開放目錄（12-17）**：Anthropic 稱分子生物學團隊過去兩個月與 Claude 合作搜尋公開科學數據中的模式，產生數萬筆生物學候選發現，今日分享最有希望的一批並提供最高 $100M 獎助金，供科學家驗證（[Anthropic](https://www.anthropic.com/conjectures)，HN 592 分，2026-12-17）。
+- **Claude Conjectures 的驗證狀態**：目錄內候選發現均未見任何一筆完成同行審查或獨立驗證；獎助金本身就是用來徵求外部科學家做這件事，與本頁其餘聲稱「宣稱快、驗證慢」的命題一致。Reuters、BBC、《紐約時報》、《科學美國人》、Mashable、Endpoints News 同日跟進，均僅標題或摘要層級，未見具體候選發現清單（2026-12-17／18）。
 - **MIT 獨立覆核 Lean 證明專案（12-14）**：Sutherland（MIT）用 Claude Code 檢查 15 個刻意打亂寫法的 Lean 專案，沙盒建置並經多重證明檢查器比對 12-07 公布的 41 條聲稱陳述；合計 14,577,554 行 Lean，全數完成，逐條結果未列（[MIT 驗證頁](https://math.mit.edu/~drew/alpoge-anon-claude/)，HN 34 分）。
 - **數學宣稱新一輪對打（12-08/13）**：Alpöge（Anthropic）12-08 聲稱找到多項數學重要未解問題解法，未附證明；OpenAI 12-13 貼出聲稱涵蓋其中數題的證明。報導稱是雙方數學宣稱對打最新一回，題目清單未見列出，僅標題層級（[Scientific American](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/)，HN 12 分，2026-12-13）。
 - **候選矮行星發現（12-08/09）**：Anthropic 部落格稱天文學家用 Claude 分析公開望遠鏡資料找到候選矮行星，Reuters、Scientific American 同日跟進，均僅標題層級、分析方法未載。（[Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5)、[Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5)，2026-12-08/09）
@@ -88,7 +91,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 目前結論
 
-- 兌現狀態：有同行審查結論的 0 項；有第三方獨立技術覆核或領域專家公開回應的 3 項（rank 紀錄、費馬形式化、12-07/14 MIT 覆核的 Lean 證明專案〔逐題結果未見列出〕）；其餘聲稱仍只有宣稱方自己的說法（含候選矮行星發現與 12-08/13 新一輪數學宣稱對打，均僅標題可用）。
+- 兌現狀態：有同行審查結論的 0 項；有第三方獨立技術覆核或領域專家公開回應的 3 項（rank 紀錄、費馬形式化、12-07/14 MIT 覆核的 Lean 證明專案〔逐題結果未見列出〕）；其餘聲稱仍只有宣稱方自己的說法（含候選矮行星發現、12-08/13 新一輪數學宣稱對打、12-17 Claude Conjectures 生物學候選發現目錄，均未見任何一筆獨立驗證）。
 - 官方一手發布且附可查材料（預印本、Lean 程式碼）的，與個人草稿經媒體轉述的，驗證路徑不同：前者別人能查，後者要等審查。
 - 這條線的能力聲稱與 Fable 5 產品版是兩回事：多數用內部研究模型，產品版能做到什麼見 [[entities/fable-5]]。
 
@@ -118,6 +121,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 **2026-12**
 
+- **2026-12-17**：Anthropic 公布「Claude Conjectures」：分子生物學團隊兩個月用 Claude 掃描公開數據，產生數萬筆生物學候選發現並開放目錄，提供最高 $100M 獎助金徵求外部驗證（HN 592 分）
 - **2026-12-16**：Business Insider 追問 Claude 數小時找出候選矮行星這類發現，科學家查核速度是否跟得上（僅標題層級）
 - **2026-12-14**：MIT 數學家 Sutherland 完成對 15 個 Alpöge—匿名者—Claude 的 Lean 證明專案獨立覆核，比對 12-07 公布的 41 條聲稱陳述，全數檢查完成（HN 34 分）
 - **2026-12-13**：OpenAI 貼出聲稱涵蓋多題的證明，正面對打 Alpöge（Anthropic）12-08 未附證明的數學宣稱

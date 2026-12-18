@@ -3,15 +3,15 @@ page: "topics/anthropic-business"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-17"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
 children: "['topics/anthropic-business-archive', 'topics/anthropic-business-risks', 'topics/anthropic-ipo', 'topics/anthropic-partnerships-compute']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 140
+inbound_links: 139
 attribution_count: 538
 attribution_last: "2026-12-17"
 top_source: "google-news"
@@ -30,13 +30,12 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-17
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-17）
-> - **公司動態**：Economic Index 主題報告「Undercurrents」公布具體數據——AI 曝險最高的四分之一產業勞動生產力年化成長比其他產業快 6 個百分點，惟曝險高低職缺間的失業率與薪資差距疫情後維持穩定、未見拉開（Hacker News 47 分）
-> - **子線更新**：[[topics/anthropic-partnerships-compute]] 新增與 Arm、HHMI Janelia 合作擴大 Model Hardware Standard 至感測器、機器人等實體裝置，仍研究預覽階段，詳見其「最新動態」
+> **最新動態**（2026-12-18）
+> - **子線更新**：[[topics/anthropic-partnerships-compute]] 新增 Salesforce in Claude 轉正式發布、Claude Desktop 推論供應商等合作動態；[[topics/anthropic-business-risks]] 新增 Claude Conjectures 最高 1 億美元研究經費承諾；[[topics/anthropic-ipo]] 新增投資人持股與股價評比動態，詳見各子頁「最新動態」
 
 ---
 
@@ -80,9 +79,9 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/anthropic-ipo]] | 上市走到哪、S-1 寫了多少營收和虧損、這些數字是誰說的 | 2026-12-16 |
-| [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-17 |
-| [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-16 |
+| [[topics/anthropic-ipo]] | 上市走到哪、S-1 寫了多少營收和虧損、這些數字是誰說的 | 2026-12-18 |
+| [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-18 |
+| [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-18 |
 
 #### 算力與資金從哪來
 這一節現在在 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]。
@@ -144,6 +143,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 ### 2026-12
 
+- **[公司動態] Gizmodo（2026-12-18）：Anthropic 員工 Greg Feingold 在社群媒體釋出導演 Werner Herzog 造訪受訪片段，遭質疑經篩選未完整公開**：Herzog 本人實際發言內容未見完整報導（Gizmodo；Hacker News 11 分）
 - **[公司動態，僅標題可用] Tom's Hardware（2026-12-15）：Anthropic 內部 AI agent 數量已達員工 8 倍、累計約 4.3 萬個，稱可把原本需數年的專案壓縮至數月完成、內部訊息 99% 由 agent 產生**：統計方法與涵蓋範圍均未見報導（Google News/Tom's Hardware）
 - **[公司動態] Anthropic（2026-12-15）：發布 12 月版 Economic Index 主題報告「Undercurrents」**：AI 曝險最高的四分之一產業勞動生產力年化成長比其他產業快 6 個百分點，曝險高低職缺間的失業率與薪資差距疫情後維持穩定、未見拉開（Anthropic；Hacker News 47 分，2026-12-16）
 - **[公司動態] Anthropic Institute（2026-12-10，HN 71 分）：公布涵蓋 49 萬人的全球意見調查，全球最多人要求更安全的 AI、低收入國家最多人要更好的近用性**：北美、歐洲與東亞把安全放第一，非洲與拉丁美洲把近用性放第一；撒哈拉以南非洲認為 AI 太貴的比例是北美的四倍（[Anthropic Institute](https://institute.anthropic.com/your-thoughts-on-ai/)；Hacker News）

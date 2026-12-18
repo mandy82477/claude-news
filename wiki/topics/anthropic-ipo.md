@@ -3,15 +3,15 @@ page: "topics/anthropic-ipo"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 139
+days_since_news_subtree: 0
+inbound_links: 141
 attribution_count: 183
 attribution_last: "2026-12-16"
 top_source: "google-news"
@@ -31,12 +31,12 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **最新動態**（2026-12-16）
-> - **財務，僅標題可用**：Yahoo Finance 稱 Anthropic 燒錢規模達 1,250 億美元，問題被外界對 AI 的熱潮蓋過未受充分關注，燒錢組成與現金儲備均未附
-> - **治理與股權，僅標題可用**：CNBC 稱川普政府網路安全主管人選，曾協助五角大廈將 Anthropic 列入黑名單，後來卻投資了 Anthropic，投資時間點與金額均未附；監管面見 [[topics/anthropic-government-policy]]
+> **最新動態**（2026-12-18）
+> - **公司治理，僅標題可用**：Bloomberg 稱投資機構 Baillie Gifford 加碼 Anthropic 持股、同時續看好 Nvidia，加碼金額未附
+> - **IPO 前瞻，僅標題可用**：Barron's 稱 Anthropic 股價再度帶動 AI 類股集體上漲，Sandisk、Marvell 同步上漲
 
 **怎麼讀這頁：** 上半是現況（五格表、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
 
@@ -365,6 +365,11 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-18
+- **[公司治理，僅標題可用] Bloomberg：投資機構 Baillie Gifford 加碼 Anthropic 持股、同時續看好 Nvidia**：加碼金額未附（Google News/Bloomberg）
+- **[IPO 前瞻，僅標題可用] Yahoo Finance：分析師比較 Nvidia 與 Anthropic 到 2027 年底誰的股票表現較好**：具體評等與目標價未附（Google News/Yahoo Finance）
+- **[IPO 前瞻，僅標題可用] Barron's：Anthropic 股價再度帶動 AI 類股集體上漲，Sandisk、Marvell 同步上漲**：具體漲幅與因果機制未附（Google News/Barron's）
 
 #### 2026-12-15
 - **[財務，僅標題可用] Yahoo Finance：Anthropic 燒錢規模達 1,250 億美元，問題被外界對 AI 的熱潮蓋過未受充分關注**：燒錢組成與現金儲備均未附（Google News/Yahoo Finance）

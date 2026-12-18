@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-18
+
+> **本日熱度更新**（2026-12-18）
+> 新增 4 條：Quick Write（Claude Desktop beta 口述打字，🔥、⏳ 觀望）、Claude Code v2.1.352（`/code-review --stack`、MCP 單參數 deny/ask 規則、`pluginRedirects`，112 項更新，🔥🔥🔥、⚡ 有條件推薦）、Model router beta（Claude Enterprise，Organization settings > Models 開啟 Auto，🔥、⏳ 觀望）、MCP Tasks beta（Claude Managed Agents，async_tools 設 enabled，🔥、⏳ 觀望）。另把既有「Claude Code 回應 MCP 伺服器事件」補上今天才查到的開啟方式（`CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1`，需 v2.1.345+），不算新條目。三條新熱度皆僅 🔥🔥🔥 或以下，「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-17）
 > 本日無新功能：v2.1.351 官方 release notes 僅標「錯誤修復與穩定性改進」；anthropic-sdk-python v2.22.0 新增 Bedrock IAM 呼叫類型等項目，但無破壞性變更；build flags 連續第 5 版出現名稱解析異常，暫無法判讀新旗標內容。「⭐ 現在值得跟的三件」維持不動。
@@ -54,6 +57,10 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Quick Write**（Claude Desktop beta，macOS／Windows／Linux X11 口述打字，Free／Pro／Max／Ultra） | 2026-12-17 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude Code v2.1.352**（/code-review --stack、MCP 單參數 deny/ask、pluginRedirects，112 項更新） | 2026-12-17 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Model router**（Claude Enterprise beta，Organization settings > Models 開啟 Auto） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
+| **MCP Tasks**（Claude Managed Agents beta，async_tools 設 {"type": "enabled"}，最長 24 小時背景任務） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code `/buddy` 限時回歸**（4 月下架的終端機小生物，Pro／Max／Ultra 可用到 2027-01-03） | 2026-12-15 | 🔥🔥🔥 | ⚡ 有條件推薦 | 限時開放 |
 | **Claude Code 回應 MCP 伺服器事件**（beta，官方徵求回饋，開啟方式未載） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude 個人檔案與使用者名稱開放 Max**（beta，原僅 Ultra） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
@@ -240,7 +247,7 @@
 
 | 日期 | 事件 | 到期後 | 你該做的決定 |
 |------|------|--------|------|
-| 本表目前無進行中的倒數 | — | — | — |
+| 2027-01 | 舊版 QuickBooks connector 停用（[官方公告](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)，2026-12-11） | 舊 connector 無法再用 | 用 QuickBooks 記帳的人改切新版 Intuit QuickBooks 外掛，細節見 [[topics/anthropic-partnerships-compute]] |
 
 > Sonnet 4.5（`claude-sonnet-4-5-20250929`）API 退役已生效並移出本表（2026-12-02 複查官方[模型棄役頁](https://platform.claude.com/docs/en/about-claude/model-deprecations)：Claude API／AWS 上 Claude Platform／Microsoft Foundry 均已於 2026-11-30 如期退役，請求該模型現已回 404；Bedrock 仍可用但列為 deprecated、自訂時程）；仍在用的人遷移至 `claude-sonnet-5-5`，詳見 [[entities/pricing]]。
 > 11-20 的 Claude Data Enterprise 預設開啟已生效並移出本表：官方文章（[來源](https://claude.com/resources/articles/sheets-whiteboards-data)，2026-11-21 複查）確認「turns on by default on November 20, 2026」如期發生，未延期；Whiteboards、Sheets 仍預設關，細節見 [[entities/claude-workspace-suite]]。
@@ -293,6 +300,80 @@
 
 ## 🆕 最新功能（2026-12）
 
+### Quick Write（Claude Desktop 口述打字，beta）
+**發布：** 2026-12-17 | **狀態：** Beta（Free／Pro／Max／Ultra）
+
+**是什麼：** Claude Desktop（macOS／Windows／Linux X11）新增口述輸入，說的話轉文字打進其他 App 的游標處。
+
+**為何熱：** 與 12-15 上線的 Claude Code 語音對話同屬本週密集推出的語音功能；目前僅官方公告，尚無社群實測或互動數據。
+
+**現在要試嗎：** 常在 Claude Desktop 口述輸入文字者可試；裝置政策（Claude device policy）管控的電腦預設關閉，暫不適用。
+
+**快速上手：**
+```
+Claude Desktop → Settings > Desktop app > Quick write > 開啟 Dictate anywhere
+```
+（macOS 需另外核准 Accessibility 與麥克風權限）
+
+**注意事項：** Beta 階段；裝置政策下預設關閉，開啟條件原文截斷。
+
+---
+
+### Claude Code v2.1.352：堆疊審查、MCP 單參數權限規則、pluginRedirects
+**發布：** 2026-12-17 | **狀態：** 正式發布
+
+**是什麼：** 一次納入 112 項更新的大版本：`/code-review --stack` 一次複查整疊堆疊分支（依分支分組發現，`--comment` 可逐分支留言）；settings 檔新增 MCP 工具單一參數層級的 deny/ask 規則（如 `mcp__github__create_pull_request(repo:acme*)`）；新增 `pluginRedirects` managed setting，讓組織把使用者導向自管市集審核過的外掛版本。同版修復背景 subagent 恢復失敗、`claude -p` 只取回答結尾、worktree 刪除誤刪掛載磁碟等既有問題。
+
+**為何熱：** 本站 12-18 才完整收到這版，是近期份量最大的一次更新；[GitHub Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) 原始統計共 112 項。
+
+**現在要試嗎：** 疊分支開發、用 stacked PR 流程的人可直接升級拿 `--stack`；企業管理員想收斂外掛來源可評估 `pluginRedirects`；一般使用者修復項目值得升級但無急迫性。
+
+**快速上手：**
+```
+claude update
+/code-review --stack --comment
+```
+
+**注意事項：** `pluginRedirects` 與 MCP 單參數權限規則細節未附完整語法，待官方文件補充；完整 112 項清單見官方 Release。
+
+---
+
+### Model router（beta，Claude Enterprise）
+**發布：** 2026-12-14 | **狀態：** Beta（限 Claude Enterprise）
+
+**是什麼：** 符合資格的 Claude Enterprise 組織管理員可在 Organization settings > Models 開啟 Auto，由系統替每個新對話自動挑選模型與推理強度，目前僅限整合後的 Claude 體驗介面。
+
+**為何熱：** 解決管理員「不想每次手動幫使用者選模型」又要控帳單的痛點；暫無社群實測回饋。
+
+**現在要試嗎：** 在意帳單又不想逐一教使用者選模型的 Enterprise 管理員可先開給部分使用者試；一般 Pro/Max/Team 使用者無法使用。
+
+**快速上手：**
+```
+Organization settings > Models > 開啟 Auto
+```
+
+**注意事項：** 路由依據（怎麼決定用哪個模型／推理強度）官方未附演算法細節；僅限整合後的 Claude 體驗介面，不含 Claude Code。
+
+---
+
+### MCP Tasks（beta，Claude Managed Agents）
+**發布：** 2026-12-14 | **狀態：** Beta
+
+**是什麼：** 在 Claude Managed Agents 中，MCP 伺服器可把長呼叫當 MCP Task 執行最長 24 小時，agent 同時繼續工作並回覆訊息。
+
+**為何熱：** 補上 Managed Agents 與慢速外部工具整合時「卡住等結果」的缺口。
+
+**現在要試嗎：** 用 Managed Agents 串慢速外部工具（如長時間資料查詢）的開發者可先試；一般 Claude Code 使用者用不到（屬 Platform API 功能）。
+
+**快速上手：**
+```
+建立 session 時設定 async_tools = {"type": "enabled"}
+```
+
+**注意事項：** 僅限 Claude Managed Agents（Claude Platform），非 Claude Code CLI 功能；詳細 API 介面見官方文件。
+
+---
+
 ### Claude Code `/buddy` 限時回歸
 **發布：** 2026-12-15（Help Center release notes） | **狀態：** 限時開放（到 2027-01-03）
 
@@ -318,17 +399,21 @@
 ---
 
 ### Claude Code 回應 MCP 伺服器事件（beta）
-**發布：** 2026-12-15（Help Center release notes） | **狀態：** Beta
+**發布：** 2026-12-15（Help Center release notes；2026-12-18 補 [Claude Changelog](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code) 開啟方式） | **狀態：** Beta（Pro／Max／Ultra）
 
-**是什麼：** 讓 Claude Code 對 MCP 伺服器送來的事件做出反應，不必等你下指令才去問伺服器。官方稱還在測試、徵求回饋。
+**是什麼：** 讓 Claude Code 對 MCP 伺服器送來的事件做出反應，不必等你下指令才去問伺服器（例如建置完成即可直接接手）。官方稱還在測試、徵求回饋。
 
-**為何熱：** 官方 Help Center release notes 單一來源，暫無社群討論。
+**為何熱：** 讓 agent 從被動等指令轉為能對外部事件反應，呼應社群對「背景觸發」自動化的需求。
 
-**現在要試嗎：** 自己寫 MCP 伺服器、想讓 Claude Code 在外部狀態改變時自動接手的人可留意；一般使用者先觀望。
+**現在要試嗎：** 自己寫 MCP 伺服器、想讓 Claude Code 在外部狀態改變時自動接手的人可先試；一般互動式工作流用不到。
 
-**快速上手：** 官方 release notes 只有一句說明，開啟方式與支援的事件類型未載。
+**快速上手：**
+```
+CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 claude
+```
+（需 Claude Code v2.1.345 以上、本機終端機）
 
-**注意事項：** 適用方案、是否預設開啟、事件觸發會不會計入額度都未載。
+**注意事項：** opt-in 實驗性功能，需 MCP 伺服器端支援事件推送；詳細事件類型官方未完整列出；是否計入額度未載。
 
 ---
 

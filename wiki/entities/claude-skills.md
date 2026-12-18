@@ -4,15 +4,15 @@ kind: "entity"
 type: "feature"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-11-26"
-last_news_update: "2026-11-26"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
 matrix_role: "功能"
-days_since_news: 21
+days_since_news: 0
 parent: null
 children: "['entities/claude-skills-archive']"
 page_role: "hub"
-days_since_news_subtree: 21
+days_since_news_subtree: 0
 inbound_links: 12
 attribution_count: 20
 attribution_last: "2026-11-26"
@@ -32,11 +32,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（Capabilities；含 Plugins）
 **首次出現：** 2026-04-27
-**最後更新：** 2026-11-26
-**最後新聞更新：** 2026-11-26
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **最新動態**（2026-11-26）
-> MCP 伺服器可提供技能（beta，v2.1.332），`/` 選單顯示 `server:skill`；TechRepublic、Dataconomy、Crypto Briefing、VentureBeat 等至少 4 家媒體 11-25／26 跟進報導，機制詳見 [[entities/claude-code-features#核心功能]]。
+> **最新動態**（2026-12-18）
+> Plugins API 正式發布（12-14，Claude Enterprise 管理員可程式化列出、發布、選版本、設定使用權限）；可用既有 Claude 帳號登入或註冊支援的 plugins，免另建帳號（12-16，beta）。
 
 ---
 
@@ -96,6 +96,8 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 | | v2.1.178：Skills 在巢狀子 Agent 中可正常運作（搭配新版 `Tool(param:value)` permission 語法） | 2026-06-16 |
 | 官方設計指南 | 《Lessons from building Claude Code: How we use skills》——內部數百個 Skills 的實戰心得 | 2026-06-05 |
 | | 《七種指令傳遞方法》——Skills 與 CLAUDE.md/rules/subagents/hooks/output styles/system prompt append 六層控制的定位框架 | 2026-06-21 |
+| 分享／同步機制 | Plugins API 正式發布：Enterprise 管理員可程式化列出組織外掛、發布新外掛與版本、選擇成員取得的版本、設定使用權限 | 2026-12-14 |
+| 分享／同步機制 | 可用既有 Claude 帳號登入或註冊支援的 plugins，免另建帳號（beta，僅限帳號建立與登入） | 2026-12-16 |
 | 分享／同步機制 | Apple 推出官方 Xcode plugin 加入 Claude Code 外掛市集，累積達 317 款（FourWeekMBA 報導，無官方公告連結） | 2026-11-09 |
 | | Agent Skills 標準捐贈給新成立的 Agentic AI Foundation（AAIF），治理權轉移；逾 70 平台已整合 | 2026-10-22 |
 | | Google News 轉述 Claude Marketplace 上線，逾 2,000 個 connector／plugin，無官方公告連結；企業合作面見 [[topics/anthropic-business]] | 2026-09-27 |
@@ -135,6 +137,8 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 
 ## 參考來源
 
+- [Claude Changelog: Plugins API is now generally available](https://claude.com/changelog/plugins-api-is-generally-available)（2026-12-14）
+- [Claude Changelog: Sign in to plugins with your Claude account](https://claude.com/changelog/sign-in-with-claude-is-now-available)（2026-12-16）
 - [Anthropic Adds Skills Over MCP To Claude And Claude Code Beta](https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5)（Dataconomy，2026-11-26）
 - [Apple's Xcode Plugin Joins Claude Code's 317-Plugin Lineup](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFp0THNwNVNHTXNOeko5aDRjdjRWTjlFZ29odVpwNEJuR3p1dW1XeUdFd2pkeHhKbFJhbXRGT0tfUzZoUnJBWGd2UnBDSGkyaFhTQ3JHWHB2Q3FfLUthOVZUdTg5UmZvY0loZ3lYRTVUVkIweEZrc2FEeVJRMTFwTEMxUFJSSm9RT04yOQ?oc=5)（FourWeekMBA，2026-11-09，無官方公告連結）
 - [Anthropic Blog: Donating Agent Skills to the Agentic AI Foundation](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation)（2026-10-22）
@@ -152,6 +156,8 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-16 | 可用既有 Claude 帳號登入或註冊支援的 plugins，免另建帳號（beta） |
+| 2026-12-14 | Plugins API 正式發布：Enterprise 管理員可程式化列出、發布、選版本、設定使用權限 |
 | 2026-11-25 | MCP 伺服器可提供技能（beta，v2.1.332），`/` 選單顯示 `server:skill`；TechRepublic 等至少 4 家媒體 11-25／26 跟進報導 |
 | 2026-11-09 | Apple 推出官方 Xcode plugin，加入 Claude Code 外掛市集，累積達 317 款（FourWeekMBA，無官方公告連結） |
 | 2026-10-22 | Agent Skills 捐贈給新成立的 Agentic AI Foundation（AAIF），治理權轉移；逾 70 個平台已整合此標準 |

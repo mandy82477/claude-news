@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-15"
-last_news_update: "2026-12-15"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 17
 attribution_count: 33
 attribution_last: "2026-12-15"
 top_source: "topic-watch"
-pending_count: 12
+pending_count: 13
 pending_overdue: 4
 pending_next_review: "2026-12-19"
 pending_signalled: 0
@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家產品的注入漏洞與防法另收在 [[topics/ai-agent-safety-injection-defense]]。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-12-12：已拆，切出 [[topics/ai-agent-safety-injection-defense]]（他家產品事件＋防法、教學、評測），掛 [[topics/ai-agent-safety]] 下當姊妹頁。判準：主角是某一款非 Claude 產品、或內容在講怎麼防與怎麼評測 → 那頁；代理讀得到的新載體、點名 Claude 會中、自我擴散 → 本頁。落選：① 當本頁的子頁（本頁會變母頁，事件流要全部下沉且限 300 行，剩下的 Claude 系事件又得另開一頁）；② 只切防法教學（他家產品約 100 行留在本頁，拆完仍近 600 行）；③ 另切自我複製（約 90 行，太薄）。 %%
 
-> **發票裡藏提示注入，鎖定信件處理 agent**（2026-12-15）
-> OrcaRouter 報導一張 8.8 萬美元發票裡藏著鎖定信件處理 agent 的提示注入攻擊，僅標題可用，攻擊鏈細節未載，詳見技術彙整。
+> **電子郵件藏指令攻擊面再擴大：40 種藏匿位置盤點**（2026-12-18）
+> Security Boulevard 盤點信件裡可藏提示注入指令的 40 種位置，延續 12-15 發票案例，僅標題可用，詳見技術彙整。
 ---
 
 ## 摘要
@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **收斂點十月沒變**：代理把外部內容當可信輸入，沒有一層在問「這段文字憑什麼可信」（8 則訊號見下節表）。
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
-- **十二月新增五種來源（皆僅標題可用，收斂點未變）**：pentest agent ARTEX 由注入升級為遠端執行（12-01）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 自己內建的隱藏指令被 agent 當成攻擊（12-11）、發票裡藏指令鎖定信件處理 agent（12-15）。
+- **十二月新增六種來源（皆僅標題可用，收斂點未變）**：pentest agent ARTEX 由注入升級為遠端執行（12-01）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 自己內建的隱藏指令被 agent 當成攻擊（12-11）、發票裡藏指令鎖定信件處理 agent（12-15）、電子郵件可藏指令的 40 種位置盤點（12-18）。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
 - **防法沒有第三方量測，自我複製沒有在野案例**：防法逐項對照見 [[topics/ai-agent-safety-injection-defense#防法與有沒有人量過]]；自我複製最深仍是官方實驗室實測（10-12）。
 - **你的選項**：讀外部內容時關掉 Auto，或改在沙箱裡跑；別讓 agent 自動讀你沒建立的檔案（Downloads、解壓來的 repo、陌生 MCP 回應）。
@@ -100,6 +100,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]，他家產品的漏洞與防法、教學見 [[topics/ai-agent-safety-injection-defense]]。
 
 ### 2026-12
+
+#### Security Boulevard（Topic Watch）：盤點電子郵件裡可藏提示注入指令的 40 種位置（2026-12-18 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Security Boulevard（12-17 18:14 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導整理電子郵件裡可用來藏提示注入指令的 40 種位置，稱為目前最完整的一份攻擊面盤點；具體位置清單、是否涉及 Claude 或哪些 email agent 受影響均未見報導
+- **性質判斷**：延續 12-15 OrcaRouter 發票藏指令鎖定信件處理 agent 的新載體系列，本則首見系統性盤點電子郵件載體本身而非單一攻擊案例；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」追加一句
+- **你能先做什麼**：讓 agent 處理信件前，留意附件、簽名檔、隱藏文字與標頭等常見藏指令位置，不只看信件主體
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體位置清單與是否涉及 Claude 均未見報導，訊號強度低
+- ❓ **待查證**（標 2026-12-18｜查 Security Boulevard、hide an instruction｜複 2027-01-01）｜**40 種位置清單與受影響 email agent**：僅標題可用，具體位置清單、是否涉及 Claude 或哪些 email agent 受影響均未見報導
 
 #### OrcaRouter（Topic Watch）：一張 8.8 萬美元發票裡藏著鎖定信件處理 agent 的提示注入（2026-12-15 新增，定向補抓，非 Claude 專屬）
 

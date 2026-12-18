@@ -3,10 +3,10 @@ page: "topics/community-tech-patterns"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 last_news_update: "2026-12-17"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['topics/community-cost', 'topics/community-guardrails', 'topics/community-integrations', 'topics/community-interfaces', 'topics/community-memory', 'topics/community-multi-agent', 'topics/community-skills', 'topics/community-tech-patterns-archive']"
 page_role: "hub"
@@ -32,11 +32,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-18
 **最後新聞更新：** 2026-12-17
 
-> **記憶、規格驅動開發、創意工具三子頁各添一則；母頁未歸類添語音操作電腦 harness**（2026-12-17）
-> - [[topics/community-memory]] 添 RooAGI/Membrick：只檢索「目前還成立」狀態的持久記憶層。
-> - [[topics/community-guardrails]] 添 Druthulu/ProjectArchitect：想法到路線圖到完成專案的固定流程。
-> - [[topics/community-creative-tools]] 添 PopostAI/popost：重製爆紅短影音與貼文的 agent 工具。
-> - 母頁未歸類添 icodehq/icode-dive：語音優先、本機運行的多 agent 電腦操作 harness。
+> **Multi-agent 架構新增雙 agent 分工案例；Plugin / MCP 整合新增跨伺服器指令遵從實測**（2026-12-18）
+> - [[topics/community-multi-agent]] 添一週複刻 Apple IIe ROM 案例：一個 Claude 實例負責實作、另一個負責驗證比對。
+> - [[topics/community-integrations]] 添 dev.to 實測：三個 MCP 伺服器互喊「先查我」，Claude Code 與 Codex 全部照查。
 
 ---
 
@@ -81,12 +79,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 收哪幾類 | 最後動態 |
 |---|---|---|---|
-| [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-09 |
+| [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-18 |
 | [[topics/community-memory]] | 怎麼讓 agent 跨 session 記得專案、CLAUDE.md 怎麼寫才會被照做、context 怎麼不被撐爆 | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-17 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-15 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-15 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-12-17 |
-| [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-12-16 |
+| [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-12-18 |
 | [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-12-17 |
 | [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼 | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-14 |
 

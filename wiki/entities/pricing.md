@@ -4,8 +4,8 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
 days_since_news: 0
 parent: null
@@ -32,17 +32,14 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-17）
-> - **蘋果內購 Max 20x 訂閱被誤判為 Pro 方案，額度未正確套用**：事故細節與處理進度見 [[entities/pricing-incidents]]
-> - **Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落**：同日 CRN 報導 Claude 經銷商（reseller）方案於亞洲首波上線，兩者時間點相符，推測為同一發布的官方頁面與媒體報導兩種呈現（推論），詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
-> - **Claude Auto（模型路由器）讀前 2,000 字元自動選模型是否省錢，尚無官方文件可查證**：單一來源（dev.to，1 讚）稱 12-14 於 Claude Enterprise beta 上線，詳見 [[entities/pricing#還沒確定的計費變動]]
-> - **官方選模型建議改向「先 Opus、後 Sonnet」**：定價文件把「依任務難度選模型」改成「多數工作先用 Opus 5.5、再靠較低 effort level 的 Sonnet 5.5 降成本」，詳見 [[entities/pricing#模型 API 定價現況]]
-> - **Team 方案 Max 20x 等級提案持續延燒**：GitHub Issue #47509 累積至 212 👍、79 則留言，官方未回應，詳見 [[entities/pricing-history#最近三個月變了什麼]]
-> - **Max 5x 續訂扣款後遭停用（Issue #5088）留言數增至 192、👍 70**：延燒逾 3 個月官方仍無回應，詳見 [[entities/pricing-incidents]]
+> **最新計費政策異動**（2026-12-18）
+> - **Plans & Pricing 頁正式收錄 Claude Sheets，Whiteboards／Motion 不再標示「(beta)」**：對應官方同日公告兩者轉為正式發布，詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
+> - **Tags 擴大至 chat、Claude Code session、Cowork task（beta），不再限專案**：詳見 [[entities/pricing#當前生效的計費規則]]
+> - **Project tags 開放 Admin API 管理（beta）**：Enterprise 可用自己的系統設定 tag，不必人工操作，詳見 [[entities/pricing#當前生效的計費規則]]
 
 ## 現況
 
@@ -55,7 +52,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[entities/pricing-incidents]] | 帳單出錯、額度掉得快：官方認了沒、現在還在不在、你能先做什麼 | 2026-12-12 |
-| [[entities/pricing-history]] | 價格、方案與促銷什麼時候變的，最近三個月改了什麼 | 2026-12-16 |
+| [[entities/pricing-history]] | 價格、方案與促銷什麼時候變的，最近三個月改了什麼 | 2026-12-18 |
 
 2026-04～06 的原始條目與已暫停的計費切割風波在 [[entities/pricing-archive]]。
 
@@ -79,6 +76,8 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 ### 方案細節
 
+- **Plans & Pricing 頁正式收錄 Claude Sheets、Claude Motion，Whiteboards／Motion 的「(beta)」標示消失（2026-12-18 diff 偵測）**：對應官方同日公告兩者轉為正式發布，計費規則是否因此變動未載，沿革見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
+- **Claude profiles／用戶名稱（beta）擴大至 Max 方案（2026-12-15）**：原僅 Ultra 可用，Max 訂閱戶現可設 @用戶名並於 claude.ai/u/你的用戶名 分享 artifacts（[Claude Changelog](https://claude.com/changelog/claude-profiles-on-max-plans)）
 - **Plans & Pricing 頁新增「Claude Duet」段落（private beta，邀請制，2026-12-10）**：內含於 Pro、Max、Ultra、Team 方案，與其他 Claude 用量共用同一份方案上限，無獨立配額或額外計費（[claude.com/pricing](https://claude.com/pricing)，diff 偵測）
 - **定價頁文案重新列出既有規則（2026-11-23）**：Pro 條列寫明「Fable 以用量額度支付」、Max 寫明「Fable 內含（至多半週額度）」與「每月 $100 API 額度」；與本頁表格數字一致，屬文案重新確認、非新規則（[claude.com/pricing](https://claude.com/pricing)）
 - **Plans & Pricing 頁新增 Extensions「Claude in Chrome」段落（2026-10-21 diff，同日查證）**：僅「Claude for Chrome」改名，方案可用範圍（Pro 以上）與定價不變
@@ -190,6 +189,8 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
+- **✅ 2026-12-14 Claude Changelog｜Tags 擴大至 chat、Claude Code session 與 Cowork task（beta），不再限專案**：於訊息框 + > Tags 或打 `/tags` 加成本代碼（如 CC-1042），Enterprise 管理員可依標籤查各項工作花費，延續 11-08 僅專案可標的規則（[Claude Changelog](https://claude.com/changelog/tags-on-chats-and-sessions-beta)）
+- **✅ 2026-12-10 Claude Changelog｜Project tags 開放 Admin API 管理（beta）**：Enterprise 組織可用自己的系統設定 claude.ai 專案的 tag，不必人工操作，依既有成本中心或 client-matter 代碼分組用量與成本報表（[Claude Changelog](https://claude.com/changelog/project-tags-admin-api-beta)）
 - **✅ 2026-12-02 官方定價文件新增說明｜Bedrock 上 Managed Agents 改由 AWS 按 session 計費，本頁規則不適用**：透過 Bedrock 跑 Managed Agents 要看 AWS 帳單，非本頁 token＋session-hour 規則（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，12-02）
 - **✅ 2026-11-23 Claude Ship 三個 PR agent 按 token 扣組織 usage credits，不含在方案用量內**：Approvals observe 模式也計費；開之前先設 PR Steward 花費上限。見 [[entities/claude-ship#收費]]（[官方](https://code.claude.com/docs/en/claude-ship)，11-29）
 - **✅ 2026-11-17 Linked Billing 公開測試上線**：第三方 app 的客戶可用自己的 Claude organization 付該 app 的 API 用量；SDK 同步支援，Railway、Harness（Cosmos）同日宣布採用（來源：[release notes](https://platform.claude.com/docs/en/release-notes/api)、[billing connections](https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections)，查證 2026-11-17）：

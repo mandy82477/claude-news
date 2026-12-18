@@ -4,8 +4,8 @@ kind: "entity"
 type: "feature"
 status: "active（初期，體驗粗糙）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-17"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
 matrix_role: "功能"
 days_since_news: 0
@@ -32,16 +32,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（產出物；含 Dashboards、Motion）
 **首次出現：** 2026-04-27
-**最後更新：** 2026-12-17
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **最新工具動態**（2026-12-17）
-> Help Center release notes 新增一條（12-15）：Design 與 Slides 在 Claude Desktop 的第三方整合全面開放使用；官方未附範圍細節。
+> **最新工具動態**（2026-12-18）
+> Help Center release notes 新增一條（12-17）：Claude Motion 正式轉為 GA；官方未附範圍細節。
 
 ---
 
 ## 現況
 
+- **12-17 新增一條官方 release notes**：[Help Center](https://support.claude.com/en/articles/12138966-release-notes) 稱 Claude Motion 正式轉為正式發布（GA）；官方未附範圍細節，待補。
 - **12-15 新增一條官方 release notes**：[Help Center](https://support.claude.com/en/articles/12138966-release-notes) 稱 Design、Slides 在 Claude Desktop 第三方整合全面開放使用（GA）；涵蓋範圍未附，待補。
 - 11-11～12-14 間無新動態（2026-12-12 查核），獨立設計介面 12-14 關閉已是 09-17 公告的既定事項。
 
@@ -64,7 +65,7 @@ Claude Design 是 Anthropic 推出的 AI 設計工具功能，旨在讓 Claude �
 - **可稽核**：每張圖顯示背後的查詢與上次更新時間；點數字看查詢，也可請 Claude 解釋。
 - **用量**：算進方案用量上限。定位是快速探索型問題，深入分析官方建議送到別的工具。
 - **交接對象**：Amplitude、Grafana、Hex、Mixpanel、Omni、PostHog、Sigma 等；Looker、monday.com、Tableau 標「即將推出」。
-- **Claude Motion（beta）**：Team／Enterprise 可用，訊息框輸入 `/motion`。Claude 寫程式碼把文字、圖表、圖形做成短動畫，可下載 MP4。
+- **Claude Motion（2026-12-17 起正式發布，原 beta）**：Team／Enterprise 可用，訊息框輸入 `/motion`。Claude 寫程式碼把文字、圖表、圖形做成短動畫，可下載 MP4。
 - **Motion 不是影片生成**：官方明說不使用影片生成模型，沒有生成畫面或 AI 人物；字、數字、時間點都可改。
 - **管理員開關**：Enterprise 預設關閉，擁有者到 Organization settings > Artifacts 開，可用自訂角色限定群組。
 - **未載**：資料量或圖表數上限、分享後對方的權限，說明中心都沒寫。
@@ -112,6 +113,7 @@ Dashboards 轉正式版並更名 Claude Data，另新增 Whiteboards、Sheets �
 
 ## 歷史記錄
 
+- 2026-12-17：Claude Motion 正式轉 GA（Help Center release notes，官方未附範圍細節）
 - 2026-11-11：Dashboards 轉正式版更名 Claude Data，新增 Whiteboards、Sheets（beta）；後續追蹤移至 [[entities/claude-workspace-suite]]
 - 2026-10-23：官方查證 Claude Code 端 `/design` 等範本現為 beta（非 research preview），需 v2.1.265+，Enterprise 由 Owner 逐項開（[來源](https://code.claude.com/docs/en/artifacts)）
 - 2026-10-08：官方發布 Claude Dashboards 與 Claude Motion（beta）；Design、Docs、Slides 脫離 beta；獨立站訂 2026-12-14 關閉（2026-10-11 查證）

@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-17"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 0
@@ -18,8 +18,8 @@ attribution_count: 879
 attribution_last: "2026-12-17"
 top_source: "github-issues"
 pending_count: 11
-pending_overdue: 1
-pending_next_review: "2026-12-18"
+pending_overdue: 4
+pending_next_review: "2026-12-19"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -33,11 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
 **最後更新：** 2026-12-18
-**最後新聞更新：** 2026-12-17
+**最後新聞更新：** 2026-12-18
 
-> **最新動態**（2026-12-17）
-> - **版本**：v2.1.351 官方僅標「錯誤修復與穩定性改進」，細節未附，詳見 [[entities/claude-code-releases|版本]]。
-> - **功能用法**：桌面版文件新增多個 MCP 工具類別說明（瀏覽器操作、電腦操作、Chrome 外掛等）與「從置中的提示框開始一個 session」操作，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-18）
+> - **版本**：v2.1.352 一次納入 112 項更新，是近期最大一版，詳見 [[entities/claude-code-releases|版本]]。
+> - **已知問題**：新增 Desktop 登入循環（#22685）；官方自動關閉機制回報（#87647）揭露部分「官方尚未回應」其實是被自動關閉，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **功能用法**：桌面版文件新增「Move a chat to Claude Code」搬移對話說明，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -68,9 +69,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-17 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-17 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-17 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-18 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-18 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-18 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現況
@@ -82,7 +83,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 含先前只有 latest 才有的寫入邊界設定（`blockWritesOutsideWorkingDirectories`，2.1.314）
   - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設模型（2.1.321）
   - **升上 stable 這一步本身就會改到既有行為**，升之前先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
-  - latest 多出來的是 2.1.333–348 的新功能（含 v2.1.340 自家雲端帳單破壞性變更、v2.1.346 macOS `sandbox.allowNewRepositories`、v2.1.347 新增 `/eval-builder`），逐版與通道見 [[entities/claude-code-releases]]
+  - latest 之後多出來的是 2.1.333–352 的新功能（含 v2.1.340 破壞性變更、v2.1.352 新增 `/code-review --stack` 等 112 項），逐版與通道見 [[entities/claude-code-releases]]
 
 **近期平台與文件異動：**
 
@@ -113,7 +114,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - `support.claude.com`／`code.claude.com` 週更與 changelog 均未見此項，僅媒體轉述；查證 2026-09-26，2026-12-05 再查仍無
   - 官方僅見 Desktop 的「Your usage limits」卡與 Claude Code 設定頁，為不同介面（[Cowork changelog](https://claude.com/docs/cowork/changelog)）
   - 2026-10-31 複查 Help Center release notes（9 月條目 09-01／10／15／16／22／25／28，無此項）、`code.claude.com/docs/en/mobile.md` 與 changelog 仍無，結論不變。
-- ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21｜訊 2026-12-15）｜**TestingCatalog、Crypto Briefing 同日報導 Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：路由依據與涵蓋模型未附，12-15 官方文件同步提及。
+- ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21｜訊 2026-12-18）｜**Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：12-14 官方已公告進入 beta，見 [[entities/cowork]]。
 - ❓ **待查證**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2026-12-18）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
 - ❓ **待查證**（標 2026-12-04｜查 Vercel、extraction｜複 2026-12-18）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
 - 🔎 **查無官方**（標 2026-12-04｜查 security-review、deprecated｜複 2026-12-18）｜**Release notes 大改版移除 `/security-review`、1M context 等段落**：新增段落見 [[entities/claude-science]]、[[entities/managed-agents]]；移除原因未載。

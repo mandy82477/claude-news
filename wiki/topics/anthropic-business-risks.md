@@ -3,14 +3,14 @@ page: "topics/anthropic-business-risks"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-16"
-last_news_update: "2026-12-16"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 24
 attribution_count: 39
 attribution_last: "2026-12-16"
@@ -31,11 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-16
-**最後新聞更新：** 2026-12-16
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **最新動態**（2026-12-16）
-> - **商業模式，僅標題可用**：CNBC 報導第三方 AI agent 測試新創完成 2 億美元融資輪，與 OpenAI、Anthropic 的 rogue agent 安全事件相關，公司名稱與融資細節未附；安全事件面見 [[topics/ai-agent-safety]]
+> **最新動態**（2026-12-18）
+> - **商業風險，僅標題可用**：Reuters 報導 AI 新創 Mercor 今年第二度遭網路攻擊，Anthropic 先前曾因資安疑慮暫停與其合作
 
 ---
 
@@ -220,6 +220,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 
 | 訊號 | 說明 | 來源 | 來源等級 |
 |------|------|------|------|
+| Claude Conjectures：最高 $1 億美元經費供科學家驗證 AI 生成的生物學假說 | Claude 掃描公開科學數據兩個月，產出數萬筆候選發現並開放目錄，同時提供經費讓科學家驗證 | [Anthropic](https://www.anthropic.com/conjectures)，2026-12-17 | 官方一手 |
 | 第三方 AI agent 測試新創完成 2 億美元融資輪，與 OpenAI、Anthropic 的 rogue agent 安全事件相關 | CNBC 報導該新創與兩家公司的 rogue agent 安全事件有關聯，公司名稱與融資細節未附；安全事件面見 [[topics/ai-agent-safety]] | Google News/CNBC，2026-12-15 | 一級媒體 |
 | 著作權和解案首波賠付金額確認：Bloomsbury 獲 £7.2m（泰晤士報）／€8.6m（Euronews）| The Times、Euronews 跟進報導首波具體賠付金額，均稱歷史紀錄，後續還有更多賠償 | The Times、Google News/Euronews.com，2026-12-07 | 一級媒體 |
 | 訂閱補貼社群估算 13–40 倍 | 三個方法論（token-xray／modelplane.ai／Quesma）指向同一量級，最新 2026-09-06 | 社群計算，2026-05-28～09-06 | 社群估算 |
@@ -249,6 +250,9 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-18
+- **[商業風險，僅標題可用] Reuters：AI 新創 Mercor 證實今年第二度遭網路攻擊，Anthropic 先前曾因資安疑慮暫停與其合作**：攻擊手法與規模均未附（Google News/Reuters）
 
 #### 2026-12-15
 - **[商業模式，僅標題可用] CNBC：第三方 AI agent 測試新創完成 2 億美元融資輪，與 OpenAI、Anthropic 的 rogue agent 安全事件相關**：公司名稱與融資細節未見報導，安全事件面見 [[topics/ai-agent-safety]]，詳見「這些數字是誰說的」（Google News/CNBC）

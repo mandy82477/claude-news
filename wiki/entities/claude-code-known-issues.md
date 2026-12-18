@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-17"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-17
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-17）
-> 新增一則 💰 計費回報：Apple 內購訂閱 Max 20x 仍被辨識為 Pro 方案（#98134）；三則既有高互動回報互動數更新（#2254、#38536、#60705）。
+> **最新動態**（2026-12-18）
+> 新增兩則：🔐 組 Desktop macOS 登入循環（#22685）、🧠 組 GitHub 官方自動關閉機制回報（#87647，官方 11-26 已回應排除 has repro／data-loss／high-priority）；KaTeX regression（#65632）互動數更新。
 
 ---
 
@@ -48,6 +48,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **額度掉得快**：💰 組是逐條 issue 與互動數；官方認了沒、事故現在還在不在，見 [[entities/pricing#事故現在還在發生嗎]]。
 - **安全漏洞**：🛡️ 組只記 Claude Code 版本上的修補狀態；攻擊手法與事件證據在 [[topics/ai-agent-safety-product-vulns]] 與 [[topics/ai-agent-safety-prompt-injection]]。
 - **修在哪一版**：見 [[entities/claude-code-releases]]；issue 的留言數與讚數以本頁為準。
+- **「官方尚未回應」不一定等於沒人看**：官方自動關閉機制連標了「已重現」的回報都一併關閉逾 6,000 則；官方 11-26 已回應排除 has repro 等標籤（[#87647](https://github.com/anthropics/claude-code/issues/87647)）。
 
 ## 已知問題
 
@@ -184,7 +185,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**功能請求：Ctrl+Enter 換行快捷鍵與一般應用程式慣例衝突，應可自訂（GitHub issue #5064，累積 33 則留言、58 個讚，2026-10-08）**：使用者反映 Ctrl+Enter 用於換行與多數應用程式慣例衝突，呼籲新增可自訂快捷鍵設定；官方尚未回應或提供設定選項。
 - 🔴 **未修復**｜**功能請求：新增設定關閉自動把 IDE 目前選取內容塞進 context（GitHub issue #20944，累積 29 則留言、98 個讚，2026-10-08，本日反應數最高）**：使用者認為在大檔案或非相關選取情境下，自動帶入 IDE 選取內容反而干擾；官方尚未回應或提供設定選項。
 - 🔴 **未修復**｜**功能請求：複合 Bash 指令（`&&`、`|`、`;`、`||`）權限比對應拆解逐段核對，而非整串當單位判斷（GitHub issue #16561，累積 48 則留言、176 個讚，2026-10-06）**：目前權限比對機制把整串複合指令當成單一單位判斷，常導致需要重複核准；使用者呼籲拆解每個組成分別比對權限規則；官方尚未回應。
-- 🔴 **未修復**｜**行內 KaTeX 數學式（`$...$`）不再渲染，只有區塊式（`$$...$$`）仍正常，regression（GitHub issue #65632，累積 37 則留言、94 個讚，首見 2026-10-04，2026-10-31 互動數更新）**：聊天輸出中行內數學式停止渲染，僅區塊式維持正常，屬渲染回歸；官方尚未回應。
+- 🔴 **未修復**｜**行內 KaTeX 數學式（`$...$`）不再渲染，只有區塊式（`$$...$$`）仍正常，regression（GitHub issue #65632，累積 38 則留言、94 個讚，首見 2026-10-04，2026-12-18 互動數更新）**：聊天輸出中行內數學式停止渲染，僅區塊式維持正常，屬渲染回歸；官方尚未回應。
 - 🔴 **未修復**｜**1M context 三種機制靜默清除工具結果，未通知使用者（GitHub issue #42542，累積 30 則留言、11 個讚，2026-11-05 互動數更新）**：microcompact／cached microcompact／session memory compact；官方未回應。
 - 🔴 **未修復**｜**功能請求：新增使用者中斷（interrupt）時觸發的 Hook（GitHub issue #9516，28 則留言、69 個讚，2026-10-01）**：盼中斷時觸發 hook 供自動化流程感知並處理；與既有 PreToolUse／PostToolUse 等 hook 同屬時機缺口；官方未回應。
 - 🔴 **未修復**｜**SSE 串流無逾時機制導致無限掛起，ESC 無法完全取消（GitHub issue #33949，累積 40 則留言、25 個讚，2026-09-28，附修復提案）**：回報者稱已困擾使用者數月，引用 #26224、#6836 為佐證；與既有「Claude Code 卡住/凍結」（#26224）同屬掛起類但聚焦 SSE 逾時與 ESC 失效成因，暫分列；官方尚未回應。
@@ -356,10 +357,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**手機號碼驗證機制異常（GitHub issue #34229，累積 741 則留言、892 個讚，2026-07-16，全站已知問題今日互動量最高）**：使用者回報 Claude 帳號的手機號碼驗證流程出現問題；原文摘要於 preflight checklist 處被截斷，具體異常現象未知，僅能確認高互動量與「手機驗證」主題；官方尚未回應。見 [issue](https://github.com/anthropics/claude-code/issues/34229)
 - 🔴 **未修復**｜**Claude 全平台共通的帳號架構缺口——三平台各自提出多帳號管理訴求**：Mobile（[#36151](https://github.com/anthropics/claude-code/issues/36151)，1,097 讚、192 則留言，2026-12-15 更新）、Desktop（[#18435](https://github.com/anthropics/claude-code/issues/18435)，1,246 讚、228 則留言）、Web connector（[#27302](https://github.com/anthropics/claude-code/issues/27302)，636 讚、291 則留言，10-31 更新）皆缺多帳號支援；官方尚未回應。
 
-### 🔐 認證與登入（5 條未修復）
+### 🔐 認證與登入（6 條未修復）
 
 > 登入、OAuth、SSO 流程卡關的逐條清單，2026-11-22 從帳號管理、MCP 整合、服務穩定性三組歸攏；各條 issue 狀態 2026-11-22 以 GitHub 查證。
 
+- 🔴 **未修復**｜**Claude Desktop App（macOS v1.1.1520）陷入登入循環，每次啟動皆回「Invalid authorization」錯誤（GitHub issue #22685，累積 34 則留言、23 個讚，2026-12-17）**：magic link 登入亦無效；官方尚未回應。
 - 🔴 **未修復**｜**瀏覽器 OAuth 登入流程回 500 錯誤並於 15 秒逾時，無法完成驗證（GitHub issue #44271，累積 46 則留言、30 個讚，2026-11-16 互動數更新）**：issue 仍 open，官方尚未回應；與 #33238（DNS 無法解析）現象不同，分列追蹤。
 - 🔴 **未修復**｜**OAuth 登入出現 `timeout of 15000ms exceeded` 錯誤（GitHub issue #33213，累積 40 則留言、45 個讚，2026-11-30 首次記錄）**：症狀與 #44271、#33238 相近，是否同因未確認；重現環境與官方回應未載（細節未載）。
 - 🔴 **未修復**｜**已付費 Max 帳號登入成功卻因 `has_finished_claudeai_onboarding=false` 被導向新帳號 onboarding 流程（web／desktop／setup-token，第 10 次公開通報，累積 22 則留言，2026-08-29）**：回報者指出這是同一問題第 10 次被獨立公開通報，且首度在網路封包層級捕捉到觸發機制——已付費 Max 帳號登入驗證成功後，因帳號旗標 `has_finished_claudeai_onboarding=false`，被錯誤導向新帳號才需要的 onboarding 流程，涵蓋 web、desktop、setup-token 三種登入路徑；屬帳號狀態旗標與既有付費帳號判斷邏輯不同步的問題；官方尚未回應。

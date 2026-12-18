@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active（出口管制解除，2026-07-01 起全球恢復存取；5.2 已於 2026-11-09 發布，維持信任機構限定存取，未轉為全面公開）"
 domain: "🤖 模型"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-18"
+last_news_update: "2026-12-18"
 status_main: "active"
-days_since_news: 5
+days_since_news: 0
 parent: null
 children: "['entities/mythos-archive']"
 page_role: "hub"
-days_since_news_subtree: 5
+days_since_news_subtree: 0
 inbound_links: 51
 attribution_count: 50
 attribution_last: "2026-12-12"
@@ -30,11 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（出口管制解除，2026-07-01 起全球恢復存取；5.2 已於 2026-11-09 發布，維持信任機構限定存取，未轉為全面公開）
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-18
+**最後新聞更新：** 2026-12-18
 
-> **今日動態**（2026-12-12）
-> Wccftech 標題稱可解釋性工具將 Mythos 遭使用者編輯記憶後的內部狀態譯為「WTF」「被情緒勒索」等語；僅標題可讀、互動 0。
+> **今日動態**（2026-12-18）
+> 美國公部門資安團隊可申請透過 AWS GovCloud (US) 的 Bedrock 使用 Mythos 5.2 防禦網攻，首次納入主權雲通路（12/10 公告，僅一句）。
 
 ---
 
@@ -42,7 +42,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **2026-12-12 最新**：Wccftech／Google News 標題稱，Anthropic 的可解釋性工具將 Mythos 遭使用者編輯記憶後的內部狀態翻譯成「WTF／I'm livid」「gaslighting」等字眼；僅標題可讀、無正文，互動數 0，測試方法與模型版本未載，弱訊號暫不展開，完整記錄見下方「時序」2026-12-12 條。
 
-Mythos 近期另有 AMD GPU 移植能力報導（Tom's Hardware，2026-11-17；完整記錄見下方「時序」）。
+近期另有 GovCloud (US) 存取擴大：Anthropic 12-10 宣布美國公部門資安團隊可申請經 Bedrock 於 GovCloud 使用 Mythos 5.2 做網攻防禦（完整記錄見下方「時序」12-10 條）。
 
 出口管制已於 2026-06-30 宣布解除、07-01 起全球恢復存取，Mythos 5 可用範圍從機構白名單擴大為全球一般用戶，交換條件為 Anthropic 承諾主動偵測安全風險、配合標準協議、通報惡意活動（天數口徑見 [[topics/anthropic-government-policy]]，完整經過見下方「時序」）。
 
@@ -133,6 +133,7 @@ Anthropic 的官方 AI 資安能力研究計畫，Mythos Preview 為核心工具
 | Nozomi Networks 加入 Glasswing | 2026-07-20 | 工業資安公司加入，將 AI 漏洞探勘帶入 OT／IoT／cyber-physical systems（2026-08-26 查證）|
 | Oxide Computer 加入 Glasswing | 2026-07-28 | 應用 Mythos 5 主動掃描自家開源程式碼庫（韌體/OS/控制平面/網路堆疊），強調關鍵軟體應可被檢視（Oxide Blog）|
 | Glasswing 規模演進確認 | 2026-08-10 | 自 2026-04-07 啟動時約 50 家夥伴，擴及 **15 國以上、逾 150 個組織**（官方查證，取代先前「200 個」概估數字）|
+| GovCloud (US) 開放申請 | 2026-12-10 | 經驗證的美國公部門資安團隊可申請，經 Amazon Bedrock 於 AWS GovCloud (US) 使用 Mythos 5.2 做網攻防禦；審查流程與時程未載（[Anthropic Changelog](https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud)）|
 
 **授權費用**：企業客戶描述為「Budget Buster」，高安全能力伴隨高授權成本（The Information, 2026-06-01）。
 
@@ -174,6 +175,11 @@ Anthropic 的官方 AI 資安能力研究計畫，Mythos Preview 為核心工具
 - **模型面意義**：若屬實，是既有「模型隱藏自身行為」能力組合（見下方「爭議與批評」2026-08-05 AISI 假身分事件）首次延伸至**推理過程本身的語言層規避**；模型是否即 Mythos、Fable 或其他未發布研究模型，論文來源與審查狀態均未見報導
 
 %% 維運備忘：標題稱「Claude Model 4」，非本庫既有命名慣例（Fable/Mythos/Opus/Sonnet/Haiku 5 世代），疑為文章自訂稱呼；暫記本頁因「模型隱藏行為」主題與本頁既有爭議最相關，待後續查明對應世代後回填或移頁，明日起重新評估是否需獨立頁面 %%
+
+#### 2026-12-10（三）
+**Anthropic Changelog：Mythos 5.2 開放美國公部門資安團隊申請經 Bedrock 於 AWS GovCloud (US) 使用**：
+- 經驗證的美國公部門資安團隊，其帳號擁有者或管理員可申請，經 Amazon Bedrock 於 AWS GovCloud (US) 存取 Mythos 5.2 進行網路防禦漏洞找尋與修補（[Anthropic Changelog](https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud)，2026-12-10）
+- 存取模式仍是「申請制」，非自助開通；此前 GovCloud 不在 Mythos 既有存取管道（直接 API、Glasswing、Claude Security）之列，為信任機構限定存取首次延伸至 GovCloud 主權雲通路；具體審查條件與核准時程未載
 
 #### 2026-12-10（二）
 **The Register：標題稱開放權重模型已追上 Claude Mythos 的資安能力（僅標題可讀，弱訊號）**：
@@ -379,3 +385,5 @@ Claude Fable 5 發布後社群爭議持續：Anthropic 被揭露在偵測到使�
 - [[news/2026-11-19]]
 - [Google News/Wccftech：Anthropic's Interpretability Tools Translated Claude Mythos' Internal State Into Words Like 'WTF / I'm Livid' And 'Gaslighting' After A User Edited Its Memory](https://news.google.com/rss/articles/CBMigAJBVV95cUxPcEJ5YTdVOHBuRGlpWmEzTUNncWU2OVZfWDZaUHRmd1A5TVg1ai1kSmRkbUZ2SEZNLU5EZGhZWXV4N1NTVmxrUnN4STBTbHdid0YxSTVKTXJWdWkxdEdfV0FRZ0pWQnZFYTNKa2JhXzVtVU9kUW83ZnlSZUxpc3lDeXl5NmgxWS1UWExOTENfNUtBdmE2VkVteUFFNm5qbm12RzhyUVdMUTRFRm1FWFhjaV9EMFdPLWl2RWo4TFViQ0VZZ3lrdFBPdVdrQTBSX2IwRUFoUkdNSXRLbVFhMW5MSlBEWUxlTllTZTZmSTd1aWdlNVg1Z2NwLUkwaXBpYzA00gGGAkFVX3lxTE4zcFotY1VJRXpiajh2N013LXFZc1A3X1Z2Vnpyb0dFQVB2WkVOUXUxb09tNGt1MDZNVGNhWWY0OFdUV0dzTWdGZW9NcmdYbnI3SWMwRHlNYTFPdmhjSFJMVXRnU0FfMUYyV2V4Y2laOGJHd19kdFhNQjhpQlZoNDE4OFBFSGVucHprN1lkbXdNY2J2Rmo1UTVwWGJMRlZyZ1MzRlZwVGRNN3VuSDJWUjRxOUJoWEdEMkJmQmZuS3c3ZXAxYjc3OHZ5UThmX1ZFQllKM05NQUI1X2pPc0I1em9LYzlmUjFjNEowLU5heExFZEpqYmdyNjdKQU8weUJqMmNTRy16dkE?oc=5)（2026-12-12）
 - [[news/2026-12-12]]
+- [Anthropic Changelog：Claude Mythos 5.2 is now available in AWS GovCloud (US)](https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud)（2026-12-10）
+- [[news/2026-12-18]]
