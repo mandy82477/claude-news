@@ -12,8 +12,8 @@ children: "['topics/enterprise-tool-tracker-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 58
-attribution_count: 57
-attribution_last: "2026-12-04"
+attribution_count: 58
+attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0

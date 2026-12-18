@@ -389,11 +389,6 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新回報：Windows MSIX 更新常跳「檔案使用中」須重開機（#76357），Chrome 擴充套件在 macOS Edge 切分頁會關閉側邊面板（#30873）。",
   "sedimentedToday": [
     {
-      "id": "cowork",
-      "name": "Cowork",
-      "pageType": "entity"
-    },
-    {
       "id": "ai-eval-boundary-incidents",
       "name": "AI 評測越界事件",
       "pageType": "topic"

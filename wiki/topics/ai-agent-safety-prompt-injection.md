@@ -12,8 +12,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 17
-attribution_count: 33
-attribution_last: "2026-12-15"
+attribution_count: 34
+attribution_last: "2026-12-18"
 top_source: "topic-watch"
 pending_count: 13
 pending_overdue: 4

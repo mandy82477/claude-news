@@ -13,8 +13,8 @@ children: "[]"
 page_role: "root"
 days_since_news_subtree: 0
 inbound_links: 12
-attribution_count: 7
-attribution_last: "2026-12-17"
+attribution_count: 10
+attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0

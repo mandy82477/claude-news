@@ -14,8 +14,8 @@ children: "['entities/cowork-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 17
-attribution_count: 12
-attribution_last: "2026-11-22"
+attribution_count: 14
+attribution_last: "2026-12-18"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0

@@ -14,9 +14,9 @@ children: "[]"
 page_role: "root"
 days_since_news_subtree: 0
 inbound_links: 6
-attribution_count: 3
-attribution_last: "2026-10-23"
-top_source: "hn-repo-bridge"
+attribution_count: 5
+attribution_last: "2026-12-18"
+top_source: "claude-changelog"
 pending_count: 0
 pending_overdue: 0
 pending_next_review: null

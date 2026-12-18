@@ -13,8 +13,8 @@ children: "['entities/mythos-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 51
-attribution_count: 50
-attribution_last: "2026-12-12"
+attribution_count: 51
+attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 5
 pending_overdue: 1

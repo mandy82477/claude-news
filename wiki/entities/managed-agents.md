@@ -14,8 +14,8 @@ children: "['entities/managed-agents-archive']"
 page_role: "hub+child"
 days_since_news_subtree: 0
 inbound_links: 42
-attribution_count: 17
-attribution_last: "2026-12-09"
+attribution_count: 18
+attribution_last: "2026-12-18"
 top_source: "github"
 pending_count: 1
 pending_overdue: 0

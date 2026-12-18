@@ -14,8 +14,8 @@ children: "[]"
 page_role: "root"
 days_since_news_subtree: 0
 inbound_links: 14
-attribution_count: 2
-attribution_last: "2026-11-15"
+attribution_count: 3
+attribution_last: "2026-12-18"
 top_source: "anthropic-official"
 pending_count: 1
 pending_overdue: 0

@@ -12,8 +12,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 141
-attribution_count: 183
-attribution_last: "2026-12-16"
+attribution_count: 186
+attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0

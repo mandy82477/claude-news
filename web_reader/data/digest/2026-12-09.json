@@ -491,23 +491,7 @@
     }
   ],
   "preview": "Managed Agents：身分憑證測試中：Help Net Security、Unite.AI、Superpower Daily 等至少三家媒體報導，Anthropic 正 beta 測試讓每個 agent 有自己專屬的身分憑證，取代目前共用同一組 API 金鑰的做法（僅標題，細節未附）。",
-  "sedimentedToday": [
-    {
-      "id": "managed-agents",
-      "name": "Managed Agents",
-      "pageType": "entity"
-    },
-    {
-      "id": "anthropic-agent-stack",
-      "name": "官方 agent 積木：為什麼有它、讓你多做出什麼",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-multi-agent",
-      "name": "社群做法：多 agent 怎麼分工與協調",
-      "pageType": "topic"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-12-09",
     "summary": "",

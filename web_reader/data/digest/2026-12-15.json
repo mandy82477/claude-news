@@ -516,11 +516,6 @@
   "preview": "官方功能 vs 社群痛點缺口分析：它說做完了，但品質夠不夠：v2.1.347 新增 /eval-builder（beta），可測試 REVIEW.md 調整後 /code-review 準確度；仍是自評，非多模型對抗審查的公開對照數據。",
   "sedimentedToday": [
     {
-      "id": "daniela-amodei",
-      "name": "Daniela Amodei",
-      "pageType": "entity"
-    },
-    {
       "id": "ai-agent-safety-injection-defense",
       "name": "別家 agent 怎麼中招、提示注入怎麼防",
       "pageType": "topic"
@@ -528,11 +523,6 @@
     {
       "id": "ai-agent-safety-product-vulns",
       "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
-      "pageType": "topic"
-    },
-    {
-      "id": "ai-agent-safety-prompt-injection",
-      "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
       "pageType": "topic"
     },
     {
