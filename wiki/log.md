@@ -10722,3 +10722,4 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：結案 H-c84830（功能，評估結果為不新增列）；新開 H-3085ab（社群→功能，供下一輪功能記者接手評估 official-community-gap.md 產品化矩陣）
 - market 判讀：本日無訊號（已檢視 36 條，含今日聚焦 5 則；topics/market-signals-ipo 懸置標記 301f1f99ccc5 今日機械命中 CryptoSlate Amazon 後量子加密條目，經查證為探針字串誤判，證據不足不動，未加訊）
 - 補派：讀者版日報收尾核對發現「📌 今日聚焦」第 4 條（本週語音功能密集上線）引用的 Dictate with quick write 在原功能記者批次被歸為低優先未寫入、wiki 零命中，補派功能記者寫入 entities/claude-code-features.md「核心功能」節＋ feature-radar 新增 1 條
+- devpractice 沉澱：候選 5 筆／本日無新手冊候選值得寫入（皆判定重複或非 coding workflow 範疇）；基準線 5264fa9→2d5a101
