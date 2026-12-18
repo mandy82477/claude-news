@@ -92,7 +92,7 @@ Claude Code 程式本體裡先出現、未公告的 `CLAUDE_CODE_*` 旗標（每
 - 被 registry 同步配對看守的三處（`log-format.md` 與 `sweeps.md` 的回報行、`classification.md` 與 `dispatch.md` 的派工方式、`classification.md` 的回報九欄）：要先放寬配對才能刪，留待另案。
 - 改成指路後反而變長、或兩邊其實各有對方沒有的內容：四個 wiki skill 的「邊界」節、安全政策兩張現況表的共通條款、四線 daily 的「領域欄歸屬」句、週報編輯守則、`.claude/reporter-rules/market/daily.md` 回報骨架。
 - `collection-scope.md` 被判重述根規則，查證後它才是被指路的本家，不動。
-- `scripts/weekly_stats.py`「後續規劃」是未做的計畫，不是過期規則，留給使用者決定。
+- 週報統計腳本（weekly_stats，從未建置）「後續規劃」是未做的計畫，不是過期規則，留給使用者決定。
 
 從規則正文移除、在此留底的沿革：
 - `shared-when.md` 大型頁面讀取策略：2026-10 拆頁前 `claude-code.md` 實測 86K token（「已知問題」節 41K）、2026-11 `claude-code-known-issues.md` 138K，以及寫死的大頁清單（改為現場用 `ls -S` 查）。
@@ -104,3 +104,11 @@ Claude Code 程式本體裡先出現、未公告的 `CLAUDE_CODE_*` 旗標（每
 - `.claude/reporter-rules/community/weekly.md` tools 策展：2026-09-02 兩層併為單一決策表；2026-09-22 實測 6 處違規、第 15 波一次清掉 43 列（152→113）、Harness 與 Omar 由 ✅ 降 ⚡；2026-09-23 使用者裁決榜不再抄決策表；⚡ 過去無移出條件，80 列裡 74 列停在 2026-04／05。
 - `.claude/reporter-rules/community/pages.md`、`.claude/reporter-rules/models/pages.md`、`.claude/reporter-rules/commercial/pages.md`、`.claude/reporter-rules/market/weekly.md`：已執行完的封存與重判進度（2026-05～07 各月封存、opus-5 archive 建頁、公開版 S-1 於 2026-10-26 觸發並於 2026-11-02 重判 IPO 五格、計費切割風波 2026-11-02 死案歸檔、2026-09-12 回顧表改版的舊列處理）。
 - `wiki-reporter-features.md`：「近期單輪平均 14 次 Edit」。
+
+## 2026-12-18（審查剩餘事項定案）
+
+使用者授權主編自行決定剩下的三項，決定如下：
+
+- **三處有同步配對看守的重複，保留不刪。** 派工方式與回報九欄同時寫在 `classification.md` 與 `dispatch.md`，是因為兩份都會被直接抄進派工 prompt，配對的用途就是防其中一份漂移；刪掉一份等於拆掉 2026-08-15 那次事故後加的防線。`log-format.md` 與 `sweeps.md` 的回報行也保留，但配對原本只比對標籤，12-17 才發現 5i、5l 兩行內容已漂移，所以把這兩行的特徵字串加進配對。
+- **週報統計腳本（weekly_stats，從未建置） 的第二期計畫取消。** 它要自動算的是「管線型數字」（收錄則數、來源數），而現行規則已明文不收本刊的產製指標，計畫的對象不存在了。SKILL.md「後續」節、`forecast.md` 的指路與 registry 的白名單一併移除。
+- **頁面長度門檻由三個併成兩個。** 3f 入口層健檢的 500 行改成 600 行，與 `page-lifecycle.md`「頁面過長」和 `check_page_thickness.py` 同一口徑（兩者做的第一步本來就都是檢查入口層）；3e 的 200 行是不需動作的警示，維持不變。
