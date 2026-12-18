@@ -91,8 +91,4 @@ disable-model-invocation: true
 - 契約字串一律以 `.claude/skills/weekly-report/references/contracts.md` 為準，改任何一格必須同步該表右欄消費端。
 - 驗證閘：`scripts/check_weekly_ledger.py`（掛在 `scripts/run_tests.py` 內）綠了才算完；單獨執行時的 build 閘與擋下後的處置見步驟 6。
 
-## 後續（不在本次範圍）
-
-- 第二期 `scripts/weekly_stats.py`：把「檔尾數字」的管線型數字改為腳本自動計算，取代人工盤點；本體裁先跑 2–3 週確認值得讀，再投資腳本化
-
 > **沿革檔：** `docs/rules-changelog/weekly-report.md`——條文中「沿革檔 YYYY-MM-DD」皆指該檔對應段（歷史敘事不進 agent 讀取範圍）

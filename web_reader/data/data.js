@@ -4768,7 +4768,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-09-12",
-      "lastUpdated": "2026-12-05",
+      "lastUpdated": "2026-12-18",
       "lastNewsUpdate": "2026-11-28",
       "updateFreq": "🗓️ 週更（每週從 [[topics/market-signals]] 的判讀與結算沉澱一次；更新日期停留數天屬正常節奏）",
       "parent": "",

@@ -78,7 +78,6 @@
       "^src/gathered_items\\.json$",
       "^src/logs/pipeline_baseline\\.json$",
       "^weekly/YYYY-Wnn\\.md$",
-      "^scripts/weekly_stats\\.py$",
       "^data/pending-signals\\.jsonl$",
       "^data/pending-handoffs\\.jsonl$",
       "^CLAUDE_NEWS/CLAUDE\\.md$",
@@ -1871,6 +1870,8 @@
         "高引用停滯（5g）",
         "官方補了沒表（5n）",
         "厚頁清單（5o）",
+        "defense（產品表 N 列、防法表 M 列）",
+        "opus-5 資料截至",
         "清零 ✅"
       ],
       "_note": "2026-10-04 加入：10-03 對抗輪發現 log 模板缺 5d/5e/5f/5n、標籤與 sweeps 回報格式對不上。"
