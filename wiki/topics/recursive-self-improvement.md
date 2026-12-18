@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-18
 **最後新聞更新：** 2026-12-06
 
 > **外界端新增兩則：離職部落客具結作證稱公司不值得信任；Jack Clark 稱奇點已自今夏啟動**（2026-12-17）
@@ -37,7 +37,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-2026-06-04，Anthropic Institute 發布《When AI Builds Itself: Our progress toward recursive self-improvement》報告（HN 477），首次系統性披露 AI 加速自身開發的進展：Anthropic 工程師平均每人可交付的程式碼量已提升 8 倍，Claude 現在負責 Anthropic **≥80% 的生產程式碼**（官方確認下限，部分報導稱 80–90%）。
+**現在走到哪（2026-12-17）：** 公司端，Anthropic 在 2026-11-10 的修訂版招股說明書改稱已判定跨過自家 RSP 的 AI 研發自動化門檻（依據是對未來模型的預期），12-16 再發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者；外界端，離職研究員、非營利組織提告與匿名員工爆料接連出現，12-17 又有離職部落客具結作證。至今沒有任何機構同意協調暫停。兩條線的逐則證據見下方「子故事路由」的兩個子頁。
+
+**起點（2026-06）：** 2026-06-04，Anthropic Institute 發布《When AI Builds Itself: Our progress toward recursive self-improvement》報告（HN 477），首次系統性披露 AI 加速自身開發的進展：Anthropic 工程師平均每人可交付的程式碼量已提升 8 倍，Claude 現在負責 Anthropic **≥80% 的生產程式碼**（官方確認下限，部分報導稱 80–90%）。
 
 報告同時呼籲業界在遞歸自我改進成真之前建立全球協調的暫停機制（「煞車踏板」），引發 WSJ、NYT、BBC、Bloomberg、CNN、Reuters 等全球主流媒體同步報導。Jack Clark（Anthropic 政策主管）稱需要「brake pedal」。
 

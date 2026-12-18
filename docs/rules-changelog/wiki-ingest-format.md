@@ -71,3 +71,11 @@
 ## 2026-10-18（page-lifecycle 三處「使用者裁決」改當輪執行）
 
 蒸餾、併回、升格 verify 階段 1 原皆須使用者確認。蒸餾與併回可逆（archive 一字不刪、併回留 redirect 殼），升格有階段 5–6 冷讀者驗收與一週回訪兜底，事前請示只剩成本。改為當輪執行、拆錯一週內併回；立法脈絡見 `docs/rules-changelog/wiki-lint.md` 同日段。
+
+## 2026-12-18（母頁契約加節序與「結論是活的」兩條機械檢查）
+
+使用者要求盤點「哪些母頁看起來像索引頁」。七個有兩個以上活子頁的母頁裡，`entities/claude-code` 第一節就是子頁路由表，`topics/community-tech-patterns` 的摘要第一段在介紹頁面怎麼分、結論排在兩張表之後；另有 `topics/recursive-self-improvement` 摘要停在 2026-06、`topics/ai-agent-safety` 摘要沒有近期日期。
+
+為什麼之前沒被抓到：母頁契約寫著「母頁必須仍是故事…有機械看守」，但看守的只有 callout 日期與 index 投影——記者每天覆寫 callout、路由表照抄子頁日期，這兩項永遠是綠的，而結論層只在週更才重寫，退化的正是沒人看守的那一層。
+
+改動：`.claude/reporter-rules/page-lifecycle.md` 母頁契約明訂節序（結論節 → 路由表 → 其餘）；`scripts/check_hierarchy.py` 加第 8 條（第一節不可是路由表）、第 9 條（第一節要帶日期且距 callout 不超過 60 天）、第 10 條（全庫節名不重複、不以句號或落單引號結尾——同次盤點在政府政策頁發現一個把摘要切成兩半的殘片節名）。門檻 60 天取自週更節奏的八倍餘裕，先求不誤報。

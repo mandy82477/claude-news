@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-18
 **最後新聞更新：** 2026-12-17
 
 > **最新動態**（2026-12-17）
@@ -42,15 +42,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 %% 拆頁評估 2026-11-01：已拆（第 21 波）。母頁留現況、結論表與路由；已知問題、版本、功能用法住 claude-code-known-issues／-releases／-features。落選：兩子頁（功能留母頁，母頁約 333 行超過 300）、功能併進 coding-workflow-guide（它答官方建議、已 688 行）。`## 版本更新`、`## hooks：…` 是同名指路殼：前者有讀者版日報 4 筆錨點、feature-radar 3 筆；後者等 coding-workflow-guide、community-guardrails 改指 features 後可刪。 %%
-
-## 往下鑽
-
-| 你想知道 | 去哪頁 | 最後動態 |
-|---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-17 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-17 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-17 |
-| Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現在還沒修好的
 
@@ -67,11 +58,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | MCP OAuth 在 `resource` 參數尾端多一個斜線，Entra ID 驗證失敗（#52871） | 企業 SSO 走 Microsoft Entra ID | 🔴 | 無繞法；改用非 SSO 的連線方式 |
 | 排程 routine 呼叫 custom connector 的 MCP 工具一律要求核准（#61015） | 用排程 routine 的人 | 🔴 | 無繞法；改為手動觸發 |
 
-本表只收 Claude Code 自身的故障；提示注入、供應鏈與帳號被劫這類外部攻擊面的安全問題不在本表，見 [[topics/ai-agent-safety]]「現在還擋不住的攻擊」。
+上表 8 列已於 2026-12-18 對照 [[entities/claude-code-known-issues]] 逐條核對，皆仍為未修復。本表只收 Claude Code 自身的故障；提示注入、供應鏈與帳號被劫這類外部攻擊面的安全問題不在本表，見 [[topics/ai-agent-safety]]「現在還擋不住的攻擊」。
 
 **接下來看什麼**：這幾條翻 ✅ 的那一天會寫在 [[entities/claude-code-known-issues]] 對應分組；升版判斷見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]；官方建議的做法見 [[topics/coding-workflow-guide]]。
 
 ---
+
+## 往下鑽
+
+| 你想知道 | 去哪頁 | 最後動態 |
+|---|---|---|
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-17 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-17 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-17 |
+| Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現況
 
@@ -205,12 +205,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 版本更新
 
 逐版明細、stable／latest 通道與歷史記錄見 [[entities/claude-code-releases]]；升版前要知道的破壞性變更見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
-
-## hooks：事件、失效模式與能不能當防線
-
-hook 一觸發就是硬擋（先於 allow 規則），但比對是盡力而為，也有不觸發的回報；要保證一定擋，用沙箱；deny 規則與 hook 都當第二層。事件表、失效模式與官方原句見 [[entities/claude-code-features#hooks：事件、失效模式與能不能當防線]]。
-
----
 
 ## 相關議題
 

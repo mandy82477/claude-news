@@ -17,6 +17,13 @@
   6. index 投影  子頁不入 index 目錄表，但母頁該列的摘要格必須帶 `↳ 子故事：[[a]]、[[b]]` 投影
                  （由 gen_wiki_frontmatter.py 生成；本檔只驗）——查詢入口與記者認領靠它，不靠記者自己遍歷
   7. 併回殼      帶上層且正文含「已併回」的頁是 redirect 殼，允許只有標頭，跳過 5/6
+  8. 結論先於路由 有兩個以上活子頁的母頁，第一個 `## ` 節不可是子頁路由表——讀者打開先看到結論，
+                 不是目錄。母頁退化成索引頁時每一項舊檢查都還是綠的（callout 有更新、投影齊全），
+                 2026-12-18 盤點才發現兩頁已是這個形狀
+  9. 結論是活的  同一批母頁的第一節必須帶日期，且最新日期距 callout 日期不超過 STALE_LEAD_DAYS 天。
+                 第一節只介紹「這頁怎麼分」（沒有日期）或停在幾個月前，都會紅
+ 10. 節名健全    全庫每頁的 `## ` 節名不可重複、不可以句號或落單的引號結尾（編輯殘片會把一節切成兩半，
+                 也會讓錨點指到錯的那一個）
 
 純標準庫、零網路。用法：python scripts/check_hierarchy.py [wiki_dir]
 exit 0＝通過；1＝違規（列出項目）。無任何階層時印「無階層頁面」並 exit 0。
@@ -92,6 +99,99 @@ def index_children_projection(wiki_dir: Path) -> dict[str, set[str]]:
     return out
 
 
+STALE_LEAD_DAYS = 60
+H2_RE = re.compile(r"^## +(.+?)\s*$", re.M)
+FULL_DATE_RE = re.compile(r"(20\d\d)-(\d\d)-(\d\d)")
+SHORT_DATE_RE = re.compile(r"(?<![\d-])(\d\d)-(\d\d)(?![\d-])")
+BAD_HEADING_TAIL_RE = re.compile(r"[。」』]$")
+
+
+def body_sections(path: Path) -> list[tuple[str, str]]:
+    """正文的 [(節名, 節內文)]；扣掉 frontmatter 與 `%%` 備忘。"""
+    text = path.read_text(encoding="utf-8-sig")
+    text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    text = re.sub(r"%%.*?%%", "", text, flags=re.S)
+    parts = re.split(r"^## +", text, flags=re.M)[1:]
+    out = []
+    for part in parts:
+        title, _, body = part.partition("\n")
+        out.append((title.strip(), body))
+    return out
+
+
+def is_routing_section(body: str, kid_slugs: list[str]) -> bool:
+    """節內文字過半是「連到活子頁的表格列」＝子頁路由表。"""
+    lines = [l for l in body.splitlines() if l.strip() and l.strip() != "---"]
+    total = sum(len(l) for l in lines)
+    if not total:
+        return False
+    routed = sum(len(l) for l in lines if l.lstrip().startswith("|") and any(f"[[{k}" in l for k in kid_slugs))
+    return routed * 2 > total
+
+
+def newest_date(body: str, year: str) -> str:
+    """節內最新的日期（YYYY-MM-DD）；`MM-DD` 短式以 callout 的年份補年。未來日期（預告的事件）照算——
+    寫得出下一個日期的結論是活的。"""
+    found = ["-".join(m) for m in FULL_DATE_RE.findall(body)]
+    rest = FULL_DATE_RE.sub(" ", body)
+    for mm, dd in SHORT_DATE_RE.findall(rest):
+        if "01" <= mm <= "12" and "01" <= dd <= "31":
+            found.append(f"{year}-{mm}-{dd}")
+    return max(found, default="")
+
+
+def days_between(a: str, b: str) -> int:
+    from datetime import date
+    try:
+        return (date.fromisoformat(b) - date.fromisoformat(a)).days
+    except ValueError:
+        return 0
+
+
+def check_hub_is_story(wiki_dir: Path, pages: dict, children: dict) -> list[str]:
+    """第 8、9 條：有兩個以上活子頁的母頁，打開先看到的必須是活的結論。"""
+    fails = []
+    for hub, kids in sorted(children.items()):
+        live = [k for k in kids if not pages[k]["redirect"] and "-archive" not in k.split("/")[-1]]
+        if len(live) < 2 or pages[hub]["redirect"]:
+            continue
+        secs = body_sections(wiki_dir / f"{hub}.md")
+        if not secs:
+            continue
+        title, body = secs[0]
+        if is_routing_section(body, live):
+            fails.append(f"母頁像索引：{hub} 第一節「{title}」是子頁路由表（結論節要排在路由表之前）")
+            continue
+        cd = pages[hub]["callout_date"]
+        if not cd:
+            continue
+        newest = newest_date(body, cd[:4])
+        if not newest:
+            fails.append(f"母頁結論沒有日期：{hub} 第一節「{title}」讀不出任何日期（只介紹頁面怎麼分，沒有寫現在的結論）")
+        elif days_between(newest, cd) > STALE_LEAD_DAYS:
+            fails.append(
+                f"母頁結論過期：{hub} 第一節「{title}」最新日期 {newest}，callout 已到 {cd}"
+                f"（相差逾 {STALE_LEAD_DAYS} 天，第一節要改寫成現在的結論）"
+            )
+    return fails
+
+
+def check_headings(wiki_dir: Path) -> list[str]:
+    """第 10 條：節名不重複、不以句號或落單引號結尾。"""
+    fails = []
+    for sub in ("entities", "topics"):
+        for p in sorted((wiki_dir / sub).glob("*.md")):
+            slug = p.relative_to(wiki_dir).as_posix()[:-3]
+            seen = set()
+            for title, _ in body_sections(p):
+                if title in seen:
+                    fails.append(f"節名重複：{slug} 有兩個「## {title}」")
+                seen.add(title)
+                if BAD_HEADING_TAIL_RE.search(title) and title.count("「") + title.count("『") < title.count("」") + title.count("』") + (1 if title.endswith("。") else 0):
+                    fails.append(f"節名殘片：{slug} 的「## {title}」結尾不像節名")
+    return fails
+
+
 def check(wiki_dir: Path = WIKI_DIR) -> tuple[list[str], int]:
     pages, fails = load(wiki_dir)
     children: dict[str, list[str]] = {}
@@ -150,6 +250,8 @@ def check(wiki_dir: Path = WIKI_DIR) -> tuple[list[str], int]:
         missing = sorted(set(real_kids) - listed)
         if missing:
             fails.append(f"index 投影缺子頁：{hub} 列的「↳ 子故事：」未含 {missing}（跑 python scripts/gen_wiki_frontmatter.py 生成）")
+    fails += check_hub_is_story(wiki_dir, pages, children)
+    fails += check_headings(wiki_dir)
     return fails, len(children)
 
 
@@ -158,7 +260,7 @@ def main() -> int:
         sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
     wiki = Path(sys.argv[1]) if len(sys.argv) > 1 else WIKI_DIR
     fails, n_hubs = check(wiki)
-    print("# check_hierarchy.py（子故事階層：扁平／上層有效／領域繼承／archive 掛父／hub 不落後／index 投影）")
+    print("# check_hierarchy.py（子故事階層：扁平／上層有效／領域繼承／archive 掛父／hub 不落後／index 投影／母頁仍是故事／節名健全）")
     if fails:
         for f in fails:
             print(f"  ❌ {f}")

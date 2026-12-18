@@ -121,5 +121,61 @@ class HierarchyFixture(unittest.TestCase):
         self.assertFalse(any("hub 落後" in f for f in fails), fails)
 
 
+
+class HubIsStillAStory(HierarchyFixture):
+    """母頁退化成索引頁時，舊檢查全綠——這裡要它變紅（2026-12-18 盤點出兩頁）。"""
+
+    ROUTE = "| 子頁 | 收什麼 |\n|---|---|\n| [[topics/k1]] | 甲 |\n| [[topics/k2]] | 乙 |\n"
+
+    def hub(self, sections, callout="2026-09-02"):
+        head = page(callout=callout).split("## 摘要")[0]
+        self.w("topics/hub", head + sections)
+        self.w("topics/k1", page(parent="topics/hub", last_news="2026-09-02"))
+        self.w("topics/k2", page(parent="topics/hub", last_news="2026-09-02"))
+        self.index(["| [[topics/hub]] | 🌐 社群 | ongoing | 摘要 ↳ 子故事：[[topics/k1]]、[[topics/k2]] |"])
+        return ch.check(self.d)[0]
+
+    def test_conclusion_first_then_routing_passes(self):
+        self.assertEqual(self.hub("## 摘要\n2026-09-01 定案了三件事。\n\n## 往下鑽\n" + self.ROUTE), [])
+
+    def test_routing_table_first_is_red(self):
+        fails = self.hub("## 往下鑽\n" + self.ROUTE + "\n## 摘要\n2026-09-01 定案了三件事。\n")
+        self.assertTrue(any("母頁像索引" in f for f in fails), fails)
+
+    def test_lead_without_any_date_is_red(self):
+        fails = self.hub("## 摘要\n這頁分成兩個子頁，入口在下方。\n\n## 往下鑽\n" + self.ROUTE)
+        self.assertTrue(any("母頁結論沒有日期" in f for f in fails), fails)
+
+    def test_stale_lead_is_red(self):
+        fails = self.hub("## 摘要\n2026-03-01 發布了報告。\n\n## 往下鑽\n" + self.ROUTE)
+        self.assertTrue(any("母頁結論過期" in f for f in fails), fails)
+
+    def test_future_date_and_short_date_count_as_alive(self):
+        self.assertEqual(self.hub("## 路線圖\n下一步在 2027-02 之後，最近一次是 08-30。\n\n## 往下鑽\n" + self.ROUTE), [])
+
+    def test_hub_with_only_archive_child_is_not_held_to_it(self):
+        self.w("topics/hub", page(callout="2026-09-02", body="沒有日期的摘要。"))
+        self.w("topics/hub-archive", page(parent="topics/hub", last_news="2026-09-02", status="resolved（封存頁）"))
+        self.index(["| [[topics/hub]] | 🌐 社群 | ongoing | 摘要 ↳ 子故事：[[topics/hub-archive]] |"])
+        self.assertEqual(ch.check(self.d)[0], [])
+
+
+class HeadingSanity(HierarchyFixture):
+    def test_duplicate_heading_is_red(self):
+        self.w("topics/a", page() + "\n## 時序\n一。\n\n## 時序\n二。\n")
+        self.index(["| [[topics/a]] | 🌐 社群 | ongoing | 摘要 |"])
+        self.assertTrue(any("節名重複" in f for f in ch.check(self.d)[0]))
+
+    def test_heading_fragment_is_red(self):
+        self.w("topics/a", page() + "\n## 政府動作對你的產品做了什麼」。\n殘片。\n")
+        self.index(["| [[topics/a]] | 🌐 社群 | ongoing | 摘要 |"])
+        self.assertTrue(any("節名殘片" in f for f in ch.check(self.d)[0]))
+
+    def test_quoted_heading_is_fine(self):
+        self.w("topics/a", page() + "\n## 什麼叫「安全邊界」\n內容。\n")
+        self.index(["| [[topics/a]] | 🌐 社群 | ongoing | 摘要 |"])
+        self.assertEqual(ch.check(self.d)[0], [])
+
+
 if __name__ == "__main__":
     unittest.main()
