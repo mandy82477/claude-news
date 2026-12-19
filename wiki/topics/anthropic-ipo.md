@@ -3,7 +3,7 @@ page: "topics/anthropic-ipo"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 1
@@ -11,13 +11,13 @@ parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 141
+inbound_links: 139
 attribution_count: 186
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 1
-pending_overdue: 1
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -31,7 +31,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **最新動態**（2026-12-18）
@@ -152,7 +152,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 | BB 信評預期 | FT 引 Blackstone 告知 $630 億晶片融資案投資人，預期上市後獲 BB 級（TechCrunch 轉述，HN 99 分）；雙方拒評論、評等機構未公開評等 | 媒體轉述（單一來源） | 融資成本偏高，是資金壓力的訊號；與先前「2027 年前達投資級」說法矛盾，待評等公布 |
 | 政治獻金與風險 | 公司累計 $4,000 萬予 Public First Action；ZeroHedge（HN 99 分）稱遊說公司活動於 Rubio 辦公室，合計已付 163 萬美元，客戶含 NSC；S-1 是否揭露此項，本頁無記載 | 媒體轉述／加州申報（非 S-1 確認） | 與工程使用無直接關係；風險在政策立場可能影響與政府及特定客戶的關係，是否構成供應風險待查 |
 
-原文逐項核對尚未完成：🔎 **查無官方**（標 2026-11-01｜查 EDGAR、Anthropic S-1｜複 2026-12-19）｜**S-1 原文逐項核對**：上表各列來源皆為二手報導或官方公告，未直接核對 SEC 原文。11-21 查證：官方公告（[S-1 公告](https://www.anthropic.com/news/s1-sec)，10-26；[IPO 結算](https://www.anthropic.com/news/ipo-close)，11-20）確認公開版 S-1 已提交、11-18 SEC 宣告生效並同日有 Rule 462(b) 註冊生效，但兩頁都不附 EDGAR 連結、檔號或條文；最終公開說明書由 Goldman Sachs、Morgan Stanley 提供。本輪 egress 不含 sec.gov，原文仍未讀，逐項核對待能存取 EDGAR 時做。 2026-12-05 複查：sec.gov 仍不通；[S-1 公告頁](https://www.anthropic.com/news/s1-sec)再讀仍無 EDGAR 連結、CIK 或檔號。PPC Land 稱該 S-1 於 10-26 提交、CIK 0002130357、檔號 333-299633、附 34 份附件（媒體稱，二手，未對 EDGAR 驗證，請勿當官方檔號引用）。
+原文逐項核對尚未完成：🔎 **查無官方**（標 2026-11-01｜查 EDGAR、Anthropic S-1｜複 2026-12-26）｜**S-1 原文逐項核對**：上表各列來源皆為二手報導或官方公告，未直接核對 SEC 原文。11-21 查證：官方公告（[S-1 公告](https://www.anthropic.com/news/s1-sec)，10-26；[IPO 結算](https://www.anthropic.com/news/ipo-close)，11-20）確認公開版 S-1 已提交、11-18 SEC 宣告生效並同日有 Rule 462(b) 註冊生效，但兩頁都不附 EDGAR 連結、檔號或條文；最終公開說明書由 Goldman Sachs、Morgan Stanley 提供。本輪 egress 不含 sec.gov，原文仍未讀，逐項核對待能存取 EDGAR 時做。 2026-12-05 複查：sec.gov 仍不通；[S-1 公告頁](https://www.anthropic.com/news/s1-sec)再讀仍無 EDGAR 連結、CIK 或檔號。PPC Land 稱該 S-1 於 10-26 提交、CIK 0002130357、檔號 333-299633、附 34 份附件（媒體稱，二手，未對 EDGAR 驗證，請勿當官方檔號引用）。2026-12-19 複查：www.sec.gov 仍無法解析（egress 未開），EDGAR 原文逐項核對仍卡住。
 
 ## 數字細節
 

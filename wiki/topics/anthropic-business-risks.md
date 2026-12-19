@@ -3,7 +3,7 @@ page: "topics/anthropic-business-risks"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 1
@@ -16,8 +16,8 @@ attribution_count: 42
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 1
-pending_overdue: 1
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -31,7 +31,7 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **最新動態**（2026-12-18）
@@ -143,7 +143,8 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 - **和解金分配方式引發原告陣營內鬥（2026-09-06／07）**：NDTV、TechCrunch 報導 15 億美元著作權和解金分配方式引發爭議——出版商、經紀人與作者陣營各執一詞，作者方已公開反彈（Google News/NDTV；Google News/TechCrunch）。
 - 與既有「和解案執行細節」（91% 賠付申請率，見「這些數字是誰說的」表）不同：本則是**誰能分到多少**的陣營內部爭議，屬和解案後續新面向（推論，具體分配公式未見報導）。
 - **著作權訴訟疑似重複報導**：The Post-Crescent 報導 Anthropic 因訓練 AI 使用受版權保護書籍遭提告；同期查無其他獨立媒體報導有別於既有 15 億美元著作權集體訴訟和解案（見「這些數字是誰說的」表）的新訴訟。
-- 🔎 **查無官方**（標 2026-08-13｜查 Post-Crescent、著作權訴訟｜複 2026-12-14）｜**是否為獨立新訴訟**：2026-11-14 再查，仍僅得 Bartz v. Anthropic 和解案官方／法院文件，未查得 Post-Crescent 具名的獨立新案號；維持「高度疑似地方報重提既有和解案」判斷。
+- 🔎 **查無官方**（標 2026-08-13｜查 Post-Crescent、著作權訴訟｜複 2027-01-16）｜**是否為獨立新訴訟**：2026-11-14、12-19 兩度再查，仍僅得 Bartz v. Anthropic 和解案官方／法院文件，未查得 Post-Crescent 具名的獨立新案號；維持「高度疑似地方報重提既有和解案」判斷。
+  - 2026-12-19 另見 Princeton University Press 聲明：Bartz 和解 07-20 取得法院最終核准。
 
 ---
 
@@ -265,6 +266,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 
 #### 2026-12-09
 
+%% 2026-12-19 風險表複查（5j，逐列最後動態＝子頁與同線事實中最新者）：**移除 0 列**。併發列括號雖 09-17，同線事實 2026-11-14 Claude Code Projects 重新設計（官方 beta，見 [[topics/community-multi-agent]]）、11-30 Help Center 載明開放 Team／Enterprise（見 [[topics/official-community-gap]]），最後動態至少 11-14，判定日 2027-02-12，未到不退。其餘：開源分流 10-16→2027-01-14；保險 10-27→2027-01-25；上市前虧損 11-23→2027-02-21；停權 12-01→2027-03-01；音樂訴訟 12-09 不適用 90 天。 %%
 %% 2026-12-12 風險表複查（6 列全查，90 天判定日＝2026-09-13）：**退場 1 列**——「訂閱補貼倍數是兩位數，收窄是進行式」最後動態 2026-09-06、距今 97 天逾 90 天，本輪以 `news_mentions.py --since 8w` 查「訂閱補貼／補貼倍數」與「token-xray／每訂閱成本」兩組別名，日報零新事實，依 `.claude/reporter-rules/commercial/pages.md` 第 5 條退場（非訴訟，不適用訴訟豁免）；該估算的事實仍在本頁 2026-09-06 細節條目，移出表只代表這一輪沒有新數字，不代表補貼已消失。**補位 1 列**（退場後 5/6 未滿載，依判準從細節區挑最後動態最新且寫得出「你能先做什麼」者）：2026-12-01 weli.dev 電商客服代理商稱遭無預警停權（HN 466 分，單一當事人陳述、官方未回應）。另**更新 1 列最後動態**：音樂出版商著作權訴訟升級 2026-10-26 → **2026-12-09**（TorrentFreak 稱訴訟文件指 Dario Amodei 本人批准從 LibGen 取用，HN 1105 分），判定日順延。其餘 4 列判定日未到：企業轉向開源 2027-01-14、保險承保上限 2027-01-25、上市前虧損 2027-02-21、Projects 併發 2026-12-16（下輪先看這列）%%
 - **[商業風險] TorrentFreak（Hacker News 1105 分）：音樂出版商訴訟文件稱 Dario Amodei 本人批准從 LibGen 下載 500 萬本書籍，11 月法官已駁回對他的直接侵權指控**：律師主張未親自複製非直接侵權，未反駁協助侵權指控，見 [[#商業風險細節]]（TorrentFreak；Hacker News）
 - **[商業風險] The Independent（Hacker News 156 分）：多家媒體確認著作權和解總額達 $15 億／£1.1bn，12-07 公布的 £7.2m／€8.6m 僅是首波撥款一小部分**：詳見「這些數字是誰說的」細節區更新（The Independent）

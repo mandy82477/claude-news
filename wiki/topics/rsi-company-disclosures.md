@@ -3,7 +3,7 @@ page: "topics/rsi-company-disclosures"
 kind: "topic"
 status: "ongoing（11-10 修訂版招股說明書稱已判定跨過 RSP 門檻）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-16"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-16"
 status_main: "ongoing"
 days_since_news: 3
@@ -11,12 +11,12 @@ parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 3
-inbound_links: 14
+inbound_links: 15
 attribution_count: 18
 attribution_last: "2026-12-16"
 top_source: "google-news"
 pending_count: 10
-pending_overdue: 2
+pending_overdue: 0
 pending_next_review: "2026-12-22"
 pending_signalled: 2
 staleness_exempt: null
@@ -31,7 +31,7 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-16
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-16
 
 > **Anthropic 官方：發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者**（2026-12-16）
@@ -71,7 +71,7 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **2026-09-21，dev.to：Anthropic 首度公布 R&D Automation Index，Claude「主導」研發任務比例 26%，完全無人監督自動化仍為零**：延續 09-18《工作量四分之一》量化系列，補上「主導／涉入」分級與「零無人監督」新資訊，社群作者強調外界「模型自建後繼者」解讀比實際運作機制窄得多，詳見「## 技術彙整」。
 
 - **2026-09-21，The Information（單一來源）：OpenAI 與 Anthropic 傳一度近乎達成協議，互相壓力測試對方 AI 模型**：與既有 09-18／09-19「獨立評測機構」治理提案系列方向不同（同業互評 vs 第三方獨立），僅單一來源，詳見「## 技術彙整」。
-  - 🔎 **查無官方**（標 2026-09-21｜查 Stress-Test Each Other、互相壓力測試｜複 2026-12-14）｜**OpenAI 與 Anthropic 互測協議**：2026-11-14 重查官方，雙方均無說明
+  - 🔎 **查無官方**（標 2026-09-21｜查 Stress-Test Each Other、互相壓力測試｜複 2027-01-16）｜**OpenAI 與 Anthropic 互測協議**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；2026-11-14 重查官方，雙方均無說明
     - 重查官方 10-15〈An update on independent evaluators〉，列 METR、SecureBio、Accenture、Faculty，未提與 OpenAI 互測
   - 媒體稱（[aiweekly 轉述 The Information](https://aiweekly.co/alerts/openai-anthropic-neared-legal-deal-to-stress-test-rival-models)）：雙方曾洽談具法律效力的互測協議，各自取得對方已商用模型的 API 存取（不含未發布模型）、不留存對方資料；是否已簽署不明，消息來自知情人士
 
@@ -303,7 +303,7 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **揭露來源**：The Information（經 Google News）〈OpenAI and Anthropic Neared Deal to Stress-Test Each Other's AI〉（2026-09-21，RSS 僅提供跳轉連結，無正文）
 - **核心主張（僅標題可用）**：報導稱 OpenAI 與 Anthropic 一度接近達成協議，讓雙方互相對彼此的 AI 模型進行壓力測試；具體協議內容、進度與是否已生效均未見報導
 - **與既有敘事的關係**：延續本頁治理提案系列——09-18 CNBC 專家聯署呼籲「真正獨立」的安全評測機構、09-19 Anthropic 指定 Accenture 為首位內嵌評估者；本則若屬實為**同業互評**而非第三方獨立評測，與既有「獨立性」訴求方向不同，兩者是否互斥待後續報導釐清
-- 🔎 **查無官方**（標 2026-09-21｜查 stress-test、OpenAI Anthropic deal｜複 2026-12-14）：2026-11-14 重查 Anthropic 官方站（至 11-10 貼文），10-15〈An update on independent evaluators〉未提與 OpenAI 的互測協議，兩家官方均無說明；進度與是否簽署不明
+- 🔎 **查無官方**（標 2026-09-21｜查 stress-test、OpenAI Anthropic deal｜複 2027-01-16）：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；10-15〈An update on independent evaluators〉未提與 OpenAI 的互測協議，兩家官方均無說明；進度與是否簽署不明
   - 媒體稱（[aiweekly 轉述 The Information](https://aiweekly.co/alerts/openai-anthropic-neared-legal-deal-to-stress-test-rival-models)）：洽談範圍為互相取得對方已商用模型的 API 存取、不含未發布模型，並約定不留存對方資料；部分報導稱洽談早於 OpenAI 近期資安事件，是否仍在進行不明
 - **可信度評估**：僅單一媒體來源（The Information），RSS 摘要無正文，訊號強度低，暫不視為與 09-19 Accenture 內嵌評估者同一量級進展
 

@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-12"
 status_main: "active"
 days_since_news: 7
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Nvidia 投資 Anthropic；他多次公開評論 Anthropic 的 AI 安全主張
 **首次出現：** 2026-08-27
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-12
 
 > **今日動態**（2026-12-12）
@@ -74,7 +74,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 歷史記錄
 
-- 2026-12-12：Fortune 報導黃仁勳與 Anthropic 共同創辦人 [[entities/daniela-amodei|Daniela Amodei]] 持續在「晶片賣不賣中國」議題上角力，即便 Nvidia 已投資 Anthropic 100 億美元；具體角力內容未見報導（僅標題可用）（來源：Google News／Fortune）
+- 2026-12-12：Fortune 報導黃仁勳與共同創辦人 [[entities/daniela-amodei|Daniela Amodei]] 持續在「晶片賣不賣中國」議題上角力，Nvidia 已投資 Anthropic 100 億美元（算力夥伴見 [[topics/anthropic-partnerships-compute]]）；僅標題可用（Google News／Fortune）
 - 2026-10-03：華爾街日報報導（Yahoo Finance、TNW 轉述）：09-29 白宮午宴後，與其他 AI 業者主管質問 Amodei 為何公開言論如此警世，Amodei 回應大意是「誠實很重要」；完整脈絡見 [[entities/dario-amodei]]（來源：Google News／Yahoo Finance、TNW）
 - 2026-09-29：白宮午宴；Bloomberg 當日預告將偕同 Amodei 赴會、聚焦 AI 風險，與上列 10-03 報導為同一場（來源：Google News／Bloomberg）
 - 2026-09-28：稱 Anthropic、OpenAI 要求減速卻是最大量建算力者，「strikes me as odd」，出自 The Ezra Klein Show（09-23 錄製）；同篇標題稱 Nvidia 同時發布 AI 安全平台（來源：Yahoo Finance）

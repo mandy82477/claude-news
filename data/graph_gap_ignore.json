@@ -1144,6 +1144,62 @@
       ],
       "reviewed": "2026-12-12",
       "why": "共享鄰居來自 ai-agent-safety／recursive-self-improvement 等樞紐；注入頁收「外部內容被塞指令」與蠕蟲化階梯，rsi-company-disclosures 收 Anthropic 自揭的 RSP 門檻與 AI 研究量測，正文無共同事件，自我複製階梯已指向母頁 recursive-self-improvement"
+    },
+    {
+      "pages": [
+        "entities/claude-code-features",
+        "entities/openclaw"
+      ],
+      "reviewed": "2026-12-19",
+      "why": "共同落地的是 12-10 官方文件『Use Claude Code with your Pro or Max plan』；features 取的是方案可用性、openclaw 取的是第三方工具的計費通道，兩者指向同一份文件卻答不同問題，事實的家分別在 entities/pricing 與 openclaw 自己，直接互連會在產品頁與第三方工具頁之間長出第三份副本"
+    },
+    {
+      "pages": [
+        "entities/claude-code-known-issues",
+        "entities/opus-5"
+      ],
+      "reviewed": "2026-12-19",
+      "why": "共同落地的是 12-12『模型品質下降』BUG 回報，事實的家是 topics/code-quality-decline（三條線母頁），兩頁皆已連向它；與既有登記的 opus-5 ↔ community-tech-discussions 同型"
+    },
+    {
+      "pages": [
+        "entities/claude-code-releases",
+        "topics/model-comparison"
+      ],
+      "reviewed": "2026-12-19",
+      "why": "共同落地的是 v2.1.321（Fable 5.2 成為預設）；releases 答『該跟哪條通道』、model-comparison 答『我該用哪個模型』，是兩個不同決策，預設模型變更的家在 entities/fable-5 與 feature-radar，兩頁各自已指過去"
+    },
+    {
+      "pages": [
+        "entities/claude-docs",
+        "topics/anthropic-business"
+      ],
+      "reviewed": "2026-12-19",
+      "why": "共同落地的是 09-17 Cowork 與 Chat 合併，事實的家是 entities/cowork；docs 是該次同步推出的產品、anthropic-business 取的是公司動態，互連等於把產品線與公司財務線接在一起"
+    },
+    {
+      "pages": [
+        "entities/claude-slides",
+        "topics/anthropic-business"
+      ],
+      "reviewed": "2026-12-19",
+      "why": "同上一對，同一則 09-17 合併新聞，家同為 entities/cowork"
+    },
+    {
+      "pages": [
+        "entities/fable-5",
+        "topics/anthropic-business"
+      ],
+      "reviewed": "2026-12-19",
+      "why": "共同落地的是 09-10『Fable 5.1 進 Claude for Government』，事實的家是 topics/anthropic-government-policy（政府採用線），兩頁各自已指過去"
+    },
+    {
+      "pages": [
+        "entities/fable-5",
+        "topics/anthropic-business-risks"
+      ],
+      "reviewed": "2026-12-19",
+      "why": "共同落地的是 11-20『Claude 寫並審查自家 90% 程式碼』，事實的家是 topics/anthropic-business（官方指標層）；risks 取的是對外部採用者的風險面、fable-5 取的是模型能力宣稱，互連會讓同一個數字出現第三份副本"
     }
   ]
 }

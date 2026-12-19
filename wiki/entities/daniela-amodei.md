@@ -82,8 +82,8 @@ Daniela Amodei 是 Anthropic 共同創辦人兼總裁（President），與兄長
 ## 歷史記錄
 
 - 2026-12-17：CNBC 報導成為全美白手起家女性首富；報導僅標題層級，身家數字與計算依據未附（來源：Google News／CNBC）
-- 2026-12-15：❓ **待查證**（標 2026-12-15｜查 Sky News、2027｜複 2026-12-29｜訊 2026-12-18）｜**身分未確認**：Sky News 標題稱「Anthropic 共同創辦人」預測 2027 AI「感覺像今年的 10 倍」，未具名是否指本人；12-17 [[entities/jack-clark]] 具名做出相近表述（來源：Google News／Sky News）
-- 2026-12-12：Fortune 報導 Daniela Amodei 主導接受 Nvidia 100 億美元投資，同時持續與 [[entities/jensen-huang|黃仁勳]] 在「晶片是否賣中國」議題上角力；具體角力內容未見報導（僅標題可用）（來源：Google News／Fortune）
+- 2026-12-15：❓ **待查證**（標 2026-12-15｜查 Sky News、2027｜複 2026-12-29｜訊 2026-12-18）｜**身分未確認**：Sky News 稱「Anthropic 共同創辦人」預測 2027 AI「感覺像今年 10 倍」，未具名；12-17 [[entities/jack-clark]] 具名相近表述
+- 2026-12-12：Fortune 報導 Daniela Amodei 主導接受 Nvidia 100 億美元投資（算力夥伴見 [[topics/anthropic-partnerships-compute]]），同時持續與 [[entities/jensen-huang|黃仁勳]] 在「晶片是否賣中國」議題上角力（僅標題可用）（來源：Google News／Fortune）
 - 🔎 **查無官方**（標 2026-11-29｜查 億萬富翁、捐出財富｜複 2026-12-26）｜**身分未確認**：The Times 投書稱「說服 Anthropic 億萬富翁捐出財富」，是否包含本人未見確認（2026-11-28，僅標題可用；2026-12-12 再搜與嘗試開啟原文仍未取得；另見 [[entities/dario-amodei]]）
 - 2026-11-25：Forbes（經 Hacker News，51分）報導 Daniela Amodei 與兄長 Dario Amodei 在 IPO 期間合計出售價值 5.61 億美元股票；HN 留言討論聚焦此佔其個人持股比例是否偏高（來源：Hacker News（原載 Forbes））
 - 2026-11-21：WSJ 刊出聯合側寫，描述 Daniela 與 Dario Amodei 在公司壯大、推動史上最大規模 IPO 之後仍想保留創辦初期風格；具體內容未見報導（僅標題可用）（來源：Google News／WSJ）

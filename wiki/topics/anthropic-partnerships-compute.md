@@ -11,13 +11,13 @@ parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 40
+inbound_links: 43
 attribution_count: 64
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 1
-pending_overdue: 1
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -62,7 +62,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 | 對手方 | 金額與期限（日期） | 狀態 | 對可用性或價格的影響 |
 |---|---|---|---|
-| 澳洲資料中心（未具名業者） | 約 $19 億美元，期限未見（12-15） | 已簽（Decrypt 報導，僅標題可用） | 目前無可見後果。下一個觸發點：交易對象身分、完工時程 |
+| 雪梨 IC3 SuperWest（Macquarie Technology，媒體稱） | 約 $19 億美元、15 年（12-15） | 已簽（ASX 申報，媒體稱） | 2026-12-19 查證；非 Western Downs 同案。觸發點：官方是否確認 |
 | 發電業者（未具名，燃氣機組） | 約 $34 億，供應 AI 資料中心燃氣發電，期限未見（11-08） | 已簽（FT 報導，Reuters／Bloomberg 同日轉述） | 目前無可見後果。下一個觸發點：機組上線時程、供電方身分 |
 | Nscale（第二筆） | 約 $450 億（媒體稱，10-20），條款與年期未見 | 磋商中轉縮減：Nscale 傳因融資卡關於 12-09 啟動「managed ramp-down」（Yahoo Finance／Bloomberg／WSJ，12-10） | 目前無可見後果。下一個觸發點：是否簽約、撤回或恢復建置 |
 | Nscale（第一筆） | 合計最多約 $446 億（S-1/A，08-25 簽）；460 MW（媒體稱）；Nscale 全部客戶合約共 1,030 億，含 Microsoft | 已簽 | 目前無可見後果；第二筆金額同為 $450 億，與此筆獨立 |
@@ -337,7 +337,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作] Hacker News／Anthropic Blog：擴大「Model Hardware Standard」至感測器、機器人等設備，讓 AI agent 安全操作實體裝置**：Arm 協助連網功能，研究預覽階段，詳見「其餘合作」清單（Hacker News；Anthropic Blog）
 
 #### 2026-12-15
-- **[算力] Decrypt：Anthropic 敲定約 19 億美元澳洲資料中心交易，消息帶動股價上揚**：交易對象與完工時程未見報導，見 [[#算力與資金從哪來]]；股價面判讀見 [[topics/market-signals]]（Google News/Decrypt）
+- **[算力] Decrypt：Anthropic 敲定約 19 億美元澳洲資料中心交易，消息帶動股價上揚**：媒體稱（12-19 查證）為雪梨 IC3 SuperWest、Macquarie Technology 15 年租約，非 Western Downs 同案，見 [[#算力與資金從哪來]]；股價判讀見 [[topics/market-signals]]
 - **[戰略合作] Japan Wire by Kyodo News：Anthropic 在南韓、日本推出 Claude 經銷商計畫**：詳見「其餘合作」清單；CRN 同日報導同一波方案稱亞洲首波上線，疑同一事件（推論）（Google News/Japan Wire by Kyodo News；Google News/CRN）
 - **[戰略合作] The Korea Herald：Anthropic 透過三星、LG 合作擴大 Claude 觸及範圍**：詳見「其餘合作」清單，合作產品線與時程未見報導（Google News/The Korea Herald）
 - **[戰略合作] The Paypers：Zocks 服務正式上架 Claude Marketplace**：詳見「其餘合作」清單，功能範圍未見報導（Google News/The Paypers）
@@ -507,7 +507,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ### 2026-09（總結；09-15 Claude for Financial Advisors 留在下方，其餘原始條目已移出）
 - **算力與資金**：09-01 Lambda $350 億雲端合約（Hut 8 同額案 09-07 推論為同一筆）；09-07 Fluidstack 主導 $500 億算力建置案（僅標題）；09-07 Currently.com 稱對 AWS 承諾逾 $1,000 億。
 - **Akamai（09-25）**：Bloomberg 報 7 年 $116 億 CPU 算力合約，認股權證約 770 萬股；另有報導稱 $120 億。09-21 Bloomberg 稱 Nscale 總值 $1,030 億合約中 Anthropic 與 Microsoft 為最大兩家客戶。
-- **資料中心**：09-16 首份澳洲資料中心協議（媒體稱昆士蘭 Western Downs，園區 2.16GW 為開發規模、非 Anthropic 承諾；❓ **待查證**（標 2026-09-16｜查 Western Downs、澳洲資料中心）｜**協議細節**：官方未載；已掃日報至 2026-12-18，僅 12-16 Decrypt 稱 19 億美元澳洲資料中心交易（僅標題，未載地點，是否同案未確認），官方頁面未查證）；09-23 The Information 稱洽談加強對更多資料中心的控制權（僅標題）。
+- **資料中心**：09-16 首份澳洲資料中心協議（媒體稱昆士蘭 Western Downs，園區 2.16GW 為開發規模、非承諾；🔎 **查無官方**（標 2026-09-16｜查 Western Downs、澳洲資料中心｜複 2027-01-16）｜**協議細節**：官方未點名該站）；09-23 The Information 稱洽談加強對更多資料中心的控制權（僅標題）。
+  - 2026-12-19 搜尋 anthropic.com／claude.com，無點名 Western Downs 或昆士蘭的公告；官方只在澳洲 MOU 稱「探索」資料中心投資。
+  - 12-16 Decrypt 的 19 億美元交易，媒體稱是雪梨 IC3 SuperWest 55MW、15 年租約（Macquarie Technology 12-15 向 ASX 申報），**與 Western Downs 不是同案**；昆士蘭大型案媒體稱進度停滯（未讀原頁）。
 - **官方與政府**：09-02 EFS 公告（免費、秋季分階段開放，與 AWS、Google Cloud、Azure 合作）；09-10 Fable 5.1 進 FedRAMP High 版 Claude for Government（查證 09-26，金額未揭露）；09-28 Claude Marketplace 收錄逾 2,000 個 connector 與 plugin。
 - **金融與支付**：09-14 Schwab、Orion 導入，09-15 定名「Claude for Financial Advisors」；09-09 Claude Commerce Agents 與 Visa、Mastercard 合作；09-29 ExodusPoint 加入。
 - **生命科學**：09-16 Novo Nordisk 合作；09-18 生命科學驗證計畫（LSVP）與自有濕實驗室（Reuters 獨家）；09-22／09-29 OpenEvidence 結盟與擴大；09-24 Basecamp $1.4 億融資由 NVIDIA、Anthropic 領投。

@@ -16,7 +16,7 @@ attribution_count: 0
 attribution_last: null
 top_source: null
 pending_count: 5
-pending_overdue: 1
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 1
 staleness_exempt: "本頁是封存頁（`status: resolved`），收的是主頁搬離的原始條目與已結束時段的流水帳——它的維護動作是「接收搬離的條目」，不是「追新聞」，所以「最後新聞更新」永遠停在最後一批被搬入條目的日期，不代表漏更新。要看社群模式的現況去 [[topics/community-tech-patterns]]。"
@@ -349,7 +349,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ⟨Q-03⟩ 🔎 **查無官方**（標 2026-08-10｜查 Certified Architect、12 種｜複 2026-12-26）：複查（2026-10-24）原始 Reddit 貼文仍未能定位，多輪關鍵字調整均無結果；複查（2026-11-28）官方僅載有 Claude Certified Architect 認證存在（[Claude Partner Network 認證](https://claude.com/resources/articles/four-role-based-claude-certifications)），未見貼文所述「12 種」說法的對應說明。
   - 僅查得背景資訊：Anthropic 於 2026-03-12 發布首個技術認證「Claude Certified Architect, Foundations」。
   - 12 條具體錯誤內容仍無法查證。
-- ⟨Q-04⟩ 🔎 **查無官方**（標 2026-08-10｜查 subagent、silent failure｜複 2026-12-14｜訊 2026-08-15）：原始文章已定位（2026-11-14 複查：08-15 日報確認指向同一篇，dev.to 在本輪連線範圍外、四種模式逐條內文仍未核對
+- ⟨Q-04⟩ 🔎 **查無官方**（標 2026-08-10｜查 subagent、silent failure｜複 2027-01-16｜訊 2026-08-15）：原始文章已定位（2026-11-14 複查：08-15 日報確認指向同一篇，dev.to 在本輪連線範圍外、四種模式逐條內文仍未核對；2026-12-19 複查：官方 [Claude Code 子代理文件](https://code.claude.com/docs/en/sub-agents)（已讀前 10 萬字元）未載「subagent 回報完成但實際沒做」這類失效模式，也未建議驗證子代理結果，僅記載背景子代理工具被靜默移除、被截斷的部分輸出等設定面情況；該文四種模式的逐條內文 dev.to 仍連不上，未核對
   - 官方文件沒有專談這四種模式的說明）——dev.to《Your AI Subagents Are Lying to You: 4 Silent Failure Modes》（07-29 發表，08-15 日報收錄附連結）
   - 內容是「約 317 個硬編碼色碼的 design token 清理切給多個並行 subagent」的第一手記錄；四種模式的逐條內文仍未核對
   - 官方文件只載明失敗如何回報給父代理，不是對這四種模式的回應（2026-11-14 查 [Claude Code subagents 文件](https://code.claude.com/docs/en/sub-agents)）：被截斷的 subagent 會回傳部分輸出並註明未完成，完全無產出會回錯誤而非空結果；「內容對不對」仍須自行驗證。

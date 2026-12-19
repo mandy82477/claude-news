@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-11"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-11"
 status_main: "active"
 days_since_news: 8
@@ -17,8 +17,8 @@ attribution_count: 5
 attribution_last: "2026-12-11"
 top_source: "google-news"
 pending_count: 1
-pending_overdue: 1
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2027-01-02"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 06-24 起接手與白宮的出口管制談判，促成 Mythos 5 解封
 **首次出現：** 2026-06-25
-**最後更新：** 2026-12-11
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-11
 
 > **捐股近 2000 萬兒童信託帳戶**（2026-12-11）
@@ -78,7 +78,7 @@ Brown 是 Anthropic 共同創辦人，曾在 OpenAI 參與 GPT-3 開發（論文
 
 - 2026-12-11：TechCrunch、CNBC、Forbes 同日報導，Tom Brown 透過「Trump Accounts」機制將所持 Anthropic 股份捐贈予近 2000 萬名兒童；具體金額與捐贈條件均未見報導（僅標題可用）（來源：Google News／TechCrunch、Google News／CNBC、Google News／Forbes）
 - 2026-10-10：WSJ 報導 Tom Brown 利用共和黨人脈，牽線促成每月 12.5 億美元 SpaceX 運算容量交易（僅標題，細節未載）（來源：WSJ via Hacker News，2026-10-10）
-- 2026-10-09：🔎 **查無官方**（標 2026-10-09｜查 woke、另一位共同創辦人｜複 2026-12-19）｜**WSJ：匿名共同創辦人修補「覺醒」形象**：2026-10-24 查證、12-05 複查：anthropic.com/company 未載共同創辦人的政府公關角色，亦無具名媒體點名；**未具名者不得視為三人中任何一位**。
+- 2026-10-09：🔎 **查無官方**（標 2026-10-09｜查 woke、另一位共同創辦人｜複 2027-01-02）｜**WSJ：匿名共同創辦人修補「覺醒」形象**：官方 2026-12-19 複查仍無載明；**未具名者不得視為三人中任何一位**
   - WSJ 付費牆內未能查證所指何人，未具名，不得視為本人；查證脈絡見 [[entities/chris-olah]]（WSJ，2026-10-09）
 - 2026-07-01：接管談判後促成 Fable 5 / Mythos 5 出口管制全面解除，詳見 [[topics/anthropic-government-policy]]（來源：NYT、BBC、CNN、Reuters、WSJ、FT、WashPost、The Guardian）
 - 2026-06-27：Lutnick 致函 Tom Brown，批准 Mythos 5 向 100+ 受信任合作夥伴有限釋出，為接管談判後首次重大解封（來源：Semafor、CNBC、Reuters）

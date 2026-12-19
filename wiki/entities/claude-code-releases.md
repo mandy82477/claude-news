@@ -12,7 +12,7 @@ parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 20
+inbound_links: 25
 attribution_count: 61
 attribution_last: "2026-12-18"
 top_source: "github"
@@ -50,8 +50,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - **`Bash(rm *)`／`Bash(sed *)` 這類允許規則不再涵蓋經 `xargs` 執行的同一指令**（2.1.347）：改問或在 `claude -p` 直接拒絕，無人值守腳本會卡住
   - **TLS 改拒絕未標記為憑證頒發機構、或限定他用的根／中繼憑證**（2.1.347）：自簽內網憑證要重簽
   - **自動記憶的 `MEMORY.md` 不再以「必須逐字遵守的指令」呈現給 Claude**（2.1.348）：嚴格規則要搬回 `CLAUDE.md`
-- **仍在 stable 裡的舊項**（前幾輪已核過，升上來一併吃下）：危險 `rm` 兩道修正（2.1.287／288）、bypass 改直接拒絕（2.1.309）、寫入邊界設定（2.1.314）、auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設 Fable（2.1.321）、預設關閉的實驗性 Code Mode（2.1.323）。還停在 2.1.311 之前的人，升之前逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
-- **用 self-hosted runner 的另有一串**：2.1.340 改依 `managed-settings.json` 走自己雲端帳單；2.1.347–352 另改了 `--nested-model-access`、無 workspace trust 下的 git 讀取條件、`EnterWorktree` 拒絕 submodule 與非起始 repo、以及告警日誌字樣（`may be severed`／`NOT reaching the child` 已移除，改找 `WARNING` 行）——用它的團隊升級前先更新告警規則與 `git` wrapper 允許的子指令。
+- **仍在 stable 裡的舊項**（前幾輪已核過，升上來一併吃下）：
+  - 危險 `rm` 兩道修正（2.1.287／288）、bypass 改直接拒絕（2.1.309）、寫入邊界設定（2.1.314）
+  - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設 Fable（2.1.321）、預設關閉的實驗性 Code Mode（2.1.323）
+  - 還停在 2.1.311 之前的人，升之前逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
+- **用 self-hosted runner 的另有一串**：
+  - 2.1.340 改依 `managed-settings.json` 走自己的雲端帳單
+  - 2.1.347–352 另改了 `--nested-model-access`、無 workspace trust 下的 git 讀取條件、`EnterWorktree` 拒絕 submodule 與非起始 repo
+  - 告警日誌字樣也換了：`may be severed`／`NOT reaching the child` 已移除，改找 `WARNING` 行
+  - 升級前先更新告警規則與 `git` wrapper 允許的子指令
 - **latest 現在只多出 2.1.353**：MCP 伺服器技能轉正式發布、`claude -p --output-format json` 新增 `earlier_results`、`ctrl+x d` 拒絕被擋的站台或指令；另修了 2.1.352 的一個回歸（受管 `sandbox` 設為 `false` 這類無效值反而會開啟沙箱並擋掉全部站台）。
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。

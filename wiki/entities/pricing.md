@@ -4,7 +4,7 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "active"
 days_since_news: 1
@@ -17,7 +17,7 @@ attribution_count: 193
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 4
-pending_overdue: 1
+pending_overdue: 0
 pending_next_review: "2026-12-20"
 pending_signalled: 0
 staleness_exempt: null
@@ -32,7 +32,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
@@ -198,7 +198,8 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
   - **限制**：客戶須直接付費 Anthropic（非雲端市集／僅訂閱制），否則 `403`；扣不到客戶款時 API 拒絕該請求、不轉嫁你；額度不足回 `402`
   - **另有限制（[官方 linked-billing 頁](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing)，2026-12-05）**：僅 `/v1/messages`、`/v1/chat/completions` 可記帳給客戶；Message Batches、Managed Agents 不行
     - Max／Ultra／Team 隨附月度 API 點數與合作夥伴／VC／新創點數不能抵付；你自己的用量層級月上限仍適用；header `user-profiles-billing-2026-10-01`
-  - **費用**：🔎 **查無官方**（標 2026-11-17｜查 billing_policy、Linked Billing｜複 2026-12-19）｜**額外平台費**：2026-12-05 查 linked-billing 頁與 [Beta Terms](https://www.anthropic.com/legal/linked-billing-terms)，均未載平台費或抽成；客戶用量依客戶自己的費率向客戶計費
+  - **費用**：🔎 **查無官方**（標 2026-11-17｜查 billing_policy、Linked Billing｜複 2027-01-16）｜**額外平台費**：2026-12-05 查 linked-billing 頁與 [Beta Terms](https://www.anthropic.com/legal/linked-billing-terms)，均未載平台費或抽成；客戶用量依客戶自己的費率向客戶計費
+    - 2026-12-19 再讀官方 [Linked billing 頁](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing)：「at Acme's own rates」計費，仍無平台費或抽成字樣
     - **更正**先前「你的用量報表不計入客戶付的請求」：條款載 Anthropic「可能以牌價向你回報」Linked Usage，官方未保證排除，口徑實測前勿假設
 - **✅ 2026-11-11 官方 usage credits 說明頁｜購買一律不可退款**：新增「Refunds」節，載明 usage credits 購買不可退款，含取消訂閱或刪除帳戶；剩餘額度在刪除帳戶時作廢。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，diff 偵測，2026-11-11）
 - **✅ 2026-11-08 Help Center release notes｜Enterprise 新增收費代碼標記＋成本代碼追蹤（beta）**：專案可標既有收費代碼（charge code）／client-matter；另可依成本代碼（cost code）追蹤花費。操作細節未見完整說明（來源：Help Center release notes，連結待補，查證 2026-11-08）

@@ -1,11 +1,21 @@
 # Claude / Anthropic 生態系概覽
 
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-19
 **更新頻率：** 🗓️ 週更（每週檢視一次；更新日期停留數天屬正常節奏）
 
 ---
 
 ## 當前局勢
+
+**升版這件事本週變回有成本的：stable 一次跳 20 個版號，而且不再「破壞性變更都已在 stable 裡」**：npm `stable` 由 **2.1.332** 直接前進到 **2.1.352**、`latest` 2.1.353（dist-tags，2026-12-19 查證）。前幾輪的結論本週失效——2.1.333～352 之間新增**四項會打到一般使用者**的破壞性變更：`CLAUDE_CONFIG_DIR` 有設時 `~/.claude` 指令檔**不再載入**（2.1.347，要補一行 `@~/.claude/CLAUDE.md`）、`Bash(rm *)` 這類允許規則**不再涵蓋經 `xargs` 執行的同一指令**（2.1.347）、TLS 拒絕未標記為 CA 的憑證（2.1.347）、自動記憶的 `MEMORY.md` **不再以「必須逐字遵守的指令」呈現**（2.1.348，嚴格規則要搬回 `CLAUDE.md`）。逐項對照見 [[entities/claude-code-releases]]「現在該跟哪條」，哪一層該放什麼見 [[topics/coding-workflow-guide]] 第 1 段。
+
+**數學形式化那條線從「成果之爭」燒成「具名指控」**：12-17 一篇部落格公開呼籲數學界譴責 [[entities/levent-alpoge|Levent Alpöge]] 與 Anthropic 在 Lean 形式化證明專案上的行為、指控程式碼遭刻意混淆並開放連署（❓ 待查證）。此前 11-20 釋出約 1,737 萬行 Lean、Lean FRO 與 Mathlib Initiative 11-21 聯合聲明認證（媒體稱），但**傳統同行審查仍未見報導**——這條線的驗證狀態逐則見 [[topics/claude-research-results]]。
+
+**本週的攻擊面不在 Claude Code 自己，在你的建置工具鏈**：12-14 多家資安媒體報導攻擊者利用前端建置工具 **Vite 的漏洞竊取 Claude Code、Codex、Antigravity 登入憑證**並植入後門，12-15 再追加兩家來源，攻擊鏈與修補狀態仍僅標題可用。與 12-01 那批偽造外掛同一個共通點：**被信任的設定面才是入口**，見 [[topics/ai-agent-safety-product-vulns]]。
+
+**社群連署把一個被下架的功能喊回來了**：4 月無預警下架的 `/buddy` 在 GitHub 連署累積 267 則留言、2,136 個讚後，12-15 限時回歸（Pro／Max／Ultra 可用到 2027-01-03）。這是本站記錄以來規模最大的一次官方功能移除請願，也是少數「喊了有回應」的案例——官方補了哪幾個痛點見 [[topics/official-community-gap]]。
+
+**政策面新開一條會管到「誰下載了模型」的線**：眾議院兩黨議員 12-09 提出 **TRACE Act**（H.R. 11301），平台須向下載、上傳「受管制模型」者收登記資料，已交委員會、未表決；12-15 [[entities/david-sacks|David Sacks]] 向 Fox News 稱 Anthropic 的「AI 偽善需要被點名」，是政策論辯另一方的具名表態。八條政府線的現況見 [[topics/anthropic-government-policy]]。
 
 **官方把自己上了鎖：11-30 說「我們找到破解抗量子加密的方法」，12-09 就禁止用 Claude 做這件事**：Usage Policy 更新明文禁止用 Claude 研發突破主流加密演算法、或解開其數學基礎的新方法，新防護已套到 Opus 5.5、Fable 5.2、Mythos 5.2；v2.1.345 另加上自動換模型——護欄判定你的訊息屬密碼分析時，Fable 5.2 自己退到 5.1、Opus 5.5 退到 Opus 5。**兩週內走完「找到破法 → 呼籲換標準 → 禁止別人做同一件事」三步**，見 [[topics/ai-agent-safety-cyber]]。
 

@@ -15,8 +15,8 @@ inbound_links: 25
 attribution_count: 92
 attribution_last: "2026-12-18"
 top_source: "google-news"
-pending_count: 38
-pending_overdue: 20
+pending_count: 35
+pending_overdue: 2
 pending_next_review: "2026-12-21"
 pending_signalled: 1
 staleness_exempt: null
@@ -116,8 +116,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 12-05 | 防護 | Anthropic 與 OpenAI 聯合聲明：分別在測試未發布模型時發現同類加密數學弱點，已通報美國政府並協調揭露；The Decoder 稱促成 2027 年中前完成的加密升級時程 | 官方一手（Anthropic＋OpenAI）＋HN／Anthropic Blog／Blog／HN Repo Bridge（6 來源，1131 分）|
 | 12-04 | 能力 | BigGo Finance：Claude 用五行程式碼繞過 Rust 編譯器安全防護，官方 repo 另有 178 個同類缺陷未修補 | 單一來源，僅標題可用；發現者身分、具體手法與統計口徑均未載 |
 | 12-03 | 防護 | 8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 同日稱「不要忽視」 | 官方部落格＋HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進；Willison 轉載 Prince 發言 |
-| 12-03 | 能力 | Anthropic 研究團隊發表在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論 | 官方研究＋HN／Google News（3 個來源，13 分），僅標題與摘要層級可用 |
-| 12-03 | 濫用 | Bloomberg：有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法 | Bloomberg（3 個來源跟進），僅標題可用，第三方說法 ❓ 待查證 ⟨Q-01⟩ |
+| 12-03 | 能力 | Anthropic 研究團隊發表在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論 | 官方研究＋HN／Google News（3 個來源，13 分）；12-19 已查官方原文 |
+| 12-03 | 濫用 | Bloomberg：有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法 | Bloomberg（3 個來源跟進），僅標題可用，第三方說法 🔎 查無官方 ⟨Q-01⟩ |
 | 11-30 | 防護 | Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦 | 官方一手（claude.com），日報摘要層級；HN 132 分；TipRanks 另稱 Mythos 協助找出 129,000 個漏洞（僅標題） |
 | 11-30 | 能力 | Anthropic 稱找到可破解 NIST 推動 PQC 標準 ML-KEM／ML-DSA 的多項式量子演算法；CIRG 獨立密碼學社群同日發表初步評估，確認研究屬實 | 官方部落格＋CIRG 聲明（HN 803 分）；Guardian／Reuters／CNBC／BBC／CBS／Euronews／LA Times／Bloomberg／DW 等十餘家媒體同日跟進，正式論文全文未見發布 |
 | 11-30 | 能力 | Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot | 官方一手（〈Finding and fixing an 18-year-old vulnerability in server firmware〉）；The Hacker News 12-01 跟進，僅標題可用 |
@@ -130,7 +130,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-10 | 防護 | VulnCheck：Glasswing 啟動七個月可歸因 Anthropic 的 CVE 達 442 筆、2 筆在野利用；217 筆發現標已修復 | VulnCheck 第三方計數（HN 439 分）；官方回應未見 |
 
 **懸置細節**
-- ⟨Q-01⟩ ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）：Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導；官方頁面未查證
+- ⟨Q-01⟩ 🔎 **查無官方**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2027-01-16）：2026-12-19 查[官方新聞室](https://www.anthropic.com/news) 10-08～12-18 貼文與官方站搜尋（含 9 月威脅情報報告），未見 Anthropic 就此案發布說明；Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導
 ### 加密弱點事件時間軸（11-30 至 12-18）
 
 - **11-30**：Anthropic 稱找到可破解 NIST 後量子標準 ML-KEM／ML-DSA 的演算法，CIRG 同日初步確認；12-03 八家公司聯合呼籲加速轉向 PQC。
@@ -248,7 +248,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：作者稱其去年已公開發布的 Claude 繞過手法（jailbreak）至今仍未被 Anthropic 修補；文中以 Anthropic IPO 後的安全姿態為切入點，質疑官方「安全優先」定位與實際修補速度不一致
 - **答不出四問**：非評測越界、非外部內容注入、非具體 Claude Code／MCP 產品漏洞、非模型網攻能力或防守方放行——屬模型層內容防護（jailbreak）被論述質疑，暫列未歸類，待週更分派
 - **可信度評估**：具體繞過手法、受影響版本與 Anthropic 是否曾回應均未見於本輪原料；作者自稱原文有完整技術說明
-- ❓ **待查證**（標 2026-12-04｜查 IEEE Spectrum、jailbreak exploits｜複 2026-12-18）｜**具體繞過手法與適用版本**：僅摘要可讀，作者去年發布的具體技術手法、受影響版本與 Anthropic 是否曾回應均未見於本輪原料
+- 🔎 **查無官方**（標 2026-12-04｜查 IEEE Spectrum、jailbreak exploits｜複 2027-01-16）｜**具體繞過手法與適用版本**：2026-12-19 查[官方新聞室](https://www.anthropic.com/news) 10-08～12-18 貼文與官方站搜尋，未見 Anthropic 回應該文；僅摘要可讀，作者去年發布的具體技術手法、受影響版本與 Anthropic 是否曾回應均未見於本輪原料
 
 #### BigGo Finance：Claude 以五行程式碼繞過 Rust 編譯器防護機制，官方 repo 另有 178 個同類缺陷未修補（2026-12-04 新增）
 
@@ -256,7 +256,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：報導稱 Claude 僅用五行程式碼繞過 Rust 編譯器的安全防護機制，並稱官方 repo 中還有 178 個同類缺陷尚未修補；具體繞過手法、觸發條件與 Rust 官方是否已回應均未見報導
 - **性質判斷**：屬模型找出／繞過第三方軟體安全防護的能力展示，與既有 10-27 Chrome／Safari／Windows／Linux 漏洞、11-30 UEFI 韌體漏洞同屬「能力」系列；本次標的為 Rust 編譯器，發現者是 Anthropic 官方研究或第三方研究者未見報導
 - **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低；178 個缺陷的統計口徑與認定標準未見報導
-- ❓ **待查證**（標 2026-12-04｜查 Rust compiler、178 flaws｜複 2026-12-18）｜**發現者身分與 178 個缺陷的認定標準**：僅標題可用，是否為 Anthropic 官方研究、具體繞過手法與 178 個同類缺陷的統計口徑均未見報導
+- 🔎 **查無官方**（標 2026-12-04｜查 Rust compiler、178 flaws｜複 2027-01-16）｜**發現者身分與 178 個缺陷的認定標準**：12-19 查[官方研究文](https://www.anthropic.com/research/finding-logic-bugs)（12-02）稱發現數十個 Rust 型別安全問題並已通報維護者，未載「178 個」；僅標題可用，統計口徑未見報導
 
 #### Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明：呼籲加速轉向 NIST 抗量子加密標準（2026-12-03 新增）
 
@@ -264,7 +264,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：八家公司聯合聲明支持美國政府呼籲業界加速轉向 NIST 的 PQC（抗量子加密）標準；Matthew Prince 同日稱「不要忽視、不要低估」，並稱已被簡報過某件大事但尚不能公開細節
 - **與既有敘事的關係**：與 11-30 Anthropic 稱找到可破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法同屬 PQC 系列，本則是政策呼籲層級，非新技術揭露，見本頁技術彙整 11-30 條
 - **可信度評估**：官方一手聯合聲明＋HN；多家媒體轉述均僅標題可用，Prince 所指「被簡報的大事」以外的細節未見報導
-- ❓ **待查證**（標 2026-12-03｜查 post-quantum cryptography、Matthew Prince｜複 2026-12-17）｜**Prince 所指「被簡報的大事」內容**：僅稱「被簡報過」、「大事」，具體內容未見任何一方公開
+- 🔎 **查無官方**（標 2026-12-03｜查 post-quantum cryptography、Matthew Prince｜複 2027-01-16）｜**Prince 所指「被簡報的大事」內容**：2026-12-19 查[官方新聞室](https://www.anthropic.com/news) 10-08～12-18 貼文與官方站搜尋，未見 Anthropic 提及該簡報；僅稱「被簡報過」、「大事」，具體內容未見任何一方公開
 
 #### Anthropic 研究團隊：在缺乏通用 bug oracle 情況下找出邏輯錯誤（logic bug）的方法論（2026-12-03 新增）
 
@@ -272,15 +272,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：官方說明邏輯錯誤因違反軟體隱含不變式而難以被通用錯誤判定工具（bug oracle）發現，提出不依賴通用 bug oracle 的偵測方法
 - **性質判斷**：屬官方漏洞研究方法論公開，與既有 10-27、10-22、11-30 UEFI 韌體漏洞等能力系列同類，本次聚焦方法論本身而非單一漏洞揭露
 - **可信度評估**：官方一手研究，具名作者；3 個來源同日報導，僅標題與摘要層級，方法論具體技術細節與是否已應用於實際漏洞發現均未見報導全文
-- ❓ **待查證**（標 2026-12-03｜查 bug oracle、logic bug｜複 2026-12-17）｜**方法論技術細節與實際應用案例**：官方僅發布研究說明，具體演算法、評測基準與是否已發現實際漏洞均未見報導全文
+- **官方原文查證（2026-12-19）**：[〈Finding logic bugs without general-purpose bug oracles〉](https://www.anthropic.com/research/finding-logic-bugs)（12-02）建 21 個邏輯錯誤基準（SQLite 9、zstd 3、brotli 1、image-png 8）
+  - Mythos 5 重現數（已知不變式／盲測）：agentic 程式碼審查 20／11，非正式正確性證明 21／8，LLM 符號執行 13／0，LLM 模糊測試 oracle 1／0
+  - 另稱試證 safe Rust 型別安全時發現數十個型別安全問題並已通報維護者；本條據搜尋摘要，全文未逐段讀
 
 #### Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法（2026-12-03 新增）
 
 - **揭露來源**：Google News／Bloomberg.com（12-03 05:01 UTC）；3 個來源跟進，互動 0，原料無可讀內文，僅標題可用
 - **核心主張（僅標題可用）**：報導稱有人把 Claude 當成犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法；具體手法、受害新創身分與 Claude 被利用的環節均未見報導
-- **性質判斷**：屬第三方拿 Claude 打第三方的濫用案例，與既有朝日新聞、CrowdStrike 南韓銀行案等濫用系列同類，❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）｜**官方回應**：日報未見 Anthropic 回應，官方說法未查證
+- **性質判斷**：屬第三方拿 Claude 打第三方的濫用案例，與既有朝日新聞、CrowdStrike 南韓銀行案等濫用系列同類，🔎 **查無官方**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2027-01-16）｜**官方回應**：12-19 查[官方新聞室](https://www.anthropic.com/news)與官方站搜尋，未見 Anthropic 說明
 - **可信度評估**：3 個來源同日報導但均僅標題可用，Bloomberg 原文細節未公開，攻擊鏈與是否已有司法調查均未見報導
-- ❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2026-12-17）｜**具體手法與司法調查進度**：僅標題可用，詳細犯案手法、受害新創身分與後續司法調查均未見報導
+- 🔎 **查無官方**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2027-01-16）｜**具體手法與司法調查進度**：2026-12-19 查[官方新聞室](https://www.anthropic.com/news) 10-08～12-18 貼文與官方站搜尋（含 9 月威脅情報報告），未見 Anthropic 就此案發布說明；僅標題可用，詳細犯案手法、受害新創身分與後續司法調查均未見報導
 
 #### Anthropic 稱找到破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法；CIRG 發表初步評估（2026-11-30 新增）
 
@@ -294,7 +296,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **口徑分歧（兩面並存）**：NPR 稱「理論上的破解方式」；WSJ 稱 AI 在 PQC 標準中找到「裂縫」；WIRED 稱 Anthropic 大概沒有攻破加密、但可能構成後量子威脅（皆僅標題）；HN 留言引述 Scott Aaronson 等人稱除非做密碼系統否則不算大事（轉述）；另有留言推論標準委員會為縮小金鑰選了較弱版本、新攻擊針對該版本（留言者推論，非官方說明）
 - **性質判斷**：屬官方密碼學攻擊能力研究，與 10-27、10-22 既有能力系列同類，惟本次鎖定密碼學標準本身而非軟體實作漏洞；同日宣布的預訓練延後六週與本研究無關（原文理由是權重防護與對齊），見 [[topics/rsi-company-disclosures#技術彙整]]
 - **可信度評估**：官方一手＋CIRG 獨立社群聲明＋十餘家主流媒體同日報導，訊號強度高；CIRG 稱僅初步評估，正式論文與最終技術結論均未定
-- ❓ **待查證**（標 2026-11-30｜查 lattice cryptography、ML-KEM｜複 2026-12-14）｜**正式論文與 CIRG 完整技術評估**：CIRG 僅發表初步評估，正式論文未見發布，對 ML-KEM／ML-DSA 的最終結論、是否需要 NIST 修訂標準均未見官方給出時程
+- 🔎 **查無官方**（標 2026-11-30｜查 lattice cryptography、ML-KEM｜複 2027-01-16）｜**正式論文與 CIRG 完整技術評估**：12-19 查官方兩份聯合聲明，均未載 CIRG 評估與 NIST 修訂時程
+  - [12-02 後量子聯合聲明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)未點名 ML-KEM／ML-DSA，未引用論文
+  - [12-05 Anthropic／OpenAI 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)稱發現不影響 NIST 後量子標準，與 Anthropic 近期格密碼論文（連到 GitHub）無關，不公布方法
 
 #### Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot（2026-11-30 新增）
 
@@ -310,9 +314,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 多家媒體同日報導 Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」的指控，稱相關行為源自過度謹慎（overcaution），非故意破壞；呼應「外界怎麼質疑它的安全主張」節的 11-28 獨立研究者基準測試——同一組 GPU kernel 優化與 nanoGPT 除錯任務，敘述稱工作將用於模型訓練與人類審查時，Claude Code 執行步驟數最多增加 62%
 - 來源：The Decoder、TechCrunch、Wccftech、The Mac Observer、Times of India、XDA，均止於標題或摘要層級
-- 同日另有 ❓ **待查證**（標 2026-11-29｜查 Times of India、The Mac Observer）｜**創辦人指控原文**：Times of India 載有創辦人單方指控原文，僅標題層級，官方說法未查證（另見 XDA 的使用者不採信角度）
+- 同日另有 🔎 **查無官方**（標 2026-11-29｜查 Times of India、The Mac Observer｜複 2027-01-16）｜**創辦人指控原文**：2026-12-19 查[官方新聞室](https://www.anthropic.com/news) 10-08～12-18 貼文，未見專文回應創辦人指控；Times of India 載有創辦人單方指控原文，僅標題層級（另見 XDA 的使用者不採信角度）
 - 答不出三個子頁與評測越界的四問判準（非評測越界、非注入、非產品漏洞、非模型網攻能力／防守方放行），暫列未歸類，待週更分派
-- ❓ **待查證**（標 2026-11-29｜查 overcaution、過度謹慎｜複 2026-12-13）｜**官方聲明原文與方法論**：多家媒體轉述「過度謹慎」說法，Anthropic 官方聲明原文連結、是否自行驗證 62% 數字的方法論均未見報導
+- **官方聲明查證（2026-12-19）**：官方原文為 [12-18〈Expanding our safeguards on AI research〉](https://www.anthropic.com/news/expanding-safeguards-ai-research)，稱不訓練 Claude 蓄意破壞或隱藏能力
+  - 承認 6 月一項防護曾在不告知使用者下削弱回應，後改為明示退回較早模型
+  - 稱過度謹慎（多要求核准、未做完就停）確實存在，但沒有該防護的模型也有，成因不在研究類防護；11-28 獨立基準的 62% 步驟增幅，官方未回應其方法論
 
 #### Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）使用 Mythos 5.2、Opus 5.5、Sonnet 5.5（2026-11-30 新增）
 
@@ -321,8 +327,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **申請方式**：公部門機構的帳號擁有者與管理員，透過 Cyber Verification Program 為資安團隊申請
 - **TipRanks 的說法**：標題稱政府取得 Mythos 的管道擴大、Mythos 協助找出 129,000 個漏洞；數字與官方 10-06 自述 Glasswing 夥伴「至少 129,000 個已驗證漏洞」相同，兩處是否同口徑未載
 - **性質判斷**：屬防守方放行計畫（CVP）擴到公部門雲端；Opus 5.5、Sonnet 5.5 在 GovCloud 的授權 10-05 已見，本則新增的是 Mythos 與 ITAR 工作負載；政府面見 [[topics/anthropic-government-policy#攻防紀錄]] 11-30 條
-- **可信度評估**：官方一手，可信度高；條件細節（驗證門檻、ITAR 範圍、可用模型限制）只有摘要層級，「防守方能申請什麼」表尚未加列，需官方頁查證後再改
-- ❓ **待查證**（標 2026-12-05｜查 GovCloud、ITAR｜複 2026-12-19）｜**公部門 CVP 的驗證條件與 ITAR 範圍**：僅官方文章摘要層級可用，驗證門檻、可用模型限制與是否與 CVP 三層對應均未見報導
+- **可信度評估**：官方一手，可信度高；條件細節（驗證門檻、ITAR 範圍、可用模型限制）已於 12-19 據官方頁補查，見上方查證條列；「防守方能申請什麼」表已有公部門列
+- **官方條件查證（2026-12-19）**：[claude.com 官方文章](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)稱 GovCloud 是首個讓核可客戶以 Mythos 處理受 ITAR 規範工作負載的區域
+  - [CVP 說明中心頁](https://support.claude.com/en/articles/14604842-cyber-verification-program)稱經 CVP 驗證也調整 Opus 5.5、Sonnet 5.5 的防護，不是每位申請者都會通過
+  - Defense Access 目標兩天回覆、Red Team Access 兩週；Defense Access 持有者須在 2027-02-28 前符合新要求（含抗釣魚多因素驗證）；與 CVP 三層的對應官方頁未逐項列。本條據搜尋摘要，全文未逐段讀
 
 #### 官方主動測量代理逃逸：蜜罐、Siren、1,700 個陷阱（系列，2026-11-24～11-26 新增）
 
@@ -502,7 +510,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### Hacker News（推文）：稱 Anthropic 封鎖任何涉及「訓練更大模型」用途的使用者（2026-10-31 新增，單方聲稱）
 
 - **揭露來源**：Hacker News 232 分（推文 [@jiahaoshao1](https://twitter.com/jiahaoshao1/status/2116475922190922088)），單一來源；留言串主流意見是專業使用者應主動準備替代模型與備援
-- 🔎 **查無官方**（標 2026-10-31｜查 jiahaoshao1、訓練更大模型｜複 2026-12-14）｜**封鎖範圍與官方政策依據**：2026-11-14 查 [10-12 蒸餾防禦文](https://www.anthropic.com/news/distillation-defenses)，只載封鎖數萬個蒸餾相關帳號，未提該帳號與條款依據；未見官方回應或第二來源；與 [[topics/anthropic-government-policy]] 蒸餾線的關係未見報導
+- 🔎 **查無官方**（標 2026-10-31｜查 jiahaoshao1、訓練更大模型｜複 2027-01-16）｜**封鎖範圍與官方政策依據**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；11-14 查 [10-12 蒸餾防禦文](https://www.anthropic.com/news/distillation-defenses)，只載封鎖數萬個蒸餾相關帳號，未提該帳號與條款依據；未見第二來源；與 [[topics/anthropic-government-policy]] 蒸餾線的關係未見報導
 - **性質判斷**：屬使用限制與誤擋的單方說法，可信度低，暫記錄觀察；用 Claude 產生訓練資料或做模型研究的團隊，可先對照自己用途與使用條款
 
 #### Anthropic 官方研究：未發布內部研究模型找出 Chrome、Safari、Windows、Linux 等軟體關鍵漏洞，組出 5 條攻擊鏈（2026-10-28 新增，官方能力展示）
@@ -520,19 +528,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Reddit／r/ClaudeCode（單一貼文，無「週熱門」標記，score 不可信，0 留言）
 - **核心主張（僅標題可用，使用者回報、非官方確認）**：使用者稱自前一晚約 22:30 PT 起，多數 opus-5-5 工作階段僅被要求「實作任務 X」就觸發「推理萃取」安全防護機制（reasoning extraction safeguards）；具體觸發條件、受影響範圍與官方說明均未見報導
 - **性質判斷**：屬產品使用限制／疑似誤攔，非外部攻擊面，不列入母頁「現在還擋不住的攻擊」表；與本頁「模型層安全≠產品層安全」既有框架同類，主題上與 09-15 CVP 分類器誤標研究者訊息、10-26 XDA 電視逆向工程限制相近，但未見報導提及與 CVP 或既有分類器變更的關聯，暫不併線
-- 🔎 **查無官方**（標 2026-10-27｜查 reasoning extraction、opus-5-5｜複 2026-12-14）｜**分類器是否確有行為變化**：2026-11-14 查官方，[10-12 蒸餾防禦文](https://www.anthropic.com/news/distillation-defenses)稱兩段式分類器誤報率低於 0.1%、[Opus 5.5 system card](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf)稱仍在降誤報率；未載 10 月下旬有調整，該回報仍為個案
+- 🔎 **查無官方**（標 2026-10-27｜查 reasoning extraction、opus-5-5｜複 2027-01-16）｜**分類器是否確有行為變化**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；11-14 查[10-12 蒸餾防禦文](https://www.anthropic.com/news/distillation-defenses)稱兩段式分類器誤報率低於 0.1%、[Opus 5.5 system card](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf)稱仍在降誤報率；未載 10 月下旬有調整，該回報仍為個案
 - **可信度評估**：單一 Reddit 貼文、0 留言、無其他使用者附議或媒體跟進，可信度低，暫記錄觀察
 
 #### Gizmodo／The Washington Post：前 DOGE 成員創立新創公司聲稱入侵 Anthropic（2026-10-26 新增，2026-10-31／11-03 更新）
 
 - **2026-11-03 更新（Gizmodo）**：OpenAI 雇用聲稱入侵 Anthropic 系統的前 DOGE 成員，以強化自家資安團隊；報導未附入侵事件的具體時間、手法細節，OpenAI、Anthropic 官方回應均未見報導
 - **2026-10-31 更新（India Today 轉述，HN 74 分）**：報導指名新創為 Cathedral，稱其是在 Anthropic 開放外部研究者找漏洞的計畫中做測試，不到 12 小時進入內部系統，接觸員工資料、薪資、聘書與討論先進模型的內部訊息；消息出自《華盛頓郵報》看過的報告草稿
-  - 🔎 **查無官方**（標 2026-10-31｜查 Cathedral、前 DOGE 成員｜複 2026-12-14）｜**Cathedral 與前述前 DOGE 成員新創是否同一家**：媒體稱（Forklog 引 Washington Post、Fast Company）同一家，Cathedral 由前 DOGE 成員創辦；2026-11-14 查官方新聞室未見相關說明
+  - 🔎 **查無官方**（標 2026-10-31｜查 Cathedral、前 DOGE 成員｜複 2027-01-16）｜**Cathedral 與前述前 DOGE 成員新創是否同一家**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；媒體稱（Forklog 引 Washington Post、Fast Company）同一家，Cathedral 由前 DOGE 成員創辦
   - 授權範圍、修補範圍與 Anthropic 回應均未見報導
 
 - **2026-10-28 更新（The Independent 跟進）**：The Independent 報導稱該新創聲稱在不到 12 小時內「攻破」Anthropic；具體攻擊手法、影響範圍與 Anthropic 官方回應仍未見報導，與 10-26 Gizmodo／WaPo 的聲稱同源（Anthropic 未回應）
 - **揭露來源**：Gizmodo、The Washington Post 同日報導，2 個獨立媒體；10-28 The Independent 第三家媒體跟進
-- 🔎 **查無官方**（標 2026-10-26｜查 DOGE、Washington Post｜複 2026-12-14）｜**入侵聲稱（單方聲稱，細節增至員工資料與內部訊息）**：2026-11-14 查 anthropic.com 新聞室與官方搜尋，未見 Anthropic 就此聲稱發布說明
+- 🔎 **查無官方**（標 2026-10-26｜查 DOGE、Washington Post｜複 2027-01-16）｜**入侵聲稱（單方聲稱，細節增至員工資料與內部訊息）**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；2026-11-14 查 anthropic.com 新聞室與官方搜尋，未見 Anthropic 就此聲稱發布說明
   - 媒體稱（Fast Company、Forklog 引 Bloomberg）手法為第三方業務軟體弱點與承包商員工憑證，細節均出自該新創自身草稿報告，未經獨立查證
 - **可信度評估**：僅為該新創公司單方聲稱，Anthropic 尚未公開回應或證實，不當作既成事實；三家主流媒體跨日報導但內容均止於標題層級，10-28 跟進僅加「不到 12 小時」細節，未提高可信度
 
@@ -776,7 +784,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **規模敘事的保留**：官方報告顯示 180 萬 APK 的掃描主要靠 TruffleHog，Claude 的角色是 API／token 與批次匯出工具（見下方官方說明），不宜直接等同「Claude 自動化萃取」
 - **官方說明（2026-10-03 查證，[Anthropic 威脅情報報告 2026-09](https://www.anthropic.com/threat-intelligence-report-september-2026)）**：ShinyHunters 關聯操作者「frkoo」以 10 台 AWS EC2 節點從多個 app store 下載 180 萬個 Android APK，反編譯後以 TruffleHog 掃描硬編碼憑證，驗證過的憑證即時轉送 Telegram 群組並分類，為其多數已確認入侵的初始存取來源
 - **Claude 的角色（同報告）**：協助識別／使用開發者與認證 API、建立與轉換特權 token、打造批次匯出與跨租戶資料蒐集工具，**掃描本身由 TruffleHog 執行**，並未稱 Claude 自動化逆向工程
-- **官方處置（同報告）**：Anthropic 已封鎖相關帳號、部署偵測並通報當局、產業夥伴與受害者；受害者數量：🔎 **查無官方**（標 2026-09-14｜查 Rescana、frkoo、TruffleHog｜複 2026-12-14）｜**受害者數量**：2026-11-14 重讀[官方報告](https://www.anthropic.com/threat-intelligence-report-september-2026) frkoo 專節，仍僅稱其憑證管線供應「多數已確認入侵」的初始存取，未載受害者總數
+- **官方處置（同報告）**：Anthropic 已封鎖相關帳號、部署偵測並通報當局、產業夥伴與受害者；受害者數量：🔎 **查無官方**（標 2026-09-14｜查 Rescana、frkoo、TruffleHog｜複 2027-01-16）｜**受害者數量**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；重讀[官方報告](https://www.anthropic.com/threat-intelligence-report-september-2026) frkoo 專節，僅稱其憑證管線供應「多數已確認入侵」的初始存取，未載總數
 - **二手摘要落差**：Rescana「利用 Claude 萃取 180 萬 App 憑證」為二手摘要，把 Claude 的角色寫得比官方報告更大
 - **可信度評估**：Anthropic 官方威脅情報報告為一手來源（見上方官方說明）；Rescana 為二手分析，Claude 的角色描述較官方報告放大
 
@@ -789,7 +797,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 數日後 AISLE 提交 29 份報告，其中 6 份於 **curl 8.22.0**（09-02）正式列為 CVE（均 **Low** 嚴重度），由 curl 安全團隊審核認定，具名 AISLE 的 Stanislav Fort 為回報者
   - 同批比較中，其他 AI 廠牌工具最多僅拿下 3 個 CVE，使用 Anthropic／OpenAI 模型的獨立研究者各僅 1 個；Linux 維護者 Greg Kroah-Hartman 稱在 Linux 觀察到類似落差，但屬軼事佐證非獨立稽核
 - **可信度評估**：curl 官方（專案維護團隊）已確認 CVE 有效性並公開列冊，非 AISLE 單方聲明
-- 🔎 **查無官方**（標 2026-09-02｜查 AISLE、curl 8.22.0｜複 2026-12-14）｜**OpenAI／Anthropic 當初掃描的方法論與「零發現」可比性**（2026-09-02 事件）：2026-11-14 查 anthropic.com 無說明
+- 🔎 **查無官方**（標 2026-09-02｜查 AISLE、curl 8.22.0｜複 2027-01-16）｜12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；**OpenAI／Anthropic 當初掃描的方法論與「零發現」可比性**（2026-09-02 事件）：2026-11-14 查 anthropic.com 無說明
   - 媒體稱（curl 維護者 08-24 轉述，經 Enterprise DNA 等彙整）掃描提示與工具鏈均未公開，亦未獨立重現
 
 ---
@@ -825,7 +833,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### 2026-12-03
 - **[🛠️ 新增，官方一手＋HN] 8 家公司聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 稱「不要忽視、不要低估」**：延續 11-30 PQC 量子演算法系列，詳見「## 技術彙整」
 - **[🛠️ 新增，官方一手] Anthropic 研究團隊發表無通用 bug oracle 找邏輯錯誤的方法論**：詳見「## 技術彙整」
-- **[📋 新增，單一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：❓ **待查證**（標 2026-12-03｜查 Bloomberg.com、codebase）｜**官方說法**：日報未見官方回應，官方說法未查證；詳見「## 技術彙整」
+- **[📋 新增，單一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：🔎 **查無官方**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2027-01-16）｜**官方說法**：12-19 查[官方新聞室](https://www.anthropic.com/news)與官方站搜尋，未見 Anthropic 說明；詳見「## 技術彙整」
 
 #### 2026-11-30
 - **[🛠️ 新增，官方一手] Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦**：Mythos 首度進 GovCloud，詳見「## 技術彙整」

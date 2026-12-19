@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "active"
 days_since_news: 1
@@ -17,8 +17,8 @@ attribution_count: 10
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 1
-pending_overdue: 1
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2027-01-02"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 政策治理
 **為何追蹤：** Anthropic 對 AI 監管、緊急關閉開關與減速協調的政策說法
 **首次出現：** 2026-09-15
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **稱 2027 AI 發展『比今年難十倍』**（2026-12-18）
@@ -87,6 +87,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 2026-12-15：Fortune 報導 Jack Clark 公開回擊外界指控 Anthropic 從事「監管俘虜」的批評，具體論點未見報導（僅標題可用，政策論辯脈絡見 [[topics/anthropic-government-policy]]）（來源：Google News／Fortune）
 - 2026-10-25：將「AI 自我改進」出現時間點預測提前至 2027 年（僅標題可用，來源：The Decoder／Google News）
 - 2026-10-17：向政策制定者表示 AI 正快速進步，可能大幅提升美國 GDP（僅標題可用，來源：Google News／Reuters）
-- 2026-10-09：🔎 **查無官方**（標 2026-10-09｜查 woke、另一位共同創辦人｜複 2026-12-19）｜**WSJ：匿名共同創辦人修補「覺醒」形象**：2026-10-24 查證、12-05 複查：anthropic.com/company 未載共同創辦人的政府公關角色，亦無具名媒體點名；**未具名者不得視為三人中任何一位**。
+- 2026-10-09：🔎 **查無官方**（標 2026-10-09｜查 woke、另一位共同創辦人｜複 2027-01-02）｜**WSJ：匿名共同創辦人修補「覺醒」形象**：官方 2026-12-19 複查仍無載明；**未具名者不得視為三人中任何一位**
   - WSJ 付費牆內未能查證所指何人，未具名，不得視為本人；查證脈絡見 [[entities/chris-olah]]（WSJ，2026-10-09）
 - 2026-09-15：同日接受 BBC、NPR 專訪，稱 AI「緊急關閉開關」未來或需強制立法並由第三方查核，並稱放緩 AI 開發是「集體行動難題」（BBC、NPR）

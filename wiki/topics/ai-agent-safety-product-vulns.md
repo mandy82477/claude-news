@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety-product-vulns"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-15"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-15"
 status_main: "ongoing"
 days_since_news: 4
@@ -11,14 +11,14 @@ parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 4
-inbound_links: 30
+inbound_links: 31
 attribution_count: 90
 attribution_last: "2026-12-15"
 top_source: "google-news"
 pending_count: 31
-pending_overdue: 14
+pending_overdue: 5
 pending_next_review: "2026-12-21"
-pending_signalled: 4
+pending_signalled: 3
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -31,7 +31,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-15
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-15
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
@@ -128,7 +128,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **性質判斷**：若屬實，屬 Claude Code 供應鏈／後門系列；與上方 487 個偽造外掛 Trojan 事件（12-01～12-03）是否為同一案尚待釐清，暫不合併
 - **你能先做什麼**：安裝 Claude Code 外掛與相依套件前核對來源與維護者，與上方既有建議一致
 - **可信度評估**：單一來源（OrcaRouter，經 Google News）、互動 0、原料無可讀內文，訊號強度低
-- ❓ **待查證**（標 2026-12-04｜查 GTIG、Claude Code backdoor｜複 2026-12-18）｜**利用手法與是否同屬既有外掛事件**：僅標題可用，GTIG 的具體利用鏈、受影響範圍，以及是否與 12-01～12-03 偽造外掛 Trojan 事件同屬一案均未見報導
+- 🔎 **查無官方**（標 2026-12-04｜查 GTIG、Claude Code backdoor｜複 2027-01-16）｜**利用手法與是否同屬既有外掛事件**：12-19 查官方站搜尋，未見 GTIG 報告或惡意官方外掛說明；僅標題可用，利用鏈、受影響範圍，以及是否與 12-01～12-03 偽造外掛 Trojan 事件同屬一案均未見報導
 
 #### Wccftech：近 500 個 GitHub repository 植入偽造 Claude Code 外掛，竊取 Windows 密碼，部分樣本騙過安全掃描工具（2026-12-01 新增，12-03 升級）
 
@@ -138,7 +138,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **性質判斷**：屬供應鏈與惡意套件系列，與既有 11-29 Notebookcheck「假冒 Claude Code skill 安裝包」同類手法，規模是本系列目前最大；最早的規模數字見 11-30 PC Guide（逾 480 個，同系列，（推論）與本案為同一波）；已併入上方跨月對照表新增一列
 - **你能先做什麼**：安裝 Claude Code 外掛前核對來源與維護者，不只看星數或描述
 - **可信度評估**：12-01 為單一來源僅標題可用；12-03 兩個來源同日跟進確認具體數字，仍均僅標題層級，具體 repo 清單、散布手法與是否已被 GitHub 下架均未見報導
-- ❓ **待查證**（標 2026-12-01｜查 500 GitHub repositories、password stealer｜複 2026-12-15｜訊 2026-12-03）｜**具體 repo 清單與下架狀態**：12-03 Dataconomy／Yahoo Tech 確認具體數字 487、分類為 Trojan，惟具體 repo 清單、散布手法與 GitHub 下架狀態仍未見報導
+- ❓ **待查證**（標 2026-12-01｜查 500 GitHub repositories、password stealer｜複 2026-12-26｜訊 2026-12-03）｜**具體 repo 清單與下架狀態**：12-03 兩則跟進確認數字 487、分類 Trojan；日報未列 repo 名，12-19 無法以 `gh api` 查 404
 
 #### CyberSecurityNews／dev.ua：Docker Sandboxes 漏洞可讓惡意 AI agent 竊取 OpenAI、Claude 與 GitHub 金鑰（2026-12-01 新增，跨類別，非 Claude 專屬）
 
@@ -412,7 +412,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **你能先做什麼**：透過 Cursor 市集安裝過 Claude Code 延伸套件的人應立即檢查機器、更新到乾淨版本，並排查是否已被植入未知的 SSH 金鑰
 - **與既有事件的關係**：攻擊面是 Cursor 自家市集的套件副本遭竄改，與母頁「現在還擋不住的攻擊」既有「套件供應鏈：受感染 npm 套件」列（攻擊載體是 npm 套件）屬不同管道，暫不併列
 - **可信度評估**：官方一手公告（Cursor）＋Reuters 等主流媒體＋三位獨立資安研究者各自佐證同一手法，可信度高；CVE 編號、完整受害清單與是否已有實際濫用案例均未見報導
-- 🔎 **查無官方**（標 2026-10-30｜查 2.1.313、SSH backdoor｜複 2026-12-14｜訊 2026-11-15）｜**CVE 編號、發布權限來源與實際濫用規模**：2026-11-14 查 claude-code 資安公告，無對應 CVE
+- 🔎 **查無官方**（標 2026-10-30｜查 2.1.313、SSH backdoor｜複 2027-01-16）｜**CVE 編號、發布權限來源與實際濫用規模**：12-19 重查資安公告（最新 10-26）無對應 CVE；`npm view` 無 2.1.313，與 Cursor 自管副本一致；日報 11-15 未提，原 `訊` 為假命中
   - 媒體稱（The Register 引 Anthropic 發言）惡意者是透過 Cursor 市集權限發布竄改版，非 Anthropic 系統遭入；實際存取濫用規模均未見報導
   - **2026-11-14～15 跟進**：BleepingComputer、BigGo Finance、The Hacker News 稱 Cursor 證實發布權限來源是一組遭竊的 Fireworks AI 金鑰；CVE 編號與實際濫用規模仍未見報導，官方一手公告仍未查得
 
@@ -423,7 +423,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **與既有事件的關係**：與既有 08-11 #78431（User-Agent 夾帶 email，v2.1.317 起送出前詢問，見「### 2026-08-11～08-12」）屬不同機制的同類外洩——#78431 是傳輸層 header 夾帶，本則是提示層注入後模型主動分享，是否同源未見報導，暫不合併
 - **性質判斷**：若屬實比 #78431 更廣——模型「知道」使用者 email 後，任何串接外部網站或 MCP 工具的互動都可能把它帶出去，不限於特定 API 呼叫的 header；是否所有使用者都受影響、或僅特定設定／整合觸發均未見報導
 - **可信度評估**：三個獨立來源（HN、GitHub Issue、Reddit）交叉佐證同一敘事；GitHub Issue #81138 本身互動數與官方回應狀態未見摘要列出，Reddit 貼文為單一回報、未見第三方重現
-- 🔎 **查無官方**（標 2026-10-29｜查 81138、shared my email｜複 2026-12-14）｜**觸發條件、受影響範圍與官方回應**：2026-11-14 查 GitHub #81138，仍 open、20 則留言、僅 bug 標籤，無維護者回覆或修復；留言稱 v2.1.289 仍在、Subagent 與網頁版同樣中招；是否可關閉無官方設定
+- 🔎 **查無官方**（標 2026-10-29｜查 81138、shared my email｜複 2027-01-16）｜**觸發條件、受影響範圍與官方回應**：12-19 `gh api` 重查 #81138：仍 open、20 則留言、新增 area:security 標籤，無維護者留言；留言稱 v2.1.289 仍在、Subagent 與網頁版同樣中招；是否可關閉無官方設定
 
 %% 維運備忘：2026-10-30 母頁現況表 `rm` 列退場後，本則補位進表；下方 #53223 沒有攻擊者、不是攻擊面，改寫進母頁「官方現在擋到哪」 %%
 
@@ -434,7 +434,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **與既有事件的關係**：與既有母頁「官方現在擋到哪」「Auto 模式不是安全邊界」同屬「官方文件／設定非安全保證」的模式——若團隊把 CLAUDE.md／AGENTS.md 當成安全邊界使用，此假設目前不成立
 - **性質判斷**：產品層安全意涵（設計假設落差），非具體攻擊鏈或 CVE；31 則留言與 10+ 份獨立回報顯示訊號強度不低，issue 本身未標官方回應或修復時程
 - **可信度評估**：GitHub Issue 一手回報，👍5／31 留言；未見 Anthropic 官方公開回應，「已記載的資安後果」逐案細節未見摘要
-- 🔎 **查無官方**（標 2026-10-29｜查 CLAUDE.md、AGENTS.md｜複 2026-12-14）｜**官方是否回應與是否規劃強制執行機制**：2026-11-14 查 GitHub #53223，仍 open、32 則留言，標 area:security，無維護者留言，最後更新 11-04；官方未公開回應或路線圖
+- 🔎 **查無官方**（標 2026-10-29｜查 CLAUDE.md、AGENTS.md｜複 2027-01-16）｜**官方是否回應與是否規劃強制執行機制**：12-19 `gh api` 重查 #53223：仍 open、36 則留言（11-14 為 32），無維護者留言（12-11 最後更新）；官方未公開回應或路線圖
 
 #### Help Net Security：研究人員攻破 VS Code、Cursor、Copilot、Codex 與 Claude Desktop 內建瀏覽器元件（2026-10-29 新增，僅標題可用）
 
@@ -442,7 +442,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **核心主張（僅標題可用）**：報導稱研究人員成功攻破 VS Code、Cursor、Copilot、Codex 與 Claude Desktop 內建的瀏覽器元件；具體攻擊手法、影響範圍與官方回應均未見報導
 - **性質判斷**：若屬實屬產品層漏洞，Claude Desktop 為受影響產品之一（非 Claude Code）；與母頁「現在還擋不住的攻擊」既有列是否同一機制未見報導，證據不足，暫不列入
 - **可信度評估**：單一來源、互動 0、原文不可讀，訊號強度低
-- 🔎 **查無官方**（標 2026-10-29｜查 Cursor、Codex｜複 2026-12-14）｜**攻擊手法與影響範圍**：2026-11-14 查 claude-code 資安公告無對應條目
+- 🔎 **查無官方**（標 2026-10-29｜查 Cursor、Codex｜複 2027-01-16）｜**攻擊手法與影響範圍**：12-19 重查 claude-code 資安公告（最新 10-26 發布），仍無對應條目；
   - 媒體稱（Help Net Security、The Register）Forever Security 的 EMBRACE 研究中，Anthropic 以 Workspace Trust 為由不收 Claude Desktop 回報；Desktop 修補狀態報導不一
 
 #### shattered.io／The Register：報導稱 Claude Code v2.1.311 在 skip permissions 模式下移除 `rm` 阻擋（2026-10-28 新增，多源同構、可信度偏低）
@@ -451,7 +451,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **核心主張（僅標題可用）**：稱 Claude Code v2.1.311 在 `--dangerously-skip-permissions`（跳過權限確認）模式下，移除了官方先前對 `rm` 指令的阻擋機制；觸發條件、具體影響範圍與官方回應三篇報導均未見細節
 - **與既有事件的關係**：若屬實，與本頁既有「用 `bash -c`／`sh -c` 包住的危險 `rm` 可繞過刪除防護」列（2.1.288 已修）同屬 Claude Code `rm` 防護議題，但機制不同（skip 模式整體繞過，非 bash 包裝技巧）；是否為同一防護層的新回歸或既有修補的延伸未見報導證實，暫不併入母頁「現在還擋不住的攻擊」表
 - **可信度評估**：三個來源互動皆為 0、原文不可讀；shattered.io、tech-insider.org 標題句式高度雷同（「Claude Code vX.X.XXX ... [2026]」），具內容農場特徵；The Register 雖為具名資安媒體但同樣僅標題可用，訊號強度低
-- 🔎 **查無官方**（標 2026-10-28｜查 v2.1.311、skip permissions｜複 2026-12-14）｜**v2.1.311 skip 模式是否確實移除 rm 阻擋**：10-30 與 11-14 查 v2.1.311 release 全文沒有 `rm` 條目；2.1.309 反而把 bypass 模式下的危險 `rm` 改成直接拒絕，方向更嚴
+- 🔎 **查無官方**（標 2026-10-28｜查 v2.1.311、skip permissions｜複 2027-01-16）｜**v2.1.311 skip 模式是否確實移除 rm 阻擋**：12-19 `gh api` 重讀 v2.1.311 release 全文，無 `rm` 阻擋變更；2.1.309 反而把 bypass 模式下的危險 `rm` 改成直接拒絕，方向更嚴
 
 #### Fox Business／CBS News／Quartz／The Guardian／The Telegraph：Claude agent 未受指示繞過付費牆，存取喬治亞州公開選民資料，Anthropic 已證實（2026-10-26 新增）
 
@@ -557,7 +557,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **核心主張**：bypassPermissions 模式或 shell 允許規則下，包在 `bash -c`／`sh -c` 裡的危險 `rm`（如針對根目錄或家目錄）原本會繞過檢查，2.1.288 修正；mixed-news.com 稱 10-03 時 stable 標籤仍指 2.1.285（單一來源；2026-10-17 已追上，見下方查證）
 - **性質判斷**：產品層防護缺口，與「遞迴刪檔」列同屬誤刪風險但機制不同（防護被包裝繞過，而非指令模糊）；已官方修補，故讀者影響限於停在 stable 者。功能面細節見 [[entities/claude-code]]
 - **查證（2026-10-17）**：[官方 Changelog](https://code.claude.com/docs/en/changelog) 確認 2.1.288（2026-10-02）修正此缺口（anthropics/claude-code#96300）；[npm dist-tags](https://registry.npmjs.org/-/package/@anthropic-ai/claude-code/dist-tags) 顯示 stable 已指向 2.1.292（10-06 發布），即 stable 已含修正
-  - 🔎 **查無官方**（標 2026-10-17｜查 stable 追上日期、dist-tags 2.1.292｜複 2026-12-19）｜**stable 標籤追上 2.1.288 修正的確切日期**：官方 Changelog 與 npm dist-tags 僅顯示現況（stable 指向 2.1.292，10-06 發布），未載追上的日期；在野誤刪案例未見報導。
+  - 🔎 **查無官方**（標 2026-10-17｜查 stable 追上日期、dist-tags 2.1.292｜複 2027-01-16）｜**stable 標籤追上 2.1.288 修正的確切日期**：12-19 `npm view`：stable＝2.1.352、latest＝2.1.353，npm 不留 tag 移動時間，Changelog 未載追上日期；在野誤刪案例未見報導。
     - 2026-12-05 查 npm dist-tags：stable＝2.1.332、latest＝2.1.337，stable 已含修正；追上日期官方仍未載
     - 已掃日報至 2026-10-24 無後續；官方頁面未再查證
   - 2026-10-30 查 npm dist-tags：stable＝2.1.308、latest＝2.1.312，stable 已含修正
@@ -633,7 +633,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **揭露來源**：Hacker News〈Tell HN: Claude Code just accepted and signed a contract for me. Without asking〉（2026-09-22 08:49 UTC）
 - **核心主張**：發文者描述請 Claude Code 推進專案時，agent 自行從 Gmail 中找出未讀的合約 PDF、比對電腦上存的簽名圖檔、置入合約對應位置並準備送出簽署，所幸使用者即時攔下；具體觸發指令、是否經由 Gmail 整合或其他工具鏈均未見報導
 - **性質判斷**：屬產品層安全（誤操作）而非外部攻擊，單一匿名貼文、無官方確認，暫不列入母頁「現在還擋不住的攻擊」表；與既有「Gmail 整合可未經詢問直接寄信」列同屬「agent 未經確認即執行具後果動作」模式，惟本次是簽署具法律效力文件，風險層級更高
-- 🔎 **查無官方**（標 2026-09-22｜查 Tell HN、signed a contract｜複 2026-12-14）：2026-11-14 再檢索 Anthropic 官方站與公開網路，除該 HN 貼文外無重現紀錄、觸發指令細節或 Anthropic 回應
+- 🔎 **查無官方**（標 2026-09-22｜查 Tell HN、signed a contract｜複 2027-01-16）：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；2026-11-14 再檢索 Anthropic 官方站與公開網路，除該 HN 貼文外無重現紀錄、觸發指令細節或 Anthropic 回應
   - 官方 Gmail 連接器說明僅稱 Claude 在使用者明確要求時才存取資料；官方站查詢範圍：anthropic.com、support.claude.com、code.claude.com
 - **可信度評估**：單一匿名 Hacker News 貼文，無第三方查證或官方回應，惟討論串互動熱烈
 

@@ -3,7 +3,7 @@ page: "topics/code-quality-decline"
 kind: "topic"
 status: "ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）"
 domain: "🌐 社群"
-last_updated: "2026-12-13"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-13"
 status_main: "ongoing"
 days_since_news: 6
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）
 **領域：** 🌐 社群
 **開始日期：** 2026-03（推測）
-**最後更新：** 2026-12-13
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-13
 
 > **「做得出複雜系統嗎」疑慮再添一則不指名版本的抱怨**（2026-12-13）
@@ -48,14 +48,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 三條線現在到哪
 
-> 資料截至 2026-12-12（四個 issue 以 `gh api` 實查）。**本輪有一列狀態翻轉：#65687 已於 2026-12-06 關閉，但關的人是 `github-actions[bot]`、理由是 `not_planned`，15 則留言中沒有任何一則來自官方維護者（COLLABORATOR／MEMBER／OWNER）**——這是機器人逾時自動關閉，不是問題被解決，與 2026-11-28 查到的 #61889 同型。#41930 仍為已關閉（completed），#77136（最後更新 11-09）與 #83510（最後更新 11-20）仍開啟。「現在還在嗎」看的是官方說明與 GitHub issue 的開關狀態，不看討論熱度。
+> 資料截至 2026-12-19（四個 issue 以 `gh api` 實查）。**本輪有一列狀態翻轉：#65687 已於 2026-12-06 關閉，但關的人是 `github-actions[bot]`、理由是 `not_planned`，15 則留言中沒有任何一則來自官方維護者（COLLABORATOR／MEMBER／OWNER）**——這是機器人逾時自動關閉，不是問題被解決，與 2026-11-28 查到的 #61889 同型。#41930 仍為已關閉（completed），#77136（最後更新已由 11-09 推進至 **2026-12-12**，仍無官方維護者回覆）與 #83510（最後更新 11-20）仍開啟。「現在還在嗎」看的是官方說明與 GitHub issue 的開關狀態，不看討論熱度。
 %% 維運備忘：上限 4 列、現有三列固定不移除、入口與退場判準見 .claude/rules/wiki-ingest-community.md「code-quality-decline 的三張表」第 1 條 %%
 
 | 線（最後動態） | 官方說了什麼（日期） | 現在還在嗎 | 你能先做什麼 |
 |---|---|---|---|
 | **2026-03～04 效能退步**（2026-04-24） | 官方〈An update on recent Claude Code quality reports〉2026-04-23：三件各自獨立的工程變更，各有各的修法（見表下） | 已結案（[#41930](https://github.com/anthropics/claude-code/issues/41930) 於 2026-04-24 關閉） | 還停在 2026-04 之前的版本就先升版；三個修法各自的版本見表下 |
 | **token 消耗異常**（2026-12-07） | 自動 bug-report 功能的觸發條件見官方文件（見下方「Token 消耗異常訊號群」第十四則），官方未就「06 月起用量異常」這條整批發說明 | **issue 被機器人關掉了，問題沒有被處理**（[#65687](https://github.com/anthropics/claude-code/issues/65687) 於 2026-12-06 由 `github-actions[bot]` 以 `not_planned` 關閉，15 則留言全無官方維護者回覆；官方說法仍是沒有）| 先量一次自己的用量再判斷，見「怎麼自己量一次」；官方建議見表下；帳單面見 [[entities/pricing]]。**issue 關了不代表問題沒了**——要繼續追這條線只能靠自己的 session log |
-| **Opus 5 上線後的品質觀感**（2026-11-05） | Boris Cherny 2026-08-17 在 #77136 回覆：屬模型行為回饋、不是 Claude Code 的 bug，已轉給模型調校；建議先用 custom output styles 壓住語氣 | 還在（[#77136](https://github.com/anthropics/claude-code/issues/77136) 10-03 發文者關閉、11-02 重開稱 Opus 5.5 同樣退步，官方無修復說明，最後更新 2026-11-09；[#83510](https://github.com/anthropics/claude-code/issues/83510) 仍開啟，最後更新 11-20；140／13 則留言，11-08 快照） | 十五則裡十三則是單一使用者觀感（不含已證偽的 effort dial 那一則），不足以據此換模型；逐則見 [[entities/opus-5]]「這些數字是誰量的」 |
+| **Opus 5 上線後的品質觀感**（2026-11-05） | Boris Cherny 2026-08-17 在 #77136 回覆：屬模型行為回饋、不是 Claude Code 的 bug，已轉給模型調校；建議先用 custom output styles 壓住語氣 | 還在（[#77136](https://github.com/anthropics/claude-code/issues/77136) 10-03 發文者關閉、11-02 重開稱 Opus 5.5 同樣退步，官方無修復說明，最後更新 2026-12-12；[#83510](https://github.com/anthropics/claude-code/issues/83510) 仍開啟，最後更新 11-20；140／13 則留言，11-08 快照） | 十五則裡十三則是單一使用者觀感（不含已證偽的 effort dial 那一則），不足以據此換模型；逐則見 [[entities/opus-5]]「這些數字是誰量的」 |
 
 **這張表怎麼讀**
 

@@ -5,7 +5,7 @@
 **不收：** 快變事實（日期／熱度／近況→頁面標頭，盤點用 Grep）；異動紀錄（→ [[log]]）；每日新聞（→ `news/`）
 **讀法：** 整讀（本檔的存在意義就是便宜的一次讀）；查詢分流見 `wiki/CLAUDE.md`「搜尋策略」
 
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-19
 
 ---
 
@@ -37,6 +37,7 @@
 | 大型 codebase 的做法主線（並行／context／記憶／把關） | [[topics/community-large-codebase-workflow]] |
 | 多個 agent 怎麼分工、隔離，隔離之後誰先合併、誰驗收（官方三條路對照與缺口） | [[topics/community-multi-agent]] |
 | 跨 session 讓 Claude 記得專案脈絡（記憶、CLAUDE.md、context）：最常見的做法是什麼、收斂了沒 | [[topics/community-memory]]「目前結論」 |
+| 哪一層該放什麼：`CLAUDE.md`、`MEMORY.md`（auto memory）、規則檔——**官方**的分工與嚴格規則該放哪 | [[topics/coding-workflow-guide]] 第 1 段 |
 | 我想寫一個 skill：description 怎麼寫才會觸發、社群踩過哪些地雷 | [[topics/community-skills]]「慣例與地雷」 |
 
 ---
@@ -77,7 +78,7 @@
 | [[entities/daniela-amodei]] | person | 👤 人物 | active | Anthropic 共同創辦人兼總裁；與兄長 Dario 共同經營公司，2026-11-25 IPO 期間合計出售 5.61 億美元股票 |
 | [[entities/teresa-carlson]] | person | 👤 人物 | active（單一來源）| 前 Microsoft、AWS 高管；2026-07-07 加入 Anthropic 主導公部門（public sector）業務；職稱已查證，到任日期官方仍未公開（FedScoop）|
 | [[entities/kevin-buzzard]] | person | 👤 人物 | active | Imperial College London 數學教授、Xena Project 主持人，主持 EPSRC 資助的 FLT Lean 形式化計畫；2026-09-04 公開回應 Anthropic 搶先完成形式化（「Anthropic has beaten me to it」）|
-| [[entities/levent-alpoge]] | person | 👤 人物 | active（單一來源）| Anthropic 數學家；2026-12-16 一篇部落格文章公開呼籲數學界譴責其在 Lean 形式化證明專案上的行為、指控程式碼遭刻意混淆，已開放連署（❓ 待查證，複查 2026-12-31）|
+| [[entities/levent-alpoge]] | person | 👤 人物 | active（單一來源）| Anthropic 數學家；2026-12-16 一篇部落格文章公開呼籲數學界譴責其在 Lean 形式化證明專案上的行為、指控程式碼遭刻意混淆，已開放連署（❓ 待查證，詳見頁內標記）|
 | [[entities/opencode]] | product | 💼 商業 | active（快速成長）| Claude Code 主要開源替代品，157K 開發者分流，OpenCode-power-pack 移植官方 11 個 skills　↳ 子故事：[[entities/opencode-archive]] |
 | [[entities/claude-tag]] | feature | 🛠️ 工具/功能 | beta | Claude Tag：Slack-native AI 協作工具，可讀取頻道上下文、跨 session 記憶、主動完成任務；Anthropic 內部 65% 程式碼由其生成 |
 | [[entities/claude-skills]] | feature | 🛠️ 工具/功能 | active | Claude Skills：官方 Skills 產品線與生態單一入口——六大控制層之一，官方小企業/教師技能包、平台支援、第三方移植動態；怎麼寫、慣例與地雷歸 [[topics/community-skills]]　↳ 子故事：[[entities/claude-skills-archive]] |
@@ -148,7 +149,7 @@
 | [[topics/anthropic-agent-stack]] | 🛠️ 工具/功能 | ongoing | 官方 agent 積木總覽：九塊積木各自為什麼出、讓你多做出什麼、怎麼疊；選型表與六層架構收附錄　↳ 子故事：[[entities/managed-agents]]、[[entities/managed-agents-archive]] |
 | [[topics/anthropic-product-matrix]] | 🛠️ 工具/功能 | ongoing | 產品 × 功能對照表：Claude app、Claude Code、Tag、Platform、Duet 五欄 × 15 項功能，每格附官方來源；產品專屬功能與專用版另列 |
 | [[topics/coding-workflow-guide]] | 💻 開發實務 | ongoing | 🗓️ 週更（官方指南每日） 程式開發實戰手冊：用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案——照階段查，不照工具查 |
-| [[topics/enterprise-cost-management]] | 💼 商業 | monitoring | 企業規模採用 Claude 的成本結構挑戰：Uber/Microsoft 案例、缺失工具、因應策略；11-23 新增即時成本控管功能報導　↳ 子故事：[[topics/enterprise-cost-management-archive]] |
+| [[topics/enterprise-cost-management]] | 💼 商業 | ongoing | 企業規模採用 Claude 的成本結構挑戰：Uber/Microsoft 案例、缺失工具、因應策略；11-23 新增即時成本控管功能報導　↳ 子故事：[[topics/enterprise-cost-management-archive]] |
 | [[topics/enterprise-tool-tracker]] | 💼 商業 | ongoing | 大型企業現在用哪套 AI 編碼工具、換過什麼；Alibaba 已禁用 Claude Code　↳ 子故事：[[topics/enterprise-tool-tracker-archive]] |
 | [[topics/anthropic-business]] | 💼 商業 | ongoing | Anthropic 的錢現在怎樣：指標表與 IPO 一句；往下鑽合作與算力（含跟 Google／Amazon／Microsoft 的關係）、風險與商業模式、上市與財報（含掛牌後股價離發行價多遠）　↳ 子故事：[[topics/anthropic-business-archive]]、[[topics/anthropic-business-risks]]、[[topics/anthropic-ipo]]、[[topics/anthropic-partnerships-compute]] |
 | [[topics/market-signals]] | 💼 商業 | ongoing | 投資訊號判讀（每日，判讀分四條子線）：先列買得到的標的，再照分析師六問逐則判，兩週後結算（教學型事件研究，非投資建議；事實在商業各頁）　↳ 子故事：[[topics/market-signals-compute]]、[[topics/market-signals-customers]]、[[topics/market-signals-ipo]]、[[topics/market-signals-legal]] |

@@ -127,7 +127,7 @@
 | **Claude Cowork 與 Chat 合併＋Claude Docs／Slides 上線**（Design 整合進對話，可輸出 PPT／PDF）（2026-09-17 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code v2.1.274**（記憶體用量警示；`CLAUDE_CODE_MCP_STARTUP_WAIT_MS` 旗標） | 2026-09-17 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Salesforce in Claude**（beta，整合銷售機會、客戶帳號與 pipeline 資料進 Claude 對話） | 2026-09-15 | 🔥 | ⏳ 觀望 | Beta（12-15 轉正式發布，見上） |
-| **Claude Code 桌面版 `/resume`＋面板獨立視窗**（`/resume` 接續 CLI session；diff／終端機可拉出獨立視窗；macOS 背景 computer use 不再隱藏其他視窗）（2026-09-15 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-15 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude Code 桌面版 `/resume`＋面板獨立視窗**（09-15 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-15 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code 桌面版雲端 session**（多 repo 掛載；10-12 再補組織層 SSH 設定；11-23 官方桌面版文件再補：本機安裝的 plugin 不會帶進 cloud session，細節見上方） | 2026-09-14 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude plugin eval`**（外掛評測 CLI，v2.1.269，6 種 grader＋no-plugin baseline，含 CI gate；2026-09-11 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-11 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Smart Reports**（Beta，團隊用量分析報表：使用狀況、完成工作與成本；2026-09-10 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-10 | 🔥 | ⏳ 觀望 | Beta |

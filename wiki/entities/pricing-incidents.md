@@ -4,7 +4,7 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-17"
 status_main: "active"
 days_since_news: 2
@@ -17,7 +17,7 @@ attribution_count: 16
 attribution_last: "2026-12-17"
 top_source: "github-issues"
 pending_count: 3
-pending_overdue: 2
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 1
 staleness_exempt: null
@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-17
 
 > **最新動態**（2026-12-17）
@@ -203,7 +203,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有事件的關係（推論，待證實同源）**：症狀與本頁已記錄的多起「用量無明顯使用即耗盡」事故（08-14 Issue #38335 session 額度異常、08-04 Reddit 回報 Max 20x 半小時 0%→100%）同屬「配額計算是否準確」一類，惟本則互動規模遠超其餘各案，且問題描述為「幾乎立即觸頂」而非既有案例的「一段時間內耗盡」，是否同根因未見官方交叉確認，不可合併
 - **後續（2026-09-12）**：#38335 攀升至 850 留言、545 👍，重返事故總表，見上方 09-12 條目。
 - **同日 Reddit 疑似相關回報（單一貼文，score 0，非週熱門，未經證實）**：r/ClaudeCode 貼文稱收到「即將達上限」警告，但實際用量遠未接近門檻，與本則同屬「配額顯示是否準確」討論，惟訊號較弱（score 0、非週熱門標記），僅並列記錄不獨立成案（Reddit）
-- 🔎 **查無官方**（標 2026-09-07｜查 GitHub #16157、usage limits｜複 2026-12-19）：官方 09-17 只新增 usage／length limits 的一般性區別，未給觸頂成因或修復時程（2026-09-26 查 `support.claude.com`）。
+- 🔎 **查無官方**（標 2026-09-07｜查 GitHub #16157、usage limits｜複 2027-01-16）：官方 09-17 只新增 usage／length limits 的一般性區別，未給觸頂成因或修復時程（2026-09-26 查 `support.claude.com`）。
+  - 2026-12-19 讀 [GitHub #16157](https://github.com/anthropics/claude-code/issues/16157)：仍 open；Anthropic 人員置頂留言（2026-01-26）稱未改速率限制、查過計算 bug、已減少部分邊緣案例 token 用量，之後無成因結論或修復，最新留言 12-09。
   - 2026-10-31 複查 [#16157](https://github.com/anthropics/claude-code/issues/16157)：仍 Open（標籤 bug、area:cost）；
     - 官方唯一實質回覆是 2026-01-26 置頂留言（稱限額未變、歸因 Opus 4.5 耗 token 更多，並調整 edge case 的 token 用量），之後僅有使用者留言，無新成因或修復時程。
   - 2026-12-05 複查（`gh api` REST）：仍 Open，1,505 則留言、最後更新 12-03；標籤現含 area:api、oncall，指派 3 人；Anthropic 留言僅見 01-05～01-08 調查中說明，無成因或修復時程（[#16157](https://github.com/anthropics/claude-code/issues/16157)）。
@@ -213,7 +214,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **GitHub Issue #5088（184 留言，2026-09-04 查證）**：Max 5x 續訂扣款完成後帳號隨即遭停用，無法使用已付費的方案；184 則為本頁計費爭議類目前最高（前次高點 77／67 則）。
 - 出處：[GitHub #5088](https://github.com/anthropics/claude-code/issues/5088)
 - **與既有事故的關係**：與 08-12 Issue #55982（升級流程 PaymentIntent 遭提前作廢）同屬「付款/帳務基礎設施層故障」而非「用量計費異常」，惟本則更嚴重——付款已扣款成功、帳號卻遭停用，使用者付了錢反而喪失服務存取權，是本頁目前記錄最直接侵害付費用戶權益的計費事故型態（推論）；機制面／官方是否回應修復詳見 [[entities/claude-code]] 已知問題，此處僅記計費/帳務面
-- 🔎 **查無官方**（標 2026-09-04｜查 Max 5x、帳號停用｜複 2026-12-14｜訊 2026-12-12）：[GitHub #5088](https://github.com/anthropics/claude-code/issues/5088) 現況（2026-11-14）——仍為 open，無 Anthropic 人員留言、無成因說明
+- 🔎 **查無官方**（標 2026-09-04｜查 Max 5x、帳號停用｜複 2027-01-16｜訊 2026-12-12）：[GitHub #5088](https://github.com/anthropics/claude-code/issues/5088) 現況（2026-12-19 讀原頁）——仍為 open，留言最新 12-14（12-12 日報稱累計 192 則、70 個反應），無 Anthropic 人員留言、無成因說明
   - 支援信件與退款申請均未見回覆；日報 11-02 再報累積 190 則留言、69 個 👍，仍為續訂付款後帳號停用個案
   - 2026-11-14 查官方說明中心 [付費方案帳務 FAQ](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) 與 [Safeguards 警告與申訴](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)：前者只載扣款失敗降級、後者只載違規停權申訴流程，均未提「付款後帳號停用」；日報掃至 11-13 亦無後續
   - 2026-10-10 另查官方 [說明中心](https://support.claude.com/)，**未見任何關於 Max 5x 訂戶帳號停用成因或申訴流程的條目**；issue 本身本輪無法複驗（本 session 未取得 `anthropics/claude-code` 讀取授權，依規不擴權）。

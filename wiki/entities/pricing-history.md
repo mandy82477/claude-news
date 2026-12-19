@@ -17,8 +17,8 @@ attribution_count: 16
 attribution_last: "2026-12-18"
 top_source: "official-docs"
 pending_count: 1
-pending_overdue: 1
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -204,7 +204,8 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 - 同批查證：一次性 credit 每帳戶 $100（Team 每 standard seat $100、每組織上限 $2,500），領取窗 08-02 關閉、09-17 到期；usage credits 預設關閉，auto-reload 每日兌換上限 $2,000。
 - 08-11 usage credits 僅能在網頁版開通（行動 App 不行）；claude.com/pricing 列 Free／Pro／Max 分層。
 - 08-21 查證更正：$35M 是 Defender Advantage Fund（資助修補開源漏洞組織），非企業導入 Mythos 5 的額度；Enterprise 跑 Mythos 5 掃描按標準 token 計費。
-- 08-20／21 Reuters、Bloomberg（匿名消息）與 Techzine（單一來源）傳企業資料保留與自有雲端存放調整，09-01 官方 Enterprise Frontier Safeguards 公告確認：資料留客戶自有雲端、免費；❓ **待查證**（標 2026-08-21｜查 Frontier Safeguards、資料保留）｜**保留天數**：公告未載；已掃日報至 2026-12-18 無後續，官方頁面未查證。
+- 08-20／21 Reuters、Bloomberg（匿名消息）與 Techzine（單一來源）傳企業資料保留與自有雲端存放調整，09-01 官方 EFS 公告確認：資料留客戶自有雲端、免費；🔎 **查無官方**（標 2026-08-21｜查 Frontier Safeguards、資料保留｜複 2027-01-16）｜**EFS 監控資料保留天數**：官方未載。
+  - 2026-12-19 查[官方公告](https://www.anthropic.com/news/enterprise-frontier-safeguards)（09-01）：只載「Fable 5 起導入 30 天資料保留」的一般政策，未說 EFS 客戶端監控資料是否同為 30 天。
 - 08-17 印度盧比 Issue #17432 留言 210→212；07-13 官方只確認 Pro，Claude Code 涵蓋範圍仍未見確認。
 - 08-01 XDA 稱多數人未留意 Fable 5 免費促銷改變了計費方式，僅標題、無新數字，是否同一事件待證實（推論）。
 - 原始條目見 [[entities/pricing-archive#2026-08]]

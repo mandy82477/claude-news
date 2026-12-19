@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 14
+inbound_links: 15
 attribution_count: 16
 attribution_last: "2026-12-18"
 top_source: "github"
@@ -182,7 +182,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### useagenthq/useagent：開源自架雲端 agent 工作空間，主打 Devin 替代方案，隔離執行 Claude Code／Codex／OpenCode（2026-12-09）
 
-- **主線：** —
+- **主線：** 並行規模
 - **核心模式：** 開源、可自架的雲端 agent 工作空間，標舉為「開源 Devin 替代方案」，在隔離雲端工作空間中執行 Claude Code、Codex 或 OpenCode；GitHub Search 500 星。
 - **與既有模式的關係：** 屬本頁已記錄多波的「meta-harness／自架跨代理平台」趨勢（Abilityai/trinity，[[topics/community-multi-agent#2026-09]]等）的後續案例，差異在於明確以「Devin 替代方案」定位行銷、並強調隔離工作空間；自架平台適用任何規模專案，非大型 codebase 特有痛點，主線填 —。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；隔離機制（容器／VM）具體實作未見詳述（細節未載）。
@@ -218,7 +218,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### From one Claude Code session to a team of agents：作者從單一 session 摸索到操作多 agent 團隊的 SeaCat Hello World 直播逐字稿（2026-12-01）
 
-- **主線：** —
+- **主線：** 並行規模
 - **核心模式：** 作者整理自己從早期 Claude Code 使用（一開始連基本功能都搭不起來）一路演進到同時操作一個多 agent 團隊的實際歷程，附帶「SeaCat Hello World」直播（從直播到遊戲試玩）的逐字稿，是第一手漸進式轉型敘事而非單一工具發布。
 - **與既有模式的關係：** 補上「Multi-agent 架構」既有代表技巧（ccteams、OtoDock、omnigent 等，[[topics/community-multi-agent#2026-11]]）之外的個人轉型敘事角度——既有做法多是具體工具或框架，本則記錄「單人到多 agent 團隊」這段過程本身怎麼走；非大型 codebase 特有痛點，主線填 —。
 - **可信度註記：** Hacker News 59 分，單一來源第一手敘事；具體用了哪些工具、團隊規模與分工方式未見詳述（細節未載）。

@@ -13,7 +13,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 7
-inbound_links: 3
+inbound_links: 4
 attribution_count: 1
 attribution_last: "2026-12-12"
 top_source: "official-docs"
@@ -22,7 +22,7 @@ pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "孤島"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Ship

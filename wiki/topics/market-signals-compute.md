@@ -3,7 +3,7 @@ page: "topics/market-signals-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-16"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-16"
 status_main: "ongoing"
 days_since_news: 3
@@ -15,8 +15,8 @@ inbound_links: 5
 attribution_count: 8
 attribution_last: "2026-12-15"
 top_source: "google-news"
-pending_count: 19
-pending_overdue: 8
+pending_count: 18
+pending_overdue: 4
 pending_next_review: "2026-12-22"
 pending_signalled: 3
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-16
-**最後更新：** 2026-12-16
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-16
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：晶片商循環融資、Nscale 等 9 條線 14 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -39,7 +39,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
 > **最新判讀**（2026-12-16）
-> - **Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚**：僅標題層級，交易對象與完工時程未附。
+> - **Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚**：僅標題層級；媒體稱對象為 Macquarie Technology 雪梨 IC3 SuperWest 55MW、15 年租約，與 Western Downs 非同案（12-19 查證）。
 >
 > 前一輪（2026-12-15）：
 > - **Bloomberg：Anthropic 為資料中心相關債務提供罕見利息成本補貼**：僅標題層級，補貼規模與涵蓋範圍未附。
@@ -53,6 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **多數只有標題**：15 則裡多數硬度是單一標題或跨媒體轉述，方向多判兩面或未定；評等面（KBRA 非投資級最高一檔、Blackstone 預期上市後 BB 級）在 [[topics/market-signals-ipo]]。
   - **兩則「標題讀錯方向」的更正**：10-29 銀行延後出售德州資料中心債券（原標題讀為撤回，11-14 查證更正）；Lambda 的 11-10 修訂 S-1 措辭是「可終止、公司無意終止」而非已取消（2026-11-28 查證）。
 - **下一個會讓答案變清楚的事**：630 億融資定價發行、Nvidia 信用支持的條件、TeraWulf 擔保金額揭露。
+  - 澳洲：12-16 的 19 億美元交易經 12-19 查證為雪梨 IC3 SuperWest（媒體稱），非 Western Downs 同案。
 - 一眼、結算與里程碑的記號怎麼讀見 [[topics/market-signals#近期判讀]]；你買得到的標的見 [[topics/market-signals#買得到的標的]]。
 
 ---
@@ -62,6 +63,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### 💰 Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚（2026-12-16）
 
 **一眼**：📈 正面（數字型，動到澳洲資料中心承諾的具體美元金額，此前僅有澳幣園區總額）｜誰有感：Anthropic（NASDAQ: ANT）｜硬度：單一標題（Decrypt）｜線：澳洲算力布局 ▸ 第 2 則
+
+> **前提已更正（2026-12-19）**：下列「是否與 Western Downs 同案」已有答案——非同案，為 Macquarie Technology 的雪梨 IC3 SuperWest 55MW、15 年租約（媒體稱，12-19 查證）。本則判讀原文不改。
 
 **為什麼這樣判**：新資訊是 Decrypt 報導 Anthropic 敲定一筆 19 億美元的澳洲資料中心交易，消息帶動股價上揚；此前本線僅 09-16 一則確認「簽署」首份澳洲資料中心協議，當時合作夥伴、規模與金額均未見報導（後續查證見本頁「追蹤中的里程碑」，媒體稱昆士蘭 Western Downs 園區總額約 320 億澳幣、規劃峰值 2.16GW，為開發端口徑非 Anthropic 承諾金額），本則首次出現 Anthropic 自身承諾的具體美元金額，也是本線第一次有可驗證的市場反應。判正面是因為具體金額揭露＋股價正向反應同時成立；但報導僅標題層級，交易對象、是否與既有昆士蘭園區為同一筆、完工時程均未附，19 億美元與既有約 320 億澳幣園區總額口徑不同、不可互換引用。事實見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]。
 
@@ -451,7 +454,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 追蹤中的里程碑
 
-- ❓ **待查證**（標 2026-12-16｜查 Australian Data Center、$1.9 Billion｜複 2026-12-30）｜**19 億美元澳洲資料中心交易的對象身分與完工時程是否經官方或更多媒體披露；是否與既有昆士蘭園區為同一筆**：Decrypt 報導僅標題層級，交易對象、完工時程與是否為同一協議均未見報導。
+- 已查證（2026-12-19，媒體稱：Decrypt 12-16；Macquarie Technology 12-15 向 ASX 申報，12-19 查證）｜**19 億美元澳洲資料中心交易的對象與是否同案**：對象為 Macquarie Technology，標的為雪梨 IC3 SuperWest 55MW、15 年租約，與 09-16 昆士蘭 Western Downs 非同案。
+  - 來源層級為媒體稱，Anthropic 官方站未載；完工時程與 Anthropic 自身承諾金額仍未載。
 - ❓ **待查證**（標 2026-12-15｜查 interest-cost subsidy、Data Center Debt｜複 2026-12-29）｜**利息成本補貼的規模與涵蓋範圍是否經官方或更多媒體補充；是否專指 Nscale 的 managed ramp-down**：Bloomberg 僅標題層級，補貼規模、涵蓋哪些債務均未見報導。
 - ❓ **待查證**（標 2026-12-10｜查 managed ramp-down、融資卡關｜複 2026-12-24）｜**Nscale 因融資問題縮減 Anthropic 資料中心案的規模、時程與是否正式撤回合約是否經官方證實**：Yahoo Finance、Bloomberg、WSJ 三家報導均僅標題層級，具體縮減規模、時程與合約狀態均未見官方說法。
 - 🔎 **查無官方**（標 2026-11-25｜查 Messages API、Rust｜複 2026-12-26）｜**Messages API 改寫為 Rust 降低 CPU 消耗 70% 是否反映進下一份財報的毛利率數字**
@@ -465,7 +469,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-11-08｜查 gas-fired、天然氣發電｜複 2026-12-22）｜**燃氣發電採購合約的發電業者身分、合約期限與是否計入下一版 S-1/A 承諾總額是否經官方披露**：官方 S-1 僅概述部分資料中心採專屬天然氣發電，未載本案；anthropic.com/news 無相關貼文（2026-11-22 查）。
   - 媒體稱（FT，[Fortune 11-10](https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/) 轉述，2026-11-22 查證）：賣方是德州設備商 OnePWR Solutions，不是發電業者；Anthropic 接手其向 Caterpillar 訂的燃氣發電機組，約 34 億美元、1.7GW，含工程與施工，預計兩年內到位。
   - 合約期限未載；是否計入 S-1 的總承諾額 Fortune 亦未說明。
-- ❓ **待查證**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2026-12-19｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件是否經官方（Google 或 TeraWulf）證實披露**
+- ❓ **待查證**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2027-01-02｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件是否經官方（Google 或 TeraWulf）證實披露**
+  - 2026-12-19 依 11-05 日報（CoinDesk）核：條目確指此擔保，補述違約時 Google 可能取得 TeraWulf 專案股權，但金額上限與生效條件仍未載；TeraWulf、Google 一手揭露本輪未取得（sec.gov 連不上），標記保留。
   - 2026-11-21 WebSearch 補：媒體稱（DCD、Blockspace、Crowdfund Insider 引 TeraWulf 11-04 8-K）Google 為 TeraWulf 肯塔基園區 CB-1／CB-2／CB-3 三份 Anthropic 租約提供信用支持，三份租約 20 年期合約租金合計約 $190 億。
   - 媒體稱：各擔保於對應租約最後一個資料機房啟用日生效（預計 2027 年底至 2028 Q2 分期交付）；Anthropic 付款違約或無力償債時，Google 可代付到期租金並承接租約，或在特定情形支付終止費。
   - 擔保金額上限與終止費金額均未見報導；8-K 原文已於 2026-12-12 讀取，亦未載這兩項數字，不據此結案。
@@ -484,7 +489,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-10-29｜查 Texas、bond｜複 2026-12-14）｜**銀行撤回德州資料中心債券發行案的原因與發行人身分是否經具名報導披露**：官方新聞室至 11-10 無貼文，Anthropic 與開發商 Nexus 均拒評。
   - 具名報導已有細節（媒體稱：Bloomberg 10-28、CNBC）：摩根士丹利領頭的銀行團**延後**出售一筆約 $150 億、Anthropic 承租的德州 Hubbard 資料中心貸款的部分債券，歸因德州州長 Abbott 09-21 指令暫停資料中心相關許可。
   - 報導為延後、非取消，本頁舊稱「撤回」應讀作延後；Nexus Data Centers 為開發商，Google 為租約與電力義務提供擔保並取得約 20% 專案股權；各報發行規模不一，不採二手轉述數字。
-- 🔎 **查無官方**（標 2026-10-30｜查 Nvidia、信用支持｜複 2026-12-14）｜**Nvidia 信用支持 Nscale-Anthropic 協議的對象、金額與條件是否經官方證實**：官方新聞室至 11-10 無貼文，Nvidia、Nscale 官網本輪環境無法連。
+- 🔎 **查無官方**（標 2026-10-30｜查 Nvidia、信用支持｜複 2027-01-02）｜**Nvidia 信用支持 Nscale-Anthropic 協議的對象、金額與條件是否經官方證實**：官方新聞室至 11-10 無貼文，Nvidia、Nscale 官網本輪環境無法連。
+  - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無 Nvidia 信用支持相關稿；Nvidia、Nscale 官網本輪環境連不上。
   - 媒體稱（《The Information》10-29，Reuters、Bloomberg 跟進）：Nvidia 洽談為 Nscale 西維吉尼亞 460MW 園區（Anthropic 擬使用）的債務提供數十億美元信用保證，尚未簽署；金額與條款未載。
 - 🔎 **查無官方**（標 2026-10-29｜查 Zero-Rust、CPU 消耗｜複 2026-12-14）｜**Anthropic「Zero-Rust」團隊重建核心 API 降低 CPU 消耗 40% 的效果是否反映進財報毛利率數字**
   - 2026-11-21 查官方 [anthropic.com/news](https://www.anthropic.com/news) 至 11-20 貼文，無 Zero-Rust 或此項降本的公告，亦未見公司把它與毛利率掛鉤。
@@ -522,11 +528,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Bloomberg／WSJ／IBD 同日報導合約簽署與認股權證條款，認股權證是否已行使仍未見報導。
   - 2026-12-05 查（搜尋摘要所見 Akamai 官方稿，原頁本環境連不上）：[09-24 新聞稿](https://www.akamai.com/newsroom/press-release/2026/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand)載 7 年期、116 億美元承諾（可擴至約 200 億美元），稱預期不影響 2026 營收指引、2026 資本支出增約 17 億美元。
   - [Q3 財報稿](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results)載全年營收指引 44.40～44.65 億美元、Q4 11.45～11.70 億美元、2027 年營收成長 17%～22%（匯率調整後）、2028 年逾 70 億美元；摘要所見段落未點名 Anthropic，認列時程與 10-Q 附註仍未取得（sec.gov 無法連）。財報日摘要稱 11-05，與上方媒體記的 11-06 差一日，待核。
-- 🔎 **查無官方**（標 2026-09-21｜查 Nscale、Microsoft、資料中心｜複 2026-12-14）｜**Anthropic 與 Microsoft 在 Nscale 1,030 億美元合約中的個別拆分金額是否披露**：11-14 重查官方 [新聞室](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
+- 🔎 **查無官方**（標 2026-09-21｜查 Nscale、Microsoft、資料中心｜複 2027-01-02）｜**Anthropic 與 Microsoft 在 Nscale 1,030 億美元合約中的個別拆分金額是否披露**：11-14 重查官方 [新聞室](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
+  - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無 Nscale 合約拆分稿，Anthropic 與 Microsoft 個別金額仍未披露。
   - 2026-11-14：Nscale、Microsoft 官方揭露本輪環境無法連；媒體稱（Nscale IPO 文件，經 FT 等）Anthropic 對首棟建物的合約約 $446 億，與 Microsoft 的拆分仍未載。
   - 拆分金額與 450 億美元承諾是否變動均無官方數字。
   - Bloomberg 首度揭露合約總值與客戶排名，具體拆分與承諾變動均未見報導。
-- 🔎 **查無官方**（標 2026-09-16｜查 澳洲資料中心、Macquarie｜複 2026-12-19）｜**澳洲資料中心協議：Anthropic 官方站未載，媒體與州政府已有細節**：
+- 🔎 **查無官方**（標 2026-09-16｜查 澳洲資料中心、Macquarie｜複 2027-01-02）｜**澳洲資料中心協議：Anthropic 官方站未載，媒體與州政府已有細節**：
+  - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無澳洲資料中心稿，官方站仍未載。
   - 查證 2026-10-31，anthropic.com 僅有 2026-03-10 [雪梨辦公室公告](https://www.anthropic.com/news/sydney-fourth-office-asia-pacific)稱「探索」擴充澳洲算力；
     - 媒體（iTnews、The Star 轉載 Reuters）稱 Anthropic 簽下昆士蘭 Western Downs 園區（Zerra DC，Dexus 與 Macquarie Capital 為開發夥伴，約 320 億澳幣）首期租約，用於推論、預計 2027 上線，部分報導稱待 FIRB 核准；Macquarie 是開發夥伴而非運算對手方。
   - 媒體稱（Real Estate Source、Converge Digest、ABC 等）：首期租約在昆士蘭 Western Downs Digital Park，由 Zerra DC 開發、Macquarie Capital 與 Dexus 旗下 Australian Data Centres 參與，規劃峰值 2.16GW，須經外國投資審查委員會等核准；

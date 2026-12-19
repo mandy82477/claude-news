@@ -3,7 +3,7 @@ page: "topics/ai-talent-flow"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-10"
 status_main: "ongoing"
 days_since_news: 9
@@ -15,9 +15,9 @@ inbound_links: 23
 attribution_count: 34
 attribution_last: "2026-12-10"
 top_source: "topic-watch"
-pending_count: 2
-pending_overdue: 2
-pending_next_review: null
+pending_count: 1
+pending_overdue: 0
+pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-06-21
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-10
 
 > **最新動態**（2026-12-10）
@@ -104,7 +104,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Google DeepMind 策略長 Jasjeet Sekhon 離職並加入 Anthropic**：The Information 報導，新職位名稱與到職時間未見報導，僅標題可用；延續「Google DeepMind 淨流出、Anthropic 主要承接」既有格局。見 [[entities/jasjeet-sekhon]]。
 
 #### 2026-11-14（查證）
-- **Claude Code 創作者 Boris Cherny 傳辭職，查證未獲證實**：10-26 單一來源（Google News 轉載 eu.36kr.com）標題稱其正式辭職；2026-11-14 查證 Anthropic 官方與本人公開發文均未見離職說法，仍視為現任。見 [[entities/boris-cherny]]。
+- **Claude Code 創作者 Boris Cherny 傳辭職，查證未獲證實**：10-26 單一來源標題稱其辭職；12-19 官方 claude.com 文章仍稱其領導 Claude Code 團隊，視為現任。見 [[entities/boris-cherny]]。
 
 #### 2026-11-05
 - **Cat Wu 卸任 Claude Code 產品負責人後轉往 OpenAI**：11-04 Business Insider 等至少三家報導卸任，11-05 The Decoder 與 Business Insider 報導下一站是 OpenAI；在 OpenAI 的職位與 Claude Code 接任者都未見報導。細節見 [[entities/cat-wu]]。
@@ -170,12 +170,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 「查無官方」標記的意思：本站查了官方來源（公司新聞頁、當事人發文）仍找不到佐證，括號內依序是標記日、查證關鍵字與下次複查日；該說法暫不當作已確認事實。
 
-- [[entities/amir-salek]] — Google 自研晶片計畫創辦人；🔎 **查無官方**（標 2026-08-21｜查 [[entities/amir-salek]]｜複 2026-12-14）：2026-11-14 再查 anthropic.com 新聞頁與站內搜尋，仍無官方公告；09-12 日報未見提及，原「訊」為誤命中已撤銷。
+- [[entities/amir-salek]] — Google 自研晶片計畫創辦人；🔎 **查無官方**（標 2026-08-21｜查 [[entities/amir-salek]]｜複 2027-01-16）：2026-12-19 再查，anthropic.com 仍無官方公告；09-12 日報未見提及，原「訊」為誤命中已撤銷。
+  - 媒體稱（Bloomberg 首報，多家轉載）他加入運算團隊、向算力主管 James Bradbury 報告。
   - Bloomberg 08-21 獨家（[fourweekmba.com](https://fourweekmba.com/ai-anthropic-amir-salek-tpu-chip-compute-strategy/) 轉述）：加入 compute 團隊、向 Bradbury 匯報；到任日期仍未見揭露。
 - [[entities/jasjeet-sekhon]] — 前 Google DeepMind 策略長，11-16 離職轉投 Anthropic，新職位未載（The Information，僅標題可用）
 - [[entities/john-jumper]] — 諾貝爾獎得主，DeepMind → Anthropic（6/21 Reuters 確認）
 - [[entities/andrej-karpathy]] — 已查證（2026-08-13）：OpenAI 共同創辦人 Andrej Karpathy 已於 **2026-05-19** 正式加入 Anthropic，本人於 X 公開宣布，主導以 Claude 加速 pre-training 研究的新團隊，多家媒體同步確認（[TechCrunch](https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/)；[CNBC](https://www.cnbc.com/2026/05/19/anthropic-hires-openai-cofounder-andrej-karpathy-former-tesla-ai-lead.html)；[Axios](https://www.axios.com/2026/05/19/anthropic-openai-karpathy-andrej-claude)）
-- [[entities/teresa-carlson]] — 前 Microsoft/AWS 高管，2026-07-07 加入 Anthropic 主導公部門業務；🔎 **查無官方**（標 2026-08-10｜查 [[entities/teresa-carlson]]｜複 2026-12-14）｜**是否屬與研究員流動潮同期的整體人才佈局**
+- [[entities/teresa-carlson]] — 前 Microsoft/AWS 高管，2026-07-07 加入 Anthropic 主導公部門業務；Nextgov、FedScoop 等多家媒體（2026-07）報導為首位全球公部門主管（2026-12-19 查證）
+  - 「是否屬與研究員流動潮同期的整體人才佈局」是解讀、無官方說法可查，視為推論
   - 2026-11-14 再查 anthropic.com 新聞頁與站內搜尋，仍未見任命公告；FedScoop、Nextgov（07 月）報導其出任首位全球公部門負責人。
   - 未見任何來源把此聘任與研究員流動潮定性為同一策略動作，維持推論層級
 - [[topics/competitor-landscape]] — Google / OpenAI 競品格局

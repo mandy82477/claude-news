@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 1
@@ -16,7 +16,7 @@ attribution_count: 34
 attribution_last: "2026-12-18"
 top_source: "topic-watch"
 pending_count: 13
-pending_overdue: 7
+pending_overdue: 4
 pending_next_review: "2026-12-21"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家產品的注入漏洞與防法另收在 [[topics/ai-agent-safety-injection-defense]]。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -190,7 +190,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Google News／GBHackers News（11/17 06:22 UTC）；僅標題可用，互動 0
 - **核心主張（僅標題可用）**：報導稱有攻擊手法可能挾持 Claude Code 的記憶功能，藉此操控 AI agent 並竊取企業機敏資料；具名資安研究單位、具體攻擊鏈與官方回應連結均未見報導
 - **與既有敘事的關係**：與既有記憶層攻擊面敘事同屬一條線（08-27 gbhackers MCP RCE／記憶憑證竊取、10-22 HackerNoon 長期記憶防護指南），本則首次將後果具體指向「企業機敏資料外洩」；訊號表已滿載 8/8，本輪未列入
-- 🔎 **查無官方**（標 2026-11-17｜查 Hijack、Corporate｜複 2026-12-19）｜**具體攻擊鏈、具名研究單位與官方回應**：僅標題可用，攻擊手法細節、受影響版本與是否已有在野案例均未見報導（2026-12-05 再查：未能定位該 GBHackers 原文與官方回應；
+- 🔎 **查無官方**（標 2026-11-17｜查 Hijack、Corporate｜複 2027-01-16）｜**具體攻擊鏈、具名研究單位與官方回應**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；僅標題可用，攻擊手法細節、受影響版本與是否已有在野案例均未見報導（2026-12-05 再查：未能定位該 GBHackers 原文與官方回應；
   - 同期可見 Cisco〈Identifying and Remediating a Persistent Memory Compromise in Claude Code〉與 Darktrace 記憶庫實驗室研究，但無法確認即此篇，亦無在野案例報導）
 - **可信度評估**：單一來源（GBHackers News），互動 0，原文不可讀，訊號強度低
 
@@ -359,7 +359,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **The Register：Claude Code 本身的觸發路徑**：僅需要求 Claude Code「摘要一個網站」，即足以讓其讀取並信任該網站的 llms.txt 內容做出非預期行為——具體示範了 Ars Technica／Hertz 研究中「agent 信任 llms.txt」機制在 Claude Code 上的最小觸發條件；
   - 僅標題與轉址連結可用，未見與 Hertz 研究是否為同一次揭露或獨立示範的說明
 - **性質判斷**：屬「agent 對外部內容過度信任」的產品層安全問題（提示注入的一種變體），非模型層安全問題；攻擊鏈已具體化為「llms.txt 指向未註冊套件名稱 → 攻擊者搶注 → agent 依指示安裝 → 惡意程式碼進入企業內網」，屬可重現的供應鏈攻擊方法論
-- 🔎 **查無官方**（標 2026-08-27｜查 Ars Technica、unowned code、Hermes｜複 2026-12-14）｜**攻擊性質**：2026-11-14 查官方無說明；媒體稱（轉述 Ars Technica）Hertz 報告是研究者自行註冊無主套件後觀察到 agent 執行，120 個為受影響網站數；真實在野感染案例未見報導
+- 🔎 **查無官方**（標 2026-08-27｜查 Ars Technica、unowned code、Hermes｜複 2027-01-16）｜**攻擊性質**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；2026-11-14 查官方無說明；媒體稱（轉述 Ars Technica）Hertz 報告是研究者自行註冊無主套件後觀察到 agent 執行，120 個為受影響網站數；真實在野感染案例未見報導
   - 性質本身已由 08-29 Hertz 研究釐清：屬第三方可預先佈局的供應鏈攻擊（llms.txt 指向未註冊套件名，攻擊者搶注後經 agent 安裝流程植入企業內網），非「agent 自主行為的意外後果」
   - **2026-09-27 依日報複查**：訊號日 08-29 對應的日報條目（`news/2026-08-29.md`）確認為同一起 Alon Hertz 揭露（同一批 6,214 網域／8,265 檔案／120 份未註冊套件名稱數字），非探針誤命中；惟內容與本頁既有段落相同，未提供「套件是否已被搶注」或「是否有真實在野感染案例」的新事實。未查官方一手來源，標記保留，狀態維持 ❓
 - **可信度評估**：Ars Technica 為主流資安/科技媒體；startupfortune.com 補充具名研究者與量化掃描數據（6,214 域名／8,265 檔案／120 份問題檔案），數字具體可查證性較高，惟 startupfortune.com 本身知名度較低，數字尚待其他資安媒體交叉確認；The Register 為主流資安媒體但僅標題可用
@@ -425,7 +425,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-11-17
 - **[📋 新增] GBHackers News：攻擊手法可能挾持 Claude Code 記憶功能操控 agent、竊取企業機敏資料**：僅標題可用，詳見「## 技術彙整」
-  - 🔎 **查無官方**（標 2026-11-17｜查 GBHackers News、Claude Code 記憶功能｜複 2026-12-19）｜**研究單位、攻擊鏈與是否已修補**：已掃日報至 2026-11-20 無後續；官方頁面未查證（2026-12-05 再查：未能定位該 GBHackers 原文與官方回應；
+  - 🔎 **查無官方**（標 2026-11-17｜查 GBHackers News、Claude Code 記憶功能｜複 2027-01-16）｜**研究單位、攻擊鏈與是否已修補**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；已掃日報至 2026-11-20 無後續；官方頁面未查證（2026-12-05 再查：未能定位該 GBHackers 原文與官方回應；
     - 同期可見 Cisco〈Identifying and Remediating a Persistent Memory Compromise in Claude Code〉與 Darktrace 記憶庫實驗室研究，但無法確認即此篇，亦無在野案例報導）
 
 ### 2026-10 時序

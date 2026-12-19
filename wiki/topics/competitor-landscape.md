@@ -15,8 +15,8 @@ inbound_links: 86
 attribution_count: 415
 attribution_last: "2026-12-18"
 top_source: "blog"
-pending_count: 9
-pending_overdue: 8
+pending_count: 6
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 3
 staleness_exempt: null
@@ -92,7 +92,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **跨模型路由（GitHub Copilot Fusion）會不會改變選 Claude Code 的成本論點？** 10-29 The New Stack 稱 Fusion 勝 Claude Code、成本減半。
   - 媒體稱數字源自 Artificial Analysis 的 Coding Agent Index：Fusion Max 60 分、每任務約 $5.59，對 Claude Code＋Opus 5.5 Max 62 分、約 $11.42（2026-11-14 查證）。
   - 「一半」是 API 每任務成本、不是訂閱價，不能拿來重算訂閱比價；見「對手雷達」Microsoft／GitHub 列。
-  - 🔎 **查無官方**（標 2026-11-01｜查 Copilot Fusion、The New Stack｜複 2026-12-19｜訊 2026-12-16）｜**Fusion 成本與勝負的測試條件**：The New Stack、VentureBeat 皆稱出自 Artificial Analysis 指數（媒體稱，評測原頁未讀）；12-16 日報再見 GitHub 宣稱 Fusion Max 成本勝過競品，僅標題層級，對照對象與測試方法未附
+  - 🔎 **查無官方**（標 2026-11-01｜查 Copilot Fusion、The New Stack｜複 2027-01-16｜訊 2026-12-16）｜**Fusion 成本與勝負的測試條件**：The New Stack、VentureBeat 皆稱出自 Artificial Analysis 指數（媒體稱，評測原頁未讀）
+    - 12-16 日報再見 GitHub 宣稱 Fusion Max 成本勝過競品，僅標題層級，對照對象與測試方法未附
+    - 2026-12-19 搜尋摘要：Artificial Analysis Coding Agent Index v2.1（12-04）Fusion Max 60 分居 17 個 agent 之首、每任務約 $4.13，對 Claude Code＋Opus 5.5 Max 約 $12.61（媒體稱 FourWeekMBA、Unite.ai；AA 原頁未讀；GitHub 出資、API 成本非訂閱價）
     - 官方 changelog 只確認 10-28 GA
     - 11-21 搜尋摘要顯示 GitHub 11-17 changelog 稱 Fusion Max 在 Terminal-Bench 4.1 為 71.2%（GitHub 自稱）、Coding Agent Index 為 60 分、較 Claude Code＋Opus 5.5 Max 低約 2 分而每任務成本約一半
     - Artificial Analysis 10-28 評測用的是 Terminal-Bench 4.0（71 分），兩版本不可直接比較（github.blog、artificialanalysis.ai 本輪 egress 不通，原頁未讀，數字不升格為官方確認）
@@ -127,7 +129,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ⟨Q-01⟩ 已查證（2026-09-20，[DeepSeek 官方定價頁](https://api-docs.deepseek.com/quick_start/pricing/)）：V4-Pro 輸入 $0.66／輸出 $1.98（離峰，快取未命中）；V4 Flash 輸入 $0.15／輸出 $0.60（離峰）。
 - V4-Pro 輸出約為 V4 Flash 的 3.3 倍，確認雙軌定價策略屬實；尖峰時段（UTC 01:00–04:00、06:00–10:00 週一至五）雙倍。
 - **DeepSeek 雙軌與對比對象**：V4-Pro 隨開源工具 Harness 同步上線，API 定價較 V4 Flash 高，可能為「低價 Flash／高價 Pro」雙軌策略（推論）；KuCoin「逼近 Claude 3 Opus」是 DeepSeek 對 Claude 的比較，與內部兩模型互比不可混用。
-- ❓ **待查證**（標 2026-08-13｜查 DeepSeek V4 Pro、Claude 3 Opus｜複 2026-12-14｜訊 2026-09-06）：09-06 日報（tech-insider.org，09-05）標題稱 V4-Pro 對 Opus 5、Gemini 3.1 有「15 分差距」，僅標題可用，方法論與分數未見；DeepSeek 官方頁未查證。
+- ❓ **待查證**（標 2026-08-13｜查 DeepSeek V4 Pro、Claude 3 Opus｜複 2027-01-02｜訊 2026-09-06）：09-06 日報（tech-insider.org，09-05）標題稱 V4-Pro 對 Opus 5、Gemini 3.1 有「15 分差距」，僅標題可用，方法論與分數未見（日報條目確認指此事）；官方一手仍未查到。
+  - 2026-12-19 搜尋 DeepSeek／Anthropic 官方域未見並列比較；第三方評測數字互不一致、模型版本標示不一。
   - 此前對標對象為非最新旗艦 Claude 3 Opus（KuCoin）；DeepSeek 官方頁 2026-11-14 連不上。
 - **Lindy 案例（06-29，CNBC）**：AI 新創 Lindy 100% 流量自 Claude 切至 DeepSeek，每月省下數百萬美元，屬企業級大規模用量的相對節省，非單一訂閱價格對比。
 - **Muse Code 定價來源**：定價數字為媒體整理（Wavect、The New Stack），Meta 官方獨立掛牌頁未見（2026-08-13 查證）；09-01 三訂閱層與「20x」折扣層的實際費率均未公布。
@@ -258,20 +261,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 來源 | 內容 | 量化數字 |
 |------|------|------|---------|
-| 2026-08-22 | 36Kr | 「Codex 是否開始反擊 Claude Code？」產業競爭態勢觀察，與同日 HN 高分貼文呼應同一主題（另見 [[topics/community-tech-discussions]]，詳見下方細節） | 🔎 查無官方 ⟨Q-02⟩ |
-| 2026-07-15 | HackerNoon（跨 2 來源） | 「Claude Code vs Codex vs OpenCode：全端工程師誠實裁決」，三方比較文 | 🔎 查無官方 ⟨Q-09⟩ |
+| 2026-08-22 | 36Kr | 「Codex 是否開始反擊 Claude Code？」產業競爭態勢觀察，與同日 HN 高分貼文呼應同一主題（另見 [[topics/community-tech-discussions]]，詳見下方細節） | 性質已定論（見下） |
+| 2026-07-15 | HackerNoon（跨 2 來源） | 「Claude Code vs Codex vs OpenCode：全端工程師誠實裁決」，三方比較文 | 性質已定論（見下） |
 | 2026-07-22 | South China Morning Post（跨 2 來源） | 中國 Qiushi Engine（浙江大學團隊）於 ResearchClawBench 自主研究排行榜奪冠，Claude Code 第三、Open Science Desktop 第二 | 已查證：2026-08-13，[SCMP 原文](https://www.scmp.com/news/china/science/article/3361370/chinese-ai-agent-outperforms-anthropics-claude-code-autonomous-research) |
-| 2026-07-25 | SitePoint | 「Codex 5.3 生產環境工作流——何時該選它而非 Claude 做複雜重構」，工作流選型建議文 | 🔎 查無官方 ⟨Q-10⟩ |
+| 2026-07-25 | SitePoint | 「Codex 5.3 生產環境工作流——何時該選它而非 Claude 做複雜重構」，工作流選型建議文 | 性質已定論（見下） |
 | 2026-07-29 | The Information（跨 3 來源） | 儘管 Codex／開源模型討論度上升，Claude Code 採用黏著度仍領先 | 🔎 查無官方 ⟨Q-11⟩ |
 | 2026-08-01 | MarkTechPost | Supabase 推出開源評測套件 Evals，以真實 Supabase 任務對 Claude Code、Codex、OpenCode 評分比較 | 已查證（08-13）：Build 階段 Opus 5／Kimi K3 均 100%；Sonnet 5 skills 輔助 78%→100%（詳見下方細節） |
 | 2026-08-01 | [quasa.io](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3VGQXhIUWNkSElXb2swMFRjVlFscUE1ZTNuTXlwNjdTVGlVNmcyN0dMNk05NnJKdjZkeXpZa2dWdHkwYzRIdEh1LUFDelo5UTNPVjdWQm9lQmxRSTV3N0dWUUdsd3Y5Wk5tS1dnSEh3VTVwd3VlY0s5Mnk2VEVBX2EwOWpRbG9BOHQyVjNYWFZGd2tfYXlR?oc=5)（2026-07-31 22:00 UTC） | 「Claude Code vs OpenAI Codex: What Published Coding Tests Actually Show」——整理已公開的程式碼測試結果比較兩者實測表現 | 已查證（08-13）：SWE-bench Verified 持平 ~88.7%；SWE-bench Pro Claude 領先；Terminal-Bench Codex 領先（詳見下方細節）|
 
 **查證快照細節**
 - **36Kr（08-22）**：「Codex 是否開始反擊 Claude Code？」產業競爭態勢觀察報導，與同日 Hacker News 高分貼文「Quick impressions: A week of using Codex more than Claude」呼應同一主題（該則個人觀察角度另見 [[topics/community-tech-discussions]]）。
-- ⟨Q-02⟩ 🔎 **查無官方**（標 2026-08-22｜查 Codex、評測方法論｜複 2026-12-14）：2026-11-14 再查仍同。延伸查證 36Kr 同系列報導確認此篇性質為產業競爭態勢觀察評論，非帶方法論的評測文章，站內未見任何一篇 36Kr 報導提供 Codex vs Claude Code 的量化分數或測試方法；判定此則本質上不存在可查證的「評測方法論」，非官方未公開。
-- ⟨Q-09⟩ 🔎 **查無官方**（標 2026-08-10｜查 HackerNoon、誠實裁決｜複 2026-12-14）｜**HackerNoon 三方比較文的評分數據**：08-10 查證結論為工程師個人觀點比較文、未見具體評分數據；10-17、11-14 網搜再查仍搜不到該文可驗證的評分。
-- ⟨Q-10⟩ 🔎 **查無官方**（標 2026-08-10｜查 SitePoint、Codex 5.3｜複 2026-12-14）｜**SitePoint 選型建議文的評測方法論或分數**：08-10 查證結論為工作流選型建議文、未見具體評測方法論或分數；10-17、11-14 網搜再查仍搜不到該文可驗證的數字。
-- ⟨Q-11⟩ 🔎 **查無官方**（標 2026-08-10｜查 The Information、留存率｜複 2026-12-14）｜**Claude Code 留存率與活躍用戶數的量化揭露**：08-10 查證結論為留存率、活躍用戶數等量化數字未見報導揭露；10-17、11-14 網搜再查仍未見引述 The Information 的留存數字。
+- 36Kr 該篇性質已定論（2026-11-14、12-19 結案）：延伸查證 36Kr 同系列報導確認此篇性質為產業競爭態勢觀察評論，非帶方法論的評測文章，站內未見任何一篇 36Kr 報導提供 Codex vs Claude Code 的量化分數或測試方法；判定此則本質上不存在可查證的「評測方法論」，非官方未公開。
+- **HackerNoon 三方比較文的評分數據**（08-10、10-17、11-14 三度查證，2026-12-19 結案）：08-10 查證結論為工程師個人觀點比較文、未見具體評分數據；10-17、11-14 網搜再查仍搜不到該文可驗證的評分。
+- **SitePoint 選型建議文的評測方法論或分數**（08-10、10-17、11-14 三度查證，2026-12-19 結案）：08-10 查證結論為工作流選型建議文、未見具體評測方法論或分數；10-17、11-14 網搜再查仍搜不到該文可驗證的數字。
+- ⟨Q-11⟩ 🔎 **查無官方**（標 2026-08-10｜查 The Information、留存率｜複 2027-01-16）｜**Claude Code 留存率與活躍用戶數的量化揭露**：08-10 查證結論為留存率、活躍用戶數等量化數字未見報導揭露；10-17、11-14 網搜再查仍未見引述 The Information 的留存數字。
+  - 2026-12-19 再查：The Information 原文為付費牆、可見標題無留存數字；36Kr 轉述只有「截至 08-10 近四週 Claude Code 成長 5.2%」與「工程師仍不願切換」的間接說法（二手）。
 - **MarkTechPost（08-01）**：Supabase Evals 已查證（2026-08-13）——Build 階段 Opus 5／Kimi K3 均 100%（未輔助）；Sonnet 5 經 skills 輔助由 78%→100%、GPT-5.6 Sol 由 89%→100%（[supabase.com/evals](https://supabase.com/blog/introducing-supabase-evals)）。
 - **quasa.io（08-01）**：第三方彙整已查證（2026-08-13）——SWE-bench Verified 兩者持平 ~88.6–88.7%（Opus 5 於 07 月發布後 Claude 升至 97.0%）。
 - **quasa.io 其餘兩組**：SWE-bench Pro Claude Opus 4.8 領先 69.2% vs 58.6%；Terminal-Bench Codex 領先 82.7% vs 69.4%（2026-08-13 查證）。
@@ -511,7 +515,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **OpenAI（分析文，非編碼工具）**：官方部落格宣布籌備下一輪內部安全衝刺，與 Cathedral Systems 合作測試並強化防禦；非編碼工具或定價異動，不列入「對手雷達」表（Blog/OpenAI News）
 - **OpenAI（分析文，非編碼工具）**：官方部落格宣布提高資安漏洞懸賞金額，新增報告品質、忠誠度與優先專案加成；非編碼工具或定價異動，不列入「對手雷達」表（Blog/OpenAI News）
 - **OpenAI（案例，透過 ChatGPT Enterprise／Codex，非編碼能力異動）**：官方部落格報導 Heimstaden 用 ChatGPT Enterprise 與 Codex 轉型房地產管理、降低成本；屬廠商客戶案例自宣，非編碼能力或定價對比，不列入「對手雷達」表（Blog/OpenAI News）
-- **Cogent Security**：🔎 **查無官方**（標 2026-11-03｜查 Cogent Security、VR-1.1｜複 2026-12-19）｜**VR-1.1 聲稱漏洞修補測試勝 Claude Code 與 Codex**：媒體稱（Unite.AI、RuntimeWire，11-21 搜尋摘要
+- **Cogent Security**：🔎 **查無官方**（標 2026-11-03｜查 Cogent Security、VR-1.1｜複 2027-01-16）｜**VR-1.1 聲稱漏洞修補測試勝 Claude Code 與 Codex**：媒體稱（Unite.AI、RuntimeWire，11-21 搜尋摘要
   - 公司原頁未讀）在 LiveCVEBench 190 題中 VR-1.1 修復 57.9%、Claude Code（Opus 5.5）與 Codex 各 45.3%，為 Cogent 自家執行，推論預算三方不同，且對手訓練截止日晚於部分 CVE 公布日、可能見過修補
   - 尚無獨立重現
   - 2026-12-05 複查：搜尋摘要補到 SiliconANGLE 11-03 獨家報導（[原文](https://siliconangle.com/2026/11/03/exclusive-cogent-securitys-vr-1-1-model-outscores-claude-code-and-codex-on-vulnerability-repair/)）；對手為 Claude Code（Opus 5.5）與 Codex（GPT-5.6-Cyber）
@@ -730,7 +734,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 原始條目見 [[topics/competitor-landscape-archive#2026-08]]
 
 #### 2026-08-13（懸置：xAI／Grok）
-- ❓ **待查證**（標 2026-08-13｜查 Grok、SpaceX｜複 2026-12-14｜訊 2026-09-21）｜**xAI/Grok 新版發布，加壓 Anthropic 與 OpenAI**：Barron's 僅標題可用，能力提升內容仍未見（Google News/Barron's）
+- ❓ **待查證**（標 2026-08-13｜查 Grok、SpaceX｜複 2027-01-02｜訊 2026-09-21）｜**xAI/Grok 新版發布，加壓 Anthropic 與 OpenAI**：Barron's 僅標題可用，能力提升內容仍未見（Google News/Barron's）
+  - 09-21 日報載 GitHub changelog 稱 Grok 4.7 上線 Copilot（主打 agentic coding）；是否即 Barron's 所指新版未確認（github.blog 原頁 egress 不通未讀）
   - 09-21 日報：Grok 4.7 已上線 GitHub Copilot（GitHub changelog），主打 agentic coding——新版確有發布；媒體稱（Decrypt 等，2026-11-14 查）定價 $2／$6 per Mtok、context 50 萬 token，能力數字為 xAI 自報，xAI 官方頁 2026-11-14 連不上，未查證
 - 後續（依 09-07 日報）：版本號為 **Grok 4.5**，shattered.io 稱定價每百萬 token 輸入 2 美元／輸出 6 美元、優於 GPT-5 與 Claude；該說法僅見媒體標題，xAI 官方頁面未查
 - **訊 2026-09-07**：Grok 4.5 官方定價 $2/$6 per Mtok，宣稱優於 GPT-5 與 Claude（shattered.io，單一來源），為此前訊號補上版本號與定價，相關列見「競品定價對照」與「對手雷達」。

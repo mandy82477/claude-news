@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "active（官方已改列 Legacy，仍可用；預設 Opus 已由 [[entities/opus-5-5|Opus 5.5]] 接手）"
 domain: "🤖 模型"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-12"
 status_main: "active"
 days_since_news: 7
@@ -17,8 +17,8 @@ attribution_count: 34
 attribution_last: "2026-12-12"
 top_source: "google-news"
 pending_count: 3
-pending_overdue: 3
-pending_next_review: null
+pending_overdue: 0
+pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（官方已改列 Legacy，仍可用；預設 Opus 已由 [[entities/opus-5-5|Opus 5.5]] 接手）
 **領域：** 🤖 模型
 **首次出現：** 2026-07-25
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-12
 
 > **今日動態**（2026-12-12）
@@ -248,7 +248,7 @@ Opus 5 官方 2026-07-24 發布（本站 07-25 收錄，兩個日期都會看到
   - Max 5x 訂閱用戶質疑近期用量縮減幅度不只官方所稱的 25%，稱此前幾乎全程仰賴 Opus 5 規劃工作流程；單一使用者觀感，計費面完整脈絡見 [[entities/pricing]]（[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1wh2tzt/por_esto_me_voy_de_claude/)，2026-09-15）
   - GitHub Issue #56913 提案將 Claude Code 改為分層架構——Opus 負責統籌決策、Sonnet 負責執行、並搭配持久化狀態，累積 49 則留言，尚無官方回應（[GitHub Issue #56913](https://github.com/anthropics/claude-code/issues/56913)，2026-09-15）
   - 單一部落格稱 Opus 5.2 秘密試行（2026-09-15）
-    - ⟨Q-03⟩ 🔎 **查無官方**（標 2026-09-15｜查 Opus 5.2、秘密試行｜複 2026-12-19）——已掃日報至 2026-12-11 無後續。
+    - ⟨Q-03⟩ 🔎 **查無官方**（標 2026-09-15｜查 Opus 5.2、秘密試行｜複 2027-01-16）——已掃日報至 2026-12-11 無後續。2026-12-19 查 [models overview](https://platform.claude.com/docs/en/models/overview)、[Pricing](https://platform.claude.com/docs/en/about-claude/pricing) 與 [anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18）皆無 Opus 5.2；官方現行 Opus 為 5.5。
     - 2026-12-05 查證：[Anthropic 模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)現行（Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5）與舊版清單皆無 Opus 5.2；官方 [09-22 發布 Opus 5.5](https://www.anthropic.com/news) 成為現行 Opus，傳聞失去意義而失效。
   - [anthropic.com/news](https://www.anthropic.com/news) 亦無相關公告。以下為媒體稱（BigGo Finance）：finance.biggo.com 稱回應更快、可自主迭代，並提及內部「RSI」模型。
   - RSI＝遞歸自我改進，Anthropic 官方怎麼揭露、Risk Report 怎麼評估見 [[topics/recursive-self-improvement]]；上條媒體稱僅連結標記無內文，未見其他來源佐證（[Google News/finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE5tWk9uLU5DQVVDRElYODFqdk9NQlR2d3VmSk52MHlGbXBSeG9sa1dZX3NkNS04WlQ0NXk0MGNkT2pDcFJiQy0wTXZQQzI1LXV3cE1PMG1wT25zcC1TTEx6LTgzZTJwX3Fwbm1PX1RRa3lMbF9yTnc?oc=5)，2026-09-15）
@@ -267,16 +267,18 @@ Opus 5 官方 2026-07-24 發布（本站 07-25 收錄，兩個日期都會看到
 
 - **2026-08-28**：Reddit r/ClaudeCode 質疑串「Is it even legal for Anthropic to nerf its models this hard?」，使用者抱怨 Opus 5 與 Fable 5 在 Claude Code 中的實際表現遜於預期，質疑模型遭「削弱」；單一使用者觀感回報，無量化數字佐證，延續 08-13、08-20 已記錄的社群觀感分歧模式（[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1w0t53b/is_it_even_legal_for_anthropic_to_nerf_its_models/)，2026-08-28）
   - 同日另有 Reddit 貼文比較 Opus 5、4.7、4.6 在同一份 code review 提示下的表現，情緒中性，僅標題可用；
-    - ⟨Q-01⟩ 🔎 **查無官方**（標 2026-08-29｜查 1w0uyu7、code review｜複 2026-12-14）——官方從未給跨世代 code review 評比
+    - ⟨Q-01⟩ 🔎 **查無官方**（標 2026-08-29｜查 1w0uyu7、code review｜複 2027-01-16）——官方從未給跨世代 code review 評比
       - 2026-10-10 查 [Opus 5 模型頁](https://platform.claude.com/docs/en/models/opus-5/overview)、[models overview](https://platform.claude.com/docs/en/about-claude/models/overview) 與 [effort 文件](https://platform.claude.com/docs/en/build-with-claude/effort)：均無
       - 2026-11-14 再查 [Opus 5.5 模型頁](https://platform.claude.com/docs/en/models/opus-5-5/overview) 與 [Choosing a model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)：仍無
+      - 2026-12-19 再查 [models overview](https://platform.claude.com/docs/en/models/overview)：仍無跨世代 code review 評比
   - **三模型 code review 比較結果**：非正式單一 Reddit 貼文的測試方法與分數本質上不會出現在官方文件中，查無官方（[Reddit](https://www.reddit.com/r/ClaudeCode/comments/1w0uyu7/a_comparison_of_opus_5_47_46_running_a_code/)，2026-08-28；查證 2026-09-20）
 - **2026-08-27**：GitHub Issue #77136 回報 Opus 5（連同 Opus 4.7、4.8、Fable 5）日益預設重複修辭套路、難維持連貫散文，即使給明確風格指示仍難改善；106 則留言、517 個反應，尚無官方回應。同日 Reddit「不受歡迎的意見」貼文稱 Opus 5 表達方式較 4.8 有改善（要求改寫時解釋更清楚），與前述問題並非直接矛盾，並陳記錄（[GitHub Issue #77136](https://github.com/anthropics/claude-code/issues/77136)；[Reddit](https://www.reddit.com/r/ClaudeAI/comments/1vzvcc4/unpopular_opinion_opus_5_language_just_became/)，2026-08-27）
   - 後續（2026-09-20）：留言增至 123 則、反應增至 565 個，官方仍無回應。
 - **2026-08-26**：tech-insider.org 發布模板化定價比較標題《Claude Opus 5 vs Grok 4.6 vs Gemini 3.1 Pro: $19 Gap [2026]》，比較 Opus 5 與競品定價；同站同日另有 Fable 5 版本，記於 [[entities/fable-5]]
   - 本則僅標題可用、無正文，「$19 Gap」具體數字未經查證，不採信為事實。
-    - ⟨Q-02⟩ 🔎 **查無官方**（標 2026-08-26｜查 tech-insider.org、$19 Gap｜複 2026-12-14）——2026-10-10 重查官方 models overview 與 Opus 5 模型頁，官方只列自家牌價（Opus 5 $5／$25、快取讀取 $0.50），**全無競品比較或價差敘述**
+    - ⟨Q-02⟩ 🔎 **查無官方**（標 2026-08-26｜查 tech-insider.org、$19 Gap｜複 2027-01-16）——2026-10-10 重查官方 models overview 與 Opus 5 模型頁，官方只列自家牌價（Opus 5 $5／$25、快取讀取 $0.50），**全無競品比較或價差敘述**
       - 2026-11-14 再查 [Models overview](https://platform.claude.com/docs/en/models/overview)，仍只列自家牌價（現行 Opus 5.5 $4／$20）
+      - 2026-12-19 重查 [Pricing](https://platform.claude.com/docs/en/about-claude/pricing)：仍只列自家牌價（Opus 5 $5／$25、Opus 5.5 $4／$20），無競品比較
   - **$19 差距計算基準**：官方定價頁已查證 Opus 5 現行定價（$5／$25 每 MTok），但 Anthropic 不比較競品定價，Grok 4.6／Gemini 3.1 Pro 價格與計算基準非官方所載（[Official Docs](https://platform.claude.com/docs/en/about-claude/pricing)，查證 2026-09-20）
 
 ### 2026-08（08-20 以前；總結，原始條目已移出）

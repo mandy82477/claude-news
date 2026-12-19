@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "active（出口管制解除，2026-07-01 起全球恢復存取；5.2 已於 2026-11-09 發布，維持信任機構限定存取，未轉為全面公開）"
 domain: "🤖 模型"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "active"
 days_since_news: 1
@@ -17,7 +17,7 @@ attribution_count: 51
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 5
-pending_overdue: 2
+pending_overdue: 0
 pending_next_review: "2026-12-24"
 pending_signalled: 1
 staleness_exempt: null
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（出口管制解除，2026-07-01 起全球恢復存取；5.2 已於 2026-11-09 發布，維持信任機構限定存取，未轉為全面公開）
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **今日動態**（2026-12-18）
@@ -57,7 +57,7 @@ Mythos 5.1 之後的下一代模型，目前只有一筆官方證實，其餘為
 | 訊號 | 來源層級 | 官方證實與否 | 複查日 |
 |---|---|---|---|
 | 未命名內部模型，能力高於 Mythos 5.1（詳見下方時序 10-23） | Anthropic 研究文（一手） | 已證實；型號、時程未載 | 無需複查 |
-| 更懂使用者意圖的新模型（[[entities/fable-5]]） | The Information（付費牆，單一來源） | 查無官方（12-05 複查） | 2026-12-19 |
+| 更懂使用者意圖的新模型（[[entities/fable-5]]） | The Information（付費牆，單一來源） | 查無官方（12-19 複查） | 2027-01-16 |
 | Anthropic 準備發布 Mythos 5.5（11-02）| TestingCatalog（僅標題） | 🔎 查無官方 ⟨Q-01⟩ | 2026-12-26 |
 
 **懸置細節**
@@ -215,19 +215,21 @@ Anthropic 的官方 AI 資安能力研究計畫，Mythos Preview 為核心工具
 - 多家外媒同日跟進報導 Fable／Mythos 5.2 雙發布，多聚焦 IPO 前市場脈絡與定價戰，商業面見 [[entities/pricing]]、[[topics/anthropic-ipo]]；本頁僅記模型能力與存取面
 
 #### 2026-11-01
-🔎 **查無官方**（標 2026-11-01｜查 Hugging Face、Mythos-class｜複 2026-12-19）｜**HN／Reddit 傳聞 Mythos 級模型外流至 Hugging Face，留言者普遍判定為假消息**：
+🔎 **查無官方**（標 2026-11-01｜查 Hugging Face、Mythos-class｜複 2027-01-16）｜**HN／Reddit 傳聞 Mythos 級模型外流至 Hugging Face，留言者普遍判定為假消息**：
 - Hacker News（17 分）、Reddit r/ClaudeAI（週熱門）同步出現「Anthropic 的 Mythos-class 模型外流到 Hugging Face」傳言；原網址因惡意軟體疑慮未附，無法查核實際頁面內容
 - 留言者普遍判定此消息幾乎可以肯定是假的，指出手法與近期「Fable 5 checkpoint 在暗網論壇出售」傳聞同屬一類——疑在誘騙較不熟悉者下載並執行惡意程式碼，非真實模型外流
 - Anthropic 未就此傳言公開回應確認或否認；是否真有檔案外流、外流內容為何均未見報導
   - 11-21 查證：anthropic.com 搜尋無針對此傳言的聲明；HN 討論串（[item 50326727](https://news.ycombinator.com/item?id=50326727)）指涉 repo 為 `burner22/numbat`（宣稱約 14T 參數、772 個分片），留言者稱權重為隨機資料、README 參數量與索引不符，「numbat」僅為 Claude Code 原始碼外洩中已公開的內部代號；皆為社群判斷，非官方結論
   - 12-05 複查：[anthropic.com/news](https://www.anthropic.com/news) 自 11-01 起仍無針對此傳言的聲明；媒體稱（Crypto Briefing）該 repo 權重疑為合成、參數量與平台中繼資料不符，同樣未見 Anthropic 回應；維持查無官方
+  - 12-19 複查：[anthropic.com/news](https://www.anthropic.com/news) 10-08 至 12-18 貼文無針對此傳言的聲明；維持查無官方
 
 ### 2026-10
 
 #### 2026-10-29
-🔎 **查無官方**（標 2026-10-29｜查 SentinelOne、Wayfinder｜複 2026-12-14）｜**VMblog：SentinelOne 稱將把 Claude Mythos 5.1 導入 Wayfinder Frontier AI 資安服務**（Anthropic 官網無公告；僅標題可讀，弱訊號）：
+🔎 **查無官方**（標 2026-10-29｜查 SentinelOne、Wayfinder｜複 2027-01-16）｜**VMblog：SentinelOne 稱將把 Claude Mythos 5.1 導入 Wayfinder Frontier AI 資安服務**（Anthropic 官網無公告；僅標題可讀，弱訊號）：
 - Google News 轉載 VMblog 標題「SentinelOne to Add Anthropic's Claude Mythos 5.1 to Wayfinder Frontier AI Services」（[Google News/VMblog](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXRSNXVUa3JVMUtTRVgxX1N2TDVBSjdsOEdrS0dnUl9obk9jV0Q1a2x0bHNUWVdXeVhyRlhSSkJMcmNZdHNNYXRlRG1VR1czU05LZlNrQUk5WWw1Qmpmd2pobkdmQXZqQXVvOV91WXBhLUtBcjkwRU9HeXlNTTlWbHJzWHlNVzRhdm8xU0l3SUU1YTFmaWJDMkVTYWQ2VlZacU03UHVWaEdWVU16ZWc?oc=5)，2026-10-29）；RSS 僅提供標題，無正文，互動數 0、單一來源、未進當日日報正文
 - 2026-11-14 查 [anthropic.com/news](https://www.anthropic.com/news) 與 [Models overview](https://platform.claude.com/docs/en/models/overview)，均無 SentinelOne／Wayfinder 相關公告
+- 2026-12-19 重查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18）無相關公告；搜尋可見 SentinelOne 官網新聞稿標題同為將加入 Mythos 5.1，但該網域不在本環境可達範圍、未讀內文，屬廠商自述，Anthropic 未證實
   - 搜尋結果另見 SentinelOne 自家新聞稿（BusinessWire，2026-10-29，本輪未能開啟原文）。Mythos 官方仍列限驗證組織存取，整合方式與上線時程無從確認；企業採用面細節見 [[topics/enterprise-tool-tracker]]
 
 #### 2026-10-27

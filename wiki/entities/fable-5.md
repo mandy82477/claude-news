@@ -17,7 +17,7 @@ attribution_count: 83
 attribution_last: "2026-12-16"
 top_source: "google-news"
 pending_count: 3
-pending_overdue: 2
+pending_overdue: 0
 pending_next_review: "2026-12-30"
 pending_signalled: 0
 staleness_exempt: null
@@ -59,7 +59,7 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 - **更懂使用者意圖的模型**：The Information 2026-10-19 稱 Anthropic 正準備一款更擅長讀懂使用者真實意圖的模型；單一來源，可信度低，無型號與時程，也沒有其他媒體跟進。
 - **「Fable Next」路由傳聞**：Crypto Briefing 與 TestingCatalog AI News 2026-12-16 各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型；兩篇報導僅標題層級，觸發條件與規模未附（見下方 ❓ 標記）。
 
-🔎 **查無官方**（標 2026-10-25｜查 Readies Model、Intentions Better｜複 2026-12-19）｜**The Information：Anthropic 準備更懂使用者意圖的模型**（2026-10-19 報導）：2026-11-08 查證，Anthropic 新聞室最新模型公告為 Haiku 5.5（[10-07](https://www.anthropic.com/news/claude-haiku-5-5)），無此款模型任何官方頁面；原文在付費牆內，媒體稱僅單一測試者說法、無型號、時程或規格，亦無第二來源獨立證實。2026-12-05 複查：官方 11-09 已發布 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，發布文有客戶稱其「理解每個提示背後的意圖」，但未提此傳聞，亦無法證明 5.2 即傳聞所指，故仍屬查無官方。
+🔎 **查無官方**（標 2026-10-25｜查 Readies Model、Intentions Better｜複 2027-01-16）｜**The Information：Anthropic 準備更懂使用者意圖的模型**（2026-10-19 報導）：2026-11-08 查證，Anthropic 新聞室最新模型公告為 Haiku 5.5（[10-07](https://www.anthropic.com/news/claude-haiku-5-5)），無此款模型任何官方頁面；原文在付費牆內，媒體稱僅單一測試者說法、無型號、時程或規格，亦無第二來源獨立證實。2026-12-05 複查：官方 11-09 已發布 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，發布文有客戶稱其「理解每個提示背後的意圖」，但未提此傳聞，亦無法證明 5.2 即傳聞所指，故仍屬查無官方。 2026-12-19 再複查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18 的貼文）與[模型總覽](https://platform.claude.com/docs/en/models/overview)仍無此款模型；維持查無官方。
 
 ❓ **待查證**（標 2026-12-16｜查 Fable Next｜複 2026-12-30）｜**部分使用者請求被導向未發布模型「Fable Next」**（2026-12-16 報導）：Crypto Briefing 與 TestingCatalog AI News 同日各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型，觸發條件、規模與官方說法均未見報導，僅標題層級、互動數 0。
 
@@ -398,8 +398,9 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 
 **懸置細節**
 
-- ⟨Q-04⟩ 🔎 **查無官方**（標 2026-08-26｜查 tech-insider.org、GPT-5.6 Sol｜複 2026-12-14）：Fable 5（$10／$50）與 Opus 5（$5／$25）定價屬實，但 Anthropic 不比較競品定價
+- ⟨Q-04⟩ 🔎 **查無官方**（標 2026-08-26｜查 tech-insider.org、GPT-5.6 Sol｜複 2027-01-16）：Fable 5（$10／$50）與 Opus 5（$5／$25）定價屬實，但 Anthropic 不比較競品定價
   - GPT-5.6 Sol 價格與計算基準非官方所載（[Official Docs](https://platform.claude.com/docs/en/about-claude/pricing)，查證 2026-09-20）；2026-11-14 重查 [Models overview](https://platform.claude.com/docs/en/models/overview) 仍只列自家牌價（Fable 5.2 $8／$40），無競品比較
+  - 2026-12-19 重查 [Pricing](https://platform.claude.com/docs/en/about-claude/pricing)：仍只列自家牌價（Fable 5 $10／$50、Fable 5.2 $8／$40），無競品比較
 
 ### 2026-06（發布與出口管制期）
 

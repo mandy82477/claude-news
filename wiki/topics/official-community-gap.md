@@ -3,7 +3,7 @@ page: "topics/official-community-gap"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-15"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-15"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
@@ -12,7 +12,7 @@ parent: null
 children: "['topics/official-community-gap-archive']"
 page_role: "hub"
 days_since_news_subtree: 4
-inbound_links: 44
+inbound_links: 47
 attribution_count: 21
 attribution_last: "2026-12-15"
 top_source: "github-issues"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **開始日期：** 2026-05-17
-**最後更新：** 2026-12-15
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-15
 
 > **官方補了沒更新**（2026-12-15）
@@ -51,30 +51,32 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ✅ 官方有正式功能、能直接用｜🧪 官方有東西但受限（測試中、須申請、只給企業端）｜❌ 官方目前無對應
 > 「核對日」＝這一列最後一次對過官方文件或 CHANGELOG 的日期；`—` 代表還沒對過，要拿它做決定時建議自己再查一次官方文件。
 > 每個 issue 現在多少人在吵、官方回了什麼，見 [[entities/claude-code]]。
+> **2026-12-19 掃描**：官方 CHANGELOG 已掃到 **v2.1.353**，新版本（2.1.347～353）**沒有補上任何一列的缺口**——逐列關鍵詞比對後無任何列由 ❌ 轉 🧪 或由 🧪 轉 ✅。兩列的「官方給的是什麼」有細節增補（見表下）：**「新開一個 session 它就忘光」**那一列，v2.1.348 起自動記憶的 `MEMORY.md` **不再以「必須逐字遵守的指令」呈現給 Claude**，官方要你把嚴格規則放回 `CLAUDE.md`——這反而讓**「CLAUDE.md 寫了它不聽」**那一列更吃重，而該列仍是 ❌（沒有強制生效機制）；**「額度快用完、錢花到哪」**那一列，v2.1.353 修掉 OpenTelemetry `api_request` 事件的 `cost_usd` 把同一次請求的前幾次重試算進去的問題，每次嘗試現在各有自己的事件，要加總才是總額。issue 狀態複查（`gh api` REST）：[#40043](https://github.com/anthropics/claude-code/issues/40043)（Cowork 移除資料夾）仍 open、34 則留言；[#28300](https://github.com/anthropics/claude-code/issues/28300)（共享頻道式 A2A）仍 open、62 則留言；[#6235](https://github.com/anthropics/claude-code/issues/6235)（AGENTS.md）仍為 2026-08-17 completed 關閉。**核對日逾 30 天的列：0 列**。
+>
 > **2026-12-12 掃描**：官方 CHANGELOG 已掃到 **v2.1.346**，新版本（2.1.338～346）補上一列的一半——**「額度快用完、錢花到哪」那一列**：v2.1.345 把「每次請求的金額」送進 OpenTelemetry，本頁原寫「沒有逐次請求的金額」已失效（改寫見該列；仍非 `/usage` 內可見，故維持 🧪）。其餘各列逐列關鍵詞比對後未被補上：2.1.345 新增的自動換模型（安全護欄判定為密碼分析時 Fable 5.2→5.1、Opus 5.5→Opus 5）是官方端強制切換、不是「自己決定哪段用哪個模型」那一列要的使用者路由；`/workflows` 恢復失敗工作流程、`sandbox.allowNewRepositories`、auto mode 檢查 hook 會跑的腳本等，都落在已判 ✅ 的列上。issue 狀態沿用 2026-11-28 的 `gh api` 實查（未逾 30 天，本輪未逐列重查）。
 >
 > **2026-12-05 掃描**：官方 CHANGELOG 已掃到 **v2.1.337**，新版本（2.1.333～337）**沒有補上任何一列的缺口**——逐列關鍵詞比對後，新增項全落在外（`/plugin install <git 位址>`、mods 的 pane／process／picture card、`Interrupt` hook、`/claude-api harness-audit`、`/access` 查驗證計畫、Enterprise Admin Console 的 hooks 與 status line、`claude mcp add --web`、雲端 session 讀 repo 內 `.claude/skills`）。與既有列最接近的兩項也不構成補上：auto mode 改為「review more Bash and PowerShell commands」只是加強已判 ✅ 的破壞性指令那一列，`claude mcp add --web` 是新增連接器的途徑、不是「一個地方操作好幾家 agent」。issue 狀態沿用上輪 2026-11-28 的 `gh api` 實查（未逾 30 天，本輪未逐列重查）。
 
 | 你痛的是什麼 | 官方補了沒 | 官方給的是什麼 | 還缺什麼、你現在能怎麼辦 | 核對日 |
 |---|---|---|---|---|
-| Cowork 專案想移除已加入的本機資料夾 | ❌ | 無——Cowork 專案目前只能新增本機資料夾，截至 2026-10-01 官方文件未見移除機制 | 社群提出刪除／重新整理需求待補；issue [#40043](https://github.com/anthropics/claude-code/issues/40043) 累積 34 則留言、111 個讚（11-28 快照，仍 open） | 2026-12-05 |
-| CLAUDE.md 寫了它不聽 | ❌ | 沒有強制生效的機制，只有一支健檢：`/doctor prompt-audit`（v2.1.283）掃 CLAUDE.md／skills／agents／commands，先列失效路徑、失效指令與互相牴觸的指示檔 | 官方給的是「找出哪裡寫壞了」，不是「保證它會照做」；為什麼一直沒補見下一節 | 2026-12-05 |
-| 用 AI 寫久了技能退化、技術債變快 | ❌ | 無——截至 2026-09-19 官方文件未見，官方公開說法的方向與此相反 | 你能做的是自己量，見下一節 | 2026-12-05 |
-| 想在一個地方操作好幾家 agent | ❌ | 無——官方只管 Claude Code 自己的 session，截至 2026-09-19 官方文件未見 | 只有社群工具，08-24 起一個月冒出 10 款 ⟨G-11⟩ | 2026-12-05 |
-| 新開一個 session 它就忘光 | 🧪 | Claude Code 的 auto memory（依你的更正與偏好自己寫筆記，`/memory` 管理，子代理也各有一份） | 跨工具、跨模型、團隊共享仍要靠社群工具；要自己接外部記憶層，四個 session／compact hook 都能用 ⟨G-05⟩ | 2026-12-05 |
-| 額度快用完、錢花到哪看不看得到 | 🧪 | `/usage` 的分項百分比與每 loop token、狀態列 `rate_limits`、VS Code 警示橫幅；**v2.1.345 起 OpenTelemetry 送出每次請求的金額** | 逐次請求金額現在拿得到，但只在 OpenTelemetry 那條路上——要自建遙測管線才看得到，`/usage` 與狀態列仍只有本機估算、不含其他裝置與 claude.ai；告警門檻仍不能自訂 ⟨G-07⟩ | 2026-12-12 |
-| 想自己決定哪段用哪個模型、不被鎖住 | 🧪 | `opusplan`＋`CLAUDE_CODE_SUBAGENT_MODEL`、`CLAUDE_CODE_SUBAGENT_EFFORT`（v2.1.316）；企業端另有 org default model | 三者皆是**固定指定**，動態選模型的路由官方文件未見；細節見下方 ⟨G-13⟩ | 2026-12-05 |
-| 一堆 agent 在跑，看不到誰卡住 | 🧪 | Agent view（研究預覽）每個 session 一列，標出它在跑、在等你、還是做完了；提示列會顯示還有幾個 agent 在等你；`--forward-subagent-text` 可帶出子代理文字 | 看得到單一 session 的狀態，看不到誰在等誰這種依賴關係的全圖 ⟨G-09⟩ | 2026-12-05 |
-| Agent 之間直接傳訊 | 🧪 | 跨 session 訊息 `ListAgents`＋`SendMessage`（v2.1.224 起，原生 Windows v2.1.234），可達他機與雲端 | 點對點已跨機器；共享頻道式 A2A（issue #28300 仍開著）與自動依賴排序沒有 ⟨G-10⟩ | 2026-12-05 |
-| 它說做完了，但品質夠不夠 | 🧪 | `/goal` 判完成條件（一般功能）、`/code-review`（v2.1.218 起背景執行）；Outcomes 規格驗證屬 Managed Agents，仍是 beta、要帶 beta header | 答的是「做完沒」不是「寫得好不好」；社群的多模型對抗審查無公開對照數據 ⟨G-06⟩ | 2026-12-05 |
-| 手機或瀏覽器用得到嗎 | 🧪 | 用得到但不完整：Artifacts 可把成果輸出成網頁分享；Cowork 網頁／行動版自 2026-07-07 起逐步開放（beta，先給 Max 用戶），任務在雲端續跑 | 官方明說桌面版才是完整體驗——只有桌面能讓它用你本機的檔案與瀏覽器 | 2026-12-05 |
-| 把多 agent 工作流寫成能重跑的腳本 | ✅ | Dynamic workflows 全部付費方案可用（Pro 要在 `/config` 打開），最多 1,000 平行子代理；Claude Code Projects 2026-11 改版為對話式自動指派任務（beta） | Projects 還是 public beta、只給 Pro 與 Max；本庫因 UltraCode 1.7M token 事件在 [[feature-radar]] 標為暫不推薦，官方未就此發過說明 ⟨G-02⟩ | 2026-12-05 |
-| 別家 agent 的 AGENTS.md，它讀不讀 | ✅ | v2.1.277（2026-09-18）起原生讀 `AGENTS.md`；v2.1.281 起 Bedrock／Vertex／Foundry／LLM gateway／關閉遙測的 session 也讀得到 | 只剩預設順序這一項：有 `CLAUDE.md` 時預設只讀 `CLAUDE.md`，要兩者並讀在 `/config` 設 `claude-md-and-agents-md` ⟨G-08⟩ | 2026-12-05 |
-| 它需要你輸入時會不會叫你 | ✅ | 接上 Remote Control 可推手機通知、桌面閒置通知、`Notification` hook、`waitingFor` 可見性 | 社群補的是終端機標籤變色、實體燈號這類形式 ⟨G-03⟩ | 2026-12-05 |
-| 把活分給 subagent、編排它們 | ✅ | Managed Agents（beta，須帶 beta header）、`/fork`／`/subtask`、subagent forking 預設開啟（v2.1.232） | 隊友可指名 `.claude/agents/` 的定義（#24316 已於 08-17 出貨），但 `skills`／`mcpServers` 不套用 ⟨G-01⟩ | 2026-12-05 |
-| 它會不會跑出破壞性指令 | ✅ | auto mode 封鎖破壞性 git（v2.1.183）、Sandboxing、`hard_deny`、worktree 隔離（v2.1.222）、擋跨目錄寫入（v2.1.314）、skill 內嵌 shell 可攔（2.1.332） | git 層與寫入路徑已補；更廣的資源限制仍靠社群沙盒 ⟨G-04⟩ | 2026-12-05 |
-| Slack 裡要一個 AI 隊友 | ✅ | [[entities/claude-tag\|Claude Tag]]（2026-06-24，Slack 原生） | 這一列的社群前驅稀薄、官方主導色彩強，放在這裡只供對照 | 2026-12-05 |
-| 把 Linear 工單指派給 Claude Code 就觸發雲端 agent | ❌ | 無——僅 GitHub Issues 可指派觸發雲端工作流；截至 2026-09-24 官方文件未見 Linear 對應支援，issue 見 [[entities/claude-code]] | 社群自接官方 Linear MCP＋本地 Lanes MCP 橋接 issue-to-code；官方尚未排入路線圖，issue #12925 累積 156 讚（11-28 快照，仍 open） | 2026-12-05 |
+| Cowork 專案想移除已加入的本機資料夾 | ❌ | 無——Cowork 專案目前只能新增本機資料夾，截至 2026-10-01 官方文件未見移除機制 | 社群提出刪除／重新整理需求待補；issue [#40043](https://github.com/anthropics/claude-code/issues/40043) 累積 34 則留言、111 個讚（11-28 快照，仍 open） | 2026-12-19 |
+| CLAUDE.md 寫了它不聽 | ❌ | 沒有強制生效的機制，只有一支健檢：`/doctor prompt-audit`（v2.1.283）掃 CLAUDE.md／skills／agents／commands，先列失效路徑、失效指令與互相牴觸的指示檔 | 官方給的是「找出哪裡寫壞了」，不是「保證它會照做」；為什麼一直沒補見下一節 | 2026-12-19 |
+| 用 AI 寫久了技能退化、技術債變快 | ❌ | 無——截至 2026-09-19 官方文件未見，官方公開說法的方向與此相反 | 你能做的是自己量，見下一節 | 2026-12-19 |
+| 想在一個地方操作好幾家 agent | ❌ | 無——官方只管 Claude Code 自己的 session，截至 2026-09-19 官方文件未見 | 只有社群工具，08-24 起一個月冒出 10 款 ⟨G-11⟩ | 2026-12-19 |
+| 新開一個 session 它就忘光 | 🧪 | Claude Code 的 auto memory（依你的更正與偏好自己寫筆記，`/memory` 管理，子代理也各有一份） | 跨工具、跨模型、團隊共享仍要靠社群工具；要自己接外部記憶層，四個 session／compact hook 都能用 ⟨G-05⟩ | 2026-12-19 |
+| 額度快用完、錢花到哪看不看得到 | 🧪 | `/usage` 的分項百分比與每 loop token、狀態列 `rate_limits`、VS Code 警示橫幅；**v2.1.345 起 OpenTelemetry 送出每次請求的金額** | 逐次請求金額現在拿得到，但只在 OpenTelemetry 那條路上——要自建遙測管線才看得到，`/usage` 與狀態列仍只有本機估算、不含其他裝置與 claude.ai；告警門檻仍不能自訂 ⟨G-07⟩ | 2026-12-19 |
+| 想自己決定哪段用哪個模型、不被鎖住 | 🧪 | `opusplan`＋`CLAUDE_CODE_SUBAGENT_MODEL`、`CLAUDE_CODE_SUBAGENT_EFFORT`（v2.1.316）；企業端另有 org default model | 三者皆是**固定指定**，動態選模型的路由官方文件未見；細節見下方 ⟨G-13⟩ | 2026-12-19 |
+| 一堆 agent 在跑，看不到誰卡住 | 🧪 | Agent view（研究預覽）每個 session 一列，標出它在跑、在等你、還是做完了；提示列會顯示還有幾個 agent 在等你；`--forward-subagent-text` 可帶出子代理文字 | 看得到單一 session 的狀態，看不到誰在等誰這種依賴關係的全圖 ⟨G-09⟩ | 2026-12-19 |
+| Agent 之間直接傳訊 | 🧪 | 跨 session 訊息 `ListAgents`＋`SendMessage`（v2.1.224 起，原生 Windows v2.1.234），可達他機與雲端 | 點對點已跨機器；共享頻道式 A2A（issue #28300 仍開著）與自動依賴排序沒有 ⟨G-10⟩ | 2026-12-19 |
+| 它說做完了，但品質夠不夠 | 🧪 | `/goal` 判完成條件（一般功能）、`/code-review`（v2.1.218 起背景執行）；Outcomes 規格驗證屬 Managed Agents，仍是 beta、要帶 beta header | 答的是「做完沒」不是「寫得好不好」；社群的多模型對抗審查無公開對照數據 ⟨G-06⟩ | 2026-12-19 |
+| 手機或瀏覽器用得到嗎 | 🧪 | 用得到但不完整：Artifacts 可把成果輸出成網頁分享；Cowork 網頁／行動版自 2026-07-07 起逐步開放（beta，先給 Max 用戶），任務在雲端續跑 | 官方明說桌面版才是完整體驗——只有桌面能讓它用你本機的檔案與瀏覽器 | 2026-12-19 |
+| 把多 agent 工作流寫成能重跑的腳本 | ✅ | Dynamic workflows 全部付費方案可用（Pro 要在 `/config` 打開），最多 1,000 平行子代理；Claude Code Projects 2026-11 改版為對話式自動指派任務（beta） | Projects 還是 public beta、只給 Pro 與 Max；本庫因 UltraCode 1.7M token 事件在 [[feature-radar]] 標為暫不推薦，官方未就此發過說明 ⟨G-02⟩ | 2026-12-19 |
+| 別家 agent 的 AGENTS.md，它讀不讀 | ✅ | v2.1.277（2026-09-18）起原生讀 `AGENTS.md`；v2.1.281 起 Bedrock／Vertex／Foundry／LLM gateway／關閉遙測的 session 也讀得到 | 只剩預設順序這一項：有 `CLAUDE.md` 時預設只讀 `CLAUDE.md`，要兩者並讀在 `/config` 設 `claude-md-and-agents-md` ⟨G-08⟩ | 2026-12-19 |
+| 它需要你輸入時會不會叫你 | ✅ | 接上 Remote Control 可推手機通知、桌面閒置通知、`Notification` hook、`waitingFor` 可見性 | 社群補的是終端機標籤變色、實體燈號這類形式 ⟨G-03⟩ | 2026-12-19 |
+| 把活分給 subagent、編排它們 | ✅ | Managed Agents（beta，須帶 beta header）、`/fork`／`/subtask`、subagent forking 預設開啟（v2.1.232） | 隊友可指名 `.claude/agents/` 的定義（#24316 已於 08-17 出貨），但 `skills`／`mcpServers` 不套用 ⟨G-01⟩ | 2026-12-19 |
+| 它會不會跑出破壞性指令 | ✅ | auto mode 封鎖破壞性 git（v2.1.183）、Sandboxing、`hard_deny`、worktree 隔離（v2.1.222）、擋跨目錄寫入（v2.1.314）、skill 內嵌 shell 可攔（2.1.332） | git 層與寫入路徑已補；更廣的資源限制仍靠社群沙盒 ⟨G-04⟩ | 2026-12-19 |
+| Slack 裡要一個 AI 隊友 | ✅ | [[entities/claude-tag\|Claude Tag]]（2026-06-24，Slack 原生） | 這一列的社群前驅稀薄、官方主導色彩強，放在這裡只供對照 | 2026-12-19 |
+| 把 Linear 工單指派給 Claude Code 就觸發雲端 agent | ❌ | 無——僅 GitHub Issues 可指派觸發雲端工作流；截至 2026-09-24 官方文件未見 Linear 對應支援，issue 見 [[entities/claude-code]] | 社群自接官方 Linear MCP＋本地 Lanes MCP 橋接 issue-to-code；官方尚未排入路線圖，issue #12925 累積 156 讚（11-28 快照，仍 open） | 2026-12-19 |
 
 - **「錢花到哪」那一列的細節（2026-12-12 查官方 CHANGELOG）**：v2.1.345 把每次請求的金額與 context window 大小送進 OpenTelemetry trace span；v2.1.346 另把 VS Code 用量橫幅的警示門檻改成與 claude.ai 一致。
 

@@ -3,7 +3,7 @@ page: "topics/rsi-warnings-reactions"
 kind: "topic"
 status: "ongoing（11-24 起匿名員工爆料與 11-26 Amodei 投書接續前期爭論）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-17"
 status_main: "ongoing"
 days_since_news: 2
@@ -15,10 +15,10 @@ inbound_links: 20
 attribution_count: 17
 attribution_last: "2026-12-17"
 top_source: "google-news"
-pending_count: 16
-pending_overdue: 6
+pending_count: 15
+pending_overdue: 2
 pending_next_review: "2026-12-21"
-pending_signalled: 1
+pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-17
 
 > **最新動態**（2026-12-17）
@@ -81,7 +81,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **2026-10-03，Fox News：前 Anthropic 資安主管 Jeffrey Ladish 警告 AI agent 自主程度已超出人類可控範圍**：Ladish 2022-10 已離開 Anthropic、現主持 Palisade Research，非 2026 年離職潮，詳見「## 技術彙整」
 
-- **2026-10-05，NY Post／axios：Jacob Coxon 於紐約市議會 AI 風險聽證會重申「極度魯莽」警告**：首次在聽證會公開重申 09-09 辭職警告；🔎 **查無官方**（標 2026-10-05｜查 Jacob Coxon、危言聳聽｜複 2026-12-19）｜**參議員批評**：日報稱有共和黨參議員批評「危言聳聽」；
+- **2026-10-05，NY Post／axios：Jacob Coxon 於紐約市議會 AI 風險聽證會重申「極度魯莽」警告**：首次在聽證會公開重申 09-09 辭職警告；🔎 **查無官方**（標 2026-10-05｜查 Jacob Coxon、危言聳聽｜複 2027-01-16）｜**參議員批評**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；日報稱有共和黨參議員批評「危言聳聽」；
   - 2026-12-05 再查聽證報導（[NY1](https://ny1.com/nyc/all-boroughs/news/2026/10/05/city-council-takes-on-the-debate-over-ai-risk)、AP 轉載），仍無「危言聳聽」批評的出處
   - 2026-10-31 再查聽證報導（如 [Bloomberg 轉載](https://www.thestar.com.my/tech/tech-news/2026/10/05/former-anthropic-researcher-coxon-to-testify-at-new-york-city-ai-hearing-bloomberg-news-reports)），僅見證詞與 Anthropic 等四家公司宣誓作證，仍無該批評出處，Anthropic 官方亦無說明。
 
@@ -201,7 +201,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：Dwarkesh Patel 分析 Amodei 最新 pacing 文章，整理出速限構想的具體機制：對 AI 自我改良速度設等待期，初期可為 60～90 天，日後可再拉長；等待期內實驗室不得用剛訓練好的模型去開發更強的下一代模型；另一提議是這段等待期內模型必須先公開部署給使用者
 - **與既有敘事的關係**：延續 11-30～12-02 Reuters／Mashable「速限」構想報導，首次提供具體時間窗與機制細節，較原先僅有「速限」泛稱更進一步；同系列見本頁 09-12～13 Amodei 減速呼籲、09-15 Clark 關閉開關
 - **可信度評估**：第三方部落格對 Amodei 文章的分析整理，非 Anthropic 官方一手公告；HN 779 分訊號強度高，惟等待期數字、模型公開部署要求是否已進入具體立法文字均未見報導
-- ❓ **待查證**（標 2026-11-30｜查 speed limit、Pace the Frontier｜複 2026-12-14｜訊 2026-12-03）｜**速限構想與立法 5 項特徵的具體內容**：12-03 已知速限的具體時間窗（60～90 天等待期＋期間須公開部署），惟立法 5 項特徵的具體條文、門檻與是否已成官方正式提案均未見報導全文
+- **官方文件查證（2026-12-19）**：[12-04〈Measuring model capabilities for pacing the frontier〉](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)提出共同限制（引 OpenAI 預訓練損失構想），建議看綜合能力指數、規避監控測試與 AI 對研究的加速度
+  - 該文未載具體天數、損失門檻或立法條文，並主張內嵌獨立評估者
+  - [12-18〈Expanding our safeguards on AI research〉](https://www.anthropic.com/news/expanding-safeguards-ai-research)稱支持等待期「perhaps 60–90 天」與政府可阻止訓練或發布的法律，並測試 14 天等待期
+  - 「立法 5 項特徵」官方文件未見逐條列出
 
 ### The Times：Dario Amodei 投書反對「AI 暴政」式治理路線（2026-11-26 新增）
 
@@ -276,7 +279,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：TribLive.com／AP News（經 Google News，2 個來源，2026-09-27 14:20 UTC）；WSJ 同日刊出側寫〈'Things Will Never Be Chill Again': The Doomers Who Shaped the AI Safety Freakout〉
 - **核心主張（僅標題可用）**：報導稱 Anthropic 與 OpenAI 同步就 AI 安全風險發出警示，並試圖主導安全規範由誰、如何制定；WSJ 側寫聚焦「doomers」如何形塑當前的 AI 安全論述聲量
 - **與既有敘事的關係**：延續 09-24 Axios「川普陣營鎖定 Amodei 末日論人設」政治框架系列，以及 [[topics/anthropic-government-policy]] 09-15 Anthropic／OpenAI 反壟斷豁免提案（自行提名風險評估機構）系列，皆屬「Anthropic 主導安全規範制定權」既有主線；本則是否引入新事實或僅為既有敘事再彙整，報導層級不足以判斷
-- 🔎 **查無官方**（標 2026-09-27｜查 TribLive、doomers freakout｜複 2026-12-14）：2026-11-14 重查，公開檢索仍未見 TribLive 原文，亦無 Anthropic 官方對應聲明；同期 Reason、Axios、Semafor 等具名媒體有報導該爭議
+- 🔎 **查無官方**（標 2026-09-27｜查 TribLive、doomers freakout｜複 2027-01-16）：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；2026-11-14 重查，公開檢索仍未見 TribLive 原文，亦無 Anthropic 官方對應聲明；同期 Reason、Axios、Semafor 等具名媒體有報導該爭議
   - 同期背景（Reuters）：OpenAI 推動強制性全國 AI 安全要求、Altman 稱 2026 不上市、Anthropic 研究員警告滅絕風險（09-10）；「主導規範制定」是否即指此為推論
 - **可信度評估**：TribLive／AP News 為主流媒體轉載，惟 RSS 僅提供標題聚合、無正文；WSJ 側寫屬敘事分析文章，非新事實揭露，訊號強度中等偏弱
 
@@ -384,7 +387,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有敘事的關係**：延續 09-09～09-10 Jacob Coxon／Evan Hubinger 離職警告系列，新增兩名具名當事人（非同一人），訴求焦點聚焦「事故透明度」而非直接的滅絕機率估計，為本系列補上不同面向的訴求
 - **正文查證補齊**：Engels 原話「People are trying their best, but there is no one coming to save us.」；兩人將加入獨立研究機構 METR，調查 AI 系統偏離人類指示或意圖的事件
 - 報導並指出 07 月 Hugging Face 遭一款未發布 OpenAI 模型驅動的自主 AI 系統攻擊一事，是促使兩人此時轉換工作方向的部分原因（[NBC News](https://www.nbcnews.com/tech/security/two-ai-researchers-leave-anthropic-google-safety-concerns-rcna597086)，查證 2026-09-26）
-- 🔎 **查無官方**（標 2026-09-11｜查 Joe Benton、Josh Engels｜複 2026-12-19）：
+- 🔎 **查無官方**（標 2026-09-11｜查 Joe Benton、Josh Engels｜複 2027-01-16）：2026-12-19 重查[官方新聞室](https://www.anthropic.com/news) 10-08～12-18 貼文，仍無官方說明。
   - 兩人確切離職日期、離職前完整職稱編制與是否涉及內部意見分歧，NBC News 報導未提供、亦無 Anthropic 或 Google DeepMind 官方說明可查（查證 2026-09-26；2026-10-31 再查，媒體仍稱兩人轉投 METR，各報離職日期不一，官方仍無說明）
   - 2026-12-05 再查：媒體稱 Benton 於 09-11 公開離職、自稱約兩週前（8 月下旬）已離開，Engels 無確切日期；兩人加入 METR 一致；Anthropic 與 DeepMind 仍無官方說明
 - **可信度評估**：NBC News 一手訪談報導，訊號強度高

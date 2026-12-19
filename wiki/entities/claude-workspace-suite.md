@@ -4,7 +4,7 @@ kind: "entity"
 type: "feature"
 status: "beta（Sheets 為 beta；Whiteboards 2026-12-17 起轉正式版；Claude Data 全功能含認證查詢與即時分享皆已正式發布）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "beta"
 matrix_role: "功能"
@@ -17,8 +17,8 @@ inbound_links: 14
 attribution_count: 3
 attribution_last: "2026-12-18"
 top_source: "anthropic-official"
-pending_count: 1
-pending_overdue: 1
+pending_count: 0
+pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
@@ -35,7 +35,7 @@ Anthropic 在 Claude 內建的三項團隊協作功能：共用白板、試算�
 **對照角色：** 功能（產出物；含 Whiteboards、Sheets、Data）
 **別名：** Claude Whiteboards, Claude Sheets, Claude Data, Claude Dashboards
 **首次出現：** 2026-11-10
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **最新動態**（2026-12-18）
@@ -83,7 +83,7 @@ Claude Meetings 是另一條產品線，不列為三件組（Whiteboards／Sheet
   - Sheets 協作：Can edit 者與 Claude 同時編輯同一批儲存格；外部人員不能留言；「Anyone with the link」僅已登入者可檢視；單表逾 50 萬儲存格
   - [Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)：不能從檔案匯入（可加圖片、影片）；匯出 PNG，「Send to」Lucid／Miro／Zoho Vani
   - Whiteboards 協作：成員即時編輯、可跟隨他人視角；邀請組織外人員須開「Email invitations outside your organization」（Organization settings > Artifacts）
-- 🔎 **查無官方**（標 2026-12-05｜查 Whiteboards、板面尺寸｜複 2026-12-19）｜**Whiteboards 板面尺寸上限**（官方說明中心，2026-12-05 查證）：說明文章未載；已掃日報至 2026-12-11 無後續。
+- **Whiteboards 板面上限**：單板最多約 3,000 個物件（含箭頭）、約 3.5 MB 內容（[說明中心](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)「Current limitations」，查證 2026-12-19）；所有方案可用，Free 方案的板僅限私人。
 - Claude Data 即時分享的對象權限與資料量上限：Dashboards 時期說明中心即未載，轉正式版後未見更新
 
 ## 相關實體

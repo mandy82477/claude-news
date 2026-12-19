@@ -11,12 +11,12 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 1
-inbound_links: 17
+inbound_links: 18
 attribution_count: 21
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 7
-pending_overdue: 3
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 1
 staleness_exempt: null
@@ -105,11 +105,11 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 🔎 **查無官方**（標 2026-11-24｜查 vp-vnp、formal-math｜複 2026-12-26）｜**VP≠VNP 證明優先權與同行審查狀態**（2026-12-12 查證：[anthropics/formal-math](https://github.com/anthropics/formal-math) README 有 vp-vnp 專案［Claude 署名、paper.pdf］，但無 commit 日期與審查結果；OpenAI 優先權說法搜尋未見官方頁面外的佐證，官方層面無法裁定孰先；搜尋稱 repo 聲明尚無人類數學家審查，屬二手轉述）：Anthropic 11-23 先發布，OpenAI 11-24 稱自家證明更早完成；HN 留言比對 GitHub commit 時間戳記（Anthropic 12:04、OpenAI 17:30，同日太平洋時間）結果互有解讀，孰先未有共識，雙方均未見同行審查報導
 
-🔎 **查無官方**（標 2026-11-20｜查 Alpöge、Riemann hypothesis｜複 2026-12-19）｜**黎曼猜想證明的傳統同行審查與 Anthropic 官方說法**（2026-12-05 查證）：[Anthropic 新聞室](https://www.anthropic.com/news)與[研究頁](https://anthropic.com/research/riemann-zeta)均無 11 月證明的官方發布（研究頁僅載 08-10 的 zeta 零點下界，明言未證出黎曼猜想）；媒體稱（OfficeChai、Neoteo 等，本環境未讀到原文）Lean FRO 與 Mathlib Initiative 11-21 聯合聲明對定理陳述與證明「full confidence」，屬形式化驗證；期刊或專家同行審查未見報導。11-24 兩則標題的「25 萬頁」說法，媒體稱 Alpöge 本人 11-23 表示是玩笑，非撤回證明；原文本環境仍無法讀取
+🔎 **查無官方**（標 2026-11-20｜查 Alpöge、Riemann hypothesis｜複 2027-01-16）｜**黎曼猜想證明的傳統同行審查與 Anthropic 官方說法**（2026-12-05 查證）：[Anthropic 新聞室](https://www.anthropic.com/news)與[研究頁](https://anthropic.com/research/riemann-zeta)均無 11 月證明的官方發布（研究頁僅載 08-10 的 zeta 零點下界，明言未證出黎曼猜想）；媒體稱（OfficeChai、Neoteo 等，本環境未讀到原文）Lean FRO 與 Mathlib Initiative 11-21 聯合聲明對定理陳述與證明「full confidence」，屬形式化驗證；期刊或專家同行審查未見報導。11-24 兩則標題的「25 萬頁」說法，媒體稱 Alpöge 本人 11-23 表示是玩笑，非撤回證明；原文本環境仍無法讀取；2026-12-19 複查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18）仍無該證明的官方發布；搜尋摘要（The Next Web，未讀原文）載 Lean FRO 與 Mathlib Initiative 11-21 聯合聲明稱證明正確，Alpöge 11-20 釋出 175,187 檔、17,374,215 行 Lean（[報導](https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude)）；arXiv 另有同名預印本 [2612.09198](https://arxiv.org/pdf/2612.09198)，僅見標題；傳統同行審查仍未見報導
 
-🔎 **查無官方**（標 2026-11-20｜查 Alpöge、Riemann hypothesis｜複 2026-12-19）｜**史丹佛人類草稿的獨立檢驗狀態**（2026-12-05 查證）：媒體稱 Alpöge 的 Lean 證明已於 11-21 獲 Lean FRO／Mathlib Initiative 認證；史丹佛草稿（媒體稱作者為博士後 Alessandro Masullo、篇幅約 940 頁）的審查或驗證結果，搜尋未見任何報導，無官方頁面可查
+🔎 **查無官方**（標 2026-11-20｜查 Alpöge、Riemann hypothesis｜複 2027-01-16）｜**史丹佛人類草稿的獨立檢驗狀態**（2026-12-05 查證）：媒體稱 Alpöge 的 Lean 證明已於 11-21 獲 Lean FRO／Mathlib Initiative 認證；史丹佛草稿（媒體稱作者為博士後 Alessandro Masullo、篇幅約 940 頁）的審查或驗證結果，搜尋未見任何報導，無官方頁面可查；2026-12-19 複查：搜尋仍未見該史丹佛草稿或作者 Masullo 的任何來源
 
-🔎 **查無官方**（標 2026-09-16｜查 complicated curve、Scientific American｜複 2026-12-19）｜**橢圓曲線 rank 紀錄所用模型版本**（2026-09-16 報導）：官方頁面查無記載；複查 2026-12-05，[anthropic.com/news](https://www.anthropic.com/news) 10-26 起至今的貼文與[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)仍無此紀錄，搜尋僅見 Scientific American 與二手轉載，稱用內部未公開版本；複查 2026-10-31，[anthropic.com/news](https://www.anthropic.com/news) 近期貼文（含 10-27、10-28 科學類）無此紀錄，Scientific American 文章存在（搜尋可見）但本環境 egress 擋該網域、無法讀全文；首查 2026-10-03，[anthropic.com/news](https://www.anthropic.com/news) 與[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)均無此紀錄或模型說明，上述歸屬僅媒體稱
+🔎 **查無官方**（標 2026-09-16｜查 complicated curve、Scientific American｜複 2027-01-16）｜**橢圓曲線 rank 紀錄所用模型版本**（2026-09-16 報導）：官方頁面查無記載；複查 2026-12-05，[anthropic.com/news](https://www.anthropic.com/news) 10-26 起至今的貼文與[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)仍無此紀錄，搜尋僅見 Scientific American 與二手轉載，稱用內部未公開版本；複查 2026-10-31，[anthropic.com/news](https://www.anthropic.com/news) 近期貼文（含 10-27、10-28 科學類）無此紀錄，Scientific American 文章存在（搜尋可見）但本環境 egress 擋該網域、無法讀全文；首查 2026-10-03，[anthropic.com/news](https://www.anthropic.com/news) 與[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)均無此紀錄或模型說明，上述歸屬僅媒體稱；2026-12-19 複查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18）與模型總覽仍無此紀錄
 
 ## 相關實體
 

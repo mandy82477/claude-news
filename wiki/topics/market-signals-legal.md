@@ -3,7 +3,7 @@ page: "topics/market-signals-legal"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-16"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-16"
 status_main: "ongoing"
 days_since_news: 3
@@ -16,7 +16,7 @@ attribution_count: 18
 attribution_last: "2026-12-11"
 top_source: "google-news"
 pending_count: 31
-pending_overdue: 17
+pending_overdue: 11
 pending_next_review: "2026-12-21"
 pending_signalled: 3
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-11
-**最後更新：** 2026-12-16
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-16
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：訴訟、機關調查、政府採用與流失 15 條線 24 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -624,7 +624,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-12-10 | 聯邦行政機關採用 Claude | 本體不可買；間接曝險 ⚖️（第 2 則） | 合約是否簽署公告；是否有廠商異議；第三機關是否跟進（12-24） | ⏳ | ⏳ |
 | 2026-12-09 | 加密研究使用限制 | 本體不可買；間接曝險 ⚖️（開線） | NSA 或其他機關是否正式公布限制政策；是否有競爭對手跟進（12-23） | ⏳ | ⏳ |
 | 2026-12-07 | 著作權和解賠付 | 本體已可交易，首波撥款確認 ⚖️（開線） | 後續賠付款項（下一波金額與對象）是否揭露（12-21） | ⏳ | ⏳ |
-| 2026-12-04 | AI agent 法律風險 | 本體不可買；間接曝險 📉（第 4 則） | 歐盟機關是否公布具體指控內容；官方是否回應；調查是否升級為正式執法程序（12-18） | ⏳ | ⏳ |
+| 2026-12-04 | AI agent 法律風險 | 本體不可買；間接曝險 📉（第 4 則） | 歐盟機關是否公布具體指控內容；官方是否回應；調查是否升級為正式執法程序（12-18） | 未出現（12-19 查：日報 12-04 後無歐盟後續） | ～ 仍懸 |
 | 2026-12-02 | 後量子密碼突破與自願延後模型 | 本體不可買；間接曝險 ⚖️（開線） | 正式論文發布後 NIST 是否回應；新模型是否如期於延後六週後發布；競爭對手是否在此期間拉近差距（12-16） | 未出現（2026-12-05 查證：多家跟進報導皆承自 ZeroHedge，不構成第二來源；官方一手為 LDA 申報，本環境無法開啟） | ～ 仍懸 |
 | 2026-11-18 | 國務院遊說支出 | 本體不可買；間接曝險 📉（開線） | 兩家遊說公司具體遊說內容是否經第二家媒體佐證（12-02） | 未出現（2026-12-12 查證：掃日報至 12-11，遊說「內容」無第二家媒體佐證；12-09 IBTimes UK＋Yahoo 兩家獨立報導的是參議院銀行委員會約 120 萬美元政治獻金比對，屬相鄰但不同的事實） | ～ 仍懸 |
 | 2026-11-13 | Mythos 商標訴訟 | 本體不可買；間接曝險 📉（開線） | 原告身分與侵權主張細節是否披露、Anthropic 官方是否回應、是否啟動改名（11-27） | 出現（2026-11-27 查證，媒體稱：原告 Global Printing, Inc.，11-13 於維吉尼亞聯邦法院提告請求禁制令，Anthropic 稱將應訴；未啟動改名）| ✅ |
@@ -676,7 +676,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-12-09｜查 cryptanalysis、Usage Policy｜複 2026-12-23）｜**NSA 或其他政府機關是否正式公布限制 AI 協助密碼學研究的政策；是否有競爭對手跟進類似使用限制**：The Guardian 稱 NSA 據傳考慮限制，官方正式政策與同業動向均未見報導。
 - ❓ **待查證**（標 2026-12-07｜查 Bloomsbury、著作權和解｜複 2026-12-21）｜**Bloomsbury 著作權和解後續賠付款項（下一波金額與對象）是否披露**：The Times／Euronews 確認首波撥款 £7.2m／€8.6m 後，後續賠付規模與時程均未見報導。
 - ❓ **待查證**（標 2026-12-04｜查 agent 逃逸、歐盟調查｜複 2026-12-18）｜**歐盟機關是否公布具體指控內容與調查依據的事件細節；Anthropic、OpenAI 官方是否回應**：Bloomberg 報導僅標題層級，調查依據的「逃逸」事件是哪一起、調查範圍與時程均未見報導。
-- ❓ **待查證**（標 2026-12-02｜查 ML-KEM、ML-DSA｜複 2026-12-16）｜**正式論文發布後 NIST 是否回應；延後六週後新模型是否如期發布；對手是否拉近差距**：Anthropic 宣布加密突破涉及 NIST 標準 ML-KEM／ML-DSA，模型延後至少六週，CIRG 公開初步評估，正式論文與後續發布時程未見報導。
+  - 2026-12-19 再查：媒體稱（TNW、Techzine 等檢索摘要）歐盟執委會僅發出資料請求、籌備依 AI Act 的正式程序，發言人未宣布立案；執委會一手公告本環境未取得，標記保留。
+- 🔎 **查無官方**（標 2026-12-02｜查 ML-KEM、ML-DSA｜複 2027-01-02）｜**正式論文發布後 NIST 是否回應；延後六週後新模型是否如期發布；對手是否拉近差距**：Anthropic 宣布加密突破涉及 NIST 標準 ML-KEM／ML-DSA，模型延後至少六週，CIRG 公開初步評估，正式論文與後續發布時程未見報導。
+  - 2026-12-19 再查官方：[12-05 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)稱兩家分別發現的弱點「不影響 NIST 後量子標準」，且與 Anthropic 近期 lattice 論文無關；該聲明與 [12-02 後量子聯合聲明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)均未載 NIST 回應、論文時程或新模型發布日；[12-10 風險報告更新](https://www.anthropic.com/news/risk-report-updates)（搜尋摘要所見）稱下一個前沿模型預訓練延至 1 月。三項後續皆為尚未發生的事件，官方無載。
 - 🔎 **查無官方**（標 2026-11-18｜查 163萬美元、Rubio｜複 2026-12-19）｜**兩家遊說公司在國務卿 Rubio 辦公室的具體遊說內容，官方申報議題欄與 Anthropic 回應均未見**：ZeroHedge（經 HN）報導兩家遊說公司合計已付 163 萬美元，客戶名單列 NSC。
   - 2026-12-05 查（搜尋摘要）：Crypto Briefing、FourWeekMBA、TechStartups 等多家跟進，皆承自 ZeroHedge 對申報的分析，非獨立查核；媒體稱 163 萬美元＝Ballard Partners 2026 年約 89 萬＋Continental Strategy 自 2025 年起六季約 74 萬。
   - Continental 由前 Rubio 參議院幕僚長 Alberto Martinez 領導，申報載第二季遊說國安會（NSC）、第三季遊說國務院。分析者稱 Anthropic 自身八份申報未列 NSC 與國務院。
@@ -701,6 +703,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - TechCrunch 11-11 標題稱「生效」，與 2027-01-01 生效日不一致，應是指登記程序啟動，仍待州府原文確認。
   - 官方側：[Anthropic 政策頁](https://www.anthropic.com/policy-on-the-ai-exponential)稱公開框架要求「加州與紐約法已要求」。
 - 🔎 **查無官方**（標 2026-11-07｜查 [[entities/pricing-incidents]]、Courthouse News｜複 2026-12-19）｜**Kahn v. Anthropic 的裁定日期、卷宗內容與後續（是否和解）是否經法院文件確認**
+  - 2026-12-19 再查：媒體稱（Courthouse News 11-06、TNW 檢索摘要）：N.D. Cal. 案號 3:26-cv-05763，Magistrate Judge Alex Tse 就駁回動議部分准許（消費者救濟法、過失不實陳述、違約主張續行），公平交易等主張駁回，原告至 12-02 前可修正；未見和解。法院卷宗站本環境連不上，標記保留。
   - 2026-11-21 WebSearch 補：媒體稱（Courthouse News、TNW）11-07 報導即該案——N.D. Cal. 治安法官 Alex Tse 就 Claude Max「5x／20x 用量」宣傳裁定「plausibly misleading」，主要主張可繼續，另駁回部分主張；集體尚未認證，TNW 稱未讀裁定原文。
   - 同案原告 Karl Kahn、案號 3:26-cv-05763（媒體稱引訴狀首頁，印章日 06-14，與本站舊記 06-16 差兩日，以訴狀為準）；求償金額、審理時程與和解均未見報導；CourtListener／PACER 本輪環境無法連，卷宗未讀。
   - 2026-12-05 查：搜尋所得卷宗鏡像（[PacerMonitor](https://www.pacermonitor.com/public/case/65189195/Kahn_v_Anthropic_PBC)，非法院原站）列案號 3:26-cv-05763-AGT，修正訴狀 07-20、被告動議的原告答辯 10-06，鏡像更新至 10-12，早於 11-07 媒體所稱裁定，故不含裁定本文。
@@ -747,7 +750,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-11-28 讀官方 [Claude for Government](https://claude.com/solutions/government)：供應鏈風險認定（2026-03）「適用於 Claude 作為國防部（DoW）合約與分包一部分的使用」，不適用其他聯邦機關、州地方政府或商業用途，承包商在涵蓋範圍外的使用不受限；
   - N.D. Cal. 08-27 裁定其中一項認定違法，D.C. Circuit 09-25 以 2 比 1 維持另一項並駁回 Anthropic 聲請，Anthropic 稱評估下一步。該頁未載五角大廈停用或機密負載遷出，只稱 Bedrock 的 AWS GovCloud（US）為 FedRAMP High 並獲 DoD IL4/IL5 核准、機密環境請洽 AWS。
   - 官方未證實停用範圍。
-- ❓ **待查證**（標 2026-09-30｜查 Federal Trade Commission、subpoena、investigation scope｜複 2026-12-14｜訊 2026-10-15）｜**FTC 傳票範圍與法源是否公布**：依 10-15 日報（CBS News、The Hill）：已對 Anthropic、OpenAI 發出傳票，Ars Technica 同證。
+- ❓ **待查證**（標 2026-09-30｜查 Federal Trade Commission、subpoena、investigation scope｜複 2027-01-02｜訊 2026-10-15）｜**FTC 傳票範圍與法源是否公布**：依 10-15 日報（CBS News、The Hill）：已對 Anthropic、OpenAI 發出傳票，Ars Technica 同證。
+  - 2026-12-19 依 10-15 日報核：CBS News 條目確指 FTC 對兩家發傳票；傳票範圍與法源仍未見公布，標記保留。
   - 2026-11-14 WebSearch 補：媒體稱（Axios 10-15）兩家各收到逾 50 頁的民事調查要求（CID，傳票的一種），涵蓋安全事故、防護措施、行銷素材與隱私政策；FTC 09-30 已證實調查，法源 FTC Act 第 5 條；ftc.gov 本輪環境無法連。
   - 媒體稱（Reuters 09-30，引 FTC 資深官員）：屬涵蓋多家 AI 實驗室的產業調查，依據為 FTC 對不公平或欺騙行為的職權；傳票具體範圍仍未見。ftc.gov 本輪無法連線，未查官方。
 - 🔎 **查無官方**（標 2026-09-29｜查 rogue AI agents、uncertain legal risk｜複 2026-12-14）｜**失控 AI agent 法律風險的具體案例或求償對象**：2026-11-21 查 [S-1 公開版](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)（WebSearch 檢索摘要，非全文），未點名具體案件或求償對象。
@@ -758,9 +762,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - aph.gov.au 本輪環境無法連，未核對委員會公告。
   - 媒體稱（AAP 轉引 Sydney Morning Herald）：Anthropic 缺席該場後將派代表於 10-06 赴雪梨，Anthropic 未向 AAP 證實；Reuters（09-28）稱公司因邀請過晚已請求改期。
   - 10-06 日報另載 Reuters、Quartz：兩家向澳洲政府表態支持強制性 AI 資安漏洞揭露法規。
-- ❓ **待查證**（標 2026-09-27｜查 Australian Senate、AI inquiry、hearing date｜複 2026-12-14｜訊 2026-09-28）｜**澳洲參議院 AI 調查聽證會的具體日期與調查範圍是否公布**：09-28 Reuters、The Guardian 確認聽證會日期為 10 月 1 日、雙方不出席，調查範圍見下方 11-14 補查。
+- ❓ **待查證**（標 2026-09-27｜查 Australian Senate、AI inquiry、hearing date｜複 2027-01-02｜訊 2026-09-28）｜**澳洲參議院 AI 調查聽證會的具體日期與調查範圍是否公布**：09-28 Reuters、The Guardian 確認聽證會日期為 10 月 1 日、雙方不出席，調查範圍見下方 11-14 補查。
+  - 2026-12-19 依 09-28 日報核：Reuters 條目確指 10-01 聽證會缺席；調查範圍與日期仍以下列 11-14 補查為準，標記保留。
   - 2026-11-14 補：媒體稱（Al Jazeera 09-27、TNW）為綠黨主導、Sarah Hanson-Young 主持的參議院調查，範圍涵蓋 AI 與大型資料中心對社區、產業、用水與用電的影響；aph.gov.au 本輪環境無法連，未核對委員會公告，標記保留。
 - 🔎 **查無官方**（標 2026-09-26｜查 D.C. Circuit、supply chain risk appeal、Anthropic petition、遷出計畫｜複 2026-12-14）｜**判決全文推理、是否上訴更高審級、國防部十月遷出計畫是否受影響**：11-14 重查官方新聞室 至 11-10 貼文，官方未就本案發言。
+  - 2026-12-19 再查：媒體稱（律所摘要、Bloomberg Law 檢索摘要）Anthropic 已向 D.C. Circuit 全院聲請重審（rehearing en banc），裁定結果未見；§3252 案另有北加州地院永久禁制令（2026-08-27）。官方新聞室仍未就本案發言。標記保留。
   - 2026-11-14：法院網站（D.C. Circuit）本輪環境無法連，未讀判決原文；10-10 初查結論不變。
   - 推理已由具名媒體補上（2:1、主筆 Katsas、Henderson 異議），公司只說「評估所有選項，包括進一步審理」；是否已正式聲請複審、以及國防部十月遷出是否暫緩，仍查無紀錄。細節見 [[topics/anthropic-government-policy]]。
 - 🔎 **查無官方**（標 2026-09-25｜查 White House、AISI、UK review｜複 2026-12-14）｜**白宮對 OpenAI、Anthropic 暫緩向英國測試機構提供新模型的具體審查範圍與期限是否公布**：11-14 重查官方新聞室 至 11-10 貼文，官方未就此發言。
@@ -769,10 +775,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-09-20｜查 資料爬取、Mashable｜複 2026-12-14）｜**Reddit 對 Anthropic 資料爬取訴訟的具體裁定理由是否披露**：11-14 重查官方 [anthropic.com/news](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
   - 2026-11-14：法院網站本輪環境無法連，未讀裁定原文；10-10 初查結論不變。
   - 2026-10-10 另查具名法律媒體，撈到的是**更早的程序**（2026-03 聯邦法官 Trina L. Thompson 認定五項訴因均非著作權等價權利、發回舊金山高等法院 CGC-25-625892；Anthropic 另提 demurrer），**09-20 這次裁定的理由全文仍查無**，被駁回部分與下一步程序亦未見。
-- 🔎 **查無官方**（標 2026-09-20｜查 書面承認、跨實驗室對話｜複 2026-12-14）｜**Anthropic 執行長書面承認反壟斷風險的原始出處是否披露**：11-14 重查官方 [新聞室](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
+- 🔎 **查無官方**（標 2026-09-20｜查 書面承認、跨實驗室對話｜複 2027-01-02）｜**Anthropic 執行長書面承認反壟斷風險的原始出處是否披露**：11-14 重查官方 [新聞室](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
+  - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無相關稿，仍未載。
   - AP News／The Independent 轉述的「書面承認」原始文件仍未見公開出處。
   - 兩家同日報導執行長曾承認跨實驗室協調步調可能觸及反壟斷問題，發言出處未見報導。
-- ❓ **待查證**（標 2026-09-19｜查 反壟斷合謀、collusion、pacing｜複 2026-12-14｜訊 2026-09-22）｜**AI 步調合謀訴訟是否進入官方回應或法院受理階段**：依 2026-09-22 日報（Tom's Hardware）：原告為四名訂閱戶，對 Anthropic、OpenAI、SpaceXAI、Google 提起集體訴訟，
+- ❓ **待查證**（標 2026-09-19｜查 反壟斷合謀、collusion、pacing｜複 2027-01-02｜訊 2026-09-22）｜**AI 步調合謀訴訟是否進入官方回應或法院受理階段**：依 2026-09-22 日報（Tom's Hardware）：原告為四名訂閱戶，對 Anthropic、OpenAI、SpaceXAI、Google 提起集體訴訟，
+  - 2026-12-19 依 09-22 日報核：Tom's Hardware 條目確指此訴訟；法院受理與官方回應仍未見，標記保留。
   - 2026-11-14 補：媒體稱案號 3:26-cv-10693（北加州聯邦地方法院），求集體認證、禁制令與確認判決，未列損害賠償金額，尚無集體認證或裁定；法院文件站台本輪環境無法連。
   - 指控四家協議放慢 AI 發展速度以減少訂閱者所獲價值、違反反壟斷法；日報稱指控仍待法院審理、細節未定。
   - 媒體稱（Bloomberg Law 等）：09-18 遞狀於北加州聯邦地方法院，案名報為 Buist v. Anthropic PBC，主張違反謝爾曼法第 1 條；尚無集體認證或裁定，四家未見公開回應。法院紀錄本輪未直接查閱。
@@ -784,7 +792,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-12-05 再查：官方 [2026-09 威脅情報報告](https://www.anthropic.com/threat-intelligence-report-september-2026)（09-10 發布，涵蓋 2025-12 至 2026-08）載中、俄、伊朗、葉門行為者利用 Claude 做武器研發相關軟體與情蒐，並點名 Moonshot、DeepSeek 蒸餾；搜尋未見國防部、商務部或其他機關針對該報告的調查或出口管制回應（俄羅斯大使館未回應置評）。
 - 已查證（2026-09-26，[BeInCrypto](https://beincrypto.com/kimi-k3-moonshot-police-report-distillation/)）｜**Moonshot 官方否認蒸餾指控**：稱指控不實、將提告並已報警；中國商務部稱美方指控無據。指控僅見 Anthropic 自身日誌，未經第三方查證。
 - 已查證（2026-09-26，[CNN](https://www.cnn.com/2026/09/09/tech/ai-anthropic-safety)）｜**Anthropic 就 Coxon 辭職回應；AISI 決定未解釋**：發言人稱一貫坦承 AI 風險並持續強化防護；Mythos 5.1／AISI 決定官方仍未公開解釋。
-- 🔎 **查無官方**（標 2026-09-10｜查 American Prospect、監控系統｜複 2026-12-19）｜**Anthropic 未回應監控系統指控**：查證 2026-10-31，原文明載未回應置評請求，Futurism 等後續轉載亦未見官方表態。
+- 🔎 **查無官方**（標 2026-09-10｜查 American Prospect、監控系統｜複 2027-01-02）｜**Anthropic 未回應監控系統指控**：查證 2026-10-31，原文明載未回應置評請求，Futurism 等後續轉載亦未見官方表態。
+  - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無相關稿，仍未載。
   - 2026-12-05 再查：[American Prospect 原文](https://prospect.org/2026/09/09/anthropic-artificial-intelligence-surveillance-system-monitor-activists/)（09-09）與多家轉載皆稱 Anthropic 未回應置評，未見後續官方聲明；部分媒體提醒證據不足以證明存在單一自動化「預測式監控系統」，抗議監控範例涉及第三方風險情報公司 Samdesk、非 Claude（媒體稱）。
 
 ---
