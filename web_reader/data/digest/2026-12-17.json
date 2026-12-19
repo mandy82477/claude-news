@@ -455,11 +455,6 @@
       "id": "community-tech-patterns",
       "name": "Claude Code 社群工作流模式",
       "pageType": "topic"
-    },
-    {
-      "id": "rsi-warnings-reactions",
-      "name": "AI 自我改進的示警與各方反應",
-      "pageType": "topic"
     }
   ],
   "reader": {

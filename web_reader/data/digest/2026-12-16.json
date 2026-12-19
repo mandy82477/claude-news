@@ -471,11 +471,6 @@
       "pageType": "entity"
     },
     {
-      "id": "dario-amodei",
-      "name": "Dario Amodei",
-      "pageType": "entity"
-    },
-    {
       "id": "david-sacks",
       "name": "David Sacks",
       "pageType": "entity"
@@ -484,16 +479,6 @@
       "id": "fable-5",
       "name": "Claude Fable 5、5.1 與 5.2",
       "pageType": "entity"
-    },
-    {
-      "id": "anthropic-government-policy",
-      "name": "Anthropic 政府與軍事政策",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
-      "pageType": "topic"
     },
     {
       "id": "market-signals-compute",
@@ -508,11 +493,6 @@
     {
       "id": "market-signals",
       "name": "投資訊號判讀",
-      "pageType": "topic"
-    },
-    {
-      "id": "rsi-company-disclosures",
-      "name": "Anthropic 的遞歸自我改進自我揭露與量測",
       "pageType": "topic"
     }
   ],
