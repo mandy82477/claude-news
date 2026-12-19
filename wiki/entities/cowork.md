@@ -4,18 +4,18 @@ kind: "entity"
 type: "product"
 status: "active（09-17 起與 Claude 聊天介面合併為單一 Claude，介面選擇不再需要；先於 Pro／Max 開放，數週內擴及更多方案）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-18"
-last_news_update: "2026-12-18"
+last_updated: "2026-12-19"
+last_news_update: "2026-12-19"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/cowork-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 17
-attribution_count: 14
-attribution_last: "2026-12-18"
+attribution_count: 17
+attribution_last: "2026-12-19"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
@@ -32,12 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（已併入 Claude app）
 **首次出現：** 2026-05（本庫日報最早提及 2026-05-03；官方正式推出日期未見報導）
-**最後更新：** 2026-12-18
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-19
+**最後新聞更新：** 2026-12-19
 **蒐集邊界：** 官方一手來源（Help Center release notes、Anthropic Blog、Claude API Release Notes、Anthropic Status）＋日報路由到的社群回報（GitHub Issues／HN／Reddit）為主；Windows 平台不穩定事件叢集的完整清單住 [[entities/claude-code-known-issues]]「已知問題」，本頁不重複列出；企業採用與商業合作案例住 [[topics/anthropic-business]]，本頁只留指路，不逐筆收錄。
 
-> **最新動態**（2026-12-18）
-> 兩項 Enterprise 管理功能進入 beta（12-14～12-17 Claude Changelog）：Model router（Auto 自動選模型與推理強度）、Smart Reports MCP（管理員可在一般對話問 Claude「組織怎麼用 Claude」）。
+> **最新動態**（2026-12-19）
+> 瀏覽器任務三項登入／驗證強化（12-18 Claude Changelog）：可存登入供下次自動登入、Team 方案自動找兩步驟驗證碼、PIN／API key 改用安全表單；涵蓋內建瀏覽器、Claude in Chrome、雲端瀏覽器。
 
 ---
 
@@ -73,7 +73,9 @@ Anthropic 的圖形化協作介面讓使用者指派任務給 Claude 在獨立 V
 - **背景持續執行**：任務指派後在雲端／VM 中執行，闔上裝置不中斷（2026-07-07 起擴及行動裝置與網頁版）。
 - **跨介面共用記憶**（2026-08-25）：Cowork 與網頁／App 對話共用記憶，記住項目集中列在設定 > Memory 的 Topics 可個別編輯或刪除；健康、信仰等敏感主題預設不納入，須手動開啟才記錄。
 - **Chrome 側邊欄執行**（官方 2026-08-12 部落格）：可在瀏覽器側邊欄直接操作 Cowork，不需切到桌面應用程式。
-- **內建瀏覽器**：多家媒體轉述交叉確認，尚未取得官方原文。
+- **內建瀏覽器**：官方 Changelog 首次提及「Claude Cowork 內建瀏覽器」原文（2026-12-18，見下方登入／驗證強化條目），此前僅多家媒體轉述交叉確認。
+- **瀏覽器任務三項登入／驗證強化**（2026-12-18 官方 Claude Changelog）：可存一次登入供下次自動登入（密碼對 Claude 隱藏）；Team 方案可讓 Claude 找兩步驟驗證碼、經核可後填入；PIN／API key 改用安全表單輸入。涵蓋 Cowork 內建瀏覽器、Claude in Chrome、雲端瀏覽器三種介面。
+  - 來源：[Saved logins](https://claude.com/changelog/saved-logins-for-browser-tasks)、[verification codes](https://claude.com/changelog/claude-finds-verification-codes)、[secure form](https://claude.com/changelog/secure-form-pins-and-api-keys)
 - **第三方 LLM 接入**（2026-05-04，社群自行發現、官方未曾公告）：Cowork／Desktop 可接任意第三方模型，含 OpenAI、Gemini、本地模型與企業閘道（Bedrock／Vertex／Foundry）。
 - **專案（projects）整理任務**：相關任務放進獨立工作區，各有檔案、指示、排程任務與記憶；可從零建立、匯入聊天專案或用本機資料夾。新建專案存到帳號、跨裝置；桌面版全付費方案，網頁／行動版 Pro 以上（Team beta）；Claude Code 尚不支援（[官方說明中心](https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork)，2026-11-22 查證）。
 - **release notes 條目反覆增減屬文件編排**：「用專案整理任務」段 11-07 至 11-20 五度新增／移除，功能本身以上述官方文章為準；2026-11-22 查 release notes 頁僅在相關文章列出該文，無獨立段落。

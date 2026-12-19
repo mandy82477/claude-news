@@ -4,18 +4,18 @@ kind: "topic"
 status: "ongoing（11-24 起匿名員工爆料與 11-26 Amodei 投書接續前期爭論）"
 domain: "🏛️ 政策/安全"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-17"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
-inbound_links: 20
-attribution_count: 17
-attribution_last: "2026-12-17"
+days_since_news_subtree: 0
+inbound_links: 21
+attribution_count: 19
+attribution_last: "2026-12-19"
 top_source: "google-news"
-pending_count: 15
+pending_count: 16
 pending_overdue: 2
 pending_next_review: "2026-12-21"
 pending_signalled: 0
@@ -32,11 +32,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-17
+**最後新聞更新：** 2026-12-19
 
-> **最新動態**（2026-12-17）
-> - **離職部落客具結作證**：自稱曾任職 Anthropic 的作者稱 11 月因訴訟被要求具結作證，公開稱公司不值得信任；HN 134 分，詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
-> - **Jack Clark：奇點已自今夏啟動**：BBC 報導 Clark 稱奇點臨界點今年夏天已啟動，以 AI 數學突破佐證；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
+> **最新動態**（2026-12-19）
+> - **HN 220 分追問如何幫開源模型**：Anthropic 公布封鎖預訓練研究後，討論串追問如何迂迴補上研究空缺；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
+> - **TechCrunch：華爾街押注加速**：稱 Anthropic 想放慢步調、但華爾街押注的是加速，僅標題可用；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
 ---
 
 ## 摘要
@@ -119,9 +119,26 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **同日，BBC：Jack Clark 稱奇點已自今年夏天啟動**：延續「領導人與政府」系列，首見 Clark 本人宣告奇點臨界點「已啟動」而非呼籲性警語，詳見「## 技術彙整」
 
+- **2026-12-19，Hacker News（220 分）：Anthropic 公布封鎖預訓練研究後，社群討論如何改幫開源模型**：延續「批評與反彈」系列，角度為政策外溢效果而非動機質疑，詳見「## 技術彙整」；同日 TechCrunch 稱華爾街押注 AI 加速、與 Anthropic 減速表態對照，僅標題可用，詳見「## 技術彙整」
+
 ---
 
 ## 技術彙整
+
+### Hacker News：「Ask HN: How can one help improve open models?」討論串追問預訓練限制後如何自助開源模型（2026-12-19 新增，220 分）
+
+- **揭露來源**：Hacker News（220 分，12-19 03:07 UTC）
+- **核心主張**：串主在 Anthropic 當天公布限制 LLM 預訓練研究消息後發問，如何能幫忙改進開源模型；留言提出可研究訓練與推論效率來迂迴補上研究空缺，也有留言指出效率研究成果多半同時嘉惠閉源模型、閉源模型規模優勢更大
+- **與既有敘事的關係**：與本頁既有「批評與反彈」系列（Suleyman、Burry、LeCun、Vembu）同屬外界對 Anthropic 安全措施的即時反應，但角度不同——不是質疑動機，而是討論限制政策的外溢效果（是否把預訓練研究往開源圈推）；與 [[topics/rsi-company-disclosures#技術彙整]] 12-19「封鎖預訓練研究」為同一事件的社群反應
+- **可信度評估**：Hacker News 討論串，220 分顯示熱度不低，惟留言屬個人意見與推測，無量化數據或官方回應
+
+### TechCrunch：報導稱 Anthropic 想放慢 AI 發展步調，華爾街押注加速（2026-12-19 新增）
+
+- **揭露來源**：Google News／TechCrunch（12-18 20:48 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：標題稱 Anthropic 希望放慢 AI 發展步調，但華爾街押注的是加速；具體市場數據、哪些投資人表態與對 Anthropic 估值的影響均未見報導
+- **與既有敘事的關係**：若屬實，性質上與本頁既有「批評與反彈」系列（Burry 稱減速呼籲「自利」、Vembu「監管俘獲」框架）同屬質疑 Anthropic 減速表態與其商業／市場行為是否一致，惟本則僅標題可用，是否真有具體投資人表態未見報導，暫不逕自合併入既有動機質疑系列；市場與估值面屬 [[topics/anthropic-business]] 範圍，本頁僅記反應本身的示警／批評性質
+- **可信度評估**：單一來源、僅標題可用、互動 0，訊號強度低
+- ❓ **待查證**（標 2026-12-19｜查 TechCrunch、pace AI development、Wall Street｜複 2027-01-02）｜**具體市場數據與投資人表態**：僅標題可用，報導所稱「華爾街押注加速」的具體依據（估值、資金流向、具名投資人發言）均未見報導
 
 ### mrinank.substack.com（經 Hacker News）：自稱曾任職 Anthropic 的部落客稱因訴訟具結作證，公開稱公司不值得信任（2026-12-17 新增，134 分）
 
@@ -438,6 +455,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12 時序
+
+#### 2026-12-19
+- **[新增，220 分] Hacker News：「Ask HN: How can one help improve open models?」討論串追問預訓練限制後如何自助開源模型**：延續「批評與反彈」系列，角度為政策外溢效果，詳見「## 技術彙整」
+- **[新增，僅標題] TechCrunch：報導稱 Anthropic 想放慢 AI 發展步調，華爾街押注加速**：具體市場數據與投資人表態未見報導，詳見「## 技術彙整」
 
 #### 2026-12-17
 - **[新增，134 分] mrinank.substack.com（經 HN）：自稱曾任職 Anthropic 的部落客稱因訴訟具結作證，公開稱公司不值得信任**：本頁「法律與匿名爆料」系列首見具名部落格第一人稱說法，詳見「## 技術彙整」

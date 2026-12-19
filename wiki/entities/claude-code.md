@@ -5,14 +5,14 @@ type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
+last_news_update: "2026-12-19"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 131
 attribution_count: 881
 attribution_last: "2026-12-18"
@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-19
 
-> **最新動態**（2026-12-18）
-> - **版本**：v2.1.352 一次納入 112 項更新，是近期最大一版，詳見 [[entities/claude-code-releases|版本]]。
-> - **已知問題**：新增 Desktop 登入循環（#22685）；官方自動關閉機制回報（#87647）揭露部分「官方尚未回應」其實是被自動關閉，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **功能用法**：桌面版文件新增「Move a chat to Claude Code」搬移對話說明，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-19）
+> - **版本**：v2.1.353 一次納入 137 項更新，Skills from MCP servers 轉正式發布，詳見 [[entities/claude-code-releases|版本]]。
+> - **已知問題**：新增 adaptive thinking 文字遭靜默丟棄（#74260）、Windows Git Bash 反斜線減半（#85856）兩則，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **功能用法**：桌面版文件新增 auto mode 安全分類器審查外部頁面寫入動作說明；self-hosted Agent Proxy 進入 beta，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -69,9 +69,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-18 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-18 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-18 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-19 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-19 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-19 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現況

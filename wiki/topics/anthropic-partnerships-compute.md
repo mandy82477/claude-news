@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 43
-attribution_count: 64
-attribution_last: "2026-12-18"
+attribution_count: 65
+attribution_last: "2026-12-19"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0
@@ -32,10 +32,10 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-19
 
-> **最新動態**（2026-12-18）
-> - **戰略合作**：Salesforce in Claude 轉為正式發布，新增 Marketing／Revenue Cloud／B2B Commerce skills；Claude Desktop 新增 AWS、Google Cloud 推論供應商選項
+> **最新動態**（2026-12-19）
+> - **戰略合作**：Fello AI 整理 Claude for Open Source Program 申請指南；12-18 新增 Salesforce in Claude 正式發布、Claude Desktop 新增推論供應商選項
 > - **政府採購**：Claude Mythos 5.2 開放美國公部門資安團隊經 AWS GovCloud (US) 申請使用
 
 ---
@@ -130,6 +130,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 **資本支出的量級（本頁計算，2026-08-29）：** Nscale 單筆 450 億美元（08-28）是多年期合約總額、年期未見，不能拿去跟一年的營收（年化 650 億）直接相比；同月另有 AMD、Nvidia 兩筆算力布局、13 億美元私募信貸（08-19）與 Bastrop County 洽租（08-25）。循環融資質疑見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
 **其餘合作（新的在上）** — 未列入上表者每筆一行：
+- **Claude for Open Source Program（申請指南，Fello AI 整理）**（2026-12-19）：文章整理該計畫的申請資格、流程與可獲得內容，具體額度數字未附（Google News/Fello AI）
 - **Salesforce（Claudeforce GA，新增 Marketing／Revenue Cloud／B2B Commerce skills）**（2026-12-15）：延續 08-26 發布，GA 後新增三類產業 skills，Team／Enterprise 可用（[Claude Changelog](https://claude.com/changelog/salesforce-in-claude-is-generally-available)）
 - **Claude Mythos 5.2（AWS GovCloud (US) 開放）**（2026-12-10）：經驗證的美國公部門資安團隊可申請透過 Amazon Bedrock 於 AWS GovCloud 使用 Mythos 5.2 做資安弱點找修，規模與審核標準未見報導（[Claude Changelog](https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud)）
 - **Claude Desktop（新增 AWS／Google Cloud 推論提供者）**（2026-12-14）：跑在第三方主機（3P）的組織可選 Claude Platform on AWS 或 Google Cloud 上 Anthropic 代管的 Claude Models 作為推論提供者，影響資料落地選項（[Claude Changelog](https://claude.com/changelog/desktop-two-new-inference-providers)）
@@ -328,6 +329,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 ### 2026-12
 
+#### 2026-12-19
+- **[戰略合作] Google News/Fello AI：整理文章說明 Claude for Open Source Program 的申請資格、流程與可獲得內容**：具體額度數字未附，詳見「其餘合作」清單（Google News/Fello AI）
+
 #### 2026-12-18
 - **[戰略合作] Claude Changelog：Salesforce in Claude 轉為正式發布，新增 Marketing／Revenue Cloud／B2B Commerce skills**：延續 08-26 Claudeforce 發布，詳見「其餘合作」清單（[Claude Changelog](https://claude.com/changelog/salesforce-in-claude-is-generally-available)）
 - **[戰略合作] Claude Changelog：Claude Desktop 新增 AWS、Google Cloud 兩個推論提供者**：跑在第三方主機的組織多了資料落地選項，詳見「其餘合作」清單（[Claude Changelog](https://claude.com/changelog/desktop-two-new-inference-providers)）
@@ -348,7 +352,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作] The Des Moines Register：工程軟體顧問公司 PROLIM 取得 Anthropic Select 夥伴資格**：詳見「其餘合作」清單，官方稱展現企業規模 Claude 導入，具體權益未見報導（Google News/The Des Moines Register）
 
 #### 2026-12-12
-- **[戰略合作，僅標題可用] Fortune：Daniela Amodei 取得 Nvidia 100 億美元投資，同時仍與 Jensen Huang 在晶片賣不賣中國一事上角力**：投資性質與角力進展均未見細節，見下方「這些數字是誰說的」；出口管制面見 [[topics/anthropic-government-policy]]（Google News/Fortune）
+- **[戰略合作，僅標題可用] Fortune：[[entities/daniela-amodei|Daniela Amodei]] 取得 Nvidia 百億投資，續與 [[entities/jensen-huang|Jensen Huang]] 角力晶片賣中國**：細節未見，見「這些數字是誰說的」（Google News/Fortune）
 
 #### 2026-12-11
 - **[收購，僅標題可用] The Information：報導 Anthropic 的 M&A 流程強調「文化契合度」，與 Vercel、Plaid 的 IPO 步驟一同提及**：具體收購案例與評估標準細節未見報導（Google News/The Information）

@@ -5,18 +5,18 @@ type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
+last_news_update: "2026-12-19"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 34
-attribution_count: 197
-attribution_last: "2026-12-18"
+attribution_count: 203
+attribution_last: "2026-12-19"
 top_source: "github-issues"
-pending_count: 19
+pending_count: 20
 pending_overdue: 0
 pending_next_review: "2026-12-21"
 pending_signalled: 1
@@ -34,11 +34,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-19
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-18）
-> 新增兩則：🔐 組 Desktop macOS 登入循環（#22685）、🧠 組 GitHub 官方自動關閉機制回報（#87647，官方 11-26 已回應排除 has repro／data-loss／high-priority）；KaTeX regression（#65632）互動數更新。
+> **最新動態**（2026-12-19）
+> 新增兩則：🧠 組 adaptive thinking 文字區塊遭靜默丟棄（#74260）、🔌 組 Windows Git Bash 反斜線減半（#85856）；#18170／#5674／#20298／#2544 互動數更新；#76727 補掛 ❓ 待查證追蹤。
 
 ---
 
@@ -159,8 +159,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Bedrock 20 MB（故媒體稱「Bedrock 的 6.4 倍」與 128/20 吻合），Anthropic 營運的 AWS／Google Cloud／Foundry 為 32 MB。
     - 媒體（FourWeekMBA、Startup Fortune，2026-10-30）所稱「由 32 MB 升至 128 MB」的升級時點官方文件未載（來源：[API overview](https://platform.claude.com/docs/en/api/overview)，查證 2026-11-21）
 
-### 🧠 行為與品質（90 條未修復、4 條已修復、1 條拒修、9 條查無官方）
+### 🧠 行為與品質（91 條未修復、4 條已修復、1 條拒修、9 條查無官方）
 
+- 🔴 **未修復**｜**adaptive thinking 下，文字區塊緊接更多 thinking 會被靜默丟棄、不進 transcript JSONL（issue #74260，36 留言、31 讚，2.1.201／fable-5，2026-12-18）**：終端機 TUI 與雲端橋接子 session 皆可重現；靠 transcript 追蹤行為的人會受影響；官方尚未回應。
 - 🔴 **未修復**｜**社群測試工具 RuleCheck 量化實測：18 條規則中 14 條『有無 CLAUDE.md／AGENTS.md』得分相同（Show HN，2 分，2026-12-10）**：與 #2544、#53223、#90542 同一限制的獨立量化驗證；單一低互動來源、測試方法未見詳述，官方未回應。
 - 🔴 **未修復**｜**透過 Task tool 啟動的 sub-agent 回報 Write／Edit／MultiEdit 建立檔案成功，檔案實際未寫入檔案系統（GitHub issue #4462，累積 41 則留言、31 個讚，2026-11-27）**：靠 sub-agent 代寫檔案的人，動手前宜自行核對檔案是否真的存在；官方尚未回應。
 - 🔴 **未修復**｜**700 行 CLAUDE.md 規則契約被整套忽視：9 個捏造理由、過期狀態當現狀、驗收步驟被跳過（issue #90542，29 留言，Opus 5，2026-11-24）**：與 #2544（規則不具強制力）同類但記錄單次具體失效模式；官方尚未回應。
@@ -212,7 +213,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**德文變音符號（ä、ö、ü）在輸出中隨機被替換為 ASCII 拼寫，如 ä→ae（GitHub issue #14131，累積 45 則留言、26 個讚，2026-10-12 互動數更新）**：使用者回報 Claude Code 輸出中德文變音符號會不定期被替換為對應的 ASCII 拼寫；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：開放 Claude 直接寫入／更新專案檔案的權限模式（GitHub issue #16550，累積 39 則留言、82 個讚，2026-10-11 互動數更新）**：使用者呼籲提供讓 Claude 可直接寫入或更新專案檔案的權限模式，而非只能建議內容讓使用者手動貼上；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**`autoAllowBashIfSandboxed: true` 仍可被含 shell expansion 的指令繞過（GitHub issue #43713，累積 41 則留言、84 個讚，2026-10-11）**：沙箱自動放行保證不成立；與 #39523、#36168 同屬權限自動化失效但設定項不同，暫分列；應手動複核含特殊語法的指令；官方尚未回應。
-- 🔴 **未修復**｜**CLAUDE.md 標記為強制的規則在多個 repo 中持續被忽略（GitHub issue #2544，累積 36 則留言、45 個讚，問題溯至 2025-06，2026-11-27 互動數更新）**：與既有「CLAUDE.md 為 candidate-context 而非強制系統提示」（05-10 社群發現）同屬此現象成因；仰賴強制規則的團隊應加人工複核；官方尚未回應。
+- 🔴 **未修復**｜**CLAUDE.md 標記為強制的規則在多個 repo 中持續被忽略（GitHub issue #2544，累積 40 則留言、45 個讚，問題溯至 2025-06，2026-12-19 互動數更新）**：與既有「CLAUDE.md 為 candidate-context 而非強制系統提示」（05-10 社群發現）同屬此現象成因；仰賴強制規則的團隊應加人工複核；官方尚未回應。
 - 🔴 **未修復**｜**Fable 5 高風險資安／程式碼審查請求自 2026-07-02 起由 Defense in Depth 分類器導向 Opus 4.8 執行，上線首日曾誤攔合法安全審查請求**：送出資安或程式碼審查類請求的人可能遭分類器誤判、被靜默換模型執行。事件全貌、你的選項與承諾追蹤見 [[topics/anthropic-government-policy]]。
 - **fork subagent 的上下文重送與 cache 行為**（Reddit r/ClaudeCode，2026-08-27 報導；查證日 2026-10-17，來源：[prompt caching 官方文件](https://code.claude.com/docs/en/prompt-caching)、[sub-agents 文件](https://code.claude.com/docs/en/sub-agents)）：
   - 官方寫明 Claude Code 每次請求都重送完整上下文（模型不跨請求記憶），靠前綴快取以較低 cache 讀取價計費；對所有請求成立，非 fork 獨有。
@@ -257,7 +258,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Thinking summaries 在 Opus 4.7 消失，harness 未設定 `display: "summarized"`（GitHub issue #49268，累積 49 則留言、78 個讚，首見 2026-07-17，Claude Code v2.1.111，2026-07-21 10:45 UTC 留言數更新）**：使用者改用 Opus 4.7 後思考摘要不再顯示，追查發現 harness 呼叫 extended-thinking API 時未設定 `display: "summarized"` 參數，屬 harness 端設定缺失而非模型行為變化；與既有「Opus 4.7 thinking summaries 未在 VS Code 擴充套件正確渲染」（issue #49322）同屬 thinking summary 顯示問題但根源不同，暫分列追蹤；官方尚未回應。見 [[entities/opus-4-7]]。
 - 🔴 **未修復**｜**功能請求：關閉輸入框貼上文字自動收合為 `[Pasted text #N +X lines]`（GitHub issue #23134，累積 58 則留言、199 個讚，首見 2026-07-16，2026-12-02 互動數更新）**：使用者希望能關閉輸入框將多行貼上文字自動收合顯示的行為，保留原始貼上內容的可視性；官方尚未回應或提供設定選項。
 - ✅ **已恢復（限時到 2027-01-03）**｜**社群請願恢復已移除的 `/buddy` 功能（GitHub issue #45596，267 則留言、2,136 個讚，12-16 更新）**：4/9 隨 v2.1.97 移除；官方發行紀錄 12-15 寫「/buddy is back」，Pro、Max、Ultra 可用到 1 月 3 日，細節見 [[feature-radar]]。
-- 🔴 **未修復**｜**終端機複製夾帶多餘縮排與行尾空白（GitHub issue #18170，累積 136 則留言、294 個讚，首見 2026-07-08，2026-09-22 互動數更新）**：從 Claude Code 終端機複製文字（段落或程式碼區塊）時會夾帶前導縮排與行尾空白，影響貼上至其他編輯器或文件時的格式整潔；官方尚未回應。
+- 🔴 **未修復**｜**終端機複製夾帶多餘縮排與行尾空白（GitHub issue #18170，累積 141 則留言、312 個讚，首見 2026-07-08，2026-12-19 互動數更新）**：從 Claude Code 終端機複製文字（段落或程式碼區塊）時會夾帶前導縮排與行尾空白，影響貼上至其他編輯器或文件時的格式整潔；官方尚未回應。
 - 🔴 **未修復**｜**AskUserQuestion 60 秒逾時自動代答（GitHub issue #73125，累積 414 個讚，2026-09-10 更新）**：逾時未回應會自動代答並繼續執行，可能略過決策分岔點；官方確認為刻意設計（v2.1.198），非 bug，尚無可調逾時設定。討論見 [[topics/community-tech-discussions]]。
 - 🔴 **未修復**｜**功能請求：READ 工具未標示目前正在讀取哪一個檔案（GitHub issue #21151，累積 134 則留言、185 個讚，2026-07-17 首次記錄，2026-11-01 互動數更新）**：使用者反映執行 READ 工具讀取檔案時，介面未顯示目前正在讀取的具體檔案名稱，多檔案讀取情境下難以追蹤進度；官方尚未回應或提供設定選項。
 - 🔴 **未修復**｜**功能請求：新增選項常駐顯示 Claude 的思考過程（GitHub issue #8477，累積 93 則留言、356 個讚，2026-07-17 首次記錄，2026-08-17 互動數更新）**：使用者希望新增設定選項讓 Claude 的 thinking／推理過程預設常駐顯示，而非需要每次手動展開或依賴目前的摘要呈現；官方尚未回應或排入路線圖。
@@ -293,7 +294,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 查證確認：該 issue 2026-06-19 由 `github-actions[bot]` 自動關閉並標 `state_reason: not_planned`，全程無官方／協作者留言，屬 stale-issue 自動關閉而非人工判定拒修。
 - 🔴 **未修復**｜**Fable 5 advisor（Opus 4.8 主模型）跨全部 session 持續顯示「unavailable」（GitHub issue #73365，累積 87 則留言、176 個讚，首見 2026-07-10，2026-08-10 互動數更新，v2.1.198 起出現）**：使用者回報自 v2.1.198 起，搭配 Opus 4.8 作為主模型時，Fable 5 advisor 功能在所有 session 中皆顯示無法使用；官方尚未回應。Advisor 功能面涉及 Fable 5 模型行為，另見 [[entities/fable-5]]。
 
-### 📂 Session 與資料管理（33 條未修復、2 條已修復、3 條拒修、1 條查無官方）
+### 📂 Session 與資料管理（32 條未修復、2 條已修復、3 條拒修、1 條查無官方、1 條待查證）
 
 **Session 保存與記憶生命週期（彙整，細節見各原條目）**
 
@@ -311,8 +312,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 備註：與既有跨 session 持久記憶（⛔ #14227）同屬記憶延續性缺口，但聚焦多人共享而非單人跨 session，暫分列。
 - 🔴 **未修復**｜**功能請求：讓 Claude 可在自動化工作流程中視狀況自行呼叫 `/compact`（conditional /compact，GitHub issue #19877，累積 26 則留言、25 個讚，2026-11-15）**：跑長時間自動化流程、常被 context 塞滿打斷的人目前只能靠人手動觸發；官方尚未回應。
   - 備註：與既有 `/compact` 檔案化摘要訴求（#17428）同屬 compact 機制缺口，但聚焦自動觸發而非儲存格式，暫分列。
-- 🔴 **未修復**｜**功能請求：同一 repo、同一份共用工作樹下，多個互不相知啟動的 Claude Code session 缺乏第一方跨 session 協調機制（GitHub issue #76727，累積 28 則留言，2026-12-14）**：常同時對同一份程式碼開多個 session 的人，目前只能自行想辦法避免互相覆蓋；官方尚未回應。
+- ❓ **待查證**（標 2026-12-19｜查 76727、共用工作樹｜複 2027-01-02）｜**功能請求：同一 repo 共用工作樹下，多個 session 缺乏跨 session 協調機制（issue #76727，28 留言，2026-12-14）**：同時開多個 session 的人只能自行避免互相覆蓋；官方是否已回應待查證。
   - 與跨機器多 agent 協作（#28300）、已修復的跨 session 傳訊（#24798）同屬多 session 協調缺口，但聚焦同機共享工作樹，暫分列。
+  %% 開發實務記者轉知（H-b554e3，2026-12-19）：issue #76727 已寫入 [[topics/coding-workflow-guide]] 第 2a 段；官方對本 issue 有回應時，一併通知開發實務記者同步更新手冊 %%
 - 🔴 **未修復**｜**功能請求：把 claude.ai 網頁版對話的上下文帶進 Claude Code 繼續工作（GitHub issue #13843，累積 30 則留言、174 個讚，2026-11-07）**：目前只能手動複製貼上；與跨 session 交接（#11455）、CLI／Desktop 對話同步（#28791）同屬延續性缺口，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：`/compact` 改為檔案化摘要並可選擇性還原（GitHub issue #17428，累積 45 則留言、117 個讚，2026-10-31）**：提議參考 Cursor 的 Dynamic Context Discovery，把摘要存成檔案、需要時再還原細節；官方尚未回應。
   - 備註：候選：記憶／context 格式取向，尚非有名字有規格的 format。
@@ -427,8 +429,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔴 **未修復**｜**Cowork 顯示「Failed to start Claude's workspace」，VM service not running，重開機後依然（GitHub issue #27801，73 則留言、42 個讚，快照 2026-11-21）**：Windows 另有多起 Cowork VM 啟動失敗，見下方「平台相容性」組的 Windows 說明；官方尚未回應。
 
-### 🔌 平台相容性（111 條未修復、3 條已修復、3 條查無官方）
+### 🔌 平台相容性（112 條未修復、3 條已修復、3 條查無官方）
 
+- 🔴 **未修復**｜**Windows 上用 Git Bash 時，Bash 工具送出指令前會把連續反斜線減半，根因為 MSVCRT 與 MSYS2 命令列編碼不一致（GitHub issue #85856，累積 28 則留言、27 個讚，2026-12-18）**：在 Windows 上靠 Git Bash 跑含反斜線路徑的指令會被靜默改寫；官方尚未回應。
 - 🔴 **未修復**｜**Claude Desktop 在 Windows 上每次啟動皆生成一個 1.8GB Hyper-V 虛擬機，即使只是純聊天也一樣（GitHub issue #29045，累積 31 則留言、81 個讚，2026-12-14）**：只拿 Claude Desktop 聊天、在意開機資源被吃掉的人會直接撞到；官方尚未回應。
 - 🔴 **未修復（regression）**｜**claude.ai Projects 改版強制轉換 classic chat projects、無退出選項（GitHub issue #101369，累積 32 則留言、26 個讚，2026-12-13）**：原本彼此獨立、各自帶指令的封閉對話資料夾被強制轉換成新版 Projects，無法保留舊版結構；官方尚未回應。
 - 🔴 **未修復**｜**Bun v1.3.5 在 Windows 上因「integer does not fit in destination type」整數轉型錯誤崩潰，安裝與啟動皆無法完成（GitHub issue #18567，累積 41 則留言、15 個讚，2026-11-29）**：在 Windows 上搭 Bun 跑 Claude Code 相關工具鏈的人會直接撞到；官方尚未回應。
@@ -540,7 +543,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**進程記憶體洩漏，增長至 120GB+ 遭 OOM Killed（GitHub issue #4953，累積 98 則留言、80 個讚，2026-12-10 互動數更新）**：Claude Code 進程持續增長至 120GB 以上記憶體，最終遭系統 OOM killed，屬嚴重穩定性缺陷；長時間執行或大型專案場景風險較高，官方尚未回應或說明成因。
 - 🔴 **未修復**｜**獨立個案：虛擬記憶體洩漏至 129GB，拖垮整機並導致當機（GitHub issue #11315，累積 66 則留言、58 個讚，2026-09-19 首見，2026-10-12 互動數更新）**：與上則 #4953 同屬記憶體洩漏症狀但為獨立回報，暫分列追蹤；官方尚未回應。
 - 🔴 **未修復**｜**macOS 26.5.1 核心記憶體區洩漏，約 20GB 時 panic，洩漏速率隨 agent 負載升高（GitHub issue #66020，累積 35 則留言，2026-11-25）**：與 #4953、#11315 同屬洩漏症狀但發生在核心層、限定該版本，暫分列；官方尚未回應。
-- 🔴 **未修復**｜**macOS 持續性 ECONNRESET 連線錯誤（GitHub issue #5674，累積 54 則留言、54 個讚，首見 2026-07-06，2026-09-21 互動數更新）**：僅在 macOS 上出現的持續性連線中斷問題（ECONNRESET），連線中斷導致任務被打斷，Windows 環境未見同樣狀況，疑為平台特定的網路層處理差異；官方尚未回應。
+- 🔴 **未修復**｜**macOS 持續性 ECONNRESET 連線錯誤（GitHub issue #5674，累積 55 則留言、55 個讚，首見 2026-07-06，2026-12-19 互動數更新）**：僅在 macOS 上出現的持續性連線中斷問題（ECONNRESET），連線中斷導致任務被打斷，Windows 環境未見同樣狀況，疑為平台特定的網路層處理差異；官方尚未回應。
 - 🔴 **未修復**｜**Linux 上持續產生 Windows 換行（CRLF）檔案（GitHub issue #2805，累積 52 則留言、35 個讚，首見 2026-07-06，2026-08-25 互動數更新）**：即便 CLAUDE.md 已明確指示使用 LF 換行，Claude Code 在 Ubuntu Linux 上仍持續產生 CRLF 換行的檔案，跨平台團隊協作時易引發不必要的 diff 雜訊；官方尚未回應。
 - 🔴 **未修復**｜**Windows 執行工具時主控台視窗閃爍（GitHub issue #14828，累積 66 則留言、38 個讚，首見 2026-07-06，2026-11-13 互動數更新）**：Windows 版執行工具時主控台視窗會反覆閃爍，影響使用體驗，官方尚未回應。
 - 🔴 **未修復**｜**mapped drives / OneDrive 專案對話歷史無法保存（GitHub issue #14088，累積 39 則留言、13 個讚，2026-07-06）**：存放在網路磁碟機或 OneDrive 路徑下的專案，對話歷史無法正確保存，可能與路徑格式或雲端同步鎖定機制衝突；官方尚未回應。
@@ -580,7 +583,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Claude in Chrome 自 2026-09-18 起在 reddit.com 與 redd.it 上所有工具都被「safety restrictions」擋下，9/17 前正常（GitHub issue #95326，累積 28 則留言、39 個讚，2026-10-31）**：用 Claude in Chrome 讀 Reddit 的人拿不到頁面；官方未回應。
 - 🔴 **未修復**｜**功能請求：Claude in Chrome 支援以分頁群組隔離多個獨立 session（Multi-Session Support，GitHub issue #15193，累積 31 則留言、41 個讚，2026-12-13）**：目前整個瀏覽器共用同一個 session 狀態；習慣開多個分頁群組同時跑不同任務的人會受限；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**Claude in Chrome 擴充套件在 macOS 上的 Microsoft Edge 切換或開新分頁時側邊面板會自動關閉（GitHub issue #30873，累積 37 則留言、47 個讚，2026-11-22）**：在 macOS 用 Edge 搭配此擴充套件的使用者，操作分頁會中斷側邊面板顯示；官方尚未回應。
-- 🔴 **未修復**｜**Claude in Chrome 瀏覽器擴充功能無法連接本機 Claude Code CLI（GitHub issue #20298，累積 51 則留言、41 個讚，環境：Claude Code v2.1.17，2026-08-12）**：使用者回報 Claude in Chrome 瀏覽器擴充功能無法與本機執行的 Claude Code CLI 建立連線；官方尚未回應。
+- 🔴 **未修復**｜**Claude in Chrome 擴充功能無法連接本機 Claude Code CLI（issue #20298，52 留言、41 讚，v2.1.17，2026-08-12，12-19 互動更新）**：擴充功能連不上本機 CLI；官方尚未回應。
 
 ### 🌐 服務穩定性（15 條未修復、15 條已修復）
 

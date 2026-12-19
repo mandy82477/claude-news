@@ -4,17 +4,17 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-18"
-last_news_update: "2026-12-18"
+last_updated: "2026-12-19"
+last_news_update: "2026-12-19"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 17
-attribution_count: 66
-attribution_last: "2026-12-18"
+attribution_count: 70
+attribution_last: "2026-12-19"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
@@ -33,13 +33,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-18
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-19
+**最後新聞更新：** 2026-12-19
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-18）
-> - **桌面版文件**：新增「Move a chat to Claude Code」搬移對話說明（Add the chat／Move the chat 兩種方式）與整合終端機改寫段，另明確說明聊天副本的本機留存與刪除方式。
-> - **Quick Write（口述打字，beta）**：Claude Desktop 新增口述輸入，說的話轉文字打在其他 App 游標處，開放 Free／Pro／Max／Ultra 方案。
+> **最新動態**（2026-12-19）
+> - **桌面版文件**：新增 auto mode 安全分類器審查 Claude 在外部頁面寫入動作（如打字）的說明，Bypass permissions 模式下 v2.1.345+ 可跳過。
+> - **MCP**：Claude 現可直接讀懂 MCP connector 回傳的圖片，不必先轉成文字描述；MCP 伺服器技能隨 v2.1.353 轉正式發布（脫離 beta）。
+> - **self-hosted Agent Proxy 進入 beta**：自架 runner 的 session 可透過這支 Linux 代理存取內部 API／工具，不必把服務憑證交給 session。
 
 ---
 
@@ -55,7 +56,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **CLAUDE.md** — 專案級別的 AI 指令設定
 - **Hooks** — 在特定事件前後注入自定義邏輯（如：修改代碼後強制跑測試）
 - **Skills** — 可複用的任務封裝單元，Claude 透過描述自動觸發；官方產品線與生態詳見 [[entities/claude-skills]]
-- **MCP 伺服器技能（beta，v2.1.332）** — 從 MCP 伺服器讀取技能，`/` 選單顯示為 `server:skill`，其他技能名稱不受影響（[Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)）
+- **MCP 伺服器技能（v2.1.332 beta → v2.1.353 正式發布）** — 從 MCP 伺服器讀取技能，`/` 選單顯示為 `server:skill`，其他技能名稱不受影響（[v2.1.332 Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)、[v2.1.353 Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)）
+- **MCP 工具結果支援圖片**（Help Center release notes 12-17 公告、SDK sdk-v1.23.0／v2.23.0 同步，2026-12-19 查證）：Claude 可直接讀懂 MCP connector 回傳的圖片，不必先轉成文字描述才能處理。
 - **`/skill-doctor`**（v2.1.252+，查證日 2026-09-25，[官方 skills 文件](https://code.claude.com/docs/en/skills)）— 列出每個 skill 的 context 成本與叫用次數、標出從未叫用的並說在哪關；報告在 `/plugin` Stats 頁。只算用量，不評內容
   - 不含 bundled／enterprise skills；Remote Control 連線與跳過 feature-flag 抓取的 session 不可用
 - **Agent Teams** — 多 agent 協作，目前僅支援 Claude 實例（社群已有 workaround）
@@ -165,6 +167,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - Claude 建議的任務：本頁尚無對應的時序條目。
 
 **Auto mode availability**
+- 12-19：安全分類器（safety classifiers）審查 auto mode 下 Claude 在外部頁面的寫入動作（如打字），各權限模式皆審查；Claude Code v2.1.345+ 可在 Bypass permissions 模式跳過審查，細節見時序。
 - 10-21：桌面版文件新增 Auto mode availability 小節。
 - 09-02：Auto mode 開放所有 Anthropic API 使用者，需 Opus 4.6／Sonnet 4.6 以上（見「開發者須知」）。
 
@@ -200,6 +203,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-19）：桌面版文件字數由 154,043 增至 154,120，新增 2 段。
+  - **新增內容**：auto mode 可用時，安全分類器會審查 Claude 在外部頁面上的寫入動作（如打字），各權限模式皆審查；Claude Code v2.1.345 以上可在 Bypass permissions 模式跳過此審查（原文截斷，[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-18）：桌面版文件字數由 152,582 增至 154,043，新增 7 段、移除 1 段。
   - **新增內容**：新增「Move a chat to Claude Code」一節——把聊天搬進 Claude Code session，分 Add the chat（保留原聊天）、Move the chat（移走）兩種方式；Claude Code 會在本機存一份聊天副本，說明資料保留與刪除方式；整合終端機說明改寫（[原文](https://code.claude.com/docs/en/desktop.md)）。
   - 移除段落為舊版整合終端機說明文字，已改寫為新版本（非功能移除）。
@@ -410,6 +415,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ## 開發者須知
 
+- **The self-hosted Agent Proxy for Claude Code 進入 beta**（2026-12-18 Claude Changelog）：跑在自架 runner 與你呼叫的內部服務之間的 Linux 程式，核可請求並代為注入憑證，session 不需取得真實憑證；見[官方公告](https://claude.com/changelog/proxy-for-self-hosted-claude-code)。
+  - 文件索引同日新增 8 頁：憑證設定、送往 Anthropic 的資料範圍、正式部署、request hooks／redaction 等。
 - **官方文件更新**（2026-12-06）：Help Center release notes 新增「為組織控管行動版 app 存取權」（12-02）與「用 Terraform 管理 Claude Platform」（12-03）兩頁管理功能說明（僅標題可用，操作細節未載）。
 - **官方文件更新**（2026-11-11）：文件索引（[llms.txt](https://code.claude.com/docs/llms.txt)）移除 25 頁每週頁面，起點為 Week 13（2026-03-23～27），其餘頁名日報未列全。本站引用的 whats-new 週報連結（如 W33、W34）是否仍可開啟未驗證。
 - **官方文件更新**（2026-10-16）：文件索引新增 6 頁 Code Review 細項文件（用量費用、自訂設定、本機 `/code-review`、PR 讀取與請求審查、設定教學、疑難排解），呼應 Code Review 功能同日轉為正式發布（GA），詳見 [[feature-radar]]（[索引](https://code.claude.com/docs/llms.txt)）。

@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 15
-attribution_count: 16
-attribution_last: "2026-12-18"
+attribution_count: 17
+attribution_last: "2026-12-19"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -32,10 +32,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-19
 
-> **Multi-agent 架構新增一則：雙 Claude 實例分工實作與驗證，一週完成原估兩年的逆向工程**（2026-12-18）
-> 開發者用一個負責實作、一個負責驗證比對的 Claude 實例組合，重現 Apple IIe ROM（99% 相容、MIT 授權），原本預期要約百萬美元、數名工程師、兩年才做得到。
+> **Agent 規模化新增一則：桌面 GUI 同時管理數十個 Claude Code／Codex agent，各自獨立 worktree**（2026-12-19）
+> savannahfeder/agentbox：免費開源桌面應用，支援「像收信一樣逐一回覆」與看板視圖兩種操作方式管理並行 agent；GitHub Search 501 星。
 
 ---
 
@@ -152,6 +152,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### savannahfeder/agentbox：桌面 GUI 同時管理數十個 Claude Code／Codex agent，各自獨立 git worktree（2026-12-19）
+
+- **主線：** 並行規模
+- **核心模式：** 桌面 GUI 應用，可同時執行數十個 Claude Code 與 Codex agent，各自在獨立 git worktree 中運作；介面提供「像收信一樣逐一回覆」與看板視圖兩種操作方式；免費、開源，沿用既有訂閱方案額度；GitHub Search 501 星。
+- **與既有模式的關係：** 補上「Agent 規模化」一個桌面 GUI 並行管理取向——既有做法多為原生應用或命令列（[[topics/community-multi-agent#2026-12]]），本則用信箱與看板兩種心智模型降低操作門檻；主線填並行規模。
+- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；「看板視圖」與「像信箱回覆」兩種操作模式的實際介面細節未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/savannahfeder/agentbox)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者工具，尚無社群採用回饋數據）
 
 #### Show HN: 99% 相容、MIT 授權的 Apple IIe ROM cleanroom 複刻——兩個 Claude 實例分工實作與驗證（2026-12-17）
 

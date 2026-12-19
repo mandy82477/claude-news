@@ -5,16 +5,16 @@ type: "person"
 status: "active"
 domain: "👤 人物"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-16"
+last_news_update: "2026-12-19"
 status_main: "active"
-days_since_news: 3
+days_since_news: 0
 parent: null
 children: "['entities/dario-amodei-archive']"
 page_role: "hub"
-days_since_news_subtree: 3
-inbound_links: 44
-attribution_count: 94
-attribution_last: "2026-12-16"
+days_since_news_subtree: 0
+inbound_links: 45
+attribution_count: 95
+attribution_last: "2026-12-19"
 top_source: "google-news"
 pending_count: 9
 pending_overdue: 0
@@ -35,18 +35,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-16
+**最後新聞更新：** 2026-12-19
 
 > **Fortune 評論內容已查實**（2026-08-24，2026-09-20 查證）
 > [Fortune 評論文章](https://fortune.com/2026/08/25/airline-industry-dario-amodei-ai-distrust-safety-association/)論點：Amodei 陷入公關界熟知的「問題聯想」陷阱——航空業數十年前即學到絕不把「safety」一詞用於行銷素材；信任必須來自長期行為紀錄，而非訊息傳播本身，航空業的信任是靠多年無趣但扎實的安全紀錄建立，不是靠強調重視安全的行銷活動。文章脈絡：Amodei 因不滿 OpenAI 不夠重視安全而出走創立 Anthropic，如今自家公司也在創辦使命與商業壓力間拉扯。
 
-> **今日動態**（2026-12-16）
-> - **流氓 AI 示警延伸**：Axios 報導警告「流氓 AI」最快 2027 年可能接管網路，延續 09-13「AI 群體行為」示警並收斂時間點
-> - **2027「狂野一年」追蹤**：Business Insider 跟進同一未具名「Anthropic 共同創辦人」示警，稱 Musk 表示同意；身分仍待查（⟨Q-03⟩）
+> **今日動態**（2026-12-19）
+> Business Insider（12/18）報導 Amodei 稱思考 Claude 時會想到黃金獵犬，僅標題可用，語境未載。
 
 ---
 
 ## 現況
+
+2026-12-18，Business Insider 報導 Amodei 稱想到 Claude 時會想到黃金獵犬，僅標題可用，語境未載。
 
 2026-12-16，Axios 報導 Anthropic 執行長 Dario Amodei 警告「流氓 AI」（rogue AI）最快 2027 年可能接管網路，延續 09-13「AI 群體行為」恐於 6–12 個月內危及網路安全的示警並收斂時間點（僅標題可用，風險論辯脈絡見 [[topics/recursive-self-improvement]]）。同日 Business Insider 跟進一則未具名「Anthropic 共同創辦人」示警：2027 年將是「狂野的一年」、籲耶誕假期多休息，Elon Musk 公開表示同意；是否指本人仍未具名（⟨Q-03⟩，另見 [[entities/daniela-amodei]]）。
 
@@ -58,6 +59,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
+| 2026-12-18 | Business Insider：稱思考 Claude 時會想到黃金獵犬，僅標題可用，語境未載 | Google News／Business Insider |
 | 2026-12-16 | Axios：警告「流氓 AI」最快 2027 年可能接管網路，延續 09-13 群體行為示警並收斂時間點（僅標題可用） | Google News／Axios |
 | 2026-12-16 | ❓ 待查證 ⟨Q-03⟩｜Sky News／BI：「Anthropic 共同創辦人」預測 2027 AI 力道，Musk 附和，未具名 | Google News／Sky News、Google News／Business Insider |
 | 2026-12-15 | ❓ **待查證**（標 2026-12-15｜查 Person of the Year、grant｜複 2026-12-29）｜**TIME 高層投資指控**：單一來源，未見查證 | Hacker News（轉載 Gadget Review）|
@@ -188,6 +190,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ## 參考來源
 
+- [Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever - Business Insider](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjRvZTRMUDhPdXhwZkF0Q05QLUN4eHdDV0pfaFliWmt0QWhGTDZ3dHFRUk9keWZJT3RlVXFseDBzcHFzbEM0Q1kzTnkzYS1FU0hnQ0hqaXVnSGJNR3dzQlhOaVNQem9aTFZLNFU3bE9sWjV5cWtCZ2syNzdIbjhGQVdnaUh4MXVOR3RBd3pNSVJIYnd6c3M5OXdIM24zOVVRbk1EUnV0TXE2RkFVRGdHMjFXclgwQQ?oc=5) — Google News／Business Insider，2026-12-18 10:09 UTC（僅標題可用，語境未載）
 - [Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5) — Google News／Axios，2026-12-15 14:37 UTC（僅標題可用，延續 09-13 群體行為示警）
 - ['Get some sleep over Christmas': Anthropic cofounder warns of a wild ride in 2027, and Elon Musk agrees - Business Insider](https://news.google.com/rss/articles/CBMikgFBVV95cUxPem14bnVHSnNSTTZFdU1xLVFyLWxjT1BXcU5EcmJLYUd1cGRGQXRmNGxVcmxQV19Ld2hEMjhkR3RwdGZNcHZ4SUEtODZWY1FFVExQT3pxbGlTS3lZOWhKOFZVSlRuX1I2SjRZYVQ1aTJZdWVvOUFNcnQzckpBTzNHa1RHcUNBdk5KSWI2YzhGd01sUQ?oc=5) — Google News／Business Insider，2026-12-16 11:56 UTC（僅標題可用，未具名是否指本人）
 - [TIME's CEO Reportedly Invested In Anthropic Before Naming Amodei Person Of The Year - Gadget Review](https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant) — Hacker News（轉載 Gadget Review），2026-12-15 07:26 UTC（僅單一來源；懸置標記見 2026-12-15 條目）
@@ -291,6 +294,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ### 2026-12
 
+- 2026-12-18：Business Insider 報導 Amodei 稱想到 Claude 時會想到黃金獵犬，僅標題可用，語境未載（來源：Google News／Business Insider）
 - 2026-12-16：Axios 報導 Amodei 警告「流氓 AI」最快 2027 年可能接管網路，延續 09-13「AI 群體行為」示警並收斂時間點（僅標題可用）（來源：Google News／Axios）
 - 2026-12-16：❓ **待查證**（標 2026-12-15｜查 Sky News、2027｜複 2026-12-29｜訊 2026-12-16）｜**身分未確認**：BI 跟進同一未具名共同創辦人示警，Musk 附和（⟨Q-03⟩，另見 [[entities/daniela-amodei]]）（來源：Google News／Business Insider）
 - 2026-12-15：❓ **待查證**（標 2026-12-15｜查 Person of the Year、grant｜複 2026-12-29）｜**TIME 高層投資指控**：Gadget Review 稱 TIME 執行長提名前已投資 Anthropic，單一來源（HN 轉載）

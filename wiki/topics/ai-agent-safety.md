@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-15"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 0
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 144
-attribution_count: 317
-attribution_last: "2026-12-15"
+attribution_count: 320
+attribution_last: "2026-12-19"
 top_source: "google-news"
 pending_count: 4
 pending_overdue: 1
@@ -29,13 +29,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-15
+**最後新聞更新：** 2026-12-19
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-18）
-> - **提示注入新載體**：電子郵件裡可藏指令的 40 種位置遭盤點，延續發票藏指令案例，見 [[topics/ai-agent-safety-prompt-injection]]。
-> - **防守方新增**：EFS 零資料保留 beta、Amazon 用 Claude 驗證後量子加密，見 [[topics/ai-agent-safety-cyber]]。
+> **最新動態**（2026-12-19）
+> - **別家 agent 中招新案例**：Fender 的 AI 購物 agent 被控指令檔案存在提示注入漏洞後重寫該檔案，見 [[topics/ai-agent-safety-injection-defense]]。
+> - **官方三則新公告答不出現有四問**：auto mode 2027-02-16 起改伺服器端安全檢查、瀏覽器工作新增安全表單輸入 PIN／API 金鑰、第三方 Claude 應用新增零資料保留選項，暫列本頁「技術彙整」未歸類。
 ---
 
 ## 摘要
@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-18 |
-| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-15 |
+| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-19 |
 | [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-15 |
 | [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-18 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
@@ -158,6 +158,27 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
 
 %% 2026-12-05 分派（3 則全清）：IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）→ [[topics/ai-agent-safety-cyber]]（前者屬模型層防護被繞過的濫用能力線，後者屬官方非資安的安全政策表態，皆合四問第②條）；Gray Swan 作弊測試（12-02）→ [[topics/ai-eval-boundary-incidents]]（評測中的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍）。三則的懸置標記隨條目搬到新家，複查日不動 %%
+
+#### Claude Changelog：auto mode 自 2027-02-16 起須伺服器端安全檢查，用戶端檢查屆時停止運作（2026-12-19 新增，官方一手）
+
+- **揭露來源**：Claude Changelog（12-18 18:54 UTC），官方一手，互動 0
+- **核心主張**：官方公告稱，自 2027-02-16 起 auto mode 將改採伺服器端安全檢查，現行用戶端檢查屆時停止運作；須將 Claude Code 更新至 2.1.345（或更新版本）、Claude Desktop 更新至 19.9903.1（或更新版本）才能繼續使用 auto mode，自架 LLM gateway／proxy 的使用者須自行確認相容性
+- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非既有產品漏洞或帳密被盜事件（這是尚未生效的架構調整，不是攻擊或事件）、非模型網攻能力或防守方放行——屬 auto mode 安全檢查機制由用戶端收回伺服器端的基礎設施變更，本庫尚無對應子頁，暫列未歸類，待週更分派
+- **可信度評估**：官方一手變更公告，距生效尚逾一年，無第三方報導佐證或質疑
+
+#### Claude Changelog：瀏覽器工作新增安全表單輸入 PIN 與 API 金鑰，不必貼進聊天視窗（2026-12-19 新增，官方一手）
+
+- **揭露來源**：Claude Changelog（12-18 12:00 UTC），官方一手，互動 0
+- **核心主張**：官方公告稱，Claude Cowork 內建瀏覽器、Claude in Chrome 與雲端瀏覽器執行瀏覽器工作時，現可用安全表單輸入 PIN 與 API 金鑰，由瀏覽器代為填入頁面，不必再貼進聊天視窗
+- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非既有產品漏洞或帳密盜用事件（這是降低憑證外洩風險的新防護機制，不是攻擊或事件）、非模型網攻能力或防守方放行——屬降低憑證經聊天紀錄外洩風險的產品防護功能，本庫尚無對應子頁，暫列未歸類，待週更分派
+- **可信度評估**：官方一手功能公告，無第三方報導佐證或質疑
+
+#### Security Boulevard：Anthropic 為第三方 Claude 應用程式帶來零資料保留（Zero Data Retention）選項（2026-12-19 新增）
+
+- **揭露來源**：Google News／Security Boulevard（12-19 04:51 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱 Anthropic 為透過 API 整合 Claude 的第三方應用程式帶來零資料保留（Zero Data Retention）選項；涵蓋範圍、啟用方式與是否需企業方案均未見報導
+- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非既有產品漏洞或帳密盜用事件（這是降低資料留存風險的新選項，不是攻擊或事件）、非模型網攻能力或防守方放行——屬企業資料保留政策的產品選項公告，本庫尚無對應子頁，暫列未歸類，待週更分派
+- **可信度評估**：單一來源、僅標題可用、互動 0，訊號強度低
 
 #### Cloud Wars：Anthropic 在 MCP 之上建立治理標準，規範 agent 怎麼存取企業資料（2026-12-15 新增）
 

@@ -3,14 +3,14 @@ page: "topics/recursive-self-improvement"
 kind: "topic"
 status: "ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-18"
-last_news_update: "2026-12-06"
+last_updated: "2026-12-19"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 13
+days_since_news: 0
 parent: null
 children: "['topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 42
 attribution_count: 82
 attribution_last: "2026-11-27"
@@ -28,10 +28,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-18
-**最後新聞更新：** 2026-12-06
+**最後更新：** 2026-12-19
+**最後新聞更新：** 2026-12-19
 
-> **外界端新增兩則：離職部落客具結作證稱公司不值得信任；Jack Clark 稱奇點已自今夏啟動**（2026-12-17）
+> **外界端新增：HN 220 分追問如何幫開源模型補上研究空缺；TechCrunch 稱 Anthropic 想放慢步調、但華爾街押注加速**（2026-12-19）
 > 詳見 [[topics/rsi-warnings-reactions]]。
 ---
 

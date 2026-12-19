@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-15"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 4
+days_since_news_subtree: 0
 inbound_links: 21
-attribution_count: 48
-attribution_last: "2026-12-15"
+attribution_count: 49
+attribution_last: "2026-12-19"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -32,10 +32,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-15
+**最後新聞更新：** 2026-12-19
 
-> **兩款同日出現的 agent 設定檔 linter：agnix 與 skill-validator**（2026-12-15）
-> agnix 驗證 CLAUDE.md／AGENTS.md／SKILL.md／hooks／MCP 並附自動修復；skill-validator 專注 SKILL.md、61 條規則皆附官方文件出處，掃 4,000+ 熱門 skill 發現 100+ 個會把下載內容直接 pipe 進 shell。
+> **新增建築／不動產／職場策略領域 skills 合輯**（2026-12-19）
+> AlpacaLabsLLC/skills-for-architects：Claude Code skills 合輯鎖定建築、不動產與職場策略領域，輸入 /skill-name 即可叫用；GitHub Search 502 星。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
@@ -101,6 +101,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### AlpacaLabsLLC/skills-for-architects：建築、不動產與職場策略領域的 Claude Code skills 合輯（2026-12-19）
+
+- **主線：** —
+- **核心模式：** 一套 Claude Code skills 合輯，鎖定建築、不動產與職場策略（workplace strategy）領域，輸入 `/skill-name` 即可叫用；GitHub Search 502 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集（BeautifulRust 語言、claudeblattman 非技術專業人士等，[[topics/community-skills#2026-12]]）一個「建築／不動產／職場策略」專項取向；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；合輯內各 skill 的具體數量與個別品質未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/AlpacaLabsLLC/skills-for-architects)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊合輯，尚無社群採用回饋數據）
 
 #### agent-sh/agnix 與 skillland-io/skill-validator：兩款同日出現的 agent 設定檔 linter，各自驗證 SKILL.md／CLAUDE.md／hooks／MCP（2026-12-15）
 

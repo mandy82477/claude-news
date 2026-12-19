@@ -4,6 +4,9 @@
 
 **最後更新：** 2026-12-19
 
+> **本日熱度更新**（2026-12-19）
+> 新增 1 條：Claude Code self-hosted Agent Proxy（beta，自架 runner 的 session 存取內部 API／工具不需交出真實憑證，官方文件索引同日新增 8 篇，🔥、⏳ 觀望）。既有條目升格：Claude Code v2.1.332 MCP 伺服器技能已隨 v2.1.353（12-18）轉正式發布，脫離 beta（🔥🔥，⏳ 觀望，試用價值不隨升格自動改）。另新增 ⏰ 倒數中一列：2027-02-16 起 auto mode 僅接受伺服器端安全檢查，用戶端檢查停止運作。三條熱度皆僅 🔥 或 🔥🔥，「⭐ 現在值得跟的三件」維持不動。
+
 > **本日熱度更新**（2026-12-18）
 > 新增 4 條：Quick Write（Claude Desktop beta 口述打字，🔥、⏳ 觀望）、Claude Code v2.1.352（`/code-review --stack`、MCP 單參數 deny/ask 規則、`pluginRedirects`，112 項更新，🔥🔥🔥、⚡ 有條件推薦）、Model router beta（Claude Enterprise，Organization settings > Models 開啟 Auto，🔥、⏳ 觀望）、MCP Tasks beta（Claude Managed Agents，async_tools 設 enabled，🔥、⏳ 觀望）。另把既有「Claude Code 回應 MCP 伺服器事件」補上今天才查到的開啟方式（`CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1`，需 v2.1.345+），不算新條目。三條新熱度皆僅 🔥🔥🔥 或以下，「⭐ 現在值得跟的三件」維持不動。
 
@@ -58,6 +61,7 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Code：self-hosted Agent Proxy**（自架 runner 的 session 存取內部 API／工具不需交出真實憑證） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
 | **Quick Write**（Claude Desktop beta，macOS／Windows／Linux X11 口述打字，Free／Pro／Max／Ultra） | 2026-12-17 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code v2.1.352**（/code-review --stack、MCP 單參數 deny/ask、pluginRedirects，112 項更新） | 2026-12-17 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Model router**（Claude Enterprise beta，Organization settings > Models 開啟 Auto） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
@@ -78,7 +82,7 @@
 | **Security Center**（Enterprise Owner 檢視 chat／Cowork／Claude Code 安全設定） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.340**（self-hosted runner 帳單變更＋lockedEffortLevel＋Code Mode 逾時延長，headless/排程跑 mv 需補允許規則） | 2026-12-08 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude mcp add --web`**（終端機新增遠端 MCP 連接器，僅付費方案；v2.1.335） | 2026-12-03 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Code v2.1.332：MCP 伺服器技能**（beta，`/` 選單顯示 `server:skill`；同版新增 PreSkillShellCommand hook） | 2026-11-25 | 🔥🔥 | ⏳ 觀望 | Beta（技能）／正式發布（hook） |
+| **Claude Code v2.1.332→v2.1.353：MCP 伺服器技能**（`/` 選單顯示 `server:skill`；同版新增 PreSkillShellCommand hook；12-18 轉正式發布脫離 beta） | 2026-11-25（12-18 轉正式發布） | 🔥🔥 | ⏳ 觀望 | 正式發布 |
 | **檔案傳送／儲存＋已連接應用程式**（beta，雙向交換檔案） | 2026-11-25 | 🔥 | ⏳ 觀望 | Beta |
 | **Artifact 安裝為獨立應用程式**（beta，可裝到 Mac／Windows 成獨立視窗 app；11-26 起免費方案亦可安裝） | 2026-11-24 | 🔥🔥🔥🔥 | ⏳ 觀望 | Beta（Mac／Windows，含免費方案） |
 | **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
@@ -248,6 +252,7 @@
 
 | 日期 | 事件 | 到期後 | 你該做的決定 |
 |------|------|--------|------|
+| 2027-02-16 | auto mode 改僅接受伺服器端安全檢查，用戶端檢查停止運作（[官方公告](https://claude.com/changelog/auto-mode-changes-february-16)，2026-12-18） | 未更新者 auto mode 功能可能受影響 | 升級 Claude Code ≥2.1.345、Claude Desktop ≥19.9903.1；自架 LLM gateway／proxy 的人需先向官方確認相容 |
 | 2027-01 | 舊版 QuickBooks connector 停用（[官方公告](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)，2026-12-11） | 舊 connector 無法再用 | 用 QuickBooks 記帳的人改切新版 Intuit QuickBooks 外掛，細節見 [[topics/anthropic-partnerships-compute]] |
 
 > Sonnet 4.5（`claude-sonnet-4-5-20250929`）API 退役已生效並移出本表（2026-12-02 複查官方[模型棄役頁](https://platform.claude.com/docs/en/about-claude/model-deprecations)：Claude API／AWS 上 Claude Platform／Microsoft Foundry 均已於 2026-11-30 如期退役，請求該模型現已回 404；Bedrock 仍可用但列為 deprecated、自訂時程）；仍在用的人遷移至 `claude-sonnet-5-5`，詳見 [[entities/pricing]]。
@@ -300,6 +305,25 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Code：self-hosted Agent Proxy（beta）
+**發布：** 2026-12-18 | **狀態：** Beta
+
+**是什麼：** 一支跑在自架網路內、介於 self-hosted runner 上的 Claude Code session 與你呼叫的內部服務之間的 Linux 程式；它比對 Anthropic 伺服器核可每個請求，並代為注入憑證，session 本身不需拿到你內部服務的真實憑證。
+
+**為何熱：** 官方 Claude Changelog 公告；官方文件索引同日新增 8 篇（憑證設定、送往 Anthropic 的資料範圍、正式部署、request hooks／redaction 等）。
+
+**現在要試嗎：** 用 self-hosted runner 跑 Claude Code 的團隊可評估導入；一般雲端或個人使用者不受影響。
+
+**快速上手：**
+```
+在 self-hosted runner 與內部服務之間部署 self-hosted Agent Proxy（Linux 程式）；
+依官方「Deploy the self-hosted Agent Proxy to production」文件設定憑證與 request hooks。
+```
+
+**注意事項：** 目前為 beta；僅適用自架 runner 架構，一般雲端 session 不適用。
+
+---
 
 ### Quick Write（Claude Desktop 口述打字，beta）
 **發布：** 2026-12-17 | **狀態：** Beta（Free／Pro／Max／Ultra）

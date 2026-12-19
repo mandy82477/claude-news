@@ -5,16 +5,16 @@ type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
+last_news_update: "2026-12-19"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 210
-attribution_count: 193
-attribution_last: "2026-12-18"
+attribution_count: 196
+attribution_last: "2026-12-19"
 top_source: "google-news"
 pending_count: 4
 pending_overdue: 0
@@ -33,13 +33,12 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-19
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-18）
-> - **Plans & Pricing 頁正式收錄 Claude Sheets，Whiteboards／Motion 不再標示「(beta)」**：對應官方同日公告兩者轉為正式發布，詳見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
-> - **Tags 擴大至 chat、Claude Code session、Cowork task（beta），不再限專案**：詳見 [[entities/pricing#當前生效的計費規則]]
-> - **Project tags 開放 Admin API 管理（beta）**：Enterprise 可用自己的系統設定 tag，不必人工操作，詳見 [[entities/pricing#當前生效的計費規則]]
+> **最新計費政策異動**（2026-12-19）
+> - **撞上限後選項更新**：官方說明中心新增升級方案立即生效、usage credits 可不中斷繼續用；週用量上限觸發時 Claude Duet 晨間簡報與 check-in 會暫停
+> - **Project tags 轉為正式發布（GA）**：適用符合資格的 Enterprise 組織；Claude for Government 同批新增用量與預估花費檢視（beta），詳見 [[entities/pricing#當前生效的計費規則]]
 
 ## 現況
 
@@ -189,6 +188,9 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
+- **✅ 2026-12-18 Claude Changelog｜Project tags 轉為正式發布（GA）**：符合資格的 Enterprise 組織可依既有代碼標記 project、對話與 session 並依標籤看多數花費；資格門檻與涵蓋範圍未載（[Claude Changelog](https://claude.com/changelog/project-tags-is-now-generally-available)）
+- **✅ 2026-12-18 Claude Changelog｜Claude for Government 新增用量與預估花費檢視（beta）**：組織擁有者可開 Breakdown 分頁依成員、產品、模型細看並下載 CSV，同樣數字也可經 Analytics API（beta）拉出；功能免費，純可視化工具（[Claude Changelog](https://claude.com/changelog/government-usage-and-spend-views)）
+- **✅ 2026-12-19 官方說明中心 diff 偵測｜撞上限後選項更新**：升級方案新上限立即生效；開 usage credits 可不中斷繼續用；撞週限時 Claude Duet 晨間簡報與 check-in 暫停（恢復條件未完整載明）（[說明中心](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-19）
 - **✅ 2026-12-14 Claude Changelog｜Tags 擴大至 chat、Claude Code session 與 Cowork task（beta），不再限專案**：於訊息框 + > Tags 或打 `/tags` 加成本代碼（如 CC-1042），Enterprise 管理員可依標籤查各項工作花費，延續 11-08 僅專案可標的規則（[Claude Changelog](https://claude.com/changelog/tags-on-chats-and-sessions-beta)）
 - **✅ 2026-12-10 Claude Changelog｜Project tags 開放 Admin API 管理（beta）**：Enterprise 組織可用自己的系統設定 claude.ai 專案的 tag，不必人工操作，依既有成本中心或 client-matter 代碼分組用量與成本報表（[Claude Changelog](https://claude.com/changelog/project-tags-admin-api-beta)）
 - **✅ 2026-12-02 官方定價文件新增說明｜Bedrock 上 Managed Agents 改由 AWS 按 session 計費，本頁規則不適用**：透過 Bedrock 跑 Managed Agents 要看 AWS 帳單，非本頁 token＋session-hour 規則（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，12-02）

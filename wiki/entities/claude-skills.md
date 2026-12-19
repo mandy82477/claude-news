@@ -4,15 +4,15 @@ kind: "entity"
 type: "feature"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-18"
-last_news_update: "2026-12-18"
+last_updated: "2026-12-19"
+last_news_update: "2026-12-19"
 status_main: "active"
 matrix_role: "功能"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/claude-skills-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 12
 attribution_count: 22
 attribution_last: "2026-12-18"
@@ -32,11 +32,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（Capabilities；含 Plugins）
 **首次出現：** 2026-04-27
-**最後更新：** 2026-12-18
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-19
+**最後新聞更新：** 2026-12-19
 
-> **最新動態**（2026-12-18）
-> Plugins API 正式發布（12-14，Claude Enterprise 管理員可程式化列出、發布、選版本、設定使用權限）；可用既有 Claude 帳號登入或註冊支援的 plugins，免另建帳號（12-16，beta）。
+> **最新動態**（2026-12-19）
+> MCP 伺服器技能隨 Claude Code v2.1.353 轉正式發布，脫離 beta（`/` 選單 `server:skill`）。
 
 ---
 
@@ -84,7 +84,7 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 
 | 面向 | 內容 | 日期 |
 |------|------|------|
-| 平台支援 | MCP 伺服器可提供技能（beta，v2.1.332），`/` 選單顯示 `server:skill`；機制與限制見 [[entities/claude-code-features#核心功能]] | 2026-11-25 |
+| 平台支援 | MCP 伺服器可提供技能（v2.1.332 beta → v2.1.353 正式發布），`/` 選單顯示 `server:skill`；機制與限制見 [[entities/claude-code-features#核心功能]] | 2026-12-18（轉正式發布） |
 | 機制本身 | 可重複使用的任務封裝單元，Claude 依描述語意自動觸發，無需手動呼叫；採「漸進式揭露」三層架構（啟動只讀名稱+簡述，命中後才載入完整內容），兼顧 token 效率與觸發準確度 | 官方設計揭露 2026-05-31 |
 | 官方 skills bundle | 新增 `academy-guide`（08-18 以 `claude-academy-guide` 新增、08-19 改名）、`discernment-nudge`；官方 repo 未附說明，用途待補 | 2026-08-19（改名） |
 | | 官方核心 11 個 Skills（代碼審查、安全審計、前端設計等），首見於社群移植而非官方公告本身 | 2026-04-27（移植事件） |
@@ -156,6 +156,7 @@ Skills／plugins 的載入路徑依 session 類型而異：雲端 session 讀 cl
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-18 | MCP 伺服器技能隨 v2.1.353 轉正式發布，脫離 beta |
 | 2026-12-16 | 可用既有 Claude 帳號登入或註冊支援的 plugins，免另建帳號（beta） |
 | 2026-12-14 | Plugins API 正式發布：Enterprise 管理員可程式化列出、發布、選版本、設定使用權限 |
 | 2026-11-25 | MCP 伺服器可提供技能（beta，v2.1.332），`/` 選單顯示 `server:skill`；TechRepublic 等至少 4 家媒體 11-25／26 跟進報導 |

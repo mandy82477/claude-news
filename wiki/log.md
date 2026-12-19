@@ -10835,3 +10835,26 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - **事件日是否全庫統一為「來源 UTC 日」而非「入日報日」**：現況兩種並存且各頁自洽，要統一屬 `.claude/reporter-rules/` 規則檔層級改動
   - **`community-tech-discussions` 下輪兩筆退場預告**（社群記者標記）：thinking 那列最後證據 2026-06-23，12-20 起逾 180 天應移出並改成表下一行指封存頁；Fable 存在意義那列最後動態 09-22，距今 88 天、下輪逾 90 天會移出
 - 需使用者端設定：無
+
+## 2026-12-19 Ingest
+
+- 來源日報：[[news/2026-12-19]]
+- 更新頁面：
+  - **人物**：entities/dario-amodei
+  - **功能**：entities/claude-code-known-issues、entities/claude-code-releases、entities/claude-code、entities/claude-code-features、entities/claude-skills、topics/claude-code-experimental、entities/cowork
+  - **商業**：entities/pricing、topics/anthropic-partnerships-compute、topics/ai-talent-flow、topics/anthropic-business、topics/anthropic-business-risks、topics/competitor-landscape
+  - **安全政策**：topics/anthropic-government-policy、topics/ai-agent-safety、topics/ai-agent-safety-injection-defense、topics/rsi-company-disclosures、topics/rsi-warnings-reactions
+  - **模型**：topics/claude-research-results
+  - **社群**：topics/community-multi-agent、topics/community-skills、topics/community-integrations、topics/community-tech-patterns、topics/community-tech-discussions
+  - **主編**：wiki/feature-radar.md（新增 1 條 self-hosted Agent Proxy、既有 MCP 伺服器技能條目升格正式發布、新增 ⏰ 倒數中 1 列 auto mode 2027-02-16）
+- 新增頁面：無
+- 摘要：Anthropic 官方公布下一代 Opus 起封鎖 LLM 預訓練研究並擴大安全防護，同日 Claude Code v2.1.353（MCP skills GA）與新語言 Rattle 引發外部驗證熱議，是今日兩條主線。
+- 呈現品質：全部通過（topics/rsi-company-disclosures 首輪字元上限 FAIL 3 筆已縮短重跑轉綠；其餘機械自查一次全過）
+- 品質備註：無
+- 分類回退：追加派工 1 筆——Google News / remio「Claude Code v2.1.353 Makes MCP Skills Generally Available」原排除（理由含「重複」判準，經分類複核記者指出不成立），改派功能類補記一筆來源歸因（內容已由官方 GitHub release 條目完整記載，未重複寫入正文）
+- devpractice 沉澱：候選 3 筆記入帳本（entities/claude-code-releases 一次跳 20 版號含 4 項破壞性變更＋latest 重點、community-multi-agent 微軟 FreeHand harness 評測比較、official-community-gap v2.1.353 修 OpenTelemetry cost_usd 重複計價），今日無官方使用指南條目，coding-workflow-guide.md 正文未動
+- market 判讀：本日無訊號（已檢視 35 條，最接近門檻者為 4 州訴訟 Forbes/CBS 報導，僅州數具體化、仍標題層級，未達開新則門檻）；H-e5da58（$2T 市值里程碑）套六類判準後判定不收錄，已 void，理由見帳本
+- 轉知帳本：結案 H-b554e3（功能）、H-fc20e4（商業）、H-562c4f（安全政策）；void H-e5da58（投資分析，$2T 市值里程碑不符收錄判準）；H-5ddec0（社群→社群，MEMORY.md 行為修正）因目標頁為週更專頁，本輪不可動，保留 open 待下次 `/weekly`
+- 本機承接：
+  - 投資分析記者提醒：12-18 CNBC 報導 Anthropic 單日 +12%、收盤市值首度破 2 兆美元，若 `/weekly` 5h 要回填 `topics/market-signals#回顧結算` callout 裡標「未取得」的 12-18 收盤價，這則提供具體數字可用，但記者無法核對是否精確對應官方收盤價，需查證後再寫入
+- 需使用者端設定：無

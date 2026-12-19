@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety-injection-defense"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-15"
-last_news_update: "2026-12-15"
+last_updated: "2026-12-19"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 4
+days_since_news_subtree: 0
 inbound_links: 8
-attribution_count: 2
-attribution_last: "2026-12-15"
+attribution_count: 4
+attribution_last: "2026-12-19"
 top_source: "topic-watch"
-pending_count: 3
+pending_count: 4
 pending_overdue: 2
 pending_next_review: "2026-12-21"
 pending_signalled: 0
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-19
+**最後新聞更新：** 2026-12-19
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
 
-> **最新動態**（2026-12-15）
-> Startup Fortune 報導談如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊，僅標題可用。防法教學文沒有一篇附第三方量測；有第三方數字的是資安公司 HiddenLayer 測 Jev，結果是擋不住。要選防法先看下方「防法與有沒有人量過」。
+> **最新動態**（2026-12-19）
+> Fender 的 AI 購物 agent 被控指令檔案存在提示注入漏洞後重寫該檔案（Startup Fortune／MLQ.ai，僅標題可用），具體手法與是否已遭利用未見報導。防法教學文仍沒有一篇附第三方量測；要選防法先看下方「防法與有沒有人量過」。
 
 ---
 
@@ -62,6 +62,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 產品 | 怎麼中招 | 廠商怎麼說 | 最後動態 |
 |---|---|---|---|
+| Fender（AI 購物 agent） | 指令檔案被指含提示注入漏洞（具體手法未載） | 重寫該指令檔案（媒體稱，未見官方聲明） | 2026-12-19 |
 | ARTEX（AI 滲透測試 agent） | 注入可升級為遠端執行 | 未見報導 | 2026-12-01 |
 | GitHub Copilot CLI | 網頁裡的加密指令，解密後讀走 `.env`；需開 autopilot | 驗證了發現，不列為漏洞（媒體轉述） | 2026-11-21 |
 | AWS agent／AgentCore | 單一提示或毒化工單竊取雲端憑證 | 稱屬預期行為（媒體轉述） | 2026-12-05 |
@@ -69,9 +70,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Jev（決策模型） | 27 次攻擊 25 次翻轉決策 | 未見報導 | 2026-10-15 |
 | MaxKB | 可取得 root 權限（對應 CVE 屬推論） | 2.10.5-lts 起已修 | 2026-10-17 |
 | Salesforce Agentforce | 零點擊竊取 CRM 資料 | 未見報導 | 2026-09-25 |
-| LM Studio Bionic | 審查模型被騙，82% 指令未經放行即執行 | 未見報導 | 2026-08-31 |
-
-未列入上表：Manus（09-24，只有標題、無手法）、Amazon Kiro（08-27）、Grok（08-22）。
+未列入上表：Manus（09-24，只有標題、無手法）、Amazon Kiro（08-27）、Grok（08-22）、LM Studio Bionic（08-31，滿載移出，詳見「## 技術彙整」2026-08）。
 
 %% 本表上限 8 列、一個產品一列；判準見 `.claude/reporter-rules/safety-policy/pages.md`「topics/ai-agent-safety-injection-defense」 %%
 
@@ -96,6 +95,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上。2026-12-12 以前的條目寫在 [[topics/ai-agent-safety-prompt-injection]]，條目內說的「本頁結論」「訊號表」「既有攻擊面」都指那一頁。
 
 ### 2026-12
+
+#### Startup Fortune／MLQ.ai（Topic Watch）：Fender 在提示注入指控後重寫其 AI 購物 agent 指令檔案（2026-12-19 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Startup Fortune（12-19 06:16 UTC）＋MLQ.ai（12-19 06:23 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：兩家媒體同日報導，Fender 的 AI 購物 agent 被指控其指令檔案存在提示注入漏洞後，已重寫該檔案；具體漏洞手法、是否遭實際利用與重寫後的防護內容均未見報導
+- **性質判斷**：單一非 Claude 產品的提示注入指控與廠商回應（重寫設定檔），列入「誰中招、廠商怎麼說」表
+- **可信度評估**：兩家媒體同日報導同一事件，互動 0，原料皆無可讀內文，具體技術細節全未見報導
+- ❓ **待查證**（標 2026-12-19｜查 Fender、shopper instructions｜複 2027-01-02）｜**具體注入手法與是否已被利用**：僅標題可用，指控的提示注入具體發生方式、是否已造成實際損害、重寫後的指令檔案內容均未見報導
 
 #### Startup Fortune（Topic Watch）：如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊（2026-12-15 新增，定向補抓，非 Claude 專屬）
 

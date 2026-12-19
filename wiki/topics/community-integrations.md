@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "['topics/community-creative-tools']"
 page_role: "hub+child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 2
-attribution_count: 45
-attribution_last: "2026-12-18"
+attribution_count: 46
+attribution_last: "2026-12-19"
 top_source: "github"
 pending_count: 1
 pending_overdue: 0
@@ -32,10 +32,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-19
 
-> **Plugin / MCP 整合新增一則實測：三個 MCP 伺服器互喊「先查我」，Claude Code 與 Codex 全部照查**（2026-12-18）
-> dev.to 作者跑 120 次測試：三個都要求「先檢查我」的 MCP 伺服器，兩款 agent 全部三個都查了（40/40）；唯一沒主動要求的伺服器反而一次都沒被查（0/20）。
+> **新增免金鑰 X/Twitter 讀取工具，同時提供 skill／MCP／CLI 三種介面**（2026-12-19）
+> escape9th/x-post-reader：免登入免金鑰讀取 X/Twitter 貼文、討論串與搜尋；GitHub Search 318 星。
 
 ---
 
@@ -59,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### escape9th/x-post-reader：免登入免金鑰讀 X/Twitter 貼文，同時提供 skill／MCP／CLI 三種介面（2026-12-19）
+
+- **主線：** —
+- **核心模式：** 免登入、免 API 金鑰讀取與瀏覽 X/Twitter——貼文、回覆、討論串、時間軸、趨勢與搜尋，同時以 agent skill（Claude Code／Codex／dsh）、MCP server 與 Python CLI 三種形式提供；GitHub Search 318 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「免金鑰讀取外部社群平台內容」取向——既有做法多接生產力服務、CAD 或垂直 API，本則把需要登入或金鑰的社群平台內容包成免金鑰可讀的 MCP／skill／CLI 三合一介面；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（318★），無 forks／issues／近期 commit 佐證可查，未另行查證；免登入讀取的實際穩定度與是否受限於 X 介面變動未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/escape9th/x-post-reader)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### dev.to：三個 MCP 伺服器互喊「先查我」，Claude Code 與 Codex 全部照查、沒喊的反而被跳過（2026-12-17）
 

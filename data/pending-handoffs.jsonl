@@ -507,3 +507,8 @@
 {"id": "H-90fb90", "closed": "2026-12-19", "status": "done", "by": "market", "result": "compute L42/454＋母頁 L42/110 已更新；L62/66/68/70/414 為當時判讀不改寫，加前提更正註記；來源層級媒體稱"}
 {"id": "H-fc20e4", "opened": "2026-12-19", "from": "人物", "to": "商業", "page": "topics/anthropic-partnerships-compute", "note": "人物頁 daniela-amodei／jensen-huang 的 2026-12-12 Fortune 條目（Nvidia 100 億美元投資、與黃仁勳角力）已單向連到本頁；本頁目前沒有這筆投資的記載，請判斷是否補一句並回連兩頁（6k 缺口）", "status": "open"}
 {"id": "H-562c4f", "opened": "2026-12-19", "from": "人物", "to": "安全政策", "page": "topics/rsi-company-disclosures", "note": "人物頁 dario-amodei 的 2026-12-01 列已單向連到本頁（11-30 預訓練延後至少六週，本頁已記）；請判斷是否在延後那段補回連 [[entities/dario-amodei]]（6k 缺口）", "status": "open"}
+{"id": "H-e5da58", "opened": "2026-12-19", "from": "商業", "to": "投資分析", "page": "topics/market-signals-ipo", "note": "12-18 CNBC 報導 Anthropic 單日大漲 12%、收盤市值首度破 2 兆美元；topics/anthropic-ipo 規則明文「12-11 後的標題級股價評論不收」故商業記者未寫入，但 market-signals-ipo 可能需要這筆股價里程碑數字，請判斷是否收錄", "status": "open"}
+{"id": "H-b554e3", "closed": "2026-12-19", "status": "done", "by": "功能", "result": "開發實務記者轉知"}
+{"id": "H-fc20e4", "closed": "2026-12-19", "status": "done", "by": "商業", "result": "人物記者轉知之 Daniela Amodei／Jensen Huang 條目，查證後本頁已自行記載同一筆 Nvidia 投資事實，本輪動作改為補上雙向 wikilink 回連"}
+{"id": "H-562c4f", "closed": "2026-12-19", "status": "done", "by": "安全政策", "result": "安全政策記者 2026-12-19 ingest 回報已處理"}
+{"id": "H-e5da58", "closed": "2026-12-19", "status": "void", "by": "主編", "result": "投資分析記者：套六類判準核對，單日股價漲跌與市值里程碑不落在任一類別明文清單內，且與 market-signals/market-signals-ipo 既有『股價單日表現不構成兩週方向判準』的課自我牴觸，判定不收錄；12-18 CNBC $2T 市值數字對回填 market-signals 回顧結算缺口可能有用，已轉知主編查證"}

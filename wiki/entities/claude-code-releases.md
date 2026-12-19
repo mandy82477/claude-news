@@ -5,16 +5,16 @@ type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
+last_news_update: "2026-12-19"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 25
-attribution_count: 61
-attribution_last: "2026-12-18"
+attribution_count: 65
+attribution_last: "2026-12-19"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -34,11 +34,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-19
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-18）
-> - **v2.1.352**：共 112 項更新，近期最大一版——新增 `/code-review --stack`（一次複查整疊堆疊分支）、MCP 工具單一參數層級 deny/ask 規則、`pluginRedirects` 管理設定；修復背景 subagent 恢復失敗、`claude -p` 只取回答結尾、worktree 刪除誤刪掛載磁碟等問題。
+> **最新動態**（2026-12-19）
+> - **v2.1.353**：共 137 項更新——Skills from MCP servers 轉正式發布、`claude -p --output-format json` 新增 `earlier_results`、`ctrl+x d` 拒絕被擋的站台或指令；同步 SDK 升版（TypeScript sdk-v1.23.0／Python v2.23.0，各 24／29 項，同增 MCP 工具結果支援圖片）。
 
 ---
 
@@ -91,6 +91,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.353** | 2026-12-18 | 共 137 項：Skills from MCP servers 轉正式發布、`-p --output-format json` 新增 `earlier_results`（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)）|
+| **anthropic-sdk-typescript sdk-v1.23.0** | 2026-12-18 | 共 24 項：用量費用報表新增 Claude Science 篩選；connector 檔案上傳／下載次數納入分析；MCP 工具結果支援圖片（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0)）|
+| **anthropic-sdk-python v2.23.0** | 2026-12-18 | 共 29 項，同步 TypeScript SDK（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0)）|
 | **v2.1.352** | 2026-12-17 | 共 112 項：新增 `/code-review --stack`、MCP 單參數 deny/ask 規則、`pluginRedirects`；修復多項既有問題（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.352)，細節見下）|
 | **v2.1.351** | 2026-12-16 | Bug fixes and reliability improvements；官方 release notes 未附具體細節（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.351)）|
 | **anthropic-sdk-python v2.22.0** | 2026-12-16 | Features：Bedrock 新增 IAM／root caller types；plugin analytics 新增 plugin ID；telemetry destinations 擴大（原文截斷）（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0)）|
@@ -287,6 +290,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-18 | **v2.1.353**：137 項，MCP skills 轉 GA；SDK 同步升版。旗標增 2（第七版資料異常），見 [[topics/claude-code-experimental]]。issues 互動更新 4 筆、新增 2 筆。 |
 | 2026-12-17 | **v2.1.352**：112 項，近期最大一版，細節見上方版本表。旗標增 1，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-16 | **v2.1.348**：`UserPromptSubmit` hook 新增 `attachments` 欄位。旗標資料異常未列；互動更新 #34255／#45596。 |
 | 2026-12-15 | **v2.1.347**：新增 `/eval-builder`（beta）；SDK 棄用 `id`、修 vertex rejection。旗標資料異常未列。互動更新 #36151／#22543／#50270。 |

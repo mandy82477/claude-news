@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing（出口管制已結案；八條政府線在動，其中三條已經改到讀者手上的 Claude）"
 domain: "🏛️ 政策/安全"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-16"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: null
 children: "['topics/anthropic-government-policy-archive']"
 page_role: "hub"
-days_since_news_subtree: 3
-inbound_links: 184
-attribution_count: 235
-attribution_last: "2026-12-16"
+days_since_news_subtree: 0
+inbound_links: 183
+attribution_count: 237
+attribution_last: "2026-12-19"
 top_source: "google-news"
 pending_count: 18
 pending_overdue: 0
@@ -29,13 +29,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-05-01
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-16
+**最後新聞更新：** 2026-12-19
 %% 拆頁評估 2026-10-25：不拆，理由＝分得出群但每群太薄（<150 行）。全列各節所答：摘要／現在有哪幾條線在動／誰在動／政府動作對你的產品做了什麼／根本矛盾／三個戰場＝「政府對 Claude 做了什麼」的結論層（約 262 行，一個故事，不可再分）；攻防紀錄 172＋時序 366 為事件流，依主題粗估可分三群（含結論層相關列）：軍事／五角大廈／聯邦採購約 106 行、出口管制／中國／蒸餾／地區約 127 行、立法／遊說／監管調查約 158 行，只有立法群過 150，其餘兩群併鄰群後仍與其交錯（中國線同時跨出口管制、蒸餾、香港），且 134＋43 行無法歸群；下次蒸餾 2026-07～08 時段後再量。 %%
 
-> **最新動態**（2026-12-16）
-> - **多州提告要求叫停前沿 AI 開發**：Axios 報導，僅標題可用，訴求州別與法律依據均未見報導。
-> - **Jack Clark 反駁「監管俘獲」指控**：延續 11-17 監管俘獲質疑，具體反駁內容未見報導。
-> - **川普網路安全主管人選曾促成五角大廈黑名單，後投資 Anthropic**：人選姓名與投資細節均未見報導。
+> **最新動態**（2026-12-19）
+> **四州告 Anthropic、OpenAI 等業者喊停「高風險 AI 模型」**：CBS News（12-18）／Forbes（12-19）接續 12-16 Axios 報導，首次揭露提告州數為 4 州；具體州別、法律依據與對 Claude 的影響均未見報導。
 >
 > 詳見 [[topics/anthropic-government-policy#攻防紀錄]]。
 ---
@@ -346,6 +344,8 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 
 | 日期 | 方 | 動作 | 效果 |
 |------|----|------|------|
+| 2026-12-19 | 🏛️🌐 | Forbes（經 Google News）：補充同一宗四州訴訟報導，標題稱附「法律案由」 | 僅標題可用，具體法律依據、州別名稱與訴求細節均未見報導 |
+| 2026-12-18 | 🏛️🌐 | CBS News（經 Google News）：報導稱 4 個州對 Anthropic、OpenAI 等業者提告，要求法院喊停「高風險 AI 模型」 | 接續 12-16 Axios 報導首次揭露具體州數（4 州），具體州別與法律依據仍未見報導 |
 | 2026-12-16 | 🏛️🌐 | Axios：多個州政府對 OpenAI、Anthropic 等前沿 AI 實驗室提起訴訟，要求法院叫停前沿 AI 開發 | 僅標題可用，具體訴求州別與法律依據均未見報導 |
 | 2026-12-15 | 🏢🌐 | Fortune：Anthropic 共同創辦人 Jack Clark 公開反駁外界指控公司構成「監管俘獲」 | 具體反駁內容未見報導，延續 11-17 HN（kevinnbass）監管俘獲質疑同一條敘事 |
 | 2026-12-15 | 🏛️🏢 | CNBC：川普政府網路安全主管人選，曾協助五角大廈將 Anthropic 列入供應鏈風險黑名單，後投資 Anthropic | 投資時間點與金額均未見報導，為五角大廈黑名單線新增一組利益衝突線索 |
@@ -589,6 +589,12 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 > 每行開頭符號：🏛️ 政府或法院／🏢 Anthropic／🌐 媒體與社群。
 
 ### 2026-12 時序
+
+#### 2026-12-19
+- **[🏛️] Forbes（經 Google News）：補充同一宗四州訴訟報導，標題稱附「法律案由」**：僅標題可用，具體法律依據、州別名稱與訴求細節均未見報導，詳見「## 攻防紀錄」
+
+#### 2026-12-18
+- **[🏛️] CBS News（經 Google News）：報導稱 4 個州對 Anthropic、OpenAI 等業者提告，要求法院喊停「高風險 AI 模型」**：接續 12-16 Axios 報導首次揭露具體州數（4 州），詳見「## 攻防紀錄」
 
 #### 2026-12-16
 - **[🏛️] Axios（經 Google News）：多個州政府對 OpenAI、Anthropic 等前沿 AI 實驗室提起訴訟，要求法院叫停前沿 AI 開發**：僅標題可用，具體訴求州別與法律依據均未見報導，詳見「## 攻防紀錄」

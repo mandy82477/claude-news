@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 24
-attribution_count: 42
-attribution_last: "2026-12-18"
+attribution_count: 43
+attribution_last: "2026-12-19"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0
@@ -32,9 +32,10 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-19
 
-> **最新動態**（2026-12-18）
+> **最新動態**（2026-12-19）
+> - **商業模式，僅標題可用**：TechCrunch 報導 Anthropic 想放慢 AI 發展步調，但華爾街押注的是加速
 > - **商業風險，僅標題可用**：Reuters 報導 AI 新創 Mercor 今年第二度遭網路攻擊，Anthropic 先前曾因資安疑慮暫停與其合作
 
 ---
@@ -253,6 +254,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ### 2026-12
 
 #### 2026-12-18
+- **[商業模式，僅標題可用] TechCrunch：Anthropic 想放慢 AI 發展步調，但華爾街押注的是加速**：報導探討公司「踩煞車」主張與投資人成長期待之間的落差，具體論證未附（Google News/TechCrunch）
 - **[商業風險，僅標題可用] Reuters：AI 新創 Mercor 證實今年第二度遭網路攻擊，Anthropic 先前曾因資安疑慮暫停與其合作**：攻擊手法與規模均未附（Google News/Reuters）
 
 #### 2026-12-15

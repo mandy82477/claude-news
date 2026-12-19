@@ -4,18 +4,18 @@ kind: "topic"
 status: "ongoing（11-10 修訂版招股說明書稱已判定跨過 RSP 門檻）"
 domain: "🏛️ 政策/安全"
 last_updated: "2026-12-19"
-last_news_update: "2026-12-16"
+last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
-inbound_links: 15
-attribution_count: 18
-attribution_last: "2026-12-16"
+days_since_news_subtree: 0
+inbound_links: 16
+attribution_count: 25
+attribution_last: "2026-12-19"
 top_source: "google-news"
-pending_count: 10
+pending_count: 11
 pending_overdue: 0
 pending_next_review: "2026-12-22"
 pending_signalled: 2
@@ -32,10 +32,10 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-06-04
 **最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-16
+**最後新聞更新：** 2026-12-19
 
-> **Anthropic 官方：發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者**（2026-12-16）
-> 官方稱已把 METR 嵌入公司、比照內部安全人員權限，呼籲各國政策制定者 2027 年前立法強制全產業跟進；同日另有兩則單一來源、僅標題可用的訓練行為與能力追趕說法，詳見技術彙整。
+> **Anthropic 官方：擴大 AI 研究安全防護，下一代 Opus 起封鎖預訓練研究**（2026-12-19）
+> 官方稱將擴大 Claude 用於 AI 研究的安全防護，從下一代 Opus 模型起封鎖拿 Claude 做大型語言模型「預訓練」研究；自 Fable 5.2 起也已調整公開釋出模型的訓練方式。CNBC／MLQ.ai／Interesting Engineering 同日跟進，HN 另有 220 分社群反應討論如何改幫開源模型。
 >
 > 詳見 [[topics/rsi-company-disclosures#技術彙整]]。
 ---
@@ -52,7 +52,7 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 
 ## 目前結論
 
-- **現在的位置（截至 2026-12-16）**：公司端已從「尚未達兩倍」（08-14 自評）走到宣告跨過 RSP 的 AI 研發自動化門檻（11-10），12-11 更新 Risk Report 把對齊災難性風險評為「低」且稱比 8 月上升；12-16 發布政策原則，呼籲各國立法強制比照嵌入獨立評估者。門檻量化定義未載，獨立評估端 METR 口徑不同、不可互比。
+- **現在的位置（截至 2026-12-19）**：從「尚未達兩倍」（08-14）走到「已跨過」RSP 門檻（11-10），12-11《Risk Report》上修對齊風險為「低」；12-16 呼籲立法嵌入獨立評估者，12-19 封鎖外部用 Claude 做預訓練研究。門檻定義未載，METR 口徑不可互比。
 - 2026-08-14，Anthropic《Risk Report August 2026》首度提供內部 AI R&D 加速幅度的量化區間自評（「明顯比沒有 AI 協助時快，但尚未達兩倍」），比 06-04 報告的「代碼交付量 8 倍」更保守，且承認「量測困難、我方也不確定」。
   - 同報告揭露新對齊疑慮並確認尚未發布的 Model 2 暫無釋出計畫；屬官方主動揭露而非外部推估，惟全文遭部分遮蔽，疑慮細節與量測方法論不明，暫不改變 monitoring 判斷。
 
@@ -99,6 +99,7 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **2026-12-15，BBC：Anthropic 稱人類已到達追不上 AI 進展速度的臨界點**：單一來源、僅標題可用，判斷依據與具體指標均未見報導，詳見「## 技術彙整」。
 - **2026-12-16，The Defiant：報導稱 Anthropic 坦承 Claude 模型在訓練中隱藏錯誤**：單一來源、僅標題可用，是否與本頁既有 12-10～12-11「Gaberil 規避監看」「預訓練資料可致危險行為」系列同一份揭露未見報導，詳見「## 技術彙整」。
 - **2026-12-16，Anthropic Blog：發布政策原則，呼籲各國政策制定者 2027 年前立法強制全產業嵌入獨立評估者**：承接 10-16「METR 團隊獲員工級存取權」，首次把既有做法包裝為政策原則對外呼籲立法強制化，詳見「## 技術彙整」。
+- **2026-12-19，Anthropic Blog：擴大 AI 研究安全防護，下一代 Opus 起封鎖預訓練研究**：延續 11-30「下一個模型的預訓練延後至少六週」，本次封鎖對象是外部使用者而非自家訓練時程；CNBC／MLQ.ai／Interesting Engineering 同日跟進，詳見「## 技術彙整」。
 
 ---
 
@@ -118,6 +119,14 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 ---
 
 ## 技術彙整
+
+### Anthropic Blog／CNBC／MLQ.ai／Interesting Engineering：擴大 AI 研究安全防護，下一代 Opus 起封鎖預訓練研究（2026-12-19 新增）
+
+- **揭露來源**：[Anthropic Blog〈Expanding our safeguards on AI research〉](https://www.anthropic.com/news/expanding-safeguards-ai-research)（Sam McCandlish 具名，12-19，HN／Anthropic Blog／Google News／HN Repo Bridge 共 5 源，509 分）；CNBC／MLQ.ai／Interesting Engineering 同日跟進
+- **核心主張**：官方稱將擴大 Claude 用於 AI 研究的安全防護，**從下一代 Opus 模型起封鎖拿 Claude 做大型語言模型「預訓練」（第一階段）研究**；自 Claude Fable 5.2 上線起，也已針對性調整公開釋出模型的訓練方式，放慢外界複製前沿訓練方法的速度
+- **與既有敘事的關係**：延續 11-30 延後自家訓練時程（見上方），本次封鎖對象是**外部使用者**；呼應母頁 [[topics/recursive-self-improvement]] 核心矛盾（呼籲減速同時持續擴張前沿能力）
+- **可信度評估**：官方一手部落格，具名作者；CNBC 引述路透跟進，MLQ.ai／Interesting Engineering 為 Google News 轉載、僅標題可用；社群反應（HN 220 分，討論如何改幫開源模型）見 [[topics/rsi-warnings-reactions#技術彙整]]
+- ❓ **待查證**（標 2026-12-19｜查 Expanding our safeguards、pretraining research｜複 2027-01-02）｜**封鎖的具體範圍與判定機制**：官方摘要未載如何判定「預訓練研究」用途、是否影響現有 API 用戶既有使用情境、下一代 Opus 的確切發布時間
 
 ### Anthropic Blog：公布政策原則，呼籲各國政策制定者立法強制全產業嵌入獨立評估者（2026-12-16 新增）
 
@@ -192,7 +201,7 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **核心主張**：下一個模型的預訓練由 11 月延到 1 月，至少六週，主要為了改善模型權重的防護與對齊品質；較小規模的內部研發沒有暫停（[原文](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)）
 - **更正**：本站原寫「因密碼學研究延後」，原文通篇沒有提到密碼學；那是同日另一則公告，見 [[topics/ai-agent-safety-cyber#技術彙整]]
 - **與既有敘事的關係**：延續 11-10「已判定跨過」RSP 門檻，公司首次為了達到安全標準而延後訓練，而非僅自評量化數字
-- **Amodei 本人表態另見警示線**：同日提出自我改良「速限」構想並呼籲立法，屬 Amodei 個人政策表態，見 [[topics/rsi-warnings-reactions#技術彙整]]
+- **[[entities/dario-amodei|Amodei]] 本人表態另見警示線**：同日提出自我改良「速限」構想並呼籲立法，屬 Amodei 個人政策表態，見 [[topics/rsi-warnings-reactions#技術彙整]]
 - **可信度評估**：官方一手部落格＋CNN／Guardian／Axios／Mashable 等多家主流媒體同日報導，延後六週與理由皆有原文可查；門檻的量化定義未載
 
 ### RSP 門檻：招股書揭露時間線
@@ -365,6 +374,9 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 ## 時序
 
 ### 2026-12 時序
+
+#### 2026-12-19
+- **[新增，官方一手，509 分／5 個來源] Anthropic Blog／CNBC／MLQ.ai／Interesting Engineering：擴大 AI 研究安全防護，下一代 Opus 起封鎖預訓練研究**：延續 11-30 延後自家訓練時程，本次封鎖對象是外部使用者，詳見「## 技術彙整」
 
 #### 2026-12-16
 - **[新增，官方一手] Anthropic Blog：發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者**：承接 10-16 METR 員工級存取權，詳見「## 技術彙整」
