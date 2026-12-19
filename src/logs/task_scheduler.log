@@ -2070,3 +2070,16 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週六 2026/12/19 03:47:37.00] Weekly lint OK - 修 166 頁（A–E 五段全走完；5c 盤點 201 筆處置 118、清零 6/8 位記者），18 項本機承接，測試綠（1524 案例 exit 0）/gate 放行/build OK（163 wiki 頁）/單一 push
 [cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-19T03:47:37Z] 2 全段完成，收尾閉迴路
 [cloud daily-news-pipeline-cloud STARTED 2026-12-19T12:07:34Z]
+[週六 2026/12/19 12:07:34.00] === Agent pipeline start (2026-12-19) ===
+[週六 2026/12/19 12:08:00.00] Step 0 昨日缺跑檢查 OK（2026-12-18 日報存在）
+[週六 2026/12/19 12:09:00.00] Step 1a 抓料已就緒（ensure_gathered.py，GitHub Actions 已完成，91 則）
+[週六 2026/12/19 12:20:00.00] Aggregator OK（news/2026-12-19.md，文章數 91，來源 15/15）
+[週六 2026/12/19 12:20:04.00] Step 1c confirm-digest OK（91 則確認，已 commit emitted_items.json）
+[週六 2026/12/19 13:08:00.00] Wiki ingest OK（6 記者＋分類複核＋devpractice＋market 全數完成，分類回退 1 筆已處理，ingest_gate 9 道全綠）
+[週六 2026/12/19 13:09:00.00] Reader digest OK（daily/2026-12-19.md，24 頁，WARN 0）
+[週六 2026/12/19 13:10:00.00] Wiki commit OK（54a20e3）
+[週六 2026/12/19 13:11:00.00] 測試全綠 - web build 放行
+[週六 2026/12/19 13:11:30.00] Building web reader... OK（163 wiki 頁、233 日報、97 份讀者版）
+[週六 2026/12/19 13:11:40.00] web commit OK（f0c01cb）
+[週六 2026/12/19 13:12:43.00] Single push done (news + wiki + web)
+[週六 2026/12/19 13:12:43.00] === Pipeline complete (agent) ===
