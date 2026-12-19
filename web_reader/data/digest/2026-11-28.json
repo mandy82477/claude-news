@@ -268,13 +268,7 @@
     }
   ],
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增已知問題：上傳圖片超過大小限制後，對話持續收到 400 錯誤（#2939，40 留言）。",
-  "sedimentedToday": [
-    {
-      "id": "market-lessons",
-      "name": "投資判讀教材（週更）",
-      "pageType": "topic"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-11-28",
     "summary": "",
