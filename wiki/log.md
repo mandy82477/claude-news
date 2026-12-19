@@ -10723,3 +10723,26 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - market 判讀：本日無訊號（已檢視 36 條，含今日聚焦 5 則；topics/market-signals-ipo 懸置標記 301f1f99ccc5 今日機械命中 CryptoSlate Amazon 後量子加密條目，經查證為探針字串誤判，證據不足不動，未加訊）
 - 補派：讀者版日報收尾核對發現「📌 今日聚焦」第 4 條（本週語音功能密集上線）引用的 Dictate with quick write 在原功能記者批次被歸為低優先未寫入、wiki 零命中，補派功能記者寫入 entities/claude-code-features.md「核心功能」節＋ feature-radar 新增 1 條
 - devpractice 沉澱：候選 5 筆／本日無新手冊候選值得寫入（皆判定重複或非 coding workflow 範疇）；基準線 5264fa9→2d5a101
+
+### 2026-12-19 Lint 檢查點 1（進行中）
+
+- 已完成：A 段 1–5（六記者派工五位已收報並核對完畢，社群記者仍在執行中）、5a、5b（egress 擋下，跳過）、5d、5e、5g、5l、5o；5m／5n 已量測待寫回
+- 下一步：社群記者收報 → 5c（逾期待查證清算，清零制 198 筆）
+- 回報行（暫存）：
+  - 收報核對（A 段 2）：形狀層 **5/6 位需退回補做**（社群記者尚未收報）——安全政策（3a／3e／3g 三項自承未實際執行）、人物（3a／3e 未實際執行＋「最後更新」欄未 bump）、商業（3e 的「連續 8+ 無分組日期條目」未掃）各退回一次並已補齊；功能、模型首輪即通過。退回原因全屬「自承未執行」而非含糊，補做後九項皆有明確結果。行為層抽驗見步驟 8。
+  - 舊語法回填（A 段 2 配額）：配額 13 筆（盲區不足 15 筆，全清）→ 實收 12 筆＋主編待回填 1 筆（`index`）。人物 5 筆（超配額 1）、模型 3 筆、安全政策 2 筆、商業 2 筆、功能 1 筆、社群無配額。盲區由 13 筆降至 **1 筆**（僅剩 `index`，屬主編步驟 9 範圍）。
+  - 熱度降溫（5a）：檢查 24 條（≥🔥🔥），降 3 條（Claude Code Projects 改版 🔥🔥→🔥、Auto mode 免計費 server-side classifier 🔥🔥🔥🔥→🔥🔥🔥、Claude Fable 5.1 🔥🔥🔥→🔥🔥），同步 entities 頁 0 處（三條皆無對應世代的 entities 熱度表列：claude-code 的表是產品層級非逐功能，fable-5 的表對應 5.2 世代而非 5.1 列）；⏳ 逾期：21 條，處置（升 1／降 0／加註 3；已加註者依條文跳過 15、僅前推掃描日 2）。Claude Code 桌面版雲端 session 因 11-23 官方文件後續升 ⚡ 有條件推薦。Claude Code 通道現值：stable **2.1.352**、latest **2.1.353**（npm dist-tags，查證 2026-12-19），stable 一次前進 20 個版號，已同步改寫 `entities/claude-code`「版本」與 `entities/claude-code-releases`「現在該跟哪條」第一至三條——**前幾輪「破壞性變更都已在 stable 裡」的結論本週不再成立**，新增四項打到一般使用者的破壞性變更（2.1.347 `CLAUDE_CONFIG_DIR` 使 `~/.claude` 指令檔不再載入、`Bash(rm *)` 類規則不再涵蓋 `xargs` 執行、TLS 拒絕非 CA 憑證；2.1.348 `MEMORY.md` 不再以必遵指令呈現）。
+  - 跨家榜單週更（5b）：雲端 egress 未開，跳過（`EGRESS: leaderboard PARTIAL (1/12 個網域)`，僅 github.com 通）
+  - 歸因忠實度抽查（5d）：抽 5 筆，相符 **3**（`entities/cowork` 11-10 Help Center release notes 三段移除與日報逐字一致、`topics/market-signals-ipo` 11-19 $83 定價與 ANT 掛牌一致、`topics/ai-agent-safety-product-vulns` 11-05 Dispatch 缺陷「官方確認存在但不修補」確定性層級忠實）／修正漂移 **0**／未刊出抓取條目 **0**／無對應 **2**（2026-12-03 openai.com「The demand for frontier intelligence」在 `topics/competitor-landscape` 查無對應段落，與 12-12 抽到同一筆；2026-10-24 VS Code 當機 issue #3381 歸因頁為 `entities/claude-code`，事實實際落在子頁 `entities/claude-code-known-issues` 且忠於日報，屬落點與歸因不符、非事實錯）。ISO 週 51 為奇數週，降頻中仍抽。B=0。
+  - pricing 通路與乘數（5e）：資料截至 **2026-11-21**（距今 28 天，未逾 30 天不觸發重查）；本週無新世代發布；商業記者轉來 **0** 筆查證（其回報「⚠️ 需主編查證官方計價文件：無」）；通路表計費手段與上限本週無異動，不觸發 `anthropic-partnerships-compute` 回掃
+  - 高引用停滯（5g）：**8 頁**，處置：派記者確認 **3**／改引用方連結 **0**／確認無誤留原狀 **0**／宣告新鮮度豁免 **0**／已核免處置 **5**。新入列三頁皆經對應記者跑 `wiki_graph.py explain` 核過入邊後判為 (a)：`entities/opus-5-5`（入邊 41，全為引用現行預設 Opus 的頁，無主題轉移）補「自 2026-11-25 起無新動態（2026-12-19 核）」；`entities/cat-wu`（入邊 17，引用方皆已記為卸任／轉任 OpenAI）補「自 2026-11-27 起無新動態（2026-12-19 核）」並加註本人確認的最後一則為 11-05；`topics/ai-eval-boundary-incidents`（入邊 24）於頂部 callout 加「停滯說明」並維持 `monitoring`。已核免處置 5 頁＝`sonnet-5-5`／`sonnet-5`／`haiku-5-5`／`claude-security`／`jacob-coxon`（皆留有「（2026-12-12 核）」字樣，距今 7 天在兩輪內）。⚠️ 量測口徑不一致：`gen_wiki_frontmatter.py --list-signal` 與 `wiki_graph.py explain` 的入鏈數不同（opus-5-5 38 vs 41、ai-eval-boundary-incidents 19 vs 24），見主編判定
+  - 模型頁世代表（5l）：fable-5 資料截至 **2026-11-09**（40 天）／opus-5 **2026-11-14**（35 天），皆未逾 60 天**不觸發重查**（重查 0 列）；護欄**三類**一致（2026-11-21 複查仍成立）；opus-5 官方基準未變、社群側仍無帶測試方法與數字的獨立複測（#77136 仍 open，最後更新已由 11-09 推進至 12-12）；熱度表一致（fable-5 🔥🔥🔥🔥🔥／✅ 對 radar Fable 5.2 列、opus-5 🔥🔥🔥／⚡ 對 radar Opus 5 列，皆相符，未覆寫）；`## 跟它怎麼說話` **五頁齊全**（fable-5 與 mythos 11-21、haiku-5-5 10-17、opus-5-5 與 sonnet-5-5 10-03，最舊 77 天未逾 90 天），補寫 0 頁／重查 0 頁
+  - 厚頁清單（5o）：**11 頁**逾 600 行／**0 頁**逾 60 天未交代切法（全數有 ✅ 評估記錄，最舊 community-multi-agent 2026-12-12）
+- 主編判定（至今）：
+  - **人物記者提的事件日慣例差異，判定不改**：`entities/dario-amodei` 的 Axios（來源 12/15 14:37 UTC，頁面寫 12-16）與 Calypso（HN 12/14 14:03 UTC，頁面寫 12-15）兩條用「入日報日」，其餘條目用來源 UTC 日。兩頁（含 `topics/rsi-warnings-reactions`）彼此自洽且已註明原始 UTC 時間，讀者不會被誤導；本庫事件日以日報收錄日為主、晚 0～2 天屬既有慣例（安全政策記者本輪獨立量到同一個 0～2 天差）。**不是矛盾，不重排**；要全庫統一為來源 UTC 日屬規則檔層級，見本機承接。
+  - **安全政策記者的舊語法回填判斷，判定接受**：`topics/ai-agent-safety-cyber` L189／L191 兩處是指向同頁既有標記的交叉引用、不是標記本身，照配額字面改成新語法會在同頁多出重複標記、灌水全庫計數；改寫為不含懸置字樣的讀者語言是正解。模型記者在 `entities/fable-5` 三筆同型（指向第 64 行既有標記的指路語）亦同此判定。
+  - **5g 的 c 出口缺口，本輪未再觸發但結構問題仍在**：12-12 記過「(a) 不會讓 signal 消失，這七頁下輪必然再次入列」——本輪已驗證為真（8 頁中 5 頁是上輪的 a，靠「已核免處置」條文擋住重工）。條文對「反覆 a」確實留了 e 這個出口，12-12 的擔憂部分解除；但 e 只擋 14 天，第 15 天起同頁仍會再入列。
+- 本機承接（至今）：
+  - 跨家任務榜單週更（5b）因雲端 egress 未開（leaderboard 組 12 個網域僅 github.com 通）跳過，留待本機 `/weekly` 步驟 0
+  - `gen_wiki_frontmatter.py --list-signal` 與 `wiki_graph.py explain` 的入鏈數口徑不一致（本輪兩頁各差 3 與 5 條），兩支腳本對「入鏈」的定義需對齊或在輸出標明差異——屬 `scripts/` 改動，雲端不改程式碼，留待本機
+  - 事件日是否全庫統一為「來源 UTC 日」而非「入日報日」：現況兩種並存且各頁自洽，要統一屬 `.claude/reporter-rules/` 規則檔層級改動，雲端不改規則檔

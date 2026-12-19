@@ -3,14 +3,14 @@ page: "topics/community-skills"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-15"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-15"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 4
 inbound_links: 20
 attribution_count: 48
 attribution_last: "2026-12-15"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-15
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-15
 
 > **兩款同日出現的 agent 設定檔 linter：agnix 與 skill-validator**（2026-12-15）
@@ -119,6 +119,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** 本庫存量盤點通道首次收錄（已成名但本庫未報導過的 repo，2025-10-28 出生）；38,056 星為本庫近期收錄中同類最高，未見 forks／issues／近期 commit 佐證，星數真實性未經第三方驗證；1,000+ skills 的具體清單與品質篩選標準未見報導（細節未載）。
 - **來源：** GitHub Search（存量盤點）；[GitHub](https://github.com/VoltAgent/claude-code-skills)
 - **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
+
+#### liyupi/awesome-vibe-coding-websites：15 個 AI 模型打造的 670+ 原創網站模板與 1,470+ 線上展示合輯，附原始 prompt 與 DESIGN.md（2026-12-13）
+
+- **主線：** —
+- **核心模式：** 蒐羅 670 多個原創網站模板、1,470 多個線上展示，各由 15 個模型之一打造，附原始 prompt 與 DESIGN.md，可貼進 Claude Code 等工具生成落地頁、SaaS 網站等頁面；GitHub Search 501 星。
+- **與既有模式的關係：** 屬課程與合輯一類：現成提示詞與模板的資源合輯，不是可複用的 agent 工作流程；歸入 skills 子頁；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 501★；forks／issues／近期 commit 未查；15 個模型各自產出是否經篩選或評分未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/liyupi/awesome-vibe-coding-websites)
+- **成熟度：** ⏳ 新興（本庫首次收錄，合輯型資源，尚無第三方採用或複現數據）
 
 #### Kodus／Code Review Bench：開源程式碼審查基準測試把 Amazon Ergo 1.0 加入對象，與 Claude Opus 5.5／Sonnet 對照（2026-12-07）
 

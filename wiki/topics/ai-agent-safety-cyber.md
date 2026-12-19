@@ -3,21 +3,21 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 25
 attribution_count: 92
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 38
-pending_overdue: 18
-pending_next_review: "2026-12-19"
+pending_overdue: 20
+pending_next_review: "2026-12-21"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -186,9 +186,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **揭露來源**：Google News／Axios（12-14 10:04 UTC），互動 0，僅標題可用，原料無可讀內文
 - **核心主張（僅標題可用）**：報導稱 Anthropic 與 OpenAI 上月（12-05 聯合聲明）各自發出的加密研究限制警告，其實被 NSA 的協調工作拖延最多七週才對外公布；拖延期間具體細節與 NSA 要求內容均未見報導
-- **與既有敘事的關係**：為本頁 12-09 條目中 The Guardian 稱「NSA 據傳考慮限制」一句補上時間軸細節——不是限制內容本身，而是揭露時程被拖延；列入「## 模型網攻能力與防護」表 12-14 列（面向：摩擦），對應 12-09 待查證標記已加訊號日
+- **與既有敘事的關係**：為本頁 12-09 條目中 The Guardian 稱「NSA 據傳考慮限制」一句補上時間軸細節——不是限制內容本身，而是揭露時程被拖延；列入「## 模型網攻能力與防護」表 12-14 列（面向：摩擦），對應 12-09 條目的懸置標記已加訊號日
 - **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低；拖延期間 NSA 具體協調內容均未見報導
-- 待查證細節見 12-09 條目（已加訊 2026-12-14）
+- 懸置細節見 12-09 條目（已加訊 2026-12-14）
 
 #### Business Insider：逾 200 名學界與業界人士連署抗議 Anthropic 加密研究使用限制，稱「我們都該擔心」（2026-12-12 新增）
 

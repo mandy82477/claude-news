@@ -3,14 +3,14 @@ page: "topics/community-creative-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-17"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/community-integrations"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 5
 attribution_count: 14
 attribution_last: "2026-12-17"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-17
 
 > **創意工具 Agent 整合添社群貼文重製取向：PopostAI**（2026-12-17）
@@ -113,6 +113,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** 僅有 GitHub Search 星數（500★）可查；forks／issues／近期 commit 未查；草圖辨識的具體演算法與生成房屋的精確度未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/Nyxera0x/blueprint)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### 烏克蘭開發者 25 天內用 Claude Code 寫出 1:1 還原基輔的空防模擬遊戲，約 20 萬行程式碼（2026-12-13）
+
+- **主線：** —
+- **核心模式：** KarloBag.eu 與 Tom's Hardware 同日報導：一名烏克蘭開發者用 Claude Code 在 25 天內寫出約 20 萬行程式碼、1:1 還原基輔的空防模擬遊戲，報導稱若手寫約需八年；開發者表示這是因應現實空襲、取得「可控感」的心理調適專案。
+- **與既有模式的關係：** 與創意工具整合相鄰但不同：這是用 Claude Code 產出遊戲本身的單人大規模案例，不是把 agent 接進創作工具；歸入創意工具子頁；單次個人專案，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 兩家媒體同日報導（Google News 轉引）；「20 萬行」與「手寫約需八年」的估算方法、遊戲是否公開可玩均未見報導（細節未載）。
+- **來源：** Google News / KarloBag.eu、Tom's Hardware（2 個來源）；[KarloBag.eu 原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxNeFJDWkhCWEFtOU8ybUl0NllZd3Z3VGhXdXBKbDZUdU5vMjlnSHdQSFl0Wm92aTNKWC1HNGkwNjZ4RlpueF9nN25ocGhWd3huQUc4NVNyYzhVeThCWHduM2F6c25UWXVpWEVrNVRBU0c0ZDItNk5hSEdQZk5fM2pYVS01aUZUeXpuY3BLMVVkNm9NX0YzLU1xMW1FaGRhbGZDMGs4MTJmSkljQlFLLTRPMnNLSkZQUy1hY2Jxeldn?oc=5)、[Tom's Hardware 原文](https://news.google.com/rss/articles/CBMijANBVV95cUxQejZjeEdmY0MxT0Y4ZFJtclFqUVY5UldVUVVZWHdwdnZSak1Zdm5hNEJsMVF4bkVha2xwc3BjbnNGVC1oZG5PdV9iSzM1NEhNS2xwaWVYaDlYNkdYbVBXcFpMY2xqV1gyUnN5M1pzZ3hyUlY5X0l1T1J0eUx2VXlFR2Jua3B3X3VMYzhEYWxiOHE1bU1NOWJiVkQxSnlZVlRZWGdIQ08tMGs4WDRacHhvMnRDWV9UZXY4RjlKdU1XVVVUV1BkdEQyaFpPN2YtSEdxUkZReFkwblZRWTZ6NzRsbWZuV0cwWjIwYmgwVFpKbWhub29Gb0ctdVFTUkVmVTFLSnhETVltS0xDMHQtZ004cGRVeU0td0MyNGctdV9waF9LYm5mXzFqSEZVNFBzaGN6TEltd0pCQkhBRUhxQkNBVHkzYlRPWFZ2c3VhR3FhQlVydE15Y25Sb3FZZ2dkM0h5eDNES3BlV3I3TUwwRC1vQUx0bmMyYnF3b2lyVklyS0ZsQ2VtdDVqWU1fdW8?oc=5)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一媒體轉引案例，僅標題與報導摘要可用，無第三方複現）
 
 #### xikhar/papercraft：Agent skill 把手工拼貼紙藝風格套用到遊戲、互動場景、網頁與動畫，近 4 天星速 +776（約 194 星/日）（2026-12-11）
 

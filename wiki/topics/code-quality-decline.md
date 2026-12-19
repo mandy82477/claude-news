@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-12-13"
 last_news_update: "2026-12-13"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 6
 parent: null
 children: "['topics/code-quality-decline-archive']"
 page_role: "hub"
-days_since_news_subtree: 5
+days_since_news_subtree: 6
 inbound_links: 49
 attribution_count: 59
 attribution_last: "2026-12-13"

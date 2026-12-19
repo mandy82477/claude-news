@@ -4,14 +4,14 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-04"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-04"
 status_main: "active"
-days_since_news: 14
+days_since_news: 15
 parent: null
 children: "['entities/boris-cherny-archive']"
 page_role: "hub"
-days_since_news_subtree: 14
+days_since_news_subtree: 15
 inbound_links: 37
 attribution_count: 14
 attribution_last: "2026-12-04"
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** Claude Code 設計理念與工程實務最主要的公開發言來源
 **首次出現：** 2026-04-23（事後報告發布）
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-04
 
 > **最新動態**（2026-12-04）
@@ -46,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-**2026-12-04**，BigGo Finance 轉載報導稱一位「Claude Code 開發負責人」投書主張 AI agent 能力的天花板取決於交派任務者的雄心（僅標題可用，具名身分未載，標記見下）。
+Boris Cherny 是 Anthropic Claude Code 的打造者與負責人；近期未見其具名公開發言，12-04 起的新報導都未指名受訪者或投書者。**2026-12-04**，BigGo Finance 轉載報導稱一位「Claude Code 開發負責人」投書主張 AI agent 能力的天花板取決於交派任務者的雄心（僅標題可用，具名身分未載，標記見下）。
 
 ❓ **待查證**（標 2026-12-04｜查 Ambition of the Delegator、Ceiling on AI Agents｜複 2026-12-18）｜**投書者身分未載**（2026-12-04 報導）：BigGo Finance 報導稱一位「Claude Code 開發負責人」投書主張 AI agent 能力天花板取決於交派任務者的雄心；具名身分未見報導，候選為本人（現任 Head of Claude Code），待具名來源出現再收斂歸屬。
 

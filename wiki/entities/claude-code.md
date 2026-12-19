@@ -4,22 +4,22 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 132
 attribution_count: 881
 attribution_last: "2026-12-18"
 top_source: "github-issues"
-pending_count: 11
-pending_overdue: 4
-pending_next_review: "2026-12-19"
+pending_count: 12
+pending_overdue: 6
+pending_next_review: "2026-12-21"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **最新動態**（2026-12-18）
@@ -78,12 +78,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **版本：**
 
-- npm `stable`＝**2.1.332**、`latest`＝**2.1.346**（dist-tags，查證 2026-12-12），差 14 個版號。stable 本週未前進（仍為 2.1.332，上週由 2.1.326 升上來）。
-- **該不該升**：**本站核對過的破壞性變更已全部落在 stable 裡**（最高 v2.1.321）；2.1.327～332 無新增破壞性變更
-  - 含先前只有 latest 才有的寫入邊界設定（`blockWritesOutsideWorkingDirectories`，2.1.314）
-  - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設模型（2.1.321）
-  - **升上 stable 這一步本身就會改到既有行為**，升之前先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
-  - latest 之後多出來的是 2.1.333–352 的新功能（含 v2.1.340 破壞性變更、v2.1.352 新增 `/code-review --stack` 等 112 項），逐版與通道見 [[entities/claude-code-releases]]
+- npm `stable`＝**2.1.352**、`latest`＝**2.1.353**（dist-tags，查證 2026-12-19），只差 1 個版號。**stable 這週一次前進 20 個版號**（2.1.332→2.1.352），是本站記錄以來最大一次跳躍。
+- **該不該升**：**這一輪升 stable 不再是無痛的**——2.1.333～352 之間有多項破壞性變更，升之前逐條確認下列四項會不會打到你
+  - `CLAUDE_CONFIG_DIR` 有設時，`~/.claude` 的指令檔**不再載入**（2.1.347）；要保留就在該目錄的 `CLAUDE.md` 加一行 `@~/.claude/CLAUDE.md`
+  - `Bash(rm *)`、`Bash(sed *)` 這類允許規則**不再涵蓋經 `xargs` 執行的同一指令**（2.1.347），會改問或直接拒絕
+  - TLS 改拒絕未標記為憑證頒發機構、或限定他用的根／中繼憑證（2.1.347），自簽內網憑證要重簽
+  - 自動記憶的 `MEMORY.md` **不再以「必須逐字遵守的指令」呈現給 Claude**（2.1.348），嚴格規則要搬回 `CLAUDE.md`
+  - 用 self-hosted runner 的團隊另有一串破壞性變更（2.1.340 雲端帳單、2.1.347–352 的 `EnterWorktree`、git 讀取與告警日誌字樣），逐版見 [[entities/claude-code-releases]]
+  - latest 現在只多出 2.1.353（MCP 伺服器技能轉正式發布等），逐版與通道見 [[entities/claude-code-releases]]
 
 **近期平台與文件異動：**
 
@@ -96,7 +98,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Messages API 推出 async tools（官方 release notes，2026-12-09）**：慢工具先回 `status: "running"`，Claude 繼續做事，結果好了再送；Managed Agents 另有 beta 版
   - 媒體稱 GA，官方該條未標 GA 或 beta 字樣（[來源](https://platform.claude.com/docs/en/release-notes/overview)，2026-12-12 查證）
 - **Claude Code 執行檔改預先編譯（v2.1.339 CHANGELOG，2026-12-12 查證）**：各平台二進位檔改 ahead-of-time 編譯，忽略 `BUN_INSPECT` 與多數 `BUN_OPTIONS`，Linux／macOS 堆疊上限須 ≥ 540 KB
-  - The New Stack 稱此即「不重寫 Rust 的加速法」，加速幅度僅標題、官方未載；底層為 Bun 見 [[entities/claude-code-releases]]
+  - ❓ **待查證**（標 2026-12-10｜查 Rust rewrite、v2.1.339｜複 2026-12-24）｜**The New Stack 稱此即「不重寫 Rust 的加速法」**（2026-12-10，僅標題）：加速幅度官方未載；底層為 Bun 見 [[entities/claude-code-releases]]
 
 **縮 context／省 token（官方動向，2026-12-12 查證）：**
 

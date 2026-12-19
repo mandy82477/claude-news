@@ -3,14 +3,14 @@ page: "topics/community-integrations"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/community-tech-patterns"
 children: "['topics/community-creative-tools']"
 page_role: "hub+child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 2
 attribution_count: 45
 attribution_last: "2026-12-18"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **Plugin / MCP 整合新增一則實測：三個 MCP 伺服器互喊「先查我」，Claude Code 與 Codex 全部照查**（2026-12-18）
@@ -78,6 +78,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** GitHub Search；[GitHub](https://github.com/eyfel/mcp-server-solidworks)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
+#### trina-app/trina-ax：讓整間公司共用同一份 Claude Code／Codex 設定、team skills 與共用 AI session（2026-12-16）
+
+- **主線：** —
+- **核心模式：** 自架平台，讓公司一次設定、全員共用同一份 Claude Code 與 Codex 環境，整合公司內部檔案、team skills、MCP、共用 AI session，並支援依人分配的資料夾權限；GitHub Search 526 星。
+- **與既有模式的關係：** 與 MCP 整合相鄰：把設定、team skills、MCP 與共用 session 打包成公司級平台，不是單一 MCP 整合；歸入整合子頁；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 526★；forks／issues／近期 commit 未查；「per-person 資料夾權限」與「共用 AI session」實際隔離機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/trina-app/trina-ax)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
+
+#### sepehr071/iran-mcp：147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，鎖定伊朗在地網站（2026-12-16）
+
+- **主線：** —
+- **核心模式：** 集合 147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，涵蓋 Digikala／Torob 比價、Divar 搜尋、Jajiga 訂房等伊朗在地網站，附波斯文與英文雙語 Agent Skills；GitHub Search 329 星。
+- **與既有模式的關係：** 屬 MCP 整合邊緣：單一市場、大量垂直網站的 MCP／Skills 打包集合，不是單一可複用的整合機制；歸入整合子頁；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 329★；forks／issues／近期 commit 未查；147 個 MCP server 的個別品質與維護狀態未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/sepehr071/iran-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者打包集合，尚無第三方採用或複現數據）
+
 #### Piebald-AI/claude-code-lsps：Claude Code 外掛市集收錄多款 LSP（language server）伺服器（2026-12-15）
 
 - **主線：** —
@@ -95,6 +113,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** dev.to 第一手部署筆記，13 讚（依規則以內容判斷不看讚數）；「九次同意」對應哪些權限範圍、能否經企業層級策略減免未見報導（細節未載）。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單篇部署筆記，尚無第三方覆核或採用回饋）
+
+#### PapilotAI/papilot：AI LaTeX 編輯器，支援 Claude Code、Codex、Cursor、Copilot 等多款 agent，可在 PDF 上註解並與 Overleaf 即時同步（2026-12-06）
+
+- **主線：** —
+- **核心模式：** AI LaTeX 編輯器，可在 PDF 上直接註解、比對排版後的差異，並與 Overleaf 即時同步；同時相容 Claude Code、Codex、Cursor、Copilot 等多款 coding agent，GitHub Search 500 星。
+- **與既有模式的關係：** 屬 MCP 整合邊緣：把多款 agent 接進學術寫作／排版工具鏈（LaTeX、Overleaf），與創意工具整合取向不完全對應；歸入整合子頁；主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；多款 agent 的實際相容程度與具體整合方式未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/PapilotAI/papilot)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 ### 2026-11
 

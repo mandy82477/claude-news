@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active（現行 Opus；取代 [[entities/opus-5|Opus 5]] 成為各方案預設，Opus 5 官方已改列 Legacy）"
 domain: "🤖 模型"
-last_updated: "2026-11-25"
+last_updated: "2026-12-19"
 last_news_update: "2026-11-25"
 status_main: "active"
-days_since_news: 23
+days_since_news: 24
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 23
+days_since_news_subtree: 24
 inbound_links: 38
 attribution_count: 45
 attribution_last: "2026-11-25"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **別名：** claude-opus-5-5
 **首次出現：** 2026-09-23（本站收錄；官方發布日 2026-09-22）
-**最後更新：** 2026-11-25
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-11-25
 
 > **Opus 5.6 傳言齊發**（2026-11-25）
@@ -40,6 +40,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 現況
+
+- **自 2026-11-25 起無新動態**（2026-12-19 核）：本頁被全庫多處引用，停滯是事實而非漏更新——Opus 5.5 仍是現行 Opus，官方自此後未再就它發布消息。
 
 **2026-11-25**：🔎 **查無官方**（標 2026-11-25｜查 Opus 5.6、TestingCatalog｜複 2026-12-26｜訊 2026-11-26）｜**下一代 Opus 傳言齊發**（2026-12-12 查證：[模型總覽](https://platform.claude.com/docs/en/models/overview)現列 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 與 Mythos 5.2 等，無 Opus 5.6；[anthropic.com/news](https://www.anthropic.com/news) 11-09 後至 12-12 無新 Opus 公告；TestingCatalog 本環境被擋，未讀原文）：Crypto Briefing 稱 Anthropic 正在 Claude Code 內測試下一代 Opus 模型，TestingCatalog AI News 稱該測試為 A/B 測試、代號 Opus 5.6。同日另有傳言稱降價 20%（Pasquale Pillitteri）與社群流傳 3D 場景生成 demo（X 貼文），定價傳言細節見 [[entities/pricing]]。四個來源同日圍繞同一款未發布模型，互動量均為 0，官方未證實（上述查證後仍無官方說法）。11-26 另有 Nacionale 標題稱「Opus 5.6 推出後 Opus 5.5 不會立刻下架」，摘要只轉述依 Anthropic 既有規則會保留一段時間，仍屬 Opus 5.6 傳言的延伸、非官方公告（[[news/2026-11-26]]）。
 

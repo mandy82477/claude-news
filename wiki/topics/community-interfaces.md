@@ -3,14 +3,14 @@ page: "topics/community-interfaces"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-14"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-14"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 5
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 4
+days_since_news_subtree: 5
 inbound_links: 2
 attribution_count: 36
 attribution_last: "2026-12-14"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-14
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-14
 
 > **行動裝置遠端控制添「讀螢幕操作手機」案例；Agent 活動可視化添 80ms 原生整合介面**（2026-12-14）
@@ -78,6 +78,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
+#### icodehq/icode-dive：OpenAI Skydive 的開源替代，語音優先、本機運行的電腦操作 harness，供多款 coding agent 共用（2026-12-17）
+
+- **主線：** —
+- **核心模式：** 開源、語音優先、本機運行的電腦操作 harness，讓使用者直接用講的操作 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot 等多達 12 款 coding agent；定位為 OpenAI Skydive 的開源替代品；GitHub Search 522 星。
+- **與既有模式的關係：** 與手機遠端控制同屬操作 agent 的輸入介面，但這裡是桌面端語音、本機運行；歸入介面子頁，尚無專屬類別；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（522★），無 forks／issues／近期 commit 佐證可查，未另行查證；語音辨識引擎、延遲與多 agent 切換機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/icodehq/icode-dive)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
+
 #### ghorbelhamdi/buddy-android：Android 浮動泡泡 AI 助理讓 Claude Code 等多款 agent 讀螢幕、幫你點擊打字操作手機（2026-12-14）
 
 - **主線：** —
@@ -95,6 +104,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** 僅有 GitHub Search 星數（508★），無 forks／issues／近期 commit 佐證可查，未另行查證；「用自己帳號」的實際驗證機制與跨 3 款 agent 的整合深度未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/cristicretu/diri)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### AkaraChen/cc-remote：讓 Claude Code 的模型跑在遠端主機執行，工具呼叫留在本機（2026-12-13）
+
+- **主線：** —
+- **核心模式：** 把 Claude Code 的模型推理放到遠端主機執行，但檔案讀寫與工具呼叫留在本機端處理，兩端分離達成「算力在雲、資料在地」；GitHub Search 506 星。
+- **與既有模式的關係：** 不是手機遠端控制（那是人用手機控制 agent），也不是 MCP 整合：這是把模型執行與工具執行拆成兩端的架構取向；歸入介面子頁；單一工具案例，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 506★；forks／issues／近期 commit 未查；具體傳輸協定與延遲實測未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/AkaraChen/cc-remote)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案，尚無第三方採用或複現數據）
 
 #### How-To Geek：把舊 Android 手機裝 Termux 跑 Claude Code，實測可當真正的開發機用（2026-12-08）
 

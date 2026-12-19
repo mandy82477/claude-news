@@ -3,15 +3,15 @@ page: "topics/community-tech-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-11"
+last_updated: "2026-12-19"
+last_news_update: "2026-12-18"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 7
+days_since_news: 1
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 7
+days_since_news_subtree: 1
 inbound_links: 58
 attribution_count: 21
 attribution_last: "2026-11-19"
@@ -30,11 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-19
+**最後新聞更新：** 2026-12-18
 
-> **目錄新增 17 個工具、46 列舊條目加註「首見後未見後續」**（2026-12-12）
-> 涵蓋 12-06～12-11 的 GitHub 新品與 Show HN，多為單一來源或僅星數，沒有使用回報，各症狀列首選都沒動。四款雲端多 agent 工作區同日冒出（12-09），OpenAI 的 mcpfs 與 context-mode 同思路，另有一份 grep 不輸索引工具的單人 benchmark，已寫進推薦細節。
+> **目錄新增 37 個工具、移出 48 列「首見後零後續」舊條目**（2026-12-19）
+> 涵蓋 12-12～12-18 的 GitHub 新品與 Show HN，多為單一來源或僅星數，各症狀列首選都沒動。移出的是 10-15 以前首見、11-14 起標「首見後未見後續」、此後日報仍零提及的列。
 
 ---
 
@@ -54,11 +54,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 帳單爆了，看不到錢花在哪 | ⌨️ [**tare**](https://github.com/kelviq/tare) | 要桌面常駐、不想開終端 → 🖥️ [TokenEater](https://github.com/AThevon/TokenEater)（僅 macOS）；想比較多個 coding agent 的花費 → 🖥️ [Frugal Tokens](https://github.com/dpclark4/frugal-tokens) | 🟡（判 08-27｜查 11-22，307★、08-28 後未更新） |
 | 額度快用完，想在斷線前被提醒 | ⌨️ [**Claude-Code-Usage-Monitor**](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) | 要跨平台、作者還在更新 → ⌨️ [claude-usage-widget](https://github.com/bozdemir/claude-usage-widget)（53★）；用 Windows、想自己設到幾 % 就叫你 → 🖥️ [usage-monitor-for-claude](https://github.com/jens-duttke/usage-monitor-for-claude) | ⚪（判 09-22｜查 11-22，8,814★、07-05 後未更新） |
 | context 一直被工具輸出撐爆 | 🔌 [**pxpipe**](https://github.com/teamchong/pxpipe) | 不能接受請求過代理層 → 🧩 [Graft](https://github.com/trailhq/Graft)（數字有爭議，見細節）；還不確定是誰在撐爆 → 先跑 ⌨️ [PrismoDev](https://github.com/shanirsh/prismodev) 診斷 | 🟡（判 08-05｜查 11-22，7,985★、11-20 仍在推送） |
-| 接手沒碰過的大 repo，agent 讀不懂 | 🧩 [**graphify**](https://github.com/Graphify-Labs/graphify) | 要讓**人**看懂而非 agent → [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)；要把架構畫成圖交付 → [archify](https://github.com/tt-a1i/archify)；改 code 要索引自動同步 → [codegraph](https://github.com/colbymchenry/codegraph) | 🟢（判 05-02 起多來源｜查 11-20，15.1 萬★） |
+| 接手沒碰過的大 repo，agent 讀不懂 | 🧩 [**graphify**](https://github.com/Graphify-Labs/graphify) | 要讓**人**看懂而非 agent → [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)；要把架構畫成圖交付 → [archify](https://github.com/tt-a1i/archify)；改 code 要索引自動同步 → [codegraph](https://github.com/colbymchenry/codegraph) | 🟢（判 05-02 起多來源｜查 12-19，12-18 發版 0.9.131；15.1 萬★ 為 11-20 數字） |
 | 每開新 session 都要重講一遍 | ⌨️ [**brain.md**](https://github.com/mindmuxai/brain.md) | 要團隊共享而非單機 → 🖥️ [OzBrain](https://ozbrain.com)（付費服務）；已在用 Obsidian → VIR | 🟡（判 08-25｜查 11-22，721★、11-13 仍在推送） |
-| 多個 agent 在同一 repo 互相覆蓋 | 🖥️ [**ness**](https://github.com/ness-dev/ness)（原名 Harness） | 已經用 worktree 隔離、只差 commit 落地不打架 → 🧩 [Claude Code Merge Queue](https://github.com/funador/claude-code-merge-queue)；要跨 harness 統一協作邏輯 → [omnigent](https://github.com/omnigent-ai/omnigent) | 🟢（判 04-29 起多來源｜查 11-01，103★、10-30 仍在推送） |
-| 一堆 agent 在跑，看不到誰卡住 | ⌨️ [**Omar**](https://github.com/omar-os/omar) | 只跑 3–5 個、不想多花一毛 token → [HUD](https://github.com/adrida/hud-mode)（走官方 event stream）；要 GUI 主控台 → 🖥️ [episko](https://github.com/respeak-io/episko)（原名 Cockpit） | 🟡（判 05-02｜查 11-22，52★、11-22 仍在推送） |
-| 它說做完了，但根本沒做 | 🧩 [**Groundtruth**](https://github.com/vnmoorthy/groundtruth) | 要留可稽核證據給團隊審 → [Proof Loop](https://github.com/LeoStehlik/proof-loop)（建構者／驗證者分離） | 🟡（判 04-27｜查 11-22，7★、最後推送 07-20 未更新） |
+| 多個 agent 在同一 repo 互相覆蓋 | 🖥️ [**ness**](https://github.com/ness-dev/ness)（原名 Harness） | 已經用 worktree 隔離、只差 commit 落地不打架 → 🧩 [Claude Code Merge Queue](https://github.com/funador/claude-code-merge-queue)；要跨 harness 統一協作邏輯 → [omnigent](https://github.com/omnigent-ai/omnigent) | 🟢（判 04-29 起多來源｜查 12-19，12-18 仍在推送；103★ 為 11-01 數字） |
+| 一堆 agent 在跑，看不到誰卡住 | ⌨️ [**Omar**](https://github.com/omar-os/omar) | 只跑 3–5 個、不想多花一毛 token → [HUD](https://github.com/adrida/hud-mode)（走官方 event stream）；要 GUI 主控台 → 🖥️ [episko](https://github.com/respeak-io/episko)（原名 Cockpit） | 🟡（判 05-02｜查 12-19，12-18 仍在推送；52★ 為 11-22 數字） |
+| 它說做完了，但根本沒做 | 🧩 [**Groundtruth**](https://github.com/vnmoorthy/groundtruth) | 要留可稽核證據給團隊審 → [Proof Loop](https://github.com/LeoStehlik/proof-loop)（建構者／驗證者分離） | 🟡（判 04-27｜查 12-19，預設分支最後 commit 04-27；7★ 為 11-22 數字） |
 | CLAUDE.md 寫了它不聽 | —（答案是機制不是工具，見細節） | 規則多到耗 token → Writ；跨工具設定碎片化 → Caliber | —（這一列沒有工具可評，理由見細節） |
 | 不想被單一供應商綁死 | 🔌 [**Workweave Router**](https://github.com/weave-os/router) | 只想改用本地模型、不動主配置 → claudely；想繞過計量計費 → clarp（⚠️ 政策風險，見細節） | 🟡（判 06-27｜查 11-22，5,621★、11-22 仍在推送） |
 
@@ -112,6 +112,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **「說做完了但沒做」多一筆需求證據**（dev.to，12-05 發文、12-11 入日報）：同一個有問題的 app，Claude Code、Codex、Antigravity 都通過自己寫的測試，作者再手動破壞程式碼 120 次，三者的修復表現才分出差異；討論見 [[topics/community-tech-discussions]]，首選 Groundtruth 不變。
 - **「CLAUDE.md 不聽」再添一個事故佐證**（dev.to，11-28）：作者把「已知會出錯的指令形態」從給 agent 看的筆記搬進 PreToolUse hook 直接擋下，與上面「答案是機制不是工具」同向，見 [[topics/community-pattern-trends]] 趨勢一。
 
+- **12-12～12-18 的新品都只有單一來源或星數**：各列首選都不變；帳單這列多了 Flamerix（dev.to，12-15），額度與多 agent 兩列沒有新首選。
+- **Flamerix 是預防式，不歸因**（dev.to，12-15）：用約 70 行 Bun preload 關掉每 30 秒重送對話產生狀態列的計時器；作者自估占花費 16.4%，他人測得約 8–26%。
+- **hoprig 解的是撞限後換供應商，不是提醒**（12-12，503★）：把各 session 併進同一儀表板，用量上限一到就把工作移到另一家；額度告警首選不變。
+- **「CLAUDE.md 不聽」多了檢查工具 agnix**（12-15，521★）：只驗 CLAUDE.md、SKILL.md、hooks 與 MCP 設定的寫法，不保證規則被遵守；答案仍是機制（見 [[topics/community-pattern-trends]] 趨勢一）。
+- **Understand-Anything 的網址改列 KnowifyLab**（12-15，96,471★）：推論與原專案是同一個（同名、2026-03 出生），決策表與目錄連結已換；首選 graphify 不變。
+
 ### AI 寫久了人會不會退化（只有現象，還沒有能推薦的工具）
 
 - 2026-04～05 被反覆提起的四個現象：**技能退化**（不再獨立解題，調試能力萎縮）、**命名漂移**（同概念出現四個名字）、**架構邊界侵蝕**（為讓測試通過直接跨邊界）、**無法獨立 debug**（程式在跑但沒有心智模型）。
@@ -130,7 +136,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|
 | [**graphify**](https://github.com/Graphify-Labs/graphify) | 🟢（判 05-02 起多來源，當時 40k★＋作者宣稱 71×；查 11-20，15.1 萬★（星數快照）、forks 13,365（11-01 查）、`/graphify` skill、本機 AST 免向量 DB） | 【給 agent·索引】把 codebase（含文件、SQL schema）建成知識圖譜供跨 harness 查詢 |
 | [**codegraph**](https://github.com/colbymchenry/codegraph) | ⚪（判 09-02 讀者提問查證；查 09-22，71,801★、forks 4,612、仍在更新） | 【給 agent·索引】預索引 code 知識圖、**改 code 自動同步**、全本機——與 graphify 直接競品，auto-sync 主張更進一步，社群實測待累積 |
-| [**Understand-Anything**](https://github.com/Egonex-AI/Understand-Anything) | 🟡（判 11-14，dev.to 單一第三方實測；查 09-22，83,707★、forks 7,057） | 【給人·探索式理解】把任意 code 變成可探索、可搜尋、可提問的互動知識圖——新人接手看懂 codebase 的那一格 |
+| [**Understand-Anything**](https://github.com/KnowifyLab/Understand-Anything) | 🟡（判 11-14，dev.to 單一第三方實測；查 12-15，96,471★（推論同專案，網址改列 KnowifyLab）） | 【給人·探索式理解】把任意 code 變成可探索、可搜尋、可提問的互動知識圖——新人接手看懂 codebase 的那一格 |
 | [**archify**](https://github.com/tt-a1i/archify) | 🟡（判 11-14，dev.to 單一第三方實測；查 09-22，69,632★、forks 4,670、20 天內漲六成） | 【給人·交付級圖表】架構／時序／資料流／生命週期圖，自包含 HTML 可匯出——把架構講給別人聽、寫進文件；🧩 `npx skills add tt-a1i/archify -g` |
 
 **寫碼紀律／方法論**——改變 Claude 寫 code 的行為
@@ -184,6 +190,43 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 工具 | 類型 | 採用 | 首次出現 | 簡介 |
 | --- | --- | --- | --- | --- |
+| [**Whiteboard**](https://whiteboard.build/) | 其他 | ⏳ | 2026-12-18 | Show HN（YC W26，2 個來源）：把大型 PR 轉成帶影片與架構圖、可下鑽到逐行 diff 的互動式 RFC；無使用回報 |
+| [**Impulse AI**](https://www.impulselabs.ai/) | 多 Agent | ⏳ | 2026-12-18 | Show HN（2 個來源）：跑完整 ML 生命週期的 agent，可接 Claude、Codex 或任何 MCP agent；自稱 MLE-bench 第一，未見覆核 |
+| [**Bicycle-HQ/bicycle-app**](https://github.com/Bicycle-HQ/bicycle-app) | UI 工具 | ⏳ | 2026-12-18 | Show HN：Mac app，agent 以語音摘要、圖表、diff 或影片回報進度；單一來源，無使用回報 |
+| [**Sudoer**](https://coderats.llc/) | IDE/終端 | ⏳ | 2026-12-18 | Show HN：Vim 為核心、把 agent CLI 與固定流程整合的 IDE；單一來源，無使用回報 |
+| [**ZiChuanLan/agent-purge**](https://github.com/ZiChuanLan/agent-purge) | 整合工具 | ⏳ | 2026-12-18 | 本地主控台，跨 Codex、Claude、OpenCode、Grok 統一替換或注入 system prompt；2,687 星，僅星數佐證 |
+| [**GUYI-AI/gugu**](https://github.com/GUYI-AI/gugu) | 多 Agent | ⏳ | 2026-12-18 | 團隊在自己電腦跑 Claude Code 與 Codex、於專案群組共享任務與結果；507 星，僅星數佐證 |
+| [**clipy-recorder/claude-code-screen-recorder**](https://github.com/clipy-recorder/claude-code-screen-recorder) | UI 工具 | ⏳ | 2026-12-18 | 讓 Claude Code 看螢幕錄影並邊看邊討論（`/record`、`/watch`）；500 星，僅星數佐證 |
+| [**khubaibkhan4/Perch**](https://khubaibkhan4.github.io/Perch/) | UI 工具 | ⏳ | 2026-12-17 | Show HN：把 Claude Code、Codex 的核准視窗送到 Mac 瀏海，用快速鍵放行；與 10-25 的 Perch 不同專案，單一來源 |
+| [**JanyKoulen/Varys**](https://github.com/JanyKoulen/Varys) | UI 工具 | ⏳ | 2026-12-17 | Show HN：Mac 語音喚醒、用講的操作原本的 Claude Code；單一來源，無使用回報 |
+| [**icodehq/icode-dive**](https://github.com/icodehq/icode-dive) | UI 工具 | ⏳ | 2026-12-17 | 開源語音優先、本機運行的電腦操作 harness，支援 12 款 coding agent；522 星，僅星數佐證 |
+| [**RooAGI/Membrick**](https://github.com/RooAGI/Membrick) | 記憶工具 | ⏳ | 2026-12-17 | coding agent 持久記憶層，檢索「目前仍成立的狀態」；511 星，僅星數佐證 |
+| [**Druthulu/ProjectArchitect**](https://github.com/Druthulu/ProjectArchitect) | 工作流 | ⏳ | 2026-12-17 | 把「想法→路線圖→完成專案」固定成步驟的 Claude Code 工作流；510 星，僅星數佐證 |
+| [**JialaoLiu/dsh-baton**](https://github.com/JialaoLiu/dsh-baton) | 模型路由 | ⏳ | 2026-12-17 | MCP server：把任務交棒給本機 DeepSeek harness 再帶回結果，分攤雲端用量；307 星，僅星數佐證 |
+| [**PopostAI/popost**](https://github.com/PopostAI/popost) | 其他 | ⏳ | 2026-12-17 | 把短影音與圖文貼文連結轉成可編輯專案，支援 20 多種 agent；3,202 星，僅星數佐證 |
+| [**eyfel/mcp-server-solidworks**](https://github.com/eyfel/mcp-server-solidworks) | 整合工具 | ⏳ | 2026-12-16 | 把 SolidWorks API 包成 MCP server，讓 Claude 操作 CAD；550 星，僅星數佐證 |
+| [**wataru-maeda/react-native-boilerplate**](https://github.com/wataru-maeda/react-native-boilerplate) | 其他 | ⏳ | 2026-12-16 | 內建 AGENTS.md 規則與 skills 的 React Native 樣板；529 星，僅星數佐證 |
+| [**trina-app/trina-ax**](https://github.com/trina-app/trina-ax) | 整合工具 | ⏳ | 2026-12-16 | 自架方案，全公司共用同一份 Claude Code／Codex 設定、team skills 與 session；526 星，僅星數佐證 |
+| [**sepehr071/iran-mcp**](https://github.com/sepehr071/iran-mcp) | 整合工具 | ⏳ | 2026-12-16 | 147 個 MCP server 與 29 組工具包，鎖定伊朗在地網站；329 星，僅星數佐證 |
+| [**Flamerix**](https://dev.to/alexr/flamerix-a-bun-preload-that-stops-claude-code-burning-tokens-on-status-lines-1j0d) | 費用監測 | ⏳ | 2026-12-15 | dev.to：約 70 行 Bun preload，關掉每 30 秒重送對話產生狀態列的計時器；作者自估佔花費 16.4%，他人測得 8–26% |
+| [**agent-sh/agnix**](https://github.com/agent-sh/agnix) | 搜尋/診斷 | ⏳ | 2026-12-15 | 驗證 CLAUDE.md、AGENTS.md、SKILL.md、hooks 與 MCP 設定的 linter 與 LSP；521 星，僅星數佐證 |
+| [**Piebald-AI/claude-code-lsps**](https://github.com/Piebald-AI/claude-code-lsps) | 整合工具 | ⏳ | 2026-12-15 | 收錄多個 LSP server 的 Claude Code 外掛市集；518 星，僅星數佐證 |
+| [**danielwh2/sprite-stacking**](https://github.com/danielwh2/sprite-stacking) | Skills | ⏳ | 2026-12-15 | 把四張像素視角圖轉成可旋轉的假 3D sprite；2,443 星，僅星數佐證 |
+| [**Exopack**](https://exopack.dev) | UI 工具 | ⏳ | 2026-12-15 | Show HN：讓 Claude Code 把做出的網頁與 Figma 設計逐層比對；僅限 Mac，HN 1 分，單一來源 |
+| [**TabRetake**](https://github.com/gnawbit/tabretake) | UI 工具 | ⏳ | 2026-12-14 | Show HN（HN 46 分）：改 JSON 或對 agent 說一句，就用 Playwright 加 ffmpeg 重錄 app 展示影片；無使用回報 |
+| [**AgentJam**](https://news.ycombinator.com/item?id=50891739) | 多 Agent | ⏳ | 2026-12-14 | Launch HN（YC W25，HN 71 分）：讓任何 agent 互相發現、傳訊息、付費請其他 agent 做事的網路；無使用回報 |
+| [**ChatFerret**](https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk) | 搜尋/診斷 | ⏳ | 2026-12-14 | Show HN：對自己的 claude.ai 對話紀錄做本機全文搜尋的瀏覽器擴充；HN 2 分，單一來源 |
+| [**cristicretu/diri**](https://github.com/cristicretu/diri) | UI 工具 | ⏳ | 2026-12-14 | 原生 app，用各自帳號把 Claude Code、Codex、Gemini 整合進同一介面，開啟約 80 毫秒；508 星，僅星數佐證 |
+| [**ghorbelhamdi/buddy-android**](https://github.com/ghorbelhamdi/buddy-android) | UI 工具 | ⏳ | 2026-12-14 | Android 浮動泡泡助理，讓 agent 讀螢幕、點擊、打字，不需 root；504 星，僅星數佐證 |
+| [**doorlessai/explainer-video**](https://github.com/doorlessai/explainer-video) | Skills | ⏳ | 2026-12-14 | 以純 Three.js 與 Canvas 還原百餘個爆紅動畫頻道風格的 skill；512 星，僅星數佐證 |
+| [**Superglass**](https://superglass.dev/) | UI 工具 | ⏳ | 2026-12-13 | Show HN：給 agent 用的 2D／3D 架構圖工具，有 CLI、MCP 與 skill；HN 4 分，單一來源 |
+| [**Taset Neo**](https://github.com/taset-neo/taset) | 記憶工具 | ⏳ | 2026-12-13 | Show HN：讓 coding agent 知道你離線時做過什麼，整合各 app 的追蹤；HN 3 分，單一來源 |
+| [**VoltAgent/claude-code-skills**](https://github.com/VoltAgent/claude-code-skills) | Skills | ⏳ | 2026-12-13 | 彙整逾 1,000 個官方與社群 agent skills 的清單；38,056 星（2025-10 出生），僅星數佐證 |
+| [**AkaraChen/cc-remote**](https://github.com/AkaraChen/cc-remote) | 整合工具 | ⏳ | 2026-12-13 | 模型跑遠端主機、工具呼叫留在本機；506 星，僅星數佐證 |
+| [**liyupi/awesome-vibe-coding-websites**](https://github.com/liyupi/awesome-vibe-coding-websites) | 其他 | ⏳ | 2026-12-13 | 670 多個網站模板與 1,470 多個展示的合輯，附原始 prompt 與 DESIGN.md；501 星，僅星數佐證 |
+| [**Nyxera0x/blueprint**](https://github.com/Nyxera0x/blueprint) | Skills | ⏳ | 2026-12-13 | 輸入手繪草圖或參考圖，在 Blender 用程式碼生出 3D 房屋；500 星，僅星數佐證 |
+| [**aiskillstore/marketplace**](https://github.com/aiskillstore/marketplace) | Skills | ⏳ | 2026-12-12 | 標榜經安全稽核的 skills 市集，涵蓋 Claude、Codex 與 Claude Code；513 星，僅星數佐證 |
+| [**allswebtech/hoprig**](https://github.com/allswebtech/hoprig) | 費用監測 | ⏳ | 2026-12-12 | 把各 session 併入同一儀表板，撞到用量上限時把工作移到另一家供應商；503 星，僅星數佐證 |
 | [**papercraft**](https://github.com/xikhar/papercraft) | Skills | ⏳ | 2026-12-11 | 把手工拼貼紙藝風格套用到遊戲、互動場景、網頁與動畫的 agent skill；4,422 星（近 4 天 +776），僅星數佐證 |
 | [**clipy-recorder/clipy**](https://github.com/clipy-recorder/clipy) | UI 工具 | ⏳ | 2026-12-11 | 開源螢幕錄影工具，邊錄邊講話即把逐字稿、關鍵畫面與截圖餵給 Claude Code、Codex、Cursor；2,534 星，僅星數佐證 |
 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | 安全工具 | ⏳ | 2026-12-11 | 外部滲透測試工具，主張像 CI/CD 一樣每次部署都跑；HN 188 分，與 12-09 的 ARTEX-CC 是否同一作者未見報導，無使用回報 |
@@ -261,7 +304,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**Crosshead**](https://crosshead.sh/) | 記憶工具 | ⏳ | 2026-11-17 | Show HN：撞到用量上限或 compaction 後，讓 agent 的任務上下文與身分跨 session、跨工具保留；HN 2 分，單一來源 |
 | [**Fardesk**](https://fardesk.franzai.com/) | IDE/終端 | ⏳ | 2026-11-17 | Show HN：開源 iPhone／Mac app，經自己的 Tailscale 把多台電腦的 Claude Code session 集中到手機看，不經第三方伺服器；HN 1 分 |
 | [**meshapplied/goethe**](https://github.com/meshapplied/goethe) | 其他 | ⏳ | 2026-11-17 | Show HN：把有 NVIDIA GPU（Ampere 以上）的 Linux 機器變成相容 OpenAI／Anthropic API 格式的推論伺服器；HN 5 分，單一來源 |
-| [**muaaz9329/cheap-ag**](https://github.com/muaaz9329/cheap-ag) | 模型路由 | ⏳ | 2026-11-17 | MCP server：便宜模型寫程式、測試結果決定變更能不能送出，宣稱讓 $20 訂閱用量延長 50 倍（量測方法未見報導）；335 星，僅星數佐證 |
+| [**muaaz9329/cheap-ag**](https://github.com/muaaz9329/cheap-ag) | 模型路由 | ⏳ | 2026-11-17 | MCP server：便宜模型寫程式、測試結果決定變更能不能送出，宣稱讓 $20 訂閱用量延長 50 倍（量測方法未見報導）；335 星（12-17 為 351 星），僅星數佐證 |
 | [**tuzhechen2005/opus-video-skills**](https://github.com/tuzhechen2005/opus-video-skills) | Skills | ⏳ | 2026-11-17 | Opus 5.5 專用影片製作 skill 庫，一風格一技能，逐格與分鏡皆由程式產生；525 星，僅星數佐證 |
 | [**hitkeeen/blender-ai-mcp-addon**](https://github.com/hitkeeen/blender-ai-mcp-addon)**（原文已失效）** | 整合工具 | ⏳ | 2026-11-16 | Blender 的多模型 AI／MCP 外掛，含視覺化對話、場景工具與 multi-agent 工作流；近 3 天新增約 1,995 星、累計 2,123 星，增速異常，僅星數佐證 |
 | [**cth9191/animate**](https://github.com/cth9191/animate) | Skills | ⏳ | 2026-11-16 | Claude Code 程式化動畫工具，產生單檔短動畫，內建 7 種風格或比對參考素材；2,054 星，僅星數佐證 |
@@ -376,70 +419,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**Zen4-bit/Proxima**](https://github.com/Zen4-bit/Proxima) | 整合工具 | ⏳ | 2026-10-17 | Multi-AI MCP server，讓 ChatGPT、Claude、Gemini、Perplexity 共用同一套 coding 工具；1,197 星（2026-10-17 首見，此後未見後續報導） |
 | [**DayuanJiang/next-ai-draw-io**](https://github.com/DayuanJiang/next-ai-draw-io) | 整合工具 | ⏳ | 2026-10-16 | 用對話畫與編輯 draw.io 流程圖，有網頁版、桌面版與供 Claude Code、Cursor、Codex、VS Code 用的 MCP server；36,275 星，僅星數佐證（2026-10-16 首見，此後未見後續報導） |
 | [**mukul975/cve-mcp-server**](https://github.com/mukul975/cve-mcp-server) | 整合工具 | ⏳ | 2026-10-16 | MCP server，經 21 個 API 提供 27 項資安情報工具（CVE、EPSS、CISA KEV、MITRE ATT&CK、Shodan、VirusTotal）；1,624 星（2026-10-16 首見，此後未見後續報導） |
-| [**Klaster1/vscode-bridge-for-claude-code**](https://github.com/Klaster1/vscode-bridge-for-claude-code) | IDE/終端 | ⏳ | 2026-10-15 | Show HN：VS Code 擴充套件加 Claude CLI 整合，補上傳送編輯器選取內容、提供編輯器 context、呼叫 VS Code 指令與檔案連結四個缺口；HN 單來源（2026-10-15 首見，此後未見後續報導） |
-| [**LuisPCFialho/claude-fuel-gauge**](https://github.com/LuisPCFialho/claude-fuel-gauge) | 費用監測 | ⏳ | 2026-10-14 | Show HN：讓 Claude Code 讀自己的用量上限、到 95% 主動停手；是自動煞車不是提醒，HN 單來源（2026-10-14 首見，此後未見後續報導） |
-| [**Parsimony**](https://parsimony.lasu.dev/) | 其他 | ⏳ | 2026-10-14 | Show HN：開源 benchmark，衡量 AI 模型解題時額外多寫了多少程式碼而非只看解題率；HN 72 分（2026-10-14 首見，此後未見後續報導） |
 | [**wheresryan22/anatomy**](https://github.com/wheresryan22/anatomy) | Skills | ⏳ | 2026-10-13 | 畫互動式等角機械示意圖的 skill，可選配 WebGL 著色；近 2 天暴增 5,899 星、累計 7,894 星，增速異常，僅星數佐證（2026-10-13 首見，此後未見後續報導） |
-| [**lemomo-ai/lemo-opuscar**](https://github.com/lemomo-ai/lemo-opuscar) | Skills | ⏳ | 2026-10-13 | 純程式碼（不用影片模型）產生短片的 skill，附 43 種影片風格提示詞；2,159 星（2026-10-13 首見，此後未見後續報導） |
-| [**MemTensor/memmy-agent**](https://github.com/MemTensor/memmy-agent) | 記憶工具 | ⏳ | 2026-10-13 | 讓 Claude Code、Codex、OpenClaw 等多個 agent 共用同一份使用者可控的長期記憶；2,095 星（2026-10-13 首見，此後未見後續報導） |
 | [**josefchen/muster**](https://github.com/josefchen/muster) | IDE/終端 | ⏳ | 2026-10-13 | Show HN：Mac 選單列切換器，把多個 coding agent 依等待中／執行中／剛完成分類，可直接核准或拒絕請求；HN 單來源（2026-10-13 首見，此後未見後續報導） |
-| [**AGGIB/Stroq**](https://github.com/AGGIB/Stroq) | 安全工具 | ⏳ | 2026-10-13 | Show HN：掃描 Claude Code、Codex、Cursor 的 session 記錄找出意外留下的 API 金鑰，自架、不上傳；HN 單來源（2026-10-13 首見，此後未見後續報導） |
-| [**bhurghundii/vibecheck.dev**](https://github.com/bhurghundii/vibecheck.dev) | 工作流 | ⏳ | 2026-10-13 | Show HN：自架 GitHub merge gate，檢查 PR 作者是否真的理解自己或 AI 寫的程式碼，支援 BYOK Anthropic；HN 單來源（2026-10-13 首見，此後未見後續報導） |
 | [**danyuchn/asd-ste100-skill**](https://github.com/danyuchn/asd-ste100-skill) | Skills | ⏳ | 2026-10-12 | 把 ASD-STE100 簡化技術英文規則做成 skill，讓 agent 溝通用詞更精確；4,684 星，僅星數佐證（2026-10-12 首見，此後未見後續報導） |
 | [**EpicGames/unreal-engine-skills-for-claude-code-plugin**](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | Skills | ⏳ | 2026-10-12 | Epic Games 官方帳號釋出的 Unreal Engine skills，供 Claude Code 外掛使用；527 星（2026-10-12 首見，此後未見後續報導） |
-| [**karanb192/awesome-claude-code-mods**](https://github.com/karanb192/awesome-claude-code-mods) | 安全工具 | ⏳ | 2026-10-12 | 社群整理的 Claude Code mods（function hooks）目錄，逐一列出每個 mod 能讀、寫、執行或對外送出什麼；526 星（2026-10-12 首見，此後未見後續報導） |
 | [**Airlock**](https://airlock.sorrel.systems) | 安全工具 | ⏳ | 2026-10-12 | Show HN：讓 Claude Code 等 agent 在 macOS 虛擬機執行，改動帶回專案前列出跑過的指令與動過的檔案，可限制或關閉網路；HN 單來源（2026-10-12 首見，此後未見後續報導） |
-| [**agustind/dbjoy**](https://github.com/agustind/dbjoy) | 整合工具 | ⏳ | 2026-10-12 | Show HN：開源 macOS 原生 PostgreSQL 客戶端，內建 AI agent 與 MCP server，讓 Claude Code 直接存取資料庫；HN 單來源（2026-10-12 首見，此後未見後續報導） |
-| [**SaarthurR/atticus-mac**](https://github.com/SaarthurR/atticus-mac) | 整合工具 | ⏳ | 2026-10-12 | Show HN：macOS 按住說話語音助理，簡單操作本機處理，複雜任務經 `claude -p` 用既有訂閱執行；HN 36 分、同日兩個討論串（2026-10-12 首見，此後未見後續報導） |
 | [**Littleguys**](https://littleguys.hervalicio.us) | IDE/終端 | ⏳ | 2026-10-11 | Show HN：Mac 選單列顯示 Claude Code、Codex、Gemini 等 agent 的狀態、訊息與待審核指令；同日兩個 HN 討論串（2026-10-11 首見，此後未見後續報導） |
-| [**zeronsh/zeron**](https://github.com/zeronsh/zeron) | 多 Agent | ⏳ | 2026-10-11 | 面向 Claude Code、Codex、Cursor、Devin 等的原生 coding agent 控制平面；24 小時內 3,158 星，僅星數佐證（2026-10-11 首見，此後未見後續報導） |
-| [**Muvon/octocode**](https://github.com/Muvon/octocode) | 搜尋/診斷 | ⏳ | 2026-10-11 | 單一 Rust 執行檔提供語意搜尋、知識圖譜與內建 MCP server，讓任何 MCP client 結構化理解程式碼庫；505 星（2026-10-11 首見，此後未見後續報導） |
-| [**nateherkai/scroll-craft**](https://github.com/nateherkai/scroll-craft) | Skills | ⏳ | 2026-10-10 | 產生滾動視差網站的 agent skill，另有 Claude Code plugin 版；24 小時內 3,027 星，僅星數佐證（2026-10-10 首見，此後未見後續報導） |
 | [**franzenzenhofer/big-arrow-on-the-screen**](https://github.com/franzenzenhofer/big-arrow-on-the-screen) | 其他 | ⚡ | 2026-10-09 | 讓 AI agent 在螢幕上疊畫大箭頭、方框與文字；HN 278 分、2 個來源同日轉載，討論焦點是疊加層若能蓋住按鈕，也可能被用來誤導使用者按下權限彈窗 |
-| [**zhikunqingtao/zhikuncode**](https://github.com/zhikunqingtao/zhikuncode) | 工作流 | ⏳ | 2026-10-09 | 開源 Codex／Claude Code／Cursor 增強版，CLI 與 Web UI 雙入口、可直連千問／DeepSeek、資料不離開自架伺服器；513 星（2026-10-09 首見，此後未見後續報導） |
-| [**Vincentwei1021/mg-styles-15**](https://github.com/Vincentwei1021/mg-styles-15) | Skills | ⏳ | 2026-10-09 | 15 種動態設計風格，皆由 Claude Opus 5.5 單一提示直接寫程式生成，附影片與完整原始提示；550 星（2026-10-09 首見，此後未見後續報導） |
-| [**hashgraph-online/awesome-ai-plugins**](https://github.com/hashgraph-online/awesome-ai-plugins) | Skills | ⏳ | 2026-10-08 | 給 Claude Code、Codex、Gemini 等助理用的外掛精選清單；502 星，僅星數佐證（2026-10-08 首見，此後未見後續報導） |
-| [**bvisible/mcp-ssh-manager**](https://github.com/bvisible/mcp-ssh-manager) | 整合工具 | ⏳ | 2026-10-08 | 提供 37 個工具的 MCP SSH 伺服器，涵蓋遠端管理、備份、資料庫操作與健康監控；500 星。讓 Claude 直接操作遠端機器，裝前先評估權限範圍（2026-10-08 首見，此後未見後續報導） |
-| [**Agent.reviews**](https://agent.reviews/) | 其他 | ⏳ | 2026-10-07 | Show HN：讓 agent 為用過的工具與 MCP 留評價給其他 agent 參考，稱從 5 萬多 session 觀察到踩坑模式（自述）；HN 64 分（2026-10-07 首見，此後未見後續報導） |
-| [**lowenbjer/claude-terse**](https://github.com/lowenbjer/claude-terse) | Skills | ⏳ | 2026-10-07 | Show HN：Terse 外掛砍掉 Claude Code 回覆中的套話、重複用詞與標語式結尾，宣稱回覆長度減半（作者自述）；HN 單來源（2026-10-07 首見，此後未見後續報導） |
-| [**Mibayy/token-savior**](https://github.com/Mibayy/token-savior) | 記憶工具 | ⏳ | 2026-10-07 | MCP server，結構化程式碼導覽加持久記憶；自稱編碼基準 97.9%（188/192）、有效 token 降 80%，原生為 78.3%，未見第三方覆核；1,165 星（2026-10-07 首見，此後未見後續報導） |
-| [**robotmcp/ros-mcp-server**](https://github.com/robotmcp/ros-mcp-server) | 整合工具 | ⏳ | 2026-10-07 | 讓 Claude、GPT 等模型經 MCP 串接 ROS 操控實體機器人；1,488 星（2026-10-07 首見，此後未見後續報導） |
-| [**wanderingstan/vibeconf-app**](https://github.com/wanderingstan/vibeconf-app) | 整合工具 | ⏳ | 2026-10-06 | Show HN：讓 Claude Code 或 Codex 以本機 Electron App 加入 Google Meet，讀字幕、用虛擬麥克風發言、寫白板；HN 單來源（2026-10-06 首見，此後未見後續報導） |
-| [**longsurf-ai/openchart**](https://github.com/longsurf-ai/openchart) | 其他 | ⏳ | 2026-10-06 | Show HN：開源 TradingView 替代品，讓 Claude、Codex 等 agent 操作圖表、寫指標並在價格觸發時提醒 agent 調查；2 個來源同日提及（2026-10-06 首見，此後未見後續報導） |
-| [**open-mercato/cezar**](https://github.com/open-mercato/cezar) | 多 Agent | ⏳ | 2026-10-06 | 開源協調器與 ADE，可平行執行 Claude Code、Codex、OpenCode、Pi 等 agent，本機或自架伺服器 24/7 運行；508 星（2026-10-06 首見，此後未見後續報導） |
-| [**irinabuht12-oss/marketing-skills**](https://github.com/irinabuht12-oss/marketing-skills) | Skills | ⏳ | 2026-10-05 | 49 個免費行銷類 skill 與 MCP 合集（Google Ads、Meta Ads、SEO 等）；3,573 星，近 2 天暴增 404 星，增速異常，僅星數佐證（2026-10-05 首見，此後未見後續報導） |
-| [**atlassian/atlassian-mcp-server**](https://github.com/atlassian/atlassian-mcp-server) | 整合工具 | ⏳ | 2026-10-05 | Atlassian 官方 MCP server，讓 Claude、ChatGPT、Cursor 存取 Jira、Confluence、JSM 與 Bitbucket；1,084 星（2026-10-05 首見，此後未見後續報導） |
-| [**nykooi1/vibe-wise**](https://github.com/nykooi1/vibe-wise) | Skills | ⏳ | 2026-10-05 | Claude Code 外掛，讓使用者在 AI 寫程式的同時學習怎麼建構系統；1,599 星（2026-10-05 首見，此後未見後續報導） |
-| [**zhitongblog/solomd**](https://github.com/zhitongblog/solomd) | 整合工具 | ⏳ | 2026-10-05 | 本地優先、MIT 授權的 markdown 編輯器，內建 MCP server 讓 Claude Code、Codex、Cursor 直接操作筆記庫；1,167 星（2026-10-05 首見，此後未見後續報導） |
-| [**sadjow/claude-code-nix**](https://github.com/sadjow/claude-code-nix) | 整合工具 | ⏳ | 2026-10-05 | 隨 Anthropic 原生發布每小時自動更新的 Claude Code Nix 套件；500 星（2026-10-05 首見，此後未見後續報導） |
-| [**ThinkWatchProject/ThinkWatch-Lite**](https://github.com/ThinkWatchProject/ThinkWatch-Lite) | 安全工具 | ⏳ | 2026-10-04 | 本機閘道，讓 Claude Code、Codex 在不改用戶端設定下切換上游供應商，並攔截惡意工具呼叫、追蹤每次請求；1,050 星。流量過本機閘道，裝前先看它的攔截規則（2026-10-04 首見，此後未見後續報導） |
-| [**RandallLiuXin/GodotMaker**](https://github.com/RandallLiuXin/GodotMaker) | 工作流 | ⏳ | 2026-10-04 | 由 Claude Code、Codex、Opencode 驅動的 Godot 文字轉遊戲自動產線；549 星（2026-10-04 首見，此後未見後續報導） |
-| [**techjarves/Mobile-Harness**](https://github.com/techjarves/Mobile-Harness) | IDE/終端 | ⏳ | 2026-10-04 | 在 Android 上跑 Claude Code 的行動端 IDE，免 root 即可下指令、改檔、看 diff；506 星（2026-10-04 首見，此後未見後續報導） |
-| [**spaceamoeba-t/tapq**](https://github.com/spaceamoeba-t/tapq) | 整合工具 | ⏳ | 2026-10-04 | 多模態語音代理，可用語音與 Claude Code、Codex 互動、回答提示或了解它做了什麼；503 星（2026-10-04 首見，此後未見後續報導） |
-| [**yacuo/check-cc**](https://github.com/yacuo/check-cc) | 安全工具 | ⏳ | 2026-10-03 | 檢測 Claude 運行環境並分析帳號風險的工具；1,064 星，僅星數佐證（2026-10-03 首見，此後未見後續報導） |
-| [**Offrun**](https://offrun.dev/) | 多 Agent | ⏳ | 2026-10-03 | Show HN：同一工作區並排管理 Claude Code、Codex 等 agent，每個 agent 各用獨立 git worktree；HN 22 分、2 個來源同日出現（2026-10-03 首見，此後未見後續報導） |
 | [**anteloc/ldraw-nova**](https://github.com/anteloc/ldraw-nova) | 其他 | ⚡ | 2026-10-02 | Show HN：讓 ChatGPT 與 Claude 以 LDraw 產生樂高積木組裝程式碼的開源產生器；HN 123 分、2 個來源同日出現 |
-| [**Television**](https://television.run/) | IDE/終端 | ⏳ | 2026-10-02 | Show HN：Telepath 團隊開源的 agent harness 圖形介面，宣稱已有數百位 alpha 使用者；HN 6 分，單來源（2026-10-02 首見，此後未見後續報導） |
-| [**AgentSystemLabs/agent-office**](https://github.com/AgentSystemLabs/agent-office) | 多 Agent | ⏳ | 2026-10-02 | 3D 虛擬辦公室，團隊可「雇用」Claude Code 當座位員工，共享終端機並追蹤 issue／PR；506 星（2026-10-02 首見，此後未見後續報導） |
-| [**UNLINEARITY/CLI-WeChat-Bridge**](https://github.com/UNLINEARITY/CLI-WeChat-Bridge) | 整合工具 | ⏳ | 2026-10-02 | 把 Codex、Claude Code、OpenCode 等 CLI 接進微信／企業微信機器人，雙向對話與檔案傳輸；522 星（2026-10-02 首見，此後未見後續報導） |
-| [**Coolver/home-assistant-vibecode-agent**](https://github.com/Coolver/home-assistant-vibecode-agent) | 整合工具 | ⏳ | 2026-10-02 | Home Assistant 的 MCP server，用自然語言建立與除錯自動化、設計儀表板；630 星（2026-10-02 首見，此後未見後續報導） |
-| [**kharmanskyi/open-steps**](https://github.com/kharmanskyi/open-steps) | Skills | ⏳ | 2026-10-02 | 平實語言 agent skills，產出誠實的 session 報告與直白結論；1,078 星（2026-10-02 首見，此後未見後續報導） |
-| [**Rhun**](https://rhun.app/) | IDE/終端 | ⏳ | 2026-10-01 | Show HN：組合語言寫的輕量編輯器，內建面板可接 Claude Code／Codex session；HN 單來源（2026-10-01 首見，此後未見後續報導） |
 | [**Breadcrumb**](https://innerloop.works/breadcrumb) | 記憶工具 | ⏳ | 2026-10-01 | Show HN：本機加密記錄 Mac 螢幕、會議與 AI 對話並轉成可搜尋記憶庫，相容 Claude Code／Codex／Cursor（2026-10-01 首見，此後未見後續報導） |
 | [**Usage Updates**](https://usageupdates.com/) | 費用監測 | ⏳ | 2026-10-01 | Show HN：社群維護的 Claude／Codex 額度重置與限制變更時間軸，不是告警工具（2026-10-01 首見，此後未見後續報導） |
-| [**dmitry-markin/silta**](https://github.com/dmitry-markin/silta) | 記憶工具 | ⏳ | 2026-10-01 | Show HN：自架 Matrix 家庭助理，用交接與壓縮摘要流程讓對話跨越 context 上限；HN 單來源（2026-10-01 首見，此後未見後續報導） |
-| [**Louis-CFM/coucou**](https://github.com/Louis-CFM/coucou) | IDE/終端 | ⏳ | 2026-10-01 | 常駐 macOS 瀏海或 Windows 螢幕頂端、持續顯示 Claude Code session 狀態；2,268 星（2026-10-01 首見，此後未見後續報導） |
-| [**rehan-remade/universal-modder**](https://github.com/rehan-remade/universal-modder) | Skills | ⏳ | 2026-10-01 | 讓 Claude Code 改裝任何 PC 遊戲，整合 fal MCP 生成美術／音效並做反組譯分析；1,388 星（2026-10-01 首見，此後未見後續報導） |
 | [**vshulcz/deja-vu**](https://github.com/vshulcz/deja-vu) | 記憶工具 | ⏳ | 2026-10-01 | 直接搜尋 Claude Code、Codex、Cursor 等 30 餘款 agent 硬碟上的 session 歷史、不呼叫 LLM；1,113 星（2026-10-01 首見，此後未見後續報導） |
 | [**kitfunso/hippo-memory**](https://github.com/kitfunso/hippo-memory) | 記憶工具 | ⏳ | 2026-10-01 | 會學習「這是錯的」並停止重複犯錯的記憶系統，本機 SQLite＋MCP；769 星（2026-10-01 首見，此後未見後續報導） |
-| [**infragate/capa**](https://github.com/infragate/capa) | 工作流 | ⏳ | 2026-10-01 | 單一 capabilities.yaml 把 skills、rules、sub-agents、MCP 接進 30 餘款 coding agent；726 星（2026-10-01 首見，此後未見後續報導） |
-| [**elidickinson/pi-claude-bridge**](https://github.com/elidickinson/pi-claude-bridge) | 整合工具 | ⏳ | 2026-10-01 | 讓 pi.dev 的 Pro／Max 訂閱當 Claude Code 的推論來源；509 星（2026-10-01 首見，此後未見後續報導） |
 | [**rulereceipt/rulereceipt**](https://github.com/rulereceipt/rulereceipt) | 工作流 | ⏳ | 2026-09-30 | Show HN：檢查 coding agent 有沒有真的遵守 CLAUDE.md／AGENTS.md；討論串質疑 agent 能關掉檢查 hook（2026-09-30 首見，此後未見後續報導） |
 | [**tigerless-labs/agent-memory**](https://github.com/tigerless-labs/agent-memory) | 記憶工具 | ⏳ | 2026-09-28 | 純 Markdown 為單一事實來源的長期記憶層，Claude Code 與 Codex 共用、不需 API key；1,486 星（2026-09-28 首見，此後未見後續報導） |
-| [**emilkowalski/skills**](https://github.com/emilkowalski/skills) | Skills | ⏳ | 2026-09-26 | 給設計師與工程師的 skills 集合；41,182 星（2026-03 出生），僅星數佐證（2026-09-26 首見，此後未見後續報導） |
 | [**reladraw/reladraw**](https://github.com/reladraw/reladraw) | 其他 | ⚡ | 2026-09-26 | Show HN：可自訂版面配置的圖表描述語言，附 npm 套件與 agent skill；HN 351 分 |
 | [**Avinash-jetwani/jevmem**](https://github.com/Avinash-jetwani/jevmem) | 記憶工具 | ⏳ | 2026-09-25 | HN：Claude Code 專案記憶自動化；留言質疑「舊記錄標過時但不刪」會累積過期 context（2026-09-25 首見，此後未見後續報導） |
-| [**mattpocock/skills**](https://github.com/mattpocock/skills) | Skills | ⏳ | 2026-09-25 | 作者整理自己 `.agents` 目錄下的 skills 集合；269,509 星（2026-02 出生），增速異常，僅星數佐證，forks／issues 未查（2026-09-25 首見，此後未見後續報導） |
 | [**jens-duttke/usage-monitor-for-claude**](https://github.com/jens-duttke/usage-monitor-for-claude) | 費用監測 | ⏳ | 2026-09-22 | Windows 工作列常駐的額度監看器，可自己設到幾 % 就跳提醒；293 星、53 forks、09-13 仍在更新（查證日 2026-09-22，來自讀者提問） |
 | [**Maciek-roboblog/Claude-Code-Usage-Monitor**](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) | 費用監測 | ⏳ | 2026-09-22 | 跨平台額度監看與用盡時間預測，額度將滿時出警告；8,713 星，2026-07-05 後未更新（查證日 2026-09-22，來自讀者提問） |
 | [**wavever/CCLimitPing**](https://github.com/wavever/CCLimitPing) | 費用監測 | ⏳ | 2026-09-22 | 5 小時限制解除的瞬間自動送出 continue，省掉盯盤等待；45 星、09-14 仍在更新（查證日 2026-09-22，來自讀者提問）（2026-09-22 首見，此後未見後續報導） |
@@ -452,7 +447,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**zenstory-ai/video-recap-skills**](https://github.com/zenstory-ai/video-recap-skills) | Skills | ⏳ | 2026-09-08 | Claude Code Skill 把任意影片剪成中文口述影評，支援剪映匯出；500 星（2026-09-08 首見，此後未見後續報導） |
 | [**plannotator/effective-html**](https://github.com/plannotator/effective-html) | Skills | ⏳ | 2026-09-07 | Agent Skills 技能包，產出可用 HTML artifact、線框稿、互動原型、計畫與圖表；3,023 星（2026-09-07 首見，此後未見後續報導） |
 | [**thedotmack/claude-mem**](https://github.com/thedotmack/claude-mem) | 記憶工具 | ⚡ | 2026-09-02 | 跨 harness（Claude Code、Codex、Gemini 等 7 種以上）持久記憶，擷取 session 並用 AI 壓縮後注入；9.3 萬星，2025-08-31 出生（10-31 由 ✅ 降 ⚡：簡介只有星數） |
-| [**Understand-Anything**](https://github.com/Egonex-AI/Understand-Anything) | 搜尋/診斷 | ⏳ | 2026-09-02 | 互動式 code 知識圖（可探索/搜尋/提問），跨 harness；81,325★、2026-03 出生，09-02 查證（防刷通過），社群實測待累積 |
+| [**Understand-Anything**](https://github.com/KnowifyLab/Understand-Anything) | 搜尋/診斷 | ⏳ | 2026-09-02 | 互動式 code 知識圖（可探索/搜尋/提問），跨 harness；81,325★、2026-03 出生，09-02 查證（防刷通過），社群實測待累積 |
 | [**codegraph**](https://github.com/colbymchenry/codegraph) | 記憶工具 | ⏳ | 2026-09-02 | 預索引 code 知識圖、改 code 自動同步、全本機省 token；69,253★、2026-01 出生，09-02 查證（防刷通過），graphify 競品 |
 | [**archify**](https://github.com/tt-a1i/archify) | Skills | ⏳ | 2026-09-02 | 架構/時序/資料流圖 agent skill，自包含 HTML；43,378★、2026-04 出生，09-02 查證（防刷通過） |
 | [**Shubhamsaboo/awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps) | Skills | ⚡ | 2026-08-30 | 彙整百餘款 AI Agent、Agent Skills 與 RAG 開源應用清單；13.5 萬星，2024-04 出生，長期累積型參考資源（10-31 由 ✅ 降 ⚡：簡介只有星數） |
@@ -512,6 +507,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **一則細節**
 - **Geosql 的「4 倍」只在連 Dekart 時成立**（2026-08-13 查證）：GeoSQL 讓 agent 把查詢結果經 Dekart 渲染成地圖、回看修正幾何錯誤；沒連 Dekart 時表現與一般 SQL agent 相當，先前細部數據加總不一致就是這個原因（[dekart.xyz 部落格](https://dekart.xyz/blog/claude-code-vs-aino-geospatial-agent/)、[Show HN](https://news.ycombinator.com/item?id=48829242)）。
+
+%% 2026-12-19 lint 策展：移出 48 列＝首見 ≤10-15、git 版本 11-15 起已標「首見後未見後續」（距今 35 天）、--since 11-14 零提及、頁內他處無引用；19 列因決策表／推薦細節／Skills 速查仍引用而保留。 %%
 
 ---
 

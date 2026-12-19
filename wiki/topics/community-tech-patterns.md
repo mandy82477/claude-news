@@ -3,14 +3,14 @@ page: "topics/community-tech-patterns"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-17"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "['topics/community-cost', 'topics/community-guardrails', 'topics/community-integrations', 'topics/community-interfaces', 'topics/community-memory', 'topics/community-multi-agent', 'topics/community-skills', 'topics/community-tech-patterns-archive']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 53
 attribution_count: 281
 attribution_last: "2026-12-17"
@@ -29,7 +29,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-17
 
 > **Multi-agent 架構新增雙 agent 分工案例；Plugin / MCP 整合新增跨伺服器指令遵從實測**（2026-12-18）
@@ -40,7 +40,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-已經定案的四類是 Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化，定案的是四句話：隔離用 worktree、規則用 Hooks 強制、流程封裝成 skill、CLAUDE.md 寫規則不寫建議。還在試的十七類全數在 2026-10-01 起有新動靜（Agent 預算控制於 2026-10-23、可靠性測試於 2026-11-03、確定性 Agent 框架於 2026-11-07、跨 Repo 依賴可視化於 2026-11-06、安全架構於 2026-11-17 回到概覽表）。官方唯一一則一手依據是 Anthropic 2026-07-26 移除逾 80% Claude Code 系統提示詞那則，住 [[topics/community-tech-patterns-archive#2026-07]]。
+已經定案的四類是 Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化，定案的是四句話：隔離用 worktree、規則用 Hooks 強制、流程封裝成 skill、CLAUDE.md 寫規則不寫建議。還在試的十七類全數在 2026-11-06 起有新動靜（最舊的是跨 Repo 依賴可視化 2026-11-06，其次確定性 Agent 框架 2026-11-19）。官方唯一一則一手依據是 Anthropic 2026-07-26 移除逾 80% Claude Code 系統提示詞那則，住 [[topics/community-tech-patterns-archive#2026-07]]。
 
 已經收斂成方向的做法怎麼一步步走到今天、你現有設計可以回頭檢查什麼，見 [[topics/community-pattern-trends]]（那頁是策展過的結論，本頁與子頁是原始證據）。工具該裝哪個見 [[topics/community-tech-tools]]，**社群在吵哪些觀念、哪些吵出共識**見 [[topics/community-tech-discussions]]「現在吵到哪」，大型 codebase 的四條主線見 [[topics/community-large-codebase-workflow]]。
 
@@ -60,7 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **規則、把關與安全**：強制勝過建議；「檢查型」與「強制型」把關的分界與各自破口見 [[topics/community-guardrails]]「目前結論」；agent 因一句模糊指令誤刪整個資料夾這類事故本身，與備份、確認閘門的建議見 [[topics/ai-agent-safety]]。
 - **外部整合**：十月新做法最多的一群，但還沒有人篩過「哪個值得裝」；該裝哪個看 [[topics/community-tech-tools]]，逐則證據見 [[topics/community-integrations]]；接進影片、3D、遊戲引擎等創作工具的見 [[topics/community-creative-tools]]。
 - **手機、介面與可視化**：先試官方的遠端控制；社群走 bot、MCP、web-app 三條路，沒有逐項比較。見 [[topics/community-interfaces]]「目前結論」。
-- **還在試的十七類全數在 2026-10-01 起有新動靜**：最後動態最舊的是 Agent 預算控制（2026-10-23）；Agent Loop 終止條件逾 60 天已移出概覽表，確定性 Agent 框架、跨 Repo 依賴可視化、安全架構回到有新動靜的名單，架構邊界合約暫時讓位到表外。
+- **還在試的十七類全數在 2026-11-06 起有新動靜**：最後動態最舊的是跨 Repo 依賴可視化（2026-11-06）；Agent Loop 終止條件逾 60 天已移出概覽表，架構邊界合約暫時讓位到表外。
 
 **懸置細節**
 - ⟨Q-06⟩ **「多 agent 約耗 15 倍 token」官方原文**：已查證（[Anthropic 官方部落格](https://www.anthropic.com/engineering/built-multi-agent-research-system)，2025-06-13 發布，查證日 2026-09-20）。
@@ -98,23 +98,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 類別 | 代表技巧 | 成熟度 | 最後動態 | 核心概念 |
 |---|---|---|---|---|
-| ****Multi-agent 架構**** | Anthropic Projects、Claude Squad、ccteams、OtoDock、omnigent、intent 等（[[topics/community-multi-agent#2026-12]]） | ✅ 成熟 | 2026-12-09 | orchestrator 分派 ＋ 獨立 git worktree，防答案塌縮 |
-| ****Skills 設計**** | BeautifulRust、boraoztunc/skills、claudeblattman、rederive 等（[[topics/community-skills#2026-12]]） | ✅ 成熟 | 2026-12-07 | description 自動觸發，把書籍與流程封裝成可複用 skill |
+| ****Multi-agent 架構**** | Anthropic Projects、Claude Squad、ccteams、OtoDock、omnigent、intent 等（[[topics/community-multi-agent#2026-12]]） | ✅ 成熟 | 2026-12-17 | orchestrator 分派 ＋ 獨立 git worktree，防答案塌縮 |
+| ****Skills 設計**** | BeautifulRust、boraoztunc/skills、claudeblattman、rederive 等（[[topics/community-skills#2026-12]]） | ✅ 成熟 | 2026-12-13 | description 自動觸發，把書籍與流程封裝成可複用 skill |
 | ****Hooks 與自動化**** | PostToolUse 稽核、Git Hooks 品質門、精簡輸出外掛、排程自動化、super-board 等（[[topics/community-guardrails#2026-11]]） | ✅ 成熟 | 2026-11-28 | 強制執行勝過建議；CLAUDE.md 做偏好、Hooks 做邊界 |
 | ****CLAUDE.md 管理**** | 精簡規則策略、Self-improving Rules、Gauge CLI、規則優先序對照實測等（[[topics/community-skills#2026-11]]） | ✅ 成熟 | 2026-11-21 | 寫成「規則」而非「建議」，CI 攔截違反架構的 PR |
-| ****Plugin / MCP 整合**** | mcp-server-solidworks、claude-code-lsps、reverse-engineer-marketing 等（[[topics/community-integrations#2026-12]]） | ⚡ 活躍 | 2026-12-16 | 避免不必要的 context 載入；Claude Code 主導 MCP 工具鏈 |
+| ****Plugin / MCP 整合**** | mcp-server-solidworks、claude-code-lsps、reverse-engineer-marketing 等（[[topics/community-integrations#2026-12]]） | ⚡ 活躍 | 2026-12-17 | 避免不必要的 context 載入；Claude Code 主導 MCP 工具鏈 |
+| ****記憶與知識管理**** | claude-mem、projectmem、memory-forge-rs、avenoxbeyin、icm-architect 等（[[topics/community-memory#2026-12]]） | ⚡ 活躍 | 2026-12-17 | 跨 session、跨工具、跨機器的持久記憶協定；也有直接把資料夾結構本身當 agent 架構的取向 |
 | ****Context 管理**** | Just-in-Time @-file、Repo-as-Memory、nightshift、context antipattern 診斷清單、clipy 等（[[topics/community-memory#2026-12]]） | ⚡ 活躍 | 2026-12-11 | 即時取回優於預先載入；避免 context 過早飽和 |
 | ****Token / 成本優化**** | MCP Code Execution、穴居人模式、ghostmode、leanprompt、Week Progress、cache-tax 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-08 | HTML 轉 Markdown 降 80% token；快取不跨 session 是費用主因 |
-| ****記憶與知識管理**** | claude-mem、projectmem、memory-forge-rs、avenoxbeyin、icm-architect 等（[[topics/community-memory#2026-12]]） | ⚡ 活躍 | 2026-12-08 | 跨 session、跨工具、跨機器的持久記憶協定；也有直接把資料夾結構本身當 agent 架構的取向 |
 | ****模型使用策略**** | 分層模型、多模型路由、cheap-ag、antigravity-for-claude-code、jev-router、Atticus、HiRoute、GoModel 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-02 | 依任務複雜度路由；社群轉載數字 46% 成本／96% 效能（非官方基準，見 [[entities/fable-5]]） |
 | ****安全架構**** | Grepathy、OneCLI、agent-scan、safe-anything、外部沙盒等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-29 | 把 agent 與憑證、執行環境隔開，並追溯 agent 自己做的決策 |
 | ****多代理 PR Review**** | 4-agent Code Review、對抗性審查、Read-Only Reviewer、interns-review-plugin、Venndetta 等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-28 | 架構師代理協調 ＋ 跨廠商模型交叉審查 |
-| ****Agent 預算控制**** | allswebtech/hoprig、rbartoli/agent-usage-guard（[[topics/community-cost#2026-12]]） | ⏳ 新興 | 2026-12-12 | 以 hooks 在用量窗口超過門檻時防新 subagent，提前提示先壓縮再送出；或撞限後直接換供應商接續 |
-| ****創意工具 Agent 整合**** | sprite-stacking、Universal-Dear-ImGui-Hook、TabRetake、cutaway 等（[[topics/community-creative-tools#2026-12]]） | ⏳ 新興 | 2026-12-15 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
-| ****規格驅動開發**** | spec-kit、ontology-driven-dev、Innei/ryugi、fast-anything、Elephant-Goldfish（[[topics/community-guardrails#2026-12]]） | ⏳ 新興 | 2026-12-11 | 先產出可審查的規格／計畫再讓 agent 依此實作（spec→plan→tasks→implement），取代直接下 vibe coding 提示 |
-| ****行動裝置遠端控制**** | nanoclaw、fardesk、t3code、antigem、Termux 手機開發機 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-08 | 手機當 agent 控制介面，各自選不同傳輸層；10 月起也出現反向（agent 操作手機）取向 |
+| ****創意工具 Agent 整合**** | sprite-stacking、Universal-Dear-ImGui-Hook、TabRetake、cutaway 等（[[topics/community-creative-tools#2026-12]]） | ⏳ 新興 | 2026-12-17 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
+| ****規格驅動開發**** | spec-kit、ontology-driven-dev、Innei/ryugi、fast-anything、Elephant-Goldfish（[[topics/community-guardrails#2026-12]]） | ⏳ 新興 | 2026-12-17 | 先產出可審查的規格／計畫再讓 agent 依此實作（spec→plan→tasks→implement），取代直接下 vibe coding 提示 |
 | ****可靠性測試**** | agnix、skill-validator、canary 失敗證據鏈、Hurdle 等（[[topics/community-skills#2026-12]]） | ⏳ 新興 | 2026-12-15 | agent 測試失敗時先分清是需求沒做到、還是測試寫得太綁死實作細節；也有第三方開源基準測試跨廠商對照模型 |
-| ****Agent 活動可視化**** | claude-office、agent-office、ccdeck、Kettu、Frostbyte 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-07 | 把 agent 活動從純文字終端機輸出，改成遊戲化空間、並排視窗或人機共用任務板等不同視覺化呈現（推論） |
+| ****行動裝置遠端控制**** | nanoclaw、fardesk、t3code、antigem、Termux 手機開發機 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-14 | 手機當 agent 控制介面，各自選不同傳輸層；10 月起也出現反向（agent 操作手機）取向 |
+| ****Agent 活動可視化**** | claude-office、agent-office、ccdeck、Kettu、Frostbyte 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-14 | 把 agent 活動從純文字終端機輸出，改成遊戲化空間、並排視窗或人機共用任務板等不同視覺化呈現（推論） |
+| ****Agent 預算控制**** | allswebtech/hoprig、rbartoli/agent-usage-guard（[[topics/community-cost#2026-12]]） | ⏳ 新興 | 2026-12-12 | 以 hooks 在用量窗口超過門檻時防新 subagent，提前提示先壓縮再送出；或撞限後直接換供應商接續 |
 | ****Agent 規模化**** | 官方驗證方法論、20-instance 崩潰分析、agent-channels、Fleetlayer、localix-code 等（[[topics/community-multi-agent#2026-12]]） | ⏳ 新興 | 2026-12-07 | 逾 10 個並行 agent 需獨立 worktree ＋ orchestrator；官方指驗證迴圈才是前提 |
 | ****介面元件複用**** | prismantis、Brainless、statuslin.es 等（[[topics/community-interfaces#2026-11]]） | ⏳ 新興 | 2026-11-25 | 把 AI coding 工具的介面美學封裝成可一鍵安裝的前端元件 |
 | **確定性 Agent 框架** | AFK-surf/Comma、Agentic Orchestrator 混合架構（[[topics/community-multi-agent#2026-11]]） | ⏳ 新興 | 2026-11-19 | 自架、常駐、不設 session 邊界的通用 agent 框架，與把執行迴圈交給託管平台的取向相反 |
@@ -134,6 +134,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 %% 2026-12-12 lint 5k 複查：21 列最舊為 Agent 預算控制（2026-10-23，距今 50 天），無逾 60 天、無合併、無補位、表仍滿載。重算後 Skills 設計（12-04→12-07）、Multi-agent 架構（12-01→12-09）、Context 管理（11-02→12-11，錨點改 community-memory#2026-12）、創意工具 Agent 整合（12-04→12-11）、Agent 規模化（11-28→12-07，錨點改 community-multi-agent#2026-12）、規格驅動開發（11-22→12-11，錨點改 community-guardrails#2026-12）六列覆寫並重排。Agent 記憶保護最後動態 2026-10-08（距今 65 天）跨線，移出表下「60 天內」段、併入「逾 60 天」段。架構邊界合約最後動態 10-18（距今 55 天），2026-12-17 跨線。MCP 長 Session 穩健化仍無代表實作，沿用 11-28 主編裁決；無讓位。 %%
 
+%% 2026-12-19 lint：重算最後動態（Multi-agent 架構、Skills 設計、Plugin / MCP 整合、記憶與知識管理、創意工具 Agent 整合、規格驅動開發、行動裝置遠端控制、Agent 活動可視化 共 8 列）；21 列最舊為跨 Repo 依賴可視化（11-06，距今 43 天），無逾 60 天、無合併、無補位；未歸類 14 則中 8 則依最近子頁分派，6 則留待主編裁決。 %%
+
 %% 未列入概覽表：表滿載，2026-11-22。架構邊界合約讓位給安全架構（主編採納 11-21 lint 5k 第一組；⏳→⚡ 成熟度較高、最後動態 11-17 較新，依留表優先序）。 %%
 
 %% 未列入概覽表：表滿載，2026-11-14。Agent 記憶保護與安全架構讓位給重新出現代表技巧的跨 Repo 依賴可視化、架構邊界合約（同為 ⏳，最後動態較新），依 pages.md 第 1 條留表優先序。確定性 Agent 框架補位 1 列。 %%
@@ -146,60 +148,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 未歸類
 
-#### icodehq/icode-dive：OpenAI Skydive 的開源替代，語音優先、本機運行的電腦操作 harness，供多款 coding agent 共用（2026-12-17）
-
-- **主線：** —
-- **核心模式：** 開源、語音優先、本機運行的電腦操作 harness，讓使用者直接用講的操作 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot 等多達 12 款 coding agent；定位為 OpenAI Skydive 的開源替代品；GitHub Search 522 星。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是用語音控制多款 agent CLI 的電腦操作 harness，不是「行動裝置遠端控制」（那是手機操作或被操作）或「Agent 活動可視化」，先放未歸類，週更時再判是否另開類別；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（522★），無 forks／issues／近期 commit 佐證可查，未另行查證；語音辨識引擎、延遲與多 agent 切換機制未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/icodehq/icode-dive)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
-
-#### trina-app/trina-ax：讓整間公司共用同一份 Claude Code／Codex 設定、team skills 與共用 AI session（2026-12-16）
-
-- **主線：** —
-- **核心模式：** 自架平台，讓公司一次設定、全員共用同一份 Claude Code 與 Codex 環境，整合公司內部檔案、team skills、MCP、共用 AI session，並支援依人分配的資料夾權限；GitHub Search 526 星。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是把 Claude Code／Codex 的設定、skills 與 session 整個做成公司級共用平台的取向，不是單一 MCP 整合或單一 Skill 設計，先放未歸類，週更時再判是否另開類別或併入 Plugin／MCP 整合；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 526★；forks／issues／近期 commit 未查；「per-person 資料夾權限」與「共用 AI session」實際隔離機制未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/trina-app/trina-ax)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
-
-#### sepehr071/iran-mcp：147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，鎖定伊朗在地網站（2026-12-16）
-
-- **主線：** —
-- **核心模式：** 集合 147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，涵蓋 Digikala／Torob 比價、Divar 搜尋、Jajiga 訂房等伊朗在地網站，附波斯文與英文雙語 Agent Skills；GitHub Search 329 星。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是鎖定單一市場、大量垂直網站的 MCP／Skills 打包集合，不是單一可複用的整合機制，先放未歸類，週更時再判是否併入 Plugin／MCP 整合；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 329★；forks／issues／近期 commit 未查；147 個 MCP server 的個別品質與維護狀態未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/sepehr071/iran-mcp)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者打包集合，尚無第三方採用或複現數據）
-
-#### 烏克蘭開發者 25 天內用 Claude Code 寫出 1:1 還原基輔的空防模擬遊戲，約 20 萬行程式碼（2026-12-13）
-
-- **主線：** —
-- **核心模式：** KarloBag.eu 與 Tom's Hardware 同日報導：一名烏克蘭開發者用 Claude Code 在 25 天內寫出約 20 萬行程式碼、1:1 還原基輔的空防模擬遊戲，報導稱若手寫約需八年；開發者表示這是因應現實空襲、取得「可控感」的心理調適專案。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是單人用 Claude Code 在短時間內產出大規模程式碼量的具體案例，不是既有 agent 協作或工具整合技巧，先放未歸類，週更時再判；單次個人專案、非多 agent 並行或跨 session 記憶的大型 codebase 痛點，主線填 —。
-- **可信度註記：** 兩家媒體同日報導（Google News 轉引）；「20 萬行」與「手寫約需八年」的估算方法、遊戲是否公開可玩均未見報導（細節未載）。
-- **來源：** Google News / KarloBag.eu、Tom's Hardware（2 個來源）；[KarloBag.eu 原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxNeFJDWkhCWEFtOU8ybUl0NllZd3Z3VGhXdXBKbDZUdU5vMjlnSHdQSFl0Wm92aTNKWC1HNGkwNjZ4RlpueF9nN25ocGhWd3huQUc4NVNyYzhVeThCWHduM2F6c25UWXVpWEVrNVRBU0c0ZDItNk5hSEdQZk5fM2pYVS01aUZUeXpuY3BLMVVkNm9NX0YzLU1xMW1FaGRhbGZDMGs4MTJmSkljQlFLLTRPMnNLSkZQUy1hY2Jxeldn?oc=5)、[Tom's Hardware 原文](https://news.google.com/rss/articles/CBMijANBVV95cUxQejZjeEdmY0MxT0Y4ZFJtclFqUVY5UldVUVVZWHdwdnZSak1Zdm5hNEJsMVF4bkVha2xwc3BjbnNGVC1oZG5PdV9iSzM1NEhNS2xwaWVYaDlYNkdYbVBXcFpMY2xqV1gyUnN5M1pzZ3hyUlY5X0l1T1J0eUx2VXlFR2Jua3B3X3VMYzhEYWxiOHE1bU1NOWJiVkQxSnlZVlRZWGdIQ08tMGs4WDRacHhvMnRDWV9UZXY4RjlKdU1XVVVUV1BkdEQyaFpPN2YtSEdxUkZReFkwblZRWTZ6NzRsbWZuV0cwWjIwYmgwVFpKbWhub29Gb0ctdVFTUkVmVTFLSnhETVltS0xDMHQtZ004cGRVeU0td0MyNGctdV9waF9LYm5mXzFqSEZVNFBzaGN6TEltd0pCQkhBRUhxQkNBVHkzYlRPWFZ2c3VhR3FhQlVydE15Y25Sb3FZZ2dkM0h5eDNES3BlV3I3TUwwRC1vQUx0bmMyYnF3b2lyVklyS0ZsQ2VtdDVqWU1fdW8?oc=5)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一媒體轉引案例，僅標題與報導摘要可用，無第三方複現）
-
-#### AkaraChen/cc-remote：讓 Claude Code 的模型跑在遠端主機執行，工具呼叫留在本機（2026-12-13）
-
-- **主線：** —
-- **核心模式：** 把 Claude Code 的模型推理放到遠端主機執行，但檔案讀寫與工具呼叫留在本機端處理，兩端分離達成「算力在雲、資料在地」；GitHub Search 506 星。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是把模型執行與工具執行拆成兩端的架構取向，不是既有行動裝置遠端控制（那是人用手機控制 agent）或 Plugin／MCP 整合，先放未歸類，週更時再判是否另開類別；單一工具案例，非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 506★；forks／issues／近期 commit 未查；具體傳輸協定與延遲實測未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/AkaraChen/cc-remote)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案，尚無第三方採用或複現數據）
-
-#### liyupi/awesome-vibe-coding-websites：15 個 AI 模型打造的 670+ 原創網站模板與 1,470+ 線上展示合輯，附原始 prompt 與 DESIGN.md（2026-12-13）
-
-- **主線：** —
-- **核心模式：** 蒐羅 670 多個原創網站模板、1,470 多個線上展示，各由 15 個模型之一打造，附原始 prompt 與 DESIGN.md，可貼進 Claude Code 等工具生成落地頁、SaaS 網站等頁面；GitHub Search 501 星。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是現成提示詞與模板的資源合輯，不是一種可複用的 agent 工作流程或協作機制，先放未歸類，週更時再判是否需要新類別或維持僅供指路；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 501★；forks／issues／近期 commit 未查；15 個模型各自產出是否經篩選或評分未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/liyupi/awesome-vibe-coding-websites)
-- **成熟度：** ⏳ 新興（本庫首次收錄，合輯型資源，尚無第三方採用或複現數據）
-
 #### Earshot：第三方開發者用 Opus 5.5 將語音轉文字模型移植至 ONNX 並量化，做出瀏覽器端 WebAssembly 即時轉錄工具（2026-12-08）
 
 - **主線：** —
@@ -208,24 +156,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** 來源為 Blogroll 策展名單（Simon Willison 本人部落格，「via」轉引 Robert Wittams 的實作），非星數／留言數可比對；量化後實際模型體積、轉錄準確度與瀏覽器效能實測數字未見完整報導（細節未載）。
 - **來源：** Blog／Simon Willison；[原文](https://simonwillison.net/2026/Dec/8/earshot/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單次個人技術案例，僅作者轉引可用，無第三方複現數據）
-
-#### microsoft/FreeHand：微軟推出極簡 agent harness，約 200 字提示＋一個 bash 工具＋模型自編輯 context，號稱評測贏過 Claude Code 等同類工具（2026-12-06）
-
-- **主線：** —
-- **核心模式：** 微軟發布的 agent harness 把設計決策盡量交還給模型本身：僅用約 200 字提示、一個 bash 工具，context 由模型自己編輯，並附成本／時間／context 監看儀表；號稱在多款前沿模型測試中分數高於 Codex、Claude Code、Gemini CLI、OpenCode 等同類工具，GitHub Search 2,903 星。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是「刪減提示與工具清單、把判斷權交還模型」的極簡 agent harness 設計取向，與既有確定性框架（強調結構化流程）方向相反，先放未歸類，週更時再判是否另開類別；單一通用 harness，非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 2,903★；評測方法、題目集與各工具實際分數差距僅摘要層級可讀，未見完整報告（細節未載）；拿 Claude Code 作對照組但未附第三方覆核。
-- **來源：** GitHub Search；[GitHub](https://github.com/microsoft/FreeHand)
-- **成熟度：** ⏳ 新興（本庫首次收錄，官方大廠發布但評測方法與數據未全載，無第三方覆核）
-
-#### PapilotAI/papilot：AI LaTeX 編輯器，支援 Claude Code、Codex、Cursor、Copilot 等多款 agent，可在 PDF 上註解並與 Overleaf 即時同步（2026-12-06）
-
-- **主線：** —
-- **核心模式：** AI LaTeX 編輯器，可在 PDF 上直接註解、比對排版後的差異，並與 Overleaf 即時同步；同時相容 Claude Code、Codex、Cursor、Copilot 等多款 coding agent，GitHub Search 500 星。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是把 agent 整合進學術寫作／排版工具鏈的具體應用，與既有創意工具 Agent 整合（影片、3D、遊戲引擎、音效）取向不完全對應，先放未歸類，週更時再判是否併入既有頁或另開類別；主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；多款 agent 的實際相容程度與具體整合方式未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/PapilotAI/papilot)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### Show HN: GitVolt 2.0——幾乎全程用 Opus 5.5 重寫的 GitKraken 替代品，架構由 Tauri+CEF 換成 GPUI（2026-12-05）
 

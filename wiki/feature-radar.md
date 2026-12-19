@@ -2,7 +2,7 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 
 > **本日熱度更新**（2026-12-18）
 > 新增 4 條：Quick Write（Claude Desktop beta 口述打字，🔥、⏳ 觀望）、Claude Code v2.1.352（`/code-review --stack`、MCP 單參數 deny/ask 規則、`pluginRedirects`，112 項更新，🔥🔥🔥、⚡ 有條件推薦）、Model router beta（Claude Enterprise，Organization settings > Models 開啟 Auto，🔥、⏳ 觀望）、MCP Tasks beta（Claude Managed Agents，async_tools 設 enabled，🔥、⏳ 觀望）。另把既有「Claude Code 回應 MCP 伺服器事件」補上今天才查到的開啟方式（`CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1`，需 v2.1.345+），不算新條目。三條新熱度皆僅 🔥🔥🔥 或以下，「⭐ 現在值得跟的三件」維持不動。
@@ -49,7 +49,8 @@
 
 12-04 重算：Personal Finance 今日試用價值 ⏳ 觀望→⚡ 有條件推薦（官方確認唯讀存取與資金／廣告邊界）、熱度升至 🔥🔥🔥🔥，進候選池並達標，換入第 2 格；Enterprise Admin Console 熱度今日亦升（🔥→🔥🔥）但未達 🔥🔥🔥🔥 門檻，不進候選池。候選池內達標者僅 2 項（Fable 5.2／Mythos 5.2、Personal Finance），時間閘放寬至 60 天後仍無第三項達 🔥🔥🔥🔥＋✅／⚡，依規則不補舊條目湊數，本節僅列 2 件。
 
-12-12 重算：Code Mode（🔥🔥🔥🔥🔥，發布距今 30 天）試用價值 ⏳→⚡（XDA 作者用 2.1.337 官方版實測，官方文件已載開法），達標進榜，補上原本空著的第 3 格；Fable 5.2／Mythos 5.2 與 Personal Finance 無更新且達標的替補，維持。 %%
+12-12 重算：Code Mode（🔥🔥🔥🔥🔥，發布距今 30 天）試用價值 ⏳→⚡（XDA 作者用 2.1.337 官方版實測，官方文件已載開法），達標進榜，補上原本空著的第 3 格；Fable 5.2／Mythos 5.2 與 Personal Finance 無更新且達標的替補，維持。
+12-19 重算（/wiki-lint 5a）：本輪掃 ≥🔥🔥 共 24 條，三條零命中降一格——Claude Code Projects 改版 🔥🔥→🔥、Auto mode 免計費 server-side classifier 🔥🔥🔥🔥→🔥🔥🔥、Claude Fable 5.1 🔥🔥🔥→🔥🔥（皆非 ⏰ 倒數中、本輪無其他變動，不適用例外）。⭐ 三件候選池內無新達標者（Artifact 安裝為 app 🔥🔥🔥🔥 仍 ⏳ 觀望、Claude Ship 🔥🔥🔥🔥🔥 仍 ⏳ 觀望，皆未達 ✅／⚡ 門檻），維持 Fable 5.2／Mythos 5.2、Personal Finance、Code Mode 三格不動。 %%
 
 ---
 
@@ -83,7 +84,7 @@
 | **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
 | **Enterprise Admin Console 組織登入**（`claude auth login` 自動套用受管組織設定與雲端供應商，v2.1.330；v2.1.336 擴及套用組織端 hooks 與一個 status line） | 2026-11-20 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥🔥 | ⏳ 觀望 | Beta（11-30 起含 Team／Enterprise） |
+| **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥 | ⏳ 觀望 | Beta（11-30 起含 Team／Enterprise） |
 | **Claude Desktop Release Channel**（選擇 Desktop 更新走哪個版本頻道，Stable 維持現狀） | 2026-11-17 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Code Mode**（v2.1.323，實驗性選項，預設關閉，Claude 改寫 JavaScript 呼叫自己的工具；v2.1.326 起可與 agent teams 同時開啟） | 2026-11-12 | 🔥🔥🔥🔥🔥 | ⚡ 有條件推薦 | Research Preview |
 | **Claude Fable 5.2／Mythos 5.2 發布**（Fable 5.2 為新預設模型，1M context，降價兩成；Mythos 5.2 信任機構限定） | 2026-11-09 | 🔥🔥🔥🔥🔥 | ✅ 強烈推薦（自動套用，無需操作） | 正式發布 |
@@ -120,19 +121,19 @@
 | **maxProseWidth 設定**（v2.1.282，限制寬終端機散文寬度） | 2026-09-24 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude apps gateway desktop policy 支援**（v2.1.281，新版 Desktop 金鑰可設讀取範圍與繞過權限模式） | 2026-09-23 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Opus 5.5 成為新預設模型**（v2.1.280，除 Foundry 外全通道；模型本身見 [[entities/opus-5-5]]） | 2026-09-22 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Auto mode 免計費 server-side classifier**（v2.1.278，`/status` 新增顯示列） | 2026-09-19 | 🔥🔥🔥🔥 | ✅ 強烈推薦 | 正式發布 |
+| **Auto mode 免計費 server-side classifier**（v2.1.278，`/status` 新增顯示列） | 2026-09-19 | 🔥🔥🔥 | ✅ 強烈推薦 | 正式發布 |
 | **Claude Code 讀取 AGENTS.md**（v2.1.277，無 CLAUDE.md 時原生改讀，回應 #6235） | 2026-09-18 | 🔥🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Claude Code Projects**（雲端並行 agent session，協調多執行緒，Beta） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
-| **Claude Cowork 與 Chat 合併＋Claude Docs／Slides 上線**（Design 整合進對話，可輸出 PPT／PDF） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude Code Projects**（雲端並行 agent session，協調多執行緒，Beta）（2026-09-17 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude Cowork 與 Chat 合併＋Claude Docs／Slides 上線**（Design 整合進對話，可輸出 PPT／PDF）（2026-09-17 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code v2.1.274**（記憶體用量警示；`CLAUDE_CODE_MCP_STARTUP_WAIT_MS` 旗標） | 2026-09-17 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Salesforce in Claude**（beta，整合銷售機會、客戶帳號與 pipeline 資料進 Claude 對話） | 2026-09-15 | 🔥 | ⏳ 觀望 | Beta（12-15 轉正式發布，見上） |
-| **Claude Code 桌面版 `/resume`＋面板獨立視窗**（`/resume` 接續 CLI session；diff／終端機可拉出獨立視窗；macOS 背景 computer use 不再隱藏其他視窗） | 2026-09-15 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Code 桌面版雲端 session**（多 repo 掛載；10-12 再補組織層 SSH 設定，細節見上方） | 2026-09-14 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude Code 桌面版 `/resume`＋面板獨立視窗**（`/resume` 接續 CLI session；diff／終端機可拉出獨立視窗；macOS 背景 computer use 不再隱藏其他視窗）（2026-09-15 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-15 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude Code 桌面版雲端 session**（多 repo 掛載；10-12 再補組織層 SSH 設定；11-23 官方桌面版文件再補：本機安裝的 plugin 不會帶進 cloud session，細節見上方） | 2026-09-14 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude plugin eval`**（外掛評測 CLI，v2.1.269，6 種 grader＋no-plugin baseline，含 CI gate；2026-09-11 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-11 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Smart Reports**（Beta，團隊用量分析報表：使用狀況、完成工作與成本；2026-09-10 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-10 | 🔥 | ⏳ 觀望 | Beta |
 | **maxEffortLevel 推理努力上限設定**（v2.1.267，跨供應商統一設定 effort 上限，含 Bedrock/Vertex/Foundry；2026-09-09 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **managedMcpServers 管理設定**（v2.1.259，組織可統一佈署 HTTP/SSE MCP 伺服器）（2026-09-02 公告，此後未見後續報導，掃至 2026-12-05） | 2026-09-02 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Fable 5.1**（新一代旗艦，取代 5.0；同步發布信任機構限定 Mythos 5.1） | 2026-09-01 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Claude Fable 5.1**（新一代旗艦，取代 5.0；同步發布信任機構限定 Mythos 5.1） | 2026-09-01 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **使用者個人資料 API**（Beta，TS v0.123.0／Py v1.3.0，含 `external_user_onboarding`）（2026-09-01 公告，此後未見後續報導，掃至 12-05） | 2026-09-01 | 🔥 | ⏳ 觀望 | Beta |
 | **PreModelSwitch／PostModelSwitch Hook 事件**（v2.1.251，可攔截/確認/標註模型切換，SessionStart resume 回傳新鮮度） | 2026-08-28 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **SDK files／skills 命名空間轉正**（TypeScript sdk-v0.122.0／Python v1.2.0，beta 介面形狀改為 GA） | 2026-08-27 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
@@ -205,7 +206,7 @@
 | **`claude agents --json`**（v2.1.145） | 2026-05-20 | 🔥 | ✅ 推薦 | 正式發布 |
 | **自架沙箱 + MCP 隧道**（完整文件） | 2026-05-22 | 🔥 | ⚡ 有條件推薦 | 公開測試 |
 | **`/resume` 背景 session 擴展**（v2.1.144） | 2026-05-19 | 🔥 | ✅ 推薦 | 正式發布 |
-| **Proactive Workflows**（官方以 scheduled tasks 落地，見 [[entities/managed-agents]]；在等它轉 GA，官方未給時程，掃至 12-05） | 2026-05-18 | 🔥 | ⏳ 觀望 | scheduled tasks 研究預覽 |
+| **Proactive Workflows**（官方以 scheduled tasks 落地，見 [[entities/managed-agents]]；在等它轉 GA，官方未給時程，掃至 2026-12-19） | 2026-05-18 | 🔥 | ⏳ 觀望 | scheduled tasks 研究預覽 |
 | **Capability Curve**（Code w/ Claude 演講主題，非產品功能，見 [[entities/managed-agents]]）（2026-05-18 公告，此後未見後續報導） | 2026-05-18 | 🔥 | ⏳ 觀望 | 演講主題 |
 | **Plugin 依賴關係強制執行**（v2.1.143） | 2026-05-16 | 🔥 | ✅ 推薦 | 正式發布 |
 | **`claude agents` 細粒度旗標**（v2.1.142） | 2026-05-14 | 🔥 | ⚡ 有條件 | 正式發布 |
@@ -221,7 +222,7 @@
 | **MCP `alwaysLoad`** | 2026-04-28 | 🔥 | ✅ 推薦 | 正式發布 |
 | **`worktree.baseRef` 設定** | 2026-05-08 | 🔥 | ⚡ 有條件 | 正式發布 |
 | **Claude Design** | 2026-04-27 | 🔥 | ❌ 暫不推薦 | 正式發布 |
-| **Dreaming 記憶整合**（最後後續 2026-07-17：Python SDK 0.117.0 新增 dreaming API 支援；已掃日報至 2026-12-05 無新後續，尚無採用回報） | 2026-05-07 | 🔥 | ⏳ 觀望 | Research Preview |
+| **Dreaming 記憶整合**（最後後續 2026-07-17：Python SDK 0.117.0 新增 dreaming API 支援；已掃日報至 2026-12-19 無新後續，尚無採用回報） | 2026-05-07 | 🔥 | ⏳ 觀望 | Research Preview |
 | **Outcomes 規格驗證** | 2026-05-07 | 🔥 | ⚡ 有條件 | 公開測試 |
 
 ---

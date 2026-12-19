@@ -3,22 +3,22 @@ page: "topics/claude-research-results"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 17
 attribution_count: 21
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 7
-pending_overdue: 0
-pending_next_review: "2026-12-19"
-pending_signalled: 0
+pending_overdue: 3
+pending_next_review: "2026-12-26"
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -30,7 +30,7 @@ Claude 參與的科學與數學聲稱清單，逐項記錄是誰宣稱、有沒�
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-08-11
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 **蒐集邊界：** 只收 Anthropic 官方或媒體報導過的 Claude 科研／數學聲稱；第三方實驗室的獨立複驗只有在媒體報導時才會進來，漏收是常態。
 
@@ -97,7 +97,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 懸置中的問題
 
-❓ **待查證**（標 2026-12-15｜查 Sutherland、alpoge-anon-claude｜複 2026-12-29）｜**15 個 Lean 證明專案覆核的逐條通過／失敗結果**：MIT 頁面摘要僅載「全數完成」、沙盒建置並經多個獨立證明檢查器比對，未見逐條通過或失敗的明細結果；原始全文本環境未能讀取，僅能依殼層摘要與日報整理判讀
+❓ **待查證**（標 2026-12-15｜查 Sutherland、alpoge-anon-claude｜複 2026-12-29｜訊 2026-12-17）｜**15 個 Lean 證明專案覆核的逐條通過／失敗結果**：MIT 頁面摘要僅載「全數完成」、沙盒建置並經多個獨立證明檢查器比對，未見逐條通過或失敗的明細結果；原始全文本環境未能讀取，僅能依殼層摘要與日報整理判讀；12-17 日報另載一篇部落格呼籲數學界譴責 Alpöge 與 Anthropic，主張專案刻意打亂寫法造成覆核困難，屬該部落格作者主張，逐條結果仍未見
 
 ❓ **待查證**（標 2026-12-13｜查 Alpöge、proof claims｜複 2026-12-27）｜**Alpöge 12-08 多題未附證明聲稱與 OpenAI 12-13 證明的具體題目及驗證狀態**：Scientific American 僅摘要層級報導雙方聲稱重疊，未列出具體題目清單；OpenAI 證明內容是否與 Alpöge 所稱題目一致、是否經任何審查，均未見官方頁面確認
 

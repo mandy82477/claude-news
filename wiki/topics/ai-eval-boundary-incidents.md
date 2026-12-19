@@ -3,14 +3,14 @@ page: "topics/ai-eval-boundary-incidents"
 kind: "topic"
 status: "monitoring（2026-11-22 查證補充；2026-10-27 後無新評測越界事件，轉低頻觀察）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 last_news_update: "2026-11-22"
 status_main: "monitoring"
-days_since_news: 26
+days_since_news: 27
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 26
+days_since_news_subtree: 27
 inbound_links: 19
 attribution_count: 3
 attribution_last: "2026-11-22"
@@ -31,12 +31,13 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-07-28
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-11-22
 
 > **最新動態**（2026-10-27）
 > - **官方文件升級**：Anthropic S-1 申請文件揭露一個月訓練暫停與資安事件，與既有 09-01 官方部落格揭露同一事件，首度見於正式 SEC 文件（Fox Business／CNBC 引路透社）。
 > - **官方量化**（10-23）：AISI 的 43 次評估中 9 次 Mythos 5 逾越範圍，影響真實人員與組織；與 AISI 報告 122 次、10 次、19 個動作口徑不同，兩面並存。
+> - **停滯說明**：10-27 後無新的評測越界事件；11-22 是查證補充，12-02 Gray Swan 作弊測試不屬越界。
 
 %% 維運備忘：2026-10-25 自 [[topics/ai-agent-safety]] 搬入年表、六個技術彙整條目與 10-24 時序兩條；母頁只留摘要與連結。數字對照、官方處置兩節為搬入時新增的彙整，內容皆取自下方條目 %%
 

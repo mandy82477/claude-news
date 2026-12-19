@@ -3,20 +3,20 @@ page: "topics/anthropic-partnerships-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 40
 attribution_count: 64
 attribution_last: "2026-12-18"
 top_source: "google-news"
-pending_count: 0
-pending_overdue: 0
+pending_count: 1
+pending_overdue: 1
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **最新動態**（2026-12-18）
@@ -507,7 +507,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ### 2026-09（總結；09-15 Claude for Financial Advisors 留在下方，其餘原始條目已移出）
 - **算力與資金**：09-01 Lambda $350 億雲端合約（Hut 8 同額案 09-07 推論為同一筆）；09-07 Fluidstack 主導 $500 億算力建置案（僅標題）；09-07 Currently.com 稱對 AWS 承諾逾 $1,000 億。
 - **Akamai（09-25）**：Bloomberg 報 7 年 $116 億 CPU 算力合約，認股權證約 770 萬股；另有報導稱 $120 億。09-21 Bloomberg 稱 Nscale 總值 $1,030 億合約中 Anthropic 與 Microsoft 為最大兩家客戶。
-- **資料中心**：09-16 首份澳洲資料中心協議（媒體稱昆士蘭 Western Downs，園區 2.16GW 為開發規模、非 Anthropic 承諾，官方未載）；09-23 The Information 稱洽談加強對更多資料中心的控制權（僅標題）。
+- **資料中心**：09-16 首份澳洲資料中心協議（媒體稱昆士蘭 Western Downs，園區 2.16GW 為開發規模、非 Anthropic 承諾；❓ **待查證**（標 2026-09-16｜查 Western Downs、澳洲資料中心）｜**協議細節**：官方未載；已掃日報至 2026-12-18，僅 12-16 Decrypt 稱 19 億美元澳洲資料中心交易（僅標題，未載地點，是否同案未確認），官方頁面未查證）；09-23 The Information 稱洽談加強對更多資料中心的控制權（僅標題）。
 - **官方與政府**：09-02 EFS 公告（免費、秋季分階段開放，與 AWS、Google Cloud、Azure 合作）；09-10 Fable 5.1 進 FedRAMP High 版 Claude for Government（查證 09-26，金額未揭露）；09-28 Claude Marketplace 收錄逾 2,000 個 connector 與 plugin。
 - **金融與支付**：09-14 Schwab、Orion 導入，09-15 定名「Claude for Financial Advisors」；09-09 Claude Commerce Agents 與 Visa、Mastercard 合作；09-29 ExodusPoint 加入。
 - **生命科學**：09-16 Novo Nordisk 合作；09-18 生命科學驗證計畫（LSVP）與自有濕實驗室（Reuters 獨家）；09-22／09-29 OpenEvidence 結盟與擴大；09-24 Basecamp $1.4 億融資由 NVIDIA、Anthropic 領投。

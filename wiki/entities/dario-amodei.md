@@ -4,22 +4,22 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-16"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-16"
 status_main: "active"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "['entities/dario-amodei-archive']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 44
 attribution_count: 94
 attribution_last: "2026-12-16"
 top_source: "google-news"
-pending_count: 6
+pending_count: 10
 pending_overdue: 1
 pending_next_review: "2026-12-25"
-pending_signalled: 1
+pending_signalled: 2
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-16
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-16
 
 > **Fortune 評論內容已查實**（2026-08-24，2026-09-20 查證）
@@ -48,7 +48,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-2026-12-16，Axios 報導 Amodei 警告「流氓 AI」（rogue AI）最快 2027 年可能接管網路，延續 09-13「AI 群體行為」恐於 6–12 個月內危及網路安全的示警並收斂時間點（僅標題可用，風險論辯脈絡見 [[topics/recursive-self-improvement]]）。同日 Business Insider 跟進一則未具名「Anthropic 共同創辦人」示警：2027 年將是「狂野的一年」、籲耶誕假期多休息，Elon Musk 公開表示同意；是否指本人仍未具名（⟨Q-03⟩，另見 [[entities/daniela-amodei]]）。
+2026-12-16，Axios 報導 Anthropic 執行長 Dario Amodei 警告「流氓 AI」（rogue AI）最快 2027 年可能接管網路，延續 09-13「AI 群體行為」恐於 6–12 個月內危及網路安全的示警並收斂時間點（僅標題可用，風險論辯脈絡見 [[topics/recursive-self-improvement]]）。同日 Business Insider 跟進一則未具名「Anthropic 共同創辦人」示警：2027 年將是「狂野的一年」、籲耶誕假期多休息，Elon Musk 公開表示同意；是否指本人仍未具名（⟨Q-03⟩，另見 [[entities/daniela-amodei]]）。
 
 Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities/chris-olah|Chris Olah]]、[[entities/daniela-amodei|Daniela Amodei]] 等人從 OpenAI 出走後創立 Anthropic。主導公司整體策略與安全定位，在 AI 治理、政府政策、企業文化三條線高度活躍。白宮一度對其失去信任、談判改由聯合創辦人 Tom Brown 接管一事已收斂（出口管制已解除，見 [[entities/tom-brown]]、[[entities/fable-5]]、下方歷史記錄）；09-27 白宮晚餐為本人與 Trump 首次公開重新互動的跡象，10-01 Trump 公開表態「喜歡」Amodei 本人，為關係解凍添一實質訊號，惟是否完全修復仍未見報導證實。
 
@@ -189,7 +189,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 - [Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5) — Google News／Axios，2026-12-15 14:37 UTC（僅標題可用，延續 09-13 群體行為示警）
 - ['Get some sleep over Christmas': Anthropic cofounder warns of a wild ride in 2027, and Elon Musk agrees - Business Insider](https://news.google.com/rss/articles/CBMikgFBVV95cUxPem14bnVHSnNSTTZFdU1xLVFyLWxjT1BXcU5EcmJLYUd1cGRGQXRmNGxVcmxQV19Ld2hEMjhkR3RwdGZNcHZ4SUEtODZWY1FFVExQT3pxbGlTS3lZOWhKOFZVSlRuX1I2SjRZYVQ1aTJZdWVvOUFNcnQzckpBTzNHa1RHcUNBdk5KSWI2YzhGd01sUQ?oc=5) — Google News／Business Insider，2026-12-16 11:56 UTC（僅標題可用，未具名是否指本人）
-- [TIME's CEO Reportedly Invested In Anthropic Before Naming Amodei Person Of The Year, Author Received Grant - Gadget Review](https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant) — Hacker News（轉載 Gadget Review），2026-12-15 07:26 UTC（僅單一來源，待查證）
+- [TIME's CEO Reportedly Invested In Anthropic Before Naming Amodei Person Of The Year, Author Received Grant - Gadget Review](https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant) — Hacker News（轉載 Gadget Review），2026-12-15 07:26 UTC（❓ **待查證**（標 2026-12-15｜查 Person of the Year、grant｜複 2026-12-29）｜**TIME 高層投資指控**：僅單一來源；已掃日報至 2026-12-19 無後續，官方頁面未查證）
 - [Anthropic CEO Dario Amodei says he talks to his horse when making big decisions - Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face) — Hacker News（轉載 Tom's Hardware），2026-12-14 14:03 UTC（轉述 TIME《年度風雲人物》特輯）
 - [Anthropic co-founder: AI in 2027 will 'feel like 10 times this year' - Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDB6d25uZUllYmdzNlVxelNBTHZ5MGFxY25mR3hqZDJTaDBjV21keUt6ZFlrdi1Dalcya1REWDRZT01vdGN0b2g5NzIwMmtLenphekY3QTF1N0tud0FhblpKRVhVWTJrbGhXSGVMdUc3YVhhbm5SU09CNDBNcU1XQ3R3UlpCYVRodUdVNkZObWc2NUFPU1ZyUGV6bTdodXYtMEpj?oc=5) — Google News／Sky News，2026-12-15 00:44 UTC（僅標題可用，未具名是否指本人）
 - [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5) — Google News／CBS News，2026-12-14 00:00 UTC（60 Minutes 專訪全文，原文稱 AI「不可預測」，業界領袖須深度憂心）
@@ -291,10 +291,10 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 ### 2026-12
 
 - 2026-12-16：Axios 報導 Amodei 警告「流氓 AI」最快 2027 年可能接管網路，延續 09-13「AI 群體行為」示警並收斂時間點（僅標題可用）（來源：Google News／Axios）
-- 2026-12-16：❓ 待查證（標 2026-12-15｜查 Sky News、2027｜複 2026-12-29｜訊 2026-12-16）｜BI 跟進同一未具名共同創辦人示警，Musk 附和（⟨Q-03⟩，另見 [[entities/daniela-amodei]]）（來源：Google News／Business Insider）
-- 2026-12-15：Gadget Review 指控 TIME 執行長於提名 Amodei 為「年度風雲人物」前已投資 Anthropic、該報導作者本人亦曾受資助，❓ 待查證（標 2026-12-15｜查 Person of the Year、grant｜複 2026-12-29），僅單一來源（來源：Hacker News（轉載 Gadget Review））
+- 2026-12-16：❓ **待查證**（標 2026-12-15｜查 Sky News、2027｜複 2026-12-29｜訊 2026-12-16）｜**身分未確認**：BI 跟進同一未具名共同創辦人示警，Musk 附和（⟨Q-03⟩，另見 [[entities/daniela-amodei]]）（來源：Google News／Business Insider）
+- 2026-12-15：Gadget Review 指控 TIME 執行長於提名 Amodei 為「年度風雲人物」前已投資 Anthropic、該報導作者本人亦曾受資助，❓ **待查證**（標 2026-12-15｜查 Person of the Year、grant｜複 2026-12-29）｜**TIME 高層投資指控**：僅單一來源（來源：Hacker News（轉載 Gadget Review））
 - 2026-12-15：Tom's Hardware（經 Hacker News）轉述 TIME《年度風雲人物》特輯：Amodei 稱做重大決策時會與愛馬 Calypso「對話」、觀察表情反應（來源：Hacker News（轉載 Tom's Hardware））
-- 2026-12-15：❓ 待查證（標 2026-12-15｜查 Sky News、2027｜複 2026-12-29）｜Sky News 標題稱「Anthropic 共同創辦人」預測 2027 AI「感覺像今年的 10 倍」，未具名是否指本人（另見 [[entities/daniela-amodei]]）（來源：Google News／Sky News）
+- 2026-12-15：❓ **待查證**（標 2026-12-15｜查 Sky News、2027｜複 2026-12-29）｜**身分未確認**：Sky News 標題稱「Anthropic 共同創辦人」預測 2027 AI「感覺像今年的 10 倍」，未具名是否指本人（另見 [[entities/daniela-amodei]]）（來源：Google News／Sky News）
 - 2026-12-14：CBS《60 Minutes》刊出 Amodei 專訪全文，稱不知道 AI 模型如何運作、人類滅絕風險「遠低於 10%」、無模型危險到不能發布；BBC、Bloomberg、Forbes 同日轉述（僅標題）（來源：Google News／CBS News、BBC、Bloomberg.com、Forbes）
 - 2026-12-12：CBS News 報導 Amodei 受訪稱不認為該訓練 Claude 剝奪人類自主性或替人類做決定，延續 11-25／26 自主權論辯，完整脈絡見 [[topics/rsi-warnings-reactions]]；2 個來源同日報導，僅標題可用（來源：Google News／CBS News）
 - 2026-12-05：❓ **待查證**（標 2026-12-12｜查 investor warns、under human control）｜**BBC「Anthropic 投資人」警告**：僅標題，投資人未具名，**不得視為本人**（來源：Google News／BBC）

@@ -3,14 +3,14 @@ page: "topics/community-multi-agent"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 14
 attribution_count: 16
 attribution_last: "2026-12-18"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-18
 
 > **Multi-agent 架構新增一則：雙 Claude 實例分工實作與驗證，一週完成原估兩年的逆向工程**（2026-12-18）
@@ -206,6 +206,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** dev.to 第一手除錯敘事，單一作者案例，未見第三方覆現；具體是哪一種 orchestration 設定觸發未見報導（細節未載）。
 - **來源：** dev.to；[原文](https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者案例，無第三方覆核）
+
+#### microsoft/FreeHand：微軟推出極簡 agent harness，約 200 字提示＋一個 bash 工具＋模型自編輯 context，號稱評測贏過 Claude Code 等同類工具（2026-12-06）
+
+- **主線：** —
+- **核心模式：** 微軟發布的 agent harness 把設計決策盡量交還給模型本身：僅用約 200 字提示、一個 bash 工具，context 由模型自己編輯，並附成本／時間／context 監看儀表；號稱在多款前沿模型測試中分數高於 Codex、Claude Code、Gemini CLI、OpenCode 等同類工具，GitHub Search 2,903 星。
+- **與既有模式的關係：** 與強調結構化流程的確定性框架方向相反（這是刪減提示與工具、把判斷權交還模型）；歸入多 agent 子頁；單一通用 harness，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 2,903★；評測方法、題目集與各工具實際分數差距僅摘要層級可讀，未見完整報告（細節未載）；拿 Claude Code 作對照組但未附第三方覆核。
+- **來源：** GitHub Search；[GitHub](https://github.com/microsoft/FreeHand)
+- **成熟度：** ⏳ 新興（本庫首次收錄，官方大廠發布但評測方法與數據未全載，無第三方覆核）
 
 #### From one Claude Code session to a team of agents：作者從單一 session 摸索到操作多 agent 團隊的 SeaCat Hello World 直播逐字稿（2026-12-01）
 

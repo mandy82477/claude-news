@@ -2066,3 +2066,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-18T22:09:01Z] TARGET_DATE=2026-12-18 reason=digest_already_exists: news/2026-12-18.md 已由本日較早班次（12:07 UTC）完成全流程（digest+wiki+web，單一 push 已完成，見 commit aca04bb），本班（22:07 UTC）為本日第三班（排程 12/17/22 UTC），Step 0b 冪等閘中止，不重跑；news/2026-12-17.md（昨日）存在無缺失，Step 0 OK
 [cloud daily-watchdog-push STARTED 2026-12-19T01:31:27Z]
 [cloud weekly-wiki-lint-cloud STARTED 2026-12-19T03:04:39Z]
+[cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-19T03:19:19Z] 1 A段五記者收報＋5a/5b/5d/5e/5g/5l/5o 完成，下一步社群記者收報與 5c

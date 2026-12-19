@@ -4,14 +4,14 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 last_news_update: "2026-12-17"
 status_main: "active"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 2
 attribution_count: 1
 attribution_last: "2026-12-17"
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 涉入多起數學證明可信度爭議；2026-12-16 遭部落格公開連署呼籲數學界「譴責」其行為
 **首次出現：** 2026-11-20
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-19
 **最後新聞更新：** 2026-12-17
 
 > **遭公開連署呼籲「譴責」**（2026-12-17）
@@ -68,7 +68,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 歷史記錄
 
-- 2026-12-16：部落格公開呼籲數學界「譴責」其在 Lean 形式化證明專案上的行為，指控刻意打亂程式碼造成覆核困難，已開放連署（來源：Hacker News／Proofs and Prompts 部落格）
+- 2026-12-17：部落格公開呼籲數學界「譴責」其在 Lean 形式化證明專案上的行為，指控刻意打亂程式碼造成覆核困難，已開放連署（來源：Hacker News／Proofs and Prompts 部落格）
 - 2026-12-14：MIT 數學家 Sutherland 完成對 15 個其參與的 Lean 證明專案獨立覆核，全數檢查完成（來源：Hacker News／MIT 驗證頁，完整脈絡見 [[topics/claude-research-results]]）
 - 2026-12-13：OpenAI 貼出聲稱涵蓋其未附證明之數學問題的證明，形成雙方對打（來源：Scientific American）
 - 2026-11-20：於個人論文草稿中寫道相信自己與 Claude 合作發現黎曼猜想的證明（來源：WSJ／Scientific American等多家媒體）
