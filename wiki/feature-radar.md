@@ -5,7 +5,7 @@
 **最後更新：** 2026-12-20
 
 > **本日熱度更新**（2026-12-20）
-> 新增 2 條：Claude Code `/advisor` 宣布棄用時程（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉，🔥、⏳ 觀望）、MCP 工具結果支援圖片（Messages API beta，Claude 可直接讀取 MCP 連接器回傳的圖片，🔥、⏳ 觀望）。既有條目升格：「檔案傳送／儲存＋已連接應用程式」12-18 轉正式發布脫離 beta；Claude Whiteboards／Sheets／Data 三者皆已正式發布，Sheets 12-17 起含 Free 方案。四條熱度皆僅 🔥，「⭐ 現在值得跟的三件」維持不動。
+> 新增 2 條：Claude Code `/advisor` 宣布棄用時程（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉，🔥、⏳ 觀望）、MCP 工具結果支援圖片（Messages API beta，Claude 可直接讀取 MCP 連接器回傳的圖片，🔥、⏳ 觀望）。既有條目升格：「檔案傳送／儲存＋已連接應用程式」12-18 轉正式發布脫離 beta；Claude Whiteboards／Sheets／Data 三者皆已正式發布，Sheets 12-17 起含 Free 方案。四條熱度皆僅 🔥，「⭐ 現在值得跟的三件」維持不動。Claude Code 語音對話、Quick Write 熱度升至 🔥🔥🔥（多家媒體跟進、跨兩天以上），試用價值仍是 ⏳ 觀望；⏰ 倒數中新增 `/advisor` 2027-01 關閉一列。
 
 > **本日熱度更新**（2026-12-19）
 > 新增 1 條：Claude Code self-hosted Agent Proxy（beta，自架 runner 的 session 存取內部 API／工具不需交出真實憑證，官方文件索引同日新增 8 篇，🔥、⏳ 觀望）。既有條目升格：Claude Code v2.1.332 MCP 伺服器技能已隨 v2.1.353（12-18）轉正式發布，脫離 beta（🔥🔥，⏳ 觀望，試用價值不隨升格自動改）。另新增 ⏰ 倒數中一列：2027-02-16 起 auto mode 僅接受伺服器端安全檢查，用戶端檢查停止運作。三條熱度皆僅 🔥 或 🔥🔥，「⭐ 現在值得跟的三件」維持不動。
@@ -67,7 +67,7 @@
 | **Claude Code `/advisor` 宣布棄用時程**（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉） | 2026-12-20 | 🔥 | ⏳ 觀望 | 官方公告（尚未生效） |
 | **MCP 工具結果支援圖片**（Messages API beta，Claude 直接讀取 MCP 連接器回傳的圖片） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code：self-hosted Agent Proxy**（自架 runner 的 session 存取內部 API／工具不需交出真實憑證） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
-| **Quick Write**（Claude Desktop beta，macOS／Windows／Linux X11 口述打字，Free／Pro／Max／Ultra） | 2026-12-17 | 🔥 | ⏳ 觀望 | Beta |
+| **Quick Write**（Claude Desktop beta，macOS／Windows／Linux X11 口述打字，Free／Pro／Max／Ultra） | 2026-12-17 | 🔥🔥🔥 | ⏳ 觀望 | Beta |
 | **Claude Code v2.1.352**（/code-review --stack、MCP 單參數 deny/ask、pluginRedirects，112 項更新） | 2026-12-17 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Model router**（Claude Enterprise beta，Organization settings > Models 開啟 Auto） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
 | **MCP Tasks**（Claude Managed Agents beta，async_tools 設 {"type": "enabled"}，最長 24 小時背景任務） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
@@ -76,7 +76,7 @@
 | **Claude 個人檔案與使用者名稱開放 Max**（beta，原僅 Ultra） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
 | **Salesforce in Claude 正式發布**（Team／Enterprise，新增 Marketing、Revenue Cloud、B2B Commerce skills） | 2026-12-15 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **請 Claude 做手機主畫面 widget**（beta，iPhone／iPad／Android，Pro／Max／Ultra） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
-| **Claude Code 語音對話**（網頁與桌面版，beta，Pro／Max／Ultra／Team） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude Code 語音對話**（網頁與桌面版，beta，Pro／Max／Ultra／Team） | 2026-12-15 | 🔥🔥🔥 | ⏳ 觀望 | Beta |
 | **UserPromptSubmit hook `attachments` 欄位**（v2.1.348，傳入提示詞夾帶的圖片與文件路徑） | 2026-12-15 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code `/eval-builder`**（v2.1.347，beta，限付費方案，可用過去 PR 測 `/code-review` 規則調整效果） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta（限付費方案） |
 | **anthropic-sdk-python v2.21.0**（⚠️ 刪除回應棄用 `id`，改用 `skill_id`／`message_batch_id`） | 2026-12-14 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -257,6 +257,7 @@
 
 | 日期 | 事件 | 到期後 | 你該做的決定 |
 |------|------|--------|------|
+| 2027-01 | `/advisor` 棄用並開始關閉（[官方指令總表](https://code.claude.com/docs/en/commands.md)，2026-12-20 查證；各帳戶確切日期見 [advisor 文件](https://code.claude.com/docs/en/advisor.md)） | advisor 關閉，不再由第二模型給建議 | 改用 `/model` 選單一強模型；確需續用者設 `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1`（需 v2.1.353+） |
 | 2027-02-16 | auto mode 改僅接受伺服器端安全檢查，用戶端檢查停止運作（[官方公告](https://claude.com/changelog/auto-mode-changes-february-16)，2026-12-18） | 未更新者 auto mode 功能可能受影響 | 升級 Claude Code ≥2.1.345、Claude Desktop ≥19.9903.1；自架 LLM gateway／proxy 的人需先向官方確認相容 |
 | 2027-01 | 舊版 QuickBooks connector 停用（[官方公告](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)，2026-12-11） | 舊 connector 無法再用 | 用 QuickBooks 記帳的人改切新版 Intuit QuickBooks 外掛，細節見 [[topics/anthropic-partnerships-compute]] |
 
@@ -326,7 +327,7 @@
 /advisor fable # 或指定模型（opus／sonnet／完整 model ID；fable 需 Fable 存取權限）
 ```
 
-**注意事項：** ⚠️ 棄用時程：2027 年 1 月起逐步棄用並預設關閉；官方未載確切日期與是否完全移除指令本身。
+**注意事項：** ⚠️ 棄用時程：指令總表只寫 2027 年 1 月；[advisor 文件](https://code.claude.com/docs/en/advisor.md)列訂閱與 Console 帳號 2027-01-05 UTC 關閉（AWS Marketplace 計費的 Enterprise 與 AWS／Google Cloud 平台為 01-20）；設 `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1`（v2.1.353+）可續用。
 
 ---
 
@@ -372,7 +373,7 @@ Beta，Messages API 呼叫端無需額外設定；MCP 伺服器端工具回傳�
 
 **是什麼：** Claude Desktop（macOS／Windows／Linux X11）新增口述輸入，說的話轉文字打進其他 App 的游標處。
 
-**為何熱：** 與 12-15 上線的 Claude Code 語音對話同屬本週密集推出的語音功能；目前僅官方公告，尚無社群實測或互動數據。
+**為何熱：** 與 12-15 上線的 Claude Code 語音對話同屬本週密集推出的語音功能；12-17～12-18 [路透](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjZFbFN3SkxqbFZLclZWam5sa3JaYmdJcWMxZGtYOE4xOTJxU2Uxb0hJYUdVUkxkUl9wMXhhV0FyNElyZldRb1JqNG1wYUx2WEh2YWRDMndicXlOazdsOGxma0Z4OTdvOWVCaHd4cXJXZHRkWGE4T292aGZVY1hJWmlHdXFEWXdvaTN5YktwTjVWTlZrcWQ1cnZuX1JYVWJXQllScmxNZWNNSkhodWU5b1k4bXQ?oc=5)、[The Verge](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUJ6UzZWUEVOS2dBWk40NlVZMUFxRmZMMDRNVjJ4cGlQR251ZkZ6OGh3MnBYYkptajNRVXJWV3Qtd3hUNm1wXzNQUGJuYzZQVVkxVGVub09ZMWdpYUxHMmtqRXREOXNWZkp0eUNnTzVVLWJrTC0tbUlfd1dfNkh6NkozWFZvVEVLMWZvc04tTW9QTjBwZ1RZRXJXeWxjaDA?oc=5)、[MacRumors](https://news.google.com/rss/articles/CBMidEFVX3lxTFBxanNFLXdkcWh0N2dYSmlsTWxtQnlFelV6bFRSbTdDV3JZS1FhQmRvU3E1VUJsX0dwemVqV1Zjcm16YnBpbFNoUk9pSHpMUUlkOW5HRE1veEUwV2hfNjdEcWU3cTlEdGR4cUdUS0lFN1k0aXBH?oc=5)、SiliconANGLE 相繼報導（僅標題）；尚無社群實測或互動數據。
 
 **現在要試嗎：** 常在 Claude Desktop 口述輸入文字者可試；裝置政策（Claude device policy）管控的電腦預設關閉，暫不適用。
 
@@ -540,9 +541,9 @@ Claude 手機 app → 對話中請 Claude 做一個主畫面 widget
 
 **是什麼：** 在 Claude Code 桌面版用語音通話直接跟 Claude 對話，不必打字。
 
-**為何熱：** 官方桌面版文件（desktop.md）新增專節說明；TradingView（經 Google News）同日跟進報導；同批文件索引新增 3 篇 SSH session 管理頁面（組織層級管理與疑難排解）。
+**為何熱：** 官方桌面版文件（desktop.md）新增專節說明；TradingView（經 Google News）同日跟進報導；12-17 CNBC、TechCrunch、The Verge、路透、MacRumors 等多家媒體把它與同週語音功能一併報導（[CNBC](https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5)）；同批文件索引新增 3 篇 SSH session 管理頁面（組織層級管理與疑難排解）。
 
-**現在要試嗎：** 想用講的跟 Claude 互動、不想打字的人可以試；官方原文僅片段可用，觸發方式、支援語言與涵蓋平台未載。
+**現在要試嗎：** 想用講的跟 Claude 互動、不想打字的人可以試：桌面版或 claude.ai/code 雲端 session 的提示框點 Talk to Claude 即開始（[官方文件](https://code.claude.com/docs/en/desktop.md)）；支援語言未載。
 
 **快速上手：**
 ```

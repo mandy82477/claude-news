@@ -3,17 +3,17 @@ page: "topics/competitor-landscape"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 86
-attribution_count: 425
-attribution_last: "2026-12-19"
+inbound_links: 87
+attribution_count: 427
+attribution_last: "2026-12-20"
 top_source: "blog"
 pending_count: 6
 pending_overdue: 0
@@ -37,7 +37,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > - 🔴 **OpenAI 發布新旗艦 GPT-6.3 Astra，官方稱 Terminal-Bench 4.1 贏過 Claude Fable 5.2 與 Gemini 4 Neon、只十分之一成本，同步 GA 上線 GitHub Copilot**（Simon Willison 轉述 OpenAI 官方；GitHub Copilot Changelog）——用 Fable 5.2 跑編碼任務、在意跑分與帳單的人直接受影響，但分數與成本比例均為業者自報，Simon Willison 僅轉述未獨立覆核。
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
 > - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查，見 [[topics/market-signals-customers]]）。
-> - 11-25 新增 GitHub Copilot code review 計費政策改動（12-30 起未選計費方式者預設算組織帳）；11-26 新增 shattered.io 的 Claude Code vs Codex 定價對照（見 [[topics/competitor-landscape#硬答案]]）；11-30 新增 GitHub Copilot 下架 Opus 4.8（fast）、OpenAI 客戶案例 Netomi（廠商自宣）；12-02 新增 OpenAI 經濟研究與客戶案例、GitHub Copilot 三項帳務 API 調整、Meta Dating×Instagram 整合；12-03/12-04 新增 GitHub Copilot server-to-server 驗證 GA 與 repository 程式碼覆蓋率檢視預覽（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 加州政府採購優惠、GitHub CodeQL 改版、Meta 反勒索／WhatsApp 互通，後四者皆非對手雷達等級變化；12-06 新增 OpenAI 與 Anthropic 聯合加密聲明（廠商自宣）；12-07 新增 Meta 澳洲社群媒體禁令週年合規報告（分析文）、Alibaba Qwen4 會計任務成本宣稱（單一來源分析文）、Google 新模型重返對手敘事（分析文，非新增事實），三者均非對手雷達等級變化；12-08 新增 GitHub Copilot Fusion 跟進報導（非新事實）、OpenAI 客戶案例 Millennium（廠商自宣）、Meta WhatsApp 詐騙警示／性勒索防治宣導／Close Friends Only 新集（三則皆非編碼工具），均非對手雷達等級變化；12-09 新增 OpenAI 漏洞應變部落格、WSJ 中國低價模型分析文、Amazon Ergo 1.0 第三方基準對照細節更新，三者均非對手雷達等級變化；12-10 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot 圖片生成功能轉正式版（GA），並新增 Proton 開源編碼代理 Lumo Code（⚪ 級新進入者，列入「未列入上表」清單）；12-10/12-11 更新「對手雷達」Microsoft／GitHub 列為 GitHub Copilot CLI／VS Code／SDK 開放選用程式化工具呼叫公開預覽、OpenAI 列為官方案例研究 Mozilla 用 GPT-6 Cyber 抓 146 個 Firefox 漏洞，另新增 GitHub Copilot issue 狀態與看板預覽改進、issue artifacts 轉 GA（均非對手雷達等級變化）、BigGo Finance 跟進報導 Proton Lumo Code（非新事實）、Google DeepMind 電網壅塞 ML 模型發布（非編碼工具）；12-12 新增 GitHub Copilot usage reporting 兩項計數修正（非對手雷達等級變化）；12-13 更新「對手雷達」Microsoft／GitHub 列為 Copilot CLI／SDK 公開預覽「決策模型」，另新增第三方成本基準測試分析文（僅標題，不列入對手雷達表）；12-14 新增 npm 終止繞過 2FA 直接發布權杖公告、GitHub package firewall 擴及 Python／PyPI 套件、OpenAI 推出可操作 Mac 的 agent「Skydive」、OpenAI／NORAD 耶誕活動「NORAD Tracks Santa」、OpenAI 人類監督 AI 研究政策論述，五者皆非對手雷達等級變化；12-16 新增 GitHub Copilot 排程週掃 AI scan、secret scanning 新增 Datadog／Siemens 偵測器與擴及 VS Code Chat、Meta Muse 消費端助理於印度上線與反詐騙基礎設施行動、OpenAI 客戶案例 Deutsche Telekom 與資安研究部落格及政策論述文、Google DeepMind 音樂模型 Lyria 4 與科研案例、IT Brief Australia 跟進 Copilot Fusion Max 成本宣稱，均非對手雷達等級變化；12-17 新增 **GitHub Copilot 正式 GA 支援 Xcode 27.3**（已更新「對手雷達」Microsoft／GitHub 列）、OpenAI 客戶案例 PerfectTed、GitHub CLI 權杖過期政策、GitHub Enterprise 團隊席位上限提至 1.5 萬、Google DeepMind 語音模型 Gemini Live 1／Live Duplex 1 與資安模型 Gemini Titanium、Meta 青少年安全標準與 Muse Image/Video 功能，除首項外均非對手雷達等級變化；12-18 新增 GitHub Copilot 用量指標 API 新增 app 版本資訊並修正 VS Code agent 重複計數、GitHub MCP 伺服器新增 `list_code_quality_findings` 工具、OpenAI 全球選舉後報告、**Perplexity 推出自家 vibe coding 工具**（⚪ 級新進入者，列入「未列入上表」清單），前三者均非對手雷達等級變化；12-19 新增 Glean 為 Claude Code／Codex 加自動模型路由、Raycast Agents 把兩者裝進同一個 Mac app、**The New Stack 跟進報導 Perplexity 新 coding agent 稱贏過 Claude Code 與 Google Antigravity**（測試名稱與分數未附）、Google Gemini Helium 於 GitHub Copilot GA、GitHub 全面停用一批 Copilot 模型、GitHub Apps 新增信任 Actions workflows 為憑證，以及 OpenAI 數篇非編碼部落格文章，除 Perplexity 跟進外均非對手雷達等級變化；12-19 另新增 shattered.io 重申 Grok vs Claude 定價對照（已更新「競品定價對照」Grok 列來源日期）、9to5Mac 報導 Perplexity for Mac 新增一鍵匯入既有 Codex／Claude Code 設定，兩者均非對手雷達等級變化，詳見 [[topics/competitor-landscape#時序]]。
 
 ---
 

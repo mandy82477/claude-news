@@ -3,15 +3,15 @@ page: "topics/community-tech-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-18"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 58
 attribution_count: 21
 attribution_last: "2026-11-19"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-18
 
 > **目錄新增 37 個工具、移出 48 列「首見後零後續」舊條目**（2026-12-19）
@@ -244,6 +244,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**openai/mcpfs**](https://github.com/openai/mcpfs) | 整合工具 | ⏳ | 2026-12-06 | OpenAI 的 MCP 檔案系統工具，工具結果先存檔、讓模型用 bash／jq 查詢而不整包塞回對話；HN 129 分，討論聚焦設計取捨，無使用回報；非 Claude 專用 |
 | [**microsoft/FreeHand**](https://github.com/microsoft/FreeHand) | 工作流 | ⏳ | 2026-12-06 | 微軟的極簡 agent harness：約 200 字提示加單一 bash 工具，號稱評測贏過 Claude Code 等同類（官方自述，未見第三方覆核）；2,903 星 |
 | [**PapilotAI/papilot**](https://github.com/PapilotAI/papilot) | 整合工具 | ⏳ | 2026-12-06 | AI LaTeX 編輯器，支援 Claude Code、Codex、Cursor 等 agent，可在 PDF 上註解並與 Overleaf 同步；500 星，僅星數佐證 |
+| [**GitVolt 2.0**](https://gitvolt.com/) | 其他 | ⏳ | 2026-12-05 | Show HN 17 分：幾乎全程用 Opus 5.5 重寫的 Git GUI（GitKraken 替代品），架構由 Tauri+CEF 換成 GPUI；[release notes](https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0) 附效能數字 |
 | [**Orkas-AI/Orkas-VideoStudio**](https://github.com/Orkas-AI/Orkas-VideoStudio) | Skills | ⏳ | 2026-12-04 | 讓 Claude Code、Codex 或 Cursor 直接剪輯影片（動態圖、旁白字幕、輸出 MP4），定位是 Claude Motion 的開源替代；514 星，僅星數佐證 |
 | [**morganlinton/BeautifulRust**](https://github.com/morganlinton/BeautifulRust) | Skills | ⏳ | 2026-12-04 | 教 coding agent 寫、審查、搬移 idiomatic Rust 的 Agent Skills 套件，附測試過的 clippy 設定；2,220 星，僅星數佐證 |
 | [**badedokun/readback**](https://github.com/badedokun/readback) | UI 工具 | ⏳ | 2026-12-04 | Show HN：用語音聽 Claude Code 輸出並用語音核准提示；HN 單來源，無使用回報 |
@@ -377,6 +378,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**Kuldeep-045/agent-arcade**](https://github.com/Kuldeep-045/agent-arcade) | 其他 | ⏳ | 2026-10-31 | Show HN：等 Claude Code／Codex 跑完時玩的終端小遊戲，agent 一完成就暫停；HN 單來源（2026-10-31 首見，此後未見後續報導） |
 | [**kajisho5/ffmpeg-skill**](https://github.com/kajisho5/ffmpeg-skill) | Skills | ⏳ | 2026-10-30 | 42 個 FFmpeg 操作包成機器可讀合約＋MCP server，全離線，可接 Claude Code、Cursor、Codex；4,078 星，僅星數佐證（2026-10-30 首見，此後未見後續報導） |
 | [**YizhengWw/HachimoDock**](https://github.com/YizhengWw/HachimoDock) | IDE/終端 | ⏳ | 2026-10-30 | 桌面寵物小工具，依 Claude Code session 狀態顯示思考、打字、睡著等動畫；517 星，僅星數佐證（2026-10-30 首見，此後未見後續報導） |
+| [**Ansub/tv-detox**](https://github.com/Ansub/tv-detox) | 其他 | ⏳ | 2026-10-30 | Android TV 無廣告簡化主畫面，附提示詞讓 Claude Code／Codex 生成清理指令；1,858 星，10-20 起近乎每日有外部 PR（2026-10-30 首見，此後未見後續報導） |
 | [**itechmeat/open-second-brain**](https://github.com/itechmeat/open-second-brain) | 記憶工具 | ⏳ | 2026-10-30 | 給 Hermes Agent 用的本機優先記憶，常駐 Obsidian vault，有 Claude Code 轉接器與通用 MCP；500 星，僅星數佐證（2026-10-30 首見，此後未見後續報導） |
 | [**overflowy/claude-scrub**](https://github.com/overflowy/claude-scrub) | 安全工具 | ⏳ | 2026-10-29 | Show HN：清除本機 Claude Code 歷史紀錄中殘留的機密內容；HN 1 分，單一來源（2026-10-29 首見，此後未見後續報導） |
 | [**oil-oil/oil-ui**](https://github.com/oil-oil/oil-ui) | Skills | ⏳ | 2026-10-29 | UI 設計 skill：探索多個設計方向並排比較，再對照真實畫面截圖修正；2,496 星，僅星數佐證（2026-10-29 首見，此後未見後續報導） |

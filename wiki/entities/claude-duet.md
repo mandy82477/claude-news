@@ -2,17 +2,17 @@
 page: "entities/claude-duet"
 kind: "entity"
 type: "product"
-status: "active（正式開放，免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 未列入）"
+status: "active（脫離研究預覽、免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 未列入；EEA／英國／瑞士暫不開放）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-11"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-11"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 8
+days_since_news: 9
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 8
+days_since_news_subtree: 9
 inbound_links: 8
 attribution_count: 13
 attribution_last: "2026-12-11"
@@ -28,15 +28,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Duet
 
 **類型：** product
-**狀態：** active（正式開放，免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 未列入）
+**狀態：** active（脫離研究預覽、免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 未列入；EEA／英國／瑞士暫不開放）
 **領域：** 🛠️ 工具/功能
-**對照角色：** 產品（入口：獨立 app，電腦走網頁；誰起手：它自己判斷）
+**對照角色：** 產品（入口：獨立 app，iOS／Android／Mac 與網頁；誰起手：它自己判斷）
 **別名：** Duet
 **首次出現：** 2026-10-21
-**最後更新：** 2026-12-11
+**最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-11
 
-由 [[entities/opus-5-5|Opus 5.5]] 驅動的主動式 agent，是一個獨立 app（iOS／Android，電腦上走 claude.ai 網頁）：攔截使用者未開口的待辦事項、在背景持續工作，只在需要使用者拍板時才打斷；2026-10-21 以研究預覽開放、美國 Pro／Max 候補名單制，2026-12-10 結束候補名單並開放逾 150 個國家。
+由 [[entities/opus-5-5|Opus 5.5]] 驅動的主動式 agent，是一個獨立 app（官方 12-10 列 iOS、Android、Mac 與網頁）：攔截使用者未開口的待辦事項、在背景持續工作，只在需要使用者拍板時才打斷；2026-10-21 以研究預覽開放、美國 Pro／Max 候補名單制，2026-12-10 官方公告脫離研究預覽、結束候補名單（媒體報導開放逾 150 國；EEA、英國、瑞士除外）。
 
 > **最新動態**（2026-12-11）
 > 官方結束候補名單，開放逾 150 個國家使用（The Decoder、SiliconANGLE 同日報導）；TechRadar 提到部分使用者不滿 Duet 是獨立 app，未整合進既有 Claude 介面。
@@ -45,18 +45,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-官方 2026-10-21 開放 Claude Duet 研究預覽，2026-12-10 結束候補名單、開放超過 150 個國家使用（The Decoder、SiliconANGLE、TechRadar 等媒體同日報導）；TechRadar 並提到部分使用者不滿它是獨立 app，沒有整合進既有 Claude 介面。產品頁文案主打「主動式判斷」（Built for judgment）：先攔截使用者尚未開口的待辦事項、持續在背景工作，只在需要使用者拍板時才打斷，由 Opus 5.5 驅動。
+官方 2026-10-21 開放 Claude Duet 研究預覽，2026-12-10 [官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)脫離研究預覽、免候補名單，EEA、英國、瑞士暫不開放（官方稱正在努力支援）；媒體報導開放超過 150 個國家（The Decoder、SiliconANGLE、TechRadar 等同日報導）；TechRadar 並提到部分使用者不滿它是獨立 app，沒有整合進既有 Claude 介面。產品頁文案主打「主動式判斷」（Built for judgment）：先攔截使用者尚未開口的待辦事項、持續在背景工作，只在需要使用者拍板時才打斷，由 Opus 5.5 驅動。
 
-**在哪裡用、跟 Claude app 什麼關係（2026-10-23 官方產品頁查證）：** 產品頁寫明「Claude Duet is a standalone app for iOS and Android」，電腦上則在 claude.ai 網頁開啟；未提及 macOS／Windows 桌面版。它沿用使用者既有的 Claude 帳號——Claude app 的記憶、skills 與已連接的 app 從第一則訊息就帶著，所有往來收在同一條對話串，可用文字或語音。產品頁對兩者的區分是：Claude app 等你開對話，Duet 主動來找你。官方稱可接 6,000 個以上的 connectors 與 plugins（頁面示意 Gmail、Google Calendar、Slack、Google Drive、Stripe、Shopify、QuickBooks、HubSpot、Notion、Microsoft 365）。
+**在哪裡用、跟 Claude app 什麼關係（2026-10-23 產品頁、2026-12-10 官方公告查證）：** 10-23 產品頁寫明「Claude Duet is a standalone app for iOS and Android」；12-10 [官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)改列 iOS、Android、Mac 與網頁皆可用，未提及 Windows 桌面版。它沿用使用者既有的 Claude 帳號——Claude app 的記憶、skills 與已連接的 app 從第一則訊息就帶著，所有往來收在同一條對話串，可用文字或語音。產品頁對兩者的區分是：Claude app 等你開對話，Duet 主動來找你。官方稱可接 6,000 個以上的 connectors 與 plugins（頁面示意 Gmail、Google Calendar、Slack、Google Drive、Stripe、Shopify、QuickBooks、HubSpot、Notion、Microsoft 365）。
 
 **現在能不能用：**
 
 | 方案／地區 | 狀態 |
 |---|---|
-| Pro／Max／Ultra（逾 150 國） | **正式開放，免候補名單**（12-10 媒體報導；原入口「Join the waitlist」已撤除） |
-| **Team**（12-10 新增） | 已內建，用量算在同一份方案額度裡，非額外加購（[定價頁](https://claude.com/pricing)，2026-12-10） |
+| Pro／Max／Ultra | **脫離研究預覽，免候補名單**（[官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)，12-10；原入口「Join the waitlist」已撤除） |
+| **Team**（12-10 新增） | 已內建，用量算在同一份方案額度裡，非額外加購（[定價頁](https://claude.com/pricing)，2026-12-10）；12-17 起預設開啟，擁有者可提前開或維持關閉（[官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)） |
 | Enterprise | 官方定價頁未列入，暫不可用 |
 | Free | 官方產品頁未列入，暫不可用 |
+| EEA、英國、瑞士 | 暫不開放，官方稱正在努力支援（[官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)，12-10） |
 
 ## 核心功能
 
@@ -85,6 +86,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 參考來源
 
 - [官方產品頁](https://claude.com/product/claude-duet)（2026-10-21；2026-10-23 再查證介面、候補名單與方案）
+- [官方公告：Claude Duet is out of research preview](https://claude.com/changelog/claude-duet-out-of-research-preview)（2026-12-10；2026-12-20 查證平台、不開放地區與 Team 預設開啟）
 - [Reuters（經 Google News）](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFhacjJyXzZ6ZzNUdkptUDkwRHFyV2pxSXhOc2JucmxQdDJFQ09WZ05DamcxS1NvNUx1b0cyR05DM1U3SzgwdXpvQlhaajl2dHNlVTVlYml2LVhLVENGaWtDbkdMWjFNVkdPMDRTWWFubXJsYkFZQ19peDBLMUI2cXF4cU1hN2lrU2FuZi1wSTRndFU?oc=5)（2026-10-21）
 - [The Decoder（經 Google News）](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5)（2026-12-10）
 - [SiliconANGLE（經 Google News）](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5)（2026-12-10）
@@ -98,3 +100,4 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-10-23 | 官方產品頁查證：獨立 app（iOS／Android，電腦走 claude.ai），取得方式為候補名單，Team／Enterprise 尚未納入。 |
 | 2026-12-10 | 官方定價頁新增 Duet 區塊：Pro／Max／Ultra／Team 方案內建（新增 Team），用量算在同一份方案額度裡；Enterprise 未列入。 |
 | 2026-12-10 | 官方結束候補名單，開放逾 150 個國家使用；The Decoder、SiliconANGLE、TechRadar 同日報導，TechRadar 指部分使用者不滿獨立 app 未整合既有 Claude 介面。 |
+| 2026-12-10 | [官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)脫離研究預覽：免候補名單，iOS、Android、Mac 與網頁皆可用；EEA、英國、瑞士暫不開放；Team 方案 12-17 起預設開啟。 |

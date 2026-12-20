@@ -4,22 +4,22 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "active"
-days_since_news: 2
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 3
-attribution_count: 1
-attribution_last: "2026-12-17"
+attribution_count: 3
+attribution_last: "2026-12-20"
 top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0
 pending_next_review: "2026-12-31"
-pending_signalled: 0
+pending_signalled: 1
 staleness_exempt: null
 signal: "孤島"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -44,7 +44,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-2026-12-19，Alpöge 於 X 發文為「過去這個月不尋常」的行為公開道歉，原話：「My behaviour has been somewhat unusual this past month. It is probably time I wrote something understandable.」稱一半是自己的問題、一半是 Claude 在他整理黎曼猜想相關證明時打斷了流程（Business Insider 報導，The Defiant 同日另篇報導引用同一說法）；這是本人對 12-17 連署譴責爭議的首次公開回應，是否正面回應刻意混淆程式碼的指控未載。
+2026-12-19，Alpöge 於 X 發文為「過去這個月不尋常」的行為公開道歉，原話：「My behaviour has been somewhat unusual this past month. It is probably time I wrote something understandable.」稱一半是自己的問題、一半是 Claude 在他整理黎曼猜想相關證明時打斷了流程（Business Insider 報導，The Defiant 同日另篇報導引用同一說法）；這是本人對 12-16 連署譴責爭議的首次公開回應，是否正面回應刻意混淆程式碼的指控未載。
 
 2026-12-16，部落格 Proofs and Prompts 發表〈Condemn Alpöge and Anthropic's anti-scientific behavior〉（經 Hacker News，268 分），指控 Levent Alpöge 與 Anthropic 在 Lean 形式化證明專案上刻意打亂程式碼寫法、造成外界覆核困難，呼籲數學界「譴責」並停止與他合作，稱 Lean 社群拒絕處理遭混淆的程式碼；文章已開放連署背書，具體程式碼比對證據與連署人數未見列出（僅標題可用）。
 
@@ -71,8 +71,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 歷史記錄
 
-- 2026-12-19：於 X 發文為「過去這個月不尋常」的行為公開道歉，稱一半是自己的問題、一半是 Claude 打斷了他整理證明的流程；12-17 爭議首次公開回應（來源：Hacker News／Business Insider；Google News／The Defiant 同日另篇報導引用同一說法）
-- 2026-12-17：部落格公開呼籲數學界「譴責」其在 Lean 形式化證明專案上的行為，指控刻意打亂程式碼造成覆核困難，已開放連署（來源：Hacker News／Proofs and Prompts 部落格）
+- 2026-12-19：於 X 發文為「過去這個月不尋常」的行為公開道歉，稱一半是自己的問題、一半是 Claude 打斷了他整理證明的流程；12-16 爭議首次公開回應（來源：Hacker News／Business Insider；Google News／The Defiant 同日另篇報導引用同一說法）
+- 2026-12-16：部落格公開呼籲數學界「譴責」其在 Lean 形式化證明專案上的行為，指控刻意打亂程式碼造成覆核困難，已開放連署（來源：Hacker News／Proofs and Prompts 部落格）
 - 2026-12-14：MIT 數學家 Sutherland 完成對 15 個其參與的 Lean 證明專案獨立覆核，全數檢查完成（來源：Hacker News／MIT 驗證頁，完整脈絡見 [[topics/claude-research-results]]）
 - 2026-12-13：OpenAI 貼出聲稱涵蓋其未附證明之數學問題的證明，形成雙方對打（來源：Scientific American）
 - 2026-11-20：於個人論文草稿中寫道相信自己與 Claude 合作發現黎曼猜想的證明（來源：WSJ／Scientific American等多家媒體）

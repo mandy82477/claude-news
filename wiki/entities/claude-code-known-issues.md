@@ -13,8 +13,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 34
-attribution_count: 203
-attribution_last: "2026-12-19"
+attribution_count: 210
+attribution_last: "2026-12-20"
 top_source: "github-issues"
 pending_count: 20
 pending_overdue: 0

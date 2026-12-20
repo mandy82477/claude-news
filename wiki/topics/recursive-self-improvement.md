@@ -8,7 +8,7 @@ last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
-children: "['topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
+children: "['topics/claude-research-use-restrictions', 'topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 42
@@ -74,9 +74,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|
 | [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-12-16（官方發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者） |
 | [[topics/rsi-warnings-reactions]] | 誰在示警、各方怎麼回：離職研究員、Amodei 與 Clark、川普與北京、批評者、非營利提告、匿名員工爆料 | 2026-12-17（離職部落客具結作證稱公司不值得信任；Jack Clark 稱奇點已自今夏啟動） |
+| [[topics/claude-research-use-restrictions]] | 拿 Claude 做 AI 研究會被擋什麼：下一代 Opus 起的攔截範圍、訓練調整、已見影響與反彈 | 2026-12-20（反彈升至 HN 2,408 分、抵制網站上線；上線日與申訴管道未公布） |
 | [[topics/recursive-self-improvement-archive]] | 2026-06 原始條目全文 | 2026-06 |
 
-新事件依主角分流：公司自己的揭露、數字、門檻、評估者寫進前者；外界的示警、批評、政府與法律反應寫進後者；判不出的先放下方「未歸類」，週更時分派。本頁只留 2026-06 的歷史摘要與原始條目連結。
+新事件依主角分流：公司自己的揭露、數字、門檻、評估者寫進前者；外界的示警、批評、政府與法律反應寫進後者；Claude 研究用途限制本身（擋什麼、誤擋、直接反彈）寫進 [[topics/claude-research-use-restrictions]]；判不出的先放下方「未歸類」，週更時分派。本頁只留 2026-06 的歷史摘要與原始條目連結。
 
 ### 未歸類
 

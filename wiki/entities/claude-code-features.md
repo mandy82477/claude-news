@@ -13,8 +13,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 17
-attribution_count: 70
-attribution_last: "2026-12-19"
+attribution_count: 71
+attribution_last: "2026-12-20"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
@@ -115,7 +115,9 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 11-23：「Walk through in changes」逐筆走查 diff 裡的每個發現；Auto-verify 預設開啟，`.claude/launch.json` 設 `"autoVerify": false` 可關閉；本機安裝的 plugin 不帶入 cloud session；側邊聊天視窗提問不寫入主對話紀錄。
 
 **語音通話**
-- 12-15：新增用語音通話跟 Claude 對話的功能（Talk to Claude in a voice call），介面新增對應圖示；觸發方式與支援範圍原文未完整列出，細節見時序。
+- 12-15：新增用語音通話跟 Claude 對話的功能（Talk to Claude in a voice call），介面新增對應圖示，細節見時序。
+- 觸發與範圍（2026-12-20 查證）：桌面版提示框點 **Talk to Claude** 開始通話，claude.ai/code 雲端 session 有同一按鈕也能用；權限提示與計畫核准仍在畫面操作，**End call** 掛斷；Pro／Max／Ultra／Team 公開 beta（[desktop.md](https://code.claude.com/docs/en/desktop.md)、[官方公告](https://claude.com/changelog/voice-conversations-in-claude-code)）。
+- 另：Claude 一般語音模式 12-11 起可交辦文件、簡報、試算表，邊講邊做（beta，Pro／Max／Ultra／Team，[官方公告](https://claude.com/changelog/request-work-in-voice-mode)）。
 - 另有口述打字功能 Quick Write（beta，12-17 公告，轉文字打進其他 App）：見[[#核心功能|核心功能]]。
 
 **下載與安裝**

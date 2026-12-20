@@ -7,12 +7,12 @@ domain: "🤖 模型"
 last_updated: "2026-12-19"
 last_news_update: "2026-11-25"
 status_main: "active"
-days_since_news: 24
+days_since_news: 25
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 24
-inbound_links: 38
+days_since_news_subtree: 25
+inbound_links: 39
 attribution_count: 45
 attribution_last: "2026-11-25"
 top_source: "google-news"
