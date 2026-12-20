@@ -10887,3 +10887,40 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - 安全政策記者提醒：BleepingComputer／AI Weekly「GitHub Issues 偽裝修復方法植入 PowerShell 惡意程式」事件涉及 Claude Code repo 的 Issues 功能面，已寫入 topics/ai-agent-safety-product-vulns；功能記者若需同步可視情況處理
   - 投資分析記者提醒：Barchart.com「TeraWulf Stock a Real Catalyst」僅標題層級，催化劑內容未載，待查證原文後視情況補判讀
 - 需使用者端設定：無
+
+## 2026-12-20 本機 `/weekly`（W51）
+
+- **週報**：`weekly/2026-W51.md`，取材 12-12～12-20 九份日報。W50 的 4 條預告都還沒結果，全部續盯至 W52；新開 4 條（`/buddy` 01-03 下架、預訓練封鎖會不會改範圍、Rattle 三個 bug、Fable Next 傳聞）。
+- **頭條候選並排**（選定第一列）：
+  - **預訓練研究封鎖（選定）**｜回答「生態追蹤者：Anthropic 這週做了什麼決定」與「AI 系統開發者：下一代模型還能幫我做什麼」｜影響面：直接受影響的是做 LLM 預訓練的少數人，但官方寫明所有使用者預設適用、會誤擋，且同文揭露 Fable 5.2 已有訓練層面的調整｜熱度：HN 2,408 分（本窗最高）、另有 1,454、509、259 分三串，八家以上媒體｜讀完能做什麼：多數人不用動，等下一代 Opus 上線看攔截提示。少數題仍選它的理由：它是當週熱度最高的討論，而且並排的多數題都沒有「現在就得做」的事。
+  - 語音進 Claude Code／桌面、Duet 對 Team 預設開啟｜多數（Pro 以上都有）｜熱度：CNBC、TechCrunch、The Verge、路透同日報導，社群討論查無｜可以現在試。落選：Duet 已是 W50 頭條，語音是 beta 加值功能，放「本週官方出了什麼」第二條。
+  - auto mode 2027-02-16 改伺服器端檢查｜多數（用 auto mode 的人）｜熱度查無｜要升版。落選：屬升版提醒，期限還有 58 天，放官方清單第一條與「本週要動的事」。
+  - 讀者筆記 12-13：背景個人 agent（Duet 對 Muse）與 GPT-6.3 Astra｜多數｜熱度：12-11 當週 Astra 1,731 分，本週社群線只剩 1～3 分的兩則｜不用動。落選：本週沒有新東西，Astra 的成本說法仍未核對。
+- **專欄**：社群（Rattle 三個 bug 與 Alpöge 道歉）、開發實務（兩起憑證攻擊、auto mode 期限、MCP 逐參數規則）。主編改動：Rattle 段把「官方是否已修查不到」換成專案首頁原文（研究預覽、不維護、未經安全稽核）；Alpöge 道歉措辭改回日報寫法；auto mode 段補上 gateway 要原樣轉送的官方要求與逐參數規則的完整寫法。
+- **沒能打開的原文**：`modulovalue.com`（Rattle bug 文）、CSO Online 與 BleepingComputer 兩則資安報導、`hn.algolia.com`。前三者在週報裡只依標題與摘要引用並明寫；HN 分數取自日報快照。
+- **5b 榜單**：未跑，本環境榜單來源只通 1/12。**5c 收斂**：未跑，剩餘逾期標記多數卡在 sec.gov 與第三方頁面，本環境打不開。
+- **12-19 lint 的「本機承接」逐項判定**：
+  - 社群未歸類 6 則（實際 7 則）：做，見下方延伸回顧。
+  - `anthropic-government-policy` 未歸類 1 則（Cloud Wars MCP 治理）：查無此節，該則實際在 `topics/ai-agent-safety` 未歸類區；沒有政府主體，留原處，下次 lint 判去留。
+  - 3h 蒸餾 22 期提案、6k 相似頁 10 對、6l 讀者語言基線 2 頁：不做，要逐項核對出處再搬，另立工作。
+  - 6h 規則密度候選 `.claude/reporter-rules/features/pages.md`：不做，12-17 全庫規則複查剛改過該檔。
+- **open_loops**：未 commit 0；逾期 workaround 0；懸置標記逾期 48 筆（最久逾 7 天）＋舊語法盲區 7 筆；reader-notes ⏳ 2 個；feature-radar ⏳ 59 條（逾 90 天 20 條）；人類質疑時效燈 ✅ 2 天前。需收尾 0｜已跳票 70｜存量遷移 7。
+
+## 2026-12-20 週度延伸回顧
+
+- 延伸：
+  - 安全政策：新頁 `topics/claude-research-use-restrictions`（掛 `topics/recursive-self-improvement`），依 12-18 官方原文寫範圍、已見影響、反彈與未解問題；兩個 RSI 子頁的同題長段收成摘要。`rsi-company-disclosures` 更正 BBC 12-15 一文（就是 Jack Clark「奇點今夏已啟動」那篇，原寫「判斷依據未見報導」）。`anthropic-government-policy` 現況表加入四州訴請法院叫停高風險模型（僅標題、州名待查），FTC 線移出表。
+  - 功能：`entities/claude-duet` 更正平台（iOS、Android、Mac、網頁）與不開放地區（EEA、英國、瑞士），補 12-10 脫離研究預覽、12-17 Team 預設開啟；`feature-radar` 倒數表加 `/advisor` 2027-01 關閉，語音對話與 Quick Write 熱度升三級；`entities/claude-code-features` 語音小節改寫為官方內容；`topics/claude-code-experimental` 三個旗標依官方文件定為 3 階。
+  - 模型：`topics/model-comparison` 情境推薦細節補 Enterprise 的 Auto 模型路由（beta）；`topics/claude-research-results` 加「研究產能說法（未經驗證）」、補 Alpöge 連署與道歉、更正媒體跟進日期。
+  - 商業：`topics/anthropic-business-risks` 風險表加「研究限制引發訂閱抵制」（中），保險承保列移到細節區；callout 改為未來式。`topics/competitor-landscape` 刪 callout 過期條目。
+  - 人物：「未具名共同創辦人」查實為 Jack Clark（Yahoo Tech 12-17 具名、字句相同），`dario-amodei`、`daniela-amodei` 兩頁結案並指向 `jack-clark`；`jack-clark` 加「AI 時程預測」；`dario-amodei` 加「AI 風險量化表態」；`levent-alpoge` 部落格日期更正為 12-16。
+  - 社群：`community-tech-discussions` 更正 `/buddy` 移除時間（2026-04、v2.1.97）並加「該不該限制用 Claude 做 AI／生物研究」一列；`community-cost` 加「把雜活派給便宜／本地模型」；未歸類 7 則清空（2 則進工具目錄、5 則刪除）。
+  - 規則：`.claude/reporter-rules/safety-policy/daily.md` RSI 路由加第三個子頁。
+  - 讀者筆記：12-13「W51 週報選題候選」標 ✅（已列候選、落選，理由見上一條）。
+- 判定不做：
+  - Perplexity 升雷達、「Claude Code 被當成可替換的後端」子區塊：來源全是標題層級，其中「Claude 方案在 OpenCode 也能用」與庫內既有計費政策衝突，查實前不寫。
+  - 開 `entities/rattle`：研究預覽、官方寫明不維護，只有一週訊號，先留在社群爭論頁。
+  - `model-comparison` 情境表加列：該表規則是一個情境一列、不新增情境列，改寫進細節。
+  - Copilot 12-30 與 2027-01-01 兩個期限進倒數表：是對手產品的期限，已在對手頁。
+  - 08-08 讀者筆記（記憶格式規約）：本週只有一則功能請求，維持 ⏳。
+- 聚焦校準：非本月首次週度回顧，跳過（12-12 已做，65.2%）。

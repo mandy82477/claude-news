@@ -17,3 +17,7 @@ W43 週度延伸回顧，安全政策記者提案、使用者「前面的你就�
 ## 2026-12-12（提示注入頁拆出 topics/ai-agent-safety-injection-defense）
 
 `topics/ai-agent-safety-prompt-injection` 正文 865 行、事件流 92%，11-14 已評估「該拆」。71 則技術彙整中 45 則的主角是非 Claude 產品或防法教學，蓋過「什麼載體打得到我」這條主線。切成姊妹頁（都掛 `topics/ai-agent-safety`），不做母子頁：母頁契約要求事件流全部下沉且 300 行以內，剩下的 Claude 系事件又得再開一頁。`pages.md` 第 0 條第 ③ 問因此多一層主角判斷，新頁兩張表各給上限與入口——防法表的入口刻意擋掉「又一篇同類教學」，因為定向補抓每天最多 3 則，多數就是這一類。sweeps 5i 同步。
+
+## 2026-12-20（研究用途限制升格為子頁 topics/claude-research-use-restrictions）
+
+W51 週度延伸回顧，安全政策記者提案、主編判定做：Anthropic 12-18 公告從下一代 Opus 起擋 LLM 預訓練研究，一週內 Hacker News 有四串高分討論、八家以上媒體報導，內容卻散在兩個 RSI 子頁、社群爭論頁、商業風險頁與資安頁共五處。新開子頁掛在 `topics/recursive-self-improvement` 底下，`.claude/reporter-rules/safety-policy/daily.md` 的 RSI 路由列同步加上第三個子頁的收件範圍。

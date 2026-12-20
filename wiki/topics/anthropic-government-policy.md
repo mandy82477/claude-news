@@ -3,14 +3,14 @@ page: "topics/anthropic-government-policy"
 kind: "topic"
 status: "ongoing（出口管制已結案；八條政府線在動，其中三條已經改到讀者手上的 Claude）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-19"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['topics/anthropic-government-policy-archive']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 183
 attribution_count: 237
 attribution_last: "2026-12-19"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（出口管制已結案；八條政府線在動，其中三條已經改到讀者手上的 Claude）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-19
 %% 拆頁評估 2026-10-25：不拆，理由＝分得出群但每群太薄（<150 行）。全列各節所答：摘要／現在有哪幾條線在動／誰在動／政府動作對你的產品做了什麼／根本矛盾／三個戰場＝「政府對 Claude 做了什麼」的結論層（約 262 行，一個故事，不可再分）；攻防紀錄 172＋時序 366 為事件流，依主題粗估可分三群（含結論層相關列）：軍事／五角大廈／聯邦採購約 106 行、出口管制／中國／蒸餾／地區約 127 行、立法／遊說／監管調查約 158 行，只有立法群過 150，其餘兩群併鄰群後仍與其交錯（中國線同時跨出口管制、蒸餾、香港），且 134＋43 行無法歸群；下次蒸餾 2026-07～08 時段後再量。 %%
 
@@ -42,7 +42,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **出口管制已於 2026-06-30 解除、07-01 恢復存取，封鎖 19 天**（2026-06-12 商務部 BIS 管制生效 → 06-30 商務部通知已移除、Anthropic 當晚公告翌日恢復；**天數含首尾兩日**，與 MarketScale 07-03 的「精確為 19 天」一致）。Anthropic 以三項義務換取解封：主動偵測安全風險、與政府合作制定標準、通報惡意活動。談判由共同創辦人 Tom Brown 於 06-25 接管後完成。
 
-**主線結案不等於沒事。** 現在有八條政府線在動，其中三條已經改到你手上的 Claude：香港與中國大陸不在許可存取區、文字輸出自 08-11 起帶隱形浮水印、送給 Fable 5 的高風險 cybersecurity 請求改由 Opus 4.8 執行。另外五條（五角大廈黑名單、美國 FTC 產品風險調查、中國、CFTC 單一來源政府採購、TRACE Act 提案）目前不改變你的用法。八條全部見下表，三條產品後果見「### Anthropic 與立法／政治影響力
+**主線結案不等於沒事。** 現在有八條政府線在動，其中三條已經改到你手上的 Claude：香港與中國大陸不在許可存取區、文字輸出自 08-11 起帶隱形浮水印、送給 Fable 5 的高風險 cybersecurity 請求改由 Opus 4.8 執行。另外五條（五角大廈黑名單、四州訴請叫停高風險模型、中國、CFTC 單一來源政府採購、TRACE Act 提案）目前不改變你的用法。八條全部見下表，三條產品後果見「### Anthropic 與立法／政治影響力
 
 **先分清楚：法案與申報是事實，「Anthropic 在推動」是第三方推論。** 本週三件事被連成同一條敘事，但各自的證據強度不同。
 
@@ -78,14 +78,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 文字輸出帶隱形浮水印（08-11 上線，法源為歐盟 AI Act 透明度規範；最後動態 10-31） | 進行中 | 會：所有新產生的文字在模型層加浮水印，隨複製貼上而走，輕度編輯多半移除不掉，逐字重寫才會 | 2026-11-03（寄信客戶：擴大至 Mythos 5、Opus 4.7／4.6、Sonnet 4.6；官方未公開頁面） | 官方一手；擴大範圍另見 Pasquale Pillitteri（單一來源，官方未提） |
 | 三項承諾落實：高風險請求換模型（06-30 官方公告 Defense in Depth；最後動態 09-26 官方查證） | 進行中 | 會：Fable 5／5.1 的高風險 cybersecurity 請求改由 Opus 4.8 執行，被擋會收到通知；官方明認日常 coding 較常被誤攔（09-26 查證，詳見產品節第 3 項） | 無時程 | 官方一手 |
 | 五角大廈供應鏈風險黑名單（08-28 一審裁定違法、即時解除；09-07 國防部維持立場；09-11 傳十月前遷出、09-26 官方證實約 90% 已遷出；09-25 D.C. 巡迴上訴法院推翻一審、維持認定；最後動態 10-07） | 進行中 | 不會：本案管的是聯邦機構採購與使用，不及於商用訂閱與 API | 2026-10（DOD 官方證實約 90% 已遷出，估十月底前完成，查證 2026-09-26；10-05～10-07 BBC／Homeland Security Today 稱已停用，僅標題可用，未見官方數字） | 法院文件＋跨 10+ 媒體＋DefenseScoop＋國防部官方聲明＋BBC／Homeland Security Today／Legis1（10-05～10-07，僅標題可用） |
+| 四州訴請法院叫停「高風險」AI 模型（12-16 Axios 稱多州提告；12-18 CBS、12-19 Forbes 稱 4 州，州名待查；最後動態 12-19） | 觀察 | 不會（目前）：只見起訴報導，未見法院裁定或禁令 | 無時程（未見開庭或聽證排程報導） | 媒體，皆僅標題（[Axios](https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5)／[CBS](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5)／[Forbes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5)） |
 | CFTC 繞過公開競標、單一來源採購 Claude for Government（12-10 SAM.gov 意向書；最後動態 12-10） | 提案 | 不會：採購對象是 CFTC 內部使用，不改變一般用戶可用的 Claude | 無時程（意向書未載契約簽署日或異議期限） | Hacker News／Fedscoop |
 | 眾議院兩黨議員提出 TRACE Act（H.R. 11301，12-09；平台須向下載、上傳「受管制模型」者收登記資料；最後動態 12-09） | 提案 | 不會（目前）：只是提案、未表決，管制對象是受關注外國實體開發的模型，不含 Claude；通過後一年內才訂門檻與生效 | 無時程（已交委員會，未排表決） | 眾議員新聞稿與法案文字（12-12 讀原文） |
 | 中國線（08-31 設條件；09-11～09-22 蒸餾／追蹤爭議；10-13 官方蒸餾防禦研究；11-13 稱收緊存取規則；最後動態 11-13） | 觀察 | 不會：改變的是 Anthropic 與中國的關係，不改變你的存取條件；香港見第 1 列 | 2026-10-04（Forbes 未具名公司複查日） | 混合（見表下，阿里巴巴蒸餾指控已於 09-20 查證確認官方數字並結案） |
-| 美國 FTC 對 Anthropic、OpenAI 等 AI 公司開啟產品風險調查（09-30 開啟；10-15 媒體稱已發出傳票進入取證程序；最後動態 10-15） | 觀察 | 不會（目前）：媒體稱傳票要求提交資料，尚未見具體產品限制或執法行動 | 無時程（尚未見後續程序排程報導） | 跨媒體（CBS News／The Hill，僅標題可用；09-30 開啟階段另見 Reuters／CNBC／New York Post） |
 
 **八條線只有一條寫得出具名的下一步**（五角大廈第二案），其餘七條官方與法院都沒有公開時程。這是查證後的結果，不是本表偷懶。
 
-**表目前滿載八條，「國會立法壓力」已於 09-30 讓位給新進的美國 FTC 產品風險調查線（同層級中最後動態最舊，09-11 vs 新線 09-30）；「英國測試機構模型存取受限」已於 10-10 讓位給新進的白宮通報義務線（同層級中最後動態最舊，09-25 vs 新線 10-10）。** 中國線 11-13 動態後最後動態更新至 11-13；「澳洲參議院AI調查聽證會」已於 12-10 讓位給新進的 CFTC 政府採購線（同層級中最後動態最舊，09-28 vs 新線 12-10）。「白宮通報義務」已於 12-12 讓位給新進的 TRACE Act 提案線（同層級中最後動態最舊，10-10 vs 新線 12-09）。下一位最先被頂替的是「美國 FTC 產品風險調查」（同層級中最後動態最舊，10-15）。
+**表目前滿載八條，「國會立法壓力」已於 09-30 讓位給新進的美國 FTC 產品風險調查線（同層級中最後動態最舊，09-11 vs 新線 09-30）；「英國測試機構模型存取受限」已於 10-10 讓位給新進的白宮通報義務線（同層級中最後動態最舊，09-25 vs 新線 10-10）。** 中國線 11-13 動態後最後動態更新至 11-13；「澳洲參議院AI調查聽證會」已於 12-10 讓位給新進的 CFTC 政府採購線（同層級中最後動態最舊，09-28 vs 新線 12-10）。「白宮通報義務」已於 12-12 讓位給新進的 TRACE Act 提案線（同層級中最後動態最舊，10-10 vs 新線 12-09）。「美國 FTC 產品風險調查」已於 12-20 讓位給新進的四州訴訟線（同層級中最後動態最舊，10-15 vs 新線 12-19）。下一位最先被頂替的是 TRACE Act 提案線（同層級中最後動態最舊，12-09）。
 
 **中國線的來源等級是混合**：Bloomberg 外交線報導（08-31）為跨媒體；中國官媒評論（TechRepublic 09-02）、阿里巴巴與 Moonshot 蒸餾指控為單一來源或僅標題。逐筆見下方「線的細節」。
 
@@ -703,7 +703,8 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 - **[🏢] Politico 獨家：Anthropic 悄悄向國會議員遊說自家提出的 AI 安全法案**：法案內容會限制政府封鎖「危險」AI 模型的權力；具名議員、法案文字與立法進度均未見報導，僅標題可用；Bloomberg、Law Commentary 同日跟進轉載，詳見「## 攻防紀錄」、「線的細節」
 
 #### 2026-10-15
-- **[🏛️] CBS News／The Hill：FTC 正式對 Anthropic、OpenAI 發出傳票，要求提交資料**：調查進入取證程序，較 09-30「調查開啟」更進一步；傳票範圍與回覆期限均未見報導，僅標題可用，詳見「## 攻防紀錄」、「## 現在有哪幾條線在動」第 8 列
+- **[🏛️] CBS News／The Hill：FTC 正式對 Anthropic、OpenAI 發出傳票，要求提交資料**：調查進入取證程序，較 09-30「調查開啟」更進一步；傳票範圍與回覆期限均未見報導，僅標題可用，詳見「## 攻防紀錄」
+  %% 未列入現況表：表滿載，2026-12-20（讓位給四州訴訟線） %%
 
 #### 2026-10-14
 - **[🏢] WIRED：OpenAI、Anthropic 向英國國會議員表態支持接受監管**：具體委員會、聽證內容與監管訴求細節均未見報導，僅標題可用，詳見「## 攻防紀錄」

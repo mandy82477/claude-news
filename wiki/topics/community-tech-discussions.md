@@ -11,9 +11,9 @@ parent: null
 children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 58
-attribution_count: 225
-attribution_last: "2026-12-19"
+inbound_links: 59
+attribution_count: 233
+attribution_last: "2026-12-20"
 top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0
@@ -38,7 +38,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-社群現在有兩場關於 Claude Code 的觀念爭論還在吵，六場僵住了，暫無已吵出共識的。最新一則證據是 11-10「一年 100% AI 強制令」貼文跨到 Hacker News（144 分），讓「AI 該寫多少程式碼」這場爭論多了第二個平台的討論；AI 輔助會不會讓人能力退化（最後一則證據 2026-10-06，2026-12-05 起逾 60 天）、Claude 有沒有意識（最後一則證據 2026-10-03，2026-12-02 起逾 60 天）、auto 模式與輸出浮水印三場距最後一則證據已逾 60 天，和 CLAUDE.md 該寫多少那場一樣改標僵住；HTML 還是 Markdown 那場僵住逾 180 天，2026-11-21 已移出上表。本頁只記「該怎麼想這件事」的碰撞：什麼哲學正在成形、什麼假設被挑戰、誰拿得出證據。
+社群現在有三場關於 Claude Code 的觀念爭論還在吵，六場僵住了，暫無已吵出共識的。最新一則證據是 12-19 Anthropic 限制用 Claude 做 AI 研究引發的反彈（HN 推文 2,408 分），上表因此新增「該不該限制用 Claude 做 AI／生物研究」一場；AI 輔助會不會讓人能力退化（最後一則證據 2026-10-06，2026-12-05 起逾 60 天）、Claude 有沒有意識（最後一則證據 2026-10-03，2026-12-02 起逾 60 天）、auto 模式與輸出浮水印三場距最後一則證據已逾 60 天，和 CLAUDE.md 該寫多少那場一樣改標僵住；HTML 還是 Markdown 那場僵住逾 180 天，2026-11-21 已移出上表。本頁只記「該怎麼想這件事」的碰撞：什麼哲學正在成形、什麼假設被挑戰、誰拿得出證據。
 
 做法怎麼做、哪些做法已經站住腳，見 [[topics/community-tech-patterns]]；社群做法收斂成哪幾個方向、各自怎麼走到今天，見 [[topics/community-pattern-trends]]；工具該裝哪個見 [[topics/community-tech-tools]]。
 
@@ -50,8 +50,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 爭論 | 現在狀態 | 最後一則證據 | 證據硬度 | 官方怎麼說 |
 |---|---|---|---|---|
+| **該不該限制用 Claude 做 AI／生物研究** | 還在吵 | 2026-12-19「Anthropic 全面禁止」（[[topics/community-tech-discussions#2026-12]]）反方 [推文](https://twitter.com/mark_k/status/2134189805395120497) 2,408、[拒答生物碼](https://news.ycombinator.com/item?id=50968353) 1,454、[dumpclaude](https://dumpclaude.com/) 259 分 | 官方一手 ＋ 跨媒體與社群多來源 | 官方 12-18 [公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)擴大 AI 研究防護；規則細節見 [[topics/claude-research-use-restrictions]] |
+| **換到開源模型的代價是不是接近零** | 還在吵 | 2026-12-19 PCWorld「A $3,200 RTX Spark」反方，僅標題（[[topics/community-cost#把雜活派給便宜／本地模型]]） | 跨媒體與社群多來源 ＋ 單次高互動討論 | 無官方回應；商業面事實見 [[topics/anthropic-business]] |
 | **AI 該寫多少程式碼、該不該把工作改寫成 loop** | 還在吵 | 2026-11-10「一年 100% AI 強制令」（[[topics/community-tech-discussions#2026-11]]） | 具名表態，社群兩極化 ＋ 具名個案回報（Reddit 週熱門＋HN 144 分） | 無公司層說法；創始人本人言論軌跡見 [[entities/boris-cherny]] |
-| **換到開源模型的代價是不是接近零** | 還在吵 | 2026-11-02「r/LocalLLaMA 週熱門：Anthropic 再限縮」（[[topics/community-tech-discussions#2026-11]]） | 跨媒體與社群多來源 ＋ 單次高互動討論 | 無官方回應；商業面事實見 [[topics/anthropic-business]] |
 | **AI 輔助會不會讓人能力退化**（Skill Atrophy） | 僵住 | 2026-10-06「按 Enter 的人該負多少」（[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]） | 官方一手研究 ＋ 八則獨立貼文自述，2026-10 首見跨平台佐證（Reddit＋Blog 轉引同一推文） | Anthropic 2026-01 對照實驗：用 AI 的一組在剛學過的概念測驗低 17%，且「怎麼用」決定退化多少 |
 | **Claude 可能有意識嗎、該不該當它有感受** | 僵住 | 2026-10-03「Vox 延續同題：Anthropic 與教宗之爭」（[[topics/community-tech-discussions#最近在討論什麼]]） | 具名表態 ＋ 跨媒體 | 官方憲章（2026-01）：不確定 Claude 是否有某種意識或道德地位 |
 | **auto 模式算不算一道安全邊界** | 僵住 | 2026-09-02「Show HN: Aura——SRE」（[[topics/community-tech-discussions#2026-09]]） | 官方文件 ＋ 社群單則實作經驗 | 官方：由第二個分類器模型逐一審動作，但對話裡設的邊界可能因壓縮而遺失，要硬保證得改用 deny 規則 |
@@ -133,6 +134,7 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 多起彼此獨立、證據力不一的事件，共同指向同一條軸線：「使用者難以核實 Anthropic 的溝通內容與實際行為是否一致」。本區塊為**彙整索引而非合併結論**——各事件仍應獨立看待，詳情見各自原條目：
 
+- **2026-04 `/buddy` 隨 v2.1.97 移除，changelog 未提**：請願 [#45596](https://github.com/anthropics/claude-code/issues/45596) 留言 267、👍 2136，本系列互動最高；官方 12 月限時恢復到 2027-01-03，僅 Pro／Max／Ultra（[官方公告](https://claude.com/changelog/buddy-is-now-available-in-claude-code)），見 [[entities/claude-code-known-issues]]
 - **2026-06-23 帳號封禁無申訴管道**（HN score 55）：VPN／信用卡連帶封禁、客服無實質回應，帳號政策不透明（見熱門討論表格）
 - **2026-06-30 中國代理偵測 spyware 指控**：被指在 /proc 寫入偵測資料識別中國 IP，社群兩極化（合規 vs 侵犯隱私）（見技術彙整 2026-06）
 - **2026-07-01 同形字符隱寫元資料**（HN score 2263）：binary 以 homoglyph 將時區等系統元資料隱寫進模型輸出，本系列熱度最高、技術上可複現的事件（見技術彙整 2026-07）
@@ -141,9 +143,8 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 - **2026-07-06 好感度流失論**（HN score 97）：API 穩定性 + 訂閱鎖定的商業設計批評（見技術彙整 2026-07）
 - **2026-07-13 Zed 創作者具名批評**（HN score 557）：公開指 Anthropic 對外宣稱與實際作為存在落差，本系列首個高分具名意見領袖指控（見技術彙整 2026-07）
 - **2026-07-13 Reddit 溝通策略抱怨**：使用者不滿 Fable 存取權與用量資訊（含 50% 增量）的官方溝通方式（[原帖](https://www.reddit.com/r/ClaudeCode/comments/1uvec4f/anthropic_needs_to_work_on_their_communication/)，單一貼文）
-- **2026-08-11 `/buddy` skill 無預警消失，官方未說明**：GitHub Issue「Bring Back Buddy」請願，留言 267、👍 持續增長至 2136，本系列互動最高（原列已退出「最近在討論什麼」，以本條為準）；官方 12-15 限時恢復到 2027-01-03，見 [[entities/claude-code-known-issues]]
 - **2026-09-02 付費帳號無預警遭停權，後已恢復**（HN score 39）：使用者記述帳號因「suspicious signals」無預警遭停權，過程缺乏清楚申訴管道，事後已恢復；與 2026-06-23 帳號封禁無申訴管道屬同類事件（原列已退出「最近在討論什麼」，以本條為準）
-- **2026-11-13 Claude Code 功能無預警被拿掉，留言稱業界已成常態**（HN score 26，2 個來源）：開發者在既有功能上建的自動化流程被無預警拿掉；與 2026-08-11 `/buddy` skill 事件同屬一類（見技術彙整 2026-11）
+- **2026-11-13 Claude Code 功能無預警被拿掉，留言稱業界已成常態**（HN score 26，2 個來源）：開發者在既有功能上建的自動化流程被無預警拿掉；與 2026-04 `/buddy` 移除事件同屬一類（見技術彙整 2026-11）
 - **2026-12-04 開發者稱因打造 Qwen 4 推理引擎遭封號**（HN score 10）：單一帳號說法，細節未載，尚無其他來源佐證；與既有帳號執法透明度事件同屬一類（見技術彙整 2026-12）
 
 （推論）各事件證據力落差極大（可複現的技術發現 vs 單一未驗證貼文），目前無證據顯示彼此有共同成因；但 07-13 起「社群端溝通抱怨 + 具名意見領袖公開批評」首次同時出現，若後續再有同軸事件，此線索可能收斂為獨立議題。
@@ -363,7 +364,7 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 - **來源：** 「Anthropic carelessly killed a Claude Code feature users built on, no warning」（Hacker News，26 分，2 個來源）；[GitHub Issue #109446](https://github.com/anthropics/claude-code/issues/109446)
 - **核心論點：** 開發者在既有功能上建立自動化流程後，該功能被無預警拿掉；HN 留言稱這類不事先告知的變更在 Claude Code 與 Kiro 已經變得常見，對此表示可惜。
-- **收斂結論：**（無）單一 issue 討論串、尚無官方回應；與本頁「Anthropic 透明度與信任赤字」議題中 2026-08-11 `/buddy` 無預警消失同類；本頁僅記錄社群對此類變更規範的觀感，功能為 `subagentStatusLine`，見 [[entities/claude-code-known-issues]]。
+- **收斂結論：**（無）單一 issue 討論串、尚無官方回應；與本頁「Anthropic 透明度與信任赤字」議題中 2026-04 `/buddy` 隨 v2.1.97 移除同類；本頁僅記錄社群對此類變更規範的觀感，功能為 `subagentStatusLine`，見 [[entities/claude-code-known-issues]]。
 
 #### Show HN：STE80 Humanizer 以簡化技術英文去 AI 腔，留言串談到各 Claude 模型對 STE 指示的遵守度（2026-11-10）
 

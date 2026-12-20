@@ -12,8 +12,8 @@ children: "['topics/community-creative-tools']"
 page_role: "hub+child"
 days_since_news_subtree: 0
 inbound_links: 2
-attribution_count: 46
-attribution_last: "2026-12-19"
+attribution_count: 47
+attribution_last: "2026-12-20"
 top_source: "github"
 pending_count: 1
 pending_overdue: 0

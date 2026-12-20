@@ -4,17 +4,17 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "active"
-days_since_news: 7
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 7
-inbound_links: 10
-attribution_count: 8
-attribution_last: "2026-12-12"
+days_since_news_subtree: 0
+inbound_links: 13
+attribution_count: 9
+attribution_last: "2026-12-20"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0

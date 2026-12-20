@@ -3,14 +3,14 @@ page: "topics/model-comparison"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-12"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-08"
 status_main: "ongoing"
-days_since_news: 11
+days_since_news: 12
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 11
+days_since_news_subtree: 12
 inbound_links: 55
 attribution_count: 29
 attribution_last: "2026-12-08"
@@ -28,8 +28,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-08
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
 > **Sonnet 4.6 已於 2026-12-08 移出聊天與 Cowork 的模型選單**（2026-12-12 查證）
 > 官方 changelog 2026-11-24 預告：12-08 起 Free／Pro／Max／Ultra 方案的 chat 與 Claude Cowork 選單不再列 Sonnet 4.6，「Nothing is deleted」；部分既有對話、任務、排程任務不會自動切換，需自行改選 Sonnet 5.5。Claude Code、Team／Enterprise、API 不受影響；API 仍為 Active，最早 2027-02-17 才退役（[changelog](https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector)、[模型棄用頁](https://platform.claude.com/docs/en/about-claude/model-deprecations.md)）。
@@ -90,6 +90,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **資安審查 / 漏洞分析**：Fable 能力最強，但 5.0 世代 07-02 起有 Defense in Depth 分類器誤判實測（5.1／5.2 是否延續未經查證）；Opus 5.5 隨附資安防護機制強化（The Verge，2026-09-23），惟 Mythos 5.2 非公開選項，不構成 Fable 5.2 首選的淘汰理由。
 - **需要壓成本的批量任務**：Haiku 5.5（取代 Haiku 4.5）官方定位同為 cost-sensitive／sub-agent tasks，搭配 Sonnet 5.5 協調尚無新代組合的社群實測。Fable 5 調度 46% 成本達 96% 效能為社群整理轉載（Reddit，週熱門，2026-07-08），未見官方連結。
 - **生產環境求穩**：Opus 5 上線首週有 5 起模型錯誤率事件（Anthropic Status，07-26／07-28），皆數十分鐘至 1 小時內排除；社群自 07-29 起累積「過度自信」「不如跑分預期」「令人挫折」等分歧回饋，皆無量化數字，弱訊號。Sonnet 4.6 已累積較長驗證週期；Opus 5.5、Sonnet 5.5（皆 2026-09 發布）尚無同類驗證期資料。
+- **不想手動選模型（Enterprise）**：符合資格的 Claude Enterprise 組織管理員可在 Organization settings > Models 開啟 Auto 模型路由（beta），依每個新對話的首則訊息在 Haiku 5.5／Sonnet 5.5／Opus 5.5 間挑模型與 effort，成員仍可隨時改選（[changelog](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
+- **Auto 路由的適用範圍**：只作用於整合後的 Claude 體驗（unified Claude experience），原文未提 Claude Code；可設為全組織或指定自訂角色的預設，按所選模型的標準價計費，並非所有組織都符合資格。分層路由見 [[topics/enterprise-cost-management]]，Cowork 端見 [[entities/cowork]]。
 
 > **換模型不是唯一旋鈕。** 官方明載「調 effort 通常比換模型更有效」（[choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)）：Opus 5 起手用預設 `effort: high`，只有最吃重的編碼／agentic 任務才上探 `xhigh`。`max` 並非越高越好（官方稱報酬遞減、簡單任務易 overthinking），換模型前先針對自己的 evals 跑一次 effort sweep——官方原文與社群措辭的落差見下方「Effort dial 細節」。
 

@@ -2,11 +2,11 @@
 page: "entities/claude-workspace-suite"
 kind: "entity"
 type: "feature"
-status: "正式發布（Whiteboards 2026-12-17、Sheets 2026-12-17 起轉正式版並開放 Free 方案；Claude Data 全功能含認證查詢與即時分享皆已正式發布）"
+status: "正式發布（Whiteboards、Sheets 2026-12-17 起轉正式版；Sheets 含 Free 方案；Claude Data 全功能含認證查詢與即時分享皆已正式發布）"
 domain: "🛠️ 工具/功能"
 last_updated: "2026-12-20"
 last_news_update: "2026-12-20"
-status_main: "active"
+status_main: "正式發布"
 matrix_role: "功能"
 days_since_news: 0
 parent: null
@@ -14,8 +14,8 @@ children: "[]"
 page_role: "root"
 days_since_news_subtree: 0
 inbound_links: 14
-attribution_count: 3
-attribution_last: "2026-12-18"
+attribution_count: 4
+attribution_last: "2026-12-20"
 top_source: "anthropic-official"
 pending_count: 0
 pending_overdue: 0

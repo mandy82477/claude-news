@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
 last_updated: "2026-12-20"
-last_news_update: "2026-12-17"
+last_news_update: "2026-12-20"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: null
 children: "['topics/community-cost', 'topics/community-guardrails', 'topics/community-integrations', 'topics/community-interfaces', 'topics/community-memory', 'topics/community-multi-agent', 'topics/community-skills', 'topics/community-tech-patterns-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 52
-attribution_count: 281
-attribution_last: "2026-12-17"
+attribution_count: 282
+attribution_last: "2026-12-20"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -149,68 +149,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 未歸類
 
-#### Simon Willison：datasette.io 與 Advent Calendar 怎麼建在 Datasette 之上，影片逐字稿頁面靠 MacWhisper＋Claude Code 組版（2026-12-19）
-
-- **主線：** —
-- **核心模式：** Simon Willison 部落格 Advent Day 19 文章說明 datasette.io 網站本身與新推出的 Datasette Advent Calendar 都是架在 Datasette 之上；影片逐字稿頁面做法為先用 MacWhisper 轉錄音檔，再交給 Claude Code 組版產出。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是作者說明自己既有專案（datasette.io）架構與內容產製流程的具體案例，不是新的 agent 協作或工具整合技巧，先放未歸類，週更時再判；單次個人專案維護紀錄，非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 具名開發者原文（Simon Willison，本站另有 [[entities/simon-willison]]），來自 Blogroll 策展名單；MacWhisper 轉錄的具體流程與 Claude Code 組版的程式碼細節未見完整報導（細節未載）。
-- **來源：** Blog／Simon Willison；[原文](https://simonwillison.net/2026/Dec/19/datasette-io/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單次個人專案維護記錄，僅作者自述可用，無第三方複現數據）
-
-#### Earshot：第三方開發者用 Opus 5.5 將語音轉文字模型移植至 ONNX 並量化，做出瀏覽器端 WebAssembly 即時轉錄工具（2026-12-08）
-
-- **主線：** —
-- **核心模式：** Simon Willison 前一日撰文介紹 Cohere Transcript 2 Nano（933MB，體積過大難以在瀏覽器 WebAssembly 中即時轉錄）；開發者 Robert Wittams 隨後用 Opus 5.5 協助將該模型移植至 ONNX 格式並量化，做出 Earshot——語音轉文字始終留在裝置端（瀏覽器）執行、不上傳音檔。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是用 Claude 輔助既有 ML 模型做 ONNX 移植與量化、以縮小體積塞進瀏覽器 WebAssembly 的具體技術案例，不是既有 agent 協作或工具整合技巧，先放未歸類，週更時再判是否併入既有頁或另開類別；單次個人技術案例，非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 來源為 Blogroll 策展名單（Simon Willison 本人部落格，「via」轉引 Robert Wittams 的實作），非星數／留言數可比對；量化後實際模型體積、轉錄準確度與瀏覽器效能實測數字未見完整報導（細節未載）。
-- **來源：** Blog／Simon Willison；[原文](https://simonwillison.net/2026/Dec/8/earshot/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單次個人技術案例，僅作者轉引可用，無第三方複現數據）
-
-#### Show HN: GitVolt 2.0——幾乎全程用 Opus 5.5 重寫的 GitKraken 替代品，架構由 Tauri+CEF 換成 GPUI（2026-12-05）
-
-- **主線：** —
-- **核心模式：** 開發者把自製 Git GUI 工具 GitVolt 2.0 幾乎全程交給 Opus 5.5 重寫，架構從 Tauri+CEF 換成 GPUI 以換取效能；release notes 附具體效能數字。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是單人用 Claude（Opus 5.5）大規模重寫既有專案架構的具體案例，不是既有 agent 協作或工具整合技巧，先放未歸類，週更時再判；單次個人專案重寫，非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** Hacker News 17 分，具名開發者自述；release notes 附效能數字可查，但「幾乎全程」的實際人工介入比例未見量化（細節未載）。
-- **來源：** Hacker News；[原文](https://gitvolt.com/)、[release notes](https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單次個人專案重寫，僅作者自述可用，無第三方複現）
-
-#### Andrej Karpathy 用 Claude Code 跑 31 份美國聯邦資料集，拼出「文明尺度」美國地圖（2026-11-29）
-
-- **主線：** —
-- **核心模式：** [[entities/andrej-karpathy]] 用 Claude Code 處理 31 份美國聯邦政府資料集，整合成一份「文明尺度」（civilization-style）的美國地圖；今日至少 2 家媒體同日報導。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是單人用 Claude Code 做大規模公開資料整合的具體操作案例，不是既有 agent 協作／整合技巧，先放未歸類，週更時再判；資料集數量雖多但屬單一 agent 單次任務，非多 agent 並行或跨 session 記憶的大型 codebase 痛點，主線填 —。
-- **可信度註記：** Google News／BigGo Finance 轉引，至少 2 個來源同日報導；具體使用了哪些 Claude Code 功能（單一 session 或多次呼叫）、31 份資料集清單與地圖呈現方式均未見完整報導（細節未載）。
-- **來源：** Google News / BigGo Finance（2 個來源）；[原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE50RWFsMXpGWk5QTmNscmp5VnpLNEVnTFB1MFl6eFkycGZmTmdMYTJJVG9janlWTHVTcnZrR2dCMVJwMG5icEVYZkdMd2lvRXp0aWxHamZ0LWhWelZFQjVEUDZYai1XSFhkVmJ0cVZZS2lFM1dRVHc?oc=5)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一人物案例，尚無技術細節可複現）
-
-#### Simon Willison：用 Claude Fable 5.2 單一提示參考兩個既有外掛組合出新 Datasette 外掛；同日續推進 Datasette 1.0 里程碑（2026-11-15）
-
-- **主線：** —
-- **核心模式：** Simon Willison 用單一提示請 Claude Fable 5.2 參考兩個既有 Datasette 外掛、自由組合出新外掛 datasette-maplibre（整合 MapLibre GL 與 OpenFreeMap），提示中「發揮創意、跳出框架想」帶出了他沒預期到的功能。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是單人以 Claude Fable 5.2 對話協助撰寫既有專案外掛的具體案例，提示技巧（給創意自由＋指定兩個參考實作）值得留意但不是既有 agent 使用模式或工具整合技巧，先放未歸類，週更時再判；主線填 —。
-- **可信度註記：** 具名開發者原文（Simon Willison，本站另有 [[entities/simon-willison]]），非匿名轉述或行銷稿；同日另發 datasette 1.0a43，同樣靠 Claude Fable 5.2 推進 1.0 里程碑（53% 完成），具體 prompt 全文未見完整報導（細節未載）。
-- **來源：** Blog／Simon Willison；[datasette-maplibre](https://simonwillison.net/2026/Nov/15/datasette-maplibre/)、[datasette 1.0a43](https://simonwillison.net/2026/Nov/15/datasette/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單次個人實驗與持續性版本推進，僅作者自述可用，無第三方採用或複現數據）
-
-#### Simon Willison：用 Claude（Opus 5.5）寫 SQLite parse_number() 擴充，比較 C 與 Rust 實作（2026-11-08）
-
-- **主線：** —
-- **核心模式：** Simon Willison 散步時起意，用 Claude Chat（Opus 5.5）協助撰寫 SQLite 自訂函式 `parse_number(value)`，把「-$1,234.56」「12.5%」這類字串轉成可排序、加總的數值；另寫一版 Rust 實作，比較兩種語言寫 SQLite 擴充的差異（原文截斷，具體比較結論未見報導）。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是單人以 Claude 對話協助撰寫原生語言 SQLite 擴充、並比較語言選擇的具體案例，不是既有 agent 使用模式或工具整合技巧，先放未歸類，週更時再判是否併入既有頁或另開類別；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 具名開發者原文（Simon Willison，本站另有 [[entities/simon-willison]]），非匿名轉述或行銷稿；原文截斷，具體 prompt 全文、Rust 版實作細節與兩種語言的比較結論均未見報導（細節未載）。
-- **來源：** Blog／Simon Willison；[simonwillison.net](https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單次個人實驗，僅標題與開頭摘要可用，無第三方採用或複現數據）
-
-#### Ansub/tv-detox：用 Claude Code／Codex 生成清理指令讓老舊 Android TV 恢復流暢，搭配無廣告簡化主畫面（2026-10-30）
-
-- **主線：** —
-- **核心模式：** Android TV 專用的無廣告簡化主畫面 app，搭配一份餵給 Claude Code 或 Codex 的提示詞，由 agent 針對裝置現況生成清理指令、移除預裝臃腫軟體，讓老舊 Android TV 盒子恢復流暢；GitHub Search 1,858 星。
-- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——它是 Claude Code／Codex 產出的終端消費應用（老舊硬體再利用），不是既有 agent 使用模式或工具整合技巧，先放未歸類，週更時再判是否併入既有頁或另開類別；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 1,858★，遠高於星數「高」門檻（≥1,000★）；查核近 30 天 commit 記錄（git clone），自 10-20 起幾乎每日有合併 PR、貢獻者時區分散，非單一帳號灌水；forks／issues 本次無 API 權限，未查。
-- **來源：** GitHub Search；[GitHub](https://github.com/Ansub/tv-detox)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案起步，已有多名外部貢獻者送 PR，尚無第三方量化採用數據）
+目前沒有分不出類的做法。
 
 ### 2026-07
 

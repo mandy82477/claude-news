@@ -12,8 +12,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 21
-attribution_count: 49
-attribution_last: "2026-12-19"
+attribution_count: 51
+attribution_last: "2026-12-20"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0

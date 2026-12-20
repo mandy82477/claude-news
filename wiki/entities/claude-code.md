@@ -13,7 +13,7 @@ parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 131
+inbound_links: 132
 attribution_count: 881
 attribution_last: "2026-12-18"
 top_source: "github-issues"

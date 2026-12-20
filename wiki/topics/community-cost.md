@@ -3,15 +3,15 @@ page: "topics/community-cost"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-15"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-15"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 5
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 4
-inbound_links: 10
+days_since_news_subtree: 5
+inbound_links: 11
 attribution_count: 27
 attribution_last: "2026-12-15"
 top_source: "github"
@@ -31,8 +31,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-15
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
 > **no-agent-summary.js 後續：Flamerix 量到狀態列重傳吃掉 16.4% 花費**（2026-12-15）
 > 同一作者以「Flamerix」為名在 dev.to 發表完整版，量到自己 session 裡該計時器佔 16.4% 花費、19.7% API 請求（96% 落在 Opus），其他人測出約 8–26%。
@@ -55,6 +55,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **省 token 的工具開始合體**：2026-11-12 Downshift 把指令輸出壓縮與 subagent 模型路由放進同一個工具（beta、單一作者，尚無量化節省）；11-02 的 Reddit「20 招」清單把零散做法收成對照表，11-04 一則公開帳單稱 17 個 bot 一個月只用一個 100 美元 Max 方案（單一案例、非第三方審計）。
   - 11-27 ghostmode 開源重現官方 Code Mode，自家 Rust agent 實測約省 60%，低於官方部分工作負載宣稱的 95%（作者自測）。
 - **你的選項：** 先量再省——用額度監控工具看清楚是哪一類工作在燒；再挑上面三路之一，路由給便宜模型的降幅目前最高，但只有單一團隊的數字。合體工具等有人量出省多少再裝。
+
+### 把雜活派給便宜／本地模型
+
+強模型留給難題、例行工作交給便宜或本機模型，是目前降幅數字最高的一路。星數為各自快照日的 GitHub Search 數字。
+
+| 做法 | 怎麼分工 | 採用訊號（快照日） | 出處 |
+|---|---|---|---|
+| cheap-ag | MCP server：便宜模型寫每一行，測試結果決定能否送出；作者宣稱用量延長 50 倍，未經驗證 | 351 星（2026-12-17） | [GitHub](https://github.com/muaaz9329/cheap-ag)；[[topics/community-cost#2026-11]] |
+| dsh-baton | MCP server：Claude Code、Codex 或 Antigravity 把任務交棒給本機 DeepSeek harness，再帶回結果 | 307 星（2026-12-17） | [GitHub](https://github.com/JialaoLiu/dsh-baton) |
+| HiRoute | 本機路由器依難度把常規 agent 工作導向便宜模型，強模型留給難題 | 506 星（2026-12-02） | [GitHub](https://github.com/higress-group/HiRoute)；[[topics/community-cost#2026-12]] |
+| Ollama 指向本機模型 | Ollama v0.14 起相容 Messages API，Claude Code 整台改跑本機模型，零 API 費用 | dev.to 教學 4 讚（2026-11-28） | [dev.to](https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0)；[[topics/community-cost#2026-11]] |
+| Spotify Portal | 判定為純 I/O 的工作路由給便宜模型，Claude Code token 用量降 90% | 官方工程部落格（2026-09-04） | [Spotify Engineering](https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90)；[[topics/community-cost#2026-09]] |
+| XDA 作者分享 | 標題稱撞到 Claude Code 額度後，把「無聊的那一半」交給本機模型（僅標題） | 媒體報導（2026-12-15） | [XDA](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTVoSHNoRWQ2VGpBcjJIRmlSVWZ6ellaMEIxNTFPbXQzZC1ZZmZINEZBd1JCTnotVHZndVlWdnNmNHNJY0hUNVBlNUVkV3RvNFZ1SXZMS0h1QmRiTjFoc3pJSHBodG55QjM3TlNJZkc1ZUVEeGhpbjZQTXR6dkh0ZXpzSjF0U2JSSlp0RjAyV2wwZFJJT05ySnN4dURqZWFueFFkVDgwT3FYOVp2TDBpWU5kSVdRbXN3YkE?oc=5) |
+| MakeUseOf 作者分享 | 標題稱給 Claude Code 三個模型，讓 Opus 不必做雜活（僅標題） | 媒體報導（2026-12-16） | [MakeUseOf](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMnBzN3ZIMFpXdmNGV2NuX1NKY3M5dUM3VjBBcG1OTy15dWhIZE1SUFRrc2FvTDE3THVaa3lLeHkxMi0yM3RERWU0endKWDFLYUJmZDBMbkhFVEd1SVpaWnY1eW1XMHRIa0w0LUNGNzR4V0FSdThvTTl2cVdUSGJzZGFZRQ?oc=5) |
+
+- **反方：** PCWorld 12-19〈A $3,200 RTX Spark laptop can't replace my Claude Code subscription〉，標題稱 3,200 美元的本機筆電取代不了 Claude Code 訂閱（僅標題；[PCWorld](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG84c0hRcG10QU52ODVtekRRYnRfdmhJNmZTUUg3MmxJZmtwaG8tOUdfY2d4N0JsY1RjUDhJYWNTWm5YV21VWGU1dlgweGxSb01QRWRiTVNJM3Ata2hxanlEUXVDUENIc3kyWTJPMHhwbjlDQ0FSYXlncUtYNHBua3hSWWVwRVNrMzlvUFhCQl90a0V4SzFjOGJyV1Q2Q0FpX3JFZG1ZVFdYcmZ4YUE?oc=5)）。這場爭論見 [[topics/community-tech-discussions#現在吵到哪]]。
+- **證據強度：** 只有 Spotify Portal 有具名企業的量化數字；其餘是單一作者工具或僅標題報導，沒有第二方重現。
 
 ### 用量去向歸因
 
