@@ -37,7 +37,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
 > **最新計費政策異動**（2026-12-20）
-> - **《How do usage and length limits work?》新增「What is the Ultra plan?」專節**：查證後確認該節僅連結既有 Ultra 方案說明頁，未內嵌新規則文字；頁面本身仍重申「驗證 Ultra 帳號無 5 小時上限」，與下方方案表既有記載一致，非新增規則。同日移除舊版 Fable 5.2 上市優惠段落。詳見 [[entities/pricing#當前生效的計費規則]]
+> - **《How do usage and length limits work?》新增「What is the Ultra plan?」專節**：查證後確認該節僅連結既有 Ultra 方案說明頁，未內嵌新規則文字；頁面本身仍重申「驗證 Ultra 帳號無 5 小時上限」，與 [[entities/pricing#方案細節]] 既有記載一致，非新增規則。同日移除舊版 Fable 5.2 上市優惠段落。詳見 [[entities/pricing#當前生效的計費規則]]
 
 ## 現況
 
