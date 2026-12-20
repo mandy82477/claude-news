@@ -534,11 +534,6 @@
       "pageType": "entity"
     },
     {
-      "id": "claude-personal-finance",
-      "name": "Claude Personal Finance",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-science",
       "name": "Claude Science",
       "pageType": "entity"

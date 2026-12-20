@@ -427,11 +427,6 @@
       "pageType": "entity"
     },
     {
-      "id": "levent-alpoge",
-      "name": "Levent Alpöge",
-      "pageType": "entity"
-    },
-    {
       "id": "pricing-incidents",
       "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
       "pageType": "entity"
@@ -444,16 +439,6 @@
     {
       "id": "community-guardrails",
       "name": "社群做法：規則強制、審查與安全",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-memory",
-      "name": "社群做法：記憶、CLAUDE.md 與 context",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-patterns",
-      "name": "Claude Code 社群工作流模式",
       "pageType": "topic"
     }
   ],

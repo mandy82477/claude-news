@@ -609,23 +609,8 @@
   "preview": "Claude Code 實驗功能追蹤：2.1.353 旗標清單連續第七版異常：9 候選中僅 CLAUDE_CODE_AGENT_VIEW_RELAUNCH、CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR 兩名清晰可辨入表，其餘黏連混入既有環境變數名與旗標片段。",
   "sedimentedToday": [
     {
-      "id": "claude-code-features",
-      "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-code-releases",
       "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
       "pageType": "entity"
     },
     {
@@ -644,11 +629,6 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
-      "pageType": "entity"
-    },
-    {
       "id": "ai-agent-safety-injection-defense",
       "name": "別家 agent 怎麼中招、提示注入怎麼防",
       "pageType": "topic"
@@ -661,16 +641,6 @@
     {
       "id": "ai-talent-flow",
       "name": "AI 實驗室人才流動",
-      "pageType": "topic"
-    },
-    {
-      "id": "anthropic-business-risks",
-      "name": "Anthropic 風險與商業模式：哪裡會出事、怎麼賺錢",
-      "pageType": "topic"
-    },
-    {
-      "id": "anthropic-business",
-      "name": "Anthropic 商業健康度",
       "pageType": "topic"
     },
     {
@@ -694,53 +664,13 @@
       "pageType": "topic"
     },
     {
-      "id": "community-integrations",
-      "name": "社群做法：MCP、plugin 與外部工具整合",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-multi-agent",
-      "name": "社群做法：多 agent 怎麼分工與協調",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-skills",
-      "name": "社群做法：Skills 怎麼寫",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
-      "pageType": "topic"
-    },
-    {
-      "id": "competitor-landscape",
-      "name": "AI 編碼工具競品動態",
-      "pageType": "topic"
-    },
-    {
       "id": "market-lessons",
       "name": "投資判讀教材（週更）",
       "pageType": "topic"
     },
     {
-      "id": "recursive-self-improvement",
-      "name": "AI 遞歸自我改進與全球暫停呼籲",
-      "pageType": "topic"
-    },
-    {
       "id": "rsi-company-disclosures",
       "name": "Anthropic 的遞歸自我改進自我揭露與量測",
-      "pageType": "topic"
-    },
-    {
-      "id": "rsi-warnings-reactions",
-      "name": "AI 自我改進的示警與各方反應",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

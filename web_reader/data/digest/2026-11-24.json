@@ -431,11 +431,6 @@
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新回報：CLAUDE.md 700 行規則契約在 4.5 小時 session 內被整套忽視、含 9 個捏造理由（#90542），VS Code／Cursor 外掛留下鎖定分頁群組（#20324），resume session 只能在當初啟動的目錄下進行（#57",
   "sedimentedToday": [
     {
-      "id": "max-tegmark",
-      "name": "Max Tegmark",
-      "pageType": "entity"
-    },
-    {
       "id": "satya-nadella",
       "name": "Satya Nadella",
       "pageType": "entity"

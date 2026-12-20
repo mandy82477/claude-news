@@ -516,11 +516,6 @@
   "preview": "官方功能 vs 社群痛點缺口分析：它說做完了，但品質夠不夠：v2.1.347 新增 /eval-builder（beta），可測試 REVIEW.md 調整後 /code-review 準確度；仍是自評，非多模型對抗審查的公開對照數據。",
   "sedimentedToday": [
     {
-      "id": "ai-agent-safety-product-vulns",
-      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
-      "pageType": "topic"
-    },
-    {
       "id": "community-cost",
       "name": "社群做法：token、成本與模型路由",
       "pageType": "topic"

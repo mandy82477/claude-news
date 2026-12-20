@@ -429,19 +429,9 @@
       "pageType": "entity"
     },
     {
-      "id": "jensen-huang",
-      "name": "Jensen Huang",
-      "pageType": "entity"
-    },
-    {
       "id": "opus-5",
       "name": "Claude Opus 5",
       "pageType": "entity"
-    },
-    {
-      "id": "market-signals-customers",
-      "name": "定價、通路與客戶這則怎麼判",
-      "pageType": "topic"
     }
   ],
   "reader": {
