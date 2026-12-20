@@ -679,6 +679,16 @@
       "pageType": "topic"
     },
     {
+      "id": "market-signals-ipo",
+      "name": "IPO 與財務揭露這則怎麼判",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals-legal",
+      "name": "官司、監管與政府這則怎麼判",
+      "pageType": "topic"
+    },
+    {
       "id": "model-comparison",
       "name": "Claude 模型選型對照",
       "pageType": "topic"

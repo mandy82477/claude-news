@@ -1927,7 +1927,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "2026-04-25",
       "startDate": "",
-      "lastUpdated": "2026-12-19",
+      "lastUpdated": "2026-12-20",
       "lastNewsUpdate": "2026-12-17",
       "updateFreq": "",
       "parent": "entities/pricing",
@@ -2367,7 +2367,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-08-04",
-      "lastUpdated": "2026-12-19",
+      "lastUpdated": "2026-12-20",
       "lastNewsUpdate": "2026-12-18",
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
@@ -2388,7 +2388,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-08-13",
-      "lastUpdated": "2026-12-19",
+      "lastUpdated": "2026-12-20",
       "lastNewsUpdate": "2026-12-19",
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
@@ -2430,7 +2430,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-08-07",
-      "lastUpdated": "2026-12-19",
+      "lastUpdated": "2026-12-20",
       "lastNewsUpdate": "2026-12-18",
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
@@ -2472,7 +2472,7 @@ window.WIKI_DATA = {
       "pill": "warn",
       "firstSeen": "",
       "startDate": "2026-07-28",
-      "lastUpdated": "2026-12-19",
+      "lastUpdated": "2026-12-20",
       "lastNewsUpdate": "2026-11-22",
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
@@ -2684,7 +2684,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-05-28",
-      "lastUpdated": "2026-12-19",
+      "lastUpdated": "2026-12-20",
       "lastNewsUpdate": "2026-12-18",
       "updateFreq": "",
       "parent": "topics/anthropic-business",
@@ -3317,7 +3317,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-05-26",
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-20",
       "lastNewsUpdate": "2026-12-18",
       "updateFreq": "",
       "parent": "",
@@ -3605,7 +3605,7 @@ window.WIKI_DATA = {
               "status": "✅",
               "statusKey": "active",
               "eventDate": "",
-              "note": "BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%；僅標題可用，實施範圍與時程未見官方佐證",
+              "note": "BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%；NEC 新聞稿（12-20 查）：該數字出自單一先行案的編碼與測試工時",
               "confirmedDate": "2026-12-04"
             }
           },
@@ -4147,7 +4147,7 @@ window.WIKI_DATA = {
             "status": "✅",
             "statusKey": "active",
             "eventDate": "",
-            "note": "BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%；僅標題可用，實施範圍與時程未見官方佐證",
+            "note": "BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%；NEC 新聞稿（12-20 查）：該數字出自單一先行案的編碼與測試工時",
             "confirmedDate": "2026-12-04"
           },
           {
@@ -4870,8 +4870,8 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-08-13",
-      "lastUpdated": "2026-12-19",
-      "lastNewsUpdate": "2026-12-15",
+      "lastUpdated": "2026-12-20",
+      "lastNewsUpdate": "2026-12-20",
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
@@ -4891,8 +4891,8 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-09-11",
-      "lastUpdated": "2026-12-19",
-      "lastNewsUpdate": "2026-12-16",
+      "lastUpdated": "2026-12-20",
+      "lastNewsUpdate": "2026-12-20",
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
@@ -5181,7 +5181,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-08-05",
-      "lastUpdated": "2026-12-12",
+      "lastUpdated": "2026-12-20",
       "lastNewsUpdate": "2026-08-05",
       "updateFreq": "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）",
       "parent": "",
@@ -10959,6 +10959,6 @@ window.WIKI_DATA = {
     ]
   }
 };
-window.TRANSPARENCY = {"window":{"days":158,"from":"2026-07-11","to":"2026-12-20"},"totals":{"gathered":17357,"emitted":10414,"wiki_hits":5751,"prior_emit":0.5999884772714179,"prior_wiki":0.5522373727674285},"hhi":0.2076221440520607,"sources":[{"name":"Anthropic Blog","slug":"anthropic-blog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":158,"gathered":56,"filtered":45,"emitted":45,"wiki_hits":67,"emit_rate":0.7499969677030047,"emit_wilson":0.6815514267252283,"wiki_rate":1.3185886132304414,"presence":0.011650147800382543,"low_sample":false,"pc1_buckets":{"unknown":66,"high":1}},{"name":"Anthropic Status","slug":"anthropic-status","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":158,"gathered":155,"filtered":140,"emitted":112,"wiki_hits":90,"emit_rate":0.7085701116881621,"emit_wilson":0.6473614772075029,"wiki_rate":0.7829702764563465,"presence":0.01564945226917058,"low_sample":false,"pc1_buckets":{"unknown":90}},{"name":"Claude API Release Notes","slug":"claude-api-release-notes","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":158,"gathered":2,"filtered":2,"emitted":1,"wiki_hits":1,"emit_rate":0.590898615701289,"emit_wilson":0.09452865480086611,"wiki_rate":0.5929430661522077,"presence":0.0001738828029907842,"low_sample":true,"pc1_buckets":{"unknown":1}},{"name":"Claude Changelog","slug":"claude-changelog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":3,"gathered":68,"filtered":65,"emitted":65,"wiki_hits":37,"emit_rate":0.8749973811980496,"emit_wilson":0.8781260781761931,"wiki_rate":0.5669649830356571,"presence":0.006433663710659016,"low_sample":true,"pc1_buckets":{"unknown":37}},{"name":"GitHub","slug":"github","active":true,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":true,"days_seen":158,"gathered":2201,"filtered":1987,"emitted":901,"wiki_hits":572,"emit_rate":0.4110759880888916,"emit_wilson":0.38899178526966804,"wiki_rate":0.6339433301072166,"presence":0.09946096331072857,"low_sample":false,"pc1_buckets":{"unknown":572}},{"name":"GitHub Issues","slug":"github-issues","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":158,"gathered":2325,"filtered":2317,"emitted":775,"wiki_hits":744,"emit_rate":0.3356075776313127,"emit_wilson":0.31446021006899094,"wiki_rate":0.9548055716276106,"presence":0.12936880542514345,"low_sample":false,"pc1_buckets":{"unknown":744}},{"name":"Hacker News","slug":"hacker-news","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":158,"gathered":2413,"filtered":2227,"emitted":2017,"wiki_hits":646,"emit_rate":0.8339497614243437,"emit_wilson":0.820578967141116,"wiki_rate":0.32142198999885263,"presence":0.1123282907320466,"low_sample":false,"pc1_buckets":{"unknown":458,"high":151,"mid":31,"low":6}},{"name":"Reddit","slug":"reddit","active":false,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":true,"days_seen":150,"gathered":1313,"filtered":1293,"emitted":1200,"wiki_hits":239,"emit_rate":0.9092271339425568,"emit_wilson":0.8975339483230531,"wiki_rate":0.20208460638650766,"presence":0.04155798991479743,"low_sample":false,"pc1_buckets":{"unknown":239}},{"name":"Google News","slug":"google-news","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":158,"gathered":5303,"filtered":4082,"emitted":3859,"wiki_hits":2299,"emit_rate":0.7272214483459382,"emit_wilson":0.7155586295165525,"wiki_rate":0.5956377290585873,"presence":0.3997565640758129,"low_sample":false,"pc1_buckets":{"unknown":88,"high":2169,"mid":42}},{"name":"dev.to","slug":"devto","active":true,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":false,"days_seen":158,"gathered":2208,"filtered":2169,"emitted":224,"wiki_hits":97,"emit_rate":0.10592449261464469,"emit_wilson":0.0895397366313939,"wiki_rate":0.4381298022550183,"presence":0.01686663189010607,"low_sample":false,"pc1_buckets":{"unknown":97}},{"name":"Blogroll","slug":"blog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":158,"gathered":689,"filtered":681,"emitted":628,"wiki_hits":345,"emit_rate":0.9026795057058227,"emit_wilson":0.8879091159026878,"wiki_rate":0.5494081092910255,"presence":0.059989567031820554,"low_sample":false,"pc1_buckets":{"unknown":345}},{"name":"lobste.rs","slug":"lobsters","active":false,"score_reliability":"trusted","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":0,"emit_rate":0.5999884772714179,"emit_wilson":0.0,"wiki_rate":0.5522373727674285,"presence":0.0,"low_sample":true,"pc1_buckets":{}},{"name":"Official Docs","slug":"official-docs","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":132,"gathered":303,"filtered":295,"emitted":283,"wiki_hits":203,"emit_rate":0.9133119800168061,"emit_wilson":0.9002514684293791,"wiki_rate":0.7116804564084447,"presence":0.0352982090071292,"low_sample":false,"pc1_buckets":{"unknown":203}},{"name":"Official Skills","slug":"official-skills","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":131,"gathered":2,"filtered":2,"emitted":2,"wiki_hits":2,"emit_rate":0.6363531611558344,"emit_wilson":0.3423719528896193,"wiki_rate":0.6268644773061903,"presence":0.0003477656059815684,"low_sample":true,"pc1_buckets":{"unknown":2}},{"name":"Topic Watch","slug":"topic-watch","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":126,"gathered":196,"filtered":194,"emitted":182,"wiki_hits":144,"emit_rate":0.898147081228835,"emit_wilson":0.8836875342320485,"wiki_rate":0.7787623631649702,"presence":0.025039123630672927,"low_sample":false,"pc1_buckets":{"high":124,"mid":5,"unknown":15}},{"name":"User Query","slug":"user-query","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":119,"emit_rate":0.5999884772714179,"emit_wilson":0.0,"wiki_rate":12.452237372767428,"presence":0.020692053555903322,"low_sample":true,"pc1_buckets":{"unknown":106,"mid":7,"high":6}},{"name":"HN Repo Bridge","slug":"hn-repo-bridge","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":106,"gathered":68,"filtered":66,"emitted":65,"wiki_hits":63,"emit_rate":0.8749973811980496,"emit_wilson":0.8781260781761931,"wiki_rate":0.9136316497023237,"presence":0.010954616588419406,"low_sample":false,"pc1_buckets":{"unknown":63}},{"name":"Build Flags","slug":"build-flags","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":94,"gathered":55,"filtered":54,"emitted":54,"wiki_hits":56,"emit_rate":0.8799969272723782,"emit_wilson":0.9039399953951678,"wiki_rate":0.9612870894949107,"presence":0.009737436967483916,"low_sample":false,"pc1_buckets":{"unknown":56}},{"name":"Editor Verification","slug":"editor-verification","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":27,"emit_rate":0.5999884772714179,"emit_wilson":0.0,"wiki_rate":3.2522373727674285,"presence":0.004694835680751174,"low_sample":true,"pc1_buckets":{"unknown":22,"high":5}}],"unknown_slugs":{},"domain_data_loaded":11520};
+window.TRANSPARENCY = {"window":{"days":158,"from":"2026-07-11","to":"2026-12-20"},"totals":{"gathered":17357,"emitted":10414,"wiki_hits":5767,"prior_emit":0.5999884772714179,"prior_wiki":0.5537737660841175},"hhi":0.20678042096513144,"sources":[{"name":"Anthropic Blog","slug":"anthropic-blog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":158,"gathered":56,"filtered":45,"emitted":45,"wiki_hits":67,"emit_rate":0.7499969677030047,"emit_wilson":0.6815514267252283,"wiki_rate":1.3188679574698394,"presence":0.01161782555921623,"low_sample":false,"pc1_buckets":{"unknown":66,"high":1}},{"name":"Anthropic Status","slug":"anthropic-status","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":158,"gathered":155,"filtered":140,"emitted":112,"wiki_hits":90,"emit_rate":0.7085701116881621,"emit_wilson":0.6473614772075029,"wiki_rate":0.7830962103347637,"presence":0.015606034333275533,"low_sample":false,"pc1_buckets":{"unknown":90}},{"name":"Claude API Release Notes","slug":"claude-api-release-notes","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":158,"gathered":2,"filtered":2,"emitted":1,"wiki_hits":1,"emit_rate":0.590898615701289,"emit_wilson":0.09452865480086611,"wiki_rate":0.5943397873491978,"presence":0.00017340038148083925,"low_sample":true,"pc1_buckets":{"unknown":1}},{"name":"Claude Changelog","slug":"claude-changelog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":3,"gathered":68,"filtered":65,"emitted":65,"wiki_hits":37,"emit_rate":0.8749973811980496,"emit_wilson":0.8781260781761931,"wiki_rate":0.5671698354778824,"presence":0.006415814114791052,"low_sample":true,"pc1_buckets":{"unknown":37}},{"name":"GitHub","slug":"github","active":true,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":true,"days_seen":158,"gathered":2201,"filtered":1987,"emitted":901,"wiki_hits":572,"emit_rate":0.4110759880888916,"emit_wilson":0.38899178526966804,"wiki_rate":0.6339601950173889,"presence":0.09918501820704005,"low_sample":false,"pc1_buckets":{"unknown":572}},{"name":"GitHub Issues","slug":"github-issues","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":158,"gathered":2325,"filtered":2317,"emitted":775,"wiki_hits":744,"emit_rate":0.3356075776313127,"emit_wilson":0.31446021006899094,"wiki_rate":0.9548251435169952,"presence":0.12900988382174441,"low_sample":false,"pc1_buckets":{"unknown":744}},{"name":"Hacker News","slug":"hacker-news","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":158,"gathered":2413,"filtered":2227,"emitted":2017,"wiki_hits":652,"emit_rate":0.8339497614243437,"emit_wilson":0.820578967141116,"wiki_rate":0.3243896091074698,"presence":0.11305704872550719,"low_sample":false,"pc1_buckets":{"unknown":464,"high":151,"mid":31,"low":6}},{"name":"Reddit","slug":"reddit","active":false,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":true,"days_seen":150,"gathered":1313,"filtered":1293,"emitted":1200,"wiki_hits":239,"emit_rate":0.9092271339425568,"emit_wilson":0.8975339483230531,"wiki_rate":0.20209730385193486,"presence":0.04144269117392058,"low_sample":false,"pc1_buckets":{"unknown":239}},{"name":"Google News","slug":"google-news","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":158,"gathered":5303,"filtered":4082,"emitted":3859,"wiki_hits":2299,"emit_rate":0.7272214483459382,"emit_wilson":0.7155586295165525,"wiki_rate":0.5956417000932648,"presence":0.39864747702444947,"low_sample":false,"pc1_buckets":{"unknown":88,"high":2169,"mid":42}},{"name":"dev.to","slug":"devto","active":true,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":false,"days_seen":158,"gathered":2208,"filtered":2169,"emitted":224,"wiki_hits":97,"emit_rate":0.10592449261464469,"emit_wilson":0.0895397366313939,"wiki_rate":0.43819546008906485,"presence":0.016819837003641407,"low_sample":false,"pc1_buckets":{"unknown":97}},{"name":"Blogroll","slug":"blog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":158,"gathered":689,"filtered":681,"emitted":628,"wiki_hits":345,"emit_rate":0.9026795057058227,"emit_wilson":0.8879091159026878,"wiki_rate":0.5494321906909736,"presence":0.05982313161088954,"low_sample":false,"pc1_buckets":{"unknown":345}},{"name":"lobste.rs","slug":"lobsters","active":false,"score_reliability":"trusted","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":0,"emit_rate":0.5999884772714179,"emit_wilson":0.0,"wiki_rate":0.5537737660841175,"presence":0.0,"low_sample":true,"pc1_buckets":{}},{"name":"Official Docs","slug":"official-docs","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":132,"gathered":303,"filtered":295,"emitted":283,"wiki_hits":203,"emit_rate":0.9133119800168061,"emit_wilson":0.9002514684293791,"wiki_rate":0.7117328930404135,"presence":0.03520027744061037,"low_sample":false,"pc1_buckets":{"unknown":203}},{"name":"Official Skills","slug":"official-skills","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":131,"gathered":2,"filtered":2,"emitted":2,"wiki_hits":2,"emit_rate":0.6363531611558344,"emit_wilson":0.3423719528896193,"wiki_rate":0.628144805070098,"presence":0.0003468007629616785,"low_sample":true,"pc1_buckets":{"unknown":2}},{"name":"Topic Watch","slug":"topic-watch","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":126,"gathered":196,"filtered":194,"emitted":182,"wiki_hits":144,"emit_rate":0.898147081228835,"emit_wilson":0.8836875342320485,"wiki_rate":0.7788423836502144,"presence":0.024969654933240854,"low_sample":false,"pc1_buckets":{"high":124,"mid":5,"unknown":15}},{"name":"User Query","slug":"user-query","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":129,"emit_rate":0.5999884772714179,"emit_wilson":0.0,"wiki_rate":13.453773766084117,"presence":0.022368649211028265,"low_sample":true,"pc1_buckets":{"unknown":116,"mid":7,"high":6}},{"name":"HN Repo Bridge","slug":"hn-repo-bridge","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":106,"gathered":68,"filtered":66,"emitted":65,"wiki_hits":63,"emit_rate":0.8749973811980496,"emit_wilson":0.8781260781761931,"wiki_rate":0.913836502144549,"presence":0.010924224033292873,"low_sample":false,"pc1_buckets":{"unknown":63}},{"name":"Build Flags","slug":"build-flags","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":94,"gathered":55,"filtered":54,"emitted":54,"wiki_hits":56,"emit_rate":0.8799969272723782,"emit_wilson":0.9039399953951678,"wiki_rate":0.9615271509506433,"presence":0.009710421362926998,"low_sample":false,"pc1_buckets":{"unknown":56}},{"name":"Editor Verification","slug":"editor-verification","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":27,"emit_rate":0.5999884772714179,"emit_wilson":0.0,"wiki_rate":3.2537737660841173,"presence":0.00468181029998266,"low_sample":true,"pc1_buckets":{"unknown":22,"high":5}}],"unknown_slugs":{},"domain_data_loaded":11520};
 // Digest content is loaded on-demand from data/digest/{date}.json
 // Wiki content is loaded on-demand from data/wiki/{id}.json
