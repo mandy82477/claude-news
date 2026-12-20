@@ -2096,3 +2096,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-news-pipeline-cloud OK 2026-12-20T13:11:22Z] TARGET_DATE=2026-12-20 fresh items=70 digest=news/2026-12-20.md wiki_ingest=OK (6記者+複核+2補派+devpractice+market) web_build=OK tests=1524 passed
 [cloud daily-news-pipeline-cloud STARTED 2026-12-20T17:07:39Z]
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-20T17:07:58Z] TARGET_DATE=2026-12-20 reason=digest_already_exists: news/2026-12-20.md 已由本日第一班（12:07 UTC）完成全流程（digest+wiki+web，單一 push 已完成，見 log 13:11 UTC OK 行），本班（17:07 UTC）為本日第二班（排程 12/17/22 UTC），Step 0b 冪等閘中止，不重跑
+[cloud daily-news-pipeline-cloud STARTED 2026-12-20T22:07:56Z]
