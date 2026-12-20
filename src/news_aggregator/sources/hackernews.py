@@ -14,25 +14,32 @@ logger = logging.getLogger(__name__)
 
 HN_SEARCH_URL = "https://hn.algolia.com/api/v1/search"
 
-# (term, tags, hitsPerPage, min_score)
+# (term, tags, hitsPerPage, min_score, title_only)
+# 單獨的 claude 只比對標題：全文比對會撈進大量順口提到的文章。
 _QUERIES = [
-    ("Claude Code", "story",   MAX_ITEMS_PER_SOURCE, 10),
-    ("Anthropic",   "story",   MAX_ITEMS_PER_SOURCE, 10),
-    ("claude",      "show_hn", 10,                   1),
-    ("anthropic",   "show_hn", 10,                   1),
+    ("Claude Code", "story",   MAX_ITEMS_PER_SOURCE, 10, False),
+    ("Anthropic",   "story",   MAX_ITEMS_PER_SOURCE, 10, False),
+    ("claude",      "story",   MAX_ITEMS_PER_SOURCE, 10, True),
+    ("claude",      "show_hn", 10,                   1,  False),
+    ("anthropic",   "show_hn", 10,                   1,  False),
 ]
 
 
-def _fetch_hn_query(term: str, tags: str, hits: int, min_score: int, cutoff: int) -> list[FeedItem]:
+def _fetch_hn_query(term: str, tags: str, hits: int, min_score: int, cutoff: int,
+                    title_only: bool = False) -> list[FeedItem]:
     try:
+        # 分數門檻要交給 API 篩：先取前 N 則再篩，名額會被低分文占滿、高分文反而落選
+        params = {
+            "query": term,
+            "tags": tags,
+            "numericFilters": f"created_at_i>{cutoff},points>={min_score}",
+            "hitsPerPage": hits,
+        }
+        if title_only:
+            params["restrictSearchableAttributes"] = "title"
         resp = requests.get(
             HN_SEARCH_URL,
-            params={
-                "query": term,
-                "tags": tags,
-                "numericFilters": f"created_at_i>{cutoff}",
-                "hitsPerPage": hits,
-            },
+            params=params,
             timeout=REQUEST_TIMEOUT,
             headers={"User-Agent": "ClaudeNewsBot/1.0"},
         )
@@ -148,9 +155,8 @@ def _fetch_hn_highscore(cutoff: int) -> list[FeedItem]:
         repo = _gh_repo(url)
         if not repo:
             continue
-        title_blob = f"{h.get('title', '')} {h.get('story_text') or ''}"
-        if _INSCOPE_RE.search(title_blob):
-            continue          # 關鍵字閘本來就撈得到，別重複進料（dedup 前先省一次 API）
+        if _INSCOPE_RE.search(h.get("title") or ""):
+            continue          # 標題含 claude／anthropic 的由 _QUERIES 負責，省一次 API
         if lookups >= D_MAX_LOOKUPS:
             logger.warning("D window: lookup cap %d reached, stopping", D_MAX_LOOKUPS)
             break
@@ -187,12 +193,13 @@ class HackerNews(BaseSource):
             items: list[FeedItem] = []
             with ThreadPoolExecutor(max_workers=len(_QUERIES)) as pool:
                 futures = [
-                    pool.submit(_fetch_hn_query, term, tags, hits, min_score, cutoff)
-                    for term, tags, hits, min_score in _QUERIES
+                    pool.submit(_fetch_hn_query, term, tags, hits, min_score, cutoff, title_only)
+                    for term, tags, hits, min_score, title_only in _QUERIES
                 ]
                 for fut in as_completed(futures):
                     items.extend(fut.result())
             items.extend(_fetch_hn_highscore(cutoff))
+            items.sort(key=lambda it: it.score, reverse=True)   # 超過上限時捨低分，不捨最後完成的查詢
             return items[:MAX_ITEMS_PER_SOURCE * 2]
         except Exception as e:
             logger.warning("HackerNews.fetch failed: %s", e)

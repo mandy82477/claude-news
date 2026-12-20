@@ -9,6 +9,7 @@ Works with Claude Code）就是這樣掉的，靠使用者質疑才發現。
 描述無關的東西放進來，它就從補救變成噪音源。
 """
 import unittest
+from unittest import mock
 
 import news_aggregator.sources.hackernews as mod
 
@@ -49,6 +50,33 @@ class TestInScopeMatching(unittest.TestCase):
                      "A SOTA quantization toolkit for low-bit LLM inference",
                      "Safe(ish) C programming library"):
             self.assertIsNone(mod._INSCOPE_RE.search(blob), blob)
+
+
+class TestKeywordQueries(unittest.TestCase):
+    """標題寫著 Claude 的高分文不可漏：2026-12 實測 21 天漏了 22 則 50 分以上。"""
+
+    def _params(self, *args, **kw):
+        resp = mock.Mock(**{"json.return_value": {"hits": []}})
+        with mock.patch.object(mod.requests, "get", return_value=resp) as get:
+            mod._fetch_hn_query(*args, **kw)
+        return get.call_args.kwargs["params"]
+
+    def test_bare_claude_story_is_queried_on_title(self):
+        self.assertIn(("claude", "story", True), [(q[0], q[1], q[4]) for q in mod._QUERIES])
+        self.assertEqual(self._params("claude", "story", 20, 10, 0, True)["restrictSearchableAttributes"], "title")
+        self.assertNotIn("restrictSearchableAttributes", self._params("Anthropic", "story", 20, 10, 0))
+
+    def test_score_floor_is_applied_by_the_api(self):
+        """先取 N 則再篩分數，名額會被低分文占滿（999 分那則就是這樣掉的）。"""
+        self.assertIn("points>=10", self._params("Claude Code", "story", 20, 10, 0)["numericFilters"])
+
+    def test_dwindow_checks_repo_when_only_body_mentions_claude(self):
+        hit = {"title": "A new editor", "story_text": "built with claude", "points": 300, "objectID": "1",
+               "url": "https://github.com/a/b", "created_at_i": 1}
+        resp = mock.Mock(**{"json.return_value": {"hits": [hit]}})
+        with mock.patch.object(mod.requests, "get", return_value=resp), \
+                mock.patch.object(mod, "_repo_is_inscope", return_value=(True, "Claude")):
+            self.assertEqual(len(mod._fetch_hn_highscore(0)), 1)
 
 
 class TestQuotaGuards(unittest.TestCase):

@@ -4,6 +4,14 @@
 
 本檔是**歷史敘事，不是待執行步驟**——步驟已在上方，執行 pipeline 時不必讀本檔。存放於此的原因：步驟本身已能獨立執行，敘事只在有人想問「為什麼有這條」時才需要。考古鏈為 `[加入: 日期]` → 本檔 → `wiki/log.md` 同日 Query 條目。
 
+## 2026-12-20
+
+**Hacker News 補查單獨的 claude，分數門檻改由 API 篩（`src/news_aggregator/sources/hackernews.py`）。**
+
+起因：W51 週報做社群補掃，發現 1,905 分的「I don't want your Claude output」完全沒進日報。兩個根因：（1）故事類查詢只有「Claude Code」與「Anthropic」，標題單獨寫 Claude 的從沒查過；高分補撈又假設「標題含 claude 的關鍵字那邊會抓到」而跳過，兩道互相推，`MIT + NO CLAUDE License`（2,019 分、GitHub 連結）因此兩邊都漏。（2）每個查詢先取前 20 則、回來才用分數篩，名額被低分文占掉，「Does Task Framing Change How Claude Code Works?」（999 分）標題明明有 Claude Code 也漏。
+
+做法：加一個只比對標題的 claude 查詢；`points>=門檻` 放進查詢條件；補撈只在標題含關鍵字時跳過；超過上限時先捨低分。以 11-30～12-20 逐日重算，合格則數 112 → 156，原本抓得到的一則沒少；改前 21 天漏了 22 則 50 分以上、標題含 Claude 的討論。
+
 ## 2026-12-14
 
 **抓料回看時窗改依「距上次抓料多久」決定，不再寫死 26 小時（`main.py` `gather_lookback`）。**
