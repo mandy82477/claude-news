@@ -516,11 +516,6 @@
   "preview": "官方功能 vs 社群痛點缺口分析：它說做完了，但品質夠不夠：v2.1.347 新增 /eval-builder（beta），可測試 REVIEW.md 調整後 /code-review 準確度；仍是自評，非多模型對抗審查的公開對照數據。",
   "sedimentedToday": [
     {
-      "id": "community-cost",
-      "name": "社群做法：token、成本與模型路由",
-      "pageType": "topic"
-    },
-    {
       "id": "market-signals-ipo",
       "name": "IPO 與財務揭露這則怎麼判",
       "pageType": "topic"

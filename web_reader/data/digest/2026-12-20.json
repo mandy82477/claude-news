@@ -17,6 +17,10 @@
         {
           "id": "levent-alpoge",
           "pageType": "entity"
+        },
+        {
+          "id": "claude-research-results",
+          "pageType": "topic"
         }
       ]
     },
@@ -227,6 +231,10 @@
         {
           "id": "max-tegmark",
           "pageType": "entity"
+        },
+        {
+          "id": "claude-research-results",
+          "pageType": "topic"
         }
       ]
     },
@@ -616,6 +624,21 @@
       "pageType": "topic"
     },
     {
+      "id": "claude-research-results",
+      "name": "Claude 原創科研成果與驗證狀態",
+      "pageType": "topic"
+    },
+    {
+      "id": "claude-research-use-restrictions",
+      "name": "Claude 用於 AI 研究的限制",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-cost",
+      "name": "社群做法：token、成本與模型路由",
+      "pageType": "topic"
+    },
+    {
       "id": "community-integrations",
       "name": "社群做法：MCP、plugin 與外部工具整合",
       "pageType": "topic"
@@ -653,6 +676,11 @@
     {
       "id": "market-signals-customers",
       "name": "定價、通路與客戶這則怎麼判",
+      "pageType": "topic"
+    },
+    {
+      "id": "model-comparison",
+      "name": "Claude 模型選型對照",
       "pageType": "topic"
     },
     {
@@ -848,6 +876,10 @@
         {
           "id": "levent-alpoge",
           "pageType": "entity"
+        },
+        {
+          "id": "claude-research-results",
+          "pageType": "topic"
         }
       ]
     },

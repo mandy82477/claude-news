@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
 last_updated: "2026-12-20"
-last_news_update: "2026-12-08"
+last_news_update: "2026-12-20"
 status_main: "ongoing"
-days_since_news: 12
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 12
+days_since_news_subtree: 0
 inbound_links: 55
-attribution_count: 29
-attribution_last: "2026-12-08"
+attribution_count: 30
+attribution_last: "2026-12-20"
 top_source: "reddit"
 pending_count: 0
 pending_overdue: 0

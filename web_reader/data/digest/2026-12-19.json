@@ -659,11 +659,6 @@
       "pageType": "topic"
     },
     {
-      "id": "claude-research-results",
-      "name": "Claude 原創科研成果與驗證狀態",
-      "pageType": "topic"
-    },
-    {
       "id": "market-lessons",
       "name": "投資判讀教材（週更）",
       "pageType": "topic"
