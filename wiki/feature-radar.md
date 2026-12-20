@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-20
+
+> **本日熱度更新**（2026-12-20）
+> 新增 2 條：Claude Code `/advisor` 宣布棄用時程（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉，🔥、⏳ 觀望）、MCP 工具結果支援圖片（Messages API beta，Claude 可直接讀取 MCP 連接器回傳的圖片，🔥、⏳ 觀望）。既有條目升格：「檔案傳送／儲存＋已連接應用程式」12-18 轉正式發布脫離 beta；Claude Whiteboards／Sheets／Data 三者皆已正式發布，Sheets 12-17 起含 Free 方案。四條熱度皆僅 🔥，「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-19）
 > 新增 1 條：Claude Code self-hosted Agent Proxy（beta，自架 runner 的 session 存取內部 API／工具不需交出真實憑證，官方文件索引同日新增 8 篇，🔥、⏳ 觀望）。既有條目升格：Claude Code v2.1.332 MCP 伺服器技能已隨 v2.1.353（12-18）轉正式發布，脫離 beta（🔥🔥，⏳ 觀望，試用價值不隨升格自動改）。另新增 ⏰ 倒數中一列：2027-02-16 起 auto mode 僅接受伺服器端安全檢查，用戶端檢查停止運作。三條熱度皆僅 🔥 或 🔥🔥，「⭐ 現在值得跟的三件」維持不動。
@@ -61,6 +64,8 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Code `/advisor` 宣布棄用時程**（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉） | 2026-12-20 | 🔥 | ⏳ 觀望 | 官方公告（尚未生效） |
+| **MCP 工具結果支援圖片**（Messages API beta，Claude 直接讀取 MCP 連接器回傳的圖片） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code：self-hosted Agent Proxy**（自架 runner 的 session 存取內部 API／工具不需交出真實憑證） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
 | **Quick Write**（Claude Desktop beta，macOS／Windows／Linux X11 口述打字，Free／Pro／Max／Ultra） | 2026-12-17 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code v2.1.352**（/code-review --stack、MCP 單參數 deny/ask、pluginRedirects，112 項更新） | 2026-12-17 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
@@ -83,7 +88,7 @@
 | **Claude Code v2.1.340**（self-hosted runner 帳單變更＋lockedEffortLevel＋Code Mode 逾時延長，headless/排程跑 mv 需補允許規則） | 2026-12-08 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude mcp add --web`**（終端機新增遠端 MCP 連接器，僅付費方案；v2.1.335） | 2026-12-03 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.332→v2.1.353：MCP 伺服器技能**（`/` 選單顯示 `server:skill`；同版新增 PreSkillShellCommand hook；12-18 轉正式發布脫離 beta） | 2026-11-25（12-18 轉正式發布） | 🔥🔥 | ⏳ 觀望 | 正式發布 |
-| **檔案傳送／儲存＋已連接應用程式**（beta，雙向交換檔案） | 2026-11-25 | 🔥 | ⏳ 觀望 | Beta |
+| **檔案傳送／儲存＋已連接應用程式**（雙向交換檔案，12-18 轉正式發布） | 2026-11-25（12-18 轉正式發布） | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Artifact 安裝為獨立應用程式**（beta，可裝到 Mac／Windows 成獨立視窗 app；11-26 起免費方案亦可安裝） | 2026-11-24 | 🔥🔥🔥🔥 | ⏳ 觀望 | Beta（Mac／Windows，含免費方案） |
 | **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
@@ -92,7 +97,7 @@
 | **Claude Desktop Release Channel**（選擇 Desktop 更新走哪個版本頻道，Stable 維持現狀） | 2026-11-17 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Code Mode**（v2.1.323，實驗性選項，預設關閉，Claude 改寫 JavaScript 呼叫自己的工具；v2.1.326 起可與 agent teams 同時開啟） | 2026-11-12 | 🔥🔥🔥🔥🔥 | ⚡ 有條件推薦 | Research Preview |
 | **Claude Fable 5.2／Mythos 5.2 發布**（Fable 5.2 為新預設模型，1M context，降價兩成；Mythos 5.2 信任機構限定） | 2026-11-09 | 🔥🔥🔥🔥🔥 | ✅ 強烈推薦（自動套用，無需操作） | 正式發布 |
-| **Claude Whiteboards／Sheets／Data**（Whiteboards、Sheets beta；Dashboards 轉正式版並更名 Claude Data） | 2026-11-10 | 🔥🔥🔥 | ⚡有條件推薦 | Beta／GA（全付費方案） |
+| **Claude Whiteboards／Sheets／Data**（三者皆已正式發布；Sheets 12-17 起含 Free 方案） | 2026-11-10（12-17 Sheets 轉正） | 🔥🔥🔥 | ⚡有條件推薦 | 正式發布（全方案） |
 | **Personal Finance**（beta，連結銀行/信用卡/貸款/投資帳戶供分析消費；12-04 官方確認唯讀存取、不可轉帳投資、不收廣告代銷費用） | 2026-11-05 | 🔥🔥🔥🔥 | ⚡ 有條件推薦 | Beta（唯讀） |
 | **v2.1.314 `permissions.blockWritesOutsideWorkingDirectories`**（任何權限模式下拒絕寫入工作目錄外路徑） | 2026-10-30 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude apps gateway OIDC 自訂 id_token claim**（v2.1.312，`oidc.user_id_claim` 設定，非 `sub` 欄位可識別使用者，如 Entra ID `oid`） | 2026-10-27 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -305,6 +310,43 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Code `/advisor` 宣布棄用時程
+**發布：** 2026-12-20（官方指令總表更新） | **狀態：** 官方公告（尚未生效）
+
+**是什麼：** `/advisor [model|off]` 開關「由第二個模型在關鍵時刻提供建議」的顧問功能；官方指令總表新增一行，宣布此指令 2027 年 1 月起逐步棄用並預設關閉。
+
+**為何熱：** 尚無社群討論，僅官方文件本身異動；屬影響既有工作流的棄用公告。
+
+**現在要試嗎：** 有在用 `/advisor` 的人現在仍可用，但要在 2027 年 1 月前規劃替代做法或接受功能消失；沒在用的人無影響。
+
+**快速上手：**
+```
+/advisor off   # 現在手動關閉
+/advisor fable # 或指定模型（opus／sonnet／完整 model ID；fable 需 Fable 存取權限）
+```
+
+**注意事項：** ⚠️ 棄用時程：2027 年 1 月起逐步棄用並預設關閉；官方未載確切日期與是否完全移除指令本身。
+
+---
+
+### Claude 可直接讀懂 MCP 工具回傳的圖片
+**發布：** 2026-12-18（Claude Changelog／Help Center release notes） | **狀態：** Beta（Messages API）
+
+**是什麼：** 遠端 MCP 伺服器上的工具若在結果中回傳圖片，Messages API 現在會把實際圖片內容交給 Claude，不再只收到「工具回傳了一張圖片」的文字描述。
+
+**為何熱：** 官方 Changelog 首發，SDK 同步更新（sdk-v1.23.0／v2.23.0），尚無社群討論。
+
+**現在要試嗎：** 自建或串接會回傳圖片結果的 MCP 工具（截圖、圖表產生器等）的開發者可以現在試；一般聊天介面使用者無感知。
+
+**快速上手：**
+```
+Beta，Messages API 呼叫端無需額外設定；MCP 伺服器端工具回傳圖片內容即可被 Claude 讀取
+```
+
+**注意事項：** 僅 Messages API beta，具體啟用旗標／header 官方未載；原本回傳純文字描述的行為是否保留未說明。
+
+---
 
 ### Claude Code：self-hosted Agent Proxy（beta）
 **發布：** 2026-12-18 | **狀態：** Beta
@@ -710,8 +752,8 @@ claude mcp add --web <server-url>
 
 ---
 
-### Claude 檔案傳送／儲存＋已連接應用程式（beta）
-**發布：** 2026-11-25（Help Center release notes） | **狀態：** Beta
+### Claude 檔案傳送／儲存＋已連接應用程式
+**發布：** 2026-11-25（Help Center release notes） | **狀態：** 正式發布（2026-12-18 轉正）
 
 **是什麼：** Claude 現在能把檔案送到使用者已連接的應用程式，或把該應用提供的檔案存下來，屬 beta 功能。
 
@@ -721,7 +763,7 @@ claude mcp add --web <server-url>
 
 **快速上手：** 官方 release notes 僅標題可用，具體操作路徑與涵蓋範圍待補。
 
-**注意事項：** 單一官方來源，涵蓋的連接應用範圍、檔案大小與類型限制均未載明。
+**注意事項：** 2026-12-18 官方 changelog 確認轉為正式發布，支援已加入檔案功能的目錄型 connector，自訂連接器與自架 MCP 仍不支援；首次傳給每個應用仍需使用者同意。
 
 ---
 
@@ -858,7 +900,7 @@ $env:CLAUDE_CODE_EXPERIMENTAL_CODE_MODE = "1"; claude   # Windows PowerShell
 ---
 
 ### Claude Whiteboards、Claude Sheets 與 Claude Data
-**發布：** 2026-11-10（官方文章） | **狀態：** Whiteboards／Sheets Beta；Claude Data 正式發布（認證查詢與即時分享仍 beta）
+**發布：** 2026-11-10（官方文章） | **狀態：** Whiteboards／Sheets／Data 皆已正式發布（Sheets 2026-12-17 起含 Free 方案；認證查詢與即時分享仍 beta）
 
 **是什麼：** Whiteboards 是團隊與 Claude 共用的腦力激盪白板；Sheets 是 Claude 陪你建、改的試算表；Claude Data（原 Claude Dashboards）讓團隊問公司資料、做認證指標與共用儀表板（[官方說明](https://claude.com/resources/articles/sheets-whiteboards-data)，11-14 查證）。
 
@@ -866,7 +908,7 @@ $env:CLAUDE_CODE_EXPERIMENTAL_CODE_MODE = "1"; claude   # Windows PowerShell
 
 **為何熱：** 與同日的 Claude Meetings 一起，媒體定調為 Anthropic 自己的辦公套件、上市前直接對打 Microsoft；HN 273 分（11-11 快照）。
 
-**現在要試嗎：** 所有付費方案可用，網頁、桌面、手機都有。Team 方案三項預設開啟；Enterprise 的 Whiteboards、Sheets 預設關閉，**Claude Data 11-20 起預設開啟**。用量是否算進方案額度官方沒說。
+**現在要試嗎：** 所有付費方案可用，網頁、桌面、手機都有，**Sheets 2026-12-17 起全面開放、含 Free 方案**。Team 方案三項預設開啟；Enterprise 的 Whiteboards、Sheets 預設關閉，**Claude Data 11-20 起預設開啟**。用量是否算進方案額度官方沒說。
 
 **快速上手：**
 ```

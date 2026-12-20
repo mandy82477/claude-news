@@ -31,12 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **最新動態**（2026-12-19）
-> - **HN 220 分追問如何幫開源模型**：Anthropic 公布封鎖預訓練研究後，討論串追問如何迂迴補上研究空缺；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
-> - **TechCrunch：華爾街押注加速**：稱 Anthropic 想放慢步調、但華爾街押注的是加速，僅標題可用；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
+> **最新動態**（2026-12-20）
+> - **反彈升溫**：HN 熱議推文（2408 分）稱 Anthropic「正威脅科學自由」，dumpclaude.com 同日上線即時統計取消訂閱；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
+> - **具體案例**：生醫博士後回報 Opus 5.5 拒絕處理血球細胞分析程式碼（HN 1454 分）；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
+> - **人才流失**：NPR 稱前員工指控公司重勝出輕安全；Nvidia 執行長 Huang 公開反對限制研究；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
 ---
 
 ## 摘要
@@ -121,9 +122,42 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **2026-12-19，Hacker News（220 分）：Anthropic 公布封鎖預訓練研究後，社群討論如何改幫開源模型**：延續「批評與反彈」系列，角度為政策外溢效果而非動機質疑，詳見「## 技術彙整」；同日 TechCrunch 稱華爾街押注 AI 加速、與 Anthropic 減速表態對照，僅標題可用，詳見「## 技術彙整」
 
+- **2026-12-20，反彈規模升至本頁迄今最大**：HN 熱議推文衝上 2408 分、dumpclaude.com 上線即時統計取消訂閱；同日生醫博士後回報 Opus 5.5 拒答「生物相關」程式碼（HN 1454 分），詳見「## 技術彙整」
+
 ---
 
 ## 技術彙整
+
+### Hacker News／dumpclaude.com／多家媒體：Anthropic 研究限制引發本頁迄今最大規模反彈（2026-12-20 新增，HN 2408 分）
+
+- **揭露來源**：HN 熱議推文（經 mark_k，2408 分，12-19）；dumpclaude.com（259 分，12-20，自報取消訂閱）；TechCrunch、Business Insider、Interconnects AI、The Information 四則互動皆 0、僅標題可用；另 jacob.gold 部落格（經 HN，22 分）
+- **核心主張**：HN 推文稱 Anthropic「正成為科學自由最大威脅之一」，引 1501 年教宗對印刷術管制的類比；dumpclaude.com 即時彙整自報取消訂閱數；TechCrunch 追問限制係安全考量或削弱對手；jacob.gold 稱恐讓產業被推向「政府強制的 AI 寡頭」；其餘三則僅標題可用，具體論點未見報導
+- **與既有敘事的關係**：延續 12-19「批評與反彈」系列（HN 220 分「如何自助開源模型」討論），本輪單一來源分數（HN 2408 分）為本頁迄今最高；與 [[topics/rsi-company-disclosures#技術彙整]] 12-19「封鎖預訓練研究」官方公告為同一事件的外界反應，是目前反彈規模最大的一次
+- **公眾層面**：同期 Futurism 報導一名抗議者已在 Anthropic 總部外絕食近一個月（僅標題可用，12-19 13:49 UTC），具體訴求與身分未見報導，與既有「公眾社會運動面回應」系列（07-13）同屬公開抗議，惟與本次研究限制的直接關聯未見報導
+- **可信度評估**：HN 熱議推文為單一社群訊號但分數極高；dumpclaude.com 的取消訂閱金額為使用者自報，未經第三方查證，官方未回應；其餘媒體均僅標題層級，具體論述與數據未見報導
+- ❓ **待查證**（標 2026-12-20｜查 dumpclaude.com、取消訂閱｜複 2027-01-03）｜**取消訂閱金額規模是否可查證**：dumpclaude.com 為使用者自報的即時統計，無第三方或官方數字可對照，規模是否具代表性未見報導
+
+### Tell HN：生醫博士後回報 Opus 5.5 拒絕處理「生物相關」程式碼（2026-12-20 新增，1454 分）
+
+- **揭露來源**：Hacker News「Tell HN」貼文（1454 分，12-19 18:29 UTC）
+- **核心主張**：一名生物醫學研究博士後回報，其團隊長期用深度學習模型分析人類血球細胞資料；近期透過「Claude For Science」方案（享大幅折扣的 Pro 訂閱）使用 Claude 寫程式原本順利，但 Opus 5.5 近期開始拒絕處理這類常規分析程式碼，具體拒答判準與是否可申訴原文未載
+- **與既有敘事的關係**：與本頁既有「批評與反彈」系列同屬 12-19 官方公告「擴大 AI 研究安全防護」後的外界具體效果回報，是目前對「生物相關」拒答範圍最具體的一次實測；是否與 [[topics/rsi-company-disclosures#技術彙整]] 12-19「封鎖 LLM 預訓練研究」公告為同一限制機制，原文未明確對應，暫不逕自合併判定
+- **可信度評估**：單一 HN 第一人稱回報，1454 分顯示熱度高；無官方回應，是否為普遍現象或個案未見其他佐證
+- ❓ **待查證**（標 2026-12-20｜查 Tell HN、biology-adjacent｜複 2027-01-03）｜**拒答機制是否即 12-19 公告的預訓練限制**：原文未說明觸發拒答的具體規則，與官方公告的「預訓練研究」封鎖範圍是否為同一機制未見報導
+
+### NPR／Axios／The i Paper：前員工稱安全居次於勝出，安全人才流失延續（2026-12-20 新增，334 分）
+
+- **揭露來源**：NPR（經 Hacker News＋Google News，334 分，2 個來源，12-19 13:39 UTC）；Axios〈"AI Chernobyl"〉（12-19 15:08 UTC，僅標題可用）；The i Paper（12-19 14:00 UTC，僅標題可用）
+- **核心主張**：NPR 稱前 OpenAI、Anthropic 員工指控公司將「贏得競賽」置於安全之上；Axios 以「AI Chernobyl」喻 OpenAI、Anthropic、Google 三家實驗室安全人才流失；The i Paper 稱一人因恐懼 AI 滅絕人類離職，規模、人名與身分均未見報導
+- **與既有敘事的關係**：延續本頁「離職示警」系列（09-09 Coxon、09-11 Benton／Engels、11-24 匿名員工爆料），本輪首次出現「安全居次於勝出」的明確組織行為框架，與既有具名離職案並陳但未指名同一人
+- **可信度評估**：NPR 為主流媒體具名報導、跨 2 個來源；Axios、The i Paper 均僅標題可用，具體人數與細節未見報導
+
+### Crypto Briefing：Nvidia 執行長 Jensen Huang 公開反對 AI 研究限制（2026-12-20 新增，僅標題可用）
+
+- **揭露來源**：Google News／Crypto Briefing（12-20 06:26 UTC），互動 0，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱 [[entities/jensen-huang|Jensen Huang]] 公開反對限制 AI 研究，時機正值 Anthropic 因限制 Claude 使用範圍面臨反彈；Huang 完整發言內容未附
+- **與既有敘事的關係**：與本頁「批評與反彈」系列（Suleyman、Burry、LeCun、Vembu）同屬業界評論，首次納入 Nvidia 聲音；與 [[entities/jensen-huang]] 08-26「投得不夠多」表態不必然矛盾，投資立場與支持特定限制為不同議題
+- **可信度評估**：單一來源、僅標題可用，Huang 具體發言內容、脈絡與是否針對此次限制均未見報導
 
 ### Hacker News：「Ask HN: How can one help improve open models?」討論串追問預訓練限制後如何自助開源模型（2026-12-19 新增，220 分）
 
@@ -171,6 +205,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：CBS《60 Minutes》刊出 Anthropic CEO Dario Amodei 專訪全文，他稱「我們不知道 AI 模型是怎麼運作的」，估計 AI 導致人類滅絕的風險「遠低於 10%」，並稱目前沒有任何一款模型危險到不能發布；BBC 標題聚焦「不知道模型怎麼運作」一句，Bloomberg 聚焦「沒有模型危險到不能發布」，Forbes 聚焦滅絕風險估計數字
 - **與既有敘事的關係**：延續本頁「領導人與政府」系列（09-12～13 Amodei 親自呼籲減速、11-30～12-02「速限」構想），首次同時給出滅絕風險量化估計與「現役模型皆可安全發布」的自我評估，基調較 06-04「煞車踏板」呼籲更偏安撫；與 [[topics/rsi-company-disclosures#目前結論]] 12-11 官方 Risk Report 口徑不同，不可互比
 - **可信度評估**：CBS 為一手專訪全文，BBC／Bloomberg／Forbes 為同日轉述，訊號強度高；惟轉述媒體均僅標題層級，「遠低於 10%」的具體估計方法與依據未見報導
+- **12-20 補充**：TechRadar 以「Amodei 否認一成 AI 滅絕人類機率」為題再提此說法（12-19 22:05 UTC，僅標題可用），未見新增內容，與既有 [[entities/evan-hubinger]] 09-09「十年內逾 10%」估計的對照關係未見報導
 - ❓ **待查證**（標 2026-12-14｜查 60 Minutes、extinction｜複 2026-12-28）｜**風險估計的具體依據**：Amodei 稱滅絕風險「遠低於 10%」，具體估計方法、依據與是否有對應書面報告均未見報導，BBC／Bloomberg／Forbes 均僅標題層級轉述
 
 ### TechCrunch：多名 OpenAI、Anthropic 離職安全員工轉向國會議員遊說約束前東家（2026-12-12 新增）
@@ -447,7 +482,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - [[entities/evan-hubinger]]（09-09 存在性風險機率估計的當事人）
 - [[entities/joe-benton]]、[[entities/josh-engels]]（09-11 離職示警）
 - [[entities/dario-amodei]]、[[entities/jack-clark]]（官方減速呼籲與治理提案）
-- [[entities/yann-lecun]]、[[entities/mustafa-suleyman]]、[[entities/michael-burry]]、[[entities/sridhar-vembu]]（批評者）
+- [[entities/yann-lecun]]、[[entities/mustafa-suleyman]]、[[entities/michael-burry]]、[[entities/sridhar-vembu]]、[[entities/jensen-huang]]（批評者）
 - [[topics/rsi-company-disclosures]]（公司端的揭露與量測）
 
 %% 維運備忘：時序 09-24～10-03 多則「## 技術彙整」條目尚缺對應行，自母頁沿用的既有缺口，拆頁時不回填；11-12 非營利提告亦無時序行 %%
@@ -455,6 +490,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12 時序
+
+#### 2026-12-20
+- **[新增，2408 分] Hacker News：熱議推文稱 Anthropic「正威脅科學自由」；dumpclaude.com 同日上線即時統計取消訂閱**：TechCrunch／Business Insider／Interconnects AI／The Information 同步追問，詳見「## 技術彙整」
+- **[新增，1454 分] Tell HN：生醫博士後回報 Opus 5.5 拒絕處理血球細胞分析程式碼**：詳見「## 技術彙整」
+- **[新增，334 分] NPR／Axios／The i Paper：前員工稱安全居次於勝出，安全人才流失延續**：詳見「## 技術彙整」
+- **[新增，僅標題] Crypto Briefing：Nvidia 執行長 Jensen Huang 公開反對 AI 研究限制**：詳見「## 技術彙整」
+- **[跟進，僅標題] TechRadar：CBS《60 Minutes》Amodei「遠低於 10%」說法再獲媒體提及**：未見新增內容，詳見「## 技術彙整」CBS 60 Minutes 條
 
 #### 2026-12-19
 - **[新增，220 分] Hacker News：「Ask HN: How can one help improve open models?」討論串追問預訓練限制後如何自助開源模型**：延續「批評與反彈」系列，角度為政策外溢效果，詳見「## 技術彙整」

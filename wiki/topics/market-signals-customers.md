@@ -31,20 +31,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-08-26
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：定價改版、企業採用等 16 條線 25 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-12）
-> - **OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 贏過 Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot**：基準為 OpenAI 自報，未見第三方獨立複現。
+> **最新判讀**（2026-12-20）
+> - **shattered.io：Grok 與 Claude API 定價對比，$2/$6 比 $8/$40 每百萬 token**：僅標題層級，比較的 Claude 模型版本與效能對比未附。
 >
-> 前一輪（2026-12-08）：
-> - **Intuit／Anthropic：QuickBooks 記帳功能以外掛形式整合進 Claude**：四家財經媒體同日跟進，本頁首次收錄 Intuit（NASDAQ: INTU），合約金額與開放方案未見報導。
-> - **TechRepublic：Claude 使用額度（usage credits）改 12 個月後過期**：報導僅標題層級，適用方案與是否回溯既有額度未附。
-> - **Bloomberg：Tecan 因與 Anthropic 合作成為 AI 藥物研發熱門選股**：Tecan 在瑞士 SIX 交易所上市，非美股標的，不列入本頁標的表。
+> 前一輪（2026-12-12）：
+> - **OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 贏過 Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot**：基準為 OpenAI 自報，未見第三方獨立複現。
 
 ---
 
@@ -60,6 +58,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 近期判讀
+
+### 💰 shattered.io：Grok 與 Claude API 定價對比，$2/$6 比 $8/$40 每百萬 token（2026-12-20）
+
+**一眼**：📉 負面（數字型，動到競品成本效益基準，首次出現 Grok 與 Claude 的具體逐 token 價差對比）｜誰有感：Anthropic（NASDAQ: ANT，本體；xAI 未上市無法交易）｜硬度：單一標題（shattered.io）｜線：競品定價對標 ▸ 第 4 則
+
+**為什麼這樣判**：新資訊是本線首次出現 Grok 與 Claude 的具體逐 token 價格對比——shattered.io 報導 Grok API 定價為每百萬 token 輸入 $2、輸出 $6，Claude 為輸入 $8、輸出 $40，價差達 4～6.7 倍；此前本線三則（10-13 Gemini 4 Argon、11-19 Gemini 4 Neon／Astra 6.2、12-12 GPT-6.3 Astra）比較的對手都是 Google 與 OpenAI，本則首次把 xAI 的 Grok 納入同一套定價對標框架。判負面是因為若價差屬實，直接凸顯 Claude 在逐 token 計價上明顯高於 Grok，可能壓縮 Claude 在價格敏感客群的空間；但報導僅標題層級，未指明比較的是哪一款 Claude 模型（$8／$40 與既有 Fable 5.2 官方牌價一致，推論），也未附任務類型或效能對比。事實見 [[topics/competitor-landscape]]、[[entities/pricing]]。
+
+**下一個催化劑**：原文或其他媒體是否指明比較的是哪一款 Claude 模型；是否有第三方測試同時比較兩者在相同任務下的效能與成本效益。
+
+**你的選項**：(a) 什麼都不做，比較對象的具體 Claude 模型未指名，效能對比也未見報導；(b) 正在評估模型選型的開發者，先確認自己實際使用的是哪一款 Claude 模型，再對照這組價格比較是否適用。
+
+**一課｜價差要先問比較的是誰**
+- 概念：對手與「Claude」的價格對比，若未指名具體模型版本，不同代數價差可能差好幾倍，比較基準不明時數字本身意義有限。
+- 機制：Claude 旗艦與入門模型的逐 token 價格可以差到 10 倍以上，報導省略模型名稱時，讀者容易誤把價差當成全系列的差距。
+- 下次怎麼認：看到「對手比 Claude 便宜 X 倍」卻沒寫模型版本，先查數字是否剛好對上某一代的牌價，再判斷比較基準。
 
 ### 💰 GPT-6.3 Astra 發布：OpenAI 自報 Terminal-Bench 4.1 贏過 Fable 5.2 與 Gemini 4 Neon，成本僅十分之一，同步 GA 上線 GitHub Copilot（2026-12-12）
 
@@ -628,6 +641,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 判讀日 | 線 | 當時判斷 | 催化劑（結算日） | 兩週後 | 對錯 |
 |---|---|---|---|---|---|
+| 2026-12-20 | 競品定價對標 | ANT 📉（第 4 則） | 原文或其他媒體是否指明比較的 Claude 模型版本；第三方效能與成本效益對比是否出現（2027-01-03） | ⏳ | ⏳ |
 | 2026-12-12 | 競品定價對標 | MSFT／GOOGL 📉（第 3 則） | 社群或第三方評測站是否獨立複現 Terminal-Bench 4.1 分數與成本比較；Anthropic 是否調整定價（12-26） | ⏳ | ⏳ |
 | 2026-12-08 | Intuit QuickBooks 整合 | INTU 〰（開線） | 整合開放的 Claude 方案範圍是否經官方進一步說明（12-22） | ⏳ | ⏳ |
 | 2026-12-08 | 使用額度到期規則 | ANT ⚖️（開線） | 官方是否說明適用方案範圍與是否回溯既有額度（12-22） | ⏳ | ⏳ |
@@ -676,6 +690,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 追蹤中的里程碑
 
+- ❓ **待查證**（標 2026-12-20｜查 Grok、per Million Tokens｜複 2027-01-03）｜**比較的是哪一款 Claude 模型、是否有第三方測試效能與成本效益對比**：shattered.io 報導僅標題層級，模型版本與測試方法論均未見報導。
 - ❓ **待查證**（標 2026-12-12｜查 GPT-6.3、Terminal-Bench｜複 2026-12-26）｜**Terminal-Bench 4.1 分數與十分之一成本是否經第三方複現；Anthropic 是否調整定價**：OpenAI 自報 Astra 贏過 Fable 5.2，基準為自家公布。
 - ❓ **待查證**（標 2026-12-08｜查 Intuit、QuickBooks｜複 2026-12-22）｜**Intuit／Anthropic 整合開放的 Claude 方案範圍與時程是否經官方進一步說明**：TradingView、Yahoo Finance 等財經媒體同日轉述同一篇公告，方案範圍、合約金額與時程均未見報導。
 - ❓ **待查證**（標 2026-12-08｜查 usage credits、12 個月後過期｜複 2026-12-22）｜**Claude 使用額度改 12 個月到期適用的方案範圍、是否回溯既有額度是否經官方說明**：TechRepublic 報導僅標題層級，適用方案與回溯範圍均未附。

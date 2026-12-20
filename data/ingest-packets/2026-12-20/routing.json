@@ -1,0 +1,628 @@
+{
+  "https://support.claude.com/en/articles/12138966-release-notes": {
+    "title": "官方文件更新：Claude Help Center release notes",
+    "source": "Official Docs",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work": {
+    "title": "官方文件更新：How do usage and length limits work?",
+    "source": "Official Docs",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://code.claude.com/docs/en/commands.md": {
+    "title": "官方文件更新：Claude Code 指令總表",
+    "source": "Official Docs",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://status.claude.com/incidents/km1ylh66ddcx": {
+    "title": "[Status] Some users unable to sign in with Apple on the Claude iOS app",
+    "source": "Anthropic Status",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available": {
+    "title": "[Claude 更新公告] Skills from MCP servers are now generally available",
+    "source": "Claude Changelog",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://claude.com/changelog/personal-finance-privacy-mode": {
+    "title": "[Claude 更新公告] Privacy mode for Personal Finance is now available",
+    "source": "Claude Changelog",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://claude.com/changelog/files-now-work-with-connectors": {
+    "title": "[Claude 更新公告] Transfer files with connectors",
+    "source": "Claude Changelog",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://claude.com/changelog/mcp-tool-images-on-the-messages-api": {
+    "title": "[Claude 更新公告] Claude can now see images returned through the MCP connector",
+    "source": "Claude Changelog",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://claude.com/changelog/claude-sheets-is-generally-available": {
+    "title": "[Claude 更新公告] Claude Sheets is now generally available",
+    "source": "Claude Changelog",
+    "categories": [
+      "功能",
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://twitter.com/mark_k/status/2134189805395120497": {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "source": "Hacker News",
+    "categories": [
+      "社群",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/the-shop/mitnc": {
+    "title": "the-shop/mitnc",
+    "source": "HN Repo Bridge",
+    "categories": [],
+    "reason": "非獨立內容，只是其他已收錄 HN 討論串的連結彙整（含 mitnc 專案本身無關敘述），無新增事實",
+    "note": ""
+  },
+  "https://news.ycombinator.com/item?id=50968353": {
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "source": "Hacker News",
+    "categories": [
+      "社群",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/duyunzhoudyz/dyz-med-paper-skills": {
+    "title": "duyunzhoudyz/dyz-med-paper-skills",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/lightarrives/ReadyAgent": {
+    "title": "lightarrives/ReadyAgent",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/clipy-recorder/claude-watch-video": {
+    "title": "clipy-recorder/claude-watch-video",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "source": "Hacker News",
+    "categories": [
+      "社群",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/zeeekh35k/ai-trading-agent": {
+    "title": "zeeekh35k/ai-trading-agent",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://dumpclaude.com/": {
+    "title": "Cancel Claude and Keep AI Research Open",
+    "source": "HN Repo Bridge",
+    "categories": [
+      "社群",
+      "安全政策",
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/gokalpgecekusu/artcraft-skills": {
+    "title": "gokalpgecekusu/artcraft-skills",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/32479": {
+    "title": "[BUG] GitHub Connector connected in Claude Desktop but not recognized by Claude",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/Qualtir/RecordMeetingMCP": {
+    "title": "Qualtir/RecordMeetingMCP",
+    "source": "GitHub Search",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/14828": {
+    "title": "Windows: Console window flashing when executing tools",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://twitter.com/AryehDubois/status/2134304218479788331": {
+    "title": "Why Anthropic is in panic now",
+    "source": "Hacker News",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/12925": {
+    "title": "Linear Integration: Assign issues to Claude Code to trigger cloud agent sessions",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/43454": {
+    "title": "[BUG] apply-seccomp fails on Linux - cannot write /proc/self/setgroups",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/95354": {
+    "title": "Session hangs mid-turn after a PreToolUse hook returns: tool never dispatches (2.1.220, Windows)",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/38255": {
+    "title": "Plan mode: model made file edits despite plan mode being active",
+    "source": "GitHub Issues / claude-code",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/": {
+    "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+    "source": "Hacker News",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://www.youtube.com/watch?v=WBFmvjLVSio": {
+    "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "單一低分來源（HN 17 分）、內容為煽動性影片標題無具體新事實，不具沉澱價值",
+    "note": ""
+  },
+  "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci": {
+    "title": "I paid 25x for an AI reviewer. One written range rule did better.",
+    "source": "dev.to / #claudecode",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://www.businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12": {
+    "title": "Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himself",
+    "source": "Hacker News",
+    "categories": [
+      "人物",
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://dev.to/chuckm/job-hunting-with-claude-code-ten-weeks-293-commits-and-an-offer-3kk3": {
+    "title": "Job hunting with Claude Code: ten weeks, 293 commits, and an offer",
+    "source": "dev.to / #claudecode",
+    "categories": [
+      "社群"
+    ],
+    "reason": "分類回退：分類複核記者判定誤排除，應屬社群工作流模式（不限出處，不套用社群工具 score 門檻）",
+    "note": ""
+  },
+  "https://github.com/saadfikri/rattle-mac": {
+    "title": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "HN 3 分，遠低於低門檻 10 分，純工具展示無新事實",
+    "note": "",
+    "summary_override": "展示在 macOS Apple Silicon 上 1.1 秒啟動執行 Anthropic 新語言 Rattle 的移植工具"
+  },
+  "https://github.com/GavinRay97/cargo-antt": {
+    "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "HN 3 分，遠低於低門檻 10 分，純工具展示無新事實",
+    "note": ""
+  },
+  "https://aiplandiff.com/": {
+    "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "HN 2 分，遠低於低門檻 10 分，純工具展示無新事實",
+    "note": ""
+  },
+  "https://github.com/pieria-art/Pieria": {
+    "title": "Show HN: Pieria – Open-source museum art for any screen, no subscription",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "HN 2 分，遠低於低門檻 10 分，且與 Claude/Anthropic 無直接關聯（數位藝術相框專案）",
+    "note": ""
+  },
+  "https://github.com/atomic14/chess-tutor": {
+    "title": "Show HN: Claude Code Chess Tutor",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "HN 1 分，遠低於低門檻 10 分，純工具展示無新事實",
+    "note": ""
+  },
+  "https://guise.nightmode.dev/": {
+    "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "HN 1 分，遠低於低門檻 10 分，純工具展示無新事實",
+    "note": ""
+  },
+  "https://github.com/sshah03/tasklings": {
+    "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "HN 1 分，遠低於低門檻 10 分，純工具展示無新事實",
+    "note": ""
+  },
+  "https://github.com/mantou132/AgentDeck": {
+    "title": "Show HN: AgentDeck – E2EE Mobile Remote for Claude Code, Codex, and ACP Agents",
+    "source": "Hacker News",
+    "categories": [],
+    "reason": "HN 1 分，遠低於低門檻 10 分，純工具展示無新事實",
+    "note": "",
+    "summary_override": "展示一款可用 E2EE 加密方式從手機遠端操控 Claude Code、Codex 與 ACP agent 的工具"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTF3dDJKRE1EcmJhaFlnWlg0T1lHb25leFRTYkpVRzN2eEdXZjBYVzhDYmd2WmJzQklkV21rcVVwYWNyY0xDVzl6UDBWOEhRY3NnendkUlBod0h3ZWwxMUJGRVlHbWUxU2RWY2VQTFpFVEJzLUpNd3ZZcmFPUDdXYzZUbHJ5Q2t1elRkWWVMNA?oc=5": {
+    "title": "Alpöge Says Claude Interrupted Riemann Proof Cleanup - The Defiant",
+    "source": "Google News / The Defiant",
+    "categories": [
+      "人物",
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbmhmZzJoZ2lCXzJjOGlkc2ZkeFE0V2d0Q2xfeXZvaENWYUdGdjJ4NUJLdy12YUU5QVAxMVhtMms2bjBGLVRreXhPMVFvRG1HQkpKTkpNS2VERkM5WTBCR0JxaGE1cHRKX2pkOVNLeVEyQm5LZHRlMnIzYTE0dWc?oc=5": {
+    "title": "Jensen Huang opposes AI restrictions as Anthropic faces backlash over Claude limits - Crypto Briefing",
+    "source": "Google News / Crypto Briefing",
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Fc1M5NlVRd2NNVS1fRmc2TGtDdTlKamJmYzk2OFhiV3F6dENZTGsxbmYwRVAyRWlaME1CeDNaREVnM001bUZocXpBYmFHMjVkY05zSUpCYzdWRGlPY0twa0VNdXZGVVhSbjNpQi14andMU1hSdGZ5VGU4NVZ5WXVEV0hPZHNoRHZiNVNGZU0?oc=5": {
+    "title": "Anthropic Previews Rattle, a Language Built for Proofs - The Defiant",
+    "source": "Google News / The Defiant",
+    "categories": [
+      "社群"
+    ],
+    "reason": "分類回退自功能：議題家在 topics/community-tech-discussions，非功能類（功能記者判定）",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3pRQjBCTExHZlpCSXBiTG1iZDZSdmJYeFNQM21qd2g4SE44SlFvaEtYbUZiclZJck54dnVSd1BHRzJJem1sSzd6c0lNWTlyaEJFZlBiRzJSSFRtTEdMR1RGX1RDbzRMNjRhcWFQbm11ek1xS3RIdnhOa0NMNDAxdzQ4dElQeDBSUVhiVG5DVGg2REUzZnBrNW51S0ZzU2hyNkM5NWszaw?oc=5": {
+    "title": "Lukas Schwab argues Claude API users overpay versus OpenAI on cost per task - news.lavx.hu",
+    "source": "Google News / news.lavx.hu",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/19/datasette-io/": {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "source": "Blog / Simon Willison",
+    "categories": [
+      "社群"
+    ],
+    "reason": "分類回退：分類複核記者判定誤排除，應屬社群工作流模式（Blogroll 收錄即算，不受互動數限制）",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5": {
+    "title": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’ - Ynetnews",
+    "source": "Google News / Ynetnews",
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGFmNF95MnZiQll4WDJaeFJEQkxKVUg0VmVxTTh1cDZvVWNQUkZjdFdpeEZnUjFTdWdMUkxXczM4T2dMUlo4cnFHRlhQYU10ZHNkMllBNmQ5b1VycVN0NEpwTktPUWxTc21kOWpGMVlZUXRsZFU0UmRwdHJqY1hjY2h1U1Njb2RRVzhrb1l1bklJc3gxNTlF?oc=5": {
+    "title": "Better AI Stock for 2027: Nvidia vs. Anthropic - Yahoo Finance",
+    "source": "Google News / Yahoo Finance",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYmhudncwNEZIb240OTBBODFsMWVVVmp1MnU2VmJSaFVGZU9wdUpQSnc3S3lKYzNuWUo4OHFYelp3N0pWU0xYMGRGVk1mdHUyRHNxZlJfTjJEQzh1a1llTl94SWpfdzVrSkcxTTFqblRROWpPY1lzOFpUQWgydzFzVW5NX0lTd3NEcTZzVkxHRzFLYzRudUg4ajQ2LWZqVWR6UTRTekFlZTFwV0g3aTVYNW5MU1RqbWNWeHhISlB6Y2ROVllGM1hNNmhNa0dfVE43WFhQSTRMS214TnFlMzF0VVRNMWFUMmM4SVduYlBQbTFEVHNhVHN2NWQ1RWVxUkhwb0lPem1jaFJlZFU?oc=5": {
+    "title": "Anthropic CEO Amodei rejects a 10% chance that AI will wipe out humanity - TechRadar",
+    "source": "Google News / TechRadar",
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
+    "title": "Quoting Maciej Cegłowski",
+    "source": "Blog / Simon Willison",
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fV2dKVzRTQkNhbnF3RXNuVGlFZkpwWUNZOUVZQ256QXp1YW1pZFU1TXQ4WDNqVDlBNzUxaF9fSHJma2JNd0lLNmgzcHRRbnlTekQ2RDZIX0prZGg5U19zTXFZN2tlSl9zbE92dURUdzZLb0ozSmZ0WQ?oc=5": {
+    "title": "GPT-Live-1.2 Vs Gemini Live Duplex 1 Vs Claude Voice - theoptimist.news",
+    "source": "Google News / theoptimist.news",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXpMS2VnTy1Ed0dPdjRDS1lPei1IcGc1SkdWN19OS3hGOU5nMV9sbkRGV1N1eF84dTZDRm8zRHgzeGpPamc1T3NYWVBDd2N0aFU4Vk41Z29oaUo3dVhtMUVkZzJ4WlRvZmFYSk9MMHN1Rnc2YTE5UnJJZV9PZ3NjT1ZkWEVvbmt0bHM3RGR1dEpxb3N3b0p1a1MzcmRvbVdhSnhKc1Z3?oc=5": {
+    "title": "I stopped using Claude on Windows 11 after trying this AI-first Linux distro - How-To Geek",
+    "source": "Google News / How-To Geek",
+    "categories": [],
+    "reason": "單一媒體標題層級個人體驗文，無具體事實或可查證數字，不具沉澱價值",
+    "note": "",
+    "summary_override": "作者分享改用某款主打 AI 優先的 Linux 發行版後，不再於 Windows 11 使用 Claude 的心得文"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5": {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
+    "source": "Google News / TechCrunch",
+    "categories": [
+      "安全政策",
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5": {
+    "title": "Anthropic AI agents asked for permission 61,435 times in a day - The Jerusalem Post",
+    "source": "Google News / The Jerusalem Post",
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1VrSU51a3dsN29HV2k4Z3VZX3VvZVBRMGFIRjU1TXhhZnpqakNWa3d6V0d2b3Y3Q1dkS1lNR1lQX3RPbkVPM3lPMGJYQkRFSzJzeC1qWHBiQVBqUmRydWNBb3NVZVozRnpYSi1TUEN5S2JUaG1LaHp5ZERnR0RlN2VjOWtLc2dJV0k1VHp3azhDdnZ1b0E?oc=5": {
+    "title": "GitHub 'Fixes' on Codex, Claude Code Issues Push PowerShell Malware - AI Weekly",
+    "source": "Google News / AI Weekly",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5": {
+    "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers - The Information",
+    "source": "Google News / The Information",
+    "categories": [
+      "安全政策",
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3BCOWRpbno3ckdKcTdVQTZtWTlLYU5SQnpDRHE5T0x0aW9rQkVNUU9OMTNENEVWc3M1Q1NYZEgyWWwtRFRwcTVtX29tajdqOENmQ1htR0kzYjdpa2RZU3pOeE9hUlpCRTdTT1Y5Q0xUTHpBVzFnYUU0NTVRSE9LOHlOOUxKQk5Dd1VBeTZuSy1vYkJaMEl2cjdKNGpNTFUz?oc=5": {
+    "title": "Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance",
+    "source": "Google News / Yahoo Finance",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWVV2NmUxV1NZTzBnREotYWJwbjhuX2RWMU16QzBXOVF2X1pJT3h3b0ZabG5qSDZvLVFpenFMSEtIRUh6M0FXbnZoZTFtWnBGeUpwbmkycWdvNkRnb3EwXzNFUVNIR3djNHVSTmh2MXYybUZhcjNJX1NTTm5VbG9CSHgyVEQ0TzBnUklXRHZlY3ZlSW5paFp2VjhFU0wzRlBNVUlWUW52VDZ2alY2Yk5LUnBSU2dEVzZhYm5xTi1WMlY?oc=5": {
+    "title": "Anthropic Just Gave TeraWulf Stock a Real Catalyst. How to Play WULF Shares Here. - Barchart.com",
+    "source": "Google News / Barchart.com",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KbnJ3SlRONnkwc3lDTENZYnVxaXZLSEVjdTgxdHI2ZS0zSmVzeG5IeEU3bzNjbnlsWEdEYjVfMmY5TlczVEpxblJQN3hkWENCeEVNc0F4X05RQ0lBRnNhWEpjSDAzWjdrNXpmcTEyaXhTUGN6Yk9B?oc=5": {
+    "title": "Max Tegmark says one weekend with Claude Code beat five years of physics work - Crypto Briefing",
+    "source": "Google News / Crypto Briefing",
+    "categories": [
+      "人物",
+      "模型"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5": {
+    "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision' - Business Insider",
+    "source": "Google News / Business Insider",
+    "categories": [
+      "安全政策",
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5": {
+    "title": "Perplexity for Mac can now import your Codex and Claude Code setup - 9to5Mac",
+    "source": "Google News / 9to5Mac",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JMFpHcEVXRVZXdzZmcUtNYllvcXQwM1I3ckUwdUMzbWxQcmhNVktHRFR3eFFZMEF3czhaQjJnQW12ckd4TUs3dkl4Wl9DN0F0bFBDdlpHQUlxeE8t?oc=5": {
+    "title": "Anthropic Launches Claude Conjectures With $100 Million in Grants to Advance AI-Driven Scientific Discovery - Oncodaily",
+    "source": "Google News / Oncodaily",
+    "categories": [
+      "商業"
+    ],
+    "reason": "分類回退自模型：00M 研究資助計畫屬資金／策略動作，非模型能力本身（模型記者判定）",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VeG15ZnJqZHVJb2tQeF9SRndJUEFFR3BWVXZva2JGRXF0WUlicXN4QXJ4OHF4eVNpdld5RkRCM0tpTWptY3daYWJsaUEzMEloWWRLSVk0TjlRcE85a1hLbEtlU2ExX28yRVE?oc=5": {
+    "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch - The New Stack",
+    "source": "Google News / The New Stack",
+    "categories": [
+      "社群"
+    ],
+    "reason": "分類回退自功能：議題家在 topics/community-tech-discussions，非功能類（功能記者判定）",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5": {
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware - BleepingComputer",
+    "source": "Google News / BleepingComputer",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5": {
+    "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
+    "source": "Google News / Axios",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5": {
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk - Interconnects AI",
+    "source": "Google News / Interconnects AI",
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOekE0MC1XeGNuWnBCbmlWNng5cVV2SkVFcFJhOG52V09LOFFKNWRSaGprSDhQaGdnbDVpWEEzSkhVcldGVnR6Slp4SUNWVU1WWkkwRV9falpqU0p1bUdQOEJUeTV4LTJQTlRCb0o1TThoR0ltX3F6eFlKUFJKbjFoNC02SW9sOEl1aXJVWDJ3?oc=5": {
+    "title": "I quit Anthropic because I’m terrified AI will eventually kill us all - The i Paper",
+    "source": "Google News / The i Paper",
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUc3SG1MYm9fZkRPS3d5dXVkZmh4M0VCY2dxbmtabTRma3FGMzJSX1RKa3RkQ1pzM051UUJpNFFfa2haZzVvaXI4T0FSVV9XZGIwR0N6bVNOX25ZdjJIeUZMQVloOWtGTE9xOFJhYmNCOFY5azNBaTdPUUxiQ3JTVTd0Q200SFRLN1JCQlZjZW1tNHZlQXVTX2NDLTg4djJlcEdKa042QQ?oc=5": {
+    "title": "A Man Has Been Starving Himself Outside Anthropic’s Headquarters for Almost a Month - Futurism",
+    "source": "Google News / Futurism",
+    "categories": [
+      "安全政策",
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dEWE5YVk9paTRDUmJkRXhuU19jcVM2X2U3a0FtRzY2MVZwbDZrVk1jbjJhMlRwNGNVMDBOMGpMdkJGNW5rbWZZMjJWOEJwUEVBTGNLOWRRUTlaU011dWg1NmxsbWtjbG9lNW15TU9RMmJSVm9OSTBZc0Z3UUlSYkw4TW9pVmxiM2pPN1Nn?oc=5": {
+    "title": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock - Investor's Business Daily",
+    "source": "Google News / Investor's Business Daily",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdU5Cc1I1TGhsNDhCdTZRZDlWNzI0M1J2WXpkTGk3VWQwNUp2NnJyTGxRNV9OVUJ6YjFOTE9XaVZra0RBbzhrd3F3U1Y0X0NuTGp4SURSS2kxN0dxZV9Wc0M0QWNsMVNsVzFwWGlZMV9DYjRjRUFtekU5TGtzOXd6WTBvamF5aUpjMzQ4cHo3RHY0aW9WMnVtN2RpaG4?oc=5": {
+    "title": "Grok vs Claude: $2/$6 vs $8/$40 Per Million Tokens - shattered.io",
+    "source": "Google News / shattered.io",
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": ""
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczhGckQyZ0ZrSGZXNGZFRm1VbG9GbXRQTkxqbWVIcHpNMTFnWXNBbjZnaFpVXzNQZ1QyUFpkZDhFMlVKdmhMZDFyXy10MW5BUzdlcUZ5cGFpWkc5aDBoRHV4NzBCMFQtOXRhMVY5amplRzBwUDR4WjNadW50QzFZZjZQZENPWUZISUJCTU5jblAyVDRCM2haUXNIakJnMUFsSkNXRVBpRUF0Q0hjclJxWGJWaFRiWk10T1ZB?oc=5": {
+    "title": "I used Claude Code to do something I had no talent for, and it changed how I think about creativity - XDA",
+    "source": "Google News / XDA",
+    "categories": [],
+    "reason": "個人心得文、標題層級、無具體事實，不具沉澱價值",
+    "note": "",
+    "summary_override": "作者分享用 Claude Code 完成自己原本沒天份做的事、因而改變對創造力看法的心得文"
+  }
+}

@@ -2,17 +2,17 @@
 page: "entities/claude-workspace-suite"
 kind: "entity"
 type: "feature"
-status: "beta（Sheets 為 beta；Whiteboards 2026-12-17 起轉正式版；Claude Data 全功能含認證查詢與即時分享皆已正式發布）"
+status: "正式發布（Whiteboards 2026-12-17、Sheets 2026-12-17 起轉正式版並開放 Free 方案；Claude Data 全功能含認證查詢與即時分享皆已正式發布）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-18"
-status_main: "beta"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
+status_main: "active"
 matrix_role: "功能"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 14
 attribution_count: 3
 attribution_last: "2026-12-18"
@@ -30,22 +30,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 Anthropic 在 Claude 內建的三項團隊協作功能：共用白板、試算表與接資料的儀表板，2026-11 推出。
 
 **類型：** feature
-**狀態：** beta（Sheets 為 beta；Whiteboards 2026-12-17 起轉正式版；Claude Data 全功能含認證查詢與即時分享皆已正式發布）
+**狀態：** 正式發布（Whiteboards、Sheets 2026-12-17 起轉正式版；Sheets 含 Free 方案；Claude Data 全功能含認證查詢與即時分享皆已正式發布）
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（產出物；含 Whiteboards、Sheets、Data）
 **別名：** Claude Whiteboards, Claude Sheets, Claude Data, Claude Dashboards
 **首次出現：** 2026-11-10
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **最新動態**（2026-12-18）
-> Help Center release notes 12-17 新增兩條：Claude Whiteboards 轉正式版（GA）；Claude Data 的認證查詢（certified queries）與即時分享（live sharing）亦轉正式版。官方未附範圍細節。
+> **最新動態**（2026-12-20）
+> Claude Sheets 經官方 Changelog 確認 2026-12-17 起轉為正式發布，含 Free 方案在內所有方案皆可用；Whiteboards、Claude Data（含認證查詢、即時分享）同日已轉正式版，三項協作功能現時全數脫離 beta。
 
 ---
 
 ## 現況
 
-- **12-17 新增兩條官方 release notes**：Claude Whiteboards 轉正式版（GA）；Claude Data 的認證查詢與即時分享亦轉正式版——此前這兩項是 Claude Data 本體轉正式版（11-11）後仍留在 beta 的部分，現已補齊；官方未附範圍細節，待補。
+- **Claude Sheets 2026-12-17 起轉正式發布**（[Changelog](https://claude.com/changelog/claude-sheets-is-generally-available)，2026-12-20 查證）：含 Free 方案在內所有方案都能請 Claude 建立試算表、預算表或財務模型並與團隊一起編輯；此前僅見 Whiteboards／Data 轉正公告，Sheets 本身今日補上。
+- **12-17 另有兩條官方 release notes**：Claude Whiteboards 轉正式版（GA）；Claude Data 的認證查詢與即時分享亦轉正式版——此前這兩項是 Claude Data 本體轉正式版（11-11）後仍留在 beta 的部分，現已補齊；官方未附範圍細節，待補。
 
 官方文章（[Claude Whiteboards, Claude Sheets, and Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data)）把三項功能一起介紹：Whiteboards 與 Sheets 以 beta 推出，原 Claude Dashboards 轉正式版並更名 Claude Data。三項所有付費方案都能用，網頁、桌面、手機都有（2026-11-14 查證）。
 
@@ -56,7 +57,7 @@ Anthropic 在 Claude 內建的三項團隊協作功能：共用白板、試算�
 | 功能 | 狀態 | 做什麼 | Team／Enterprise 預設 |
 |------|------|--------|------|
 | Claude Whiteboards | 正式版（12-17 起） | 團隊與 Claude 共用的腦力激盪白板 | 開／關 |
-| Claude Sheets | beta | Claude 陪你建、改的試算表 | 開／關 |
+| Claude Sheets | 正式版（12-17 起，含 Free 方案） | Claude 陪你建、改的試算表 | 開／關 |
 | Claude Data | 正式版（認證查詢、即時分享 12-17 起亦轉正式版） | 問公司資料，做認證指標與共用儀表板 | 開／11-20 起開 |
 
 - **Claude Data 前置條件**：先接資料 connector（資料倉儲或 CRM）；Dashboards 時期支援的來源清單見 [[entities/claude-design#Claude Dashboards 與 Claude Motion（beta，2026-10-08 發布）]]。
@@ -69,7 +70,7 @@ Claude Meetings 是另一條產品線，不列為三件組（Whiteboards／Sheet
 
 ## 時間線
 
-- 2026-12-17：Help Center release notes 新增兩條：Claude Whiteboards 轉正式版（GA）；Claude Data 認證查詢與即時分享轉正式版（官方未附範圍細節）
+- 2026-12-17：Claude Sheets 轉正式發布，含 Free 方案（[Changelog](https://claude.com/changelog/claude-sheets-is-generally-available)，2026-12-20 補查）；同日 Help Center release notes 另記兩條：Claude Whiteboards 轉正式版（GA）；Claude Data 認證查詢與即時分享轉正式版（官方未附範圍細節）
 - 2026-11-15：ZDNET 實測稱 Claude Sheets 在四方面比用 Google Sheets 連接器更好用，具體四項與測試方法未載（僅標題可用）。
 - 2026-11-15：確認 Enterprise 預設值：Claude Data 11-20 起預設開，Whiteboards、Sheets 預設關（取自官方文章，非 11-19）
 - 2026-11-11：官方文章發布，HN 273 分；Dashboards 轉正式版更名 Claude Data
@@ -94,6 +95,7 @@ Claude Meetings 是另一條產品線，不列為三件組（Whiteboards／Sheet
 
 ## 參考來源
 
+- [Claude Changelog：Claude Sheets is now generally available](https://claude.com/changelog/claude-sheets-is-generally-available)（2026-12-17，2026-12-20 查證）
 - [官方文章：Claude Whiteboards, Claude Sheets, and Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data)（2026-11-11，2026-11-14 查證）
 - [官方說明中心：Get started with Claude Dashboards](https://support.claude.com/en/articles/17454700-get-started-with-claude-dashboards)（2026-10-11 取得）
 - [[news/2026-11-10]]
@@ -102,5 +104,5 @@ Claude Meetings 是另一條產品線，不列為三件組（Whiteboards／Sheet
 
 ## 歷史記錄
 
-- 2026-12-17：Claude Whiteboards 轉正式版；Claude Data 認證查詢與即時分享轉正式版（[Help Center release notes](https://support.claude.com/en/articles/12138966-release-notes)）
+- 2026-12-17：Claude Sheets 轉正式發布，含 Free 方案（[Changelog](https://claude.com/changelog/claude-sheets-is-generally-available)）；Claude Whiteboards 轉正式版；Claude Data 認證查詢與即時分享轉正式版（[Help Center release notes](https://support.claude.com/en/articles/12138966-release-notes)）
 - 2026-11-15：自 [[entities/claude-design]] 分出獨立頁；補 Enterprise 預設開關與 11-20 倒數

@@ -3,8 +3,8 @@ page: "topics/community-integrations"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/community-tech-patterns"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **新增免金鑰 X/Twitter 讀取工具，同時提供 skill／MCP／CLI 三種介面**（2026-12-19）
-> escape9th/x-post-reader：免登入免金鑰讀取 X/Twitter 貼文、討論串與搜尋；GitHub Search 318 星。
+> **新增影片理解工具：`/watch` 指令讓 Claude 看 YouTube／Loom／MP4 並附時間戳記回答**（2026-12-20）
+> clipy-recorder/claude-watch-video：免帳號，於 Claude Code（或 Codex、Cursor）內用 `/watch` 指令讀影片並回答問題，答案附時間戳記；GitHub Search 515 星。
 
 ---
 
@@ -59,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### clipy-recorder/claude-watch-video：讓 Claude 在 Claude Code（或 Codex、Cursor）內用 `/watch` 指令看 YouTube／Loom／MP4，答案附時間戳記（2026-12-20）
+
+- **主線：** —
+- **核心模式：** 免帳號註冊，在 Claude Code（或 Codex、Cursor）內用 `/watch` 指令讀取 YouTube 影片、Loom 連結或 MP4 檔案，Claude 可針對影片內容回答問題並附上時間戳記；底層由 Clipy 提供服務；GitHub Search 515 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「讓 agent 讀影片內容」的輸入型整合取向——既有做法多接生產力服務、社群平台或垂直 API（如同日 x-post-reader 免金鑰讀 X/Twitter），本則把影片這種非文字媒介轉成帶時間戳記的可查詢內容；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（515★），無 forks／issues／近期 commit 佐證可查，未另行查證；免帳號使用是否有速率限制或影片長度上限未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/clipy-recorder/claude-watch-video)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 #### escape9th/x-post-reader：免登入免金鑰讀 X/Twitter 貼文，同時提供 skill／MCP／CLI 三種介面（2026-12-19）
 

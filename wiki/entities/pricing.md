@@ -32,13 +32,12 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-19）
-> - **撞上限後選項更新**：官方說明中心新增升級方案立即生效、usage credits 可不中斷繼續用；週用量上限觸發時 Claude Duet 晨間簡報與 check-in 會暫停
-> - **Project tags 轉為正式發布（GA）**：適用符合資格的 Enterprise 組織；Claude for Government 同批新增用量與預估花費檢視（beta），詳見 [[entities/pricing#當前生效的計費規則]]
+> **最新計費政策異動**（2026-12-20）
+> - **《How do usage and length limits work?》新增「What is the Ultra plan?」專節**：查證後確認該節僅連結既有 Ultra 方案說明頁，未內嵌新規則文字；頁面本身仍重申「驗證 Ultra 帳號無 5 小時上限」，與下方方案表既有記載一致，非新增規則。同日移除舊版 Fable 5.2 上市優惠段落。詳見 [[entities/pricing#當前生效的計費規則]]
 
 ## 現況
 
@@ -63,7 +62,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 | 方案 | 月費 | 訂閱內含 | 需另計費 | 可領優惠 | 你該做的動作 |
 |------|------|---------|---------|---------|------------|
-| Free | $0 | 基本額度；含 Design／Slides／Docs，不含 Opus | — | — | 09-14 起週配額 +25% 不適用本方案 |
+| Free | $0 | 基本額度；含 Design／Slides／Docs／Sheets，不含 Opus | — | — | 09-14 起週配額 +25% 不適用本方案 |
 | Pro | $20（年繳 $17／月）| 全模型，**Fable 旗艦除外**（免另計費最強為 Opus 5.5）| **Fable 5／5.1** — $10/$50 per Mtok，走 usage credits | 無月度 API credits | 至 `Settings > Usage` 確認 auto-reload 未開 |
 | Max | $100 | Pro 的 5 倍用量；**旗艦（Fable 5／5.1）上限為週用量 50%** | 超出後走 usage credits | 每月 $100 API credits | 留意旗艦誤要求購點問題（見 [[entities/pricing-incidents]]）|
 | Ultra（原 Max 20x） | $200 | 每週 Pro 的 10 倍用量、驗證帳號無 5 小時上限；旗艦上限同 Max | 同上 | 每月 $200 API credits | 用量上限集體訴訟進行中（訴的是 Max 20x 時期的宣稱） |
@@ -75,6 +74,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 ### 方案細節
 
+- **Claude Sheets 全面開放，含 Free 方案在內（2026-12-17 Claude Changelog）**：任一對話皆可請 Claude 建立 tracker、預算表或財務模型，使用者、團隊與 Claude 可共同編輯；與下條 12-18 頁面 diff（移除 beta 標示）屬同一次 GA，本條補上「含 Free」的明確出處（[Claude Changelog](https://claude.com/changelog/claude-sheets-is-generally-available)）
 - **Plans & Pricing 頁正式收錄 Claude Sheets、Claude Motion，Whiteboards／Motion 的「(beta)」標示消失（2026-12-18 diff 偵測）**：對應官方同日公告兩者轉為正式發布，計費規則是否因此變動未載，沿革見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **Claude profiles／用戶名稱（beta）擴大至 Max 方案（2026-12-15）**：原僅 Ultra 可用，Max 訂閱戶現可設 @用戶名並於 claude.ai/u/你的用戶名 分享 artifacts（[Claude Changelog](https://claude.com/changelog/claude-profiles-on-max-plans)）
 - **Plans & Pricing 頁新增「Claude Duet」段落（private beta，邀請制，2026-12-10）**：內含於 Pro、Max、Ultra、Team 方案，與其他 Claude 用量共用同一份方案上限，無獨立配額或額外計費（[claude.com/pricing](https://claude.com/pricing)，diff 偵測）
@@ -188,6 +188,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
+- **2026-12-20 官方說明中心 diff 偵測｜新增「What is the Ultra plan?」段落、移除 Fable 5.2 上市優惠段落**：查證確認新段落僅連結既有 Ultra 說明頁，非新規則（詳見上方 callout）（[說明中心](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-20）
 - **✅ 2026-12-18 Claude Changelog｜Project tags 轉為正式發布（GA）**：符合資格的 Enterprise 組織可依既有代碼標記 project、對話與 session 並依標籤看多數花費；資格門檻與涵蓋範圍未載（[Claude Changelog](https://claude.com/changelog/project-tags-is-now-generally-available)）
 - **✅ 2026-12-18 Claude Changelog｜Claude for Government 新增用量與預估花費檢視（beta）**：組織擁有者可開 Breakdown 分頁依成員、產品、模型細看並下載 CSV，同樣數字也可經 Analytics API（beta）拉出；功能免費，純可視化工具（[Claude Changelog](https://claude.com/changelog/government-usage-and-spend-views)）
 - **✅ 2026-12-19 官方說明中心 diff 偵測｜撞上限後選項更新**：升級方案新上限立即生效；開 usage credits 可不中斷繼續用；撞週限時 Claude Duet 晨間簡報與 check-in 暫停（恢復條件未完整載明）（[說明中心](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-19）

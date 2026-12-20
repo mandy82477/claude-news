@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-12-17
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **記憶與知識管理添「只檢索目前還成立狀態」取向：Membrick**（2026-12-17）
-> RooAGI/Membrick 持久記憶層，讓 coding agent 檢索時只拿到當下還成立的狀態、不用重新翻全部歷史，511 星。
+> **記憶與知識管理添求職場景應用：markdown＋git＋skill 撐起跨 session 記憶**（2026-12-20）
+> dev.to 作者分享十週求職期間靠一份 markdown 檔＋git＋幾個 skill 撐起跨 session 記憶，拿到 offer（293 次 commit）。
 
 ---
 
@@ -66,6 +66,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### Job hunting with Claude Code：十週求職、293 次 commit、一份 offer——靠 markdown 檔＋git＋幾個 skill 撐起跨 session 記憶（2026-12-18）
+
+- **主線：** —
+- **核心模式：** dev.to 作者分享十週求職過程使用 Claude Code 的經驗：用一份 markdown 檔記錄求職狀態、git 版控留下歷史紀錄、再搭配幾個 skill，讓原本每個 session 之間會忘記一切的 agent 維持跨 session 的連續性記憶，最終拿到一份 offer，累積 293 次 commit。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧一個「markdown＋git 當記憶後端、用在非程式碼任務（求職）」取向——既有做法多鎖定程式碼專案記憶，本則搬到求職這個非典型任務；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** dev.to 5 讚，依本類別規則以內容判斷而非讚數；具體 markdown 檔案結構、幾個 skill 各自的功能與踩雷細節僅標題與摘要可用，原文細節未載。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/chuckm/job-hunting-with-claude-code-ten-weeks-293-commits-and-an-offer-3kk3)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者第一手經驗分享，尚無其他使用者複現回饋）
 
 #### RooAGI/Membrick：coding agent 用持久記憶層，專注檢索「目前還成立」的狀態而非全部歷史（2026-12-17）
 

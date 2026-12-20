@@ -3,8 +3,8 @@ page: "topics/community-skills"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/community-tech-patterns"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **新增建築／不動產／職場策略領域 skills 合輯**（2026-12-19）
-> AlpacaLabsLLC/skills-for-architects：Claude Code skills 合輯鎖定建築、不動產與職場策略領域，輸入 /skill-name 即可叫用；GitHub Search 502 星。
+> **新增醫學論文寫作 skills 合輯；dev.to 實測：AI reviewer 貴 25 倍卻比寫死規則更不準**（2026-12-20）
+> duyunzhoudyz/dyz-med-paper-skills：32 個技能覆蓋 PubMed 檢索至審稿修回，GitHub Search 518 星；dev.to 作者實測 AI reviewer 驗收測試 10 次有 7 次誤判 PASS，換成寫死範圍規則後全部正確。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
@@ -101,6 +101,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### duyunzhoudyz/dyz-med-paper-skills：面向中國醫生與醫學研究生的醫學論文寫作 skills，32 個技能涵蓋 PubMed 檢索至審稿修回（2026-12-20）
+
+- **主線：** —
+- **核心模式：** 一套醫學論文寫作 Agent Skills，32 個技能覆蓋 PubMed 文獻檢索、統計分析、中英文寫作、選刊投稿與審稿修回，適用 Claude Code 與 Codex；GitHub Search 518 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「醫學論文寫作全流程」取向，與同日 skills-for-architects（建築／不動產）等垂直領域合集同類；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（518★），無 forks／issues／近期 commit 佐證可查，未另行查證；32 個技能的個別品質與實際採用回饋未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/duyunzhoudyz/dyz-med-paper-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊合輯，尚無社群採用回饋數據）
+
+#### dev.to：QA agent 的 AI reviewer 跑一次貴 25 倍，卻比一條寫死的數值範圍規則判得更不準（2026-12-20）
+
+- **主線：** —
+- **核心模式：** 作者的 QA agent 原本用 AI reviewer 驗收測試結果，一次成本 $0.133（對比固定規則 $0.005，貴 25 倍），且在 10 次本該判失敗的測試中有 7 次誤判 PASS；換成一條寫死的數值範圍規則後，10 次全部正確判定失敗。
+- **與既有模式的關係：** 補上「可靠性測試」一個「AI reviewer 當品質把關不如寫死規則」的量化對照案例——與既有「測試通過不等於功能完成」已吵出共識的方向一致，補上成本與準確度的具體數字；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** dev.to 第一手實測（依規則以內容判斷，非讚數，14 讚），附具體成本與誤判次數；測試任務的實際內容與範圍規則的寫法細節未見完整報導（細節未載）。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實測，尚無第三方覆核）
 
 #### AlpacaLabsLLC/skills-for-architects：建築、不動產與職場策略領域的 Claude Code skills 合輯（2026-12-19）
 

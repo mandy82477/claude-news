@@ -34,11 +34,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Nvidia 投資 Anthropic；他多次公開評論 Anthropic 的 AI 安全主張
 **首次出現：** 2026-08-27
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **今日動態**（2026-12-12）
-> Fortune：黃仁勳與 Anthropic 共同創辦人 [[entities/daniela-amodei|Daniela Amodei]] 持續在晶片賣中國議題上角力，即便 Nvidia 已投資 Anthropic 100 億美元（僅標題可用）。
+> **今日動態**（2026-12-20）
+> Crypto Briefing：黃仁勳公開反對限制 AI 研究，適逢 Anthropic 因限制 Claude 使用範圍面臨反彈；僅標題可用，具體發言未載。
 
 > **「後悔」脈絡已查實**（2026-08-26，2026-09-20 查證）
 > 黃仁勳於 Nvidia 2026 會計年度第二季財報電話會議原話：「I think the only regret that I have is that I didn't invest more and sooner.」——後悔的是投得太少、太晚（錯失更大獲利），而非投資規模本身帶來風險；[CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html) 等媒體同日報導。
@@ -50,9 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-2026-12-12，Fortune 報導黃仁勳與 Anthropic 共同創辦人 [[entities/daniela-amodei|Daniela Amodei]] 持續在「晶片賣不賣中國」議題上角力，即便 Nvidia 已投資 Anthropic 100 億美元；具體角力內容未見報導（僅標題可用，詳見 [[entities/daniela-amodei]]）。
-
-2026-09-29 的白宮午宴（Trump 與約 24 位科技 CEO；Bloomberg 當日預告黃仁勳偕同 Amodei 赴會）後，黃仁勳等人質問 Amodei 為何公開言論如此警世；Amodei 回應大意是「誠實很重要」。這是華爾街日報 10-03 的報導，經 Yahoo Finance、TNW 轉述，TNW 註明未獨立查證，回應為轉述非逐字；完整脈絡見 [[entities/dario-amodei]]。
+2026-12-20，Crypto Briefing 報導黃仁勳公開反對限制 AI 研究，時機正值 Anthropic 因限制 Claude 使用範圍面臨反彈；報導僅標題層級，黃仁勳完整發言未附。
 
 ## 相關議題
 
@@ -64,6 +62,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 參考來源
 
+- [Jensen Huang opposes AI restrictions as Anthropic faces backlash over Claude limits - Crypto Briefing](https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbmhmZzJoZ2lCXzJjOGlkc2ZkeFE0V2d0Q2xfeXZvaENWYUdGdjJ4NUJLdy12YUU5QVAxMVhtMms2bjBGLVRreXhPMVFvRG1HQkpKTkpNS2VERkM5WTBCR0JxaGE1cHRKX2pkOVNLeVEyQm5LZHRlMnIzYTE0dWc?oc=5) — Google News／Crypto Briefing，2026-12-20 06:26 UTC（僅標題可用）
 - [Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China - Fortune](https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5) — Google News／Fortune，2026-12-12 10:17 UTC（僅標題可用）
 - [Nvidia's Jensen Huang, Other CEOs Privately Confront Anthropic's Dario Amodei Over AI Doomsday Warnings](https://finance.yahoo.com/technology/ai/articles/nvidias-jensen-huang-other-ceos-213019720.html) — Google News／Yahoo Finance，2026-10-02
 - [Nvidia, Anthropic CEOs to Attend Trump Meeting on AI Risks](https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3lickZOd2RkR1RET0xHZmhBNjhkTDdGeEN1SVBHUkZlZl81Vm9xbFFrR2ZFbFFVbWVzbkc1aTMyS1ZYWTJBTUdKZWFENllXdkY4R1d0ajhVbWJ4UldKVlRkMEdwak5aMkE5TmZCTVhHcF9CQkRCQno2SmtDejd1LTZyOVhGWlhBRlBWenI4LUduZk9RSlJ1OFp4SUcwMm5BU3pNYnZkTDRERXVFQ2Y4endQbGg?oc=5) — Google News／Bloomberg，2026-09-29
@@ -74,6 +73,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 歷史記錄
 
+- 2026-12-20：Crypto Briefing 報導黃仁勳公開反對限制 AI 研究，時機正值 Anthropic 因限制 Claude 使用範圍面臨反彈，報導僅標題層級（來源：Google News／Crypto Briefing）
 - 2026-12-12：Fortune 報導黃仁勳與共同創辦人 [[entities/daniela-amodei|Daniela Amodei]] 持續在「晶片賣不賣中國」議題上角力，Nvidia 已投資 Anthropic 100 億美元（算力夥伴見 [[topics/anthropic-partnerships-compute]]）；僅標題可用（Google News／Fortune）
 - 2026-10-03：華爾街日報報導（Yahoo Finance、TNW 轉述）：09-29 白宮午宴後，與其他 AI 業者主管質問 Amodei 為何公開言論如此警世，Amodei 回應大意是「誠實很重要」；完整脈絡見 [[entities/dario-amodei]]（來源：Google News／Yahoo Finance、TNW）
 - 2026-09-29：白宮午宴；Bloomberg 當日預告將偕同 Amodei 赴會、聚焦 AI 風險，與上列 10-03 報導為同一場（來源：Google News／Bloomberg）

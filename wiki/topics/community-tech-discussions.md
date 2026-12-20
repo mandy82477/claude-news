@@ -3,8 +3,8 @@ page: "topics/community-tech-discussions"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **Anthropic 新語言 Rattle 研究預覽掀社群驗證：「已驗證」parser 被抓到三個 bug，同台冒出競爭語言 Cinch**（2026-12-19）
-> 獨立研究者在 Anthropic 稱已形式驗證的 Rattle parser 中找到三個語法 bug（HN 462 分）；同日另一開發者藉機宣布推出方向相近的競爭語言 Cinch（HN 653 分）。
+> **Anthropic 禁科研訓練引爆社群今日最大反彈**（2026-12-20）
+> HN 推文串稱 Anthropic「正成為科學自由最大威脅」衝上 2,408 分，生醫博士後實測回報 Opus 5.5 拒答「生物相關」程式碼（HN 1,454 分），抵制網站 dumpclaude.com 即時記錄取消訂閱金額。
 
 ---
 
@@ -156,8 +156,10 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 | 討論主題 | 首見 · 最後動態 | 當時熱度 | 模式 | 核心論點 | 衍生 |
 |---------|------|------|------|---------|------|
+| Anthropic 全面禁止 Claude 用於 LLM 預訓練研究引爆社群反彈：抵制網站上線、生醫研究者回報 Opus 5.5 拒答 | 2026-12-19 · 2026-12-20 | 🔥🔥🔥🔥🔥 | ☄️閃現 | HN 推文串 2,408 分稱 Anthropic「威脅科學自由」；生醫博士後回報 Opus 5.5 拒答生物相關程式碼（HN 1,454 分）；TechCrunch 同日追問動機 | dumpclaude.com（抵制追蹤站） |
 | Ask HN：Anthropic 限制預訓練研究後，怎麼幫開源模型追上 | 2026-12-19 · 2026-12-19 | 🔥🔥🔥 | ☄️閃現 | 提問建議改研究訓練／推論效率；留言反駁效率成果閉源也會受惠，追平空間存疑；HN 220 分（2026-12-19） | — |
-| Anthropic 新語言 Rattle 研究預覽掀驗證：「已驗證」parser 遭抓三個 bug，同台冒出競爭語言 Cinch | 2026-12-18 · 2026-12-18 | 🔥🔥🔥 | ☄️閃現 | 獨立研究者揪出形式驗證 parser 的語法層 bug；同日另一開發者宣布競爭語言 Cinch；HN 462＋653 分（2026-12-18） | — |
+| Simon Willison 引述 Maciej Cegłowski：用過 AI coding assistant 寫程式的人與只在文字上接觸過的人，對 AI 是否具變革性判斷兩極化 | 2026-12-19 · 2026-12-19 | 🔥 | ☄️閃現 | 寫過程式或處理過資料者幾乎都被說服 AI 具變革性；只在文字上接觸過者（人文社科為主）傾向視為過度炒作（具名表態，無社群延燒） | — |
+| Anthropic 新語言 Rattle 研究預覽掀驗證：「已驗證」parser 遭抓三個 bug，同台冒出競爭語言 Cinch | 2026-12-18 · 2026-12-20 | 🔥🔥🔥 | 🌊延燒 | 獨立研究者揪出形式驗證 parser 的語法層 bug；同日另一開發者宣布競爭語言 Cinch；HN 462＋653 分（2026-12-18）；The Defiant／The New Stack 續報（2026-12-20） | — |
 | Go SDK 讓二進位檔暴增 75MB：作者拆解死碼淘汰為何對 Anthropic／OpenAI SDK 失效 | 2026-12-15 · 2026-12-15 | 🔥🔥🔥 | ☄️閃現 | Go 專案串兩家官方 SDK 編譯檔暴增 75MB，死碼淘汰對兩者皆失效；HN 229 分（2026-12-15） | — |
 | Armin Ronacher〈A Language For Nobody〉：延伸「為 agent 設計語言」思考，若讀者是 agent 而非人該怎麼走 | 2026-12-13 · 2026-12-13 | 🔥 | ☄️閃現 | 延續先前談 agent 專用語言的文章，進一步思考語言讀者若是 agent、設計方向該如何調整；具名表態，無社群延燒（2026-12-13） | — |
 | Ask HN：Anthropic 為何不直接推出讓 PM／EM／工程師協作的「軟體工廠」訂閱 | 2026-12-11 · 2026-12-11 | 🔥 | ☄️閃現 | 作者提問為何不乾脆推出票證轉程式碼訂閱服務，取代各家自行拼湊的系統；留言類比「Google 為何不乾脆接管 SaaS」；HN 27 分，2 個來源（2026-12-11） | — |
@@ -208,6 +210,32 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 逐則原始筆記，最新的月份在最上面。回響符號：📝 是支持或反駁的後續說法，🧪 是有人真的去測了。❓ 表示這一則有事實還沒查實，🔎 表示查過官方但官方沒寫；`⟨Q-01⟩` 這種編號指向該月最下方的「懸置細節」。
 
 ### 2026-12
+
+#### Anthropic 新語言 Rattle 持續獲媒體跟進：The Defiant 報導研究預覽、The New Stack 呼應「已驗證」parser 三個 bug 發現（2026-12-20）
+
+- **來源：**
+  - 「Anthropic Previews Rattle, a Language Built for Proofs」（Google News／The Defiant）；[原文](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Fc1M5NlVRd2NNVS1fRmc2TGtDdTlKamJmYzk2OFhiV3F6dENZTGsxbmYwRVAyRWlaME1CeDNaREVnM001bUZocXpBYmFHMjVkY05zSUpCYzdWRGlPY0twa0VNdXZGVVhSbjNpQi14andMU1hSdGZ5VGU4NVZ5WXVEV0hPZHNoRHZiNVNGZU0?oc=5)
+  - 「Anthropic built a programming language to verify AI-generated code — but there's a catch」（Google News／The New Stack）；[原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE5VeG15ZnJqZHVJb2tQeF9SRndJUEFFR3BWVXZva2JGRXF0WUlicXN4QXJ4OHF4eVNpdld5RkRCM0tpTWptY3daYWJsaUEzMEloWWRLSVk0TjlRcE85a1hLbEtlU2ExX28yRVE?oc=5)
+- **核心論點：** 兩篇 Google News 轉引報導延續 12-18 的 Rattle 研究預覽話題：The Defiant 以標題報導 Anthropic 推出用於驗證 AI 生成程式碼的新語言（僅標題可用，具體內容未載）；The New Stack 稱 Rattle「立意良好但有實際限制」，呼應 12-18 條目中獨立研究者在「已驗證」parser 抓到三個 bug 的發現。
+- **收斂結論：**（無）兩篇皆為標題層級的媒體轉述，未附新的技術細節或 Anthropic 官方回應；僅確認該話題跨媒體持續擴散。
+
+#### Anthropic 全面禁止 Claude 用於 LLM 預訓練研究引爆社群史上最大反彈：HN 推文衝 2,408 分、生醫研究者回報 Opus 5.5 拒答、抵制網站上線（2026-12-19）
+
+- **來源：**
+  - 「Anthropic is becoming one of the greatest threats to scientific freedom」（Hacker News，2,408 分）；[原文](https://twitter.com/mark_k/status/2134189805395120497)
+  - 「Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code」（Hacker News，1,454 分）；[原文](https://news.ycombinator.com/item?id=50968353)
+  - 抵制網站「Cancel Claude and Keep AI Research Open」（HN Repo Bridge，259 分）；[原文](https://dumpclaude.com/)
+- **核心論點：** HN 推文串稱 Anthropic「正成為科學自由最大威脅之一」；同日生醫研究博士後回報 Opus 5.5 拒絕處理人類血球細胞深度學習程式碼；抵制網站 dumpclaude.com 上線，記錄使用者自報取消訂閱金額與「下載盜版書卻不開放模型權重」等言行不一指控。
+- **關鍵回響：**
+  - 📝 補充：同日 NPR／Hacker News 報導前員工指控 OpenAI 與 Anthropic 皆「把贏過安全擺優先」（334 分，2 個來源），呼應本則「言行不一」的指控方向；[原文](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
+  - 📝 延伸：同日另一討論串（Ask HN）問社群能怎麼幫開源模型補研究空缺，見本月份下方條目
+- **收斂結論：**（無）三則同日事件互為同一爭議的不同切面（抵制行動、實測影響、員工指控），尚無 Anthropic 官方對禁用範圍與申訴管道的回應；安全面判讀另見 [[topics/ai-agent-safety]]。
+
+#### Quoting Maciej Cegłowski：Simon Willison 引述——用過 AI coding assistant 寫程式的人與只在文字上接觸過的人，對 AI 是否具變革性判斷兩極化（2026-12-19）
+
+- **來源：** Blog／Simon Willison（引述 Maciej Cegłowski）；[原文](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
+- **核心論點：** Simon Willison 引用 Maciej Cegłowski 的觀察：有沒有實際用 AI coding assistant 寫過程式或處理過資料，會讓人對這項技術是否具變革性的判斷出現明顯分歧——寫過程式或處理過資料的人幾乎都被說服 AI 具變革性，只在文字上接觸過的人（人文社科背景為主）則傾向視為過度炒作、能把文字弄得花俏的引擎。
+- **收斂結論：**（無）具名表態，無社群延燒；本則談的是「有沒有動手做過」這個認知分歧的成因本身，與本頁既有軸線皆不同。
 
 #### Ask HN：Anthropic 限制預訓練研究後，社群討論「要怎麼幫開源模型追上」（2026-12-19）
 

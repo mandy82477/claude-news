@@ -30,13 +30,16 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-09-05
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-16
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-16）
+> **最新判讀**（2026-12-20）
+> - **shattered.io：Grok 與 Claude API 定價對比，$2/$6 比 $8/$40 每百萬 token**：僅標題層級，比較的 Claude 模型版本未附（見 [[topics/market-signals-customers]]）。
+>
+> 前一輪（2026-12-16）：
 > - **Axios：多州政府對 OpenAI、Anthropic 提訴求法院叫停前沿 AI 開發**：僅標題層級，具體州別與法律依據未附（見 [[topics/market-signals-legal]]）。
 > - **Anthropic 官方：METR 已嵌入公司內部，呼籲 2027 年前立法強制全產業跟進**：官方一手，內嵌評估者機制首次從公告推進到實際運作（見 [[topics/market-signals-legal]]）。
 > - **Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚**：僅標題層級；媒體稱為 Macquarie Technology 雪梨租約，非 Western Downs 同案（見 [[topics/market-signals-compute]]）。
@@ -177,7 +180,7 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 | IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-15 Yahoo Finance：鎖定期解禁前股價回升，與 OpenAI「差距縮小」敘事並列 |
 | 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-16 Anthropic 官方：METR 已嵌入公司內部，呼籲 2027 年前立法強制全產業跟進 |
 | 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-16 Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚 |
-| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-12 OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 贏過 Fable 5.2，成本僅十分之一 |
+| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-20 shattered.io：Grok 與 Claude API 定價對比，$2/$6 比 $8/$40 每百萬 token |
 | 學過哪些課、未上市的消息線各走到哪 | [[topics/market-lessons]] | 每週更新 |
 
 每則五段：**一眼**（正負、誰有感、硬度、線）／**為什麼這樣判**（新資訊在哪、動到哪個數字）／**下一個催化劑**／**你的選項**／**一課**。有關聯的前一則在「為什麼這樣判」裡順手提；各則的「一課」彙整成課程表在 [[topics/market-lessons]]。

@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,14 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-19）
-> - **桌面版文件**：新增 auto mode 安全分類器審查 Claude 在外部頁面寫入動作（如打字）的說明，Bypass permissions 模式下 v2.1.345+ 可跳過。
-> - **MCP**：Claude 現可直接讀懂 MCP connector 回傳的圖片，不必先轉成文字描述；MCP 伺服器技能隨 v2.1.353 轉正式發布（脫離 beta）。
-> - **self-hosted Agent Proxy 進入 beta**：自架 runner 的 session 可透過這支 Linux 代理存取內部 API／工具，不必把服務憑證交給 session。
+> **最新動態**（2026-12-20）
+> - **⚠️ `/advisor` 宣布棄用時程**：官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉；現在仍可用 `/advisor [model|off]` 手動開關。
 
 ---
 
@@ -415,6 +413,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ## 開發者須知
 
+- **⚠️ `/advisor` 將於 2027 年 1 月起逐步棄用並預設關閉**（[官方指令總表](https://code.claude.com/docs/en/commands.md)，2026-12-20 查證）：現仍可用 `/advisor [model|off]` 手動開關「第二個模型提供建議」功能；開啟可指定 `fable`／`opus`／`sonnet` 或完整 model ID。
 - **The self-hosted Agent Proxy for Claude Code 進入 beta**（2026-12-18 Claude Changelog）：跑在自架 runner 與你呼叫的內部服務之間的 Linux 程式，核可請求並代為注入憑證，session 不需取得真實憑證；見[官方公告](https://claude.com/changelog/proxy-for-self-hosted-claude-code)。
   - 文件索引同日新增 8 頁：憑證設定、送往 Anthropic 的資料範圍、正式部署、request hooks／redaction 等。
 - **官方文件更新**（2026-12-06）：Help Center release notes 新增「為組織控管行動版 app 存取權」（12-02）與「用 Terraform 管理 Claude Platform」（12-03）兩頁管理功能說明（僅標題可用，操作細節未載）。

@@ -10858,3 +10858,32 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 本機承接：
   - 投資分析記者提醒：12-18 CNBC 報導 Anthropic 單日 +12%、收盤市值首度破 2 兆美元，若 `/weekly` 5h 要回填 `topics/market-signals#回顧結算` callout 裡標「未取得」的 12-18 收盤價，這則提供具體數字可用，但記者無法核對是否精確對應官方收盤價，需查證後再寫入
 - 需使用者端設定：無
+
+## 2026-12-20 Ingest
+
+- 來源日報：[[news/2026-12-20]]
+- 更新頁面：
+  - **人物**：entities/levent-alpoge、entities/jensen-huang、entities/max-tegmark
+  - **功能**：entities/claude-code-known-issues、entities/claude-code、entities/claude-code-features、entities/claude-workspace-suite、entities/claude-personal-finance
+  - **商業**：entities/pricing、topics/anthropic-business-risks、topics/competitor-landscape、topics/anthropic-business
+  - **安全政策**：topics/rsi-warnings-reactions、topics/ai-agent-safety-product-vulns、topics/ai-agent-safety
+  - **模型**：無
+  - **社群**：topics/community-tech-discussions、topics/community-skills、topics/community-multi-agent、topics/community-integrations、topics/community-tech-patterns、topics/community-memory
+  - **投資分析**：topics/market-signals-customers（＋母頁 topics/market-signals）
+  - **主編**：wiki/feature-radar.md（新增 2 條：Claude Code `/advisor` 宣布棄用時程、MCP 工具結果支援圖片；既有條目升格：檔案傳送／儲存＋已連接應用程式轉正式發布、Claude Whiteboards／Sheets／Data 皆已正式發布）；entities/pricing.md（查證並結案 Ultra plan 段落待查證：確認僅連結既有說明頁、非新規則）
+- 新增頁面：無
+- 摘要：Anthropic 禁止用 Claude 做 LLM 預訓練研究一事今天炸出大規模反彈（HN 2,408 分、1,454 分、dumpclaude.com 抵制網站 259 分、NPR/HN 前員工指控 334 分），多家媒體跟進「安全或削弱對手」的爭論；同日另爆出 GitHub Issues 偽裝修復方法夾帶 PowerShell 惡意程式的資安事件；官方 changelog 集中把 Claude Sheets（含 Free 方案）、跨 connector 搬檔案、Skills from MCP servers 預設開啟、Personal Finance 隱私模式四項功能轉正。
+- 呈現品質：全部通過（功能／商業／安全政策／社群／人物／投資分析各頁首輪字元超限已縮短重跑轉綠；entities/pricing.md 本輪查證新增條列亦一次超限、已縮短轉綠）
+- 品質備註：無
+- 分類回退：
+  - [功能→社群] Anthropic Previews Rattle, a Language Built for Proofs（The Defiant）、Anthropic built a programming language to verify AI-generated code — but there's a catch（The New Stack）→ 議題家在 topics/community-tech-discussions，已補派社群記者處理
+  - [模型→商業] Anthropic Launches Claude Conjectures With $100 Million in Grants → $100M grants／資助計畫屬資金策略動作非模型能力本身，已補派商業記者處理
+  - [社群→人物] Levent Alpöge apologizes…、Alpöge Says Claude Interrupted Riemann Proof Cleanup → 無可複現技術細節不構成社群討論或模式，已由原輪人物記者處理，不追加派工
+  - [分類複核：排除→社群] Job hunting with Claude Code: ten weeks, 293 commits, and an offer、How datasette.io...built on top of Datasette (Advent Day 19) → 誤排除，具體工作流模式不限出處、不受互動門檻限制，已補派社群記者處理
+- devpractice 沉澱：候選 7 筆記入帳本（claude-code-features self-hosted Agent Proxy beta／MCP 工具支援圖片／auto mode 安全分類器、known-issues #74260／#85856、community-multi-agent agentbox），今日無開發實務分類條目，coding-workflow-guide.md 正文未動
+- market 判讀：判讀 1 則（shattered.io Grok vs Claude 定價對比），寫入 market-signals-customers；另 3 則（IBD Nasdaq 100 解鎖、Barchart TeraWulf 催化劑、Oncodaily $100M grants）判定不開新則，理由見記者回報
+- 轉知帳本：不適用 1 筆（H-5ddec0，社群→社群，週更專頁本輪不可動，保留 open 待下次 `/weekly`）
+- 本機承接：
+  - 安全政策記者提醒：BleepingComputer／AI Weekly「GitHub Issues 偽裝修復方法植入 PowerShell 惡意程式」事件涉及 Claude Code repo 的 Issues 功能面，已寫入 topics/ai-agent-safety-product-vulns；功能記者若需同步可視情況處理
+  - 投資分析記者提醒：Barchart.com「TeraWulf Stock a Real Catalyst」僅標題層級，催化劑內容未載，待查證原文後視情況補判讀
+- 需使用者端設定：無

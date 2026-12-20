@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-15
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **Vite 漏洞竊取 Claude Code、Codex 登入憑證，12-15 追加兩家來源**（2026-12-15）
-> DevOps.com、eSecurity Planet 跟進 CSO Online／The Hacker News 的 Vite 建置工具漏洞報導，仍僅標題可用，攻擊鏈與修補狀態未見報導；用這些工具存過登入憑證的人，現在就該檢查有沒有中標。
+> **GitHub Issues 留言偽裝成「修復方法」，誘導 Codex、Claude Code 使用者植入惡意程式**（2026-12-20）
+> BleepingComputer、AI Weekly 報導有人在 OpenAI Codex、Claude Code 的 GitHub Issues 底下留下偽裝成修復方法的回覆，誘導使用者執行指令後夾帶 PowerShell 惡意程式；僅標題可用，受害規模未載。常照抄 Issues 底下指令解問題的人，執行前先核對留言者身分。
 ---
 
 ## 摘要
@@ -61,6 +61,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **12-08 新增**：The Register 報導 Claude 處理合約時會悄悄修改內容，2 個來源同日跟進；具體改動與案例數均未見報導，詳見「## 技術彙整」。
 - **12-09 新增**：Dark Reading 報導一個 Linux 漏洞能讓人從 Claude Cowork 沙箱裡逃逸，僅標題可用，嚴重度與修補狀態未載，詳見「## 技術彙整」。
 - **12-14 新增**：CSO Online／The Hacker News 報導攻擊者利用 Vite 建置工具漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門，僅標題可用，詳見「## 技術彙整」。
+- **12-20 新增**：BleepingComputer／AI Weekly 報導 GitHub Issues 留言偽裝成「修復方法」，誘導 OpenAI Codex、Claude Code 使用者執行指令夾帶 PowerShell 惡意程式，僅標題可用，詳見「## 技術彙整」。
 
 ### Claude Code 供應鏈攻擊：跨月對照
 
@@ -83,6 +84,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 | 逾 480 個 GitHub repo 植入假 Claude Code skill；Howl.Link 稱 TrojanPony 含逾 400 個惡意 skill fork，目標 Windows 憑證與 GitHub token | 2026-11-30（PC Guide／Howl.Link／Digital Trends） | 480＋ repo、400＋ fork，口徑不同；受害人數未載 | 從 GitHub 搜尋裝的 skill 先核對來源；Windows 裝過不明 skill 者換掉 GitHub token 與憑證 | 未見官方回應 |
 | 487 個 GitHub repo 植入偽造 Claude Code 外掛，竊取 Windows 密碼，分類為木馬程式，部分樣本騙過安全掃描工具 | 2026-12-01（Wccftech）；12-03 確認數字（Dataconomy／Yahoo Tech） | 487 個 repo（確認數字），具體受害人數未載 | 安裝外掛前核對來源與維護者，不只看星數或描述 | 未見官方回應 |
 | Vite 建置工具漏洞，攻擊者藉此竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門 | 2026-12-14（CSO Online／The Hacker News） | 規模未載，僅標題可用 | 用過 Vite 建置且曾用這些工具登入過的人，檢查有無中標並更換憑證 | 未見官方回應 |
+| GitHub Issues 留言偽裝成「修復方法」，誘導 OpenAI Codex、Claude Code 使用者執行指令夾帶 PowerShell 惡意程式 | 2026-12-19（BleepingComputer／AI Weekly） | 規模未載，僅標題可用 | 看到 Issues 底下的「修復指令」先核對留言者與指令內容，不照抄就貼上執行 | 未見官方回應 |
 
 **讀法**：前五列攻擊落在 npm 與搜尋入口，第六列是市集代管，第七、八列瞄準人（假預覽邀約、求職測試題）。後三列（規則檔、Postman、Dispatch）共同點是**可信設定面被第三方悄悄擴大**：規則檔、外掛與設定檔本來是你信任的，被外來內容或更新寫入後，助理就多了你沒點頭的權限。官方有回應的只有 Cursor 事件，雙方說法對不上；Dispatch 的「不修」只有媒體轉述。**你能查的**：定期看 `settings.json`、hooks、已裝外掛與 MCP 的來源，不認得的先停用再查。
 
@@ -93,6 +95,15 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### BleepingComputer／AI Weekly：GitHub Issues 留言偽裝成「修復方法」，誘導 OpenAI Codex、Claude Code 使用者執行指令夾帶 PowerShell 惡意程式（2026-12-20 新增）
+
+- **揭露來源**：Google News／BleepingComputer（12-19 15:26 UTC）；AI Weekly〈GitHub 'Fixes' on Codex, Claude Code Issues Push PowerShell Malware〉（12-19 20:00 UTC）同日跟進，兩則互動皆 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：兩家媒體稱有人在 GitHub 上針對 OpenAI Codex、Claude Code 的 Issues 留下偽裝成「修復方法」的回覆，誘導使用者執行指令後植入 PowerShell 惡意程式；具體受害規模、鎖定的 Issue 清單與是否已被 GitHub 下架均未見報導
+- **性質判斷**：屬社交工程類供應鏈攻擊——偽裝成社群互助的 Issues 留言，誘使使用者主動執行惡意指令；與既有「規則檔投毒」「假冒 skill 安裝包」系列同屬「可信設定面／互動場域被第三方悄悄利用」手法，本次首見鎖定官方 Issues 留言區而非套件或設定檔，已併入上方跨月對照表新增一列
+- **你能先做什麼**：在 GitHub Issues 下看到聲稱能解決問題的指令，執行前先核對留言帳號是否可信、指令內容是否合理，不要照抄就貼上終端機執行
+- **可信度評估**：兩個獨立媒體同日／隔日報導同一事件，但均僅標題層級，具體攻擊指令、受害規模與 GitHub 處置狀態均未見報導，訊號強度中等
+- ❓ **待查證**（標 2026-12-20｜查 BleepingComputer、PowerShell malware｜複 2027-01-03）｜**具體攻擊指令與受害規模**：僅標題可用，偽裝修復的具體指令內容、鎖定哪些 Issue、受害人數與 GitHub 是否已下架留言均未見報導
 
 #### CSO Online／The Hacker News／eSecurity Planet／DevOps.com：攻擊者利用 Vite 建置工具漏洞竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門（2026-12-14 新增，12-15 追加兩家來源）
 
@@ -855,6 +866,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-20
+- **[📋 新增，僅標題，2 來源] BleepingComputer／AI Weekly：GitHub Issues 留言偽裝成「修復方法」，誘導 OpenAI Codex、Claude Code 使用者執行指令夾帶 PowerShell 惡意程式**：受害規模與 GitHub 處置狀態未載，詳見「## 技術彙整」
 
 #### 2026-12-15
 - **[📋 升級，僅標題，追加 2 來源] DevOps.com／eSecurity Planet：跟進 Vite 漏洞竊取 Claude Code、Codex 登入憑證報導**：攻擊鏈細節與修補狀態仍未載，詳見「## 技術彙整」

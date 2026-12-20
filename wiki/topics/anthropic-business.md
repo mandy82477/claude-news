@@ -30,12 +30,12 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-19）
-> - **公司動態**：Futurism 稱 Anthropic 內部大量部署 AI agent 反造成作業卡關；The Guardian 稱英國員工去年平均薪酬達 120 萬英鎊
+> **最新動態**（2026-12-20）
+> - **公司動態**：Anthropic 推出「Claude Conjectures」計畫，承諾投入 $1 億美元資助 AI 驅動科學發現研究（細節未載）
 > - **子線更新**：[[topics/anthropic-partnerships-compute]] 新增 Claude for Open Source Program 申請指南；[[topics/anthropic-ipo]]、[[topics/anthropic-business-risks]] 詳見各子頁「最新動態」
 
 ---
@@ -144,6 +144,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 ### 2026-12
 
+- **[公司動態，僅標題可用] Oncodaily（2026-12-19）：Anthropic 推出「Claude Conjectures」計畫，承諾投入 $1 億美元資助 AI 驅動科學發現研究**（細節未載）（Google News/Oncodaily）
 - **[公司動態，僅標題可用] Futurism（2026-12-18）：報導稱 Anthropic 內部大量部署 AI agent 處理行政流程，卻造成內部作業卡關、效率不升反降**：承接 12-15 Tom's Hardware 記錄之內部 agent 數量已達員工 8 倍（約 4.3 萬個）；具體案例與規模均未見報導（Google News/Futurism）
 - **[公司動態，僅標題可用] The Guardian（2026-12-18）：Anthropic 英國員工去年平均薪酬達 120 萬英鎊**：統計基準、涵蓋職類與人數均未見報導（Google News/The Guardian）
 - **[公司動態] Gizmodo（2026-12-18）：Anthropic 員工 Greg Feingold 在社群媒體釋出導演 Werner Herzog 造訪受訪片段，遭質疑經篩選未完整公開**：Herzog 本人實際發言內容未見完整報導（Gizmodo；Hacker News 11 分）

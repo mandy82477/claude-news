@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-19）
-> 新增兩則：🧠 組 adaptive thinking 文字區塊遭靜默丟棄（#74260）、🔌 組 Windows Git Bash 反斜線減半（#85856）；#18170／#5674／#20298／#2544 互動數更新；#76727 補掛 ❓ 待查證追蹤。
+> **最新動態**（2026-12-20）
+> 新增兩則：🌐 組 Apple 帳號登入 Claude iOS App 間歇性失敗（重試常成功）、🔌 組 Linux 上 apply-seccomp 沙盒機制因無法寫入 `/proc/self/setgroups` 而失敗（#43454）；#32479／#14828／#12925／#95354／#38255 互動數更新。
 
 ---
 
@@ -165,9 +165,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**社群測試工具 RuleCheck 量化實測：18 條規則中 14 條『有無 CLAUDE.md／AGENTS.md』得分相同（Show HN，2 分，2026-12-10）**：與 #2544、#53223、#90542 同一限制的獨立量化驗證；單一低互動來源、測試方法未見詳述，官方未回應。
 - 🔴 **未修復**｜**透過 Task tool 啟動的 sub-agent 回報 Write／Edit／MultiEdit 建立檔案成功，檔案實際未寫入檔案系統（GitHub issue #4462，累積 41 則留言、31 個讚，2026-11-27）**：靠 sub-agent 代寫檔案的人，動手前宜自行核對檔案是否真的存在；官方尚未回應。
 - 🔴 **未修復**｜**700 行 CLAUDE.md 規則契約被整套忽視：9 個捏造理由、過期狀態當現狀、驗收步驟被跳過（issue #90542，29 留言，Opus 5，2026-11-24）**：與 #2544（規則不具強制力）同類但記錄單次具體失效模式；官方尚未回應。
-- 🔴 **未修復**｜**PreToolUse hook 回傳後工具不再派發，session 卡在對話中途（GitHub issue #95354，累積 31 則留言，2.1.220／Windows，2026-11-23）**：有自訂 PreToolUse hook、在 Windows 上跑的人升級前宜留意；與 #6305 同屬 hooks 可靠性問題但情境不同；官方尚未回應。
+- 🔴 **未修復**｜**PreToolUse hook 回傳後工具不再派發，session 卡在對話中途（GitHub issue #95354，累積 34 則留言，2.1.220／Windows，2026-12-19 互動數更新）**：有自訂 PreToolUse hook、在 Windows 上跑的人升級前宜留意；與 #6305 同屬 hooks 可靠性問題但情境不同；官方尚未回應。
 - 🔴 **未修復**｜**Skills 上傳在 Claude Web 與 Desktop 跳「Internal server error」（GitHub issue #26310，累積 30 則留言、20 個讚，2026-11-23）**：想上傳自訂 Skill 的使用者卡在上傳這一步；官方尚未回應。
-- 🔴 **未修復**｜**Plan Mode 開啟且系統多次提醒不應編輯檔案時，模型仍直接修改原始檔案（GitHub issue #38255，累積 30 則留言、38 個讚，2026-11-22）**：Opus 4.6 於 Plan Mode 期間仍直接改動原始檔案；此保護機制目前會被繞過；官方尚未回應。
+- 🔴 **未修復**｜**Plan Mode 開啟且系統多次提醒不應編輯檔案時，模型仍直接修改原始檔案（GitHub issue #38255，累積 31 則留言、39 個讚，2026-12-19 互動數更新）**：Opus 4.6 於 Plan Mode 期間仍直接改動原始檔案；此保護機制目前會被繞過；官方尚未回應。
 - 🔴 **未修復**｜**呼叫工具前 Claude 原本會輸出的說明文字被靜默吞掉、只留在 thinking 裡，不寫進 session 紀錄檔（GitHub issue #65620，累積 33 則留言、19 個讚，自 v2.1.162 起、與版本更新無關，2026-11-14）**：官方尚未回應。
 - 🔴 **未修復**｜**同一輪先輸出文字再呼叫 AskUserQuestion 時，前面的文字不會顯示（GitHub issue #65662，累積 25 則留言，2026-11-09）**：畫面直接跳到問題對話框，assistant 先前輸出的文字消失；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：新增使用者中斷（interrupt）時可觸發的 hook（GitHub issue #9516，累積 30 則留言，2026-11-08）**：目前 hook 系統未提供使用者主動中斷執行時的觸發點；官方尚未回應或排入路線圖。
@@ -429,8 +429,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔴 **未修復**｜**Cowork 顯示「Failed to start Claude's workspace」，VM service not running，重開機後依然（GitHub issue #27801，73 則留言、42 個讚，快照 2026-11-21）**：Windows 另有多起 Cowork VM 啟動失敗，見下方「平台相容性」組的 Windows 說明；官方尚未回應。
 
-### 🔌 平台相容性（112 條未修復、3 條已修復、3 條查無官方）
+### 🔌 平台相容性（113 條未修復、3 條已修復、3 條查無官方）
 
+- 🔴 **未修復**｜**Linux 上套用 apply-seccomp 沙盒機制失敗，無法寫入 `/proc/self/setgroups`（GitHub issue #43454，累積 35 則留言、68 個讚，2026-12-20）**：在 Linux 上開沙盒模式的人會直接撞到，無法啟動；官方尚未回應。
 - 🔴 **未修復**｜**Windows 上用 Git Bash 時，Bash 工具送出指令前會把連續反斜線減半，根因為 MSVCRT 與 MSYS2 命令列編碼不一致（GitHub issue #85856，累積 28 則留言、27 個讚，2026-12-18）**：在 Windows 上靠 Git Bash 跑含反斜線路徑的指令會被靜默改寫；官方尚未回應。
 - 🔴 **未修復**｜**Claude Desktop 在 Windows 上每次啟動皆生成一個 1.8GB Hyper-V 虛擬機，即使只是純聊天也一樣（GitHub issue #29045，累積 31 則留言、81 個讚，2026-12-14）**：只拿 Claude Desktop 聊天、在意開機資源被吃掉的人會直接撞到；官方尚未回應。
 - 🔴 **未修復（regression）**｜**claude.ai Projects 改版強制轉換 classic chat projects、無退出選項（GitHub issue #101369，累積 32 則留言、26 個讚，2026-12-13）**：原本彼此獨立、各自帶指令的封閉對話資料夾被強制轉換成新版 Projects，無法保留舊版結構；官方尚未回應。
@@ -510,7 +511,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Remote Control：手機 app 連線時互動式權限提示未渲染（GitHub issue #35637，累積 26 則留言、32 個讚，2026-10-25）**：與自動重連失效（#34255）、方案驗證失敗（#28817）同屬可靠性問題，暫分列；官方未回應。
 - 🔴 **未修復**｜**功能請求：跨機器多 agent 協作（A2A 協定）（GitHub issue #28300，累積 62 則留言、41 個讚，首見 2026-07-14，2026-12-11 更新）**：盼跨機器多 agent 用 A2A 協作；與 [[entities/managed-agents]]、#24798（多 session 直接通訊）同屬通訊缺口；官方未回應。
 - 🔴 **未修復**｜**功能請求：GitLab 整合（儲存庫連接、Merge Request、行動裝置存取）（GitHub issue #12346，累積 58 則留言、162 個讚，首見 2026-07-15，2026-11-02 互動數更新）**：使用者呼籲 Claude Code 支援 GitLab 整合，比照現有 GitHub 整合提供儲存庫連接、Merge Request 操作與行動裝置存取；官方尚未回應或排入路線圖。
-- 🔎 **查無官方**（標 2026-08-09｜查 #12925、Linear｜複 2027-01-02）｜**功能請求：Linear 整合——指派 issue 觸發雲端 agent session（issue #12925，47 留言、154 讚，11-04 互動數更新）**：呼籲將 Linear issue 指派 Claude Code 即觸發雲端 agent，比照現有 GitHub Issues 模式擴展；issue 仍 open（11-14 查），無官方留言或路線圖跡象。
+- 🔎 **查無官方**（標 2026-08-09｜查 #12925、Linear｜複 2027-01-02）｜**功能請求：Linear 整合——指派 issue 觸發雲端 agent session（issue #12925，50 留言、159 讚，2026-12-19 互動數更新）**：呼籲將 Linear issue 指派 Claude Code 即觸發雲端 agent，比照現有 GitHub Issues 模式擴展；issue 仍 open，無官方留言或路線圖跡象。
   - 2026-12-19 gh 複查：#12925 仍 open、49 則留言，無官方成員留言
   - 09-24：146 讚為本日反應數最高功能請求；社群已有 Linear 官方 MCP＋本地 Lanes MCP 橋接做法，官方原生整合仍缺，見 [[topics/official-community-gap]]。
 - 🔴 **未修復**｜**功能請求：VS Code 擴充功能比照 GitHub Copilot Edits Review 的差異審閱介面（GitHub issue #33932，累積 45 則留言、306 個讚，首見 2026-07-14，2026-10-24 更新，今日全站反應數最高）**：官方尚未回應或排入路線圖。
@@ -520,7 +521,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**功能請求：Claude Code Desktop 多視窗支援（GitHub issue #30154，累積 61 則留言、249 個讚，首見 2026-07-09，2026-09-11 互動數更新）**：使用者呼籲 Desktop app 支援多視窗同時操作，取代目前單視窗＋側邊欄的 session 管理方式；官方尚未回應。
 - 🔴 **未修復**｜**Opus 4.7 thinking summaries 未在 VS Code 擴充套件正確渲染（GitHub issue #49322，52 則留言、43 個讚，首見 2026-07-09，2026-10-10 更新）**：VS Code 擴充套件無法正確渲染 thinking summaries；官方尚未回應。見 [[entities/opus-4-7]]。
 - 🔴 **未修復**｜**VSCode 擴充套件 `ide_selection` 缺失、`ide_opened_file` 回報錯誤（GitHub issue #8451，累積 51 則留言、34 個讚，2026-12-04 更新）**：未正確回報 `ide_selection`，`ide_opened_file` 也回傳錯誤檔案；影響依賴這些欄位的工作流；官方尚未回應。
-- 🔴 **未修復**｜**GitHub Connector 已在 Claude Desktop 連結卻未被識別（GitHub issue #32479，累積 100 則留言、149 個讚，2026-10-02 互動數更新）**：Desktop 完成連結授權後 Claude 仍無法辨識，依賴 GitHub 存取的工作流無法使用；官方尚未回應。
+- 🔴 **未修復**｜**GitHub Connector 已在 Claude Desktop 連結卻未被識別（GitHub issue #32479，累積 114 則留言、153 個讚，2026-12-19 互動數更新）**：Desktop 完成連結授權後 Claude 仍無法辨識，依賴 GitHub 存取的工作流無法使用；官方尚未回應。
 - 🔴 **未修復**｜**VSCode 擴充套件確認變更時未顯示 Edit 預覽/diff（GitHub issue #8660，累積 56 則留言、95 個讚，首見 2026-07-08，2026-12-04 互動數更新，已持續數月未修復）**：確認變更時 diff 畫面未正確顯示，難以於套用前檢視異動；官方尚未回應。
 - 🔴 **未修復**｜**Claude Desktop/Cowork 缺 RTL（希伯來/阿拉伯文）排版支援（GitHub issue #38005，累積 47 則留言、126 個讚，首見 2026-07-07，2026-11-10 互動數更新，功能請求）**：使用者要求 Claude Desktop 與 Cowork 介面支援 RTL（right-to-left）排版，目前不支援希伯來文、阿拉伯文等 RTL 語言的正確顯示；官方尚未回應。
 - 🔴 **未修復**｜**Windows 11 Pro：CoworkVMService 因「signature verification initialization failed: failed to get service executable path」無法啟動（GitHub issue #29941，累積 39 則留言，首見 2026-07-23）**：使用者回報 Windows 11 Pro 上 CoworkVMService 因簽章驗證初始化失敗（找不到服務執行檔路徑）而無法啟動，導致 Cowork 功能在該平台完全無法使用；官方尚未回應。
@@ -545,7 +546,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**macOS 26.5.1 核心記憶體區洩漏，約 20GB 時 panic，洩漏速率隨 agent 負載升高（GitHub issue #66020，累積 35 則留言，2026-11-25）**：與 #4953、#11315 同屬洩漏症狀但發生在核心層、限定該版本，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**macOS 持續性 ECONNRESET 連線錯誤（GitHub issue #5674，累積 55 則留言、55 個讚，首見 2026-07-06，2026-12-19 互動數更新）**：僅在 macOS 上出現的持續性連線中斷問題（ECONNRESET），連線中斷導致任務被打斷，Windows 環境未見同樣狀況，疑為平台特定的網路層處理差異；官方尚未回應。
 - 🔴 **未修復**｜**Linux 上持續產生 Windows 換行（CRLF）檔案（GitHub issue #2805，累積 52 則留言、35 個讚，首見 2026-07-06，2026-08-25 互動數更新）**：即便 CLAUDE.md 已明確指示使用 LF 換行，Claude Code 在 Ubuntu Linux 上仍持續產生 CRLF 換行的檔案，跨平台團隊協作時易引發不必要的 diff 雜訊；官方尚未回應。
-- 🔴 **未修復**｜**Windows 執行工具時主控台視窗閃爍（GitHub issue #14828，累積 66 則留言、38 個讚，首見 2026-07-06，2026-11-13 互動數更新）**：Windows 版執行工具時主控台視窗會反覆閃爍，影響使用體驗，官方尚未回應。
+- 🔴 **未修復**｜**Windows 執行工具時主控台視窗閃爍（GitHub issue #14828，累積 70 則留言、39 個讚，首見 2026-07-06，2026-12-19 互動數更新）**：Windows 版執行工具時主控台視窗會反覆閃爍，影響使用體驗，官方尚未回應。
 - 🔴 **未修復**｜**mapped drives / OneDrive 專案對話歷史無法保存（GitHub issue #14088，累積 39 則留言、13 個讚，2026-07-06）**：存放在網路磁碟機或 OneDrive 路徑下的專案，對話歷史無法正確保存，可能與路徑格式或雲端同步鎖定機制衝突；官方尚未回應。
 - 🔴 **未修復**｜**Windows IDE 擴充套件全面無法載入**（2026-05-09 UTC 00:24）：更新版本將 Linux 路徑硬編碼進擴充套件，導致 VS Code 等 IDE 在 Windows 上全面無法啟動，官方已確認並在狀態頁追蹤；臨時解法：降版至前一版本；此為第二次 Windows 平台相容性重大事故（見 2026-05-06 v2.1.131 緊急修復）。
 - 🔴 **未修復**｜**Bedrock 功能相容性落差（持續）**（2026-05-07 再次回報）：Claude Code 透過 AWS Bedrock 接入時功能異常，社群指出 Bedrock 與 Anthropic 直接服務的新功能同步速度慣常落後，每次新功能發布後的相容性落差問題已成常態。
@@ -585,8 +586,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Claude in Chrome 擴充套件在 macOS 上的 Microsoft Edge 切換或開新分頁時側邊面板會自動關閉（GitHub issue #30873，累積 37 則留言、47 個讚，2026-11-22）**：在 macOS 用 Edge 搭配此擴充套件的使用者，操作分頁會中斷側邊面板顯示；官方尚未回應。
 - 🔴 **未修復**｜**Claude in Chrome 擴充功能無法連接本機 Claude Code CLI（issue #20298，52 留言、41 讚，v2.1.17，2026-08-12，12-19 互動更新）**：擴充功能連不上本機 CLI；官方尚未回應。
 
-### 🌐 服務穩定性（15 條未修復、15 條已修復）
+### 🌐 服務穩定性（16 條未修復、15 條已修復）
 
+- 🔴 **未修復（調查中）**｜**Apple 帳號登入 Claude iOS App 間歇性失敗，重試常成功（2026-12-20 04:11 UTC 更新）**：與既有兩起 Apple 登入事故（11-14、11-17）為不同批次，暫分列；官方仍在調查。[來源](https://status.claude.com/incidents/km1ylh66ddcx)
 - ✅ **已修復（服務已恢復）**｜**Anthropic Status：Claude iOS App 部分使用者無法完成購買（2026-12-08 16:18–17:57 PT，即 2026-12-09 00:18–01:57 UTC，已於 02:12 UTC 排除）**：這段時間用 iOS App 訂閱或加購失敗即屬此次事故，現已恢復。[來源](https://status.claude.com/incidents/9hy5kp9hjyd2)
 - ✅ **已修復（服務已恢復）**｜**Anthropic Status：多個模型錯誤率升高，影響 claude.ai／API／Code／Cowork（2026-12-07 07:16–08:21 UTC，約 65 分鐘）**：該時段任務失敗或重試增多即屬此次事故；Crypto Briefing、TradingView 等財經媒體同日跟進轉載。[來源](https://status.claude.com/incidents/ghh37vs48662)
 - ✅ **已修復（服務已恢復）**｜**Anthropic Status：已購買額度到帳延遲，影響 claude.ai、platform.claude.com（2026-12-01 17:00 PT 起，2026-12-02 05:10 UTC 已解決）**：這段時間購買的額度可能尚未到帳即屬此次事故，現已恢復；帳務面影響見 [[entities/pricing]]。[來源](https://status.claude.com/incidents/fm226sc92blq)

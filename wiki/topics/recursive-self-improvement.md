@@ -3,8 +3,8 @@ page: "topics/recursive-self-improvement"
 kind: "topic"
 status: "ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
@@ -28,10 +28,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **外界端新增：HN 220 分追問如何幫開源模型補上研究空缺；TechCrunch 稱 Anthropic 想放慢步調、但華爾街押注加速**（2026-12-19）
+> **外界端今天炸出大規模反彈：HN 推文串衝上 2,408 分稱 Anthropic「正成為科學自由最大威脅之一」，抵制網站 dumpclaude.com 上線、前員工指控（NPR）拿下 334 分**（2026-12-20）
 > 詳見 [[topics/rsi-warnings-reactions]]。
 ---
 

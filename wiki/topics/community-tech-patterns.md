@@ -3,7 +3,7 @@ page: "topics/community-tech-patterns"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-17"
 status_main: "ongoing"
 days_since_news: 2
@@ -29,13 +29,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **Multi-agent 架構新增桌面 GUI 並行管理工具；Skills 設計與 Plugin / MCP 整合各添一則新收錄**（2026-12-19）
-> - [[topics/community-multi-agent]] 添 agentbox：桌面 GUI 同時管理數十個 Claude Code／Codex agent，各自獨立 git worktree。
-> - [[topics/community-skills]] 添 skills-for-architects：建築、不動產與職場策略領域的 Claude Code skill 合輯。
-> - [[topics/community-integrations]] 添 x-post-reader：免登入免金鑰讀 X/Twitter 貼文，同時提供 skill／MCP／CLI 三種介面。
+> **Multi-agent 架構、Skills 設計（含可靠性測試）、Plugin / MCP 整合三子頁各添新收錄**（2026-12-20）
+> - [[topics/community-multi-agent]] 添 ReadyAgent：本機「數位員工」桌面工作區，底層接 Codex 與 Claude Code 處理辦公任務。
+> - [[topics/community-skills]] 添醫學論文寫作 skills 合輯；dev.to 實測指 AI reviewer 貴 25 倍卻比寫死規則更不準。
+> - [[topics/community-integrations]] 添 claude-watch-video：`/watch` 指令讓 Claude 看影片並附時間戳記回答。
 
 ---
 
@@ -80,12 +80,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子頁 | 答什麼 | 收哪幾類 | 最後動態 |
 |---|---|---|---|
-| [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-19 |
+| [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-20 |
 | [[topics/community-memory]] | 怎麼讓 agent 跨 session 記得專案、CLAUDE.md 怎麼寫才會被照做、context 怎麼不被撐爆 | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-17 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-15 |
-| [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-19 |
+| [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-20 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-12-17 |
-| [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-12-19 |
+| [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-12-20 |
 | [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體 | 創意工具 Agent 整合 | 2026-12-17 |
 | [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼 | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-14 |
 
@@ -148,6 +148,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 每一則做法的原始證據依類別住在八個子頁（見上方「每一類做法住哪一頁」）。這裡只留還分不出類的新做法，以及早期月份的總結。
 
 ### 未歸類
+
+#### Simon Willison：datasette.io 與 Advent Calendar 怎麼建在 Datasette 之上，影片逐字稿頁面靠 MacWhisper＋Claude Code 組版（2026-12-19）
+
+- **主線：** —
+- **核心模式：** Simon Willison 部落格 Advent Day 19 文章說明 datasette.io 網站本身與新推出的 Datasette Advent Calendar 都是架在 Datasette 之上；影片逐字稿頁面做法為先用 MacWhisper 轉錄音檔，再交給 Claude Code 組版產出。
+- **與既有模式的關係：** 不屬於第 0 條路由表任何一類逐字命名的類別——這是作者說明自己既有專案（datasette.io）架構與內容產製流程的具體案例，不是新的 agent 協作或工具整合技巧，先放未歸類，週更時再判；單次個人專案維護紀錄，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 具名開發者原文（Simon Willison，本站另有 [[entities/simon-willison]]），來自 Blogroll 策展名單；MacWhisper 轉錄的具體流程與 Claude Code 組版的程式碼細節未見完整報導（細節未載）。
+- **來源：** Blog／Simon Willison；[原文](https://simonwillison.net/2026/Dec/19/datasette-io/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單次個人專案維護記錄，僅作者自述可用，無第三方複現數據）
 
 #### Earshot：第三方開發者用 Opus 5.5 將語音轉文字模型移植至 ONNX 並量化，做出瀏覽器端 WebAssembly 即時轉錄工具（2026-12-08）
 

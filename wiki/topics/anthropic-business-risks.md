@@ -31,12 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **最新動態**（2026-12-19）
-> - **商業模式，僅標題可用**：TechCrunch 報導 Anthropic 想放慢 AI 發展步調，但華爾街押注的是加速
-> - **商業風險，僅標題可用**：Reuters 報導 AI 新創 Mercor 今年第二度遭網路攻擊，Anthropic 先前曾因資安疑慮暫停與其合作
+> **最新動態**（2026-12-20）
+> - **商業風險**：新網站 dumpclaude.com 上線，即時彙整使用者自報取消 Claude 訂閱後拿回多少錢，抗議官方新規封鎖用 Claude 做 LLM 預訓練研究（HN 259 分）；數字未經查核，政策細節見 [[topics/rsi-company-disclosures]]
 
 ---
 
@@ -252,6 +251,9 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-20
+- **[商業風險] dumpclaude.com（HN 259 分）：新網站彙整使用者自報取消 Claude 訂閱金額，抗議 LLM 預訓練研究新禁令**：數字未查核，政策見 [[topics/rsi-company-disclosures]]（Hacker News）
 
 #### 2026-12-18
 - **[商業模式，僅標題可用] TechCrunch：Anthropic 想放慢 AI 發展步調，但華爾街押注的是加速**：報導探討公司「踩煞車」主張與投資人成長期待之間的落差，具體論證未附（Google News/TechCrunch）

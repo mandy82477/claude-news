@@ -3,8 +3,8 @@ page: "topics/community-multi-agent"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/community-tech-patterns"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **Agent 規模化新增一則：桌面 GUI 同時管理數十個 Claude Code／Codex agent，各自獨立 worktree**（2026-12-19）
-> savannahfeder/agentbox：免費開源桌面應用，支援「像收信一樣逐一回覆」與看板視圖兩種操作方式管理並行 agent；GitHub Search 501 星。
+> **新增一則本機「數位員工」桌面工作區，同時接 Codex 與 Claude Code 處理辦公任務**（2026-12-20）
+> lightarrives/ReadyAgent：免費開源桌面工作區，讓「數位員工」本機處理檔案、製作簡報並執行排程任務；GitHub Search 517 星。
 
 ---
 
@@ -152,6 +152,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### lightarrives/ReadyAgent：本機讀寫檔案、製作簡報、執行排程任務的「數位員工」桌面工作區，底層接 Codex 與 Claude Code（2026-12-20）
+
+- **主線：** 並行規模
+- **核心模式：** 免費開源桌面工作區，本機執行 Codex 與 Claude Code，讓「數位員工」處理檔案、製作簡報並執行排程任務；GitHub Search 517 星。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個桌面工作區取向——與同日 agentbox（並行管理數十個 agent、各自獨立 worktree）同屬桌面 GUI 管理多 agent 類型，本則聚焦辦公任務（檔案、簡報、排程）而非程式碼並行開發；主線填並行規模（同屬多 agent 協作、編排工具）。
+- **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證；「數位員工」的實際任務邊界與是否需要人工把關未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/lightarrives/ReadyAgent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者工具，尚無社群採用回饋數據）
 
 #### savannahfeder/agentbox：桌面 GUI 同時管理數十個 Claude Code／Codex agent，各自獨立 git worktree（2026-12-19）
 

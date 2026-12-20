@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-20"
+last_news_update: "2026-12-20"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 0
@@ -32,13 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-20
+**最後新聞更新：** 2026-12-20
 
-> **最新動態**（2026-12-19）
-> - **版本**：v2.1.353 一次納入 137 項更新，Skills from MCP servers 轉正式發布，詳見 [[entities/claude-code-releases|版本]]。
-> - **已知問題**：新增 adaptive thinking 文字遭靜默丟棄（#74260）、Windows Git Bash 反斜線減半（#85856）兩則，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **功能用法**：桌面版文件新增 auto mode 安全分類器審查外部頁面寫入動作說明；self-hosted Agent Proxy 進入 beta，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-20）
+> - **已知問題**：新增 Apple 帳號登入 Claude iOS App 間歇性失敗、Linux 上 apply-seccomp 沙盒失敗兩則；#32479／#14828／#12925 等多則互動數更新，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **功能用法**：官方指令總表新增 `/advisor` 將於 2027 年 1 月起逐步棄用並預設關閉的說明，詳見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -69,9 +68,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-19 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-20 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-19 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-19 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-20 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現況
