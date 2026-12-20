@@ -15,8 +15,8 @@ inbound_links: 5
 attribution_count: 8
 attribution_last: "2026-12-15"
 top_source: "google-news"
-pending_count: 18
-pending_overdue: 4
+pending_count: 17
+pending_overdue: 0
 pending_next_review: "2026-12-22"
 pending_signalled: 3
 staleness_exempt: null
@@ -486,16 +486,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 媒體稱該總額不含 2028～2031 年預計另購的 $1,250～1,500 億 TPU 容量；與舊口徑（Reuters 09-28 保密草稿 $5,180 億）的逐項對照未見官方拆解。
   - 個別對手方數字各報口徑不一，不互相加總：SpaceX 至多約 $1,205 億、AWS 至少約 $1,100 億、Broadcom 五年 TPU 租賃約 $1,252 億（Reuters 10-01 引文件）；單一媒體稱約 $2,138 億附終止權，未見第二家佐證。
   - sec.gov 本輪環境無法連，S-1/A 原文未讀，各筆分年付款表仍未見。
-- 🔎 **查無官方**（標 2026-10-29｜查 Texas、bond｜複 2026-12-14）｜**銀行撤回德州資料中心債券發行案的原因與發行人身分是否經具名報導披露**：官方新聞室至 11-10 無貼文，Anthropic 與開發商 Nexus 均拒評。
+- 🔎 **查無官方**（標 2026-10-29｜查 Texas、bond｜複 2027-01-18）｜**銀行撤回德州資料中心債券發行案的原因與發行人身分是否經具名報導披露**：官方新聞室至 11-10 無貼文，Anthropic 與開發商 Nexus 均拒評。
+  - 2026-12-20 再查：[官方新聞室](https://www.anthropic.com/news)至 12-20 貼文無此事；媒體稱（Bloomberg 經 [Finimize](https://finimize.com/content/banks-put-off-selling-anthropic-data-center-debt) 轉述）銀行團把約 $50～70 億債券的出售拉長到未來一年分批，暫持更多貸款；債券發行人未具名，12-20 未見重啟或定價報導。
   - 具名報導已有細節（媒體稱：Bloomberg 10-28、CNBC）：摩根士丹利領頭的銀行團**延後**出售一筆約 $150 億、Anthropic 承租的德州 Hubbard 資料中心貸款的部分債券，歸因德州州長 Abbott 09-21 指令暫停資料中心相關許可。
   - 報導為延後、非取消，本頁舊稱「撤回」應讀作延後；Nexus Data Centers 為開發商，Google 為租約與電力義務提供擔保並取得約 20% 專案股權；各報發行規模不一，不採二手轉述數字。
 - 🔎 **查無官方**（標 2026-10-30｜查 Nvidia、信用支持｜複 2027-01-02）｜**Nvidia 信用支持 Nscale-Anthropic 協議的對象、金額與條件是否經官方證實**：官方新聞室至 11-10 無貼文，Nvidia、Nscale 官網本輪環境無法連。
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無 Nvidia 信用支持相關稿；Nvidia、Nscale 官網本輪環境連不上。
   - 媒體稱（《The Information》10-29，Reuters、Bloomberg 跟進）：Nvidia 洽談為 Nscale 西維吉尼亞 460MW 園區（Anthropic 擬使用）的債務提供數十億美元信用保證，尚未簽署；金額與條款未載。
-- 🔎 **查無官方**（標 2026-10-29｜查 Zero-Rust、CPU 消耗｜複 2026-12-14）｜**Anthropic「Zero-Rust」團隊重建核心 API 降低 CPU 消耗 40% 的效果是否反映進財報毛利率數字**
-  - 2026-11-21 查官方 [anthropic.com/news](https://www.anthropic.com/news) 至 11-20 貼文，無 Zero-Rust 或此項降本的公告，亦未見公司把它與毛利率掛鉤。
-  - 媒體稱 CPU 降 40～50% 源自公司人員的 Podcast 訪談（10 月下旬）、非已發表量測，各報對是否為生產流量量測口徑不一，亦未見獨立驗證。
-  - 毛利率二手數字各家口徑不同（約 44～60% 不等），均未把此項降本列為原因；S-1／S-1/A 原文本輪環境無法連 sec.gov、未讀，故不宣稱 S-1 無此說。
+- 🔎 **查無官方**（標 2026-10-29｜查 Zero-Rust、CPU 消耗｜複 2027-01-18）｜**Anthropic 核心 API 改寫為 Rust 的降本效果是否反映進財報毛利率數字**：官方文章只載 CPU、記憶體與延遲降幅，未載財務影響。
+  - 已查證（2026-12-20，[Anthropic〈Migrating our Messages API to Rust〉](https://www.anthropic.com/research/migrating-api-to-rust)，11-25 發布）：每請求 CPU 約降 70%（8～10 月、單一區域）、記憶體降逾 80%（全生產環境），首字延遲中位數約降 20%（09-07 至 09-21）。
+  - 該文全文無「Zero-Rust」與「40%」字樣，也未提成本或毛利率；舊稱「降 40%」源自公司人員 Podcast 訪談的估計（媒體稱 40～50%），已被官方 70% 取代，不再採用。
+  - [最終招股書](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)（2026-11-19）全文檢索未見 Rust 改寫或 CPU 降本的說明；營運支出按運算、人事等功能列示，未把此項列為任何科目變動的原因。
 - 🔎 **查無官方**（標 2026-10-27｜查 630 億美元、Blackstone｜複 2026-12-26）｜**630 億美元融資是否完成定價發行，Blackstone 具體利率與規模拆分是否披露**：路透社報導僅標題可用，補查見下方。
   - 2026-11-14 WebSearch 補：媒體稱（Reuters 10-26）Bank of America、Citi、Morgan Stanley 安排第一順位債務（約 $435 億、約 69%，官方稿未拆分），Blackstone 為第二順位承諾部分唯一提供者，由新設 SPV 購晶片租給 Anthropic。
   - 定價發行、利率與承銷團名單仍未見報導。
@@ -504,7 +505,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Anthropic 與 Nscale 第二筆算力合作：官方已載行使權利與 60 天磋商期，簽署與金額未載**（2026-11-22 查證）：
   - Nscale [S-1/A](https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm)（11-12）載：08-25 簽 Anthropic GPU 服務協議，合計最多約 $446 億；Anthropic 09-29 行使第二棟（Building 2）權利，雙方有 60 天（可延長）善意磋商，破局則 Nscale 可另售；第三棟須第二棟簽署後 15 個工作日內行使。
   - 約 450 億美元為媒體稱（Bloomberg 10-19 起，[TNW](https://thenextweb.com/news/nscale-and-anthropic-reportedly-in-talks-over-second-45bn-deal) 轉述），S-1/A 未載第二棟金額；1,030 億為 Nscale 全部客戶總額，非 Anthropic 單筆。
-- 🔎 **查無官方**（標 2026-10-17｜查 Blackstone、殖利率｜複 2026-12-19）｜**Blackstone 晶片融資：官方新聞稿已證實 630 億美元結構與各方角色，殖利率逾 10% 與各層金額仍僅有媒體數字**：
+- 🔎 **查無官方**（標 2026-10-17｜查 Blackstone、殖利率｜複 2027-01-18）｜**Blackstone 晶片融資：官方新聞稿已證實 630 億美元結構與各方角色，殖利率逾 10% 與各層金額仍僅有媒體數字**：
+  - 2026-12-20 讀原頁：[Broadcom 官方新聞稿](https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce)（2026-10-26）載 $630 億交易、新設 SPV、第一順位由 Bank of America／Citi／Morgan Stanley 安排、Blackstone 為第二順位承諾部分唯一提供者、Broadcom 對相當於第一順位金額的部分提供殘值支撐、2027 年起交付；全文未載殖利率、利率或各層金額。
   - 2026-12-05 查（搜尋摘要所見官方稿，原頁本環境連不上）：[Broadcom／Blackstone 官方新聞稿](https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce)（2026-10-26）載 Bank of America、Citi、Morgan Stanley 安排優先順位（first-lien）債，Blackstone 為次順位（second-lien）承諾部分的唯一提供者。
   - 以新設 SPV 購買 Broadcom 加速器與網通設備再租給 Anthropic，Broadcom 對相當於優先債金額的部分提供殘值支撐，預計 2027 年起交付。稿中未載殖利率與各層金額；Broadcom 投資人簡報（媒體所見）稱其峰值曝險約 430 億美元並遞減至零。
   - 媒體稱（FT，10-16；The Star、Devdiscourse 轉載）殖利率逾 10%、「Project North Star」總額約 600 億美元（Blackstone 旗下基金約 90 億美元次順位債、約 420 億美元由 Broadcom 擔保的優先債），支撐約 1.5GW Google TPU；
@@ -520,14 +522,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 依 2026-10-27 日報（Reuters），後續改為銀行與 Blackstone 安排 630 億美元融資，Broadcom 直接貸款 420 億美元的結構是否保留日報未載，簽署仍未見報導。本條依日報收斂，未查官方。
   - 2026-11-14 WebSearch 補：媒體稱（依文件的報導）Broadcom 同意提供最高 $420 億貸款；10-26 起銀行與 Blackstone 的 630 億美元融資改由新設 SPV 購買 Broadcom 晶片與網通設備再租給 Anthropic。
   - 簽署、條款與利率仍未見報導，且口徑與 10-02 的 600 億融資不同；本輪未查官方。
-- 🔎 **查無官方**（標 2026-09-25｜查 Akamai、10-Q、營收指引｜複 2026-12-19）｜**Akamai 是否在下一份財報／10-Q 揭露此合約的營收認列時程或反映進全年指引**
-  - 2026-11-21 WebSearch 補：媒體稱（Finviz 引 Earnings Whispers、StockStory，Akamai Q3 財報 11-06）全年營收指引收窄至 $44.40～44.65 億、Q4 $11.45～11.70 億
-  - 2027 年 Cloud Infrastructure Services 營收目標 $11～13 億、2028 年逾 $70 億（不含另 $90 億選擇權）。
-  - 媒體稱：簽約當時 Akamai 表示不影響 2026 營收指引、2026 資本支出增約 $17 億；執行長預期明年來自 Anthropic 營收 $1.5～3 億、2028 年年化約 $17 億。
-  - 認列會計細節（10-Q 或財報電話會逐字稿）本輪未取得；Akamai 官網與 sec.gov 環境無法連，不宣稱查無；官方 [新聞室](https://www.anthropic.com/news) 至 11-20 貼文未就此發言。
-  - Bloomberg／WSJ／IBD 同日報導合約簽署與認股權證條款，認股權證是否已行使仍未見報導。
-  - 2026-12-05 查（搜尋摘要所見 Akamai 官方稿，原頁本環境連不上）：[09-24 新聞稿](https://www.akamai.com/newsroom/press-release/2026/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand)載 7 年期、116 億美元承諾（可擴至約 200 億美元），稱預期不影響 2026 營收指引、2026 資本支出增約 17 億美元。
-  - [Q3 財報稿](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results)載全年營收指引 44.40～44.65 億美元、Q4 11.45～11.70 億美元、2027 年營收成長 17%～22%（匯率調整後）、2028 年逾 70 億美元；摘要所見段落未點名 Anthropic，認列時程與 10-Q 附註仍未取得（sec.gov 無法連）。財報日摘要稱 11-05，與上方媒體記的 11-06 差一日，待核。
+- 已查證（2026-12-20，[Akamai 10-Q（2026-09-30 止）](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm)、[Akamai 官方新聞稿](https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand)）｜**Akamai 對 Anthropic 合約的營收認列時程與全年指引**：10-Q 載 2026-09 簽兩份專案計畫，Anthropic 承諾合計約 $116 億、初始期 7 年，自各自服務起始日起算；Akamai 稱若交付或服務上線延遲，可能無法依預期時程實現營收。
+  - 官方新聞稿稱不影響 2026 營收指引、2026 資本支出增約 $17 億，合約另可擴充最多 $90 億；[Q3 財報新聞稿](https://www.sec.gov/Archives/edgar/data/0001086222/000108622226000097/exhibit991-q32026.htm)載 Q4 營收指引 $11.45～11.70 億、2027 年雲端基礎設施營收 $11～13 億、2028 年總營收逾 $70 億；逐年認列表未載。
+  - 10-Q 另載 2026-09 發給 Anthropic 可購最多 387,051 股 Series B 非投票可轉換特別股（約 7,741,020 股普通股）的認股權證，分批生效；是否已行使 10-Q 未載。
 - 🔎 **查無官方**（標 2026-09-21｜查 Nscale、Microsoft、資料中心｜複 2027-01-02）｜**Anthropic 與 Microsoft 在 Nscale 1,030 億美元合約中的個別拆分金額是否披露**：11-14 重查官方 [新聞室](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無 Nscale 合約拆分稿，Anthropic 與 Microsoft 個別金額仍未披露。
   - 2026-11-14：Nscale、Microsoft 官方揭露本輪環境無法連；媒體稱（Nscale IPO 文件，經 FT 等）Anthropic 對首棟建物的合約約 $446 億，與 Microsoft 的拆分仍未載。

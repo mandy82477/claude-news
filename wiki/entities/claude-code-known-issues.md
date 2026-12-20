@@ -12,7 +12,7 @@ parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 34
+inbound_links: 35
 attribution_count: 210
 attribution_last: "2026-12-20"
 top_source: "github-issues"

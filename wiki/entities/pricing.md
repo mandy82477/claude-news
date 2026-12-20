@@ -12,12 +12,12 @@ parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 212
-attribution_count: 198
+inbound_links: 216
+attribution_count: 199
 attribution_last: "2026-12-20"
 top_source: "google-news"
-pending_count: 4
-pending_overdue: 1
+pending_count: 3
+pending_overdue: 0
 pending_next_review: "2026-12-30"
 pending_signalled: 0
 staleness_exempt: null
@@ -174,7 +174,6 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | 是否新增訂閱留存優惠應對競品追近 | 單一來源（Startup Fortune，2026-10-15）稱官方「現在付費留住訂閱者」，具體機制、金額與適用方案均未見，僅標題可用 | 官方公告或第二來源佐證 |
 | 拒答計費的類別清單 | 官方已載現行三類，但稱可能隨誤判率調整 | 下次官方文件改版 |
 | Claude Code Code Review GA 附帶 $50,000 美元點數方案 | 媒體稱 Code Review 2026-10-15 轉 GA 附帶 $50,000 點數方案；2026-10-16 查證官方 code-review／code-review-costs 頁僅載計費機制，均未提及此點數方案 | 官方點數方案細節公告 |
-| 使用者閒置時間（「咖啡休息」）是否推高 API 帳單 | ❓ **待查證**（標 2026-12-06｜查 coffee break、Anthropic explains）｜The New Stack 稱 Anthropic 解釋原因，機制未載，僅標題可用（2 來源） | 官方文件或完整報導解釋機制 |
 | Claude Auto（模型路由器）讀前 2,000 字元自動選 Haiku／Sonnet／Opus 5.5 是否省錢 | ❓ **待查證**（標 2026-12-16｜查 Claude Auto、model router）｜單一 dev.to 作者稱 12-14 於 Enterprise beta 上線，省錢幅度未經官方證實 | 官方文件確認功能與路由邏輯，或第二來源佐證 |
 | IPO 相關成本是否會以非調漲牌價的方式轉嫁到帳單 | ❓ **待查證**（標 2026-12-16｜查 TheStreet、Claude bill）｜單一來源（TheStreet，僅標題可用）稱 Anthropic 的 IPO 可能墊高 Claude 帳單但不透過調漲牌價，機制未載 | 完整報導或官方說明具體機制 |
 
@@ -188,6 +187,9 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
+- **✅ 2026-12-20 查證｜Claude Code 提示快取預設時長依付款方式而不同，停頓超過就要重建快取**：主對話在訂閱額度內預設 1 小時；用 API key、雲端供應商或動用 usage credits 時預設 5 分鐘（[官方 prompt-caching 文件](https://code.claude.com/docs/en/prompt-caching)，2026-12-20）
+  - **怎麼延長**：API key 使用者可設 `promptCacheTtl` 為 `1h`（需 v2.1.242 以上，快取寫入費率較高），或用環境變數 `CLAUDE_CODE_PROMPT_CACHE_TTL`；子 agent 的快取時長另有設定，見 [[entities/claude-code-known-issues]]
+  - **規模只有單一廠商數字**：LLM 閘道商 Requesty 稱 30 天 coding agent 流量中，停頓後重建快取占 Claude 帳單 23.1%、GPT 為 9.3%；8 分鐘停頓讓 21 萬 token 的 Opus 5.5 對話由 $0.04 讀取變 $1.05 寫入（[Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)，2026-12-01，未獨立複現）
 - **2026-12-20 官方說明中心 diff 偵測｜新增「What is the Ultra plan?」段落、移除 Fable 5.2 上市優惠段落**：查證確認新段落僅連結既有 Ultra 說明頁，非新規則（詳見上方 callout）（[說明中心](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-20）
 - **✅ 2026-12-18 Claude Changelog｜Project tags 轉為正式發布（GA）**：符合資格的 Enterprise 組織可依既有代碼標記 project、對話與 session 並依標籤看多數花費；資格門檻與涵蓋範圍未載（[Claude Changelog](https://claude.com/changelog/project-tags-is-now-generally-available)）
 - **✅ 2026-12-18 Claude Changelog｜Claude for Government 新增用量與預估花費檢視（beta）**：組織擁有者可開 Breakdown 分頁依成員、產品、模型細看並下載 CSV，同樣數字也可經 Analytics API（beta）拉出；功能免費，純可視化工具（[Claude Changelog](https://claude.com/changelog/government-usage-and-spend-views)）

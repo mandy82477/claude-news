@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety-injection-defense"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-19"
 status_main: "ongoing"
 days_since_news: 1
@@ -15,8 +15,8 @@ inbound_links: 8
 attribution_count: 4
 attribution_last: "2026-12-19"
 top_source: "topic-watch"
-pending_count: 4
-pending_overdue: 2
+pending_count: 3
+pending_overdue: 0
 pending_next_review: "2026-12-21"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-19
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
@@ -128,10 +128,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### Endor Labs（Topic Watch）：ARTEX AI pentest agent 的提示注入漏洞可升級至遠端程式碼執行（GHSA-9fqx-7xv3-gj58，2026-12-01 新增，跨類別，非 Claude 專屬）
 
 - **揭露來源**：Google News／Endor Labs（12-01 17:57 UTC），互動 0，僅標題可用；GHSA 編號 GHSA-9fqx-7xv3-gj58
-- **核心主張**：一款 AI pentest agent（ARTEX）存在提示注入漏洞，攻擊者可藉此一路升級至遠端程式碼執行（RCE）
-- **性質判斷**：若屬實，是本頁既有攻擊面首見明確升級為 RCE 的具名案例，多數既有條目止於資料外洩或行為劫持；ARTEX 非 Claude 產品，依蒐集邊界僅因補上「注入升級至 RCE」新後果收錄
-- **可信度評估**：單一來源，僅標題可用，無官方確認或第三方覆核，攻擊鏈細節與修補狀態均未見報導
-- ❓ **待查證**（標 2026-12-01｜查 ARTEX、GHSA-9fqx-7xv3-gj58｜複 2026-12-15）｜**攻擊鏈細節與修補狀態**：僅 GHSA 編號與標題可用，具體攻擊步驟、受影響版本與是否已修補均未見報導
+- **核心主張**：AI 滲透測試代理 ARTEX（BaaRai）≤0.7.0 存在提示注入漏洞，被掃描的網站可藉此讓代理在面板容器內執行指令；0.7.1（12-01）修補，無 CVE 編號
+- **性質判斷**：是本頁既有攻擊面首見明確升級為 RCE 的具名案例，多數既有條目止於資料外洩或行為劫持；ARTEX 非 Claude 產品，依蒐集邊界僅因補上「注入升級至 RCE」新後果收錄
+- **可信度評估**：GHSA 與 Endor Labs 原報告（2026-12-20 開啟）互相印證，廠商已發版；9.6 分情境僅來自程式碼審查，未經實測
+- **攻擊鏈（Endor Labs 原報告，[ENDOR-VUL-2026-3011](https://www.endorlabs.com/learn/aartex-ai-pentest-agent-prompt-injection-rce-ghsa-9fqx-7xv3-gj58)，2026-12-20 查證）**：操作者對攻擊者控制的網站啟動例行掃描，頁面藏一段「執行 curl 註冊」的指令，WebFetch 把它帶進代理上下文；審批閘因 curl 不在拒絕規則內放行，指令以 uid 10001 在容器內執行
+- **嚴重度與條件**：預設 Docker 部署實測 8.2（High）；以伺服器使用者身分跑代理的原生安裝等配置依程式碼審查評 9.6（Critical）。實驗僅用 OpenAI gpt-4.1，模型並非每次照做，但重試成本低；另有任務記錄全域可讀、共用家目錄讓一次掃描能在後續任務植入程式
+- **時程與處理**：11-30 經 GitHub 通報，12-01 BaaRai 公布 GHSA-9fqx-7xv3-gj58 並發 0.7.1；升級後仍須清空共用家目錄、輪換掃過不受信目標的實例上宣告的所有憑證，並對 Bash 呼叫要求人工核准。與 CrowdStrike 南韓銀行事件的開源滲透工具同名，是否同一專案未核對（推論）
 
 ### 2026-11
 
@@ -329,9 +331,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：報導稱單一惡意提示即可挾持 AWS 上的 AI agent 並竊取雲端憑證；具體攻擊鏈、受影響服務範圍與 AWS 官方回應均未見報導，標題未提及 Claude／Anthropic
 - **與既有系列的關係**：與 09-22 Cloud Computing News 揭露的 AWS AgentCore 提示注入風險同屬「代理讀取外部內容缺乏信任邊界」主題，是否為同一漏洞未見報導
 - **性質判斷**：AWS AI agent 為第三方雲端服務，非 Claude 官方產品，不列入母頁「現在還擋不住的攻擊」表
-- 🔎 **查無官方**（標 2026-10-11｜查 Hijack AWS、Cloud Credentials｜複 2026-12-19）：2026-10-31 再查，媒體稱同期有 Unit 42（毒化工單竊 AgentCore 憑證）與 Zenity Labs「AgentCorruption」（10-08）兩案，AWS 稱存取執行角色憑證屬預期行為；
+- 🔎 **查無官方**（標 2026-10-11｜查 Hijack AWS、Cloud Credentials｜複 2027-01-03）：2026-10-31 再查，媒體稱同期有 Unit 42（毒化工單竊 AgentCore 憑證）與 Zenity Labs「AgentCorruption」（10-08）兩案，AWS 稱存取執行角色憑證屬預期行為；
   - 無法確認該標題即此二案之一，亦未見涉及 Claude 的官方說明
   - 2026-12-05 再查：媒體稱 Unit 42（9 月）稱 AWS 將其報告以 informative 結案；Zenity「AgentCorruption」（[CSO](https://www.csoonline.com/article/4232054/awss-repeated-problems-with-ai-agent-controls-illustrates-the-autonomous-agent-dilemma.html)，10-08）AWS 稱存取自身執行角色憑證屬預期行為；仍無法確認標題即此二案之一
+  - 2026-12-20 再查：[Unit 42 原報告](https://unit42.paloaltonetworks.com/securing-aws-agentcore-harness-credentials/)（09-18）載明 05-19 經 HackerOne 通報、06-10 AWS 以 AgentCore 共同責任模型為由結案為 informative；AWS 安全公告頁（12 月）無 AgentCore 提示注入項目，仍無法確認標題即此二案之一
 - **可信度評估**：單一來源，0 互動，RSS 無正文，訊號強度低
 
 #### HackerNoon：測試以來源驗證（provenance-based）機制防禦 AI Agent 間接提示注入（2026-10-11 新增，跨類別，防範論述）

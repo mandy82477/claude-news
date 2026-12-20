@@ -12,7 +12,7 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 11
-attribution_count: 32
+attribution_count: 33
 attribution_last: "2026-12-20"
 top_source: "github"
 pending_count: 0
@@ -34,8 +34,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-20
 
-> **no-agent-summary.js 後續：Flamerix 量到狀態列重傳吃掉 16.4% 花費**（2026-12-15）
-> 同一作者以「Flamerix」為名在 dev.to 發表完整版，量到自己 session 裡該計時器佔 16.4% 花費、19.7% API 請求（96% 落在 Opus），其他人測出約 8–26%。
+> **快取停頓逾 5 分鐘重建，佔 Claude 帳單 23.1%（Requesty 單一廠商數據）**（2026-12-20）
+> HN 464 分；訂閱額度內快取 1 小時，API key 等預設 5 分鐘，可設 promptCacheTtl 為 1h，機制見 [[entities/pricing]]。
 
 ---
 
@@ -130,6 +130,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### Requesty：停頓超過 5 分鐘就重建 prompt cache，佔 Claude 帳單 23.1%（2026-12-01）
+
+- **主線：** —
+- **核心模式：** 別讓對話停頓超過快取存活時間：訂閱額度內主對話快取 1 小時，API key、雲端、usage credits 預設 5 分鐘，後者可設 `promptCacheTtl` 為 `1h`（v2.1.242 以上）；計價機制見 [[entities/pricing]]。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有 cache-tax 保溫做法（[[topics/community-cost#2026-12]]）的量化動機：Requesty 稱停頓逾 5 分鐘重建快取佔 Claude 帳單 23.1%、GPT 9.3%；主線填 —。
+- **可信度註記：** 單一廠商自家流量數據，樣本與口徑未公開；HN 464 分（12-20 查證）；TTL 設定出自官方文件。
+- **來源：** Hacker News；[Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)、[官方文件](https://code.claude.com/docs/en/prompt-caching)
+- **成熟度：** ⏳ 新興（單一廠商數據，尚無獨立複算）
 
 #### allswebtech/hoprig：幫 Claude Code 與 OpenCode 設定運算環境、統一儀表板（含手機），撞到用量上限時換到另一家供應商接續（2026-12-12）
 

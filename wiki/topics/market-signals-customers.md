@@ -12,11 +12,11 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 8
-attribution_count: 20
+attribution_count: 21
 attribution_last: "2026-12-20"
 top_source: "google-news"
-pending_count: 27
-pending_overdue: 3
+pending_count: 23
+pending_overdue: 0
 pending_next_review: "2026-12-22"
 pending_signalled: 0
 staleness_exempt: null
@@ -42,7 +42,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > - **shattered.io：Grok 與 Claude API 定價對比，$2/$6 比 $8/$40 每百萬 token**：僅標題層級，比較的 Claude 模型版本與效能對比未附。
 >
 > 前一輪（2026-12-12）：
-> - **OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 贏過 Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot**：基準為 OpenAI 自報，未見第三方獨立複現。
+> - **OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 贏過 Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot**：基準為 OpenAI 自報；Artificial Analysis 12-11 評測指數 64 對 65、每任務成本約四分之一。
 
 ---
 
@@ -81,6 +81,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **為什麼這樣判**：新資訊是 OpenAI 發布新旗艦模型 GPT-6.3 Astra，自報 Terminal-Bench 4.1 分數高於 Gemini 4 Neon 與 Claude Fable 5.2、且只要 Fable 十分之一的單任務成本，同日已同步 GA 上線 GitHub Copilot（GitHub 官方部落格證實）；此前 11-19（第 2 則）記錄的是前代 Astra 6.2 與 Fable 5.2 對標、12 項任務輸 7 項，本則首次出現「贏過」而非「輸多贏少」的宣稱，且首次附上具體十倍價差數字。判負面是因為若十分之一成本的宣稱屬實，直接壓縮 Claude Fable 系列在同價格帶的定價空間，且已經是可購買的 GA 產品、不是測試版；但 Terminal-Bench 4.1 分數為 OpenAI 自家公布，測試方法論、題目選取與第三方獨立複現均未見報導，OrcaRouter 的比價是否採用官方牌價或促銷價也未載。事實見 [[topics/competitor-landscape]]。
 
 **下一個催化劑**：社群或第三方評測站（如 Artificial Analysis）是否獨立複現 Terminal-Bench 4.1 分數與成本比較；Anthropic 是否調整 Fable 系列定價或推出對應回應。
+
+**後續（2026-12-20）**：Artificial Analysis 12-11 評測（[原文](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)）：Intelligence Index 為 Astra（max）64、Fable 5.2 為 65，Astra 居第二；每個 Index 任務成本 $6.13 對 $26.54，約四分之一，與 OpenAI 自報的十分之一是不同測試。Fable 5.2 定價 12-20 仍為 $8／$40 per MTok，未見調整。上方判斷為當時所寫，不改。
 
 **你的選項**：(a) 什麼都不做，分數與成本比較均為 OpenAI 自報，獨立複現前不必當作定論；(b) 正在評估模型選型的開發者，留意第三方是否用同一測試集複現，再決定是否切換。
 
@@ -691,16 +693,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 追蹤中的里程碑
 
 - ❓ **待查證**（標 2026-12-20｜查 Grok、per Million Tokens｜複 2027-01-03）｜**比較的是哪一款 Claude 模型、是否有第三方測試效能與成本效益對比**：shattered.io 報導僅標題層級，模型版本與測試方法論均未見報導。
-- ❓ **待查證**（標 2026-12-12｜查 GPT-6.3、Terminal-Bench｜複 2026-12-26）｜**Terminal-Bench 4.1 分數與十分之一成本是否經第三方複現；Anthropic 是否調整定價**：OpenAI 自報 Astra 贏過 Fable 5.2，基準為自家公布。
+- 已查證（2026-12-20，[Artificial Analysis 評測](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)（2026-12-11）、[Anthropic 定價頁](https://platform.claude.com/docs/en/about-claude/pricing)）｜**GPT-6.3 Astra 的第三方評測與 Anthropic 定價**：Intelligence Index 為 Astra（max）64、Claude Fable 5.2 為 65，Astra 居第二。
+  - 每個 Index 任務成本 Astra $6.13、Fable 5.2 $26.54，約四分之一；OpenAI 自報的 Terminal-Bench 4.1 領先與「十分之一成本」是另一套測試，兩組數字不互相取代。
+  - Astra 成本以輸入為主：快取讀寫約 $4.28、推理與回答 token 約 $1.79；輸入 272K 以下每百萬 token $8／$40，超過則 $16／$60（整筆請求）。Fable 5.2 定價 12-20 仍為 $8／$40，未見調整。
 - ❓ **待查證**（標 2026-12-08｜查 Intuit、QuickBooks｜複 2026-12-22）｜**Intuit／Anthropic 整合開放的 Claude 方案範圍與時程是否經官方進一步說明**：TradingView、Yahoo Finance 等財經媒體同日轉述同一篇公告，方案範圍、合約金額與時程均未見報導。
 - ❓ **待查證**（標 2026-12-08｜查 usage credits、12 個月後過期｜複 2026-12-22）｜**Claude 使用額度改 12 個月到期適用的方案範圍、是否回溯既有額度是否經官方說明**：TechRepublic 報導僅標題層級，適用方案與回溯範圍均未附。
 - ❓ **待查證**（標 2026-12-08｜查 Tecan、藥物研發｜複 2026-12-22）｜**Tecan 與 Anthropic 的合作內容與是否有交易金額是否經官方揭露**：Bloomberg 報導僅標題層級，合作範疇未附。
 - 🔎 **查無官方**（標 2026-12-04｜查 Capital Group、理財顧問｜複 2027-01-02）｜**Capital Group AI 連接器的導入規模與費用是否經官方或 Capital Group 進一步揭露**：FF News 報導僅標題層級，技術細節、導入規模與是否付費採購均未見報導。
   - 2026-12-19 再查：官方 [claude.com Capital Group 連接器頁](https://claude.com/connectors/capital-group)僅載需 Capital Ideas Pro 帳號與登入，無導入規模、用戶數與價格；Capital Group 官網本環境連不上，其 12-02 新聞稿僅見搜尋摘要（稱建議搭配 Claude Enterprise）。
-- ❓ **待查證**（標 2026-12-04｜查 日本NEC、工作量｜複 2026-12-18）｜**NEC「砍工作量 70%」的計算基準、實施範圍與時程是否經官方或 NEC 進一步說明**：BigGo Finance 報導僅標題層級，70% 是否為 NEC 自家估算或有官方佐證均未見報導。
-  - 2026-12-19 再查：官方 [Anthropic×NEC 公告](https://www.anthropic.com/news/anthropic-nec)（2026-04-24）未載 70%，僅載約 3 萬名 NEC 集團員工可用 Claude；媒體稱（日本 BUSINESS INSIDER 系 sbbit 檢索摘要，原頁連不上）70% 為日本総研早期應用中編碼與測試階段工時減少，非通則；NEC 一手新聞稿未取得，標記保留。
-- ❓ **待查證**（標 2026-12-02｜查 Bedrock、Managed Agents｜複 2026-12-16）｜**AWS 是否公布 Bedrock session 計費具體費率；是否有報導比較與直營定價的成本差異**：定價文件僅稱改由 AWS 依 session 收費、一般規則不適用，費率與比較均未見報導。
-  - 2026-12-19 再查：官方 [claude.com 2026-12-02 文章](https://claude.com/blog/new-ways-to-build-with-claude-on-aws)稱 Managed Agents on Bedrock 為公開預覽，未載費率；AWS 定價頁本環境連不上，標記保留。
+- 已查證（2026-12-20，[NEC 新聞稿 2026-12-04](https://jpn.nec.com/press/202612/20261204_01.html)）｜**NEC「工作量減 70%」的基準與範圍**：NEC 稱 Claude Code 模式化服務 2026-12 起提供；在與日本總合研究所（2026-06 簽包括業務提攜）的先行適用案中，編碼與測試工序相較既有手法約減 70% 工時、期間縮為三分之一。
+  - 為單一先行案、公司自述，非通則；計算方法與案件規模新聞稿未載。Anthropic×NEC [04-24 公告](https://www.anthropic.com/news/anthropic-nec)未載 70%。
+- 已查證（2026-12-20，[AWS Bedrock 使用者指南「Charges」](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html#claude-managed-agents-bedrock-charges)、[Anthropic 定價頁](https://platform.claude.com/docs/en/about-claude/pricing)）｜**Managed Agents on Bedrock 的計費**：預覽期不另收服務費；模型用量依 Bedrock 現行價，session 用到的 AWS 資源（AgentCore Runtime 的 session 時間、S3 等）依各服務現行價，皆由 AWS 帳單收取。
+  - AWS 未公布 session 費率，正式上市時價格可能調整。
+  - 直營對照：Anthropic 定價頁載 session 執行時間每 session 小時 $0.08（僅 running 狀態計），並註明 Bedrock 上由 AWS 計費、該費率不適用；兩者成本差待 Bedrock 正式上市價公布才能比。
 - 已查證（2026-12-05，[Schwab 官方新聞稿](https://pressroom.aboutschwab.com/news-details/2026/Schwab-Announces-Platform-Enhancements-Including-MCP-Server-to-Connect-Clients-AI-Platforms-With-Their-Schwab-Accounts/default.aspx)，搜尋摘要所見、原頁本環境連不上）｜**Schwab MCP 伺服器目前僅對少數使用 Claude 的客戶試行，Schwab 稱數月內擴大客戶並增加支援的 AI 平台；官方未用「獨家」措辭，也未載具名平台或日期**：
   - 11-12 稿載：客戶自帶 AI 平台連到 Schwab 帳戶（市場資料與研究、部位績效、投組摘要、設警示；僅 thinkorswim 帳戶可交易、每步仍須客戶確認）；[10-15 秋季業務說明會逐字稿](https://content.schwab.com/web/retail/public/about-schwab/schwab_fall_business_update_transcript_10152026.pdf)稱已與 Claude 啟動試行、數月內擴大客戶與 LLM。
   - 執行長稱自家助理 Charley（路由到多個 LLM）是「偏好路徑」，自帶 LLM 走 MCP 伺服器並由 Schwab 控管驗證——Claude 試行不等於唯一供應商；「獨家」僅見 RIABiz 標題，無官方佐證。截至 2026-12-05 官方未公布新增平台名單或時程。
@@ -727,9 +732,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-10-29｜查 4,800、Financial Advisors｜複 2027-01-02）｜**Anthropic 向 Claude for Financial Advisors 用戶提供 4,800 美元額度抵用的適用範圍與期限是否經官方說明**：官方新聞室至 11-10 未載，前提需更正。
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無相關稿，仍未載。
   - 媒體稱（[InvestmentNews](https://www.investmentnews.com/transformation/schwab-offers-4800-credit-to-cover-claude-enterprise-seat-cost-for-rias/268779)）：4,800 美元額度由 Schwab 提供、非 Anthropic，等於 20 席企業方案一年最低消費，11 月 30 日前簽約者適用，token 用量費另計；是否延長未見報導。
-- 🔎 **查無官方**（標 2026-10-29｜查 Copilot Fusion、GitHub Copilot｜複 2026-12-14）｜**GitHub Copilot Fusion「以一半 API 成本勝過 Claude Code」的基準測試方法論是否公開或遭社群複現反駁**：官方新聞室至 11-10 無回應，GitHub 與評測方官網本輪環境無法連。
-  - 媒體稱（The New Stack、VentureBeat）：數字源自 Artificial Analysis 的 Coding Agent Index（獨立評測，方法由該站公開）：Fusion Max 60 分、每任務約 $5.59，對照 Claude Code＋Opus 5.5 Max 的 62 分、約 $11.42。
-  - 「一半」是 API 每任務成本、非 Copilot 訂閱價；約 40% 提速為 GitHub 自家數字；未見獨立複現或反駁。
+- 已查證（2026-12-20，[Artificial Analysis 評測文章](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)）｜**GitHub Copilot Fusion「約一半成本」基準的方法論**：評測方 Artificial Analysis 公開方法——Coding Agent Index v2.0，Fusion 以 Max 設定在 GitHub Copilot CLI 測試。
+  - 該指數等權重合併 Terminal-Bench 4.0、FrontierCode、SWE-Atlas-QnA-AA 三項；文章稱 Fusion 低於 Claude Code＋Opus 5.5（Max）2 分。
+  - 每任務成本 Fusion $5.59、Claude Code $11.42（依底層模型 token 計價，非 Copilot 訂閱價）；每任務約 720 萬 token，約為 Claude Code 的一半；FrontierCode Fusion 51 對 Claude Code 56。
+  - 約 40% 提速為 GitHub 自家說法；該文未載評測資助方；搜尋未見獨立複現或反駁。
 - 🔎 **查無官方**（標 2026-10-28｜查 Mithril Medicine、匿名創辦人｜複 2027-01-02）｜**Anthropic 收購 Mithril Medicine 的金額與條款是否經官方揭露，創辦人真實身分是否公開**：官方 10-27 研究文章未載收購價與條款。
   - 2026-12-19 再查：創辦人已具名 Cody Tranbarger（見 [[topics/anthropic-partnerships-compute]]，WBUR、Techstrong 檢索摘要同）；交易金額與條款媒體亦未報，[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）亦未載。
   - 2026-11-14 讀 [官方文章](https://www.anthropic.com/research/early-progress-drug-development)：載明已收購 Mithril（一人公司，研發兩種罕見肌肉萎縮症療法），未載日期、價格、條款。

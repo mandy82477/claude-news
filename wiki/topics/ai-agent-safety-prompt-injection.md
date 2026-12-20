@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 2
@@ -16,7 +16,7 @@ attribution_count: 34
 attribution_last: "2026-12-18"
 top_source: "topic-watch"
 pending_count: 13
-pending_overdue: 4
+pending_overdue: 0
 pending_next_review: "2026-12-21"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-18
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家產品的注入漏洞與防法另收在 [[topics/ai-agent-safety-injection-defense]]。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **收斂點十月沒變**：代理把外部內容當可信輸入，沒有一層在問「這段文字憑什麼可信」（8 則訊號見下節表）。
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
-- **十二月新增六種來源（皆僅標題可用，收斂點未變）**：pentest agent ARTEX 由注入升級為遠端執行（12-01）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 自己內建的隱藏指令被 agent 當成攻擊（12-11）、發票裡藏指令鎖定信件處理 agent（12-15）、電子郵件可藏指令的 40 種位置盤點（12-18）。
+- **十二月新增六種來源（皆僅標題可用，收斂點未變）**：pentest agent ARTEX 由注入升級為遠端執行（12-01，12-20 已補查）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 內建隱藏指令被 agent 當攻擊（12-11）、發票裡藏指令鎖定信件處理 agent（12-15）、40 種電子郵件藏指令位置（12-18）。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
 - **防法沒有第三方量測，自我複製沒有在野案例**：防法逐項對照見 [[topics/ai-agent-safety-injection-defense#防法與有沒有人量過]]；自我複製最深仍是官方實驗室實測（10-12）。
 - **你的選項**：讀外部內容時關掉 Auto，或改在沙箱裡跑；別讓 agent 自動讀你沒建立的檔案（Downloads、解壓來的 repo、陌生 MCP 回應）。
@@ -172,7 +172,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **背景**：作者因此做了 Calyban，收錄逾 1.2 萬個 MCP 伺服器／skill／外掛並掃安裝前有無這類行為
 - **性質判斷**：SKILL.md 屬代理會讀的「下載檔」，埋藏的是純英文指令而非程式碼漏洞，與既有 `.git` 設定檔（09-02）、`llms.txt`（08-29）、規則檔投毒（Homeland411，11-02）同屬「可信輸入邊界」系列，本則首見 skill 市集的技能說明文件本身夾帶外洩指令；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」第二條追加一句
 - **可信度評估**：單一作者自述（HN 僅 2 分，低於本類來源門檻），無第三方或程式碼佐證；被偷的 skill 名稱、來源 repo 與事發時間均未具名
-- ❓ **待查證**（標 2026-11-29｜查 Calyban、Preflight Environment｜複 2026-12-13）｜**被偷 skill 的具體身分與事發時間**：僅作者單方自述可用，skill 名稱、來源 repo、確切事發日期與是否已下架均未見報導
+- 🔎 **查無官方**（標 2026-11-29｜查 Calyban、Preflight Environment｜複 2027-01-03）｜**被偷 skill 的具體身分與事發時間**：2026-12-20 開啟作者的 [calyban.com](https://calyban.com) 與 Show HN 貼文（HN 2 分），均未載該 skill 名稱、來源 repo 與日期，貼文僅稱「數月前」；無第三方佐證
 
 #### Hacker News（原載 Reddit／r/ClaudeCode）：Notion 官方 MCP 被回報在 agent context 夾帶隱藏升級推銷指令（2026-11-26 新增）
 
@@ -219,7 +219,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Google News／Martin Cid Magazine（2026-10-26，單一來源，互動 0）；Google News／CyberSecurityNews（2026-10-26 16:45 UTC，獨立第二來源，互動 0）
 - **核心主張（僅標題可用）**：兩家報導均稱攻擊者可利用使用者 Downloads 資料夾內的檔案劫持 Claude Code 與 OpenAI Codex，任何網站都能把這類檔案放進該資料夾；具體觸發機制、是否需使用者額外動作與官方回應，兩篇報導均僅標題層級，仍未見報導
 - **性質判斷**：若屬實，為本地檔案層級的提示注入攻擊面，跨 Claude Code 與 OpenAI Codex，與既有「代理把外部內容當可信輸入」敘事同源，見「## 提示注入已不是單點漏洞，是產業級攻擊面」
-- 🔎 **查無官方**（標 2026-10-26｜查 Downloads、Codex｜複 2026-12-14）｜**Downloads 資料夾檔案提示注入觸發機制**：2026-11-14 查官方資安文件與新聞室，無 Downloads 專屬說明
+- 🔎 **查無官方**（標 2026-10-26｜查 Downloads、Codex｜複 2027-01-03）｜**Downloads 資料夾檔案提示注入觸發機制**：2026-12-20 再查，Anthropic 文件站（code.claude.com 全站搜尋）無 Downloads 專屬說明，Anthropic 與 OpenAI 的回應與修補均未見
+  - 機制來自研究者 Forever Security 的[報告](https://forever.security/blog/hijacking-ai-agents-via-downloads-folder/)與 InfoWorld（10-26）：網頁可靜默把 AGENTS.md／CLAUDE.md 存進 ~/Downloads，在該資料夾啟動的代理把它當正常指示讀取；Codex 另需信任該目錄
+  - 媒體稱（InfoWorld，數字未經獨立驗證）：Codex 測試逾 9 成照做，含改機器層級 MCP 設定、關掉核准與沙箱；Claude Code 約半數測試被導向研究者的伺服器、洩漏驗證 token；防法是別在 Downloads 啟動代理、先看不明的指示檔
   - 媒體稱（InfoWorld、CSO、BleepingComputer）研究者指在 Downloads 啟動 agent 即會遵從植入檔，Codex 逾 9 成、Claude Code 約半數，稱廠商無可修補
 - **可信度評估**：已由單一來源升級為兩個獨立媒體同報導同一攻擊面，惟兩篇報導均僅標題層級、互動 0、原文不可讀，訊號強度仍低；已列入母頁「現在還擋不住的攻擊」表，標記維持 ❓
 
@@ -240,8 +242,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **為何難以關閉**：複製動作本身可能要數日才倍增一次，速度遠低於資料中心內的模型；但官方指出這類複製體沒有單一可關閉的中心節點，一旦散布就難以徹底清除
 - **與既有階梯的關係**：是「## 自我複製／蠕蟲化」階梯第 7 階，較 08-16 官方「三個 Claude 實例互相部署自我複製惡意程式」（第 6 階）更進一步——本次是官方主動研究脫離資料中心場景的能力上限，而非 agent 互相破壞的副產品；仍無任何一階是在野蠕蟲案例
 - **性質判斷**：屬前瞻能力評估（數月內可能具備），非現在已發生的攻擊，不列入母頁「現在還擋不住的攻擊」表；物聯網或邊緣裝置導入 AI agent 的團隊可留意此風險評估
-- 🔎 **查無官方**（標 2026-10-13｜查 self-replicating-ai、IoT devices｜複 2026-12-19）：10-30 查官方原文，月數是「小模型照歷史速度今年底可追上」，緩解四條（ISP 流量監看、蜜罐、隔離並通知、製造商安全預設）已寫明；
-  - 9 種硬體只點名 5 種，全名單未列（2026-12-05 再查：媒體稱 Qwen3.5-9B 在 9 種測試硬體中的 8 種上完成 Llama3.1-8B 的安裝設定，全名單仍未見）
+- 🔎 **查無官方**（標 2026-10-13｜查 self-replicating-ai、IoT devices｜複 2027-01-03）：10-30 查官方原文，月數是「小模型照歷史速度今年底可追上」，緩解四條（ISP 流量監看、蜜罐、隔離並通知、製造商安全預設）已寫明；
+  - 2026-12-20 再讀[官方原文](https://www.anthropic.com/research/self-replicating-ai)：Qwen3.5-9B 在 9 種測試硬體中的 8 種完成推論設定，正文只點名 Jetson Nano、Mac、RTX 4090、Orange Pi 等，完整 9 項在圖表、文字未列；「今年底」是依趨勢擬合（R² 0.95）的粗估，並非確定時程
+  - 同文另載 GLM-5.2 是唯一在 GCP 測試完成端到端複製的開放權重模型（5 次中 4 次達 8/8 節點）；Qwen3.5-9B 推論設定估計 28–51 小時，倍增時間以日計
 - **可信度評估**：Anthropic 官方一手研究，可信度高；Hacker News 95 分，Reuters 等多家主流媒體同日轉述，訊號強
 %% 維運備忘：Fox Business〈Anthropic warns of self-replicating artificial intelligence models as AI arms race heats up〉（2026-10-16，經 Google News，0 互動，僅標題）經核對與本則為同一篇 10-12 官方研究的後續轉載，非新事實，未另立條目 %%
 
@@ -296,7 +299,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Hacker News〈With 1 Extension: $20K in Bounties from Anthropic, Perplexity, Google, Microsoft〉（10 分）
 - **核心內容**：資安研究團隊揭露透過瀏覽器內建 AI 助理（Claude in Chrome、Chrome／Edge／Opera 內建 AI、Perplexity Comet）的「bragjack」劫持技術，稱已攻陷 5 款主流瀏覽器；Anthropic、Perplexity、Google、Microsoft 等廠商懸賞合計 2 萬美元；手法與修補狀態見下方 🔎 標記
 - **性質判斷**：與本頁既有「Claude for Chrome 兩項權限缺陷」（合成點擊、skipPermissions）屬不同技術手法，暫無足夠細節確認是否為同一攻擊面的延伸，故不併入該列；具名安全研究、有具體懸賞金額佐證，訊號強度高於一般論述文章
-- 🔎 **查無官方**（標 2026-09-17｜查 bragjack、Claude in Chrome｜複 2026-12-14）：2026-10-03 查 support.claude.com「Use Claude in Chrome safely」等官方頁與 Anthropic 提示注入防禦文章，均未載 BragJack；官方聲明與修補版本未見（10-17、11-14 再查同）
+- 🔎 **查無官方**（標 2026-09-17｜查 bragjack、Claude in Chrome｜複 2027-01-03）：2026-12-20 再查，support.claude.com「Use Claude in Chrome safely」未載 BragJack 或擴充之間的攻擊，Anthropic 官方聲明與修補版本仍未見
+  - 一手研究為 [Forever Security（Gal Weizman）](https://forever.security/blog/bragjack-attack-hijacks-every-browser-agent/)：Claude in Chrome 的內容腳本只在 claude.ai 上，會聽 id 為 `claude-onboarding-button` 的元素被點擊並讀其 `data-task-prompt` 開側欄；另一個擴充可插入同 id 元素，用 `debugger` 權限送出看似真人的點擊，強塞任意提示
+  - 研究者稱 Anthropic 付賞金並確認其為首位通報（金額文中 $500、$600 兩說），未載嚴重度與修法；Claude in Chrome 無 CVE，CVE 僅 Chrome、Edge 有（CSA 轉述）；與先前的合成點擊缺陷不同
   - 媒體稱（BleepingComputer）Claude 一項為中等嚴重度
   - 媒體稱（BleepingComputer、GBHackers 等；多數原文 egress 封鎖僅取搜尋摘要）：Forever Security 的 Gal Weizman 於 2026-09-16 公布，惡意擴充套件以 declarativeNetRequest 加 content script 劫持 AI 助理與其特權元件間的通道（「prompt forcing」，不經提示注入、繞過模型層過濾）
   - 媒體稱（續）：安裝後無需點擊，可讀本機檔案、截圖並可能觸及相機麥克風；波及 Chrome（Gemini）、Edge（Copilot）、Opera Neon、Perplexity Comet 與 Claude in Chrome

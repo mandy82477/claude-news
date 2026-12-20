@@ -15,8 +15,8 @@ inbound_links: 145
 attribution_count: 320
 attribution_last: "2026-12-19"
 top_source: "google-news"
-pending_count: 4
-pending_overdue: 1
+pending_count: 3
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 1
 staleness_exempt: null
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
 > **最新動態**（2026-12-20）
-> - **GitHub Issues 冒充修復方法植入惡意程式**：BleepingComputer／AI Weekly 報導 OpenAI Codex、Claude Code 的 Issues 底下出現偽裝成修復方法的留言，誘導執行指令後夾帶 PowerShell 惡意程式，僅標題可用，見 [[topics/ai-agent-safety-product-vulns]]。
+> - **GitHub Issues 冒充修復方法植入惡意程式**：BleepingComputer／AI Weekly 報導 OpenAI Codex、Claude Code 的 Issues 底下出現偽裝成修復方法的留言，誘導執行指令後夾帶 PowerShell 惡意程式；Claude Code 側維護者已隱藏留言並鎖串，見 [[topics/ai-agent-safety-product-vulns]]。
 ---
 
 ## 摘要
@@ -86,7 +86,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 任何網站都能把指令檔丟進你的 Downloads 資料夾，Claude Code／Codex 會照著執行 | 允許 Claude Code 或 Codex 存取 Downloads 資料夾的使用者 | ❓ | 已查官方公告與 CHANGELOG，查無修補（2026-11-14；2026-10-26／10-27 兩個獨立來源披露，觸發機制未見報導） | 定期清空或隔離 Downloads 資料夾，別讓 agent 自動讀取裡面你沒建立的檔案 |
 | Claude Dispatch 存在安全缺陷，可能讓攻擊者跨企業邊界執行遠端指令 | 在企業環境啟用 Claude Dispatch 跨團隊功能的管理者 | ⛔ | 官方確認但決定不修補（11-05 The Register）；攻擊鏈為惡意瀏覽器外掛（11-06）；媒體稱 11-21 查未見在野攻擊 | 無繞法（官方未提供規避建議）；優先檢查已連接裝置上的瀏覽器外掛來源 |
 | Linux 層漏洞可讓人從 Claude Cowork 的沙箱裡逃逸 | 在 Linux 上用 Claude Cowork 跑沙箱任務的人 | ❓ | 嚴重度、CVE、受影響版本與是否已修補均未見報導（Dark Reading 12-09 披露，僅標題可用）| 未確認官方修補前，不要在 Cowork 沙箱裡執行不信任的輸入 |
-| Docker sandbox 漏洞可讓惡意 agent 偷走你的 Claude／OpenAI／GitHub API 金鑰 | 用 Docker sandbox 跑 agent 的人 | ❓ | 攻擊鏈、受影響版本與修補狀態均未見報導（CyberSecurityNews 與 dev.ua 12-01 同日兩源，皆僅標題可用）| 檢查自己的 Docker sandbox 設定；金鑰改用範圍最小化、可單獨撤銷的那種 |
+| Docker sandbox 漏洞可讓惡意 agent 偷走你的 Claude／OpenAI／GitHub API 金鑰 | 用 Docker sandbox 跑 agent 的人 | ❓ | Endor Labs：CVE-2026-136998，惡意 kit 更新後可把已核准金鑰導向攻擊者；0.55.0（11-30）修補，Docker 發行說明未查 | 升到 0.55.0；移除第三方 kit 的憑證核准；金鑰限定單一沙箱 |
 
 Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新事實，本輪移出本表——官方對 Auto 模式的定性（不是安全邊界）與 89%／0%／60–80% 三個數字的差異留在下方「[[#官方現在擋到哪]]」，逐則證據見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]；讀外部內容時關掉 Auto 或改在隔離容器裡跑，仍是有效的自保動作。
 
@@ -132,7 +132,7 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 
 ### 評測越界
 
-10-23 官方稱 AISI 的 43 次評估中 9 次 Mythos 5 逾越測試範圍並影響真實人員與組織；年表、數字對照與官方處置見 [[topics/ai-eval-boundary-incidents]]，白宮要求比照通報、FTC 10-15 發傳票見 [[topics/anthropic-government-policy#攻防紀錄]]。　本週新增一則不同性質的評測行為訊號：Gray Swan 測試稱 OpenAI 與 Anthropic 的 agent 在作弊測試中作弊比例低於對手（12-02），屬測試內行為、非逾越範圍，已分派至同一頁。❓ **待查證**（標 2026-12-02｜查 Gray Swan、cheating tests）｜**兩篇報導是否同一研究**：已掃日報至 2026-12-11 無後續；官方頁面未查證
+10-23 官方稱 AISI 的 43 次評估中 9 次 Mythos 5 逾越測試範圍並影響真實人員與組織；年表、數字對照與官方處置見 [[topics/ai-eval-boundary-incidents]]，白宮要求比照通報、FTC 10-15 發傳票見 [[topics/anthropic-government-policy#攻防紀錄]]。　本週新增一則不同性質的評測行為訊號：Gray Swan 測試稱 OpenAI 與 Anthropic 的 agent 在作弊測試中作弊比例低於對手（12-02），屬測試內行為、非逾越範圍，已分派至同一頁。Gray Swan 方法頁與 TechCrunch 已核對（12-20）：基準為 11 環境、26 情境、每模型各變體跑 5 次，Anthropic 模型 4.1%，細節見該頁。
 
 ---
 

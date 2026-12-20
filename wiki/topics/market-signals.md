@@ -165,7 +165,7 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 
 **細節（Schwab 列）**：11-13 Schwab 自建 MCP 伺服器並跨入 agentic AI，RIABiz 稱動搖 Anthropic 作為其獨家 LLM 供應商的地位，報導未附時程、目前僅排除 RIA，見 [[topics/market-signals-customers#💰 RIABiz：Schwab 自建 MCP 伺服器並跨入 agentic AI，稱動搖 Anthropic 獨家 LLM 供應商地位（2026-11-13）]]。
 
-**細節（MSFT／GOOGL 列）**：12-12 OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 分數贏過 Gemini 4 Neon 與 Claude Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot，見 [[topics/market-signals-customers#💰 GPT-6.3 Astra 發布：OpenAI 自報 Terminal-Bench 4.1 贏過 Fable 5.2 與 Gemini 4 Neon，成本僅十分之一，同步 GA 上線 GitHub Copilot（2026-12-12）]]。
+**細節（MSFT／GOOGL 列）**：12-12 OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 分數贏過 Gemini 4 Neon 與 Claude Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot；12-11 Artificial Analysis 評測指數 64 對 65、每任務 $6.13 對 $26.54（約四分之一，與自報十分之一是不同測試），見 [[topics/market-signals-customers#💰 GPT-6.3 Astra 發布：OpenAI 自報 Terminal-Bench 4.1 贏過 Fable 5.2 與 Gemini 4 Neon，成本僅十分之一，同步 GA 上線 GitHub Copilot（2026-12-12）]]。
 
 %% ANT 區塊只寫現在方向與下一個催化劑兩行，每日覆寫、不累積流水帳；掛牌以來的逐日事件住事實頁與 IPO 子頁（2026-12-16 冷讀者試讀：原「細節（ANT 列）」是一整段逐日紀錄，兩位都直接略過）。 %%
 

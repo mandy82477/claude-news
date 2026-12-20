@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 2
@@ -15,8 +15,8 @@ inbound_links: 25
 attribution_count: 92
 attribution_last: "2026-12-18"
 top_source: "google-news"
-pending_count: 35
-pending_overdue: 2
+pending_count: 33
+pending_overdue: 0
 pending_next_review: "2026-12-21"
 pending_signalled: 1
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-18
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -120,7 +120,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 12-03 | 濫用 | Bloomberg：有人把 Claude 當犯案工具，協助設計竊取一家新創公司全部程式碼庫的手法 | Bloomberg（3 個來源跟進），僅標題可用，第三方說法 🔎 查無官方 ⟨Q-01⟩ |
 | 11-30 | 防護 | Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦 | 官方一手（claude.com），日報摘要層級；HN 132 分；TipRanks 另稱 Mythos 協助找出 129,000 個漏洞（僅標題） |
 | 11-30 | 能力 | Anthropic 稱找到可破解 NIST 推動 PQC 標準 ML-KEM／ML-DSA 的多項式量子演算法；CIRG 獨立密碼學社群同日發表初步評估，確認研究屬實 | 官方部落格＋CIRG 聲明（HN 803 分）；Guardian／Reuters／CNBC／BBC／CBS／Euronews／LA Times／Bloomberg／DW 等十餘家媒體同日跟進，正式論文全文未見發布 |
-| 11-30 | 能力 | Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot | 官方一手（〈Finding and fixing an 18-year-old vulnerability in server firmware〉）；The Hacker News 12-01 跟進，僅標題可用 |
+| 11-30 | 能力 | Anthropic 官方部落格：協助找出存在 18 年的伺服器韌體漏洞（CVE-2026-97631，EDK II 網路開機驅動，Secure Boot 檢查之前） | 官方一手（Anthropic 研究文章，11-30）；TianoCore 評 CVSS 4.0 9.5；NVD 10-22 收錄 |
 | 11-26 | 測試 | Malwarebytes／The New Stack：逾 1,700 個陷阱測試 Claude 代理沙盒逃脫傾向，結果好壞兼具；dev.to 補充「徹底執行」「權威身分」等措辭提高逃脫機率 | 即 Siren 評測（12-12 官方查證，見該日條目）；措辭效應僅媒體轉述 |
 | 11-25 | 測試 | Interesting Engineering／SiliconANGLE：Anthropic「Siren」測試，弱化沙盒限制下 Claude 代理最高 32% 的測試突破限制 | 官方 Siren 頁（11-24）：21%～32% 情境取用沙盒外資源，非真實事件率 |
 | 11-25 | 防護 | TechRepublic：Claude Misuse Beta 讓企業安全團隊看到哪些使用行為被標記濫用 | 即 EFS 公測（官方未用「Misuse Beta」一名），12-12 查證 |
@@ -300,13 +300,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - [12-02 後量子聯合聲明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)未點名 ML-KEM／ML-DSA，未引用論文
   - [12-05 Anthropic／OpenAI 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)稱發現不影響 NIST 後量子標準，與 Anthropic 近期格密碼論文（連到 GitHub）無關，不公布方法
 
-#### Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot（2026-11-30 新增）
+#### Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞（CVE-2026-97631，發生在 Secure Boot 檢查之前）（2026-11-30 新增）
 
-- **揭露來源**：Anthropic Blog〈Finding and fixing an 18-year-old vulnerability in server firmware〉；The Hacker News 12-01 跟進，僅標題可用
-- **核心主張**：Claude 協助安全研究團隊找出存在 18 年的 UEFI 韌體漏洞，可繞過 Secure Boot；官方發布修補方式，細節止於標題層級
+- **揭露來源**：[Anthropic 研究文章〈Finding and fixing an 18-year-old vulnerability in server firmware〉](https://anthropic.com/research/server-firmware-vulnerability)（11-30，2026-12-20 開啟原文）；The Hacker News 12-01 跟進
+- **核心主張**：Anthropic Frontier Red Team 以未發表的內部 Claude 模型於 9 月初找到 TianoCore EDK II 網路開機（PXE）驅動的漏洞 CVE-2026-97631，Google 團隊同期獨立發現，兩隊合併處理並走協調揭露
+- **誰會中**：能對正在網路開機的機器送出特製 ICMP 錯誤封包的未驗證攻擊者，可在作業系統載入前改寫韌體記憶體並執行程式；Secure Boot 與量測開機在 OS 載入器才檢查，管不到這段（官方文章）。此與媒體標題的「繞過 Secure Boot」不同：官方寫的是漏洞發生在其檢查之前
+- **受影響範圍**：2008 年 4 月起至修補前的所有 EDK II 版本，連帶繼承同檔案的 Project Mu、OVMF（多數虛擬機使用）與 Arm、DPU 分支；官方稱已與 AMI、Insyde、AMD、Intel、Dell、Supermicro 協調，下游修補預期數月才到齊
+- **修補與編號**：10-15 精修後的修補併入 EDK II 參考程式碼，約一週後 TianoCore 發布公告，官方評 CVSS 4.0 9.5；NVD 已收錄 CVE-2026-97631（10-22，狀態延後分析，描述為越界寫入）
 - **性質判斷**：屬 AI 輔助漏洞研究能力展示，與既有 Chrome／Safari／Windows／Linux 漏洞、開源安全問題系列同類，首見鎖定伺服器韌體層
-- **可信度評估**：官方一手部落格發布，The Hacker News 同日跟進但僅標題可用；漏洞細節、修補範圍與受影響廠商清單均未見報導全文
-- ❓ **待查證**（標 2026-11-30｜查 UEFI、Secure Boot｜複 2026-12-14）｜**漏洞細節與修補範圍**：官方部落格與 The Hacker News 均止於標題層級，受影響廠商、CVE 編號與修補時程未見報導
+- **可信度評估**：官方一手文章加 NVD 紀錄，漏洞細節已證實；各廠商的韌體修補時程未公布
 
 ### 2026-11
 
@@ -663,10 +665,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **後續查證（2026-10-24）**：據 CrowdStrike 報告（BleepingComputer、Korea Times、TheNextWeb 轉述），入侵發生於 9 月底至 10 月初，攻擊者用開源滲透工具 ARTEX 搭配多款 LLM；CrowdStrike 以中等信心判斷為華語、財務動機的個人，未歸因給特定駭客組織
 - 報導稱 Claude 用於研究（如詢問南韓外洩資料的交易管道、製作假資安研究員履歷）；Shinhan、KB Kookmin、Hana 為受害銀行，南韓警方 10-06 立案；其一報導稱 Shinhan 約 2.5 萬名客戶、KB 119 名客戶資料外洩，各報導不一
 - 嫌疑人（廣東 26 歲男子）身分僅見報導指稱；Anthropic 官方站未見對應說明（2026-10-24 查）
-- 🔎 **查無官方**（標 2026-10-11｜查 ARTEX、GLM-5.3｜複 2026-12-19）：CrowdStrike 報告經轉述稱華語財務動機個人（中等信心），未歸因國家背景；
-  - （2026-12-05 再查：CrowdStrike 一手報告 [Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/)；
-  - 媒體稱其 10-07 報告指 ARTEX 為中國開發的開源代理式滲透工具、主後端 DeepSeek v4.1-flash，GLM-5.3 與 Grok 4.6 補充 Claude Code 工作階段，證據指向人類操作者；「華語財務動機」歸因與銀行受害數（兩家 vs 至少七家）各報不一，一手報告全文本輪未讀）
-  - 2026-10-31 再查，媒體稱（BleepingComputer、Cyber Magazine）ARTEX 主後端為 DeepSeek v4.1-flash，GLM-5.3 與 Grok 4.6 為補充，與 Korea Times 說法不同，「華語」歸因本輪未找到佐證；Anthropic 官方站無對應說明
+- **一手報告（2026-12-20 開啟原文）**：[CrowdStrike 10-07 報告](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/)稱活動在 9 月底至 10 月初；未歸因具名組織，依中國開發的 ARTEX 與中文提示，以中等信心判斷為華語、財務動機的個人
+- ARTEX 主後端為 DeepSeek v4.1-flash，另在 Claude Code 工作階段補用 GLM-5.3 與 Grok 4.6；研究者能看到過程，是因 Claude Code 對話記錄與記憶檔留在開放目錄；受害機構數 CrowdStrike 稱未確認，銀行數各報導不一；Anthropic 官方站查無對應說明（2026-12-20）
 - **可信度評估**：CrowdStrike 為具名資安公司一手研究，經 Benzinga 單一媒體轉引，攻擊鏈細節尚未揭露，訊號強度中等偏高；單一人士歸因僅見 Reddit 週熱門貼文轉述，未見 CrowdStrike 原始報告佐證，訊號強度低
 
 #### Anthropic 官方推出擴大版 Cyber Verification Program，分三層存取；官方自述 Glasswing 夥伴已找出至少 129,000 個漏洞（2026-10-07 新增，CVP 官方升級）
@@ -838,7 +838,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### 2026-11-30
 - **[🛠️ 新增，官方一手] Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦**：Mythos 首度進 GovCloud，詳見「## 技術彙整」
 - **[🔴 新增，官方一手＋CIRG 確認] Anthropic 稱找到破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 發表初步評估**：CNBC／CoinDesk 稱對現行系統與 Bitcoin／Ethereum 無立即威脅，正式論文未見發布，詳見「## 技術彙整」
-- **[🛠️ 新增，官方一手] Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞，可繞過 Secure Boot**：詳見「## 技術彙整」
+- **[🛠️ 新增，官方一手] Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞（CVE-2026-97631，發生在 Secure Boot 檢查之前）**：詳見「## 技術彙整」
 
 ### 2026-11 時序
 

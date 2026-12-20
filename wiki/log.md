@@ -10924,3 +10924,14 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - Copilot 12-30 與 2027-01-01 兩個期限進倒數表：是對手產品的期限，已在對手頁。
   - 08-08 讀者筆記（記憶格式規約）：本週只有一則功能請求，維持 ⏳。
 - 聚焦校準：非本月首次週度回顧，跳過（12-12 已做，65.2%）。
+
+## 2026-12-20 本機 /weekly 補跑（W51 已由雲端出刊，週報凍結不改）
+
+- **跨家榜單快照（5b）**：12 榜更新到 `topics/model-task-leaderboard`。文字榜與音樂榜首位換人，影片榜前三名全換，語音辨識二、三名互換；做網頁榜有人機驗證，只取得頁面摘要，分數存疑已註明。
+- **逾期待查證（5c）**：48 筆清到 0，另處理 GPT-6.3 Astra 一筆。能查實的改寫成事實並附來源，查不到的改標「查無官方」與新複查日。主要結果：
+  - Vite 漏洞為 CVE-2026-140097，補上受影響條件、修補版本與處置；公告列的 8.2.5 在 npm 查無，實裝 8.2.6。
+  - NEC「減 70%」是單一先行案的編碼與測試工時；Copilot Fusion 約一半成本出自 Artificial Analysis 原文；營收對運算成本比 2.08 降到 1.72 可由招股書自算；兩家遊說公司 163 萬美元經聯邦申報查實。
+  - 回掃 `anthropic-ipo`、`anthropic-government-policy`、`enterprise-tool-tracker`、`competitor-landscape`、`pricing-incidents`、`overview` 的舊說法。
+- **社群補掃**：Hacker News 標題只寫 Claude 的討論長期漏抓，程式已修（commit f89c6fa7）；補進五則（Claude 長文淹沒、MITNC 授權、API 性價比、任務框架實驗、快取停頓成本）。不收「silently degrades output」與 Kindle DRM 兩則：原始證據打不開。
+- **競品補實**：Gemini Helium 定價、Skydive 平台與額度、GPT-6.3 Astra 第三方成本（約 Fable 5.2 的四分之一，官方自報為十分之一，兩者是不同測試）。
+- **未解**：SEC 招股書主編抽核時被擋（403），數字由記者讀原文取得，主編只覆核比值算術；The New Stack 快取文與 The Register 合約文打不開，未採用。

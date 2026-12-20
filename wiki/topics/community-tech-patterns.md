@@ -32,10 +32,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-20
 **最後新聞更新：** 2026-12-20
 
-> **Multi-agent 架構、Skills 設計（含可靠性測試）、Plugin / MCP 整合三子頁各添新收錄**（2026-12-20）
+> **Multi-agent 架構、Skills 設計（含可靠性測試）、Plugin / MCP 整合、Token / 成本優化四子頁各添新收錄**（2026-12-20）
 > - [[topics/community-multi-agent]] 添 ReadyAgent：本機「數位員工」桌面工作區，底層接 Codex 與 Claude Code 處理辦公任務。
 > - [[topics/community-skills]] 添醫學論文寫作 skills 合輯；dev.to 實測指 AI reviewer 貴 25 倍卻比寫死規則更不準。
 > - [[topics/community-integrations]] 添 claude-watch-video：`/watch` 指令讓 Claude 看影片並附時間戳記回答。
+> - [[topics/community-cost]] 添快取停頓成本：Requesty 稱停頓逾 5 分鐘重建佔帳單 23.1%，做法是改 1 小時 TTL。
 
 ---
 
@@ -82,7 +83,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|---|
 | [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口 | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-20 |
 | [[topics/community-memory]] | 怎麼讓 agent 跨 session 記得專案、CLAUDE.md 怎麼寫才會被照做、context 怎麼不被撐爆 | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-17 |
-| [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-15 |
+| [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型 | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-20 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量 | Skills 設計、可靠性測試 | 2026-12-20 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰 | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-12-17 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦 | Plugin / MCP 整合 | 2026-12-20 |

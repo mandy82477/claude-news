@@ -152,7 +152,8 @@ S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表�
 - **10-13 中國線新增**：Anthropic 發布防禦性蒸餾研究，稱新方法已讓蒸餾者從 Claude 竊得的資料量減少約 90～99%；The Decoder 稱蒸餾式推理 token 竊取「減少高達 99%」，落在官方區間上緣（[Anthropic 研究](https://www.anthropic.com/research/distillation-defenses)、[The Decoder](https://news.google.com/rss/articles/CBMizwFBVV95cUxObDFIVHFpeHdyaFNHR192aEFSU2Y0RjRhYktNYU1rNHJaYkMxYjlIaTYzU0RwSDY1T3BhRVVZVEx5c0xocHV1cVF4bkhpY2txVjF0OXI4ckczZmVTYVk4NVhuT0x2U0ZheEZEdkNzTUc4dENTOEtrdFJKODdObU0xYTNpaGtKUE03YjMzb1YwQ3ZwcEZBX1dQWGZVUWh4UG9oc08zV0dTV3hfa0IyYkxETG42WUNoQ1FRbkZJUUFkRHFKOUlOMUxTZ0NKODYyNWc?oc=5)）
 - **11-13 中國線新增**：Technology Org（經 Google News）報導 Anthropic 收緊 Claude 在中國的存取規則；具體條款與生效日期均未見報導，僅標題可用，與 11-12 帳號封禁規則報導（見「## 攻防紀錄」）是否為同一事件未見報導，並陳記錄
 - **Anthropic 的政治與遊說佈局**：08-28 麻州州議會獻金與遊說支出增加（The Boston Globe），延續「州級 AI 規則倡議」；Dario Amodei 與員工捐逾 300 萬美元予 PAC「Public First」，與公司 4000 萬美元予 Public First Action 屬同體系兩法律實體。距今最後動態 11-17，未列入上表，此處續留追蹤。
-- **11-17 新增**：ZeroHedge（經 HN，99 分）報導，Anthropic 兩家遊說公司持續活動於國務卿 Rubio 任內辦公室，其中一家（由 Rubio 前參議院幕僚長主持）自 2025-04 起已付 74 萬美元，兩家合計 163 萬美元；一份報告列其 4–6 月客戶名單含國家安全會議（NSC），單一媒體報導。
+- **11-17 新增**：ZeroHedge（經 HN，99 分）報導，Anthropic 兩家遊說公司持續活動於國務卿 Rubio 任內辦公室，其中一家（由 Rubio 前參議院幕僚長主持）自 2025-04 起已付 74 萬美元，兩家合計 163 萬美元；一份報告列其 4–6 月客戶名單含國家安全會議（NSC）。
+  - 12-20 以聯邦遊說申報查實：Continental 74 萬＋Ballard 89 萬，2025-04 至 2026-09；只列到國務院、NSC 等機關，未列 Rubio 個人辦公室，見 [[topics/market-signals-legal]]。
   %% 09-27 讓位給澳洲參議院AI調查聽證會線（表滿載） %%
 - **澳洲參議院AI調查聽證會**：09-27 至少 4 個來源報導傳喚 OpenAI、Anthropic 執行長出席聽證會；09-28 Reuters／The Guardian 報導兩公司確認不出席 10 月 1 日聽證會，衛報將此與 OpenAI 遭駭事件餘波並提；具體法律強制力與衛報所稱關聯均未見報導。與既有「澳洲著作權遊說」線（07-13 起）當事國相同、議題不同，是否同一佈局待後續釐清。
 - **英國測試機構模型存取受限**：Politico（09-24）與 Bloomberg（09-25）跨媒體報導白宮要求 OpenAI、Anthropic 暫緩向英國測試機構提供新模型，待美方完成審查，僅標題可用。與 09-09「未依 AISI 要求提交 Mythos 5.1」時間相近，惟兩則報導未建立因果關係，暫不合併。
@@ -361,7 +362,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 | 2026-11-30 | 🏢 | Anthropic 官方：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦 | Mythos 首度進 GovCloud；官方稱為首個讓核可客戶處理 ITAR 工作負載的區域；經 CVP 申請，見 [[topics/ai-agent-safety-cyber]] |
 | 2026-11-30 | 🌐 | Bloomberg：Anthropic、OpenAI 兩家 CEO 同日呼籲約束先進 AI；OpenAI 官方同日發表共同安全標準提案〈People must remain in control of the future〉 | 僅標題與官方摘要層級；提案的具體標準與 Anthropic 是否採納均未載；Amodei 側見 [[topics/rsi-warnings-reactions]] |
 | 2026-11-30 | 🌐 | NBC News：Nvidia 對外國晶片買家加限制，同日 Amodei 呼籲出口管制 | 僅標題可用；限制範圍與 Amodei 主張的管制對象未載；與 11-08 黃仁勳反對全面晶片禁售的分歧並陳 |
-| 2026-11-17 | 🏢 | ZeroHedge（經 HN，99 分）：Anthropic 兩家遊說公司持續活動於國務卿 Rubio 辦公室，其中一家自 2025-04 起已付 74 萬美元，兩家合計 163 萬美元 | 一份報告列其 4–6 月客戶名單含國家安全會議（NSC）；單一媒體報導，具體遊說內容與是否影響政策未見報導，詳見「線的細節」政治與遊說佈局段落 |
+| 2026-11-17 | 🏢 | ZeroHedge（經 HN，99 分）：Anthropic 兩家遊說公司持續活動於國務卿 Rubio 辦公室，其中一家自 2025-04 起已付 74 萬美元，兩家合計 163 萬美元 | 一份報告列其 4–6 月客戶名單含國家安全會議（NSC）；金額與機關 12-20 經聯邦遊說申報查實，具體遊說內容與是否影響政策未見報導，詳見「線的細節」政治與遊說佈局段落 |
 | 2026-11-17 | 🌐 | Bloomberg：Anthropic 與其他廠商 AI 模型在測試中經常把民間人士誤判為軍事目標 | 測試方法、樣本量與具名研究機構均未見報導，僅標題可用；風險若屬實呼應「## 三個戰場」🪖 軍事合約段落護欄爭議 |
 | 2026-11-17 | 🌐 | Hacker News（kevinnbass 推文，135 分）：指控 Anthropic 透過資助 METR 形成監管俘獲，稱 METR 經 Good Ventures 持逾 70 億美元 Anthropic 股票而無法獨立評估風險 | 單一推文、未經證實；與既有 09-19 NY Post 監管俘獲質疑同屬一條敘事，METR 獨立審查脈絡見 [[topics/ai-eval-boundary-incidents#技術彙整]] |
 | 2026-11-17 | 🌐 | The Atlantic（經 HN 轉載，19 分）：評論質疑 Anthropic 一邊強調 AI 風險、一邊衝 IPO 募資的矛盾，留言區質疑安全論述為政府合約鋪路 | 評論文章非新事實披露，呼應「## 根本矛盾」既有論述；合約鋪路主張無佐證，僅留言層級推測 |
@@ -637,7 +638,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 - **[🌐] NBC News：Nvidia 對外國晶片買家加限制，同日 Amodei 呼籲出口管制**：僅標題可用，詳見「## 攻防紀錄」
 
 #### 2026-11-17
-- **[🏢] ZeroHedge（經 Hacker News，99 分）：Anthropic 兩家遊說公司持續活動於國務卿 Rubio 任內辦公室**：其中一家（由 Rubio 前參議院幕僚長主持）自 2025-04 起已付 74 萬美元，兩家合計 163 萬美元；一份報告列其 4–6 月客戶名單含國家安全會議（NSC），單一媒體報導，詳見「## 攻防紀錄」、「線的細節」政治與遊說佈局段落
+- **[🏢] ZeroHedge（經 Hacker News，99 分）：Anthropic 兩家遊說公司持續活動於國務卿 Rubio 任內辦公室**：其中一家（由 Rubio 前參議院幕僚長主持）自 2025-04 起已付 74 萬美元，兩家合計 163 萬美元；一份報告列其 4–6 月客戶名單含國家安全會議（NSC），詳見「## 攻防紀錄」、「線的細節」政治與遊說佈局段落
 - **[🌐] Bloomberg：Anthropic 與其他廠商 AI 模型在測試中經常把民間人士誤判為軍事目標**：測試方法、樣本量與具名研究機構均未見報導，僅標題可用，呼應「## 三個戰場」🪖 軍事合約段落，詳見「## 攻防紀錄」
 - **[🌐] Hacker News（kevinnbass 推文，135 分）：指控 Anthropic 透過資助 METR 形成監管俘獲**：稱 METR 經 Good Ventures 持逾 70 億美元 Anthropic 股票而無法獨立評估風險；單一推文、未經證實，與既有 09-19 NY Post 監管俘獲質疑同屬一條敘事，詳見「## 攻防紀錄」
 - **[🌐] The Atlantic（經 HN 轉載，19 分）：評論質疑 Anthropic 一邊強調 AI 風險、一邊衝 IPO 募資的矛盾**：留言區質疑安全論述為政府合約鋪路，僅留言層級推測，呼應「## 根本矛盾」，詳見「## 攻防紀錄」

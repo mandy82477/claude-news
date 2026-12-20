@@ -15,8 +15,8 @@ inbound_links: 24
 attribution_count: 34
 attribution_last: "2026-12-20"
 top_source: "google-news"
-pending_count: 16
-pending_overdue: 2
+pending_count: 14
+pending_overdue: 0
 pending_next_review: "2026-12-21"
 pending_signalled: 0
 staleness_exempt: null
@@ -103,7 +103,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **2026-12-01，Suleyman 升級批評 Anthropic 的 Claude 福祉路線為「非常危險」**：延續 09-17 既有批評，首次有頭部實驗室 AI 負責人正面對撞表態
 
-- **同日，前 Anthropic 員工匿名批評公司加速 AI 競賽**：身分未具名，訊號強度弱於既有具名離職示警系列
+- **同日，前 Anthropic 員工 Shaya Zarkesh 公開批評公司加速 AI 競賽**：Bloomberg Línea 12-02 報導其公開信，稱 Anthropic「必須領先才能安全」的信念加快了競賽；Anthropic 拒絕評論
 
 - **2026-12-03，Dwarkesh Patel 給出「速限」構想的具體機制：60～90 天等待期＋期間須公開部署**：首次補上 11-30 速限構想的時間窗與機制細節，惟屬第三方分析非官方一手公告
 
@@ -201,11 +201,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### LessWrong（So8res）／Hacker News：長文質疑 Anthropic 近期作為是否偏離自身安全理念（2026-12-05 新增，369 分）
 
-- **揭露來源**：Hacker News／LessWrong（So8res，12-05 20:43 UTC，369 分）；原文為 Substack 轉載（so8res.substack.com，原載 2026-11-19）
-- **核心主張**：作者檢討 Anthropic 近期作為是否偏離其公開宣稱的安全理念，文中列出具體落差點；Hacker News 討論串出現「取消訂閱」「員工該不該離職」等留言
+- **揭露來源**：Hacker News／LessWrong（So8res，12-05 20:43 UTC，369 分）；原文〈[Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)〉，Substack 原載 2026-11-19（2026-12-20 開啟 LessWrong 版）
+- **核心主張**：作者稱 Anthropic 的行為與領導層表述的世界觀不符、溝通迴避，也沒有傾全力阻止競賽；Hacker News 討論串出現「取消訂閱」「員工該不該離職」等留言
 - **與既有敘事的關係**：與本頁既有「批評與反彈」「離職示警」系列同屬外部質疑公司安全承諾言行一致性，惟本篇為單篇論述分析，非具體事件或當事人發言；與 12-01 Suleyman／前員工批評、12-03 Dwarkesh Patel 分析同週出現，詳見本頁時序
-- **可信度評估**：原料僅標題與摘要層級可用，具體落差點列表未見全文；HN 369 分顯示高討論熱度；作者 So8res 具名（MIRI 相關研究者），具體指控內容本輪未見全文
-- ❓ **待查證**（標 2026-12-05｜查 So8res、LessWrong｜複 2026-12-19）｜**文章列出的具體落差點**：原料僅標題與摘要層級，作者列出的具體落差項目未見全文
+- **可信度評估**：LessWrong 原文已讀，上列為作者個人主張，未見 Anthropic 回應；HN 369 分顯示高討論熱度；作者 So8res 具名（MIRI 相關研究者）
+- **作者列出的落差（作者主張）**：領導層承認有重大災難機率仍繼續競賽；9 月 Anderson Cooper 問 Amodei 是否真信 AI 可能殺死人類，他轉開話題並稱出錯機率「不算高」，與其他發言不符；2023 年國會作證稱長期風險「抽象且遙遠」，兩週後 podcast 稱可能 2–3 年內、「基本上無法阻止」危險模型
+- **其餘落差（作者主張）**：Amodei 稱 Coxon 離職主因與 Anthropic 無關，Coxon 隨即否認；Anthropic 未說明何種情況會停止 AI 研發、未做暫停演練；無專責公共溝通團隊與明確公開警告；未承認過去淡化風險；引 Nathan Calvin 質疑其遊說團隊支持弱化法案
 
 ### Business Insider：微軟 AI 執行長 Suleyman 稱 Anthropic 的 Claude 福祉路線「非常危險」，微軟不會跟進（2026-12-01 新增，升級既有 09-17 條目）
 
@@ -216,11 +217,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### Bloomberg.com：前 Anthropic 員工公開批評公司加速 AI 競賽（2026-12-01 新增）
 
-- **揭露來源**：Google News／Bloomberg.com（12-01 23:23 UTC），互動 0
-- **核心主張**：一名未具名的前 Anthropic 員工公開批評公司實際作為加速 AI 競賽，與對外標榜的安全優先立場有落差
-- **與既有敘事的關係**：與本頁既有「離職示警」系列（Coxon、Benton、Engels 等具名個案）性質相近，惟本則身分未具名，訊號強度較弱
-- **可信度評估**：單一來源，僅標題可用，當事人身分與具體指控內容均未見報導
-- ❓ **待查證**（標 2026-12-01｜查 ex-Anthropic staffer、accelerating｜複 2026-12-15）｜**當事人身分與具體指控**：Bloomberg 稱有前員工批評，身分與具體內容均未見報導全文
+- **揭露來源**：Google News／Bloomberg.com（12-01 23:23 UTC，互動 0）；[Bloomberg Línea](https://www.bloomberglinea.com/negocios/exempleado-de-anthropic-critica-a-la-empresa-por-acelerar-la-carrera-por-la-ia/)（12-02，2026-12-20 開啟）；[Digital Today](https://www.digitaltoday.co.kr/en/view/134605/anthropic-safety-strategy-former-researcher-says-it-fuels-ai-race)（12-03）
+- **核心主張**：媒體稱（Bloomberg Línea）前員工 Shaya Zarkesh（Digital Today 拼作 Zarkeshi）於 X 公開信稱，Anthropic 認為必須站在前沿才能安全開發的信念，加速了 AI 競賽並使減速更難；他同時稱 Amodei 與多數員工是利他的，並肯定外部評估者與延後預訓練等做法
+- **與既有敘事的關係**：與本頁既有「離職示警」系列（Coxon、Benton、Engels 等具名個案）性質相近；Digital Today 稱他 2024-10 入職、領導運算資源上的 AI 研究，9 月離職，公開信題為〈A Letter to My Former Colleagues〉
+- **可信度評估**：具名當事人公開信，兩家媒體互證；發信日各報不一（Digital Today 稱 11-26，Bloomberg Línea 稱「週二」）；公開信全文本輪未開啟（X 回 402），Anthropic 拒絕評論
 
 ### Dwarkesh Patel：Amodei「速限」構想的具體機制版本——60～90 天等待期＋期間須公開部署（2026-12-03 新增）
 
@@ -501,7 +501,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-12-01
 - **[新增，升級既有 09-17 條目] Business Insider：微軟 AI 執行長 Suleyman 稱 Anthropic 的 Claude 福祉路線「非常危險」**：微軟不會跟進，詳見「## 技術彙整」
-- **[新增，身分未具名] Bloomberg.com：前 Anthropic 員工公開批評公司加速 AI 競賽**：詳見「## 技術彙整」
+- **[新增] Bloomberg.com：前 Anthropic 員工 Shaya Zarkesh 公開批評公司加速 AI 競賽**：詳見「## 技術彙整」
 
 #### 2026-11-30
 - **[新增，官方個人表態] Reuters：Amodei 提出為 AI 自我改良設「速限」構想**：同文宣布下一個模型的預訓練延後至少六週，詳見「## 技術彙整」
