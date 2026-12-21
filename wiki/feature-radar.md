@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-21
+
+> **本日熱度更新**（2026-12-21）
+> 新增 1 條：Claude Motion GA（2026-12-17 官方 Changelog 確認脫離 beta，Team／Enterprise 全面開放，🔥🔥、⚡ 有條件推薦）。「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-20）
 > 新增 2 條：Claude Code `/advisor` 宣布棄用時程（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉，🔥、⏳ 觀望）、MCP 工具結果支援圖片（Messages API beta，Claude 可直接讀取 MCP 連接器回傳的圖片，🔥、⏳ 觀望）。既有條目升格：「檔案傳送／儲存＋已連接應用程式」12-18 轉正式發布脫離 beta；Claude Whiteboards／Sheets／Data 三者皆已正式發布，Sheets 12-17 起含 Free 方案。四條熱度皆僅 🔥，「⭐ 現在值得跟的三件」維持不動。Claude Code 語音對話、Quick Write 熱度升至 🔥🔥🔥（多家媒體跟進、跨兩天以上），試用價值仍是 ⏳ 觀望；⏰ 倒數中新增 `/advisor` 2027-01 關閉一列。
@@ -64,6 +67,7 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Motion**（Team／Enterprise，`/motion` 把圖表/文字/圖形/圖片轉動畫） | 2026-12-17 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code `/advisor` 宣布棄用時程**（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉） | 2026-12-20 | 🔥 | ⏳ 觀望 | 官方公告（尚未生效） |
 | **MCP 工具結果支援圖片**（Messages API beta，Claude 直接讀取 MCP 連接器回傳的圖片） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code：self-hosted Agent Proxy**（自架 runner 的 session 存取內部 API／工具不需交出真實憑證） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
@@ -311,6 +315,24 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Motion
+**發布：** 2026-12-17（GA） | **狀態：** 正式發布
+
+**是什麼：** 訊息框輸入 `/motion`，Claude 把圖表、文字、圖形與圖片寫成程式碼做成動畫，任何字、數字或時間點事後都可再調整，可下載 MP4。
+
+**為何熱：** 2026-12-17 官方 Changelog 正式稿確認脫離 beta（10-08 隨 Claude Dashboards 同批以 beta 身分發布），範圍維持 Team／Enterprise 不變；尚無獨立社群實測報導。
+
+**現在要試嗎：** 做動態簡報、行銷素材或資料視覺化動畫的 Team／Enterprise 使用者可直接試；Free／Pro 方案尚未開放，Enterprise 預設關閉須 Owner 開啟。
+
+**快速上手：**
+```
+訊息框輸入 /motion，附上圖表、文字、圖形或圖片，Claude 產生可編輯動畫（可下載 MP4）
+```
+
+**注意事項：** 官方明說不使用影片生成模型，無生成畫面或 AI 人物；Enterprise 需 Owner 到 Organization settings > Artifacts 開啟。
+
+---
 
 ### Claude Code `/advisor` 宣布棄用時程
 **發布：** 2026-12-20（官方指令總表更新） | **狀態：** 官方公告（尚未生效）

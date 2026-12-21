@@ -512,3 +512,4 @@
 {"id": "H-fc20e4", "closed": "2026-12-19", "status": "done", "by": "商業", "result": "人物記者轉知之 Daniela Amodei／Jensen Huang 條目，查證後本頁已自行記載同一筆 Nvidia 投資事實，本輪動作改為補上雙向 wikilink 回連"}
 {"id": "H-562c4f", "closed": "2026-12-19", "status": "done", "by": "安全政策", "result": "安全政策記者 2026-12-19 ingest 回報已處理"}
 {"id": "H-e5da58", "closed": "2026-12-19", "status": "void", "by": "主編", "result": "投資分析記者：套六類判準核對，單日股價漲跌與市值里程碑不落在任一類別明文清單內，且與 market-signals/market-signals-ipo 既有『股價單日表現不構成兩週方向判準』的課自我牴觸，判定不收錄；12-18 CNBC $2T 市值數字對回填 market-signals 回顧結算缺口可能有用，已轉知主編查證"}
+{"id": "H-990ea9", "opened": "2026-12-21", "from": "商業", "to": "人物", "page": "entities/neel-nanda", "note": "Neel Nanda（Google DeepMind 可解釋性團隊負責人）12-19 辭職並警告 AI「核災」風險，12-20/21 經 Times of India／American Bazaar／The SOFX Report 具名確認，評估是否達建頁門檻（daily.md 新人物建頁標準），達標則建 entities/neel-nanda 並與 topics/ai-talent-flow 互加 wikilink", "status": "open", "force_reason": "目標頁尚不存在，待人物記者評估是否建頁"}

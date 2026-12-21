@@ -28,17 +28,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **Anthropic 禁科研訓練引爆社群今日最大反彈**（2026-12-20）
-> HN 推文串稱 Anthropic「正成為科學自由最大威脅」衝上 2,408 分，生醫博士後實測回報 Opus 5.5 拒答「生物相關」程式碼（HN 1,454 分），抵制網站 dumpclaude.com 即時記錄取消訂閱金額。
+> **反彈轉向具體行動，Rattle 設計意圖再添爭議**（2026-12-21）
+> IP 封鎖清單衝 1,571 分、部落客取消全部 Ultra 訂閱；推文稱 Rattle 蓄意阻擋 ML 研究，反方稱屬不成熟研究預覽。
 
 ---
 
 ## 摘要
 
-社群現在有三場關於 Claude Code 的觀念爭論還在吵，六場僵住了，暫無已吵出共識的。最新一則證據是 12-19 Anthropic 限制用 Claude 做 AI 研究引發的反彈（HN 推文 2,408 分），上表因此新增「該不該限制用 Claude 做 AI／生物研究」一場；AI 輔助會不會讓人能力退化（最後一則證據 2026-10-06，2026-12-05 起逾 60 天）、Claude 有沒有意識（最後一則證據 2026-10-03，2026-12-02 起逾 60 天）、auto 模式與輸出浮水印三場距最後一則證據已逾 60 天，和 CLAUDE.md 該寫多少那場一樣改標僵住；HTML 還是 Markdown 那場僵住逾 180 天，2026-11-21 已移出上表。本頁只記「該怎麼想這件事」的碰撞：什麼哲學正在成形、什麼假設被挑戰、誰拿得出證據。
+社群現在有三場關於 Claude Code 的觀念爭論還在吵，六場僵住了，暫無已吵出共識的。最新一則證據是 12-21「Rattle 設計意圖再惹議」稱其蓄意阻擋 ML 研究（HN 273 分），延續 12-19 Anthropic 限制 AI 研究引發的反彈，成為「該不該限制用 Claude 做 AI／生物研究」一場的最新佐證；AI 輔助會不會讓人能力退化（最後一則證據 2026-10-06，2026-12-05 起逾 60 天）、Claude 有沒有意識（最後一則證據 2026-10-03，2026-12-02 起逾 60 天）、auto 模式與輸出浮水印三場距最後一則證據已逾 60 天，和 CLAUDE.md 該寫多少那場一樣改標僵住；HTML 還是 Markdown 那場僵住逾 180 天，2026-11-21 已移出上表。本頁只記「該怎麼想這件事」的碰撞：什麼哲學正在成形、什麼假設被挑戰、誰拿得出證據。
 
 做法怎麼做、哪些做法已經站住腳，見 [[topics/community-tech-patterns]]；社群做法收斂成哪幾個方向、各自怎麼走到今天，見 [[topics/community-pattern-trends]]；工具該裝哪個見 [[topics/community-tech-tools]]。
 
@@ -50,7 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 爭論 | 現在狀態 | 最後一則證據 | 證據硬度 | 官方怎麼說 |
 |---|---|---|---|---|
-| **該不該限制用 Claude 做 AI／生物研究** | 還在吵 | 2026-12-19「Anthropic 全面禁止」（[[topics/community-tech-discussions#2026-12]]）反方 [推文](https://twitter.com/mark_k/status/2134189805395120497) 2,408、[拒答生物碼](https://news.ycombinator.com/item?id=50968353) 1,454、[dumpclaude](https://dumpclaude.com/) 259 分 | 官方一手 ＋ 跨媒體與社群多來源 | 官方 12-18 [公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)擴大 AI 研究防護；規則細節見 [[topics/claude-research-use-restrictions]] |
+| **該不該限制用 Claude 做 AI／生物研究** | 還在吵 | 2026-12-21「Rattle 設計意圖再惹議」稱蓄意阻擋 ML 研究，反方稱屬不成熟研究預覽（HN 273，[[topics/community-tech-discussions#2026-12]]） | 官方一手 ＋ 跨媒體與社群多來源 | 官方 12-18 [公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)擴大 AI 研究防護；規則細節見 [[topics/claude-research-use-restrictions]] |
 | **換到開源模型的代價是不是接近零** | 還在吵 | 2026-12-19 PCWorld「A $3,200 RTX Spark」反方，僅標題（[[topics/community-cost#把雜活派給便宜／本地模型]]） | 跨媒體與社群多來源 ＋ 單次高互動討論 | 無官方回應；商業面事實見 [[topics/anthropic-business]] |
 | **AI 該寫多少程式碼、該不該把工作改寫成 loop** | 還在吵 | 2026-11-10「一年 100% AI 強制令」（[[topics/community-tech-discussions#2026-11]]） | 具名表態，社群兩極化 ＋ 具名個案回報（Reddit 週熱門＋HN 144 分） | 無公司層說法；創始人本人言論軌跡見 [[entities/boris-cherny]] |
 | **AI 輔助會不會讓人能力退化**（Skill Atrophy） | 僵住 | 2026-10-06「按 Enter 的人該負多少」（[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]） | 官方一手研究 ＋ 八則獨立貼文自述，2026-10 首見跨平台佐證（Reddit＋Blog 轉引同一推文） | Anthropic 2026-01 對照實驗：用 AI 的一組在剛學過的概念測驗低 17%，且「怎麼用」決定退化多少 |
@@ -160,10 +160,10 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 | 「I don't want your Claude output」：同事丟來大量 Claude 生成長文，看不懂就不該參與討論 | 2026-12-16 · 2026-12-20 | 🔥🔥🔥 | ☄️閃現 | 主張看不懂 Claude 寫了什麼就別參與；留言有公司把 Claude／Codex 接 Slack 代回，標註來源也解不了問題；HN 1,905 分、849 則（12-20 快照） | — |
 | MITNC-1.0「MIT＋NO CLAUDE」授權：除 Anthropic 與其爬蟲、訓練評估管線外皆享 MIT 式權利 | 2026-12-19 · 2026-12-19 | 🔥🔥🔥 | ☄️閃現 | 因 12-18 預訓練研究限制而設；自稱 source-available，非 OSI 認可開源授權；HN 2,020 分（12-19，僅讀 README） | — |
 | 〈Don't pay Claude API rates〉：每任務成本比下，僅 Fable 5.2 在成本對能力前緣上 | 2026-12-19 · 2026-12-19 | 🔥🔥🔥 | ☄️閃現 | 用 Artificial Analysis 數據稱其他 Claude 模型皆有更便宜更強的替代；每百萬 token 定價相近、差在 Claude 用掉較多 token；HN 885 分（12-19） | — |
-| Anthropic 全面禁止 Claude 用於 LLM 預訓練研究引爆社群反彈：抵制網站上線、生醫研究者回報 Opus 5.5 拒答 | 2026-12-19 · 2026-12-20 | 🔥🔥🔥🔥🔥 | ☄️閃現 | HN 推文串 2,408 分稱 Anthropic「威脅科學自由」；生醫博士後回報 Opus 5.5 拒答生物相關程式碼（HN 1,454 分）；TechCrunch 同日追問動機 | dumpclaude.com（抵制追蹤站） |
+| Anthropic 全面禁止 Claude 用於 LLM 預訓練研究引爆社群反彈：抵制網站上線、生醫研究者回報 Opus 5.5 拒答 | 2026-12-19 · 2026-12-21 | 🔥🔥🔥🔥🔥 | 🌊延燒 | IP 封鎖清單衝 1,571 分；部落客取消全部 Ultra 訂閱（HN 1,410）；推文稱反彈「打破 GitHub 紀錄」，未附指標（2026-12-21） | dumpclaude.com（抵制追蹤站） |
 | Ask HN：Anthropic 限制預訓練研究後，怎麼幫開源模型追上 | 2026-12-19 · 2026-12-19 | 🔥🔥🔥 | ☄️閃現 | 提問建議改研究訓練／推論效率；留言反駁效率成果閉源也會受惠，追平空間存疑；HN 220 分（2026-12-19） | — |
 | Simon Willison 引述 Maciej Cegłowski：用過 AI coding assistant 寫程式的人與只在文字上接觸過的人，對 AI 是否具變革性判斷兩極化 | 2026-12-19 · 2026-12-19 | 🔥 | ☄️閃現 | 寫過程式或處理過資料者幾乎都被說服 AI 具變革性；只在文字上接觸過者（人文社科為主）傾向視為過度炒作（具名表態，無社群延燒） | — |
-| Anthropic 新語言 Rattle 研究預覽掀驗證：「已驗證」parser 遭抓三個 bug，同台冒出競爭語言 Cinch | 2026-12-18 · 2026-12-20 | 🔥🔥🔥 | 🌊延燒 | 獨立研究者揪出形式驗證 parser 的語法層 bug；同日另一開發者宣布競爭語言 Cinch；HN 462＋653 分（2026-12-18）；The Defiant／The New Stack 續報（2026-12-20） | — |
+| Anthropic 新語言 Rattle 研究預覽掀驗證：「已驗證」parser 遭抓三個 bug，同台冒出競爭語言 Cinch | 2026-12-18 · 2026-12-21 | 🔥🔥🔥 | 🌊延燒 | 推文稱 Rattle 蓄意阻擋 ML 研究（HN 273）；稽核文章指 7 項缺陷致 10～100 倍效能損失（HN 23）；留言稱更可能只是不成熟研究預覽（2026-12-21） | — |
 | Go SDK 讓二進位檔暴增 75MB：作者拆解死碼淘汰為何對 Anthropic／OpenAI SDK 失效 | 2026-12-15 · 2026-12-15 | 🔥🔥🔥 | ☄️閃現 | Go 專案串兩家官方 SDK 編譯檔暴增 75MB，死碼淘汰對兩者皆失效；HN 229 分（2026-12-15） | — |
 | Armin Ronacher〈A Language For Nobody〉：延伸「為 agent 設計語言」思考，若讀者是 agent 而非人該怎麼走 | 2026-12-13 · 2026-12-13 | 🔥 | ☄️閃現 | 延續先前談 agent 專用語言的文章，進一步思考語言讀者若是 agent、設計方向該如何調整；具名表態，無社群延燒（2026-12-13） | — |
 | Ask HN：Anthropic 為何不直接推出讓 PM／EM／工程師協作的「軟體工廠」訂閱 | 2026-12-11 · 2026-12-11 | 🔥 | ☄️閃現 | 作者提問為何不乾脆推出票證轉程式碼訂閱服務，取代各家自行拼湊的系統；留言類比「Google 為何不乾脆接管 SaaS」；HN 27 分，2 個來源（2026-12-11） | — |
@@ -214,6 +214,23 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 逐則原始筆記，最新的月份在最上面。回響符號：📝 是支持或反駁的後續說法，🧪 是有人真的去測了。❓ 表示這一則有事實還沒查實，🔎 表示查過官方但官方沒寫；`⟨Q-01⟩` 這種編號指向該月最下方的「懸置細節」。
 
 ### 2026-12
+
+#### 開發者反彈具體化：IP 封鎖清單衝 1,571 分、部落客取消全部 Ultra 訂閱，「打破 GitHub 紀錄」說法同步流傳（2026-12-21）
+
+- **來源：** Hacker News ＋ HN Repo Bridge（1,571 分）；[IP 封鎖清單](https://github.com/LEXUGE/robotic)；Hacker News（1,410 分）；[Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)；Hacker News（518 分）；[打破紀錄推文](https://twitter.com/hanoverr56/status/2134663585133412667)
+- **核心論點：** 12-19 的 AI 研究限制反彈今天出現具體行動：一份可封鎖 Anthropic 爬蟲流量的 IP 清單衝上 1,571 分；一名訂戶部落格記錄自 2024 年 3 月累計花費 5,945.90 美元後，今天取消全部 Claude Ultra 訂閱並刪除 App。
+- **關鍵回響：**
+  - 📝 延伸：另一則推文稱這波反彈「打破 GitHub 紀錄」，未附確切指標（518 分）
+  - 📝 延伸：要求把 Rattle 設為私有的 GitHub issue（95 分）同日持續有留言
+- **收斂結論：**（推論）聲量討論轉為封鎖、退訂等具體行動，「打破紀錄」說法缺乏可查證數據，屬 12-19 反彈的延續。
+
+#### Rattle 設計意圖再惹議：推文稱故意卡死 ML 研究，59,147 檔原始碼稽核指出 10～100 倍效能損失（2026-12-21）
+
+- **來源：** Hacker News（273 分）；[蓄意設計推文](https://twitter.com/macintogdev/status/2134722652149358923)；Hacker News（23 分）；[原始碼稽核](https://macintog.github.io/rattle-ml-audit/)
+- **核心論點：** 一則推文主張 Rattle 的語言架構是刻意設計來阻擋 ML 研究；同日一篇針對 anthropics/rattle 的 59,147 檔原始碼稽核文章指出 7 項設計疏失讓 AI 訓練與推論拿不到完整硬體指令，造成 10 倍到 100 倍的數值運算變慢。
+- **關鍵回響：**
+  - 📝 反駁：該推文下留言稱「更可能只是 vibe-coded、不完整的研究預覽」，認為零 Anthropic 員工清楚其 SIMD int-to-float cast 或 NUMA pinning 限制的實際狀態
+- **收斂結論：**（無）蓄意設計與單純不成熟兩種解讀並存，尚無官方回應。
 
 #### Anthropic 新語言 Rattle 持續獲媒體跟進：The Defiant 報導研究預覽、The New Stack 呼應「已驗證」parser 三個 bug 發現（2026-12-20）
 

@@ -10935,3 +10935,30 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **社群補掃**：Hacker News 標題只寫 Claude 的討論長期漏抓，程式已修（commit f89c6fa7）；補進五則（Claude 長文淹沒、MITNC 授權、API 性價比、任務框架實驗、快取停頓成本）。不收「silently degrades output」與 Kindle DRM 兩則：原始證據打不開。
 - **競品補實**：Gemini Helium 定價、Skydive 平台與額度、GPT-6.3 Astra 第三方成本（約 Fable 5.2 的四分之一，官方自報為十分之一，兩者是不同測試）。
 - **未解**：SEC 招股書主編抽核時被擋（403），數字由記者讀原文取得，主編只覆核比值算術；The New Stack 快取文與 The Register 合約文打不開，未採用。
+
+## 2026-12-21 Ingest
+
+- 來源日報：[[news/2026-12-21]]
+- 更新頁面：
+  - **人物**：entities/boris-cherny
+  - **功能**：entities/claude-code-features、entities/claude-design、entities/claude-code-known-issues、entities/claude-code-releases、entities/claude-code
+  - **商業**：topics/anthropic-business、topics/anthropic-business-risks、topics/anthropic-ipo、topics/anthropic-partnerships-compute、topics/competitor-landscape、topics/ai-talent-flow
+  - **安全政策**：topics/ai-agent-safety-product-vulns、topics/claude-research-use-restrictions、topics/ai-agent-safety、topics/recursive-self-improvement
+  - **社群**：topics/community-tech-discussions、topics/community-interfaces、topics/community-cost、topics/community-tech-patterns
+  - 主編：wiki/feature-radar.md（新增 Claude Motion GA）、wiki/index.md（補登新頁 arthur-mensch）
+- 新增頁面：entities/arthur-mensch（Mistral 執行長 Arthur Mensch，公開批評 Anthropic 研究限制政策）
+- 摘要：Anthropic 禁用 Claude 做 LLM 預訓練研究一事今日反彈升級為具體行動（封鎖爬蟲清單衝 HN 1,571 分、要求 Rattle 設為私有的 issue、使用者取消訂閱公開全記錄），同時 Vite 漏洞、GitHub connector 全面失效、Bing 假安裝頁三個獨立資安事件同日浮現；官方面僅 Claude Motion 轉 GA 與零散 changelog 彙整。
+- 呈現品質：全部通過；兩筆主編彙整前修復——entities/claude-code-releases.md:278 字元上限超限（279 字元，已縮短）、feature-radar.md 讀者語言閘命中（「radar 先前未收錄」編輯部用語，已刪）
+- 品質備註：
+  - [功能] 本輪跨 5 頁、7 處修改前未照角色檔規範先用 `apply_edits.py` 盤點即逐筆 Edit，記者已誠實揭露並記錄往後改進
+  - [人物] 新頁 entities/arthur-mensch 未列入 index.md、無來源歸因（記者規則禁止碰 index.md），已由主編補齊
+  - [人物→商業] 3 則 ai-talent-flow（Neel Nanda 離職）條目原判人物，經核對 index.md 領域確認應屬商業，已補派商業記者完成（詳見下）
+- 分類回退：追加派工 1 筆（3 則 ai-talent-flow 條目：人物 → 商業，理由：topics/ai-talent-flow 於 index.md 領域為 💼 商業，非人物頁可寫）；駁回 0 筆
+- 轉知帳本：新開 H-990ea9（商業 → 人物，請評估 Neel Nanda 是否達建頁門檻）；H-5ddec0（開發實務 → 社群）本輪社群記者正確依規則延後給 /weekly 處理，保留 open 未 void
+- 主編待辦（留給下次 /weekly 或人工複核）：
+  - topics/anthropic-partnerships-compute「跟三大雲各是什麼關係」Google／Amazon 出資格待週更（24/7 Wall St. 稱合計約 $5,750 億美元，計算基準未附）
+  - topics/anthropic-ipo 五格表「下一個里程碑」鉤子措辭複核（已轉為「已納入 Nasdaq-100」）
+  - entities/boris-cherny「## 現況」仍 3 段帶日期超過 2 段上限，11-27 段含 🔎 正式標記記者無權刪，留待 /wiki-lint 3g
+  - topics/ai-agent-safety「## 技術彙整」未歸類區新增 Fender agents.md 待查證標記，待查證或週更分派
+  - 三則未寫入 wiki：「Anthropic's Endgame」分析文（HN 564 分）、「Anthropic is starting to look like the bad guy」（Transformer Weekly）、Politico「AI can 'erode' thinking」——皆標題層級或無合適落點，主編認為應收錄需另行指定
+  - `test_2026_09_14_agent_visualization_query_surfaces_both_pages`（test_wiki_search.py）今日轉紅：`topics/community-pattern-trends` 排名第 9（15.55 分）、被 `topics/community-large-codebase-workflow`（15.86 分）以 0.31 分些微擠出 top 8；非今日新增內容造成的事實錯誤，屬 BM25 排序隨語料自然漂移，留待 /wiki-lint 搜尋品質校準（非 wiki-ingest 範圍，ingest_gate.py 9 道閘已全綠）

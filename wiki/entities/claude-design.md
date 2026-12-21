@@ -32,17 +32,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（產出物；含 Dashboards、Motion）
 **首次出現：** 2026-04-27
-**最後更新：** 2026-12-18
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **最新工具動態**（2026-12-18）
-> Help Center release notes 新增一條（12-17）：Claude Motion 正式轉為 GA；官方未附範圍細節。
+> **最新工具動態**（2026-12-21）
+> 官方 Changelog 正式稿確認 Claude Motion GA 範圍為 Team／Enterprise 方案，與既有 beta 範圍一致；先前「官方未附範圍細節」待補已解除。
 
 ---
 
 ## 現況
 
-- **12-17 新增一條官方 release notes**：[Help Center](https://support.claude.com/en/articles/12138966-release-notes) 稱 Claude Motion 正式轉為正式發布（GA）；官方未附範圍細節，待補。
+- **12-17 官方 Changelog 確認 GA 範圍**：[Changelog](https://claude.com/changelog/claude-motion-is-now-generally-available) 稱 Claude Motion 脫離 beta、正式發布（GA），範圍為 Team／Enterprise 方案；[Help Center](https://support.claude.com/en/articles/12138966-release-notes) 同日 release notes 僅標題，未附範圍，本條以 Changelog 為準。
 - **12-15 新增一條官方 release notes**：[Help Center](https://support.claude.com/en/articles/12138966-release-notes) 稱 Design、Slides 在 Claude Desktop 第三方整合全面開放使用（GA）；涵蓋範圍未附，待補。
 - 11-11～12-14 間無新動態（2026-12-12 查核），獨立設計介面 12-14 關閉已是 09-17 公告的既定事項。
 
@@ -113,7 +113,7 @@ Dashboards 轉正式版並更名 Claude Data，另新增 Whiteboards、Sheets �
 
 ## 歷史記錄
 
-- 2026-12-17：Claude Motion 正式轉 GA（Help Center release notes，官方未附範圍細節）
+- 2026-12-17：Claude Motion 正式轉 GA，範圍 Team／Enterprise 方案（[官方 Changelog](https://claude.com/changelog/claude-motion-is-now-generally-available)，2026-12-21 查證補範圍）
 - 2026-11-11：Dashboards 轉正式版更名 Claude Data，新增 Whiteboards、Sheets（beta）；後續追蹤移至 [[entities/claude-workspace-suite]]
 - 2026-10-23：官方查證 Claude Code 端 `/design` 等範本現為 beta（非 research preview），需 v2.1.265+，Enterprise 由 Owner 逐項開（[來源](https://code.claude.com/docs/en/artifacts)）
 - 2026-10-08：官方發布 Claude Dashboards 與 Claude Motion（beta）；Design、Docs、Slides 脫離 beta；獨立站訂 2026-12-14 關閉（2026-10-11 查證）
@@ -136,6 +136,7 @@ Dashboards 轉正式版並更名 Claude Data，另新增 Whiteboards、Sheets �
 
 ## 參考來源
 
+- [官方 Changelog：Claude Motion is now generally available](https://claude.com/changelog/claude-motion-is-now-generally-available)（2026-12-17，2026-12-21 取得）
 - [官方公告：Build live dashboards and animate explainers with Claude](https://claude.com/resources/articles/dashboards-and-motion)（2026-10-08，2026-10-11 取得）
 - [官方說明中心：Get started with Claude Dashboards](https://support.claude.com/en/articles/17454700-get-started-with-claude-dashboards)（2026-10-11 取得）
 - [官方方案與定價頁](https://claude.com/pricing)（2026-10-09，Claude Dashboards／Claude Design 段落新增）

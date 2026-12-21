@@ -97,6 +97,7 @@
 | [[entities/jack-clark]] | person | 👤 人物 | active | Anthropic 共同創辦人、政策主管；12-16 稱 AI 奇點今夏已啟動，12-17 稱 2027 年 AI「比今年難十倍」（先前兩篇未具名報導已確認是他）；頁內彙整 AI 時程預測 |
 | [[entities/david-sacks]] | person | 👤 人物 | active（單一來源）| 川普政府 AI 與密碼貨幣事務負責人；2026-12-15 向 Fox News 稱 Anthropic 的「AI 偽善需要被點名」（政策論辯另一方） |
 | [[entities/jacob-coxon]] | person | 👤 人物 | active（單一來源）| 前 OpenAI／Anthropic pretraining 研究員；2026-09-09 指控兩家公司衝向自我改進超級智能，2026-10-10 稱九成把握中國間諜已滲透美國 AI 公司 |
+| [[entities/arthur-mensch]] | person | 👤 人物 | active（單一來源）| Mistral 執行長；2026-12-21 在 X 公開批評 Anthropic 限制 LLM 研究一事「不是報答你從別人那裡學到的東西的好方法」，完整脈絡未附 |
 | [[entities/joe-benton]] | person | 👤 人物 | active | 前 Anthropic 安全研究團隊負責人；2026-09-10 接受 NBC News 首次專訪，警告先進 AI 研究進展恐失控 |
 | [[entities/josh-engels]] | person | 👤 人物 | active | 前 Google DeepMind AI 安全研究員；2026-09-10 接受 NBC News 首次專訪，稱「這裡面沒有大人在把關」|
 | [[entities/simon-willison]] | person | 👤 人物 | active | 獨立開發者／部落客，全站引用最多的第一手觀點來源（114 次／15 頁）；多筆 Boris Cherny、Dario Amodei 聲明的原文轉引管道　↳ 子故事：[[entities/simon-willison-archive]] |

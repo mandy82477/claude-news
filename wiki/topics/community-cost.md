@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **快取停頓逾 5 分鐘重建，佔 Claude 帳單 23.1%（Requesty 單一廠商數據）**（2026-12-20）
-> HN 464 分；訂閱額度內快取 1 小時，API key 等預設 5 分鐘，可設 promptCacheTtl 為 1h，機制見 [[entities/pricing]]。
+> **Allowance 不碰憑證也能設用量上限**（2026-12-21）
+> Show HN 新工具讓團隊不改 Claude Code／Codex 既有憑證就能直接設定用量上限，HN 1 分（2 個來源）。
 
 ---
 
@@ -130,6 +130,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### Show HN: Allowance——不碰既有憑證，直接幫 Claude Code 與 Codex 設用量上限（2026-12-21）
+
+- **主線：** —
+- **核心模式：** 小工具讓團隊或個人在不修改 Claude Code／Codex 既有登入憑證的前提下，直接設定用量上限；Hacker News 1 分（2 個來源）。
+- **與既有模式的關係：** 補上「Agent 預算控制」既有技巧（rbartoli/agent-usage-guard hook 攔截，[[topics/community-cost#用量窗口與配額守門]]）之外的取向：不經 hook 攔截，而是在憑證層之外另闢用量上限機制；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Hacker News 1 分、2 個來源，具名作者第一手發布；不碰憑證的實際限制機制未見報導（細節未載）。
+- **來源：** Hacker News（2 個來源）；[原文](https://github.com/simoneamico-ux-dev/allowance)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### Requesty：停頓超過 5 分鐘就重建 prompt cache，佔 Claude 帳單 23.1%（2026-12-01）
 

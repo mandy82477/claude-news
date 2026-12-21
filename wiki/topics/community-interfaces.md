@@ -31,12 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-14
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **行動裝置遠端控制添「讀螢幕操作手機」案例；Agent 活動可視化添 80ms 原生整合介面**（2026-12-14）
-> - **行動裝置遠端控制**：ghorbelhamdi/buddy-android 讓 Claude Code 等多款 agent 讀螢幕、幫你點擊打字操作手機，504 星。
-> - **Agent 活動可視化**：cristicretu/diri 原生 app 把 Claude Code、Codex、Gemini 整合進同一介面，80 毫秒開啟，508 星。
+> **Agent 活動可視化添 Slack 式多 agent 工作空間**（2026-12-21）
+> Vespin 以開源、類 Slack 介面統一操作多個 coding agent 對話，HN 12 分（2 個來源）。
 
 ---
 
@@ -77,6 +76,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### Show HN: Vespin——開源 Slack 風格工作空間，統一操作多個 coding agent（2026-12-21）
+
+- **主線：** 並行規模
+- **核心模式：** 開源（Apache 2.0）類 Slack 介面，讓使用者在同一個工作空間操作多個 coding agent 對話；作者稱分開切換多個 agent 視窗「心智上很累」；Hacker News 12 分（2 個來源）。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有「人與 agent 共用任務看板」取向（Frostbyte，[[topics/community-interfaces#2026-12]]）一個即時對話式協作介面；多 agent 協同管理負擔符合「並行規模」主線判準。
+- **可信度註記：** Hacker News 12 分、2 個來源，具名作者第一手發布；實際支援哪些 coding agent、多 agent 間訊息路由機制未見報導（細節未載）。
+- **來源：** Hacker News（2 個來源）；[原文](https://vespin.dev/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，剛發布專案，尚無第三方使用回饋）
 
 #### icodehq/icode-dive：OpenAI Skydive 的開源替代，語音優先、本機運行的電腦操作 harness，供多款 coding agent 共用（2026-12-17）
 

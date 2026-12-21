@@ -32,12 +32,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **最新動態**（2026-12-20）
-> - **已知問題**：新增 Apple 帳號登入 Claude iOS App 間歇性失敗、Linux 上 apply-seccomp 沙盒失敗兩則；#32479／#14828／#12925 等多則互動數更新，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **功能用法**：官方指令總表新增 `/advisor` 將於 2027 年 1 月起逐步棄用並預設關閉的說明，詳見 [[entities/claude-code-features|功能用法]]。
+> **最新動態**（2026-12-21）
+> - **已知問題**：#71542（GitHub connector 讀不到內容）、#44243（Slack 多 workspace）、#25739（跨機器記憶）、#14200（Plugins rules）四則互動數更新，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **功能用法**：Claude Changelog 彙整上週零散更新——全螢幕模式鍵盤選字、VS Code 叫回舊訊息、LLM gateway 設定公司登入，詳見 [[entities/claude-code-features|功能用法]]。
+> - **版本**：Bun 1.5 發布，先前讓 Claude Code 記憶體／CPU 降 40% 的 AOT 編譯器對外開放，詳見 [[entities/claude-code-releases|版本]]。
 
 ---
 
@@ -68,9 +69,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-20 |
-| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-19 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-20 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-21 |
+| 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-21 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-21 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現況

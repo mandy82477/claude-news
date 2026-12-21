@@ -28,13 +28,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-20）
-> - **GitHub Issues 冒充修復方法植入惡意程式**：BleepingComputer／AI Weekly 報導 OpenAI Codex、Claude Code 的 Issues 底下出現偽裝成修復方法的留言，誘導執行指令後夾帶 PowerShell 惡意程式；Claude Code 側維護者已隱藏留言並鎖串，見 [[topics/ai-agent-safety-product-vulns]]。
+> **最新動態**（2026-12-21）
+> - **Bing 搜尋結果再添假安裝頁**：GBHackers 報導偽裝 Claude Code／Codex 安裝頁的惡意網站出現在 Bing，可能竊取密碼並劫持帳號，僅標題可用；見 [[topics/ai-agent-safety-product-vulns]]。
 ---
 
 ## 摘要
@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-18 |
 | [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-19 |
-| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-20 |
+| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-21 |
 | [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-18 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 
@@ -155,6 +155,14 @@ Auto 模式提示注入那一列（最後動態 2026-09-02）已逾 90 天無新
 ### 未歸類
 
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
+
+#### OrcaRouter（Topic Watch）：Fender agents.md 提示注入指控，12 月 17 日有新進展（2026-12-21 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／OrcaRouter（12-21 09:17 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導追蹤 Fender 的 agents.md 檔案遭指控涉及提示注入一案，稱 12 月 17 日有所變化；指控的具體內容、agents.md 在此案中的角色與 12-17 變化細節均未見報導
+- **答不出四問**：是否屬外部內容注入載體（本頁第 0 條③）需知道指控具體內容才能判定，本庫此前未見 Fender 或本案相關報導，暫列未歸類，待週更分派
+- **可信度評估**：單一來源、僅標題可用、互動 0，訊號強度低
+- ❓ **待查證**（標 2026-12-21｜查 OrcaRouter、agents.md｜複 2027-01-04）｜**指控內容與 12-17 變化**：原料無可讀內文，Fender 案提示注入指控的具體內容、agents.md 角色與 12 月 17 日變化均未見報導
 
 %% 2026-12-05 分派（3 則全清）：IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）→ [[topics/ai-agent-safety-cyber]]（前者屬模型層防護被繞過的濫用能力線，後者屬官方非資安的安全政策表態，皆合四問第②條）；Gray Swan 作弊測試（12-02）→ [[topics/ai-eval-boundary-incidents]]（評測中的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍）。三則的懸置標記隨條目搬到新家，複查日不動 %%
 

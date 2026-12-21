@@ -30,15 +30,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-06-21
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **最新動態**（2026-12-19）
-> 一名未具名 Google DeepMind 工程師公開辭職並警告 AI 發展步調，多家媒體稱其措辭近似「核災等級」風險，為本月第二起同類辭職（姓名、去向與官方回應均未見報導）。
+> **最新動態**（2026-12-21）
+> Google DeepMind 可解釋性負責人 Neel Nanda 辭職警告「AI 核災」風險；姓名由 Times of India、American Bazaar 確認，去向未見報導。
 
 ## 摘要
 
-**12 月現況：** Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。Curium（Princeton、Sierra 與 DeepMind 校友創辦）12-10 脫離隱身模式、募得 900 萬美元種子輪，延續人才出走創業潮型態（Analytics India Magazine）。又一名未具名 Google DeepMind 工程師 12-19 公開辭職並警告 AI 發展步調，為本月第二起同類辭職（bloomingbit；DNA India；The Tribune）。
+**12 月現況：** Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。Curium（Princeton、Sierra 與 DeepMind 校友創辦）12-10 脫離隱身模式、募得 900 萬美元種子輪，延續人才出走創業潮型態（Analytics India Magazine）。Google DeepMind 可解釋性負責人 Neel Nanda 12-19 公開辭職並警告 AI 發展步調，為本月第二起同類辭職；姓名於 12-20/21 經多家媒體確認（bloomingbit；DNA India；The Tribune；Times of India；American Bazaar；The SOFX Report）。
 
 **11 月現況：** Google DeepMind 策略長 Jasjeet Sekhon 離職並加入 Anthropic，新職位未載（The Information）。本月早些時候 Claude Code 產品負責人 Cat Wu 11-04 卸任並轉往 OpenAI，接任者尚無報導；同期 Addy Osmani 加入 Anthropic 但非接任者，細節見「時序」。
 
@@ -64,7 +64,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **對各公司的影響細節**
 - **Google DeepMind**：兩週內連失 Jumper（科學/生物）、Adler（AI 編碼）、Pritzel（訓練）、額外 2 位資深研究員（6/28），另有一名研究員轉投 OpenAI；市值蒸發約 $2,700 億美元（dev.to 口徑，CNBC 另記當日 $2,000 億）；Gemini 3.5 Pro 延期至七月（延期屬實，歸因於人才出走則為推論）；被迫重組 AI 編碼突擊隊
-  - **12-19（bloomingbit／DNA India／The Tribune）**：又一名未具名研究員／工程師公開辭職，警告 AI 發展步調，另有報導稱其措辭近似「核災等級」，為本月第二起同類辭職；姓名、去向與官方回應均未見報導，三家媒體各自報導同一事件，僅標題可用。
+  - **12-19 辭職／12-20、21 點名**：可解釋性團隊負責人 **Neel Nanda** 公開辭職警告 AI 發展步調，措辭近似「核災等級」，本月第二起同類辭職；去向未見報導，僅標題可用（bloomingbit、DNA India、The Tribune、Times of India、American Bazaar、The SOFX Report）。
   - **10-21（The Intercept）／10-26 點名（EdTech Innovation Hub）**：工程師 **Sofia Liguori** 因抗議公司與五角大廈合約辭職；職稱與合約內容未見報導。與既有「對齊風險下降」警告型離職（09-13 起多家轉載）同屬公開表態型出走，惟訴求點為軍方合作而非 AI 對齊（推論）。
   - **09-25（the-decoder.com）**：又一位研究員離職，稱短期內打造超級智慧 AI「本質上不負責任」；與 09-13 事件是否同一人原文未載明，姓名與職稱均未見報導，僅單一來源，只有標題，內文未取得，可信度低。
   - **09-27（조선일보）**：第二家媒體跟進同一事件，改用「AI's Rapid Pace」（AI 步調過快）措辭；與 09-25 the-decoder.com 報導是否同一人原文未載明；只有標題，內文未取得，未見新增細節。
@@ -90,8 +90,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
+#### 2026-12-21
+- **The SOFX Report 確認辭職警告「AI 核災」的 Google DeepMind 工程師職稱為可解釋性團隊負責人**：與 12-20 Times of India、American Bazaar 報導同一人即 Neel Nanda，僅標題可用，論點細節未見。
+
+#### 2026-12-20
+- **Times of India、American Bazaar 點名 12-19 辭職警告「核災等級」風險的 Google DeepMind 工程師為 Neel Nanda**：American Bazaar 稱其為印度裔研究員，因 AI 安全疑慮離職；Times of India 稱其警告「AI Chernobyl」；去向與官方回應仍未見報導（僅標題）。
+
 #### 2026-12-19
-- **又一名未具名 Google DeepMind 研究員／工程師公開辭職，警告 AI 發展步調**：多家媒體稱其措辭近似「核災等級」風險，為本月第二起同類辭職；姓名、去向與官方回應均未見報導（bloomingbit；DNA India；The Tribune）。
+- **Google DeepMind 可解釋性團隊負責人 Neel Nanda 公開辭職，警告 AI 發展步調**：媒體稱其措辭近似「核災等級」，為本月第二起同類辭職；姓名職稱 12-20/21 經多家媒體確認，去向未見報導（bloomingbit；DNA India；The Tribune）。
 
 #### 2026-12-10
 - **Curium（Princeton、Sierra 與 DeepMind 校友創辦）脫離隱身模式，募得 900 萬美元種子輪**：Analytics India Magazine 報導僅標題層級，具體投資人、各校友角色與估值未見報導（Google News/Analytics India Magazine）。

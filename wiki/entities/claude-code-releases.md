@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-19）
-> - **v2.1.353**：共 137 項更新——Skills from MCP servers 轉正式發布、`claude -p --output-format json` 新增 `earlier_results`、`ctrl+x d` 拒絕被擋的站台或指令；同步 SDK 升版（TypeScript sdk-v1.23.0／Python v2.23.0，各 24／29 項，同增 MCP 工具結果支援圖片）。
+> **最新動態**（2026-12-21）
+> Bun 1.5 今天發布，把讓 Claude Code 記憶體／CPU 降 40% 的 AOT 編譯器轉穩定版、對外開放。
 
 ---
 
@@ -275,6 +275,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Claude Desktop 自 2026-12-17 起停止接受 4 個設定項（含 `chatTabEnabled`），需改用對應新設定**（v2.1.340 release notes 警告，具體清單原文未全列，查證日 2026-12-09，見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)）：用 managed settings 推送這些設定的組織，期限前要換成新鍵名，否則該項設定失效。
 - **v2.1.321 起預設 Fable 模型換成 5.2**：換版後的牌價、與 5.1 的差異與遷移注意見 [[entities/fable-5#你現在拿到的是什麼]]。
 - **anthropic-sdk-typescript 修補 ID 路徑注入漏洞（2026-11-04）**：project／location／workspace ID（Vertex 另含 model）組路徑前先百分號編碼，值為 `.` 或 `..` 改丟 `AnthropicError`，防止路徑逃逸；用 GCP／Vertex 的開發者建議升級。
+- **Bun 1.5 發布，AOT 編譯器對外開放（2026-12-20，HN 27 分＋2 家媒體）**：Anthropic 收購的 Bun 發布 1.5，先前讓 Claude Code 記憶體／CPU 降 40% 的 AOT 編譯器脫離 beta、不再限內部使用；與下一條 Rust 版 Bun 同一路線（[The New Stack](https://thenewstack.io/bun-javascript-aot-compiler/)）。
 - **底層 runtime 確認改用 Rust 版 Bun（2026-07-19 證實）**：Simon Willison 透過字串比對驗證 Jarred Sumner 的說法——Claude Code 自 **v2.1.181**（2026-06-17 發布）起，底層執行環境已改用 Rust 重寫版 Bun runtime。
   - Linux 平台啟動速度提升約 10%，但屬底層基礎設施更新，多數使用者對此毫無察覺（作者以 `strings ~/.local/bin/claude | grep -m1 'Bun v1'` 等指令驗證，找到 563 個 `.rs` 檔名）。
 

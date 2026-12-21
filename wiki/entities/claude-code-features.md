@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-20"
-last_news_update: "2026-12-20"
+last_updated: "2026-12-21"
+last_news_update: "2026-12-21"
 status_main: "active"
 days_since_news: 0
 parent: "entities/claude-code"
@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-20）
-> - **⚠️ `/advisor` 宣布棄用時程**：官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉；現在仍可用 `/advisor [model|off]` 手動開關。
+> **最新動態**（2026-12-21）
+> Claude Changelog 彙整上週零散更新：全螢幕模式鍵盤選字與開連結、VS Code 叫回舊訊息、LLM gateway 設定公司登入。
 
 ---
 
@@ -415,6 +415,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ## 開發者須知
 
+- **Claude Changelog 彙整上週（12-14～12-18）零散更新（2026-12-20 公告）**：全螢幕模式新增鍵盤操作——在空白提示框按 `Shift+Left` 進入可選取文字、開啟連結的游標模式；VS Code 擴充功能可叫回較舊的訊息；管理員可透過自家 LLM gateway 設定公司層級登入（[Changelog](https://claude.com/changelog/also-shipped-december-14-2026)）。
 - **⚠️ `/advisor` 將於 2027 年 1 月起逐步棄用並預設關閉**（[官方指令總表](https://code.claude.com/docs/en/commands.md)，2026-12-20 查證）：現仍可用 `/advisor [model|off]` 手動開關「第二個模型提供建議」功能；開啟可指定 `fable`／`opus`／`sonnet` 或完整 model ID。
 - **The self-hosted Agent Proxy for Claude Code 進入 beta**（2026-12-18 Claude Changelog）：跑在自架 runner 與你呼叫的內部服務之間的 Linux 程式，核可請求並代為注入憑證，session 不需取得真實憑證；見[官方公告](https://claude.com/changelog/proxy-for-self-hosted-claude-code)。
   - 文件索引同日新增 8 頁：憑證設定、送往 Anthropic 的資料範圍、正式部署、request hooks／redaction 等。

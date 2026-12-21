@@ -31,11 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **最新動態**（2026-12-20）
-> - **商業風險**：新網站 dumpclaude.com 上線，即時彙整使用者自報取消 Claude 訂閱後拿回多少錢，抗議官方 12-18 公告從下一代 Opus 起將封鎖用 Claude 做 LLM 預訓練研究（HN 259 分；[官方公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)）；數字未經查核，政策細節見 [[topics/rsi-company-disclosures]]
+> **最新動態**（2026-12-21）
+> - **商業風險**：研究限制訂閱抵制續燒，一名使用者公開部落格稱自 2024-03 起花費 $5,945.90 美元後，今天取消全部 Claude Ultra 訂閱並刪除 App（HN 1410 分）
 
 ---
 
@@ -47,7 +47,7 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 |---|---|---|---|---|
 | 音樂出版商著作權訴訟升級（2026-12-09） | 拿 Claude 產生近似受版權保護內容的人 | 沒有繞法。輸出用於商業發行前自行做版權檢查 | ⚠️ 高 | 一級媒體 |
 | 企業轉向開源模型分流訂單（2026-10-16） | 用量大到會被談價的企業客戶 | 續約前把開源自架的等值成本算出來當籌碼；也把「換過去實際能不能用」算進去，見 [[topics/community-cost]] | ⚠️ 高 | 一級媒體＋社群熱議 |
-| 研究限制引發訂閱抵制（2026-12-20） | 工作涉及 LLM 預訓練的研究者與團隊（官方點名預訓練資料、tokenizer、模型架構、optimizer、scaling） | 等下一代 Opus 上線後看攔截提示；被擋時 App 自動退回較早模型，API 可選擇開啟退回（[官方](https://www.anthropic.com/news/expanding-safeguards-ai-research)） | ⚠️ 中 | 官方一手＋社群自報 |
+| 研究限制引發訂閱抵制（2026-12-21） | 工作涉及 LLM 預訓練的研究者與團隊（官方點名預訓練資料、tokenizer、模型架構、optimizer、scaling） | 等下一代 Opus 上線後看攔截提示；被擋時 App 自動退回較早模型，API 可選擇開啟退回（[官方](https://www.anthropic.com/news/expanding-safeguards-ai-research)） | ⚠️ 中 | 官方一手＋社群自報 |
 | 上市前的虧損、通路與算力長約（2026-11-23） | 全部使用者（供應商穩定性與定價走向） | 把關鍵工作流做成換得了模型供應商；簽長約前看 S-1 修正版與首份季報 | ⚠️ 中 | 一級媒體引公司或投資人（多家引 S-1） |
 | Claude Code Projects 多 agent 併發推高用量（2026-09-17） | 同時開多個長任務 agent 的 Pro／Max 訂閱用戶 | 限制併發 agent 數量、盯緊用量儀表板，避免額度提前用罄 | ⚠️ 中 | 一級媒體 |
 | 帳號可能被無預警停權（2026-12-01） | 把 Anthropic API 接進對外營運流程的企業（客服、代理商） | 關鍵流程留一條換得掉供應商的路；申訴管道與回應時效無公開說明 | ⚠️ 中 | 社群單一當事人（HN 466 分） |
@@ -84,9 +84,10 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 
 **商業風險細節**：表外的評論、單一來源與已移出表的風險都在這裡；唱空與估值質疑在 [[topics/anthropic-ipo#誰說撐不住：唱空與質疑]]。
 
-- **研究限制引發訂閱抵制（2026-12-20）**：[dumpclaude.com](https://dumpclaude.com/) 彙整使用者自報的退訂金額（自報、未經查核）。政策範圍與官方原文見 [[topics/claude-research-use-restrictions]]。
+- **研究限制引發訂閱抵制（2026-12-21）**：[dumpclaude.com](https://dumpclaude.com/) 彙整使用者自報的退訂金額（自報、未經查核）。政策範圍與官方原文見 [[topics/claude-research-use-restrictions]]。
   - [TechCrunch](https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5)（12-19）以標題追問限制是為安全、還是為了削弱對手，僅標題可用。
   - [The Information](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5)、[Business Insider](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5)（皆 12-19）跟進研究者不滿與反彈，僅標題可用。
+  - [verne.sh](https://verne.sh/goodbye-anthropic/)（12-21，HN 1410 分）：一名使用者稱自 2024-03 起花費 $5,945.90 美元，今天取消全部 Claude Ultra 訂閱、匯出資料並刪除 App，是本列目前最具體的單一退訂案例（自報、未經查核）。
 
 - **音樂出版商訴訟文件稱 Dario Amodei 本人批准從 LibGen 大量下載 500 萬本書籍（2026-12-09，TorrentFreak；HN 1105 分）**：律師主張他未親自複製（非直接侵權），未反駁「協助侵權」指控，11 月法官已駁回對他的直接侵權指控；首度把訴訟觸及 CEO 個人決策責任（[TorrentFreak](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/)）。
 - **電商客服代理商稱遭 Anthropic 無預警停權，發生在黑五後最忙一週（2026-12-01，weli.dev；HN 466 分）**：主力模型 `claude-opus-5-5` 突遭停用，停用當下沒有通知；一週前推論供應商曾來信指流量疑似違反使用政策，業者回覆後沒有下文（單方說法，2026-12-13 查證）。單一供應商跑生產環境者應備援（[weli.dev](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)）。
@@ -256,6 +257,9 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-21
+- **[商業風險] verne.sh（HN 1410 分）：使用者稱自 2024-03 起花費 $5,945.90 美元後，今天取消全部 Claude Ultra 訂閱、匯出資料並刪除 App**：延續 12-20 dumpclaude.com 自報退訂潮，抗議研究限制新禁令，見「還沒過去的風險」研究限制列（Hacker News）
 
 #### 2026-12-20
 - **[商業風險] dumpclaude.com（HN 259 分）：新網站彙整使用者自報取消 Claude 訂閱金額，抗議 LLM 預訓練研究新禁令**：數字未查核，政策見 [[topics/rsi-company-disclosures]]（Hacker News）

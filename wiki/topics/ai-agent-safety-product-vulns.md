@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **GitHub Issues 留言偽裝成「修復方法」，誘導 Codex、Claude Code 使用者植入惡意程式**（2026-12-20）
-> 媒體稱有人在 Codex、Claude Code 的 Issues 底下留假修復指令（PowerShell）；Claude Code 該串已鎖定、留言隱藏（維護者 12-19 證實）。照抄指令前先核對留言者。
+> **Bing 搜尋結果出現偽裝 Claude Code／Codex 安裝頁的惡意網站**（2026-12-21）
+> GBHackers 報導可能用來竊取密碼、劫持帳號，僅標題可用；GitHub Issues 假修復（12-19）同日再添 Arageek 來源。
 ---
 
 ## 摘要
@@ -62,6 +62,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **12-09 新增**：Dark Reading 報導一個 Linux 漏洞能讓人從 Claude Cowork 沙箱裡逃逸，僅標題可用，嚴重度與修補狀態未載，詳見「## 技術彙整」。
 - **12-14 新增**：攻擊者利用 Vite 開發伺服器漏洞（CVE-2026-140097，CVSS 9.1，已列 CISA KEV）竊取 Claude Code、Codex 登入憑證；只有開發伺服器對網路開放才會中，修補版 6.4.6／7.3.8／8.1.7／8.2.6／8.3.7，12-20 查證，詳見「## 技術彙整」。
 - **12-20 新增**：BleepingComputer 稱 GitHub Issues 留言偽裝成「修復方法」，誘導 Codex、Claude Code 使用者執行夾帶 PowerShell 惡意程式的指令；Claude Code 維護者已隱藏留言並提醒，詳見「## 技術彙整」。
+- **12-21 新增**：GBHackers News 報導 Bing 搜尋結果出現偽裝 Claude Code、Codex 安裝頁的惡意網站，可能竊取密碼並劫持帳號；僅標題可用，攻擊規模與具體網域未附，詳見「## 技術彙整」。
 
 ### Claude Code 供應鏈攻擊：跨月對照
 
@@ -84,7 +85,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 | 逾 480 個 GitHub repo 植入假 Claude Code skill；Howl.Link 稱 TrojanPony 含逾 400 個惡意 skill fork，目標 Windows 憑證與 GitHub token | 2026-11-30（PC Guide／Howl.Link／Digital Trends） | AIR：487 repo＝413 複本＋74 其他；受害人數未載 | 從 GitHub 搜尋裝的 skill 先核對來源；Windows 裝過不明 skill 者換掉 GitHub token 與憑證 | 未見官方回應 |
 | 487 個 GitHub repo 植入偽造 Claude Code 外掛，竊取 Windows 密碼，分類為木馬程式，部分樣本騙過安全掃描工具 | 2026-12-01（Wccftech）；12-03 確認數字（Dataconomy／Yahoo Tech） | 487 個 repo（確認數字），具體受害人數未載 | 安裝外掛前核對來源與維護者，不只看星數或描述 | 未見官方回應 |
 | Vite 開發伺服器漏洞（CVE-2026-140097），攻擊者藉此竊取 Claude Code、Codex 登入憑證並植入後門 | 2026-12-14（CSO Online／The Hacker News）；12-20 查官方公告 | 只影響對網路開放的開發伺服器；已列 CISA KEV，受害數未載 | 升級 Vite 到修補版；曾對外開放者登出重登 Claude Code 並換憑證 | Vite 已發修補版；Anthropic 未見回應 |
-| GitHub Issues 留言偽裝成「修復方法」，誘導 Codex、Claude Code 使用者執行夾帶 PowerShell 惡意程式的指令 | 2026-12-19（BleepingComputer／AI Weekly） | 媒體稱 50 則留言、36 帳號、45 個 repo | 看到 Issues 底下的「修復指令」先核對留言者與指令，不照抄貼上執行 | Claude Code 維護者已隱藏留言並提醒 |
+| GitHub Issues 留言偽裝成「修復方法」，誘導 Codex、Claude Code 使用者執行夾帶 PowerShell 惡意程式的指令 | 2026-12-19（BleepingComputer／AI Weekly；12-21 追加 Arageek） | 媒體稱 50 則留言、36 帳號、45 個 repo | 看到 Issues 底下的「修復指令」先核對留言者與指令，不照抄貼上執行 | Claude Code 維護者已隱藏留言並提醒 |
+| Bing 搜尋結果出現偽裝 Claude Code、Codex 安裝頁的惡意網站，疑用於竊取密碼、劫持帳號 | 2026-12-21（GBHackers News） | 僅標題可用，規模與網域未載 | 透過搜尋引擎找安裝頁時，先核對官方網域再下載 | 未見官方回應 |
 
 **讀法**：前五列攻擊落在 npm 與搜尋入口，第六列是市集代管，第七、八列瞄準人（假預覽邀約、求職測試題）。後三列（規則檔、Postman、Dispatch）共同點是**可信設定面被第三方悄悄擴大**：規則檔、外掛與設定檔本來是你信任的，被外來內容或更新寫入後，助理就多了你沒點頭的權限。官方有回應的只有 Cursor 事件，雙方說法對不上；Dispatch 的「不修」只有媒體轉述。**你能查的**：定期看 `settings.json`、hooks、已裝外掛與 MCP 的來源，不認得的先停用再查。
 
@@ -96,9 +98,18 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 ### 2026-12
 
-#### BleepingComputer／AI Weekly：GitHub Issues 留言偽裝成「修復方法」，誘導 OpenAI Codex、Claude Code 使用者執行指令夾帶 PowerShell 惡意程式（2026-12-20 新增）
+#### GBHackers News：Bing 搜尋結果出現偽裝 Claude Code、Codex 安裝頁的惡意網站，可能竊取密碼並劫持帳號（2026-12-21 新增）
 
-- **揭露來源**：Google News／BleepingComputer（12-19 15:26 UTC）；AI Weekly 同日跟進。BleepingComputer 原文 12-20 回 403 未能開啟，下列以 GitHub 一手 issue 與 [Atlabyte](https://atlabyte.com/en/news/attackers-left-50-malicious-comments-in-github-issues-of-openai-codex-and-anthropic-claude-code-repositories) 轉述補實
+- **揭露來源**：Google News／GBHackers News（12-21 09:40 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱有偽裝成 Claude Code 與 Codex 安裝頁的惡意網站出現在 Bing 搜尋結果裡，可能用來竊取密碼並劫持帳號；攻擊規模、具體網域與是否已下架均未見報導
+- **性質判斷**：若屬實，屬本頁既有「假冒安裝／下載頁」系列（05 月 SEO 投毒、05～11 月 Google 廣告木馬）在 Bing 搜尋引擎上的延伸；與既有案例是否同一批網域或獨立活動未見報導，暫不逕自合併
+- **你能先做什麼**：透過搜尋引擎找 Claude Code 或 Codex 安裝頁時，先核對官方網域再下載，不直接點搜尋結果
+- **可信度評估**：單一來源、互動 0、僅標題可用，訊號強度低
+- ❓ **待查證**（標 2026-12-21｜查 GBHackers、Bing install page｜複 2027-01-04）｜**攻擊規模與網域**：僅標題可用，受害規模、具體偽冒網域與是否已下架均未見報導
+
+#### BleepingComputer／AI Weekly：GitHub Issues 留言偽裝成「修復方法」，誘導 OpenAI Codex、Claude Code 使用者執行指令夾帶 PowerShell 惡意程式（2026-12-20 新增，12-21 追加 Arageek 來源）
+
+- **揭露來源**：Google News／BleepingComputer（12-19 15:26 UTC）；AI Weekly、Arageek（12-20 17:41 UTC）同日跟進，均僅標題可用。BleepingComputer 原文 12-20 回 403 未能開啟，下列以 GitHub 一手 issue 與 [Atlabyte](https://atlabyte.com/en/news/attackers-left-50-malicious-comments-in-github-issues-of-openai-codex-and-anthropic-claude-code-repositories) 轉述補實
 - **核心主張**：媒體稱（BleepingComputer，經 Atlabyte 轉述）有 50 則惡意留言、36 個帳號、涵蓋 45 個 repo，含 Codex、Claude Code、Bambu Studio、v2rayN、Audacity；每則依該 issue 客製，稱同一 bug 已修好，要人貼一行 PowerShell
 - **指令做什麼（媒體稱）**：把網域 syslog[.]sbs 拆段組字，下載載入器後在記憶體執行，再取一個偽裝成 Sysinternals WinObj 的 ZIP；最終載荷未定；未見官方 Codex 或 Claude Code 軟體被竄改的報導
 - **Claude Code 側一手紀錄**：[anthropics/claude-code #118635](https://github.com/anthropics/claude-code/issues/118635)（12-19 開立，Desktop 任務清單 regression）有開單者自述照留言執行；維護者 12-19 回覆已隱藏留言，稱指令會執行不明網站的程式、可能是惡意程式，建議掃描電腦並用另一台裝置換密碼與 API 金鑰；該串已鎖定（12-20 `gh api` 查）
@@ -107,9 +118,10 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **可信度評估**：Claude Code 側維護者回覆為官方一手；規模數字僅單一媒體經轉述，Codex 側處置未見官方說明，訊號強度中高
 - ❓ **待查證**（標 2026-12-20｜查 BleepingComputer、PowerShell malware｜複 2027-01-03）｜**最終載荷與 Codex 側處置**：BleepingComputer 稱最終惡意程式尚未判定，其原文本輪無法開啟；OpenAI 是否回應、Codex 側留言是否已移除未見官方說明
 
-#### CSO Online／The Hacker News／eSecurity Planet／DevOps.com：攻擊者利用 Vite 開發伺服器漏洞（CVE-2026-140097）竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門（2026-12-14 新增，12-15 追加兩家來源）
+#### CSO Online／The Hacker News／eSecurity Planet／DevOps.com：攻擊者利用 Vite 開發伺服器漏洞（CVE-2026-140097）竊取 Claude Code、Codex、Antigravity 登入憑證並植入後門（2026-12-14 新增，12-15 追加兩家來源，12-21 再追加 CyberSecurityNews）
 
-- **揭露來源**：Google News／CSO Online、The Hacker News（12-14）；eSecurity Planet（12-14）、DevOps.com（12-15）跟進。一手資料 12-20 補查：[Vite 公告 GHSA-p4f5-76q4-ffq7](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7)（`gh api`）、NVD、[CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097)、[Lupovis 報告](https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity)、[StepSecurity](https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce)
+- **揭露來源**：Google News／CSO Online、The Hacker News（12-14）；eSecurity Planet（12-14）、DevOps.com（12-15）、CyberSecurityNews（12-21）跟進，均僅標題
+- **一手資料（12-20 補查）**：[Vite 公告 GHSA-p4f5-76q4-ffq7](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7)（`gh api`）、NVD、[CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097)、[Lupovis 報告](https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity)、[StepSecurity](https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce)
 - **核心主張**：Vite 開發伺服器的虛擬模組把網址帶入的模組識別碼未跳脫就嵌進產生的程式，遠端未驗證攻擊者可讀允許清單外的檔案，並經 `new Worker`、`import.meta.glob` 的 eval 在伺服器端執行指令；GitHub 評 CVSS 4.0 9.1，12-11 列入 CISA KEV（期限 12-14）
 - **誰會中（官方公告）**：只有把開發伺服器對網路開放（`--host` 或 `server.host`）的專案；預設只聽 localhost 者不在公告認列範圍。Docker、devcontainer 為了從主機連線常設 `0.0.0.0` 並對外開 port，是常見暴露點（StepSecurity）；`vite preview --host` 在其實驗室未受影響（單一測試）
 - **受影響與修補版本（以官方公告為準）**：vite 4.0.0–6.4.5、7.0.0–7.3.7、8.0.0–8.1.6、8.2.0–8.2.4、8.3.0–8.3.6，vite-plus ≤1.5.0；修補為 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7、vite-plus 1.5.1。4.x、5.x 無修補線，須升到 6.4.6 以上（推論自公告範圍）
@@ -876,6 +888,10 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-21
+- **[📋 新增，僅標題] GBHackers News：Bing 搜尋結果出現偽裝 Claude Code、Codex 安裝頁的惡意網站**：可能竊取密碼並劫持帳號，攻擊規模未附，詳見「## 技術彙整」
+- **[📋 升級，追加來源] Arageek、CyberSecurityNews 分別跟進 GitHub Issues 假修復與 Vite 漏洞兩起既有事件**：均僅標題可用，無新事實，詳見「## 技術彙整」
 
 #### 2026-12-20
 - **[📋 新增，2 來源] BleepingComputer／AI Weekly：GitHub Issues 留言偽裝成「修復方法」，誘導 OpenAI Codex、Claude Code 使用者執行指令夾帶 PowerShell 惡意程式**：Claude Code 維護者已隱藏留言並鎖串，詳見「## 技術彙整」

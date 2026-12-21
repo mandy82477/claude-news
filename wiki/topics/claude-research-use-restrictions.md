@@ -32,11 +32,11 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 **上層：** [[topics/recursive-self-improvement]]
 **別名：** Expanding our safeguards on AI research, pretraining research block
 **開始日期：** 2026-12-18
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **最新動態**（2026-12-20）
-> 官方 12-18 宣布下一代 Opus 起擋 LLM 預訓練等研究工作；反彈升至 HN 2,408 分、抵制網站上線，上線日與申訴管道官方仍未說明。
+> **最新動態**（2026-12-21）
+> 反彈持續，多家媒體稱這波取消訂閱運動已被稱為「Declaude」；官方尚未就新一輪報導回應。
 ---
 
 ## 目前結論
@@ -106,7 +106,7 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 
 ## 反彈與還沒答案的問題
 
-### 反彈（12-19～12-20）
+### 反彈（12-19～12-21）
 
 - **HN 熱議推文**（[mark_k](https://twitter.com/mark_k/status/2134189805395120497)，12-19，HN 2,408 分）：稱 Anthropic「正成為科學自由最大威脅之一」；討論串有人引 1501 年教宗管制印刷術的話作類比。
 - **抵制網站 [dumpclaude.com](https://dumpclaude.com/)**（12-20，HN 259 分）：即時統計使用者自報的取消訂閱數與年金額，並列出「內部模型不受限」等主張；數字為自報、未經第三方查證。
@@ -115,6 +115,10 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 - **[jacob.gold 部落格](https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/)**（HN 22 分，12-19）：稱不該讓恐懼把產業推向「政府強制的 AI 寡頭」，並點出 Anthropic 自承無法可靠保護模型權重。
 - **[Ask HN：怎麼幫開源模型](https://news.ycombinator.com/item?id=50960937)**（220 分，12-19）：留言建議改研究訓練與推論效率，也有人指出這類成果多半同樣嘉惠閉源模型。
 - **[[entities/jensen-huang|Jensen Huang]]**（[Crypto Briefing](https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbmhmZzJoZ2lCXzJjOGlkc2ZkeFE0V2d0Q2xfeXZvaENWYUdGdjJ4NUJLdy12YUU5QVAxMVhtMms2bjBGLVRreXhPMVFvRG1HQkpKTkpNS2VERkM5WTBCR0JxaGE1cHRKX2pkOVNLeVEyQm5LZHRlMnIzYTE0dWc?oc=5)，12-20，僅標題）：報導稱他公開反對限制 AI 研究；完整發言未附。
+- **12-21，反彈被稱為「Declaude」**：[Forbes](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5) 與 [Cybernews](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mUnFhcDl5T0VRU2t3NGcyMW1oZTRXcldnOWVfMUNwSmZMcTRzVnRxeEgyUUdQdUU4OEJkOWZ2N0dVcmNoRWJHTHpOZlhuZzVNWVEyQkRXdkRDYWU3WFB2eDI2ODlQSVVm?oc=5) 稱取消訂閱運動已有此名；[Forbes](https://news.google.com/rss/articles/CBMivwFBVV95cUxQdXVuQTR4QjBlMmxCTHZfZVhrcWswdGVPTHZLUlhIYmJ1VUtVdjRsQXYtcWRPUVlOM19UelFweG5HV1BVemxYYmVIZHdjLUI0SjNUTm5jTzlqYkc4Sk9sTGdGczI0dTFIUk5hWXNlaWgzcHUwSjNuSzBfTW5jYVRSbUNWdFVfVnFaTnFTMUlibGdlZUNmMmxtemEyNmktNlUtcXExcUx6MEdRWFBlWFBkS1BSSkRIbnlOSnlnajFoaw?oc=5) 另稱保護範圍關乎公司 $2 兆估值（皆僅標題）。
+- [Business Insider](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWJNS3F5UUFuQTR0NkxEV3BhVllia0FuYW9yRG5UYWltZlhrMlpHNWJGa0VZOUpCOXBTcURVMkRnREE3WEVmaTBKVElYZjVpSXNseE9NYnh4QU1ZQTBuaU9zdl9vZWpjQW1qaVB6TkZOcDVBaVRRS0VZTEdBWE1TT3pZdi1aODNpN1djQVBHQVF4SDdJa3d3VFVuakl2OVRWTGdPaGNNNjAxZmNvaDVsbzEwd21fY2xUU1Zz?oc=5)（2 來源）剖析社群堅持抵制的原因；[BeInCrypto](https://news.google.com/rss/articles/CBMic0FVX3lxTE5hMXFHcGxDeDk0MXNrRjNoZERXckJJM2VpQjFDRnVSQXlCVVZFT01VYzVHN2k4MTRiNGVQdUJaRTk1MHU2WUtEa01adEphV0YyQjBZOGlUOVJzSmU1d3pjVTk0clVROXRZN1RxNmhXZDFmWVk?oc=5) 稱新規則招致「AI 偽善」指控（皆僅標題）。
+- [The Neuron](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGVSUXVrQlVFQl9SeXFPcjlMblI5ODRxNk4wRU9fQXhmNlRSQWQwSG9PUl9sQ1pQaEM5cGU5U2I0Q3NWM2ltOVpKbHB2dks3NUhNY1lEcEpSQTNZS3hSWFRPUWkxelBYc2ZjS0lIUGM4c1F4bHZ5X3ZfZHZaYU9ZOHc1U2pOeFVmZ3VvanlB?oc=5) 稱限制只擋「替別人」訓練模型的協助；[Times of India](https://news.google.com/rss/articles/CBMizwJBVV95cUxORTRXeHVxZGRnWWNYNG14MmdBaWlfRlJ4WC1VckYzRDJTOXlvOWJJZDZicXJvdU14cnZFUGViamJocms5NTBDc2thUFNrSmdKQ1hsWFljdXN0N3JYRDVBdi1HY2xma2E2OWlwc243WURMdW01dDdFWGZjVlh1emp5OHRFUjU2X3pSbzRlZFBDdU5iQ2RhaHBLTERhRGEzTVgwMUJJcnZraVFmX3QwRzg0SklnaTFPTFlldHk5dkhHOWxzUHpxcTNFRU1zOGlHVUJkcXpyOVAxTzJ4NEFLRFRFVVVYNzFQazNCRlNxdEMySDdJR3Q3VHk1cnB5WHdEdkc0LWNMY2lhOEdlblo1NVY3T0dpTnAzYVE1Zk52ZTlzeGFPTmRvMGphOVVJZkJZdVc4UVVJNk9UVnltRTRvOGFnUFRieXREN2laTFJBNkgySdIB1AJBVV95cUxQWE9FeGFkX2J1ZXljRzRIMThCY3I5THpmcXE1X053U1lMa2lDMnhrMmVSQnFLRTBodHNfYUFHamM5ckxuODZ0XzRXcWFodkI2aFZvS1RUa1RVZ25BVGNBcm5aN3hGSzk0TzVNMFpIaXFQSXI2ZU5wdnNybDdfR0dheG9DakdJNTAxbWpBZTJacEp4ZFd0SEt3dHlzLW5JTkd6QmZBdzE1VnViOE5pUlk4c3gxSGpxb1Jjc0V4ZnZFdXJvUFdncGRNVGdTVk5raGJya3F0YVZodXNZeUNHVU9pUUc4ZTM0bmljZTVhZW5keW5JaEpFaHVjcnRmckp6SzlqZDRuWlpkaE0zZFRadDl4dUFmZ3lnXy1wY1B2aE42V3FSc2RZazJJcHFpaC1NcTJwalk1VnhBU1NVUFVuVUJmY3VvVW9NZ3ZNcXgwcTlDZk9XdTFD?oc=5) 稱官方對受影響研究者顯示的訊息含「demote Claude for you」字句（皆僅標題）。
+- [Inven Global](https://news.google.com/rss/articles/CBMitwFBVV95cUxONGFMMjlDQjM0MFE0QktJMHZnZzNfUkJzZ2o1Ynp0N2VHX2I2bFhYeThRZXBGTVRiT3dEcDV3cGtVQUltRnJKc01NZFM1Mmo0d2s5V0dwS3pZVm9BODlpV1JLNXpxWkhZOS15VjNlUnBjVG9mUTVKSkJKNjk0MWtFTFlmX0tSODdZRU53MEluRmx2Wk52RF9CbmlCZ3FDb0FCdEstbkRRZnZwVE9senEybUNFQjMxRUU?oc=5) 追問 Anthropic 具體顧慮為何（僅標題）；上述皆無新增具體事實，均未見官方回應。
 - 外界對 Anthropic 減速路線的更廣泛批評（動機質疑、離職示警）見 [[topics/rsi-warnings-reactions]]。
 
 ### 還沒答案的問題
@@ -137,6 +141,9 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 ## 時序
 
 ### 2026-12 時序
+
+#### 2026-12-21
+- **[🌐] 反彈被命名為「Declaude」**：Forbes、Cybernews 等多源跟進（皆僅標題），新增事實有限，詳見「反彈與還沒答案的問題」
 
 #### 2026-12-20
 - **[🌐] 反彈升至最大**：HN 推文 2,408 分稱 Anthropic 威脅科學自由，dumpclaude.com 上線；Crypto Briefing 稱黃仁勳反對限制 AI 研究（僅標題）

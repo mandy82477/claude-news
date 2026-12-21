@@ -31,12 +31,12 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **最新動態**（2026-12-18）
-> - **公司治理，僅標題可用**：Bloomberg 稱投資機構 Baillie Gifford 加碼 Anthropic 持股、同時續看好 Nvidia，加碼金額未附
-> - **IPO 前瞻，僅標題可用**：Barron's 稱 Anthropic 股價再度帶動 AI 類股集體上漲，Sandisk、Marvell 同步上漲
+> **最新動態**（2026-12-21）
+> - **IPO 追蹤**：Anthropic 今日納入 Nasdaq-100，Yahoo Finance 稱為「AI 時代獲利可以等待」例證，細節未附
+> - **公司治理，僅標題可用**：24/7 Wall St. 稱 Amazon 與 Google 合計持有約 5,750 億美元 Anthropic 股份，計算基準未附
 
 **怎麼讀這頁：** 上半是現況（五格表、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
 
@@ -52,7 +52,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 | 募到多少 | 毛額約 $935 億美元（扣承銷折扣前），約 $916 億歸 Anthropic；加同步私募 $260 億，合計約 $1,195 億 | Anthropic 官方（11-20） | 官方一手 |
 | 現在股價離 $83 多遠 | **12-10 收 $116.20，約為發行價 1.4 倍**（本頁計算；12-03 收 $121.04）；12-11 後的標題級股價評論不收 | 官方投資人關係頁（經 [[topics/market-signals-ipo]] 12-10 查證） | 官方一手 |
 | 誰在賣 | 出售股東 23,648,646 股；其中 Dario／Daniela Amodei 合計出售約 $5.61 億美元（Forbes，11-24）；鎖定期尚未到期 | 官方（11-20）；WSJ／Axios／Reuters（11-21）；Forbes（11-24） | 官方一手／一級媒體 |
-| 下一個里程碑 | **12-21 納入 Nasdaq-100**；首份財報日期待公布（其餘見下方「上市後追蹤」） | Nasdaq／Yahoo Finance／Benzinga（12-04） | 一級媒體 |
+| 下一個里程碑 | **12-21 已納入 Nasdaq-100**（Yahoo Finance 稱為獲利可等待的例證，入選細節未附）；首份財報日期待公布 | Nasdaq／Yahoo Finance／Benzinga（12-04）；Yahoo Finance（12-21 確認） | 一級媒體 |
 
 - **前置已完成**：公開版 S-1 於 10-26 提交 SEC；官方路演公告只點名 Goldman Sachs、Morgan Stanley 為索取招股書窗口，JPMorgan 未列（[路演公告](https://www.anthropic.com/news/roadshow-launch)，11-10，11-14 查證）。
 
@@ -213,6 +213,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 
 | 訊號 | 說明 | 來源 | 來源等級 |
 |------|------|------|------|
+| Amazon 與 Google 合計持有約 5,750 億美元 Anthropic 股份 | 隨掛牌後股價估算的持股市值快照；與既有 Amazon 單獨逾 $2,000 億美元持股市值並列（見下方 IPO 細節），計算基準未附 | Google News/24/7 Wall St.，2026-12-20 | 一級媒體（推算） |
 | 七位共同創辦人持股加總價值約 $1,410 億美元 | 較 11-20 官方掛牌結算數字更進一步的個人財富細節；Times of India 另估算這波上市可能讓數千名員工成為百萬富翁 | Google News/Business Insider，2026-11-22 | 一級媒體（推算） |
 | Futurism：獲利宣稱「未計入模型開發成本」 | 評論文章，與 09-14 已記錄之 HN 討論同一批評角度，非新增數字 | Google News/Futurism，2026-09-15 | 一級媒體 |
 | CNBC：Anthropic 超越 OpenAI 成最熱門 AI 新創 | 分析相應股市贏家輸家；與同日 The Information 報導方向一致 | Google News/CNBC，2026-08-19 | 一級媒體 |
@@ -365,6 +366,10 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-21
+- **[IPO 追蹤] Yahoo Finance：Anthropic 正式納入 Nasdaq-100，稱為「AI 時代獲利可以等待」的例證**：與既有 12-04／12-12 的納入時程預告一致，報導僅標題可用，入選細節與對照基金效應未附（Google News/Yahoo Finance）
+- **[公司治理，僅標題可用] 24/7 Wall St.：Amazon 與 Google 合計持有約 5,750 億美元 Anthropic 股份**：計算基準未附，見「這些數字是誰說的」（Google News/24/7 Wall St.）
 
 #### 2026-12-18
 - **[公司治理，僅標題可用] Bloomberg：投資機構 Baillie Gifford 加碼 Anthropic 持股、同時續看好 Nvidia**：加碼金額未附（Google News/Bloomberg）

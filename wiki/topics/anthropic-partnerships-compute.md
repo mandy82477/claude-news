@@ -31,12 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-21
+**最後新聞更新：** 2026-12-21
 
-> **最新動態**（2026-12-19）
-> - **戰略合作**：Fello AI 整理 Claude for Open Source Program 申請指南；12-18 新增 Salesforce in Claude 正式發布、Claude Desktop 新增推論供應商選項
-> - **政府採購**：Claude Mythos 5.2 開放美國公部門資安團隊經 AWS GovCloud (US) 申請使用
+> **最新動態**（2026-12-21）
+> - **算力**：Reuters／FT 稱 Nscale 一處興建給 Anthropic 的資料中心，於既有 12-09 工程暫停前數日曾部分結構坍塌，規模未附
 
 ---
 
@@ -64,7 +63,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 |---|---|---|---|
 | 雪梨 IC3 SuperWest（Macquarie Technology，媒體稱） | 約 $19 億美元、15 年（12-15） | 已簽（ASX 申報，媒體稱） | 2026-12-19 查證；非 Western Downs 同案。觸發點：官方是否確認 |
 | 發電業者（未具名，燃氣機組） | 約 $34 億，供應 AI 資料中心燃氣發電，期限未見（11-08） | 已簽（FT 報導，Reuters／Bloomberg 同日轉述） | 目前無可見後果。下一個觸發點：機組上線時程、供電方身分 |
-| Nscale（第二筆） | 約 $450 億（媒體稱，10-20），條款與年期未見 | 磋商中轉縮減：Nscale 傳因融資卡關於 12-09 啟動「managed ramp-down」（Yahoo Finance／Bloomberg／WSJ，12-10） | 目前無可見後果。下一個觸發點：是否簽約、撤回或恢復建置 |
+| Nscale（第二筆） | 約 $450 億（媒體稱，10-20），條款與年期未見 | 磋商中轉縮減：Nscale 傳因融資卡關於 12-09 啟動「managed ramp-down」（Yahoo Finance／Bloomberg／WSJ，12-10）；FT稱同案工地曾部分結構坍塌，規模未附（Reuters，12-21） | 目前無可見後果。下一個觸發點：是否簽約、撤回或恢復建置 |
 | Nscale（第一筆） | 合計最多約 $446 億（S-1/A，08-25 簽）；460 MW（媒體稱）；Nscale 全部客戶合約共 1,030 億，含 Microsoft | 已簽 | 目前無可見後果；第二筆金額同為 $450 億，與此筆獨立 |
 | Blackstone | 晶片融資，兩位數殖利率；併入銀行團 $630 億 Broadcom 晶片融資方案（10-26 更新），殖利率仍未見 | 規模與結構已獲官方新聞稿證實（10-26），殖利率條款仍僅媒體稱（12-05 查） | 目前無可見後果。下一個觸發點：利率與條款公開 |
 | EverWind（加拿大新斯科舍省） | 資料中心供電給 Claude；規模、金額、時程未見（10-16） | 計畫報導，簽署未載 | 目前無可見後果。下一個觸發點：規模與上線時程 |
@@ -90,7 +89,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - SpaceX（合約上限）：Google News/BASENOR（2026-11-29，引 S-1，最高 $120.5 億美元）。
 - Broadcom：Reuters 獨家引文件（2026-10-01）、Yahoo Finance、qz.com（2026-10-02）。
 - Akamai：Bloomberg、WSJ、IBD、Reddit（2026-09-25）。Fluidstack：AI Magazine（2026-09-07）。Lambda／Hut 8：多家媒體（2026-09-01／09-07）；24/7 Wall St. 質疑循環融資（09-02，評論）。
-- Nscale 融資卡關：Yahoo Finance、Bloomberg.com、WSJ（2026-12-10，三家僅標題可用，具體時程與影響規模未附）。
+- Nscale 融資卡關：Yahoo Finance、Bloomberg.com、WSJ（2026-12-10，三家僅標題可用，具體時程與影響規模未附）。工地部分坍塌：Reuters 引 Financial Times（2026-12-21）；Yahoo Finance、Investing.com 同日轉述，均僅標題可用，坍塌規模與受影響合約（第一筆或第二筆）未附。
 - Volta：TechCrunch、The Telegraph（2026-08-04）。Riot Platforms：多家媒體（2026-08-11）。TeraWulf：WSJ、CNBC（2026-07-06）。AMD：Reuters、WSJ（2026-07-22）。
 - AWS：Currently.com、The Information（2026-09-06）。Google：2026-04-24 公告、FT（2026-08-04）。股權與信貸：官方（05-28）、Bloomberg、Yahoo Finance。
 
@@ -328,6 +327,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-21
+- **[算力] Reuters／FT：Nscale 一處興建給 Anthropic 的資料中心工地，在既有 12-09 工程暫停前數日曾部分結構坍塌**：Yahoo Finance、Investing.com 同日跟進，均僅標題可用，坍塌規模與受影響合約（第一筆已簽或第二筆磋商中）均未見報導，見 [[#算力與資金從哪來]] Nscale 列
 
 #### 2026-12-19
 - **[戰略合作] Google News/Fello AI：整理文章說明 Claude for Open Source Program 的申請資格、流程與可獲得內容**：具體額度數字未附，詳見「其餘合作」清單（Google News/Fello AI）
