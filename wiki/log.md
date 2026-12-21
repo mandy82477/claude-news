@@ -10962,3 +10962,18 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - topics/ai-agent-safety「## 技術彙整」未歸類區新增 Fender agents.md 待查證標記，待查證或週更分派
   - 三則未寫入 wiki：「Anthropic's Endgame」分析文（HN 564 分）、「Anthropic is starting to look like the bad guy」（Transformer Weekly）、Politico「AI can 'erode' thinking」——皆標題層級或無合適落點，主編認為應收錄需另行指定
   - `test_2026_09_14_agent_visualization_query_surfaces_both_pages`（test_wiki_search.py）今日轉紅：`topics/community-pattern-trends` 排名第 9（15.55 分）、被 `topics/community-large-codebase-workflow`（15.86 分）以 0.31 分些微擠出 top 8；非今日新增內容造成的事實錯誤，屬 BM25 排序隨語料自然漂移，留待 /wiki-lint 搜尋品質校準（非 wiki-ingest 範圍，ingest_gate.py 9 道閘已全綠）
+
+## 2026-12-21 Query：W51 週報依冷讀者意見重寫
+
+- 起因：使用者指出 W51 週報品質不好，要求派冷讀者處理。
+- 做法：三位冷讀者（Claude Code 重度使用者、做 agent 系統的後端工程師、不寫程式的持股使用者）只讀成品評八個維度，多數維度 2/5；改寫後再派兩位沒看過舊版的驗收，斷點、用字、證據升到 3～4 分，但兩輪的工程師讀者都指出頭條該是 auto mode 換規則，照改。
+- 改了什麼：
+  - 頭條由「預訓練研究封鎖」換成「auto mode 2027-02-16 換規則」。原頭條內文自己寫「多數人不用動」，是 W50「太冷門」的同一種錯：把政策公告的份量當成讀者的份量。預訓練一事改由社群專文完整交代，補上「Fable 5.2 有沒有變笨」「對公司是好是壞」兩問。
+  - 原社群專文（Rattle 與 Alpöge）縮成討論綜述兩條；生醫程式被拒的回報併進社群專文。
+  - auto mode 原本在官方清單、專文、行動清單各講一遍，改成頭條講為什麼、專文講怎麼查。
+  - 術語第一次出現補一句白話（預訓練、auto mode、MCP、`/buddy`、has repro、Lean）；「Fable Next」原本只出現在預告表，補進討論綜述並附來源。
+  - 兩則只讀到標題的資安報導不再寫成升版建議，改寫官方文件查得到的事（憑證存在哪、`/logout`）。
+  - 本週數字換成讀者用得上的：`/advisor` 2027-01-05 關閉、Opus 4.1 在 Bedrock 2027-01-08 退役；行動清單同步，並加一條給不寫程式的讀者。
+  - 回收表與導言拿掉「不佔額度」這類編輯台用語；Desktop 設定那條寫明「現在不改也不會壞」。判準欄一字未動。
+- 沒採納：把頭條寫成投資角度（「市場怎麼看」）——沒有可查核的退訂或營收數字，只在專文用官方原文交代代價；「CI 金鑰若與跑 Vite 的機器共用就輪換」——攻擊手法本刊沒讀到原文，不寫推測的建議。
+- 留給規則的教訓：`.claude/skills/weekly-report/references/headline.md` 已有「政策、禁令聽起來重，不等於多數讀者有感」，這次仍以「當週最熱」為由選了少數題。熱度最高只能讓「不用動」的題進候選，不能蓋過有期限、要動手的多數題。
