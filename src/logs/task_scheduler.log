@@ -2128,3 +2128,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Tue 2026/12/22 13:18:16.00] build_web FAILED - pushing news/wiki only
 [Tue 2026/12/22 13:18:16.00] Single push done (news + wiki; web build skipped)
 [Tue 2026/12/22 13:18:16.00] === Pipeline complete (agent) ===
+[cloud daily-news-pipeline-cloud STARTED 2026-12-22T22:07:37Z]
