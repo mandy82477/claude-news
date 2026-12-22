@@ -7,11 +7,11 @@ last_updated: "2026-12-19"
 last_news_update: "2026-12-15"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 5
+days_since_news: 7
 parent: null
 children: "['topics/official-community-gap-archive']"
 page_role: "hub"
-days_since_news_subtree: 5
+days_since_news_subtree: 7
 inbound_links: 47
 attribution_count: 21
 attribution_last: "2026-12-15"

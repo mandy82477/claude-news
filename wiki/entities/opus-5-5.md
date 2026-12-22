@@ -2,26 +2,26 @@
 page: "entities/opus-5-5"
 kind: "entity"
 type: "model"
-status: "active（現行 Opus；取代 [[entities/opus-5|Opus 5]] 成為各方案預設，Opus 5 官方已改列 Legacy）"
+status: "active（[[entities/opus-5-6|Opus 5.6]] 已於 2026-12-21 發布；5.5 是否同步改列 Legacy 待查證）"
 domain: "🤖 模型"
-last_updated: "2026-12-19"
-last_news_update: "2026-11-25"
+last_updated: "2026-12-22"
+last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 25
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 25
-inbound_links: 39
-attribution_count: 45
-attribution_last: "2026-11-25"
+days_since_news_subtree: 0
+inbound_links: 42
+attribution_count: 48
+attribution_last: "2026-12-22"
 top_source: "google-news"
-pending_count: 3
+pending_count: 0
 pending_overdue: 0
-pending_next_review: "2026-12-26"
-pending_signalled: 3
+pending_next_review: null
+pending_signalled: 0
 staleness_exempt: null
-signal: "⚠️ 高引用但停滯"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Opus 5.5

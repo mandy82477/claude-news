@@ -4,17 +4,17 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-20"
-last_news_update: "2026-12-17"
+last_updated: "2026-12-22"
+last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 3
+days_since_news: 0
 parent: "entities/pricing"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
-inbound_links: 20
-attribution_count: 16
-attribution_last: "2026-12-17"
+days_since_news_subtree: 0
+inbound_links: 21
+attribution_count: 17
+attribution_last: "2026-12-22"
 top_source: "github-issues"
 pending_count: 3
 pending_overdue: 0

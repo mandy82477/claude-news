@@ -11006,3 +11006,9 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - [社群] day50-dev/unrefuse 與「Ask HN 轉去哪」討論串的因果方向無法確認，是否在 community-tech-discussions 補衍生欄待主編判定
 - devpractice 沉澱：候選 9 筆／本日無開發實務包，手冊寫入 0 則（候選已入帳本，等週更落地）
 - market 判讀：判讀 0 則／本日無訊號（已檢視約 30 條，最接近門檻的股價波動報導非一手財務揭露，未達標）
+
+## 2026-12-22 Query：週報流程改為讀者把關；補上 12-21、12-22 兩天沒上站的 build
+
+- **網站停在 12-20 的原因**：12-22 ingest 讓 `wiki/feature-radar.md` 多了一節 `/fork`，搜尋實庫回歸測試盯的 `topics/community-pattern-trends` 從第 8 名掉到第 9 名，build 閘擋下。兩頁分數都沒變，測試的 top 由 8 改 10。12-21 的狀態檔缺口已被 12-22 ingest 補上。
+- **週報**：頭條改由讀者盲選、出刊前冷讀進流程、`scripts/check_weekly_ledger.py` 加四項機械檢查，緣由與回放見 `docs/rules-changelog/weekly-report.md` 2026-12-22。W51 現行版補跑冷讀過關（開頭 4、值不值 4），改三句。
+- **留給 W52**：讀者想看卻沒寫的兩件事——auto mode「不報錯就失效」實際長什麼樣、gateway 怎麼確認原樣轉送；W51 三個 Google News 轉址連結（雲端連不到原站，未換）。

@@ -529,11 +529,6 @@
   "preview": "Managed Agents：Bedrock 支援確認進 beta：Claude Help Center release notes 證實 Amazon Bedrock 客戶（支援地區）現可在 beta 中執行 Claude Managed Agents，呼應 12-01 SDK v2.16.0 新增的 Bedrock",
   "sedimentedToday": [
     {
-      "id": "boris-cherny",
-      "name": "Boris Cherny",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-science",
       "name": "Claude Science",
       "pageType": "entity"

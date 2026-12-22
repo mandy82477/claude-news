@@ -3,17 +3,17 @@ page: "topics/ai-talent-flow"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-19"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-21"
+last_news_update: "2026-12-21"
 status_main: "ongoing"
 days_since_news: 1
 parent: null
 children: "['topics/ai-talent-flow-archive']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 23
-attribution_count: 36
-attribution_last: "2026-12-19"
+inbound_links: 27
+attribution_count: 39
+attribution_last: "2026-12-21"
 top_source: "topic-watch"
 pending_count: 1
 pending_overdue: 0

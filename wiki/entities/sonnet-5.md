@@ -7,12 +7,12 @@ domain: "🤖 模型"
 last_updated: "2026-11-28"
 last_news_update: "2026-09-28"
 status_main: "active"
-days_since_news: 83
+days_since_news: 85
 parent: null
 children: "['entities/sonnet-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 83
-inbound_links: 20
+days_since_news_subtree: 85
+inbound_links: 17
 attribution_count: 3
 attribution_last: "2026-07-31"
 top_source: "google-news"

@@ -3,19 +3,19 @@ page: "topics/claude-research-use-restrictions"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-20"
-last_news_update: "2026-12-20"
+last_updated: "2026-12-22"
+last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 15
-attribution_count: 0
-attribution_last: null
-top_source: null
-pending_count: 4
+inbound_links: 16
+attribution_count: 15
+attribution_last: "2026-12-22"
+top_source: "google-news"
+pending_count: 5
 pending_overdue: 0
 pending_next_review: "2027-01-02"
 pending_signalled: 0

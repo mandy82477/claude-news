@@ -3,8 +3,8 @@ page: "topics/anthropic-business-risks"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-20"
-last_news_update: "2026-12-20"
+last_updated: "2026-12-22"
+last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/anthropic-business"
@@ -12,8 +12,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 24
-attribution_count: 44
-attribution_last: "2026-12-20"
+attribution_count: 46
+attribution_last: "2026-12-22"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0

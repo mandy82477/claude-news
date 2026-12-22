@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-12-20"
 last_news_update: "2026-12-19"
 status_main: "active"
-days_since_news: 1
+days_since_news: 3
 parent: null
 children: "['entities/dario-amodei-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 3
 inbound_links: 43
 attribution_count: 95
 attribution_last: "2026-12-19"
