@@ -8,7 +8,7 @@
 
 ## 負責頁面
 
-> **不是你的頁：`wiki/topics/coding-workflow-guide.md`**——領域已改為 💻 開發實務，由**開發實務記者**維護（`.claude/reporter-rules/devpractice/pages.md`），你不寫該頁。官方使用指南（無新指令旗標）在分類層直接派給他；他需要你同步 `entities/claude-skills` 或 `official-community-gap` 時，會經轉知帳本來。
+> **不是你的頁：`wiki/topics/coding-workflow-guide.md`**——由開發實務記者維護（`.claude/reporter-rules/devpractice/pages.md`）。他需要你同步 `entities/claude-skills` 或 `official-community-gap` 時，會經轉知帳本來。
 
 | 頁面 | 觸發條件 |
 |------|---------|
@@ -70,7 +70,7 @@ feature-radar 只收**使用者可實際取用、呼叫、設定或執行的官�
 
 ### 否定證據也要有路回來
 
-**收到主編轉知的**日報條目若拿某個官方功能當對照組，宣稱替代方案在成本、準度或速度上更好（無論該條目被分類成社群、是否達收錄標準），在對應 `entities/` 頁的細節區記一行，**必附證據等級與缺什麼**（如「單一貼文，未附測試方法」），並於回報「同步自查」欄註明來源日期。**不進 feature-radar、不改熱度以外的評級**——它是讀者判斷「值不值得」的唯一反向材料，不是功能異動。發訊端規則見 `.claude/reporter-rules/community/daily.md`「官方功能的負向對照要回流」。
+**收到主編轉知的**日報條目若拿某個官方功能當對照組，宣稱替代方案在成本、準度或速度上更好（無論該條目被分類成社群、是否達收錄標準），在對應 `entities/` 頁的細節區記一行，**必附證據等級與缺什麼**（如「單一貼文，未附測試方法」），並於回報「同步自查」欄註明來源日期。**不進 feature-radar、不改熱度以外的評級**。發訊端規則見 `.claude/reporter-rules/community/daily.md`「官方功能的負向對照要回流」。
 
 ---
 

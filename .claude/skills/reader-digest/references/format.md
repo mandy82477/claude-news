@@ -19,16 +19,18 @@
 
 ## 挑選規則（產生器實作，這裡是規格）
 
+`scripts/build_reader_digest.py` 已照下列規則實作，`src/tests/test_build_web_reader_digest.py` 與格式閘看守；讀 WARN、改腳本時對照用。
+
 - **來源**：`wiki/entities/*.md`、`wiki/topics/*.md` 的頁首（H1 到第一條 `---` 之間）。分隔線之後的引述不算。
 - **收哪些**：頁首裡每一段 `>` 引述區塊，首行符合 callout 首行形狀且括號日期＝TARGET_DATE 的，整段照抄。同一頁多段都符合就都收；沒日期的（如 ⚠️ 免責、❓ 待查證）不收。
-- **該收的頁有沒有漏**：產生器只看得到有當日 callout 的頁。標頭「最後新聞更新」＝TARGET_DATE 卻沒有當日 callout 的頁，由 `scripts/check_callout_coverage.py` 在產出前點名，產生器產出時也會把同一份結果印成 WARN（判定與豁免表住 `build_reader_digest.py` 的 `coverage_gaps`，豁免僅限機器整頁覆寫的頁）。
-- **標籤與內容自由**：最新動態／最新判讀／本週衝擊／這頁在回答什麼……都是合法標籤；內容是條列或散文、幾行、有沒有 wikilink，由各頁記者依該頁的重點決定，產生器與格式閘一字不查。
-- **分節**：依頁面 frontmatter `domain`（wiki 標頭「領域」欄同源）對到六個節名；`domain` 缺或不在六領域者不收並 WARN。
+- **漏頁**：產生器只看得到有當日 callout 的頁。標頭「最後新聞更新」＝TARGET_DATE 卻沒有當日 callout 的頁，由 `scripts/check_callout_coverage.py` 在產出前點名，產生器也會印成 WARN（判定與豁免表住 `build_reader_digest.py` 的 `coverage_gaps`，豁免僅限機器整頁覆寫的頁）。
+- **標籤與內容自由**：由各頁記者決定，產生器與格式閘不查。
+- **分節**：依頁面 frontmatter `domain` 對到六個節名；`domain` 缺或不在六領域者不收並 WARN。
 - **節內順序**：frontmatter `inbound_links` 高者在前，同分按路徑。
-- **沒有內容的領域整節省略**，不寫空節也不寫「本日無」；六節全空時整份檔只寫標題加無新知行，不拿舊料充數。
-- **不寫總結句**：讀者版頂部已有 Step 1b 的今日聚焦。網站卡片的 preview 由 `build_web.py` 取第一頁的頁名＋callout 首句。
-- **頂部兩節**：`news/TARGET_DATE.md` 存在時，📌 今日聚焦的條列行原樣搬到標題下；⭐ 重點話題只留 URL 不在聚焦行內連結裡的（聚焦已講過的不重複），去掉來源行，最多 5 則，剔完零則整節省略。`news/` 不存在（如補跑歷史日期）就兩節都省略。兩節每行的「所以呢」分句（影響誰／該做什麼／為什麼是今天）由 Step 1b 寫在 news/ 裡（`.claude/skills/news-digest/references/format.md`「每則都要回答「所以呢」」），本步原樣搬、不補寫——缺了回 news/ 那一側修。
-- **聚焦漏收 WARN**：聚焦每條的來源 URL 既不在 `data/source_attribution.jsonl` 當日歸因、也沒出現在任何今日覆寫 callout 的頁正文 → 產生器印 WARN 點名該條，這是乙版放棄的「記者漏收」保險的機械版；WARN 不阻斷，抄進完成摘要給人判斷。
+- **空領域整節省略**，不寫空節也不寫「本日無」；六節全空時整份檔只寫標題加無新知行。
+- **不寫總結句**。網站卡片的 preview 由 `build_web.py` 取第一頁的頁名＋callout 首句。
+- **頂部兩節**：`news/TARGET_DATE.md` 存在時，📌 今日聚焦的條列行原樣搬到標題下；⭐ 重點話題只留 URL 不在聚焦行內連結裡的，去掉來源行，最多 5 則，剔完零則整節省略。`news/` 不存在（如補跑歷史日期）兩節都省略。每行的「所以呢」分句由 Step 1b 寫在 `news/` 裡（`.claude/skills/news-digest/references/format.md`「每則都要回答「所以呢」」），本步不補寫，缺了回 `news/` 那一側修。
+- **聚焦漏收 WARN**：聚焦某條的來源 URL 既不在 `data/source_attribution.jsonl` 當日歸因、也沒出現在任何今日覆寫 callout 的頁正文時，產生器印 WARN 點名該條。WARN 不阻斷，抄進完成摘要給人判斷。
 
 ## 模板（產生器輸出）
 
@@ -61,4 +63,4 @@
 
 ## 網站上讀者版日期的版面
 
-頂部先畫 Step 1b 產出的 **📌 今日聚焦**與 **⭐ 重點話題**（剔掉 URL 已在聚焦裡的，前 5 則，`build_web.py` reader_top_stories 算好放 `readerTopStories`；不畫來源標籤、抓取時間、情緒符號），再接本步的六領域「知識庫今天學到什麼」：每頁一條，頁面按鈕＋標籤與日期＋callout 原文（markdown 渲染，wikilink 變按鈕）。技術更新／付費方案／媒體報導／技術熱度討論這些區塊不上站。**市場記者的 💰 判讀**就是 `topics/market-signals` 頁頂的當日 callout，會自然落在 `## 💼 商業`；有讀者版的日期 `build_web.py` 不再另外注入 💰 條目。
+頂部先畫 Step 1b 的 **📌 今日聚焦**與 **⭐ 重點話題**（剔掉 URL 已在聚焦裡的，前 5 則，由 `build_web.py` reader_top_stories 算），再接六領域「知識庫今天學到什麼」：每頁一條，頁面按鈕＋標籤與日期＋callout 原文。技術更新／付費方案／媒體報導／技術熱度討論不上站。市場記者的 💰 判讀就是 `topics/market-signals` 頁頂的當日 callout，落在 `## 💼 商業`；有讀者版的日期 `build_web.py` 不另外注入 💰 條目。

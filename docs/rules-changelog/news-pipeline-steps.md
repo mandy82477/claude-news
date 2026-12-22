@@ -210,3 +210,41 @@
 ## 2026-10-23（news-digest「所以呢」三問加成四問）
 
 `.claude/skills/news-digest/references/format.md` 每則說明句末分句原只回答「影響誰／該做什麼／為什麼是今天」，範例全是「會撞到、先別升、不必動」的風險視角，記者會照範例寫。2026-10-20 目標讀者改為「有什麼新功能、值不值得用」後，加一問「值不值得用」（範例「想省 token 的人現在就能開」「只有 Max 方案拿得到，Pro 先不用管」），「影響誰」補一個非故障型範例。`build_reader_digest.py` 原樣搬運，不受影響。
+
+## 2026-12-22（規則瘦身：雲端手冊）
+
+`docs/cloud-runbooks/` 五份手冊由 4.27 萬字縮到 3.48 萬字。操作步驟、指令、失敗處置、心跳與 push 規定全數保留，只搬走事故敘述、日期戳與重複說明。搬出的內容：
+
+- **薄殼規約的起因（`_shared.md`）**：2026-07-25 review 發現舊 trigger prompt 把步驟編號寫死，而舊 daily prompt 的列舉裡沒有 `Step 1c`（2026-07-13 漏失 25 則新聞後才補的防線）；雲端沒漏做只是因為 agent 讀檔時順著往下做。
+- **環境補丁（`_shared.md`）**：`python-dotenv`、`feedparser`、`sgmllib3k` 三個缺口自 2026-07-14 起每次雲端執行都復現（07-14、07-21～07-24 至少五次），原本靠當場手動修；`sgmllib3k` 的 `setup.py install` 在 Python 3.11 觸發 distutils 錯誤，讓整包 `pip install -r` 失敗。2026-09-30 加 git 分支歸位（容器起跑 HEAD detached、本機 `master` 停在舊快取）。2026-10-07 映像不再預裝 `requests`，10-08 在雲端環境設定指令碼補上四個套件。
+- **egress（`_shared.md`）**：網路存取分 None／Trusted／Custom／Full 四級（官方文件 `cloud-environments.md#network-access`），2026-09-12 改為探測式，理由是寫死「雲端一律跳過」的條文在環境改好之後不會自己好起來。
+- **STARTED／心跳（`_shared.md`）**：2026-07-25 weekly lint 無聲失敗、死因不可考，07-27 加開跑標記與「no-op 也寫心跳」。
+- **三班制（`daily.md`）**：GitHub 排程的派工延遲量到過 +16.4 小時；三班制取代 2026-08-29 短暫用過的「單班 + 11.6 小時緩衝」，那個緩衝在常態日是空等，讓送達由台北 21:00 變成隔日 06:00。
+- **目標日期取自時鐘的裁決（`daily.md`，2026-08-29）**：曾讓目標日期取自資料（先 `gathered_items.json`，後 `gathered_archive/`）以補所有缺日。前者無效（延遲那批會被隔天抓料覆寫）；後者代價太大（壞掉的 archive 卡死其後日期、舊日報晚於新日報上站讓 wiki 逆序 prepend、多目標迴圈與單一 push 牴觸）。補跑的內容價值是零：`check_gap_lookback()` 在昨日缺件時把回看窗拉到 50 小時（08-29 的抓料含 13 則 08-28 發布的條目）。根因是消費者的緩衝小於生產者的實測變異。
+- **`daily.md` 步驟表內的事故註記**：單槽檔 2026-08-29 現場停在 08-28；2026-07-14～07-24 雲端每日 emitted-cache 確認率幾乎為 0（漏 commit）；07-18～08-14 雲端無法載入自訂 `wiki-reporter-*` subagent_type，六次退回內嵌路徑，08-15 裁決轉正。
+- **`weekly-lint.md`**：18 個日期戳移除；主編用 Opus 的理由（6 系列健檢、7b、6k 是判斷淺最吃虧處，2026-09-04 使用者裁決）；7b 淺 clone 靜默回空 2026-09-12 實際踩到；死鏈檢查 2026-08-20 移交 GitHub Actions（原本在雲端跑 `check_links.py` 會把全部連結誤判為死鏈）。
+- **`watchdog-push.md`**：2026-07-31 web build 被跳過那次 GH watchdog 正確紅燈，但失敗信混在其他通知裡，使用者隔天開 Obsidian 才發現。2026-09-27 17:00 班撞帳號 5 小時用量上限（HTTP 429）連 ABORTED 都寫不出，靠 22:00 班補上；回溯另找出 09-02、09-14 兩次同樣死在 17:00 班。2026-08-11 routine 撞上手動大量推送、rebase 失敗，日報＋ingest 做完卻停在分支兩天。
+- **`README.md`**：2026-07-12 文件記載的 trigger ID 不存在、routine 連兩天沒跑；2026-08-29 改點時本檔抄的五個 cron 全沒跟上，故不再抄 cron。自訂 subagent 探針經過：2026-09-12 雲端從 repo 根啟動、子目錄 `.claude/agents/` 不可用，促成專案分割為獨立 repo；2026-11-01 第 21 波頁面健檢開工探針實證可直接派 `wiki-reporter-features`。停用探針改列成表。
+- **新增一句（`_shared.md`）**：「無論成功／no-op／中止」條末註明 `watchdog-push.md` 的安靜路徑是例外，原本兩檔字面互相牴觸。
+
+## 2026-12-22（規則瘦身）
+
+使用者：「整體週報是否有沒必要的規則，不然我怎麼都需要一直提醒」「日報和 wiki 的規則也一起重構」。比照 `docs/rules-changelog/weekly-report.md` 同日兩段的原則，精簡每日 pipeline 六個 skill（`.claude/skills/news-gather/`、`.claude/skills/news-digest/`、`.claude/skills/news-pipeline/`、`.claude/skills/reader-digest/`、`.claude/skills/web-publish/`、`.claude/skills/reader-note/`）。步驟編號、步驟標題、節名、指令、log 字串、機械契約字串表一字未動；沒有刪任何行為規定。整組 8.15 萬字 → 6.5 萬字。兩張機械契約表、指令區塊與完整路徑佔去大半，這組在 2026-09-13 拆 skill 時已整理過一輪，能砍的比週報少。
+
+**從條文搬到這裡的理由與經過（條文只留做法）：**
+
+- `news-gather`「本機與雲端的行為必須一致」：判斷標準的反例見本檔 2026-07-25 A。`Step 0b：冪等閘` 會被觸發的情境是手動觸發撞上排程、當日已補跑過、前次日報已產出但後段失敗；日報覆寫還能重生，wiki 重複條目要人工逐頁挑，所以排程模式中止。
+- `news-gather` Step 1a 歸檔：`src/gathered_items.json` 不按日分檔，日報沒產出那天的原料隔天被蓋掉、來源視窗又已滾過去，那天就永久漏了。Step 1c：2026-07-13 曾因日報未產出導致 25 則新聞永久漏失；確認結果不進 git 的後果見本檔 2026-07-24。
+- `news-gather` 補跑四點：還原 `src/gathered_items.json` 的時機太早會讓 Step 1c、Step 2 讀到錯的日期，太晚會讓 push 重試失效，所以只寫在 `web-publish` Step 5 一處。重抓的回看窗最多 50 小時，`--date` 補跑以「目標日 00:00 UTC 到現在」為窗再裁切回目標日，超過兩三天基本上補不回來，這是來源特性。補跑不套跨日去重快取是 `main.py` 明文（否則拿今日快取誤刪過去項目）。
+- `news-digest` 0-1：本機剛跑完 Step 1a 時這道檢查必然通過，它保護的是 replay 路徑。0-2：新鮮度防線擋不住「抓到但殘缺」，10 個來源掛 9 個仍會生出看似正常、實則偏食的日報並沉澱進 wiki；門檻依 07-10~07-24 實績設在腳本。3e：預告掃描放在選材之後的理由（確認偏誤、月度校準獨立性）條文留一句，其餘見本檔 2026-08-02 前後各段與 registry 該配對的說明。
+- `selection.md` 檔首：2026-07-25 與 2026-09-03 都發生過規則被原樣印進日報，所以有禁詞清單。聚焦跨日規則原有五條互相補丁（10-04 月度校準後加的「無新數字不進聚焦」與原第一條重複），合併成「先問多了哪個數字、狀態或動作」一問三分支；月度校準漏掉的型（Pentagon 供應鏈、IPO／S-1）是「反向」那條的來由。五條標籤門檻的校準依據（存活率樣本、下輪複核時點）見本檔 2026-10-04。`[N]` 腳注退場：5 分鐘讀者不會跳到檔尾再跳回來（2026-09-04 冷讀者實測），舊檔不回溯。
+- `selection.md` 專頁雷達不套 Claude 關聯門檻：2026-08-05 Jeff Dean 等人離開 Google 創辦 Discovery Loop，因標題不提 Claude 漏了 8 天。存量盤點條目：原有四個正反例（原樣照抄前綴、整段刪掉、用「萬」），濃縮成一句規定加一個正例；星數不用「萬」是因為兩種計數法混用讀者無法橫向比。
+- `format.md`（日報）：💰 排在媒體報導之前，冷讀者實測它排倒數第三時是「全篇最被低估的一條」。版式穩定的理由（區塊時有時無讀者分不出「今天沒有」與「改版了」；某區一天 8 則隔天 19 則）與生效日（2026-10-05 以後的日報，舊檔不回溯）。來源表三欄並列是為了解釋「標頭 59、表格加總 99」「表上 Reddit 10 條、正文 0 則」。多來源欄的教訓見本檔 2026-08-15。檔尾「選材門檻」附錄與「今日聚焦參考連結」清單已廢除。
+- `web-publish` Step 4：修復迴圈的理由（擋下就放棄等於用「讀者今天看不到網站」懲罰一個格式瑕疵）見本檔 2026-08-26；gate 取代「測試失敗一律跳過 build」的理由見 2026-07-31。`enrich_attribution_publisher.py` 的背景：記者回報的 slug 只有斜線前半段，`google-news` 底下有 250 多家出版者。
+- `web-publish` Step 5：GitHub Actions 排程實測延遲過 2 小時 42 分，時間緩衝不保證不撞；本 repo `rebase.autoStash` 為 false，工作樹髒時 `pull --rebase` 被前置檢查拒絕；雲端容器起跑時是 detached HEAD、本機 master 停在舊快取（2026-07-14、2026-09-29 實例）；append-only 自動解的起因見 2026-09-02、部分解見 2026-09-27；`emitted_items.json` 有兩個寫者（Actions 加入未確認條目、pipeline 翻確認欄位）。
+- `news-pipeline` Phase B：巢狀背景下記者完成通知送到最上層 session 的實證見本檔 2026-08-29。Phase C 不派 agent 的理由（四段指令加一行 log，派 agent 的成本全在讀測試輸出）見 2026-09-24。
+- `reader-digest`：投影設計的判準與取捨見本檔 2026-09-12、2026-09-13 丙；聚焦漏收 WARN 是乙版放棄的「記者漏收」保險的機械版。
+
+**改成一句指向程式的：** 跨區塊重述的「連續 12 個漢字相同」判法（`scripts/check_digest_layout.py`）、聚焦跨日重登的字面比對（`scripts/check_focus.py`）、`scripts/pipeline_lock.py` 的機制與逾時判準、讀者版格式閘逐項檢查內容（`scripts/check_reader_digest.py`）。
+
+**版面調整（不改行為）：** `web-publish` Step 6 的各情況 log 行由清單改成表；`push 失敗重試（強制）` 與「放行後依序執行」由粗體行改為小標；`reader-digest` 步驟 1 的 WARN 處置改成表。`.claude/skills/reader-note/SKILL.md` 未動；`.claude/skills/news-pipeline/references/dispatch.md` 只縮了兩句引言，prompt 本文未動。

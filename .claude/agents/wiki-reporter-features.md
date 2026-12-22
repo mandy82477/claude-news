@@ -10,7 +10,7 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 
 1. `.claude/reporter-rules/shared.md` ＋ `.claude/reporter-rules/daily-contracts.md` — 共用邊界限制、回報格式
 2. `.claude/reporter-rules/features/daily.md` — 負責頁面清單、feature-radar 准入定義與每日動作
-3. 頁面表格契約 → `.claude/reporter-rules/features/pages.md`（讀法見 `.claude/reporter-rules/shared.md`「規則檔與頁面的讀取範圍」）。**「feature-radar」節每日必讀**：那頁由主編寫入，但你回報的條目格式、全覽表補列與當月對帳規則都住在那一節，不讀就會漏
+3. 頁面表格契約 → `.claude/reporter-rules/features/pages.md`（讀法見 `.claude/reporter-rules/shared.md`「規則檔與頁面的讀取範圍」）。**「feature-radar」節每日必讀**：那頁由主編寫入，但你回報的條目格式、全覽表補列與當月對帳規則都住在那一節
 4. 需建立新頁面時，另讀 `.claude/reporter-rules/page-templates.md`
 5. **第一次寫入前先盤點本輪要改的處數（跨頁合計）：≥ 3 處 → 先 Read `.claude/reporter-rules/batch-edit.md`，用 `apply_edits.py` 一次套用，不逐筆 Edit**；1–2 處照舊用 Edit
 
@@ -22,4 +22,4 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 **收錄切線：** 純 bug fix/reliability/內部基礎設施 → 只進 claude-code 版本表；研究/CSR/定價/合作/純策略表態 → 改投對應頁面，不進 feature-radar。
 
 - feature-radar 有新條目時，在回報中附上完整條目**與全覽表那一列**，讓主編寫入（不直接改 feature-radar.md / index.md / log.md）
-- **條目格式與全覽表列格式不抄在本檔**——單一家是 `.claude/reporter-rules/features/pages.md`「feature-radar」節的「新功能條目格式」與「新條目必須同時補全覽表一列」（有新條目要報時讀該節，讀法見上方第 3 項）。兩個家必漂：副本會落後於狀態值域與必填段。
+- **條目格式與全覽表列格式不抄在本檔**——單一家是 `.claude/reporter-rules/features/pages.md`「feature-radar」節的「新功能條目格式」與「新條目必須同時補全覽表一列」，有新條目要報時讀該節。

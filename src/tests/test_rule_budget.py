@@ -35,6 +35,15 @@ class TestRuleBudget(unittest.TestCase):
         ok, lines = crb.check(_root({}, {"gone.md": 10}))
         self.assertFalse(ok)
 
+    def test_unregistered_rule_file_fails(self):
+        d = _root({"a.md": "x", "b.md": "x"}, {"a.md": 10})
+        cfg = json.loads((d / "docs" / "rule-budget.json").read_text(encoding="utf-8"))
+        cfg["globs"] = ["*.md"]
+        (d / "docs" / "rule-budget.json").write_text(json.dumps(cfg), encoding="utf-8")
+        ok, lines = crb.check(d)
+        self.assertFalse(ok)
+        self.assertIn("沒登記", lines[0])
+
     def test_real_repo_is_within_budget(self):
         ok, lines = crb.check()
         self.assertTrue(ok, lines)

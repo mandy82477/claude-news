@@ -20,3 +20,7 @@
 6. **原 React 備份唯讀**——`docs/architecture-evolution-react.bak.html` 是舊版備份，拿它當範本會把已淘汰的結構複製回現行頁。
 
 **快速心法：** 系統變了 → 先問「這是**現況變動**還是**里程碑**？」→ 改 Design Diagram.md → current 頁跟上（里程碑才動 evolution 頁）→ 五項強制檢查 → commit。設計要動只碰 `docs/architecture.css`。
+
+## 2026-12-22（規則瘦身）
+
+`.claude/skills/arch-doc-sync/SKILL.md` 的「邊界」與「分工」重複（派工範圍各寫一次），併到「分工」；步驟 5 不再列 `scripts/check_arch_docs.py` 的檢查項，以腳本輸出為準。`.claude/skills/arch-doc-sync/references/contract.md` 只改措辭。行為規定未刪。

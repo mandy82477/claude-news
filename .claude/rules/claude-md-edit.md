@@ -22,7 +22,7 @@ paths:
 3. **既有條文是不是已經寫了？** 已經寫了還犯，代表條文太多沒被讀到或沒有人驗，再加一條只會更糟；先刪、先合併。
 4. 真的要加：一兩句寫完；事故經過、統計與反例寫進 `docs/rules-changelog/` 對應的沿革檔，不進條文。
 
-登記在 `docs/rule-budget.json` 的規則檔有字數上限，`scripts/check_rule_budget.py` 看守（掛在 `scripts/run_tests.py`）。超過時先刪或合併；調高上限要在沿革檔寫理由。重構過的規則群陸續登記進這張表。
+每個規則檔在 `docs/rule-budget.json` 都有字數上限，`scripts/check_rule_budget.py` 看守（掛在 `scripts/run_tests.py`）。超過時先刪或合併；調高上限要在沿革檔寫理由。新增規則檔要補登記，沒登記測試不過。
 
 ---
 

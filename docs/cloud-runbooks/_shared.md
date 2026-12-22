@@ -1,89 +1,82 @@
 # 雲端 routine 共用規則
 
-`[建立: 2026-07-25]`
-
-所有雲端排程 routine（`daily.md` / `weekly-lint.md`）開頭都必須先讀本檔。
-routine 的 trigger prompt 只是薄殼（「讀某份 runbook 照做」），**真正的執行規範全部在 repo 內**，跟著 pipeline 一起版本控管。
+所有雲端排程 routine（`docs/cloud-runbooks/daily.md`、`docs/cloud-runbooks/weekly-lint.md`、`docs/cloud-runbooks/watchdog-push.md`）開頭都先讀本檔。
+routine 的 trigger prompt 只是薄殼（「讀某份 runbook 照做」），執行規範全部在 repo 內，跟著 pipeline 一起版本控管。
 
 ---
 
-## 為什麼 trigger prompt 要是薄殼 `[加入: 2026-07-25]`
+## 為什麼 trigger prompt 要是薄殼
 
-2026-07-25 review 發現：舊的 trigger prompt 直接把步驟編號寫死（`Step 0 / 1a / 1b / 3 / 4 / 5 / 6`、`Step 6a / 6c / 6d / 6f`），而 prompt 存在雲端 API、不在 repo 內，`scripts/check_rules.py` 掃不到。後果已經實際發生：**舊 daily prompt 的列舉裡沒有 `Step 1c`**（`--confirm-digest`，2026-07-13 漏失 25 則新聞後才補的防線），雲端沒漏做純粹是因為 agent 讀檔時順著往下做了，不是 prompt 要求的。
+prompt 存在雲端 API、不在 repo 內，`scripts/check_rules.py` 掃不到；步驟寫死在 prompt 裡，pipeline 改版後就會靜默走偏。三條規約：
 
-因此定下三條規約：
-
-1. **trigger prompt 不得包含任何步驟編號、步驟標題或執行細節**，只能指向 runbook
-2. **runbook 引用步驟時用標題錨點（含中文標題全稱），不用純編號**，並登記進 `.claude/review-registry.json` 由測試套件保護
-3. **runbook 只承載環境差異，不承載行為** `[加入: 2026-07-25]`——閘門、檢查、重試、失敗處理一律寫在 command 檔（`.claude/skills/news-gather/SKILL.md`、`.claude/skills/news-digest/SKILL.md`、`.claude/skills/web-publish/SKILL.md`、`.claude/skills/wiki-lint/SKILL.md`），讓**本機 `/news-pipeline` 與雲端排程跑出完全相同的行為**。允許/不允許寫在 runbook 的分界，見 `.claude/skills/news-gather/SKILL.md` 的「本機與雲端的行為必須一致」表
+1. **trigger prompt 不含任何步驟編號、步驟標題或執行細節**，只指向 runbook。
+2. **runbook 引用步驟時用標題錨點（含中文標題全稱），不用純編號**，並登記進 `.claude/review-registry.json` 由測試套件保護。
+3. **runbook 只承載環境差異，不承載行為**。閘門、檢查、重試、失敗處理一律寫在 skill 檔（`.claude/skills/news-gather/SKILL.md`、`.claude/skills/news-digest/SKILL.md`、`.claude/skills/web-publish/SKILL.md`、`.claude/skills/wiki-lint/SKILL.md`），讓本機 `/news-pipeline` 與雲端排程跑出相同的行為。可以寫在 runbook 的範圍見 `.claude/skills/news-gather/SKILL.md` 的「本機與雲端的行為必須一致」表。
 
 > 判斷標準一：這份 prompt 在 pipeline 改版後會不會靜默走偏？若會，把它搬進 repo。
-> 判斷標準二：這條規則換到另一個環境還成立嗎？成立 → 寫進 command 檔，不寫在 runbook。
+> 判斷標準二：這條規則換到另一個環境還成立嗎？成立 → 寫進 skill 檔，不寫在 runbook。
 
 ---
 
 ## 環境覆寫（三份 runbook 共用）
 
-雲端是 Linux 沙盒，repo 內文件多處寫的是使用者本機的 Windows 路徑。**一律忽略檔案裡出現的 Windows 寫法**（`C:\...`、`...python.exe`），改用：
+雲端是 Linux 沙盒。repo 內文件出現的 Windows 寫法（`C:\...`、`...python.exe`）一律忽略，改用：
 
 | 變數 | 雲端值 |
 |------|--------|
-| 工作目錄 | repo checkout 的根（2026-09-12 分割獨立後，專案根即 repo 根，不需再 `cd` 子目錄） |
+| 工作目錄 | repo checkout 的根（專案根即 repo 根，不需 `cd` 子目錄） |
 | `REPO_ROOT` | 上述 repo 根的絕對路徑 |
 | `PYTHON` | `python3` |
-| 今日日期 | `date -u +%F`（UTC）。**每日 pipeline 的目標日期不用此值**——見 daily.md 開頭 |
+| 今日日期 | `date -u +%F`（UTC）。每日 pipeline 的目標日期不用此值，見 `docs/cloud-runbooks/daily.md` 開頭 |
 
 測試用 `python3 scripts/run_tests.py`，建置用 `python3 scripts/build_web.py`。
 
-**環境自備補丁（第一件事，先於任何步驟）`[加入: 2026-07-25]`：**
+**環境自備補丁（第一件事，先於任何步驟）：**
 
 ```
 python3 scripts/cloud_bootstrap.py
 ```
 
-雲端沙盒預設缺 `python-dotenv`（`main.py` 匯入鏈第一步就撞）、`feedparser`、以及 `sgmllib3k`（其 `setup.py install` 在 Python 3.11 觸發 distutils 相容性錯誤，導致 `pip install -r src/requirements_news.txt` 整包失敗）。這三個缺口自 2026-07-14 起**每次雲端執行都復現**（至少 07-14、07-21、07-22、07-23、07-24 五次），過去都靠當場手動修，容器一回收就沒了。
+這支腳本冪等、不致命（失敗只印警告，退出碼恆為 0），做兩件事：
 
-**它也負責 git 分支歸位 `[加入: 2026-09-30]`**：容器起跑時 `HEAD detached`、本機 `master` 停在舊快取。腳本在任何 commit 之前 fetch 後把 HEAD 歸位到追蹤 `origin/master` 的 `master`——只在 HEAD 沒有遠端沒有的 commit 時動手（未 commit 的改動會帶過去，會被覆蓋時才放棄），否則只印 `⚠️ git 分支` 不動。看到 `⚠️ git 分支` 時照 `.claude/skills/web-publish/SKILL.md` Step 5 推 `cloud-daily-<日期>-unmerged` 分支保住成果。
+- **補裝套件**：照 `src/requirements_news.txt` 補上沙盒缺的 `python-dotenv`、`feedparser`、`sgmllib3k` 等。第一道防線是 claude.ai 雲端環境 Default 的「設定指令碼」（已填入同一份需求檔的套件）；需求檔增減套件時要同步改那一欄。這是 workaround，登記在 `docs/workaround-register.md`。
+- **git 分支歸位**：容器起跑時 HEAD 是 detached。腳本在任何 commit 之前 fetch，並把 HEAD 歸位到追蹤 `origin/master` 的 `master`（未 commit 的改動會帶過去；會被覆蓋時放棄歸位）。歸位不成時只印 `⚠️ git 分支`。看到 `⚠️ git 分支` 時，照 `.claude/skills/web-publish/SKILL.md` Step 5 推 `cloud-daily-<日期>-unmerged` 分支保住成果。
 
-**第一道防線是雲端環境的「設定指令碼」`[加入: 2026-10-08]`**：claude.ai 雲端環境 Default 已填入 `pip install` `src/requirements_news.txt` 的四個套件，環境建立時就裝好並快取（2026-10-07 映像不再預裝 `requests` 後補上）；需求檔增減套件時要同步改那一欄。bootstrap 照需求檔補裝，是第二道防線。
+**egress 限制：** 雲端環境的網路存取目前是 Trusted（約 70 個網域的白名單），Reddit、HN、Google News、官方文件站多半回 403 或 `EGRESS_BLOCKED`。使用者已裁定維持 Trusted：被擋的步驟固定由本機 `/weekly` 補做，不必提請改設定。
 
-上述腳本把那套手動修法固化：冪等（已存在就跳過）、不致命（失敗只印警告、退出碼恆為 0）。**它是 workaround 不是真解**——真解是雲端基礎映像預裝這些套件，見 `docs/workaround-register.md` 對應列。
-
-**egress 限制 `[改版: 2026-09-12]`：** 雲端環境的網路存取分四級（官方文件 `cloud-environments.md#network-access`）：None／**Trusted（預設，約 70 個網域白名單）**／Custom（使用者自填網域）／Full。本專案目前是 **Trusted**，所以 Reddit / HN / Google News / 官方文件站多半回 403 或 `EGRESS_BLOCKED`。這是使用者可改的環境設定，但**使用者已裁定維持 Trusted**：被擋的步驟固定由本機 `/weekly` 補做，不必再提請改設定。
-
-兩件事因此要分開看：
-
-- **抓新聞不在雲端跑，是設計不是 egress 問題**——抓料不需 LLM、生日報不需上網，拆給 GitHub Actions 是分裂架構的取捨（見 `docs/daily-automation.md`）。就算 egress 全開也不改回來。
-- **lint 需要外部網域的幾步（5b／5c／5e／5m）改為探測式**——各步先跑 `python scripts/cloud_egress_check.py --group <該步的組>`，印 `EGRESS: <組> OK` 就照做，`PARTIAL`／`BLOCKED` 才跳過留待辦。**不得未探測就跳過**：寫死「雲端一律跳過」的條文，在使用者把環境改好之後也不會自己好起來。組別與網域清單住該腳本（單一來源）。
-- 5h 的股價方向走 **WebSearch**，由 Anthropic 端執行、不經沙盒 egress，不受本節限制。
+- **抓新聞不在雲端跑是設計**，與 egress 無關（分裂架構見 `docs/daily-automation.md`），egress 全開也不改回來。
+- **lint 需要外部網域的幾步（5b／5c／5e／5m／5n）是探測式**：各步先跑 `python scripts/cloud_egress_check.py --group <該步的組>`，印 `EGRESS: <組> OK` 就照做，`PARTIAL`／`BLOCKED` 才跳過並記「本機承接」。不得未探測就跳過。組別與網域清單以該腳本為準。
+- 5h 的股價方向走 WebSearch，由 Anthropic 端執行、不經沙盒 egress，不受本節限制。
 
 ---
 
 ## 收尾閉迴路
 
-**實際步驟不在本檔**：每日走 `.claude/skills/web-publish/SKILL.md` 的 `Step 3` / `Step 4` / `Step 5`，每週走 `.claude/skills/wiki-lint/SKILL.md` 的 `10. 收尾閉迴路`。本檔只記共用理由。
+實際步驟不在本檔：每日走 `.claude/skills/web-publish/SKILL.md` 的 `Step 3` / `Step 4` / `Step 5`，每週走 `.claude/skills/wiki-lint/SKILL.md` 的 `10. 收尾閉迴路`。
 
-形狀相同：commit（無變更則跳過，不算失敗）→ 跑測試套件（失敗則跳過 web build 但**仍推送已完成的 commit**）→ build → **單一 `git push`**。
+兩者形狀相同：commit（無變更則跳過，不算失敗）→ 跑測試套件（失敗則跳過 web build，但**仍推送已完成的 commit**）→ build → **單一 `git push`**。
 
-**為何只能 push 一次：** 每次 push 觸發一個 GitHub Pages 部署，多次 push 會讓部署互相搶佔（concurrency race），最後那個關鍵的 web 部署可能被取消，線上停在舊版而 pipeline 無從得知。一次推送 = 一個部署 = 無 race。
+收尾只 push 一次：每次 push 觸發一個 GitHub Pages 部署，連續多次 push 會讓部署互相搶佔，最後那個 web 部署可能被取消，線上停在舊版而 pipeline 無從得知。
 
 ### push 失敗重試：見 `.claude/skills/web-publish/SKILL.md` 的 `Step 5`
 
-重試程序（重試上限、detached HEAD 檢查、唯一可自動解的衝突）是**本機與雲端共用的行為**，因此完整定義在該步驟內，本檔不重複也不摘要具體指令——摘要一久就會與正本失步。
-
-**為何在雲端特別致命：** 你的 commit 只存在這個容器裡，push 不成功就跟著容器一起消失，而且下次是全新 checkout，救不回來。本機至少 commit 還在，隔天還能補推。**但兩邊照同一套程序處理**——差別只在後果嚴重度，不在做法。
+重試程序（重試上限、detached HEAD 檢查、唯一可自動解的衝突）是本機與雲端共用的行為，完整定義在該步驟，本檔不重複也不摘要指令。雲端的 commit 只存在這個容器裡，push 不成功就跟著容器消失、下次是全新 checkout，所以重試程序要照做到底。
 
 ---
 
 ## 無人值守原則
 
-雲端 routine 無人值守，取捨照樣由主編判定；只有 runbook 標「雲端不動手」的項目留給本機，因此：
+雲端 routine 無人值守，取捨照樣由主編判定；只有 runbook 標「雲端不動手」的項目留給本機。
 
-- **STARTED 開跑標記（環境補丁之後、任何步驟之前）`[加入: 2026-07-27]`**：append 一行 `[cloud <routine 名> STARTED <UTC 時間戳>]` 到 `src/logs/task_scheduler.log`，立即 `git add` → commit（訊息 `chore: cloud <routine 名> started <date>`）→ **push**。**為什麼開跑就要 push 一次：** 收尾心跳只涵蓋「活著走到收尾」的情境；2026-07-25 weekly lint 的無聲失敗最可能死在中途（session 被殺不會留任何東西），單靠收尾心跳無法與「根本沒跑起來」分辨。有了開跑標記，GitHub 上變成四態可判：`STARTED + OK 心跳`＝成功；`STARTED + FAILED 心跳`＝失敗但可追查；**`STARTED 無後續`＝中途死（可據此查 session 層）**；`完全無 STARTED`＝trigger 沒觸發或環境起不來。**與「單一 push」原則不衝突**：該原則防的是收尾階段多次連續 push 造成 Pages 部署互相搶佔；開跑 push 與收尾 push 相隔整個 routine 時長（數十分鐘以上），無並發競爭，且其部署內容與線上無異、無害
-- **CHECKPOINT 進度標記（長 routine 的段落邊界）**：`[cloud <routine 名> CHECKPOINT <UTC 時間戳>] N <已完成到哪>`，隨該檢查點的 commit 一起 push（週更的位置與步驟見 `.claude/skills/wiki-lint/SKILL.md`「檢查點：已完成段先落地」）。它是進度、不是結果：`STARTED → CHECKPOINT 無後續` 仍判中途死，但已完成段已進 repo、可從檢查點接跑。結果行（OK／FAILED／ABORTED 心跳）照舊只在收尾寫
+- **STARTED 開跑標記（環境補丁之後、任何步驟之前）**：append 一行 `[cloud <routine 名> STARTED <UTC 時間戳>]` 到 `src/logs/task_scheduler.log`，立即 `git add` → commit（訊息 `chore: cloud <routine 名> started <date>`）→ **push**。收尾心跳只涵蓋「活著走到收尾」；有了開跑標記，GitHub 上可判四態：
+  - `STARTED + OK 心跳`＝成功。
+  - `STARTED + FAILED 心跳`＝失敗但可追查。
+  - `STARTED 無後續`＝中途死，可據此查 session 層。
+  - `完全無 STARTED`＝trigger 沒觸發或環境起不來。
 
-
-- **runbook 標「雲端不動手／雲端不改」的動作不在雲端執行**：主編寫下判定與理由，記進 `wiki/log.md` 本次紀錄的「本機承接」，下次本機 session 由主編照判定執行；只有使用者才能做的設定（網路白名單、GitHub／帳號權限、憑證、付費）記「需使用者端設定」
-- **不可為了讓流程跑完而降低品質門檻**（例如資料不新鮮就硬生日報）
-- **每次執行都必須留下可追查的證據——無論成功／no-op／中止** `[改版: 2026-07-27]`：append 一行結果到 `src/logs/task_scheduler.log` 並隨收尾一起 commit push（每日走 `.claude/skills/web-publish/SKILL.md`「Step 6」、每週走 `.claude/skills/wiki-lint/SKILL.md`「10. 收尾閉迴路」的心跳紀錄步驟，本檔不重複步驟細節）。中止時同樣先寫 FAILED/ABORTED 心跳再結束，不可靜默。**為什麼 no-op 也要寫：** 2026-07-25 weekly lint 無聲失敗、死因不可考——若只規定中止留證據，「順利跑完但無事可改」與「靜默死亡」在 GitHub 上都是零 artifact，無從分辨，驗證等於白等
-- 全程繁體中文輸出
+  開跑 push 與「收尾只 push 一次」不衝突：兩次 push 相隔整個 routine 的時長，部署不會互搶。
+- **CHECKPOINT 進度標記（長 routine 的段落邊界）**：`[cloud <routine 名> CHECKPOINT <UTC 時間戳>] N <已完成到哪>`，隨該檢查點的 commit 一起 push（週更的位置與步驟見 `.claude/skills/wiki-lint/SKILL.md`「檢查點：已完成段先落地」）。它是進度、不是結果：`STARTED → CHECKPOINT 無後續` 仍判中途死，但已完成段已進 repo、可從檢查點接跑。結果行（OK／FAILED／ABORTED 心跳）只在收尾寫。
+- **runbook 標「雲端不動手／雲端不改」的動作不在雲端執行**：主編寫下判定與理由，記進 `wiki/log.md` 本次紀錄的「本機承接」，下次本機 session 由主編照判定執行。只有使用者才能做的設定（網路白名單、GitHub／帳號權限、憑證、付費）記「需使用者端設定」。
+- **不為了讓流程跑完而降低品質門檻**（例如資料不新鮮就硬生日報）。
+- **每次執行都留下可追查的證據，無論成功／no-op／中止**：append 一行結果到 `src/logs/task_scheduler.log` 並隨收尾一起 commit push（每日走 `.claude/skills/web-publish/SKILL.md`「Step 6」、每週走 `.claude/skills/wiki-lint/SKILL.md`「10. 收尾閉迴路」的心跳紀錄步驟）。中止時同樣先寫 FAILED／ABORTED 心跳再結束，不可靜默。no-op 也要寫，否則「順利跑完但無事可改」與「靜默死亡」在 GitHub 上都是零紀錄，無從分辨。`docs/cloud-runbooks/watchdog-push.md` 的安靜路徑是唯一例外，定義在該檔。
+- 全程繁體中文輸出。

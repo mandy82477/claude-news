@@ -35,3 +35,10 @@
 ## 2026-10-04（收尾改走 web build gate；子 skill 寫明用 Read）
 
 10-03 對抗輪指出 weekly.md 步驟 3 自己跑 `run_tests.py`，措辭「Tests FAILED - build skipped」又剛好躲過 registry 看守 pattern（看守的是多一個 `web` 字的版本），且 weekly.md 不在 gate 那組看守清單內。改成走 `gate_web_build.py`，修復迴圈、build、push 重試全部指回 web-publish Step 4／5，回報抄 gate 最後一行；registry 同步把 weekly.md 納入兩組 gate 看守。另外兩個子 skill 皆 `disable-model-invocation`，條文原寫「下子指令」不成立，改為 Read 其 SKILL.md 照步驟做。補掃的查證關鍵字同步支援週報新形 `<!-- 查證：… -->`。
+
+## 2026-12-22（規則瘦身）
+
+`.claude/skills/weekly-local-catchup/SKILL.md` 5.8 千字 → 4.2 千字，五項（0–4）編號不變。搬出條文的背景：
+- 這幾步需要「網路＋LLM 同時具備」：GitHub Actions 沒有 LLM，雲端環境預設白名單 Trusted（約 70 個網域）不含本專案要的官方文件站與榜單站，所以雲端改為探測式、探測未開才落到本機。
+- 遺留事項與開放迴路的輸出要抄進 `/weekly` 回報，是因為使用者不讀 `wiki/log.md`，只寫在那裡等於沒提過。日常另有 SessionStart hook 提醒未 commit 的實質改動。
+- 三個數字不合併、掃描失敗不得當 0 的理由見 `docs/rules-changelog/CLAUDE.md` 2026-08-29。

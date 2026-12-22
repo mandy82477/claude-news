@@ -1,14 +1,14 @@
 # Wiki Lint — 對抗輪（月度）派工範本
 
-`/wiki-lint` 步驟 6j 由**主編**於每月首次 lint 載入（判斷法見 `.claude/skills/wiki-lint/SKILL.md`「月度判斷法」：讀 `wiki/metrics.md` 產出物，不讀 `wiki/log.md` 執行記錄）。其餘週次不讀此檔。
+`/wiki-lint` 步驟 6j 由**主編**於每月首次 lint 載入（判斷法見 `.claude/skills/wiki-lint/SKILL.md`「月度判斷法」）。其餘週次不讀此檔。
 
 ---
 
 ## 為什麼要有對抗輪
 
-lint 前十步考的是「考卷內」（格式、欄位、遵守率）；2026-09-04 實測兩種**模擬視角**各挖出真問題：冷讀者抓到內部語言外洩、無行動句、證據點不開；prompt reviewer 抓到規格改了機器沒跟（六個阻擋級中五個）與一個尚未爆發的 U+0001 注入 bug——**沒有任何既有檢查會抓到它們**。對抗輪把這兩種視角變成排程，發現走既有路徑：修 → 屬新型質疑模式 → `scripts/inquiry_bank.py` 加題（取捨由主編判定）→ `scripts/lint_health.py misses add` 登記。
+lint 其他步驟查的是格式、欄位、遵守率；冷讀者與 prompt reviewer 兩種視角抓得到它們抓不到的問題（沿革檔 2026-09-04）。發現走既有路徑：修 → 屬新型質疑模式的在 `scripts/inquiry_bank.py` 加題（主編判定）→ `scripts/lint_health.py misses add` 登記。
 
-預算：每月 3 個 Opus agent（冷讀者日報、冷讀者週報＋隨機 3 頁 wiki、prompt reviewer 規則檔）。主編視當月配額可縮為 sonnet，但**冷讀者角色用 sonnet 會明顯失去挑剔度**，優先保 Opus 給冷讀者。
+預算：每月 3 個 Opus agent。配額不足時可縮為 sonnet，優先保 Opus 給冷讀者。
 
 ## 三個派工（同一訊息並行，`subagent_type: general-purpose`，只讀不寫）
 
@@ -38,8 +38,8 @@ wiki 三頁用 `python -c "import random;random.seed('YYYY-Wnn');..."` 從 `wiki
 
 ## 收報後
 
-- **處置依環境分兩種，四處同一口徑**（本檔、`.claude/skills/wiki-lint-rules-health/SKILL.md` 6j 與邊界節、`docs/cloud-runbooks/weekly-lint.md`）：
+- 處置依環境分兩種（`docs/cloud-runbooks/weekly-lint.md` 6j 列同一口徑）：
   - **wiki 頁面的事實缺陷**（冷讀者抓到的錯日期、斷言無據）：本機與雲端都當場修，記進步驟 8「修正矛盾」
-  - **規則檔缺陷（🔴🟡）**：**本機**（`/wiki-lint`、`/weekly`）主編逐項判定採不採，採的當輪修，修完**用原 agent（SendMessage）複審**直到「無阻擋意見」——不重派，保留上下文；**雲端不改 `.claude/`**，每項連同主編判定與 reviewer 給的**修訂文字原文**寫進步驟 8 的「本機承接」行（只留摘要，本機接手時就得從頭重寫修法）
+  - **規則檔缺陷（🔴🟡）**：**本機**（`/wiki-lint`、`/weekly`）主編逐項判定採不採，採的當輪修，修完用原 agent（SendMessage）複審直到「無阻擋意見」，不重派；**雲端不改 `.claude/`**，每項連同主編判定與 reviewer 給的**修訂文字原文**寫進步驟 8 的「本機承接」行，不得只留摘要
 - 每項發現判斷：既有檢查該抓而沒抓 → `lint_health.py misses add --why 考卷內抽樣不足|檢查失效`；沒有對應檢查 → `--why 無對應檢查`，並評估是否值得加機械檢查或題庫加題
 - 對抗輪結果寫入步驟 8 的 `對抗輪（6j）` 行；本輪發現的類型分佈附一句（「規格改了機器沒跟 5／新舊打架 2／…」）

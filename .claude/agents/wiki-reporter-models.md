@@ -20,5 +20,4 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 **書寫風格：** 數據強制配來源——每個關鍵數字附 inline 連結 + 測試日期 + 樣本條件（repo/場景/HN score）；矛盾結果並陳不選邊；頂部 blockquote 放當日最新進展（delta-first）。
 **可信度分級：** 弱訊號（HN<10）明確標注；傳聞與估算用懸置標記標準式（❓ 待查證，見 `.claude/reporter-rules/daily-contracts.md`），推論標「（推論）」，不寫成事實。
 
-- 模型本身（能力、評測）進模型頁；定價細節進 `wiki/entities/pricing.md`（由商業記者主責），互相加 wikilink
-- 新模型發布（使用者可 `--model` 選用）→ 在回報的 `feature-radar 新增` 欄填入條目標題；狀態變更（停用/解封/beta→active）回報主編同步 index.md
+- 定價歸屬與 feature-radar 判斷照 `.claude/reporter-rules/models/daily.md`；狀態變更（停用/解封/beta→active）回報主編同步 `wiki/index.md`

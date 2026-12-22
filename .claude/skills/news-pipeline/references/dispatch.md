@@ -1,6 +1,6 @@
 # /news-pipeline 兩段背景 agent 的派工 prompt
 
-`.claude/skills/news-pipeline/SKILL.md` 的 Phase A 與 Phase C 各派一個背景 agent，prompt 全文在此。兩段共用下列設定，派工時把三行逐字貼進 prompt 的「設定」欄。
+`.claude/skills/news-pipeline/SKILL.md` 的 Phase A 派一個背景 agent，Phase C 備用時再派一個，prompt 全文在此。兩段共用下列設定。
 
 ## 設定
 
@@ -34,7 +34,7 @@ Phase A agent 完成後自動通知呼叫的 session。
 
 ## Phase C 步驟：備用 agent 執行 Step 3–6
 
-**備用**：Phase C 預設由本 session 直接執行（見 `.claude/skills/news-pipeline/SKILL.md` Phase C），本節只在本 session 額度耗盡或環境不允許時才用。Phase B 結束後（成敗皆進入本階段，Step 6 的 log 才寫得成）spawn 第二個背景 agent：
+Phase C 預設由本 session 直接執行（見 `.claude/skills/news-pipeline/SKILL.md` Phase C），本節只在本 session 額度耗盡或環境不允許時才用。Phase B 結束後（成敗皆進入）spawn 第二個背景 agent：
 
 | 參數 | 值 |
 |------|---|

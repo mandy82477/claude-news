@@ -11,7 +11,7 @@ description: 驗證所有 commands / rules / CLAUDE.md 修改後，相關指令�
 
 ## 執行成本原則
 
-規則一致性的機械檢查（裸露引用、路徑存在性、錨點、同步配對）已全部收斂進 `scripts/check_rules.py`（純 Python stdlib，跨平台，掛在 `scripts/run_tests.py` 內一併執行）。本指令**只做失敗判讀與修復**，不再手動 grep 或逐檔通讀——任何模型都可執行，不需旗艦模型。
+機械檢查（裸露引用、路徑存在性、錨點、同步配對）全在 `scripts/check_rules.py`（掛在 `scripts/run_tests.py` 內一併執行）。本指令只做失敗判讀與修復，不手動 grep 或逐檔通讀，不需旗艦模型。
 
 ---
 
@@ -36,7 +36,7 @@ python scripts/check_rules.py
 | 檢查本身過時（措辭改了但語意仍對、路徑合理搬遷）| registry 過時 | 修正 `.claude/review-registry.json` 對應項目 |
 
 **修正檔案前**先讀 `.claude/rules/claude-md-edit.md`（路徑引用原則、反向查詢）。
-**修正 registry 前**確認不是在「放水」掩蓋真問題——若不確定，先當真問題處理。
+**修正 registry 前**確認不是在放水掩蓋真問題；不確定就先當真問題處理。
 
 修正後回到步驟 1，重跑直到零錯誤。
 
@@ -48,7 +48,7 @@ python scripts/check_rules.py
 
 ### 4. 維護規則
 
-**新增同步配對或錨點時，登記進 `.claude/review-registry.json`**（`sync_pairs` / `anchors` / `bare_references.line_allowlist` / `path_existence.allowlist_patterns` / `script_symbols`；新增個人路徑白名單走 `personal_paths.exclude_globs`），不要另外維護紙本註冊表——registry 本身就是唯一事實來源，`scripts/check_rules.py` 直接讀取執行。
+**新增同步配對或錨點時，登記進 `.claude/review-registry.json`**（`sync_pairs` / `anchors` / `bare_references.line_allowlist` / `path_existence.allowlist_patterns` / `script_symbols`；新增個人路徑白名單走 `personal_paths.exclude_globs`），不另外維護紙本註冊表。
 
 ---
 

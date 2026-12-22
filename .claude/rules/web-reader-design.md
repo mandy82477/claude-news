@@ -57,7 +57,7 @@ paths:
 
 ### Tab / filter bar
 
-實作類名是 `.domain-chips` / `.domain-chip`（**不是 `.tab-row` / `.tab`——那兩個類名全庫從未存在過**，照舊範例寫會加出一組沒人套用的死 CSS）：
+實作類名是 `.domain-chips` / `.domain-chip`（全庫沒有 `.tab-row` / `.tab`）：
 
 ```css
 .domain-chips { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 0; border-bottom: 1px solid var(--border-2); }
@@ -88,18 +88,18 @@ paths:
 - **無 box-shadow、無 gradient**
 - 適用 `.radar-card` / `.gap-card` / `.pin-card`
 
-> **entity 清單不是卡片**：它是表格列 `.entity-table` / `.entity-row`，全庫沒有 `.entity-card`。照舊標題把 entity 當卡片改，會改錯元件。
+> **entity 清單不是卡片**：它是表格列 `.entity-table` / `.entity-row`，全庫沒有 `.entity-card`。
 
 ---
 
 ## 禁止清單
 
 - ❌ **裝飾性漸層**（background 和 border 都不行）
-  - 禁的是「看得出漸層」這個**效果**，不是 `linear-gradient()` 這個函式。用 `repeating-linear-gradient` 畫 **1px 虛線分隔線**（實 4px／空 4px 交替，等價於 `border-style: dashed`、只是 dash 長度可控）不在此限——它產生的是一條虛線，不是漸層。
+  - 禁的是「看得出漸層」這個效果，不是 `linear-gradient()` 這個函式。用 `repeating-linear-gradient` 畫 1px 虛線分隔線不在此限。
   - 判斷式：**把它截圖給人看，他會說「這裡有漸層」嗎？** 不會 → 不是本條要擋的東西。
-- ❌ box-shadow（除非是 focus ring）
- - 品牌 token 檔（`.claude/skills/claude-news-llm-wiki-design/colors_and_type.css`）定義的 `--shadow-1/--shadow-2`（"one whisper for elevated paper"）在本站**刻意不使用**——2026-07-26 美感 review 曾提議放寬給三處抬升容器，使用者裁決維持全面禁用。此為已裁決事項，後續 review 不需再提
- - **抬升要用本站自己的語彙做**：hairline 邊框＋底色對比＋（必要時）overlay 的 `backdrop-filter`，不用陰影
+- ❌ box-shadow（除非是 focus ring）；`scripts/check_css_overrides.py` 會擋抬升陰影
+  - 品牌 token 檔（`.claude/skills/claude-news-llm-wiki-design/colors_and_type.css`）定義的 `--shadow-1/--shadow-2` 在本站不使用。使用者已裁決全面禁用，後續 review 不需再提。
+  - 抬升用 hairline 邊框＋底色對比＋（必要時）overlay 的 `backdrop-filter` 做。
 - ❌ 平台 emoji 作為 UI 圖示
 - ❌ `--font-mono` 用在 UI 控制元件
 - ❌ 第二強調色（只有 ochre）
@@ -110,13 +110,11 @@ paths:
 
 ## 週報：判準不上螢幕
 
-週報「下週看什麼」的**判準欄不渲染到網站**。它是給 `scripts/check_weekly_ledger.py` 的凍結契約（尾端還掛著查證探針關鍵字：W41 起為 `<!-- 查證：… -->`，舊期為 `｜查證：…`），不是給讀者的內容——使用者裁決「那感覺不是給人看的」。
+週報「下週看什麼」的**判準欄不渲染到網站**。它是給 `scripts/check_weekly_ledger.py` 的凍結契約，不是給讀者的內容。使用者已裁決，後續 review 不需再提「判準欄可讀性」。
 
-- markdown 與 `web_reader/data/weekly/*.json` **照舊保留** criterion 欄位，凍結與逐條結算機制零改動；只是不上螢幕
-- 螢幕上保留 `待回收 · Wnn` 一句——那是全站唯一告訴讀者「這條預告不是白說的、下週會回來結算」的東西，支撐本節「提醒下週值得關注」的目的
-- 判準欄的 CSS 與渲染函式已不存在；`wikilinkButtonHtml` 的 `opts.short` 因此無呼叫端，要再用須同時補回 CSS
-
-> 此為已裁決事項，後續 review 不需再提「判準欄可讀性」——它不在螢幕上。
+- markdown 與 `web_reader/data/weekly/*.json` 照舊保留 criterion 欄位，凍結與逐條結算機制不變，只是不上螢幕。
+- 螢幕上保留 `待回收 · Wnn` 一句，它告訴讀者這條預告下週會回來結算。
+- 判準欄的 CSS 與渲染函式已不存在；`wikilinkButtonHtml` 的 `opts.short` 因此無呼叫端，要再用須同時補回 CSS。
 
 ---
 

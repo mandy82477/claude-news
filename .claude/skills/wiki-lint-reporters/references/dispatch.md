@@ -4,13 +4,13 @@
 
 ## 派工前綴（不在本檔，逐字讀那裡）
 
-**類別↔角色檔對照表**與**第一段角色前導**（記者拿到規則的唯一途徑）住 `.claude/skills/wiki-ingest/references/dispatch.md`——ingest 與 lint 共用同一份，本檔不另抄。派工時取該檔的角色前導那一段，接上以下 lint 專屬段組成完整 prompt。
+類別↔角色檔對照表與第一段角色前導住 `.claude/skills/wiki-ingest/references/dispatch.md`（ingest 與 lint 共用）。派工時取該檔的角色前導那一段，接上以下 lint 專屬段組成完整 prompt。
 
 每個 Agent 呼叫一律 `subagent_type: "general-purpose"` + 明寫 `model`。
 
-> **頁面範圍為動態認領，不是寫死清單：** 每位記者的負責頁面＝`python scripts/reporter_pages.py --category [類別]` 列出的 entities/ 與 topics/ 頁面（依頁面 frontmatter `domain`，與 index 領域欄同口徑、另含子頁與近期新增；主編貼進 prompt），再加上自己規則檔（`.claude/reporter-rules/[category]/daily.md`）觸發條件表中列出的頁面。這樣新增頁面不需要回頭改派工表。
+> **頁面範圍：** 每位記者的負責頁面＝`python scripts/reporter_pages.py --category [類別]` 的輸出（主編貼進 prompt），再加上自己規則檔（`.claude/reporter-rules/[category]/daily.md`）觸發條件表中列出的頁面。
 
-> **社群記者額外任務：** `community-tech-tools.md` 已脫離每日 ingest，是 **lint 專用策展頁**。除 3a–3g 品質檢查外，須額外依 `.claude/reporter-rules/community/weekly.md` 的「策展規則」與「決策表驗收：3 跳自檢題」執行：讀取近 7–14 天 `news/*.md` 萃取達標新工具、汰除過氣條目、依新證據同步「我卡在這裡」決策表、收工前重跑 3 跳自檢題。派工 prompt 須附上「今日日期」供記者計算 news/ 範圍。
+> **社群記者額外任務：** `community-tech-tools.md` 不走每日 ingest，只在 lint 策展。除品質檢查外，另依 `.claude/reporter-rules/community/weekly.md` 的「策展規則」與「決策表驗收：3 跳自檢題」執行：讀取近 7–14 天 `news/*.md` 萃取達標新工具、汰除過氣條目、依新證據同步「我卡在這裡」決策表、收工前重跑 3 跳自檢題。派工 prompt 須附上「今日日期」供記者計算 news/ 範圍。
 
 ## lint 專屬段（接在角色前導之後）
 
@@ -43,10 +43,10 @@ topics/ 頁面狀態為 `ongoing`，且「**最後新聞更新**」距今超過 
 
 **3c 的回升邊（與上段對稱，不可只做下修）**
 掃描狀態為 `monitoring` 的 topics/ 頁面，若「**最後新聞更新**」距今 ≤ 14 天 → 狀態改回 `ongoing`，並列入 index.md 狀態變更回報。
-下修有人管、回升沒人管，頁面就會單向沉底。記者端的即時版規則見 `.claude/reporter-rules/shared.md`「每頁必做」；本步是每週的兜底掃描。
+記者端的即時版規則見 `.claude/reporter-rules/shared.md`「每頁必做」；本步是每週的兜底掃描。
 
 **3d 已解決議題收尾**（月度：只在本月首次 lint 做，其餘週回報寫「月度，本週跳過」）
-topics/ 狀態為 `resolved` → 確認「目前結論」已填寫、頂部 callout 註明已結案。**留在原路徑不遷移**（一頁一故事，遷移會斷 wikilink 與讀者動線）。
+topics/ 狀態為 `resolved` → 確認「目前結論」已填寫、頂部 callout 註明已結案。留在原路徑不遷移。
 
 **3e 呈現品質審查**
 依 `.claude/reporter-rules/daily-contracts.md`「Wiki 頁面呈現品質標準」掃描：
@@ -74,9 +74,9 @@ topics/ 狀態為 `resolved` → 確認「目前結論」已填寫、頂部 call
 
 **配額內的頁**：該頁舊語法標記不論距今幾天都改寫為新語法，直到達到配額筆數——≤ 14 天者只改語法（標記日＝原事件日、探針從內文取），不下結論、不寫「無後續」。
 
-「無後續」也一定要改寫的理由：5c 的盤點口徑是 `check_pending_markers.py --queue`，而佇列只讀**新語法**標記——舊語法沒有探針欄，機器找不到它，留在舊語法的「無後續」筆數等於進了 5c 的盲區。
+「無後續」也要改寫，是因為 5c 的佇列只讀新語法標記，留在舊語法的筆它撈不到。
 
-**措辭鐵則**：你只掃了日報，就只能宣稱日報沒有。**不得寫成「至今無後續」**——那讀起來像「已經確認過了」，但答案可能一直躺在官方說明中心。把「沒查」講出來，該筆才會被步驟 5c 撈去真查。記者無 web 工具，不得自行查證外部來源。
+**措辭鐵則**：你只掃了日報，就只能宣稱日報沒有，不得寫成「至今無後續」。你不查外部來源，查證留給步驟 5c。
 
 **3h 蒸餾候選提案**
 依 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」對你負責頁面的事件流區提案：每頁至多 2 個最舊時段，逐筆附引用檢查（`python scripts/wiki_graph.py explain <頁slug> --section "<段名>"` 的入邊）。**提案送主編，主編核過三條例外後當輪派回你執行。**無達標時段寫「無蒸餾候選」。
@@ -102,7 +102,7 @@ resolved 收尾：[list or 無]
 index.md 狀態變更：[page: 舊狀態→新狀態 or 無]
 ```
 
-> lint 專用回報格式的「轉知處置」欄必須與 `.claude/reporter-rules/shared.md` 的回報契約同步（沿革檔 2026-08-28 A）。
+> 「轉知處置」欄與 `.claude/reporter-rules/shared.md` 的回報契約同步，改一邊要改另一邊。
 
 ## 5f devpractice 週彙整 prompt 首段
 

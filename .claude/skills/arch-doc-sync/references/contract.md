@@ -27,7 +27,7 @@ filter bar 每個 tab 是 `.dgm-tab`＋`data-dgm="<key>"`，JS 以 `getElementBy
 
 launch.json 已有 `docs-preview`（port 3132）。preview_start 後對**每個改過的 HTML** 逐項查（用 preview_eval / preview_inspect）：
 
-| 檢查 | 怎麼查 | 為什麼（哪次踩過）|
+| 檢查 | 怎麼查 | 為什麼 |
 |------|--------|------------------|
 | **charset UTF-8** | `document.characterSet==='UTF-8'` 且 h1 中文非亂碼 | 漏 `<meta charset="utf-8">` 會整頁亂碼，且**不產生 console error** |
 | 共用 CSS 有套上 | 抽一個 `.dgm-box` 查 `borderTopColor` 是 `rgb(176,137,104)` | class 名不符會 fallback 成無樣式，肉眼未必立刻看出 |
@@ -35,8 +35,8 @@ launch.json 已有 `docs-preview`（port 3132）。preview_start 後對**每個�
 | filter / 互連 | 實際點擊，確認 panel 切換、cross-link href 正確 | — |
 | console | `preview_console_logs` level error 為空 | — |
 
-- **截圖工具此環境會逾時，不要用 screenshot**，一律 eval/inspect
-- **不可只信「看起來好了」或 agent 的「已驗證」**——親自 eval 查渲染後的實際值
+- 截圖工具在此環境會逾時，不用 screenshot，一律 eval/inspect。
+- 親自 eval 查渲染後的實際值，不採信「看起來好了」或 agent 的「已驗證」。
 
 ### B. preview 工具不可用時（fallback，不可略過驗證、不可靠肉眼代替）
 

@@ -13,9 +13,9 @@ description: 系統架構變動時，快速同步更新架構文件（Design Dia
 
 ## 分工（省 token）
 
-- **主 session 只做判斷性工作**：判斷變更範圍（步驟 1）、改事實來源 `src/DesignDocument/Design Diagram.md`（步驟 2）。
-- **機械式 HTML 鏡射交給 agent**：`Design Diagram.md` 定稿後，把「照 Design Diagram.md 更新 `docs/architecture-current.html` 對應 panel／`docs/architecture-evolution.html` 對應事件卡」派給 明寫 `model` 的 agent 執行（步驟 3、4）——這是照抄既有 class 寫法的機械式編輯，不需要旗艦模型判斷。
-- **主 session 最後重驗 disk 上的最終檔**：無論步驟 3/4 是自己做還是派工，commit 前都必須親自跑 `python scripts/check_arch_docs.py` 與步驟 5 的驗證。
+- **主 session 做判斷**：判斷變更範圍（步驟 1）、改事實來源 `src/DesignDocument/Design Diagram.md`（步驟 2）。
+- **HTML 鏡射可派 agent**：`Design Diagram.md` 定稿後，步驟 3、4（照它更新 `docs/architecture-current.html` 對應 panel／`docs/architecture-evolution.html` 對應事件卡）是照抄既有 class 寫法的機械式編輯，可派給 明寫 `model` 的 agent。
+- **主 session 重驗 disk 上的最終檔**：步驟 3、4 不論自己做還是派工，commit 前都親自跑 `python scripts/check_arch_docs.py` 與步驟 5 的驗證，不採信 agent 的「已驗證」。
 
 ---
 
@@ -48,11 +48,10 @@ description: 系統架構變動時，快速同步更新架構文件（Design Dia
 
 ### 5. 驗證（強制，preview 可用時首選；不可用時走靜態 fallback，兩者皆不可略過）
 
-**先跑機械漂移檢查（永遠先跑，不管 preview 是否可用）：**
+先跑機械漂移檢查（不管 preview 是否可用都要通過；檢查項以腳本輸出為準）：
 ```
 python scripts/check_arch_docs.py
 ```
-涵蓋來源清單一致、日期三處同步、charset meta、CSS token 存在性、cron 字面值等檢查（類數以腳本輸出為準），不管走哪條驗證路徑都必須通過。
 
 接著照 `.claude/skills/arch-doc-sync/references/contract.md`「驗證檢查表」走 A（preview 可用，首選）或 B（靜態 fallback）。
 
@@ -62,7 +61,7 @@ python scripts/check_arch_docs.py
 
 ---
 
-## 🚫 不變式（違反必出事；立法理由見沿革檔 `docs/rules-changelog/arch-doc-sync.md` 2026-07-05/06）
+## 🚫 不變式（立法理由見沿革檔 `docs/rules-changelog/arch-doc-sync.md` 2026-07-05/06）
 
 **設計 token 單一來源**：顏色/字體/圓角只在 `architecture.css` 的 `:root` 改；HTML 內不寫死色碼（`scripts/check_arch_docs.py` 只驗 token 存在，不驗寫死色碼）。其餘要求寫在各步驟與 `.claude/skills/arch-doc-sync/references/contract.md`「驗證檢查表」。
 
@@ -70,5 +69,4 @@ python scripts/check_arch_docs.py
 
 ## 邊界
 
-- 由主 session 執行；步驟 3／4 的機械式 HTML 鏡射可派 agent，判斷與驗證不外包。
-- `python scripts/check_arch_docs.py` 零錯誤＋步驟 5 的 A 或 B 全項通過才算完成，否則不得 commit。
+`python scripts/check_arch_docs.py` 零錯誤＋步驟 5 的 A 或 B 全項通過才算完成，否則不得 commit。派工範圍見上方「分工」。

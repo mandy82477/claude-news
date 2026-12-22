@@ -5,7 +5,7 @@ description: CLAUDE_NEWS 頁面健檢與重設計流程（使用者 review 偏�
 
 # 頁面健檢與重設計
 
-單一檔。總帳與各波產物在 `docs/page-audits/`（`ledger.md`：報價、定稿、裁決紀錄、機制待辦）。每波學到的東西直接改本檔或規則檔，不另記校準表；本檔要加一條原則，必須先併掉或取代一條。跨波要追的事只有兩種：跨維護者的走 `pending_handoffs.py` 登帳，主編的裁決點記 ledger 裁決紀錄——不留「回訪要查什麼」清單（17 波寫了約 110 項，沒有一項被逐項回訪過）。
+單一檔。總帳與各波產物在 `docs/page-audits/`（`ledger.md`：報價、定稿、裁決紀錄、機制待辦）。每波學到的東西直接改本檔或規則檔，不另記校準表；本檔要加一條原則，必須先併掉或取代一條。跨波要追的事只有兩種：跨維護者的走 `pending_handoffs.py` 登帳，主編的裁決點記 ledger 裁決紀錄，不留「回訪要查什麼」清單。
 
 ## 一、原則（使用者原話）
 
@@ -24,7 +24,7 @@ description: CLAUDE_NEWS 頁面健檢與重設計流程（使用者 review 偏�
 
 | 角色 | 模型 | 讀什麼 | 交什麼 | 不准 |
 |---|---|---|---|---|
-| **健檢卡** | Opus，一位 | 本檔、ledger、對象頁與 archive、規則檔、`wiki_graph.py explain`／`similar`、`table_census.py` 輸出、使用者線索（reader-notes、log Query） | `docs/page-audits/<slug>-<date>.md`：使命句候選 ≤2、考題集（讀者起點、卡點行號；不預測跳數——15 波沒有一波預測準過，冷讀者直接量）、逐節診斷（服務哪幾題、雷達或百科、去向）、鄰居分工＋節點去留欄、表格生命週期、需官方查證表、Q2 及格與否＋一句給設計者 | 開藥、猜官方現況 |
+| **健檢卡** | Opus，一位 | 本檔、ledger、對象頁與 archive、規則檔、`wiki_graph.py explain`／`similar`、`table_census.py` 輸出、使用者線索（reader-notes、log Query） | `docs/page-audits/<slug>-<date>.md`：使命句候選 ≤2、考題集（讀者起點、卡點行號；不預測跳數，冷讀者直接量）、逐節診斷（服務哪幾題、雷達或百科、去向）、鄰居分工＋節點去留欄、表格生命週期、需官方查證表、Q2 及格與否＋一句給設計者 | 開藥、猜官方現況 |
 | **冷讀者** | Opus，獨立 context；複驗一律新 agent | 只從 `wiki/index.md` 沿 `[[連結]]` 走 | `wave<N>-cold-reader{,-recheck}-<date>.md`：四題各記路徑、跳數、拿到與否、卡住的原句行號；入口、分不出差別的兩頁、百科或雷達、內部用語外洩 ≤10、撐不起的句子、最想改三件 | 知道流程與檔名、Glob、全庫 grep、讀 `docs/`／`.claude/`／`scripts/`／`news/` |
 | **主編查證** | 主 session | 官方一手站、`gh api`／`gh issue view`；抓不到才 WebSearch 多家交叉標二手 | `-verified.md`：頁面數字對官方（逐字＋連結＋日期＋判定）、考題的官方錨句、逾期懸置處置、給設計者三句 | 讓沒 web 工具的 agent 猜 |
 | **設計者** | Opus，只派一次；第二輪續用 | 健檢卡、冷讀者、verified、上一波定稿、規則檔、對象頁與鄰居 | `-proposal.md`（≤150 行：一個推薦案、不選的方向各一行、可行性前提一行）＋`-proposal-map.md`（逐節去向表：每節留／搬去哪／砍，砍整節寫成裁決點；逐行保命交給 `check_pending_markers.py` 計數閘，不逐行列）＋`-draft.md`（逐字稿分「進頁面」「進規則檔」兩欄）；自己先過兩閘並驗紅；宣稱「X 會看守」附腳本行號 | 兩個方案並陳、順手併頁、改跨維護者的頁（走 `pending_handoffs.py`） |
