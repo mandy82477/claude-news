@@ -2120,3 +2120,11 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud watchdog-push STARTED 2026-12-22T01:31:18Z]
 [週二 2026/12/22 01:31:53.00] Watchdog push SENT - 每日新聞 2026-12-21 缺件：網站。本機跑 /news-pipeline 2026-12-21 補
 [cloud daily-news-pipeline-cloud STARTED 2026-12-22T12:07:33Z]
+[Tue 2026/12/22 13:18:16.00] === Agent pipeline start (2026-12-22) ===
+[Tue 2026/12/22 13:18:16.00] Aggregator OK
+[Tue 2026/12/22 13:18:16.00] Wiki ingest OK
+[Tue 2026/12/22 13:18:16.00] Building web reader...
+[Tue 2026/12/22 13:18:16.00] 測試失敗含未登記案例（test_2026_09_14_agent_visualization_query_surfaces_both_pages）- web build 擋下
+[Tue 2026/12/22 13:18:16.00] build_web FAILED - pushing news/wiki only
+[Tue 2026/12/22 13:18:16.00] Single push done (news + wiki; web build skipped)
+[Tue 2026/12/22 13:18:16.00] === Pipeline complete (agent) ===
