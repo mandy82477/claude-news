@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-21
-**最後新聞更新：** 2026-12-21
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **Allowance 不碰憑證也能設用量上限**（2026-12-21）
-> Show HN 新工具讓團隊不改 Claude Code／Codex 既有憑證就能直接設定用量上限，HN 1 分（2 個來源）。
+> **pi 介面可直接吃既有 Claude Code 訂閱額度存取模型**（2026-12-22）
+> earendil-works/pi-claude-code：provider 讓 pi 不必另開帳號，直接用使用者已有的 Claude Code 訂閱額度，GitHub Search 500 星。
 
 ---
 
@@ -130,6 +130,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### earendil-works/pi-claude-code：provider 讓 pi 介面透過既有 Claude Code 訂閱存取模型（2026-12-22）
+
+- **主線：** —
+- **核心模式：** GitHub repo 提供一個 provider，讓使用者在 pi 這個介面裡直接用自己既有的 Claude Code 訂閱額度存取模型，不必另外開帳號或付費；GitHub Search 500 星。
+- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是帳號層級的代理機制，與既有代表技巧不重疊，判為帳號橋接取向歸入本頁（同類先例：ardeyouxipianyi/workbuddy2api-hub，[[topics/community-cost#2026-09]]）；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；provider 實際授權機制、是否涉及規避官方速率限制政策未見報導，本庫不評論其合規性（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/earendil-works/pi-claude-code)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 #### Show HN: Allowance——不碰既有憑證，直接幫 Claude Code 與 Codex 設用量上限（2026-12-21）
 

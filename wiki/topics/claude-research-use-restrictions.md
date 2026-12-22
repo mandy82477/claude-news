@@ -32,20 +32,20 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 **上層：** [[topics/recursive-self-improvement]]
 **別名：** Expanding our safeguards on AI research, pretraining research block
 **開始日期：** 2026-12-18
-**最後更新：** 2026-12-21
-**最後新聞更新：** 2026-12-21
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **最新動態**（2026-12-21）
-> 反彈持續，多家媒體稱這波取消訂閱運動已被稱為「Declaude」；官方尚未就新一輪報導回應。
+> **最新動態**（2026-12-22）
+> Opus 5.6／Sonnet 5.6 今天正式發布，Tom's Guide 稱「deClaude」反彈延燒至新模型限制並指控官方偷偷降級到舊模型；官方尚未回應。
 ---
 
 ## 目前結論
 
-截至 2026-12-20，依官方原文與兩天內的外界反應：
+截至 2026-12-22，依官方原文與反應：
 
 - **擋什麼**：從下一代 Opus 起，LLM 的預訓練資料、tokenizer、模型架構、optimizer 與 scaling 工作一律擋，不分模型大小、所有使用者預設適用；非 LLM 的機器學習不擋。
 - **兩層機制**：請求層的攔截看得到，被擋會退回較早模型；模型層的訓練調整自 Fable 5.2 起已在，限制模型學到什麼，不由特定請求觸發。
-- **已看到的影響**：最具體的一則是生醫博士後回報 Opus 5.5 拒寫生物相關程式碼，但它與本政策是否同一套機制未確認。
+- **已看到的影響**：最具體的一則是生醫博士後回報 Opus 5.5 拒寫生物相關程式碼，但它與本政策是否同一套機制未確認；12-22 Tom's Guide 另稱官方「偷偷降級」到舊模型，與既有退回機制是否同一事未見報導。
 - **還沒答案**：下一代 Opus 何時上線、被誤擋的人有沒有申訴或豁免管道，官方原文都沒寫。
 
 ---
@@ -106,7 +106,7 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 
 ## 反彈與還沒答案的問題
 
-### 反彈（12-19～12-21）
+### 反彈（12-19～12-22）
 
 - **HN 熱議推文**（[mark_k](https://twitter.com/mark_k/status/2134189805395120497)，12-19，HN 2,408 分）：稱 Anthropic「正成為科學自由最大威脅之一」；討論串有人引 1501 年教宗管制印刷術的話作類比。
 - **抵制網站 [dumpclaude.com](https://dumpclaude.com/)**（12-20，HN 259 分）：即時統計使用者自報的取消訂閱數與年金額，並列出「內部模型不受限」等主張；數字為自報、未經第三方查證。
@@ -119,6 +119,9 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 - [Business Insider](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWJNS3F5UUFuQTR0NkxEV3BhVllia0FuYW9yRG5UYWltZlhrMlpHNWJGa0VZOUpCOXBTcURVMkRnREE3WEVmaTBKVElYZjVpSXNseE9NYnh4QU1ZQTBuaU9zdl9vZWpjQW1qaVB6TkZOcDVBaVRRS0VZTEdBWE1TT3pZdi1aODNpN1djQVBHQVF4SDdJa3d3VFVuakl2OVRWTGdPaGNNNjAxZmNvaDVsbzEwd21fY2xUU1Zz?oc=5)（2 來源）剖析社群堅持抵制的原因；[BeInCrypto](https://news.google.com/rss/articles/CBMic0FVX3lxTE5hMXFHcGxDeDk0MXNrRjNoZERXckJJM2VpQjFDRnVSQXlCVVZFT01VYzVHN2k4MTRiNGVQdUJaRTk1MHU2WUtEa01adEphV0YyQjBZOGlUOVJzSmU1d3pjVTk0clVROXRZN1RxNmhXZDFmWVk?oc=5) 稱新規則招致「AI 偽善」指控（皆僅標題）。
 - [The Neuron](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGVSUXVrQlVFQl9SeXFPcjlMblI5ODRxNk4wRU9fQXhmNlRSQWQwSG9PUl9sQ1pQaEM5cGU5U2I0Q3NWM2ltOVpKbHB2dks3NUhNY1lEcEpSQTNZS3hSWFRPUWkxelBYc2ZjS0lIUGM4c1F4bHZ5X3ZfZHZaYU9ZOHc1U2pOeFVmZ3VvanlB?oc=5) 稱限制只擋「替別人」訓練模型的協助；[Times of India](https://news.google.com/rss/articles/CBMizwJBVV95cUxORTRXeHVxZGRnWWNYNG14MmdBaWlfRlJ4WC1VckYzRDJTOXlvOWJJZDZicXJvdU14cnZFUGViamJocms5NTBDc2thUFNrSmdKQ1hsWFljdXN0N3JYRDVBdi1HY2xma2E2OWlwc243WURMdW01dDdFWGZjVlh1emp5OHRFUjU2X3pSbzRlZFBDdU5iQ2RhaHBLTERhRGEzTVgwMUJJcnZraVFmX3QwRzg0SklnaTFPTFlldHk5dkhHOWxzUHpxcTNFRU1zOGlHVUJkcXpyOVAxTzJ4NEFLRFRFVVVYNzFQazNCRlNxdEMySDdJR3Q3VHk1cnB5WHdEdkc0LWNMY2lhOEdlblo1NVY3T0dpTnAzYVE1Zk52ZTlzeGFPTmRvMGphOVVJZkJZdVc4UVVJNk9UVnltRTRvOGFnUFRieXREN2laTFJBNkgySdIB1AJBVV95cUxQWE9FeGFkX2J1ZXljRzRIMThCY3I5THpmcXE1X053U1lMa2lDMnhrMmVSQnFLRTBodHNfYUFHamM5ckxuODZ0XzRXcWFodkI2aFZvS1RUa1RVZ25BVGNBcm5aN3hGSzk0TzVNMFpIaXFQSXI2ZU5wdnNybDdfR0dheG9DakdJNTAxbWpBZTJacEp4ZFd0SEt3dHlzLW5JTkd6QmZBdzE1VnViOE5pUlk4c3gxSGpxb1Jjc0V4ZnZFdXJvUFdncGRNVGdTVk5raGJya3F0YVZodXNZeUNHVU9pUUc4ZTM0bmljZTVhZW5keW5JaEpFaHVjcnRmckp6SzlqZDRuWlpkaE0zZFRadDl4dUFmZ3lnXy1wY1B2aE42V3FSc2RZazJJcHFpaC1NcTJwalk1VnhBU1NVUFVuVUJmY3VvVW9NZ3ZNcXgwcTlDZk9XdTFD?oc=5) 稱官方對受影響研究者顯示的訊息含「demote Claude for you」字句（皆僅標題）。
 - [Inven Global](https://news.google.com/rss/articles/CBMitwFBVV95cUxONGFMMjlDQjM0MFE0QktJMHZnZzNfUkJzZ2o1Ynp0N2VHX2I2bFhYeThRZXBGTVRiT3dEcDV3cGtVQUltRnJKc01NZFM1Mmo0d2s5V0dwS3pZVm9BODlpV1JLNXpxWkhZOS15VjNlUnBjVG9mUTVKSkJKNjk0MWtFTFlmX0tSODdZRU53MEluRmx2Wk52RF9CbmlCZ3FDb0FCdEstbkRRZnZwVE9senEybUNFQjMxRUU?oc=5) 追問 Anthropic 具體顧慮為何（僅標題）；上述皆無新增具體事實，均未見官方回應。
+- **12-21～22，Opus 5.6／Sonnet 5.6 正式發布，多家媒體把反彈與新模型上市綁在一起**：Reuters、Mashable 稱新模型「安全防護更嚴格」；The Verge 稱發布伴隨對 AI 研究限制的爭議，Bloomberg 稱限制爭議之後才發布新模型；四則均僅標題可用，是否為同一套防護機制或另有新增限制均未見報導。
+- **12-21，Tom's Guide：反彈延燒至 Opus 5.6 限制，並指控官方「偷偷降級」到舊模型**：報導稱用戶抱怨 Opus 5.6 的使用限制，並指控部分請求未告知使用者即轉交較舊模型；「降級」說法與既有官方訊息「demote Claude for you」字句（見上方 Times of India 條）是否同一機制未見報導細節，僅標題可用。
+  - ❓ **待查證**（標 2026-12-22｜查 Tom's Guide、deClaude｜複 2027-01-05）｜**「偷偷降級」與 demote Claude for you 訊息是否同一機制**：Tom's Guide 僅標題可用，具體被降級的請求類型、是否告知使用者與和既有降級訊息的關係均未見報導
 - 外界對 Anthropic 減速路線的更廣泛批評（動機質疑、離職示警）見 [[topics/rsi-warnings-reactions]]。
 
 ### 還沒答案的問題
@@ -141,6 +144,10 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 ## 時序
 
 ### 2026-12 時序
+
+#### 2026-12-22
+- **[新增，僅標題] Tom's Guide：反彈延燒至 Opus 5.6 限制，指控官方「偷偷降級」到舊模型**：與既有「demote Claude for you」訊息是否同一機制未見報導，詳見「反彈與還沒答案的問題」
+- **[新增，僅標題] Reuters／Mashable／The Verge／Bloomberg：Opus 5.6、Sonnet 5.6 正式發布，報導把安全防護與限制爭議綁在一起**：四則均僅標題可用，詳見「反彈與還沒答案的問題」
 
 #### 2026-12-21
 - **[🌐] 反彈被命名為「Declaude」**：Forbes、Cybernews 等多源跟進（皆僅標題），新增事實有限，詳見「反彈與還沒答案的問題」

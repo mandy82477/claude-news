@@ -27,25 +27,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Opus 5.5
 
 **類型：** model
-**狀態：** active（現行 Opus；取代 [[entities/opus-5|Opus 5]] 成為各方案預設，Opus 5 官方已改列 Legacy）
+**狀態：** active（[[entities/opus-5-6|Opus 5.6]] 已於 2026-12-21 發布；5.5 是否同步改列 Legacy 待查證）
 **領域：** 🤖 模型
 **別名：** claude-opus-5-5
 **首次出現：** 2026-09-23（本站收錄；官方發布日 2026-09-22）
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-11-25
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **Opus 5.6 傳言齊發**（2026-11-25）
-> TestingCatalog 稱 Anthropic 正 A/B 測試下一代 Opus 5.6；同日另傳降價 20%、社群傳 3D demo，三者均未經官方證實。
+> **Opus 5.6 正式發布**（2026-12-22）
+> 11-25 傳言成真：Anthropic 12-21 發布 [[entities/opus-5-6|Opus 5.6]]，稱改進優於本頁模型、價格相同；完整內容見該頁。
 
 ---
 
 ## 現況
 
-- **自 2026-11-25 起無新動態**（2026-12-19 核）：本頁被全庫多處引用，停滯是事實而非漏更新——Opus 5.5 仍是現行 Opus，官方自此後未再就它發布消息。
-
-**2026-11-25**：🔎 **查無官方**（標 2026-11-25｜查 Opus 5.6、TestingCatalog｜複 2026-12-26｜訊 2026-11-26）｜**下一代 Opus 傳言齊發**（2026-12-12 查證：[模型總覽](https://platform.claude.com/docs/en/models/overview)現列 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 與 Mythos 5.2 等，無 Opus 5.6；[anthropic.com/news](https://www.anthropic.com/news) 11-09 後至 12-12 無新 Opus 公告；TestingCatalog 本環境被擋，未讀原文）：Crypto Briefing 稱 Anthropic 正在 Claude Code 內測試下一代 Opus 模型，TestingCatalog AI News 稱該測試為 A/B 測試、代號 Opus 5.6。同日另有傳言稱降價 20%（Pasquale Pillitteri）與社群流傳 3D 場景生成 demo（X 貼文），定價傳言細節見 [[entities/pricing]]。四個來源同日圍繞同一款未發布模型，互動量均為 0，官方未證實（上述查證後仍無官方說法）。11-26 另有 Nacionale 標題稱「Opus 5.6 推出後 Opus 5.5 不會立刻下架」，摘要只轉述依 Anthropic 既有規則會保留一段時間，仍屬 Opus 5.6 傳言的延伸、非官方公告（[[news/2026-11-26]]）。
-
-**2026-11-15**：Anthropic 表示，不少使用者仍用舊版提示習慣跟 Opus 5.5 對話，拖慢了模型本可有的效能（The Decoder 同日報導，另一來源同日跟進，2026-11-14）。原料僅標題與編輯摘要可用，無法複述官方原文或具體建議內容，既有官方 prompting 要點見 [[#跟它怎麼說話]]。本頁「LiveNerf／降智觀感」已累積多筆效能觀感回報，此次官方說法是否回應該爭議未見明載，不逕自連結。
+**2026-12-22 最新**：11-25 的 Opus 5.6 傳言於 12-21 證實——Anthropic 發布 [[entities/opus-5-6|Opus 5.6]]，官方稱改進優於 Opus 5.5、價格相同；完整發布細節見該頁。Opus 5.5 是否同步改列 Legacy 待查證，見下方歷史記錄。
 
 定價與方案內含見 [[entities/pricing]]，這份工作該用哪個模型見 [[topics/model-comparison]]，資安防護機制與安全爭論脈絡見 [[topics/ai-agent-safety]]。
 
@@ -161,6 +157,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
+- [[entities/opus-5-6]] — 新代，2026-12-21 發布，是否接手本頁預設地位待查證
 - [[entities/opus-5]] — 前代次旗艦，官方已改列 Legacy，仍可用
 - [[entities/fable-5]] — 現任旗艦；官方稱 Opus 5.5 多數工作表現與其追平
 - [[entities/mythos]] — 同權重無護欄版
@@ -239,11 +236,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > 表格是索引，每一則的完整說明與來源在下方。🔎 ⟨Q-01⟩ 這類記號代表「已查官方一手來源，確認未載」，完整說明同樣在下方。
 
+**2026-12**
+
+| 日期 | 事件 |
+|------|------|
+| 2026-12-21 | [[entities/opus-5-6\|Opus 5.6]] 正式發布，官方稱改進優於本頁模型、價格相同（與 11-25 傳言的「降價 20%」不符）|
+
 **2026-11**
 
 | 日期 | 事件 |
 |------|------|
-| 2026-11-25 | Opus 5.6 傳言：Claude Code 內測、降價 20%、3D demo 🔎 **查無官方**（標 2026-11-25｜查 Opus 5.6、TestingCatalog｜複 2026-12-26｜訊 2026-11-26）|
+| 2026-11-25 | Opus 5.6 傳言齊發 🔎 **查無官方**（標 2026-11-25｜查 Opus 5.6、TestingCatalog｜複 2026-12-26｜訊 2026-11-26、2026-12-22）|
 | 2026-11-15 | Anthropic 向媒體表示，不少人仍用舊版提示習慣對話，拖慢 Opus 5.5 本可有的效能；The Decoder 等 2 來源同日報導，僅標題可用 |
 | 2026-11-08 | HN《Tell HN: A flood of reports》彙整四則 Reddit 貼文稱近兩週「降規」回報增多（23 分，2 個來源），彙整者未附測試方法或官方說明，弱訊號 |
 | 2026-11-07 | PCMag UK 實測一週末記錄 Claude 面對遊戲複刻請求的具體回應，承接 11-05 官方鬆綁一半措施；報導僅標題可用 |
@@ -272,10 +275,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **歷史記錄細節**
 
+**2026-12**
+
+- **2026-12-21**：Anthropic 正式發布 [[entities/opus-5-6|Opus 5.6]]，確認 11-25 傳言的模型確實存在（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）。
+  - 官方稱價格與前代相同，與該則「降價 20%」傳言不符（Simon Willison 確認）；3D demo 與 A/B 測試範圍未見官方逐項對應，完整內容見 [[entities/opus-5-6]]。
+
 **2026-11**
 
 - **2026-11-25**：四個來源同日傳下一代 Opus（代號 Opus 5.6）在 Claude Code 內 A/B 測試，另傳降價 20%、社群流傳 3D demo；互動量均為 0，是否屬實見下方標記（[[news/2026-11-25]]，連結見下方「參考來源」）。
-  - 🔎 **查無官方**（標 2026-11-25｜查 Opus 5.6、TestingCatalog｜複 2026-12-26｜訊 2026-11-26）｜**下一代 Opus 是否確實存在、測試範圍、降價幅度計算基準與 demo 技術細節**：四則均為未經官方證實的線報，無法複述具體內容。
+  - 🔎 **查無官方**（標 2026-11-25｜查 Opus 5.6、TestingCatalog｜複 2026-12-26｜訊 2026-11-26、2026-12-22）｜**下一代 Opus 是否確實存在、測試範圍、降價幅度計算基準與 demo 技術細節**：四則均為未經官方證實的線報，無法複述具體內容；12-21 已證實模型存在但價格傳言不符，見上方 2026-12-21 條目。
   - 12-12 查官方模型總覽與新聞室均未載 Opus 5.6，降價 20% 亦無官方牌價（模型總覽 Opus 5.5 仍 $4／$20 per MTok）。
 - **2026-11-15**：Anthropic 表示不少人仍用舊版提示習慣對話，拖慢 Opus 5.5 本可有的效能；The Decoder 同日報導，另一來源跟進。僅標題可用，官方 prompting 要點見「跟它怎麼說話」；與「LiveNerf」既有回報是否相關未明說（[Google News/The Decoder](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFM5cnNsaGNIMzZfVDNWZ19qWUg3c0UtNVZLdUdMbzc4ZS1uTGJ0VnN2dFItbVV5Q0VCMno4RGxNV05nQWd3ZDhlaVFIT3JZS0JMVFpMaUR0VlR5TGFROXpZMGwxUXBYdE9YUmtpZlZ5RVVSX0VYN1EzR2RTWW1UX0FGWHFxZVB0OUNvcEpPdDdvRUJMazNjdVRkM1RIdzA?oc=5)，2026-11-14）。
 - **2026-11-08**：HN《A flood of reports of Opus 5.5 being nerfed》彙整四則 Reddit 貼文稱降規回報增多（23 分，2 個來源）；未附測試方法或官方說明，非獨立複測，完整連結與並陳見「LiveNerf／降智觀感」節（[Hacker News](https://news.ycombinator.com/item?id=50419019)，2026-11-08）。

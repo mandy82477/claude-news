@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-21
-**最後新聞更新：** 2026-12-21
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-21）
-> Claude Changelog 彙整上週零散更新：全螢幕模式鍵盤選字與開連結、VS Code 叫回舊訊息、LLM gateway 設定公司登入。
+> **最新動態**（2026-12-22）
+> 官方指令總表新增 `/big-bets`、`/desktop` 兩個指令（逐步開放）；桌面版文件新增 58 段，含「在 session 新增／移除資料夾」「把 CLI session 搬進 Desktop」「檢視／編輯 instructions 與 memory」三節。
 
 ---
 
@@ -51,6 +51,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 核心功能
 
+- **`/big-bets [area or idea]`**（官方指令總表新增，2026-12-22 查證，[指令總表](https://code.claude.com/docs/en/commands.md)）：開一個雲端 session 找「最能賺錢或省錢的工作」；逐步開放中，`/` 選單是否列出視帳號而定，需 Claude Code v2.1.354 以上。
+- **`/desktop`**（官方指令總表新增，2026-12-22 查證，[指令總表](https://code.claude.com/docs/en/commands.md)）：把目前 session 接續到 Claude Desktop（原文截斷，細節未載）。
 - **CLAUDE.md** — 專案級別的 AI 指令設定
 - **Hooks** — 在特定事件前後注入自定義邏輯（如：修改代碼後強制跑測試）
 - **Skills** — 可複用的任務封裝單元，Claude 透過描述自動觸發；官方產品線與生態詳見 [[entities/claude-skills]]
@@ -172,6 +174,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 09-02：Auto mode 開放所有 Anthropic API 使用者，需 Opus 4.6／Sonnet 4.6 以上（見「開發者須知」）。
 
 **session 資料夾與環境**
+- 12-22：新增「在 session 中新增或移除資料夾」「把 CLI session 搬進 Desktop」「檢視／編輯 instructions 與 memory」三項說明；新增環境時若對話框詢問執行位置，選 Cloud，細節見時序。
 - 10-20：文件新增 171 段、移除 65 段，聚焦 session 資料夾管理與已儲存環境；新版對應寫法未見列出。
 - 10-11：本機 session 於設定 > Claude Code 設 Worktree location。
 - 10-09：本機 session 顯示獨立版本號；「+ New session」或 `Cmd+N`／`Ctrl+N` 開新 session。
@@ -203,6 +206,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-22）：桌面版文件字數由 154,120 增至 157,690，新增 58 段。
+  - **新增內容（原文列出的部分）**：新增「Add or remove folders in a session」「Move a CLI session into Desktop」「View or edit instructions and memory」三個章節標題；新增環境設定說明——加新環境時若對話框詢問執行位置，選 Cloud（另有約 55 段未列，[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-19）：桌面版文件字數由 154,043 增至 154,120，新增 2 段。
   - **新增內容**：auto mode 可用時，安全分類器會審查 Claude 在外部頁面上的寫入動作（如打字），各權限模式皆審查；Claude Code v2.1.345 以上可在 Bypass permissions 模式跳過此審查（原文截斷，[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-18）：桌面版文件字數由 152,582 增至 154,043，新增 7 段、移除 1 段。

@@ -46,12 +46,14 @@
 
 | 頁面 | 類型 | 領域 | 狀態 | 摘要 |
 |------|------|------|------|------|
+| [[entities/sonnet-5-6]] | model | 🤖 模型 | active | Claude Sonnet 5.6：2026-12-21 與 Opus 5.6 同日發布，價格與前代相同（Simon Willison 確認）；是否接手 API 預設 ❓ |
 | [[entities/sonnet-5-5]] | model | 🤖 模型 | active | Claude Sonnet 5.5：2026-09-28 發布，取代 Sonnet 5 成為 API 預設 Sonnet，Terminal-Bench 4.0 由 10.3%→70.6%，牌價維持 $2/$10 |
 | [[entities/sonnet-5]] | model | 🤖 模型 | active（Legacy） | Claude Sonnet 5：曾為預設 Sonnet（v2.1.197 起），1M context，$2/$10；09-28 起由 [[entities/sonnet-5-5]] 接手預設地位　↳ 子故事：[[entities/sonnet-5-archive]] |
 | [[entities/haiku-5-5]] | model | 🤖 模型 | active | Claude Haiku 5.5：2026-10-07 發布，取代 Haiku 4.5，官方稱最便宜最快最具能力的小型模型，成本降約 75%；牌價 From $0.10/$0.50、1M context（已查實） |
 | [[entities/claude-science]] | product | 🛠️ 工具/功能 | beta | Claude Science：科學家專用桌面 app（公開 beta），可稽核 artifact、本機／HPC／雲端 VM 皆可跑；Anthropic 宣布自行開發藥物 |
 | [[entities/claude-explore]] | product | 🛠️ 工具/功能 | beta | Claude Explore：團隊與公開的 Claude artifacts 分享頁（beta，Web／Desktop），Enterprise 預設關閉、公開頁不含歐盟與英國 |
 | [[entities/claude-code]] | product | 🛠️ 工具/功能 | active | Claude Code 母頁：現在什麼沒修好、該跟哪版；已知問題、版本、功能用法各一子頁　↳ 子故事：[[entities/claude-code-archive]]、[[entities/claude-code-features]]、[[entities/claude-code-known-issues]]、[[entities/claude-code-releases]]、[[entities/claude-mods]] |
+| [[entities/opus-5-6]] | model | 🤖 模型 | active | Claude Opus 5.6：2026-12-21 發布，官方稱改進優於 Opus 5.5、價格相同；是否接手方案預設 ❓ |
 | [[entities/opus-5-5]] | model | 🤖 模型 | active | Claude Opus 5.5：2026-09-22 發布的現行 Opus，$4/$20、快取讀取 $0.20，官方稱多數工作追平 Fable 5.1；v2.1.280 起為 Claude Code 預設模型 |
 | [[entities/opus-5]] | model | 🤖 模型 | active（Legacy） | Claude Opus 5：2026-09-22 起官方改列 Legacy 仍可用，$5/$25；預設 Opus 已由 [[entities/opus-5-5]] 接手　↳ 子故事：[[entities/opus-5-archive]] |
 | [[entities/opus-4-8]] | model | 🤖 模型 | active（Legacy） | Opus 4.8：SWE-bench Pro 69.2%、1M context、Fast Mode 1/3 費用；官方已列 Legacy、退役不早於 2027-05-28，建議遷移至 [[entities/opus-5]]　↳ 子故事：[[entities/opus-4-8-archive]] |
@@ -121,6 +123,7 @@
 | [[entities/vas-narasimhan]] | person | 👤 人物 | active（單一來源） | Anthropic 董事會成員、Novartis 執行長；2026-11-20 公開表示看好用 AI 解決藥物研發「生物學延遲」問題 |
 | [[entities/satya-nadella]] | person | 👤 人物 | active（單一來源） | Microsoft 執行長；2026-11-22 公開承認 VS Code 稱霸十年後六個月內被 Claude Code 搶走存在感（Windows Latest，未附具名或數量佐證） |
 | [[entities/max-tegmark]] | person | 👤 人物 | active（單一來源） | MIT 物理學教授、Future of Life Institute 創辦人；2026-11-24 稱 Anthropic 員工私下談論「奪取世界」（Novara Media，未附具體對話紀錄或第二方證實） |
+| [[entities/neel-nanda]] | person | 👤 人物 | active | Google DeepMind 可解釋性團隊負責人；2026-12-19 辭職並警告 AI 風險堪比「核災」，多家媒體具名確認　↳ 詳見 [[topics/ai-talent-flow]] |
 ---
 
 ## Topics（進行中議題）

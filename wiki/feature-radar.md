@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-21
+**最後更新：** 2026-12-22
+
+> **本日熱度更新**（2026-12-22）
+> 新增 8 條，今日最大一批：Claude Opus 5.6／Claude Sonnet 5.6 正式發布（🔥🔥🔥🔥🔥／🔥🔥🔥，⏳ 觀望，剛發布資料不足）；同批三項 API 破壞性變更——Sonnet 5.6 thinking 恆常開啟、Opus 5.6 預設要求 data retention（皆 🔥、⚡ 有條件推薦）、anthropic SDK TypeScript／Python 同步發布（🔥🔥、⏳ 觀望）；另附 Claude 3D Builds（beta，🔥🔥、⏳ 觀望）、Claude Duet 可選模型與 effort 等級（🔥、⏳ 觀望）、Claude Code `/big-bets`／`/desktop` 新指令（🔥、⏳ 觀望）。「⭐ 現在值得跟的三件」：Opus 5.6 熱度已達 🔥🔥🔥🔥🔥，但試用價值僅 ⏳ 觀望，不到 ✅／⚡，不進候選池，三格維持不動。
 
 > **本日熱度更新**（2026-12-21）
 > 新增 1 條：Claude Motion GA（2026-12-17 官方 Changelog 確認脫離 beta，Team／Enterprise 全面開放，🔥🔥、⚡ 有條件推薦）。「⭐ 現在值得跟的三件」維持不動。
@@ -67,6 +70,14 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Code /big-bets、/desktop**（官方指令總表新增，逐步開放，需 v2.1.354+） | 2026-12-22 生效 | 🔥 | ⏳ 觀望 | 官方公告（逐步開放） |
+| **Claude Opus 5.6**（次旗艦最新世代，改進優於 Opus 5.5，長時間少監督處理複雜工作） | 2026-12-21 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude Sonnet 5.6**（主力模型最新世代，與 Opus 5.6 同日發布，改進優於 Sonnet 5.5） | 2026-12-21 | 🔥🔥🔥 | ⏳ 觀望 | 正式發布 |
+| **Sonnet 5.6：Thinking 恆常開啟**（⚠️ 破壞性變更，thinking.type: between_tools 回 400，須改 adaptive） | 2026-12-21 | 🔥 | ⚡ 有條件推薦 | 正式發布（破壞性變更） |
+| **Opus 5.6：預設要求 data retention**（⚠️ 破壞性變更，ZDR 帳號不符資格會直接回錯誤） | 2026-12-21 | 🔥 | ⚡ 有條件推薦 | 正式發布（破壞性變更） |
+| **anthropic SDK TS sdk-v1.24.0／Python v2.24.0**（新增 Opus 5.6／Sonnet 5.6 常數；⚠️ 刪除 Admin API 金鑰 endpoint、多個回應棄用 id） | 2026-12-21 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude 3D Builds**（beta，文字／照片／草圖／CAD 生成 3D 模型，可模擬測試並匯出 STL／3MF／STEP） | 2026-12-21 | 🔥🔥 | ⏳ 觀望 | Beta |
+| **Claude Duet：選擇模型與 effort 等級**（Pro／Max／Ultra／Team，設定裡指定） | 2026-12-21 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Motion**（Team／Enterprise，`/motion` 把圖表/文字/圖形/圖片轉動畫） | 2026-12-17 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code `/advisor` 宣布棄用時程**（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉） | 2026-12-20 | 🔥 | ⏳ 觀望 | 官方公告（尚未生效） |
 | **MCP 工具結果支援圖片**（Messages API beta，Claude 直接讀取 MCP 連接器回傳的圖片） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
@@ -315,6 +326,153 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Opus 5.6
+**發布：** 2026-12-21 | **狀態：** 正式發布
+
+**是什麼：** Anthropic 次旗艦模型最新世代，改進幅度優於 Opus 5.5，可長時間少監督處理複雜工作（稽核大型程式碼庫、追查故障根因）。
+
+**為何熱：** 官方 Changelog 首發；HN 本體討論 1,184 分；Artificial Analysis 上線即登上 Intelligence Index 第一名；Simon Willison 第三方確認價格與前代相同、能力升級。
+
+**現在要試嗎：** 想用最新旗艦模型做複雜工作的人可試；API 價格與前代相同。是否取代 Opus 5.5 成為方案預設，官方未明示。
+
+**快速上手：**
+```
+/model claude-opus-5-6
+```
+
+**注意事項：** 同批附三項 API 行為變更（Structured Outputs v2、thinking 不再串流、時間估算變準），細節見 [[entities/opus-5-6]]；新系統卡與更嚴格安全防護見 [[topics/ai-agent-safety]]。
+
+---
+
+### Claude Sonnet 5.6
+**發布：** 2026-12-21 | **狀態：** 正式發布
+
+**是什麼：** Anthropic 主力模型最新世代，與 Opus 5.6 同日發布，改進幅度優於 Sonnet 5.5，定位於日常規模開發、修 bug、文件／簡報／試算表產出。
+
+**為何熱：** 與 Opus 5.6 同批發布，官方 Changelog 首發；本站可讀摘要以 Opus 5.6 為主角，Sonnet 5.6 專屬熱度訊號較弱（日報未見獨立互動量）。
+
+**現在要試嗎：** 日常規模開發、修 bug 等場景可試；API 價格與前代相同。是否取代 Sonnet 5.5 成為 API 預設，官方未明示。
+
+**快速上手：**
+```
+/model claude-sonnet-5-6
+```
+
+**注意事項：** 同批三項 API 行為變更與 Opus 5.6 共用，細節見 [[entities/sonnet-5-6]]。
+
+---
+
+### Claude Sonnet 5.6：Thinking 恆常開啟
+**發布：** 2026-12-21 | **狀態：** 正式發布（破壞性變更）
+
+**是什麼：** ⚠️ Claude Sonnet 5.6 的 thinking 無法關閉，相對 5.5 屬破壞性變更；`thinking.type` 設 `between_tools` 的請求在 5.6 上回 400 錯誤，須改設 `adaptive`。
+
+**為何熱：** 官方 changelog 同日與 Opus 5.6、Sonnet 5.6 發布一併公告。
+
+**現在要試嗎：** 用 `between_tools` 設定的既有程式碼升級前必須先改，否則請求直接失敗；未設定 thinking.type 者不受影響。
+
+**快速上手：**
+```
+升級前：{"thinking": {"type": "between_tools"}}
+改為：  {"thinking": {"type": "adaptive"}}
+```
+
+**注意事項：** thinking 以輸出 token 計費，想省費用改用較低 effort 等級；即生效，無緩衝期。
+
+---
+
+### Claude Opus 5.6：預設要求 data retention
+**發布：** 2026-12-21 | **狀態：** 正式發布（破壞性變更）
+
+**是什麼：** ⚠️ Opus 5.6 預設要求資料保留；ZDR（零資料保留）帳號若不符資格，API 請求直接回錯誤，不論直接呼叫 Anthropic 或經雲端供應商。
+
+**為何熱：** 與 Sonnet 5.6 thinking 變更同日公告，影響合規敏感組織。
+
+**現在要試嗎：** 有 ZDR 合規需求者升級前必須先確認資格；一般帳號不受影響。
+
+**快速上手：**
+```
+查詢 ZDR 資格：https://platform.claude.com/docs/en/manage/data-retention
+```
+
+**注意事項：** 即生效；須先開啟 data retention 或確認 ZDR 資格才能用 Opus 5.6。
+
+---
+
+### anthropic SDK TypeScript sdk-v1.24.0／Python v2.24.0
+**發布：** 2026-12-21 | **狀態：** 正式發布
+
+**是什麼：** 官方 TypeScript／Python SDK 同步發布：新增 `claude-opus-5-6`、`claude-sonnet-5-6` 模型常數、`schema_enforcement_failed` stop reason 與 thinking titles（beta）；⚠️ 刪除「刪除 Admin API 金鑰」endpoint，多個刪除回應改用資源命名 ID 欄位並棄用 `id`；新增 Academy enrollments 支援與 `cmek_not_approved` 錯誤碼。
+
+**為何熱：** Hacker News 同日 43 分貼文討論 `schema_enforcement_failed`（結構化輸出在 5.5 之後模型可能永遠對不上 schema）。
+
+**現在要試嗎：** 用官方 SDK 接 API 的人升級才能拿到新模型型別支援；呼叫「刪除 Admin API 金鑰」endpoint 或依賴回應 `id` 欄位的程式碼升級前必須先改。
+
+**快速上手：**
+```
+npm install @anthropic-ai/sdk@1.24.0
+pip install anthropic==2.24.0
+```
+
+**注意事項：** `schema_enforcement_failed` 不是錯誤（仍 200），需自行偵測並設計重試／降級；官方文件：[Handling output that never matches a schema](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches)。
+
+---
+
+### Claude 3D Builds（beta）
+**發布：** 2026-12-21 | **狀態：** Beta
+
+**是什麼：** 文字描述、照片、草圖或 CAD 檔生成 3D 模型，可在模擬中測試、估算應力斷裂位置，再匯出 STL／3MF／STEP 檔供列印或其他 CAD 軟體使用。
+
+**為何熱：** 日報「今日聚焦」同列；MacRumors、The New Stack 等媒體同日經 Google News 跟進（原文未讀取，僅標題）。
+
+**現在要試嗎：** 想做實體原型或零件設計者可先試；官方註明壓力估算僅「early estimate」，關鍵結構件仍須另行驗證。
+
+**快速上手：**
+```
+輸入物件描述／上傳照片、草圖或 CAD 檔 → 請 Claude 設計 3D 模型 → 模擬測試或應力估算 → 匯出 STL／3MF／STEP
+```
+
+**注意事項：** 應力估算非正式工程驗證；beta 可用範圍（方案／地區）官方公告未列全。
+
+---
+
+### Claude Duet：選擇模型與 effort 等級
+**發布：** 2026-12-21 | **狀態：** 正式發布
+
+**是什麼：** 在設定裡指定 Claude Duet 用哪個模型、哪個 effort 等級，套用到該帳號的對話與任務。
+
+**為何熱：** 延續 12-10 Duet 脫離研究預覽熱度，是該產品線第一個可調設定項。
+
+**現在要試嗎：** 常用 Duet 處理背景任務、想自己調速度與成本取捨的人可用；Pro／Max／Ultra 皆可用，Team 視組織設定。
+
+**快速上手：**
+```
+Claude Duet App → 設定 → 選擇模型與 effort 等級
+```
+
+**注意事項：** Enterprise 未列入（同既有 Duet 限制）；EEA／英國／瑞士仍不開放 Duet 本身。
+
+---
+
+### Claude Code `/big-bets`、`/desktop` 新指令
+**發布：** 2026-12-22（官方指令總表更新） | **狀態：** 官方公告（逐步開放）
+
+**是什麼：** `/big-bets [area or idea]` 開一個雲端 session 找「最能賺錢或省錢的工作」（需 v2.1.354+，逐步開放）；`/desktop` 把目前 session 接續到 Claude Desktop（原文截斷，細節未載）。
+
+**為何熱：** 原料無互動數據，僅官方文件新增。
+
+**現在要試嗎：** 逐步開放中，`/` 選單是否列出視帳號而定。
+
+**快速上手：**
+```
+/big-bets 一句話描述你的領域或點子
+/desktop
+```
+
+**注意事項：** 範圍與細節原文截斷；本輪未見社群或媒體跟進。
+
+---
 
 ### Claude Motion
 **發布：** 2026-12-17（GA） | **狀態：** 正式發布

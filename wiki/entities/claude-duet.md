@@ -33,13 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **對照角色：** 產品（入口：獨立 app，iOS／Android／Mac 與網頁；誰起手：它自己判斷）
 **別名：** Duet
 **首次出現：** 2026-10-21
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
 由 [[entities/opus-5-5|Opus 5.5]] 驅動的主動式 agent，是一個獨立 app（官方 12-10 列 iOS、Android、Mac 與網頁）：攔截使用者未開口的待辦事項、在背景持續工作，只在需要使用者拍板時才打斷；2026-10-21 以研究預覽開放、美國 Pro／Max 候補名單制，2026-12-10 官方公告脫離研究預覽、結束候補名單（媒體報導開放逾 150 國；EEA、英國、瑞士除外）。
 
-> **最新動態**（2026-12-11）
-> 官方結束候補名單，開放逾 150 個國家使用（The Decoder、SiliconANGLE 同日報導）；TechRadar 提到部分使用者不滿 Duet 是獨立 app，未整合進既有 Claude 介面。
+> **最新動態**（2026-12-22）
+> 官方新增可在設定裡指定 Duet 用哪個模型、哪個 effort 等級，Pro／Max／Ultra／Team（視組織設定）皆可用（[官方公告](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)，12-21）。
 
 ---
 
@@ -66,6 +66,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **只在需要時打斷**：每天早上主動簡報並草擬下一步，之後保持安靜，直到工作完成或需要使用者決定時才傳訊息。
 - **敏感操作先問**：發送訊息、付款這類動作會先徵詢使用者（產品頁原文：「asks you before sensitive operations like sending messages or paying」）。
 - **驅動模型**：Opus 5.5。
+- **可自選模型與 effort 等級**（[官方公告](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)，2026-12-21）：在設定裡指定 Duet 用哪個模型、哪個 effort 等級，選擇套用到該帳號的對話與任務；Pro／Max／Ultra 皆可用，Team 視組織設定開放。
 
 > 官方產品頁（2026-10-23 查證）仍未說明：通知走推播還是其他管道，以及與 Cowork 的任務分工；查到後補充。Duet 的防護機制報導（10-26）歸在 [[topics/ai-agent-safety-cyber]] 的官方防護條目，與 Auto 模式等其他 agent 防護並看，總覽見 [[topics/ai-agent-safety]]。
 
@@ -96,6 +97,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |---|---|
+| 2026-12-21 | [官方公告](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)新增可自選模型與 effort 等級，套用到該帳號的對話與任務；Pro／Max／Ultra 皆可用，Team 視組織設定開放。 |
 | 2026-10-21 | 官方開放研究預覽，Opus 5.5 驅動，僅美國 Pro／Max 方案可用；Reuters、TechCrunch、VentureBeat、CNBC、The New York Times、The Verge 等多家媒體同日跟進報導。 |
 | 2026-10-23 | 官方產品頁查證：獨立 app（iOS／Android，電腦走 claude.ai），取得方式為候補名單，Team／Enterprise 尚未納入。 |
 | 2026-12-10 | 官方定價頁新增 Duet 區塊：Pro／Max／Ultra／Team 方案內建（新增 Team），用量算在同一份方案額度裡；Enterprise 未列入。 |

@@ -28,17 +28,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **Sonnet 4.6 已於 2026-12-08 移出聊天與 Cowork 的模型選單**（2026-12-12 查證）
-> 官方 changelog 2026-11-24 預告：12-08 起 Free／Pro／Max／Ultra 方案的 chat 與 Claude Cowork 選單不再列 Sonnet 4.6，「Nothing is deleted」；部分既有對話、任務、排程任務不會自動切換，需自行改選 Sonnet 5.5。Claude Code、Team／Enterprise、API 不受影響；API 仍為 Active，最早 2027-02-17 才退役（[changelog](https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector)、[模型棄用頁](https://platform.claude.com/docs/en/about-claude/model-deprecations.md)）。
+> **Opus 5.6／Sonnet 5.6 發布**（2026-12-22）
+> Anthropic 12-21 發布新一代 Opus／Sonnet，價格與前代相同；是否接手預設地位待查證，快速選型表已先列入兩者。
 
 ---
 
 ## 摘要
 
-**現行公開陣容：Fable 5.2 > Opus 5.5 > Sonnet 5.5 > Sonnet 4.6（聊天選單已下架，API 仍可用）> Haiku 5.5**（Sonnet 5 已被 5.5 取代；Opus 5 / 4.8 / 4.7 已被取代；Haiku 4.5 於 2026-10-07 由 5.5 取代；Fable 5.0 於 2026-09-01 由 5.1 取代、5.1 於 2026-11-09 由 5.2 取代；Mythos 5.2 僅限授權機構）。本頁只回答「**我這份工作該用哪個 Claude 模型、換一個實付差多少**」——橫向對照、情境推薦與可驗證的選型分界；各模型的爭議、時序、已知問題在各自的 entities 頁，定價細節在 [[entities/pricing]]。
+**現行公開陣容：Fable 5.2 > Opus 5.6 > Sonnet 5.6 > Sonnet 4.6（聊天選單已下架，API 仍可用）> Haiku 5.5**（Opus 5.6／Sonnet 5.6 於 2026-12-21 發布，是否正式接手 [[entities/opus-5-5|Opus 5.5]]／[[entities/sonnet-5-5|Sonnet 5.5]] 的預設地位待查證；Sonnet 5 已被 5.5 取代；Opus 5 / 4.8 / 4.7 已被取代；Haiku 4.5 於 2026-10-07 由 5.5 取代；Fable 5.0 於 2026-09-01 由 5.1 取代、5.1 於 2026-11-09 由 5.2 取代；Mythos 5.2 僅限授權機構）。本頁只回答「**我這份工作該用哪個 Claude 模型、換一個實付差多少**」——橫向對照、情境推薦與可驗證的選型分界；各模型的爭議、時序、已知問題在各自的 entities 頁，定價細節在 [[entities/pricing]]。
 
 跨家「誰強」不在本頁作答——最近一次頭對頭查證是 2026-08-13，結論是**沒有單一答案**（不同基準測不同能力面向，選型看任務類型不看單一分數）；當時的數字見 [[topics/competitor-landscape#硬答案]]，各榜最新排名見 [[topics/model-task-leaderboard#本週快照]]。
 
@@ -47,24 +47,26 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 模型 | 一句定位 | 定價（$/Mtok in/out）· Context | 最適合 |
 |------|---------|------------------------------|--------|
 | [[entities/fable-5\|Fable 5.2]] | 旗艦（Mythos 級公開版，2026-11-09 取代 5.1） | $8 / $40 · 1M（快取讀取 $0.20，降 20%；GitHub `v2.1.321` changelog，2026-11-09）| 跨多天的長期 agentic 工作流、deep reasoning、安全漏洞分析 |
-| [[entities/opus-5-5\|Opus 5.5]] | 次旗艦（Pro／Max／Team／Enterprise／API 預設 Opus，2026-09-23 起） | $4 / $20（官方確認）· 1M | 數小時無人盯著的編碼任務、跨數十檔 refactor、複雜系統工程 |
-| [[entities/sonnet-5-5\|Sonnet 5.5]] | 主力平衡（現行 Sonnet，API 預設，2026-09-28 起） | $2 / $10（快取讀取 $0.10）· 1M | 日常規模開發（分鐘～1 小時級）、修 bug、文件/簡報/試算表產出、tool use 密集 |
+| [[entities/opus-5-6\|Opus 5.6]] | 次旗艦新代（2026-12-21 發布，是否接手預設地位待查證） | 與前代相同（精確牌價待補）· Context 待補 | 數小時無人盯著的編碼任務、跨數十檔 refactor；官方新例：稽核大型程式碼庫、追查故障根因 |
+| [[entities/sonnet-5-6\|Sonnet 5.6]] | 主力新代（同日發布，是否接手預設地位待查證） | 與前代相同（精確牌價待補）· Context 待補 | 日常規模開發、修 bug、文件/簡報/試算表產出（沿用前代定位，官方本次敘述未見完整）|
 | Sonnet 4.6 | 前代主力（12-08 起聊天／Cowork 選單已下架，API／Claude Code 仍可選） | $3 / $15（官方確認）· 1M | 已驗證穩定、尚未遷移的既有工作流 |
 | [[entities/haiku-5-5\|Haiku 5.5]] | 輕量 worker（現行 Haiku，2026-10-07 取代 Haiku 4.5） | $0.10 / $0.50（prompt ≤100K；>100K 為 $0.50 / $2.50）· 1M（官方定價頁，官方頁 2026-10-11 查證；見 [[entities/haiku-5-5#實付成本]]）| 高流量成本敏感任務（摘要、分類、DB 查詢）；Opus 5.5／Sonnet 5.5 的 subagent；即時客服／瀏覽器操作 |
 
-**不進表的選項：** [[entities/opus-5|Opus 5]]、[[entities/opus-4-8|Opus 4.8]]、[[entities/opus-4-7|Opus 4.7]] 皆已被取代，新採用一律改用 Opus 5.5（Fast Mode 已非 4.8 獨佔優勢）；[[entities/fable-5|Fable 5.0／5.1]] 已被 5.2 取代，新採用一律改用 5.2；[[entities/sonnet-5|Sonnet 5]] 已被 5.5 取代（Legacy 與否見 [[entities/sonnet-5]]），新採用一律改用 5.5；Haiku 4.5 於 2026-10-07 由 5.5 取代（退役下限 2026-10-15 不變），新採用一律改用 Haiku 5.5；[[entities/mythos|Mythos 5.2]] 為非公開陣容（僅限信任機構的無護欄安全研究），一般開發用途改選 Fable 5.2。七者的細節見下方「選型細節」。「不適合」的判準亦全數列於選型細節，每個模型一條。
+**不進表的選項：** [[entities/opus-5|Opus 5]]、[[entities/opus-4-8|Opus 4.8]]、[[entities/opus-4-7|Opus 4.7]] 皆已被取代，新採用一律改用 Opus 5.6（Fast Mode 已非 4.8 獨佔優勢）；[[entities/fable-5|Fable 5.0／5.1]] 已被 5.2 取代，新採用一律改用 5.2；[[entities/sonnet-5|Sonnet 5]] 已被 5.5 取代（Legacy 與否見 [[entities/sonnet-5]]）；Haiku 4.5 於 2026-10-07 由 5.5 取代（退役下限 2026-10-15 不變），新採用一律改用 Haiku 5.5；[[entities/mythos|Mythos 5.2]] 為非公開陣容（僅限信任機構的無護欄安全研究），一般開發用途改選 Fable 5.2；[[entities/opus-5-5|Opus 5.5]]／[[entities/sonnet-5-5|Sonnet 5.5]] 於 2026-12-21 起有新代 5.6 可用，官方稱改進優於兩者、價格相同，惟是否已改列 Legacy 未見明文，新採用建議先選 5.6。九者的細節見下方「選型細節」。「不適合」的判準亦全數列於選型細節，每個模型一條。
 
 ### 選型細節
 
 - **Fable 5.2**（2026-11-09 取代 5.1）：定位沿用前代 long-running agents／deep reasoning／安全漏洞分析；不適合日常短任務（改 Sonnet 5.5）或前沿 LLM 開發。存取與定價見 [[entities/fable-5]]、[[entities/pricing]]。
   - 官方 [Choosing a model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) 已納入 Fable 5.2：多數工作從 Opus 5.5 起手，Opus 5.5 在 `xhigh`／`max` effort 的評測仍不足、屬艱難推理或長時程 agent 工作時再升 Fable 5.2；選型表列 Fable 5.2「最高可用能力」（2026-11-14 查證）。
-- **Opus 5.5**（2026-09-23 取代 Opus 5）：比日常大一級、不到跨多天；不適合日常規模開發（改 Sonnet 5.5）或跨多天極長任務（改 Fable 5.2）。官方基準表全項優於 Fable 5.1（2026-09-25 查證，5.2 尚無同口徑對照），見 [[entities/opus-5-5#這些數字是誰量的]]。
-- **Opus 5（已被取代）**：僅適合尚未遷移者的既有工作流延續，官方改列 Legacy，新採用一律改用 Opus 5.5。見 [[entities/opus-5]]。
-- **Sonnet 5.5**（2026-09-28 取代 Sonnet 5）：官方稱「界定清楚的日常任務」首選；TB 4.0 由 10.3%→70.6%（官方，2026-09-28）。CLI 是否同步預設見 [[entities/sonnet-5-5]]。不適合跨數十檔 refactor（改 Opus 5.5）或延遲敏感批量（改 Haiku 5.5）。
-- **Sonnet 5（已被取代）**：僅適合尚未遷移者的既有工作流延續，新採用一律改用 Sonnet 5.5。見 [[entities/sonnet-5]]。
+- **Opus 5.6**（2026-12-21 發布）：官方稱改進優於 Opus 5.5、價格相同（非再降價）；是否正式接手「預設 Opus」待查證。定位延續：長時間少監督複雜工作，見 [[entities/opus-5-6]]。
+- **Opus 5.5**：比日常大一級、不到跨多天；不適合日常規模開發（改 Sonnet 5.6）或跨多天極長任務（改 Fable 5.2）。12-21 起有新代 Opus 5.6 可用，官方 Legacy 轉換未見明文，見 [[entities/opus-5-5#這些數字是誰量的]]。
+- **Opus 5（已被取代）**：僅適合尚未遷移者的既有工作流延續，官方改列 Legacy，新採用一律改用 Opus 5.6。見 [[entities/opus-5]]。
+- **Sonnet 5.6**（2026-12-21 發布，與 Opus 5.6 同日）：官方發布文以 Opus 5.6 為主角，Sonnet 5.6 專屬定位未見完整；暫沿用「界定清楚的日常任務」定位，見 [[entities/sonnet-5-6]]。
+- **Sonnet 5.5**：官方稱「界定清楚的日常任務」首選；TB 4.0 由 10.3%→70.6%（官方，2026-09-28）。12-21 起有新代 Sonnet 5.6 可用，官方 Legacy 轉換未見明文，見 [[entities/sonnet-5-5]]。不適合跨數十檔 refactor（改 Opus 5.6）或延遲敏感批量（改 Haiku 5.5）。
+- **Sonnet 5（已被取代）**：僅適合尚未遷移者的既有工作流延續，新採用一律改用 Sonnet 5.6。見 [[entities/sonnet-5]]。
 - **Sonnet 4.6**：**$3 / $15 per Mtok、1M context、128k 輸出**（官方模型總覽頁，2026-08-20 查證；legacy 仍可用）。適合既有穩定工作流；不適合新專案——Sonnet 5.5 更便宜且效能更高，新專案一律選 Sonnet 5.5。見 [[entities/pricing]]。
   - **選單下架（官方，2026-12-12 查證）**：2026-12-08 起 Free／Pro／Max／Ultra 的 chat／Cowork 選單不再列；Claude Code、Team／Enterprise、API 不受影響，API 仍 Active，最早 2027-02-17 才退役（[changelog](https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector)、[棄用頁](https://platform.claude.com/docs/en/about-claude/model-deprecations.md)）；舊對話、排程任務需手動改選 Sonnet 5.5。
-- **Haiku 5.5**（2026-10-07 取代 Haiku 4.5）：官方定位最便宜、最快的小型模型，面向高流量成本敏感任務；與 Opus 5.5／Sonnet 5.5 搭配作編碼 subagent，平均成本比 Haiku 4.5 降約 75%（平均值，>100K 分段價見 [[entities/haiku-5-5#實付成本]]）；不適合多步驟深度推理（改 Sonnet 5.5）。
+- **Haiku 5.5**（2026-10-07 取代 Haiku 4.5）：官方定位最便宜、最快的小型模型，面向高流量成本敏感任務；與 Opus／Sonnet 搭配作編碼 subagent，平均成本比 Haiku 4.5 降約 75%（平均值，>100K 分段價見 [[entities/haiku-5-5#實付成本]]）；不適合多步驟深度推理（改 Sonnet 5.6）。
 - **Haiku 4.5（已被取代）**：官方載明退役不早於 2026-10-15，是下限而非確定停用日（[官方模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)，2026-10-03 查證）；僅適合尚未遷移者的既有工作流延續，新採用一律改用 Haiku 5.5。
 - **Opus 4.8 / Opus 4.7（已被取代）**：僅適合尚未遷移者的既有工作流延續，不建議新採用——次旗艦地位已由 Opus 5 接手，Fast Mode 亦非 4.8 獨佔優勢（官方文件確認 Opus 5 與 4.8 皆支援 fast mode）。Opus 4.7 另有 200K context 上限與思考深度議題，見 [[entities/opus-4-7]]。
 - **Mythos 5.2（非公開陣容，2026-11-09 取代 5.1）**：無護欄完整版，僅供信任機構的安全研究、滲透測試；一般使用者取不到，不可作為公開陣容模型的淘汰基準——公開陣容資安首選為 Fable 5.2。與 Fable 5.2 為同一模型的不同防護層級，存取模式（信任機構限定）自 5.0 起未變，詳見 [[entities/mythos]]。
@@ -75,22 +77,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你的情境 | 建議 | 依據 |
 |---------|------|------|
-| Claude Code 日常開發 | **Sonnet 5.5** | 官方 coding／agents 主力定位；Anthropic API 預設 Sonnet（2026-09-28 起），CLI 本身是否同步見 [[entities/sonnet-5-5]] |
-| 想接近旗艦效能但成本降四成 | **Opus 5.5** | 官方稱多數工作表現追平 Fable 5.1、運算成本降 40%（相對 Opus 5，2026-09-23）；官方基準表已公布，見選型細節 |
+| Claude Code 日常開發 | **Sonnet 5.6**（新代，12-21 發布）| 官方稱改進優於 Sonnet 5.5、價格相同；是否接手 API 預設待查證，見 [[entities/sonnet-5-6]] |
+| 想接近旗艦效能、同代價升級 | **Opus 5.6**（新代，12-21 發布）| 官方稱改進優於 Opus 5.5、價格相同（非再降價）；是否接手預設待查證，見 [[entities/opus-5-6]] |
 | 跨多天的複雜 agentic 任務 | **Fable 5.2** | 917 場景以 0.9 分險勝 Opus 4.8（5.0 世代數據，5.1／5.2 均尚無同口徑對照），但 token 約 2 倍 |
-| 資安審查 / 漏洞分析 | **Fable 5.2**（首選）→ 次選 **Opus 5.5** | Fable 能力最強惟有分類器誤判（5.2 是否延續未經查證）；Mythos 5.2 非公開選項 |
-| 需要壓成本的批量任務 | **Haiku 5.5 + Sonnet 5.5 協調**，或 **Fable 5 調度 + 便宜模型執行** | 社群轉載（Reddit，2026-07-08）：Fable 5 調度 46% 成本達 96% 效能；Haiku 5.5 為 2026-10-07 新發布，與 Sonnet 5.5 協調尚無同類實測 |
-| 生產環境求穩 | **Sonnet 4.6 或 Sonnet 5.5** | Opus 5 上線首兩週有多起錯誤率事件與分歧評價；Opus 5.5／Sonnet 5.5 剛發布尚無同類驗證期資料 |
+| 資安審查 / 漏洞分析 | **Fable 5.2**（首選）→ 次選 **Opus 5.6** | Fable 能力最強惟有分類器誤判（5.2 是否延續未經查證）；Mythos 5.2 非公開選項 |
+| 需要壓成本的批量任務 | **Haiku 5.5 + Sonnet 5.6 協調**，或 **Fable 5 調度 + 便宜模型執行** | 社群轉載（Reddit，2026-07-08）：Fable 5 調度 46% 成本達 96% 效能；Haiku 5.5 為 2026-10-07 新發布，與 Sonnet 協調尚無同類實測 |
+| 生產環境求穩 | **Sonnet 4.6** | Opus 5 上線首兩週有多起錯誤率事件與分歧評價；Opus 5.6／Sonnet 5.6（2026-12-21 發布）尚無同類驗證期資料 |
 
 ### 情境推薦細節
 
-- **Claude Code 日常開發**：官方定位為 coding／agents 主力（[choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)）；[[entities/sonnet-5-5|Sonnet 5.5]] 為 API 預設 Sonnet（v2.1.284，09-28，CLI 是否同步見 [[entities/sonnet-5-5]]）；1M context。
-- **想接近旗艦效能但成本降四成**：官方稱 Opus 5.5 多數工作表現追平 Fable 5.1、運算成本較 Opus 5 降 40%（2026-09-23）；官方基準表全項優於 Fable 5.1（2026-09-25 查證，見 [[entities/opus-5-5#這些數字是誰量的]]）。
+- **Claude Code 日常開發**：官方定位為 coding／agents 主力（[choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)）；[[entities/sonnet-5-6|Sonnet 5.6]] 於 12-21 發布，官方稱改進優於 Sonnet 5.5，是否接手 API 預設見 [[entities/sonnet-5-6]]；1M context（沿用前代，官方未特別提及變動）。
+- **想接近旗艦效能、同代價升級**：官方稱 Opus 5.6 改進優於 Opus 5.5、價格相同（Simon Willison 確認，2026-12-22）；本代未見「再降價」宣稱，與 Opus 5.5 當年「運算成本降 40%」的換代邏輯不同，見 [[entities/opus-5-6]]。
 - **跨多天的複雜 agentic 任務**：官方定位 long-running agents；917 場景以 0.9 分之差略勝 Opus 4.8（Reddit，2026-06-12，5.0 世代數據），但 token 約 2 倍，需連成本一起讀。
-- **資安審查 / 漏洞分析**：Fable 能力最強，但 5.0 世代 07-02 起有 Defense in Depth 分類器誤判實測（5.1／5.2 是否延續未經查證）；Opus 5.5 隨附資安防護機制強化（The Verge，2026-09-23），惟 Mythos 5.2 非公開選項，不構成 Fable 5.2 首選的淘汰理由。
-- **需要壓成本的批量任務**：Haiku 5.5（取代 Haiku 4.5）官方定位同為 cost-sensitive／sub-agent tasks，搭配 Sonnet 5.5 協調尚無新代組合的社群實測。Fable 5 調度 46% 成本達 96% 效能為社群整理轉載（Reddit，週熱門，2026-07-08），未見官方連結。
-- **生產環境求穩**：Opus 5 上線首週有 5 起模型錯誤率事件（Anthropic Status，07-26／07-28），皆數十分鐘至 1 小時內排除；社群自 07-29 起累積「過度自信」「不如跑分預期」「令人挫折」等分歧回饋，皆無量化數字，弱訊號。Sonnet 4.6 已累積較長驗證週期；Opus 5.5、Sonnet 5.5（皆 2026-09 發布）尚無同類驗證期資料。
-- **不想手動選模型（Enterprise）**：符合資格的 Claude Enterprise 組織管理員可在 Organization settings > Models 開啟 Auto 模型路由（beta），依每個新對話的首則訊息在 Haiku 5.5／Sonnet 5.5／Opus 5.5 間挑模型與 effort，成員仍可隨時改選（[changelog](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
+- **資安審查 / 漏洞分析**：Fable 能力最強，但 5.0 世代 07-02 起有 Defense in Depth 分類器誤判實測（5.1／5.2 是否延續未經查證）；Opus 5.6 同批附新系統卡與更嚴格安全防護（Reuters，2026-12-21），惟 Mythos 5.2 非公開選項，不構成 Fable 5.2 首選的淘汰理由。
+- **需要壓成本的批量任務**：Haiku 5.5（取代 Haiku 4.5）官方定位同為 cost-sensitive／sub-agent tasks，搭配 Sonnet 協調尚無新代組合的社群實測。Fable 5 調度 46% 成本達 96% 效能為社群整理轉載（Reddit，週熱門，2026-07-08），未見官方連結。
+- **生產環境求穩**：Opus 5 上線首週有 5 起模型錯誤率事件（Anthropic Status，07-26／07-28），皆數十分鐘至 1 小時內排除；社群自 07-29 起累積「過度自信」「不如跑分預期」「令人挫折」等分歧回饋，皆無量化數字，弱訊號。Sonnet 4.6 已累積較長驗證週期；Opus 5.6、Sonnet 5.6（皆 2026-12-21 發布）尚無同類驗證期資料。
+- **不想手動選模型（Enterprise）**：符合資格的 Enterprise 管理員可在 Organization settings > Models 開啟 Auto 模型路由（beta），依首則訊息在 Haiku／Sonnet／Opus 5.5 間挑模型與 effort，成員仍可改選（[changelog](https://claude.com/changelog/auto-model-router-beta)，2026-12-14；是否納入 5.6 待查證）。
 - **Auto 路由的適用範圍**：只作用於整合後的 Claude 體驗（unified Claude experience），原文未提 Claude Code；可設為全組織或指定自訂角色的預設，按所選模型的標準價計費，並非所有組織都符合資格。分層路由見 [[topics/enterprise-cost-management]]，Cowork 端見 [[entities/cowork]]。
 
 > **換模型不是唯一旋鈕。** 官方明載「調 effort 通常比換模型更有效」（[choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)）：Opus 5 起手用預設 `effort: high`，只有最吃重的編碼／agentic 任務才上探 `xhigh`。`max` 並非越高越好（官方稱報酬遞減、簡單任務易 overthinking），換模型前先針對自己的 evals 跑一次 effort sweep——官方原文與社群措辭的落差見下方「Effort dial 細節」。
@@ -159,6 +161,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Haiku 5.5 的 Priority Tier 可用性 | 標題稱取代 Haiku 4.5 但 Priority Tier 未隨附；原文僅標題可讀 | MIXED Reality News（2026-10-07） | 細節未載，倚賴 Priority Tier 的流程升級前先向官方確認；見 [[entities/haiku-5-5]] |
 | 換代的實付成本 | Claude 4.7 起新 tokenizer 約多 30% token，牌價相同花費不同 | 官方定價頁（2026-08-29 查證） | 成本表在 [[#換代的實付成本：牌價相同不等於花費相同]]，遷移前用 `count_tokens` 量 |
 | Haiku 4.5 退役倒數 | 退役下限 2026-10-15（距 2026-10-11 剩 4 天），是下限非確定停用日；寫死 `claude-haiku-4-5` 的 agent 要改 | 官方 models overview（2026-10-03 查證） | 改用 Haiku 5.5，成本換算見 [[entities/haiku-5-5#實付成本]] |
+| Opus 5.5／Sonnet 5.5 是否轉 Legacy | 12-21 新代 5.6 發布，官方發布文本站摘要未見「預設」或「Legacy」字樣 | 本站查證（2026-12-22） | 待查證官方模型總覽頁；見 [[entities/opus-5-6]]、[[entities/sonnet-5-6]] |
 
 **表下細節**
 
@@ -229,8 +232,8 @@ Claude 家內選型看上方情境推薦；跨家比較（GLM、Qwen、Kimi 等�
 
 ## 相關實體
 
-- [[entities/fable-5]] · [[entities/opus-5-5]] · [[entities/opus-5]] · [[entities/opus-4-8]] · [[entities/opus-4-7]]
-- [[entities/sonnet-5-5]] · [[entities/sonnet-5]] · [[entities/haiku-5-5]] · [[entities/mythos]]
+- [[entities/fable-5]] · [[entities/opus-5-6]] · [[entities/opus-5-5]] · [[entities/opus-5]] · [[entities/opus-4-8]] · [[entities/opus-4-7]]
+- [[entities/sonnet-5-6]] · [[entities/sonnet-5-5]] · [[entities/sonnet-5]] · [[entities/haiku-5-5]] · [[entities/mythos]]
 - 功能熱度與升版建議：[[feature-radar]]
 - 定價細節：[[entities/pricing]]
 - [[topics/model-task-leaderboard]] — 各活榜單的原始排名與算分方式；本頁只把它換算成「你該用哪個」。
@@ -240,6 +243,7 @@ Claude 家內選型看上方情境推薦；跨家比較（GLM、Qwen、Kimi 等�
 
 **2026-12**
 
+- 2026-12-21：**Opus 5.6／Sonnet 5.6 發布**，官方稱改進優於 Opus 5.5／Sonnet 5.5、價格相同；是否正式接手預設地位待查證
 - 2026-12-08：**Sonnet 4.6 移出 chat／Cowork 模型選單**（Free／Pro／Max／Ultra；官方 11-24 預告）；API 仍 Active、最早 2027-02-17 退役，Claude Code、Team／Enterprise 不受影響
 
 **2026-11**

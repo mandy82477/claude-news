@@ -33,11 +33,11 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **最新動態**（2026-12-18）
-> - **Plans & Pricing 頁正式收錄 Claude Sheets，Whiteboards／Motion 不再標示「(beta)」**：對應官方同日公告兩者轉為正式發布
+> **最新動態**（2026-12-22）
+> - **「Holiday 2026 usage promotion」同日寫入兩份官方文件**：確認 2x 用量＋一次免費配額重置促銷已正式生效，但書內容未載
 
 ---
 
@@ -45,6 +45,7 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 
 官方已確認、會改到帳單的，新的在上；每條的現行規則住母頁，這裡只記什麼時候變。⚠️＝不必你操作就會改到帳單。
 
+- **12-22｜兩份官方文件同日新增「Holiday 2026 usage promotion」段落**：確認假期促銷（2x 用量＋配額重置）已正式生效，但書內容未載。見 [[entities/pricing#當前生效的計費規則]]
 - **12-18｜Plans & Pricing 頁 Whiteboards／Motion 不再標示「(beta)」，Claude Sheets 首度獨立列名**：對應官方同日公告兩者轉為正式發布，計費規則是否因此改動未載。見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **12-16｜Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落**：CRN 同日報導 reseller 方案亞洲首波上線，資格門檻、佣金與 reseller 地區清單均未載。見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **12-10｜Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：無獨立計費，用量算進既有方案上限——Pro、Max、Ultra、Team 名下使用都吃同一份既有額度，非額外配額。見 [[entities/pricing#我的方案現在有什麼]]
@@ -72,6 +73,14 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 ---
 
 ## 定價與促銷（模型定價、方案設計）
+
+#### 2026-12-22：「Holiday 2026 usage promotion」同日寫入兩份官方文件，確認假期促銷已正式生效
+
+- **Official Docs 異動（diff 偵測）**：《[How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)》字數 8768→8775，新增「Holiday 2026 usage promotion」段、移除「What is the Max plan?」段。
+- **同日另一份文件同步**：《[Claude Code May–August 2026 weekly limits promotion](https://support.claude.com/en/articles/15910845-claude-code-may-august-2026-weekly-limits-promotion)》字數 2895→2897，同步新增同名段落。
+- **對照既有紀錄**：此前僅見 Simon Willison 實測確認假期訂閱戶獲 2 倍用量與一次免費配額重置（見 [[entities/opus-5-6]] 12-21 條）；今日官方文件同步收錄，代表促銷已正式生效、非單一開發者實測或謠傳。
+- **同日媒體**：Notebookcheck 標題稱促銷「有但書」，但原文未附具體但書內容（Google News/Notebookcheck，2026-12-21）。
+- **未載**：促銷適用方案範圍、截止日、但書具體條件；段落完整文字未被抓取到。查證屬實後移入 [[entities/pricing#當前生效的計費規則]]，現已先行記一筆，經過留在本頁。
 
 #### 2026-12-18：Plans & Pricing 頁正式收錄 Claude Sheets、Claude Motion，Whiteboards／Motion 不再標示「(beta)」
 

@@ -31,13 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **最新動態**（2026-12-20）
-> - **反彈升溫**：HN 熱議推文（2408 分）稱 Anthropic「正威脅科學自由」，dumpclaude.com 同日上線；詳見 [[topics/claude-research-use-restrictions]]。
-> - **具體案例**：生醫博士後回報 Opus 5.5 拒寫生物相關程式碼（HN 1454 分），與研究限制是否同一機制未確認。
-> - **人才流失**：NPR 稱前員工指控公司重勝出輕安全；Nvidia 執行長 Huang 公開反對限制研究；詳見 [[topics/rsi-warnings-reactions#技術彙整]]。
+> **最新動態**（2026-12-22）
+> Axios 獨家稱 Anthropic 的「AI 暫停」實際上沒有真的放慢腳步，呼應同日官方公布速限等待期首輪試行心得（見 [[topics/rsi-company-disclosures]]）；僅標題可用，具體論據未見報導。
 ---
 
 ## 摘要
@@ -124,9 +122,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **2026-12-20，反彈規模升至本頁迄今最大**：HN 熱議推文衝上 2408 分、dumpclaude.com 上線；生醫博士後回報 Opus 5.5 拒答生物相關程式碼（HN 1454 分）。逐則見 [[topics/claude-research-use-restrictions]]
 
+- **2026-12-22，Axios：質疑「AI 暫停」並未真正放慢腳步**：單一來源、僅標題可用，與官方同日公布的速限等待期心得（見 [[topics/rsi-company-disclosures]]）同日並陳，詳見「## 技術彙整」
+
 ---
 
 ## 技術彙整
+
+### Axios 獨家：Anthropic 的「AI 暫停」實際上沒有真的放慢腳步（2026-12-22 新增，單一來源）
+
+- **揭露來源**：Google News／Axios（12-22 10:10 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：標題稱 Anthropic 所稱的「AI 暫停」實際上並未真正放慢其腳步；具體論據、對照指標與是否點名 11-30「預訓練延後六週」或今天官方公布的速限等待期心得（見 [[topics/rsi-company-disclosures#技術彙整]]）均未見報導
+- **與既有敘事的關係**：與本頁既有「批評與反彈」系列（Burry 稱減速呼籲「自利」、Vembu「監管俘獲」框架、12-19 TechCrunch「想放慢但華爾街押注加速」）同屬質疑 Anthropic 減速表態與其實際行為是否一致，首見直接以「暫停沒有真的放慢」為標題框架
+- **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低；具體論證依據未見報導
+- ❓ **待查證**（標 2026-12-22｜查 Axios、AI pause｜複 2027-01-05）｜**具體論據與對照指標**：僅標題可用，Axios 判定「沒有真的放慢」的依據、對照哪些指標，以及是否點名官方今天公布的速限心得均未見報導
 
 ### Claude 用於 AI 研究的限制：本頁迄今最大規模反彈（2026-12-19～12-20，HN 最高 2408 分）
 
@@ -465,6 +473,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12 時序
+
+#### 2026-12-22
+- **[新增，單一來源，僅標題] Axios：Anthropic 的「AI 暫停」實際上沒有真的放慢腳步**：具體論據未見報導，呼應同日官方速限等待期心得與既有「言行不一」批評系列，詳見「## 技術彙整」
 
 #### 2026-12-20
 - **[新增，2408 分] Hacker News：熱議推文稱 Anthropic「正威脅科學自由」；dumpclaude.com 同日上線**：TechCrunch 等同步追問，詳見 [[topics/claude-research-use-restrictions]]

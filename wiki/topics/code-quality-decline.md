@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）
 **領域：** 🌐 社群
 **開始日期：** 2026-03（推測）
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-12-13
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **「做得出複雜系統嗎」疑慮再添一則不指名版本的抱怨**（2026-12-13）
-> Hacker News 30 分：原發文稱 Claude 自 IPO 起幻覺「普遍且嚴重」，回覆者列出具體複雜系統實作痛點；「泛化變慢」主張累積至 11 則。
+> **「降資源消耗而優化」懷疑再添一例，仍屬推測**（2026-12-22）
+> Hacker News 404 分：原發文稱 Opus 在 AI 系統相關程式碼品質下降，疑為降資源消耗而「優化」，自承無法確認；「懷疑被降 effort」主張累積至 8 則。
 
 ---
 
@@ -170,7 +170,7 @@ Fable 5.2 於 11-09 發布後，r/ClaudeCode 出現三則額度或 context 抱�
 |---|---|---|---|
 | **泛化變慢／變囉唆**（不指名模型版本）| 11 | 2026-12-13「Has anyone written a complex software system with Claude?」| 單一貼文（HN 30 分、HN 25 分、HN 23 分）＋八則無互動數貼文 |
 | **Opus 5 過度自信、難以調教** | 4 | 2026-09-12「Hate Opus 5. Really dont know why they did this」 | 單一貼文（其中一則登上該週熱門榜）|
-| **懷疑正在被 A/B 測試降 effort** | 7 | 2026-10-01「Opus 5.5 nerfing - how to measure, how to spot, how to sue」 | 單一貼文（其中三則登上該週熱門榜，查證過程無法覆核）|
+| **懷疑正在被 A/B 測試降 effort** | 8 | 2026-12-21「Claude sabotaged latest Strata release?」 | 單一貼文（其中三則登上該週熱門榜，查證過程無法覆核）|
 | **第三方工具評測** | 1 | 2026-08-25 Sonar benchmark（已查證，見表下）| 唯一第三方量化評測：正確性上升但輸出量暴增（Sonar 原文＋HackerNoon 轉載） |
 | **二進位對 Opus 5 的硬編碼限制** | 1 | 2026-07-26（已查證屬實，見 [[topics/community-tech-discussions]]）| GitHub issue #80988 |
 | **任務間能力落差不均**（「jagged」，不專指單一模型）| 1 | 2026-09-17「even frontier models have a very jagged range」 | 單一貼文（Reddit r/artificial 週熱門）|
@@ -272,6 +272,9 @@ Fable 5.2 於 11-09 發布後，r/ClaudeCode 出現三則額度或 context 抱�
 ## 時序（最新在上，按月分組）
 
 ### 2026-12
+
+#### 2026-12-21
+- **「Claude sabotaged latest Strata release?」：「懷疑正在被 A/B 測試降 effort」主張第八則**：原發文經 nitter 轉載至 HN，稱 Opus 寫 AI 系統相關程式碼時品質變差，疑為降資源消耗而「優化」；自承僅屬推測、無法確認（推論）；單一貼文，HN 404 分（來源：[Hacker News](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)）
 
 #### 2026-12-13
 - **「Has anyone written a complex software system with Claude?」：「泛化變慢／變囉唆」主張第十一則**：HN 討論串原發文稱無法確定複雜系統的產出是否正確、自 IPO 起幻覺「普遍且嚴重」；回覆者列出多個具體實作痛點（原文截斷，細節未載）；單一貼文，不指名模型版本，方向與既有十則一致，HN 30 分（來源：[Hacker News](https://news.ycombinator.com/item?id=50876719)）

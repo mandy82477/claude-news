@@ -32,25 +32,25 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **更新頻率：** 每日（有新版本才有新料；Claude Code 近期約一天一版）
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 **蒐集邊界：** 每個新版本出貨後，比對程式本體裡新增與消失的 `CLAUDE_CODE_*` 旗標名稱（每版一次）。只看得到名字，看不到行為；逾時、識別碼一類的設定旗標不列。官方態度靠 issue、文件、changelog 的既有監看；社群反應靠本站已抓進來的 HN、Reddit、issue 摘要對名字。名字本身不是承諾。
 
 > **本頁是什麼**（快照 2026-09-16）
 > 出貨的 Claude Code 程式本體裡先出現、還沒有任何公告的功能旗標。旗標在這裡分四階：出現在 build、有人談論、官方承認、已出貨或已移除。**每往上一階都要證據連結**，沒證據就停在第一階，讀者一看就知道那只是名字。起因：`CLAUDE_CODE_ENABLE_FUNCTION_HOOKS` 在 09-04 的 build 就有了，官方 09-09 才在 issue 承諾出貨並更名 Claude Mods，changelog 到 09-14 仍未提——build 是實驗功能最早露臉的地方，changelog 是最晚的。
 
-> **最新動態**（2026-12-20）
-> 三個旗標有官方文件或公告載明用途、升到第 3 階：`AUTO_MODE_SERVER`（2027-02-16 起設 0 不再生效）、`ENABLE_DEPRECATED_ADVISOR`（advisor 關閉後設 1 續用）、新列入的 `EXPERIMENTAL_MCP_EVENTS`（設 1 開啟 MCP 事件 beta）。
+> **最新動態**（2026-12-22）
+> 2.1.355 旗標清單連續第八版異常（自 2.1.353 起）：8 候選中僅 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS` 1 名清晰可辨入表，其餘黏連泛用建置環境變數（`CARGO_*`、`NPM_CONFIG_*`、`RUBYOPT` 等）且混入已知舊名 `MCP_SERVE_ENABLED_PLUGINS`。
 
 ---
 
 ## 摘要
 
+- **build flags 原始資料連續八版異常（2.1.341～2.1.355，12-10～12-22）**：2.1.355 這版 8 候選僅 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS` 1 名清晰可辨入表，餘大半黏連泛用建置環境變數不入表，詳見時序。
 - **三旗標升 3 階（12-20）**：`AUTO_MODE_SERVER`、`ENABLE_DEPRECATED_ADVISOR` 與新列入的 `EXPERIMENTAL_MCP_EVENTS` 皆有官方文件或公告載明用途，詳見追蹤表與時序。
 - **`CLAUDE_CODE_DISABLE_MCP_TASKS` 升三階（12-18）**：官方 12-14 公告 MCP Tasks 進入 Managed Agents beta，可跑背景任務最長 24 小時；旗標名吻合，首見 2.1.317，暫不升第 4 階。
-- **build flags 原始資料連續七版異常（2.1.341～2.1.353，12-10～12-18）**：名稱黏連，2.1.353 這版 9 候選僅 `CLAUDE_CODE_AGENT_VIEW_RELAUNCH`、`CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR` 兩名清晰可辨入表，餘大半不列入追蹤表，詳見時序。
 - **2.1.337（12-06）新增 11 個第一階候選旗標**（名單見追蹤表），無代號旗標；消失 3 個 artifact 旗標：`ARTIFACT_PREVIEW_EMULATOR` 列 4 階，另 2 個首見早於追蹤範圍、未單獨列表；僅命中來源自身，暫不升二階。
-- **追蹤表現況**：333 個旗標在第一階（只有名字）、9 個在第三階（官方承認，如 `DISABLE_SHIP` 對上 Claude Ship）、18 個在第四階。
+- **追蹤表現況**：334 個旗標在第一階（只有名字）、9 個在第三階（官方承認，如 `DISABLE_SHIP` 對上 Claude Ship）、18 個在第四階。
 - **第四階已出貨**：`ENABLE_FUNCTION_HOOKS`（v2.1.287，產品名 [[entities/claude-mods|Claude Mods]]）、`DISABLE_WEB_FETCH`（v2.1.285）、`DISABLE_STRUCTURED_OUTPUTS`（v2.1.288）；其餘為旗標從 build 消失。每版逐筆異動見「時序」。
 - 第一階的「官方態度」「社群反應」兩欄空白代表本站來源裡還沒有證據，不代表沒有。
 
@@ -67,6 +67,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 旗標 | 首見 | 階 | 官方態度（證據） | 社群反應（證據） | 最後動靜 |
 |---|---|---|---|---|---|
+| `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS` | 2.1.355（12-22） | 1 | — | — | 2.1.355 仍在（比對日 12-22） |
 | `CLAUDE_CODE_AGENT_VIEW_RELAUNCH` | 2.1.353（12-18） | 1 | — | — | 2.1.353 仍在（比對日 12-18） |
 | `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR` | 2.1.353（12-18） | 3 | [advisor 文件](https://code.claude.com/docs/en/advisor.md)：advisor 2027-01 起關閉，設 `1` 可續用（需 v2.1.353+）；[指令總表](https://code.claude.com/docs/en/commands.md)載 `/advisor` 已棄用 | — | 12-20 官方文件確認用途 |
 | `CLAUDE_CODE_ASK_BEFORE_CLOUD_UPLOAD` | 2.1.352（12-17） | 1 | — | — | 2.1.352 仍在（比對日 12-17） |
@@ -510,6 +511,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |---|---|
+| 2026-12-22 | 2.1.355 旗標清單連續第八版異常：8 候選僅 `COORDINATOR_EXTRA_TOOLS` 1 名清晰入表，餘黏連泛用建置環境變數且混入已知舊名 `MCP_SERVE_ENABLED_PLUGINS` |
 | 2026-12-20 | `AUTO_MODE_SERVER`、`ENABLE_DEPRECATED_ADVISOR` 依官方文件升 3 階；依官方 12-15 公告補列 `EXPERIMENTAL_MCP_EVENTS` |
 | 2026-12-18 | 2.1.353 旗標清單連續第七版異常：9 候選中 2 名清晰可辨（`AGENT_VIEW_RELAUNCH`、`ENABLE_DEPRECATED_ADVISOR`）入表，其餘黏連混入泛用環境變數名 |
 | 2026-12-18 | `DISABLE_MCP_TASKS` 升 3 階：官方 12-14 公告 MCP Tasks beta；2.1.352 旗標清單異常，僅 1 名清晰入表 |

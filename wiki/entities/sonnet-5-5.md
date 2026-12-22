@@ -27,27 +27,29 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Sonnet 5.5
 
 **類型：** model
-**狀態：** active（現行 Sonnet；取代 [[entities/sonnet-5|Sonnet 5]] 成為 Anthropic API 預設，Sonnet 5 官方已列 Legacy，見 [[entities/sonnet-5]]）
+**狀態：** active（[[entities/sonnet-5-6|Sonnet 5.6]] 已於 2026-12-21 發布；5.5 是否同步改列 Legacy 待查證）
 **領域：** 🤖 模型
 **別名：** claude-sonnet-5-5
 **首次出現：** 2026-09-28
-**最後更新：** 2026-11-16
-**最後新聞更新：** 2026-11-16
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **穩定性事件**（2026-11-16）
-> Sonnet 5.5 與 [[entities/fable-5|Fable 5.2]] 錯誤率升高，07:32–09:04 UTC（約 1.5 小時）已解決，另波及 claude.ai／API／Code／Cowork。
+> **Sonnet 5.6 正式發布**（2026-12-22）
+> Anthropic 12-21 發布 [[entities/sonnet-5-6|Sonnet 5.6]]，與 Opus 5.6 同日上線，稱改進優於本頁模型、價格相同；完整內容見該頁。
 
 ---
 
 ## 現況
 
-**2026-09-28 最新**：Anthropic 發布 Claude Sonnet 5.5（API ID `claude-sonnet-5-5`），為 Claude 5.5 家族第二款模型（首款為 09-22 發布的 [[entities/opus-5-5|Opus 5.5]]）。官方稱較 Sonnet 5「明顯升級」：速度快逾 30%、多數工作成本省最多 30%（[官方發布文](https://www.anthropic.com/claude-sonnet-5-5)，2026-09-28）。隨 Claude Code v2.1.284 更新，Sonnet 5.5 成為 **Anthropic API 預設 Sonnet 模型**；它是 `sonnet` 別名的目標、並非 Claude Code 的 `default`（官方 [model-config](https://code.claude.com/docs/en/model-config) 列 `default` 為 Opus 5.5，2026-11-14 查證）；[[entities/sonnet-5|Sonnet 5]] 自 2026-10-10 起官方已列 Legacy，見 [[entities/sonnet-5]]（[GitHub v2.1.284](https://github.com/anthropics/claude-code/releases/tag/v2.1.284)，2026-09-28）。
+**2026-12-22 最新**：Anthropic 於 12-21 發布 [[entities/sonnet-5-6|Sonnet 5.6]]，與 [[entities/opus-5-6|Opus 5.6]] 同批上線，官方稱改進優於本頁模型、價格相同；完整發布內容見該頁。
+
+❓ **待查證**（標 2026-12-22｜查 Sonnet 5.6、claude-sonnet-5-6｜查 Legacy）｜**Sonnet 5.5 是否同步改列 Legacy**：官方發布文本站摘要未見 Sonnet 5.5 狀態變更字樣，待查證官方模型總覽頁。
+
+Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款為 Opus 5.5），取代 [[entities/sonnet-5|Sonnet 5]] 成為 Anthropic API 預設 Sonnet；官方稱較 Sonnet 5「明顯升級」：速度快逾 30%、多數工作成本省最多 30%（[官方發布文](https://www.anthropic.com/claude-sonnet-5-5)；[GitHub v2.1.284](https://github.com/anthropics/claude-code/releases/tag/v2.1.284)，2026-09-28）。
 
 官方定位：Opus 5.5 面向需審慎判斷的複雜工作，Sonnet 5.5 專攻「界定清楚的日常任務」——修 bug、產出文件／簡報／試算表，並對設計細節敏銳；**Claude Haiku 5.5**（面向高流量、成本敏感場景）已於 2026-10-07 發布，加入 5.5 家族，細節見 [[entities/haiku-5-5]]。
 
 定價見 [[entities/pricing]]（無依方案分層），這份工作該用哪個模型見 [[topics/model-comparison]]。
-
-自 2026-11-16 起無新動態（2026-12-12 核）；現行 Sonnet 仍是本代，停滯表示近四週沒有新增事實。
 
 ---
 
@@ -136,6 +138,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
+- [[entities/sonnet-5-6]] — 新代，2026-12-21 發布，是否接手本頁預設地位待查證
 - [[entities/sonnet-5]] — 前代，官方已列 Legacy，現況追蹤於此頁
 - [[entities/opus-5-5]] — 同 5.5 家族首款模型，發布於 09-22
 - [[entities/fable-5]] — 現行旗艦，5.5 家族外的最高階公開模型
@@ -163,6 +166,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > 表格是索引，每一則的完整說明與來源在下方。
 
+**2026-12**
+
+| 日期 | 事件 |
+|------|------|
+| 2026-12-21 | [[entities/sonnet-5-6\|Sonnet 5.6]] 正式發布，與 Opus 5.6 同日上線，官方稱改進優於本頁模型、價格相同 |
+
+**2026-11（含更早）**
+
 | 日期 | 事件 |
 |------|------|
 | 2026-11-16 | Anthropic Status：Sonnet 5.5 與 Fable 5.2 同批錯誤率升高，07:32–09:04 UTC（約 1.5 小時）已解決 |
@@ -174,6 +185,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **歷史記錄細節**
 
+- **2026-12-21**：Anthropic 發布 [[entities/sonnet-5-6|Sonnet 5.6]]，與 [[entities/opus-5-6|Opus 5.6]] 同批上線；官方稱改進優於本頁模型、價格相同（Simon Willison 確認）。完整內容見 [[entities/sonnet-5-6]]（Anthropic Changelog，2026-12-21）。
 - **2026-11-16**：Anthropic Status 通報 Sonnet 5.5 與 [[entities/fable-5|Fable 5.2]] 同批錯誤率升高，07:32–09:04 UTC（約 1.5 小時）已解決，另波及 claude.ai／API／Code／Cowork（[Anthropic Status](https://status.claude.com/incidents/r1b4f9bbnsx1)，2026-11-16）
 - **2026-10-25**：Anthropic Status 通報 Sonnet 5.5 等多款模型錯誤率升高，06:05–06:35 UTC（約 30 分鐘），07:53 UTC 已解決；受影響模型清單未完整列出。同日另有一起獨立事件影響 Fable 5.1，見 [[entities/fable-5]]（[Anthropic Status](https://status.claude.com/incidents/334jvgbrc4ff)，2026-10-25）
 - **2026-10-01**：mixed-news.com 報導稱使用者在未主動輸入特定內容的情況下，Sonnet 5.5 工作階段也可能被自動降回 Sonnet 5；觸發條件、影響範圍與是否可關閉均未見報導，僅標題可讀，不採信推算（[mixed-news.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBFcVJCd0NrVEZkeDZxTHJsakdDWXJXRVZ4NzVTNTJ5VjhFV0pOZVhsajYtRXR1cERpOWdaZ0lLeXYxQk16T3VORE4ybVVFdUsyemVrUmFTNi13Y2M1SHF1a055M0l4TVlHaEZGdkFuc3JmSkVPX2VZa0owQ2RrQVE?oc=5)，2026-10-01）

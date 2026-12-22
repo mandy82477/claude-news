@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 
-> **新增影片理解工具：`/watch` 指令讓 Claude 看 YouTube／Loom／MP4 並附時間戳記回答**（2026-12-20）
-> clipy-recorder/claude-watch-video：免帳號，於 Claude Code（或 Codex、Cursor）內用 `/watch` 指令讀影片並回答問題，答案附時間戳記；GitHub Search 515 星。
+> **外掛讓 Pi／Claude Code／OpenCode 遇拒絕回應自動換模型**（2026-12-22）
+> day50-dev/unrefuse：撞到模型拒絕回應時自動切換到其他模型或 harness 續跑，Hacker News 79 分（3 個來源）。
 
 ---
 
@@ -59,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### day50-dev/unrefuse：Pi、Claude Code 與 OpenCode 外掛，遇到拒絕回應時自動切換至其他模型或 harness（2026-12-22）
+
+- **主線：** —
+- **核心模式：** 外掛讓 Pi、Claude Code 與 OpenCode 在遇到模型拒絕回應（guardrail 誤殺、refusal）時，自動切換到其他模型或 harness 續跑，不中斷任務；Hacker News 79 分（3 個來源）。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「依拒絕事件觸發跨工具切換」的取向——既有做法多接外部服務或資料來源，本則是在三個 coding agent harness 之間依「被拒絕」這個事件自動轉移任務；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** Hacker News 79 分、3 個來源，具名作者第一手發布；討論串有留言稱「拒絕本身才是最好的結果，最壞的是默默把程式碼寫爛」，呼應安全防護誤殺引發的不滿（[[topics/community-tech-discussions]]）；切換後任務與 context 連續性如何維持未見報導（細節未載）。
+- **來源：** Hacker News（3 個來源）；[GitHub](https://github.com/day50-dev/unrefuse)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### clipy-recorder/claude-watch-video：讓 Claude 在 Claude Code（或 Codex、Cursor）內用 `/watch` 指令看 YouTube／Loom／MP4，答案附時間戳記（2026-12-20）
 

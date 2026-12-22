@@ -32,12 +32,12 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-20）
-> - **《How do usage and length limits work?》新增「What is the Ultra plan?」專節**：查證後確認該節僅連結既有 Ultra 方案說明頁，未內嵌新規則文字；頁面本身仍重申「驗證 Ultra 帳號無 5 小時上限」，與 [[entities/pricing#方案細節]] 既有記載一致，非新增規則。同日移除舊版 Fable 5.2 上市優惠段落。詳見 [[entities/pricing#當前生效的計費規則]]
+> **最新計費政策異動**（2026-12-22）
+> - **「Holiday 2026 usage promotion」同日寫入兩份官方文件**：《How do usage and length limits work?》《Claude Code May–August 2026 weekly limits promotion》新增同名段落，確認此前僅 Simon Willison 實測確認的假期促銷（2x 用量＋一次免費配額重置）已正式生效；官方段落完整文字未附，但書內容未載。詳見 [[entities/pricing#當前生效的計費規則]]
 
 ## 現況
 
@@ -132,6 +132,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 | 模型 | Input / Output per Mtok | 備注 |
 |------|------|------|
+| Claude Opus 5.6 | **$4 / $20**（與前代相同，Simon Willison 確認，2026-12-21） | 2026-12-21 發布，能力見 [[entities/opus-5-6]]；Fast mode 可用通路含 Google Cloud（Anthropic 代管），逐字牌價未附（官方定價文件 diff，2026-12-22） |
 | Claude Opus 5.5 | **$4 / $20** | 2026-09-22 發布，較 Opus 5 執行成本省 40%；快取讀取 5%（$0.20/Mtok），Batch 5 折。Opus 5、Fable 5 列為 legacy（[官方](https://www.anthropic.com/claude-opus-5-5)） |
 | Claude Sonnet 5.5 | **$2 / $10** | 2026-09-28 上線，取代 Sonnet 5 為 Claude Code／API 預設；支援 1M context，快取讀取 $0.10/Mtok；Batch 半價 $1／$5，無方案分層（10-17 [官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)查證） |
 | Claude Sonnet 5 | $2 / $10 | **標準定價**：$2/$10 永久化（2026-08-10）；2026-09-28 起預設改為 Sonnet 5.5（同價），Sonnet 5 仍可用 |
@@ -187,6 +188,8 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
+- **✅ 2026-12-22 官方文件 diff｜「Holiday 2026 usage promotion」正式寫入說明中心**：兩份官方文件同日新增同名段落，確認 2x 用量＋一次免費配額重置促銷已生效、非謠傳；完整規則見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]（diff，2026-12-22）
+  - ❓ **待查證**（標 2026-12-22｜查 Holiday 2026 usage promotion、促銷但書）｜**促銷但書內容**：僅見段落標題，Notebookcheck 標題稱「有但書」，具體條件未見
 - **✅ 2026-12-20 查證｜Claude Code 提示快取預設時長依付款方式而不同，停頓超過就要重建快取**：主對話在訂閱額度內預設 1 小時；用 API key、雲端供應商或動用 usage credits 時預設 5 分鐘（[官方 prompt-caching 文件](https://code.claude.com/docs/en/prompt-caching)，2026-12-20）
   - **怎麼延長**：API key 使用者可設 `promptCacheTtl` 為 `1h`（需 v2.1.242 以上，快取寫入費率較高），或用環境變數 `CLAUDE_CODE_PROMPT_CACHE_TTL`；子 agent 的快取時長另有設定，見 [[entities/claude-code-known-issues]]
   - **規模只有單一廠商數字**：LLM 閘道商 Requesty 稱 30 天 coding agent 流量中，停頓後重建快取占 Claude 帳單 23.1%、GPT 為 9.3%；8 分鐘停頓讓 21 萬 token 的 Opus 5.5 對話由 $0.04 讀取變 $1.05 寫入（[Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)，2026-12-01，未獨立複現）

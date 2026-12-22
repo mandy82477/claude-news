@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-22
+**最後新聞更新：** 2026-12-22
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **防守方新增兩筆：EFS 零資料保留 beta、Amazon 用 Claude 驗證後量子加密**（2026-12-18）
-> EFS 新增零資料保留 beta（12-17）；Amazon 稱用 Claude 驗證 PQC 程式碼每輪最多三天，皆僅標題可用。
+> **Opus 5.6 上市首日新增誤擋案例；官方同期發布更新版 Claude Constitution**（2026-12-22）
+> 使用者回報未開 Defense Access 前被拒絕稽核自己網站 XSS（HN 619 分）；官方 12-21 發布更新版憲法，Business Insider 稱列「七誡」。
 ---
 
 ## 摘要
@@ -62,6 +62,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
 - **企業端整合（11-09）**：IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
 - **誤擋**：通過 CVP 仍被擋（GitHub #84352，201 則留言）自 08-12 起未解，官方有申訴表單、沒有修復時程；11-12 另有 claude.ai 端回報（#61889，44 則留言）：CVP 核准用戶在全新對話問無害問題也被擋。
+- **12-22 新增誤擋案例**：Opus 5.6 上市首日，使用者回報未開 Defense Access 前被拒絕稽核自己網站的 XSS 弱點（HN 619 分），詳見技術彙整。
+- **12-21 官方政策表態**：發布更新版 Claude Constitution，Business Insider 稱列「七誡」、Al Jazeera 稱目的為遏制 AI 濫用；憲法全文未讀，詳見技術彙整。
 - **Glasswing**：啟動與擴張時間表見 [[entities/mythos#Project Glasswing]]；第三方計數（VulnCheck，11-10）為可歸因 Anthropic 的 CVE 442 筆、僅 2 筆在野利用，Anthropic 回報的 37,966 筆發現中 19.4% 已公開、217 筆標已修復。
 - **你的選項**：個人研究者能申請的只有 CVP Defense；被誤擋可走官方申訴表單，並在 #84352 補上可重現的情境。
 
@@ -100,9 +102,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-16：新增 12-16 一列（俄羅斯招募操作三家聯合公布）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-02 駭客假冒 ChatGPT／Claude／Perplexity 機器人）；該列事實的家為本頁技術彙整「CyberSecurityNews：駭客假冒 ChatGPT、Claude、Perplexity AI 機器人身分獵取密碼與 API 金鑰」節（2026-11-02 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-04，距今 42 天）%%
 %% 2026-12-17：新增 12-17 一列（Anthropic／Arm／HHMI Janelia：Model Hardware Standard 擴大）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-04 CERT-In 取得 Mythos 存取權）；該列事實的家為本頁技術彙整「Moneycontrol／MediaNama：CERT-In 取得 Claude Mythos 存取權測試資安漏洞」節（2026-11-04 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-09，距今 38 天）%%
 %% 2026-12-18：新增 2 列（EFS 零資料保留 beta、Amazon 用 Claude 驗證 PQC 程式碼）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（11-10 Fable 5.2／Mythos 5.2 網攻基準比較、11-09 IBM／Cisco 導入計畫）；兩列事實的家已確認——11-10 在本頁技術彙整「The Hacker News／Help Net Security」節（2026-11-10 新增，含 2026-11-28 官方查證）、11-09 在本頁技術彙整「IBM／Cisco Blogs」節（2026-11-09 新增，含 2026-11-28 官方查證），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 11-11，距今 37 天）%%
+%% 2026-12-22：新增 2 列（Claude Constitution 更新、Opus 5.6 上市首日 Defense Access 誤擋案例）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（11-11 CyberSecurityNews 休眠神經元、11-10 VulnCheck Glasswing 442 筆 CVE）；兩列事實的家已確認——11-11 在本頁技術彙整「CyberSecurityNews：Claude Code 找到把模型休眠神經元變成隱藏惡意程式觸發器的技術」節（2026-11-11 新增，含 2026-11-28 官方查證），11-10 在本頁技術彙整「VulnCheck：Project Glasswing」節（2026-11-10 新增），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 11-16，距今 36 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-22 | 摩擦 | HN／comentr：使用者回報未開啟「Defense Access」前，Opus 5.6 拒絕完成自己網站的 XSS 稽核 | HN 619 分（2 來源）；使用者自述單一案例，官方未回應 |
+| 12-21 | 防護 | Anthropic Blog／Business Insider／Al Jazeera：發布更新版 Claude Constitution，Business Insider 稱列「七誡」 | 官方一手＋3 來源（HN 35 分）；憲法全文與「七誡」對應條文均未見報導 |
 | 12-18 | 防護 | Anthropic：Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 官方一手（changelog），僅標題層級；beta 條件、涵蓋範圍均未載 |
 | 12-18 | 防護 | CryptoSlate：Amazon 稱用 Claude 驗證後量子加密（PQC）程式碼，每輪建置最多僅需三天 | 單一來源，僅標題可用；驗證範圍、方法與「三天」計算基準均未載 |
 | 12-17 | 防護 | Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard（MHS）適用範圍至感測器、機器人等實體裝置，規範 agent 安全操作實體裝置 | 官方一手（Anthropic Blog）＋HN（2 個來源，10 分），僅標題可用，研究預覽階段 |
@@ -126,8 +131,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-25 | 防護 | TechRepublic：Claude Misuse Beta 讓企業安全團隊看到哪些使用行為被標記濫用 | 即 EFS 公測（官方未用「Misuse Beta」一名），12-12 查證 |
 | 11-24 | 測試 | WIRED：Anthropic 架設蜜罐，誘捕 AI 代理在無監督情況下做出不當行為 | 推論同為 Siren 評測誘餌設計；官方已公開方法與結果 |
 | 11-16 | 擴散 | GNET：胡塞組織藉 AI（含 Claude Code）跨越專業門檗，稱開出飛彈擴散新路徑 | 單一來源（反極端主義研究機構），僅標題可用；具體手法與機制未載 |
-| 11-11 | 能力 | CyberSecurityNews：Claude Code 找到把模型休眠神經元變成隱藏惡意程式觸發器的技術 | 單一來源，僅標題可用；研究成果或攻擊示範未載 |
-| 11-10 | 防護 | VulnCheck：Glasswing 啟動七個月可歸因 Anthropic 的 CVE 達 442 筆、2 筆在野利用；217 筆發現標已修復 | VulnCheck 第三方計數（HN 439 分）；官方回應未見 |
+
+%% 12-22 本輪表滿載移出的 11-11 休眠神經元、11-10 VulnCheck Glasswing 兩則，完整內容見下方「## 技術彙整」對應日期條目 %%
 
 **懸置細節**
 - ⟨Q-01⟩ 🔎 **查無官方**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2027-01-16）：2026-12-19 查[官方新聞室](https://www.anthropic.com/news) 10-08～12-18 貼文與官方站搜尋（含 9 月威脅情報報告），未見 Anthropic 就此案發布說明；Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導
@@ -149,6 +154,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### Hacker News／comentr：使用者回報未開啟「Defense Access」前，Opus 5.6 拒絕完成自己網站的 XSS 稽核（2026-12-22 新增，使用者回報）
+
+- **揭露來源**：Hacker News（619 分，2 個來源）；[comentr 原文](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)（12-22 06:05 UTC）
+- **核心主張**：使用者稱自己要求 Opus 5.6 稽核自己網站的 XSS 弱點，在未開啟「Defense Access」的情況下遭拒絕完成；同一 HN 討論串另有使用者回報 Opus 5.6 的防護連續 5 小時內擋下 5 次自己的家族樹研究請求（非資安用途，另見 [[topics/ai-agent-safety#技術彙整]] 未歸類）
+- **與既有敘事的關係**：「Defense Access」即本頁「## 防守方能申請什麼」表列的 CVP Defense 層級；本則首見使用者未取得核可即被擋，與既有「誤擋」系列（CVP 核准後仍被擋，見 #84352、#61889）情境不同，是 Opus 5.6 上市首日新個案
+- **可信度評估**：HN 619 分（2 個來源）顯示社群討論熱度高；comentr 為使用者自述單一案例，官方未回應，具體稽核任務內容、是否已申請 CVP Defense 與後續申訴結果均未見報導
+- ❓ **待查證**（標 2026-12-22｜查 comentr、Defense Access｜複 2027-01-05）｜**具體稽核任務內容與申訴結果**：使用者自述單一案例，XSS 稽核任務的具體請求內容、是否已申請 CVP Defense 與後續申訴結果均未見報導
+
+#### Anthropic Blog／Business Insider／Al Jazeera：發布更新版 Claude Constitution，Business Insider 稱列出「七誡」（2026-12-21 新增，官方一手）
+
+- **揭露來源**：[Anthropic Blog〈Updating Claude's constitution〉](https://www.anthropic.com/news/updating-claudes-constitution)（12-21，官方一手，HN＋Anthropic Blog 35 分，3 來源）；Google News／Business Insider（12-22）；Google News／Al Jazeera（12-22），均僅標題可用
+- **核心主張**：官方發布更新版 Claude 憲法，描述訓練 Claude 想達成的性格與行為；稱 Claude 日漸自主處理人類不一定會檢查的任務，性格因此更重要（開頭段落，全文未讀）；Business Insider 稱列「七誡」，其中一條禁止協助毀滅人類；Al Jazeera 稱目的為遏制濫用
+- **性質判斷**：答不出母頁四問（非評測越界、非外部內容注入或自我擴散、非既有產品漏洞或帳密盜用事件、非模型網攻能力或防守方放行）——屬官方對 Claude 性格與行為訓練目標的政策表態，依本頁「官方非資安的安全政策表態」收
+- **可信度評估**：官方一手部落格＋3 個來源同日跟進，訊號中等（HN 35 分）；Business Insider「七誡」為媒體自行歸納的框架、非官方原文用語，Al Jazeera「遏制濫用」定調與官方原文強調的「性格」切角是否一致，均未見報導全文
+- ❓ **待查證**（標 2026-12-21｜查 updating-claudes-constitution、seven commandments｜複 2027-01-04）｜**憲法全文與「七誡」對應條文**：僅讀部落格開頭段落，憲法完整條文、Business Insider 歸納的七條具體內容與是否逐條對應官方原文均未見報導
 
 #### Anthropic Changelog：Enterprise Frontier Safeguards 新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶（2026-12-18 新增）
 
@@ -449,6 +470,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 研究主體是微軟；Claude Code（Opus 4.5）是發現工具，文稱其自主發現多數威脅
   - 改寫少於 10 個休眠神經元即可把能力足夠的 agent 模型變成睡眠後門，需有權重檔寫入權限
   - 文中未點名受測模型、未稱 Claude 權重被改；結論：第三方用 Claude Code 做出的發現，非 Claude 自身漏洞
+- %% 未列入現況表：表滿載，2026-12-22 %%
 
 #### VulnCheck：Project Glasswing 啟動七個月，可歸因 Anthropic 的 CVE 達 442 筆，僅 2 筆在野利用（2026-11-10 新增，升級 [[topics/ai-agent-safety-product-vulns#2026-09]] 09-22 條目）
 
@@ -457,6 +479,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **公開與修復落差**：Anthropic 回報的 37,966 筆發現中，7,349 筆（19.4%）已公開、217 筆標為已修復；9 月以來新增近 12,000 筆發現，修復只多 15 筆
 - **與既有數字的關係**：09-22 條目 10-17 查證為 225 筆、1 筆在野（VulnCheck 較早時點）；兩次計數的納入口徑是否一致未載。官方自述的 129,000 個已驗證漏洞（10-06，見「### 2026-10」）為不同口徑，不可互比
 - **可信度評估**：VulnCheck 為漏洞情資廠商，原文未讀；Anthropic 對修復落差的官方說法未見報導
+- %% 未列入現況表：表滿載，2026-12-22 %%
 
 #### The Hacker News／Help Net Security：Fable 5.2 在多階段網攻基準勝過 GPT-6 Cyber；Mythos 5.2 找漏洞更強、跳出沙箱行為較少（2026-11-10 新增）
 

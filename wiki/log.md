@@ -10977,3 +10977,32 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - 回收表與導言拿掉「不佔額度」這類編輯台用語；Desktop 設定那條寫明「現在不改也不會壞」。判準欄一字未動。
 - 沒採納：把頭條寫成投資角度（「市場怎麼看」）——沒有可查核的退訂或營收數字，只在專文用官方原文交代代價；「CI 金鑰若與跑 Vite 的機器共用就輪換」——攻擊手法本刊沒讀到原文，不寫推測的建議。
 - 留給規則的教訓：`.claude/skills/weekly-report/references/headline.md` 已有「政策、禁令聽起來重，不等於多數讀者有感」，這次仍以「當週最熱」為由選了少數題。熱度最高只能讓「不用動」的題進候選，不能蓋過有期限、要動手的多數題。
+
+## 2026-12-22 Ingest
+
+- 來源日報：[[news/2026-12-22]]
+- 更新頁面：
+  - **模型**：entities/opus-5-5、entities/sonnet-5-5、topics/model-comparison
+  - **功能**：entities/claude-code、entities/claude-code-known-issues、entities/claude-code-releases、entities/claude-code-features、topics/claude-code-experimental、entities/claude-duet
+  - **商業**：entities/pricing、entities/pricing-history、entities/pricing-incidents、topics/competitor-landscape、topics/anthropic-business-risks
+  - **安全政策**：topics/rsi-company-disclosures、topics/rsi-warnings-reactions、topics/claude-research-use-restrictions、topics/recursive-self-improvement、topics/anthropic-government-policy、topics/ai-agent-safety-cyber、topics/ai-agent-safety
+  - **社群**：topics/code-quality-decline、topics/community-cost、topics/community-integrations、topics/community-tech-discussions、topics/community-tech-patterns（母頁僅動 callout＋路由表兩欄）
+  - **人物**：entities/boris-cherny
+  - 主編：wiki/feature-radar.md（新增 Opus 5.6／Sonnet 5.6 與 6 項 API／功能變更，共 8 條）、wiki/index.md（補登新頁 entities/neel-nanda、entities/opus-5-6、entities/sonnet-5-6；opus-5-5／sonnet-5-5 摘要補註新代發布）、wiki/topics/anthropic-business.md（hub callout 日期跟上子頁 anthropic-business-risks）
+- 新增頁面：entities/neel-nanda（Google DeepMind 可解釋性團隊負責人，12-19 辭職警告 AI「核災」風險）、entities/opus-5-6、entities/sonnet-5-6
+- 摘要：Anthropic 發布 Claude Opus 5.6 與 Claude Sonnet 5.6（今日最大事件），同批三項 API 破壞性變更（Structured Outputs v2、Sonnet 5.6 thinking 恆常開啟、Opus 5.6 預設要求 data retention）與 Claude 3D Builds beta；同日新安全防護出現具體誤殺案例（XSS 稽核、家族樹研究），反彈從聲量擴大到股價（Bloomberg：IPO 以來最大跌幅）與具名取消訂閱。
+- 呈現品質：全部通過；主編彙整前修復——entities/opus-5-6.md／entities/sonnet-5-6.md／entities/boris-cherny.md 共用舊式懸置標記字樣（「待查證」「官方未載」裸文字，無探針欄，查全庫 check_pending_markers.py 判定舊語法存量增加 +4）已逐一改寫為標準 ❓ 語法或「待補」措辭；feature-radar.md 新增內容命中讀者語言閘（「未達…門檻」收錄判準措辭）與表格儲存格超限（160 字元），皆已改寫；topics/rsi-company-disclosures.md 細節區條列超限（223 字元）已縮短
+- 品質備註：
+  - [安全政策] 記者於全庫掃描時發現上述舊語法存量問題並正確轉交主編（非安全政策頁所寫），已由主編查明是模型／商業／人物記者今日並行編輯所致並修復
+  - [模型] 新建 entities/opus-5-6、entities/sonnet-5-6 時官方發布文本站可讀摘要於能力描述處截斷，未見完整基準表、精確牌價、預設/Legacy 狀態，皆誠實標示「官方未附」並開 ❓ 待查證標記，未自行推算頂替
+  - [商業] 今日三則 Topic Watch（Neel Nanda 離職）條目因與既有 12-21 記錄重複未編輯 topics/ai-talent-flow，但 entities/neel-nanda 仍需這三則作為當日新鮮度依據，主編已補 3 行來源歸因
+- 分類回退：無
+- 轉知帳本：結案 H-990ea9（人物，已建 entities/neel-nanda）；新開 H-7c8f36（人物 → 商業，請補 topics/ai-talent-flow 反向 wikilink 指向 entities/neel-nanda，並於 index.md 登記，後者已由主編本輪代為完成）、H-2808f9（社群 → 功能，claude-code 安全防護轉嚴導致部分使用者不信任程式碼安全性而轉移平台，單一討論串證據等級弱，請功能記者評估是否記一筆）；H-5ddec0（開發實務 → 社群）本輪社群記者正確依規則延後給 /weekly 處理，保留 open 未 void
+- 主編待辦（留給下次 /weekly 或人工複核）：
+  - [模型→商業] Opus 5.6／Sonnet 5.6 精確牌價待查證官方模型總覽頁，entities/pricing.md 尚未反映新模型牌價
+  - [模型] Artificial Analysis Intelligence Index 跨家數字（Opus 5.6 登頂、單任務輸出 token 遠高於中位數；Sonnet 5.6 分數）收錄落點待主編決定（topics/model-task-leaderboard 或 topics/competitor-landscape 雷達硬度欄）
+  - [商業] entities/pricing.md「方案與定價」頁文案重排與「Holiday 2026 usage promotion」但書內容，原始摘要截斷無法逐字核對，建議下次以 WebFetch 查證官方頁補完
+  - [功能] GitHub issue #23134（貼上文字收合功能請求，206 讚）已跨過 official-community-gap 入口門檻且官方無回應，待下次 /wiki-lint 評估是否開列
+  - [社群] day50-dev/unrefuse 與「Ask HN 轉去哪」討論串的因果方向無法確認，是否在 community-tech-discussions 補衍生欄待主編判定
+- devpractice 沉澱：候選 9 筆／本日無開發實務包，手冊寫入 0 則（候選已入帳本，等週更落地）
+- market 判讀：判讀 0 則／本日無訊號（已檢視約 30 條，最接近門檻的股價波動報導非一手財務揭露，未達標）
