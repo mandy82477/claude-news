@@ -83,11 +83,8 @@ disable-model-invocation: true
 
 ## 編輯守則
 
-- **淡週寧短勿編**：本週材料單薄時，各段落寧可寫短，不可為了填滿篇幅硬湊。
-- **查無不補位**：任一段落找不到夠格的題目時，直接省略該段並註明「本週略過」，不可用不夠格的材料硬填。
-- **引用具名出處**：所有事實性陳述附具名來源（媒體名、issue 編號、討論串連結等），不可空泛歸因「社群」「有人」。
-- 互動數（讚數、留言數等）一律標「（MM-DD 快照）」，避免讀者誤判為即時數字。
-- 與 `.claude/skills/wiki-weekly-review/SKILL.md` 分工寫死：對內策展與對外交付**由 `/weekly` 依序帶起，但不可合併成同一段工作**，順序固定為週報先、策展後（三個理由見 `.claude/commands/weekly.md`）。
+- 互動數（讚數、留言數等）一律標「（MM-DD 快照）」。
+- 與 `.claude/skills/wiki-weekly-review/SKILL.md` 的分工：由 `/weekly` 依序帶起，週報先、策展後，不合併成同一段工作（理由見 `.claude/commands/weekly.md`）。
 
 ---
 
