@@ -41,7 +41,9 @@ argument-hint: [YYYY-Wnn]
 
 ### 1. 週報產出（對外交付）
 
-讀 `.claude/skills/weekly-report/SKILL.md` 並依其步驟 1–5 執行，`$ARGUMENTS` 原樣傳入。
+讀 `.claude/skills/weekly-report/SKILL.md` 並依其步驟 1–5 執行（含步驟 4 的頭條盲選與步驟 4b 的出刊前冷讀），`$ARGUMENTS` 原樣傳入。
+
+**回報的第一段固定寫讀者把關的結果**：讀者選的頭條與主編用的是不是同一個（不同就寫理由）、出刊前冷讀幾輪、最後一輪的開頭與值不值分數、還沒解決的是什麼。資料照抄 `weekly/cold-read.jsonl` 當期那一行，不改寫成「已通過」一句帶過。
 
 **跳過該檔的步驟 6（收尾閉迴路）**——commit / build / push 一律留到本檔步驟 3，避免兩次 push 觸發兩個 GitHub Pages 部署互相搶佔。
 

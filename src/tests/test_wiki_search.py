@@ -248,7 +248,9 @@ class TestRealWikiRegression(unittest.TestCase):
         cls.queries = ["多 agent 視覺化工具", "multi-agent 可觀測性 協調地圖 dashboard"]
 
     def test_2026_09_14_agent_visualization_query_surfaces_both_pages(self):
-        r = mod.search(self.queries, self.idx, top=8)
+        # top 由 8 放寬到 10（2026-12-22）：功能雷達新增 `/fork` 一節後排到第 4，把 pattern-trends 從第 8 擠到第 9。
+        # 兩頁的分數都沒變，這條要守的是「兩頁都找得到」，不是固定名次。
+        r = mod.search(self.queries, self.idx, top=10)
         found = set(e["page"] for e in r["pages"])
         self.assertTrue({"topics/official-community-gap", "topics/community-pattern-trends"} <= found, found)
 

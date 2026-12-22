@@ -550,6 +550,145 @@ def check_shape(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
     return ok
 
 
+# ── 讀者把關（2026-12-22）──────────────────────────────────────────────
+# W50、W51 連兩期頭條選錯，都是「主編自己選、自己寫、自己驗收」，文字規則每條都過。
+# 這裡只查機械看得出來的四件事與冷讀紀錄在不在；選對沒有，由
+# `.claude/skills/weekly-report/references/cold-read.md` 的兩關讀者判斷。
+READER_GATE_SINCE = "2026-W51"   # 四項機械檢查
+COLD_READ_SINCE = "2026-W52"     # 冷讀紀錄必備
+REDIRECT_SINCE = "2026-W52"      # 轉址連結（W51 以前各期已凍結，日報原始資料就帶轉址）
+COLD_READ_LOG = "cold-read.jsonl"
+COLD_READ_MIN = 3
+NO_ACTION_RE = re.compile(r"不用動|不用做任何|不需要做任何|不必做任何|什麼都不用做")
+DEADLINE_RE = re.compile(r"\d{4}-\d{2}-\d{2}|\d{1,2}\s*月\s*\d{1,2}\s*日")
+POINTER_RE = re.compile(r"見(?:「)?(頭條|本週官方出了什麼|討論綜述|本週要動的事|下週看什麼|本週數字|[^\s，。、（）「」與和]{2,6}?專文)")
+POINTER_TARGETS = {
+    "頭條": r"^##\s*一、頭條敘事", "本週官方出了什麼": r"^###\s*本週官方出了什麼", "討論綜述": r"^###\s*討論綜述",
+    "本週要動的事": r"^###\s*本週要動的事", "下週看什麼": r"^##\s*三、下週看什麼", "本週數字": r"^##\s*四、本週數字",
+}
+REDIRECT_LINK_RE = re.compile(r"https?://news\.google\.com/[^\s)]+")
+SUBJECT_TERM_RE = re.compile(r"`([^`]+)`|([A-Z][A-Za-z0-9.]+(?: [A-Z0-9][A-Za-z0-9.]*)+)")
+
+
+def _section_one(text: str) -> str:
+    m = re.search(r"^##\s*一、頭條敘事[^\n]*\n(.*?)(?=^##\s|\Z)", text, re.MULTILINE | re.DOTALL)
+    return m.group(1) if m else ""
+
+
+def check_reader_gate(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
+    ok = True
+    files = sorted(weekly_dir.glob("[0-9][0-9][0-9][0-9]-W[0-9][0-9].md")) if weekly_dir.exists() else []
+    for path in files:
+        if path.stem < READER_GATE_SINCE or _is_backfill(path):
+            continue
+        text = path.read_text(encoding="utf-8-sig")
+        m3 = SECTION_THREE_RE.search(text)
+        body = text[: m3.start()] if m3 else text
+        # 1. 頭條說不用動，要動的事卻有期限
+        said = NO_ACTION_RE.search(_section_one(text))
+        dated = [l for l in (_h3_body(text, "本週要動的事") or "").splitlines()
+                 if l.startswith("- ") and DEADLINE_RE.search(l) and not NO_ACTION_RE.search(l)]
+        if said and dated:
+            ok = False
+            report.append(
+                f"  ❌ {path.stem}：頭條寫「{said.group(0)}」，「本週要動的事」卻有 {len(dated)} 條帶期限——"
+                f"「{_visible(dated[0])[:30]}…」。有期限、讀者要動手的事優先當頭條，或頭條收尾改成指向它"
+            )
+        # 2. 「見某節」要指得到
+        for name in sorted(set(POINTER_RE.findall(text))):
+            if name in POINTER_TARGETS:
+                hit = re.search(POINTER_TARGETS[name], text, re.MULTILINE)
+            else:
+                hit = re.search(rf"^####\s*{re.escape(name[:-2])}｜", text, re.MULTILINE)
+            if not hit:
+                ok = False
+                report.append(f"  ❌ {path.stem}：文中寫「見{name}」，但這一期沒有這一節——讀者翻不到")
+        # 3. 預告表的主角要在前兩節出現過
+        for row in _parse_table(text, FORECAST_HEADER_RE):
+            if len(row) < 2:
+                continue
+            terms = [a or b for a, b in SUBJECT_TERM_RE.findall(row[1])]
+            if terms and not any(t in body for t in terms):
+                ok = False
+                report.append(
+                    f"  ❌ {path.stem}：預告「{_visible(row[1])[:24]}…」提到的 {'、'.join(terms[:3])} 在前兩節沒出現過——"
+                    "讀者第一次看到它就是在預告表裡。先在正文交代，或不開這條"
+                )
+        # 4. 轉址連結
+        for url in (REDIRECT_LINK_RE.findall(text) if path.stem >= REDIRECT_SINCE else []):
+            ok = False
+            report.append(f"  ❌ {path.stem}：連結是 Google News 轉址（{url[:60]}…）——換成原文網址，查不到原文就不引這一則")
+    return check_cold_read(report, weekly_dir) and ok
+
+
+def check_cold_read(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
+    """每期（W52 起）要有一筆讀者把關紀錄；紀錄自相矛盾也擋。沒過關但照實寫了不擋，印警告。"""
+    import json
+    ok = True
+    records: dict[str, dict] = {}
+    log = weekly_dir / COLD_READ_LOG
+    if log.exists():
+        for n, line in enumerate(log.read_text(encoding="utf-8-sig").splitlines(), 1):
+            if not line.strip():
+                continue
+            try:
+                rec = json.loads(line)
+                records[rec["issue"]] = rec
+            except (ValueError, KeyError, TypeError):
+                ok = False
+                report.append(f"  ❌ {COLD_READ_LOG} 第 {n} 行讀不出來（要是一行一個 JSON、帶 issue）")
+    files = sorted(weekly_dir.glob("[0-9][0-9][0-9][0-9]-W[0-9][0-9].md")) if weekly_dir.exists() else []
+    for path in files:
+        if _is_backfill(path):
+            continue
+        rec = records.get(path.stem)
+        if rec is None:
+            if path.stem >= COLD_READ_SINCE:
+                ok = False
+                report.append(
+                    f"  ❌ {path.stem}：`weekly/{COLD_READ_LOG}` 沒有這一期的讀者把關紀錄——"
+                    "照 `.claude/skills/weekly-report/references/cold-read.md` 跑頭條盲選與出刊前冷讀"
+                )
+            continue
+        pick = rec.get("headline_pick")
+        if pick is None and path.stem >= COLD_READ_SINCE:
+            ok = False
+            report.append(f"  ❌ {path.stem}：讀者把關紀錄缺 headline_pick（頭條盲選沒做）")
+        if pick:
+            if len(pick.get("candidates") or []) < 3:
+                ok = False
+                report.append(f"  ❌ {path.stem}：頭條盲選的候選不到 3 個")
+            if pick.get("reader_pick") != pick.get("editor_pick") and not (pick.get("override_reason") or "").strip():
+                ok = False
+                report.append(f"  ❌ {path.stem}：讀者選的頭條與主編用的不同，卻沒寫 override_reason")
+        rounds = rec.get("rounds") or []
+        if not rounds:
+            ok = False
+            report.append(f"  ❌ {path.stem}：讀者把關紀錄沒有任何一輪出刊前冷讀")
+            continue
+        last = rounds[-1]
+        try:
+            passed = (int(last.get("opening", 0)) >= COLD_READ_MIN and int(last.get("worth", 0)) >= COLD_READ_MIN
+                      and not (last.get("better_headline") or "").strip())
+        except (TypeError, ValueError):
+            passed = False
+        if bool(rec.get("passed")) and not passed:
+            ok = False
+            report.append(
+                f"  ❌ {path.stem}：紀錄寫 passed，但最後一輪開頭 {last.get('opening')} 分、值不值 {last.get('worth')} 分、"
+                f"讀者認為更該當頭條的是「{last.get('better_headline') or '無'}」——過關要兩項都 ≥{COLD_READ_MIN} 且讀者沒有另指頭條"
+            )
+        elif not rec.get("passed"):
+            if not (rec.get("unresolved") or "").strip():
+                ok = False
+                report.append(f"  ❌ {path.stem}：讀者把關沒過，卻沒寫 unresolved（還沒解決的是什麼）")
+            else:
+                report.append(f"  ⚠ {path.stem}：讀者把關 {len(rounds)} 輪後仍沒過——{rec['unresolved'][:60]}")
+        else:
+            report.append(f"  ✅ {path.stem}：讀者把關 {len(rounds)} 輪過關（開頭 {last.get('opening')}、值不值 {last.get('worth')}）")
+    return ok
+
+
 def main() -> int:
     report: list[str] = []
     ok = check(report)
@@ -560,6 +699,7 @@ def main() -> int:
     ok = check_probe_liveness(report) and ok
     ok = check_reader_rules(report) and ok
     ok = check_shape(report) and ok
+    ok = check_reader_gate(report) and ok
     out = _stdout()
     print("# check_weekly_ledger.py 報告\n", file=out)
     print("\n".join(report) if report else "  （無週報）", file=out)
