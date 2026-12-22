@@ -1,0 +1,12 @@
+{
+ "_note": "規則檔字數上限（字元數）。超過時先刪或合併既有條文，或把規則改成程式檢查；調高上限要在對應沿革檔寫理由。",
+ "budgets": {
+  ".claude/commands/weekly.md": 7000,
+  ".claude/skills/weekly-report/SKILL.md": 3800,
+  ".claude/skills/weekly-report/references/template.md": 1900,
+  ".claude/skills/weekly-report/references/headline.md": 1600,
+  ".claude/skills/weekly-report/references/columns.md": 2400,
+  ".claude/skills/weekly-report/references/forecast.md": 3200,
+  ".claude/skills/weekly-report/references/cold-read.md": 2800
+ }
+}

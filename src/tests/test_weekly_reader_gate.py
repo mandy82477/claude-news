@@ -157,5 +157,30 @@ class TestColdReadRecord(unittest.TestCase):
         self.assertFalse(ok)
 
 
+class TestLength(unittest.TestCase):
+    def _check(self, text, week="2026-W52"):
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / f"{week}.md").write_text(text, encoding="utf-8")
+            report: list[str] = []
+            return cwl.check_length(report, Path(d)), "\n".join(report)
+
+    def test_short_issue_passes(self):
+        ok, rep = self._check(_issue())
+        self.assertTrue(ok, rep)
+
+    def test_long_body_fails(self):
+        ok, rep = self._check(_issue(extra="字" * (cwl.BODY_MAX + 1)))
+        self.assertFalse(ok)
+        self.assertIn("上限", rep)
+
+    def test_forecast_tables_do_not_count(self):
+        ok, rep = self._check(_issue(forecast="**`/buddy` 下架**：" + "字" * (cwl.BODY_MAX + 1)))
+        self.assertTrue(ok, rep)
+
+    def test_frozen_issues_are_not_checked(self):
+        ok, rep = self._check(_issue(extra="字" * (cwl.BODY_MAX + 1)), week="2026-W51")
+        self.assertTrue(ok, rep)
+
+
 if __name__ == "__main__":
     unittest.main()

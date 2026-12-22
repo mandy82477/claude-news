@@ -6,4 +6,4 @@
 - **標題**：一句只講一件具體的事，沒讀過本刊的人能照著覆述；寫事實或答案，不寫讀者做不出來的指示。頭條與每篇專文的標題由 Opus 定稿：主 session 不是 Opus 就派 `model: "opus"` 的 agent 回兩三個候選，主編從中選。
 - **正文**：先講這週出了什麼，再講為什麼重要。延續上週的線，第一句交代前情。收尾一句告訴讀者要不要做什麼。與專文同題時，怎麼做留給專文，用一句話指過去。數字第一次出現附來源連結，本刊自己的推論標「（本刊推論）」。
 
-格式與字數見 `.claude/skills/weekly-report/references/contracts.md`，由 `scripts/check_weekly_ledger.py` 看守。
+格式與字數照 `.claude/skills/weekly-report/references/template.md`，由 `scripts/check_weekly_ledger.py` 看守。

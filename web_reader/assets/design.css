@@ -3791,3 +3791,8 @@ details[open] > .mroad__head .mroad__brief { visibility: hidden; }
   .mroad__head { grid-template-columns: minmax(0, 1fr) auto; min-height: 44px; align-items: center; }
   .mroad__brief { display: none; }
 }
+
+/* 週報：要動的事緊接頭條；回收表裡還沒結果的線收成一行（2026-12-22） */
+.weekly-section--actions { margin-top: calc(var(--sp-6, 32px) * -0.5); }
+.weekly-ledger__open { font-family: var(--font-cjk); font-size: var(--fs-small, 14px); line-height: 1.7; color: var(--ink-2); padding: 10px 0 0; }
+.weekly-deepdive__body code, .weekly-actions__body code { overflow-wrap: anywhere; }

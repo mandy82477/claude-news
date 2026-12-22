@@ -20,3 +20,7 @@ weekly-report 契約表的右欄指著 `check_weekly_ledger.py` 已改名的 `HE
 ## 2026-12-12：搬節時的第二個 grep 改為強制
 
 12-05 lint 6j 發現懸置標記語法搬到 `daily-contracts.md` 後，五支程式端字串（含檢查失敗時印給記者看的訊息）與 `wiki/_views/pending.md` 仍指舊檔 `page-templates.md`：影響範圍的反向查詢只掃 `.claude/` 與 `docs/rules-changelog/`，`check_rules.py` 的掃描範圍也不含 `scripts/`、`src/`、`wiki/`，每次搬節都會留下這類殘骸（callout 那組 2026-11 補過一次、懸置這組又漏）。處置：條文加第二個 grep 為強制；懸置語法規格端與消費端各登記一組 `sync_pairs`，讓下次搬節時程式端字串由 `check_rules.py` 看守。
+
+## 2026-12-22（加「動手前：先問要不要加條文」與規則檔字數預算）
+
+使用者問週報「是否有沒必要的規則，不然我怎麼都需要一直提醒」。查 `docs/rules-changelog/weekly-report.md`：三個月內九次被提醒，九次都是加條文，週報規則長到 3.8 萬字，12-16 才加的頭條選法五天後就被繞過。根因不在哪一條寫得不夠細，在於「被提醒時該做什麼」沒有規定，預設動作就是加字。本檔加一節排出順序（程式擋 → 別人驗 → 刪併 → 最後才加），並新增 `scripts/check_rule_budget.py` 與 `docs/rule-budget.json`，先登記週報七個檔；日報與 wiki 的規則群尚未重構，未登記。

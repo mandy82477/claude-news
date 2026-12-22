@@ -2281,6 +2281,18 @@ ${d.gist ? `<div class="wpeek__gist">${esc(d.gist)}</div>` : ''}
   </div>`);
     }
 
+    // 本週要動的事緊接在頭條之後（2026-12-22）：它是全刊最短、讀者最用得上的一段，
+    // 原本排在兩篇專文之後，讀者要先讀三千多字才看得到。markdown 裡它仍是第二節的一個 h3。
+    if (s.discussion && s.discussion.actions) {
+      parts.push(`
+  <div class="weekly-section weekly-section--actions">
+    <div class="weekly-actions">
+      <div class="weekly-actions__kicker">本週要動的事 · TO DO</div>
+      <div class="weekly-actions__body">${mdToHtml(s.discussion.actions)}</div>
+    </div>
+  </div>`);
+    }
+
     if (s.discussion) {
       const d = s.discussion;
       parts.push(`
@@ -2311,15 +2323,6 @@ ${d.gist ? `<div class="wpeek__gist">${esc(d.gist)}</div>` : ''}
       <div class="weekly-deepdive__kicker">深挖專欄 · DEEP DIVE</div>
       <h3 class="weekly-deepdive__title">${esc(d.deepDive.title)}</h3>
       <div class="weekly-deepdive__body">${weeklyDeskHeads(mdToHtml(d.deepDive.body))}</div>
-    </div>`);
-      }
-      // 本週要動的事：把散在頭條收尾、本週版本、綜述、深挖「怎麼用」的動作集中成一張清單
-      //（2026-09-25 冷讀者讀 W38：五處動作點要自己撿，讀完仍得回翻）。W39 起才有。
-      if (d.actions) {
-        parts.push(`
-    <div class="weekly-actions">
-      <div class="weekly-actions__kicker">本週要動的事 · TO DO</div>
-      <div class="weekly-actions__body">${mdToHtml(d.actions)}</div>
     </div>`);
       }
       parts.push(`
@@ -2371,13 +2374,22 @@ ${d.gist ? `<div class="wpeek__gist">${esc(d.gist)}</div>` : ''}
         <span class="weekly-ledger__title">上一期（${esc(prevId)}）預告的下場</span>
       </div>${s.nextweek.recapIntro ? `
       <div class="weekly-ledger__intro">${weeklyInlineText(s.nextweek.recapIntro)}</div>` : ''}`);
-        recap.forEach(rc => {
+        // 只展開有結果的線；還沒結果的收成一行（2026-12-22：W51 四列全是「續盯」，讀者整張表跳過）。
+        // 完整的帳仍在 markdown，由 check_weekly_ledger 逐條核對。
+        const isOpen = rc => /續盯/.test(rc.result || '') && !/[✅❌]/.test(rc.result || '');
+        const shortName = t => { const m = /\*\*(.+?)\*\*/.exec(t || ''); return (m ? m[1] : (t || '')).split(/[：:]/)[0].replace(/`/g, ''); };
+        recap.filter(rc => !isOpen(rc)).forEach(rc => {
           parts.push(`
       <div class="weekly-ledger__row">
         <div class="weekly-ledger__forecast">${weeklyInlineText(rc.forecast)}</div>
         <div class="weekly-ledger__result">${weeklyInlineText(rc.result)}</div>
       </div>`);
         });
+        const stillOpen = recap.filter(isOpen);
+        if (stillOpen.length) {
+          parts.push(`
+      <div class="weekly-ledger__open">還沒結果、繼續盯的 ${stillOpen.length} 條：${stillOpen.map(rc => weeklyInlineText(shortName(rc.forecast))).join('、')}</div>`);
+        }
         parts.push(`
     </div>`);
       }
