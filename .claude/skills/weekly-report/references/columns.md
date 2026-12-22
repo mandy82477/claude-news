@@ -1,11 +1,11 @@
 # 第 (2) 段：技術討論與專欄
 
-`## 二、技術討論與深挖` 底下四個小標，字串與條數上限見 `.claude/skills/weekly-report/references/contracts.md`。
+`## 二、技術討論與深挖` 底下四個小標，順序與格式照 `.claude/skills/weekly-report/references/template.md`。
 
+- **本週要動的事**（排第一，緊接頭條）：正文裡有讀者要做的事才寫，有期限的排前面，期限寫在這裡、不另放到數字節。沒有就寫一行「本週沒有需要動的事。」
 - **本週官方出了什麼**：Anthropic 這週出的新功能與新產品。每條一行：是什麼、誰能用、要不要動。素材從 `wiki/feature-radar.md` 當週新增的列與日報的官方發布拿，還沒查證的先查官方來源。清單後一行「這週最值得試的一項」；有破壞性變更或預設值改變才附升版提醒。沒出新東西也寫一行。
 - **討論綜述**：社群這週最熱或最新的討論與驗證，官方發布不放這裡。每條給沒跟到的人一句脈絡。
-- **專欄**（`### 深挖：…` 底下每篇 `#### 專欄名｜標題`）：財經（`wiki-reporter-commercial`）、開發實務（`wiki-reporter-devpractice`）、社群（`wiki-reporter-community`）三取二。題目由記者自己定，派稿只問一句：「你的讀者週日晚上問你『這週那邊怎麼了』，你第一句講什麼？」料給近 7 天的 `data/ingest-packets/<日期>/<類別>.md` 路徑（財經＝`商業`、社群＝`社群`、開發實務＝`開發實務`＋`社群`），連同 `python scripts/reader_notes.py --pending --category <類別>` 列出的 🔍 興趣主題。記者說缺料，主編去外查，查不到就寫「官方到今天沒說」。專文解掉某條 🔍 時在回報寫明是哪一筆，`wiki/reader-notes.md` 的狀態留給 `/wiki-weekly-review` 改。
-- **本週要動的事**：正文裡有讀者要做的事才寫，有期限的排前面，每條 `- **誰**：做什麼（見哪一段）`。沒有就寫一行「本週沒有需要動的事。」
+- **專欄**（`### 深挖：…` 底下每篇 `#### 專欄名｜標題`）：財經（`wiki-reporter-commercial`）、開發實務（`wiki-reporter-devpractice`）、社群（`wiki-reporter-community`）三取二，其中與頭條同題的至多一篇。題目由記者自己定，派稿只問一句：「你的讀者週日晚上問你『這週那邊怎麼了』，你第一句講什麼？」料給近 7 天的 `data/ingest-packets/<日期>/<類別>.md` 路徑（財經＝`商業`、社群＝`社群`、開發實務＝`開發實務`＋`社群`），連同 `python scripts/reader_notes.py --pending --category <類別>` 列出的 🔍 興趣主題。記者說缺料，主編去外查，查不到就寫「官方到今天沒說」。專文解掉某條 🔍 時在回報寫明是哪一筆，`wiki/reader-notes.md` 的狀態留給 `/wiki-weekly-review` 改。
 
 ## 全篇通則
 

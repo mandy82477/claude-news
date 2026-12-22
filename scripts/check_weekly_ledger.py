@@ -621,6 +621,28 @@ def check_reader_gate(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
     return check_cold_read(report, weekly_dir) and ok
 
 
+LENGTH_SINCE = "2026-W52"
+BODY_MAX = 3600  # 第一、二節合計可見字；「全文五分鐘讀完」（W51 這兩節 3,710 字，全文 5,198 字）
+
+
+def check_length(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
+    ok = True
+    files = sorted(weekly_dir.glob("[0-9][0-9][0-9][0-9]-W[0-9][0-9].md")) if weekly_dir.exists() else []
+    for path in files:
+        if path.stem < LENGTH_SINCE or _is_backfill(path):
+            continue
+        text = path.read_text(encoding="utf-8-sig")
+        m1, m3 = HEADLINE_DECK_RE.search(text), SECTION_THREE_RE.search(text)
+        body = text[m1.end() if m1 else 0: m3.start() if m3 else len(text)]
+        body = re.sub(r"<!--.*?-->", "", body, flags=re.DOTALL)
+        body = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", body)
+        n = len(re.sub(r"[\s|*`#-]", "", body))
+        if n > BODY_MAX:
+            ok = False
+            report.append(f"  ❌ {path.stem}：第一、二節合計 {n} 字（上限 {BODY_MAX}）——砍掉讀者不會因此改做法的條目，不是把每條都縮一點")
+    return ok
+
+
 def check_cold_read(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
     """每期（W52 起）要有一筆讀者把關紀錄；紀錄自相矛盾也擋。沒過關但照實寫了不擋，印警告。"""
     import json
@@ -700,6 +722,7 @@ def main() -> int:
     ok = check_reader_rules(report) and ok
     ok = check_shape(report) and ok
     ok = check_reader_gate(report) and ok
+    ok = check_length(report) and ok
     out = _stdout()
     print("# check_weekly_ledger.py 報告\n", file=out)
     print("\n".join(report) if report else "  （無週報）", file=out)

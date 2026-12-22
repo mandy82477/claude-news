@@ -41,11 +41,11 @@ argument-hint: [YYYY-Wnn]
 
 ### 1. 週報產出（對外交付）
 
-讀 `.claude/skills/weekly-report/SKILL.md` 並依其步驟 1–5 執行（含步驟 4 的頭條盲選與步驟 4b 的出刊前冷讀），`$ARGUMENTS` 原樣傳入。
+讀 `.claude/skills/weekly-report/SKILL.md` 並依其步驟 1–6 執行（含步驟 4 的頭條盲選與步驟 6 的出刊前冷讀），`$ARGUMENTS` 原樣傳入。
 
 **回報的第一段固定寫讀者把關的結果**：讀者選的頭條與主編用的是不是同一個（不同就寫理由）、出刊前冷讀幾輪、最後一輪的開頭與值不值分數、還沒解決的是什麼。資料照抄 `weekly/cold-read.jsonl` 當期那一行，不改寫成「已通過」一句帶過。
 
-**跳過該檔的步驟 6（收尾閉迴路）**——commit / build / push 一律留到本檔步驟 3，避免兩次 push 觸發兩個 GitHub Pages 部署互相搶佔。
+**跳過該檔的步驟 7（收尾）**——commit / build / push 一律留到本檔步驟 3，避免兩次 push 觸發兩個 GitHub Pages 部署互相搶佔。
 
 ### 2. wiki 週度延伸回顧（對內策展）
 
@@ -60,7 +60,7 @@ argument-hint: [YYYY-Wnn]
 兩段都跑完後才執行。`REPO_ROOT` = `git rev-parse --show-toplevel` 所得，`PYTHON` = PATH 上的 `python`（雲端為 `python3`）：
 
 0. **重掃涵蓋窗與預告探針（在 commit 之前，不可略過）**——重列一次 `news/` 目錄，與步驟 1 寫進週報檔尾的涵蓋窗比對：
-   - **有新日報**（開工後才產出者）→ 對這幾份補跑第 (3) 段所有續盯／新開條的查證關鍵字（`<!-- 查證：… -->`，W40 以前為 `｜查證：…`）grep。命中且足以改變某列判定 → **改判該列，並在該列與檔尾標明更正緣由**；命中但不足以改判 → 檔尾註明已補掃。**選題與深挖不回頭改**（`.claude/skills/weekly-report/SKILL.md` 步驟 5 凍結原則），補掃只修正「會讓讀者被誤導的事實判定」
+   - **有新日報**（開工後才產出者）→ 對這幾份補跑第 (3) 段所有續盯／新開條的查證關鍵字（`<!-- 查證：… -->`，W40 以前為 `｜查證：…`）grep。命中且足以改變某列判定 → **改判該列，並在該列與檔尾標明更正緣由**；命中但不足以改判 → 檔尾註明已補掃。**選題與深挖不回頭改**（`.claude/skills/weekly-report/SKILL.md` 步驟 6 凍結原則），補掃只修正「會讓讀者被誤導的事實判定」
    - **無新日報** → 什麼都不做，繼續第 1 步
 1. commit 範圍與訊息（無變更則跳過）：`git -C REPO_ROOT add weekly/ wiki/ data/source_attribution.jsonl`，加上本輪步驟寫過的其他 data 帳本（`git -C REPO_ROOT status --short data/` 逐一指名，不整個 add `data/`）→ `git -C REPO_ROOT commit -m "weekly: YYYY-Wnn 週報＋週度延伸回顧"`；web commit 訊息用 `"web: rebuild YYYY-Wnn（週報＋週度回顧上站）"`
 2. **其餘照 `.claude/skills/web-publish/SKILL.md` 的 `Step 4`／`Step 5` 做，本檔不另寫一套**：build 前的閘是 `PYTHON REPO_ROOT\scripts\gate_web_build.py`（**不另外自己跑 `run_tests.py` 再判斷**），擋下時走該檔「gate 擋下時的修復迴圈」、放行後的衍生資料重算與 build、web commit、**單一 push** 與 push 失敗重試，全部以該檔為準；完成回報的 gate 欄抄 gate 輸出的最後一行摘要，不自己改寫措辭
