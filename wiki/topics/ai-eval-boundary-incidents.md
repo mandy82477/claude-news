@@ -6,11 +6,11 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-20"
 last_news_update: "2026-11-22"
 status_main: "monitoring"
-days_since_news: 28
+days_since_news: 30
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 28
+days_since_news_subtree: 30
 inbound_links: 19
 attribution_count: 3
 attribution_last: "2026-11-22"

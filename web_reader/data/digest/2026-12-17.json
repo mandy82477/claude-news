@@ -427,11 +427,6 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing-incidents",
-      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
-      "pageType": "entity"
-    },
-    {
       "id": "community-creative-tools",
       "name": "社群做法：讓 agent 操作影片、3D、遊戲引擎等創作工具",
       "pageType": "topic"

@@ -4,18 +4,18 @@ kind: "entity"
 type: "product"
 status: "active（脫離研究預覽、免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 未列入；EEA／英國／瑞士暫不開放）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-20"
-last_news_update: "2026-12-11"
+last_updated: "2026-12-22"
+last_news_update: "2026-12-22"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 9
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 9
+days_since_news_subtree: 0
 inbound_links: 8
-attribution_count: 13
-attribution_last: "2026-12-11"
+attribution_count: 14
+attribution_last: "2026-12-22"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0

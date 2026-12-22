@@ -354,13 +354,7 @@
     }
   ],
   "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：claude.ai Projects 改版強制轉換 classic projects、無退出選項（#101369）、Chrome 多 session 隔離請求（#15193）新進。",
-  "sedimentedToday": [
-    {
-      "id": "code-quality-decline",
-      "name": "Claude Code 效能退步事件",
-      "pageType": "topic"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-12-13",
     "summary": "",

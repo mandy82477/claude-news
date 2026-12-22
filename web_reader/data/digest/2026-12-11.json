@@ -468,11 +468,6 @@
   "preview": "程式開發實戰手冊：桌面版文件新增提醒：SSH 連線遠端機器時，按「Create PR」前要先在那台機器裝好 git 與 gh。見第 6 段。",
   "sedimentedToday": [
     {
-      "id": "claude-duet",
-      "name": "Claude Duet",
-      "pageType": "entity"
-    },
-    {
       "id": "tom-brown",
       "name": "Tom Brown",
       "pageType": "entity"

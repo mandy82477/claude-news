@@ -511,13 +511,7 @@
     }
   ],
   "preview": "Claude Code 實驗功能追蹤：2.1.332（自 2.1.331 起）新增 6 個候選旗標，皆第一階、無代號旗標；消失 1 個（CLAUDE_CODE_MCP_SERVE_MEMORY_WALKS_DEADLINE_MS，屬逾時類設定旗標，依蒐集邊界過濾不入表）。對帳僅命中來源條目自身，暫不升第二階。",
-  "sedimentedToday": [
-    {
-      "id": "opus-5-5",
-      "name": "Claude Opus 5.5",
-      "pageType": "entity"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-11-25",
     "summary": "",

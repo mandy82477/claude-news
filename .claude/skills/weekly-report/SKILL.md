@@ -16,7 +16,7 @@ disable-model-invocation: true
 
 **使用方式：** `/weekly-report` 產生本週（今日所在 ISO 週）；`/weekly-report 2026-W30` 指定週次（用於補跑或修正），週次即 `$ARGUMENTS`。
 
-四份參考檔，正文不重述——**寫該段之前逐字讀對應那份**：
+五份參考檔，正文不重述——**寫該段之前逐字讀對應那份**：
 
 | 參考檔 | 內容 |
 |---|---|
@@ -24,6 +24,7 @@ disable-model-invocation: true
 | `.claude/skills/weekly-report/references/headline.md` | 第 (1) 段：頭條怎麼選、標題與正文怎麼寫 |
 | `.claude/skills/weekly-report/references/columns.md` | 第 (2) 段：本週版本、討論綜述、記者專欄、本週要動的事；全篇來源與讀者語言 |
 | `.claude/skills/weekly-report/references/forecast.md` | 第 (3)(4) 段：兩表格式、回收書寫紀律、帳目生命週期、判準四規格、檔尾數字 |
+| `.claude/skills/weekly-report/references/cold-read.md` | 讀者把關：動筆前的頭條盲選、定稿後的出刊前冷讀、紀錄格式 |
 
 ---
 
@@ -49,6 +50,8 @@ disable-model-invocation: true
 
 ### 4. 撰寫四段式結構
 
+**動筆前先過頭條盲選**：候選並排列完後，照 `.claude/skills/weekly-report/references/cold-read.md` 第一關派讀者選，讀者選的就是頭條。主編不自己定頭條。
+
 | 段 | 規範檔 |
 |---|---|
 | (1) 頭條（給誰看、怎麼選、字數都住右欄） | `.claude/skills/weekly-report/references/headline.md` |
@@ -57,6 +60,10 @@ disable-model-invocation: true
 | (4) 檔尾數字（2–5 個讀者用得上的數字，條列不得寫成表格） | `.claude/skills/weekly-report/references/forecast.md` |
 
 四段的節標題、表頭、判準尾巴等字串一律照 `.claude/skills/weekly-report/references/contracts.md`，不憑記憶寫。
+
+### 4b. 出刊前冷讀（不可略過）
+
+`python scripts/check_weekly_ledger.py` 綠了之後，照 `.claude/skills/weekly-report/references/cold-read.md` 第二關派讀者讀定稿，沒過就改、最多兩輪，結果寫進 `weekly/cold-read.jsonl`。這一期沒有紀錄，`scripts/check_weekly_ledger.py` 會擋下 build。
 
 ### 5. 凍結存檔
 
@@ -68,7 +75,7 @@ disable-model-invocation: true
 
 **沒有這一步，週報只會躺在工作目錄裡**：未 commit、未 build（web reader 的「週報」分頁仍顯示「尚無週報」）、未 push（線上看不到）。
 
-- commit 範圍與訊息：`git -C REPO_ROOT add weekly/` → `commit -m "weekly: YYYY-Wnn 週報"`；web commit 訊息用 `"web: rebuild YYYY-Wnn 週報上站"`
+- commit 範圍與訊息：`git -C REPO_ROOT add weekly/`（含 `weekly/cold-read.jsonl`） → `commit -m "weekly: YYYY-Wnn 週報"`；web commit 訊息用 `"web: rebuild YYYY-Wnn 週報上站"`
 - **其餘照 `.claude/skills/web-publish/SKILL.md` 的 `Step 4`／`Step 5` 做，本檔不另寫一套**：build 前的閘 `scripts/gate_web_build.py`、擋下時的修復迴圈、build 與 web commit、單一 push、push 失敗重試、回報的 gate 欄寫法，全部以該檔為準
 - **與排程的關係**：`/weekly` 沒有雲端排程，不會與 `daily-news-pipeline-cloud`（每日 12/17/22 UTC 三班）或 `weekly-wiki-lint-cloud`（每週六 03:00 UTC）衝突；產出檔在 `weekly/`，與那兩者會動的 `news/`、`wiki/` 不重疊
 

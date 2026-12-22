@@ -1,0 +1,1 @@
+{"issue": "2026-W51", "date": "2026-12-22", "headline_pick": null, "rounds": [{"round": 1, "opening": 4, "worth": 4, "better_headline": "", "unclear": 10, "fixed": "頭條補一句 gateway 是什麼；`/advisor` 那條寫明停用的是指令不是帳號；GitHub Actions 寫明是官方 Claude Code action。其餘未改：出刊已兩天，沒查到新事實的句子不動"}], "passed": true, "unresolved": ""}

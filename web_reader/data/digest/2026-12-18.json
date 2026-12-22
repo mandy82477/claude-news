@@ -551,11 +551,6 @@
   "preview": "Managed Agents：MCP Tasks 進入 beta：官方 Claude Changelog 12-14 公告，MCP 伺服器可把長呼叫當 MCP Task 執行最長 24 小時、agent 同時繼續工作並回覆訊息；建立 session 時設 async_tools 為 {\"type\": \"enabled\"",
   "sedimentedToday": [
     {
-      "id": "claude-design",
-      "name": "Claude Design",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-docs",
       "name": "Claude Docs",
       "pageType": "entity"
@@ -581,16 +576,6 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing-history",
-      "name": "Anthropic 計費沿革：價格、方案與促銷怎麼變過來",
-      "pageType": "entity"
-    },
-    {
-      "id": "ai-agent-safety-cyber",
-      "name": "模型網攻能力、濫用與防守方放行",
-      "pageType": "topic"
-    },
-    {
       "id": "ai-agent-safety-prompt-injection",
       "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
       "pageType": "topic"
@@ -598,11 +583,6 @@
     {
       "id": "anthropic-agent-stack",
       "name": "官方 agent 積木：為什麼有它、讓你多做出什麼",
-      "pageType": "topic"
-    },
-    {
-      "id": "anthropic-ipo",
-      "name": "Anthropic 上市與財報",
       "pageType": "topic"
     },
     {
