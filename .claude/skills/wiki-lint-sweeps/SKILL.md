@@ -6,9 +6,9 @@ disable-model-invocation: true
 
 # Wiki Lint — B 段：主編掃描（5a–5o）
 
-由 `.claude/skills/wiki-lint/SKILL.md` 在 A 段（記者收報）之後帶起。**這十五步的觸發邊只有這裡**——它們吃的是外部榜單、官方文件、GitHub issue、圖譜訊號或帳本，類別路由接不到，記者也沒有 web 工具。
+由 `.claude/skills/wiki-lint/SKILL.md` 在 A 段（記者收報）之後帶起。這十五步只在這裡被觸發。
 
-**每步的判準與回報格式住 `.claude/skills/wiki-lint-sweeps/references/sweeps.md`，執行該步之前逐字讀對應節**，本檔不重述。回報行原樣填進步驟 8 的 lint 紀錄。
+每步的判準與回報格式住 `.claude/skills/wiki-lint-sweeps/references/sweeps.md`，執行該步之前讀對應節。回報行原樣填進步驟 8 的 lint 紀錄。
 
 ## 十五步
 
@@ -32,11 +32,10 @@ disable-model-invocation: true
 
 ## 順序與相依
 
-- **5f 必須排在六記者收報之後**：社群記者的 tools 策展與 patterns 更新先完成，開發實務記者讀到的才是本週最終狀態。
-- **5e 與 5j 同批看 pricing 的「資料截至」**：5j 核對合作表快照日時以 5e 更新後的值為準。
-- 5n 的 CHANGELOG 全文自己抓（5a 只跑 `npm view`，不抓 CHANGELOG），抓法見 `.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5n。
+- 5f 排在六記者收報之後，開發實務記者才讀得到社群記者本週更新完的頁。
+- 5e 先於 5j：5j 核對合作表快照日時以 5e 更新後的 pricing「資料截至」為準。
 - 其餘各步互不相依，單步失敗只影響該步，其餘照跑。
-- 雲端執行 5b／5c／5e／5m／5n 前先跑 egress 探測（**不得未探測就跳過**）；5h 不需探測。5n 吃 GitHub，走 `--group github`，與 5m 同組；探測通了但 repo 未授權時照該節「repo 授權不足」段寫。判斷表見 `.claude/skills/wiki-lint-sweeps/references/sweeps.md`「雲端 egress 探測」節。
+- 雲端執行 5b／5c／5e／5m／5n 前先跑 egress 探測，不得未探測就跳過；5h 不需探測。判斷表與 repo 未授權的寫法見 `.claude/skills/wiki-lint-sweeps/references/sweeps.md`「雲端 egress 探測」節。
 
 ## 邊界
 

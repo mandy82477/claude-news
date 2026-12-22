@@ -37,7 +37,7 @@ disable-model-invocation: true
 
 讀 `.claude/skills/wiki-lint-reader-acceptance/references/inquiry.md` 後執行：跑 `python scripts/inquiry_bank.py draw` 抽 2 題（seed 綁本 ISO 週，同週重跑同題），逐題執行探針、產出三態結果（✅ 附證據行／⚠️ 已修復／❌ 記待辦並寫主編判定的修法）。
 
-> 這一步代打的是**使用者歷史質疑的已知模式**（溯源、缺席偵測、沉默質疑、讀者查找、可讀性、結構健檢、宣稱對帳、資產重用審計八種，蒸餾自 `wiki/log.md` Query 條目）；新型質疑仍靠使用者，`scripts/open_loops.py` 的人類質疑時效燈不因本步驟而熄滅。
+題庫只代打使用者問過的已知質疑模式；新型質疑仍靠使用者，`scripts/open_loops.py` 的人類質疑時效燈不因本步而熄滅。
 
 **回報格式：**
 ```
@@ -48,7 +48,7 @@ disable-model-invocation: true
 
 ## 邊界
 
-- 由主編（本機主 session 或雲端頂層 session）親做，不派工——出題與判斷「讀者會不會迷路」是本步的全部內容。
+- 由主編（本機主 session 或雲端頂層 session）親做，不派工。
 - 修復只能補 callout／wikilink／index 摘要欄；❌ 的結構性缺口不在本步拆頁建頁，轉給 5o 厚頁流程（`.claude/skills/wiki-lint-sweeps/references/sweeps.md`）處置，本步只記頁名。
 - `news/` 唯讀、`log.md` 只能 append、繁體中文為主：見 `wiki/CLAUDE.md`「🚫 絕對限制」。
 - 驗證閘：7 的三題與 7b 的兩題各有明確三態結果（❌ 者已留待辦）才算完。

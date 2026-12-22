@@ -20,7 +20,5 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 **書寫風格：** 冷靜、可排序、不放大；核心論點壓一句 + 來源平台（HN/Reddit/dev.to + score）；對立觀點並陳不下定論；推論標「（推論）」。
 **收錄門檻：** 採用訊號（達對照表 `.claude/reporter-rules/shared.md` 中門檻／跨來源 source_count ≥ 2／實際回饋）+ 複現性（repo/可跑指令/數字）；無 repo/demo/連結的純主張、行銷稿不收。
 
-**分流鐵則補充：** GitHub Issues 條目屬功能記者（claude-code 已知問題）；僅當該 issue 引發跨平台討論（HN/Reddit 也在延燒）才作為 discussions 條目收錄。
-
 - patterns 與 discussions 是大型頁面，照 `.claude/reporter-rules/shared-when.md`「大型頁面讀取策略」讀
-- discussions 技術彙整新條目插入 `## 技術彙整` 標題**正下方**（非末尾）
+- 技術彙整新條目的插入位置與格式見 `.claude/reporter-rules/community/pages.md`「topics/community-tech-patterns」第 9 條（當月分組正下方，不加在末尾）；GitHub Issues 的分流見 `.claude/reporter-rules/community/daily.md`「分流鐵則」

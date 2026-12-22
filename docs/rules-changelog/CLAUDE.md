@@ -112,3 +112,13 @@ Claude Code 程式本體裡先出現、未公告的 `CLAUDE_CODE_*` 旗標（每
 - **三處有同步配對看守的重複，保留不刪。** 派工方式與回報九欄同時寫在 `classification.md` 與 `dispatch.md`，是因為兩份都會被直接抄進派工 prompt，配對的用途就是防其中一份漂移；刪掉一份等於拆掉 2026-08-15 那次事故後加的防線。`log-format.md` 與 `sweeps.md` 的回報行也保留，但配對原本只比對標籤，12-17 才發現 5i、5l 兩行內容已漂移，所以把這兩行的特徵字串加進配對。
 - **週報統計腳本（weekly_stats，從未建置） 的第二期計畫取消。** 它要自動算的是「管線型數字」（收錄則數、來源數），而現行規則已明文不收本刊的產製指標，計畫的對象不存在了。SKILL.md「後續」節、`forecast.md` 的指路與 registry 的白名單一併移除。
 - **頁面長度門檻由三個併成兩個。** 3f 入口層健檢的 500 行改成 600 行，與 `page-lifecycle.md`「頁面過長」和 `check_page_thickness.py` 同一口徑（兩者做的第一步本來就都是檢查入口層）；3e 的 200 行是不需動作的警示，維持不變。
+
+## 2026-12-22（規則瘦身）
+
+根目錄規則檔 `./CLAUDE.md` 未動（四千字、無重複）。其餘小幅精簡，行為規定未刪：
+
+- `.claude/rules/collection-scope.md`：存量盤點每日上限 2026-09-25 由 2 調為 3、同日加 `skills in:name` scope；「同一事件的媒體覆述」的起因是 2026-09-11 媒體區 8 條裡 7 條是同一份威脅情報報告的覆述。「目標讀者」三句原樣保留。
+- `.claude/rules/dev-done.md`：tree-claims 的起因是 2026-09-13 有 session 指名 `wiki/` 掃走另一個 session 的半成品。
+- `.claude/rules/web-reader-design.md`：陰影放寬提案（2026-07-26 美感 review，三處抬升容器）使用者裁決維持禁用，條文改指 `scripts/check_css_overrides.py`；`.tab-row`／`.entity-card` 是舊範例殘留的不存在類名；週報判準欄的查證探針格式（W41 起 `<!-- 查證：… -->`，舊期 `｜查證：…`）與使用者原話「那感覺不是給人看的」。
+- `.claude/commands/pipeline-change-check.md`、`.claude/commands/review-commands.md`、`.claude/commands/wiki-backfill.md`：合併重複說明。
+- `.claude/skills/claude-news-llm-wiki-design/SKILL.md`：2026-07-26 更正 quick-ref（舊版描述改版前的深色紫色系統）的註記移出。

@@ -16,8 +16,15 @@ BUDGET_FILE = "docs/rule-budget.json"
 
 
 def check(root: Path = ROOT) -> tuple[bool, list[str]]:
-    budgets = json.loads((root / BUDGET_FILE).read_text(encoding="utf-8"))["budgets"]
+    cfg = json.loads((root / BUDGET_FILE).read_text(encoding="utf-8"))
+    budgets = cfg["budgets"]
     ok, lines = True, []
+    for g in cfg.get("globs", []):
+        for path in sorted(root.glob(g)):
+            rel = path.relative_to(root).as_posix()
+            if rel not in budgets:
+                ok = False
+                lines.append(f"  ❌ {rel}：規則檔沒登記在 {BUDGET_FILE}——補一筆上限（新檔先想能不能併進既有的檔）")
     for rel, cap in sorted(budgets.items()):
         path = root / rel
         if not path.exists():

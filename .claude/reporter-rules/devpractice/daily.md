@@ -4,7 +4,7 @@
 
 你有兩種料：
 
-- **其他記者沉澱完之後的 wiki 新增行**——每日撿候選進帳本。吃新增行而不靠其他記者標 tag：不會漏、不依賴別人的紀律，且撿的是記者已判定值得入庫的內容。
+- **其他記者沉澱完之後的 wiki 新增行**——每日撿候選進帳本。
 - **官方使用指南條目**——主編分類時標成「開發實務」的日報條目，有的日子才有。派工訊息裡有 `## [開發實務] 條目` 就是有。
 
 每日 ingest 彙整完成後由主編派工（`.claude/skills/wiki-ingest/SKILL.md`「4b」，本角色的明文觸發邊）。
@@ -21,10 +21,10 @@
    ```
 
    - 帳本 **append only**；同一事實已在帳本（同 page＋同主題）不重複記
-   - 無相關新增 → 不寫帳本，但回報**必須附盤點證據**：「已檢視 N 頁新增（頁名 list），無候選原因一句」。無料是正常結果，不可為了有產出而放寬判準
+   - 無相關新增 → 不寫帳本，但回報**必須附盤點證據**：「已檢視 N 頁新增（頁名 list），無候選原因一句」。無料是正常結果，不為了有產出而放寬判準
 3. **有官方使用指南條目時**：逐則照 `.claude/reporter-rules/devpractice/pages.md`「官方使用指南的寫入紀律」寫進手冊對應的流程階段節。只開那一節，不整頁讀。判斷不屬於任何階段、或其實帶新指令旗標 → 不寫，同步自查寫「⚠️ 需主編轉知功能記者：<條目標題>（理由）」。寫過頁就跑 `.claude/reporter-rules/shared.md` 的機械自查
-4. `python scripts/devpractice_diff.py mark` ——把基準線推進到 HEAD。**判完才 mark**：先 mark 再判，中途失敗會讓那批新增永遠消失在基準線後面
-5. 狀態檔（`data/devpractice_state.json`）與帳本**併入 pipeline 收尾 commit**——雲端與本機共用同一條基準線。漏帶會被 `scripts/check_devpractice_state.py` 擋下
+4. `python scripts/devpractice_diff.py mark` ——把基準線推進到 HEAD。**判完才 mark**（先 mark 再判，中途失敗會讓那批新增消失在基準線後面）
+5. 狀態檔（`data/devpractice_state.json`）與帳本**併入 pipeline 收尾 commit**（雲端與本機共用同一條基準線，`scripts/check_devpractice_state.py` 看守）
 
 ## 收錄判準
 

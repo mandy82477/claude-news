@@ -120,3 +120,35 @@
 - **併回偵測端**：`.claude/reporter-rules/page-lifecycle.md` 的併回判準原寫「腳本沒有 `--thin` 之前不生效」，整節自我停用；改為手算指令即日生效（腳本尚無 thin 模式，加上後換成旗標並登記 sync_pairs）。
 
 **2026-12-13**（`weekly-linkcheck.yml` 掃描崩潰時改為紅燈）：「Verify report was produced」原本只驗檔案存在，而 repo 裡一直有上週那份；前一步又用 `|| true` 吞掉 exit code（有死鏈也是 exit 1，不能當失敗），所以腳本崩潰時 job 仍是綠燈、不寄信。改為比對報告是否比開掃時戳新。不比 `checked_at`：它只到日期，同一天重掃失敗分不出來。`test_a_crashed_scan_turns_the_job_red` 直接跑 workflow 兩步的 shell 看守。
+
+## 2026-12-22（規則瘦身）
+
+使用者：「是否有沒必要的規則，不然我怎麼都需要一直提醒」。`/wiki-lint` 五個 skill 與五份 references 照週報那一組的原則精簡：條文只留做什麼，下列內容搬到這裡。步驟代號、節標題、回報格式、指令與 registry 看守字串都沒動。
+
+**`.claude/skills/wiki-lint-sweeps/references/sweeps.md`（3.5 萬字 → 2.7 萬字）**
+- egress 探測：白名單可由使用者改（Trusted → Custom，見 `docs/cloud-runbooks/_shared.md`），寫死跳過的條文在環境改好後不會自己好起來，所以一律先探測。`weekly-wiki-lint-cloud` 自 2026-10-18 起把 `anthropics/claude-code`（sparse checkout `CHANGELOG.md`）列為第二個 source；`gh issue view` 走 GraphQL 在雲端回 403 的探針紀錄在 `docs/cloud-runbooks/probe-github-access-2026-10-18.md`。
+- 5a：`scripts/news_mentions.py` 強制 ≥2 別名、拒絕過寬詞、印命中原文行，理由在腳本檔頭，條文不再重述。Claude Code 通道現值寫在這一步，是因為功能類沒有 `weekly.md`，母頁結論層沒有別的週更觸發邊。
+- 5c：分 Lane 是因為兩條的成本結構不同；只看總逾期數看不出流量，所以要抄本輪目標與趨勢兩行；清零制的瓶頸是只有一個人做，不是總量（2026-09-20）；正常週進料約 20–35 筆，超過 60 筆要回頭看標記門檻；`data/pending_queue_history.csv` 不 push 序列會在雲端與本機之間斷掉。`🔎` 不可用在 Lane A：它的定義是已查官方一手確認未載（2026-08-29 B）。結案回掃：同步是雙向的，機制原本只有單向（2026-08-20 A）。
+- 5d：歸因日期對得上、日報卻查無的情形於 2026-09-12 在 07-26 issue #48407 踩到，原因是記者派工含未刊出的抓取條目。
+- 5g：高引用停滯是靜默失效，3c 只看 topics 的 `ongoing` 與 14 天、不看入鏈，5a 只管 radar 熱度，兩者都抓不到。門檻（入鏈 ≥ 15 且超過 21 天無新聞）住腳本，不另寫列表腳本以免有第二份門檻。調全域門檻會連真停滯一起放過，所以改單頁豁免；豁免在分布行仍看得到，理由寫進 `staleness_exempt` 欄。
+- 5i／5j／5k：各表的列數上限、退場天數原本在這裡又抄一次，改為只指向 `.claude/reporter-rules/safety-policy/pages.md`、`.claude/reporter-rules/commercial/pages.md`、`.claude/reporter-rules/community/pages.md` 與 `.claude/reporter-rules/community/weekly.md`；本檔改用表格列出每張表本步要看什麼。
+- 5n：只取官方回覆是因為 #6235 有 405 則留言。
+
+**`.claude/skills/wiki-lint-rules-health/SKILL.md`（2.2 萬字 → 1.6 萬字）**
+- 「雲端不改規則檔、記本機承接」原本在 6a、6c、6h、6j 與邊界各寫一次，合併成檔首「處置通則」一段。
+- 檔首：檢查者把自己排除在檢查範圍外是這類缺陷的共同形狀（2026-08-28 D）。
+- 6a：3a 判矛盾時「以較嚴謹者為準」會把結論下修，事後查實上修時被下修過的引用方不會自己回來，所以修完要回掃。
+- 6e：`ok` 旗標是「查過確認沒有」與「沒查」的分界；2026-09-12 lint 曾把 `interest:source-resilience`（已刻意撤下）誤看成窗死了 7 天；E 窗壞掉時會永遠冷啟動且吐 0、看起來像正常，星史檔行數檢查是它唯一的看守（2026-09-02）。window 現值 `rising`／`crossing`／`inventory`／`hn_bridge`，note 值域 `ok|cold_start|disabled|retired|rejected|error`。
+- 6g：三種歸因格式的日期分界（`（ref: url）` 至 2026-07-24、`[N]` 註腳 2026-07-25～09-03、行內連結 2026-09-04 起）；只計其中一兩種曾把新格式的日子讀成 0。09-03 以前的檔尾「選材門檻」附錄用同形狀條列。死鏈報告門檻取 8 天而非 10 天：報告週更，門檻要小於漏跑一次的間隔。linkcheck 每月第一週跑全量、其餘分層；分類器 `dead` 只認 404/410，401/403/429 歸 `anti_bot`，逾時與 5xx 重試後歸 `unverified`（2026-08-20 B／C）。
+- 6h：6d 只問規則還吻不吻合，不問還需不需要存在，所以另設密度審查。
+- 6i：「連續滿分與抓不到問題是同一枚硬幣」（2026-09-04）。
+- 6k：第一張表用加權 Jaccard（鄰居權重 1/度數；共享鄰居 ≥ 2、各自度數 ≥ 3、封存頁不列、只看正文引用邊），第二張表門檻 ≥1 則（`CO_LANDED_MIN_DEFAULT`），已相連的判定含任何 zone。同一支計算也餵詳頁「你可能也想看」（`alsoSee`）。
+
+**其餘**
+- `.claude/skills/wiki-lint/SKILL.md`：檢查點不搶部署的說明（檢查點只推 wiki 與帳本，Pages 部署內容與線上相同，與步驟 10 相隔數十分鐘）；渲染層驗收的依據是全域 `REVIEW-PRINCIPLES.md` 第 9 條（2026-08-09）；心跳對應每日 pipeline 的 `.claude/skills/web-publish/SKILL.md`「Step 6」。
+- `.claude/skills/wiki-lint-reporters/SKILL.md`：3g 配額取近一週新增量的約兩倍，因為 5c 的查證散文會持續寫出舊字樣而 `--queue` 撈不到；行為層抽驗依全域 `REVIEW-PRINCIPLES.md` 第 1 條（2026-08-28 B）。
+- `.claude/skills/wiki-lint-reporters/references/dispatch.md`：頁面範圍改動態認領後新增頁面不必回頭改派工表；3c 回升邊是因為下修有人管、回升沒人管頁面會單向沉底；「至今無後續」讀起來像已確認過（2026-08-08）。
+- `.claude/skills/wiki-lint-rules-health/references/adversarial.md`：2026-09-04 實測，冷讀者抓到內部語言外洩、無行動句、證據點不開；prompt reviewer 抓到規格改了機器沒跟（六個阻擋級中五個）與一個 U+0001 注入 bug。冷讀者用 sonnet 會明顯失去挑剔度。
+- `.claude/skills/wiki-lint-reader-acceptance/references/inquiry.md`：`wiki/log.md` Query 條目（35 筆起）的回顧結論是重大品質問題全部來自使用者不定期質疑，沒有一次是排程檢查抓到；質疑歸納為八種模式（溯源、缺席偵測、沉默質疑、讀者查找、可讀性、結構健檢、宣稱對帳、資產重用審計）。seed 綁 ISO 週是防重擲換題。抽題指令兩處一致由 registry 的 `equal_values` 配對看守，條文不再提。
+- `.claude/skills/page-audit-review/SKILL.md`：17 波寫了約 110 項回訪清單、沒有一項被逐項回訪過；15 波的跳數預測沒有一波準過。這份其餘內容已是每條一兩句的原則與角色表，沒有再砍。
+- `.claude/skills/wiki-lint/references/log-format.md`、`.claude/skills/wiki-query/`、`.claude/skills/wiki-readability/` 未動：前者是回報模板，後兩者本來就短，沒有事故敘述。

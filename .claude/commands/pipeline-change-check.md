@@ -5,7 +5,7 @@ argument-hint: baseline | compare
 
 # Pipeline Change Check
 
-修改 `src/news_aggregator/`、`scripts/build_web.py`、`.claude/skills/news-digest/references/format.md`、`.claude/skills/news-digest/references/selection.md` 的日報格式與選材規格、或收錄門檻規則（`.claude/reporter-rules/shared.md` 互動門檻對照表）**之前與之後**執行，防止改版靜默劣化產出。依 `$ARGUMENTS` 分兩種模式。本指令的義務登記在 `.claude/rules/dev-done.md` 第 4 條（改上述檔時自動載入），不靠記得。
+修改 `src/news_aggregator/`、`scripts/build_web.py`、`.claude/skills/news-digest/references/format.md`、`.claude/skills/news-digest/references/selection.md` 的日報格式與選材規格、或收錄門檻規則（`.claude/reporter-rules/shared.md` 互動門檻對照表）**之前與之後**執行，防止改版靜默劣化產出。依 `$ARGUMENTS` 分兩種模式。本指令的義務登記在 `.claude/rules/dev-done.md` 第 4 條。
 
 ---
 
@@ -29,8 +29,6 @@ argument-hint: baseline | compare
 3. 記錄當下 `git rev-parse HEAD`
 4. 寫入 `src/logs/pipeline_baseline.json`，含：快照建立時間、對應 digest 日期、指標組、git HEAD hash
 
-`src/logs/` 已被 repo 根的 `.gitignore` 中 `logs/` 規則涵蓋，`pipeline_baseline.json` 屬工作狀態不需 commit，也不需另外調整 `.gitignore`。
-
 ## 模式二：`compare`（改動後、首次跑完 pipeline 之後）
 
 1. 讀取 `src/logs/pipeline_baseline.json`；不存在則提示先跑 `baseline` 並中止
@@ -48,5 +46,5 @@ argument-hint: baseline | compare
 ## 注意事項
 
 - 本指令不執行 `python -m news_aggregator.main`（不重新抓新聞），只讀既有 digest JSON
-- `baseline` 檔案是工作狀態快照，不是內容產物，不進 git
+- `src/logs/pipeline_baseline.json` 是工作狀態快照，不進 git（`src/logs/` 已被 `.gitignore` 涵蓋）
 - 兩模式皆不修改 `wiki/`、`news/` 任何檔案

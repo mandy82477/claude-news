@@ -9,11 +9,9 @@ disable-model-invocation: true
 > **這是每週工作的第二段，不是入口。** 平常跑 `/weekly`（總指揮，會先跑 `.claude/skills/weekly-report/SKILL.md` 再跑本 skill）；單獨執行本 skill 只在補做策展那一段時使用。
 > 單獨執行時，收尾（步驟 6）由本 skill 自己負責；由 `/weekly` 帶起時，**步驟 6 一律跳過**，收尾交給總指揮統一做（單一 push）。
 
-每週執行一次，建議在週末或週一執行，可與 `.claude/skills/wiki-lint/SKILL.md` 同一天跑。
+每週執行一次。`.claude/skills/wiki-lint/SKILL.md` 管結構正確性（矛盾、孤立頁面、過期狀態、過長頁面）；本 skill 只做延伸判斷：找出值得加碼追蹤的主題。每一項由主編判定做或不做，做的直接執行，不做的把理由寫進 log。
 
-**與 `.claude/skills/wiki-lint/SKILL.md` 的分工：** wiki-lint 處理結構性正確性與精簡（矛盾、孤立頁面、過期狀態、過長頁面重構）；本 skill 只做**延伸判斷**——找出值得加碼追蹤的主題，是主觀取捨；每一項由主編判定做或不做，做的直接執行，不做的把理由寫進 log。
-
-派工 prompt 全文、月度聚焦校準 agent 規格與輸出表、彙整清單格式、log 模板住 `.claude/skills/wiki-weekly-review/references/dispatch.md`，本檔不重述——**派工前逐字讀它**。
+派工 prompt 全文、月度聚焦校準規格與輸出表、彙整清單格式、log 模板住 `.claude/skills/wiki-weekly-review/references/dispatch.md`，派工前讀它。
 
 ---
 
@@ -31,13 +29,11 @@ disable-model-invocation: true
 
 ### 2. 六位記者並行判斷（同一訊息中平行呼叫全部）
 
-沿用 `.claude/skills/wiki-ingest/references/dispatch.md` 的類別對應表與派工方式（`subagent_type: "general-purpose"`＋prompt 首段角色前導導向 `.claude/agents/wiki-reporter-[category].md`）。每個 Agent 呼叫必須明寫 `model`。
-
-prompt 全文見 `.claude/skills/wiki-weekly-review/references/dispatch.md`「六記者派工 prompt」。
+沿用 `.claude/skills/wiki-ingest/references/dispatch.md` 的類別對應表與派工方式（`subagent_type: "general-purpose"`＋prompt 首段角色前導導向 `.claude/agents/wiki-reporter-[category].md`），每個呼叫明寫 `model`。prompt 全文見 `.claude/skills/wiki-weekly-review/references/dispatch.md`「六記者派工 prompt」。
 
 ### 月度加項：聚焦校準
 
-**每月執行一次**（判斷方式：`wiki/metrics.md` 的「聚焦命中率」欄**本月尚無數值** → 執行；已有數值 → 輸出「本月聚焦校準已執行，跳過」並跳過本節）。判斷產出物而非執行記錄（立法理由見沿革檔 `docs/rules-changelog/wiki-weekly-review.md` 2026-07-16）。
+**每月執行一次**（判斷方式：`wiki/metrics.md` 的「聚焦命中率」欄**本月尚無數值** → 執行；已有數值 → 輸出「本月聚焦校準已執行，跳過」並跳過本節）。判斷看產出物，不看執行記錄。
 
 執行時派一個 agent（明寫 `model`），規格與輸出表見 `.claude/skills/wiki-weekly-review/references/dispatch.md`「月度聚焦校準」。命中率數字 append 進 `wiki/metrics.md` 對應欄（只 append 不改舊列）。
 
@@ -53,7 +49,7 @@ prompt 全文見 `.claude/skills/wiki-weekly-review/references/dispatch.md`「�
 
 ### 4. 執行判定
 
-判定要做的項目，若牽涉多頁修改可再次平行派工對應記者執行；若牽涉新頁面建立，讀 `.claude/reporter-rules/page-templates.md` 頁面格式模板。此階段派工同樣沿用 明寫 `model`。
+判定要做的項目，若牽涉多頁修改可再次平行派工對應記者執行；若牽涉新頁面建立，讀 `.claude/reporter-rules/page-templates.md` 頁面格式模板。此階段派工同樣明寫 `model`。
 
 ### 5. 記錄
 
@@ -61,9 +57,7 @@ prompt 全文見 `.claude/skills/wiki-weekly-review/references/dispatch.md`「�
 
 ### 6. 收尾閉迴路：commit wiki + build web + 單一 push
 
-> **由 `/weekly` 帶起時跳過本步驟**（`.claude/commands/weekly.md` 會在兩個子流程都跑完後統一收尾）。只有單獨執行本 skill 時才執行以下內容。
-
-**僅當步驟 4 實際執行了頁面修改時才需要**（主編判定全數不做且無 log 以外變更 → 仍須 commit log.md 這一筆，照走本步）。本 skill 改 `wiki/*.md` 不會自動上站，web build 僅發生於本步與 `/news-pipeline`。
+由 `/weekly` 帶起時跳過本步驟（`.claude/commands/weekly.md` 統一收尾），單獨執行本 skill 時才做。主編判定全數不做時仍要 commit `wiki/log.md` 那一筆，照走本步。
 
 照 `.claude/skills/wiki-lint/SKILL.md` 步驟 10 的 1、2、3、5 執行（commit wiki → `scripts/gate_web_build.py` → build web 並 commit → 單一 push），不做 3b、4、4b（不寫心跳、不記命中帳）。與該節的差異只有兩處：步驟 1 只 add `wiki/`；commit 訊息用 `wiki: weekly review YYYY-MM-DD` 與 `web: rebuild YYYY-MM-DD（週度回顧上站）`。
 
@@ -75,3 +69,5 @@ prompt 全文見 `.claude/skills/wiki-weekly-review/references/dispatch.md`「�
 - 繁體中文為主；`wiki/log.md` 只能 append，不可修改既有條目；`news/` 唯讀。
 - 步驟 3 每一項都要有主編判定（做／不做＋理由）；必做項不得判不做。
 - 單獨執行時步驟 6 的 `gate_web_build.py` 放行才 build web；由 `/weekly` 帶起時步驟 6 跳過，收尾由總指揮負責。
+
+沿革：`docs/rules-changelog/wiki-weekly-review.md`。

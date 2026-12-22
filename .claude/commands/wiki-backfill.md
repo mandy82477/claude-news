@@ -9,18 +9,13 @@ argument-hint: YYYY-MM-DD [YYYY-MM-DD]
 
 **使用時機：僅當日報（`news/YYYY-MM-DD.md`）已存在、只需補 wiki 時使用。若日報也缺，改用 `/news-pipeline YYYY-MM-DD`（會重抓新聞 + 生成日報 + ingest + web 建置）。**
 
-## 使用方式
-
-- 單一日期：`/wiki-backfill 2026-05-10`
-- 日期範圍：`/wiki-backfill 2026-05-08 2026-05-10`（從起始日至結束日逐一補跑）
-
 ## 步驟
 
 ### 1. 解析目標日期
 
 從 `$ARGUMENTS` 取得日期（一或兩個 YYYY-MM-DD）：
-- 單一日期：只補跑該日
-- 兩個日期：視為 [起始, 結束]，逐日補跑（含兩端）
+- 單一日期（`/wiki-backfill 2026-05-10`）：只補跑該日
+- 兩個日期（`/wiki-backfill 2026-05-08 2026-05-10`）：視為 [起始, 結束]，逐日補跑（含兩端）
 
 ### 2. 確認日報存在
 

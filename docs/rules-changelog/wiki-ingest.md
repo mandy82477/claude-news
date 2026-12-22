@@ -67,3 +67,28 @@
 ## 2026-10-04（ingest checklist 專案根）
 
 checklist 強制核對項與 SKILL 內一處仍寫 `CLAUDE_NEWS/wiki/`，改為「repo 根下的 `wiki/`」。見 claude-md-edit 沿革同日段。
+
+## 2026-12-22（規則瘦身）
+
+使用者：「是否有沒必要的規則，不然我怎麼都需要一直提醒」「日報和 wiki 的規則也一起重構」。照週報那一輪的三類原則改寫 `.claude/skills/wiki-ingest/SKILL.md`、`.claude/skills/wiki-ingest/references/classification.md`、`.claude/skills/wiki-ingest/references/dispatch.md`、`.claude/skills/wiki-ingest/references/checklist.md` 與 `wiki/CLAUDE.md`。步驟編號、節名、指令、契約字串都沒動，行為規定沒有刪。
+
+**程式已在擋、條文改成一句指路的：**
+- routing 的填法（漏則、多了原料外的 URL、排除沒理由、理由寫「重複」、殼層摘要、`note` 以「請／記得／順手／同步」起句、來源未註冊、類別名不合法）：`scripts/build_ingest_packets.py` 與 `scripts/check_classification_log.py` 都會擋，條文收成一張四欄填法表。
+- 殼層摘要與重複理由兩條只對 `ENFORCE_FROM` 起的日期阻斷、舊行降為警示（帳本 append only，舊行改不了，阻斷等於死鎖），`--enforce-all` 供追溯稽核：屬腳本行為，條文不再重述。
+- 包檔內容（來源 slug、日報段落原文、`日報未收錄`／`專頁定向` 旗標、同事件聚合、`已收錄比對`、逾 25K 字元切份）：由腳本填，SKILL.md 不再列舉，`dispatch.md` 留一句。
+- 收報腳本剔除哪些歸因行、`ingest_gate.py` 挑哪幾道閘（新鮮度、feature-radar 對帳、懸置標記、階層、讀者語言、字元上限、tools 決策表、log 轉知對帳）、`ingest_metrics.py` 摘要表欄位與冪等：看腳本輸出即可。
+
+**搬來這裡的理由與事故：**
+- 派工必須由最上層 session 發出：記者的完成通知只回得到最上層 session；2.1.288 起 Agent 工具已無 `run_in_background` 參數、子 agent 一律背景。未指定 `model` 會繼承主 session 模型，六記者並行足以打穿訂閱配額（`.claude/hooks/guard_roles.py` H8）。
+- 為何不用自訂 `subagent_type`：雲端 routine 曾多次載不到專案層 `.claude/agents/`，每次退回 general-purpose＋手工內嵌規則，形成本機與雲端雙軌；2026-08-15 裁決內嵌路徑轉正為唯一正典。
+- 分類回退一類一次呼叫：每次呼叫都是完整記者啟動，讀角色檔與規則檔就要十幾萬 token。一則最多一跳：雲端無人值守，否則會來回乒乓。回退不登轉知帳本：分類回退是主編分錯，當場修。
+- 主編分類是整條鏈唯一沒有第二人把關的一步，分類帳是它唯一的留痕與對帳點；帳本記全部而不只記排除，是因為「忘了處理」和「判斷排除」在只記排除的帳上長得一樣。
+- 分流鐵則的依據：`community-tech-discussions` 收錄門檻本就列「重要人士具名表態」為合法訊號來源，`community-tech-patterns` 的觸發條件從未限制出處；分類表若讀起來像「社群＝社群產出」，官方使用指南在分類層就沒有落點。
+- 派工禁止臨場加寫的兩側防線（派工端＋記者端「規則檔優先於派工訊息」）：只修派工端仍靠主編每次記得，只修記者端則主編不知道自己在製造矛盾。
+- 3b 複核包要帶摘要：缺摘要時複核記者只能用主編的理由審主編的理由。3c 附件條件式：原輪未派工的類別不附，等於該類別當天的轉知票被跳過。
+- 內容閘前移到步驟 4½：紅多半出在本輪剛寫的檔，拖到 Phase C 就變成另一個執行者事後補。`ingest_metrics.py` 在雲端 routine 是否留有 transcript 尚未以探針證實。
+- `wiki/CLAUDE.md`「兩個已付過學費的失敗模式」：index「近期異動」曾長到全檔 83%，是 log 的第五份副本（2026-08-02 瘦身）；2026-07-25 週更無聲失敗而死因不可考，因為連開跑記錄都沒有。index 拆分門檻為 2026-08-05 裁決，按領域拆是因為資料夾拆法不對齊任何查詢或維護維度。搜尋策略第 2 路「候選全部開」的事故是 2026-09-14（問「agent 視覺化」，答案頁寫「可觀測性／協調地圖」，關鍵字篩候選漏掉）；第 5 路「概括覆蓋不算會被更新」是 2026-08-05（large-codebase-workflow 孤兒化 10 天）。
+
+**合併的重複：** SKILL.md 開頭與步驟 1 各列一次參考檔，合成一張表；步驟 1 三段「再取…」合成一張表；步驟 2 的 exit code 處置改成表；類別↔角色檔對照表只留 `dispatch.md` 一張，`classification.md` 改一行列出；「prompt 不重抄規則」「原樣貼入包檔」在 `dispatch.md` 出現三次，收成檔首的共通四條；SKILL.md「邊界」與步驟內文重複的三條刪去。
+
+**字數：** SKILL.md 15,687 → 約 12,300；`classification.md` 11,445 → 8,465；`dispatch.md` 6,222 → 5,462；`checklist.md` 6,823 → 6,139（主體是核對清單與 log 格式，可砍的少）；`wiki/CLAUDE.md` 9,420 → 7,628。

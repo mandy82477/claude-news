@@ -92,3 +92,21 @@
 - **熱度值必須會衰減**：否則讀者按熱度選到已沒人討論的功能。
 - **⏳ 觀望是對讀者的承諾**：標了就是承諾「還在看，之後會有結論」，到期必須回頭給結論。
 - **查證方法缺任一步**：漏抓會把活的判死、假命中會把死的判活。
+
+## 2026-12-22（規則瘦身）
+
+使用者：「是否有沒必要的規則，不然我怎麼都需要一直提醒」。`.claude/reporter-rules/features/pages.md` 3.0 萬 → 2.6 萬字，`.claude/reporter-rules/features/daily.md` 微調。頁名、節名、表頭、feature-radar 的欄位與標記字串一字未動；`scripts/check_feature_radar.py` 與 registry 看守的字串（時間閘、不補舊條目湊數、本週無新達標功能）都在。
+
+**從條文搬出的理由與事故：**
+- ⭐ 時間閘：熱度只加不減，沒有時間閘候選池會固化成「歷代名人堂」（2026-08-08 凍結 14 天）。不得換上更舊條目：本節的讀者契約是「這禮拜有什麼值得跟」，誠實說沒有優於推一個三個月前的功能。
+- 新條目要補全覽表：只寫詳細條目不補表列，該功能在索引上等於不存在。
+- `## ⚠️` 階梯表：原本「判準句」與「每次 ingest 第 2 步」各寫一次收錄範圍，併成一處。
+- official-community-gap「拿整張表對官方一手」：2026-09-19 查證時 14 列中至少 5 列低估官方，且錯的方向一致，根因是這一欄沒有人定期對一手。
+- 退場時鐘用 `## 時序`：它是該頁唯一每次改列都會留痕且 grep 得到的社群側紀錄；用「核對日」會被 5n 每週撥回去，用「官方功能還在不在」則每個 ✅ 列永遠留著。
+- 5n 的步驟與指令：`.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5n 已有同一份，`.claude/reporter-rules/features/pages.md` 改成一句指過去。細節備查：#6235 有 405 則留言所以只取官方回覆；`gh issue view` 走 GraphQL 在雲端回 403（探針 `docs/cloud-runbooks/probe-github-access-2026-10-18.md`）。
+- 「核對日」無機械看守：`scripts/check_wiki_freshness.py` 只看頁面層新鮮度、`scripts/check_cell_limits.py` 只看字元數、`scripts/check_pending_markers.py` 只看懸置標記；最小看守方案（存量基線、逾 45 天 WARN／90 天 FAIL）記在 `docs/page-audits/ledger.md`。
+- anthropic-agent-stack：積木節自 2026-09-12 起為母頁主軸（原「這些積木能組出什麼架構」降為附錄）；該頁 2026-09-10 自 managed-agents 升格為母頁（使用者裁決）。落點在該頁而不在 feature-radar 的原因：radar 是一則一則的功能卡，放不下跨功能的組合關係。
+- managed-agents 零件狀態表要週更回訪：該頁進料幾乎全是 SDK release note，而 release note 不說成熟度。
+- claude-code-experimental：exit 2 的錯誤訊息只寫階欄，真正原因也可能是旗標前綴。
+- `.claude/reporter-rules/features/daily.md`：`wiki/topics/coding-workflow-guide.md` 領域改為 💻 開發實務的經過；否定證據是讀者判斷值不值得的唯一反向材料。
+- `.claude/agents/wiki-reporter-features.md`：條目格式不抄在角色檔，是因為副本會落後於狀態值域與必填段。

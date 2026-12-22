@@ -21,3 +21,9 @@ W43 週度延伸回顧，安全政策記者提案、使用者「前面的你就�
 ## 2026-12-20（研究用途限制升格為子頁 topics/claude-research-use-restrictions）
 
 W51 週度延伸回顧，安全政策記者提案、主編判定做：Anthropic 12-18 公告從下一代 Opus 起擋 LLM 預訓練研究，一週內 Hacker News 有四串高分討論、八家以上媒體報導，內容卻散在兩個 RSI 子頁、社群爭論頁、商業風險頁與資安頁共五處。新開子頁掛在 `topics/recursive-self-improvement` 底下，`.claude/reporter-rules/safety-policy/daily.md` 的 RSI 路由列同步加上第三個子頁的收件範圍。
+
+## 2026-12-22（規則瘦身）
+
+`.claude/reporter-rules/safety-policy/pages.md` 的兩張結論表（`## 現在有哪幾條線在動`、`## 現在還擋不住的攻擊`）原本各是一段五六百字的長句，判準、排序、退場、滿載、補位、入口、狀態全擠在一起；改成逐項清單，條文內容未刪，字數幾乎不變（1.79 萬 → 1.78 萬字）。本組沒有程式在擋的表格契約佔絕大部分，沒有可砍的敘事。`.claude/reporter-rules/safety-policy/daily.md` 與 `.claude/agents/wiki-reporter-safety-policy.md` 未動。
+
+搬出的一句理由：讓位註記寫進 `%% %%` 而不進正文，是因為讓位理由對讀者沒有價值（「表滿載」另是 `scripts/check_reader_language.py` 的禁詞，條文保留這半句）。

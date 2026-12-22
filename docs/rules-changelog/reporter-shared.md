@@ -57,3 +57,33 @@
 - #19 升格列改寫而非照抄：原案「GA 升 ✅、有範圍升 ⚡」把狀態軸（正式發布）與試用價值軸（看使用案例）混成一件事，落地版改成「GA 當輪改狀態，試用價值照使用案例另判」。
 - 不採納／延後：#18（5j「四表」改「五表」）——該字串被 registry 兩條 sync_pair 逐字錨定，且 `.claude/skills/wiki-lint-sweeps/references/sweeps.md` 與 `.claude/skills/wiki-lint/references/log-format.md` 都有別的 session 未 commit 的改動，混改會讓 commit 範圍說不清，留待那兩檔收乾淨後同批改字串與 registry；#16 的 `.claude/skills/web-publish/SKILL.md` 沿革行殘骸同理（該檔有別人的未 commit 改動），留一處未清。
 - 報告末段「長度與注意力補充」（`.claude/reporter-rules/commercial/pages.md` 拆小標、五份讓位註記副本收斂）不在 20 項編號內，未動。
+
+## 2026-12-22（規則瘦身：人物）
+
+`.claude/reporter-rules/people/daily.md` 與 `.claude/agents/wiki-reporter-people.md` 同批精簡，行為規定未動。
+
+- `daily.md` 回報格式拿掉「不在此寫死欄數——該契約會增欄，寫死的數字必然漂掉」的理由，「相關議題連結」的網站說明收成括號一句。
+- 角色檔末兩條重述 `daily.md`「更新規則」（懸置標記寫法、`active（單一來源）`、歷史記錄格式），改成一句指過去，只留角色檔獨有的「每筆附來源媒體名」與「不用待核實字樣」。
+- 人物類檔案本來就短（1.3 千字與 1.0 千字），沒有事故敘事可搬，只各少了幾十字。
+- 待主編複核：`scripts/pending_markers.py` 第 438 行註解說人物頁索引狀態是 `active（待核實）`，條文寫的是 `active（單一來源）`，兩邊說法不同；本輪沒有動任何一邊。
+
+## 2026-12-22（規則瘦身）
+
+與 `docs/rules-changelog/wiki-ingest.md` 同日段同一輪。改寫 `.claude/reporter-rules/shared.md`、`.claude/reporter-rules/shared-when.md`、`.claude/reporter-rules/batch-edit.md`、`.claude/reporter-rules/README.md`。節名、回報骨架欄名、門檻表、自查表都沒動，行為規定沒有刪。
+
+**搬來這裡的理由：**
+- 不可再委派：再委派會讓完成通知迷路、品質無人驗收。規則檔優先於派工訊息：規則檔是版控的單一來源，派工訊息每天重打，後者落後前者是常態。
+- `monitoring` 回升要當天做：記者手上正拿著那則新聞，週更的掃描要再等最多 7 天。
+- 意涵句寫不出就不寫：空的意涵句讓讀者以為有結論。缺項自白與（推論）、懸置標記說的是同一件事，所以不並用。
+- 一句一資訊點的原反例：「A 發生了，這延續了 B 的趨勢，顯示 C 可能正在 D（推論），惟 E、F、G 未見細節」。
+- 來源欄含 `＋` 每個來源各報一筆：低流量官方來源幾乎必定在 dedup 輸給 HN／Google News，只報勝出來源會讓它們在記分卡上長期零貢獻。來源節點連結機制已於 2026-07-11 撤除。
+- 機械自查順序固定：`--page` 只是過濾檔案清單、判定與全庫模式同一段程式碼，漏的是「跑完之後又改了一次」。`check_cell_limits.py` 改寫既有超限列而不變長本來就放行，被點名代表那是新內容；基線只准人工變緊。原判斷式：「我跑過而且通過」與「我沒跑」在回報上長得一樣，那個欄位就沒有作用。
+- 事實更正必回掃先看入邊再 grep：先窮舉機器查得到的，再補機器查不到的；次序反過來會停在腦補的那一半（2026-08 三次漏回掃都敗在關鍵字沒想到）。
+- `batch-edit.md`：每個 Edit 是一回合、每回合重算整個 context，批次套用把回合數從幾十降到個位數。
+- `README.md` 頁數不寫死：拆頁波次每改一次就全錯一輪。
+
+**程式已在擋、條文收短的：** 讀者語言禁詞（清單住 `scripts/check_reader_language.py`，存量走 `data/reader-language-baseline.json` 只擋新增、每週於 `/wiki-lint` 6l 清理）；儲存格與細節區上限（`scripts/check_cell_limits.py`）；再委派與改動工作區的 git 指令（hook）。
+
+**合併的重複：** `shared.md` 三句各自獨立的「先讀 `shared-when.md` 某節」收成一張清單；「機械自查」四支腳本的逐支長段收成四條；「派工過程不上頁」兩段合一。
+
+**字數：** `shared.md` 16,619 → 約 13,600；`shared-when.md` 4,829 → 3,864；`batch-edit.md` 2,581 → 2,327；`README.md` 3,781 → 3,496。`shared.md` 剩下的主體是門檻表、自查表、回報骨架與書寫上限，都是記者每天照著填的契約。
