@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-19"
+last_updated: "2026-12-23"
 last_news_update: "2026-10-10"
 status_main: "active"
 days_since_news: 74
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-09 辭職並公開示警 AI 風險，成為主流媒體報導焦點
 **首次出現：** 2026-09-09
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-10-10
 
 > **稱九成把握中國間諜已滲透美國 AI 公司**（2026-10-10）
@@ -65,10 +65,6 @@ Coxon 的資歷經具名媒體獨立查證（2026-09-26 查證）：英國劍橋
 **WSJ 人物報導的主角即本人**（WSJ，2026-09-17 刊出；2026-10-03 查證）：報導稱一名離開 Anthropic 的匿名數學研究者已成為 AI 安全議題的代表性人物；WSJ 官方 X 帳號以「Jacob Coxon quit his job…How an anonymous math whiz became the face of the AI apocalypse」導引該文（[WSJ on X](https://x.com/WSJ/status/2100543615709646901)），身分已由 WSJ 自行點名，不再是推論。本人 X 帳號 hilbertspaess 即其辭職貼文帳號。報導正文因付費牆未讀，內容細節以媒體摘要為準。
 
 Hacker News 讀者對 Coxon 的資歷提出質疑，稱其「較資淺、公開發表著作不多」，質疑此番言論的份量是否足以佐證「pretraining 研究員」的頭銜（HN 討論，2026-09-09）。**並非全體讀者採信此番警告的重要性**，本頁不單方陳述其警告，兩面並陳。**後續（2026-09-26 查證）：** Time、Fortune 等具名媒體已獨立查證 Coxon 曾任 OpenAI Member of Technical Staff（參與 GPT-4o 開發），2024 年轉任 Anthropic 資深 pretraining 研究員，資歷非空言；惟 🔎 **查無官方**（標 2026-09-09｜查 Jacob Coxon、GPT-4o｜複 2027-01-02）｜**Anthropic／OpenAI 官方是否證實其任職與指控**（2026-10-17 查證）：anthropic.com 新聞室與搜尋均無相關聲明，OpenAI 亦未見（2026-11-14、12-19 複查同）；任職僅靠具名媒體。
-
-另有 Forbes 報導（2026-09-10，僅標題可用）稱馬斯克公開嘲諷一名「前 Anthropic 員工」對 AI 滅絕風險的警告「看起來像是一場設局」；該報導未點名對象，研判可能即針對本人一系列表態，惟未經證實。The Guardian 於 2026-09-11（僅標題可用）延續報導馬斯克的嘲諷，標題改稱「更多 Anthropic 研究員」示警並遭馬斯克斥為「psyop」，涵蓋範圍研判已擴及本波多名離職研究員（見 [[entities/joe-benton]]、[[entities/josh-engels]]），非僅針對本人。
-
-另有 Hugging Face 執行長於 Business Insider 報導（2026-09-11，僅標題可用）評論一名 Anthropic 研究員的 AI 風險警告，比喻為「問空調師傅氣候變遷」（Like asking your AC guy about climate change），暗示質疑其專業代表性；報導未點名對象，研判與本波辭職／警告報導相關，惟未經證實。
 
 **Guardian 分析「這波 AI 末日警告為何破圈」所指即本人**（2026-09-15 報導；2026-10-03 查證）：The Guardian 分析〈Why this AI doomsday warning from former Anthropic researcher broke through〉，據轉述該文的 aiweekly.co、The Bold News 摘要，討論對象為本人（劍橋數學畢業、先 OpenAI 後 Anthropic 的 pretraining 研究員，X 貼文 24 小時內逾 9,000 萬觀看），為何比過往警告更能進入主流（Guardian 原文本輪未能直接開啟，以轉述為準）。CalMatters 同期報導（09-14，轉載於 Livermore Vine）指加州公務員退休基金 CalPERS 董事會在本人辭職後討論是否公開支持 AI 護欄或暫停開發。本條不再指向 [[entities/evan-hubinger]]、[[entities/joe-benton]]、[[entities/josh-engels]]。
 

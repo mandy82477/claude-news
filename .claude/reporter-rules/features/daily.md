@@ -26,11 +26,11 @@
 | `wiki/topics/official-community-gap.md` | 官方功能 vs 社群痛點缺口變化 |
 | `wiki/topics/claude-code-experimental.md` | 「Build Flags」來源條目（每版至多一則）；四階追蹤表的升階證據與紀律見 `.claude/reporter-rules/features/pages.md`「topics/claude-code-experimental」 |
 | `wiki/topics/anthropic-product-matrix.md` | 產品 × 功能對照表（衍生頁，類別路由接不到，以下觸發邊明文登記）：日報出現官方導覽列 Product 選單或訂價頁分組變動、新增產品頁、說明中心「哪裡可用」段落變動（某功能新增或移除某介面、beta 轉正）時，更新對應格（狀態｜方案｜說明｜來源｜查證日｜來源種類）與頁頂 callout；格子事實以官方一手來源為準，日報只是觸發。**每週核對一次**：對照頁「對照表」各功能的來源 URL 抽查，與標頭 `對照角色：` 欄的 🛠️ 頁是否一致。🛠️ 頁新增或改角色時，同步標頭 `**對照角色：**`（四選一規則見 `.claude/reporter-rules/page-templates.md`） |
-| `wiki/feature-radar.md` | 新增/更新功能條目（**須回報主編彙整**，不直接寫入） |
+| `wiki/feature-radar.md` | 新增/更新功能條目、新期限進「⏰ 倒數中」（**回報主編彙整**，不直寫） |
 
 > 上表為核心頁面與觸發條件；此外 `wiki/index.md` 中領域為 🛠️ 工具/功能 的所有頁面（含日後新增）皆由本記者負責維護與 lint。
 
-GitHub Issues 來源的高互動 bug/issue 條目歸功能記者，記入 `claude-code-known-issues.md` 對應分組（含 issue 編號與連結）；不進 feature-radar。
+GitHub Issues 來源的高互動 bug/issue 條目歸功能記者，記入 `wiki/entities/claude-code-known-issues.md` 對應分組（功能請求進「💡 功能請求」組；含 issue 編號與連結）；不進 feature-radar。
 
 ---
 
@@ -51,8 +51,6 @@ feature-radar 只收**使用者可實際取用、呼叫、設定或執行的官�
 | 定價 / 計費 / 配額政策 | Agent SDK 計費切割 | `entities/pricing` |
 | 商業合作 / 融資 | TCS / DXC 合作 | 合作 → `topics/anthropic-partnerships-compute`；融資 → `topics/anthropic-ipo` |
 | 純策略表態（無新功能）| HTML 輸出背書 | `topics/community-tech-discussions` 或略過 |
-
-> 模型本身算功能（可選用）；模型的**定價**歸 `entities/pricing`。
 
 ---
 

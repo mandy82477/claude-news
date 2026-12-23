@@ -35,7 +35,7 @@ flowchart TD
     B3["Step 3 派工：同一訊息並行六記者<br/>五區塊 prompt、foreground、sonnet"]
     B4["記者寫自己領域的頁：wiki/entities 與 wiki/topics<br/>標頭欄位＋頁頂 callout＋時序"]
     B5["Step 4 主編彙整 index.md／feature-radar.md／log.md<br/>／source_attribution.jsonl／pending-handoffs.jsonl"]
-    B6["Step 4b/4c：devpractice 沉澱吃本輪 diff<br/>＋market 判讀吃日報重讀，都排在彙整之後"]
+    B6["Step 4c：market 判讀吃日報重讀，排在彙整之後<br/>（devpractice 改每週整併，不每日派工）"]
     B7["Step 2b 讀者版日報：build_reader_digest.py<br/>投影各頁當日 callout → daily/YYYY-MM-DD.md"]
   end
   subgraph PC["Phase C · 背景 agent（sonnet）"]
@@ -56,7 +56,7 @@ flowchart TD
 
 - **不可委派段＝Phase B 的 Step 2。** 記者必須 foreground 派出，背景記者的完成通知回不到派工 agent；記者自己也不得再呼叫 Agent tool。所以整條 pipeline 只有 A 與 C 外包給背景 agent，B 由呼叫 session 親自跑。
 - **失敗退路不對稱：** Step 1a 失敗直接停（沒有日報就沒有可 ingest 的東西）；Step 2 失敗仍進 Phase C（web build 不依賴 wiki）；Step 2b 失敗不阻斷；唯一的閘是 Step 4 的 web build gate。
-- **順序不是美學：** Step 2b 必須排在記者覆寫 callout 之後、commit 之前，它讀的就是那些 callout；4b／4c 必須排在彙整之後，因為它們吃的是已定稿的 diff 與已定稿的事實頁。
+- **順序不是美學：** Step 2b 必須排在記者覆寫 callout 之後、commit 之前，它讀的就是那些 callout；4c 必須排在彙整之後，因為它吃的是已定稿的 diff 與已定稿的事實頁。
 - **「沒看過」比「不收」嚴重：** 日報是給讀者的篩選結果，wiki 是沉澱層，所以 Step 1 一定要把未進日報的條目一起餵給記者——收不收由各記者的門檻決定，沒看過不行。
 
 ---

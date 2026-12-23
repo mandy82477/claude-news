@@ -3,7 +3,7 @@ page: "topics/model-task-leaderboard"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-20"
+last_updated: "2026-12-23"
 last_news_update: "2026-08-05"
 update_freq: "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 140
-inbound_links: 25
+inbound_links: 28
 attribution_count: 0
 attribution_last: null
 top_source: null
@@ -31,9 +31,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **更新頻率：** 🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）
 **新鮮度豁免：** 本頁吃外部榜單而非新聞，週更規則明文不動「最後新聞更新」，以天數判停滯對它恆為真
 **開始日期：** 2026-08-05
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-08-05
-**蒐集邊界：** 每週抓取 12 個公開活榜單的領先者，抓不到的榜會在「本週註記」寫明；只涵蓋**模型**層排名，Codex CLI、OpenCode 這類工具（harness）不在榜上。帶跑分數字的第三方對照評測不在本站蒐集範圍，因此本頁沒有「Claude 對某家」的頭對頭實測。
+**蒐集邊界：** 每週抓取 12 個公開活榜單的領先者，抓不到的榜會在「本週註記」寫明；只涵蓋**模型**層排名，Codex CLI、OpenCode 這類工具（harness）不在榜上。帶跑分數字的第三方對照評測不在每週抓取範圍，只有日報收到、且查證過的才寫進「綜合指數與頭對頭」，所以那一節一定不完整。
 
 > **本週快照重點**（2026-12-20）
 > GPT-6.3 Astra 這週也拿下寫文案、聊天榜的第一名，做網頁榜的領先同時拉大；Claude Opus 5.5 與 Fable 5.2 在做網頁榜仍是第二、三名。影片榜前三名全換、音樂榜首位換成 Mureka V9.6，其餘各榜變動很小。
@@ -42,11 +42,29 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **跨家模型的「誰強」到這一頁為止；跨工具（Codex CLI、OpenCode 這類 harness）本站目前答不了，原因見下方第一點**——本頁回答「做某類任務，目前哪家模型最強？」，按任務類型列出各活榜單的本週領先者快照，涵蓋跨家模型（OpenAI、Google、開源等）與非文字生成（畫圖、影片、語音）。每列標資料日期；即時精確數字請點榜單連結（活榜單永遠最新，本頁只是每週速讀），各榜怎麼算分見下方評比方式索引。
 
-**現在的答案，先說清楚：** Claude 對 Codex 最近一次頭對頭查證是 **2026-08-13**，結論是沒有單一答案（數字見 [[topics/competitor-landscape#硬答案]]）；此後本站未再收到新的頭對頭實測，只有下方各榜的每週排名可看。Claude 家內選型與換模型的實付差額見 [[topics/model-comparison]]。
+**現在的答案，先說清楚：** 沒有單一答案。最近一次帶數字的跨家對照是 2026-12-20 查證的 Artificial Analysis 評測：GPT-6.3 Astra 的綜合指數 64 分，Fable 5.2 是 65 分，但每任務花費約為 Fable 5.2 的四分之一；Opus 5.6 在 2026-12-21 上線時登上同一指數第一名。數字與出處見下方「綜合指數與頭對頭」，這對你的帳單代表什麼見 [[topics/competitor-landscape#硬答案]]。Claude 家內選型與換模型的實付差額見 [[topics/model-comparison]]。
 
 - **本頁量的是模型，不是工具**：讀者常問的 Codex CLI、OpenCode 是 harness（工具），本表列不到它們；換一個工具，同一個模型的分數就會變。
 - **Codex CLI 跑什麼模型**：預設依登入方式而異——ChatGPT 登入 `gpt-5.2-codex`；API key 登入 macOS／Linux `gpt-5-codex`、Windows `gpt-5`；2026-09-03 起官方將 `GPT-6-Astra` 列新建議預設（各帳號進度不一）（[OpenAI 文件](https://developers.openai.com/codex/models)，查證 2026-09-20）
 - **OpenCode 跑什麼模型**：官方未內建固定預設模型，須自行在 `opencode.json` 設定 `model`／`small_model`（格式 `provider/model_id`）；官方範例僅示範用途，不代表出廠預設（[OpenCode 文件](https://opencode.ai/docs/models/)，查證 2026-09-20）
+
+## 綜合指數與頭對頭
+
+各榜的每週前三名在下一節。這一節只放兩種東西：把多項測試合成一個分數的綜合指數，以及有人把 Claude 和別家放在同一組任務上量出來的數字。有新消息就更新，同一題只留最新的數字。
+
+| 比什麼 | 現在的數字 | 來源（查證日）|
+|---|---|---|
+| 綜合指數誰第一 | Claude Opus 5.6 上線即登上 Artificial Analysis Intelligence Index 第一名（65 分）| [Artificial Analysis](https://artificialanalysis.ai/models/claude-opus-5-6)（2026-12-21 報導，[[news/2026-12-22]]）|
+| GPT-6.3 Astra 對 Fable 5.2 | 指數 64 對 65；每任務 $6.13 對 $26.54；幻覺率 64% 對 59% | [Artificial Analysis](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)（2026-12-20 查證）|
+| Copilot Fusion Max 對 Claude Code＋Opus 5.5 Max | 編碼 agent 指數 60 對 62；每任務約 $5.59 對 $11.42 | [Artificial Analysis](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)（2026-12-20 查證）|
+
+**表下細節**
+
+- **綜合指數誰第一**：同一測試量到 Opus 5.6 每個任務平均輸出 19.9 萬 token，是該站中位數（5.95 萬）的 3 倍多，分數高、也比較耗 token。Fable 5.2 在 2026-11-09 發布時也是 65 分、當時為該站最高；該站註明 2026-12-18 有新版指數（v5.1），兩個 65 分是否出自同一版，本站未查證。
+- **GPT-6.3 Astra 對 Fable 5.2**：兩者牌價同為 $8／$40，每任務花費的差距來自用量而非單價（推論）；OpenAI 自報「成本十分之一」測的是不同測試。同一評測中 Gemini 4 Neon 為 62 分。
+- **Copilot Fusion Max 對 Claude Code＋Opus 5.5 Max**：這是工具加模型的組合，不是單一模型；評測由 GitHub 委託並出資，「一半」是 API 每任務成本、不是訂閱價。
+- **工具對工具（Claude Code 對 Codex CLI）沒有新的實測**：最近一則是 2026-11-26 查證的價差說法，方法論未載、單一來源，見 [[topics/competitor-landscape#硬答案]]。
+- **這些數字對成本與競爭的意義**不在本頁，見 [[topics/competitor-landscape]]；本節只記量到什麼。
 
 ## 本週快照
 

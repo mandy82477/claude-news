@@ -3,7 +3,7 @@ page: "topics/rsi-warnings-reactions"
 kind: "topic"
 status: "ongoing（11-24 起匿名員工爆料與 11-26 Amodei 投書接續前期爭論）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 1
@@ -11,7 +11,7 @@ parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 24
+inbound_links: 21
 attribution_count: 35
 attribution_last: "2026-12-22"
 top_source: "google-news"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-22
 
 > **最新動態**（2026-12-22）
@@ -118,9 +118,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **同日，BBC：Jack Clark 稱奇點已自今年夏天啟動**：延續「領導人與政府」系列，首見 Clark 本人宣告奇點臨界點「已啟動」而非呼籲性警語，詳見「## 技術彙整」
 
-- **2026-12-19，研究限制公布後首日反應**：HN 討論如何改幫開源模型（220 分），見 [[topics/claude-research-use-restrictions]]；同日 TechCrunch 稱華爾街押注 AI 加速、與 Anthropic 減速表態對照，僅標題可用，詳見「## 技術彙整」
-
-- **2026-12-20，反彈規模升至本頁迄今最大**：HN 熱議推文衝上 2408 分、dumpclaude.com 上線；生醫博士後回報 Opus 5.5 拒答生物相關程式碼（HN 1454 分）。逐則見 [[topics/claude-research-use-restrictions]]
+- **2026-12-19～20，研究限制公布後的反彈是本頁迄今最大規模**：HN 熱議推文 2408 分、取消訂閱網站上線；逐則只寫在 [[topics/claude-research-use-restrictions#外界對大型語言模型研發限制的反應]]。同日 TechCrunch 稱華爾街押注 AI 加速、與 Anthropic 減速表態對照，僅標題可用，詳見「## 技術彙整」
 
 - **2026-12-22，Axios：質疑「AI 暫停」並未真正放慢腳步**：單一來源、僅標題可用，與官方同日公布的速限等待期心得（見 [[topics/rsi-company-disclosures]]）同日並陳，詳見「## 技術彙整」
 
@@ -478,14 +476,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[新增，單一來源，僅標題] Axios：Anthropic 的「AI 暫停」實際上沒有真的放慢腳步**：具體論據未見報導，呼應同日官方速限等待期心得與既有「言行不一」批評系列，詳見「## 技術彙整」
 
 #### 2026-12-20
-- **[新增，2408 分] Hacker News：熱議推文稱 Anthropic「正威脅科學自由」；dumpclaude.com 同日上線**：TechCrunch 等同步追問，詳見 [[topics/claude-research-use-restrictions]]
-- **[新增，1454 分] Tell HN：生醫博士後回報 Opus 5.5 拒絕處理血球細胞分析程式碼**：詳見 [[topics/claude-research-use-restrictions]]
+- **[新增，2408 分] 研究限制公布後的反彈（12-19～20）**：推文、取消訂閱網站、生醫博士後回報與黃仁勳表態，逐則只寫在 [[topics/claude-research-use-restrictions]]
 - **[新增，334 分] NPR／Axios／The i Paper：前員工稱安全居次於勝出，安全人才流失延續**：詳見「## 技術彙整」
-- **[新增，僅標題] Crypto Briefing：Nvidia 執行長 Jensen Huang 公開反對 AI 研究限制**：詳見 [[topics/claude-research-use-restrictions]]
 - **[跟進，僅標題] TechRadar：CBS《60 Minutes》Amodei「遠低於 10%」說法再獲媒體提及**：未見新增內容，詳見「## 技術彙整」CBS 60 Minutes 條
 
 #### 2026-12-19
-- **[新增，220 分] Hacker News：「Ask HN: How can one help improve open models?」討論串追問預訓練限制後如何自助開源模型**：角度為政策外溢效果，詳見 [[topics/claude-research-use-restrictions]]
 - **[新增，僅標題] TechCrunch：報導稱 Anthropic 想放慢 AI 發展步調，華爾街押注加速**：具體市場數據與投資人表態未見報導，詳見「## 技術彙整」
 
 #### 2026-12-17

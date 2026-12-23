@@ -3,7 +3,7 @@ page: "topics/recursive-self-improvement"
 kind: "topic"
 status: "ongoing（11-30 下一個模型的預訓練延後至少六週；12-18 宣布下一代 Opus 起擋 LLM 研發用途；12-22 公布速限等待期首輪心得）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 1
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（11-30 下一個模型的預訓練延後至少六週；12-18 宣布下一代 Opus 起擋 LLM 研發用途；12-22 公布速限等待期首輪心得）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-22
 
 > **官方公布速限首輪試行心得；「deClaude」反彈延燒至部落格分析**（2026-12-23）
@@ -39,7 +39,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **現在走到哪（2026-12-22）：** Anthropic 開始對自己踩煞車，也對使用者設限：11-30 把下一個模型的預訓練延後至少六週，12-18 宣布從下一代 Opus 起擋下拿 Claude 做大型語言模型研發的請求，12-22 公布 14 天「速限」等待期首輪試行心得。公司端，11-10 的修訂版招股說明書改稱已判定跨過自家 RSP 的 AI 研發自動化門檻（依據是對未來模型的預期），12-16 呼籲各國立法強制全產業嵌入獨立評估者；外界端，離職研究員、非營利組織提告與匿名員工爆料接連出現，研究限制公布後又多了取消訂閱的反彈。至今沒有任何機構同意協調暫停。三條線的逐則證據見下方「子故事路由」的三個子頁。
 
-**對你用 Claude 的影響：** 從下一代 Opus 起，請 Claude 做大型語言模型研發（預訓練資料、tokenizer、模型架構、optimizer、scaling）會被擋下並退回較早的模型；一般機器學習不擋。擋什麼、被誤擋的回報與還沒答案的問題見 [[topics/claude-research-use-restrictions]]。
+**對你用 Claude 的影響：** 從下一代 Opus 起，請 Claude 做大型語言模型研發（預訓練資料、tokenizer、模型架構、optimizer、scaling）會被擋下並退回較早的模型；一般機器學習不擋。擋什麼、被擋了怎麼辦見 [[topics/claude-research-use-restrictions]]，那一頁也收加密研究、資安、生命科學等其他被擋的工作。
 
 **起點（2026-06）：** 2026-06-04 Anthropic Institute 發布《When AI Builds Itself》，稱工程師每人交付的程式碼量提升 8 倍、Claude 負責 80% 以上的生產程式碼，並呼籲全球協調暫停（「煞車踏板」）；06-22 五眼聯盟聯合聲明預警數月內出現癱瘓級 AI。核心矛盾從那時就在：Anthropic 邊呼籲暫停邊走向 IPO（S-1 的揭露見 [[topics/anthropic-ipo#S-1 揭露了什麼]]）。當時的敘述與指標表見 [[topics/recursive-self-improvement-archive#2026-06]]。
 
@@ -67,10 +67,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|
 | [[topics/rsi-company-disclosures]] | Anthropic 自己量到並公開了什麼：S-1／RSP 門檻、官方量化數字（8×、不到兩倍、四分之一、90%）、自動化研究員、獨立評估（Accenture、METR） | 2026-12-22（官方公布 14 天速限等待期首輪試行心得） |
 | [[topics/rsi-warnings-reactions]] | 誰在示警、各方怎麼回：離職研究員、Amodei 與 Clark、川普與北京、批評者、非營利提告、匿名員工爆料 | 2026-12-22（Axios 獨家質疑「AI 暫停」並未真正放慢腳步） |
-| [[topics/claude-research-use-restrictions]] | 拿 Claude 做 AI 研究會被擋什麼：下一代 Opus 起的攔截範圍、訓練調整、已見影響與反彈 | 2026-12-23（部落格拆解 12-18 原文用詞，稱官方意在保留自身對外界的研發優勢） |
+| [[topics/claude-research-use-restrictions]] | Claude 會擋哪些正當工作、被擋了怎麼辦：模型研發、加密研究、資安、生命科學各自的限制與放行管道 | 2026-12-23（部落格拆解 12-18 原文用詞，稱官方意在保留自身對外界的研發優勢） |
 | [[topics/recursive-self-improvement-archive]] | 2026-06 原始條目全文 | 2026-06 |
 
-新事件依主角分流：公司自己的揭露、數字、門檻、評估者寫進前者；外界的示警、批評、政府與法律反應寫進後者；Claude 研究用途限制本身（擋什麼、誤擋、直接反彈）寫進 [[topics/claude-research-use-restrictions]]；判不出的先放下方「未歸類」，週更時分派。本頁只留各線的結論、2026-06 的歷史摘要與原始條目連結。
+新事件依主角分流：公司自己的揭露、數字、門檻、評估者寫進前者；外界的示警、批評、政府與法律反應寫進後者；模型護欄擋下正當工作的事（擋什麼、誤擋回報、放行計畫、對限制的直接反彈）寫進 [[topics/claude-research-use-restrictions]]；同一個人的同一番話只住一頁，另一頁不留指標行；判不出的先放下方「未歸類」，週更時分派。本頁只留各線的結論、2026-06 的歷史摘要與原始條目連結。
 
 ### 未歸類
 

@@ -1,7 +1,9 @@
 """Tests for scripts/pending_markers.py — the shared parser for 懸置標記.
 
-Every fixture below is **real text from the wiki**, and most of them are shapes
-that a first-pass classifier actually got wrong on 2026-08-09:
+兩批斷言：
+
+1. 舊語法分類（TestSemanticInversion／TestMetaLevel／TestCoOccurrence）：fixture 取自當時
+   wiki 的實際文字，是 2026-08-09 盤點時第一版分類器判錯的形狀——
 
   · 「非已修復或拒絕」        誤判為已解除（否定詞翻轉語意）
   · 小節標題裡的「（…，待查證）」 誤判為元層級（標頭 ≠ 元層級）
@@ -9,7 +11,9 @@ that a first-pass classifier actually got wrong on 2026-08-09:
   · 「移除逾 80% 系統提示詞，列為待查證傳聞」 誤判為已解除（動詞受詞不是標記）
   · 「✅ 廣泛採用 / ⚡ 小圈子 / ⏳ 觀望中 / ⚠️ 效果存疑」 誤判為已解除（是圖例）
 
-那次盤點的四類誤判合計 11 筆。這些斷言存在的理由就是不讓它們回來。
+2. 之後加的契約（新語法解析、表格短標記 ⟨Q-nn⟩、標記子條列、豁免、探針品質、掃描範圍、
+   帳本豁免）：fixture 是照 `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」
+   寫的規格範例，不是 wiki 原文。
 """
 import pathlib
 import unittest

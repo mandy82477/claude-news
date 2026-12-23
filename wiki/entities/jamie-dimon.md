@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-11-10"
+last_updated: "2026-12-23"
 last_news_update: "2026-11-10"
 status_main: "active"
 days_since_news: 43
@@ -34,17 +34,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 多次具名公開評論 Anthropic Mythos AI 的風險，所屬摩根大通亦為 Claude Code 企業客戶
 **首次出現：** 2026-07-16
-**最後更新：** 2026-11-10
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-11-10
-
-> **獲報將與 Amodei 同台 IPO 直播**（2026-11-10）
-> Yahoo Finance 報導 Anthropic 規劃 IPO 直播，摩根大通執行長 Jamie Dimon 與 [[entities/dario-amodei|Dario Amodei]] 同列；僅標題可用。此前 Dimon 三度公開評論 Mythos 風險（最近 10-07）。
 
 ---
 
 ## 現況
-
-2026-11-10，Yahoo Finance 報導 Anthropic 規劃 IPO 直播，由 [[entities/dario-amodei|Amodei]] 與 Dimon 出席；僅標題可用，Dimon 的角色（主持、對談或承銷關係）未見報導，不予推定。IPO 脈絡見 [[topics/anthropic-ipo]]。
 
 2026-10-06，Quartz（經 Google News 轉載）報導，摩根大通執行長 Jamie Dimon 公開表示 Anthropic 的 Mythos AI 讓網路安全風險提高達 10 倍；Business Insider 隔日（10-07）以「supercharged AI cybersecurity risks」措辭跟進報導同一主張，兩篇皆僅可讀取標題，具體發言場合、數據來源與完整論述脈絡未見揭露。
 
@@ -52,9 +47,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 核心論述
 
-- **Mythos AI 讓網路風險提高 10 倍／「supercharged」**（Quartz，2026-10-06；Business Insider 跟進，2026-10-07；皆經 Google News）：稱 Anthropic 的 Mythos AI 讓網路安全風險大增；僅標題可用，未見具體發言場合或數據依據。
 - **「你正在把彈道飛彈交給擁有 Mythos 的個人」**（參議員 Dave McCormick「賓州國防與創新峰會」，2026-08-10 查證）：強調先進 AI 能力存取必須受控，詳見 [[entities/mythos]]。
-- **Mythos AI 風險是「真實的問題」**（Reuters，經 Google News，2026-07-16）：公開表示 Anthropic Mythos 模型所涉及的 AI 風險是「real issue」；僅標題可用。
 
 ## 相關議題
 

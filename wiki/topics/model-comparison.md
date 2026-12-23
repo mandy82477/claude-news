@@ -3,7 +3,7 @@ page: "topics/model-comparison"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 1
@@ -11,7 +11,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 1
-inbound_links: 59
+inbound_links: 68
 attribution_count: 33
 attribution_last: "2026-12-22"
 top_source: "reddit"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-22
 
 > **Opus 5.6／Sonnet 5.6 發布**（2026-12-22）
@@ -40,7 +40,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **現行公開陣容：Fable 5.2 > Opus 5.6 > Sonnet 5.6 > Haiku 5.5。** Opus 5.6／Sonnet 5.6 於 2026-12-21 發布，官方稱改進優於前代、API 價格相同；前代 [[entities/opus-5-5|Opus 5.5]]／[[entities/sonnet-5-5|Sonnet 5.5]] 仍可呼叫，是否改列 Legacy 官方未載（2026-12-22 查證）。本頁只回答「**我這份工作該用哪個 Claude 模型、換一個實付差多少**」；各模型的爭議、歷史與已知問題在各自的頁面，定價細節在 [[entities/pricing]]。
 
-跨家「誰強」不在本頁作答——最近一次頭對頭查證是 2026-08-13，結論是**沒有單一答案**（不同基準測不同能力面向，選型看任務類型不看單一分數）；當時的數字見 [[topics/competitor-landscape#硬答案]]，各榜最新排名見 [[topics/model-task-leaderboard#本週快照]]。
+跨家「誰強」不在本頁作答——最近一次帶數字的跨家對照查證於 2026-12-20，結論是**沒有單一答案**（GPT-6.3 Astra 的綜合指數比 Fable 5.2 低 1 分，每任務花費約四分之一）；數字見 [[topics/model-task-leaderboard#綜合指數與頭對頭]]，各榜每週排名見 [[topics/model-task-leaderboard#本週快照]]，對帳單的意義見 [[topics/competitor-landscape#硬答案]]。
 
 ## 快速選型表
 
@@ -82,8 +82,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Claude Code 日常開發**：官方稱 Sonnet 5.6 改進優於 Sonnet 5.5、價格相同（[Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）；Simon Willison 實測確認能力升級、價格不變（2026-12-22）。
 - **數小時無人盯著的大型任務**：官方定位 Opus 5.6 可長時間少監督處理複雜工作；本代未見「再降價」宣稱，與 Opus 5.5 當時牌價降 20% 的換代不同，見 [[entities/opus-5-6]]。
 - **跨多天的複雜 agent 任務**：官方選型指引把 Fable 5.2 列為「最高可用能力」（2026-11-14 查證）；5.6 發布後該指引是否改寫，發布公告未載。
-- **資安審查／漏洞分析**：Fable 會把攻擊性資安請求轉給舊模型作答並通知你，見 [[entities/fable-5#護欄會怎麼改寫你的請求]]。
-  - Opus 5.6 上市首日有使用者回報，未開 Defense Access 前被拒絕稽核自己網站的 XSS（HN 619 分｜使用者回報｜2026-12-22），見 [[topics/ai-agent-safety-cyber]]。
+- **資安審查／漏洞分析**：Fable 會把攻擊性資安請求轉給舊模型作答並通知你；Opus 5.6 上市首日也有合法稽核被拒的回報。兩者會擋什麼、怎麼解見 [[topics/claude-research-use-restrictions]]，各模型的差異見 [[entities/fable-5#會擋你什麼]]、[[entities/opus-5-6#會擋你什麼]]。
 - **需要壓成本的批量任務**：Haiku 5.5 官方定位為高流量成本敏感任務與編碼 subagent（[發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）；與 Sonnet 5.6 搭配尚無社群實測。
 - **生產環境求穩**：四項變更是零資料保留帳號回錯誤、thinking 關不掉、結構化輸出不保證符合 schema、thinking 摘要不再串流，逐項見下方「升級與退役風險」。
 - **不想手動選模型（Enterprise）**：管理員可在 Organization settings > Models 開啟 Auto 模型路由（beta），依首則訊息挑模型與 effort，成員仍可改選（[changelog](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
@@ -117,7 +116,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Haiku 5.5 的 100K 分段**：這份工作的 prompt 超過 100K，Haiku 用的是 5 倍的分段價；prompt 壓在 100K 以內時輸入／輸出為 $0.10 / $0.50，與其他三款的差距再拉大 5 倍。
 - **tokenizer 假設**：本表假設四款用同一種 tokenizer。Claude 4.7 起換用新 tokenizer，之後的 Opus 沿用（官方 Opus 5.5 遷移指南，2026-11-14 查證）；5.6 兩款、Fable 5.2 與 Haiku 5.5 是否再換，發布公告未載。
 - **從 Sonnet 4.6 或更早的模型遷移**：新 tokenizer 讓同一段文字約多產生 30% token（官方[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，2026-08-29 查證；遷移指南給的範圍是 1×–1.35×），舊帳單的 token 量不能直接乘新牌價。
-- **Opus 5.6 的輸出量**：Artificial Analysis 測得每個任務平均輸出 19.9 萬 token，是該站中位數的 3 倍多（HN 11 分｜第三方單一測試｜2026-12-21）；牌價沒變，帳單可能變。
+- **Opus 5.6 的輸出量**：Artificial Analysis 測得每個任務平均輸出 19.9 萬 token，是該站中位數的 3 倍多（HN 11 分｜第三方單一測試｜2026-12-21）；牌價沒變，帳單可能變。同一測試的跨家分數見 [[topics/model-task-leaderboard#綜合指數與頭對頭]]。
 - **快取讀取**：Fable 5.2 為 $0.20／Mtok，Haiku 5.5 為 $0.01（prompt >100K 為 $0.05）；Opus 5.6／Sonnet 5.6 的快取讀取價發布公告未載。費率全表見 [[entities/pricing]]。
 
 **使用限制：** 遷移前應以 `count_tokens` 對自己真實的 prompt 對目標模型量一次，不可沿用對舊模型量過的數字——官方明載工作型態會改變增幅。
@@ -157,7 +156,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 各模型現行行為限制與輸出標記
 
-選了模型之後，還有兩類「不是牌價、也不是能力」的限制會改變你拿到的結果：伺服器端引導（拒做某類任務）與輸出標記（文字帶浮水印）。本表只做模型維度對照，事實與細節都在出處頁。
+選了模型之後，還有兩類「不是牌價、也不是能力」的限制會改變你拿到的結果：伺服器端引導（拒做某類任務）與輸出標記（文字帶浮水印）。本表只做模型維度對照，事實與細節都在出處頁；護欄會擋哪些正當工作、怎麼解，單一入口是 [[topics/claude-research-use-restrictions]]。
 
 | 模型 | 限制或標記 | 生效／來源日期 | 出處頁 |
 |------|-----------|---------------|--------|
@@ -165,7 +164,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Opus 5 | `heron_brook` 提示片段注入「不要未經要求呼叫 AgentTool」，蓋過自訂委派政策且無法關閉（GitHub #80988，未修復） | Claude Code v2.1.219 起；issue 2026-10-29 仍未修 | [[entities/claude-code]]、[[topics/code-quality-decline]] |
 | Opus 5.5 等新模型 | 文字輸出已帶隱形浮水印，隨複製貼上而走 | 2026-08-11 上線 | [[topics/anthropic-government-policy]] |
 | Mythos 5、Opus 4.7、Opus 4.6、Sonnet 4.6 | 浮水印將擴及這四款（官方寄信通知 API 客戶）；The Decoder 稱其中兩款舊模型調一個取樣參數可避開（單一來源，兩款與參數未載） | 10-31 寄信；Pasquale Pillitteri（單一來源）稱 11-03 生效 | [[topics/anthropic-government-policy]] |
-| Fable 5／5.1 | 高風險 cybersecurity 請求改由 Opus 4.8 執行，被擋會收到通知；官方明認日常 coding 較常被誤攔 | 2026-06-30 公告；09-26 官方查證 | [[topics/anthropic-government-policy]] |
+| Fable 5／5.1／5.2 | 高風險 cybersecurity 請求改由 Opus 4.8 執行，被擋會收到通知；官方明認日常 coding 較常被誤攔 | 2026-06-30 公告；09-26 官方查證 | [[entities/fable-5#會擋你什麼]] |
 
 **表格細節：**
 
@@ -174,7 +173,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 外部評測榜單
 
-跨家比較（開源模型、非 Anthropic 閉源模型，含畫圖、影片等非文字模型）本頁不記分數；各榜每週的前三名與算分方式見 [[topics/model-task-leaderboard]]。
+跨家比較（開源模型、非 Anthropic 閉源模型，含畫圖、影片等非文字模型）本頁不記分數；綜合指數與頭對頭數字見 [[topics/model-task-leaderboard#綜合指數與頭對頭]]，各榜每週的前三名與算分方式見 [[topics/model-task-leaderboard]]。
 
 ## 相關實體
 

@@ -3,7 +3,7 @@ page: "topics/community-memory"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 3
@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 3
-inbound_links: 7
+inbound_links: 10
 attribution_count: 22
 attribution_last: "2026-12-20"
 top_source: "github"
@@ -25,13 +25,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 社群做法：記憶、CLAUDE.md 與 context
 
-社群讓 Claude Code 記得專案的做法：跨 session 記憶、CLAUDE.md 怎麼寫、context 怎麼不被撐爆。
+社群讓 Claude Code 記得專案的做法：跨 session 記憶、context 怎麼不被撐爆的逐則證據。CLAUDE.md 怎麼寫不在這頁，見 [[topics/coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md]]。
 
 **狀態：** ongoing
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-20
 
 > **記憶與知識管理添求職場景應用：markdown＋git＋skill 撐起跨 session 記憶**（2026-12-20）
@@ -49,13 +49,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
+跨 session 記憶該用哪一層、CLAUDE.md 怎麼寫，該怎麼做寫在 [[topics/coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md]]（「東西該放哪一層」與官方的 include／exclude 清單）；context 怎麼讀得省在 [[topics/coding-workflow-guide#官方的 session 經營建議]]；規則怎麼保鮮在 [[topics/coding-workflow-guide#8. 規則怎麼不腐爛]]。本頁只留逐則證據。
+
+**逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
 - **記憶**：官方 auto memory＋把決策寫回 repo 是現在的底；2026-11-07 Anthropic 研究部落格首次公開「編碼—整併—取回」三階段設計框架，是官方對記憶該留什麼、該忘什麼的第一份一手說明，但機制細節未全載，還沒有社群實作拿來對照；
   - 社群工具（claude-mem、projectmem、memory-forge-rs、scope-recall-hermes、open-second-brain 等）各走一路，賣點多是記憶可檢視、可修正、來源可追溯，皆只有星數佐證。**接下來看什麼：** 有沒有人拿官方框架的三階段去評比這些工具，或在同一個專案上並排比較。
   - 2026-11-26 session-vault.dev 補的是另一層：用自有金鑰加密備份 session 逐字稿，避開官方預設 30 天自動清除、換機後可還原接續（HN 10 分、加密細節僅作者自述）；與 claude-tandem（搬移帳號身分）不同層次，皆單一作者。
 - **Agent 寫出的文件**：2026-10-08 有人提出把規劃文件發布到可持久引用的連結，避免檔案被取代後脈絡消失；單一作者做法，還在試。
-- **CLAUDE.md**：寫成規則而不是建議，違反架構的改動交給 CI 或 hook 攔；2026-11-04 Gauge 再加一層「用 agent 任務成功率回頭修文件」的驗證做法（HN 40 分）；要 100% 遵守的規則不該只放 CLAUDE.md，見 [[topics/community-guardrails]]。
+- **CLAUDE.md 怎麼寫**：見 [[topics/coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md]]，本頁不另寫一份；社群在這一類的新證據是 2026-11-04 的 Gauge，用 agent 任務成功率回頭修文件（HN 40 分，單一來源）。
 - **Context**：即時取回優於預先載入；2026-11-02 context-mode 把工具輸出攔在本機 SQLite、只回傳搜尋結果，是同一方向的新做法；官方 2026-07-26 移除逾 80% Claude Code 系統提示詞，是這條路唯一的廠商一手依據（見下方 2026-07）。
-- **你的選項：** 先用官方 auto memory，決策寫進 repo；要團隊共享或跨工具攜帶時才加社群工具，並記得它們都還沒有第二方驗證；逐字稿想超過 30 天，要自己備份。
 
 **機制細節**
 - **記憶與知識管理**：OKF 標準化 agent 知識格式供團隊共用；已否決方案未結構化記錄會導致 agent 重新實作已被殺掉的方案；OzBrain 主張取代傳統筆記/任務管理工具，鎖定團隊共用而非單一使用者記憶；Karpathy 式 LLM wiki 這條路線的設計對照見 [[topics/llm-wiki-pattern]]
@@ -75,33 +77,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** dev.to 5 讚，依本類別規則以內容判斷而非讚數；具體 markdown 檔案結構、幾個 skill 各自的功能與踩雷細節僅標題與摘要可用，原文細節未載。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/chuckm/job-hunting-with-claude-code-ten-weeks-293-commits-and-an-offer-3kk3)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者第一手經驗分享，尚無其他使用者複現回饋）
-
-#### RooAGI/Membrick：coding agent 用持久記憶層，專注檢索「目前還成立」的狀態而非全部歷史（2026-12-17）
-
-- **主線：** 索引記憶
-- **核心模式：** 持久記憶層，供 Claude Code、Codex、Gemini CLI 等 coding agent 使用，檢索時只回傳「目前還成立」的當下狀態，而非把所有歷史紀錄都丟給模型；GitHub Search 511 星。
-- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（claude-mem、projectmem 等，[[topics/community-memory#2026-12]]）一個「只檢索當下仍成立狀態」取向——既有做法多存決策供日後讀取，本則額外過濾「舊決策是否已被推翻」；大型 codebase 常見 agent 記不住跨 session 決策，主線填索引記憶。
-- **可信度註記：** 僅有 GitHub Search 星數（511★），無 forks／issues／近期 commit 佐證可查，未另行查證；「目前還成立」的判定機制（如何偵測舊決策已被推翻）未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/RooAGI/Membrick)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
-
-#### clipy-recorder/clipy：開源 AI 原生螢幕錄影工具，邊錄邊講話即可把逐字稿、關鍵畫面與截圖餵給 coding agent（2026-12-11）
-
-- **主線：** —
-- **核心模式：** 開源、AI 原生的螢幕錄影工具：使用者邊錄螢幕邊口述，Claude Code、Codex、Cursor 等 coding agent 可直接拿到逐字稿、關鍵畫面與截圖當 context，取代純文字描述問題；GitHub Search 2,534 星。
-- **與既有模式的關係：** 補上「Context 管理」既有代表技巧（Just-in-Time @-file、Repo-as-Memory 等，[[topics/community-memory#2026-11]]）之外的「錄影＋語音取代文字餵 context」取向——既有做法聚焦文字型 context 的即時取回，本則把輸入模態換成螢幕錄影與口述；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（2,534★），無 forks／issues／近期 commit 佐證可查，未另行查證；逐字稿與關鍵畫面的擷取機制未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/clipy-recorder/clipy)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### davidondrej/cloudroom：雲端 agent 沙盒平台，支援 Claude Code／Codex／Pi／OpenCode，session 可在 Mac 與雲端間接續（2026-12-09）
-
-- **主線：** —
-- **核心模式：** 開源平台，讓 Claude Code、Codex、Pi、OpenCode 等多款 coding agent 在隔離雲端沙盒中執行，live session 可在使用者的 Mac 與雲端之間接續；GitHub Search 2,301 星。
-- **與既有模式的關係：** 補上第 0 條路由表「跨環境 Agent 記憶」一個雲端沙盒＋跨裝置接續取向——與既有 altsang/claude-tandem（[[topics/community-memory#2026-11]]）不同層次，本則提供多 harness 相容與雲端執行環境；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（2,301★），無 forks／issues／近期 commit 佐證可查，未另行查證；session 接續的同步機制（即時或定期快照）未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/davidondrej/cloudroom)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 #### RinDig/icm-architect：把流程、想法或問題設計成「ICM workspace」，用資料夾結構本身當 agent 架構（2026-12-08）
 

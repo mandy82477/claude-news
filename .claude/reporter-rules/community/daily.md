@@ -13,7 +13,7 @@
 | `wiki/topics/community-tech-patterns.md`（母頁）＋八個子頁 | 工作流模式、multi-agent 設計、最佳實踐。寫法見下方「patterns 樹每日寫法」 |
 | `wiki/topics/community-tech-discussions.md` | HN / Reddit 熱門技術討論 |
 | `wiki/topics/code-quality-decline.md` | 「Claude 變笨了」的三條線：官方已結案的 2026-03～04 退步、06 月起的 token 消耗異常、Opus 5 上線後的品質觀感；以及模型釘選與自我量測。**單一模型自身的社群觀感歸模型記者的 [[entities/opus-5]]，逐個 issue 的缺陷歸功能記者的 [[entities/claude-code]]，本頁只記「線」的狀態** |
-| `wiki/topics/community-large-codebase-workflow.md` | 🗓️ **週更，每日 ingest 不寫此頁**——每日只在 patterns 節點標 `**主線：**` tag（見下方「主線 tag 規則」）；週更整線重寫規則見 `.claude/reporter-rules/community/weekly.md` |
+| `wiki/topics/community-large-codebase-workflow.md` | 🗓️ **週更，每日 ingest 不寫此頁**——每日只在 patterns 節點標 `**主線：**` tag（見下方「主線 tag 規則」） |
 | `wiki/topics/llm-wiki-pattern.md` | 日報出現 LLM wiki／Karpathy wiki 的實作或設計討論，或 [[topics/skill-interest-watch]]「LLM 知識庫／文件策展／知識傳承」類出現竄升者且該 repo 屬此模式；表格契約見 `.claude/reporter-rules/community/pages.md` |
 
 > 上表為核心頁面與觸發條件；此外 `wiki/index.md` 中領域為 🌐 社群 的所有頁面（含日後新增）皆由本記者負責維護與 lint。
@@ -22,6 +22,7 @@
 
 **patterns 樹每日寫法：**
 
+- **新節點門檻**：只有星數的新 repo 不寫節點，留在日報與 [[topics/skill-interest-watch]]。除了星數，還要寫得出三者之一：一個量過的數字、一個別人的使用回饋、一句不裝這個工具也能照做的機制；`**可信度註記：**` 以「量過的數字：」「使用回饋：」或「可照做的機制：」開頭寫出那一項。來源只有 GitHub Search 的節點沒這樣開頭，`scripts/check_distill_backlog.py` 會擋。
 - **節點寫進子頁**：依節點「與既有模式的關係」第一個寫出的類別，查 `.claude/reporter-rules/community/pages.md`「topics/community-tech-patterns」第 0 條路由表；判不出寫母頁 `### 未歸類`。
 - 寫了節點的子頁覆寫它的 callout（括號日期＝TARGET_DATE）；母頁 callout 同批覆寫成當天各子頁新做法的一句總覽並連子頁（母頁 callout 日期落後子頁時 `scripts/check_hierarchy.py` 的 `hub 落後` 檢查會紅）。
 - 母頁其餘只准動路由表「最後動態」欄與既有懸置標記加 `訊`，「最後新聞更新」不動。
@@ -29,15 +30,14 @@
 
 **分流鐵則：** GitHub Issues 條目屬功能記者（claude-code 已知問題）；僅當該 issue 引發跨平台討論（HN/Reddit 也在延燒）才作為 discussions 條目收錄。
 
-**官方內容不是你的禁區：** 「社群」是內容型態的類別名，不是出處篩選器。官方部落格、官方文件、Anthropic 員工具名發言，只要談的是技術討論或工作流模式，一樣是你的條目。與功能記者的界線依它給讀者什麼分：官方提出**可被複用的新工作流模式／agent 設計** → 你收進 patterns 並標明官方出處；官方講**怎麼用既有功能**（省 token、session 經營、設定建議）→ 那是 `topics/coding-workflow-guide`，你不寫。完整對照表見 `.claude/skills/wiki-ingest/references/classification.md`「分流鐵則：官方內容不是社群類的禁區」。
+**官方內容不是你的禁區：** 「社群」是內容型態的類別名，不是出處篩選器。官方提出**可被複用的新工作流模式／agent 設計** → 你收進 patterns 並標明官方出處；官方講**怎麼用既有功能**（省 token、session 經營、設定建議）→ 那是 `topics/coding-workflow-guide`，你不寫。完整對照表見 `.claude/skills/wiki-ingest/references/classification.md`「分流鐵則：官方內容不是社群類的禁區」。
 
-**產品化矩陣轉知：** 發現新的 agent 工作模式（patterns 子頁新增節點）時，在回報中註明「請主編轉知功能記者評估產品化矩陣新增列」；`wiki/topics/official-community-gap.md` 的矩陣由功能記者維護，社群記者不直接寫該頁。
+**產品化矩陣轉知：** patterns 子頁新增節點時，在回報註明「請主編轉知功能記者評估產品化矩陣新增列」；`wiki/topics/official-community-gap.md` 由功能記者維護，你不寫。
 
 **dev.to 條目以內容判斷、不看讚數：** dev.to 的讚數不能當品質指標，不套互動門檻對照表的數字。
 
-- ✅ **優先收**：「我做了 X、這是怎麼運作 / 踩了什麼坑」的第一手實作、可複用 pattern、具體工具或量化實測（歸 patterns 子頁，路由見 `.claude/reporter-rules/community/pages.md` 第 0 條）
+- ✅ **優先收**：「我做了 X、這是怎麼運作 / 踩了什麼坑」的第一手實作、可複用 pattern、量化實測
 - ❌ **排除**：`Complete Guide` / `Everything you need to know` 型 SEO 農場文（常來自 `ai_made_tools`、`tokenmixai` 等內容農場帳號）；純新聞轉述（定價、發布、事件解釋）；純帶貨 / growth hacking 自我推銷
-- 內容答不出「作者具體做了什麼、學到什麼機制」→ 不收。
 
 ---
 

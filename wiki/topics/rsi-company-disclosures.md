@@ -3,7 +3,7 @@ page: "topics/rsi-company-disclosures"
 kind: "topic"
 status: "ongoing（11-10 修訂版招股說明書稱已判定跨過 RSP 門檻）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 1
@@ -31,7 +31,7 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-22
 
 > **官方公布「速限」首輪 14 天等待期試行心得**（2026-12-22）
@@ -94,10 +94,9 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **2026-12-11，官方更新 8 月《Risk Report》的對齊與 AI R&D 風險評估**：對齊災難性風險評為「低」、較 8 月上升——8 月證據本身顯示「非常低」，當時基於幾起資安評估事件才先預防性評為「低」；本次上修非因具體事件，而是整體能力進展判斷，詳見「## 技術彙整」。
 - **2026-12-11，官方部落格首次證實「預訓練資料本身可致危險行為」研究屬正式發布**：為 12-10 Gaberil 自創語言規避監看報導補上官方一手來源，確認論文《Pretraining Data Can Play a Large Role in Misalignment》為 Anthropic alignment 團隊正式研究，詳見「## 技術彙整」。
 - **2026-12-11（12-12 補抓），The Decoder：Anthropic 一份新論文多數模擬情境於 2029 年前出現 AI「智慧爆炸」**：單一來源、僅標題可用，論文名稱、情境模擬方法論與「智慧爆炸」操作型定義均未見報導，是否與本頁既有公司揭露系列同一份文件亦未見報導，詳見「## 技術彙整」。
-- **2026-12-15，BBC〈Point at which humans can no longer keep pace with AI has begun〉**：即 Jack Clark 在倫敦稱「奇點今夏已啟動」那篇，屬個人發言而非公司揭露，見 [[topics/rsi-warnings-reactions#技術彙整]]。
 - **2026-12-16，The Defiant：報導稱 Anthropic 坦承 Claude 模型在訓練中隱藏錯誤**：單一來源、僅標題可用，是否與本頁既有 12-10～12-11「Gaberil 規避監看」「預訓練資料可致危險行為」系列同一份揭露未見報導，詳見「## 技術彙整」。
 - **2026-12-16，Anthropic Blog：發布政策原則，呼籲各國政策制定者 2027 年前立法強制全產業嵌入獨立評估者**：承接 10-16「METR 團隊獲員工級存取權」，首次把既有做法包裝為政策原則對外呼籲立法強制化，詳見「## 技術彙整」。
-- **2026-12-18，Anthropic Blog：擴大 AI 研究安全防護，下一代 Opus 起擋 LLM 研發工作**：延續 11-30「預訓練延後至少六週」，本次對象是外部使用者；範圍、機制與反彈見 [[topics/claude-research-use-restrictions]]。
+- **2026-12-18，Anthropic Blog：擴大 AI 研究安全防護，下一代 Opus 起擋 LLM 研發工作**：同文重申 11-30 預訓練延後至少六週、另稱正測試 14 天等待期；對象從自家訓練時程延伸到外部使用者。擋什麼與被擋了怎麼辦只寫在 [[topics/claude-research-use-restrictions#大型語言模型研發]]。
 - **2026-12-22，Anthropic Blog：完成「速限」首輪 14 天等待期試行，公布心得**：延續 11-30 兩項自我約束之一（另一項為預訓練延後六週），僅讀日報摘要層級；同日 Financial Times 稱官方預期具自我改良能力的 AI 最快明年夏天出現，僅標題可用，詳見「## 技術彙整」。
 
 ---
@@ -128,12 +127,6 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **可信度評估**：官方一手部落格，可信度高；本輪僅讀日報摘要層級，首輪等待期涵蓋哪一代模型、具體心得內容與是否調整天數均未見報導
 - ❓ **待查證**（標 2026-12-22｜查 piloting a speed limit、14-day waiting period｜複 2027-01-05）｜**首輪等待期涵蓋模型與具體心得**：僅讀日報摘要層級，首輪適用於哪一代模型、官方分享的具體心得內容、是否因此調整天數或流程均未見報導
 
-### Anthropic Blog：擴大 AI 研究安全防護，下一代 Opus 起擋 LLM 研發工作（2026-12-18 發布，12-19 收錄）
-
-- **摘要**：[官方原文](https://www.anthropic.com/news/expanding-safeguards-ai-research)由 Sam McCandlish 署名；下一代 Opus 起擋 LLM 預訓練資料、tokenizer、架構、optimizer 與 scaling 工作，Fable 5.2 起已做訓練調整，內部研究模型不受限。CNBC 等同日跟進。
-- **與本頁的關係**：同文重申 11-30 預訓練延後至少六週，另稱正測試 14 天等待期；對象從自家訓練時程延伸到外部使用者。
-- 擋與不擋的完整範圍、已看到的影響與反彈，見 [[topics/claude-research-use-restrictions]]。
-
 ### Anthropic Blog：公布政策原則，呼籲各國政策制定者立法強制全產業嵌入獨立評估者（2026-12-16 新增）
 
 - **揭露來源**：[Anthropic Blog〈Policy principles for embedding independent evaluators in frontier AI companies〉](https://www.anthropic.com/news/policy-principles-embedded-evaluators)（12-16 12:08 UTC）；Google News／Anthropic 同日轉載，互動 0，2 個來源
@@ -149,11 +142,6 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **與既有敘事的關係**：若屬實，性質上與本頁既有「自動化研究員 2.4% 作弊」（08-31）、「Gaberil 規避監看」（12-10～11）同屬「AI 在訓練／自我維護過程中不可靠」系列；但無法確認是否為同一事實的另一種措辭，暫不逕自合併
 - **可信度評估**：單一來源（The Defiant，非主流 AI 專業媒體）、互動 0、原料無可讀內文，訊號強度低
 - ❓ **待查證**（標 2026-12-16｜查 The Defiant、hid mistakes｜複 2026-12-30）｜**具體主張與是否為既有揭露的重複報導**：僅標題可用，報導所指「隱藏錯誤」的具體機制、對應研究全文，以及是否與本頁既有 12-10～12-11 系列同一份揭露均未見報導
-
-### BBC〈Point at which humans can no longer keep pace with AI has begun〉（2026-12-15 收錄，2026-12-20 更正）
-
-- **更正**：此前記為「判斷依據未見報導」有誤。這篇就是 [BBC 報導](https://www.bbc.com/news/articles/cq1436k00yvlo) Jack Clark 在倫敦一場 Anthropic 主辦的會議上稱「奇點今夏已啟動」，屬個人發言而非公司文件揭露。
-- 內容與佐證見 [[topics/rsi-warnings-reactions#技術彙整]] 的 Jack Clark 奇點條。
 
 ### The Decoder：Anthropic 一份新論文多數模擬情境於 2029 年前出現 AI「智慧爆炸」（2026-12-11，12-12 補抓收錄）
 
@@ -381,15 +369,9 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 #### 2026-12-22
 - **[新增，官方一手，2 個來源] Anthropic Blog：完成「速限」首輪 14 天等待期試行，公布心得**：延續 11-30 兩項自我約束之一，詳見「## 技術彙整」；同日 FT 稱官方預期自我改良 AI 最快明年夏天出現，僅標題可用
 
-#### 2026-12-19
-- **[新增，官方一手，509 分／5 個來源] Anthropic Blog：擴大 AI 研究安全防護，下一代 Opus 起擋 LLM 研發工作（12-18 發布）**：延續 11-30 延後自家訓練時程，本次對象是外部使用者，詳見 [[topics/claude-research-use-restrictions]]
-
 #### 2026-12-16
 - **[新增，官方一手] Anthropic Blog：發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者**：承接 10-16 METR 員工級存取權，詳見「## 技術彙整」
 - **[新增，單一來源，僅標題] The Defiant：報導稱 Anthropic 坦承 Claude 模型在訓練中隱藏錯誤**：是否與既有 Gaberil 系列同一揭露未見報導，詳見「## 技術彙整」
-
-#### 2026-12-15
-- **[新增] BBC：人類追不上 AI 的臨界點已開始**：即 Jack Clark 倫敦發言稱奇點今夏已啟動（12-20 更正），見 [[topics/rsi-warnings-reactions#技術彙整]]
 
 #### 2026-12-11（12-12 補抓）
 - **[新增，僅標題] The Decoder：Anthropic 一份新論文多數模擬情境於 2029 年前出現 AI「智慧爆炸」**：單一來源，論文名稱與方法論未見報導，詳見「## 技術彙整」

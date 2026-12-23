@@ -53,7 +53,7 @@ ATTRIBUTION = ROOT / "data" / "source_attribution.jsonl"
 
 CATEGORY_ORDER = ("模型", "功能", "商業", "安全政策", "社群", "人物")
 # 衍生記者也收派工包的類別：官方使用指南的家是 coding-workflow-guide，由開發實務記者維護。
-# 六類 prompt 不含它——這份包隨 4b 派出（.claude/skills/wiki-ingest/SKILL.md）。
+# 六類 prompt 不含它——這份包不每日派，留給每週整併（.claude/skills/wiki-ingest/SKILL.md「4b」）。
 DERIVED_ROUTED = ("開發實務",)
 ROUTABLE = (*CATEGORY_ORDER, *DERIVED_ROUTED)
 EXCLUDED_NAME = "排除"
@@ -466,11 +466,31 @@ def _score(it: dict) -> str:
     return s
 
 
+def raw_summary(it: dict, v: dict) -> str:
+    return str(v.get("summary_override") or "").strip() or clean_summary(it.get("summary", ""))
+
+
 def _item_summary(it: dict, v: dict) -> str:
-    summary = str(v.get("summary_override") or "").strip() or clean_summary(it.get("summary", ""))
+    summary = raw_summary(it, v)
     if is_shell(summary, it.get("title", "")):
-        summary = (summary + "　" if summary else "") + "（殼層摘要：原料無可讀內文，以標題、URL 與日報段落判讀）"
+        summary = (summary + "　" if summary else "") + "（殼層摘要：原料無可讀內文）"
     return summary[:PACKET_SUMMARY_MAX]
+
+
+NO_BODY_LINE = "- **可讀內文：** 無（只有標題）"
+
+
+def title_only_urls(items: list[dict], routing: dict, cat: str | None = None) -> set[str]:
+    """「只有標題」的條目：自己是殼層摘要，且同事件組裡（cat 給了就只看派給該類的那幾則，
+    也就是那位記者包裡看得到的）沒有任何一則有可讀內文。專頁定向條目（topic 非空）不算——
+    它的收錄判準是該專頁的觸發條件。派工包的標記與 check_title_only_writes.py 共用這一份。"""
+    cats = lambda it: (routing.get(it.get("url")) or {}).get("categories") or []  # noqa: E731
+    out: set[str] = set()
+    for g in group_items([it for it in items if cats(it)]):
+        members = [it for it in g if cat is None or cat in cats(it)]
+        if members and all(is_shell(raw_summary(it, routing[it["url"]]), it.get("title", "")) for it in members):
+            out |= {it["url"] for it in members if not it.get("topic")}
+    return out
 
 
 def item_lines(it: dict, cat: str, ctx: dict) -> list[str]:
@@ -485,6 +505,8 @@ def item_lines(it: dict, cat: str, ctx: dict) -> list[str]:
              f"- **日期：** {it.get('published', '')}",
              f"- **互動：** {_score(it)}",
              f"- **摘要：** {_item_summary(it, v)}"]
+    if it["url"] in ctx.get("title_only", ()):
+        lines.append(NO_BODY_LINE)
     d = dindex.get(it["url"], {})
     if d.get("para"):
         lines.append("- **日報段落：**")
@@ -515,7 +537,7 @@ def render_group(members: list[dict], main: dict, cat: str, ctx: dict) -> str:
                  f"- **主條目不在本包**（派給 {where}：{main['url']}），本包只收同組以下各則"]
     if rest:
         block.append(f"- **同事件其他報導（{len(rest)} 則，依 dedup_key／contributors／標題顯著詞聚合；"
-                     "歸因時每則各報一筆）：**")
+                     "同一件事在頁上只寫一行，歸因時每則各報一筆）：**")
         for it in rest:
             block.append(f"  - 〔同組〕{it.get('title', '')}")
             block += ["    " + ln for ln in item_lines(it, cat, ctx)]
@@ -578,6 +600,7 @@ def build_packets(date: str, items: list[dict], routing: dict, digest_text: str,
     for cat in ROUTABLE:
         blocks = []
         n_items = 0
+        ctx["title_only"] = title_only_urls(items, routing, cat)
         for g, main in groups:
             members = [it for it in g if cat in (routing[it["url"]].get("categories") or [])]
             if not members:
@@ -586,6 +609,7 @@ def build_packets(date: str, items: list[dict], routing: dict, digest_text: str,
             n_items += len(members)
         if blocks:
             out[cat] = assemble(cat, blocks, n_items, max_chars)
+    ctx["title_only"] = set()
     excluded = [it for it in items if not routing[it["url"]].get("categories")]
     if excluded:
         out[EXCLUDED_NAME] = [render_excluded(excluded, ctx)]

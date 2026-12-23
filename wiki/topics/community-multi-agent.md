@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 15
+inbound_links: 21
 attribution_count: 20
 attribution_last: "2026-12-23"
 top_source: "github"
@@ -34,8 +34,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-23
 
-> **並行規模添跨供應商艦隊工具，除錯分工添極簡四檔案團隊**（2026-12-23）
-> khang99kl/orca：用自己訂閱跑 Claude Code／Codex／Grok 艦隊，另有手機艦隊視圖；dev.to 第一手實作：四個 Markdown 檔靠工具範圍（非角色描述）分工出 tech-lead／developer／QA／documenter 四角色。
+> **四個 Markdown 檔跑出固定角色的 agent 團隊；六則只有星數的新工具移出本頁**（2026-12-23）
+> dev.to 第一手實作：四個 Markdown 檔靠工具範圍（不是角色描述）分出 tech-lead、developer、QA、documenter 四個角色，QA 不掛編輯工具、developer 不能自己跑測試。另外，12 月 9 日以來只有 GitHub 星數可查的六則新工具（orca、agentbox 等）原文移到 [[topics/community-tech-patterns-archive#2026-12]]。
 
 ---
 
@@ -51,10 +51,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-- **隔離已定案**：每個 agent 開一個 git worktree，官方已內建（subagent 設 `isolation: worktree` 就拿到一份獨立的 repo 副本）。agent teams 這邊沒有隔離（見下方缺口追蹤「協調與衝突解決」那一列）。
-- **戰線已經從「怎麼隔離」移到「隔離之後怎麼協調」**：worktree 解決了互相覆蓋，但沒有解決誰先合併、誰驗收（見下方缺口追蹤「協調與衝突解決」那一列）。**你的選項：** 用本地合併佇列（[[topics/community-tech-patterns-archive#2026-07]]）自己排序，或維持人工把關，或等官方補。
-- **開到多大**：超過 10 個並行 agent 要獨立 worktree 加一層協調；官方 session 預設同時跑到 20 個 subagent 時再開新的會失敗，上限可用 `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` 調（官方 sub-agents 文件，2026-12-12 查證）。
-  - 社群最新的 20 支並行案例：mobile-agent-testers（11-26），在免費 CI runner 的模擬器上跑，單一作者、無成本細節。
+並行多個 agent 怎麼隔離、能開到多大、隔離之後誰合併與驗收，該怎麼做寫在 [[topics/coding-workflow-guide#官方的 session 經營建議]]「並行多個 agent」那一條與 [[topics/coding-workflow-guide#6. 測試與上線 — 怎麼讓它自己驗完再交給你]]；本頁只留逐則證據。
+
+**逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
+- **開到多大的社群案例**：最新的 20 支並行案例是 mobile-agent-testers（11-26），在免費 CI runner 的模擬器上跑，單一作者、無成本細節。
 - **怎麼停下來**：「怎麼停」比「怎麼跑起來」更難，要寫顯式終止條件；目前只有一則做法（2026-08-19），之後兩個月沒有新做法，已移出概覽表。
 - **接下來看什麼：** 官方 agent teams 何時脫離實驗性、會不會補上隔離；社群控制平面（amux、cezar、Offrun 這一路）有沒有人拿出跨工具比較。
   - 十一月新增三個單一專案方向：Gravitas（11-19）把 Claude Code 的讀檔、規劃、測試、附證據紀律強制套在 Gemini 上；runner（11-10）讓四款 CLI agent 同一任務各保留原生終端機，Comma（11-07）主張自架常駐、與 10-21 的託管式 Omnara 相反；皆無第二方實測。
@@ -161,33 +161,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** dev.to；[原文](https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作，尚無第三方複現）
 
-#### khang99kl/orca：用自己既有訂閱跑一支 agent 艦隊，Claude Code／Codex／Grok 平行開發工作階段，另有手機艦隊視圖（2026-12-22）
-
-- **主線：** 並行規模
-- **核心模式：** 工具讓使用者用自己既有的訂閱額度同時跑一支 coding agent 艦隊（Claude Code、Codex、Grok、Agy），提供 agent-IDE 並行工作階段與終端機，另有手機端的艦隊總覽視圖；GitHub Search 512 星。
-- **與既有模式的關係：** 補上「Agent 規模化」桌面 GUI 並行管理取向（agentbox、ReadyAgent 等，[[topics/community-multi-agent#2026-12]]）一個「橫跨多家供應商＋手機總覽」取向——既有做法多鎖定單一供應商桌面介面；主線填並行規模。
-- **可信度註記：** 僅有 GitHub Search 星數（512★），無 forks／issues／近期 commit 佐證可查，未另行查證；「用自己訂閱」是否涉及違反各家服務條款的自動化操作未見報導，本庫不評論其合規性（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/khang99kl/orca)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
-
-#### lightarrives/ReadyAgent：本機讀寫檔案、製作簡報、執行排程任務的「數位員工」桌面工作區，底層接 Codex 與 Claude Code（2026-12-20）
-
-- **主線：** 並行規模
-- **核心模式：** 免費開源桌面工作區，本機執行 Codex 與 Claude Code，讓「數位員工」處理檔案、製作簡報並執行排程任務；GitHub Search 517 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」一個桌面工作區取向——與同日 agentbox（並行管理數十個 agent、各自獨立 worktree）同屬桌面 GUI 管理多 agent 類型，本則聚焦辦公任務（檔案、簡報、排程）而非程式碼並行開發；主線填並行規模（同屬多 agent 協作、編排工具）。
-- **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證；「數位員工」的實際任務邊界與是否需要人工把關未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/lightarrives/ReadyAgent)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者工具，尚無社群採用回饋數據）
-
-#### savannahfeder/agentbox：桌面 GUI 同時管理數十個 Claude Code／Codex agent，各自獨立 git worktree（2026-12-19）
-
-- **主線：** 並行規模
-- **核心模式：** 桌面 GUI 應用，可同時執行數十個 Claude Code 與 Codex agent，各自在獨立 git worktree 中運作；介面提供「像收信一樣逐一回覆」與看板視圖兩種操作方式；免費、開源，沿用既有訂閱方案額度；GitHub Search 501 星。
-- **與既有模式的關係：** 補上「Agent 規模化」一個桌面 GUI 並行管理取向——既有做法多為原生應用或命令列（[[topics/community-multi-agent#2026-12]]），本則用信箱與看板兩種心智模型降低操作門檻；主線填並行規模。
-- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；「看板視圖」與「像信箱回覆」兩種操作模式的實際介面細節未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/savannahfeder/agentbox)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者工具，尚無社群採用回饋數據）
-
 #### Show HN: 99% 相容、MIT 授權的 Apple IIe ROM cleanroom 複刻——兩個 Claude 實例分工實作與驗證（2026-12-17）
 
 - **主線：** 除錯分工
@@ -196,33 +169,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** Hacker News 58 分，單一來源第一手敘述，成品可下載查核（openii.gs）；兩個 Claude 實例之間如何交換驗證結果、驗證失敗後的處理流程未見詳述（細節未載）。
 - **來源：** Hacker News；[原文](https://openii.gs/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者案例，尚無第三方複現）
-
-#### sresarehumantoo/ARTEX-CC：Claude Code 自動化滲透測試平台，71 個 MCP 工具＋雙圖架構支援多實例協調（2026-12-09）
-
-- **主線：** —
-- **核心模式：** 以 Claude Code 為核心的自動化滲透測試平台，提供 71 個 MCP 工具、雙圖（dual-graph）架構、多實例協調、網頁介面、流量錄製代理與證據擷取；GitHub Search 503 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」一個垂直領域（滲透測試）多實例協調實作，取向近 agentpit-io/hunter-community（[[topics/community-multi-agent#2026-09]]）——本則把 orchestrator 式協調套進資安攻防；與 codebase 規模無關，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證；「雙圖架構」與「多實例協調」具體機制未見詳述（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/sresarehumantoo/ARTEX-CC)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### intent-hq/intent：開源工作空間，專才規劃後交 Claude Code／Codex／Cursor 並行建置，本機或雲端皆可（2026-12-09）
-
-- **主線：** 並行規模
-- **核心模式：** 開源 coding agent 工作空間：由「專才」agent 先行規劃，再交由 Claude Code、Codex 與 Cursor 並行建置，可在使用者自己的機器或雲端執行；GitHub Search 501 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有 orchestrator 分派技巧（ccteams、OtoDock、cezar 等，[[topics/community-multi-agent#2026-11]]）一個「規劃者與多個跨廠商建置者分離」取向的具名實作；多個 coding agent 並行建置屬大型 codebase 下的直接痛點，主線填並行規模。
-- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；「專才」規劃階段與並行建置之間的交接機制未見詳述（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/intent-hq/intent)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### useagenthq/useagent：開源自架雲端 agent 工作空間，主打 Devin 替代方案，隔離執行 Claude Code／Codex／OpenCode（2026-12-09）
-
-- **主線：** 並行規模
-- **核心模式：** 開源、可自架的雲端 agent 工作空間，標舉為「開源 Devin 替代方案」，在隔離雲端工作空間中執行 Claude Code、Codex 或 OpenCode；GitHub Search 500 星。
-- **與既有模式的關係：** 屬本頁已記錄多波的「meta-harness／自架跨代理平台」趨勢（Abilityai/trinity，[[topics/community-multi-agent#2026-09]]等）的後續案例，差異在於明確以「Devin 替代方案」定位行銷、並強調隔離工作空間；自架平台適用任何規模專案，非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；隔離機制（容器／VM）具體實作未見詳述（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/useagenthq/useagent)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 #### localixai/localix-code：原生工作空間讓 Claude Code、Codex 或任何 ACP agent 一任務一 session 並行（2026-12-07）
 

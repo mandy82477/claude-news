@@ -3913,3 +3913,6 @@ details[open] > .mroad__head .mroad__brief { visibility: hidden; }
     font-size: var(--fs-small); line-height: 1.75; color: var(--ink-2);
   }
 }
+
+/* 兩欄問答表：第一欄短詞不換行（app.js markScrollTables 標 .tbl-kv） */
+.detail__body table.tbl-kv tr > :first-child { white-space: nowrap; }

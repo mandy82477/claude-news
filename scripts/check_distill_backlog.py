@@ -18,6 +18,10 @@
   標題標「↘ 淡出・日期」逾 60 天的方向，要壓成 `## 已淡出的方向` 裡的一行；`## 摘要` 不超過兩段、不放條列
   （量尺怎麼讀住頁尾「怎樣算方向已收斂」）。
 
+也管做法子頁的入口——只憑星數進來的新節點（2026-12-23 回頭清掉 35 則，佔那兩週新節點七成）：
+  來源只有 GitHub Search 的節點，`**可信度註記：**` 必須以三種依據之一開頭（量過的數字／使用回饋／
+  可照做的機制），否則 FAIL。規則端：.claude/reporter-rules/community/daily.md「新節點門檻」。
+
 用法：
   python scripts/check_distill_backlog.py            # 檢查：滿 4 個月還沒搬就 FAIL；剛滿 3 個月的列為待辦
   python scripts/check_distill_backlog.py --apply    # 把清單上的節點逐字搬進封存頁（/wiki-lint 跑這個）
@@ -197,6 +201,35 @@ def check_trends(wiki: Path = WIKI, today: date | None = None) -> list[str]:
     return fails
 
 
+# ── 做法子頁的新節點門檻 ────────────────────────────────────────────────────
+
+STAR_ONLY_FROM = "2026-12-24"  # 門檻生效日；之前的存量已人工清過，不回頭查
+STAR_SOURCE = "GitHub Search"
+BASIS = ("量過的數字：", "使用回饋：", "可照做的機制：")
+FIELD = re.compile(r"^-\s*\*\*(來源|可信度註記)：\*\*\s*(.*)$", re.M)
+
+
+def check_star_only(wiki: Path = WIKI, pages: dict | None = None, since: str = STAR_ONLY_FROM) -> list[str]:
+    """做法子頁（共用 patterns 封存頁的那幾頁）裡，來源只有 GitHub Search 卻沒寫門檻依據的新節點。"""
+    pages = PAGES if pages is None else pages
+    fails = []
+    for slug, (_archive, group) in pages.items():
+        path = wiki / "topics" / f"{slug}.md"
+        if group is None or not path.exists():  # group=None 是討論頁，不適用
+            continue
+        nodes, _ = parse_nodes(path.read_text(encoding="utf-8").split("\n"))
+        for n in nodes:
+            if not n.date or n.date < since:
+                continue
+            fields = dict(FIELD.findall(n.text))
+            if not fields.get("來源", "").startswith(STAR_SOURCE):
+                continue
+            if not fields.get("可信度註記", "").startswith(BASIS):
+                fails.append(f"  ❌ topics/{slug}「{n.title[:30]}」：來源只有 {STAR_SOURCE}，可信度註記沒以"
+                             f"「{'」「'.join(BASIS)}」之一開頭——只有星數的新 repo 不寫節點")
+    return fails
+
+
 # ── 搬 ──────────────────────────────────────────────────────────────────────
 
 def _insert_into_archive(alines: list[str], ym: str, group: str | None, blocks: list[str]) -> list[str]:
@@ -284,12 +317,13 @@ def main(argv: list[str]) -> int:
         print("  搬完請把動到的頁與封存頁的「最後更新」改成今天，再跑一次本檢查。")
     ok, lines = check()
     trend_fails = check_trends()
-    ok, lines = ok and not trend_fails, lines + trend_fails
+    star_fails = check_star_only()
+    ok, lines = ok and not trend_fails and not star_fails, lines + trend_fails + star_fails
     if lines:
         print("\n".join(lines))
     due = sum(1 for l in lines if "⏰" in l)
     print(f"{'OK' if ok else 'FAIL'}: check_distill_backlog — {len(PAGES)} 頁"
-          + ("沒有逾期未下沉的月份，趨勢頁沒有逾期未收的淡出方向" if ok else "有逾期未下沉的月份（跑 --apply）或趨勢頁該收未收")
+          + ("沒有逾期未下沉的月份，趨勢頁沒有逾期未收的淡出方向" if ok else "有逾期未下沉的月份（跑 --apply）、趨勢頁該收未收，或只憑星數的新節點")
           + (f"（{due} 個月份剛滿 3 個月待搬）" if ok and due else ""))
     return 0 if ok else 1
 

@@ -10,7 +10,8 @@
   3. 新判讀的格式：硬度不得是「單一標題」（只有標題的報導只在既有線加一行）、
      不寫固定的「(a) 什麼都不做」、一眼第一欄是一句結論
   4. 各子頁 `## 現在怎麼判` 至多 4 條、不夾「YYYY-MM-DD 查：」這類查證流水帳
-  5. 母頁：收盤價只寫一處；「買得到的標的」三張表合計至多 12 列
+  5. 母頁與教材頁不寫收盤價（全站只記在 topics/anthropic-ipo「掛牌後股價大事」，這兩頁放連結）；
+     母頁「買得到的標的」三張表合計至多 12 列
   6. 教材頁 `## 一課一課學` 至多 15 列
 
 用法：python scripts/check_market_pages.py   （exit 0／1）
@@ -106,8 +107,11 @@ def check_now_sections(pages: dict[str, str]) -> list[str]:
     return fails
 
 
+PRICE_HOME = "topics/anthropic-ipo「掛牌後股價大事」"
+
+
 def closing_prices(mother: str) -> set[tuple[str, str]]:
-    """母頁讀者看得到的文字裡，講收盤價的句子帶出的（日期, 價格）。路線圖第 5 步的掛牌首日收盤是步驟事實，不算。"""
+    """頁面讀者看得到的文字裡，講收盤價的句子帶出的（日期, 價格）。路線圖第 5 步的掛牌首日收盤是步驟事實，不算。"""
     found = set()
     for line in visible(mother).splitlines():
         if line.startswith("| 5 "):
@@ -121,10 +125,11 @@ def closing_prices(mother: str) -> set[tuple[str, str]]:
 def check_mother(pages: dict[str, str]) -> list[str]:
     mother = pages.get(ma.MOTHER, "")
     fails = []
-    prices = closing_prices(mother)
-    if len(prices) > 1:
-        shown = "、".join(f"{d} ${p}" for d, p in sorted(prices))
-        fails.append(f"{ma.MOTHER}：收盤價寫了 {len(prices)} 處（{shown}）——只在「摘要」寫最新一筆")
+    for name in (ma.MOTHER, ma.LESSONS):
+        prices = closing_prices(pages.get(name, ""))
+        if prices:
+            shown = "、".join(f"{d} ${p}" for d, p in sorted(prices))
+            fails.append(f"{name}：寫了收盤價（{shown}）——收盤價只記在 {PRICE_HOME}，這頁改成連結")
     n = len(TICKER_ROW_RE.findall(visible(section(mother, "## 買得到的標的"))))
     if n > TARGETS_CAP:
         fails.append(f"{ma.MOTHER}：「買得到的標的」{n} 列，超過 {TARGETS_CAP} 列——刪掉沒有帶金額消息、或最久沒有新判讀的列")

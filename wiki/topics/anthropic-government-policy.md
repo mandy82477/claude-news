@@ -3,7 +3,7 @@ page: "topics/anthropic-government-policy"
 kind: "topic"
 status: "ongoing（出口管制已結案；九條政府線在動，其中三條已經改到讀者手上的 Claude）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 1
@@ -11,11 +11,11 @@ parent: null
 children: "['topics/anthropic-government-policy-archive']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 181
+inbound_links: 179
 attribution_count: 238
 attribution_last: "2026-12-22"
 top_source: "google-news"
-pending_count: 17
+pending_count: 18
 pending_overdue: 3
 pending_next_review: "2026-12-26"
 pending_signalled: 0
@@ -28,14 +28,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（出口管制已結案；九條政府線在動，其中三條已經改到讀者手上的 Claude）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-22
 %% 拆頁評估 2026-10-25：不拆，理由＝分得出群但每群太薄（<150 行）。全列各節所答：摘要／現在有哪幾條線在動／誰在動／政府動作對你的產品做了什麼／根本矛盾／三個戰場＝「政府對 Claude 做了什麼」的結論層（約 262 行，一個故事，不可再分）；攻防紀錄 172＋時序 366 為事件流，依主題粗估可分三群（含結論層相關列）：軍事／五角大廈／聯邦採購約 106 行、出口管制／中國／蒸餾／地區約 127 行、立法／遊說／監管調查約 158 行，只有立法群過 150，其餘兩群併鄰群後仍與其交錯（中國線同時跨出口管制、蒸餾、香港），且 134＋43 行無法歸群；下次蒸餾 2026-07～08 時段後再量。 %%
 
 > **最新動態**（2026-12-22）
 > **第三方理論再添一則：DeepSeek 低價衝擊獲利，被疑為遊說動機**：mutable.cc 部落格（HN 691 分）稱 DeepSeek 開源模型低價壓縮 Anthropic 利潤，推測為其遊說政府管制前沿模型的動機之一；純屬推論，未附遊說文件佐證。
 >
-> 詳見 [[topics/anthropic-government-policy#時序]]。
+> 詳見 [[topics/anthropic-government-policy#Anthropic 與立法／政治影響力]]。
 ---
 
 ## 摘要
@@ -407,17 +407,8 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 
 ### 2026-12 時序
 
-#### 2026-12-22
-- **[🌐] mutable.cc 部落格（經 HN，691 分）：稱 DeepSeek 低價開源模型壓縮 Anthropic 獲利空間，推測為其遊說政府管制前沿模型的動機之一**：推論性主張，未附遊說文件佐證，詳見「### Anthropic 與立法／政治影響力」
-
-#### 2026-12-19
-- **[🏛️] Forbes（經 Google News）：補充同一宗四州訴訟報導，標題稱附「法律案由」**：僅標題可用，具體法律依據、州別名稱與訴求細節均未見報導
-
-#### 2026-12-18
-- **[🏛️] CBS News（經 Google News）：報導稱 4 個州對 Anthropic、OpenAI 等業者提告，要求法院喊停「高風險 AI 模型」**：接續 12-16 Axios 報導首次揭露具體州數（4 州）
-
 #### 2026-12-16
-- **[🏛️] Axios（經 Google News）：多個州政府對 OpenAI、Anthropic 等前沿 AI 實驗室提起訴訟，要求法院叫停前沿 AI 開發**：僅標題可用，具體訴求州別與法律依據均未見報導
+- **[🏛️] 四個州對 Anthropic、OpenAI 等業者提告，要求法院叫停「高風險」AI 模型**：Axios 12-16 首報多州提告，CBS News 12-18 稱是 4 個州，Forbes 12-19 標題稱附「法律案由」；三則本站都只拿到標題，州名、法律依據與訴求細節未見報導
 
 #### 2026-12-15
 - **[🏢] Fortune：Anthropic 共同創辦人 Jack Clark 公開反駁外界指控公司構成「監管俘獲」**：具體反駁內容未見報導，延續 11-17 HN（kevinnbass）監管俘獲質疑同一條敘事
@@ -426,9 +417,6 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 #### 2026-12-14
 - **[🏛️] ABC News：澳洲總理 Albanese 與 OpenAI、Anthropic 執行長會面，爭取前沿模型使用權**：具體會談內容與後續安排均未見報導，僅標題可用
 - **[🌐] The Guardian：澳洲綠黨議員批評此舉「拿我們的存續去賭」，籲政府立即加強 AI 管制**：具體管制訴求未見報導，僅標題可用，與上則同日並陳
-
-#### 2026-12-11
-- **[🌐] Impidev Substack（經 HN，1500 分）：部落格稱 Dario Amodei 推動國會 TRACE Act 限縮開源權重模型**：「推動」是作者對員工捐款與廣告資金的推論，不是法案文字或 Anthropic 聲明；法案本身見 12-09，詳見「### Anthropic 與立法／政治影響力」。
 
 #### 2026-12-10
 - **[🏛️] Fedscoop（經 HN，12 分）：CFTC 於 SAM.gov 發意向書，擬經 Carahsoft 單一來源採購 Claude**：稱唯有 Claude 符合需求，天花板約 950 萬美元、基期一年＋四年選項，詳見「## 現在有哪幾條線在動」CFTC 採購線
@@ -439,6 +427,8 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 #### 2026-12-08
 - **[🏢🏛️] The San Francisco Standard：有人在 Claude 對話中發出威脅言論，Anthropic 將其個資提供給舊金山警方（SFPD）**：案例數與移交範圍均未見報導，僅標題可用；與 12-03 FBI／南韓警方通報案同屬安全通報案例系列
   - ❓ **待查證**（標 2026-12-08｜查 SFPD、San Francisco Standard｜複 2026-12-22）｜**通報案例數與移交範圍**：僅標題可用，Anthropic 具體通報了多少案例、移交 SFPD 的個資範圍均未見報導
+  - 後續（12-13）：The Jerusalem Post 稱德州一名男子在 Claude 對話中威脅血洗猶太會堂，遭系統標記後被捕；本站只拿到標題，標記與通報流程未見。
+  - ❓ **待查證**（標 2026-12-13｜查 Jerusalem Post、massacre threat｜複 2026-12-27）｜**標記機制與移交執法流程**：僅標題可用，Claude 如何標記此類威脅、是否自動通報執法或經人工審核後通報、後續起訴結果均未見報導
 - **[🏢🌐] IBTimes UK／Yahoo：獨立研究者比對 FEC 獻金紀錄，查出參院銀行委員會 12-03 質詢黃仁勳聽證會 19/23 名出席議員合計收過約 120 萬美元 Anthropic 相關政治獻金**：具體獻金分布與是否影響議員質詢立場均未見報導，兩獨立來源同日跟進
 
 #### 2026-12-04

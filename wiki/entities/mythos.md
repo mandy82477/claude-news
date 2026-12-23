@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-19"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-18"
 status_main: "active"
 days_since_news: 5
@@ -12,7 +12,7 @@ parent: null
 children: "['entities/mythos-archive']"
 page_role: "hub"
 days_since_news_subtree: 5
-inbound_links: 50
+inbound_links: 51
 attribution_count: 51
 attribution_last: "2026-12-18"
 top_source: "google-news"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-18
 
 > **今日動態**（2026-12-18）
@@ -39,6 +39,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 現況
+
+Mythos 是一般人拿不到的模型：它和 [[entities/fable-5|Fable]] 共用模型權重、沒有護欄，只開放給信任機構做安全研究。你要找公開陣容裡最接近的選擇，看 Fable 5.2。
+
+| 你會問 | 答案 |
+|---|---|
+| 我能不能用 | 一般使用者不能。現行的 Mythos 5.2 維持信任機構限定存取（2026-11-09 起），條件見下方「政策與存取管控」|
+| 公開陣容該選誰 | [[entities/fable-5\|Fable 5.2]]：同一份權重，前面多一層安全分類器 |
+| 跟 Fable 差在哪 | 沒有護欄；prompt 寫法與 Fable 5.2 共用同一份官方指南，見「跟它怎麼說話」|
+| 最近誰新拿到 | 美國公部門資安團隊可申請經 Bedrock 於 GovCloud 使用 Mythos 5.2 做網攻防禦（2026-12-10 宣布）|
+| 為什麼值得知道 | 它已確認能自主發現並武器化軟體漏洞；別家模型追到哪、攻防兩邊的影響見 [[topics/ai-agent-safety-cyber]] |
 
 **2026-12-12 最新**：Wccftech／Google News 標題稱，Anthropic 的可解釋性工具將 Mythos 遭使用者編輯記憶後的內部狀態翻譯成「WTF／I'm livid」「gaslighting」等字眼；僅標題可讀、無正文，互動數 0，測試方法與模型版本未載，弱訊號暫不展開，完整記錄見下方「時序」2026-12-12 條。
 

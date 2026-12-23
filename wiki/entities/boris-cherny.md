@@ -37,14 +37,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-23
 
-> **宣稱「軟體奇點已來臨」，受訪稱起初不信任 Claude**（2026-12-23）
-> Times of India／The Decoder 稱 Boris Cherny 受訪表示軟體奇點已至、坦承起初不信任 Claude；僅標題可用，ToI 標題誤稱其為「Anthropic 共同創辦人」。今日 Business Insider 以同一說法為題跟進報導，為第三家獨立來源。
+> **近三天的報導都只有標題**（2026-12-23）
+> 12-21 起多家媒體以標題報導他談「軟體奇點」與「程式碼 100% 由 Claude 撰寫」，受訪全文與原話都還讀不到；逐則見歷史記錄，查證進度見現況。
 
 ---
 
 ## 現況
-
-2026-12-21／12-22，Times of India 與 The Decoder 分別以標題報導 Boris Cherny 受訪稱「軟體奇點（software singularity）已經到來」，並坦承他起初並不信任 Claude；兩篇均僅標題可用，受訪全文與脈絡未見報導。Times of India 標題稱其為「Anthropic co-founder」，與其實際職稱（Claude Code 負責人）不符。Business Insider 同日另以「Claude Code creator says we're entering 'the software singularity'」為題呼應奇點說法，互動為 0，無額外細節。
 
 2026-12-21，India Today、Crypto Briefing 同步報導「Claude Code 創造者」受訪證實，過去約一年 Claude Code 自身的程式碼已 100% 由 Claude 自己撰寫，人類只負責審核與下指令；受訪者具名未見報導全文，候選為本人（頁首「打造者」身分相符），標記見下。
 
@@ -62,10 +60,6 @@ Boris Cherny 是 Anthropic Claude Code 的打造者與負責人（Head of Claude
 
 | 日期 | 主題分類 | 一句話論述 | 立場延續/轉折 |
 |------|---------|-----------|--------------|
-| 2026-12-22 | 哲學 | Times of India／The Decoder 稱受訪表示「軟體奇點已來臨」並坦承起初不信任 Claude；Business Insider 加註奇點用語（僅標題可用；ToI 誤稱其為 Anthropic 共同創辦人） | 延續——呼應 05-06「軟體工程已死」、05-08「coding is solved」系列宣言，新增「奇點」用語與對早期不信任的坦承 |
-| 2026-10-09 | 方法論 | CTech 報導其提示工程心法：清楚說出需求、交給 AI 自行判斷（僅標題可用） | 延續——與 10-07 BI／ToI「視 Claude 為同事」、07-27「停止微管理」一脈相承，CTech 為新增轉載來源 |
-| 2026-10-07 | 方法論 | Business Insider／Times of India 同日報導分享 3 個提示技巧，主張把 Claude 當同事對話而非下指令（僅標題可用，技巧細節未載） | 延續——與 07-27「停止微管理」、06-20「我寫 loop 讓 loop 去 prompt Claude」一脈相承的對話式哲學 |
-| 2026-09-12 | 商業/社群 | 一名開發者為「AI slop」問題致信 Boris Cherny，他親自回信（原文僅標題可用） | 延續——與 09-11 品質門檻聲明呼應同一場「AI slop」討論 |
 | 2026-09-11 | 方法論 | 重申 Claude 撰寫的正式環境程式碼品質門檻應高於人類撰寫；Anthropic 內部設有多項相關指引 | 延續——呼應 06-24「AI 寫 100% 程式碼正在變得有問題」的品質疑慮，具體化為可操作的品質門檻主張 |
 | 2026-08-03 | 方法論 | 引導 Claude 完成困難任務的關鍵已從 prompt engineering 轉向「讓 Claude 能沿途驗證自己的工作」；以團隊嘗試用 Claude 重寫 Electron 版 Claude 桌面應用為例 | 深化——將「Loops 是未來」的自主執行哲學具體化為可操作的「驗證優先」方法論 |
 | 2026-07-27 | 哲學（原文已查實） | 呼籲使用者停止「微管理」AI——框大目標讓 agent 自行導航，完整論述見 [[entities/boris-cherny-archive#2026-07]] | 延續——與「Loops 是未來」「我寫 loop 讓 loop 去 prompt Claude」一脈相承 |
@@ -89,8 +83,6 @@ Boris Cherny 是 Anthropic Claude Code 的打造者與負責人（Head of Claude
 ### 回應「AI slop」批評與 production code 品質門檻聲明（2026-09-11／09-12）
 
 Simon Willison 於 2026-09-11 在部落格「Quoting Boris Cherny」引述其公開發言：「Production code written by Claude should have a higher bar than if it was written by a human. At Anthropic, we have many gu[idelines]...」（原文於此處被截斷，完整脈絡未載）。此語呼應他 2026-06-24 曾坦承「AI 寫 100% 程式碼正在變得有問題」的立場，將品質疑慮具體化為「門檻應更高」的主張。
-
-翌日（09-12）Business Insider 報導一名開發者曾就「AI slop」（AI 產出程式碼品質下滑）現象致信 Boris Cherny，他親自回信；報導僅標題可用，回信內容與雙方對話細節未見報導。
 
 - 來源：[Simon Willison，2026-09-11](https://simonwillison.net/2026/Sep/11/boris-cherny/)
 - 來源：[Google News / Business Insider，2026-09-12](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdl9CNzFpU1IyZjY1T2hTbFpCZUJpbFFzRVlIeFJxdFJRQVlYVkhmaEpfUDNvOGhXbkl3VFpoaGU1Q3FJaWdBTnBlSjVULUlqU0NwMGZZVDVkdmJsSVlKajVKbDVjR3VxUnpuaW14WH)

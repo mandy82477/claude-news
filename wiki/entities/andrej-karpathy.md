@@ -41,14 +41,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > - **待查證｜貼文刪除**：Hacker News 今日轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職，單一轉述來源、未見本人或官方證實（詳見歷史記錄）
 >
 > 前一輪（2026-11-29）：
-> - **Claude Code 應用案例**：用 Claude Code 分析 31 份美國聯邦政府資料集，建構一份「文明尺度」美國地圖，BigGo Finance 等至少 2 媒體同日報導（僅標題可用）
 > - **職務說明待查**：報導稱其在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與他現任「pre-training 團隊研究員」的定位（加入經過見現況）是否一致待查
 
 ---
 
 ## 現況
 
-2026-11-29，Karpathy 以 Claude Code 分析美國 31 份聯邦政府資料集，建構一份「文明尺度」美國地圖（BigGo Finance 等至少 2 媒體同日報導，僅標題可用）；同日另一報導稱其在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與現有「pre-training 團隊研究員」定位是否一致待查（見下方歷史記錄）。
+2026-11-29，有報導稱 Karpathy 在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與現有「pre-training 團隊研究員」定位是否一致待查（見下方歷史記錄）。
 
 Andrej Karpathy 為知名 AI 研究者，已於 2026-05-19 加入 Anthropic pre-training 團隊（本人於 X 宣布，[TechCrunch](https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/)、[CNBC](https://www.cnbc.com/2026/05/19/anthropic-hires-openai-cofounder-andrej-karpathy-former-tesla-ai-lead.html)、[Axios](https://www.axios.com/2026/05/19/anthropic-openai-karpathy-andrej-claude) 同日獨立報導，2026-08-13 查證），以 OpenAI 聯合創始人/研究總監及 Tesla AI/Autopilot 負責人身份廣為人知。其分享的「CLAUDE.md 四條規則」中強調「最小必要 context」原則，成為社群費用控管的重要共識依據，被 engramx 等工具作者直接引用。Eureka Labs 暫停營運與 Claude Opus 3D 建構案例兩則後續，見下方歷史記錄。
 

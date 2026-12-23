@@ -20,7 +20,7 @@ def j(title, d, hard="官方一手", first="結論一句"):
             f"**為什麼這樣判**：新資訊是甲。\n\n")
 
 
-MOTHER = ("# 母頁\n\n## 摘要\n\n最近一個查到的收盤價是 12-18 的 $155.07。\n\n## 回顧結算\n\n"
+MOTHER = ("# 母頁\n\n## 摘要\n\n最近一個查到的收盤價只記在 [[topics/anthropic-ipo#掛牌後股價大事]]。\n\n## 回顧結算\n\n"
           "| 子頁 | 已結算 | ✅ 對 | ❌ 錯 | ～ 仍懸 | — 不可驗證 | ⏳ 待結算 |\n|---|---|---|---|---|---|---|\n"
           "| [[topics/market-signals-ipo]] | 9 | 9 | 9 | 9 | 9 | 9 |\n| **合計** | **9** | **9** | **9** | **9** | **9** | **9** |\n\n說明。\n")
 
@@ -115,8 +115,12 @@ class TestChecks(unittest.TestCase):
         self.assertEqual(len(cmp_.check_now_sections(pages(legal=ledger))), 1)
         self.assertEqual(cmp_.check_now_sections(pages(compute=hidden)), [], "%% 註解裡的備查不算")
 
-    def test_mother_one_closing_price_and_target_cap(self):
+    def test_mother_and_lessons_no_closing_price_and_target_cap(self):
         self.assertEqual(cmp_.check_mother({ma.MOTHER: MOTHER}), [])
+        stale = "# 教材\n\n| IPO 進程 | ⚖️ 兩面——12-16 收 $131.40（媒體稱） |\n"
+        fails = cmp_.check_mother({ma.MOTHER: MOTHER, ma.LESSONS: stale})
+        self.assertEqual(len(fails), 1)
+        self.assertIn("12-16 $131.40", fails[0])
         two = MOTHER + "\n| 5 掛牌首日 | x | 2026-11-19 開盤 $111.50、收盤 $97.17 | 已完成 |\n| 7 上市後 | x | 12-10 收 $116.20 | 已完成 |\n"
         fails = cmp_.check_mother({ma.MOTHER: two})
         self.assertEqual(len(fails), 1)

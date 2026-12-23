@@ -70,5 +70,48 @@ class CheckTest(unittest.TestCase):
         self.assertTrue(ok, lines)
 
 
+
+
+class SymptomTest(unittest.TestCase):
+    """tools 頁決策表的症狀句都要逐字在手冊症狀主表第一欄。"""
+
+    GUIDE = "# 手冊\n\n## 我想問的是⋯⋯\n\n| 我卡在這裡 | 去哪一段 |\n|---|---|\n| 它說做完了，但根本沒做 | 第 6 段 |\n| 只有手冊有的 | 第 1 段 |\n\n## 1. 段\n\n| 不是症狀表 | x |\n|---|---|\n| 別的表 | y |\n"
+
+    def _run(self, tools: str | None, guide: str | None = None):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "wiki" / "topics").mkdir(parents=True)
+            (root / cdg.GUIDE).write_text(self.GUIDE if guide is None else guide, encoding="utf-8")
+            if tools is not None:
+                (root / cdg.TOOLS).write_text(tools, encoding="utf-8")
+            return cdg.check_symptoms(root)
+
+    @staticmethod
+    def _tools(*symptoms: str) -> str:
+        rows = "".join(f"| {s} | 工具 | 分界 | 證據 |\n" for s in symptoms)
+        return f"# tools\n\n## 我卡在這裡\n\n| 我的症狀 | 先裝這個 | 什麼時候改裝別的 | 證據 |\n|---|---|---|---|\n{rows}\n## 工具目錄\n\n| 別的 | a |\n|---|---|\n| 目錄列 | b |\n"
+
+    def test_same_sentence_passes(self):
+        ok, lines = self._run(self._tools("它說做完了，但根本沒做"))
+        self.assertTrue(ok, lines)
+
+    def test_reworded_symptom_fails_and_is_named(self):
+        ok, lines = self._run(self._tools("它說做完了，但根本沒做", "它說做完了，我怎麼知道"))
+        self.assertFalse(ok)
+        self.assertEqual(len(lines), 1)
+        self.assertIn("它說做完了，我怎麼知道", lines[0])
+
+    def test_other_tables_not_read(self):
+        self.assertEqual(cdg.first_column(self._tools("甲"), cdg.TOOLS_TABLE_H), ["甲"])
+        self.assertEqual(cdg.first_column(self.GUIDE, cdg.GUIDE_TABLE_H), ["它說做完了，但根本沒做", "只有手冊有的"])
+
+    def test_missing_table_heading_fails(self):
+        ok, lines = self._run(self._tools("甲"), guide="# 手冊\n\n## 改名了\n")
+        self.assertFalse(ok)
+        self.assertTrue(any("症狀主表" in l for l in lines), lines)
+
+    def test_no_tools_page_is_not_an_error(self):
+        self.assertEqual(self._run(None), (True, []))
+
 if __name__ == "__main__":
     unittest.main()

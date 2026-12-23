@@ -11,11 +11,11 @@ parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 150
+inbound_links: 149
 attribution_count: 324
 attribution_last: "2026-12-23"
 top_source: "google-news"
-pending_count: 5
+pending_count: 1
 pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 1
@@ -44,7 +44,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **現在最該知道的：** 官方把 Auto 模式與 deny-list 都定性為不是安全邊界，官方指定的安全邊界是沙箱（2026-08-31 揭露、官方結案為 informative）。所以「等官方修到 0%」不會發生，你能動的是隔離環境與監看。下方「現在還擋不住的攻擊」逐列寫出誰會遇到、能先做的一件事，截至 2026-12-22 共 12 列。
 
-**每類問題各住一頁：** 提示注入與自我複製、提示注入的防法與別家案例、Claude Code／MCP 的漏洞與誤操作、模型網攻能力與防守方放行。每一類現在走到哪見「三類各自走到哪」，證據往下鑽到子頁。
+**每類問題各住一頁：** 提示注入與自我複製、提示注入的防法與別家案例、Claude Code／MCP 的漏洞與誤操作、模型網攻能力與濫用。正當工作被護欄擋下怎麼辦見 [[topics/claude-research-use-restrictions]]。每一類現在走到哪見「三類各自走到哪」，證據往下鑽到子頁。
 
 **已經分出去的線：** 中美 AI 工具信任對峙（2026-06-30 起）見 [[topics/safety-china-trust-dispute]]，政府與外交面見 [[topics/anthropic-government-policy]]，評測越界事件（AISI／Mythos 5、Anthropic 自揭的評估事故）見 [[topics/ai-eval-boundary-incidents]]。
 
@@ -57,8 +57,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-18 |
 | [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-23 |
 | [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-23 |
-| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-23 |
+| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、官方的防護研究與政策表態 | 2026-12-23 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
+
+你自己的正當工作被模型護欄擋下（資安稽核、加密研究、生命科學、模型研發），以及防守方能申請哪些放行計畫，不在這棵樹裡，見 [[topics/claude-research-use-restrictions]]。
 
 %% 判不出歸哪一頁的事件先放本頁「技術彙整」的「未歸類」，週更時分派（規則見 safety-policy/pages.md 第 0 條） %%
 
@@ -104,11 +106,13 @@ Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方�
 
 - **沙箱是官方指定的安全邊界**：Anthropic 的 bcherny 關閉 GitHub #43713（2026-08-19）時寫明，開沙箱並設 `autoAllowBashIfSandboxed` 時「the sandbox is treated as the security boundary」；該設定 v2.1.139 起已修好。
 - **Auto 模式不是安全邊界**：這是官方立場，不是還沒修。讀者能動的是隔離與監看（2026-08-31 揭露、官方結案為 informative）。
+  - 2027-02-16 起 auto mode 的安全檢查改由伺服器端做，用戶端檢查停止運作（Claude Changelog，2026-12-18）；要升到哪一版見 [[feature-radar#⏰ 倒數中]]。
+- **憑證不必再貼進對話**：Claude Cowork 內建瀏覽器、Claude in Chrome 與雲端瀏覽器做瀏覽器工作時，可用安全表單輸入 PIN 與 API 金鑰，由瀏覽器代填（Claude Changelog，2026-12-18）；功能細節見 [[entities/cowork]]。
 - **deny-list 也不是**：官方 2026-03 回應稱 deny 規則不是設計來擋刻意構造的指令（他人轉述，未見官方原文）；50 個子命令串接的繞過 2.1.90 已修。要擋就用 allow-list 或沙箱。
 - **CLAUDE.md／AGENTS.md 的指令沒有強制力**：GitHub Issue #53223（31 留言，10+ 份獨立回報，2026-10-29）稱遵從性在架構上未被強制執行；官方未回應，所以這是社群回報，不是官方立場。
 - **模型層的數字**：Haiku 5.5 的隱藏指令注入得手率由 Haiku 4.5 的 83.2% 降到 7.1%，GUI 電腦操作仍最弱（24.4%）（官方 Transparency Hub，2026-10-24 查證）；這是模型被騙的機率，不等於產品層有信任邊界。
 - **89%／0%／60–80% 三個數字答的不是同一件事**：89% 與 0% 皆出自 [Anthropic 官方 2026-08-07 blog](https://claude.com/blog/auto-mode-default-in-claude-code)（0% 為第三方 Trajectory Labs 720 次間接注入測試結果）；60–80% 是 embracethered 針對另一種攻擊面（網頁摘要＋`struct.py` 遮蔽）的實測，兩者不互相推翻。
-- **防守方放行不擋上表任何一列**：CVP、Cyber Mission、LSVP、EFS 與使用政策這類表態，答的是「誰能用到更完整的能力」，見 [[topics/ai-agent-safety-cyber#防守方能申請什麼]]。
+- **防守方放行不擋上表任何一列**：CVP、Cyber Mission、LSVP 這類計畫答的是「誰能用到更完整的能力」，申請資格與被擋了怎麼辦見 [[topics/claude-research-use-restrictions#防守方能申請什麼]]；使用政策這類表態見 [[topics/ai-agent-safety-cyber]]。
 - **EFS 的企業面**：採用與資料主權見 [[topics/anthropic-business]]，它也是 [[entities/pricing]] 兩則企業資料保留傳聞的官方版本。
 - **還沒有的**：官方至今沒有對外部內容的信任邊界機制（來源標記、套件名驗證、寫入確認），十月多出來的載體見 [[topics/ai-agent-safety-prompt-injection#目前結論]]。官方也還沒有高風險操作的 agent 安全指引；**模型層安全（拒絕危險請求）不等於產品層安全（防誤操作、修補沙箱逃逸）**，上表每一列問的都是後者。
 - **2026-12-23｜受規範模型起強制資料留存 30 天**：Anthropic 官方宣布，為配合安全審查，「受規範模型」（如 Opus 5.6）起提示與輸出全平台預設留存 30 天；Free／Pro／Max／Ultra 不受影響，企業可走 ZDR（[官方說明](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models)、[Changelog](https://claude.com/changelog/claude-opus-5-6-data-retention)）。
@@ -133,7 +137,7 @@ Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方�
 
 ### 模型網攻能力與防護
 
-防守方放行在擴大（CVP 三層、Cyber Mission），且開始往企業端走（IBM Concert、Cisco AI Defense 宣布導入 Mythos 做資安推理與紅隊測試，11-09，僅宣布階段）；但通過審核還被擋的摩擦照舊沒有官方修復時程，11-12 甚至多一筆 claude.ai 端的誤擋回報（#61889，實為 05 月舊案，09-12 被自動關閉、無維護者回覆）。拿 Claude 打人的案例，官方承認的只有威脅情報報告點名的幾件，其餘是第三方說法。事件表、誰承認了什麼、誰能申請什麼見 [[topics/ai-agent-safety-cyber]]。
+防守方放行在擴大（CVP 三層、Cyber Mission），且開始往企業端走（IBM Concert、Cisco AI Defense 宣布導入 Mythos 做資安推理與紅隊測試，11-09，僅宣布階段）；但通過審核還被擋的摩擦照舊沒有官方修復時程（逐則見 [[topics/claude-research-use-restrictions#資安工作]]）。拿 Claude 打人的案例，官方承認的只有威脅情報報告點名的幾件，其餘是第三方說法。事件表、誰承認了什麼、誰能申請什麼見 [[topics/ai-agent-safety-cyber]]。
 
 ### 評測越界
 
@@ -161,68 +165,12 @@ Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方�
 
 %% 判不出歸哪一頁的事件暫放本節，`/wiki-lint` 5i 週更時依路由表分派 %%
 
-#### Hacker News：使用者稱 Opus 5.6 的安全防護連續 5 小時內擋下 5 次自己的家族樹研究請求（2026-12-22 新增，使用者回報）
+目前沒有待分派的事件。兩類內容不放這裡：
 
-- **揭露來源**：[Hacker News](https://news.ycombinator.com/item?id=51000903)（453 分），12-22 02:25 UTC；原料為日報摘要層級
-- **核心主張**：使用者稱依網路公開的 gist 逐字操作家族樹研究，Opus 5.6 的安全防護在 5 小時內連續擋下 5 次同類請求；同一討論串另有使用者回報 Claude 的防護會擋下其他模型轉來的請求，另有使用者稱已拿這套流程做了一段時間的家族史研究
-- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非既有產品漏洞或帳密盜用事件、非模型網攻能力或防守方放行——家族樹研究與資安無關，也不是官方政策表態，本庫尚無對應子頁，暫列未歸類，待週更分派
-- **與同日另一則的關係**：同日另有使用者回報 Opus 5.6 在未開啟「Defense Access」前拒絕完成自己網站的 XSS 稽核（HN 619 分），性質與資安防守方放行相關，已歸 [[topics/ai-agent-safety-cyber#技術彙整]]；本則與該則在日報「風險警示」合併呈現，但判準路徑不同，分開記錄
-- **可信度評估**：HN 453 分顯示社群討論熱度高；使用者自述單一案例，官方未回應，觸發防護的具體判準與是否可申訴均未見報導
-- ❓ **待查證**（標 2026-12-22｜查 family tree、steveruizok｜複 2027-01-05）｜**觸發防護的具體判準與申訴管道**：使用者自述單一案例，Opus 5.6 的安全防護為何判定家族樹研究為高風險、是否有申訴管道均未見報導
-
-#### OrcaRouter（Topic Watch）：Fender agents.md 提示注入指控，12 月 17 日有新進展（2026-12-21 新增，定向補抓，非 Claude 專屬）
-
-- **揭露來源**：Topic Watch／ai-agent-safety／OrcaRouter（12-21 09:17 UTC），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：報導追蹤 Fender 的 agents.md 檔案遭指控涉及提示注入一案，稱 12 月 17 日有所變化；指控的具體內容、agents.md 在此案中的角色與 12-17 變化細節均未見報導
-- **答不出四問**：是否屬外部內容注入載體（本頁第 0 條③）需知道指控具體內容才能判定，本庫此前未見 Fender 或本案相關報導，暫列未歸類，待週更分派
-- **可信度評估**：單一來源、僅標題可用、互動 0，訊號強度低
-- ❓ **待查證**（標 2026-12-21｜查 OrcaRouter、agents.md｜複 2027-01-04）｜**指控內容與 12-17 變化**：原料無可讀內文，Fender 案提示注入指控的具體內容、agents.md 角色與 12 月 17 日變化均未見報導
+- **官方的防護或安全設定變更**（例如 auto mode 改由伺服器端做安全檢查、瀏覽器工作的安全表單）是功能變更，不是攻擊事件。有期限的統一列在 [[feature-radar#⏰ 倒數中]]，會改變攻擊面的在上方「官方現在擋到哪」留一句。
+- **正當工作被模型護欄擋下**（家族史研究、XSS 稽核、加密研究等）住 [[topics/claude-research-use-restrictions]]。
 
 %% 2026-12-05 分派（3 則全清）：IEEE Spectrum 越獄未修補投書（12-04）與 Anthropic 回應「蓄意搗亂」（11-29）→ [[topics/ai-agent-safety-cyber]]（前者屬模型層防護被繞過的濫用能力線，後者屬官方非資安的安全政策表態，皆合四問第②條）；Gray Swan 作弊測試（12-02）→ [[topics/ai-eval-boundary-incidents]]（評測中的模型行為與各方數字口徑，合該頁「各方數字口徑與官方處置」範圍）。三則的懸置標記隨條目搬到新家，複查日不動 %%
-
-#### Claude Changelog：auto mode 自 2027-02-16 起須伺服器端安全檢查，用戶端檢查屆時停止運作（2026-12-19 新增，官方一手）
-
-- **揭露來源**：Claude Changelog（12-18 18:54 UTC），官方一手，互動 0
-- **核心主張**：官方公告稱，自 2027-02-16 起 auto mode 將改採伺服器端安全檢查，現行用戶端檢查屆時停止運作；須將 Claude Code 更新至 2.1.345（或更新版本）、Claude Desktop 更新至 19.9903.1（或更新版本）才能繼續使用 auto mode，自架 LLM gateway／proxy 的使用者須自行確認相容性
-- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非既有產品漏洞或帳密被盜事件（這是尚未生效的架構調整，不是攻擊或事件）、非模型網攻能力或防守方放行——屬 auto mode 安全檢查機制由用戶端收回伺服器端的基礎設施變更，本庫尚無對應子頁，暫列未歸類，待週更分派
-- **可信度評估**：官方一手變更公告，距生效尚逾一年，無第三方報導佐證或質疑
-
-#### Claude Changelog：瀏覽器工作新增安全表單輸入 PIN 與 API 金鑰，不必貼進聊天視窗（2026-12-19 新增，官方一手）
-
-- **揭露來源**：Claude Changelog（12-18 12:00 UTC），官方一手，互動 0
-- **核心主張**：官方公告稱，Claude Cowork 內建瀏覽器、Claude in Chrome 與雲端瀏覽器執行瀏覽器工作時，現可用安全表單輸入 PIN 與 API 金鑰，由瀏覽器代為填入頁面，不必再貼進聊天視窗
-- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非既有產品漏洞或帳密盜用事件（這是降低憑證外洩風險的新防護機制，不是攻擊或事件）、非模型網攻能力或防守方放行——屬降低憑證經聊天紀錄外洩風險的產品防護功能，本庫尚無對應子頁，暫列未歸類，待週更分派
-- **可信度評估**：官方一手功能公告，無第三方報導佐證或質疑
-
-#### Security Boulevard：Anthropic 為第三方 Claude 應用程式帶來零資料保留（Zero Data Retention）選項（2026-12-19 新增）
-
-- **揭露來源**：Google News／Security Boulevard（12-19 04:51 UTC），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：報導稱 Anthropic 為透過 API 整合 Claude 的第三方應用程式帶來零資料保留（Zero Data Retention）選項；涵蓋範圍、啟用方式與是否需企業方案均未見報導
-- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非既有產品漏洞或帳密盜用事件（這是降低資料留存風險的新選項，不是攻擊或事件）、非模型網攻能力或防守方放行——屬企業資料保留政策的產品選項公告，本庫尚無對應子頁，暫列未歸類，待週更分派
-- **可信度評估**：單一來源、僅標題可用、互動 0，訊號強度低
-
-#### Cloud Wars：Anthropic 在 MCP 之上建立治理標準，規範 agent 怎麼存取企業資料（2026-12-15 新增）
-
-- **揭露來源**：Google News／Cloud Wars（12-14 15:00 UTC），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：報導稱 Anthropic 在 MCP 協定之上建立一套治理標準，規範 agent 怎麼存取企業資料；標準的具體條文、發布狀態與適用範圍均未見報導
-- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非 Claude 產品本身漏洞或帳密被盜用——是否屬「官方非資安的政策表態」不確定，也可能純屬產品治理框架公告，本庫尚無對應子頁，暫列未歸類，待週更分派
-- **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低
-- ❓ **待查證**（標 2026-12-15｜查 Cloud Wars、Governing Agent Access｜複 2026-12-29）｜**標準具體條文與適用範圍**：僅標題可用，治理標準的具體規範內容、發布狀態與是否已有企業採用均未見報導
-
-#### The Jerusalem Post：德州男子因 Claude 標記恐嚇言論，涉威脅血洗猶太會堂遭逮捕（2026-12-13 新增）
-
-- **揭露來源**：Google News／The Jerusalem Post（12-13 16:06 UTC，2 個來源），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：報導稱一名德州男子與 Claude 對話時說出血洗猶太會堂的恐嚇言論，遭系統標記後被捕；標記機制、是否自動通報執法與具體對話內容均未見報導
-- **答不出四問**：非評測越界、非外部內容注入或自我擴散、非 Claude 產品本身漏洞或帳密被盜用、非模型網攻能力／防守方放行／非資安政策表態——屬使用者向 Claude 透露暴力意圖後遭安全機制攔截並移交執法的事件類型，本庫尚無對應子頁，暫列未歸類，待週更分派
-- **可信度評估**：單一報導鏈（Google News 聚合 2 個來源）、互動 0、原料無可讀內文，訊號強度低；標記機制、執法介入細節與是否起訴均未見報導
-- ❓ **待查證**（標 2026-12-13｜查 Jerusalem Post、massacre threat｜複 2026-12-27）｜**標記機制與移交執法流程**：僅標題可用，Claude 如何標記此類威脅、是否自動通報執法或經人工審核後通報、後續起訴結果均未見報導
-
-#### Startup Fortune（Topic Watch）：為 AI agent 的 prompt 變更建立回歸測試套件（2026-12-06 新增，定向補抓，非 Claude 專屬）
-
-- **揭露來源**：Topic Watch／ai-agent-safety／Startup Fortune（12-05 09:35 UTC），互動 0，僅標題可用
-- **核心主張（僅標題可用）**：文章介紹如何為 AI agent 的 prompt 變更建立回歸測試套件，避免改一個 prompt 牽動其他行為卻沒人發現；具體測試方法與是否涵蓋 Claude Code 均未見報導
-- **答不出四問**：非評測越界、非外部內容注入、非具體 Claude Code／MCP 產品漏洞、非模型網攻能力或防守方放行——屬 agent 工程方法論，暫列未歸類，待週更分派
-- **可信度評估**：單一來源，僅標題可用，互動 0
 
 ### 外界怎麼質疑它的安全主張
 

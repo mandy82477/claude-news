@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-11-16"
+last_updated: "2026-12-23"
 last_news_update: "2026-11-16"
 status_main: "active"
 days_since_news: 37
@@ -34,17 +34,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 主導 Anthropic IPO 前投資人溝通與財務佈局
 **首次出現：** 2026-08-14
-**最後更新：** 2026-11-16
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-11-16
-
-> **媒體側寫**（2026-11-16）
-> CNBC 以「Anthropic's Wall Street whisperer」側寫財務長 Krishna Rao（僅標題可用）。
 
 ---
 
 ## 現況
 
-2026-11-16，CNBC 以「Anthropic's Wall Street whisperer」為題側寫財務長 Krishna Rao（僅標題可用，具體內容未見）。此前 2026-10-27，Fortune 稱其隨公司上市進程逼近，將迎來上任以來最受矚目的考驗（僅標題可用）；2026-08-14 CNBC（雙重來源確認）報導已展開早期 IPO 投資人會議，S-1 送件與估值進展詳見 [[topics/anthropic-ipo]]。
+2026-08-14 CNBC（雙重來源確認）報導已展開早期 IPO 投資人會議，S-1 送件與估值進展詳見 [[topics/anthropic-ipo]]。
 
 ## 相關議題
 

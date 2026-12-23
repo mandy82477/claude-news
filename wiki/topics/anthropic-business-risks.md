@@ -11,7 +11,7 @@ parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 20
+inbound_links: 21
 attribution_count: 46
 attribution_last: "2026-12-22"
 top_source: "google-news"
@@ -188,7 +188,7 @@ Anthropic 的收入來自兩條軌道。原定 2026-06-15 生效的程式化用�
 
 **2026-11-23 新增：GitHub Issue 以 216 則留言要求印度盧比（INR）計價方案，點名 Claude 與 Claude Code**：[issue #17432](https://github.com/anthropics/claude-code/issues/17432) 比照 OpenAI、Google 已有的印度在地化方案，是今日留言數最高的一條（216 則留言、648 個 👍）。Pro 方案 2026-07-13 起已有印度盧比定價（Rs 2,000／月，見 [[entities/pricing#當前生效的計費規則]]），但該則訴求明確點名 Claude Code，顯示 Claude Code 使用者仍以美元計價換匯，官方尚未回應（來源：[GitHub Issues/claude-code](https://github.com/anthropics/claude-code/issues/17432)，2026-11-23）。對商業的意涵：印度市場在地化定價覆蓋不到 Claude Code，是尚未被滿足的需求訊號（推論）。
 
-**2026-11-27 新增：Claude 協助把 Messaging API 改寫為 Rust，單次請求 CPU 用量降 70%**：MIXED News 報導 Anthropic 稱此由 Claude 協助完成；同日 TradingKey 報導稱此舉有助壓低 Claude 服務成本，並預測股價可能進一步上看 $94（見 [[topics/anthropic-ipo#誰說撐不住：唱空與質疑]] 股價走勢）；具體生效範圍、是否已全面上線未見報導，僅標題可用（Google News/MIXED News；Google News/TradingKey）。對商業的意涵：若成本結構改善屬實，可能緩解近期利潤率與算力支出壓力的質疑（推論）。
+**2026-11-27 新增：Claude 協助把 Messaging API 改寫為 Rust，單次請求 CPU 用量降 70%**：MIXED News 報導 Anthropic 稱此由 Claude 協助完成；同日 TradingKey 報導稱此舉有助壓低 Claude 服務成本，並預測股價可能進一步上看 $94（見 [[topics/anthropic-ipo#誰說撐不住：唱空與質疑]] 股價走勢）；具體生效範圍、是否已全面上線未見報導，僅標題可用（Google News/MIXED News；Google News/TradingKey）。這對利潤率的判讀見 [[topics/market-signals-compute]]。
 
 **2026-11-27 新增：Barron's 稱 Anthropic 與 OpenAI 加快把工程師派駐客戶端協助落地，因應市場對 AI 支出信心動搖**：報導稱兩家公司都在加速把工程師送到企業客戶現場協助導入，視為因應買氣疑慮的銷售策略；具體駐點規模、客戶名單未見報導，僅標題可用（Google News/Barron's）。
 
@@ -246,7 +246,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 - **2026-12-07 更新**：The Times、Euronews 證實受益方為 Bloomsbury（非 Scholastic），收到首波賠償 £7.2m／€8.6m，均稱史上紀錄，預期後續還有更多賠償，解除此前身份未明的懸置（The Times；Google News/Euronews.com；Hacker News）。
 - **2026-12-09 跟進**：The Independent 等多家媒體確認和解總額為 $15 億／£1.1bn，與既有 07-20「著作權集體訴訟 15 億美元和解獲法院核准」同一數字，首度以英鎊表述；12-07 公布的 £7.2m／€8.6m 首波撥款僅為全部和解金的一小部分（The Independent）。
 - **2026-12-14 跟進**：Publishers Weekly 報導部分出版社決定把自己分到的和解金份額轉給作者，呼應既有「和解金分配方式引發原告陣營內鬥」一事（見下方商業風險細節 09-06/07 條），涉及的出版社名單與金額比例未見報導，僅標題可用（Google News/Publishers Weekly）。
-- **著作權集體訴訟核准**：美國法官正式核准，Engadget 稱「創紀錄」和解金額，New York Post 稱「AI 著作權訴訟首宗達成和解的重大案件」；著作權訴訟風險首次獲司法定案結果，IPO 前瞻敘事整備背景下降低法律不確定性（推論）。
+- **著作權集體訴訟核准**：美國法官正式核准，Engadget 稱「創紀錄」和解金額，New York Post 稱「AI 著作權訴訟首宗達成和解的重大案件」；著作權訴訟風險首次獲司法定案結果；對上市風險因素的判讀見 [[topics/market-signals-legal]]。
 - **著作權和解案執行細節**：逾 48.2 萬本受涵蓋書籍中約 91% 已由作者或出版商提出賠付申請（每本約 3,000 美元）；法院文件顯示法官將集體訴訟律師費比例削減至 6.8%；英國出版商 Bloomsbury 確認為受益方之一。原告律師 Justin Nelson 稱此為「史上最大宗已知著作權求償和解案」（經 Hacker News 討論；courtlistener.com 法院文件 PDF）。
 - **著作權和解案讀者反應報導**：NPR 報導作家群體對已核准的 15 億美元 Anthropic 著作權侵權集體訴訟和解案反應不一；與既有 91% 賠付申請率、6.8% 律師費削減、Bloomsbury 分潤等執行細節屬同一和解案的後續讀者反應報導，未見新增賠付金額或條款細節。
 - **Stanford Daily 點名具體受害教授（2026-10-27，非新訴訟）**：Bartz v. Anthropic 和解案（已判決和解）中逾 10 位史丹佛教授著作遭盜版用於訓練，含 Tobias Wolff、Abraham Verghese；既有和解案的新聞角度補充，非新訴訟（Hacker News；Stanford Daily）。
@@ -260,20 +260,10 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ### 2026-12
 
 #### 2026-12-22
-- **[商業風險] Hacker News（335 分）：使用者公開宣布取消 Anthropic Max 訂閱，抗議數學、研究、生物與資安領域新限制**：延續 12-20／12-21 自報退訂潮，討論串另有人回報數週前已先一步取消，見「還沒過去的風險」研究限制列（Hacker News）
-
-#### 2026-12-21
-- **[商業風險] verne.sh（HN 1410 分）：使用者稱自 2024-03 起花費 $5,945.90 美元後，今天取消全部 Claude Ultra 訂閱、匯出資料並刪除 App**：延續 12-20 dumpclaude.com 自報退訂潮，抗議研究限制新禁令，見「還沒過去的風險」研究限制列（Hacker News）
-
-#### 2026-12-20
-- **[商業風險] dumpclaude.com（HN 259 分）：新網站彙整使用者自報取消 Claude 訂閱金額，抗議 LLM 預訓練研究新禁令**：數字未查核，政策見 [[topics/rsi-company-disclosures]]（Hacker News）
-
-#### 2026-12-18
-- **[商業模式，僅標題可用] TechCrunch：Anthropic 想放慢 AI 發展步調，但華爾街押注的是加速**：報導探討公司「踩煞車」主張與投資人成長期待之間的落差，具體論證未附（Google News/TechCrunch）
-- **[商業風險，僅標題可用] Reuters：AI 新創 Mercor 證實今年第二度遭網路攻擊，Anthropic 先前曾因資安疑慮暫停與其合作**：攻擊手法與規模均未附（Google News/Reuters）
-
-#### 2026-12-15
-- **[商業模式，僅標題可用] CNBC：第三方 AI agent 測試新創完成 2 億美元融資輪，與 OpenAI、Anthropic 的 rogue agent 安全事件相關**：公司名稱與融資細節未見報導，安全事件面見 [[topics/ai-agent-safety]]，詳見「這些數字是誰說的」（Google News/CNBC）
+- **[商業風險] 研究用途新限制引發使用者公開退訂（12-20 起，延續到 12-22）**：抗議數學、研究、生物與資安領域的新限制；政策見 [[topics/rsi-company-disclosures]]，現況見「還沒過去的風險」研究限制列，同期股價見 [[topics/anthropic-ipo#掛牌後股價大事]]（Hacker News）
+  - 12-20：dumpclaude.com 彙整使用者自報取消的訂閱金額（HN 259 分，數字未查核）
+  - 12-21：verne.sh 作者稱自 2024-03 起花費 $5,945.90 後取消全部 Claude Ultra 訂閱、匯出資料並刪除 App（HN 1410 分）
+  - 12-22：另一則 HN 貼文（335 分）公開取消 Max 訂閱，討論串有人回報數週前已先取消
 
 #### 2026-12-14
 - **[商業風險] Publishers Weekly：部分出版社將著作權和解金份額轉給作者**：呼應既有和解金分配爭議，詳見「這些數字是誰說的」細節區更新，涉及的出版社名單與金額比例未見報導（Google News/Publishers Weekly）

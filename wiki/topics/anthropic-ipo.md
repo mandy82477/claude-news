@@ -3,15 +3,15 @@ page: "topics/anthropic-ipo"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-21"
-last_news_update: "2026-12-21"
+last_updated: "2026-12-23"
+last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
-inbound_links: 134
+days_since_news_subtree: 0
+inbound_links: 140
 attribution_count: 188
 attribution_last: "2026-12-21"
 top_source: "google-news"
@@ -31,14 +31,14 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-21
-**最後新聞更新：** 2026-12-21
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **最新動態**（2026-12-21）
-> - **IPO 追蹤**：Anthropic 今日納入 Nasdaq-100，Yahoo Finance 稱為「AI 時代獲利可以等待」例證，細節未附
-> - **公司治理，僅標題可用**：24/7 Wall St. 稱 Amazon 與 Google 合計持有約 5,750 億美元 Anthropic 股份，計算基準未附
+> **最新動態**（2026-12-23）
+> - **股價**：12-21 納入 Nasdaq-100 當天出現上市以來最大單日跌幅、終止六連漲（Bloomberg，跌幅未載），隔天續報賣壓加重；見 [[#掛牌後股價大事]]
+> - **補記**：12-18 單日漲 12%，收盤市值首度站上 2 兆美元（CNBC）
 
-**怎麼讀這頁：** 上半是現況（五格表、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
+**怎麼讀這頁：** 上半是現況（五格表、掛牌後股價大事、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
 
 ---
 
@@ -50,9 +50,9 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 |---|---|---|---|
 | 成交價與股數 | **$83／股，1,127,000,000 股 A 類**（含超額配售 147,000,000 股）；11-19 以 ANT 在 Nasdaq 開始交易 | [Anthropic 官方公告](https://www.anthropic.com/news/ipo-close)（11-20） | 官方一手 |
 | 募到多少 | 毛額約 $935 億美元（扣承銷折扣前），約 $916 億歸 Anthropic；加同步私募 $260 億，合計約 $1,195 億 | Anthropic 官方（11-20） | 官方一手 |
-| 現在股價離 $83 多遠 | **12-18 收 $155.07，約為發行價 1.9 倍**（本頁計算；12-10 收 $116.20）；只有標題的股價評論不收 | Yahoo Finance 日線（經 [[topics/market-signals-ipo]] 12-20 查證） | 官方一手 |
+| 現在股價離 $83 多遠 | **12-18 收 $155.07，約為發行價 1.9 倍**（本頁計算）；12-21 創上市以來最大單日跌幅，收盤價未載。逐件見 [[#掛牌後股價大事]] | Yahoo Finance 日線（12-20 查）；Bloomberg（12-22 日報） | 第三方指數或研究 |
 | 誰在賣 | 出售股東 23,648,646 股；其中 Dario／Daniela Amodei 合計出售約 $5.61 億美元（Forbes，11-24）；鎖定期尚未到期 | 官方（11-20）；WSJ／Axios／Reuters（11-21）；Forbes（11-24） | 官方一手／一級媒體 |
-| 下一個里程碑 | **12-21 已納入 Nasdaq-100**（Yahoo Finance 稱為獲利可等待的例證，入選細節未附）；首份財報日期待公布 | Nasdaq／Yahoo Finance／Benzinga（12-04）；Yahoo Finance（12-21 確認） | 一級媒體 |
+| 下一個里程碑 | 最近完成的一步是 **12-21 納入 Nasdaq-100**（入選細節未附）。還沒發生的日期只列在 [[topics/market-signals#接下來要盯的事件]] | Nasdaq／Yahoo Finance／Benzinga（12-04）；Yahoo Finance（12-21 確認） | 一級媒體 |
 
 - **前置已完成**：公開版 S-1 於 10-26 提交 SEC；官方路演公告只點名 Goldman Sachs、Morgan Stanley 為索取招股書窗口，JPMorgan 未列（[路演公告](https://www.anthropic.com/news/roadshow-launch)，11-10，11-14 查證）。
 
@@ -61,7 +61,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 - **11-10 估值各家寫法**：Bloomberg／NYT／Reuters 寫最高 $1.4 兆；ABC7 稱依申報文件近 $1.3 兆；Fox Business／NBC／CBC 寫約 $1 兆（歷史值，已被正式定價取代）。
 - **雲端夥伴持股（2026-11-18，TechCrunch）**：IPO 後 Amazon 約 14.7%、Google 約 13.7%、合計 28.4%；部分源自換股價 $2.09～5.05 的可轉換票面，票面金額未見。Amazon 持股市值隨掛牌衝上逾 $2,000 億，見 [[topics/anthropic-partnerships-compute#跟三大雲各是什麼關係]]。
 
-**下一個時點：** 已完成 11-18 定價、11-19 在 Nasdaq 以 ANT 開始交易、11-20 正式結算。下一個時點：鎖定期到期日、首份財報日期（見下方「上市後追蹤」）。
+**已經發生的：** 11-18 定價、11-19 在 Nasdaq 以 ANT 開始交易、11-20 正式結算、12-21 納入 Nasdaq-100。還沒發生的日期（首份財報、鎖定期到期、信評）只列在 [[topics/market-signals#接下來要盯的事件]]，本頁不另列。
 
 ### 定價與首日結果
 
@@ -77,50 +77,57 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 | 11-20 大盤 | Nasdaq 收跌 5.3% 抹平年漲幅；S&P 500 跌 3.7%、道瓊跌 1.9% 皆進修正區間；Nvidia 跌約 14% | NBC（11-20） |
 | 首日市值 | 估算不一，無共識數字：Reuters 稱盤中衝高近 $2 兆後回落約 $1.2 兆；WSJ 稱依股數口徑介於 $1.5 兆～2 兆 | Reuters／WSJ（11-19） |
 
+### 掛牌後股價大事
+
+**全站只有這一節記股價事實。** 一件事一行，最新在上；每行寫日期、數字、報導寫的原因和來源，報導沒寫的就寫「未載」。最近一個查到的收盤價寫在上方五格表「現在股價離 $83 多遠」那一格。這些事怎麼判讀見 [[topics/market-signals-ipo]]。
+
+- **上市以來最大單日跌幅，終止六連漲（2026-12-21，納入 Nasdaq-100 的第一個交易日）**：Bloomberg 報導 ANT 出現上市以來最大跌幅，結束連續六個交易日的上漲；跌幅與收盤價報導未載。本頁先前記到的單日跌幅是 11-20 的 9% 與 11-24 的 8%（[Bloomberg](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5)）
+  - **原因**：Bloomberg 標題沒寫。當天對得上的事有兩件：Opus 5.6 上線並附上更嚴格的安全防護，使用者在 HN 公開取消 Max 訂閱抗議新限制（見 [[topics/anthropic-business-risks]]）；Tom's Guide 報導「deClaude」抵制。把股價和這波反彈並列的是 12-22 日報，不是 Bloomberg
+  - **隔天（12-22）**：Bloomberg 續報納入指數後賣壓持續加重，指數追蹤資金能不能撐住股價成為考驗（[Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUI0eEpEQUltU0R1VlNyNWM4TjJ4UzMxemMxZmtZWjMzVDRNaGdDQzN0YXFGTVZNOFd3VFA3bXMydHpyMmY4anBOUEthbmtDS0ppRFpuX2diVjBaUDgza1JTMlRNUWxzWjI1UURPZWxEUDdaNnpDNW44OVQ5X0Q0aDhsOFJvZ2V1MFZtX2djY0lsUlJJbFM1UHV4MWJmaDgyMlFVbXd6SHFXTTBKeDdsc0JRVQ?oc=5)）
+- **單日漲 12%，收盤市值首度站上 2 兆美元（2026-12-18）**：CNBC 報導；當天收 $155.07（Yahoo Finance 日線，12-20 查）。上漲原因報導未載；同日 Barron's 標題稱 ANT 再度帶動 AI 類股上漲，Sandisk、Marvell 同步上漲，漲幅未載（[CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5)）
+- **19 億美元澳洲資料中心交易帶動股價上揚（2026-12-15）**：Decrypt 報導，漲幅未載；交易內容見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]（[Decrypt](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWpBWHZXWWR2ZXROaUx4czYzenY2VzdRZDRhOHl2QXpwQ1lvNkVhWExTNlA3amZIbmdfREVCOTRQOXl4VGhZWkp1TmI4d1lzTXp5SllwSVdkU0ZpT3pzYVRsRnlyUXJ0VTZTT3IyY1pGUFVWdzZLZzRuaDM2Njlpa0psak1KZFZYVFJ6WWZtdkVQUQ?oc=5)）
+- **鎖定期與 OpenAI 新模型壓力下先跌後回升，並出現買入評級（2026-12-14～15）**：Barron's、Yahoo Finance、Bloomberg 12-14 稱股價因內部鎖定期到期與 OpenAI 新模型下跌，同時迎來一波「買入」評級（法人恢復發布報告）；12-15 Yahoo Finance 稱解禁前回升。跌漲幅、評級家數與目標價均未載（12-14、12-15 日報）
+- **收 $116.20（2026-12-10）**：自 11-25 低點 $74 回升後的收盤價（官方投資人關係頁）
+- **Bloomberg 估算站穩發行價之上的漲勢規模已達約 $5,000 億；Yahoo Finance 稱股價正逼近歷史高點（2026-12-02）**：延續 12-01 站穩發行價之上的反轉走勢（[Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbk1QaEo0VXBRZENZQnJNVWhxS0VfSVd5amhVWTl2Qmp3ZkRlRXFEWEZQQ3ZGc0s4eHNsWE83UUtoR3d4WFA5ZmlaNG80UWdubFAzQTZMU2N4dFJpOS1DRnFpb3VneWNoY1RUTTZyeXo2U0tyZ0pWSU5FQ19JMnZNc0NLS3ViZVpJNU9EU0xvbWxGT0FwR1FENjR6empFZ2xhbXdUWkgtemVQLXV4Tk1GZV9nYw?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5)）
+- **股價持續站穩發行價之上，交易員押注後續還會再漲（2026-12-01）**：Reuters 報導股價「shakes off post-IPO slump to surpass debut opening price」；CNBC 另稱交易員押注後續還有更大漲幅；延續 11-27 首度收復發行價的反轉走勢，是目前為止最明確的持續站穩訊號（[Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5)、[CNBC](https://news.google.com/rss/articles/CBMid0FVX3lxTE9zbFg1R2tWTmlUZ2tSZUM5YmtMQ3FESHY3ZkZWVGR2akhxa0ZXUUtxNHpVaV9XbjB6ZWdnZDBBZnVfSDJ3Y1Q0UFFfUjV3UU9sRmJvV1BJY0RtM1MwcHF1RXdFRGVDOC1xRHJTMXJTRFl0Wmlyclhr0gF8QVVfeXFMT2Z6MHpjVzVfYUl4dzVEVGJ6YzZJR09HRWNIb0ZyUlRsUlQzWV9vVE96VFVKcUJtVzVfX2JlOFdQMHdtS1FnNjlrS2RONnE2aVp2UGZrN2xPT2JmY1pHbUpOWVR4UFZCVDN6WlJmT2lQdjJESW1hcWNsVVNaTQ?oc=5)）。
+- **股價單日漲約 16%，首度升到 $100 以上（2026-11-30）**：CNBC 稱為掛牌以來第一次；Bloomberg 與 Forbes 歸因於 AI 類股從 11 月賣壓反彈，Fortune 則連到 Anthropic 暫緩下一代模型的消息；收盤價沒有一手來源，不寫（[CNBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5)、[Bloomberg](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWlkzSFFQaXZFd0NsVDR3aUpZcUo2ZjF4SF8zcGF2UTNJejhqckxDOGFoa3ZGdHRJaGhLVlhuRnQ3VlBhRXZsLTB1d3RWblJCVEhGQkFZRWk0bHUyb1NaRE14YUxNRGtoa0lkMm9CUkp4VGw1NzU1WThMTmRzcnN5M3ZOdjZJR0FtSmpyeC1mVG4?oc=5)、[Fortune](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0ZJby13QTR0T0JNTTlxdHc5dTdVTVo5czF4Um9jSDBObTlhNmtKdlRzYnY4LURCbjE3SnFneDlkLXhXSWtJUU0yaDFYZ3RXOWs3SEFjd0dJVEJycW5ZTHdvZUNkVnNRazBBWU5nbUhrckhFUDl1am9IaHJuQ0NIbi15WmM3R2x4Q0xwNG9PSkpVOXg0T3JRSWdR?oc=5)）。
+- **股價全面收復 $83 發行價，為掛牌以來首次（2026-11-27）**：Forbes 稱單日大漲 11%；Investor's Business Daily、Yahoo Finance 稱重新站上發行價之上；Coinpaper 估單日漲幅約 7%（[Forbes](https://news.google.com/rss/articles/CBMinAFBVV95cUxNeW4tTWszM09YN2pmTl9ib2RndDFBODJEV0x6d2xOaGZCUW1mc09MR1RjWTZTUHdRNDBPUjJpTGFrQlRiU210bHZMRW9acVBlVnY0Qi1YbmxhMnJqeDlRVEIyNVdoRFppVjhvSXduV1puSjBTa1ZGOVBseVNEY0hQN0tXa181Y2tXV3ExUHNCcGZLdzI2T2owZUx5cTc?oc=5)、[IBD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclYxel8yMTAzRC1hZkxuOTllbXk0bS15RlBqWjBDTnBxc0ZmbkJfNlA1QlJYS3I3SWdIRURTWlFkNlI5aGh5ZnVmT2VIdDl2Q2JuQURUeGZLVXpKcFVxRTE0QTJleGUyWWhScm1ha2N0TXNaaEJmaFVvZWtiQnlGWmJURnM2RG5tMjNR?oc=5)、[Coinpaper](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjNzal9RMjVmcjNsZV9US214MmdJNExvdnlsSW9sQmhOTFU5LU9HWEdqdGxBeWI1M2RjNElfQ055TTZHVkt3QktkcE9jNlJ0ak9pR2VLNGRNNnVUdVpJWTNlcElPNFE2R2JERmpQWjJtU1VkaWpiY1lVSy15dUdpQnM0bVFoMkVZdGNCRUdpS3E0ODVGSlE?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNb21MeGpmMEZZNndhbHFpQktBSFhqWDB6cy1Zd3lSVmV0NjhLaGJwcE9WTHhDUWVyNGhEOEZuOUw0aDFmclh0SUxUbDBYQl9SSDhIUmU5eFdsaS1lVEZ0Y2gyQzJBS0ZNMXA0Ni1fTHktbS1tN2hDYTNBVzVNeU83NkhpdTVTVkdHWFdnOHhyakF5NkduQ3ZTb2puaW9hQXp1WXc?oc=5)）。
+- **股價連續第二天收在 $83 之下，Bloomberg 稱華爾街某機構內部對後續走勢出現罕見分歧（2026-11-26）**：Yahoo Finance 報導股價小幅回升但仍未收復發行價；Bloomberg 同日稱一家華爾街機構內部對後續走勢看法罕見分裂，具體機構名與分歧內容未見報導（Yahoo Finance／Bloomberg）。
+- **賣壓未止，股價跌至 $74、Forbes 稱該波下跌達 33%（2026-11-25）**：Reuters 報導股價跌至 $74（基準未載）；WSJ $9,000 億支出承諾引發的垂圾債信評預期持續發酵（見下方 11-23 條跟進）（[Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5)、[Forbes](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUpkLXo2VHY0Zm5CRlMzdmpnSFFCTnpJVTJ4LW5COTR4WW1SczUyRHc3UGJ3VHliWFduQVVQa2puX1p0eE95UktWbEMzNU54WHMyNzNsOVE0bGFFSjR0Q1NoVkozTWExNmpwcXRfUFR4MnVTLW9DYXFRTkJKUXEwSktmczlzdzVpRE1QOTctNERIRlA4bS1MQTgzblNqakJqUm5wYjQwTS0?oc=5)）
+- **正式跌破 $83 發行價，為掛牌以來首次（2026-11-24）**：CNBC 稱當天重挫 8%，分析師仍普遍偏多；Reuters 估市值蒸發近 $2,000 億；同日 Futurism／TechCrunch／Fast Company／Forbes 跟進報導，僅標題可用，無新增數字（[Reuters](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)、[CNBC](https://news.google.com/rss/articles/CBMib0FVX3lxTE52N3pxbHMtWVo5dTFpRXlOOVhpd0hOdDFpSG5rODE0eU1hN1JuNzNvWFktTndsOFlrZ3JNS012UjBNUVhHdEVQbUZzMVlQLTNFcUZ4eS1Qdnk0N3hKMEZRbWJ0UXpjX1phX1ZURWlpMNIBdEFVX3lxTE9vUXY4VGJhUjFrckFDVFZsZUt5Sl92U2pIQlFxdmdNY0hMUzRZUDR4YmJBeHFubENiNjROTkZVQ3dpbWNOcTA5TVVlZHJLU2dTRzBRYXhVUUhJeDJMNV85d1RoMF93XzRuTjY0dE5QRHh3SV9G?oc=5)）
+- **賣壓延續至 11-23，選擇權交易首日登場（Reuters）**：ANT 選擇權首日登場，熱度穩健但不及 SpaceX 紀錄；同日 Bloomberg／Yahoo／Business Insider／IBD 稱股價隨 Jensen Huang 回任 Nvidia 帶動的科技股反彈逆勢下滑，延續 11-21 賣壓（五家均僅標題可用，無具體數字）（[Reuters](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzZBTkVsVXo2NVo5WmF4NXlRZnpidUVLNE1ZX25XbHFLUm1RamtHODdMRWJYTWJDSVlFRmlfSDI5dGVGVEQ1ZHItNVhoLWFhX0M2eGxVTHdtUExfMUxEc1p2S3ZTVkJuTVd0TUYxXy04UEJnOXFldDE2ZHMzMDEyeXcyMkNpdlpHamVDRmtpVQ?oc=5)）
+- **上市後賣壓擴大為全 AI 板塊性賣壓，市值蒸發達 $4 兆（2026-11-21）**：WSJ 稱損失達 $4 兆；Axios 稱 Nvidia 股價同步重挫；Reuters 稱承銷商曾平倉避險倉位穩定 ANT 股價；CNBC／CNN 稱撞上科技股最差一週、Nasdaq 今年漲幅遭抹平（[WSJ](https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90)、[Axios](https://news.google.com/rss/articles/CBMieEFVX3lxTE9lT3pUcFhra290UDVtQVlwcVBjeDdBX1NLX1lPMGVjM3lPRHZDZk04eHI3cDk1STFLejBDODdHZWYtVFJzRnd3Q2ZDLW5EdjN1RTZzT3ZLblNoa004bmN6bjRSWXF4Y0RoQWs1UGR4UThYR004a1hWcw?oc=5)、[Reuters](https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20)、[CNBC](https://news.google.com/rss/articles/CBMicEFVX3lxTFBuZ3QwZ1Qzd0FwWVhzOWhhbWZ5YWEzNTI0anpyemhZQXF6LVM1d202X3VSVGthTFNUaE13UlNfWUx5VkNhTEduOHctbWZtVlloME45dGFBMDA3OGpWdDhXdTUxNFVhSFpya21aMnpGVHHSAXZBVV95cUxORlNoeVVtbW1fLU1EY01EellhNHg0VldaY0Y5R3Y5enVEaTdZZTZENDJMWFNrblBqTEtORGZFRlZacjBwOWQ2ZXNjSF9KZFNsNkQ4WEtTallYdnVHMm5JRVBMYWl5bHhlb19QUzlIcUZOTXh2U1hB?oc=5)、[CNN](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mdllsNUVFYnVqeDVsNWpGX1U5ckw2RURWWUc0ZDdaWksyYzF0c3JJUjAxaHRCbFR2a3F6R1RsLVhSRjBoTngtZWNSRHVybWd4cUN0STB2VWhQSDVtZTBIVG9jMFp0WHBrSGpydlhNTWI?oc=5)）
+- **HN 質疑「$2 兆」標題誇大（2026-11-19，306 分）**：Reuters 報導的討論串有留言稱市值一度衝高到約 $1.5 兆後回落至約 $1.2 兆；另一則（38 分）稱開盤 $110、已跌至 $97（Hacker News）。
+
 ### 上市後追蹤
 
-- **鎖定期**：一般既有股東最長 180 天；共同創辦人與發行前持股逾 0.5%（完全稀釋）者最長 365 天，自招股書日期起算（[S-1/A 第 2 次修訂](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)，2026-11-15 查 EDGAR）。到期日待最終招股書日期確定後換算。
-- **首份財報日期**：待公布。
+- **鎖定期**：一般既有股東最長 180 天；共同創辦人與發行前持股逾 0.5%（完全稀釋）者最長 365 天，自招股書日期起算（[S-1/A 第 2 次修訂](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)，2026-11-15 查 EDGAR）。到期月份的推算見 [[topics/market-signals#接下來要盯的事件]]。
 - **超額配售（greenshoe）行使**：已完成，全額行使，見上方「定價與首日結果」。
-- **股價相對 $83**：11-24 首次跌破發行價（[Reuters](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)）；11-25 一度跌到 74 美元（[Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5)）；11-27 收復 83 美元（[Coinpaper](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjNzal9RMjVmcjNsZV9US214MmdJNExvdnlsSW9sQmhOTFU5LU9HWEdqdGxBeWI1M2RjNElfQ055TTZHVkt3QktkcE9jNlJ0ak9pR2VLNGRNNnVUdVpJWTNlcElPNFE2R2JERmpQWjJtU1VkaWpiY1lVSy15dUdpQnM0bVFoMkVZdGNCRUdpS3E0ODVGSlE?oc=5)；Yahoo Finance、IBD 標題同指站回發行價之上）。各日收盤價沒有一手來源，不寫數字；11-20 的「跌 9%」見上方首日結果表。
 - **同步私募**：七家公司買 313,253,007 股 N 類、約 $260 億，與公開發行同價 $83（[官方](https://www.anthropic.com/news/ipo-close)，11-20）。
 - **信評**：KBRA 已給非投資等級最高一級（FT，2026-10-17 報導）；三大信評機構尚未公布。上市前另有 FT 引 Blackstone 的 BB 級預期（見 [[#S-1 揭露了什麼]]）。WSJ（2026-11-23）稱華爾街分析師預期公司約 $9,000 億資本支出承諾將使舉債評等落在垂圾級而非投資級，與 BB 級預期方向一致，仍非正式評等。
-- **指數納入**：12-21 納入 Nasdaq-100（三家財經媒體，12-04；官方未公告權重），判讀見 [[topics/market-signals-ipo]]。12-12 Yahoo Finance 跟進稱屬指數重新平衡的一環，CoreWeave 同批被剔除；具體權重調整與生效細節仍未見報導。
+- **指數納入**：12-21 已納入 Nasdaq-100（Yahoo Finance，12-21；Nasdaq、Yahoo Finance、Benzinga 於 12-04 先報時程），屬指數重新平衡，CoreWeave 同批被剔除（Yahoo Finance，12-12）；權重未見報導。納入當天的股價見上方「掛牌後股價大事」。
 
 **估值算術（本頁計算，2026-08-29）：**
 - 撐起 $2 兆估值反推需**第 10 年（約 2036）營收 $1.2 兆**（隱含稅後營業利益 $3,600 億），前提為稅後營業利益率 30%、資金成本 10%、10 年達成熟期；若成熟期拉長至 15 年，門檻升至接近 $2 兆（Yahoo Finance，08-21／08-23）
 - $1.2 兆約為當前 ARR $650 億的 **18 倍**，也是 Amazon 上一會計年度營收 $7,169 億的 **1.7 倍**。Damodaran 自己的橋接句最關鍵：**即使達成 2028 年營收預測（$1,900–2,000 億），此後仍需以每年約 25% 連續成長 8 年**才碰得到第 10 年門檻——兩個數字是不同時點，不可直接相除
 - Damodaran 稱當前整個 AI 產品與服務市場僅約 **$2,500 億**，而 Anthropic 向投資人簡報的 TAM 是 **$30 兆**，相差約 **120 倍**
 
-**目前結論（推論）：** 公開版 S-1 已在 10-26 提交，11-10 公布股數與價格區間並啟動路演；11-18 以 $83 定價、11-19 掛牌、11-20 結算（官方公告未載估值，媒體稱約 $1.5 兆，各家口徑不同，2026-11-21 查證）。估值仍是「私募定價 9,650 億 vs 公開市場質疑」的剪刀差，投資人預期已從 2 兆下修到約 1.5 兆；11-06/07 AI 股拋售潮下估值持續探底：Bloomberg 稱買方喊價低探 $1.1 兆，投資人談判區間已降至 $1.2～1.3 兆（原銀行溝通目標 $1.4～1.5 兆）——均為未具名轉述，未獲具名機構證實，已被 11-18 官方定價取代。S-1 揭露的淨損約九成是非現金，營業層虧約 6.9 億。
-
-**資本佈局背景（推論）：** 近兩週兩條線同步升溫——基礎建設／算力合約線（見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]：Riot $90 億／20 年、GIC、Macquarie、Volta $100 億、Morgan Stanley $150 億、Google 近 $2,000 億融資機制，其中 08-11 一天內四筆並發）與 IPO／估值／營收線（08-13 傳 $2 兆估值、08-15 Reuters 獨家指估值繫於 2028 年 $1,900–2,000 億營收預測、同日 Q2 營收超過 $115 億）。時間點重疊指向：長年期算力鎖定與遠期營收預測可能是同一套 IPO 敘事的兩面——算力合約支撐「產能撐得住 2028 年營收目標」的可信度，遠期營收預測則是估值定價的錨點（推論，非官方明述之因果）。兩條線本身各自完整記錄於既有表格與清單，此處僅為並置解讀，不重複列出個別事件。
+**這些數字合起來指向什麼：** 本頁只放事實與來源；估值該打幾折、算力合約和營收預測怎麼互相支撐，這類判讀在 [[topics/market-signals-ipo]]。
 
 ### 誰說撐不住：唱空與質疑
 
-- **Bloomberg 估算站穩發行價之上的漲勢規模已達約 $5,000 億；Yahoo Finance 稱股價正逼近歷史高點（2026-12-02）**：延續 12-01 站穩發行價之上的反轉走勢（[Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbk1QaEo0VXBRZENZQnJNVWhxS0VfSVd5amhVWTl2Qmp3ZkRlRXFEWEZQQ3ZGc0s4eHNsWE83UUtoR3d4WFA5ZmlaNG80UWdubFAzQTZMU2N4dFJpOS1DRnFpb3VneWNoY1RUTTZyeXo2U0tyZ0pWSU5FQ19JMnZNc0NLS3ViZVpJNU9EU0xvbWxGT0FwR1FENjR6empFZ2xhbXdUWkgtemVQLXV4Tk1GZV9nYw?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5)）
-- **股價持續站穩發行價之上，交易員押注後續還會再漲（2026-12-01）**：Reuters 報導股價「shakes off post-IPO slump to surpass debut opening price」；CNBC 另稱交易員押注後續還有更大漲幅；延續 11-27 首度收復發行價的反轉走勢，是目前為止最明確的持續站穩訊號（[Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5)、[CNBC](https://news.google.com/rss/articles/CBMid0FVX3lxTE9zbFg1R2tWTmlUZ2tSZUM5YmtMQ3FESHY3ZkZWVGR2akhxa0ZXUUtxNHpVaV9XbjB6ZWdnZDBBZnVfSDJ3Y1Q0UFFfUjV3UU9sRmJvV1BJY0RtM1MwcHF1RXdFRGVDOC1xRHJTMXJTRFl0Wmlyclhr0gF8QVVfeXFMT2Z6MHpjVzVfYUl4dzVEVGJ6YzZJR09HRWNIb0ZyUlRsUlQzWV9vVE96VFVKcUJtVzVfX2JlOFdQMHdtS1FnNjlrS2RONnE2aVp2UGZrN2xPT2JmY1pHbUpOWVR4UFZCVDN6WlJmT2lQdjJESW1hcWNsVVNaTQ?oc=5)）。
-- **股價單日漲約 16%，首度升到 $100 以上（2026-11-30）**：CNBC 稱為掛牌以來第一次；Bloomberg 與 Forbes 歸因於 AI 類股從 11 月賣壓反彈，Fortune 則連到 Anthropic 暫緩下一代模型的消息；收盤價沒有一手來源，不寫（[CNBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5)、[Bloomberg](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWlkzSFFQaXZFd0NsVDR3aUpZcUo2ZjF4SF8zcGF2UTNJejhqckxDOGFoa3ZGdHRJaGhLVlhuRnQ3VlBhRXZsLTB1d3RWblJCVEhGQkFZRWk0bHUyb1NaRE14YUxNRGtoa0lkMm9CUkp4VGw1NzU1WThMTmRzcnN5M3ZOdjZJR0FtSmpyeC1mVG4?oc=5)、[Fortune](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0ZJby13QTR0T0JNTTlxdHc5dTdVTVo5czF4Um9jSDBObTlhNmtKdlRzYnY4LURCbjE3SnFneDlkLXhXSWtJUU0yaDFYZ3RXOWs3SEFjd0dJVEJycW5ZTHdvZUNkVnNRazBBWU5nbUhrckhFUDl1am9IaHJuQ0NIbi15WmM3R2x4Q0xwNG9PSkpVOXg0T3JRSWdR?oc=5)）。
-- **股價全面收復 $83 發行價，為掛牌以來首次（2026-11-27）**：Forbes 稱單日大漲 11%；Investor's Business Daily、Yahoo Finance 稱重新站上發行價之上；Coinpaper 估單日漲幅約 7%（[Forbes](https://news.google.com/rss/articles/CBMinAFBVV95cUxNeW4tTWszM09YN2pmTl9ib2RndDFBODJEV0x6d2xOaGZCUW1mc09MR1RjWTZTUHdRNDBPUjJpTGFrQlRiU210bHZMRW9acVBlVnY0Qi1YbmxhMnJqeDlRVEIyNVdoRFppVjhvSXduV1puSjBTa1ZGOVBseVNEY0hQN0tXa181Y2tXV3ExUHNCcGZLdzI2T2owZUx5cTc?oc=5)、[IBD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclYxel8yMTAzRC1hZkxuOTllbXk0bS15RlBqWjBDTnBxc0ZmbkJfNlA1QlJYS3I3SWdIRURTWlFkNlI5aGh5ZnVmT2VIdDl2Q2JuQURUeGZLVXpKcFVxRTE0QTJleGUyWWhScm1ha2N0TXNaaEJmaFVvZWtiQnlGWmJURnM2RG5tMjNR?oc=5)、[Coinpaper](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjNzal9RMjVmcjNsZV9US214MmdJNExvdnlsSW9sQmhOTFU5LU9HWEdqdGxBeWI1M2RjNElfQ055TTZHVkt3QktkcE9jNlJ0ak9pR2VLNGRNNnVUdVpJWTNlcElPNFE2R2JERmpQWjJtU1VkaWpiY1lVSy15dUdpQnM0bVFoMkVZdGNCRUdpS3E0ODVGSlE?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNb21MeGpmMEZZNndhbHFpQktBSFhqWDB6cy1Zd3lSVmV0NjhLaGJwcE9WTHhDUWVyNGhEOEZuOUw0aDFmclh0SUxUbDBYQl9SSDhIUmU5eFdsaS1lVEZ0Y2gyQzJBS0ZNMXA0Ni1fTHktbS1tN2hDYTNBVzVNeU83NkhpdTVTVkdHWFdnOHhyakF5NkduQ3ZTb2puaW9hQXp1WXc?oc=5)）。
-- **股價連續第二天收在 $83 之下，Bloomberg 稱華爾街某機構內部對後續走勢出現罕見分歧（2026-11-26）**：Yahoo Finance 報導股價小幅回升但仍未收復發行價；Bloomberg 同日稱一家華爾街機構內部對後續走勢看法罕見分裂，具體機構名與分歧內容未見報導（Yahoo Finance／Bloomberg）。
 - **The Economist 以歷史先例點出 Anthropic 當下處境的警示（2026-11-26，僅標題可用）**：具體歷史先例、可比對象與量化論據均未見報導（Google News/The Economist）。
-- **賣壓未止，股價跌至 $74、Forbes 稱該波下跌達 33%（2026-11-25）**：Reuters 報導股價跌至 $74（基準未載）；WSJ $9,000 億支出承諾引發的垂圾債信評預期持續發酵（見下方 11-23 條跟進）（[Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5)、[Forbes](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUpkLXo2VHY0Zm5CRlMzdmpnSFFCTnpJVTJ4LW5COTR4WW1SczUyRHc3UGJ3VHliWFduQVVQa2puX1p0eE95UktWbEMzNU54WHMyNzNsOVE0bGFFSjR0Q1NoVkozTWExNmpwcXRfUFR4MnVTLW9DYXFRTkJKUXEwSktmczlzdzVpRE1QOTctNERIRlA4bS1MQTgzblNqakJqUm5wYjQwTS0?oc=5)）
-- **同日跟進報導，僅標題可用，無新增數字**：Barron's 稱 $1 兆市值承壓、另稱 SpaceX 股價受牽連；NYT 稱衝擊科技新創；Yahoo Finance 稱賣壓與比特幣跌勢相關、另稱跌破發行價；Motley Fool 稱投資人轉買其他 AI 股（[Barron's](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0RyZG0xcmNabm9peHNIdV90RkZhbkc1Zk5Oem4yMWZDcmtkWkF2dHdKaUZveEdPWG9KUE93aDh0R3JteEtqR1ZPWlBQUFBrbjQtTWFDZ1NMaHBsVi1XQjNuMzZ3bUF3T0gwVDYtOWFUZnlCNW40bHlfSm1PTDFRZXZ4ZjdnT19FM3Vxa05B?oc=5)、[SpaceX](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDFmOWxFWjlTR1FDN0w3d2VadFQxdm9nZVpBVFBQOU5STEw0eXgtOG5faEx4QUxWZzZHcW5xOUdxSnhtdTU4dVc4SjZmOTJWU012V2VHYjB1b2JOX3otUEtjRXY3YXNObmpFUFFCa3NKMTNHMmtWRjNjRXBmZmdxM29HVQ?oc=5)、[NYT](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0pyWndTN2d0MkpuNlBaQXFQS3g3Z0cwWHRVY281ck1FaTRGNnFLUTFRWC10b1NFRmZqSjVXX2NlRHRRY0FaVlVzcmlaUWdIQmgzQklyQjJxNElqM2xMS3ByV0JOaWh5WWRydnVsSllPTlQ0VVpfbjJhcmJWVlVYeU5raWEzc0Zq?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMkZ3R2JqVlJwZllwVm5BckhhSHZLNDlLVmVZNmpOVmxEVjVKYkk4T1lidzVyTWk2XzJ1LWREQlZRckVlUTMzUl9CVG02OGZXUHNWUmhfTzVlMFlTSWdhbnBYQkdhZ19IQTFmRXhpUTIwTFozTy1LSUpmeTVDM1M0c05DVnlYaUFGLWZuUHFKSjREM2pEYzN0UFY4SDhjLTFnLXJVOU1WVW50Qk80dllwdUZtSnc2Uk9ST1RscXJ4UDlXdDIwYXpzMUtrWjRTRlUtNE91WnE5UWVVUFZONndUbkhB?oc=5)、[Motley Fool](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDNydTNWTVZHMEZucTcxSGlSazY3V05DelY1U1M2SENMcndjZWc3ejEyYWhqeDk4TnZQSDdsckdBVkF2bUFabTdWSWgxVlF6U2V3UGNCNHFjTmNwV3h6ODA5ZmVsZ0xSM0x0cWIwUGhMYl95cjNaSzFRMGhraHlEMFJ2TFZ0bHU5OC1QajJMeFlueHJoX0k4T1NVTEFONEVrRmtvak1ueE03MkxpWXhyRGNrdHBGZjd2MkpkV0ltMA?oc=5)）
-- **正式跌破 $83 發行價，為掛牌以來首次（2026-11-24）**：CNBC 稱當天重挫 8%，分析師仍普遍偏多；Reuters 估市值蒸發近 $2,000 億；同日 Futurism／TechCrunch／Fast Company／Forbes 跟進報導，僅標題可用，無新增數字（[Reuters](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)、[CNBC](https://news.google.com/rss/articles/CBMib0FVX3lxTE52N3pxbHMtWVo5dTFpRXlOOVhpd0hOdDFpSG5rODE0eU1hN1JuNzNvWFktTndsOFlrZ3JNS012UjBNUVhHdEVQbUZzMVlQLTNFcUZ4eS1Qdnk0N3hKMEZRbWJ0UXpjX1phX1ZURWlpMNIBdEFVX3lxTE9vUXY4VGJhUjFrckFDVFZsZUt5Sl92U2pIQlFxdmdNY0hMUzRZUDR4YmJBeHFubENiNjROTkZVQ3dpbWNOcTA5TVVlZHJLU2dTRzBRYXhVUUhJeDJMNV85d1RoMF93XzRuTjY0dE5QRHh3SV9G?oc=5)）
-- **賣壓延續至 11-23，選擇權交易首日登場（Reuters）**：ANT 選擇權首日登場，熱度穩健但不及 SpaceX 紀錄；同日 Bloomberg／Yahoo／Business Insider／IBD 稱股價隨 Jensen Huang 回任 Nvidia 帶動的科技股反彈逆勢下滑，延續 11-21 賣壓（五家均僅標題可用，無具體數字）（[Reuters](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzZBTkVsVXo2NVo5WmF4NXlRZnpidUVLNE1ZX25XbHFLUm1RamtHODdMRWJYTWJDSVlFRmlfSDI5dGVGVEQ1ZHItNVhoLWFhX0M2eGxVTHdtUExfMUxEc1p2S3ZTVkJuTVd0TUYxXy04UEJnOXFldDE2ZHMzMDEyeXcyMkNpdlpHamVDRmtpVQ?oc=5)）
 - **WSJ：$9,000 億支出承諾，華爾街預期舉債評等垂圾級（2026-11-23）**：與修訂版 S-1 的 $8,950 億採購承諾同量級（見 [[topics/anthropic-business#現在的數字]]），呼應下方「信評」既有 BB 級（垂圾級）預期
   - **11-25 跟進（Hacker News，20 分）**：留言澄清標題用詞誤導——$9,000 億為未來 20 年（至 2045）的支出承諾，非即時入帳的資產負債表債務，Anthropic 預期僅就其中部分舉債，非全數舉債垂圾評等
-- **上市後賣壓擴大為全 AI 板塊性賣壓，市值蒸發達 $4 兆（2026-11-21）**：WSJ 稱損失達 $4 兆；Axios 稱 Nvidia 股價同步重挫；Reuters 稱承銷商曾平倉避險倉位穩定 ANT 股價；CNBC／CNN 稱撞上科技股最差一週、Nasdaq 今年漲幅遭抹平（[WSJ](https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90)、[Axios](https://news.google.com/rss/articles/CBMieEFVX3lxTE9lT3pUcFhra290UDVtQVlwcVBjeDdBX1NLX1lPMGVjM3lPRHZDZk04eHI3cDk1STFLejBDODdHZWYtVFJzRnd3Q2ZDLW5EdjN1RTZzT3ZLblNoa004bmN6bjRSWXF4Y0RoQWs1UGR4UThYR004a1hWcw?oc=5)、[Reuters](https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20)、[CNBC](https://news.google.com/rss/articles/CBMicEFVX3lxTFBuZ3QwZ1Qzd0FwWVhzOWhhbWZ5YWEzNTI0anpyemhZQXF6LVM1d202X3VSVGthTFNUaE13UlNfWUx5VkNhTEduOHctbWZtVlloME45dGFBMDA3OGpWdDhXdTUxNFVhSFpya21aMnpGVHHSAXZBVV95cUxORlNoeVVtbW1fLU1EY01EellhNHg0VldaY0Y5R3Y5enVEaTdZZTZENDJMWFNrblBqTEtORGZFRlZacjBwOWQ2ZXNjSF9KZFNsNkQ4WEtTallYdnVHMm5JRVBMYWl5bHhlb19QUzlIcUZOTXh2U1hB?oc=5)、[CNN](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mdllsNUVFYnVqeDVsNWpGX1U5ckw2RURWWUc0ZDdaWksyYzF0c3JJUjAxaHRCbFR2a3F6R1RsLVhSRjBoTngtZWNSRHVybWd4cUN0STB2VWhQSDVtZTBIVG9jMFp0WHBrSGpydlhNTWI?oc=5)）
 - **上市首日：分析師賣光所有持股（2026-11-19，CNBC）**：一位分析師說明觸發他賣光手上所有持股的「扳機」，具體理由僅標題可用。
-- **HN 質疑「$2 兆」標題誇大（2026-11-19，306 分）**：Reuters 報導的討論串有留言稱市值一度衝高到約 $1.5 兆後回落至約 $1.2 兆；另一則（38 分）稱開盤 $110、已跌至 $97（Hacker News）。
 - **低流通股比例可能扭曲估值的論點浮現（2026-11-18，HN 對 Gary Marcus 反對認購文章的討論，25 分）**：留言指出 Anthropic 與 SpaceX 這類 IPO 流通股比例都低於 10%，認為需求可能被少量流通股人為放大；若流通股達 30～40% 留言者才會更願意進場（Hacker News）。
 - **投資人圈首度出現「延後上市」說法，估值恐探底近 $1 兆（2026-11-08）**：Yahoo Finance 稱一位投資人主張延後、另一位稱估值探底至約 $1 兆；24/7 Wall St. 同日將 $8,950 億採購承諾框定為潛在債務風險，僅標題可用，細節見下方（Yahoo Finance；24/7 Wall St.）。
 - **IPO 買方喊價探底至 $1.1 兆，談判區間降至 $1.2～1.3 兆（2026-11-07）**：Bloomberg 報導買方喊價低探 $1.1 兆；HN 討論稿（295 分）稱投資人談判區間已降至 $1.2～1.3 兆（原 $1.4～1.5 兆）；CNBC／MarketWatch 稱期中選舉後資料中心政治反彈加劇疑慮。
 - **AI 股拋售潮加深估值懷疑（2026-11-06）**：WSJ 獨家稱主要投資人質疑能否達 $1.5 兆估值；Reuters 獨家稱拋售潮可能動搖上市時程；Yahoo Finance 稱估值預期恐探底至約 $1 兆，新估值區間未定案（HN 88 分）（[WSJ](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNVlmZWpuTHFFVDktVG9OaXlnVl9xSFliZFl4YXFRemVUZDFRRFFaajdEcnQ0b01sQTNJNDVDUkRaQXpLdEY3dGhVUjloVS16UHZIQ0cwUG5wQnpxaDcyX3lvX3A0VFZTb0xjMFBObUJKR3N5cVU2WFhqNzRMcEtjN09HQ3VKcnNIcy15V3VJUTdFRkk1OXhQYlNjMFpELUV0Y2o1MnNNa2dPd3lSN3JJdGM2Z0wzdw?oc=5)、[Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGVmWktzeU5zbmRiaDdiZ2pxbEJhRk94VGN2V1lxUmpTNTFFNjhLR0puTjROeHE4UENDYjQ3OEFNbHdralNNdVJ2ZThsMldHZFlrcDZ1U21BTS1aeHU1aGNUNWRnTHc2SU5DVUktREt0Q3hzUkNhN1VJNDZYR3JLdjhwZUlaQjZCSl9Oa1dfT0d2dUotaWhDMkgxU1RBdVJOSEMwMzJsd0M3TmIyTGZ2WFZpVQ?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVUV6dVh5WUcxemZzTXRjYmcxcVRXUHRqSjhUcjZ2VVJjbVdWMi0yMWFaaWIwZUZfTndvQ19LZl9fQk55bElVYUFyeE9pa3RmNEFBak05WEFvRkhpeG1PdFkzZkw5ZnUtczlrSS1HaU44UENxSi1ZTy1LNWZrb3BZQXRhSDZhTVpXODFvRUF2NTFoNkhNSEtYYld4LWpTaHNqSUM5WHIwWVpQNDlCelh5OFJmT0Znc1hrbGJLWDdIaUJUeExMN05KQk5DZkMtVUhiQWc?oc=5)）
 - **知名空頭 Michael Burry 唱空**：Yahoo Finance 報導放空投資人 Michael Burry 看完 Anthropic 修訂版 S-1 後示警，稱公司「把整個存亡賭在樂觀上」，並表明不會參與這次 IPO 認購；具體持倉與論據細節未見報導（Google News/Yahoo Finance）。
-- **創投人士質疑 IPO 前景**：24/7 Wall St. 報導知名創投人 Chamath Palihapitiya 提出「3 個 AI 殺手」警訊，並質疑 Anthropic 傳聞中 2 兆美元 IPO 前景是否可能率先崩盤；與既有 08-15 Steve Eisman 唱空言論同屬市場知名人士公開質疑估值敘事的訊號，且與同日「IPO 追蹤」 表新增之 30 兆美元 TAM 論戰同源並發（推論）；具體「3 個殺手」論點內容、量化依據未見報導，僅標題可用。
+- **創投人士質疑 IPO 前景**：24/7 Wall St. 報導知名創投人 Chamath Palihapitiya 提出「3 個 AI 殺手」警訊，並質疑 Anthropic 傳聞中 2 兆美元 IPO 前景是否可能率先崩盤；具體「3 個殺手」論點內容、量化依據未見報導，僅標題可用。
 - **大學校產基金投資長唱空**：Business Insider 報導 Washington University 校產基金投資長公開表示 OpenAI、Anthropic「陷入大麻煩」，屬單一媒體轉述之市場觀感，具體論據未見報導細節，同屬純評論類，不入表（Google News/Business Insider，2026-09-25）。
-- **知名放空投資人唱空估值敘事**：Yahoo Finance 報導「Big Short」原型投資人 Steve Eisman 公開表示 Anthropic 與 OpenAI 是整體 AI 交易的「阿基里斯腱」（Achilles' heel）；屬市場觀察類評論，非官方財務數據或公司聲明，具體論據、部位規模未見報導。與同日出現的 CFO 早期 IPO 會議、投資人估值上看 2 兆美元等籌備信號同期並存，形成「籌備動作推進 vs 知名空頭唱空」的敘事張力（推論）。
+- **知名放空投資人唱空估值敘事**：Yahoo Finance 報導「Big Short」原型投資人 Steve Eisman 公開表示 Anthropic 與 OpenAI 是整體 AI 交易的「阿基里斯腱」（Achilles' heel）；屬市場觀察類評論，非官方財務數據或公司聲明，具體論據、部位規模未見報導。
   - **09-24 跟進**：Yahoo Finance 報導 Eisman 改稱 AI CEO 們在「假造」末日危機敘事，同時指 Anthropic 可能仍在加速布局；屬同一人物的市場評論延續，具體論據未見報導（Google News/Yahoo Finance）。
   - **10-31 跟進**：Eisman 再就 Anthropic IPO 受訪（YouTube，HN 10 分），影片論點未取得，僅見 HN 留言質疑其對 AI 的理解；見 [[topics/anthropic-ipo]]（Hacker News）。
   - **11-24 跟進**：Yahoo Finance 報導 Eisman 稱 OpenAI、Anthropic 合謀製造「世界末日」陰謀論，直評「全是胡說」；延續 09-24「假造末日危機」說法，具體論據未見報導（Google News/Yahoo Finance）。
@@ -174,7 +181,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 - **產業 TAM $30 兆（2026-08-26，一級媒體引公司）**：由母頁指標表移出，結論不變。%% 2026-11-12 讓位給資料日期更新、來源等級較硬的「年營收 $10 萬以上客戶數」，指標表滿載換手 %%
 - **修訂版 S-1 首度揭露 9 個月累計財報（2026-11-02，CNBC／FT／HN 引 SEC 文件）**：營收 $330 億、營運支出 $345 億、營運虧損 $12.5 億；資產 $1,540 億 vs 現金負債 $1,460 億。
 - **同一份揭露另兩項數字**：每股有形帳面淨值 -$68.47、員工持股均價 $2.91；虧損規模遠小於既有 H1 淨損 $807 億（多為可轉換工具會計項，兩者口徑不同不可相減）。
-- **revenue-per-compute 比值由 2.08x 降至 1.72x（2026-11-02，同上來源）**：每一美元算力投入產生的營收正在下降；媒體稱此比值非公司揭露指標、可由招股書季度表自算，Q2 2.08、Q3 1.72（2026-12-20 查）；若趨勢延續，可能削弱 IPO 路演的獲利敘事（推論），詳見 [[#S-1 揭露了什麼]]。
+- **revenue-per-compute 比值由 2.08x 降至 1.72x（2026-11-02，同上來源）**：每一美元算力投入產生的營收正在下降；媒體稱此比值非公司揭露指標、可由招股書季度表自算，Q2 2.08、Q3 1.72（2026-12-20 查）；詳見 [[#S-1 揭露了什麼]]，判讀見 [[topics/market-signals-ipo]]。
 - **Q3 換算月增量幾乎停滯（2026-11-02，regenerator1.com，HN 226 分）**：文章依官方 9 個月累計數字反推 7–9 月月增量，稱環比成長幅度小於 Q2；原文引 Q3 營收 $168 億為四捨五入差異，與本頁 $170 億為同一數字，非新數字（方法論未見完整揭露）（[regenerator1.com](https://www.regenerator1.com/p/anthropics-growth-just-flattened)）。
 - **人事成本首度換算至每人每月（2026-11-03，TechSpot 引 Business Insider，同一份修訂版 S-1）**：近期單季人事費用逾 $17 億，換算每位員工每月成本逾 $10.7 萬美元；與既有「內部 Claude 用量超過員工薪酬」（見下方 11-02 條）屬同一份揭露的不同欄位，員工人數基準未見報導（[TechSpot](https://www.techspot.com/news/114428-anthropic-ipo-filing-reveals-17-billion-quarterly-personnel.html)）。
 - **算力／採購承諾總額改用官方數字（2026-11-02）**：修訂版 S-1 揭露 $8,950 億採購承諾與租賃協議（$4,475 億於 2030 年底前支出完畢），取代此前 The Information 統計口徑的 $5,170 億（統計期至 2026-09，非官方數字，已移出指標表）；兩者涵蓋範圍可能不同，不可視為同一事物的新舊值直接相減。
@@ -360,7 +367,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
   - 07-15 Yahoo Finance、CNBC、Bloomberg 同日報 IPO 前投資人會議由銀行家協調（僅標題）；07-17 公司揭露花 $60 萬徵才形塑「棘手」的 IPO 敘事。
   - 07-19 Yahoo Finance 稱仿效 SpaceX 尋求數十億美元信貸額度；07-20 一位創投人士公開看好 Anthropic IPO 勝過 OpenAI。
   - 07-23 Bloomberg：Alphabet 持股市值跳升至約 $1,240 億美元（帳面，非新投資；見 [[entities/google-investment]]）；07-24 Yahoo Finance 類比「ETF 版 SpaceX」；07-28 Axios 稱市值超越 Starbucks 與 McDonald's（僅標題）。
-  - 06-28 Fortune：Alibaba 蒸餾攻擊（2,880 萬次未授權查詢）引發護城河可否防禦的質疑，可能增加 S-1 路演舉證壓力（推論）。
+  - 06-28 Fortune：Alibaba 蒸餾攻擊（2,880 萬次未授權查詢）引發護城河可否防禦的質疑。
   - 原始條目見 [[topics/anthropic-business-archive#2026-07]]
 
 ## 時序
@@ -368,23 +375,11 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 ### 2026-12
 
 #### 2026-12-21
-- **[IPO 追蹤] Yahoo Finance：Anthropic 正式納入 Nasdaq-100，稱為「AI 時代獲利可以等待」的例證**：與既有 12-04／12-12 的納入時程預告一致，報導僅標題可用，入選細節與對照基金效應未附（Google News/Yahoo Finance）
-- **[公司治理，僅標題可用] 24/7 Wall St.：Amazon 與 Google 合計持有約 5,750 億美元 Anthropic 股份**：計算基準未附，見「這些數字是誰說的」（Google News/24/7 Wall St.）
-
-#### 2026-12-18
-- **[公司治理，僅標題可用] Bloomberg：投資機構 Baillie Gifford 加碼 Anthropic 持股、同時續看好 Nvidia**：加碼金額未附（Google News/Bloomberg）
-- **[IPO 前瞻，僅標題可用] Yahoo Finance：分析師比較 Nvidia 與 Anthropic 到 2027 年底誰的股票表現較好**：具體評等與目標價未附（Google News/Yahoo Finance）
-- **[IPO 前瞻，僅標題可用] Barron's：Anthropic 股價再度帶動 AI 類股集體上漲，Sandisk、Marvell 同步上漲**：具體漲幅與因果機制未附（Google News/Barron's）
+- **[IPO 追蹤] Yahoo Finance：Anthropic 正式納入 Nasdaq-100，稱為「AI 時代獲利可以等待」的例證**：與既有 12-04／12-12 的納入時程預告一致，入選細節未附；當天股價見 [[#掛牌後股價大事]]（Google News/Yahoo Finance）
+- **[公司治理] 24/7 Wall St.：Amazon 與 Google 合計持有約 5,750 億美元 Anthropic 股份**：計算基準未附，見「這些數字是誰說的」（Google News/24/7 Wall St.）
 
 #### 2026-12-15
-- **[財務，僅標題可用] Yahoo Finance：Anthropic 燒錢規模達 1,250 億美元，問題被外界對 AI 的熱潮蓋過未受充分關注**：燒錢組成與現金儲備均未附（Google News/Yahoo Finance）
-- **[治理與股權，僅標題可用] CNBC：川普政府網路安全主管人選，曾協助五角大廈將 Anthropic 列入黑名單，後來卻投資了 Anthropic**：投資時間點與金額均未附，監管與黑名單面見 [[topics/anthropic-government-policy]]（Google News/CNBC）
-
-#### 2026-12-12
-- **[IPO 追蹤，僅標題可用] Yahoo Finance：Anthropic 納入 Nasdaq-100、CoreWeave 同批被剔除，屬指數重新平衡一環**：與既有 12-04「12-21 納入 Nasdaq-100」記錄同一事件，新增「CoreWeave 同批被剔除」細節；生效日期與對追蹤型基金的實際影響未附（Google News/Yahoo Finance）
-
-#### 2026-12-11
-- **[IPO前瞻，僅標題可用] Bloomberg：稱 Anthropic 即將迎來上市後華爾街的檢驗，市場疑慮正在消退**：報導僅標題層級，具體股價表現與分析師評論未附（Google News/Bloomberg.com）
+- **[財務] Yahoo Finance：Anthropic 燒錢規模達 1,250 億美元，問題被外界對 AI 的熱潮蓋過未受充分關注**：燒錢組成與現金儲備均未附（Google News/Yahoo Finance）
 
 ### 2026-11
 

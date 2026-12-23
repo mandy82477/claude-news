@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-16"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-16"
 status_main: "active"
 days_since_news: 7
@@ -34,21 +34,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 政策治理
 **為何追蹤：** 公開批評 Anthropic 在 AI 政策立場上「偽善」
 **首次出現：** 2026-12-16
-**最後更新：** 2026-12-16
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-16
-
-> **公開批評 Anthropic「偽善」**（2026-12-16）
-> Fox News 報導，白宮 AI 與加密貨幣事務顧問 David Sacks 稱 Anthropic 的 AI 政策立場「偽善之處需要被點名」；具體所指未見報導，僅標題可用。
 
 ---
 
 ## 現況
 
-2026-12-16，Fox News 報導，白宮 AI 與加密貨幣事務顧問 David Sacks 公開稱 Anthropic 的 AI 政策立場存在「偽善」（hypocrisy），需要被點名，具體所指內容未見報導（僅標題可用）。同日稍早，Fortune 報導 [[entities/jack-clark]] 回擊外界對 Anthropic「監管俘虜」的指控，兩則報導同屬一場政策論辯，完整脈絡見 [[topics/anthropic-government-policy]]。
+目前只有標題層級的報導，沒有讀得到內文的發言；事件見下方「歷史記錄」，所屬的政策論辯見 [[topics/anthropic-government-policy]]。
 
 ## 核心論述
 
-- **稱 Anthropic「偽善需要被點名」**（Fox News，2026-12-16）：公開表示 Anthropic 在 AI 政策立場上「偽善之處需要被點名」，具體所指未見報導（僅標題可用）。
+目前沒有讀得到原話的發言可記錄。
 
 ## 相關議題
 

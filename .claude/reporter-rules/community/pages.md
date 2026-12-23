@@ -22,7 +22,7 @@
 
 ## topics/community-tech-patterns
 
-母頁回答「社群拿 Claude Code 玩出哪些做法、哪些已經站住腳、哪些還在試」，是 patterns 這棵樹的入口。結論層依節序是 `## 摘要`（第一段寫已定案的結論與還在試的現況，帶日期；介紹頁面怎麼分的話放最後一段）、`## 現在收斂到哪、哪些還在試`、`## 每一類做法住哪一頁`（子頁路由表）與 `## 模式概覽`。逐則節點住八個子頁的 `## 技術彙整`（每日 prepend，不受本節拘束）。學術對照、誰負責拆分、缺口追蹤三張表住 `topics/community-multi-agent`（第 2–4 條）。
+母頁回答「社群拿 Claude Code 玩出哪些做法、哪些已經站住腳、哪些還在試」，是 patterns 這棵樹的入口。結論層依節序是 `## 摘要`（第一段寫已定案的結論與還在試的現況，帶日期；介紹頁面怎麼分的話放最後一段）、`## 現在收斂到哪、哪些還在試`、`## 每一類做法住哪一頁`（子頁路由表）與 `## 模式概覽`。逐則節點住八個子頁的 `## 技術彙整`（每日 prepend，不受本節拘束）。**子頁是證據，結論在手冊**：`community-multi-agent`／`-memory`／`-cost`／`-skills`／`-guardrails` 的 `## 目前結論` 只留一句指向 `topics/coding-workflow-guide` 對應段落，底下「逐類證據摘要」照新節點覆寫；`-integrations`／`-creative-tools`／`-interfaces` 保留自己的結論。專案指示檔怎麼寫只住手冊第 1 段，子頁連過去。學術對照、誰負責拆分、缺口追蹤三張表住 `topics/community-multi-agent`（第 2–4 條）。
 
 ### 0. patterns 樹的路由表（寫節點前先查）
 
@@ -77,7 +77,7 @@
 
 五欄固定：`Claude Code 機制｜官方狀態｜Anthropic《Building Effective Agents》｜控制流｜通訊原語`。**一個官方機制一列**，官方新增一種多 agent 機制才加列，機制下架即移除該列；論文名詞增加不加列。表上方標「資料截至 YYYY-MM-DD」。
 
-維護紀律：於「Multi-agent 架構」或相關類別**新增一種 agent 協作模式／機制**時，判斷它對應對照表哪一格（控制流 × 通訊原語），需要時新增或更新該列。涉及新的學術名詞或該補新文獻時，在回報「同步自查」欄註明「⚠️ 需主編 WebSearch 查證並補學術對照論文（模式名 + 待對應術語）」，由主編查證與寫入。這是參考層維護：只更新該頁「最後更新」，不動「最後新聞更新」。不杜撰論文；查無權威來源時保留現有對照。
+維護紀律：**新增一種 agent 協作模式／機制**時，判斷它對應對照表哪一格（控制流 × 通訊原語），需要時新增或更新該列；要補學術名詞或文獻時，回報「⚠️ 需主編 WebSearch 查證並補學術對照論文（模式名 + 待對應術語）」，不杜撰論文。參考層維護只更新「最後更新」，不動「最後新聞更新」。
 
 ### 5. 主線 tag 補填
 
@@ -87,7 +87,7 @@
 python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/topics/community-'+s+'.md' for s in ('multi-agent','memory','cost','skills','guardrails','integrations','creative-tools','interfaces')];a=[x for f in fs for x in re.findall(r'\*\*主線：\*\*\s*(\S)',io.open(f,encoding='utf-8').read())];print(len(a),'則節點，已填',sum(1 for x in a if x!='—'))"
 ```
 
-本節其餘條文照該次實測數字判讀；週更整線重寫只撈填了非 `—` 的節點。**新節點一律必填**（規則見 `.claude/reporter-rules/community/daily.md`）；**存量補填每週 20 則、從最新往回補**，補到全數為止，進度寫進 lint 回報。判不出的填 `—` 並在「與既有模式的關係」寫一句理由，不留空。
+週更整線重寫只撈填了非 `—` 的節點。**新節點一律必填**（規則見 `.claude/reporter-rules/community/daily.md`）；**存量補填每週 20 則、從最新往回補**，補到全數為止，進度寫進 lint 回報。判不出的填 `—` 並在「與既有模式的關係」寫一句理由，不留空。
 
 ### 6. index 鉤子失效轉知
 
@@ -99,11 +99,11 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 
 ### 8. 蒸餾
 
-由 `python scripts/check_distill_backlog.py --apply` 執行（判準與產物見 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」）。**patterns 樹（母頁＋八個子頁）共用一個 archive：`topics/community-tech-patterns-archive`，掛母頁下**，不每個子頁各開一個。對象為八個子頁 `## 技術彙整` 的 `### YYYY-MM` 分組；原文 append 進 archive 的 `## YYYY-MM` 底下該子頁的 `### <子頁 slug>（…）` 分組，子頁的月份標題留著、底下末行 `原始條目見 [[topics/community-tech-patterns-archive#YYYY-MM]]`，指向子頁 `#YYYY-MM` 的錨點不必改。新增子頁時在腳本的 `PAGES` 補一列。
+由 `python scripts/check_distill_backlog.py --apply` 執行（判準與產物見 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」）。**patterns 樹（母頁＋八個子頁）共用一個 archive：`topics/community-tech-patterns-archive`，掛母頁下**，不每個子頁各開一個。對象為八個子頁 `## 技術彙整` 的 `### YYYY-MM` 分組；原文 append 進 archive 的 `## YYYY-MM` 底下該子頁的 `### <子頁 slug>（…）` 分組，子頁的月份標題留著、底下末行 `原始條目見 [[topics/community-tech-patterns-archive#YYYY-MM]]`，指向子頁 `#YYYY-MM` 的錨點不必改。新增子頁時在腳本的 `PAGES` 補一列。未過新節點門檻而移出的節點也進該月分組。
 
 ### 9. 技術彙整書寫規則
 
-**月份分組**（patterns 八個子頁與 discussions 的 `## 技術彙整` 皆適用；patterns 母頁的 `## 技術彙整` 只有 `### 未歸類` 與早期時段總結）：條目按 `### YYYY-MM` 月份標題分組，條目本身用 `####` 層級。分組只提供跳轉導航；頁面拆不拆依 `.claude/reporter-rules/page-lifecycle.md`「一頁一故事」（正文逾 600 行須交代切法，依節點類別分群、不按月切）。
+**月份分組**（patterns 八個子頁與 discussions 的 `## 技術彙整` 皆適用；patterns 母頁的 `## 技術彙整` 只有 `### 未歸類` 與早期時段總結）：條目按 `### YYYY-MM` 月份標題分組，條目本身用 `####` 層級。頁面拆不拆依 `.claude/reporter-rules/page-lifecycle.md`「一頁一故事」。
 
 **格式：**
 ```markdown
@@ -121,6 +121,8 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 ```
 
 **新條目插入位置：** 插入 `## 技術彙整` 下方**當月 `### YYYY-MM` 分組的正下方**（最新在最上方）；當月分組不存在時先建立該月標題。不可加在末尾。patterns 樹寫進第 0 條路由表指定的子頁，不寫母頁。
+
+**同一事件只記一則：** 續報覆寫既有條目並把標題日期改成最新，不另開。
 
 **防過度推論：** 推導出的結論必須標注「（推論）」，不可直接寫成事實。
 
@@ -176,10 +178,6 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
   | 討論達成共識後收束 | 🌸落幕 |
   | `首見 · 最後動態` 欄點前那個日期距今 > 7 天後重新出現 | 🌋重燃（在核心論點補「（重燃原因：…）」），並把點後的最後動態更新為今天 |
   | 表中存在但近期無新進展，熱度 ≤ 🔥 | 🌙靜候 |
-
-  重燃偵測直接查日期欄點前那個日期，不需讀取 `wiki/log.md`。
-
-- **技術彙整保留**：條目長期保留於 patterns 這棵樹（母頁或依類別拆出的子頁，見 `.claude/reporter-rules/page-lifecycle.md`「頁面拆分原則」）；收斂月份的減重走時段蒸餾機制，不再歸檔至獨立時序頁；封存一律走 `topics/community-tech-discussions-archive`。
 
 ### 3. community-tech-discussions 的 index 鉤子失效轉知
 

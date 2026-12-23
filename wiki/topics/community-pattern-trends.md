@@ -3,7 +3,7 @@ page: "topics/community-pattern-trends"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-06-29
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-11
 
 > **最新趨勢觀察**（2026-12-12）
@@ -324,7 +324,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 還在醞釀的方向
 
 - **託管式／雲端隔離的 agent 工作區**：四個互不相干的作者已到齊，還缺使用回報與量化數據，所以先不升為已收斂。細項見 [[topics/community-multi-agent]]。
-  - 來源：Omnara（10/21，見 [[topics/community-multi-agent#2026-10]]）、cloudroom（個人）、intent、useagent（後兩者為組織）。
+  - 來源：Omnara（10/21，見 [[topics/community-multi-agent#2026-10]]）、cloudroom（個人）、intent、useagent（後兩者為組織）；這三則只有星數，逐則原文在 [[topics/community-tech-patterns-archive#2026-12]]。
   - 時間：後三款 12/09 同日上榜（2,442／510／507 星，12/12 查），倉庫實為 6 至 9 月建立，同日上榜是星數衝榜、不是同日問世。
   - 機制（只讀 README）：cloudroom 每個 harness 在獨立沙盒與 git 分支跑，session 可在 Mac 與雲端間切換。
   - 機制（只讀 README）：useagent 每條對話一台獨立 Linux，沙盒取自 Daytona 或自備硬體，密鑰不進沙盒；intent 的雲端沙盒走 E2B，標「預覽」。

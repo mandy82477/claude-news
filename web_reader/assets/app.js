@@ -4131,6 +4131,9 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     if (_tblRO) _tblRO.disconnect();
     else if (typeof ResizeObserver !== 'undefined') _tblRO = new ResizeObserver(es => es.forEach(e => mark(e.target)));
     document.querySelectorAll('.detail__body table').forEach(t => {
+      // 兩欄的問答表（如模型頁速答表）：第一欄都是短詞時不換行，否則手機上會被擠成兩個字一行
+      const rows = Array.from(t.rows);
+      if (rows.length && rows.every(r => r.cells.length === 2 && r.cells[0].textContent.trim().length <= 8)) t.classList.add('tbl-kv');
       mark(t);
       if (_tblRO) _tblRO.observe(t);
     });

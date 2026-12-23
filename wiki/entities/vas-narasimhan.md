@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-11-20"
+last_updated: "2026-12-23"
 last_news_update: "2026-11-20"
 status_main: "active"
 days_since_news: 33
@@ -34,21 +34,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 董事會成員；公開看好 AI 解決藥物研發「生物學延遲」
 **首次出現：** 2026-11-19
-**最後更新：** 2026-11-20
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-11-20
-
-> **看好 AI 解決藥物研發「生物學延遲」**（2026-11-20）
-> Fierce Biotech 報導 Novartis 執行長、Anthropic 董事會 Vas Narasimhan 公開看好 AI 解決藥物研發「生物學延遲」；僅標題可用。
 
 ---
 
 ## 現況
 
-2026-11-19，Fierce Biotech 報導 Novartis 執行長、Anthropic 董事會成員 Vas Narasimhan 公開表示看好用 AI 解決藥物研發流程中的「生物學延遲（biological latency）」問題；原文無法讀取，僅標題可用，具體指涉的延遲環節與 AI 應用方式均未見報導。
+目前沒有讀得到內文的新報導；過去的事件見下方「歷史記錄」。
 
 ## 核心論述
 
-- **看好 AI 解決「生物學延遲」**（Fierce Biotech，2026-11-19 報導，僅標題可用）：標題稱他押注 AI 能協助 Novartis 解決藥物研發的「biological latency」問題，具體論述內容未見轉載。
+目前沒有讀得到原話的發言可記錄。
 
 ## 相關議題
 

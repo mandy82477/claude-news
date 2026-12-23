@@ -1,8 +1,8 @@
 # Wiki Ingest — 開發實務（devpractice）週彙整指南（lint 層）
 
-`/wiki-lint` 步驟 5f 由主編派 devpractice 記者執行（週彙整的明文觸發邊）。每日 ingest 不讀此檔。
+`/wiki-lint` 步驟 5f 由主編派 devpractice 記者執行（本記者唯一的觸發邊）。
 
-**執行順序前提：** 5f 在六記者 lint 收報**之後**跑，你讀到的是社群記者 tools 策展與 patterns 更新完成後的本週最終狀態。
+**執行順序前提：** 5f 在六記者 lint 收報**之後**跑，讀到的是社群週更完成後的狀態。
 
 ---
 
@@ -10,19 +10,20 @@
 
 ### 1. 手冊週更
 
-照 `.claude/reporter-rules/devpractice/pages.md`「週更動作」六步執行。候選從 `python scripts/devpractice_diff.py pending` 讀，不看日期——哪一週沒跑，這週會一起看到。**並讀 [[topics/skill-interest-watch]] 各類「本週竄升」欄**：竄升者是值得知道的第一手線索，但星數是規模不是品質，寫進正文須另有一句為什麼。
+照 `.claude/reporter-rules/devpractice/pages.md`「週更動作」五步執行，進料照該檔進料表直接讀原頁；上週沒跑就從上次亮點檢查日讀起。**並讀 [[topics/skill-interest-watch]] 各類「本週竄升」欄**：竄升者是值得知道的第一手線索，但星數是規模不是品質，寫進正文須另有一句為什麼。
 
 ### 2. coding 跨頁對帳
 
-檢查三處引用是否失步（引用方 vs 事實的家）：
+檢查四處引用是否失步（引用方 vs 事實的家）：
 
 | 引用方 | 事實的家 | 對什麼 |
 |---|---|---|
 | guide 導航表「社群側見…」行 | `community-tech-tools` 🧩 Skills 速查 | 節名還在嗎 |
-| `community-large-codebase-workflow` 各線 🧰 行 | tools「我卡在這裡」決策表 | 症狀句與首選還對得上嗎（機械層已有 `scripts/check_tools_page.py`，此處看語意） |
+| `community-large-codebase-workflow` 各線 🧰 行 | tools「我卡在這裡」決策表 | 症狀句與首選還對得上嗎（此處看語意） |
+| 五個社群子頁 `## 目前結論` 的那一句 | 本頁對應段落 | 指到的段落還在嗎、還答得了那一題嗎 |
 | `wiki/index.md` 💻 開發實務入口表 | 各目標頁 | 路由描述還成立嗎；本週有新 coding 頁值得入表嗎 |
 
-失步屬手冊的直接改；屬他人頁面（tools、large-codebase、index）→ 回報「⚠️ 需主編轉知」。
+失步屬手冊的直接改；屬他人頁面（tools、large-codebase、社群子頁、index）→ 回報「⚠️ 需主編轉知」。
 
 ## 欄位與回報
 
@@ -31,8 +32,8 @@
 
   ```
   ## 開發實務 記者回報（weekly 彙整）
-  候選：待處理 N 筆 → 落地 a 筆（哪幾段）／不寫 b 筆
-  技能清冊：增 x／減 y／無異動
+  社群做法：看了 N 則新節點 → 落地 a 則（哪幾段）／不寫 b 則
+  變更與期限：留連結 N 句／無｜官方使用指南：寫入 N 則／無｜技能清冊：增 x／減 y／無異動
   缺口回訪：補了哪一段的哪個缺口／無
   本週亮點：N 條（or 無）
   跨頁對帳：✅ 一致 ／ ⚠️ 失步 M 處（已改 a／需轉知 b）

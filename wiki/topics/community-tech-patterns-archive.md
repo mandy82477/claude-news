@@ -3,7 +3,7 @@ page: "topics/community-tech-patterns-archive"
 kind: "topic"
 status: "resolved（封存頁）"
 domain: "🌐 社群"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-06-30"
 status_main: "resolved"
 days_since_news: 176
@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "['topics/community-tech-timeline']"
 page_role: "archive"
 days_since_news_subtree: 176
-inbound_links: 41
+inbound_links: 48
 attribution_count: 0
 attribution_last: null
 top_source: null
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-06-30
 
 > 本頁保存 [[topics/community-tech-patterns]] 被搬離主頁的原始條目，以及 2026-04-25～05-22 的社群時序流水帳（舊時序頁 [[topics/community-tech-timeline]] 已併回此處）。條目一字不刪，只是搬離主頁讓主頁讀得動。
@@ -38,6 +38,341 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **新鮮度豁免：** 本頁是封存頁（`status: resolved`），收的是主頁搬離的原始條目與已結束時段的流水帳——它的維護動作是「接收搬離的條目」，不是「追新聞」，所以「最後新聞更新」永遠停在最後一批被搬入條目的日期，不代表漏更新。要看社群模式的現況去 [[topics/community-tech-patterns]]。
 
 ---
+
+## 2026-12
+
+> 以下 35 則是 2026-12-09～12-23 寫進各做法子頁的新工具，當時只有 GitHub 星數可查：沒有量過的數字、沒有別人的使用回饋，也寫不出不裝這個工具就能照做的機制。2026-12-23 起子頁只留三者至少有其一的做法，這 35 則原文照搬到這裡，一字未改。
+
+### community-multi-agent（Multi-agent）
+
+#### khang99kl/orca：用自己既有訂閱跑一支 agent 艦隊，Claude Code／Codex／Grok 平行開發工作階段，另有手機艦隊視圖（2026-12-22）
+
+- **主線：** 並行規模
+- **核心模式：** 工具讓使用者用自己既有的訂閱額度同時跑一支 coding agent 艦隊（Claude Code、Codex、Grok、Agy），提供 agent-IDE 並行工作階段與終端機，另有手機端的艦隊總覽視圖；GitHub Search 512 星。
+- **與既有模式的關係：** 補上「Agent 規模化」桌面 GUI 並行管理取向（agentbox、ReadyAgent 等，[[topics/community-multi-agent#2026-12]]）一個「橫跨多家供應商＋手機總覽」取向——既有做法多鎖定單一供應商桌面介面；主線填並行規模。
+- **可信度註記：** 僅有 GitHub Search 星數（512★），無 forks／issues／近期 commit 佐證可查，未另行查證；「用自己訂閱」是否涉及違反各家服務條款的自動化操作未見報導，本庫不評論其合規性（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/khang99kl/orca)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### lightarrives/ReadyAgent：本機讀寫檔案、製作簡報、執行排程任務的「數位員工」桌面工作區，底層接 Codex 與 Claude Code（2026-12-20）
+
+- **主線：** 並行規模
+- **核心模式：** 免費開源桌面工作區，本機執行 Codex 與 Claude Code，讓「數位員工」處理檔案、製作簡報並執行排程任務；GitHub Search 517 星。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個桌面工作區取向——與同日 agentbox（並行管理數十個 agent、各自獨立 worktree）同屬桌面 GUI 管理多 agent 類型，本則聚焦辦公任務（檔案、簡報、排程）而非程式碼並行開發；主線填並行規模（同屬多 agent 協作、編排工具）。
+- **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證；「數位員工」的實際任務邊界與是否需要人工把關未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/lightarrives/ReadyAgent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者工具，尚無社群採用回饋數據）
+
+#### savannahfeder/agentbox：桌面 GUI 同時管理數十個 Claude Code／Codex agent，各自獨立 git worktree（2026-12-19）
+
+- **主線：** 並行規模
+- **核心模式：** 桌面 GUI 應用，可同時執行數十個 Claude Code 與 Codex agent，各自在獨立 git worktree 中運作；介面提供「像收信一樣逐一回覆」與看板視圖兩種操作方式；免費、開源，沿用既有訂閱方案額度；GitHub Search 501 星。
+- **與既有模式的關係：** 補上「Agent 規模化」一個桌面 GUI 並行管理取向——既有做法多為原生應用或命令列（[[topics/community-multi-agent#2026-12]]），本則用信箱與看板兩種心智模型降低操作門檻；主線填並行規模。
+- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；「看板視圖」與「像信箱回覆」兩種操作模式的實際介面細節未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/savannahfeder/agentbox)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者工具，尚無社群採用回饋數據）
+
+#### sresarehumantoo/ARTEX-CC：Claude Code 自動化滲透測試平台，71 個 MCP 工具＋雙圖架構支援多實例協調（2026-12-09）
+
+- **主線：** —
+- **核心模式：** 以 Claude Code 為核心的自動化滲透測試平台，提供 71 個 MCP 工具、雙圖（dual-graph）架構、多實例協調、網頁介面、流量錄製代理與證據擷取；GitHub Search 503 星。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個垂直領域（滲透測試）多實例協調實作，取向近 agentpit-io/hunter-community（[[topics/community-multi-agent#2026-09]]）——本則把 orchestrator 式協調套進資安攻防；與 codebase 規模無關，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證；「雙圖架構」與「多實例協調」具體機制未見詳述（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/sresarehumantoo/ARTEX-CC)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### intent-hq/intent：開源工作空間，專才規劃後交 Claude Code／Codex／Cursor 並行建置，本機或雲端皆可（2026-12-09）
+
+- **主線：** 並行規模
+- **核心模式：** 開源 coding agent 工作空間：由「專才」agent 先行規劃，再交由 Claude Code、Codex 與 Cursor 並行建置，可在使用者自己的機器或雲端執行；GitHub Search 501 星。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有 orchestrator 分派技巧（ccteams、OtoDock、cezar 等，[[topics/community-multi-agent#2026-11]]）一個「規劃者與多個跨廠商建置者分離」取向的具名實作；多個 coding agent 並行建置屬大型 codebase 下的直接痛點，主線填並行規模。
+- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；「專才」規劃階段與並行建置之間的交接機制未見詳述（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/intent-hq/intent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### useagenthq/useagent：開源自架雲端 agent 工作空間，主打 Devin 替代方案，隔離執行 Claude Code／Codex／OpenCode（2026-12-09）
+
+- **主線：** 並行規模
+- **核心模式：** 開源、可自架的雲端 agent 工作空間，標舉為「開源 Devin 替代方案」，在隔離雲端工作空間中執行 Claude Code、Codex 或 OpenCode；GitHub Search 500 星。
+- **與既有模式的關係：** 屬本頁已記錄多波的「meta-harness／自架跨代理平台」趨勢（Abilityai/trinity，[[topics/community-multi-agent#2026-09]]等）的後續案例，差異在於明確以「Devin 替代方案」定位行銷、並強調隔離工作空間；自架平台適用任何規模專案，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；隔離機制（容器／VM）具體實作未見詳述（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/useagenthq/useagent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+### community-memory（記憶與 Context）
+
+#### RooAGI/Membrick：coding agent 用持久記憶層，專注檢索「目前還成立」的狀態而非全部歷史（2026-12-17）
+
+- **主線：** 索引記憶
+- **核心模式：** 持久記憶層，供 Claude Code、Codex、Gemini CLI 等 coding agent 使用，檢索時只回傳「目前還成立」的當下狀態，而非把所有歷史紀錄都丟給模型；GitHub Search 511 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（claude-mem、projectmem 等，[[topics/community-memory#2026-12]]）一個「只檢索當下仍成立狀態」取向——既有做法多存決策供日後讀取，本則額外過濾「舊決策是否已被推翻」；大型 codebase 常見 agent 記不住跨 session 決策，主線填索引記憶。
+- **可信度註記：** 僅有 GitHub Search 星數（511★），無 forks／issues／近期 commit 佐證可查，未另行查證；「目前還成立」的判定機制（如何偵測舊決策已被推翻）未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/RooAGI/Membrick)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
+
+#### clipy-recorder/clipy：開源 AI 原生螢幕錄影工具，邊錄邊講話即可把逐字稿、關鍵畫面與截圖餵給 coding agent（2026-12-11）
+
+- **主線：** —
+- **核心模式：** 開源、AI 原生的螢幕錄影工具：使用者邊錄螢幕邊口述，Claude Code、Codex、Cursor 等 coding agent 可直接拿到逐字稿、關鍵畫面與截圖當 context，取代純文字描述問題；GitHub Search 2,534 星。
+- **與既有模式的關係：** 補上「Context 管理」既有代表技巧（Just-in-Time @-file、Repo-as-Memory 等，[[topics/community-memory#2026-11]]）之外的「錄影＋語音取代文字餵 context」取向——既有做法聚焦文字型 context 的即時取回，本則把輸入模態換成螢幕錄影與口述；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（2,534★），無 forks／issues／近期 commit 佐證可查，未另行查證；逐字稿與關鍵畫面的擷取機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/clipy-recorder/clipy)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### davidondrej/cloudroom：雲端 agent 沙盒平台，支援 Claude Code／Codex／Pi／OpenCode，session 可在 Mac 與雲端間接續（2026-12-09）
+
+- **主線：** —
+- **核心模式：** 開源平台，讓 Claude Code、Codex、Pi、OpenCode 等多款 coding agent 在隔離雲端沙盒中執行，live session 可在使用者的 Mac 與雲端之間接續；GitHub Search 2,301 星。
+- **與既有模式的關係：** 補上第 0 條路由表「跨環境 Agent 記憶」一個雲端沙盒＋跨裝置接續取向——與既有 altsang/claude-tandem（[[topics/community-memory#2026-11]]）不同層次，本則提供多 harness 相容與雲端執行環境；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（2,301★），無 forks／issues／近期 commit 佐證可查，未另行查證；session 接續的同步機制（即時或定期快照）未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/davidondrej/cloudroom)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+### community-cost（成本與用量）
+
+#### JacobTheJacobs/claude-lean：Claude Code token 優化器，壓縮背景請求與 prompt 開銷（2026-12-23）
+
+- **主線：** —
+- **核心模式：** 開源 Claude Code token 優化器，鎖定減少背景請求次數與 prompt 開銷以降低使用成本；作者稱經過 benchmark、無遙測；GitHub Search 506 星。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、穴居人模式、ghostmode 等，[[topics/community-cost#2026-12]]）一個「針對背景請求與 prompt 開銷本身」的取向——既有做法多是模型路由或工具輸出裁剪，本則鎖定背景請求頻率；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證；所稱 benchmark 的具體方法與降幅數字未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/JacobTheJacobs/claude-lean)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### earendil-works/pi-claude-code：provider 讓 pi 介面透過既有 Claude Code 訂閱存取模型（2026-12-22）
+
+- **主線：** —
+- **核心模式：** GitHub repo 提供一個 provider，讓使用者在 pi 這個介面裡直接用自己既有的 Claude Code 訂閱額度存取模型，不必另外開帳號或付費；GitHub Search 500 星。
+- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是帳號層級的代理機制，與既有代表技巧不重疊，判為帳號橋接取向歸入本頁（同類先例：ardeyouxipianyi/workbuddy2api-hub，[[topics/community-cost#2026-09]]）；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；provider 實際授權機制、是否涉及規避官方速率限制政策未見報導，本庫不評論其合規性（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/earendil-works/pi-claude-code)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### allswebtech/hoprig：幫 Claude Code 與 OpenCode 設定運算環境、統一儀表板（含手機），撞到用量上限時換到另一家供應商接續（2026-12-12）
+
+- **主線：** —
+- **核心模式：** 工具一次設定好 Claude Code 與 OpenCode 的運算環境，把每個 session 整合進同一個儀表板（含手機版），偵測到撞到用量上限時自動把工作移轉給另一家供應商接續執行；GitHub Search 503 星。
+- **與既有模式的關係：** 補上「Agent 預算控制」既有技巧（rbartoli/agent-usage-guard hook 攔截，[[topics/community-cost#用量窗口與配額守門]]）之外的取向：額度用盡後自動轉移到另一家供應商接續，而非擋下或監看；主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查（本次無 API 權限，未查）；涵蓋哪些供應商、切換當下 session 連續性如何維持未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/allswebtech/hoprig)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+### community-skills（Skills）
+
+#### duyunzhoudyz/dyz-med-paper-skills：面向中國醫生與醫學研究生的醫學論文寫作 skills，32 個技能涵蓋 PubMed 檢索至審稿修回（2026-12-20）
+
+- **主線：** —
+- **核心模式：** 一套醫學論文寫作 Agent Skills，32 個技能覆蓋 PubMed 文獻檢索、統計分析、中英文寫作、選刊投稿與審稿修回，適用 Claude Code 與 Codex；GitHub Search 518 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「醫學論文寫作全流程」取向，與同日 skills-for-architects（建築／不動產）等垂直領域合集同類；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（518★），無 forks／issues／近期 commit 佐證可查，未另行查證；32 個技能的個別品質與實際採用回饋未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/duyunzhoudyz/dyz-med-paper-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊合輯，尚無社群採用回饋數據）
+
+#### AlpacaLabsLLC/skills-for-architects：建築、不動產與職場策略領域的 Claude Code skills 合輯（2026-12-19）
+
+- **主線：** —
+- **核心模式：** 一套 Claude Code skills 合輯，鎖定建築、不動產與職場策略（workplace strategy）領域，輸入 `/skill-name` 即可叫用；GitHub Search 502 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集（BeautifulRust 語言、claudeblattman 非技術專業人士等，[[topics/community-skills#2026-12]]）一個「建築／不動產／職場策略」專項取向；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；合輯內各 skill 的具體數量與個別品質未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/AlpacaLabsLLC/skills-for-architects)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊合輯，尚無社群採用回饋數據）
+
+#### VoltAgent/claude-code-skills：策展逾 1,000 個官方與社群 agent skills 合輯，本庫存量盤點今日首次收錄（2025-10-28 出生、38,056 星）（2026-12-13）
+
+- **主線：** —
+- **核心模式：** 策展超過 1,000 個來自官方開發團隊與社群的 agent skills 合輯，相容 Claude Code、Codex、Gemini CLI、Cursor 等多款 coding agent。
+- **與既有模式的關係：** 補上「Skills 設計」一個「大規模跨工具 skills 索引／市集」取向——既有垂直合集多聚焦單一領域（BeautifulRust、claude-trading-skills 等，[[topics/community-skills#2026-11]]），本則是橫跨多工具、多來源的總目錄；創作領域索引與 codebase 規模無關，主線填 —。
+- **可信度註記：** 本庫存量盤點通道首次收錄（已成名但本庫未報導過的 repo，2025-10-28 出生）；38,056 星為本庫近期收錄中同類最高，未見 forks／issues／近期 commit 佐證，星數真實性未經第三方驗證；1,000+ skills 的具體清單與品質篩選標準未見報導（細節未載）。
+- **來源：** GitHub Search（存量盤點）；[GitHub](https://github.com/VoltAgent/claude-code-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
+
+#### liyupi/awesome-vibe-coding-websites：15 個 AI 模型打造的 670+ 原創網站模板與 1,470+ 線上展示合輯，附原始 prompt 與 DESIGN.md（2026-12-13）
+
+- **主線：** —
+- **核心模式：** 蒐羅 670 多個原創網站模板、1,470 多個線上展示，各由 15 個模型之一打造，附原始 prompt 與 DESIGN.md，可貼進 Claude Code 等工具生成落地頁、SaaS 網站等頁面；GitHub Search 501 星。
+- **與既有模式的關係：** 屬課程與合輯一類：現成提示詞與模板的資源合輯，不是可複用的 agent 工作流程；歸入 skills 子頁；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 501★；forks／issues／近期 commit 未查；15 個模型各自產出是否經篩選或評分未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/liyupi/awesome-vibe-coding-websites)
+- **成熟度：** ⏳ 新興（本庫首次收錄，合輯型資源，尚無第三方採用或複現數據）
+
+### community-guardrails（規則強制、審查與安全）
+
+#### Druthulu/ProjectArchitect：Claude Code 工作流，把「想法→路線圖→完成專案」固定成可依循步驟（2026-12-17）
+
+- **主線：** —
+- **核心模式：** Claude Code 工作流工具，把從模糊想法到產出路線圖、再到完成專案的流程固定成一套可依循的步驟；GitHub Search 510 星。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、Innei/ryugi、Elephant-Goldfish Model 等，[[topics/community-guardrails#2026-12]]）一個「從模糊想法產出路線圖」的前置階段取向——既有做法多從已有規格開始驗證或覆核，本則把規格產生本身也框進固定流程；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（510★），無 forks／issues／近期 commit 佐證可查，未另行查證；GitHub 描述僅一句話，固定步驟的具體內容與是否有驗收機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Druthulu/ProjectArchitect)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，描述僅標題層級，尚無第三方採用或複現數據）
+
+### community-integrations（外掛與 MCP 整合）
+
+#### gogoymh/auto-ontology-mcp：把 NVIDIA Auto Ontology 語意層與個人知識庫包成 MCP server，免 LLM API key（2026-12-23）
+
+- **主線：** 索引記憶
+- **核心模式：** 把 NVIDIA Auto Ontology 的語意層與一份個人知識庫包成 MCP server，供 Claude、ChatGPT 等 MCP client 查詢；作者標榜不需要 LLM API key 即可運作；GitHub Search 661 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「本地語意層＋個人知識庫查詢」取向——既有做法多接外部服務或程式語言工具，本則把知識庫語意查詢包成 MCP server；跨 session 記不住決策這類痛點，主線填索引記憶。
+- **可信度註記：** 僅有 GitHub Search 星數（661★），無 forks／issues／近期 commit 佐證可查，未另行查證；「語意層」實際檢索機制與「免 API key」如何運作未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/gogoymh/auto-ontology-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### clipy-recorder/claude-watch-video：讓 Claude 在 Claude Code（或 Codex、Cursor）內用 `/watch` 指令看 YouTube／Loom／MP4，答案附時間戳記（2026-12-20）
+
+- **主線：** —
+- **核心模式：** 免帳號註冊，在 Claude Code（或 Codex、Cursor）內用 `/watch` 指令讀取 YouTube 影片、Loom 連結或 MP4 檔案，Claude 可針對影片內容回答問題並附上時間戳記；底層由 Clipy 提供服務；GitHub Search 515 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「讓 agent 讀影片內容」的輸入型整合取向——既有做法多接生產力服務、社群平台或垂直 API（如同日 x-post-reader 免金鑰讀 X/Twitter），本則把影片這種非文字媒介轉成帶時間戳記的可查詢內容；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（515★），無 forks／issues／近期 commit 佐證可查，未另行查證；免帳號使用是否有速率限制或影片長度上限未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/clipy-recorder/claude-watch-video)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### escape9th/x-post-reader：免登入免金鑰讀 X/Twitter 貼文，同時提供 skill／MCP／CLI 三種介面（2026-12-19）
+
+- **主線：** —
+- **核心模式：** 免登入、免 API 金鑰讀取與瀏覽 X/Twitter——貼文、回覆、討論串、時間軸、趨勢與搜尋，同時以 agent skill（Claude Code／Codex／dsh）、MCP server 與 Python CLI 三種形式提供；GitHub Search 318 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「免金鑰讀取外部社群平台內容」取向——既有做法多接生產力服務、CAD 或垂直 API，本則把需要登入或金鑰的社群平台內容包成免金鑰可讀的 MCP／skill／CLI 三合一介面；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（318★），無 forks／issues／近期 commit 佐證可查，未另行查證；免登入讀取的實際穩定度與是否受限於 X 介面變動未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/escape9th/x-post-reader)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### eyfel/mcp-server-solidworks：把 SolidWorks API 包成 MCP server，CAD 操作轉為 Claude 相容 context stream（2026-12-16）
+
+- **主線：** —
+- **核心模式：** MCP server 把 SolidWorks API 包裝起來，將 CAD 操作整理成 Claude 相容的 context stream；GitHub Search 550 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「CAD 軟體整合」取向——既有做法多接生產力服務、創作軟體或資安情報源，本則把工程 CAD 軟體（SolidWorks）的操作介面包成 MCP 供 agent 直接使用；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（550★），無 forks／issues／近期 commit 佐證可查，未另行查證；CAD 操作具體支援範圍與 context stream 格式未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/eyfel/mcp-server-solidworks)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### trina-app/trina-ax：讓整間公司共用同一份 Claude Code／Codex 設定、team skills 與共用 AI session（2026-12-16）
+
+- **主線：** —
+- **核心模式：** 自架平台，讓公司一次設定、全員共用同一份 Claude Code 與 Codex 環境，整合公司內部檔案、team skills、MCP、共用 AI session，並支援依人分配的資料夾權限；GitHub Search 526 星。
+- **與既有模式的關係：** 與 MCP 整合相鄰：把設定、team skills、MCP 與共用 session 打包成公司級平台，不是單一 MCP 整合；歸入整合子頁；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 526★；forks／issues／近期 commit 未查；「per-person 資料夾權限」與「共用 AI session」實際隔離機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/trina-app/trina-ax)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
+
+#### sepehr071/iran-mcp：147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，鎖定伊朗在地網站（2026-12-16）
+
+- **主線：** —
+- **核心模式：** 集合 147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，涵蓋 Digikala／Torob 比價、Divar 搜尋、Jajiga 訂房等伊朗在地網站，附波斯文與英文雙語 Agent Skills；GitHub Search 329 星。
+- **與既有模式的關係：** 屬 MCP 整合邊緣：單一市場、大量垂直網站的 MCP／Skills 打包集合，不是單一可複用的整合機制；歸入整合子頁；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 329★；forks／issues／近期 commit 未查；147 個 MCP server 的個別品質與維護狀態未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/sepehr071/iran-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者打包集合，尚無第三方採用或複現數據）
+
+#### Piebald-AI/claude-code-lsps：Claude Code 外掛市集收錄多款 LSP（language server）伺服器（2026-12-15）
+
+- **主線：** —
+- **核心模式：** 一個 Claude Code Plugin Marketplace，彙整多款 LSP（language server）伺服器供使用者挑選安裝，補上特定語言的語意分析能力；GitHub Search 518 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」（既有做法多是一個 plugin 對一個外部服務，hridaya423/phonedriver 等，[[topics/community-integrations#2026-11]]）一個「LSP 伺服器集中市集」取向——本則把多款語言伺服器彙整成單一可挑選安裝的市集，而非單點整合；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 518★；forks／issues／近期 commit 未查；市集收錄的 LSP 語言清單與安裝後的語意分析品質未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Piebald-AI/claude-code-lsps)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者市集，尚無第三方採用或複現數據）
+
+### community-creative-tools（創意工具）
+
+#### artemnovitckii/claude-animation-skills：16 個 Claude Code skills 做風格化動畫短片，PS2、Sims、Roblox、Minecraft 等風格（2026-12-23）
+
+- **主線：** —
+- **核心模式：** 16 個 Claude Code skills，輸入一個 skill 名稱與一句想法即可生成動畫短片素材，涵蓋 PS2、Sims、Roblox、Minecraft、Kurzgesagt、low-poly、Vox 等風格，不需實拍素材；GitHub Search 3,638 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片類代表技巧（Orkas-VideoStudio、TabRetake 等，[[topics/community-creative-tools#2026-12]]）一個「風格化動畫短片生成」取向——既有做法多是重製既有素材或編輯使用者自己的片段，本則鎖定從零生成特定美術風格的動畫；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（3,638★），無 forks／issues／近期 commit 佐證可查，未另行查證；16 個 skill 各自的具體提示詞設計與生成品質未見第三方評測（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/artemnovitckii/claude-animation-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### PopostAI/popost：用 AI agent 重製爆紅短影音與圖文貼文，10 多個平台連結轉可編輯專案，200 多個範本（2026-12-17）
+
+- **主線：** —
+- **核心模式：** 工具把 TikTok、Instagram、YouTube 等 10 多個平台的爆紅短影音與圖文貼文連結，轉成可編輯專案重新製作，內建 200 多個範本，支援包含 Codex 與 Claude Code 在內的 20 多種 agent，可在本機免費執行；GitHub Search 3,202 星，今日 GitHub Search 類條目星數最高。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片類代表技巧（Orkas-VideoStudio、TabRetake 等，[[topics/community-creative-tools#2026-12]]）一個「複製既有爆紅素材重新產製」取向——既有做法多是從零生成或編輯使用者自己的素材，本則鎖定重製他人已爆紅的社群貼文；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（3,202★），無 forks／issues／近期 commit 佐證可查，未另行查證；200 多個範本的具體內容與是否涉及原創作者授權爭議未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/PopostAI/popost)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
+
+#### danielwh2/sprite-stacking：agent skill 把四張像素視角圖轉成可旋轉的假 3D sprite（2026-12-15）
+
+- **主線：** —
+- **核心模式：** Agent skill，把四張像素風格視角圖轉成可以旋轉展示的假 3D sprite（sprite stacking 技法），相容 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Pi；GitHub Search 2,443 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有技巧（three.js 動畫、Blender 建模等，[[topics/community-creative-tools#2026-12]]）一個「2D 像素美術轉可旋轉假 3D 素材」取向——既有做法多是 3D 建模或影片生成，本則鎖定像素遊戲美術這類較輕量的輸出格式；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（2,443★），無 forks／issues／近期 commit 佐證可查，未另行查證；sprite stacking 的具體演算法與輸出檔案格式未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/danielwh2/sprite-stacking)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### Sh0ckFR/Universal-Dear-ImGui-Hook：跨引擎 ImGui 疊加層，讓 Claude 透過 MCP 看遊戲畫面、查記憶體並操作 Unity／Unreal 物件（2026-12-15）
+
+- **主線：** —
+- **核心模式：** 通用 Dear ImGui 疊加層，支援 D3D9–12／Vulkan／OpenGL，跨 Windows／Linux；透過 MCP 讓 Claude 看遊戲畫面、查記憶體、操作 Unity／Unreal 物件，並附遊戲內聊天介面；GitHub Search 518 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有遊戲引擎技巧一個「跨引擎執行期記憶體疊加」取向——既有做法多在編輯器內操作，本則從執行中的畫面直接疊加；主線填 —。
+- **可信度註記：** GitHub Search 518★；forks／issues／近期 commit 未查；記憶體存取範圍是否受限、是否可能被用於作弊等風險未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Sh0ckFR/Universal-Dear-ImGui-Hook)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### doorlessai/explainer-video：Claude Code skill 用純 Three.js／Canvas 程式碼還原 100 多個爆紅 YouTube 3D／動畫頻道視覺風格（2026-12-14）
+
+- **主線：** —
+- **核心模式：** Claude Code（同時供 Codex、Antigravity、Cursor 使用）skill，收錄 100 多個爆紅 YouTube 3D／動畫頻道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的視覺樣板，用純 Three.js 與 Canvas 程式碼還原，不產生 AI 影片、零 AI 影片成本；GitHub Search 512 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有 three.js／3D 動畫 skill 技巧（open-3d-skills 等，[[topics/community-creative-tools#2026-11]]）一個「複刻特定知名頻道視覺風格」取向——既有做法多是通用動畫場景生成，本則鎖定可辨識的知名頻道樣板；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（512★），無 forks／issues／近期 commit 佐證可查，未另行查證；100 多個頻道樣板的實際還原精確度與跨 4 款 agent 的相容性未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/doorlessai/explainer-video)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### Nyxera0x/blueprint：Claude Code skill 把手繪草圖、平面圖或參考圖轉成 Blender 裡逐部件生成的 3D 房屋（2026-12-13）
+
+- **主線：** —
+- **核心模式：** Claude Code skill，輸入一張手繪草圖、一份平面圖或三張參考圖，就能在 Blender 裡把 3D 房屋的每個部件都用程式碼生成出來；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有 Blender 技巧（[[topics/community-creative-tools#2026-11]]）一個「從草圖／平面圖生成 3D 模型」取向；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（500★）可查；forks／issues／近期 commit 未查；草圖辨識的具體演算法與生成房屋的精確度未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/Nyxera0x/blueprint)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### xikhar/papercraft：Agent skill 把手工拼貼紙藝風格套用到遊戲、互動場景、網頁與動畫，近 4 天星速 +776（約 194 星/日）（2026-12-11）
+
+- **主線：** —
+- **核心模式：** Agent skill，把遊戲、互動場景、網頁與動畫統一套上手工拼貼紙藝（pop-up papercraft）風格；近 4 天星速 +776（約 194 星/日），今天以 4,422 星進入本庫視野。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（cutaway、Orkas-VideoStudio 等，[[topics/community-creative-tools#2026-12]]）之外的「單一視覺風格疊加到多種輸出類型」取向——既有做法多鎖定單一輸出格式，本則把同一套美術風格套到遊戲、場景、網頁、動畫四類；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 星速訊號為近 4 天 +776 星（約 194 星/日），GitHub Search 原始星數 4,422；無 forks／issues／近期 commit 佐證可查，未另行查證，漲速本身不足排除灌星可能。
+- **來源：** GitHub Search；[GitHub](https://github.com/xikhar/papercraft)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，星速偏高但無第三方採用回饋佐證）
+
+### community-interfaces（介面與行動裝置）
+
+#### icodehq/icode-dive：OpenAI Skydive 的開源替代，語音優先、本機運行的電腦操作 harness，供多款 coding agent 共用（2026-12-17）
+
+- **主線：** —
+- **核心模式：** 開源、語音優先、本機運行的電腦操作 harness，讓使用者直接用講的操作 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot 等多達 12 款 coding agent；定位為 OpenAI Skydive 的開源替代品；GitHub Search 522 星。
+- **與既有模式的關係：** 與手機遠端控制同屬操作 agent 的輸入介面，但這裡是桌面端語音、本機運行；歸入介面子頁，尚無專屬類別；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（522★），無 forks／issues／近期 commit 佐證可查，未另行查證；語音辨識引擎、延遲與多 agent 切換機制未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/icodehq/icode-dive)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
+
+#### ghorbelhamdi/buddy-android：Android 浮動泡泡 AI 助理讓 Claude Code 等多款 agent 讀螢幕、幫你點擊打字操作手機（2026-12-14）
+
+- **主線：** —
+- **核心模式：** Android 浮動泡泡 app，讓 Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 讀取手機螢幕內容，直接幫使用者點擊與打字操作手機，用自己的方案跑、開源、不需 root 或 adb、不需另接電腦；GitHub Search 504 星。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（antigem 等「手機本機跑完整 IDE」取向，[[topics/community-interfaces#2026-12]]）一個反向取向——既有做法是在手機上跑開發環境，本則是讓 agent 讀螢幕、操作手機本身的 UI；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（504★），無 forks／issues／近期 commit 佐證可查，未另行查證；讀螢幕與自動點擊的準確率、是否會誤觸未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/ghorbelhamdi/buddy-android)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### cristicretu/diri：原生 app 把 Claude Code、Codex、Gemini 用自己帳號整合進同一介面，80 毫秒開啟（2026-12-14）
+
+- **主線：** —
+- **核心模式：** 原生桌面 app，把 Claude Code、Codex、Gemini 這些既有 CLI 工具用使用者自己的帳號整合進同一個介面查看與操作，開啟速度 80 毫秒；GitHub Search 508 星。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有「多 agent 並排比較」代表技巧（KettuAI/Kettu，[[topics/community-interfaces#2026-12]]）一個原生 app、強調開啟速度的取向——Kettu 走並排顯示多款 agent 輸出，本則走單一原生介面整合、未強調同時並排；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（508★），無 forks／issues／近期 commit 佐證可查，未另行查證；「用自己帳號」的實際驗證機制與跨 3 款 agent 的整合深度未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/cristicretu/diri)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
+
+#### AkaraChen/cc-remote：讓 Claude Code 的模型跑在遠端主機執行，工具呼叫留在本機（2026-12-13）
+
+- **主線：** —
+- **核心模式：** 把 Claude Code 的模型推理放到遠端主機執行，但檔案讀寫與工具呼叫留在本機端處理，兩端分離達成「算力在雲、資料在地」；GitHub Search 506 星。
+- **與既有模式的關係：** 不是手機遠端控制（那是人用手機控制 agent），也不是 MCP 整合：這是把模型執行與工具執行拆成兩端的架構取向；歸入介面子頁；單一工具案例，非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** GitHub Search 506★；forks／issues／近期 commit 未查；具體傳輸協定與延遲實測未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/AkaraChen/cc-remote)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案，尚無第三方採用或複現數據）
 
 ## 2026-09
 

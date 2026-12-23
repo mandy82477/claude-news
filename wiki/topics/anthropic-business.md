@@ -3,15 +3,15 @@ page: "topics/anthropic-business"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-21"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 3
 parent: null
 children: "['topics/anthropic-business-archive', 'topics/anthropic-business-risks', 'topics/anthropic-ipo', 'topics/anthropic-partnerships-compute']"
 page_role: "hub"
-days_since_news_subtree: 1
-inbound_links: 139
+days_since_news_subtree: 0
+inbound_links: 138
 attribution_count: 542
 attribution_last: "2026-12-20"
 top_source: "google-news"
@@ -30,12 +30,12 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-21
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-20
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-22）
-> - **子線更新**：[[topics/anthropic-business-risks]] 新增研究限制訂閱抵制一例（HN 公開取消 Anthropic Max 訂閱）；[[topics/anthropic-ipo]] 納入 Nasdaq-100、新增 Amazon／Google 持股市值估算；[[topics/anthropic-partnerships-compute]] 詳見子頁「最新動態」
+> **最新動態**（2026-12-23）
+> - **子線更新**：[[topics/anthropic-ipo]] 補記 12-21 上市以來最大單日跌幅（納入 Nasdaq-100 當天）與 12-18 單日漲 12%、市值首度站上 2 兆美元；[[topics/anthropic-business-risks]] 研究限制引發的公開退訂延續到 12-22
 
 ---
 
@@ -45,7 +45,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 **（2026-10-26）：** 公開版 S-1 提交 SEC：上半年淨損 807 億美元，約九成是估值上升造成的非現金會計損失；上半年營收約 163 億（多家引 S-1）。股數、價格區間與掛牌日未定。
 
-> **公開版 S-1 已提交但尚未生效，上市前沒有季度財報。** 下表每一列的最後兩欄告訴你這個數字是誰說的、下一次會有新數字的時點。**五種數字量級不同，不可互相替代或加總**——年化營收、單季營收、官方估值、IPO 估值預期、市場總量各答各的問題。**本表只留一個指標一列一個最新值；完整出處、口徑與查核脈絡見 [[topics/anthropic-ipo#數字細節]]。**
+> **Anthropic 已上市，但上市後第一份財報還沒公布。** 下表每一列的最後兩欄告訴你這個數字是誰說的、下一次會有新數字的時點。**五種數字量級不同，不可互相替代或加總**——年化營收、單季營收、官方估值、IPO 估值預期、市場總量各答各的問題。**本表只留一個指標一列一個最新值；完整出處、口徑與查核脈絡見 [[topics/anthropic-ipo#數字細節]]。**
 
 | 指標 | 這是什麼 | 現在的數字（資料日期） | 來源等級 | 下一個時點 |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 ## IPO 走到哪一格
 
-**一句結論：** IPO 已完成並結算：2026-11-18 以每股 $83 正式定價，11-19 以代號「ANT」在 Nasdaq 開始交易，11-20 官方公告超額配售權全額行使，發行上修至 1,127,000,000 股，結算毛額約 $935 億美元、Anthropic 實收約 $916 億美元，為史上規模最大 IPO；上市後賣壓持續擴大，11-24 股價正式跌破發行價 $83 為掛牌以來首次，11-25 續跌至 $74（Forbes 稱該波下跌達 33%），11-27 全面收復發行價，**12-01 持續站穩發行價之上後，漲勢規模據 Bloomberg 估算已達約 $5,000 億**，Yahoo Finance 稱正逼近歷史高點（12-02），**12-21 正式納入 Nasdaq-100**。五格表、S-1 揭露、結算細節見 [[topics/anthropic-ipo]]。
+**一句結論：** Anthropic 已於 2026-11-19 以每股 $83 在 Nasdaq 掛牌（代號 ANT），12-21 納入 Nasdaq-100。定價、結算、股價大事與最新收盤價只記在 [[topics/anthropic-ipo#上市走到哪一格]]；還沒發生的日期（首份財報、鎖定期到期）只列在 [[topics/market-signals#接下來要盯的事件]]。
 
 ---
 
@@ -79,9 +79,9 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
-| [[topics/anthropic-ipo]] | 上市走到哪、S-1 寫了多少營收和虧損、這些數字是誰說的 | 2026-12-21 |
+| [[topics/anthropic-ipo]] | 上市走到哪、掛牌後股價大事、S-1 寫了多少營收和虧損、這些數字是誰說的 | 2026-12-23 |
 | [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-21 |
-| [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-21 |
+| [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-22 |
 
 #### 算力與資金從哪來
 這一節現在在 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]。
@@ -143,14 +143,9 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 ### 2026-12
 
-- **[公司動態，僅標題可用] Oncodaily（2026-12-19）：Anthropic 推出「Claude Conjectures」計畫，承諾投入 $1 億美元資助 AI 驅動科學發現研究**（細節未載）（Google News/Oncodaily）
-- **[公司動態，僅標題可用] Futurism（2026-12-18）：報導稱 Anthropic 內部大量部署 AI agent 處理行政流程，卻造成內部作業卡關、效率不升反降**：承接 12-15 Tom's Hardware 記錄之內部 agent 數量已達員工 8 倍（約 4.3 萬個）；具體案例與規模均未見報導（Google News/Futurism）
-- **[公司動態，僅標題可用] The Guardian（2026-12-18）：Anthropic 英國員工去年平均薪酬達 120 萬英鎊**：統計基準、涵蓋職類與人數均未見報導（Google News/The Guardian）
 - **[公司動態] Gizmodo（2026-12-18）：Anthropic 員工 Greg Feingold 在社群媒體釋出導演 Werner Herzog 造訪受訪片段，遭質疑經篩選未完整公開**：Herzog 本人實際發言內容未見完整報導（Gizmodo；Hacker News 11 分）
-- **[公司動態，僅標題可用] Tom's Hardware（2026-12-15）：Anthropic 內部 AI agent 數量已達員工 8 倍、累計約 4.3 萬個，稱可把原本需數年的專案壓縮至數月完成、內部訊息 99% 由 agent 產生**：統計方法與涵蓋範圍均未見報導（Google News/Tom's Hardware）
 - **[公司動態] Anthropic（2026-12-15）：發布 12 月版 Economic Index 主題報告「Undercurrents」**：AI 曝險最高的四分之一產業勞動生產力年化成長比其他產業快 6 個百分點，曝險高低職缺間的失業率與薪資差距疫情後維持穩定、未見拉開（Anthropic；Hacker News 47 分，2026-12-16）
 - **[公司動態] Anthropic Institute（2026-12-10，HN 71 分）：公布涵蓋 49 萬人的全球意見調查，全球最多人要求更安全的 AI、低收入國家最多人要更好的近用性**：北美、歐洲與東亞把安全放第一，非洲與拉丁美洲把近用性放第一；撒哈拉以南非洲認為 AI 太貴的比例是北美的四倍（[Anthropic Institute](https://institute.anthropic.com/your-thoughts-on-ai/)；Hacker News）
-- **[公司動態，僅標題可用] Business Insider（2026-12-09）：Anthropic 內部籌組自研機器人團隊，相關招募職缺曝光後即被下架**：具體產品方向、團隊規模與時程均未見報導（Google News/Business Insider）
 - **[公司動態] Anthropic（2026-12-07）：官方發布社會科學研究者使用 Claude Code 的隨機對照研究**：樣本、數字與限制見 [[topics/enterprise-cost-management]]「花了換到什麼」小節（Anthropic）
 - **[公司動態] Anthropic（2026-12-02）：公開涵蓋 2,000 名使用者的幸福感研究**：意圖明確使用 Claude 者幸福感較高，整體使用者與非 AI 使用者相當；Al Jazeera、Anadolu Ajansı 同日跟進報導（Google News/Anthropic；Google News/Al Jazeera；Google News/Anadolu Ajansı）
 - **[公司動態] Reuters（2026-12-03）：Anthropic 計畫 2027 年初在印度設立應用型前沿 AI 實驗室**：具體地點、人力規模與招募計畫未見報導（Google News/Reuters）
