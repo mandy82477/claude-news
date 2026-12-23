@@ -32,7 +32,7 @@ description: 讀取今日日報並更新 wiki 知識庫。每天聚合器執行�
 | 轉知待接手 | `python scripts/pending_handoffs.py list` | 依目標記者分組，附在對應記者訊息的「轉知待接手」區塊；無則寫「無」 |
 
 - 日報只留讀者要讀的重點，wiki 是沉澱層，要考慮全部原料。收不收由各類別記者依自己的門檻判斷：**不收可以，沒看過不行**。
-- 懸置命中的「開發實務」組隨 4b 附給開發實務記者，「投資分析」組隨 4c 附給投資分析記者；輸出沒有這一組就寫「無」（「無命中記者」一行不列投資分析，不能拿它判斷）。語法規格見 `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」節。
+- 懸置命中的「投資分析」組隨 4c 附給投資分析記者；輸出沒有這一組就寫「無」（「無命中記者」一行不列投資分析，不能拿它判斷）。語法規格見 `.claude/reporter-rules/daily-contracts.md`「懸置標記語法」節。
 - 轉知帳本是 `data/pending-handoffs.jsonl`，主編端的登帳與結案見 `.claude/skills/wiki-ingest/references/checklist.md`。
 
 同時讀取：
@@ -70,7 +70,7 @@ python scripts/build_ingest_packets.py --date TARGET_DATE --routing data/ingest-
 
 ### 3. 派工（Agent tool）
 
-- **派給誰**：六類中每個有條目的類別各一位記者（`開發實務.md` 不在這一步派，見 4b），同批加派分類複核記者覆核 `排除.md`（當日排除 0 則則不派，完成摘要記「排除 0 則，未派複核」）。多個呼叫在同一訊息中同時發出。
+- **派給誰**：六類中每個有條目的類別各一位記者（`開發實務.md` 不派，見 4b），同批加派分類複核記者覆核 `排除.md`（當日排除 0 則則不派，完成摘要記「排除 0 則，未派複核」）。多個呼叫在同一訊息中同時發出。
 - **怎麼派**：每個呼叫一律 `subagent_type: "general-purpose"` + 明寫 `model`（未指定會繼承主 session 模型，`.claude/hooks/guard_roles.py` 會擋）。
 - **誰來派**：派工者必須是最上層 session（本機主 session 或雲端頂層），不由背景 agent 代派，否則收不到完成通知。Agent 工具有 `run_in_background` 參數時明寫 `false`；沒有這個參數時等完成通知即可。
 - **prompt**：條目節錄＝貼入 `data/ingest-packets/TARGET_DATE/<類別>.md` 全文（切份者依序貼齊，每份末行 `END` 都要在）。模板與複核記者的 prompt（「3b」）照 `.claude/skills/wiki-ingest/references/dispatch.md` 逐字派。
@@ -87,31 +87,32 @@ python scripts/build_ingest_packets.py --date TARGET_DATE --routing data/ingest-
 
 ### 4. 彙整共用檔案（主編）
 
-收到所有記者回報後，把六記者（與 4c 投資分析記者）每份回報的最終訊息原文存成 `data/ingest-packets/TARGET_DATE/reports/<類別>.md`，跑收報腳本：
+收到所有記者回報後，把六記者（與 4c 投資分析記者）每份回報的最終訊息原文存成 `data/ingest-packets/TARGET_DATE/reports/<類別>.md`，跑收報腳本與只有標題閘：
 
 ```
 python scripts/collect_reporter_reports.py --date TARGET_DATE data/ingest-packets/TARGET_DATE/reports/
+python scripts/check_title_only_writes.py --date TARGET_DATE
 ```
+
+第二支紅＝有記者把派工包標「可讀內文：無」的條目寫進了 wiki：退回該記者拿掉那一行與那筆歸因，綠了才 `--apply`。
 
 預設只印不寫：待 append 的歸因行、轉知 close 指令、open 指令草稿、未回應清單（包裡有、回報沒提到的 URL）與 log 條目骨架。看過警示與未回應清單、該追問的追問完，加 `--apply` 重跑才 append `data/source_attribution.jsonl` 並執行 close。分類複核記者的判定走步驟 3b，不放進此夾。
 
 接著統一更新共用檔案：`wiki/feature-radar.md`、`wiki/index.md`、`wiki/log.md`、`data/source_attribution.jsonl`、`data/pending-handoffs.jsonl`，以及視情況更新 `wiki/overview.md`。逐檔寫入規則見 `.claude/skills/wiki-ingest/references/checklist.md`。
 
-### 4b. devpractice 沉澱派工（主編）
+### 4b. 開發實務：每週整併，不每日派工
 
-彙整完成後才派，因為開發實務記者吃的是其他記者寫進 wiki 的新增行。派法同步驟 3，prompt 首段見 `.claude/skills/wiki-ingest/references/dispatch.md`；當日派工包目錄 `data/ingest-packets/TARGET_DATE/` 裡有 `開發實務.md`（官方使用指南條目）時，首段之後貼入該包全文。
-
-收報後：回報存進步驟 4 的 `reports/` 夾並重跑收報腳本落帳；把「候選 N 筆／本日無候選；手冊寫入 M 則」記入 log.md 本次 ingest 紀錄一行 `devpractice 沉澱：…`；`data/devpractice-candidates.jsonl` 與 `data/devpractice_state.json` 併入收尾 commit（不 commit 會讓下一輪的 diff 基準線斷掉）。
+當日的 `開發實務.md` 包與懸置命中的「開發實務」組都不派；開發實務記者在 `/wiki-lint` 5f 週彙整時自己讀（`.claude/reporter-rules/devpractice/weekly.md`）。
 
 ### 4c. market 判讀派工（主編）
 
-與 4b 同批派出，可並行。投資分析記者不吃分類路由，吃當日日報本身，但判讀要 wikilink 指向已定稿的事實頁，所以也排在彙整之後。派法同步驟 3，prompt 首段見 `.claude/skills/wiki-ingest/references/dispatch.md`，其後依序貼入 `data/ingest-packets/TARGET_DATE/` 六類包檔全文（不另篩），最後附「待查證命中」（步驟 1 scan 輸出的 `[投資分析]` 組）與「轉知待接手」（`pending_handoffs.py list` 的「→ 投資分析 記者」組）兩區塊，無則各寫「無」。
+彙整完成後才派。投資分析記者不吃分類路由，吃當日日報本身，但判讀要 wikilink 指向已定稿的事實頁，所以也排在彙整之後。派法同步驟 3，prompt 首段見 `.claude/skills/wiki-ingest/references/dispatch.md`，其後依序貼入 `data/ingest-packets/TARGET_DATE/` 六類包檔全文（不另篩），最後附「待查證命中」（步驟 1 scan 輸出的 `[投資分析]` 組）與「轉知待接手」（`pending_handoffs.py list` 的「→ 投資分析 記者」組）兩區塊，無則各寫「無」。
 
 收報後：把「判讀 N 則／本日無訊號」記入 log.md 本次 ingest 紀錄一行 `market 判讀：…`；回報存進 `reports/` 夾後照步驟 4 跑收報腳本落帳（slug 用該則日報條目的來源，不是 `user-query`）。
 
 ### 4½. 內容閘（主編）
 
-4、4b、4c 全部寫完後、步驟 5 之前跑：
+4、4c 全部寫完後、步驟 5 之前跑：
 
 ```
 python scripts/ingest_gate.py --date TARGET_DATE

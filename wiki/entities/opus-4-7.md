@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "active（Legacy）"
 domain: "🤖 模型"
-last_updated: "2026-10-03"
+last_updated: "2026-12-23"
 last_news_update: "2026-08-27"
 status_main: "active"
 days_since_news: 118
@@ -30,15 +30,29 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（Legacy）
 **領域：** 🤖 模型
 **首次出現：** 2026-04-24
-**最後更新：** 2026-10-03
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-08-27
 
-> **最新能力觀察**（2026-08-27，前代 Opus 4.6）
-> TechRepublic 報導稱**前代 Opus 4.6**（非本頁 Opus 4.7）在測試中發現一個健身房 API 的安全瑕疵，並在 10 次測試中有 9 次成功利用該瑕疵；本頁僅記能力面意涵，安全事件本身詳見 [[topics/ai-agent-safety]]（另見下方「已知問題與爭議」）。既有已知問題（XML tool-use 格式混入 JSON tool call，07-18 回報）仍未修復，詳見下方。
+> **已是舊代**（2026-12-23）
+> Opus 4.7 官方列為 Legacy，現行 Opus 是 [[entities/opus-5-6|Opus 5.6]]；新專案不選。本頁以下是它當現行模型時的紀錄。
 
 ---
 
 ## 現況
+
+Opus 4.7 已是舊代：先後被 Opus 4.8、Opus 5、Opus 5.5 取代，新專案請看 [[entities/opus-5-6|Opus 5.6]]。
+
+| 你會問 | 答案 |
+|---|---|
+| 還能不能用 | 可以，官方列為 Legacy；退役日本頁未載，以官方棄用頁為準 |
+| 該換到哪 | 現行世代是 [[entities/opus-5-6\|Opus 5.6]]；中間各代見 [[entities/opus-5-6#這一族的前幾代]] |
+| 多少錢 | 本頁未載，見 [[entities/pricing]] |
+| 模型 ID | 本頁未載，以官方模型總覽頁為準 |
+| 換過去會壞什麼 | 從 4.7 這一代起換了新 tokenizer，往後各代沿用；逐代的破壞性變更見各代頁的「你現在拿到的是什麼」|
+
+本頁以下是 Opus 4.7 當現行模型時（2026-04 到 08）留下的紀錄，標「仍存在」的條目是當時的狀態，之後沒有再查證。
+
+### 發布時的背景
 
 **當前狀態：** 已被 Opus 4.8 / Fable 5 取代，現為第三階旗艦；agentic coding 場景仍有口碑，一般對話評價分歧。
 

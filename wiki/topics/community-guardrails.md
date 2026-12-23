@@ -3,7 +3,7 @@ page: "topics/community-guardrails"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-17"
 status_main: "ongoing"
 days_since_news: 6
@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 6
-inbound_links: 20
+inbound_links: 21
 attribution_count: 27
 attribution_last: "2026-12-17"
 top_source: "github"
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-17
 
-> **規格驅動開發添「想法到路線圖」前置流程：ProjectArchitect**（2026-12-17）
-> Druthulu/ProjectArchitect 把從模糊想法到產出路線圖、到完成專案的流程固定成步驟，510 星。
+> **一則只有星數的新工具移出本頁，最新一則是 Elephant-Goldfish 規格覆核**（2026-12-23）
+> ProjectArchitect 只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。留在本頁最新的一則是 12 月 11 日的 Elephant-Goldfish：掌握完整脈絡的 agent 寫規格，再交給多個沒看過討論的全新 agent 只靠規格覆核，寫不出來就代表規格不完整。
 
 ---
 
@@ -47,13 +47,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-- **強制勝過建議**：規則寫進 CLAUDE.md 只是提醒，邊界要放在 hook、CI 或部署閘這類 agent 改不到的地方。
+規則怎麼從建議變強制寫在 [[topics/coding-workflow-guide#4. 實際動手寫 — 錯誤何時被攔]]，產出誰來審寫在 [[topics/coding-workflow-guide#5. Code review — 該用哪個入口，怎麼審得起]]，怎麼擋「說做完了其實沒做」寫在 [[topics/coding-workflow-guide#6. 測試與上線 — 怎麼讓它自己驗完再交給你]] 與 [[topics/coding-workflow-guide#9. 除錯 — 怎麼知道它真的做了]]。本頁只留逐則證據。
+
+**逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
 - **把關分兩型**：檢查型事後比對、不擋；強制型直接擋或回滾。檢查器若和 agent 同處一個環境，agent 可能動到檢查本身（見下方「把關層彙整」）。
 - **審查有方向性**：跨模型互審不是對稱的，Claude 審 Codex 有效、反向反而變差（見下方「查證備註」）。
 - **「完成」開始由 agent 以外的一層判定**：2026-11-02 一天四則（測試閘、judge model、獨立複核、規格對照），11-12 claim-check 再加一個 Stop hook，agent 宣稱「fixed」卻沒有成功執行紀錄就退回一次補證據
   - 作者實測 406 則宣告中 0.2.0 擋 86 則、0.3.0 擋 2 則，皆單一作者、無第二方採用回報。11-15 另有兩則延伸：code-review-gate-skill 用四道獨立探針加 JSON 合併關卡決定 PR 能否過，Innei/ryugi 讓設計稿與驗證報告可留言並送回 agent
   - 同樣單一作者、無採用回報
-- **你的選項：** 先把「必須遵守」的規則從 CLAUDE.md 搬到 hook；多 agent 的產出至少配一個只能讀、不能改的審查者；想擋「假完成」可試 Stop hook，但只當輔助，因為它只擋一次。
 
 **機制細節**
 - **Hooks 與自動化**：Stop Hook 要求可驗證完成證明；Pre-completion Hook 防模糊結束；hooks 可感知 agent 活躍狀態驅動環境副作用（螢幕喚醒、實體燈光顏色，見 Adrafinil、氛圍狀態燈）；backtick 跳出雙引號觸發腳本自我呼叫事故，促成把已知錯誤從筆記改寫為 PreToolUse hook（11-28）
@@ -103,15 +104,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
-
-#### Druthulu/ProjectArchitect：Claude Code 工作流，把「想法→路線圖→完成專案」固定成可依循步驟（2026-12-17）
-
-- **主線：** —
-- **核心模式：** Claude Code 工作流工具，把從模糊想法到產出路線圖、再到完成專案的流程固定成一套可依循的步驟；GitHub Search 510 星。
-- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、Innei/ryugi、Elephant-Goldfish Model 等，[[topics/community-guardrails#2026-12]]）一個「從模糊想法產出路線圖」的前置階段取向——既有做法多從已有規格開始驗證或覆核，本則把規格產生本身也框進固定流程；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（510★），無 forks／issues／近期 commit 佐證可查，未另行查證；GitHub 描述僅一句話，固定步驟的具體內容與是否有驗收機制未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/Druthulu/ProjectArchitect)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，描述僅標題層級，尚無第三方採用或複現數據）
 
 #### Elephant-Goldfish Model：Google 內部規格驗證法——全脈絡 agent 寫規格，多個無對話記憶的 fresh agent 單靠規格分五階段覆核（2026-12-11）
 

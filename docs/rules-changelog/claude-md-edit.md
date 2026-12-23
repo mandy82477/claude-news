@@ -36,3 +36,15 @@ weekly-report 契約表的右欄指著 `check_weekly_ledger.py` 已改名的 `HE
 規則總字數 328,170 → 322,280。變短的五個檔（`.claude/reporter-rules/commercial/pages.md`、`.claude/reporter-rules/models/pages.md` 等）在 `docs/rule-budget.json` 的上限同步調低；功能、人物、投資三組的規則因為要寫新檢查的用法而淨增，仍在上限內。
 
 整合時由主編處理的跨組事項：人物規則「只有標題不算實質更新」與 `scripts/build_reader_digest.py` 的當日 callout 涵蓋檢查會相撞，改成只有標題的條目不報來源歸因、不動「最後新聞更新」；`.claude/skills/wiki-lint-sweeps/references/sweeps.md` 與 `.claude/agents/wiki-reporter-safety-policy.md` 仍寫著已刪除的滿載、補位與攻防紀錄，已對齊。
+
+## 2026-12-24（選材與分頁會議的落實）
+
+九位記者檢討選材與分頁後，使用者同意落實共識，分六組實作。裁決：有期限或會壞程式的變更全站只有 `wiki/feature-radar.md`「⏰ 倒數中」一張表；「護欄會擋哪些正當工作」由 `wiki/topics/claude-research-use-restrictions.md` 擴成單一頁，安全政策部門維護；上市已發生的事實只寫 `wiki/topics/anthropic-ipo.md`，行事曆只寫投資母頁；同一件事只記一行、只有標題的不寫進 wiki；社群做法子頁的新節點要有數字、使用回饋或機制三者之一；開發實務改每週整併，不每日派工；模型頁改用同一版型（`## 現況` 速答表六列）。
+
+使用者裁決保留：人物頁全部保留、`wiki/topics/ai-talent-flow.md` 範圍不收窄、股價素材不在上游排除（投資區是為了買賣股票）。
+
+「只有標題不寫」先前沒被執行的原因：派工包把這類條目寫成「以標題判讀」、`.claude/reporter-rules/shared.md` 給了「（僅標題）」的合法寫法、沒有檢查。改成派工包標「可讀內文：無」，`scripts/check_title_only_writes.py` 在收報時擋（2026-12-24 起；專頁定向條目與投資分析記者不擋）。同一句條文只留在 `.claude/reporter-rules/shared.md`，安全政策與社群規則裡的重複句刪除。
+
+新增或加強的檢查：`scripts/check_title_only_writes.py`、`scripts/check_model_comparison.py`（各模型頁速答表齊全且模型 ID 一致）、`scripts/check_market_pages.py`（母頁與教材頁不寫收盤價）、`scripts/check_distill_backlog.py`（GitHub Search 來源的節點須標依據）、`scripts/check_devpractice_guide.py`（tools 頁症狀句逐字對手冊主表）、`scripts/check_feature_radar.py`（倒數表日期加粗，到期掃描才看得到）。
+
+未清的尾巴：開發實務候選帳本與 `.claude/reporter-rules/devpractice/daily.md` 仍留檔（`scripts/check_devpractice_state.py`、`scripts/devpractice_diff.py`、`.claude/skills/web-publish/SKILL.md` 的 git add 清單還依賴它）。

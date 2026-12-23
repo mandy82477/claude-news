@@ -6,6 +6,7 @@
 
 > **本日熱度更新**（2026-12-23）
 > 新增 1 條：Resumable Messages（Messages API beta，anthropic-sdk-python v2.25.0／sdk-typescript 同步，`BetaAutoResumeMiddleware` 讓長時間 API 回應中斷後可接續，不必整段重送，🔥、⏳ 觀望）。既有條目：`/eval-builder` 官方 Changelog 今日補上具體操作細節（原僅標題可用），文字已同步補在條目細節區，熱度／試用價值不變。熱度皆僅 🔥，「⭐ 現在值得跟的三件」維持 Fable 5.2／Mythos 5.2、Personal Finance、Code Mode 三格不動（Opus 5.6、Claude Ship 熱度雖高，試用價值仍是 ⏳ 觀望，暫不換補）。⏰ 倒數中：`/advisor` 一列補上官方今日確認的確切日期 2027-01-05（原僅標「2027-01」）。
+> 同日回補官方 API 平台發行說明 12-09～12-22 本站先前沒收到的項目，新增 5 條（皆 🔥）：Claude API TLS 憑證改用 P-384（日後將要求 TLS 1.3，官方未給日期）、Thinking titles（beta）、Rust SDK（公開測試）、Sign in with Claude（beta）、Messages API async tools；既有三條補事實：MCP 工具回傳圖片要帶 `mcp-client-2026-11-21` beta header、Resumable Messages 要帶 `resumption-2026-10-08`、OpenTelemetry 匯出 12-16 轉正式發布。⏰ 倒數中改為全站唯一一張按日期排的期限表，新增 Sonnet 4.6 退役、TLS 1.3、Managed Agents 受限沙箱三列與一列模型升級風險指路。
 
 > **本日熱度更新**（2026-12-22）
 > 新增 8 條，今日最大一批：Claude Opus 5.6／Claude Sonnet 5.6 正式發布（🔥🔥🔥🔥🔥／🔥🔥🔥，⏳ 觀望，剛發布資料不足）；同批三項 API 破壞性變更——Sonnet 5.6 thinking 恆常開啟、Opus 5.6 預設要求 data retention（皆 🔥、⚡ 有條件推薦）、anthropic SDK TypeScript／Python 同步發布（🔥🔥、⏳ 觀望）；另附 Claude 3D Builds（beta，🔥🔥、⏳ 觀望）、Claude Duet 可選模型與 effort 等級（🔥、⏳ 觀望）、Claude Code `/big-bets`／`/desktop` 新指令（🔥、⏳ 觀望）。「⭐ 現在值得跟的三件」：Opus 5.6 熱度已達 🔥🔥🔥🔥🔥，但試用價值僅 ⏳ 觀望，不到 ✅／⚡，不進候選池，三格維持不動。
@@ -80,14 +81,18 @@
 | **Sonnet 5.6：Thinking 恆常開啟**（⚠️ 破壞性變更，thinking.type: between_tools 回 400，須改 adaptive） | 2026-12-21 | 🔥 | ⚡ 有條件推薦 | 正式發布（破壞性變更） |
 | **Opus 5.6：預設要求 data retention**（⚠️ 破壞性變更，ZDR 帳號不符資格會直接回錯誤） | 2026-12-21 | 🔥 | ⚡ 有條件推薦 | 正式發布（破壞性變更） |
 | **anthropic SDK TS sdk-v1.24.0／Python v2.24.0**（新增 Opus 5.6／Sonnet 5.6 常數；⚠️ 刪除 Admin API 金鑰 endpoint、多個回應棄用 id） | 2026-12-21 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
+| **Thinking titles**（Messages API beta，Claude 4 以後模型；thinking.display 設 "titles"＋beta header，串流時顯示 Claude 正在想什麼的短狀態列） | 2026-12-21 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude 3D Builds**（beta，文字／照片／草圖／CAD 生成 3D 模型，可模擬測試並匯出 STL／3MF／STEP） | 2026-12-21 | 🔥🔥 | ⏳ 觀望 | Beta |
 | **Claude Duet：選擇模型與 effort 等級**（Pro／Max／Ultra／Team，設定裡指定） | 2026-12-21 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Motion**（Team／Enterprise，`/motion` 把圖表/文字/圖形/圖片轉動畫） | 2026-12-17 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code `/advisor` 宣布棄用時程**（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉） | 2026-12-20 | 🔥 | ⏳ 觀望 | 官方公告（尚未生效） |
-| **MCP 工具結果支援圖片**（Messages API beta，Claude 直接讀取 MCP 連接器回傳的圖片） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
+| **MCP 工具結果支援圖片**（Messages API beta，帶 beta header mcp-client-2026-11-21，Claude 直接讀取 MCP 連接器回傳的圖片） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude API TLS 憑證改用 P-384**（只會 TLS 1.2 又不支援 P-384 的用戶端或 proxy 要改；API 日後將要求 TLS 1.3，官方未給日期） | 2026-12-18 | 🔥 | ⚡ 有條件推薦 | 官方公告（憑證更換中） |
 | **Claude Code：self-hosted Agent Proxy**（自架 runner 的 session 存取內部 API／工具不需交出真實憑證） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
 | **Quick Write**（Claude Desktop beta，macOS／Windows／Linux X11 口述打字，Free／Pro／Max／Ultra） | 2026-12-17 | 🔥🔥🔥 | ⏳ 觀望 | Beta |
 | **Claude Code v2.1.352**（/code-review --stack、MCP 單參數 deny/ask、pluginRedirects，112 項更新） | 2026-12-17 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Rust SDK**（Claude API 官方 Rust SDK，`cargo add anthropic`；1.0 前小版本可能含破壞性變更） | 2026-12-16 | 🔥 | ⏳ 觀望 | Beta（公開測試） |
+| **Sign in with Claude**（讓你的 connector、app 或網站的使用者用 Claude 帳號註冊／登入；Console 可自助建立登入 app） | 2026-12-16 | 🔥 | ⏳ 觀望 | Beta |
 | **Model router**（Claude Enterprise beta，Organization settings > Models 開啟 Auto） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
 | **MCP Tasks**（Claude Managed Agents beta，async_tools 設 {"type": "enabled"}，最長 24 小時背景任務） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code `/buddy` 限時回歸**（4 月下架的終端機小生物，Pro／Max／Ultra 可用到 2027-01-03） | 2026-12-15 | 🔥🔥🔥 | ⚡ 有條件推薦 | 限時開放 |
@@ -103,6 +108,7 @@
 | **Claude Desktop 依 Cowork project tag 查用量**（beta，限第三方雲端部署的管理員） | 2026-12-10 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Explore**（同事／公開分享的 artifacts 瀏覽與複製頁，Team／Enterprise 有專屬頁；Enterprise 預設關閉，EU／UK 不開放公開頁） | 2026-12-09 | 🔥🔥🔥 | ⚡ 有條件推薦 | Beta（Web／Desktop） |
 | **Claude Code v2.1.341**（customHeadersHelper 自訂 HTTP header 設定＋auto mode session 啟動修復） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **Messages API async tools**（慢的工具呼叫先回 status "running"，Claude 繼續工作，結果好了再送；需宣告 wait 工具） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Security Center**（Enterprise Owner 檢視 chat／Cowork／Claude Code 安全設定） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.340**（self-hosted runner 帳單變更＋lockedEffortLevel＋Code Mode 逾時延長，headless/排程跑 mv 需補允許規則） | 2026-12-08 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude mcp add --web`**（終端機新增遠端 MCP 連接器，僅付費方案；v2.1.335） | 2026-12-03 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -132,7 +138,7 @@
 | **Code Review（GitHub App）正式發布（GA）**（PR 審查，$50,000 點數方案，官方文件新增 6 頁） | 2026-10-15 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Messages API speed 參數＋usage-tier**（anthropic-sdk-python v1.15.0／typescript sdk-v0.135.0） | 2026-10-15 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **無人值守重試逾時上限**（`CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS`，v2.1.301） | 2026-10-15 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude API 原生 OpenTelemetry Tracing**（SDK 自動建立/匯出 span，免改程式碼；vertex-sdk v0.21.0／python v1.14.0） | 2026-10-14 | 🔥 | ⚡ 有條件推薦 | Beta（公開測試） |
+| **Claude API 原生 OpenTelemetry Tracing**（SDK 自動建立/匯出 span，免改程式碼；vertex-sdk v0.21.0／python v1.14.0） | 2026-10-14 | 🔥 | ⚡ 有條件推薦 | 正式發布（2026-12-16 脫離 beta） |
 | **Claude Code v2.1.300**（mods 新 hook 與 `virtualText`；OTel 快取拆分與 GenAI 屬性；`/advisor`，AWS 通道） | 2026-10-14 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code 停用 @ 檔案提及自動讀取內容**（v2.1.299，`CLAUDE_CODE_DISABLE_FILE_MENTIONS`，只取路徑不灌入內容） | 2026-10-14 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude apps gateway Code 分頁政策鍵**（v2.1.296，`managed.policies[].code` 比照 `cli` 政策套用到 Desktop Code 分頁） | 2026-10-09 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -274,11 +280,18 @@
 
 ## ⏰ 倒數中
 
+全站只有這一張「哪一天之前要改什麼」的表，不分起因是安全、模型還是 API，照日期由近到遠排；官方沒給日期的排在最後，並寫明「官方未給日期」。Claude Code 升版會遇到的門檻不在這裡，看下一節的階梯表。
+
 | 日期 | 事件 | 到期後 | 你該做的決定 |
 |------|------|--------|------|
-| 2027-01-05 | `/advisor` 棄用並開始關閉（[官方 Changelog](https://claude.com/changelog/claude-code-advisor-turns-off-by-default)，2026-12-23 查證確切日期；經 Anthropic 自家 API／App 使用時 CLI、Desktop 同步切換） | advisor 關閉，不再由第二模型給建議 | 改用 `/model` 選單一強模型；確需續用者設 `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1`（需 v2.1.353+） |
-| 2027-02-16 | auto mode 改僅接受伺服器端安全檢查，用戶端檢查停止運作（[官方公告](https://claude.com/changelog/auto-mode-changes-february-16)，2026-12-18） | 未更新者 auto mode 功能可能受影響 | 升級 Claude Code ≥2.1.345、Claude Desktop ≥19.9903.1；自架 LLM gateway／proxy 的人需先向官方確認相容 |
-| 2027-01 | 舊版 QuickBooks connector 停用（[官方公告](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)，2026-12-11） | 舊 connector 無法再用 | 用 QuickBooks 記帳的人改切新版 Intuit QuickBooks 外掛，細節見 [[topics/anthropic-partnerships-compute]] |
+| **2027-01-05** | `/advisor` 棄用並開始關閉（[官方 Changelog](https://claude.com/changelog/claude-code-advisor-turns-off-by-default)，2026-12-23 查證確切日期；經 Anthropic 自家 API／App 使用時 CLI、Desktop 同步切換） | advisor 關閉，不再由第二模型給建議 | 改用 `/model` 選單一強模型；確需續用者設 `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1`（需 v2.1.353+） |
+| 2027-01（官方未給確切日） | 舊版 QuickBooks connector 停用（[官方公告](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)，2026-12-11） | 舊 connector 無法再用 | 用 QuickBooks 記帳的人改切新版 Intuit QuickBooks 外掛，細節見 [[topics/anthropic-partnerships-compute]] |
+| **2027-02-16** | auto mode 改僅接受伺服器端安全檢查，用戶端檢查停止運作（[官方公告](https://claude.com/changelog/auto-mode-changes-february-16)，2026-12-18） | 未更新者 auto mode 功能可能受影響 | 升級 Claude Code ≥2.1.345、Claude Desktop ≥19.9903.1；自架 LLM gateway／proxy 的人需先向官方確認相容 |
+| **2027-02-17** | Sonnet 4.6（API）最早在這天退役（官方棄用頁，2026-12-12 查證；chat／Cowork 選單已於 2026-12-08 下架） | 退役後 API 不再提供這個模型 | 還在用的舊對話、排程任務與寫死模型名的程式改選別的模型，見 [[topics/model-comparison#升級與退役風險]] |
+| **2027-02-28** | 已取得 Defense Access（資安防守方放行資格）的組織須符合新要求，包含抗釣魚的多因素驗證（官方說明中心，2026-12-19 查證） | 未符合者可能失去放行資格，資安工作又會被護欄擋下 | 有這項資格的團隊現在就確認登入方式；申請管道與各資格差別見 [[topics/claude-research-use-restrictions#防守方能申請什麼]] |
+| 官方未給日期 | Claude API 日後將要求 TLS 1.3；Claude API、Console、claude.ai 的 TLS 憑證現正改用 P-384 金鑰（[官方發行說明](https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates)，2026-12-18） | 只會 TLS 1.2 又不支援 P-384 的用戶端或 proxy，連線交握會失敗 | 多數用戶端不用改；用舊 TLS 設定的程式或公司 proxy 現在就啟用 TLS 1.3（官方建議）或 P-384，有釘選憑證的檢查釘選值 |
+| 官方未給日期（已開始分批生效） | Claude API 開始拒絕更多從 Managed Agents「限制網路存取」雲端沙箱發出的呼叫，例如帶別的組織 API key 或 token 的呼叫（[官方發行說明](https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls)，2026-12-15） | 這類呼叫回錯誤，逐批擴及各沙箱 | 在受限沙箱裡呼叫 Claude API 的人，照官方 [受限沙箱的 API 限制](https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls) 列的清單把呼叫搬走 |
+| 你換模型的那一刻 | 模型世代的破壞性變更沒有日期，改 `model` 參數時才生效：升 Opus 5.6／Sonnet 5.6 有四項，Fable 5.1 升 5.2 也有四項 | 舊程式可能回錯誤或行為改變 | 換之前逐項看 [[topics/model-comparison#升級與退役風險]] |
 
 > Sonnet 4.5（`claude-sonnet-4-5-20250929`）API 退役已生效並移出本表（2026-12-02 複查官方[模型棄役頁](https://platform.claude.com/docs/en/about-claude/model-deprecations)：Claude API／AWS 上 Claude Platform／Microsoft Foundry 均已於 2026-11-30 如期退役，請求該模型現已回 404；Bedrock 仍可用但列為 deprecated、自訂時程）；仍在用的人遷移至 `claude-sonnet-5-5`，詳見 [[entities/pricing]]。
 > 11-20 的 Claude Data Enterprise 預設開啟已生效並移出本表：官方文章（[來源](https://claude.com/resources/articles/sheets-whiteboards-data)，2026-11-21 複查）確認「turns on by default on November 20, 2026」如期發生，未延期；Whiteboards、Sheets 仍預設關，細節見 [[entities/claude-workspace-suite]]。
@@ -316,7 +329,10 @@
 
 **這張表不涵蓋什麼**
 
-- **CLI 之外**：anthropic-sdk-python v1.0.0（2026-08-20）把 client 升到 httpx2，影響的是用該 SDK 寫的整合程式碼，不是 CLI 升版本身。
+- **CLI 之外**：下面三項影響的是你寫的整合程式碼或基礎設施設定，不是 CLI 升版本身。
+  - anthropic-sdk-python v1.0.0（2026-08-20）把 client 升到 httpx2。
+  - 官方 Terraform provider 最新版（2026-12-15）把部分參數與屬性改成物件：照舊寫成字串會讓 `terraform plan` 停下；拿它跟字串比較不報錯，卻可能讓 Terraform 變更、刪除或新建資源。升級前看[官方發行說明](https://platform.claude.com/docs/en/release-notes/overview#terraform-provider-object-arguments)。
+  - Plugins API 2026-12-14 脫離 beta：不帶舊 beta header 的請求，回應裡 `content_scan.reason` 的值由連字號改成底線（如 `credential_exposure`），有比對這些值的程式先改（[官方發行說明](https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta)）。
 - **與版本無關的未修問題**：升不升版都在，而且各自只發生在特定產品或平台上，見 [[entities/claude-code]]「現在還沒修好的」。**上表你都對不上號、而且要升到的版本不超過 v2.1.352，版本面就沒有已知的東西擋著你升級；v2.1.353 之後尚未核對，升之前自己看一眼[官方 changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)。**
 - **其餘預設值改變**（2.1.217–219 巢狀子代理深度、2.1.218、2.1.221、2.1.224、2.1.229、2.1.251），以及 2.1.270 後只影響窄場景的變更（如 2.1.275 npm 來源外掛不再跑安裝腳本），見[官方 changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)。
 - **2.1.331 之後的窄場景**：2.1.339 起執行檔改 ahead-of-time 編譯，`BUN_INSPECT` 與多數 `BUN_OPTIONS` 被忽略；2.1.347–352 self-hosted runner 另有幾項調整，見 [[entities/claude-code-releases#現在該跟哪條]]。
@@ -337,7 +353,7 @@
 ### Resumable Messages（Messages API beta）
 **發布：** 2026-12-22（anthropic-sdk-python v2.25.0，同步 anthropic-sdk-typescript） | **狀態：** Beta
 
-**是什麼：** Messages API 新增 resumption 與 server timeout 支援，SDK 搭配新的 `BetaAutoResumeMiddleware`，讓長時間執行的 API 回應中斷後可從斷點接續，不必整段重送。
+**是什麼：** Messages API 新增 resumption 與 server timeout 支援，SDK 搭配新的 `BetaAutoResumeMiddleware`，讓長時間執行的 API 回應中斷後可從斷點接續，不必整段重送。回應停在 `max_tokens`、伺服器逾時或 `pause_turn` 時可能附一個 resumption token，用戶端把已完成的區塊連同 token 送回去，Claude 就從停下的地方繼續；請求要帶 beta header `resumption-2026-10-08`（[官方 API 平台發行說明](https://platform.claude.com/docs/en/release-notes/overview#resumption)）。
 
 **為何熱：** 官方 SDK Release 首發；同日 Google News 兩篇轉述報導（Unite.AI、remio，皆僅標題可用），尚無獨立實測或教學。
 
@@ -444,6 +460,25 @@ pip install anthropic==2.24.0
 
 ---
 
+### Thinking titles（Messages API beta）
+**發布：** 2026-12-21（[官方 API 平台發行說明](https://platform.claude.com/docs/en/release-notes/overview#thinking-titles)） | **狀態：** Beta
+
+**是什麼：** 串流回應時，Claude 思考期間送出一行行短狀態，告訴你的使用者它正在處理什麼；用來取代 thinking 摘要。Claude 4 以後的模型可用。
+
+**為何熱：** 目前只見官方發行說明與同日 SDK 版本說明，未見社群討論。
+
+**現在要試嗎：** 介面上靠 thinking 摘要顯示進度、又要升 Opus 5.6／Sonnet 5.6 的開發者值得試：這兩款的摘要改成思考結束後才送達（見 [[topics/model-comparison#升級與退役風險]]）。不顯示思考過程的應用用不到。
+
+**快速上手：**
+```
+串流請求帶 beta header thinking-display-titles-2026-12-01
+並把 thinking.display 設為 "titles"
+```
+
+**注意事項：** beta；只在串流請求有效。
+
+---
+
 ### Claude 3D Builds（beta）
 **發布：** 2026-12-21 | **狀態：** Beta
 
@@ -537,7 +572,7 @@ Claude Duet App → 設定 → 選擇模型與 effort 等級
 ---
 
 ### Claude 可直接讀懂 MCP 工具回傳的圖片
-**發布：** 2026-12-18（Claude Changelog／Help Center release notes） | **狀態：** Beta（Messages API）
+**發布：** 2026-12-18（Claude Changelog／[官方 API 平台發行說明](https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta)） | **狀態：** Beta（Messages API 的 MCP connector）
 
 **是什麼：** 遠端 MCP 伺服器上的工具若在結果中回傳圖片，Messages API 現在會把實際圖片內容交給 Claude，不再只收到「工具回傳了一張圖片」的文字描述。
 
@@ -547,10 +582,30 @@ Claude Duet App → 設定 → 選擇模型與 effort 等級
 
 **快速上手：**
 ```
-Beta，Messages API 呼叫端無需額外設定；MCP 伺服器端工具回傳圖片內容即可被 Claude 讀取
+請求帶 beta header mcp-client-2026-11-21
+MCP 工具回傳的圖片會交給 Claude，並出現在回應的 mcp_tool_result 區塊
 ```
 
-**注意事項：** 僅 Messages API beta，具體啟用旗標／header 官方未載；原本回傳純文字描述的行為是否保留未說明。
+**注意事項：** 僅 Messages API 的 MCP connector，beta；不帶上述 header 時的行為官方發行說明未說明。
+
+---
+
+### Claude API TLS 憑證改用 P-384，日後將要求 TLS 1.3
+**發布：** 2026-12-18（[官方 API 平台發行說明](https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates)） | **狀態：** 官方公告（憑證更換中）
+
+**是什麼：** Claude API、Claude Console 與 claude.ai 的 TLS 憑證正在改用 P-384 金鑰。官方說多數用戶端不用改；同一則公告預告 Claude API 日後會要求 TLS 1.3，但沒有給日期。
+
+**為何熱：** 目前只見官方發行說明，未見社群討論。
+
+**現在要試嗎：** 這不是可選功能。你的用戶端或公司 proxy 若還在用 TLS 1.2、又不支援 P-384，現在就要處理，否則連線交握會失敗；有做憑證釘選（pinning）的也要檢查。用官方 SDK、沒有自訂 TLS 設定的人多半不受影響。
+
+**快速上手：**
+```
+二選一：啟用 TLS 1.3（官方建議），或在 TLS 1.2 加上 P-384
+有釘選 Anthropic 憑證的：檢查釘選值
+```
+
+**注意事項：** TLS 1.3 成為必要條件的日期官方未給，已列入上方「⏰ 倒數中」持續追蹤；連不上時的排查見官方 [TLS handshake errors](https://platform.claude.com/docs/en/api/errors#tls-handshake-errors)。
 
 ---
 
@@ -741,6 +796,42 @@ Claude 手機 app → 對話中請 Claude 做一個主畫面 widget
 
 ---
 
+### Rust SDK（公開測試）
+**發布：** 2026-12-16（[官方 API 平台發行說明](https://platform.claude.com/docs/en/release-notes/overview#rust-sdk)） | **狀態：** Beta（公開測試）
+
+**是什麼：** Claude API 的官方 Rust SDK：有型別的請求與回應、串流、結構化輸出、重試、分頁與 OpenTelemetry 追蹤。除了直連 Claude API，也能接 Amazon Bedrock、Claude Platform on AWS、Google Cloud 上的 Claude 與 Microsoft Foundry。
+
+**為何熱：** 官方 Changelog 首發（2026-12-18 日報收錄），未見社群實測。
+
+**現在要試嗎：** 用 Rust 寫 Claude 應用、原本自己包 HTTP 請求的人可以試。要上生產環境的先等等：官方明說 1.0 之前的小版本可能含破壞性變更。
+
+**快速上手：**
+```
+cargo add anthropic
+```
+
+**注意事項：** 驗證可用 API key、Workload Identity Federation 或 `ant` CLI 的 profile；升小版本前先看變更說明。
+
+---
+
+### Sign in with Claude（beta）
+**發布：** 2026-12-16（[官方 API 平台發行說明](https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude)） | **狀態：** Beta
+
+**是什麼：** 讓你的 connector、app 或網站的使用者直接用自己的 Claude 帳號註冊或登入。同日起可在 Claude Console 自助建立登入用的 app，不必先申請存取。
+
+**為何熱：** 目前只見官方發行說明，未見社群討論。
+
+**現在要試嗎：** 做 connector 或想讓使用者帶 Claude 帳號進來的開發者可以先建一個測試；正式對外要先通過官方審查。
+
+**快速上手：**
+```
+Claude Console 建立登入 app → 最多加 10 位測試使用者試用 → 送出審查後發布
+```
+
+**注意事項：** beta；審查標準與所需時間官方發行說明未載，設定步驟見官方 [Set up and publish your sign-in app](https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-setup)。
+
+---
+
 ### Claude Code 桌面版：用語音通話跟 Claude 對話
 **發布：** 2026-12-15（官方文件新增說明） | **狀態：** Beta（Pro／Max／Ultra／Team）
 
@@ -881,6 +972,26 @@ Claude 網頁或桌面版 → Explore 頁 → 瀏覽團隊或公開分享的 art
 **快速上手：** 在設定中註冊 customHeadersHelper 指令，為每次模型請求動態產生自訂 HTTP header（如短期權杖）（官方 release notes 未附具體設定語法，僅能給出概念性用法，待官方文件補齊）
 
 **注意事項：** 官方 release notes 原文截斷，具體設定鍵名與可用 header 範圍未載；auto mode session 啟動修復細節未附；完整版本細節見 [[entities/claude-code-releases]]。
+
+---
+
+### Messages API async tools
+**發布：** 2026-12-09（[官方 API 平台發行說明](https://platform.claude.com/docs/en/release-notes/overview#async-tools)） | **狀態：** 正式發布
+
+**是什麼：** 工具執行很慢時，你的應用程式可以先回一個 `status` 為 `"running"` 的 `tool_result`，Claude 不必乾等、繼續做別的事，工具結果好了再送回去。Claude 在沒有別的事可做、只能等結果時，會呼叫新的 `wait` 工具。
+
+**為何熱：** 目前只見官方發行說明，未見社群討論。Managed Agents 也有同名的 beta 開關，見下方「MCP Tasks」條目。
+
+**現在要試嗎：** 自己用 Messages API 寫 agent、工具動輒跑幾分鐘（建置、測試、長查詢）的開發者可以試；工具都很快回來的應用不需要。
+
+**快速上手：**
+```
+在 tools 宣告新的 wait 工具
+慢的工具呼叫先回 tool_result（status: "running"），完成後再送結果
+用 Models API 讀 capabilities.async_tools.supported 確認模型支援
+```
+
+**注意事項：** 不是每個平台與模型都支援，清單見官方 [async tools 文件](https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools#availability-feature-support)；要拿到型別需升到最新版 SDK。
 
 ---
 
@@ -1388,7 +1499,7 @@ export CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS=600000   # 範例：10
 **注意事項：** 須先啟用 `CLAUDE_CODE_RETRY_WATCHDOG` 才有意義；單位與預設值官方原文未載。
 
 ### Claude API 原生 OpenTelemetry Tracing
-**發布：** 2026-10-14（anthropic-sdk-typescript vertex-sdk-v0.21.0／anthropic-sdk-python v1.14.0） | **狀態：** Public Beta
+**發布：** 2026-10-14（anthropic-sdk-typescript vertex-sdk-v0.21.0／anthropic-sdk-python v1.14.0） | **狀態：** 正式發布（2026-12-16 脫離 beta）
 
 **是什麼：** Claude API／SDK 原生支援 OpenTelemetry 追蹤——應用程式已註冊全域 tracer provider 時，SDK 升級後自動建立並匯出呼叫的 span，免改程式碼。
 
@@ -1403,7 +1514,7 @@ export CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS=600000   # 範例：10
 # 關閉：client 建構子帶 open_telemetry=False
 ```
 
-**注意事項：** 公開測試階段；需應用程式自行先註冊全域 tracer provider 才會生效；支援的 exporter 清單官方未列。
+**注意事項：** 需應用程式自行先註冊全域 tracer provider 才會生效；支援的 exporter 清單官方未列。平台端的 OpenTelemetry 匯出 2026-12-16 脫離 beta，telemetry destinations API 不必再帶 `telemetry-destinations-2026-08-11` beta header（[官方 API 平台發行說明](https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta)，從 beta 搬過來的步驟見該則連結）。另自 2026-12-09 起，Console 的 API key（含 Admin API key）只能查看與測試 telemetry destination，新增、修改、停用或刪除要改用 Console、以管理員登入 `ant` CLI，或服務帳戶的 `org:admin` token。
 
 ### Claude Code v2.1.300：Mods 擴充＋OpenTelemetry 屬性＋`/advisor`
 **發布：** 2026-10-14（v2.1.300） | **狀態：** 正式發布

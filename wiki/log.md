@@ -11041,3 +11041,13 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：結案 H-2808f9（功能）、H-7c8f36（商業）、H-5ddec0（社群）；新開 H-84ce9d（社群 → 功能，topics/official-community-gap 產品化矩陣評估）
 - devpractice 沉澱：候選 4 筆（feature-radar Sonnet 5.6 thinking 恆常開啟／Opus 5.6 data retention／SDK schema_enforcement_failed 三筆＋topics/community-integrations day50-dev/unrefuse 一筆），本日無手冊寫入（本次為補跑：上次 mark 基準線 0fd516d 落後於 12-18～12-22 已處理範圍，本輪逐頁核對 0fd516d..1840557 全部新增並確認無漏收後把基準線推進到 1840557；當日 `開發實務.md` 包內唯一條目因缺官方一手連結與發布日期，標 ⚠️ 需主編查證，查到來源後再派）
 - market 判讀：判讀 0 則／本日無新訊號（已檢視全部六類包約 100 則條目）；修正母頁 topics/market-signals「上市路線圖」第 8 步「納入指數」狀態欄遺漏翻成「已完成」，並移除「接下來要盯的事件」表已過去的指數納入列；Bloomberg「Nasdaq-100 納入後賣壓未歇」因僅單一標題、無第二家具名佐證，未開新判讀，改寫為 topics/market-signals-ipo「各線後續」一行，並在既有 2026-12-04 里程碑標記加註 `｜訊 2026-12-23`（未結案）
+
+## 2026-12-24 Query：選材與分頁會議的落實
+
+- **做法**：九位記者檢討選材與分頁是否符合本站宗旨，使用者同意落實共識後分六組實作。裁決與規則面的改動見 `docs/rules-changelog/claude-md-edit.md` 同日段。
+- **抓料**：API 平台發行說明的來源在網址搬家後連續 134 天回報正常卻 0 則，已修並加連續零產出警示；Google News 與 HN 的查詢詞改由 wiki 現有產品頁產生，另加股價與財報查詢。
+- **回補**：`feature-radar` 補 12-08～12-22 漏掉的 API 平台變更（TLS 憑證改 P-384、Thinking titles、Rust SDK、Sign in with Claude、Messages API async tools 等），更正「MCP 工具回傳圖片不需額外設定」（實際要帶 beta header）；「⏰ 倒數中」成為全站唯一的期限表，新增 Sonnet 4.6 API 退役、TLS 1.3、Defense Access 新要求等列。更早四個月的發行說明未回補。
+- **分頁**：`topics/claude-research-use-restrictions` 擴成「Claude 會擋哪些正當工作、被擋了怎麼辦」，收進資安頁的誤擋案例、防守方申請表與 Fable 的接手模型表；`topics/anthropic-ipo` 新增「掛牌後股價大事」，收盤價全站只寫這一處，補記 12-18 單日漲 12% 與 12-21 上市以來最大單日跌幅（日報未載跌幅與收盤價，照實寫未載）；模型頁改用同一版型（頁首速答表六列），Opus 5、Opus 4.8、Sonnet 5 縮短並把舊內容搬進各自的封存頁；`topics/model-task-leaderboard` 新增「綜合指數與頭對頭」。
+- **選材**：社群做法子頁 12-09 之後的 48 則新節點移出 35 則到 `topics/community-tech-patterns-archive`（只有星數、沒有數字、使用回饋或機制）；商業各頁 12-09 之後只有標題的時序刪 17 則；人物 17 頁清掉頁頂、現況與核心論述裡只有標題的 50 則；`entities/claude-code-known-issues` 把 60 條功能請求集中成獨立一組。開發實務改每週整併，不每日派工。
+- **留給之後**：人物頁「歷史記錄」裡 71 行只有標題的單行未清（全清會讓數頁近乎空白，待使用者裁決）；商業頁 12-09 以前只有標題的條目未清；安全政策三則帶待查證標記的只有標題條目（Cloud Wars、Jerusalem Post、Fender 後續）待主編查證結案；`entities/opus-4-7` 沒有封存頁所以未縮短；`entities/mythos` 兩句舊文互相矛盾（是否開放一般用戶）待查證；Opus 5.6 與 Fable 5.2 的兩個 65 分是否同一版指數未查證；開發實務候選帳本檔案仍在。
+

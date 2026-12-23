@@ -36,7 +36,7 @@
 | code review 該用哪個入口、一次多少錢（官方各入口的方案限制與計費；本庫刻意不推薦單一社群工具） | [[topics/coding-workflow-guide]] 第 5 段 |
 | 大型 codebase 的做法主線（並行／context／記憶／把關） | [[topics/community-large-codebase-workflow]] |
 | 多個 agent 怎麼分工、隔離，隔離之後誰先合併、誰驗收（官方三條路對照與缺口） | [[topics/community-multi-agent]] |
-| 跨 session 讓 Claude 記得專案脈絡（記憶、CLAUDE.md、context）：最常見的做法是什麼、收斂了沒 | [[topics/community-memory]]「目前結論」 |
+| 跨 session 讓 Claude 記得專案脈絡（記憶、CLAUDE.md、context）：最常見的做法是什麼、收斂了沒 | [[topics/coding-workflow-guide]]「東西該放哪一層」（各做法的證據在 [[topics/community-memory]]） |
 | 哪一層該放什麼：`CLAUDE.md`、`MEMORY.md`（auto memory）、規則檔——**官方**的分工與嚴格規則該放哪 | [[topics/coding-workflow-guide]] 第 1 段 |
 | 我想寫一個 skill：description 怎麼寫才會觸發、社群踩過哪些地雷 | [[topics/community-skills]]「慣例與地雷」 |
 
@@ -47,14 +47,14 @@
 | 頁面 | 類型 | 領域 | 狀態 | 摘要 |
 |------|------|------|------|------|
 | [[entities/sonnet-5-6]] | model | 🤖 模型 | active | Claude Sonnet 5.6：2026-12-21 與 Opus 5.6 同日發布，價格與前代相同（Simon Willison 確認）；是否接手 API 預設 ❓ |
-| [[entities/sonnet-5-5]] | model | 🤖 模型 | active | Claude Sonnet 5.5：2026-09-28 發布，取代 Sonnet 5 成為 API 預設 Sonnet，Terminal-Bench 4.0 由 10.3%→70.6%，牌價維持 $2/$10 |
+| [[entities/sonnet-5-5]] | model | 🤖 模型 | active | Claude Sonnet 5.5：2026-09-28 發布，牌價 $2/$10；12-21 新一代 [[entities/sonnet-5-6]] 已發布，該換到哪見頁首 |
 | [[entities/sonnet-5]] | model | 🤖 模型 | active（Legacy） | Claude Sonnet 5：曾為預設 Sonnet（v2.1.197 起），1M context，$2/$10；09-28 起由 [[entities/sonnet-5-5]] 接手預設地位　↳ 子故事：[[entities/sonnet-5-archive]] |
 | [[entities/haiku-5-5]] | model | 🤖 模型 | active | Claude Haiku 5.5：2026-10-07 發布，取代 Haiku 4.5，官方稱最便宜最快最具能力的小型模型，成本降約 75%；牌價 From $0.10/$0.50、1M context（已查實） |
 | [[entities/claude-science]] | product | 🛠️ 工具/功能 | beta | Claude Science：科學家專用桌面 app（公開 beta），可稽核 artifact、本機／HPC／雲端 VM 皆可跑；Anthropic 宣布自行開發藥物 |
 | [[entities/claude-explore]] | product | 🛠️ 工具/功能 | beta | Claude Explore：團隊與公開的 Claude artifacts 分享頁（beta，Web／Desktop），Enterprise 預設關閉、公開頁不含歐盟與英國 |
 | [[entities/claude-code]] | product | 🛠️ 工具/功能 | active | Claude Code 母頁：現在什麼沒修好、該跟哪版；已知問題、版本、功能用法各一子頁　↳ 子故事：[[entities/claude-code-archive]]、[[entities/claude-code-features]]、[[entities/claude-code-known-issues]]、[[entities/claude-code-releases]]、[[entities/claude-mods]] |
 | [[entities/opus-5-6]] | model | 🤖 模型 | active | Claude Opus 5.6：2026-12-21 發布，官方稱改進優於 Opus 5.5、價格相同；是否接手方案預設 ❓ |
-| [[entities/opus-5-5]] | model | 🤖 模型 | active | Claude Opus 5.5：2026-09-22 發布的現行 Opus，$4/$20、快取讀取 $0.20，官方稱多數工作追平 Fable 5.1；v2.1.280 起為 Claude Code 預設模型 |
+| [[entities/opus-5-5]] | model | 🤖 模型 | active | Claude Opus 5.5：2026-09-22 發布，$4/$20；12-21 新一代 [[entities/opus-5-6]] 已發布（是否接手預設官方未載），該換到哪見頁首 |
 | [[entities/opus-5]] | model | 🤖 模型 | active（Legacy） | Claude Opus 5：2026-09-22 起官方改列 Legacy 仍可用，$5/$25；預設 Opus 已由 [[entities/opus-5-5]] 接手　↳ 子故事：[[entities/opus-5-archive]] |
 | [[entities/opus-4-8]] | model | 🤖 模型 | active（Legacy） | Opus 4.8：SWE-bench Pro 69.2%、1M context、Fast Mode 1/3 費用；官方已列 Legacy、退役不早於 2027-05-28，建議遷移至 [[entities/opus-5]]　↳ 子故事：[[entities/opus-4-8-archive]] |
 | [[entities/opus-4-7]] | model | 🤖 模型 | active（Legacy）| Opus 4.7 發布細節、思考深度爭議、cache 問題 |
@@ -87,7 +87,7 @@
 | [[entities/cowork]] | product | 🛠️ 工具/功能 | active（09-17 起與聊天介面合併） | 與聊天介面合併為單一 Claude；同步推出 [[entities/claude-docs]]、[[entities/claude-slides]]（beta），先於 Pro／Max 開放　↳ 子故事：[[entities/cowork-archive]] |
 | [[entities/claude-docs]] | feature | 🛠️ 工具/功能 | active | 官方文件工具，2026-09-17 隨 Cowork／Chat 合併同步推出，可直接在 Claude 對話中建立、編輯文件；所有方案含 Free 可用（10-08 起） |
 | [[entities/claude-slides]] | feature | 🛠️ 工具/功能 | active | 官方簡報工具，2026-09-17 隨 Cowork／Chat 合併同步推出，可直接展示或下載為 PowerPoint／PDF；所有方案含 Free 可用（10-08 起） |
-| [[entities/fable-5]] | model | 🤖 模型 | active | 現行旗艦 5.1（09-01 GA）；5 轉 Legacy，退役不早於 2027-06-09；兩代同價；護欄擋什麼、被擋會不會知道　↳ 子故事：[[entities/fable-5-archive]] |
+| [[entities/fable-5]] | model | 🤖 模型 | active | Fable 5、5.1 與 5.2 三代：該不該用、多少錢、模型 ID、升級會壞什麼的速答在頁首；5 已轉 Legacy，退役不早於 2027-06-09；護欄會擋什麼見「Claude 會擋哪些正當工作」　↳ 子故事：[[entities/fable-5-archive]] |
 | [[entities/tom-brown]] | person | 👤 人物 | active（單一來源）| Anthropic 共同創辦人（GPT-3 共同作者）、算力負責人；2026-06-25 接管與白宮的出口管制談判，促成 Mythos 5 解封；10-09 WSJ 稱「另一位共同創辦人」修補形象，未具名、不指向本人（詳見頁內標記） |
 | [[entities/tom-blomfield]] | person | 👤 人物 | active| 前 Monzo 共同創辦人，2026-07-13 加入 Anthropic（2026-09-20 查證確認到任與職稱）|
 | [[entities/claude-for-teachers]] | product | 🛠️ 工具/功能 | active | Anthropic 面向美國通過認證 K-12 教師的免費方案，開放進階 Claude 功能與教學技能庫，對接全美 50 州學術標準 |
@@ -135,7 +135,7 @@
 | [[topics/claude-code-experimental]] | 🛠️ 工具/功能 | ongoing | Claude Code 實驗功能追蹤：出貨 build 裡先出現、還沒公告的旗標，四階狀態機（出現→有人談→官方承認→出貨/移除），每階要證據；09-15 建頁，基線 2.1.272 |
 | [[topics/claude-research-results]] | 🤖 模型 | ongoing | Claude 參與的科研與數學聲稱兌現了幾次、哪些被獨立驗證過（黎曼猜想草稿、黑洞兩題、橢圓曲線紀錄等） |
 | [[topics/model-comparison]] | 🤖 模型 | ongoing | 模型選型對照：「我該用哪個 Claude 模型、換一個實付差多少」單一入口——快速選型表、情境推薦、換代成本換算；跨家排名指向榜單頁 |
-| [[topics/model-task-leaderboard]] | 🤖 模型 | ongoing | 🗓️ 週更 任務 × 跨家模型領先者快照：「做某類任務目前哪家最強」——18 類任務的活榜單每週速讀＋各榜評比方式索引；跨家排名的終點在這頁，Claude 家內選型見模型選型對照 |
+| [[topics/model-task-leaderboard]] | 🤖 模型 | ongoing | 🗓️ 週更 任務 × 跨家模型領先者快照：「做某類任務目前哪家最強」——18 類任務的活榜單每週速讀＋各榜評比方式索引；跨家排名的終點在這頁，綜合指數與頭對頭實測每天可更新；Claude 家內選型見模型選型對照 |
 | [[topics/anthropic-commitments]] | 🏛️ 政策/安全 | monitoring | 承諾兌現追蹤：「Anthropic 說過要做的事做了嗎」——官方承諾/拒絕建檔，狀態變化時每日更新 |
 | [[topics/code-quality-decline]] | 🌐 社群 | ongoing | 「變笨了」三條線：04 月那次官方已結案，06 月起 token 異常官方沒說法且追它的 issue 已被機器人自動關掉、Opus 5 品質觀感官方只說轉給模型調校；先知道你釘不住你選的模型　↳ 子故事：[[topics/code-quality-decline-archive]] |
 | [[topics/competitor-landscape]] | 💼 商業 | ongoing | 11-19 Google Gemini 4 Neon 發布躍居對手雷達首位（稱追平 Opus 5.5、API 價低 25%）；Meta 三層訂閱打價格戰 + 中國陣營「免費夠用」+ 開源旗艦權重釋出，戰場從「誰更強」移到「誰更便宜」　↳ 子故事：[[topics/competitor-landscape-archive]] |

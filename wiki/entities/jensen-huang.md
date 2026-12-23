@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-20"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-20"
 status_main: "active"
 days_since_news: 3
@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 3
-inbound_links: 14
+inbound_links: 13
 attribution_count: 9
 attribution_last: "2026-12-20"
 top_source: "google-news"
@@ -34,17 +34,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Nvidia 投資 Anthropic；他多次公開評論 Anthropic 的 AI 安全主張
 **首次出現：** 2026-08-27
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-20
-
-> **今日動態**（2026-12-20）
-> Crypto Briefing：黃仁勳公開反對限制 AI 研究，適逢 Anthropic 因限制 Claude 使用範圍面臨反彈；僅標題可用，具體發言未載。
 
 ---
 
 ## 現況
 
-2026-12-20，Crypto Briefing 報導黃仁勳公開反對限制 AI 研究，時機正值 Anthropic 因限制 Claude 使用範圍面臨反彈；報導僅標題層級，黃仁勳完整發言未附。
+目前沒有讀得到內文的新報導；過去的事件見下方「歷史記錄」。
 
 ## 相關議題
 

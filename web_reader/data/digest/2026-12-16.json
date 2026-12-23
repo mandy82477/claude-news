@@ -484,11 +484,6 @@
       "id": "market-signals-compute",
       "name": "算力與融資這則怎麼判",
       "pageType": "topic"
-    },
-    {
-      "id": "market-signals",
-      "name": "投資訊號判讀",
-      "pageType": "topic"
     }
   ],
   "reader": {

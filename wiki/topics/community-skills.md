@@ -3,7 +3,7 @@ page: "topics/community-skills"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 3
@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 3
-inbound_links: 21
+inbound_links: 25
 attribution_count: 51
 attribution_last: "2026-12-20"
 top_source: "github"
@@ -31,18 +31,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-20
 
-> **新增醫學論文寫作 skills 合輯；dev.to 實測：AI reviewer 貴 25 倍卻比寫死規則更不準**（2026-12-20）
-> duyunzhoudyz/dyz-med-paper-skills：32 個技能覆蓋 PubMed 檢索至審稿修回，GitHub Search 518 星；dev.to 作者實測 AI reviewer 驗收測試 10 次有 7 次誤判 PASS，換成寫死範圍規則後全部正確。
+> **dev.to 實測：AI reviewer 貴 25 倍卻比寫死規則更不準**（2026-12-20）
+> dev.to 作者實測 AI reviewer 驗收測試 10 次有 7 次誤判 PASS，換成寫死範圍規則後全部正確；一次成本 $0.133 對 $0.005。
 ---
 
 %% 拆頁評估 2026-11-28：不拆，每群太薄（<150 行）。事件流依類別欄只分得出三群：Skills 設計約 430 行（本頁主體，無第二條軸可再分）、可靠性測試 8 則約 72 行、課程與資源盤點／垂直領域合集 14 則約 125 行；後兩群各低於 150 行，三題答不齊併回鄰群，剩一群即本頁。2026-08 時段已滿 3 個月，蒸餾後（約少 65 行）再重算行數；雲端本輪不開拆頁波。 %%
 
 ## 摘要
 
-官方的寫法規範在 [官方 skills 文件](https://code.claude.com/docs/en/skills)，什麼時候該把流程做成 skill、skill 和 hook 各管什麼，見 [[topics/coding-workflow-guide]]。本頁收社群實際寫出來的 skill 與踩到的坑；該裝哪些現成 skill 見 [[topics/community-tech-tools]]「Skills 速查」，官方 Skills 產品線見 [[entities/claude-skills]]。
+官方的寫法規範在 [官方 skills 文件](https://code.claude.com/docs/en/skills)，什麼時候該把流程做成 skill、skill 和 hook 各管什麼、CLAUDE.md 怎麼寫（含 skill 與 CLAUDE.md 指示衝突時誰贏），見 [[topics/coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md]]，本頁不另寫一份。本頁收社群實際寫出來的 skill 與踩到的坑；該裝哪些現成 skill 見 [[topics/community-tech-tools]]「Skills 速查」，官方 Skills 產品線見 [[entities/claude-skills]]。
 
 ## 慣例與地雷
 
@@ -62,6 +62,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
+skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，該怎麼做寫在 [[topics/coding-workflow-guide#東西該放哪一層]]；skill 靜默失效怎麼查在 [[topics/coding-workflow-guide#8. 規則怎麼不腐爛]]。本頁只留逐則證據，以及上方「慣例與地雷」的出處。
+
+**逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
 - **Skills 正從「指令封裝」變成「知識框架載體」**：單一職責的寫法自 2026-05 起沒有人再反對，但也還沒有第二方量測（[[topics/community-skills#2026-09]]）。
   - **接下來看什麼：** 第三方 skill 的品質量測（可靠性測試那一類）有了第一個來源：2026-11-19 NVIDIA SkillEvaluator 在安裝前篩品質、安全與語意重疊，仍是單一團隊發布、無採用回報。
 - **來源從個人 repo 擴到業者與策展站**：2026-11-12 Jane Street 公開自家 agent skills 集合（描述僅「Agent skills」、內容細節未載），11-13 出現每 8 小時更新、附安全評級的 skills 目錄站；兩者都只有星數與站方自述，沒有使用回饋。
@@ -69,7 +72,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **測試的對象從 skill 本身延伸到 agent 的行為**：11-21 對照實驗顯示沒被叫用的 Skill 仍蓋過 CLAUDE.md；11-22 fast-anything 啟用前先重放真實呼叫；11-27 Together AI 發布測試工具 Hurdle。
   - 皆單一來源；Hurdle 有 2 家媒體同日報導、測試方法未載，fast-anything 加速數字為作者自測。
 - **做法會隨模型版本靜默失效**：2026-11-03 一位作者靠強迫呼叫不存在工具取得結構化輸出，Opus 5.5 不再配合；10-26 另有一套把「需求沒做到」與「測試寫得太綁死」分開判讀的方法。兩者都是單一作者案例。
-- **你的選項：** 寫新 skill 前先把 description 寫成「什麼時候該叫我」的具體條件；skill 一多就檢查清單有沒有被擠掉；要硬擋的規則改用 hook；換模型版本後重跑一次依賴特定輸出格式的 skill。
 
 ---
 
@@ -102,15 +104,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
-#### duyunzhoudyz/dyz-med-paper-skills：面向中國醫生與醫學研究生的醫學論文寫作 skills，32 個技能涵蓋 PubMed 檢索至審稿修回（2026-12-20）
-
-- **主線：** —
-- **核心模式：** 一套醫學論文寫作 Agent Skills，32 個技能覆蓋 PubMed 文獻檢索、統計分析、中英文寫作、選刊投稿與審稿修回，適用 Claude Code 與 Codex；GitHub Search 518 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「醫學論文寫作全流程」取向，與同日 skills-for-architects（建築／不動產）等垂直領域合集同類；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（518★），無 forks／issues／近期 commit 佐證可查，未另行查證；32 個技能的個別品質與實際採用回饋未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/duyunzhoudyz/dyz-med-paper-skills)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊合輯，尚無社群採用回饋數據）
-
 #### dev.to：QA agent 的 AI reviewer 跑一次貴 25 倍，卻比一條寫死的數值範圍規則判得更不準（2026-12-20）
 
 - **主線：** —
@@ -120,15 +113,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實測，尚無第三方覆核）
 
-#### AlpacaLabsLLC/skills-for-architects：建築、不動產與職場策略領域的 Claude Code skills 合輯（2026-12-19）
-
-- **主線：** —
-- **核心模式：** 一套 Claude Code skills 合輯，鎖定建築、不動產與職場策略（workplace strategy）領域，輸入 `/skill-name` 即可叫用；GitHub Search 502 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集（BeautifulRust 語言、claudeblattman 非技術專業人士等，[[topics/community-skills#2026-12]]）一個「建築／不動產／職場策略」專項取向；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；合輯內各 skill 的具體數量與個別品質未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/AlpacaLabsLLC/skills-for-architects)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊合輯，尚無社群採用回饋數據）
-
 #### agent-sh/agnix 與 skillland-io/skill-validator：兩款同日出現的 agent 設定檔 linter，各自驗證 SKILL.md／CLAUDE.md／hooks／MCP（2026-12-15）
 
 - **主線：** —
@@ -137,24 +121,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** agnix 僅有 GitHub Search 星數（521★），無 forks／issues／近期 commit 佐證可查，未另行查證；skill-validator 為 Hacker News 30 分、2 個來源同日報導，作者自述掃描 4,000+ skill 的結果未附第三方覆核的抽樣方法或原始清單（細節未載）。
 - **來源：** GitHub Search（agnix）；[agnix GitHub](https://github.com/agent-sh/agnix)；Hacker News（skill-validator）；[skill-validator GitHub](https://github.com/skillland-io/skill-validator)
 - **成熟度：** ⏳ 新興（本庫首次收錄兩款工具，皆單一作者／團隊發布，尚無第三方採用或覆核數據）
-
-#### VoltAgent/claude-code-skills：策展逾 1,000 個官方與社群 agent skills 合輯，本庫存量盤點今日首次收錄（2025-10-28 出生、38,056 星）（2026-12-13）
-
-- **主線：** —
-- **核心模式：** 策展超過 1,000 個來自官方開發團隊與社群的 agent skills 合輯，相容 Claude Code、Codex、Gemini CLI、Cursor 等多款 coding agent。
-- **與既有模式的關係：** 補上「Skills 設計」一個「大規模跨工具 skills 索引／市集」取向——既有垂直合集多聚焦單一領域（BeautifulRust、claude-trading-skills 等，[[topics/community-skills#2026-11]]），本則是橫跨多工具、多來源的總目錄；創作領域索引與 codebase 規模無關，主線填 —。
-- **可信度註記：** 本庫存量盤點通道首次收錄（已成名但本庫未報導過的 repo，2025-10-28 出生）；38,056 星為本庫近期收錄中同類最高，未見 forks／issues／近期 commit 佐證，星數真實性未經第三方驗證；1,000+ skills 的具體清單與品質篩選標準未見報導（細節未載）。
-- **來源：** GitHub Search（存量盤點）；[GitHub](https://github.com/VoltAgent/claude-code-skills)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
-
-#### liyupi/awesome-vibe-coding-websites：15 個 AI 模型打造的 670+ 原創網站模板與 1,470+ 線上展示合輯，附原始 prompt 與 DESIGN.md（2026-12-13）
-
-- **主線：** —
-- **核心模式：** 蒐羅 670 多個原創網站模板、1,470 多個線上展示，各由 15 個模型之一打造，附原始 prompt 與 DESIGN.md，可貼進 Claude Code 等工具生成落地頁、SaaS 網站等頁面；GitHub Search 501 星。
-- **與既有模式的關係：** 屬課程與合輯一類：現成提示詞與模板的資源合輯，不是可複用的 agent 工作流程；歸入 skills 子頁；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 501★；forks／issues／近期 commit 未查；15 個模型各自產出是否經篩選或評分未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/liyupi/awesome-vibe-coding-websites)
-- **成熟度：** ⏳ 新興（本庫首次收錄，合輯型資源，尚無第三方採用或複現數據）
 
 #### Kodus／Code Review Bench：開源程式碼審查基準測試把 Amazon Ergo 1.0 加入對象，與 Claude Opus 5.5／Sonnet 對照（2026-12-07）
 

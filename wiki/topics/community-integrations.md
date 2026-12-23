@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "['topics/community-creative-tools']"
 page_role: "hub+child"
 days_since_news_subtree: 0
-inbound_links: 2
+inbound_links: 3
 attribution_count: 49
 attribution_last: "2026-12-23"
 top_source: "github"
@@ -34,8 +34,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-23
 
-> **添一款免 API key 的個人知識庫 MCP server**（2026-12-23）
-> gogoymh/auto-ontology-mcp：把 NVIDIA Auto Ontology 語意層與個人知識庫包成 MCP server，供 Claude、ChatGPT 等 client 查詢，不需 LLM API key，GitHub Search 661 星。
+> **七則只有星數的新工具移出本頁，最新一則是 unrefuse**（2026-12-23）
+> 本頁從今天起只留有量過的數字、有別人的使用回饋，或寫得出不裝工具也能照做的機制的做法；auto-ontology-mcp、mcp-server-solidworks 等七則只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。留在本頁最新的一則是 12 月 22 日的 unrefuse（模型拒絕回應時自動換到別的模型續跑，HN 79 分）；有實測數字的是 12 月 17 日那則：三個 MCP 伺服器都寫「先查我」，Claude Code 與 Codex 40 次裡 40 次三個全查。
 
 ---
 
@@ -60,15 +60,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
-#### gogoymh/auto-ontology-mcp：把 NVIDIA Auto Ontology 語意層與個人知識庫包成 MCP server，免 LLM API key（2026-12-23）
-
-- **主線：** 索引記憶
-- **核心模式：** 把 NVIDIA Auto Ontology 的語意層與一份個人知識庫包成 MCP server，供 Claude、ChatGPT 等 MCP client 查詢；作者標榜不需要 LLM API key 即可運作；GitHub Search 661 星。
-- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「本地語意層＋個人知識庫查詢」取向——既有做法多接外部服務或程式語言工具，本則把知識庫語意查詢包成 MCP server；跨 session 記不住決策這類痛點，主線填索引記憶。
-- **可信度註記：** 僅有 GitHub Search 星數（661★），無 forks／issues／近期 commit 佐證可查，未另行查證；「語意層」實際檢索機制與「免 API key」如何運作未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/gogoymh/auto-ontology-mcp)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
-
 #### day50-dev/unrefuse：Pi、Claude Code 與 OpenCode 外掛，遇到拒絕回應時自動切換至其他模型或 harness（2026-12-22）
 
 - **主線：** —
@@ -76,24 +67,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「依拒絕事件觸發跨工具切換」的取向——既有做法多接外部服務或資料來源，本則是在三個 coding agent harness 之間依「被拒絕」這個事件自動轉移任務；非大型 codebase 特有痛點，主線填 —。
 - **可信度註記：** Hacker News 79 分、3 個來源，具名作者第一手發布；討論串有留言稱「拒絕本身才是最好的結果，最壞的是默默把程式碼寫爛」，呼應安全防護誤殺引發的不滿（[[topics/community-tech-discussions]]）；切換後任務與 context 連續性如何維持未見報導（細節未載）。
 - **來源：** Hacker News（3 個來源）；[GitHub](https://github.com/day50-dev/unrefuse)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### clipy-recorder/claude-watch-video：讓 Claude 在 Claude Code（或 Codex、Cursor）內用 `/watch` 指令看 YouTube／Loom／MP4，答案附時間戳記（2026-12-20）
-
-- **主線：** —
-- **核心模式：** 免帳號註冊，在 Claude Code（或 Codex、Cursor）內用 `/watch` 指令讀取 YouTube 影片、Loom 連結或 MP4 檔案，Claude 可針對影片內容回答問題並附上時間戳記；底層由 Clipy 提供服務；GitHub Search 515 星。
-- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「讓 agent 讀影片內容」的輸入型整合取向——既有做法多接生產力服務、社群平台或垂直 API（如同日 x-post-reader 免金鑰讀 X/Twitter），本則把影片這種非文字媒介轉成帶時間戳記的可查詢內容；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（515★），無 forks／issues／近期 commit 佐證可查，未另行查證；免帳號使用是否有速率限制或影片長度上限未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/clipy-recorder/claude-watch-video)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### escape9th/x-post-reader：免登入免金鑰讀 X/Twitter 貼文，同時提供 skill／MCP／CLI 三種介面（2026-12-19）
-
-- **主線：** —
-- **核心模式：** 免登入、免 API 金鑰讀取與瀏覽 X/Twitter——貼文、回覆、討論串、時間軸、趨勢與搜尋，同時以 agent skill（Claude Code／Codex／dsh）、MCP server 與 Python CLI 三種形式提供；GitHub Search 318 星。
-- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「免金鑰讀取外部社群平台內容」取向——既有做法多接生產力服務、CAD 或垂直 API，本則把需要登入或金鑰的社群平台內容包成免金鑰可讀的 MCP／skill／CLI 三合一介面；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（318★），無 forks／issues／近期 commit 佐證可查，未另行查證；免登入讀取的實際穩定度與是否受限於 X 介面變動未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/escape9th/x-post-reader)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### dev.to：三個 MCP 伺服器互喊「先查我」，Claude Code 與 Codex 全部照查、沒喊的反而被跳過（2026-12-17）
@@ -104,42 +77,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** dev.to 第一手量化實測（依規則以內容判斷，非讚數，12 讚），附測試設計（120 次、六種設定）；六種設定的具體差異與 prompt 原文未見詳述（細節未載）。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/joshinamsterdamai/three-mcp-servers-each-told-claude-code-and-codex-to-check-them-first-both-checked-all-three-40-4748)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實測，尚無第三方覆核）
-
-#### eyfel/mcp-server-solidworks：把 SolidWorks API 包成 MCP server，CAD 操作轉為 Claude 相容 context stream（2026-12-16）
-
-- **主線：** —
-- **核心模式：** MCP server 把 SolidWorks API 包裝起來，將 CAD 操作整理成 Claude 相容的 context stream；GitHub Search 550 星。
-- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「CAD 軟體整合」取向——既有做法多接生產力服務、創作軟體或資安情報源，本則把工程 CAD 軟體（SolidWorks）的操作介面包成 MCP 供 agent 直接使用；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（550★），無 forks／issues／近期 commit 佐證可查，未另行查證；CAD 操作具體支援範圍與 context stream 格式未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/eyfel/mcp-server-solidworks)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
-
-#### trina-app/trina-ax：讓整間公司共用同一份 Claude Code／Codex 設定、team skills 與共用 AI session（2026-12-16）
-
-- **主線：** —
-- **核心模式：** 自架平台，讓公司一次設定、全員共用同一份 Claude Code 與 Codex 環境，整合公司內部檔案、team skills、MCP、共用 AI session，並支援依人分配的資料夾權限；GitHub Search 526 星。
-- **與既有模式的關係：** 與 MCP 整合相鄰：把設定、team skills、MCP 與共用 session 打包成公司級平台，不是單一 MCP 整合；歸入整合子頁；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 526★；forks／issues／近期 commit 未查；「per-person 資料夾權限」與「共用 AI session」實際隔離機制未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/trina-app/trina-ax)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
-
-#### sepehr071/iran-mcp：147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，鎖定伊朗在地網站（2026-12-16）
-
-- **主線：** —
-- **核心模式：** 集合 147 個 MCP server、1,426 個工具與 29 組 Claude Code 工具包，涵蓋 Digikala／Torob 比價、Divar 搜尋、Jajiga 訂房等伊朗在地網站，附波斯文與英文雙語 Agent Skills；GitHub Search 329 星。
-- **與既有模式的關係：** 屬 MCP 整合邊緣：單一市場、大量垂直網站的 MCP／Skills 打包集合，不是單一可複用的整合機制；歸入整合子頁；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 329★；forks／issues／近期 commit 未查；147 個 MCP server 的個別品質與維護狀態未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/sepehr071/iran-mcp)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者打包集合，尚無第三方採用或複現數據）
-
-#### Piebald-AI/claude-code-lsps：Claude Code 外掛市集收錄多款 LSP（language server）伺服器（2026-12-15）
-
-- **主線：** —
-- **核心模式：** 一個 Claude Code Plugin Marketplace，彙整多款 LSP（language server）伺服器供使用者挑選安裝，補上特定語言的語意分析能力；GitHub Search 518 星。
-- **與既有模式的關係：** 補上「Plugin / MCP 整合」（既有做法多是一個 plugin 對一個外部服務，hridaya423/phonedriver 等，[[topics/community-integrations#2026-11]]）一個「LSP 伺服器集中市集」取向——本則把多款語言伺服器彙整成單一可挑選安裝的市集，而非單點整合；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** GitHub Search 518★；forks／issues／近期 commit 未查；市集收錄的 LSP 語言清單與安裝後的語意分析品質未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/Piebald-AI/claude-code-lsps)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者市集，尚無第三方採用或複現數據）
 
 #### dev.to：Workspace MCP 正式發布（GA）後的部署細節——每個 client 須標記為 AI agent，OAuth 主導整個流程（2026-12-11）
 

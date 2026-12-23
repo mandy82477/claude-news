@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-10-04"
+last_updated: "2026-12-23"
 last_news_update: "2026-09-11"
 status_main: "active"
 days_since_news: 103
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 以現任 Anthropic 員工身分公開估計 AI 存在性風險機率
 **首次出現：** 2026-09-09
-**最後更新：** 2026-10-04
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-09-11
 
 > **最新表態**（2026-09-09）
@@ -46,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 CBS News（經 Hacker News 轉發，46 分，2 個來源）於 2026-09-09 引述 Anthropic 對齊科學主管（Alignment Science Lead）Evan Hubinger 的 X 發文全文：「我們真心相信 AI 可能殺光全人類！我個人認為未來十年內機率超過 10%」，並稱「Anthropic 正在盡力而為，但我們尚未有解決超級智能對齊問題的計畫，也未明顯走在正軌上」。此為 09-09 BBC 報導的同一則貼文，CBS 版本補上完整原文。
 
-CBS News 於 2026-09-10 另發表評論文章，探討外界該如何看待 Anthropic 內部人士的 AI 警告（僅標題可用，細節未載）。事件的技術與政策機制面見 [[topics/recursive-self-improvement]]，本頁僅記錄此人此言。
+事件的技術與政策機制面見 [[topics/recursive-self-improvement]]，本頁僅記錄此人此言。
 
 ## 核心論述
 

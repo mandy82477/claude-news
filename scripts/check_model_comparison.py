@@ -8,8 +8,12 @@
 - `## 情境推薦` 表「建議」欄出現的每個模型名，都要是 `## 快速選型表` 第一欄的模型；
 - `### 換代的實付成本` 表第一欄的每個模型名同上；該格標「非可選項」的列（換代前基準線）放行，至多 1 列。
 
+- 選型表每一列連到的模型頁，`## 現況` 要有六列速答表（該不該用／給誰用／多少錢／模型 ID／
+  升上去會壞什麼／會擋你什麼），且「模型 ID」那一列要含選型表同一列的 model ID——讀者在
+  模型頁第一屏就要拿到這六個答案，兩頁的 ID 不得各說各話。
+
 模型名＝「Fable／Opus／Sonnet／Haiku／Mythos＋版本號」。規則端：
-.claude/reporter-rules/models/pages.md E、I 條。
+.claude/reporter-rules/models/pages.md E、I 條與「模型頁通用契約」。
 """
 from __future__ import annotations
 
@@ -23,6 +27,10 @@ SELECT = "## 快速選型表"
 SCENARIO = "## 情境推薦"
 COST = "### 換代的實付成本"
 BASELINE_MARK = "非可選項"
+STATUS = "## 現況"
+QUICK_ROWS = ("該不該用", "給誰用", "多少錢", "模型 ID", "升上去會壞什麼", "會擋你什麼")
+LINK_RE = re.compile(r"\[\[(entities/[^\]|\\#]+)")
+ID_RE = re.compile(r"`(claude-[a-z0-9-]+)`")
 MODEL_RE = re.compile(r"(Fable|Opus|Sonnet|Haiku|Mythos)\s*(\d+(?:\.\d+)?)")
 
 
@@ -87,12 +95,44 @@ def check(text: str) -> tuple[bool, list[str]]:
     return (not msgs), msgs
 
 
+def selected_pages(text: str) -> list[tuple[str, str]]:
+    """選型表每一列的（模型頁 slug, model ID）；該列沒有連結或沒有 ID 的略過。"""
+    out: list[tuple[str, str]] = []
+    for row in first_table(text.splitlines(), SELECT) or []:
+        link = LINK_RE.search(row[0])
+        mid = ID_RE.search(row[1]) if len(row) > 1 else None
+        if link and mid:
+            out.append((link.group(1), mid.group(1)))
+    return out
+
+
+def check_quick_answers(slug: str, model_id: str, page_text: str) -> list[str]:
+    """模型頁 `## 現況` 的速答表：六列都在，且「模型 ID」列含選型表的 ID。"""
+    rows = first_table(page_text.splitlines(), STATUS)
+    if rows is None:
+        return [f"  ❌ {slug}：`{STATUS}` 底下沒有速答表（兩欄：你會問｜答案）"]
+    by_q = {r[0]: (r[1] if len(r) > 1 else "") for r in rows}
+    msgs = [f"  ❌ {slug}：速答表缺「{q}」這一列" for q in QUICK_ROWS if q not in by_q]
+    if "模型 ID" in by_q and model_id not in by_q["模型 ID"]:
+        msgs.append(f"  ❌ {slug}：速答表的模型 ID 不含選型表寫的 `{model_id}`——兩頁對齊成同一個值")
+    return msgs
+
+
 def main() -> int:
-    ok, msgs = check((ROOT / PAGE).read_text(encoding="utf-8"))
+    text = (ROOT / PAGE).read_text(encoding="utf-8")
+    ok, msgs = check(text)
+    for slug, model_id in selected_pages(text):
+        f = ROOT / "wiki" / f"{slug}.md"
+        if not f.exists():
+            msgs.append(f"  ❌ 選型表連到 {slug}，但沒有這一頁")
+            continue
+        msgs += check_quick_answers(slug, model_id, f.read_text(encoding="utf-8"))
+    ok = ok and not msgs
     if msgs:
         print("\n".join(msgs))
     print(f"{'OK' if ok else 'FAIL'}: check_model_comparison — "
-          + ("情境推薦與成本表的模型都在快速選型表裡" if ok else f"{len(msgs)} 處建議了選型表以外的模型"))
+          + ("情境推薦與成本表的模型都在快速選型表裡，各模型頁速答表齊全" if ok
+             else f"{len(msgs)} 處要修（選型表以外的模型，或模型頁速答表不齊）"))
     return 0 if ok else 1
 
 

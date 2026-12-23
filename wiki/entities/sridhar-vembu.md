@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-19"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-07"
 status_main: "active"
 days_since_news: 16
@@ -34,17 +34,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 評論 OpenAI、Anthropic 為何不自己放慢 AI 腳步
 **首次出現：** 2026-09-24
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-07
-
-> **今日動態**（2026-12-07）
-> 評論一則稱 Anthropic、OpenAI 主導 Jensen Huang「醜聞」的陰謀論，稱該議題為「核心衝突」，主張業界該走「舊 IBM、新 Apple」路線；具體論述未見報導（僅標題可用）。
 
 ---
 
 ## 現況
-
-2026-12-07，Times of India 報導 Vembu 評論一則稱 Anthropic、OpenAI 主導 Jensen Huang「醜聞」的陰謀論，稱該議題為「核心衝突」，主張業界該走「舊 IBM、新 Apple」路線；具體論述未見報導（僅標題可用）。
 
 2026-09-23，印度企業軟體公司 Zoho 共同創辦人 Sridhar Vembu 評論 OpenAI、Anthropic 等公司的減速呼籲，稱它們可以自己放慢，不需要任何人許可；他認為災難風險被誇大（Economic Times 報導，經轉載頁，2026-10-04 查證）。NDTV 同日以標題報導他稱「沒有人拿槍指著他們」，Google News 殼層只解析出標題。
 
@@ -52,7 +47,6 @@ Vembu 與 Anthropic 無已知投資或競爭關係，屬外部企業家的評論
 
 ## 核心論述
 
-- **評論「Anthropic、OpenAI 主導 Huang 醜聞」陰謀論**（The Times of India，2026-12-07，僅標題可用）：稱議題為「核心衝突」，主張走「舊 IBM、新 Apple」路線，具體論述未見報導
 - **公司可以自己放慢**（Economic Times，2026-09-23，轉載頁，2026-10-04 查證）：原話「They can slow it down themselves. They don't need anybody's permission.」
 - **批的是偽善，不是風險論本身**（同上）：原話「What they are saying is, let the others stop doing it. We will continue investing in it. That's not acceptable.」；他另認為災難風險被誇大。
 - 🔎 **查無官方**（標 2026-09-24｜查 Sridhar Vembu、NDTV、放慢腳步｜複 2027-01-02）｜**NDTV 與 Economic Times 是否同一次受訪**（2026-09-23）：2026-10-17 查證，NDTV 原文與本人貼文均未取得；2026-12-19 本環境取不到 NDTV／Economic Times 原文（網域受限），維持未釐清

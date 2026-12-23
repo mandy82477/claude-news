@@ -3,7 +3,7 @@ page: "topics/anthropic-partnerships-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-21"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-21"
 status_main: "ongoing"
 days_since_news: 2
@@ -11,7 +11,7 @@ parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 2
-inbound_links: 39
+inbound_links: 38
 attribution_count: 68
 attribution_last: "2026-12-21"
 top_source: "google-news"
@@ -31,7 +31,7 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-21
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-21
 
 > **最新動態**（2026-12-21）
@@ -277,11 +277,11 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - 08-26 跟進（ababnews.com）已查證（2026-09-20）｜**ababnews.com 可信度**：為 ABAB Labs 旗下區塊鏈財經聚合平台，有 About／Contact 頁，非假新聞站，惟非專業 AI 媒體，屬轉載聚合。
 - 本則僅轉載同一消息，未見新增細節，採信度維持低於 08-23 EdTech Innovation Hub 原始報導。
 - **Casper Studios（08-20）**：crn.com、Seeking Alpha、The Information 三方同日報導：與 Anthropic 關聯的 AI 服務公司 Ode（見 07-16 的 Anthropic／Blackstone 合資 $15 億美元 AI 導入公司）收購顧問公司 Casper Studios。延續 07-15/16 的 Ode 定位論述——「下一個兆美元級 AI 商機在於實作，而非模型本身」，本次是 Ode 成立後首度公開的具名收購案，從「合資成立公司」進一步落實為「透過併購擴大導入服務能量」，若此模式延續，Ode 可能持續透過併購顧問/實作公司擴張版圖，直接進入 Accenture、TCS、DXC 等既有戰略夥伴業務領域（推論，延續 07-16 的潛在競合關係觀察）；具體收購金額、Casper Studios 規模與客戶基礎、整合時程均未見報導，僅標題可用。
-- **Anthropic 關聯資料中心私募信貸（08-19）**：Yahoo Finance 報導一座與 Anthropic 相關的資料中心取得規模達 13 億美元的私募信貸（private credit）貸款。延續近期 TeraWulf（07-06，$19B 20 年租約）、Volta（08-04，$100 億美元）、Morgan Stanley（08-02，$150 億美元）等基礎設施擴張系列信號，本則首次出現以「私募信貸」（債務融資，區別於股權投資或雲端運算協議）形式直接為 Anthropic 關聯資料中心籌資的具名案例，顯示算力基礎設施融資管道正進一步向債務資本市場延伸（推論）；具體資料中心名稱、地點、承貸方、與 Anthropic 的合約關係（自建、租賃或合資）均未見報導，僅標題可用。
+- **Anthropic 關聯資料中心私募信貸（08-19）**：Yahoo Finance 報導一座與 Anthropic 相關的資料中心取得規模達 13 億美元的私募信貸（private credit）貸款。延續近期 TeraWulf（07-06，$19B 20 年租約）、Volta（08-04，$100 億美元）、Morgan Stanley（08-02，$150 億美元）等基礎設施擴張系列信號，本則首次出現以「私募信貸」（債務融資，區別於股權投資或雲端運算協議）形式直接為 Anthropic 關聯資料中心籌資的具名案例；具體資料中心名稱、地點、承貸方、與 Anthropic 的合約關係（自建、租賃或合資）均未見報導，僅標題可用。
 - **Decart（08-13起多輪跟進）**：Bloomberg、Reuters、Gizmodo 等多家媒體同日報導 Anthropic 正洽購世界模型 AI 新創 Decart，交易金額約 60 億美元；calcalistech 特別指出 Decart 為以色列 AI 新創。若成真將是 Anthropic 首度公開洽購「世界模型」（world model，區別於既有語言模型核心業務）新創的具名案例，可能代表產品線向多模態／物理世界模擬方向擴張的訊號（推論）；Hacker News 討論串（08-13）出現質疑聲音，部分留言認為此舉是為搶版面而非聚焦既有模型的成本與效能改善。具體交易條款、是否已簽署最終協議未見報導，僅屬洽談階段。08-14 跟進（延續報導，非新事實）：Yahoo Finance 確認交易仍在洽談階段、尚未定案，同一 $6B 數字；calcalistech 另發表分析文章解讀 Anthropic 為何願付此價碼，屬同一事件的分析視角，未見新增交易條款。08-16 跟進（單一來源，未經證實）：calcalistech 報導交易規模上修至約 70 億美元（此前 08-13/14 報導約 $60 億美元），並稱 Anthropic 在競價中先於 Nvidia 一步談成；此為單一來源消息，尚未見其他媒體佐證或官方確認，金額上修幅度與「先於 Nvidia 談成」的競價細節均待其他來源查證。08-23 跟進（分析文章，非新事實）：calcalistech 發表分析文章，主張若 Anthropic 順利完成 IPO，這筆 70 億美元交易的價值可能大幅升值；屬既有交易的估值後續分析視角，未見新增交易條款、進度或金額，僅標題可用。
 - **Decart 交易生變（09-08）**：PYMNTS 首報 Anthropic 撤回收購計畫，同日 Bloomberg、calcalistech（兩則）、Ynetnews、Globes 密集跟進；calcalistech 一則標題暗示有分析撤回原因，惟僅標題可用，具體原因未見報導。
 - **Riot Platforms（08-11）**：多家媒體報導 Anthropic 與加密貨幣礦業公司 Riot Platforms 簽署規模達 90 億美元、為期 20 年的雲端運算協議。延續近期 Volta（08-04，$100 億美元）、Morgan Stanley（08-02，$150 億美元）等基礎設施擴張系列信號，Riot Platforms 是又一家非傳統雲端商（加密貨幣礦業公司轉型算力供應）加入 Anthropic 算力供應鏈的具名案例，且合約期限長達 20 年，顯示 Anthropic 正鎖定長期穩定算力來源以因應持續擴張的運算需求（推論）；具體交易結構、生效時程未見報導，僅標題可用。
-- **GIC（08-11）**：多家媒體報導 Anthropic 與新加坡主權財富基金 GIC 合作開發資料中心。與同日 Macquarie 合作並列，是 Anthropic 首度出現主權財富基金層級資料中心開發夥伴的具名案例，顯示其基礎設施融資管道正從傳統投行（Morgan Stanley）與科技公司延伸至主權基金（推論）；具體投資規模、資料中心地點未見報導，僅標題可用。
+- **GIC（08-11）**：多家媒體報導 Anthropic 與新加坡主權財富基金 GIC 合作開發資料中心。與同日 Macquarie 合作並列，是 Anthropic 首度出現主權財富基金層級資料中心開發夥伴的具名案例；具體投資規模、資料中心地點未見報導，僅標題可用。
 - **Macquarie（08-11）**：多家媒體報導 Anthropic 與澳洲金融集團 Macquarie 合作開發資料中心，延續 07-05 的澳洲 1.4GW 算力採購佈局（推論），是澳洲市場基礎設施合作的再一具名案例；具體規模、時程未見報導，僅標題可用。
 - **Naver（08-11）**：KED Global 報導南韓 Naver 宣布投資 Anthropic 700 萬美元，作為調整 AI 策略、擴大全球聯盟佈局一環。相較既有 AMD（$50 億美元）、SK 集團等大型投資／供應鏈夥伴，Naver 投資規模明顯較小，性質上更接近策略聯盟訊號而非重大資本挹注（推論）；具體聯盟內容、股權比例未見報導，僅標題可用。
 - **Robert Mahari（08-07）**：Legal IT Insider、Law.com（雙重來源確認）同日獨立報導 Anthropic 任命法律科技學者暨新創創辦人 Robert Mahari，出任新設立的「Claude for Legal」部門負責人。是 Anthropic 首度以具名部門形式進軍法律 AI 垂直市場的訊號，延續近期 Cognizant（07-28）、UST（07-10/14/20）等垂直產業深化模式，惟本次是內部設立專責部門而非與既有企業客戶合作深化（推論）；具體部門職掌、團隊規模、產品路線未見報導，僅標題可用，人物背景見 [[entities/robert-mahari]]。
@@ -296,9 +296,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
   - Volta 總部在**英國**、承載算力的資料中心在**挪威 Tydal**，故「英國新創」與「歐洲算力合約」指同一件事；「七個月 vs 八個月」是媒體對「founded earlier this year」的換算差異。
   - 合約條件一致：**六年期、100 億美元**（[TechCrunch](https://techcrunch.com/2026/08/04/anthropic-signs-10-billion-deal-with-ai-cloud-startup-volta/)）。
 - **SpaceX（08-04）**：TechCrunch 報導 SpaceX 財報揭露營收較去年翻倍，成長動能含與 Anthropic、Google 的運算合作及 Starlink 業務成長。顯示 SpaceX 已成為 Anthropic（與 Google）運算基礎設施供應鏈的一環，是繼 TeraWulf、Volta 等新興算力供應商後又一起非傳統雲端商參與 Anthropic 算力佈局的案例（推論）；具體合作內容、金額、SpaceX 提供之運算類型（資料中心電力、衛星鏈路或其他）未見報導，僅標題可用。
-- **Google 近 2000 億美元融資機制（08-04）**：Financial Times 報導 Google 為 Anthropic 主導/牽線一項規模近 2000 億美元的華爾街融資機制（原文標題："Inside Google's $200bn Wall Street finance machine for Anthropic"）。延續近期 Morgan Stanley（08-02，$150 億美元資料中心投資案）、TeraWulf（07-06，$19B 20 年租約）、Meta（07-17/18，潛在 $100 億美元運算力租賃洽談）等基礎設施擴張系列信號，若屬實將是目前已知規模最大的單一金融安排，顯示 Google 除既有 $400 億美元直接投資（見 [[entities/google-investment]]）外，可能進一步扮演資本市場中介／促成者角色（推論）；具體交易結構（債權/股權比例）、參與銀行團、資金確切用途未見報導，僅標題可用，待後續補充。
+- **Google 近 2000 億美元融資機制（08-04）**：Financial Times 報導 Google 為 Anthropic 主導/牽線一項規模近 2000 億美元的華爾街融資機制（原文標題："Inside Google's $200bn Wall Street finance machine for Anthropic"）。延續近期 Morgan Stanley（08-02，$150 億美元資料中心投資案）、TeraWulf（07-06，$19B 20 年租約）、Meta（07-17/18，潛在 $100 億美元運算力租賃洽談）等基礎設施擴張系列信號，若屬實將是目前已知規模最大的單一金融安排，顯示 Google 除既有 $400 億美元直接投資（見 [[entities/google-investment]]）外的另一種角色；具體交易結構（債權/股權比例）、參與銀行團、資金確切用途未見報導，僅標題可用，待後續補充。
 - **Anthropic 印度市場（08-03）**：ndtv.com 報導 Anthropic 宣布擴大印度市場布局，稱 AI agent Claude 在當地「更加普及」（more accessible）。延續 07-13 印度盧比在地化定價（Pro 方案 Rs 2,000/月，見 [[entities/pricing]]）之後，是印度市場布局的進一步擴大信號；具體擴張內容（新辦公室、在地團隊、新功能、合作夥伴）未見報導，僅標題可用，待後續補充。
-- **Morgan Stanley（08-02）**：thestreet.com 報導 Morgan Stanley 領投一項規模達 150 億美元、投向 Anthropic 德州校園/資料中心的投資案。延續近期 TeraWulf（07-06，$19B 20 年租約）、Meta（07-17/18，潛在 $100 億美元運算力租賃洽談）、澳洲資料中心採購（07-05，1.4GW）等算力/基礎設施擴張系列信號，Morgan Stanley 是又一起金融機構領投 Anthropic 實體資料中心建設的具名案例，顯示 Anthropic 算力自建佈局持續吸引大型金融機構參與融資（推論）；具體投資結構（股權/債權比例）、參與方細節、德州校園規模與時程未見報導，僅標題可用，待後續補充。
+- **Morgan Stanley（08-02）**：thestreet.com 報導 Morgan Stanley 領投一項規模達 150 億美元、投向 Anthropic 德州校園/資料中心的投資案。延續近期 TeraWulf（07-06，$19B 20 年租約）、Meta（07-17/18，潛在 $100 億美元運算力租賃洽談）、澳洲資料中心採購（07-05，1.4GW）等算力/基礎設施擴張系列信號，Morgan Stanley 是又一起金融機構領投 Anthropic 實體資料中心建設的具名案例；具體投資結構（股權/債權比例）、參與方細節、德州校園規模與時程未見報導，僅標題可用，待後續補充。
 - **Amir Salek（08-21起，08-23 具名確認）**：Seeking Alpha 報導 Anthropic 延攬一名前 Google 晶片工程師，據報導是評估自研晶片（in-house solution）方案、跨入硬體領域的訊號；Bloomberg 同日獨立跟進報導同一事件（標題「Anthropic Taps Google Chip Veteran as Part of Push Into Hardware」，雙重來源確認）。延續既有 Samsung 代工洽談（07-02 起，媒體持續追蹤未升級）、AMD／Micron 晶片供應鏈投資合作路線，本次首見「內部招募晶片人才」訊號，顯示 Anthropic 可能不僅止於外部代工／供應鏈合作，亦在評估自研晶片路徑，與 Google（TPU）、Amazon（Trainium）等雲端夥伴的自研晶片模式相似（推論）；具體職位、團隊規模、時程未見報導，僅標題可用。08-23 具名確認：The Times of India 報導確認該工程師身分為 Amir Salek，Google 自研晶片計畫（custom chip programme）創辦人——即 Google TPU 專案的創始人物之一。從「未具名前員工」升級為「創辦人層級具名人才」，招募對象的資歷等級遠高於一般工程師，顯示 Anthropic 自研晶片布局的企圖心可能不僅止於組建團隊，而是延攬曾成功打造 Google 整條自研晶片專案的核心創始人才，招募規格與 Google（TPU）、Amazon（Trainium）路線的可比性因此提高（推論）；**後續（2026-09-06）：** Bloomberg 載明 Salek 2013–2022 創辦並領導 Google TPU 專案（前七代），加入後進 compute 團隊、向 James Bradbury 匯報，到任日未公開；人才流動對戰力與市場意涵之完整分析詳見 [[topics/ai-talent-flow]]。08-24 跟進（citybiz，非新事實）：citybiz 轉載同一事件，未見新增職位、時程或團隊規模細節，僅為既有 08-21/08-23 記錄的又一媒體重述。
 
 ---
@@ -353,18 +353,11 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[算力] Bloomberg：Anthropic 為資料中心相關債務提供罕見的利息成本補貼**：延續 12-10 Nscale 融資卡關報導，首度出現具體應對機制，補貼規模與涵蓋範圍未見報導，見 [[#算力與資金從哪來]] Nscale 列（Google News/Bloomberg.com）
 - **[戰略合作] The Des Moines Register：工程軟體顧問公司 PROLIM 取得 Anthropic Select 夥伴資格**：詳見「其餘合作」清單，官方稱展現企業規模 Claude 導入，具體權益未見報導（Google News/The Des Moines Register）
 
-#### 2026-12-12
-- **[戰略合作，僅標題可用] Fortune：[[entities/daniela-amodei|Daniela Amodei]] 取得 Nvidia 百億投資，續與 [[entities/jensen-huang|Jensen Huang]] 角力晶片賣中國**：細節未見，見「這些數字是誰說的」（Google News/Fortune）
-
-#### 2026-12-11
-- **[收購，僅標題可用] The Information：報導 Anthropic 的 M&A 流程強調「文化契合度」，與 Vercel、Plaid 的 IPO 步驟一同提及**：具體收購案例與評估標準細節未見報導（Google News/The Information）
-
 #### 2026-12-10
 - **[政府採購] Fedscoop：CFTC 於 SAM.gov 發布意向書，擬不經公開競標、經 Carahsoft 採購 Anthropic「Claude for Government」平台**：市場調查稱唯有 Claude 可滿足需求；合約基期一年、可展延四個一年期選項，天花板金額約 $950 萬、起始撥款 $15 萬（Google News/Fedscoop）
 - **[算力] Nscale 傳因融資問題，在 Anthropic 承諾投入 $450 億美元的資料中心啟動「managed ramp-down」**：Bloomberg 稱「現金吃緊」、WSJ 稱「融資卡關」，均僅標題層級，見 [[#算力與資金從哪來]] Nscale 列（Google News/Yahoo Finance；Bloomberg；WSJ）
 
 #### 2026-12-09
-- **[戰略合作，僅標題可用] Axios 獨家：Google 讓 Gemini 企業版 agent 能呼叫 OpenAI 與 Anthropic 的模型**：具體接入方式與適用方案均未見報導（Google News/Axios）
 - **[戰略合作] Electric Vehicles：Rivian 將把 Claude 與 Starbucks 點餐功能帶進車載 AI 助理**：整合方式與上線時間未見報導，詳見「其餘合作」清單（Google News/Electric Vehicles）
 - **[戰略合作] marketscreener.com：Horizon3 的 NodeZero MCP Server 成為 Claude Marketplace 官方驗證連結器**：驗證標準與功能範圍未見報導，詳見「其餘合作」清單（Google News/marketscreener.com）
 

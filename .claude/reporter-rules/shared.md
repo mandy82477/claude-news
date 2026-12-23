@@ -26,6 +26,7 @@
 ## 每頁必做
 
 - 新條目插入最上方（最新在上），除非類別規則另有指定插入位置。
+- 同一件事只記一行，後續覆寫那一行。派工包標「可讀內文：無」的不寫進 wiki、不報歸因（收報時 `scripts/check_title_only_writes.py` 擋；投資分析記者照 `.claude/reporter-rules/market/daily.md`）。
 - 修改或新建的頁面，把「**最後更新**」改為今日日期；**只填日期，不加說明文字**（✅ `**最後更新：** 2026-06-18`；❌ 日期後接括號或任何說明）。
 - 今日日報帶來新內容（新增歷史記錄、更新狀態、補充事件）時，同步把「**最後新聞更新**」改為今日日期；只做格式修正、品質審查、欄位補全時不動它。
 - 更新「最後新聞更新」時，若該 topics/ 頁狀態為 `monitoring` 且本次是實質新事件，狀態改回 `ongoing`，並列入回報的「index.md 狀態變更」欄。下修由 `/wiki-lint` 3c 每週做，回升要當天做。
@@ -57,7 +58,7 @@
 
 1. **關係從句**（「延續…系列」「與既有 X 同屬一類」）：每條至多一句、至多點兩個前例，第三個起改 wikilink。
 2. **意涵句**（「對商業的意涵」「顯示 X 正在…」）：寫得出受影響的具體對象與方向才寫，且 ≤ 1 句；寫不出就不寫。
-3. **缺項自白**：全庫統一短式「（僅標題）」或「（細節未載）」，不展開列舉缺了哪些細節；同一句已有（推論）或懸置標記時不再另加。
+3. **缺項自白**：短式「（細節未載）」，不展開列舉缺了哪些細節；同一句已有（推論）或懸置標記時不再另加。
 
 ### 括號補述至多一層、每條至多兩個
 
@@ -100,13 +101,13 @@
 slug | 類別 | page路徑 | item_url | item_title
 ```
 
-- `slug`：照抄派工包每則條目來源行標的 `slug：…`，不必查表（單一真相源是 `data/source_registry.json`）。
+- `slug`：照抄派工包每則條目來源行標的 `slug：…`（單一真相源是 `data/source_registry.json`）。
 - **來源欄含 `＋` 時每個來源各報一筆**：`` `Hacker News ＋Anthropic Blog、Google News / PCMag` `` 代表三個來源都報導了這則，各自一行（`hacker-news`、`anthropic-blog`、`google-news`）。只報第一個，其餘來源在記分卡上會顯示零貢獻。
 - `類別`：你的記者類別（模型/功能/商業/安全政策/社群/人物）。
 - `page路徑`：本次寫入的 wiki 相對路徑，不含 `.md`（如 `topics/ai-agent-safety`）。
 - `item_url` / `item_title`：日報條目的原始連結與標題。**URL 從原料逐字複製**，不憑記憶重打或改寫；不填「Google News 新聞連結」這類描述句，原料只有 Google News 轉址時就填該轉址 URL 原文。
 
-只對今日新增的具體事實回報，不回溯補歷史條目。wiki 正文不加任何 sources wikilink；歸因由主編 append 至 `data/source_attribution.jsonl`，不影響既有 `## 參考來源`（日報連結）寫法。
+只對今日新增的具體事實回報，不回溯補歷史條目。wiki 正文不加任何 sources wikilink；歸因由主編 append 至 `data/source_attribution.jsonl`。
 
 ---
 
@@ -135,8 +136,6 @@ slug | 類別 | page路徑 | item_url | item_title
 | 社群 | patterns 新工具源自 discussions 討論 → 對應列「衍生」欄已填？ |
 | 人物 | 人物聲明涉及其他頁面主題 → 對應頁面 wikilink 已加？ |
 
-各項結果的寫法見下方回報骨架的「同步自查」欄。
-
 ## 回報格式（回報契約）
 
 你的最終輸出訊息是給主編的收報腳本讀的。無論任務多長，最終訊息以下方格式結尾，欄名與順序照字面，缺欄寫「無」，不以散文代替欄位（`[類別]` 替換為你的類別名稱）：
@@ -156,7 +155,7 @@ index.md 狀態變更：[page: 舊狀態 → 新狀態 or 無]
 機械自查：[指令 + 實際輸出行，每支一行]
 ```
 
-骨架是九個具名欄（更新頁面→來源歸因）＋`呈現品質審查` 列＋`機械自查` 列，欄數以這裡為準。欄名被 `scripts/collect_reporter_reports.py` 的 `CORE_FIELDS` 逐字消費，少一欄該欄當天歸零。各記者專屬的欄位差異（恆填「無」的欄、額外欄）寫在自己的 `daily.md`。
+欄數以上方骨架為準；欄名被 `scripts/collect_reporter_reports.py` 的 `CORE_FIELDS` 逐字消費，少一欄該欄當天歸零。各記者專屬的欄位差異（恆填「無」的欄、額外欄）寫在自己的 `daily.md`。
 
 ### 機械自查要附輸出行，不是宣告
 
@@ -170,9 +169,8 @@ python scripts/check_pending_markers.py --page <你的頁面 slug>
 ```
 
 - 順序固定：改完 → 跑 → 抄輸出 → 不再動那一頁。抄完又改了就重跑並重抄。`--page` 的判定與全庫模式相同，不必另跑全庫。
-- 第一支被點名：縮短，或下沉到細節區。不使用 `--rebuild`／`--allow-grow`，不手改 `data/*baseline*.json`（hook 會擋）。
-- 第三支被點名：這頁「最後新聞更新」是 TARGET_DATE，頁頂 callout 卻不是，今天上不了讀者版日報。照 `.claude/reporter-rules/daily-contracts.md`「頂部 delta-first callout」覆寫後重跑。
-- 第四支查這頁的懸置標記語法，照它印的訊息修。
+- 第一支被點名：縮短，或下沉到細節區。不用 `--rebuild`／`--allow-grow`，不手改 `data/*baseline*.json`（hook 擋）。
+- 第三支被點名：這頁「最後新聞更新」是 TARGET_DATE，頁頂 callout 卻不是。照 `.claude/reporter-rules/daily-contracts.md`「頂部 delta-first callout」覆寫後重跑。
 
 ---
 

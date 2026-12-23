@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-19"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-11"
 status_main: "active"
 days_since_news: 12
@@ -34,19 +34,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 06-24 起接手與白宮的出口管制談判，促成 Mythos 5 解封
 **首次出現：** 2026-06-25
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-11
-
-> **捐股近 2000 萬兒童信託帳戶**（2026-12-11）
-> TechCrunch、CNBC、Forbes 同日報導 Tom Brown 經「Trump Accounts」機制捐股近 2000 萬兒童；金額與條件未載（僅標題）。
 
 ---
 
 ## 現況
-
-2026-12-11，TechCrunch、CNBC、Forbes 同日報導 Tom Brown 透過「Trump Accounts」機制，將所持 Anthropic 股份捐給近 2000 萬名兒童；具體金額與捐贈條件均未見報導（僅標題可用）。
-
-2026-10-10，WSJ 報導 Tom Brown 利用共和黨人脈，牽線促成一筆每月 12.5 億美元的 SpaceX 運算容量交易（僅標題，細節未載）；交易對 Anthropic 運算產能與財務的意義見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]。
 
 Brown 是 Anthropic 共同創辦人，曾在 OpenAI 參與 GPT-3 開發（論文作者之一）；06-24／25 接管與白宮的 Fable 5 出口管制談判，詳見歷史記錄。TechCrunch 報導 Lutnick 來函的收件人職稱為 chief compute officer。
 

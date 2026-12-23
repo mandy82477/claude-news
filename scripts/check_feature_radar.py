@@ -78,6 +78,25 @@ def check_hotness_single_home(raw: str) -> list[str]:
     return violations
 
 
+COUNTDOWN_SECTION_RE = re.compile(r"^##\s+⏰")
+# 倒數表首格：有完整日期就必須是 **YYYY-MM-DD**——scan_expiring_deadlines.py 的 _RADAR_ROW_RE
+# 只認粗體全日期，沒加粗的列到期前不會被要求複查（2026-12-23 發現三列全沒被掃到）。
+COUNTDOWN_BARE_DATE_RE = re.compile(r"^\|\s*(20\d{2}-\d{2}-\d{2})\b")
+
+
+def check_countdown_dates(raw: str) -> list[str]:
+    """回傳違規訊息列表：「## ⏰」表內首格是完整日期卻沒加粗的列。"""
+    violations: list[str] = []
+    in_countdown = False
+    for i, line in enumerate(raw.split("\n"), start=1):
+        if line.startswith("## "):
+            in_countdown = bool(COUNTDOWN_SECTION_RE.match(line))
+            continue
+        if in_countdown and COUNTDOWN_BARE_DATE_RE.match(line):
+            violations.append(f"  行 {i}：倒數表首格日期未加粗，到期掃描會漏掉：{line.strip()[:60]}")
+    return violations
+
+
 def _ver(text: str) -> tuple[int, ...]:
     return tuple(int(x) for x in text.split("."))
 
@@ -181,6 +200,19 @@ def main(argv: list[str]) -> int:
         stream.write(
             "  修法：熱度與試用價值只寫在 ## 📋 功能全覽表；詳細條目標頭只留「發布」與「狀態」，\n"
             "        推薦節不寫熱度括號（.claude/reporter-rules/features/pages.md「feature-radar」節「熱度／試用價值欄」條）\n"
+        )
+        stream.flush()
+        return 1
+
+    countdown_violations = check_countdown_dates(raw)
+    if countdown_violations:
+        stream.write("\n[倒數表日期] feature-radar「## ⏰」表有日期列未加粗：\n")
+        for v in countdown_violations:
+            stream.write(v + "\n")
+        stream.write(
+            "  修法：首格改成 | **YYYY-MM-DD** |；官方沒給日期的列首格寫「官方未給日期」\n"
+            "        （.claude/reporter-rules/features/pages.md「⏰ 倒數中」條）\n"
+            "FAIL: feature-radar 倒數表日期格式\n"
         )
         stream.flush()
         return 1

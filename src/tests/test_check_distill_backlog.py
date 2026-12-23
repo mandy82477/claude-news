@@ -120,5 +120,38 @@ class DistillBacklogTest(unittest.TestCase):
         self.assertEqual(mod.check_trends(), [])
 
 
+
+
+class StarOnlyGateTest(unittest.TestCase):
+    """來源只有 GitHub Search 的新節點要寫得出門檻依據；生效日前與討論頁不查。"""
+
+    def _run(self, nodes: str, pages=None):
+        with tempfile.TemporaryDirectory() as d:
+            wiki = Path(d)
+            (wiki / "topics").mkdir()
+            (wiki / "topics" / "sub.md").write_text(f"# 子頁\n\n## 技術彙整\n\n### 2026-12\n\n{nodes}", encoding="utf-8")
+            (wiki / "topics" / "disc.md").write_text(f"# 討論\n\n## 技術彙整\n\n### 2026-12\n\n{nodes}", encoding="utf-8")
+            return mod.check_star_only(wiki, PAGES if pages is None else pages, since="2026-12-24")
+
+    @staticmethod
+    def _node(title: str, source: str, note: str) -> str:
+        return f"#### {title}\n\n- **核心模式：** x\n- **可信度註記：** {note}\n- **來源：** {source}\n\n"
+
+    def test_star_only_without_basis_fails_and_names_node(self):
+        fails = self._run(self._node("某工具（2026-12-25）", "GitHub Search；[GitHub](u)", "僅有 GitHub Search 星數（500★）"))
+        self.assertEqual(len(fails), 1, fails)  # 只有 sub 一頁被查，disc 是討論頁
+        self.assertIn("topics/sub", fails[0])
+        self.assertIn("某工具", fails[0])
+
+    def test_basis_prefix_passes(self):
+        for b in mod.BASIS:
+            self.assertEqual(self._run(self._node("某工具（2026-12-25）", "GitHub Search；[GitHub](u)", f"{b}作者附 120 次測試")), [])
+
+    def test_other_source_not_checked(self):
+        self.assertEqual(self._run(self._node("某文（2026-12-25）", "dev.to；[原文](u)", "第一手實測")), [])
+
+    def test_before_enforce_date_not_checked(self):
+        self.assertEqual(self._run(self._node("舊工具（2026-12-23）", "GitHub Search；[GitHub](u)", "僅有星數")), [])
+
 if __name__ == "__main__":
     unittest.main()

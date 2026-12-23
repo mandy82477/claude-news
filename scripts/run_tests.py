@@ -72,6 +72,7 @@ GATES: list[tuple[str, str]] = [
     ("check_market_pages.py", "投資頁上限與開新則門檻閘"),
     ("market_archive.py", "投資子頁封存閘"),
     ("check_model_comparison.py", "模型比較頁世代一致閘"),
+    ("check_title_only_writes.py", "只有標題的原料不寫進 wiki 閘"),
 ]
 
 

@@ -9,6 +9,10 @@ docs/rules-changelog/reporter-devpractice.md 2026-12-22）。禁止它的條文�
 單段超過 MAX_VERSIONS_PER_SECTION 就擋。超過時的做法：把舊的那句縮成讀者語言＋
 `[[entities/claude-code-releases]]` 連結，版本事實留在版本頁，不是調高門檻。
 
+第二道閘：症狀句只有一份。手冊「我想問的是⋯⋯」是全站症狀主表，`topics/community-tech-tools`
+「我卡在這裡」決策表的每個症狀句都要逐字出現在主表第一欄——兩張表各寫各的，讀者同一個症狀
+會在兩頁看到兩種說法（2026-12-23 選材分頁會議裁決）。tools 頁新增或改症狀句時，手冊同批補列。
+
 Claude Code 升到 2.2 時，VERSION_RE 要跟著改，否則本閘會靜默失效——
 `check()` 在全頁一個版本號都數不到時會直接報錯提醒。
 """
@@ -49,6 +53,48 @@ def count_versions(text: str) -> dict[int, tuple[str, int]]:
     return out
 
 
+TOOLS = "wiki/topics/community-tech-tools.md"
+GUIDE_TABLE_H = "## 我想問的是"
+TOOLS_TABLE_H = "## 我卡在這裡"
+
+
+def first_column(text: str, heading: str) -> list[str] | None:
+    """`heading` 開頭的那個 h2 底下，表格第一欄的儲存格（表頭與分隔列不算）；找不到該節回 None。"""
+    lines = COMMENT_RE.sub("", text).split("\n")
+    start = next((i for i, l in enumerate(lines) if l.startswith(heading)), None)
+    if start is None:
+        return None
+    cells, seen_sep = [], False
+    for l in lines[start + 1:]:
+        if l.startswith("## "):
+            break
+        if not l.startswith("|"):
+            continue
+        first = l.strip().strip("|").split("|")[0].strip()
+        if set(first) <= {"-", ":", " "}:
+            seen_sep = True
+        elif seen_sep and first:
+            cells.append(first)
+    return cells
+
+
+def check_symptoms(root: Path = ROOT) -> tuple[bool, list[str]]:
+    guide, tools = root / GUIDE, root / TOOLS
+    if not guide.exists() or not tools.exists():
+        return True, []  # 手冊不在由 check() 報；tools 頁不在時沒有東西可對
+    main = first_column(guide.read_text(encoding="utf-8"), GUIDE_TABLE_H)
+    spoke = first_column(tools.read_text(encoding="utf-8"), TOOLS_TABLE_H)
+    if main is None:
+        return False, [f"  ❌ {GUIDE}：找不到 `{GUIDE_TABLE_H}` 症狀主表——節名被改了，同步本腳本"]
+    if spoke is None:
+        return False, [f"  ❌ {TOOLS}：找不到 `{TOOLS_TABLE_H}` 決策表——節名被改了，同步本腳本"]
+    missing = [s for s in spoke if s not in main]
+    return not missing, [
+        f"  ❌ tools 頁症狀句「{s}」不在手冊「我想問的是⋯⋯」表第一欄——兩邊症狀句要逐字一致，手冊補一列或改成同一句"
+        for s in missing
+    ]
+
+
 def check(root: Path = ROOT, limit: int = MAX_VERSIONS_PER_SECTION) -> tuple[bool, list[str]]:
     path = root / GUIDE
     if not path.exists():
@@ -75,11 +121,13 @@ def check(root: Path = ROOT, limit: int = MAX_VERSIONS_PER_SECTION) -> tuple[boo
 
 def main() -> int:
     ok, lines = check()
+    ok2, lines2 = check_symptoms()
+    ok, lines = ok and ok2, lines + lines2
     if lines:
         print("\n".join(lines))
     counts = count_versions((ROOT / GUIDE).read_text(encoding="utf-8")) if (ROOT / GUIDE).exists() else {}
     summary = "／".join(str(counts[n][1]) for n in sorted(counts))
-    print(f"{'OK' if ok else 'FAIL'}: check_devpractice_guide — 第 1–9 段版本號次數 {summary}（每段上限 {MAX_VERSIONS_PER_SECTION}）")
+    print(f"{'OK' if ok else 'FAIL'}: check_devpractice_guide — 第 1–9 段版本號次數 {summary}（每段上限 {MAX_VERSIONS_PER_SECTION}）；tools 頁症狀句{'皆在' if ok2 else '有不在'}手冊主表")
     return 0 if ok else 1
 
 

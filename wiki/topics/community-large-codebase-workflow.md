@@ -75,7 +75,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 可觀測性 | 多款儀表板分「讀官方 event stream」與「自解析 transcript」兩路；10-03～10-10 再添並排 worktree 管理與視訊通話介面；11-11 起另有依注意力排程的等待佇列 | HUD、episko（原名 Cockpit）、Aq 等，見 [[topics/community-pattern-trends]] 趨勢六 | 已成趨勢 |
 | 落地整合 | 兩個時點：寫完後本地合併佇列讓 commit 依序落地（4–5 agent／日 90 commit）；寫碼前先廣播意圖偵測衝突（09-22，HN 44） | Merge Queue、Foremerge | 單一實測 |
 
-- **統一容器**：12-09 新品的做法——intent 把規劃者與多廠商建置者分開、localix-code 一任務一 session，皆僅星數。
+- **統一容器**：12-09 新品的做法——intent 把規劃者與多廠商建置者分開、localix-code 一任務一 session，皆僅星數（intent 原文在 [[topics/community-tech-patterns-archive#2026-12]]）。
 
 **為什麼會這樣**：規模一大，共享資源（git、DB）與 context 邊界最先破，所以隔離原語最早收斂；協調層分岔成「統一容器」與「脈絡互通」兩條互補的路線；git 只在改到同一行才發現衝突，才有人把偵測前移到寫碼前；人工盯進度撐不住，才催生一批儀表板。
 

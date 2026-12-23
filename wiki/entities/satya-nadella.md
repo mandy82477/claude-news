@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-11-24"
+last_updated: "2026-12-23"
 last_news_update: "2026-11-24"
 status_main: "active"
 days_since_news: 29
@@ -34,22 +34,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 公開承認 VS Code 稱霸編輯器十年後，六個月內因 Claude Code 而存在感驟降
 **首次出現：** 2026-11-22
-**最後更新：** 2026-11-24
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-11-24
-
-> **承認 VS Code 遭 Claude Code 六個月內超車**（2026-11-24）
-> Windows Latest 報導，Nadella 稱 VS Code 稱霸編輯器十年後六個月內因 Claude Code 存在感驟降，原話「the thing that hit us」；Adafruit（經 Google News）11-24 重申同一發言，未增添新細節（僅標題可用，發言場合與逐字稿未見）。
 
 ---
 
 ## 現況
 
-Windows Latest 報導，Microsoft 執行長 Satya Nadella 公開承認 VS Code 稱霸編輯器十年後，短短六個月內就被 Claude Code 搶走存在感，原話稱「the thing that hit us」（2026-11-22，僅標題可用，發言場合與完整逐字稿未見報導）。同篇報導稱部分開發者已不再打開 VS Code，惟未附具名或數量佐證；Adafruit（經 Google News）11-24 重申同一發言與說法，未見新增細節。
+目前沒有讀得到內文的新報導；過去的事件見下方「歷史記錄」。
 
 ## 核心論述
 
-- 2026-11-22：「The thing that hit us」——稱 VS Code 十年編輯器龍頭地位在 Claude Code 出現後六個月內褪色（Windows Latest，經 Google News 轉載；僅標題可用，發言場合、具體日期與完整逐字稿均未見報導）。
-- 2026-11-24：Adafruit（經 Google News）重申同一發言與部分開發者不再打開 VS Code 的說法，內容與 Windows Latest 報導一致，未見新增細節。
+目前沒有讀得到原話的發言可記錄。
 
 ## 相關議題
 

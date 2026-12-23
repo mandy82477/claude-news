@@ -57,5 +57,35 @@ class TestCheckModelComparison(unittest.TestCase):
         self.assertTrue(ok, msgs)
 
 
+def _model_page(model_id: str = "`claude-opus-5-6`", drop: str = "") -> str:
+    rows = [("該不該用", "新專案用"), ("給誰用", "長任務"), ("多少錢", "$4／$20"),
+            ("模型 ID", model_id), ("升上去會壞什麼", "三項"), ("會擋你什麼", "見下")]
+    body = "".join(f"| {q} | {a} |\n" for q, a in rows if q != drop)
+    return "# Opus 5.6\n\n## 現況\n\n一句結論。\n\n| 你會問 | 答案 |\n|---|---|\n" + body + "\n## 你現在拿到的是什麼\n"
+
+
+class TestQuickAnswers(unittest.TestCase):
+    def test_selected_pages_reads_slug_and_id(self):
+        self.assertEqual(cmc.selected_pages(_page()),
+                         [("entities/opus-5-6", "claude-opus-5-6"), ("entities/sonnet-5-6", "claude-sonnet-5-6")])
+
+    def test_complete_table_passes(self):
+        self.assertEqual(cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page()), [])
+
+    def test_missing_row_fails(self):
+        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page(drop="會擋你什麼"))
+        self.assertEqual(len(msgs), 1)
+        self.assertIn("會擋你什麼", msgs[0])
+
+    def test_id_mismatch_fails(self):
+        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page(model_id="`claude-opus-5-5`"))
+        self.assertEqual(len(msgs), 1)
+        self.assertIn("claude-opus-5-6", msgs[0])
+
+    def test_no_table_fails(self):
+        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", "# x\n\n## 現況\n\n只有文字。\n\n## 下一節\n")
+        self.assertEqual(len(msgs), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

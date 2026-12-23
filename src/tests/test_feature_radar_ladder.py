@@ -75,3 +75,30 @@ class TestOpsTerms(unittest.TestCase):
 
     def test_same_wording_inside_comment_is_fine(self):
         self.assertEqual(self.scan("正文。\n\n%% 2.1.341 旗標清單異常、名稱黏連 %%\n"), set())
+
+
+class CountdownDateFormat(unittest.TestCase):
+    """倒數表首格的完整日期必須加粗，否則到期掃描（scan_expiring_deadlines）看不到那一列。"""
+
+    HEAD = "## ⏰ 倒數中\n\n| 日期 | 事件 | 到期後 | 你該做的決定 |\n|---|---|---|---|\n"
+
+    def test_bare_full_date_is_flagged(self):
+        raw = self.HEAD + "| 2027-01-05 | 某事 | 關閉 | 改用別的 |\n"
+        self.assertEqual(len(radar.check_countdown_dates(raw)), 1)
+
+    def test_bold_date_and_undated_rows_pass(self):
+        raw = self.HEAD + (
+            "| **2027-01-05** | 某事 | 關閉 | 改用別的 |\n"
+            "| 2027-01（官方未給確切日） | 某事 | 停用 | 換新版 |\n"
+            "| 官方未給日期 | 某事（公告 2026-12-18） | 連不上 | 開 TLS 1.3 |\n"
+        )
+        self.assertEqual(radar.check_countdown_dates(raw), [])
+
+    def test_only_countdown_section_is_checked(self):
+        raw = "## 📋 功能全覽表\n\n| 2027-01-05 | x |\n"
+        self.assertEqual(radar.check_countdown_dates(raw), [])
+
+    def test_bold_rows_are_what_the_deadline_scanner_reads(self):
+        scanner = load_script_module("scan_expiring_deadlines")
+        self.assertTrue(scanner._RADAR_ROW_RE.match("| **2027-01-05** | 某事 | 關閉 | 改 |"))
+        self.assertIsNone(scanner._RADAR_ROW_RE.match("| 2027-01-05 | 某事 | 關閉 | 改 |"))

@@ -12,7 +12,7 @@ parent: null
 children: "['entities/dario-amodei-archive']"
 page_role: "hub"
 days_since_news_subtree: 4
-inbound_links: 42
+inbound_links: 40
 attribution_count: 95
 attribution_last: "2026-12-19"
 top_source: "google-news"

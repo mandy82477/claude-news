@@ -3,7 +3,7 @@ page: "topics/coding-workflow-guide"
 kind: "topic"
 status: "ongoing"
 domain: "💻 開發實務"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）"
 status_main: "ongoing"
@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 12
-inbound_links: 42
+inbound_links: 65
 attribution_count: 11
 attribution_last: "2026-12-11"
 top_source: "official-docs"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-08
 **領域：** 💻 開發實務
 **更新頻率：** 🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-11
 
 > **本頁在回答什麼**
@@ -44,11 +44,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 本週 coding 亮點
 
-- **`MEMORY.md` 不再當指令，個人指令檔也可能靜默消失**：嚴格規則改放 CLAUDE.md、設 `CLAUDE_CONFIG_DIR` 要補一行 import，見 [第 1 段](#1-一個沒被-claude-code-碰過的-repo要放哪些-md)
-- **`stable` 通道一次前進 20 個版號**：TLS 憑證、`xargs` 允許規則、self-hosted runner 帳單等升版前要對的項目，從 [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)「升 stable 前逐項對照」連到版本頁
-- **review 多了堆疊與回測**：`/code-review --stack`、`/eval-builder`，見 [第 5 段](#5-code-review-該用哪個入口怎麼審得起)
+- **兩個期限**：`/advisor` 2027-01-05 起關閉、auto mode 2027-02-16 起只接受伺服器端安全檢查（要先升版），日期與該做的決定見 [[feature-radar#⏰ 倒數中]]
+- **換到 Opus 5.6／Sonnet 5.6 前先對四項變更**：零資料保留帳號回錯誤、thinking 關不掉等，逐項見 [[topics/model-comparison#升級與退役風險]]
+- **能寫成固定規則的驗收別交給模型判**：AI reviewer 貴 25 倍、10 次誤判 7 次，見 [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)
 
-%% 亮點檢查日 2026-12-19（覆寫；候選 30 筆落地 11 筆、不寫 19 筆：hoprig／Fleetlayer／cc-remote／VoltAgent／Membrick／ProjectArchitect／icode-dive／trina-ax／claude-code-lsps／Elephant-Goldfish 皆單一來源或僅星數，Code Mode 單一作者小測試，Go SDK 體積、Workspace MCP 部署、Desktop 登入循環、Apple IIe 雙實例、no-agent-summary 屬他頁或非流程階段做法，hook attachments 與 async tools 與 /workflows 恢復屬功能條目、家在 entities；skill-interest-watch 本週竄升 graphify +2,429、OpenSpec +422、codegraph +329 僅有星數、無另一句為什麼，不寫，第 2a 段導航已指向 tools 決策表）。2026-12-05 起的「claude-code 頁懸置項是否值得入手冊」已結案：400K 自動壓縮寫入第 2a 段。 %%
+%% 亮點檢查日 2026-12-23（覆寫）。本次同時把候選帳本尾端 23 筆看完：寫進正文 5 筆（遙測重試金額、快取存活時間、AI reviewer 實測、兩個期限、5.6 四項變更），其餘 18 筆屬已知問題、功能條目、只有星數或單一來源的新工具，不寫。此後不再有每日候選，每週整併直接讀社群做法子頁、版本頁與倒數表。 %%
 
 ---
 
@@ -58,6 +58,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|
 | 從零建一個新程式庫，先做哪些設定 | [第 1 段](#1-一個沒被-claude-code-碰過的-repo要放哪些-md)＋下方「串起來的樣子」的一次性設定；社群 skill 見 [[topics/community-tech-tools]]「🧩 Skills 速查」 |
 | 接手一個沒碰過的大 repo，第一步做什麼 | [第 2a 段](#接手一個沒碰過的大-repo第一步做什麼) |
+| 接手沒碰過的大 repo，agent 讀不懂 | [第 2a 段](#2a-怎麼讀得省)的官方設定先做；要另裝索引工具見 [[topics/community-tech-tools]] 同名列 |
 | `/init` 幫我做了什麼、沒做什麼 | [第 1 段](#init-做了什麼沒做什麼) |
 | 第一份 CLAUDE.md 要放哪些東西、寫多長 | [第 1 段](#官方的-includeexclude-清單) |
 | coding convention 要不要寫進去 | [第 1 段](#官方的-includeexclude-清單) |
@@ -65,16 +66,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Explore subagent 在做什麼、委派時該給它什麼 | [第 2a 段](#2a-怎麼讀得省) |
 | 探索會出什麼錯、怎麼知道它探錯了 | [第 2b 段](#2b-怎麼探得對) |
 | 動手前要不要先寫規格、該拆多細 | [第 3 段](#3-規劃改動-先寫規格還是直接開工) |
-| 它老是不照專案規矩寫，怎麼變硬 | [第 1 段「東西該放哪一層」](#東西該放哪一層)＋[第 4 段](#4-實際動手寫-錯誤何時被攔) |
+| CLAUDE.md 寫了它不聽 | [第 1 段「東西該放哪一層」](#東西該放哪一層)＋[第 4 段](#4-實際動手寫-錯誤何時被攔)；答案是機制不是工具 |
 | code review 用哪個入口、一次多少錢 | [第 5 段](#5-code-review-該用哪個入口怎麼審得起) |
 | 測試策略要不要跟著變、上線前檢查什麼 | [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你) |
-| 它說做完了，我怎麼知道是真的 | [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)（驗證階梯）＋[第 9 段](#9-除錯-怎麼知道它真的做了)（要它出示證據） |
+| 它說做完了，但根本沒做 | [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)（驗證階梯）＋[第 9 段](#9-除錯-怎麼知道它真的做了)（要它出示證據）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
 | 長 session 之後，規則或 skill 好像失效了 | [第 1 段](#paths-省了-context代價是什麼)＋[第 9 段](#9-除錯-怎麼知道它真的做了) 第一步 |
 | 改動之後怎麼讓 CLAUDE.md 跟上 | [第 7 段](#7-改動之後怎麼讓既有規則跟上) |
 | 規則怎麼不腐爛 | [第 8 段](#8-規則怎麼不腐爛) |
+| 帳單爆了，看不到錢花在哪 | [第 2a 段](#官方的-session-經營建議)（逐次請求金額只在遙測裡）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
+| 額度快用完，想在斷線前被提醒 | [第 2a 段](#官方的-session-經營建議)（額度與用量限制）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
+| context 一直被工具輸出撐爆 | [第 2a 段](#2a-怎麼讀得省)；要裝工具見 [[topics/community-tech-tools]] 同名列 |
+| 每開新 session 都要重講一遍 | [第 1 段「東西該放哪一層」](#東西該放哪一層)（auto memory 與把決策寫回 repo）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
+| 多個 agent 在同一 repo 互相覆蓋 | [第 2a 段](#官方的-session-經營建議)「並行多個 agent」＋[第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)（合併佇列）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
+| 一堆 agent 在跑，看不到誰卡住 | 本頁沒有對應段落，見 [[topics/community-tech-tools]] 同名列 |
+| 不想被單一供應商綁死 | 本頁沒有對應段落，見 [[topics/community-tech-tools]] 同名列 |
 | 我想讓它自己跑幾小時／過夜，該用哪個 | [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)；各選項的分界見 [[topics/anthropic-agent-stack]]「你該用哪個」 |
 
-「它老是不照專案規矩寫」的關鍵：`CLAUDE.md` 與 skill 都只是建議層，要硬的得用 hook 或 permissions。想看全流程而不是單一問題，看下面這張表。
+「CLAUDE.md 寫了它不聽」的關鍵：`CLAUDE.md` 與 skill 都只是建議層，要硬的得用 hook 或 permissions。這張表是全站的症狀主表：每一列答「這個階段怎麼做」；[[topics/community-tech-tools]]「我卡在這裡」用同樣的症狀句，只答「要不要另外裝工具、裝哪個」。想看全流程而不是單一問題，看下面這張表。
 
 ---
 ## 這條流程長什麼樣
@@ -212,7 +220,11 @@ Database queries use Knex in src/db/. Never write raw SQL strings in route handl
 
 **exit code 語意**（官方 hooks 文件，2026-09-23 查）：`exit 2` 才是硬攔截——「Exit 2 means a blocking error… exit 2 blocks whether or not you print JSON」。沒印出合法 JSON 到 stdout 時，`exit 1` 只會被當成 non-blocking error，Claude 照常放行該動作。`Stop` hook 的 `exit 2` 語意不同——不是攔阻工具呼叫，而是「Prevents Claude from stopping, continues the conversation」。
 
-另有兩層容易被忽略：`.claude/agent-memory/`（subagent 專屬記憶，**與主 session 的 auto memory 是不同東西**）、以及 skill frontmatter 內可寫 `hooks:`，scoped 到該 skill 的生命週期。（社群怎麼做跨 session 記憶、收斂到哪，見 [[topics/community-memory]]「目前結論」。）
+另有兩層容易被忽略：`.claude/agent-memory/`（subagent 專屬記憶，**與主 session 的 auto memory 是不同東西**）、以及 skill frontmatter 內可寫 `hooks:`，scoped 到該 skill 的生命週期。
+
+**跨 session 記憶，社群收斂到兩層**：底層用官方 auto memory，已確定的決策寫回 repo（CLAUDE.md、spec、ADR），不靠模型自己記住；要團隊共享或跨工具攜帶時才加社群記憶工具，這些工具都還沒有第二方驗證；逐字稿想留超過 30 天要自己備份。逐則證據見 [[topics/community-memory]]。
+
+**寫 skill 的四件事**（社群踩出來的，出處見 [[topics/community-skills]]「慣例與地雷」）：description 寫成「什麼時候該叫我」的具體條件，因為 session 啟動時只索引 name 與 description；skill 一多就檢查清單有沒有被擠掉（單一 skill 的 description 加 when_to_use 上限 1,536 字元，整份清單約佔 context 的 1%，超過不報錯）；要硬擋的規則改用 hook；換模型版本後重跑一次依賴特定輸出格式的 skill。
 
 ### `paths:` 省了 context，代價是什麼
 
@@ -289,9 +301,11 @@ Anthropic 官方部落格〈[Maximizing the value of your Claude Code sessions](
 
 **長 session 會更早被自動壓縮**：多數 1M 模型現在約 400K 就自動壓縮，脈絡更早被摘要掉；想維持舊行為，互動中下 `/autocompact 1M`，組織與腳本的設法見 [[entities/claude-code]]。
 
-**想知道「這次請求花多少」**：逐次請求的實際金額只在 OpenTelemetry 遙測裡拿得到，`/usage` 與狀態列仍是本機估算、不含其他裝置，見 [[topics/official-community-gap]]。
+**想知道「這次請求花多少」**：逐次請求的實際金額只在 OpenTelemetry 遙測裡拿得到，`/usage` 與狀態列仍是本機估算、不含其他裝置；遙測裡同一次請求的每次重試各有一筆事件，要加總才是總額，v2.1.353 以前會把前幾次重試重複算進去，升級後再對帳，見 [[topics/official-community-gap]]。
 
-**同一 repo 同時開多個 session 沒有官方協調機制**：平行工作前自己拆開工作樹或分工，見 [[entities/claude-code-known-issues]]。
+**社群的省法分三路，先量再省**：少送（精簡輸出、工具結果轉 Markdown）、晚送（工具改用程式碼呼叫，不把定義全塞進 context）、送便宜的（純 I/O 工作路由給便宜模型——降幅數字最高，但只有 Spotify 一家具名企業的 90%）。先用額度監控工具看清是哪一類工作在燒，再挑一路。另一個有數字的動作是別讓對話停頓超過快取存活時間：Requesty 稱停頓逾 5 分鐘重建快取佔 Claude 帳單 23.1%（單一業者自述，2026-12-01）；訂閱額度內主對話快取存活 1 小時，API key 與 usage credits 預設 5 分鐘，可把 `promptCacheTtl` 設成 `1h`。逐則證據見 [[topics/community-cost]]。
+
+**並行多個 agent**：同一 repo 同時開多個 session 沒有官方協調機制（見 [[entities/claude-code-known-issues]]），平行工作前自己拆開。隔離用每個 agent 一個 git worktree，subagent 設 `isolation: worktree` 就拿到獨立的 repo 副本；一個 session 預設同時最多跑 20 個 subagent，上限用 `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` 調（官方 sub-agents 文件，2026-12-12 查證）。隔離之後誰先合併、誰驗收，官方沒有答案：自己用本地合併佇列排序（見第 6 段）或維持人工把關。逐則證據見 [[topics/community-multi-agent]]。
 
 **想省 token，先看 thinking 開關**：官方 usage-limits 文件新增建議——模型有 thinking 開關時，不需要加強推理就直接關掉（[原文](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，2026-11-05 查）。同份文件同時拿掉了「怎麼搭配 Pro/Max/Ultra 方案用 Claude Code」與「什麼是 Team 方案」兩段舊說明，方案細節改查 [[entities/pricing]]。
 
@@ -459,6 +473,8 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 - **開工前先訪談**（dev.to，06-25，單一經驗談）：動手寫之前先讓 Claude 反問 3–5 個關鍵問題確認方向，可視為第 3 段規格的輕量版；防的是「方向錯了才被攔」，比 hooks 更早一步。
 - **Repo 慣例自動注入**（Reddit，06-25，單一經驗談）：plugin 靜態分析既有程式碼萃取 convention（愛用哪個 library、命名風格），在每次 Edit/Write 前注入，取代手動維護 CLAUDE.md 慣例段落。
 
+把關分兩型，選的時候先分清：檢查型事後比對、不擋；強制型由 agent 改不到的一層（hook、CI、部署閘）直接擋或回滾。檢查器若和 agent 同處一個環境，agent 可能動到檢查本身（推論），所以「必須遵守」的邊界放強制型；各工具的破口逐列見 [[topics/community-guardrails]]「把關層彙整」。
+
 訊號強度不同：hooks 遷移有兩個獨立時間點的案例（06-23 機制、08-25 量化重演），是本頁少數有重複驗證的社群結論；語意注入、開工訪談、慣例注入目前都只有單一來源，細節見 [[topics/community-tech-patterns]]。
 
 **還沒解掉的那一塊（範圍已縮小）**：強制層已有收斂結論，注入層與訪談前置仍是孤例。真正無人談過的只剩**一條新規則寫下來的當下，怎麼判斷它該留 CLAUDE.md 還是該直接做成 hook**——現有案例（含上述 backtick 事故）都是事後才發現某條規則被機率性忽略，沒有人給過事前判準。
@@ -535,7 +551,11 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 **升 stable 前逐項對照**：`stable` 與 `latest` 現在各到哪一版、每一版會改到既有行為的地方（執行檔編譯方式、TLS 憑證、`xargs` 允許規則、self-hosted runner 帳單、`DISABLE_COMPACT`、`ultrareview` 的工作區信任等），逐列在 [[entities/claude-code-releases#現在該跟哪條]] 與 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。CI 與無人值守腳本升版前照那兩張表對一次。
 
+**有日期的變更只看一張表**：哪一天之前要改什麼（例如 `/advisor` 2027-01-05 起關閉、auto mode 2027-02-16 起只接受伺服器端安全檢查，要先升到門檻版本）逐列在 [[feature-radar#⏰ 倒數中]]；換到 Opus 5.6／Sonnet 5.6 時會讓既有呼叫回錯誤的四項變更沒有日期，改 `model` 參數那一刻生效，逐項見 [[topics/model-comparison#升級與退役風險]]。
+
 **Fable 5.2 的成本看 effort，不看提示措辭**：牌價見 [[entities/pricing]]；官方遷移指南稱「別多想」類提示在 medium 以上擋不住思考，xhigh／max 會自開子 agent 審查，成本要看 effort 而非提示措辭，見 [[entities/fable-5]]。官方 5.2 提示指南另有兩點：effort 級名跨模型不對應同樣的思考量，照搬 5.1 調好的值要重跑 sweep；長任務「還沒做完就收手」官方給了可貼進 system prompt 的段落（把逾時、報錯當成自己排除的阻礙、只有刻意的封鎖線留給人），代價是輸出 token 約多三成、它問你的次數變少，風險性動作的確認步驟要自己留，見 [[entities/fable-5#跟它怎麼說話]]。
+
+**能寫成固定規則的驗收，別交給模型判**：一位作者的 QA agent 用 AI reviewer 驗收測試結果，一次 $0.133（固定規則 $0.005，貴 25 倍），10 次本該判失敗的測試有 7 次誤判通過；換成一條寫死的數值範圍規則後 10 次全對（dev.to，2026-12-20，單一作者實測、無第三方覆核），見 [[topics/community-skills]]。
 
 **測 agent 本身穩不穩**：Together AI 開源了 Hurdle，專門測 Claude Code、Codex 等 coding agent 的表現（2026-11-27，兩家媒體報導，測試方法與涵蓋範圍未載），採用前先自行查證，見 [[topics/community-skills]]。
 

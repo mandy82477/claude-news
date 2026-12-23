@@ -15,7 +15,7 @@ inbound_links: 8
 attribution_count: 7
 attribution_last: "2026-12-23"
 top_source: "topic-watch"
-pending_count: 4
+pending_count: 5
 pending_overdue: 1
 pending_next_review: "2027-01-02"
 pending_signalled: 0
@@ -55,7 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **縮小輸出格式擋不住**：只輸出預定選項的決策模型 Jev，資安公司 HiddenLayer 測 27 次有 25 次被翻轉決策（2026-10-15）。
 - **用另一個模型把關，把關的也會被騙**：LM Studio Bionic 的審查模型可被注入騙過（2026-08-31，僅標題可用）。
 - **各家的防禦數字不能互比**：Anthropic、OpenAI、Google、Meta 的評測指標沒有任兩家相同（2026-09-20 查證）。
-- **教學文很多、量測幾乎沒有**：08-26 至 12-15 的防法文章多半只拿得到標題，沒有一篇附第三方量測。
+- **教學文很多、量測幾乎沒有**：08-26 至 12-15 的防法文章多半只拿得到標題，沒有一篇附第三方量測；12 月起只拿到標題的教學文不再逐則列（12-09 Madrona、12-14 Howl.Link、12-15 Startup Fortune 三篇屬此類）。
 - **Google DeepMind 稱已部署內建防護**：agent 行動前的安全檢查機制可顯著降低提示注入攻擊成功率，但未附量化數字（2026-12-22，僅標題可用）。
 - **你的選項**：給 agent 獨立身分與限時的最小權限、放進沙箱、先擋寫入動作，並把安全控制放在模型之外（Microsoft，2026-10-19）。
 
@@ -112,28 +112,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：兩家媒體同日報導，Fender 的 AI 購物 agent 被指控其指令檔案存在提示注入漏洞後，已重寫該檔案；具體漏洞手法、是否遭實際利用與重寫後的防護內容均未見報導
 - **性質判斷**：單一非 Claude 產品的提示注入指控與廠商回應（重寫設定檔），列入「誰中招、廠商怎麼說」表
 - **可信度評估**：兩家媒體同日報導同一事件，互動 0，原料皆無可讀內文，具體技術細節全未見報導
+- **後續（12-21）**：OrcaRouter 稱此案 12 月 17 日有新進展，本站只拿到標題，變化內容未見。
+  - ❓ **待查證**（標 2026-12-21｜查 OrcaRouter、agents.md｜複 2027-01-04）｜**指控內容與 12-17 變化**：原料無可讀內文，Fender 案提示注入指控的具體內容、agents.md 角色與 12 月 17 日變化均未見報導
 - ❓ **待查證**（標 2026-12-19｜查 Fender、shopper instructions｜複 2027-01-02）｜**具體注入手法與是否已被利用**：僅標題可用，指控的提示注入具體發生方式、是否已造成實際損害、重寫後的指令檔案內容均未見報導
-
-#### Startup Fortune（Topic Watch）：如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊（2026-12-15 新增，定向補抓，非 Claude 專屬）
-
-- **揭露來源**：Topic Watch／ai-agent-safety／Startup Fortune（12-15 10:06 UTC），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：教學文章談如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊；具體做法與是否含量測數字均未見報導
-- **性質判斷**：屬產業論述層級的防範教育內容，非具體新事件；與既有 12-14 Howl.Link「harness engineering」同屬教讀者怎麼防的論述脈絡，不入「防法與有沒有人量過」表（無量測數字）
-- **可信度評估**：單一來源，僅標題可用，互動 0，具體內容未見報導，訊號強度低
-
-#### Howl.Link（Topic Watch）：「Harness Engineering」如何因應 AI agent 的提示注入與權限風險（2026-12-14 新增，定向補抓，非 Claude 專屬）
-
-- **揭露來源**：Topic Watch／ai-agent-safety／Howl.Link（12-14 08:08 UTC），互動 0，僅標題可用，原料無可讀內文，含影片
-- **核心主張（僅標題可用）**：報導談「harness engineering」（agent 執行環境工程）如何因應 AI agent 面臨的提示注入與權限風險；具體做法與是否含量測數字均未見報導
-- **性質判斷**：屬產業論述層級的防範教育內容，非具體新事件；與既有 12-09 Madrona「常見手法與防範整理」同屬教讀者怎麼防的論述脈絡，暫不入「防法與有沒有人量過」表（無量測數字）
-- **可信度評估**：單一來源，僅標題可用，互動 0，具體內容未見報導，訊號強度低
-
-#### Madrona（Topic Watch）：AI agent 被挾持的常見手法與防範整理（2026-12-09 新增，定向補抓，非 Claude 專屬）
-
-- **揭露來源**：Topic Watch／ai-agent-safety／[Madrona](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVV2hTMkdjWE9VYlhBY3NDNkRFd1d1dmZpOS00Vy1vdTFNUURfRWRGaUxpYTAxTlA4WThzZG0xSGdCWVk1YldhTlpITEVZNHdOalMxZ20yRnFtWDh1RWJqT1ZOX29RQng4ODFzSUk0T3VWRWpP?oc=5)（12-09 16:18 UTC），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：創投機構 Madrona 發文整理 AI agent 被挾持的常見手法與防範方式；具體手法清單與防範建議內容均未見報導
-- **性質判斷**：屬產業論述層級的防範教育文章，非具體新事件；與既有 09-28 NH Business Review「提示注入類比社交工程」同屬教讀者怎麼防的論述脈絡
-- **可信度評估**：單一來源，僅標題可用，互動 0，具體內容未見報導，訊號強度低
 
 #### Endor Labs（Topic Watch）：ARTEX AI pentest agent 的提示注入漏洞可升級至遠端程式碼執行（GHSA-9fqx-7xv3-gj58，2026-12-01 新增，跨類別，非 Claude 專屬）
 
@@ -479,15 +460,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-12-22～23
 - **[📋 新增，3 來源，僅標題] Help Net Security／Seeking Alpha／GuruFocus：Google DeepMind 在 agent 行動前新增安全檢查機制，稱可顯著降低提示注入攻擊**：無量化數字，入「## 防法與有沒有人量過」表，詳見「## 技術彙整」
-
-#### 2026-12-15
-- **[📋 新增，定向補抓，跨類別] Startup Fortune：如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊**：論述層級，僅標題可用，詳見「## 技術彙整」
-
-#### 2026-12-14
-- **[📋 新增，定向補抓，跨類別] Howl.Link：「Harness Engineering」如何因應 AI agent 的提示注入與權限風險**：論述層級，僅標題可用，含影片，詳見「## 技術彙整」
-
-#### 2026-12-09
-- **[📋 新增，定向補抓，跨類別] Madrona：整理 AI agent 被挾持的常見手法與防範**：論述層級，僅標題可用，詳見「## 技術彙整」
 
 #### 2026-12-01
 - **[📋 新增，僅標題，跨類別] Endor Labs：ARTEX AI pentest agent 的提示注入漏洞可升級至 RCE（GHSA-9fqx-7xv3-gj58）**：攻擊鏈細節未載，詳見「## 技術彙整」

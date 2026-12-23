@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-20"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-20"
 status_main: "active"
 days_since_news: 3
@@ -34,23 +34,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** AI 安全倡議者，曾聯署質疑 Anthropic 安全品牌的公開信；也公開談論 Claude Code 對自身研究的生產力影響
 **首次出現：** 2026-11-24
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-20
-
-> **稱用 Claude Code 一個週末超越五年物理研究進度**（2026-12-20）
-> Crypto Briefing：Tegmark 稱以 Claude Code 工作一個週末的進展，超過他過去五年做物理研究的進度；僅標題可用，具體研究內容未附。
 
 ---
 
 ## 現況
 
-2026-12-19，Crypto Briefing 報導 Tegmark 稱自己用 Claude Code 工作一個週末的進展，超過他過去五年做物理研究的進度；報導僅標題層級，具體研究內容未附。
+近期沒有讀得到內文的新報導；他過去的發言見下方「核心論述」。
 
 ## 核心論述
 
 - **Anthropic 員工私下談論「奪取世界」**（2026-11-24 Novara Media 專訪，[原文](https://novaramedia.com/?p=70949)，2026-12-12 原文已核；Novara Media 稱已向 Anthropic 求證、文中未載回應）：Tegmark 自述幾杯酒後與 Anthropic 員工的對話常談到推翻美國政府、「奪取世界」；此為 Tegmark 對私下談話的個人轉述，無對話紀錄、無第二方證實。
 - **查證補述**（2026-12-12）：經 WebSearch 確認該報導存在，原站本環境無法連線；檢索範圍內未見 Anthropic 實質回應；Futurism 等後續報導皆轉引自 Novara。
-- **一個週末用 Claude Code 超越五年物理研究進度**（2026-12-19 Crypto Briefing，僅標題可用）：具體研究主題、方法與產出未見報導。
 
 ## 相關議題
 

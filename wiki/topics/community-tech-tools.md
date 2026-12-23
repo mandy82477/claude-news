@@ -3,7 +3,7 @@ page: "topics/community-tech-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-18"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 5
-inbound_links: 58
+inbound_links: 68
 attribution_count: 21
 attribution_last: "2026-11-19"
 top_source: "github"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-18
 
 > **工具目錄只留有人實際在用的 30 個**（2026-12-22）
@@ -46,6 +46,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 我卡在這裡
+
+症狀句與 [[topics/coding-workflow-guide]]「我想問的是⋯⋯」那張表一致：那張是主表，答每個症狀在開發流程的哪一段、官方怎麼做；這張只答同一個症狀要不要另外裝工具、先裝哪個。
 
 > 「證據」欄先寫這個判斷的強度與哪天下的，再寫最近一次確認專案還在的日期與當時看到的狀況；工具出資安事故、棄坑、下架這種急事，會寫進該列的證據欄與下面的推薦細節；全站層級的安全事件另見 [[topics/ai-agent-safety]]。
 

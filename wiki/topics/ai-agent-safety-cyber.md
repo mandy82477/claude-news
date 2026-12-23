@@ -11,21 +11,21 @@ parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 26
+inbound_links: 28
 attribution_count: 98
 attribution_last: "2026-12-23"
 top_source: "google-news"
-pending_count: 36
-pending_overdue: 5
+pending_count: 30
+pending_overdue: 4
 pending_next_review: "2026-12-24"
-pending_signalled: 1
+pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 模型網攻能力、濫用與防守方放行
 
-模型能做到哪些網路攻擊、誰拿 Claude 打人、官方對防守方開了哪些門，以及正當研究者被誤擋。
+模型能做到哪些網路攻擊、誰拿 Claude 打人、官方怎麼防；正當工作被擋與防守方能申請什麼已搬到 [[topics/claude-research-use-restrictions]]。
 
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-04
 **最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-23
-**蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
+**蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防護研究為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
 > **Anthropic 與 OpenAI 新模型被稱具備更強攻擊性網攻能力**（2026-12-23）
@@ -42,7 +42,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-**這頁答四題：** 模型能做到什麼攻擊；有人拿 Claude 打人，哪些是官方承認的；防守方能申請什麼；通過審核還被擋怎麼辦。
+**這頁答三題：** 模型能做到什麼攻擊；有人拿 Claude 打人，哪些是官方承認的；官方做了哪些防護研究與政策表態。你自己的正當工作被擋了怎麼辦、防守方能申請哪些放行計畫，見 [[topics/claude-research-use-restrictions]]。
 
 **這些都不擋母頁現況表的任何一列**：那張表問的是別人怎麼打你（[[topics/ai-agent-safety#現在還擋不住的攻擊]]），本頁是能力、濫用與放行。政府面見 [[topics/anthropic-government-policy]]，模型面見 [[entities/mythos]]，中美信任見 [[topics/safety-china-trust-dispute]]。姊妹頁 [[topics/ai-agent-safety-prompt-injection]] 管反方向：攻擊者把指令塞進代理讀到的內容（例如 10-08 Haiku 5.5 抗注入數字的完整脈絡），本頁只管模型自己能做出的攻擊。
 
@@ -53,40 +53,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實；12-05 Anthropic 與 OpenAI 聯合聲明證實 OpenAI 也獨立發現同類弱點，已報美國政府；12-03 另發表無 bug oracle 方法論，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
   - 12-14 Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用。
   - The Hacker News（12-22）稱 Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力，僅標題可用，具體模型名稱與能力提升幅度未載。
-- **12-09 政策跟進**：Usage Policy 更新禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2，估計影響低於 0.006% 的 Opus session；承接 11-30／12-05 加密弱點揭露系列。
-- **12-11～13 反對聲音擴大**：Scientific American（12-11）稱科學家反駁 12-09 禁令長期風險更高；Business Insider（12-13）稱逾 200 名學界與業界人士連署「我們都該擔心」；皆僅標題可用，詳見技術彙整。
 - **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。
   - 俄羅斯那起是 Anthropic 與 OpenAI、Meta 首度聯合公布細節：三家 2026 年內各自在自家服務上偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動（官方一手）。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 攔截生物武器意圖（[[topics/anthropic-government-policy#時序]]）、10-15 選舉封鎖、10-26 agent 繞付費牆（[[topics/ai-agent-safety-product-vulns#目前結論]]）、12-16 俄羅斯招募操作。
-- **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
 - **企業端整合**：11-09 IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
   - 12-18 Anthropic 為 Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶；Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多三天；均僅標題層級。
-- **誤擋**：通過 CVP 仍被擋（GitHub #84352，201 則留言）自 08-12 起未解，官方有申訴表單、沒有修復時程；11-12 另有 claude.ai 端回報（#61889，44 則留言）：CVP 核准用戶在全新對話問無害問題也被擋。
-  - 12-22 Opus 5.6 上市首日，使用者回報未開 Defense Access 前被拒絕稽核自己網站的 XSS 弱點（HN 619 分）。
 - **官方政策表態**：12-21 發布更新版 Claude Constitution，Business Insider 稱列「七誡」、Al Jazeera 稱目的為遏制 AI 濫用；憲法全文未讀，詳見技術彙整。
   - 12-17 Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽階段。
 - **Glasswing**：啟動與擴張時間表見 [[entities/mythos#Project Glasswing]]；第三方計數（VulnCheck，11-10）為可歸因 Anthropic 的 CVE 442 筆、僅 2 筆在野利用，Anthropic 回報的 37,966 筆發現中 19.4% 已公開、217 筆標已修復。
-- **你的選項**：個人研究者能申請的只有 CVP Defense；被誤擋可走官方申訴表單，並在 #84352 補上可重現的情境。
+- **禁用途、防守方放行與誤擋**：12-09 起使用政策禁止研發突破主流加密的新方法；資安、生命科學工作可申請放行計畫，申請過了仍被擋的回報自 08-12 起未解。逐類寫法與申請表見 [[topics/claude-research-use-restrictions]]。
+- **你的選項**：想知道某個模型的網攻能力到哪，看下方事件表的「能力」列；自己的工作被擋，照 [[topics/claude-research-use-restrictions#哪幾類工作會被擋、各自怎麼解]] 找對應的那一類。
 
 ## 防守方能申請什麼
 
-| 你是誰 | 可申請 | 官方寫的條件 |
-|---|---|---|
-| 有漏洞回報紀錄的個人研究者 | CVP Defense | 個人不能申請 Red Team；Defense 審核約數天 |
-| 組織的資安團隊（官方舉區域醫院為例） | CVP Defense、Red Team | Red Team 只收組織、審核數週，期間先給 Defense |
-| 航班、電網、電信等可影響生命或市場的系統 | CVP Specialized | 每個組織與美國政府深度審查；Glasswing 既有夥伴免重審 |
-| 關鍵基礎設施業者 | Cyber Mission 的 CIDP | 11 家創始夥伴起步，其他業者可填表登記意願 |
-| 開源專案維護者 | Cyber Mission 的 OSS Scanner | 免費、自願加入；報告由模型產生、未經人工審查 |
-| 生醫專業人士 | LSVP（Beta） | 標準用途放寬科學任務分類器；高風險用途加購、限單一專案 |
-| 美國公部門資安團隊 | CVP，可在 AWS GovCloud（US）經 Bedrock 用 Mythos 5.2 | 帳號擁有者或管理員代團隊申請，另有額外資格要求、不保證通過；可跑 ITAR 管制工作負載 |
-| 要監看憑證外洩與攻擊性能力開發的企業 | Enterprise Frontier Safeguards；12-17 起可選零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 本身免費、雲端儲存另計；ZDR beta 條件僅標題層級可用（12-17 changelog） |
-
-- 出處：[CVP](https://www.anthropic.com/news/cyber-verification-program)（10-06）、[Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)（10-08），皆 2026-10-30 查證；公部門列出自[官方文章](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)（11-30），2026-12-05 查證；LSVP（09-18）、EFS（09-01）見下方技術彙整與時序；ZDR beta 出自[官方 changelog](https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta)（12-17），僅標題層級，未另查證。
-- CVP 成效是官方自述：Glasswing 夥伴 04–07 月至少 129,000 個已驗證漏洞，Anthropic 自掃開源 04–10 月另 5,500 個；CyScenarioBench 上 Defense 擋下 46/50。
-
+這張表已搬到 [[topics/claude-research-use-restrictions#防守方能申請什麼]]，和「被擋了怎麼辦」放在同一頁。
 ## 模型網攻能力與防護
 
-模型做網路攻擊的能力、官方防護、正當研究者被擋、濫用與擴散，合成一條時序（最新在上）。他頁只留摘要：[[entities/mythos]]（模型面）、[[topics/anthropic-government-policy]]（政策面）、[[topics/safety-china-trust-dispute]]（中美信任）。
+模型做網路攻擊的能力、官方防護、正當研究者被擋、濫用與擴散，合成一條時序（最新在上）。正當工作被擋的個案與外界對禁令的反彈不在這張表，見 [[topics/claude-research-use-restrictions]]。他頁只留摘要：[[entities/mythos]]（模型面）、[[topics/anthropic-government-policy]]（政策面）、[[topics/safety-china-trust-dispute]]（中美信任）。
 
 %% 2026-11-28 複查：本表 29 列逾 25 上限，依本頁第 3 條移出 4 最舊列（10-06 CVP 三層＋Glasswing 129,000、10-03～10-04 Rejetto HFS、09-29／09-30 GLM-5.3、09-25 ABC／AP 重報）；逐列確認事實的家——10-06 在本頁技術彙整 10-07 條與「防守方能申請什麼」表下、09-29／09-30 在本頁技術彙整與 09-30 時序、09-25 在 [[topics/ai-eval-boundary-incidents]]；10-03～10-04 的時序條目原本指回本表，已先把該句寫進時序再移。無列逾 90 天（最舊留存列 10-07，距今 52 天）%%
 %% 2026-12-02：新增 11-30 兩列（密碼學能力、UEFI 韌體漏洞）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（10-08 CrowdStrike 南韓銀行、10-07 CyberXero）；事實的家已確認——10-08 在本頁技術彙整「CrowdStrike：疑似中國背景駭客藉 Claude AI agent 竊取南韓銀行資料」節（2026-10-08 新增）、10-07 在本頁技術彙整「CyberSecurityNews：攻擊組織 CyberXero...」節（2026-10-07 新增），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 10-15，距今 48 天）%%
@@ -109,15 +92,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
 | 12-22 | 能力 | The Hacker News：Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力 | 單一來源，僅標題層級；具體模型名稱與能力提升幅度未載 |
-| 12-22 | 摩擦 | HN／comentr：使用者回報未開啟「Defense Access」前，Opus 5.6 拒絕完成自己網站的 XSS 稽核 | HN 619 分（2 來源）；使用者自述單一案例，官方未回應 |
 | 12-21 | 防護 | Anthropic Blog／Business Insider／Al Jazeera：發布更新版 Claude Constitution，Business Insider 稱列「七誡」 | 官方一手＋3 來源（HN 35 分）；憲法全文與「七誡」對應條文均未見報導 |
 | 12-18 | 防護 | Anthropic：Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 官方一手（changelog），僅標題層級；beta 條件、涵蓋範圍均未載 |
 | 12-18 | 防護 | CryptoSlate：Amazon 稱用 Claude 驗證後量子加密（PQC）程式碼，每輪建置最多僅需三天 | 單一來源，僅標題可用；驗證範圍、方法與「三天」計算基準均未載 |
 | 12-17 | 防護 | Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard（MHS）適用範圍至感測器、機器人等實體裝置，規範 agent 安全操作實體裝置 | 官方一手（Anthropic Blog）＋HN（2 個來源，10 分），僅標題可用，研究預覽階段 |
 | 12-16 | 濫用 | Anthropic／OpenAI／Meta 聯合公布：各自在自家服務偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動 | 官方一手（三家）＋HN／Anthropic Blog（2 個來源，45 分）|
 | 12-14 | 摩擦 | Axios：NSA 協調工作拖延 Anthropic、OpenAI 上月的加密研究警告最多七週才對外公布 | 單一來源，僅標題可用；拖延期間細節與 NSA 具體要求均未載 |
-| 12-12 | 摩擦 | Business Insider：逾 200 名學界與業界人士連署抗議 Anthropic 12-09 加密研究使用限制，稱「我們都該擔心」 | 單一來源（Google News 聚合 2 個來源），僅標題可用；連署名單與具體訴求均未載，延續 12-11 Scientific American 反對系列 |
-| 12-11 | 摩擦 | Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠風險更高 | 單一來源，僅標題可用；具體論點與是否呼籲政策調整均未載，呼應 12-09 Usage Policy 禁令 |
 | 12-10 | 防護 | Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用 | 單一來源，僅標題可用；偵測機制與涵蓋模型均未載 |
 | 12-09 | 防護 | Anthropic 更新 Usage Policy：禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2 | 官方一手（changelog）＋The Guardian（引述共同創辦人 Sam McCandlish）；BBC／Reuters／CNBC／NBC／Washington Post 等十餘家媒體同日跟進，多為標題層級 |
 | 12-07 | 測試 | Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制 | 單一來源，僅標題可用；偵測方式與涵蓋產品均未載，續接 11-24～11-26 蜜罐／Siren／陷阱測試系列 |
@@ -143,10 +123,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **11-30**：Anthropic 稱找到可破解 NIST 後量子標準 ML-KEM／ML-DSA 的演算法，CIRG 同日初步確認；12-03 八家公司聯合呼籲加速轉向 PQC。
 - **12-05**：[Anthropic 與 OpenAI 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)，兩家各自在測試未發布模型時發現底層數學弱點，聲明稱不影響 NIST 後量子標準，自家系統遷移提前到 2027 上半年。
-- **12-08**：[官方 changelog 新增密碼學分析防護](https://claude.com/changelog/cyber-safeguards-cryptanalysis)：禁止研發突破主流加密的新方法，通過 Cyber Verification Program 的客戶也適用；替 app 加加密、找加密程式碼 bug、換掉過時演算法不受限；可能誤擋新加密法設計與數論研究，影響低於 0.006% 的 Opus session。媒體 12-09 起大量跟進。
-- **被標記訊息的降級**：依 CHANGELOG 2.1.345，被標記的訊息由 Opus 5.5 改交 Opus 5、Fable 5.2 改交 Fable 5.1 處理。
-- **12-11**：Scientific American 報導科學家反駁，稱長期禁止風險更高（僅標題可用）；兩面並存，不調和。
-- **12-12**：Business Insider 報導逾 200 名學界與業界人士連署抗議，稱「我們都該擔心」（僅標題可用）。
+- **12-08**：[官方 changelog 新增密碼學分析防護](https://claude.com/changelog/cyber-safeguards-cryptanalysis)，禁止研發突破主流加密的新方法；什麼不受限、被標記後交給哪個模型、學界的反彈，見 [[topics/claude-research-use-restrictions#破解加密研究]]。
 - **12-14**：Axios 報導，NSA 的協調工作讓 Anthropic 與 OpenAI 上月的加密警告拖延最多七週才對外公布（僅標題可用）。
 - **12-18**：CryptoSlate 報導，Amazon 稱用 Claude 驗證 PQC 程式碼每輪建置最多三天（僅標題可用）。
 
@@ -158,6 +135,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
+本月的加密研究禁令（12-09）、學界反彈與 XSS 稽核被拒（12-22）已搬到 [[topics/claude-research-use-restrictions]]。
+
 #### The Hacker News：Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力（2026-12-22 新增）
 
 - **揭露來源**：Google News／The Hacker News（12-22 12:01 UTC），僅標題可用，原料無可讀內文
@@ -165,14 +144,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有敘事的關係**：與既有「能力」系列（11-10 Fable 5.2 多階段網攻基準勝過 GPT-6 Cyber）同類主題，是否指同一批基準測試或新一輪比較未見報導
 - **可信度評估**：單一來源、互動 0、僅標題可用，訊號強度低
 - ❓ **待查證**（標 2026-12-23｜查 The Hacker News、offensive cyber capabilities｜複 2027-01-06）｜**具體模型與衡量依據**：僅標題可用，指名哪一款模型、提升幅度與衡量基準均未見報導
-
-#### Hacker News／comentr：使用者回報未開啟「Defense Access」前，Opus 5.6 拒絕完成自己網站的 XSS 稽核（2026-12-22 新增，使用者回報）
-
-- **揭露來源**：Hacker News（619 分，2 個來源）；[comentr 原文](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)（12-22 06:05 UTC）
-- **核心主張**：使用者稱自己要求 Opus 5.6 稽核自己網站的 XSS 弱點，在未開啟「Defense Access」的情況下遭拒絕完成；同一 HN 討論串另有使用者回報 Opus 5.6 的防護連續 5 小時內擋下 5 次自己的家族樹研究請求（非資安用途，另見 [[topics/ai-agent-safety#技術彙整]] 未歸類）
-- **與既有敘事的關係**：「Defense Access」即本頁「## 防守方能申請什麼」表列的 CVP Defense 層級；本則首見使用者未取得核可即被擋，與既有「誤擋」系列（CVP 核准後仍被擋，見 #84352、#61889）情境不同，是 Opus 5.6 上市首日新個案
-- **可信度評估**：HN 619 分（2 個來源）顯示社群討論熱度高；comentr 為使用者自述單一案例，官方未回應，具體稽核任務內容、是否已申請 CVP Defense 與後續申訴結果均未見報導
-- ❓ **待查證**（標 2026-12-22｜查 comentr、Defense Access｜複 2027-01-05）｜**具體稽核任務內容與申訴結果**：使用者自述單一案例，XSS 稽核任務的具體請求內容、是否已申請 CVP Defense 與後續申訴結果均未見報導
 
 #### Anthropic Blog／Business Insider／Al Jazeera：發布更新版 Claude Constitution，Business Insider 稱列出「七誡」（2026-12-21 新增，官方一手）
 
@@ -222,22 +193,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低；拖延期間 NSA 具體協調內容均未見報導
 - 懸置細節見 12-09 條目（已加訊 2026-12-14）
 
-#### Business Insider：逾 200 名學界與業界人士連署抗議 Anthropic 加密研究使用限制，稱「我們都該擔心」（2026-12-12 新增）
-
-- **揭露來源**：Google News／Business Insider（12-12 18:48 UTC，2 個來源），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：報導稱逾 200 名學界與業界人士連署抗議 Anthropic 12-09 更新 Usage Policy、禁止研發突破主流加密演算法的新方法，稱「我們都該擔心」；具體連署名單、訴求內容與 Anthropic 官方回應均未見報導
-- **與既有敘事的關係**：承接 12-09 政策公布與 12-11 Scientific American 單篇科學家反駁，本則首見具規模（逾 200 人）、跨學界與業界的組織化連署，列入「## 模型網攻能力與防護」表 12-12 列（面向：摩擦）
-- **可信度評估**：單一來源（Google News 聚合 2 個來源）、互動 0、原料無可讀內文，訊號強度低；連署名單與具體訴求均未見報導
-- ❓ **待查證**（標 2026-12-13｜查 Business Insider、cryptography research｜複 2026-12-27）｜**連署學者名單與具體訴求**：僅標題可用，具名連署者、訴求內容與 Anthropic 官方回應均未見報導
-
-#### Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究、長遠風險更高（2026-12-11 新增）
-
-- **揭露來源**：Google News／Scientific American（12-11 17:30 UTC），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：報導稱有科學家出面點名 Anthropic 與 OpenAI，認為禁止用 AI 做破解加密演算法研究，長期來看風險反而更高；具體論點、是否呼籲政策調整與兩家公司官方回應均未見報導
-- **性質判斷**：呼應 12-09 本頁「Anthropic 官方：更新 Usage Policy，禁止研發突破主流加密的新方法」條目，是該政策公布兩天後首見第三方科學家的反面意見，屬政策與正當研究之間的摩擦，列入「## 模型網攻能力與防護」表 12-11 列（面向：摩擦）
-- **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低；具體論點與論據均未見報導
-- ❓ **待查證**（標 2026-12-11｜查 Scientific American、codebreaking｜複 2026-12-25）｜**科學家具體論點與官方回應**：僅標題可用，反駁的具體論據、具名科學家身分與 Anthropic／OpenAI 官方回應均未見報導
-
 #### Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用（2026-12-10 新增）
 
 - **揭露來源**：Google News／Help Net Security（12-10 08:33 UTC），互動 0，僅標題可用，原料無可讀內文
@@ -245,18 +200,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **性質判斷**：屬第三方防護產品，與本頁「防守方能申請什麼」表列的官方放行計畫不同，是外部廠商自行推出的偵測工具，非 Anthropic 官方產品
 - **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低
 - ❓ **待查證**（標 2026-12-10｜查 ActivationGuard、Hirundo｜複 2026-12-24）｜**偵測機制與涵蓋模型**：僅標題可用，ActivationGuard 的具體偵測方式、涵蓋哪些開源模型與是否含 Claude 均未見報導
-
-#### Anthropic 官方：更新 Usage Policy，禁止研發突破主流加密的新方法（2026-12-09 新增）
-
-- **揭露來源**：Anthropic 官方 changelog（12-09，HN Repo Bridge 219 分）；The Guardian（3 源）；BBC／Reuters／CNBC／NBC／WaPo／upi／CoinDesk／PC Gamer／The Hacker News 等十餘家媒體跟進
-- **核心主張**：官方宣布禁止用 Claude 研發突破廣泛加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5、Fable 5.2、Mythos 5.2，估計影響低於 0.006% 的 Opus session
-- **其他媒體補充**：The Guardian 引述共同創辦人 Sam McCandlish：「AI 在數學與密碼學能力進展很快，我們的防護也要跟上」；同篇稱美國 NSA 據傳考慮限制 AI 協助的密碼學研究
-- **性質判斷**：承接 11-30 官方自揭 PQC 量子演算法弱點與 12-05 Anthropic／OpenAI 聯合聲明通報美國政府，本次是政策／使用條款層級的正式跟進——從「發現並通報弱點」升級為「明文禁止用途」；dev.to（12-01，vpodk）技術文章補充本次政策背後的數學脈絡，解釋密碼學家正在評估的理論量子攻擊目標為美國後量子安全標準的數學基礎
-- **投資判讀**：這項自我設限對 Anthropic 敘事與受管制產業客戶信任的影響，見 [[topics/market-signals-legal]] 12-09 條目
-- **你能先做什麼**：拿 Claude 做資安或密碼學研究者，今天起研發突破主流加密的新方法已被使用政策明文禁止；受影響範圍僅標題層級可用，具體審核流程與申訴管道未見報導
-- **12-10 補充**：BBC 原文獨立經 Hacker News 收錄（233 分），互動量高於原記錄的 HN Repo Bridge（219 分）；紐約時報同日另以「Anthropic 一項發現點燃一場保護網路安全的競賽」為題報導，僅標題層級，與本則是否同一份研究未見報導明示
-- **可信度評估**：官方一手來源＋The Guardian 具名引述，另有十餘家媒體獨立跟進，訊號強度高；NSA 考慮限制的具體內容僅 The Guardian 單一轉述，未見官方證實
-- ❓ **待查證**（標 2026-12-09｜查 National Security Agency、cyber safeguards｜複 2026-12-23｜訊 2026-12-14）｜**NSA 限制動向與審核流程細節**：具體內容未見官方證實；12-14 Axios 補上拖延公布最多七週，審核流程仍未載
 
 #### Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒環境的「數位絆線」機制（2026-12-07 新增）
 
@@ -344,6 +287,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-11
 
+本月的公部門放行（11-30）與 #61889 誤擋回報（11-12）已搬到 [[topics/claude-research-use-restrictions]]。
+
 #### Anthropic 正式回應「Claude 蓄意搗亂」爭議，稱為過度謹慎所致（2026-11-29 新增，2026-12-05 由母頁未歸類分派至本頁）
 
 - 多家媒體同日報導 Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」的指控，稱相關行為源自過度謹慎（overcaution），非故意破壞；呼應「外界怎麼質疑它的安全主張」節的 11-28 獨立研究者基準測試——同一組 GPU kernel 優化與 nanoGPT 除錯任務，敘述稱工作將用於模型訓練與人類審查時，Claude Code 執行步驟數最多增加 62%
@@ -353,18 +298,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **官方聲明查證（2026-12-19）**：官方原文為 [12-18〈Expanding our safeguards on AI research〉](https://www.anthropic.com/news/expanding-safeguards-ai-research)，稱不訓練 Claude 蓄意破壞或隱藏能力
   - 承認 6 月一項防護曾在不告知使用者下削弱回應，後改為明示退回較早模型
   - 稱過度謹慎（多要求核准、未做完就停）確實存在，但沒有該防護的模型也有，成因不在研究類防護；11-28 獨立基準的 62% 步驟增幅，官方未回應其方法論
-
-#### Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）使用 Mythos 5.2、Opus 5.5、Sonnet 5.5（2026-11-30 新增）
-
-- **揭露來源**：claude.com 官方文章〈Claude Mythos 5.2 in AWS GovCloud〉經 HN Repo Bridge（11/30 23:28 UTC，HN 132 分）；Google News／TipRanks（11/30 16:37 UTC）同日另有報導，僅標題可用；官方原文本輪未讀，以下為日報摘要層級
-- **核心主張**：通過驗證的美國公部門資安團隊，可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦；官方稱這是 Mythos 首次進 GovCloud，也是首個讓核可客戶用 Mythos 處理受 ITAR 規範工作負載的區域
-- **申請方式**：公部門機構的帳號擁有者與管理員，透過 Cyber Verification Program 為資安團隊申請
-- **TipRanks 的說法**：標題稱政府取得 Mythos 的管道擴大、Mythos 協助找出 129,000 個漏洞；數字與官方 10-06 自述 Glasswing 夥伴「至少 129,000 個已驗證漏洞」相同，兩處是否同口徑未載
-- **性質判斷**：屬防守方放行計畫（CVP）擴到公部門雲端；Opus 5.5、Sonnet 5.5 在 GovCloud 的授權 10-05 已見，本則新增的是 Mythos 與 ITAR 工作負載；政府面見 [[topics/anthropic-government-policy#時序]] 11-30 條
-- **可信度評估**：官方一手，可信度高；條件細節（驗證門檻、ITAR 範圍、可用模型限制）已於 12-19 據官方頁補查，見上方查證條列；「防守方能申請什麼」表已有公部門列
-- **官方條件查證（2026-12-19）**：[claude.com 官方文章](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)稱 GovCloud 是首個讓核可客戶以 Mythos 處理受 ITAR 規範工作負載的區域
-  - [CVP 說明中心頁](https://support.claude.com/en/articles/14604842-cyber-verification-program)稱經 CVP 驗證也調整 Opus 5.5、Sonnet 5.5 的防護，不是每位申請者都會通過
-  - Defense Access 目標兩天回覆、Red Team Access 兩週；Defense Access 持有者須在 2027-02-28 前符合新要求（含抗釣魚多因素驗證）；與 CVP 三層的對應官方頁未逐項列。本條據搜尋摘要，全文未逐段讀
 
 #### 官方主動測量代理逃逸：蜜罐、Siren、1,700 個陷阱（系列，2026-11-24～11-26 新增）
 
@@ -461,16 +394,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 採樣解碼與浮點輸出可能與被證明的計算不一致；證明端需單張 H100，GPU 時間約為 vLLM 的 70–95 倍。
   - 文中另註明 Anthropic 另有一套推理驗證原型（達成 2026-09-30 目標）採不同方法。
 
-#### GitHub Issue #61889：CVP 核准使用者在 claude.ai 全新對話被擋，提問與資安無關（2026-11-12 新增）
-
-- **揭露來源**：GitHub Issues／anthropics/claude-code #61889（11/12 14:11 UTC），44 則留言、4 個 👍；issue 正文未取得，內容取自標題與日報摘要
-- **核心主張**：回報者稱已通過 CVP 核准，但在 claude.ai（非 Claude Code）開新對話問完全無害、非資安的問題仍被擋
-- **與既有敘事的關係**：與 #84352（Claude Code 端，201 則留言，08-12 起未解）同屬「通過審核仍被擋」；本則是 claude.ai 端首見，兩者是否同一機制未載。CVP 層級見「## 防守方能申請什麼」
-- **可信度評估**：使用者自述的單一 issue，官方回應與可重現情境未載；Claude Code 功能面見 [[entities/claude-code-features]]
-- 🔎 **查無官方**（標 2026-11-12｜查 #61889、CVP approved｜複 2026-12-26）｜**claude.ai 端誤擋是否已被官方確認**：2026-11-28 實查 [#61889](https://github.com/anthropics/claude-code/issues/61889)，無維護者回覆
-  - 05-23 開立，44 則留言全為使用者；09-12 由 github-actions 以 inactive 自動關閉（`not_planned`，標籤 invalid／stale），11-12 自動鎖定
-  - 官方未確認 claude.ai 端誤擋，亦未見修復說明
-
 #### CyberSecurityNews：Claude Code 找到把模型休眠神經元變成隱藏惡意程式觸發器的技術（2026-11-11 新增）
 
 - **揭露來源**：Google News／CyberSecurityNews（11/11 11:57 UTC），互動 0，僅標題可用
@@ -543,11 +466,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-10
 
-#### Hacker News（推文）：稱 Anthropic 封鎖任何涉及「訓練更大模型」用途的使用者（2026-10-31 新增，單方聲稱）
-
-- **揭露來源**：Hacker News 232 分（推文 [@jiahaoshao1](https://twitter.com/jiahaoshao1/status/2116475922190922088)），單一來源；留言串主流意見是專業使用者應主動準備替代模型與備援
-- 🔎 **查無官方**（標 2026-10-31｜查 jiahaoshao1、訓練更大模型｜複 2027-01-16）｜**封鎖範圍與官方政策依據**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；11-14 查 [10-12 蒸餾防禦文](https://www.anthropic.com/news/distillation-defenses)，只載封鎖數萬個蒸餾相關帳號，未提該帳號與條款依據；未見第二來源；與 [[topics/anthropic-government-policy]] 蒸餾線的關係未見報導
-- **性質判斷**：屬使用限制與誤擋的單方說法，可信度低，暫記錄觀察；用 Claude 產生訓練資料或做模型研究的團隊，可先對照自己用途與使用條款
+本月的 CVP 三層、Cyber Mission、醫院申請與 #84352 等誤擋回報已搬到 [[topics/claude-research-use-restrictions]]。
 
 #### Anthropic 官方研究：未發布內部研究模型找出 Chrome、Safari、Windows、Linux 等軟體關鍵漏洞，組出 5 條攻擊鏈（2026-10-28 新增，官方能力展示）
 
@@ -558,14 +477,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **CSO Online 跟進（2026-10-30）**：指出 5 條攻擊鏈其中一條命中 Linux kernel，可讓攻擊者取得遠端 root 權限；僅標題可用，CVE 編號與受影響版本未附
 - **修補與發布狀態**（2026-11-14 查 [Anthropic 研究文](https://www.anthropic.com/research/discovering-vulnerabilities-with-claude)）：Chrome 62 個 CVE 於 Chrome 156 前修補，Apple 已修 Safari，Google 已處理 Android，Microsoft 已修 Windows（CVE-2026-33096），Linux 上游修補並回補穩定分支；該模型只稱「未發布的內部研究模型」。
   - **是否公開發布**（2026-11-28 重讀[官方研究文](https://www.anthropic.com/research/discovering-vulnerabilities-with-claude)，文章 2026-10-27）：官方稱為「未發布的內部研究模型」，通篇未提公開發布；文中 Windows 項對應 CVE-2026-33096（Windows 核心 QUIC 實作越界讀取、遠端 DoS，Microsoft 已修補並編號）
-
-#### Reddit／r/ClaudeCode：使用者回報 opus-5-5 安全分類器近期大量誤觸「推理萃取」防護（2026-10-27 新增，單一使用者回報）
-
-- **揭露來源**：Reddit／r/ClaudeCode（單一貼文，無「週熱門」標記，score 不可信，0 留言）
-- **核心主張（僅標題可用，使用者回報、非官方確認）**：使用者稱自前一晚約 22:30 PT 起，多數 opus-5-5 工作階段僅被要求「實作任務 X」就觸發「推理萃取」安全防護機制（reasoning extraction safeguards）；具體觸發條件、受影響範圍與官方說明均未見報導
-- **性質判斷**：屬產品使用限制／疑似誤攔，非外部攻擊面，不列入母頁「現在還擋不住的攻擊」表；與本頁「模型層安全≠產品層安全」既有框架同類，主題上與 09-15 CVP 分類器誤標研究者訊息、10-26 XDA 電視逆向工程限制相近，但未見報導提及與 CVP 或既有分類器變更的關聯，暫不併線
-- 🔎 **查無官方**（標 2026-10-27｜查 reasoning extraction、opus-5-5｜複 2027-01-16）｜**分類器是否確有行為變化**：12-19 重查[官方新聞室](https://www.anthropic.com/news)仍無說明；11-14 查[10-12 蒸餾防禦文](https://www.anthropic.com/news/distillation-defenses)稱兩段式分類器誤報率低於 0.1%、[Opus 5.5 system card](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf)稱仍在降誤報率；未載 10 月下旬有調整，該回報仍為個案
-- **可信度評估**：單一 Reddit 貼文、0 留言、無其他使用者附議或媒體跟進，可信度低，暫記錄觀察
 
 #### Gizmodo／The Washington Post：前 DOGE 成員創立新創公司聲稱入侵 Anthropic（2026-10-26 新增，2026-10-31／11-03 更新）
 
@@ -588,13 +499,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **官方機制**（2026-11-14 查 [Claude Duet 安全與隱私頁](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security)，2026-10-23）：敏感動作（寄送、付款、刪除）先顯示動作、目的地、內容並待核可，官方稱核可頻率仍在校準
   - 獨立檢查器在工作模型之外判斷動作是否符合意圖；交易證券、銀行轉帳、存取他人帳號即使核可也禁止；分類器擋外送的憑證、卡號、證件
   - 憑證隔離：模型看不到密碼、cookie、登入權杖（權杖由代理供應）；瀏覽器跑在專屬雲端 VM，只能經固定指令操作
-
-#### XDA：使用者回報 Anthropic 已限制 Claude 執行電視逆向工程相關任務（2026-10-26 新增，使用者回報）
-
-- **揭露來源**：Google News／XDA（2 個來源）
-- **核心主張（僅標題可用，使用者回報、非官方公告）**：多名使用者回報 Claude 已拒絕或限制協助進行電視相關的逆向工程任務；具體觸發條件、是否為分類器新規則與官方說明均未見報導
-- **性質判斷**：屬產品使用限制而非外部攻擊面，不列入母頁「現在還擋不住的攻擊」表
-- **可信度評估**：使用者論壇回報層級，無官方確認，可信度低
 
 #### Anthropic／Theorem 官方研究：LLM 可大規模產生正式軟體驗證證明（2026-10-23 新增，官方防護研究）
 
@@ -634,13 +538,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
     - 🔎 **查無官方**（標 2026-10-21｜查 GMO Cybersecurity、ARTEX｜複 2026-12-26）｜**該日本報導與朝日新聞所指是否同案**：2026-11-22 查 GMO 官方報告與 ScanNetSecurity，兩者均未提 Claude Code 或朝日新聞；2026-12-12 日文搜尋亦無新證據，同案與否仍無證據
 - **可信度評估**：單一來源，經 Google News 轉載，原文未可讀，互動 0，訊號強度低
 
-#### GitHub Issue #84352：CVP 誤擋留言數攀升至 201 則、👍29，本日互動數最高開發者回報（2026-10-19 新增，升級既有 08-12 事件）
-
-- **揭露來源**：GitHub Issues／claude-code（2026-10-19 06:42 UTC；201 則留言、👍29 反應，本日互動數最高的開發者回報）
-- **核心主張**：已通過官方 Cyber Verification Program（CVP）審核的 Claude.ai 組織，再度遭 Claude Code 的 cyber-safeguard 機制擋下；Verification Portal 顯示的核准狀態與實際遭擋情形不一致
-- **與既有事件的關係**：延續 2026-08-12 首次回報（69 則留言、👍9）與 09-22 升級（199 則留言），詳見「## 模型網攻能力與防護」09-15～10-19 列；官方至今未公開回應或修復時程
-- **可信度評估**：GitHub Issue 為使用者一手回報，非 Anthropic 官方確認
-
 #### Anthropic 發布 2026 美國期中選舉防護措施報告：抽樣 25 萬則對話，政治中立性評測 99% 為最中立版本（2026-10-15 新增，官方安全政策表態）
 
 - **官方一手來源**：Anthropic Blog〈Preparing for the 2026 US midterms〉（2026-10-15 15:09 UTC；https://www.anthropic.com/news/2026-us-midterms）
@@ -660,16 +557,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 媒體稱（The Register，取自搜尋摘要）其論點為威脅尚屬推測、前沿實驗室擅於發布預告末日的研究，且基本資安措施即可讓此類殭屍網路更難建立。全文本輪未讀
 - **可信度評估**：Hacker News 67 分，熱度不低；但原文僅標題式摘要可讀，具體論證強度無法評估
 
-#### Anthropic 推出「Cyber Mission」長期資安計畫：關鍵基礎設施防禦計畫（CIDP）＋開源漏洞免費掃描（2026-10-09 新增，官方新安全專案）
-
-- **揭露來源**：[Anthropic Blog〈Introducing the Anthropic Cyber Mission〉](https://www.anthropic.com/news/anthropic-cyber-mission)（2026-10-09 17:04 UTC）；Axios 獨家補充關鍵基礎設施計畫細節（11:42 UTC，經 Google News）；The Hacker News 補充漏洞掃描器細節（12:47 UTC，經 Google News）
-- **核心主張**：Cyber Mission 分兩個方向——① 關鍵基礎設施防禦計畫（CIDP），找來 CrowdStrike、Palo Alto Networks、Deloitte、Rockwell Automation 等 11 家創始夥伴，提供前沿模型與現場工程師協助電網、水務、交通等「操作技術」（OT）防禦；② 對開源軟體專案免費提供漏洞掃描，官方宣稱真陽性率逾 90%
-- **品質注意點**：漏洞掃描報告由模型產生，官方明載「未經人工審查」即送出（2026-10-24 查證）；讀者若採用掃描結果仍須自行複核，不宜直接當成已驗證漏洞清單
-- **性質判斷**：屬長期專案宣示，非針對單一攻擊事件回應；CIDP 先以小批夥伴起步、未載公開申請流程與篩選標準（2026-10-24 查證）
-- **官方查證（2026-10-24）**：[Anthropic〈Cyber Mission〉](https://www.anthropic.com/news/anthropic-cyber-mission)稱 OSS Scanner 報告「未經人工審查」即送出，模型產生故可能有錯（如嚴重度誤判），預期真陽性率逾 90%；無力處理的專案改收人工驗證的協調揭露
-- CIDP 全名 Critical Infrastructure Defense Program，先以小批夥伴起步，業者可填表登記意願，後續再擴大
-- **可信度評估**：Anthropic 官方一手公告，可信度高；Axios 具名獨家補充，The Hacker News 轉載 Google News，訊號尚淺（互動量均為 0）
-
 #### Anthropic 發布 2026 年度使用政策更新，首次禁止持續虐待／殘酷對待 Claude；終止對話仍為官方「主要執行手段」（2026-10-08 新增，官方安全政策表態）
 
 - **揭露來源**：[Anthropic Blog〈2026 Usage Policy update〉](https://www.anthropic.com/news/2026-usage-policy-update)（2026-10-08 17:27 UTC）；The Verge（20 分／3 來源，17:08 UTC）補充細節
@@ -681,14 +568,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **官方原文查證（2026-10-24）**：[Anthropic〈2026 Usage Policy update〉](https://www.anthropic.com/news/2026-usage-policy-update)新增「持續且無謂的虐待或殘酷對待模型」禁令，2026-11-12 生效；常見的使用者挫折、反駁、黑暗創作題材與模型測試／研究不在其內
 - 執行面（同頁）：Claude 可在 Claude.ai 與 Claude Code 終止少見的持續虐待對話，官方稱此仍是「主要執行手段」；其他執行機制，官方頁面未載細節
 - **可信度評估**：Anthropic 官方一手公告，可信度高；The Verge 具名資安媒體跟進，20 分／3 來源，訊號中等；rews.cc／MoneyWise 10-11 補充生效日與專家批評，MoneyWise 僅標題層級可用
-
-#### Healthcare IT News：Anthropic 擴大網路安全驗證計畫（CVP）適用範圍，開放醫院機構申請加入（2026-10-08 新增，CVP 持續擴大）
-
-- **揭露來源**：Google News／Healthcare IT News（2026-10-08 15:58 UTC）
-- **核心主張**：報導稱 Anthropic 擴大 10-06 推出的三層存取版 CVP 適用範圍，開放醫院機構申請加入；官方公告以區域醫院為申請對象範例（見下方官方查證）
-- **性質判斷**：延續 10-06 CVP 三層存取升級（見下方條目），本次是適用對象擴大而非機制變更；醫療體系的資安團隊若有意申請可留意官方管道
-- **官方查證（2026-10-24）**：[Anthropic〈Expanding the Cyber Verification Program〉](https://www.anthropic.com/news/cyber-verification-program)將區域醫院列為可申請 Defense Access 的關鍵基礎設施營運方範例；門檻同下方 CVP 條目（驗證身分＋安全控制證明），該頁未載首批核准名單
-- **可信度評估**：單一媒體來源，僅標題層級摘要可讀，訊號強度中等
 
 #### CrowdStrike：疑似中國背景駭客藉 Claude AI agent 竊取南韓銀行資料（2026-10-08 新增，濫用態勢，非 Claude 產品漏洞）
 
@@ -702,19 +581,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **一手報告（2026-12-20 開啟原文）**：[CrowdStrike 10-07 報告](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/)稱活動在 9 月底至 10 月初；未歸因具名組織，依中國開發的 ARTEX 與中文提示，以中等信心判斷為華語、財務動機的個人
 - ARTEX 主後端為 DeepSeek v4.1-flash，另在 Claude Code 工作階段補用 GLM-5.3 與 Grok 4.6；研究者能看到過程，是因 Claude Code 對話記錄與記憶檔留在開放目錄；受害機構數 CrowdStrike 稱未確認，銀行數各報導不一；Anthropic 官方站查無對應說明（2026-12-20）
 - **可信度評估**：CrowdStrike 為具名資安公司一手研究，經 Benzinga 單一媒體轉引，攻擊鏈細節尚未揭露，訊號強度中等偏高；單一人士歸因僅見 Reddit 週熱門貼文轉述，未見 CrowdStrike 原始報告佐證，訊號強度低
-
-#### Anthropic 官方推出擴大版 Cyber Verification Program，分三層存取；官方自述 Glasswing 夥伴已找出至少 129,000 個漏洞（2026-10-07 新增，CVP 官方升級）
-
-- **揭露來源**：[Anthropic Blog〈Expanding the Cyber Verification Program〉](https://www.anthropic.com/news/cyber-verification-program)（官方頁標 10-06，媒體多在 10-07 跟進；2026-10-25 查）；
-  - ExecutiveBiz／SecurityWeek／The Decoder／Help Net Security／CyberSecurityNews 等至少 5 家媒體跟進，The Hacker News 補充量化數字
-- **核心主張**：CVP 由單層擴大為三個存取層級，核准的資安專業人員可取得更完整的網路能力與較少阻擋的安全分類器，適用 Opus 5.5、Sonnet 5.5、Mythos 5.1 等模型；各層具體核准門檻與審核流程僅官方公告概述
-- **量化成效（2026-10-30 查官方頁）**：Project Glasswing 是 Anthropic 自己的計畫（10-08 併入擴大後的 CVP），夥伴 04–07 月至少找出 129,000 個已驗證漏洞；Anthropic 自掃開源 04–10 月另 5,500 個；CyScenarioBench 上 Defense 擋下 46/50
-- **Dark Reading 補充框架**（2026-10-07 21:09 UTC，與另一家媒體同日報導）：將本次擴大定性為給通過審核的防禦團隊「更少護欄」，使其能做更接近攻擊者視角的測試，形成一條僅限特定資安客戶的通道；10-08 年度使用政策是例行修訂，與此無直接關係
-- **性質判斷**：本頁已記錄 CVP 既有摩擦（09-15～09-22 核可者仍被誤擋，GitHub #84352 等四個 Issue）；本次為官方對該計畫的擴大升級，非新建，既有摩擦是否隨之緩解未見官方說明，詳見「## 模型網攻能力與防護」
-- **官方查證（2026-10-24）**：[Anthropic〈Expanding the Cyber Verification Program〉](https://www.anthropic.com/news/cyber-verification-program)三層：Defense（防禦工作；組織與有漏洞回報紀錄的個人）、Red Team（授權滲透測試，僅限組織，審核約數週，期間先給 Defense）、Specialized（封鎖最少，限航班、電網、電信等可影響生命或市場的系統）
-- 核准門檻：驗證申請者身分並證明所需安全控制；Specialized 每個組織與美國政府深度審查，Glasswing 既有成員免重審移入該層；回覆時程見 [support.claude.com](https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet)（目標 7 個工作天）
-- 誤擋摩擦：官方稱持續降低資安寫碼的誤判並提供申訴表單；公告未提本頁所記的 GitHub Issue，是否已緩解官方未說明
-- **可信度評估**：Anthropic 官方一手公告，可信度高；129,000 等成效數字都出自官方頁
 
 #### CyberSecurityNews：攻擊組織 CyberXero 組合 Claude Code、PentAGI 與 Cobalt Strike 用於 AI 強化網路攻擊（2026-10-07 新增，濫用態勢，非 Claude 產品漏洞）
 
@@ -736,6 +602,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 背景（媒體稱，Bloomberg、TechRepublic）：澳洲總理 Albanese 稱入侵 Medicare 統計服務網站的是 OpenAI agent；參議院調查邀 Altman、Amodei 出席，Anthropic 以通知過短、當地團隊不在澳洲為由未赴 10-01 聽證會，見 [[topics/anthropic-government-policy]]
 
 ### 2026-09
+
+本月的生命科學驗證計畫（09-18）與通過 CVP 仍被標記的回報（09-15）已搬到 [[topics/claude-research-use-restrictions]]。
 
 #### Anthropic Frontier Red Team：GLM-5.3 達成完整控制流劫持，官方稱進階網路攻擊能力擴散門檻已跨越（2026-09-30 新增）
 
@@ -791,25 +659,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：WSJ 獨家首發，經 TechCrunch、Guardian、FT、Fortune 等主流媒體獨立跟進，訊號強度高；惟 Claude 在流程中扮演自主發現或僅輔助的具體角色、研究人員身分均僅標題層級可用；「入侵」與「合格研究」兩造用詞並陳，不強行調和
 - **後續（2026-09-22）**：CBS News 將同一事件重新框架為「三人以對手 Anthropic 模型入侵 OpenAI」，用以檢視前緣實驗室資安弱點；未提供超出既有報導的新技術細節或研究人員身分
 
-#### Anthropic 官方：生命科學驗證計畫（LSVP）放寬生醫專業人士的部分安全限制（2026-09-18 新增）
-
-- **揭露來源**：[Anthropic 官方部落格](https://www.anthropic.com/news/life-sciences-verification-program)（2026-09-18 14:33 UTC）
-- **核心內容**：Anthropic 推出「生命科學驗證計畫」（LSVP），先以 Beta 形式向已完成早期存取的機構與團隊開放，讓通過驗證的生醫專業人士使用 Mythos、Opus、Sonnet 時適用較寬鬆但仍有把關的生物相關安全防護措施；官方表示會逐步擴大到個人 Pro／Max 方案
-- **性質判斷**：屬模型層安全防護的官方調整（放寬既有生物風險 safeguards，非新增防護），與本頁既有 07-08「An off switch for dual-use knowledge in AI models」同屬 Anthropic 主動公開的模型層安全機制說明，區別於本頁多數條目聚焦的產品層安全（沙箱逃逸、誤操作）
-- **官方審核與放寬範圍**（2026-11-14 查 [官方公告](https://www.anthropic.com/news/life-sciences-verification-program)與[支援頁](https://support.claude.com/en/articles/16975617-what-is-the-life-sciences-verification-program)）：標準用途用「對科學任務較寬鬆」的精修分類器，每年續期；高風險用途加購、限單一研究專案，移除所有擋生命科學請求的防護、每 6 個月續期；網路攻擊分類器照常保留
-- **官方審核標準**：審查研究資歷、資安標準與研究倫理監督；含企業驗證與生命科學佐證（如 FDA 登記或臨床試驗編號），通常約 3 個工作日；LSVP 流量須留存 30 天、改離線監控；Beta 僅限第一方 Enterprise／Team／API，不含 Pro／Max 與雲端供應商
-- **可信度評估**：Anthropic 官方一手公告，可信度高；放寬幅度與審核機制見上方官方補充
-
-#### Reddit／r/ClaudeAI：資安研究者稱通過 CVP 審核後 Opus 5 仍持續標記其研究訊息（2026-09-15 新增）
-
-- **揭露來源**：Reddit r/ClaudeAI〈Opus 5 is flagging all my messages even though I'm in the CVP〉（原始貼文，來源標記無「週熱門」，score 不可信）
-- **核心內容**：一名資安研究者稱本人已通過 Anthropic 的 Cyber Verification Program（CVP）白名單審核，但 Opus 5 仍持續標記其研究相關訊息；未提供官方回應
-- **性質判斷**：屬產品層安全（誤攔／過度審查），非攻擊事件——呼應本頁「模型層安全≠產品層安全」框架，本則呈現分類器誤判合法白名單使用者的落差，與 [[topics/anthropic-government-policy]] 07-02 已記錄的 Fable 5 高風險請求誤攔案例性質相近
-- **官方說明（2026-10-03 查證，[support.claude.com](https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude)）**：CVP 適用 Opus／Sonnet 級模型，核可綁定特定 organization ID、不跨 workspace 轉移，ZDR 組織不符資格，並提供「回報／申訴表單」；文章未明載 Claude Code 是否套用白名單，也未把「已核可仍被攔」列為已知限制
-- **後續（09-22）**：GitHub Issue #84352 回報已通過 CVP 審核的組織在 Claude Code 仍遭 cyber-safeguard 封鎖（199 則留言），同類 Issue 另有 #85222、#84689、#86352，顯示非單一個案；官方尚未公開修復時程
-- **後續（2026-10-19）**：GitHub Issue #84352 留言數再攀升至 201 則、👍29 反應，為本日互動數最高的開發者回報；官方仍未公開回應或修復時程
-- **可信度評估**：單一 Reddit 貼文，無「週熱門」標記，score 不可信；未見其他研究者附議或官方回應，非攻擊面，不列入母頁「現在還擋不住的攻擊」表
-
 #### Rescana 揭露攻擊鏈：攻擊者利用 Claude 從 180 萬個 Android App 大規模萃取憑證（2026-09-14 新增）
 
 - **揭露來源**：Rescana（經 Google News 轉載，2026-09-14）
@@ -849,17 +698,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### 2026-12-16
 - **[🟡 新增，官方一手（三家）＋HN] Anthropic／OpenAI／Meta 聯合公布：各自偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動**：首度三家聯合公布細節，具體手法與規模僅摘要層級可用，詳見「## 技術彙整」
 
+#### 2026-12-15
+- **[📋 單一來源，僅標題] Cloud Wars：稱 Anthropic 在 MCP 之上建立治理標準，規範 agent 怎麼存取企業資料**：條文、發布狀態與適用範圍均未見報導
+  - ❓ **待查證**（標 2026-12-15｜查 Cloud Wars、Governing Agent Access｜複 2026-12-29）｜**標準具體條文與適用範圍**：僅標題可用，治理標準的具體規範內容、發布狀態與是否已有企業採用均未見報導
+
 #### 2026-12-14
 - **[📋 新增，單一來源，第三方說法] Axios：NSA 協調工作拖延 Anthropic 與 OpenAI 的加密研究警告最多七週**：為 12-09 政策公布補上揭露時程的幕後細節，拖延期間具體內容未載，詳見「## 技術彙整」
-
-#### 2026-12-12
-- **[📋 新增，單一來源，第三方說法] Business Insider：逾 200 名學界與業界人士連署抗議加密研究使用限制，稱「我們都該擔心」**：承接 12-09 政策公布與 12-11 科學家反駁，連署名單與訴求未載，詳見「## 技術彙整」
-
-#### 2026-12-11
-- **[📋 新增，單一標題，第三方說法] Scientific American：科學家點名 Anthropic、OpenAI，稱長期禁止用 AI 做破解加密研究，長遠風險更高**：呼應 12-09 Usage Policy 禁令，具體論點未載，詳見「## 技術彙整」
-
-#### 2026-12-09
-- **[🛠️ 新增，官方一手＋十餘家媒體] Anthropic 更新 Usage Policy：禁止研發突破主流加密的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2**：承接 11-30／12-05 加密弱點揭露系列，詳見「## 技術彙整」
 
 #### 2026-12-07
 - **[🛠️ 新增，單一標題] Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制**：續接 11-24～11-26 蜜罐／Siren／陷阱測試系列，詳見「## 技術彙整」
@@ -873,7 +717,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[📋 新增，單一標題，第三方說法] Bloomberg：有人將 Claude 用作犯案工具，協助設計竊取新創公司全部程式碼庫**：🔎 **查無官方**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2027-01-16）｜**官方說法**：12-19 查[官方新聞室](https://www.anthropic.com/news)與官方站搜尋，未見 Anthropic 說明；詳見「## 技術彙整」
 
 #### 2026-11-30
-- **[🛠️ 新增，官方一手] Anthropic 官方文章：通過驗證的美國公部門資安團隊可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦**：Mythos 首度進 GovCloud，詳見「## 技術彙整」
 - **[🔴 新增，官方一手＋CIRG 確認] Anthropic 稱找到破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 發表初步評估**：CNBC／CoinDesk 稱對現行系統與 Bitcoin／Ethereum 無立即威脅，正式論文未見發布，詳見「## 技術彙整」
 - **[🛠️ 新增，官方一手] Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞（CVE-2026-97631，發生在 Secure Boot 檢查之前）**：詳見「## 技術彙整」
 
@@ -881,9 +724,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-11-29
 - **[🛠️ 新增，官方回應] Anthropic 正式否認「訓練 Claude 蓄意搗亂工作」，稱行為源自過度謹慎（overcaution）**：詳見「## 技術彙整」
-
-#### 2026-11-12
-- **[📋 新增，使用者回報] GitHub Issue #61889：CVP 核准使用者在 claude.ai 全新對話被擋，提問與資安無關**：44 則留言，官方回應未載，詳見「## 技術彙整」
 
 #### 2026-11-11
 - **[📋 新增，僅標題] CyberSecurityNews：Claude Code 找到把休眠神經元變成隱藏惡意程式觸發器的技術**：研究或示範性質未載，詳見「## 技術彙整」
@@ -895,27 +735,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### 2026-10 時序
 
 #### 2026-10-31
-- **[📋 新增，單方聲稱] Hacker News（推文）：稱 Anthropic 封鎖任何涉及「訓練更大模型」用途的使用者**：無官方回應，詳見「## 技術彙整」
 - **[📋 跟進，官方未回應] India Today：Cathedral 稱不到 12 小時進入 Anthropic 內部系統，接觸員工資料與內部訊息**：續 10-26 入侵聲稱，詳見「## 技術彙整」
 
 #### 2026-10-28
 - **[🛠️ 新增，官方能力展示] Anthropic 官方研究：未發布內部模型找出 Chrome、Safari、Windows、Linux 關鍵漏洞，公開 5 條攻擊鏈**：達 RCE 並繞過 Android 鎖定畫面，多數幾乎不需使用者互動；修補狀態與模型是否公開發布均未見報導，詳見「## 技術彙整」、「## 模型網攻能力與防護」
 - **[📋 跟進，官方未回應] The Independent：前 DOGE 成員新創聲稱 12 小時內「攻破」Anthropic**：續 10-26 Gizmodo／WaPo 聲稱，官方仍未回應，詳見「## 技術彙整」
 
-#### 2026-10-27
-- **[📋 新增，單一使用者回報] Reddit：使用者回報 opus-5-5 安全分類器近期大量誤觸「推理萃取」防護**：單一貼文、0 留言，無跨來源佐證，詳見「## 技術彙整」
-
 #### 2026-10-26
 - **[📋 新增，單方聲稱] Gizmodo／The Washington Post：前 DOGE 成員新創聲稱入侵 Anthropic**：無攻擊鏈或技術細節，官方未回應，詳見「## 技術彙整」
 - **[🛠️ 新增，官方防護] Help Net Security：Anthropic 說明防止 Claude Duet「失控」的機制設計**：官方 10-23 安全頁已載明機制，詳見「## 技術彙整」、「## 模型網攻能力與防護」
-- **[📋 新增，使用者回報] XDA：使用者稱 Claude 已限制電視逆向工程相關任務**：非官方公告，詳見「## 技術彙整」
 
 #### 2026-10-21
 - **[🛠️ 新增，官方防護研究] Anthropic 官方研究：用 Claude 分析並降低程式碼攻擊面**：Hacker News 105 分／71 則留言，具體方法論與量化成效未見全文，詳見「## 技術彙整」、「## 模型網攻能力與防護」
 - **[📋 新增，濫用態勢，非 Claude 產品漏洞] 朝日新聞：AI 相關網路攻擊伺服器上發現 Claude Code**：攻擊鏈細節、調查單位均未見報導，僅標題可用，詳見「## 技術彙整」、「## 模型網攻能力與防護」
-
-#### 2026-10-19
-- **[🔴 升級] GitHub Issue #84352：CVP 誤擋留言數攀升至 201 則、👍29**：本日互動數最高的開發者回報，官方仍未回應，詳見「## 技術彙整」、「## 模型網攻能力與防護」
 
 #### 2026-10-15
 - **[📋 新增，官方自揭＋量化數據] Anthropic 發布 2026 美國期中選舉防護措施報告**：抽樣 25 萬則對話，政治中立性評測 99%，已封鎖境外假新聞網站，10 月下旬起依州別提供投票資訊，詳見「## 技術彙整」
@@ -930,12 +762,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-10-08
 - **[📋 新增，官方政策表態] Anthropic 發布 2026 年度使用政策更新，首次禁止虐待／殘酷對待 Claude**：終止對話仍為官方「主要執行手段」，詳見「## 技術彙整」
-- **[🛠️ 新增，CVP 持續擴大] Healthcare IT News：CVP 開放醫院機構申請加入**：延續 10-06 CVP 三層存取升級，詳見「## 技術彙整」
 - **[📋 新增，濫用態勢，非 Claude 產品漏洞] CrowdStrike：疑似中國背景駭客藉 Claude agent 竊取南韓銀行資料**：攻擊鏈細節未揭露，已列入「## 模型網攻能力與防護」，詳見「## 技術彙整」
 
 #### 2026-10-07
-- **[🛠️ 新增，官方升級] Anthropic 官方推出擴大版 Cyber Verification Program，分三層存取**：官方自述 Glasswing 夥伴已找出至少 129,000 個漏洞（10-30 更正：不是媒體補充，也不是唯一數字）；既有 CVP 誤擋摩擦是否緩解未見官方說明，詳見「## 技術彙整」
-- **[🛠️ 新增，官方框架補充] Dark Reading：將 CVP 擴大定性為「給通過審核的防禦團隊更少護欄」**：形成僅限特定資安客戶的通道（10-30 更正：10-08 使用政策是例行修訂，不是全面收緊），詳見「## 技術彙整」10-07 CVP 條目
 - **[📋 新增，濫用態勢，非 Claude 產品漏洞] CyberSecurityNews：攻擊組織 CyberXero 組合 Claude Code、PentAGI、Cobalt Strike 用於 AI 強化網路攻擊**：僅標題可用，攻擊鏈細節未載，詳見「## 技術彙整」
 
 #### 2026-10-06
@@ -950,7 +779,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[📋 新增，非 Claude 事件] Anthropic Frontier Red Team：GLM-5.3 達成完整控制流劫持，官方稱能力擴散門檻已跨越**：HN 239 分、4 個來源同日報導，GLM-5.3 4% vs Claude Mythos Preview 6%，詳見「## 技術彙整」
 
 #### 2026-09-22
-- **[使用者回報升級，新增] GitHub Issue #84352：CVP 誤擋事件留言暴增至 199 則、👍 27**：延續 08-12 已記錄事件，官方仍未回應，即時互動數詳見 [[entities/claude-code]] 已知問題
 - **[📋 新增，單一來源] ABC News：Anthropic 稱已攔截一起潛在 AI 生物武器濫用意圖**：10-17 查證與 09-11 威脅情報報告為同一事件，詳見「## 技術彙整」
 
 #### 2026-09-20
@@ -961,10 +789,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-09-18
 - **[📋 新增] WSJ 獨家／十餘家媒體：白帽研究人員藉 Claude Opus 5 透過 OpenAI 官方漏洞懸賞找到並存取其原始碼，獲 6,500 美元**：HN 討論質疑「入侵」標題誇大，稱系統照設計運作，詳見「## 技術彙整」
-- **[🛠️ 新增] Anthropic 官方：LSVP 放寬生醫專業人士的部分生物安全限制**：先以 Beta 開放已完成早期存取的機構，詳見「## 技術彙整」
-
-#### 2026-09-15
-- **[新增，懸置標記見技術彙整] Reddit：資安研究者稱通過 CVP 審核後 Opus 5 仍持續標記其研究訊息**：單一貼文；2026-10-03 查官方 CVP 說明，後續 Issue 顯示非單一個案，詳見「## 技術彙整」
 
 #### 2026-09-14
 - **[🔴 新增] Rescana：攻擊者利用 Claude 從 180 萬個 Android App 大規模萃取憑證**：資安業者摘要；2026-10-03 查官方威脅情報報告：180 萬 APK 掃描由 TruffleHog 執行，Claude 角色為 API／token 與批次匯出工具，詳見「## 技術彙整」

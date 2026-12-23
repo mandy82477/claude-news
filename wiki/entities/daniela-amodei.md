@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-20"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-18"
 status_main: "active"
 days_since_news: 5
@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 5
-inbound_links: 10
+inbound_links: 9
 attribution_count: 5
 attribution_last: "2026-12-18"
 top_source: "google-news"
@@ -34,32 +34,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 共同創辦人之一，與兄長 Dario Amodei 共同執掌公司，IPO 期間個人財務動態受媒體關注
 **首次出現：** 2026-11-25
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-18
-
-> **CNBC：成為全美白手起家女性首富**（2026-12-18）
-> CNBC 2026-12-17 報導，Daniela Amodei 已成為全美白手起家女性首富；報導僅標題層級，身家數字與計算依據未附。
 
 ---
 
 ## 現況
 
-2026-12-17，CNBC 報導 Daniela Amodei 已成為全美白手起家女性首富；報導僅標題層級，身家數字與計算依據未附（企業估值面見 [[topics/anthropic-business]]）。
-
 2026-12-15 Sky News 標題所稱預測 2027 年 AI「感覺像今年 10 倍」的「Anthropic 共同創辦人」，已確認為 [[entities/jack-clark|Jack Clark]]，非本人：[Yahoo Tech 12-17 標題](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUFRlVndYdUNDRHp6SlB1OVc4SjdXX3VpVlgzaUxCSjNSRi1lTmNjZ2RJdkpIZlBMOXUzNnVMai1RWi15eVhVYzIyOC1QZUVlVGJiaWFYMzZfNFVjNldtRU9vaWlzZk5TVW1mTTF4WmZ1UFpINWJYSkVRQ3hWdmpReHJDdERibEVxWkYxU3FOdy1KX2Z1cHZ0Rg?oc=5)具名 Clark，用的是同一組「get some sleep over Christmas」「10 times」字句（2026-12-20 查證）。
 
-Daniela Amodei 是 Anthropic 共同創辦人兼總裁（President），與兄長 [[entities/dario-amodei|Dario Amodei]] 等人從 OpenAI 出走後共同創立 Anthropic。2026-11-25，Forbes（經 Hacker News，51分）報導她與 Dario 在 IPO 期間合計出售價值 5.61 億美元股票；2026-11-21，WSJ 刊出兩人聯合側寫，描述他們在公司壯大、推動史上最大規模 IPO 之後仍想保留創辦初期的風格（僅標題可用）。
+Daniela Amodei 是 Anthropic 共同創辦人兼總裁（President），與兄長 [[entities/dario-amodei|Dario Amodei]] 等人從 OpenAI 出走後共同創立 Anthropic。2026-11-25，Forbes（經 Hacker News，51分）報導她與 Dario 在 IPO 期間合計出售價值 5.61 億美元股票。
 
 ## 核心論述
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
-| 2026-12-17 | 成為全美白手起家女性首富（僅標題可用，身家數字與計算依據未附） | Google News／CNBC |
 | 2026-12-15 | Sky News 未具名「共同創辦人」預測 2027 AI 力道：已確認為 [[entities/jack-clark\|Jack Clark]]，非本人（12-20 查證） | Google News／Sky News、Yahoo Tech |
-| 2026-12-12 | 主導接受 Nvidia 100 億美元投資，同時持續與黃仁勳在晶片賣中國議題上角力（僅標題可用） | Google News／Fortune |
 | 2026-11-28 | 🔎 **查無官方**（標 2026-11-29｜查 億萬富翁、捐出財富｜複 2026-12-26）｜**身分未確認**：投書稱說服億萬富翁捐款，是否指本人未載（另見 [[entities/dario-amodei]]） | Google News／The Times |
 | 2026-11-25 | 與兄長 Dario 合計出售 5.61 億美元 IPO 期間股票；HN 留言稱約為個人持股 1.4%（推論） | Hacker News（原載 Forbes） |
-| 2026-11-21 | WSJ 側寫：與 Dario 執掌公司，欲在壯大、史上最大 IPO 之後仍保留創辦初期風格（僅標題） | Google News／WSJ |
 
 ## 相關議題
 

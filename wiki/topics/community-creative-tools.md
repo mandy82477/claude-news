@@ -11,7 +11,7 @@ parent: "topics/community-integrations"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 5
+inbound_links: 10
 attribution_count: 15
 attribution_last: "2026-12-23"
 top_source: "github"
@@ -34,8 +34,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-23
 
-> **添風格化動畫短片生成取向：claude-animation-skills**（2026-12-23）
-> artemnovitckii/claude-animation-skills：16 個 Claude Code skills，輸入一個 skill 名稱與想法即可生成 PS2、Sims、Roblox、Minecraft 等風格的動畫短片素材，GitHub Search 3,638 星。
+> **七則只有星數的新工具移出本頁，最新一則是 TabRetake**（2026-12-23）
+> 本頁從今天起只留有量過的數字、有別人的使用回饋，或寫得出不裝工具也能照做的機制的做法；claude-animation-skills、papercraft 等七則只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。留在本頁最新的一則是 12 月 14 日的 TabRetake：用 Playwright 加 ffmpeg 自動重錄網頁 app 的展示影片（HN 46 分）。
 
 ---
 
@@ -50,7 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **影片是最熱的一類**：十一月新節點以影片剪輯與生成工具為主（openmotion、ChatCut、ghost-editor、Kino AI 等），取向從「生成」延伸到「人機共用同一條時間軸」。
 - **輸出從素材延伸到整款遊戲與雲端生成**：2026-11-25 歸藏 Game Skill 讓 agent 從零產出可玩的瀏覽器 3D 遊戲、同日 open-3d-skills 收 8 個 three.js 動畫 skill；11-26 gflow-cli 讓 agent 直接呼叫 Google Flow 出 Veo 3.1 影片與圖片（955 星、近 2 天星速偏高，疑似批次效應）。
 - **3D 與遊戲引擎已三大引擎齊備**：Godot（GodotMaker）、Unity（unity-mcp-server）、Unreal（Epic 官方 skills）；Blender 生態最擠，也最常見疑似刷星的重複發布。
-- **範圍再往兩端擴：2D 像素美術與執行期遊戲記憶體**：sprite-stacking 把像素視角圖轉可旋轉假 3D（12-15）；Universal-Dear-ImGui-Hook 讓 Claude 透過 MCP 在執行中的遊戲畫面查記憶體、操作 Unity／Unreal 物件（12-15）——後者跳出引擎編輯器層級，直接碰執行期狀態。
+- **範圍再往兩端擴，但只有星數**：12-15 有人把像素圖轉成可旋轉的假 3D（sprite-stacking），也有人讓 Claude 在執行中的遊戲畫面查記憶體、操作引擎物件（Universal-Dear-ImGui-Hook）；原文在 [[topics/community-tech-patterns-archive#2026-12]]。
 - **採用證據仍薄**：全部節點皆為首次收錄、單一作者為主，未見採用回饋；看星數前先查帳號歷史與連結是否仍有效。
 - **你的選項：** 想讓 agent 碰創作軟體，先找該軟體官方或最多實作的那一款，再看它是 MCP 還是 skill 形態、會載入多少工具定義進 context。
 
@@ -59,42 +59,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
-
-#### artemnovitckii/claude-animation-skills：16 個 Claude Code skills 做風格化動畫短片，PS2、Sims、Roblox、Minecraft 等風格（2026-12-23）
-
-- **主線：** —
-- **核心模式：** 16 個 Claude Code skills，輸入一個 skill 名稱與一句想法即可生成動畫短片素材，涵蓋 PS2、Sims、Roblox、Minecraft、Kurzgesagt、low-poly、Vox 等風格，不需實拍素材；GitHub Search 3,638 星。
-- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片類代表技巧（Orkas-VideoStudio、TabRetake 等，[[topics/community-creative-tools#2026-12]]）一個「風格化動畫短片生成」取向——既有做法多是重製既有素材或編輯使用者自己的片段，本則鎖定從零生成特定美術風格的動畫；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（3,638★），無 forks／issues／近期 commit 佐證可查，未另行查證；16 個 skill 各自的具體提示詞設計與生成品質未見第三方評測（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/artemnovitckii/claude-animation-skills)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
-
-#### PopostAI/popost：用 AI agent 重製爆紅短影音與圖文貼文，10 多個平台連結轉可編輯專案，200 多個範本（2026-12-17）
-
-- **主線：** —
-- **核心模式：** 工具把 TikTok、Instagram、YouTube 等 10 多個平台的爆紅短影音與圖文貼文連結，轉成可編輯專案重新製作，內建 200 多個範本，支援包含 Codex 與 Claude Code 在內的 20 多種 agent，可在本機免費執行；GitHub Search 3,202 星，今日 GitHub Search 類條目星數最高。
-- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片類代表技巧（Orkas-VideoStudio、TabRetake 等，[[topics/community-creative-tools#2026-12]]）一個「複製既有爆紅素材重新產製」取向——既有做法多是從零生成或編輯使用者自己的素材，本則鎖定重製他人已爆紅的社群貼文；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（3,202★），無 forks／issues／近期 commit 佐證可查，未另行查證；200 多個範本的具體內容與是否涉及原創作者授權爭議未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/PopostAI/popost)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方採用或複現數據）
-
-#### danielwh2/sprite-stacking：agent skill 把四張像素視角圖轉成可旋轉的假 3D sprite（2026-12-15）
-
-- **主線：** —
-- **核心模式：** Agent skill，把四張像素風格視角圖轉成可以旋轉展示的假 3D sprite（sprite stacking 技法），相容 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Pi；GitHub Search 2,443 星。
-- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有技巧（three.js 動畫、Blender 建模等，[[topics/community-creative-tools#2026-12]]）一個「2D 像素美術轉可旋轉假 3D 素材」取向——既有做法多是 3D 建模或影片生成，本則鎖定像素遊戲美術這類較輕量的輸出格式；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（2,443★），無 forks／issues／近期 commit 佐證可查，未另行查證；sprite stacking 的具體演算法與輸出檔案格式未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/danielwh2/sprite-stacking)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
-
-#### Sh0ckFR/Universal-Dear-ImGui-Hook：跨引擎 ImGui 疊加層，讓 Claude 透過 MCP 看遊戲畫面、查記憶體並操作 Unity／Unreal 物件（2026-12-15）
-
-- **主線：** —
-- **核心模式：** 通用 Dear ImGui 疊加層，支援 D3D9–12／Vulkan／OpenGL，跨 Windows／Linux；透過 MCP 讓 Claude 看遊戲畫面、查記憶體、操作 Unity／Unreal 物件，並附遊戲內聊天介面；GitHub Search 518 星。
-- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有遊戲引擎技巧一個「跨引擎執行期記憶體疊加」取向——既有做法多在編輯器內操作，本則從執行中的畫面直接疊加；主線填 —。
-- **可信度註記：** GitHub Search 518★；forks／issues／近期 commit 未查；記憶體存取範圍是否受限、是否可能被用於作弊等風險未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/Sh0ckFR/Universal-Dear-ImGui-Hook)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### Show HN: TabRetake——用 JSON 或跟 Codex／Claude Code 說一句話，自動重錄網頁 app 展示影片（2026-12-14）
 
@@ -105,24 +69,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** Hacker News；[GitHub](https://github.com/gnawbit/tabretake)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
-#### doorlessai/explainer-video：Claude Code skill 用純 Three.js／Canvas 程式碼還原 100 多個爆紅 YouTube 3D／動畫頻道視覺風格（2026-12-14）
-
-- **主線：** —
-- **核心模式：** Claude Code（同時供 Codex、Antigravity、Cursor 使用）skill，收錄 100 多個爆紅 YouTube 3D／動畫頻道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的視覺樣板，用純 Three.js 與 Canvas 程式碼還原，不產生 AI 影片、零 AI 影片成本；GitHub Search 512 星。
-- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有 three.js／3D 動畫 skill 技巧（open-3d-skills 等，[[topics/community-creative-tools#2026-11]]）一個「複刻特定知名頻道視覺風格」取向——既有做法多是通用動畫場景生成，本則鎖定可辨識的知名頻道樣板；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（512★），無 forks／issues／近期 commit 佐證可查，未另行查證；100 多個頻道樣板的實際還原精確度與跨 4 款 agent 的相容性未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/doorlessai/explainer-video)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
-
-#### Nyxera0x/blueprint：Claude Code skill 把手繪草圖、平面圖或參考圖轉成 Blender 裡逐部件生成的 3D 房屋（2026-12-13）
-
-- **主線：** —
-- **核心模式：** Claude Code skill，輸入一張手繪草圖、一份平面圖或三張參考圖，就能在 Blender 裡把 3D 房屋的每個部件都用程式碼生成出來；GitHub Search 500 星。
-- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有 Blender 技巧（[[topics/community-creative-tools#2026-11]]）一個「從草圖／平面圖生成 3D 模型」取向；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（500★）可查；forks／issues／近期 commit 未查；草圖辨識的具體演算法與生成房屋的精確度未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/Nyxera0x/blueprint)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
-
 #### 烏克蘭開發者 25 天內用 Claude Code 寫出 1:1 還原基輔的空防模擬遊戲，約 20 萬行程式碼（2026-12-13）
 
 - **主線：** —
@@ -131,15 +77,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** 兩家媒體同日報導（Google News 轉引）；「20 萬行」與「手寫約需八年」的估算方法、遊戲是否公開可玩均未見報導（細節未載）。
 - **來源：** Google News / KarloBag.eu、Tom's Hardware（2 個來源）；[KarloBag.eu 原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxNeFJDWkhCWEFtOU8ybUl0NllZd3Z3VGhXdXBKbDZUdU5vMjlnSHdQSFl0Wm92aTNKWC1HNGkwNjZ4RlpueF9nN25ocGhWd3huQUc4NVNyYzhVeThCWHduM2F6c25UWXVpWEVrNVRBU0c0ZDItNk5hSEdQZk5fM2pYVS01aUZUeXpuY3BLMVVkNm9NX0YzLU1xMW1FaGRhbGZDMGs4MTJmSkljQlFLLTRPMnNLSkZQUy1hY2Jxeldn?oc=5)、[Tom's Hardware 原文](https://news.google.com/rss/articles/CBMijANBVV95cUxQejZjeEdmY0MxT0Y4ZFJtclFqUVY5UldVUVVZWHdwdnZSak1Zdm5hNEJsMVF4bkVha2xwc3BjbnNGVC1oZG5PdV9iSzM1NEhNS2xwaWVYaDlYNkdYbVBXcFpMY2xqV1gyUnN5M1pzZ3hyUlY5X0l1T1J0eUx2VXlFR2Jua3B3X3VMYzhEYWxiOHE1bU1NOWJiVkQxSnlZVlRZWGdIQ08tMGs4WDRacHhvMnRDWV9UZXY4RjlKdU1XVVVUV1BkdEQyaFpPN2YtSEdxUkZReFkwblZRWTZ6NzRsbWZuV0cwWjIwYmgwVFpKbWhub29Gb0ctdVFTUkVmVTFLSnhETVltS0xDMHQtZ004cGRVeU0td0MyNGctdV9waF9LYm5mXzFqSEZVNFBzaGN6TEltd0pCQkhBRUhxQkNBVHkzYlRPWFZ2c3VhR3FhQlVydE15Y25Sb3FZZ2dkM0h5eDNES3BlV3I3TUwwRC1vQUx0bmMyYnF3b2lyVklyS0ZsQ2VtdDVqWU1fdW8?oc=5)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一媒體轉引案例，僅標題與報導摘要可用，無第三方複現）
-
-#### xikhar/papercraft：Agent skill 把手工拼貼紙藝風格套用到遊戲、互動場景、網頁與動畫，近 4 天星速 +776（約 194 星/日）（2026-12-11）
-
-- **主線：** —
-- **核心模式：** Agent skill，把遊戲、互動場景、網頁與動畫統一套上手工拼貼紙藝（pop-up papercraft）風格；近 4 天星速 +776（約 194 星/日），今天以 4,422 星進入本庫視野。
-- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（cutaway、Orkas-VideoStudio 等，[[topics/community-creative-tools#2026-12]]）之外的「單一視覺風格疊加到多種輸出類型」取向——既有做法多鎖定單一輸出格式，本則把同一套美術風格套到遊戲、場景、網頁、動畫四類；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 星速訊號為近 4 天 +776 星（約 194 星/日），GitHub Search 原始星數 4,422；無 forks／issues／近期 commit 佐證可查，未另行查證，漲速本身不足排除灌星可能。
-- **來源：** GitHub Search；[GitHub](https://github.com/xikhar/papercraft)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，星速偏高但無第三方採用回饋佐證）
 
 #### danjdewhurst/story-skills：涵蓋構思到完稿的故事寫作 Agent Skills，打包成 Codex 與 Claude Code plugin（2026-12-07）
 

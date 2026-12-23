@@ -156,7 +156,7 @@ pricing 通路與乘數（5e）：資料截至 YYYY-MM-DD（距今 N 天，逾 3
 
 **回報格式：**
 ```
-devpractice 週彙整（5f）：候選 落地 a／不寫 b；本週亮點 N 條；缺口回訪 補了哪段 or 無；跨頁對帳 ✅ 一致 or ⚠️ 失步 M 處；⚠️ 需主編轉知 K 筆
+devpractice 週彙整（5f）：本週亮點 N 條；缺口回訪 補了哪段 or 無；跨頁對帳 ✅ 一致 or ⚠️ 失步 M 處；⚠️ 需主編轉知 K 筆
 ```
 
 ---
@@ -268,9 +268,9 @@ python scripts/gen_wiki_frontmatter.py --list-signal "⚠️ 高引用但停滯"
 對每個現行（Active）模型頁各跑一次。判準見 `.claude/reporter-rules/models/pages.md`「模型頁通用契約」。
 
 1. 兩頁 `## 你現在拿到的是什麼` 表上「資料截至」距今逾 60 天 → WebFetch 官方模型總覽頁重查七列並更新查證日。
-2. fable-5 `## 護欄會怎麼改寫你的請求` 三類是否仍為官方公布的三類。
-3. opus-5 `## 這些數字是誰量的` 的官方基準是否仍為官方在引用的那幾項；社群是否首次出現帶測試方法與數字的獨立複測，有則同批改寫導言那句承諾。
-4. 兩頁 `## 熱度與試用價值` 對 feature-radar 全覽表對應世代那一列，不一致以 radar 為準覆寫。
+2. `wiki/topics/claude-research-use-restrictions.md`「Fable 模式：被擋後由哪個模型接手」三類是否仍為官方公布的三類；開頭類別表與「防守方能申請什麼」表同批對官方頁。
+3. 各現役頁 `## 擅長與不擅長` 的官方基準是否仍為官方在引用的那幾項；社群首次出現帶測試方法與數字的獨立複測時改寫該節。
+4. 各現役頁 `## 現況` 速答表「該不該用」列對 feature-radar 全覽表對應世代那一列，不一致以 radar 為準。
 5. 所有 `status_main: active` 且非 Legacy 的模型頁 `## 跟它怎麼說話`：缺節或留著「待主編查證」行 → WebFetch 官方 migration guide 對應模型的 prompting 節補寫；查證日距今逾 90 天 → 重查並更新查證日。
 
 **回報格式：**

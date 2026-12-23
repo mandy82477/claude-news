@@ -6,14 +6,14 @@
 
 ## community-tech-tools 結構
 
-**此頁已脫離每日 ingest，全部只在 `/wiki-lint` 維護。** 讀者動線：`我卡在這裡（症狀決策表）→ 推薦細節 → Skills 速查 → 工具目錄`。規模型清單（誰大、誰在漲）不在本頁，見 [[topics/skill-interest-watch]]。
+**此頁已脫離每日 ingest，全部只在 `/wiki-lint` 維護。** 規模型清單（誰大、誰在漲）不在本頁，見 [[topics/skill-interest-watch]]。
 
 | 區塊 | 性質 | 紀律 |
 |------|------|------|
-| `## 我卡在這裡` | 症狀 → 首選決策表，四欄固定：`我的症狀｜先裝這個｜什麼時候改裝別的｜證據` | **首選唯一**；分界句寫**讀者處境**（「要團隊共享」「不能接受過代理層」），不寫工具形態；證據值**必帶判定日**；答不出首選就寫 `—` 附理由；第三欄的每個工具比照第二欄帶連結，並在推薦細節至少有一句寫它的證據強度 |
+| `## 我卡在這裡` | 症狀 → 首選決策表，四欄固定：`我的症狀｜先裝這個｜什麼時候改裝別的｜證據` | **首選唯一**；症狀句與 `topics/coding-workflow-guide`「我想問的是⋯⋯」表第一欄逐字一致（`scripts/check_devpractice_guide.py` 對帳，增改症狀句先轉知開發實務記者同批改）；分界句寫**讀者處境**（「要團隊共享」「不能接受過代理層」），不寫工具形態；證據值**必帶判定日**；答不出首選就寫 `—` 附理由；第三欄的每個工具比照第二欄帶連結，並在推薦細節至少有一句寫它的證據強度 |
 | `**推薦細節**` | 表下細節區 | 含數字（%／倍／星數）的條列**必帶日期**（`scripts/check_tools_page.py` 會驗）；🔌 proxy 類必附安全／政策註記 |
 | `## 🧩 Skills 速查` | 社群 skill 的 coding 用途索引，分組：寫碼紀律／產出與呈現／領域資料／Codebase 理解 | 收錄 Skills 類條目時**同時歸組入本節**（一行：名＋證據＋一句話），每組 ≤ 5 列，超過汰除證據最弱者；官方 skill 不入本節（在 [[topics/coding-workflow-guide]]）；分享基建與彙整清單不入。**「Codebase 理解」組按知識傳承三工種細分**（給人·探索式理解／給人·交付級圖表／給 agent·索引）；codegraph 與 graphify 的對比列待社群實測證據入日報後評估 |
-| `## 工具目錄` | 完整收錄列表（依日期倒序） | 只收 ⚡ 以上，沿用採用符號（與證據**不同軸**，圖例明示）；無 ⏳、列數上限由 `scripts/check_tools_page.py` 驗；每輪收工前自查倒序（把「首次出現」欄由上到下取出，逐列比對前一列是否 ≥ 本列） |
+| `## 工具目錄` | 完整收錄列表（依日期倒序） | 只收 ⚡ 以上，沿用採用符號（與證據**不同軸**，圖例明示）；無 ⏳、列數上限由 `scripts/check_tools_page.py` 驗；每輪收工前自查倒序 |
 
 **首選維護鐵則：**
 - 首選**只在出現新證據**（實測、負評、官方化、棄坑）時更換，不為輪替而換。改名、轉手、換網域、星數增減、長期沒人回訪都不算否定證據，只更新描述與連結。
@@ -62,7 +62,7 @@
 3. **跑合併**：照該檔第 1 條末款，誰併進誰在回報寫明。
 4. **結論層重寫**：
    - 先跑 `python scripts/patterns_tree_audit.py`，exit 1 就照輸出把節點逐字搬到它該住的子頁，或把回流母頁的節點下沉。
-   - 本週有新節點的子頁：重寫它的 `## 目前結論`（≤5 條，覆寫不 append，最後一條是「你的選項」或「接下來看什麼」）與頂部導言的結論句。沒有新節點的子頁不動。
+   - 本週有新節點的子頁：`community-integrations`／`-creative-tools`／`-interfaces` 重寫 `## 目前結論`（≤5 條，覆寫不 append，最後一條是「你的選項」或「接下來看什麼」）；其餘五頁的結論住 `topics/coding-workflow-guide`，只覆寫「逐類證據摘要」，新證據會改變手冊那一段時回報 `⚠️ 需主編轉知開發實務記者：[哪一段]`。沒有新節點的子頁不動。
    - 母頁：重寫 `## 現在收斂到哪、哪些還在試` 該群那一句（只寫結論變了沒並指子頁，不抄子頁數字）、`## 摘要` 第二段的計數句（定案幾類、還在試幾類、YYYY-MM-DD 起有新動靜幾類，寫絕對日期），並照 `.claude/reporter-rules/community/pages.md` 第 0 條重抄路由表「最後動態」與「收哪幾類」兩欄；`### 未歸類` 有節點就照第 0 條分派到子頁。
    - 母頁的過渡標題：`python scripts/wiki_graph.py explain topics/community-tech-patterns --section "缺口追蹤：文獻主張 × Claude Code 現況"` 入邊為 0 就刪那個 h3。
 
@@ -122,13 +122,12 @@ patterns_tree_audit：OK ／ ❌ N 則（落點錯 a、母頁回流 b、母頁�
 2. **找缺口**：`python scripts/wiki_graph.py sections "還沒解決"`（及 `sections "缺口"`）與步驟 1 差集；有問題段但無邊連入者，評估補 🧰 行或缺口態。
 3. **聚合開列**：`grep -rn "候選症狀：" wiki/topics wiki/entities`，**同一候選症狀出現於 ≥2 頁**即達決策表開新症狀列門檻；開列後把各缺口態改為正式引用。
 
-已鋪 spoke：large-codebase（4 線）、enterprise-cost-management、code-quality-decline；其他問題頁由對應記者按上述格式自行補。
 
 ---
 
 ## 月度蒸餾與細節封存（patterns / discussions 技術彙整）
 
-每次 `/wiki-lint` 跑 `python scripts/check_distill_backlog.py --apply`：它把討論頁與八個子頁 `## 技術彙整` 裡滿三個月的逐則節點逐字搬進各自的 archive 頁，月份標題留在原頁並留一句去向與連結。哪些不搬（有錨點指到那一則、被結論層以「日期＋「標題」＋月份連結」引用、懸置標記未結）由腳本判，不提案、不等核准。搬完你只做三件事：把動到的頁與 archive 頁的「最後更新」改成當天；月份底下那句去向想補「這個月吵了什麼」就補一句；回報寫每頁搬了幾則。archive 頁與分組見 `.claude/reporter-rules/community/pages.md`「topics/community-tech-patterns」第 8 條與「topics/community-tech-discussions」第 4 條。
+每次 `/wiki-lint` 跑 `python scripts/check_distill_backlog.py --apply`：它把討論頁與八個子頁 `## 技術彙整` 裡滿三個月的逐則節點逐字搬進各自的 archive 頁，月份標題留在原頁並留一句去向與連結。哪些不搬由腳本判，不提案、不等核准。搬完你只做三件事：把動到的頁與 archive 頁的「最後更新」改成當天；月份底下那句去向想補「這個月吵了什麼」就補一句；回報寫每頁搬了幾則。archive 頁與分組見 `.claude/reporter-rules/community/pages.md`「topics/community-tech-patterns」第 8 條與「topics/community-tech-discussions」第 4 條。
 
 ---
 
@@ -174,7 +173,7 @@ patterns_tree_audit：OK ／ ❌ N 則（落點錯 a、母頁回流 b、母頁�
 
 ## community-tech-tools 決策表驗收：4 題 3 跳自檢
 
-**每輪策展結束後重跑以下 4 題**（比照 `.claude/reporter-rules/models/pages.md` F 條），從 `wiki/index.md` → 本頁 → 對應列，3 跳內須得到**單一工具名＋一句為什麼＋安裝形態**；落在兩列之間或多工具並列無從取捨 → 不合格，補分界再收工：
+**每輪策展結束後重跑以下 4 題**，從 `wiki/index.md` → 本頁 → 對應列，3 跳內須得到**單一工具名＋一句為什麼＋安裝形態**；落在兩列之間或多工具並列無從取捨 → 不合格，補分界再收工：
 
 1. 「我跑大 repo，一天燒掉週配額，想先知道錢花在哪」→ 應命中「帳單爆了」列的單一首選（不得同時命中「context 撐爆」列）
 2. 「三個 agent 在同一 repo 上跑，一直互相覆蓋改動」→ 應命中「互相覆蓋」列；若補述「隔離了但 commit 打架」→ 第三欄應接得住

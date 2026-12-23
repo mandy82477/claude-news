@@ -56,7 +56,7 @@ RECENT_DAYS = 14
 # rule 欄位＝該頁觸發邊的明文出處，登記時必須填得出來，否則不得列入。
 DERIVED_PAGES = {
     "topics/coding-workflow-guide":
-        ".claude/reporter-rules/devpractice/pages.md（開發實務記者週更，吃候選帳本、官方技能清冊與社群工具策展）",
+        ".claude/reporter-rules/devpractice/pages.md（開發實務記者週更，吃社群做法子頁、官方技能清冊與社群工具策展）",
     "topics/community-tech-tools":
         ".claude/reporter-rules/community/weekly.md（週策展，讀近 7–14 天日報）",
     "topics/community-pattern-trends":
@@ -69,8 +69,8 @@ DERIVED_PAGES = {
     "topics/anthropic-commitments":
         ".claude/skills/wiki-ingest/references/classification.md 第三步（主編彙整）",
     "topics/model-task-leaderboard":
-        ".claude/reporter-rules/models/daily.md 例外條（吃外部榜單網站，"
-        "由 /wiki-lint 步驟 5b 抓取；每日 ingest 不更新）",
+        ".claude/reporter-rules/models/daily.md 榜單條（榜單表吃外部榜單網站，"
+        "由 /wiki-lint 步驟 5b 抓取；只有「綜合指數與頭對頭」一節每日可寫）",
     "topics/engineering-skill-playbook":
         ".claude/reporter-rules/features/daily.md「工程流程 Skill 指南維護」"
         "（週更，讀官方 skills repo 清冊，非新聞條目；每日 ingest 不更新）",

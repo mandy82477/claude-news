@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 11
+inbound_links: 15
 attribution_count: 36
 attribution_last: "2026-12-23"
 top_source: "github"
@@ -34,8 +34,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-23
 
-> **再添一款背景請求與 prompt 開銷優化器：claude-lean**（2026-12-23）
-> JacobTheJacobs/claude-lean：開源 token 優化器鎖定減少背景請求與 prompt 開銷，作者稱經 benchmark、無遙測，GitHub Search 506 星。
+> **三則只有星數的新工具移出本頁，最新一則是 Allowance**（2026-12-23）
+> 本頁從今天起只留有量過的數字、有別人的使用回饋，或寫得出不裝工具也能照做的機制的做法；claude-lean、pi-claude-code、hoprig 三則只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。留在本頁最新的一則是 12 月 21 日的 Allowance：不碰既有登入憑證，另外幫 Claude Code 與 Codex 設用量上限。
 
 ---
 
@@ -49,12 +49,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
+想省 token、看見花費、把雜活派給便宜模型，該怎麼做寫在 [[topics/coding-workflow-guide#官方的 session 經營建議]]；code review 一次多少錢在 [[topics/coding-workflow-guide#5. Code review — 該用哪個入口，怎麼審得起]]。本頁只留逐則證據。
+
+**逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
 - **費用可觀測性從選配變必備**：2026-06 計費切割風波（該政策已於 2026-06-16 暫停）之後，帳單看得見成了工具的基本要求；工具清單見 [[topics/community-tech-tools]]。
 - **11 月中旬新冒出一批用量觀測品**：Model-share、Wake、Faros Desktop 等，見 [[topics/community-tech-tools]]「用量／token 觀測工具」。
 - **並行成本歸因是缺口**：額度監控工具都有，「這一批 subagent 花了多少、做出了什麼」沒有人答得出來（見下方機制細節）。
 - **省 token 的工具開始合體**：2026-11-12 Downshift 把指令輸出壓縮與 subagent 模型路由放進同一個工具（beta、單一作者，尚無量化節省）；11-02 的 Reddit「20 招」清單把零散做法收成對照表，11-04 一則公開帳單稱 17 個 bot 一個月只用一個 100 美元 Max 方案（單一案例、非第三方審計）。
   - 11-27 ghostmode 開源重現官方 Code Mode，自家 Rust agent 實測約省 60%，低於官方部分工作負載宣稱的 95%（作者自測）。
-- **你的選項：** 先量再省——用額度監控工具看清楚是哪一類工作在燒；再挑上面三路之一，路由給便宜模型的降幅目前最高，但只有單一團隊的數字。合體工具等有人量出省多少再裝。
 
 ### 把雜活派給便宜／本地模型
 
@@ -131,24 +133,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
-#### JacobTheJacobs/claude-lean：Claude Code token 優化器，壓縮背景請求與 prompt 開銷（2026-12-23）
-
-- **主線：** —
-- **核心模式：** 開源 Claude Code token 優化器，鎖定減少背景請求次數與 prompt 開銷以降低使用成本；作者稱經過 benchmark、無遙測；GitHub Search 506 星。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、穴居人模式、ghostmode 等，[[topics/community-cost#2026-12]]）一個「針對背景請求與 prompt 開銷本身」的取向——既有做法多是模型路由或工具輸出裁剪，本則鎖定背景請求頻率；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證；所稱 benchmark 的具體方法與降幅數字未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/JacobTheJacobs/claude-lean)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
-
-#### earendil-works/pi-claude-code：provider 讓 pi 介面透過既有 Claude Code 訂閱存取模型（2026-12-22）
-
-- **主線：** —
-- **核心模式：** GitHub repo 提供一個 provider，讓使用者在 pi 這個介面裡直接用自己既有的 Claude Code 訂閱額度存取模型，不必另外開帳號或付費；GitHub Search 500 星。
-- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是帳號層級的代理機制，與既有代表技巧不重疊，判為帳號橋接取向歸入本頁（同類先例：ardeyouxipianyi/workbuddy2api-hub，[[topics/community-cost#2026-09]]）；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；provider 實際授權機制、是否涉及規避官方速率限制政策未見報導，本庫不評論其合規性（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/earendil-works/pi-claude-code)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
 #### Show HN: Allowance——不碰既有憑證，直接幫 Claude Code 與 Codex 設用量上限（2026-12-21）
 
 - **主線：** —
@@ -166,15 +150,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** 單一廠商自家流量數據，樣本與口徑未公開；HN 464 分（12-20 查證）；TTL 設定出自官方文件。
 - **來源：** Hacker News；[Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)、[官方文件](https://code.claude.com/docs/en/prompt-caching)
 - **成熟度：** ⏳ 新興（單一廠商數據，尚無獨立複算）
-
-#### allswebtech/hoprig：幫 Claude Code 與 OpenCode 設定運算環境、統一儀表板（含手機），撞到用量上限時換到另一家供應商接續（2026-12-12）
-
-- **主線：** —
-- **核心模式：** 工具一次設定好 Claude Code 與 OpenCode 的運算環境，把每個 session 整合進同一個儀表板（含手機版），偵測到撞到用量上限時自動把工作移轉給另一家供應商接續執行；GitHub Search 503 星。
-- **與既有模式的關係：** 補上「Agent 預算控制」既有技巧（rbartoli/agent-usage-guard hook 攔截，[[topics/community-cost#用量窗口與配額守門]]）之外的取向：額度用盡後自動轉移到另一家供應商接續，而非擋下或監看；主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查（本次無 API 權限，未查）；涵蓋哪些供應商、切換當下 session 連續性如何維持未見報導（細節未載）。
-- **來源：** GitHub Search；[GitHub](https://github.com/allswebtech/hoprig)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
 #### karanb192/cache-tax：休息時間幫 Claude Code 的 prompt cache 保溫，送出前先估冷啟動成本（2026-12-08）
 

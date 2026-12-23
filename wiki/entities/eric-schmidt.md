@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-10-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-10-22"
 status_main: "active"
 days_since_news: 62
@@ -34,17 +34,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 投資人
 **為何追蹤：** 持有 Anthropic 約 1% 股權，IPO 前曝光，潛在報酬規模可觀
 **首次出現：** 2026-10-19
-**最後更新：** 2026-10-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-10-22
-
-> **駁斥 AI 泡沫論，稱 Anthropic 成長速度是 Google 兩倍**（2026-10-22）
-> 前 Google 執行長 Eric Schmidt 公開表示不認同「AI 泡沫」說法，稱 Anthropic 成長速度是當年 Google 的兩倍（僅標題可用，未附具體數字）；與 10-20 曝光其持有 Anthropic 約 1% 股權同屬近期公開表態。
 
 ---
 
 ## 現況
 
-2026-10-22，前 Google 執行長 Eric Schmidt 公開表示不認同「AI 泡沫」說法，稱 Anthropic 成長速度是當年 Google 的兩倍（Yahoo Finance／Google News，僅標題可用）。2026-10-19／20，Bloomberg 報導 Schmidt 持有 Anthropic 約 1% 股權，聚焦此事於公司籌備 IPO 前曝光、估算這筆持股未來可能帶來可觀報酬；Quartz、Reuters 同日轉引跟進，三篇報導皆源自 Bloomberg、僅標題可用，具體投資時間、金額與持股取得方式未見報導。
+2026-10-19／20，Bloomberg 報導前 Google 執行長 Eric Schmidt 持有 Anthropic 約 1% 股權，聚焦此事於公司籌備 IPO 前曝光、估算這筆持股未來可能帶來可觀報酬；Quartz、Reuters 同日轉引跟進，三篇報導皆源自 Bloomberg、僅標題可用，具體投資時間、金額與持股取得方式未見報導。
 
 ## 核心論述
 

@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "resolved（封存頁）"
 domain: "🤖 模型"
-last_updated: "2026-10-25"
+last_updated: "2026-12-23"
 last_news_update: "2026-07-31"
 status_main: "resolved"
 days_since_news: 145
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **上層：** [[entities/sonnet-5]]
 **首次出現：** 2026-07-01
-**最後更新：** 2026-10-25
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-07-31
 
 > 本頁為原始條目封存，重點層見 [[entities/sonnet-5]]。
@@ -71,3 +71,69 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-07-07
 **錯誤率一度升高（同日解決）**：Anthropic Status 通報 Claude Sonnet 5 錯誤率升高（Elevated errors），事件於 07:37 UTC 解決，無需採取行動（[Anthropic Status](https://status.claude.com/incidents/hh9hj15mxkrx)）。屬穩定性事件，非能力或定價變化。
+
+---
+
+## 改列 Legacy 前的頁面內容
+
+> 下面是 [[entities/sonnet-5]] 縮成短頁（2026-12-23）前的原文，原樣搬來、未改寫；裡面的「現行」「目前」指的是當時。
+
+### 現況（改版前原文）
+
+- **自 2026-09-28 起無新動態**（2026-12-12 查核）：本頁仍被全庫 20 處引用，但停滯是事實而非漏更新——Sonnet 這一代的新消息都落在 [[entities/sonnet-5-5]]，拿它做選型決定前先看那一頁。
+
+**2026-09-28 最新**：Anthropic 發布 [[entities/sonnet-5-5|Claude Sonnet 5.5]]，Claude Code v2.1.284 將其設為 **Anthropic API 預設 Sonnet 模型**；Terminal-Bench 4.0 由本代的 10.3% 升至 70.6%，牌價維持 $2/$10 不變（[官方發布文](https://www.anthropic.com/claude-sonnet-5-5)；[GitHub v2.1.284](https://github.com/anthropics/claude-code/releases/tag/v2.1.284)，2026-09-28）。完整換代對照見 [[entities/sonnet-5-5]]。
+
+- **本頁已是官方 Legacy（2026-10-10 查證）**：官方 [Sonnet 5 模型頁](https://platform.claude.com/docs/en/models/sonnet-5/overview) 頁首標 **Legacy**、狀態欄寫 `Active (legacy)`，[models overview](https://platform.claude.com/docs/en/about-claude/models/overview) 也把它列在「Legacy models (still available)」；
+  - 發布日 2026-06-30、退役不早於 **2027-06-30**（[model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)）。
+  - 可靠知識截止與訓練資料截止皆為 **Jan 2026**，預設 effort `high`，牌價 $2／$10、快取讀取 $0.20。
+- **Sonnet 5.5 不是 Claude Code 的預設模型**：官方 [Claude Code model-config](https://code.claude.com/docs/en/model-config) 列 `default` 為 Opus 5.5（Pro／Max／Team／Enterprise／Anthropic API）
+  - Sonnet 5.5 是 `sonnet` 別名的目標；v2.1.280 前 Pro 與 Team Standard 的 `default` 解析為 Sonnet 5（2026-11-14 查證），見 [[entities/sonnet-5-5]]
+
+**2026-09-27**：GitHub Issue #65961 回報 Claude 生成程式碼時預設加上大量註解，即使於 prompt 中明確指示停止仍持續產生，累積 248 個反應、39 則留言，尚無官方回應；與社群既有「Claudism」冗語傾向同屬一類，見 [[topics/community-tech-patterns]]「CCN」清理工具章節，完整記錄見下方「爭議」與「歷史記錄」。
+
+Claude Sonnet 5 於 2026-07-01 正式發布，定位為 Anthropic **最 agentic 的 Sonnet 模型**，在 reasoning、tool use、coding、knowledge work 等多個面向均有顯著提升，效能接近 Opus 4.8。
+
+**與 [[entities/fable-5]] 的定位差異**：Fable 5（2026-09-01 起為 5.1）是最高階旗艦（Mythos 級推理能力，適合最複雜的多步驟任務）；Sonnet 5 則是主力平衡選項——以約 60% 的成本換取接近 Opus 4.8 的效能，適合日常 agentic 工作流與成本敏感場景，非追求極致推理深度的定位。
+
+**Claude Code 預設模型**：Claude Code v2.1.197 起已將 Sonnet 5 設為預設模型，取代前一代 Sonnet 版本。
+
+**定價**：$2/$10 per Mtok（input/output）。發布時為入門促銷價、載明 2026-08-31 到期，**已於 2026-08-10 官方永久化為標準價**，原訂 9/1 調至 $3/$15 的計畫取消（官方模型總覽頁 2026-08-26 查證：定價欄已無任何到期字樣）。社群稱此定價較 Opus 4.8 省約 60% 成本，形成「cost reset for AI agents」的討論；Opus 4.8 本身 API 定價未見官方逐項公布數字，完整定價彙整見 [[entities/pricing]]。
+
+**1M context window**：原生支援 100 萬 token 上下文，與 Fable 5 / Opus 4.8 相同。
+
+### 熱度與試用價值
+
+| 項目 | 評分 |
+|------|------|
+| 社群熱度 | 🔥🔥🔥 |
+| 試用價值 | ✅ 廣泛推薦 |
+| 最適合 | agentic 工作流、Claude Code 日常使用、tool use 密集任務、成本敏感場景 |
+| 不適合 | 需要 Mythos 級推理深度的極複雜長期任務（此時考慮 Opus 4.8） |
+
+> 詳細最新熱度見 [[feature-radar]]
+
+### 使用指南
+
+**快速上手（Claude Code）：**
+```
+# Claude Code v2.1.197 已預設使用 Sonnet 5，無需指定
+claude
+
+# 明確指定：
+claude --model claude-sonnet-5-20260701
+```
+
+**注意事項：**
+- $2/$10 per Mtok 為標準價，無到期日（2026-08-10 永久化；原載 2026-08-31 到期）
+- 效能接近 Opus 4.8，但 60% 成本差距使其在 agentic 工作流中具備明顯性價比優勢
+- 1M context 原生支援，適合整個 codebase 的大型 agentic 任務
+
+### 核心能力
+
+- **Agentic 定位**：reasoning、tool use、coding、knowledge work 全面提升，是 Anthropic 目前最強 agentic Sonnet
+- **效能 vs Opus 4.8**：社群多篇評測確認在 agentic 任務上效能接近 Opus 4.8，60% 成本差距
+- **1M token context**：原生支援，無需外部管理
+- **Claude Code 預設**：v2.1.197 起為 Claude Code 預設模型
+
+**Terminal-Bench 2.1 成績已查得（2026-09-13）**：第三方彙整站給出 Sonnet 5 在 TB 2.1 為 **85.2%**；若固定在 Terminus-2 harness 上比較，Sonnet 5 **80.4%**、Opus 4.8 **74.6%**、Sonnet 4.6 **67.0%**——**這是本站記錄中第一個中階模型在同 harness 上勝過旗艦的評測項**，較 Sonnet 4.6 的 13.4 分進步幅度在該表中排第二大（[Artificial Analysis](https://artificialanalysis.ai/evaluations/terminalbench-v2-1)、[Vellum](https://www.vellum.ai/blog/claude-sonnet-5-benchmarks-explained)，皆為第三方彙整、非 Anthropic 官方公布）。跨版次不可比：TB 2.1 與 3.0／4.0 分數不能互換，榜單現況見 [[topics/model-task-leaderboard]]。

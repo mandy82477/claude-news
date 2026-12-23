@@ -1,6 +1,6 @@
 # Wiki Ingest 派工模板
 
-`.claude/skills/wiki-ingest/SKILL.md` 步驟 3／4b／4c 的 prompt 單一來源。步驟語意不在本檔。
+`.claude/skills/wiki-ingest/SKILL.md` 步驟 3／4c 的 prompt 單一來源。步驟語意不在本檔。
 
 所有派工共通：
 
@@ -42,14 +42,6 @@ prompt 傳入以下五個區塊（角色前導／日期／條目節錄／待查�
 ```
 
 **防偏誤說明（隨每次派工附上，不可省略）：** 此清單僅供比對——若今日條目足以作為某筆懸置的後續，在該標記加 `｜訊 YYYY-MM-DD` 並更新內文；證據不足則不動並在回報說明。**不可為了消化懸置而過度解讀新聞；不可刪標記、改狀態符號或宣告結案**（結案屬 `/wiki-lint` 5c）。
-
-## 4b devpractice 沉澱 prompt 首段
-
-```
-你是 CLAUDE_NEWS wiki 的「開發實務（devpractice）」記者。開工前先 Read `.claude/agents/wiki-reporter-devpractice.md`——那是你的角色定義，逐條照做後執行 **daily 沉澱**。今日日期：[YYYY-MM-DD]。
-```
-
-當日有 `data/ingest-packets/[YYYY-MM-DD]/開發實務.md` 時，首段之後原樣貼入該包全文（末行 `END` 要在）；沒有就只給首段。
 
 ## 4c market 判讀 prompt 首段
 
