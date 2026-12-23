@@ -34,10 +34,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-05 加入 Anthropic；其 CLAUDE.md 規則被社群引為 context 費用控管依據
 **首次出現：** 2026-05-17（CLAUDE.md 維護討論中被引用）
-**最後更新：** 2026-12-19
-**最後新聞更新：** 2026-11-29
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **今日動態**（2026-11-29）
+> **今日動態**（2026-12-23）
+> - **待查證｜貼文刪除**：Hacker News 今日轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職，單一轉述來源、未見本人或官方證實（詳見歷史記錄）
+>
+> 前一輪（2026-11-29）：
 > - **Claude Code 應用案例**：用 Claude Code 分析 31 份美國聯邦政府資料集，建構一份「文明尺度」美國地圖，BigGo Finance 等至少 2 媒體同日報導（僅標題可用）
 > - **職務說明待查**：報導稱其在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與他現任「pre-training 團隊研究員」的定位（加入經過見現況）是否一致待查
 
@@ -82,6 +85,7 @@ Andrej Karpathy 為知名 AI 研究者，已於 2026-05-19 加入 Anthropic pre-
 
 ## 歷史記錄
 
+- ❓ **待查證**（標 2026-12-23｜查 deleted、parted ways｜複 2027-01-06）｜**刪除加入 Anthropic 宣布貼文**（2026-12-22 社群發現）：Hacker News 轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職或疏遠 Anthropic；單一轉述來源，未見本人或官方證實
 - 🔎 **查無官方**（標 2026-11-29｜查 pre-training 團隊、Nacionale｜複 2027-01-02）｜**職務說明起疑**：Nacionale 稱其帶領以 Claude 加速 AI 訓練的團隊，與「pre-training 研究員」是否一致未見確認；12-19 官方站無任職公告
 - 2026-11-29：以 Claude Code 分析美國 31 份聯邦政府資料集，建構一份「文明尺度」美國地圖（BigGo Finance 等至少 2 媒體同日報導，僅標題可用）
 - 2026-08-02：本人於 X 發文，讓 Claude Opus 用 Three.js 建構 3D《魔戒》場景（約兩小時、約 5,500 行、約 10 美元），稱這類測試是「vibe checks」而非「hard benchmarks」（2026-09-20 查證，[The Decoder](https://the-decoder.com/unicorn-pelican-middle-earth-openai-co-founder-karpathy-is-looking-for-the-next-ai-vibe-test/)）

@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-22）
-> 官方指令總表新增 `/big-bets`、`/desktop` 兩個指令（逐步開放）；桌面版文件新增 58 段，含「在 session 新增／移除資料夾」「把 CLI session 搬進 Desktop」「檢視／編輯 instructions 與 memory」三節。
+> **最新動態**（2026-12-23）
+> `/advisor` 確定 2027-01-05 起預設關閉；Console API key 不再能改 telemetry destination；Projects 進入 beta 跨 project 互傳訊息。
 
 ---
 
@@ -421,7 +421,9 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 ## 開發者須知
 
 - **Claude Changelog 彙整上週（12-14～12-18）零散更新（2026-12-20 公告）**：全螢幕模式新增鍵盤操作——在空白提示框按 `Shift+Left` 進入可選取文字、開啟連結的游標模式；VS Code 擴充功能可叫回較舊的訊息；管理員可透過自家 LLM gateway 設定公司層級登入（[Changelog](https://claude.com/changelog/also-shipped-december-14-2026)）。
-- **⚠️ `/advisor` 將於 2027 年 1 月起逐步棄用並預設關閉**（[官方指令總表](https://code.claude.com/docs/en/commands.md)，2026-12-20 查證）：現仍可用 `/advisor [model|off]` 手動開關「第二個模型提供建議」功能；開啟可指定 `fable`／`opus`／`sonnet` 或完整 model ID。
+- **⚠️ `/advisor` 自 2027-01-05 起預設關閉**（[Changelog](https://claude.com/changelog/claude-code-advisor-turns-off-by-default)，2026-12-22）：CLI／Desktop／VS Code 透過 Anthropic 自家 API 使用時同步切換，設 `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1` 可續用（見 [[topics/claude-code-experimental]]）。
+- **Console API key 只能查看與測試 telemetry destination（[Changelog](https://claude.com/changelog/api-keys-view-telemetry-destinations)，2026-12-22）**：新增、修改或刪除改走 Console、`ant` CLI 管理員登入或服務帳戶管理 token；用 API key 自動化管理的團隊這條路被收緊。
+- **Projects 進入 beta 跨 project 互傳訊息（[Changelog](https://claude.com/changelog/projects-can-message-each-other)，2026-12-22）**：Pro／Max／Ultra 方案，同時維運多個下方「Claude Code Projects」的人現可讓一個 project 呼叫另一個，第一次被呼叫時跳出授權提示（「僅此次」或「永遠允許」），可在 project 設定關閉。
 - **The self-hosted Agent Proxy for Claude Code 進入 beta**（2026-12-18 Claude Changelog）：跑在自架 runner 與你呼叫的內部服務之間的 Linux 程式，核可請求並代為注入憑證，session 不需取得真實憑證；見[官方公告](https://claude.com/changelog/proxy-for-self-hosted-claude-code)。
   - 文件索引同日新增 8 頁：憑證設定、送往 Anthropic 的資料範圍、正式部署、request hooks／redaction 等。
 - **官方文件更新**（2026-12-06）：Help Center release notes 新增「為組織控管行動版 app 存取權」（12-02）與「用 Terraform 管理 Claude Platform」（12-03）兩頁管理功能說明（僅標題可用，操作細節未載）。

@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-integrations]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **創意工具 Agent 整合添社群貼文重製取向：PopostAI**（2026-12-17）
-> PopostAI/popost 把 TikTok、Instagram、YouTube 等平台的爆紅貼文連結轉成可編輯專案重新製作，200 多個範本，3,202 星，今日 GitHub Search 類星數最高。
+> **添風格化動畫短片生成取向：claude-animation-skills**（2026-12-23）
+> artemnovitckii/claude-animation-skills：16 個 Claude Code skills，輸入一個 skill 名稱與想法即可生成 PS2、Sims、Roblox、Minecraft 等風格的動畫短片素材，GitHub Search 3,638 星。
 
 ---
 
@@ -59,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### artemnovitckii/claude-animation-skills：16 個 Claude Code skills 做風格化動畫短片，PS2、Sims、Roblox、Minecraft 等風格（2026-12-23）
+
+- **主線：** —
+- **核心模式：** 16 個 Claude Code skills，輸入一個 skill 名稱與一句想法即可生成動畫短片素材，涵蓋 PS2、Sims、Roblox、Minecraft、Kurzgesagt、low-poly、Vox 等風格，不需實拍素材；GitHub Search 3,638 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有影片類代表技巧（Orkas-VideoStudio、TabRetake 等，[[topics/community-creative-tools#2026-12]]）一個「風格化動畫短片生成」取向——既有做法多是重製既有素材或編輯使用者自己的片段，本則鎖定從零生成特定美術風格的動畫；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（3,638★），無 forks／issues／近期 commit 佐證可查，未另行查證；16 個 skill 各自的具體提示詞設計與生成品質未見第三方評測（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/artemnovitckii/claude-animation-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### PopostAI/popost：用 AI agent 重製爆紅短影音與圖文貼文，10 多個平台連結轉可編輯專案，200 多個範本（2026-12-17）
 

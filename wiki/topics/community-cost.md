@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **pi 介面可直接吃既有 Claude Code 訂閱額度存取模型**（2026-12-22）
-> earendil-works/pi-claude-code：provider 讓 pi 不必另開帳號，直接用使用者已有的 Claude Code 訂閱額度，GitHub Search 500 星。
+> **再添一款背景請求與 prompt 開銷優化器：claude-lean**（2026-12-23）
+> JacobTheJacobs/claude-lean：開源 token 優化器鎖定減少背景請求與 prompt 開銷，作者稱經 benchmark、無遙測，GitHub Search 506 星。
 
 ---
 
@@ -130,6 +130,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### JacobTheJacobs/claude-lean：Claude Code token 優化器，壓縮背景請求與 prompt 開銷（2026-12-23）
+
+- **主線：** —
+- **核心模式：** 開源 Claude Code token 優化器，鎖定減少背景請求次數與 prompt 開銷以降低使用成本；作者稱經過 benchmark、無遙測；GitHub Search 506 星。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、穴居人模式、ghostmode 等，[[topics/community-cost#2026-12]]）一個「針對背景請求與 prompt 開銷本身」的取向——既有做法多是模型路由或工具輸出裁剪，本則鎖定背景請求頻率；非大型 codebase 特有痛點，主線填 —。
+- **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證；所稱 benchmark 的具體方法與降幅數字未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/JacobTheJacobs/claude-lean)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### earendil-works/pi-claude-code：provider 讓 pi 介面透過既有 Claude Code 訂閱存取模型（2026-12-22）
 

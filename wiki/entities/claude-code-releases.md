@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-22）
-> v2.1.355（純錯誤修復與穩定性改進）；官方 TypeScript／Python SDK 同步發布 sdk-v1.24.0／v2.24.0，新增 `claude-opus-5-6`、`claude-sonnet-5-6` 模型常數與 `schema_enforcement_failed` stop reason。
+> **最新動態**（2026-12-23）
+> v2.1.357（純錯誤修復）；sdk-python v2.25.0 新增 Resumable Messages beta（resumption／timeout、AutoResumeMiddleware）。
 
 ---
 
@@ -91,6 +91,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.357** | 2026-12-23 | Bug fixes and reliability improvements；官方 release notes 未附具體細節（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.357)）|
+| **anthropic-sdk-python v2.25.0** | 2026-12-22 | 共 16 項：stop_details 新增 `schema_enforcement_failed`；新增 Resumable Messages beta（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0)）|
+| **anthropic-sdk-typescript vertex-sdk-v1.2.3** | 2026-12-22 | 共 3 項：避免 raw request URL 重複版本號（vertex／internal）；文件範例改用 Claude Sonnet 5.6（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3)）|
 | **v2.1.355** | 2026-12-22 | Bug fixes and reliability improvements；官方 release notes 未附具體細節（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)）|
 | **anthropic-sdk-typescript sdk-v1.24.0** | 2026-12-21 | 共 9 項：新增模型常數與 `schema_enforcement_failed` stop reason；⚠️ 棄用項見 [[feature-radar]]（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0)）|
 | **anthropic-sdk-python v2.24.0** | 2026-12-21 | 共 10 項，同步 TypeScript SDK（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0)）|

@@ -34,11 +34,11 @@ Anthropic 的 GitHub PR 代理組合：Code Review 找問題、PR Steward 推修
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（Claude Code 專屬）
 **首次出現：** 2026-11-23
-**最後更新：** 2026-12-12
-**最後新聞更新：** 2026-12-12
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **最新動態**（2026-12-12）
-> 官方文件索引新增 [`/eval-builder` 測試與調校 code review](https://code.claude.com/docs/en/eval-builder.md) 一頁（僅標題可用，具體操作與涵蓋範圍未載）；另 12-12 重讀三份官方文件：合併仍由你的分支規則決定，Claude Approvals 檢查設為 GitHub required check 才會擋合併，`seats: 0` 或自動合併設定會讓變更無人審就合併。
+> **最新動態**（2026-12-23）
+> 官方 Changelog 補上 `/eval-builder` 具體操作：在 repo 根目錄執行，會顯示過去哪些 bug `/code-review` 原本抓不到，據此建立測試集調整 `REVIEW.md` 規則。
 
 ## 現況
 
@@ -63,7 +63,7 @@ Claude Ship 只開放 Team 與 Enterprise 組織，由 Owner 在 Organization se
 | PR Steward | 處理失敗檢查、合併衝突、審查意見並推 commit | 公開測試版 |
 | Claude Approvals | 依 policy file 回報還需幾人核准，可視情況送核准審查 | 公開測試版 |
 
-- **Code Review**：官方說明可能漏掉 bug 與資安問題；官方文件索引 2026-12-12 新增 `/eval-builder` 頁，用途為測試與調校 Code Review，具體操作未載（僅標題可用）。
+- **Code Review**：官方說明可能漏掉 bug 與資安問題；`/eval-builder`（beta）在 repo 根目錄執行，顯示過去哪些 bug `/code-review` 原本抓不到，用來建立測試集、調整 `REVIEW.md` 規則（[Changelog](https://claude.com/changelog/eval-builder-for-code-review-beta)，2026-12-21）。
 - **PR Steward**：在雲端 session 以 Claude GitHub App 身分工作，PR 上掛 `claude-pr-steward-watching` 標籤；移除標籤或留言 `@claude stop` 即停。略過草稿、fork、bot 或無 repo 寫入權的人開的 PR（Owner 可改設定納入草稿或改手動觸發）。小而明確的審查意見會改，大的或涉及設計的只回覆不推。
 - **Claude Approvals**：PR 上出現名為 **Claude Approvals** 的檢查與一則理由留言；標題帶「(observe mode)」代表該次未強制執行。政策條件可讀 PR 的事實（改動行數、作者、目標分支）與分類器判斷，但讀不到 CI 結果，CI 要另設 required check。
 - **互動**：`.claude/approvals.yml` 進預設分支後，自動 Code Review 通常只在有規則點名 `claude/code_review` 分類器時才繼續；原本用 Code Review 的團隊要把它加進規則的 `advisory`。
@@ -128,6 +128,7 @@ rules:
 
 ## 參考來源
 
+- [Tune code review with /eval-builder](https://claude.com/changelog/eval-builder-for-code-review-beta)（查證 2026-12-23）
 - [Claude Ship](https://code.claude.com/docs/en/claude-ship)（查證 2026-12-12）
 - [Claude Approvals](https://code.claude.com/docs/en/approvals)（查證 2026-12-12）
 - [PR Steward](https://code.claude.com/docs/en/pr-steward)（查證 2026-12-12）
@@ -137,6 +138,7 @@ rules:
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-23 | 官方 Changelog 公開 `/eval-builder` beta 具體操作（repo 根目錄執行、以過去 PR 建測試集調整規則），補上 2026-12-12 僅標題可用的缺項 |
 | 2026-12-12 | 官方文件索引新增 `/eval-builder`（測試與調校 Code Review）一頁，僅標題可用；重讀三份官方文件建頁；新增「沒人看就合併的路徑」與關閉順序 |
 | 2026-11-29 | 官方文件查證：Code Review 正式版；PR Steward 與 Approvals 公開測試版；限 Team／Enterprise |
 | 2026-11-24 | 熱度升至 🔥🔥🔥🔥🔥（兩日 10+ 家媒體跟進）；Superpower Daily 標題稱 policy check 不能取代人工 code owner 核准（僅標題） |

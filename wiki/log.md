@@ -11019,3 +11019,25 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **事實更正**：`topics/model-comparison` 整頁重判（選型表換成現行四款、刪掉互相打架的建議與過期倒數）；12-22 三則沒進 wiki 的官方變更補進 `entities/opus-5-6`、`entities/sonnet-5-6`；`topics/anthropic-ipo` 與 `topics/market-signals` 的收盤價對齊到 12-18；`wiki/feature-radar.md` 升級階梯表改寫為「核對到 v2.1.352，353 之後尚未核對」。
 - **瘦身**：`topics/community-tech-tools` 目錄 297 → 30 列；`entities/claude-code-known-issues` 未修復 341 → 249 條；`topics/competitor-landscape` 時序 323 → 143 條；投資四子頁只留近 14 天判讀，其餘搬 `topics/market-signals-archive`；社群九頁 194 則三個月以前的逐則節點下沉到各自封存頁；`topics/anthropic-government-policy` 攻防紀錄搬封存、FTC 調查列回表。
 - **留給之後**：升級階梯表 v2.1.353 之後要對官方 changelog 補核（`scripts/check_feature_radar.py` 2027-01-02 起會紅）；入站連結為 0 的四個人物頁（Chris Ciauri、Fei-Fei Li、Arthur Mensch、Neel Nanda）留給 `/wiki-lint`；其餘人物頁歷史記錄以上還有 114 處只有標題的轉述未清；`topics/anthropic-business` 子頁行首狀態詞約 102 條與「既有條目不溯及」條款未處理；開發實務候選帳本約 10 筆依新判準不該收的待下次週更結掉。
+
+## 2026-12-23 Ingest
+
+- 來源日報：[[news/2026-12-23]]
+- 更新頁面：entities/andrej-karpathy、entities/boris-cherny、entities/claude-code、entities/claude-code-known-issues、entities/claude-code-releases、entities/claude-code-features、entities/claude-ship、topics/ai-talent-flow、entities/pricing、entities/pricing-history、topics/anthropic-business-risks、topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-cyber、topics/ai-agent-safety-injection-defense、topics/claude-research-use-restrictions、topics/recursive-self-improvement（僅路由表與 callout 日期同步）、topics/ai-agent-safety（母頁，同上）、topics/claude-research-results、topics/community-tech-discussions、topics/community-cost、topics/community-creative-tools、topics/community-multi-agent、topics/community-integrations、topics/community-tech-patterns（母頁）、topics/community-large-codebase-workflow、topics/market-signals-ipo、topics/market-signals、topics/ai-agent-safety（主編補寫：強制資料留存事實，見下）、wiki/feature-radar.md
+- 新增頁面：無
+- 摘要：METR 獨立評估指 Anthropic 的 agent 監控比公司自知的更差、Claude 全平台起算強制 30 天資料留存兩大安全／隱私事件領銜，另有 Anthropic 量子密碼研究帶動比特幣行情、Rattle 新語言血統稽核延燒等後續報導。
+- 呈現品質：全部通過（社群記者 3 頁於彙整前自行修復：topics/community-tech-discussions 刪除內部角色詞「記者」外洩、topics/community-multi-agent／topics/community-integrations 各縮短超限條列）
+- 品質備註：
+  - [功能] entities/claude-code 新增一筆 ❓ 待查證（Claude 5.6 系列是否真的不再保證 Structured Outputs 輸出合法 JSON、驗證失敗仍計費；記者僅查得到 SDK release notes 側證 `schema_enforcement_failed`，未能查證官方 Structured Outputs 文件本身是否改版），待主編 WebFetch 查證官方文件後依 5c 處置
+  - [安全政策] 多筆 ❓ 待查證：METR 評估報告具體數字與方法論（僅標題層級轉述）、Anthropic／OpenAI 攻擊性網攻能力增強（The Hacker News 單一來源僅標題）、Gizmodo「Opus 5.6 洩漏秘密」（單一來源互動 0，可信度低，若查證不出可下次 lint 移除）
+  - [主編] 商業、安全政策記者皆判斷「Opus 5.6 起強制資料留存 30 天」（今日 📌 聚焦第 2 條）屬對方領域而互相轉手，兩邊都未實際寫入 wiki：商業記者在 topics/anthropic-business-risks 留一行指向 topics/ai-agent-safety，但安全政策記者未收到這則、未落地。主編已直接補寫進 topics/ai-agent-safety「官方現在擋到哪」與頁頂今日動態，並補 2 行來源歸因；下次 ingest 留意「同時派給」條目若雙方都判斷轉給對方，會變成沒有人寫
+- 主編待辦（留給下次 /weekly 或人工複核）：
+  - [安全政策→模型] SiliconANGLE「Anthropic expects to develop RSI as early as next summer」未能確認是 Anthropic 自揭數字還是第三方預測，模型與安全政策兩記者皆因原料僅標題層級而未動筆，待查證後指派 topics/rsi-company-disclosures 或 topics/rsi-warnings-reactions
+  - [安全政策] Fortune「An insane gamble」（微軟／Google／Anthropic 內部人士示警）與既有 topics/rsi-warnings-reactions「外界示警」系列是否重複，待查證後決定是否補入
+  - [社群→功能] 已開立 H-84ce9d：今日 topics/community-tech-patterns 新增 5 個節點，請功能記者評估 topics/official-community-gap 產品化矩陣是否要新增列
+  - 本輪「未回應清單」（功能 3 則、商業 4 則、社群 7 則）已由主編逐一核對：功能 3 則為 0 新旗標／3D Builds 重複報導／Opus 5.6 Safeguards 純分析無新事實；商業 4 則為比特幣量子筆記系列已整批說明跳過之理由；社群 7 則為記者已說明只收 4 則 GitHub Search 可信條目、其餘含 Anthropic's Crypto-Notes（已由模型記者從模型面收錄）皆屬判斷不寫，非遺漏
+- feature-radar：新增 Resumable Messages（Messages API beta，🔥、⏳ 觀望）；`/eval-builder` 補官方今日公布的操作細節；`/advisor` 倒數列補確切日期 2027-01-05；「⭐ 現在值得跟的三件」距最後輪替已逾 7 天複查但候選仍未達標，維持不動
+- 分類回退：無
+- 轉知帳本：結案 H-2808f9（功能）、H-7c8f36（商業）、H-5ddec0（社群）；新開 H-84ce9d（社群 → 功能，topics/official-community-gap 產品化矩陣評估）
+- devpractice 沉澱：候選 4 筆（feature-radar Sonnet 5.6 thinking 恆常開啟／Opus 5.6 data retention／SDK schema_enforcement_failed 三筆＋topics/community-integrations day50-dev/unrefuse 一筆），本日無手冊寫入（本次為補跑：上次 mark 基準線 0fd516d 落後於 12-18～12-22 已處理範圍，本輪逐頁核對 0fd516d..1840557 全部新增並確認無漏收後把基準線推進到 1840557；當日 `開發實務.md` 包內唯一條目因缺官方一手連結與發布日期，標 ⚠️ 需主編查證，查到來源後再派）
+- market 判讀：判讀 0 則／本日無新訊號（已檢視全部六類包約 100 則條目）；修正母頁 topics/market-signals「上市路線圖」第 8 步「納入指數」狀態欄遺漏翻成「已完成」，並移除「接下來要盯的事件」表已過去的指數納入列；Bloomberg「Nasdaq-100 納入後賣壓未歇」因僅單一標題、無第二家具名佐證，未開新判讀，改寫為 topics/market-signals-ipo「各線後續」一行，並在既有 2026-12-04 里程碑標記加註 `｜訊 2026-12-23`（未結案）

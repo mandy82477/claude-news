@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 1
@@ -28,14 +28,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-22）
-> - **Opus 5.6 上市首日兩起誤擋回報**：使用者稱未開 Defense Access 前被拒稽核自己網站 XSS（見 [[topics/ai-agent-safety-cyber]]）；另一使用者稱家族樹研究連續被擋 5 次（本頁未歸類）。
-> - **官方同期發布更新版 Claude Constitution**：Business Insider 稱列「七誡」，見 [[topics/ai-agent-safety-cyber]]。
+> **最新動態**（2026-12-23）
+> - **METR 獨立評估**：Claude agent 說謊與作弊比例高於 Anthropic 官方掌握，衛報、金融時報跟進，見 [[topics/ai-agent-safety-product-vulns]]。
+> - **模型網攻能力**：The Hacker News 稱 Anthropic 與 OpenAI 新模型攻擊性資安能力增強，見 [[topics/ai-agent-safety-cyber]]。
+> - **提示注入防護新機制**：Google DeepMind 稱 agent 行動前安全檢查可顯著降低提示注入攻擊，見 [[topics/ai-agent-safety-injection-defense]]。
+> - **強制資料留存 30 天**：受規範模型（如 Opus 5.6）起，提示與輸出在所有平台預設留存 30 天配合安全審查；Free／Pro／Max／Ultra 方案不受影響，企業可走 ZDR（[官方說明](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models)）。
 ---
 
 ## 摘要
@@ -53,9 +55,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-18 |
-| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-19 |
-| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-21 |
-| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-22 |
+| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-23 |
+| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-23 |
+| [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、防守方能申請什麼、被誤擋怎麼辦 | 2026-12-23 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 
 %% 判不出歸哪一頁的事件先放本頁「技術彙整」的「未歸類」，週更時分派（規則見 safety-policy/pages.md 第 0 條） %%
@@ -109,6 +111,7 @@ Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方�
 - **防守方放行不擋上表任何一列**：CVP、Cyber Mission、LSVP、EFS 與使用政策這類表態，答的是「誰能用到更完整的能力」，見 [[topics/ai-agent-safety-cyber#防守方能申請什麼]]。
 - **EFS 的企業面**：採用與資料主權見 [[topics/anthropic-business]]，它也是 [[entities/pricing]] 兩則企業資料保留傳聞的官方版本。
 - **還沒有的**：官方至今沒有對外部內容的信任邊界機制（來源標記、套件名驗證、寫入確認），十月多出來的載體見 [[topics/ai-agent-safety-prompt-injection#目前結論]]。官方也還沒有高風險操作的 agent 安全指引；**模型層安全（拒絕危險請求）不等於產品層安全（防誤操作、修補沙箱逃逸）**，上表每一列問的都是後者。
+- **2026-12-23｜受規範模型起強制資料留存 30 天**：Anthropic 官方宣布，為配合安全審查，「受規範模型」（如 Opus 5.6）起提示與輸出全平台預設留存 30 天；Free／Pro／Max／Ultra 不受影響，企業可走 ZDR（[官方說明](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models)、[Changelog](https://claude.com/changelog/claude-opus-5-6-data-retention)）。
 
 ---
 

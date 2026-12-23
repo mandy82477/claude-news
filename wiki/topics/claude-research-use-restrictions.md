@@ -3,8 +3,8 @@ page: "topics/claude-research-use-restrictions"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-22"
-last_news_update: "2026-12-22"
+last_updated: "2026-12-23"
+last_news_update: "2026-12-23"
 status_main: "ongoing"
 days_since_news: 1
 parent: "topics/recursive-self-improvement"
@@ -32,11 +32,11 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 **上層：** [[topics/recursive-self-improvement]]
 **別名：** Expanding our safeguards on AI research, pretraining research block
 **開始日期：** 2026-12-18
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **最新動態**（2026-12-22）
-> Opus 5.6／Sonnet 5.6 今天正式發布，Tom's Guide 稱「deClaude」反彈延燒至新模型限制並指控官方偷偷降級到舊模型；官方尚未回應。
+> **「Declaude」反彈延燒至第三方部落格分析**（2026-12-23）
+> Bryan Zhou 部落格拆解 12-18 原文用詞，稱官方實際上是在保留自己對外界的研發優勢；Opus 5.6／Sonnet 5.6「偷偷降級」爭議仍待官方回應。
 ---
 
 ## 目前結論
@@ -122,6 +122,7 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 - **12-21～22，Opus 5.6／Sonnet 5.6 正式發布，多家媒體把反彈與新模型上市綁在一起**：Reuters、Mashable 稱新模型「安全防護更嚴格」；The Verge 稱發布伴隨對 AI 研究限制的爭議，Bloomberg 稱限制爭議之後才發布新模型；四則均僅標題可用，是否為同一套防護機制或另有新增限制均未見報導。
 - **12-21，Tom's Guide：反彈延燒至 Opus 5.6 限制，並指控官方「偷偷降級」到舊模型**：報導稱用戶抱怨 Opus 5.6 的使用限制，並指控部分請求未告知使用者即轉交較舊模型；「降級」說法與既有官方訊息「demote Claude for you」字句（見上方 Times of India 條）是否同一機制未見報導細節，僅標題可用。
   - ❓ **待查證**（標 2026-12-22｜查 Tom's Guide、deClaude｜複 2027-01-05）｜**「偷偷降級」與 demote Claude for you 訊息是否同一機制**：Tom's Guide 僅標題可用，具體被降級的請求類型、是否告知使用者與和既有降級訊息的關係均未見報導
+- **[shovelssignals.beehiiv.com（Bryan Zhou）](https://shovelssignals.beehiiv.com/p/everyone-can-use-it-except-anthropic)**（HN 15 分，12-22）：拆解 12-18 原文用詞，稱官方實際意思是「所有人都能做 AI 研究，除了想贏過 Anthropic 的人」；個人部落格分析，非官方回應，未見新增具體事實。
 - 外界對 Anthropic 減速路線的更廣泛批評（動機質疑、離職示警）見 [[topics/rsi-warnings-reactions]]。
 
 ### 還沒答案的問題
@@ -146,6 +147,7 @@ Anthropic 限制拿 Claude 做大型語言模型研發的政策：擋什麼、�
 ### 2026-12 時序
 
 #### 2026-12-22
+- **[新增，單一來源，僅標題] Bryan Zhou 部落格：拆解 12-18 原文用詞，稱官方實際意思是保留自己對外界的研發優勢**：個人分析，非官方回應，詳見「反彈與還沒答案的問題」
 - **[新增，僅標題] Tom's Guide：反彈延燒至 Opus 5.6 限制，指控官方「偷偷降級」到舊模型**：與既有「demote Claude for you」訊息是否同一機制未見報導，詳見「反彈與還沒答案的問題」
 - **[新增，僅標題] Reuters／Mashable／The Verge／Bloomberg：Opus 5.6、Sonnet 5.6 正式發布，報導把安全防護與限制爭議綁在一起**：四則均僅標題可用，詳見「反彈與還沒答案的問題」
 

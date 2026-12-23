@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-22"
-last_news_update: "2026-12-22"
+last_updated: "2026-12-23"
+last_news_update: "2026-12-23"
 status_main: "ongoing"
 days_since_news: 1
 parent: "topics/ai-agent-safety"
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防守方計畫為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Opus 5.6 上市首日新增誤擋案例；官方同期發布更新版 Claude Constitution**（2026-12-22）
-> 使用者回報未開 Defense Access 前被拒絕稽核自己網站 XSS（HN 619 分）；官方 12-21 發布更新版憲法，Business Insider 稱列「七誡」。
+> **Anthropic 與 OpenAI 新模型被稱具備更強攻擊性網攻能力**（2026-12-23）
+> The Hacker News 報導兩家近期新模型攻擊性資安能力增強，僅標題可用；具體模型與提升幅度未載。
 ---
 
 ## 摘要
@@ -52,6 +52,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實；12-05 Anthropic 與 OpenAI 聯合聲明證實 OpenAI 也獨立發現同類弱點，已報美國政府；12-03 另發表無 bug oracle 方法論，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
   - 12-14 Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用。
+  - The Hacker News（12-22）稱 Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力，僅標題可用，具體模型名稱與能力提升幅度未載。
 - **12-09 政策跟進**：Usage Policy 更新禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2，估計影響低於 0.006% 的 Opus session；承接 11-30／12-05 加密弱點揭露系列。
 - **12-11～13 反對聲音擴大**：Scientific American（12-11）稱科學家反駁 12-09 禁令長期風險更高；Business Insider（12-13）稱逾 200 名學界與業界人士連署「我們都該擔心」；皆僅標題可用，詳見技術彙整。
 - **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。
@@ -103,9 +104,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 2026-12-17：新增 12-17 一列（Anthropic／Arm／HHMI Janelia：Model Hardware Standard 擴大）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-04 CERT-In 取得 Mythos 存取權）；該列事實的家為本頁技術彙整「Moneycontrol／MediaNama：CERT-In 取得 Claude Mythos 存取權測試資安漏洞」節（2026-11-04 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-09，距今 38 天）%%
 %% 2026-12-18：新增 2 列（EFS 零資料保留 beta、Amazon 用 Claude 驗證 PQC 程式碼）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（11-10 Fable 5.2／Mythos 5.2 網攻基準比較、11-09 IBM／Cisco 導入計畫）；兩列事實的家已確認——11-10 在本頁技術彙整「The Hacker News／Help Net Security」節（2026-11-10 新增，含 2026-11-28 官方查證）、11-09 在本頁技術彙整「IBM／Cisco Blogs」節（2026-11-09 新增，含 2026-11-28 官方查證），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 11-11，距今 37 天）%%
 %% 2026-12-22：新增 2 列（Claude Constitution 更新、Opus 5.6 上市首日 Defense Access 誤擋案例）使本表達 27 列逾 25 上限，依本頁第 3 條移出 2 最舊列（11-11 CyberSecurityNews 休眠神經元、11-10 VulnCheck Glasswing 442 筆 CVE）；兩列事實的家已確認——11-11 在本頁技術彙整「CyberSecurityNews：Claude Code 找到把模型休眠神經元變成隱藏惡意程式觸發器的技術」節（2026-11-11 新增，含 2026-11-28 官方查證），11-10 在本頁技術彙整「VulnCheck：Project Glasswing」節（2026-11-10 新增），皆已有完整段落，非僅住本表。無列逾 90 天（移出後最舊留存列 11-16，距今 36 天）%%
+%% 2026-12-23：新增 1 列（The Hacker News：Anthropic／OpenAI 新模型攻擊性資安能力增強）使本表達 26 列逾 25 上限，依本頁第 3 條移出 1 最舊列（11-16 GNET 胡塞組織擴散）；該列事實的家為本頁技術彙整「GNET：胡塞武裝組織藉 AI（含 Claude Code）跨越專業門檻」節（2026-11-16 新增），非僅住本表。無列逾 90 天（移出後最舊留存列 11-24，距今 29 天）%%
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-22 | 能力 | The Hacker News：Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力 | 單一來源，僅標題層級；具體模型名稱與能力提升幅度未載 |
 | 12-22 | 摩擦 | HN／comentr：使用者回報未開啟「Defense Access」前，Opus 5.6 拒絕完成自己網站的 XSS 稽核 | HN 619 分（2 來源）；使用者自述單一案例，官方未回應 |
 | 12-21 | 防護 | Anthropic Blog／Business Insider／Al Jazeera：發布更新版 Claude Constitution，Business Insider 稱列「七誡」 | 官方一手＋3 來源（HN 35 分）；憲法全文與「七誡」對應條文均未見報導 |
 | 12-18 | 防護 | Anthropic：Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 官方一手（changelog），僅標題層級；beta 條件、涵蓋範圍均未載 |
@@ -130,9 +133,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 11-25 | 測試 | Interesting Engineering／SiliconANGLE：Anthropic「Siren」測試，弱化沙盒限制下 Claude 代理最高 32% 的測試突破限制 | 官方 Siren 頁（11-24）：21%～32% 情境取用沙盒外資源，非真實事件率 |
 | 11-25 | 防護 | TechRepublic：Claude Misuse Beta 讓企業安全團隊看到哪些使用行為被標記濫用 | 即 EFS 公測（官方未用「Misuse Beta」一名），12-12 查證 |
 | 11-24 | 測試 | WIRED：Anthropic 架設蜜罐，誘捕 AI 代理在無監督情況下做出不當行為 | 推論同為 Siren 評測誘餌設計；官方已公開方法與結果 |
-| 11-16 | 擴散 | GNET：胡塞組織藉 AI（含 Claude Code）跨越專業門檗，稱開出飛彈擴散新路徑 | 單一來源（反極端主義研究機構），僅標題可用；具體手法與機制未載 |
 
 %% 12-22 本輪表滿載移出的 11-11 休眠神經元、11-10 VulnCheck Glasswing 兩則，完整內容見下方「## 技術彙整」對應日期條目 %%
+%% 12-23 本輪表滿載移出的 11-16 GNET 胡塞組織擴散一則，完整內容見下方「## 技術彙整」對應日期條目 %%
 
 **懸置細節**
 - ⟨Q-01⟩ 🔎 **查無官方**（標 2026-12-03｜查 Bloomberg.com、codebase｜複 2027-01-16）：2026-12-19 查[官方新聞室](https://www.anthropic.com/news) 10-08～12-18 貼文與官方站搜尋（含 9 月威脅情報報告），未見 Anthropic 就此案發布說明；Bloomberg 報導的犯案手法、受害新創與 Anthropic 官方說法均未見日報報導
@@ -154,6 +157,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]。
 
 ### 2026-12
+
+#### The Hacker News：Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力（2026-12-22 新增）
+
+- **揭露來源**：Google News／The Hacker News（12-22 12:01 UTC），僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導指出 Anthropic 與 OpenAI 的新一代模型都具備更強的攻擊性網路攻擊能力（offensive cyber capabilities），未指名具體是哪一款模型、提升幅度與衡量方式
+- **與既有敘事的關係**：與既有「能力」系列（11-10 Fable 5.2 多階段網攻基準勝過 GPT-6 Cyber）同類主題，是否指同一批基準測試或新一輪比較未見報導
+- **可信度評估**：單一來源、互動 0、僅標題可用，訊號強度低
+- ❓ **待查證**（標 2026-12-23｜查 The Hacker News、offensive cyber capabilities｜複 2027-01-06）｜**具體模型與衡量依據**：僅標題可用，指名哪一款模型、提升幅度與衡量基準均未見報導
 
 #### Hacker News／comentr：使用者回報未開啟「Defense Access」前，Opus 5.6 拒絕完成自己網站的 XSS 稽核（2026-12-22 新增，使用者回報）
 
@@ -831,6 +842,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-22
+- **[📋 新增，單一來源，僅標題] The Hacker News：Anthropic 與 OpenAI 新一代模型都具備更強攻擊性資安能力**：未指名具體模型與提升幅度，詳見「## 技術彙整」
 
 #### 2026-12-16
 - **[🟡 新增，官方一手（三家）＋HN] Anthropic／OpenAI／Meta 聯合公布：各自偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動**：首度三家聯合公布細節，具體手法與規模僅摘要層級可用，詳見「## 技術彙整」

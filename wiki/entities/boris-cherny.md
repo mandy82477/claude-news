@@ -34,17 +34,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** Claude Code 設計理念與工程實務最主要的公開發言來源
 **首次出現：** 2026-04-23（事後報告發布）
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **宣稱「軟體奇點已來臨」，受訪稱起初不信任 Claude**（2026-12-22）
-> Times of India／The Decoder 稱 Boris Cherny 受訪表示軟體奇點已至、坦承起初不信任 Claude；僅標題可用，ToI 標題誤稱其為「Anthropic 共同創辦人」。
+> **宣稱「軟體奇點已來臨」，受訪稱起初不信任 Claude**（2026-12-23）
+> Times of India／The Decoder 稱 Boris Cherny 受訪表示軟體奇點已至、坦承起初不信任 Claude；僅標題可用，ToI 標題誤稱其為「Anthropic 共同創辦人」。今日 Business Insider 以同一說法為題跟進報導，為第三家獨立來源。
 
 ---
 
 ## 現況
 
-2026-12-21／12-22，Times of India 與 The Decoder 分別以標題報導 Boris Cherny 受訪稱「軟體奇點（software singularity）已經到來」，並坦承他起初並不信任 Claude；兩篇均僅標題可用，受訪全文與脈絡未見報導。Times of India 標題稱其為「Anthropic co-founder」，與其實際職稱（Claude Code 負責人）不符。
+2026-12-21／12-22，Times of India 與 The Decoder 分別以標題報導 Boris Cherny 受訪稱「軟體奇點（software singularity）已經到來」，並坦承他起初並不信任 Claude；兩篇均僅標題可用，受訪全文與脈絡未見報導。Times of India 標題稱其為「Anthropic co-founder」，與其實際職稱（Claude Code 負責人）不符。Business Insider 同日另以「Claude Code creator says we're entering 'the software singularity'」為題呼應奇點說法，互動為 0，無額外細節。
 
 2026-12-21，India Today、Crypto Briefing 同步報導「Claude Code 創造者」受訪證實，過去約一年 Claude Code 自身的程式碼已 100% 由 Claude 自己撰寫，人類只負責審核與下指令；受訪者具名未見報導全文，候選為本人（頁首「打造者」身分相符），標記見下。
 
@@ -62,7 +62,7 @@ Boris Cherny 是 Anthropic Claude Code 的打造者與負責人（Head of Claude
 
 | 日期 | 主題分類 | 一句話論述 | 立場延續/轉折 |
 |------|---------|-----------|--------------|
-| 2026-12-22 | 哲學 | Times of India／The Decoder 稱受訪表示「軟體奇點已來臨」，並坦承起初不信任 Claude（僅標題可用；ToI 誤稱其為 Anthropic 共同創辦人） | 延續——呼應 05-06「軟體工程已死」、05-08「coding is solved」系列宣言，新增「奇點」用語與對早期不信任的坦承 |
+| 2026-12-22 | 哲學 | Times of India／The Decoder 稱受訪表示「軟體奇點已來臨」並坦承起初不信任 Claude；Business Insider 加註奇點用語（僅標題可用；ToI 誤稱其為 Anthropic 共同創辦人） | 延續——呼應 05-06「軟體工程已死」、05-08「coding is solved」系列宣言，新增「奇點」用語與對早期不信任的坦承 |
 | 2026-10-09 | 方法論 | CTech 報導其提示工程心法：清楚說出需求、交給 AI 自行判斷（僅標題可用） | 延續——與 10-07 BI／ToI「視 Claude 為同事」、07-27「停止微管理」一脈相承，CTech 為新增轉載來源 |
 | 2026-10-07 | 方法論 | Business Insider／Times of India 同日報導分享 3 個提示技巧，主張把 Claude 當同事對話而非下指令（僅標題可用，技巧細節未載） | 延續——與 07-27「停止微管理」、06-20「我寫 loop 讓 loop 去 prompt Claude」一脈相承的對話式哲學 |
 | 2026-09-12 | 商業/社群 | 一名開發者為「AI slop」問題致信 Boris Cherny，他親自回信（原文僅標題可用） | 延續——與 09-11 品質門檻聲明呼應同一場「AI slop」討論 |
@@ -198,7 +198,7 @@ Boris Cherny 的公開言論呈現兩種截然不同的社群反應：
 
 ## 歷史記錄
 
-- 2026-12-22：Times of India／The Decoder 稱受訪表示「軟體奇點已來臨」，並坦承起初不信任 Claude；ToI 標題誤稱其為「Anthropic 共同創辦人」，與實際職稱不符（僅標題可用）
+- 2026-12-22：Times of India／The Decoder 稱受訪表示「軟體奇點已來臨」，並坦承起初不信任 Claude；Business Insider 另以同日標題呼應「奇點」說法；ToI 標題誤稱其為「Anthropic 共同創辦人」，與實際職稱不符（僅標題可用）
 - 2026-12-21：❓ **待查證**（標 2026-12-21｜查 writing 100%、written all of its code｜複 2027-01-04）｜India Today／Crypto Briefing 稱「創造者」證實程式碼 100% 由 Claude 撰寫；具名未載（候選本人）
 - 2026-12-04：❓ **待查證**（標 2026-12-04｜查 Ceiling on AI Agents、Ambition of the Delegator｜複 2027-01-02）｜BigGo Finance 稱「Claude Code 開發負責人」投書；具名未載，有媒體指為 [[entities/addy-osmani|Addy Osmani]]，尚無佐證
 - 2026-11-27：🔎 **查無官方**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-26）｜36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來；候選含本人與 [[entities/cat-wu|Cat Wu]]（Google News／36Kr，2026-11-27）

@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **外掛讓 Pi／Claude Code／OpenCode 遇拒絕回應自動換模型**（2026-12-22）
-> day50-dev/unrefuse：撞到模型拒絕回應時自動切換到其他模型或 harness 續跑，Hacker News 79 分（3 個來源）。
+> **添一款免 API key 的個人知識庫 MCP server**（2026-12-23）
+> gogoymh/auto-ontology-mcp：把 NVIDIA Auto Ontology 語意層與個人知識庫包成 MCP server，供 Claude、ChatGPT 等 client 查詢，不需 LLM API key，GitHub Search 661 星。
 
 ---
 
@@ -59,6 +59,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### gogoymh/auto-ontology-mcp：把 NVIDIA Auto Ontology 語意層與個人知識庫包成 MCP server，免 LLM API key（2026-12-23）
+
+- **主線：** 索引記憶
+- **核心模式：** 把 NVIDIA Auto Ontology 的語意層與一份個人知識庫包成 MCP server，供 Claude、ChatGPT 等 MCP client 查詢；作者標榜不需要 LLM API key 即可運作；GitHub Search 661 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「本地語意層＋個人知識庫查詢」取向——既有做法多接外部服務或程式語言工具，本則把知識庫語意查詢包成 MCP server；跨 session 記不住決策這類痛點，主線填索引記憶。
+- **可信度註記：** 僅有 GitHub Search 星數（661★），無 forks／issues／近期 commit 佐證可查，未另行查證；「語意層」實際檢索機制與「免 API key」如何運作未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/gogoymh/auto-ontology-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### day50-dev/unrefuse：Pi、Claude Code 與 OpenCode 外掛，遇到拒絕回應時自動切換至其他模型或 harness（2026-12-22）
 

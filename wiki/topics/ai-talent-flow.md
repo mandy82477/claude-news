@@ -180,6 +180,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 「查無官方」標記的意思：本站查了官方來源（公司新聞頁、當事人發文）仍找不到佐證，括號內依序是標記日、查證關鍵字與下次複查日；該說法暫不當作已確認事實。
 
+- [[entities/neel-nanda]] — 前 Google DeepMind 可解釋性團隊負責人，2026-12-19 辭職警告 AI 發展步調「核災等級」，姓名 12-20/21 經多家媒體確認，去向未見報導
 - [[entities/amir-salek]] — Google 自研晶片計畫創辦人；🔎 **查無官方**（標 2026-08-21｜查 [[entities/amir-salek]]｜複 2027-01-16）：2026-12-19 再查，anthropic.com 仍無官方公告；09-12 日報未見提及，原「訊」為誤命中已撤銷。
   - 媒體稱（Bloomberg 首報，多家轉載）他加入運算團隊、向算力主管 James Bradbury 報告。
   - Bloomberg 08-21 獨家（[fourweekmba.com](https://fourweekmba.com/ai-anthropic-amir-salek-tpu-chip-compute-strategy/) 轉述）：加入 compute 團隊、向 Bradbury 匯報；到任日期仍未見揭露。

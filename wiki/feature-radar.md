@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
+
+> **本日熱度更新**（2026-12-23）
+> 新增 1 條：Resumable Messages（Messages API beta，anthropic-sdk-python v2.25.0／sdk-typescript 同步，`BetaAutoResumeMiddleware` 讓長時間 API 回應中斷後可接續，不必整段重送，🔥、⏳ 觀望）。既有條目：`/eval-builder` 官方 Changelog 今日補上具體操作細節（原僅標題可用），文字已同步補在條目細節區，熱度／試用價值不變。熱度皆僅 🔥，「⭐ 現在值得跟的三件」維持 Fable 5.2／Mythos 5.2、Personal Finance、Code Mode 三格不動（Opus 5.6、Claude Ship 熱度雖高，試用價值仍是 ⏳ 觀望，暫不換補）。⏰ 倒數中：`/advisor` 一列補上官方今日確認的確切日期 2027-01-05（原僅標「2027-01」）。
 
 > **本日熱度更新**（2026-12-22）
 > 新增 8 條，今日最大一批：Claude Opus 5.6／Claude Sonnet 5.6 正式發布（🔥🔥🔥🔥🔥／🔥🔥🔥，⏳ 觀望，剛發布資料不足）；同批三項 API 破壞性變更——Sonnet 5.6 thinking 恆常開啟、Opus 5.6 預設要求 data retention（皆 🔥、⚡ 有條件推薦）、anthropic SDK TypeScript／Python 同步發布（🔥🔥、⏳ 觀望）；另附 Claude 3D Builds（beta，🔥🔥、⏳ 觀望）、Claude Duet 可選模型與 effort 等級（🔥、⏳ 觀望）、Claude Code `/big-bets`／`/desktop` 新指令（🔥、⏳ 觀望）。「⭐ 現在值得跟的三件」：Opus 5.6 熱度已達 🔥🔥🔥🔥🔥，但試用價值僅 ⏳ 觀望，不到 ✅／⚡，不進候選池，三格維持不動。
@@ -70,6 +73,7 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Resumable Messages**（Messages API beta，SDK `BetaAutoResumeMiddleware`，長回應中斷後可接續） | 2026-12-22 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code /big-bets、/desktop**（官方指令總表新增，逐步開放，需 v2.1.354+） | 2026-12-22 生效 | 🔥 | ⏳ 觀望 | 官方公告（逐步開放） |
 | **Claude Opus 5.6**（次旗艦最新世代，改進優於 Opus 5.5，長時間少監督處理複雜工作） | 2026-12-21 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Sonnet 5.6**（主力模型最新世代，與 Opus 5.6 同日發布，改進優於 Sonnet 5.5） | 2026-12-21 | 🔥🔥🔥 | ⏳ 觀望 | 正式發布 |
@@ -272,7 +276,7 @@
 
 | 日期 | 事件 | 到期後 | 你該做的決定 |
 |------|------|--------|------|
-| 2027-01 | `/advisor` 棄用並開始關閉（[官方指令總表](https://code.claude.com/docs/en/commands.md)，2026-12-20 查證；各帳戶確切日期見 [advisor 文件](https://code.claude.com/docs/en/advisor.md)） | advisor 關閉，不再由第二模型給建議 | 改用 `/model` 選單一強模型；確需續用者設 `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1`（需 v2.1.353+） |
+| 2027-01-05 | `/advisor` 棄用並開始關閉（[官方 Changelog](https://claude.com/changelog/claude-code-advisor-turns-off-by-default)，2026-12-23 查證確切日期；經 Anthropic 自家 API／App 使用時 CLI、Desktop 同步切換） | advisor 關閉，不再由第二模型給建議 | 改用 `/model` 選單一強模型；確需續用者設 `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1`（需 v2.1.353+） |
 | 2027-02-16 | auto mode 改僅接受伺服器端安全檢查，用戶端檢查停止運作（[官方公告](https://claude.com/changelog/auto-mode-changes-february-16)，2026-12-18） | 未更新者 auto mode 功能可能受影響 | 升級 Claude Code ≥2.1.345、Claude Desktop ≥19.9903.1；自架 LLM gateway／proxy 的人需先向官方確認相容 |
 | 2027-01 | 舊版 QuickBooks connector 停用（[官方公告](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)，2026-12-11） | 舊 connector 無法再用 | 用 QuickBooks 記帳的人改切新版 Intuit QuickBooks 外掛，細節見 [[topics/anthropic-partnerships-compute]] |
 
@@ -329,6 +333,24 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Resumable Messages（Messages API beta）
+**發布：** 2026-12-22（anthropic-sdk-python v2.25.0，同步 anthropic-sdk-typescript） | **狀態：** Beta
+
+**是什麼：** Messages API 新增 resumption 與 server timeout 支援，SDK 搭配新的 `BetaAutoResumeMiddleware`，讓長時間執行的 API 回應中斷後可從斷點接續，不必整段重送。
+
+**為何熱：** 官方 SDK Release 首發；同日 Google News 兩篇轉述報導（Unite.AI、remio，皆僅標題可用），尚無獨立實測或教學。
+
+**現在要試嗎：** 長時間、容易中斷的 API 呼叫（長 agent 任務、批次處理）的開發者可試；一般互動式對話用不到。
+
+**快速上手：**
+```
+pip install -U anthropic  # v2.25.0+，beta.messages 搭配 BetaAutoResumeMiddleware
+```
+
+**注意事項：** 官方 Release Notes 僅列條目標題，未附完整啟用方式與參數；同版的 Claude Tag Bundle 憑證／網域支援、streaming 不完整區塊處理為次要變更，細節見 [[entities/claude-code-releases]]。
+
+---
 
 ### Claude Opus 5.6
 **發布：** 2026-12-21 | **狀態：** 正式發布
@@ -759,7 +781,7 @@ jq '.attachments'   # 取得本次提示詞夾帶的圖片／文件路徑
 ### Claude Code `/eval-builder`
 **發布：** 2026-12-14（v2.1.347） | **狀態：** Beta（限付費方案）
 
-**是什麼：** 新指令，讓你直接用自己過去的 pull request 跑 `/code-review` 測試，驗證調整 `REVIEW.md` 規則後審查結果有沒有變準。
+**是什麼：** 新指令，讓你直接用自己過去的 pull request 跑 `/code-review` 測試，驗證調整 `REVIEW.md` 規則後審查結果有沒有變準。2026-12-22 官方 Changelog 補上具體操作細節：執行後會顯示過去哪些 bug 原本 `/code-review` 抓不到（例如一個 bug 真的漏審後），據此調整審查規則。
 
 **為何熱：** 官方 GitHub Release 首發，尚無社群報導或實測；同版另新增一則允許特定動作的提示，官方原文截斷、細節未附。
 

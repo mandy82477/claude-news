@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **新增一則本機「數位員工」桌面工作區，同時接 Codex 與 Claude Code 處理辦公任務**（2026-12-20）
-> lightarrives/ReadyAgent：免費開源桌面工作區，讓「數位員工」本機處理檔案、製作簡報並執行排程任務；GitHub Search 517 星。
+> **並行規模添跨供應商艦隊工具，除錯分工添極簡四檔案團隊**（2026-12-23）
+> khang99kl/orca：用自己訂閱跑 Claude Code／Codex／Grok 艦隊，另有手機艦隊視圖；dev.to 第一手實作：四個 Markdown 檔靠工具範圍（非角色描述）分工出 tech-lead／developer／QA／documenter 四角色。
 
 ---
 
@@ -151,6 +151,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### shubham399（dev.to）：四個 Markdown 檔跑出四個固定角色的 agent 團隊，工具範圍比角色描述可靠（2026-12-23）
+
+- **主線：** 除錯分工
+- **核心模式：** agent 團隊是 `~/.claude/agents` 下四個 Markdown 檔（共約 12KB）：tech-lead、developer、QA、documenter 四固定角色；關鍵機制是用工具範圍而非角色描述約束行為——QA 不掛 Edit 工具、developer 不能自己跑測試。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個「極簡檔案數的固定角色拆分」取向——既有做法多靠 orchestrator 動態分派；呼應 [[topics/community-large-codebase-workflow]]「審查者不掛編輯工具」同一機制；主線填除錯分工。
+- **可信度註記：** dev.to 第一手實作文（內容判斷而非讚數，8 讚），作者自述具體設定與指令；未見第三方複現或團隊規模放大後是否仍成立的回報（細節未載）。
+- **來源：** dev.to；[原文](https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作，尚無第三方複現）
+
+#### khang99kl/orca：用自己既有訂閱跑一支 agent 艦隊，Claude Code／Codex／Grok 平行開發工作階段，另有手機艦隊視圖（2026-12-22）
+
+- **主線：** 並行規模
+- **核心模式：** 工具讓使用者用自己既有的訂閱額度同時跑一支 coding agent 艦隊（Claude Code、Codex、Grok、Agy），提供 agent-IDE 並行工作階段與終端機，另有手機端的艦隊總覽視圖；GitHub Search 512 星。
+- **與既有模式的關係：** 補上「Agent 規模化」桌面 GUI 並行管理取向（agentbox、ReadyAgent 等，[[topics/community-multi-agent#2026-12]]）一個「橫跨多家供應商＋手機總覽」取向——既有做法多鎖定單一供應商桌面介面；主線填並行規模。
+- **可信度註記：** 僅有 GitHub Search 星數（512★），無 forks／issues／近期 commit 佐證可查，未另行查證；「用自己訂閱」是否涉及違反各家服務條款的自動化操作未見報導，本庫不評論其合規性（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/khang99kl/orca)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
 
 #### lightarrives/ReadyAgent：本機讀寫檔案、製作簡報、執行排程任務的「數位員工」桌面工作區，底層接 Codex 與 Claude Code（2026-12-20）
 

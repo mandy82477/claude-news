@@ -33,11 +33,11 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 
-> **最新動態**（2026-12-22）
-> - **「Holiday 2026 usage promotion」同日寫入兩份官方文件**：確認 2x 用量＋一次免費配額重置促銷已正式生效，但書內容未載
+> **最新動態**（2026-12-23）
+> - **三份官方文件同日異動**：Pro／Max 額度用盡不再跳 API credits 提示、部分 Team 新增團隊總量上限、直接購買的 credits 多了退款例外
 
 ---
 
@@ -45,12 +45,15 @@ Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近�
 
 官方已確認、會改到帳單的，新的在上；每條的現行規則住母頁，這裡只記什麼時候變。⚠️＝不必你操作就會改到帳單。
 
+- **12-23｜官方文件新增：改用方案額度後不再跳「改用 API credits」提示**：Pro／Max 額度用完不再詢問是否切換 API 計費，已開 usage credits 者不受影響。見 [[entities/pricing#當前生效的計費規則]]
+- **12-23｜官方文件新增：部分 Team 方案新增團隊共用日／週總量上限** ⚠️：團隊總量用完，未開 usage credits 的團隊要等重置，即使成員個人額度有剩。見 [[entities/pricing#當前生效的計費規則]]
+- **12-23｜官方文件新增：直接購買的 usage credits 多了退款例外，更正 11-11「一律不可退款」**：升級 Team、併入組織或 Start fresh 結清時可退。見 [[entities/pricing#當前生效的計費規則]]
 - **12-22｜兩份官方文件同日新增「Holiday 2026 usage promotion」段落**：確認假期促銷（2x 用量＋配額重置）已正式生效，但書內容未載。見 [[entities/pricing#當前生效的計費規則]]
 - **12-18｜Plans & Pricing 頁 Whiteboards／Motion 不再標示「(beta)」，Claude Sheets 首度獨立列名**：對應官方同日公告兩者轉為正式發布，計費規則是否因此改動未載。見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **12-16｜Plans & Pricing 頁新增「Claude Partner Network」（企業經銷商）與「Startup program」段落**：CRN 同日報導 reseller 方案亞洲首波上線，資格門檻、佣金與 reseller 地區清單均未載。見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **12-10｜Plans & Pricing 頁新增「Claude Duet」（private beta，邀請制）**：無獨立計費，用量算進既有方案上限——Pro、Max、Ultra、Team 名下使用都吃同一份既有額度，非額外配額。見 [[entities/pricing#我的方案現在有什麼]]
 - **11-23｜Claude Ship 的 Code Review、PR Steward、Approvals 按 token 從組織 usage credits 扣** ⚠️：不含在 Team／Enterprise 方案用量內，Approvals observe 模式也計費，PR Steward 未設上限前無自己的花費上限。見 [[entities/pricing#當前生效的計費規則]]
-- **11-11｜usage credits 說明頁再改版：購買一律不可退款（含取消訂閱或刪除帳戶）**；官方頁字數 10,373→10,786，「Monthly API credits for Max, Ultra, and Team plans」段落被移除。見 [[entities/pricing#當前生效的計費規則]]
+- **11-11｜usage credits 說明頁再改版：購買一律不可退款**；字數 10,373→10,786，移除「Monthly API credits for Max, Ultra, Team」段。**12-23 更正**：直接購買的 credits 升級 Team／併入組織／Start fresh 時例外可退。見 [[entities/pricing#當前生效的計費規則]]
 - **11-10｜Plans & Pricing 頁新增 Claude Data／Sheets／Whiteboards（beta）段落、移除 Dashboards（beta）段落**：官方頁字數 23,768→23,984；歸屬方案與是否另計費未載，見 [[entities/pricing#我的方案現在有什麼]]
 - **11-09｜Fable 5.2 發布，牌價 $8/$40（降兩成），Fast mode 擴及 Fable 5.2，Batch 示範模型換代**：見 [[entities/pricing#模型 API 定價現況]]
 - **11-07｜usage credits 說明頁大改版**：帳戶刪除不退額度、auto-reload 措辭改寫；移除日本等地區 6 個月到期條款原文。**新版規則已於 2026-11-14 查證**：12-07 前購買的不到期、該日起 12 個月到期，各國到期日可能不同。見 [[entities/pricing#當前生效的計費規則]]

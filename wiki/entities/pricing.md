@@ -32,12 +32,14 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-22
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
-> **最新計費政策異動**（2026-12-22）
-> - **「Holiday 2026 usage promotion」同日寫入兩份官方文件**：《How do usage and length limits work?》《Claude Code May–August 2026 weekly limits promotion》新增同名段落，確認此前僅 Simon Willison 實測確認的假期促銷（2x 用量＋一次免費配額重置）已正式生效；官方段落完整文字未附，但書內容未載。詳見 [[entities/pricing#當前生效的計費規則]]
+> **最新計費政策異動**（2026-12-23）
+> - **方案用量用盡不再跳 API credits 提示**：只想用方案額度者需自行到 Settings > Usage 關閉 usage credits
+> - **部分 Team 方案新增團隊總量上限**：團隊額度用完，未開 usage credits 要等重置
+> - **直接購買的 usage credits 多了退款例外**：升級 Team／併入組織／Start fresh 時可退，一般取消或刪除帳戶仍不退
 
 ## 現況
 
@@ -50,7 +52,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[entities/pricing-incidents]] | 帳單出錯、額度掉得快：官方認了沒、現在還在不在、你能先做什麼 | 2026-12-12 |
-| [[entities/pricing-history]] | 價格、方案與促銷什麼時候變的，最近三個月改了什麼 | 2026-12-18 |
+| [[entities/pricing-history]] | 價格、方案與促銷什麼時候變的，最近三個月改了什麼 | 2026-12-23 |
 
 2026-04～06 的原始條目與已暫停的計費切割風波在 [[entities/pricing-archive]]。
 
@@ -188,6 +190,9 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
+- **✅ 2026-12-23 官方文件 diff｜改用方案額度後，用量用盡不再跳「改用 API credits」提示**：原開著備援 usage credits 的 Pro／Max 用戶額度用完不再被問要不要切 API 計費，原本就開著者不受影響；只想用方案額度者到 `Settings > Usage` 自行關閉（[Pro/Max 方案用 Claude Code](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，diff，2026-12-23）
+- **✅ 2026-12-23 官方文件 diff｜部分 Team 方案新增團隊共用的每日／每週總量上限**：團隊總量用完，開著 usage credits 的團隊改扣額度，否則要等額度重置——即使成員個人額度還有剩；哪些 Team 方案適用未載（[How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-23）
+- **✅ 2026-12-23 官方文件 diff｜直接購買的 usage credits 三情境可退款，更正 2026-11-11「一律不可退款」**：升級 Team、Bring what you can 併入組織、或 Start fresh 結清帳號可退款；一般取消訂閱或刪除帳戶仍不退費、刪除帳戶沒收剩餘額度不變（[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，diff，2026-12-23）
 - **✅ 2026-12-22 官方文件 diff｜「Holiday 2026 usage promotion」正式寫入說明中心**：兩份官方文件同日新增同名段落，確認 2x 用量＋一次免費配額重置促銷已生效、非謠傳；完整規則見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]（diff，2026-12-22）
   - ❓ **待查證**（標 2026-12-22｜查 Holiday 2026 usage promotion、促銷但書）｜**促銷但書內容**：僅見段落標題，Notebookcheck 標題稱「有但書」，具體條件未見
 - **✅ 2026-12-20 查證｜Claude Code 提示快取預設時長依付款方式而不同，停頓超過就要重建快取**：主對話在訂閱額度內預設 1 小時；用 API key、雲端供應商或動用 usage credits 時預設 5 分鐘（[官方 prompt-caching 文件](https://code.claude.com/docs/en/prompt-caching)，2026-12-20）
@@ -210,6 +215,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
     - 2026-12-19 再讀官方 [Linked billing 頁](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing)：「at Acme's own rates」計費，仍無平台費或抽成字樣
     - **更正**先前「你的用量報表不計入客戶付的請求」：條款載 Anthropic「可能以牌價向你回報」Linked Usage，官方未保證排除，口徑實測前勿假設
 - **✅ 2026-11-11 官方 usage credits 說明頁｜購買一律不可退款**：新增「Refunds」節，載明 usage credits 購買不可退款，含取消訂閱或刪除帳戶；剩餘額度在刪除帳戶時作廢。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，diff 偵測，2026-11-11）
+  - **後續（2026-12-23）**：直接購買的 credits 在升級 Team／併入組織／Start fresh 時例外可退款，見上方 2026-12-23 條
 - **✅ 2026-11-08 Help Center release notes｜Enterprise 新增收費代碼標記＋成本代碼追蹤（beta）**：專案可標既有收費代碼（charge code）／client-matter；另可依成本代碼（cost code）追蹤花費。操作細節未見完整說明（來源：Help Center release notes，連結待補，查證 2026-11-08）
 - **✅ 2026-11-07 官方 usage credits 說明頁改版｜刪除帳戶即沒收剩餘額度**：新增帳戶刪除不退 usage credits 規則；auto-reload 改寫為「餘額低於門檻自動加購」。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-11-07）
 - **Whiteboards／Sheets（beta）算進你原有的方案用量，沒有獨立配額**（官方說明中心 [Artifacts admin guide](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)、[Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)，2026-11-14 查證）：

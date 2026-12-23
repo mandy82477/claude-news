@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-injection-defense"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-20"
-last_news_update: "2026-12-19"
+last_updated: "2026-12-23"
+last_news_update: "2026-12-23"
 status_main: "ongoing"
 days_since_news: 4
 parent: "topics/ai-agent-safety"
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-20
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-23
+**最後新聞更新：** 2026-12-23
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
 
-> **最新動態**（2026-12-19）
-> Fender 的 AI 購物 agent 被控指令檔案存在提示注入漏洞後重寫該檔案（Startup Fortune／MLQ.ai，僅標題可用），具體手法與是否已遭利用未見報導。防法教學文仍沒有一篇附第三方量測；要選防法先看下方「防法與有沒有人量過」。
+> **最新動態**（2026-12-23）
+> Google DeepMind 稱在 agent 行動前新增安全檢查機制，可顯著降低提示注入攻擊成功率（Help Net Security／Seeking Alpha／GuruFocus，僅標題可用、無量化數字）。
 
 ---
 
@@ -56,6 +56,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **用另一個模型把關，把關的也會被騙**：LM Studio Bionic 的審查模型可被注入騙過（2026-08-31，僅標題可用）。
 - **各家的防禦數字不能互比**：Anthropic、OpenAI、Google、Meta 的評測指標沒有任兩家相同（2026-09-20 查證）。
 - **教學文很多、量測幾乎沒有**：08-26 至 12-15 的防法文章多半只拿得到標題，沒有一篇附第三方量測。
+- **Google DeepMind 稱已部署內建防護**：agent 行動前的安全檢查機制可顯著降低提示注入攻擊成功率，但未附量化數字（2026-12-22，僅標題可用）。
 - **你的選項**：給 agent 獨立身分與限時的最小權限、放進沙箱、先擋寫入動作，並把安全控制放在模型之外（Microsoft，2026-10-19）。
 
 ## 誰中招、廠商怎麼說
@@ -85,6 +86,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 執行前即時攔截 | Cato AgentSense | 只有廠商宣稱與示範影片（11-26） |
 | coding agent 內建注入偵測器 | Arcjet 倡議 | 沒有（11-06） |
 | 預設零權限、獨立身分、先擋寫入 | Microsoft 官方部落格 | 沒有，是原則建議（10-19） |
+| agent 行動前安全檢查機制 | Google DeepMind | 官方稱「顯著降低」提示注入攻擊，未附量化數字（12-22，僅標題可用） |
 
 **讀這張表要注意：** 「沒有」指本站收到的報導裡找不到量測，不代表防法無效。Claude 這一側唯一的官方數字（Haiku 5.5 得手率 83.2% 降到 7.1%）見 [[topics/ai-agent-safety-prompt-injection#目前結論]]。社群做出來、現在就能裝的工具見 [[topics/ai-agent-safety#拿什麼擋]]。
 
@@ -95,6 +97,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上。2026-12-12 以前的條目寫在 [[topics/ai-agent-safety-prompt-injection]]，條目內說的「本頁結論」「訊號表」「既有攻擊面」都指那一頁。
 
 ### 2026-12
+
+#### Help Net Security／Seeking Alpha／GuruFocus（Topic Watch）：Google DeepMind 在 agent 行動前新增安全檢查機制，稱可顯著降低提示注入攻擊（2026-12-22～23 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Google News／Help Net Security（12-23 09:06 UTC）；Seeking Alpha（12-22 15:45 UTC）；同組 GuruFocus（12-22 16:12 UTC），皆僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：Help Net Security 標題為〈Google DeepMind adds security checks between AI agents and their actions〉；Seeking Alpha／GuruFocus 標題明確點出用途為降低提示注入攻擊成功率，稱「顯著降低」；具體機制設計、適用產品範圍與量化數字均未見報導
+- **性質判斷**：非 Claude 產品，屬本頁「別家產品怎麼防」範疇；與既有防法表裡的「隔離執行環境」「執行前即時攔截」屬同類思路但主體不同，入防法表新列
+- **可信度評估**：三家財經／資安媒體同主題跟進、互動皆 0，僅標題可用；「顯著降低」為官方／媒體用詞，無具體百分比或測試方法
+- ❓ **待查證**（標 2026-12-23｜查 DeepMind、security checks between AI agents｜複 2027-01-06）｜**機制細節與量化數字**：僅標題可用，機制如何運作、適用哪些產品與「顯著降低」的具體數字均未見報導
 
 #### Startup Fortune／MLQ.ai（Topic Watch）：Fender 在提示注入指控後重寫其 AI 購物 agent 指令檔案（2026-12-19 新增，定向補抓，非 Claude 專屬）
 
@@ -466,6 +476,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-22～23
+- **[📋 新增，3 來源，僅標題] Help Net Security／Seeking Alpha／GuruFocus：Google DeepMind 在 agent 行動前新增安全檢查機制，稱可顯著降低提示注入攻擊**：無量化數字，入「## 防法與有沒有人量過」表，詳見「## 技術彙整」
 
 #### 2026-12-15
 - **[📋 新增，定向補抓，跨類別] Startup Fortune：如何防範讀取信件與網頁內容的 AI agent 遭提示注入攻擊**：論述層級，僅標題可用，詳見「## 技術彙整」
