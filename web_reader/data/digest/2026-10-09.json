@@ -510,7 +510,7 @@
       "count": 13
     }
   ],
-  "preview": "Claude Code：v2.1.295 新增 hook onFailure: \"block\"：command／HTTP hook 若無法啟動、逾時或退出碼異常，動作直接阻擋，不再放行；Bedrock／Vertex／Foundry 的 token 計數改用 AWS 官方 CountTokens API（需額外授予 be",
+  "preview": "Anthropic 推出「Cyber Mission」長期資安計畫：一是關鍵基礎設施防禦計畫（CIDP），找來 CrowdStrike、Palo Alto Networks、Deloitte、Rockwell Automation 等 11 家創始夥伴，提供前沿模型、現場工程師協助電網、水務、交通等營運技術防禦；二是開",
   "sedimentedToday": [
     {
       "id": "haiku-5-5",

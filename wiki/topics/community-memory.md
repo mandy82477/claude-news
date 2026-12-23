@@ -3,14 +3,14 @@ page: "topics/community-memory"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-20"
+last_updated: "2026-12-22"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 7
 attribution_count: 22
 attribution_last: "2026-12-20"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-22
 **最後新聞更新：** 2026-12-20
 
 > **記憶與知識管理添求職場景應用：markdown＋git＋skill 撐起跨 session 記憶**（2026-12-20）
@@ -343,207 +343,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-09
 
-#### ruc-datalab/EvoOntology：為 Claude Code／Codex 資料 agent 打造的自我演化本體層（2026-09-29）
+2026-09 的 13 則逐則筆記已移出本頁，原文一字未改。
 
-- **主線：** 索引記憶
-- **核心模式：** 為 Claude Code／Codex 這類資料 agent 打造的自我演化本體（ontology）層插件，讓 agent 建立並持續進化結構化知識表示；GitHub Search 528 星。
-- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧一個「結構化本體隨用隨演化」取向，與既有 OKF（標準化知識格式）方向相近但走本體論路線、且強調自我演化而非靜態格式；跨 session 累積結構化知識屬大型 codebase／資料 agent 常見痛點，主線填索引記憶。
-- **可信度註記：** 僅有 GitHub Search 星數（528★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/ruc-datalab/EvoOntology)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### tigerless-labs/agent-memory：純 Markdown 為單一事實來源的跨工具長期記憶（2026-09-28）
-
-- **主線：** 索引記憶
-- **核心模式：** 為 agent 打造的長期記憶執行層，以純 Markdown 作為單一事實來源，本地排序檢索，另有獨立的 sleep-time Manage 層做記憶整理；Claude Code 與 Codex 可共用同一份記憶庫，不需 API key；GitHub Search 1,486 星。
-- **與既有模式的關係：** 補上既有「記憶與知識管理」代表技巧一個「純 Markdown 事實來源＋跨工具共用」取向，與同類 memmy-agent（2026-09-27 新增）皆主打跨 agent 共用記憶，差異在本則明確分離「檢索」與「sleep-time 整理」兩層；agent 記不住跨 session 決策屬大型 codebase 特有痛點，主線填索引記憶。
-- **可信度註記：** 僅有 GitHub Search 星數（1,486★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/tigerless-labs/agent-memory)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### MemTensor/memmy-agent：跨 AI 共享的本地記憶 hub（2026-09-27）
-
-- **主線：** —
-- **核心模式：** 個人 AI agent 與本地記憶 hub，讓所有 AI agent 共用同一份、完全可控的記憶與持久 context；現支援 Claude Code、Codex、OpenClaw、Hermes Agent 等；GitHub Search 1,988 星。
-- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧一個「跨工具共享單一記憶庫」取向實作，與既有 claude-mem／second-brain-os 等單工具記憶方案不同之處在於明確主打跨 agent 共用；本質是通用記憶協定，非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（1,988★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/MemTensor/memmy-agent)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### undefined-ui/second-brain-os：自我維護的 AI second brain，Claude Code＋Obsidian 自組織知識庫（2026-09-25）
-
-- **主線：** 索引記憶
-- **核心模式：** 「AI second brain that maintains itself」，附完整指南、起始 vault、agent skills 與腳本，在 Claude Code 與 Obsidian 上建立自組織知識庫；GitHub Search 517 星。
-- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧一個「Obsidian vault 當 Claude Code 記憶層」取向實作，與 2026-08-24 已收「手動維護 Obsidian vault 取代 Claude Code 內建自動記憶」同屬一線、本則號稱自我維護；跨 session 記憶屬大型 codebase 特有痛點，主線填索引記憶。
-- **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證；與 [[topics/llm-wiki-pattern]] 現有實作路線同屬 Obsidian vault 取向，是否構成獨立新路線尚無法判斷。
-- **來源：** GitHub Search；[GitHub](https://github.com/undefined-ui/second-brain-os)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### aoci-spec/aoci-code：程式庫與資料庫結構持久化 Git 版控索引，供 coding agent 動手前先讀（2026-09-20）
-
-- **主線：** 索引記憶
-- **核心模式：** 開源 local-first MCP server＋CLI（Go），把程式庫與資料庫結構做成持久化 Git 版控索引，供 Claude Code、Codex、Cursor、opencode 等 agent 動手前先讀，訴求跨 session 長期 context 與程式碼完整性；GitHub Search 446 星。
-- **與既有模式的關係：** 補上「記憶與知識管理」類別一種「治理化程式碼知識索引」取向的做法——既有代表技巧（OKF、hister 等）多聚焦團隊知識格式或個人瀏覽歷史，本則鎖定「codebase 本身結構＋資料庫 schema」做成 agent 可讀的持久索引；大型 codebase 下 agent 記不住跨 session 決策正是此類工具要解的痛點，主線填索引記憶。
-- **可信度註記：** 僅有 GitHub Search 星數（446★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/aoci-spec/aoci-code)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
-
-#### asciimoo/hister：離線個人化搜尋索引＋MCP 端點供 agent 整合，作者現身 AMA（2026-09-18）
-
-- **主線：** —
-- **核心模式：** 開源工具把瀏覽紀錄、書籤、本機檔案與爬取網頁建成個人化搜尋索引，離線也能存取內容快照，支援全文與語意搜尋，含 web 介面與 CLI 工具，另附 MCP 端點供 agent 整合；可完全在自己機器上執行；HN Repo Bridge 668 分，作者現身 AMA
-- **與既有模式的關係：** 補上「記憶與知識管理」類別一種「個人瀏覽歷史索引化」取向的做法——既有代表技巧（OKF、OzBrain 等）多聚焦團隊共用或跨 session agent 記憶，本則鎖定單一使用者跨來源（瀏覽/書籤/本機檔案）的個人知識可檢索性，MCP 端點是額外提供的 agent 整合層而非核心設計；個人知識索引與專案規模無關，非大型 codebase 特有痛點，暫填 —。
-- **可信度註記：** HN Repo Bridge 668 分且作者現身 AMA 回應提問，社群驗證訊號強於單純星數
-- **來源：** HN Repo Bridge；[GitHub](https://github.com/asciimoo/hister)
-- **成熟度：** ⏳ 新興（本庫首次收錄，作者當日 AMA 互動熱烈，尚無長期採用數據）
-
-#### Launch HN: Skillsync（YC W26）——讓 AI chat session 跨 coding agent 搬遷延續（2026-09-17）
-
-- **主線：** —
-- **核心模式：** YC W26 新創 Skillsync 把對話 session（含訊息、推理過程、工具呼叫）在不同 coding agent 之間搬遷延續，訴求避免被單一供應商鎖住；HN 59 分
-- **與既有模式的關係：** 補上「記憶與知識管理」類別「跨 harness session 可攜」取向——與 08-24 已記錄的跨 harness 記憶可攜性實作方向一致，差異在本則為新創產品化方向，訴求明確指向「避免供應商鎖定」；session 可攜性解的是換工具痛點，與 codebase 規模無關，暫填 —。
-- **可信度註記：** YC W26 背書 + HN 59 分，屬新創產品發布，機制細節未見完整技術文件
-- **來源：** Hacker News；[Launch HN](https://news.ycombinator.com/item?id=49743049)
-- **成熟度：** ⏳ 新興（YC 剛畢業新創，本庫今日首次收錄，尚無社群採用回饋數據）
-
-#### Shaurya-Sethi/nightshift：不限廠商的 Rust CLI，以任務相依圖（DAG）調度協調 GitHub Issues，作者稱官方 `/goal` 有 context rot 架構缺陷改自製（2026-09-10）
-
-- **主線：** Context 管理
-- **核心模式：** Agent-agnostic 的 Rust CLI 工具，用任務相依圖（DAG）調度協調完成 GitHub Issues；具備多層 context 管理方案——持久性 context chaining（PCC）記憶、本地向量嵌入 RAG、滑動視窗
-- **與既有模式的關係：** 補上「Context 管理」類別一種「多層方案疊加」取向的做法——既有代表技巧（Just-in-Time @-file、Repo-as-Memory、對話分支與合併）多聚焦單一機制，本則疊加 PCC 記憶＋本地向量 RAG＋滑動視窗三層因應複雜多 issue 工作流的 context rot
-- **可信度註記：** 作者具名指出官方 `/goal` 功能在複雜多 issue 工作流中有 context 管理架構缺陷，屬單一開發者對官方功能的負向對照，未見獨立第三方複測
-- **來源：** 「Show HN: Nightshift – Rust CLI to Orchestrate GitHub Issue Resolution with Dags」— Hacker News；[GitHub](https://github.com/Shaurya-Sethi/nightshift)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
-
-#### Gentleman-Programming/gentle-ai：一套設定讓 Claude Code／Cursor／OpenCode／Codex 共用持久記憶＋規格驅動開發（2026-09-06）
-
-- **主線：** 索引記憶
-- **核心模式：** 為多款既有 AI coding agent（Claude Code、Cursor、OpenCode、Codex 等）提供統一設定，可選配持久記憶、Spec-Driven Development、精選 skill／agent 套件；GitHub Search 累積 6,304 星
-- **與既有模式的關係：** 補上「記憶與知識管理」類別一種「一套設定跨多工具」的取向——既有方案（claude-mem、OKF、OzBrain）多聚焦記憶機制本身，本則把記憶、SDD、skill 套件打包成單一設定層；歸入主線 [[topics/community-large-codebase-workflow]] 索引記憶主線
-- **可信度註記：** 僅取得 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證
-- **來源：** GitHub Search（6,304★）；[GitHub](https://github.com/Gentleman-Programming/gentle-ai)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
-#### EliaAlberti/cpr-compress-preserve-resume：跨 session 儲存、搜尋並還原對話上下文（2026-09-06）
-
-- **主線：** 索引記憶
-- **核心模式：** 為 Claude Code 提供持久記憶功能，可跨 session 儲存、搜尋並還原對話上下文；GitHub Search 累積 508 星
-- **與既有模式的關係：** 與「記憶與知識管理」既有方案（claude-mem、OKF）同屬跨 session 記憶取向，差異點是明確標榜「壓縮—保存—還原」三段式流程；歸入主線 [[topics/community-large-codebase-workflow]] 索引記憶主線
-- **可信度註記：** 僅取得 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證
-- **來源：** GitHub Search（508★）；[GitHub](https://github.com/EliaAlberti/cpr-compress-preserve-resume)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
-#### dev.to 實測：Claude Code 內建記憶與作者自建記憶系統的跨 session 持久測試（2026-09-01）
-
-- **主線：** 索引記憶
-- **核心模式：** 以「教一個只在自己世界為真的事實，關閉後在新 session 回來看記不記得住」的方法，重複測試 Claude Code 內建記憶功能與作者自建記憶系統是否都能跨 session 記住特定事實，兩者本輪測試皆通過
-- **與既有模式的關係：** 為「記憶與知識管理」類別補上一種可複製的驗證方法（教事實→關閉→跨 session 回測→計次），而非新工具；樣本僅單一使用者、單次測試回合，結論不宜推廣為通則
-- **可信度註記：** dev.to 第一手實作與測試方法文章，非新聞轉述；單一作者、單一測試回合，無第三方覆核
-- **來源：** 「I tested Claude Code's memory against mine. They are not doing the same job.」— dev.to；[原文](https://dev.to/heinrichneb/i-tested-claude-codes-memory-against-mine-they-are-not-doing-the-same-job-35jb)
-- **成熟度：** ⏳ 新興（單一使用者測試方法，尚待其他使用者覆核）
-
-#### thedotmack/claude-mem：跨 harness 持久記憶，擷取 session 過程並用 AI 壓縮，注入後續 session 作為上下文（2026-09-02）
-
-- **主線：** 索引記憶
-- **核心模式：** 為每個 agent 提供跨 session 的持久記憶——擷取 session 過程並以 AI 壓縮，注入後續 session 作為上下文；支援 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等多種 harness；GitHub Search 累積 9.3 萬星
-- **與既有模式的關係：** 補上本頁「記憶與知識管理」類別一種尚未涵蓋的取向——既有方案（ltm、NanoBrain、OKF、mindmuxai/brain.md、OzBrain）多鎖定單一 harness（多為 Claude Code）；本則明確支援 7 種以上不同 harness，且核心機制是「AI 壓縮 session 過程」而非單純結構化存檔，屬「跨 harness 記憶可攜性」的具體實作；歸入主線 [[topics/community-large-codebase-workflow]] 索引記憶主線
-- **可信度註記：** 星數（9.3 萬），僅取得 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證；屬本庫首次收錄的既有大型 repo（2025-08-31 出生、本庫今日首次收錄，累積時間跨度逾 1 年），依內容具體程度（多 harness 支援清單明確可查證）判斷收錄
-- **來源：** GitHub Search（9.3 萬★，存量盤點｜2025-08-31 出生、本庫今日首次收錄）；[GitHub](https://github.com/thedotmack/claude-mem)
-- **成熟度：** ✅ 廣泛採用（9.3 萬星且已存在逾 1 年，多 harness 支援顯示廣泛跨工具採用）
-
-#### dev.to：作者第一手實測比較 Claude Code 內建記憶與自己的認知記憶差異（2026-09-02）
-
-- **主線：** 索引記憶
-- **核心模式：** 作者以自己單一用戶的第一手實測，比較 Claude Code 內建記憶功能與自己（人類）認知記憶的差異，結論是內建記憶確實有效，但兩者做的並非同一件事——人類記憶與工具記憶在功能定位上不可互相取代
-- **與既有模式的關係：** 補上本頁「記憶與知識管理」類別一種此前未見的評估角度——既有方案（ltm、NanoBrain、OKF、mindmuxai/brain.md、否決記錄機制）聚焦記憶系統**該怎麼建**，本則從使用者第一手體驗角度回答「內建記憶系統實際解決了什麼、沒解決什麼」，屬評測而非新工具；歸入主線 [[topics/community-large-codebase-workflow]] 索引記憶主線
-- **可信度註記：** 單一作者第一手實測；無跨平台佐證
-- **來源：** 「I tested Claude Code's memory against mine (they are not doing the same job)」— dev.to `#claudecode`（14 讚）；[原文](https://dev.to/heinrichneb/i-tested-claude-codes-memory-against-mine-they-are-not-doing-the-same-job-35jb)
-- **成熟度：** ⏳ 新興（單一第一手評測，尚無其他使用者回報相同結論）
+原始條目見 [[topics/community-tech-patterns-archive#2026-09]]
 
 ### 2026-08
 
-#### agent 記憶需要「否決記錄」：可驗證、防竄改的「此路已被否決」機制（2026-08-31）
+2026-08 的 10 則逐則筆記已移出本頁，原文一字未改。
 
-- **主線：** 索引記憶
-- **核心模式：** 作者主張 agent 記憶系統除了記住「怎麼做」，更需要明確記住「這條路已經被否決過」，且此類否決紀錄必須以**可驗證、防竄改**的方式保存（而非僅存在人類記憶或散落討論串中），避免 agent 反覆重踩已被排除的方案
-- **與既有模式的關係：** 與本頁 2026-08-07「已否決方案的隱形重工成本」同屬「agent 不記得什麼不該再做一次」議題軸線；本則補上具體的實作要求——否決紀錄要**可驗證**（能查證確有此決策）且**防竄改**（沒人能悄悄改掉或移除），把 08-07 的概念性觀察推進一步到「這個索引本身該長什麼樣」；歸入主線 [[topics/community-large-codebase-workflow]] 索引記憶主線
-- **可信度註記：** 論述型主張，未附具體工具或實作程式碼
-- **來源：** 「[Your agent's memory needs the word 'no' — and a way to prove nobody edited it](https://dev.to/masondelan/your-agents-memory-needs-the-word-no-and-a-way-to-prove-nobody-edited-it-2kg8)」— dev.to `#claudecode`（5 讚；依規則以第一手論述內容判斷，非讚數）
-- **成熟度：** ⏳ 新興（今日首見，概念性主張，尚無具體工具或量化案例佐證）
-
-#### multica-ai/andrej-karpathy-skills：單一 CLAUDE.md 檔案改善 Claude Code 行為，取材自 Karpathy 對 LLM coding 缺陷的觀察（2026-08-29）
-
-- **主線：** —
-- **核心模式：** 單一 CLAUDE.md 檔案改善 Claude Code 行為，內容取材自 Andrej Karpathy 對 LLM coding 常見缺陷的觀察整理；GitHub Search 累積 20.9 萬星
-- **與既有模式的關係：** 呼應本頁「CLAUDE.md 該裝什麼、不該裝什麼」（2026-08-04）已建立的「內容歸屬判斷」框架——本則是把單一具體來源（Karpathy 對 LLM 缺陷的觀察）濃縮進 CLAUDE.md 的一個具體實例，而非提出新的分層原則；亦與 [[entities/andrej-karpathy]] 既有 CLAUDE.md 論述形成呼應；非大型 codebase 特有痛點，暫不歸入主線 [[topics/community-large-codebase-workflow]] 四條主線
-- **可信度註記：** 星數（20.9 萬），僅取得 GitHub Search 星數，api.github.com 存取受限、無 forks／issues／近期 commit 佐證可查，未另行查證；依內容具體程度（單一 CLAUDE.md、來源明確）判斷收錄，星數本身不作為獨立驗證訊號
-- **來源：** GitHub Search（20.9 萬★，存量盤點｜2026-01-27 出生、本庫今日首次收錄）；[GitHub](https://github.com/multica-ai/andrej-karpathy-skills)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
-#### Show HN：ambient-context——用 Accessibility API 讀取螢幕文字寫成純 Markdown 日誌，取代截圖／OCR 的螢幕記憶（2026-08-25）
-
-- **主線：** —
-- **核心模式：** macOS 選單列工具 ambient-context 透過 Accessibility API 每隔數秒讀取當前作用中視窗的文字內容，不使用截圖、影片或 OCR，寫成純 Markdown、每日一檔存入使用者指定資料夾；讓 Claude Code 等具檔案存取能力的工具讀取該資料夾後回答「那天做了什麼」或建立跨專案的工作記憶
-- **與既有模式的關係：** 補上本頁「記憶與知識管理」類別一種此前未見的擷取機制——既有方案（ltm、NanoBrain、OKF、OzBrain、08-24 手動 Obsidian vault）聚焦 agent 對話／決策層級的記憶結構化，本則改從作業系統層級持續擷取使用者實際操作文字作為記憶原始素材，定位更偏「個人跨專案活動日誌」而非「單一專案決策記憶」，與下則 mindmuxai/brain.md 互補而非重疊；HN 留言區提及 Littlebird、HeyClicky 等既有類似產品（HeyClicky 已下架同類功能），顯示此非首創機制；非大型 codebase 特有痛點（個人跨專案活動記憶，與 codebase 規模無關），暫不歸入主線 [[topics/community-large-codebase-workflow]] 四條主線
-- **來源：** 「Show HN: Screen memory without screenshots, just text to Markdown」— Hacker News（score 51）＋跨 2 來源；[GitHub](https://github.com/dragthelake/ambient-context)
-- **成熟度：** ⏳ 新興（今日首見，個人開發者工具，尚無社群採用回饋或量化效果數據）
-
-#### mindmuxai/brain.md：零依賴、檔案式跨 session 持久記憶層，為 coding agent 建立「專案大腦」（2026-08-25）
-
-- **主線：** 索引記憶
-- **核心模式：** mindmuxai/brain.md 是一個零依賴、以檔案為基礎的持久記憶層，透過零依賴 CLI 為 Claude Code、Codex 等 coding agent 提供跨 session 保存決策、需求與限制的「專案大腦」，GitHub Search 累積 504 顆星
-- **與既有模式的關係：** 呼應本頁「記憶與知識管理」類別既有跨 session 記憶方案（ltm、NanoBrain、OKF、OzBrain、08-24 手動 Obsidian vault），差異在於明確鎖定「零依賴、檔案式 CLI」的輕量實作路線，且聚焦「決策／需求／限制」三類專案層級持久資訊——與 OzBrain 鎖定團隊共享、Obsidian vault 走人工策展路線不同，補上第三種實作取向；歸入主線 [[topics/community-large-codebase-workflow]] 索引記憶主線
-- **可信度註記：** 星數（504），惟資料僅含 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證，依內容具體程度（明確功能敘述、零依賴架構）判斷收錄，星數本身不作為獨立驗證訊號
-- **來源：** 「A persistent, file-based memory layer for coding agents」— GitHub Search（504★）；[GitHub](https://github.com/mindmuxai/brain.md)
-- **成熟度：** ⏳ 新興（今日首見，單一開源專案，尚無社群採用回饋或第三方驗證）
-
-#### 用手動維護的 Obsidian vault（LLM Wiki 形式）取代 Claude Code 內建自動記憶（2026-08-24）
-
-- **主線：** 索引記憶
-- **核心模式：** 使用者分享改採手動維護 Obsidian vault、以「LLM Wiki」形式取代 Claude Code 內建自動記憶功能的實作心得，主張自己策展的知識庫比官方自動記憶更可控、更可信賴
-- **與既有模式的關係：** 呼應本頁「記憶與知識管理」類別既有跨 session 記憶方案（ltm／本機圖資料庫／NanoBrain／OKF／08-21 OzBrain 跨 agent 共享知識庫），差異在於本則明確**捨棄官方自動記憶功能**、改由使用者手動策展取代，是既有「補充官方記憶」取向之外的「取代官方記憶」路線；歸入主線 [[topics/community-large-codebase-workflow]] 索引記憶主線
-- **來源：** Reddit r/ClaudeAI（今日日報「技術熱度討論」已收錄）；[原文](https://www.reddit.com/r/ClaudeAI/comments/1vwx5i6/i_replaced_claude_codes_automemory_with_an/)
-- **成熟度：** ⏳ 新興（今日首見，單一使用者實作心得，尚無其他來源複現或延伸應用）
-
-#### Show HN：OzBrain——為 agent 與團隊打造的跨 session 共享知識庫（2026-08-21）
-
-- **主線：** 索引記憶
-- **核心模式：** 作者釋出 OzBrain，主張為 agent 與團隊建立跨 session 共享知識庫，取代傳統筆記與任務管理工具；作者論點：agent-first 聊天介面將成為主要軟體型態、繁忙的儀表板式 UI 將式微，因此知識應「跟著使用者走」而非留在為人類設計的筆記/任務管理系統中
-- **與既有模式的關係：** 補充本頁「記憶與知識管理」類別既有 ltm／本機圖資料庫／NanoBrain／OKF 等跨 session 記憶方案；差異在於明確鎖定「團隊共用」而非單一使用者跨 session 記憶，且主張取代既有筆記/任務管理工具而非僅作為 agent 的輔助記憶層；歸入主線 [[topics/community-large-codebase-workflow]] 索引記憶主線
-- **來源：** [Show HN: OzBrain, a shared brain for knowledge between agents and your team](https://ozbrain.com)（Hacker News，score 69）＋跨 2 來源（跨來源佐證）
-- **成熟度：** ⏳ 新興（今日首見，尚無具體採用回饋或量化效果數據）
-
-#### 讓 Claude Code 維護 MISTAKES.md 記錯清單：setup 簡單、附後續使用回饋（2026-08-13）
-
-- **主線：** —
-- **核心模式：** 使用者分享讓 Claude Code 在工作過程中維護一份 MISTAKES.md 檔案，記錄曾犯過的錯誤並作為後續任務的提醒，作者記錄了實際導入的 setup 步驟（簡單）與後續使用回饋
-- **與既有模式的關係：** 呼應本頁「記憶與知識管理」類別既有「已否決方案索引」（08-07，[[topics/community-large-codebase-workflow]] Codebase 索引與記憶主線）——同樣是把「不該再犯／不該再做」的知識結構化記錄進 agent 可讀取的檔案而非依賴人類記憶；差異在於「已否決方案索引」記的是「已被否決的方案」，MISTAKES.md 記的是「已知會重複發生的錯誤模式」，兩者互補而非重疊；本則屬個人單機使用習慣、非大型 codebase 多 agent 協作場景，暫不視為該主線的歸入主線節點
-- **來源：** 「I make Claude Code keep a MISTAKES.md file. Here's what actually happened.」— Reddit r/ClaudeCode（0 留言，無「週熱門」標記，score 不可信；單一貼文，惟屬具體第一手實作經驗與後續使用回饋，依內容判斷收錄）
-- **成熟度：** ⏳ 新興（今日首見，單一作者實作分享，尚無其他來源複現或延伸應用）
-
-#### 「留麵包屑而非寫筆記」：回顧半年筆記系統演化的第一手反思（2026-08-07）
-
-- **主線：** —
-- **核心模式：** 作者回頭讀自己過去六個月的工作日誌，發現期間累積了三套不同的筆記系統，其中只有一套是自己「有意識決定要建立」的——文章反思大量資訊輸入實際上如何改變了個人筆記習慣，而非事先設計的結果
-- **與既有模式的關係：** 補充「記憶與知識管理」類別既有偏工具／架構取向的節點（ltm、OKF、CodeAlmanac 等）之外的**個人層面**視角——既有節點多談「agent 如何記得住」，本篇談的是「人類自己的筆記習慣如何被 AI 加速開發帶來的資訊量牽著走」；性質更接近反思隨筆而非可複用工具或架構，與 [[topics/community-tech-discussions]]「Skill Atrophy 與技藝認同」長期議題的個人反思取向相近，但主題聚焦筆記系統而非能力退化，暫記於此、非該議題的正式收斂
-- **來源：** 「The Year I Started Leaving Breadcrumbs Instead of Notes」— dev.to（24 讚；依規則以第一手反思內容判斷，非讚數；屬個人筆記習慣反思，非大型 codebase 協作痛點，暫不歸入主線）
-- **成熟度：** ⏳ 新興（第一手個人反思，無具體工具或量化數據，較適合作為現象觀察而非可複用模式）
-
-#### 已否決方案的隱形重工成本：agent 不記得團隊已經殺掉的做法（2026-08-07）
-
-- **主線：** 索引記憶
-- **核心模式：** 文章指出一種代價高昂卻常被忽視的失敗模式——agent 重新實作一個團隊先前已明確否決（killed）的方案，因為「這個方案已被否決」這件事只存在於人類記憶或散落的討論串中，未被結構化記錄進 agent 可讀取的知識來源，導致重工與後續信任成本
-- **與既有模式的關係：** 呼應「記憶與知識管理」類別既有 Repo-as-Memory／CodeAlmanac 等「把決策外化成 agent 可讀文件」的既有方向，補上更具體的失敗案例類型：不是「agent 不記得怎麼做」，而是「agent 不記得什麼不該再做一次」——已否決方案的索引，是既有記憶方案目前較少著墨的子類別；與 [[topics/community-large-codebase-workflow]] Codebase 索引與記憶主線相關
-- **來源：** 「The expensive failure is an agent re-implementing something your team already killed」— dev.to（1 讚；依規則以第一手實作討論內容判斷，非讚數）
-- **成熟度：** ⏳ 新興（今日首見，概念性觀察討論，尚無具體工具或量化案例佐證）
-
-#### CLAUDE.md 該裝什麼、不該裝什麼：以「context 稅」與四層寄放地判斷內容歸屬（2026-08-04）
-
-- **主線：** Context 管理
-- **核心模式：** 作者指出 CLAUDE.md 會被自動載入每次請求的 context，因此每一行都是對每個請求課的「稅」，且指令本質上只是建議、越多條反而讓每條的約束力越弱；提出應以「這條規則值不值得永久佔一個 context 席位」取代籠統的「CLAUDE.md 該寫什麼」提問，並整理 Claude Code 提供的四種寄放 guidance 位置（CLAUDE.md／skills／hooks／docs），各自有不同的成本模型
-- **與既有模式的關係：** 呼應本頁「CLAUDE.md 管理」類別既有「精簡規則策略」「防腐爛機制」的既有共識，本篇補上更系統化的判準——依「guidance 該多常觸發、值不值得常駐 context」決定放進 CLAUDE.md、skill、hook 或 docs 四者之一，而非籠統的「精簡」原則
-- **來源：** 「What actually belongs in CLAUDE.md — and what to move to skills, hooks, or docs」— dev.to / rulestack（依 dev.to 內容判斷原則收錄：第一手工程判準與具體機制說明，非行銷稿；0 讚不作為排除理由）
-- **成熟度：** ⚡ 活躍（延續既有「CLAUDE.md 設計哲學」長期議題，補上可操作的四層判準框架）
+原始條目見 [[topics/community-tech-patterns-archive#2026-08]]
 
 ### 2026-07
 

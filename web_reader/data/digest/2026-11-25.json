@@ -510,7 +510,7 @@
       "count": 0
     }
   ],
-  "preview": "Claude Code 實驗功能追蹤：2.1.332（自 2.1.331 起）新增 6 個候選旗標，皆第一階、無代號旗標；消失 1 個（CLAUDE_CODE_MCP_SERVE_MEMORY_WALKS_DEADLINE_MS，屬逾時類設定旗標，依蒐集邊界過濾不入表）。對帳僅命中來源條目自身，暫不升第二階。",
+  "preview": "Anthropic 今天讓使用者能把 Claude Artifacts 直接安裝成 macOS／Windows 上的獨立桌面應用程式，不必再留在瀏覽器分頁裡；The Decoder、WSJ、Computerworld、Macworld、MacStories、Inc.com、SiliconANGLE 等至少 7 家媒體同",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-11-25",

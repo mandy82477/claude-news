@@ -11,13 +11,13 @@
 | 頁面 | 觸發條件 |
 |------|---------|
 | `wiki/entities/boris-cherny.md` | Claude Code 創始人動態、設計哲學聲明 |
-| `wiki/entities/cat-wu.md` | Claude Code 產品負責人論述 |
-| `wiki/entities/andrej-karpathy.md` | Anthropic 加入確認、CLAUDE.md 論述 |
+| `wiki/entities/cat-wu.md` | 前 Claude Code 產品負責人（已轉任 OpenAI）談 Claude／Anthropic 的具名發言 |
+| `wiki/entities/andrej-karpathy.md` | 在 Anthropic 的研究動態、CLAUDE.md 論述 |
 | `wiki/entities/dario-amodei.md` | Anthropic CEO 公開聲明、政策立場 |
 
 > 上表為核心頁面與觸發條件；此外 `wiki/index.md` 中領域為 👤 人物 的所有頁面（含日後新增）皆由本記者負責維護與 lint。
 
-新人物滿足以下條件時建立新頁：被日報提及 2 次以上，或有明確職稱 + 一個具體聲明 / 事件。
+有一段讀得到原話、且會改變工程師選型或用法的發言才建頁，否則寫進議題頁。
 
 ---
 
@@ -27,7 +27,7 @@
 
 **歷史記錄格式：** 每筆事件以 `- YYYY-MM-DD：[一句話描述]` 條列在 `## 歷史記錄`，最新在最上方。
 
-**論述記錄：** 有引用價值的公開聲明（含出處）記入 `## 核心論述` 或 `## 現況`；純推測不記錄。
+**論述記錄：** 讀到原話才進 `## 現況`、`## 核心論述` 與頁頂 callout（含出處）；只有標題的只在 `## 歷史記錄` 記一行，不算今日實質更新：不改 callout、不報來源歸因（「最後新聞更新」不動）。純推測不記錄。頁頂 callout 至多一則，由 `scripts/check_callout_coverage.py` 看守。
 
 **相關議題連結：** 人物的事件屬於某個 `wiki/topics/` 議題時，`## 相關議題` 要連到該議題頁（網站人物篩選頁的「議題陣容」只從這些連結算）。
 

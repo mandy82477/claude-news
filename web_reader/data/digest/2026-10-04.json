@@ -422,7 +422,7 @@
       "count": 12
     }
   ],
-  "preview": "Claude Code：v2.1.289 發布：修正巢狀 shell 複合指令 deny/ask 規則未對 mod 核准生效的漏洞，接續 v2.1.288 權限補丁；另修正短指令終端機凍結。",
+  "preview": "Claude Max 方案用戶回報 session 額度自 3 月以來異常快速耗盡，GitHub bug 累積 874 則留言，是近期單一回報互動量最高的一筆，直接衝擊訂閱用戶的可用額度。",
   "sedimentedToday": [
     {
       "id": "joe-lonsdale",

@@ -490,7 +490,7 @@
       "count": 0
     }
   ],
-  "preview": "Managed Agents：身分憑證測試中：Help Net Security、Unite.AI、Superpower Daily 等至少三家媒體報導，Anthropic 正 beta 測試讓每個 agent 有自己專屬的身分憑證，取代目前共用同一組 API 金鑰的做法（僅標題，細節未附）。",
+  "preview": "Anthropic 今天更新 Usage Policy，禁止用 Claude 研發突破主流加密演算法、或解開其數學基礎的新方法，新防護已在 Opus 5.5、Fable 5.2、Mythos 5.2 上線，官方估計影響不到 Opus session 的 0.006%；BBC、Reuters、CNBC、The Guard",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-12-09",

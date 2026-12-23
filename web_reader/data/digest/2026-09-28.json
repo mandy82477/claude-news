@@ -408,7 +408,7 @@
       "count": 12
     }
   ],
-  "preview": "Claude Code：v2.1.284：Sonnet 5.5 成 API 預設 Sonnet 模型；另新增「Yes, but ask」功能，官方原文截斷，具體行為未知。",
+  "preview": "Claude 5.5 家族第二款模型 Sonnet 5.5 上線：對比前代 Sonnet 5，速度快逾三成、多數工作花費省最多三成，Terminal-Bench 4.0 代理編碼評測拿下 70.6 分（前代僅 10.3 分）。隨 Claude Code v2.1.284 更新，API 端 Sonnet 系列的預設選項換",
   "sedimentedToday": [
     {
       "id": "sonnet-5",

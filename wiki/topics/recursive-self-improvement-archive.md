@@ -3,14 +3,14 @@ page: "topics/recursive-self-improvement-archive"
 kind: "topic"
 status: "resolved（封存頁）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-12"
+last_updated: "2026-12-22"
 last_news_update: "2026-06-22"
 status_main: "resolved"
-days_since_news: 183
+days_since_news: 184
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 183
+days_since_news_subtree: 184
 inbound_links: 2
 attribution_count: 0
 attribution_last: null
@@ -29,7 +29,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-06-04
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-22
 **最後新聞更新：** 2026-06-22
 
 > **原始條目封存**（2026-09-20）
@@ -109,6 +109,31 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：Anthropic 官方部落格為一手來源，可信度高；具體機制與量化數據已由上方 08-31 升級段落之官方原文查證確認（查證 2026-09-20）；TechCrunch／Startup Fortune 的「自我改進」框架用詞，官方原文未見對應措辭，屬媒體自行定調（見上方查證段）
 
 ## 2026-06
+
+> 2026-12-22 自主頁「摘要」遷入的起點敘述與指標表（原文照搬）。
+
+### 起點敘述與指標（2026-06）
+
+2026-06-04，Anthropic Institute 發布《When AI Builds Itself: Our progress toward recursive self-improvement》報告（HN 477），首次系統性披露 AI 加速自身開發的進展：Anthropic 工程師平均每人可交付的程式碼量已提升 8 倍，Claude 現在負責 Anthropic **≥80% 的生產程式碼**（官方確認下限，部分報導稱 80–90%）。
+
+報告同時呼籲業界在遞歸自我改進成真之前建立全球協調的暫停機制（「煞車踏板」），引發 WSJ、NYT、BBC、Bloomberg、CNN、Reuters 等全球主流媒體同步報導。Jack Clark（Anthropic 政策主管）稱需要「brake pedal」。
+
+核心矛盾：Anthropic 同時正在 IPO 路上（$965B 估值；S-1 的 RSI 揭露見 [[topics/anthropic-ipo#S-1 揭露了什麼]]），被社群廣泛質疑是否是競爭策略。
+
+2026-06-22，五眼聯盟（Five Eyes：美、英、加、澳、紐）罕見發表聯合聲明，警告能癱瘓政府與企業的 AI 模型將在數月內出現——與 Anthropic 報告的「煞車踏板」呼籲形成直接呼應，但立場從「業界自我協調暫停」升級為「五國情報聯盟主動預警」。同日，CNA 評論質疑 Anthropic 呼籲暫停的立場是否言行一致（見下方時序）。
+
+| 指標 | 數值 |
+|------|------|
+| 工程師代碼產出提升 | 8× |
+| Claude 佔 Anthropic 程式碼比例 | 80–90% |
+| HN 討論熱度 | 477 分 |
+| 媒體覆蓋 | WSJ、NYT、BBC、Bloomberg、CNN、Reuters、Telegraph、France 24、ABC 等 |
+
+> 2026-12-22 自主頁「目前結論」遷入的 2026-06 三條（原文照搬）。
+
+- 截至 2026-06-22，尚無任何機構正式同意協調暫停。Anthropic 的報告是目前最詳盡的「AI 自我加速」公開數據。**2026-08-10 查證**：可行性質疑已有具體共識——「如何驗證某實驗室確實已暫停或減緩前沿訓練」是所有現存治理提案共通的未解問題；專家亦質疑全球暫停的現實可行性，因包括中國在內的競爭對手仍持續快速開發（[Medium 分析](https://medium.com/@christianaistudio/anthropic-fears-autonomous-ai-development-and-calls-for-a-global-pause-45ff0cc5328a)）。
+- 五眼聯盟聯合聲明（2026-06-22）是迄今最高層級的政府安全機構對「數月內出現毀滅性 AI」的公開預警，為遞歸自我改進議題提供了情報聯盟背書。
+- Anthropic「呼籲暫停」的立場持續受到「言行不一」批評（邊呼籲邊 IPO、邊呼籲邊出口管制衝突）。
 
 > 2026-09-20 自主頁「技術彙整」遷入的原始條目。
 

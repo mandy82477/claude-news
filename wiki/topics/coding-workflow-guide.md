@@ -3,15 +3,15 @@ page: "topics/coding-workflow-guide"
 kind: "topic"
 status: "ongoing"
 domain: "💻 開發實務"
-last_updated: "2026-12-19"
+last_updated: "2026-12-22"
 last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 11
+days_since_news: 12
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 11
+days_since_news_subtree: 12
 inbound_links: 42
 attribution_count: 11
 attribution_last: "2026-12-11"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-08
 **領域：** 💻 開發實務
 **更新頻率：** 🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-22
 **最後新聞更新：** 2026-12-11
 
 > **本頁在回答什麼**
@@ -41,6 +41,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > **官方新增：桌面版 SSH 遠端建 PR 前要裝 git／gh**（2026-12-11）
 > 桌面版文件新增提醒：SSH 連線遠端機器時，按「Create PR」前要先在那台機器裝好 `git` 與 `gh`。見第 6 段。
+
+## 本週 coding 亮點
+
+- **`MEMORY.md` 不再當指令，個人指令檔也可能靜默消失**：嚴格規則改放 CLAUDE.md、設 `CLAUDE_CONFIG_DIR` 要補一行 import，見 [第 1 段](#1-一個沒被-claude-code-碰過的-repo要放哪些-md)
+- **`stable` 通道一次前進 20 個版號**：TLS 憑證、`xargs` 允許規則、self-hosted runner 帳單等升版前要對的項目，從 [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)「升 stable 前逐項對照」連到版本頁
+- **review 多了堆疊與回測**：`/code-review --stack`、`/eval-builder`，見 [第 5 段](#5-code-review-該用哪個入口怎麼審得起)
+
+%% 亮點檢查日 2026-12-19（覆寫；候選 30 筆落地 11 筆、不寫 19 筆：hoprig／Fleetlayer／cc-remote／VoltAgent／Membrick／ProjectArchitect／icode-dive／trina-ax／claude-code-lsps／Elephant-Goldfish 皆單一來源或僅星數，Code Mode 單一作者小測試，Go SDK 體積、Workspace MCP 部署、Desktop 登入循環、Apple IIe 雙實例、no-agent-summary 屬他頁或非流程階段做法，hook attachments 與 async tools 與 /workflows 恢復屬功能條目、家在 entities；skill-interest-watch 本週竄升 graphify +2,429、OpenSpec +422、codegraph +329 僅有星數、無另一句為什麼，不寫，第 2a 段導航已指向 tools 決策表）。2026-12-05 起的「claude-code 頁懸置項是否值得入手冊」已結案：400K 自動壓縮寫入第 2a 段。 %%
 
 ---
 
@@ -71,20 +79,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 ## 這條流程長什麼樣
 
-| 階段 | 官方 | 能照著做嗎 | 缺什麼 |
-| --- | --- | --- | --- |
-| [1 寫第一份 CLAUDE.md](#1-一個沒被-claude-code-碰過的-repo要放哪些-md) | ✅ include／exclude 清單 | 🟢 | 官方三頁說法不一，總量無判準 |
-| [2a 探索：讀得省](#2a-怎麼讀得省) | ✅ 專屬文件頁＋Explore agent | 🟢 | — |
-| [2b 探索：探得對](#2b-怎麼探得對) | ❌ 無驗證機制 | 🔴 | 探索產出無法驗證 |
-| [3 規劃改動](#3-規劃改動-先寫規格還是直接開工) | ✅ Explore→Plan→Code | 🟡 | 「要不要規劃」有判準，「切幾塊」沒有 |
-| [4 實際動手寫](#4-實際動手寫-錯誤何時被攔) | ✅ LSP、security-guidance | 🟡 | 新規則該留 CLAUDE.md 還是升級成 hook，無事前判準 |
-| [5 Code review](#5-code-review-該用哪個入口怎麼審得起) | ✅ 四個入口，方案與計費各寫明 | 🟢 | 分層審查省多少，無人量測 |
-| [6 測試與上線](#6-測試與上線-怎麼讓它自己驗完再交給你) | ✅ 驗證階梯四級 | 🟢 | 用了 Claude Code 之後測試涵蓋率／型態該不該變，社群無解 |
-| [7 讓 CLAUDE.md 跟上改動](#7-改動之後怎麼讓既有規則跟上) | ⚠️ 有掛點無判準 | 🟡 | 什麼改動算讓規則過期，官方與社群皆無判準 |
-| [8 長期維護](#8-規則怎麼不腐爛) | ⚠️ 只診斷設定 | 🟡 | 規則是否仍與現狀相符，無機制 |
-| [9 除錯](#9-除錯-怎麼知道它真的做了) | ✅ 驗證階梯＋失敗模式命名 | 🟢 | 評估者不跑工具，看不到 Claude 沒說的 |
+| 階段 | 官方 | 缺什麼 |
+| --- | --- | --- |
+| [1 寫第一份 CLAUDE.md](#1-一個沒被-claude-code-碰過的-repo要放哪些-md) | ✅ include／exclude 清單 | 官方三頁說法不一，總量無判準 |
+| [2a 探索：讀得省](#2a-怎麼讀得省) | ✅ 專屬文件頁＋Explore agent | — |
+| [2b 探索：探得對](#2b-怎麼探得對) | ❌ 無驗證機制 | 探索產出無法驗證 |
+| [3 規劃改動](#3-規劃改動-先寫規格還是直接開工) | ✅ Explore→Plan→Code | 「要不要規劃」有判準，「切幾塊」沒有 |
+| [4 實際動手寫](#4-實際動手寫-錯誤何時被攔) | ✅ LSP、security-guidance | 新規則該留 CLAUDE.md 還是升級成 hook，無事前判準 |
+| [5 Code review](#5-code-review-該用哪個入口怎麼審得起) | ✅ 四個入口，方案與計費各寫明 | 分層審查省多少，無人量測 |
+| [6 測試與上線](#6-測試與上線-怎麼讓它自己驗完再交給你) | ✅ 驗證階梯四級 | 用了 Claude Code 之後測試涵蓋率／型態該不該變，社群無解 |
+| [7 讓 CLAUDE.md 跟上改動](#7-改動之後怎麼讓既有規則跟上) | ⚠️ 有掛點無判準 | 什麼改動算讓規則過期，官方與社群皆無判準 |
+| [8 長期維護](#8-規則怎麼不腐爛) | ⚠️ 只診斷設定 | 規則是否仍與現狀相符，無機制 |
+| [9 除錯](#9-除錯-怎麼知道它真的做了) | ✅ 驗證階梯＋失敗模式命名 | 評估者不跑工具，看不到 Claude 沒說的 |
 
-**兩欄怎麼讀。** 官方欄：✅ 有明文機制／⚠️ 有但不完整／❌ 無。「能照著做嗎」是官方加社群之後、讀者實際拿不拿得到可執行答案：🟢 拿得到／🟡 部分拿得到／🔴 拿不到。評的是同一件事，九段用同一把尺——所以第 5 段官方雖厚仍有「缺什麼」，第 6 段社群證據都是單一來源，但官方夠用仍是 🟢。
+**官方欄開頭的燈號。** ✅ 有明文機制／⚠️ 有但不完整／❌ 無。燈號只評官方；官方加社群之後還拿不到的，寫在「缺什麼」欄。
 
 **證據深度不平均。** 第 2、3、5 段做過多來源交叉查證（社群、學術、GitHub、HN，含反證與量測數字）；第 4、6、7、8、9 段的社群做法整理自本站社群頁，多為單一來源，各段末標了證據強度——第 7、8 段找到的做法都只沾到邊，核心缺口仍未解。第 1 段社群面只有 14 個熱門 repo 的一手觀察。
 本站來源自 2026-04-25 起，以 HN／Reddit／dev.to／GitHub 與官方管道為主；更早的官方發布（如 2026-03-09 的 Code Review）以直接查官方文件補足，查證日記於各段。
@@ -190,14 +198,14 @@ Database queries use Knex in src/db/. Never write raw SQL strings in route handl
 | skill | 被叫用或 Claude 判斷相關時 | 建議 |
 | `settings.json` 的 `permissions` | 設定層 | **強制** |
 | hook | 生命週期事件 | **強制** |
-| auto memory | `MEMORY.md` 前 200 行／25KB | Claude 自寫，不當指令（v2.1.348 起） |
+| auto memory | `MEMORY.md` 前 200 行／25KB | Claude 自寫，不當指令 |
 
 六件容易搞錯的：
 
 - **沒被叫用的 skill 也可能蓋過 CLAUDE.md。** 一位作者在拋棄式 fixture 放三份互相衝突的指示（AGENTS.md、CLAUDE.md、一個 skill），實測沒被明確叫用的 skill 仍蓋過另兩者（dev.to，2026-11-21，單一來源、無第三方複現）；規則有衝突時別假設 CLAUDE.md 勝出，見 [[topics/community-skills]]。
 - **`paths:` 不是 rules 專屬**，skill frontmatter 也有，官方明寫「Uses the same format as path-specific rules」。
 - **skill 跟 CLAUDE.md 一樣是建議層。** 差別在載入時機與 token 成本，不在強制力。官方原話：一條 skill 若失效，「use hooks to enforce behavior deterministically」。
-- **`MEMORY.md` 不是放嚴格規則的地方。** v2.1.348 起它不再以「必須逐字遵守的指令」呈現給 Claude（stable 2.1.352 已含，2026-12-19 查證，見 [[entities/claude-code-releases]]）。
+- **`MEMORY.md` 不是放嚴格規則的地方。** v2.1.348 起它不再以「必須逐字遵守的指令」呈現給 Claude（`stable` 通道已含，見 [[entities/claude-code-releases]]）。
   - 靠 auto memory 讓 Claude 照做的規則，升版後會失效：改寫進 CLAUDE.md，必須 100% 執行的再升成 hook 或 permissions。
 - **設了 `CLAUDE_CONFIG_DIR`，`~/.claude` 的個人指令檔就不再載入**（v2.1.347）：要保留，在該目錄的 `CLAUDE.md` 加一行 `@~/.claude/CLAUDE.md`，否則全域個人指令靜默消失，見 [[entities/claude-code-releases]]。
 - **強制層是 hooks 或 permissions 兩者。** `PreToolUse` hook 觸發即硬擋（先於 allow 規則），但比對是盡力而為、不保證一定觸發（官方 permissions／hooks 文件，2026-11-01 查）；要保證一定擋，用沙箱。
@@ -251,7 +259,7 @@ skill 的描述清單不一樣：**v2.1.304 起 compact 後會重建並重新注
 團隊規模再往上，官方建議把慣例從「每個目錄一份 CLAUDE.md」搬進 plugin ＋ 內部 marketplace，並用 `SessionStart` hook 在啟動時告訴使用者這個區塊該裝哪個 plugin。若組織已有 code search 或 RAG index，官方建議用 MCP 暴露給 Claude 查詢，取代直接讀檔。
 
 
-**內建 Explore subagent** —— 官方定位是「A fast, read-only agent optimized for searching and analyzing codebases」。唯讀，Write 與 Edit 被拒；跳過 CLAUDE.md 與 parent session 的 git status 以保持快速便宜（全 Claude Code 只有 Explore 和 Plan 這樣做，沒有任何設定可改）；模型跟主對話相同，主對話跑 Fable 時改跑 Opus（v2.1.198 起；此前固定跑 Haiku）；三段 thoroughness：`quick`／`medium`／`very thorough`；one-shot，不能 resume——要來回追問得改用 `general-purpose`；subagent 裡也開不了 workflow（見 [[topics/anthropic-agent-stack]]）。
+**內建 Explore subagent** —— 官方定位是「A fast, read-only agent optimized for searching and analyzing codebases」。唯讀，Write 與 Edit 被拒；跳過 CLAUDE.md 與 parent session 的 git status 以保持快速便宜（全 Claude Code 只有 Explore 和 Plan 這樣做，沒有任何設定可改）；模型跟主對話相同，主對話跑 Fable 時改跑 Opus；三段 thoroughness：`quick`／`medium`／`very thorough`；one-shot，不能 resume——要來回追問得改用 `general-purpose`；subagent 裡也開不了 workflow（見 [[topics/anthropic-agent-stack]]）。
 
 #### 它為什麼被設計成這樣（推論）
 
@@ -279,32 +287,31 @@ Anthropic 官方部落格〈[Maximizing the value of your Claude Code sessions](
 
 **額度與用量限制**：用量（額度消耗）與長度（單一對話的 token 上限）是兩種限制，暫時關掉不用的工具或連接器可省用量（一則 dev.to 實測 20 個 MCP Actor 的 `tools/list`，單工具定義 token 中位數 3.8K、最高 32.7K，98% 是自動推論的輸出 schema，單一來源，接大量工具前可自己抽查，見 [[topics/community-cost]]）；額度怎麼算、用盡時會怎樣見 [[entities/pricing]]。
 
-**長 session 會更早被自動壓縮**：v2.1.334 起多數 1M 模型的 auto-compact 窗口改為約 400K（約 367K 觸發），`-p` 與 SDK 也適用，目的是壓低長 session 成本，代價是脈絡更早被摘要掉。想維持舊行為：互動中 `/autocompact 1M`、組織改 managed settings 的 `modelSettings`、腳本與雲端環境設 `CLAUDE_CODE_AUTO_COMPACT_WINDOW`（官方 CHANGELOG，2026-12-12 查證，見 [[entities/claude-code]]）。
+**長 session 會更早被自動壓縮**：多數 1M 模型現在約 400K 就自動壓縮，脈絡更早被摘要掉；想維持舊行為，互動中下 `/autocompact 1M`，組織與腳本的設法見 [[entities/claude-code]]。
 
-**想知道「這次請求花多少」**：v2.1.345 起 OpenTelemetry trace span 送出每次請求的實際金額與 context window 大小；`/usage` 與狀態列仍只給本機估算、不含其他裝置，要看逐次金額得先接遙測管線，見 [[topics/official-community-gap]]。
+**想知道「這次請求花多少」**：逐次請求的實際金額只在 OpenTelemetry 遙測裡拿得到，`/usage` 與狀態列仍是本機估算、不含其他裝置，見 [[topics/official-community-gap]]。
 
-**同一 repo 同時開多個 session 沒有官方協調機制**：GitHub issue #76727（28 則留言，2026-12-14，官方尚未回應）；平行工作前自己拆開工作樹或分工，見 [[entities/claude-code-known-issues]]。
+**同一 repo 同時開多個 session 沒有官方協調機制**：平行工作前自己拆開工作樹或分工，見 [[entities/claude-code-known-issues]]。
 
 **想省 token，先看 thinking 開關**：官方 usage-limits 文件新增建議——模型有 thinking 開關時，不需要加強推理就直接關掉（[原文](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，2026-11-05 查）。同份文件同時拿掉了「怎麼搭配 Pro/Max/Ultra 方案用 Claude Code」與「什麼是 Team 方案」兩段舊說明，方案細節改查 [[entities/pricing]]。
 
 **切換模型有三種方式**：`/model` 互動選單立即切換；`--model` 旗標只影響單次 session；環境變數設永久預設值。切換後用 `/status` 確認目前跑哪個模型。組織設 `managed-settings.json` 時該設定優先於組織層級預設值，但**只套用到本機終端機／IDE session，不套用於 cloud session 或 Claude Desktop 裡的 Claude Code**（[官方說明中心 Claude Code model configuration](https://support.claude.com/en/articles/11940350-claude-code-model-configuration)，2026-11-17 查證）。
 
-**`@` 提及不灌全文**：設 `CLAUDE_CODE_DISABLE_FILE_MENTIONS`（v2.1.299 起），`@` 檔案提及只傳路徑，內容改由 Read／Grep 工具讀取；常 `@` 長檔的流程可省 context，代價是多幾次工具呼叫，見 [[entities/claude-code]]。
+**`@` 提及預設會灌全文**：設 `CLAUDE_CODE_DISABLE_FILE_MENTIONS=1` 後 `@` 只傳路徑，內容改由 Read／Grep 工具讀取，常 `@` 長檔的流程可省 context，代價是多幾次工具呼叫。它只能設在 shell 或 user／managed settings 的 `env`，專案與 local settings 會被忽略（[官方環境變數頁](https://code.claude.com/docs/en/env-vars)）；另外 `@` 不產生工具呼叫，所以 **PreToolUse hook 不會跑**。哪一版起可用見 [[entities/claude-code-releases]]。
 
-**預設是展開的**：官方環境變數頁把它描述為「關掉 `@` 展開」的開關（設為 `1` 生效），即**不設它就會灌全文**；需 v2.1.299 以上，且只能設在 shell 或 user／managed settings 的 `env`，**專案與 local settings 會被忽略**（[官方環境變數頁](https://code.claude.com/docs/en/env-vars)，2026-11-14 查證）。另一個副作用：`@` 不產生工具呼叫，所以 **PreToolUse hook 不會跑**。
-- 官方環境變數頁（2026-12-19 查證）寫的是「設為 `1` 才停止展開 `@` 提及」，沒有另列 default 值，但行為等同不設就展開；同頁註明專案與 local settings 會忽略它，需 v2.1.299 以上。官方 changelog 曾有一條稱該變數單獨設定會被忽略，與此頁不一致，本次未能複查 changelog 原文，以環境變數頁為準。
+%% `@` 提及開關：官方環境變數頁 2026-11-14、2026-12-19 查證，需 v2.1.299 以上。官方 changelog 曾有一條稱該變數單獨設定會被忽略，與環境變數頁不一致，changelog 原文未讀到，以環境變數頁為準。 %%
 
 **長 session 中途調 effort 不會打掉快取**：官方 prompt-caching 文件載明 Opus 5.5、Sonnet 5.5、Haiku 5.5、Fable 5.1 以 API key 或訂閱使用時，中途改 effort 不讓快取失效，例行工作可放心中途降檔，見 [[topics/code-quality-decline]]。
 
-**resume 綁啟動目錄**：`--resume` 只能在當初啟動該 session 的目錄下恢復，換目錄後找不回（issue #5768，63 讚，官方未回應），常切專案的人續作前先 cd 回原目錄，見 [[entities/claude-code-known-issues]]。
+**resume 綁啟動目錄**：`--resume` 只能在當初啟動該 session 的目錄下恢復，換目錄後找不回；常切專案的人續作前先 cd 回原目錄，見 [[entities/claude-code-known-issues]]。
 
-**接續閒置對話前會先警告**：v2.1.304 起 Pro／Max 若接續會吃掉相當比例的 5 小時額度，先提示，可選仍接續或開新對話讓 Claude 查前一段，見 [[entities/claude-code]]。
+**接續閒置對話前會先警告**：Pro／Max 若接續會吃掉相當比例的 5 小時額度，會先提示，可選仍接續或開新對話讓 Claude 查前一段，見 [[entities/claude-code]]。
 
-**成本旋鈕再兩個**：`CLAUDE_CODE_SUBAGENT_EFFORT`（v2.1.316）固定 subagent 的 effort，與 `CLAUDE_CODE_SUBAGENT_MODEL` 並列，仍只能固定、不能動態路由，見 [[topics/official-community-gap]]；`CLAUDE_CODE_DISABLE_ULTRATHINK`（同版）讓 ultrathink 關鍵字不再觸發額外思考。
+**subagent 的 effort 可以固定**：`CLAUDE_CODE_SUBAGENT_EFFORT` 與 `CLAUDE_CODE_SUBAGENT_MODEL` 並列，只能固定、不能動態路由，見 [[topics/official-community-gap]]；想讓 ultrathink 關鍵字不再觸發額外思考，設 `CLAUDE_CODE_DISABLE_ULTRATHINK`，見 [[entities/claude-code-releases]]。
 
 **腳本／SDK 呼叫場景的省法：** 官方 headless 文件（2026-09-23 查）記載 `--bare` 旗標——「Add `--bare` to reduce startup time by skipping auto-discovery of hooks, skills, custom commands, subagents, plugins, MCP servers, auto memory, and CLAUDE.md」；官方稱這是 script 與 SDK 呼叫的建議模式，未來會成為 `-p` 的預設值。這與上方「分層 CLAUDE.md」「`claudeMdExcludes`」等互動式 session 的省法不同層級——後者省的是載入內容的量，`--bare` 省的是連自動發現這個動作本身都跳過，只適合不需要專案客製化行為的一次性腳本呼叫。
 
-**自動起草回報預設開啟，會耗用你自己的 token：** 工具持續失敗、Claude 判斷做不到你要的事、或你指出它的錯誤時，Claude 用 `SendFeedback` 工具自動起草一份回報，卡片顯示在輸入框上方，你可送出、編輯或捨棄，送出前不會傳到 Anthropic；此行為（俗稱「Claude-drafted feedback」）隨 v2.1.238 上線（[官方 Week 35 更新](https://code.claude.com/docs/en/whats-new/2026-w35.md)，2026-08-24～28；[SendFeedback 行為說明](https://code.claude.com/docs/en/tools-reference.md#sendfeedback-tool-behavior)）。功能上線三個月後才因一則 HN 推文（500 分，2026-12-06）被廣泛注意。要關閉 → `/config` 把「Claude-drafted feedback」設 off；`/feedback`（無參數）可開啟所有 session 的草稿佇列。
+**自動起草回報預設開啟，會耗用你自己的 token：** 工具持續失敗、Claude 判斷做不到你要的事、或你指出它的錯誤時，Claude 用 `SendFeedback` 工具自動起草一份回報，卡片顯示在輸入框上方，你可送出、編輯或捨棄，送出前不會傳到 Anthropic；此行為（俗稱「Claude-drafted feedback」）隨官方 Week 35 更新上線（[官方 Week 35 更新](https://code.claude.com/docs/en/whats-new/2026-w35.md)，2026-08-24～28；[SendFeedback 行為說明](https://code.claude.com/docs/en/tools-reference.md#sendfeedback-tool-behavior)）。功能上線三個月後才因一則 HN 推文（500 分，2026-12-06）被廣泛注意。要關閉 → `/config` 把「Claude-drafted feedback」設 off；`/feedback`（無參數）可開啟所有 session 的草稿佇列。
 
 以下三種做法常被提起，**不建議**：「hook 層設讀取上限」（Claude Code 本來就有硬編碼上限，CLI 25,000／Desktop 10,000 tokens，社群在 issue 求的是放寬不是收緊）；「已否決方案索引」（對應官方 issue 已關閉、0 reactions）；「本地小模型分流省 50–60% context」（生態只驗證成本不驗證 context）。
 
@@ -423,19 +430,20 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 - **`security-guidance` 外掛** —— 三層，深度差很多：每次 edit 是零模型呼叫的字串比對（零成本）；每個 turn 結束跑一次背景模型 review（≤30 檔、連續最多 3 次）；Claude 自己 commit/push 時跑深度 agentic review（每小時 ≤20 次）。預設用 Opus 4.7，可用 `SECURITY_REVIEW_MODEL`／`SG_AGENTIC_MODEL` 換。可加專案自訂規則（`.claude/claude-security-guidance.md` ≤8KB、`.claude/security-patterns.yaml` ≤50 條），只能加不能停用內建。
 - **`.claude/rules/` + `paths:`** —— 規則只在碰到匹配檔案時載入。
 
-⚠️ **security-guidance 不阻擋任何東西**：官方明寫「None of the layers block writes or commits」「not deterministic guardrails」「the review model can miss issues」。要硬性阻擋得自己配 hook 或 CI，而 hook 本身也會失靈，三件事先知道：command／HTTP hook 設 `onFailure: "block"`（v2.1.295 起），hook 起不來或逾時就擋下動作、不默默放行；沙箱自動放行（`autoAllowBashIfSandboxed`）遇到含 shell expansion 的指令不保證成立，無人值守前先自測；標為強制的 CLAUDE.md 規則被忽略是長期未解的已知問題，強制性要落在 hook 而不是措辭（最新一例：issue #90542，一份 700 行規則契約在單次 4.5 小時 session 內被整套忽視，Opus 5，官方未回應）。另有 Windows 回報 PreToolUse hook 回傳後工具不再派發、session 卡在半途（issue #95354，2.1.220，官方未回應），用 hook 當防線者升版後先自測。issue 狀態與其他失效模式見 [[entities/claude-code-features#hooks：事件、失效模式與能不能當防線]]。改了 hooks、MCP 或 plugin 設定後要完整重啟 session 才生效、沒有熱重載（GitHub issue #24057，未修復），改設定前先收尾手上的工作。
+⚠️ **security-guidance 不阻擋任何東西**：官方明寫「None of the layers block writes or commits」「not deterministic guardrails」「the review model can miss issues」。要硬性阻擋得自己配 hook 或 CI，而 hook 本身也會失靈，三件事先知道：command／HTTP hook 設 `onFailure: "block"`，hook 起不來或逾時就擋下動作、不默默放行；沙箱自動放行（`autoAllowBashIfSandboxed`）遇到含 shell expansion 的指令不保證成立，無人值守前先自測；標為強制的 CLAUDE.md 規則被忽略是長期未解的已知問題，強制性要落在 hook 而不是措辭。用 hook 當防線的人升版後先自測，hook 的失效模式與各 issue 現況見 [[entities/claude-code-features#hooks：事件、失效模式與能不能當防線]]、[[entities/claude-code-known-issues]]。改了 hooks、MCP 或 plugin 設定後要完整重啟 session 才生效、沒有熱重載，改設定前先收尾手上的工作。
 
-想把寫入範圍鎖在工作目錄內，v2.1.314 起可開 `permissions.blockWritesOutsideWorkingDirectories`（預設關；`stable` 通道 2.1.332 起已含（2026-12-05 查證），通道見 [[entities/claude-code-releases]]）：Write／Edit／NotebookEdit 在任何權限模式（含 bypass）都拒絕寫入工作目錄外的路徑，不必自己寫 hook；官方只列這三個工具，Bash 寫入不在其中（推論）。若依賴 sandboxed Bash 當隔離邊界，v2.1.309 之前的版本實際比預期鬆——指令執行前會先跑 shell 啟動檔而落在沙盒外，macOS 的 `denyWrite` glob 也比對不完全，兩者 v2.1.309 修復，見 [[entities/claude-code]]。
+想把寫入範圍鎖在工作目錄內，可開 `permissions.blockWritesOutsideWorkingDirectories`（預設關）：Write／Edit／NotebookEdit 在任何權限模式（含 bypass）都拒絕寫入工作目錄外的路徑，不必自己寫 hook；官方只列這三個工具，Bash 寫入不在其中（推論）。哪一版起有、`stable` 通道含了沒，見 [[entities/claude-code-releases]]。若依賴 sandboxed Bash 當隔離邊界，v2.1.309 之前的版本比預期鬆（指令執行前會先跑 shell 啟動檔而落在沙盒外，已修），先升級。
 
-沙盒與 auto mode 的新行為（官方 CHANGELOG，2026-12-12 查證）：v2.1.346 起 auto mode 會檢查 Claude 對你 `PreToolUse`／`PermissionRequest` hook 所執行腳本的編輯，不能靠改 hook 腳本繞過審查；沙盒在 macOS 與 Linux 讓 Claude Code 自身程式唯讀，專案若把 Claude Code 或 Agent SDK 裝在專案內，更新要在沙盒外跑 `npm ci`；macOS 沙盒內要 clone 或建 git repo，需另開 `sandbox.allowNewRepositories`。管理員另有 v2.1.345 的 `sandbox.allowManagedExcludedCommandsOnly`（只有管理員能把指令排除在沙盒外）與 `permissions.webFetchAllowRulesSkipAsk`（允許清單內的網站免詢問），個人開發者不用管。
+沙盒與 auto mode 還有三件事會改到日常步驟：auto mode 會審查 Claude 對你 `PreToolUse`／`PermissionRequest` hook 所執行腳本的編輯，不能靠改 hook 腳本繞過審查；沙盒在 macOS 與 Linux 讓 Claude Code 自身程式唯讀，專案若把 Claude Code 或 Agent SDK 裝在專案內，更新要在沙盒外跑 `npm ci`；macOS 沙盒內要 clone 或建 git repo，需另開 `sandbox.allowNewRepositories`，見 [[entities/claude-code-releases]]。管理員另有 `sandbox.allowManagedExcludedCommandsOnly`（只有管理員能把指令排除在沙盒外）與 `permissions.webFetchAllowRulesSkipAsk`（允許清單內的網站免詢問），個人開發者不用管。
+%% 本段出處：官方 CHANGELOG，2026-12-12 查證。hook 腳本編輯審查與自身程式唯讀為 v2.1.346、兩個管理員設定為 v2.1.345；這四項目前只記在本頁，版本頁未載。 %%
 
-「不再詢問」存進 repo 的密鑰已有官方修補：v2.1.323 起含密鑰的允許規則只在本次 session 有效、不寫檔，`settings.local.json` 改全域忽略；曾被存進 repo 的金鑰仍須換，見 [[topics/ai-agent-safety-product-vulns]]。
+「不再詢問」存進 repo 的密鑰已有官方修補：含密鑰的允許規則現在只在本次 session 有效、不寫檔；曾被存進 repo 的金鑰仍須換，見 [[topics/ai-agent-safety-product-vulns]]。
 
-裝第三方 skill 或外掛前，GitHub 上近 500 個偽造 Claude Code 外掛（確認 487 個 repo、木馬、部分騙過掃描工具，2026-12-03）說明只看星數或描述不夠，要核對來源與維護者，見 [[topics/ai-agent-safety-product-vulns]]；v2.1.332 另新增 `PreSkillShellCommand` hook，可在 skill 載入時攔下它內嵌的 shell 指令（`stable` 已含），見 [[topics/official-community-gap]]。
+裝第三方 skill 或外掛前要核對來源與維護者，只看星數或描述不夠——GitHub 上出現過近 500 個偽造的 Claude Code 外掛，見 [[topics/ai-agent-safety-product-vulns]]；想在 skill 載入時攔下它內嵌的 shell 指令，用 `PreSkillShellCommand` hook，見 [[entities/claude-code-features]]。
 
-兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 63 億美元竊案源頭即偽裝面試的測試題 repo，主流媒體報導，2026-11-03）。🔎 **查無官方**（標 2026-11-03｜查 Binance、偽裝面試｜複 2026-12-26）｜**攻擊鏈細節**：Anthropic 官方頁面未載（2026-12-12 查）；Binance 自述僅見媒體轉述（BleepingComputer 等），原文本輪連不上未讀，與 agent 自動執行的關聯未見報導，細節見 [[topics/ai-agent-safety-product-vulns]]；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史（v2.1.327 起，`stable` 2.1.332 已含），見 [[entities/claude-code-releases]]。
+兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 63 億美元竊案源頭即偽裝面試的測試題 repo，主流媒體報導，2026-11-03）。🔎 **查無官方**（標 2026-11-03｜查 Binance、偽裝面試｜複 2026-12-26）｜**攻擊鏈細節**：Anthropic 官方頁面未載（2026-12-12 查）；Binance 自述僅見媒體轉述（BleepingComputer 等），原文本輪連不上未讀，與 agent 自動執行的關聯未見報導，細節見 [[topics/ai-agent-safety-product-vulns]]；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史，見 [[entities/claude-code-releases]]。
 
-硬擋層還有兩個寫法上的坑：`permissions.deny` 要覆蓋同一動作的各種寫法——Reddit 一則回報稱對 `git push` 設的 deny 擋不住 `git -C . push`（單一來源，2026-10-14），見 [[topics/community-guardrails]]；官方自己也補過同類縫隙：v2.1.347 起 `Bash(rm *)`、`Bash(sed *)` 這類允許規則不再涵蓋經 `xargs` 執行的同一指令，會改問或在 `claude -p` 直接拒絕，無人值守腳本升版前先試跑；v2.1.352 起 MCP 工具的 deny／ask 規則可細到單一參數（如 `mcp__github__create_pull_request(repo:acme*)`），不必整支工具一起封（官方 CHANGELOG，2026-12-19 查證，見 [[entities/claude-code-releases]]）；v2.1.300 起 hook 回傳的 `updatedInput` 依 schema 驗證，靠 hook 改寫 schema 以外欄位的寫法，升版後會失效，見 [[entities/claude-code]]。
+硬擋層還有幾個寫法上的坑：`permissions.deny` 要覆蓋同一動作的各種寫法——Reddit 一則回報稱對 `git push` 設的 deny 擋不住 `git -C . push`（單一來源，2026-10-14），見 [[topics/community-guardrails]]；允許規則也一樣，`Bash(rm *)`、`Bash(sed *)` 不涵蓋經 `xargs` 執行的同一指令，會改問或在 `claude -p` 直接拒絕，無人值守腳本升版前先試跑；MCP 工具的 deny／ask 規則可細到單一參數（如 `mcp__github__create_pull_request(repo:acme*)`），不必整支工具一起封；hook 回傳的 `updatedInput` 會依 schema 驗證，靠 hook 改寫 schema 以外欄位的寫法會失效。各自從哪一版起見 [[entities/claude-code-releases]]。
 
 **官方的提示做法（Fable 5.2）**：官方〈[Prompting Claude Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2)〉（2026-11-21 查證）測出提示裡加一句「這份程式碼是你的」，模型把重複程式碼收斂成共用函式的比例由不到 10% 升到約 75%，代價是輸出 token 多 70–80%，且會做沒人要求的改動；只想最小改動時別加，「禁止順手重構」這類限制句壓不住它，見 [[entities/fable-5#跟它怎麼說話]]。
 
@@ -523,15 +531,13 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 **桌面版用 SSH 連到遠端機器時，按「Create PR」前先裝好 `git` 與 `gh`**：官方 Desktop 文件新增此提醒（[官方 Desktop 文件](https://code.claude.com/docs/en/desktop.md)，2026-12-11 查證）；遠端機器沒裝全這兩個工具，建 PR 這步會卡住。桌面版 Code 分頁的 SSH sessions 已轉正式發布（2026-12-15～16），Enterprise 要讓遠端 MCP 伺服器連進內網，MCP tunnels 也已 GA，免開防火牆連接埠，見 [[entities/claude-code-features]]。
 
-**升版檢查：`claude -p` 的預設權限模式變了。** v2.1.302 起，`claude -p`／Agent SDK 未指定權限模式時，在第三方供應商、關 telemetry 或全新安裝上改從 `default` 起跑（先前是 auto）；CI 或無人值守腳本若依賴舊行為，升版後要明寫 `--permission-mode auto`。同版起 fork subagent 在 `-p`／SDK／桌面版／VS Code 預設開啟，不想要就設 `CLAUDE_CODE_FORK_SUBAGENT=0`，見 [[entities/claude-code]]。同樣跑無人值守，v2.1.310 起停用 telemetry 或非必要流量時，長時間 foreground sleep 會被攔阻，腳本裡用 sleep 輪詢的寫法升版後可能中斷；同版新增官方 Monitor tool 可改走監控。另有 issue 回報 headless `claude -p` 相同工作負載耗用 5 小時額度約為互動式 CLI 的 1.8 倍（#97074，未修復、單一回報），批次排程前先把這個倍率算進成本，見 [[entities/claude-code]]。
+**升版檢查：`claude -p` 的預設權限模式會變。** `claude -p`／Agent SDK 未指定權限模式時，在第三方供應商、關 telemetry 或全新安裝上從 `default` 起跑（先前是 auto）；CI 或無人值守腳本若依賴舊行為，要明寫 `--permission-mode auto`。同類會打到無人值守腳本的還有兩項：fork subagent 在 `-p`／SDK／桌面版／VS Code 預設開啟（不想要就設 `CLAUDE_CODE_FORK_SUBAGENT=0`）；停用 telemetry 或非必要流量時，長時間 foreground sleep 會被攔，用 sleep 輪詢的腳本改走官方 Monitor tool。各自從哪一版起見 [[entities/claude-code-releases]]。headless `claude -p` 另有「耗用額度比互動式高」與「一送 prompt 就回 API 400」兩則未修復的回報，批次排程與 CI 上線前先查 [[entities/claude-code-known-issues]]。
 
-**升 stable 前逐項對照**：stable 現為 2.1.352、latest 2.1.353（2026-12-19 查證）；stable 本週一次前進 20 個版號，從 2.1.332 升上來的人先看下面這串新的：自 v2.1.339 起執行檔改 ahead-of-time 編譯，`BUN_INSPECT` 與多數 `BUN_OPTIONS` 被忽略，靠它們除錯的人要改法；v2.1.347 起 TLS 拒絕未標記為憑證頒發機構的根／中繼憑證，自簽內網憑證要重簽；`xargs` 與 `CLAUDE_CONFIG_DIR` 兩項見第 4、1 段，`MEMORY.md` 見第 1 段；用 self-hosted runner 的團隊，v2.1.340 起 session 改依 `managed-settings.json` 走自己的雲端帳單，升版前先清掉不想沿用的雲端供應商與登入設定。再往前，停在 2.1.311 之前的人升之前才需逐項對照下列各項，對 CI 與腳本有影響的：`DISABLE_COMPACT` 只能關不能再開（v2.1.311），靠它動態切換壓縮的腳本要改；`claude ultrareview` 需先信任工作區（v2.1.309），未信任的自動化流程會中斷；Read 工具重讀未變更檔案不再提示、直接回傳全文（v2.1.317），常重讀同檔的 hook 要重估 token；自架 runner 的 checkout hook 預設 30 分鐘停止（v2.1.307，`--checkout-hook-timeout-min` 可調）；`allowedMcpServers` 不再過濾只在 env 用 `${VAR}` 的 stdio 伺服器（v2.1.305），要停用改走 `deniedMcpServers`；新建 managed agent 預設改 auto 權限（v2.1.318）。Opus 4.8 fast mode 11-30 移除，之後請求直接報錯、不會退回標準 Opus 4.8，要先遷到 Opus 5.5。其餘（寫入邊界 2.1.314、auto mode 在 gateway 下不再退回舊分類 2.1.319、Fable 5.2 預設 2.1.321、Code Mode 2.1.323）逐列見 [[entities/claude-code-releases]]、[[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
+**升 stable 前逐項對照**：`stable` 與 `latest` 現在各到哪一版、每一版會改到既有行為的地方（執行檔編譯方式、TLS 憑證、`xargs` 允許規則、self-hosted runner 帳單、`DISABLE_COMPACT`、`ultrareview` 的工作區信任等），逐列在 [[entities/claude-code-releases#現在該跟哪條]] 與 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。CI 與無人值守腳本升版前照那兩張表對一次。
 
-**Fable 5.2 升級對 effort 與成本的影響**：v2.1.321（11-09）起 5.2 成預設 Fable，牌價 $8/$40；官方遷移指南稱「別多想」類提示在 medium 以上擋不住思考，xhigh／max 會自開子 agent 審查，成本要看 effort 而非提示措辭，見 [[entities/fable-5]]。官方 5.2 提示指南另有兩點：effort 級名跨模型不對應同樣的思考量，照搬 5.1 調好的值要重跑 sweep；長任務「還沒做完就收手」官方給了可貼進 system prompt 的段落（把逾時、報錯當成自己排除的阻礙、只有刻意的封鎖線留給人），代價是輸出 token 約多三成、它問你的次數變少，風險性動作的確認步驟要自己留，見 [[entities/fable-5#跟它怎麼說話]]。
+**Fable 5.2 的成本看 effort，不看提示措辭**：牌價見 [[entities/pricing]]；官方遷移指南稱「別多想」類提示在 medium 以上擋不住思考，xhigh／max 會自開子 agent 審查，成本要看 effort 而非提示措辭，見 [[entities/fable-5]]。官方 5.2 提示指南另有兩點：effort 級名跨模型不對應同樣的思考量，照搬 5.1 調好的值要重跑 sweep；長任務「還沒做完就收手」官方給了可貼進 system prompt 的段落（把逾時、報錯當成自己排除的阻礙、只有刻意的封鎖線留給人），代價是輸出 token 約多三成、它問你的次數變少，風險性動作的確認步驟要自己留，見 [[entities/fable-5#跟它怎麼說話]]。
 
 **測 agent 本身穩不穩**：Together AI 開源了 Hurdle，專門測 Claude Code、Codex 等 coding agent 的表現（2026-11-27，兩家媒體報導，測試方法與涵蓋範圍未載），採用前先自行查證，見 [[topics/community-skills]]。
-
-**`claude -p` 撞 API 400**：GitHub issue #11678（仍 open，52 則留言）回報無頭模式一送 prompt 即回 `tools.3.custom.input_examples` 400，CI 腳本先查此 issue，無官方修復，見 [[entities/claude-code-known-issues]]。
 
 **跨模型比較表現前先釘 effort**：各代的預設 effort 不同，省略 effort 的請求在新世代可能低一級；懷疑新模型變笨前，先用 `--effort` 把兩邊釘在同一檔，見 [[topics/model-comparison]]。
 
@@ -713,16 +719,6 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 ---
 
-## 本週 coding 亮點
-
-- **`MEMORY.md` 不再當指令，個人指令檔也可能靜默消失**：嚴格規則改放 CLAUDE.md、設 `CLAUDE_CONFIG_DIR` 要補一行 import，見 [第 1 段](#1-一個沒被-claude-code-碰過的-repo要放哪些-md)
-- **stable 一次跳到 2.1.352**：TLS 憑證、`xargs` 允許規則、self-hosted runner 帳單等升版前檢查，見 [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)
-- **review 多了堆疊與回測**：`/code-review --stack`、`/eval-builder`，見 [第 5 段](#5-code-review-該用哪個入口怎麼審得起)
-
-%% 亮點檢查日 2026-12-19（覆寫；候選 30 筆落地 11 筆、不寫 19 筆：hoprig／Fleetlayer／cc-remote／VoltAgent／Membrick／ProjectArchitect／icode-dive／trina-ax／claude-code-lsps／Elephant-Goldfish 皆單一來源或僅星數，Code Mode 單一作者小測試，Go SDK 體積、Workspace MCP 部署、Desktop 登入循環、Apple IIe 雙實例、no-agent-summary 屬他頁或非流程階段做法，hook attachments 與 async tools 與 /workflows 恢復屬功能條目、家在 entities；skill-interest-watch 本週竄升 graphify +2,429、OpenSpec +422、codegraph +329 僅有星數、無另一句為什麼，不寫，第 2a 段導航已指向 tools 決策表）。2026-12-05 起的「claude-code 頁懸置項是否值得入手冊」已結案：400K 自動壓縮寫入第 2a 段。 %%
-
----
-
 ## 相關實體
 
 - [[entities/claude-code]] — 版本、已知問題、指令與旗標
@@ -737,41 +733,17 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 ## 參考來源
 
-官方文件（2026-08-08 查證；context-window、memory、sub-agents、code-review 系列 2026-10-22 重查）：
+官方文件清單與每頁在回答什麼，見上方「[官方文件導讀](#官方文件導讀想深入該讀哪一頁)」；這裡只列導讀沒收的三頁：
 
-- [Set up Claude Code in a monorepo or large codebase](https://code.claude.com/docs/en/large-codebases) — 探索設定七項、方位說明範例
-- [How Claude remembers your project](https://code.claude.com/docs/en/memory) — CLAUDE.md 分層、`/doctor` trim、auto memory
-- [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) — Explore→Plan→Code、驗證階梯、include／exclude 表、失敗模式
-- [Create custom subagents](https://code.claude.com/docs/en/sub-agents) — Explore／Plan agent、subagent 初始 context
-- [Explore the context window](https://code.claude.com/docs/en/context-window) — compaction 存活表
-- [Extend Claude Code](https://code.claude.com/docs/en/features-overview) — 功能對照六表、Build your setup over time
-- [Code Review](https://code.claude.com/docs/en/code-review) ／ [ultrareview](https://code.claude.com/docs/en/ultrareview) — review 入口、方案限制與定價
-- [Catch security issues as Claude writes code](https://code.claude.com/docs/en/security-guidance) — 三層機制與上限
-- [Manage costs effectively](https://code.claude.com/docs/en/costs) ／ [How Claude Code uses prompt caching](https://code.claude.com/docs/en/prompt-caching) — 成本基準與快取失效條件
-- [Explore the .claude directory](https://code.claude.com/docs/en/claude-directory) ／ [Extend Claude with skills](https://code.claude.com/docs/en/skills) ／ [Automate actions with hooks](https://code.claude.com/docs/en/hooks-guide) — 目錄結構、skill 截短規則、hook 事件表
-- [Keep Claude working toward a goal](https://code.claude.com/docs/en/goal) — `/goal` 條件寫法
-- [完整文件索引](https://code.claude.com/docs/llms.txt) — 官方文件完整清單
-
-2026-09-23 補查：
-
-- [Claude Code SDK / headless mode](https://code.claude.com/docs/en/headless) — `--bare` 旗標省啟動時間
-- [Automate actions with hooks](https://code.claude.com/docs/en/hooks-guide) — 補 `exit 1`／`exit 2` 語意（含 `Stop` hook 特例）
-
-2026-11-05 補查：
-
+- [Claude Code SDK / headless mode](https://code.claude.com/docs/en/headless) — `--bare` 旗標省啟動時間，第 2a 段
 - [How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — 關 thinking 省 token 的建議，第 2a 段
-
-2026-11-21 補查：
-
-- [Prompting Claude Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) — 重跑 effort sweep、長任務收手段落、ownership 句，第 4、6 段
-
-2026-11-17 補查：
-
 - [Claude Code model configuration](https://support.claude.com/en/articles/11940350-claude-code-model-configuration) — 模型切換三法、`/status`、managed-settings.json 的適用範圍，第 2a 段
+
+%% 官方文件查證日：導讀清單 2026-08-08 首查；context-window、memory、sub-agents、code-review 系列 2026-10-22 重查；headless 2026-09-23（同日 hooks-guide 補 `exit 1`／`exit 2` 語意，含 `Stop` hook 特例）；usage-limits 2026-11-05；model configuration 2026-11-17；prompting-claude-fable-5-2 2026-11-21。技能清冊 2026-11-28 查證，2026-12-19 複查近 7 天無增減。 %%
 
 社群與一手觀察：
 
-- [anthropics/skills](https://github.com/anthropics/skills) ／ [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — 官方技能清冊，2026-11-28 查證，近 7 天無增減（2026-12-19 複查）
+- [anthropics/skills](https://github.com/anthropics/skills) ／ [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — 官方技能清冊
 - [Putting Spec Kit through its paces](https://blog.scottlogic.com/2025/11/26/putting-spec-kit-through-its-paces-radical-idea-or-reinvented-waterfall.html) — spec-driven 反方實測
 - [Cross-Model LLM Code Review（arXiv 2607.21656）](https://arxiv.org/abs/2607.21656) — 跨模型互審通過率方法論，[[topics/community-guardrails]]「查證備註」2026-08-13 查證
 - 熱門專案設定調查 — 14 個 repo，2026-08-08 一手觀察，樣本限制見該節

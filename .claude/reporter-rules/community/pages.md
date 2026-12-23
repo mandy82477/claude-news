@@ -99,7 +99,7 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 
 ### 8. 蒸餾
 
-照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」。**patterns 樹（母頁＋八個子頁）共用一個 archive：`topics/community-tech-patterns-archive`，掛母頁下**，不每個子頁各開一個。對象為八個子頁 `## 技術彙整` 的 `### YYYY-MM` 分組：同一個月份八個子頁一起蒸，原文都 append 進 archive 同一個 `## YYYY-MM`；各子頁該月份改成 ≤15 行時段總結，末行 `原始條目見 [[topics/community-tech-patterns-archive#YYYY-MM]]`；母頁 `### YYYY-MM` 分住段同批改成指 archive 的一行。母頁 `## 模式概覽`、表下段與 `## 摘要` 指向子頁該月的錨點同批改指 archive。
+由 `python scripts/check_distill_backlog.py --apply` 執行（判準與產物見 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」）。**patterns 樹（母頁＋八個子頁）共用一個 archive：`topics/community-tech-patterns-archive`，掛母頁下**，不每個子頁各開一個。對象為八個子頁 `## 技術彙整` 的 `### YYYY-MM` 分組；原文 append 進 archive 的 `## YYYY-MM` 底下該子頁的 `### <子頁 slug>（…）` 分組，子頁的月份標題留著、底下末行 `原始條目見 [[topics/community-tech-patterns-archive#YYYY-MM]]`，指向子頁 `#YYYY-MM` 的錨點不必改。新增子頁時在腳本的 `PAGES` 補一列。
 
 ### 9. 技術彙整書寫規則
 
@@ -187,7 +187,7 @@ python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/top
 
 ### 4. community-tech-discussions 的蒸餾
 
-照 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」，archive 子頁為 `topics/community-tech-discussions-archive`，對象為 `## 技術彙整` 的 `### YYYY-MM` 分組。搬走一個月份之前，先把 `## 現在吵到哪` 中「最後一則證據」欄指向該月份的錨點同批改指封存頁。通用契約的例外 2 與例外 3 在本頁的具體形態：**`## 現在吵到哪` 每一列「最後一則證據」所指的那一則條目不搬**（例外 2 唯一細節出處）；**模式為 🌊延燒／🌋重燃 的討論，其歷史月份條目不搬**（例外 3）。
+由 `python scripts/check_distill_backlog.py --apply` 執行（判準與產物見 `.claude/reporter-rules/page-lifecycle.md`「時段蒸餾與封存（全站通用）」），archive 子頁為 `topics/community-tech-discussions-archive`，對象為 `## 技術彙整` 的 `### YYYY-MM` 分組。月份標題留在本頁，所以指向 `#YYYY-MM` 的錨點不必改；`## 現在吵到哪`「最後一則證據」照第 1 條寫法（日期＋「標題開頭」＋月份連結）引用的那一則，腳本認得、不會搬。
 
 ---
 

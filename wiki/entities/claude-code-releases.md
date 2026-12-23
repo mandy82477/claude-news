@@ -7,12 +7,12 @@ domain: "🛠️ 工具/功能"
 last_updated: "2026-12-22"
 last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
-inbound_links: 25
+days_since_news_subtree: 1
+inbound_links: 31
 attribution_count: 69
 attribution_last: "2026-12-22"
 top_source: "github"
@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **仍在 stable 裡的舊項**（前幾輪已核過，升上來一併吃下）：
   - 危險 `rm` 兩道修正（2.1.287／288）、bypass 改直接拒絕（2.1.309）、寫入邊界設定（2.1.314）
   - auto mode 在 LLM gateway 下不再退回舊分類（2.1.319）、Fable 5.2 成為預設 Fable（2.1.321）、預設關閉的實驗性 Code Mode（2.1.323）
-  - 還停在 2.1.311 之前的人，升之前逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
+  - 還停在 2.1.318 之前的人，升之前逐列看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]
 - **用 self-hosted runner 的另有一串**：
   - 2.1.340 改依 `managed-settings.json` 走自己的雲端帳單
   - 2.1.347–352 另改了 `--nested-model-access`、無 workspace trust 下的 git 讀取條件、`EnterWorktree` 拒絕 submodule 與非起始 repo
@@ -294,10 +294,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |------|------|
-| 2026-12-18 | **v2.1.353**：137 項，MCP skills 轉 GA；SDK 同步升版。旗標增 2（第七版資料異常），見 [[topics/claude-code-experimental]]。issues 互動更新 4 筆、新增 2 筆。 |
+| 2026-12-18 | **v2.1.353**：137 項，MCP skills 轉 GA；SDK 同步升版。旗標增 2（這版名單不完整），見 [[topics/claude-code-experimental]]。issues 互動更新 4 筆、新增 2 筆。 |
 | 2026-12-17 | **v2.1.352**：112 項，近期最大一版，細節見上方版本表。旗標增 1，見 [[topics/claude-code-experimental]]。 |
-| 2026-12-16 | **v2.1.348**：`UserPromptSubmit` hook 新增 `attachments` 欄位。旗標資料異常未列；互動更新 #34255／#45596。 |
-| 2026-12-15 | **v2.1.347**：新增 `/eval-builder`（beta）；SDK 棄用 `id`、修 vertex rejection。旗標資料異常未列。互動更新 #36151／#22543／#50270。 |
+| 2026-12-16 | **v2.1.348**：`UserPromptSubmit` hook 新增 `attachments` 欄位。互動更新 #34255／#45596。 |
+| 2026-12-15 | **v2.1.347**：新增 `/eval-builder`（beta）；SDK 棄用 `id`、修 vertex rejection。互動更新 #36151／#22543／#50270。 |
 | 2026-12-10 | **v2.1.341**：新增 `customHeadersHelper`（gateway 自訂 header）；修復 auto mode session 啟動問題；SDK 同步升版。 |
 | 2026-12-03 | **v2.1.336**：Enterprise Admin Console 組織設定新增套用 hooks 與 status line，旗標增 12，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-03 | **v2.1.335**：新增 `claude mcp add --web`（終端機加 MCP 連接器，付費方案）；Tab 自動完成。旗標增3消1，見 [[topics/claude-code-experimental]]。 |

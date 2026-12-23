@@ -434,7 +434,7 @@
       "count": 12
     }
   ],
-  "preview": "Claude Code：Claude Code 的 Code Review 功能正式轉為正式發布（GA）；v2.1.301 新增無人值守重試逾時上限旗標。",
+  "preview": "Anthropic 把 Claude Code 的 Code Review 功能正式轉為正式發布（GA），並附帶 50,000 美元的點數方案；官方文件索引同日新增 6 份 Code Review 細項文件佐證此次上線。長期用 Claude Code 跑 code review 流程的團隊可開始規劃正式導入與點數用量。",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-16",

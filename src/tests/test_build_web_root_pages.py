@@ -64,5 +64,43 @@ class TestRootPagesHaveProducts(unittest.TestCase):
         self.assertTrue(data["markdown"].strip(), "overview.json 的 markdown 是空的")
 
 
+class TestIndexPageProduct(unittest.TestCase):
+    """`#/wiki/index` 要開得起來：index 不在排除名單、產物略過給 agent 看的標頭。
+
+    死因：index 被列在 ROOT_PAGE_NO_PRODUCT，網站卻把 `[[index]]` 渲染成連結，
+    點進去是「載入失敗：index.json」；「我想……｜去哪」表在網站上沒有任何入口。
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        from tests._helpers import load_script_module
+        cls.bw = load_script_module("build_web")
+
+    def test_index_is_not_excluded(self):
+        self.assertNotIn("index", self.bw.ROOT_PAGE_NO_PRODUCT)
+
+    def test_real_index_product_shape(self):
+        d = self.bw.parse_root_page(INDEX_MD)
+        self.assertEqual(d["id"], "index")
+        self.assertEqual(d["pageType"], "overview")   # 與 overview 等根層頁同一種形狀
+        for key in ("name", "markdown", "summary", "lastUpdated", "entityType"):
+            self.assertIn(key, d)
+        self.assertTrue(d["markdown"].startswith("# "))
+        self.assertIn("| 我想…… | 去哪 |", d["markdown"])
+        for internal in ("**角色：**", "**不收：**", "**讀法：**", "wiki/CLAUDE.md"):
+            self.assertNotIn(internal, d["markdown"].split("\n## ")[0], internal)
+        self.assertRegex(d["lastUpdated"], r"^\d{4}-\d{2}-\d{2}$")
+
+    def test_strip_page_header(self):
+        md = "# 標題\n\n**角色：** 內規\n\n---\n\n## 第一節\n\n正文\n\n---\n\n## 第二節\n"
+        out = self.bw.strip_page_header(md)
+        self.assertEqual(out, "# 標題\n\n## 第一節\n\n正文\n\n---\n\n## 第二節\n")
+        self.assertEqual(self.bw.strip_page_header("# 沒有分隔線\n\n正文\n"), "# 沒有分隔線\n\n正文\n")
+
+    def test_other_root_pages_keep_their_header(self):
+        d = self.bw.parse_root_page(ROOT / "wiki" / "overview.md")
+        self.assertIn("**最後更新：**", d["markdown"])
+
+
 if __name__ == "__main__":
     unittest.main()

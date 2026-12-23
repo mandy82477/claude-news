@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-12-22"
 last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['entities/boris-cherny-archive']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 37
 attribution_count: 18
 attribution_last: "2026-12-22"
@@ -39,8 +39,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > **宣稱「軟體奇點已來臨」，受訪稱起初不信任 Claude**（2026-12-22）
 > Times of India／The Decoder 稱 Boris Cherny 受訪表示軟體奇點已至、坦承起初不信任 Claude；僅標題可用，ToI 標題誤稱其為「Anthropic 共同創辦人」。
-
-> **辭職傳聞未獲證實**（2026-12-19 查證）：Google News／eu.36kr.com 標題稱「Claude Code 創作者正式辭職」；官方 [Claude Duet 文章](https://claude.com/resources/articles/claude-duet)（2026-10-21 發布、2026-12-10 更新）仍稱「Boris Cherny, who leads our Claude Code team」（2026-12-19 查證），未見官方離職說法，本頁維持「現任」。
 
 ---
 

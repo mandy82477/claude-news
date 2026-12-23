@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-12-19"
 last_news_update: "2026-06-26"
 status_main: "active"
-days_since_news: 179
+days_since_news: 180
 parent: null
 children: "['entities/john-jumper-archive']"
 page_role: "hub"
-days_since_news_subtree: 179
+days_since_news_subtree: 180
 inbound_links: 4
 attribution_count: 0
 attribution_last: null
@@ -46,7 +46,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-- **自 2026-06-26 起無新動態**（2026-12-05 查核）：全站 grep 該期間後無其新公開動作或具名報導，停滯是事實而非漏更新——他加入後在 Anthropic 做什麼，官方與具名媒體均未再披露。
+%% 自 2026-06-26 起無新動態（2026-12-05 查核）：全站 grep 該期間後無其新公開動作或具名報導，停滯是事實而非漏更新。 %%
+
+他加入後在 Anthropic 做什麼，官方與具名媒體至今沒有再披露。
 
 2026-06-21，Reuters 正式確認 John Jumper 已離開 Google DeepMind、加入 Anthropic（HN score 77）。他成為一週內出走 Google 加入 Anthropic 的多位頂尖研究員之一，dev.to 報導指此波人才流失連帶造成 Google Alphabet 市值蒸發約 2,700 億美元，Gemini 3.5 亦因相關震盪而延期（推論；2026-09-13 查證：官方僅確認延期與程式能力未達內部預期有關、從未歸因於離職，CNBC 記當日蒸發約 2,000 億美元）。社群分析認為 Jumper 的加入是 Anthropic 向科學計算與生物 AI 領域擴展的重要人才佈局訊號。
 

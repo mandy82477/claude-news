@@ -513,7 +513,7 @@
       "count": 16
     }
   ],
-  "preview": "官方功能 vs 社群痛點缺口分析：它說做完了，但品質夠不夠：v2.1.347 新增 /eval-builder（beta），可測試 REVIEW.md 調整後 /code-review 準確度；仍是自評，非多模型對抗審查的公開對照數據。",
+  "preview": "Yahoo Finance 今天報導，Anthropic 股價在員工鎖定期解禁前回升，報導將此與 OpenAI 推出新模型後「差距正在縮小」的框架並列；報導僅標題層級，實際漲幅與時程未附。比 12-14 只講「鎖定期到期與 OpenAI 新模型雙重壓力下跌」，這次多了股價轉而回升的新方向。關心 Anthropic 股價",
   "sedimentedToday": [
     {
       "id": "official-community-gap",

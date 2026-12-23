@@ -6,11 +6,11 @@ domain: "🛠️ 工具/功能"
 last_updated: "2026-12-12"
 last_news_update: "2026-06-30"
 status_main: "resolved"
-days_since_news: 175
+days_since_news: 176
 parent: "topics/official-community-gap"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 175
+days_since_news_subtree: 176
 inbound_links: 0
 attribution_count: 0
 attribution_last: null

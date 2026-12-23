@@ -2,17 +2,17 @@
 page: "entities/opus-5"
 kind: "entity"
 type: "model"
-status: "active（官方已改列 Legacy，仍可用；預設 Opus 已由 [[entities/opus-5-5|Opus 5.5]] 接手）"
+status: "active（Legacy）"
 domain: "🤖 模型"
 last_updated: "2026-12-19"
 last_news_update: "2026-12-12"
 status_main: "active"
-days_since_news: 10
+days_since_news: 11
 parent: null
 children: "['entities/opus-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 10
-inbound_links: 36
+days_since_news_subtree: 11
+inbound_links: 35
 attribution_count: 34
 attribution_last: "2026-12-12"
 top_source: "google-news"
@@ -27,7 +27,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Opus 5
 
 **類型：** model
-**狀態：** active（官方已改列 Legacy，仍可用；預設 Opus 已由 [[entities/opus-5-5|Opus 5.5]] 接手）
+**狀態：** active（Legacy）
 **領域：** 🤖 模型
 **首次出現：** 2026-07-25
 **最後更新：** 2026-12-19
@@ -283,7 +283,7 @@ Opus 5 官方 2026-07-24 發布（本站 07-25 收錄，兩個日期都會看到
 
 ### 2026-08（08-20 以前；總結，原始條目已移出）
 
-- **社群觀感三則（08-07、08-13、08-20）**：皆單一週熱門貼文、無量化數字——08-07 作者讀完 reasoning trace 後改變看法，轉折方向原文截斷不可考；08-13 稱依官方建議調整全域 CLAUDE.md 仍難用；08-20 標題稱出現讓 Opus 不再是必要依賴的證據，原文取不到，已放棄追查。
+- **社群觀感三則（08-07、08-13、08-20）**：皆單一週熱門貼文、無量化數字——08-07 作者讀完 reasoning trace 後改變看法，轉折方向貼文未載；08-13 稱依官方建議調整全域 CLAUDE.md 仍難用；08-20 標題稱出現讓 Opus 不再是必要依賴的證據，內文未載。
 - **WebFetch 捏造統計（08-08）**：單一使用者回報 Opus 5 以 WebFetch 研究時產出看似真實的假統計與引述，無案例引文，至今未見第二人複現（單一回報）。
 - **SitePoint 評測不採信（08-11）**：2026-09-07 查證，該文的 context 上限、牌價與發布年份皆與官方不符。
 - **八月風險報告（08-14）**：揭露未發布的「Model 2」，官方稱無釋出更強模型的計畫；對齊疑慮見 [[topics/ai-agent-safety]]。
@@ -295,5 +295,5 @@ Opus 5 官方 2026-07-24 發布（本站 07-25 收錄，兩個日期都會看到
 - **媒體「tops」標題屬實（07-26）**：2026-08-10 查證，Artificial Analysis Intelligence Index Opus 5 為 60.7%、Fable 5 為 59.9%。
 - **定價兩說皆成立（07-26）**：「與 4.8 同價」與「Fable 5 的一半」指同一組 $5／$25（見 [[entities/pricing]]）；MineBench 差異討論測 3D voxel 推理，不採信。
 - **effort「非單調」說法證偽（07-29）**：2026-08-08 官方文件明載額外 effort 的轉換可靠度高於歷代 Opus，比對見 [[topics/model-comparison]]。
-- **社群觀感（07-24、07-30）**：單一貼文，無量化；07-30 原文截斷，已放棄追查。
+- **社群觀感（07-24、07-30）**：單一貼文，無量化；07-30 一則內文未載。
 - 原始條目見 [[entities/opus-5-archive#2026-07]]

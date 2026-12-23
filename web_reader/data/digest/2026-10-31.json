@@ -441,7 +441,7 @@
       "count": 8
     }
   ],
-  "preview": "Claude Code：v2.1.316 新增 CLAUDE_CODE_DISABLE_ULTRATHINK：設定後 ultrathink 關鍵字不再觸發額外思考；Claude apps gateway 另加群組共用的每月預算池。",
+  "preview": "Anthropic 向 Game Developer 證實已更新 Opus 5.5，引導 Claude Code 不去「重現他人的特定遊戲」；X 用戶 Chasm 發現這條規則約在 10/27 以伺服器下發的設定 `tengu_heron_brook` 推送，Tom's Hardware 則彙整多位使用者回報，連開發者",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-31",

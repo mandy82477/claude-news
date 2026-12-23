@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-12-19"
 last_news_update: "2026-11-29"
 status_main: "active"
-days_since_news: 23
+days_since_news: 24
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 23
+days_since_news_subtree: 24
 inbound_links: 4
 attribution_count: 3
 attribution_last: "2026-11-29"
@@ -39,12 +39,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > **今日動態**（2026-11-29）
 > - **Claude Code 應用案例**：用 Claude Code 分析 31 份美國聯邦政府資料集，建構一份「文明尺度」美國地圖，BigGo Finance 等至少 2 媒體同日報導（僅標題可用）
-> - **職務說明待查**：報導稱其在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與他現任「pre-training 團隊研究員」的既定位（詳下段加入 Anthropic 查證）是否一致待查
-
-> **加入 Anthropic 已確認**（2026-05-19，2026-08-13 查證）
-> Karpathy 於 2026-05-19 本人在 X 宣布加入 Anthropic，進入 Nick Joseph 領導的 pre-training 團隊，並將籌組以 Claude 加速 pre-training 研究的新團隊；TechCrunch、CNBC、Axios 同日獨立報導。原文：「I've joined Anthropic. I think the next few years at the frontier of LLMs will be especially formative.」
-> **Claude Opus 建構 3D 場景已查實**（2026-08-02，2026-09-20 查證）
-> Karpathy 本人於 X 發文：給 Claude Opus《魔戒》開場段落與大量 token 預算，要求以 Three.js 呈現，模型耗時約兩小時、寫出約 5,500 行程式碼、成本約 10 美元；他將此類測試定位為「vibe checks」而非「hard benchmarks」（"None of this produces hard benchmarks. They're vibe checks."），[The Decoder](https://the-decoder.com/unicorn-pelican-middle-earth-openai-co-founder-karpathy-is-looking-for-the-next-ai-vibe-test/) 等多家具名媒體同日獨立報導同一 X 貼文。
+> - **職務說明待查**：報導稱其在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與他現任「pre-training 團隊研究員」的定位（加入經過見現況）是否一致待查
 
 ---
 
@@ -83,13 +78,14 @@ Andrej Karpathy 為知名 AI 研究者，已於 2026-05-19 加入 Anthropic pre-
 - [[news/2026-11-29]]（Claude Code 分析 31 份聯邦資料集建構美國地圖）；🔎 **查無官方**（標 2026-11-29｜查 pre-training 團隊、Nacionale｜複 2027-01-02）｜**職務說明**：官方未載，詳見下方「職務說明起疑」條
 - [[news/2026-05-17]]（CLAUDE.md 維護討論首次引用）
 - [[news/2026-05-22]]（engramx 工具引用 Karpathy 加入 Anthropic 後的規則）
-- [[news/2026-08-02]]（Karpathy 本人 X 貼文，Claude Opus 3D 建構案例；已查實，見上方 callout）
+- [[news/2026-08-02]]（Karpathy 本人 X 貼文，Claude Opus 3D 建構案例；已查實，見歷史記錄 08-02）
 
 ## 歷史記錄
 
 - 🔎 **查無官方**（標 2026-11-29｜查 pre-training 團隊、Nacionale｜複 2027-01-02）｜**職務說明起疑**：Nacionale 稱其帶領以 Claude 加速 AI 訓練的團隊，與「pre-training 研究員」是否一致未見確認；12-19 官方站無任職公告
 - 2026-11-29：以 Claude Code 分析美國 31 份聯邦政府資料集，建構一份「文明尺度」美國地圖（BigGo Finance 等至少 2 媒體同日報導，僅標題可用）
-- 2026-08-02：Karpathy 本人於 X 發文，以 Claude Opus 建構 3D《魔戒》（Lord of the Rings）場景為例（Three.js、約 5,500 行程式碼、成本約 10 美元），並將此類測試定位為「vibe checks」而非「hard benchmarks」（已查實，2026-09-20 查證，見上方 callout）
+- 2026-08-02：本人於 X 發文，讓 Claude Opus 用 Three.js 建構 3D《魔戒》場景（約兩小時、約 5,500 行、約 10 美元），稱這類測試是「vibe checks」而非「hard benchmarks」（2026-09-20 查證，[The Decoder](https://the-decoder.com/unicorn-pelican-middle-earth-openai-co-founder-karpathy-is-looking-for-the-next-ai-vibe-test/)）
 - **Eureka Labs 為「暫停」而非解散**（2026-05-29 首見疑問，2026-09-02 查證）：Karpathy 於 2026-05-19 加入 Anthropic pre-training 團隊時暫停（pause）Eureka Labs 營運，本人表示「對教育仍深具熱情，計畫日後恢復」（"remain deeply passionate about education and plan to resume my work on it in time"）——先前社群「已解散」推測不成立（[Let's Data Science](https://letsdatascience.com/blog/karpathy-joins-anthropic-pretraining-team-may-19-2026)、[StartupHub](https://www.startuphub.ai/ai-news/ai-figures/2026/figure-andrej-karpathy-anthropic-pretraining-2026-05-31)，查證日 2026-09-02）。
+- 2026-05-19：本人在 X 宣布「I've joined Anthropic」，進入 Nick Joseph 領導的 pre-training 團隊，並將籌組以 Claude 加速 pre-training 研究的新團隊；TechCrunch、CNBC、Axios 同日報導（2026-08-13 查證）
 - 2026-05-22：engramx 作者在 Reddit 引用「Karpathy 剛加入 Anthropic 後發表的 CLAUDE.md 四條規則」；最小必要 context 原則成為費用控管社群共識依據
 - 2026-05-17：HN 討論 CLAUDE.md 維護效益時提及「Karpathy 等知名開發者積極公開自己的設定」

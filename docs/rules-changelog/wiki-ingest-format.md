@@ -99,3 +99,7 @@
 **程式已在擋、條文收短的：** 階層形狀（扁平放置、領域繼承、index 投影、archive 掛父）由 `scripts/check_hierarchy.py` 看守，五條收成一條；懸置標記的符號與類別詞對應、探針長度與過寬詞、`⟨Q-nn⟩` 對帳由 `scripts/check_pending_markers.py` 看守，條文留寫法、不再逐項寫「會被擋下」。
 
 **字數：** `page-lifecycle.md` 15,994 → 約 13,000；`daily-contracts.md` 11,875 → 10,428；`page-templates.md` 11,297 → 10,296。後兩份大半是模板、欄位表與字面值契約（記者與腳本都照著用），沒有程式看守的寫法規定又只住這裡，所以砍得少。
+
+## 2026-12-22（蒸餾：登記頁由腳本判，不等核准）
+
+`.claude/reporter-rules/page-lifecycle.md`「節奏與角色」原為「記者提案、主編核過三條例外後執行」。社群線連五輪「提案 22～47 個、已執行 0 個」，改成：登記在 `scripts/check_distill_backlog.py` 的頁由腳本判例外並逐字搬，月份標題留原頁、不另寫時段總結；其餘頁維持原流程，想免核准就登記進腳本。經過與數字見 `docs/rules-changelog/reporter-community.md` 同日段。本檔條文因此多約 540 字，換掉的是社群兩份規則裡的例外判斷條文。

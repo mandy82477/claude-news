@@ -3,14 +3,14 @@ page: "topics/competitor-landscape-archive"
 kind: "topic"
 status: "resolved（封存頁）"
 domain: "💼 商業"
-last_updated: "2026-12-12"
+last_updated: "2026-12-22"
 last_news_update: "2026-05-23"
 status_main: "resolved"
-days_since_news: 213
+days_since_news: 214
 parent: "topics/competitor-landscape"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 213
+days_since_news_subtree: 214
 inbound_links: 0
 attribution_count: 0
 attribution_last: null
@@ -29,7 +29,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/competitor-landscape]]
 **開始日期：** 2026-04-24
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-22
 **最後新聞更新：** 2026-05-23
 
 > **原始條目封存**（2026-09-04）
@@ -178,7 +178,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-08-01
 - **Supabase Evals**：MarkTechPost 報導 Supabase 推出開源評測套件，以真實任務對 Claude Code、Codex、OpenCode 評分（Google News/MarkTechPost）
-- **OpenAI**：quasa.io 彙整已公開的程式碼測試結果比較 Claude Code 與 Codex，數字見「查證快照」（Google News/quasa.io）
+- **OpenAI**：quasa.io 彙整已公開的程式碼測試結果比較 Claude Code 與 Codex，數字見本頁末 [[#查證快照（2026-08-13）]]（Google News/quasa.io）
 
 ## 2026-07
 
@@ -405,6 +405,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-04-24
 - **Anthropic CPO Mike Krieger 辭去 Figma 董事會**：暗示 Opus 4.7 將內建設計工具，可能直接與 Figma 競爭
+
+## 查證快照（2026-08-13）
+
+> 2026-08-13 那一天查到的 Claude Code 對 Codex 頭對頭數字，之後沒有再更新；最新排名見 [[topics/model-task-leaderboard]]。不同基準測不同能力面向，沒有單一結論。
+
+- Supabase Evals：Build 階段 Opus 5／Kimi K3 均 100%；Sonnet 5 經 skills 輔助由 78% 升到 100%、GPT-5.6 Sol 由 89% 升到 100%（[supabase.com](https://supabase.com/blog/introducing-supabase-evals)）。
+- SWE-bench Verified：兩者持平約 88.6–88.7%，Opus 5 發布後 Claude 升至 97.0%（quasa.io 彙整）。
+- SWE-bench Pro：Claude Opus 4.8 領先，69.2% 對 58.6%（quasa.io 彙整）。
+- Terminal-Bench：Codex 領先，82.7% 對 69.4%（quasa.io 彙整）。
+- 浙江大學團隊的 Qiushi Engine 在 ResearchClawBench 自主研究排行榜奪冠，Open Science Desktop 第二、Claude Code 第三（[SCMP](https://www.scmp.com/news/china/science/article/3361370/chinese-ai-agent-outperforms-anthropics-claude-code-autonomous-research)，2026-07-22）。
 
 ## 相關實體
 

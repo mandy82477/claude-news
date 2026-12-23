@@ -28,3 +28,11 @@ weekly-report 契約表的右欄指著 `check_weekly_ledger.py` 已改名的 `HE
 ## 2026-12-22（字數預算擴及全部規則檔）
 
 日報、wiki ingest、記者、lint、雲端手冊六組規則同日瘦身（各組沿革檔有「規則瘦身」段），92 個規則檔合計 37.3 萬字 → 32.8 萬字。`docs/rule-budget.json` 改為登記全部 92 檔，上限取瘦身後字數加一成；`scripts/check_rule_budget.py` 另擋「範圍內的規則檔沒登記」。先前週報沿革裡寫的字數是 `wc -m` 在這台機器上回的位元組數，實際字元數約為其四到五成；本表一律用 Python 字元數。
+
+## 2026-12-23（部門檢討後的整合）
+
+九個部門各派兩位記者（讀者代言人、守門人）檢討版面與內容，主編逐項裁決後分十一組實作。共同病因與週報那次相同：規則只規定東西怎麼進來，退場與核對靠人記得做。這次的做法是把退場與上限交給程式——新增八支檢查並掛進 `scripts/run_tests.py`：`scripts/check_safety_pages.py`、`scripts/check_known_issues_stale.py`、`scripts/check_distill_backlog.py`、`scripts/check_devpractice_guide.py`、`scripts/check_competitor_page.py`、`scripts/check_market_pages.py`、`scripts/market_archive.py`、`scripts/check_model_comparison.py`。各部門的條文變動寫在各自的沿革檔。
+
+規則總字數 328,170 → 322,280。變短的五個檔（`.claude/reporter-rules/commercial/pages.md`、`.claude/reporter-rules/models/pages.md` 等）在 `docs/rule-budget.json` 的上限同步調低；功能、人物、投資三組的規則因為要寫新檢查的用法而淨增，仍在上限內。
+
+整合時由主編處理的跨組事項：人物規則「只有標題不算實質更新」與 `scripts/build_reader_digest.py` 的當日 callout 涵蓋檢查會相撞，改成只有標題的條目不報來源歸因、不動「最後新聞更新」；`.claude/skills/wiki-lint-sweeps/references/sweeps.md` 與 `.claude/agents/wiki-reporter-safety-policy.md` 仍寫著已刪除的滿載、補位與攻防紀錄，已對齊。

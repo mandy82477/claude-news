@@ -320,6 +320,74 @@ def attributed_urls(target_date: str, ledger: Path = ATTRIBUTION) -> set[str]:
     return urls
 
 
+# ── 官方變更漏站 ──────────────────────────────────────────────────────────────
+# news/ 的 🔧 技術更新、💰 付費方案兩區不上站（使用者 2026-09-12 裁決），讀者只看得到被記者
+# 寫進 wiki 的那些。官方公告的破壞性變更若沒有任何頁收，就從網站上整則消失、沒有人知道
+# （12-22「Opus 5.6 預設要求資料保留，ZDR 帳號直接回錯誤」：歸因帳本登記了頁，頁上卻沒有）。
+# 所以這裡不信帳本，只看 wiki 正文與既有日報裡找不找得到。
+NEWS_OFFICIAL_H3 = ("### 🔧 技術更新", "### 💰 付費方案動態")
+# 只查官方一手來源：媒體與社群貼文記者本來就可以判斷不收，點名它們只會讓 WARN 沒人看
+OFFICIAL_HOST_RE = re.compile(
+    r"^https?://(?:[\w-]+\.)*(?:claude\.com|anthropic\.com|claude\.ai)/"
+    r"|^https?://github\.com/anthropics/"
+    r"|^https?://www\.npmjs\.com/package/@anthropic-ai/")
+# 不是讀者頁的 wiki 檔：log 是流水帳（什麼 URL 都可能出現）、其餘是內規與內部帳
+WIKI_NON_READER = {"log.md", "index.md", "CLAUDE.md", "metrics.md", "reader-notes.md"}
+TITLE_ID_RE = re.compile(r"\d+\.\d+\.\d+|#\d{3,}|CVE-\d{4}-\d+")
+BACKTICK_RE = re.compile(r"`([^`]+)`")
+
+
+def wiki_reader_text(wiki_dir: Path) -> str:
+    return "\n".join(f.read_text(encoding="utf-8-sig") for f in sorted(wiki_dir.rglob("*.md"))
+                     if f.name not in WIKI_NON_READER and "_views" not in f.parts)
+
+
+def official_stories(news_md: str) -> list[dict]:
+    """news/ 日報 🔧、💰 兩區裡連到官方一手來源的條目 → [{title, url, body}]。"""
+    out: list[dict] = []
+    inside, cur = False, None
+    for l in news_md.splitlines():
+        if NEWS_H3_RE.match(l):
+            inside, cur = l.strip() in NEWS_OFFICIAL_H3, None
+            continue
+        if not inside:
+            continue
+        m = NEWS_TOP_TITLE_RE.match(l.strip())
+        if m:
+            cur = {"title": m.group(1), "url": m.group(2), "body": ""} if OFFICIAL_HOST_RE.match(m.group(2)) else None
+            if cur:
+                out.append(cur)
+        elif cur and l.strip() and not NEWS_TOP_SOURCE_RE.match(l.strip()):
+            cur["body"] += l.strip()
+    return out
+
+
+def story_in_text(story: dict, text: str) -> bool:
+    """這則有沒有被寫進去。三種證據任一成立就算有：
+    1. 來源連結出現在正文；
+    2. 標題帶版本號／issue 號／CVE 編號，且全部出現在正文（發版公告、旗標清單這類條目，
+       頁面常引別的連結但一定寫版本號）；
+    3. 內文用反引號標出的識別字（參數名、旗標、指令）全部出現在正文——至少兩個，
+       或單一個但夠長（12 字元以上），免得一個 `claude-code` 就算數。
+    沒有連結命中、也沒有識別字可比的條目算沒收：寧可多點名一則官方公告，不要漏。"""
+    url = story["url"].rstrip("/")
+    if url in text or url.removesuffix(".md") in text:
+        return True
+    ids = set(TITLE_ID_RE.findall(story["title"]))
+    if ids and all(i in text for i in ids):
+        return True
+    ticks = {t.strip().rstrip("*_") for t in BACKTICK_RE.findall(story["body"])}
+    ticks = {t for t in ticks if len(t) >= 12 or (len(t) >= 5 and re.search(r"[_./:\-\d]|[a-z][A-Z]", t))}
+    if ticks and (len(ticks) >= 2 or max(map(len, ticks)) >= 12):
+        return all(t in text for t in ticks)
+    return False
+
+
+def official_gaps(news_md: str, text: str) -> list[str]:
+    return [f"官方變更沒有任何 wiki 頁收（🔧／💰 區不上站，讀者看不到這則）：{s['title'][:60]}｜{s['url']}"
+            for s in official_stories(news_md) if not story_in_text(s, text)]
+
+
 PAGE_HEADING_RE = re.compile(r"^###\s+\[\[([^\]|]+?)(?:\|([^\]]*))?\]\]\s*$")
 
 
@@ -401,6 +469,8 @@ def generate(target_date: str, wiki_dir: Path = WIKI_DIR, news_dir: Path = NEWS_
             urls = MD_URL_RE.findall(l)
             if urls and not any(u in attributed or u in today_raw for u in urls):
                 warnings.append(f"聚焦第 {n} 條的來源既不在當日歸因帳本、也未出現在今日更新的頁——記者可能漏收：{l[:60]}…")
+        warnings.extend(official_gaps(news_f.read_text(encoding="utf-8"),
+                                      wiki_reader_text(wiki_dir) + "\n" + (existing or "")))
     warnings.extend(coverage_gaps(target_date, wiki_dir)[0])
     text = render(target_date, sections, focus_lines, top_stories)
     return text, sum(len(v) for v in sections.values()), warnings

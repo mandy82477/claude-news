@@ -143,7 +143,9 @@
       "time": "09/24 18:50",
       "sentiment": "",
       "body": "Gizmodo 指出 Anthropic 目前仍無法完整說明 Claude 發現的類 CRISPR 酶系統能做到什麼；New Scientist 同日以專家觀點指出，這項發現充其量只是「另一款基因編輯工具」，對其科學意義持審慎態度。",
-      "focusTags": [],
+      "focusTags": [
+        "[持續追蹤]"
+      ],
       "sedimented": [
         {
           "id": "claude-science",
@@ -309,6 +311,18 @@
       "ref_names": [
         "GitHub"
       ]
+    },
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 09-24）Claude 發現的類 CRISPR 酶系統今日多家媒體跟進：New Scientist 專家示警「充其量只是另一款基因編輯工具」，Gizmodo 並指出 Anthropic 目前仍無法完整說明這套系統的能力範圍。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnhVQy1oRzVGTXRjUDlvVkQ4cGlTN1FuRG9ZN3FPakI1SnY5SEM3aUtrMnJ0d1FFRldla0d2aUtjczJ2OW5mUUtuWFpKc2lkMjJmWWNfY3ZVbVJDYVdTSUN3ZjgwT0NzbHBFdkRTZXBqVXptZG40N2thY3JJbllUWEFmZk4zbnM2ejNJZFMwVDE2TldsSVpadWc5SklJUEFIQTBDTUJoWnZmVWI4b3F3WTV3?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxObUtoWEd4VFl1SkZYUTc5enEyZHhicXBEZ2J0Q1BDckJjbndiR0ZoUzBtQW9WWWgtV3EtUWxKUmQ1UERuWWRkMUFwd19GZnBXakhTRG5ZUXVoSHdpamxFT1pMb1NMb3BrWFVVc014dlpnV3R4bE0zcU5QSzdoVk9wS2JyMW92VFMtNk1RUmhzTm55Y2ExYVpyTWJ4YU5jNEJVTWVMS0k1ZEhqd0pJS093ejM4cEFOclBvekE?oc=5"
+      ],
+      "ref_names": [
+        "New Scientist",
+        "Gizmodo"
+      ]
     }
   ],
   "topicRadar": [
@@ -434,7 +448,7 @@
       "count": 11
     }
   ],
-  "preview": "Claude Code：v2.1.282：新增 maxProseWidth 設定，限制寬終端機下 Claude 散文輸出的寬度（表格、程式碼區塊維持全寬）；另新增啟動通知，/status 亦有異動（官方原文截斷，細節未載）；build 另新增 8 個功能候選旗標＋2 個代號旗標，CLAUDE_CODE_OCHRE_KI",
+  "preview": "Anthropic 與 Akamai 簽下 7 年、116 億美元運算合約，Akamai 將供應 CPU 算力；Akamai 同時發出認股權證，讓 Anthropic 可以每股 111.33 美元認購、換算約 770 萬股 Akamai 普通股，Bloomberg、WSJ、Investor's Business Dai",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-09-25",

@@ -212,14 +212,14 @@ python scripts/gen_wiki_frontmatter.py --list-signal "⚠️ 高引用但停滯"
 
 | 頁 | 表或節 | 本步看什麼 |
 |---|---|---|
-| `wiki/topics/ai-agent-safety.md` | 攻擊面結論表（現名 `## 現在還擋不住的攻擊`） | 逐列看「最後動態」是否逾 90 天且本輪無新回報、或狀態已翻 ✅，符合即移除並在事件記錄補註記；未滿載時從四個子頁挑候選補位並移除其註記 |
+| `wiki/topics/ai-agent-safety.md` | 攻擊面結論表（現名 `## 現在還擋不住的攻擊`） | 逐列看「最後動態」是否逾 90 天且本輪無新回報、或狀態已翻 ✅，符合即移除並在事件記錄補註記；狀態 🔴 的列不適用 90 天；本表不設列數上限 |
 | 同上 | `## 三類各自走到哪` | 每個 h3 對照子頁 `## 目前結論`，答案變了才改寫 |
 | 同上 | `### 未歸類` | 有條目就依路由表分派 |
 | `wiki/topics/ai-agent-safety-prompt-injection.md` | 訊號表、自我複製階梯 | 訊號表滿載時汰除最舊者；確認導言、收斂點、「仍未有答案的」三處則數與表列數一致 |
 | `wiki/topics/ai-agent-safety-injection-defense.md` | 產品表、防法表 | 對照本週新節點，只有新做法或首次量測才改列 |
 | `wiki/topics/ai-agent-safety-cyber.md` | `## 模型網攻能力與防護` | 逐列看列首日期，逾 90 天移出；滿載時最舊者移出（只住表上的那句先寫進同日時序） |
 | 四個子頁 | `## 目前結論` | 逐條對照本週新節點，答案變了才改 |
-| `wiki/topics/anthropic-government-policy.md` | `## 現在有哪幾條線在動` | 逐列看『線』欄括號內的最後動態日期是否逾 90 天且本輪無新事實，符合即移除並在 `## 時序` 對應條目補註記；未滿載時從 `## 時序` 挑符合判準、最後動態最新者補位 |
+| `wiki/topics/anthropic-government-policy.md` | `## 現在有哪幾條線在動` | 逐列看『線』欄括號內的最後動態日期是否逾 90 天且本輪無新事實，符合即移除並在 `## 時序` 對應條目補註記；本表不設列數上限 |
 | 同上 | `## 政府動作對你的產品做了什麼` | 項數要等於上表標『會』的列數，不等即增刪 |
 
 **回報格式：**
@@ -265,7 +265,7 @@ python scripts/gen_wiki_frontmatter.py --list-signal "⚠️ 高引用但停滯"
 
 ## 5l. 模型頁世代表複查（主編親做）
 
-對 `wiki/entities/fable-5.md` 與 `wiki/entities/opus-5.md` 各跑一次。判準見 `.claude/reporter-rules/models/pages.md`「模型頁兩代對照表」「entities/opus-5 的兩張表」與「各現行模型頁共用」。
+對每個現行（Active）模型頁各跑一次。判準見 `.claude/reporter-rules/models/pages.md`「模型頁通用契約」。
 
 1. 兩頁 `## 你現在拿到的是什麼` 表上「資料截至」距今逾 60 天 → WebFetch 官方模型總覽頁重查七列並更新查證日。
 2. fable-5 `## 護欄會怎麼改寫你的請求` 三類是否仍為官方公布的三類。

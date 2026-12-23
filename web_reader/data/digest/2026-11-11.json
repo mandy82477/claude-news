@@ -454,7 +454,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code：官方文件索引（llms.txt）移除 25 頁每週頁面，最早為 Week 13（2026-03-23～27）；連過去的週報連結可能失效。11-10 的 v2.1.322 與 SDK 更新見 entities/claude-code-releases。",
+  "preview": "承昨日 Claude Meetings 與 Sheets 的發布，官方介紹文今天把整批產品講完整：Claude Whiteboards 與 Claude Sheets 以 beta 推出，原有的 Claude Dashboards 正式上線並更名為 Claude Data，三者所有付費方案都能用，HN 上這篇拿到 27",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-11-11",

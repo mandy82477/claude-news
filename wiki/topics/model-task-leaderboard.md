@@ -7,12 +7,12 @@ last_updated: "2026-12-20"
 last_news_update: "2026-08-05"
 update_freq: "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 139
+days_since_news: 140
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 139
-inbound_links: 28
+days_since_news_subtree: 140
+inbound_links: 25
 attribution_count: 0
 attribution_last: null
 top_source: null
@@ -53,8 +53,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 你想做的任務 | 本週前三名 | 資料日期 | 榜單 |
 |---|---|---|---|
 | [寫 code（agent 解 issue）](#eval-swebench) | Claude Fable 5（95.0%）> Claude Mythos Preview（93.9%）> Ember-1（92.2%）（Verified 子集，廠商自報；與 12-12 同序同分） | 12-20（頁面自標） | [llm-stats SWE-bench](https://llm-stats.com/benchmarks/swe-bench-verified) |
-| [寫文案、聊天、翻譯](#eval-lmarena) | GPT-6.3 Astra Max（1550）> Gemini 4 Carbon（1527）> Gemini 4 Argon（1523）（首位換人） | 12-18（頁面自標） | [Text Arena](https://arena.ai/leaderboard/text) |
 | [做網頁／前端](#eval-webdev) | GPT-6.3 Astra Max（1942）> Claude Opus 5.5 Max（1819）> Claude Fable 5.2 xHigh（1818）（與 12-12 同序，首位領先拉大） | 12-18（頁面自標） | [WebDev Arena](https://arena.ai/leaderboard/code/webdev) |
+| [寫文案、聊天、翻譯](#eval-lmarena) | GPT-6.3 Astra Max（1550）> Gemini 4 Carbon（1527）> Gemini 4 Argon（1523）（首位換人） | 12-18（頁面自標） | [Text Arena](https://arena.ai/leaderboard/text) |
 | [畫圖（文生圖）](#eval-image) | GPT Image 2.6 Sunburst max（1266）> GPT Image 2.6 Flare max（1228）> GPT Image 2.5 Sunburst max（1227）（與 12-12 同序同分） | 榜頁未標日期（本次 12-20 抓取） | [AA 圖像榜](https://artificialanalysis.ai/image/leaderboard/text-to-image) |
 | [改圖（圖像編輯）](#eval-imageedit) | MAI-Image-2.7（1218）> GPT Image 2.6 Sunburst max（1211）> GPT Image 2.6 Flare max（1207）（與 12-12 同序） | 榜頁未標日期（本次 12-20 抓取） | [AA 編輯榜](https://artificialanalysis.ai/image/leaderboard/editing) |
 | [生成影片](#eval-video) | Muse Video 2 720p（1260）> PixVerse V7（1209）> HappyWan（1197）（前三名全換） | 榜頁未標日期（本次 12-20 抓取） | [AA 影片榜](https://artificialanalysis.ai/video/leaderboard/text-to-video) |

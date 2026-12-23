@@ -508,7 +508,7 @@
       "count": 12
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增已知問題／功能請求：tmux 內終端機渲染錯亂，疊字覆蓋先前輸出（#29937，30 則留言、72 個讚；🔌 組）、功能請求：skills 目錄支援子資料夾分層（#10238，55 則留言、168 個讚；🧠 組）、功能請求：把 Claude.ai 對話上下文",
+  "preview": "多家資安媒體揭露 Claude Code「是，並不要再問」（Don't Ask Again）選項可能讓密碼與 API 金鑰外洩到公開 GitHub 倉庫：GBHackers 清查出 1,994 個倉庫中藏有 2,539 組外洩密鑰，The Hacker News 另指外洩檔案出現在 1,122 份公開複本裡；習慣用這個",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-11-07",

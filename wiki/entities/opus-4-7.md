@@ -2,17 +2,17 @@
 page: "entities/opus-4-7"
 kind: "entity"
 type: "model"
-status: "active（Legacy，仍可呼叫）"
+status: "active（Legacy）"
 domain: "🤖 模型"
 last_updated: "2026-10-03"
 last_news_update: "2026-08-27"
 status_main: "active"
-days_since_news: 117
+days_since_news: 118
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 117
-inbound_links: 12
+days_since_news_subtree: 118
+inbound_links: 11
 attribution_count: 5
 attribution_last: "2026-08-27"
 top_source: "google-news"
@@ -27,7 +27,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Opus 4.7
 
 **類型：** model
-**狀態：** active（Legacy，仍可呼叫）
+**狀態：** active（Legacy）
 **領域：** 🤖 模型
 **首次出現：** 2026-04-24
 **最後更新：** 2026-10-03

@@ -563,7 +563,7 @@
       "count": 12
     }
   ],
-  "preview": "Claude Code：v2.1.294 修正 prompt／agent hook 寫成自然語言指示（如「封鎖做 X 的指令」）時擋不住該指令的漏洞，並改善 Stop／SubagentStop 上 prompt hook 的行為。",
+  "preview": "Anthropic 發布 Claude Haiku 5.5，官方稱是目前最快、最具成本效益的小型模型，平均執行成本比 Haiku 4.5 低約 75%；VentureBeat 報導其 API 定價降幅達 90%、已可與 GPT-6 Luna 看齊（兩個百分比口徑不同，以官方頁面為準），AWS、GitHub Copilo",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-08",

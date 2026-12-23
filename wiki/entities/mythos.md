@@ -2,17 +2,17 @@
 page: "entities/mythos"
 kind: "entity"
 type: "model"
-status: "active（出口管制解除，2026-07-01 起全球恢復存取；5.2 已於 2026-11-09 發布，維持信任機構限定存取，未轉為全面公開）"
+status: "active"
 domain: "🤖 模型"
 last_updated: "2026-12-19"
 last_news_update: "2026-12-18"
 status_main: "active"
-days_since_news: 4
+days_since_news: 5
 parent: null
 children: "['entities/mythos-archive']"
 page_role: "hub"
-days_since_news_subtree: 4
-inbound_links: 51
+days_since_news_subtree: 5
+inbound_links: 50
 attribution_count: 51
 attribution_last: "2026-12-18"
 top_source: "google-news"
@@ -27,7 +27,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Mythos
 
 **類型：** model
-**狀態：** active（出口管制解除，2026-07-01 起全球恢復存取；5.2 已於 2026-11-09 發布，維持信任機構限定存取，未轉為全面公開）
+**狀態：** active
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
 **最後更新：** 2026-12-19
@@ -47,23 +47,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 出口管制已於 2026-06-30 宣布解除、07-01 起全球恢復存取，Mythos 5 可用範圍從機構白名單擴大為全球一般用戶，交換條件為 Anthropic 承諾主動偵測安全風險、配合標準協議、通報惡意活動（天數口徑見 [[topics/anthropic-government-policy]]，完整經過見下方「時序」）。
 
 Claude Mythos 是 Anthropic 的高能力 AI 模型家族，已確認具備**自主發現並武器化軟體漏洞、生成可執行 exploit** 的能力，是 AI 安全領域的重大里程碑。2026-06-09 起分為兩個版本：**Claude Fable 5**（以 Mythos 架構為核心、附加安全護欄的公開版，史上首款向大眾開放的 Mythos 級模型，見 [[entities/fable-5]]）與 **Claude Mythos 5**（無護欄完整版，僅限信任機構存取）。**2026-09-01 迭代至 5.1 版，2026-11-09 再迭代至 5.2 版**——Fable 5.2 GA、Mythos 5.2 維持信任機構限定存取（見上方「現況」），存取模式的區隔自 2026-06-09 起未變。
-
----
-
-## 下一代模型訊號
-
-Mythos 5.1 之後的下一代模型，目前只有一筆官方證實，其餘為單一來源傳聞。
-
-| 訊號 | 來源層級 | 官方證實與否 | 複查日 |
-|---|---|---|---|
-| 未命名內部模型，能力高於 Mythos 5.1（詳見下方時序 10-23） | Anthropic 研究文（一手） | 已證實；型號、時程未載 | 無需複查 |
-| 更懂使用者意圖的新模型（[[entities/fable-5]]） | The Information（付費牆，單一來源） | 查無官方（12-19 複查） | 2027-01-16 |
-| Anthropic 準備發布 Mythos 5.5（11-02）| TestingCatalog（僅標題） | 🔎 查無官方 ⟨Q-01⟩ | 2026-12-26 |
-
-**懸置細節**
-- ⟨Q-01⟩ 🔎 **查無官方**（標 2026-11-07｜查 Claude Mythos 5.5、TestingCatalog｜複 2026-12-26）：TestingCatalog 11-01 稱準備發布 Mythos 5.5；11-22 查 [anthropic.com/news](https://www.anthropic.com/news)，最新 Mythos 公告為 11-09 的 5.2，無 5.5。
-- 12-12 複查 [anthropic.com/news](https://www.anthropic.com/news)（11-09 後無新 Mythos 公告）與[模型總覽](https://platform.claude.com/docs/en/models/overview)（Mythos 僅列 5.2／5.1／5），仍無 5.5。
-  - 來源：[Google News/TestingCatalog](https://news.google.com/rss/articles/CBMijgFBVV95cUxNczIyQkU5ZzFYU2RPU0dZODhTNzNFd3ZfNTV4eTlJYzR6akVTVmhUM21sbzFQQnNaOVZBd2RhUnlOZXA1UFJ0X0NUbnEwWnNjX3lzUFN5WDJueE44MkJodVZRRHlncHBrQ2E2cGl0bmQyMzhKRW1nb3lMaDRxUnNXYlA4LUw1RWlSbHNEZmxn?oc=5)
 
 ---
 
@@ -94,6 +77,23 @@ Mythos 5.1 之後的下一代模型，目前只有一筆官方證實，其餘為
 **資安雙重性（IEEE Spectrum）：**
 - 防禦端：大幅加速漏洞發現與修補
 - 攻擊端：若落入惡意行為者，可自動化生成高品質 exploit
+
+---
+
+## 下一代模型訊號
+
+Mythos 5.1 之後的下一代模型，目前只有一筆官方證實，其餘為單一來源傳聞。
+
+| 訊號 | 來源層級 | 官方證實與否 | 複查日 |
+|---|---|---|---|
+| 未命名內部模型，能力高於 Mythos 5.1（詳見下方時序 10-23） | Anthropic 研究文（一手） | 已證實；型號、時程未載 | 無需複查 |
+| 更懂使用者意圖的新模型（[[entities/fable-5]]） | The Information（付費牆，單一來源） | 查無官方（12-19 複查） | 2027-01-16 |
+| Anthropic 準備發布 Mythos 5.5（11-02）| TestingCatalog（僅標題） | 🔎 查無官方 ⟨Q-01⟩ | 2026-12-26 |
+
+**懸置細節**
+- ⟨Q-01⟩ 🔎 **查無官方**（標 2026-11-07｜查 Claude Mythos 5.5、TestingCatalog｜複 2026-12-26）：TestingCatalog 11-01 稱準備發布 Mythos 5.5；11-22 查 [anthropic.com/news](https://www.anthropic.com/news)，最新 Mythos 公告為 11-09 的 5.2，無 5.5。
+- 12-12 複查 [anthropic.com/news](https://www.anthropic.com/news)（11-09 後無新 Mythos 公告）與[模型總覽](https://platform.claude.com/docs/en/models/overview)（Mythos 僅列 5.2／5.1／5），仍無 5.5。
+  - 來源：[Google News/TestingCatalog](https://news.google.com/rss/articles/CBMijgFBVV95cUxNczIyQkU5ZzFYU2RPU0dZODhTNzNFd3ZfNTV4eTlJYzR6akVTVmhUM21sbzFQQnNaOVZBd2RhUnlOZXA1UFJ0X0NUbnEwWnNjX3lzUFN5WDJueE44MkJodVZRRHlncHBrQ2E2cGl0bmQyMzhKRW1nb3lMaDRxUnNXYlA4LUw1RWlSbHNEZmxn?oc=5)
 
 ---
 

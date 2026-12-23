@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-10-04"
 last_news_update: "2026-09-02"
 status_main: "active"
-days_since_news: 111
+days_since_news: 112
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 111
+days_since_news_subtree: 112
 inbound_links: 7
 attribution_count: 2
 attribution_last: "2026-09-02"
@@ -37,9 +37,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-10-04
 **最後新聞更新：** 2026-09-02
 
-> **加入 Anthropic 已確認**（2026-07-13，2026-09-20 查證）
-> Blomfield 本人於 X 發文證實：「I'm taking a leave of absence from YC to join Anthropic. I'll be working with [@NotTomBrown] on the compute team.」自 Y Combinator 一般合夥人職位請假，加入 Anthropic compute 團隊，職稱為 Member of Technical Staff，與共同創辦人 Tom Brown（[[entities/tom-brown]]）共事；[Yahoo Tech](https://tech.yahoo.com/ai/claude/articles/anthropics-latest-big-name-hire-094131924.html)、[FinTech Futures](https://www.fintechfutures.com/job-cuts-new-hires/former-monzo-ceo-tom-blomfield-joins-anthropic) 等多家具名媒體同日獨立報導並引述同一 X 貼文。
-
 > **最新表態**（2026-09-02）
 > Business Insider 引述 Blomfield 談 Anthropic 新同事為「hyper-earnest group of meganerds」且「缺乏自我中心」。
 
@@ -47,7 +44,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-2026-07-13，Tom Blomfield（Monzo、GoCardless 共同創辦人，前 Y Combinator 一般合夥人）本人於 X 宣布請假加入 Anthropic compute 團隊，職稱 Member of Technical Staff，與 Tom Brown 共事（見上方查證），Business Insider 等同日報導。[[topics/ai-talent-flow]] 將此案定性為「跨界執行層人才，非典型 AI 實驗室流動」，並與同期加入的 [[entities/teresa-carlson|Teresa Carlson]] 並陳觀察；[[topics/anthropic-business]] 同步記錄此人事動態。
+2026-07-13，Tom Blomfield（Monzo、GoCardless 共同創辦人，前 Y Combinator 一般合夥人）本人於 X 宣布請假加入 Anthropic compute 團隊，職稱 Member of Technical Staff，與 Tom Brown 共事（原話見歷史記錄），Business Insider 等同日報導。[[topics/ai-talent-flow]] 將此案定性為「跨界執行層人才，非典型 AI 實驗室流動」，並與同期加入的 [[entities/teresa-carlson|Teresa Carlson]] 並陳觀察；[[topics/anthropic-business]] 同步記錄此人事動態。
 
 2026-09-01，Business Insider 另文引述 Blomfield 談論 Anthropic 內部文化，稱新同事為「hyper-earnest group of meganerds（一群異常認真的超級書呆子）」且「lack of ego（缺乏自我中心）」——這是他加入 Anthropic 後首次見諸報導的公開表態，同時也是同一媒體延續早前加入報導的後續，惟仍屬單一媒體來源。
 
@@ -72,4 +69,4 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 歷史記錄
 
 - 2026-09-01：Business Insider 報導 Blomfield 形容 Anthropic 新同事為「hyper-earnest group of meganerds」且「lack of ego」（來源：Business Insider）
-- 2026-07-13：Business Insider 報導 Anthropic 新聘 Monzo 共同創辦人 Tom Blomfield，涉及 AI compute、Y Combinator 背景（查證狀態見上方標記）（來源：Business Insider）
+- 2026-07-13：本人於 X 宣布「I'm taking a leave of absence from YC to join Anthropic」，加入 compute 團隊任 Member of Technical Staff，與 [[entities/tom-brown]] 共事（2026-09-20 查證；[Yahoo Tech](https://tech.yahoo.com/ai/claude/articles/anthropics-latest-big-name-hire-094131924.html)、Business Insider 等同日報導）

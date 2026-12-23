@@ -447,6 +447,16 @@ class TestAttachReaderDigests(unittest.TestCase):
         self.assertIn("reader", d)
         self.assertEqual(d["preview"], "Claude Code：功能事實。")
 
+    def test_focus_day_keeps_first_focus_as_preview(self):
+        """有聚焦的日子，典藏摘要是聚焦第一則，不被讀者版第一頁蓋掉。"""
+        d0 = build_web.empty_digest("2026-09-13")
+        d0["focus"] = [{"tag": "[重大事件]", "text": "Anthropic 發布新模型。", "ref_urls": []}]
+        d0["preview"] = "Anthropic 發布新模型。"
+        digest_all = {"2026-09-13": d0}
+        build_web.attach_reader_digests(digest_all, {"2026-09-13": _parse(PARTIAL, "2026-09-13")})
+        self.assertIn("reader", digest_all["2026-09-13"])
+        self.assertEqual(digest_all["2026-09-13"]["preview"], "Anthropic 發布新模型。")
+
     def test_legacy_date_untouched(self):
         """改版日之前的日期沒有 daily/ 檔，digest 一字不動——歷史頁不可壞。"""
         legacy = build_web.empty_digest("2026-08-01")
@@ -540,6 +550,70 @@ class TestChecker(unittest.TestCase):
     def test_title_date_mismatch_flagged(self):
         text = "# 2026-01-01 今天 wiki 學到什麼\n\n## 🛠️ 功能\n\n### [[entities/claude-code|Claude Code]]\n\n> **最新動態**（2026-09-13）\n> 事實。\n"
         self.assertTrue(any("標題日期" in p for p in self._check(text)))
+
+
+class TestOfficialGaps(unittest.TestCase):
+    """news/ 🔧、💰 兩區不上站：官方公告沒進 wiki 就整則從網站消失，產生器要點名。
+
+    事故：12-22「Opus 5.6 預設要求資料保留，ZDR 帳號直接回錯誤」歸因帳本登記了頁，
+    頁上卻沒有這則，daily/ 與 wiki/ 都是 0 命中。
+    """
+
+    NEWS_MD = (
+        "### 📌 今日聚焦\n\n- **[重大事件]** 聚焦（[官方](https://claude.com/changelog/focus)）\n\n"
+        "### 🔧 技術更新\n\n"
+        "**[Opus requires data retention by default](https://claude.com/changelog/data-retention)**\n"
+        "ZDR 帳號若不符合資格，API 請求會直接回錯誤。\n`Claude Changelog` · 12/21 20:20 UTC\n\n"
+        "**[Thinking is always on](https://claude.com/changelog/thinking-always-on)**\n"
+        "把 `thinking.type` 設為 `between_tools` 會收到 400。\n`Claude Changelog` · 12/21 20:20 UTC\n\n"
+        "**[sdk-v1.24.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0)**\n"
+        "新增模型常數。\n`GitHub` · 12/21 20:20 UTC\n\n"
+        "**[Linked page](https://claude.com/changelog/linked/)**\n內文。\n`Claude Changelog` · 12/21 20:20 UTC\n\n"
+        "### 💰 付費方案動態\n\n"
+        "**[Cline vs Claude Code: $9.99 vs $20](https://news.google.com/rss/articles/CBMi)**\n"
+        "媒體比價文。\n`Google News` · 12/21 20:20 UTC\n\n"
+        "**[Credits now expire](https://support.claude.com/en/articles/1-credits)**\n"
+        "額度 12 個月後過期。\n`Help Center` · 12/21 20:20 UTC\n\n"
+        "### 📰 媒體報導\n\n"
+        "**[不在兩區內](https://www.anthropic.com/news/not-checked)**\n內文。\n`Anthropic` · 12/21 20:20 UTC\n"
+    )
+    WIKI = ("模型頁：5.6 上 `thinking.type` 設 `between_tools` 回 400。\n"
+            "SDK 頁：TypeScript SDK 1.24.0 新增常數。\n"
+            "某頁：（[更新公告](https://claude.com/changelog/linked)）\n")
+
+    def test_only_official_items_in_the_two_sections(self):
+        urls = [s["url"] for s in gen.official_stories(self.NEWS_MD)]
+        self.assertEqual(len(urls), 5)
+        self.assertFalse(any("news.google.com" in u or "not-checked" in u or "focus" in u for u in urls))
+
+    def test_names_only_what_wiki_lacks(self):
+        gaps = gen.official_gaps(self.NEWS_MD, self.WIKI)
+        self.assertEqual(len(gaps), 2)
+        self.assertIn("data retention", gaps[0])
+        self.assertIn("Credits now expire", gaps[1])
+
+    def test_ledger_is_not_evidence(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "wiki" / "entities").mkdir(parents=True)
+            (root / "wiki" / "entities" / "a.md").write_text(self.WIKI, encoding="utf-8")
+            (root / "wiki" / "log.md").write_text("https://claude.com/changelog/data-retention\n", encoding="utf-8")
+            (root / "news").mkdir()
+            (root / "news" / "2026-12-22.md").write_text(self.NEWS_MD, encoding="utf-8")
+            ledger = root / "attr.jsonl"
+            ledger.write_text('{"date": "2026-12-22", "page": "feature-radar", '
+                              '"item_url": "https://claude.com/changelog/data-retention"}\n', encoding="utf-8")
+            _, _, warnings = gen.generate("2026-12-22", root / "wiki", root / "news", ledger)
+        hits = [w for w in warnings if "官方變更" in w]
+        self.assertEqual(len(hits), 2)   # 帳本登記了、log 也有 URL，都不算收進讀者頁
+        self.assertTrue(any("data-retention" in w for w in hits))
+
+    def test_real_1222_names_the_zdr_item(self):
+        news = gen.NEWS_DIR / "2026-12-22.md"
+        if not news.exists():
+            self.skipTest("news/2026-12-22.md 不在")
+        stories = gen.official_stories(news.read_text(encoding="utf-8"))
+        self.assertTrue(any(s["url"].endswith("claude-opus-5-6-data-retention") for s in stories))
 
 
 if __name__ == "__main__":

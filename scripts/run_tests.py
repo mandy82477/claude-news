@@ -64,6 +64,14 @@ GATES: list[tuple[str, str]] = [
     ("check_mods.py", "本機 mod 驗證閘"),
     ("check_devpractice_state.py", "開發實務狀態檔進 git 閘"),
     ("check_rule_budget.py", "規則檔字數預算閘"),
+    ("check_safety_pages.py", "安全政策頁過期時點與結論流水帳閘"),
+    ("check_known_issues_stale.py", "已知問題逾期退場閘"),
+    ("check_distill_backlog.py", "社群頁蒸餾積壓閘"),
+    ("check_devpractice_guide.py", "實戰手冊版本號堆積閘"),
+    ("check_competitor_page.py", "競品頁上限閘"),
+    ("check_market_pages.py", "投資頁上限與開新則門檻閘"),
+    ("market_archive.py", "投資子頁封存閘"),
+    ("check_model_comparison.py", "模型比較頁世代一致閘"),
 ]
 
 

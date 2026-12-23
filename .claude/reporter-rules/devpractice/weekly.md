@@ -10,9 +10,7 @@
 
 ### 1. 手冊週更
 
-照 `.claude/reporter-rules/devpractice/pages.md`「週更動作」七步執行。候選從 `python scripts/devpractice_diff.py pending` 讀，不看日期——哪一週沒跑，這週會一起看到。**並讀 [[topics/skill-interest-watch]] 各類「本週竄升」欄**：竄升者是值得知道的第一手線索，但星數是規模不是品質，寫進正文須另有一句為什麼。
-
-**連續 2 週正文零改動** → 回報標「⚠️ 連續 2 週手冊正文零改動，建議檢討收錄判準是否過嚴」轉知主編。
+照 `.claude/reporter-rules/devpractice/pages.md`「週更動作」六步執行。候選從 `python scripts/devpractice_diff.py pending` 讀，不看日期——哪一週沒跑，這週會一起看到。**並讀 [[topics/skill-interest-watch]] 各類「本週竄升」欄**：竄升者是值得知道的第一手線索，但星數是規模不是品質，寫進正文須另有一句為什麼。
 
 ### 2. coding 跨頁對帳
 

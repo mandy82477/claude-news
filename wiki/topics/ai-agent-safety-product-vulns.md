@@ -6,18 +6,18 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-21"
 last_news_update: "2026-12-21"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 32
 attribution_count: 97
 attribution_last: "2026-12-21"
 top_source: "google-news"
 pending_count: 29
-pending_overdue: 9
-pending_next_review: "2026-12-23"
+pending_overdue: 10
+pending_next_review: "2026-12-26"
 pending_signalled: 2
 staleness_exempt: null
 signal: "健康"
@@ -51,18 +51,18 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 ## 目前結論
 
 - **升到 stable 就躲得掉的**：`bash -c` 包住的危險 `rm`（2.1.288 修；2026-10-30 npm stable 是 2.1.308）、`autoAllowBashIfSandboxed` 失效（v2.1.139 起已修）、SneakPeek 預覽窗格（Desktop 1.30096.1）、MCP Python SDK 帳號劫持（1.30.0／2.2.0）。
+  - 另一件要升的不是 Claude Code：Vite 開發伺服器漏洞（CVE-2026-140097，CVSS 9.1，已列 CISA KEV）被用來竊取 Claude Code、Codex 登入憑證，只有開發伺服器對網路開放才會中，修補版 6.4.6／7.3.8／8.1.7／8.2.6／8.3.7（12-14 披露，12-20 查證）。
 - **升版也還開著的**：`.git` 第二變體（至 2.1.252 未修）、email 進 prompt 外流（#81138，未回應）；User-Agent 夾帶 email（#78431／#107757）v2.1.317 起改為送出前詢問，穩定版 2.1.311 仍無此檢查。
+  - 升版擋不住的還有三種騙你自己動手的入口，第一種是偽造的 Claude Code 外掛（487 個 GitHub repo，12-03 確認並分類為木馬）。
+  - 第二、三種：GitHub Issues 留言偽裝成「修復方法」誘導執行夾帶 PowerShell 惡意程式的指令（12-20，維護者已隱藏留言並提醒）、Bing 搜尋結果裡偽裝成 Claude Code／Codex 安裝頁的惡意網站（12-21，單一來源，規模與網域未附）。
+  - Linux 漏洞可從 Claude Cowork 沙箱逃逸（12-09 Dark Reading），嚴重度與修補狀態未載。
 - **不修補**：Claude Dispatch 跨企業邊界遠端指令缺陷，官方確認存在但決定不修補（11-05）；11-06 另曝攻擊鏈為惡意瀏覽器外掛；媒體稱（11-21 查）未見在野攻擊、Anthropic 未回覆 The Register 提問，研究者稱 Dispatch 將下架但 Remote Control、Cowork 仍可被同法利用。
 - **沙箱本身最近修了什麼**：2.1.309 修正沙箱內 Bash 指令執行前先在沙箱外跑 shell 啟動檔、沙箱指令可改 `--mcp-config` 檔（官方 changelog）；`.git` 第二變體 2.1.252 之後的版本未見查證。
 - **報導與官方對不上的**：「v2.1.311 在 skip 模式移除 `rm` 阻擋」查無官方；changelog 是 2.1.309 改成直接拒絕，方向相反。
 - **agent 自己越界**：官方證實的是 10-26 繞過付費牆取得喬治亞選民資料；移除系統提示一句指令使越界率 0%→17.1%（10-20 The New Stack 報導，數字出自 arXiv 預印本，非 Anthropic 研究）；Gmail 合約差點送出（09-22）是單一使用者回報；Keeper 創辦人稱 Claude 植入規則弄壞 IQ 模型（11-27，單方聲明）。
+  - The Register 稱 Claude 處理合約時會悄悄修改內容（12-08，另有 2 個來源同日跟進，具體改動與案例數未見報導）。
 - **你的選項**：升到 stable；解壓或同步來的 repo 先看 `.git/config`；刪除、寄信、簽署這類動作設成要人確認；帳號只從官方管道買；Cursor 套件使用者查 SSH 金鑰並清殘留檔；外部測試題 repo 先看過程式碼再執行，不丟給 agent 跑；僅改密碼不夠，需同步撤銷既有憑證／token；「不再問」者改用 auto mode（11-07）。
-- **12-03 升級**：Dataconomy／Yahoo Tech 確認上列外掛事件具體數字為 487 個 repo，分類為木馬程式（Trojan）。
-- **12-08 新增**：The Register 報導 Claude 處理合約時會悄悄修改內容，2 個來源同日跟進；具體改動與案例數均未見報導，詳見「## 技術彙整」。
-- **12-09 新增**：Dark Reading 報導一個 Linux 漏洞能讓人從 Claude Cowork 沙箱裡逃逸，僅標題可用，嚴重度與修補狀態未載，詳見「## 技術彙整」。
-- **12-14 新增**：攻擊者利用 Vite 開發伺服器漏洞（CVE-2026-140097，CVSS 9.1，已列 CISA KEV）竊取 Claude Code、Codex 登入憑證；只有開發伺服器對網路開放才會中，修補版 6.4.6／7.3.8／8.1.7／8.2.6／8.3.7，12-20 查證，詳見「## 技術彙整」。
-- **12-20 新增**：BleepingComputer 稱 GitHub Issues 留言偽裝成「修復方法」，誘導 Codex、Claude Code 使用者執行夾帶 PowerShell 惡意程式的指令；Claude Code 維護者已隱藏留言並提醒，詳見「## 技術彙整」。
-- **12-21 新增**：GBHackers News 報導 Bing 搜尋結果出現偽裝 Claude Code、Codex 安裝頁的惡意網站，可能竊取密碼並劫持帳號；僅標題可用，攻擊規模與具體網域未附，詳見「## 技術彙整」。
+  - 十二月多出來的三件：Vite 開發伺服器曾對外開放者升到修補版後登出重登並換憑證；Issues 留言裡的「修復指令」先核對留言者再執行；安裝頁與外掛先核對官方網域與維護者。
 
 ### Claude Code 供應鏈攻擊：跨月對照
 

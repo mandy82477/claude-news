@@ -375,7 +375,7 @@
       "count": 12
     }
   ],
-  "preview": "Claude Code：v2.1.299 新增 CLAUDE_CODE_DISABLE_FILE_MENTIONS：開啟後 @ 檔案提及只傳路徑、交既有工具讀取，不再直接灌入檔案全文。",
+  "preview": "官方 API 定價文件把範例計算段落從 Opus 5 換成 Opus 5.5：同一情境（一小時結對寫碼、50,000 input、15,000 output token）下，新範例單價輸入 $4、輸出 $20（每百萬 token），比原本 Opus 5 範例的 $5、$25 各低兩成，整段試算總成本從 $0.525 降",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-14",

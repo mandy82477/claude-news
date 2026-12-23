@@ -597,7 +597,7 @@
       "count": 11
     }
   ],
-  "preview": "Claude Code：v2.1.268：Claude apps gateway 新增 pricing: 設定（gateway.yaml），登入版 Claude Code 客戶端經 managed settings 取得一致費率，/cost 與 telemetry 對得上；計費細節見 entities/pricing。",
+  "preview": "Anthropic 發布 2026 年 9 月威脅情報報告，揭露 7 大類 Claude 遭濫用案例：伊朗與葉門胡塞武裝疑似用於追蹤美國軍艦動態並協助飛彈研發規劃、俄羅斯駭客利用 Claude 自動化規避防毒偵測、中國實驗室疑似透過「蒸餾」手法大量擷取 Claude 輸出訓練自家模型，官方稱已偵測並封鎖相關帳號",
   "sedimentedToday": [
     {
       "id": "evan-hubinger",

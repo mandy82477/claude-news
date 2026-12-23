@@ -346,7 +346,7 @@
       "count": 0
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🛡️ 安全：新增偽造外掛竊取密碼事件一行（12-03 確認 487 個 repo，Trojan），詳見 topics/ai-agent-safety-product-vulns#2026-12。",
+  "preview": "Dario Amodei 昨天提出的「AI 自我改良速限」主張，今天在一篇衝上 HN 779 分的文章裡有了具體機制版本：建議設 60 到 90 天的等待期，AI 實驗室在期間內不得用剛訓練好的模型去開發更強的下一代模型，作者另提議這段等待期內模型必須先公開部署給使用者。長期追蹤 AI 自我改良治理辯論的人，這是比昨天",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-12-03",

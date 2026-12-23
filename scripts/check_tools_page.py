@@ -14,6 +14,10 @@
      或一條連結；「—」豁免）。9 個工具擠一格＝沒有推薦，是改版
      要治的根病，不可默默長回去。
 
+  3. 目錄只列有人在用的：`## 工具目錄` 不得有 ⏳ 列，且不超過 DIRECTORY_MAX 列。
+     2026-12-22 以前「同日兩個來源」就能入目錄、⏳ 要 60 天才出得去，穩態約三百列
+     沒人判斷過的東西（268／297 列是 ⏳）；門檻改成 ⚡ 以上後由本條看守不長回去。
+
 純標準庫、零網路。用法：python scripts/check_tools_page.py
 exit 0=通過；1=違規（列出行號）。
 """
@@ -26,6 +30,9 @@ PAGE = Path(__file__).resolve().parent.parent / "wiki" / "topics" / "community-t
 
 NUM_CLAIM = re.compile(r"\d+(?:[\d,.]*)\s*(?:%|倍|星|萬星|k stars|stars|token)", re.I)
 DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}|（\d{2}-\d{2}[，)）]|\d{2}-\d{2}\b")
+
+
+DIRECTORY_MAX = 40  # 2026-12-22 移出 ⏳ 後實際 30 列；留 10 列餘裕，超過就先汰最舊的 ⚡
 
 
 def _section(text: str, header: str) -> str:
@@ -66,6 +73,22 @@ def check(text: str):
         tools = len(re.findall(r"\*\*[^*]+\*\*", pick))
         if tools != 1:
             fails.append(f"首選非唯一（{tools} 個粗體工具名）：{cells[0][:24]} → {pick[:50]}")
+
+    # ── 3. 目錄無 ⏳、列數有上限 ──
+    rows = []
+    for line in _section(text, "工具目錄").splitlines():
+        s = line.strip()
+        if not s.startswith("|"):
+            continue
+        cells = [c.strip() for c in s.strip("|").split("|")]
+        if len(cells) < 5 or cells[0] == "工具" or set(cells[0]) <= {"-", ":", " "}:
+            continue
+        rows.append(cells)
+    for cells in rows:
+        if "⏳" in cells[2]:
+            fails.append(f"目錄有 ⏳ 列（觀望中的不進目錄，寫在推薦細節）：{cells[0][:50]}")
+    if len(rows) > DIRECTORY_MAX:
+        fails.append(f"目錄 {len(rows)} 列，超過上限 {DIRECTORY_MAX}——先移出首見最久、近 8 週日報零提及的 ⚡ 列")
 
     if not table.strip():
         fails.append("找不到 `## 我卡在這裡` 決策表——頁面結構被改動，本檢查與規則檔需同步")
@@ -128,7 +151,7 @@ def main() -> int:
             print(f"  ❌ {f}")
         print(f"狀態：❌ {len(fails)} 項違規")
         return 1
-    print("狀態：✅ 數字皆帶日期、首選皆唯一、全站 🧰 spoke 症狀句對帳通過")
+    print("狀態：✅ 數字皆帶日期、首選皆唯一、目錄無 ⏳ 且未超過上限、全站 🧰 spoke 症狀句對帳通過")
     return 0
 
 

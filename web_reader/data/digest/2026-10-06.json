@@ -369,6 +369,16 @@
       "ref_names": [
         "Quartz"
       ]
+    },
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 10-02）Broadcom 與 Anthropic 的晶片租賃融資案，由前兩日「考慮中的貸款」「啟動債務融資」進一步升級：華爾街銀行已正式 launch 一筆規模達 600 億美元的晶片融資案，顯示資金已進入實際執行階段，牽動 Anthropic 未來運算產能的到位時程。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdjU1RlZodzh1WDB5VTBqN0xyR0FBWHlETG9fNzh6cURoREZzS0ZOYXJzMFZoc25TLW5SMjd3aExMaVpsRWRxMUhJdV9zTGtMU2ZNUDV1SGpLMWpDUTI0Qm9Kcm80eWRFMUlheWpOR3ZsdHBPVkdpdnRWR0hoeHplMmR4WVA?oc=5"
+      ],
+      "ref_names": [
+        "Financial Times"
+      ]
     }
   ],
   "topicRadar": [
@@ -461,7 +471,7 @@
       "count": 16
     }
   ],
-  "preview": "Claude Code：v2.1.291 修正兩項回歸：雲端 session 可能遺失權限提示答案（源自 v2.1.290）、對話尾端訊息可能遺失（源自 v2.1.288）。",
+  "preview": "Claude Code v2.1.291 發布，修正兩項回歸缺陷：雲端 session 可能遺失使用者對權限提示的回答（源自 2.1.290）、對話尾端訊息在特定情境下可能遺失（源自 2.1.288）；兩者都直接影響可用性與資料完整性，升級到 2.1.291 即可解除。",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-06",

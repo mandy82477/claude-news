@@ -20,7 +20,7 @@
 > 新增 4 條：Quick Write（Claude Desktop beta 口述打字，🔥、⏳ 觀望）、Claude Code v2.1.352（`/code-review --stack`、MCP 單參數 deny/ask 規則、`pluginRedirects`，112 項更新，🔥🔥🔥、⚡ 有條件推薦）、Model router beta（Claude Enterprise，Organization settings > Models 開啟 Auto，🔥、⏳ 觀望）、MCP Tasks beta（Claude Managed Agents，async_tools 設 enabled，🔥、⏳ 觀望）。另把既有「Claude Code 回應 MCP 伺服器事件」補上今天才查到的開啟方式（`CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1`，需 v2.1.345+），不算新條目。三條新熱度皆僅 🔥🔥🔥 或以下，「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-17）
-> 本日無新功能：v2.1.351 官方 release notes 僅標「錯誤修復與穩定性改進」；anthropic-sdk-python v2.22.0 新增 Bedrock IAM 呼叫類型等項目，但無破壞性變更；build flags 連續第 5 版出現名稱解析異常，暫無法判讀新旗標內容。「⭐ 現在值得跟的三件」維持不動。
+> 本日無新功能：v2.1.351 官方 release notes 僅標「錯誤修復與穩定性改進」；anthropic-sdk-python v2.22.0 新增 Bedrock IAM 呼叫類型等項目，但無破壞性變更。「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-16）
 > 新增 2 條：Claude Code 桌面版「用語音通話跟 Claude 對話」（官方文件新增說明＋TradingView 跟進報導，🔥、⏳ 觀望）、`UserPromptSubmit` hook 新增 `attachments` 欄位（v2.1.348，🔥、⚡ 有條件推薦）。兩者熱度皆僅 🔥，不夠格進榜，「⭐ 現在值得跟的三件」維持不動。
@@ -285,7 +285,9 @@
 
 ## ⚠️ 升級前要知道的預設值與破壞性變更
 
-找到你現在裝的版本，**它上面的每一列都會落在你身上**。**本表的依據是官方 changelog 逐版核對（核對到 v2.1.330，2026-11-22；v2.1.289–v2.1.294、v2.1.296–v2.1.299、v2.1.301、v2.1.303 區間尚未逐版核對，待下次補齊），不是本庫的報導覆蓋率**；2.1.213／230／242／249／250／315／320 是官方未發行的跳號，不是缺漏。v2.1.262–v2.1.269 期間官方 changelog 無新增破壞性變更或預設值改變（v2.1.267 進一步限縮任務追蹤工具 Task/TodoWrite 的可用模型範圍，屬既有 v2.1.233 列限制的延伸，不另立新列）。
+找到你現在裝的版本，**它上面的每一列都會落在你身上**。**本表的依據是官方 changelog，不是本庫的報導覆蓋率（核對到 v2.1.352，2026-12-19）**：v2.1.330 以前是逐版核對（2026-11-22）；v2.1.331–v2.1.352 是 stable 由 2.1.332 升到 2.1.352 那次的核對結果，不是逐版掃描；**v2.1.353 之後尚未核對**；v2.1.289–v2.1.294、v2.1.296–v2.1.299、v2.1.301、v2.1.303 也尚未逐版核對。2.1.213／230／242／249／250／315／320 是官方未發行的跳號，不是缺漏。v2.1.262–v2.1.269 期間官方 changelog 無新增破壞性變更或預設值改變（v2.1.267 進一步限縮任務追蹤工具 Task/TodoWrite 的可用模型範圍，屬既有 v2.1.233 列限制的延伸，不另立新列）。
+
+%% 2026-12-22 補核 v2.1.331–v2.1.352：只用 [[entities/claude-code-releases]]「現在該跟哪條」（2026-12-19 查證）與本頁既有條目的事實，未重抓官方 changelog；新增 348／347／340 三列，守 12 列上限移出 316／314／311（事實已在 releases 版本表與表格細節）。v2.1.353 起待下次逐版核對，核對後把上句「核對到」版號與日期一起改（`scripts/check_feature_radar.py` 看守：未核對的版本發布逾 14 天即紅）。 %%
 
 %% 2026-11-21 週度整理：本表由 22 列裁到 12 列（破壞性變更 8 列全留，預設值改變留 321／302／283／280 四列）；移出 317／312／307／304／300／295／285／284／261／260，事實已搬進 [[entities/claude-code-releases]]（307、260 補新列，其餘列於表格細節）。 %%
 
@@ -293,6 +295,9 @@
 
 | 你若停在這一版之前 | 升上去會遇到 | 型態 | 你要做的事 |
 |---|---|---|---|
+| v2.1.348 | 自動記憶的 `MEMORY.md` 不再以「必須逐字遵守的指令」呈現給 Claude | 破壞性變更 | 一定要遵守的規則搬回 `CLAUDE.md` |
+| v2.1.347 | 設了 `CLAUDE_CONFIG_DIR` 就不再載入 `~/.claude` 指令檔；`Bash(rm *)` 類允許規則不再涵蓋經 `xargs` 執行的同一指令；TLS 拒絕未標記為憑證頒發機構的根／中繼憑證 | 破壞性變更 | 該目錄 `CLAUDE.md` 加一行 `@~/.claude/CLAUDE.md`；無人值守腳本補 `xargs` 的允許規則；自簽內網憑證重簽 |
+| v2.1.340 | self-hosted runner 的 session 改依 `managed-settings.json` 走自己的雲端帳單；accept edits 模式下每次 `mv` 都先問 | 破壞性變更 | 升級前清掉不想沿用的雲端供應商與登入設定；headless／排程跑 `mv` 補 `Bash(mv *)` |
 | v2.1.330 | `deniedMcpServers` 名稱項只擋該 claude.ai connector；排程與 `/loop` 壽命 7 天改 30 天；更多指向根目錄、家目錄的 `rm` 改需核可 | 破壞性變更 | 要全擋某 MCP 改填精確 URL；無人值守腳本確認 `rm` 沒被擋 |
 | v2.1.328 | 被拒絕的工具呼叫不再觸發 managed `PostToolUse` hook；`/code-review` 多數模型只報 bug 與 CLAUDE.md 違規 | 破壞性變更 | 靠 PostToolUse 記拒絕事件的稽核 hook 改看別處；要重構建議另跑 `/simplify` |
 | v2.1.327 | auto 忽略更多可執行任意套件的 allow 規則（如 `pnpm dlx *`）；讀工作目錄外的限制對更多 Bash 指令詢問 | 破壞性變更 | 改在 allow 明列指令；`.mcp.json` 頂層列伺服器時 `claude mcp add --scope project` 會停下 |
@@ -302,19 +307,17 @@
 | v2.1.321 | Fable 5.2 成為預設 Fable 模型（1M context、$8／$40）；2.1.322 起存過的 Fable 5.1 選擇也自動改指 5.2 | 預設值改變 | `/model` 確認實際套用的模型；額度敏感或依賴 Fable 5.1 既有行為的排程任務先確認 |
 | v2.1.319 | auto mode 在遙測或功能旗標關閉時（含透過 LLM gateway 使用）：伺服器無法檢查的呼叫一律詢問或拒絕，不再退回內建傳統分類方式，無遷移期 | 破壞性變更 | 用 LLM gateway 或關閉遙測跑 Claude Code 的團隊，升級後遇到被詢問或拒絕的呼叫是預期行為，不是故障 |
 | v2.1.318 | 復原 2.1.288 的修正，恢復對話不再保留先前 thinking；新建 managed agent 預設給 auto 權限政策 | 破壞性變更 | 依賴恢復對話仍保留 thinking 行為的人會發現已失效；新建代理人要自行確認權限模式 |
-| v2.1.316 | Opus 4.8 fast mode 10-30 起列為淘汰，**2026-11-30 已移除**；請求直接回錯誤、不退回標準 Opus 4.8 | 破壞性變更 | 已移除，用 Opus 4.8 fast mode 的人需改用 Opus 5.5 才有加速效果 |
-| v2.1.314 | permissions.blockWritesOutsideWorkingDirectories 在所有權限模式下都會擋 Write/Edit/NotebookEdit 寫到工作目錄外 | 破壞性變更 | 原本靠 bypass 模式寫工作目錄外檔案的腳本或 hook，升級後會被直接擋下 |
-| v2.1.311 | DISABLE_COMPACT 只能關閉壓縮、不能再重新打開 | 破壞性變更 | 曾經用這個環境變數動態開關壓縮的腳本，升級後只能關不能開 |
 
 **與版本無關、已經生效的一件**：8/14 起 auto 已是 Pro／Max／Team 的預設權限模式，不論你裝哪一版都已套用。靠手動確認做安全把關的人，到 `/permissions` 的 Auto 分頁看一次。
 
 **這張表不涵蓋什麼**
 
 - **CLI 之外**：anthropic-sdk-python v1.0.0（2026-08-20）把 client 升到 httpx2，影響的是用該 SDK 寫的整合程式碼，不是 CLI 升版本身。
-- **與版本無關的未修問題**：升不升版都在，而且各自只發生在特定產品或平台上，見 [[entities/claude-code]]「現在還沒修好的」。**上表你都對不上號，版本面就沒有東西擋著你升級。**
+- **與版本無關的未修問題**：升不升版都在，而且各自只發生在特定產品或平台上，見 [[entities/claude-code]]「現在還沒修好的」。**上表你都對不上號、而且要升到的版本不超過 v2.1.352，版本面就沒有已知的東西擋著你升級；v2.1.353 之後尚未核對，升之前自己看一眼[官方 changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)。**
 - **其餘預設值改變**（2.1.217–219 巢狀子代理深度、2.1.218、2.1.221、2.1.224、2.1.229、2.1.251），以及 2.1.270 後只影響窄場景的變更（如 2.1.275 npm 來源外掛不再跑安裝腳本），見[官方 changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)。
-- **因上限 12 列移出的門檻**：2.1.309／305／302／283／280／277（2026-11-22）、2.1.317／312／307／304／300／295／285／284／261／260
-  - 皆為預設值改變，屬窄場景或已被較新版本涵蓋
+- **2.1.331 之後的窄場景**：2.1.339 起執行檔改 ahead-of-time 編譯，`BUN_INSPECT` 與多數 `BUN_OPTIONS` 被忽略；2.1.347–352 self-hosted runner 另有幾項調整，見 [[entities/claude-code-releases#現在該跟哪條]]。
+- **因上限 12 列移出的門檻**：2.1.316／314／311（2026-12-22）、2.1.309／305／302／283／280／277（2026-11-22）、2.1.317／312／307／304／300／295／285／284／261／260
+  - 2.1.316（Opus 4.8 fast mode 已移除）、2.1.314（寫入邊界設定）、2.1.311（`DISABLE_COMPACT` 只能關）是破壞性變更，其餘皆為預設值改變，屬窄場景或已被較新版本涵蓋
   - 事實已先搬進 [[entities/claude-code-releases]] 才移出
 
 > Fable 5 Defense in Depth 誤判非升版可解，見 [[entities/fable-5]]。

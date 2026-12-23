@@ -3,14 +3,14 @@ page: "topics/enterprise-tool-tracker"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-20"
+last_updated: "2026-12-22"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 5
 parent: null
 children: "['topics/enterprise-tool-tracker-archive']"
 page_role: "hub"
-days_since_news_subtree: 4
+days_since_news_subtree: 5
 inbound_links: 58
 attribution_count: 58
 attribution_last: "2026-12-18"
@@ -28,63 +28,35 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-26
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-22
 **最後新聞更新：** 2026-12-18
 **蒐集邊界：** 僅涵蓋 Claude 相關報導所帶出的企業案例。未提及 Claude 的企業工具決策不在自動蒐集範圍——公開報導本就少見具名企業的內部工具決策，本表為已見報者的彙整，非市場全貌。
 
 > **最新企業採用異動**（2026-12-18）
-> - **Amazon：CryptoSlate 報導用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天**（僅標題可用，驗證規模未附）
+> - **Amazon：CryptoSlate 報導用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天**（報導未附驗證規模）
 
 ## 摘要
 
-**目前追蹤 55 家具名企業/機構，多數使用中（✅）、6 家退出/切換（❌🔄）、3 家縮減中（⚠️）、1 家合作狀態有爭議（Replit）；整體趨勢為 Claude API 企業與政府採用持續擴大，退出理由正從「成本」「出口管制」「安全疑慮」擴散至「區域存取」與「自家有競品」**（最新異動見頂部 callout，2026-10-16）。
+目前追蹤 55 家具名企業與機構：多數使用中，6 家退出或切換、3 家縮減、1 家（Replit）合作狀態有爭議。採用仍在擴大，退出理由則從成本擴散到出口管制、區域存取、資安疑慮與「自家有競品」。
 
-**退出理由分兩類：** 客戶自己選的是成本、安全疑慮、自家有競品（Meta、Microsoft，10-05 已查證）；別人劃線的是出口管制、區域存取（Goldman、OKX，2026-08-19/20，Anthropic 區域存取政策，與出口管制無關，見 ⟨Q-03⟩）、Pentagon 黑名單，詳見 [[topics/anthropic-government-policy]]。
+%% 計數口徑： 摘要按企業計，JPMorgan Chase 美國本部與香港分行分列，加計 Accenture、美國參議院與 Replit 故為 51，2026-11-20 新增 Citadel、BNY 故為 53，2026-12-04 新增 NEC、Capital Group 故為 55；「6 家退出/切換」＝Microsoft、JPMorgan Chase 香港、Alibaba、Goldman Sachs、OKX、Lindy；Goldman Sachs 名下有兩筆獨立退出記錄（08-20 香港 Claude AI 存取切斷、11-02 Claude Code／GitHub 全面禁用），企業計數仍算一家；Replit 合作狀態有爭議，不計入退出；「3 家縮減中」＝Meta、Microsoft、Uber，Microsoft 因 Claude Code 退出、整體使用縮減而兩類各計一次。 %%
 
-追蹤各大型企業目前正在使用的 AI 編碼工具，以及工具選擇的變化軌跡。資料來源為公開報導與內部消息洩露，僅記錄有明確來源佐證的事實。
+**誰因為什麼退出或縮減**（最新在上）
 
-**近期新增／擴大採用：**
+| 企業 | 狀態 | 理由 | 日期 |
+|---|---|---|---|
+| Goldman Sachs | ❌ 全面禁用 Claude Code 與 GitHub | 報導未載理由；與下方香港一案是兩件事 | 2026-11-02（報導日） |
+| Replit | ⚠️ 有爭議 | 執行長稱因成本、夥伴關係與效能不再合作；知情人士否認，雙方無正式聲明 | 2026-10-16 |
+| Meta | ⚠️ 縮減 | 推自家工具；Claude Code 使用者約 6 萬降到約 3 萬，合約未取消 | 2026-10-05（報導日） |
+| Microsoft | ⚠️ 縮減 | 成本與推自家工具；內部 Claude 支出砍逾三分之一，合約未取消 | 2026-10-05（報導日） |
+| Goldman Sachs、OKX | ❌ 香港存取被切斷 | Anthropic 的區域存取政策，與出口管制無關 | 2026-08-20（報導日） |
+| Alibaba | ❌ 禁用 Claude Code | 資安疑慮，改用內部工具 Qoder | 2026-07-10 |
+| Lindy | 🔄 切到 DeepSeek | 成本；API 流量全數移走 | 2026-06-29 |
+| Microsoft | ❌ 停用 Claude Code | 成本，改推 GitHub Copilot | 2026-06-21 |
+| JPMorgan Chase（香港分行） | ❌ 退出 | 美國出口管制；美國本部不受影響 | 2026-06-18 |
+| Uber | ⚠️ 縮減 | 成本；四個月用完全年 AI 預算 | 2026-05-01 |
 
-- **Amazon**：CryptoSlate 報導用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天，僅標題可用，驗證規模與專案範圍未見報導
-- **NEC**：BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%；[NEC 新聞稿](https://jpn.nec.com/press/202612/20261204_01.html)（12-20 查）：70% 是與日本總合研究所單一先行案的編碼與測試工時，非全公司
-- **Capital Group**：FF News 報導推出 AI 連接器，讓理財顧問經 Claude 存取公司內部資料，僅標題可用，技術細節未附
-- **Citadel**：PYMNTS 報導已將 Claude 導入工作流程，具體工具與規模未見報導
-- **BNY**：PYMNTS 報導已將 Claude 導入工作流程，具體工具與規模未見報導
-- **Accenture**：將員工使用 Claude 由公司報銷的支出上限設在每月 $29，此前已有員工單月花費高達 $1,000；仍屬使用中，詳見下方細節與 [[topics/enterprise-cost-management]]
-- **美國參議院**（❓ 未確認）：Bloomberg Government 報導準備讓幕僚開始使用 Claude，尚未確認已上線
-- **Epic Games**：官方 GitHub 帳號釋出 Unreal Engine skills 供 Claude Code 外掛使用（527 星），生態系支持信號，內部採用規模未見報導；該 skills 包的社群做法面見 [[topics/community-creative-tools]]
-- **Barclays**：擴大導入 Claude Code 全行，目標 2026 年底開發者採用率達 50%、2027 年擴及多數軟體工程師
-- **Google**：開放全體工程師使用 Claude（Business Insider），具體工具範疇未見細節
-- **Rubrik**：發布 Rubrik Code Guardian，用 Claude Mythos 5 做程式碼紅隊測試與資安風險排序
-- **T. Rowe Price**：資產管理公司，擴大在投資流程中使用 Claude 與 Claude Code
-- **Shopify**（❓ 未確認）：執行長公開揚言封殺 Claude Code，尚未確認實際生效
-- **ReliaQuest**：資安廠商，深化與 Anthropic 技術整合作為去 SIEM 化資安策略一環
-- **Payward**（Kraken 母公司）：加密貨幣交易平台，採用僅限授權機構存取的 Claude Mythos 5 強化全球加密基礎設施
-- **Duke University**：繼哈佛 FAS、Syracuse University 後另一具名高等教育機構，提供師生 pay-as-you-go Claude 訂閱方案
-- **Samsung**（✅ 使用中，08-15 跨 2 媒體確認，此前 08-14 為 ❓ 未確認）：Claude Code 壓縮晶片設計/驗證時程，惟仍會犯嚴重錯誤
-- **Syracuse University**：繼哈佛 FAS 後另一具名高等教育機構案例
-- **ICON**：臨床試驗/醫療研究產業首個具名採用案例
-- **Cognizant**：升級為 Claude Partner Network 全球首要夥伴 Global Premier Partner
-- **Alberta 省政府**（加拿大）：20 小時掃描 4.66 億行程式碼完成資安審查，繼加州州政府後另一個地方政府層級具體成效案例
-- **TCS、DXC、LG**：頂尖企業相繼全面入局
-- **Globant、DataArt、Okta、Rubrik、加州州政府**：2026-06-29–06-30 單日/隔日湧現的新一波具名案例，Partner Network 密集擴張（詳見 [[topics/anthropic-business]]）
-
-**近期退出／縮減：**
-
-- **Goldman Sachs**（❌ 新增，Claude Code／GitHub 全面禁用）：PYMNTS 報導禁止行員使用 Claude Code 與 GitHub，首見具名大型金融機構對 coding agent 下達禁用令；與既有 08-20 香港 Claude AI 存取權限切斷（不同案例）並列
-- **Replit**（⚠️ 有爭議）：執行長 10-16 台上稱不再與 Anthropic 合作，理由是成本、夥伴關係與效能；熟悉合作的匿名人士否認合作已結束，雙方無正式聲明（媒體稱 12-05 查：Masad 事後稱客戶仍可選 Claude，同時把 OpenAI 列為 Replit Agent 的 preferred partner）
-- **Microsoft**（❌ 已停用 Claude Code）：成本考量；2026-06-21 確認於 Fable 5 封鎖期間加速退出，2026-06-22 The Jerusalem Post 跟進確認系統性降低對 Claude 依賴，GitHub Copilot 為主要替代方案
-- **JPMorgan Chase**（❌ 已退出）：香港分行因出口管制被迫退出
-- **Alibaba**（❌ 已禁用）：資安疑慮禁用 Claude Code，明確改用內部工具 Qoder
-- **Goldman Sachs、OKX**（❌ 已退出）：於香港被切斷 Claude AI 存取權限，成因與 JPMorgan Chase 案不同源（已查證 ⟨Q-03⟩，見下表）
-- **Lindy**（🔄 已切換）：API 客戶 100% 切換至 DeepSeek，顯示 API 客戶對成本敏感度高、可能因競品定價優勢流失
-- **Uber**（⚠️ 縮減中）：成本管控
-
-**計數口徑：** 摘要按企業計，JPMorgan Chase 美國本部與香港分行分列，加計 Accenture、美國參議院與 Replit 故為 51，2026-11-20 新增 Citadel、BNY 故為 53，2026-12-04 新增 NEC、Capital Group 故為 55；「6 家退出/切換」＝Microsoft、JPMorgan Chase 香港、Alibaba、Goldman Sachs、OKX、Lindy；Goldman Sachs 名下有兩筆獨立退出記錄（08-20 香港 Claude AI 存取切斷、11-02 Claude Code／GitHub 全面禁用），企業計數仍算一家；Replit 合作狀態有爭議，不計入退出；「3 家縮減中」＝Meta、Microsoft、Uber，Microsoft 因 Claude Code 退出、整體使用縮減而兩類各計一次。
-
-出口管制 + 成本壓力雙重因素持續影響頂尖企業工具選擇。
-
-**2026-06 淨變化回顧（歷史快照，非最新月份；最新異動見頂部 callout）：** 3 家退出/縮減（Microsoft 成本、JPMorgan Chase 香港出口管制、Alibaba 安全疑慮）+ 1 家 API 客戶切換（Lindy → DeepSeek，成本），對 10+ 家新增/擴大採用（Globant、DataArt、Okta、Rubrik、加州州政府、Notion、Charleston Hospitality、Atlassian、JFrog、TCS、DXC、LG 等）。淨增長態勢明確，但退出理由正從單一的「成本」擴散為「出口管制」與「安全疑慮」三軌並行，後兩者不受 Anthropic 內部定價或效能改善控制；7、8 月新增 ICON、Cognizant、Grasshopper Bank、Alberta 省政府、Syracuse University 等案例延續淨增長態勢（詳見下方使用現況表與時序）。
+成本、資安疑慮、自家有競品是客戶自己選的；出口管制與區域存取是別人劃的線，見 [[topics/anthropic-government-policy]]。每一列的來源與細節在下方現況表。
 
 ---
 

@@ -448,7 +448,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code：版本：v2.1.309 修正 macOS／Linux 上 sandboxed Bash 與 denyWrite 沙盒規則比對問題；同日 anthropic-sdk-python v2.2.0、anthropic-sdk-typescript vertex-sdk-v1.1.0 同步新增 mess",
+  "preview": "Anthropic 宣布將 Agent Skills（讓 AI agent 具備特定領域知識與工作流程的開放標準）捐贈給新成立的 Agentic AI Foundation（AAIF），官方稱自 2025 年 12 月發布以來已有逾 70 個 agent 平台（含 ChatGPT、Cursor、GitHub Copil",
   "sedimentedToday": [
     {
       "id": "claude-security",

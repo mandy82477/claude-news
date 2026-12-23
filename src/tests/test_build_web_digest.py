@@ -13,7 +13,7 @@ Covers:
 import unittest
 from pathlib import Path
 
-from tests._helpers import load_script_module, FIXTURES_DIR
+from tests._helpers import load_script_module, FIXTURES_DIR, REPO_ROOT
 
 build_web = load_script_module("build_web")
 
@@ -96,6 +96,71 @@ class TestBulletStyleRegression(unittest.TestCase):
         d = build_web.parse_digest(fixture)
         # The bullet-style line under ⭐ 重點話題 must NOT produce a story.
         self.assertEqual(d["topStories"], [])
+
+
+def _focus_lines_by_hand(path: Path) -> list[str]:
+    """不靠 FOCUS_RE，用字串切法數 news 檔的聚焦條：📌 區內以粗體標籤開頭、
+    標籤後有說明、且說明不是以冒號起頭（那是定義句）的行。"""
+    out, inside = [], False
+    others = [e for e in build_web.SECTION_EMOJI if e != "📌"]
+    for line in path.read_text(encoding="utf-8").splitlines():
+        head = line.lstrip("# ").strip()
+        if head.startswith("📌"):
+            inside = True
+            continue
+        if inside and any(head.startswith(e) for e in others):
+            break
+        if not inside:
+            continue
+        s = line[2:] if line.startswith("- ") else line
+        if not s.startswith("**"):
+            continue
+        tag, sep, rest = s[2:].partition("**")
+        rest = rest.strip()
+        if sep and tag and rest and rest[0] not in "：:":
+            out.append(line)
+    return out
+
+
+class TestFocusNothingDropped(unittest.TestCase):
+    """每份日報寫了幾條聚焦，網站資料就要有幾條。
+
+    事故：`**[持續追蹤]**（續 12-21）` 標籤後沒有空格，舊 FOCUS_RE 要求空白，
+    整則被丟、沒有任何錯誤訊息；09-25、10-06、12-22 各掉一則。
+    """
+
+    def test_every_news_file_keeps_all_focus_items(self):
+        files = sorted((REPO_ROOT / "news").glob("????-??-??.md"))
+        self.assertGreater(len(files), 200)
+        mismatched = {}
+        for f in files:
+            want = len(_focus_lines_by_hand(f))
+            got = len(build_web.parse_digest(f)["focus"])
+            if want != got:
+                mismatched[f.stem] = (want, got)
+        self.assertEqual(mismatched, {})
+
+    def test_no_space_after_tag_is_kept(self):
+        m = build_web.FOCUS_RE.match("- **[持續追蹤]**（續 12-21）反彈擴大到股價。")
+        self.assertEqual(m.group(1), "[持續追蹤]")
+        self.assertEqual(m.group(2), "（續 12-21）反彈擴大到股價。")
+
+    def test_definition_and_heading_lines_are_not_focus(self):
+        for line in ("- **[新工具]**：未達**中**門檻、無跨來源印證者不列入。",
+                     "**選材門檻 `[加入: 2026-07-16]`：**",
+                     "- **[新工具]** ： 冒號前有空白也一樣"):
+            self.assertIsNone(build_web.FOCUS_RE.match(line), line)
+
+    def test_preview_drops_leading_continuation_mark(self):
+        d = build_web.parse_digest(REPO_ROOT / "news" / "2026-12-21.md")
+        self.assertFalse(d["preview"].startswith("（續"), d["preview"][:30])
+        self.assertTrue(d["focus"][0]["text"].startswith("（續"))   # 聚焦區本身不動
+
+    def test_days_that_used_to_lose_items(self):
+        for date, n in (("2026-07-17", 5), ("2026-07-18", 5), ("2026-09-25", 4),
+                        ("2026-10-06", 3), ("2026-12-22", 4)):
+            d = build_web.parse_digest(REPO_ROOT / "news" / f"{date}.md")
+            self.assertEqual(len(d["focus"]), n, date)
 
 
 if __name__ == "__main__":

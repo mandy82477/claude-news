@@ -490,7 +490,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code：v2.1.280：Claude Opus 5.5 成為新預設模型（Pro／Max／Team／Enterprise／API／Bedrock／Vertex；Microsoft Foundry 仍為 Sonnet 4.5），1M context，$4／$20 每 Mtok。",
+  "preview": "Anthropic 發布 Claude Opus 5.5，效能追平 Claude Fable 5.1、運算成本降 40%，Claude Code v2.1.280 已將其設為預設 Opus 模型（1M context）。",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-09-23",

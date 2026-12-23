@@ -104,6 +104,12 @@
   },
   {
    "page": "topics/community-tech-patterns-archive",
+   "term": "lint",
+   "line_contains": "shadcn-ui/lint",
+   "reason": "GitHub repo 名 shadcn-ui/lint 的字面子串；該節點由 guardrails 頁下沉到封存頁，原頁已登記同一筆"
+  },
+  {
+   "page": "topics/community-tech-patterns-archive",
    "term": "覆寫",
    "line_contains": "CLAUDE.local.md",
    "reason": "「CLAUDE.local.md 適合放個人化覆寫」是工具功能描述，非維運動詞；2026-11-22 蒸餾 community-memory 2026-07 時原文一字不刪搬入 archive（新位置新增命中）"

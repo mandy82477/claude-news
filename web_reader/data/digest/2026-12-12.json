@@ -421,7 +421,7 @@
       "count": 0
     }
   ],
-  "preview": "Claude Code 實驗功能追蹤：2.1.346 的旗標清單原始資料連續第二版異常（多筆名稱黏連、且黏連片段含表內已存在的舊旗標名如 MCP_SERVE_TOOL_OUTPUT、MCP_SERVE_TUNNEL_BINARY_FRAMES），本輪仍不列入追蹤表。上一筆可信動態仍是 2026-12-06：2.1.33",
+  "preview": "OpenAI 今天發布新一代旗艦模型 GPT‑6.3 Astra，主打 agentic coding 與長時間執行任務，並已同步上線 GitHub Copilot；獨立觀察者 Simon Willison 引述 OpenAI 自家公布的 Terminal-Bench 4.1 跑分，稱 GPT‑6.3 Astra 分數高",
   "sedimentedToday": [
     {
       "id": "claude-ship",

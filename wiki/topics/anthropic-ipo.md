@@ -6,12 +6,12 @@ domain: "💼 商業"
 last_updated: "2026-12-21"
 last_news_update: "2026-12-21"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 139
+days_since_news_subtree: 2
+inbound_links: 135
 attribution_count: 188
 attribution_last: "2026-12-21"
 top_source: "google-news"
@@ -50,7 +50,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 |---|---|---|---|
 | 成交價與股數 | **$83／股，1,127,000,000 股 A 類**（含超額配售 147,000,000 股）；11-19 以 ANT 在 Nasdaq 開始交易 | [Anthropic 官方公告](https://www.anthropic.com/news/ipo-close)（11-20） | 官方一手 |
 | 募到多少 | 毛額約 $935 億美元（扣承銷折扣前），約 $916 億歸 Anthropic；加同步私募 $260 億，合計約 $1,195 億 | Anthropic 官方（11-20） | 官方一手 |
-| 現在股價離 $83 多遠 | **12-10 收 $116.20，約為發行價 1.4 倍**（本頁計算；12-03 收 $121.04）；12-11 後的標題級股價評論不收 | 官方投資人關係頁（經 [[topics/market-signals-ipo]] 12-10 查證） | 官方一手 |
+| 現在股價離 $83 多遠 | **12-18 收 $155.07，約為發行價 1.9 倍**（本頁計算；12-10 收 $116.20）；只有標題的股價評論不收 | Yahoo Finance 日線（經 [[topics/market-signals-ipo]] 12-20 查證） | 官方一手 |
 | 誰在賣 | 出售股東 23,648,646 股；其中 Dario／Daniela Amodei 合計出售約 $5.61 億美元（Forbes，11-24）；鎖定期尚未到期 | 官方（11-20）；WSJ／Axios／Reuters（11-21）；Forbes（11-24） | 官方一手／一級媒體 |
 | 下一個里程碑 | **12-21 已納入 Nasdaq-100**（Yahoo Finance 稱為獲利可等待的例證，入選細節未附）；首份財報日期待公布 | Nasdaq／Yahoo Finance／Benzinga（12-04）；Yahoo Finance（12-21 確認） | 一級媒體 |
 

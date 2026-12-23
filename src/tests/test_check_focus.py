@@ -55,6 +55,32 @@ class Synthetic(unittest.TestCase):
         self.assertEqual(self._check("- **[新工具]** 全新的 IDE 外掛上架，支援多檔重構。（[官方](https://e.com/x)）"), [])
 
 
+class 格式閘(Synthetic):
+    """聚焦區裡建置程式不收的行要擋：否則整則從網站消失、沒有人知道。"""
+
+    def test_標籤後接冒號的定義句被擋(self):
+        p = self._check("- **[新工具]**：單一 Show HN 工具未達門檻不列入。")
+        self.assertTrue(any("不認得" in x for x in p))
+
+    def test_沒有標籤的散句被擋(self):
+        p = self._check("- **[新工具]** 全新的 IDE 外掛上架。", "這一行沒有標籤，是散句。")
+        self.assertEqual(len([x for x in p if "不認得" in x]), 1)
+
+    def test_標籤後沒空格照收(self):
+        p = self._check("- **[持續追蹤]**（續 09-16）Suleyman 再度警告，微軟董事會跟進表態。")
+        self.assertEqual(p, [])
+
+    def test_news_全部日期的聚焦區建置程式都認得(self):
+        bad = {}
+        for f in sorted(check_focus.NEWS_DIR.glob("????-??-??.md")):
+            if f.stem in check_focus.FORMAT_GRANDFATHERED:
+                continue
+            lines = check_focus.unparsed_lines(f.read_text(encoding="utf-8"))
+            if lines:
+                bad[f.stem] = lines
+        self.assertEqual(bad, {})
+
+
 class RealDigests(unittest.TestCase):
     """用 news/ 實檔回放：抓得到的事故要抓，乾淨的一天不能誤報。"""
 

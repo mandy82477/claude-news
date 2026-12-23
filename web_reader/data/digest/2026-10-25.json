@@ -284,7 +284,7 @@
       "count": 9
     }
   ],
-  "preview": "Claude Code：已知問題：VS Code diff 審閱 UI（#33932）今日反應數全站最高（306 讚）；新增 5 則中度互動 issue；Fable 5 用量誤判（#79337）逾 3 個月未修復。",
+  "preview": "Claude Code 傳出新增 MCP Tasks 與 Elicitations 支援，主打「持久化 agent 工作流程」，目前為限量發布（narrow launch），細節仍有限。用 MCP 建置長時間執行 agent 任務的團隊，可留意後續官方公告是否擴大開放範圍。",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-25",
