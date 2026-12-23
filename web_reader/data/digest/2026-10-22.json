@@ -447,7 +447,7 @@
       "count": 14
     }
   ],
-  "preview": "Claude Code：版本：v2.1.308 純 bug 修復；同日 TypeScript Vertex SDK 滿 1.0（⚠️ Breaking Change，改支援新版 API）、Python SDK v2.1.0 擴充 User Profiles enforcement 參數（詳見 entities/clau",
+  "preview": "Claude Duet 開放研究預覽：由 Opus 5.5 驅動的主動式 agent，會在使用者未開口時先攔截待辦事項、持續在背景工作，需要使用者拍板時才打斷；目前僅美國 Pro／Max 方案可用。Reuters、TechCrunch、VentureBeat、CNBC 等多家媒體同日跟進報導。訂閱 Pro／Max 方案",
   "sedimentedToday": [
     {
       "id": "christopher-stubbs",

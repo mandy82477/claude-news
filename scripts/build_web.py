@@ -883,14 +883,31 @@ def parse_radar(f: Path) -> dict:
     }
 
 
-# 根層頁（wiki/*.md）中不產頁面產物者：index 是路由本身、log 只有維護者讀、
+# 根層頁（wiki/*.md）中不產頁面產物者：log 只有維護者讀、
 # metrics 與 reader-notes 是內部帳、CLAUDE.md 是規則檔、feature-radar 另走
 # data.js 的 `radar` 鍵行內渲染。其餘一律要有產物，否則 index 連過去就是死路。
-ROOT_PAGE_NO_PRODUCT = {"index", "log", "metrics", "reader-notes", "CLAUDE", "feature-radar"}
+# index 自己也要有產物：站內多處把 `[[index]]` 渲染成連結，`#/wiki/index` 沒有檔就是
+# 「載入失敗：index.json」；它的「我想……｜去哪」表也是讀者找頁的入口。
+ROOT_PAGE_NO_PRODUCT = {"log", "metrics", "reader-notes", "CLAUDE", "feature-radar"}
 
 ROOT_PAGE_SUMMARY = {
     "overview": "現在整個 Claude / Anthropic 生態在發生什麼——每週重寫的當前局勢總覽。",
+    "index": "我想做某件事，該去哪一頁——依任務與領域排的入口表。",
 }
+
+# 這些根層頁的頁首（H1 到第一條 `---`）是寫給 agent 的內規（角色／收／不收／讀法），
+# 上站時整段略過，只留 H1 與分隔線之後的正文。
+ROOT_PAGE_SKIP_HEADER = {"index"}
+
+
+def strip_page_header(md: str) -> str:
+    """留 H1，丟掉 H1 之後到第一條 `---` 為止的標頭；沒有分隔線就原樣回傳。"""
+    lines = md.splitlines()
+    for i, line in enumerate(lines[1:], 1):
+        if line.strip() == "---":
+            body = "\n".join(lines[i + 1:]).strip("\n")
+            return f"{lines[0]}\n\n{body}\n"
+    return md
 
 
 def parse_root_page(f: Path) -> dict:
@@ -904,6 +921,8 @@ def parse_root_page(f: Path) -> dict:
     d["id"] = f.stem
     d["pageType"] = "overview"
     d["summary"] = ROOT_PAGE_SUMMARY.get(f.stem, d["name"])
+    if f.stem in ROOT_PAGE_SKIP_HEADER:
+        d["markdown"] = strip_page_header(d["markdown"])
     return d
 
 
@@ -1589,7 +1608,13 @@ SOURCE_RE = re.compile(
     r"|\s*情緒[：:]\s*(.+?))?"
     r"\s*$"
 )
-FOCUS_RE    = re.compile(r"^(?:-\s+)?\*\*(.+?)\*\*\s+(.*)")
+# 聚焦行：`- **[標籤]** 說明`。標籤後的空白容忍缺漏——`**[持續追蹤]**（續 MM-DD）` 這種
+# 緊貼全形括號的寫法曾讓整則從網站消失（09-25、10-06、12-22 各掉一則）。
+# 兩種不是聚焦的行要擋在外面：標籤後接冒號的是定義句（07-17、07-18 混進聚焦區的
+# 「選材門檻」說明），整行只有粗體沒有說明的是小標。標籤內不得有 `*`，免得回溯時
+# 把定義句裡的第二組粗體當成標籤結尾。
+# scripts/check_focus.py 匯入這條 regex 當寫入閘，兩邊不會各寫各的。
+FOCUS_RE    = re.compile(r"^(?:-\s+)?\*\*([^*]+?)\*\*(?!\s*[：:])\s*(\S.*)")
 # 舊格式：今日聚焦行內直接嵌完整 URL，如 "（ref: https://...）"。
 FOCUS_REF_RE = re.compile(r"（ref:\s*(https?://[^\s（）)]+)[）)]")
 # 中期格式（2026-07-24～2026-09-03，見 digest.py::reformat_presentation）：行內只留編號
@@ -1774,7 +1799,8 @@ def parse_digest(f: Path) -> dict:
     # 沒有聚焦才退回第一則重點話題標題——避免典藏頁用離題條目當當日門面
     # （2026-07-28 讀者 review：07-22 曾以「space economy SIM in Rust」代表當日）。
     if result["focus"]:
-        result["preview"] = result["focus"][0]["text"][:160]
+        # 第一則若是續報，開頭的「（續 MM-DD）」是給聚焦區看的標記，當摘要開頭沒有意義
+        result["preview"] = re.sub(r"^（續 \d{2}-\d{2}）\s*", "", result["focus"][0]["text"])[:160]
     elif result["topStories"]:
         result["preview"] = result["topStories"][0]["title"]
     elif result["techUpdates"]:
@@ -1927,7 +1953,7 @@ def reader_top_stories(d: dict) -> list:
 
 
 def reader_preview(r: dict) -> str:
-    """日報卡片的 preview：有總結句用總結句；沒有（丙版產生器不寫）就拿第一頁的頁名＋callout 首句。"""
+    """當日沒有聚焦時的日報卡片 preview：有總結句用總結句；沒有（丙版產生器不寫）就拿第一頁的頁名＋callout 首句。"""
     if r.get("summary"):
         return r["summary"]
     for sec in r.get("sections", []):
@@ -1968,9 +1994,13 @@ def attach_reader_digests(digest_all: dict, reader_all: dict) -> None:
             digest_all[date_str] = d
         d["reader"] = r
         d["readerTopStories"] = reader_top_stories(d)
-        pv = reader_preview(r)
-        if pv:
-            d["preview"] = pv[:160]
+        # 典藏列的摘要：當日有聚焦就留聚焦第一則（parse_digest 已填好），
+        # 沒有聚焦才用讀者版第一頁。第一頁只是站內連結數最高的頁，常是旗標清單或
+        # 互動數更新，代表不了當天（12-22 Opus 5.6 發布日曾以旗標清單異常當門面）。
+        if not d.get("focus"):
+            pv = reader_preview(r)
+            if pv:
+                d["preview"] = pv[:160]
 
 
 def reader_search_text(r: dict, d: dict | None = None) -> str:

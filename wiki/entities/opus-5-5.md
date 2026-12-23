@@ -2,17 +2,17 @@
 page: "entities/opus-5-5"
 kind: "entity"
 type: "model"
-status: "active（[[entities/opus-5-6|Opus 5.6]] 已於 2026-12-21 發布；5.5 是否同步改列 Legacy 待查證）"
+status: "active"
 domain: "🤖 模型"
 last_updated: "2026-12-22"
 last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 0
-inbound_links: 42
+days_since_news_subtree: 1
+inbound_links: 39
 attribution_count: 48
 attribution_last: "2026-12-22"
 top_source: "google-news"
@@ -27,7 +27,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Opus 5.5
 
 **類型：** model
-**狀態：** active（[[entities/opus-5-6|Opus 5.6]] 已於 2026-12-21 發布；5.5 是否同步改列 Legacy 待查證）
+**狀態：** active
 **領域：** 🤖 模型
 **別名：** claude-opus-5-5
 **首次出現：** 2026-09-23（本站收錄；官方發布日 2026-09-22）
@@ -41,7 +41,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-**2026-12-22 最新**：11-25 的 Opus 5.6 傳言於 12-21 證實——Anthropic 發布 [[entities/opus-5-6|Opus 5.6]]，官方稱改進優於 Opus 5.5、價格相同；完整發布細節見該頁。Opus 5.5 是否同步改列 Legacy 待查證，見下方歷史記錄。
+**2026-12-22 最新**：11-25 的 Opus 5.6 傳言於 12-21 證實——Anthropic 發布 [[entities/opus-5-6|Opus 5.6]]，官方稱改進優於 Opus 5.5、價格相同；完整發布細節見該頁。Opus 5.5 是否同步改列 Legacy，官方未載（2026-12-22 查證）。
 
 定價與方案內含見 [[entities/pricing]]，這份工作該用哪個模型見 [[topics/model-comparison]]，資安防護機制與安全爭論脈絡見 [[topics/ai-agent-safety]]。
 
@@ -66,6 +66,25 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **牌價降 20%，官方稱「運算成本降 40%」**：$5→$4、$25→$20 皆為降 20%；官方發布文另稱「costs 40% less to run than Opus 5」，兩個數字口徑不同（前者為牌價降幅，後者疑似另計入速度／效率），本頁不擅自換算，並陳見下方「這些數字是誰量的」。
 - **快取讀取費率低於全站慣例值**：$0.20／Mtok＝基礎輸入價的 5%（0.05×），低於一般模型的 0.1× 慣例（近似 Fable 5.1／Mythos 5.1 的 0.025× 低費率處理，但非同一數字），乘數細節見 [[entities/pricing]]。
 - **Pro／Max 用量上限同步調高**（Google News／MIXED Reality News，2026-09-23 報導），與預設模型換成 Opus 5.5 同批發生，實際換算後的每次執行成本是否也同步變化，本頁未見官方數字，暫不下結論。
+
+---
+
+## 跟它怎麼說話
+
+官方 prompting 指南：[Prompting Claude Opus 5.5](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5)（查證 2026-10-03）。
+
+- **effort 預設 `medium`（Opus 5 是 `high`），且同一級它比 Opus 5 想更多**：官方測試 `medium` 追平或超過 Opus 5 的 `high`，而沿用 Opus 5 的 effort 值換到的是更長的回合與更多 output token；要少想就降級，官方明說降 effort 比用提示叫它少想可靠。
+- **要刪系統提示裡「think carefully before answering」這類句子**：模型自己決定想多久，官方在聊天產品實測刪掉該行讓回覆更早開始、品質無明顯下降。
+- **原本跑 `thinking: disabled` 的整合要改從 `low` 起量，並刪掉「把推理寫進回覆」當替代品的指令**：那類提示會吃 `reasoning_extraction` 拒答，改設 `display: "summarized"` 從 thinking 區塊讀。
+- **非監督 agent 迴圈要把「只有文字、沒有 tool call」的回合當成報告而不是完工**：它會邊做邊回報、而那種回合的 `stop_reason` 是 `end_turn`，把它當結束的 harness 會停在半路；官方建議在系統提示末端點名你不要的那幾種提早收手。
+- **使用者貼進來的文字要用帶同一組隨機 id 的 `<pasted_content>` 標記並在系統提示說明**：它對間接注入的抵抗力強過任何前代 Opus，但貼上內容這一塊要靠這個標記才吃得到。
+
+- **別再用「強制呼叫不存在的工具」換結構化輸出**：dev.to 作者回報（2026-11-03，單一來源、0 讚）原本靠逼 Claude 呼叫一個不存在的工具拿結構化輸出，Opus 5.5 不再配合，作者的解法是放棄這招（[dev.to](https://dev.to/phpboyscout/the-model-that-wouldnt-be-forced-16nc)）。要穩定的結構化輸出，改用官方 [structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)。
+
+**表下細節**
+
+- 與相鄰世代相反的那一邊：本頁要**刪**「think carefully」，[[entities/fable-5]] 則要**加**「你在自主執行」那段；effort 旋鈕的通用建議見 [[topics/model-comparison]]「Effort dial 細節」。
+- 從 Opus 5 升上來的四項破壞性 API 變更不在本節，走官方 [migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide#migrating-from-claude-opus-5)。
 
 ---
 
@@ -124,28 +143,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 社群熱度 | 🔥🔥（HN 1,674 分，發布日；2026-12-05 降溫，近 4 週日報零提及）|
 | 試用價值 | ⏳ 剛發布、資料不足（2026-09-23 判定）|
 | 最適合 | 待社群累積實測後補；官方定位同 Opus 5（數小時無人盯著的編碼任務、跨數十檔 refactor）|
-| 不適合 | 待補 |
+| 不適合 | 見 [[topics/model-comparison#快速選型表]] 下的選型細節 |
 
 > 本表跟著 [[feature-radar]] 全覽表走；最新熱度以 [[feature-radar]] 為準。
 
 ---
-
-## 跟它怎麼說話
-
-官方 prompting 指南：[Prompting Claude Opus 5.5](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5)（查證 2026-10-03）。
-
-- **effort 預設 `medium`（Opus 5 是 `high`），且同一級它比 Opus 5 想更多**：官方測試 `medium` 追平或超過 Opus 5 的 `high`，而沿用 Opus 5 的 effort 值換到的是更長的回合與更多 output token；要少想就降級，官方明說降 effort 比用提示叫它少想可靠。
-- **要刪系統提示裡「think carefully before answering」這類句子**：模型自己決定想多久，官方在聊天產品實測刪掉該行讓回覆更早開始、品質無明顯下降。
-- **原本跑 `thinking: disabled` 的整合要改從 `low` 起量，並刪掉「把推理寫進回覆」當替代品的指令**：那類提示會吃 `reasoning_extraction` 拒答，改設 `display: "summarized"` 從 thinking 區塊讀。
-- **非監督 agent 迴圈要把「只有文字、沒有 tool call」的回合當成報告而不是完工**：它會邊做邊回報、而那種回合的 `stop_reason` 是 `end_turn`，把它當結束的 harness 會停在半路；官方建議在系統提示末端點名你不要的那幾種提早收手。
-- **使用者貼進來的文字要用帶同一組隨機 id 的 `<pasted_content>` 標記並在系統提示說明**：它對間接注入的抵抗力強過任何前代 Opus，但貼上內容這一塊要靠這個標記才吃得到。
-
-- **別再用「強制呼叫不存在的工具」換結構化輸出**：dev.to 作者回報（2026-11-03，單一來源、0 讚）原本靠逼 Claude 呼叫一個不存在的工具拿結構化輸出，Opus 5.5 不再配合，作者的解法是放棄這招（[dev.to](https://dev.to/phpboyscout/the-model-that-wouldnt-be-forced-16nc)）。要穩定的結構化輸出，改用官方 [structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)。
-
-**表下細節**
-
-- 與相鄰世代相反的那一邊：本頁要**刪**「think carefully」，[[entities/fable-5]] 則要**加**「你在自主執行」那段；effort 旋鈕的通用建議見 [[topics/model-comparison]]「Effort dial 細節」。
-- 從 Opus 5 升上來的四項破壞性 API 變更不在本節，走官方 [migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide#migrating-from-claude-opus-5)。
 
 ## 核心功能
 
@@ -157,7 +159,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[entities/opus-5-6]] — 新代，2026-12-21 發布，是否接手本頁預設地位待查證
+- [[entities/opus-5-6]] — 新代，2026-12-21 發布
 - [[entities/opus-5]] — 前代次旗艦，官方已改列 Legacy，仍可用
 - [[entities/fable-5]] — 現任旗艦；官方稱 Opus 5.5 多數工作表現與其追平
 - [[entities/mythos]] — 同權重無護欄版

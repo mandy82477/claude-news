@@ -39,7 +39,7 @@
 
 ### ⏳ 觀望是有期限的判斷，不是停車場
 
-- **判定**：`/wiki-lint` 5a 執行——全覽表中標 ⏳ 且**發布日距今 > 90 天**者，逐一查日報有無後續。`wiki/topics/community-tech-tools.md` 工具目錄的 ⏳ 走同一張三選一表與同一套查證方法，門檻 30 天，由社群記者執行（`.claude/reporter-rules/community/weekly.md`「community-tech-tools 策展規則」第 4 條）
+- **判定**：`/wiki-lint` 5a 執行——全覽表中標 ⏳ 且**發布日距今 > 90 天**者，逐一查日報有無後續
 - **查證方法（強制）**：用 `scripts/news_mentions.py` 查；別名至少給英文原名、單一關鍵詞、**中文譯名**；逐條看輸出的命中原文行確認真指該功能
 - **三選一，不得留原狀**：
 
@@ -102,13 +102,13 @@
 - **判準句：** 一列一個版本門檻，只收「破壞性變更」與「預設值改變」兩型；純新增功能、已修復或與升版無關者不進表。破壞性變更一律必列；預設值改變只列 Claude Code 重度使用者與 agent 開發者（`.claude/rules/collection-scope.md` 前兩類讀者）會碰到的，窄場景者收進表下一句指官方 changelog。
 - **上限 12 列，依版本降序。退場：** 列的版本距今逾 6 個月即移除，原記錄見 [[entities/claude-code-releases#最新版本]]（發布逾 90 天者在 [[entities/claude-code-archive]]）。
 - **新增列的依據只有官方 changelog**，本庫報導覆蓋率不算數；記者只能提列，由主編於 `/wiki-lint` 查證後填。
-- **主編查證動作：** 抓 anthropics/claude-code 的 CHANGELOG.md 全文（`gh api repos/anthropics/claude-code/contents/CHANGELOG.md` 或官方 raw 連結），對「上次核對版本 → 最新版」逐版掃 breaking／removed／no longer／default 字樣。核對到的最新版本號寫在表上一句，下次從那裡接續。
+- **主編查證動作：** 抓 anthropics/claude-code 的 CHANGELOG.md 全文（`gh api repos/anthropics/claude-code/contents/CHANGELOG.md` 或官方 raw 連結），對「上次核對版本 → 最新版」逐版掃 breaking／removed／no longer／default 字樣。核對到的最新版本號寫在表上一句（「核對到 vX」），下次從那裡接續；比它新的版本發布逾 14 天未核對，`scripts/check_feature_radar.py` 會擋。
 
 每次 ingest：
 
 1. **最新版本行**：與 `wiki/entities/claude-code-releases.md` 版本表最新列同步。今日回報無風險變化時只做這一步，階梯表不動。
 2. **階梯表**：照上方判準句增列。
-3. **表下收尾句**：對得上號的三個已知阻擋性問題（見 [[entities/claude-code]]「現在還沒修好的」）皆不成立時，一句話告訴讀者版本面沒有東西擋著他升級。
+3. **表下收尾句**：對得上號的三個已知阻擋性問題（見 [[entities/claude-code]]「現在還沒修好的」）皆不成立時，一句話告訴讀者版本面沒有東西擋著他升級——只對核對到的版本說，之後的寫明「vX 之後尚未核對」。
 
 **⏰ 倒數中同步：** 同時維護 `## ⏰ 倒數中` section，收錄有明確截止日的事件（促銷到期、計費轉換、棄用時程、配額過渡）。日報出現新 deadline 時新增列；截止日已過的列移除（結果若重要則轉入對應頁面歷史記錄）。每列必填「你該做的決定」欄，回答讀者可執行的行動。空表時寫法：`> 目前沒有已知的截止日。`
 
@@ -169,6 +169,7 @@ Anthropic 對全產品（含 Claude Code）的帳號、年齡、身分驗證政�
 - 官方明確拒絕修復（如 issue 官方回覆 won't fix）→ 標 ⛔；無法從既有資料判定 → 標 ❓，不硬猜。
 - issue 的留言數與讚數住本頁；別頁只寫 issue 號與開關狀態，要數字就連過來。
 - Anthropic Status 事故翻 ✅ 滿 30 天，於 `/wiki-lint` 移到 `entities/claude-code-archive`「服務穩定性：已解決的 Status 事故」（原文照搬、最新在上），🌐 組那一行總數與日期範圍同步改。
+- **🔴 的退場：** 90 天無新回報且非資料完整性類 → 於 `/wiki-lint` 原文移到 `entities/claude-code-archive`「已知問題：逾 90 天無新回報的未修復條目」；名單由 `python scripts/check_known_issues_stale.py` 列，資料遺失類要留的在行尾加 `%% 資料完整性類：不因天數移出 %%`。
 - 移條目時同步該組組頭的統計行。
 
 ---
@@ -275,8 +276,7 @@ Anthropic 對全產品（含 Claude Code）的帳號、年齡、身分驗證政�
 - 第一階只抄名字，**不猜功能**。名字能推測的（`CLAUDE_CODE_DISABLE_TURN_HANDOFF`）也只寫名字，解讀等第 3 階證據。
 - 兩個字的代號旗標（`POLISHED_DEWDROP` 型）進「代號旗標」節，只記出現與消失。
 - 設定類旗標（逾時、識別碼、路徑）來源已過濾不列；若條目誤列，不入表並在回報說明。
-- 第一階滿 30 天零提及 → 移入「靜默表」，不刪（消失時還要對得上）；靜默表不進日報。
-- 頁頂有兩段 callout：自介「本頁是什麼（快照 日期）」不投影；**追蹤表有異動的那天**（新旗標、升階、消失）在它下面覆寫一段 `> **最新動態**（TARGET_DATE）`，一句講這版多了／少了／升了哪幾個。沒異動的日子不動它。
+- 頁頂有兩段 callout：自介「本頁是什麼（快照 日期）」不投影；**追蹤表有異動的那天**（新旗標、升階、消失）在它下面覆寫一段 `> **最新動態**（TARGET_DATE）`，一句講這版多了／少了／升了哪幾個。沒異動的日子不動它；旗標清單無法判讀時也不覆寫，故障紀錄寫進 `%% … %%`。
 - 升到第 4 階出貨的，同輪回報 feature-radar 新增；本頁該列保留並標出貨版本。
 - **追蹤表兩個硬契約，破任一條整支 `scripts/build_flags_mentions.py` exit 2**：① 階欄只寫 1–4 單一數字，備註寫別欄；② **旗標欄必須含一個 `CLAUDE_CODE_…` 字樣的完整名字**（`FLAG_RE = CLAUDE_CODE_[A-Z0-9_]{3,}`），省略前綴的寫法不進追蹤表。對帳腳本靠表頭「旗標」「階」兩欄名定位，欄序可換、可加欄。exit 2 的錯誤訊息只提階欄，原因也可能是前綴——先核旗標名，再核階欄。
 - 表格儲存格一律短句；查證過程與原文比對下沉到時序或 [[entities/claude-code-releases]]。

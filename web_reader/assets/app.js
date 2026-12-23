@@ -447,9 +447,11 @@
       ? `<span class="focus-tag focus-tag--${focusTagCls(effectiveTag)} story__focus-badge">${esc(effectiveTag)}</span>`
       : '';
     // 「已沉澱」徽章 — build_web.py 依 lastNewsUpdate 比對出的今日已沉澱 wiki 頁
-    const sedimentBadges = (s.sedimented || []).map(w =>
-      `<button type="button" class="sediment-chip" title="這則新聞的內容已整理進 wiki 頁「${esc(w.name || w.id)}」，點擊開啟" onclick="event.stopPropagation();openWikiPage('${esc(w.id)}','${esc(w.pageType)}')">已沉澱</button>`
-    ).join('');
+    // 徽章字面是頁名（一則新聞沉澱進三頁時，三顆同名「已沉澱」分不出誰是誰）；「已沉澱」的說明留在 title
+    const sedimentBadges = (s.sedimented || []).map(w => {
+      const nm = w.name || pageInfo(w.id).name || w.id;
+      return `<button type="button" class="sediment-chip" title="這則新聞的內容已整理進 wiki 頁「${esc(nm)}」，點擊開啟" onclick="event.stopPropagation();openWikiPage('${esc(w.id)}','${esc(w.pageType)}')">${esc(nm)}</button>`;
+    }).join('');
     return `<div class="${cls}">
   <div class="story__title"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>${focusBadge}${sedimentBadges}</div>
   ${s.body ? `<div class="story__body">${esc(s.body)}</div>` : ''}
@@ -496,6 +498,7 @@
   // 當日 callout 原文（label／date／body，body 是 markdown，走 mdToHtml 讓 wikilink 變按鈕）。
   // 沒有 reader 欄的日期（改版日之前）退回舊的新聞式渲染，歷史頁不改行為。
   const READER_TOP_STORIES_MAX = 5;
+  const READER_SECTION_OPEN = 3;
   function readerNewsTopHtml(d) {
     const parts = [];
     const focus = focusSectionHtml(d);
@@ -530,7 +533,15 @@
       const spaced = word.split('').join(' ');
       parts.push(`<div class="section section--reader">
 <div class="section__h"><span class="section__h-icon">${esc(icon)}</span><span class="section__h-label">${esc(spaced)}</span><span class="section__h-count">${sec.items.length} items</span></div>`);
-      sec.items.forEach(it => {
+      // 每個領域預設只展開前 READER_SECTION_OPEN 頁，其餘收進「再看 N 頁」。
+      // 這是清單收合（同一天同一件事被多頁各講一次時，首頁不必全攤開），
+      // 不是內容區段收合——wiki 頁內文照舊一律不收合。
+      const rest = sec.items.length - READER_SECTION_OPEN;
+      sec.items.forEach((it, i) => {
+        if (rest > 0 && i === READER_SECTION_OPEN) {
+          parts.push(`<button type="button" class="section__toggle-btn reader-more-btn" aria-expanded="false" onclick="this.nextElementSibling.hidden=false;this.remove()">再看 ${rest} 頁</button>
+<div class="reader-more" hidden>`);
+        }
         const link = it.page ? wikilinkButtonHtml(it.name ? `${it.page}|${it.name}` : it.page) : '';
         const meta = it.label ? esc(it.label) : '';  // 日期不印：整頁就是那一天（丙-3）
         parts.push(`<div class="reader-item">
@@ -538,6 +549,7 @@
   <div class="reader-item__body">${mdToHtml(it.body || '')}</div>
 </div>`);
       });
+      if (rest > 0) parts.push('</div>');
       parts.push('</div>');
     });
     return parts.join('\n');
@@ -772,7 +784,7 @@
     const weeklyNote = activeDomain === 'weekly'
       ? '<div class="kb-filter-note">這些頁面採每週策展維護，更新日期停留數天屬正常節奏，並非漏更新。</div>'
       : activeDomain === '💻 開發實務'
-      ? '<div class="kb-filter-note">程式開發實務——做某件事該下哪個 skill、卡住了找社群首選、寫 code 選哪個模型。</div>'
+      ? '<div class="kb-filter-note">程式開發實務——照開發流程的階段查：官方怎麼做、社群補了什麼、哪裡會踩雷。</div>'
       : '';
     container.innerHTML = weeklyNote + filtered.map(item => {
       const kbType = kbTypeOf(item);
@@ -785,7 +797,7 @@
   <div class="entity-row__name"><span class="entity-row__zh">${esc(item.name || item.id)}</span><span class="entity-row__slug">${esc(item.id)}</span></div>
   <div><span class="kb-type-pill kb-type-pill--${typePillCls}">${weekly ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px;margin-right:3px"><rect x="3" y="5" width="18" height="16" rx="1"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="8" y1="3" x2="8" y2="7"></line><line x1="16" y1="3" x2="16" y2="7"></line></svg>' : ''}${esc(typeLabel)}</span></div>
   <div><span class="pill pill--${item.pill}">${esc(statusLabelShort(item.status))}</span></div>
-  <div class="entity-row__summary">${esc(item.latestHeadline || '')}</div>
+  <div class="entity-row__summary">${esc(item.latestHeadline || item.summary || '')}</div>
   <div class="entity-row__updated">${item.lastNewsUpdate === today ? '<span class="badge-new">今日</span>' : ''}${esc(item.lastNewsUpdate || item.lastUpdated || item.startDate || item.firstSeen || '')}</div>
 </div>`;
     }).join('');
@@ -1440,6 +1452,12 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
       || today;
     const subEl = $('#wiki-sub');
     if (subEl) subEl.textContent = `最後更新：${lastUpdated} · 共 ${totalPages} 個頁面`;
+    // 任務入口：wiki/index.md 的「我想……｜去哪」表（#/wiki/index）。放在清單與卡片之上，
+    // 讓帶著一件事來的讀者不必先猜頁名。
+    if (subEl && !$('#wiki-task-entry')) {
+      subEl.insertAdjacentHTML('afterend',
+        `<a id="wiki-task-entry" class="wiki-task-entry" href="${esc(routeHash({ view: 'page', id: 'index' }))}"><span class="wiki-task-entry__t">我想做什麼 → 去哪</span><span class="wiki-task-entry__d">照你要做的事找頁面，不必先知道頁名</span><span class="wiki-task-entry__arrow" aria-hidden="true">→</span></a>`);
+    }
 
     // Populate radar card last-updated label
     const radarMeta = $('#radar-card-updated');
@@ -1622,6 +1640,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     unknown:   { bg: 'et-unknown',   icon: '❓', label: '未確認' },
   };
 
+  const ET_TABLE_ANCHOR = '企業工具使用現況';  // 正文既有的摘要表所在節；手機改看這張
   function renderEnterpriseMatrix(tracker) {
     const { enterprises, tools, matrix } = tracker;
     if (!enterprises?.length || !tools?.length) return '';
@@ -1660,7 +1679,11 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
       `<span class="et-legend-item"><span class="${s.bg} et-legend-dot"></span>${s.label}</span>`
     ).join('');
 
+    // ≤480px：二十幾欄的矩陣在手機上首屏只剩公司名，不顯示（design.css `.et-mobile-note` 區塊），
+    // 改給一句說明並指到正文既有的「企業工具使用現況」表；桌機照舊橫捲。
+    const tableHref = routeHash({ view: 'page', id: 'enterprise-tool-tracker', anchor: ET_TABLE_ANCHOR });
     return `<div class="et-wrap">
+  <p class="et-mobile-note">矩陣請用桌機查看（${enterprises.length} 家企業 × ${tools.length} 種工具，手機螢幕放不下）。每家用什麼、現在的狀態，看下面的<a class="wikilink" href="${esc(tableHref)}">${esc(ET_TABLE_ANCHOR)}</a>表。</p>
   <div class="et-legend">${legend}</div>
   <div class="et-scroll">
     <table class="et-matrix">
@@ -1749,7 +1772,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
   // 頁 id → openWikiPage 的 type（只影響詳頁的型別標籤 fallback）
   function wikiTypeOf(id) {
     if (id === 'feature-radar') return 'radar';
-    if (id === 'overview' || /^feature-radar-archive/.test(id)) return 'overview';
+    if (id === 'overview' || id === 'index' || /^feature-radar-archive/.test(id)) return 'overview';
     const wdata = window.WIKI_DATA || {};
     return (wdata.topics || []).some(t => t.id === id) ? 'topic' : 'entity';
   }
@@ -1787,8 +1810,18 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
   }
 
   // 表格儲存格等單行文字（不包 <p>）：跳脫＋解析 wikilink，不跑完整 marked
+  // 另轉兩種行內 markdown：`code` 與 [文字](http…)。先把 code 抽成佔位符，
+  // 免得 code 裡的方括號被當成連結；連結只認 http(s)，其餘原樣留字。
   function weeklyInlineText(text) {
-    return esc(text || '').replace(/\[\[([^\]]+)\]\]/g, (_, p) => wikilinkButtonHtml(p));
+    const codes = [];
+    let out = esc(text || '').replace(/`([^`\n]+)`/g, (_, c) => {
+      codes.push(c);
+      return `\u0000${codes.length - 1}\u0000`;
+    });
+    out = out.replace(/\[\[([^\]]+)\]\]/g, (_, p) => wikilinkButtonHtml(p));
+    out = out.replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/g,
+      (_, label, url) => `<a href="${url}" target="_blank" rel="noopener">${label}</a>`);
+    return out.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[+i]}</code>`);
   }
 
   // 頭條敘事 deck：取 §H2 title 冒號後半（如「一、頭條敘事：X」→「X」）；
@@ -1875,7 +1908,8 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
 
   function renderMarkdownBody(raw, opts = {}) {
     let md = raw || '';
-    md = md.replace(/^#[^#][^\n]*\n/, '');
+    // H1 前可能有空行（frontmatter 與標題之間多一行的頁）——不吃掉的話正文會再印一次大標題
+    md = md.replace(/^\s*#[^#][^\n]*\n/, '');
     if (opts.stripMeta !== false) {
       md = stripHeaderFields(md);
     }
@@ -2347,16 +2381,14 @@ ${d.gist ? `<div class="wpeek__gist">${esc(d.gist)}</div>` : ''}
         parts.push(`
     <div class="weekly-bets__head">
       <span class="weekly-bets__dir">→ 下週盯這些</span>
-      <span class="weekly-bets__title">本期新立的預告 · 待 ${esc(nextId)} 回收</span>
+      <span class="weekly-bets__title">本期新立的預告 · 待回收 · ${esc(nextId)}</span>
     </div>
     <div class="weekly-bets">`);
+        // 「待回收 · Wnn」只在上面標頭印一次；每張卡不再重複，類型標籤也不上螢幕
         forecasts.forEach(fc => {
           parts.push(`
       <div class="weekly-bet">
-        <span class="weekly-bet__type">${weeklyInlineText(fc.type)}</span>
         <div class="weekly-bet__forecast">${weeklyInlineText(fc.forecast)}</div>
-        <div class="weekly-bet__rule"></div>
-        <div class="weekly-bet__ledger"><span class="weekly-bet__ledger-mark"></span>待回收 · ${esc(nextId)}</div>
       </div>`);
         });
         parts.push(`
@@ -2535,15 +2567,16 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     // 人物頁：build 端只給人物頁 anthropicRel 這個 key（值可為 null）；子頁（有 parent）不算
     const isPerson = isPersonPage(item);
     const metaRows = [];
-    if (item.entityType && !isPerson) metaRows.push({ label: '類型',     val: item.entityType });
-    if (item.status && !isPerson)     metaRows.push({ label: '狀態',     val: statusLabelFull(item.status) });
+    // dup＝頁頂 pill 已經印過同一個值；手機把 meta 壓成一行時不再印第二次（design.css .detail__meta-row--dup）
+    if (item.entityType && !isPerson) metaRows.push({ label: '類型',     val: item.entityType, dup: true });
+    if (item.status && !isPerson)     metaRows.push({ label: '狀態',     val: statusLabelFull(item.status), dup: true });
     if (item.firstSeen)  metaRows.push({ label: '首次出現', val: item.firstSeen });
     if (item.startDate)  metaRows.push({ label: '開始日期', val: item.startDate });
     if (item.lastUpdated)metaRows.push({ label: '最後更新', val: item.lastUpdated });
     if (item.updateFreq) metaRows.push({ label: '更新頻率', val: item.updateFreq });
 
     const metaHtml = metaRows.map(r =>
-      `<div class="detail__meta-row"><span class="detail__meta-label">${esc(r.label)}</span><span>${esc(r.val)}</span></div>`
+      `<div class="detail__meta-row${r.dup ? ' detail__meta-row--dup' : ''}"><span class="detail__meta-label">${esc(r.label)}</span><span>${esc(r.val)}</span></div>`
     ).join('');
 
     const _pt = item.pageType || type;
@@ -2628,8 +2661,10 @@ ${isPerson ? '' : olderHtml}`;
     if (id === 'community-tech-tools') injectToolsInsights($('#detail-content'));
     if (id === 'market-signals') enhanceMarketPage($('#detail-content'), hasMarketBoard ? item.marketEvents : []);
     if (hasRadarBoard) enhanceRadarPage($('#detail-content'), item.radarFeatures);
+    if (id === 'claude-code-experimental') foldNameOnlyFlags($('#detail-content'));
     familyBarScroll();
     buildToc(id);
+    markScrollTables();   // 上面幾個專屬渲染會新增或搬動表格，全部排定後再量一次
     currentDetail = 'page:' + id;
     // 錨點落點與捲動還原由 route() 在渲染完成後統一處理
   }
@@ -2879,7 +2914,7 @@ ${isPerson ? '' : olderHtml}`;
 </details>`;
     }).join('');
     return `<section class="mlatest" id="mlatest" aria-label="最新判讀">
-<div class="wkids__h">最新判讀<small>最近 ${list.length} 則，每則最後有「一課」</small></div>
+<div class="wkids__h">最新判讀<small>最近 ${list.length} 則，有新課時最後附「一課」</small></div>
 ${items}
 </section>`;
   }
@@ -2965,32 +3000,42 @@ ${items}
       return out;
     };
 
+    // 已被頁頂圖形取代的原始表：不再攤開渲染第二次（手機上狀態欄會被擠成直排），
+    // 收進「展開原始表格」，比照功能雷達全覽表。原本只設 tbl.hidden，但
+    // `.detail__body table { display: block }` 會蓋掉 hidden 屬性，表格其實一直看得到。
+    // 表格可能被通用樣式包在橫捲容器裡，所以往下找一層、搬的時候連外層一起搬。
+    const sectionTable = h2 => {
+      for (const el of sectionEls(h2)) {
+        if (el.tagName === 'TABLE') return el;
+        if (el.tagName === 'DETAILS') continue;
+        const inner = el.querySelector && el.querySelector('table');
+        if (inner) return el;
+      }
+      return null;
+    };
+    const foldSourceTable = (holder, target, linkText, tail) => {
+      if (!holder) return;
+      const rows = holder.querySelectorAll('tbody tr').length;
+      const back = document.createElement('p');
+      back.className = 'mboard__back';
+      back.innerHTML = `<button type="button" class="wikilink">${esc(linkText)}</button>${esc(tail)}`;
+      back.querySelector('button').addEventListener('click', () => target.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+      const box = document.createElement('details');
+      box.className = 'rboard__older msrc';
+      box.innerHTML = `<summary>展開原始表格（${rows} 列）</summary>`;
+      holder.before(back, box);
+      box.appendChild(holder);
+    };
     // 正文的路線圖表已由頁頂步驟圖取代
     const roadH2 = h2s.find(h => h.textContent.trim().startsWith('上市路線圖'));
     const road = root.querySelector('#mroad');
     if (road && roadH2) {
-      const tbl = sectionEls(roadH2).find(el => el.tagName === 'TABLE');
-      if (tbl) {
-        tbl.hidden = true;
-        const back = document.createElement('p');
-        back.className = 'mboard__back';
-        back.innerHTML = '<button type="button" class="wikilink">十步的內容在頁頂的路線圖</button>。';
-        back.querySelector('button').addEventListener('click', () => road.scrollIntoView({ behavior: 'smooth', block: 'start' }));
-        tbl.after(back);
-      }
+      foldSourceTable(sectionTable(roadH2), road, '十步的內容在頁頂的路線圖', '。');
     }
     // 正文的事件表已由頁頂時間軸取代：收起表格，留說明句與細節段
     const evH2 = h2s.find(h => h.textContent.trim().startsWith('接下來要盯的事件'));
     if (board && evH2) {
-      const tbl = sectionEls(evH2).find(el => el.tagName === 'TABLE');
-      if (tbl) {
-        tbl.hidden = true;
-        const back = document.createElement('p');
-        back.className = 'mboard__back';
-        back.innerHTML = '<button type="button" class="wikilink">事件表在頁頂的時間軸</button>，下面是各件事的細節。';
-        back.querySelector('button').addEventListener('click', () => board.scrollIntoView({ behavior: 'smooth', block: 'start' }));
-        tbl.after(back);
-      }
+      foldSourceTable(sectionTable(evH2), board, '事件表在頁頂的時間軸', '，下面是各件事的細節。');
     }
 
     // 標的表 → 卡片
@@ -3103,7 +3148,13 @@ ${ticker && byTicker[ticker] ? `<div class="mcard__evs"><span class="mcard__k">�
     no:    { label: '不推薦', cls: 'down', icon: '<path d="M4 4l8 8M12 4l-8 8"/>' },
   };
   const RADAR_PRODUCT = { code: 'Claude Code', app: 'Claude 應用', api: 'API／SDK' };
-  const RADAR_NEW_DAYS = 14, RADAR_NEW_MAX = 8, RADAR_PAGE = 15;
+  // 卡片上限 3：8 張卡在手機上佔五千多 px，把有期限的「⭐ 現在值得跟」「⏰ 倒數中」擠到很後面；
+  // 其餘近期功能在下面的清單裡照樣找得到。
+  const RADAR_NEW_DAYS = 14, RADAR_NEW_MAX = 3, RADAR_PAGE = 15;
+  // 頁面順序（enhanceRadarPage 接線）：當日 callout → RADAR_LEAD 各節 → 功能卡片與清單 → 其餘正文 → RADAR_TAIL 各節。
+  // markdown 的段落順序不動，只改畫面上的排列；節名用開頭比對，對不到就維持原位。
+  const RADAR_LEAD = ['⭐ 現在值得跟', '⏰ 倒數中'];
+  const RADAR_TAIL = ['評分說明'];
 
   function radarVerdictTag(v) {
     const d = RADAR_VERDICT[v] || RADAR_VERDICT.wait;
@@ -3155,16 +3206,20 @@ ${radarDetail(f, true)}
       `<button type="button" class="domain-chip" data-rv="${v}">${RADAR_VERDICT[v].label} ${counts[v]}</button>`).join('');
     const pchips = ['code', 'app', 'api'].map(p =>
       `<button type="button" class="rboard__pchip" data-rp="${p}" aria-pressed="false">${RADAR_PRODUCT[p]}</button>`).join('');
+    // 篩選鈕在卡片區最前面；一旦篩選或搜尋，最新功能卡片讓位，結果清單直接接在篩選列下面
     return `<section class="rboard" id="rboard" aria-label="功能雷達">
-<div class="wkids__h">最新功能怎麼用<small>近 ${RADAR_NEW_DAYS} 天，${fresh.length} 個</small></div>
-<div class="rcards">${cards || '<p class="rfeat__none">近兩週沒有新功能。</p>'}</div>
-<div class="wkids__h rboard__allh">全部功能<small>${features.length} 個，點一列看怎麼用</small></div>
+<div class="wkids__h rboard__allh">全部功能<small>${features.length} 個，選一種或搜尋就直接列出</small></div>
 <div class="domain-chips rboard__vchips" role="group" aria-label="依試用價值篩選">
   <button type="button" class="domain-chip domain-chip--active" data-rv="">全部 ${features.length}</button>${vchips}
 </div>
 <div class="rboard__tools">
   <div class="rboard__pchips" role="group" aria-label="依產品篩選">${pchips}</div>
   <input type="search" class="rboard__search" id="rboard-q" placeholder="找功能名稱或關鍵字" aria-label="搜尋功能">
+</div>
+<div class="rboard__fresh" id="rboard-fresh">
+<div class="wkids__h">最新功能怎麼用<small>近 ${RADAR_NEW_DAYS} 天最新的 ${fresh.length} 個</small></div>
+<div class="rcards">${cards || '<p class="rfeat__none">近兩週沒有新功能。</p>'}</div>
+<div class="wkids__h rboard__listh">全部功能清單<small>點一列看怎麼用</small></div>
 </div>
 <ul class="rlist" id="rboard-list"></ul>
 <div class="rboard__foot"><span id="rboard-count"></span><button type="button" class="rboard__morebtn" id="rboard-more">再看 ${RADAR_PAGE} 個</button></div>
@@ -3208,11 +3263,14 @@ ${open ? `<div class="rrow__panel"><div class="rfeat__meta">${radarMeta(f)}${rad
       }).join('') || '<li class="rfeat__none">沒有符合的功能，換個條件試試。</li>';
       board.querySelector('#rboard-count').textContent = hits.length ? `顯示 ${page.length}／${hits.length} 個` : '';
       board.querySelector('#rboard-more').hidden = hits.length <= state.shown;
+      // 有篩選或搜尋時最新功能卡片讓位：結果緊接在篩選列下面，不必捲過卡片才看得到
+      const fresh = board.querySelector('#rboard-fresh');
+      if (fresh) fresh.hidden = !!(state.v || state.p || state.q);
     }
     function gotoEntry(anchor) {
       if (!body) return;
       const norm = s => s.replace(/\s+/g, '');
-      const h = [...body.querySelectorAll('h3')].find(x => norm(x.textContent) === norm(anchor.replace(/`/g, '')));
+      const h = [...body.querySelectorAll('h3')].find(x => !x.closest('#rboard') && norm(x.textContent) === norm(anchor.replace(/`/g, '')));
       if (h) { h.style.scrollMarginTop = '110px'; h.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     }
     board.addEventListener('click', e => {
@@ -3263,12 +3321,96 @@ ${open ? `<div class="rrow__panel"><div class="rfeat__meta">${radarMeta(f)}${rad
         box.innerHTML = `<summary>展開原始表格（${features.length} 列）</summary>`;
         const note = document.createElement('p');
         note.className = 'mboard__back';
-        note.innerHTML = '這張表已改成<button type="button" class="wikilink">頁頂可篩選的功能清單</button>。';
+        note.innerHTML = '這張表已改成<button type="button" class="wikilink">上面可篩選的功能清單</button>。';
         note.querySelector('button').addEventListener('click', () => board.querySelector('.rboard__allh').scrollIntoView({ behavior: 'smooth', block: 'start' }));
         tbl.before(note, box);
         box.appendChild(tbl);
       }
     }
+    // 畫面順序：當日 callout → ⭐ → ⏰ → 功能卡片與清單 → 其餘正文 → 評分說明（頁尾）。
+    // 有期限的東西先給讀者；卡片區原本插在正文之前，把這三段推到六千多 px 之後。
+    // 只搬 DOM：標題 id 不變（錨點照舊），目錄在這之後才建，順序跟著畫面走。
+    const topH2s = [...body.querySelectorAll(':scope > h2')];
+    const sectionOf = name => {
+      const h = topH2s.find(x => x.textContent.trim().startsWith(name));
+      if (!h) return [];
+      const out = [h];
+      for (let el = h.nextElementSibling; el && el.tagName !== 'H2'; el = el.nextElementSibling) out.push(el);
+      return out;
+    };
+    const slot = document.createElement('div');
+    if (topH2s.length) topH2s[0].before(slot); else body.appendChild(slot);
+    RADAR_LEAD.forEach(name => sectionOf(name).forEach(el => slot.before(el)));
+    slot.replaceWith(board);
+    RADAR_TAIL.forEach(name => sectionOf(name).forEach(el => body.appendChild(el)));
+  }
+
+  // ── 實驗功能頁：只有名字的旗標（階＝1）收進一個可展開的區塊 ─────────────────
+  // 旗標追蹤表三百多列裡九成是「只在程式本體出現過名字」，手機上把有證據的二十幾列埋掉。
+  // 只改畫面：markdown 與資料不動（scripts/build_flags_mentions.py 靠那張表對帳）。
+  // 這收的是表格列，不是標題區段——「內容一律不收合」保護的錨點都指向標題，不受影響。
+  // 找得到：<details> 內的文字瀏覽器頁內搜尋會自動展開（Chromium）；另給一個旗標名稱篩選框。
+  const FLAG_TIER_COL = '階', FLAG_NAME_COL = '旗標', FLAG_FOLD_MIN = 10;
+  function foldNameOnlyFlags(root) {
+    const body = root && root.querySelector('.detail__body');
+    if (!body) return;
+    const table = [...body.querySelectorAll('table')].find(t => {
+      const heads = [...t.querySelectorAll('thead th')].map(th => th.textContent.trim());
+      return heads.includes(FLAG_NAME_COL) && heads.includes(FLAG_TIER_COL);
+    });
+    if (!table) return;
+    const heads = [...table.querySelectorAll('thead th')];
+    const tierCol = heads.findIndex(th => th.textContent.trim() === FLAG_TIER_COL);
+    const bare = [...table.querySelectorAll('tbody tr')].filter(tr => /^1(\D|$)/.test((tr.cells[tierCol]?.textContent || '').trim()));
+    if (bare.length < FLAG_FOLD_MIN) return;
+
+    // 留在主表的是有證據的列：旗標名可在底線處換行，不讓一欄不可斷的代號把證據欄擠成直排
+    table.classList.add('flagtable');
+    const nameCol = heads.findIndex(th => th.textContent.trim() === FLAG_NAME_COL);
+    [...table.querySelectorAll('tbody tr')].filter(tr => !bare.includes(tr)).forEach(tr => {
+      tr.cells[nameCol]?.querySelectorAll('code').forEach(c => {
+        if (!c.children.length) c.innerHTML = esc(c.textContent).replace(/_/g, '_<wbr>');
+      });
+    });
+
+    const fold = document.createElement('table');
+    fold.className = 'flagfold__table';
+    const thead = table.querySelector('thead').cloneNode(true);
+    const tbody = document.createElement('tbody');
+    bare.forEach(tr => tbody.appendChild(tr));
+    fold.append(thead, tbody);
+    // 這些列的「階」與兩個證據欄都是空的：欄位留在 DOM，畫面上不佔寬度
+    const isBlank = td => /^[—\-－\s]*$/.test(td.textContent);
+    const fths = [...thead.querySelectorAll('th')];
+    fths.forEach((th, col) => {
+      if (col !== tierCol && !bare.every(tr => !tr.cells[col] || isBlank(tr.cells[col]))) return;
+      th.classList.add('flagfold__skip');
+      bare.forEach(tr => tr.cells[col] && tr.cells[col].classList.add('flagfold__skip'));
+    });
+    fths.forEach((th, col) => {
+      th.classList.remove('sort-asc', 'sort-desc');
+      th.addEventListener('click', () => sortTable(fold, col, th, fths));
+    });
+
+    const box = document.createElement('details');
+    box.className = 'rboard__older flagfold';
+    box.id = 'flagfold';
+    box.innerHTML = `<summary>只有名字的旗標（${bare.length}）</summary>
+<p class="flagfold__note">這些旗標只在程式本體裡出現過名字，官方與社群都還沒有說法；有說法的 ${table.querySelectorAll('tbody tr').length} 個在上面的表。</p>
+<input type="search" class="rboard__search flagfold__q" placeholder="找旗標名稱" aria-label="在只有名字的旗標裡找">
+<p class="flagfold__count" aria-live="polite"></p>`;
+    box.appendChild(fold);
+    // 表格可能被通用樣式包在橫捲容器裡：接在最外層容器之後
+    let holder = table;
+    while (holder.parentElement && holder.parentElement !== body) holder = holder.parentElement;
+    holder.after(box);
+    const count = box.querySelector('.flagfold__count');
+    box.querySelector('.flagfold__q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      let shown = 0;
+      bare.forEach(tr => { tr.hidden = !!q && !tr.textContent.toLowerCase().includes(q); if (!tr.hidden) shown++; });
+      count.textContent = q ? `符合 ${shown}／${bare.length} 個` : '';
+    });
   }
 
   function wrowHtml(id, name, gist, date, why, hidden, fresh) {
@@ -3503,10 +3645,121 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     return snippet;
   }
 
+  // q 可以是字串或詞陣列（拆詞搜尋時每個命中的詞都標）；長詞先比，避免短詞搶走長詞的一段
   function highlight(text, q) {
-    if (!q || !text) return esc(text);
-    const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+    const terms = (Array.isArray(q) ? q : [q]).filter(Boolean).map(t => esc(t));
+    if (!terms.length || !text) return esc(text);
+    terms.sort((a, b) => b.length - a.length);
+    const re = new RegExp('(' + terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi');
     return esc(text).replace(re, '<mark>$1</mark>');
+  }
+
+  // 查詢拆詞：以空白分詞。含中文的詞整串找不到時，退回它的片段——
+  // 中文連續段切成 2 字元滑動片段、英數段原樣——讓「MCP 怎麼設定」這種問句也有結果。
+  function searchTerms(q) {
+    const CJK = /[\u3400-\u9fff]/;
+    return String(q || '').toLowerCase().split(/\s+/).filter(Boolean).map(t => {
+      const grams = [];
+      if (CJK.test(t)) {
+        const runs = t.match(/[\u3400-\u9fff]+|[^\u3400-\u9fff]+/g) || [];
+        if (runs.length > 1 || t.length > 2) {
+          runs.forEach(run => {
+            if (CJK.test(run) && run.length > 2) {
+              for (let i = 0; i < run.length - 1; i++) grams.push(run.slice(i, i + 2));
+            } else {
+              grams.push(run);
+            }
+          });
+        }
+      }
+      return { t, grams };
+    });
+  }
+
+  // 搜尋排序（純函式，src/tests/test_web_search.py 直接跑這段）：
+  // 每個詞都要命中（AND）；欄位分數照舊（頁名＞id＞摘要＞內文），內文命中次數加分；
+  // 封存頁與舊日報降權，讓現行 wiki 頁排在前面；同分時日期新的在前。
+  // dates：{ wiki 頁 id: 最後新聞更新日 }，日報與週報用自己的 id 當日期。
+  function rankSearch(corpus, q, dates) {
+    const lq = String(q || '').trim().toLowerCase();
+    const terms = searchTerms(lq);
+    if (!terms.length) return [];
+    const multi = terms.length > 1;
+    const wholeWord = (hay, t) => {
+      if (!/^[a-z0-9]/.test(t) || !/[a-z0-9]$/.test(t)) return true;   // 中文沒有詞界，子字串就算
+      let i = -1;
+      while ((i = hay.indexOf(t, i + 1)) !== -1) {
+        const before = i ? hay[i - 1] : '', after = hay[i + t.length] || '';
+        if (!/[a-z0-9]/.test(before) && !/[a-z0-9]/.test(after)) return true;
+      }
+      return false;
+    };
+    const fieldScore = (f, t) => {
+      if (f.name === t || f.id === t) return 100;
+      // 多詞查詢裡，英數詞只咬到別的字的一部分（mode 咬到 model）不算頁名命中；
+      // 單詞查詢保留邊打邊找的前綴行為。
+      const nameOk = f.name.includes(t) && (!multi || wholeWord(f.name, t));
+      const idOk = f.id.includes(t) && (!multi || wholeWord(f.id, t));
+      if (nameOk && f.name.startsWith(t)) return 80;
+      if (idOk && f.id.startsWith(t)) return 70;
+      if (nameOk) return 50;
+      if (idOk) return 40;
+      if (f.summary.includes(t)) return 20;
+      if (f.text.includes(t)) return 10;
+      return 0;
+    };
+    const countBonus = (hay, t) => {
+      let n = 0, i = 0;
+      while (n < 60 && (i = hay.indexOf(t, i)) !== -1) { n++; i += t.length; }
+      return Math.log2(1 + n) * 2;
+    };
+    const digestIds = corpus.filter(x => x.type === 'digest').map(x => x.id).sort();
+    const newestDigest = digestIds.length ? digestIds[digestIds.length - 1] : '';
+    const recentCut = newestDigest
+      ? new Date(new Date(newestDigest + 'T00:00:00Z').getTime() - 7 * 86400000).toISOString().slice(0, 10)
+      : '';
+    const recentWeeks = corpus.filter(x => x.type === 'weekly').map(x => x.id).sort().slice(-2);
+    const out = [];
+    corpus.forEach(item => {
+      const f = {
+        name: (item.name || '').toLowerCase(), id: (item.id || '').toLowerCase(),
+        summary: (item.summary || '').toLowerCase(), text: (item.text || '').toLowerCase(),
+      };
+      let total = 0, nameHit = false;
+      const hits = [];
+      for (const { t, grams } of terms) {
+        let s = fieldScore(f, t);
+        if (s) {
+          if (s >= 40) nameHit = true;
+          s += countBonus(f.text, t);
+          hits.push(t);
+        } else if (grams.length) {
+          let sub = 0;
+          grams.forEach(g => {
+            const gs = fieldScore(f, g);
+            if (gs) { sub += gs + countBonus(f.text, g); hits.push(g); }
+          });
+          s = (sub / grams.length) * 0.5;   // 片段比對是退路，分數打對折
+        }
+        if (!s) return;
+        total += s;
+      }
+      let score = total / terms.length;
+      if (terms.length > 1) {
+        const ps = fieldScore(f, lq);        // 整句原樣出現再加分
+        if (ps) { score += ps * 0.5 + countBonus(f.text, lq); hits.unshift(lq); if (ps >= 40) nameHit = true; }
+      }
+      const type = item.type || item.pageType || 'entity';
+      const archived = /-archive(-|$)/.test(f.id) || f.name.includes('封存');
+      let date = (dates && dates[item.id]) || '';
+      if (type === 'digest' || type === 'weekly') date = item.id || '';
+      if (archived) score *= 0.3;
+      else if (type === 'digest') score *= (recentCut && item.id >= recentCut) ? 0.8 : 0.5;
+      else if (type === 'weekly') score *= recentWeeks.includes(item.id) ? 0.9 : 0.5;
+      out.push({ item, score, nameHit, hits, date });
+    });
+    out.sort((a, b) => (b.score - a.score) || (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+    return out.slice(0, 10);
   }
 
   function runSearch(q) {
@@ -3529,22 +3782,12 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
       return;
     }
 
-    const lq = q.toLowerCase();
-    const scored = _searchCorpus.map(item => {
-      const name    = (item.name    || '').toLowerCase();
-      const id      = (item.id      || '').toLowerCase();
-      const summary = (item.summary || '').toLowerCase();
-      const text    = (item.text    || '').toLowerCase();
-      let score = 0;
-      if (name === lq || id === lq)   score = 100;
-      else if (name.startsWith(lq))   score = 80;
-      else if (id.startsWith(lq))     score = 70;
-      else if (name.includes(lq))     score = 50;
-      else if (id.includes(lq))       score = 40;
-      else if (summary.includes(lq))  score = 20;
-      else if (text.includes(lq))     score = 10;
-      return { item, score };
-    }).filter(r => r.score > 0).sort((a, b) => b.score - a.score).slice(0, 10);
+    const _wd = window.WIKI_DATA || {};
+    const dates = {};
+    [...(_wd.entities || []), ...(_wd.topics || [])].forEach(p => {
+      dates[p.id] = p.lastNewsUpdate || p.lastUpdated || '';
+    });
+    const scored = rankSearch(_searchCorpus, q, dates);
 
     scheduleSearchLog(q, scored.length);
 
@@ -3553,7 +3796,7 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
       return;
     }
 
-    results.innerHTML = scored.map(({ item, score }, i) => {
+    results.innerHTML = scored.map(({ item, nameHit, hits }, i) => {
       const pageType  = item.type || item.pageType || 'entity';
       const isRadar   = pageType === 'radar';
       const isDigest  = pageType === 'digest';
@@ -3563,9 +3806,11 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
 
       // For name/summary hits show summary; for content hits show match context
       let snippetHtml = '';
-      if (score <= 20 && item.text) {
-        const raw = getSnippet(item.text, q);
-        if (raw) snippetHtml = `<div class="search-result__snippet">${highlight(raw, q)}</div>`;
+      if (!nameHit && item.text) {
+        const lowText = item.text.toLowerCase();
+        const at = hits.find(h => lowText.includes(h));
+        const raw = at ? getSnippet(item.text, at) : '';
+        if (raw) snippetHtml = `<div class="search-result__snippet">${highlight(raw, hits)}</div>`;
       } else if (item.summary) {
         snippetHtml = `<div class="search-result__summary">${esc(item.summary.slice(0, 90))}…</div>`;
       }
@@ -3579,7 +3824,7 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
                    onclick="pickSearch('${esc(item.id)}','${esc(pageType)}')">
   <span class="search-result__type search-result__type--${typeCls}">${typeLabel}</span>
   <div class="search-result__body">
-    <div class="search-result__name">${highlight(item.name || item.id, q)}</div>
+    <div class="search-result__name">${highlight(item.name || item.id, hits)}</div>
     ${snippetHtml}
   </div>
   ${pillHtml}
@@ -3725,7 +3970,13 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
 <div class="tools-insights__filter-bar">
   ${filterBtns.map(f => `<button class="tools-insights__filter-btn${f.key === 'all' ? ' is-active' : ''}" data-filter="${esc(f.key)}" onclick="_setToolsFilter('${f.key.replace(/'/g, "\\'")}')">${esc(f.label)}</button>`).join('')}
 </div>`;
-    body.insertAdjacentElement('beforebegin', panel);
+    // 手機：工具概覽放在頁頂 callout 之後，讓今日結論先上第一屏；桌機照舊放正文之前
+    const callout = body.querySelector(':scope > blockquote');
+    if (callout && window.matchMedia && window.matchMedia('(max-width: 640px)').matches) {
+      callout.insertAdjacentElement('afterend', panel);
+    } else {
+      body.insertAdjacentElement('beforebegin', panel);
+    }
     _toolsFilterActive = 'all';
 
     // Auto-sort by adoption (col 2) descending on load: ✅ → ⚡ → ⏳ → ⚠️
@@ -3862,6 +4113,32 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
         th.classList.add('sortable');
         th.addEventListener('click', () => sortTable(table, col, th, ths));
       });
+    });
+    markScrollTables();
+  }
+
+  // 寬表第一欄固定：只給真的橫向捲得動的表掛 .tbl-scroll（樣式在 design.css）。
+  // ResizeObserver 讓轉向、改視窗寬、原本收著後來展開的表都會重量一次。
+  // 同一個寬度下只量一次：掛上 class 會讓第一欄變窄，再量會在「溢出／不溢出」之間來回跳。
+  let _tblRO = null;
+  function markScrollTables() {
+    const mark = t => {
+      const cw = t.clientWidth;
+      if (!cw || t._tblCw === cw) return;
+      t._tblCw = cw;
+      t.classList.remove('tbl-scroll');
+      if (t.scrollWidth <= cw + 1) return;
+      // 第一欄固定寬：原寬，上限四成可視寬、下限 72px（太窄會變直排）
+      const first = t.querySelector('tr > :first-child');
+      const w = first ? first.getBoundingClientRect().width : 0;
+      t.style.setProperty('--tbl-col1', Math.round(Math.max(72, Math.min(w, cw * 0.4))) + 'px');
+      t.classList.add('tbl-scroll');
+    };
+    if (_tblRO) _tblRO.disconnect();
+    else if (typeof ResizeObserver !== 'undefined') _tblRO = new ResizeObserver(es => es.forEach(e => mark(e.target)));
+    document.querySelectorAll('.detail__body table').forEach(t => {
+      mark(t);
+      if (_tblRO) _tblRO.observe(t);
     });
   }
 
@@ -4657,13 +4934,14 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     const rows = [];
     if (item.identity) {
       const auto = item.identitySource === 'index' ? '<span class="pp-fields__auto">自動擷取</span>' : '';
-      rows.push(['身分', `<span class="pp-fields__v pp-fields__v--id">${esc(item.identity)}${auto}</span>`]);
+      rows.push(['身分', `<span class="pp-fields__v pp-fields__v--id">${esc(item.identity)}${auto}</span>`, 'id']);
     }
-    if (item.anthropicRel) rows.push(['與 Anthropic', `<span class="pp-fields__v">${esc(ppRelLong(item.anthropicRel))}</span>`]);
-    if (item.func) rows.push(['職能', `<span class="pp-fields__v">${esc(item.func)}</span>`]);
-    if (item.why) rows.push(['為何追蹤', `<span class="pp-fields__v pp-fields__v--why">${esc(item.why)}</span>`]);
+    if (item.anthropicRel) rows.push(['與 Anthropic', `<span class="pp-fields__v">${esc(ppRelLong(item.anthropicRel))}</span>`, 'rel']);
+    if (item.func) rows.push(['職能', `<span class="pp-fields__v">${esc(item.func)}</span>`, 'func']);
+    if (item.why) rows.push(['為何追蹤', `<span class="pp-fields__v pp-fields__v--why">${esc(item.why)}</span>`, 'why']);
+    // 列上的 --id／--rel／--func／--why 給手機版壓行用（design.css「手機 wiki 頁標頭」）
     const fields = rows.length
-      ? `<div class="pp-fields">${rows.map(r => `<div class="pp-fields__row"><span class="pp-fields__k">${r[0]}</span>${r[1]}</div>`).join('')}</div>`
+      ? `<div class="pp-fields">${rows.map(r => `<div class="pp-fields__row pp-fields__row--${r[2]}"><span class="pp-fields__k">${r[0]}</span>${r[1]}</div>`).join('')}</div>`
       : '';
     const meta = [];
     if (item.firstSeen)   meta.push(`<span>首次出現<b>${esc(item.firstSeen)}</b></span>`);

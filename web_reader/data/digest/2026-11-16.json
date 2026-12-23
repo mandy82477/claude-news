@@ -400,7 +400,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增已知問題：既有有效訂閱帳號登入 claude.ai 被導回 onboarding 迴圈（#36797）；Anthropic Status 新增 Claude Meetings（beta）Auto-join 持續暫停、Claude Sonnet 5.5／Fab",
+  "preview": "Claude Sonnet 5.5 與 Claude Fable 5.2 今天同時出現錯誤率升高，波及 claude.ai、Claude API、Claude Code 與 Claude Cowork 四項服務，自 07:32 UTC 持續到 09:04 UTC 才解決，約 1.5 小時。仰賴 Claude API 跑",
   "sedimentedToday": [
     {
       "id": "claude-meetings",

@@ -434,7 +434,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增事故：Anthropic Status 通報 claude.ai／Claude API／Claude Code 錯誤升高，與 Microsoft 365 全球性故障同時發生（🌐 組）。",
+  "preview": "官方狀態頁今天記錄至少兩起 claude.ai／Claude API／Claude Code 錯誤升高的事故：一起約 10:18 UTC 登記（對應的 Hacker News 討論串拿到 440 分），另一起已於 15:38 UTC 標示解決；多家媒體同日報導 claude.ai 與 Claude Code 出現登入問",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-11-13",

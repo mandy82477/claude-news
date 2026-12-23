@@ -426,7 +426,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增已知問題：Cowork auto mode 分類器誤擋擁有者自己的排程與跨機器檔案傳輸（#100730）、Desktop Code 分頁字體大小請求（#48237）、Desktop Routines 區塊重啟後重設隱藏（#102142）、Desktop 輸入",
+  "preview": "Cursor 證實上月資安事故源頭：一組被竊的 Fireworks AI 金鑰讓攻擊者在 Claude Code 擴充套件裡植入惡意版本，最多 5,000 名使用者受影響。裝過 Cursor 平台上 Claude Code 擴充套件的人，建議現在檢查擴充套件版本與近期活動記錄。",
   "sedimentedToday": [
     {
       "id": "claude-mods",

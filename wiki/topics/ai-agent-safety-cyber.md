@@ -6,18 +6,18 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-22"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
-inbound_links: 25
+days_since_news_subtree: 1
+inbound_links: 26
 attribution_count: 97
 attribution_last: "2026-12-22"
 top_source: "google-news"
 pending_count: 35
-pending_overdue: 4
-pending_next_review: "2026-12-23"
+pending_overdue: 5
+pending_next_review: "2026-12-24"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -51,19 +51,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 目前結論
 
 - **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實；12-05 Anthropic 與 OpenAI 聯合聲明證實 OpenAI 也獨立發現同類弱點，已報美國政府；12-03 另發表無 bug oracle 方法論，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
+  - 12-14 Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用。
 - **12-09 政策跟進**：Usage Policy 更新禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2，估計影響低於 0.006% 的 Opus session；承接 11-30／12-05 加密弱點揭露系列。
 - **12-11～13 反對聲音擴大**：Scientific American（12-11）稱科學家反駁 12-09 禁令長期風險更高；Business Insider（12-13）稱逾 200 名學界與業界人士連署「我們都該擔心」；皆僅標題可用，詳見技術彙整。
-- **12-14 新增**：Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用，詳見技術彙整。
-- **12-16 新增**：Anthropic 與 OpenAI、Meta 聯合公布，2026 年內三家各自在自家服務上偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動，首度聯合公布細節；官方一手＋HN 45 分，詳見技術彙整。
-- **12-17 新增**：Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽階段，詳見技術彙整。
-- **12-18 新增**：Anthropic 為 Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶；Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多三天；均僅標題層級，詳見技術彙整與下表。
 - **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。
-- **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 攔截生物武器意圖（[[topics/anthropic-government-policy#攻防紀錄]]）、10-15 選舉封鎖、10-26 agent 繞付費牆（[[topics/ai-agent-safety-product-vulns#目前結論]]）、12-16 俄羅斯招募操作。
+  - 俄羅斯那起是 Anthropic 與 OpenAI、Meta 首度聯合公布細節：三家 2026 年內各自在自家服務上偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動（官方一手）。
+- **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 攔截生物武器意圖（[[topics/anthropic-government-policy#時序]]）、10-15 選舉封鎖、10-26 agent 繞付費牆（[[topics/ai-agent-safety-product-vulns#目前結論]]）、12-16 俄羅斯招募操作。
 - **防守方**：主軸是驗證身分後放行，CVP 三層（10-06）、Cyber Mission（10-08）、LSVP（09-18），誰能申請哪一層見下表；修補端的成本首見 Bank of America 雇千名約聘修 Mythos 掃出的漏洞（10-15，單一來源）。
-- **企業端整合（11-09）**：IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
+- **企業端整合**：11-09 IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
+  - 12-18 Anthropic 為 Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶；Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多三天；均僅標題層級。
 - **誤擋**：通過 CVP 仍被擋（GitHub #84352，201 則留言）自 08-12 起未解，官方有申訴表單、沒有修復時程；11-12 另有 claude.ai 端回報（#61889，44 則留言）：CVP 核准用戶在全新對話問無害問題也被擋。
-- **12-22 新增誤擋案例**：Opus 5.6 上市首日，使用者回報未開 Defense Access 前被拒絕稽核自己網站的 XSS 弱點（HN 619 分），詳見技術彙整。
-- **12-21 官方政策表態**：發布更新版 Claude Constitution，Business Insider 稱列「七誡」、Al Jazeera 稱目的為遏制 AI 濫用；憲法全文未讀，詳見技術彙整。
+  - 12-22 Opus 5.6 上市首日，使用者回報未開 Defense Access 前被拒絕稽核自己網站的 XSS 弱點（HN 619 分）。
+- **官方政策表態**：12-21 發布更新版 Claude Constitution，Business Insider 稱列「七誡」、Al Jazeera 稱目的為遏制 AI 濫用；憲法全文未讀，詳見技術彙整。
+  - 12-17 Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽階段。
 - **Glasswing**：啟動與擴張時間表見 [[entities/mythos#Project Glasswing]]；第三方計數（VulnCheck，11-10）為可歸因 Anthropic 的 CVE 442 筆、僅 2 筆在野利用，Anthropic 回報的 37,966 筆發現中 19.4% 已公開、217 筆標已修復。
 - **你的選項**：個人研究者能申請的只有 CVP Defense；被誤擋可走官方申訴表單，並在 #84352 補上可重現的情境。
 
@@ -349,7 +349,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：通過驗證的美國公部門資安團隊，可在 AWS GovCloud（US）用 Mythos 5.2、Opus 5.5、Sonnet 5.5 做資安防禦；官方稱這是 Mythos 首次進 GovCloud，也是首個讓核可客戶用 Mythos 處理受 ITAR 規範工作負載的區域
 - **申請方式**：公部門機構的帳號擁有者與管理員，透過 Cyber Verification Program 為資安團隊申請
 - **TipRanks 的說法**：標題稱政府取得 Mythos 的管道擴大、Mythos 協助找出 129,000 個漏洞；數字與官方 10-06 自述 Glasswing 夥伴「至少 129,000 個已驗證漏洞」相同，兩處是否同口徑未載
-- **性質判斷**：屬防守方放行計畫（CVP）擴到公部門雲端；Opus 5.5、Sonnet 5.5 在 GovCloud 的授權 10-05 已見，本則新增的是 Mythos 與 ITAR 工作負載；政府面見 [[topics/anthropic-government-policy#攻防紀錄]] 11-30 條
+- **性質判斷**：屬防守方放行計畫（CVP）擴到公部門雲端；Opus 5.5、Sonnet 5.5 在 GovCloud 的授權 10-05 已見，本則新增的是 Mythos 與 ITAR 工作負載；政府面見 [[topics/anthropic-government-policy#時序]] 11-30 條
 - **可信度評估**：官方一手，可信度高；條件細節（驗證門檻、ITAR 範圍、可用模型限制）已於 12-19 據官方頁補查，見上方查證條列；「防守方能申請什麼」表已有公部門列
 - **官方條件查證（2026-12-19）**：[claude.com 官方文章](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)稱 GovCloud 是首個讓核可客戶以 Mythos 處理受 ITAR 規範工作負載的區域
   - [CVP 說明中心頁](https://support.claude.com/en/articles/14604842-cyber-verification-program)稱經 CVP 驗證也調整 Opus 5.5、Sonnet 5.5 的防護，不是每位申請者都會通過
@@ -662,7 +662,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### Anthropic 發布 2026 年度使用政策更新，首次禁止持續虐待／殘酷對待 Claude；終止對話仍為官方「主要執行手段」（2026-10-08 新增，官方安全政策表態）
 
 - **揭露來源**：[Anthropic Blog〈2026 Usage Policy update〉](https://www.anthropic.com/news/2026-usage-policy-update)（2026-10-08 17:27 UTC）；The Verge（20 分／3 來源，17:08 UTC）補充細節
-- **核心主張**：Anthropic 發布去年以來首次使用政策改版，條款依近一年觀察到的輿論操弄、武器研發、監控等濫用模式修訂，官方稱呼應最新威脅情報報告（見 [[topics/anthropic-government-policy#攻防紀錄]] 09-11 條目）；The Verge 指出新增禁止「持續且無謂虐待或殘酷對待」Claude 的條款，為官方首次就模型福祉明文入使用政策
+- **核心主張**：Anthropic 發布去年以來首次使用政策改版，條款依近一年觀察到的輿論操弄、武器研發、監控等濫用模式修訂，官方稱呼應最新威脅情報報告（見 [[topics/anthropic-government-policy#時序]] 09-11 條目）；The Verge 指出新增禁止「持續且無謂虐待或殘酷對待」Claude 的條款，為官方首次就模型福祉明文入使用政策
 - **執行機制未變**：The Verge 稱終止對話仍是官方「主要執行手段」，延續 2026-08 公告「允許 Claude 終止持續有害或濫用對話」的既有研究措施；模型福祉立場的業界分歧見 [[topics/recursive-self-improvement]]
 - **生效日與例外範圍（10-11 補充，Hacker News／rews.cc）**：規則自 2026-11-12 生效，官方明文僅處理「重複且無正當理由」的虐待行為；一般使用者挫折發洩、黑暗創作題材、刻意測試模型均列為例外，不受影響
 - **專家批評（10-11 補充，MoneyWise 標題引述，僅標題可用）**：有專家公開批評此規則「是我們能做的最危險的事之一」；批評核心是官方仍未說明這條規則保護的對象究竟是什麼

@@ -1,16 +1,16 @@
 ---
 page: "topics/safety-china-trust-dispute"
 kind: "topic"
-status: "monitoring（核心「後門」敘事自 07-10 雙方首度正面否認後未見新進展，轉低頻觀察；新出現的相關但獨立事件見下方說明）"
+status: "resolved（已結案停更：後門敘事自 07-10 雙方正面否認後無新進展；之後的中國事件記在政府政策頁）"
 domain: "🏛️ 政策/安全"
 last_updated: "2026-12-12"
 last_news_update: "2026-07-11"
-status_main: "monitoring"
-days_since_news: 164
+status_main: "resolved"
+days_since_news: 165
 parent: null
 children: "['topics/safety-china-trust-dispute-archive']"
 page_role: "hub"
-days_since_news_subtree: 164
+days_since_news_subtree: 165
 inbound_links: 17
 attribution_count: 0
 attribution_last: null
@@ -25,7 +25,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 中美 AI 工具信任對峙
 
-**狀態：** monitoring（核心「後門」敘事自 07-10 雙方首度正面否認後未見新進展，轉低頻觀察；新出現的相關但獨立事件見下方說明）
+**狀態：** resolved（已結案停更：後門敘事自 07-10 雙方正面否認後無新進展；之後的中國事件記在政府政策頁）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-30
 **最後更新：** 2026-12-12

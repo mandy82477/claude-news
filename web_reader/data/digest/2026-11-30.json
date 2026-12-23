@@ -488,7 +488,7 @@
       "count": 0
     }
   ],
-  "preview": "Claude 模型選型對照：Anthropic 宣布下一代模型開發至少延後六週，現行陣容與選型表不變；Opus 4.8 的 fast mode 11-30 在 Copilot 與官方 API 同日移除，要 fast 改用 Opus 5.5。",
+  "preview": "Anthropic 表示將把下一代模型的開發至少延後六週以降低安全風險，CEO Amodei 同時呼籲以法律放慢前沿模型的推進；CNN、Axios、Fortune、The Independent 等至少 5 家媒體同日報導。原本在等下一代 Claude 模型的人，上線時程至少要多等六週。",
   "sedimentedToday": [
     {
       "id": "opus-4-8",

@@ -711,6 +711,97 @@ def check_cold_read(report: list[str], weekly_dir: Path = WEEKLY_DIR) -> bool:
     return ok
 
 
+# ── 說「沒查到」之前，wiki 有沒有 ─────────────────────────────────────────────
+# 週報寫「只讀到標題／沒查到／細節不明」時，同一則報導或同一個 CVE 常常已經在 wiki 某頁
+# 查證過了（W51 資安段兩則報導寫「只讀到標題」）。寫稿的人不會每次記得去翻，所以由程式比：
+# 這類句子所在的段落，到該句為止引過的連結與 CVE 編號，只要 wiki 讀者頁裡有，就提示頁名。
+# 只提示、不擋：wiki 有那個連結不代表有讀者要的細節，要不要改寫由主編讀過那頁再決定。
+UNVERIFIED_SINCE = "2026-W52"
+UNVERIFIED_RE = re.compile(r"只讀到標題|只依標題|只有標題|沒查到|查不到|細節不明|原文未能開啟|原文未取")
+MD_LINK_URL_RE = re.compile(r"\]\((https?://[^\s()]+(?:\([^\s()]*\))?[^\s()]*)\)")
+CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
+WIKI_DIR = REPO_ROOT / "wiki"
+ATTRIBUTION = REPO_ROOT / "data" / "source_attribution.jsonl"
+WIKI_NON_READER = {"log.md", "index.md", "CLAUDE.md", "metrics.md", "reader-notes.md"}
+
+
+def _wiki_pages(wiki_dir: Path) -> list[tuple[str, str, str]]:
+    """[(相對路徑, 頁名, 全文)]；頁名取 H1，沒有就用檔名。"""
+    out = []
+    for f in sorted(wiki_dir.rglob("*.md")) if wiki_dir.exists() else []:
+        if f.name in WIKI_NON_READER or "_views" in f.parts:
+            continue
+        text = f.read_text(encoding="utf-8-sig")
+        m = re.search(r"^#\s+(.+?)\s*$", text, re.MULTILINE)
+        out.append((f.relative_to(wiki_dir).as_posix(), m.group(1) if m else f.stem, text))
+    return out
+
+
+def _slug(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def _url_slug(url: str) -> str:
+    """原文網址最後一段路徑的標題 slug；太短（不到四個詞）不拿來比，免得撞名。"""
+    tail = re.sub(r"\.(?:html?|md)$", "", url.split("?")[0].rstrip("/").rsplit("/", 1)[-1])
+    slug = _slug(tail)
+    return slug if slug.count("-") >= 3 and len(slug) >= 20 else ""
+
+
+def _ledger_titles(ledger: Path) -> list[tuple[str, str]]:
+    """歸因帳本 → [(標題 slug, 頁路徑)]。日報的連結多是 Google News 轉址，週報引的是原文網址，
+    兩邊網址對不上；原文網址的路徑通常就是標題，所以拿標題比。"""
+    import json
+    out = []
+    for line in ledger.read_text(encoding="utf-8").splitlines() if ledger.exists() else []:
+        try:
+            rec = json.loads(line)
+        except ValueError:
+            continue
+        if rec.get("item_title") and rec.get("page"):
+            out.append((_slug(rec["item_title"]), rec["page"]))
+    return out
+
+
+def unverified_refs(text: str) -> list[tuple[str, str]]:
+    """[(觸發字眼, 連結或 CVE 編號)]：每個帶觸發字眼的段落裡，到該句句尾為止出現過的連結與 CVE。"""
+    out: list[tuple[str, str]] = []
+    for line in re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL).splitlines():
+        for m in UNVERIFIED_RE.finditer(line):
+            end = line.find("。", m.end())
+            scope = line[: end if end != -1 else len(line)]
+            for ref in MD_LINK_URL_RE.findall(scope) + CVE_RE.findall(scope):
+                if (m.group(0), ref) not in out:
+                    out.append((m.group(0), ref))
+    return out
+
+
+def check_unverified_claims(report: list[str], weekly_dir: Path = WEEKLY_DIR, wiki_dir: Path = WIKI_DIR,
+                            ledger: Path = ATTRIBUTION) -> bool:
+    """警告級，永遠回 True。兩種命中：連結或 CVE 編號就寫在某頁正文；或歸因帳本記著同標題的報導收進了某頁。"""
+    files = sorted(weekly_dir.glob("[0-9][0-9][0-9][0-9]-W[0-9][0-9].md")) if weekly_dir.exists() else []
+    pages: list[tuple[str, str, str]] | None = None
+    titles: list[tuple[str, str]] = []
+    for path in files:
+        if path.stem < UNVERIFIED_SINCE:
+            continue
+        seen: set[tuple[str, str]] = set()
+        for phrase, ref in unverified_refs(path.read_text(encoding="utf-8-sig")):
+            if pages is None:
+                pages = _wiki_pages(wiki_dir)
+                titles = _ledger_titles(ledger)
+            needle, slug = ref.rstrip("/"), _url_slug(ref) if ref.startswith("http") else ""
+            filed = {page + ".md" for title, page in titles if slug and slug in title}
+            for rel, name, body in pages:
+                if (needle in body or rel in filed) and (ref, rel) not in seen:
+                    seen.add((ref, rel))
+                    report.append(
+                        f"  ⚠ {path.stem}：寫「{phrase}」的那段引了 {ref[:70]}，wiki 已有：{name}（wiki/{rel}）——"
+                        "先讀那頁，有細節就寫進去"
+                    )
+    return True
+
+
 def main() -> int:
     report: list[str] = []
     ok = check(report)
@@ -723,6 +814,7 @@ def main() -> int:
     ok = check_shape(report) and ok
     ok = check_reader_gate(report) and ok
     ok = check_length(report) and ok
+    check_unverified_claims(report)
     out = _stdout()
     print("# check_weekly_ledger.py 報告\n", file=out)
     print("\n".join(report) if report else "  （無週報）", file=out)

@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-12-05"
 last_news_update: "2026-11-30"
 status_main: "active"
-days_since_news: 22
+days_since_news: 23
 parent: null
 children: "['entities/simon-willison-archive']"
 page_role: "hub"
-days_since_news_subtree: 22
+days_since_news_subtree: 23
 inbound_links: 3
 attribution_count: 6
 attribution_last: "2026-11-30"
@@ -38,12 +38,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2026-12-05
 **最後新聞更新：** 2026-11-30
 **蒐集邊界：** 本站只收錄他與 Claude／Anthropic 生態相關的公開發言——部落格對其他人聲明的轉引、模型實測心得、AI agent 資安事件的具名轉載。不收錄他的個人生活，也不收錄他在 Claude／Anthropic 之外的其他技術工作（如 Datasette、SQLite 相關獨立專案）。
-
-> **本站引用最多的第一手觀點來源**（2026-09-13 建頁）
-> 庫內 114 次提及、橫跨 15 頁，多數不是他本人的新聞事件，而是本站取得 Boris Cherny、Dario Amodei 等人公開發言原文與時間戳的轉載管道。
-
-> **Sonnet 5.5 首日實測**（2026-09-28）
-> 發布當日依例以鵜鶘測試，「max」思考強度下圖示輸出異常；**他稱與 Opus 5.5 那次同一個 bug，但那次的具體症狀本庫未見記載，故不引為對照**。完整發布資訊見 [[entities/sonnet-5-5]]。
 
 > **近日動態**（2026-11-30）
 > - 11-30 自製〈Week Progress〉小工具，把週期進度換算成百分比，對照 Claude Code 回報的訂閱額度用量（72%，週一 14:30）

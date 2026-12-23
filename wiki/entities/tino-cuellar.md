@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-10-04"
 last_news_update: "2026-08-05"
 status_main: "active"
-days_since_news: 139
+days_since_news: 140
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 139
+days_since_news_subtree: 140
 inbound_links: 3
 attribution_count: 2
 attribution_last: "2026-08-05"
@@ -44,7 +44,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-- **自 2026-08-07 起無新動態**（2026-12-05 查核）：全站 grep 僅命中建頁當週的兩筆紀錄，到任後未見其具名公開聲明或具體政策動作——停滯是事實而非漏更新。政府政策線本身仍在動，見 [[topics/anthropic-government-policy]]。
+%% 自 2026-08-07 起無新動態（2026-12-05 查核）：全站 grep 僅命中建頁當週的兩筆紀錄，停滯是事實而非漏更新。 %%
+
+到任後未見其具名公開聲明或具體政策動作；政府政策線本身仍在動，見 [[topics/anthropic-government-policy]]。
 
 Mariano-Florentino (Tino) Cuéllar 將加入 Anthropic，擔任公司首任 Chief Global Affairs Officer，主導政策（policy）、策略性國際事務（strategic international engagement）與全球政府關係（government relationships）工作（Anthropic Blog，2026-08-05）。CNBC 報導將此人事任命放在 Anthropic 與川普政府關係持續緊張（詳見 [[topics/anthropic-government-policy]]）的脈絡下解讀，惟該報導僅標題層級可用，正文細節未見（Google News/CNBC，2026-08-04）。
 

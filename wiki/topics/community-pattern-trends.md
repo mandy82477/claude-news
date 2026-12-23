@@ -3,15 +3,15 @@ page: "topics/community-pattern-trends"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-12"
+last_updated: "2026-12-22"
 last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 11
+days_since_news: 12
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 11
+days_since_news_subtree: 12
 inbound_links: 25
 attribution_count: 0
 attribution_last: null
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-06-29
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-22
 **最後新聞更新：** 2026-12-11
 
 > **最新趨勢觀察**（2026-12-12）
@@ -44,12 +44,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 11 月中，社群做法收斂成的九個方向裡，模型路由、手機遠端控制、跨 session 記憶三條官方已有對應零件；對抗性設計在 11 月中重新有新做法（官方驗證方法論、獨立探針合併關卡），不再標淡出。本頁按時間排出每個方向怎麼走到今天，並列出看到這條線，你現有的設計可以回頭檢查什麼。
 
-- **和 [[topics/community-tech-patterns]] 差在哪**：那頁是每一種做法的原始證據型錄，模式概覽表標出每一類的成熟度與最後動態；本頁只挑已經收斂成方向的，按時間排、講回頭檢查什麼。
-- **其他鄰居**：大 repo 四面牆現在該怎麼做、官方零件在哪，見 [[topics/community-large-codebase-workflow]]；觀念爭論見 [[topics/community-tech-discussions]]；7 月以前的最早出處見 [[topics/community-tech-patterns-archive]]。
-- **Skill 與角色檔**：Skill 本身怎麼寫、採用證據怎麼看，見 [[topics/community-skills]]。
-- **兩把尺**：標題的「方向已收斂」量的是做法有沒有收斂成一個方向，不是用的人多不多；採用量看 patterns 模式概覽表的成熟度（✅⚡⏳），兩者可以不同——例如規格驅動方向已收斂，採用仍屬新興。
-- **最近一次動靜**：標題上的日期是最後一個做法進來的那天；近 30 天本頁與 patterns 都沒有新做法進來，標「↘ 淡出」——淡出不代表做法失效。
-- **🔥 熱度（注意力，非技術力）**：寫了 HN 分數的條目照分數分級——🔥🔥🔥🔥 ≥100、🔥🔥🔥 30–99、🔥🔥 10–29、🔥 <10（2026-09-23 判定）；標「估」的沒有 HN 分數，是收錄當時依來源數與互動量的估計。
+每一種做法的原始證據與成熟度在 [[topics/community-tech-patterns]]，大 repo 現在該怎麼做在 [[topics/community-large-codebase-workflow]]；標題上的「方向已收斂」「最近一次動靜」「↘ 淡出」與 🔥 怎麼讀，見頁尾「怎樣算方向已收斂」。
 
 ---
 
@@ -348,6 +343,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 怎樣算「方向已收斂」
 
 三個以上互不相干的作者、前後隔兩週以上反覆走到同一個做法，且至少一個做法帶量化數據或講得出完整機制，才標「方向已收斂」；還沒到的列在「還在醞釀的方向」。
+
+- **「方向已收斂」不等於很多人在用**：它量的是做法有沒有收斂成一個方向；用的人多不多，看 [[topics/community-tech-patterns]] 模式概覽表的成熟度（✅⚡⏳），兩者可以不同——例如規格驅動方向已收斂，採用仍屬新興。
+- **最近一次動靜**：標題上的日期是最後一個做法進來的那天；近 30 天沒有新做法進來，標「↘ 淡出」，淡出不代表做法失效。淡出超過 60 天的方向收成「已淡出的方向」裡的一行，重新有做法進來再展開。
+- **🔥 熱度（注意力，非技術力）**：寫了 HN 分數的條目照分數分級——🔥🔥🔥🔥 ≥100、🔥🔥🔥 30–99、🔥🔥 10–29、🔥 <10（2026-09-23 判定）；標「估」的沒有 HN 分數，是收錄當時依來源數與互動量的估計。
+- **更早的出處**：7 月以前的最早出處見 [[topics/community-tech-patterns-archive]]；Skill 本身怎麼寫見 [[topics/community-skills]]；觀念爭論見 [[topics/community-tech-discussions]]。
 
 ---
 

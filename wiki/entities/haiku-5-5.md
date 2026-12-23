@@ -2,17 +2,17 @@
 page: "entities/haiku-5-5"
 kind: "entity"
 type: "model"
-status: "active（Claude 5.5 家族第三款模型，取代 Haiku 4.5；Haiku 4.5 無獨立頁，細節見 [[topics/model-comparison]]）"
+status: "active"
 domain: "🤖 模型"
 last_updated: "2026-11-28"
 last_news_update: "2026-10-09"
 status_main: "active"
-days_since_news: 74
+days_since_news: 75
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 74
-inbound_links: 17
+days_since_news_subtree: 75
+inbound_links: 15
 attribution_count: 14
 attribution_last: "2026-10-09"
 top_source: "google-news"
@@ -27,7 +27,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Haiku 5.5
 
 **類型：** model
-**狀態：** active（Claude 5.5 家族第三款模型，取代 Haiku 4.5；Haiku 4.5 無獨立頁，細節見 [[topics/model-comparison]]）
+**狀態：** active
 **領域：** 🤖 模型
 **別名：** claude-haiku-5-5
 **首次出現：** 2026-10-08（本站收錄；官方發布日 2026-10-07）
@@ -51,17 +51,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 你現在拿到的是什麼
 
-> 本表比的是 Haiku 這一代（4.5 vs 5.5）；資料截至 2026-10-07（官方發布文）。Haiku 4.5 無獨立 entities 頁，對照數字取自 [[topics/model-comparison]]。
+> 本表比的是 Haiku 這一代（4.5 vs 5.5）；資料截至 2026-10-07（官方發布文）。Haiku 4.5 沒有獨立頁，前代的數字就記在本表。
 
 | 這一格 | Haiku 4.5（前代） | Haiku 5.5（現行） | 官方出處（查證日）|
 |---|---|---|---|
 | 現在誰是預設 | 輕量 worker，退役下限 2026-10-15 | 現行 Haiku；是否已成為各方案預設 worker，原文未提及 | 官方發布文（2026-10-07 查證）|
 | 牌價（輸入／輸出，每百萬 token）| $1 ／ $5（官方確認，2026-08-20 查證） | **$0.10 ／ $0.50**（prompt ≤100K）；>100K 為 $0.50 ／ $2.50 | 官方定價頁（官方頁 2026-10-11 查證）|
 | 知識截止 | 原文未提及 | 原文未提及（2026-10-07 查證） | 官方發布文（2026-10-07 查證）|
-| 會不會停掉 | 退役下限 2026-10-15（非確定停用日） | 尚無退役時程公告 | [[topics/model-comparison]]（2026-10-03 查證）|
-| 從舊代升上去會壞什麼 | —（基準世代）| 官方發布文未提及破壞性變更；migration guide 待查 | 待補 |
+| 會不會停掉 | 退役下限 2026-10-15（非確定停用日） | 尚無退役時程公告 | 官方 models overview（2026-10-03 查證）|
+| 從舊代升上去會壞什麼 | —（基準世代）| 官方發布文未載破壞性變更（2026-10-07 查證）| — |
 | 官方推薦拿它做什麼 | real-time applications／sub-agent tasks | 高流量成本敏感任務（摘要、壓縮、DB 查詢、分類）；Opus 5.5／Sonnet 5.5 的編碼 subagent；即時客服、瀏覽器操作 | 官方發布文（2026-10-07 查證）|
-| 我的方案能不能用 | 全方案可用 | 官方原文僅提及 Anthropic 一般發布；Pro／Max／Team／Enterprise 是否同步未載 | 待補 |
+| 我的方案能不能用 | 全方案可用 | 官方原文僅提及 Anthropic 一般發布；Pro／Max／Team／Enterprise 是否同步未載 | 官方發布文（2026-10-07 查證）|
 
 **表下細節**
 
@@ -106,7 +106,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 社群熱度 | 🔥🔥🔥（Hacker News＋Blog／Simon Willison＋HN Repo Bridge 合計 1,005 分，3 個來源，2026-10-08 查核；同步 [[feature-radar]]）|
 | 試用價值 | ⚡ 有條件推薦（精確牌價與 context 細節見上方表格）|
 | 最適合 | 官方稱：高流量成本敏感任務（摘要、壓縮、分類、DB 查詢）、Opus 5.5／Sonnet 5.5 的編碼 subagent、即時客服／瀏覽器操作 |
-| 不適合 | 待補 |
+| 不適合 | 見 [[topics/model-comparison#快速選型表]] 下的選型細節 |
 
 > 本表跟著 [[feature-radar]] 全覽表走；最新熱度以 [[feature-radar]] 為準。
 
@@ -123,7 +123,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[topics/model-comparison]] — 這份工作該用哪個模型、Haiku 4.5 退役下限與選型細節
+- [[topics/model-comparison]] — 這份工作該用哪個模型、選型細節
 - [[topics/model-task-leaderboard]] — 同一類任務跨家目前誰領先（Claude 家內選型看上一列，跨家看這頁）
 - [[entities/sonnet-5-5]] — 同批官方砍半快取讀取價的模型
 - [[entities/opus-5-5]] — 官方稱可與之搭配作編碼 subagent 的旗艦

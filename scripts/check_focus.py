@@ -9,7 +9,9 @@ check_focus.py — 日報「📌 今日聚焦」閘：同一故事不得換家�
 由 `.claude/skills/news-digest/SKILL.md` 第 1a、3a-3 步呼叫；判準住
 `.claude/skills/news-digest/references/selection.md`「📌 今日聚焦」節。
 
-檢查三件事，任一違規印出後 exit 1：
+檢查四件事，任一違規印出後 exit 1：
+  0. 聚焦區每一行都要是 `scripts/build_web.py` 認得的聚焦行（`- **[標籤]** 說明`）；
+     不認得的行網站會整則丟掉、不報錯。認不認得直接問建置程式的 FOCUS_RE，不另寫一份
   1. 與前 WINDOW 份日報的某條聚焦相似度 ≥ THRESHOLD，卻沒標「（續 MM-DD）」
   2. 標了「（續 MM-DD）」卻不是 [持續追蹤]，或 [持續追蹤] 沒標「（續 MM-DD）」
      ——[持續追蹤] 對讀者承諾「這條線前幾天出現過」，要指得出是哪天
@@ -26,12 +28,17 @@ from collections import Counter
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_web import FOCUS_RE as BUILD_FOCUS_RE  # noqa: E402  建置程式認得的聚焦行
 NEWS_DIR = REPO_ROOT / "news"
 WINDOW = 5
 IDF_DAYS = 60
 THRESHOLD = 0.30
 
-FOCUS_RE = re.compile(r"^### 📌 今日聚焦\n(.*?)(?=^### |\Z)", re.S | re.M)
+FOCUS_RE = re.compile(r"^### 📌 今日聚焦\n(.*?)(?=^#{1,6} |\Z)", re.S | re.M)
+# 07-17、07-18 兩份日報把「選材門檻」說明文字寫進了聚焦區（news/ 唯讀，不回頭改）；
+# 建置程式本來就不收那三行，第 0 項對這兩天不檢查。新日報不得加進這張表。
+FORMAT_GRANDFATHERED = {"2026-07-17", "2026-07-18"}
 LABEL_RE = re.compile(r"^- \*\*\[([^\]]+)\]\*\*\s*")
 CONT_RE = re.compile(r"（續 (\d{2}-\d{2})）")
 HN_LINK_RE = re.compile(r"\[HN\]\((?!https?://news\.ycombinator\.com)[^)]*\)")
@@ -44,6 +51,15 @@ STOP_CJK = set("宣布 表示 報導 指出 同日 媒體 公開 今日 已經 �
 def focus_bullets(text: str) -> list[str]:
     m = FOCUS_RE.search(text)
     return [l for l in m.group(1).splitlines() if l.startswith("- **[")] if m else []
+
+
+def unparsed_lines(text: str) -> list[str]:
+    """聚焦區裡建置程式不會收成聚焦的行（空行與分隔線不算）。"""
+    m = FOCUS_RE.search(text)
+    if not m:
+        return []
+    return [l for l in m.group(1).splitlines()
+            if l.strip() and l.strip() != "---" and not BUILD_FOCUS_RE.match(l)]
 
 
 def body(bullet: str) -> str:
@@ -86,7 +102,10 @@ def check(date: str, news_dir: Path = NEWS_DIR) -> list[str]:
     df = Counter(t for b in corpus for t in tokens(b))
     idf = lambda t: math.log(len(corpus) / (1 + df[t])) if corpus else 0.0
 
-    problems = []
+    problems = [f"聚焦區這一行網站建置不認得，整則不會上站：{l[:60]}\n"
+                f"    → 改成 `- **[標籤]** 說明`（標籤後直接接說明，不接冒號）；不是聚焦的說明文字移出本區"
+                for l in unparsed_lines(today_path.read_text(encoding="utf-8"))
+                if date not in FORMAT_GRANDFATHERED]
     for i, b in enumerate(today, 1):
         label = (LABEL_RE.match(b) or [None, ""])[1]
         cont = CONT_RE.search(b)

@@ -2,17 +2,17 @@
 page: "entities/sonnet-5-5"
 kind: "entity"
 type: "model"
-status: "active（[[entities/sonnet-5-6|Sonnet 5.6]] 已於 2026-12-21 發布；5.5 是否同步改列 Legacy 待查證）"
+status: "active"
 domain: "🤖 模型"
 last_updated: "2026-12-22"
 last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 0
-inbound_links: 36
+days_since_news_subtree: 1
+inbound_links: 34
 attribution_count: 19
 attribution_last: "2026-12-22"
 top_source: "google-news"
@@ -27,7 +27,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Sonnet 5.5
 
 **類型：** model
-**狀態：** active（[[entities/sonnet-5-6|Sonnet 5.6]] 已於 2026-12-21 發布；5.5 是否同步改列 Legacy 待查證）
+**狀態：** active
 **領域：** 🤖 模型
 **別名：** claude-sonnet-5-5
 **首次出現：** 2026-09-28
@@ -43,7 +43,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **2026-12-22 最新**：Anthropic 於 12-21 發布 [[entities/sonnet-5-6|Sonnet 5.6]]，與 [[entities/opus-5-6|Opus 5.6]] 同批上線，官方稱改進優於本頁模型、價格相同；完整發布內容見該頁。
 
-❓ **待查證**（標 2026-12-22｜查 Sonnet 5.6、claude-sonnet-5-6｜查 Legacy）｜**Sonnet 5.5 是否同步改列 Legacy**：官方發布文本站摘要未見 Sonnet 5.5 狀態變更字樣，待查證官方模型總覽頁。
+❓ **待查證**（標 2026-12-22｜查 Sonnet 5.6、claude-sonnet-5-6｜查 Legacy）｜**Sonnet 5.5 是否同步改列 Legacy**：官方發布文未載 Sonnet 5.5 的狀態變更（2026-12-22 查證），以官方模型總覽頁為準。
 
 Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款為 Opus 5.5），取代 [[entities/sonnet-5|Sonnet 5]] 成為 Anthropic API 預設 Sonnet；官方稱較 Sonnet 5「明顯升級」：速度快逾 30%、多數工作成本省最多 30%（[官方發布文](https://www.anthropic.com/claude-sonnet-5-5)；[GitHub v2.1.284](https://github.com/anthropics/claude-code/releases/tag/v2.1.284)，2026-09-28）。
 
@@ -63,7 +63,7 @@ Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款
 | 牌價（輸入／輸出，每百萬 token）| $2 ／ $10（快取讀取 $0.20＝標準 ×0.1）| $2 ／ $10（不變，但**快取讀取降為 $0.10＝×0.05**）| 官方 Sonnet 5.5／Sonnet 5 模型頁（2026-10-10 查證）|
 | 知識截止 | Jan 2026（可靠知識截止＝訓練資料截止）| Jun 2026（可靠知識截止＝訓練資料截止）| 官方 models overview／Sonnet 5 頁（2026-10-10 查證）|
 | 會不會停掉 | 仍 active（legacy），退役不早於 2027-06-30 | 仍 active，退役不早於 2027-09-28 | 官方 model deprecations 表（2026-10-10 查證）|
-| 從舊代升上去會壞什麼 | —（基準世代）| 官方 migration guide 尚未見完整記載（原文截斷）；社群回報 5 處行為差異，見表下細節 | 待補 |
+| 從舊代升上去會壞什麼 | —（基準世代）| 官方未載（2026-10-10 查證）；社群回報 5 處行為差異，見表下細節 | — |
 | 官方推薦拿它做什麼 | 已非 API 預設 | 界定清楚的日常任務：修 bug、產出文件／簡報／試算表，設計細節敏銳 | 官方發布文（2026-09-28 查證）|
 | 我的方案能不能用 | 同右，兩代同一套方案規則 | 官方原文僅提及 Anthropic API；Pro／Max／Team／Enterprise 是否同步未載 | 官方發布文（2026-09-28 查證）|
 
@@ -76,40 +76,7 @@ Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款
 - **牌價完全不變，靠速度換效率**：$2/$10 維持不動，官方以「速度快 30%＋多數工作省最多 30% 成本」表述升級，與 Opus 5.5 那次「牌價降 20%」的換代邏輯不同。
 - **快取讀取 $0.10／Mtok＝基礎輸入價（$2）的 ×0.05**，與 Opus 5.5 同屬 5% 優惠檔，比前代 Sonnet 5 的 $0.20（×0.1）**便宜一半**（官方 [Sonnet 5.5 模型頁](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) Pricing 表，2026-10-10 查證）；Fable 5.1／Mythos 5.1 另為 ×0.025。費率全表見 [[entities/pricing]]。
   > 本庫原記為「$0.20＝標準 ×0.1」，2026-10-10 對官方模型頁更正；同一錯誤同批已在 [[topics/model-comparison]] 與 [[entities/pricing]] 乘數表上修。
-- 官方發布文提及在另一項評測（疑似 GDPval 系列）「落後 Opus 5.5 兩分」，本站可讀摘要於此處截斷，benchmark 全名與雙方分數皆未見完整記載，不採信推算。
-
----
-
-## 這些數字是誰量的
-
-> 資料截至 2026-09-28。
-
-| 官方拿來說的基準 | Sonnet 5.5 | Sonnet 5 |
-|---|---|---|
-| Terminal-Bench 4.0（agentic coding）| 70.6% | 10.3% |
-
-**表下細節**
-
-- 官方稱在 GDPval 系列某項評測「落後 Opus 5.5 兩分」，原始摘要於該處截斷，benchmark 全名與雙方分數未見完整記載，本頁不採信推算（官方發布文，2026-09-28）。
-- **互動量已回升**：Hacker News 累計 853 分（HN＋HN Repo Bridge 2 個來源，2026-09-29 查核），較發布當日 46 分明顯回升，惟仍低於 Opus 5.5 發布當日的 1,674 分；同日另有路透、TechCrunch、VentureBeat、The Decoder、SiliconANGLE 等至少 7 個來源報導，媒體覆蓋廣。
-- 路透報導將此次上線與 Anthropic 上市（IPO）籌備進度並列，屬商業脈絡，見 [[topics/anthropic-business]]。
-- **社群實測稱與 Opus 5.5 難以分辨**：同一組 skills 各跑 3 次，發文者稱看不出差異（[Reddit r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/comments/1wtend0/tested_sonnet_55_vs_opus_55_with_the_same_skills/)，2026-09-29；0 留言，訊號極弱，未附具體分數）。
-- **跨家分數不進本頁**：見 [[topics/model-task-leaderboard]]。
-
-**所以呢**：官方僅公布 Terminal-Bench 4.0 一項具體對照分數（10.3%→70.6%）；另一項宣稱的「差兩分」數據不完整，社群獨立複測尚未出現。
-
----
-
-## 熱度與試用價值
-
-| 項目 | 評分 |
-|------|------|
-| 社群熱度 | 🔥🔥🔥（同步 [[feature-radar]]，2026-09-29 查核；HN 互動回升至 853 分，媒體覆蓋廣）|
-| 試用價值 | ⚡ 有條件推薦（同步 [[feature-radar]]，2026-09-29 查核）|
-| 最適合 | 官方稱：界定清楚的日常任務、修 bug、文件／簡報／試算表產出 |
-| 不適合 | 待補 |
-
-> 本表跟著 [[feature-radar]] 全覽表走；最新熱度以 [[feature-radar]] 為準。
+- 官方發布文提及在另一項評測（疑似 GDPval 系列）「落後 Opus 5.5 兩分」，benchmark 全名與雙方分數官方未載，不採信推算。
 
 ---
 
@@ -127,6 +94,41 @@ Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款
 
 - 與相鄰世代相反的那一邊：本頁 `low` effort 的問題是**跳過驗證**，[[entities/fable-5]] 的 `low` 問題是**搜尋觸發變少**；effort 旋鈕的通用建議見 [[topics/model-comparison]]「Effort dial 細節」。
 - 從 Sonnet 5 升上來的五項破壞性 API 變更不在本節，走官方 [migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#migrating-from-claude-sonnet-5)。
+
+---
+
+## 這些數字是誰量的
+
+> 資料截至 2026-09-28。
+
+| 官方拿來說的基準 | Sonnet 5.5 | Sonnet 5 |
+|---|---|---|
+| Terminal-Bench 4.0（agentic coding）| 70.6% | 10.3% |
+
+**表下細節**
+
+- 官方稱在 GDPval 系列某項評測「落後 Opus 5.5 兩分」，benchmark 全名與雙方分數官方未載，本頁不採信推算（官方發布文，2026-09-28）。
+- **互動量已回升**：Hacker News 累計 853 分（HN＋HN Repo Bridge 2 個來源，2026-09-29 查核），較發布當日 46 分明顯回升，惟仍低於 Opus 5.5 發布當日的 1,674 分；同日另有路透、TechCrunch、VentureBeat、The Decoder、SiliconANGLE 等至少 7 個來源報導，媒體覆蓋廣。
+- 路透報導將此次上線與 Anthropic 上市（IPO）籌備進度並列，屬商業脈絡，見 [[topics/anthropic-business]]。
+- **社群實測稱與 Opus 5.5 難以分辨**：同一組 skills 各跑 3 次，發文者稱看不出差異（[Reddit r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/comments/1wtend0/tested_sonnet_55_vs_opus_55_with_the_same_skills/)，2026-09-29；0 留言，訊號極弱，未附具體分數）。
+- **跨家分數不進本頁**：見 [[topics/model-task-leaderboard]]。
+
+**所以呢**：官方僅公布 Terminal-Bench 4.0 一項具體對照分數（10.3%→70.6%）；另一項宣稱的「差兩分」數據不完整，社群獨立複測尚未出現。
+
+---
+
+## 熱度與試用價值
+
+| 項目 | 評分 |
+|------|------|
+| 社群熱度 | 🔥🔥🔥（同步 [[feature-radar]]，2026-09-29 查核；HN 互動回升至 853 分，媒體覆蓋廣）|
+| 試用價值 | ⚡ 有條件推薦（同步 [[feature-radar]]，2026-09-29 查核）|
+| 最適合 | 官方稱：界定清楚的日常任務、修 bug、文件／簡報／試算表產出 |
+| 不適合 | 見 [[topics/model-comparison#快速選型表]] 下的選型細節 |
+
+> 本表跟著 [[feature-radar]] 全覽表走；最新熱度以 [[feature-radar]] 為準。
+
+---
 
 ## 核心功能
 
@@ -193,7 +195,7 @@ Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款
 - **2026-09-29**：Reddit 使用者以同一組 skills 對 Sonnet 5.5 與 Opus 5.5 各跑 3 次，稱看不出輸出差異（[Reddit r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/comments/1wtend0/tested_sonnet_55_vs_opus_55_with_the_same_skills/)，2026-09-29；0 留言，訊號極弱，未附具體分數，不採信推算）
   - HN 互動累計回升至 853 分（HN＋HN Repo Bridge 2 個來源，2026-09-29 查核），仍低於 Opus 5.5 發布當日的 1,674 分
 - **2026-09-28**：Anthropic 發布 Claude Sonnet 5.5，Claude Code v2.1.284 同步新增支援並設為 API 預設 Sonnet（[官方發布文](https://www.anthropic.com/claude-sonnet-5-5)；[GitHub v2.1.284](https://github.com/anthropics/claude-code/releases/tag/v2.1.284)，2026-09-28）
-  - Terminal-Bench 4.0：70.6%（前代 Sonnet 5 為 10.3%）；官方稱另在 GDPval 系列某評測落後 Opus 5.5 兩分，原文截斷未載完整名稱與分數
+  - Terminal-Bench 4.0：70.6%（前代 Sonnet 5 為 10.3%）；官方稱另在 GDPval 系列某評測落後 Opus 5.5 兩分，完整名稱與分數未載
   - 牌價維持 $2/$10 每 Mtok；快取讀取**$0.10（×0.05）**——本庫當日依發布文記為 $0.20（×0.1），2026-10-10 對官方模型頁更正；2026-10-17 查官方定價文件：$2／$10 為標準價、Batch 半價 $1／$5，無依方案分層，見 [[entities/pricing]]
   - 官方預告 Claude Haiku 5.5 將於未來數週內加入 5.5 家族，尚未發布。**後續（2026-10-07）**：Haiku 5.5 已發布，見 [[entities/haiku-5-5]]
   - 路透報導將此次上線與 Anthropic IPO 籌備進度並列；TechCrunch、VentureBeat、The Decoder、SiliconANGLE 及 Hacker News、Reddit 同日跟進，合計至少 7 個來源（Reuters，2026-09-28）

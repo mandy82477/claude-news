@@ -628,7 +628,7 @@
       "count": 16
     }
   ],
-  "preview": "Claude Code：v2.1.276：修復 2.1.275 一項迴歸——ANTHROPIC_BASE_URL 指向 proxy／gateway 時，每個請求皆因 advisor_20260301 標籤觸發 400 錯誤而全數失敗；純 bug 修復。",
+  "preview": "三名白帽研究人員透過 OpenAI 官方漏洞懸賞管道，用 Claude Opus 5 找出並存取 OpenAI 內部程式碼庫，獲 6,500 美元獎金；WSJ 率先披露後 TechCrunch、Guardian、FT、Fortune、Forbes 等十餘家媒體跟進，多篇標題以「入侵」（hack）呈現，HN 討論則質疑用",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-09-18",

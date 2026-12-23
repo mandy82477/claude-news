@@ -405,7 +405,7 @@
       "count": 9
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🔌 平台相容性：Windows 版 Claude Desktop 每次啟動皆生成 1.8GB Hyper-V VM，純聊天也觸發（#29045）新進。",
+  "preview": "資安媒體今天報導，駭客正利用前端建置工具 Vite 的一個漏洞竊取 Claude Code、Codex 與 Antigravity 的登入憑證，另一篇報導稱攻擊者藉同一個漏洞植入後門、鎖定 Claude Code 與 Codex；兩篇報導皆僅標題層級，具體攻擊鏈細節未附。用這些工具存過登入憑證的人，現在就該檢查有沒有中",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-12-14",

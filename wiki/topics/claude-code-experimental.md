@@ -8,11 +8,11 @@ last_news_update: "2026-12-22"
 update_freq: "每日（有新版本才有新料；Claude Code 近期約一天一版）"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 36
 attribution_count: 62
 attribution_last: "2026-12-22"
@@ -40,13 +40,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 出貨的 Claude Code 程式本體裡先出現、還沒有任何公告的功能旗標。旗標在這裡分四階：出現在 build、有人談論、官方承認、已出貨或已移除。**每往上一階都要證據連結**，沒證據就停在第一階，讀者一看就知道那只是名字。起因：`CLAUDE_CODE_ENABLE_FUNCTION_HOOKS` 在 09-04 的 build 就有了，官方 09-09 才在 issue 承諾出貨並更名 Claude Mods，changelog 到 09-14 仍未提——build 是實驗功能最早露臉的地方，changelog 是最晚的。
 
 > **最新動態**（2026-12-22）
-> 2.1.355 旗標清單連續第八版異常（自 2.1.353 起）：8 候選中僅 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS` 1 名清晰可辨入表，其餘黏連泛用建置環境變數（`CARGO_*`、`NPM_CONFIG_*`、`RUBYOPT` 等）且混入已知舊名 `MCP_SERVE_ENABLED_PLUGINS`。
+> 2.1.355 多了 1 個第一階旗標 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS`（只有名字，行為未知）。
+
+%% 維運備忘（不上讀者正文）：2.1.355 旗標清單連續第八版無法完整判讀（自 2.1.341 起）：8 候選中僅 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS` 1 名清晰可辨入表，其餘與泛用建置環境變數（`CARGO_*`、`NPM_CONFIG_*`、`RUBYOPT` 等）黏在一起，且混入已知舊名 `MCP_SERVE_ENABLED_PLUGINS`。 %%
 
 ---
 
 ## 摘要
 
-- **build flags 原始資料連續八版異常（2.1.341～2.1.355，12-10～12-22）**：2.1.355 這版 8 候選僅 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS` 1 名清晰可辨入表，餘大半黏連泛用建置環境變數不入表，詳見時序。
+- **2.1.341～2.1.355（12-10～12-22）這八版的新旗標名單不完整**：這段期間只列入名字確定的旗標（2.1.355 是 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS`），表上沒有的不代表這幾版沒有新增。
 - **三旗標升 3 階（12-20）**：`AUTO_MODE_SERVER`、`ENABLE_DEPRECATED_ADVISOR` 與新列入的 `EXPERIMENTAL_MCP_EVENTS` 皆有官方文件或公告載明用途，詳見追蹤表與時序。
 - **`CLAUDE_CODE_DISABLE_MCP_TASKS` 升三階（12-18）**：官方 12-14 公告 MCP Tasks 進入 Managed Agents beta，可跑背景任務最長 24 小時；旗標名吻合，首見 2.1.317，暫不升第 4 階。
 - **2.1.337（12-06）新增 11 個第一階候選旗標**（名單見追蹤表），無代號旗標；消失 3 個 artifact 旗標：`ARTIFACT_PREVIEW_EMULATOR` 列 4 階，另 2 個首見早於追蹤範圍、未單獨列表；僅命中來源自身，暫不升二階。
@@ -496,12 +498,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - `CLAUDE_CODE_ARTIFACT_PREVIEW`（2.1.336–2.1.337 之間消失，首見版本早於本頁追蹤範圍，未曾單獨列於追蹤表）
 - `CLAUDE_CODE_ARTIFACT_ROOM`（2.1.336–2.1.337 之間消失，首見版本早於本頁追蹤範圍，未曾單獨列於追蹤表）
 
-## 靜默表
-
-第一階超過 30 天沒有任何提及的旗標會摺到這裡，不刪、不進日報。
-
-- 目前無（本頁 2026-09-15 起算）
-
 ## 相關實體
 
 - [[entities/claude-code]]：Claude Mods／Function Hooks 的已知問題與版本紀錄住那裡
@@ -509,17 +505,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 時序
 
+> 2.1.341、2.1.346、2.1.347、2.1.348、2.1.351 五版（12-10～12-17）沒有可確定的新旗標名，不另列。
+
+%% 維運備忘（不上讀者正文）：2.1.341～2.1.351 五版旗標清單無法判讀、未列入追蹤表的原始紀錄——
+- 2026-12-17：2.1.351 旗標清單連續第五版異常：6 候選中 2 個黏連且混入已知名稱（`ADOPT_MCP`、`MARL_SORREL`），本輪不列入追蹤表
+- 2026-12-16：2.1.348 旗標清單連續第四版異常（同 2.1.341／2.1.346／2.1.347）：多筆名稱黏連，本輪仍不列入追蹤表
+- 2026-12-15：2.1.347 旗標清單連續第三版異常（同 2.1.341／2.1.346）：黏連且混入泛用環境變數名（`CDPATH`、`COMSPEC` 等），本輪不列入追蹤表
+- 2026-12-12：2.1.346 旗標清單連續第二版異常，同 2.1.341：黏連且片段含表內舊旗標名（`MCP_SERVE_TOOL_OUTPUT` 等），本輪不列入追蹤表
+- 2026-12-10：2.1.341 的旗標清單原始資料多筆名稱黏連、難以切分辨識（含消失旗標數達 728，遠高於以往每版個位數的量級），本輪不列入追蹤表，待資料恢復正常再補
+%%
+
 | 日期 | 事件 |
 |---|---|
-| 2026-12-22 | 2.1.355 旗標清單連續第八版異常：8 候選僅 `COORDINATOR_EXTRA_TOOLS` 1 名清晰入表，餘黏連泛用建置環境變數且混入已知舊名 `MCP_SERVE_ENABLED_PLUGINS` |
+| 2026-12-22 | 2.1.355 新增 1 個第一階旗標 `COORDINATOR_EXTRA_TOOLS`；這版新增名單不完整，只列名字確定的 |
 | 2026-12-20 | `AUTO_MODE_SERVER`、`ENABLE_DEPRECATED_ADVISOR` 依官方文件升 3 階；依官方 12-15 公告補列 `EXPERIMENTAL_MCP_EVENTS` |
-| 2026-12-18 | 2.1.353 旗標清單連續第七版異常：9 候選中 2 名清晰可辨（`AGENT_VIEW_RELAUNCH`、`ENABLE_DEPRECATED_ADVISOR`）入表，其餘黏連混入泛用環境變數名 |
-| 2026-12-18 | `DISABLE_MCP_TASKS` 升 3 階：官方 12-14 公告 MCP Tasks beta；2.1.352 旗標清單異常，僅 1 名清晰入表 |
-| 2026-12-17 | 2.1.351 旗標清單連續第五版異常：6 候選中 2 個黏連且混入已知名稱（`ADOPT_MCP`、`MARL_SORREL`），本輪不列入追蹤表 |
-| 2026-12-16 | 2.1.348 旗標清單連續第四版異常（同 2.1.341／2.1.346／2.1.347）：多筆名稱黏連，本輪仍不列入追蹤表 |
-| 2026-12-15 | 2.1.347 旗標清單連續第三版異常（同 2.1.341／2.1.346）：黏連且混入泛用環境變數名（`CDPATH`、`COMSPEC` 等），本輪不列入追蹤表 |
-| 2026-12-12 | 2.1.346 旗標清單連續第二版異常，同 2.1.341：黏連且片段含表內舊旗標名（`MCP_SERVE_TOOL_OUTPUT` 等），本輪不列入追蹤表 |
-| 2026-12-10 | 2.1.341 的旗標清單原始資料多筆名稱黏連、難以切分辨識（含消失旗標數達 728，遠高於以往每版個位數的量級），本輪不列入追蹤表，待資料恢復正常再補 |
+| 2026-12-18 | 2.1.353 新增 2 個第一階旗標 `AGENT_VIEW_RELAUNCH`、`ENABLE_DEPRECATED_ADVISOR`；這版新增名單不完整，只列名字確定的 |
+| 2026-12-18 | `DISABLE_MCP_TASKS` 升 3 階：官方 12-14 公告 MCP Tasks beta；2.1.352 新增名單不完整，只列入 1 個名字確定的 |
 | 2026-12-06 | 2.1.337 新增 11 個第一階候選旗標（名單見追蹤表）；消失 3 個 artifact 旗標，`ARTIFACT_PREVIEW_EMULATOR` 列 4 階、另 2 個首見早於範圍；僅命中來源自身，暫不升二階 |
 | 2026-12-04 | 2.1.336 新增 15 候選旗標，14 個已知名稱：10 第一階＋2 代號旗標；2 設定類條目誤列不入表；對帳僅命中來源條目自身，暫不升第二階 |
 | 2026-12-03 | 2.1.335 新增 3 個第一階候選旗標（名單見追蹤表），無代號旗標；消失 1 個（`PROJECT_DOC_LOOK_TIMEOUT_MS`，逾時類設定旗標，依蒐集邊界過濾不入表）；對帳僅命中來源條目自身，暫不升第二階 |

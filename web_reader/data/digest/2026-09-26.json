@@ -313,7 +313,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code：v2.1.283：新增 x-claude-code-prompt-id 閘道提示標頭，設 CLAUDE_CODE_GATEWAY_HINT_HEADERS=1 加入，供 LLM gateway 歸組同一提示的請求。",
+  "preview": "美國聯邦上訴法院（DC Circuit）維持五角大廈將 Anthropic 列為「供應鏈風險」的認定，起因是 Anthropic 拒絕依軍方要求為 Claude 啟用特定功能；Hacker News 累積 426 分、3 個來源同日報導。",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-09-26",

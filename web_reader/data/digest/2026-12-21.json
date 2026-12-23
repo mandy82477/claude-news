@@ -426,7 +426,7 @@
       "count": 9
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：#71542（GitHub connector 讀不到內容）、#44243（Slack 多 workspace）、#25739（跨機器記憶）、#14200（Plugins rules）四則互動數更新。",
+  "preview": "反彈從聲量升級為具體行動：有開發者今天在 Hacker News 分享一份清單與工具，整理出可用來封鎖 Anthropic 網路爬蟲流量的 IP 清單，討論串衝上 1,571 分；另一則貼文宣稱這波反彈已經「打破 GitHub 紀錄」（確切指標未附），而要求 Anthropic 把爭議語言 Rattle 設為私有的 G",
   "sedimentedToday": [
     {
       "id": "arthur-mensch",

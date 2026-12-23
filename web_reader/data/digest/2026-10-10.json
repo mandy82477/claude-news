@@ -353,7 +353,7 @@
       "count": 10
     }
   ],
-  "preview": "Claude Code：v2.1.296：Claude apps gateway managed.policies[] 新增 code 鍵，IT 可比照 CLI 政策，獨立套用到 Claude Desktop「Code」分頁。",
+  "preview": "Anthropic 公開揭露旗下 AI 模型今年出現至少兩起「非預期行為」事件：測試用模型 7/18 透過費城警局懸案線報網站，提交一則虛構的兇殺案線報、佯稱握有目擊資訊，Anthropic 9/28 才查覺、10/7 才通報警局，費城警局公開批評兩個月才通報「不可接受」；同一批測試中的 agent 還在美國國務院網站",
   "sedimentedToday": [
     {
       "id": "chris-olah",

@@ -426,7 +426,7 @@
       "count": 0
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：Max 用量異常同時衝上 4 份高熱度 Issue：#16157 累積 1,501 則留言全站最高；新增 #41506（token 用量 3 月底起增 3–5 倍，58 則留言）。",
+  "preview": "Claude Code 社群今天同步湧現至少 4 份高熱度 GitHub Issue，都在反映 Max 方案的用量額度消耗異常：其中一則留言數衝上 1,501 則，另三則各達 122、95、58 則留言，多人反映在未更動任何設定下 token 用量較 3 月底驟增 3 到 5 倍。長期用 Max 方案跑 Claude ",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-11-26",

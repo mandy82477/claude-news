@@ -2,17 +2,17 @@
 page: "entities/fable-5"
 kind: "entity"
 type: "model"
-status: "active（現行世代為 Fable 5.2，2026-11-09 取代 5.1 成為預設；5.1 官方仍列 Active、退役不早於 2027-09-01（2026-11-14 查證）；Fable 5 仍為 Legacy，官方載明退役不早於 2027-06-09）"
+status: "active"
 domain: "🤖 模型"
 last_updated: "2026-12-19"
 last_news_update: "2026-12-16"
 status_main: "active"
-days_since_news: 6
+days_since_news: 7
 parent: null
 children: "['entities/fable-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 6
-inbound_links: 85
+days_since_news_subtree: 7
+inbound_links: 82
 attribution_count: 83
 attribution_last: "2026-12-16"
 top_source: "google-news"
@@ -29,7 +29,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fable 5.1，11-09 再換代為現行的 Fable 5.2。
 
 **類型：** model
-**狀態：** active（現行世代為 Fable 5.2，2026-11-09 取代 5.1 成為預設；5.1 官方仍列 Active、退役不早於 2027-09-01（2026-11-14 查證）；Fable 5 仍為 Legacy，官方載明退役不早於 2027-06-09）
+**狀態：** active
 **領域：** 🤖 模型
 **別名：** Fable 5, Fable 5.1, Fable 5.2, Claude Fable 5.2
 **首次出現：** 2026-06-09
@@ -49,21 +49,6 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 **2026-11-09**：Anthropic 發布 **Fable 5.2**，取代 5.1 成為現行旗艦；Claude Code v2.1.321 起設為預設 Fable 模型，牌價降至 $8/$40（較 5.1 的 $10/$50 降 20%），快取讀取 $0.20/Mtok（[Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-2)；[GitHub `v2.1.321`](https://github.com/anthropics/claude-code/releases/tag/v2.1.321)，2026-11-09）。獨立評測站 Artificial Analysis 給 Fable 5.2 打出 65 分，為該站目前所有模型最高分（2026-11-09）。兩者都是 Mythos 級模型的公開版——與同世代 Mythos 共用模型權重，差別在 Fable 前置了安全分類器，判定高風險時**會通知你**並改由 Opus 4.8 回答。
 
 出口管制已於 2026-06-30 解除、07-01 起全球恢復存取，現在不影響你拿不拿得到；政府那條線之後怎麼走見 [[topics/anthropic-government-policy]]。方案內含什麼、超出怎麼算見 [[entities/pricing]]。
-
-## 下一代模型傳聞彙整
-
-三則關於下一代 Claude 模型的訊號：「更強、對齊更好的未發布模型」已於 2026-11-08 由 Anthropic 研究文證實存在；「更懂使用者意圖」官方查無對應頁面（見下方 🔎 標記；單一來源）；新增「Fable Next」路由傳聞尚無官方說法（標記見下方 ❓）。「Fable 5.5 下週發布」傳聞已失效：官方 2026-11-09 發布的是 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)（2026-12-05 查證）無 Fable 5.5；原傳聞見「歷史記錄」2026-10-18。
-
-- **「更強、對齊更好」的未發布模型（官方證實）**：Anthropic 2026-10-23 研究文自述有一款未命名內部研究模型，能力高於 [[entities/mythos|Mythos 5.1]]，並在英國 AISI 網安評測中攻擊進行時自發停手 67%（Opus 5.5 為 10%）。
-  - 型號與發布時程未載，是否即「更懂意圖」傳聞中的模型無證據可判。來源與數據見 [[entities/mythos]] 2026-10-23。
-- **更懂使用者意圖的模型**：The Information 2026-10-19 稱 Anthropic 正準備一款更擅長讀懂使用者真實意圖的模型；單一來源，可信度低，無型號與時程，也沒有其他媒體跟進。
-- **「Fable Next」路由傳聞**：Crypto Briefing 與 TestingCatalog AI News 2026-12-16 各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型；兩篇報導僅標題層級，觸發條件與規模未附（見下方 ❓ 標記）。
-
-🔎 **查無官方**（標 2026-10-25｜查 Readies Model、Intentions Better｜複 2027-01-16）｜**The Information：Anthropic 準備更懂使用者意圖的模型**（2026-10-19 報導）：2026-11-08 查證，Anthropic 新聞室最新模型公告為 Haiku 5.5（[10-07](https://www.anthropic.com/news/claude-haiku-5-5)），無此款模型任何官方頁面；原文在付費牆內，媒體稱僅單一測試者說法、無型號、時程或規格，亦無第二來源獨立證實。2026-12-05 複查：官方 11-09 已發布 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，發布文有客戶稱其「理解每個提示背後的意圖」，但未提此傳聞，亦無法證明 5.2 即傳聞所指，故仍屬查無官方。 2026-12-19 再複查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18 的貼文）與[模型總覽](https://platform.claude.com/docs/en/models/overview)仍無此款模型；維持查無官方。
-
-❓ **待查證**（標 2026-12-16｜查 Fable Next｜複 2026-12-30）｜**部分使用者請求被導向未發布模型「Fable Next」**（2026-12-16 報導）：Crypto Briefing 與 TestingCatalog AI News 同日各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型，觸發條件、規模與官方說法均未見報導，僅標題層級、互動數 0。
-
-三則是否指同一款模型，目前無證據可判斷。
 
 ## 你現在拿到的是什麼
 
@@ -92,41 +77,6 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 - **Context 與輸出長度**：GitHub changelog 未提及是否變動，1M context 沿用前代。官方 [Fable 5.2 模型頁](https://platform.claude.com/docs/en/models/fable-5-2/overview)列 Context 1M、最大輸出 128K（同步 Messages API 上限；Batch 300K beta 清單不含 Fable 5.2）（2026-11-14 查證）。
 - **Fable 5（已退出本表）**：仍為 Legacy，退役不早於 2027-06-09，見「爭議」與「歷史記錄」。
 - **5.1 新增反萃取（anti-distillation）機制**，防止他人萃取權重或行為訓練競品（官方 2026-09-01 公告）；5.2 是否延續同機制，官方未在今日來源重申。
-
-## 熱度與試用價值
-
-| 項目 | 評分 |
-|------|------|
-| 社群熱度 | 🔥🔥🔥🔥🔥（HN 614 分，發布日，2 個來源；2026-11-09）|
-| 試用價值 | ✅ 強烈推薦（自動套用，無需操作）；Artificial Analysis 評 65 分為該站現行最高（2026-11-09） |
-| 最適合 | 官方定位：長期 agentic 工作流、深推理、漏洞分析；社群只有創意 coding 單次展示（水下世界 97 KB／180 FPS、vibecoded 射擊遊戲），無長任務實測 |
-| 不適合 | 官方限制：分散式訓練基建、加速器設計；社群有額度與 context 抱怨 4 則，皆單一貼文、未複現，尚無「哪類任務做不好」的回報 |
-
-> 本表跟著 [[feature-radar]] 全覽表的現行世代那一列走；最新熱度以 [[feature-radar]] 為準。
-
-發布首週社群回報 5.2 壓縮過勤、額度燒得快，全是單一貼文、未經複現，彙整在 [[topics/code-quality-decline#Fable 5.2 額度與 context 體感（2026-11-09 起）]]。
-
-## 護欄會怎麼改寫你的請求
-
-送進去的請求若被前置安全分類器判為高風險，**你會收到通知**（回覆上會標出實際作答的模型），不是安靜地把品質調低（官方 2026-06-30〈Redeploying Claude Fable 5〉：「Users will be notified if a request to Fable 5 is blocked」）。2026-06-09 發布時的「降級且不告知」已於 06-11 由官方道歉撤回。
-
-**接手的模型分兩路（2026-11-21 複查仍成立）**：資安類請求由 **Opus 4.8** 接手，生物、化學與生命科學類請求**以及前沿 LLM 開發類請求**由 **Opus 5** 接手（官方說明中心[〈Why Claude switched models in your conversation with Fable 5 or Fable 5.1〉](https://support.claude.com/en/articles/15363606-why-claude-switched-models-in-your-conversation-with-fable-5-or-fable-5-1)逐字載明 "the Opus 4.8 for offensive cybersecurity technique requests" 與 "currently Opus 5 for biology, chemistry, and life sciences requests"）。本頁此前只寫「一律改由 Opus 4.8」，已依官方更正。
-
-> **2026-11-21 複查：官方把切換類別由四類收斂為三類，且前沿 LLM 開發現在也有接手模型。** 說明中心文件標題已再度更名為〈[Why Claude switched models in your conversation with Fable models](https://support.claude.com/en/articles/15363606-why-claude-switched-models-in-your-conversation-with-fable-5-or-fable-5-1)〉，內文明載 "Claude Fable 5.2, Fable 5.1, and Fable 5 are Mythos-class models"，三代共用同一套機制。「模型萃取（distillation）」已不再是獨立的切換類別——distillation 分類器仍在，但官方只在計費段提到它（產出前就被擋下的拒絕，在 biology／distillation／frontier LLM development 三類會計費，其他類別不計費）。
-
-| 會踩到的類別 | 具體是什麼 | 誰最容易誤觸 | 你能先做什麼 |
-|---|---|---|---|
-| 資安（cybersecurity）| 攻擊性資安任務 | **日常 coding 與 debugging 也會較常被誤標**（官方自己寫明的代價）| 看到通知就接受 Opus 4.8 的答案，或把安全審查拆成不觸發的小步驟 |
-| 雙重用途生物 | 官方現寫 "A large fraction of queries we consider dual-use in biology"，舉例為病毒學、毒理學、藥物設計與分子設計（2026-11-21 查證）| 做相關研究的人 | 接手的是 Opus 5；2026-08-07 官方更新分類器後生物領域誤判約降 85%，再遇到就換問法 |
-| 窄範圍前沿 LLM 開發 | 分散式訓練基建、ML 加速器設計、非標準晶片的 kernel 開發 | 做這三類工程的人 | **接手的是 Opus 5**（2026-11-21 官方查證；本頁此前寫「沒有繞法」已失效）|
-
-**表下細節**
-
-- **5.1 誤觸更少，資安也已有數字**：官方 2026-09-01 公告把「更少誤判」列為換代理由之一（媒體轉述，2026-09-07 查證）；資安側官方另稱最新護欄的誤判量較前一版少 60%，生物側對基礎生物與醫療類的良性請求少觸發 85%（官方 2026-09-26 查證）。
-- **分類器刻意調得保守**：官方〈Improving Fable 5 Safeguards〉原文寫 deliberately tuned to be cautious，並稱 Amazon 通報的那項特定技術已擋下逾 99%。被擋的比例，官方在 2026-06-09 發布時稱不到 5% 的 session。
-- **這件事對你的產品做了什麼**（政府談判換來的承諾落到你手上長什麼樣）見 [[topics/anthropic-government-policy]]「政府動作對你的產品做了什麼」；那一節也寫出你的選項。
-- **機制沿革**：06-09 發布版對前沿 LLM 開發降級且不告知（System Card），06-11 官方道歉改為可見防護；07-02 隨解禁導入 Defense in Depth 分類器，首日即有合法資安審查被誤攔的公開案例。
-- **「靜默」在本頁有兩個不同意思，別搞混**：護欄被觸發時**你會收到通知**（上表機制）；下方「歷史記錄」與「爭議」節提到的「靜默降級至 Opus 4.8」（GitHub #79337）指的是另一件事——一起計費/存取層的誤判缺陷，不是護欄機制本身不通知你。
 
 ## 跟它怎麼說話
 
@@ -166,12 +116,62 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 - 攻擊性資安、雙重用途生物、窄範圍前沿 LLM 開發三類請求會觸發切換（2026-11-21 官方查證，原為四類），見上一節。
 - 30 天資料保留政策適用於所有平台（含 AWS Bedrock），資料離開 AWS 安全邊界。
 
+## 熱度與試用價值
+
+| 項目 | 評分 |
+|------|------|
+| 社群熱度 | 🔥🔥🔥🔥🔥（HN 614 分，發布日，2 個來源；2026-11-09）|
+| 試用價值 | ✅ 強烈推薦（自動套用，無需操作）；Artificial Analysis 評 65 分為該站現行最高（2026-11-09） |
+| 最適合 | 官方定位：長期 agentic 工作流、深推理、漏洞分析；社群只有創意 coding 單次展示（水下世界 97 KB／180 FPS、vibecoded 射擊遊戲），無長任務實測 |
+| 不適合 | 官方限制：分散式訓練基建、加速器設計；社群有額度與 context 抱怨 4 則，皆單一貼文、未複現，尚無「哪類任務做不好」的回報 |
+
+> 本表跟著 [[feature-radar]] 全覽表的現行世代那一列走；最新熱度以 [[feature-radar]] 為準。
+
+發布首週社群回報 5.2 壓縮過勤、額度燒得快，全是單一貼文、未經複現，彙整在 [[topics/code-quality-decline#Fable 5.2 額度與 context 體感（2026-11-09 起）]]。
+
+## 護欄會怎麼改寫你的請求
+
+送進去的請求若被前置安全分類器判為高風險，**你會收到通知**（回覆上會標出實際作答的模型），不是安靜地把品質調低（官方 2026-06-30〈Redeploying Claude Fable 5〉：「Users will be notified if a request to Fable 5 is blocked」）。2026-06-09 發布時的「降級且不告知」已於 06-11 由官方道歉撤回。
+
+**接手的模型分兩路（2026-11-21 複查仍成立）**：資安類請求由 **Opus 4.8** 接手，生物、化學與生命科學類請求**以及前沿 LLM 開發類請求**由 **Opus 5** 接手（官方說明中心[〈Why Claude switched models in your conversation with Fable 5 or Fable 5.1〉](https://support.claude.com/en/articles/15363606-why-claude-switched-models-in-your-conversation-with-fable-5-or-fable-5-1)逐字載明 "the Opus 4.8 for offensive cybersecurity technique requests" 與 "currently Opus 5 for biology, chemistry, and life sciences requests"）。本頁此前只寫「一律改由 Opus 4.8」，已依官方更正。
+
+> **2026-11-21 複查：官方把切換類別由四類收斂為三類，且前沿 LLM 開發現在也有接手模型。** 說明中心文件標題已再度更名為〈[Why Claude switched models in your conversation with Fable models](https://support.claude.com/en/articles/15363606-why-claude-switched-models-in-your-conversation-with-fable-5-or-fable-5-1)〉，內文明載 "Claude Fable 5.2, Fable 5.1, and Fable 5 are Mythos-class models"，三代共用同一套機制。「模型萃取（distillation）」已不再是獨立的切換類別——distillation 分類器仍在，但官方只在計費段提到它（產出前就被擋下的拒絕，在 biology／distillation／frontier LLM development 三類會計費，其他類別不計費）。
+
+| 會踩到的類別 | 具體是什麼 | 誰最容易誤觸 | 你能先做什麼 |
+|---|---|---|---|
+| 資安（cybersecurity）| 攻擊性資安任務 | **日常 coding 與 debugging 也會較常被誤標**（官方自己寫明的代價）| 看到通知就接受 Opus 4.8 的答案，或把安全審查拆成不觸發的小步驟 |
+| 雙重用途生物 | 官方現寫 "A large fraction of queries we consider dual-use in biology"，舉例為病毒學、毒理學、藥物設計與分子設計（2026-11-21 查證）| 做相關研究的人 | 接手的是 Opus 5；2026-08-07 官方更新分類器後生物領域誤判約降 85%，再遇到就換問法 |
+| 窄範圍前沿 LLM 開發 | 分散式訓練基建、ML 加速器設計、非標準晶片的 kernel 開發 | 做這三類工程的人 | **接手的是 Opus 5**（2026-11-21 官方查證；本頁此前寫「沒有繞法」已失效）|
+
+**表下細節**
+
+- **5.1 誤觸更少，資安也已有數字**：官方 2026-09-01 公告把「更少誤判」列為換代理由之一（媒體轉述，2026-09-07 查證）；資安側官方另稱最新護欄的誤判量較前一版少 60%，生物側對基礎生物與醫療類的良性請求少觸發 85%（官方 2026-09-26 查證）。
+- **分類器刻意調得保守**：官方〈Improving Fable 5 Safeguards〉原文寫 deliberately tuned to be cautious，並稱 Amazon 通報的那項特定技術已擋下逾 99%。被擋的比例，官方在 2026-06-09 發布時稱不到 5% 的 session。
+- **這件事對你的產品做了什麼**（政府談判換來的承諾落到你手上長什麼樣）見 [[topics/anthropic-government-policy]]「政府動作對你的產品做了什麼」；那一節也寫出你的選項。
+- **機制沿革**：06-09 發布版對前沿 LLM 開發降級且不告知（System Card），06-11 官方道歉改為可見防護；07-02 隨解禁導入 Defense in Depth 分類器，首日即有合法資安審查被誤攔的公開案例。
+- **「靜默」在本頁有兩個不同意思，別搞混**：護欄被觸發時**你會收到通知**（上表機制）；下方「歷史記錄」與「爭議」節提到的「靜默降級至 Opus 4.8」（GitHub #79337）指的是另一件事——一起計費/存取層的誤判缺陷，不是護欄機制本身不通知你。
+
 ## 核心功能
 
 - **多模型協作數字（社群整理轉載，2026-07-08）**：「Fable 5 orchestrates, cheap models execute」——由 Fable 5 調度、便宜模型執行，宣稱以 46% 成本達到 96% 效能。此數字經 Reddit 整理轉載，**原始官方發布連結未見**，本站列為社群轉載而非官方基準。
 - **Mythos 架構公開版**：首次讓大眾使用 Mythos 等級推理能力
 - **1M context + 128K output**：適合處理整個 codebase 或長文件的任務
 - **多模態**：軟體工程、視覺、科學研究均達 SOTA
+
+## 下一代模型傳聞彙整
+
+三則關於下一代 Claude 模型的訊號：「更強、對齊更好的未發布模型」已於 2026-11-08 由 Anthropic 研究文證實存在；「更懂使用者意圖」官方查無對應頁面（見下方 🔎 標記；單一來源）；新增「Fable Next」路由傳聞尚無官方說法（標記見下方 ❓）。「Fable 5.5 下週發布」傳聞已失效：官方 2026-11-09 發布的是 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)（2026-12-05 查證）無 Fable 5.5；原傳聞見「歷史記錄」2026-10-18。
+
+- **「更強、對齊更好」的未發布模型（官方證實）**：Anthropic 2026-10-23 研究文自述有一款未命名內部研究模型，能力高於 [[entities/mythos|Mythos 5.1]]，並在英國 AISI 網安評測中攻擊進行時自發停手 67%（Opus 5.5 為 10%）。
+  - 型號與發布時程未載，是否即「更懂意圖」傳聞中的模型無證據可判。來源與數據見 [[entities/mythos]] 2026-10-23。
+- **更懂使用者意圖的模型**：The Information 2026-10-19 稱 Anthropic 正準備一款更擅長讀懂使用者真實意圖的模型；單一來源，可信度低，無型號與時程，也沒有其他媒體跟進。
+- **「Fable Next」路由傳聞**：Crypto Briefing 與 TestingCatalog AI News 2026-12-16 各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型；兩篇報導僅標題層級，觸發條件與規模未附（見下方 ❓ 標記）。
+
+🔎 **查無官方**（標 2026-10-25｜查 Readies Model、Intentions Better｜複 2027-01-16）｜**The Information：Anthropic 準備更懂使用者意圖的模型**（2026-10-19 報導）：2026-11-08 查證，Anthropic 新聞室最新模型公告為 Haiku 5.5（[10-07](https://www.anthropic.com/news/claude-haiku-5-5)），無此款模型任何官方頁面；原文在付費牆內，媒體稱僅單一測試者說法、無型號、時程或規格，亦無第二來源獨立證實。2026-12-05 複查：官方 11-09 已發布 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，發布文有客戶稱其「理解每個提示背後的意圖」，但未提此傳聞，亦無法證明 5.2 即傳聞所指，故仍屬查無官方。 2026-12-19 再複查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18 的貼文）與[模型總覽](https://platform.claude.com/docs/en/models/overview)仍無此款模型；維持查無官方。
+
+❓ **待查證**（標 2026-12-16｜查 Fable Next｜複 2026-12-30）｜**部分使用者請求被導向未發布模型「Fable Next」**（2026-12-16 報導）：Crypto Briefing 與 TestingCatalog AI News 同日各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型，觸發條件、規模與官方說法均未見報導，僅標題層級、互動數 0。
+
+三則是否指同一款模型，目前無證據可判斷。
 
 ## 爭議
 

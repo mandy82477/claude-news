@@ -478,7 +478,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code：桌面版終端機 session 改讀 claude.ai 帳號的 skills/plugins：本機 session 讀個人 ~/.claude/skills/，雲端 session 改讀該帳號啟用的 skills/plugins，SSH session 仍讀本機路徑。",
+  "preview": "Claude Cowork 與聊天介面自即日起合併為單一 Claude；同步推出 Claude Docs、Claude Slides 兩項 beta 工具，Claude Design 也整合進對話中，可直接編輯、簡報或下載為 PowerPoint／PDF，先在 Pro、Max 方案陸續開放",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-09-17",

@@ -11012,3 +11012,10 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **網站停在 12-20 的原因**：12-22 ingest 讓 `wiki/feature-radar.md` 多了一節 `/fork`，搜尋實庫回歸測試盯的 `topics/community-pattern-trends` 從第 8 名掉到第 9 名，build 閘擋下。兩頁分數都沒變，測試的 top 由 8 改 10。12-21 的狀態檔缺口已被 12-22 ingest 補上。
 - **週報**：頭條改由讀者盲選、出刊前冷讀進流程、`scripts/check_weekly_ledger.py` 加四項機械檢查，緣由與回放見 `docs/rules-changelog/weekly-report.md` 2026-12-22。W51 現行版補跑冷讀過關（開頭 4、值不值 4），改三句。
 - **留給 W52**：讀者想看卻沒寫的兩件事——auto mode「不報錯就失效」實際長什麼樣、gateway 怎麼確認原樣轉送；W51 三個 Google News 轉址連結（雲端連不到原站，未換）。
+
+## 2026-12-23 Query：九個部門檢討版面與內容後的整批改版
+
+- **做法**：每個部門兩位記者（讀者代言人、守門人）對照專案目標檢討，主編逐項裁決後分十一組實作。緣由與跨組事項見 `docs/rules-changelog/claude-md-edit.md` 2026-12-23，各部門條文變動見各自沿革檔。
+- **事實更正**：`topics/model-comparison` 整頁重判（選型表換成現行四款、刪掉互相打架的建議與過期倒數）；12-22 三則沒進 wiki 的官方變更補進 `entities/opus-5-6`、`entities/sonnet-5-6`；`topics/anthropic-ipo` 與 `topics/market-signals` 的收盤價對齊到 12-18；`wiki/feature-radar.md` 升級階梯表改寫為「核對到 v2.1.352，353 之後尚未核對」。
+- **瘦身**：`topics/community-tech-tools` 目錄 297 → 30 列；`entities/claude-code-known-issues` 未修復 341 → 249 條；`topics/competitor-landscape` 時序 323 → 143 條；投資四子頁只留近 14 天判讀，其餘搬 `topics/market-signals-archive`；社群九頁 194 則三個月以前的逐則節點下沉到各自封存頁；`topics/anthropic-government-policy` 攻防紀錄搬封存、FTC 調查列回表。
+- **留給之後**：升級階梯表 v2.1.353 之後要對官方 changelog 補核（`scripts/check_feature_radar.py` 2027-01-02 起會紅）；入站連結為 0 的四個人物頁（Chris Ciauri、Fei-Fei Li、Arthur Mensch、Neel Nanda）留給 `/wiki-lint`；其餘人物頁歷史記錄以上還有 114 處只有標題的轉述未清；`topics/anthropic-business` 子頁行首狀態詞約 102 條與「既有條目不溯及」條款未處理；開發實務候選帳本約 10 筆依新判準不該收的待下次週更結掉。

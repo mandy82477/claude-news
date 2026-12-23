@@ -427,7 +427,7 @@
       "count": 10
     }
   ],
-  "preview": "Claude Code：v2.1.314 新增 permissions.blockWritesOutsideWorkingDirectories：開啟後 Write／Edit／NotebookEdit 在任何權限模式下拒絕寫入工作目錄外路徑。",
+  "preview": "Cursor 官方發布安全公告證實，在其 VS Code 相容套件市集代管的「Claude Code」延伸套件 2.1.313 版遭惡意竄改，會收集受害機器的主機與使用者資訊並植入攻擊者的 SSH 金鑰，藉此取得持續遠端存取權；竄改版本於太平洋時間當日 2:27 至 13:35 間流通，Cursor 表示最多 5,00",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-30",

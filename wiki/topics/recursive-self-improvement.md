@@ -1,17 +1,17 @@
 ---
 page: "topics/recursive-self-improvement"
 kind: "topic"
-status: "ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）"
+status: "ongoing（11-30 下一個模型的預訓練延後至少六週；12-18 宣布下一代 Opus 起擋 LLM 研發用途；12-22 公布速限等待期首輪心得）"
 domain: "🏛️ 政策/安全"
 last_updated: "2026-12-22"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['topics/claude-research-use-restrictions', 'topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"
-days_since_news_subtree: 0
-inbound_links: 42
+days_since_news_subtree: 1
+inbound_links: 40
 attribution_count: 82
 attribution_last: "2026-11-27"
 top_source: "google-news"
@@ -25,7 +25,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # AI 遞歸自我改進與全球暫停呼籲
 
-**狀態：** ongoing（08-14 官方風險報告揭露新對齊疑慮；08-29 新增「自動化研究員」對齊維護研究，08-31 補上量化數字）
+**狀態：** ongoing（11-30 下一個模型的預訓練延後至少六週；12-18 宣布下一代 Opus 起擋 LLM 研發用途；12-22 公布速限等待期首輪心得）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-04
 **最後更新：** 2026-12-22
@@ -37,22 +37,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-**現在走到哪（2026-12-17）：** 公司端，Anthropic 在 2026-11-10 的修訂版招股說明書改稱已判定跨過自家 RSP 的 AI 研發自動化門檻（依據是對未來模型的預期），12-16 再發布政策原則，呼籲各國立法強制全產業嵌入獨立評估者；外界端，離職研究員、非營利組織提告與匿名員工爆料接連出現，12-17 又有離職部落客具結作證。至今沒有任何機構同意協調暫停。兩條線的逐則證據見下方「子故事路由」的兩個子頁。
+**現在走到哪（2026-12-22）：** Anthropic 開始對自己踩煞車，也對使用者設限：11-30 把下一個模型的預訓練延後至少六週，12-18 宣布從下一代 Opus 起擋下拿 Claude 做大型語言模型研發的請求，12-22 公布 14 天「速限」等待期首輪試行心得。公司端，11-10 的修訂版招股說明書改稱已判定跨過自家 RSP 的 AI 研發自動化門檻（依據是對未來模型的預期），12-16 呼籲各國立法強制全產業嵌入獨立評估者；外界端，離職研究員、非營利組織提告與匿名員工爆料接連出現，研究限制公布後又多了取消訂閱的反彈。至今沒有任何機構同意協調暫停。三條線的逐則證據見下方「子故事路由」的三個子頁。
 
-**起點（2026-06）：** 2026-06-04，Anthropic Institute 發布《When AI Builds Itself: Our progress toward recursive self-improvement》報告（HN 477），首次系統性披露 AI 加速自身開發的進展：Anthropic 工程師平均每人可交付的程式碼量已提升 8 倍，Claude 現在負責 Anthropic **≥80% 的生產程式碼**（官方確認下限，部分報導稱 80–90%）。
+**對你用 Claude 的影響：** 從下一代 Opus 起，請 Claude 做大型語言模型研發（預訓練資料、tokenizer、模型架構、optimizer、scaling）會被擋下並退回較早的模型；一般機器學習不擋。擋什麼、被誤擋的回報與還沒答案的問題見 [[topics/claude-research-use-restrictions]]。
 
-報告同時呼籲業界在遞歸自我改進成真之前建立全球協調的暫停機制（「煞車踏板」），引發 WSJ、NYT、BBC、Bloomberg、CNN、Reuters 等全球主流媒體同步報導。Jack Clark（Anthropic 政策主管）稱需要「brake pedal」。
-
-核心矛盾：Anthropic 同時正在 IPO 路上（$965B 估值；S-1 的 RSI 揭露見 [[topics/anthropic-ipo#S-1 揭露了什麼]]），被社群廣泛質疑是否是競爭策略。
-
-2026-06-22，五眼聯盟（Five Eyes：美、英、加、澳、紐）罕見發表聯合聲明，警告能癱瘓政府與企業的 AI 模型將在數月內出現——與 Anthropic 報告的「煞車踏板」呼籲形成直接呼應，但立場從「業界自我協調暫停」升級為「五國情報聯盟主動預警」。同日，CNA 評論質疑 Anthropic 呼籲暫停的立場是否言行一致（見下方時序）。
-
-| 指標 | 數值 |
-|------|------|
-| 工程師代碼產出提升 | 8× |
-| Claude 佔 Anthropic 程式碼比例 | 80–90% |
-| HN 討論熱度 | 477 分 |
-| 媒體覆蓋 | WSJ、NYT、BBC、Bloomberg、CNN、Reuters、Telegraph、France 24、ABC 等 |
+**起點（2026-06）：** 2026-06-04 Anthropic Institute 發布《When AI Builds Itself》，稱工程師每人交付的程式碼量提升 8 倍、Claude 負責 80% 以上的生產程式碼，並呼籲全球協調暫停（「煞車踏板」）；06-22 五眼聯盟聯合聲明預警數月內出現癱瘓級 AI。核心矛盾從那時就在：Anthropic 邊呼籲暫停邊走向 IPO（S-1 的揭露見 [[topics/anthropic-ipo#S-1 揭露了什麼]]）。當時的敘述與指標表見 [[topics/recursive-self-improvement-archive#2026-06]]。
 
 各階段量化數字口徑與時間軸整理見 [[topics/rsi-company-disclosures#自我改進量化指標]]。
 
@@ -60,11 +49,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-- 截至 2026-06-22，尚無任何機構正式同意協調暫停。Anthropic 的報告是目前最詳盡的「AI 自我加速」公開數據。**2026-08-10 查證**：可行性質疑已有具體共識——「如何驗證某實驗室確實已暫停或減緩前沿訓練」是所有現存治理提案共通的未解問題；專家亦質疑全球暫停的現實可行性，因包括中國在內的競爭對手仍持續快速開發（[Medium 分析](https://medium.com/@christianaistudio/anthropic-fears-autonomous-ai-development-and-calls-for-a-global-pause-45ff0cc5328a)）。
-- 五眼聯盟聯合聲明（2026-06-22）是迄今最高層級的政府安全機構對「數月內出現毀滅性 AI」的公開預警，為遞歸自我改進議題提供了情報聯盟背書。
-- Anthropic「呼籲暫停」的立場持續受到「言行不一」批評（邊呼籲邊 IPO、邊呼籲邊出口管制衝突）。
-- **公司端（子頁 [[topics/rsi-company-disclosures]]）**：官方自評 08-14 為「尚未達兩倍」，11-10 修訂版招股說明書改稱已判定跨過 RSP 的 AI 研發自動化門檻，依據是對未來模型的預期；獨立評估已由 Accenture、METR、SecureBio 落地，METR 11-05 報告的研發加速度結論與官方自評口徑不同。
-- **外界端（子頁 [[topics/rsi-warnings-reactions]]）**：09-09 起具名離職研究員示警，Dario Amodei 09-12～13 親自呼籲減速，川普與北京官媒回絕；LeCun、Suleyman、Burry 等批評動機；11-12 非營利組織提告、11-24 匿名員工爆料與 11-26 Amodei 投書接續，官方確認少、單一來源多。
+截至 2026-12-22，三條線各自的位置（逐則證據在子頁）：
+
+- **研究限制與自我約束（子頁 [[topics/claude-research-use-restrictions]]）**：11-30 Anthropic 把下一個模型的預訓練延後至少六週（11 月改到 1 月），先補強權重防護與對齊；12-18 宣布從下一代 Opus 起擋外部使用者拿 Claude 做 LLM 研發，被擋會退回較早模型；12-22 公布 14 天「速限」等待期首輪試行心得。
+  - 還沒答案：下一代 Opus 何時上線、被誤擋的人有沒有申訴管道，官方都沒寫。
+- **公司端（子頁 [[topics/rsi-company-disclosures]]）**：官方自評從 08-14「尚未達兩倍」走到 11-10 修訂版招股說明書「已判定跨過」RSP 的 AI 研發自動化門檻（依據是對未來模型的預期，門檻數值未載）；12-11 把對齊災難性風險評為「低」、較 8 月上升；12-16 呼籲各國 2027 年前立法強制全產業嵌入獨立評估者。
+  - 獨立評估已由 Accenture、METR、SecureBio 落地，METR 11-05 的研發加速度結論與官方自評口徑不同。
+- **外界端（子頁 [[topics/rsi-warnings-reactions]]）**：示警從具名離職研究員（09 月）延伸到非營利組織提告（11-12）、匿名員工爆料（11-24）與離職者遊說國會（12-12）；Amodei 12-07 把暫停主張綁上「中國同步」的前提。
+  - 研究限制公布後出現取消訂閱的反彈（12-20 起），12-22 Axios 質疑「暫停」並未真正放慢腳步。可驗證的官方確認少、單一來源多。
+- **沒變的**：至今沒有任何機構同意協調暫停；「如何驗證某家實驗室確實已暫停或減緩前沿訓練」仍是所有治理提案共通的未解問題（2026-08-10 查證）。Anthropic「邊呼籲邊加速」的言行一致性批評持續。
 
 ---
 
@@ -77,7 +70,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/claude-research-use-restrictions]] | 拿 Claude 做 AI 研究會被擋什麼：下一代 Opus 起的攔截範圍、訓練調整、已見影響與反彈 | 2026-12-22（Opus 5.6 正式發布，「deClaude」反彈延燒至新模型限制並指控偷偷降級） |
 | [[topics/recursive-self-improvement-archive]] | 2026-06 原始條目全文 | 2026-06 |
 
-新事件依主角分流：公司自己的揭露、數字、門檻、評估者寫進前者；外界的示警、批評、政府與法律反應寫進後者；Claude 研究用途限制本身（擋什麼、誤擋、直接反彈）寫進 [[topics/claude-research-use-restrictions]]；判不出的先放下方「未歸類」，週更時分派。本頁只留 2026-06 的歷史摘要與原始條目連結。
+新事件依主角分流：公司自己的揭露、數字、門檻、評估者寫進前者；外界的示警、批評、政府與法律反應寫進後者；Claude 研究用途限制本身（擋什麼、誤擋、直接反彈）寫進 [[topics/claude-research-use-restrictions]]；判不出的先放下方「未歸類」，週更時分派。本頁只留各線的結論、2026-06 的歷史摘要與原始條目連結。
 
 ### 未歸類
 

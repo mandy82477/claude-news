@@ -248,3 +248,12 @@
 **改成一句指向程式的：** 跨區塊重述的「連續 12 個漢字相同」判法（`scripts/check_digest_layout.py`）、聚焦跨日重登的字面比對（`scripts/check_focus.py`）、`scripts/pipeline_lock.py` 的機制與逾時判準、讀者版格式閘逐項檢查內容（`scripts/check_reader_digest.py`）。
 
 **版面調整（不改行為）：** `web-publish` Step 6 的各情況 log 行由清單改成表；`push 失敗重試（強制）` 與「放行後依序執行」由粗體行改為小標；`reader-digest` 步驟 1 的 WARN 處置改成表。`.claude/skills/reader-note/SKILL.md` 未動；`.claude/skills/news-pipeline/references/dispatch.md` 只縮了兩句引言，prompt 本文未動。
+
+## 2026-12-22（編輯台檢討：聚焦掉條、典藏摘要、官方變更漏站、index 上站——全部改程式，條文只動兩句）
+
+九部門檢討，編輯台守門人報告的四項。都是「讀者看到的東西壞了、markdown 與測試全綠」。
+
+- **聚焦掉條。** `scripts/build_web.py` 的 `FOCUS_RE` 要求標籤後有空白，`**[持續追蹤]**（續 12-21）` 這種寫法整則被丟、沒有錯誤訊息；09-25、10-06、12-22 各掉一則（全庫聚焦 970 → 973 則）。regex 改為容忍沒有空白，並明確擋掉兩種不是聚焦的行（標籤後接冒號的定義句、整行只有粗體的小標）。07-17、07-18 報告寫「各少 2 則」，查證後不是掉條：那兩天把「選材門檻」說明文字寫進了聚焦區，建置程式不收是對的，兩天各 5 則沒有變。寫入端 `scripts/check_focus.py` 加第 0 項：聚焦區每一行都要是建置程式認得的聚焦行，直接匯入同一條 regex；07-17、07-18 列入 `FORMAT_GRANDFATHERED`（`news/` 唯讀）。測試：全部日期「手數的聚焦條數＝網站資料的 `focus` 數」。格式契約（`.claude/skills/news-digest/references/format.md`）沒有動。
+- **典藏摘要。** `attach_reader_digests` 用讀者版第一頁（站內連結數最高的頁）蓋掉聚焦第一則，12-22 Opus 5.6 發布日的典藏列寫的是「旗標清單連續第八版異常」。改成當日有聚焦就留聚焦第一則；`.claude/skills/reader-digest/references/format.md`「不寫總結句」一條同步。
+- **官方變更漏站。** `news/` 的 🔧、💰 兩區不上站（2026-09-12 裁決），12-22「Opus 5.6 預設要求資料保留，ZDR 帳號直接回錯誤」歸因帳本登記在 `feature-radar`，頁上卻沒有，`daily/` 與 `wiki/` 都是 0 命中。`scripts/build_reader_digest.py` 加 WARN：兩區裡連到官方一手來源（claude.com、anthropic.com、`github.com/anthropics`、官方 npm 套件）的條目，在 wiki 讀者頁與既有日報都找不到就點名。算「找得到」的證據：來源連結在正文；或標題的版本號／issue 號／CVE 全部在正文；或內文反引號識別字全部在正文（至少兩個，或單一個 12 字元以上）。歸因帳本不算證據（這次就是帳本有、頁上沒有）。媒體與社群貼文不查——記者本來就可以判斷不收，點名只會讓 WARN 沒人看。以 11-01～12-22 回放：201 則官方條目點名 9 則，12-22 恰好一則。`.claude/skills/reader-digest/SKILL.md` WARN 處置表加一列。
+- **index 上站。** `ROOT_PAGE_NO_PRODUCT` 把 `wiki/index.md` 排除，`#/wiki/index` 顯示「載入失敗：index.json」。改為產出 `index.json`，形狀與 overview 等根層頁相同，內文略過 H1 到第一條 `---` 之間給 agent 看的標頭（`ROOT_PAGE_SKIP_HEADER`）。

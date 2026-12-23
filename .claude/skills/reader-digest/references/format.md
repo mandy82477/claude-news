@@ -28,9 +28,10 @@
 - **分節**：依頁面 frontmatter `domain` 對到六個節名；`domain` 缺或不在六領域者不收並 WARN。
 - **節內順序**：frontmatter `inbound_links` 高者在前，同分按路徑。
 - **空領域整節省略**，不寫空節也不寫「本日無」；六節全空時整份檔只寫標題加無新知行。
-- **不寫總結句**。網站卡片的 preview 由 `build_web.py` 取第一頁的頁名＋callout 首句。
+- **不寫總結句**。網站卡片的 preview 由 `scripts/build_web.py` 取當日聚焦第一則；當日沒有聚焦才取第一頁的頁名＋callout 首句。
 - **頂部兩節**：`news/TARGET_DATE.md` 存在時，📌 今日聚焦的條列行原樣搬到標題下；⭐ 重點話題只留 URL 不在聚焦行內連結裡的，去掉來源行，最多 5 則，剔完零則整節省略。`news/` 不存在（如補跑歷史日期）兩節都省略。每行的「所以呢」分句由 Step 1b 寫在 `news/` 裡（`.claude/skills/news-digest/references/format.md`「每則都要回答「所以呢」」），本步不補寫，缺了回 `news/` 那一側修。
 - **聚焦漏收 WARN**：聚焦某條的來源 URL 既不在 `data/source_attribution.jsonl` 當日歸因、也沒出現在任何今日覆寫 callout 的頁正文時，產生器印 WARN 點名該條。WARN 不阻斷，抄進完成摘要給人判斷。
+- **官方變更漏站 WARN**：`news/TARGET_DATE.md` 的 🔧 技術更新、💰 付費方案動態兩區裡連到官方一手來源的條目，在 wiki 讀者頁與既有日報都找不到時點名（比法住 `scripts/build_reader_digest.py` 的 `story_in_text`；歸因帳本不算證據）。同樣不阻斷。
 
 ## 模板（產生器輸出）
 

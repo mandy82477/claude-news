@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-12-20"
 last_news_update: "2026-12-20"
 status_main: "active"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 14
 attribution_count: 9
 attribution_last: "2026-12-20"
@@ -39,12 +39,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > **今日動態**（2026-12-20）
 > Crypto Briefing：黃仁勳公開反對限制 AI 研究，適逢 Anthropic 因限制 Claude 使用範圍面臨反彈；僅標題可用，具體發言未載。
-
-> **「後悔」脈絡已查實**（2026-08-26，2026-09-20 查證）
-> 黃仁勳於 Nvidia 2026 會計年度第二季財報電話會議原話：「I think the only regret that I have is that I didn't invest more and sooner.」——後悔的是投得太少、太晚（錯失更大獲利），而非投資規模本身帶來風險；[CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html) 等媒體同日報導。
-
-> **私下質疑 Amodei 的 AI 風險警告**（2026-10-03）
-> 據華爾街日報（Yahoo Finance 轉述），黃仁勳等數位 AI 業者主管在 Trump 與約 24 位科技 CEO 午宴後，私下向 Amodei 提出質疑；完整脈絡見 [[entities/dario-amodei]]。
 
 ---
 

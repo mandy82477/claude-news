@@ -294,7 +294,26 @@ class TestParseMarketLatest(unittest.TestCase):
         got = build_web.parse_market_latest(build_web.market_signal_pages())
         self.assertEqual(len(got), build_web.MARKET_LATEST_N)
         self.assertEqual(got, sorted(got, key=lambda e: e["date"], reverse=True))
-        self.assertTrue(any("一課" in e["markdown"] for e in got))
+        # 「一課」自 2026-12-22 起只在有新課時寫，最新幾則可以都沒有，不再要求
+        self.assertTrue(all("**一眼**" in e["markdown"] for e in got))
+
+
+class TestJudgmentSpec(unittest.TestCase):
+    """判讀格式的規格端（daily.md 的 fence）與檢查端（check_market_pages）說的是同一件事。"""
+
+    SPEC = REPO_ROOT / ".claude" / "reporter-rules" / "market" / "daily.md"
+
+    def test_spec_skeleton_passes_its_own_check(self):
+        cmp_ = load_script_module("check_market_pages")
+        spec = self.SPEC.read_text(encoding="utf-8")
+        fence = spec.split("```markdown\n", 1)[1].split("```", 1)[0]
+        page = fence.replace("YYYY-MM-DD", "2099-01-05").replace("五值之一", "官方一手").replace("四值之一", "官方一手")
+        self.assertEqual(cmp_.check_new_format({"market-signals-ipo": page}), [])
+
+    def test_spec_dropped_the_boilerplate(self):
+        spec = self.SPEC.read_text(encoding="utf-8")
+        self.assertNotIn("什麼都不做", spec, "固定的 (a) 選項已刪，規格不該再要求")
+        self.assertNotIn("複習：", spec, "一課只在有新課時寫，沒有「複習」寫法")
 
 
 class TestOwnership(unittest.TestCase):

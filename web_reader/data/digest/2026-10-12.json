@@ -308,7 +308,7 @@
       "count": 8
     }
   ],
-  "preview": "Claude Code：風險警示：Cowork（Windows）Plan9 共用資料夾因 KB5124008 全數掛載失敗，累積 120 則留言，今日全站互動最高；解除安裝該 KB 可恢復（#92984）。",
+  "preview": "Linux 核心作者 Linus Torvalds 被發現正用 Claude Code 開發一個新的 kernel 分支：新分支名為 `noref-filemap-read-with-llm`，是他在等待 Linux 7.3-rc7 發布、重新整理 repo 時意外出現的，不同於他過去幾乎只在主線 repo 推 mas",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-12",

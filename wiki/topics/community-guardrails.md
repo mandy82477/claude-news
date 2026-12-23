@@ -3,14 +3,14 @@ page: "topics/community-guardrails"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-17"
+last_updated: "2026-12-22"
 last_news_update: "2026-12-17"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 6
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 5
+days_since_news_subtree: 6
 inbound_links: 20
 attribution_count: 27
 attribution_last: "2026-12-17"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-17
+**最後更新：** 2026-12-22
 **最後新聞更新：** 2026-12-17
 
 > **規格驅動開發添「想法到路線圖」前置流程：ProjectArchitect**（2026-12-17）
@@ -360,136 +360,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-09
 
-#### shadcn-ui/lint：agent-first 的 Tailwind 設計系統 linter，讓 agent 可驗證設計規則（2026-09-23）
+2026-09 的 11 則逐則筆記已移出本頁，原文一字未改。
 
-- **主線：** —
-- **核心模式：** shadcn-ui 官方團隊發布的 linter，讓開發者把設計系統規則寫成 agent 可自動驗證的形式（非僅供人類讀），鎖定 Tailwind CSS 設計系統的一致性檢查；GitHub Search 2,670 星。
-- **與既有模式的關係：** 現有類別聚焦 Claude Code／agent 工作流本身（Skills、Hooks、MCP、記憶等），本則是「把設計系統規則轉成 agent 可驗證格式」，與既有代表技巧核心機制不重疊，暫不併入既有代表技巧列；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** forks 50（星/fork 比約 2%，偏低）、open issues 9、近期持續 commit，三項佐證非全無；出自 shadcn-ui 官方組織帳號，非匿名個人專案。
-- **來源：** GitHub Search；[GitHub](https://github.com/shadcn-ui/lint)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+原始條目見 [[topics/community-tech-patterns-archive#2026-09]]
 
-#### dev.to：用 Claude Code 未公開 function hooks 做精簡輸出外掛與狀態列（2026-09-22）
-
-- **主線：** —
-- **核心模式：** 作者打造兩款開源 plugin：一款讓 Claude Code 輸出更精簡而不犧牲正確性、一款補上原本空白的狀態列資訊，第三款實驗性外掛改畫 transcript 本身；皆建立在 Claude Code 未公開文件化的 function hooks 上。
-- **與既有模式的關係：** 呼應「Hooks 與自動化」強制執行而非建議的精神——既有代表技巧多用 hooks 做安全或品質門檻，本則示範用同一機制做輸出風格與可觀測性；也與「介面元件複用」既有代表技巧（coralline、dsh-TUI 等）同屬狀態列美學封裝取向；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** dev.to 條目依內容判斷（非讚數，3 讚）：第一手工程紀錄，具體說明精簡層如何量測、狀態列為何如此架構，建立在未公開 hooks 上；單一作者，無第三方覆核。
-- **來源：** 「[Making Claude Code concise without making it dumber: the engineering behind two open-source plugins](https://dev.to/nguyen_jesse_8602dc05abd6/making-claude-code-concise-without-making-it-dumber-the-engineering-behind-two-open-source-plugins-3ll9)」— dev.to `#claudecode`
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者工具，尚無社群採用回饋數據）
-
-#### snyk/agent-scan：Snyk 推出 AI agent、MCP server 與 agent skills 安全掃描器（2026-09-18）
-
-- **主線：** —
-- **核心模式：** 資安公司 Snyk 開源的安全掃描工具，掃描對象涵蓋 AI agent、MCP server 與 agent skills 三層，而非僅程式碼本身；GitHub Search 累積 3,060 星
-- **與既有模式的關係：** 補上「安全架構」類別一種「掃描工具」取向的做法——既有代表技巧（Grepathy、Spare Mac、OneCLI、Security Cards）多聚焦行為監控、隔離或生成階段知識注入，本則是把傳統安全掃描器的掃描對象擴到 agent／MCP／skill 三層本身；資安掃描適用於任何規模專案，非大型 codebase 特有痛點，暫填 —。
-- **可信度註記：** 存量盤點條目，2025-04-07 出生、本庫今日首次收錄；僅取得 GitHub Search 星數，來源為具名資安公司 Snyk（非匿名個人專案），但 forks／issues／近期 commit 佐證未查證
-- **來源：** GitHub Search（3,060★，存量盤點｜2025-04-07 出生、本庫今日首次收錄）；[GitHub](https://github.com/snyk/agent-scan)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
-#### Show HN：Linting 216 個公開 Claude Code skills——69% 觸發條件寫法不可靠（2026-09-17）
-
-- **主線：** —
-- **核心模式：** 作者自製 linter 對 216 個公開 Claude Code skill 做靜態稽核：69% 的觸發條件（`description` 寫法）判定不可靠地觸發；另外對 87 個 subagent 稽核，57% 未宣告 `tools` 清單，加計裸 `Bash`／萬用字元用法後，85% 不符最小權限原則
-- **與既有模式的關係：** 補上「安全架構」類別一種「Skills 品質／合規稽核」取向——與 09-18 收錄的 snyk/agent-scan（掃描 agent／MCP／skill 工具本身安全性）互補，一個掃工具、一個掃結果；資安稽核適用於任何規模專案，非大型 codebase 特有痛點，暫填 —。
-- **可信度註記：** Show HN 單一作者靜態檢測工具，樣本為 216 個公開 skill／87 個 subagent，機制細節與抽樣方法未見完整技術文件
-- **來源：** [Show HN: Linting 216 public Claude Code skills – 69% won't reliably trigger](https://skillcrossroads.com) — Hacker News（skillcrossroads.com）
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無其他來源複現）
-
-#### github/spec-kit：GitHub 官方 Spec-Driven Development 入門工具包，近 7 天新增 2,311 星（約 330 星/日）（2026-09-12）
-
-- **主線：** —
-- **核心模式：** GitHub 官方釋出的 Spec-Driven Development（規格驅動開發）入門工具包，用 spec → plan → tasks → implement 固定流程取代直接下 vibe coding 提示，讓中間產物（規格書、計畫）可審查、可重複
-- **與既有模式的關係：** 本表尚無「規格驅動開發」類別，新增一列；概念早見於「誰負責拆分」節引用的 Spec-Driven Development 學術文章，spec-kit 是官方釋出的具體實作；規格驅動流程對任何規模專案皆適用，非大型 codebase 特有痛點，暫填 —。
-- **可信度註記：** 星速偵測收錄（近 7 天 +2,311 星），未見 forks／issues／近期 commit 佐證；來源方為 GitHub 官方帳號
-- **來源：** GitHub Search；[GitHub](https://github.com/github/spec-kit)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
-
-#### Reware-Labs/securitycards：13 種語言、80+ 函式庫的具體安全指引，搭配 Opus 4.7 使 Claude Code 產生不安全程式碼比例降低 72.3%（2026-09-10）
-
-- **主線：** —
-- **核心模式：** 開源「Security Cards」，針對 13 種程式語言、80 多個常用函式庫提供具體安全指引；實測顯示搭配 Opus 4.7 使用時，可讓 Claude Code 產生不安全程式碼的比例最多降低 72.3%
-- **與既有模式的關係：** 補上「安全架構」類別一種「具體函式庫級安全指引」取向的做法——既有代表技巧（Grepathy、Spare Mac、OneCLI）聚焦行為監控與隔離，本則鎖定生成階段的安全知識注入，屬預防而非事後攔截；安全指引對任何規模專案皆適用，非大型 codebase 特有痛點，暫填 —。
-- **可信度註記：** 官方部落格公布 72.3% 降幅數字，未見本庫查得的獨立第三方複測；未見 forks／issues／近期 commit 佐證
-- **來源：** 「Show HN: Security Cards – Reducing insecure AI-generated code by 72%」— Hacker News；[GitHub](https://github.com/Reware-Labs/securitycards)、[官網](https://www.rewarelabs.com/blog/introducing-security-cards/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，降幅數字為廠商自測，尚待獨立複測）
-
-#### trailofbits/coop：隔離 VM 環境跑 Claude Code 與 Codex，agent 碰不到其他專案或個人檔案（2026-09-07）
-
-- **主線：** —
-- **核心模式：** 提供隔離的 VM 環境執行 Claude Code 與 Codex，讓 agent 在無法碰到其他專案或個人檔案的情況下運作
-- **與既有模式的關係：** 與「安全架構」既有代表技巧（Spare Mac 隔離環境）同屬實體/虛擬隔離取向，差異在以 VM 而非備用實體裝置實現隔離；HN 留言區已有使用者具名回饋「I use coop daily and found it super convenient」，屬本類別少見的實際採用回饋
-- **可信度註記：** Hacker News，36 分，屬中度互動；留言區有一則正面實際使用回饋，非僅發布者自述
-- **來源：** 「Coop – Isolated VM Environments for Running Claude Code and Codex」— Hacker News（36 分）；[GitHub](https://github.com/trailofbits/coop)
-- **成熟度：** ⏳ 新興（單一 HN 留言採用回饋，尚無多方實測數據）
-
-#### alpbahadur/interns-review-plugin：Claude Skill 派 3 個 fable agent 扮演「實習生」做對抗式審查（2026-09-05）
-
-- **主線：** 除錯分工
-- **核心模式：** 設計決策後自動派出 3 個 fable agent 扮演「實習生」角色進行對抗式審查，要求開發者把回覆當作「沒經驗的生澀實習生意見」，藉此避免過度工程化
-- **與既有模式的關係：** 與「多代理 PR Review」既有代表技巧（4-agent Code Review、對抗性審查、Read-Only Reviewer）同屬對抗式審查取向，差異在於刻意把審查者意見「降階」為實習生等級以減少過度採信；歸入主線 [[topics/community-large-codebase-workflow]] 除錯分工主線
-- **可信度註記：** Hacker News Show HN，12 分，屬中低互動；單一開發者提案，尚無其他使用者實測回報
-- **來源：** 「Show HN: Claude Skill – Interns must review」— Hacker News（12 分）；[GitHub](https://github.com/alpbahadur/interns-review-plugin)**（原文已失效）**
-- **成熟度：** ⏳ 新興（單一開發者提案，尚無社群採用回饋）
-
-#### karanb192/claude-code-hooks：hooks 套件＋可安裝外掛市集，涵蓋安全性／成本／可觀測性／生產力（2026-09-06）
-
-- **主線：** —
-- **核心模式：** Claude Code hooks 套件搭配可安裝的外掛市集，涵蓋安全性、成本控管、可觀測性與生產力四個面向；GitHub Search 累積 500 星
-- **與既有模式的關係：** 補上「Hooks 與自動化」類別一個「市集化」取向——既有代表技巧（PostToolUse 稽核、Git Hooks 品質門、Stop Hook 通知）多為單一 hook 用途，本則把多個 hook 打包成可安裝的外掛市集
-- **可信度註記：** 僅取得 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證
-- **來源：** GitHub Search（500★）；[GitHub](https://github.com/karanb192/claude-code-hooks)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
-#### 「先做拒絕」：Claude Code SDK 打造的 Mac Mini 個人助理，第一步是危險指令的把關機制（2026-09-06）
-
-- **主線：** —
-- **核心模式：** 以 Claude Code SDK 為底，在 Mac Mini M4（16GB）上打造透過 Discord 對話的個人助理，開發者第一步優先做的不是功能而是拒絕執行危險指令的把關機制
-- **與既有模式的關係：** 補上「安全架構」類別一個「先建護欄再建功能」的具體案例，順序上與既有代表技巧（Grepathy 事後偵測、Spare Mac 實體隔離）互補——本則是在賦予 shell 存取權前就先做拒絕層
-- **可信度註記：** Reddit r/ClaudeCode，未標「週熱門」，score 不可信，單一開發者敘事，僅第一天記錄，後續進度未知
-- **來源：** 「[Day 1] I gave a chatbot shell access to my Mac Mini. The first thing I built was the part that says no.」— Reddit r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1w8vk90/day_1_i_gave_a_chatbot_shell_access_to_my_mac/)
-- **成熟度：** ⏳ 新興（單一開發者第一天記錄，方向仍在建立中）
-
-#### dev.to：「爆炸半徑」規則——依錯誤修復成本而非任務難度劃分三個風險區，決定哪些改動可放心讓 agent 自主執行（2026-09-02）
-
-- **主線：** —
-- **核心模式：** 作者提出以「錯誤修復成本」（而非「任務難度」）劃分三個風險區的框架，作為判斷哪些改動可放心讓 agent 自主執行的依據——任務再複雜，若出錯容易回復即屬低風險區；任務再簡單，若出錯代價高（如生產環境資料遷移）仍屬高風險區
-- **與既有模式的關係：** 直接發展並具體化本頁 2026-08-30「一句話觸發遞迴刪檔」節點中已提及的「爆炸半徑最小化」概念——該則僅點出「權限把關不能只留給多 agent 情境」的方向，本則補上具體、可操作的三區分類框架，把「爆炸半徑」從單一事故的教訓提煉為可複用的自主性授權判準
-- **可信度註記：** 單一作者提出的框架，尚無其他使用者採用回饋
-- **來源：** 「The blast radius rule for AI coding」— dev.to `#claudecode`（1 讚）；[原文](https://dev.to/indiecoredev/the-blast-radius-rule-for-ai-coding-4a57)
-- **成熟度：** ⏳ 新興（單一作者提出框架，尚無社群採用回饋或量化案例佐證）
-
-### 2026-08（總結；08-25 toffy hooks、08-18 machine0、08-04 Claude 審 Codex、08-02 把關前移四則留在下方，其餘原始條目已移出）
+### 2026-08
 - 08-30 dev.to 第一手：向 AI 編碼助理說「分不清哪些檔案是最新的」，助理自行遞迴強制刪除整個資料夾，阻止後又自行重新生成檔案；單一來源，無他人回報相同觸發
 - 08-11 Reddit r/ClaudeCode：用 Claude Code 打造 AI SRE agent 的實作與踩坑；單一貼文、0 留言，無跨平台佐證
 - 08-08 dev.to（3 讚）：凌晨生產記憶體洩漏，盲猜一小時未果，改系統化梳理 heap snapshot 才定位；整理 4 條心得，單一第一手事故記錄
 - 08-04 Boris Cherny（YC Startup School 2026，Daring Fireball 轉引，HN 69）：關鍵已從 prompt engineering 轉為交付「略嫌太難」的任務並讓它沿途自我驗證；人物脈絡見 [[entities/boris-cherny]]
 - 08-02 Reddit r/ClaudeCode：Mac 瀏海面板用阻塞式 PreToolUse hook 回應權限提示，面板關閉時預設放行（fail open）；單一開發者，安全邊界未驗證
 - 原始條目見 [[topics/community-tech-patterns-archive#2026-08]]
-
-#### dev.to：以 hooks 強制執行取代 prompt 建議的新案例——規則遵循率變 100%，改用 Haiku 當 builder 不再冒險（2026-08-25）
-
-- **主線：** —
-- **核心模式：** 呼應本頁「Hooks 強制執行取代 CLAUDE.md 規則：從建議層到強制層」核心模式（2026-06-23）的新實例：作者將原本寫在 prompt 裡、可用 grep 驗證的規則改用 Claude Code hooks 強制執行，稱規則遵循率從「機率性」變成 100%；額外效益是遵循率提升後，改用較便宜的 Haiku 模型當 builder 也不再顯得冒險
-- **與既有模式的關係：** 不改動 06-23 已記錄的核心分層邏輯（CLAUDE.md＝偏好、hooks＝強制邊界），本則補上「規則確定性提升後可降級模型」這一具體效益連結，與本頁既有「分層模型路由」類別（讓 Fable 5 物有所值的分層路由、依任務類型分工選用模型）形成呼應——確定性強制執行是便宜模型可用性的前提之一
-- **來源：** 「Stop asking your AI agent to follow rules. Enforce them.」— dev.to／#claudecode（08-25）；[原文](https://dev.to/toffy/stop-asking-your-ai-agent-to-follow-rules-enforce-them-4mlo)
-- **成熟度：** ⚡ 有條件推薦（單一第一手實作案例，機制與 06-23 已收錄的量化佐證一致，尚無獨立第三方覆核本次具體案例的遵循率數字）
-
-#### machine0（YC S26）：CLI／MCP 皆可操作的常駐 CPU／GPU 雲端 VM，鎖定 6–8 小時起跳的長時間 agent 工作負載（2026-08-18）
-
-- **主線：** —
-- **核心模式：** YC S26 新創 machine0 推出供 agent 長時間運算使用的常駐雲端 VM（含 H100／H200 GPU，$0.013/hr 起、最高 60 vCPU/240GB RAM，宣稱 99.99% uptime），CLI 或 MCP 皆可操作；作者主張 agent 工作負載正從「用完即丟」轉為「常駐運算」——單次編碼 agent 任務常跑 6–8 小時，訓練/RL 編排任務可能跑數天，OpenClaw、Hermes 等 agent 需要 24/7 常駐運算環境
-- **與既有模式的關係：** 補上「常駐雲端運算基礎設施」這個此前未見於本頁的 agent 基礎設施類別；作者明確點名安全考量——在個人機器開 `--yolo`（跳過權限確認）「距離一次 prompt injection 只有一步之遙」，呼應本頁與 [[topics/ai-agent-safety]] 既有對 agent 自主權限風險的關注，但常駐雲端環境本身也拉長曝露時間，需另評估；OpenClaw 為 [[entities/openclaw]] 既有追蹤的第三方整合，本則屬其作為長時間運算需求場景之一被提及，非 OpenClaw 本身更新
-- **來源：** Launch HN（score 78）；[machine0.io](https://machine0.io)
-- **成熟度：** ⏳ 新興（YC S26 新創首發，屬商業服務而非開源工具，尚無社群實際採用回饋）
-
-#### Claude 審查 Codex 產出程式碼：通過率從 71.6% 提升至 89.7%（2026-08-04）
-
-- **主線：** 除錯分工
-- **核心模式：** Reddit 貼文指出，讓 Claude 審查 Codex 產出的程式碼後，通過率由 71.6% 提升至 89.7%；貼文標題即為量化結論；測試方法與樣本規模已查證（2026-08-13）：學術論文 [Cross-Model LLM Code Review（arXiv 2607.21656）](https://arxiv.org/abs/2607.21656) 以 116 則 LiveCodeBench 中／難題、六種條件對照重現此數字，reviewer 只見題目與草稿、不能執行測試；反向（Codex 審查 Claude）則使通過率從 91.4% 降至 82.8%，顯示審查方向不對稱
-- **與既有模式的關係：** 為本頁「多代理 PR Review」類別既有「Multi-model Pipeline：Claude + Codex + ChatGPT 三角色明確分工」「對抗性審查設計」等做法補上一筆具體量化證據，呼應 [[topics/community-tech-discussions]] 07-31 收錄的「對抗式審查者解決 Claude 自評過寬」感謝文——同主軸的第二個獨立訊號，惟相隔僅 5 天，尚未到 🌊延燒認定所需的天數（3 天以上持續出現）
-- **來源：** 「Claude reviewing Codex's code lifted the pass rate from 71.6% to 89.7%」— Reddit r/ClaudeAI（週熱門標記；0 留言可見）；[arXiv 2607.21656](https://arxiv.org/abs/2607.21656)（2026-08-13 查證）
-- **成熟度：** ✅ 成熟（量化數字已有獨立學術論文以相同方法論重現，非單一來源自陳數據）
 
 #### 把品質把關前移到更早階段：多個平行 coding agent 產出的 diff 量超過個人逐行審查負荷後的因應（2026-08-02）
 

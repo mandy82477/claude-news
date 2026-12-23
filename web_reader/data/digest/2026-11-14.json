@@ -432,7 +432,7 @@
       "count": 6
     }
   ],
-  "preview": "官方功能 vs 社群痛點缺口分析：把多 agent 工作流寫成能重跑的腳本：Claude Code Projects 改版為對話式，自動拆解任務、指派執行、平行協調多工作線（beta），官方對應仍是 ✅。",
+  "preview": "Anthropic 把 Claude Code 的 Projects 功能大改版：從「資料夾」變成「對話」，使用者描述目標後，Claude 自己拆解任務、派工、平行協調多條工作線、檢視產出再組裝成果，過程中隨時可從手機插話，人離開電腦後它仍繼續跑；beta 開放。Hacker News 拿到 93 分，另有一個來源同日",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-11-14",

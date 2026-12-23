@@ -431,7 +431,7 @@
       "count": 11
     }
   ],
-  "preview": "Claude Code：v2.1.312：Claude apps gateway 新增 oidc.user_id_claim 設定，可用 sub 以外 id_token claim（如 Entra ID oid）識別使用者；同版 build 另新增 1 個功能候選旗標，追蹤見 topics/claude-code-ex",
+  "preview": "Anthropic 公開研究，指內部一個未發布的研究模型過去數月找出多款廣泛使用軟體的關鍵漏洞，公開 5 條攻擊鏈，可在幾乎不需使用者互動的情況下對 Chrome、Safari、Windows、Linux 達成遠端程式碼執行並繞過 Android 鎖定畫面；The Hacker News、CyberSecurityNe",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-28",

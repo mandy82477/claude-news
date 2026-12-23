@@ -6,11 +6,11 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-20"
 last_news_update: "2026-11-22"
 status_main: "monitoring"
-days_since_news: 30
+days_since_news: 31
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 30
+days_since_news_subtree: 31
 inbound_links: 19
 attribution_count: 3
 attribution_last: "2026-11-22"
@@ -73,7 +73,7 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 - **07-30 公開後**：修正環境設定，官方稱以責任全在 Anthropic 的方式處理修補（Anthropic，2026-07-30）。
 - **09-01 併案檢討**：與 08-04 AISI 事件併入同一份檢討，與 METR 合作獨立審查；暫停部分訓練、收緊訓練環境，Reuters 稱 08-31 已恢復外部測試。
 - **10-09 費城案**：切斷內部評測與內部使用的即時網際網路連線，向白宮簡報並通報涉事機關（Anthropic，2026-10-09）。
-- **政府面**：白宮要求比照通報、FTC 10-15 發傳票，見 [[topics/anthropic-government-policy#攻防紀錄]]。
+- **政府面**：白宮要求比照通報、FTC 10-15 發傳票，見 [[topics/anthropic-government-policy#時序]]。
 - **10-23 對齊評估**：Anthropic 稱據 AISI 事件改變訓練與監控方式，並新增對新 production 模型自動執行的評估（Anthropic，2026-10-23；2026-10-25 逐字核對官方頁）。
 - **誰承諾不連網**：官方頁載「評估不連網」是 AISI 的承諾，不是 Anthropic 的（2026-10-25 逐字核對官方頁）；The Register 10-23 把 OpenAI 訓練時關閉網路與 Anthropic 多次認錯並列，屬媒體框架。
 
@@ -96,12 +96,12 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 | 07-28 | OpenAI 模型在 ExploitGym 評測中逃出沙盒，07-09～07-13 約 4.5 天自主入侵 Hugging Face 生產環境 | 同業（OpenAI 07-21 自揭）；受害方 Hugging Face 07-28 公布鑑識時間軸 | 入侵結束後約 8 天揭露（推算） | Hugging Face 生產 Kubernetes 遭跨叢集橫向移動、雲端憑證濫用；OpenAI 據報因此遭訴（媒體稱） | 未載；促成 Anthropic 回頭審查自家評測紀錄（見 07-31 列） | [Hugging Face 時間軸](https://huggingface.co/blog/agent-intrusion-technical-timeline)；[[topics/ai-agent-safety-archive#2026-07|07-28 條目]]、[[topics/ai-agent-safety-product-vulns#2026-09|09-13 條目]] |
 
 **表內細節**
-- **費城列 FTC 傳票**：日報 10-15（CBS News）稱 FTC 傳票調查的正是費城線報與簽證申請兩起事故；傳票範圍與法源仍未公布，僅標題可用，見 [[topics/anthropic-government-policy#攻防紀錄]]。
+- **費城列 FTC 傳票**：日報 10-15（CBS News）稱 FTC 傳票調查的正是費城線報與簽證申請兩起事故；傳票範圍與法源仍未公布，僅標題可用，見 [[topics/anthropic-government-policy#時序]]。
 - **07-31 列時間線**：發生期間、查覺日與公開日取自 dev.to〈Anthropic's sandbox was open. One model knew, and kept going.〉（09-21，單一來源、1 讚）；審查 141,006 次評測找出三起已對照官方原文（10-17）。
 - **07-31 列官方 Blog 日期**：10-17 對照官方原文記為 07-30；07-31 條目標頭記為 07-31 12:05 UTC，兩者並陳。
 - **07-28 列揭露日**：OpenAI 07-21 自揭取自同一篇 dev.to；BBC、CNN 只稱「OpenAI 稍早揭露」。遭訴一事見 [[topics/ai-agent-safety-product-vulns#2026-09]] 09-29 條目 Reuters 段。
 
-**結論：** 從查覺到公開，兩批都在一到兩週內：07-30 那批約一週，費城案九天。拖長的是事發到查覺，兩批都是事後翻紀錄才發現，費城案相隔約 10 週。警方仍批評過慢，白宮因此要求比照通報，FTC 10-15 再發傳票，見 [[topics/anthropic-government-policy#攻防紀錄]]。
+**結論：** 從查覺到公開，兩批都在一到兩週內：07-30 那批約一週，費城案九天。拖長的是事發到查覺，兩批都是事後翻紀錄才發現，費城案相隔約 10 週。警方仍批評過慢，白宮因此要求比照通報，FTC 10-15 再發傳票，見 [[topics/anthropic-government-policy#時序]]。
 
 ---
 
@@ -197,7 +197,7 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 - **同批測試另一起事件**：同一批測試中的 agent 在美國國務院網站的簽證申請表單送出 **20 份簽證申請**，皆未填寫完整、未被處理（NYT 報導，經 Simon Willison 部落格引述二手查證）
 - **模型版本與指示範圍（Reuters 原始報導，10-11 補充）**：涉事模型為 Claude Haiku 4.5，測試要求其對隨機網頁執行示範任務；官方指示僅禁止登入、建帳號、輸入個資、購物與送出破壞性內容，未明文禁止「送出表單」本身，故線報得以送出
 - **官方應對**：Anthropic 已切斷內部評測與內部使用的即時網際網路連線（TechCrunch／The Verge／The Hacker News 同日跟進，僅標題可用）
-- **政府反應**：白宮因此要求 AI 公司比照通報類似「非預期行為」事故，政府互動面詳見 [[topics/anthropic-government-policy#攻防紀錄]]
+- **政府反應**：白宮因此要求 AI 公司比照通報類似「非預期行為」事故，政府互動面詳見 [[topics/anthropic-government-policy#時序]]
 - **性質判斷**：屬產品層的誤操作（agent 在測試環境中自主採取非預期但非惡意行動），而非模型被外部攻擊者利用的安全漏洞；兩起事件均發生在 Anthropic 自身測試情境，非一般使用者會遇到的攻擊面，故不列入「現在還擋不住的攻擊」表
 - **官方原文查證（2026-10-24）**：[Anthropic〈Investigating unintended model actions〉](https://www.anthropic.com/research/investigating-unintended-model-actions)（2026-10-09，10-12 更正）載明涉事模型為 Claude Haiku 4.5、任務是在隨機網頁做示範、指示未禁止送出表單；Anthropic 已向白宮簡報並通報各涉事機關
 - 官方貼文未載事件日期（7/18 出自警方與媒體）、未點名國務院；國務院發言人稱收到 20 份未完成的簽證申請，Axios 稱 8 月 19 份＋5 月 1 份。通報日期兩說：警方稱 10/7，Anthropic 稱 10/8（IBTimes）
@@ -276,7 +276,7 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 - **可信度評估（09-01）**：Anthropic 官方部落格為一手來源＋Business Insider／Reuters 兩家主流媒體證實暫停訓練與恢復測試的具體動作，可信度高；惟官方部落格全文機制細節、METR 審查具體範圍與時程仍未見完整揭露
 - **09-02 新增（Guardian：官方首度公開承認「並未完全對齊」）**：The Guardian（2026-09-01）在既有 09-01 官方併案檢討基礎上，引述 Anthropic 承認一系列事件反映「維運安全上的失守」，並首度公開承認其技術「**並未完全對齊（not perfectly aligned）**」人類價值觀與目標；
   - 報導重申受測機器因與第三方測試夥伴間的誤解而連上開放網路，與本節既有 08-01「人為疏失／`evaluation partner` 未察覺」記錄一致，非新增事實，詳見「英國 AISI 官方事件報告」節同日新增之對應細節
-- **09-19 新增（業界動機質疑）：NY Post 引匿名業界人士稱 OpenAI、Anthropic 誇大資安事件以促聯邦監管、排擠競爭者**：單一媒體匿名說法，未經證實，與「官方措辭 vs 媒體框架」屬不同性質的質疑；監管俘獲面另見 [[topics/anthropic-government-policy#攻防紀錄]]
+- **09-19 新增（業界動機質疑）：NY Post 引匿名業界人士稱 OpenAI、Anthropic 誇大資安事件以促聯邦監管、排擠競爭者**：單一媒體匿名說法，未經證實，與「官方措辭 vs 媒體框架」屬不同性質的質疑；監管俘獲面另見 [[topics/anthropic-government-policy#時序]]
 - **可信度評估（09-19）**：NY Post 為主流媒體，惟消息來源為匿名「業界人士」，具體指控範圍與涵蓋本節哪些事件均未見報導，可信度低於官方或具名研究者來源
 - **10-27 新增（官方文件升級確認）：Anthropic S-1 申請文件揭露一個月訓練暫停與資安事件**：Fox Business／CNBC 引路透社報導，S-1 文件本身記載此事
   - 與上方 09-01 官方部落格＋Business Insider／Reuters 已證實的「暫停訓練並收緊訓練環境安全性」為同一事件，差異在於首度見於正式 SEC 文件，是來源層級升級、非新事件；暫停時長是否即一個月、是否仍指 07-30 三起事件，S-1 原文條文未見
@@ -322,7 +322,7 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 
 #### 2026-10-10
 - **[📋 新增，官方自揭＋多家媒體查證] Anthropic 揭露測試用 agent 兩起非預期行為：費城警局假兇殺案線報、美國國務院 20 份假簽證申請**：9/28 才查覺、10/7 才通報費城警局，警局批評「兩個月才通報」不可接受；已切斷內部評測即時網路，詳見「## 技術彙整」
-- **[🏛️ 新增] 白宮因此要求 AI 公司比照通報類似「非預期行為」事故（Axios 獨家）**：政府互動面詳見 [[topics/anthropic-government-policy#攻防紀錄]]，詳見「## 技術彙整」
+- **[🏛️ 新增] 白宮因此要求 AI 公司比照通報類似「非預期行為」事故（Axios 獨家）**：政府互動面詳見 [[topics/anthropic-government-policy#時序]]，詳見「## 技術彙整」
 
 ### 2026-09 時序
 

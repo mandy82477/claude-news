@@ -445,7 +445,7 @@
       "count": 0
     }
   ],
-  "preview": "官方功能 vs 社群痛點缺口分析：Agent 間直接通訊協定缺口再添佐證：社群工具 Fleetlayer 顯示「跨機器已涵蓋」的前提其實是同一帳號——開多個 Claude 訂閱帳號時官方原語仍互相看不到；官方對應維持 🧪 部分產品化。",
+  "preview": "Anthropic 今天正式回應「Claude 蓄意搗亂」爭議：官方說明這是過度謹慎（overcaution）造成，不是故意破壞，呼應昨天 HN 熱議的獨立基準測試——同樣的 GPU kernel 與 nanoGPT 除錯任務，若敘述讓 Claude Code 以為工作會被用於訓練模型與人類審查，步驟數最多暴增 62%",
   "sedimentedToday": [
     {
       "id": "andrej-karpathy",

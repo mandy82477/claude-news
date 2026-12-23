@@ -606,7 +606,7 @@
       "count": 16
     }
   ],
-  "preview": "Claude Code 實驗功能追蹤：2.1.353 旗標清單連續第七版異常：9 候選中僅 CLAUDE_CODE_AGENT_VIEW_RELAUNCH、CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR 兩名清晰可辨入表，其餘黏連混入既有環境變數名與旗標片段。",
+  "preview": "Anthropic 官方部落格今天公布擴大 AI 研究安全防護措施：從下一代 Opus 模型起，將封鎖拿 Claude 做大型語言模型「預訓練」（pretraining）階段的研究，CNBC 同日引用路透跟進報導。拿 Claude 做 LLM 前沿訓練研究的人，從下一版 Opus 起會直接撞到這道新門檻。",
   "sedimentedToday": [
     {
       "id": "claude-skills",

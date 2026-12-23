@@ -67,6 +67,19 @@
 - 人物類檔案本來就短（1.3 千字與 1.0 千字），沒有事故敘事可搬，只各少了幾十字。
 - 待主編複核：`scripts/pending_markers.py` 第 438 行註解說人物頁索引狀態是 `active（待核實）`，條文寫的是 `active（單一來源）`，兩邊說法不同；本輪沒有動任何一邊。
 
+## 2026-12-22（版面與內容檢討：人物）
+
+九部門版面與內容檢討後主編批准的四項，落在 `.claude/reporter-rules/people/daily.md`、`scripts/check_callout_coverage.py` 與人物頁。
+
+- **頁頂 callout 至多一則，改由程式看守。** 規則早就寫「更新時覆寫」，但 7 個人物頁有 2–3 則（Karpathy、Jensen Huang、Simon Willison 各 3 則；Boris Cherny、Dario Amodei、Robert Mahari、Tom Blomfield 各 2 則），Dario 頁頂掛的是八月的 Fortune 評論。`scripts/check_callout_coverage.py` 加 `single_callout_problems()`：人物頁第一個 `## ` 前 `> **標籤**（…` 形狀的行至多 1 則（`--single-callout` 可不帶日期單跑；帶日期跑時一併檢查）。上限取 1：七頁清完後全庫 49 個人物頁（含封存頁）最多就是 1 則，沒有合法的第二則。只管人物頁——topics 與產品頁合法地有「自介＋當日」兩則。行首帶符號的懸置標記區塊（John Jumper 頁頂的 🔎）不算 callout。測試 `src/tests/test_callout_single.py`。
+- **只有標題不算實質更新。**「論述記錄」原句是「有引用價值的公開聲明記入核心論述或現況」，沒有擋標題轉述：Dario 頁「僅標題可用」90 處（歷史記錄以上 86 處）、Jack Clark 24 處（以上 18 處），兩頁的 callout 都是標題轉述（黃金獵犬、耶誕假期先休息）。改成「讀到原話才進現況、核心論述與 callout；只有標題的只在歷史記錄記一行，不算今日實質更新，不改 callout」。兩頁清一次：Dario 76 KB → 54 KB。
+- **建頁門檻換掉。**原句「被日報提及 2 次以上，或有明確職稱＋一個具體聲明／事件」量的是曝光，建出了 Michael Burry（內容是不認購 IPO）與 Ben Bernanke（核心論述寫「尚無本人具體公開聲明」）這類頁。改成問原話與工程師決策。沒有採納「外部觀察者、同業一律不建頁」：Simon Willison 是外部觀察者，看內容不看類別。入站連結 0 的 Chris Ciauri、Fei-Fei Li、Arthur Mensch 三頁留給下次 lint 併。
+- **負責頁面表**：Cat Wu 2026-11-05 已轉任 OpenAI，觸發條件仍寫「Claude Code 產品負責人論述」；Karpathy 的「加入確認」五月已結案。兩列改寫。
+- **「自…起無新動態（…核）」移進 `%% … %%`。** 這是 lint 5g 的維護章，四個人物頁（Cat Wu、Jacob Coxon、John Jumper、Tino Cuéllar）印在現況正文。沒有程式讀這句（`scripts/` 零命中），`.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5g 是記者 grep，註解裡照樣找得到。
+- `scripts/pending_markers.py` 註解對齊成 `active（單一來源）`（上一段的待複核項）；`src/tests/test_pending_markers.py` 的 docstring 與測試字串仍寫 `active（待核實）`，測的是整行狀態欄豁免，行為不受影響，未動。
+- 字數：`.claude/reporter-rules/people/daily.md` 1,234 → 1,364（上限 1,400）。門檻句變短，論述記錄句多了「不算實質更新」與指向檢查的一句。
+- 留給主編：只有標題的新聞若仍報歸因，`**最後新聞更新：**` 會等於 TARGET_DATE，`scripts/build_reader_digest.py` 的 `coverage_gaps` 就會要求當日 callout——與本條「不改 callout」在機械上相撞，要在 `.claude/reporter-rules/daily-contracts.md` 與該閘擇一處理。
+
 ## 2026-12-22（規則瘦身）
 
 與 `docs/rules-changelog/wiki-ingest.md` 同日段同一輪。改寫 `.claude/reporter-rules/shared.md`、`.claude/reporter-rules/shared-when.md`、`.claude/reporter-rules/batch-edit.md`、`.claude/reporter-rules/README.md`。節名、回報骨架欄名、門檻表、自查表都沒動，行為規定沒有刪。

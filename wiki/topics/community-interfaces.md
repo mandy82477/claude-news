@@ -3,14 +3,14 @@ page: "topics/community-interfaces"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-21"
+last_updated: "2026-12-22"
 last_news_update: "2026-12-21"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 2
 attribution_count: 37
 attribution_last: "2026-12-21"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-21
+**最後更新：** 2026-12-22
 **最後新聞更新：** 2026-12-21
 
 > **Agent 活動可視化添 Slack 式多 agent 工作空間**（2026-12-21）
@@ -470,58 +470,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** GitHub Search；[GitHub](https://github.com/Louis-CFM/coucou)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
-### 2026-09（總結；claude-office 09-27、Orchestrator、dsh-TUI、better-agent-terminal 09-10 四則留在下方，其餘原始條目已移出）
+### 2026-09
 - 輸出風格與狀態列外掛皆僅 GitHub Search 星數佐證、無採用回饋：09-30 attention-span（ADHD 友善 output-style，1,149 星）；09-29 fluent-korean（韓文 output-style，1,349 星）、coralline（仿 Powerlevel10k 狀態列，貼提示詞由 AI 訪談後自動安裝，542 星）
 - 09-25 Whiteboard（YC W26，Show HN，HN 358 分、2 個來源同日報導）：人類與 agent 共用畫布討論架構，整合 Claude Code、Codex 等 CLI agent 並附 SDK；原型由 HTML artifact 改建在 CodeOSS 上；repo 可查，無獨立採用回饋
 - 09-07 rabbithole：MCP 驅動的無限畫布學習工具，選取文字提問後以文件形式延伸分支，310 星；與 coding workflow 的關聯僅在支援 Claude Code 作後端
 - 原始條目見 [[topics/community-tech-patterns-archive#2026-09]]
 
-#### paulrobello/claude-office：即時像素風辦公室模擬視覺化 Claude Code 操作（新類別：Agent 活動可視化）（2026-09-27）
-
-- **主線：** —
-- **核心模式：** 即時像素風格辦公室模擬遊戲畫面，把 Claude Code 操作視覺化呈現；GitHub Search 530 星。
-  - 同日 Hacker News 貼文「The City」提出把 Claude Code 視覺化成機器人城市的相近構想，惟該貼文已被下架（flagged），僅存標題與 repo 連結，內容細節與完成度均未見報導。
-- **與既有模式的關係：** 現有 20 類皆無「把 agent 操作映射成空間遊戲視覺化」這個取向，claude-office 本身即可用一句機制成立（把工具呼叫映射成遊戲化空間視覺化），開立新類別「Agent 活動可視化」；The City 僅供參考，不作為判準所需的第二個具名實作；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** claude-office 僅有 GitHub Search 星數（530★），無 forks／issues／近期 commit 佐證可查，未另行查證；The City 僅 HN 標題可讀（貼文已下架），實際功能未經驗證，本節僅記錄其存在。
-- **來源：** GitHub Search；[claude-office](https://github.com/paulrobello/claude-office)（530★）；Hacker News（已下架）；[The City](https://github.com/Slaymish/theCity)
-- **成熟度：** ⏳ 新興（本庫首次收錄，兩者皆單一團隊／個人專案，尚無社群採用回饋數據）
-
-#### markusbug/Orchestrator：手機遠端生成、下指令、終止並管理多個 Claude Code 實例，關閉 App 後任務仍在背景執行（2026-09-10）
-
-- **主線：** —
-- **核心模式：** 開源工具，可從手機遠端生成、下指令、終止並管理多個 Claude Code 實例；關閉 App 後任務仍在背景持續執行，之後可回來查看進度；支援 Android（GitHub 下載 build）與 iOS（TestFlight）
-- **與既有模式的關係：** 補上「行動裝置遠端控制」類別一個聚焦「多實例生命週期管理」的具體案例，與既有代表技巧（ccgram、Android Remote Control MCP、Shellular）同屬手機當 agent 控制介面取向，差異在本則強調背景持續執行與多實例並管；手機端生命週期管理屬裝置存取，主線填 —。
-- **可信度註記：** 未提供互動分數；未見 forks／issues／近期 commit 佐證
-- **來源：** 「Show HN: Orchestrator, spawn and manage Claude Code instances remotely」— Hacker News；[GitHub](https://github.com/markusbug/Orchestrator)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
-
-#### ccch1mneyyy/dsh-TUI：中國社群「DSH」官方收錄的 TUI 補位插件，Claude Code 風格介面元件（鯨魚頂欄、串流思考顯示、雙擊 Esc 回滾、含 TPS 的 context 進度條）（2026-09-10）
-
-- **主線：** —
-- **核心模式：** TUI 補位插件，提供 Claude Code 風格介面元件：鯨魚頂欄、即時狀態列、串流思考顯示、雙擊 Esc 回滾、含 TPS 的 context 進度條，npm 一鍵安裝；中國社群「DSH」官方公眾號收錄
-- **與既有模式的關係：** 補上「介面元件複用」類別一個聚焦 Claude Code 風格 TUI 元件的具體案例，與既有代表技巧（Brainless、statuslin.es）同屬把 agent 互動封裝成可安裝前端元件的取向；TUI 外觀元件屬單一 agent 使用體驗，主線填 —。
-- **可信度註記：** GitHub Search 星數 2,933，僅取得星數，無 forks／issues／近期 commit 佐證可查，未另行查證
-- **來源：** GitHub Search（2,933★）；[GitHub](https://github.com/ccch1mneyyy/dsh-TUI)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
-#### tony1223/better-agent-terminal：多工作區終端機聚合工具，整合 Claude Code 的 AI 協作功能（2026-09-10）
-
-- **主線：** —
-- **核心模式：** 多工作區終端機聚合工具，整合 Claude Code 的 AI 協作功能
-- **與既有模式的關係：** 補上「介面元件複用」類別另一個終端機介面案例，與 dsh-TUI 同日收錄、同屬把 agent 互動封裝成可安裝前端元件的取向，差異在鎖定多工作區聚合而非單一 session 風格化；終端機介面聚合屬單一使用者體驗，主線填 —。
-- **可信度註記：** GitHub Search 星數 502，僅取得星數，無 forks／issues／近期 commit 佐證可查，未另行查證
-- **來源：** GitHub Search（502★）；[GitHub](https://github.com/tony1223/better-agent-terminal)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
 ### 2026-08
 
-#### Show HN：statuslin.es——社群策展的 Claude Code status line 樣式展示網站，每則附真實 sandbox 容器截圖（2026-08-17）
+2026-08 的 1 則逐則筆記已移出本頁，原文一字未改。
 
-- **主線：** —
-- **核心模式：** 開發者釋出 statuslin.es，蒐集社群提交、經人工審核的 Claude Code status line 樣式展示，每則皆附上真實 sandbox 容器截圖以佐證樣式實際運作效果（而非僅程式碼片段）
-- **與既有模式的關係：** 為 Claude Code 客製化／UI 展示補上策展型社群索引，性質類似「介面元件複用」類別的 Brainless，聚焦 status line 這個更細分面向，以「真實截圖佐證」為收錄依據；非大型 codebase 特有痛點，暫不歸入主線 [[topics/community-large-codebase-workflow]] 四條主線
-- **來源：** 「Show HN: A community library for Claude Code status lines」— Hacker News（score 12）＋跨 2 來源；[statuslin.es](https://statuslin.es)
-- **成熟度：** ⏳ 新興（今日首見，尚待觀察後續提交量與社群採用度）
+原始條目見 [[topics/community-tech-patterns-archive#2026-08]]
 
 ### 2026-07
 

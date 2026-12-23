@@ -162,7 +162,9 @@
       "time": "12/21 21:04",
       "sentiment": "",
       "body": "Bloomberg 報導 Anthropic 股價出現 IPO 以來最大跌幅，終止先前連六日上漲的走勢。",
-      "focusTags": []
+      "focusTags": [
+        "[持續追蹤]"
+      ]
     },
     {
       "title": "Anthropic laid out the 7 commandments for Claude, including thou shalt not kill humanity",
@@ -270,7 +272,9 @@
       "time": "12/22 07:34",
       "sentiment": "",
       "body": "作者因不滿近期對數學、研究、生物與資安領域的限制宣布取消訂閱；討論串中有回覆主張開源模型終將免費取代付費托管服務，也有人回報自己數週前已先一步取消。 情緒：😤",
-      "focusTags": [],
+      "focusTags": [
+        "[持續追蹤]"
+      ],
       "sedimented": [
         {
           "id": "anthropic-business-risks",
@@ -443,6 +447,18 @@
         "HN",
         "comentr"
       ]
+    },
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 12-21）反彈規模從聲量擴大到實際行動與股價：Bloomberg 報導 Anthropic 股價創 IPO 以來最大單日跌幅、終止六日連漲；已有使用者在 HN 公開宣布取消 Anthropic Max 訂閱，另一則 HN 帖詢問「大家都把 agentic coding 移去哪裡」",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
+        "https://news.ycombinator.com/item?id=51002983"
+      ],
+      "ref_names": [
+        "Bloomberg",
+        "HN"
+      ]
     }
   ],
   "topicRadar": [
@@ -545,7 +561,7 @@
       "count": 15
     }
   ],
-  "preview": "Claude Code 實驗功能追蹤：2.1.355 旗標清單連續第八版異常（自 2.1.353 起）：8 候選中僅 CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS 1 名清晰可辨入表，其餘黏連泛用建置環境變數（CARGO_、NPM_CONFIG_、RUBYOPT 等）且混入已知舊名 MCP_S",
+  "preview": "Anthropic 發布 Claude Opus 5.6 與 Claude Sonnet 5.6：Opus 5.6 可長時間少監督處理複雜工作（如稽核大型程式碼庫、追查故障根因），兩款模型同步附上新系統卡與更嚴格的安全防護，並以與前代相同的 API 價格推出",
   "sedimentedToday": [
     {
       "id": "boris-cherny",

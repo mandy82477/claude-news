@@ -396,7 +396,7 @@
       "count": 0
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：🌐 服務穩定性：Anthropic Status 多模型錯誤率升高（12-07 07:16–08:21 UTC 已解決）新增一筆事故記錄。",
+  "preview": "《哈利波特》出版商 Bloomsbury 今天証實已收到 Anthropic 因著作權侵權的首波賠償，英國《泰晤士報》報導金額為 £7.2m、Euronews 另引述消息稱 €8.6m，兩家媒體都稱是史上紀錄、後續還有更多賠償。做出版或內容授權相關決策的人，這是首度有具體金額落地的 AI 訓練著作權賠付案例。",
   "sedimentedToday": [
     {
       "id": "sridhar-vembu",
@@ -406,6 +406,11 @@
     {
       "id": "enterprise-cost-management",
       "name": "企業規模 Claude 成本管理",
+      "pageType": "topic"
+    },
+    {
+      "id": "market-signals-archive",
+      "name": "投資訊號判讀 — 較早的判讀與已結算紀錄",
       "pageType": "topic"
     }
   ],

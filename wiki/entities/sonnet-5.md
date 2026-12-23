@@ -2,17 +2,17 @@
 page: "entities/sonnet-5"
 kind: "entity"
 type: "model"
-status: "active（Legacy，仍可呼叫）"
+status: "active（Legacy）"
 domain: "🤖 模型"
 last_updated: "2026-11-28"
 last_news_update: "2026-09-28"
 status_main: "active"
-days_since_news: 85
+days_since_news: 86
 parent: null
 children: "['entities/sonnet-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 85
-inbound_links: 17
+days_since_news_subtree: 86
+inbound_links: 13
 attribution_count: 3
 attribution_last: "2026-07-31"
 top_source: "google-news"
@@ -21,13 +21,13 @@ pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "⚠️ 高引用但停滯"
+signal: "休眠"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Sonnet 5
 
 **類型：** model
-**狀態：** active（Legacy，仍可呼叫）
+**狀態：** active（Legacy）
 **領域：** 🤖 模型
 **首次出現：** 2026-07-01
 **最後更新：** 2026-11-28

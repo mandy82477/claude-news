@@ -112,7 +112,7 @@
 
 **引用回掃：** grep 全庫指向被搬條目的 `[[頁#條目標題]]`，改指 archive 對應錨點（`scripts/build_web.py` 的 `check_wikilink_anchors()` 會驗）。蒸餾是搬位置，不是刪除，不可留斷鏈。
 
-**節奏與角色：** 每次 `/wiki-lint`，各記者對自己負責頁面提案（回報欄 `蒸餾候選：`，格式見 `.claude/skills/wiki-lint-reporters/references/dispatch.md` 的 3h），主編核過三條例外後當輪直接執行，不必事前請示；**每頁至多 2 個最舊時段**。無達標時段 → 回報「無蒸餾候選」。
+**節奏與角色：** 已登記在 `scripts/check_distill_backlog.py` 的頁（現為社群討論頁與 patterns 八個子頁）不提案、不等核准：`/wiki-lint` 跑 `python scripts/check_distill_backlog.py --apply`，由腳本判哪些節點不搬（有錨點指到那一則、被結論層以日期＋「標題」＋月份連結引用、懸置標記未結）並逐字搬走，月份標題留在原頁、底下留去向與 archive 連結，不另寫時段總結；滿四個月還沒搬腳本就 FAIL。其餘頁：各記者對自己負責頁面提案（回報欄 `蒸餾候選：`，格式見 `.claude/skills/wiki-lint-reporters/references/dispatch.md` 的 3h），主編核過三條例外後當輪直接執行，不必事前請示；**每頁至多 2 個最舊時段**。無達標時段 → 回報「無蒸餾候選」。想讓自己的頁免核准，把頁登記進腳本的 `PAGES`。
 
 **欄位：** 主頁與 archive 頁都只更新「最後更新」，**不動「最後新聞更新」**。
 

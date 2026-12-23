@@ -548,7 +548,7 @@
       "count": 46
     }
   ],
-  "preview": "Managed Agents：MCP Tasks 進入 beta：官方 Claude Changelog 12-14 公告，MCP 伺服器可把長呼叫當 MCP Task 執行最長 24 小時、agent 同時繼續工作並回覆訊息；建立 session 時設 async_tools 為 {\"type\": \"enabled\"",
+  "preview": "Anthropic 今天公布「Claude Conjectures」：團隊用 Claude 掃描公開科學數據兩個月，整理出數萬筆生物學候選發現並開放目錄，同時提供最高 1 億美元研究經費讓科學家驗證，Hacker News 今日衝上 592 分，BBC、《紐約時報》、路透、《科學美國人》等多家媒體同日跟進報導。想評估 ",
   "sedimentedToday": [
     {
       "id": "claude-docs",

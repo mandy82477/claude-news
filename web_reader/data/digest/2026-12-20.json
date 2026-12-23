@@ -561,7 +561,7 @@
       "count": 9
     }
   ],
-  "preview": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞：新增兩則：🌐 組 Apple 帳號登入 Claude iOS App 間歇性失敗（重試常成功）、🔌 組 Linux 上 apply-seccomp 沙盒機制因無法寫入 /proc/self/setgroups 而失敗（#43454）；#32479／#14828／",
+  "preview": "Anthropic 禁止用 Claude 做 LLM 預訓練研究一事，今天在社群與媒體同步炸出大規模反彈：Hacker News 一則推文串衝上 2,408 分、稱 Anthropic「正成為科學自由最大威脅之一」，抵制網站 dumpclaude.com 同日上線、即時記錄使用者自報的取消訂閱金額，TechCrunch",
   "sedimentedToday": [
     {
       "id": "claude-personal-finance",

@@ -14,6 +14,14 @@
 **只對帳當月**：舊月份的詳細條目會被封存或裁撤（見 `feature-radar-archive-*.md`），
 表列則長期保留，因此舊月份表列多於詳細條目屬正常，不是缺漏。
 
+**升版階梯表的「核對到 vX」不能過期**
+
+`## ⚠️ 升級前要知道的預設值與破壞性變更` 表上一句寫「核對到 vX」，表下對讀者保證「上表對不上號
+就沒有東西擋著你升級」。核對靠人每週手動掃官方 changelog，沒人看守就會停住：2026-12-22 檢討時
+它停在 v2.1.330，現行已是 v2.1.355，那句保證對 25 個沒核過的版本照樣說。故比對
+`wiki/entities/claude-code-releases.md` 版本表：比 vX 新的 CLI 版本裡，最早那一版發布超過
+`LADDER_MAX_LAG_DAYS` 天仍沒被核對就 FAIL。
+
 用法：
     python scripts/check_feature_radar.py              # 以今天所屬月份對帳
     python scripts/check_feature_radar.py 2026-08-09   # 指定日期（測試用）
@@ -24,11 +32,20 @@ from __future__ import annotations
 import io
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 RADAR = REPO_ROOT / "wiki" / "feature-radar.md"
+RELEASES = REPO_ROOT / "wiki" / "entities" / "claude-code-releases.md"
+
+# 階梯表核對落後上限（天）。stable 通道約晚 latest 一週、核對是每週一次，
+# 14 天＝容許漏一輪；再久就代表「核對到」那句已經不能替表下的保證句背書。
+LADDER_MAX_LAG_DAYS = 14
+LADDER_SECTION_RE = re.compile(r"^##\s+⚠️")
+LADDER_CHECKED_RE = re.compile(r"核對到\s*v(\d+(?:\.\d+)+)")
+# releases 版本表的 CLI 列：| **v2.1.355** | 2026-12-22 | …（SDK 列首格不是 v 開頭，不算）
+RELEASE_ROW_RE = re.compile(r"^\|\s*\*\*v(\d+(?:\.\d+)+)\*\*\s*\|\s*(\d{4}-\d{2}-\d{2})")
 
 TABLE_HEADER_RE = re.compile(r"^##\s+📋\s+功能全覽表")
 MONTH_SECTION_RE = re.compile(r"^##\s+🆕\s+最新功能（(\d{4}-\d{2})）")
@@ -59,6 +76,44 @@ def check_hotness_single_home(raw: str) -> list[str]:
             violations.append(f"  行 {i}：「## ⭐」節內出現「熱度 🔥」副本（應只住全覽表）：{line.strip()}")
 
     return violations
+
+
+def _ver(text: str) -> tuple[int, ...]:
+    return tuple(int(x) for x in text.split("."))
+
+
+def check_ladder_freshness(radar_raw: str, releases_raw: str, today: date) -> list[str]:
+    """回傳違規訊息列表：階梯表「核對到 vX」落後 releases 版本表逾 LADDER_MAX_LAG_DAYS 天。"""
+    checked: tuple[int, ...] | None = None
+    in_ladder = False
+    for line in radar_raw.split("\n"):
+        if line.startswith("## "):
+            in_ladder = bool(LADDER_SECTION_RE.match(line))
+            continue
+        if in_ladder:
+            m = LADDER_CHECKED_RE.search(line)
+            if m:
+                checked = _ver(m.group(1))
+                break
+    if checked is None:
+        return ["  「## ⚠️」節找不到「核對到 vX.Y.Z」字樣——階梯表必須寫出核對到哪一版"]
+
+    newer: list[tuple[date, tuple[int, ...]]] = []
+    for line in releases_raw.split("\n"):
+        m = RELEASE_ROW_RE.match(line)
+        if m and _ver(m.group(1)) > checked:
+            newer.append((date.fromisoformat(m.group(2)), _ver(m.group(1))))
+    if not newer:
+        return []
+    oldest_day, oldest_ver = min(newer)
+    if today - oldest_day <= timedelta(days=LADDER_MAX_LAG_DAYS):
+        return []
+    fmt = lambda v: "v" + ".".join(map(str, v))  # noqa: E731
+    return [
+        f"  階梯表只核對到 {fmt(checked)}，但 {fmt(oldest_ver)}（{oldest_day}）已發布 "
+        f"{(today - oldest_day).days} 天仍未核對（上限 {LADDER_MAX_LAG_DAYS} 天；"
+        f"releases 版本表最新為 {fmt(max(v for _, v in newer))}，共 {len(newer)} 版未核對）"
+    ]
 
 
 def _stdout():
@@ -129,6 +184,24 @@ def main(argv: list[str]) -> int:
         )
         stream.flush()
         return 1
+
+    if RELEASES.exists():
+        ladder_violations = check_ladder_freshness(
+            raw, RELEASES.read_text(encoding="utf-8-sig"), today
+        )
+        if ladder_violations:
+            stream.write("\n[階梯表過期] feature-radar「## ⚠️」升版階梯表的核對落後：\n")
+            for v in ladder_violations:
+                stream.write(v + "\n")
+            stream.write(
+                "  修法二選一：(a) 對官方 CHANGELOG 逐版補核到最新版，把表上一句「核對到 vX」與日期改掉\n"
+                "        （.claude/reporter-rules/features/pages.md「⚠️ 升級前要知道的預設值與破壞性變更」節）；\n"
+                "        (b) 這一輪核不了，就把表下「沒有東西擋著你升級」改成寫明「vX 之後尚未核對」的有條件句——\n"
+                "        (b) 不會讓本檢查轉綠，只是先不對讀者說假話\n"
+                "FAIL: feature-radar 階梯表核對過期\n"
+            )
+            stream.flush()
+            return 1
 
     n_detail = len(details.get(month, []))
     n_rows = table_rows.get(month, 0)

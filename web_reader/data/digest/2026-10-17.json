@@ -467,7 +467,7 @@
       "count": 10
     }
   ],
-  "preview": "Claude Code：版本：v2.1.302 新增 CLAUDE_CODE_AUTO_MODE_MODEL（指定 auto mode 分類器用哪個模型）與閒置自動壓縮相關功能，細節未完整揭露。",
+  "preview": "Anthropic 用 Claude 追查出業界沿用超過 25 年的 NIST ECDSA 橢圓曲線種子從何而來，證實「就只是時間戳記」——源自 1990 年代一台隨機數產生器，並非外界長年懷疑的後門；多數密碼學者原本就信任這套曲線，這次只是替懸案寫下結論，沿用 ECDSA 的團隊不需改動任何設定。",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-17",

@@ -452,7 +452,7 @@
       "count": 6
     }
   ],
-  "preview": "Claude Code：版本：v2.1.306 純 bug 修復（雲端 session claude -p 誤報「Not logged in」、「prompt is too long」曾蓋掉真正的 API 錯誤）；anthropic-sdk-python／anthropic-sdk-typescript 同步發新版（詳",
+  "preview": "美國衛生部（HHS）將對 Anthropic 做出一項「唯一來源」（sole-source）聯邦採購決定，提前於後續更廣泛的 AI 採購競標程序；FedScoop 報導，細節仍待官方公告補充。關注政府機關 AI 採購動態、或正與聯邦客戶接洽的團隊可留意這類單一來源合約對其他廠商參與競標的影響。",
   "sedimentedToday": [],
   "reader": {
     "date": "2026-10-21",

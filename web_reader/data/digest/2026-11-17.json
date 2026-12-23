@@ -593,7 +593,7 @@
       "count": 0
     }
   ],
-  "preview": "程式開發實戰手冊：官方說明中心確認模型切換三法（/model／--model／環境變數）＋/status 確認目前模型；managed-settings.json 不套用到 cloud session 或 Claude Desktop。本頁「2a 官方的 session 經營建議」同步更新。",
+  "preview": "Anthropic 今天推出「Linked Billing」公開測試，讓第三方平台把自己的計費系統接上 Claude API 的用量帳務；Unite.AI、PR Newswire、Railway Blog 三個獨立來源同日報導，Python／TypeScript SDK 也同日改版支援對應的 `billing_poli",
   "sedimentedToday": [
     {
       "id": "jasjeet-sekhon",

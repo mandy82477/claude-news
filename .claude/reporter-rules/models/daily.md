@@ -10,13 +10,12 @@
 
 | 頁面 | 觸發條件 |
 |------|---------|
-| `wiki/entities/fable-5.md` | Fable 5／5.1 世代動態、護欄與分類器行為、Legacy 與退役時程。**出口管制的政策面不在本頁**（家是 [[topics/anthropic-government-policy]]，屬安全政策線），本頁只在現況留一句指路 |
-| `wiki/entities/opus-4-8.md` | Opus 4.8 能力更新、評測新資料 |
-| `wiki/entities/opus-4-7.md` | Opus 4.7 後續、思考深度議題 |
-| `wiki/entities/mythos.md` | Mythos 漏洞更新、安全模型動態 |
-| `wiki/entities/sonnet-5.md` | Sonnet 5 動態、評測、預設模型變化 |
-| `wiki/entities/opus-5.md` | Opus 5 世代動態、官方基準與社群實測的對照、Legacy 與退役時程。**跨家分數不在本頁**（家是 [[topics/model-task-leaderboard]]），本頁只留一句結論與出口 |
+| 現行模型頁：`wiki/entities/fable-5.md`、`wiki/entities/opus-5-6.md`、`wiki/entities/sonnet-5-6.md`、`wiki/entities/haiku-5-5.md` | 該模型的發布、規格、API 破壞性變更、官方基準與社群實測、護欄行為、退役時程 |
+| `wiki/entities/mythos.md` | Mythos 漏洞更新、存取範圍、安全模型動態 |
+| 前代與 Legacy 頁：`wiki/entities/opus-5-5.md`、`wiki/entities/sonnet-5-5.md`、`wiki/entities/opus-5.md`、`wiki/entities/sonnet-5.md`、`wiki/entities/opus-4-8.md`、`wiki/entities/opus-4-7.md` | 只在官方狀態變更（改列 Legacy、退役日）或該代專屬事件時更新；新一代的消息寫新頁 |
 | `wiki/topics/model-comparison.md` | 任一模型發布/下線/狀態/定價/預設變更（見下方「選型對照同步」）|
+
+新一代發布當天：把新頁加進第一列、被取代的那頁移到第三列。**跨家分數不在模型頁**（家是 [[topics/model-task-leaderboard]]）；**出口管制的政策面不在模型頁**（家是 [[topics/anthropic-government-policy]]），各留一句指路。
 
 > 上表為核心頁面與觸發條件；此外 `wiki/index.md` 中領域為 🤖 模型 的所有頁面（含日後新增）皆由本記者負責維護與 lint。
 
@@ -34,9 +33,9 @@
 
 **定價歸屬：** 能力與評測進模型頁；定價細節進 `wiki/entities/pricing.md`（**商業記者主責**，見 `.claude/reporter-rules/commercial/daily.md`，模型記者不寫該頁）。同一事件兩面向各記各的，互加 wikilink。
 
-**prompt 特性同步：** 新模型發布、或日報條目帶到官方 prompting／migration 指南更新時，更新該模型頁 `## 跟它怎麼說話`（契約見 `.claude/reporter-rules/models/pages.md`「各現行模型頁共用」節）；同批打開被取代那一代的頁，有相反傾向的句子兩頁互指。日報沒帶官方內容就留待查證行並回報主編，不自填。
+**prompt 特性同步：** 新模型發布、或日報條目帶到官方 prompting／migration 指南更新時，更新該模型頁 `## 跟它怎麼說話`（契約見 `.claude/reporter-rules/models/pages.md`「各現行模型頁共用」節）；同批打開被取代那一代的頁，有相反傾向的句子兩頁互指。日報沒帶官方內容就留懸置標記並回報主編，不自填。
 
-**選型對照同步：** 任一模型發布/下線/狀態/定價/Claude Code 預設變更時，除更新該模型頁外，**同步更新 `wiki/topics/model-comparison.md` 的快速選型表與情境推薦**；深度細節留在各模型頁，對照頁只放一行式結論。結果寫進回報的「同步自查」欄。
+**選型對照同步：** 任一模型發布/下線/狀態/定價/Claude Code 預設變更時，除更新該模型頁外，**同步重判 `wiki/topics/model-comparison.md`**（範圍見 `.claude/reporter-rules/models/pages.md` E 條），收工前跑 `python scripts/check_model_comparison.py`；結果寫進回報的「同步自查」欄。
 
 **日期類事實：** 期限、截止日常同時寫在模型頁現況、子標題與 `wiki/topics/model-comparison.md` 三處；改動前對舊日期字串在該模型頁全文與對照頁各 grep 一次，描述「當前／即將」的句子全部同步。
 

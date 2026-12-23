@@ -7,12 +7,12 @@ last_updated: "2026-12-19"
 last_news_update: "2026-12-15"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
-days_since_news: 7
+days_since_news: 8
 parent: null
 children: "['topics/official-community-gap-archive']"
 page_role: "hub"
-days_since_news_subtree: 7
-inbound_links: 47
+days_since_news_subtree: 8
+inbound_links: 45
 attribution_count: 21
 attribution_last: "2026-12-15"
 top_source: "github-issues"
@@ -38,11 +38,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-**2026-10-01 新增一列，官方仍無對應**：Cowork 專案無法移除已加入的本機資料夾（issue #40043，108 個讚）——目前僅能新增，無移除機制。
+**18 個痛點裡，6 個官方已有正式功能可直接用、7 個補了一半、5 個目前沒有任何對應**（2026-12-19 對過官方 CHANGELOG，到 v2.1.353）。還沒補的五個：Cowork 移除本機資料夾、CLAUDE.md 寫了它不聽、用久了技能退化、一個地方操作好幾家 agent、Linear 工單觸發雲端 agent。
 
 本頁只答一件事：社群喊的痛，官方補了哪幾個、哪幾個還沒補、為什麼沒補，沒補的你現在有什麼選項。**要裝哪個社群工具，答案不在本頁**——看 [[topics/community-tech-tools]]「我卡在這裡」；官方積木各自怎麼用、怎麼疊看 [[topics/anthropic-agent-stack]]；學術文獻主張與 Claude Code 現況的落差是另一個視角，見 [[topics/community-multi-agent#缺口追蹤：文獻主張 × Claude Code 現況]]。
 
-18 個痛點裡，5 個官方目前沒有任何對應、7 個補了一半、6 個已經能直接用。
+最近新增的一列（2026-10-01）：Cowork 專案無法移除已加入的本機資料夾（issue #40043）——目前僅能新增，無移除機制，官方仍無對應。
 
 ---
 
@@ -51,11 +51,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ✅ 官方有正式功能、能直接用｜🧪 官方有東西但受限（測試中、須申請、只給企業端）｜❌ 官方目前無對應
 > 「核對日」＝這一列最後一次對過官方文件或 CHANGELOG 的日期；`—` 代表還沒對過，要拿它做決定時建議自己再查一次官方文件。
 > 每個 issue 現在多少人在吵、官方回了什麼，見 [[entities/claude-code]]。
-> **2026-12-19 掃描**：官方 CHANGELOG 已掃到 **v2.1.353**，新版本（2.1.347～353）**沒有補上任何一列的缺口**——逐列關鍵詞比對後無任何列由 ❌ 轉 🧪 或由 🧪 轉 ✅。兩列的「官方給的是什麼」有細節增補（見表下）：**「新開一個 session 它就忘光」**那一列，v2.1.348 起自動記憶的 `MEMORY.md` **不再以「必須逐字遵守的指令」呈現給 Claude**，官方要你把嚴格規則放回 `CLAUDE.md`——這反而讓**「CLAUDE.md 寫了它不聽」**那一列更吃重，而該列仍是 ❌（沒有強制生效機制）；**「額度快用完、錢花到哪」**那一列，v2.1.353 修掉 OpenTelemetry `api_request` 事件的 `cost_usd` 把同一次請求的前幾次重試算進去的問題，每次嘗試現在各有自己的事件，要加總才是總額。issue 狀態複查（`gh api` REST）：[#40043](https://github.com/anthropics/claude-code/issues/40043)（Cowork 移除資料夾）仍 open、34 則留言；[#28300](https://github.com/anthropics/claude-code/issues/28300)（共享頻道式 A2A）仍 open、62 則留言；[#6235](https://github.com/anthropics/claude-code/issues/6235)（AGENTS.md）仍為 2026-08-17 completed 關閉。**核對日逾 30 天的列：0 列**。
->
-> **2026-12-12 掃描**：官方 CHANGELOG 已掃到 **v2.1.346**，新版本（2.1.338～346）補上一列的一半——**「額度快用完、錢花到哪」那一列**：v2.1.345 把「每次請求的金額」送進 OpenTelemetry，本頁原寫「沒有逐次請求的金額」已失效（改寫見該列；仍非 `/usage` 內可見，故維持 🧪）。其餘各列逐列關鍵詞比對後未被補上：2.1.345 新增的自動換模型（安全護欄判定為密碼分析時 Fable 5.2→5.1、Opus 5.5→Opus 5）是官方端強制切換、不是「自己決定哪段用哪個模型」那一列要的使用者路由；`/workflows` 恢復失敗工作流程、`sandbox.allowNewRepositories`、auto mode 檢查 hook 會跑的腳本等，都落在已判 ✅ 的列上。issue 狀態沿用 2026-11-28 的 `gh api` 實查（未逾 30 天，本輪未逐列重查）。
->
-> **2026-12-05 掃描**：官方 CHANGELOG 已掃到 **v2.1.337**，新版本（2.1.333～337）**沒有補上任何一列的缺口**——逐列關鍵詞比對後，新增項全落在外（`/plugin install <git 位址>`、mods 的 pane／process／picture card、`Interrupt` hook、`/claude-api harness-audit`、`/access` 查驗證計畫、Enterprise Admin Console 的 hooks 與 status line、`claude mcp add --web`、雲端 session 讀 repo 內 `.claude/skills`）。與既有列最接近的兩項也不構成補上：auto mode 改為「review more Bash and PowerShell commands」只是加強已判 ✅ 的破壞性指令那一列，`claude mcp add --web` 是新增連接器的途徑、不是「一個地方操作好幾家 agent」。issue 狀態沿用上輪 2026-11-28 的 `gh api` 實查（未逾 30 天，本輪未逐列重查）。
+> 本表最近一次對官方 CHANGELOG 是 2026-12-19（到 v2.1.353）：2.1.347～353 沒有讓任何一列換狀態。
+
+%% 每週掃描紀錄（維運備忘，不上讀者正文；最新在上）
+
+**2026-12-19 掃描**：官方 CHANGELOG 已掃到 **v2.1.353**，新版本（2.1.347～353）**沒有補上任何一列的缺口**——逐列關鍵詞比對後無任何列由 ❌ 轉 🧪 或由 🧪 轉 ✅。兩列的「官方給的是什麼」有細節增補（見表下）：**「新開一個 session 它就忘光」**那一列，v2.1.348 起自動記憶的 `MEMORY.md` **不再以「必須逐字遵守的指令」呈現給 Claude**，官方要你把嚴格規則放回 `CLAUDE.md`——這反而讓**「CLAUDE.md 寫了它不聽」**那一列更吃重，而該列仍是 ❌（沒有強制生效機制）；**「額度快用完、錢花到哪」**那一列，v2.1.353 修掉 OpenTelemetry `api_request` 事件的 `cost_usd` 把同一次請求的前幾次重試算進去的問題，每次嘗試現在各有自己的事件，要加總才是總額。issue 狀態複查（`gh api` REST）：[#40043](https://github.com/anthropics/claude-code/issues/40043)（Cowork 移除資料夾）仍 open、34 則留言；[#28300](https://github.com/anthropics/claude-code/issues/28300)（共享頻道式 A2A）仍 open、62 則留言；[#6235](https://github.com/anthropics/claude-code/issues/6235)（AGENTS.md）仍為 2026-08-17 completed 關閉。**核對日逾 30 天的列：0 列**。
+
+**2026-12-12 掃描**：官方 CHANGELOG 已掃到 **v2.1.346**，新版本（2.1.338～346）補上一列的一半——**「額度快用完、錢花到哪」那一列**：v2.1.345 把「每次請求的金額」送進 OpenTelemetry，本頁原寫「沒有逐次請求的金額」已失效（改寫見該列；仍非 `/usage` 內可見，故維持 🧪）。其餘各列逐列關鍵詞比對後未被補上：2.1.345 新增的自動換模型（安全護欄判定為密碼分析時 Fable 5.2→5.1、Opus 5.5→Opus 5）是官方端強制切換、不是「自己決定哪段用哪個模型」那一列要的使用者路由；`/workflows` 恢復失敗工作流程、`sandbox.allowNewRepositories`、auto mode 檢查 hook 會跑的腳本等，都落在已判 ✅ 的列上。issue 狀態沿用 2026-11-28 的 `gh api` 實查（未逾 30 天，本輪未逐列重查）。
+
+**2026-12-05 掃描**：官方 CHANGELOG 已掃到 **v2.1.337**，新版本（2.1.333～337）**沒有補上任何一列的缺口**——逐列關鍵詞比對後，新增項全落在外（`/plugin install <git 位址>`、mods 的 pane／process／picture card、`Interrupt` hook、`/claude-api harness-audit`、`/access` 查驗證計畫、Enterprise Admin Console 的 hooks 與 status line、`claude mcp add --web`、雲端 session 讀 repo 內 `.claude/skills`）。與既有列最接近的兩項也不構成補上：auto mode 改為「review more Bash and PowerShell commands」只是加強已判 ✅ 的破壞性指令那一列，`claude mcp add --web` 是新增連接器的途徑、不是「一個地方操作好幾家 agent」。issue 狀態沿用上輪 2026-11-28 的 `gh api` 實查（未逾 30 天，本輪未逐列重查）。
+
+%%
 
 | 你痛的是什麼 | 官方補了沒 | 官方給的是什麼 | 還缺什麼、你現在能怎麼辦 | 核對日 |
 |---|---|---|---|---|
@@ -79,6 +85,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 把 Linear 工單指派給 Claude Code 就觸發雲端 agent | ❌ | 無——僅 GitHub Issues 可指派觸發雲端工作流；截至 2026-09-24 官方文件未見 Linear 對應支援，issue 見 [[entities/claude-code]] | 社群自接官方 Linear MCP＋本地 Lanes MCP 橋接 issue-to-code；官方尚未排入路線圖，issue #12925 累積 156 讚（11-28 快照，仍 open） | 2026-12-19 |
 
 - **「錢花到哪」那一列的細節（2026-12-12 查官方 CHANGELOG）**：v2.1.345 把每次請求的金額與 context window 大小送進 OpenTelemetry trace span；v2.1.346 另把 VS Code 用量橫幅的警示門檻改成與 claude.ai 一致。
+- **v2.1.353 修正金額算法（2026-12-19 查）**：OpenTelemetry `api_request` 事件的 `cost_usd` 不再把同一次請求的前幾次重試算進去，每次嘗試各有自己的事件，要加總才是總額。
+- **「新開一個 session 它就忘光」那一列的細節（2026-12-19 查）**：v2.1.348 起自動記憶的 `MEMORY.md` 不再以「必須逐字遵守的指令」呈現給 Claude，嚴格規則要放回 `CLAUDE.md`——而「CLAUDE.md 寫了它不聽」那一列仍是 ❌。
 
 ---
 

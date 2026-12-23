@@ -6,11 +6,11 @@ domain: "🌐 社群"
 last_updated: "2026-12-22"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 11
 attribution_count: 35
 attribution_last: "2026-12-22"
@@ -441,41 +441,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-09
 
-#### ardeyouxipianyi/workbuddy2api-hub：多帳號反向代理閘道（2026-09-30）
+2026-09 的 12 則逐則筆記已移出本頁，原文一字未改，本頁留下 1 則：別處還直接連到它，或它還有事沒查實。
 
-- **主線：** —
-- **核心模式：** 國際／國內多帳號反向代理閘道，支援 Codex、Claude Code、DSH 與標準 OpenAI 客戶端；GitHub Search 505 星。
-- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是帳號層級的網路代理閘道，機制與既有代表技巧不重疊，暫不併入既有列；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（505★），無 forks／issues／近期 commit 佐證可查，未另行查證；「多帳號反代」用途未載明是否涉及規避官方帳號政策，本庫不評論其合規性。
-- **來源：** GitHub Search；[GitHub](https://github.com/ardeyouxipianyi/workbuddy2api-hub)（原文已失效）
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### gargpratyush/jev-router：Claude Code 中依任務路由到最便宜模型（2026-09-30）
-
-- **主線：** —
-- **核心模式：** 在 Claude Code 中依任務自動路由到最便宜可用模型的小工具；GitHub Search 500 星。
-- **與既有模式的關係：** 補上既有「模型使用策略」代表技巧（分層模型、多模型路由、Workweave Router、Fable 5 編排、MaskShift、magpie）一個「成本優先路由」取向，既有做法涵蓋複雜度路由與手動切換，本則鎖定單一目標——選最便宜可用模型；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/gargpratyush/jev-router)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### Paritok-official/paritok-4b-v1：自研 4B 模型驅動的 non-destructive token 壓縮閘道（2026-09-29）
-
-- **主線：** Context 管理
-- **核心模式：** 非破壞性壓縮閘道，宣稱可為 coding agent 省下最多 85% token 費用（長時或飽和 session）、讓同一 context window 容納約 3 倍回合數，以自研 4B 模型驅動；可接上 Claude Code、Cursor、Codex、OpenHands；GitHub Search 1,453 星。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧一個「模型驅動的 context 壓縮閘道」取向，與既有 pxpipe（圖片化 context）方向不同、走專用小模型重寫路線；長時 session 的 context window 飽和正是大型 codebase 常見痛點，主線填 Context 管理。
-- **可信度註記：** 僅有 GitHub Search 星數（1,453★），無 forks／issues／近期 commit 佐證可查，未另行查證；「省 85% token」為自述數字，未見第三方獨立複現。
-- **來源：** GitHub Search；[GitHub](https://github.com/Paritok-official/paritok-4b-v1)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### yetone/magpie：選單列一鍵切換底層模型（2026-09-28）
-
-- **主線：** —
-- **核心模式：** 選單列小工具，讓使用者在同一介面切換不同底層模型，例：Claude Code 搭配 Kimi、Codex 搭配 DeepSeek；GitHub Search 1,571 星。
-- **與既有模式的關係：** 補上既有「模型使用策略」代表技巧一個「選單列快速切換底層供應商模型」取向，既有做法多聚焦依任務複雜度自動路由（Workweave Router、Fable 5 編排），本則走使用者手動一鍵切換；非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（1,571★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/yetone/magpie)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+原始條目見 [[topics/community-tech-patterns-archive#2026-09]]
 
 #### 同日三款 Claude Code／Codex 用量監控工具：codenotch（macOS 選單列釘選）、Armada（跨帳號側欄）、token-tracker（狀態列＋熱力圖＋成本分析）（2026-09-25）
 
@@ -485,78 +453,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** codenotch 與 token-tracker 有 GitHub Search 星數但無 forks／issues／近期 commit 佐證；Armada 僅 HN 1 分、單一來源，訊號薄弱，僅記錄其存在。
 - **來源：** GitHub Search；[codenotch](https://github.com/vinzdg/codenotch)（2,487★）、[token-tracker](https://github.com/stormzhang/token-tracker)（523★）；Hacker News；[Armada](https://armada.mgcrea.io/)（1 分）
 - **成熟度：** ⏳ 新興（三款皆為本庫近期收錄的同類工具之一，尚無社群採用回饋數據）
-
-#### simonw/llm-keys-ui 0.1：管理多組 LLM API 金鑰的圖形介面外掛（2026-09-21）
-
-- **主線：** —
-- **核心模式：** Simon Willison 發布 `llm` CLI 外掛 llm-keys-ui 0.1，針對「管理多組 LLM API 金鑰」這個具體問題提供圖形介面；Blogroll 策展來源。
-- **與既有模式的關係：** 現有代表技巧皆聚焦 Claude Code／agent 工作流本身，本則是通用 `llm` CLI（非 Claude Code 專屬）的金鑰管理外掛，與既有類別核心機制不重疊，暫不併入既有代表技巧列；單一小型工具，無可複用機制描述。非大型 codebase 特有痛點，主線填 —。
-- **可信度註記：** 來源為 Blogroll 策展名單（Simon Willison 本人部落格），非星數／留言數可比對，內容以官方發布說明為準。
-- **來源：** Blog；[原文](https://simonwillison.net/2026/Sep/20/llm-keys-ui/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一小型工具，尚無社群採用回饋數據）
-
-#### CodeZeno/Claude-Code-Usage-Monitor：Windows 工作列小工具追蹤 Claude Code／Codex／Cursor 用量上限與重置時間（2026-09-20）
-
-- **主線：** —
-- **核心模式：** Windows 工作列小工具，追蹤 Claude Code、Codex、Cursor 等工具的用量上限與重置時間；免費開源；GitHub Search 累積 500 星。
-- **與既有模式的關係：** 與 09-16 收錄的 AThevon/TokenEater（macOS 原生 App 監控用量並即時觀看 session）同屬額度監控可視化取向，本則為 Windows 平台版本；也與 07-03「額度監控與自動恢復工具生態」（CCLimitPing、LimitBar）同屬回應額度焦慮系列痛點的輔助工具；非大型 codebase 特有痛點，暫填 —。
-- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/CodeZeno/Claude-Code-Usage-Monitor)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
-
-#### Show HN：Die With Me——以 AIM 好友清單介面查看朋友 Claude／Codex 額度剩餘（2026-09-17）
-
-- **主線：** —
-- **核心模式：** 補上 07-03「額度監控與自動恢復工具生態」第三例——仿 AIM 好友清單介面，讓使用者查看朋友的 Claude／Codex 用量還剩多少，額度低於 20% 時進聊天室互動；HN 11 分，跨 2 來源
-- **與既有模式的關係：** 與既有 CCLimitPing（自動恢復型）、LimitBar（單人選單列監控型）同屬回應「額度焦慮系列」痛點的輔助工具，差異在本則把額度監控做成社交／好友清單形式，而非單人視覺化或自動化操作；額度用量提示與 codebase 規模無關，暫填 —。
-- **可信度註記：** HN 11 分，跨 2 個來源同日報導，跨平台驗證強於單純單一貼文
-- **來源：** Hacker News；[加入](https://diewithme.co/join)
-- **成熟度：** ⏳ 新興（Show HN 當日，尚無採用數據，社交化額度監控此前未見）
-
-#### ruvnet/open-claude-code：逆向工程還原重建的 Claude Code CLI 每夜反編譯專案（2026-09-16）
-
-- **主線：** —
-- **核心模式：** 每夜自動反編譯官方 Claude Code CLI 二進位檔並還原重建原始碼，屬逆向工程專案，非官方授權的原始碼重現。
-- **與既有模式的關係：** 本表既有類別皆未鎖定「對閉源 CLI 逆向工程還原」這個做法，暫不併入既有列，留待第二個同類實作出現再判斷是否需要新類別（推論）；非大型 codebase 特有痛點。
-- **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；反編譯還原的正確性與授權疑慮未經查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/ruvnet/open-claude-code)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
-
-#### I-have-ADHD：鎖定「Claudism」冗語——阻止 coding agent 完成任務後反覆交代哪些沒做的 Skill（2026-09-08）
-
-- **主線：** —
-- **核心模式：** 開源 skill，鎖定「Claudism」冗語風格——模型完成任務後仍反覆交代哪些檔案沒改、哪些事沒做（如「我改了 this.py 和 that.py，但沒改 README.md、也沒 commit」），或在程式碼註解中重複描述自己在做什麼
-- **與既有模式的關係：** 與「Token / 成本優化」既有代表技巧穴居人模式（CaveMan Skill，單次回覆 Token 從 70 降至 20）同屬壓縮輸出取向，差異在本則鎖定的是「交代未做之事」這種特定冗語模式，而非泛用輸出長度
-- **可信度註記：** Hacker News，499 分，另有一家獨立來源同步報導，屬本頁近期收錄中互動最高者之一；惟尚無具體實測數據佐證縮減幅度，亦無 forks／issues 佐證可查
-- **來源：** 「I-have-ADHD: A skill to stop coding agents from burying the answer」— Hacker News（499 分，另有一家獨立來源報導）；[GitHub](https://github.com/ayghri/i-have-adhd)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無星數以外的社群採用回饋數據）
-
-#### nafeeur/MaskShift：零 npm 依賴的本地優先 coding agent harness，可支援無原生 tool-calling API 的模型（2026-09-06）
-
-- **主線：** —
-- **核心模式：** 本地優先的 coding agent harness，訴求零 npm runtime 依賴，並可支援沒有原生 tool-calling API 的模型——做法是透過系統提示渲染工具 schema，讓模型以文字輸出間接完成工具呼叫
-- **與既有模式的關係：** 與「模型使用策略」既有代表技巧（分層模型、多模型路由）不同層次——既有技巧解決「該用哪個模型」，本則解決「該模型能不能被納入工具呼叫框架」，補上模型相容性這一層
-- **可信度註記：** Hacker News 單則僅 1 分，但同日另有一則獨立來源提及，屬多家報導；尚無具體實測數據或第三方回饋
-- **來源：** 「Show HN: MaskShift – a maximalist coding agent with zero NPM dependencies」— Hacker News（1 分，同日另有一則獨立來源提及）；[GitHub](https://github.com/nafeeur/MaskShift)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋）
-
-#### magnitudedev/magnitude：開源本地推論伺服器，可接掛 Claude Code 等既有 agent CLI（2026-09-06）
-
-- **主線：** —
-- **核心模式：** 在使用者自有硬體上運行本地模型的開源推論伺服器，可作為既有 agent CLI（Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi、Cline）的後端，不綁死單一 agent 工具；GitHub Search 累積 3,465 星
-- **與既有模式的關係：** 屬推論基礎設施層，非 Claude Code 特有的工作流模式——與本頁「模型使用策略」類別的路由工具不同層次（那些路由既有雲端模型，本則替換整個推論後端）；Claude Code 僅為其支援的 8 種 harness 之一，關聯薄弱
-- **可信度註記：** 僅取得 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證
-- **來源：** GitHub Search（3,465★）；[GitHub](https://github.com/magnitudedev/magnitude)
-- **成熟度：** ⏳ 新興（本庫首次收錄，與 Claude Code 的關聯僅為其中一種可接掛 harness）
-
-#### Spotify Portal：依任務型態把「純 I/O」工作路由給便宜模型，Token 用量降 90%（2026-09-04）
-
-- **主線：** —
-- **核心模式：** Spotify 內部工具 Portal 依任務型態分派——判斷為「純 I/O」（無需深度推理）的工作路由給便宜模型執行，使 Claude Code 整體 token 用量降低 90%
-- **與既有模式的關係：** 為本頁「模型使用策略」類別既有「分層模型／多模型路由」補上一個具名大型企業（Spotify）的生產環境實證案例，且量化效果（90%）具體可查；成本面事實見 [[topics/enterprise-cost-management]]，本頁只記路由模式本身
-- **可信度註記：** 官方工程部落格一手發布，附具體量化數字（90%），具名大型企業（Spotify）實證
-- **來源：** 「Portal by Spotify cut my Claude Code token usage by 90%」— Spotify Engineering；[原文](https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90)
-- **成熟度：** ⚡ 活躍（具名大型企業生產環境實證，量化效果具體）
 
 ### 2026-08
 
