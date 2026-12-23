@@ -32,7 +32,7 @@
       "status": "active",
       "max_items": 2,
       "queries": [
-        "(Cursor OR Copilot OR Codex) \"AI coding\" (launch OR pricing OR benchmark)"
+        "(Cursor OR Copilot OR Codex OR Gemini OR Grok OR Kiro) \"AI coding\" (launch OR pricing OR benchmark)"
       ],
       "why": "競品自身的發布/定價若未與 Claude 對比即不可見。實測撈回 Meta Muse Code 發布、GitHub Copilot 新定價模式、Codex 對比評測。註：另兩條候選已淘汰——`\"Cursor\" (pricing OR launch OR funding)` 因 Cursor 被 SpaceX 收購，該詞已被 Grok 產品發布洗版（14 則幾乎全雜訊）；`\"Codex CLI\" OR \"Gemini CLI\"` 回來的多是既有來源已覆蓋的 Claude Code 資安報導。"
     }

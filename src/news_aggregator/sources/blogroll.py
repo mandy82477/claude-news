@@ -93,9 +93,9 @@ def _load_blogs() -> list[dict]:
     return data.get("blogs", []) or []
 
 
-def _matches_keywords(title: str, summary: str) -> bool:
+def _matches_keywords(title: str, summary: str, keywords: list[str] | None = None) -> bool:
     haystack = f"{title} {summary}".lower()
-    return any(kw in haystack for kw in KEYWORDS)
+    return any(kw.lower() in haystack for kw in (keywords or KEYWORDS))
 
 
 def _fetch_blog(blog: dict, cutoff: datetime) -> list[FeedItem]:
@@ -129,6 +129,11 @@ def _fetch_blog(blog: dict, cutoff: datetime) -> list[FeedItem]:
         # Vendor feeds carry a topic: skip the keyword gate (their posts never
         # mention Claude) and let the digest step judge impact instead.
         if not topic and not _matches_keywords(title, summary):
+            continue
+        # 廠商 feed 可自帶 "keywords"：整個新聞室什麼都發（通知信修正、消費端功能），
+        # 只留跟寫程式、模型、API、定價有關的，其餘在上游就不進來。
+        own = blog.get("keywords")
+        if topic and own and not _matches_keywords(title, summary, own):
             continue
 
         items.append(FeedItem(

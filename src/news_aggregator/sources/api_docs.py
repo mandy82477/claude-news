@@ -1,9 +1,9 @@
 """Claude API / Platform release notes — server-rendered changelog page.
 
-docs.claude.com/en/release-notes/api has no RSS feed, but the HTML is
-server-rendered (Next.js SSR): each day's changes live under an
-``id="month-day-year"`` <h3> anchor followed by a <ul> of bullet items.
-That structure is stable enough to scrape directly.
+platform.claude.com/docs/en/release-notes/overview has no RSS feed, but the HTML is
+server-rendered: each day's changes live under an ``id="month-day-year"`` <h3>
+anchor followed by a <ul>; each <li> carries its own id and data-note-title.
+(The page lived at docs.claude.com/en/release-notes/api until it moved.)
 
 Note: docs.claude.com/en/release-notes/claude-code redirects to the
 claude-code GitHub CHANGELOG.md, which is already covered by
@@ -23,11 +23,18 @@ from news_aggregator.sources.base import BaseSource, FeedItem, outline_summary, 
 
 logger = logging.getLogger(__name__)
 
-RELEASE_NOTES_URL = "https://docs.claude.com/en/release-notes/api"
+RELEASE_NOTES_URL = "https://platform.claude.com/docs/en/release-notes/overview"
 _TAG_RE = re.compile(r"<[^>]+>")
-_SECTION_RE = re.compile(
-    r'id="([a-z0-9-]+-20\d\d)"[^>]*>.*?<div>([A-Za-z]+ \d{1,2}, 20\d\d)</div>.*?</h3>'
-    r"\s*<ul[^>]*>(.*?)</ul>",
+# 每天一個 `<h3 id="december-18-2026">December 18, 2026</h3>`，其後到下一個 <h3> 為止是當天的
+# <ul>；每則 <li id="..." data-note-title="..."> 自帶錨點與標題。舊站（docs.claude.com）的
+# <h3> 內還包一層 <div>，兩種都吃。
+_DAY_RE = re.compile(
+    r'<h3[^>]*\bid="([a-z0-9-]+-20\d\d)"[^>]*>(?:(?!</h3>).)*?([A-Z][a-z]+ \d{1,2}, 20\d\d)(?:(?!</h3>).)*?</h3>'
+    r"(.*?)(?=<h3\b|\Z)",
+    re.S,
+)
+_NOTE_RE = re.compile(
+    r'<li\b(?=[^>]*\bid="([^"]+)")(?=[^>]*\bdata-note-title="([^"]*)")[^>]*>(.*?)(?=<li\b[^>]*\bdata-note-title=|\Z)',
     re.S,
 )
 
@@ -44,7 +51,7 @@ def _notes_summary(ul_html: str) -> str:
 
 def _strip_html(fragment: str) -> str:
     text = _TAG_RE.sub(" ", fragment)
-    text = text.replace("&#x27;", "'").replace("&quot;", '"').replace("&amp;", "&")
+    text = text.replace("&#x27;", "'").replace("&quot;", '"').replace("&amp;", "&").replace("&#39;", "'")
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -61,35 +68,41 @@ class ApiDocs(BaseSource):
             html = resp.text
 
             items = []
-            for anchor, date_str, body in _SECTION_RE.findall(html):
+            days = _DAY_RE.findall(html)
+            if not days:
+                # 抓得到頁面卻一段都解析不出來＝頁面搬家或改版。記成抓取錯誤，讓 main 把來源標為失敗；
+                # 否則會像 2026-08 到 2026-12 那樣每天「正常、0 則」而沒人發現。
+                logger.warning("ApiDocs: 頁面抓到 %d 字卻解析不出任何日期段落，疑似搬家或改版", len(html))
+                return []
+            for anchor, date_str, body in days:
                 try:
                     day = datetime.strptime(date_str, "%B %d, %Y").replace(tzinfo=timezone.utc)
                 except ValueError:
                     continue
-                # 條目只有日期沒有時刻，`day` 因此是當日 00:00 UTC——但 Anthropic 常在
-                # 美國時間稍晚才發布，晚於本 pipeline 當天的抓取時刻。若拿 00:00 比
-                # cutoff，該條目在自己發布當天還沒上線（抓不到），隔天再抓時 cutoff
-                # 已經越過它的 00:00（被永久排除），於是每天都 gathered: 0——2026-07-11
-                # 起連續 26 天零產出即由此而來，且不會報錯，完全靜默。
-                # 改比「當日結束」，給每個只有日期的條目一整天的寬限，確保它至少能被
-                # 下一輪抓取看見。
+                # 條目只有日期沒有時刻：比「當日結束」而不是 00:00，否則發布當天還沒上線、
+                # 隔天 cutoff 又已越過它的 00:00，永遠抓不到。
                 if day + timedelta(hours=23, minutes=59, seconds=59) < cutoff:
                     continue
-                summary = _notes_summary(body)
-                items.append(FeedItem(
-                    title=f"[API Docs] {date_str} 異動",
-                    url=f"{RELEASE_NOTES_URL}#{anchor}",
-                    # The per-entry anchor already makes each release note distinct, but
-                    # `_normalize_url` strips fragments — so every note collapsed onto the
-                    # same cache key and only the first one (2026-08-07) ever got through.
-                    # `dedup_key` is used verbatim, which keeps the anchor.
-                    dedup_key=f"{RELEASE_NOTES_URL}#{anchor}",
-                    source="Claude API Release Notes",
-                    published=day,
-                    score=0,
-                    summary=summary,
-                    category="official",
-                ))
+                notes = _NOTE_RE.findall(body)
+                if not notes:
+                    # 舊版面：一天一則，摘要逐項列出
+                    notes = [(anchor, f"{date_str} 異動", body)]
+                    summaries = [_notes_summary(body)]
+                else:
+                    summaries = [prose_summary(_strip_html(b)) for _, _, b in notes]
+                for (note_id, title, _), summary in zip(notes, summaries):
+                    url = f"{RELEASE_NOTES_URL}#{note_id}"
+                    items.append(FeedItem(
+                        title=f"[API Docs] {_strip_html(title)}",
+                        url=url,
+                        # `_normalize_url` 會去掉 fragment；dedup_key 原樣使用，保住每則的錨點。
+                        dedup_key=url,
+                        source="Claude API Release Notes",
+                        published=day,
+                        score=0,
+                        summary=summary,
+                        category="official",
+                    ))
             return items
         except Exception as e:
             logger.warning("ApiDocs.fetch failed: %s", e)

@@ -40,6 +40,11 @@ DEFAULT_FILE = REPO_ROOT / "src" / "gathered_items.json"
 FAIL_SOURCES = 4   # 10 個來源掛掉 4 個（四成）→ 那天的日報必然偏食
 WARN_SOURCES = 2
 FAIL_ITEMS = 10    # 實績最低 34 則；低到 10 以下已非淡日而是管線異常
+FUNNEL_FILE = REPO_ROOT / "data" / "source_funnel.jsonl"
+# 來源「正常」卻連續這麼多天 0 則＝靜默失效（網址搬家、版面改版、被擋）。API 發行說明
+# 就是這樣壞了四個多月沒人發現。只警示不中止：少一個來源不至於讓當天日報偏食。
+ZERO_STREAK_DAYS = 14
+CHANGE_ONLY = {"Official Skills"}   # 變動偵測型來源：沒變就是 0，警示文字另寫
 
 def _use_utf8_stdout() -> None:
     """Windows 主控台預設 cp950，印不出 ✅／⚠️ 會 UnicodeEncodeError。
@@ -84,6 +89,51 @@ def evaluate(data: dict) -> tuple[int, list[str]]:
     return code, msgs
 
 
+def zero_streaks(funnel_rows: list[dict], threshold: int = ZERO_STREAK_DAYS) -> dict[str, int]:
+    """每個來源自最近一天往回、連續「有跑且 gathered＝0」的天數；達門檻者才回傳。
+
+    同一天多次執行取最大值（backfill 與正式跑並存）。來源當天沒出現在紀錄裡不算零也不中斷。
+    """
+    by_day: dict[str, dict[str, int]] = {}
+    for r in funnel_rows:
+        day = r.get("date")
+        if not day:
+            continue
+        for name, st in (r.get("sources") or {}).items():
+            if not isinstance(st, dict) or st.get("ok") is None:
+                continue
+            cur = by_day.setdefault(day, {})
+            cur[name] = max(cur.get(name, 0), int(st.get("gathered") or 0))
+    out: dict[str, int] = {}
+    if not by_day:
+        return {}
+    names = set(by_day[max(by_day)])   # 只看最近一天還在跑的來源；已下架的（如 Reddit）不報
+    for name in names:
+        n = 0
+        for day in sorted(by_day, reverse=True):
+            if name not in by_day[day]:
+                continue
+            if by_day[day][name] > 0:
+                break
+            n += 1
+        if n >= threshold:
+            out[name] = n
+    return out
+
+
+def read_funnel(path: Path = FUNNEL_FILE) -> list[dict]:
+    rows = []
+    try:
+        for line in path.read_text(encoding="utf-8").splitlines():
+            try:
+                rows.append(json.loads(line))
+            except ValueError:
+                continue
+    except OSError:
+        pass
+    return rows
+
+
 def main() -> int:
     _use_utf8_stdout()
     p = argparse.ArgumentParser()
@@ -100,6 +150,10 @@ def main() -> int:
     code, msgs = evaluate(data)
     for m in msgs:
         print(m)
+    for name, n in sorted(zero_streaks(read_funnel()).items(), key=lambda x: -x[1]):
+        hint = ("它只在目錄成員變動時才有產出，零可能是真的沒變；請人工對一次上游目錄"
+                if name in CHANGE_ONLY else "疑似網址搬家或版面改版，請檢查該來源")
+        print(f"⚠️ 來源「{name}」回報正常卻已連續 {n} 天 0 則——{hint}")
     return code
 
 
