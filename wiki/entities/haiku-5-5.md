@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 75
-inbound_links: 15
+inbound_links: 16
 attribution_count: 14
 attribution_last: "2026-10-09"
 top_source: "google-news"
@@ -45,22 +45,52 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你會問 | 答案 |
 |---|---|
-| 該不該用 | ⚡ 有條件推薦：prompt 在 100K 以內才是最低價 |
-| 給誰用 | 高流量、成本敏感的工作（摘要、壓縮、資料庫查詢、分類）、編碼 subagent、即時客服與瀏覽器操作。多步驟深度推理改用 [[entities/sonnet-5-6\|Sonnet 5.6]] |
-| 多少錢 | prompt ≤100K：輸入 $0.10／輸出 $0.50；>100K：$0.50／$2.50（每百萬 token）。見 [[#實付成本]] |
-| 模型 ID | `claude-haiku-5-5` |
-| 升上去會壞什麼 | `budget_tokens` 由 effort 取代；thinking 預設開著並算進 `max_tokens`，沿用舊設定回覆會被截斷。見 [[#跟它怎麼說話]] |
-| 會擋你什麼 | 被安全分類器擋下時回 `stop_reason: "refusal"`，沒有伺服器端改派，要自己在 client 處理。見 [[#會擋你什麼]] |
+| 會怎麼吃額度 | 付費方案內含，吃共用的週上限；官方沒公布倍率。API 輸入 $0.10／輸出 $0.50，prompt 過 100K 貴 5 倍。見 [[#會怎麼吃額度]] |
+| 拿到的是不是它 | 直連 Anthropic 是；走 Bedrock、Foundry、Google Cloud 時 `haiku` 別名指的是 Haiku 4.5。見 [[#什麼時候作答的不是它]] |
+| 怎麼確認與換回來 | Claude Code 打 `/status` 看、`/model` 換回；各款做法相同，見 [[topics/model-comparison#現在到底是哪個模型在跑]] |
+| 會擋什麼正當工作 | 被安全分類器擋下就是拒絕，沒有別的模型接手，要自己在程式裡處理。見 [[#會擋你什麼]] |
+| 有沒有變笨的回報 | 沒有：本站沒有收到點名 Haiku 5.5 品質下降的回報（2026-12-23 查核）|
+| 該不該用、給誰用 | ⚡ 有條件推薦：給高流量、要壓成本的工作與編碼 subagent；prompt 在 100K 以內才是最低價 |
+| 模型 ID 與升級會壞什麼 | `claude-haiku-5-5`。`budget_tokens` 由 effort 取代；thinking 預設開著並算進 `max_tokens`，舊設定會被截斷 |
+
+多步驟深度推理改用 [[entities/sonnet-5-6|Sonnet 5.6]]。
 
 Anthropic 於 2026-10-07 發布 Haiku 5.5，是 Claude 5.5 家族第三款模型，取代 Haiku 4.5；官方定位為「目前最便宜、最快、最具能力的小型模型」（[官方發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）。AWS、GitHub Copilot 同日上架（Reuters／VentureBeat，2026-10-07）。官方自 2026-10-09 後未再就它發布消息，它仍是現行 Haiku（2026-12-12 查核）。
 
-規格：1M context、128K 最大輸出、預設 effort `medium`、可靠知識截止 Jun 2026、退役不早於 2027-10-07（官方 [models overview](https://platform.claude.com/docs/en/about-claude/models/overview)，2026-10-10 查證）。
+規格：1M context、128K 最大輸出、預設 effort `medium`、可靠知識截止 Jun 2026、退役不早於 2027-10-07（官方 [models overview](https://platform.claude.com/docs/en/about-claude/models/overview)，2026-12-23 複查）。
 
 跟其他模型怎麼選見 [[topics/model-comparison]]，方案與乘數見 [[entities/pricing]]。
 
 ---
 
+## 會怎麼吃額度
+
+- **訂閱方案**：Pro 起的付費方案內含（方案頁寫 Pro 含旗艦 Fable 以外的全部模型，2026-11-02 查證）；Free 方案能不能用，本站未查到。
+- **吃哪一份額度**：所有模型共用的 5 小時上限與週上限。官方沒有公布 Haiku 相對其他款省幾倍，額度說明頁也沒有提到 Haiku（2026-12-23 查證）。
+- **在 Claude Code 裡**：直連 Anthropic 時每個方案都給 1M context；prompt 過 100K 每 token 就變貴（官方 [Claude Code 模型設定文件](https://code.claude.com/docs/en/model-config)，2026-12-23 查證）。
+
+各方案的上限怎麼算、額度用完會怎樣，見 [[topics/model-comparison#會怎麼吃額度]]。
+
+### 實付成本
+
+- **牌價與分段**：≤100K 為 $0.10／$0.50，>100K 為 $0.50／$2.50（輸入、輸出皆 5 倍）；快取讀取 $0.01（≤100K）／$0.05（>100K）（[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，官方頁 2026-10-11 查證）。費率細節的家是 [[entities/pricing]]。
+- **對 Haiku 4.5 的差距**：Haiku 4.5 為 $1／$5；短 prompt 輸入降 90%，>100K 仍約減半（換算）。1M context 可用，但過 100K 就換價。
+- **「75%」是平均，不是長 context**：官方稱「平均成本比 Haiku 4.5 低約 75%」（[發布文](https://www.anthropic.com/claude-haiku-5-5)，官方頁 2026-10-11 查證）；以長 prompt 為主的工作量，別套這個數字。官方 75% 與媒體 90% 的分母不同，怎麼拆見 [[topics/market-lessons#一課一課學]] 的「官方百分比和媒體百分比的分母可能不同」。
+- **在 Claude Code 裡換不會自動發生**：內建 Explore 繼承主對話模型；要讓它用 Haiku，得在 `.claude/agents/` 自訂名為 `Explore`、`model: haiku` 的 agent 蓋掉；只設 `CLAUDE_CODE_SUBAGENT_MODEL` 不改 Explore（[subagent 文件](https://code.claude.com/docs/en/sub-agents)，官方頁 2026-10-11 查證）。
+
+---
+
 ## 你現在拿到的是什麼
+
+### 什麼時候作答的不是它
+
+- **走雲端通路時 `haiku` 不是 5.5**：在 Bedrock、Foundry、Google Cloud 等通路，Claude Code 的 `haiku` 別名指到 Haiku 4.5；要用 5.5 得寫完整名稱 `claude-haiku-5-5` 或設 `ANTHROPIC_DEFAULT_HAIKU_MODEL`。
+- **直連 Anthropic**：`haiku` 自 Claude Code v2.1.293 起指 Haiku 5.5。
+- **不會被安全分類器換成別款**：官方的接手模型表沒有 Haiku 5.5，被擋就是拒絕。
+
+以上出自官方 [Claude Code 模型設定文件](https://code.claude.com/docs/en/model-config)（2026-12-23 查證）。怎麼確認現在是哪個模型在跑，全站只寫在 [[topics/model-comparison#現在到底是哪個模型在跑]]。
+
+### 跟前一代差在哪
 
 > 本表比的是 Haiku 這一代（4.5 對 5.5）。Haiku 4.5 沒有獨立頁，前代的數字就記在本表。資料截至 2026-10-11（官方定價頁與 models overview）。
 
@@ -80,12 +110,23 @@ Anthropic 於 2026-10-07 發布 Haiku 5.5，是 Claude 5.5 家族第三款模型
 - **寫死 `claude-haiku-4-5` 的 agent 要改**：Haiku 4.5 的退役下限已過，改用本模型。
 - **Priority Tier**：MIXED Reality News 標題稱 Haiku 5.5 未隨附 Priority Tier（2026-10-07，單一來源，內文細節未載）；倚賴 Priority Tier 的流程升級前先向官方確認。
 
-### 實付成本
+---
 
-- **牌價與分段**：≤100K 為 $0.10／$0.50，>100K 為 $0.50／$2.50（輸入、輸出皆 5 倍）；快取讀取 $0.01（≤100K）／$0.05（>100K）（[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，官方頁 2026-10-11 查證）。費率細節的家是 [[entities/pricing]]。
-- **對 Haiku 4.5 的差距**：Haiku 4.5 為 $1／$5；短 prompt 輸入降 90%，>100K 仍約減半（換算）。1M context 可用，但過 100K 就換價。
-- **「75%」是平均，不是長 context**：官方稱「平均成本比 Haiku 4.5 低約 75%」（[發布文](https://www.anthropic.com/claude-haiku-5-5)，官方頁 2026-10-11 查證）；以長 prompt 為主的工作量，別套這個數字。官方 75% 與媒體 90% 的分母不同，怎麼拆見 [[topics/market-lessons#一課一課學]] 的「官方百分比和媒體百分比的分母可能不同」。
-- **在 Claude Code 裡換不會自動發生**：內建 Explore 繼承主對話模型；要讓它用 Haiku，得在 `.claude/agents/` 自訂名為 `Explore`、`model: haiku` 的 agent 蓋掉；只設 `CLAUDE_CODE_SUBAGENT_MODEL` 不改 Explore（[subagent 文件](https://code.claude.com/docs/en/sub-agents)，官方頁 2026-10-11 查證）。
+## 會擋你什麼
+
+Haiku 5.5 被安全分類器擋下時會回 `stop_reason: "refusal"`，而且沒有伺服器端改派到其他模型這一層，要自己在 client 端處理（官方 [Prompting Claude Haiku 5.5](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5)，2026-10-17 查證）。
+
+哪些正當工作會被擋、被擋了怎麼辦，全站只寫在 [[topics/claude-research-use-restrictions]]。
+
+---
+
+## 擅長與不擅長
+
+- **官方說它擅長**：高流量、成本敏感的工作（摘要、壓縮、資料庫查詢、分類），以及當 Opus／Sonnet 編碼任務的 subagent；官方也稱它是迄今最快的模型，適合即時客服、瀏覽器操作等延遲敏感場景（[官方發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）。
+- **抵抗隱藏指令注入比前代強很多**：官方 Transparency Hub 載 15 次內攻擊得手率由 Haiku 4.5 的 83.2% 降至 7.1%，GUI 電腦操作仍最弱（24.4%）（2026-10-24 查證）；安全框架見 [[topics/ai-agent-safety]]。
+- **不適合**：多步驟深度推理（改 Sonnet 5.6）；以長 prompt 為主的工作（過 100K 就換價）。判準見 [[topics/model-comparison#快速選型表]] 下的選型細節。
+- **品質下降的回報**：沒有。本站日報沒有收到點名 Haiku 5.5 變笨的回報（2026-12-23 查核）；前幾代 Opus 的同類爭議見 [[topics/code-quality-decline]]。
+- **關注度**：發布時 Hacker News 等 3 個來源合計 1,005 分（2026-10-08 查核）；之後沒有帶測試方法的社群實測。
 
 ---
 
@@ -107,23 +148,6 @@ Anthropic 於 2026-10-07 發布 Haiku 5.5，是 Claude 5.5 家族第三款模型
 - 與相鄰世代相反的那一邊：[[entities/opus-5-5]] 要**刪**系統提示裡的「think carefully」，本頁反而要**加**催搜與驗證那兩段——同一句話在兩代是相反的藥。effort 旋鈕的通用建議見 [[topics/model-comparison]]「Effort dial 細節」。
 - 本節只寫措辭面；從 Haiku 4.5 升上來的 API 破壞性變更走官方 [migration guide](https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide)。
 - 三項部署面注意事項不佔正文句：使用者中途插話不可塞進 `tool_result`（會被當成注入而忽略）；chatbot 要加「使用者爭辯或反覆要求時仍守系統提示」那段；安全分類器會回 `stop_reason: "refusal"`，本模型無 server-side fallback，要自己在 client 處理。
-
----
-
-## 擅長與不擅長
-
-- **官方說它擅長**：高流量、成本敏感的工作（摘要、壓縮、資料庫查詢、分類），以及當 Opus／Sonnet 編碼任務的 subagent；官方也稱它是迄今最快的模型，適合即時客服、瀏覽器操作等延遲敏感場景（[官方發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）。
-- **抵抗隱藏指令注入比前代強很多**：官方 Transparency Hub 載 15 次內攻擊得手率由 Haiku 4.5 的 83.2% 降至 7.1%，GUI 電腦操作仍最弱（24.4%）（2026-10-24 查證）；安全框架見 [[topics/ai-agent-safety]]。
-- **不適合**：多步驟深度推理（改 Sonnet 5.6）；以長 prompt 為主的工作（過 100K 就換價）。判準見 [[topics/model-comparison#快速選型表]] 下的選型細節。
-- **關注度**：發布時 Hacker News 等 3 個來源合計 1,005 分（2026-10-08 查核）；之後沒有帶測試方法的社群實測。
-
----
-
-## 會擋你什麼
-
-Haiku 5.5 被安全分類器擋下時會回 `stop_reason: "refusal"`，而且沒有伺服器端改派到其他模型這一層，要自己在 client 端處理（官方 [Prompting Claude Haiku 5.5](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5)，2026-10-17 查證）。
-
-哪些正當工作會被擋、被擋了怎麼辦，全站只寫在 [[topics/claude-research-use-restrictions]]。
 
 ---
 

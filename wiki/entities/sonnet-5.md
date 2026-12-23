@@ -44,11 +44,12 @@ Sonnet 5 已是舊代：官方列為 Legacy，新專案請看 [[entities/sonnet-
 
 | 你會問 | 答案 |
 |---|---|
-| 還能不能用 | 可以。官方標為 Active (legacy)，退役不早於 2027-06-30（官方 model deprecations，2026-10-10 查證）|
-| 該換到哪 | 2026-09-28 由 [[entities/sonnet-5-5\|Sonnet 5.5]] 接手；現行世代是 [[entities/sonnet-5-6\|Sonnet 5.6]]，三代牌價相同 |
-| 多少錢 | 輸入 $2／輸出 $10（每百萬 token），快取讀取 $0.20 |
-| 模型 ID | 本頁未載，以官方模型總覽頁為準 |
-| 換過去會壞什麼 | 到 5.5 見 [[entities/sonnet-5-5#你現在拿到的是什麼]]；到 5.6 是 thinking 關不掉，見 [[entities/sonnet-5-6#你現在拿到的是什麼]] |
+| 還能不能用 | 可以。官方模型頁標為 Active (legacy)，退役不早於 2027-06-30（官方棄用頁，2026-12-23 複查） |
+| 該換到哪 | 現行世代 [[entities/sonnet-5-6\|Sonnet 5.6]]；中間一代是 [[entities/sonnet-5-5\|Sonnet 5.5]]，三代牌價相同 |
+| 換過去額度會怎樣 | 牌價相同，訂閱裡一樣吃共用的週上限；5.6 的 thinking 關不掉、以輸出 token 計費，用量可能上升 |
+| 換過去行為會怎樣 | 到 5.5 見 [[entities/sonnet-5-5#你現在拿到的是什麼]]；到 5.6 是 thinking 關不掉，見 [[entities/sonnet-5-6#你現在拿到的是什麼]] |
+| 沒選它也會遇到它 | 用 Sonnet 5.6 或 5.5 時，資安與 LLM 研發類請求被標記會改由它作答。見 [[topics/model-comparison#現在到底是哪個模型在跑]] |
+| 模型 ID 與牌價 | `claude-sonnet-5`；輸入 $2／輸出 $10（每百萬 token），快取讀取 $0.20 |
 
 - **規格**：可靠知識截止與訓練資料截止皆為 Jan 2026，預設 effort `high`，原生 1M context（官方 [Sonnet 5 模型頁](https://platform.claude.com/docs/en/models/sonnet-5/overview)，2026-10-10 查證）。
 - **牌價沿革**：$2／$10 發布時是入門促銷價，2026-08-10 官方改為永久標準價，原訂調至 $3／$15 的計畫取消（官方模型總覽頁，2026-08-26 查證）。

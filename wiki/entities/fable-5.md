@@ -12,7 +12,7 @@ parent: null
 children: "['entities/fable-5-archive']"
 page_role: "hub"
 days_since_news_subtree: 7
-inbound_links: 87
+inbound_links: 86
 attribution_count: 83
 attribution_last: "2026-12-16"
 top_source: "google-news"
@@ -44,16 +44,19 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 
 ## 現況
 
-Opus 5.6 開到最高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2；它的牌價是 Opus 的 2 倍。
+Opus 5.6 調高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2：它在訂閱裡另外算額度，Pro 方案要額外付費，牌價是 Opus 的 2 倍。
 
 | 你會問 | 答案 |
 |---|---|
-| 該不該用 | ✅ 強烈推薦，但不是起手款：官方選型指引是多數工作從 Opus 起手，`xhigh`／`max` 仍不足再升（2026-11-14 查證）|
-| 給誰用 | 跨多天的長期 agent 工作、深度推理、漏洞分析。日常短任務改用 [[entities/sonnet-5-6\|Sonnet 5.6]] |
-| 多少錢 | 輸入 $8／輸出 $40（每百萬 token），快取讀取 $0.20 |
-| 模型 ID | `claude-fable-5-2` |
-| 升上去會壞什麼 | 從 5.1 升上來有四項破壞性變更，首項是改過 `system`／`tools` 後送回 thinking block 回 400。見 [[#你現在拿到的是什麼]] |
-| 會擋你什麼 | 攻擊性資安、雙重用途生物、窄範圍前沿 LLM 開發三類請求會改由舊模型作答，並通知你。見 [[#會擋你什麼]] |
+| 會怎麼吃額度 | Max、Ultra 內含但有 Fable 專屬週上限；Pro 要用 usage credits 另外付。API 輸入 $8／輸出 $40。見 [[#會怎麼吃額度]] |
+| 拿到的是不是它 | 不一定：四類請求會換到 Opus 4.8、Opus 5 或 Fable 5.1 作答，會通知你；另有未修復的降級回報。見 [[#什麼時候作答的不是它]] |
+| 怎麼確認與換回來 | Claude Code 打 `/status` 看、`/model` 換回；各款做法相同，見 [[topics/model-comparison#現在到底是哪個模型在跑]] |
+| 會擋什麼正當工作 | 攻擊性資安、雙重用途生物、窄範圍 LLM 研發，5.2 多一類密碼分析；日常 coding 也會被誤攔。見 [[#會擋你什麼]] |
+| 有沒有變笨的回報 | 有，但未經證實：5.2 發布首週有額度燒得快、壓縮過勤的回報，都是單一貼文。見 [[#擅長與不擅長]] |
+| 該不該用、給誰用 | ✅ 強烈推薦，但不是起手款：給跨多天的 agent 工作、深度推理、漏洞分析；日常短任務用 Sonnet 5.6 |
+| 模型 ID 與升級會壞什麼 | `claude-fable-5-2`。從 5.1 升上來有四項破壞性變更，首項是改過 `system`／`tools` 後送回 thinking block 回 400 |
+
+官方模型總覽頁的說法是多數工作從 Opus 5.6 起手，Opus 5.6 調高 effort 仍不夠再用 Fable 5.2（2026-12-23 查證）。
 
 Fable 是 Anthropic 的旗艦系列：2026-06-09 發布 Fable 5，09-01 換代為 5.1，11-09 再換代為現行的 **Fable 5.2**；Claude Code v2.1.321 起預設的 Fable 模型就是 5.2，牌價由 5.1 的 $10／$50 降 20%（[Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-2)；[GitHub `v2.1.321`](https://github.com/anthropics/claude-code/releases/tag/v2.1.321)，2026-11-09）。它和同世代的 [[entities/mythos|Mythos]] 共用模型權重，差別在 Fable 前面多了一層安全分類器。
 
@@ -61,7 +64,41 @@ Fable 是 Anthropic 的旗艦系列：2026-06-09 發布 Fable 5，09-01 換代�
 
 ---
 
+## 會怎麼吃額度
+
+- **Max、Ultra**：內含，但除了所有模型共用的週上限，另有一個 Fable 專屬的週上限（官方說明中心 [Using Claude Code with your Pro or Max plan](https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan)，2026-12-23 查證）。方案頁的寫法是「至多半週額度」（2026-11-23）。
+- **Pro**：Fable 不吃方案額度，要開 usage credits 按 API 牌價付；Claude Code 的 `/model` 選單會在 Fable 那一列標「Requires usage credits」（官方 [Claude Code 模型設定文件](https://code.claude.com/docs/en/model-config)，2026-12-23 查證）。
+- **Team**：premium 席次比照 Max，standard 席次比照 Pro，見 [[entities/pricing#我的方案現在有什麼]]。
+- **API 牌價**：輸入 $8／輸出 $40（每百萬 token），快取讀取 $0.20；是 Opus 5.6 的 2 倍。
+- **官方沒有公布倍率**：Fable 相對 Opus 多吃幾倍額度，官方額度說明頁未載（2026-12-23 查證）。社群有人回報 $200 方案一次 code review 用掉 45% 週配額，個體差異極大（社群回報，見下方「爭議」）。
+- **預設 effort 是 `high`**，比 Opus 5.6、Sonnet 5.6 的 `medium` 高一檔；thinking 關不掉，要省用量只能調低 effort（官方 Models overview，2026-12-23 查證）。
+
+各方案的上限怎麼算、額度用完會怎樣，見 [[topics/model-comparison#會怎麼吃額度]]；歷次計費事故見 [[entities/pricing-incidents]]。
+
+---
+
 ## 你現在拿到的是什麼
+
+### 什麼時候作答的不是它
+
+你選了 Fable 5.2，下面幾種情況實際作答的會是別的模型（官方說明中心〈[Why Claude switched models in your conversation with Fable models](https://support.claude.com/en/articles/15363606-why-claude-switched-models-in-your-conversation-with-fable-5-or-fable-5-1)〉與 [Claude Code 模型設定文件](https://code.claude.com/docs/en/model-config)，2026-12-23 查證）。
+
+| 情況 | 換成誰 | 看不看得出來 |
+|---|---|---|
+| 請求被判為攻擊性資安 | Opus 4.8 | 會通知，回覆標出作答的模型 |
+| 請求被判為雙重用途生物或 LLM 研發 | Opus 5 | 同上 |
+| 請求被判為密碼分析（只有 5.2） | Fable 5.1 | 同上 |
+| Max 方案被要求購買 usage credits | 使用者回報降到 Opus 4.8 | 回報稱沒有通知；未修復 |
+
+- **分類器看的不只是你打的字**：模型讀進來的記憶、連接器內容、網頁搜尋結果與檔案也會被檢查。
+- **被換掉之後不會自己換回來**：模型選單會停在接手的模型，要自己選回 Fable；原本那則訊息還在對話裡的話可能再被換一次，官方建議先改寫它。
+- **要求逐字輸出推理過程的請求**：直接擋下，不換模型。
+- **Max 方案的降級回報**：GitHub #79337 自 2026-07-20 起回報被要求購買 usage credits 並降到 Opus 4.8，官方未再回應（2026-10-25 互動數更新），追蹤見 [[entities/claude-code-known-issues]]。
+- **「Fable Next」路由傳聞**：有報導稱部分請求被導向未發布模型，尚無官方說法，見下方「下一代模型傳聞彙整」。
+
+怎麼確認、怎麼關掉自動切換，全站只寫在 [[topics/model-comparison#現在到底是哪個模型在跑]]。
+
+### 跟前一代差在哪
 
 > 本表比的是 Fable 這一代（5.1 對 5.2），資料截至 2026-11-14。Fable 5 已退出對照，結論在表下。
 
@@ -91,10 +128,29 @@ Fable 是 Anthropic 的旗艦系列：2026-06-09 發布 Fable 5，09-01 換代�
 - **叫它「直接回答別多想」擋不住思考**：在 `medium` effort 以上要改降 effort；`xhigh`／`max` 時會自己開子 agent 審查，成本會上升；`max_tokens` 太小可能只剩思考沒有正文（同一份遷移指南）。
 - **Context 與輸出長度**：Context 1M、最大輸出 128K（同步 Messages API 上限；Batch 300K beta 清單不含 Fable 5.2）（官方 [Fable 5.2 模型頁](https://platform.claude.com/docs/en/models/fable-5-2/overview)，2026-11-14 查證）。
 - **資料保留**：30 天資料保留政策適用於所有平台（含 AWS Bedrock），資料離開 AWS 安全邊界。
-- **方案分界**：說明中心 2026-11-09 改版新列 Ultra 方案，改為籠統列出「Pro／Max／Ultra／Team／Enterprise 皆可用」；此前 Max 與 Team premium 為標配（週用量 50% 內）、Pro 與 standard 走 usage credits，這個分流是否保留待 [[entities/pricing]] 查證。
+- **方案分界**：說明中心 2026-11-09 改版新列 Ultra 方案，改為籠統列出「Pro／Max／Ultra／Team／Enterprise 皆可用」；分流仍在：Max、Ultra 另有 Fable 專屬週上限，Pro 走 usage credits，見上方「會怎麼吃額度」（2026-12-23 查證）。
 - **快取讀取的比例**：$0.20÷$8＝0.025，與 5.1 的倍率相同（本頁自行換算，非官方原文給的比例）。
 - **反萃取機制**：5.1 新增防止他人萃取權重或行為訓練競品的機制（官方 2026-09-01 公告）；5.2 是否延續，官方未重申。
 - **Fable 5（已退出本表）**：仍為 Legacy，退役不早於 2027-06-09，見「爭議」與「歷史記錄」。
+
+---
+
+## 會擋你什麼
+
+Fable 前面有一層安全分類器：請求被判為高風險時不會安靜地把品質調低，而是改由舊模型作答並通知你。現在會觸發的是四類——攻擊性資安由 Opus 4.8 接手，雙重用途生物與窄範圍前沿 LLM 開發（分散式訓練基建、ML 加速器設計、非標準晶片的 kernel 開發）由 Opus 5 接手，密碼分析研究只在 5.2 觸發、由 Fable 5.1 接手（官方說明中心，2026-12-23 查證）。
+
+每一類具體擋什麼、誰最容易誤觸、被擋了能先做什麼，全站只寫在 [[topics/claude-research-use-restrictions]]；政府談判那條線見 [[topics/anthropic-government-policy]]。
+
+---
+
+## 擅長與不擅長
+
+- **官方說它擅長**：長期 agentic 工作流、深推理、漏洞分析。官方舉的 prerelease 例子是協助工程師完成「原本不可行的軟體遷移」、設計三款可運作的電子裝置原型、解開兩個開放數學問題（[Anthropic 官方發布文](https://www.anthropic.com/claude-fable-and-mythos-5-2)，2026-11-09）。
+- **第三方測試**：發布當天在 Artificial Analysis 綜合指數居該站所有模型之首（2026-11-09）；分數與現在的排名見 [[topics/model-task-leaderboard#綜合指數與頭對頭]]。
+- **社群實測很少**：只有創意 coding 的單次展示（水下世界 97 KB／180 FPS、vibecoded 射擊遊戲），沒有長任務實測。
+- **多模型協作的數字是轉載**：「Fable 5 orchestrates, cheap models execute」宣稱以 46% 成本達到 96% 效能，經 Reddit 整理轉載（2026-07-08），原始官方發布連結未見，本站列為社群轉載而非官方基準。
+- **品質下降的回報：有，但未經證實**：發布首週社群回報 5.2 壓縮過勤、額度燒得快，全是單一貼文、未經複現，彙整在 [[topics/code-quality-decline#Fable 5.2 額度與 context 體感（2026-11-09 起）]]；尚無「哪類任務做不好」的回報。
+- **研究成果不等於產品版能力**：黎曼猜想、黑洞物理等聲稱多數用內部研究模型，驗證狀態見 [[topics/claude-research-results]]。
 
 ---
 
@@ -125,25 +181,6 @@ Fable 是 Anthropic 的旗艦系列：2026-06-09 發布 Fable 5，09-01 換代�
 - [[entities/sonnet-5-5]] 在 `low` effort 會跳過驗證、需要補一段驗證指令，本頁的 `low` 問題則在搜尋觸發。effort 旋鈕的通用建議見 [[topics/model-comparison]]「Effort dial 細節」。
 - **5.2 新增的一條（官方〈Prompting Claude Fable 5.2〉，經 Simon Willison 摘引，原文未直接查證）**：提示沒提或說成別人的程式碼，模型傾向沿既有結構往上加；寫「這份程式碼是你的」，小型編碼任務約半數會合併重複程式碼，沒寫不到十分之一（[Simon Willison](https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/)，2026-11-10）。要它順手整理就加那句（推論）。
 - 寫作面：官方說它的散文比 Fable 5 更密（句子更長、分段更少），對策是定義反面模式（mannered prose）而不是喊「寫簡單一點」；摘要文件時也更容易把原文整段複述而不標引號，官方建議在系統提示放一個完整正確範例。
-
----
-
-## 擅長與不擅長
-
-- **官方說它擅長**：長期 agentic 工作流、深推理、漏洞分析。官方舉的 prerelease 例子是協助工程師完成「原本不可行的軟體遷移」、設計三款可運作的電子裝置原型、解開兩個開放數學問題（[Anthropic 官方發布文](https://www.anthropic.com/claude-fable-and-mythos-5-2)，2026-11-09）。
-- **第三方測試**：發布當天在 Artificial Analysis 綜合指數居該站所有模型之首（2026-11-09）；分數與現在的排名見 [[topics/model-task-leaderboard#綜合指數與頭對頭]]。
-- **社群實測很少**：只有創意 coding 的單次展示（水下世界 97 KB／180 FPS、vibecoded 射擊遊戲），沒有長任務實測。
-- **多模型協作的數字是轉載**：「Fable 5 orchestrates, cheap models execute」宣稱以 46% 成本達到 96% 效能，經 Reddit 整理轉載（2026-07-08），原始官方發布連結未見，本站列為社群轉載而非官方基準。
-- **抱怨集中在額度與 context**：發布首週社群回報 5.2 壓縮過勤、額度燒得快，全是單一貼文、未經複現，彙整在 [[topics/code-quality-decline#Fable 5.2 額度與 context 體感（2026-11-09 起）]]；尚無「哪類任務做不好」的回報。
-- **研究成果不等於產品版能力**：黎曼猜想、黑洞物理等聲稱多數用內部研究模型，驗證狀態見 [[topics/claude-research-results]]。
-
----
-
-## 會擋你什麼
-
-Fable 前面有一層安全分類器：請求被判為高風險時不會安靜地把品質調低，而是改由舊模型作答並通知你。現在會觸發的是三類——攻擊性資安由 Opus 4.8 接手，雙重用途生物與窄範圍前沿 LLM 開發（分散式訓練基建、ML 加速器設計、非標準晶片的 kernel 開發）由 Opus 5 接手；Fable 5、5.1、5.2 三代共用同一套機制（官方說明中心，2026-11-21 查證）。
-
-每一類具體擋什麼、誰最容易誤觸、被擋了能先做什麼，全站只寫在 [[topics/claude-research-use-restrictions]]；政府談判那條線見 [[topics/anthropic-government-policy]]。
 
 ---
 

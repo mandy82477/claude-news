@@ -10,7 +10,8 @@ sys.path.insert(0, str(REPO / "scripts"))
 import check_model_comparison as cmc  # noqa: E402
 
 
-def _page(advice: str = "**Sonnet 5.6**", cost_rows: str = "| Sonnet 5.6 | $2 / $10 |\n") -> str:
+def _page(advice: str = "**Sonnet 5.6**", cost_rows: str = "| Sonnet 5.6 | $2 / $10 |\n",
+          which: str = "\n## 現在到底是哪個模型在跑\n\n打 /status。\n") -> str:
     return (
         "## 快速選型表\n\n"
         "| 模型 | API model ID | 定位 |\n|---|---|---|\n"
@@ -24,6 +25,7 @@ def _page(advice: str = "**Sonnet 5.6**", cost_rows: str = "| Sonnet 5.6 | $2 / 
         "### 換代的實付成本：牌價相同不等於花費相同\n\n"
         "| 模型 | 牌價 |\n|---|---|\n"
         f"{cost_rows}"
+        f"{which}"
     )
 
 
@@ -52,15 +54,27 @@ class TestCheckModelComparison(unittest.TestCase):
         ok, msgs = cmc.check("## 快速選型表\n\n沒有表\n")
         self.assertFalse(ok)
 
+    def test_missing_which_model_section_fails(self):
+        ok, msgs = cmc.check(_page(which=""))
+        self.assertFalse(ok)
+        self.assertIn("現在到底是哪個模型在跑", msgs[0])
+
     def test_repo_page_is_green(self):
         ok, msgs = cmc.check((REPO / cmc.PAGE).read_text(encoding="utf-8"))
         self.assertTrue(ok, msgs)
 
 
-def _model_page(model_id: str = "`claude-opus-5-6`", drop: str = "") -> str:
-    rows = [("該不該用", "新專案用"), ("給誰用", "長任務"), ("多少錢", "$4／$20"),
-            ("模型 ID", model_id), ("升上去會壞什麼", "三項"), ("會擋你什麼", "見下")]
-    body = "".join(f"| {q} | {a} |\n" for q, a in rows if q != drop)
+_CONFIRM = "打 `/status`，見 [[topics/model-comparison#現在到底是哪個模型在跑]]"
+
+
+def _model_page(model_id: str = "`claude-opus-5-6`", drop: str = "", confirm: str = _CONFIRM,
+                extra: str = "", swap: bool = False) -> str:
+    rows = [("會怎麼吃額度", "方案內含"), ("拿到的是不是它", "不一定"), ("怎麼確認與換回來", confirm),
+            ("會擋什麼正當工作", "見下"), ("有沒有變笨的回報", "沒有"), ("該不該用、給誰用", "新專案用"),
+            ("模型 ID 與升級會壞什麼", f"{model_id}。三項")]
+    if swap:
+        rows[0], rows[1] = rows[1], rows[0]
+    body = "".join(f"| {q} | {a} |\n" for q, a in rows if q != drop) + extra
     return "# Opus 5.6\n\n## 現況\n\n一句結論。\n\n| 你會問 | 答案 |\n|---|---|\n" + body + "\n## 你現在拿到的是什麼\n"
 
 
@@ -73,14 +87,41 @@ class TestQuickAnswers(unittest.TestCase):
         self.assertEqual(cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page()), [])
 
     def test_missing_row_fails(self):
-        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page(drop="會擋你什麼"))
+        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page(drop="拿到的是不是它"))
         self.assertEqual(len(msgs), 1)
-        self.assertIn("會擋你什麼", msgs[0])
+        self.assertIn("拿到的是不是它", msgs[0])
+
+    def test_wrong_order_fails(self):
+        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page(swap=True))
+        self.assertEqual(len(msgs), 1)
+        self.assertIn("列序", msgs[0])
+
+    def test_eighth_row_fails(self):
+        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page(extra="| 多的一列 | x |\n"))
+        self.assertEqual(len(msgs), 1)
+        self.assertIn("至多 7 列", msgs[0])
+
+    def test_third_column_fails(self):
+        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6",
+                                       _model_page(confirm=_CONFIRM + " | 多一欄"))
+        self.assertEqual(len(msgs), 1)
+        self.assertIn("兩欄", msgs[0])
+
+    def test_confirm_row_must_link_to_comparison(self):
+        msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page(confirm="打 `/status`"))
+        self.assertEqual(len(msgs), 1)
+        self.assertIn("model-comparison#現在到底是哪個模型在跑", msgs[0])
 
     def test_id_mismatch_fails(self):
         msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", _model_page(model_id="`claude-opus-5-5`"))
         self.assertEqual(len(msgs), 1)
         self.assertIn("claude-opus-5-6", msgs[0])
+
+    def test_repo_model_pages_are_green(self):
+        text = (REPO / cmc.PAGE).read_text(encoding="utf-8")
+        for slug, model_id in cmc.selected_pages(text):
+            page = (REPO / "wiki" / f"{slug}.md").read_text(encoding="utf-8")
+            self.assertEqual(cmc.check_quick_answers(slug, model_id, page), [], slug)
 
     def test_no_table_fails(self):
         msgs = cmc.check_quick_answers("entities/opus-5-6", "claude-opus-5-6", "# x\n\n## 現況\n\n只有文字。\n\n## 下一節\n")

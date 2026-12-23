@@ -12,7 +12,7 @@ parent: null
 children: "['topics/official-community-gap-archive']"
 page_role: "hub"
 days_since_news_subtree: 8
-inbound_links: 46
+inbound_links: 47
 attribution_count: 21
 attribution_last: "2026-12-15"
 top_source: "github-issues"

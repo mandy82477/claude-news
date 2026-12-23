@@ -63,7 +63,7 @@
 | Claude Opus 4.8 | ⚠️ Legacy | 仍是 Fable 系**資安類**請求被護欄攔下時的接手模型；**fast mode 已宣告淘汰、2026-11-30 移除** |
 | Claude Opus 4.7／4.6、Sonnet 4.6、Haiku 4.5 | ⚠️ Legacy | 仍可選用；**4.7 起換新 tokenizer**，同一份文字約 **1x–1.35x** token（官方遷移指南；計價頁另寫「約多 30%」，取決於內容）|
 
-> 快速選型與情境推薦見 **[[topics/model-comparison]]**；跨家任務榜單見 **[[topics/model-task-leaderboard]]**（2026-11-28 因雲端網路未開放榜單網域未更新）
+> 快速選型與情境推薦見 **[[topics/model-comparison]]**；每個工作現在哪個模型最強見 **[[topics/model-task-leaderboard]]**；別家模型用不用得到、怎麼並用見 **[[topics/other-models]]**
 > 現行模型頁的「跟它怎麼說話」節均已從官方 prompting 指南補齊，**本輪 Fable／Mythos 兩頁已換成官方 5.2 版指南**——**換代時哪幾句 prompt 要加、哪幾句要刪**看那一節。同一句話在相鄰兩代常是相反的藥。
 
 ---

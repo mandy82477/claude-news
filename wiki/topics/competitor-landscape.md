@@ -3,7 +3,7 @@ page: "topics/competitor-landscape"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 1
@@ -11,7 +11,7 @@ parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 86
+inbound_links: 94
 attribution_count: 438
 attribution_last: "2026-12-22"
 top_source: "blog"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-04
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-23
 **最後新聞更新：** 2026-12-22
 %% 拆頁評估 2026-10-31：不拆（理由：分不出群／每群太薄）。正文約 585 行，未過 600；各節所答＝摘要／對手雷達／硬答案／競品定價對照／雷達細節＝「各家競品現在站哪、誰衝擊最大」（約 200 行）；時序＝同一題的逐日證據（約 320 行，條目按對手分散在 10 餘家，每家不到 60 行，按對手切出來是 log 不是故事）。現況群與事件流答同一題，且雷達列的衝擊度靠時序支撐；30 天內無官方事件改變分法。時序已加月份分組層（日期錨點全庫無人連入）；2026-08 時段 11 月滿 3 個月後走蒸餾。 %%
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
@@ -46,11 +46,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 對手雷達
 
+> 想查某一家的模型「我用不用得到、怎麼跟 Claude 並用」，看 [[topics/other-models]]；本表只排「衝擊多大」。
+
 > 衝擊度量的是「若這則屬實，你要不要改變什麼」；證據夠不夠硬是另一欄，兩者分開看。排序：衝擊度降序，同級以最新動態日期新者在上。
 
 | 對手 | 最新動態（日期） | 衝擊面 | 衝擊度 | 這個消息有多硬 |
 |---|---|---|---|---|
-| **Google（Gemini）** 🏢 | 11-19 **Gemini 4 Neon** 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25% → 成本與能力都有感，該重新比價 | 定價 | 🔴 | DeepMind 官方一手（AA 智慧指數 61 分列第 3）；API 價格對比僅 OODA Loop 轉述，官方牌價頁與基準未查證 |
+| **Google（Gemini）** 🏢 | 12-18 **Gemini Helium** 發布，每百萬 token $1.50／$7.50，同日上 GitHub Copilot；Neon（11-19）官方稱寫程式追平 Opus 5.5 → 低價位該重新比價 | 定價 | 🔴 | Helium 牌價為 Google 官方一手（12-20 查證），官方只與自家模型比、未與 Claude 比；Neon 的追平為 DeepMind 自述，價格對比僅 OODA Loop 轉述 |
 | **Microsoft／GitHub** 🏢 | 12-17 **GitHub Copilot 隨 Xcode 27.3 正式 GA**，不必再裝 beta 版 Xcode 即可用其 agentic coding → Claude Code 仍無官方 Xcode 原生整合 | 能力 | 🟡 | 官方 changelog 一手來源，由公開預覽轉 GA，惟無第三方對比數字 |
 | **DeepSeek** 🏢 | 11-01 發布自主程式開發「超級 agent」挑戰 Claude Code；11-02 Techzine Global 稱為開源版替代品 → 權重開放範圍與發布規模待觀察 | 能力 | 🔴 | 跨 5 媒體同報（Bloomberg／南華早報／Investing.com／Stocktwits／Techzine Global），功能細節與定價均未附；V4-Pro 費率已查證 ⟨Q-01⟩（見「競品定價對照」） |
 | **OpenAI（Codex CLI／ChatGPT Work・GPT-6.3 Astra）** 🏢 | 12-11 發布 **GPT-6.3 Astra**；OpenAI 稱成本十分之一，AA 實測每任務約四分之一（$6.13 對 $26.54），指數 64 對 Fable 5.2 的 65 → 編碼帳單有感 | 定價 | 🔴 | AA 第三方評測（12-20 查證）；自報十分之一與 AA 四分之一測的是不同測試；幻覺率 64% 高於 Fable 5.2 的 59% |
@@ -259,6 +261,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-18
+- **Google**：發布 Gemini Helium（每百萬 token 輸入 $1.50／輸出 $7.50），同日在 GitHub Copilot 正式開放，已更新「對手雷達」Google 列（Blog/Google；Blog/GitHub Copilot Changelog）
 
 #### 2026-12-17
 - **Microsoft／GitHub（官方一手）**：GitHub Copilot Changelog 公告 Xcode 27.3 內建程式碼助理正式 GA 支援 Copilot，不必再裝 beta 版 Xcode；已更新「對手雷達」Microsoft／GitHub 列，見 [[#對手雷達]]（Blog/GitHub Copilot Changelog）

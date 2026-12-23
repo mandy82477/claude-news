@@ -12,7 +12,7 @@ parent: null
 children: "['entities/opus-5-archive']"
 page_role: "hub"
 days_since_news_subtree: 11
-inbound_links: 36
+inbound_links: 35
 attribution_count: 34
 attribution_last: "2026-12-12"
 top_source: "google-news"
@@ -44,11 +44,12 @@ Opus 5 已是舊代：官方列為 Legacy、建議遷移，新專案請看 [[ent
 
 | 你會問 | 答案 |
 |---|---|
-| 還能不能用 | 可以。官方標為 Active (legacy)，退役不早於 2027-07-24（官方 Opus 5 模型頁，2026-11-14 複查）|
-| 該換到哪 | 官方建議遷移到 [[entities/opus-5-5\|Opus 5.5]]（2026-11-14 查證）；其後的現行世代是 [[entities/opus-5-6\|Opus 5.6]]，牌價更低 |
-| 多少錢 | 輸入 $5／輸出 $25（每百萬 token），快取讀取 $0.50 |
-| 模型 ID | 本頁未載，以官方模型總覽頁為準 |
-| 換過去會壞什麼 | 每一代各有破壞性變更：到 5.5 是 thinking 不可再關閉，見 [[entities/opus-5-5#你現在拿到的是什麼]]；到 5.6 見 [[entities/opus-5-6#你現在拿到的是什麼]] |
+| 還能不能用 | 可以。官方模型頁標為 Active (legacy)，退役不早於 2027-07-24（官方棄用頁，2026-12-23 複查） |
+| 該換到哪 | 現行世代 [[entities/opus-5-6\|Opus 5.6]]；達不到 5.6 資料保留要求的組織改用 [[entities/opus-5-5\|Opus 5.5]] |
+| 換過去額度會怎樣 | 牌價由 $5／$25 降為 $4／$20；tokenizer 相同，同一段文字的 token 數不變。訂閱裡 Opus 5.6 是預設，不加價 |
+| 換過去行為會怎樣 | thinking 不能再關、API 預設 effort 由 `high` 降為 `medium`，5.6 另有三項會出錯的變更。見 [[entities/opus-5-6#你現在拿到的是什麼]] |
+| 沒選它也會遇到它 | 用 Fable、Opus 5.6 或 Opus 5.5 時，生物、LLM 研發等類別的請求被標記會改由它作答。見 [[topics/model-comparison#現在到底是哪個模型在跑]] |
+| 模型 ID 與牌價 | `claude-opus-5`；輸入 $5／輸出 $25（每百萬 token），快取讀取 $0.50 |
 
 還在用它的人要知道兩件還沒結案的事：
 

@@ -11,7 +11,7 @@ parent: "topics/community-tech-patterns"
 children: "['topics/community-creative-tools']"
 page_role: "hub+child"
 days_since_news_subtree: 0
-inbound_links: 3
+inbound_links: 5
 attribution_count: 49
 attribution_last: "2026-12-23"
 top_source: "github"
@@ -20,7 +20,7 @@ pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
-signal: "孤島"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 社群做法：MCP、plugin 與外部工具整合

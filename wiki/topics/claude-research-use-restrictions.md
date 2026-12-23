@@ -11,7 +11,7 @@ parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 39
+inbound_links: 42
 attribution_count: 16
 attribution_last: "2026-12-23"
 top_source: "google-news"
