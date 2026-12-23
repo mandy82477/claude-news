@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 1
-inbound_links: 31
+inbound_links: 30
 attribution_count: 19
 attribution_last: "2026-12-22"
 top_source: "google-news"
@@ -45,16 +45,17 @@ Sonnet 5.5 已被 [[entities/sonnet-5-6|Sonnet 5.6]] 取代：新專案選 5.6�
 
 | 你會問 | 答案 |
 |---|---|
-| 還能不能用 | 可以。是否改列 Legacy 官方未載（2026-12-22 查證）；退役不早於 2027-09-28 |
-| 該換到哪 | [[entities/sonnet-5-6\|Sonnet 5.6]]（2026-12-21 發布，牌價相同）|
-| 多少錢 | 輸入 $2／輸出 $10（每百萬 token），快取讀取 $0.10 |
-| 模型 ID | `claude-sonnet-5-5` |
-| 換過去會壞什麼 | 三項：thinking 關不掉（`between_tools` 回 400）、結構化輸出不保證符合 schema、thinking 摘要不再串流。見 [[entities/sonnet-5-6#你現在拿到的是什麼]] |
-| 這頁還值得看什麼 | 5.6 的官方 prompting 指南出來前，寫法沿用本頁「跟它怎麼說話」；官方基準表也留在本頁 |
+| 還能不能用 | 可以。官方棄用頁仍列為 Active，退役不早於 2027-09-28（2026-12-23 查證） |
+| 該換到哪 | [[entities/sonnet-5-6\|Sonnet 5.6]]（2026-12-21 發布） |
+| 換過去額度會怎樣 | 牌價相同，訂閱裡一樣吃共用的週上限；5.6 的 thinking 關不掉、以輸出 token 計費，原本關著 thinking 的流程用量會上升 |
+| 換過去行為會怎樣 | 三項會出錯的變更，首項是 `between_tools` 回 400；另外多擋密碼學研究與雙重用途生物。見 [[entities/sonnet-5-6#你現在拿到的是什麼]] |
+| 沒選它也會遇到它 | 用 Sonnet 5.6 時，生物與密碼分析類請求被標記會改由它作答。見 [[topics/model-comparison#現在到底是哪個模型在跑]] |
+| 模型 ID 與牌價 | `claude-sonnet-5-5`；輸入 $2／輸出 $10（每百萬 token），快取讀取 $0.10 |
+| 這頁還值得看什麼 | 5.6 的官方 prompting 指南讀入前，寫法沿用本頁「跟它怎麼說話」；官方基準表也留在本頁 |
 
 **2026-12-22 最新**：Anthropic 於 12-21 發布 [[entities/sonnet-5-6|Sonnet 5.6]]，與 [[entities/opus-5-6|Opus 5.6]] 同批上線，官方稱改進優於本頁模型、價格相同；完整發布內容見該頁。
 
-❓ **待查證**（標 2026-12-22｜查 Sonnet 5.6、claude-sonnet-5-6｜查 Legacy）｜**Sonnet 5.5 是否同步改列 Legacy**：官方發布文未載 Sonnet 5.5 的狀態變更（2026-12-22 查證），以官方模型總覽頁為準。
+Sonnet 5.5 沒有改列 Legacy：官方棄用頁仍列為 Active，退役不早於 2027-09-28（2026-12-23 查證）。
 
 Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款為 Opus 5.5），取代 [[entities/sonnet-5|Sonnet 5]] 成為 Anthropic API 預設 Sonnet；官方稱較 Sonnet 5「明顯升級」：速度快逾 30%、多數工作成本省最多 30%（[官方發布文](https://www.anthropic.com/claude-sonnet-5-5)；[GitHub v2.1.284](https://github.com/anthropics/claude-code/releases/tag/v2.1.284)，2026-09-28）。
 
@@ -149,7 +150,7 @@ Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款
 
 ## 相關議題
 
-- [[entities/sonnet-5-6]] — 新代，2026-12-21 發布，是否接手本頁預設地位待查證
+- [[entities/sonnet-5-6]] — 新代，2026-12-21 發布；Claude Code v2.1.354 起 `sonnet` 別名改指它
 - [[entities/sonnet-5]] — 前代，官方已列 Legacy，現況追蹤於此頁
 - [[entities/opus-5-5]] — 同 5.5 家族首款模型，發布於 09-22
 - [[entities/fable-5]] — 現行旗艦，5.5 家族外的最高階公開模型

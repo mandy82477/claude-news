@@ -68,6 +68,8 @@ DERIVED_PAGES = {
         ".claude/reporter-rules/features/daily.md 產品化矩陣同步",
     "topics/anthropic-commitments":
         ".claude/skills/wiki-ingest/references/classification.md 第三步（主編彙整）",
+    "topics/other-models":
+        ".claude/reporter-rules/models/pages.md「topics/other-models」（競品雷達列有改時同批覆寫）",
     "topics/model-task-leaderboard":
         ".claude/reporter-rules/models/daily.md 榜單條（榜單表吃外部榜單網站，"
         "由 /wiki-lint 步驟 5b 抓取；只有「綜合指數與頭對頭」一節每日可寫）",

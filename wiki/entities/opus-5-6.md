@@ -12,13 +12,13 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 1
-inbound_links: 33
+inbound_links: 37
 attribution_count: 10
 attribution_last: "2026-12-22"
 top_source: "claude-changelog"
-pending_count: 2
+pending_count: 0
 pending_overdue: 0
-pending_next_review: "2027-01-05"
+pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -43,45 +43,77 @@ Anthropic 次旗艦模型最新世代，2026-12-21 發布，改進幅度優於 O
 
 ## 現況
 
-新專案要用 Opus 就選 5.6；已上線的流程先跑完回歸再換，因為它有三項會讓現有程式出錯的變更。
+新專案要用 Opus 就選 5.6，付費方案裡不用加價；但它有四類請求會被換到較舊的模型作答，既有流程也要先跑回歸再換。
 
 | 你會問 | 答案 |
 |---|---|
-| 該不該用 | 新專案用；既有流程先跑回歸。試用判定：⏳ 剛發布、資料不足（2026-12-22 判定）|
-| 給誰用 | 幾小時沒人盯著的複雜工作：稽核大型程式碼庫、追查故障根因。日常規模開發改用 [[entities/sonnet-5-6\|Sonnet 5.6]] |
-| 多少錢 | 輸入 $4／輸出 $20（每百萬 token，沿用 5.5）|
-| 模型 ID | `claude-opus-5-6` |
-| 升上去會壞什麼 | 三項：零資料保留帳號可能直接回錯誤、結構化輸出不保證符合 schema、thinking 摘要不再串流。見 [[#你現在拿到的是什麼]] |
-| 會擋你什麼 | 同批收緊安全防護，合法的資安稽核也有被拒的回報。見 [[#會擋你什麼]] |
+| 會怎麼吃額度 | 付費方案內含，吃所有模型共用的週上限；官方沒公布倍率。API 輸入 $4／輸出 $20。見 [[#會怎麼吃額度]] |
+| 拿到的是不是它 | 不一定：請求被安全分類器標記會換到 Opus 4.8、Opus 5 或 Opus 5.5，會通知你。見 [[#什麼時候作答的不是它]] |
+| 怎麼確認與換回來 | Claude Code 打 `/status` 看、`/model` 換回；各款做法相同，見 [[topics/model-comparison#現在到底是哪個模型在跑]] |
+| 會擋什麼正當工作 | 比 5.5 多擋密碼學與數學研究、LLM 預訓練研究，生物類也更容易誤擋。見 [[#會擋你什麼]] |
+| 有沒有變笨的回報 | 沒有：發布至今本站沒收到品質下降的回報（2026-12-23 查核）。見 [[#擅長與不擅長]] |
+| 該不該用、給誰用 | 新專案用；給跑數小時沒人盯著的複雜工作。試用判定：⏳ 剛發布、資料不足（2026-12-22 判定）|
+| 模型 ID 與升級會壞什麼 | `claude-opus-5-6`。三項：零資料保留帳號回 400、結構化輸出不保證符合 schema、thinking 摘要不再串流 |
 
-Anthropic 於 2026-12-21 發布 Opus 5.6 與 [[entities/sonnet-5-6|Sonnet 5.6]]，官方稱為「smarter models for everyday coding and professional work」，改進幅度優於 [[entities/opus-5-5|Opus 5.5]]（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21 18:27 UTC）。牌價同前代由官方說明、Simon Willison 確認（[simonwillison.net](https://simonwillison.net/2026/Dec/21/claude-5-6/)，2026-12-22）。
-
-❓ **待查證**（標 2026-12-22｜查 Opus 5.6、claude-opus-5-6、Legacy）｜**是否取代 Opus 5.5 成為方案預設**：官方發布文未載「預設」或「Legacy」字樣（2026-12-22 查證），以官方模型總覽頁為準。
+Anthropic 於 2026-12-21 發布 Opus 5.6 與 [[entities/sonnet-5-6|Sonnet 5.6]]，官方稱為「smarter models for everyday coding and professional work」，改進幅度優於 [[entities/opus-5-5|Opus 5.5]]（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21 18:27 UTC）。官方模型總覽頁建議「不確定用哪款就從 Opus 5.6 開始」（2026-12-23 查證）。
 
 跟其他模型怎麼選見 [[topics/model-comparison]]，方案與乘數見 [[entities/pricing]]。
 
 ---
 
+## 會怎麼吃額度
+
+- **訂閱方案**：Pro、Max、Ultra、Team 的 Claude Code 預設模型就是 Opus 5.6，不需要另外付費；Free 方案不含 Opus（方案頁，2026-11-02 查證）。
+- **吃哪一份額度**：所有模型共用的 5 小時上限與週上限。官方沒有公布 Opus 相對 Sonnet 多吃幾倍，只寫用量取決於模型、對話長度與 effort（官方額度說明頁，2026-12-23 查證）。
+- **API 牌價**：輸入 $4／輸出 $20（每百萬 token，沿用 5.5），快取讀取 $0.20，Batch 五折（官方 [Opus 5.6 模型頁](https://platform.claude.com/docs/en/models/opus-5-6/overview)，2026-12-23 查證）。
+- **它的輸出特別長**：Artificial Analysis 量到每個任務平均輸出 19.9 萬 token，是該站中位數的 3 倍多（第三方單一測試，2026-12-21）。牌價沒變，帳單可能變；訂閱額度會多掉多少，本站未查到實測。
+- **thinking 關不掉**：思考的 token 也算用量。想少用只能把 effort 調低，API 預設是 `medium`（官方模型頁，2026-12-23 查證）。
+- **假期用量加倍**：假期期間訂閱戶獲 2 倍用量與一次免費配額重置，是否限 5.6 世代未見細分（[simonwillison.net](https://simonwillison.net/2026/Dec/21/claude-5-6/)，2026-12-22）。
+
+各方案的上限怎麼算、額度用完會怎樣，見 [[topics/model-comparison#會怎麼吃額度]]；同一份工作換模型實付差多少，見 [[topics/model-comparison#同一份工作，換設定差多少]]。
+
+---
+
 ## 你現在拿到的是什麼
 
-> 本表比的是 Opus 這一代（5.5 對 5.6），資料截至 2026-12-22。官方發布公告沒寫到的格子標「官方未載」。
+### 什麼時候作答的不是它
+
+你選了 Opus 5.6，下面幾種情況實際作答的會是別的模型（官方 [Claude Code 模型設定文件](https://code.claude.com/docs/en/model-config) 與說明中心〈[Why Claude switched models in your conversation with Opus models](https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-models)〉，2026-12-23 查證）。
+
+| 情況 | 換成誰 | 看不看得出來 |
+|---|---|---|
+| 請求被判為攻擊性資安 | Opus 4.8 | 會通知，回覆標出作答的模型 |
+| 請求被判為雙重用途生物 | Opus 5 | 同上 |
+| 請求被判為密碼分析或 LLM 研發 | Opus 5.5 | 同上 |
+| 開著 fast mode 開新 session | 可能從 Opus 5.5 開始 | 官方文件未載是否通知 |
+| 公司用 Enterprise 方案 | 預設仍是 Opus 5.5，組織允許後才選得到 5.6 | 打 `/status` 看得到 |
+
+- **被換掉之後不會自己換回來**：Claude Code 的 session 與 claude.ai 的模型選單都會停在接手的模型，要自己選回 Opus 5.6。
+- **API 預設不會換**：被擋時回 HTTP 200、`stop_reason` 為 `refusal`，要不要改送別的模型由你的程式決定。
+- **媒體說的「偷偷降級」**：Tom's Guide 2026-12-21 稱官方未告知就把請求轉給舊模型，本站只拿到標題；官方文件寫的是會通知，追蹤見 [[topics/claude-research-use-restrictions]]。
+
+怎麼確認、怎麼關掉自動切換，全站只寫在 [[topics/model-comparison#現在到底是哪個模型在跑]]。
+
+### 跟前一代差在哪
+
+> 本表比的是 Opus 這一代（5.5 對 5.6），資料截至 2026-12-23。
 
 | 這一格 | Opus 5.5（前代） | Opus 5.6（現行） |
 |---|---|---|
-| 現在誰是預設 | 發布時為預設 Opus | 官方未載（2026-12-22 查證）|
-| 牌價（輸入／輸出，每百萬 token）| $4 ／ $20 | $4 ／ $20（沿用前代；官方稱價格與前代相同）|
-| 知識截止 | 2026-06 | 官方未載（2026-12-22 查證）|
-| 會不會停掉 | 退役不早於 2027-09-22 | 官方未載（2026-12-22 查證；剛發布）|
-| 從舊代升上去會壞什麼 | —（基準世代）| **預設要求資料保留**，不符資格的零資料保留帳號回錯誤；結構化輸出不保證符合 schema；thinking 摘要不再串流 |
-| 官方推薦拿它做什麼 | 多數工作表現追平 Fable 5.1 | 長時間少監督處理複雜工作：稽核大型程式碼庫、追查故障根因 |
-| 我的方案能不能用 | Pro／Max／Team／Enterprise／API 皆為預設 Opus | 官方未載（2026-12-22 查證）|
+| 現在誰是預設 | Enterprise 方案的 Claude Code 預設 | Pro、Max、Ultra、Team 與 API 的 Claude Code 預設 |
+| 牌價（輸入／輸出，每百萬 token）| $4 ／ $20 | $4 ／ $20（沿用前代）|
+| 知識截止 | 2026-06 | 2026-10 |
+| 會不會停掉 | 退役不早於 2027-09-22 | 退役不早於 2027-12-21 |
+| 從舊代升上去會壞什麼 | —（基準世代）| **預設要求保留資料 30 天**，不符資格的零資料保留帳號回 400；結構化輸出不保證符合 schema；thinking 摘要不再串流 |
+| 官方推薦拿它做什麼 | 多數工作表現追平 Fable 5.1 | 跑數小時的自主 coding agent、大規模 refactor、複雜系統工程 |
+| 我的方案能不能用 | 發布時是各付費方案與 API 的預設 Opus | 付費方案與 API 皆可用；Enterprise 要組織允許 |
 
-**出處**：牌價與官方定位出自 [Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)（2026-12-21）；三項破壞性變更各有一則官方公告，連結在下方逐項列出；前代欄的出處見 [[entities/opus-5-5#你現在拿到的是什麼]]。
+**出處**：現行欄的預設出自官方 [Claude Code 模型設定文件](https://code.claude.com/docs/en/model-config)，牌價、知識截止、退役日與推薦用途出自官方 [Opus 5.6 模型頁](https://platform.claude.com/docs/en/models/opus-5-6/overview)（皆 2026-12-23 查證）；三項破壞性變更各有一則官方公告，連結在下方逐項列出；前代欄的出處見 [[entities/opus-5-5#你現在拿到的是什麼]]。
 
 ### 升級前要改的事
 
-- **資料保留成為預設要求**：Opus 5.6 預設要求資料保留（data retention）；零資料保留（ZDR）帳號若不符合資格，API 請求會直接回錯誤，直接呼叫 Anthropic 或透過雲端供應商都一樣。
-  - 有 ZDR 合規需求的人，升級前必須先確認資格（[Claude Changelog](https://claude.com/changelog/claude-opus-5-6-data-retention)，2026-12-21）。
+- **資料保留成為預設要求**：Opus 5.6 預設要求保留資料 30 天；零資料保留（ZDR）帳號若不符合資格，API 請求回 400，直接呼叫 Anthropic 或透過雲端供應商都一樣。
+  - 有 ZDR 合規需求的人，升級前必須先確認資格（[Claude Changelog](https://claude.com/changelog/claude-opus-5-6-data-retention)，2026-12-21；官方模型頁，2026-12-23 查證）。
 - **結構化輸出（Structured Outputs v2）**：API 不再保證回應符合你的 schema，JSON 輸出與嚴格工具呼叫都受影響；配不上時以新的 stop reason `schema_enforcement_failed` 結束。
   - Amazon Bedrock 上暫時改回 400 錯誤；用結構化輸出的應用升級前要補上這個分支處理（[Claude Changelog](https://claude.com/changelog/structured-outputs-v2)，2026-12-21）。
 - **thinking 摘要不再串流**：摘要改為整段一次送達，正文仍照常串流；原本靠串流 thinking 顯示進度的應用，可改顯示串流中的 token 計數（beta）。
@@ -90,13 +122,21 @@ Anthropic 於 2026-12-21 發布 Opus 5.6 與 [[entities/sonnet-5-6|Sonnet 5.6]]�
 ### 不會壞、但行為變了
 
 - **時間估算變準**：API 在系統提示加一段關於模型自身寫作速度的註記，讓它估計工作耗時更接近實際；僅 Claude API 與雲端平台生效（[Claude Changelog](https://claude.com/changelog/better-time-estimates)，2026-12-21）。
-- **假期用量加倍**：Simon Willison 證實假期期間訂閱戶獲 2 倍用量與一次免費配額重置；是否限 5.6 世代或全陣容共用未見細分（[simonwillison.net](https://simonwillison.net/2026/Dec/21/claude-5-6/)，2026-12-22）。
+- **規格**：context 1M、最大輸出 128K、延遲標為 Moderate（官方模型頁，2026-12-23 查證）。
 
 ---
 
-## 跟它怎麼說話
+## 會擋你什麼
 
-❓ **待查證**（標 2026-12-22｜查 Opus 5.6、prompting）｜**官方 prompting 指南**：官方 prompting／migration 指南對本模型的說法官方未載（2026-12-22 查證）；在那之前，前代的寫法見 [[entities/opus-5-5#跟它怎麼說話]]。
+Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal categories](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories)，2026-12-23 查證）：
+
+- **密碼學與數學研究**：密碼學、數論、複雜度理論、量子演算法的研究常被拒，代數幾何與組合數學有時被拒；數學課業、應用數學與一般的加密工程不受影響。
+- **LLM 研發**：預訓練研究這類請求會被拒；官方稱不該影響 agent 寫程式與傳統機器學習研究。
+- **生物**：比 5.5 多拒一些請求，官方承認無害的健康與教育問題也可能被標記。
+
+上市首日有使用者回報，未開 Defense Access 前被拒絕稽核自己網站的 XSS（HN 619 分｜使用者回報｜2026-12-22）。另有一篇技術文整理它拒絕「寫一個 tokenizer」的案例（[dev.to](https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe)｜單一作者｜2026-12-23）。
+
+哪些正當工作會被擋、被擋了怎麼辦、怎麼申請放寬，全站只寫在 [[topics/claude-research-use-restrictions]]；防護機制本身見 [[topics/ai-agent-safety]]。
 
 ---
 
@@ -106,17 +146,23 @@ Anthropic 於 2026-12-21 發布 Opus 5.6 與 [[entities/sonnet-5-6|Sonnet 5.6]]�
 
 - **官方說它擅長**：長時間少監督處理複雜工作，如稽核大型程式碼庫、追查故障根因（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）。
 - **第三方測試：綜合指數第一**：Opus 5.6 上線即登上 Artificial Analysis Intelligence Index 第一名（第三方測試、非官方提交）；分數與別家的差距見 [[topics/model-task-leaderboard#綜合指數與頭對頭]]（[Artificial Analysis](https://artificialanalysis.ai/models/claude-opus-5-6)，HN 11 分，2026-12-21）。
-- **同一測試量到的代價：輸出 token 多**：每個任務平均輸出量遠高於該站中位數，牌價沒變但帳單可能變，換算見 [[topics/model-comparison#同一份工作，換設定差多少]]。
 - **獨立開發者觀察**：Simon Willison 稱價格與前代相同、能力明顯升級，單一觀察、未附量化指標（[simonwillison.net](https://simonwillison.net/2026/Dec/21/claude-5-6/)，2026-12-22）。
+- **品質下降的回報**：沒有。發布兩天內本站日報沒有收到點名 Opus 5.6 變笨的回報（2026-12-23 查核）；前幾代的同類爭議與官方認了哪些，見 [[topics/code-quality-decline]]。
 - **還沒人量過的**：哪類任務做不好，尚無實測回報（2026-12-22 判定）。發布日 Hacker News 討論 1,184 分（2 個來源），是關注度、不是能力數字。
 
 ---
 
-## 會擋你什麼
+## 跟它怎麼說話
 
-Opus 5.6 同批附新系統卡與更嚴格的安全防護（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）。上市首日有使用者回報，未開 Defense Access 前被拒絕稽核自己網站的 XSS（HN 619 分｜使用者回報｜2026-12-22）。
+官方建議沿用 Opus 5.5 的 prompt，只在看到下列行為時才改；這些寫法是給直接呼叫 API 的應用用的，Claude Code 自己組 prompt，不必加（官方 [Prompting Claude Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6)，2026-12-23 查證）。
 
-哪些正當工作會被擋、被擋了怎麼辦，全站只寫在 [[topics/claude-research-use-restrictions]]；防護機制本身見 [[topics/ai-agent-safety]]。
+- **同一檔 effort 的思考量跟 5.5 不同**：從預設的 `medium` 開始，連 `low` 一起重測，比每個任務的品質、token 與花費。
+- **寫作比 5.5 精簡**：法律審閱這類要完整細節的工作，在系統提示要求「不要為了縮短而省略要點」；官方測試回覆變長 25–35%，不建議預設加。
+- **會先動手再說計畫**：要它先講計畫，在系統提示加一句「開始前用一兩句話告訴使用者你打算做什麼」；官方測試多用約 10% 輸出 token。
+- **比你需要的更謹慎**：agent 常為小副作用停下來問時，在系統提示寫明何時繼續、何時才問。
+- **只要數字時偶爾算錯**：`low`、`medium` 下要求它先逐步算完再給答案。
+
+前代的寫法見 [[entities/opus-5-5#跟它怎麼說話]]；effort 旋鈕的通用建議見 [[topics/model-comparison]]「Effort dial 細節」。
 
 ---
 
@@ -124,10 +170,10 @@ Opus 5.6 同批附新系統卡與更嚴格的安全防護（[Anthropic Changelog
 
 | 世代 | 狀態 | 退役下限 |
 |---|---|---|
-| [[entities/opus-5-5\|Opus 5.5]] | 前代，仍可呼叫；是否改列 Legacy 官方未載（2026-12-22 查證）| 不早於 2027-09-22 |
+| [[entities/opus-5-5\|Opus 5.5]] | 前代，仍可呼叫；官方棄用頁列為 Active（2026-12-23 查證）| 不早於 2027-09-22 |
 | [[entities/opus-5\|Opus 5]] | Legacy | 不早於 2027-07-24 |
 | [[entities/opus-4-8\|Opus 4.8]] | Legacy | 不早於 2027-05-28 |
-| [[entities/opus-4-7\|Opus 4.7]] | Legacy | 本站未載 |
+| [[entities/opus-4-7\|Opus 4.7]] | Legacy | 不早於 2027-04-16 |
 
 ---
 
@@ -136,7 +182,7 @@ Opus 5.6 同批附新系統卡與更嚴格的安全防護（[Anthropic Changelog
 - [[entities/opus-5-5]] — 前代
 - [[entities/sonnet-5-6]] — 同日發布的 Sonnet 新代
 - [[entities/fable-5]] — 現行旗艦
-- [[topics/model-comparison]] — 這份工作該用哪個模型
+- [[topics/model-comparison]] — 這份工作該用哪個模型、現在是哪個模型在跑
 - [[topics/model-task-leaderboard]] — 跨家排名與綜合指數
 - [[topics/claude-research-use-restrictions]] — 哪些正當工作會被擋、怎麼解
 - [[topics/ai-agent-safety]] — 新系統卡與更嚴格安全防護機制
@@ -154,6 +200,7 @@ Opus 5.6 同批附新系統卡與更嚴格的安全防護（[Anthropic Changelog
 - [Simon Willison：Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)（2026-12-22 00:09 UTC）
 - [Artificial Analysis：Claude Opus 5.6](https://artificialanalysis.ai/models/claude-opus-5-6)（HN 11 分，2026-12-21 19:59 UTC）
 - [Google News/Reuters：Anthropic launches Claude 5.6 models with tighter safeguards](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5)（2026-12-21 19:39 UTC）
+- [官方文件：Claude Opus 5.6 模型頁](https://platform.claude.com/docs/en/models/opus-5-6/overview)、[Claude Code 模型設定](https://code.claude.com/docs/en/model-config)、[Prompting Claude Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6)（2026-12-23 查證）
 - [[news/2026-12-22]]
 
 ## 歷史記錄

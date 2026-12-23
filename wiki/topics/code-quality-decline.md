@@ -11,7 +11,7 @@ parent: null
 children: "['topics/code-quality-decline-archive']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 49
+inbound_links: 53
 attribution_count: 60
 attribution_last: "2026-12-22"
 top_source: "reddit"

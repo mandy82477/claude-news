@@ -12,7 +12,7 @@ parent: "entities/pricing"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 21
+inbound_links: 23
 attribution_count: 17
 attribution_last: "2026-12-22"
 top_source: "github-issues"

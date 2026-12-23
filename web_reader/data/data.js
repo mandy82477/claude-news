@@ -1021,8 +1021,8 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-12-16",
       "updateFreq": "",
       "parent": "",
-      "summary": "Opus 5.6 開到最高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2；它的牌價是 Opus 的 2 倍。 | 你會問 | 答案 | |---|---| | 該不該用 | ✅ 強烈推薦，但不是起手款：官方選型指引是多數工作從 Opus 起手，`xhigh`／`max` 仍不足…",
-      "latestHeadline": "Opus 5.6 開到最高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2；它的牌價是 Opus 的 2 倍。",
+      "summary": "Opus 5.6 調高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2：它在訂閱裡另外算額度，Pro 方案要額外付費，牌價是 Opus 的 2 倍。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | Max、Ultra 內含但有 Fable 專屬週上限；Pro …",
+      "latestHeadline": "Opus 5.6 調高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2：它在訂閱裡另外算額度，Pro 方案要額外付費，牌價是 Opus 的 2 倍。",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1162,7 +1162,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-10-09",
       "updateFreq": "",
       "parent": "",
-      "summary": "高流量、要壓成本的工作選它，但 prompt 要壓在 10 萬 token 以內：超過就換成 5 倍的價格。 | 你會問 | 答案 | |---|---| | 該不該用 | ⚡ 有條件推薦：prompt 在 100K 以內才是最低價 | | 給誰用 | 高流量、成本敏感的工作（摘要、壓縮、資料庫查詢、分類）、編碼 su…",
+      "summary": "高流量、要壓成本的工作選它，但 prompt 要壓在 10 萬 token 以內：超過就換成 5 倍的價格。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃共用的週上限；官方沒公布倍率。API 輸入 $0.10／輸出 $0.50，prompt 過 100K 貴 5 倍。見 #會怎麼…",
       "latestHeadline": "dev.to 社群文（10/08 21:40 UTC）稱 Haiku 5.5 逾 10 萬 token 的 prompt 轉為較高定價，2026-10-11 查官方定價頁證實（見〈實付成本〉）。",
       "pageRole": "",
       "readerDomains": [
@@ -1815,7 +1815,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-08-27",
       "updateFreq": "",
       "parent": "",
-      "summary": "Opus 4.7 已是舊代：先後被 Opus 4.8、Opus 5、Opus 5.5 取代，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以，官方列為 Legacy；退役日本頁未載，以官方棄用頁為準 | | 該換到哪 | 現行世代是 Opus 5.6；中間各代見 o…",
+      "summary": "Opus 4.7 已是舊代：先後被 Opus 4.8、Opus 5、Opus 5.5 取代，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以，退役不早於 2027-04-16（官方棄用頁，2026-12-23 查證） | | 該換到哪 | 現行世代是 Opus 5.…",
       "latestHeadline": "Opus 4.7 已是舊代：先後被 Opus 4.8、Opus 5、Opus 5.5 取代，新專案請看 Opus 5.6。",
       "pageRole": "",
       "readerDomains": [
@@ -1857,7 +1857,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-11-30",
       "updateFreq": "",
       "parent": "",
-      "summary": "Opus 4.8 已是舊代：官方列為 Legacy、建議遷移，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 標準版可以，退役不早於 2027-05-28（官方模型總覽頁，2026-09-07 查證）。**fast mode 已於 2026-11-30 移除**，之後的…",
+      "summary": "Opus 4.8 已是舊代：官方列為 Legacy、建議遷移，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 標準版可以，退役不早於 2027-05-28（官方棄用頁，2026-12-23 複查）。**fast mode 已於 2026-11-30 移除**，之後的請求…",
       "latestHeadline": "Opus 4.8 fast mode 移除：GitHub Copilot 全體驗下架（GitHub Changelog）；官方 API 移除日同為 11-30",
       "pageRole": "",
       "readerDomains": [
@@ -1878,7 +1878,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
-      "summary": "Opus 5.5 已被 Opus 5.6 取代：新專案選 5.6，價格相同；還沒跑完 5.6 回歸的既有流程可以續用。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。是否改列 Legacy 官方未載（2026-12-22 查證）；退役不早於 2027-09-22 | | 該換到哪 | Opus…",
+      "summary": "Opus 5.5 已被 Opus 5.6 取代：新專案選 5.6，價格相同；還沒跑完 5.6 回歸的既有流程可以續用。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方棄用頁仍列為 Active，退役不早於 2027-09-22（2026-12-23 查證）；Enterprise 方案的 C…",
       "latestHeadline": "Anthropic 正式發布 Opus 5.6，確認 11-25 傳言的模型確實存在（Anthropic Changelog，2026-12-21）。",
       "pageRole": "",
       "readerDomains": [
@@ -1899,7 +1899,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
-      "summary": "新專案要用 Opus 就選 5.6；已上線的流程先跑完回歸再換，因為它有三項會讓現有程式出錯的變更。 | 你會問 | 答案 | |---|---| | 該不該用 | 新專案用；既有流程先跑回歸。試用判定：⏳ 剛發布、資料不足（2026-12-22 判定）| | 給誰用 | 幾小時沒人盯著的複雜工作：稽核大型程式碼庫、追…",
+      "summary": "新專案要用 Opus 就選 5.6，付費方案裡不用加價；但它有四類請求會被換到較舊的模型作答，既有流程也要先跑回歸再換。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃所有模型共用的週上限；官方沒公布倍率。API 輸入 $4／輸出 $20。見 #會怎麼吃額度 | | 拿到的是不是它…",
       "latestHeadline": "Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，稱可長時間少監督處理複雜工作；同日附資料保留預設與三項 API 行為變更，見「你現在拿到的是什麼」（Anthropic Changelog，2026-12-21）。",
       "pageRole": "",
       "readerDomains": [
@@ -1941,7 +1941,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-12-12",
       "updateFreq": "",
       "parent": "",
-      "summary": "Opus 5 已是舊代：官方列為 Legacy、建議遷移，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方標為 Active (legacy)，退役不早於 2027-07-24（官方 Opus 5 模型頁，2026-11-14 複查）| | 該換到哪 | 官方…",
+      "summary": "Opus 5 已是舊代：官方列為 Legacy、建議遷移，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方模型頁標為 Active (legacy)，退役不早於 2027-07-24（官方棄用頁，2026-12-23 複查） | | 該換到哪 | 現行世代 O…",
       "latestHeadline": "GitHub #77136 留言增至 143 則、反應增至 586 個（11-02 為 140／578）；自發文者 11-02 重開後持續累積，官方仍無新回應（GitHub Issue #77136，2026-12-12）。",
       "pageRole": "",
       "readerDomains": [
@@ -2150,7 +2150,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
-      "summary": "Sonnet 5.5 已被 Sonnet 5.6 取代：新專案選 5.6，價格相同；流程裡有關掉 thinking 的，換過去前要先改設定。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。是否改列 Legacy 官方未載（2026-12-22 查證）；退役不早於 2027-09-28 | | …",
+      "summary": "Sonnet 5.5 已被 Sonnet 5.6 取代：新專案選 5.6，價格相同；流程裡有關掉 thinking 的，換過去前要先改設定。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方棄用頁仍列為 Active，退役不早於 2027-09-28（2026-12-23 查證） | | 該…",
       "latestHeadline": "Anthropic 發布 Sonnet 5.6，與 Opus 5.6 同批上線；官方稱改進優於本頁模型、價格相同（Simon Willison 確認）。完整內容見 sonnet-5-6（Anthropic Changelog，2026-12-21）。",
       "pageRole": "",
       "readerDomains": [
@@ -2171,7 +2171,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
-      "summary": "日常開發的新專案選 Sonnet 5.6；流程裡有關掉 thinking 的，先改完設定再換，否則請求會回 400。 | 你會問 | 答案 | |---|---| | 該不該用 | 新專案用；既有流程先跑回歸。試用判定：⏳ 剛發布、資料不足（2026-12-22 判定）| | 給誰用 | 界定清楚的日常工作：修 bug…",
+      "summary": "日常開發的新專案選 Sonnet 5.6，付費方案裡不用加價；流程裡有關掉 thinking 的，先改完設定再換，否則請求會回 400。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃所有模型共用的週上限；官方沒公布倍率。API 輸入 $2／輸出 $10。見 #會怎麼吃額度 | |…",
       "latestHeadline": "Anthropic 發布 Claude Sonnet 5.6，與 Opus 5.6 同批上線；官方發布文以 Opus 5.6 為主，Sonnet 5.6 專屬定位與基準表未載（Anthropic Changelog，2026-12-21）。",
       "pageRole": "",
       "readerDomains": [
@@ -2213,7 +2213,7 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-09-28",
       "updateFreq": "",
       "parent": "",
-      "summary": "Sonnet 5 已是舊代：官方列為 Legacy，新專案請看 Sonnet 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方標為 Active (legacy)，退役不早於 2027-06-30（官方 model deprecations，2026-10-10 查證）| | 該換…",
+      "summary": "Sonnet 5 已是舊代：官方列為 Legacy，新專案請看 Sonnet 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方模型頁標為 Active (legacy)，退役不早於 2027-06-30（官方棄用頁，2026-12-23 複查） | | 該換到哪 | 現行世代 So…",
       "latestHeadline": "Sonnet 5 已是舊代：官方列為 Legacy，新專案請看 Sonnet 5.6。",
       "pageRole": "",
       "readerDomains": [
@@ -3327,7 +3327,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-04",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
@@ -5262,8 +5262,8 @@ window.WIKI_DATA = {
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
-      "summary": "**現行公開陣容：Fable 5.2 > Opus 5.6 > Sonnet 5.6 > Haiku 5.5。** Opus 5.6／Sonnet 5.6 於 2026-12-21 發布，官方稱改進優於前代、API 價格相同；前代 Opus 5.5／Sonnet 5.5 仍可呼叫，是否改列 Legacy 官方未載（20…",
-      "latestHeadline": "現行公開陣容：Fable 5.2 > Opus 5.6 > Sonnet 5.6 > Haiku 5.5。 Opus 5.6／Sonnet 5.6 於 2026-12-21 發布，官方稱改進優於前代、API 價格相同；前代 Opus 5.5／Sonnet 5.5 仍可呼叫，是否改列 Legacy 官方未載（2026-1",
+      "summary": "**先答大家最常問的三件事，再談規格。** 現行公開陣容是 Fable 5.2、Opus 5.6、Sonnet 5.6、Haiku 5.5；各款的爭議與歷史在各自的頁面，方案與計費細節在 pricing。 | 你會問 | 答案 | |---|---| | 額度為什麼燒這麼快 | 官方沒有公布各模型吃額度的倍率；週上限所…",
+      "latestHeadline": "先答大家最常問的三件事，再談規格。 現行公開陣容是 Fable 5.2、Opus 5.6、Sonnet 5.6、Haiku 5.5；各款的爭議與歷史在各自的頁面，方案與計費細節在 pricing。",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -5272,19 +5272,19 @@ window.WIKI_DATA = {
     {
       "id": "model-task-leaderboard",
       "pageType": "topic",
-      "name": "任務 × 跨家模型領先者週快照",
+      "name": "每個工作，現在哪個模型最強（跨家排行榜）",
       "entityType": "",
       "status": "ongoing",
       "domain": "🤖 模型",
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-08-05",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-24",
       "lastNewsUpdate": "2026-08-05",
       "updateFreq": "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）",
       "parent": "",
-      "summary": "**跨家模型的「誰強」到這一頁為止；跨工具（Codex CLI、OpenCode 這類 harness）本站目前答不了，原因見下方第一點**——本頁回答「做某類任務，目前哪家模型最強？」，按任務類型列出各活榜單的本週領先者快照，涵蓋跨家模型（OpenAI、Google、開源等）與非文字生成（畫圖、影片、語音）。每列標資…",
-      "latestHeadline": "跨家模型的「誰強」到這一頁為止；跨工具（Codex CLI、OpenCode 這類 harness）本站目前答不了，原因見下方第一點——本頁回答「做某類任務，目前哪家模型最強？」，按任務類型列出各活榜單的本週領先者快照，涵蓋跨家模型（OpenAI、Google、開源等）與非文字生成（畫圖、影片、語音）。每列標資料日期；",
+      "summary": "**沒有一個模型每項工作都第一。** 以 2026-12-24 的快照看：寫程式類裡，Claude 在解 issue 榜（廠商自報）與綜合指數（獨立實測）排第一，做網頁前端排第二，終端機操作與第二名同分；文件與文字類的第一名都不是 Claude；圖、影片、語音、音樂各榜上都沒有 Claude 家的模型。 這一頁回答「做…",
+      "latestHeadline": "沒有一個模型每項工作都第一。 以 2026-12-24 的快照看：寫程式類裡，Claude 在解 issue 榜（廠商自報）與綜合指數（獨立實測）排第一，做網頁前端排第二，終端機操作與第二名同分；文件與文字類的第一名都不是 Claude；圖、影片、語音、音樂各榜上都沒有 Claude 家的模型。",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -5331,6 +5331,27 @@ window.WIKI_DATA = {
       "pageRole": "",
       "readerDomains": [
         "🛠️ 工具/功能"
+      ]
+    },
+    {
+      "id": "other-models",
+      "pageType": "topic",
+      "name": "別家模型：用不用得到、怎麼跟 Claude 並用",
+      "entityType": "",
+      "status": "ongoing",
+      "domain": "🤖 模型",
+      "pill": "active",
+      "firstSeen": "",
+      "startDate": "2026-12-23",
+      "lastUpdated": "2026-12-23",
+      "lastNewsUpdate": "2026-12-22",
+      "updateFreq": "",
+      "parent": "",
+      "summary": "**想知道「這個工作誰最強」，請看 model-task-leaderboard；本頁不比強弱、不放分數與名次。** 本頁只回答排行榜答不了的兩件事：這款別家模型我用不用得到，以及怎麼跟 Claude 並用、Claude 被擋或掛掉時怎麼切過去。 | 你的情況 | 先知道這件事 | 往下看 | |---|---|---…",
+      "latestHeadline": "建立本頁，把「別家模型用不用得到、怎麼並用」從競品頁與社群頁彙整到一處。",
+      "pageRole": "",
+      "readerDomains": [
+        "🤖 模型"
       ]
     },
     {

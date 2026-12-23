@@ -44,11 +44,12 @@ Opus 4.8 已是舊代：官方列為 Legacy、建議遷移，新專案請看 [[e
 
 | 你會問 | 答案 |
 |---|---|
-| 還能不能用 | 標準版可以，退役不早於 2027-05-28（官方模型總覽頁，2026-09-07 查證）。**fast mode 已於 2026-11-30 移除**，之後的請求回錯誤、不會退回標準版 |
-| 該換到哪 | 官方建議遷移到 [[entities/opus-5\|Opus 5]]（2026-09-07 查證）；現行世代是 [[entities/opus-5-6\|Opus 5.6]] |
-| 多少錢 | 輸入 $5／輸出 $25（每百萬 token；見 [[entities/opus-5#你現在拿到的是什麼]] 的前代欄）|
-| 模型 ID | 本頁未載，以官方模型總覽頁為準 |
-| 你可能還會遇到它 | Fable 的安全分類器把攻擊性資安請求改派時，接手作答的就是 Opus 4.8，見 [[entities/fable-5#會擋你什麼]] |
+| 還能不能用 | 標準版可以，退役不早於 2027-05-28（官方棄用頁，2026-12-23 複查）。**fast mode 已於 2026-11-30 移除**，之後的請求回錯誤、不會退回標準版 |
+| 該換到哪 | 現行世代 [[entities/opus-5-6\|Opus 5.6]]；中間各代見 [[entities/opus-5-6#這一族的前幾代]] |
+| 換過去額度會怎樣 | 牌價由 $5／$25 降為 $4／$20；tokenizer 相同，同一段文字的 token 數不變。訂閱裡 Opus 5.6 是預設，不加價 |
+| 換過去行為會怎樣 | 每一代各有會出錯的變更，逐代見 [[entities/opus-5-5#你現在拿到的是什麼]] 與 [[entities/opus-5-6#你現在拿到的是什麼]] |
+| 沒選它也會遇到它 | 用 Fable 或 Opus 5 以後各代時，攻擊性資安類請求被標記會改由它作答。見 [[topics/model-comparison#現在到底是哪個模型在跑]] |
+| 模型 ID 與牌價 | `claude-opus-4-8`；輸入 $5／輸出 $25（每百萬 token） |
 
 - **fast mode 移除（2026-11-30）**：GitHub Copilot 在所有體驗（Chat、行內編輯、ask 與 agent 模式、程式碼補全）下架 Opus 4.8（fast）（[GitHub Changelog](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)）；官方 API 側的移除日同為 11-30，見 [[entities/pricing]]。
 - **推理退化回報（2026-11-24）**：GitHub Issue #68780 稱 Opus 4.8、5.0 即使 Max effort 推理仍明顯退化，43 則留言、35 個 👍，官方尚無回應；完整記錄見 [[entities/opus-5]]「歷史記錄」。

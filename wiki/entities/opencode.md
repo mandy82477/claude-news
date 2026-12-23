@@ -12,7 +12,7 @@ parent: null
 children: "['entities/opencode-archive']"
 page_role: "hub"
 days_since_news_subtree: 65
-inbound_links: 9
+inbound_links: 10
 attribution_count: 1
 attribution_last: "2026-10-19"
 top_source: "google-news"

@@ -355,7 +355,7 @@
     },
     {
       "id": "model-task-leaderboard",
-      "name": "任務 × 跨家模型領先者週快照",
+      "name": "每個工作，現在哪個模型最強（跨家排行榜）",
       "pageType": "topic"
     }
   ]

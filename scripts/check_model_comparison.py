@@ -8,9 +8,11 @@
 - `## 情境推薦` 表「建議」欄出現的每個模型名，都要是 `## 快速選型表` 第一欄的模型；
 - `### 換代的實付成本` 表第一欄的每個模型名同上；該格標「非可選項」的列（換代前基準線）放行，至多 1 列。
 
-- 選型表每一列連到的模型頁，`## 現況` 要有六列速答表（該不該用／給誰用／多少錢／模型 ID／
-  升上去會壞什麼／會擋你什麼），且「模型 ID」那一列要含選型表同一列的 model ID——讀者在
-  模型頁第一屏就要拿到這六個答案，兩頁的 ID 不得各說各話。
+- 選型表每一列連到的模型頁，`## 現況` 要有兩欄、至多七列的速答表，列名與順序照使用者實際在問的
+  （會怎麼吃額度／拿到的是不是它／怎麼確認與換回來／會擋什麼正當工作／有沒有變笨的回報／
+  該不該用、給誰用／模型 ID 與升級會壞什麼；2026-12-23 市調後改版），且最後一列要含選型表
+  同一列的 model ID——兩頁的 ID 不得各說各話。
+- 比較頁要有 `## 現在到底是哪個模型在跑`：「怎麼確認與換回來」全站只寫在那一節，各模型頁連過去。
 
 模型名＝「Fable／Opus／Sonnet／Haiku／Mythos＋版本號」。規則端：
 .claude/reporter-rules/models/pages.md E、I 條與「模型頁通用契約」。
@@ -28,7 +30,12 @@ SCENARIO = "## 情境推薦"
 COST = "### 換代的實付成本"
 BASELINE_MARK = "非可選項"
 STATUS = "## 現況"
-QUICK_ROWS = ("該不該用", "給誰用", "多少錢", "模型 ID", "升上去會壞什麼", "會擋你什麼")
+WHICH = "## 現在到底是哪個模型在跑"
+QUICK_ROWS = ("會怎麼吃額度", "拿到的是不是它", "怎麼確認與換回來", "會擋什麼正當工作",
+              "有沒有變笨的回報", "該不該用、給誰用", "模型 ID 與升級會壞什麼")
+ID_ROW = QUICK_ROWS[-1]
+CONFIRM_ROW = "怎麼確認與換回來"
+MAX_ROWS = 7
 LINK_RE = re.compile(r"\[\[(entities/[^\]|\\#]+)")
 ID_RE = re.compile(r"`(claude-[a-z0-9-]+)`")
 MODEL_RE = re.compile(r"(Fable|Opus|Sonnet|Haiku|Mythos)\s*(\d+(?:\.\d+)?)")
@@ -92,6 +99,8 @@ def check(text: str) -> tuple[bool, list[str]]:
                     msgs.append(f"  ❌ 成本表列了 {m}，它不在快速選型表——換成現行模型，或在該格標「{BASELINE_MARK}」當換代前基準線")
         if baselines > 1:
             msgs.append(f"  ❌ 成本表有 {baselines} 列標「{BASELINE_MARK}」，換代前基準線至多 1 列")
+    if not any(ln.strip() == WHICH for ln in lines):
+        msgs.append(f"  ❌ 找不到「{WHICH}」這一節——各模型頁的「{CONFIRM_ROW}」都連到它")
     return (not msgs), msgs
 
 
@@ -107,14 +116,22 @@ def selected_pages(text: str) -> list[tuple[str, str]]:
 
 
 def check_quick_answers(slug: str, model_id: str, page_text: str) -> list[str]:
-    """模型頁 `## 現況` 的速答表：六列都在，且「模型 ID」列含選型表的 ID。"""
+    """模型頁 `## 現況` 的速答表：兩欄、七列依序都在、不多於七列，ID 列含選型表的 ID，確認列連到比較頁。"""
     rows = first_table(page_text.splitlines(), STATUS)
     if rows is None:
         return [f"  ❌ {slug}：`{STATUS}` 底下沒有速答表（兩欄：你會問｜答案）"]
     by_q = {r[0]: (r[1] if len(r) > 1 else "") for r in rows}
     msgs = [f"  ❌ {slug}：速答表缺「{q}」這一列" for q in QUICK_ROWS if q not in by_q]
-    if "模型 ID" in by_q and model_id not in by_q["模型 ID"]:
-        msgs.append(f"  ❌ {slug}：速答表的模型 ID 不含選型表寫的 `{model_id}`——兩頁對齊成同一個值")
+    if not msgs and [r[0] for r in rows if r[0] in QUICK_ROWS] != list(QUICK_ROWS):
+        msgs.append(f"  ❌ {slug}：速答表列序不對——照 {'／'.join(QUICK_ROWS)} 排")
+    if len(rows) > MAX_ROWS:
+        msgs.append(f"  ❌ {slug}：速答表有 {len(rows)} 列，至多 {MAX_ROWS} 列")
+    if any(len(r) != 2 for r in rows):
+        msgs.append(f"  ❌ {slug}：速答表只能兩欄（你會問｜答案）")
+    if ID_ROW in by_q and model_id not in by_q[ID_ROW]:
+        msgs.append(f"  ❌ {slug}：速答表「{ID_ROW}」列不含選型表寫的 `{model_id}`——兩頁對齊成同一個值")
+    if CONFIRM_ROW in by_q and "model-comparison#" + WHICH[3:] not in by_q[CONFIRM_ROW]:
+        msgs.append(f"  ❌ {slug}：「{CONFIRM_ROW}」列要連到 [[topics/model-comparison#{WHICH[3:]}]]，不在各頁重抄")
     return msgs
 
 

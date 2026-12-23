@@ -38,3 +38,8 @@
 - **刪除的條文**：E 條的 60 天待補期限、凍結區與到期複查一行指令（`## 2026-07 世代對照` 整節已刪，不必等 2027-03-04）；J 條的世代對照與外部榜單兩行；opus-5 `## 這些數字是誰量的` 導言兩條；`table_census.py` 認標題機制詞的註記（通用契約不帶頁面 slug，該普查對模型頁會回「無機制」，它是診斷不是閘）。
 - **`daily.md` 負責頁表**：原列 opus-4-8、opus-4-7、sonnet-5，改成現行／Mythos／前代與 Legacy 三組，換代當天搬列。
 - **未動、要主編處理**：`.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5l 仍指名「entities/opus-5 的兩張表」與 fable-5、opus-5 兩頁；`## 外部評測榜單` 與 `## 時序（陣容變化）` 兩個標題因 registry 同步對與日報錨點連入而保留，底下各只剩一句去向。
+
+## 2026-12-24（依使用者實際在問的問題改版）
+
+市面調查（GitHub issue 與本站近 30 天社群標題）顯示使用者對 Claude 模型問的是額度、是否被換成別款、現在哪款在跑、為何被擋，不是誰比較強；使用者另指示要「每個工作的模型排行榜」。模型頁速答表改七列，列名與列序由 `scripts/check_model_comparison.py` 檢查，規則不再逐字列。新增 `wiki/topics/other-models.md` 的條文（排行榜的配角，不放分數與名次）。`.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5b 改成三欄主表加各工作小節，並要求每週回報 Claude 家最好的那款排第幾。兩位提案者原先收斂出的「價格層級對位」「差距走勢」「在各家排第幾」「何時到期放第一屏」因調查找不到使用者在問而不採用。
+
