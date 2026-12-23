@@ -186,15 +186,29 @@ def _fetch_hn_highscore(cutoff: int) -> list[FeedItem]:
     return out
 
 
+def all_queries() -> list[tuple]:
+    """固定查詢＋現行模型的「家族 版本」（如 Opus 5.6）。HN 標題常不帶 Claude／Anthropic，
+    只寫模型名；版本號由 wiki 現有模型頁長出來（見 news_aggregator.watch_terms），換代自動跟上。
+    只比對標題、門檻同一般 story。"""
+    try:
+        from news_aggregator.watch_terms import model_version_terms
+        extra = [(t, "story", 10, 10, True) for t in model_version_terms()]
+    except Exception as e:  # noqa: BLE001
+        logger.warning("HackerNews: 模型版本查詢詞讀取失敗，只用固定查詢：%s", e)
+        extra = []
+    return _QUERIES + extra
+
+
 class HackerNews(BaseSource):
     def fetch(self) -> list[FeedItem]:
         try:
             cutoff = int(time.time()) - (_cfg.LOOKBACK_HOURS * 3600)
             items: list[FeedItem] = []
-            with ThreadPoolExecutor(max_workers=len(_QUERIES)) as pool:
+            queries = all_queries()
+            with ThreadPoolExecutor(max_workers=len(queries)) as pool:
                 futures = [
                     pool.submit(_fetch_hn_query, term, tags, hits, min_score, cutoff, title_only)
-                    for term, tags, hits, min_score, title_only in _QUERIES
+                    for term, tags, hits, min_score, title_only in queries
                 ]
                 for fut in as_completed(futures):
                     items.extend(fut.result())

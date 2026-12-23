@@ -20,7 +20,22 @@ QUERIES = [
     "Anthropic Claude",
     "Claude API",
     "MCP server Anthropic",
+    # 持股讀者要的：股價、財報、估值。公司名加股票用語，避免撈到螞蟻（ant）相關雜訊。
+    "Anthropic stock",
+    "Anthropic shares earnings",
 ]
+
+
+def all_queries() -> list[str]:
+    """固定查詢＋從 wiki 現有產品頁長出來的查詢（見 news_aggregator.watch_terms）。
+    wiki 讀不到時退回固定查詢，不讓抓料因此失敗。"""
+    try:
+        from news_aggregator.watch_terms import google_news_queries
+        extra = google_news_queries()
+    except Exception as e:  # noqa: BLE001
+        logger.warning("GoogleNews: 產品線查詢詞讀取失敗，只用固定查詢：%s", e)
+        extra = []
+    return QUERIES + [q for q in extra if q not in QUERIES]
 
 _URL_RESOLVE_WORKERS = 8
 _TAG_RE = _re.compile(r"<[^>]*>|<[^>]*$")  # 含未閉合的半截標籤（截斷後常見）
@@ -116,8 +131,9 @@ class GoogleNews(BaseSource):
         try:
             cutoff = datetime.now(tz=timezone.utc) - timedelta(hours=_cfg.LOOKBACK_HOURS)
             items: list[FeedItem] = []
-            with ThreadPoolExecutor(max_workers=len(QUERIES)) as pool:
-                futures = [pool.submit(_fetch_google_query, q, cutoff) for q in QUERIES]
+            queries = all_queries()
+            with ThreadPoolExecutor(max_workers=len(queries)) as pool:
+                futures = [pool.submit(_fetch_google_query, q, cutoff) for q in queries]
                 for fut in as_completed(futures):
                     items.extend(fut.result())
             resolved = _resolve_items(items)

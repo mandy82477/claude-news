@@ -61,10 +61,21 @@
         "competitor",
         "openai"
       ],
-      "status": "probation",
-      "notes": "OpenAI 官方新聞／發布（含模型、產品、企業案例）。2026-09-12 實測：可抓、近 30 天 62 則。觀察一個月，看 competitor-landscape 時序是否被非編碼工具條目塞滿再決定開專頁。帶 topic：不套關鍵字預過濾，每次至多 3 則進專頁雷達候選，由日報步驟判「對用 Claude 的人有沒有衝擊」，無衝擊不寫",
+      "status": "active",
+      "notes": "OpenAI 官方新聞／發布（含模型、產品、企業案例）。試用期結論：留下來，但加關鍵字預篩——三個月下來多數條目對用 Claude 的人沒有影響（Copilot Changelog 貢獻 82 條被標「非編碼工具」的時序），預篩只留模型、agent、API、定價、寫程式相關。每次至多 3 則進對手雷達候選",
       "topic": "competitor-landscape",
-      "max_items": 3
+      "max_items": 3,
+      "keywords": [
+        "codex",
+        "gpt-",
+        "api",
+        "agent",
+        "developer",
+        "pricing",
+        "coding",
+        "model",
+        "enterprise"
+      ]
     },
     {
       "slug": "deepmind-blog",
@@ -76,10 +87,18 @@
         "competitor",
         "google"
       ],
-      "status": "probation",
-      "notes": "DeepMind 官方部落格（模型與研究發布）。2026-09-12 實測：可抓、近 30 天 10 則。Gemini 產品線另有 blog.google/products/gemini/rss/ 可抓，本次未加。帶 topic：不套關鍵字預過濾，每次至多 3 則進專頁雷達候選，由日報步驟判「對用 Claude 的人有沒有衝擊」，無衝擊不寫",
+      "status": "active",
+      "notes": "DeepMind 官方部落格（模型與研究發布）。試用期結論：留下來，但加關鍵字預篩——三個月下來多數條目對用 Claude 的人沒有影響（Copilot Changelog 貢獻 82 條被標「非編碼工具」的時序），預篩只留模型、agent、API、定價、寫程式相關。每次至多 3 則進對手雷達候選",
       "topic": "competitor-landscape",
-      "max_items": 3
+      "max_items": 3,
+      "keywords": [
+        "gemini",
+        "model",
+        "coding",
+        "agent",
+        "api",
+        "benchmark"
+      ]
     },
     {
       "slug": "meta-newsroom",
@@ -91,10 +110,19 @@
         "competitor",
         "meta"
       ],
-      "status": "probation",
-      "notes": "Meta 官方新聞室（AI 產品發布走這裡，如 Muse）。ai.meta.com/blog 無 RSS（實測 404），以新聞室替代。2026-09-12 實測：可抓、近 30 天 10 則。帶 topic：不套關鍵字預過濾，每次至多 3 則進專頁雷達候選，由日報步驟判「對用 Claude 的人有沒有衝擊」，無衝擊不寫",
+      "status": "active",
+      "notes": "Meta 官方新聞室（AI 產品發布走這裡，如 Muse）。ai.meta.com/blog 無 RSS（實測 404），以新聞室替代。試用期結論：留下來，但加關鍵字預篩——三個月下來多數條目對用 Claude 的人沒有影響（Copilot Changelog 貢獻 82 條被標「非編碼工具」的時序），預篩只留模型、agent、API、定價、寫程式相關。每次至多 3 則進對手雷達候選",
       "topic": "competitor-landscape",
-      "max_items": 3
+      "max_items": 3,
+      "keywords": [
+        "muse",
+        "model",
+        "coding",
+        "agent",
+        "llama",
+        "api",
+        "developer"
+      ]
     },
     {
       "slug": "microsoft-foundry",
@@ -120,10 +148,22 @@
         "microsoft",
         "coding-tool"
       ],
-      "status": "probation",
-      "notes": "GitHub（Microsoft）Copilot 官方 changelog，Claude Code 的直接競品迭代。2026-09-12 實測：可抓、近 30 天 10 則。帶 topic：不套關鍵字預過濾，每次至多 3 則進專頁雷達候選，由日報步驟判「對用 Claude 的人有沒有衝擊」，無衝擊不寫",
+      "status": "active",
+      "notes": "GitHub（Microsoft）Copilot 官方 changelog，Claude Code 的直接競品迭代。試用期結論：留下來，但加關鍵字預篩——三個月下來多數條目對用 Claude 的人沒有影響（Copilot Changelog 貢獻 82 條被標「非編碼工具」的時序），預篩只留模型、agent、API、定價、寫程式相關。每次至多 3 則進對手雷達候選",
       "topic": "competitor-landscape",
-      "max_items": 3
+      "max_items": 3,
+      "keywords": [
+        "agent",
+        "model",
+        "coding agent",
+        "cli",
+        "pricing",
+        "premium request",
+        "claude",
+        "mcp",
+        "code review",
+        "autonomous"
+      ]
     }
   ]
 }
