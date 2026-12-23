@@ -2128,3 +2128,6 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Tue 2026/12/22 13:18:16.00] build_web FAILED - pushing news/wiki only
 [Tue 2026/12/22 13:18:16.00] Single push done (news + wiki; web build skipped)
 [Tue 2026/12/22 13:18:16.00] === Pipeline complete (agent) ===
+[cloud daily-news-pipeline-cloud STARTED 2026-12-22T22:07:37Z]
+[週二 2026/12/22 22:07:37.00] Step 0b 冪等閘：news/2026-12-22.md 已存在（12:07 UTC 第一班已完成 digest+wiki ingest，commit 0fd516d/0ad0f59；該班 web build 原因既有回歸測試失敗被擋，僅推送 news+wiki；隨後 13:49 UTC 有本機/週報 session 補跑 web rebuild，commit 278a79d，已補上 12-21、12-22 兩天網站與 W51 重寫，線上網站已是最新），非 backfill 模式，本班（22:07 UTC，本日第三班，排程 12/17/22 UTC）中止不重跑
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-22T22:07:37Z] TARGET_DATE=2026-12-22 reason=digest_already_exists: news/2026-12-22.md 已由本日第一班（12:07 UTC）完成 digest+wiki ingest（commit 0fd516d/0ad0f59），web build 經本機/週報 session 於 13:49 UTC 補跑（commit 278a79d）已上站，線上網站為 2026-12-22 最新版；本班 Step 0b 冪等閘中止，不重跑 digest/wiki/web
