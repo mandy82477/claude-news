@@ -2145,3 +2145,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週三 2026/12/23 13:06:10.00] Step 4 Web 建置 OK
 [週三 2026/12/23 13:06:10.00] Single push done (news + wiki + web)，push 第一次被拒（non-fast-forward，遠端有另一筆來源改動 PR #19），pull --rebase 後重推成功，無衝突
 [週三 2026/12/23 13:06:10.00] === Pipeline complete (agent) ===
+[cloud daily-news-pipeline-cloud STARTED 2026-12-23T17:07:26Z]
