@@ -2149,3 +2149,5 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週四 2026/12/24 01:07:52.00] Step 0b 冪等閘：news/2026-12-23.md 已存在（12:07 UTC 第一班已完成完整 pipeline：digest+wiki ingest+web build 全數 OK，commit 見上方 12:07 UTC 區段，單一 push 成功，線上網站已是 2026-12-23 最新版），非 backfill 模式，本班（17:07 UTC，本日第二班，排程 12/17/22 UTC）中止不重跑
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-23T17:07:52Z] TARGET_DATE=2026-12-23 reason=digest_already_exists: news/2026-12-23.md 已由本日第一班（12:07 UTC）完成 digest+wiki ingest+web build（全數 OK，單一 push 成功），線上網站為 2026-12-23 最新版；本班 Step 0b 冪等閘中止，不重跑 digest/wiki/web
 [cloud daily-news-pipeline-cloud STARTED 2026-12-23T22:07:42Z]
+[週四 2026/12/24 06:07:42.00] Step 0b 冪等閘：news/2026-12-23.md 已存在（12:07 UTC 第一班已完成完整 pipeline：digest+wiki ingest+web build 全數 OK，單一 push 成功；17:07 UTC 第二班已撞閘中止；線上網站已是 2026-12-23 最新版），非 backfill 模式，本班（22:07 UTC，本日第三班，排程 12/17/22 UTC）中止不重跑
+[cloud daily-news-pipeline-cloud ABORTED 2026-12-23T22:07:42Z] TARGET_DATE=2026-12-23 reason=digest_already_exists: news/2026-12-23.md 已由本日第一班（12:07 UTC）完成 digest+wiki ingest+web build（全數 OK，單一 push 成功），第二班（17:07 UTC）已撞 Step 0b 冪等閘中止；線上網站為 2026-12-23 最新版；本班 Step 0b 冪等閘中止，不重跑 digest/wiki/web
