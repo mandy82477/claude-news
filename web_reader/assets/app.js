@@ -1452,12 +1452,6 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
       || today;
     const subEl = $('#wiki-sub');
     if (subEl) subEl.textContent = `最後更新：${lastUpdated} · 共 ${totalPages} 個頁面`;
-    // 任務入口：wiki/index.md 的「我想……｜去哪」表（#/wiki/index）。放在清單與卡片之上，
-    // 讓帶著一件事來的讀者不必先猜頁名。
-    if (subEl && !$('#wiki-task-entry')) {
-      subEl.insertAdjacentHTML('afterend',
-        `<a id="wiki-task-entry" class="wiki-task-entry" href="${esc(routeHash({ view: 'page', id: 'index' }))}"><span class="wiki-task-entry__t">我想做什麼 → 去哪</span><span class="wiki-task-entry__d">照你要做的事找頁面，不必先知道頁名</span><span class="wiki-task-entry__arrow" aria-hidden="true">→</span></a>`);
-    }
 
     // Populate radar card last-updated label
     const radarMeta = $('#radar-card-updated');

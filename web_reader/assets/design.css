@@ -753,17 +753,6 @@ code {
   border-top: 1px solid var(--border-1);
 }
 .wiki__sub b { color: var(--ink-1); font-weight: var(--fw-medium); }
-/* Wiki 分頁任務入口（→ #/wiki/index）：hairline 框＋ochre 左線，同 pinned card 語彙 */
-.wiki-task-entry {
-  display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px;
-  margin: -14px 0 18px; padding: 14px 16px;
-  border: 1px solid var(--border-2); border-left: 2px solid var(--ochre-7); border-radius: 2px;
-  text-decoration: none; color: var(--ink-1);
-}
-.wiki-task-entry:hover, .wiki-task-entry:focus { background: var(--bg-1); border-color: var(--border-strong); border-left-color: var(--ochre-9); }
-.wiki-task-entry__t { font-family: var(--font-sans); font-size: var(--fs-body); font-weight: var(--fw-medium); color: var(--ochre-9); }
-.wiki-task-entry__d { font-family: var(--font-cjk); font-size: var(--fs-small); color: var(--ink-2); flex: 1 1 12em; min-width: 0; }
-.wiki-task-entry__arrow { color: var(--ochre-9); margin-left: auto; }
 .wiki__section-h {
   font-family: var(--font-body);
   font-size: var(--fs-small); font-weight: var(--fw-medium);
