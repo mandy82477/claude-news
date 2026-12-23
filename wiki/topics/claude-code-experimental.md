@@ -13,7 +13,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 1
-inbound_links: 36
+inbound_links: 37
 attribution_count: 62
 attribution_last: "2026-12-22"
 top_source: "build-flags"

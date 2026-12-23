@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 1
-inbound_links: 0
+inbound_links: 1
 attribution_count: 3
 attribution_last: "2026-12-22"
 top_source: "topic-watch"

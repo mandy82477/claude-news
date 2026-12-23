@@ -4,18 +4,18 @@ kind: "entity"
 type: "feature"
 status: "beta（Code Review 正式版；PR Steward 與 Claude Approvals 公開測試版）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-12"
-last_news_update: "2026-12-12"
+last_updated: "2026-12-23"
+last_news_update: "2026-12-23"
 status_main: "beta"
 matrix_role: "功能"
-days_since_news: 11
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 11
+days_since_news_subtree: 0
 inbound_links: 4
-attribution_count: 1
-attribution_last: "2026-12-12"
+attribution_count: 2
+attribution_last: "2026-12-23"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0

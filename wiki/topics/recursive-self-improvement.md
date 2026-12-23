@@ -10,7 +10,7 @@ days_since_news: 1
 parent: null
 children: "['topics/claude-research-use-restrictions', 'topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 40
 attribution_count: 82
 attribution_last: "2026-11-27"

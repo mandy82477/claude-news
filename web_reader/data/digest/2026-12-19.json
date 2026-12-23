@@ -624,11 +624,6 @@
       "pageType": "entity"
     },
     {
-      "id": "ai-agent-safety-injection-defense",
-      "name": "別家 agent 怎麼中招、提示注入怎麼防",
-      "pageType": "topic"
-    },
-    {
       "id": "market-lessons",
       "name": "投資判讀教材（週更）",
       "pageType": "topic"

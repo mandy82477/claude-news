@@ -564,31 +564,6 @@
   "preview": "Anthropic 發布 Claude Opus 5.6 與 Claude Sonnet 5.6：Opus 5.6 可長時間少監督處理複雜工作（如稽核大型程式碼庫、追查故障根因），兩款模型同步附上新系統卡與更嚴格的安全防護，並以與前代相同的 API 價格推出",
   "sedimentedToday": [
     {
-      "id": "boris-cherny",
-      "name": "Boris Cherny",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code-features",
-      "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code-releases",
-      "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-duet",
       "name": "Claude Duet",
       "pageType": "entity"
@@ -609,18 +584,8 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing-history",
-      "name": "Anthropic 計費沿革：價格、方案與促銷怎麼變過來",
-      "pageType": "entity"
-    },
-    {
       "id": "pricing-incidents",
       "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
-      "pageType": "entity"
-    },
-    {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
       "pageType": "entity"
     },
     {
@@ -632,16 +597,6 @@
       "id": "sonnet-5-6",
       "name": "Claude Sonnet 5.6",
       "pageType": "entity"
-    },
-    {
-      "id": "ai-agent-safety-cyber",
-      "name": "模型網攻能力、濫用與防守方放行",
-      "pageType": "topic"
-    },
-    {
-      "id": "ai-agent-safety",
-      "name": "AI Agent 安全與可靠性",
-      "pageType": "topic"
     },
     {
       "id": "anthropic-business-risks",
@@ -659,28 +614,8 @@
       "pageType": "topic"
     },
     {
-      "id": "claude-research-use-restrictions",
-      "name": "Claude 用於 AI 研究的限制",
-      "pageType": "topic"
-    },
-    {
       "id": "code-quality-decline",
       "name": "Claude Code 效能退步事件",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-cost",
-      "name": "社群做法：token、成本與模型路由",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-integrations",
-      "name": "社群做法：MCP、plugin 與外部工具整合",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
       "pageType": "topic"
     },
     {
@@ -706,11 +641,6 @@
     {
       "id": "rsi-warnings-reactions",
       "name": "AI 自我改進的示警與各方反應",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

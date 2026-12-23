@@ -424,11 +424,6 @@
   "preview": "OpenAI 今天發布新一代旗艦模型 GPT‑6.3 Astra，主打 agentic coding 與長時間執行任務，並已同步上線 GitHub Copilot；獨立觀察者 Simon Willison 引述 OpenAI 自家公布的 Terminal-Bench 4.1 跑分，稱 GPT‑6.3 Astra 分數高",
   "sedimentedToday": [
     {
-      "id": "claude-ship",
-      "name": "Claude Ship",
-      "pageType": "entity"
-    },
-    {
       "id": "opus-5",
       "name": "Claude Opus 5",
       "pageType": "entity"

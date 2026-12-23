@@ -4,14 +4,14 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-22"
-last_news_update: "2026-12-22"
+last_updated: "2026-12-23"
+last_news_update: "2026-12-23"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: "entities/pricing"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 9
 attribution_count: 19
 attribution_last: "2026-12-22"

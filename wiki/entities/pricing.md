@@ -4,17 +4,17 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-22"
-last_news_update: "2026-12-22"
+last_updated: "2026-12-23"
+last_news_update: "2026-12-23"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 215
-attribution_count: 202
-attribution_last: "2026-12-22"
+attribution_count: 205
+attribution_last: "2026-12-23"
 top_source: "google-news"
 pending_count: 4
 pending_overdue: 0
