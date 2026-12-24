@@ -7065,7 +7065,7 @@
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 1607,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.ycombinator.com/item?id=51017485": {
     "first_emitted": "2026-12-23",
@@ -7576,580 +7576,580 @@
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/nexu-io/opentv": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 2410,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/crawlseo/crawlseo": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 754,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/pardnchiu/Agenvoy": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 746,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 585,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.ycombinator.com/item?id=51027707": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 540,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/zhuyansen/agent-skills-hub": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 537,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://micjm.com/blog/opus-5.6-most-condescending": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 481,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/erfanzar/inferrax": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 321,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/erfanzar/inferrex": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 321,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.ycombinator.com/item?id=51025030": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 254,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/hminhphi/kicad-pcb-workflow": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 173,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 137,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 118,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 98,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.ycombinator.com/item?id=51028412": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 53,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://www.anthropic.com/research/oss-scanner-dec-2026": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 49,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/anthropics/claude-code/issues/30873#6128aaceaa4de68c": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 38,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://compilecad.com/claude-3d-builds": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 35,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 23,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://twitter.com/choblin29/status/2135375741286338975": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 22,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://twitter.com/bgurley/status/2135557879604343046": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 17,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://x.com/saprmarks/status/2135505055453478912": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 12,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://wikimile.com": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 5,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://halflight.zindex.co.uk?from=hn": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 3,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/guigulaoshi/catbox": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 3,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://gametape.morphik.ai": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 3,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.ycombinator.com/item?id=51024341": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 3,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/marciocadev/trama": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 2,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/memrohq/memro": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 2,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://claude.ai/customize/plugins/id/3a9c4254-eab6-4eef-b193-2da9209f1d1e%40anthropic-plugin-directory": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 1,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://krshs90.github.io/rattle-guard": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 1,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzV3cGhUcEFtZ2JjQzA3THNNQ0FRLWJacURjRnlISjR6THkyYTU4b1hkaFlZd1VSMC0xdFRNZWRpVE1YMW5CR3JsOFNMb0xiWEtTSTZNN3BXN014VURRcGc2RlVSR2hZODVuREp0S2YtRUhVZ3Nkb0RtaDZNMWhPSHNVZTRaSlpITDhLMDJZeGtESkVhV1NSTkNnTHdMX3VxemcxUVB3?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlBOZFQ4TjFlQkJKbzVlc0VfTFpkVmxHdWNBckVUVzl6eVZJUy1LekdUX2VzY1huSlZOaHpNNjFSUWh6eHhtcm9UOEQydFVZMkNJOW91QS1NYVNmUHNWVmxKcXZ2QVdaSk5mMzJCREdHaFdnOGNRREE2SVhxb1BpMVZjcEE0MENwU09RcWl1SFNJRVpua1VPaDhn?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZy14WmhNUS1sbEF4anUtZktJRzJjWkVrMEpURmFBUTY4dXZOdjFPTTd0M3JSYlpJdzUzT3JOY0pzTFRyMHBtV2VIYUg2amZUMzhEdllpRGQxZEVzbGstdTdLQl8tTUtkZzNhWms0Y2NuZXBPTUl5SUJhc3lObVBwQU01TlZSdHo3ekNleHQtRlRRZDQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb1Nxa2VFLXpJSU8yUFU4QkRWMUliV0xMajJzb1M4Ynd5WlpNZmN6aDFlaWhLaEFjRWlMZlozVEhkcEhhUXZsdHNSekk1c08xbWVwR2pxRVdHMmVQaHJxeTRYQkc3cmtqZk9DUmJNVUlpMFo2OXp4ZHBzMVJYaHUxWVZjbFFROGM?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NYklXem4zdFhQSFU2RHpGVkJoWHVWcWtReU1IYU1EWWkyVkFPUnZrUHY1QWJMa2JNSS1jVFp5VHRLMmk4aVllbENPeTlMaUt1bEgw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wR2NPanh5aE9obElheTQ1c1pVSERfeEV5U18xeU5DV1MxeEVhUWpLRHA3SXFZMUI5Ukg1d0F0R2dWZnRXN2djRS1rcnVURTI1eXJaM0JqdXZoVkpmR3JWc0Z0ZTFja1RjOTVsbjgxZjRVRDQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEUG9LSWJJeFBvQXlUVUlzVWRZNjRHV1c0RzI1MWJIOUlyVTM5czJwNzMzT0hDX0tPenR4eXBsVUt6bFVLWW1aTmJFRkU5Sk1NV2c?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHFNYmwtVnU3Rzk3M0ZuajJRSWIyYmhxTEZvMmZscHVoUFlGT0ZOQjhCRGRHaHBJd3hvUnNXWGxNR3owUU9GTWNqd0JJYTAzaWROUUFrWFBMQUhocG9ja195S1VMcWFFVm5JanM3a19DZlprTjF5ZFo4eHBUaElmdUZ2ZVh3b1dwUmtaaVhId29ZcHA1a3FmbHVGMHQ2aWdOTEdJV2tGVmlteDNRbHg1UEZQZzVxM3JVQ0NHcWgyMHBmbVpKUXZDMUdzTQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMlZyaG9PTlpMM1hXQ0ttei1RSlR1LU5XdUhlVWRsdzVTY2lQSC1FYmdrWTluLVpGUmI2VFFSSV9CUmZPUEphcF9ub0JYemZsbFNFMmNMQVgtUEQ0VHNOOGczMXdvcnZOTDJ3Zm9TaDhZQzN1c193?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjb2daaXU0M1pVbHlTb3RMUkR1VXRXRzNMVk9Dbi01RVdVdWFjMWEzOTVlb05zc2J5WEM3ajhXLW9taDRpS1VmeHI1anlrcFhkV1BV?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2aXJsanVKeHl6eTB0Z3ljUWJTZWZWa29TaGVNVG1WcTY4VkFoM0RsbFUyb2lycDduR2dldFAwZ0FDVmk3QURHRW12YzB5Wm9fNFVVaWVfLVhuWmRnWDEzNzlsZHRFdGc?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU0RONnpURWUxOEVTYVFDblJJS0xCR0RJUFVERXJNb1B3X1duMnMzcFpKYUQ5YkdabU90enBZYzJmZEpuTmJEaVFFd082aUNyaDRRMWFOcG5hcm50TEhmc1hIOTMyaXBlOHJSTm5HemhVeElkaGpIVlBNRzJzVkNaSWVCeVdxTmF6UTEwVldvRjhBOWhnYzJsajRLQ1RIeVRLT21HbE9BdXAxVEVnSE9sZGtOM2dxS2tfZ0N6WnhxdThDaklDYW83WWdjcXJXcXNNRVdtQ24tV1BCU3pDV2lzSg?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FNE1sd29FNjZVbzlodEZEU0dGSU45UEU1U0ZoV0tlSWNaOFZFbnpDNzV6UXlLdXZjZWtvSEZHYm44Xy1QdUIweEtrRVBtaXNlSHhKYm9GWVVNaUdMOGt5UDJBVmRWenNoSV9fRWpYXzUyU0hxb2c?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2lPOGdqdWFBQXRpWk1ON3MwNWFWcm45ZGlOV3hNRWZCWF9GUExtZHhsMEZ1djhscmlPMkZKWjFZQmtwTG4waElKanJUTDlTaVYxQ3JTcVhKVjVISHF5VURjcmlCeTM2VDNVeFNXNkh5WXpoUm1NX0tfVm9MRVlXcGlRWFpxaDZ3THNVV3hRcE5OMEgxWDRNbWd0QVE3bnUzS1ZkX3RfcldWdFo4V2xQOVVFX2lGWmtYUHVMazFzSHZtdmPSAcgBQVVfeXFMT2NhUzNXNHNFYUhYWVRRekJTYnBaSjFjUjhWOTMxX3RDUzZKT0tnS1l3ZFBGeWZ4WmRiM0M5NnhhZ3daZEZva1VfLWxMdUc0Q1VRTlV0ZGNyYU9CZEFTY1FWWjBFVlNFR3l2UUVOWkROVWtRQ1FLbm12NGlCYVV1NUZWVGdTQ3pRNWhmT3ZDNFh4TmNNZzZnc0FSc3JaTWlrVVZOa0J6T0xkaVNGYVhhR3J6NkxxdG1qeUFpVE9CMHJlTHprWjR1LWw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGNuSC1IMHhCcy1KdkplekRGT1JaQzVTUFc4amtxQ0lyUVhSbHNtOEVwNnE4RHJZZGFzRWF1Yk5lUEZIOWlmVVcyT1haQ0pzTGo4ZGx6MHNqVXZSS2xWMWItcHlJUUc1QzFnRHJMSTk4Q3c3S0NYQ1VhVHpVUmU1SXlrdXVMaFVW?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmpsdjdEanA1dWJkalNBZzc1MUdySDJpTE84ZWpDNDc3aVh0LVNGTDc2Z3M4TzlXOVNlS0d1Zm1WRXREQTByV2ZkY1UwMXR5dHBVZE9MWHdXSHZKYW9WOTBEMVhodDJfczlBbGdONkpqY3FMcV93WjBkYTByazE4X3ZlYUZzMG00VDV2bUhWYjE3UFk0c2pJek96LWViMThKcl9qcUFoYmJGZw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0g1Mk10UUotaHk5T2xWcVpWX1liMnJaRGxlUC1vWXRDMk5aeVNVUUFEYlA5X2RpS1JnVm1CSnRSeEoyRkFTTERhUGdDb19yVGJDdVBRVXRrZTJSaWd6T3d2bXRWQjZaSTdmSmpwRmZmY3hlaU1vRGtJU244WVRIc1dxOUE2ZUdMakpXRE9LaXRSNkg0WlFVc3Uyc052a0J2Y05CVFlmMzZGV3pTZWZpdkxNbzItczJZd0NLUFczcjVxa3phdnJ1Q0RSNWo4eF9oT2I5cEwwLXpkMWp0?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2F6cWs0cFlVRWZsWEFzWkxINHZGSGJEcGswUDJLbm1CM0lyYTZyX05PUWd5endIY0RUaDFfbldhU1F0RGJpaElFc2FxeEw2R3BmeFRXU1RCQ1NKLXRPam9QWGpneVR5aTdKeTBEQW9yNWk0cVY0T0VYOGdLdDF3ZE1tRDJOV1I2NG0zRXNEQWNGR2JTLXVodXZ0UEY?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQjJLTE9URHVHLWJ6M0FRbEFCcThsNFRiWF9DODY5a013QUEzN2E3RVpkdHpSSlFhTEZxUEpvMHh4ZURyMzlMTWFHOEJPcTd3Q3F0UFNRbHZwSS1LV3lSNWtDR2xWMDhZT3ZxX1dIZmdSRHhZb2FuZndPWEtMRTlSSA?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1hRNzR3SUxfeUhuZ3JfcF9DS1llcUQ5R3gtYVVWOS0yLUJDZmVxTktEdE1QLWRPVElGd1ByU0ZSUHFrbkFfOEtlS2lyTXFTN2FzSkZXekQwTTZMQVl6eVBkdkVaYTdkSGhsMmY1ZDhYZ3hnN0E3ay1uSk5EUl8tYTVmTWFlUU9nMG1SVTE1ZUdQOFFiUG9Hd0FHU0lvbXphRXoyX2gtM0R3dG8zd1MyNjZ5c1RPQQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFVWT3pDQ01ZODJZTktweHFaZ00xUlRLUzh1THp0Y1FhSjlkZjFWcVZEc3B1WFhaMkxHcVA4MWdEYThFSU8yakVyTWxvc0FISlNiMVBncVctb2tsYVJRQW1LQnA2cWxOZEJqcFlndnl3ZG1RbWkwV2lsUFE0OHNxMWlSWDdaTmVlaXVyS3VBU181X01H?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNWstbmdBdjJxSjZoYzhNOE13UmN3cWh1YTAtM0xCUVU3NGdrSk9oUGlxc1lmT2JJd2JyTjhlX2dqREhPYlUwU0Yxc2VsVVVIMTRHUk9sT1BZOGVGeS1Ra0RMNjRibGxJNGE3ejFBYm9wOEcydG1zeTNyZThYekF3YzBpcExLNFlTV29yYzM0eTAwVTg4QzRXWkxBSy1vaGZjM0pVMjNKVDF6M3pxTEVyYzVFQU9jOU0?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjRxM1JJejAtYnBRRTlHdmYwSV9EWWpjYUFvU1pfVEcwOXk4QWRIMWxwQUxzVklKSkhXZWxVUVhmTUMyTm9YUU5RTWFxeGpEdDdwNVJPSHdrZlRqZzBoNU9CZzlVbFVKaFZLMm1Oa1U5VXppSTM2RGhvWGg4djMtRE9oRHdRcXhwZjV0U3dQT29YZFlIZ2FwNVNTOGxPak9UUFRmSE96dHVCeENnNnBiR2dSUQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sYndUWUNDckdTM1Etclprek04VElqWlBwVVREYlRBdjNuMkE4MHNqVUVwMFhhQXVSQ3V4WVZic2xWNVpJWHQ4MmhwRDFUcFVvcmloV1JiZTQyVHpUNkdFNFUxT1RTU1RLMWJOYk1WY1EwcEtjU3lZ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdjZWdnNFMU9rd1JSZkxaWWpvb1FyME1FaUJuaFdCSzFSZFJTTnRrX0NKWWJ1WXhkTUtKWVRQRkl5Ml9KOUJaTWF4Ty05UHZrek5GaW9XcE1JZ1Q5MFVfT2dsd3NiZENGMlZvWG5NbnVnUjRBWG5sQkVDNll5d3dqY0lxYw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1BJYVpveTRGSHFXclJwNDNZcWVuZDNfNGdfekY5cnNMaDhuakxLdkJFYzhtNjdLaW1wZ2stNEFBb21sTnFobVBCeUZvMjlqOUdzOFIwWGk4eUx1UjI2YkhCYnB2TzR1NlVMbFktTnhfa0IzeVZidlUtbi1TRTgtbUE5cw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUXBoTm44Q0ZNVUxoUUN0T2dRWDdIRGNBUURxMi14R052aEtyYWJweFAyR1VoNXJidnJtdDJmSnZvSnluaDIwcVhGZDNuRkNFVHNnNDh0ckhpWV90dERGanQ5TjhFSTRrS2NyWGM1YVZKMnFDU2lmc1g1dnFkX0NqRkRnZ3gtMjRrMTVqWWRYN29GSmhCRDhVRjlobTRMMW4zd1l4WURUQQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHBjWEhNQXRMRGtBTE5QWHI1SnVxSmw2NlR6LXg4N1g2cU9GOVlxMHNvSC12TGRxVjlUcTI3a09kR1BWb0lGUG1fS1dlTks0NXA0QjNZeHJ6ZTJkVHZmWG90VXBhUFc3c2o3cnM5T1ozV3Q0azFJcnJHVEpWeEhRMzgtc1RSazdyMjNwS2tIcURkUFk2MVFfVWhsamtNa2Zaa0I1VTMyMk9QcHhKZ3lQWGZuSFBZZw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMWgyaU1IM3llVTdObVQwVTJLUS1fRlRuTXFsSzM1UWVtTmlzd2Q1cHB1THdHQ2tmc29JQ01mR0ZzQWVGZHpvdmdIRWpqd2VXc3dnWDgzeThxdw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0psd3ZRRGNLVm5La0pVM2tUTUFES1I1cHRORmhnRVduX3dldHRQeXE2d2NPTWtGMEJmdUp2eTdVWVRwZGoyMjhZZjZUa2tkbmdvTENrVC1IVmoxbjVtdXVqbXhybTFCd3pTeEhwc1VvRlN1c05BQmJBUGxDRzNOQ1hPN3p5WTd2OXFlVE9ncGcxV2FvTkFack5CU0llQ1ppckJKdlUzMmxvejNu?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWpHeXA4UTBoTjIzT1A5MWxhYXpXMHpPOXJaeDZKRzhJWDVTWWxkTkVTVkxmdGpBeGtQY19rX3lzcHJlcDZRQkJ4dFdmR3JXVW9iVjRzcUxHT1V4MW5SWFBRMXN6S19mZ2VMQnFUc09OWXVKTFZUVkEtV2s1d2FXRmN1bHFzc0Rn?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1cxUHBnMG1DcXVsWkN6Q3VXbWZ2dWRES0M1YmFSeGZFMUxRUUwxN0ZZSmZkMDh5WW42dkFaVF9ZbHJvOUJBTTU4NEhxaFZEUlVxMnh0V0gtbGxHUWs4WXZTWGthVnhQaHhUM1J2NHpUTkVRV0RqeVJ1dG41cHFtNTNyck1uSG5CT3lYUWZxRnQwZjlmUlAweGpocEhMMWF0NFNfVg?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fQ2ZNeUtBTnNybDl2elF5enhFMm5jR21nWG1wYkRLQmRNY0ZJeGREYUQ2NVJuaWc2eUdlOTEteVptQXR5SXNSOGE2WktOdEV0aWVzcDg5LXA?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFl3Z3ZwM1FuTG9jMlR2ajM5R1gtT3dORXhnMEs2aUpPejdnNXRFRkFfMHRpYmlOTmg0QXFnRjJsV0pzZ2tLS0xabHdnbUlUTVdXeS0tdHpjeFBmZWRTdWdUNC1XdnNlRmpKZFo1MkVpazVCSzJzNmdBYzB1c1NUZC1NNHdHblF2LU53?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUUtTUg0cjJjSGw4TWtiZDdpd3JzV2dLU2NsM19kN2hDZWwwd21hN21xaUFQd21QdmppSXZXWnpzUHg0SW5FNzJLRWNfWHV3MFpPUkdSOF9RTDNielhWcDlYXzZVa1dFT1pVeTRGQk1OY0FmbjRya2UyVTdyblU4MVBTaEtPSkttTDJ5ajY4anJJNjg3MVFKV1RLSXJ5N1NmaHN3anJzbEctdTRqUUJfbjY0SVdVMFNEUXlkdW5jMThhcEk0ZFp2bDEwT2U?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nd0s4VTBrUjQwajlHZDI5RmxpX0htNzZULUoyNEp1bTZObTdoYzVkSlktUzRtT2N3X0psLUs4aVB0aEQ5cGRzckxjU2QxczhJZDdIdzRrc1NZbl9qQ1E?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNTJiUnloU19vRE1WWFJ6czVPT0VMdGJtSEQxLUhUOFJPREtZZHUtdkw0RGh0WWl2YmNYUERqdVNRMHR5X3RfTmVFM196YkhiYk1XRjNKUFV5d3hBd05yOFFCTUx0dDJsNnBLc1Z2bFdLcHU3NGowSllXdFVjY0pzamZUUS1uOWNMZXpBUjFTZ1hDNTlwODFiT1k4NA?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEwwSklfVjVtbzA3akFVTDBvSlhJV2dmNVozdzh3MWVvX29veGl4UkJIdUgtMWtmOW0ybDFMWWZ0WVNCNEN0NGgzcUVmZ2hNRVlwYngyMzMwTG1JQW5Ga05HaDlTSU12V0J5SUNnOXd6RXRYNjhGa0NjUWxOc1BnWUJndi1MT1BWVGVvZS0ySUZGeUlOY0thNUFXUWE3eUNDUnIwNVQ3SmNPeW5KeHJPWHJxTEZZVDMtY3dPQjcxZThWVTN2U19r?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZjMyUnE4Vmd1dmp3LURTRzViVWdySi1Ec2ZJWi1RSFRSaExTS29zZldWSEtsc2hwYl9pajkyV0pLRUtmNGE1WWFWSVdQZnB1N1M2WmpaUFUwTHZUWkpxckNBOVozZEVjZUh5dlhjbUg2MmM0amo5MGFMYmRab09wcWVkV19vQWd5b01JdHctRG5Bc2lqUzdPOVNvVXJQQnVndFdoX1J6RG1GY0hZZjJlSVZRWUwwQQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekQzMXRqakFMNjZyUjZ1NXNRUXZUYVlkekZSR1ZkMDZSQlNfYkVhZUdCREJfVVNDb0Z5SWYxYUdvcFpPSHlLV0RUeEpuZWtXVWFyRzliME9mSkhEakJwakVSc2lra1JZeDRHNXNZUHdGRzRMUnJfMWxIUUZMQkwyZlhxSmxJUXZhN3hTcnJVUHBLMFNfOElsdmloMGV6UmMwZ2xSd0Z5TQ?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmh6eXNSekFmQ0JJLVY3YXBKVkc5dmJmSmNjVmt2ejdtUzNWN0RweHNzdjIycWN2T1ZpV3B4YmlCaGR4VloyaFFVTmZIaEljQ2Q0UGpfY1JQNjk2aUE3UnBDNGd4cGR0ckNaRmJzWGFsMzZScU50SHVvQjhZSG91Q3kzR0JoV2xadWhJXzQzZk5qckdqak9MRU16Sk9wMEFQeWxzdWctMGU4a3RTTTBhdGREWTl5eHl1UWwwNw?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDJSZzVMdVk4ZlNBLWQ3MXp4YW9wM0ZTTTJxWXdYSXhwM1FpWVFiLWVQT0VfZDhtdzJkQm9icm8wM0ZFMTF5VlFIQjlra2dUdjBwc1pjMS1zR0gwSFdpNjNFdzI2YmV6ZW1IcVBmVDVyV1I3YktocHB0RlRydGpDamRpOHVURHZmZURDNGhndEc?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTjdFMnByOXZ2dG05cXJNMllUU1pQdUo0Z2dPSGp3NjBkVVBCQXljVXZEcmpOeWx1bDZmUXhyOElWRUFod3RmeGstdGNwOVJJVU9GdU51SHJnSFZsMU0tZGpVWXIzS0RFVU42R0E0SGRVck0xa0E?oc=5": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://simonwillison.net/2026/Dec/23/boris-cherny": {
     "first_emitted": "2026-12-24",
     "last_emitted": "2026-12-24",
     "last_seen": "2026-12-24",
     "score_at_emit": 0,
-    "digest_confirmed": false
+    "digest_confirmed": true
   }
 }
