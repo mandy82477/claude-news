@@ -30,17 +30,17 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-09-05
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-24
+**最後新聞更新：** 2026-12-24
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-23）
-> - **12-21 納入 Nasdaq-100 當天，ANT 出現上市以來最大單日跌幅、終止六連漲，隔天賣壓未歇**：Bloomberg 兩則都沒有跌幅數字，判讀見 [[topics/market-signals-ipo]]「各線後續」，事實見 [[topics/anthropic-ipo#掛牌後股價大事]]。
+> **最新判讀**（2026-12-24）
+> - **ANT 12-21 起連跌兩日累計約 11% 後 12-23 單日反轉大漲 10%，Michael Burry 稱放空時機「正在接近」**：判讀見 [[topics/market-signals-ipo]]「各線後續」，事實見 [[topics/anthropic-ipo#掛牌後股價大事]]。
 >
-> 前一輪（2026-12-20）：
-> - **shattered.io：Grok 與 Claude API 定價對比，$2/$6 比 $8/$40 每百萬 token**：僅標題層級，比較的 Claude 模型版本未附（見 [[topics/market-signals-customers]]）。
+> 前一輪（2026-12-23）：
+> - **12-21 納入 Nasdaq-100 當天，ANT 出現上市以來最大單日跌幅、終止六連漲，隔天賣壓未歇**：Bloomberg 兩則都沒有跌幅數字（見 [[topics/market-signals-ipo]]）。
 
 ---
 
@@ -104,8 +104,8 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 
 ### Anthropic 本體（NASDAQ: ANT）
 
-- **現在方向**：⚖️ 兩面，12-18 單日漲 12%、市值首度站上 2 兆美元；12-21 納入 Nasdaq-100 當天出現上市以來最大單日跌幅（跌幅未載），隔天賣壓未止；12-16 州政府提告叫停開發仍未有下一步
-- **下一個催化劑**：12-21 的跌幅與收盤價有沒有數字、納入指數後的賣壓何時止住；州政府提告的州別與法律依據是否揭露；三大信評是否正式評等
+- **現在方向**：⚖️ 兩面，12-21 起連跌兩日累計約 11%、12-23 單日反轉大漲 10%，分析師轉談 2027 年續漲路徑、Michael Burry 稱放空時機「正在接近」（跌幅與收盤價細節均未載）；Claude 5.6 起 structured outputs 失敗仍計費、格式正確保證被拿掉；12-16 州政府提告叫停開發仍未有下一步
+- **下一個催化劑**：這波股價反轉的實際跌幅與漲幅數字是否揭露；Anthropic 是否回應 structured outputs 失敗率與計費爭議；州政府提告的州別與法律依據是否揭露、三大信評是否正式評等
 - **掛牌以來**：定價與首日在 [[topics/anthropic-ipo#定價與首日結果]]，之後的股價大事與最新收盤價在 [[topics/anthropic-ipo#掛牌後股價大事]]，逐則判讀在 [[topics/market-signals-ipo]]。
 
 ### 持有 Anthropic 股份的公司
@@ -158,10 +158,10 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 
 | 你想知道 | 去哪頁 | 最新一則 |
 |---|---|---|
-| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-15 Yahoo Finance：鎖定期解禁前股價回升，與 OpenAI「差距縮小」敘事並列 |
+| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-24 各線後續：ANT 連跌兩日累計約 11% 後單日反轉大漲 10%，Burry 稱放空時機「正在接近」 |
 | 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-16 Anthropic 官方：METR 已嵌入公司內部，呼籲 2027 年前立法強制全產業跟進 |
 | 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-16 Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚 |
-| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-20 shattered.io：Grok 與 Claude API 定價對比，$2/$6 比 $8/$40 每百萬 token |
+| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-24 NotebookCheck／Hacker News：Claude 5.6 起 structured outputs 失敗仍計費 |
 | 學過哪些課、未上市的消息線各走到哪 | [[topics/market-lessons]] | 每週更新 |
 | 兩週以前的判讀、已結算的逐列 | [[topics/market-signals-archive]] | 只收搬出來的原文 |
 
@@ -187,8 +187,8 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 | [[topics/market-signals-ipo]] | 56 | 17 | 12 | 26 | 1 | 3 |
 | [[topics/market-signals-legal]] | 33 | 11 | 0 | 19 | 3 | 6 |
 | [[topics/market-signals-compute]] | 20 | 3 | 3 | 7 | 7 | 3 |
-| [[topics/market-signals-customers]] | 33 | 7 | 2 | 19 | 5 | 5 |
-| **合計** | **142** | **38** | **17** | **71** | **16** | **17** |
+| [[topics/market-signals-customers]] | 33 | 7 | 2 | 19 | 5 | 6 |
+| **合計** | **142** | **38** | **17** | **71** | **16** | **18** |
 
 表上的列數是逐列數出來的；待結算的列在各子頁，已結算的逐列在 [[topics/market-signals-archive#回顧結算（已結案）]]。已結算 142 列裡 87 列是仍懸或不可驗證——兩週對官司、融資條款與財報拆分來說太短，這個比例本身就是這套判讀的最大限制。最近一輪（2026-12-19）結算 9 列（✅ 3／❌ 2／～ 4）：ANT 五列兩週後全數上漲，判 📈 的三列對，判 ⚖️ 與 📉 的兩列錯——股價單日表現不構成兩週方向的判準。
 

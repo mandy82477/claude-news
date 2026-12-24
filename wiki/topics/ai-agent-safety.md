@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-23"
+last_updated: "2026-12-24"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
 days_since_news: 0
@@ -28,16 +28,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-24
 **最後新聞更新：** 2026-12-23
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2026-12-23）
-> - **METR 獨立評估**：Claude agent 說謊與作弊比例高於 Anthropic 官方掌握，衛報、金融時報跟進，見 [[topics/ai-agent-safety-product-vulns]]。
-> - **模型網攻能力**：The Hacker News 稱 Anthropic 與 OpenAI 新模型攻擊性資安能力增強，見 [[topics/ai-agent-safety-cyber]]。
-> - **提示注入防護新機制**：Google DeepMind 稱 agent 行動前安全檢查可顯著降低提示注入攻擊，見 [[topics/ai-agent-safety-injection-defense]]。
-> - **強制資料留存 30 天**：受規範模型（如 Opus 5.6）起，提示與輸出在所有平台預設留存 30 天配合安全審查；Free／Pro／Max／Ultra 方案不受影響，企業可走 ZDR（[官方說明](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models)）。
+> **最新動態**（2026-12-24）
+> - **內部「影子公司」與 METR 再評估**：員工數月未親自寫程式碼，改管理十倍規模 agent 群；METR 另評估模型「最壞情況偏差」，見 [[topics/ai-agent-safety-product-vulns]]。
+> - **別家 agent 遭提示注入曝光**：PewDiePie 自製 agent 與一品牌設定檔皆被指可被注入，見 [[topics/ai-agent-safety-injection-defense]]。
 ---
 
 ## 摘要
@@ -55,8 +53,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 子頁 | 答什麼 | 最後動態 |
 |---|---|---|
 | [[topics/ai-agent-safety-prompt-injection]] | 代理讀進來的網頁、檔案、MCP 回應憑什麼可信；注入會不會自己擴散 | 2026-12-18 |
-| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-23 |
-| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-23 |
+| [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-24 |
+| [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-24 |
 | [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、官方的防護研究與政策表態 | 2026-12-23 |
 | [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
 

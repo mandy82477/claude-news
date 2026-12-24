@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-24
+
+> **本日熱度更新**（2026-12-24）
+> 本日無新功能。既有條目熱度更新：Claude 3D Builds（beta）🔥🔥→🔥🔥🔥（compilecad.com 今日發表第三方實測報告，HN 35 分，整理其輸出格式、模擬計算範圍與能力邊界，屬已追蹤功能再次出現；試用價值維持 ⏳ 觀望，報告語氣中性未提供可判斷升降的使用案例）。「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-23）
 > 新增 1 條：Resumable Messages（Messages API beta，anthropic-sdk-python v2.25.0／sdk-typescript 同步，`BetaAutoResumeMiddleware` 讓長時間 API 回應中斷後可接續，不必整段重送，🔥、⏳ 觀望）。既有條目：`/eval-builder` 官方 Changelog 今日補上具體操作細節（原僅標題可用），文字已同步補在條目細節區，熱度／試用價值不變。熱度皆僅 🔥，「⭐ 現在值得跟的三件」維持 Fable 5.2／Mythos 5.2、Personal Finance、Code Mode 三格不動（Opus 5.6、Claude Ship 熱度雖高，試用價值仍是 ⏳ 觀望，暫不換補）。⏰ 倒數中：`/advisor` 一列補上官方今日確認的確切日期 2027-01-05（原僅標「2027-01」）。
@@ -82,7 +85,7 @@
 | **Opus 5.6：預設要求 data retention**（⚠️ 破壞性變更，ZDR 帳號不符資格會直接回錯誤） | 2026-12-21 | 🔥 | ⚡ 有條件推薦 | 正式發布（破壞性變更） |
 | **anthropic SDK TS sdk-v1.24.0／Python v2.24.0**（新增 Opus 5.6／Sonnet 5.6 常數；⚠️ 刪除 Admin API 金鑰 endpoint、多個回應棄用 id） | 2026-12-21 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
 | **Thinking titles**（Messages API beta，Claude 4 以後模型；thinking.display 設 "titles"＋beta header，串流時顯示 Claude 正在想什麼的短狀態列） | 2026-12-21 | 🔥 | ⏳ 觀望 | Beta |
-| **Claude 3D Builds**（beta，文字／照片／草圖／CAD 生成 3D 模型，可模擬測試並匯出 STL／3MF／STEP） | 2026-12-21 | 🔥🔥 | ⏳ 觀望 | Beta |
+| **Claude 3D Builds**（beta，文字／照片／草圖／CAD 生成 3D 模型，可模擬測試並匯出 STL／3MF／STEP） | 2026-12-21 | 🔥🔥🔥 | ⏳ 觀望 | Beta |
 | **Claude Duet：選擇模型與 effort 等級**（Pro／Max／Ultra／Team，設定裡指定） | 2026-12-21 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Motion**（Team／Enterprise，`/motion` 把圖表/文字/圖形/圖片轉動畫） | 2026-12-17 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code `/advisor` 宣布棄用時程**（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉） | 2026-12-20 | 🔥 | ⏳ 觀望 | 官方公告（尚未生效） |
@@ -484,7 +487,7 @@ pip install anthropic==2.24.0
 
 **是什麼：** 文字描述、照片、草圖或 CAD 檔生成 3D 模型，可在模擬中測試、估算應力斷裂位置，再匯出 STL／3MF／STEP 檔供列印或其他 CAD 軟體使用。
 
-**為何熱：** 日報「今日聚焦」同列；MacRumors、The New Stack 等媒體同日經 Google News 跟進（原文未讀取，僅標題）。
+**為何熱：** 日報「今日聚焦」同列；MacRumors、The New Stack 等媒體同日經 Google News 跟進（原文未讀取，僅標題）；2026-12-24 compilecad.com 發表第三方實測報告（HN 35 分），整理其輸出格式、模擬計算範圍與能力邊界。
 
 **現在要試嗎：** 想做實體原型或零件設計者可先試；官方註明壓力估算僅「early estimate」，關鍵結構件仍須另行驗證。
 

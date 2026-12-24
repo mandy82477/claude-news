@@ -32,13 +32,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-24
+**最後新聞更新：** 2026-12-24
 
-> **最新動態**（2026-12-23）
-> - **已知問題**：新增 #65961（CLAUDE.md 明寫不要加註解仍被無視，263 讚）；#10238、#9258、#42700 互動數更新，詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **功能用法**：`/advisor` 確定 2027-01-05 起預設關閉；Console API key 不再能改 telemetry destination；Projects 進入 beta 跨 project 互傳訊息，詳見 [[entities/claude-code-features|功能用法]]。
-> - **版本**：v2.1.357（純錯誤修復）；sdk-python v2.25.0 新增 Resumable Messages beta，詳見 [[entities/claude-code-releases|版本]]。
+> **最新動態**（2026-12-24）
+> - **已知問題**：新增 #30873（Claude in Chrome 側邊面板在 macOS 的 Microsoft Edge 切換分頁時關閉，47 讚），詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **版本**：v2.1.358（Windows auto mode 改進 Git Bash `rm` 指令判斷），詳見 [[entities/claude-code-releases|版本]]。
+> - **待查證**：Claude 5.6 起 Structured Outputs 不保證合法 JSON、失敗仍計費一案，Notebookcheck 今日補充較完整說明，詳見 [[entities/claude-code#現在還沒修好的]]。
 
 ---
 
@@ -110,7 +110,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期報導（尚待官方佐證）：**
 
-- ❓ **待查證**（標 2026-12-23｜查 schema_enforcement_failed、Structured Outputs｜複 2027-01-06）｜**Claude 5.6 起 Structured Outputs 不保證合法 JSON、失敗仍計費**（HN／Notebookcheck，僅標題）：細節未附，見 [[entities/claude-code-releases]]。
+- ❓ **待查證**（標 2026-12-23｜查 schema_enforcement_failed、Structured Outputs｜複 2027-01-06｜訊 2026-12-24）｜**Claude 5.6 起 Structured Outputs 不保證合法 JSON、失敗仍計費**：見 [[entities/claude-code-releases]]。
 - ❓ **待查證**（標 2026-12-13｜查 統一介面、TestingCatalog｜複 2026-12-27）｜**TestingCatalog 報導 Anthropic 準備把 Claude Chat 與 Claude Code 合併進同一介面**（2026-12-13，2 個來源同日報導，僅標題）：合併時程與是否保留獨立功能未附。
 - ❓ **待查證**（標 2026-12-13｜查 學習模式、Howl.Link｜複 2026-12-27）｜**Howl.Link 報導 Claude Code 示範「學習模式」：關鍵程式碼留給使用者自己寫，寫完後再給評註**（2026-12-13，僅標題）：是否為官方功能與開放範圍未附。
 - 🔎 **查無官方**（標 2026-09-08｜查 iOS App、設定區塊｜複 2027-01-02）｜**iOS App 新增用量按鈕、Claude Code 設定區塊**（Pasquale Pillitteri，09-08，僅標題）

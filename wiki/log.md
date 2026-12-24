@@ -11059,3 +11059,25 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **新頁**：`topics/other-models`（別家模型用不用得到、怎麼跟 Claude 並用或切過去），八家各一節，不放分數與名次。Cursor、三大雲端平台上架、容量與地區限制多數寫「本站未查到」。`topics/competitor-landscape` Google 列更新為 12-18 的 Helium。
 - **留給之後**：模型記者讀官方文件時發現三處他頁與官方不一致，未改、待查證——`topics/claude-research-use-restrictions` 接手模型表缺密碼分析一類與 5.6 兩款的接手表；`topics/code-quality-decline` 仍寫釘不住版本；`entities/pricing` 的 Fable 週上限寫法。排行榜目前沒有榜可看的工作：長時間自主執行、程式碼審查、資安、工具對工具、每工作花費、中文能力。每週自動更新排行榜的排程須改用放行榜單網域的環境。
 
+## 2026-12-24 Ingest
+
+- 來源日報：[[news/2026-12-24]]
+- 更新頁面：entities/opus-5-6、topics/claude-research-results、entities/claude-code-releases、entities/claude-code-known-issues、entities/claude-code（母頁 callout 同步＋ JSON 計費待查證加訊，主編直接處理）、topics/ai-agent-safety-product-vulns、topics/claude-research-use-restrictions、topics/ai-agent-safety-injection-defense、topics/ai-agent-safety（母頁）、topics/recursive-self-improvement（母頁）、topics/community-tech-discussions、entities/boris-cherny、topics/market-signals-customers（＋母頁）、topics/market-signals-ipo（＋母頁）、topics/market-signals、wiki/feature-radar.md（Claude 3D Builds 熱度 🔥🔥→🔥🔥🔥）
+- 新增頁面：無
+- 摘要：Anthropic 內部「影子公司」agent 治理爭議延燒（Samuel Marks 揭露＋METR 評估跟進）、Opus 5.6 安全防護誤殺持續擴大（CASRAI 45/96 數學題）、Anthropic 股價單日由跌轉漲 10%，以及 Boris Cherny 證實 Claude Code 內部程式碼自寫比例近 100%，是今天四條主線。
+- 呈現品質：全部通過
+- 品質備註：
+  - [商業] 發現機械閘規則衝突：`scripts/check_title_only_writes.py` 的 `ENFORCE_FROM = "2026-12-24"`（本輪起生效）與 `.claude/reporter-rules/commercial/pages.md` 第 7 條「帶具體股價或財務數字的標題殼層報導例外收錄」互斥，影響 `topics/anthropic-ipo.md` 既有股價史的後續收錄。商業記者依風險較低一邊（不收錄）處置本輪兩則股價報導，裁示留給主編（見下方主編待辦）。
+  - [功能] OSS Scanner 條目原輪同時派給功能與安全政策，功能記者判斷應僅屬安全政策並提出分類回退；核對後安全政策記者原輪已實際收錄寫入，視為已處理，未追加派工。
+  - [分類複核] 13 則排除中有 2 則（Bill Gurley 推文、saprmarks／Samuel Marks 推文）經覆核判定應屬人物類而補派；人物記者覆核後因兩則皆無完整一手原話、當事人亦不在負責頁清單內，最終仍判定不寫入（分類本身已更正，僅內容未達收錄門檻）。
+- 分類回退：[功能]→[安全政策] 1 筆（OSS Scanner，已由原輪處理，未追加派工）；[排除]→[人物] 2 筆（補派後判定仍不寫入）
+- market 判讀：判讀 1 則（Structured Outputs 計費線，收進 `topics/market-signals-customers`）＋覆寫 `topics/market-signals-ipo`「各線後續」股價反轉 1 則；已跑 `market_archive.py` 歸檔 3 則滿 14 天舊判讀，回顧結算合計 ⏳ 17→18
+- feature-radar：本日無新功能；既有條目熱度更新 1 筆（Claude 3D Builds 🔥🔥→🔥🔥🔥，compilecad.com 第三方實測跟進）
+- 轉知帳本：結案 H-84ce9d（功能：今日 community-tech-patterns 新增的 5 個節點逐一核對，皆不符 official-community-gap 收錄條件）
+- 主編待辦（留給下次 /weekly 或人工複核）：
+  - [規則衝突] `scripts/check_title_only_writes.py` 的 `ENFORCE_FROM = "2026-12-24"` 起機械擋下「可讀內文：無」條目的歸因，與 `.claude/reporter-rules/commercial/pages.md` 第 7 條「帶具體股價數字的標題殼層例外收錄」互斥，影響 `topics/anthropic-ipo.md` 既有股價史之後每天的收錄；需裁示（a）修 `pages.md` 拿掉數字例外，或（b）在 check 腳本為股價數字類別加白名單。
+  - [投資分析] ⚠️ 需查證：(1) 12-21～12-23 Anthropic 股價反轉的實際收盤價與精確漲跌幅（目前只有標題層級「10%」「11%」兩個數字，未核對 Nasdaq 實際收盤價）；(2) Anthropic Structured Outputs 文件變更的原始文件連結與確切措辭（目前僅憑 Hacker News／NotebookCheck 單一媒體轉述，未核對 anthropic.com 文件本身）。
+  - [reader-notes 收件匣] 2026-08-08 項目（codebase map／agent 記憶格式規約）距今已逾 14 天仍 ⏳（第三輪查核於 10-04，之後未再查）；下次 `/wiki-weekly-review` 或人工複核時留意。
+- 主編直接補寫：`build_reader_digest.py` 跑出「聚焦第 2 條（CASRAI 45/96 數學題誤殺）既不在歸因帳本、也未出現在今日更新的頁」的 WARN——模型、安全政策記者皆依「可讀內文：無」規則（本輪 ENFORCE_FROM 首日生效）判斷不寫入，但三家媒體標題一致、具體數字可信度尚可，主編判斷值得留一筆待查證記錄，直接補寫進 `topics/claude-research-use-restrictions.md`「破解加密研究」節（含頁頂 callout 擴充一句）並補 3 行來源歸因；同時修正該頁 `entities/claude-code.md` 母頁 callout 裡的頁內路標「詳見下方」為完整 wikilink。
+- devpractice 沉澱：`devpractice_diff.py show` 基準線被降級（狀態檔記的 1840557 commit 在本次雲端淺 clone 歷史外，`git fetch --deepen` 至 2015 個 commit 仍補不到，判斷該 sha 已不在遠端歷史中，非單純 clone 深度不足），退回 48 小時前的 fallback 基準線；核對今日實際新增內容（v2.1.358 bug fix、Chrome extension 已知問題、Opus 5.6 語氣爭議、crypto dump 驗證狀態）皆非「官方既有功能使用指南」範疇，候選 0 筆，已執行 `mark` 把基準線推進到 990b96dad4。
+

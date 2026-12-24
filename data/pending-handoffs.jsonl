@@ -520,3 +520,4 @@
 {"id": "H-7c8f36", "closed": "2026-12-23", "status": "done", "by": "商業", "result": "已 Grep 確認 wiki/index.md 第 126 列已有 entities/neel-nanda 登記，無需主編重複處理；本記者已在 wiki/topics/ai-talent-flow.md「相關實體」新增反向 wikilink `[[entities/neel-nanda]]` 一行"}
 {"id": "H-5ddec0", "closed": "2026-12-23", "status": "done", "by": "社群", "result": "社群記者 2026-12-23 ingest 回報已處理"}
 {"id": "H-84ce9d", "opened": "2026-12-23", "from": "社群", "to": "功能", "page": "topics/official-community-gap", "note": "今日 patterns 子頁新增 5 個節點（community-cost/creative-tools/multi-agent×2/integrations），請評估產品化矩陣新增列", "status": "open"}
+{"id": "H-84ce9d", "closed": "2026-12-24", "status": "done", "by": "功能", "result": "功能記者 2026-12-24 ingest 回報已處理"}

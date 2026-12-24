@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-24
+**最後新聞更新：** 2026-12-24
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-23）
-> 新增 #65961（CLAUDE.md 明寫不要加註解仍被無視，263 讚）；#10238、#9258、#42700 互動數更新。同日把 60 條功能請求從各故障組集中到最後的「💡 功能請求」組，依讚數排；#9516 原本重複的兩條合成一條。
+> **最新動態**（2026-12-24）
+> #30873（Claude in Chrome 在 macOS 版 Microsoft Edge 切換分頁時側邊面板自動關閉）互動數更新至 38 則留言。
 
 ---
 
@@ -426,7 +426,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Claude in Chrome 自 2026-12-05 起封鎖 amazon.com，一律回「safety restrictions」，12-04 前正常（GitHub issue #114233，累積 227 則留言、335 個反應，2026-12-05 首見，2026-12-12 查證仍 open）**：暫改用其他瀏覽器處理 Amazon；官方未回應。
   - Tamebay（2026-12-09）稱經 API 存取賣家後台不受影響（僅標題）。
 - 🔴 **未修復**｜**Claude in Chrome 自 2026-09-18 起在 reddit.com 與 redd.it 上所有工具都被「safety restrictions」擋下，9/17 前正常（GitHub issue #95326，累積 28 則留言、39 個讚，2026-10-31）**：用 Claude in Chrome 讀 Reddit 的人拿不到頁面；官方未回應。
-- 🔴 **未修復**｜**Claude in Chrome 擴充套件在 macOS 上的 Microsoft Edge 切換或開新分頁時側邊面板會自動關閉（GitHub issue #30873，累積 37 則留言、47 個讚，2026-11-22）**：在 macOS 用 Edge 搭配此擴充套件的使用者，操作分頁會中斷側邊面板顯示；官方尚未回應。
+- 🔴 **未修復**｜**Claude in Chrome 擴充套件在 macOS 上的 Microsoft Edge 切換或開新分頁時側邊面板會自動關閉（GitHub issue #30873，累積 38 則留言、47 個讚，2026-11-22 首見，2026-12-24 互動數更新）**：在 macOS 用 Edge 搭配此擴充套件的使用者，操作分頁會中斷側邊面板顯示；官方尚未回應。
 - 🔴 **未修復**｜**Claude in Chrome 擴充功能無法連接本機 Claude Code CLI（issue #20298，52 留言、41 讚，v2.1.17，2026-08-12，12-19 互動更新）**：擴充功能連不上本機 CLI；官方尚未回應。
 
 ### 🌐 服務穩定性（10 條未修復、15 條已修復）

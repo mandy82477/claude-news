@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-24
+**最後新聞更新：** 2026-12-24
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
-> **最新動態**（2026-12-23）
-> v2.1.357（純錯誤修復）；sdk-python v2.25.0 新增 Resumable Messages beta（resumption／timeout、AutoResumeMiddleware）。
+> **最新動態**（2026-12-24）
+> v2.1.358：Windows 版 auto mode 改進 Git Bash `rm` 判斷，刪除目標未明寫出的指令（如 `cd out && rm -rf *`）不再跳出詢問卡住流程。
 
 ---
 
@@ -91,6 +91,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 版本 | 發布日 | 重點 |
 |------|------|------|
+| **v2.1.358** | 2026-12-24 | Windows 版 auto mode 改進 Git Bash `rm` 指令判斷：刪除目標未明寫出的指令（如 `cd out && rm -rf *`）不再跳出詢問（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)）|
 | **v2.1.357** | 2026-12-23 | Bug fixes and reliability improvements；官方 release notes 未附具體細節（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.357)）|
 | **anthropic-sdk-python v2.25.0** | 2026-12-22 | 共 16 項：stop_details 新增 `schema_enforcement_failed`；新增 Resumable Messages beta（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0)）|
 | **anthropic-sdk-typescript vertex-sdk-v1.2.3** | 2026-12-22 | 共 3 項：避免 raw request URL 重複版本號（vertex／internal）；文件範例改用 Claude Sonnet 5.6（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3)）|
@@ -297,6 +298,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-24 | **v2.1.358**：Windows auto mode 改進 Git Bash `rm` 判斷，未明寫刪除目標的指令不再跳出詢問。 |
 | 2026-12-18 | **v2.1.353**：137 項，MCP skills 轉 GA；SDK 同步升版。旗標增 2（這版名單不完整），見 [[topics/claude-code-experimental]]。issues 互動更新 4 筆、新增 2 筆。 |
 | 2026-12-17 | **v2.1.352**：112 項，近期最大一版，細節見上方版本表。旗標增 1，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-16 | **v2.1.348**：`UserPromptSubmit` hook 新增 `attachments` 欄位。互動更新 #34255／#45596。 |

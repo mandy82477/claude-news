@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-injection-defense"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-23"
-last_news_update: "2026-12-23"
+last_updated: "2026-12-24"
+last_news_update: "2026-12-24"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/ai-agent-safety"
@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-24
+**最後新聞更新：** 2026-12-24
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
 
-> **最新動態**（2026-12-23）
-> Google DeepMind 稱在 agent 行動前新增安全檢查機制，可顯著降低提示注入攻擊成功率（Help Net Security／Seeking Alpha／GuruFocus，僅標題可用、無量化數字）。
+> **最新動態**（2026-12-24）
+> PewDiePie 自製 agent「Odysseus」與另一知名品牌的 agent 設定檔同日被指可被提示注入，兩案手法均未公開、未入主表。
 
 ---
 
@@ -71,7 +71,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Jev（決策模型） | 27 次攻擊 25 次翻轉決策 | 未見報導 | 2026-10-15 |
 | MaxKB | 可取得 root 權限（對應 CVE 屬推論） | 2.10.5-lts 起已修 | 2026-10-17 |
 | Salesforce Agentforce | 零點擊竊取 CRM 資料 | 未見報導 | 2026-09-25 |
-未列入上表：Manus（09-24，只有標題、無手法）、Amazon Kiro（08-27）、Grok（08-22）、LM Studio Bionic（08-31，滿載移出，詳見「## 技術彙整」2026-08）。
+未列入上表：Manus（09-24，只有標題、無手法）、Amazon Kiro（08-27）、Grok（08-22）、LM Studio Bionic（08-31，滿載移出，詳見「## 技術彙整」2026-08）、PewDiePie 自製 agent「Odysseus」（12-23，只有標題、無手法）、另一品牌的 agent 設定檔（12-23，廠商未指名、只有標題、無手法）。
 
 %% 本表上限 8 列、一個產品一列；判準見 `.claude/reporter-rules/safety-policy/pages.md`「topics/ai-agent-safety-injection-defense」 %%
 
@@ -97,6 +97,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上。2026-12-12 以前的條目寫在 [[topics/ai-agent-safety-prompt-injection]]，條目內說的「本頁結論」「訊號表」「既有攻擊面」都指那一頁。
 
 ### 2026-12
+
+#### MLQ.ai／BigGo Finance（Topic Watch）：PewDiePie 自製 AI agent「Odysseus」被曝重大提示注入漏洞，穩定版未修補（2026-12-24 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／MLQ.ai（12-23 16:59 UTC）；同組 BigGo Finance（12-24 03:35 UTC，標題稱穩定版未修補），皆僅標題可用
+- **核心主張（僅標題可用）**：知名 YouTuber PewDiePie 自製的 AI agent「Odysseus」被發現存在重大提示注入漏洞；BigGo Finance 補充穩定版目前仍未修補；具體攻擊手法、觸發條件與是否已有 PoC 均未見報導
+- **性質判斷**：Odysseus 非 Claude 產品，「怎麼中招」寫不出手法，依本頁規則不入「誰中招、廠商怎麼說」表，僅在表下點名
+- **可信度評估**：兩家媒體同日跟進，互動皆 0，僅標題可用，訊號強度低
+- ❓ **待查證**（標 2026-12-24｜查 Odysseus、PewDiePie、prompt injection｜複 2027-01-07）｜**具體手法與修補時程**：僅標題可用，攻擊手法、觸發條件與穩定版何時修補均未見報導
+
+#### Search Engine Journal（Topic Watch）：另一知名品牌的 AI agent 設定檔被指可被提示注入（2026-12-24 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Search Engine Journal（12-23 23:22 UTC），僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱另一家知名品牌的 AI agent 設定檔同樣被發現可被提示注入攻擊；品牌名稱、具體設定檔類型與攻擊手法均未見報導
+- **性質判斷**：廠商未指名，「怎麼中招」寫不出手法，依本頁規則不入「誰中招、廠商怎麼說」表，僅在表下點名；與同日 Odysseus 一案同屬「agent 設定檔本身即攻擊面」主題
+- **可信度評估**：單一來源，互動 0，僅標題可用，訊號強度低
+- ❓ **待查證**（標 2026-12-24｜查 Search Engine Journal、AI agent file、prompt injection｜複 2027-01-07）｜**品牌名稱與具體手法**：僅標題可用，涉及品牌、設定檔類型與攻擊手法均未見報導
 
 #### Help Net Security／Seeking Alpha／GuruFocus（Topic Watch）：Google DeepMind 在 agent 行動前新增安全檢查機制，稱可顯著降低提示注入攻擊（2026-12-22～23 新增，定向補抓，非 Claude 專屬）
 
@@ -457,6 +473,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-23
+- **[📋 新增，定向補抓，僅標題] MLQ.ai／BigGo Finance：PewDiePie 自製 agent「Odysseus」被曝提示注入漏洞，穩定版未修補**：手法未載，未入「誰中招」表，詳見「## 技術彙整」
+- **[📋 新增，定向補抓，僅標題，廠商未指名] Search Engine Journal：另一知名品牌 agent 設定檔同樣被指可被提示注入**：手法未載，未入「誰中招」表，詳見「## 技術彙整」
 
 #### 2026-12-22～23
 - **[📋 新增，3 來源，僅標題] Help Net Security／Seeking Alpha／GuruFocus：Google DeepMind 在 agent 行動前新增安全檢查機制，稱可顯著降低提示注入攻擊**：無量化數字，入「## 防法與有沒有人量過」表，詳見「## 技術彙整」

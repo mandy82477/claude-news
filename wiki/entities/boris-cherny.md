@@ -34,19 +34,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** Claude Code 設計理念與工程實務最主要的公開發言來源
 **首次出現：** 2026-04-23（事後報告發布）
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-24
+**最後新聞更新：** 2026-12-24
 
-> **近三天的報導都只有標題**（2026-12-23）
-> 12-21 起多家媒體以標題報導他談「軟體奇點」與「程式碼 100% 由 Claude 撰寫」，受訪全文與原話都還讀不到；逐則見歷史記錄，查證進度見現況。
+> **原話首度證實程式碼佔比演進**（2026-12-24）
+> Simon Willison 引述本人原話：15 個月後逾 80%、如今近 100%，逾一年未手寫程式碼；呼應 12-21 標題報導的「100%」說法。
 
 ---
 
 ## 現況
 
+2026-12-23，Simon Willison 部落格「Quoting Boris Cherny」首度完整引述其原話：2025 年 2 月 Claude Code 問世時，Claude 撰寫的程式碼僅佔 Anthropic 內部合併比例個位數低百分比，15 個月後逾 80%，如今他本人已逾一年未手寫一行程式碼。他並提及團隊已不再編寫六個月路線圖（原文於此處截斷），詳見下方核心論述與引述段落。
+
 2026-12-21，India Today、Crypto Briefing 同步報導「Claude Code 創造者」受訪證實，過去約一年 Claude Code 自身的程式碼已 100% 由 Claude 自己撰寫，人類只負責審核與下指令；受訪者具名未見報導全文，候選為本人（頁首「打造者」身分相符），標記見下。
 
-❓ **待查證**（標 2026-12-21｜查 writing 100%、written all of its code｜複 2027-01-04）｜**「創造者」證實 Claude Code 程式碼 100% 由 Claude 撰寫**（2026-12-21 報導）：India Today、Crypto Briefing 同日報導稱「Claude Code 創造者」受訪表示過去約一年自身程式碼已 100% 由 Claude 撰寫，人類只負責審核與下指令；報導僅標題層級，受訪者具名未見報導，候選為本人。
+❓ **待查證**（標 2026-12-21｜查 writing 100%、written all of its code｜複 2027-01-04｜訊 2026-12-24）｜**「創造者」證實 Claude Code 程式碼 100% 由 Claude 撰寫**（2026-12-21 報導）：India Today、Crypto Briefing 同日報導稱「Claude Code 創造者」受訪表示過去約一年自身程式碼已 100% 由 Claude 撰寫，人類只負責審核與下指令；報導僅標題層級，受訪者具名未見報導，候選為本人。12-23 Simon Willison 引述本人原話「15 個月後逾 80%、如今近 100%，逾一年未手寫程式碼」，說法相近，是否同一受訪內容未載。
 
 %% 2026-12-22：現況段落上限 2 段，12-04／11-27 兩段（內容已存在於下方歷史記錄）移除，不重複維護 %%
 
@@ -60,6 +62,7 @@ Boris Cherny 是 Anthropic Claude Code 的打造者與負責人（Head of Claude
 
 | 日期 | 主題分類 | 一句話論述 | 立場延續/轉折 |
 |------|---------|-----------|--------------|
+| 2026-12-23 | 哲學／數據 | 首次原話證實程式碼佔比時間線：15 個月後逾 80%，如今近 100%，本人逾一年未手寫程式碼；另稱已不再用六個月路線圖 | 深化——為 06-24「AI 寫 100% 程式碼正在變得有問題」與 09-11「品質門檻應更高」補上具體佔比時間線的第一手數據 |
 | 2026-09-11 | 方法論 | 重申 Claude 撰寫的正式環境程式碼品質門檻應高於人類撰寫；Anthropic 內部設有多項相關指引 | 延續——呼應 06-24「AI 寫 100% 程式碼正在變得有問題」的品質疑慮，具體化為可操作的品質門檻主張 |
 | 2026-08-03 | 方法論 | 引導 Claude 完成困難任務的關鍵已從 prompt engineering 轉向「讓 Claude 能沿途驗證自己的工作」；以團隊嘗試用 Claude 重寫 Electron 版 Claude 桌面應用為例 | 深化——將「Loops 是未來」的自主執行哲學具體化為可操作的「驗證優先」方法論 |
 | 2026-07-27 | 哲學（原文已查實） | 呼籲使用者停止「微管理」AI——框大目標讓 agent 自行導航，完整論述見 [[entities/boris-cherny-archive#2026-07]] | 延續——與「Loops 是未來」「我寫 loop 讓 loop 去 prompt Claude」一脈相承 |
@@ -77,6 +80,14 @@ Boris Cherny 是 Anthropic Claude Code 的打造者與負責人（Head of Claude
 | 2026-05-05 | 哲學 | 在 podcast 中宣示已 100% 用 Claude Code 取代手動編碼，提出「Loops（迴圈執行）是 AI 編碼的未來範式」 | — |
 | 2026-04-25 | 商業 | 在 The Verge 報導中表示「訂閱方案的設計並非為這類第三方使用模式而生」 | — |
 | 2026-04-23 | 操作 | Claude Code 效能退步事件確認後發布事後報告，承諾超過 50 項修復 | — |
+
+---
+
+### 程式碼佔比時間線與路線圖轉變（2026-12-23）
+
+Simon Willison 於部落格「Quoting Boris Cherny」引述其公開發言：「When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it's nearly 100%, and I haven't written a line by hand in over a year.」他並提及：「When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadma[p...]」（原文於此處截斷，路線圖後續安排未載）。此語首度以原話補上 12-21 India Today／Crypto Briefing 標題報導「程式碼 100% 由 Claude 撰寫」說法的具體時間軸數字，延續 06-24「AI 寫 100% 程式碼正在變得有問題」與 09-11「品質門檻應更高」的立場脈絡。
+
+- 來源：[Simon Willison，2026-12-23](https://simonwillison.net/2026/Dec/23/boris-cherny/)
 
 ---
 
@@ -190,6 +201,7 @@ Boris Cherny 的公開言論呈現兩種截然不同的社群反應：
 
 ## 歷史記錄
 
+- 2026-12-23：Simon Willison 部落格「Quoting Boris Cherny」引述原話確認：15 個月後程式碼佔比逾 80%、如今近 100%，本人逾一年未手寫程式碼；另稱已不再採用六個月路線圖（原文截斷）（simonwillison.net，2026-12-23）
 - 2026-12-22：Times of India／The Decoder 稱受訪表示「軟體奇點已來臨」，並坦承起初不信任 Claude；Business Insider 另以同日標題呼應「奇點」說法；ToI 標題誤稱其為「Anthropic 共同創辦人」，與實際職稱不符（僅標題可用）
 - 2026-12-21：❓ **待查證**（標 2026-12-21｜查 writing 100%、written all of its code｜複 2027-01-04）｜India Today／Crypto Briefing 稱「創造者」證實程式碼 100% 由 Claude 撰寫；具名未載（候選本人）
 - 2026-12-04：❓ **待查證**（標 2026-12-04｜查 Ceiling on AI Agents、Ambition of the Delegator｜複 2027-01-02）｜BigGo Finance 稱「Claude Code 開發負責人」投書；具名未載，有媒體指為 [[entities/addy-osmani|Addy Osmani]]，尚無佐證

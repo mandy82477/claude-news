@@ -30,13 +30,13 @@ Claude 參與的科學與數學聲稱清單，逐項記錄是誰宣稱、有沒�
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-08-11
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-24
+**最後新聞更新：** 2026-12-24
 **蒐集邊界：** 只收 Anthropic 官方或媒體報導過的 Claude 科研／數學聲稱；第三方實驗室的獨立複驗只有在媒體報導時才會進來，漏收是常態。
 
-> **最新動態**（2026-12-23）
+> **最新動態**（2026-12-24）
 > - **Conjectures 候選爭議**：哈佛研究者質疑候選 #163 細胞生物學有誤，為首宗具名學術質疑（Wccftech，12-22）。
-> - **新研究線**：Anthropic 公開密碼學下界探索筆記 crypto-notes，屬進行中、非完成證明（HN 203 分，12-22）。
+> - **crypto-notes 規模曝光**：222 篇密碼學與數學筆記，幾乎每篇附 Lean 4 形式驗證；獨立研究者稱量太大，短時間難以逐篇覆核（symbolic.software，12-23）。
 
 ---
 
@@ -52,7 +52,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 | 日期 | 成果 | 誰宣稱 | 審查／驗證狀態 | 來源 |
 |---|---|---|---|---|
-| 2026-12-22 | `crypto-notes` 研究筆記：探討公鑰加密方案的可驗證電路複雜度下界 | Anthropic 官方（GitHub repo） | 進行中探索筆記，非完成證明；細節未載（僅摘要可用）| [GitHub](https://github.com/anthropics/crypto-notes)（HN 203 分）|
+| 2026-12-22 | `crypto-notes` 研究筆記：222 篇密碼學與數學研究筆記，幾乎每篇附 Lean 4 形式驗證 | Anthropic 官方（GitHub repo） | 進行中探索筆記，非完成證明；獨立研究者抽查後稱釋出量太大，短時間難以逐篇覆核（12-23）| [GitHub](https://github.com/anthropics/crypto-notes)（HN 203 分）、[symbolic.software](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/)（HN 118 分，2026-12-23）|
 | 2026-12-22 | Anthropic 部落格稱 Claude 可協助暗物質研究（非直接發現）| Anthropic 官方部落格 | 僅標題可用，具體分析方法與貢獻未載；未見同行審查 | [Google News/Anthropic](https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5) |
 | 2026-12-17 | Claude Conjectures：生物學候選發現開放目錄（數萬筆），另提供最高 $100M 獎助金徵求外部驗證 | Anthropic 官方（分子生物學團隊） | 尚無一筆完成同行審查或獨立驗證；12-22 首宗具名學術質疑（候選 #163，細胞生物學有誤）| [Anthropic](https://www.anthropic.com/conjectures)、[Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5)、[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5)、[Wccftech](https://news.google.com/rss/articles/CBMitAFBVV95cUxNajM4TUZyYktfam9CTERrOU0wcDVfbDF4OTFSeTdUb2hycG9RZFZLZ2dPcGI0c1JXOFRubnlIanJmSUtDWHJyLXF5M0hFVTVRazFvellhSDRKeHQ4eHY2VDM2XzdOa3Z4Nk9QdkdFcld3UVdDa0VNNGs5alVsY0cwaEsySmtuS1VuNWo1THlJcEhKa3ZPb2JyWlFNUnF2RlB2TU1hVVhmRWNFaTBjdmJJbUdPdjPSAboBQVVfeXFMT0VZaEIxZWdQb3pSd2ExU0lCbFJhSVBZRnoxOVVrYjdYaGJ5VnZYeXNtOTJhUll6bVlpS2t5Z1RnRlFVSFlBbWo0Q2lxQ3lNdWFtTTBNcWRYbVMyc3VNMHRSTGE0Yi04VEQydWMwMDBvcXhkVjlSN2xDbnlEaDVGdGpQRktGTDNMS2NGNGFkQk96anNRcHlKRzZENVRtdGxiaWs5b3R5N0ZtRHAzRjVXLV93c2l3aDFPQTVR?oc=5) |
 | 2026-12-14 | Sutherland（MIT）獨立覆核 15 個 Alpöge—匿名者—Claude 的 Lean 證明專案，比對 12-07 公布的 41 條聲稱陳述 | Alpöge、匿名者、Claude（證明方）；Andrew Sutherland／MIT（獨立驗證） | 全數完成：沙盒建置＋多重證明檢查器複查，合計 14,577,554 行 Lean；逐條通過／失敗明細未見列出 | [MIT 驗證頁](https://math.mit.edu/~drew/alpoge-anon-claude/) |
@@ -69,7 +69,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 ## 各項細節
 
-- **密碼學下界探索筆記（12-22）**：Anthropic 在 `crypto-notes` repo 公開研究筆記，記錄 Claude 嘗試為公鑰加密方案尋找可驗證的電路複雜度下界；repo 本身為進行中探索筆記，非完成證明宣稱，細節未載，HN 討論 203 分（[GitHub](https://github.com/anthropics/crypto-notes)，2026-12-22）。
+- **密碼學下界探索筆記（12-23 規模曝光）**：`crypto-notes` 一次公開 222 篇密碼學與數學筆記，幾乎每篇附 Lean 4 形式驗證；獨立研究者稱量太大，短時間難以逐篇覆核，科學人同日另文報導（[symbolic.software](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/)，HN 118 分，2026-12-23）。原始 repo 見 [GitHub](https://github.com/anthropics/crypto-notes)（HN 203 分，2026-12-22）。
 - **暗物質研究協助（12-22）**：Anthropic 官方部落格發文稱 Claude 不會直接發現暗物質，但能「大量協助」相關研究；具體分析方法與成果未載，僅標題可用，互動數 0（[Google News/Anthropic](https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5)，2026-12-22）。
 - **Claude Conjectures 開放目錄（12-17 公布，12-22 更新）**：Anthropic 稱分子生物學團隊兩個月內與 Claude 合作搜尋公開科學數據中的模式，產生數萬筆生物學候選發現，分享最有希望的一批並提供最高 $100M 獎助金供科學家驗證（[Anthropic](https://www.anthropic.com/conjectures)，HN 592 分，2026-12-17）。
   - **驗證狀態**：目錄內尚無一筆完成同行審查或獨立驗證，獎助金本身就是用來徵求外部科學家做這件事。12-22 出現首宗具名學術質疑：一名哈佛研究者指候選 #163 在細胞生物學基本機制上有誤，Anthropic 回應未見報導（[Wccftech](https://news.google.com/rss/articles/CBMitAFBVV95cUxNajM4TUZyYktfam9CTERrOU0wcDVfbDF4OTFSeTdUb2hycG9RZFZLZ2dPcGI0c1JXOFRubnlIanJmSUtDWHJyLXF5M0hFVTVRazFvellhSDRKeHQ4eHY2VDM2XzdOa3Z4Nk9QdkdFcld3UVdDa0VNNGs5alVsY0cwaEsySmtuS1VuNWo1THlJcEhKa3ZPb2JyWlFNUnF2RlB2TU1hVVhmRWNFaTBjdmJJbUdPdjPSAboBQVVfeXFMT0VZaEIxZWdQb3pSd2ExU0lCbFJhSVBZRnoxOVVrYjdYaGJ5VnZYeXNtOTJhUll6bVlpS2t5Z1RnRlFVSFlBbWo0Q2lxQ3lNdWFtTTBNcWRYbVMyc3VNMHRSTGE0Yi04VEQydWMwMDBvcXhkVjlSN2xDbnlEaDVGdGpQRktGTDNMS2NGNGFkQk96anNRcHlKRzZENVRtdGxiaWs5b3R5N0ZtRHAzRjVXLV93c2l3aDFPQTVR?oc=5)，2026-12-22）。
@@ -137,6 +137,7 @@ zeta、rank、費馬三項明載用內部研究模型，黑洞、黎曼與 VP≠
 
 **2026-12**
 
+- **2026-12-23**：獨立部落格 symbolic.software 指出 `crypto-notes` 一次公開 222 篇密碼學與數學筆記，幾乎每篇附 Lean 4 形式驗證；抽查後稱釋出量太大，短時間難以逐篇覆核（HN 118 分）
 - **2026-12-22**：Anthropic 公開 `crypto-notes` 研究筆記，記錄 Claude 嘗試為公鑰加密方案尋找可驗證的電路複雜度下界，屬進行中探索、非完成證明（HN 203 分）
 - **2026-12-22**：Anthropic 部落格發文稱 Claude 不會直接發現暗物質，但能「大量協助」相關研究，具體貢獻未載（僅標題可用）
 - **2026-12-19**：Alpöge 公開道歉，稱先前混亂的 Lean 證明貼文一半是自己的問題、一半是 Claude 在他整理黎曼猜想相關證明時打斷了他的流程（[Business Insider](https://www.businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12)，HN 13 分）
