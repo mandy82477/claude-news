@@ -4,8 +4,8 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-23"
-last_news_update: "2026-12-23"
+last_updated: "2026-12-24"
+last_news_update: "2026-12-24"
 status_main: "active"
 matrix_role: "產品"
 days_since_news: 0
@@ -18,9 +18,9 @@ attribution_count: 881
 attribution_last: "2026-12-18"
 top_source: "github-issues"
 pending_count: 12
-pending_overdue: 2
-pending_next_review: "2026-12-24"
-pending_signalled: 1
+pending_overdue: 3
+pending_next_review: "2026-12-26"
+pending_signalled: 2
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"

@@ -3,8 +3,8 @@ page: "topics/market-signals-ipo"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-23"
-last_news_update: "2026-12-23"
+last_updated: "2026-12-24"
+last_news_update: "2026-12-24"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/market-signals"
@@ -12,8 +12,8 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 10
-attribution_count: 51
-attribution_last: "2026-12-20"
+attribution_count: 53
+attribution_last: "2026-12-24"
 top_source: "google-news"
 pending_count: 21
 pending_overdue: 1

@@ -4,8 +4,8 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-23"
-last_news_update: "2026-12-23"
+last_updated: "2026-12-24"
+last_news_update: "2026-12-24"
 status_main: "active"
 days_since_news: 0
 parent: null
@@ -13,13 +13,13 @@ children: "['entities/boris-cherny-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 37
-attribution_count: 19
-attribution_last: "2026-12-23"
+attribution_count: 20
+attribution_last: "2026-12-24"
 top_source: "google-news"
 pending_count: 4
 pending_overdue: 0
 pending_next_review: "2026-12-26"
-pending_signalled: 0
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"

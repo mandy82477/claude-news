@@ -3,8 +3,8 @@ page: "topics/market-signals"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-23"
-last_news_update: "2026-12-23"
+last_updated: "2026-12-24"
+last_news_update: "2026-12-24"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
@@ -12,8 +12,8 @@ children: "['topics/market-signals-archive', 'topics/market-signals-compute', 't
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 17
-attribution_count: 133
-attribution_last: "2026-12-12"
+attribution_count: 136
+attribution_last: "2026-12-24"
 top_source: "google-news"
 pending_count: 0
 pending_overdue: 0

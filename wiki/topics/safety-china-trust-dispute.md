@@ -6,11 +6,11 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-12"
 last_news_update: "2026-07-11"
 status_main: "resolved"
-days_since_news: 165
+days_since_news: 166
 parent: null
 children: "['topics/safety-china-trust-dispute-archive']"
 page_role: "hub"
-days_since_news_subtree: 165
+days_since_news_subtree: 166
 inbound_links: 17
 attribution_count: 0
 attribution_last: null

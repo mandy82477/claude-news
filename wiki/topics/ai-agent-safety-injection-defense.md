@@ -12,10 +12,10 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 8
-attribution_count: 7
-attribution_last: "2026-12-23"
+attribution_count: 10
+attribution_last: "2026-12-24"
 top_source: "topic-watch"
-pending_count: 5
+pending_count: 7
 pending_overdue: 1
 pending_next_review: "2027-01-02"
 pending_signalled: 0

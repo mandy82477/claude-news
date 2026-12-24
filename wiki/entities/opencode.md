@@ -7,11 +7,11 @@ domain: "💼 商業"
 last_updated: "2026-12-19"
 last_news_update: "2026-10-19"
 status_main: "active"
-days_since_news: 65
+days_since_news: 66
 parent: null
 children: "['entities/opencode-archive']"
 page_role: "hub"
-days_since_news_subtree: 65
+days_since_news_subtree: 66
 inbound_links: 10
 attribution_count: 1
 attribution_last: "2026-10-19"

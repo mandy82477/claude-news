@@ -3,19 +3,19 @@ page: "topics/market-signals-customers"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-22"
-last_news_update: "2026-12-20"
+last_updated: "2026-12-24"
+last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 0
 inbound_links: 8
-attribution_count: 21
-attribution_last: "2026-12-20"
+attribution_count: 22
+attribution_last: "2026-12-24"
 top_source: "google-news"
-pending_count: 23
+pending_count: 24
 pending_overdue: 4
 pending_next_review: "2026-12-26"
 pending_signalled: 0

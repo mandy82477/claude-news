@@ -12,10 +12,10 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 42
-attribution_count: 16
-attribution_last: "2026-12-23"
+attribution_count: 21
+attribution_last: "2026-12-24"
 top_source: "google-news"
-pending_count: 13
+pending_count: 15
 pending_overdue: 1
 pending_next_review: "2026-12-25"
 pending_signalled: 1
