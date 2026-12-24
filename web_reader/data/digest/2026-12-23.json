@@ -535,28 +535,8 @@
       "pageType": "entity"
     },
     {
-      "id": "boris-cherny",
-      "name": "Boris Cherny",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-code-features",
       "name": "Claude Code 功能怎麼用：hooks、subagent、桌面版",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code-releases",
-      "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
       "pageType": "entity"
     },
     {
@@ -580,16 +560,6 @@
       "pageType": "topic"
     },
     {
-      "id": "ai-agent-safety-injection-defense",
-      "name": "別家 agent 怎麼中招、提示注入怎麼防",
-      "pageType": "topic"
-    },
-    {
-      "id": "ai-agent-safety-product-vulns",
-      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
-      "pageType": "topic"
-    },
-    {
       "id": "ai-agent-safety",
       "name": "AI Agent 安全與可靠性",
       "pageType": "topic"
@@ -597,16 +567,6 @@
     {
       "id": "anthropic-ipo",
       "name": "Anthropic 上市與財報",
-      "pageType": "topic"
-    },
-    {
-      "id": "claude-research-results",
-      "name": "Claude 原創科研成果與驗證狀態",
-      "pageType": "topic"
-    },
-    {
-      "id": "claude-research-use-restrictions",
-      "name": "Claude 會擋哪些正當工作、被擋了怎麼辦",
       "pageType": "topic"
     },
     {
@@ -627,26 +587,6 @@
     {
       "id": "community-multi-agent",
       "name": "社群做法：多 agent 怎麼分工與協調",
-      "pageType": "topic"
-    },
-    {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals-ipo",
-      "name": "IPO 與財務揭露這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals",
-      "name": "投資訊號判讀",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],
