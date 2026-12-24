@@ -2152,3 +2152,16 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週四 2026/12/24 06:07:42.00] Step 0b 冪等閘：news/2026-12-23.md 已存在（12:07 UTC 第一班已完成完整 pipeline：digest+wiki ingest+web build 全數 OK，單一 push 成功；17:07 UTC 第二班已撞閘中止；線上網站已是 2026-12-23 最新版），非 backfill 模式，本班（22:07 UTC，本日第三班，排程 12/17/22 UTC）中止不重跑
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-23T22:07:42Z] TARGET_DATE=2026-12-23 reason=digest_already_exists: news/2026-12-23.md 已由本日第一班（12:07 UTC）完成 digest+wiki ingest+web build（全數 OK，單一 push 成功），第二班（17:07 UTC）已撞 Step 0b 冪等閘中止；線上網站為 2026-12-23 最新版；本班 Step 0b 冪等閘中止，不重跑 digest/wiki/web
 [cloud daily-news-pipeline-cloud STARTED 2026-12-24T12:07:35Z]
+[週四 2026/12/24 13:29:03.00] === Agent pipeline start (2026-12-24) ===
+[週四 2026/12/24 13:29:03.00] Step 0 昨日缺跑檢查：✅ 無缺失（news/2026-12-23.md 存在）
+[週四 2026/12/24 13:29:03.00] Aggregator OK（雲端不抓料，ensure_gathered.py 確認 src/gathered_archive/2026-12-24.json 已由 GitHub Actions 就緒，cp 進單槽檔，84 則）
+[週四 2026/12/24 13:29:03.00] Step 1b 生成日報 OK（news/2026-12-24.md，文章數 84，來源 15/15）
+[週四 2026/12/24 13:29:03.00] Step 1c 確認 emitted-cache OK（確認 84 則）
+[週四 2026/12/24 13:29:03.00] Wiki ingest OK（六記者＋分類複核＋market 全數回報；開發實務當日不派工；分類回退 2 筆（1 筆已由原輪處理免追加派工、1 筆補派後判定仍不寫入）；轉知結案 1（H-84ce9d）、新開 0；devpractice 基準線降級為 48h fallback（狀態檔記的 sha 已不在遠端歷史），核對今日新增內容後候選 0 筆並 mark 推進；主編另補寫 topics/claude-research-use-restrictions 一則今日聚焦事實因模型／安全政策兩記者皆依可讀內文無規則退回而漏寫；商業記者標記 check_title_only_writes.py 與 reporter-rules/commercial/pages.md 的機械閘規則衝突，留待人工裁示）
+[週四 2026/12/24 13:29:03.00] Step 2b 讀者版日報 OK（daily/2026-12-24.md，12 頁當日最新動態）
+[週四 2026/12/24 13:29:03.00] Step 3 Wiki Commit OK（ingest_gate 10 道內容閘全綠；devpractice 狀態檔補 commit 後 gate_web_build 轉綠，REPAIRED: 補 mark 推進 devpractice_state.json 基準線）
+[週四 2026/12/24 13:29:03.00] 測試全綠 - web build 放行
+[週四 2026/12/24 13:29:03.00] Building web reader...
+[週四 2026/12/24 13:29:03.00] Step 4 Web 建置 OK
+[週四 2026/12/24 13:29:03.00] Single push done (news + wiki + web)，第一次 push 成功，無衝突
+[週四 2026/12/24 13:29:03.00] === Pipeline complete (agent) ===
