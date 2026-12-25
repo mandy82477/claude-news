@@ -36,12 +36,12 @@ def _const(name: str) -> str:
 
 SRC = "".join(
     [_const(c) for c in ("BARE_URL_STOP", "JUDGE_KEY_RE", "LEDGER_DIR", "ledgerWords", "TOC_SOURCES", "ENTRY_SOURCES",
-                         "ENTRY_FIELDS", "PPL_RECENT_DAYS", "issueState", "MARKET_DIR_ICON")]
+                         "ENTRY_FIELDS", "PPL_RECENT_DAYS", "MARKET_DIR_ICON")]
     + [re.search(r"\n  const isEntrySource = .*?\n  \}\);\n", JS, re.S).group(0)]
     + [_fn(f) for f in ("esc", "bareUrlToken", "splitHtmlTop", "marketDirIcon", "judgeCard", "ledgerVerdict",
                         "ledgerRowHtml", "splitTailParen", "isSourcePrefix", "splitEntryHead", "entryHeadHtml",
                         "entryFieldOrder", "pplRecent", "pplBuildIssues", "parseCcVersion", "cmpVersion",
-                        "newerThanLatest")]
+                        "newerThanLatest", "issueState")]
 )
 
 

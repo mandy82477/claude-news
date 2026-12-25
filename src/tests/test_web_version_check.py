@@ -60,10 +60,15 @@ class TestVersionCheck(unittest.TestCase):
 
     def test_filled_and_suspicious_version(self):
         html = self.run_js("vulnCheckOutHtml(D, '2.1.20')")
-        for s in ("修補版本比你新，先升級", "已涵蓋 1 條", "版本不明", "沒有修補版本可升"):
+        for s in ("修補版本比你新，先升級", "已涵蓋：修補版本等於或早於 2.1.20<small>1 條</small>", ">舊洞</a>", "版本不明", "沒有修補版本可升"):
             self.assertIn(s, html)
         self.assertNotIn("沒有打錯", html)
         self.assertIn("沒有打錯", self.run_js("vulnCheckOutHtml(D, '2.1.3520')"), "多打一位數會變成全部已涵蓋，要提醒")
+
+    def test_covered_item_prints_what_is_left_to_do(self):
+        html = self.run_js("vulnCheckOutHtml({...D, items: D.items.map(i => i.name === '舊洞' ? {...i, impact: '不印這句', after: '已外洩的金鑰仍要換'} : i)}, '2.1.20')")
+        self.assertIn("升版後還有事要做：已外洩的金鑰仍要換", html)
+        self.assertNotIn("不印這句", html)
 
     def test_enterprise_helpers(self):
         self.assertEqual(self.run_js("['2026-06-30','2025',''].map(entShortDate)"), ["06-30", "2025", ""])
