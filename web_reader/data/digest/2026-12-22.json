@@ -579,11 +579,6 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing-incidents",
-      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
-      "pageType": "entity"
-    },
-    {
       "id": "sonnet-5-5",
       "name": "Claude Sonnet 5.5",
       "pageType": "entity"

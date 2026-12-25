@@ -380,29 +380,14 @@
       "pageType": "entity"
     },
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
       "id": "claude-code-releases",
       "name": "Claude Code 版本與發布通道：現在到哪一版、該跟哪條",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
       "pageType": "entity"
     },
     {
       "id": "opus-5-6",
       "name": "Claude Opus 5.6",
       "pageType": "entity"
-    },
-    {
-      "id": "ai-agent-safety-injection-defense",
-      "name": "別家 agent 怎麼中招、提示注入怎麼防",
-      "pageType": "topic"
     },
     {
       "id": "ai-agent-safety-product-vulns",
@@ -442,11 +427,6 @@
     {
       "id": "market-signals",
       "name": "投資訊號判讀",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],
