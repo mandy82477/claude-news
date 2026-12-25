@@ -2171,3 +2171,17 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-24T22:08:12Z] TARGET_DATE=2026-12-24 reason=digest_already_exists: news/2026-12-24.md 已由本日第一班（12:07 UTC）完成完整 pipeline（digest+wiki ingest+web build 全數 OK，單一 push 成功，commit 8904f8d），第二班（17:07 UTC）已確認並中止；本班（22:07 UTC，本日第三班，常態日三班排程的最後一班）Step 0：昨日（2026-12-23）日報存在，無缺失。Step 0b 冪等閘中止，不重跑 digest/wiki/web
 [cloud watchdog-push STARTED 2026-12-25T01:31:32Z]
 [cloud daily-news-pipeline-cloud STARTED 2026-12-25T12:07:46Z]
+[週五 2026/12/25 12:46:04.00] === Agent pipeline start (2026-12-25) ===
+[週五 2026/12/25 12:46:04.00] Step 0 昨日缺跑檢查：✅ 無缺失（news/2026-12-24.md 存在）
+[週五 2026/12/25 12:46:04.00] Aggregator OK（雲端不抓料，ensure_gathered.py 確認 src/gathered_archive/2026-12-25.json 已由 GitHub Actions 就緒，cp 進單槽檔，64 則）
+[週五 2026/12/25 12:46:04.00] Step 1b 生成日報 OK（news/2026-12-25.md，文章數 64，來源 15/15）
+[週五 2026/12/25 12:46:04.00] Step 1c 確認 emitted-cache OK（確認 64 則）
+[週五 2026/12/25 12:46:04.00] Wiki ingest OK（六記者＋分類複核全數回報；開發實務當日不派工；分類回退 0；轉知結案 0、新開 0；主編排除 22 則經分類複核記者逐則覆核無誤排除；安全政策記者標記 ZDR 資料留存說法與 12-23 日報有落差，留待下次本機 session WebFetch 官方文件核實；gate_web_build 首輪紅因 devpractice_state.json 未隨收尾 commit，已跑 devpractice_diff.py mark 補推基準線後轉綠，REPAIRED）
+[週五 2026/12/25 12:46:04.00] Step 2b 讀者版日報 OK（daily/2026-12-25.md，4 頁當日最新動態；聚焦 2 條因來源僅標題層級未被任何 wiki 頁收錄，主編判定非記者漏收）
+[週五 2026/12/25 12:46:04.00] Step 3 Wiki Commit OK（ingest_gate 10 道內容閘全綠；entities/pricing 母頁 callout 落後子頁 pricing-incidents，已補覆寫）
+[週五 2026/12/25 12:46:04.00] 測試全綠 - web build 放行（REPAIRED: 補跑 devpractice_diff.py mark 並 commit data/devpractice_state.json）
+[週五 2026/12/25 12:46:04.00] Building web reader...
+[週五 2026/12/25 12:46:04.00] Step 4 Web 建置 OK
+[週五 2026/12/25 12:46:04.00] Single push done (news + wiki + web)，第一次 push 成功，無衝突
+[週五 2026/12/25 12:46:04.00] === Pipeline complete (agent) ===
+[cloud daily-news-pipeline-cloud OK 2026-12-25T12:46:04Z]
