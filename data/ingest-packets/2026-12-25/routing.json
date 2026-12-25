@@ -1,0 +1,472 @@
+{
+  "https://github.com/luchasarie/bro-skill": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/SLEEPYBQ/MemoSync": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/deenukhan/animation-styles": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/j3lte/dutch-data": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://wikimile.com/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/11447": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/12346": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/30457": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/57371": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://kestrel.gg/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://ravens.run/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.ycombinator.com/item?id=51038470": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/DimitriBouriez/relais": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://agentchatroom.cloud/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/ktataa/patchbay/tree/patchguard": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://poker.sanskarshukla.com": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://getfindchats.com/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nQjZtMzdfRnpXMHl1Yml0ckx4RWo1WDg4SklNcno1QXlLcTBiUDRYQnB0R2R5WTJBVmJkQWVXVFJER1dCMjhBVGVSRm9tZ3J4YWdjaUxRaXpHRlpDVUFFVXoyWDc3Q1V5MUtDdzBEYmt2WFRYV3c?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "專頁定向抓取（competitor-landscape）",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyb0JFNXV5bWtUbkd2WGZqMEJfUTd2NllQb09SQmRRdkJTaWJfTGVQSWZ1MDJoWGNjVE5wNzFvX0lvQWJTSy1qUnYtaG9lYy1fYXhtSUxURDdkcWdUeXc?oc=5": {
+    "categories": [
+      "功能",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附；新能力＋安全風險提醒並陳",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaV9Ra25TMkM2N3ZhbmlFTExDMTFMUkR6WEtENFV2MGRMVWVYc2h2cU52ekdZUWJSVHlTeGJTRy1DdF91cGh5M1RYeDVtRnQ3eFFqSm9Pck5YbWpHRl9FbGhxSnlsejVZMGs1cUVHWFJGcWF2XzVlaGw4MWQxWS1QYTcyOHdPNnY5bmwwUDE3VkY4d1hOdkZTc0hn?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "標題層級，發言者身分與細節未附",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQV8ySGMtVFZfVkVsOVE0Z2x1NFJ3ODBqUGtYNEZEZnVydHVzZU94LUlSZ3FUZmoyMEdpekd2VDhmaWIyVmtNMHpxaUF1TW5LMzVQUXhQZDBfNTE5a0w1dHdaN1JGLUtacjRfQml2Z2tsMC1mVDA2cHF2dFQyWUdXeDJpVWtkaVNEX2F6X3RKZFBIeGJEbjI0QlE1VmRvQ2ZodGc?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "專頁定向抓取（ai-agent-safety）",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9obHhncDg0NzBDQWdJV1huVHpHa1Jjc1ZtX1JyVEJDY2JrZUZSUzljODM4d1lqSjcwU1czNDVDTWd3c3g1NFZQUm1kbmZodFZaQzVIUkk2TmxNRDVDa044R0NBbDJ3TnF6QXhNek9iSWEtbGp2MEE?oc=5": {
+    "categories": [],
+    "reason": "標題為臆測性討論、無具體內容，非新聞事件",
+    "note": "",
+    "summary_override": "標題臆測 Opus 5.6 的模型譜系是否源自舊世代（'Claudeslop'），未附具體論證。"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VVG1laHpud241N1ZmY253RDViMURyT1pKVVJ2VXFhbk8tbTc3MENDaUI4bHpuM0cwYW9XMWQ2ZVl1dlRmQk9ac2Vaczdramo5VElkSHg1bk5feXAzbTBzWEJ5ai1LeklYVENINFRyNzU?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 Gemini Helium 與 Claude Opus 5.6 的 token 價格與任務成本，SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "專頁定向抓取（competitor-landscape）",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTNDeXc1TG9IUWFuMVFpZndudTVGX1dheHppSFNkVG1KWlFDYlZ3N1F4M0hBRzFaS051M0pJdE5FclNiVGFjQUt0R0ZmZC15cU5xVFVjVHNfdWtPQk5NeGxkY2p3ZDRwemp6VDBxeE9oTVp6ajNKbmlQXzI0QnhvbGF3WWUxd0dYMGY0TlcyQ1BDazA0clFBRXl6TWZuT0hCRmZLU1ZJSFRTSEd6TThNdTdmQzgxNlFPaWNGWlF3eGpILUxqMzBZV1FhWjhkaHc3UVpISA?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事，market 記者另行處理",
+    "note": "",
+    "summary_override": "報導 Anthropic 股價創歷史新高，純股價動態標題。"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE12QWFtRFhqV09uRC00N1dqQ1dwS2I2UHJ5a1U1bU93T0pXNGM2cnNiSEJfSGc4STZaQTRwVW01el85VkEwLXpyNzk2aWFmOFdsTVUzM2hIU0FxSDFxdE1kaE16X3NXTXB2X1o1RFdSUG11SHhGdDB3SVRUUdIBgAFBVV95cUxQOUR0Nk1PYktOQ05lTTFZQVBFaFlIcWxpb245RDQzM2NuYjB4ZXgyMDNQWWFXMWQydHNGWjQ2bV9BNTlRY0R1cUx1Z1JGbzduTVI1TllwSnN5cmlsYzg3VXFnZ3NhWGZLYlJzMGxmNGl0YnVXeUdoYVVlMzQwNmxHMw?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oUk5TRGNCUm5fbUhuOHQwZ0N5RlNYem1zOFpRQ1VYakRfTDEzV0o1Yi1GWXJQLXBVSTZMaXg4MnB2ZjZtTW1oOWFxeWJiZTBBQVNSR19VZXR2aHl6Wnp0eFlZNVRnbVlLN29COThObUhXUnV0?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事，market 記者另行處理",
+    "note": "",
+    "summary_override": "討論 Anthropic 股價今日上漲、買盤推升至新高，純股價動態標題。"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDhSSktaYUFDMWFodWFnekV5aDY3MWZJc3RhSEwxa1NKOVZqNWZkZmNCR3Ffc0tIcTZBMlZCaUs3dGhxd2c0S1lWM1dhY0ZoVzRpaWVHTWxKQS1zbWFZZzllRDlnZDBRbmtNUGwzM2VvUHBCQWg4a2gzbTFKQ1RTS0ZFTVhHT0tMaUhJdXZYTFZUUVBiWm4yRlJCSHZJaUtnV05jeGRXYw?oc=5": {
+    "categories": [],
+    "reason": "股價預測文章，無具體模型延遲事證，market 記者另行處理",
+    "note": "",
+    "summary_override": "分析師股價預測文章，稱 AI 模型延遲恐影響獲利性，未附具體延遲事證。"
+  },
+  "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOMl9MYnQwR05LZzZXN1VYd05VSDNJU241djE3ZDYxckFPSjF4LXpyNEJDeWpxYzM3VTVvaVVMMzR5a1VhV3VIeDRmRWo?oc=5": {
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZTWtiSG5ueTJqUGhPTDlCRWx4ZGRBLVk2eG1OTE8ta3YtR1dxYnlQU3cwdjVOM2FjRFlhRE1ra20tck9uSTJZb1NUa29KOTl6NkNB?oc=5": {
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUJJWnJ0MWtadm5XQUJKb2VGTk9ZUUF0Y2NpYl84U1lJVkI3WUhFNTVKSXA4QnIzcU5iQjBHY2lJNWs3STNIN0RNako4TGh1WUdHakY4dVZXb253RUV5LTNObjBOWXJXSkRuTDJ2NHpWMFhwMEU0N0w5S2dRbVMwQVpiX3pQYUhKcUNPVVdHYTVkMEFLYTRFVEFCUXN1Zm5hYWdwdkxTbFEtVk9aWnkwa0Z6WUtrWjllTGVETFozaU51QjhCVlE?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附；與前日報導的 ZDR 選項說法有落差，待官方求證",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZndtVDhPckVYcV9RVXhsblZkNHZQTXRVaEx2MEdwb09Nb2NhS2lfTE1WcGotX3dabndLMTZOMVhxM2UyUS11S0UxZ3dZTHFBMzgxLTBLUGxrS0U1QmxmTl91UWd4OXdLUU44QWhWcTFhb2FNaE9FVk9pN0FQbkdfb2RiMHBIeVR2eHNkejdkM1JLMTc3?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事，market 記者另行處理",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnZ6eU1GQjNmSXRpbFcwbWR3OEpBVmJFRGhybzJHSlFIN3ROalFoYzNFemZ0SHdqNG5HeVRTenpOaV9GTmVxbUt3VTZBUVRoUlNXZDAwc0otdjN5cmd6cF9ULU1uUzlTVnA5elUyTHVncjV1VGJSdFNUSldQMDQ3UWY0RkJkX1lpbXB0Qk4tTzNwRmE1OUtQZkY2NVBjcXhWZlVmSlhzWXg?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwUG5EUmswWllwclJaTWd2RW1SeVZUTUZnaVBWTGMyNGdGZElwRDlYRlVfaThBQXJiQ2NiMWk3cGx4MGozWGR4V09aVU5leUVpZzJRX3I5cGtzTkxKdkxyVkVyS21qZERp?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 GPT-Ada 與 Claude Opus 5.6 同日發布，SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE04Wi1iNUlQT3BUR1VlU3NhMUJxZXZkU0hBOXp3ZFNGUU9CUU8xUkIzWnhuY3NVd0wxdXRSYlJ4amR3dU9kaTNGcktaYU1NamtVd1ZndnRoTnVVMldEYk84em1PaTA4MG9LLUE?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 GPT-Ada 與 Claude Fable 5.2 的分數（37.1 vs 15.6），SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FaWRFcllicUxHajR2S0JWN2ZYM1RSSDVwMmVQTURNcjlhOXg2WTV5RFp5alc3TmVzYXhRd0xyWTFDVnpDRHpnRVlkRF9sOFQxUUxGSTBaZDBmNVhuZW1VcDhhRXNXT21OZHYw?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 Claude 3D Builds 與 HY3D 3.6（聊天式 vs 單次建模），SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DenFHeXRhUUhqYlNHN3lMTHhYdUZzdVFZbHdRRnJySXJXMXZXM19iMEhJVEJiTllZZ1I2c25LTWxSMEVndE9CcVNjMFFONHJyNEh2dksxYlhJY2NqWHIwaml2MDFzZDBKdVE?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 Claude 3D Builds 與 SKY-001（beta 已上線 vs 仍候補），SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRU5aeUU1cFlydFViMEk1SmhCc1R0bzJOdnRoX3AtSzVvajROaVdnWlF1VFRkR0xzMmdiRmV0WTF6RFFCNWxvUkpaOHpEaS1mWkEzV1gtZnYweEp4dENWeU1YVjE4ekZydXBVeGxILU5sRndud2tpck9MZ0lYMVpyLXBOSUR2RVBUemNqZWFPcmMxZFhJXzBINXEtMA?oc=5": {
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附",
+    "summary_override": ""
+  },
+  "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "專頁定向抓取（competitor-landscape）",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzNEeXNVY2FwcUtzZmlGeUZxSldzQVotZkNoa2tKVlVQeUFhUE40SVE3VTg1cTJ2blpzOGI2b3JUS1N6b2d1UmljRjduUFY3U3RsZmRFTHNoczlBS3dQNUFzSGwwSEpxVmhjSUJaSmZpOVdOMXlOazdOem1nSzBuTmdzSHZ1TW9Kc2NWTjBYdFdrM3VWREdQenNMVmc2Z0FKNUE?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "專頁定向抓取（ai-agent-safety）",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVUVNkMjdrQXJqb09iNXdNQWxqVW9vZXBFdWpVWHpCMFJqT0ljaGI0aFVSY2tnSXFQZTZJVlNHLUt5OWU5Njk4QkFpX3NGNHBHMDVSaDcxeVJDNjFTYU82aHlXZHUwa0JDX05lQ3RB?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 GLM-5.4 與 Claude Fable 5.5，稱 Fable 5.5 尚未確認存在，SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE14cGN1Wnp1S0tqUFhsNEhaSmZsdUYtZE1oYk1jblpYZW5xTjlkUlBPUm1vNzNwX3NJeFRQb2ZQZVRESWx4YjcyR0ZQZ0J4Z3FzOUlQdTQ3Zkd0MkJRVDVQS1YxNGFONmFzeFE?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 GLM-5.4（開放權重）與 Claude Fable 5.2（$8/$40 計費）定價，SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQXJjUEFqRGQ5RmJYc0E1U0NoMlJpdXI4S1ljTTRiOWxUOFk5N24zOXhuZDZhQjZhNTdzYlowZWItZ1NwQ2d1S2o3ZlJHYjAzd0lJSnBzVS1ESUtkM3ZwRlVoU2RHOHlJWHkzeDRTT1pReFR4NE1GS3JoRS1KbUdwMzFYcGhLS0I1U3lSSGVobDZaemJHbnljZWdtX0xYNHRiQ19WZ2c3SHM4RGZjblJfb1hWMVRRZUFfNGMw?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附；與 #48 為同一則 PR 稿件跨媒體同步",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事，market 記者另行處理",
+    "note": "",
+    "summary_override": "報導 Anthropic 股價在正面報導與 Claude 新版發布下衝上歷史新高，純股價動態標題。"
+  },
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXdrT2ZrTzJBdlJIcHNjZDV2UFNvM0FPT1M5cERFbWFhaUc3clB3ZXVJM0hkWEFUdVQwbGdQQkJWSjNLSnRWLUFRTVhta3RENTE2QndjSHduWDMxZkZSaTNqU3gtSGFlb1VSRU1xcXZud2xYRjlyb3Zxc21TYVN4dEllSTlQR3lXOGc1RXpnS3lqY3pocU9Jdk9SMzN5cE9zaUFSejdNNWQ2R0NqUG9UYUNqUVpFMVlQN18tdEFQc1FTaGxuOERYM0lnekhSTkNRWHVBa3N3?oc=5": {
+    "categories": [],
+    "reason": "分析師股價評等，market 記者另行處理",
+    "note": "",
+    "summary_override": "Jefferies 分析師喊出 165 美元目標價、建議 140 以上加碼 185 附近減碼，個股評等文章。"
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事，market 記者另行處理",
+    "note": "",
+    "summary_override": "描述 2026 年是 IPO 大年，Anthropic 與 SpaceX 表現強勢、Cerebras 與 SK Hynix 相對弱勢，廣泛市場綜覽。"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUm9aa0U3MEpxbkc3ZzNIdkNnNEZkZnJWaE5KcHVXeTRTQWZSSHFhV2FpdXRMNkR6dmpfekZTMmdYVEsyWTlhQlNyS3EyOGkxaHFoUUZYLXVpbXVwWm9ZeVpuMXZ5MnhyOEZuck1wS09DT0hKZkE4bGp3eTVtWVEzazRSdFhEeFQyMUdBeHpGOV9nQkVORFF4VW5qY2g4cDBDSk5qanJjV0pubUtE?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附；與 #44 為同一則 PR 稿件跨媒體同步",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGVQZW5jNjhHbW5TQTcxWWNOSkNuZFM2QkVFSk00eEJydm9zenM5Y0pGRXR4ZWpWOFZEYUxxc25fODdjdUp1MDZhd2R5WlI5RDBjTFJmTExoZjlpLWt2OGlyWFJUVGlnTGh5bFN0aFlxWmFCcExVdzdIbkpkUWo4ZXRYdnBpMy1JSzhQc21rbGwwS3BBdlRIckUwa2dlWG5pSHNrbUxtSnZ1eGQ3QUE?oc=5": {
+    "categories": [
+      "商業",
+      "社群"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yUHRvdkJ3aDl5ai1tZmNERnJKWnQxM0M1ZHp4WEVMaGk4TVBOWmNISndNem5ia1h0a2FQZ01Db0EzVHB4eVc1MDV6LVFuVUlLMGVmZ3pwYWgyeGl1NW9MOGlGRFUzUkxEWmdwcXlKdGFvREVr?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 Claude Opus 5.6 與 Fable 5.2，稱較便宜的層級勝出，SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiaWtLYVdIZzYwbFQ4cFFqcVFKTG96ZnRYWXNNY285TFIydTE1bkJMNlZqZ01MSDExLTVRbG51dm8tUVVERC1ieF9RZDh5UXY4WXdzT3otMVFBdHM4OTJaQnd6eHA2RmZ6aENaUnNFVjB3UC04LVJsMXhB?oc=5": {
+    "categories": [],
+    "reason": "SEO 比較頁模板內容，非新聞事件",
+    "note": "",
+    "summary_override": "比較 Claude Opus 5.6 與 DeepSeek V4.1 Pro，稱後者無模型卡，SEO 模板式對照頁。"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVNndHQ4cmd4SXJsSjZvUkpGa3ExWVFxNkh5SDBHaGVaaEJZbDFONko1ZWstM0lXaFBrNndmb3pueXlhZktnUXpOT0c5aGVJZ3JXLVFYV3Jnc3RKbDhjOVBNTmNCMjVVdjNGMVZnTHJFNFRMMlp4RkE5SEl5WmN1eGkzMGo1d3RXQWlQMy04ZzhRMDZfcEZRSFRoY2gyWHAxNk14ZnlYTQ?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事，market 記者另行處理",
+    "note": "",
+    "summary_override": "每週市場回顧：通膨數據與中美貿易消息帶動股市，Anthropic、SpaceX 列為焦點個股，廣泛市場綜覽。"
+  },
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVnJtY2RfNnd6WUtMQnF1a2dMVS1Hc2Jhajh2a1lYMG0tdVh6VXpBT2N0WGxVNnV5OWRwVTRLR0U3Y2p4M0NUa01saEJvcWhSNzZEbXdUTnZ3MndPRGRscHJ0LU0zNXFOZ1lOdm1UWng2aS16bUp0SXpfZGVCSGx4aERheXRiR2x0dE1GWWF2TUF6S2NUbjRrblNORGQ0YVdvcmczMk9YanI3Y1I4ZG9mYkkwcVN1WUJfT1c0TTlxbzUzbGRaWTc2ejUteTlyT0JaNVFfeEdFT3JKc01zLTJ3NmlvUVAydHdZQmZ1XzlDc011UVI0bDZMM29B?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMigAJBVV95cUxQelRyNjZ2SDk1SXhSRFJnUXBPM3dKR0FYS3RteGpvOC16NzZQV3E5cmpRcG5WalBCdWhTbkhtcTZQcURBTnY5ZHNTa2JlRDU1NXE2OEdnTnY1SV9tbGJmVFV0aXlILWVCZno2Vk90QVVQM3h0N29kdUpCVWdBaVl0dmdOYnZjQkdjSmJQNVh6N3RMTEZXOER1ZEtXbzRXVkhBdVlpT010SjJDSnRRMm9vU3hlTWtQTkRBZWRFbFZvUHBZV25xZUZDTDBxaTZvVFpCancybGRVOGNQazJSa2xiZDc1d1ZNWVJLeDc4ZE5saFpCT0pZRlZFTFhIZ09QMjd3?oc=5": {
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附；股價部分屬 market 記者領域",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0xrVS1CQU5nbHVxcDFjaUU1UGdqTzFWVFk3Nm9FcV9RclpXY0xOOVhrNE9BWmFGY2JEdk9icElOam5HS1NncE1OUFZJNGNLUGphOTVVeWpkSngta19ocWcyVE5nZ0NLUXBDNkNIa010MGZHTjFnVTZvS3dpSVlOY0tQVTNib0VYNkNWRE0zbUpzM0ttMzhPcGl1SkZ2ejJBb1gxSTFjUXlyZ1ZEbFdJeElYS094MW5rQWtWNzJ3a0ZKN2c?oc=5": {
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOekZHUUJsU2RYbGJKak5lSzBuNzVxZ08wTGhncl9KQVFYR0FLWHhONzN1Y0N6SWNoVV9HNVExLUMyS21WZUF3UVh5Q2I2b1p3WjNJWVJXOVZOYU9BOHR1M0xMN25GNlZ4S3RJeHhyQ3pZWlA0aFRuNERGbDAwbk5yQkNjVG9XaWNld2pHZXk5M1V5NmdFM0ExZ2UySVNCclNQM1BtbXNERVk?oc=5": {
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": "標題層級，細節未附",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE8zc2JsTTlkVVBQV25wTnVhV0JtRWhqNjNBR3ZtQS1vaEViZzRvYjVsLWQ1SGc3Vy0tLWxGSFBPa0hvZ2Rka2NWTktGdXh0SVVHVGdNdHl3NGpsOWdmdkJNWm0yaGVMa1lZNWw5TE1EdnJfQQ?oc=5": {
+    "categories": [],
+    "reason": "標題無具體內容，非新聞事件",
+    "note": "",
+    "summary_override": "僅以「Opus 5.6 與 Sonnet 5.6」為題的短文，無具體內容可判讀。"
+  },
+  "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaGg5cGRoMWZjSlRfeXBZSjB3OVpQamNKNTQ2bGNaaEpIOXdtUmJEd2NlUEdrdnN1RkdSRllDVkpMaERlU0RmQlJtYkg4enlZM0pmWGVWNTF6MXl5eVVaZjJLb2YwMXVzRkFOeER2NFVCVzlqcjNOSEhnRXlkNVdtdmVuS3poMjJQOVNYeTg5eE5xVXRwT0FUTEhvdkRCaXpjYm11X09nYnlhdi1JSWZNZGc0UlZLWVcwUjRrZXBYMlRWRzQxSHM3djNEbDBoS19hTFVTVUxnMExNeFVIa1BuRW4zeWhMamFDcXhua0ZITktZVmE2MjF5NA?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事，market 記者另行處理",
+    "note": "",
+    "summary_override": "財經主持人 Jim Cramer 稱 Anthropic 是「適合給孩子的股票」，股價單日漲 3%、一個月漲 80%，個股評論文章。"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVBuTmh3TG1ZaDVqUDBmeG9QMU1YNFNWV080QWZ3TXRVbU44VERkZGdXWW1OakNCdVFxLTdfUHVYbEozcHBDanhVdDRWWk1DWlF5ZDl4ZGhmSVNZS2I2RTJiMXVpWDN1Nk9fZlV6YUQ2NWxrajBicVNjZXM4aFZaWmdyMURRN0V2TDJ0cndaQzNldzhMX3h1TkpjOEF1V3Q1cmJJLXVHY2tlZ3c4dTBFT3dnNzDSAboBQVVfeXFMTXBmdGxIREtMU3I1Qi1oRkZudHRoZTFmV0N1cVo5THJXV19HS2JKMlc1cWt5MkFGOGtXT2xDb2xtZkN1LVAyYl93ZG9PMkhfanUzdFJTNWdUYVNsM2pCUkRxdGU5N1BxZHo0a1BqWXVCMVJKUVFSREJ1cGxsMEZOOFhrYWtZcFJlQWJ6d3VVME1rM2NBQm9wSVItby1CZG5RWHBLYV9MOUNVUlQ4VTJ6VUNQOHI4S1h6THV3?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事，market 記者另行處理",
+    "note": "",
+    "summary_override": "週四盤中大幅波動個股清單，Anthropic 與 Generac、XPLR Infrastructure、SK Hynix 等並列，廣泛市場綜覽。"
+  },
+  "https://news.google.com/rss/articles/CBMipgJBVV95cUxQOTR1bG1YQTRON3YtSXNBY3NhcEU2WUpmaXVTc19mNElqLVpuVkRXOWczanczWFlpZl9VdXcxOVRNVnhnQlhmMkROMnEwOTM1TDVEN0gxRnhRZUdvc1RUZ3hfckktSl9UeEZ3WEtHcGZ0blB1RkRfd3RheGZDUDVFdFZyMWtpTkdjTndaanlOajVhTUVieGtMZWFNMTJZZlFLdE5yV0p4ZlI3TjNSdW1BVHhZazNSSnhWXzkyazAwaGdKTXlHZzAweXlCa1BETlpLTTBZa3JQcnhrNmxvNUY0aFJlTzdGZXZMWE5SajZ1YmN0a2xITC1iV2IxWkN2WHpHQ0YxNGRkN0F4Q0V3NGdRZ2JUMzY3MExEV01BbXd6VUFLZnZnZWfSAasCQVVfeXFMUFllT3lKZkVGa2ZITXhDWklIRDdQdHo1OTE0SUdoTnJLNERkc0xMMTBRa0p0bnZoSFlrczR3eGtDX0NfTmJIYnNidXVXajVrUUhZY29RTDlMcHJmS2EtaXQxSzdVUTl4TTh0NVY2QUJ6dzFHVG1fWFRHX2wwWXltSUNkNG1pem93LXIxak9sa2tpS2oxbG84c3gzTFFSTURsbnptMUVqOGxhZDZtWjFaQnVkZkw1ejV0em1fcmRfeFlnRFU0VTYtalNLS0NQMTRlTllGYkxZMHpJczhTdHVsaHpEMkhHaXduTjRGeUJUenp6ZG5NOEFCSHd0RDZBVlN2Qy13ZzdKNGEyUFdPRDhEUk9scUNGd3BQZGRURTZOVzNjdDkyeFhvS3Y2bnM?oc=5": {
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": "標題層級，共同創辦人身分與細節未附",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWd4N21LaUdZUDhLSm9RT3h6UXZJN0dOMU54MnZyYjcwSjhKdVpSWEtIWS1HemE1ZGhLNHVoYkk2ZDVieVQzQWxtZjQ1OEdNUndqQm1KZ0ltNGkxQUJDdUJ5elFjVzcxT3k0WENUaXpXaURiSmpUUnFZOFRfeVo3Yk1ZUVlINm9ySkJZUWN1WGsweERkZVV4MWNEaGU0TXAyWVd3cHZ3QlYzR2pMN0x3Ug?oc=5": {
+    "categories": [],
+    "reason": "分析師股價評等，market 記者另行處理",
+    "note": "",
+    "summary_override": "Seeking Alpha 給 Sell 評等，質疑華爾街「64% 市佔率」假設的算法兜不攏，個股分析文章。"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxObWI2Qm9ZNmVtNGYwdjJZdFpzbmJ0X0VRVzlxYzNCX2N1ck1sZTctYUVLX1J4V0YwYUt6a0FSM2x4RklLbnZDQmZWVkZsMEZ5aXNXVFN5S2F5ZExBUnNfRm1lakRKd1FFM3Z4R2RGSDk3SXpKZlUzeV9zZm1ZakNaMkM4VndqMWllT0NKcW93TGt5RVBYTFdZT1N2RThXdw?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYy1zd0UzeVBTbHR6cERldTNQaVF6c1pjZmxqclhJVW1FRng3aGpPa2ltaGFkUDVmVklVcm5uM0JQdUVYZW4tYlU5M0lFeFVPMGxqdDZRNWxCRE1JZmRkUWFWQ3EtTDB3cWV5VjZZRTdTTjVCTzhlbGdobTRkZ2F0OEZIdXBjLXFIc2xNMWhZTElpSm80UWNDNlpDLVpCRWZQNUdhZDdad0hCN1FnSzlDVkNOcWFzam9UUDRza1llNFdpS1JTRGZhODB3d0lDVGVvbFJrR2c4US13b0gt0gHiAUFVX3lxTE1tQnlkY1dadVpNM0tyYkNZS1Rob0JKYVNZc1NDUVlLYTEwbXpFcWYtQnFtdTlkanFReHg1Q0dELUNOck9LQy1STkhWR1cyQ0ZSeEZOUG1mRXBhT2pRNDNCTXBpZDlFcFVMZEpYVnd4c0liRWJXWXprb1g2R0xTc0tyVVJYOWNmNGNwbTlOVUpmNS1QY1llQnV3SkpwVFNha1poQTBKRFppNTROU1V1UUZTbmZxb1U0Qks5UUFuaTNNQ3B2LVpVQWNINjBwd2xacjhMTmdyUmJHNXdFbDlVTWpIWUE?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "標題層級，單一來源，細節未附",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGVGXzRYanFTX0Q1RXczY0Jza25kV1hROFFTM2FtT2oyekFNaVRKZWJ2aDZmZlphX252YzY0NV9DX3Q2dnI0ZDVlT3NXQjN3RnpKUjRPZzZtQjFGZkZiWENONjd4VWRtTUJXck5VcFJ2Z2VfN2M5eE8yY0xVbXRaSy1OVm9KdHh0VmRtNkNVSzF6M1daSzNfMlRpZzdlUXhhcmF3TEx4Y3dTMWJrZl9oU01lOW43b1NiVEV5U0Y3Rjg2RUhRcGNzZm1PbXRxMVnSAdQBQVVfeXFMUFA1OXY1VHpzeVluU2tUbjBOM1dQOXhmZ3dNeWxJSkVNRTNJaTNrZHdaUDFyME44YWZIX2g5cTN3OVBtQmlFYmRwUDRWV0ZHYUlmWGE2WVgtdlBKdEtmV3BqblNyVGdTaEhPcFppamIyaGxLY3ZTOWhHNjF1UWhkRzNqcGlqbUd6WVlpYnlyQThSN012NnVESW9xWnFfYU00YUcyVzFHTHJCYllxdHRYVE5ZZ0dSWnJwclZhQl83TEQwNC1vdzNxVHBwa1V6WkpMX2N5d2s?oc=5": {
+    "categories": [
+      "開發實務"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  }
+}

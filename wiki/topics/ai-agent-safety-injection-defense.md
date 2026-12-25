@@ -32,12 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
 **最後更新：** 2026-12-25
-**最後新聞更新：** 2026-12-24
+**最後新聞更新：** 2026-12-25
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
 
-> **最新動態**（2026-12-24）
-> PewDiePie 自製 agent「Odysseus」與另一知名品牌的 agent 設定檔同日被指可被提示注入，兩案手法均未公開、未入主表。
+> **最新動態**（2026-12-25）
+> Fender 案提示注入指控獲 OrcaRouter 追蹤報導，稱整理「目前已確認的事實」，本站僅標題可用，具體內容未見。
 
 ---
 
@@ -122,14 +122,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：三家財經／資安媒體同主題跟進、互動皆 0，僅標題可用；「顯著降低」為官方／媒體用詞，無具體百分比或測試方法
 - ❓ **待查證**（標 2026-12-23｜查 DeepMind、security checks between AI agents｜複 2027-01-06）｜**機制細節與量化數字**：僅標題可用，機制如何運作、適用哪些產品與「顯著降低」的具體數字均未見報導
 
-#### Startup Fortune／MLQ.ai（Topic Watch）：Fender 在提示注入指控後重寫其 AI 購物 agent 指令檔案（2026-12-19 新增，定向補抓，非 Claude 專屬）
+#### Startup Fortune／MLQ.ai（Topic Watch）：Fender 在提示注入指控後重寫其 AI 購物 agent 指令檔案（2026-12-19 新增，12-25 OrcaRouter 追蹤報導，定向補抓，非 Claude 專屬）
 
 - **揭露來源**：Topic Watch／ai-agent-safety／Startup Fortune（12-19 06:16 UTC）＋MLQ.ai（12-19 06:23 UTC），互動 0，僅標題可用，原料無可讀內文
 - **核心主張（僅標題可用）**：兩家媒體同日報導，Fender 的 AI 購物 agent 被指控其指令檔案存在提示注入漏洞後，已重寫該檔案；具體漏洞手法、是否遭實際利用與重寫後的防護內容均未見報導
 - **性質判斷**：單一非 Claude 產品的提示注入指控與廠商回應（重寫設定檔），列入「誰中招、廠商怎麼說」表
 - **可信度評估**：兩家媒體同日報導同一事件，互動 0，原料皆無可讀內文，具體技術細節全未見報導
 - **後續（12-21）**：OrcaRouter 稱此案 12 月 17 日有新進展，本站只拿到標題，變化內容未見。
-  - ❓ **待查證**（標 2026-12-21｜查 OrcaRouter、agents.md｜複 2027-01-04）｜**指控內容與 12-17 變化**：原料無可讀內文，Fender 案提示注入指控的具體內容、agents.md 角色與 12 月 17 日變化均未見報導
+- **後續（12-25）**：OrcaRouter 發布〈Fender agents.md prompt injection: what is established〉，稱整理本案目前已確認的事實；本站僅標題可用，確認內容未見。
+  - ❓ **待查證**（標 2026-12-21｜查 OrcaRouter、agents.md｜複 2027-01-04｜訊 2026-12-25）｜**指控內容與 12-17 變化**：原料無可讀內文，Fender 案提示注入指控的具體內容、agents.md 角色與 12 月 17 日變化均未見報導；12-25 OrcaRouter 新文稱整理「已確認的事實」，本站僅標題可用，內容仍未見
 - ❓ **待查證**（標 2026-12-19｜查 Fender、shopper instructions｜複 2027-01-02）｜**具體注入手法與是否已被利用**：僅標題可用，指控的提示注入具體發生方式、是否已造成實際損害、重寫後的指令檔案內容均未見報導
 
 #### Endor Labs（Topic Watch）：ARTEX AI pentest agent 的提示注入漏洞可升級至遠端程式碼執行（GHSA-9fqx-7xv3-gj58，2026-12-01 新增，跨類別，非 Claude 專屬）

@@ -11098,3 +11098,21 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **連帶更正**：Binance 事件源頭依官方說法改為 6 月遭竄改的 Homebrew 套件、9 月假招聘 repo（`topics/ai-agent-safety-product-vulns`、`topics/ai-agent-safety`、`topics/coding-workflow-guide`）；`entities/claude-code-known-issues` 30 天刪除條目由「官方拒修」改未修復；`topics/model-comparison` 一處引錯的 issue 出處拿掉；競品雷達表 xAI、Kiro 逾 90 天離表，OpenCode、Alibaba 有近期動態留表，Microsoft 定為 🔴；`topics/community-tech-patterns` 概覽表格式；人物 5 頁日期註記與非本人條目標示。
 - **機械搬移**：待查證結案後不再受保護的舊條目照腳本搬封存——`topics/community-multi-agent` 2026-08 一則、`topics/market-signals-legal` 兩則、`topics/market-signals-compute` 一則。
 - **未讀到、照實標示**：Fast Company 原文 403、Cowork 的 CVE 與修補版本只有搜尋摘要、SAM.gov／Bloomsbury 公告／Amodei 的 X 原文／澳洲聽證逐字稿未讀到；對應條目延後複查，未結案。
+
+## 2026-12-25 Ingest
+
+- 來源日報：[[news/2026-12-25]]
+- 更新頁面：
+  - **人物**：無
+  - **功能**：wiki/entities/claude-code-known-issues.md、wiki/entities/claude-code.md
+  - **商業**：wiki/entities/pricing-incidents.md
+  - **安全政策**：wiki/topics/ai-agent-safety-prompt-injection.md、wiki/topics/ai-agent-safety-injection-defense.md、wiki/topics/ai-agent-safety.md（母頁，僅 callout 與路由表「最後動態」）
+  - **模型**：無
+  - **社群**：無
+- 新增頁面：無
+- 摘要：淡日，本日無官方發布；主軸為一則 Claude 帳務爭議（HN 108 分，寫入 pricing-incidents）、四則 Claude Code／Cowork 既有已知問題互動數更新、兩則 AI agent 提示注入追蹤（PBX／Fender）；大量 OrcaRouter SEO 模板對照頁與 Anthropic 股價動態標題（22 則）經分類複核記者覆核後確認維持排除，留給 market 記者另案處理。
+- 呈現品質：全部通過
+- 品質備註：主編排除 22 則（13 則 OrcaRouter 模板對照頁、8 則純股價／分析師評等敘事、1 則標題無具體內容），分類複核記者逐則覆核後確認無誤排除。
+- 分類回退：無
+- 待主編查證（下次本機 session）：Notebookcheck 報導稱 Opus 5.6 的 30 天資料留存規定連 ZDR 客戶也不例外，與 2026-12-23 日報揭露的「企業可取得 ZDR 選項」說法有落差；該報導僅標題層級，安全政策記者已在 `topics/ai-agent-safety-injection-defense`（註：應為 `topics/ai-agent-safety` 系列 ZDR 相關敘述，實際待查證標記登記於 injection-defense 頁既有項目，非新建）附註待查證，需 WebFetch 官方文件核實後處置。
+- **主編判定（讀者版 build_reader_digest WARN）**：今日聚焦兩條（David Sacks 風險警示、ZDR 續追蹤）來源皆為「可讀內文：無（只有標題）」，依機械閘規則本不應寫入 wiki，故未被任何頁收錄；非記者漏收，是標題層級內容的正常結果，不補派。

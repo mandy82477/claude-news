@@ -32,13 +32,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
 **最後更新：** 2026-12-25
-**最後新聞更新：** 2026-12-18
+**最後新聞更新：** 2026-12-25
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家產品的注入漏洞與防法另收在 [[topics/ai-agent-safety-injection-defense]]。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-12-12：已拆，切出 [[topics/ai-agent-safety-injection-defense]]（他家產品事件＋防法、教學、評測），掛 [[topics/ai-agent-safety]] 下當姊妹頁。判準：主角是某一款非 Claude 產品、或內容在講怎麼防與怎麼評測 → 那頁；代理讀得到的新載體、點名 Claude 會中、自我擴散 → 本頁。落選：① 當本頁的子頁（本頁會變母頁，事件流要全部下沉且限 300 行，剩下的 Claude 系事件又得另開一頁）；② 只切防法教學（他家產品約 100 行留在本頁，拆完仍近 600 行）；③ 另切自我複製（約 90 行，太薄）。 %%
 
-> **電子郵件藏指令攻擊面再擴大：40 種藏匿位置盤點**（2026-12-18）
-> Security Boulevard 盤點信件裡可藏提示注入指令的 40 種位置，延續 12-15 發票案例，僅標題可用，詳見技術彙整。
+> **新載體：email 誘使 agent 透過 PBX 撥打電話**（2026-12-25）
+> Pasquale Pillitteri 探討能否靠一封 email 誘使 AI agent 透過 PBX 撥打電話，延續 12-18 電子郵件藏指令盤點，僅標題可用，詳見技術彙整。
 ---
 
 ## 摘要
@@ -100,6 +100,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]，他家產品的漏洞與防法、教學見 [[topics/ai-agent-safety-injection-defense]]。
 
 ### 2026-12
+
+#### Pasquale Pillitteri（Topic Watch）：能不能靠一封 email 誘使 AI agent 透過 PBX 撥打電話，提示注入初探（2026-12-25 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Pasquale Pillitteri（12-25 09:49 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：文章探討能不能靠一封 email 誘使 AI agent 透過 PBX（電話交換機）系統撥打電話；具體攻擊鏈、受影響 agent 產品與是否涉及 Claude 均未見報導
+- **性質判斷**：若屬實，是代理讀進外部內容（email）被塞指令的新載體——後果從資料外洩或執行指令擴展到觸發電話系統的實體動作；與既有發票（12-15）、40 種電子郵件藏指令位置（12-18）等 email 載體系列同屬本頁收斂點；訊號表已滿載 8/8，本輪未列入
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體技術手法與受影響產品均未見報導，訊號強度低
+- ❓ **待查證**（標 2026-12-25｜查 PBX prompt injection、Pasquale Pillitteri｜複 2027-01-08）｜**攻擊鏈細節與受影響產品**：僅標題可用，email 誘使 agent 透過 PBX 撥打電話的具體手法、受影響 agent 產品與是否涉及 Claude 均未見報導
 
 #### Security Boulevard（Topic Watch）：盤點電子郵件裡可藏提示注入指令的 40 種位置（2026-12-18 新增，定向補抓，非 Claude 專屬）
 

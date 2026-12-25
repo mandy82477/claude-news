@@ -33,12 +33,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
 **最後更新：** 2026-12-25
-**最後新聞更新：** 2026-12-24
+**最後新聞更新：** 2026-12-25
 
-> **最新動態**（2026-12-24）
-> - **已知問題**：新增 #30873（Claude in Chrome 側邊面板在 macOS 的 Microsoft Edge 切換分頁時關閉，47 讚），詳見 [[entities/claude-code-known-issues|已知問題]]。
-> - **版本**：v2.1.358（Windows auto mode 改進 Git Bash `rm` 指令判斷），詳見 [[entities/claude-code-releases|版本]]。
-> - **待查證**：Claude 5.6 起 Structured Outputs 不保證合法 JSON、失敗仍計費一案，Notebookcheck 今日補充較完整說明，詳見 [[entities/claude-code#現在還沒修好的]]。
+> **最新動態**（2026-12-25）
+> - **已知問題**：新增用 tab 縮排的檔案無法正確編輯（#11447，58 讚）；GitLab 整合功能請求（#12346）衝高至 176 讚，詳見 [[entities/claude-code-known-issues|已知問題]]。
 
 ---
 
@@ -69,7 +67,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-23 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-25 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-23 |
 | hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-23 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
