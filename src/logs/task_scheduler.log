@@ -2187,3 +2187,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-news-pipeline-cloud OK 2026-12-25T12:46:04Z]
 [cloud daily-news-pipeline-cloud STARTED 2026-12-25T17:07:45Z]
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-25T17:07:58Z] Step 0b 冪等閘：news/2026-12-25.md 已存在（今日排程模式），中止理由 digest already exists
+[cloud daily-news-pipeline-cloud STARTED 2026-12-25T22:07:44Z]
