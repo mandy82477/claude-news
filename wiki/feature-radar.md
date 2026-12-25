@@ -1357,7 +1357,7 @@ SDK：anthropic-sdk-python ≥ v2.2.0 或 anthropic-sdk-typescript ≥ vertex-sd
 
 **為何熱：** Reuters、TechCrunch、VentureBeat、CNBC、The Verge 等十餘家媒體同日跟進報導；OrcaRouter 評論其與 Claude Code「同一模型，對『完成』定義不同」；12-10 正式發布結束候補名單、開放逾 150 國，The Decoder、SiliconANGLE、The Rundown AI 同日報導。
 
-**現在要試嗎：** 不分地區的 Pro／Max／Ultra／Team 訂閱戶皆可直接使用，免候補名單；Enterprise 仍未列入。TechRadar 報導部分使用者不滿它是獨立 app，沒有整合進既有 Claude 介面。
+**現在要試嗎：** 不分地區的 Pro／Max／Ultra／Team 訂閱戶皆可直接使用，免候補名單；Enterprise 為 private beta，要洽業務。TechRadar 報導部分使用者不滿它是獨立 app，沒有整合進既有 Claude 介面。
 
 **快速上手：**
 ```
@@ -1365,7 +1365,7 @@ SDK：anthropic-sdk-python ≥ v2.2.0 或 anthropic-sdk-typescript ≥ vertex-sd
 # 官方未提供 CLI／API 層級設定說明
 ```
 
-**注意事項：** Enterprise 方案暫未列入，官方未提供時程；發訊息、付款前會先問。**防護設計官方已公開**（2026-10-23 安全頁：核可門檻、獨立檢查器、明列禁止、敏感資料分類器、憑證隔離與 VM），通知管道仍未載。詳見 [[entities/claude-duet]]。
+**注意事項：** Enterprise 為 private beta，要洽業務申請；發訊息、付款前會先問。**防護設計官方已公開**（2026-10-23 安全頁：核可門檻、獨立檢查器、明列禁止、敏感資料分類器、憑證隔離與 VM），通知管道仍未載。詳見 [[entities/claude-duet]]。
 
 ### anthropic-sdk-typescript Vertex SDK 1.0.0（Breaking Change）
 **發布：** 2026-10-21（vertex-sdk-v1.0.0） | **狀態：** 正式發布
