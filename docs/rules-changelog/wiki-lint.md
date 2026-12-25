@@ -152,3 +152,7 @@
 - `.claude/skills/wiki-lint-reader-acceptance/references/inquiry.md`：`wiki/log.md` Query 條目（35 筆起）的回顧結論是重大品質問題全部來自使用者不定期質疑，沒有一次是排程檢查抓到；質疑歸納為八種模式（溯源、缺席偵測、沉默質疑、讀者查找、可讀性、結構健檢、宣稱對帳、資產重用審計）。seed 綁 ISO 週是防重擲換題。抽題指令兩處一致由 registry 的 `equal_values` 配對看守，條文不再提。
 - `.claude/skills/page-audit-review/SKILL.md`：17 波寫了約 110 項回訪清單、沒有一項被逐項回訪過；15 波的跳數預測沒有一波準過。這份其餘內容已是每條一兩句的原則與角色表，沒有再砍。
 - `.claude/skills/wiki-lint/references/log-format.md`、`.claude/skills/wiki-query/`、`.claude/skills/wiki-readability/` 未動：前者是回報模板，後兩者本來就短，沒有事故敘述。
+
+## 2026-12-25（5i 節名同步：「五類各自走到哪」）
+
+起因：八位記者 GUI 提案後的內容修正，使用者指示「自己決定改到大家都覺得無法再改善」。`.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5i 表的母頁節名由「三類」改「五類」，做法不變；詳見 `docs/rules-changelog/reporter-safety-policy.md` 同日段。

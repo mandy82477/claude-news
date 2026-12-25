@@ -41,3 +41,7 @@ W51 週度延伸回顧，安全政策記者提案、主編判定做：Anthropic 
 - **新檢查 `scripts/check_safety_pages.py`**（條文各留一句指過去）：現況表「下一個時點」格首須為日期或「無時程」，日期不得早於該頁「最後更新」；`## 目前結論` 條目不得以日期加「新增／升級」開頭。比對基準選頁面自己的「最後更新」而非執行當日，結果只由檔案內容決定，歷史 commit 重跑不會變紅。上線前政府表有三格過期（2026-11-03、2026-10、2026-10-04），product-vulns 與 cyber 兩頁「目前結論」共 11 條流水帳，皆已改掉。
 - **`topics/safety-china-trust-dispute` 結案停更**（164 天無新聞，後續已住政府頁）：狀態改 `resolved`（本站狀態詞沒有 closed，網站端 `resolved` 顯示為「已結案」），`daily.md` 明寫不在每日維護範圍。
 - 未做：手機卡片化（全站行為）、週報必查子頁條文（主編另案）、callout 單頁例外（callout 是全站契約）。
+
+## 2026-12-25（母頁節名改為「五類各自走到哪」）
+
+起因：八位記者 GUI 提案後的內容修正，使用者指示「自己決定改到大家都覺得無法再改善」。`wiki/topics/ai-agent-safety.md` 的「三類各自走到哪」底下早有五個 h3，頁面節名改成「五類」；`.claude/reporter-rules/safety-policy/pages.md` 兩處與 `.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5i 一處同步改名，否則週更會依舊名找節。
