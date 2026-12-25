@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-07"
 status_main: "active"
 days_since_news: 18
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 評論 OpenAI、Anthropic 為何不自己放慢 AI 腳步
 **首次出現：** 2026-09-24
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-07
 
 ---
@@ -57,7 +57,7 @@ Vembu 與 Anthropic 無已知投資或競爭關係，屬外部企業家的評論
 - [[entities/jensen-huang]] — Nvidia 執行長，12-07 陰謀論評論的主角人物
 - [[entities/dario-amodei]] — Anthropic 執行長，2026-09-13 公開呼籲全球 AI 減速，為本則評論的對象之一
 - [[entities/michael-burry]] — 知名放空交易員，同期另一則批評 AI 減速呼籲「自利」的外部評論
-- [[topics/recursive-self-improvement]] — AI 遞歸自我改進與全球暫停呼籲，本則評論所屬的減速爭論脈絡
+- [[topics/recursive-self-improvement]] — 09-23 稱 OpenAI、Anthropic 可以自己放慢、不需要任何人許可，批評它們要別人停、自己繼續投資
 
 ## 參考來源
 

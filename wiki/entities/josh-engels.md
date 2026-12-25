@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-10-04"
+last_updated: "2026-12-25"
 last_news_update: "2026-09-11"
 status_main: "active"
 days_since_news: 105
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 離職後與 Joe Benton 同場接受 NBC 專訪，談 AI 業界監督不足
 **首次出現：** 2026-09-11
-**最後更新：** 2026-10-04
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-09-11
 
 > **最新報導**（2026-09-11）
@@ -54,7 +54,7 @@ NBC News 於 2026-09-10 刊出對 Josh Engels 的首次專訪，報導稱他曾�
 
 ## 相關議題
 
-- [[topics/recursive-self-improvement]] — AI 遞歸自我改進與全球暫停呼籲，本事件的機制與政策面追蹤
+- [[topics/recursive-self-improvement]] — 離開 Google DeepMind 後稱「這裡面沒有大人在把關」，呼籲提高尖端 AI 系統事故的透明度
 - [[entities/jacob-coxon]] — 同波另一則 Anthropic 研究員離職警告存在性風險
 - [[entities/evan-hubinger]] — 同期現任 Anthropic 對齊科學主管的公開估計
 - [[entities/joe-benton]] — 同一則 NBC 專訪的另一位受訪者，前 Anthropic 安全研究團隊負責人

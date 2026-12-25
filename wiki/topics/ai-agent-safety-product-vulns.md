@@ -11,7 +11,7 @@ parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 32
+inbound_links: 35
 attribution_count: 107
 attribution_last: "2026-12-24"
 top_source: "google-news"

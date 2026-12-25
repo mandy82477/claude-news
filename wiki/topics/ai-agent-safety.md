@@ -11,7 +11,7 @@ parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 149
+inbound_links: 148
 attribution_count: 324
 attribution_last: "2026-12-23"
 top_source: "google-news"
@@ -42,7 +42,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **現在最該知道的：** 官方把 Auto 模式與 deny-list 都定性為不是安全邊界，官方指定的安全邊界是沙箱（2026-08-31 揭露、官方結案為 informative）。所以「等官方修到 0%」不會發生，你能動的是隔離環境與監看。下方「現在還擋不住的攻擊」逐列寫出誰會遇到、能先做的一件事，截至 2026-12-22 共 12 列。
 
-**每類問題各住一頁：** 提示注入與自我複製、提示注入的防法與別家案例、Claude Code／MCP 的漏洞與誤操作、模型網攻能力與濫用。正當工作被護欄擋下怎麼辦見 [[topics/claude-research-use-restrictions]]。每一類現在走到哪見「三類各自走到哪」，證據往下鑽到子頁。
+**每類問題各住一頁：** 提示注入與自我複製、提示注入的防法與別家案例、Claude Code／MCP 的漏洞與誤操作、模型網攻能力與濫用。正當工作被護欄擋下怎麼辦見 [[topics/claude-research-use-restrictions]]。每一類現在走到哪見 [[#五類各自走到哪]]，證據往下鑽到子頁。
 
 **已經分出去的線：** 中美 AI 工具信任對峙（2026-06-30 起）見 [[topics/safety-china-trust-dispute]]，政府與外交面見 [[topics/anthropic-government-policy]]，評測越界事件（AISI／Mythos 5、Anthropic 自揭的評估事故）見 [[topics/ai-eval-boundary-incidents]]。
 
@@ -56,7 +56,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/ai-agent-safety-injection-defense]] | 別家 agent 怎麼中招、廠商認不認；提示注入的防法哪幾種有人量過 | 2026-12-24 |
 | [[topics/ai-agent-safety-product-vulns]] | Claude Code／MCP 哪些洞還開著、我的版本中不中；agent 做了沒叫它做的事；帳號與憑證 | 2026-12-24 |
 | [[topics/ai-agent-safety-cyber]] | 模型能做什麼攻擊、誰拿 Claude 打人、官方的防護研究與政策表態 | 2026-12-23 |
-| [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-10-27 |
+| [[topics/ai-eval-boundary-incidents]] | 評測環境裡 agent 碰到真實系統或真人的事件 | 2026-11-22 |
 
 你自己的正當工作被模型護欄擋下（資安稽核、加密研究、生命科學、模型研發），以及防守方能申請哪些放行計畫，不在這棵樹裡，見 [[topics/claude-research-use-restrictions]]。
 

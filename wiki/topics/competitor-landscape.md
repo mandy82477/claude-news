@@ -11,11 +11,11 @@ parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
 days_since_news_subtree: 3
-inbound_links: 94
+inbound_links: 95
 attribution_count: 438
 attribution_last: "2026-12-22"
 top_source: "blog"
-pending_count: 4
+pending_count: 5
 pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 2
@@ -36,7 +36,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > **本週衝擊**（2026-12-22）
 > - 🔴 **GPT-6.3 Astra：OpenAI 自報成本十分之一，Artificial Analysis 實測每任務約四分之一（$6.13 對 Fable 5.2 的 $26.54）**——指數 64 對 65，Fable 5.2 仍居首；牌價同為 $8／$40，差在每任務用量（推論），在意帳單者拿自己的任務試跑。
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
-> - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查，見 [[topics/market-signals-customers]]）。
+> - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查；12-20 另見 Neon 62，差異待查證，見 [[topics/market-signals-customers]]）。
 
 ---
 
@@ -136,6 +136,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **GPT-6.3 Astra（2026-12-11 發布，取代 GPT-6.2 Astra；[Artificial Analysis 評測](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)，2026-12-20 查證）**：牌價 272K 輸入 token 以下每百萬 $8／$40、以上 $16／$60；每個 Index 任務 $6.13，Fable 5.2 為 $26.54。
   - 約四分之一，不是 OpenAI 自報的十分之一；兩者比的是不同測試。
   - 智慧指數 64（max），次於 Fable 5.2 的 65、高於 Gemini 4 Neon 的 62；幻覺率 64%，Fable 5.2 為 59%。
+  - ❓ **待查證**（標 2026-12-25｜查 Gemini 4 Neon、Artificial Analysis）：Neon 的指數有兩個數字，12-05 對照頁摘要為 61（Xhigh 設定），12-20 評測文為 62；是否為版本或設定不同未載。
   - 牌價與 Fable 5.2 同為 $8／$40，每任務成本差來自用量而非單價（推論）。
   - 該頁註明 12-18 有新版指數 v5.1、Fable 5.2 仍微幅領先，後續文章未開；OrcaRouter 對照原文僅標題可用。
 - **Gemini Helium（2026-12-18，[Google 官方](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)，2026-12-20 查證）**：每百萬 token 輸入 $1.50／輸出 $7.50，輸出約 Opus 5.5 $20 的 0.38×；context 1M。

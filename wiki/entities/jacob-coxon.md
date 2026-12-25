@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-10-10"
 status_main: "active"
 days_since_news: 76
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-09 辭職並公開示警 AI 風險，成為主流媒體報導焦點
 **首次出現：** 2026-09-09
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-10-10
 
 > **稱九成把握中國間諜已滲透美國 AI 公司**（2026-10-10）
@@ -72,7 +72,7 @@ Hacker News 讀者對 Coxon 的資歷提出質疑，稱其「較資淺、公開�
 
 ## 相關議題
 
-- [[topics/recursive-self-improvement]] — AI 遞歸自我改進與全球暫停呼籲，本事件的機制與政策面追蹤
+- [[topics/recursive-self-improvement]] — 09-09 辭去 Anthropic 職務，指控 OpenAI 與 Anthropic「不負責任地衝向自我改進超級智能」
 - [[entities/evan-hubinger]] — 同日另一則現任 Anthropic 安全研究員對存在性風險的公開估計，可對照參照
 - [[entities/joe-benton]]、[[entities/josh-engels]] — 同波另兩位離職安全研究員，NBC News 首次專訪示警 AI 失控風險
 

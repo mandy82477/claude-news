@@ -11,7 +11,7 @@ parent: null
 children: "['topics/ai-talent-flow-archive']"
 page_role: "hub"
 days_since_news_subtree: 4
-inbound_links: 27
+inbound_links: 26
 attribution_count: 39
 attribution_last: "2026-12-21"
 top_source: "topic-watch"

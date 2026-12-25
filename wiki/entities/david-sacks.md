@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-16"
 status_main: "active"
 days_since_news: 9
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 政策治理
 **為何追蹤：** 公開批評 Anthropic 在 AI 政策立場上「偽善」
 **首次出現：** 2026-12-16
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-16
 
 ---
@@ -50,7 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 相關議題
 
 - [[entities/jack-clark]] — Anthropic 共同創辦人，同日被 Fortune 報導回擊「監管俘虜」批評
-- [[topics/anthropic-government-policy]] — Anthropic 政府關係與 AI 監管立場完整脈絡
+- [[topics/anthropic-government-policy]] — 12-16 公開稱 Anthropic 的 AI 政策立場「偽善需要被點名」，具體所指未見報導
 
 ## 參考來源
 

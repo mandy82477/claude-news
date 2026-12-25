@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-10-04"
+last_updated: "2026-12-25"
 last_news_update: "2026-10-01"
 status_main: "active"
 days_since_news: 85
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-09 隨 AMD 收購 World Labs 出任首席科學家，屬 AI 人才流動個案
 **首次出現：** 2026-09-29
-**最後更新：** 2026-10-04
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-10-01
 
 > **AMD 收購 World Labs，出任首席科學家**（事件 2026-09-29｜建頁 2026-10-01）
@@ -48,7 +48,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[topics/ai-talent-flow]] — AI 實驗室人才流動主題頁，本案列於「對各公司的影響」表 AMD 列
+- [[topics/ai-talent-flow]] — 隨 AMD 以約 82 億美元收購 World Labs，出任 AMD 首席科學家
 
 ## 參考來源
 

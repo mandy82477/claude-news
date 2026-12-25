@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-10-22"
 status_main: "active"
 days_since_news: 64
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 投資人
 **為何追蹤：** 持有 Anthropic 約 1% 股權，IPO 前曝光，潛在報酬規模可觀
 **首次出現：** 2026-10-19
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-10-22
 
 ---
@@ -49,7 +49,7 @@ Schmidt：Anthropic 成長速度是當年 Google 的兩倍，藉此駁斥「AI �
 
 ## 相關議題
 
-- [[topics/anthropic-business]] — Anthropic IPO 估值與股權結構商業面追蹤
+- [[topics/anthropic-business]] — 持有 Anthropic 約 1% 股權；10-22 稱其成長速度是當年 Google 的兩倍
 
 ## 參考來源
 

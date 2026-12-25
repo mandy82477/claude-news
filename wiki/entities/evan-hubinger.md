@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-09-11"
 status_main: "active"
 days_since_news: 105
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 以現任 Anthropic 員工身分公開估計 AI 存在性風險機率
 **首次出現：** 2026-09-09
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-09-11
 
 > **最新表態**（2026-09-09）
@@ -56,8 +56,7 @@ CBS News（經 Hacker News 轉發，46 分，2 個來源）於 2026-09-09 引述
 
 ## 相關議題
 
-- [[topics/recursive-self-improvement]] — AI 遞歸自我改進與全球暫停呼籲，本事件的機制與政策面追蹤
-- [[topics/ai-agent-safety]] — Claude Code／agent 安全事件總覽
+- [[topics/recursive-self-improvement]] — 09-09 估計 AI 十年內導致人類滅絕機率逾 10%，並稱 Anthropic 尚無解決超智能對齊問題的計畫
 - [[entities/jacob-coxon]] — 同日另一則涉及 Anthropic（前）研究員對自我改進風險的公開表態，可對照參照
 - [[entities/joe-benton]]、[[entities/josh-engels]] — 同波離職研究員，NBC News 專訪示警 AI 失控風險
 

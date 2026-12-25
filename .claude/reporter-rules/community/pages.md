@@ -87,7 +87,7 @@
 python -c "import io,re;fs=['wiki/topics/community-tech-patterns.md']+['wiki/topics/community-'+s+'.md' for s in ('multi-agent','memory','cost','skills','guardrails','integrations','creative-tools','interfaces')];a=[x for f in fs for x in re.findall(r'\*\*主線：\*\*\s*(\S)',io.open(f,encoding='utf-8').read())];print(len(a),'則節點，已填',sum(1 for x in a if x!='—'))"
 ```
 
-週更整線重寫只撈填了非 `—` 的節點。**新節點一律必填**（規則見 `.claude/reporter-rules/community/daily.md`）；**存量補填每週 20 則、從最新往回補**，補到全數為止，進度寫進 lint 回報。判不出的填 `—` 並在「與既有模式的關係」寫一句理由，不留空。
+週更整線重寫只撈填了非 `—` 的節點。**新節點一律必填**（規則見 `.claude/reporter-rules/community/daily.md`）；**存量補填每週 20 則、從最新往回補**，補到全數為止，進度寫進 lint 回報。判不出的填 `—`、不留空，理由寫進「與既有模式的關係」行末的 `%% 歸類：… %%`、不進正文；判得出的不寫理由。
 
 ### 6. index 鉤子失效轉知
 

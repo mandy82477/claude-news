@@ -3,7 +3,7 @@ page: "topics/official-community-gap"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-19"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-15"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **開始日期：** 2026-05-17
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-15
 
 > **官方補了沒更新**（2026-12-15）
@@ -69,6 +69,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | CLAUDE.md 寫了它不聽 | ❌ | 沒有強制生效的機制，只有一支健檢：`/doctor prompt-audit`（v2.1.283）掃 CLAUDE.md／skills／agents／commands，先列失效路徑、失效指令與互相牴觸的指示檔 | 官方給的是「找出哪裡寫壞了」，不是「保證它會照做」；為什麼一直沒補見下一節 | 2026-12-19 |
 | 用 AI 寫久了技能退化、技術債變快 | ❌ | 無——截至 2026-09-19 官方文件未見，官方公開說法的方向與此相反 | 你能做的是自己量，見下一節 | 2026-12-19 |
 | 想在一個地方操作好幾家 agent | ❌ | 無——官方只管 Claude Code 自己的 session，截至 2026-09-19 官方文件未見 | 只有社群工具，08-24 起一個月冒出 10 款 ⟨G-11⟩ | 2026-12-19 |
+| 把 Linear 工單指派給 Claude Code 就觸發雲端 agent | ❌ | 無——僅 GitHub Issues 可指派觸發雲端工作流；截至 2026-09-24 官方文件未見 Linear 對應支援，issue 見 [[entities/claude-code]] | 社群自接官方 Linear MCP＋本地 Lanes MCP 橋接 issue-to-code；官方尚未排入路線圖，issue #12925 累積 156 讚（11-28 快照，仍 open） | 2026-12-19 |
 | 新開一個 session 它就忘光 | 🧪 | Claude Code 的 auto memory（依你的更正與偏好自己寫筆記，`/memory` 管理，子代理也各有一份） | 跨工具、跨模型、團隊共享仍要靠社群工具；要自己接外部記憶層，四個 session／compact hook 都能用 ⟨G-05⟩ | 2026-12-19 |
 | 額度快用完、錢花到哪看不看得到 | 🧪 | `/usage` 的分項百分比與每 loop token、狀態列 `rate_limits`、VS Code 警示橫幅；**v2.1.345 起 OpenTelemetry 送出每次請求的金額** | 逐次請求金額現在拿得到，但只在 OpenTelemetry 那條路上——要自建遙測管線才看得到，`/usage` 與狀態列仍只有本機估算、不含其他裝置與 claude.ai；告警門檻仍不能自訂 ⟨G-07⟩ | 2026-12-19 |
 | 想自己決定哪段用哪個模型、不被鎖住 | 🧪 | `opusplan`＋`CLAUDE_CODE_SUBAGENT_MODEL`、`CLAUDE_CODE_SUBAGENT_EFFORT`（v2.1.316）；企業端另有 org default model | 三者皆是**固定指定**，動態選模型的路由官方文件未見；細節見下方 ⟨G-13⟩ | 2026-12-19 |
@@ -82,7 +83,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 把活分給 subagent、編排它們 | ✅ | Managed Agents（beta，須帶 beta header）、`/fork`／`/subtask`、subagent forking 預設開啟（v2.1.232） | 隊友可指名 `.claude/agents/` 的定義（#24316 已於 08-17 出貨），但 `skills`／`mcpServers` 不套用 ⟨G-01⟩ | 2026-12-19 |
 | 它會不會跑出破壞性指令 | ✅ | auto mode 封鎖破壞性 git（v2.1.183）、Sandboxing、`hard_deny`、worktree 隔離（v2.1.222）、擋跨目錄寫入（v2.1.314）、skill 內嵌 shell 可攔（2.1.332） | git 層與寫入路徑已補；更廣的資源限制仍靠社群沙盒 ⟨G-04⟩ | 2026-12-19 |
 | Slack 裡要一個 AI 隊友 | ✅ | [[entities/claude-tag\|Claude Tag]]（2026-06-24，Slack 原生） | 這一列的社群前驅稀薄、官方主導色彩強，放在這裡只供對照 | 2026-12-19 |
-| 把 Linear 工單指派給 Claude Code 就觸發雲端 agent | ❌ | 無——僅 GitHub Issues 可指派觸發雲端工作流；截至 2026-09-24 官方文件未見 Linear 對應支援，issue 見 [[entities/claude-code]] | 社群自接官方 Linear MCP＋本地 Lanes MCP 橋接 issue-to-code；官方尚未排入路線圖，issue #12925 累積 156 讚（11-28 快照，仍 open） | 2026-12-19 |
 
 - **「錢花到哪」那一列的細節（2026-12-12 查官方 CHANGELOG）**：v2.1.345 把每次請求的金額與 context window 大小送進 OpenTelemetry trace span；v2.1.346 另把 VS Code 用量橫幅的警示門檻改成與 claude.ai 一致。
 - **v2.1.353 修正金額算法（2026-12-19 查）**：OpenTelemetry `api_request` 事件的 `cost_usd` 不再把同一次請求的前幾次重試算進去，每次嘗試各有自己的事件，要加總才是總額。

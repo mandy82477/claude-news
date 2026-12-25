@@ -47,7 +47,7 @@ Anthropic 已掛牌。只有**會改到上市後季報數字或風險因素**的
 |---|---|---|
 | 免責 callout | 首行必須逐字含 `非投資建議`，且必須是 H1 之後**第一條** `>` 行（排在 delta-first `> **最新判讀**（日期）` callout 之前） | `src/tests/test_market_signals.py::TestRealPage::test_disclaimer_callout_is_first_callout`（母頁與四子頁逐頁驗，掛 `run_tests.py`） |
 | 線名查法 | 子頁判讀的 `**一眼**` 行（與「各線後續」的單行）含 `線：<線名>` | `.claude/reporter-rules/market/pages.md`「路由」的 `grep -l "線：<線名>" wiki/topics/market-signals-*.md`——線名改寫等於這條線在路由上失蹤 |
-| 判讀標題 | `### 💰 事件名（YYYY-MM-DD）` | `scripts/build_web.py` 的 `MARKET_SIGNAL_RE`（`market_signal_pages()` 讀母頁與上層指向它的子頁，取日期最新的一則；日期等於某日日報時在該日網站頁面注入 💰 條目）；`scripts/market_archive.py` 的 `JUDGE_RE`（依日期搬封存頁、數每週則數） |
+| 判讀標題 | `### 💰 事件名（YYYY-MM-DD）` | `scripts/build_web.py` 的 `MARKET_SIGNAL_RE`（`market_signal_pages()` 讀母頁與上層指向它的子頁，取日期最新的一則；日期等於某日日報、且那天沒有讀者版日報時，才由 `attach_market_signal()` 在該日網站頁面掛一則投資訊號；有讀者版的日子顯示讀者版自己寫的判讀條目，免責句由網站印在條目下）；`scripts/market_archive.py` 的 `JUDGE_RE`（依日期搬封存頁、數每週則數） |
 | 各線後續 | `- YYYY-MM-DD｜線：線名｜…`，住子頁 `## 近期判讀` 第一則判讀之前 | `scripts/market_archive.py` 的 `FOLLOW_RE`（滿 14 天搬封存頁） |
 
 ## 判讀格式：分析師的六個問題

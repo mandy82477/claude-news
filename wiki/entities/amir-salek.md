@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-10-04"
+last_updated: "2026-12-25"
 last_news_update: "2026-08-24"
 status_main: "active"
 days_since_news: 123
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** 2026-08 自 Google 加入 Anthropic compute 團隊，涉及其晶片布局
 **首次出現：** 2026-08-23
-**最後更新：** 2026-10-04
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-08-24
 
 > **Anthropic 延攬 Amir Salek 進 compute 團隊**（2026-08-21 報導）
@@ -52,9 +52,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[topics/ai-talent-flow]] — AI 實驗室間人才流動、對公司硬體佈局意涵的商業面追蹤
+- [[topics/ai-talent-flow]] — 自 Google 轉任 Anthropic compute 團隊；曾於 2013–2022 年創辦並領導 Google TPU 專案
 - [[entities/dario-amodei]] — Anthropic CEO
-- [[topics/anthropic-business]] — Anthropic 硬體／晶片布局與延攬人事的商業面紀錄
+- [[topics/anthropic-business]] — 把經手前七代 TPU 的經驗帶進 Anthropic compute 團隊，向 James Bradbury 匯報
 
 ## 參考來源
 

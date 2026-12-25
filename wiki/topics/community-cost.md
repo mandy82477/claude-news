@@ -51,7 +51,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-想省 token、看見花費、把雜活派給便宜模型，該怎麼做寫在 [[topics/coding-workflow-guide#官方的 session 經營建議]]；code review 一次多少錢在 [[topics/coding-workflow-guide#5. Code review — 該用哪個入口，怎麼審得起]]。本頁只留逐則證據。
+想省 token、看見花費、把雜活派給便宜模型，該怎麼做寫在 [[topics/coding-workflow-guide#額度與花費]]；code review 一次多少錢在 [[topics/coding-workflow-guide#5. Code review — 該用哪個入口，怎麼審得起]]。本頁只留逐則證據。
 
 **逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
 - **費用可觀測性從選配變必備**：2026-06 計費切割風波（該政策已於 2026-06-16 暫停）之後，帳單看得見成了工具的基本要求；工具清單見 [[topics/community-tech-tools]]。
@@ -139,7 +139,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 小工具讓團隊或個人在不修改 Claude Code／Codex 既有登入憑證的前提下，直接設定用量上限；Hacker News 1 分（2 個來源）。
-- **與既有模式的關係：** 補上「Agent 預算控制」既有技巧（rbartoli/agent-usage-guard hook 攔截，[[topics/community-cost#用量窗口與配額守門]]）之外的取向：不經 hook 攔截，而是在憑證層之外另闢用量上限機制；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent 預算控制」既有技巧（rbartoli/agent-usage-guard hook 攔截，[[topics/community-cost#用量窗口與配額守門]]）之外的取向：不經 hook 攔截，而是在憑證層之外另闢用量上限機制。
 - **可信度註記：** Hacker News 1 分、2 個來源，具名作者第一手發布；不碰憑證的實際限制機制未見報導（細節未載）。
 - **來源：** Hacker News（2 個來源）；[原文](https://github.com/simoneamico-ux-dev/allowance)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -148,7 +148,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 別讓對話停頓超過快取存活時間：訂閱額度內主對話快取 1 小時，API key、雲端、usage credits 預設 5 分鐘，後者可設 `promptCacheTtl` 為 `1h`（v2.1.242 以上）；計價機制見 [[entities/pricing]]。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有 cache-tax 保溫做法（[[topics/community-cost#2026-12]]）的量化動機：Requesty 稱停頓逾 5 分鐘重建快取佔 Claude 帳單 23.1%、GPT 9.3%；主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有 cache-tax 保溫做法（[[topics/community-cost#2026-12]]）的量化動機：Requesty 稱停頓逾 5 分鐘重建快取佔 Claude 帳單 23.1%、GPT 9.3%。
 - **可信度註記：** 單一廠商自家流量數據，樣本與口徑未公開；HN 464 分（12-20 查證）；TTL 設定出自官方文件。
 - **來源：** Hacker News；[Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)、[官方文件](https://code.claude.com/docs/en/prompt-caching)
 - **成熟度：** ⏳ 新興（單一廠商數據，尚無獨立複算）
@@ -157,7 +157,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 小工具，在使用者休息、暫時沒有送出請求的期間持續幫 Claude Code 的 prompt cache 保溫（避免過期），並在重新送出前先估算一次「冷啟動」要花多少成本；GitHub Search 501 星。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有額度可見化代表技巧（Week Progress 等，[[topics/community-cost#2026-11]]）一個「保溫快取＋送出前試算成本」取向——既有做法多是監看額度或剖析既有用量，本則主動介入保持快取不過期，並在動作前先給估價；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有額度可見化代表技巧（Week Progress 等，[[topics/community-cost#2026-11]]）一個「保溫快取＋送出前試算成本」取向——既有做法多是監看額度或剖析既有用量，本則主動介入保持快取不過期，並在動作前先給估價。
 - **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；實際省下的快取命中率與成本數字未見量化（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/karanb192/cache-tax)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -166,7 +166,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 本地模型路由器，依任務難度自動把常規 agent 工作導向較便宜模型、保留最強模型處理真正困難的任務；供 Claude Code 與 Codex 訂閱使用；GitHub Search 506 星。
-- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（jev-router、magpie 等，[[topics/community-cost#2026-11]]）又一個「依難度分級路由」實作，聚焦「常規工作交便宜模型、留強模型給難題」；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（jev-router、magpie 等，[[topics/community-cost#2026-11]]）又一個「依難度分級路由」實作，聚焦「常規工作交便宜模型、留強模型給難題」。
 - **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證；「常規」與「真正難的任務」的具體分類規則未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/higress-group/HiRoute)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -175,7 +175,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 開源 AI gateway，統一管理多家模型供應商流量、量測花費、觀測每筆請求，支援預算、限流與 guardrails；相容 OpenAI 與 Anthropic API；作者回顧今年 4 月發布至今新增 MCP proxy、guardrails、plugin 系統、LiteLLM 搬家指令等功能，部分公司已從 LiteLLM 或 OmniRoute 遷移過來。
-- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（Folkbench、OmniRoute 等 gateway／中轉站比價，[[topics/community-cost#2026-10]]）一個「治理層 gateway——含預算、限流、guardrails、LiteLLM 遷移工具」取向，比既有做法更聚焦企業治理面而非單純比價；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（Folkbench、OmniRoute 等 gateway／中轉站比價，[[topics/community-cost#2026-10]]）一個「治理層 gateway——含預算、限流、guardrails、LiteLLM 遷移工具」取向，比既有做法更聚焦企業治理面而非單純比價。
 - **可信度註記：** Hacker News 60 分，作者第一手回顧發布至今進展；具體遷移公司名單與 docker pull／貢獻者數字的計算口徑未見報導（細節未載）。
 - **來源：** Hacker News；[原文](https://gomodel.enterpilot.io/)
 - **成熟度：** ⚡ 活躍（發布 8 個月、持續有新功能與貢獻者增長，非剛發布的新興工具）
@@ -184,7 +184,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Anthropic 訂閱額度每週三固定重置，但 Claude Code 只回報用量百分比；作者寫小工具把「目前用量百分比」換算成「這週時間已經過了幾趴」，兩者並列比較進度；Blogroll 策展來源。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有額度可見化代表技巧（syrtis、Pulse 等選單列／儀表板，[[topics/community-cost#用量窗口與配額守門]]）一個「把官方百分比換算成週期進度」的輕量算法取向，非另一款監控 app；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有額度可見化代表技巧（syrtis、Pulse 等選單列／儀表板，[[topics/community-cost#用量窗口與配額守門]]）一個「把官方百分比換算成週期進度」的輕量算法取向，非另一款監控 app。
 - **可信度註記：** 來源為 Blogroll 策展名單（Simon Willison 本人部落格），非星數／留言數可比對，內容以作者自述為準；工具實作形式（本機腳本或網頁）未見描述（細節未載）。
 - **來源：** Blog／Simon Willison；[原文](https://simonwillison.net/2026/Nov/30/week-progress/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者小工具，尚無第三方採用回饋）
@@ -195,7 +195,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 自架 LLM gateway 團隊稽核 32 套開源專案呼叫 LLM API 常犯的錯誤，做成 leanprompt——skill＋腳本組合，可對程式碼做 review 找出不必要的 token 花費；稽核對象含 learn-claude-code（81k 星），32 套中 26 套有可省成本問題。
-- **與既有模式的關係：** 補上「Token / 成本優化」一個「對既有程式碼做稽核找浪費」取向——既有做法（ghostmode、cheap-ag 等，[[topics/community-cost#2026-11]]）多聚焦改寫自己的呼叫方式或換便宜模型，本則反過來先稽核一批公開專案的呼叫模式，再把稽核規則包成可重複使用的 skill；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」一個「對既有程式碼做稽核找浪費」取向——既有做法（ghostmode、cheap-ag 等，[[topics/community-cost#2026-11]]）多聚焦改寫自己的呼叫方式或換便宜模型，本則反過來先稽核一批公開專案的呼叫模式，再把稽核規則包成可重複使用的 skill。
 - **可信度註記：** Hacker News 僅 3 分，惟附具體稽核方法與可查核的公開稽核對象清單，非純主張；26/32 的分類判準細節與逐專案問題清單未見完整報導（細節未載）。
 - **來源：** Hacker News；[原文](https://lmwarden.com/leanprompt/audits/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無第三方覆核）
@@ -204,7 +204,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** dev.to 第一手教學，示範 Ollama 自 v0.14 起相容 Anthropic 的 Messages API，可直接把 Claude Code 指向本機跑的 Ollama 模型；文中對應各模型層級、調整 context window，並在獨立 git worktree 裡先測試再切換，完全不產生 API 費用。
-- **與既有模式的關係：** 補上「Token / 成本優化」一個「整台換成本機模型、零 API 費用」取向——既有做法（ghostmode、cheap-ag 等，[[topics/community-cost#2026-11]]）多是用便宜雲端模型或壓縮呼叫降低費用，本則直接繞過 API 計費改跑本機模型，並用獨立 worktree 隔離測試；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」一個「整台換成本機模型、零 API 費用」取向——既有做法（ghostmode、cheap-ag 等，[[topics/community-cost#2026-11]]）多是用便宜雲端模型或壓縮呼叫降低費用，本則直接繞過 API 計費改跑本機模型，並用獨立 worktree 隔離測試。
 - **可信度註記：** dev.to 條目依內容判斷（非讚數，4 讚）：第一手教學，具體列出 Ollama 版本相容性與做法步驟；換成本機模型後的實際品質落差與速度未見量化比較（細節未載）。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者教學，尚無第三方複現）
@@ -213,7 +213,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 針對上週官方發布的實驗性 [[entities/claude-code-features|Code Mode]]（工具呼叫改寫成程式碼而非冗長 JSON），作者自行寫了開源版本用在自己的 Rust agent 專案上，實測 token 消耗降約 60%。
-- **與既有模式的關係：** 補上「Token / 成本優化」一個「把官方 Code Mode 概念做成開源實作並獨立量測」取向——官方宣稱部分工作負載省 95%，作者引用非官方獨立研究稱普遍落在 60–70%，自己的 Rust agent 實測約 60%，三個數字互不相同；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」一個「把官方 Code Mode 概念做成開源實作並獨立量測」取向——官方宣稱部分工作負載省 95%，作者引用非官方獨立研究稱普遍落在 60–70%，自己的 Rust agent 實測約 60%，三個數字互不相同。
 - **可信度註記：** HN 僅 2 分，惟有 2 個來源且附可查核的開源 repo 與具體數字，非純主張；60% 為作者自測，未經第三方覆核，「60–70%」的獨立研究未附原始連結（細節未載）。
 - **來源：** Hacker News；[GitHub](https://github.com/legend-of-alan/ghostmode)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作，未見第三方複現）
@@ -222,7 +222,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** MCP server，讓便宜模型負責寫每一行程式碼，再用測試結果決定哪些變更真正送出（ship），作者宣稱可讓 Opus／Astra 等方案的 $20 訂閱不再頻繁撞到用量上限，號稱提升 50 倍可用量；供 Claude Code 與 Codex 使用。
-- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（自製 harness 搭配 DeepSeek／GLM Flash 等便宜模型追平設計品質，[[topics/community-cost#2026-10]]）一個「測試結果當上線關卡」取向——既有做法只宣稱便宜模型能追平設計品質，本則額外用測試結果把關，不是單靠模型本身判斷對錯；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（自製 harness 搭配 DeepSeek／GLM Flash 等便宜模型追平設計品質，[[topics/community-cost#2026-10]]）一個「測試結果當上線關卡」取向——既有做法只宣稱便宜模型能追平設計品質，本則額外用測試結果把關，不是單靠模型本身判斷對錯。
 - **可信度註記：** 僅有 GitHub Search 星數（335★），無 forks／issues／近期 commit 佐證可查，未另行查證；50 倍用量與品質把關的具體量測方法未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/muaaz9329/cheap-ag)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，宣稱倍數未經第三方驗證）
@@ -231,7 +231,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Claude Code plugin，讓使用者把 Google 的 Antigravity CLI（底層為 Gemini）當成協作子 agent 呼叫，在軟體開發生命週期各階段依任務智慧選用模型；專案聲明與 Google／Anthropic 無關，為社群專案。
-- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（多模型路由、jev-router 等，[[topics/community-cost#2026-10]]）一個「跨廠商 CLI 橋接」取向——既有路由多在 Claude 家內部模型或換供應商端點，本則直接把另一家廠商的官方 CLI 接成子 agent 參與編排；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（多模型路由、jev-router 等，[[topics/community-cost#2026-10]]）一個「跨廠商 CLI 橋接」取向——既有路由多在 Claude 家內部模型或換供應商端點，本則直接把另一家廠商的官方 CLI 接成子 agent 參與編排。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；「智慧選用模型」的具體路由規則未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/yuting0624/antigravity-for-claude-code)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -240,7 +240,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Claude Code 與 Codex 用的多帳號代理，把 Claude Max、ChatGPT／Codex、API 金鑰與第三方後端帳號集中成一個帳號池，單一帳號額度用完時自動輪替到下一個。
-- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是帳號層級的代理與輪替機制，與既有代表技巧不重疊，判為帳號橋接取向歸入本頁（同類先例：ardeyouxipianyi/workbuddy2api-hub，[[topics/community-cost#2026-09]]）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是帳號層級的代理與輪替機制，與既有代表技巧不重疊，屬帳號橋接取向（同類先例：ardeyouxipianyi/workbuddy2api-hub，[[topics/community-cost#2026-09]]）。
 - **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證；多帳號輪替用途未載明是否涉及規避官方帳號政策，本庫不評論其合規性。
 - **來源：** GitHub Search；[GitHub](https://github.com/KarpelesLab/teamclaude)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -249,7 +249,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者在 Pro 方案幾天就用完週額度，做出 Go 開源工具 Downshift：Compactor 在 AI 讀到指令結果前先縮短、保留錯誤與結束碼，Computer Use 時也壓縮螢幕描述並只送兩次讀取間的變化；Model-routing 依政策為 subagent 選模型與推理力度；另有 Agents 角色檔與 Telemetry。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、mcptoon 等，[[topics/community-cost#2026-10]]）一個「指令輸出壓縮加 subagent 模型路由」合一的實作，與 jev-router 的任務路由同方向；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、mcptoon 等，[[topics/community-cost#2026-10]]）一個「指令輸出壓縮加 subagent 模型路由」合一的實作，與 jev-router 的任務路由同方向。
 - **可信度註記：** dev.to 第一手實作，7 讚；GitHub 查證日 2026-11-14：4 星、1 fork、最近 push 2026-11-12；作者自述已有特定情境結果，但延長 Pro 額度多少尚未量測。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/tiagovilasboas/como-economizar-tokens-no-claude-code-conheca-o-downshift-4f0m)、[GitHub](https://github.com/tiagovilasboas/downshift-ai)
 - **成熟度：** ⏳ 新興（beta、單一作者，無量化節省數字）
@@ -258,7 +258,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 非工程背景的運營人員公開實際帳單：17 個 Claude Code bot 自 2026 年起每天處理客訴比對等真實營運工作，全靠一個 100 美元 Claude Max 方案，零額外 API 支出。
-- **與既有模式的關係：** 補上「Token / 成本優化」一則「單一訂閱方案撐多 bot 規模」的具名公開帳單案例，與既有省 token 清單、MCP 工具成本實測（[[topics/community-cost#2026-10]]）並列參照；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」一則「單一訂閱方案撐多 bot 規模」的具名公開帳單案例，與既有省 token 清單、MCP 工具成本實測（[[topics/community-cost#2026-10]]）並列參照。
 - **可信度註記：** Hacker News 單一貼文（13 分），作者公開具體帳單數字但非第三方審計，細節未見其他來源佐證。
 - **來源：** Hacker News；[原文](https://botsinproduction.com/blog/what-10-claude-code-bots-cost-per-month/)
 - **成熟度：** ⏳ 新興（單一公開案例，尚無其他團隊複現報告）
@@ -267,7 +267,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 整理一份從基礎到進階的 20 項省 token 檢查清單，指出 prompt 本身只是一部分花費，檔案內容讀取、修復回合、subagent 與背景模型呼叫都會疊加消耗，逐項提供可執行的縮減做法。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、穴居人模式等，[[topics/community-cost#2026-10]]）一份彙整式檢查清單，把既有零散做法收成一份可對照的清單；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、穴居人模式等，[[topics/community-cost#2026-10]]）一份彙整式檢查清單，把既有零散做法收成一份可對照的清單。
 - **可信度註記：** Reddit r/ClaudeCode 貼文，score 不可信（RSS 抓取恆為 0）；內容為清單彙整非單一量測，20 項具體條目未逐一轉述，依標題與摘要判讀收錄。
 - **來源：** Reddit / r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xm8403/20_ways_to_waste_fewer_tokens_with_coding_agents/)
 - **成熟度：** ⏳ 新興（單篇彙整，尚無第三方驗證清單有效性）
@@ -278,7 +278,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者對 mcp.apify.com 上 20 個求職相關 Actor 呼叫 `tools/list`，實測每個工具定義耗用的 token：中位數 3.8K，最高一個達 32.7K，其中 98% 是伺服器自動推論出來的輸出 schema。
-- **與既有模式的關係：** 補充既有「Token / 成本優化」MCP context bloat 量化系列（MCP Code Execution、MCP Server 信任邊界審查、MCP Server 設計隱藏成本比較）一筆新數據點，聚焦單一 MCP 服務內工具數量 × schema 大小的加總效應；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補充既有「Token / 成本優化」MCP context bloat 量化系列（MCP Code Execution、MCP Server 信任邊界審查、MCP Server 設計隱藏成本比較）一筆新數據點，聚焦單一 MCP 服務內工具數量 × schema 大小的加總效應。
 - **來源：** dev.to（12 讚；依規則以第一手量化實測內容判斷，非讚數）；[原文](https://dev.to/kevinhall/mcp-tool-cost-20-job-actors-on-apify-21k-to-327k-tokens-each-1hm4)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實測，無第三方覆核）
 
@@ -286,7 +286,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者將自製的 Claude Code 用量優化工具做成 VS Code 延伸套件，統計過去 30 天內有 890 萬個 token 浪費在已過期的 prompt cache 上。
-- **與既有模式的關係：** 補上「用量去向歸因」一筆快取過期浪費的量化數字；方向與同日另一則「session token cache 更快失效」回報一致，詳見 [[topics/code-quality-decline#2026-10]]；主線填 —。
+- **與既有模式的關係：** 補上「用量去向歸因」一筆快取過期浪費的量化數字；方向與同日另一則「session token cache 更快失效」回報一致，詳見 [[topics/code-quality-decline#2026-10]]。
 - **可信度註記：** 單一作者工具與自報數字，0 留言、無第三方覆核，未另行查證。
 - **來源：** Reddit r/ClaudeCode（0 留言）；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xjiyk0/my_claude_code_optimizer_is_now_a_vscode/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，作者自報數字、無第三方覆核）
@@ -295,7 +295,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者發布研究，自製 agent harness 搭配 DeepSeek、GLM Flash 等較便宜的模型，宣稱可在設計品質上追平 Claude Code 搭配 Sonnet 5.5 的輸出；本則只記 harness 設計本身，模型能力對比面見 [[entities/sonnet-5-5]]。
-- **與既有模式的關係：** 補上「模型使用策略」一個「自製 harness 換用便宜模型」取向——既有做法多在同一 agent 內依任務路由模型，本則整套自建 harness 搭配非 Claude 模型重現設計產出；主線填 —。
+- **與既有模式的關係：** 補上「模型使用策略」一個「自製 harness 換用便宜模型」取向——既有做法多在同一 agent 內依任務路由模型，本則整套自建 harness 搭配非 Claude 模型重現設計產出。
 - **可信度註記：** 僅有 Reddit 單一貼文、0 留言，無第三方覆核；測試方法與樣本量未見於摘要，未另行查證。
 - **來源：** Reddit r/LocalLLaMA（0 留言）；[原文](https://www.reddit.com/r/LocalLLaMA/comments/1xit9g8/research_matching_claude_code_sonnet_55_design/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者研究，無第三方覆核）
@@ -304,7 +304,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 社群發現 [[entities/claude-code]] 每約 30 秒把每個背景 agent 的完整逐字稿重送給模型，只為更新 agents 面板狀態列；作者發布 `no-agent-summary.js`（Bun `--preload`）可停用此計時器、不改本體二進位檔；2.1.257–2.1.312（Linux）實測，macOS 據稱可行。
-- **與既有模式的關係：** Token / 成本優化——既有做法多在「送得少」（穴居人）或「送得晚」（MCP Code Execution），本則揭露的是官方 agents 面板本身的隱藏重傳成本；同時跑的背景 agent 數越多，影響越大，主線填並行規模。
+- **與既有模式的關係：** Token / 成本優化——既有做法多在「送得少」（穴居人）或「送得晚」（MCP Code Execution），本則揭露的是官方 agents 面板本身的隱藏重傳成本；同時跑的背景 agent 數越多，影響越大。
 - **可信度註記：** 單一作者分析＋腳本，於 2.1.257–2.1.312（Linux）實測，macOS 可行性為他人回報、未附對照數字，無第三方獨立覆核；HN 累積 527 分，為今日討論度最高條目。
 - **後續（2026-12-15）**：同一作者以「Flamerix」為名發表完整版（[dev.to](https://dev.to/alexr/flamerix-a-bun-preload-that-stops-claude-code-burning-tokens-on-status-lines-1j0d)），量到自己 session 裡該計時器吃掉 16.4% 花費與 19.7% API 請求數（96% 落在 Opus，作者自估、非帳單數字），其他人測出的範圍約 8–26%；工具本身約 70 行 Bun preload，官方更新可能讓它失效，升級後須重新確認；dev.to 7 讚。
 - **來源：** Hacker News；[Gist](https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce)
@@ -314,7 +314,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** macOS 選單列 AI token 用量／配額監控工具，原生 Swift 打造（Liquid Glass 介面），本地追蹤 Claude Code、Codex、Cursor、OpenCode 等 25 種以上 agent 的用量，另附 3D 累積貢獻圖；GitHub Search 501 星。
-- **與既有模式的關係：** 此類用量監控工具持續每隔數天出現新實作（如 10-13 tokentab、09-25 同日三款、09-20 Usage-Monitor），模式概覽表無對應類別收留；差異在本則單一工具同時覆蓋 25 種以上 agent，既有做法多鎖定 1–3 款；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 此類用量監控工具持續每隔數天出現新實作（如 10-13 tokentab、09-25 同日三款、09-20 Usage-Monitor）；差異在本則單一工具同時覆蓋 25 種以上 agent，既有做法多鎖定 1–3 款。
 - **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/Nanako0129/syrtis)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -323,7 +323,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 以 hooks 實作的 Claude Code mod：快取過期、內容過大時提前提示「先壓縮再送出」，用量超過 80% 門檻時防止繼續生出子 agent，控制權交還使用者；MIT 授權，作者自述實測 75 天後單次爆量的 agent 數從 365 降到 27。
-- **與既有模式的關係：** 補上「Agent 預算控制」一個以 hooks 實作的用量窗口防護取向（上一代表技巧 AgentWatch 已逾 60 天移出概覽表，本則重新激活此類別），呼應「Hooks 與自動化」；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent 預算控制」一個以 hooks 實作的用量窗口防護取向（前一個代表是 AgentWatch），呼應「Hooks 與自動化」。
 - **來源：** Hacker News（24 分，2 個來源）；[GitHub](https://github.com/rbartoli/agent-usage-guard)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，作者自述量測、無第三方覆核）
 
@@ -331,7 +331,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 免費 MIT 授權 AI gateway，單一端點整合 375 家供應商（150+ 免費）、逾 1,400 款模型，相容 Claude Code、Codex、Cursor 等；配額感知自動備援，稱 RTK+Caveman 壓縮省 token 15–95%。
-- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（多模型路由、jev-router 等）一個「單一端點整合 375 家供應商」的規模取向；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（多模型路由、jev-router 等）一個「單一端點整合 375 家供應商」的規模取向。
 - **可信度註記：** 2026-02 建 repo、8 個月內星數暴增至 79,703，遠高於本頁同類節點常見的數百至數萬星，無 forks／issues／近期 commit 佐證可查，不排除灌星可能，本庫僅陳列星數、不代表採用規模或品質背書。
 - **來源：** GitHub Search；[GitHub](https://github.com/cheaper-inference/OmniRoute)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，星數異常未經驗證，尚無社群採用回饋數據）
@@ -340,7 +340,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 開源工具實測第三方 AI API 中轉站（relay／resale 服務）的可用率、延遲與價格並排行，供 Claude Code、Codex 使用者在多家中轉商之間切換；GitHub Search 累積 1,639 星。
-- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（分層模型、多模型路由、Workweave Router 等）一個「第三方中轉商選擇」取向——既有做法多在官方模型之間路由任務，本則是在同一模型的多個非官方轉售管道之間，依可用率／延遲／價格切換；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（分層模型、多模型路由、Workweave Router 等）一個「第三方中轉商選擇」取向——既有做法多在官方模型之間路由任務，本則是在同一模型的多個非官方轉售管道之間，依可用率／延遲／價格切換。
 - **可信度註記：** 僅有 GitHub Search 星數（1,639★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/Folkbench/folkbench)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -349,7 +349,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 本機 CLI＋網頁儀表板，直接讀取 Claude Code、Codex、Gemini CLI 的 session log，依模型、專案、日期與活動類型拆算 token 用量與成本；免帳號、免 API key，資料不離開使用者機器；GitHub Search 530 星。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、穴居人模式、pxpipe、headless 冷啟動、I-have-ADHD、Pulse、mcptoon、Haiku 5.5 價格閘門）一個「跨三款 CLI 統一讀取、全本機無需任何帳號或金鑰」取向；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、穴居人模式、pxpipe、headless 冷啟動、I-have-ADHD、Pulse、mcptoon、Haiku 5.5 價格閘門）一個「跨三款 CLI 統一讀取、全本機無需任何帳號或金鑰」取向。
 - **可信度註記：** 僅有 GitHub Search 星數（530★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[tokentab](https://github.com/yakuikai/tokentab)（原文已失效，2026-10-16 連結檢查）
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -358,7 +358,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** macOS 語音助理，按住快捷鍵說話；簡單操作（開啟 App、播放音樂）本機 0.08 秒內處理完畢不碰 AI，複雜任務才透過 `claude -p` 轉給 Claude，吃既有 Claude Pro／Max 訂閱額度、不需另外申請 API key；作者自述為國中生（9th grade）。
-- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（分層模型、多模型路由等）一個「本機啟發式優先、只在必要時才吃訂閱額度」取向——既有做法多在多個雲端模型間路由，本則先用本機規則擋掉大多數請求，只有真正複雜的任務才送一次 `claude -p`；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（分層模型、多模型路由等）一個「本機啟發式優先、只在必要時才吃訂閱額度」取向——既有做法多在多個雲端模型間路由，本則先用本機規則擋掉大多數請求，只有真正複雜的任務才送一次 `claude -p`。
 - **可信度註記：** Hacker News 36 分（2 個討論串同日出現），作者第一手專案發布，無第三方量測覆核本機 0.08 秒處理的數字。
 - **來源：** Hacker News；[GitHub](https://github.com/SaarthurR/atticus-mac)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -367,7 +367,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 當 headless Claude Code 需要人類決定時，把問題寫進 ticket 並直接結束當前回合（不留 process 輪詢等待），待人類回覆後用 `claude -p --resume` 接續執行，取代「開一個進程空等答案」的做法。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有做法在「長任務中斷後怎麼接續」面向的另一種實作——既有 resume-on-ratelimit.sh（2026-08-04）解決限速中斷自動重試，本篇解決「需要人類決策」的非故障性中斷，兩者皆「不留程序空等、靠外部事件觸發 resume」；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有做法在「長任務中斷後怎麼接續」面向的另一種實作——既有 resume-on-ratelimit.sh（2026-08-04）解決限速中斷自動重試，本篇解決「需要人類決策」的非故障性中斷，兩者皆「不留程序空等、靠外部事件觸發 resume」。
 - **來源：** dev.to（4 讚；依 dev.to 內容判斷原則收錄：第一手 headless 自動化流程設計，非讚數）；[原文](https://dev.to/panthpatel/headless-claude-code-asks-exits-then-resumes-on-the-answer-54j3)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作心得，尚無第三方複現）
 
@@ -375,7 +375,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 週額度 150→125（約減 17%，官方換軌見 [[entities/pricing]]）後，作者翻 `~/.claude/projects/` 一個月紀錄逐 session 拆帳（455 個 session、2,631 次 subagent 執行），量出 **subagent 佔全部 token 的 48.1%、寫了 64% 的輸出**。
-- **與既有模式的關係：** 回應「並行成本歸因是缺口」既有機制細節——既有監控工具只顯示帳號額度與重置時間，答不出「這一批 subagent 花了多少」；本則是量測方法論而非工具，首次把個人用量拆到這個顆粒度，但僅一人一月樣本，未見覆核；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 回應「並行成本歸因是缺口」既有機制細節——既有監控工具只顯示帳號額度與重置時間，答不出「這一批 subagent 花了多少」；本則是量測方法論而非工具，首次把個人用量拆到這個顆粒度，但僅一人一月樣本，未見覆核。
 - **可信度註記：** dev.to 讚數待核，但屬第一手量化實測，附具體 session／request 數字與計費陷阱說明，非 SEO 農場文；單一作者樣本，無第三方覆核或對照組。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/aidiveyt/the-september-cut-took-17-of-my-claude-code-week-subagents-were-taking-48-98n)
 - **成熟度：** ⏳ 新興（本庫首次收錄這類量測方法論，單一樣本，尚無覆核）
@@ -384,7 +384,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 針對 Haiku 5.5 官方已確認「逾 10 萬 token 請求適用更高價格」的分級計價機制（見 [[entities/haiku-5-5]]），作者寫一段小型 TypeScript 函式，在送出前依 prompt 長度先判斷會落在哪個計價級距，不需 API key 即可試算。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有做法一個「送出前價格試算」取向——既有做法多在輸出內容本身省 token，本則針對 Haiku 5.5 特有的 token 級距定價規則做前置判斷；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有做法一個「送出前價格試算」取向——既有做法多在輸出內容本身省 token，本則針對 Haiku 5.5 特有的 token 級距定價規則做前置判斷。
 - **可信度註記：** dev.to 讚數低（1 讚）但屬第一手可執行程式碼範例，非行銷稿；僅單一作者樣本，未見第三方採用。
 - **來源：** dev.to / #anthropic；[原文](https://dev.to/bobbyhalljr/claude-haiku-55-is-cheap-until-100k-tokens-build-a-tiny-price-gate-in-typescript-3k4)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -393,7 +393,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 部落格文章，重申作者一年多前「別把自訂工具或 MCP server 定義直接塞進模型 context」的主張，並說明「Codemode」——讓模型寫程式碼去呼叫工具，取代逐次把工具定義塞進提示詞——這個替代做法的設計理由。
-- **與既有模式的關係：** 與「Token / 成本優化」既有代表技巧「MCP Code Execution」同屬同一機制，本則是具名部落客對該機制一年多來立場的重申與補充說明，未提出新機制；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與「Token / 成本優化」既有代表技巧「MCP Code Execution」同屬同一機制，本則是具名部落客對該機制一年多來立場的重申與補充說明，未提出新機制。
 - **可信度註記：** 具名部落客個人論述，無第三方實測數據，屬立場闢述而非量化結果。
 - **來源：** Blog / Armin Ronacher；[原文](https://lucumr.pocoo.org/2026/10/6/codemode/)
 - **成熟度：** ⚡ 活躍（沿用「Token / 成本優化」既有活躍分類，本則為既有機制的立場重申，非新工具）
@@ -402,7 +402,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 零依賴 CLI，整合管理所有 MCP 伺服器與 agent skill，宣稱可把工具發現成本從 71,929 token 壓到 581 token（降 99.2%，作者自測），schema 不進 context；單一設定檔適用 Claude Code、Codex、Cursor 等各家 agent；341KB、純 Python；GitHub Search 207 星。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、Pulse 等）一個「MCP 工具發現壓縮」取向——既有做法多壓縮對話或輸出內容，本則鎖定 MCP schema 本身的 context 佔用；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、Pulse 等）一個「MCP 工具發現壓縮」取向——既有做法多壓縮對話或輸出內容，本則鎖定 MCP schema 本身的 context 佔用。
 - **可信度註記：** 99.2% 降幅為作者自測數字，無第三方覆核；僅有 GitHub Search 星數（207★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/activeing123/mcptoon)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -411,7 +411,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 免費開源 macOS 監視器，貼在螢幕邊緣，彙整 Claude Code、Codex、Cursor、Copilot 等 70 餘款 AI coding 工具的剩餘額度；GitHub Search 501 星。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧一個「額度可見」取向——既有做法多在降低用量，本則讓用量先看得見；與 Offrun 的帳號額度顯示同屬一個需求（推論）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧一個「額度可見」取向——既有做法多在降低用量，本則讓用量先看得見；與 Offrun 的帳號額度顯示同屬一個需求（推論）。
 - **可信度註記：** GitHub API 查得 501★、54 forks、2 open issues、最近 commit 2026-10-03，建立於 2026-08-30（2026-10-03 查）；forks 約星數 11%，屬正常。
 - **來源：** GitHub Search；[GitHub](https://github.com/qunqin24/Pulse)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -420,7 +420,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Pi 平台的 inference provider，讓 Claude Code 的 Pro／Max 訂閱額度可供 pi.dev 平台取用；GitHub Search 509 星。
-- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是訂閱額度跨平台接入的帳號層級橋接，不是工作流機制，不進模式概覽表；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是訂閱額度跨平台接入的帳號層級橋接，不是工作流機制。 %% 歸類：不進模式概覽表 %%
 - **可信度註記：** 僅有 GitHub Search 星數（509★），無 forks／issues／近期 commit 佐證可查，未另行查證；原始社群情緒標記為中性（😐），非一致正面評價。
 - **來源：** GitHub Search；[GitHub](https://github.com/elidickinson/pi-claude-bridge)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -435,7 +435,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** codenotch（macOS app 釘選 Claude Code／Cursor／Codex／Antigravity 用量上限於螢幕邊緣，2,487★）、Armada（macOS 選單列顯示多帳號 session 狀態與配額，HN 1 分）、token-tracker（Claude Code／Codex 本地 token 追蹤，狀態列＋熱力圖＋成本分析，523★）。
-- **與既有模式的關係：** 此類用量監控工具持續每隔數天出現新實作（如 07-03 額度監控工具生態、09-20 Usage-Monitor、09-16 TokenEater），模式概覽表無對應類別收留；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 此類用量監控工具持續每隔數天出現新實作（如 07-03 額度監控工具生態、09-20 Usage-Monitor、09-16 TokenEater）。 %% 歸類：模式概覽表無對應類別 %%
 - **可信度註記：** codenotch 與 token-tracker 有 GitHub Search 星數但無 forks／issues／近期 commit 佐證；Armada 僅 HN 1 分、單一來源，訊號薄弱，僅記錄其存在。
 - **來源：** GitHub Search；[codenotch](https://github.com/vinzdg/codenotch)（2,487★）、[token-tracker](https://github.com/stormzhang/token-tracker)（523★）；Hacker News；[Armada](https://armada.mgcrea.io/)（1 分）
 - **成熟度：** ⏳ 新興（三款皆為本庫近期收錄的同類工具之一，尚無社群採用回饋數據）

@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-22"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "active"
 days_since_news: 3
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-12-19 公開辭職並警告 AI 發展步調，措辭近似「核災等級」，為該實驗室本月第二起同類辭職
 **首次出現：** 2026-12-19
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 > **辭職警告 AI 發展步調，身分 12-20/21 經多家媒體點名確認**（2026-12-22）
@@ -54,7 +54,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[topics/ai-talent-flow]] — Google DeepMind 人才流動主線，本事件完整時序與其他離職案例對照
+- [[topics/ai-talent-flow]] — 12-19 辭去 Google DeepMind 可解釋性團隊負責人，警告 AI 發展步調；去向未見報導
 
 ## 參考來源
 

@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-10-04"
+last_updated: "2026-12-25"
 last_news_update: "2026-09-11"
 status_main: "active"
 days_since_news: 105
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-09 離職後公開警告 AI 研究進展恐失控
 **首次出現：** 2026-09-11
-**最後更新：** 2026-10-04
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-09-11
 
 > **最新報導**（2026-09-11）
@@ -58,7 +58,7 @@ NBC News 於 2026-09-10 刊出對 Benton 的首次專訪，報導稱他曾在 An
 
 ## 相關議題
 
-- [[topics/recursive-self-improvement]] — AI 遞歸自我改進與全球暫停呼籲，本事件的機制與政策面追蹤
+- [[topics/recursive-self-improvement]] — 離開 Anthropic 安全研究團隊後警告 AI 進展可能「加速到失控的地步」，將轉往 METR 做風險評估
 - [[entities/jacob-coxon]] — 同波另一則 Anthropic 研究員離職警告存在性風險
 - [[entities/evan-hubinger]] — 同期現任 Anthropic 對齊科學主管的公開估計
 - [[entities/josh-engels]] — 同一則 NBC 專訪的另一位受訪者，前 Google DeepMind AI 安全研究員

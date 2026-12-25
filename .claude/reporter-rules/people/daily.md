@@ -2,8 +2,6 @@
 
 開工先讀 `.claude/reporter-rules/shared.md` ＋ `.claude/reporter-rules/daily-contracts.md`；建頁另讀 `.claude/reporter-rules/page-templates.md`。本記者的負責頁無結論表契約，故無 `pages.md`。
 
-分類為「人物」的新聞條目由此記者負責。
-
 ---
 
 ## 負責頁面
@@ -15,7 +13,7 @@
 | `wiki/entities/andrej-karpathy.md` | 在 Anthropic 的研究動態、CLAUDE.md 論述 |
 | `wiki/entities/dario-amodei.md` | Anthropic CEO 公開聲明、政策立場 |
 
-> 上表為核心頁面與觸發條件；此外 `wiki/index.md` 中領域為 👤 人物 的所有頁面（含日後新增）皆由本記者負責維護與 lint。
+> 上表是核心頁；`wiki/index.md` 領域為 👤 人物 的所有頁面（含日後新增）由你維護、lint。
 
 有一段讀得到原話、且會改變工程師選型或用法的發言才建頁，否則寫進議題頁。
 
@@ -27,9 +25,9 @@
 
 **歷史記錄格式：** 每筆事件以 `- YYYY-MM-DD：[一句話描述]` 條列在 `## 歷史記錄`，最新在最上方。
 
-**論述記錄：** 讀到原話才進 `## 現況`、`## 核心論述` 與頁頂 callout（含出處）；只有標題的不寫（`.claude/reporter-rules/shared.md`「每頁必做」）。純推測不記錄。頁頂 callout 至多一則，由 `scripts/check_callout_coverage.py` 看守。
+**論述記錄：** 讀到原話才進 `## 現況`、`## 核心論述` 與頁頂 callout（含出處）；只有標題的不寫（`.claude/reporter-rules/shared.md`「每頁必做」）。純推測不記錄。頁頂 callout 至多一則（`scripts/check_callout_coverage.py` 看守）。
 
-**相關議題連結：** 人物的事件屬於某個 `wiki/topics/` 議題時，`## 相關議題` 要連到該議題頁（網站人物篩選頁的「議題陣容」只從這些連結算）。
+**相關議題連結：** 事件屬於某個 `wiki/topics/` 議題時，`## 相關議題` 連到該頁。每條說明寫這個人在這件事裡做了或說了什麼（顯示在人物頁頂「牽動哪些事」），不重述頁名；頁上找不到具體關係就不列。網站「議題陣容」算正文提及與本段連結，只在本段的標「只列為相關，正文沒談」。
 
 **尚未核實的資訊：** 用懸置標記標準式（`.claude/reporter-rules/daily-contracts.md`「懸置標記語法」），不得寫成事實；索引欄「狀態」寫 `active（單一來源）`。
 

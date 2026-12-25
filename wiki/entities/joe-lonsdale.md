@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-10-04"
+last_updated: "2026-12-25"
 last_news_update: "2026-10-04"
 status_main: "active"
 days_since_news: 82
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 投資人
 **為何追蹤：** 向 Reuters 評論 AI 公司談論風險的動機
 **首次出現：** 2026-09-25
-**最後更新：** 2026-10-04
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-10-04
 
 > **公開評論 AI 公司渲染風險動機**（2026-09-26）
@@ -57,7 +57,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 相關議題
 
 - [[entities/dario-amodei]] — Anthropic 執行長，列於其頁「公開批評者對照」
-- [[topics/anthropic-government-policy]] — Anthropic 政府與軍事政策各線動態，本則評論所屬的政策辯論脈絡
+- [[topics/anthropic-government-policy]] — 09-25 批 AI 公司渲染恐懼以左右政策，稱不想要寡頭控制政策
 
 ## 參考來源
 

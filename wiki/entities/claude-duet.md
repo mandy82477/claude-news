@@ -2,9 +2,9 @@
 page: "entities/claude-duet"
 kind: "entity"
 type: "product"
-status: "active（脫離研究預覽、免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 未列入；EEA／英國／瑞士暫不開放）"
+status: "active（脫離研究預覽、免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 為 private beta；EEA／英國／瑞士暫不開放）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-22"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "active"
 matrix_role: "產品"
@@ -13,7 +13,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 3
-inbound_links: 8
+inbound_links: 7
 attribution_count: 14
 attribution_last: "2026-12-22"
 top_source: "google-news"
@@ -28,12 +28,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Duet
 
 **類型：** product
-**狀態：** active（脫離研究預覽、免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 未列入；EEA／英國／瑞士暫不開放）
+**狀態：** active（脫離研究預覽、免候補名單，逾 150 國；Pro／Max／Ultra／Team 已內建，Enterprise 為 private beta；EEA／英國／瑞士暫不開放）
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：獨立 app，iOS／Android／Mac 與網頁；誰起手：它自己判斷）
 **別名：** Duet
 **首次出現：** 2026-10-21
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 由 [[entities/opus-5-5|Opus 5.5]] 驅動的主動式 agent，是一個獨立 app（官方 12-10 列 iOS、Android、Mac 與網頁）：攔截使用者未開口的待辦事項、在背景持續工作，只在需要使用者拍板時才打斷；2026-10-21 以研究預覽開放、美國 Pro／Max 候補名單制，2026-12-10 官方公告脫離研究預覽、結束候補名單（媒體報導開放逾 150 國；EEA、英國、瑞士除外）。
@@ -55,9 +55,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|
 | Pro／Max／Ultra | **脫離研究預覽，免候補名單**（[官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)，12-10；原入口「Join the waitlist」已撤除） |
 | **Team**（12-10 新增） | 已內建，用量算在同一份方案額度裡，非額外加購（[定價頁](https://claude.com/pricing)，2026-12-10）；12-17 起預設開啟，擁有者可提前開或維持關閉（[官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)） |
-| Enterprise | 官方定價頁未列入，暫不可用 |
-| Free | 官方產品頁未列入，暫不可用 |
+| Enterprise | private beta，要洽業務申請（[官方方案頁](https://claude.com/pricing)，2026-12-25 查證） |
+| Free | 不含（[官方方案頁](https://claude.com/pricing)，2026-12-25 查證） |
 | EEA、英國、瑞士 | 暫不開放，官方稱正在努力支援（[官方公告](https://claude.com/changelog/claude-duet-out-of-research-preview)，12-10） |
+| 其他地區 | 能不能用看帳單國家（[官方方案頁](https://claude.com/pricing)，2026-12-25 查證） |
 
 ## 核心功能
 

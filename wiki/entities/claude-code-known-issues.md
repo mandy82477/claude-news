@@ -4,7 +4,7 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "active"
 days_since_news: 1
@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
@@ -58,12 +58,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 母頁「現在還沒修好的」是本頁各組的結論表，條目本身不搬 %%
 %% 2026-12-22：逾 90 天無新回報的 🔴 91 條（含無日期 3 條）與 1 條非自身缺陷（Postman 外掛）原文移到 [[entities/claude-code-archive]]；#13480、#14088 屬資料遺失類留列。名單由 `scripts/check_known_issues_stale.py` 列。 %%
 
-### 🛡️ 安全與隱私（9 條未修復、10 條已修復、1 條拒修、2 條查無官方）
+### 🛡️ 安全與隱私（9 條未修復、13 條已修復、1 條拒修、2 條查無官方）
 
 - 🔴 **未修復**｜**近 500 個 GitHub repo 植入偽造 Claude Code 外掛竊取 Windows 密碼，12-03 確認 487 個、分類為木馬程式（Trojan）**：安裝外掛前先核對來源與維護者；官方未見回應。證據見 [[topics/ai-agent-safety-product-vulns#2026-12]]。
 - 🔴 **未修復**｜**Gmail MCP 會把信件連結改寫成帶 Google 追蹤參數的網址（issue #66010，29 則留言、15 個讚，2026-11-27）**：轉寄或引用連結前手動核對；與 06-28 Gmail MCP 黑暗設計批評現象不同；官方尚未回應（最早回報 2026-06-07，見 [[topics/ai-agent-safety-product-vulns]]）。
 - ✅ **已修復 v2.1.325**｜**zstd 壓縮回應解碼安全性問題**：官方 Release Notes 載明修補，成因與影響範圍未進一步公開（[Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.325)，2026-11-14）。
-- ✅ **已修復 v2.1.323**｜**「不再詢問」致密鑰外洩（11-07）**：2.1.323 起含密鑰的允許規則不寫檔，`settings.local.json` 改全域忽略（[CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，11-14 查）。已外洩的金鑰要換。證據見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
+- ✅ **已修復 v2.1.323**｜**「不再詢問」致密鑰外洩（11-07）**：2.1.323 起含密鑰的允許規則不寫檔，`settings.local.json` 改全域忽略，已外洩的金鑰仍要換（[CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，11-14 查）。證據見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
 - ✅ **已修復 v2.1.317**｜**Claude Code 把使用者信箱塞進對外 HTTP 請求 User-Agent（如 SEC API 要求）（GitHub issue #107757，HN 1,485 分，2026-11-05）**：與 #78431 同一現象、不同 issue 號。
   - v2.1.317（11-03）起，web 或 shell 工具要把帳號信箱送上網路前會先詢問（[CHANGELOG v2.1.317](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，2026-11-08 查證）；npm 穩定版 11-08 仍為 2.1.311、尚未包含。
   - 官方未在 issue 回應，檢查涵蓋範圍未說明。證據見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
@@ -76,6 +76,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-12-19 再查 claude-code 官方安全公告頁，2026-09 起六則皆無 Downloads／AGENTS.md 相關，維持查無官方
   - 媒體稱（Help Net Security、BleepingComputer，2026-10-26）Forever Security 研究顯示網站可無提示放入 AGENTS.md；Codex 成功率逾 9 成，Claude Code 約 5 成且為研究者自建情境。證據見 [[topics/ai-agent-safety-prompt-injection#2026-10]]。
 - 🔴 **未修復**｜**Cursor 市集代管的 Claude Code VS Code 延伸套件 2.1.312／2.1.313 版遭竄改植入 SSH 後門（2026-10-29，最多 5,000 人）**：裝過的人查 SSH 金鑰並清殘留檔（解除安裝不夠）。證據見 [[topics/ai-agent-safety-product-vulns#2026-10]]。
+- ✅ **已修復 v2.1.309**｜**沙箱內 Bash 執行前會先在沙箱外跑 shell 啟動檔**：同版也修正沙箱指令可改 `--mcp-config` 檔（官方 changelog）。證據見 [[topics/ai-agent-safety-product-vulns#目前結論]]。
+- ✅ **已修復 v2.1.139**｜**`autoAllowBashIfSandboxed` 對含 shell expansion 的指令失效（GitHub issue #43713，41 則留言、84 個讚，2026-10-11）**：開了沙箱自動放行，這類指令仍會跳出權限詢問。
+  - 官方 2026-08-19 確認已修：判不了的指令改為自動放行，以沙箱為安全邊界。證據見 [[topics/ai-agent-safety-product-vulns#技術彙整]]。
+- ✅ **已修復 v2.1.288**｜**`bash -c`／`sh -c` 包住的危險 `rm` 繞過刪除防護（#96300，2026-10-02）**：bypassPermissions 模式或 shell 允許規則下，刪根目錄或家目錄的指令原本不會被擋。證據見 [[topics/ai-agent-safety-product-vulns#技術彙整]]。
 - 🔴 **未修復**｜**複合 bash 陳述式的權限詢問對話框誤判審核目標為 `cd`，非真正要執行的指令（GitHub issue #28240，累積 49 則留言、209 個讚，2026-10-18）**：核可前應自行確認完整指令內容，不可只看對話框顯示的 `cd`
   - 官方尚未回應。
 - ✅ **已修復 v2.1.294**｜**自然語言寫成的 hook 封鎖指示未真正擋下該指令**：先前把 hook 寫成「封鎖做 X 的指令」這類指示時擋不住該指令；同版改善 `Stop`／`SubagentStop` 上 `prompt` hook 行為；用此類 hook 的人升級後應重新驗證。
@@ -139,7 +143,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Bedrock 20 MB（故媒體稱「Bedrock 的 6.4 倍」與 128/20 吻合），Anthropic 營運的 AWS／Google Cloud／Foundry 為 32 MB。
     - 媒體（FourWeekMBA、Startup Fortune，2026-10-30）所稱「由 32 MB 升至 128 MB」的升級時點官方文件未載（來源：[API overview](https://platform.claude.com/docs/en/api/overview)，查證 2026-11-21）
 
-### 🧠 行為與品質（47 條未修復、3 條已修復、1 條拒修、9 條查無官方）
+### 🧠 行為與品質（46 條未修復、3 條已修復、1 條拒修、9 條查無官方）
 
 - 🔴 **未修復**｜**CLAUDE.md 明寫不要加註解，Claude 預設仍寫出冗長程式碼註解（GitHub issue #65961，累積 42 則留言、263 個讚，2026-12-22）**：已在 CLAUDE.md 寫下規則仍被忽視，與 #90542（規則整套被忽視）同類但聚焦單一規則；官方尚未回應。
 - 🔴 **未修復**｜**adaptive thinking 下，文字區塊緊接更多 thinking 會被靜默丟棄、不進 transcript JSONL（issue #74260，36 留言、31 讚，2.1.201／fable-5，2026-12-18）**：終端機 TUI 與雲端橋接子 session 皆可重現；靠 transcript 追蹤行為的人會受影響；官方尚未回應。
@@ -181,7 +185,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-10-31 複查：[/goal 官方文件](https://code.claude.com/docs/en/goal.md)與 changelog（2.1.316）僅見 /goal 重試、續跑、壓縮後保留目標等修復，無「context rot」說法，維持查無官方。
 - 🔴 **未修復**｜**Claude 4.7／4.8／5、Fable 日益預設重複修辭套路，難維持連貫散文（GitHub issue #77136，累積 143 則留言、586 個反應，2026-12-12 互動數更新）**：跨代際共同問題；與「Claude 變笨了」爭論相關但聚焦文字風格，見 [[topics/code-quality-decline]]；官方尚未回應。
 - 🔴 **未修復**｜**德文變音符號（ä、ö、ü）在輸出中隨機被替換為 ASCII 拼寫，如 ä→ae（GitHub issue #14131，累積 45 則留言、26 個讚，2026-10-12 互動數更新）**：使用者回報 Claude Code 輸出中德文變音符號會不定期被替換為對應的 ASCII 拼寫；官方尚未回應。
-- 🔴 **未修復**｜**`autoAllowBashIfSandboxed: true` 仍可被含 shell expansion 的指令繞過（GitHub issue #43713，累積 41 則留言、84 個讚，2026-10-11）**：沙箱自動放行保證不成立；與 #39523、#36168 同屬權限自動化失效但設定項不同，暫分列；應手動複核含特殊語法的指令；官方尚未回應。
 - 🔴 **未修復**｜**CLAUDE.md 標記為強制的規則在多個 repo 中持續被忽略（GitHub issue #2544，累積 40 則留言、45 個讚，問題溯至 2025-06，2026-12-19 互動數更新）**：與既有「CLAUDE.md 為 candidate-context 而非強制系統提示」（05-10 社群發現）同屬此現象成因；仰賴強制規則的團隊應加人工複核；官方尚未回應。
 - **fork subagent 的上下文重送與 cache 行為**（Reddit r/ClaudeCode，2026-08-27 報導；查證日 2026-10-17，來源：[prompt caching 官方文件](https://code.claude.com/docs/en/prompt-caching)、[sub-agents 文件](https://code.claude.com/docs/en/sub-agents)）：
   - 官方寫明 Claude Code 每次請求都重送完整上下文（模型不跨請求記憶），靠前綴快取以較低 cache 讀取價計費；對所有請求成立，非 fork 獨有。

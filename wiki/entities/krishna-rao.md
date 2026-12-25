@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-11-16"
 status_main: "active"
 days_since_news: 39
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 主導 Anthropic IPO 前投資人溝通與財務佈局
 **首次出現：** 2026-08-14
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-11-16
 
 ---
@@ -45,8 +45,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[topics/anthropic-ipo]] — Anthropic 上市進程事實層，S-1 遞件與估值細節
-- [[topics/anthropic-business]] — Anthropic 商業健康度總覽
+- [[topics/anthropic-ipo]] — 08-14 CNBC 報導已展開早期 IPO 投資人會議，當時尚未討論估值
+- [[topics/anthropic-business]] — 10-27 Fortune 稱上市逼近，他面臨上任以來最受矚目的考驗
 
 ## 參考來源
 

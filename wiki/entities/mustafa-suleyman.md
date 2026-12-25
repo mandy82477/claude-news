@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-02"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-02"
 status_main: "active"
 days_since_news: 23
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 公開評論 Anthropic 對 Claude 類人化與 AI 意識的說法
 **首次出現：** 2026-09-16
-**最後更新：** 2026-12-02
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-02
 
 > **稱 Claude 福祉做法「危險」**（2026-12-02）
@@ -42,7 +42,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-## 他的三條線各自散在哪
+## 他的四條線各自散在哪
 
 本頁只放「他是誰、說過什麼」；事件本身的家在下列各頁。
 
@@ -56,3 +56,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 他是 Microsoft 側的發言人，不是 Anthropic 的人；本頁的追蹤理由只有一個——他的發言會改到 Microsoft 要不要繼續買 Claude。
 
 同期另一位從外部批評 Anthropic 風險論述的具名人物是 [[entities/yann-lecun]]（2026-10-01 Fortune 專訪）；兩人批的點不同——Suleyman 針對「類人化與 AI 意識」論述，LeCun 針對「滅絕風險」的講法與資安理解。
+
+## 相關議題
+
+- [[topics/rsi-warnings-reactions]] — 12-01 稱 Anthropic 保護 Claude 福祉的做法「非常危險」，微軟不會跟進
+- [[topics/recursive-self-improvement]] — 09-16 批評 Anthropic 對 Claude 類人化與 AI 意識的論述
+- [[topics/anthropic-business]] — 06-04 稱要「降低並最終消除」付給 Anthropic 的成本
+- [[topics/competitor-landscape]] — 10-05 報導 Microsoft 內部 Claude 支出砍逾三分之一

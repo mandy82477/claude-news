@@ -117,7 +117,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | AppFolio | 大型 | Claude API | ✅ | 2026-06-09 | Realm-X 套件接入 Claude，agent-to-agent 架構直接觸發房地產績效管理流程 | 2026-06-09 |
 | ZoomInfo | 大型 | Claude API | ✅ | 2026-06-07 | 透過 GTM.AI 平台整合 Claude，建構 GTM Context Graph 企業銷售情報系統 | 2026-06-08 |
 | Salesforce | 頂尖 | Claude Code | ✅ | — | 宣布 2027 年起不新增軟體工程師，直接點名 Claude Code 壓縮系統移轉成本 | 2026-06-06 |
-| Microsoft | 頂尖 | Claude Code | ❌ | 2026-06-21 | Fable 5 封鎖期間宣布逐步停止讓內部工程師使用 Claude Code；自家 Codex 可能為替代方案；原預計 6/30 正式停用 | 2026-06-21 |
+| Microsoft | 頂尖 | Claude Code | ❌ | 2026-06-21 | Fable 5 封鎖期間宣布逐步停止讓內部工程師使用 Claude Code；改推 GitHub Copilot；原預計 6/30 正式停用 | 2026-06-21 |
 | Microsoft | 頂尖 | GitHub Copilot | ✅ | 2026-05-15 | 從 Claude Code 切換後採用 | 2026-05-25 |
 | Amazon | 頂尖 | Claude Code | ✅ | 2026-05-05 | 雙軌並行，不押注單一供應商 | 2026-05-05 |
 | Amazon | 頂尖 | OpenAI Codex | ✅ | 2026-05-05 | 與 Claude Code 同時部署 | 2026-05-05 |
@@ -172,15 +172,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 工具 | 企業採用數 | 趨勢 | 主要阻力 |
 |------|----------|------|---------|
-| Claude Code | 10 使用（Amazon、UiPath、Rubrik、JFrog、Salesforce 等，詳見上方使用現況表）+2縮減（Uber、Meta）+3退出（Microsoft、Alibaba、Goldman Sachs） | ⚠️ 成本壓力 + Fable 5 封鎖衝擊 + 安全疑慮與合規禁用新增退出理由；✅ 政府與晶片設計案例出現具體量化成效（Alberta 4.66 億行/20hr；Samsung 晶片設計/驗證時程壓縮，惟仍會犯嚴重錯誤） | 缺乏企業層級預算管控；Fable 5 出口管制加速部分企業評估替代方案；Alibaba 案顯示「疑似後門」指控亦可能成為退出理由（未經證實），已確認替代方案（Qoder）；Goldman Sachs 為首見全面禁用案，成因見下方細節 |
-| Claude API | 31（詳見下方「採用企業清單」）+ 1 退出（Lindy → DeepSeek）+ 1 有爭議（Replit） | 🟢 快速擴張（政府/合規/服務業縱深加深，新增醫療研究、金融科技、加密貨幣、教育機構、頂尖科技公司全體工程師開放）；⚠️ 部分 API 客戶因成本敏感轉向競品 | — |
+| Claude Code | 13 使用（Amazon、UiPath、Rubrik、JFrog 等，見上方現況表）+2縮減（Uber、Meta）+3退出（Microsoft、Alibaba、Goldman Sachs）+1未確認（Shopify） | ⚠️ 成本壓力 + Fable 5 封鎖衝擊 + 安全疑慮與合規禁用新增退出理由；✅ 政府與晶片設計案例出現具體量化成效（Alberta 4.66 億行/20hr；Samsung 晶片設計/驗證時程壓縮，惟仍會犯嚴重錯誤） | 缺乏企業層級預算管控；Fable 5 出口管制加速部分企業評估替代方案；Alibaba 案顯示「疑似後門」指控亦可能成為退出理由（未經證實），已確認替代方案（Qoder）；Goldman Sachs 為首見全面禁用案，成因見下方細節 |
+| Claude API | 24（詳見下方「採用企業清單」）+ 2 退出或切換（JPMorgan Chase 香港、Lindy → DeepSeek）+ 1 有爭議（Replit） | 🟢 快速擴張（政府/合規/服務業縱深加深，新增醫療研究、金融科技、教育機構）；⚠️ 部分 API 客戶因成本敏感轉向競品 | — |
 | GitHub Copilot | 1（Microsoft） | 🟢 Microsoft 背書 | 生態鎖定 |
-| OpenAI Codex | 2（Amazon、UiPath） | 🟢 快速成長 | — |
-| Cursor | 1（Uber） | ⚠️ 新創份額下滑 | 成本管控困難；企業級功能不如 Claude Code |
+| OpenAI Codex | 3（Amazon、UiPath、Epic Games） | 🟢 快速成長 | — |
+| Cursor | 1 使用（Notion）+ 1 縮減（Uber） | ⚠️ 新創份額下滑 | 成本管控困難；企業級功能不如 Claude Code |
 
 > 本表按「企業×工具」計：Microsoft 的 10-05 縮減屬 Claude 整體使用、不計入 Claude Code 縮減數；Claude Code 退出 3 家＝Microsoft、Alibaba、Goldman Sachs。Meta 與 Microsoft 同為 Claude Code 競品供應商（Muse Code；GitHub Copilot），見 [[topics/competitor-landscape]]。
 
-**採用企業清單（Claude API，31）**：Apple、KPMG、iCapital、哈佛、Fujitsu、Travelport、Nimble Gravity、ZoomInfo、LG Group、AppFolio、Salesforce Claude API、TCS、DXC Technology、Atlassian、JPMorgan Chase 美國本部、Charleston Hospitality Group、Notion、加州州政府、Globant、DataArt、Okta、Grasshopper Bank、Cognizant、ICON、Payward、Duke University、PicPay、T. Rowe Price、Google、Rubrik（Code Guardian）
+**採用企業清單（Claude API，24）**：Apple、KPMG、iCapital、哈佛、Fujitsu、Travelport、Nimble Gravity、ZoomInfo、LG Group、AppFolio、TCS、DXC Technology、Atlassian、Charleston Hospitality Group、加州州政府、Globant、DataArt、Okta、Grasshopper Bank、Cognizant、ICON、ReliaQuest、PicPay、T. Rowe Price
+
+**工具未載明或屬其他 Claude 產品（使用中，11）**：Amazon、Capital Group、Citadel、BNY、Accenture、Google、Rubrik（Code Guardian）、Payward、Duke University、Syracuse University（Cowork）、Notion（Claude Agents）
 
 ---
 

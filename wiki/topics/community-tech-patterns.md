@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **已經定案的四類**（Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化）：隔離用 worktree、規則用 Hooks 強制而非建議、流程封裝成 skill，近三個月沒出現反對意見。
   **接下來看什麼：** 各子頁之後的新做法是否還在複述這幾句，複述停了就是真的定案。
-- **多 agent**：隔離已定案，隔離之後誰先合併、誰驗收還沒有官方答案，社群自己補。該怎麼做見 [[topics/coding-workflow-guide#官方的 session 經營建議]]「並行多個 agent」，證據見 [[topics/community-multi-agent]]。
+- **多 agent**：隔離已定案，隔離之後誰先合併、誰驗收還沒有官方答案，社群自己補。該怎麼做見 [[topics/coding-workflow-guide#並行多個 agent]]，證據見 [[topics/community-multi-agent]]。
 - **記憶、CLAUDE.md 與 context**：方向收斂成兩層（官方 auto memory＋把決策寫回 repo），工具與格式還沒收斂。該怎麼做見 [[topics/coding-workflow-guide#東西該放哪一層]]，證據見 [[topics/community-memory]]。
 - **成本控制仍是多 agent 最大的未解項**：四個平行子代理耗掉約 200 萬 token（[[topics/community-multi-agent#2026-08]]），但把純 I/O 工作路由給便宜模型可降 90% token（[[topics/community-cost#2026-09]]）。
   - 同一個問題兩個相反答案，還沒收斂。官方數量級參照見 ⟨Q-06⟩：多 agent 系統約耗一般對話 15 倍 token。
@@ -83,7 +83,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 子頁 | 答什麼 | 收哪幾類 | 最後動態 |
 |---|---|---|---|
 | [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口（結論在手冊第 2a、6 段） | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-23 |
-| [[topics/community-memory]] | 社群怎麼讓 agent 跨 session 記得專案、context 怎麼不被撐爆（結論與 CLAUDE.md 怎麼寫在手冊第 1、2a、8 段） | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-17 |
+| [[topics/community-memory]] | 社群怎麼讓 agent 跨 session 記得專案、context 怎麼不被撐爆（結論與 CLAUDE.md 怎麼寫在手冊第 1、2a、8 段） | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-20 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型（結論在手冊第 2a、5 段） | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-23 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量（結論在手冊第 1、8 段） | Skills 設計、可靠性測試 | 2026-12-20 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰（結論在手冊第 4、5、6、9 段） | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-12-17 |

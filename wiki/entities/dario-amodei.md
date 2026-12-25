@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-20"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-19"
 status_main: "active"
 days_since_news: 6
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-19
 
 > **CBS《60 Minutes》專訪**（2026-12-14）
@@ -142,7 +142,6 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 - [[topics/anthropic-business]] — 企業策略與商業動態
 - [[topics/recursive-self-improvement]] — 遞歸自我改進公開討論
 - [[topics/rsi-warnings-reactions]] — 人類自主權／自由意志論辯完整脈絡（Plato 投書、X 長文否認「投降」說）
-- [[topics/anthropic-government-policy#誰在動這幾條線]] — Chris Olah、Tom Brown 等共同創辦人在政府關係線上的角色
 - [[entities/fable-5]] — 2026 旗艦模型（個人出席大會宣布相關政策）
 - [[entities/bernanke]] — 前聯準會主席，2026-07-09 加入監督 Amodei 執行方向的「長期利益信託」董事會
 - [[entities/jensen-huang]] — Nvidia 執行長，2026-09-15 於 Dreamforce 與 Amodei 就 AI 安全立場出現分歧，並批評 Anthropic 反壟斷豁免提案

@@ -111,7 +111,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** dev.to 作者分享 Google 內部使用的「Elephant-Goldfish」規格驗證流程：Elephant 是掌握完整專案脈絡的 agent，先與人一起寫出規格；Goldfish 是多個全新、沒看過討論過程的 subagent，分五個階段只靠規格覆核並嘗試實作，寫不出來就代表規格不夠完整。
-- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、Innei/ryugi 等，[[topics/community-guardrails#2026-11]]）一個「用沒有對話記憶的 fresh agent 當規格完整性測試」取向——既有做法止於產出規格文件，本則把完整性驗證變成固定流程；屬「產出誰把關」往上游前移，主線填除錯分工。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、Innei/ryugi 等，[[topics/community-guardrails#2026-11]]）一個「用沒有對話記憶的 fresh agent 當規格完整性測試」取向——既有做法止於產出規格文件，本則把完整性驗證變成固定流程；屬「產出誰把關」往上游前移。
 - **可信度註記：** dev.to 第一手分享（8 讚，依本頁 dev.to 收錄規則以內容判斷不看讚數）；五個驗證階段的具體檢查項目與是否已有外部採用回報未見報導（細節未載）。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/alexr/elephant-goldfish-model-design-with-an-elephant-review-with-a-goldfish-3h4h)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者轉述 Google 內部流程，尚無第三方採用或複現數據）
@@ -122,7 +122,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 開源安全審查工具，100% Rust 實作，110 條規則覆蓋 9 種程式語言與 15 種 lockfile 格式，同時稽核一般程式碼漏洞與 AI agent 設定本身；提供 MCP server、Claude Code plugin 與 GitHub Action 三種介面；GitHub Search 867 星。
-- **與既有模式的關係：** 補上「安全架構」代表技巧（snyk/agent-scan 掃 agent／MCP／skill，[[topics/community-guardrails#2026-09]]）一個「程式碼依賴＋agent 設定一併掃描」取向；非大型 codebase 痛點，主線填 —。
+- **與既有模式的關係：** 補上「安全架構」代表技巧（snyk/agent-scan 掃 agent／MCP／skill，[[topics/community-guardrails#2026-09]]）一個「程式碼依賴＋agent 設定一併掃描」取向。
 - **可信度註記：** 僅有 GitHub Search 星數（867★），無 forks／issues／近期 commit 佐證可查，未另行查證；110 條規則的具體清單與觸發方式未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/erkamyaman/safe-anything)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -131,7 +131,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** 每日文氏圖拖拉配對猜謎遊戲，題目生產線拆成兩個角色：一個 Claude agent 負責研究候選題目，另一個獨立的 Claude agent 比對該題目與原始數據源是否相符才能過關上線；HN 58 分，另有 1 個獨立來源同日報導。
-- **與既有模式的關係：** 補上「多代理 PR Review」代表技巧（Read-Only Reviewer 等，[[topics/community-guardrails#2026-11]]）一個「產出者 agent＋獨立驗證 agent」把關迴圈搬到內容生產；主線填除錯分工。
+- **與既有模式的關係：** 補上「多代理 PR Review」代表技巧（Read-Only Reviewer 等，[[topics/community-guardrails#2026-11]]）一個「產出者 agent＋獨立驗證 agent」把關迴圈搬到內容生產。
 - **可信度註記：** Hacker News 58 分，另有 1 個獨立來源同日報導；驗證 agent 具體比對方法與資料來源範圍未見報導（細節未載）。
 - **來源：** Hacker News（2 個來源）；[原文](https://trost.co/venndetta/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一產品案例，尚無第三方覆核）
@@ -140,7 +140,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者的機器曾因雙引號內的一個 backtick 被 shell 解析、把一份 Markdown 筆記當成腳本執行，而那份筆記又呼叫了自己，陷入遞迴直到當機；修法是把「已知會出錯的指令形態」從給 agent 看的筆記，改寫成 PreToolUse hook 規則直接擋下，再依實際殘留的邊界案例調整規則。
-- **與既有模式的關係：** 補上「Hooks 與自動化」一個「把筆記提醒升級成強制 hook」的事故案例，與既有「deny 規則擋不住換個寫法」（[[topics/community-guardrails#2026-10]]）同屬「守衛規則要覆蓋指令各種寫法」；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Hooks 與自動化」一個「把筆記提醒升級成強制 hook」的事故案例，與既有「deny 規則擋不住換個寫法」（[[topics/community-guardrails#2026-10]]）同屬「守衛規則要覆蓋指令各種寫法」。
 - **可信度註記：** dev.to 第一手事故記錄（2 讚，依本頁 dev.to 收錄規則以內容判斷不看讚數）；具體觸發指令與調整後殘留的邊界案例僅標題可用，原摘要於「調整規則」處截斷（細節未載）。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/maruhana/one-shell-command-kept-calling-itself-until-my-pc-froze-stopping-known-mistakes-with-claude-code-59fj)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者記錄，尚無第三方覆核）
@@ -149,7 +149,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 與 Prime Radiant（Superpowers 作者）合作提出「外部沙盒」設計：agent 本身不在沙盒裡執行，只有它產生、要跑的程式碼進沙盒，目的是在不犧牲可用性的前提下，降低本機模型或提示注入攻擊造成實際損害的風險；文中列出三種實作，其中一種用 v86 在 WebAssembly 裡跑 Alpine Linux。
-- **與既有模式的關係：** 補上「安全架構」既有代表技巧（Grepathy、Spare Mac 隔離環境等，[[topics/community-guardrails#2026-10]]）一個「agent 與執行環境分離」取向——既有做法多整個隔離 agent，本則只把要執行的程式碼丟進沙盒；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（Grepathy、Spare Mac 隔離環境等，[[topics/community-guardrails#2026-10]]）一個「agent 與執行環境分離」取向——既有做法多整個隔離 agent，本則只把要執行的程式碼丟進沙盒。
 - **可信度註記：** 作者 Simon Willison 為知名開發者（本庫先前已收錄其具名發言），文章附三種具體實作細節，惟實際採用數據與第三方覆核未見報導。
 - **來源：** Blog / Simon Willison；[原文](https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/)
 - **成熟度：** ⏳ 新興（本庫首次收錄此設計，具名作者提出具體實作，尚無第三方量化採用）
@@ -158,7 +158,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** 證據鏈白板＋MCP 伺服器，讓 Claude Code、Codex、Cursor、Gemini CLI 等 AI research agent 的每個結論都能追溯回產生它的執行紀錄與程式碼；今日 2 個獨立來源同時提到。
-- **與既有模式的關係：** 補上「安全架構」既有代表技巧（Grepathy 等追蹤 agent 自主決策，[[topics/community-guardrails#2026-10]]）一個「結論可追溯性」取向——既有做法聚焦稽核 agent 的行為決策本身，本則聚焦 agent 產出的研究結論能否回溯到產生它的證據；多 agent 產出誰把關，主線填除錯分工。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（Grepathy 等追蹤 agent 自主決策，[[topics/community-guardrails#2026-10]]）一個「結論可追溯性」取向——既有做法聚焦稽核 agent 的行為決策本身，本則聚焦 agent 產出的研究結論能否回溯到產生它的證據；處理的是多 agent 產出誰把關。
 - **可信度註記：** 僅有 GitHub Search 星數（505★，2 個來源），無 forks／issues／近期 commit 佐證可查，未另行查證；原始描述較簡略，白板與 MCP 的具體整合機制未見報導（細節未載）。
 - **來源：** GitHub Search（2 個來源）；[GitHub](https://github.com/chutingyean/Agent-Cockpit)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -167,7 +167,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** 供 Claude Code 與 Codex 使用的可稽核程式碼審查 skill：跑四道互相獨立的檢查探針，每項發現都附證據支撐，再彙整成 JSON，由此衍生出合併關卡（merge gate）決定 PR 能不能通過；GitHub Search 504 星。
-- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧一個「探針互相獨立＋JSON 合併關卡」取向——既有做法多靠多模型互審，本則拆成多道獨立檢查並用規則決定能否合併；主線填除錯分工：多個 agent 產出後誰把關。
+- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧一個「探針互相獨立＋JSON 合併關卡」取向——既有做法多靠多模型互審，本則拆成多道獨立檢查並用規則決定能否合併；處理的是多個 agent 產出後誰把關。
 - **可信度註記：** 僅有 GitHub Search 星數（504★），無 forks／issues／近期 commit 佐證可查，未另行查證；原始描述僅標題與一句摘要，四道探針具體檢查項目與合併關卡判定規則均未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/kyy-logs/code-review-gate-skill)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -176,7 +176,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 供 coding agent 使用的 artifact 工具：mockup、設計文件、白板、驗證報告皆可直接留言，留言送回給產出它的 agent；可只裝 artifact，也可裝「腦力激盪→規格→TDD」全流程；GitHub Search 501 星。
-- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧一個「中間產出可留言、回饋給 agent」取向——既有做法先產出規格文件再實作，本則把白板、設計稿變成可留言介面，留言成為下一輪輸入；主線填 —。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧一個「中間產出可留言、回饋給 agent」取向——既有做法先產出規格文件再實作，本則把白板、設計稿變成可留言介面，留言成為下一輪輸入。
 - **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；原始描述較簡略，留言如何映射回 agent 的具體機制與 TDD 流程細節未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/Innei/ryugi)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -187,7 +187,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心模式：** agent 結束回合時若宣稱「fixed」「tests pass」「deployed」或「doesn't exist」，Stop hook 檢查本 session：「fixed」要求最後一次程式碼編輯之後有成功的 shell 指令、MCP 工具、URL 擷取或 subagent，`git diff`、`cat` 不算。
   - 「不存在」要求同一回合兩次不同類的查找。
   - 缺證據就退回一次並說明缺什麼，不連擋兩次，hook 當機時放行，坦承「尚未驗證」一律通過。
-- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（nomos 測試作弊偵測、Agent Flow 完成閘，[[topics/community-guardrails#2026-11]]）一個「查完成宣告有無證據」取向，只擋一次、不卡死 agent；主線填除錯分工：處理多 agent 產出誰把關。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（nomos 測試作弊偵測、Agent Flow 完成閘，[[topics/community-guardrails#2026-11]]）一個「查完成宣告有無證據」取向，只擋一次、不卡死 agent；處理的是多 agent 產出誰把關。
 - **關鍵回響：**
   - 🧪 作者自測：去除 1,649 則重複回合後剩 3,977 則，406 則以宣告收尾；0.2.0 會擋 86 則，手查 24 則中 18 則是未附證據的收尾、3 則根本不是完成宣告。有人指出誤擋收尾會讓人關掉 hook，0.3.0 改承認先前回合的檢查，同一批只擋 2 則。
 - **可信度註記：** dev.to 第一手實作，6 讚；數字為作者自己的 session 歷史，非第三方量測，作者自述只比對固定句式、僅懂英文與中文、指令成功不代表測對東西；repo 公開可複現。
@@ -198,7 +198,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 多數 PR 由 Claude Code／Codex 自動開立、說明常偏長時，把完整 PR description 收進 Markdown `<details><summary>` 折疊區塊，PR 列表只顯示一行摘要，點開才看到 agent 寫的完整說明；不改動 agent 產生的內容本身，只調整呈現層。
-- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧一個「大量 AI PR 下列表可讀性」取向——既有做法多處理審查品質，本則處理「PR 多到列表讀不下去」的前置問題；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧一個「大量 AI PR 下列表可讀性」取向——既有做法多處理審查品質，本則處理「PR 多到列表讀不下去」的前置問題。
 - **可信度註記：** 作者 Simon Willison 具名、長期撰寫 AI coding 實務部落格，技巧具體可直接複現；無第三方採用回饋數據。
 - **來源：** Blog / Simon Willison；[原文](https://simonwillison.net/2026/Nov/9/details-summary/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者技巧，尚無社群採用回饋數據）
@@ -207,7 +207,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 單一靜態執行檔（CGO_ENABLED=0，Apache 2.0），插在 repo 與任何 coding agent 之間，偵測並阻止刪測試、竄改回傳值、改規格等讓編譯器安靜放行的作弊手法；作者自稱在 TraceTrial-Bench（95 題）上有可查核的對照成績。
-- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等，[[topics/community-guardrails#2026-10]]）一個「專門偵測 agent 測試作弊」取向——既有做法多管一般程式碼品質門檻，本則鎖定「宣稱完成但用假招騙過檢查」這個子問題；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等，[[topics/community-guardrails#2026-10]]）一個「專門偵測 agent 測試作弊」取向——既有做法多管一般程式碼品質門檻，本則鎖定「宣稱完成但用假招騙過檢查」這個子問題。
 - **可信度註記：** HN 僅 3 分，低於社群工具門檻；查核 commit 記錄，作者今日仍密集提交（含 README 基準數據更新），非發布後即棄置；基準數據為作者自測，未見第三方覆核。
 - **來源：** Hacker News；[GitHub](https://github.com/mgantlett/nomos)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，Show HN 當日，尚無第三方覆核）
@@ -216,7 +216,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Claude Code 外掛，在工具呼叫執行前於提示上方顯示一行白話說明「這個指令要做什麼」；偵測到 `rm -rf`、強制推送、`curl | sh` 等破壞性型態時整行變紅；直接讀工具呼叫自身參數生成說明，預設不額外呼叫模型、不送出任何資料。
-- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧一個「執行前白話翻譯＋風險變色提示」取向——既有做法多是事後稽核或強制攔截，本則補在「人類還沒按下確認前」這一刻，且不額外耗用 API 呼叫；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧一個「執行前白話翻譯＋風險變色提示」取向——既有做法多是事後稽核或強制攔截，本則補在「人類還沒按下確認前」這一刻，且不額外耗用 API 呼叫。
 - **可信度註記：** HN 僅 2 分；查核 commit 記錄，作者今日仍在持續補文件與修 bug，非單次發布。
 - **來源：** Hacker News；[GitHub](https://github.com/Dhananjay-JSR/claude-mods/tree/main/plugins/intent-lens)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者外掛，Show HN 當日，尚無社群採用回饋數據）
@@ -225,7 +225,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Claude Code 的規格驅動＋測試驅動工作流 skill／外掛，把「先寫規格、對照規格驗證實作」的流程封裝成可安裝套件，並能在產 PR 時為延後處理的項目自動開 issue。
-- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、nick-vels/skills、sharptoolbox/ontology-driven-dev，[[topics/community-guardrails#2026-10]]）一個新具名實作；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、nick-vels/skills、sharptoolbox/ontology-driven-dev，[[topics/community-guardrails#2026-10]]）一個新具名實作。
 - **可信度註記：** 查核 commit 記錄，作者今日仍密集提交（PR 審查、README 改版等），非單次發布後棄置。
 - **來源：** Hacker News；[GitHub](https://github.com/joebew42/aido)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -234,7 +234,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 開源外掛套件，另跑一個較小的 judge model 覆核主 agent（Claude Code）的輸出，目標同時兼顧安全把關與 token 成本（用小模型覆核取代人工逐一複查，或取代用同等級大模型雙跑）。
-- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧（4-agent Code Review、對抗性審查、Read-Only Reviewer 等，[[topics/community-guardrails#2026-10]]）一個「用小模型當 judge」取向，刻意選小模型壓低覆核成本；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧（4-agent Code Review、對抗性審查、Read-Only Reviewer 等，[[topics/community-guardrails#2026-10]]）一個「用小模型當 judge」取向，刻意選小模型壓低覆核成本。
 - **可信度註記：** Reddit r/ClaudeCode 貼文，score 不可信（RSS 抓取恆為 0）；僅標題與簡短摘要可用，judge model 具體判準與實測數字未載。
 - **來源：** Reddit / r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xm8c4j/i_built_a_free_opensource_plugin_suite_that_has_a/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者套件，細節未載）
@@ -243,7 +243,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 本地工作流層，強制 Claude Code 在通過測試閘門與一次獨立複核之前，不能把任務標記為完成；針對「agent 跨 session 忘記進度」與「太容易自稱做完」兩個痛點設計。
-- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧一個「完成判定前置獨立複核」取向，與同日 judge-model 外掛套件（見上則）同屬「不讓 agent 自己說了算」的做法；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧一個「完成判定前置獨立複核」取向，與同日 judge-model 外掛套件（見上則）同屬「不讓 agent 自己說了算」的做法。
 - **可信度註記：** Reddit r/ClaudeCode 貼文，score 不可信（RSS 抓取恆為 0）；機制描述具體（測試閘＋獨立複核兩道關卡），但無第三方採用回饋。
 - **來源：** Reddit / r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xm87yq/i_built_a_local_workflow_layer_so_claude_code/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -254,7 +254,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 以「需求探索→本體建模→應用構建」三步法取代直接下 vibe coding 提示，依七模型本體 YAML 定義業務領域再據此生成應用，底層搭配 code-paas 技術基礎；相容 WorkBuddy、Claude Code、Codex。
-- **與既有模式的關係：** 與 10-23 的 nick-vels/skills 同屬「規格驅動開發」，差異在用本體模型（七模型本體 YAML）取代一般規格文件作為中介層；主線填 —。
+- **與既有模式的關係：** 與 10-23 的 nick-vels/skills 同屬「規格驅動開發」，差異在用本體模型（七模型本體 YAML）取代一般規格文件作為中介層。
 - **可信度註記：** 僅有 GitHub Search 星數（506★，今日首次收錄），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/sharptoolbox/ontology-driven-dev)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -263,7 +263,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 針對 Claude Code 的全自動迴圈：綁定 GitHub Project 看板，自動跑完建置、QA 測試與審查三階段，宣稱一行指令即可安裝；GitHub Search 521 星。
-- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等，[[topics/community-guardrails#2026-10]]）一個「GitHub Project 看板建置→QA→審查全自動迴圈」取向；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等，[[topics/community-guardrails#2026-10]]）一個「GitHub Project 看板建置→QA→審查全自動迴圈」取向。
 - **可信度註記：** 僅有 GitHub Search 星數（521★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體 QA／審查判定機制未見細節。
 - **來源：** GitHub Search；[GitHub](https://github.com/EricTechPro/super-board)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -272,7 +272,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Claude Code、Cursor、Codex 共用的 agent skill：只詢問使用者的想法要從既有產品的哪裡延伸，接著自動寫規格、拆成任務、動手實作，並對照原始需求檢查結果，附會自動開啟的即時進度儀表板；GitHub Search 523 星。
-- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit）一個「規格→拆任務→實作→自動對照原始需求檢查」全流程自動化、附即時進度儀表板的實作；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit）一個「規格→拆任務→實作→自動對照原始需求檢查」全流程自動化、附即時進度儀表板的實作。
 - **可信度註記：** 僅有 GitHub Search 星數（523★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/nick-vels/skills)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -281,7 +281,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** HERO（Hashing、Edge cases、Rubrics、Overbuild）指出 coding agent 常見的四種「過度防禦」樣態，提供一份可直接貼進提示詞的契約加以對治；支援 Claude Code、Codex、Antigravity、Cursor、Copilot、Windsurf、Gemini CLI；GitHub Search 累積 500 星。
-- **與既有模式的關係：** 補上「架構邊界合約」既有代表技巧（ANMA YAML contracts、ISO 29148 規格驅動）一個「貼入式提示詞契約」取向——既有做法多走獨立規格文件或 YAML 設定檔，本則直接以一段提示詞文字充當契約、約束 agent 不過度搭建；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「架構邊界合約」既有代表技巧（ANMA YAML contracts、ISO 29148 規格驅動）一個「貼入式提示詞契約」取向——既有做法多走獨立規格文件或 YAML 設定檔，本則直接以一段提示詞文字充當契約、約束 agent 不過度搭建。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/wanshuiyin/HERO-Anti-OverDefense)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -290,7 +290,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** Claude Code 團隊發文稱 Claude 已寫出 Claude Code 自身約 90% 的程式碼；達到高覆蓋率與深度審查後，審查策略改為持續壓低人力審查時間，底線是不讓 revert 或事故增加，而非追求「有沒有人讀過」。
-- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧（4-agent Code Review、對抗性審查、Read-Only Reviewer 等，[[topics/community-guardrails#2026-09]]）一個官方一手實踐案例，對象是 Anthropic 自己審查九成由 Claude 寫出的程式碼；主線填除錯分工。
+- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧（4-agent Code Review、對抗性審查、Read-Only Reviewer 等，[[topics/community-guardrails#2026-09]]）一個官方一手實踐案例，對象是 Anthropic 自己審查九成由 Claude 寫出的程式碼。
 - **可信度註記：** 官方一手來源（Claude Code 團隊部落格），同日由 Simon Willison 部落格轉引 Addy Osmani、Morgan Westlee Lunt、Qing Wang 的說法擴散；Hacker News 396 分。
 - **成本軸：** 目標函數是「revert 與事故不增加」前提下的最少人工審查時間，是本頁第一個以成本（人時）而非效果為軸的 review 一手來源。它算的是人時，不是 token 單價。
 - **該問什麼：** Simon Willison 10-16 引述三人原話：「有沒有人讀過」只是不精確的代理指標，真正要問的是這個變更可能出什麼錯、哪個檢查能擋（[原文](https://simonwillison.net/2026/Oct/16/code-review/)）。
@@ -302,7 +302,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者用 Claude Code 的 routines 功能——cron 排程啟動、clone repo、呼叫 MCP 連接器（Slack、Gmail）後自行退出——打造每天自動讀官方文件、做前後 diff、貼 Slack 摘要的無人值守「AI 同事」。
-- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等，[[topics/community-guardrails#2026-10]]）一個「排程式無人值守自動化」取向——既有做法多是事件觸發或強制攔截，本則改用 cron 排程＋MCP 連接器做完全無人值守的週期性任務；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等，[[topics/community-guardrails#2026-10]]）一個「排程式無人值守自動化」取向——既有做法多是事件觸發或強制攔截，本則改用 cron 排程＋MCP 連接器做完全無人值守的週期性任務。
 - **可信度註記：** dev.to 第一手實作文，依本頁 dev.to 收錄規則以內容判斷不看讚數（0 讚）；機制（cron 排程、clone repo、MCP 連接器、diff 比對）寫得清楚，屬可複現做法。
 - **來源：** dev.to / #anthropic；[原文](https://dev.to/persimmoq/i-built-an-ai-coworker-that-works-while-i-sleep-using-nothing-but-claude-code-6k8)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作，尚無社群採用回饋數據）
@@ -311,7 +311,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 掃描 GitHub 上公開的 Claude Code mods（function hooks），逐一列出每個 mod 能讀、寫、執行或對外傳送哪些內容，建成可瀏覽目錄（mods.aidojo.si）；GitHub Search 526 星。
-- **與既有模式的關係：** 補上「安全架構」既有代表技巧（ThinkWatch-Lite、OneCLI 等）一個「第三方 mod 安裝前權限審計」取向——既有做法聚焦金鑰留在閘道或攔截惡意呼叫，本則在安裝前先攤開每個 mod 的讀寫執行網路權限範圍；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（ThinkWatch-Lite、OneCLI 等）一個「第三方 mod 安裝前權限審計」取向——既有做法聚焦金鑰留在閘道或攔截惡意呼叫，本則在安裝前先攤開每個 mod 的讀寫執行網路權限範圍。
 - **可信度註記：** 僅有 GitHub Search 星數（526★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/karanb192/awesome-claude-code-mods)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者目錄工具，尚無社群採用回饋數據）
@@ -320,7 +320,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 本機運行的 LLM API 閘道桌面軟體（Tauri 2＋React＋Rust），統一 Chat Completions／Responses／Anthropic Messages 三協議轉換，內建安全審計引擎、RAG 知識庫與 29 工具 MCP Server；GitHub Search 138 星。
-- **與既有模式的關係：** 補上「安全架構」既有代表技巧（ThinkWatch-Lite 等，[[topics/community-guardrails#2026-10]]）一個「桌面閘道＋協議轉換」取向——ThinkWatch-Lite 聚焦金鑰留在閘道與惡意呼叫攔截，本則額外做三協議互轉與內建知識庫；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（ThinkWatch-Lite 等，[[topics/community-guardrails#2026-10]]）一個「桌面閘道＋協議轉換」取向——ThinkWatch-Lite 聚焦金鑰留在閘道與惡意呼叫攔截，本則額外做三協議互轉與內建知識庫。
 - **可信度註記：** 僅有 GitHub Search 星數（138★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/fuzhengwei/WaLiAPI)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -329,7 +329,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 本機閘道工具，讓 Claude Code、Codex 等 AI 客戶端在不改用戶端設定下切換上游供應商，將 API 金鑰留在閘道、不經中繼站外流，並攔截惡意工具呼叫、記錄每次請求的追蹤軌跡；GitHub Search 1,050 星。
-- **與既有模式的關係：** 補上「安全架構」既有代表技巧（OneCLI 等）一個「多客戶端統一閘道」取向——OneCLI 聚焦單一憑證替換機制，本則額外整合上游切換與惡意工具呼叫攔截，服務對象從單一 agent 擴到多款 AI 客戶端；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（OneCLI 等）一個「多客戶端統一閘道」取向——OneCLI 聚焦單一憑證替換機制，本則額外整合上游切換與惡意工具呼叫攔截，服務對象從單一 agent 擴到多款 AI 客戶端。
 - **可信度註記：** 僅有 GitHub Search 星數（1,050★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/ThinkWatchProject/ThinkWatch-Lite)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -338,7 +338,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** PHP 靜態分析工具，專找 AI coding agent 留下的技術債，含 26 條規則、Claude Code hooks、git-diff 審查、Rector／Pint 自動修復、Pest expectations、CI 標註與 MCP server；全程本機確定性執行，不呼叫 LLM；GitHub Search 146 星。
-- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等）一個「PHP 專用債務掃描」取向——既有做法多泛用於任意語言的強制規則，本則鎖定 PHP 生態並針對「AI agent 特有」的技術債模式；多 agent 產出誰把關，主線填除錯分工。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等）一個「PHP 專用債務掃描」取向——既有做法多泛用於任意語言的強制規則，本則鎖定 PHP 生態並針對「AI agent 特有」的技術債模式；處理的是多 agent 產出誰把關。
 - **可信度註記：** 僅有 GitHub Search 星數（146★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/Heyosseus/sloppy)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -347,7 +347,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** 作者讓以 Claude Code 為基礎的自主 agent 自行合併並部署 PR，第一次就讓結帳端點掛了 11 分鐘，因此加上三段式部署閘：預檢契約、帶硬指標門檻的 canary、agent 無法推翻的自動回滾；作者自述六個月、340 餘次正式部署、零次人工呼叫。
-- **與既有模式的關係：** 補上「安全架構」既有代表技巧（OneCLI、Spare Mac 隔離環境等）一個「出貨前閘門」取向——既有做法多限制 agent 能做什麼，本則放行 agent 出貨，但把回滾權留在 agent 碰不到的地方；多 agent 產出誰把關，主線填除錯分工。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（OneCLI、Spare Mac 隔離環境等）一個「出貨前閘門」取向——既有做法多限制 agent 能做什麼，本則放行 agent 出貨，但把回滾權留在 agent 碰不到的地方；處理的是多 agent 產出誰把關。
 - **可信度註記：** dev.to 第一手實作文，2 讚；事故時長與部署次數為作者自述，無 repo 或指標可複核。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/yureki_lab/how-i-built-a-deploy-gate-so-my-autonomous-coding-agent-can-ship-to-prod-safely-1egb)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者自述，尚無社群採用回饋數據）

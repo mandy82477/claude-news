@@ -11081,3 +11081,11 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 主編直接補寫：`build_reader_digest.py` 跑出「聚焦第 2 條（CASRAI 45/96 數學題誤殺）既不在歸因帳本、也未出現在今日更新的頁」的 WARN——模型、安全政策記者皆依「可讀內文：無」規則（本輪 ENFORCE_FROM 首日生效）判斷不寫入，但三家媒體標題一致、具體數字可信度尚可，主編判斷值得留一筆待查證記錄，直接補寫進 `topics/claude-research-use-restrictions.md`「破解加密研究」節（含頁頂 callout 擴充一句）並補 3 行來源歸因；同時修正該頁 `entities/claude-code.md` 母頁 callout 裡的頁內路標「詳見下方」為完整 wikilink。
 - devpractice 沉澱：`devpractice_diff.py show` 基準線被降級（狀態檔記的 1840557 commit 在本次雲端淺 clone 歷史外，`git fetch --deepen` 至 2015 個 commit 仍補不到，判斷該 sha 已不在遠端歷史中，非單純 clone 深度不足），退回 48 小時前的 fallback 基準線；核對今日實際新增內容（v2.1.358 bug fix、Chrome extension 已知問題、Opus 5.6 語氣爭議、crypto dump 驗證狀態）皆非「官方既有功能使用指南」範疇，候選 0 筆，已執行 `mark` 把基準線推進到 990b96dad4。
 
+## 2026-12-25 Query：八位記者提 GUI 改善、複驗到改不動為止
+
+- **做法**：使用者要求各記者依設計技能對自己的頁提 GUI 方案，並指示「自己決定、改到大家都覺得無法再改善」。提案與複驗派工單在 `docs/page-audits/gui-2026-12-25/`；主編裁決後分批派實作，記者複驗後再改。歸因 slug `user-query`。
+- **網站**：目錄改短標籤、頁內連結走路由、「最新一句」改取頁頂動態、功能雷達「值得跟的三件」加比對狀態行、產品漏洞頁版本對照框、模型陣容條、企業工具頁重排、投資判讀免責與六問卡、人物「牽動哪些事」、社群逐則條目標籤列、安全事件標題拆段。
+- **主編上網查證（2026-12-25）**：官方狀態頁 status.claude.com/incidents/k0h22tsvnydg——credits 入帳延遲已於 2026-10-01 22:36 UTC Resolved，`entities/pricing-incidents` 據此結案；官方公告 anthropic.com/news/expanding-project-glasswing——初始約 50 家、2026-06-02 新增約 150 個組織，合計約 200，`entities/mythos` 與 `topics/ai-agent-safety-archive` 據此更正；官方方案頁 claude.com/pricing——Pro 含 Opus、Fable 走 usage credits，Duet 含於 Pro／Max／Ultra／Team、Enterprise 為 private beta，`entities/pricing` 與 `topics/anthropic-product-matrix` 據此結案。
+- **內容更正**：`topics/ai-agent-safety-product-vulns` 過期穩定版版號；`entities/opus-4-7` 縮短頁並封存原文；`topics/competitor-landscape` Zhipu 逾 90 天降級；社群八個子頁清掉 282 則歸類過程話、7 頁頁頂動態由站務話改回社群動態；人物 22 頁「相關議題」說明改寫、刪 5 條找不到具體關係的連結，TechRadar 發言由 `entities/fiona-fung` 移回 `entities/addy-osmani`；`topics/market-lessons` 取回 12-19 誤刪的 IPO 一節；`topics/coding-workflow-guide` 各階段補「先做這幾步」與小標；`topics/community-creative-tools` 改掛 `topics/community-tech-patterns`。
+- **主編判定**：不降「值得跟的三件」門檻（12-04、12-12 各換進一項，卡住的是三個熱門項目的「觀望」評級）；企業工具矩陣不刪、移到清單之後；「反彈前兩日累計跌 11%」日報未標出處，`topics/anthropic-ipo` 與投資兩頁一律標待查證。
+- **留給之後**：`topics/ai-agent-safety-prompt-injection` Howl.Link 待查證已逾複查日；`topics/competitor-landscape` Gemini 4 Neon 的 AA 指數 61／62 待查；競品雷達表另有四家逾 90 天待裁示降級；`entities/sonnet-5-6`「跟它怎麼說話」官方指南未讀入。

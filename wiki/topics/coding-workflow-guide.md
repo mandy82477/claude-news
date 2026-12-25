@@ -58,29 +58,29 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|
 | 從零建一個新程式庫，先做哪些設定 | [第 1 段](#1-一個沒被-claude-code-碰過的-repo要放哪些-md)＋下方「串起來的樣子」的一次性設定；社群 skill 見 [[topics/community-tech-tools]]「🧩 Skills 速查」 |
 | 接手一個沒碰過的大 repo，第一步做什麼 | [第 2a 段](#接手一個沒碰過的大-repo第一步做什麼) |
-| 接手沒碰過的大 repo，agent 讀不懂 | [第 2a 段](#2a-怎麼讀得省)的官方設定先做；要另裝索引工具見 [[topics/community-tech-tools]] 同名列 |
+| 接手沒碰過的大 repo，agent 讀不懂 | [第 2a 段](#接手一個沒碰過的大-repo第一步做什麼)的官方設定先做；要另裝索引工具見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
 | `/init` 幫我做了什麼、沒做什麼 | [第 1 段](#init-做了什麼沒做什麼) |
 | 第一份 CLAUDE.md 要放哪些東西、寫多長 | [第 1 段](#官方的-includeexclude-清單) |
 | coding convention 要不要寫進去 | [第 1 段](#官方的-includeexclude-清單) |
 | 怎麼讓探索讀得省，官方有沒有優化 | [第 2a 段](#2a-怎麼讀得省) |
-| Explore subagent 在做什麼、委派時該給它什麼 | [第 2a 段](#2a-怎麼讀得省) |
-| 探索會出什麼錯、怎麼知道它探錯了 | [第 2b 段](#2b-怎麼探得對) |
+| Explore subagent 在做什麼、委派時該給它什麼 | [第 2a 段](#explore-在做什麼) |
+| 探索會出什麼錯、怎麼知道它探錯了 | [第 2b 段](#探錯時會看到什麼) |
 | 動手前要不要先寫規格、該拆多細 | [第 3 段](#3-規劃改動-先寫規格還是直接開工) |
-| CLAUDE.md 寫了它不聽 | [第 1 段「東西該放哪一層」](#東西該放哪一層)＋[第 4 段](#4-實際動手寫-錯誤何時被攔)；答案是機制不是工具 |
+| CLAUDE.md 寫了它不聽 | [第 1 段「東西該放哪一層」](#東西該放哪一層)＋[第 4 段](#硬擋要靠-hook-或-ci)；答案是機制不是工具 |
 | code review 用哪個入口、一次多少錢 | [第 5 段](#5-code-review-該用哪個入口怎麼審得起) |
-| 測試策略要不要跟著變、上線前檢查什麼 | [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你) |
-| 它說做完了，但根本沒做 | [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)（驗證階梯）＋[第 9 段](#9-除錯-怎麼知道它真的做了)（要它出示證據）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
-| 長 session 之後，規則或 skill 好像失效了 | [第 1 段](#paths-省了-context代價是什麼)＋[第 9 段](#9-除錯-怎麼知道它真的做了) 第一步 |
+| 測試策略要不要跟著變、上線前檢查什麼 | [第 6 段](#測什麼與怎麼自證) |
+| 它說做完了，但根本沒做 | [第 6 段](#驗證階梯四級)（驗證階梯）＋[第 9 段](#要它出示證據)（要它出示證據）；要裝工具見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
+| 長 session 之後，規則或 skill 好像失效了 | [第 1 段](#paths-省了-context代價是什麼)＋[第 9 段](#先看實際載入什麼) 第一步 |
 | 改動之後怎麼讓 CLAUDE.md 跟上 | [第 7 段](#7-改動之後怎麼讓既有規則跟上) |
 | 規則怎麼不腐爛 | [第 8 段](#8-規則怎麼不腐爛) |
-| 帳單爆了，看不到錢花在哪 | [第 2a 段](#官方的-session-經營建議)（逐次請求金額只在遙測裡）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
-| 額度快用完，想在斷線前被提醒 | [第 2a 段](#官方的-session-經營建議)（額度與用量限制）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
-| context 一直被工具輸出撐爆 | [第 2a 段](#2a-怎麼讀得省)；要裝工具見 [[topics/community-tech-tools]] 同名列 |
-| 每開新 session 都要重講一遍 | [第 1 段「東西該放哪一層」](#東西該放哪一層)（auto memory 與把決策寫回 repo）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
-| 多個 agent 在同一 repo 互相覆蓋 | [第 2a 段](#官方的-session-經營建議)「並行多個 agent」＋[第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)（合併佇列）；要裝工具見 [[topics/community-tech-tools]] 同名列 |
-| 一堆 agent 在跑，看不到誰卡住 | 本頁沒有對應段落，見 [[topics/community-tech-tools]] 同名列 |
-| 不想被單一供應商綁死 | 本頁沒有對應段落，見 [[topics/community-tech-tools]] 同名列 |
-| 我想讓它自己跑幾小時／過夜，該用哪個 | [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)；各選項的分界見 [[topics/anthropic-agent-stack]]「你該用哪個」 |
+| 帳單爆了，看不到錢花在哪 | [第 2a 段](#額度與花費)（逐次請求金額只在遙測裡）；要裝工具見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
+| 額度快用完，想在斷線前被提醒 | [第 2a 段](#額度與花費)（額度與用量限制）；要裝工具見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
+| context 一直被工具輸出撐爆 | [第 2a 段](#額度與花費)（少送、晚送）；要裝工具見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
+| 每開新 session 都要重講一遍 | [第 1 段「東西該放哪一層」](#東西該放哪一層)（auto memory 與把決策寫回 repo）；要裝工具見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
+| 多個 agent 在同一 repo 互相覆蓋 | [第 2a 段](#並行多個-agent)＋[第 6 段](#社群的-tdd-與-ci-做法)（合併佇列）；要裝工具見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
+| 一堆 agent 在跑，看不到誰卡住 | 本頁沒有對應段落，見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
+| 不想被單一供應商綁死 | 本頁沒有對應段落，見 [[topics/community-tech-tools#我卡在這裡]] 同名列 |
+| 我想讓它自己跑幾小時／過夜，該用哪個 | [第 6 段](#驗證階梯四級)（`/goal`）；各選項的分界見 [[topics/anthropic-agent-stack]]「你該用哪個」 |
 
 「CLAUDE.md 寫了它不聽」的關鍵：`CLAUDE.md` 與 skill 都只是建議層，要硬的得用 hook 或 permissions。這張表是全站的症狀主表：每一列答「這個階段怎麼做」；[[topics/community-tech-tools]]「我卡在這裡」用同樣的症狀句，只答「要不要另外裝工具、裝哪個」。想看全流程而不是單一問題，看下面這張表。
 
@@ -276,12 +276,13 @@ skill 的描述清單不一樣：**v2.1.304 起 compact 後會重建並重新注
 2. **分層 CLAUDE.md** —— root 放跨庫規則，每個 package 或子系統一份（寫法見第 1 段）。
 3. **`claudeMdExcludes`** —— glob 排除從不碰的套件：其他團隊的、legacy、vendored 子樹。
 4. **`permissions.deny` 的 `Read()` 規則** —— 擋 `dist/`、`build/`、`*.generated.*`、`vendor/`。`.gitignore` 裡的東西搜尋時已自動排除，所以這條是給有進版控的產生碼與 vendored SDK。一個限制要知道：deny 規則不會把路徑從遞迴搜尋的輸出中濾掉，也管不到自己開檔的子程序。
-5. **裝 code intelligence（LSP）外掛** —— 理由見 2b 的「裝 LSP 的真正理由」。
+5. **裝 code intelligence（LSP）外掛** —— 理由見 2b 的「為什麼要裝 LSP」。
 6. **`worktree.sparsePaths` ＋ `symlinkDirectories`** —— worktree 只 checkout 需要的目錄，`node_modules` symlink 回主 repo 不重複佔空間；subagent worktree 隔離特別受益。用 `claude --worktree` 隔離平行 session 時，v2.1.304 以前在 detached HEAD 狀態退出會不問就刪 worktree 與分支（已修，見 [[entities/claude-code]]）；還在舊版就先升級。
 7. **`--add-dir`／`additionalDirectories`** —— 跨 package 或跨 repo 存取。
 
 團隊規模再往上，官方建議把慣例從「每個目錄一份 CLAUDE.md」搬進 plugin ＋ 內部 marketplace，並用 `SessionStart` hook 在啟動時告訴使用者這個區塊該裝哪個 plugin。若組織已有 code search 或 RAG index，官方建議用 MCP 暴露給 Claude 查詢，取代直接讀檔。
 
+### Explore 在做什麼
 
 **內建 Explore subagent** —— 官方定位是「A fast, read-only agent optimized for searching and analyzing codebases」。唯讀，Write 與 Edit 被拒；跳過 CLAUDE.md 與 parent session 的 git status 以保持快速便宜（全 Claude Code 只有 Explore 和 Plan 這樣做，沒有任何設定可改）；模型跟主對話相同，主對話跑 Fable 時改跑 Opus；三段 thoroughness：`quick`／`medium`／`very thorough`；one-shot，不能 resume——要來回追問得改用 `general-purpose`；subagent 裡也開不了 workflow（見 [[topics/anthropic-agent-stack]]）。
 
@@ -305,41 +306,49 @@ skill 的描述清單不一樣：**v2.1.304 起 compact 後會重建並重新注
 
 社群在這半邊只補了兩塊：**session 語意搜尋**（`/resume` 只能靠第一條訊息篩選，至少 15 個獨立實作，最大 1,050★／128 forks，路線高度收斂於「掃 `~/.claude/projects/*/*.jsonl` → SQLite FTS5」）與符號級索引（Semble，5,845★、HN 445 分，宣稱「99% fewer tokens than grep+read」）。
 
-#### 官方的 session 經營建議
+### 官方的 session 經營建議
 
-Anthropic 官方部落格〈[Maximizing the value of your Claude Code sessions](https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions)〉（2026-08-14）談如何讓每個 token 發揮最大價值，建議之一是**任務之間執行 `/clear`**，理由是避免前一個不相關任務累積的 context 被原樣送回模型。這與上面「同一個問題糾正超過兩次就 `/clear`」（見第 8 段）是同一個工具、不同觸發時機：那條管**單一任務內失敗重試**，這條管**任務邊界之間**的 context 衛生。
-
-**額度與用量限制**：用量（額度消耗）與長度（單一對話的 token 上限）是兩種限制，暫時關掉不用的工具或連接器可省用量（一則 dev.to 實測 20 個 MCP Actor 的 `tools/list`，單工具定義 token 中位數 3.8K、最高 32.7K，98% 是自動推論的輸出 schema，單一來源，接大量工具前可自己抽查，見 [[topics/community-cost]]）；額度怎麼算、用盡時會怎樣見 [[entities/pricing]]。
+Anthropic 官方部落格〈[Maximizing the value of your Claude Code sessions](https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions)〉（2026-08-14）談如何讓每個 token 發揮最大價值，建議之一是**任務之間執行 `/clear`**，理由是避免前一個不相關任務累積的 context 被原樣送回模型。這與第 8 段「同一個問題糾正超過兩次就 `/clear`」是同一個工具、不同觸發時機：那條管**單一任務內失敗重試**，這條管**任務邊界之間**的 context 衛生。
 
 **長 session 會更早被自動壓縮**：多數 1M 模型現在約 400K 就自動壓縮，脈絡更早被摘要掉；想維持舊行為，互動中下 `/autocompact 1M`，組織與腳本的設法見 [[entities/claude-code]]。
-
-**想知道「這次請求花多少」**：逐次請求的實際金額只在 OpenTelemetry 遙測裡拿得到，`/usage` 與狀態列仍是本機估算、不含其他裝置；遙測裡同一次請求的每次重試各有一筆事件，要加總才是總額，v2.1.353 以前會把前幾次重試重複算進去，升級後再對帳，見 [[topics/official-community-gap]]。
-
-**社群的省法分三路，先量再省**：少送（精簡輸出、工具結果轉 Markdown）、晚送（工具改用程式碼呼叫，不把定義全塞進 context）、送便宜的（純 I/O 工作路由給便宜模型——降幅數字最高，但只有 Spotify 一家具名企業的 90%）。先用額度監控工具看清是哪一類工作在燒，再挑一路。另一個有數字的動作是別讓對話停頓超過快取存活時間：Requesty 稱停頓逾 5 分鐘重建快取佔 Claude 帳單 23.1%（單一業者自述，2026-12-01）；訂閱額度內主對話快取存活 1 小時，API key 與 usage credits 預設 5 分鐘，可把 `promptCacheTtl` 設成 `1h`。逐則證據見 [[topics/community-cost]]。
-
-**並行多個 agent**：同一 repo 同時開多個 session 沒有官方協調機制（見 [[entities/claude-code-known-issues]]），平行工作前自己拆開。隔離用每個 agent 一個 git worktree，subagent 設 `isolation: worktree` 就拿到獨立的 repo 副本；一個 session 預設同時最多跑 20 個 subagent，上限用 `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` 調（官方 sub-agents 文件，2026-12-12 查證）。隔離之後誰先合併、誰驗收，官方沒有答案：自己用本地合併佇列排序（見第 6 段）或維持人工把關。逐則證據見 [[topics/community-multi-agent]]。
-
-**想省 token，先看 thinking 開關**：官方 usage-limits 文件新增建議——模型有 thinking 開關時，不需要加強推理就直接關掉（[原文](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，2026-11-05 查）。同份文件同時拿掉了「怎麼搭配 Pro/Max/Ultra 方案用 Claude Code」與「什麼是 Team 方案」兩段舊說明，方案細節改查 [[entities/pricing]]。
-
-**切換模型有三種方式**：`/model` 互動選單立即切換；`--model` 旗標只影響單次 session；環境變數設永久預設值。切換後用 `/status` 確認目前跑哪個模型。組織設 `managed-settings.json` 時該設定優先於組織層級預設值，但**只套用到本機終端機／IDE session，不套用於 cloud session 或 Claude Desktop 裡的 Claude Code**（[官方說明中心 Claude Code model configuration](https://support.claude.com/en/articles/11940350-claude-code-model-configuration)，2026-11-17 查證）。
 
 **`@` 提及預設會灌全文**：設 `CLAUDE_CODE_DISABLE_FILE_MENTIONS=1` 後 `@` 只傳路徑，內容改由 Read／Grep 工具讀取，常 `@` 長檔的流程可省 context，代價是多幾次工具呼叫。它只能設在 shell 或 user／managed settings 的 `env`，專案與 local settings 會被忽略（[官方環境變數頁](https://code.claude.com/docs/en/env-vars)）；另外 `@` 不產生工具呼叫，所以 **PreToolUse hook 不會跑**。哪一版起可用見 [[entities/claude-code-releases]]。
 
 %% `@` 提及開關：官方環境變數頁 2026-11-14、2026-12-19 查證，需 v2.1.299 以上。官方 changelog 曾有一條稱該變數單獨設定會被忽略，與環境變數頁不一致，changelog 原文未讀到，以環境變數頁為準。 %%
 
-**長 session 中途調 effort 不會打掉快取**：官方 prompt-caching 文件載明 Opus 5.5、Sonnet 5.5、Haiku 5.5、Fable 5.1 以 API key 或訂閱使用時，中途改 effort 不讓快取失效，例行工作可放心中途降檔，見 [[topics/code-quality-decline]]。
-
 **resume 綁啟動目錄**：`--resume` 只能在當初啟動該 session 的目錄下恢復，換目錄後找不回；常切專案的人續作前先 cd 回原目錄，見 [[entities/claude-code-known-issues]]。
 
 **接續閒置對話前會先警告**：Pro／Max 若接續會吃掉相當比例的 5 小時額度，會先提示，可選仍接續或開新對話讓 Claude 查前一段，見 [[entities/claude-code]]。
 
-**subagent 的 effort 可以固定**：`CLAUDE_CODE_SUBAGENT_EFFORT` 與 `CLAUDE_CODE_SUBAGENT_MODEL` 並列，只能固定、不能動態路由，見 [[topics/official-community-gap]]；想讓 ultrathink 關鍵字不再觸發額外思考，設 `CLAUDE_CODE_DISABLE_ULTRATHINK`，見 [[entities/claude-code-releases]]。
+### 額度與花費
 
-**腳本／SDK 呼叫場景的省法：** 官方 headless 文件（2026-09-23 查）記載 `--bare` 旗標——「Add `--bare` to reduce startup time by skipping auto-discovery of hooks, skills, custom commands, subagents, plugins, MCP servers, auto memory, and CLAUDE.md」；官方稱這是 script 與 SDK 呼叫的建議模式，未來會成為 `-p` 的預設值。這與上方「分層 CLAUDE.md」「`claudeMdExcludes`」等互動式 session 的省法不同層級——後者省的是載入內容的量，`--bare` 省的是連自動發現這個動作本身都跳過，只適合不需要專案客製化行為的一次性腳本呼叫。
+**額度與用量限制**：用量（額度消耗）與長度（單一對話的 token 上限）是兩種限制，暫時關掉不用的工具或連接器可省用量（一則 dev.to 實測 20 個 MCP Actor 的 `tools/list`，單工具定義 token 中位數 3.8K、最高 32.7K，98% 是自動推論的輸出 schema，單一來源，接大量工具前可自己抽查，見 [[topics/community-cost]]）；額度怎麼算、用盡時會怎樣見 [[entities/pricing]]。
+
+**想知道「這次請求花多少」**：逐次請求的實際金額只在 OpenTelemetry 遙測裡拿得到，`/usage` 與狀態列仍是本機估算、不含其他裝置；遙測裡同一次請求的每次重試各有一筆事件，要加總才是總額，v2.1.353 以前會把前幾次重試重複算進去，升級後再對帳，見 [[topics/official-community-gap]]。
+
+**社群的省法分三路，先量再省**：少送（精簡輸出、工具結果轉 Markdown）、晚送（工具改用程式碼呼叫，不把定義全塞進 context）、送便宜的（純 I/O 工作路由給便宜模型——降幅數字最高，但只有 Spotify 一家具名企業的 90%）。先用額度監控工具看清是哪一類工作在燒，再挑一路。另一個有數字的動作是別讓對話停頓超過快取存活時間：Requesty 稱停頓逾 5 分鐘重建快取佔 Claude 帳單 23.1%（單一業者自述，2026-12-01）；訂閱額度內主對話快取存活 1 小時，API key 與 usage credits 預設 5 分鐘，可把 `promptCacheTtl` 設成 `1h`。逐則證據見 [[topics/community-cost]]。
+
+**想省 token，先看 thinking 開關**：官方 usage-limits 文件新增建議——模型有 thinking 開關時，不需要加強推理就直接關掉（[原文](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，2026-11-05 查）。同份文件同時拿掉了「怎麼搭配 Pro/Max/Ultra 方案用 Claude Code」與「什麼是 Team 方案」兩段舊說明，方案細節改查 [[entities/pricing]]。
 
 **自動起草回報預設開啟，會耗用你自己的 token：** 工具持續失敗、Claude 判斷做不到你要的事、或你指出它的錯誤時，Claude 用 `SendFeedback` 工具自動起草一份回報，卡片顯示在輸入框上方，你可送出、編輯或捨棄，送出前不會傳到 Anthropic；此行為（俗稱「Claude-drafted feedback」）隨官方 Week 35 更新上線（[官方 Week 35 更新](https://code.claude.com/docs/en/whats-new/2026-w35.md)，2026-08-24～28；[SendFeedback 行為說明](https://code.claude.com/docs/en/tools-reference.md#sendfeedback-tool-behavior)）。功能上線三個月後才因一則 HN 推文（500 分，2026-12-06）被廣泛注意。要關閉 → `/config` 把「Claude-drafted feedback」設 off；`/feedback`（無參數）可開啟所有 session 的草稿佇列。
 
 以下三種做法常被提起，**不建議**：「hook 層設讀取上限」（Claude Code 本來就有硬編碼上限，CLI 25,000／Desktop 10,000 tokens，社群在 issue 求的是放寬不是收緊）；「已否決方案索引」（對應官方 issue 已關閉、0 reactions）；「本地小模型分流省 50–60% context」（生態只驗證成本不驗證 context）。
+
+### 模型與 effort
+
+**切換模型有三種方式**：`/model` 互動選單立即切換；`--model` 旗標只影響單次 session；環境變數設永久預設值。切換後用 `/status` 確認目前跑哪個模型。組織設 `managed-settings.json` 時該設定優先於組織層級預設值，但**只套用到本機終端機／IDE session，不套用於 cloud session 或 Claude Desktop 裡的 Claude Code**（[官方說明中心 Claude Code model configuration](https://support.claude.com/en/articles/11940350-claude-code-model-configuration)，2026-11-17 查證）。
+
+**長 session 中途調 effort 不會打掉快取**：官方 prompt-caching 文件載明 Opus 5.5、Sonnet 5.5、Haiku 5.5、Fable 5.1 以 API key 或訂閱使用時，中途改 effort 不讓快取失效，例行工作可放心中途降檔，見 [[topics/code-quality-decline]]。
+
+**subagent 的 effort 可以固定**：`CLAUDE_CODE_SUBAGENT_EFFORT` 與 `CLAUDE_CODE_SUBAGENT_MODEL` 並列，只能固定、不能動態路由，見 [[topics/official-community-gap]]；想讓 ultrathink 關鍵字不再觸發額外思考，設 `CLAUDE_CODE_DISABLE_ULTRATHINK`，見 [[entities/claude-code-releases]]。
+
+### 並行多個 agent
+
+同一 repo 同時開多個 session 沒有官方協調機制（見 [[entities/claude-code-known-issues]]），平行工作前自己拆開。隔離用每個 agent 一個 git worktree，subagent 設 `isolation: worktree` 就拿到獨立的 repo 副本；一個 session 預設同時最多跑 20 個 subagent，上限用 `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` 調（官方 sub-agents 文件，2026-12-12 查證）。隔離之後誰先合併、誰驗收，官方沒有答案：自己用本地合併佇列排序（見[第 6 段](#社群的-tdd-與-ci-做法)）或維持人工把關。逐則證據見 [[topics/community-multi-agent]]。
+
+### 腳本呼叫的省法
+
+官方 headless 文件（2026-09-23 查）記載 `--bare` 旗標——「Add `--bare` to reduce startup time by skipping auto-discovery of hooks, skills, custom commands, subagents, plugins, MCP servers, auto memory, and CLAUDE.md」；官方稱這是 script 與 SDK 呼叫的建議模式，未來會成為 `-p` 的預設值。這與上方「分層 CLAUDE.md」「`claudeMdExcludes`」等互動式 session 的省法不同層級——後者省的是載入內容的量，`--bare` 省的是連自動發現這個動作本身都跳過，只適合不需要專案客製化行為的一次性腳本呼叫。
 
 ### 2b. 怎麼探得對
 
@@ -703,17 +712,17 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 還有兩條官方明列的失敗模式，直接對應維護：**「過度指定的 CLAUDE.md」**（修法：無情地刪；如果 Claude 沒有那條指令也做得對，就刪掉它或改成 hook）、以及同一個問題糾正超過兩次就 `/clear`（「乾淨的 session 配更好的 prompt，幾乎總是勝過累積一堆失敗嘗試的長 session」）。
 
-社群在「CLAUDE.md 管理」提過的做法有四種：以「規則」而非「建議」語氣撰寫並用 CI 攔截違反架構的 PR、Self-improving Rules、防腐爛機制、語意層漂移的 CI 測試——查得到實作的只有下面兩個，而且都沒回答「內容還對不對」。
+社群在「CLAUDE.md 管理」提過的做法有四種：以「規則」而非「建議」語氣撰寫並用 CI 攔截違反架構的 PR、Self-improving Rules、防腐爛機制、語意層漂移的 CI 測試——本站查得到實作的都列在下面，沒有一個回答「內容還對不對」。
 
-**社群做法：** 本站只查到兩個沾邊機制，皆非本題直接解答。**Patina**（CLI，MIT，已上 npm）用「retro loop」定期回顧 harness 設定、移除過時規則、整合新規則，鎖定的正是官方診斷語沒接住的那塊——「規則是否仍有效缺乏持續驗證機制、規則只增不減、修復後無回歸測試確保仍適用」；但它是排程觸發的**人工**回顧流程，不會自動比對規則內容與目前 codebase 現狀是否相符（2026-05-04，見 [[topics/community-tech-patterns-archive#2026-05]]）。**語意層漂移 CI 測試**用探針任務＋統計分布比對，六秒 CI 偵測 agent **行為**隨時間偏離預期（2026-05-11，同上）——但驗的是「這次輸出還像不像平常」，不是「CLAUDE.md 寫的東西還符不符合程式碼現狀」。
+**社群做法：** 以下都只沾到邊。**Patina**（CLI，MIT，已上 npm）用「retro loop」定期回顧 harness 設定、移除過時規則、整合新規則，鎖定的正是官方診斷語沒接住的那塊——「規則是否仍有效缺乏持續驗證機制、規則只增不減、修復後無回歸測試確保仍適用」；但它是排程觸發的**人工**回顧流程，不會自動比對規則內容與目前 codebase 現狀是否相符（2026-05-04，見 [[topics/community-tech-patterns-archive#2026-05]]）。**語意層漂移 CI 測試**用探針任務＋統計分布比對，六秒 CI 偵測 agent **行為**隨時間偏離預期（2026-05-11，同上）——但驗的是「這次輸出還像不像平常」，不是「CLAUDE.md 寫的東西還符不符合程式碼現狀」。
 
-訊號強度：兩者皆單一作者首發，逾四個月無第二個獨立案例佐證持續使用或採用回饋；`community-tech-tools`「CLAUDE.md 寫了它不聽」決策表目前也判定「這一列沒有工具可評」，未把 Patina 列為可選首選（見 [[topics/community-tech-tools]]）。
+訊號強度：Patina 與漂移測試皆單一作者首發，逾四個月無第二個獨立案例佐證持續使用或採用回饋；`community-tech-tools`「CLAUDE.md 寫了它不聽」決策表目前也判定「這一列沒有工具可評」，未把 Patina 列為可選首選（見 [[topics/community-tech-tools]]）。
 
 另有兩個沾邊的新做法，皆單一來源：gauge-cli（Show HN，HN 40 分，2026-11-05）用 agent 任務的成功率回頭遞迴修正 CLAUDE.md 等文件，本機執行免帳號，見 [[topics/community-memory]]；換模型版本後 skill 會靜默失效（一位作者靠強迫呼叫不存在工具取得結構化輸出，Opus 5.5 不再配合，2026-11-03），社群建議 description 寫清楚「什麼時候該叫我」、skill 一多就清點清單有沒有被擠掉、硬規則改用 hook、換模型後重跑一次依賴特定輸出格式的 skill，見 [[topics/community-skills]]。
 
 另有兩款常駐式設定檔 linter 同日出現：agnix 驗 CLAUDE.md／AGENTS.md／SKILL.md／hooks／MCP，skill-validator 用 61 條規則掃 4,000+ 熱門 skill，發現 100+ 個把下載內容直接 pipe 進 shell；兩者只驗格式與危險寫法、不驗內容還對不對，agnix 僅星數佐證、skill-validator 抽樣未見第三方覆核，見 [[topics/community-skills]]。
 
-**還沒解掉的那一塊**：「規則內容是否還與程式碼現狀相符」至今沒有直接證據（gauge-cli 只從任務成功率間接回推）——兩個候選一個驗規則本身有沒有被定期清過、一個驗 agent 輸出像不像平常，沒有一個把 CLAUDE.md 條文拿去跟目前的原始碼狀態做比對。這題官方與社群都還是空白。
+**還沒解掉的那一塊**：「規則內容是否還與程式碼現狀相符」至今沒有直接證據（gauge-cli 只從任務成功率間接回推）——Patina 管規則有沒有被定期清過，漂移測試驗 agent 輸出像不像平常，兩款 linter 只驗格式與危險寫法，沒有一個把 CLAUDE.md 條文拿去跟目前的原始碼狀態做比對。這題官方與社群都還是空白。
 
 ---
 

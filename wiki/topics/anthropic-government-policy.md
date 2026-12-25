@@ -11,7 +11,7 @@ parent: null
 children: "['topics/anthropic-government-policy-archive']"
 page_role: "hub"
 days_since_news_subtree: 3
-inbound_links: 179
+inbound_links: 177
 attribution_count: 238
 attribution_last: "2026-12-22"
 top_source: "google-news"

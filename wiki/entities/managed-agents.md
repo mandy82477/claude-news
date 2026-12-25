@@ -4,7 +4,7 @@ kind: "entity"
 type: "feature"
 status: "beta（所有 API 帳號預設可用，須帶 beta header）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-18"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-18"
 status_main: "beta"
 matrix_role: "功能"
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **別名：** Anthropic Managed Agents, 受管代理
 **上層：** [[topics/anthropic-agent-stack]]
 **首次出現：** 2026-04-28
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-18
 
 > **最新動態**（2026-12-18）
@@ -48,7 +48,7 @@ Anthropic Managed Agents 是 Claude Platform 上的官方 agent 框架（[概覽
 
 **MCP Tasks 進入 beta（官方 Claude Changelog，2026-12-14 查證）**：MCP 伺服器現可把長呼叫當 MCP Task 執行，最長 24 小時，agent 同時繼續工作並回覆訊息；建立 session 時設 `async_tools` 為 `{"type": "enabled"}` 即可啟用（[官方公告](https://claude.com/changelog/mcp-tasks-on-claude-managed-agents)）；與出貨 build 裡的候選旗標 `CLAUDE_CODE_DISABLE_MCP_TASKS`（首見 2.1.317）名稱吻合，見 [[topics/claude-code-experimental]]。
 
-實質新功能停在 2026-05-22；此後多筆為 SDK 版號擴充，多數官方 changelog 未列細節。2026-12-01 的 v2.16.0／sdk-v1.16.0 新增 Amazon Bedrock 支援；Claude Help Center release notes（2026-12-04 查）確認 Bedrock 客戶（支援地區）現可在 beta 中執行 Managed Agents，呼應上述 SDK 新增，具體操作介面仍未載。2026-09-11 的 anthropic-sdk-python v1.5.0 首度列出具體項目——新增 auto mode 工具權限設定；2026-09-15 的 v1.6.0 再擴充同一功能線，原文同樣截斷。2026-10-09 的 anthropic-sdk-python v1.13.0／anthropic-sdk-typescript sdk-v0.133.0 新增 workflows、多代理設定（multiagent configuration）與 thread 狀態過濾三項型別支援，官方 changelog 僅列項目名稱，具體可操作的 API 用法與對應產品介面（是否即「各零件現在到哪」表中的 Proactive Workflows）仍待官方文件補充。獨立第三方生產環境回饋至今為零——本頁引用到的兩則使用案例，一則用的是自組架構、一則來自 Claude Code 創始人。
+2026-05-22 之後多筆為 SDK 版號擴充，多數官方 changelog 未列細節；到 12-14 才有下一個新零件 MCP Tasks（見上段）。2026-12-01 的 v2.16.0／sdk-v1.16.0 新增 Amazon Bedrock 支援；Claude Help Center release notes（2026-12-04 查）確認 Bedrock 客戶（支援地區）現可在 beta 中執行 Managed Agents，呼應上述 SDK 新增，具體操作介面仍未載。2026-09-11 的 anthropic-sdk-python v1.5.0 首度列出具體項目——新增 auto mode 工具權限設定；2026-09-15 的 v1.6.0 再擴充同一功能線，原文同樣截斷。2026-10-09 的 anthropic-sdk-python v1.13.0／anthropic-sdk-typescript sdk-v0.133.0 新增 workflows、多代理設定（multiagent configuration）與 thread 狀態過濾三項型別支援，官方 changelog 僅列項目名稱，具體可操作的 API 用法與對應產品介面（是否即「各零件現在到哪」表中的 Proactive Workflows）仍待官方文件補充。獨立第三方生產環境回饋至今為零——本頁引用到的兩則使用案例，一則用的是自組架構、一則來自 Claude Code 創始人。
 
 ❓ **待查證**（標 2026-12-09｜查 credentials、身分憑證｜複 2026-12-23）｜**Anthropic 測試讓每個 agent 有專屬身分憑證，取代共用 API 金鑰（Help Net Security、Unite.AI、Superpower Daily，3 來源同日報導，2026-12-09，僅標題）**：beta 測試階段，具體開放範圍與條件未附；官方尚未發布說明。
 
@@ -65,7 +65,7 @@ Anthropic Managed Agents 是 Claude Platform 上的官方 agent 框架（[概覽
 
 > 跨功能的熱度對比見 [[feature-radar]]；跟其他官方 agent 形態怎麼挑、八塊積木各自為什麼出，見上層 [[topics/anthropic-agent-stack]]。
 
-**為什麼只剩 🔥🔥**：近四週（08-09～09-06）只被提到兩天——一次是 SDK 版號、一次是別人拿它當對照組——沒有任何正向採用回報，實質新功能停在 05-22。
+**為什麼只剩 🔥**：2026-09-26 覆核時連續四週沒有相關報導，再降一格。09-05 已先降到 🔥🔥：當時近四週（08-09～09-06）只被提到兩天，一次是 SDK 版號、一次是別人拿它當對照組，沒有任何正向採用回報。
 %% 維運備忘：2026-09-05 頁面健檢一次性下修。量測：python scripts/news_mentions.py --since 4w --any "Managed Agents" "受管代理" → 命中 08-20（版號無細節）、09-03（負向對照）。現行「連續 4 週零命中 −1 格」對本頁降 0 格，故為編輯判斷；上限式判準是否成法見 docs/page-audits/ledger.md 待裁決。feature-radar L226 已同步。%%
 
 - **社群負向對照（2026-10-21）**：Show HN Omnara（Hacker News，98 分，4 個來源同日報導）自稱是 Managed Agents 的開源替代方案；證據等級：單一自述＋互動數字，尚無第三方測試數據。

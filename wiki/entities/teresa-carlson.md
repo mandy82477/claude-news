@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-19"
+last_updated: "2026-12-25"
 last_news_update: "2026-07-07"
 status_main: "active"
 days_since_news: 171
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 2026-07 加入 Anthropic 主導公部門業務
 **首次出現：** 2026-07-07
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-07-07
 
 > **加入 Anthropic**（2026-07-07 報導）：Teresa Carlson（曾任職 Microsoft、AWS）出任 Anthropic **Global Head of Public Sector**（全球公部門負責人），為該公司首任此職。職稱已由多家具名產業媒體與本人 LinkedIn 檔案一致載明（[FedScoop](https://fedscoop.com/anthropic-taps-microsoft-aws-teresa-carlson-lead-public-sector/)、[Nextgov/FCW](https://www.nextgov.com/people/2026/07/anthropic-taps-teresa-calrson-public-sector-lead/414604/)、[Washington Technology](https://www.washingtontechnology.com/companies/2026/07/anthropic-hires-teresa-carlson-public-sector-lead/414605/)、[ExecutiveBiz](https://www.executivebiz.com/articles/teresa-carlson-anthropic-global-head-public-sector)、[GovConWire](https://www.govconwire.com/articles/teresa-carlson-anthropic-public-sector-global-head)；2026-09-20 查證），**已非單一來源**。
@@ -53,8 +53,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[topics/anthropic-business]] — Anthropic 商業拓展與人才佈局
-- [[topics/ai-talent-flow]] — AI 實驗室間人才流動追蹤
+- [[topics/anthropic-business]] — 2026-07 出任 Anthropic 首任全球公部門負責人，主導公部門業務
+- [[topics/ai-talent-flow]] — 曾任職 Microsoft 與 AWS，2026-07 轉入 Anthropic
 - [[entities/bernanke]] — 近期同批加入 Anthropic 治理/顧問層的知名外部人士案例（2026-07-09，長期利益信託董事會）
 - [[entities/tom-blomfield]] — 近期同批加入 Anthropic 的知名外部人士案例（2026-07-13；查證狀態見該頁標記）
 - [[entities/tino-cuellar]] — 近期同批加入 Anthropic 的知名外部高管案例（2026-08-05，首任 Chief Global Affairs Officer）

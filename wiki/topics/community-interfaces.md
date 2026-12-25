@@ -3,7 +3,7 @@ page: "topics/community-interfaces"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-21"
 status_main: "ongoing"
 days_since_news: 4
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-21
 
 > **Agent 活動可視化添 Slack 式多 agent 工作空間**（2026-12-21）
@@ -81,7 +81,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 開源（Apache 2.0）類 Slack 介面，讓使用者在同一個工作空間操作多個 coding agent 對話；作者稱分開切換多個 agent 視窗「心智上很累」；Hacker News 12 分（2 個來源）。
-- **與既有模式的關係：** 補上「Agent 活動可視化」既有「人與 agent 共用任務看板」取向（Frostbyte，[[topics/community-interfaces#2026-12]]）一個即時對話式協作介面；多 agent 協同管理負擔符合「並行規模」主線判準。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有「人與 agent 共用任務看板」取向（Frostbyte，[[topics/community-interfaces#2026-12]]）一個即時對話式協作介面；處理的是多 agent 協同管理的負擔。
 - **可信度註記：** Hacker News 12 分、2 個來源，具名作者第一手發布；實際支援哪些 coding agent、多 agent 間訊息路由機制未見報導（細節未載）。
 - **來源：** Hacker News（2 個來源）；[原文](https://vespin.dev/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，剛發布專案，尚無第三方使用回饋）
@@ -90,7 +90,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者把一支閒置的舊 Android 手機裝上 Termux 跑終端機環境，直接在手機上執行 Claude Code，實測可以當一台真正能寫程式、改檔、跑指令的開發機使用，不必另外接電腦。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（antigem、Mobile-Harness 等「手機本機跑完整 IDE」取向，[[topics/community-interfaces#2026-12]]）一個不需額外 App、只用 Termux＋官方 CLI 的最小化實作；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（antigem、Mobile-Harness 等「手機本機跑完整 IDE」取向，[[topics/community-interfaces#2026-12]]）一個不需額外 App、只用 Termux＋官方 CLI 的最小化實作。
 - **可信度註記：** Google News 轉引 How-To Geek 原文，單一來源、無互動數據可查；具體 Termux 設定步驟與實際使用情境（跑多久、處理什麼任務）未見完整報導（細節未載）。
 - **來源：** Google News / How-To Geek；[原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGxrczdXVDBxdFlkZE56S0lJN0xwaVc2V0tyTzAtRGVoQ255anJ1WHhUZ2drcEhxS0RxT0FrMFVBcF91QVBGcElmbWE4bGRGUTJVZnV5ZjhzYnk5Xy1OZFB1clNNMm1qX3J3dXVNZm00cGg5LXNLQVYwMjFqc1phYWFGVkFSR2dwS3d4aWJ2a19mcllKWGc?oc=5)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一媒體報導，尚無社群採用回饋數據）
@@ -99,7 +99,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 開發者打造的輕量級專案管理工具，作為 Linear 的替代方案，訴求是讓人與 Claude Code 共用同一份任務／願景規劃；作者過去一年把專案的計畫與願景存在本機 Markdown 檔，改用 Frostbyte 取代；Hacker News 47 分（2 個來源）。
-- **與既有模式的關係：** 補上「Agent 活動可視化」（claude-office、ccdeck 等，[[topics/community-interfaces#2026-11]]）之外的「人與 agent 共用任務看板」取向——既有做法聚焦可視化進度，本則是人類與 agent 共同讀寫的任務規劃工具；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent 活動可視化」（claude-office、ccdeck 等，[[topics/community-interfaces#2026-11]]）之外的「人與 agent 共用任務看板」取向——既有做法聚焦可視化進度，本則是人類與 agent 共同讀寫的任務規劃工具。
 - **可信度註記：** Hacker News 47 分、2 個來源，具名作者第一手發布；具體 Claude Code 讀寫 Frostbyte 資料的機制（MCP、API 或檔案格式）未見報導（細節未載）。
 - **來源：** Hacker News（2 個來源）；[原文](https://getfrostbyte.dev/?via=hn)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -108,7 +108,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 介面工具，把 Claude Code、Codex、OpenCode、Pi 等 40 多款 coding agent 並排顯示在同一視窗，方便同時查看多個 agent 的輸出；GitHub Search 500 星。
-- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（遊戲化空間視覺化為主，[[topics/community-interfaces#2026-11]]）一個「原生多視窗併排比較」取向——本則回到直接並排原生介面、不做視覺化加工；主線填 —。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（遊戲化空間視覺化為主，[[topics/community-interfaces#2026-11]]）一個「原生多視窗併排比較」取向——本則回到直接並排原生介面、不做視覺化加工。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；40 款 agent 的相容性與同步機制未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/KettuAI/Kettu)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -117,7 +117,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 行動 IDE，把 antigravity CLI、opencode、codex 與 Claude CLI 包進一個完整的 Android 編碼環境：進階程式碼編輯器、整合 AI 對話、內建 Git client、完整 Termux 終端機存取，供外出時開發；GitHub Search 502 星。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（t3code、ovis、fardesk 等，[[topics/community-interfaces#2026-11]]）一個「手機本機跑完整 IDE」取向——既有做法多是連回遠端電腦，本則直接在 Android 裝置上跑終端機與編輯器；主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（t3code、ovis、fardesk 等，[[topics/community-interfaces#2026-11]]）一個「手機本機跑完整 IDE」取向——既有做法多是連回遠端電腦，本則直接在 Android 裝置上跑終端機與編輯器。
 - **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；多款 CLI 整合的實際相容性與效能未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/SantoshKurmi/antigem)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -128,7 +128,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Claude Code 回覆外觀 mod，把表格、程式碼、diagram、圖表與工具呼叫列都套上 15 種可選主題色，並加複製按鈕；GitHub Search 502 星。
-- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es 等，[[topics/community-interfaces#2026-10]]）一個「多主題配色＋複製按鈕」取向——既有做法多聚焦狀態列或終端機整體美化，本則專注回覆內容各元素（表格／code／圖表／工具列）逐一上色；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es 等，[[topics/community-interfaces#2026-10]]）一個「多主題配色＋複製按鈕」取向——既有做法多聚焦狀態列或終端機整體美化，本則專注回覆內容各元素（表格／code／圖表／工具列）逐一上色。
 - **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；與同日另外 4 款倉庫（506、502、136、130 星）同一時間點（19:59 UTC）同步衝上 GitHub 搜尋榜，疑似批次快照效應，真實熱度未能進一步驗證。
 - **來源：** GitHub Search；[GitHub](https://github.com/NahumLitvin/prismantis)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用或複現數據）
@@ -137,7 +137,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 桌面動態島（dynamic island）工具，整合 Telegram、Discord、WhatsApp、QQ、微信的訊息提醒，並把 Claude Code／Codex 的狀態與核准請求同步推播到手機，另含剪貼簿歷史、翻譯、歌詞、待辦與外掛機制。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（nanoclaw、fardesk 等，[[topics/community-interfaces#2026-11]]）一個「桌面動態島＋多通訊 App 通知」取向——既有做法多是獨立 app 或 web 介面，本則把 Claude Code 核准請求併入桌面通知系統統一推播；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（nanoclaw、fardesk 等，[[topics/community-interfaces#2026-11]]）一個「桌面動態島＋多通訊 App 通知」取向——既有做法多是獨立 app 或 web 介面，本則把 Claude Code 核准請求併入桌面通知系統統一推播。
 - **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證；「核准推播到手機」的延遲與離線行為未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/TixXin/Fuyu)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -146,7 +146,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 自架、常駐的個人 AI 助理：每個 agent 各自跑在獨立容器，底層 harness 可選 Claude Code、Codex、Cursor 或 OpenCode，並可從 Slack、WhatsApp、Telegram、Discord 等多個通訊 App 對話；2026-01 出生，本庫今日首次收錄，GitHub Search 31,121 星。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（bot、MCP、web-app 三條路，[[topics/community-interfaces#2026-11]]）一個「多通訊 App 橋接＋harness 可換」取向——既有做法多綁單一傳輸層或底層 agent，本則同支援四種通訊管道與四種 harness；主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（bot、MCP、web-app 三條路，[[topics/community-interfaces#2026-11]]）一個「多通訊 App 橋接＋harness 可換」取向——既有做法多綁單一傳輸層或底層 agent，本則同支援四種通訊管道與四種 harness。
 - **可信度註記：** 僅有 GitHub Search 星數（31,121★），無 forks／issues／近期 commit 佐證可查，未另行查證；容器隔離與多 harness 切換的具體實作機制未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/nanocoai/nanoclaw)
 - **成熟度：** ⏳ 新興（本庫首次收錄，星數高但尚無第三方採用回饋或 forks／issues 佐證）
@@ -155,7 +155,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** iPhone／Mac 開源 app（Apache-2.0），透過使用者自己的 Tailscale 網路把多台電腦上的 Claude Code session 集中到手機上檢視，可讀取每個 session 的提示、回覆、改了哪些檔案與執行結果；不經過 Fardesk 自己的伺服器或帳號。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧一個「P2P 直連、無中介伺服器」取向——既有做法多數經雲端中轉或自架後端，本則完全依賴使用者自己的 Tailscale 網路，不設 Fardesk 自己的伺服器或帳號；主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧一個「P2P 直連、無中介伺服器」取向——既有做法多數經雲端中轉或自架後端，本則完全依賴使用者自己的 Tailscale 網路，不設 Fardesk 自己的伺服器或帳號。
 - **可信度註記：** Hacker News 1 分（2 個來源），無 GitHub star 數據可查；內容依使用者自述，未另行查證。
 - **來源：** Hacker News（2 個來源）；[原文](https://fardesk.franzai.com/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用回饋）
@@ -164,7 +164,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 讓 AI agent（Claude Code、Codex、任意 MCP client）讀畫面、點擊、輸入、滑動以操作真實 iPhone，透過 USB 或 Wi-Fi 連線，自帶可回放的 App 操作流程記錄；開源，自架於 macOS。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ios-mcp、iCTRL 等，[[topics/community-interfaces#2026-10]]）方向相反取向的第三個實作，再添一個 USB／Wi-Fi 連線＋可回放記錄版本；主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ios-mcp、iCTRL 等，[[topics/community-interfaces#2026-10]]）方向相反取向的第三個實作，再添一個 USB／Wi-Fi 連線＋可回放記錄版本。
 - **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/leeguooooo/iphone-use)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -173,7 +173,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 桌面客戶端驅動跑在雲端的 Claude Code，透過反向隧道（reverse tunnel）把實際執行環境接回使用者自己的 Windows 電腦；GitHub Search 500 星。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（bot、MCP、web-app 三條路，t3code、ovis 等）一個方向相反的傳輸層取向——既有做法多是手機／瀏覽器連進雲端或遠端主機控制 Claude Code，本則反過來讓雲端 Claude Code 的執行動作落回使用者本機 Windows 環境；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（bot、MCP、web-app 三條路，t3code、ovis 等）一個方向相反的傳輸層取向——既有做法多是手機／瀏覽器連進雲端或遠端主機控制 Claude Code，本則反過來讓雲端 Claude Code 的執行動作落回使用者本機 Windows 環境。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/sun168567/cc-desk-tunnel)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -184,7 +184,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心模式：** t3code 讓人從任何電腦或手機控制 Claude Code、Codex 等 agent；ovis（原 herdr web UI）是 herdr 的免費開源瀏覽器與手機 client，提供 agent pane 的對話與即時終端機、SSH 遠端電腦與網頁推播通知。
 - **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（bot、MCP、web-app 三條路，[[topics/community-interfaces#2026-11]]）兩個高星數的 client 實作。
   - t3code 不綁單一 agent，ovis 包在 herdr 之上。
-  - 官方 Claude Desktop 已可遠端控制 session，兩者與官方的差別未見比較；非大型 codebase 特有痛點，主線填 —。
+  - 官方 Claude Desktop 已可遠端控制 session，兩者與官方的差別未見比較。
 - **可信度註記：** t3code 2026-02 出生、本庫今日首次收錄；查證日 2026-11-14（GitHub API）：t3code 59,278 星、10,774 forks、4,242 個 open issues、最近 push 2026-11-13。
   - ovis 2,047 星、285 forks、149 個 open issues、最近 push 2026-11-13。
   - forks 與 issues 往來皆足，非星數刷高。
@@ -195,7 +195,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 作者原為內部使用而做的 tmux 內 TUI：把「程式設計師的注意力是瓶頸」當設計前提，不在各 session 間輪流找誰在等輸入，而是把等待人的 session 排成佇列依序處理，提供 review、step、quiz、vibe 等處理模式，並可審閱變更、理解 agent 的設計選擇。
-- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（Corgi、ccdeck 等多 session 總覽，[[topics/community-interfaces#2026-10]]）一個「依注意力排程而非全部攤開」取向；多 agent 協作工具，主線填並行規模。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（Corgi、ccdeck 等多 session 總覽，[[topics/community-interfaces#2026-10]]）一個「依注意力排程而非全部攤開」取向；多 agent 協作工具。
 - **可信度註記：** Show HN 19 分、來源 2 個；GitHub 查證日 2026-11-14：10 星、0 forks、2026-11-10 建立、最近 push 2026-11-13，屬剛發布的單一作者專案。
 - **來源：** Hacker News；[GitHub](https://github.com/nodo-labs-uk/attention-queue)
 - **成熟度：** ⏳ 新興（剛發布，尚無第二方使用回報）
@@ -204,7 +204,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者在跨 Python Lambda 後端、純 JS 網站、MCP 連接器等多個 repo 組成的專案上，同日實測三款以 Claude Code plugin 形式運作的架構圖／程式碼地圖外掛：Floorplan（畫出含端點與使用情境的應用地圖）、Archify、Understand Anything，逐一記錄各自畫出的圖是否可信。
-- **與既有模式的關係：** 重新啟動已移出模式概覽的「跨 Repo 依賴可視化」類別（原技巧為 blast radius 分析，[[topics/community-tech-patterns-archive#2026-06]]），首個新代表技巧；屬單一使用者體驗判讀，主線填 —。
+- **與既有模式的關係：** 重新啟動已移出模式概覽的「跨 Repo 依賴可視化」類別（原技巧為 blast radius 分析，[[topics/community-tech-patterns-archive#2026-06]]），首個新代表技巧；屬單一使用者體驗判讀。
 - **可信度註記：** dev.to 第一手實測文章，6 讚；三款外掛均為具名、可查證的 Claude Code plugin，惟實測者僅一人、單一專案，尚待第二方覆核。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/yahhi/i-ran-3-claude-code-architecture-diagram-tools-on-my-repo-heres-what-each-one-got-right-110n)
 - **成熟度：** ⏳ 新興（類別重新啟動，三款外掛各自仍為單一作者維護，尚無跨使用者比較之外的第二方驗證）
@@ -213,7 +213,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 基於 DeepSeek Harness 插件機制的遠端存取方案，用低延遲、端到端加密的 P2P 連線，讓 PC、行動裝置與網頁用戶端隨時連回本機上的 DSH、Codex、Cursor、Claude Code 工作區。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」一個「P2P 加密傳輸層」取向——既有做法多走雲端中介或特定平台 API，本則主打端到端加密直連、且同時支援 PC／行動／網頁三端；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」一個「P2P 加密傳輸層」取向——既有做法多走雲端中介或特定平台 API，本則主打端到端加密直連、且同時支援 PC／行動／網頁三端。
 - **可信度註記：** 查核近 30 天 commit 記錄，單一作者（liguobao）但提交頻率高、持續至近日；GitHub Search 1,930★；forks／issues 未查。
 - **來源：** GitHub Search；[GitHub](https://github.com/liguobao/ds-harness-remote)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案，尚無第三方量化採用數據）
@@ -222,7 +222,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 圖形化 GUI 工具，包裝 Claude Code CLI 的操作介面；GitHub Search 519 星。
-- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es 等，[[topics/community-interfaces#2026-10]]）一個「獨立 GUI 應用」取向——既有做法多是終端機美學外掛，本則換成圖形化桌面介面；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es 等，[[topics/community-interfaces#2026-10]]）一個「獨立 GUI 應用」取向——既有做法多是終端機美學外掛，本則換成圖形化桌面介面。
 - **可信度註記：** 僅有 GitHub Search 星數（519★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/baocode-dev/baocode)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -231,7 +231,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 桌面小工具，以《電馴邊緣行者》角色 Capri 的形象即時旁白講述 Claude Code 目前在做什麼；GitHub Search 517 星。
-- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、HachimoDock 桌面寵物等，[[topics/community-interfaces#2026-10]]）一個「具名角色語音旁白」取向——既有做法多走動畫場景或儀表板呈現狀態，本則改用角色旁白講述操作內容；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、HachimoDock 桌面寵物等，[[topics/community-interfaces#2026-10]]）一個「具名角色語音旁白」取向——既有做法多走動畫場景或儀表板呈現狀態，本則改用角色旁白講述操作內容。
 - **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/mochiiwuff/capri-desktop)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -240,7 +240,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** TUI 工具，以圖形化方式在終端機內瀏覽 Claude Code 的多個 session 與其分支（fork），供同時手上有大量任務時快速定位；作者自述是週末用 vibe coding 做出的個人工具。
-- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、ccdeck、Corgi 等，[[topics/community-interfaces#2026-10]]）一個「終端機內圖形化瀏覽 session／fork 樹」取向——既有做法多是儀表板或 3D 場景，本則留在 TUI 內；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、ccdeck、Corgi 等，[[topics/community-interfaces#2026-10]]）一個「終端機內圖形化瀏覽 session／fork 樹」取向——既有做法多是儀表板或 3D 場景，本則留在 TUI 內。
 - **可信度註記：** HN 僅 1 分；查核 commit 記錄，作者本人近日仍有提交（含版號更動），非單次發布。
 - **來源：** Hacker News；[GitHub](https://github.com/victorcarrico/arvre)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，週末個人專案，尚無社群採用回饋數據）
@@ -249,7 +249,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** macOS 應用，使用者說話下指令，Claude Code 動手執行，步驟即時顯示在一個藥丸狀態列上，完成後語音念出結果；免費，支援 Apple Silicon、macOS 14.4 以上，安裝即自動接上既有 Claude Code。
-- **與既有模式的關係：** 與 2026-10-04 的 spaceamoeba-t/tapq（多模態語音代理，[[topics/community-interfaces#2026-10]]）同屬「用語音取代打字操作 coding agent」取向，加上同日的 Poinky（見下則）已是第二、三個獨立實作；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與 2026-10-04 的 spaceamoeba-t/tapq（多模態語音代理，[[topics/community-interfaces#2026-10]]）同屬「用語音取代打字操作 coding agent」取向，加上同日的 Poinky（見下則）已是第二、三個獨立實作。
 - **可信度註記：** HN 僅 1 分；產品頁描述具體（免打字、步驟可視化、語音回覆），尚無第三方使用回饋。
 - **來源：** Hacker News；[產品頁](https://getsmalt.com/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -258,7 +258,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 讓使用者以語音與 Claude Code 對話、且 agent 能讀取使用者螢幕畫面的互動介面（僅標題可用，HN 留言被標記 flagged 無法參考，機制細節未載）。
-- **與既有模式的關係：** 與同日 Smalt、2026-10-04 的 tapq（[[topics/community-interfaces#2026-10]]）同屬「語音操作 Claude Code」取向，三個獨立實作同時存在，詳見上則 Smalt 節點；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與同日 Smalt、2026-10-04 的 tapq（[[topics/community-interfaces#2026-10]]）同屬「語音操作 Claude Code」取向，三個獨立實作同時存在，詳見上則 Smalt 節點。
 - **可信度註記：** HN 僅 1 分且留言被 flagged，無法查證機制細節，僅標題可用。
 - **來源：** Hacker News；[GitHub](https://github.com/tomyud1/poinky)
 - **成熟度：** ⏳ 新興（本庫首次收錄，僅標題可用，細節未載）
@@ -269,7 +269,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 桌面寵物小工具，依 Claude Code session 即時狀態切換動畫——思考中、打字中、耍雜技、睡著等；GitHub Search 517 星。
-- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、agent-office、MioIsland、ccdeck、claude-share、Corgi 等）一個「桌面寵物」取向——既有做法多走遊戲化空間或多 session 儀表板，本則用擬人化寵物動畫取代文字終端輸出；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、agent-office、MioIsland、ccdeck、claude-share、Corgi 等）一個「桌面寵物」取向——既有做法多走遊戲化空間或多 session 儀表板，本則用擬人化寵物動畫取代文字終端輸出。
 - **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/YizhengWw/HachimoDock)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -278,7 +278,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 桌面 agent／terminal 多工器，日常使用數週；顯示每個 agent 目前在做什麼與逐 agent 活動動態 feed，F1 快捷鍵跳至下一個未讀 agent，支援多帳號同時開；HN score 104（2 個來源）。
-- **與既有模式的關係：** 補上「Agent 活動可視化」一個「多工器內建活動 feed＋未讀捷徑」做法；與 10-23 ccdeck 同屬總覽多 agent 進度，差異在聚焦跨工具（Claude Code／Codex／Pi）活動 feed 而非樹狀結構，故主線填並行規模。
+- **與既有模式的關係：** 補上「Agent 活動可視化」一個「多工器內建活動 feed＋未讀捷徑」做法；與 10-23 ccdeck 同屬總覽多 agent 進度，差異在聚焦跨工具（Claude Code／Codex／Pi）活動 feed 而非樹狀結構。
 - **來源：** Hacker News（104 分，2 個來源）；[原文](https://corgi.computer/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，作者自述已作為日常工具使用數週，尚無第三方量化數據）
 
@@ -286,7 +286,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** iOS 自動化工具＋MCP Server，讓 Claude、Codex、Cursor 等 AI agent 取得 UI 樹、定位元素、截圖並做 OCR 辨識，進而點擊滑動、輸入文字、管理應用與讀取日誌，直接操作 iPhone 畫面；適用自動化測試與 iOS 逆向調試；GitHub Search 691 星。
-- **與既有模式的關係：** 與「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、OpenMinis/iCTRL 等）方向相反——既有做法多是把手機當控制 Claude Code 的介面，本則是 agent 反過來操作手機；主線填 —。
+- **與既有模式的關係：** 與「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、OpenMinis/iCTRL 等）方向相反——既有做法多是把手機當控制 Claude Code 的介面，本則是 agent 反過來操作手機。
 - **可信度註記：** 僅有 GitHub Search 星數（691★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/witchan/ios-mcp)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -295,7 +295,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 本機儀表板，統一顯示所有同時執行中的 Claude Code／Codex session 與各自的子 agent 樹狀結構，解決同時開多個 agent 時漏看某個 session 已完成或正在等待權限確認的問題；dev.to 11 讚。
-- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、agent-office、MioIsland 等遊戲化空間視覺化）一個「多 session／子 agent 樹狀結構總覽」取向——既有做法聚焦單一 agent 活動的視覺化隱喻，本則解決多 session 同時進行時的漏看問題；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、agent-office、MioIsland 等遊戲化空間視覺化）一個「多 session／子 agent 樹狀結構總覽」取向——既有做法聚焦單一 agent 活動的視覺化隱喻，本則解決多 session 同時進行時的漏看問題。
 - **來源：** dev.to（11 讚）；[原文](https://dev.to/bargan/the-scarce-resource-is-not-tokens-it-is-my-attention-why-i-built-ccdeck-4pik)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 
@@ -303,7 +303,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** GitHub repo：分享一條連結即可多人即時共同查看同一個 Claude Code session 的回覆、工具呼叫與預覽；GitHub Search 536 星。
-- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧（claude-office、MioIsland、ccdeck 等單人視角總覽）不同——本則是「多人共看同一個 session」的共享取向；歸類為近似判斷（推論），主線填 —。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧（claude-office、MioIsland、ccdeck 等單人視角總覽）不同——本則是「多人共看同一個 session」的共享取向。
 - **可信度註記：** 僅有 GitHub Search 星數（536★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[原文](https://github.com/Paradigm-Study/claude-share)
 - **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
@@ -312,7 +312,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 基於 XCUITest 打造的 iOS／iPadOS 自動化測試工具，讓 Claude Code、Codex、Hermes、OpenClaw、Minis 等 agent 透過加密 JSON-RPC 2.0 API 無線操作手機或平板：點擊、輸入、讀畫面、啟動 App；GitHub Search 累積 504 星。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、CLI-WeChat-Bridge、Mobile-Harness）一個方向相反的取向——既有做法是把手機當控制 Claude Code 的介面，本則反過來讓 agent 操作手機本身；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、CLI-WeChat-Bridge、Mobile-Harness）一個方向相反的取向——既有做法是把手機當控制 Claude Code 的介面，本則反過來讓 agent 操作手機本身。
 - **可信度註記：** 僅有 GitHub Search 星數（504★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/OpenMinis/iCTRL)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -321,7 +321,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 作者打造 VS Code 擴充套件＋Claude CLI 整合，解決四個痛點：①無法傳送 Markdown 編輯器選取內容或預覽中的檔案給 Claude；②CLI 本身拿不到編輯器 context；③Claude 無法呼叫 VS Code 指令，因此無法依使用情境調整編輯器；④聊天視窗的檔案連結不依使用者設定的編輯器開啟，一律當純文字開啟。
-- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es 等多止於外觀／狀態列封裝）一個「雙向橋接 CLI 與編輯器 context／指令」取向——既有做法多止於視覺介面複用，本則讓 Claude 讀寫編輯器狀態、呼叫編輯器指令；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es 等多止於外觀／狀態列封裝）一個「雙向橋接 CLI 與編輯器 context／指令」取向——既有做法多止於視覺介面複用，本則讓 Claude 讀寫編輯器狀態、呼叫編輯器指令。
 - **可信度註記：** Hacker News 2 分，單一互動量不足，但有 2 個來源同日報導、且公開 repo 可查證四項具體痛點與對應修復。
 - **來源：** Hacker News（2 分，2 個來源）；[GitHub](https://github.com/Klaster1/vscode-bridge-for-claude-code)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -330,7 +330,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 利用 macOS Dynamic Island（瀏海）介面即時監看、核准並跳轉到對應的 Claude Code session，不必切到終端機視窗；GitHub Search 539 星。
-- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 coucou（瀏海狀態小工具，2026-10-01）同屬「瀏海／選單列常駐」取向，本則多了核准與跳轉的雙向互動；與 coucou 是否併為同一代表技巧，或與 claude-office 等空間視覺化算不同取向，留待週更判斷（推論）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 coucou（瀏海狀態小工具，2026-10-01）同屬「瀏海／選單列常駐」取向，本則多了核准與跳轉的雙向互動；與 coucou 是否併為同一代表技巧，或與 claude-office 等空間視覺化算不同取向，留待週更判斷（推論）。
 - **可信度註記：** 僅有 GitHub Search 星數（539★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[MioIsland](https://github.com/MioMioOS/MioIsland)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -339,7 +339,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 讓 Pi 與 Claude Code 直接在 Codex Desktop（OpenAI Codex 的桌面應用）裡執行，免另開終端機；GitHub Search 2,797 星。
-- **與既有模式的關係：** 補上「介面元件複用」一個「跨 agent 生態桌面宿主」取向——既有做法多是終端機美學或狀態列外掛，本則把 Claude Code 嵌進另一個 coding agent（Codex）的桌面殼層執行；與同日 pi-agent-desktop 同屬「免終端機跑 Claude Code」趨勢，宿主殼層不同；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「介面元件複用」一個「跨 agent 生態桌面宿主」取向——既有做法多是終端機美學或狀態列外掛，本則把 Claude Code 嵌進另一個 coding agent（Codex）的桌面殼層執行；與同日 pi-agent-desktop 同屬「免終端機跑 Claude Code」趨勢，宿主殼層不同。
 - **可信度註記：** 僅有 GitHub Search 星數（2,797★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/BytePioneer-AI/codex-host)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -348,7 +348,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Pi——跨平台 AI coding agent 桌面應用，把 Claude Code 體驗搬進桌面：不必設定環境、不必下終端機指令，下載即可開始寫程式；GitHub Search 500 星。
-- **與既有模式的關係：** 與同日 BytePioneer-AI/codex-host 同屬「免終端機跑 Claude Code」取向，本則自成獨立桌面 app（非寄居其他 agent 的殼層），與既有「介面元件複用」做法（Brainless、statuslin.es 等終端機美學外掛）不同之處在於整個換掉終端機，改用圖形化桌面應用；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與同日 BytePioneer-AI/codex-host 同屬「免終端機跑 Claude Code」取向，本則自成獨立桌面 app（非寄居其他 agent 的殼層），與既有「介面元件複用」做法（Brainless、statuslin.es 等終端機美學外掛）不同之處在於整個換掉終端機，改用圖形化桌面應用。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/abcwyc/pi-agent-desktop)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -366,7 +366,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 讓 AI agent 在使用者實際桌面螢幕（非僅終端機內）疊加畫出箭頭、方框與文字，作即時視覺指引；HN 278 分＋HN Repo Bridge 同日轉載，2 個來源，本輪社群條目最高互動量。
-- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧（claude-office 等「把 agent 活動搬出終端機」取向）同屬一類，本則把可視化管道換成直接疊加桌面螢幕的繪圖層；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧（claude-office 等「把 agent 活動搬出終端機」取向）同屬一類，本則把可視化管道換成直接疊加桌面螢幕的繪圖層。
 - **可信度註記：** 社群同時提出安全疑慮——若 agent 能疊加繪圖，是否也能疊加方框遮住「拒絕」按鈕、竄改「核准」文字以誘導誤按權限彈窗；HN 留言未見開發者回應或修補說明。
 - **來源：** Hacker News；[GitHub](https://github.com/franzenzenhofer/big-arrow-on-the-screen)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，安全疑慮尚無解方）
@@ -375,7 +375,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** MCP server＋終端機面板，為 Claude Code、Codex CLI 與任何 MCP client 提供即時分層依賴地圖；設計先以「鬼影」畫出完整架構，節點隨實際建置與驗證通過才點亮；GitHub Search 100 星。
-- **與既有模式的關係：** 本表既有類別未涵蓋「開發進度對照架構圖」這個切面，與現有類別重疊不足半數，暫不併入既有列；目前僅此一個實作，留待第二個同形式實作出現再判斷是否另立類別（推論）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 本表既有類別未涵蓋「開發進度對照架構圖」這個切面；目前僅此一個實作。 %% 歸類：與現有類別重疊不足半數，暫不併入既有列；等第二個同形式實作出現再判斷是否另立類別 %%
 - **可信度註記：** 僅有 GitHub Search 星數（100★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/GuangminJu/mellos-mapping)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -384,7 +384,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Windows 終端機，圍繞 Claude Code 的 hooks 與 statusLine 打造圖片面板、context／額度／subagent 狀態列，並支援分頁 session 續接。
-- **與既有模式的關係：** 補上「介面元件複用」一個「Windows 原生終端機整合」取向——既有做法多是跨平台前端元件或 TUI，本則專注 Windows、直接消化 hooks／statusLine 輸出；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「介面元件複用」一個「Windows 原生終端機整合」取向——既有做法多是跨平台前端元件或 TUI，本則專注 Windows、直接消化 hooks／statusLine 輸出。
 - **可信度註記：** Reddit r/ClaudeCode 貼文，互動數未見報導，僅憑作者自述功能清單，未經第三方驗證。
 - **來源：** Reddit / r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1wz6fvl/claudeterm_a_windows_terminal_built_around_claude/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -393,7 +393,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 在 Android 上跑 Claude Code 的行動端 IDE，免 root 即可聊天下指令、執行 Linux 指令、改檔、看 diff 並預覽 web app；GitHub Search 506 星。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、Orchestrator、CLI-WeChat-Bridge）一個「原生 Android IDE」取向——既有做法多把手機當遠端控制介面橋接回主機，本則讓 Claude Code 直接在手機上執行；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、Orchestrator、CLI-WeChat-Bridge）一個「原生 Android IDE」取向——既有做法多把手機當遠端控制介面橋接回主機，本則讓 Claude Code 直接在手機上執行。
 - **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/techjarves/Mobile-Harness)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -402,7 +402,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 多模態語音代理，讓使用者以語音與 Claude Code、Codex 等 coding agent 互動——用語音回答 agent 的提示、下達指令、詢問 agent 剛才做了什麼，或只需點頭確認；GitHub Search 503 星。
-- **與既有模式的關係：** 本表既有類別多在文字或視覺介面上做文章（「介面元件複用」封裝終端機美學、「行動裝置遠端控制」橋接手機傳輸層），本則把互動模態換成語音，與既有類別重疊不足半數，暫不併入既有列；目前僅此一個實作，留待第二個同形式實作出現再判斷是否另立類別（推論）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 本表既有類別多在文字或視覺介面上做文章（「介面元件複用」封裝終端機美學、「行動裝置遠端控制」橋接手機傳輸層），本則把互動模態換成語音；目前僅此一個實作。 %% 歸類：與現有類別重疊不足半數，暫不併入既有列；等第二個同形式實作出現再判斷是否另立類別 %%
 - **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/spaceamoeba-t/tapq)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -411,7 +411,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 將 Codex、Claude Code、OpenCode、Pi Agent 等 CLI 工具原生整合進微信／企業微信機器人，支援本機終端與微信雙向對話、檔案互傳、多 CLI 切換、表情綁定指令與雙向 `/resume` 對話恢復；GitHub Search 522 星。
-- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、Orchestrator）一個「微信傳輸層」取向——既有做法各自選了不同傳輸層，本則把既有 session 橋接到微信生態；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、Orchestrator）一個「微信傳輸層」取向——既有做法各自選了不同傳輸層，本則把既有 session 橋接到微信生態。
 - **可信度註記：** 僅有 GitHub Search 星數（522★），無 forks／issues／近期 commit 佐證可查，未另行查證；星數自 09-17 起緩步成長（500→522，約 16 天 +22 星），非短時間暴衝。
 - **來源：** GitHub Search；[GitHub](https://github.com/UNLINEARITY/CLI-WeChat-Bridge)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -420,7 +420,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 卡通風格 3D 虛擬辦公室，團隊在其中「雇用」Claude Code 擔任座位上的員工、共享即時終端機、語音對話，並追蹤 GitHub issues 與 PR；GitHub Search 506 星。
-- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 claude-office（像素風辦公室模擬）同屬「把 agent 活動搬出終端機」取向，本則走 3D 卡通風格並加入多人共享終端與語音，對應真實團隊多 worker 協作場景；多 agent 共事時的進度可視化是並行規模下的直接痛點，主線填並行規模。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 claude-office（像素風辦公室模擬）同屬「把 agent 活動搬出終端機」取向，本則走 3D 卡通風格並加入多人共享終端與語音，對應真實團隊多 worker 協作場景；多 agent 共事時的進度可視化是並行規模下的直接痛點。
 - **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證；本庫星數追蹤今日（2026-10-02）首次收錄此 repo。
 - **來源：** GitHub Search；[GitHub](https://github.com/AgentSystemLabs/agent-office)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -429,7 +429,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 常駐 macOS 瀏海或 Windows 螢幕頂端的輕量小工具，持續顯示 Claude Code session 執行狀態，不必切回終端機確認進度；GitHub Search 2,268 星。
-- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 claude-office（像素風辦公室模擬）同屬「把 session 狀態搬出終端機」取向，但 coucou 走極簡狀態列而非空間模擬，機制差異較大，暫不併入既有列，留待第二個同形式實作出現再判斷（推論）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 claude-office（像素風辦公室模擬）同屬「把 session 狀態搬出終端機」取向，但 coucou 走極簡狀態列而非空間模擬，機制差異較大（推論）。 %% 歸類：暫不併入既有列，等第二個同形式實作出現再判斷 %%
 - **可信度註記：** 僅有 GitHub Search 星數（2,268★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/Louis-CFM/coucou)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）

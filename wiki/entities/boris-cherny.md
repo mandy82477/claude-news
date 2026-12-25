@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "active"
 days_since_news: 1
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** Claude Code 設計理念與工程實務最主要的公開發言來源
 **首次出現：** 2026-04-23（事後報告發布）
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 
 > **原話首度證實程式碼佔比演進**（2026-12-24）
@@ -206,7 +206,7 @@ Boris Cherny 的公開言論呈現兩種截然不同的社群反應：
 - 2026-12-21：❓ **待查證**（標 2026-12-21｜查 writing 100%、written all of its code｜複 2027-01-04）｜India Today／Crypto Briefing 稱「創造者」證實程式碼 100% 由 Claude 撰寫；具名未載（候選本人）
 - 2026-12-04：❓ **待查證**（標 2026-12-04｜查 Ceiling on AI Agents、Ambition of the Delegator｜複 2027-01-02）｜BigGo Finance 稱「Claude Code 開發負責人」投書；具名未載，有媒體指為 [[entities/addy-osmani|Addy Osmani]]，尚無佐證
 - 2026-11-27：🔎 **查無官方**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-26）｜36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來；候選含本人與 [[entities/cat-wu|Cat Wu]]（Google News／36Kr，2026-11-27）
-- 2026-11-08：TechRadar 報導 Anthropic 工程師主張 AI 寫程式仍須人類負責、過度依賴流失技能；2026-11-14 經搜尋摘要確認發言人為 [[entities/addy-osmani]]，與本頁人物無關（TechRadar，2026-11-07）
+- 2026-11-08：TechRadar 報導的「AI 寫程式仍須人類負責」說法並非本人所說，見 [[entities/addy-osmani]]
 - 2026-10-26：eu.36kr.com 標題稱創作者辭職；2026-12-19 [官方文章](https://claude.com/resources/articles/claude-duet)仍稱其領導 Claude Code 團隊，傳聞未獲證實
 - 2026-10-09：CTech 報導其提示工程心法「清楚說出想要什麼、交給 AI 自行判斷」，延續 10-07 BI／ToI「視 Claude 為同事」主張；原文僅標題可用（Google News / CTech，2026-10-09）
 - 2026-10-07：Business Insider 與 Times of India 同日報導分享 3 個提示技巧，主張把 Claude 當同事對話而非下指令；技巧細節未載，僅標題可用（Google News / Business Insider ＋ Google News / The Times of India，2026-10-07）

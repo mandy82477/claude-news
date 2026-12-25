@@ -4,15 +4,15 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-11-03"
-last_news_update: "2026-11-03"
+last_updated: "2026-12-25"
+last_news_update: "2026-11-07"
 status_main: "active"
-days_since_news: 52
+days_since_news: 48
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 52
-inbound_links: 5
+days_since_news_subtree: 48
+inbound_links: 3
 attribution_count: 1
 attribution_last: "2026-11-03"
 top_source: "user-query"
@@ -34,8 +34,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** 近期由 Google 轉職加入 Anthropic 負責 Claude Code；此前在 Google 任職逾 14 年
 **首次出現：** 2026-09-02（以 agent-skills 作者身份首次被本庫收錄）
-**最後更新：** 2026-11-03
-**最後新聞更新：** 2026-11-03
+**最後更新：** 2026-12-25
+**最後新聞更新：** 2026-11-07
 
 > **加入 Anthropic 已確認**（2026-11-03 查證）
 > Addy Osmani 現為 Anthropic Member of Technical Staff，負責 Claude Code；此前在 Google 任職超過 14 年，近期職位為 Google Cloud AI 總監，帶領 Cloud AI Developer Experience 與 Technical Evangelism（[RuntimeWire](https://runtimewire.com/article/addy-osmani-joins-anthropic-claude-code-developer-experience)、[The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/from-chrome-devtools-to-ai-engineering)，查證日 2026-11-03）。
@@ -66,6 +66,7 @@ Addy Osmani 已由 Google 轉職加入 Anthropic，負責 Claude Code（[Runtime
 
 ## 歷史記錄
 
+- 2026-11-07：TechRadar 報導 Anthropic 工程師主張 AI 寫程式仍須人類負責、過度依賴會流失技能；2026-11-14 經搜尋摘要確認發言人為本人（techradar.com 原文未能開啟）（來源：TechRadar）
 - 2026-11-03：確認已由 Google（近期職位 Cloud AI 總監）轉職加入 Anthropic，負責 Claude Code（一手來源查證，見上方 callout）
 - 2026-10-16：Simon Willison 部落格轉引其對 Claude Code 團隊 code review 作法的說法（詳見 [[topics/community-guardrails]]）
 - 2026-09-02：以 agent-skills（AI coding agent 生產級工程技能集合）作者身份首次被本庫收錄，GitHub 累積 9.2 萬星（詳見 [[topics/community-skills]]）

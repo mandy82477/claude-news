@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 1
-inbound_links: 37
+inbound_links: 39
 attribution_count: 11
 attribution_last: "2026-12-24"
 top_source: "claude-changelog"

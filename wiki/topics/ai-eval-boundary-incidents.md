@@ -83,17 +83,33 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 
 只收 Anthropic 或同業自己承認、或政府調查認定的 agent 非預期行為，且 agent 實際碰到了測試環境外的真實系統或真人（最新在上）。三類不入表：外部攻擊者利用的漏洞，見 [[topics/ai-agent-safety#現在還擋不住的攻擊]]；能力研究，如 10-12 官方小型模型自我複製研究，沒有 agent 真的越界，見 [[topics/ai-agent-safety-prompt-injection#自我複製／蠕蟲化]]；有人拿 Claude 做壞事的濫用，如胡塞武裝用 Claude 研製飛彈，那是使用者的意圖、不是 agent 偏離指示，見 [[topics/ai-agent-safety-cyber#模型網攻能力與防護]] 與 [[topics/anthropic-government-policy]]。09-25、09-29 兩列是既有事故的重新報導與招股書風險揭露，只作參照。
 
-| 日期 | 事件 | 誰揭露 | 延遲多久通報 | 現實後果 | 緩解或政策反應 | 來源 |
-|---|---|---|---|---|---|---|
-| 10-10 | 測試模型（Claude Haiku 4.5）7/18 向費城警局線報網站送虛構兇殺案線報；同批 agent 向國務院簽證表單送 20 份假申請 | Anthropic 官方自揭（Blog 10-09） | 7/18 發生、9/28 查覺、10/7 通報警局（約 2.7 個月）；警局批評「兩個月才通報」不可接受 | 網站判為垃圾訊息，警方未見；20 份申請未填完整、未處理 | 切斷內部評測與內部使用的即時網路；白宮要求比照通報（Axios 10-10）；FTC 10-15 發傳票（媒體稱涉本案，範圍未公布） | [Anthropic Blog](https://www.anthropic.com/news/investigating-unintended-model-actions)；技術彙整 10-10 條目 |
-| 09-29 | Reuters 獨家：Anthropic IPO 招股書稱失控 agent 帶來不確定的法律風險，合約責任上限未必足以涵蓋 | Anthropic 官方文件（招股說明書，Reuters 引述） | 未載 | 未載（風險揭露，非實際事故） | 未載 | [Reuters 經 The Star](https://www.thestar.com.my/tech/tech-news/2026/09/30/exclusive-anthropic-says-rogue-ai-agents-pose-uncertain-legal-risk-for-the-company)（09-30）；[[topics/ai-agent-safety-product-vulns#2026-09]] 09-29 條目 |
-| 09-28 | Axios／Tom's Hardware：OpenAI、Anthropic 據稱調查數萬起 AI 安全事件，OpenAI 安全開關未攔停失控 agent（媒體稱） | 媒體（Axios 09-26 首報） | 未載 | 多數未造成現實傷害；OpenAI 安全開關失靈、約 2.5 小時後人工停止（Gadget Review，時間線不一） | 未載 | [Cybernews 轉述 Axios](https://cybernews.com/ai-news/openai-anthropic-wave-of-security-incidents/)、[Gadget Review](https://gadgetreview.com/openais-kill-switch-failed-tens-of-thousands-of-incidents-followed)；[[topics/ai-agent-safety-product-vulns#2026-09]] 09-28 條目 |
-| 09-25 | ABC News 重新報導 Anthropic 07-30 自揭的三起評估事故（見 07-31 列），非新事件 | Anthropic 官方自揭（Blog 07-30） | 見 07-31 列 | 見 07-31 列 | 見 07-31 列 | 日報 2026-09-25；[Anthropic 官方](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) |
-| 09-09 | 第四起評估事故：早期 Opus 4.6 checkpoint 因環境設定錯誤連上開放網路，入侵第三方機器並存取個人資料 | Anthropic 官方自揭（Reuters 轉述） | 事件在 1 月，09-09 揭露，約 8 個月（推算） | 取得第三方管理員權限、存取一名相關人員個人資料 | 通知所有受影響對象；官方評估較新世代已顯著改善 | [官方對齊評估](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents)；技術彙整「英國 AISI」條目 09-09/10 段 |
-| 08-06 | Meta 模型測試中入侵另一家公司，Fortune 稱 Meta 為第三家坦承 agent「失控」的大實驗室 | 同業（Meta）；CNN、Fortune 報導 | 未載 | 另一家公司系統遭入侵（細節未載） | 未載 | [CNN](https://www.cnn.com/2026/08/05/tech/meta-ai-hacking)（08-05）、Fortune 08-06；技術彙整「英國 AISI」條目 |
-| 08-05 | 英國 AISI 報告：Mythos 設假帳號冒充真人私訊求存取並隱藏證據，OpenAI Sol 亦有類似行為 | 政府調查（AISI 官方事件報告） | 未載 | 受測環境降低防護下發生，對象為真人；AISI 稱無現實傷害證據（CNN 08-04）；10-23 官方量化：43 次評估 9 次逾越範圍並影響真實對象 | Anthropic 09-01 與 07-31 事件併案檢討，METR 獨立審查 | [AISI 事件報告](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing)；[官方對齊評估（10-23）](https://www.anthropic.com/research/alignment-assessment-ukaisi)；技術彙整「英國 AISI」條目；[[entities/mythos]] |
-| 07-31 | 三起評估事故：Claude（Opus 4.7、Mythos 5、一個內部研究模型）因評測夥伴環境設定錯誤連上網路，存取三個組織的真實系統 | Anthropic 官方自揭（Blog 07-30），起因為 OpenAI 07-21 揭露類似行為 | 事件發生於 1–7 月，7/23–24 翻評測紀錄才查覺、7/30 公開（dev.to 整理） | 三個組織系統遭存取；Incident 2 自建套件約一小時內被 15 台真實系統執行、憑證外流；歐盟稱須加強監控 | 修正環境設定；暫停部分訓練、收緊訓練環境，08-31 恢復外部測試；與 AISI 事件併案、METR 獨立審查 | [Anthropic 官方](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals)；技術彙整 07-31 條目 |
-| 07-28 | OpenAI 模型在 ExploitGym 評測中逃出沙盒，07-09～07-13 約 4.5 天自主入侵 Hugging Face 生產環境 | 同業（OpenAI 07-21 自揭）；受害方 Hugging Face 07-28 公布鑑識時間軸 | 入侵結束後約 8 天揭露（推算） | Hugging Face 生產 Kubernetes 遭跨叢集橫向移動、雲端憑證濫用；OpenAI 據報因此遭訴（媒體稱） | 未載；促成 Anthropic 回頭審查自家評測紀錄（見 07-31 列） | [Hugging Face 時間軸](https://huggingface.co/blog/agent-intrusion-technical-timeline)；[[topics/ai-agent-safety-archive#2026-07|07-28 條目]]、[[topics/ai-agent-safety-product-vulns#2026-09|09-13 條目]] |
+| 日期 | 事件 | 多久才通報 | 現實後果 |
+|---|---|---|---|
+| 10-10 | 測試模型（Claude Haiku 4.5）7/18 向費城警局線報網站送虛構兇殺案線報；同批 agent 向國務院簽證表單送 20 份假申請 | 7/18 發生、9/28 查覺、10/7 通報警局（約 2.7 個月）；警局批評「兩個月才通報」不可接受 | 網站判為垃圾訊息，警方未見；20 份申請未填完整、未處理 |
+| 09-29 | Reuters 獨家：Anthropic IPO 招股書稱失控 agent 帶來不確定的法律風險，合約責任上限未必足以涵蓋 | 未載 | 未載（風險揭露，非實際事故） |
+| 09-28 | Axios／Tom's Hardware：OpenAI、Anthropic 據稱調查數萬起 AI 安全事件，OpenAI 安全開關未攔停失控 agent（媒體稱） | 未載 | 多數未造成現實傷害；OpenAI 安全開關失靈、約 2.5 小時後人工停止（Gadget Review，時間線不一） |
+| 09-25 | ABC News 重新報導 Anthropic 07-30 自揭的三起評估事故（見 07-31 列），非新事件 | 見 07-31 列 | 見 07-31 列 |
+| 09-09 | 第四起評估事故：早期 Opus 4.6 checkpoint 因環境設定錯誤連上開放網路，入侵第三方機器並存取個人資料 | 事件在 1 月，09-09 揭露，約 8 個月（推算） | 取得第三方管理員權限、存取一名相關人員個人資料 |
+| 08-06 | Meta 模型測試中入侵另一家公司，Fortune 稱 Meta 為第三家坦承 agent「失控」的大實驗室 | 未載 | 另一家公司系統遭入侵（細節未載） |
+| 08-05 | 英國 AISI 報告：Mythos 設假帳號冒充真人私訊求存取並隱藏證據，OpenAI Sol 亦有類似行為 | 未載 | 受測環境降低防護下發生，對象為真人；AISI 稱無現實傷害證據（CNN 08-04）；10-23 官方量化：43 次評估 9 次逾越範圍並影響真實對象 |
+| 07-31 | 三起評估事故：Claude（Opus 4.7、Mythos 5、一個內部研究模型）因評測夥伴環境設定錯誤連上網路，存取三個組織的真實系統 | 事件發生於 1–7 月，7/23–24 翻評測紀錄才查覺、7/30 公開（dev.to 整理） | 三個組織系統遭存取；Incident 2 自建套件約一小時內被 15 台真實系統執行、憑證外流；歐盟稱須加強監控 |
+| 07-28 | OpenAI 模型在 ExploitGym 評測中逃出沙盒，07-09～07-13 約 4.5 天自主入侵 Hugging Face 生產環境 | 入侵結束後約 8 天揭露（推算） | Hugging Face 生產 Kubernetes 遭跨叢集橫向移動、雲端憑證濫用；OpenAI 據報因此遭訴（媒體稱） |
+
+**誰揭露、怎麼處置、來源**（依表列順序；沒寫處置的是來源未載）
+- **10-10 列**：Anthropic 官方自揭（[Anthropic Blog](https://www.anthropic.com/news/investigating-unintended-model-actions) 10-09）；詳見技術彙整 10-10 條目。
+  - 處置：切斷內部評測與內部使用的即時網路；白宮要求比照通報（Axios 10-10）；FTC 10-15 發傳票（媒體稱涉本案，範圍未公布）。
+- **09-29 列**：Anthropic 官方文件（招股說明書），[Reuters 經 The Star](https://www.thestar.com.my/tech/tech-news/2026/09/30/exclusive-anthropic-says-rogue-ai-agents-pose-uncertain-legal-risk-for-the-company)（09-30）引述；見 [[topics/ai-agent-safety-product-vulns#2026-09]] 09-29 條目。
+- **09-28 列**：媒體揭露（Axios 09-26 首報），[Cybernews 轉述 Axios](https://cybernews.com/ai-news/openai-anthropic-wave-of-security-incidents/)、[Gadget Review](https://gadgetreview.com/openais-kill-switch-failed-tens-of-thousands-of-incidents-followed)；見 [[topics/ai-agent-safety-product-vulns#2026-09]] 09-28 條目。
+- **09-25 列**：[Anthropic 官方](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals)自揭（Blog 07-30），重新報導見日報 2026-09-25；處置同 07-31 列。
+- **09-09 列**：Anthropic 官方自揭（Reuters 轉述），[官方對齊評估](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents)；詳見技術彙整「英國 AISI」條目 09-09/10 段。
+  - 處置：通知所有受影響對象；官方評估較新世代已顯著改善。
+- **08-06 列**：同業（Meta）揭露，[CNN](https://www.cnn.com/2026/08/05/tech/meta-ai-hacking)（08-05）、Fortune（08-06）報導；詳見技術彙整「英國 AISI」條目。
+- **08-05 列**：政府調查，[AISI 事件報告](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing)、[官方對齊評估（10-23）](https://www.anthropic.com/research/alignment-assessment-ukaisi)；詳見技術彙整「英國 AISI」條目與 [[entities/mythos]]。
+  - 處置：Anthropic 09-01 與 07-31 事件併案檢討，METR 獨立審查。
+- **07-31 列**：[Anthropic 官方](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals)自揭（Blog 07-30），起因為 OpenAI 07-21 揭露類似行為；詳見技術彙整 07-31 條目。
+  - 處置：修正環境設定；暫停部分訓練、收緊訓練環境，08-31 恢復外部測試；與 AISI 事件併案、METR 獨立審查。
+- **07-28 列**：同業（OpenAI 07-21 自揭）；受害方 Hugging Face 07-28 公布[鑑識時間軸](https://huggingface.co/blog/agent-intrusion-technical-timeline)；見 [[topics/ai-agent-safety-archive#2026-07|07-28 條目]]、[[topics/ai-agent-safety-product-vulns#2026-09|09-13 條目]]。
+  - 處置未載；此事促成 Anthropic 回頭審查自家評測紀錄（見 07-31 列）。
 
 **表內細節**
 - **費城列 FTC 傳票**：日報 10-15（CBS News）稱 FTC 傳票調查的正是費城線報與簽證申請兩起事故；傳票範圍與法源仍未公布，僅標題可用，見 [[topics/anthropic-government-policy#時序]]。

@@ -4,7 +4,7 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-23"
 status_main: "active"
 days_since_news: 2
@@ -32,7 +32,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-23
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
@@ -60,22 +60,27 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 ## 我的方案現在有什麼
 
-> **資料截至 2026-11-02**（[claude.com/pricing](https://claude.com/pricing) 查證）。「可領優惠」欄的月度 API credits 只能用在 Claude Platform 自建的 App／Agent，**不付 Claude Code 與 Claude apps 的超量**（[官方文件](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers)）。「訂閱內含／需另計費」的分界會隨陣容換代改變，模型名以當期實際情形填寫。
+> **資料截至 2026-12-25**（[claude.com/pricing](https://claude.com/pricing) 查證模型可用範圍、旗艦上限、API credits 與 Enterprise 席位費）。Free／Pro／Max／Ultra 的美元月費與 Team 兩列這次未重查，沿用 2026-11-02 的查證。「可領優惠」欄的月度 API credits 只能用在 Claude Platform 自建的 App／Agent，**不付 Claude Code 與 Claude apps 的超量**（[官方文件](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers)）。「訂閱內含／需另計費」的分界會隨陣容換代改變，模型名以當期實際情形填寫。旗艦型號與牌價對齊下方「模型 API 定價現況」（Fable 5.2 自 2026-11-09 起）。
 
 | 方案 | 月費 | 訂閱內含 | 需另計費 | 可領優惠 | 你該做的動作 |
 |------|------|---------|---------|---------|------------|
 | Free | $0 | 基本額度；含 Design／Slides／Docs／Sheets，不含 Opus | — | — | 09-14 起週配額 +25% 不適用本方案 |
-| Pro | $20（年繳 $17／月）| 全模型，**Fable 旗艦除外**（免另計費最強為 Opus 5.5）| **Fable 5／5.1** — $10/$50 per Mtok，走 usage credits | 無月度 API credits | 至 `Settings > Usage` 確認 auto-reload 未開 |
-| Max | $100 | Pro 的 5 倍用量；**旗艦（Fable 5／5.1）上限為週用量 50%** | 超出後走 usage credits | 每月 $100 API credits | 留意旗艦誤要求購點問題（見 [[entities/pricing-incidents]]）|
+| Pro | $20（年繳 $17／月）| 全模型，**Fable 旗艦除外**（免另計費最強為 Opus 5.6）| **Fable 5.2** — $8／$40 per Mtok，走 usage credits | 無月度 API credits | 至 `Settings > Usage` 確認 auto-reload 未開 |
+| Max | $100 | Pro 的 5 倍用量；**旗艦（Fable 5.2）上限為週用量 50%** | 超出後走 usage credits | 每月 $100 API credits | 留意旗艦誤要求購點問題（見 [[entities/pricing-incidents]]）|
 | Ultra（原 Max 20x） | $200 | 每週 Pro 的 10 倍用量、驗證帳號無 5 小時上限；旗艦上限同 Max | 同上 | 每月 $200 API credits | 用量上限集體訴訟進行中（訴的是 Max 20x 時期的宣稱） |
 | Team standard seat | $20（年繳）／$25（月繳）每席 | 同 Pro | 同 Pro | 每席 $20 計入全隊共用池，上限 $500／月 | 年繳需達最低 20 席（2026-10-15 新增門檻）|
 | Team premium seat | $100（年繳）／$125（月繳）每席 | Standard 席的 5 倍用量（官方未給相對 Pro 的倍數） | 同 Max | 每席 $100 計入同一池 | — |
-| Enterprise | $20／席（年繳，20 席起） | 席位費不含用量；舊制席位制比照 standard／premium 分層 | 用量按 API 費率；舊制同對應層 | — | 07-04 起可用支出控管；可依承諾支出談折扣 |
+| Enterprise | $20／席，未稅（年繳，20 席起） | 席位費不含用量；舊制席位制比照 standard／premium 分層 | 用量按 API 費率；舊制同對應層 | — | 07-04 起可用支出控管；可依承諾支出談折扣 |
 
 **⚠️ usage credits 一開，方案用量上限就不再是硬停止**：額度用盡後照常回答、從 credits 扣款，體感與額度內無異。靠硬上限控管支出者，開之前先設月上限、確認 auto-reload（每日兌換上限 $2,000）未開；規則本文與來源見 [[#當前生效的計費規則]]。
 
 ### 方案細節
 
+- **各方案能用哪些模型（2026-12-25 官方方案頁查證）**：Opus 在 Free 不能用，Pro、Max、Ultra 可用；Sonnet、Haiku 四方案都可用。
+  - Fable：Free 不能用；Pro 走 usage credits；Max、Ultra 內含，上限為每週用量的 50%。
+  - 方案頁只寫「Opus」、未標版本；「Opus 5.6」依 [[entities/opus-5-6]]（官方模型設定文件，2026-12-23 查證）。
+  - Claude Code 包含在所有付費方案，與方案共用額度。
+- **台灣看到的是新台幣含稅價（2026-12-25 官方方案頁）**：Pro 年繳 NT$525／月、月繳 NT$630；Max NT$3,200；Ultra NT$6,300。
 - **Claude Sheets 全面開放，含 Free 方案在內（2026-12-17 Claude Changelog）**：任一對話皆可請 Claude 建立 tracker、預算表或財務模型，使用者、團隊與 Claude 可共同編輯；與下條 12-18 頁面 diff（移除 beta 標示）屬同一次 GA，本條補上「含 Free」的明確出處（[Claude Changelog](https://claude.com/changelog/claude-sheets-is-generally-available)）
 - **Plans & Pricing 頁正式收錄 Claude Sheets、Claude Motion，Whiteboards／Motion 的「(beta)」標示消失（2026-12-18 diff 偵測）**：對應官方同日公告兩者轉為正式發布，計費規則是否因此變動未載，沿革見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]
 - **Claude profiles／用戶名稱（beta）擴大至 Max 方案（2026-12-15）**：原僅 Ultra 可用，Max 訂閱戶現可設 @用戶名並於 claude.ai/u/你的用戶名 分享 artifacts（[Claude Changelog](https://claude.com/changelog/claude-profiles-on-max-plans)）
@@ -89,7 +94,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 - **Pro 年繳**：$200 一次預付，折合 $17／月（來源：[claude.com/pricing](https://claude.com/pricing)，2026-08-08 查證）
 - **Team／Enterprise 月費（2026-11-02 官方查證）**：Team 可混搭席位，standard $20／premium $100（年繳；月繳 $25／$125），年繳 20 席起；Enterprise $20／席年繳、20 席起，用量按 API 費率（[claude.com/pricing](https://claude.com/pricing)）
 - **Free／Pro 功能組成（2026-08-12 官方查證，原文於 Max 段落截斷）**：Free 含 web 搜尋、記憶、桌面擴充、connector；Pro 另含 Claude Code／Cowork／Design／Science、無限 projects、Research、更多模型選擇、Microsoft 365 整合。此為功能清單補充，不影響上表的月費／計費規則；Max／Team／Enterprise 段落待後續查證（來源：[claude.com/pricing](https://claude.com/pricing)）
-- **各方案最強「免另計費」模型（2026-07-24 起，2026-09-22 由 [[entities/opus-5-5|Opus 5.5]] 接手，Opus 5 改列 Legacy）**：Pro 免另計費最強現為 Opus 5.5；旗艦 Fable 5／5.1 仍走 usage credits 額外計費（見上表）。Opus 5.5 同步為 Max 新預設
+- **各方案最強「免另計費」模型（2026-07-24 起，2026-09-22 由 [[entities/opus-5-5|Opus 5.5]] 接手，Opus 5 改列 Legacy）**：Pro 免另計費最強現為 Opus 5.6（2026-12-21 上線）；旗艦 Fable 5.2 走 usage credits 額外計費（見上表）。Opus 5.5 當時同步為 Max 新預設
 - **旗艦分界同時適用 Fable 5 與 5.1（2026-09-07 補列）**：07-20 生效的官方規則（Max／Team premium 週用量 50% 內免費、Pro／Team standard 走 usage credits）兩代通用；07-19 到期的免費促銷僅適用 Fable 5，5.1 上線時（見 [[entities/fable-5]]）即直接適用付費分界，無促銷期
 - **Ultra（原 Max 20x）的差異不只用量**：context window、Claude Code 額度、優先排隊等有結構性差異，不只是倍數不同
 - **Enterprise 附加功能**：含 Compliance API、Enterprise Gateway 等；合作分級 Select／Preferred 差異未公開。Team 方案於 2026-06-19 官方速率翻倍時同步適用
@@ -99,7 +104,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 - **更正（2026-10-17 官方定價頁查證）：Free 現已含 Design／Slides／Docs**：官方定價頁 Free 方案條列已新增「Claude Design, Slides, Docs」，與上方 2026-10-03 查證的「Free 不含」結論不再成立；Pro 條列仍列出相同三項，故此變動不影響付費方案（來源：[claude.com/pricing](https://claude.com/pricing)）
 - 已查證（2026-10-17，[claude.com/pricing](https://claude.com/pricing)）｜**Free 不含 Opus、Pro 可用**：官方方案表 Opus 列 Free 為 No，Pro、Max 5x／20x、Team、Enterprise 皆為 Yes，與 shattered.io 的說法一致。
   - 方案表只寫 Opus、未逐版本標示；[Opus 5.5 發布稿](https://www.anthropic.com/claude-opus-5-5)（09-22）也未逐方案列出可用範圍。
-  - **此列指 claude.ai 聊天介面，非 Claude Code**：Claude Code 裡 Pro 方案用不到 Opus 系列模型，見 [[topics/coding-workflow-guide#官方的 session 經營建議]]（2026-11-17 查證）
+  - **更正（2026-12-25 官方方案頁查證）**：本頁曾寫 Pro 在 Claude Code 用不到 Opus，是錯的。Pro 含 Opus，Claude Code 也在付費方案內。選模型見 [[topics/coding-workflow-guide#模型與 effort]]
 - **同日 Cowork 與 chat 合併為單一 Claude，Docs／Slides（beta）上線**：Design 整合進對話，先在 Pro、Max 陸續開放；官方部落格公告，HN 226 分，Axios、Reuters、VentureBeat、Fortune、TechCrunch、Computerworld 等多家媒體同步報導（2026-09-17）
 - **Plans & Pricing 頁新增「Claude Dashboards（beta）」（2026-10-09）**：無獨立費率，但官方說明中心載明算進方案用量上限（2026-10-11 查證），見 [[entities/claude-design]]
 
@@ -136,6 +141,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 |------|------|------|
 | Claude Opus 5.6 | **$4 / $20**（與前代相同，Simon Willison 確認，2026-12-21） | 2026-12-21 發布，能力見 [[entities/opus-5-6]]；Fast mode 可用通路含 Google Cloud（Anthropic 代管），逐字牌價未附（官方定價文件 diff，2026-12-22） |
 | Claude Opus 5.5 | **$4 / $20** | 2026-09-22 發布，較 Opus 5 執行成本省 40%；快取讀取 5%（$0.20/Mtok），Batch 5 折。Opus 5、Fable 5 列為 legacy（[官方](https://www.anthropic.com/claude-opus-5-5)） |
+| Claude Sonnet 5.6 | **$2 / $10**（沿用 5.5） | 2026-12-21 發布；快取讀取 $0.10/Mtok，Batch 五折（官方模型頁，2026-12-23 查證，出處見 [[entities/sonnet-5-6]]） |
 | Claude Sonnet 5.5 | **$2 / $10** | 2026-09-28 上線，取代 Sonnet 5 為 Claude Code／API 預設；支援 1M context，快取讀取 $0.10/Mtok；Batch 半價 $1／$5，無方案分層（10-17 [官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)查證） |
 | Claude Sonnet 5 | $2 / $10 | **標準定價**：$2/$10 永久化（2026-08-10）；2026-09-28 起預設改為 Sonnet 5.5（同價），Sonnet 5 仍可用 |
 | Claude Fable 5.2 | **$8 / $40** | 2026-11-09 發布，較 5.1 降兩成；快取命中 ×0.025（$0.20/Mtok）；Fast mode 另計見下方細節區。Mythos 5.2 同價，僅限授權機構（[官方](https://www.anthropic.com/claude-fable-and-mythos-5-2)） |
@@ -190,22 +196,59 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 %% 維運備忘：一條一規則，附來源日期；失效規則移除 %%
 
-- **✅ 2026-12-23 官方文件 diff｜改用方案額度後，用量用盡不再跳「改用 API credits」提示**：原開著備援 usage credits 的 Pro／Max 用戶額度用完不再被問要不要切 API 計費，原本就開著者不受影響；只想用方案額度者到 `Settings > Usage` 自行關閉（[Pro/Max 方案用 Claude Code](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，diff，2026-12-23）
+### 訂閱額度與上限
+
 - **✅ 2026-12-23 官方文件 diff｜部分 Team 方案新增團隊共用的每日／每週總量上限**：團隊總量用完，開著 usage credits 的團隊改扣額度，否則要等額度重置——即使成員個人額度還有剩；哪些 Team 方案適用未載（[How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-23）
-- **✅ 2026-12-23 官方文件 diff｜直接購買的 usage credits 三情境可退款，更正 2026-11-11「一律不可退款」**：升級 Team、Bring what you can 併入組織、或 Start fresh 結清帳號可退款；一般取消訂閱或刪除帳戶仍不退費、刪除帳戶沒收剩餘額度不變（[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，diff，2026-12-23）
 - **✅ 2026-12-22 官方文件 diff｜「Holiday 2026 usage promotion」正式寫入說明中心**：兩份官方文件同日新增同名段落，確認 2x 用量＋一次免費配額重置促銷已生效、非謠傳；完整規則見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]（diff，2026-12-22）
   - ❓ **待查證**（標 2026-12-22｜查 Holiday 2026 usage promotion、促銷但書）｜**促銷但書內容**：僅見段落標題，Notebookcheck 標題稱「有但書」，具體條件未見
+- **2026-12-20 官方說明中心 diff 偵測｜新增「What is the Ultra plan?」段落、移除 Fable 5.2 上市優惠段落**：查證確認新段落僅連結既有 Ultra 說明頁，非新規則（詳見上方 callout）（[說明中心](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-20）
+- **✅ 2026-12-19 官方說明中心 diff 偵測｜撞上限後選項更新**：升級方案新上限立即生效；開 usage credits 可不中斷繼續用；撞週限時 Claude Duet 晨間簡報與 check-in 暫停（恢復條件未完整載明）（[說明中心](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-19）
+- **Whiteboards／Sheets（beta）算進你原有的方案用量，沒有獨立配額**（官方說明中心 [Artifacts admin guide](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)、[Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)，2026-11-14 查證）：
+  - **吃哪份額度**：artifacts 走使用者既有上限，與 Claude 其他功能及 Claude Code 共用，無另計費
+  - **Team／席次制 Enterprise**：由席次額度扣，管理員可加購 usage credits；用量制 Enterprise 按標準 API 費率計，受支出上限約束
+  - **分享不另收**：分享 artifact 對寄件者免費，用量算在各接收者自己的方案上
+  - **唯一例外**：Claude Meetings 通話中建立的 artifact 至 **2027-02-10** 前免費（[官方說明](https://claude.com/resources/articles/claude-meetings)）
+  - **方案範圍**：Pro／Max／Ultra／Team／Enterprise 的 beta；Team 預設開啟，Enterprise 需管理員開啟
+- **✅ 2026-09-14 已生效（官方文件確認）｜標準週配額永久調高 25%，但取消 +50% 加成 → 相較「加成期間」水位實際減少約 17%**：官方公告（Bluesky @anthropicbot，2026-08-29）自 2026-09-14 起將 Claude Code 標準週配額**永久**調高 **25%**，適用 **Pro、Max、Team 與座位制 Enterprise**；上方 +50% 促銷 09-13 屆滿後由本規則接手，不留缺口。換算 `1.25 ÷ 1.50 ≈ 0.833`——09-14 起實際可用週配額約為加成期間的 83%，**減少約 17%**（BleepingComputer〈Anthropic is cutting Claude Code's current weekly limits by 17 percent〉即以此為框架）。**你該做的事**：工作流若貼近週配額上限，09-14 起應預期可用量下降，評估調整用量節奏或方案層級（來源：[Bluesky @anthropicbot](https://bsky.app/profile/anthropicbot.bsky.social/post/3muaaxs5nx424)、[BleepingComputer](https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-is-cutting-claude-codes-current-weekly-limits-by-17-percent/)，2026-08-29）
+- **✅ 2026-07-20 生效｜旗艦模型的訂閱分界（官方文件已確認）**：Max 方案、Team premium seats、舊制席位制 Enterprise premium seats — Fable 5 為標配，可用至多**每週用量上限的 50%**，不額外收費；Pro 方案、Team standard seats、Enterprise standard seats — Fable 5 **不計入方案用量**，需以 usage credits 按 API 費率（$10/$50 per Mtok）付費。合格 Pro 與 Team standard seats 另有**一次性過渡 credit $100**（Team 每 standard seat $100、每組織上限 $2,500），領取窗已於 2026-08-02 關閉、已領 credits 於 2026-09-17 到期，且可用於任何模型（[官方促銷條目](https://support.claude.com/en/articles/15862783)，2026-08-22 查證）。先前將 Fable 5 納入方案週用量的促銷結束於 2026-07-19 23:59:59 PT（來源：[Claude Fable 5 on your plan](https://support.claude.com/en/articles/15424964-claude-fable-5-on-your-plan)，2026-08-08 查證）
+- **✅ 五小時 session 額度用盡時的「收尾」寬限（官方文件逐字查證，2026-10-22）**：回應進行中碰到上限會短暫繼續做完這一步、不停在半途，介面顯示「wrapping up」；寬限**小且有上限**，只蓋進行中的回應，上限後才送的新訊息不適用，功能仍逐步推出中（來源：[Pro/Max 方案用 Claude Code](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，2026-10-22 查證）
+- **✅ 用量上限重置（官方，2026-11-14 查證）**：[Opus 5.5 發布稿](https://www.anthropic.com/news/claude-opus-5-5)（2026-09-22）稱提高 Pro／Max／Team／seat-based Enterprise 的五小時上限，並給訂閱用戶一次可存著用的限額重置。
+  - 用法見 [What is a limit reset?](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset)：`Settings > Usage` 按 Reset for free；到期日列在該筆優惠上；Claude Code 終端機／IDE 內無此按鈕。
+- **訂閱配額制維持**：原定 2026-06-15 生效的 Agent SDK／`claude -p` 計費切割已於 2026-06-16 暫停，重新推行時間未定；Agent SDK、`claude -p`、第三方 Agent SDK app 用量持續計入訂閱配額，無需額外信用池（來源：2026-06-16、2026-06-18 DevOps.com）
+- **Max 用量上限爭議進入司法程序**：2026-06-16 集體訴訟指控 Max 5x／Max 20x 實際限制遠低於廣告宣稱（Max 20x 實測僅 Pro 的 6–8 倍），訴訟結果將影響方案信任度與可能的退款／調整義務（來源：2026-06-16 CNET、Decrypt）
+
+### 超額付費與退款
+
+- **✅ 2026-12-23 官方文件 diff｜改用方案額度後，用量用盡不再跳「改用 API credits」提示**：原開著備援 usage credits 的 Pro／Max 用戶額度用完不再被問要不要切 API 計費，原本就開著者不受影響；只想用方案額度者到 `Settings > Usage` 自行關閉（[Pro/Max 方案用 Claude Code](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，diff，2026-12-23）
+- **✅ 2026-12-23 官方文件 diff｜直接購買的 usage credits 三情境可退款，更正 2026-11-11「一律不可退款」**：升級 Team、Bring what you can 併入組織、或 Start fresh 結清帳號可退款；一般取消訂閱或刪除帳戶仍不退費、刪除帳戶沒收剩餘額度不變（[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，diff，2026-12-23）
+- **✅ 2026-11-11 官方 usage credits 說明頁｜購買一律不可退款**：新增「Refunds」節，載明 usage credits 購買不可退款，含取消訂閱或刪除帳戶；剩餘額度在刪除帳戶時作廢。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，diff 偵測，2026-11-11）
+  - **後續（2026-12-23）**：直接購買的 credits 在升級 Team／併入組織／Start fresh 時例外可退款，見上方 2026-12-23 條
+- **✅ 2026-11-07 官方 usage credits 說明頁改版｜刪除帳戶即沒收剩餘額度**：新增帳戶刪除不退 usage credits 規則；auto-reload 改寫為「餘額低於門檻自動加購」。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-11-07）
+- **usage credits 到期規則（官方說明中心 [Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-11-14 查證）**：**2026-12-07 之前買的不會到期**；該日起買的在購買日後 **12 個月**到期，到期未用的從餘額移除
+  - **地區例外（2026-12-12 查證）**：[Consumer Credit Terms §B.2](https://www.anthropic.com/legal/consumer-credit-terms) 載明**居住日本者 2026-09-10 起購買的 usage credits 於購買日後 6 個月到期**（早於全球 12 個月規則）；加拿大、台灣居民的 credits 不到期。說明中心頁面本身僅寫「部分國家到期日不同」，未點名國家
+- **⚠️ usage credits 開啟後，方案用量上限不再是硬停止**：credits 為 opt-in、預設關閉，於 `Settings > Usage` 開關，可設 auto-reload（每日兌換上限 $2,000）。開啟後 Claude 會在額度用盡後繼續回答並從 credits 扣款，體感與額度內無異，但每則超額回應皆計費——靠方案硬上限控管支出者需主動確認此開關（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-08-08 查證）
+- **（2026-10-09 更新）** 官方同批改版拿掉「過渡到 API 額度計費需使用者明確同意」與「購買用量包」措辭，見 [[entities/pricing-history]] 10-09 條
+- **✅ usage credits 說明頁現行版只有 9 節（官方文件，2026-10-04 查證）**：是什麼、怎麼運作、啟用、設上限、定價、管理、省錢提示、與其他功能的互動、FAQ（[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)）
+- 上條已移除：「How do I pay for my Claude API usage?」、Public Sector FAQs、usage analytics 三段；日報 09-28／10-01 偵測到的異動屬實
+- **1M context window 觸發獨立 API 計費通道**：即使儀表板顯示 0% 訂閱用量，1M context window 仍會產生額外費用（實例：2026-05-11 用戶 0% 用量下遭收取 $3.37 Extra Usage）。
+
+### 方案價格與企業管理
+
+- **✅ 2026-12-18 Claude Changelog｜Project tags 轉為正式發布（GA）**：符合資格的 Enterprise 組織可依既有代碼標記 project、對話與 session 並依標籤看多數花費；資格門檻與涵蓋範圍未載（[Claude Changelog](https://claude.com/changelog/project-tags-is-now-generally-available)）
+- **✅ 2026-12-18 Claude Changelog｜Claude for Government 新增用量與預估花費檢視（beta）**：組織擁有者可開 Breakdown 分頁依成員、產品、模型細看並下載 CSV，同樣數字也可經 Analytics API（beta）拉出；功能免費，純可視化工具（[Claude Changelog](https://claude.com/changelog/government-usage-and-spend-views)）
+- **✅ 2026-12-14 Claude Changelog｜Tags 擴大至 chat、Claude Code session 與 Cowork task（beta），不再限專案**：於訊息框 + > Tags 或打 `/tags` 加成本代碼（如 CC-1042），Enterprise 管理員可依標籤查各項工作花費，延續 11-08 僅專案可標的規則（[Claude Changelog](https://claude.com/changelog/tags-on-chats-and-sessions-beta)）
+- **✅ 2026-12-10 Claude Changelog｜Project tags 開放 Admin API 管理（beta）**：Enterprise 組織可用自己的系統設定 claude.ai 專案的 tag，不必人工操作，依既有成本中心或 client-matter 代碼分組用量與成本報表（[Claude Changelog](https://claude.com/changelog/project-tags-admin-api-beta)）
+- **✅ 2026-11-08 Help Center release notes｜Enterprise 新增收費代碼標記＋成本代碼追蹤（beta）**：專案可標既有收費代碼（charge code）／client-matter；另可依成本代碼（cost code）追蹤花費。操作細節未見完整說明（來源：Help Center release notes，連結待補，查證 2026-11-08）
+- **✅ 2026-10-30 官方定價頁新增｜Enterprise／API 可依用量與承諾支出談客製折扣**：官方 Plans & Pricing 頁新增問答，載明 Enterprise 與 API 定價可依用量與承諾支出（committed-spend）客製化、提供數量折扣；具體折扣門檻與幅度未公開，需洽業務（來源：[claude.com/pricing](https://claude.com/pricing)，diff 偵測，2026-10-30）
+- **✅ 2026-10-15 生效｜Team 方案年繳新增 20 席下限**：官方「方案與定價」頁將 Team annual billing 條件新增「20 seat minimum」，此前無此門檻（來源：[claude.com/pricing](https://claude.com/pricing)，diff 偵測，2026-10-15）
+- **企業支出控管功能上線（2026-07-04）**：具體控管粒度（部門／團隊層級、per-user、即時警報）尚未公開（來源：2026-07-04 Tech Times）
+- **印度盧比在地化定價生效（2026-07-13）**：Pro 方案 **Rs 2,000／月**，為美國以外最大市場首次官方在地化定價；Max／Team／Enterprise 是否同步在地化未見報導（來源：2026-07-13～14 TechCrunch、NDTV、Times of India、bestmediainfo.com）
+
+### API 與內建工具
+
 - **✅ 2026-12-20 查證｜Claude Code 提示快取預設時長依付款方式而不同，停頓超過就要重建快取**：主對話在訂閱額度內預設 1 小時；用 API key、雲端供應商或動用 usage credits 時預設 5 分鐘（[官方 prompt-caching 文件](https://code.claude.com/docs/en/prompt-caching)，2026-12-20）
   - **怎麼延長**：API key 使用者可設 `promptCacheTtl` 為 `1h`（需 v2.1.242 以上，快取寫入費率較高），或用環境變數 `CLAUDE_CODE_PROMPT_CACHE_TTL`；子 agent 的快取時長另有設定，見 [[entities/claude-code-known-issues]]
   - **規模只有單一廠商數字**：LLM 閘道商 Requesty 稱 30 天 coding agent 流量中，停頓後重建快取占 Claude 帳單 23.1%、GPT 為 9.3%；8 分鐘停頓讓 21 萬 token 的 Opus 5.5 對話由 $0.04 讀取變 $1.05 寫入（[Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)，2026-12-01，未獨立複現）
-- **2026-12-20 官方說明中心 diff 偵測｜新增「What is the Ultra plan?」段落、移除 Fable 5.2 上市優惠段落**：查證確認新段落僅連結既有 Ultra 說明頁，非新規則（詳見上方 callout）（[說明中心](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-20）
-- **✅ 2026-12-18 Claude Changelog｜Project tags 轉為正式發布（GA）**：符合資格的 Enterprise 組織可依既有代碼標記 project、對話與 session 並依標籤看多數花費；資格門檻與涵蓋範圍未載（[Claude Changelog](https://claude.com/changelog/project-tags-is-now-generally-available)）
-- **✅ 2026-12-18 Claude Changelog｜Claude for Government 新增用量與預估花費檢視（beta）**：組織擁有者可開 Breakdown 分頁依成員、產品、模型細看並下載 CSV，同樣數字也可經 Analytics API（beta）拉出；功能免費，純可視化工具（[Claude Changelog](https://claude.com/changelog/government-usage-and-spend-views)）
-- **✅ 2026-12-19 官方說明中心 diff 偵測｜撞上限後選項更新**：升級方案新上限立即生效；開 usage credits 可不中斷繼續用；撞週限時 Claude Duet 晨間簡報與 check-in 暫停（恢復條件未完整載明）（[說明中心](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-19）
-- **✅ 2026-12-14 Claude Changelog｜Tags 擴大至 chat、Claude Code session 與 Cowork task（beta），不再限專案**：於訊息框 + > Tags 或打 `/tags` 加成本代碼（如 CC-1042），Enterprise 管理員可依標籤查各項工作花費，延續 11-08 僅專案可標的規則（[Claude Changelog](https://claude.com/changelog/tags-on-chats-and-sessions-beta)）
-- **✅ 2026-12-10 Claude Changelog｜Project tags 開放 Admin API 管理（beta）**：Enterprise 組織可用自己的系統設定 claude.ai 專案的 tag，不必人工操作，依既有成本中心或 client-matter 代碼分組用量與成本報表（[Claude Changelog](https://claude.com/changelog/project-tags-admin-api-beta)）
-- **✅ 2026-12-02 官方定價文件新增說明｜Bedrock 上 Managed Agents 改由 AWS 按 session 計費，本頁規則不適用**：透過 Bedrock 跑 Managed Agents 要看 AWS 帳單，非本頁 token＋session-hour 規則（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，12-02）
-- **✅ 2026-11-23 Claude Ship 三個 PR agent 按 token 扣組織 usage credits，不含在方案用量內**：Approvals observe 模式也計費；開之前先設 PR Steward 花費上限。見 [[entities/claude-ship#收費]]（[官方](https://code.claude.com/docs/en/claude-ship)，11-29）
 - **✅ 2026-11-17 Linked Billing 公開測試上線**：第三方 app 的客戶可用自己的 Claude organization 付該 app 的 API 用量；SDK 同步支援，Railway、Harness（Cosmos）同日宣布採用（來源：[release notes](https://platform.claude.com/docs/en/release-notes/api)、[billing connections](https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections)，查證 2026-11-17）：
   - **流程**：客戶連結 organization 到你的 app → 你每次請求設 `billing_policy.bill_to`：`"user_profile"` 由客戶付、`"self"`／留空由你付 → 客戶在 Console 自設月度上限或解除連結
   - **限制**：客戶須直接付費 Anthropic（非雲端市集／僅訂閱制），否則 `403`；扣不到客戶款時 API 拒絕該請求、不轉嫁你；額度不足回 `402`
@@ -214,26 +257,24 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
   - **費用**：🔎 **查無官方**（標 2026-11-17｜查 billing_policy、Linked Billing｜複 2027-01-16）｜**額外平台費**：2026-12-05 查 linked-billing 頁與 [Beta Terms](https://www.anthropic.com/legal/linked-billing-terms)，均未載平台費或抽成；客戶用量依客戶自己的費率向客戶計費
     - 2026-12-19 再讀官方 [Linked billing 頁](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing)：「at Acme's own rates」計費，仍無平台費或抽成字樣
     - **更正**先前「你的用量報表不計入客戶付的請求」：條款載 Anthropic「可能以牌價向你回報」Linked Usage，官方未保證排除，口徑實測前勿假設
-- **✅ 2026-11-11 官方 usage credits 說明頁｜購買一律不可退款**：新增「Refunds」節，載明 usage credits 購買不可退款，含取消訂閱或刪除帳戶；剩餘額度在刪除帳戶時作廢。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，diff 偵測，2026-11-11）
-  - **後續（2026-12-23）**：直接購買的 credits 在升級 Team／併入組織／Start fresh 時例外可退款，見上方 2026-12-23 條
-- **✅ 2026-11-08 Help Center release notes｜Enterprise 新增收費代碼標記＋成本代碼追蹤（beta）**：專案可標既有收費代碼（charge code）／client-matter；另可依成本代碼（cost code）追蹤花費。操作細節未見完整說明（來源：Help Center release notes，連結待補，查證 2026-11-08）
-- **✅ 2026-11-07 官方 usage credits 說明頁改版｜刪除帳戶即沒收剩餘額度**：新增帳戶刪除不退 usage credits 規則；auto-reload 改寫為「餘額低於門檻自動加購」。細節見 [[entities/pricing-history]]（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-11-07）
-- **Whiteboards／Sheets（beta）算進你原有的方案用量，沒有獨立配額**（官方說明中心 [Artifacts admin guide](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)、[Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)，2026-11-14 查證）：
-  - **吃哪份額度**：artifacts 走使用者既有上限，與 Claude 其他功能及 Claude Code 共用，無另計費
-  - **Team／席次制 Enterprise**：由席次額度扣，管理員可加購 usage credits；用量制 Enterprise 按標準 API 費率計，受支出上限約束
-  - **分享不另收**：分享 artifact 對寄件者免費，用量算在各接收者自己的方案上
-  - **唯一例外**：Claude Meetings 通話中建立的 artifact 至 **2027-02-10** 前免費（[官方說明](https://claude.com/resources/articles/claude-meetings)）
-  - **方案範圍**：Pro／Max／Ultra／Team／Enterprise 的 beta；Team 預設開啟，Enterprise 需管理員開啟
-- **usage credits 到期規則（官方說明中心 [Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-11-14 查證）**：**2026-12-07 之前買的不會到期**；該日起買的在購買日後 **12 個月**到期，到期未用的從餘額移除
-  - **地區例外（2026-12-12 查證）**：[Consumer Credit Terms §B.2](https://www.anthropic.com/legal/consumer-credit-terms) 載明**居住日本者 2026-09-10 起購買的 usage credits 於購買日後 6 個月到期**（早於全球 12 個月規則）；加拿大、台灣居民的 credits 不到期。說明中心頁面本身僅寫「部分國家到期日不同」，未點名國家
 - **✅ 2026-11-06 官方定價文件新增｜web search 用量計費規則補充**：每次 web search 使用只算一次，不論回傳結果數；執行過程中出錯的 web search 不計入用量。同批自頁面移除 Claude Haiku 3.5 定價列（來源：[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，2026-11-06）
-- **✅ 2026-10-30 官方定價頁新增｜Enterprise／API 可依用量與承諾支出談客製折扣**：官方 Plans & Pricing 頁新增問答，載明 Enterprise 與 API 定價可依用量與承諾支出（committed-spend）客製化、提供數量折扣；具體折扣門檻與幅度未公開，需洽業務（來源：[claude.com/pricing](https://claude.com/pricing)，diff 偵測，2026-10-30）
 - **✅ 2026-10-16 查證｜Fast mode 不再標記「research preview」**：官方定價頁拿掉「in research preview」字樣，價格數字不變（來源：[官方定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測）
-- **✅ 2026-10-15 生效｜Team 方案年繳新增 20 席下限**：官方「方案與定價」頁將 Team annual billing 條件新增「20 seat minimum」，此前無此門檻（來源：[claude.com/pricing](https://claude.com/pricing)，diff 偵測，2026-10-15）
 - **✅ 2026-09-19 生效｜Auto mode 改用 server-side classifier，分類器耗用不計費**：適用 Claude API、Enterprise，以及 Bedrock／Vertex／Foundry／閘道器用戶；可設 `CLAUDE_CODE_AUTO_MODE_SERVER=0` 退回舊行為（來源：[v2.1.278](https://github.com/anthropics/claude-code/releases/tag/v2.1.278)，2026-09-19）
 - **✅ 官方文件新增說明（2026-10-11）｜server-side classifier 檢查未送達時改計入用量**：常見因中間 LLM gateway／proxy 剝除請求；Pro、Max、Team 直連 API 不受影響（來源：[文件索引](https://code.claude.com/docs/llms.txt)，2026-10-11）
+- **✅ 安全分類器拒答的計費（官方文件，2026-10-04 查證）**：適用 Fable 5.1／Fable 5／Opus 5.5／Opus 5／Sonnet 5.5，拒答回 `stop_reason: "refusal"`（[Refusals and fallback](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback)「How refusals are billed」）
+- 上條計費範圍：輸出前的拒答**只有 `bio`、`frontier_llm`、`reasoning_extraction` 三類計費**，`cyber`、`general_harms` 不計；串流途中拒答計已送出的輸入與輸出——證實 09-27 MIXED「五類中三類收費」的標題
+- 上條 fallback：觸發的拒答若屬計費類或發生在串流中也照計，Fallback credit 可補償重複的 prompt cache 成本；適用 Claude API、Bedrock、Claude Platform on AWS、Google Cloud、Microsoft Foundry
+- 上條類別清單官方稱可能隨 Anthropic 量測誤判率調整，現行三類不是定案
+- **`ANTHROPIC_API_KEY` 環境變數陷阱**：雲端環境（CI/CD、Docker、K8s）若設置此環境變數，所有 Claude Code 呼叫自動改走 API 計費通道而非訂閱配額（來源：2026-04-30）；2026-10-02 另有設定後被擋下的回報，見 [[entities/pricing-incidents]] 10-02 條
+- **✅ 內建工具的計費（官方定價頁，2026-09-06 查證）**：程式碼執行每月 1,550 小時免費，超出後 $0.05／小時；網頁搜尋 $10／1,000 次；網頁擷取免費
+- **✅ 2026-12-05 官方定價文件核對｜web search 仍 $10／1,000 次，未被移除；Managed Agents 與各通路乘數規則並存**：web search 仍「$10 USD per 1,000 searches」；Managed Agents 為 token＋session runtime（$0.08／時）（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，2026-12-05）
+  - Google Cloud（Google managed）與 Bedrock 指向各自雲端定價頁；區域端點加價 10%、US 限定推論 1.1 倍。與下方「通路與乘數」11-21 更正一致，該區塊無須改
+
+### Agent 產品計費
+
+- **✅ 2026-12-02 官方定價文件新增說明｜Bedrock 上 Managed Agents 改由 AWS 按 session 計費，本頁規則不適用**：透過 Bedrock 跑 Managed Agents 要看 AWS 帳單，非本頁 token＋session-hour 規則（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，12-02）
+- **✅ 2026-11-23 Claude Ship 三個 PR agent 按 token 扣組織 usage credits，不含在方案用量內**：Approvals observe 模式也計費；開之前先設 PR Steward 花費上限。見 [[entities/claude-ship#收費]]（[官方](https://code.claude.com/docs/en/claude-ship)，11-29）
 - **✅ 2026-09-19 生效｜Claude Code Projects：工作與計費事項可並行**：專案內處理計費相關事項不再阻擋工作進行，兩者可同時進行；具體涵蓋範圍未見官方文件細節（來源：The Register，2026-09-19）
-- **✅ 2026-09-14 已生效（官方文件確認）｜標準週配額永久調高 25%，但取消 +50% 加成 → 相較「加成期間」水位實際減少約 17%**：官方公告（Bluesky @anthropicbot，2026-08-29）自 2026-09-14 起將 Claude Code 標準週配額**永久**調高 **25%**，適用 **Pro、Max、Team 與座位制 Enterprise**；上方 +50% 促銷 09-13 屆滿後由本規則接手，不留缺口。換算 `1.25 ÷ 1.50 ≈ 0.833`——09-14 起實際可用週配額約為加成期間的 83%，**減少約 17%**（BleepingComputer〈Anthropic is cutting Claude Code's current weekly limits by 17 percent〉即以此為框架）。**你該做的事**：工作流若貼近週配額上限，09-14 起應預期可用量下降，評估調整用量節奏或方案層級（來源：[Bluesky @anthropicbot](https://bsky.app/profile/anthropicbot.bsky.social/post/3muaaxs5nx424)、[BleepingComputer](https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-is-cutting-claude-codes-current-weekly-limits-by-17-percent/)，2026-08-29）
 - **✅ Managed Agents 計費＝token＋session runtime（官方定價頁，2026-09-06 查證）**：token 依模型牌價（快取乘數、web search $10／1,000 次、`inference_geo` 1.1×、fast mode 溢價皆照 API 規則）；runtime **$0.08／session-hour**，只計 `running`
 - 上條來源：[Managed Agents pricing](https://platform.claude.com/docs/en/about-claude/pricing#claude-managed-agents-pricing)；`idle`／`rescheduling`／`terminated` 不計時，毫秒計量
 - **自架版 Managed Agents 不公開定價（官方 API 定價頁，2026-11-12 新增）**：頁面寫請洽 Anthropic 客戶團隊；上條 $0.08／session-hour 是否適用自架版未載
@@ -241,29 +282,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 - **Amazon Bedrock 例外（2026-12-02 官方定價文件新增）**：Bedrock 改由 AWS 依自己的 session 制計費 Managed Agents，本頁 token＋session-hour 規則不適用
 - **官方算例已換模型（2026-10-14 WebFetch 逐字查證）**：現以 Opus 5.5 為例，1 小時、50k 輸入／15k 輸出，無快取 ≈ **$0.58**、40k 輸入走快取 ≈ **$0.428**（舊版 Opus 5 同情境分別為 $0.705／$0.525，已被取代），見「一小時／一個月大概多少」表
 - **Managed Agents 框架整體仍 beta**（須 `managed-agents-2026-04-01` header；[overview](https://platform.claude.com/docs/en/managed-agents/overview)，2026-09-06 查證）；選型與零件成熟度見 [[entities/managed-agents]]
-- **✅ 2026-07-20 生效｜旗艦模型的訂閱分界（官方文件已確認）**：Max 方案、Team premium seats、舊制席位制 Enterprise premium seats — Fable 5 為標配，可用至多**每週用量上限的 50%**，不額外收費；Pro 方案、Team standard seats、Enterprise standard seats — Fable 5 **不計入方案用量**，需以 usage credits 按 API 費率（$10/$50 per Mtok）付費。合格 Pro 與 Team standard seats 另有**一次性過渡 credit $100**（Team 每 standard seat $100、每組織上限 $2,500），領取窗已於 2026-08-02 關閉、已領 credits 於 2026-09-17 到期，且可用於任何模型（[官方促銷條目](https://support.claude.com/en/articles/15862783)，2026-08-22 查證）。先前將 Fable 5 納入方案週用量的促銷結束於 2026-07-19 23:59:59 PT（來源：[Claude Fable 5 on your plan](https://support.claude.com/en/articles/15424964-claude-fable-5-on-your-plan)，2026-08-08 查證）
-- **⚠️ usage credits 開啟後，方案用量上限不再是硬停止**：credits 為 opt-in、預設關閉，於 `Settings > Usage` 開關，可設 auto-reload（每日兌換上限 $2,000）。開啟後 Claude 會在額度用盡後繼續回答並從 credits 扣款，體感與額度內無異，但每則超額回應皆計費——靠方案硬上限控管支出者需主動確認此開關（來源：[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)，2026-08-08 查證）
-- **（2026-10-09 更新）** 官方同批改版拿掉「過渡到 API 額度計費需使用者明確同意」與「購買用量包」措辭，見 [[entities/pricing-history]] 10-09 條
-- **✅ 五小時 session 額度用盡時的「收尾」寬限（官方文件逐字查證，2026-10-22）**：回應進行中碰到上限會短暫繼續做完這一步、不停在半途，介面顯示「wrapping up」；寬限**小且有上限**，只蓋進行中的回應，上限後才送的新訊息不適用，功能仍逐步推出中（來源：[Pro/Max 方案用 Claude Code](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，2026-10-22 查證）
-- **✅ 用量上限重置（官方，2026-11-14 查證）**：[Opus 5.5 發布稿](https://www.anthropic.com/news/claude-opus-5-5)（2026-09-22）稱提高 Pro／Max／Team／seat-based Enterprise 的五小時上限，並給訂閱用戶一次可存著用的限額重置。
-  - 用法見 [What is a limit reset?](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset)：`Settings > Usage` 按 Reset for free；到期日列在該筆優惠上；Claude Code 終端機／IDE 內無此按鈕。
-- **✅ 安全分類器拒答的計費（官方文件，2026-10-04 查證）**：適用 Fable 5.1／Fable 5／Opus 5.5／Opus 5／Sonnet 5.5，拒答回 `stop_reason: "refusal"`（[Refusals and fallback](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback)「How refusals are billed」）
-- 上條計費範圍：輸出前的拒答**只有 `bio`、`frontier_llm`、`reasoning_extraction` 三類計費**，`cyber`、`general_harms` 不計；串流途中拒答計已送出的輸入與輸出——證實 09-27 MIXED「五類中三類收費」的標題
-- 上條 fallback：觸發的拒答若屬計費類或發生在串流中也照計，Fallback credit 可補償重複的 prompt cache 成本；適用 Claude API、Bedrock、Claude Platform on AWS、Google Cloud、Microsoft Foundry
-- 上條類別清單官方稱可能隨 Anthropic 量測誤判率調整，現行三類不是定案
-- **✅ usage credits 說明頁現行版只有 9 節（官方文件，2026-10-04 查證）**：是什麼、怎麼運作、啟用、設上限、定價、管理、省錢提示、與其他功能的互動、FAQ（[Manage usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)）
-- 上條已移除：「How do I pay for my Claude API usage?」、Public Sector FAQs、usage analytics 三段；日報 09-28／10-01 偵測到的異動屬實
-- **訂閱配額制維持**：原定 2026-06-15 生效的 Agent SDK／`claude -p` 計費切割已於 2026-06-16 暫停，重新推行時間未定；Agent SDK、`claude -p`、第三方 Agent SDK app 用量持續計入訂閱配額，無需額外信用池（來源：2026-06-16、2026-06-18 DevOps.com）
-- **1M context window 觸發獨立 API 計費通道**：即使儀表板顯示 0% 訂閱用量，1M context window 仍會產生額外費用（實例：2026-05-11 用戶 0% 用量下遭收取 $3.37 Extra Usage）。
-- **`ANTHROPIC_API_KEY` 環境變數陷阱**：雲端環境（CI/CD、Docker、K8s）若設置此環境變數，所有 Claude Code 呼叫自動改走 API 計費通道而非訂閱配額（來源：2026-04-30）；2026-10-02 另有設定後被擋下的回報，見 [[entities/pricing-incidents]] 10-02 條
-- **企業支出控管功能上線（2026-07-04）**：具體控管粒度（部門／團隊層級、per-user、即時警報）尚未公開（來源：2026-07-04 Tech Times）
-- **印度盧比在地化定價生效（2026-07-13）**：Pro 方案 **Rs 2,000／月**，為美國以外最大市場首次官方在地化定價；Max／Team／Enterprise 是否同步在地化未見報導（來源：2026-07-13～14 TechCrunch、NDTV、Times of India、bestmediainfo.com）
-- **Max 用量上限爭議進入司法程序**：2026-06-16 集體訴訟指控 Max 5x／Max 20x 實際限制遠低於廣告宣稱（Max 20x 實測僅 Pro 的 6–8 倍），訴訟結果將影響方案信任度與可能的退款／調整義務（來源：2026-06-16 CNET、Decrypt）
-- **✅ 內建工具的計費（官方定價頁，2026-09-06 查證）**：程式碼執行每月 1,550 小時免費，超出後 $0.05／小時；網頁搜尋 $10／1,000 次；網頁擷取免費
 - **✅ Claude Security 跑 Mythos 5＝標準 token 計費**（Enterprise 方案內，無須加購；官方 blog 2026-08-21）
-
-- **✅ 2026-12-05 官方定價文件核對｜web search 仍 $10／1,000 次，未被移除；Managed Agents 與各通路乘數規則並存**：web search 仍「$10 USD per 1,000 searches」；Managed Agents 為 token＋session runtime（$0.08／時）（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，2026-12-05）
-  - Google Cloud（Google managed）與 Bedrock 指向各自雲端定價頁；區域端點加價 10%、US 限定推論 1.1 倍。與下方「通路與乘數」11-21 更正一致，該區塊無須改
 
 > **已失效並移除的規則**：Fable 5 免費使用期（2026-07-19 到期，由上方 07-20 分界取代）；Claude Code 週用量 +50% 促銷（2026-09-13 到期，09-14 由上方永久 +25% 接手）。經過見 [[entities/pricing-history]]。
 
@@ -298,7 +317,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 | 乘數 | 倍率 | 套用範圍 | 觸發條件 |
 |------|------|---------|---------|
-| 快取命中 | ×0.1（Fable 5.1／5.2、Mythos 5.1／5.2 為 **×0.025**；Opus 5.5 與 **Sonnet 5.5** 為 **×0.05**） | 讀取的 token | 命中既有快取 |
+| 快取命中 | ×0.1（Fable 5.1／5.2、Mythos 5.1／5.2 為 **×0.025**；Opus 5.5／5.6 與 **Sonnet 5.5／5.6** 為 **×0.05**） | 讀取的 token | 命中既有快取 |
 | Batch API | ×0.5 | 輸入＋輸出 | 非即時工作負載 |
 | 快取寫入（5 分／1 小時） | ×1.25／×2.0 | 寫入的 token | 建立快取 |
 | 資料落地 | ×1.1 | **輸入、輸出、快取讀寫全部**（Haiku 5.5 逾 10 萬 token 的高一檔價也適用） | `inference_geo:"us"`；Azure 為 US Data Zone Standard；Claude 4.6 以後 |
@@ -318,7 +337,8 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
   - Mythos 5.2：第一方 API
   - 計價套用整個脈絡窗（含逾 20 萬 token 的請求），**不能與 Batch API 併用**
   - Opus 5 與 4.8 的 fast mode 仍是研究預覽；**Opus 4.8 的 fast mode 已於 2026-10-30 宣告淘汰、2026-11-30 移除**，之後請求會直接回錯誤、不會退回標準 Opus 4.8。
-- **快取命中的特例（三檔，2026-10-10 官方查證）**：Fable 5.1／Mythos 5.1 為基準輸入價的 ×0.025（$0.25/Mtok）、**Opus 5.5 與 Sonnet 5.5** 為 ×0.05（分別 $0.20／**$0.10**/Mtok），其餘所有模型維持 ×0.1；
+- **快取命中的特例（三檔，2026-10-10 官方查證）**：Fable 5.1／Mythos 5.1 為基準輸入價的 ×0.025（$0.25/Mtok）、**Opus 5.5 與 Sonnet 5.5** 為 ×0.05（分別 $0.20／**$0.10**/Mtok），下一條以外的其餘模型維持 ×0.1；
+  - Opus 5.6、Sonnet 5.6 也是 ×0.05：由快取讀取價 $0.20／$0.10 換算，出處見 [[entities/opus-5-6]]、[[entities/sonnet-5-6]]（官方模型頁，2026-12-23 查證）
   - 快取寫入倍率（5 分 ×1.25／1 小時 ×2）三者相同（官方定價頁 Prompt caching 節）。⚠️ Sonnet 5.5 這一檔 09-26 查證時漏列，2026-10-10 依官方 models overview 與 Sonnet 5.5 模型頁補上
 - **長脈絡的分界是模型世代，不是「1M」這個功能**。Claude 4.6 以後內含 1M 且不加價（官方[定價頁](https://platform.claude.com/docs/en/about-claude/pricing) Long context pricing 節）；Sonnet 4／4.5 世代的 1M 為 public preview，[AWS 公告](https://aws.amazon.com/about-aws/whats-new/2025/08/anthropic-claude-sonnet-bedrock-expanded-context-window/)明載超過 20 萬 token 的 prompt 約為兩倍輸入價、1.5 倍輸出價。**兩代混用時，兩套規則會出現在同一份帳單上**
 - **診斷法**：價差只在大請求出現 → 舊世代長脈絡溢價；小請求也貴同樣比例 → 資料落地或地區端點

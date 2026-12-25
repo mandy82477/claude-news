@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-23"
 status_main: "active"
 days_since_news: 2
@@ -34,14 +34,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-05 加入 Anthropic；其 CLAUDE.md 規則被社群引為 context 費用控管依據
 **首次出現：** 2026-05-17（CLAUDE.md 維護討論中被引用）
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-23
 
 > **今日動態**（2026-12-23）
-> - **待查證｜貼文刪除**：Hacker News 今日轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職，單一轉述來源、未見本人或官方證實（詳見歷史記錄）
+> - **待查證｜貼文刪除**：Hacker News 轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職，單一轉述來源、未見本人或官方證實
 >
 > 前一輪（2026-11-29）：
-> - **職務說明待查**：報導稱其在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與他現任「pre-training 團隊研究員」的定位（加入經過見現況）是否一致待查
+> - **職務說明待查**：報導稱其在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與他現任「pre-training 團隊研究員」的定位是否一致待查
 
 ---
 

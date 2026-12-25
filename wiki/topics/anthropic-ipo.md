@@ -3,19 +3,19 @@ page: "topics/anthropic-ipo"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-23"
-last_news_update: "2026-12-23"
+last_updated: "2026-12-25"
+last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 1
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
-inbound_links: 140
+days_since_news_subtree: 1
+inbound_links: 141
 attribution_count: 188
 attribution_last: "2026-12-21"
 top_source: "google-news"
-pending_count: 1
+pending_count: 2
 pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 0
@@ -31,12 +31,12 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-25
+**最後新聞更新：** 2026-12-24
 
-> **最新動態**（2026-12-23）
-> - **股價**：12-21 納入 Nasdaq-100 當天出現上市以來最大單日跌幅、終止六連漲（Bloomberg，跌幅未載），隔天續報賣壓加重；見 [[#掛牌後股價大事]]
-> - **補記**：12-18 單日漲 12%，收盤市值首度站上 2 兆美元（CNBC）
+> **最新動態**（2026-12-24）
+> - **股價反彈**：單日大漲 10%，分析師開始談 2027 年續漲路徑（MarketWatch）；Michael Burry 稱放空時機「正在接近」（24/7 Wall St.）。交易日與收盤價未載
+> - **先前下跌**：12-21 納入 Nasdaq-100 當天出現上市以來最大單日跌幅、終止六連漲（Bloomberg，跌幅未載），隔天續報賣壓加重；見 [[#掛牌後股價大事]]
 
 **怎麼讀這頁：** 上半是現況（五格表、掛牌後股價大事、S-1 揭露了什麼、數字細節、誰說的），下半是逐日細節。這頁只放事實；會不會波及你用的 Claude 見 [[topics/anthropic-business-risks]]，判讀見 [[topics/market-signals-ipo]]；母頁指標表見 [[topics/anthropic-business#現在的數字]]；定價見 [[entities/pricing]]。
 
@@ -50,7 +50,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 |---|---|---|---|
 | 成交價與股數 | **$83／股，1,127,000,000 股 A 類**（含超額配售 147,000,000 股）；11-19 以 ANT 在 Nasdaq 開始交易 | [Anthropic 官方公告](https://www.anthropic.com/news/ipo-close)（11-20） | 官方一手 |
 | 募到多少 | 毛額約 $935 億美元（扣承銷折扣前），約 $916 億歸 Anthropic；加同步私募 $260 億，合計約 $1,195 億 | Anthropic 官方（11-20） | 官方一手 |
-| 現在股價離 $83 多遠 | **12-18 收 $155.07，約為發行價 1.9 倍**（本頁計算）；12-21 創上市以來最大單日跌幅，收盤價未載。逐件見 [[#掛牌後股價大事]] | Yahoo Finance 日線（12-20 查）；Bloomberg（12-22 日報） | 第三方指數或研究 |
+| 現在股價離 $83 多遠 | **12-18 收 $155.07，約為發行價 1.9 倍**（本頁計算）；12-21 創最大單日跌幅，之後單日反彈 10%，兩者收盤價未載。逐件見 [[#掛牌後股價大事]] | Yahoo Finance 日線（12-20 查）；Bloomberg（12-22 日報）；MarketWatch（12-24 日報） | 第三方指數或研究／一級媒體 |
 | 誰在賣 | 出售股東 23,648,646 股；其中 Dario／Daniela Amodei 合計出售約 $5.61 億美元（Forbes，11-24）；鎖定期尚未到期 | 官方（11-20）；WSJ／Axios／Reuters（11-21）；Forbes（11-24） | 官方一手／一級媒體 |
 | 下一個里程碑 | 最近完成的一步是 **12-21 納入 Nasdaq-100**（入選細節未附）。還沒發生的日期只列在 [[topics/market-signals#接下來要盯的事件]] | Nasdaq／Yahoo Finance／Benzinga（12-04）；Yahoo Finance（12-21 確認） | 一級媒體 |
 
@@ -81,6 +81,9 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 
 **全站只有這一節記股價事實。** 一件事一行，最新在上；每行寫日期、數字、報導寫的原因和來源，報導沒寫的就寫「未載」。最近一個查到的收盤價寫在上方五格表「現在股價離 $83 多遠」那一格。這些事怎麼判讀見 [[topics/market-signals-ipo]]。
 
+- **單日大漲 10%，走勢反轉（2026-12-24 日報，交易日未載）**：MarketWatch 報導，分析師開始談 2027 年續漲路徑；上漲原因與收盤價未載。依日報日期推算，交易日可能是 12-23（推論）（[MarketWatch](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1hRNzR3SUxfeUhuZ3JfcF9DS1llcUQ5R3gtYVVWOS0yLUJDZmVxTktEdE1QLWRPVElGd1ByU0ZSUHFrbkFfOEtlS2lyTXFTN2FzSkZXekQwTTZMQVl6eVBkdkVaYTdkSGhsMmY1ZDhYZ3hnN0E3ay1uSk5EUl8tYTVmTWFlUU9nMG1SVTE1ZUdQOFFiUG9Hd0FHU0lvbXphRXoyX2gtM0R3dG8zd1MyNjZ5c1RPQQ?oc=5)）
+  - **同一則日報**：Michael Burry 稱放空時機「正在接近」，是否已建立部位未載（[24/7 Wall St.](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEwwSklfVjVtbzA3akFVTDBvSlhJV2dmNVozdzh3MWVvX29veGl4UkJIdUgtMWtmOW0ybDFMWWZ0WVNCNEN0NGgzcUVmZ2hNRVlwYngyMzMwTG1JQW5Ga05HaDlTSU12V0J5SUNnOXd6RXRYNjhGa0NjUWxOc1BnWUJndi1MT1BWVGVvZS0ySUZGeUlOY0thNUFXUWE3eUNDUnIwNVQ3SmNPeW5KeHJPWHJxTEZZVDMtY3dPQjcxZThWVTN2U19r?oc=5)）
+  - ❓ **待查證**（標 2026-12-25｜查 Nasdaq-100、MarketWatch）｜**反彈前的累計跌幅**：12-24 日報寫「兩日跌 11%」，沒有標明是哪家說的，也沒有附起訖日
 - **上市以來最大單日跌幅，終止六連漲（2026-12-21，納入 Nasdaq-100 的第一個交易日）**：Bloomberg 報導 ANT 出現上市以來最大跌幅，結束連續六個交易日的上漲；跌幅與收盤價報導未載。本頁先前記到的單日跌幅是 11-20 的 9% 與 11-24 的 8%（[Bloomberg](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5)）
   - **原因**：Bloomberg 標題沒寫。當天對得上的事有兩件：Opus 5.6 上線並附上更嚴格的安全防護，使用者在 HN 公開取消 Max 訂閱抗議新限制（見 [[topics/anthropic-business-risks]]）；Tom's Guide 報導「deClaude」抵制。把股價和這波反彈並列的是 12-22 日報，不是 Bloomberg
   - **隔天（12-22）**：Bloomberg 續報納入指數後賣壓持續加重，指數追蹤資金能不能撐住股價成為考驗（[Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUI0eEpEQUltU0R1VlNyNWM4TjJ4UzMxemMxZmtZWjMzVDRNaGdDQzN0YXFGTVZNOFd3VFA3bXMydHpyMmY4anBOUEthbmtDS0ppRFpuX2diVjBaUDgza1JTMlRNUWxzWjI1UURPZWxEUDdaNnpDNW44OVQ5X0Q0aDhsOFJvZ2V1MFZtX2djY0lsUlJJbFM1UHV4MWJmaDgyMlFVbXd6SHFXTTBKeDdsc0JRVQ?oc=5)）

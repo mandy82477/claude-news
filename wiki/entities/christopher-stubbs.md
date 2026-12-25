@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-10-22"
+last_updated: "2026-12-25"
 last_news_update: "2026-10-22"
 status_main: "active"
 days_since_news: 64
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 政策治理
 **為何追蹤：** 2026-10-22 加入 Anthropic 長期利益信託（Long-Term Benefit Trust）
 **首次出現：** 2026-10-22
-**最後更新：** 2026-10-22
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-10-22
 
 > **加入長期利益信託**（2026-10-22）
@@ -52,7 +52,7 @@ Stubbs：「I am honored to join Anthropic's Long-Term Benefit Trust and ……�
 
 ## 相關議題
 
-- [[topics/anthropic-government-policy]] — Anthropic 與政府互動、治理與監管議題
+- [[topics/anthropic-government-policy]] — 2026-10-22 加入長期利益信託；曾就國家安全與武器管制向美國政府提供諮詢
 - [[entities/bernanke]] — 2026-07-09 加入同一信託的先例成員，前聯準會主席
 - [[entities/dario-amodei]] — Anthropic CEO，長期利益信託所監督對象
 

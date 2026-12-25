@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-10-22"
+last_updated: "2026-12-25"
 last_news_update: "2026-07-10"
 status_main: "active"
 days_since_news: 168
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 政策治理
 **為何追蹤：** 2026-07 加入 Anthropic 長期利益信託董事會
 **首次出現：** 2026-07-10
-**最後更新：** 2026-10-22
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-07-10
 
 > **最新動態**（2026-07-09）
@@ -52,14 +52,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[topics/anthropic-government-policy]] — Anthropic 與政府互動、治理與監管議題
-- [[topics/ai-talent-flow]] — Anthropic 延攬資深高管/治理外部化的人才佈局敘事
 - [[entities/dario-amodei]] — Anthropic CEO，長期利益信託所監督對象
 - [[entities/teresa-carlson]] — 近期同批加入 Anthropic 的外部高管案例（2026-07-07，公部門業務；查證狀態見該頁標記）
 - [[entities/tom-blomfield]] — 近期同批加入 Anthropic 的知名外部人士案例（2026-07-13；查證狀態見該頁標記）
 - [[entities/tino-cuellar]] — 近期同批加入 Anthropic 治理/顧問層的知名外部人士案例（2026-08-05，首任 Chief Global Affairs Officer）
 - [[entities/christopher-stubbs]] — 2026-10-22 加入同一信託的最新成員，哈佛大學前科學院長
-- [[topics/anthropic-business]] — 長期利益信託董事會成員與公司治理動態
+- [[topics/anthropic-business]] — 2026-07-09 加入長期利益信託董事會，該信託獨立監督 Anthropic 是否守住使命
 
 ## 參考來源
 

@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-並行多個 agent 怎麼隔離、能開到多大、隔離之後誰合併與驗收，該怎麼做寫在 [[topics/coding-workflow-guide#官方的 session 經營建議]]「並行多個 agent」那一條與 [[topics/coding-workflow-guide#6. 測試與上線 — 怎麼讓它自己驗完再交給你]]；本頁只留逐則證據。
+並行多個 agent 怎麼隔離、能開到多大、隔離之後誰合併與驗收，該怎麼做寫在 [[topics/coding-workflow-guide#並行多個 agent]] 與 [[topics/coding-workflow-guide#6. 測試與上線 — 怎麼讓它自己驗完再交給你]]；本頁只留逐則證據。
 
 **逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
 - **開到多大的社群案例**：最新的 20 支並行案例是 mobile-agent-testers（11-26），在免費 CI runner 的模擬器上跑，單一作者、無成本細節。
@@ -158,7 +158,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** agent 團隊是 `~/.claude/agents` 下四個 Markdown 檔（共約 12KB）：tech-lead、developer、QA、documenter 四固定角色；關鍵機制是用工具範圍而非角色描述約束行為——QA 不掛 Edit 工具、developer 不能自己跑測試。
-- **與既有模式的關係：** 補上「Multi-agent 架構」一個「極簡檔案數的固定角色拆分」取向——既有做法多靠 orchestrator 動態分派；呼應 [[topics/community-large-codebase-workflow]]「審查者不掛編輯工具」同一機制；主線填除錯分工。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個「極簡檔案數的固定角色拆分」取向——既有做法多靠 orchestrator 動態分派；呼應 [[topics/community-large-codebase-workflow]]「審查者不掛編輯工具」同一機制。
 - **可信度註記：** dev.to 第一手實作文（內容判斷而非讚數，8 讚），作者自述具體設定與指令；未見第三方複現或團隊規模放大後是否仍成立的回報（細節未載）。
 - **來源：** dev.to；[原文](https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作，尚無第三方複現）
@@ -167,7 +167,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** 開發者用兩個分工的 Claude 實例完成 Apple IIe ROM 的 cleanroom 重新實作：一個負責撰寫實作，另一個負責驗證比對；8-bit Apple II ROM 須處理逾 250 個未必公開文件的進入點，業界過去估計需約百萬美元、數名工程師、兩年才做得出高相容複刻；作者一週內完成，達 99% 相容；HN 58 分。
-- **與既有模式的關係：** 補上「Multi-agent 架構」一個「實作者＋驗證者」雙 agent 分工取向的具體案例——既有代表技巧（ccteams、OtoDock、omnigent 等）多聚焦任務分派與並行規模，本則把分工切在「寫」與「核對」兩個角色之間，用於高難度逆向工程；驗證比對屬把關／除錯性質，主線填除錯分工。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個「實作者＋驗證者」雙 agent 分工取向的具體案例——既有代表技巧（ccteams、OtoDock、omnigent 等）多聚焦任務分派與並行規模，本則把分工切在「寫」與「核對」兩個角色之間，用於高難度逆向工程；驗證比對屬把關／除錯性質。
 - **可信度註記：** Hacker News 58 分，單一來源第一手敘述，成品可下載查核（openii.gs）；兩個 Claude 實例之間如何交換驗證結果、驗證失敗後的處理流程未見詳述（細節未載）。
 - **來源：** Hacker News；[原文](https://openii.gs/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一開發者案例，尚無第三方複現）
@@ -176,7 +176,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 原生應用（macOS、Linux、VS Code），同時管理多個 coding agent 的工作階段，Claude Code、Codex 或任何 ACP agent 皆可，一個任務對應一個獨立 session；GitHub Search 510 星。
-- **與既有模式的關係：** 補上「Agent 規模化」一個「跨廠商通用工作空間」取向——既有技巧多解決特定情境並行（[[topics/community-multi-agent#2026-11]]），本則提供通用的一任務一 session 管理介面；主線填並行規模。
+- **與既有模式的關係：** 補上「Agent 規模化」一個「跨廠商通用工作空間」取向——既有技巧多解決特定情境並行（[[topics/community-multi-agent#2026-11]]），本則提供通用的一任務一 session 管理介面。
 - **可信度註記：** 僅有 GitHub Search 星數（510★），無 forks／issues／近期 commit 佐證可查，未另行查證；跨 agent 協調或衝突處理機制未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/localixai/localix-code)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -185,7 +185,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 除錯分工
 - **核心模式：** 作者記錄一次委派失效案例：orchestrator 回報「已新增一行」、本機 git 也顯示工作目錄多了一行，但分支上完全沒有對應 commit；追查後是 AI 太忠實遵守「實作要委派給 subagent」的規則，等完成通知卻沒有 subagent 真正執行 commit，兩邊各自認定「已完成」但沒人真的動手；dev.to 9 讚。
-- **與既有模式的關係：** 補上「Agent Loop 終止條件」一則「委派完成訊號失真」的具體案例——判斷一個子任務是否真正完成，不能只看回報文字本身；委派完成訊號失真屬「回報是否屬實」的把關缺口，主線填除錯分工。
+- **與既有模式的關係：** 補上「Agent Loop 終止條件」一則「委派完成訊號失真」的具體案例——判斷一個子任務是否真正完成，不能只看回報文字本身；委派完成訊號失真屬「回報是否屬實」的把關缺口。
 - **可信度註記：** dev.to 第一手除錯敘事，單一作者案例，未見第三方覆現；具體是哪一種 orchestration 設定觸發未見報導（細節未載）。
 - **來源：** dev.to；[原文](https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者案例，無第三方覆核）
@@ -194,7 +194,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 微軟發布的 agent harness 把設計決策盡量交還給模型本身：僅用約 200 字提示、一個 bash 工具，context 由模型自己編輯，並附成本／時間／context 監看儀表；號稱在多款前沿模型測試中分數高於 Codex、Claude Code、Gemini CLI、OpenCode 等同類工具，GitHub Search 2,903 星。
-- **與既有模式的關係：** 與強調結構化流程的確定性框架方向相反（這是刪減提示與工具、把判斷權交還模型）；歸入多 agent 子頁；單一通用 harness，非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與強調結構化流程的確定性框架方向相反（這是刪減提示與工具、把判斷權交還模型）；單一通用 harness。
 - **可信度註記：** GitHub Search 2,903★；評測方法、題目集與各工具實際分數差距僅摘要層級可讀，未見完整報告（細節未載）；拿 Claude Code 作對照組但未附第三方覆核。
 - **來源：** GitHub Search；[GitHub](https://github.com/microsoft/FreeHand)
 - **成熟度：** ⏳ 新興（本庫首次收錄，官方大廠發布但評測方法與數據未全載，無第三方覆核）
@@ -203,7 +203,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 作者整理自己從早期 Claude Code 使用（一開始連基本功能都搭不起來）一路演進到同時操作一個多 agent 團隊的實際歷程，附帶「SeaCat Hello World」直播（從直播到遊戲試玩）的逐字稿，是第一手漸進式轉型敘事而非單一工具發布。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有代表技巧（ccteams、OtoDock、omnigent 等，[[topics/community-multi-agent#2026-11]]）之外的個人轉型敘事角度——既有做法多是具體工具或框架，本則記錄「單人到多 agent 團隊」這段過程本身怎麼走；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有代表技巧（ccteams、OtoDock、omnigent 等，[[topics/community-multi-agent#2026-11]]）之外的個人轉型敘事角度——既有做法多是具體工具或框架，本則記錄「單人到多 agent 團隊」這段過程本身怎麼走。
 - **可信度註記：** Hacker News 59 分，單一來源第一手敘事；具體用了哪些工具、團隊規模與分工方式未見詳述（細節未載）。
 - **來源：** Hacker News；[原文](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者敘事，無第三方覆核）
@@ -214,7 +214,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 開發者同時開多個 Claude 訂閱帳號、在多台機器（筆電、本機 VM、家用伺服器）上跑 Claude Code session，原生彼此不可見、也連不上 claude.ai artifacts（因瀏覽器只能登入單一帳號）；Fleetlayer 讓分散在這些機器上的 agent 互相看得到彼此、能傳訊協作，同日至少 4 個來源報導。
-- **與既有模式的關係：** 補上「Agent 規模化」一個「多帳號＋多機器」取向——既有代表技巧（facadecode 跨視窗跨機器協調、mobile-agent-testers 單機 20 支並行）多在單一帳號或單一機器範圍內擴並行規模，本則專解「同時掛多個訂閱帳號、分散到多台實體機器」時的可見性與協作問題；主線填並行規模。
+- **與既有模式的關係：** 補上「Agent 規模化」一個「多帳號＋多機器」取向——既有代表技巧（facadecode 跨視窗跨機器協調、mobile-agent-testers 單機 20 支並行）多在單一帳號或單一機器範圍內擴並行規模，本則專解「同時掛多個訂閱帳號、分散到多台實體機器」時的可見性與協作問題。
 - **可信度註記：** Hacker News 23 分，另有 3 個獨立來源同日報導，共 4 家；作者自述起因是用量跑光後改簽多個訂閱帳號；具體協作協定與延遲未見報導（細節未載）。
 - **來源：** Hacker News（4 個來源）；[原文](https://fleetlayer.ai/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，Show HN 當日，尚無第三方覆核）
@@ -223,7 +223,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 開源專案讓 20 支 Claude Code agent 同時在 GitHub 免費 Runner 的 iOS 模擬器與 Android 模擬器上並行測試同一個 App，找跑版、翻譯、排版與無障礙相關的 bug，取代自建裝置農場；GitHub Search 2,488 星。
-- **與既有模式的關係：** 補上「Agent 規模化」一個「把並行 agent 套進行動裝置 QA」的應用場景——既有代表技巧（20-instance 崩潰分析、agent-channels 等）多聚焦協調機制本身，本則把同一套並行模式接上具體測試任務與免費 CI runner；20 支 agent 同時並行是並行規模的直接案例，主線填並行規模。
+- **與既有模式的關係：** 補上「Agent 規模化」一個「把並行 agent 套進行動裝置 QA」的應用場景——既有代表技巧（20-instance 崩潰分析、agent-channels 等）多聚焦協調機制本身，本則把同一套並行模式接上具體測試任務與免費 CI runner；20 支 agent 同時並行是並行規模的直接案例。
 - **可信度註記：** 僅有 GitHub Search 星數（2,488★），forks／issues／近期 commit 佐證未查，未另行查證；20 支 agent 如何分工、個別執行時間與 runner 費用僅標題可用（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/pierridotite/mobile-agent-testers)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案，尚無第三方採用或複現數據）
@@ -232,7 +232,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** VS Code 內建的多 agent 協調器，可同時啟動 Claude Code、Codex 等多款 agent CLI，讓它們互相發訊息、互相操作，協調範圍跨視窗、跨機器；515 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」一個「協調範圍跨機器」取向——既有代表技巧（ccteams、OtoDock、omnigent 等）多在單機或單伺服器內協調多 agent，本則把協調拉到跨機器層級；多 agent 協作工具即使不限 monorepo 也先天撞並行規模這面牆，主線填並行規模。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個「協調範圍跨機器」取向——既有代表技巧（ccteams、OtoDock、omnigent 等）多在單機或單伺服器內協調多 agent，本則把協調拉到跨機器層級；多 agent 協作工具即使不限 monorepo 也先天撞並行規模這面牆。
 - **可信度註記：** 僅 GitHub Search 星數（515★），forks／issues 未查；`git clone` 查核：11 月近乎每日有合併、非單日灌水；作者含真人與其驅動的 Codex agent，無外部多貢獻者佐證。
 - **來源：** GitHub Search；[GitHub](https://github.com/y5ez3g/facadecode)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案，commit 活躍但尚無第三方採用或複現數據）
@@ -241,7 +241,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 強制 Gemini 在編輯前先檢視檔案、規劃變更、測試自己的工作，並要求每次「完成」都附實際證據；目標是把 Claude Code 慣用的工作紀律複製到其他模型上；501 星。
-- **與既有模式的關係：** 補上「確定性 Agent 框架」一個「把既有模型紀律移植到另一模型」取向，與既有 Comma（自架常駐，[[topics/community-multi-agent#2026-11]]）不同層次——後者爭部署形態，本則爭紀律能否脫離原生模型複製（推論）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「確定性 Agent 框架」一個「把既有模型紀律移植到另一模型」取向，與既有 Comma（自架常駐，[[topics/community-multi-agent#2026-11]]）不同層次——後者爭部署形態，本則爭紀律能否脫離原生模型複製（推論）。
 - **可信度註記：** 僅有 GitHub Search 星數（501★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體強制機制（hook／prompt wrapper）未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/udaysharmadev/Gravitas)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -250,7 +250,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** Claude Code 團隊公開內部方法論：團隊內部約 90% 程式碼由 Claude 自己寫、自己審，靠端對端測試、property test、差異測試三種「驗證迴圈」讓 agent 拿證據證明工作做對，而非只回報「完成了」；團隊稱有驗證迴圈才能同時平行跑幾十甚至上百個 Claude，否則一次只能顧一兩個。
-- **與既有模式的關係：** 補上「Agent 規模化」一個官方親自揭露的「驗證迴圈即規模化前提」取向——既有代表技巧（20-instance 崩潰分析、可觀測性層等）多聚焦並行數量與協調機制本身，本則指出能規模化委派的真正前提是 agent 能自證工作正確，而非單純加開更多 agent 數量；並行規模是直接痛點，主線填並行規模。
+- **與既有模式的關係：** 補上「Agent 規模化」一個官方親自揭露的「驗證迴圈即規模化前提」取向——既有代表技巧（20-instance 崩潰分析、可觀測性層等）多聚焦並行數量與協調機制本身，本則指出能規模化委派的真正前提是 agent 能自證工作正確，而非單純加開更多 agent 數量；並行規模是直接痛點。
 - **可信度註記：** Anthropic 官方部落格一手內容；Hacker News 194 分，單一來源。
 - **來源：** Hacker News；[官方部落格](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
 - **成熟度：** ⚡ 活躍（官方一手方法論，描述已在團隊內部長期使用的既有做法，非剛發布的實驗性工具）
@@ -259,7 +259,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** Anthropic 官方將 Claude Code 的 Projects 功能重新設計為 beta：使用者描述要完成的目標後，Claude 自行界定範圍、分配工作、同時管理多條平行工作線，檢視各線產出後組裝成果；使用者可在工作進行中用手機插話，離開電腦後 Claude 仍持續執行。
-- **與既有模式的關係：** 補上「Multi-agent 架構」一個官方親自在產品層提供的「描述目標→自動拆解分工→平行協調→彙整」完整閉環——既有代表技巧多是社群編排工具接官方 API，本則是官方自己包進 Projects 介面；多線管理是規模化的直接痛點，主線填並行規模。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個官方親自在產品層提供的「描述目標→自動拆解分工→平行協調→彙整」完整閉環——既有代表技巧多是社群編排工具接官方 API，本則是官方自己包進 Projects 介面；多線管理是規模化的直接痛點。
 - **可信度註記：** 官方一手介紹頁內容；Hacker News 93 分，2 個來源同日報導。
 - **來源：** Hacker News（2 個來源）；[官方介紹](https://claude.com/resources/articles/projects-redesigned)
 - **成熟度：** ⏳ 新興（官方剛發布 beta，尚無社群使用回饋）
@@ -268,7 +268,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 開源工具，讓 Claude Code、Codex、Copilot CLI 與 pi 在同一個任務（mission）裡協作，每個 agent 仍在真實終端機裡跑自己的 TUI；GitHub Search 504 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有跨廠商協調層（cezar、Offrun，見 [[topics/community-multi-agent#2026-10]]）一個「同一任務內協作、不取代各家 TUI」取向；跨 harness 並行是大型 codebase 的直接痛點，主線填並行規模。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有跨廠商協調層（cezar、Offrun，見 [[topics/community-multi-agent#2026-10]]）一個「同一任務內協作、不取代各家 TUI」取向；跨 harness 並行是大型 codebase 的直接痛點。
 - **可信度註記：** GitHub API 查得 515★、36 forks、59 open issues、最近 commit 2026-11-13（2026-11-14 查）；forks 約星數 7%，略低於 1/10，issues 有真實往來，採信度中等；協作機制僅有一句描述，未見實測。
 - **來源：** GitHub Search；[GitHub](https://github.com/yicheng47/runner)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用回饋）
@@ -277,7 +277,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 在 Claude Code 中設定七個固定人設（Bezos、Paul Graham、Hormozi、Gary Vee、Dan Martell、Gino Wickman、Buffett 風格），圍桌即時辯論使用者提出的商業決策，模擬多方意見衝突後再給結論；GitHub Search 1,963★。
-- **與既有模式的關係：** 補上「Multi-agent 架構」一個「固定人設小組辯論」取向——既有代表技巧（Claude Squad、ccteams 等）多走任務分工協調，本則用多個對立觀點的具名人設互相詰問同一個決策；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Multi-agent 架構」一個「固定人設小組辯論」取向——既有代表技巧（Claude Squad、ccteams 等）多走任務分工協調，本則用多個對立觀點的具名人設互相詰問同一個決策。
 - **可信度註記：** 僅有 GitHub Search 星數（1,963★），無 forks／issues／近期 commit 佐證可查，未另行查證；星數規模較大但單篇社群實測未見，列為新興並待後續驗證。
 - **來源：** GitHub Search；[GitHub](https://github.com/nateherkai/roast-room)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案，尚無第三方量化採用數據）
@@ -286,7 +286,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 開源、可自架的常駐（always-on）、主動（proactive）、無固定 session 邊界的通用 agent 框架，內建瀏覽器操作、電腦控制、檔案存取與遠端控制，相容 ChatGPT／Codex 與 Claude Code；作者定位為 Muse、Dots、Town 等商用託管 agent 服務的自架替代方案。
-- **與既有模式的關係：** 補上「確定性 Agent 框架」一個「自架常駐通用 agent」取向——與 10-21 Omnara（[[topics/community-multi-agent#2026-10]]）方向相反：Omnara 把執行迴圈交給託管平台，本則反過來主張自架取代託管式服務；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「確定性 Agent 框架」一個「自架常駐通用 agent」取向——與 10-21 Omnara（[[topics/community-multi-agent#2026-10]]）方向相反：Omnara 把執行迴圈交給託管平台，本則反過來主張自架取代託管式服務。
 - **可信度註記：** 僅有 GitHub Search 星數（524★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/AFK-surf/Comma)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一專案，尚無第三方量化採用數據）
@@ -297,7 +297,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** 開源 agent 託管平台：一次 API 呼叫建立 agent，由平台代管執行迴圈、沙盒、密鑰與權限（RBAC），agent 狀態存 Postgres，閒置零成本、可存活重啟；今日 Hacker News 98 分，4 個獨立來源同步報導。
-- **與既有模式的關係：** 補上「Agent 規模化」一個「託管式」取向——既有代表技巧（20-instance 崩潰分析、agent-channels、arena-skill 等）多半是自己在本機開並行 agent，本則把執行迴圈、沙盒、密鑰與權限（RBAC）交給託管平台，並明文定位為官方 Claude Managed Agents 的開源替代；歸類為近似判斷（推論），主線填 —。
+- **與既有模式的關係：** 補上「Agent 規模化」一個「託管式」取向——既有代表技巧（20-instance 崩潰分析、agent-channels、arena-skill 等）多半是自己在本機開並行 agent，本則把執行迴圈、沙盒、密鑰與權限（RBAC）交給託管平台，並明文定位為官方 Claude Managed Agents 的開源替代。
 - **來源：** Hacker News；[原文](https://github.com/omnara-ai/omnara)
 - **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
 %% 本則明文定位為「Claude Managed Agents 的開源替代方案」，屬對官方功能的負向對照，已在 2026-10-22 回報標記轉知。%%
@@ -306,7 +306,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** tmux session 跑多個 AI agent：依專案命名、規劃 pane、send-keys 餵指令、capture-pane 讀回、status-line 監控；實測第四個 agent 即觸頂；新版 Claude Code 已內建 `claude --worktree --tmux` 建好 worktree 與 tmux session；HN 123 分。
-- **與既有模式的關係：** 補上「Agent 規模化」既有代表技巧（20-instance 崩潰分析、arena-skill 等）一個「tmux 層並行、四個 agent 天花板」取向——既有做法多談數量上限與資源競爭，本則給終端機層操作手法與實測上限；主線填並行規模。
+- **與既有模式的關係：** 補上「Agent 規模化」既有代表技巧（20-instance 崩潰分析、arena-skill 等）一個「tmux 層並行、四個 agent 天花板」取向——既有做法多談數量上限與資源競爭，本則給終端機層操作手法與實測上限。
 - **可信度註記：** HN 123 分；內容為作者第一手工作流紀錄，無第三方重現數字。
 - **來源：** Hacker News；[原文](https://crystl.dev/guides/tmux-for-ai-agents/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者第一手紀錄，尚無第二方重現）
@@ -315,7 +315,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** —
 - **核心模式：** Claude Code skill，針對同一任務生成 100 個不同策略的回答版本，以賽制淘汰（bracket）兩兩對決篩選，最終留下一個答案；免費 skill，GitHub Search 534 星。
-- **與既有模式的關係：** 補上「Agent 規模化」既有代表技巧（20-instance 崩潰分析、Personas vs Tool-scoping、agent-channels）一個「單任務大量平行策略變體＋淘汰賽選答案」取向，既有做法多聚焦多 agent 規模化時的資源競爭與通訊，本則把規模化用在同一題的答案品質上；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Agent 規模化」既有代表技巧（20-instance 崩潰分析、Personas vs Tool-scoping、agent-channels）一個「單任務大量平行策略變體＋淘汰賽選答案」取向，既有做法多聚焦多 agent 規模化時的資源競爭與通訊，本則把規模化用在同一題的答案品質上。
 - **可信度註記：** 僅有 GitHub Search 星數（534★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[arena-skill](https://github.com/Jakeschincariol/arena-skill)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -324,7 +324,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 開源 Codex／Claude Code／Cursor 增強版，主打一句話完成長程任務，CLI 與 Web UI 雙入口供團隊瀏覽器（含手機）協作；原生直連千問／DeepSeek 等國產模型，Docker 一鍵自架、8 層安全沙箱、跨會話記憶；GitHub Search 513 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有跨廠商整合取向（OtoDock、omnigent、cezar 等）一個自架開源版本，額外疊加模型路由與沙箱；多人瀏覽器協作共用長程任務是並行規模下的直接痛點，主線填並行規模。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有跨廠商整合取向（OtoDock、omnigent、cezar 等）一個自架開源版本，額外疊加模型路由與沙箱；多人瀏覽器協作共用長程任務是並行規模下的直接痛點。
 - **可信度註記：** 僅有 GitHub Search 星數（513★），無 forks／issues／近期 commit 佐證可查，未另行查證；條目行銷語氣明顯（「零鎖定」「MIT 開源」），原始情緒標記為中性（😐）。
 - **來源：** GitHub Search；[GitHub](https://github.com/zhikunqingtao/zhikuncode)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -333,7 +333,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** 開源 orchestrator 與 ADE，可平行執行 Claude Code、Codex、OpenCode、Pi 等多個 AI 編碼 agent，支援本機或自架伺服器 24/7 運行；GitHub Search 508 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有 orchestrator 分派技巧（OtoDock、omnigent 等）一個新具名實作，同屬跨 harness 協調層取向；24/7 自架伺服器運行多個並行 agent 正是大型 codebase 下的直接痛點，主線填並行規模。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有 orchestrator 分派技巧（OtoDock、omnigent 等）一個新具名實作，同屬跨 harness 協調層取向；24/7 自架伺服器運行多個並行 agent 正是大型 codebase 下的直接痛點。
 - **可信度註記：** 僅有 GitHub Search 星數（508★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/open-mercato/cezar)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -342,7 +342,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **主線：** 並行規模
 - **核心模式：** Mac（Apple Silicon）桌面應用，並排執行多款 coding agent，顯示誰在工作、誰在等你、各帳號剩餘額度；每個 agent 在專案內各用獨立 git worktree，兩個 agent 改同一個 repo 也不碰同一批檔案；HN 22 分，2 個來源同日出現。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有代表技巧（Claude Squad、amux 等「獨立 git worktree」做法）一個「跨廠商 agent 統一面板」取向，並把帳號額度顯示併入；多 agent 互踩檔案是並行規模下的直接痛點，主線填並行規模。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有代表技巧（Claude Squad、amux 等「獨立 git worktree」做法）一個「跨廠商 agent 統一面板」取向，並把帳號額度顯示併入；多 agent 互踩檔案是並行規模下的直接痛點。
 - **可信度註記：** HN 22 分、2 個來源；worktree 隔離與額度顯示為產品頁自述，未經第三方驗證。
 - **來源：** Hacker News；[原文](https://offrun.dev/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）

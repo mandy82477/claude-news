@@ -4,7 +4,7 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-11-14"
+last_updated: "2026-12-25"
 last_news_update: "2026-11-08"
 status_main: "active"
 days_since_news: 47
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** 談 Claude Code 如何改變工程師工作型態的具名發言人
 **首次出現：** 2026-06-23
-**最後更新：** 2026-11-14
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-11-08
 
 ---
@@ -46,9 +46,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 Fiona Fung 是 Anthropic 工程副總裁（VP of Engineering）。
 
 > **歸屬釐清：** 此「工程師更孤獨」論述初期報導僅稱「engineering leader」，一度在 [[entities/boris-cherny]] 與 [[entities/cat-wu]] 頁面標記為身分未經確認；具名 Business Insider 來源確認發言人為 Fiona Fung，兩頁標記已解除。
-
-截至 2026-11-14，原列於本頁的 TechRadar「AI 寫程式仍須人類負責、技能不練會流失」論述候選已撤：經搜尋摘要確認發言人為 Anthropic 工程師 [[entities/addy-osmani]]，與本頁人物無關（techradar.com 原文本環境無法連線，未能開啟）。
-
 
 ---
 
@@ -64,10 +61,9 @@ Fiona Fung 是 Anthropic 工程副總裁（VP of Engineering）。
 
 ## 相關議題
 
-- [[entities/claude-code]] — Claude Code 工程工具
+- [[entities/claude-code]] — 稱它讓 coding 不再是開發瓶頸，但工程師用了之後開始感到孤獨
 - [[entities/boris-cherny]] — Claude Code 創始人（曾因論述歸屬模糊被列為候選發言人）
 - [[entities/cat-wu]] — Claude Code 產品負責人（同上）
-- [[topics/community-tech-discussions]] — 社群關於 AI 編碼工具協作影響的討論
 
 ---
 
@@ -80,5 +76,4 @@ Fiona Fung 是 Anthropic 工程副總裁（VP of Engineering）。
 
 ## 歷史記錄
 
-- 2026-11-08：TechRadar 報導 Anthropic 工程師主張 AI 寫程式仍須人類負責、過度依賴流失技能；2026-11-14 經搜尋摘要確認發言人為 [[entities/addy-osmani]]，與本頁人物無關（techradar.com 原文本環境無法連線；TechRadar，2026-11-07）
 - 2026-06-23：Business Insider 採訪報導：Claude Code 讓 coding 不再是瓶頸，但工程師開始感到孤獨

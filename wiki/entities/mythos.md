@@ -134,16 +134,16 @@ Anthropic 的官方 AI 資安能力研究計畫，Mythos Preview 為核心工具
 | Project Glasswing 正式啟動 | 2026-04-07 | 初始約 50 家夥伴（含 AWS、Cisco、CrowdStrike、Google、JPMorganChase、Microsoft、Nvidia、Palo Alto Networks）（2026-08-10 查證） |
 | 白宮反對擴大存取 | 2026-04-29 | 聯邦政府首次直接干預單一 AI 模型存取 |
 | OpenAI GPT-5.5 Cyber 同樣限制 | 2026-05-01 | Sam Altman 批評後旋即採同策略 |
-| 印度政府部署 | 2026-05-27 | 首個主權政府採用案例 |
 | UK AISI 議會閉門簡報 | 2026-05-25 | 眾議員：「能輕易入侵我的銀行帳戶」|
+| 印度政府部署 | 2026-05-27 | 首個主權政府採用案例 |
 | ENISA 歐盟獲准存取 | 2026-06-01 | 首個歐洲政府機構；英國銀行同日遭拒 |
+| Glasswing 擴大規模 | 2026-06-02 | 初始約 50 家，新增約 150 個組織（15 國以上），**合計約 200 個**（[Anthropic](https://www.anthropic.com/news/expanding-project-glasswing)，2026-12-25 查證）|
 | ICE 加入 Glasswing | 2026-06-04 | 美國聯邦執法機構加入 |
-| Mythos 5 部分解禁（100+ 機構）| 2026-06-27 | 商務部長 Lutnick 致函確認；條件：受信任合作夥伴 + 安全措施 |
 | NSA 用 Mythos 發動攻擊 | 2026-06-05 | 防禦框架「兩用性」首次公開確認（FT 獨家）|
+| Mythos 5 部分解禁（100+ 機構）| 2026-06-27 | 商務部長 Lutnick 致函確認；條件：受信任合作夥伴 + 安全措施 |
 | Horizon3.ai 加入 Glasswing | 2026-07-15 | 首度納入**攻擊性安全**專長夥伴（此前偏重雲端業者與大型資安廠商）（2026-08-10 查證）|
 | Nozomi Networks 加入 Glasswing | 2026-07-20 | 工業資安公司加入，將 AI 漏洞探勘帶入 OT／IoT／cyber-physical systems（2026-08-26 查證）|
 | Oxide Computer 加入 Glasswing | 2026-07-28 | 應用 Mythos 5 主動掃描自家開源程式碼庫（韌體/OS/控制平面/網路堆疊），強調關鍵軟體應可被檢視（Oxide Blog）|
-| Glasswing 規模演進確認 | 2026-08-10 | 自 2026-04-07 啟動時約 50 家夥伴，擴及 **15 國以上、逾 150 個組織**（官方查證，取代先前「200 個」概估數字）|
 | GovCloud (US) 開放申請 | 2026-12-10 | 經驗證的美國公部門資安團隊可申請，經 Amazon Bedrock 於 AWS GovCloud (US) 使用 Mythos 5.2 做網攻防禦；審查流程與時程未載（[Anthropic Changelog](https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud)）|
 
 **授權費用**：企業客戶描述為「Budget Buster」，高安全能力伴隨高授權成本（The Information, 2026-06-01）。

@@ -4,7 +4,7 @@ kind: "topic"
 type: "event"
 status: "resolved（封存頁）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-12"
+last_updated: "2026-12-25"
 last_news_update: "2026-06-27"
 status_main: "resolved"
 days_since_news: 181
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-12
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-06-27
 
 > 本頁為 [[topics/ai-agent-safety]] 的原始條目封存，重點層見主頁。收：時序（2026-05-21 以前，及 2026-09-04 遷入的 2026-06）＋技術彙整（2026-05-18 以前，2026-07-01 遷入；2026-05-25～05-09 五條 2026-09-04 遷入）。
@@ -727,7 +727,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **事件分類**：本頁前一日（2026-07-20）已記錄 Nozomi Networks 加入同一 Project Glasswing 計畫協助 OT/IoT/資通物理系統安全；Horizon3.ai 為第二家已知加入該計畫的資安夥伴，非重複事件，顯示 Project Glasswing 夥伴陣容持續擴張。夥伴清單與里程碑完整維護於 [[entities/mythos]]
 - **2026-08-10 查證官方新聞稿結果**：Horizon3.ai 於 **2026-07-15** 正式加入（businesswire 發布，Horizon3.ai 官網同步），為該計畫首度納入**攻擊性安全**專長的夥伴——在此之前名單偏重超大規模雲端業者與大型資安廠商。
   - 其角色是把 Claude Mythos 用於自家防禦性工作，並以漏洞研究與安全驗證經驗協助評估 AI 辨識可利用風險的能力
-- **計畫規模（同次查證）**：Project Glasswing 於 **2026-04-07** 啟動，初始約 50 家夥伴（含 AWS、Cisco、CrowdStrike、Google、JPMorganChase、Microsoft、Nvidia、Palo Alto Networks），其後擴及 15 國以上、逾 150 個組織
+- **計畫規模（同次查證）**：Project Glasswing 於 **2026-04-07** 啟動，初始約 50 家夥伴（含 AWS、Cisco、CrowdStrike、Google、JPMorganChase、Microsoft、Nvidia、Palo Alto Networks），2026-06-02 新增約 150 個組織（15 國以上）、合計約 200 個（[Anthropic](https://www.anthropic.com/news/expanding-project-glasswing)，2026-12-25 查證）
 - **與既有條目關聯**：見下方「Nozomi Networks 加入 Project Glasswing（2026-07-20 新增）」
 
 ### TBIJ：模擬測試中 Claude 不遵從 Anthropic CEO 指令（2026-07-20 新增）

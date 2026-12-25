@@ -4,7 +4,7 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-22"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "active"
 days_since_news: 3
@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 > **最新動態**（2026-12-22）
@@ -49,7 +49,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 事故 | 狀態 | 最後動態 | 你該做的事 |
 |------|------|---------|-----------|
-| Anthropic Status 通報：credit purchase 入帳延遲，部分請求因餘額不足失敗 | 🔴 未解 | 2026-10-01，官方 Investigating，修復時間未載 | 失敗請求稍後重試；充值後先核對餘額再跑長任務 |
 | infostealer 竊 session cookie，免密碼抽乾訂閱額度 | 🔴 未解 | 2026-09-09，官方 08-30 通知已強制登出、撤銷 token、退誤扣款 | 額度莫名見底先查有無不明登入；攻擊面見 [[topics/ai-agent-safety]] |
 | 7 月帳務錯誤：南韓免費用戶收到 $16.6M 無效帳單；審計稱企業多收 $1.7M | 🔴 未解 | 2026-07-20 | 核對 7 月帳單有無異常扣款；補救方式見下方細節 |
 | HERMES.md 字串觸發靜默切 API 計費 | ⛔ 官方拒修 | 2026-04-25，官方確認為 bug 但拒絕退款 | commit 訊息避開該大寫字串；已被扣費者官方不退 |
@@ -57,13 +56,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | $200 訂閱方案用量消耗速度異常偏快 | 🔴 未解 | 2026-12-21，Issue #116550（37 則留言、👍 15），官方尚無回應 | 比對升級前後的用量消耗速率，異常時連同 `Settings > Usage` 截圖提交 issue |
 | Apple 內購升級 Max 20x 後仍被判定為 Pro 方案 | 🔴 未解 | 2026-12-17，Issue #98134（41 則留言、👍 1），官方尚無回應 | 升級後先核對 `Settings > Usage` 方案狀態是否正確，異常時保留購買憑證向客服申訴 |
 | Max 5x 續訂扣款後帳號遭停用 | 🔴 未解 | 2026-12-12，Issue #5088（192 則留言），官方仍無回應；同模式另見 #80872、#64480、#90531 | 續訂前保留付款證明；遭停用時留扣款紀錄向客服與發卡行申訴 |
+| 升級方案付款流程的 PaymentIntent 遭提前作廢，升級無法完成 | 🔴 未解 | 2026-12-04，Issue #55982，官方仍無回應 | 升級失敗時保留錯誤訊息與付款紀錄向客服申訴；先確認沒有重複扣款再重試 |
 
-**還在發生、沒進上表的**（同一排序，新的在前）：#55982 升級方案付款流程 PaymentIntent 遭提前作廢（12-04 最後動態，82 留言，延續 08-12 首次記錄，官方仍無回應）、#28537 Max 用量異常抱怨新 issue（11-29 新見，45 留言、36 👍）、#41788 Max 20 升至 2.1.89 版後 70 分鐘耗盡額度（11-28，見 [[entities/claude-code-known-issues]]）、#45390 Max 方案 1M context 誤判需加購用量（11-18，單一 issue，34 留言）、Fable 成 Max 標準模型起被誤判要先買 usage credits（#79337，10-24，07-20 起未修，單一 issue）、#56281 Max 5x 升 Max 20x 付款持續失敗（10-24 最後動態，39 留言，延續 #55266）、#16157 Max 幾乎一開工就撞上用量上限（11-26 更新至 1,501 留言、728 👍）、#6457 Max 用量異常回報（11-26 新見，122 留言，內容待查）、#38335 Max session 額度加速耗盡（09-16）、#37394 Max 觸頂過快（11-26 更新至 95 留言）；只有單一社群來源的：#62466 圖片處理失敗仍扣用量（11-02）、Reddit 用量暴增 8 倍（10-27）、Console 小數點多扣 100 倍（10-16）、成本顯示把 Haiku 5.5 算成 Opus 價（10-11）、#8327 設 API key 後組織遭停用（10-02）、Reddit Max 20x 半小時 0%→100%（08-04）、Reddit Max 升級誤購 credits（07-02）。每件見下方「事故與爭議」同日條目。
+**還在發生、沒進上表的**（同一排序，新的在前）：#28537 Max 用量異常抱怨新 issue（11-29 新見，45 留言、36 👍）、#41788 Max 20 升至 2.1.89 版後 70 分鐘耗盡額度（11-28，見 [[entities/claude-code-known-issues]]）、#45390 Max 方案 1M context 誤判需加購用量（11-18，單一 issue，34 留言）、Fable 成 Max 標準模型起被誤判要先買 usage credits（#79337，10-24，07-20 起未修，單一 issue）、#56281 Max 5x 升 Max 20x 付款持續失敗（10-24 最後動態，39 留言，延續 #55266）、#16157 Max 幾乎一開工就撞上用量上限（11-26 更新至 1,501 留言、728 👍）、#6457 Max 用量異常回報（11-26 新見，122 留言，內容待查）、#38335 Max session 額度加速耗盡（09-16）、#37394 Max 觸頂過快（11-26 更新至 95 留言）；只有單一社群來源的：#62466 圖片處理失敗仍扣用量（11-02）、Reddit 用量暴增 8 倍（10-27）、Console 小數點多扣 100 倍（10-16）、成本顯示把 Haiku 5.5 算成 Opus 價（10-11）、#8327 設 API key 後組織遭停用（10-02）、Reddit Max 20x 半小時 0%→100%（08-04）、Reddit Max 升級誤購 credits（07-02）。每件見下方「事故與爭議」同日條目。
 
 表只寫 issue 號；留言數與讚數以 [[entities/claude-code-known-issues]] 為準，下方各條目裡的數字是當日快照。
 
 %% 維運備忘：2026-12-04，#55982（82 留言）最後動態較新，依留表優先序換下 #56281（10-24 最後動態，39 留言），移入「還在發生、沒進上表的」清單 %%
 %% 維運備忘：2026-12-22，新見 #116550（12-21，37 留言）屬「其餘🔴」層最後動態較新，換下同層最舊的 #55982（12-04 最後動態），移入「還在發生、沒進上表的」清單 %%
+%% 維運備忘：2026-12-25，credits 入帳延遲（10-01）經官方狀態頁確認已解決，移出總表；空位由 #55982（12-04 最後動態）依留表優先序遞補 %%
 
 **懸置細節**
 - **$16.6M 帳務錯誤補救（2026-10-24 查證，媒體稱）**：南韓免費方案用戶 2026-07-07／08 收到約 $1.67M 與 $16.6M 兩張無效請求，未登記付款方式、無 API 用量。
@@ -170,9 +171,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **GitHub Issue #8327（121 則留言、22 個反應，2026-10-02）**：已有效訂閱 Pro／Max 的使用者設了 `ANTHROPIC_API_KEY` 後收到「Organization has been disabled」錯誤；日報未見官方回應（[GitHub #8327](https://github.com/anthropics/claude-code/issues/8327)）。
 - **與既有規則的關係**：同一個變數蓋過訂閱路徑，但現象不同——規則區那條是改走 API 計費，本則是請求被擋；機制面見 [[entities/claude-code]] 已知問題。你能先做的：改用訂閱登入時取消該環境變數。
 
-#### 🔴 2026-10-01：Anthropic Status 官方通報——credit purchase 入帳延遲，部分請求因餘額不足失敗
+#### ✅ 2026-10-01：Anthropic Status 官方通報——credit purchase 入帳延遲，部分請求因餘額不足失敗，當日已解決
 
-- **Anthropic Status（[status.claude.com/incidents/k0h22tsvnydg](https://status.claude.com/incidents/k0h22tsvnydg)，2026-10-01 16:20 UTC，Investigating）**：官方通報 Claude API 與 platform.claude.com 效能降級，credit purchase 入帳延遲，造成部分請求因餘額不足失敗；修復時間未載。
+- **Anthropic Status（[status.claude.com/incidents/k0h22tsvnydg](https://status.claude.com/incidents/k0h22tsvnydg)，Resolved，2026-12-25 查證）**：購買的 credits 入帳延遲，部分請求因餘額不足失敗；影響 Claude Console 與 Claude API。
+- **時間**：2026-10-01 16:20 UTC 開始調查、18:23 UTC 轉入監控、22:36 UTC 標記解決。
 
 #### 🔴 2026-09-21：新 GitHub Issue #37394——Max Plan 用量觸頂速度異常快，與 #16157／#38335 同類回報的第三個獨立 issue
 

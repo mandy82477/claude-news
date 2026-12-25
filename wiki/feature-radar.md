@@ -55,7 +55,7 @@
 ## ⭐ 現在值得跟的三件（最後輪替 2026-12-12）
 
 - **Claude Fable 5.2／Mythos 5.2 發布**：新旗艦雙發布，Fable 5.2 已自動成為預設模型（1M context、降價兩成）。**怎麼開始：** `/model claude-fable-5-2` 確認版本，細節見 [[entities/fable-5]]、[[entities/mythos]]。
-- **Personal Finance（beta）**：連結銀行／信用卡帳戶，用自然語言問財務問題；官方今日確認唯讀存取、不能轉帳或投資、不收廣告與代銷費用。**怎麼開始：** 進 Claude 設定開啟 Personal Finance beta 並連接帳戶，細節見 [[entities/claude-personal-finance]]。
+- **Personal Finance（beta）**：連結銀行／信用卡帳戶，用自然語言問財務問題；官方 12-04 確認唯讀存取、不能轉帳或投資、不收廣告與代銷費用。**怎麼開始：** 進 Claude 設定開啟 Personal Finance beta 並連接帳戶，細節見 [[entities/claude-personal-finance]]。
 - **Code Mode（實驗性，預設關閉）**：適合常撞額度、一次要呼叫很多工具的人；一位使用者實測省約 30%，搜程式碼則反而較貴。**怎麼開始：** 設 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1` 再開終端機 session，用 `/usage` 對照。
 
 %% 11-09 重算：候選池＝發布日距今 ≤30 天或本輪熱度/試用價值有變動者。原三件（Sonnet 5.5 09-28、Haiku 5.5 10-07、Mods 10-01）距今 33～42 天，均已出時間閘，且本輪熱度/試用價值皆未變動，不在候選池內；候選池內僅新發布的 Fable 5.2／Mythos 5.2（🔥🔥🔥🔥🔥、✅，今日發布）一項，故本節僅列 1 件，非湊滿三格。
@@ -99,7 +99,7 @@
 | **Model router**（Claude Enterprise beta，Organization settings > Models 開啟 Auto） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
 | **MCP Tasks**（Claude Managed Agents beta，async_tools 設 {"type": "enabled"}，最長 24 小時背景任務） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code `/buddy` 限時回歸**（4 月下架的終端機小生物，Pro／Max／Ultra 可用到 2027-01-03） | 2026-12-15 | 🔥🔥🔥 | ⚡ 有條件推薦 | 限時開放 |
-| **Claude Code 回應 MCP 伺服器事件**（beta，官方徵求回饋，開啟方式未載） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
+| **Claude Code 回應 MCP 伺服器事件**（beta，官方徵求回饋，設 `CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1` 開啟） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude 個人檔案與使用者名稱開放 Max**（beta，原僅 Ultra） | 2026-12-15 | 🔥 | ⏳ 觀望 | Beta |
 | **Salesforce in Claude 正式發布**（Team／Enterprise，新增 Marketing、Revenue Cloud、B2B Commerce skills） | 2026-12-15 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **請 Claude 做手機主畫面 widget**（beta，iPhone／iPad／Android，Pro／Max／Ultra） | 2026-12-14 | 🔥 | ⏳ 觀望 | Beta |

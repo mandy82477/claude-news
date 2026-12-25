@@ -3,7 +3,7 @@ page: "topics/community-skills"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 5
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-20
 
 > **dev.to 實測：AI reviewer 貴 25 倍卻比寫死規則更不準**（2026-12-20）
@@ -108,7 +108,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 作者的 QA agent 原本用 AI reviewer 驗收測試結果，一次成本 $0.133（對比固定規則 $0.005，貴 25 倍），且在 10 次本該判失敗的測試中有 7 次誤判 PASS；換成一條寫死的數值範圍規則後，10 次全部正確判定失敗。
-- **與既有模式的關係：** 補上「可靠性測試」一個「AI reviewer 當品質把關不如寫死規則」的量化對照案例——與既有「測試通過不等於功能完成」已吵出共識的方向一致，補上成本與準確度的具體數字；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」一個「AI reviewer 當品質把關不如寫死規則」的量化對照案例——與既有「測試通過不等於功能完成」已吵出共識的方向一致，補上成本與準確度的具體數字。
 - **可信度註記：** dev.to 第一手實測（依規則以內容判斷，非讚數，14 讚），附具體成本與誤判次數；測試任務的實際內容與範圍規則的寫法細節未見完整報導（細節未載）。
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實測，尚無第三方覆核）
@@ -117,7 +117,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** agnix 是 CLAUDE.md／AGENTS.md／SKILL.md／hooks／MCP 的 linter 與 LSP，附自動修復，521 星；同日 skill-validator 是 61 條附官方出處的 MIT SKILL.md linter，掃 4,000+ skill 發現 100+ 個把下載內容 pipe 進 shell，HN 30 分、2 來源。
-- **與既有模式的關係：** 補上「可靠性測試」既有單次靜態檢查（216 個 skill 觸發條件掃描、NVIDIA SkillEvaluator）之外的「常駐 linter／LSP」取向——這兩款可重複執行、附自動修復或逐條官方出處；主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」既有單次靜態檢查（216 個 skill 觸發條件掃描、NVIDIA SkillEvaluator）之外的「常駐 linter／LSP」取向——這兩款可重複執行、附自動修復或逐條官方出處。
 - **可信度註記：** agnix 僅有 GitHub Search 星數（521★），無 forks／issues／近期 commit 佐證可查，未另行查證；skill-validator 為 Hacker News 30 分、2 個來源同日報導，作者自述掃描 4,000+ skill 的結果未附第三方覆核的抽樣方法或原始清單（細節未載）。
 - **來源：** GitHub Search（agnix）；[agnix GitHub](https://github.com/agent-sh/agnix)；Hacker News（skill-validator）；[skill-validator GitHub](https://github.com/skillland-io/skill-validator)
 - **成熟度：** ⏳ 新興（本庫首次收錄兩款工具，皆單一作者／團隊發布，尚無第三方採用或覆核數據）
@@ -126,7 +126,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Kodus 維護的開源程式碼審查基準測試 Code Review Bench，把 Amazon 剛發布、主打低每 token 價格的開放權重模型 Ergo 1.0 加入測試對象，與 Claude Opus 5.5、Claude Sonnet 5 跑同一套程式碼審查任務對照；Hacker News 32 分。
-- **與既有模式的關係：** 補上「可靠性測試」（canary 失敗證據鏈、Caliper pass@k 等，[[topics/community-skills#2026-11]]）之外的「開源基準測試收錄新模型跨廠商對照」取向——既有技巧多測單一 agent／skill 正確性，本則是第三方公開框架；具體分數屬模型對照面，不在本頁覆述，主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」（canary 失敗證據鏈、Caliper pass@k 等，[[topics/community-skills#2026-11]]）之外的「開源基準測試收錄新模型跨廠商對照」取向——既有技巧多測單一 agent／skill 正確性，本則是第三方公開框架。
 - **可信度註記：** Hacker News 32 分，作者具名發文、附可查核的開源基準測試專案；每 token 成本與具體審查準確度分數的完整比較表未見報導（細節未載）。
 - **來源：** Hacker News；[原文](https://kodus.io/en/amazon-ergo-vs-claude/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊維護的開源基準測試，尚無第三方覆核）
@@ -135,7 +135,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Claude Code skill，透過反問「這段程式碼你會怎麼設計」逼使用者自己重新推導 AI 寫的程式碼背後的決策，用途是面試或工作中要解釋 AI 寫的程式碼時練習，也能用在想學習的開源 repo；GitHub Search 2,314 星。
-- **與既有模式的關係：** 補上「Skills 設計」一個「理解／複述 AI 產出」取向——既有垂直合集多教 agent 怎麼寫（[[topics/community-skills#2026-12]]），本工具反過來逼使用者說得出為什麼；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」一個「理解／複述 AI 產出」取向——既有垂直合集多教 agent 怎麼寫（[[topics/community-skills#2026-12]]），本工具反過來逼使用者說得出為什麼。
 - **可信度註記：** 僅有 GitHub Search 星數（2,314★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/EricJujianZou/rederive)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -144,7 +144,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 一套 Agent Skills，教 coding agent（相容 Claude Code、Codex、Copilot、Cursor、Gemini CLI）寫出、審查並搬移 idiomatic Rust 程式碼，附一份測試過的 clippy 設定；GitHub Search 2,220 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集（tradermonty/claude-trading-skills 交易、elementalsouls/Claude-BugHunter 抓漏等，[[topics/community-skills#2026-11]]）一個「特定語言慣用寫法／審查／搬移」專項取向；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集（tradermonty/claude-trading-skills 交易、elementalsouls/Claude-BugHunter 抓漏等，[[topics/community-skills#2026-11]]）一個「特定語言慣用寫法／審查／搬移」專項取向。
 - **可信度註記：** 僅有 GitHub Search 星數（2,220★），遠高於星數「高」門檻（≥1,000★）；forks／issues／近期 commit 佐證本次無 API 權限，未查。
 - **來源：** GitHub Search；[GitHub](https://github.com/morganlinton/BeautifulRust)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者合輯，尚無社群採用回饋數據）
@@ -153,7 +153,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 一套針對「不寫程式的專業人士」設計的 Claude Code 入門合輯，含 Skills、agent 定義與環境設定指南；GitHub Search 502 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「非技術專業人士」讀者取向（既有合集多面向開發者本身，如行銷／內容的 boraoztunc/skills，[[topics/community-skills#2026-12]]）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「非技術專業人士」讀者取向（既有合集多面向開發者本身，如行銷／內容的 boraoztunc/skills，[[topics/community-skills#2026-12]]）。
 - **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；合輯涵蓋的 Skills／agent 具體數量與個別品質未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/chrisblattman/claudeblattman)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者合輯，尚無社群採用回饋數據）
@@ -162,7 +162,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 一套語言學習用的 Skills／工具包，供 Claude Code 與其他 coding agent 使用；GitHub Search 500 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「語言學習」專項取向（既有垂直取向含交易、資安、創業等，[[topics/community-skills#2026-11]]）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集一個「語言學習」專項取向（既有垂直取向含交易、資安、創業等，[[topics/community-skills#2026-11]]）。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；套件內 Skills 的具體數量與語言學習機制未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/m98/fluent)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具包，尚無社群採用回饋數據）
@@ -171,7 +171,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Claude Code skills 合輯，涵蓋文案寫作、SEO、設計等多個用途；GitHub Search 500 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集代表技巧（tradermonty/claude-trading-skills 交易、elementalsouls/Claude-BugHunter 抓漏等，[[topics/community-skills#2026-11]]）一個「行銷／內容創作」垂直取向；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有垂直領域 skill 合集代表技巧（tradermonty/claude-trading-skills 交易、elementalsouls/Claude-BugHunter 抓漏等，[[topics/community-skills#2026-11]]）一個「行銷／內容創作」垂直取向。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；合輯內各 skill 的具體數量與個別品質未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/boraoztunc/skills)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者合輯，尚無社群採用回饋數據）
@@ -182,7 +182,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Together AI 發布開源工具 Hurdle，用於測試 Claude Code、Codex 等 coding agent 的表現，供開發者評估或 benchmark 自己的 agent 工作流穩定性。
-- **與既有模式的關係：** 補上「可靠性測試」一個「具名業者發布通用 agent 測試工具」取向——既有代表技巧多是個人作者單點量測，本則為已知 AI 業者發布的通用測試工具；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」一個「具名業者發布通用 agent 測試工具」取向——既有代表技巧多是個人作者單點量測，本則為已知 AI 業者發布的通用測試工具。
 - **可信度註記：** 原始互動數為 0，惟 eWeek 等至少 2 個獨立來源同日報導，非單一轉載；工具具體測試方法與涵蓋範圍未見報導（細節未載）。
 - **來源：** Google News／eWeek；[報導連結](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQUJZcXotbDFFTGtSWFZOMzFVcGRqNElqaER6cHVvSWR4blpBNmduSlV5UXUwd2VXY0tLUUVfbjF3MWVNVUhlNjVTZldTYVRSeXdMaE5WWlNjRjRvTC1YQURaYU5mclZzWWFMZ0dNZXVGQm9NYmpYR3owd2pabmhkZTI1RlBYeGd3?oc=5)
 - **成熟度：** ⏳ 新興（本庫首次收錄，業者剛發布，尚無採用回饋數據）
@@ -195,7 +195,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
   - aiskillstore/marketplace：主打「安全審核過」的 Claude／Codex／Claude Code skill 市集，一鍵安裝（500★）
   - microsoft/skills-for-copilot-studio：微軟官方釋出，用 YAML 建構 Copilot Studio agent 的 skill，含結構驗證與範本，相容 Claude Code 等多款工具（500★）
   - 同日另有一份教人用商業虛擬信用卡修復 Claude 3.7 被拒的教學文件衝到 113 星，使用前應先確認是否牴觸服務條款，未單獨收錄為節點
-- **與既有模式的關係：** 補上「Skills 設計」一個「skill 市集／目錄站同日批量湧現」訊號——三個 500★ 倉庫同一時間點同步達標，疑似批次快照效應，非單一工具採用熱度；主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」一個「skill 市集／目錄站同日批量湧現」訊號——三個 500★ 倉庫同一時間點同步達標，疑似批次快照效應，非單一工具採用熱度。
 - **可信度註記：** 四者僅有 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證；三個 500★ 倉庫同一時間點（19:43 UTC）同步達標，疑似批次快照效應，真實熱度未能進一步驗證。
 - **來源：** GitHub Search；[cc-thingz](https://github.com/umputun/cc-thingz)（500★）、[aiskillstore/marketplace](https://github.com/aiskillstore/marketplace)（500★）、[skills-for-copilot-studio](https://github.com/microsoft/skills-for-copilot-studio)（500★）
 - **成熟度：** ⏳ 新興（本庫首次收錄，三者皆為市集／目錄型 skill 收藏而非單一可複用技巧，尚無第三方採用回饋數據）
@@ -204,7 +204,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** `fast-anything go --agent claude -- <跑程式>` 一條指令跑完迴圈：側寫找出耗時函式，讓 agent 把它搬成 Rust crate，重放最多 500 筆真實呼叫＋生成邊界案例，數值與錯誤對得上才啟用該版本。
-- **與既有模式的關係：** 補上「可靠性測試」一個「啟用前先重放真實呼叫＋生成邊界案例證明行為一致」取向——既有代表技巧測的是測試本身的失敗原因，本則測的是 agent 改寫的程式碼是否真的行為等價，也呼應「規格驅動開發」（先產出一份 TASK.md 規格再讓 agent 實作）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」一個「啟用前先重放真實呼叫＋生成邊界案例證明行為一致」取向——既有代表技巧測的是測試本身的失敗原因，本則測的是 agent 改寫的程式碼是否真的行為等價，也呼應「規格驅動開發」（先產出一份 TASK.md 規格再讓 agent 實作）。
 - **可信度註記：** Hacker News 136 分＋GitHub Search，共 2 來源，非單憑星數；`git clone` 查核 CHANGELOG 列 0.6.1–0.7.0 多版演進、多位具名外部貢獻者與對應 issue，非單日灌水；14×–116× 加速數字為作者自測，非本站複現。
 - **來源：** Hacker News ＋HN Repo Bridge；[GitHub](https://github.com/EL4CTEO/fast-anything)
 - **成熟度：** ⚡ 活躍（多版本演進、有外部貢獻者與對應 issue，惟加速數字僅作者單方量測）
@@ -213,7 +213,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 作者在獨立於真實專案的拋棄式 fixture 裡，同時放 AGENTS.md、CLAUDE.md 與一個 Skill 三份互相衝突的指示，用真實 headless `claude -p` 跑一系列對照實驗；結果顯示即使沒有明確叫用該 Skill，它仍蓋過 CLAUDE.md 與 AGENTS.md 的指示——不是憑印象猜測，是跑出來的對照結果。
-- **與既有模式的關係：** 補上「可靠性測試」一個「規則優先序實測」取向——既有代表技巧（canary 證據鏈、requirement failure／test coupling 判讀框架）測的是程式碼或測試本身對不對，本則測的是 agent 到底聽哪一份指示，也呼應「CLAUDE.md 管理」；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」一個「規則優先序實測」取向——既有代表技巧（canary 證據鏈、requirement failure／test coupling 判讀框架）測的是程式碼或測試本身對不對，本則測的是 agent 到底聽哪一份指示，也呼應「CLAUDE.md 管理」。
 - **可信度註記：** dev.to 僅 4 讚，依本類別「內容判斷、不看讚數」規則收錄——內容為可複現的第一手對照實驗（拋棄式 fixture＋真實 `claude -p` 呼叫），非 SEO 彙整文；具體觸發路徑與 Skill 內容細節未見完整引述（細節未載）。
 - **來源：** dev.to／#claudecode；[原文](https://dev.to/enjoy_kumawat/a-skill-i-never-invoked-overruled-my-claudemd-anyway-144c)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實驗，未見第三方複現）
@@ -222,7 +222,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 聚焦抓漏（bug hunting）與外部紅隊工作的 Claude Code skill 合集，含 82 個 skill、15 個斜線指令，整理跨 24 類核心漏洞的 681 個已揭露報告範式，另含企業身分與基礎設施攻擊矩陣。
-- **與既有模式的關係：** 補上「Skills 設計」一個「攻擊性安全研究垂直領域 skill 庫」取向——既有做法多是生產力或創作領域封裝，本則延伸到紅隊／抓漏場景；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」一個「攻擊性安全研究垂直領域 skill 庫」取向——既有做法多是生產力或創作領域封裝，本則延伸到紅隊／抓漏場景。
 - **可信度註記：** 星速偵測收錄（近 2 天 +3,372 星，約 1,686 星/日），累積 15,587 星，無 forks／issues／近期 commit 佐證可查，未另行查證；82 個 skill 與 681 個報告範式的具體清單未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/elementalsouls/Claude-BugHunter)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，星速異常偏高，尚無第三方採用或複現數據）
@@ -231,7 +231,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 把一篇文章或一支影片（抖音、B 站、YouTube 先轉逐字稿）一鍵轉成小紅書圖文、雜誌長圖、公眾號排版與 AI 配音口播短影音，21 套主題可選，產出前自動驗收，零 npm 依賴。
-- **與既有模式的關係：** 補上「Skills 設計」一個「內容再製＋自動驗收」取向——既有地雷多指出品質量測仍靠人工或第三方工具（SkillEvaluator 等，[[topics/community-skills#2026-11]]），本則把「產出前自動驗收」做進 skill 本體；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」一個「內容再製＋自動驗收」取向——既有地雷多指出品質量測仍靠人工或第三方工具（SkillEvaluator 等，[[topics/community-skills#2026-11]]），本則把「產出前自動驗收」做進 skill 本體。
 - **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證；21 套主題清單與「自動驗收」具體判準未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/threerocks/article2media)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -240,7 +240,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** NVIDIA 發布的多層級框架，評估 AI agent skills 與 plugins 品質：品質門檻、安全掃描、harness 相容性檢查、語意重疊偵測、合成評測資料集生成，以及量測 skill 對 agent 實際行為影響的 live agent evaluation；附可重用 CI 範本；GitHub Search 4,067 星。
-- **與既有模式的關係：** 補上「可靠性測試」既有代表技巧（0xnyn/canary 的失敗證據鏈等，[[topics/community-skills#2026-11]]）一個「skill 本身品質怎麼評」的上游取向——既有做法多驗證單次執行結果，本則在 skill 安裝前就篩掉低品質或重疊的 skill；大廠具名發布，非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」既有代表技巧（0xnyn/canary 的失敗證據鏈等，[[topics/community-skills#2026-11]]）一個「skill 本身品質怎麼評」的上游取向——既有做法多驗證單次執行結果，本則在 skill 安裝前就篩掉低品質或重疊的 skill；大廠具名發布。
 - **可信度註記：** 星速偵測收錄（近 2 天 +774 星，約 387 星/日），無 forks／issues／近期 commit 佐證可查，未另行查證；來源方為 NVIDIA 官方帳號。
 - **來源：** GitHub Search；[GitHub](https://github.com/NVIDIA/SkillEvaluator)
 - **成熟度：** ⏳ 新興（本庫首次收錄，星速偏高，尚無第三方採用或複現數據）
@@ -251,7 +251,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 - **核心模式：**
   - AbubakrChan/product-launch-motion：Claude Code skill，從程式碼產出 Dribbble 等級商品發佈影片——單一形狀不剪接、彈簧動畫、游標驅動每個變化、節拍同步音效、60fps 動態模糊；v2 建議搭配 Claude Opus 5.5；505 星。
   - win4r/video-director：Claude skill，專責指導、建置與驗證「程式碼渲染影片」（HTML/Canvas → MP4）：原則、關卡式流程（gated workflow）、QA script 與 evals；503 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有 code-rendered 影片做法（[[topics/community-skills#2026-10]]）兩個新取向：product-launch-motion 把產出規格寫死進 skill；video-director 把驗證步驟獨立成技能本體；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有 code-rendered 影片做法（[[topics/community-skills#2026-10]]）兩個新取向：product-launch-motion 把產出規格寫死進 skill；video-director 把驗證步驟獨立成技能本體。
 - **可信度註記：** 兩者皆僅有 GitHub Search 星數（505★／503★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體 QA script／evals 內容未見報導（細節未載）。
 - **來源：** GitHub Search；[product-launch-motion](https://github.com/AbubakrChan/product-launch-motion)（505★）、[video-director](https://github.com/win4r/video-director)（503★）
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -260,7 +260,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 專為 Claude Code 寫的端對端測試打造的 QA harness，測試失敗時附上螢幕錄影、console log、network HAR 與 Playwright trace 的完整證據鏈；GitHub Search 500 星。
-- **與既有模式的關係：** 補上「可靠性測試」既有代表技巧（Caliper pass@k 量測、Skill Linter 等，[[topics/community-skills#2026-11]]）一個「失敗證據鏈」取向——既有做法多判斷失敗原因或量化分數，本則補齊失敗當下可重現的完整證據；主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」既有代表技巧（Caliper pass@k 量測、Skill Linter 等，[[topics/community-skills#2026-11]]）一個「失敗證據鏈」取向——既有做法多判斷失敗原因或量化分數，本則補齊失敗當下可重現的完整證據。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/0xnyn/canary)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -269,7 +269,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 針對股票／交易投資者的 Claude Code skills 合集：市場分析、技術圖表、經濟日曆、篩股器與交易策略開發；近 8 天新增約 1,647 星（約 206 星/日），GitHub Search 5,324 星。
-- **與既有模式的關係：** 屬垂直領域 Skills 合集，與資安、SEO 等職能 skills 合集同屬「整套流程包成 skill」做法，換成交易領域；垂直合集不進模式概覽表，主線填 —。
+- **與既有模式的關係：** 屬垂直領域 Skills 合集，與資安、SEO 等職能 skills 合集同屬「整套流程包成 skill」做法，換成交易領域。
 - **可信度註記：** 星速異常（8 天 +1,647 星）；`git clone` 查核 commit 記錄，11-14／11-15 有 tradermonty、narutomanchester、Saim Shafique 等多位不同帳號提交並合併 PR，非單一帳號灌水；forks／issues 無 API 權限，未查。
 - **來源：** GitHub Search；[GitHub](https://github.com/tradermonty/claude-trading-skills)
 - **成熟度：** ⏳ 新興（本庫首次收錄，多名貢獻者持續開發，尚無第三方量化採用數據）
@@ -278,7 +278,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 零基礎入門 AI Agent 教程，同時是一個能在本機執行的 agent：讀寫檔案、執行指令、MCP、長期記憶，附網頁端顯示每一步；從 100 行最小循環開始逐課疊加能力，最後拆解 Claude Code、Codex 等主流 agent 的實作方式；GitHub Search 517 星。
-- **與既有模式的關係：** 屬課程／教材類資源盤點，與 09-30 decodingai-magazine/building-a-coding-agent-from-scratch-course、09-24 Callous-0923/agent-study 同屬「從零打造 agent」教學課程，差異是本則附可執行的最小 agent 本體；課程型資源不進模式概覽表，主線填 —。
+- **與既有模式的關係：** 屬課程／教材類資源盤點，與 09-30 decodingai-magazine/building-a-coding-agent-from-scratch-course、09-24 Callous-0923/agent-study 同屬「從零打造 agent」教學課程，差異是本則附可執行的最小 agent 本體。
 - **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/aa1143/NamiAgent)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者教材與工具，尚無社群採用回饋數據）
@@ -287,7 +287,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** AgentSkillsHub（agentskillshub.top）彙整開源 Claude skills、MCP 伺服器與 AI agent 工具，依安全等級分類，每 8 小時刷新；GitHub Search 502 星。
-- **與既有模式的關係：** 屬策展型資源清單，與同作者 10-10 已收錄的 zhuyansen/awesome-claude-video-skills（[[topics/community-skills#2026-10]]）同屬「安全評級＋分類目錄」做法，擴大到全品類 skills／MCP／工具；清單彙整不進模式概覽表，主線填 —。
+- **與既有模式的關係：** 屬策展型資源清單，與同作者 10-10 已收錄的 zhuyansen/awesome-claude-video-skills（[[topics/community-skills#2026-10]]）同屬「安全評級＋分類目錄」做法，擴大到全品類 skills／MCP／工具。
 - **可信度註記：** 僅有 GitHub Search 星數（502★），無 forks／issues／近期 commit 佐證可查，未另行查證；安全評級由該站自評，未經本庫查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/zhuyansen/agent-skills-hub)
 - **成熟度：** ⏳ 新興（本庫首次收錄，策展型資源站，尚無社群採用回饋數據）
@@ -296,7 +296,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Jane Street 公開的 agent skills 集合；GitHub 描述僅「Agent skills」（細節未載）。
-- **與既有模式的關係：** 補上「Skills 設計」一個「具名金融業者公開自家 skills」的案例，與既有收藏型條目（obsidian-skills 等，[[topics/community-skills#2026-11]]）並列；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」一個「具名金融業者公開自家 skills」的案例，與既有收藏型條目（obsidian-skills 等，[[topics/community-skills#2026-11]]）並列。
 - **可信度註記：** 星速偵測：近 2 天 +4,049 星（約 2,024 星/日）；GitHub 查證日 2026-11-14：8,143 星、526 forks、9 個 open issues、2026-11-03 建立並 push 後無更新；skill 內容未讀，採用回饋未見。
 - **來源：** GitHub Search；[GitHub](https://github.com/janestreet/agent_skills)
 - **成熟度：** ⏳ 新興（本庫首次收錄，星數成長快但尚無採用回饋）
@@ -307,7 +307,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 - **核心模式：**
   - obsidianmd/obsidian-skills：教 agent 使用 Obsidian CLI 與 Markdown、Bases、JSON Canvas 等開放格式（51,669★，2026-01 出生，本庫首次收錄）
   - phuryn/product-engineering：44 個 skill，作者自述取自三個上線產品，流程為決定做什麼、用 Claude Code 或 Codex 實作、由第二個模型審查、發布（523★）
-- **與既有模式的關係：** 補上「Skills 設計」兩種收藏形態：obsidian-skills 是單一工具格式的 skill 包，product-engineering 是把產品開發各階段串成一組 skill，並把「第二個模型審查」寫進流程；主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」兩種收藏形態：obsidian-skills 是單一工具格式的 skill 包，product-engineering 是把產品開發各階段串成一組 skill，並把「第二個模型審查」寫進流程。
 - **可信度註記：** 查證日 2026-11-14（GitHub API）：obsidian-skills 52,238 星、3,713 forks、2 個 open issues、最近 push 2026-11-11。
   - product-engineering 568 星、75 forks、0 個 open issues、最近 push 2026-11-11、建立於 2026-10-29。
   - 兩者 forks 皆達星數約 1/10，但 product-engineering 無 issue 往來；「取自三個上線產品」為作者自述，未驗證。
@@ -321,7 +321,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
   - elvarofficial/teardown：Claude Code skill 把任何機器轉成可拆解檢視的 3D 模擬器（1,869★）
   - XiaoyeCodes/code-animation-prompts：封裝 341 種程式碼動畫風格提示詞、196 張參考靜態畫面與離線挑選器，做成可一鍵匯入的 Claude Code／Codex skill，支援 HTML 影片渲染（517★）
   - ceorkm/mobile-app-ui-design：專為 Claude Code 設計的行動應用 UI／UX 設計 skill（501★）
-- **與既有模式的關係：** 補上「Skills 設計」三個新垂直：teardown 補教學／產品拆解展示一類 3D 視覺化技能；code-animation-prompts 補技術內容／教學影片的程式碼動畫提示詞庫；mobile-app-ui-design 補行動應用介面設計稿產出；主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」三個新垂直：teardown 補教學／產品拆解展示一類 3D 視覺化技能；code-animation-prompts 補技術內容／教學影片的程式碼動畫提示詞庫；mobile-app-ui-design 補行動應用介面設計稿產出。
 - **可信度註記：** 三者僅有 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[teardown](https://github.com/elvarofficial/teardown)（1,869★）、[code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts)（517★）、[mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design)（501★）
 - **成熟度：** ⏳ 新興（三者皆本庫首次收錄，單一作者或小團隊工具，尚無社群採用回饋數據）
@@ -330,7 +330,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 作者原本靠強迫 Claude 呼叫一個不存在的工具來取得結構化輸出，Opus 5.5 不再配合這招，修法是放棄這個技巧，改用別的方式取得結構化輸出。
-- **與既有模式的關係：** 補上「可靠性測試」一個反例：舊的 structured-output 變通技巧隨模型版本升級靜默失效，與既有「公開 skill 觸發寫法不可靠」「skill 品質量得出來但只有個案」同屬「做法會隨版本或環境悄悄失效」一類；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「可靠性測試」一個反例：舊的 structured-output 變通技巧隨模型版本升級靜默失效，與既有「公開 skill 觸發寫法不可靠」「skill 品質量得出來但只有個案」同屬「做法會隨版本或環境悄悄失效」一類。
 - **可信度註記：** dev.to 單一作者第一手實作，按讚數為 0（dev.to 讚數不可信，依內容判讀收錄），未見其他來源覆核。
 - **來源：** dev.to；[原文](https://dev.to/phpboyscout/the-model-that-wouldnt-be-forced-16nc)
 - **成熟度：** ⏳ 新興（單一作者案例，尚無第三方驗證此失效普遍性）
@@ -339,7 +339,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Claude Code skill，串接瀏覽器與終端自動化產出產品示範影片，附專業配音與多語字幕；作者自述開發新產品時常把精力全放在打造功能本身，行銷、教學文件與示範影片這類推廣素材反而長期被忽略，此 skill 補上這塊。
-- **與既有模式的關係：** 補上「Skills 設計」一個「產品推廣／示範影片生成」取向——既有做法多聚焦程式碼、UI 或文件類技能，本則首次把 skill 用在產品發布後的行銷素材產出；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」一個「產品推廣／示範影片生成」取向——既有做法多聚焦程式碼、UI 或文件類技能，本則首次把 skill 用在產品發布後的行銷素材產出。
 - **可信度註記：** Hacker News ＋ HN Repo Bridge 兩個來源合計 113 分，互動量達中等實測水準；具體配音與字幕品質未見第三方驗證。
 - **來源：** Hacker News ＋ HN Repo Bridge；[GitHub](https://github.com/aaitor/skill-video-studio)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -351,7 +351,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
   - patch-gg/pixelfx：244 種像素藝術特效各自為一小段程式碼，並附 Claude Code skill，讓使用者依現有特效的程式慣例自製新特效（2,351★）
   - jnMetaCode/ai-shortfilm-prompts：Claude Code Skill 把任意想法轉成 Sora／Kling／Veo／Seedance 可直接使用的電影化分鏡提示詞，21 種類型模板、五階段結構，並附 eval 測試（506★）
   - managedcode/dotnet-skills：目前最大型的 .NET 專屬技能收藏之一，提供目錄、CLI 與編排 agent，同時相容 Codex、Claude Code、GitHub Copilot、Gemini、Junie（500★）
-- **與既有模式的關係：** 補上「Skills 設計」三個新取向：pixelfx 為像素藝術生成＋依慣例自製新效果；ai-shortfilm-prompts 補影片／動態設計垂直，走 eval 測試過的結構化分鏡提示詞；dotnet-skills 補單一垂直領域技能合集一個「目錄＋CLI＋跨工具編排」規模；主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」三個新取向：pixelfx 為像素藝術生成＋依慣例自製新效果；ai-shortfilm-prompts 補影片／動態設計垂直，走 eval 測試過的結構化分鏡提示詞；dotnet-skills 補單一垂直領域技能合集一個「目錄＋CLI＋跨工具編排」規模。
 - **可信度註記：** 三者僅有 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[pixelfx](https://github.com/patch-gg/pixelfx)（2,351★）、[ai-shortfilm-prompts](https://github.com/jnMetaCode/ai-shortfilm-prompts)（506★）、[dotnet-skills](https://github.com/managedcode/dotnet-skills)（500★）
 - **成熟度：** ⏳ 新興（三者皆本庫首次收錄，單一作者或小團隊工具，尚無社群採用回饋數據）
@@ -362,7 +362,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Claude Code skill：綜合 OpenStreetMap 地理幾何、海拔天際線比對、衛星影像與街景等多種證據來源判斷一張照片的拍攝地點，並展示完整推理過程；相容 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、GitHub Copilot 六款工具。
-- **與既有模式的關係：** 「Skills 設計」類別首次出現「多來源證據交叉比對＋展示推理過程」取向的代表技巧，與既有視覺品味校正類（tastemaker、taste-skill）用途與方法皆不同，不合併；主線填 —。
+- **與既有模式的關係：** 「Skills 設計」類別首次出現「多來源證據交叉比對＋展示推理過程」取向的代表技巧，與既有視覺品味校正類（tastemaker、taste-skill）用途與方法皆不同。 %% 歸類：方法不同，暫不合併為一列 %%
 - **可信度註記：** 持續追蹤一個月的星數軌跡（502★→4408★，2026-09-28～2026-10-28），非單日暴增；仍無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/Oldcircle/geo-sleuth)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -371,7 +371,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Claude Code skill，讓 AI 產出的 UI 設計依據真實參考圖片與一份持久保存的「每位開發者個人品味檔案」校正，取代泛用的 AI 風格預設樣板。
-- **與既有模式的關係：** 與 10-14 的 Leonxlnx/taste-skill、oil-oil/oil-ui 同屬「Skills 設計」的「視覺品味／防 AI 樣板感」取向，差異在依據「參考圖＋per-developer 持久品味檔案」校正，方法不同暫不合併；主線填 —。
+- **與既有模式的關係：** 與 10-14 的 Leonxlnx/taste-skill、oil-oil/oil-ui 同屬「Skills 設計」的「視覺品味／防 AI 樣板感」取向，差異在依據「參考圖＋per-developer 持久品味檔案」校正。 %% 歸類：方法不同，暫不合併為一列 %%
 - **可信度註記：** GitHub Search 500 星，無 forks／issues／近期 commit 佐證可查；星數未見異常增長，暫依現有數字收錄。
 - **來源：** GitHub Search；[GitHub](https://github.com/codeswithroh/tastemaker)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -380,7 +380,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 作者用 Claude Code（Opus 5.5）依 FastAPI 官方 OpenTelemetry 功能文件、範例與公開介面規格重建該功能，提出一套判讀方法：agent 測試失敗時，先區分是「需求本身沒做到」（requirement failure）還是「測試寫得太綁死實作細節」（test coupling），避免被測試失敗訊息誤導排查方向。
-- **與既有模式的關係：** 本頁「可靠性測試」類別自 07-12（Caliper pass@k 指標測試、Skill Linter）之後首次出現新代表技巧，聚焦先前未覆蓋的子問題——「測試失敗時怎麼判斷真失敗」；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 本頁「可靠性測試」類別自 07-12（Caliper pass@k 指標測試、Skill Linter）之後首次出現新代表技巧，聚焦先前未覆蓋的子問題——「測試失敗時怎麼判斷真失敗」。
 - **可信度註記：** Reddit r/ClaudeCode（0 留言，無「週熱門」標記，score 不可信；單一貼文，惟屬具體第一手測試方法論與可複用的判讀框架，依內容判斷收錄）。
 - **來源：** 「How I separated requirement failures from test coupling in a Claude Code run」— Reddit r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xg24ji/how_i_separated_requirement_failures_from_test/)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者方法論，尚無第二方重現）
@@ -389,7 +389,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 22 個生產等級 Claude Code Skills 合集，供資安專業人員使用，涵蓋攻擊性安全、防禦操作、逆向工程、威脅狩獵與情報、紫隊演練、CSOC 自動化、AI/LLM 安全、行動裝置、OT/ICS、GRC 與軟體供應鏈安全；GitHub Search 503 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（drawio-skill、geo-score 等多為單一用途 skill）一個「單一垂直領域（資安）22 個 skill 整批合集」的規模取向；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（drawio-skill、geo-score 等多為單一用途 skill）一個「單一垂直領域（資安）22 個 skill 整批合集」的規模取向。
 - **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -398,7 +398,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Production-ready React Native 樣板（Expo SDK 58、React 19.3、Expo Router、Redux Toolkit、TypeScript、Maestro E2E），內建 AGENTS.md 規則與 skills，同時相容 Claude Code、Codex、Cursor；GitHub Search 520 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（mxyhi/ok-skills、kharmanskyi/open-steps 等多工具相容範本集）一個「專案樣板內建 agent 規則」取向——既有做法多是獨立發布的 skill／範本合輯，本則改把 AGENTS.md 規則與 skills 直接內嵌進可直接起案的 app 樣板；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（mxyhi/ok-skills、kharmanskyi/open-steps 等多工具相容範本集）一個「專案樣板內建 agent 規則」取向——既有做法多是獨立發布的 skill／範本合輯，本則改把 AGENTS.md 規則與 skills 直接內嵌進可直接起案的 app 樣板。
 - **可信度註記：** 僅有 GitHub Search 星數（520★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體規則內容未見細節，僅標題與簡短描述可用。
 - **來源：** GitHub Search；[GitHub](https://github.com/wataru-maeda/react-native-boilerplate)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -407,7 +407,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Claude Code／Codex 用的 UI 設計與重建 skill：輸入截圖，由 skill 出設計稿並還原成可用頁面程式碼（screenshot to code）；GitHub Search 506 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有 UI／前端視覺取向（oil-oil/oil-ui、taste-skill）第三個方向，從截圖直接重建頁面；同作者稍早已有 oil-ui（2026-10-14），機制不同暫不合併；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有 UI／前端視覺取向（oil-oil/oil-ui、taste-skill）第三個方向，從截圖直接重建頁面；同作者稍早已有 oil-ui（2026-10-14），機制不同。 %% 歸類：方法不同，暫不合併為一列 %%
 - **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/oil-oil/draw-ui)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -416,7 +416,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 整理給 Codex、Claude Code、Cursor、OpenClaw 等相容 SKILL.md 格式工具共用的編碼代理技能與 AGENTS.md 範本集；GitHub Search 累積 500 星。
-- **與既有模式的關係：** 補上「Skills 設計」一個「跨工具共用技能與 AGENTS.md 範本」取向——既有代表技巧多鎖定單一垂直領域（SEO、圖表、學術審稿等），本則走通用範本集、強調跨 Codex／Cursor／OpenClaw 相容；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」一個「跨工具共用技能與 AGENTS.md 範本」取向——既有代表技巧多鎖定單一垂直領域（SEO、圖表、學術審稿等），本則走通用範本集、強調跨 Codex／Cursor／OpenClaw 相容。
 - **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/mxyhi/ok-skills)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -434,7 +434,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 從一份簡短 JSON 規格產生動畫、可互動探索的圖表，供 Claude 與其他 coding agent 使用；GitHub Search 515 星。
-- **與既有模式的關係：** 補上「Skills 設計」的「圖表規格語言」取向，與 reladraw、drawio-skill 同屬圖表類，但走「JSON 規格＋動畫可互動探索」而非靜態 draw.io；原始描述簡略，分類暫依最接近者歸入，週更時可再判；與 codebase 規模無關，主線暫填 —。
+- **與既有模式的關係：** 補上「Skills 設計」的「圖表規格語言」取向，與 reladraw、drawio-skill 同屬圖表類，但走「JSON 規格＋動畫可互動探索」而非靜態 draw.io；原始描述簡略。 %% 歸類：暫依最接近者歸入，週更時可再判 %%
 - **可信度註記：** 原始描述僅一句話可用，依日報段落判讀；僅取得 GitHub Search 星數（515★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/Aryanutkarsh/SeeCode)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -443,7 +443,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Agent skill 讓 coding agent 產出網頁前先建立藝術指導（art direction）、比對參考圖片，再用瀏覽器實際檢視渲染結果，取代直接生成「一看就是 AI 做的」泛用頁面樣式；GitHub Search 96,073 星（存量盤點，2026-02-19 建倉，本庫首次收錄）。
-- **與既有模式的關係：** 為「Skills 設計」補上「視覺品味／防 AI 樣板感」取向，與同日 oil-oil/oil-ui（見下）同鎖定 UI／前端視覺，差異在本則走「藝術指導＋參考圖比對＋瀏覽器自檢」，oil-ui 走「多方案並排比較＋截圖細修」，方法不同暫不合併；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 為「Skills 設計」補上「視覺品味／防 AI 樣板感」取向，與同日 oil-oil/oil-ui（見下）同鎖定 UI／前端視覺，差異在本則走「藝術指導＋參考圖比對＋瀏覽器自檢」，oil-ui 走「多方案並排比較＋截圖細修」。 %% 歸類：方法不同，暫不合併為一列 %%
 - **可信度註記：** 經查 forks 6,535（約星數 6.8%，接近 1/10 健康區間），倉庫今日仍有 push 活動，非純刷星空殼；open issues 為 0，無法排除低活躍度。
 - **來源：** GitHub Search；[GitHub](https://github.com/Leonxlnx/taste-skill)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -452,7 +452,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** UI 設計 skill，給 Claude Code、Codex 等 coding agent 用：先產生多個風格迥異的設計方向，再並排比較，最後依實際截圖反覆細修；GitHub Search 1,466 星。
-- **與既有模式的關係：** 與上則 Leonxlnx/taste-skill 同屬「Skills 設計」補上的 UI／前端視覺取向，差異見上；兩套機制不同，暫不合併為一列（推論：此垂直細分可能持續出現多個競品）；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 與上則 Leonxlnx/taste-skill 同屬「Skills 設計」補上的 UI／前端視覺取向，差異見上；兩套機制不同；此垂直細分可能持續出現多個競品（推論）。 %% 歸類：方法不同，暫不合併為一列 %%
 - **可信度註記：** forks 僅 79（約星數 5.4%，低於 1/10 健康區間），但 2026-09-30 建倉、10-14 已破千星成長快速，倉庫今日仍有 push 活動；單一訊號不足判定造假，列為需留意的星數成長速度。
 - **來源：** GitHub Search；[GitHub](https://github.com/oil-oil/oil-ui)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -461,7 +461,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 一組 Claude Code skills，供學術研究論文審查流程使用，由作者 Claes Bäckman 開發；GitHub Search 500 星。
-- **與既有模式的關係：** 為「Skills 設計」再補一個垂直領域——學術研究審查，與既有創業商業（emotixco/claude-skills-founder）、金融分析（RKiding/Awesome-finance-skills）等領域垂直合集同類，服務對象換成學術審稿；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 為「Skills 設計」再補一個垂直領域——學術研究審查，與既有創業商業（emotixco/claude-skills-founder）、金融分析（RKiding/Awesome-finance-skills）等領域垂直合集同類，服務對象換成學術審稿。
 - **可信度註記：** 經查 forks 93（約星數 18.6%，高於 1/10 健康區間），倉庫今日仍有 push 活動。
 - **來源：** GitHub Search；[GitHub](https://github.com/claesbackman/AI-research-feedback)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -470,7 +470,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 開源 AI 驅動 QA／QE 平台，設計給 coding agent 使用（與 Claude Code 搭配最佳），內建一組專職 agent 與 skill，支援產品 SDLC 各階段的測試活動；基於作者先前的 Agentic QE Framework；GitHub Search 500 星、100 forks、74 個開放 issue。
-- **與既有模式的關係：** 為「可靠性測試」補上「多 agent 測試艦隊」取向——既有該類別做法多是單一 linter／pass@k 量測工具（Caliper、Skill Linter），本則把測試活動拆給多個專職 agent 執行；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 為「可靠性測試」補上「多 agent 測試艦隊」取向——既有該類別做法多是單一 linter／pass@k 量測工具（Caliper、Skill Linter），本則把測試活動拆給多個專職 agent 執行。
 - **可信度註記：** forks/星數比約 20%（100/500），74 個開放 issue 顯示有真實使用者互動，非純刷星空殼。
 - **來源：** GitHub Search；[GitHub](https://github.com/proffesor-for-testing/agentic-qe)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，有真實 issue 互動但尚無社群採用回饋數據）
@@ -479,7 +479,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** Agent skill，用來產生高質感、滾動視差（scroll-driven）的沉浸式網站，相容 Claude Code、Codex 等 coding agent，同時提供 Claude Code plugin 版本；GitHub Search 3,027 星，24 小時內衝上榜，為本輪社群條目星數成長最快者。
-- **與既有模式的關係：** 為「Skills 設計」補上「網站視覺設計」這個垂直領域——既有做法多鎖定知識框架化、創業商業產出或程式碼品質，本則把 skill 的服務對象換成前端視覺／動效設計；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 為「Skills 設計」補上「網站視覺設計」這個垂直領域——既有做法多鎖定知識框架化、創業商業產出或程式碼品質，本則把 skill 的服務對象換成前端視覺／動效設計。
 - **可信度註記：** 僅有 GitHub Search 星數（3,027★），24 小時內暴衝，無 forks／issues／近期 commit 佐證可查，未另行查證，列為需留意的星數異常訊號。
 - **來源：** GitHub Search；[GitHub](https://github.com/nateherkai/scroll-craft)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -488,7 +488,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 在使用者自己機器上跑的 motion design studio，由 Claude 逐步驟產出影片，每個階段都需使用者核准才進入下一步；需自備 Claude Code 或 API key；GitHub Search 516 星。
-- **與既有模式的關係：** 為「Skills 設計」補上「影片／動態設計」垂直領域，並帶一個新機制——逐階段人工核准（而非一次性生成）；既有做法（知識框架化、商業產出、程式碼品質等）多是一次性或連續執行，本則把人類核准點嵌進多階段生成流程；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 為「Skills 設計」補上「影片／動態設計」垂直領域，並帶一個新機制——逐階段人工核准（而非一次性生成）；既有做法（知識框架化、商業產出、程式碼品質等）多是一次性或連續執行，本則把人類核准點嵌進多階段生成流程。
 - **可信度註記：** 僅有 GitHub Search 星數（516★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/GTKottman/mortiflix-oss)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
@@ -497,7 +497,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 彙整讓 Claude Code、Codex 等 coding agent 製作影片的開源 skills／工具包，依類型分類收錄 180 個 repo，每個附安全評級，提供中英雙語；GitHub Search 525 星。
-- **與既有模式的關係：** 屬策展型資源清單，與既有「課程／教材類資源盤點」同類，但聚焦「影片生成」skill 生態而非教學課程；本則為清單彙整、非單一工具，不進模式概覽表；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 屬策展型資源清單，與既有「課程／教材類資源盤點」同類，但聚焦「影片生成」skill 生態而非教學課程；本則為清單彙整、非單一工具。 %% 歸類：不進模式概覽表 %%
 - **可信度註記：** 僅有 GitHub Search 星數（525★），無 forks／issues／近期 commit 佐證可查，未另行查證；清單安全評級由該 repo 作者自評，未經本庫查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/zhuyansen/awesome-claude-video-skills)
 - **成熟度：** ⏳ 新興（本庫首次收錄，策展型資源清單，尚無社群採用回饋數據）
@@ -506,7 +506,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 一套 Claude Code skills，鎖定創業者族群，從終端機直接產出產品簡報、競品分析、定價策略、募資 pitch deck 與 go-to-market 計畫；GitHub Search 507 星。
-- **與既有模式的關係：** 為「Skills 設計」補上「創業商業面」這個垂直領域——既有 rsmdt/the-startup 訴求工程面「生產級」技能集合，本則改鎖定非工程的商業產出（簡報、定價、GTM），兩者取向不同、不合併；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 為「Skills 設計」補上「創業商業面」這個垂直領域——既有 rsmdt/the-startup 訴求工程面「生產級」技能集合，本則改鎖定非工程的商業產出（簡報、定價、GTM），兩者取向不同。 %% 歸類：方法不同，暫不合併為一列 %%
 - **可信度註記：** 僅有 GitHub Search 星數（507★），無 forks／issues／近期 commit 佐證可查，未另行查證。
 - **來源：** GitHub Search；[GitHub](https://github.com/emotixco/claude-skills-founder)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
@@ -515,7 +515,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 - **主線：** —
 - **核心模式：** 跨 Claude Code、Codex、Cursor、Gemini CLI 的平實語言 agent skills，產出誠實的 session 報告與直白結論、可依循的步驟；MIT 授權；GitHub Search 1,078 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（知識框架化、drawio-skill、personal-os-skills、reladraw、geo-sleuth、geo-score 等）一個「誠實回報」取向——既有做法多聚焦知識封裝或流程自動化，本則鎖定「不浮誇、說真話」的 session 報告風格；非大型 codebase 特有痛點，主線填 —。
+- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（知識框架化、drawio-skill、personal-os-skills、reladraw、geo-sleuth、geo-score 等）一個「誠實回報」取向——既有做法多聚焦知識封裝或流程自動化，本則鎖定「不浮誇、說真話」的 session 報告風格。
 - **可信度註記：** 僅有 GitHub Search 星數（1,078★），無 forks／issues／近期 commit 佐證可查，未另行查證；近 3 天星數穩定成長（1,071→1,077→1,078），非短時間異常暴衝。
 - **來源：** GitHub Search；[GitHub](https://github.com/kharmanskyi/open-steps)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）

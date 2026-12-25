@@ -4,7 +4,7 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "active"
 days_since_news: 1
@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
@@ -60,6 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 告警日誌字樣也換了：`may be severed`／`NOT reaching the child` 已移除，改找 `WARNING` 行
   - 升級前先更新告警規則與 `git` wrapper 允許的子指令
 - **latest 現在只多出 2.1.353**：MCP 伺服器技能轉正式發布、`claude -p --output-format json` 新增 `earlier_results`、`ctrl+x d` 拒絕被擋的站台或指令；另修了 2.1.352 的一個回歸（受管 `sandbox` 設為 `false` 這類無效值反而會開啟沙箱並擋掉全部站台）。
+- **本輪新進 stable 的**（2.1.333～352）：
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
   - 2.1.336 把 Enterprise Admin Console 管理的組織設定擴及組織端 hooks 與一個 status line。
@@ -71,7 +72,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2.1.347 新增 `/eval-builder`（beta，限付費方案），可直接用過去的 PR 測試 `/code-review` 規則調整有沒有用；同版新增一則允許特定動作的提示（原文截斷），非破壞性變更。
   - 2.1.348 新增 `UserPromptSubmit` hook 的 `attachments` 欄位，把提示詞夾帶的圖片與文件連同檔案路徑送進 hook；同版新增數個快捷鍵（原文截斷），非破壞性變更。
 - **已經進 stable 的**：agent teams 可與 Code Mode 同開（2.1.326）、auto mode 跨平台擴及 Opus 4.6／Sonnet 4.6（2.1.328）。
-- **本輪新進 stable 的**：Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
+  - Code Mode 擴及 Bedrock／Google Cloud Agent Platform／Foundry／Claude Platform on AWS 終端機 session（2.1.331）、MCP 伺服器技能 beta 與 `PreSkillShellCommand` hook（2.1.332）。
 - **升版會改到既有行為的**：破壞性變更與預設值改變見 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
 
 ## 發布通道（stable／latest）
