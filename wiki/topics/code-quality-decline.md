@@ -3,14 +3,14 @@ page: "topics/code-quality-decline"
 kind: "topic"
 status: "ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）"
 domain: "🌐 社群"
-last_updated: "2026-12-22"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "['topics/code-quality-decline-archive']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 53
 attribution_count: 60
 attribution_last: "2026-12-22"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）
 **領域：** 🌐 社群
 **開始日期：** 2026-03（推測）
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 > **「降資源消耗而優化」懷疑再添一例，仍屬推測**（2026-12-22）
@@ -93,7 +93,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-07-01 | 「Claude Code Just Got 5x More Expensive」：用戶回報原先兩天用量的 $50 配額現在一小時燒完 | Vincent Schmalbach blog（[原文](https://www.vincentschmalbach.com/claude-code-quietly-looks-5x-more-expensive/)） | `單一貼文（HN 53 分）` |
 | 2026-07-01 | 獨立開發者單月燒 $62,021 token 的具名案例 | Reddit r/ClaudeAI（[原文](https://www.reddit.com/r/ClaudeAI/comments/1ukli2u/i_burned_62021_in_claude_tokens_in_june_solo_dev/)）| `具名個案（單一，非可複現統計）` |
 | 2026-07-03 | GitHub issue #16856：升級至 2.1.1 版後 token 消耗速度較前版快 4 倍以上 | [GitHub Issues #16856](https://github.com/anthropics/claude-code/issues/16856) | `GitHub issue（可重現，73 則留言）` |
-| 2026-07-03 | GitHub issue #38335：Max 方案 session 額度自 3/23 起異常加速消耗，社群互動量最高條目之一（互動數見 [[entities/claude-code-known-issues]]） | [GitHub Issues #38335](https://github.com/anthropics/claude-code/issues/38335) | `GitHub issue（互動數見 [[entities/claude-code-known-issues]]）` |
+| 2026-07-03 | GitHub issue #38335：Max 方案 session 額度自 3/23 起異常加速消耗，社群互動量最高條目之一（互動數見 [[entities/claude-code-known-issues]]） | [GitHub Issues #38335](https://github.com/anthropics/claude-code/issues/38335) | `GitHub issue` |
 | 2026-07-08 | GitHub issue #41506：Max 方案（$100/月）token 消耗量自 3/28-29 起在未變更設定下增加約 3-5 倍，累積 54 則留言、29 個讚 | [GitHub Issues #41506](https://github.com/anthropics/claude-code/issues/41506) | `GitHub issue（54 則留言、29 個讚）` |
 | 2026-07-08 | 「Cache hit rate dropping by 20% doubles your agent's bills」：使用者以圖表分享 cache 命中率下降 20% 會讓 agent 帳單翻倍 | Reddit r/ClaudeCode（[原文](https://www.reddit.com/r/ClaudeCode/comments/1uqsah2/cache_hit_rate_dropping_by_20_doubles_your_agents_bills/)）| `單一貼文（圖為主，本群唯一機制解釋）` |
 | 2026-07-09 | 「Claude Max 20x: Why did 27% of one session consume 7% of my entire weekly limit?」：單一 session 27% 的時間即消耗掉整週額度 7% | Reddit r/ClaudeAI（[原文](https://www.reddit.com/r/ClaudeAI/comments/1urqgqx/claude_max_20x_why_did_27_of_one_session_consume/)）| `單一貼文（帶具體比例）` |

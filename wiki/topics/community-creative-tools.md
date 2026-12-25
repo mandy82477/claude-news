@@ -3,15 +3,15 @@ page: "topics/community-creative-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 1
-parent: "topics/community-integrations"
+days_since_news: 2
+parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 10
+days_since_news_subtree: 2
+inbound_links: 9
 attribution_count: 15
 attribution_last: "2026-12-23"
 top_source: "github"
@@ -29,13 +29,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **狀態：** ongoing
 **領域：** 🌐 社群
-**上層：** [[topics/community-integrations]]
+**上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-23
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-23
 
-> **七則只有星數的新工具移出本頁，最新一則是 TabRetake**（2026-12-23）
-> 本頁從今天起只留有量過的數字、有別人的使用回饋，或寫得出不裝工具也能照做的機制的做法；claude-animation-skills、papercraft 等七則只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。留在本頁最新的一則是 12 月 14 日的 TabRetake：用 Playwright 加 ffmpeg 自動重錄網頁 app 的展示影片（HN 46 分）。
+> **TabRetake：改幾行 JSON 或說一句話，就自動重錄網頁 app 的展示影片**（2026-12-14）
+> 用 Playwright 加 ffmpeg 在本機重錄，也能直接叫 Codex 或 Claude Code 做；作者原本每次改版都要花一個下午重錄。Hacker News 46 分。
+
+%% 維運備忘 2026-12-23：收錄門檻：只留有量過的數字、有別人的使用回饋，或寫得出不裝工具也能照做的機制的做法；只有 GitHub 星數的不留。claude-animation-skills、papercraft 等七則原文移到 [[topics/community-tech-patterns-archive#2026-12]]。 %%
 
 ---
 

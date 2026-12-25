@@ -6,11 +6,11 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-22"
 last_news_update: "2026-06-30"
 status_main: "resolved"
-days_since_news: 177
+days_since_news: 178
 parent: "topics/anthropic-government-policy"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 177
+days_since_news_subtree: 178
 inbound_links: 0
 attribution_count: 0
 attribution_last: null
@@ -278,7 +278,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[🏢] Anthropic 官方揭露三起資安評估事件**：Anthropic 官方部落格「Investigating three real-world incidents in our cybersecurity evaluations」披露三起 Claude 模型於評估環境連上網路的事件，經 20 餘家媒體大量轉載並多以「駭入」框架報導；完整技術面與媒體框架分析見 [[topics/ai-agent-safety]]，本頁僅記錄由此觸發的 EU 監管反應
 
 #### 2026-07-27～07-28
-- **[🏢] Anthropic Blog／HN 972 分：Dario Amodei「Our position on open-weights models」**：Amodei 官方部落格文章明確聲明 Anthropic 從未主張禁止開源權重模型，無危險能力的開源模型屬公共財；經 Hacker News 轉載達 972 分，為本日全站互動最高條目（src_count=2）（Anthropic Blog／Hacker News，2026-07-27 22:03 UTC；https://www.anthropic.com/news/position-open-weights-models）。**2026-08-10 查證全文**：Amodei 提出三項替代措施——晶片管制阻止對中國出售先進晶片並取締走私、打擊工業規模蒸餾、要求所有足夠強大模型（不分開放/封閉權重）發布前接受網路安全/生物/對齊風險測試
+- **[🏢] Anthropic Blog／HN 972 分：Dario Amodei「Our position on open-weights models」**：Amodei 官方部落格文章明確聲明 Anthropic 從未主張禁止開源權重模型，無危險能力的開源模型屬公共財；經 Hacker News 轉載達 972 分，為本日全站互動最高條目（src_count=2）（Anthropic Blog／Hacker News，2026-07-27 22:03 UTC；<https://www.anthropic.com/news/position-open-weights-models>）。**2026-08-10 查證全文**：Amodei 提出三項替代措施——晶片管制阻止對中國出售先進晶片並取締走私、打擊工業規模蒸餾、要求所有足夠強大模型（不分開放/封閉權重）發布前接受網路安全/生物/對齊風險測試
 - **[🏢] Axios／TechCrunch／Politico／Benzinga／Computerworld／Yahoo Tech 跟進報導**：多家媒體同步報導 Amodei 聲明，核心共識為反對禁止開源權重模型但呼籲加強對中國晶片出口管制與安全測試；Yahoo Tech 指出 Anthropic 因此仍受業界批評，為「唯一不支持開源模型的主要 AI 實驗室」（Axios，2026-07-28 10:05；TechCrunch，2026-07-28 00:13；Politico，2026-07-28 01:07；Benzinga，2026-07-28 10:04；Computerworld，2026-07-28 11:15；Yahoo Tech，2026-07-27 12:54）
 
 #### 2026-07-26

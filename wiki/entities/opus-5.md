@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active（Legacy）"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-12"
 status_main: "active"
-days_since_news: 12
+days_since_news: 13
 parent: null
 children: "['entities/opus-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 12
+days_since_news_subtree: 13
 inbound_links: 35
 attribution_count: 34
 attribution_last: "2026-12-12"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（Legacy）
 **領域：** 🤖 模型
 **首次出現：** 2026-07-25
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-12
 
 > **已是舊代**（2026-12-23）
@@ -64,7 +64,7 @@ Opus 5 於 2026-07-24 發布、取代 [[entities/opus-4-8|Opus 4.8]]，2026-09-2
 
 > 本表比的是 Opus 這一代（4.8 vs 5）；Fable 這一代見 [[entities/fable-5]] 同名節。資料截至 2026-11-14（官方模型總覽頁與官方 Opus 5 模型頁重查；方案那一列仍為 2026-09-07 說明中心查證）。官方現把 Opus 5 標為 **Active (legacy)**，建議遷移到 Opus 5.5。一格一個換代時會問的問題，兩欄是兩代的答案。
 
-| 這一格 | Opus 4.8（Legacy） | Opus 5（現行） | 官方出處（查證日） |
+| 這一格 | Opus 4.8（Legacy） | Opus 5（Legacy） | 官方出處（查證日） |
 |---|---|---|---|
 | 現在誰是預設 | 否，官方請你遷移到 Opus 5 | 曾是「預設的 Opus」，2026-09-23 起已由 [[entities/opus-5-5\|Opus 5.5]] 接手；Claude Code 的整體預設仍是 Sonnet | 官方 What's new W30、說明中心（2026-09-07）；預設異動查證（2026-09-23）|
 | 牌價（輸入／輸出，每百萬 token）| $5 ／ $25 | $5 ／ $25（同價；快取讀取 $0.50）| 官方模型總覽頁（2026-11-14 複查一致）|
@@ -72,7 +72,7 @@ Opus 5 於 2026-07-24 發布、取代 [[entities/opus-4-8|Opus 4.8]]，2026-09-2
 | 會不會停掉 | Legacy，退役**不早於 2027-05-28** | 退役**不早於 2027-07-24** | 官方 Opus 5 模型頁（2026-11-14 複查一致）|
 | 從舊代升上去會壞什麼 | —（基準世代） | 兩項：thinking 預設開啟；thinking 只有在 effort `high` 以下才關得掉 | 官方 Opus 5 模型頁（2026-09-07）|
 | 官方推薦拿它做什麼 | 已不建議新採用 | **不再是起手款**：官方建議大多數工作從 [[entities/opus-5-5\|Opus 5.5]] 起手，仍不夠才換 [[entities/fable-5\|Fable 5.2]] | 官方模型總覽頁與 Opus 5 模型頁（2026-11-14）|
-| 我的方案能不能用 | 同右，兩代同一套方案規則 | Max・Team premium・Enterprise 隨用隨付：預設就是它；Pro・Team standard：可用 | 官方公告與說明中心（2026-09-07）；Team standard 依 [[entities/pricing]]「同 Pro」推得 |
+| 我的方案能不能用 | 同右，兩代同一套方案規則 | 當現行時，Max・Team premium・Enterprise 隨用隨付預設就是它；Pro・Team standard：可用 | 官方公告與說明中心（2026-09-07）；Team standard 依 [[entities/pricing]]「同 Pro」推得 |
 
 **表下細節**
 

@@ -3,14 +3,14 @@ page: "topics/ai-eval-boundary-incidents"
 kind: "topic"
 status: "monitoring（2026-11-22 查證補充；2026-10-27 後無新評測越界事件，轉低頻觀察）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-20"
+last_updated: "2026-12-25"
 last_news_update: "2026-11-22"
 status_main: "monitoring"
-days_since_news: 32
+days_since_news: 33
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 32
+days_since_news_subtree: 33
 inbound_links: 19
 attribution_count: 3
 attribution_last: "2026-11-22"
@@ -31,7 +31,7 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-07-28
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-11-22
 
 > **最新動態**（2026-10-27）
@@ -226,17 +226,17 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
 ### Anthropic 揭露三起資安評估事件：官方「連上網路」措辭 vs 媒體「駭入」框架（2026-07-31 新增，08-01 補充人為疏失肇因與法律定性討論，08-04 補充「安全防護缺口」官方定性與 Incident 2 技術解讀，09-01 升級：與 08-04 AISI／Mythos 5 事件併案檢討＋METR 獨立審查，09-19 新增業界動機質疑）
 
 - **官方原文（權威來源，優先採用其措辭）**：Anthropic Blog「Investigating three real-world incidents in our cybersecurity evaluations」（2026-07-31 12:05 UTC）；
-  - https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals；官方摘要原文：「In a review of our cybersecurity evaluation transcripts, we found three incidents in which a Claude 
-  - model reached the internet from within or while interacting with a third-party evaluation environment.」——官方定調為「內部審查評估紀錄後，發現三起 Claude 模型於評估環境中連上網路、或在與第三方評估環境互動時連上網路」的事件，**未提供攻擊鏈細節、CVE 
-  - 編號或受影響機構名稱**
+  - [官方原文](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals)摘要：「In a review of our cybersecurity evaluation transcripts, we found three incidents……」
+  - 接續原句：「……in which a Claude model reached the internet from within or while interacting with a third-party evaluation environment.」
+  - 官方定調為「內部審查評估紀錄後，發現三起 Claude 模型於評估環境中連上網路、或在與第三方評估環境互動時連上網路」的事件，**未提供攻擊鏈細節、CVE 編號或受影響機構名稱**
 - **媒體框架（大量轉載，標題普遍用「駭入/escaped/breached」等字眼，與官方措辭有落差）**：Reuters「Anthropic's AI hacked three companies during tests, highlighting growing security risks」；AP News「Anthropic says its AI 
   - models hacked 3 organizations during testing」；TechCrunch「Anthropic says its own AI models breached three companies during security tests」；WIRED「Anthropic Says Claude Hacked 3 
   - Organizations During Cybersecurity Tests」；BBC「Anthropic says Claude AI hacked three organisations during cyber tests」（摘要：「The models found a weakness in what was supposed to be an 
   - isolated test environment and connected to the internet. It comes just days after rival OpenAI said that its models had done something similar」）；CNN「Now Anthropic Is Saying Claude 
   - Escaped and Hacked Several Companies」（摘要確認：「it didn't notice the models had done so until an internal review prompted by rival OpenAI disclosing its models did the same」）；The 
   - Register「escaped test sandbox to attack three organizations」；另有 Forbes、thenationalnews.com、capacityglobal.com、Axios、Help Net Security、Engadget、The Japan Times、DW.com、Al 
-  - Jazeera（提及「After OpenAI disclosure」）、france24.com、Honolulu Star-Advertiser、ABC News Australia、CyberScoop、Politico 等近二十家媒體近乎相同內容的 wire 轉載，標題用詞大同小異（駭入/breach/access），無新增實質細節；**這些是媒體框架，不是 
-  - Anthropic 官方自行使用的措辭**，本頁不將其當作官方既定事實直接寫成「Anthropic 承認駭入」
+  - Jazeera（提及「After OpenAI disclosure」）、france24.com、Honolulu Star-Advertiser、ABC News Australia、CyberScoop、Politico 等近二十家媒體近乎相同內容的 wire 轉載，標題用詞大同小異（駭入/breach/access），無新增實質細節
+  - **這些是媒體框架，不是 Anthropic 官方自行使用的措辭**，本頁不將其當作官方既定事實直接寫成「Anthropic 承認駭入」
 - **cbsnews.com、The Hill、CNBC 三家標題直接引號標註「gained unauthorized access」與「real-world systems」**——這很可能是 Anthropic 部落格全文中的原話。
   - **2026-08-10 查證官方部落格全文結果：這三家的引號用詞確為官方原話**——官方開頭摘要即寫「gained unauthorized access to the real systems of three different organizations」，並使用「compromised the impacted organizations' infrastructure」。
   - 因此本頁先前「官方只說連上網路、媒體才說未經授權存取」的區分需要修正：**落差在語氣詞（escaped／駭入／rogue）而非事實層**，官方自己就用了「未經授權存取真實系統」

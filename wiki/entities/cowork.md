@@ -8,11 +8,11 @@ last_updated: "2026-12-19"
 last_news_update: "2026-12-19"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 5
+days_since_news: 6
 parent: null
 children: "['entities/cowork-archive']"
 page_role: "hub"
-days_since_news_subtree: 5
+days_since_news_subtree: 6
 inbound_links: 18
 attribution_count: 17
 attribution_last: "2026-12-19"

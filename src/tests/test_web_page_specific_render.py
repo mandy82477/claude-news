@@ -7,7 +7,7 @@
 1. 功能雷達：當日 callout → ⭐ → ⏰ 先出現，卡片上限 3，評分說明在頁尾，篩選鈕在卡片之前。
 2. 實驗功能頁：階＝1 的列收進「只有名字的旗標（N）」，markdown 不動。
 3. 投資母頁：已畫成步驟圖／時間軸的兩張原始表收進「展開原始表格」。
-4. 企業工具追蹤：≤480px 不顯示矩陣，改一句說明並指到正文既有的表。
+4. 企業工具追蹤：現況表改成可篩選清單、矩陣接在清單後面；≤480px 不顯示矩陣，改一句說明指回清單。
 
 像素層級的驗收（420px 下「⏰ 倒數中」y < 2580 等）只能靠 Playwright，不在這裡。
 """
@@ -110,6 +110,17 @@ class TestPageSpecificRender(unittest.TestCase):
         block = m.group(0)
         self.assertRegex(block, r"\.et-wrap \.et-scroll[^{]*\{ display: none; \}")
         self.assertRegex(block, r"\.et-mobile-note \{\s*display: block;")
+
+    def test_enterprise_matrix_comes_after_list_not_before_body(self):
+        fn = _func(self.js, "enhanceEnterprisePage")
+        self.assertLess(fn.index("tbl.replaceWith(box)"), fn.index("box.insertAdjacentHTML('afterend', renderEnterpriseMatrix"))
+        page = self.js[self.js.index("async function renderWikiPage("):]
+        self.assertNotIn("trackerHtml = renderEnterpriseMatrix", page, "矩陣又被塞回正文之前，會把 callout 推到三千多 px 之後")
+
+    def test_enterprise_status_has_no_traffic_light_colour(self):
+        for cls in (r"\.et-cell", r"\.entl__st", r"\.pill--role", r"\.vchk"):
+            for block in re.findall(cls + r"[^{}]*\{[^}]*\}", self.css):
+                self.assertNotRegex(block, r"--(success|warn|danger|info)\b|rgba?\(|#[0-9a-fA-F]{3,6}\b", block)
 
     def test_enterprise_note_points_to_existing_section(self):
         m = re.search(r"const ET_TABLE_ANCHOR = '([^']+)'", self.js)

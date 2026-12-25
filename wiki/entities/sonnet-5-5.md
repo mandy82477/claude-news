@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 30
 attribution_count: 19
 attribution_last: "2026-12-22"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **別名：** claude-sonnet-5-5
 **首次出現：** 2026-09-28
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 > **Sonnet 5.6 正式發布**（2026-12-22）
@@ -69,9 +69,9 @@ Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款
 
 > 本表比的是 Sonnet 這一代（5 vs 5.5）；資料截至 2026-09-28（官方發布文、GitHub v2.1.284 changelog）。
 
-| 這一格 | Sonnet 5（前代） | Sonnet 5.5（現行） | 官方出處（查證日）|
+| 這一格 | Sonnet 5（Legacy） | Sonnet 5.5（前代） | 官方出處（查證日）|
 |---|---|---|---|
-| 現在誰是預設 | Pro／Team Standard 的 `default` 曾為 Sonnet 5（至 Claude Code v2.1.280 前）| 否：`default` 為 Opus 5.5；Sonnet 5.5 是 `sonnet` 別名的目標（v2.1.284 起）| [Claude Code model-config](https://code.claude.com/docs/en/model-config)（2026-11-14）|
+| 現在誰是預設 | Pro／Team Standard 的 `default` 曾為 Sonnet 5（至 Claude Code v2.1.280 前）| 否：曾是 `sonnet` 別名的目標（v2.1.284 起），v2.1.354 起改指 [[entities/sonnet-5-6\|Sonnet 5.6]] | [Claude Code model-config](https://code.claude.com/docs/en/model-config)（2026-12-23）|
 | 牌價（輸入／輸出，每百萬 token）| $2 ／ $10（快取讀取 $0.20＝標準 ×0.1）| $2 ／ $10（不變，但**快取讀取降為 $0.10＝×0.05**）| 官方 Sonnet 5.5／Sonnet 5 模型頁（2026-10-10 查證）|
 | 知識截止 | Jan 2026（可靠知識截止＝訓練資料截止）| Jun 2026（可靠知識截止＝訓練資料截止）| 官方 models overview／Sonnet 5 頁（2026-10-10 查證）|
 | 會不會停掉 | 仍 active（legacy），退役不早於 2027-06-30 | 仍 active，退役不早於 2027-09-28 | 官方 model deprecations 表（2026-10-10 查證）|

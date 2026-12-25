@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 39
 attribution_count: 48
 attribution_last: "2026-12-22"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **別名：** claude-opus-5-5
 **首次出現：** 2026-09-23（本站收錄；官方發布日 2026-09-22）
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 > **Opus 5.6 正式發布**（2026-12-22）
@@ -63,15 +63,15 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 
 > 本表比的是 Opus 這一代（5 vs 5.5）；資料截至 2026-09-23（官方 GitHub changelog、官方 models overview（2026-09-23 查證））。一格一個換代時會問的問題，兩欄是兩代的答案。
 
-| 這一格 | Opus 5（Legacy） | Opus 5.5（現行） | 官方出處（查證日） |
+| 這一格 | Opus 5（Legacy） | Opus 5.5（前代） | 官方出處（查證日） |
 |---|---|---|---|
-| 現在誰是預設 | 否，Claude Code v2.1.280 起改預設 Opus 5.5 | 是——Pro／Max／Team／Enterprise／API 的預設 Opus | GitHub `v2.1.280` changelog；官方 models overview（2026-09-23 查證）|
+| 現在誰是預設 | 否，Claude Code v2.1.280 起改預設 Opus 5.5 | 只剩 Enterprise 方案的 Claude Code 預設；其他方案與 API 已由 [[entities/opus-5-6\|Opus 5.6]] 接手 | GitHub `v2.1.280` changelog；官方 Claude Code 模型設定文件（2026-12-23 查證）|
 | 牌價（輸入／輸出，每百萬 token）| $5 ／ $25 | $4 ／ $20（快取讀取 $0.20，為基礎輸入價 5%）| 官方 GitHub changelog；官方 models overview（2026-09-23 查證）|
 | 知識截止 | 2026-05 | 2026-06（官方稱「可靠」知識截止）| 官方 models overview（2026-09-23 查證）|
 | 會不會停掉 | 已改列 Legacy，退役**不早於 2027-07-24**（沿用既有查證值） | 退役**不早於 2027-09-22** | 官方 models overview（2026-09-23 查證）|
 | 從舊代升上去會壞什麼 | —（基準世代） | **thinking 不可再關閉**（官方：no longer available with thinking switched off）；08-31 後新 API 帳號套 preserved thinking 反蒸餾 | 官方發布文（2026-09-25 查證）|
 | 官方推薦拿它做什麼 | 已不再是預設 Opus | 官方稱多數工作表現追平 Fable 5.1；未另列「何時該升 Fable 5.1」的分界 | 官方發布文（2026-09-23 查證）|
-| 我的方案能不能用 | 同右，兩代同一套方案規則 | Pro／Max／Team／Enterprise／API 皆為預設 Opus；Team standard 依 [[entities/pricing]]「同 Pro」慣例推得，官方未逐一列出 | 官方 models overview（2026-09-23 查證）|
+| 我的方案能不能用 | 同右，兩代同一套方案規則 | 發布時 Pro／Max／Team／Enterprise／API 皆為預設 Opus；Team standard 依 [[entities/pricing]]「同 Pro」慣例推得，官方未逐一列出 | 官方 models overview（2026-09-23 查證）|
 
 **表下細節**
 

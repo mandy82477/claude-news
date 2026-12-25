@@ -1024,6 +1024,8 @@ window.WIKI_DATA = {
       "summary": "Opus 5.6 調高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2：它在訂閱裡另外算額度，Pro 方案要額外付費，牌價是 Opus 的 2 倍。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | Max、Ultra 內含但有 Fable 專屬週上限；Pro …",
       "latestHeadline": "研究動態：黎曼猜想聲稱無傳統同行審查、黑洞物理兩題未經同行審查，驗證狀態總表見 claude-research-results",
       "pageRole": "",
+      "modelRole": "現行",
+      "modelFamily": "Fable",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -1165,6 +1167,8 @@ window.WIKI_DATA = {
       "summary": "高流量、要壓成本的工作選它，但 prompt 要壓在 10 萬 token 以內：超過就換成 5 倍的價格。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃共用的週上限；官方沒公布倍率。API 輸入 $0.10／輸出 $0.50，prompt 過 100K 貴 5 倍。見 #會怎麼…",
       "latestHeadline": "牌價與 100K 分段已查實：prompt ≤100K 為 $0.10／$0.50，>100K 為 $0.50／$2.50 每 Mtok（定價頁）；「降 75%」是平均值",
       "pageRole": "",
+      "modelRole": "現行",
+      "modelFamily": "Haiku",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -1680,13 +1684,15 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "2026-04（限定夥伴 Preview）",
       "startDate": "",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-18",
       "updateFreq": "",
       "parent": "",
       "summary": "Mythos 是一般人拿不到的模型：它和 Fable 共用模型權重、沒有護欄，只開放給信任機構做安全研究。你要找公開陣容裡最接近的選擇，看 Fable 5.2。 | 你會問 | 答案 | |---|---| | 我能不能用 | 一般使用者不能。現行的 Mythos 5.2 維持信任機構限定存取（2026-11-09 起…",
       "latestHeadline": "美國公部門資安團隊可申請透過 AWS GovCloud (US) 的 Bedrock 使用 Mythos 5.2 防禦網攻，首次納入主權雲通路（12/10 公告，僅一句）",
       "pageRole": "",
+      "modelRole": "限定機構",
+      "modelFamily": "Mythos",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -1802,6 +1808,27 @@ window.WIKI_DATA = {
       ]
     },
     {
+      "id": "opus-4-7-archive",
+      "pageType": "entity",
+      "name": "Claude Opus 4.7 · 原始條目",
+      "entityType": "",
+      "status": "resolved（封存頁）",
+      "domain": "🤖 模型",
+      "pill": "gray",
+      "firstSeen": "",
+      "startDate": "",
+      "lastUpdated": "2026-12-25",
+      "lastNewsUpdate": "2026-08-27",
+      "updateFreq": "",
+      "parent": "entities/opus-4-7",
+      "summary": "本頁是原始條目的存放處，重點層見 opus-4-7。",
+      "latestHeadline": "",
+      "pageRole": "archive",
+      "readerDomains": [
+        "🤖 模型"
+      ]
+    },
+    {
       "id": "opus-4-7",
       "pageType": "entity",
       "name": "Claude Opus 4.7",
@@ -1811,13 +1838,15 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "2026-04-24",
       "startDate": "",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-08-27",
       "updateFreq": "",
       "parent": "",
       "summary": "Opus 4.7 已是舊代：先後被 Opus 4.8、Opus 5、Opus 5.5 取代，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以，退役不早於 2027-04-16（官方棄用頁，2026-12-23 查證） | | 該換到哪 | 現行世代是 Opus 5.…",
-      "latestHeadline": "已是舊代：Opus 4.7 官方列為 Legacy，現行 Opus 是 Opus 5.6；新專案不選",
+      "latestHeadline": "已是舊代：Opus 4.7 官方列為 Legacy，現行 Opus 是 Opus 5.6；新專案不選，還在用的人看下方「現況」",
       "pageRole": "",
+      "modelRole": "Legacy",
+      "modelFamily": "Opus",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -1860,6 +1889,8 @@ window.WIKI_DATA = {
       "summary": "Opus 4.8 已是舊代：官方列為 Legacy、建議遷移，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 標準版可以，退役不早於 2027-05-28（官方棄用頁，2026-12-23 複查）。**fast mode 已於 2026-11-30 移除**，之後的請求…",
       "latestHeadline": "Fast mode 移除：GitHub Copilot 11-30 起在所有體驗下架 Opus 4.8（fast）；官方 API 的 4.8 fast mode 同日移除，之後請求回錯誤、不退回標準 4.8",
       "pageRole": "",
+      "modelRole": "Legacy",
+      "modelFamily": "Opus",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -1874,13 +1905,15 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "2026-09-23（本站收錄；官方發布日 2026-09-22）",
       "startDate": "",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
       "summary": "Opus 5.5 已被 Opus 5.6 取代：新專案選 5.6，價格相同；還沒跑完 5.6 回歸的既有流程可以續用。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方棄用頁仍列為 Active，退役不早於 2027-09-22（2026-12-23 查證）；Enterprise 方案的 C…",
       "latestHeadline": "Opus 5.6 正式發布：11-25 傳言成真：Anthropic 12-21 發布 Opus 5.6，稱改進優於本頁模型、價格相同；完整內容見該頁",
       "pageRole": "",
+      "modelRole": "前代",
+      "modelFamily": "Opus",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -1902,6 +1935,8 @@ window.WIKI_DATA = {
       "summary": "新專案要用 Opus 就選 5.6，付費方案裡不用加價；但它有四類請求會被換到較舊的模型作答，既有流程也要先跑回歸再換。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃所有模型共用的週上限；官方沒公布倍率。API 輸入 $4／輸出 $20。見 #會怎麼吃額度 | | 拿到的是不是它…",
       "latestHeadline": "語氣爭議：獨立開發者複測「最高高在上模型」Elo 排名，Opus 5.6 比前代 Opus 5.5 更居高臨下，非官方量表",
       "pageRole": "",
+      "modelRole": "現行",
+      "modelFamily": "Opus",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -1916,7 +1951,7 @@ window.WIKI_DATA = {
       "pill": "gray",
       "firstSeen": "2026-07-25",
       "startDate": "",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-08-20",
       "updateFreq": "",
       "parent": "entities/opus-5",
@@ -1937,13 +1972,15 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "2026-07-25",
       "startDate": "",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-12",
       "updateFreq": "",
       "parent": "",
       "summary": "Opus 5 已是舊代：官方列為 Legacy、建議遷移，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方模型頁標為 Active (legacy)，退役不早於 2027-07-24（官方棄用頁，2026-12-23 複查） | | 該換到哪 | 現行世代 O…",
       "latestHeadline": "已是舊代：Opus 5 官方列為 Legacy，現行 Opus 是 Opus 5.6；新專案不選，還在用的人看下方「現況」",
       "pageRole": "",
+      "modelRole": "Legacy",
+      "modelFamily": "Opus",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -2146,13 +2183,15 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "2026-09-28",
       "startDate": "",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
       "summary": "Sonnet 5.5 已被 Sonnet 5.6 取代：新專案選 5.6，價格相同；流程裡有關掉 thinking 的，換過去前要先改設定。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方棄用頁仍列為 Active，退役不早於 2027-09-28（2026-12-23 查證） | | 該…",
       "latestHeadline": "Sonnet 5.6 正式發布：Anthropic 12-21 發布 Sonnet 5.6，與 Opus 5.6 同日上線，稱改進優於本頁模型、價格相同；完整內容見該頁",
       "pageRole": "",
+      "modelRole": "前代",
+      "modelFamily": "Sonnet",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -2174,6 +2213,8 @@ window.WIKI_DATA = {
       "summary": "日常開發的新專案選 Sonnet 5.6，付費方案裡不用加價；流程裡有關掉 thinking 的，先改完設定再換，否則請求會回 400。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃所有模型共用的週上限；官方沒公布倍率。API 輸入 $2／輸出 $10。見 #會怎麼吃額度 | |…",
       "latestHeadline": "發布首日：Anthropic 發布 Sonnet 5.6，牌價 $2/$10 沿用 5.5",
       "pageRole": "",
+      "modelRole": "現行",
+      "modelFamily": "Sonnet",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -2216,6 +2257,8 @@ window.WIKI_DATA = {
       "summary": "Sonnet 5 已是舊代：官方列為 Legacy，新專案請看 Sonnet 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方模型頁標為 Active (legacy)，退役不早於 2027-06-30（官方棄用頁，2026-12-23 複查） | | 該換到哪 | 現行世代 So…",
       "latestHeadline": "已是舊代：Sonnet 5 官方列為 Legacy，現行 Sonnet 是 Sonnet 5.6；新專案不選，還在用的人看下方「現況」",
       "pageRole": "",
+      "modelRole": "Legacy",
+      "modelFamily": "Sonnet",
       "readerDomains": [
         "🤖 模型"
       ]
@@ -2503,7 +2546,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-08-04",
-      "lastUpdated": "2026-12-24",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-24",
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
@@ -2545,7 +2588,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-04-27",
-      "lastUpdated": "2026-12-24",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-23",
       "updateFreq": "",
       "parent": "",
@@ -2566,7 +2609,7 @@ window.WIKI_DATA = {
       "pill": "warn",
       "firstSeen": "",
       "startDate": "2026-07-28",
-      "lastUpdated": "2026-12-20",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-11-22",
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
@@ -2926,7 +2969,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-03（推測）",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
@@ -2947,7 +2990,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-08-08",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-11",
       "updateFreq": "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）",
       "parent": "",
@@ -2968,12 +3011,12 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-07-03",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-23",
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "省 token 的做法分三路：少送（精簡輸出、清掉 AI 留下的註解、工具結果轉 Markdown）、晚送（工具改用程式碼呼叫，不把定義全塞進 context）、送便宜的（純 I/O 工作路由給便宜模型）。看見花費這一路，現有工具只顯示帳號額度與重置時間，還沒有一款給出每批並行 subagent 花了多少。多 agen…",
-      "latestHeadline": "三則只有星數的新工具移出本頁，最新一則是 Allowance",
+      "latestHeadline": "Allowance：不碰登入憑證，另外替 Claude Code 與 Codex 設用量上限",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -2989,12 +3032,12 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-07-23",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-23",
       "updateFreq": "",
-      "parent": "topics/community-integrations",
+      "parent": "topics/community-tech-patterns",
       "summary": "這一群從 2026-07 的 Palmier Pro 開始，覆蓋範圍一路擴大：影片剪輯與生成（最多）、Blender／Unity／Unreal／Godot 等 3D 與遊戲引擎、ComfyUI、音效配樂、像素美術與網頁動畫。多數是單一作者工具（推論），僅 Epic Games 的 Unreal Engine skill…",
-      "latestHeadline": "七則只有星數的新工具移出本頁，最新一則是 TabRetake",
+      "latestHeadline": "TabRetake：改幾行 JSON 或說一句話，就自動重錄網頁 app 的展示影片",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3010,12 +3053,12 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-07-02",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-17",
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "社群的共識是強制勝過建議：CLAUDE.md 放偏好，要 100% 遵守的邊界交給 hook 或 CI 這類 agent 碰不到的一層。hook 怎麼擋才算擋（exit 2 才擋、exit 1 不擋）見 community-pattern-trends 趨勢一與 coding-workflow-guide，官方說明在 …",
-      "latestHeadline": "一則只有星數的新工具移出本頁，最新一則是 Elephant-Goldfish 規格覆核",
+      "latestHeadline": "Elephant-Goldfish：讓沒看過討論的 agent 只靠規格覆核，寫不出來就是規格不完整",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3031,12 +3074,12 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-07-15",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-23",
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "這是十月新做法最多的一群：每週都有新的 MCP server 或 plugin 進來，多數是單一作者工具（推論），還沒有人篩過哪個值得裝——該裝哪個看 community-tech-tools。共同的設計原則是避免不必要的 context 載入；MCP 長時間連線的三種失效（連線中斷、工具逾時、上下文失憶）對應心跳、重…",
-      "latestHeadline": "七則只有星數的新工具移出本頁，最新一則是 unrefuse",
+      "latestHeadline": "unrefuse：模型拒絕回應時，自動換到別的模型或工具續跑",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3116,12 +3159,12 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-07-01",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-23",
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "官方給了三條路：subagent 是做完回報的工人（官方原話「quick, focused workers that report back」）；agent teams 讓隊友彼此傳訊、自己協調，目前實驗性、預設關閉；cross-session 讓獨立 session 互傳文字（sub-agents、agent tea…",
-      "latestHeadline": "四個 Markdown 檔跑出固定角色的 agent 團隊；六則只有星數的新工具移出本頁",
+      "latestHeadline": "四個 Markdown 檔跑出固定角色的 agent 團隊，靠工具範圍而不是角色描述約束",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3200,7 +3243,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-04-25",
-      "lastUpdated": "2026-12-24",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-24",
       "updateFreq": "",
       "parent": "",
@@ -3242,12 +3285,12 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-04-25",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-20",
       "updateFreq": "",
       "parent": "",
       "summary": "已經定案的四類是 Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化，定案的是四句話：隔離用 worktree、規則用 Hooks 強制、流程封裝成 skill、CLAUDE.md 寫規則不寫建議。還在試的十七類全數在 2026-11-02 起有新動靜（最舊的是 Conte…",
-      "latestHeadline": "子頁只留有證據的做法：35 則只有星數的新工具移出子頁",
+      "latestHeadline": "多 agent 團隊只用四個 Markdown 檔：靠工具範圍，不靠角色描述",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群"
@@ -3284,12 +3327,12 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-04-25",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-18",
       "updateFreq": "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）",
       "parent": "",
       "summary": "**我卡住了，社群有什麼能救？** 本頁把社群工具依「症狀」排列：每個症狀給一個先裝的、一條「什麼時候該改裝別的」的分界，以及這個判斷是哪天下的、最近一次確認這個專案還在不在是哪天。有一個症狀我們認為答案是機制不是工具，那一格就誠實空著。 按開發流程階段找官方做法見 coding-workflow-guide；做法背後…",
-      "latestHeadline": "工具目錄只留有人實際在用的 30 個",
+      "latestHeadline": "帳單爆了多一個預防式做法 Flamerix，各症狀的首選都沒變",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群",
@@ -3327,7 +3370,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-04",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-22",
       "updateFreq": "",
       "parent": "",
@@ -3369,12 +3412,12 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-05-01",
-      "lastUpdated": "2026-12-19",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-07",
       "updateFreq": "",
       "parent": "",
       "summary": "大型組織採用 Claude Code 後，成本結構挑戰迅速浮現。Uber 四個月耗盡全年 AI 預算（Forbes，2026-05-17）是本頁最早的公開案例，揭示企業在缺乏細粒度使用量控管工具的情況下，AI 工具成本極易失控。此議題已從開發者社群的個人抱怨升級至 Forbes、Business Insider 等主流…",
-      "latestHeadline": "Claude Code 傳新增即時成本控管功能",
+      "latestHeadline": "送了 Claude Max，計畫多開 14%，論文投稿沒變多",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -3411,7 +3454,7 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-05-26",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-25",
       "lastNewsUpdate": "2026-12-18",
       "updateFreq": "",
       "parent": "",
@@ -3849,7 +3892,7 @@ window.WIKI_DATA = {
               "statusKey": "unknown",
               "eventDate": "",
               "note": "執行長 Tobi Lütke 揚言封殺；Anthropic 早已關閉相關功能請求；未見官方確認執行，暫標未確認（詳見下方細節）",
-              "confirmedDate": "Google News/analyticsindiamag.com；Google News/The New Stack"
+              "confirmedDate": "2026-08-26"
             }
           },
           "ReliaQuest": {
@@ -4232,7 +4275,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "CryptoSlate 報導 Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天；僅標題可用，驗證規模與專案範圍未見報導",
-            "confirmedDate": "2026-12-17"
+            "confirmedDate": "2026-12-17",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-12-18"
           },
           {
             "enterprise": "NEC",
@@ -4242,7 +4289,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "BigGo Finance 報導將用 Claude Code 全面改造系統，目標砍工作量 70%；NEC 新聞稿（12-20 查）：該數字出自單一先行案的編碼與測試工時",
-            "confirmedDate": "2026-12-04"
+            "confirmedDate": "2026-12-04",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-12-04"
           },
           {
             "enterprise": "Capital Group",
@@ -4252,7 +4303,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "FF News 報導推出 AI 連接器，讓理財顧問經 Claude 存取公司內部資料；僅標題可用，技術細節未附",
-            "confirmedDate": "2026-12-04"
+            "confirmedDate": "2026-12-04",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-12-04"
           },
           {
             "enterprise": "Citadel",
@@ -4262,7 +4317,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "PYMNTS 報導已導入 Claude 工作流程，與 Barclays、BNY 同篇報導；僅標題可用，規模未見報導",
-            "confirmedDate": "2026-11-20"
+            "confirmedDate": "2026-11-20",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-11-20"
           },
           {
             "enterprise": "BNY",
@@ -4272,7 +4331,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "PYMNTS 報導已導入 Claude 工作流程，與 Barclays、Citadel 同篇報導；僅標題可用，規模未見報導",
-            "confirmedDate": "2026-11-20"
+            "confirmedDate": "2026-11-20",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-11-20"
           },
           {
             "enterprise": "Goldman Sachs",
@@ -4282,7 +4345,12 @@ window.WIKI_DATA = {
             "statusKey": "exited",
             "eventDate": "",
             "note": "全面禁止行員使用，一說涉及數千名行員；首見具名大型金融機構對 coding agent 下達禁用令，與下方 08-20 香港存取權限切斷為不同案例，生效時間未見報導",
-            "confirmedDate": "2026-11-02"
+            "confirmedDate": "2026-11-02",
+            "toolGroups": [
+              "Claude Code",
+              "其他工具"
+            ],
+            "source": "2026-11-02"
           },
           {
             "enterprise": "Replit",
@@ -4292,7 +4360,11 @@ window.WIKI_DATA = {
             "statusKey": "warning",
             "eventDate": "2026-10-16",
             "note": "執行長稱已不合作，匿名知情人士否認，雙方無正式聲明；細節見下方",
-            "confirmedDate": "2026-10-17"
+            "confirmedDate": "2026-10-17",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-10-16"
           },
           {
             "enterprise": "Accenture",
@@ -4302,7 +4374,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "將員工可由公司報銷的 Claude 支出上限設在每月 $29，此前已有員工單月花費高達 $1,000；多家媒體同日跟進",
-            "confirmedDate": "2026-10-16"
+            "confirmedDate": "2026-10-16",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-10-16"
           },
           {
             "enterprise": "美國參議院",
@@ -4312,7 +4388,11 @@ window.WIKI_DATA = {
             "statusKey": "unknown",
             "eventDate": "",
             "note": "Bloomberg Government 報導參議院準備讓幕僚開始使用 Claude，尚未確認已上線，資料存取規範未見報導",
-            "confirmedDate": "2026-10-15"
+            "confirmedDate": "2026-10-15",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-10-15"
           },
           {
             "enterprise": "Epic Games",
@@ -4322,7 +4402,12 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-10-12",
             "note": "TweakTown（10-29）稱已用 Claude Code／Codex 改善除錯 Unreal Engine；10-12 官方釋出 skills 供外掛，527 星，細節見下方",
-            "confirmedDate": "2026-10-12（跟進 2026-10-29）"
+            "confirmedDate": "2026-10-12（跟進 2026-10-29）",
+            "toolGroups": [
+              "Claude Code",
+              "其他工具"
+            ],
+            "source": "2026-10-12"
           },
           {
             "enterprise": "Barclays",
@@ -4332,7 +4417,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "Anthropic 官方宣布擴大策略合作，目標 2026 年底開發者採用率達 50%、2027 年擴及多數軟體工程師，加速軟體開發、現代化既有系統",
-            "confirmedDate": "2026-10-01"
+            "confirmedDate": "2026-10-01",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-10-01"
           },
           {
             "enterprise": "JPMorgan Chase（美國本部）",
@@ -4342,7 +4431,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "每月 $2,000 支出上限，僅部分工程師；8 月約 8,000 人持 Claude 授權；11-09 Unite.AI 稱擴及非工程團隊（僅標題）；與香港分行退出為不同辦公室",
-            "confirmedDate": "2026-11-09"
+            "confirmedDate": "2026-11-09",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-11-10"
           },
           {
             "enterprise": "Google",
@@ -4352,7 +4445,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-09-15",
             "note": "Business Insider 報導 Google 已開放全體工程師使用 Anthropic 的 Claude；具體工具範疇、部門、上線時程均未見報導細節",
-            "confirmedDate": "2026-09-15"
+            "confirmedDate": "2026-09-15",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-09（總結，原始條目已移出）"
           },
           {
             "enterprise": "Rubrik（NYSE: RBRK）",
@@ -4362,7 +4459,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-09-15",
             "note": "發布新產品 Rubrik Code Guardian，用 Claude Mythos 5 做程式碼紅隊測試與資安風險排序；10-09 Business Wire 稱屬「Project Hourglass」計畫擴大的一環，具體效能數字未見報導",
-            "confirmedDate": "2026-09-15（擴大報導 2026-10-09）"
+            "confirmedDate": "2026-09-15（擴大報導 2026-10-09）",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-10-09"
           },
           {
             "enterprise": "T. Rowe Price",
@@ -4372,7 +4473,12 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "官方新聞稿宣布擴大在投資流程中使用 Claude 與 Claude Code；具體整合範疇、涵蓋部門未見報導細節",
-            "confirmedDate": "2026-09-10"
+            "confirmedDate": "2026-09-10",
+            "toolGroups": [
+              "Claude Code",
+              "Claude API"
+            ],
+            "source": "T. Rowe Price（09-10）"
           },
           {
             "enterprise": "PicPay",
@@ -4382,7 +4488,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-09-04",
             "note": "導入 Claude 處理銀行客服詢問，09-07 FF News 稱擴大為對話式 AI 金融服務；拉美市場首見具名金融科技採用案例，具體整合範疇未見報導",
-            "confirmedDate": "2026-09-07（首見 2026-09-04）"
+            "confirmedDate": "2026-09-07（首見 2026-09-04）",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "PicPay（09-04）"
           },
           {
             "enterprise": "Shopify",
@@ -4392,7 +4502,11 @@ window.WIKI_DATA = {
             "statusKey": "unknown",
             "eventDate": "",
             "note": "執行長 Tobi Lütke 揚言封殺；Anthropic 早已關閉相關功能請求；未見官方確認執行，暫標未確認（詳見下方細節）",
-            "confirmedDate": "Google News/analyticsindiamag.com；Google News/The New Stack"
+            "confirmedDate": "2026-08-26",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-08-26"
           },
           {
             "enterprise": "ReliaQuest",
@@ -4402,7 +4516,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "深化與 Anthropic 技術整合，作為去 SIEM 化資安策略一環；具體整合範疇、合作規模未見報導（詳見下方細節）",
-            "confirmedDate": "2026-08-22"
+            "confirmedDate": "2026-08-22",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "ReliaQuest（08-22）"
           },
           {
             "enterprise": "Goldman Sachs",
@@ -4412,7 +4530,11 @@ window.WIKI_DATA = {
             "statusKey": "exited",
             "eventDate": "",
             "note": "香港被切斷 Claude AI 存取權限，成因與 JPMorgan Chase 不同源（已查證 ⟨Q-03⟩），詳見 [[topics/anthropic-government-policy]]",
-            "confirmedDate": "2026-08-20"
+            "confirmedDate": "2026-08-20",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-08-04～08-22（時段總結）"
           },
           {
             "enterprise": "OKX",
@@ -4422,7 +4544,11 @@ window.WIKI_DATA = {
             "statusKey": "exited",
             "eventDate": "",
             "note": "與高盛同批：香港被切斷 Claude AI 存取權限，成因未明，詳見 [[topics/anthropic-government-policy]]",
-            "confirmedDate": "2026-08-20"
+            "confirmedDate": "2026-08-20",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-08-04～08-22（時段總結）"
           },
           {
             "enterprise": "Payward（Kraken 母公司）",
@@ -4432,7 +4558,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "採用僅限授權機構存取的 Claude Mythos 5，強化全球加密基礎設施；規模未見細節",
-            "confirmedDate": "2026-08-19"
+            "confirmedDate": "2026-08-19",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-08-04～08-22（時段總結）"
           },
           {
             "enterprise": "Duke University",
@@ -4442,7 +4572,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "提供師生 pay-as-you-go Claude 訂閱方案；繼哈佛 FAS、Syracuse 後另一高教具名案例",
-            "confirmedDate": "2026-08-18"
+            "confirmedDate": "2026-08-18",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-08-04～08-22（時段總結）"
           },
           {
             "enterprise": "Samsung",
@@ -4452,7 +4586,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "跨 3 媒體確認：壓縮晶片設計/驗證時程（數週→數天／一月→兩天，數字不一），仍會犯嚴重錯誤（詳見下方細節）",
-            "confirmedDate": "2026-08-15（首見 2026-08-14）"
+            "confirmedDate": "2026-08-15（首見 2026-08-14）",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "Samsung（08-15，首見 08-14）"
           },
           {
             "enterprise": "Syracuse University",
@@ -4462,7 +4600,12 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-08-05",
             "note": "擴大 Claude Enterprise 授權，納入 Claude Code + Cowork；繼哈佛 FAS 後另一高教擴大採用案例",
-            "confirmedDate": "2026-08-05"
+            "confirmedDate": "2026-08-05",
+            "toolGroups": [
+              "Claude Code",
+              "Claude 其他"
+            ],
+            "source": "2026-08-04～08-22（時段總結）"
           },
           {
             "enterprise": "ICON（NASDAQ: ICLR）",
@@ -4472,7 +4615,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-07-29",
             "note": "整合 Claude AI 進臨床試驗流程；醫療研究/CRO 產業首個具名案例，08-04/08-10 媒體二三度跟進（非新事實）",
-            "confirmedDate": "2026-08-10（首見 2026-07-29）"
+            "confirmedDate": "2026-08-10（首見 2026-07-29）",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-08-04～08-22（時段總結）"
           },
           {
             "enterprise": "Cognizant",
@@ -4482,7 +4629,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-07-28",
             "note": "官方公告擴大合作，Claude 嵌入商業/工程平台，升級 Global Premier Partner，打造 Frontier Certified 人才梯隊",
-            "confirmedDate": "2026-07-28"
+            "confirmedDate": "2026-07-28",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-07（總結；原始條目已移出）"
           },
           {
             "enterprise": "Grasshopper Bank",
@@ -4492,7 +4643,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-07-15",
             "note": "首家列入 Anthropic MCP 目錄的銀行；具體整合規模、應用場景未見細節",
-            "confirmedDate": "2026-07-15"
+            "confirmedDate": "2026-07-15",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-07（總結；原始條目已移出）"
           },
           {
             "enterprise": "Alberta 省政府（加拿大）",
@@ -4502,7 +4657,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2025",
             "note": "自 2025 年起用 Claude Code 審查系統；20 小時內掃描 4.66 億行程式碼完成資安盤點與修補",
-            "confirmedDate": "2026-07-07"
+            "confirmedDate": "2026-07-07",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-07（總結；原始條目已移出）"
           },
           {
             "enterprise": "Meta",
@@ -4512,7 +4671,11 @@ window.WIKI_DATA = {
             "statusKey": "warning",
             "eventDate": "",
             "note": "限制使用屬實（⟨Q-02⟩）；10-05 報導 Claude Code 使用者約 6 萬→約 3 萬，已查證 2026-10-07，細節見下方",
-            "confirmedDate": "2026-10-05（首見 2026-07-06）"
+            "confirmedDate": "2026-10-05（首見 2026-07-06）",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-10-05"
           },
           {
             "enterprise": "Microsoft",
@@ -4522,7 +4685,11 @@ window.WIKI_DATA = {
             "statusKey": "warning",
             "eventDate": "",
             "note": "10-05 報導原估逾 10 億美元的內部支出砍逾三分之一，已查證 2026-10-07；與 06-21 停用 Claude Code、09-20 自研模型降本同屬一脈",
-            "confirmedDate": "2026-10-05"
+            "confirmedDate": "2026-10-05",
+            "toolGroups": [
+              "Claude 其他"
+            ],
+            "source": "2026-10-05"
           },
           {
             "enterprise": "Alibaba",
@@ -4532,7 +4699,12 @@ window.WIKI_DATA = {
             "statusKey": "exited",
             "eventDate": "2026-07-10",
             "note": "「疑似後門風險」/資安疑慮禁用 Claude Code，改用 Qoder，生效 07-10；三方媒體確認替代方案；封鎖成因已查證見下方 ⟨Q-01⟩",
-            "confirmedDate": "2026-07-07"
+            "confirmedDate": "2026-07-07",
+            "toolGroups": [
+              "Claude Code",
+              "其他工具"
+            ],
+            "source": "2026-07（總結；原始條目已移出）"
           },
           {
             "enterprise": "Lindy",
@@ -4542,7 +4714,12 @@ window.WIKI_DATA = {
             "statusKey": "switching",
             "eventDate": "2026-06-29",
             "note": "CEO 宣告 100% 流量切至 DeepSeek，每月省數百萬美元；最具名成本敏感案例（見 [[topics/enterprise-cost-management]]）",
-            "confirmedDate": "2026-06-29"
+            "confirmedDate": "2026-06-29",
+            "toolGroups": [
+              "Claude API",
+              "其他工具"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "加州州政府",
@@ -4552,7 +4729,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-29",
             "note": "州長 Newsom 與 Anthropic 正式簽署協議，Claude 進入加州州政府應用；迄今最明確的美國地方政府採用案例（詳見 [[topics/anthropic-business]]）",
-            "confirmedDate": "2026-06-29"
+            "confirmedDate": "2026-06-29",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Globant（NYSE: GLOB）",
@@ -4562,7 +4743,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-30",
             "note": "與 Anthropic 結盟推出 Claude 驅動的 AI Pods，重新定義企業 AI 交付模式；上市公司，覆蓋全球多行業客戶（詳見 [[topics/anthropic-business]]）",
-            "confirmedDate": "2026-06-30"
+            "confirmedDate": "2026-06-30",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "DataArt",
@@ -4572,7 +4757,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-30",
             "note": "加入 Anthropic Claude Partner Network，成為服務軌道精選（Select）合作夥伴（詳見 [[topics/anthropic-business]]）",
-            "confirmedDate": "2026-06-30"
+            "confirmedDate": "2026-06-30",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Okta",
@@ -4582,7 +4771,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-30",
             "note": "與 Anthropic 在 XAA（跨應用 agent 認證）、MCP 協定整合及 Glasswing 安全框架展開合作，為 agentic 工作流提供身份驗證基礎建設（詳見 [[topics/anthropic-business]]）",
-            "confirmedDate": "2026-06-30"
+            "confirmedDate": "2026-06-30",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Rubrik（NYSE: RBRK）",
@@ -4592,7 +4785,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-30",
             "note": "發布 Claude Code 專用 AI agent 與安全層；06-09 已有 Agent Cloud 前例，本次為專屬深化（詳見 [[topics/anthropic-business]]）",
-            "confirmedDate": "2026-06-30"
+            "confirmedDate": "2026-06-30",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Notion",
@@ -4602,7 +4799,12 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-25",
             "note": "正式整合 Claude Agents 與 Cursor 作為外部 agent，進入工作區協作流程；協作 SaaS 平台原生 AI agent 採用案例",
-            "confirmedDate": "2026-06-25"
+            "confirmedDate": "2026-06-25",
+            "toolGroups": [
+              "Claude 其他",
+              "其他工具"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Charleston Hospitality Group",
@@ -4612,7 +4814,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-22",
             "note": "加入 Anthropic Claude 企業 AI 網路；餐旅業具名採用案例",
-            "confirmedDate": "2026-06-22"
+            "confirmedDate": "2026-06-22",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Atlassian",
@@ -4622,7 +4828,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-18",
             "note": "Claude Agent for Jira 正式推出，企業整合嵌入全球最大專案管理工具",
-            "confirmedDate": "2026-06-18"
+            "confirmedDate": "2026-06-18",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "JFrog",
@@ -4632,7 +4842,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-18",
             "note": "Governed Claude Code Integration，提供企業級安全管控的 Claude Code 部署方案",
-            "confirmedDate": "2026-06-18"
+            "confirmedDate": "2026-06-18",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "JPMorgan Chase",
@@ -4642,7 +4856,11 @@ window.WIKI_DATA = {
             "statusKey": "exited",
             "eventDate": "2026-06-18",
             "note": "香港分行因美國出口管制指令被迫停止使用 Anthropic 服務（不含美國本部），是出口管制對頂尖金融機構的直接衝擊",
-            "confirmedDate": "2026-06-18"
+            "confirmedDate": "2026-06-18",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "DXC Technology",
@@ -4652,7 +4870,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-12",
             "note": "多年全球聯盟；訓練數萬名 Claude 認證工程師；覆蓋銀行、航空、保險、政府等受嚴格合規監管行業",
-            "confirmedDate": "2026-06-12"
+            "confirmedDate": "2026-06-12",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "TCS（Tata Consultancy Services）",
@@ -4662,7 +4884,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-11",
             "note": "Global Premier Partnership；5 萬員工部署 Claude；同取得 Mythos Preview（Project Glasswing）存取",
-            "confirmedDate": "2026-06-11"
+            "confirmedDate": "2026-06-11",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "LG Group",
@@ -4672,7 +4898,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-09",
             "note": "LG 集團旗下全體關聯企業宣布採用 Anthropic Claude，韓國大型財閥全面入局企業 AI",
-            "confirmedDate": "2026-06-09"
+            "confirmedDate": "2026-06-09",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Rubrik（NYSE: RBRK）",
@@ -4682,7 +4912,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-09",
             "note": "推出 Agent Cloud for Claude Code，將數據保護平台轉型為 AI agent；全球 GSI 同步入夥",
-            "confirmedDate": "2026-06-09"
+            "confirmedDate": "2026-06-09",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "AppFolio",
@@ -4692,7 +4926,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-09",
             "note": "Realm-X 套件接入 Claude，agent-to-agent 架構直接觸發房地產績效管理流程",
-            "confirmedDate": "2026-06-09"
+            "confirmedDate": "2026-06-09",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "ZoomInfo",
@@ -4702,7 +4940,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-06-07",
             "note": "透過 GTM.AI 平台整合 Claude，建構 GTM Context Graph 企業銷售情報系統",
-            "confirmedDate": "2026-06-08"
+            "confirmedDate": "2026-06-08",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Salesforce",
@@ -4712,7 +4954,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "宣布 2027 年起不新增軟體工程師，直接點名 Claude Code 壓縮系統移轉成本",
-            "confirmedDate": "2026-06-06"
+            "confirmedDate": "2026-06-06",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Microsoft",
@@ -4722,7 +4968,11 @@ window.WIKI_DATA = {
             "statusKey": "exited",
             "eventDate": "2026-06-21",
             "note": "Fable 5 封鎖期間宣布逐步停止讓內部工程師使用 Claude Code；自家 Codex 可能為替代方案；原預計 6/30 正式停用",
-            "confirmedDate": "2026-06-21"
+            "confirmedDate": "2026-06-21",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Microsoft",
@@ -4732,7 +4982,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-15",
             "note": "從 Claude Code 切換後採用",
-            "confirmedDate": "2026-05-25"
+            "confirmedDate": "2026-05-25",
+            "toolGroups": [
+              "其他工具"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "Amazon",
@@ -4742,7 +4996,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-05",
             "note": "雙軌並行，不押注單一供應商",
-            "confirmedDate": "2026-05-05"
+            "confirmedDate": "2026-05-05",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "Amazon",
@@ -4752,7 +5010,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-05",
             "note": "與 Claude Code 同時部署",
-            "confirmedDate": "2026-05-05"
+            "confirmedDate": "2026-05-05",
+            "toolGroups": [
+              "其他工具"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "Uber",
@@ -4762,7 +5024,11 @@ window.WIKI_DATA = {
             "statusKey": "warning",
             "eventDate": "2026-05-01",
             "note": "4 個月燒完全年 AI 預算，CTO 承認成本失控；COO 5/27 確認帶來 25% 生產力提升",
-            "confirmedDate": "2026-05-27"
+            "confirmedDate": "2026-05-27",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "Uber",
@@ -4772,7 +5038,11 @@ window.WIKI_DATA = {
             "statusKey": "warning",
             "eventDate": "2026-05-01",
             "note": "與 Claude Code 並行使用；四個月合計燒完整年 AI 預算，為成本失控具名案例之一",
-            "confirmedDate": "2026-06-02"
+            "confirmedDate": "2026-06-02",
+            "toolGroups": [
+              "其他工具"
+            ],
+            "source": "2026-06（總結；原始條目已移出）"
           },
           {
             "enterprise": "Fujitsu",
@@ -4782,7 +5052,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-26",
             "note": "富士通與 Anthropic 簽署全球戰略合作協議，強化日本市場企業 AI 部署",
-            "confirmedDate": "2026-05-27"
+            "confirmedDate": "2026-05-27",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "Travelport",
@@ -4792,7 +5066,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-27",
             "note": "與 Cognizant 三方合作，建構旅遊 AI 對話訂票系統",
-            "confirmedDate": "2026-05-27"
+            "confirmedDate": "2026-05-27",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "Nimble Gravity",
@@ -4802,7 +5080,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-27",
             "note": "成立 Applied Anthropic Practice，專攻銀行、保險、金融服務業 AI 諮詢",
-            "confirmedDate": "2026-05-27"
+            "confirmedDate": "2026-05-27",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "UiPath",
@@ -4812,7 +5094,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-12",
             "note": "RPA 平台雙工具整合",
-            "confirmedDate": "2026-05-12"
+            "confirmedDate": "2026-05-12",
+            "toolGroups": [
+              "Claude Code"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "UiPath",
@@ -4822,7 +5108,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-12",
             "note": "與 Claude Code 同時部署",
-            "confirmedDate": "2026-05-12"
+            "confirmedDate": "2026-05-12",
+            "toolGroups": [
+              "其他工具"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "Apple",
@@ -4832,7 +5122,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "",
             "note": "外洩文件確認內部採用，非 Claude Code",
-            "confirmedDate": "2026-05-01"
+            "confirmedDate": "2026-05-01",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-05"
           },
           {
             "enterprise": "KPMG",
@@ -4842,7 +5136,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-25",
             "note": "戰略合作，重新定義客戶服務",
-            "confirmedDate": "2026-05-25"
+            "confirmedDate": "2026-05-25",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": ""
           },
           {
             "enterprise": "iCapital",
@@ -4852,7 +5150,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-05-01",
             "note": "替代資產平台，為客戶建立 AI 工具",
-            "confirmedDate": "2026-05-01"
+            "confirmedDate": "2026-05-01",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": ""
           },
           {
             "enterprise": "哈佛 FAS",
@@ -4862,7 +5164,11 @@ window.WIKI_DATA = {
             "statusKey": "active",
             "eventDate": "2026-04-28",
             "note": "取代 ChatGPT Edu，學術授權",
-            "confirmedDate": "2026-04-28"
+            "confirmedDate": "2026-04-28",
+            "toolGroups": [
+              "Claude API"
+            ],
+            "source": "2026-04"
           }
         ]
       },
@@ -10034,6 +10340,84 @@ window.WIKI_DATA = {
           "date": "2026-11-24",
           "heat": 4,
           "anchor": "Artifact 安裝為獨立應用程式"
+        }
+      ]
+    }
+  },
+  "modelLineup": {
+    "current": [
+      {
+        "id": "fable-5",
+        "name": "Fable 5.2",
+        "position": "旗艦"
+      },
+      {
+        "id": "opus-5-6",
+        "name": "Opus 5.6",
+        "position": "次旗艦"
+      },
+      {
+        "id": "sonnet-5-6",
+        "name": "Sonnet 5.6",
+        "position": "日常主力"
+      },
+      {
+        "id": "haiku-5-5",
+        "name": "Haiku 5.5",
+        "position": "輕量 worker"
+      }
+    ],
+    "families": {
+      "Opus": [
+        {
+          "id": "opus-5-6",
+          "name": "Opus 5.6",
+          "role": "現行",
+          "retire": ""
+        },
+        {
+          "id": "opus-5-5",
+          "name": "Opus 5.5",
+          "role": "前代",
+          "retire": "不早於 2027-09-22"
+        },
+        {
+          "id": "opus-5",
+          "name": "Opus 5",
+          "role": "Legacy",
+          "retire": "不早於 2027-07-24"
+        },
+        {
+          "id": "opus-4-8",
+          "name": "Opus 4.8",
+          "role": "Legacy",
+          "retire": "不早於 2027-05-28"
+        },
+        {
+          "id": "opus-4-7",
+          "name": "Opus 4.7",
+          "role": "Legacy",
+          "retire": "不早於 2027-04-16"
+        }
+      ],
+      "Sonnet": [
+        {
+          "id": "sonnet-5-6",
+          "name": "Sonnet 5.6",
+          "role": "現行",
+          "retire": ""
+        },
+        {
+          "id": "sonnet-5-5",
+          "name": "Sonnet 5.5",
+          "role": "前代",
+          "retire": "不早於 2027-09-28"
+        },
+        {
+          "id": "sonnet-5",
+          "name": "Sonnet 5",
+          "role": "Legacy",
+          "retire": "不早於 2027-06-30"
         }
       ]
     }

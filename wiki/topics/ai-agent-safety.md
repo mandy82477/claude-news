@@ -3,14 +3,14 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 149
 attribution_count: 324
 attribution_last: "2026-12-23"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-23
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
@@ -117,7 +117,7 @@ Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方�
 
 ---
 
-## 三類各自走到哪
+## 五類各自走到哪
 
 %% 結論層：每類一句、只寫答案變了沒、引子頁不抄數字；週更重寫，觸發邊在 `.claude/skills/wiki-lint-sweeps/references/sweeps.md` 5i %%
 
@@ -131,7 +131,7 @@ Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方�
 
 ### 產品層漏洞與誤操作
 
-**連兩輪升版都是無痛的**：npm stable 再前進 6 個版號到 **2.1.332**（2026-12-05 查證），2.1.327～332 同樣沒有新增會改到既有行為的變更（還停在 2.1.311 之前的人仍要先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]）。**但這一類的主戰場本週換了**：從 Claude Code 自己的漏洞，移到「你裝進去的東西」——近 500 個 GitHub repo 植入偽造的 Claude Code 外掛竊取 Windows 密碼（12-01～12-03，487 個、分類為木馬），已補進上表。升版擋不住這一類，擋得住的是裝之前核對來源。逐則見 [[topics/ai-agent-safety-product-vulns]]。
+**這一輪升 stable 不再是無痛的**：npm stable 前進到 **2.1.352**（2026-12-19 查證），2.1.333～352 之間有四項會打到一般使用者的破壞性變更，升之前先看 [[entities/claude-code-releases#現在該跟哪條]]。**但這一類的主戰場本週換了**：從 Claude Code 自己的漏洞，移到「你裝進去的東西」——近 500 個 GitHub repo 植入偽造的 Claude Code 外掛竊取 Windows 密碼（12-01～12-03，487 個、分類為木馬），已補進上表。升版擋不住這一類，擋得住的是裝之前核對來源。逐則見 [[topics/ai-agent-safety-product-vulns]]。
 
 ### 模型網攻能力與防護
 

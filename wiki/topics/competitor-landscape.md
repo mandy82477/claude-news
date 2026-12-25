@@ -3,14 +3,14 @@ page: "topics/competitor-landscape"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 94
 attribution_count: 438
 attribution_last: "2026-12-22"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-04
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 %% 拆頁評估 2026-10-31：不拆（理由：分不出群／每群太薄）。正文約 585 行，未過 600；各節所答＝摘要／對手雷達／硬答案／競品定價對照／雷達細節＝「各家競品現在站哪、誰衝擊最大」（約 200 行）；時序＝同一題的逐日證據（約 320 行，條目按對手分散在 10 餘家，每家不到 60 行，按對手切出來是 log 不是故事）。現況群與事件流答同一題，且雷達列的衝擊度靠時序支撐；30 天內無官方事件改變分法。時序已加月份分組層（日期錨點全庫無人連入）；2026-08 時段 11 月滿 3 個月後走蒸餾。 %%
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
@@ -53,19 +53,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 對手 | 最新動態（日期） | 衝擊面 | 衝擊度 | 這個消息有多硬 |
 |---|---|---|---|---|
 | **Google（Gemini）** 🏢 | 12-18 **Gemini Helium** 發布，每百萬 token $1.50／$7.50，同日上 GitHub Copilot；Neon（11-19）官方稱寫程式追平 Opus 5.5 → 低價位該重新比價 | 定價 | 🔴 | Helium 牌價為 Google 官方一手（12-20 查證），官方只與自家模型比、未與 Claude 比；Neon 的追平為 DeepMind 自述，價格對比僅 OODA Loop 轉述 |
-| **Microsoft／GitHub** 🏢 | 12-17 **GitHub Copilot 隨 Xcode 27.3 正式 GA**，不必再裝 beta 版 Xcode 即可用其 agentic coding → Claude Code 仍無官方 Xcode 原生整合 | 能力 | 🟡 | 官方 changelog 一手來源，由公開預覽轉 GA，惟無第三方對比數字 |
-| **DeepSeek** 🏢 | 11-01 發布自主程式開發「超級 agent」挑戰 Claude Code；11-02 Techzine Global 稱為開源版替代品 → 權重開放範圍與發布規模待觀察 | 能力 | 🔴 | 跨 5 媒體同報（Bloomberg／南華早報／Investing.com／Stocktwits／Techzine Global），功能細節與定價均未附；V4-Pro 費率已查證 ⟨Q-01⟩（見「競品定價對照」） |
 | **OpenAI（Codex CLI／ChatGPT Work・GPT-6.3 Astra）** 🏢 | 12-11 發布 **GPT-6.3 Astra**；OpenAI 稱成本十分之一，AA 實測每任務約四分之一（$6.13 對 $26.54），指數 64 對 Fable 5.2 的 65 → 編碼帳單有感 | 定價 | 🔴 | AA 第三方評測（12-20 查證）；自報十分之一與 AA 四分之一測的是不同測試；幻覺率 64% 高於 Fable 5.2 的 59% |
-| **Zhipu Z.AI** | GLM-5.3 主打資安、稱抓 bug 優於 Anthropic 與 OpenAI（08-17）→ 靠 Claude 做安全審查的人值得找機會實測對照 | 能力 | 🔴 | 2 家媒體，無方法論；10-05 另傳獲 Anthropic 背書，Anthropic 側查無官方 🔎 查無官方 ⟨Q-08⟩ |
+| **DeepSeek** 🏢 | 11-01 發布自主程式開發「超級 agent」挑戰 Claude Code；11-02 Techzine Global 稱為開源版替代品 → 權重開放範圍與發布規模待觀察 | 能力 | 🔴 | 跨 5 媒體同報（Bloomberg／南華早報／Investing.com／Stocktwits／Techzine Global），功能細節與定價均未附；V4-Pro 費率已查證 ⟨Q-01⟩（見「競品定價對照」） |
 | **Moonshot AI（Kimi K3.1 Pro）** | 10-23 K3.1 Pro 上 Kimi API（權重未開源），The Decoder 稱逼近 Opus 5.5；K3 開源版成本約三分之一 → 逼近說法尚無數字可核 | 能力 | 🔴 | 弱訊號：媒體標題無量化數字，官方發布經 Simon Willison 轉述；K3 量化實測見雷達細節 |
+| **Microsoft／GitHub** 🏢 | 12-17 **GitHub Copilot 隨 Xcode 27.3 正式 GA**，不必再裝 beta 版 Xcode 即可用其 agentic coding → Claude Code 仍無官方 Xcode 原生整合 | 能力 | 🟡 | 官方 changelog 一手來源，由公開預覽轉 GA，惟無第三方對比數字 |
 | **Cursor** 🏢 | 10-27 把自家 coding agent 包成 TypeScript SDK，開放任何人在自己程式裡呼叫建置 → 從「工具」升級為可嵌入他人產品的平台，評估自建 agent 的人多一個選項 | 生態 | 🟡 | Startup Fortune 單一來源，SDK 能力範圍與定價未載 |
 | **Meta（Muse Code／Muse Glimmer／Muse Wonder）** 🏢 | 官方發布新前沿模型 Muse Wonder／Full，主打法律、金融、健康等 agentic 任務並宣稱具 frontier coding 能力（10-12）→ 模型層再添一位對手，直接比拚 agentic coding | 能力 | 🟡 | Meta Newsroom 官方一手；benchmark、定價、與 Muse Code 整合關係均未見 |
 | **xAI（Grok 4.7）** | Grok 4.7（基於 4.6，主打 agentic coding／複雜工作流）於 GitHub Copilot 上線（09-21）→ 經 Copilot 生態擴大觸及，多一個推理模型選項 | 生態 | 🟡 | GitHub 官方 changelog 一手來源，惟無 benchmark 或定價資訊 |
+| **Zhipu Z.AI** | GLM-5.3 主打資安、稱抓 bug 優於 Anthropic 與 OpenAI（08-17）→ 靠 Claude 做安全審查的人值得找機會實測對照 | 能力 | 🟡 | 2 家媒體，無方法論；10-05 另傳獲 Anthropic 背書，Anthropic 側查無官方 🔎 查無官方 ⟨Q-08⟩ |
 | **Alibaba（Qwen3.8）** | 免費開放「最強」模型、稱幾乎追平 Claude（08-04）→ 低價層再多一個免費選項，能力宣稱待證 | 能力 | 🟡 | Decrypt 單一來源，無模型名稱、無 benchmark（🔎 見下方定價細節） |
 | **Kiro（AWS）** | spec-driven 編碼 agent，Free 至 Power $200 五級訂閱（08-03）→ 已在 AWS 生態的人可直接比價 | 定價 | 🟡 | 官網定價已查證（08-13）；標題並列的 80.8% SWE-bench 歸屬未獲證實 |
 | **OpenCode** | 開源免費替代，社群採用規模仍是主要訊號（08-01）→ 想離開訂閱制時的第一個候選 | 定價 | 🟡 | 下載量倍數的統計方法未揭露，完整脈絡見 [[entities/opencode]] |
 
 - **Gemini 4 Carbon**：10-28 發布，Google 稱 AA Index v5.0 第一。
+- **Zhipu Z.AI**：另稱 GLM-5.3 在 Cursor 找到「嚴重漏洞」（08-15），未見 Cursor 官方回應。免費 ZCode（07-06）對標 Cursor 與 Claude Code。
+%% 維運備忘 2026-12-25：Zhipu 由 🔴 降 🟡，廠商自身動態停在 08-17、逾 90 天；雷達細節子節併回本表。 %%
 
 **🏢 圖例**：具名企業採用記錄（見 [[topics/enterprise-tool-tracker]]）或官方企業方案，缺一不標。企業評估候選名單：雷達表帶 🏢 者；具名採用／退出記錄見 [[topics/enterprise-tool-tracker]]。
 
@@ -161,7 +163,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 11-19 **Gemini 4 Neon** 發布：DeepMind 稱帶來前沿級智慧、跨軟體工程／知識工作／科學工作流的快速端到端任務完成；AA 智慧指數 61 分列全球第 3，Agent Arena 可操控性排名第 2（DeepMind 官方）。
   - 程式撰寫能力追平 Claude Opus 5.5（DeepMind 官方稱）；OODA Loop 稱 API token 價比 Opus 5.5 低 25%；同日全面上線 GitHub Copilot（Blog/GitHub Copilot Changelog；OODA Loop）。
   - Simon Willison 指出 Gemini 4 系列定價更混亂：現售價由貴到便宜依序為 Carbon（現打五折）、Neon（$3／百萬 input、$15／百萬 output，目前實際最貴）、Hydrogen（$1 起），官方新圖未再提及既有 Argon 系列（Blog/Simon Willison）。
-- 11-12 **Gemini 4 Hydrogen** 發布：Google 稱主打日常 coding 與 agentic 工作流的速度與效率，。
+- 11-12 **Gemini 4 Hydrogen** 發布：Google 稱主打日常 coding 與 agentic 工作流的速度與效率。
   - Carbon、Argon 則留給長程推理。
   - 官方稱 Artificial Analysis 智慧指數預設高思考等級 51（Argon 50），xhigh 達 54。
   - 開放 AI Studio 各層級、Gemini API 與 Google Antigravity 付費訂閱者，價格未載（Blog/Google DeepMind Blog）。
@@ -194,7 +196,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **還沒解決**
 - 新「超級 agent」是否基於 Harness／V4-Pro、確切開源範圍、定價與可用性均未見報導；Mods 相容層是否進正式版亦未見。
 
-### OpenAI（Codex CLI／ChatGPT Work・GPT-6.1 Sol）
+### OpenAI（Codex CLI／ChatGPT Work・GPT-6.3 Astra）
 **現在的答案**
 - 12-11：OpenAI 發布新旗艦 **GPT-6.3 Astra**，官方稱 Terminal-Bench 4.1 贏過 Claude Fable 5.2 與 Gemini 4 Neon、成本十分之一；同步 GA 上線 GitHub Copilot（Blog/OpenAI News；Blog/GitHub Copilot Changelog，官方一手來源）。
   - 第三方 Artificial Analysis（12-20 查證）：智慧指數 64 對 Fable 5.2 的 65；每任務 $6.13 對 $26.54，約四分之一而非十分之一；幻覺率 64% 對 59%。牌價見競品定價細節。
@@ -227,14 +229,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 已查證（09-20）：自研模型取代已獲官方高層證實動機（Microsoft AI 執行長 Suleyman，Bloomberg 專訪 2026-06-04，[TNW](https://thenextweb.com/news/microsofts-ai-chief-says-the-company-wants-to-eliminate-what-it-pays-anthropic)），非僅傳聞，詳見 [[topics/anthropic-business-risks#還沒過去的風險]]。
 **還沒解決**
 - Fusion 基準測試的任務類型與逐項分數未見報導（總分與每任務成本見上）；棄用型號完整清單、all-in-one Copilot app 定價亦未見完整報導。
-
-### Zhipu Z.AI
-**現在的答案**
-- 差異化訴求已定在資安與除錯：GLM-5.3 主打進階資安能力，並稱已在 Cursor 找到一個「嚴重漏洞」（08-15）。
-- 能力宣稱已從點名單一工具升級為正面對比 Anthropic 與 OpenAI 兩家模型商（08-17，The Register）。
-- 產品層另有免費 ZCode（07-06）對標 Cursor 與 Claude Code，價格施壓對象是個人開發者與新創。
-**還沒解決**
-- 是否為同一款 GLM-5.3、測試方法論、benchmark 數字均未見；Cursor 官方亦未回應該漏洞宣稱。
 
 ### Moonshot AI（Kimi K3／K3.1 Pro）
 **現在的答案**

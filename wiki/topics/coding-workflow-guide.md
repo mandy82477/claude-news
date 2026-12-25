@@ -3,16 +3,16 @@ page: "topics/coding-workflow-guide"
 kind: "topic"
 status: "ongoing"
 domain: "💻 開發實務"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 13
+days_since_news: 14
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 13
-inbound_links: 65
+days_since_news_subtree: 14
+inbound_links: 64
 attribution_count: 11
 attribution_last: "2026-12-11"
 top_source: "official-docs"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-08
 **領域：** 💻 開發實務
 **更新頻率：** 🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-11
 
 > **本頁在回答什麼**
@@ -124,6 +124,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md
+
+**先做這幾步：**
+
+1. 在 repo 根目錄放一份 `CLAUDE.md`，目標 200 行以內；可先用 `/init` 產生 starter，再用 `/memory` 精修。
+2. 逐行自問「拿掉這行，Claude 會不會做錯」，不會就刪。
+3. 每次都必須發生的事改寫成 hook 或 `permissions`，`CLAUDE.md` 只是建議層。
 
 答案不是一個檔。官方與實務都是**一組檔案分工**，先決定放哪幾個，再決定每個放什麼。
 
@@ -252,6 +258,12 @@ skill 的描述清單不一樣：**v2.1.304 起 compact 後會重建並重新注
 
 ### 2a. 怎麼讀得省
 
+**先做這幾步：**
+
+1. 先讀 manifest 和 CI 設定（`.github/workflows/`），不要先讀原始碼。
+2. 從子目錄啟動 Claude（如 `packages/api/`），再用 `permissions.deny` 的 `Read()` 規則擋掉 `dist/`、`build/`、`vendor/`。
+3. 任務之間執行 `/clear`，不把前一個任務的 context 帶過去。
+
 > **社群側**：本段是官方設定（先讀 CI、從子目錄啟動、LSP）。要另裝**索引工具讓 agent 記住 repo**（graphify 等），見 [[topics/community-tech-tools]] 決策表「接手沒碰過的大 repo，agent 讀不懂」列——兩者互補，官方設定先做、索引工具再裝。
 
 #### 接手一個沒碰過的大 repo，第一步做什麼
@@ -331,6 +343,12 @@ Anthropic 官方部落格〈[Maximizing the value of your Claude Code sessions](
 
 ### 2b. 怎麼探得對
 
+**先做這幾步：**
+
+1. 在委派 prompt 裡要求每條結論附 `檔案:行號`。
+2. 收到回報後問「你搜了哪些目錄、哪些沒搜」。
+3. 裝 LSP 外掛：它懂作用域，grep 分不出同名符號。
+
 🔴 **這是本頁最該讀的一節，也是整個生態最薄的一塊。**
 
 官方所有的驗證機制——測試、build、`/goal`、Stop hook、reviewer subagent——**全部吃 diff 或 exit code**。而探索的產出是敘述，沒有東西可以跑。逐頁查證五份官方文件後：`common-workflows` 的「理解新 codebase」整段只有正面 prompt 範例，沒有任何一句提醒這些回答可能不正確。
@@ -391,6 +409,12 @@ Anthropic 官方部落格〈[Maximizing the value of your Claude Code sessions](
 
 ## 3. 規劃改動 — 先寫規格，還是直接開工
 
+**先做這幾步：**
+
+1. 一句話講得完的 diff 直接做；要改多個檔案、作法沒把握或不熟那段程式碼時，才進 plan mode。
+2. 規格寫明涉及的檔案與介面、不做的範圍，最後一步放端對端驗證。
+3. 規格寫完，換一個新 session 執行。
+
 ### 官方的四階段與「要不要規劃」判準
 
 官方唯一明文命名的流程是 **Explore → Plan → Implement → Commit**。而要不要進 plan mode 有明確判準：
@@ -438,18 +462,32 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 ## 4. 實際動手寫 — 錯誤何時被攔
 
+**先做這幾步：**
+
+1. 裝 LSP 外掛，並先裝好語言伺服器本體；沒裝會在 `/plugin` 的 Errors 分頁看到錯誤。
+2. 必須 100% 執行的規則寫成 hook；command／HTTP hook 設 `onFailure: "block"`，起不來或逾時也會擋。
+3. 開 `permissions.blockWritesOutsideWorkingDirectories`，讓 Write／Edit／NotebookEdit 寫不到工作目錄外。
+
+### 動手前先調的環境
+
 **這一步沒有 skill**，那是 Claude Code 本體在做的事。要調的是環境：
 
 - **LSP 外掛** —— 每次編輯後語言伺服器回報錯誤，型別錯誤與缺 import 不必等你跑編譯器；另可跳定義、找引用、追呼叫階層。要自己先裝語言伺服器本體，沒裝會在 `/plugin` 的 Errors 分頁看到 `Executable not found in $PATH`。
 - **`security-guidance` 外掛** —— 三層，深度差很多：每次 edit 是零模型呼叫的字串比對（零成本）；每個 turn 結束跑一次背景模型 review（≤30 檔、連續最多 3 次）；Claude 自己 commit/push 時跑深度 agentic review（每小時 ≤20 次）。預設用 Opus 4.7，可用 `SECURITY_REVIEW_MODEL`／`SG_AGENTIC_MODEL` 換。可加專案自訂規則（`.claude/claude-security-guidance.md` ≤8KB、`.claude/security-patterns.yaml` ≤50 條），只能加不能停用內建。
 - **`.claude/rules/` + `paths:`** —— 規則只在碰到匹配檔案時載入。
 
+### 硬擋要靠 hook 或 CI
+
 ⚠️ **security-guidance 不阻擋任何東西**：官方明寫「None of the layers block writes or commits」「not deterministic guardrails」「the review model can miss issues」。要硬性阻擋得自己配 hook 或 CI，而 hook 本身也會失靈，三件事先知道：command／HTTP hook 設 `onFailure: "block"`，hook 起不來或逾時就擋下動作、不默默放行；沙箱自動放行（`autoAllowBashIfSandboxed`）遇到含 shell expansion 的指令不保證成立，無人值守前先自測；標為強制的 CLAUDE.md 規則被忽略是長期未解的已知問題，強制性要落在 hook 而不是措辭。用 hook 當防線的人升版後先自測，hook 的失效模式與各 issue 現況見 [[entities/claude-code-features#hooks：事件、失效模式與能不能當防線]]、[[entities/claude-code-known-issues]]。改了 hooks、MCP 或 plugin 設定後要完整重啟 session 才生效、沒有熱重載，改設定前先收尾手上的工作。
+
+### 寫入範圍與沙盒
 
 想把寫入範圍鎖在工作目錄內，可開 `permissions.blockWritesOutsideWorkingDirectories`（預設關）：Write／Edit／NotebookEdit 在任何權限模式（含 bypass）都拒絕寫入工作目錄外的路徑，不必自己寫 hook；官方只列這三個工具，Bash 寫入不在其中（推論）。哪一版起有、`stable` 通道含了沒，見 [[entities/claude-code-releases]]。若依賴 sandboxed Bash 當隔離邊界，v2.1.309 之前的版本比預期鬆（指令執行前會先跑 shell 啟動檔而落在沙盒外，已修），先升級。
 
 沙盒與 auto mode 還有三件事會改到日常步驟：auto mode 會審查 Claude 對你 `PreToolUse`／`PermissionRequest` hook 所執行腳本的編輯，不能靠改 hook 腳本繞過審查；沙盒在 macOS 與 Linux 讓 Claude Code 自身程式唯讀，專案若把 Claude Code 或 Agent SDK 裝在專案內，更新要在沙盒外跑 `npm ci`；macOS 沙盒內要 clone 或建 git repo，需另開 `sandbox.allowNewRepositories`，見 [[entities/claude-code-releases]]。管理員另有 `sandbox.allowManagedExcludedCommandsOnly`（只有管理員能把指令排除在沙盒外）與 `permissions.webFetchAllowRulesSkipAsk`（允許清單內的網站免詢問），個人開發者不用管。
 %% 本段出處：官方 CHANGELOG，2026-12-12 查證。hook 腳本編輯審查與自身程式唯讀為 v2.1.346、兩個管理員設定為 v2.1.345；這四項目前只記在本頁，版本頁未載。 %%
+
+### 憑證與第三方外掛
 
 「不再詢問」存進 repo 的密鑰已有官方修補：含密鑰的允許規則現在只在本次 session 有效、不寫檔；曾被存進 repo 的金鑰仍須換，見 [[topics/ai-agent-safety-product-vulns]]。
 
@@ -457,9 +495,15 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 63 億美元竊案源頭即偽裝面試的測試題 repo，主流媒體報導，2026-11-03）。🔎 **查無官方**（標 2026-11-03｜查 Binance、偽裝面試｜複 2026-12-26）｜**攻擊鏈細節**：Anthropic 官方頁面未載（2026-12-12 查）；Binance 自述僅見媒體轉述（BleepingComputer 等），原文本輪連不上未讀，與 agent 自動執行的關聯未見報導，細節見 [[topics/ai-agent-safety-product-vulns]]；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史，見 [[entities/claude-code-releases]]。
 
+### 權限規則的寫法坑
+
 硬擋層還有幾個寫法上的坑：`permissions.deny` 要覆蓋同一動作的各種寫法——Reddit 一則回報稱對 `git push` 設的 deny 擋不住 `git -C . push`（單一來源，2026-10-14），見 [[topics/community-guardrails]]；允許規則也一樣，`Bash(rm *)`、`Bash(sed *)` 不涵蓋經 `xargs` 執行的同一指令，會改問或在 `claude -p` 直接拒絕，無人值守腳本升版前先試跑；MCP 工具的 deny／ask 規則可細到單一參數（如 `mcp__github__create_pull_request(repo:acme*)`），不必整支工具一起封；hook 回傳的 `updatedInput` 會依 schema 驗證，靠 hook 改寫 schema 以外欄位的寫法會失效。各自從哪一版起見 [[entities/claude-code-releases]]。
 
+### Fable 5.2 的提示做法
+
 **官方的提示做法（Fable 5.2）**：官方〈[Prompting Claude Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2)〉（2026-11-21 查證）測出提示裡加一句「這份程式碼是你的」，模型把重複程式碼收斂成共用函式的比例由不到 10% 升到約 75%，代價是輸出 token 多 70–80%，且會做沒人要求的改動；只想最小改動時別加，「禁止順手重構」這類限制句壓不住它，見 [[entities/fable-5#跟它怎麼說話]]。
+
+### 社群的強制層與注入層
 
 **社群做法：** 讓它「寫得合你的意」不是攔錯誤，是攔「不合意的寫法」——社群目前收斂在強制層與注入層兩條路：
 
@@ -477,11 +521,19 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 訊號強度不同：hooks 遷移有兩個獨立時間點的案例（06-23 機制、08-25 量化重演），是本頁少數有重複驗證的社群結論；語意注入、開工訪談、慣例注入目前都只有單一來源，細節見 [[topics/community-tech-patterns]]。
 
+### 新規則放哪層沒判準
+
 **還沒解掉的那一塊（範圍已縮小）**：強制層已有收斂結論，注入層與訪談前置仍是孤例。真正無人談過的只剩**一條新規則寫下來的當下，怎麼判斷它該留 CLAUDE.md 還是該直接做成 hook**——現有案例（含上述 backtick 事故）都是事後才發現某條規則被機率性忽略，沒有人給過事前判準。
 
 ---
 
 ## 5. Code review — 該用哪個入口，怎麼審得起
+
+**先做這幾步：**
+
+1. 本機先跑 `/code-review`（任何方案都能用，算一般用量）；想少誤報，effort 給 `low`。
+2. 要上 GitHub 的 Code Review，先設月上限，挑幾個 repo 用 Once 或 Manual 試跑。
+3. 叫 reviewer 只標影響正確性或既定需求的缺口，其餘視為 optional。
 
 **官方有四個 review 入口，誰能用、怎麼付錢各不相同；另有兩個邊寫邊掃的安全外掛。**
 
@@ -526,6 +578,14 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 ## 6. 測試與上線 — 怎麼讓它自己驗完再交給你
 
+**先做這幾步：**
+
+1. 在同一個 prompt 裡就叫它跑檢查並自行迭代。
+2. 要管整個 session，用 `/goal` 設可量測的完成條件（如「`npm test` exits 0」，上限 4,000 字元）。
+3. 要硬擋，用 `Stop` hook 跑你的 script；連續擋 8 次後 Claude Code 會強制結束。
+
+### 驗證階梯四級
+
 官方 `best-practices` 把「給 Claude 一個能驗證自己工作的方法」放在**全頁第一節**，排在 Explore→Plan→Code 之前。理由：
 
 > Claude stops when the work looks done. Without a check it can run, **"looks done" is the only signal available**, and you become the verification loop.
@@ -539,13 +599,19 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 寫 `/goal` 條件的判準：一個**可量測的結束狀態**、一條明確的檢查方式（如「`npm test` exits 0」）、以及過程中不得改變的約束。條件上限 4,000 字元；可加「or stop after 20 turns」來設界。
 
+### 測什麼與怎麼自證
+
 其餘：`/engineering:testing-strategy` 決定測什麼；`/engineering:deploy-checklist` 驗證 CI、依賴並要求**事先寫下 rollback 觸發條件**；官方 recipe 明說 Claude 會照著你既有測試檔的風格與框架寫。
 
 **用 Sonnet 5.5 跑 `low` effort 要自己補驗證指令**：官方 prompting 指南（2026-10-03 查證）指出它在 `low` 下可能沒跑真正的檢查就回報完成；在指示裡加「改到可執行的程式就要跑測試／型別檢查／build」，官方測得略增成本、品質無可測變化，見 [[entities/sonnet-5-5]]。
 
 **官方自己怎麼讓 agent 自證**（Anthropic 部落格，2026-11-17，HN 194 分）：Claude Code 團隊稱約 90% 程式碼由 Claude 寫也由 Claude 審，靠端對端、property、差異三種測試迴圈讓 agent 拿證據證明做對，才敢同時平行跑幾十到上百個；結論是並行規模的前提是驗證迴圈，不是多開 agent。細節見 [[topics/community-multi-agent]]。
 
+### 從遠端機器建 PR
+
 **桌面版用 SSH 連到遠端機器時，按「Create PR」前先裝好 `git` 與 `gh`**：官方 Desktop 文件新增此提醒（[官方 Desktop 文件](https://code.claude.com/docs/en/desktop.md)，2026-12-11 查證）；遠端機器沒裝全這兩個工具，建 PR 這步會卡住。桌面版 Code 分頁的 SSH sessions 已轉正式發布（2026-12-15～16），Enterprise 要讓遠端 MCP 伺服器連進內網，MCP tunnels 也已 GA，免開防火牆連接埠，見 [[entities/claude-code-features]]。
+
+### 升版前檢查
 
 **升版檢查：`claude -p` 的預設權限模式會變。** `claude -p`／Agent SDK 未指定權限模式時，在第三方供應商、關 telemetry 或全新安裝上從 `default` 起跑（先前是 auto）；CI 或無人值守腳本若依賴舊行為，要明寫 `--permission-mode auto`。同類會打到無人值守腳本的還有兩項：fork subagent 在 `-p`／SDK／桌面版／VS Code 預設開啟（不想要就設 `CLAUDE_CODE_FORK_SUBAGENT=0`）；停用 telemetry 或非必要流量時，長時間 foreground sleep 會被攔，用 sleep 輪詢的腳本改走官方 Monitor tool。各自從哪一版起見 [[entities/claude-code-releases]]。headless `claude -p` 另有「耗用額度比互動式高」與「一送 prompt 就回 API 400」兩則未修復的回報，批次排程與 CI 上線前先查 [[entities/claude-code-known-issues]]。
 
@@ -553,7 +619,11 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 **有日期的變更只看一張表**：哪一天之前要改什麼（例如 `/advisor` 2027-01-05 起關閉、auto mode 2027-02-16 起只接受伺服器端安全檢查，要先升到門檻版本）逐列在 [[feature-radar#⏰ 倒數中]]；換到 Opus 5.6／Sonnet 5.6 時會讓既有呼叫回錯誤的四項變更沒有日期，改 `model` 參數那一刻生效，逐項見 [[topics/model-comparison#升級與退役風險]]。
 
+### Fable 5.2 的成本與收手
+
 **Fable 5.2 的成本看 effort，不看提示措辭**：牌價見 [[entities/pricing]]；官方遷移指南稱「別多想」類提示在 medium 以上擋不住思考，xhigh／max 會自開子 agent 審查，成本要看 effort 而非提示措辭，見 [[entities/fable-5]]。官方 5.2 提示指南另有兩點：effort 級名跨模型不對應同樣的思考量，照搬 5.1 調好的值要重跑 sweep；長任務「還沒做完就收手」官方給了可貼進 system prompt 的段落（把逾時、報錯當成自己排除的阻礙、只有刻意的封鎖線留給人），代價是輸出 token 約多三成、它問你的次數變少，風險性動作的確認步驟要自己留，見 [[entities/fable-5#跟它怎麼說話]]。
+
+### 驗收規則與模型比較
 
 **能寫成固定規則的驗收，別交給模型判**：一位作者的 QA agent 用 AI reviewer 驗收測試結果，一次 $0.133（固定規則 $0.005，貴 25 倍），10 次本該判失敗的測試有 7 次誤判通過；換成一條寫死的數值範圍規則後 10 次全對（dev.to，2026-12-20，單一作者實測、無第三方覆核），見 [[topics/community-skills]]。
 
@@ -561,9 +631,13 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 **跨模型比較表現前先釘 effort**：各代的預設 effort 不同，省略 effort 的請求在新世代可能低一級；懷疑新模型變笨前，先用 `--effort` 把兩邊釘在同一檔，見 [[topics/model-comparison]]。
 
+### 跨 session 與收尾把關
+
 `/goal` 只管單一 session；要跨 session 保留狀態或 20 路並行，官方的另一格是 Managed Agents——各選項的分界見 [[topics/anthropic-agent-stack]]「你該用哪個」。
 
 **Stop hook 收尾把關的社群實作**：claude-code-claim-check 在 agent 宣稱 fixed／tests pass 卻無最後一次編輯後的成功證據時退回一次補證據、不連擋兩次；作者自測誤擋由 86 降到 2，樣本為自己的 session 歷史，無第三方覆核，見 [[topics/community-guardrails]]。
+
+### 社群的 TDD 與 CI 做法
 
 **社群做法：** 官方沒回答的問題——「規則寫了 Claude 真的會照做嗎」——社群有一份量化答案，且是負面的：**即使 CLAUDE.md 明寫 `## TDD First` 六行規則，30 天提交審計顯示 60% 的情況 Claude Code 仍先寫程式碼、事後才補測試**（規則遵守率僅 40%；dev.to「I Told Claude Code to Do TDD. It Wrote the Test AFTER the Code 6 Out of 10 Times.」，2026-05-25，原始報導見 [[topics/community-tech-discussions-archive#2026-05]]）。這與第 4 段「CLAUDE.md 規則遷移到 hooks 強制執行」是同一個機率性遵守問題的測試版本。
 
@@ -573,11 +647,19 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 訊號強度：TDD 審計為單一作者、單一 30 天樣本，量化但未見第三方複測；merge queue 為單一開發者工具（2026-07-30），尚無社群採用回饋；Pilot Shell／EvanFlow 為既有工具的既定設計，非針對本問題的新實測。
 
+### 測試型態該不該變
+
 **還沒解掉的那一塊**：三則證據答的是「規則會不會被遵守」與「測試規模化會不會拖垮 CI」，**沒有任何一則回答「用 Claude Code 之後，測試涵蓋率或測試型態本身該不該變」**——例如該不該因為它產出快而寫更多測試、或它容易漏邊界情況而該把測試重心移到邊界案例。這一題社群仍是空白。
 
 ---
 
 ## 7. 改動之後，怎麼讓既有規則跟上
+
+**先做這幾步：**
+
+1. 先自己定義「改到什麼程度算讓規則過期」，官方與社群都沒有現成判準。
+2. 掛一個 `Stop` hook，讓腳本審視這次 session 並提議 CLAUDE.md 更新。
+3. 別掛在 `SessionEnd`：所有 hook 共用 1.5 秒預算，不適合跑分析。
 
 **官方給了掛點，但沒給判準。**
 
@@ -605,6 +687,12 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 ## 8. 規則怎麼不腐爛
 
+**先做這幾步：**
+
+1. 跑 `/doctor` 做設定體檢，再跑 `/skill-doctor` 找出從沒用過的 skill 關掉。
+2. 在 PR 裡 review CLAUDE.md 的改動，當成一般文件變更。
+3. 每次大型模型發布後回頭檢視，刪掉為繞過舊模型限制而寫、新模型已能自己處理的規則。
+
 **官方的診斷工具只回答「設定有沒有生效」，不回答「內容還對不對」。**
 
 官方的診斷工具都在回答「**設定有沒有生效**」或「**佔了多少**」：`/doctor`（完整體檢且能修，別名 `/checkup`）、`/skill-doctor`（v2.1.252+；每個 skill 的 context 成本與叫用次數，從沒用過的建議關掉——只算用量，不評內容，2026-09-25 查證）、`debug-your-config`（症狀對照表）、`--safe-mode`（停用所有客製化以排查）、`/context` 的 Skills 列、`/hooks` 瀏覽器。
@@ -631,7 +719,17 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 ## 9. 除錯 — 怎麼知道它真的做了
 
+**先做這幾步：**
+
+1. 打 `/context`，看這次實際載入了哪些 CLAUDE.md、skills、rules。
+2. 要它出示證據：測試輸出、跑了什麼指令與回傳結果，或結果截圖。
+3. sub-agent 說做完了，用 `git diff`／`git log` 確認，不看回報文字。
+
+### 先看實際載入什麼
+
 **懷疑「這個 session 變笨了」，第一步不是換 prompt，是打 `/context`**——看這次實際載入了什麼：哪些 CLAUDE.md／skills／rules 在 context 裡。帶 `paths:` 的規則 compact 後要等碰到匹配檔案才回來；v2.1.304 以前的版本，skill 描述清單 compact 後也不會重載（見第 1 段）。`/context` 同時是第 8 段那組官方診斷工具之一。
+
+### 要它出示證據
 
 官方**幫這個問題命名了**：「The trust-then-verify gap」——Claude 產出看起來合理但沒處理邊界情況的實作。官方的修法一句話：「If you can't verify it, don't ship it.」
 
@@ -643,21 +741,31 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 **讓它自己驗完再交給你，一句話**：同一個 prompt 叫它跑檢查 → `/goal` 設可量測的完成條件 → `Stop` hook 跑你的 script、不過不放行 → 驗證 subagent，成本遞增；四級的寫法見[第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)。共同重點是**把裁決權從執行者手上拿走**。
 
+### 回報與畫面會騙人
+
 **同一批工具呼叫全標錯誤時，先找第一個真正失敗的**（推論）：單一訊息內的平行工具呼叫只要一個失敗，同批其餘會被自動取消並標為錯誤（GitHub issue #22264，2026-10-16，未修復、官方未回應）；依賴平行工具呼叫的流程不能假設批次內各自獨立，見 [[entities/claude-code]]。
 
 **sub-agent 回報「檔案已寫入」不等於檔案存在**：GitHub issue #4462（仍 open，41 則留言）回報 Task tool 啟動的 sub-agent 稱 Write／Edit／MultiEdit 成功、檔案實際未寫入，官方未回應；靠 sub-agent 代寫檔案時，動手前自己確認檔案真的在，見 [[entities/claude-code-known-issues]]。同型的另一個案例是 orchestrator 回報「已新增一行」但分支零 commit，根因是規則要求實作委派給 subagent、沒人真的提交（dev.to，單一作者，2026-12-06）；完成與否看 `git diff`／`git log`，不看回報文字，見 [[topics/community-multi-agent]]。
 
 **某輪看起來沒回應或問題對話框前的說明消失，先別重送**：Fable 5 的回覆偶被誤顯示成 thinking 區塊（#74558），先展開確認；先輸出文字再呼叫 AskUserQuestion 時前面的文字不顯示（#65662，未修復），把說明放進問題本身，見 [[entities/claude-code-known-issues]]。
 
+### 翻紀錄與重現問題
+
 **要看它當時實際看到什麼**：v2.1.300 起 transcript 每次請求多記當時的 system prompt 與 tools，可直接翻；分享 transcript 前要知道裡面現在含完整 system prompt。
 
 除錯本身：`/engineering:debug` 提供重現 → 隔離 → 診斷 → 修復的流程；官方 recipe 建議**直接告訴 Claude 重現指令並給它 stack trace**、說明錯誤是間歇還是穩定發生。無法在本機重現的場景（硬體在迴路、生產限定），這流程第一步就會卡住。
+
+### 社群的偵測與預防
 
 **社群做法：** 靜默失敗的社群對策分兩路——**偵測**與**預防**。偵測面：「你的 AI Subagent 在騙你」一文從 317 色碼平行清理任務的踩坑記錄歸納出 4 種靜默失敗模式（各 subagent 回報「完成」，實際檢查卻不然；dev.to，2026-07-29）；另一獨立來源指出 MCP server 在長 session 中會無聲斷線，Claude Code 對已失效工具的呼叫因此得到靜默失敗，對應做法是心跳檢查＋自動重連。預防面：**對抗性雙 Claude 審查**是目前唯一有多專案追蹤的做法——計畫前做法讓 Agent B 實際讀真實 codebase 挑戰 Agent A 的計畫（2026-06-25）；程式碼完成後做法則是起草者／批評者角色分工，作者追蹤六個生產專案，回報執行後的靜默失敗變少（未給數字），尤其長任務與規格不完整場景（2026-05-12）。三者細節見 [[topics/community-tech-patterns]]。**與官方的關係**：`/goal`／驗證 subagent 解的是「怎麼確認完成」，這些社群做法解的是「怎麼在完成之前先防止樂觀偏差」，兩者互補。
 
 **「說做完了但沒做」的證據導向工具**（皆單一作者、僅星數或自報數據，無第三方採用回饋，首選與判斷以 [[topics/community-tech-tools]]「我卡在這裡」決策表為準）：canary 在 E2E 測試失敗時附螢幕錄影、console log、network HAR 與 Playwright trace；nomos 擋刪測試、改回傳值這類讓編譯器放行的作弊（見 [[topics/community-guardrails]]）；Gravitas 把先查證才完工的紀律套到 Gemini。
 
+### MCP 斷線與沒被呼叫
+
 **MCP 連線莫名斷掉、cache 突然失效時的三個排查方向**（dev.to，2026-11-17）：多個伺服器的 schema 塞滿 context；工具回應超過 8MB 會讓 stdio 伺服器被砍、回報 `Connection closed`（對應官方 issue #105703）；工具順序變動悄悄洗掉 prompt cache。只有 8MB 一項有 issue 佐證，見 [[topics/community-integrations]]。若是「某個工具為什麼沒被呼叫」：一則 dev.to 120 次實測（2026-12-17，單一作者）顯示三個各自宣稱「先檢查我」的 MCP 伺服器，Claude Code 與 Codex 全部照辦（40/40），沒有這句指示的那個伺服器則一次都沒被查（0/20），所以描述裡的優先權指令不會互相稀釋，沒寫的反而被晾著。
+
+### 靜默失敗仍難分辨
 
 **還沒解掉的那一塊（範圍要縮小）**：`/goal` 的評估者不跑工具，只能判斷 Claude 已經在對話中說出來的東西——Claude 沒講的，它抓不到。要真正閉環得靠 `Stop` hook 這種跑 script 的確定性閘。工具失敗、API 錯誤、用量耗盡三種靜默失敗源頭混在一起難以分辨，仍是缺口。
 

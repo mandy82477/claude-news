@@ -4,21 +4,21 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-18"
 status_main: "active"
-days_since_news: 6
+days_since_news: 7
 parent: null
 children: "['entities/mythos-archive']"
 page_role: "hub"
-days_since_news_subtree: 6
+days_since_news_subtree: 7
 inbound_links: 51
 attribution_count: 51
 attribution_last: "2026-12-18"
 top_source: "google-news"
 pending_count: 5
-pending_overdue: 1
-pending_next_review: "2026-12-25"
+pending_overdue: 2
+pending_next_review: "2026-12-26"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-18
 
 > **今日動態**（2026-12-18）
@@ -55,7 +55,7 @@ Mythos 是一般人拿不到的模型：它和 [[entities/fable-5|Fable]] 共用
 
 近期另有 GovCloud (US) 存取擴大：Anthropic 12-10 宣布美國公部門資安團隊可申請經 Bedrock 於 GovCloud 使用 Mythos 5.2 做網攻防禦（完整記錄見下方「時序」12-10 條）。
 
-出口管制已於 2026-06-30 宣布解除、07-01 起全球恢復存取，Mythos 5 可用範圍從機構白名單擴大為全球一般用戶，交換條件為 Anthropic 承諾主動偵測安全風險、配合標準協議、通報惡意活動（天數口徑見 [[topics/anthropic-government-policy]]，完整經過見下方「時序」）。
+出口管制已於 2026-06-30 宣布解除、07-01 起全球恢復存取。Mythos 5 仍只給信任機構，一般用戶拿回的是 Fable 5。交換條件為 Anthropic 承諾主動偵測安全風險、配合標準協議、通報惡意活動（天數口徑見 [[topics/anthropic-government-policy]]，完整經過見下方「時序」）。
 
 Claude Mythos 是 Anthropic 的高能力 AI 模型家族，已確認具備**自主發現並武器化軟體漏洞、生成可執行 exploit** 的能力，是 AI 安全領域的重大里程碑。2026-06-09 起分為兩個版本：**Claude Fable 5**（以 Mythos 架構為核心、附加安全護欄的公開版，史上首款向大眾開放的 Mythos 級模型，見 [[entities/fable-5]]）與 **Claude Mythos 5**（無護欄完整版，僅限信任機構存取）。**2026-09-01 迭代至 5.1 版，2026-11-09 再迭代至 5.2 版**——Fable 5.2 GA、Mythos 5.2 維持信任機構限定存取（見上方「現況」），存取模式的區隔自 2026-06-09 起未變。
 

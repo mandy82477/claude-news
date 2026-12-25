@@ -3,14 +3,14 @@ page: "topics/community-tech-patterns"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 5
 parent: null
-children: "['topics/community-cost', 'topics/community-guardrails', 'topics/community-integrations', 'topics/community-interfaces', 'topics/community-memory', 'topics/community-multi-agent', 'topics/community-skills', 'topics/community-tech-patterns-archive']"
+children: "['topics/community-cost', 'topics/community-creative-tools', 'topics/community-guardrails', 'topics/community-integrations', 'topics/community-interfaces', 'topics/community-memory', 'topics/community-multi-agent', 'topics/community-skills', 'topics/community-tech-patterns-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 53
 attribution_count: 282
 attribution_last: "2026-12-20"
@@ -29,13 +29,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-20
 
-> **子頁只留有證據的做法：35 則只有星數的新工具移出子頁**（2026-12-23）
-> - 從今天起，新做法要進子頁，除了星數還得有一個量過的數字、一個別人的使用回饋，或一句不裝這個工具也能照做的機制。12 月 9 日以來不符合的 35 則原文移到 [[topics/community-tech-patterns-archive#2026-12]]，子頁留下 13 則。
-> - [[topics/community-multi-agent]] 當日新做法：四個 Markdown 檔靠工具範圍分出四個固定角色的 agent 團隊。
-> - 各子頁是逐則證據；「所以該怎麼做」的結論以 [[topics/coding-workflow-guide]] 為準。
+> **多 agent 團隊只用四個 Markdown 檔：靠工具範圍，不靠角色描述**（2026-12-23）
+> - [[topics/community-multi-agent]]：QA 不掛編輯工具、developer 不能自己跑測試，四個固定角色就此分開（dev.to 第一手實作）。
+
+%% 維運備忘 2026-12-23：新做法進子頁的門檻改為除了星數，還要有一個量過的數字、一個別人的使用回饋，或一句不裝這個工具也能照做的機制。12 月 9 日以來不符合的 35 則原文移到 [[topics/community-tech-patterns-archive#2026-12]]，子頁留下 13 則。「子頁是證據、結論以手冊為準」正文摘要已寫，callout 不重複。 %%
 
 ---
 
@@ -125,9 +125,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > 成熟度：✅ 成熟（社群廣泛實踐）／⚡ 活躍（持續演進中）／⏳ 新興（近期出現，尚在探索）
 
-**四類已超過 60 天或算不出最近的動靜，原始條目仍在：**Agent 記憶保護（AGENTS.md 輸出持久化片段，最後動態 2026-10-08，已逾 60 天移出，原始條目見 [[topics/community-memory#2026-10]]）、Agent Loop 終止條件（Loop exit condition 設計模式，最後動態 2026-08-19，已逾 60 天移出，原始條目見 [[topics/community-multi-agent#2026-08]]）、Agent 版本控制（ADR 注入、架構決策文件先於實作，最後動態 2026-07-31，已逾 60 天移出，原始條目見 [[topics/community-tech-patterns-archive#2026-07]]）、跨環境 Agent 記憶（Core Memory Packet，代表技巧與「記憶與知識管理」重疊，已併入該列）。
+**四類已超過 60 天或算不出最近的動靜，原始條目仍在**：Agent 記憶保護（AGENTS.md 輸出持久化片段，最後動態 2026-10-08，已逾 60 天移出，原始條目見 [[topics/community-memory#2026-10]]）、Agent Loop 終止條件（Loop exit condition 設計模式，最後動態 2026-08-19，已逾 60 天移出，原始條目見 [[topics/community-multi-agent#2026-08]]）、Agent 版本控制（ADR 注入、架構決策文件先於實作，最後動態 2026-07-31，已逾 60 天移出，原始條目見 [[topics/community-tech-patterns-archive#2026-07]]）、跨環境 Agent 記憶（Core Memory Packet，代表技巧與「記憶與知識管理」重疊，已併入該列）。
 
-**兩類仍在 60 天內、暫未列入概覽表：**架構邊界合約（HERO-Anti-OverDefense、ANMA YAML contracts、ISO 29148 規格驅動等，最後動態 2026-10-18，原始條目見 [[topics/community-guardrails#2026-10]]）、MCP 長 Session 穩健化（dev.to 三種隱性失效模式排查清單重新出現代表技巧，最後動態 2026-11-17，原始條目見 [[topics/community-integrations#2026-11]]）。
+**兩類仍在 60 天內、暫未列入概覽表**：架構邊界合約（HERO-Anti-OverDefense、ANMA YAML contracts、ISO 29148 規格驅動等，最後動態 2026-10-18，原始條目見 [[topics/community-guardrails#2026-10]]）、MCP 長 Session 穩健化（dev.to 三種隱性失效模式排查清單重新出現代表技巧，最後動態 2026-11-17，原始條目見 [[topics/community-integrations#2026-11]]）。
 
 %% MCP 長 Session 穩健化出現新代表技巧，是否補回「模式概覽」表需比對現有 21 列留表優先序，留待 /wiki-lint 判定，2026-11-17 %%
 

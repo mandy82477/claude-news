@@ -3,14 +3,14 @@ page: "topics/community-guardrails"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-17"
 status_main: "ongoing"
-days_since_news: 7
+days_since_news: 8
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 7
+days_since_news_subtree: 8
 inbound_links: 21
 attribution_count: 27
 attribution_last: "2026-12-17"
@@ -31,11 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-17
 
-> **一則只有星數的新工具移出本頁，最新一則是 Elephant-Goldfish 規格覆核**（2026-12-23）
-> ProjectArchitect 只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。留在本頁最新的一則是 12 月 11 日的 Elephant-Goldfish：掌握完整脈絡的 agent 寫規格，再交給多個沒看過討論的全新 agent 只靠規格覆核，寫不出來就代表規格不完整。
+> **Elephant-Goldfish：讓沒看過討論的 agent 只靠規格覆核，寫不出來就是規格不完整**（2026-12-11）
+> dev.to 作者分享的 Google 內部流程：掌握完整脈絡的 agent 先寫規格，再交給多個全新 agent 分五階段覆核；還沒有外部採用回報。
+
+%% 維運備忘 2026-12-23：ProjectArchitect 只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。 %%
 
 ---
 

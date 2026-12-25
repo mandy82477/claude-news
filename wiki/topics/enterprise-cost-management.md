@@ -3,14 +3,14 @@ page: "topics/enterprise-cost-management"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-19"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-07"
 status_main: "ongoing"
-days_since_news: 17
+days_since_news: 18
 parent: null
 children: "['topics/enterprise-cost-management-archive']"
 page_role: "hub"
-days_since_news_subtree: 17
+days_since_news_subtree: 18
 inbound_links: 46
 attribution_count: 13
 attribution_last: "2026-11-23"
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-07
 
-> **Claude Code 傳新增即時成本控管功能**（2026-11-23）
-> Techzine Global 報導開發者編碼過程中可即時監看並控制用量花費，不必等帳單才知道超支；是否即 10-29 TechCrunch 已報導但未載名稱的支出能見度新工具，待官方文件確認，詳見 [[topics/enterprise-cost-management#缺口 vs 官方對應]]。
+> **送了 Claude Max，計畫多開 14%，論文投稿沒變多**（2026-12-07）
+> Anthropic 隨機對照研究：研究者獲贈兩個月 Claude Max，六個月內多啟動 14% 計畫，投稿數未顯著增加。評估導入成效時，別把開工變多當成產出變多；結果限社會科學，不能外推到軟體團隊。
 
 ---
 

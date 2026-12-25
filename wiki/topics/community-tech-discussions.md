@@ -3,14 +3,14 @@ page: "topics/community-tech-discussions"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 58
 attribution_count: 252
 attribution_last: "2026-12-24"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 
 > **反方視角加入：個別抵制對企業與 API 營收為主的 Anthropic 殺傷力有限**（2026-12-24）
@@ -60,7 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **CLAUDE.md 與提示詞該寫多少**：寫滿規則讓它照做，還是愈精簡愈準 | 僵住 | 2026-08-28「指令堆疊難以追溯」（[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]） | 官方一手 ＋ 跨平台多來源 | 官方 2026-07-24 部落格：Claude 5 世代已移除逾八成 Claude Code 系統提示詞，程式評測無可測量的退步 |
 | **thinking 內容能不能自己核驗** | 僵住 | 2026-06-23「Extended Thinking 為摘要」（[[topics/community-tech-discussions#2026-06]]） | 官方文件 ＋ 單次高互動討論 | 官方文件：5 世代預設不回思考內容、只回加密簽名，需要完整輸出得另行洽談（2026-09-06 查證） |
 
-**狀態怎麼看：**還在吵＝六十天內雙方都還有人出手；已吵出共識＝多方指向同一結論、近期沒有新的反方證據；僵住＝超過六十天沒有新證據，雙方也都沒有再推進。
+**狀態怎麼看**：還在吵＝六十天內雙方都還有人出手；已吵出共識＝多方指向同一結論、近期沒有新的反方證據；僵住＝超過六十天沒有新證據，雙方也都沒有再推進。
 
 **僵住逾半年、移出上表的一場：** HTML 還是 Markdown 當輸出格式——最後一則證據 2026-05-20 官方 Blog 背書（原文見 [[topics/community-tech-discussions-archive#2026-05]]），之後沒有人再推進，無官方立場。
 

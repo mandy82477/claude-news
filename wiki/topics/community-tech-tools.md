@@ -3,15 +3,15 @@ page: "topics/community-tech-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-18"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 6
+days_since_news: 7
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 6
+days_since_news_subtree: 7
 inbound_links: 68
 attribution_count: 21
 attribution_last: "2026-11-19"
@@ -30,11 +30,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-18
 
-> **工具目錄只留有人實際在用的 30 個**（2026-12-22）
-> 還在觀望、沒有使用回報的工具不再列進目錄；它們與哪個症狀有關、為什麼還不推薦，寫在各症狀的推薦細節並附連結。各症狀列首選都沒動。
+> **帳單爆了多一個預防式做法 Flamerix，各症狀的首選都沒變**（2026-12-18）
+> 約 70 行的 Bun preload，關掉每 30 秒重送對話來產生狀態列的計時器；作者自估這筆占花費 16.4%，他人測得約 8–26%。
+
+%% 維運備忘 2026-12-22：目錄只留有人實際在用的 30 個。還在觀望、沒有使用回報的不列進目錄；它們與哪個症狀有關、為什麼還不推薦，寫在各症狀的推薦細節並附連結。各症狀列首選都沒動。 %%
 
 ---
 

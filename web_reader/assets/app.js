@@ -103,6 +103,8 @@
 
   // Status sort priority (lower = higher priority / shown first in desc)
   const STATUS_PRIORITY = { active:0, ongoing:0, '公開測試版':1, monitoring:1, warn:2, '秘密開發中':2, '測試中（未公開）':2, rumoured:3, resolved:4, deprecated:5 };
+  // 同是 active 的模型頁，依身分再分先後（與列表上印的字一致）
+  const MODEL_ROLE_RANK = { '前代': 0.2, 'Legacy': 0.4, '限定機構': 0.6 };
   function statusPriority(s) {
     const k = (s || '').toLowerCase().trim();
     for (const [pat, v] of Object.entries(STATUS_PRIORITY)) {
@@ -115,8 +117,8 @@
     return [...items].sort((a, b) => {
       let av, bv;
       if (key === 'status') {
-        av = statusPriority(a.status);
-        bv = statusPriority(b.status);
+        av = statusPriority(a.status) + (MODEL_ROLE_RANK[a.modelRole] || 0);
+        bv = statusPriority(b.status) + (MODEL_ROLE_RANK[b.modelRole] || 0);
       } else if (key === 'kbType') {
         av = kbSortGroupOf(a);
         bv = kbSortGroupOf(b);
@@ -151,7 +153,7 @@
   window.setDomainFilter = function (domain) {
     activeDomain = domain;
     // Update chip active state
-    document.querySelectorAll('.domain-chip').forEach(btn => {
+    document.querySelectorAll('.domain-chip[data-domain]').forEach(btn => {
       btn.classList.toggle('domain-chip--active', btn.dataset.domain === domain);
     });
     renderKbRows();
@@ -435,6 +437,14 @@
     if (!label) return s || '';
     const anno = statusAnnotation(s);
     return anno ? `${label}（${anno}）` : label;
+  }
+
+  // 模型頁印身分（現行／前代／Legacy／限定機構，build_web.py build_model_lineup 算），
+  // 因為 11 頁的狀態值全是 active，印出來分不出新舊；算不出身分的頁與其他頁型照舊印狀態。
+  function statusPillHtml(item, full) {
+    if (item.modelRole) return `<span class="pill pill--role${item.modelRole === '現行' ? ' is-current' : ''}">${esc(item.modelRole)}</span>`;
+    if (full && !item.status) return '';
+    return `<span class="pill pill--${item.pill}">${esc((full ? statusLabelFull : statusLabelShort)(item.status))}</span>`;
   }
 
   // ── Story HTML ───────────────────────────────────────────────────────────────
@@ -803,7 +813,7 @@
 <div class="${rowCls}" onclick="openWikiPage('${esc(item.id)}','${item._kbBaseType}')">
   <div class="entity-row__name"><span class="entity-row__zh">${esc(item.name || item.id)}</span><span class="entity-row__slug">${esc(item.id)}</span></div>
   <div><span class="kb-type-pill kb-type-pill--${typePillCls}">${weekly ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px;margin-right:3px"><rect x="3" y="5" width="18" height="16" rx="1"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="8" y1="3" x2="8" y2="7"></line><line x1="16" y1="3" x2="16" y2="7"></line></svg>' : ''}${esc(typeLabel)}</span></div>
-  <div><span class="pill pill--${item.pill}">${esc(statusLabelShort(item.status))}</span></div>
+  <div>${statusPillHtml(item, false)}</div>
   <div class="entity-row__summary">${esc(item.latestHeadline || item.summary || '')}</div>
   <div class="entity-row__updated"${item.snapshotDate ? ' title="榜單快照日"' : ''}>${item.lastNewsUpdate === today ? '<span class="badge-new">今日</span>' : ''}${esc(listDate(item))}</div>
 </div>`;
@@ -1634,66 +1644,225 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
   }
 
   // ── Enterprise tracker matrix renderer ───────────────────────────────────────
-  const ET_STATUS = {
-    active:    { bg: 'et-active',    icon: '✅', label: '使用中' },
-    warning:   { bg: 'et-warning',   icon: '⚠️', label: '縮減中' },
-    switching: { bg: 'et-switching', icon: '🔄', label: '切換中' },
-    exited:    { bg: 'et-exited',    icon: '❌', label: '已退出' },
-    unknown:   { bg: 'et-unknown',   icon: '❓', label: '未確認' },
-  };
+  // 狀態只用文字與墨色深淺分，不用色塊、不用 emoji
+  const ET_STATUS = { active: '使用中', warning: '縮減中', switching: '切換中', exited: '已退出', unknown: '未確認' };
+  const ET_TOOL_GROUPS = ['Claude Code', 'Claude API', 'Claude 其他', '其他工具'];  // 同 build_web.py ENTERPRISE_TOOL_GROUPS
+  const ET_TABLE_ANCHOR = '企業工具使用現況';  // 現況表所在節；清單與矩陣都接在這一節
 
-  const ET_TABLE_ANCHOR = '企業工具使用現況';  // 正文既有的摘要表所在節；手機改看這張
+  // 原表在圖示後面另寫了字（「⚠️ 有爭議」）就照印，否則印標準詞
+  function entStatusLabel(row) {
+    const own = String(row.status || '').replace(/[^\p{L}\p{N}（）()／、 ]/gu, '').trim();
+    return own || ET_STATUS[row.statusKey] || ET_STATUS.unknown;
+  }
+
+  // 只有年份或年月的日期照印；完整日期去掉年份（矩陣格子窄）
+  function entShortDate(d) {
+    return /^\d{4}-\d{2}-\d{2}/.test(d || '') ? d.slice(5, 10) : (d || '');
+  }
+
+  function entMatches(row, state) {
+    return (!state.status || row.statusKey === state.status) && (!state.tool || (row.toolGroups || []).includes(state.tool));
+  }
+
   function renderEnterpriseMatrix(tracker) {
     const { enterprises, tools, matrix } = tracker;
     if (!enterprises?.length || !tools?.length) return '';
-
-    // shorten tool names for column headers
-    const shortTool = t => t.replace('（API）','').replace('（API）','').replace(' CLI','').replace('Anthropic ','');
-
+    const shortTool = t => t.replace('（API）', '').replace(' CLI', '').replace('Anthropic ', '');
     const thead = `<tr>
       <th class="et-th-ent">企業</th>
-      <th class="et-th-size">規模</th>
       ${tools.map(t => `<th class="et-th-tool" title="${esc(t)}">${esc(shortTool(t))}</th>`).join('')}
     </tr>`;
-
-    const tbody = enterprises.map(({ name, size }) => {
-      const cells = tools.map(tool => {
-        const cell = (matrix[name] || {})[tool];
-        if (!cell) return `<td class="et-cell et-empty">—</td>`;
-        const s = ET_STATUS[cell.statusKey] || ET_STATUS.unknown;
-        const dateStr = cell.eventDate
-          ? `<span class="et-date">${cell.eventDate.slice(5)}</span>`  // MM-DD
-          : '';
-        const tooltip = [cell.note, cell.confirmedDate ? `確認: ${cell.confirmedDate}` : ''].filter(Boolean).join(' · ');
-        return `<td class="et-cell ${s.bg}" title="${esc(tooltip)}">
-          <span class="et-icon">${s.icon}</span>${dateStr}
-        </td>`;
-      }).join('');
-      const sizeClass = size === '頂尖' ? 'et-size--top' : '';
-      return `<tr>
+    const tbody = enterprises.map(({ name }) => `<tr>
         <td class="et-ent">${esc(name)}</td>
-        <td class="et-size ${sizeClass}">${esc(size)}</td>
-        ${cells}
-      </tr>`;
-    }).join('');
-
-    const legend = Object.values(ET_STATUS).map(s =>
-      `<span class="et-legend-item"><span class="${s.bg} et-legend-dot"></span>${s.label}</span>`
-    ).join('');
+        ${tools.map(tool => {
+          const cell = (matrix[name] || {})[tool];
+          if (!cell) return '<td class="et-cell et-empty">—</td>';
+          const key = ET_STATUS[cell.statusKey] ? cell.statusKey : 'unknown';
+          const date = entShortDate(cell.eventDate);
+          return `<td class="et-cell et-cell--${key}">${esc(entStatusLabel(cell))}${date ? `<span class="et-date">${esc(date)}</span>` : ''}</td>`;
+        }).join('')}
+      </tr>`).join('');
 
     // ≤480px：二十幾欄的矩陣在手機上首屏只剩公司名，不顯示（design.css `.et-mobile-note` 區塊），
-    // 改給一句說明並指到正文既有的「企業工具使用現況」表；桌機照舊橫捲。
-    const tableHref = routeHash({ view: 'page', id: 'enterprise-tool-tracker', anchor: ET_TABLE_ANCHOR });
+    // 改給一句說明並指回上面的清單；桌機照舊橫捲。
+    const listHref = routeHash({ view: 'page', id: 'enterprise-tool-tracker', anchor: ET_TABLE_ANCHOR });
     return `<div class="et-wrap">
-  <p class="et-mobile-note">矩陣請用桌機查看（${enterprises.length} 家企業 × ${tools.length} 種工具，手機螢幕放不下）。每家用什麼、現在的狀態，看下面的<a class="wikilink" href="${esc(tableHref)}">${esc(ET_TABLE_ANCHOR)}</a>表。</p>
-  <div class="et-legend">${legend}</div>
+  <p class="et-mobile-note">矩陣請用桌機查看（${enterprises.length} 家企業 × ${tools.length} 種工具，手機螢幕放不下）。同一份資料就是上面的<a href="${esc(listHref)}">企業清單</a>。</p>
+  <div class="wkids__h et-h">矩陣：哪家同時用幾種工具<small>${enterprises.length} 家 × ${tools.length} 種，同一家同一工具有多筆時只印最新一筆，日期是狀態生效日</small></div>
   <div class="et-scroll">
     <table class="et-matrix">
       <thead>${thead}</thead>
       <tbody>${tbody}</tbody>
     </table>
   </div>
-  <p class="et-hint">hover 格子查看備註 · 日期欄為狀態生效時間點</p>
+</div>`;
+  }
+
+  // 現況表 → 可篩選清單（同一份資料換排法，欄位一個不少），矩陣接在清單後面。
+  // 格子內容直接取自已渲染的表格，連結與查證標記才不會掉；列數對不上就保留原表。
+  function enhanceEnterprisePage(root, tracker) {
+    const body = root && root.querySelector('.detail__body');
+    const h2 = body && [...body.querySelectorAll('h2')].find(h => h.textContent.trim() === ET_TABLE_ANCHOR);
+    if (!h2) return;
+    let tbl = h2.nextElementSibling;
+    while (tbl && tbl.tagName !== 'TABLE' && tbl.tagName !== 'H2') tbl = tbl.nextElementSibling;
+    if (!tbl || tbl.tagName !== 'TABLE') return;
+    const rows = tracker.rows || [];
+    const trs = [...tbl.querySelectorAll('tbody tr')];
+    if (!rows.length || trs.length !== rows.length || !rows[0].toolGroups) {
+      console.warn('企業現況表列數與資料對不上，保留原表', trs.length, rows.length);
+      tbl.insertAdjacentHTML('afterend', renderEnterpriseMatrix(tracker));
+      return;
+    }
+    const items = rows.map((r, i) => {
+      const c = n => (trs[i].cells[n] ? trs[i].cells[n].innerHTML.trim() : '');
+      const day = r.eventDate || (/\d{4}-\d{2}-\d{2}/.exec(r.confirmedDate) || [''])[0];
+      const src = r.source ? `<a href="${esc(routeHash({ view: 'page', id: 'enterprise-tool-tracker', anchor: r.source }))}">來源段</a>` : '';
+      return `<li class="entl__row" data-ent="${i}">
+<span class="entl__date">${esc(day)}</span>
+<div class="entl__main">
+<div class="entl__head"><span class="entl__name">${c(0)}</span><span class="entl__size">${c(1)}</span></div>
+<div class="entl__use"><span class="entl__st entl__st--${esc(r.statusKey)}">${esc(entStatusLabel(r))}</span><span>${c(2)}</span></div>
+<p class="entl__note">${c(5)}</p>
+<div class="entl__foot"><span>${r.eventDate ? `生效 ${esc(r.eventDate)}` : '生效日未載'}</span><span>確認 ${c(6)}</span>${src}</div>
+</div></li>`;
+    }).join('');
+    const count = f => rows.filter(f).length;
+    const chip = (kind, val, label, n) =>
+      `<button type="button" class="domain-chip${val ? '' : ' domain-chip--active'}" data-ek="${kind}" data-ev="${esc(val)}" aria-pressed="${!val}">${esc(label)} ${n}</button>`;
+    const box = document.createElement('section');
+    box.className = 'entl';
+    box.setAttribute('aria-label', '企業清單');
+    box.innerHTML = `<div class="entl__filter"><span class="entl__k">動作</span><div class="domain-chips" role="group" aria-label="依動作篩選">
+${chip('status', '', '全部', rows.length)}${Object.keys(ET_STATUS).filter(k => count(r => r.statusKey === k)).map(k =>
+      chip('status', k, k === 'warning' ? '縮減或有爭議' : ET_STATUS[k], count(r => r.statusKey === k))).join('')}
+</div></div>
+<div class="entl__filter"><span class="entl__k">工具</span><div class="domain-chips" role="group" aria-label="依工具篩選">
+${chip('tool', '', '全部', rows.length)}${ET_TOOL_GROUPS.filter(g => count(r => r.toolGroups.includes(g))).map(g => chip('tool', g, g, count(r => r.toolGroups.includes(g)))).join('')}
+</div></div>
+<p class="entl__count" aria-live="polite"></p>
+<ul class="entl__list">${items}</ul>`;
+    const state = { status: '', tool: '' };
+    const lis = [...box.querySelectorAll('.entl__row')];
+    const draw = () => {
+      let n = 0;
+      lis.forEach((li, i) => { const on = entMatches(rows[i], state); li.hidden = !on; if (on) n++; });
+      box.querySelector('.entl__count').textContent = n
+        ? `顯示 ${n}／${rows.length} 筆，新的在上。一筆寫兩種工具會同時算進兩類。` : '沒有同時符合兩個條件的紀錄，換一個試試。';
+    };
+    box.addEventListener('click', e => {
+      const b = e.target.closest('[data-ek]');
+      if (!b) return;
+      state[b.dataset.ek] = b.dataset.ev;
+      box.querySelectorAll(`[data-ek="${b.dataset.ek}"]`).forEach(x => {
+        x.classList.toggle('domain-chip--active', x === b);
+        x.setAttribute('aria-pressed', String(x === b));
+      });
+      draw();
+    });
+    draw();
+    tbl.replaceWith(box);
+    box.insertAdjacentHTML('afterend', renderEnterpriseMatrix(tracker));
+  }
+
+  // ── 產品漏洞頁：填版本號，看哪些洞還沒補到你 ─────────────────────────────────
+  // 資料：build_web.py parse_vuln_fixes（已知問題頁安全節）。比對全在瀏覽器裡做，不送出也不儲存。
+  // 條目多半沒寫受影響的起始版本，所以只能說「修補版比你新」，不能說「你中了」。
+  const VULN_KIND_LABEL = { open: '未修復', refused: '官方拒修', unverified: '查無官方說法' };
+
+  // 「2.1.311」「v2.1.311」「2.1.311 (Claude Code)」→ [2,1,311]；其餘回 null
+  function parseCcVersion(text) {
+    const m = /^v?(\d{1,4})\.(\d{1,4})\.(\d{1,6})(?:\s*\(Claude Code\))?$/i.exec(String(text || '').trim());
+    return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : null;
+  }
+  function cmpVersion(a, b) {
+    for (let i = 0; i < 3; i++) if (a[i] !== b[i]) return a[i] - b[i];
+    return 0;
+  }
+  // 每一條必落在四組之一；讀不到修補版本的進 unknown，不得消失
+  function vulnGroups(items, ver) {
+    const out = { ahead: [], covered: [], unknown: [], standing: [] };
+    items.forEach(it => {
+      const fix = it.kind === 'fixed' ? parseCcVersion(it.fix) : null;
+      if (fix) (cmpVersion(fix, ver) > 0 ? out.ahead : out.covered).push(it);
+      else if (VULN_KIND_LABEL[it.kind]) out.standing.push(it);
+      else out.unknown.push(it);
+    });
+    return out;
+  }
+
+  function vulnCheckOutHtml(data, text) {
+    const ch = data.channels;
+    const link = it => `<a href="${esc(routeHash({ view: 'page', id: data.source, anchor: it.title }))}">${esc(it.name)}</a>`;
+    const row = (tag, it) => `<li><span class="vchk__v">${esc(tag)}</span><div>${link(it)}${it.impact ? `<p>${esc(it.impact)}</p>` : ''}</div></li>`;
+    const ver = parseCcVersion(text);
+    if (!ver) {
+      const n = k => data.items.filter(i => i.kind === k).length;
+      const parts = [`${n('fixed')} 條有修補版本`];
+      Object.keys(VULN_KIND_LABEL).forEach(k => { if (n(k)) parts.push(`${n(k)} 條${VULN_KIND_LABEL[k]}`); });
+      if (n('unknown')) parts.push(`${n('unknown')} 條版本不明`);
+      return `${text.trim() ? '<p class="vchk__bad">版本號要三段，像 2.1.311。</p>' : ''}
+<p>${ch ? `目前穩定版 ${esc(ch.stable)}${ch.checked ? `（${esc(ch.checked)} 查證）` : ''} · ` : ''}共 ${data.total} 條：${parts.join('、')}。</p>`;
+    }
+    const g = vulnGroups(data.items, ver), v = ver.join('.');
+    const top = ch && parseCcVersion(ch.latest || ch.stable);
+    const list = (h, rows) => (rows.length ? `<div class="vchk__h">${h}<small>${rows.length} 條</small></div><ul class="vchk__list">${rows.join('')}</ul>` : '');
+    return `${top && cmpVersion(ver, top) > 0 ? `<p class="vchk__bad">${esc(v)} 比本站查證到的最新版 ${esc(top.join('.'))} 還新，先確認沒有打錯。</p>` : ''}
+${g.ahead.length ? list('修補版本比你新，先升級', g.ahead.map(i => row(i.fixText || i.fix, i)))
+      : '<div class="vchk__h">沒有修補版本比你新的漏洞</div>'}
+<p>已涵蓋 ${g.covered.length} 條：修補版本等於或早於 ${esc(v)}。</p>
+${list('版本不明，自己點進去看', g.unknown.map(i => row('版本不明', i)))}
+${list('沒有修補版本可升', g.standing.map(i => row(VULN_KIND_LABEL[i.kind], i)))}`;
+  }
+
+  function enhanceVulnCheck(root, data) {
+    const body = root && root.querySelector('.detail__body');
+    if (!body || !data || !(data.items || []).length) return;
+    const box = document.createElement('section');
+    box.className = 'vchk';
+    box.setAttribute('aria-label', '用版本號對照漏洞');
+    box.innerHTML = `<div class="vchk__in"><label for="vchk-ver">你的 Claude Code 版本</label>
+<input id="vchk-ver" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40" placeholder="例如 2.1.311">
+<span class="vchk__tip">執行 <code>claude --version</code> 查</span></div>
+<div class="vchk__out" aria-live="polite"></div>
+<p class="vchk__foot">只對照<a href="${esc(routeHash({ view: 'page', id: data.source }))}">已知問題頁</a>安全節的 ${data.total} 條；多數沒寫從哪一版開始受影響，所以「修補版本比你新」不等於一定中招。Vite、Docker、MCP SDK 等不在內，見下方結論。版本號只在你的瀏覽器裡比對。</p>`;
+    const input = box.querySelector('input'), out = box.querySelector('.vchk__out');
+    const draw = () => { out.innerHTML = vulnCheckOutHtml(data, input.value); };
+    input.addEventListener('input', draw);
+    draw();
+    const callout = body.querySelector(':scope > blockquote');
+    if (callout) callout.after(box); else body.prepend(box);
+  }
+
+  // 沒有自己標題的條目（清單項）也要能被連到：拿條目開頭的粗體字當錨點。
+  // 值＝第幾個粗體字是條目名（已知問題頁的第一個是狀態）。
+  const LEAD_ITEM_PAGES = { 'claude-code-known-issues': 1, 'enterprise-tool-tracker': 0 };
+  function tagLeadItems(id, body) {
+    const nth = LEAD_ITEM_PAGES[id];
+    if (nth === undefined || !body) return;
+    body.querySelectorAll('li').forEach(li => {
+      const b = li.querySelectorAll('strong')[nth];
+      const slug = b && headingSlug(b.textContent);
+      if (slug && !li.id && !document.getElementById(slug)) li.id = slug;
+    });
+  }
+
+  // ── 模型頁頂的陣容條：現行四款一列、同族各代一列 ──────────────────────────────
+  // 資料：build_web.py build_model_lineup。手機只留同族那一列與一句說明，頁頂 callout 才落在第一屏。
+  function modelBarHtml(item) {
+    const L = (window.WIKI_DATA || {}).modelLineup;
+    if (!L || !item.modelRole) return '';
+    const tab = (m, label, note) => `<a class="wfam__tab${m.id === item.id ? ' is-on' : ''}" href="${esc(routeHash({ view: 'page', id: m.id }))}"${m.id === item.id ? ' aria-current="page"' : ''} title="${esc(m.name)}">${esc(label)}${note ? `<small>${esc(note)}</small>` : ''}</a>`;
+    const pickHref = esc(routeHash({ view: 'page', id: 'model-comparison' }));
+    const fam = L.families[item.modelFamily] || [];
+    const me = fam.find(m => m.id === item.id), now = fam[0];
+    const line = item.modelRole === '限定機構' ? `本頁的模型只開放給授權機構，一般帳號不能用；能用的看<a href="${pickHref}">選型對照</a>。`
+      : item.modelRole !== '現行' && me ? `本頁是${item.modelRole === 'Legacy' ? ' Legacy' : '前代'}${me.retire ? `，退役${esc(me.retire)}` : ''}；新專案看 <a href="${esc(routeHash({ view: 'page', id: now.id }))}">${esc(now.name)}</a>。`
+      : '';
+    return `<div class="mline${fam.length || line ? '' : ' mline--now-only'}">
+<nav class="wfam mline__now" aria-label="現行模型"><span class="mline__k">現行</span>${L.current.map(m => tab(m, m.name, m.position)).join('')}<a class="wfam__tab mline__pick" href="${pickHref}">選型對照</a></nav>
+${fam.length ? `<nav class="wfam mline__fam" aria-label="${esc(item.modelFamily)} 各代"><span class="mline__k">${esc(item.modelFamily)}</span>${fam.map(m => tab(m, m.name.replace(item.modelFamily + ' ', ''), m.role)).join('')}</nav>` : ''}
+${line ? `<p class="mline__note">${line}</p>` : ''}
 </div>`;
   }
 
@@ -2717,7 +2886,7 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     const metaRows = [];
     // dup＝頁頂 pill 已經印過同一個值；手機把 meta 壓成一行時不再印第二次（design.css .detail__meta-row--dup）
     if (item.entityType && !isPerson) metaRows.push({ label: '類型',     val: item.entityType, dup: true });
-    if (item.status && !isPerson)     metaRows.push({ label: '狀態',     val: statusLabelFull(item.status), dup: true });
+    if (item.status && !isPerson)     metaRows.push({ label: '狀態',     val: item.modelRole || statusLabelFull(item.status), dup: true });
     if (item.firstSeen)  metaRows.push({ label: '首次出現', val: item.firstSeen });
     if (item.startDate)  metaRows.push({ label: '開始日期', val: item.startDate });
     if (item.lastUpdated)metaRows.push({ label: '最後更新', val: item.lastUpdated });
@@ -2730,11 +2899,7 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
     const _pt = item.pageType || type;
     const typeLabel = _pt === 'entity' ? '實體' : _pt === 'radar' ? '熱度雷達' : _pt === 'overview' ? '總覽' : '議題';
 
-    // ── Enterprise tracker: inject matrix above markdown body ─────────────
     let trackerHtml = '';
-    if (id === 'enterprise-tool-tracker' && item.enterpriseTracker) {
-      trackerHtml = renderEnterpriseMatrix(item.enterpriseTracker);
-    }
     // ── 投資訊號母頁：事件時間軸放最上面（讀者要先看到「接下來盯什麼」）────
     const hasMarketBoard = id === 'market-signals' && Array.isArray(item.marketEvents) && item.marketEvents.length > 0;
     // 順序：先給最新幾則判讀全文（讀者來這頁是要讀判讀、學一課），再給事件時間軸
@@ -2787,13 +2952,13 @@ ${older.length ? `<div class="weekly-list-count">共 ${index.length} 份週報 �
 
     $('#detail-content').innerHTML = `
 <div class="detail__type-row">
-  ${item.status ? `<span class="pill pill--${item.pill}">${esc(statusLabelFull(item.status))}</span>` : ''}
+  ${statusPillHtml(item, true)}
   <span class="pill pill--gray">${esc(isPerson ? '人物' : (item.entityType || typeLabel))}</span>
   ${item.updateFreq ? `<span class="pill pill--weekly">🗓️ ${/每日/.test(item.updateFreq) ? '每日' : '週更'}</span>` : ''}
   ${matrixRoleChipHtml(item)}
 </div>
 ${crumbHtml}
-${familyBarHtml(id)}
+${familyBarHtml(id)}${modelBarHtml(item)}
 <h1 class="detail__h1">${esc(item.name)}</h1>
 ${isPerson ? personHeadHtml(item) : (metaRows.length ? `<div class="detail__meta">${metaHtml}</div>` : '')}
 ${trackerHtml}
@@ -2809,6 +2974,9 @@ ${isPerson ? '' : olderHtml}`;
     } else renderOnward(id, $('#detail-minimap'));
     makeTablesSortable($('#detail-content'));
     enhanceCallout($('#detail-content'));
+    if (id === 'enterprise-tool-tracker' && item.enterpriseTracker) enhanceEnterprisePage($('#detail-content'), item.enterpriseTracker);
+    if (item.vulnCheck) enhanceVulnCheck($('#detail-content'), item.vulnCheck);
+    tagLeadItems(id, $('#detail-content .detail__body'));
     if (id === 'community-tech-tools') injectToolsInsights($('#detail-content'));
     if (id === 'market-signals') enhanceMarketPage($('#detail-content'), hasMarketBoard ? item.marketEvents : []);
     if (hasRadarBoard) enhanceRadarPage($('#detail-content'), item.radarFeatures, item.radarPicks);
@@ -2962,10 +3130,11 @@ ${isPerson ? '' : olderHtml}`;
   }
   // 窄螢幕橫捲時把目前分頁捲進可視範圍（只捲分頁列本身，不動視窗）
   function familyBarScroll() {
-    const bar = document.querySelector('#detail-content .wfam');
-    const on = bar && bar.querySelector('.is-on');
-    if (!bar || !on || bar.scrollWidth <= bar.clientWidth) return;
-    bar.scrollLeft = Math.max(0, on.offsetLeft - bar.offsetLeft - 16);
+    document.querySelectorAll('#detail-content .wfam').forEach(bar => {
+      const on = bar.querySelector('.is-on');
+      if (!on || bar.scrollWidth <= bar.clientWidth) return;
+      bar.scrollLeft = Math.max(0, on.offsetLeft - bar.offsetLeft - 16);
+    });
   }
 
   // 「本頁的子題」「往哪去」共用的一列

@@ -3,14 +3,14 @@ page: "topics/community-multi-agent"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 21
 attribution_count: 20
 attribution_last: "2026-12-23"
@@ -31,11 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-23
 
-> **四個 Markdown 檔跑出固定角色的 agent 團隊；六則只有星數的新工具移出本頁**（2026-12-23）
-> dev.to 第一手實作：四個 Markdown 檔靠工具範圍（不是角色描述）分出 tech-lead、developer、QA、documenter 四個角色，QA 不掛編輯工具、developer 不能自己跑測試。另外，12 月 9 日以來只有 GitHub 星數可查的六則新工具（orca、agentbox 等）原文移到 [[topics/community-tech-patterns-archive#2026-12]]。
+> **四個 Markdown 檔跑出固定角色的 agent 團隊，靠工具範圍而不是角色描述約束**（2026-12-23）
+> dev.to 第一手實作：分成 tech-lead、developer、QA、documenter；QA 不掛編輯工具，developer 不能自己跑測試。還沒有第三方複現。
+
+%% 維運備忘 2026-12-23：12 月 9 日以來只有 GitHub 星數可查的六則新工具（orca、agentbox 等）原文移到 [[topics/community-tech-patterns-archive#2026-12]]。 %%
 
 ---
 

@@ -519,6 +519,79 @@ def check_wikilinks(all_md_files: list[Path]) -> int:
     return warns
 
 
+# 工具欄是自由文字（「Claude API（MCP 整合）」「Claude Code → Qoder」），篩選鈕要先歸成四類。
+# 一格寫兩種工具就歸進兩類，所以各鈕的筆數相加會大於總筆數。
+ENTERPRISE_TOOL_GROUPS = ("Claude Code", "Claude API", "Claude 其他", "其他工具")
+
+
+def enterprise_tool_groups(tool: str) -> list[str]:
+    found = set()
+    # 括號裡是補充說明（「非僅 Claude Code」），只有「API 整合」這種會改變歸類
+    for part in re.split(r"[＋+→]", re.sub(r"[（(]([^）)]*)[）)]", lambda m: "〔API〕" if m.group(1).startswith("API") else "", tool)):
+        name = part.strip()
+        if not name:
+            continue
+        if name.startswith("Claude Code"):
+            found.add("Claude Code")
+        elif name.startswith("Claude API") or name.startswith("Claude〔API〕"):
+            found.add("Claude API")
+        elif name.startswith("Claude"):
+            found.add("Claude 其他")
+        else:
+            found.add("其他工具")
+    return [g for g in ENTERPRISE_TOOL_GROUPS if g in found]
+
+
+def _enterprise_sources(raw: str) -> tuple[list[str], list[tuple[str, str]]]:
+    """（細節條目的粗體開頭, 時序段的 (標題, 內文)）；兩者的字串就是網頁上的錨點。"""
+    details, dated = [], []
+    section, head, buf = "", "", []
+    for line in raw.splitlines() + ["## "]:
+        if re.match(r"^#{2,4}\s", line):
+            if head:
+                dated.append((head, "\n".join(buf)))
+            head, buf = "", []
+            m = re.match(r"^(#{2,4})\s+(.*?)\s*$", line)
+            if m and len(m.group(1)) == 2:
+                section = m.group(2)
+            elif m and section == "時序":
+                head = m.group(2)
+            continue
+        if head:
+            buf.append(line)
+        m = re.match(r"^- \*\*(.+?)\*\*", line)
+        if m and section == "企業工具使用現況":
+            details.append(m.group(1))
+    return details, dated
+
+
+def enterprise_source_anchor(row: dict, details: list, dated: list) -> str:
+    """這一列在本頁的來源段：同日的時序 → 同日的細節條目 → 同月的時序總結。
+
+    只收內文真的提到這家企業的段落；找不到回空字串（讀者看到的是沒有連結，不是連錯）。
+    不用「同名就好」當後備：同一家常有好幾筆，JPMorgan 香港退出會連到美國本部的支出上限。
+    """
+    name = re.split(r"[（(]", row["enterprise"])[0].strip()
+    # 頁內對同一家有中英兩種寫法，只列實際出現過的
+    names = [name] + {"Goldman Sachs": ["高盛"], "JPMorgan Chase": ["JPMorgan", "摩根大通"], "Fujitsu": ["富士通"],
+                      "LG Group": ["LG"], "TCS": ["TCS"], "DXC Technology": ["DXC"], "哈佛 FAS": ["哈佛"],
+                      "Alberta 省政府": ["Alberta"], "加州州政府": ["加州"], "美國參議院": ["參議院"]}.get(name, [])
+    hit = lambda text: any(n in text for n in names)
+    dates = _ISO_DATE_RE.findall(row["confirmedDate"]) + _ISO_DATE_RE.findall(row["eventDate"])
+    for d in dates:
+        for head, body in dated:
+            if head == d and hit(body):
+                return head
+    for title in details:
+        if hit(title) and any(d[5:] in title for d in dates):
+            return title
+    for d in dates:
+        for head, body in dated:
+            if head.startswith(d[:7]) and hit(body):
+                return head
+    return ""
+
+
 def parse_enterprise_tracker(f: Path) -> dict | None:
     """Parse enterprise-tool-tracker.md table → structured matrix JSON."""
     if not f.exists():
@@ -542,8 +615,9 @@ def parse_enterprise_tracker(f: Path) -> dict | None:
             continue
         if re.match(r"^\|[-: |]+\|$", line):
             continue
-        cells = [c.strip() for c in line.split("|")[1:-1]]
+        cells = [c.strip() for c in re.split(r"(?<!\\)\|", line)[1:-1]]
         if len(cells) < 7:
+            print(f"WARN: {f.name} 現況表有一列少於 7 欄，不進清單：{line[:60]}")
             continue
         enterprise, size, tool, status_raw, event_date, note, confirmed_date = (cells + [""] * 7)[:7]
         status_key = next((v for k, v in STATUS_MAP.items() if k in status_raw), "unknown")
@@ -556,7 +630,12 @@ def parse_enterprise_tracker(f: Path) -> dict | None:
             "eventDate": "" if event_date in ("—", "-", "") else event_date,
             "note": note,
             "confirmedDate": confirmed_date,
+            "toolGroups": enterprise_tool_groups(tool),
         })
+
+    details, dated = _enterprise_sources(raw)
+    for r in rows:
+        r["source"] = enterprise_source_anchor(r, details, dated)
 
     # Unique enterprises + tools (insertion order)
     enterprises: dict[str, str] = {}   # name → size
@@ -594,6 +673,165 @@ def parse_enterprise_tracker(f: Path) -> dict | None:
         "matrix": matrix,
         "rows": rows,
     }
+
+
+# ── 產品漏洞頁「填版本號」對照框（entities/claude-code-known-issues 安全節）──────────
+VULN_SOURCE_PAGE = "claude-code-known-issues"
+VULN_TARGET_PAGE = "ai-agent-safety-product-vulns"
+_VULN_SECTION_RE = re.compile(r"^###[^\n]*安全與隱私([^\n]*)\n(.*?)(?=^#{1,3} |\Z)", re.M | re.S)
+_VULN_ITEM_RE = re.compile(r"^- \S+ \*\*(?P<status>[^*]+)\*\*(?:（[^）\n]*）)?｜\*\*(?P<title>.+?)\*\*(?P<rest>.*)$")
+_VERSION_RE = re.compile(r"v?(\d+\.\d+\.\d+)")
+_VULN_KINDS = (("已修復", "fixed"), ("未修復", "open"), ("官方拒修", "refused"), ("查無官方", "unverified"))
+_VULN_COUNT_WORDS = {"fixed": "已修復", "open": "未修復", "refused": "拒修", "unverified": "查無官方"}
+_VULN_IMPACT_MAX = 90
+
+
+def _version_key(v: str) -> tuple:
+    return tuple(int(x) for x in v.split("."))
+
+
+def _vuln_impact(rest: str) -> str:
+    """條目標題之後的第一句。只有出處、或只在講 issue 開關與編號關係的句子不是影響，回空字串。"""
+    text = re.sub(r"[，；]?[^，；。：]{0,4}見 ?\[\[[^\]]*\]\]", "", re.sub(r"^\s*[（(][^）)]*[）)]", "", rest))
+    text = re.sub(r"[（(]\[[^\]]*\]\([^)]*\)[^（）()]*[）)]", "", text)  # （[CHANGELOG](…)，11-14 查）
+    text = _first_sentence(readable_inline(text).replace("**", "").replace("`", "").lstrip("：: ")).strip()
+    if re.match(r"issue \d|與 #\d", text):
+        return ""
+    if len(text) > _VULN_IMPACT_MAX:
+        cut = max(text.rfind(c, 0, _VULN_IMPACT_MAX) for c in "；，、")
+        text = text[:cut if cut > 30 else _VULN_IMPACT_MAX] + "…"
+    return text
+
+
+def parse_vuln_fixes(raw: str) -> tuple[dict | None, list[str]]:
+    """安全節每條 → {title, name, kind, fix, fixText, impact}。回傳 (資料, 警告)。
+
+    kind＝fixed／open／refused／unverified／unknown。寫了「已修復」卻沒有版本號、或整條開頭格式
+    認不得的，一律進 unknown（畫面上的「版本不明」）——安全頁漏列等於告訴讀者沒事。
+    狀態寫兩個版本時（「v2.1.216（v2.1.223 加固）」）取較新的那個比對。
+    """
+    m = _VULN_SECTION_RE.search(raw)
+    if not m:
+        return None, [f"{VULN_SOURCE_PAGE} 找不到「安全與隱私」節，版本對照框不顯示"]
+    declared, body = m.groups()
+    items, warns = [], []
+    for line in body.splitlines():
+        if not line.startswith("- "):
+            continue
+        im = _VULN_ITEM_RE.match(line)
+        if not im:
+            bold = re.search(r"\*\*(.+?)\*\*", line)
+            title = readable_inline(bold.group(1) if bold else line[2:80]).replace("`", "").strip()
+            items.append({"title": title, "name": title, "kind": "unknown", "fix": "", "fixText": "", "impact": ""})
+            warns.append(f"{VULN_SOURCE_PAGE} 安全節有一條開頭格式認不得，列為版本不明：{title[:40]}")
+            continue
+        status = im["status"].strip()
+        kind = next((k for word, k in _VULN_KINDS if status.startswith(word)), "unknown")
+        versions = _VERSION_RE.findall(status) if kind == "fixed" else []
+        title = readable_inline(im["title"]).replace("`", "").strip()
+        if kind == "fixed" and not versions:
+            kind = "unknown"
+        if kind == "unknown":
+            warns.append(f"{VULN_SOURCE_PAGE} 安全節有一條讀不到修補版本，列為版本不明：{title[:40]}")
+        items.append({
+            "title": title,
+            "name": re.sub(r"\s*[（(][^（()）]*[）)]$", "", title) or title,
+            "kind": kind,
+            "fix": max(versions, key=_version_key) if versions else "",
+            "fixText": re.sub(r"[（(]\d{4}-\d{2}-\d{2}[）)]", "", status[3:]).replace("v", "").strip() if versions else "",
+            "impact": _vuln_impact(im["rest"]),
+        })
+    if not items:
+        return None, [f"{VULN_SOURCE_PAGE} 安全節沒有任何條目，版本對照框不顯示"]
+    # 節標題自己寫了各狀態條數：對不上代表漏讀，或標題沒跟著改
+    for kind, word in _VULN_COUNT_WORDS.items():
+        dm = re.search(r"(\d+) 條" + word, declared)
+        got = sum(1 for i in items if i["kind"] == kind)
+        if (int(dm.group(1)) if dm else 0) != got:
+            warns.append(f"{VULN_SOURCE_PAGE} 安全節標題寫{word} {dm.group(1) if dm else 0} 條，解析到 {got} 條")
+    items.sort(key=lambda i: _version_key(i["fix"]) if i["fix"] else (0,), reverse=True)
+    return {"source": VULN_SOURCE_PAGE, "total": len(items), "items": items}, warns
+
+
+def parse_cc_channels(raw: str) -> dict | None:
+    """entities/claude-code 寫的 npm stable／latest 版號與查證日；讀不到回 None。"""
+    for line in raw.splitlines():
+        st = re.search(r"`stable`\s*[＝=]\s*\*{0,2}v?(\d+\.\d+\.\d+)", line)
+        if not st:
+            continue
+        la = re.search(r"`latest`\s*[＝=]\s*\*{0,2}v?(\d+\.\d+\.\d+)", line)
+        ck = re.search(r"查證\s*(\d{4}-\d{2}-\d{2})", line)
+        return {"stable": st.group(1), "latest": la.group(1) if la else "", "checked": ck.group(1) if ck else ""}
+    return None
+
+
+# ── 模型陣容（列表身分標籤＋模型頁頂的陣容條）──────────────────────────────────
+MODEL_COMPARISON_PAGE = "model-comparison"
+_ML_LINK_RE = re.compile(r"\[\[(?:[^\]|#]*/)?([^\]|#/\\]+)\\?\|([^\]]+)\]\]")
+
+
+def _table_after(raw: str, heading: str) -> list[list[str]]:
+    """`## heading…` 節裡第一張表的資料列（不含表頭）；沒有回空。"""
+    m = re.search(r"^## " + re.escape(heading) + r"[^\n]*\n(.*?)(?=^## |\Z)", raw, re.M | re.S)
+    rows: list[list[str]] = []
+    for line in (m.group(1).splitlines() if m else []):
+        if line.strip().startswith("|"):
+            rows.append([c.strip() for c in re.split(r"(?<!\\)\|", line.strip())[1:-1]])
+        elif rows:
+            break
+    return rows[2:]
+
+
+def build_model_lineup(entities: list, comparison_raw: str) -> tuple[dict | None, list[str]]:
+    """給模型頁掛 modelRole（現行／前代／Legacy／限定機構），回傳 (陣容, 警告)。
+
+    現行＝選型頁「快速選型表」第一欄；前代與 Legacy＝現行頁「這一族的前幾代」表，Legacy 看該頁狀態括號；
+    限定機構＝選型頁明寫「X 僅限授權機構」。四種都要有正面證據：用「以上皆非」去猜，
+    新模型頁一開就會被標成一般人不能用。算不出來的頁不掛欄位，畫面維持原本的狀態標籤。
+    """
+    models = {e["id"]: e for e in entities
+              if e["entityType"] == "model" and e["pageRole"] != "archive"
+              and not e["status"].startswith("resolved")}
+    if not models:
+        return None, []
+    warns: list[str] = []
+    is_legacy = lambda e: "Legacy" in e["status"]
+    current = []
+    for cells in _table_after(comparison_raw, "快速選型表"):
+        m = _ML_LINK_RE.search(cells[0]) if cells else None
+        if m and m.group(1) in models:
+            current.append({"id": m.group(1), "name": m.group(2).strip(), "position": cells[2] if len(cells) > 2 else ""})
+    if not current:
+        return None, [f"{MODEL_COMPARISON_PAGE}「快速選型表」讀不到現行模型，模型頁維持原狀態標籤"]
+    families: dict[str, list] = {}
+    for c in current:
+        page = models[c["id"]]
+        family = c["name"].split()[0]
+        page["modelRole"], page["modelFamily"] = "現行", family
+        if is_legacy(page):
+            warns.append(f"{c['id']} 在快速選型表裡，頁面狀態卻寫 Legacy（以選型表為準）")
+        older = []
+        for cells in _table_after(page["markdown"], "這一族的前幾代"):
+            m = _ML_LINK_RE.search(cells[0]) if cells else None
+            if not m or m.group(1) not in models:
+                warns.append(f"{c['id']}「這一族的前幾代」有一列對不到模型頁：{cells[0][:40] if cells else ''}")
+                continue
+            old = models[m.group(1)]
+            old["modelRole"], old["modelFamily"] = "Legacy" if is_legacy(old) else "前代", family
+            if is_legacy(old) != cells[1].startswith("Legacy"):
+                warns.append(f"{old['id']} 的頁面狀態「{old['status']}」與 {c['id']} 前幾代表「{cells[1][:12]}」不一致（以頁面狀態為準）")
+            older.append({"id": old["id"], "name": m.group(2).strip(), "role": old["modelRole"],
+                          "retire": cells[2] if len(cells) > 2 else ""})
+        if older:
+            families[family] = [{"id": c["id"], "name": c["name"], "role": "現行", "retire": ""}] + older
+    for name in re.findall(r"([A-Z][A-Za-z]+)(?: [\d.]+)? 僅限授權機構", comparison_raw):
+        for e in models.values():
+            if not e.get("modelRole") and name in e["name"].split():
+                e["modelRole"], e["modelFamily"] = "限定機構", name
+    for e in models.values():
+        if not e.get("modelRole"):
+            warns.append(f"模型頁 {e['id']} 算不出身分（不在快速選型表、前幾代表，也沒寫僅限授權機構），維持原狀態標籤")
+    return {"current": current, "families": families}, warns
 
 
 # ── 產品 × 功能對照表（wiki/topics/anthropic-product-matrix.md → wiki_data["productMatrix"]）──
@@ -2321,6 +2559,26 @@ def build():
                 t["enterpriseTracker"] = tracker_data
                 break
 
+    # ── 產品漏洞頁：版本對照框（資料在已知問題頁與 claude-code 頁，這裡只搬運）──────
+    _by_page = {it["id"]: it for it in entities + topics}
+    _vuln_page, _vuln_src = _by_page.get(VULN_TARGET_PAGE), _by_page.get(VULN_SOURCE_PAGE)
+    if _vuln_page and _vuln_src:
+        _vuln, _vuln_warns = parse_vuln_fixes(_vuln_src["markdown"])
+        if _vuln:
+            _vuln["channels"] = parse_cc_channels((_by_page.get("claude-code") or {}).get("markdown", ""))
+            if not _vuln["channels"]:
+                _vuln_warns.append("entities/claude-code 讀不到 npm stable 版號，對照框不顯示目前穩定版")
+            _vuln_page["vulnCheck"] = _vuln
+        for _w in _vuln_warns:
+            print(f"WARN: {safe_console(_w)}")
+
+    # ── 模型頁：身分標籤與陣容條 ────────────────────────────────────────────
+    model_lineup = None
+    if MODEL_COMPARISON_PAGE in _by_page:
+        model_lineup, _ml_warns = build_model_lineup(entities, _by_page[MODEL_COMPARISON_PAGE]["markdown"])
+        for _w in _ml_warns:
+            print(f"WARN: {safe_console(_w)}")
+
     # ── 投資訊號母頁：頁頂時間軸的事件；子頁列表的一句話改取最新一則判讀 ──────
     market_events = parse_market_events()
     _market_ids = {f.stem for f in market_signal_pages()}
@@ -2384,7 +2642,7 @@ def build():
 
     # ── Write slim data.js (no markdown, no DIGEST_ALL) ───────────────────────
     def slim(item):
-        return {k: v for k, v in item.items() if k != "markdown"}
+        return {k: v for k, v in item.items() if k not in ("markdown", "vulnCheck")}
 
     def reader_tags():
         """讀者標籤（只給網站 HTML）：`data/reader-tags.json` 是成員名單的唯一來源。
@@ -2560,6 +2818,7 @@ def build():
         "digestIndex": digest_index,
         "weeklyIndex": weekly_index,
         "radar": radar if radar else None,  # include markdown — rendered inline, no fetch needed
+        "modelLineup": model_lineup,      # 模型頁頂的陣容條（build_model_lineup）
         "productMatrix": product_matrix,  # 🛠️ 分頁的產品 × 功能矩陣（parse_product_matrix）
     }
 

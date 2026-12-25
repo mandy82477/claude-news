@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "resolved（封存頁）"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-08-20"
 status_main: "resolved"
-days_since_news: 126
+days_since_news: 127
 parent: "entities/opus-5"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 126
+days_since_news_subtree: 127
 inbound_links: 1
 attribution_count: 0
 attribution_last: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **上層：** [[entities/opus-5]]
 **首次出現：** 2026-07-25
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-08-20
 
 > 本頁是 [[entities/opus-5]] 的原始條目封存，現在還成立的答案（哪一代、價格、官方怎麼說）都在主頁；2026-08-26 以後的條目仍留在主頁。
@@ -52,8 +52,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 以下移自 [[entities/opus-5]]「歷史記錄（細節）」（原文照搬）。
 
 - **2026-09-21**：單一部落格（Pasquale Pillitteri）稱 Opus 5.5 將於週二發布、降價 20%（[Google News/Pasquale Pillitteri](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0QzUlJkSGEzTk9BVzN4dUdvZXhlRGJHNzVOaUMyTUZSR3NSUzkyaENib2NKNHYzS3BNTHdya1VQLVhWcmlrTk5HVzlIT3dOdHppdmc3UDdJVlRfeUV2blMtM2EyeElZYUtrUHBkWDdzLXR0TEpaVG5OcGh6QmNDSjN3TnFDVGEzbWtDcV9oNA?oc=5)，2026-09-21）
-  - **已證實（官方發布文、官方 GitHub changelog，編輯查證 2026-09-23／09-25；
-    - 2026-10-10 結案）**：Anthropic 於 2026-09-22（週二）發布 [Opus 5.5](https://www.anthropic.com/claude-opus-5-5)，牌價 $5／$25 降為 $4／$20 每百萬 token（降 20%，[Claude Code v2.1.280 changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.280)），傳聞的「週二」「降 20%」皆與官方一致；
+  - **已證實（官方發布文、官方 GitHub changelog，編輯查證 2026-09-23／09-25；**
+    - **2026-10-10 結案）**：Anthropic 於 2026-09-22（週二）發布 [Opus 5.5](https://www.anthropic.com/claude-opus-5-5)，牌價 $5／$25 降為 $4／$20 每百萬 token（降 20%，[Claude Code v2.1.280 changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.280)），傳聞的「週二」「降 20%」皆與官方一致；
     - 完整記錄見 [[entities/opus-5-5]]
 - **2026-09-23**：Anthropic 發布 [[entities/opus-5-5|Claude Opus 5.5]]，取代 Opus 5 成為預設 Opus；Opus 5 改列 Legacy，仍可用（官方 models overview（2026-09-23 查證），2026-09-23）
   - 牌價、基準與定位完整記錄見 [[entities/opus-5-5]]，本頁不重複（[Anthropic](https://www.anthropic.com/claude-opus-5-5)；[GitHub](https://github.com/anthropics/claude-code/releases/tag/v2.1.280)，2026-09-23）

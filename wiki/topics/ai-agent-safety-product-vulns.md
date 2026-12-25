@@ -3,14 +3,14 @@ page: "topics/ai-agent-safety-product-vulns"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 32
 attribution_count: 107
 attribution_last: "2026-12-24"
@@ -31,7 +31,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
@@ -50,9 +50,11 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 ## 目前結論
 
-- **升到 stable 就躲得掉的**：`bash -c` 包住的危險 `rm`（2.1.288 修；2026-10-30 npm stable 是 2.1.308）、`autoAllowBashIfSandboxed` 失效（v2.1.139 起已修）、SneakPeek 預覽窗格（Desktop 1.30096.1）、MCP Python SDK 帳號劫持（1.30.0／2.2.0）。
+- **升到 stable 就躲得掉的**：`bash -c` 包住的危險 `rm`（2.1.288 修）、`autoAllowBashIfSandboxed` 失效（v2.1.139 起已修）、SneakPeek 預覽窗格（Desktop 1.30096.1）、MCP Python SDK 帳號劫持（1.30.0／2.2.0）。
+  - User-Agent 夾帶 email（#78431／#107757）也在此列：2.1.317 起改為送出前詢問。
+  - Claude Code 的 npm stable 是 2.1.352（2026-12-19 查證），上述 Claude Code 修補都已包含；這一輪升版有破壞性變更，升之前先看 [[entities/claude-code-releases#現在該跟哪條]]。
   - 另一件要升的不是 Claude Code：Vite 開發伺服器漏洞（CVE-2026-140097，CVSS 9.1，已列 CISA KEV）被用來竊取 Claude Code、Codex 登入憑證，只有開發伺服器對網路開放才會中，修補版 6.4.6／7.3.8／8.1.7／8.2.6／8.3.7（12-14 披露，12-20 查證）。
-- **升版也還開著的**：`.git` 第二變體（至 2.1.252 未修）、email 進 prompt 外流（#81138，未回應）；User-Agent 夾帶 email（#78431／#107757）v2.1.317 起改為送出前詢問，穩定版 2.1.311 仍無此檢查。
+- **升版也還開著的**：`.git` 第二變體（至 2.1.252 未修）、email 進 prompt 外流（#81138，未回應）。
   - 升版擋不住的還有三種騙你自己動手的入口，第一種是偽造的 Claude Code 外掛（487 個 GitHub repo，12-03 確認並分類為木馬）。
   - 第二、三種：GitHub Issues 留言偽裝成「修復方法」誘導執行夾帶 PowerShell 惡意程式的指令（12-20，維護者已隱藏留言並提醒）、Bing 搜尋結果裡偽裝成 Claude Code／Codex 安裝頁的惡意網站（12-21，單一來源，規模與網域未附）。
   - Linux 漏洞可從 Claude Cowork 沙箱逃逸（12-09 Dark Reading），嚴重度與修補狀態未載。
@@ -68,7 +70,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 ### Claude Code 供應鏈攻擊：跨月對照
 
-十一種載體並排：誰被打到、有數字嗎、你怎麼自查、官方回了什麼。細節不在此重寫，點右欄錨點。
+十五種載體並排：誰被打到、有數字嗎、你怎麼自查、官方回了什麼。細節不在此重寫，點右欄錨點。
 
 | 載體 | 日期 | 影響規模 | 如何自查 | 官方回應 |
 |---|---|---|---|---|
@@ -83,14 +85,12 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 | 規則檔投毒（專案內藏惡意規則，挾持 AI coding 助理） | 2026-11-02（Homeland411） | 單一來源；同類已知研究見 Rules File Backdoor | 開啟外來 repo 前先看規則檔與助理設定；見 [[topics/ai-agent-safety-prompt-injection]] Homeland411 條 | 未見官方回應 |
 | Postman 用戶端更新未經同意把外掛寫入 Claude Code／Codex 設定 | 2026-11-05（Mezha／Notebookcheck／BigGo 三源） | 規模未載；移除靠手動刪設定檔項目；資料外送未見證據 | 檢查 Claude Code 與 Codex 設定檔有無不是你加的外掛；見下方 2026-11 Postman 條 | 未見官方回應 |
 | Claude Dispatch 惡意瀏覽器外掛攻擊鏈（可在已連接電腦執行程式碼） | 2026-11-05 報導「不修」；11-06 攻擊鏈 | 未見在野案例；需啟用 Dispatch 的 Claude Desktop | 管理者檢查已連接裝置上的瀏覽器外掛來源；見下方 2026-11 Dispatch 兩條 | 「確認但不修」僅見 The Register 轉述，查無 Anthropic 一手說法 |
-| 假冒 Claude Code skill 安裝包，植入 Windows 密碼竊取程式 | 2026-11-29（Notebookcheck） | 11-26 計 487 repo（AIR）；受害人數未載 | 安裝 skill 前核對來源是否官方或可信 repo，不直接執行陌生打包的安裝檔 | 未見官方回應 |
-| 逾 480 個 GitHub repo 植入假 Claude Code skill；Howl.Link 稱 TrojanPony 含逾 400 個惡意 skill fork，目標 Windows 憑證與 GitHub token | 2026-11-30（PC Guide／Howl.Link／Digital Trends） | AIR：487 repo＝413 複本＋74 其他；受害人數未載 | 從 GitHub 搜尋裝的 skill 先核對來源；Windows 裝過不明 skill 者換掉 GitHub token 與憑證 | 未見官方回應 |
-| 487 個 GitHub repo 植入偽造 Claude Code 外掛，竊取 Windows 密碼，分類為木馬程式，部分樣本騙過安全掃描工具 | 2026-12-01（Wccftech）；12-03 確認數字（Dataconomy／Yahoo Tech） | 487 個 repo（確認數字），具體受害人數未載 | 安裝外掛前核對來源與維護者，不只看星數或描述 | 未見官方回應 |
+| 偽造的 Claude Code skill／外掛 repo（TrojanPony 活動），植入木馬竊取 Windows 密碼（Howl.Link 稱另含 GitHub token），部分樣本騙過掃描工具 | 2026-11-29（Notebookcheck）～12-03（Dataconomy／Yahoo Tech） | 487 個 repo＝413 個 skill 複本＋74 個其他（AIR，11-26 計）；受害人數未載 | 安裝前核對來源與維護者，不只看星數；Windows 裝過不明 skill 者換掉 GitHub token 與憑證 | 未見官方回應 |
 | Vite 開發伺服器漏洞（CVE-2026-140097），攻擊者藉此竊取 Claude Code、Codex 登入憑證並植入後門 | 2026-12-14（CSO Online／The Hacker News）；12-20 查官方公告 | 只影響對網路開放的開發伺服器；已列 CISA KEV，受害數未載 | 升級 Vite 到修補版；曾對外開放者登出重登 Claude Code 並換憑證 | Vite 已發修補版；Anthropic 未見回應 |
 | GitHub Issues 留言偽裝成「修復方法」，誘導 Codex、Claude Code 使用者執行夾帶 PowerShell 惡意程式的指令 | 2026-12-19（BleepingComputer／AI Weekly；12-21 追加 Arageek） | 媒體稱 50 則留言、36 帳號、45 個 repo | 看到 Issues 底下的「修復指令」先核對留言者與指令，不照抄貼上執行 | Claude Code 維護者已隱藏留言並提醒 |
 | Bing 搜尋結果出現偽裝 Claude Code、Codex 安裝頁的惡意網站，疑用於竊取密碼、劫持帳號 | 2026-12-21（GBHackers News） | 僅標題可用，規模與網域未載 | 透過搜尋引擎找安裝頁時，先核對官方網域再下載 | 未見官方回應 |
 
-**讀法**：前五列攻擊落在 npm 與搜尋入口，第六列是市集代管，第七、八列瞄準人（假預覽邀約、求職測試題）。後三列（規則檔、Postman、Dispatch）共同點是**可信設定面被第三方悄悄擴大**：規則檔、外掛與設定檔本來是你信任的，被外來內容或更新寫入後，助理就多了你沒點頭的權限。官方有回應的只有 Cursor 事件，雙方說法對不上；Dispatch 的「不修」只有媒體轉述。**你能查的**：定期看 `settings.json`、hooks、已裝外掛與 MCP 的來源，不認得的先停用再查。
+**讀法**：SEO 投毒、Google 廣告、Bing 假安裝頁與 npm 幾列落在搜尋入口與套件庫，Cursor 是市集代管。假預覽邀約、求職測試題、Issues 假修復留言瞄準人；偽造 skill repo 靠你自己裝進去；Vite 打的是開發伺服器。規則檔、Postman、Dispatch 三列共同點是**可信設定面被第三方悄悄擴大**：規則檔、外掛與設定檔本來是你信任的，被外來內容或更新寫入後，助理就多了你沒點頭的權限。Anthropic 有動作的是兩件：Cursor 事件（雙方說法對不上）與 Issues 假修復留言（維護者已隱藏）；Dispatch 的「不修」只有媒體轉述。**你能查的**：定期看 `settings.json`、hooks、已裝外掛與 MCP 的來源，不認得的先停用再查。
 
 ---
 

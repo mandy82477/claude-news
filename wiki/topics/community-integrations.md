@@ -3,15 +3,15 @@ page: "topics/community-integrations"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/community-tech-patterns"
-children: "['topics/community-creative-tools']"
-page_role: "hub+child"
-days_since_news_subtree: 1
-inbound_links: 5
+children: "[]"
+page_role: "child"
+days_since_news_subtree: 2
+inbound_links: 6
 attribution_count: 49
 attribution_last: "2026-12-23"
 top_source: "github"
@@ -31,11 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-23
 
-> **七則只有星數的新工具移出本頁，最新一則是 unrefuse**（2026-12-23）
-> 本頁從今天起只留有量過的數字、有別人的使用回饋，或寫得出不裝工具也能照做的機制的做法；auto-ontology-mcp、mcp-server-solidworks 等七則只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。留在本頁最新的一則是 12 月 22 日的 unrefuse（模型拒絕回應時自動換到別的模型續跑，HN 79 分）；有實測數字的是 12 月 17 日那則：三個 MCP 伺服器都寫「先查我」，Claude Code 與 Codex 40 次裡 40 次三個全查。
+> **unrefuse：模型拒絕回應時，自動換到別的模型或工具續跑**（2026-12-23）
+> 12 月 22 日的外掛，支援 Pi、Claude Code 與 OpenCode；Hacker News 79 分（3 個來源）；切換後任務與 context 能不能接得上，還沒有報導。
+
+%% 維運備忘 2026-12-23：收錄門檻：只留有量過的數字、有別人的使用回饋，或寫得出不裝工具也能照做的機制的做法；只有 GitHub 星數的不留。auto-ontology-mcp、mcp-server-solidworks 等七則原文移到 [[topics/community-tech-patterns-archive#2026-12]]。callout 日期寫 12-23 而非事件日 12-22：本頁是創作工具頁的母頁，日期不得早於子頁最後新聞更新。 %%
 
 ---
 
