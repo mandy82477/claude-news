@@ -144,6 +144,39 @@ class TestPageEnhance(unittest.TestCase):
         self.assertIn("最後動態<b>2026-12-19</b>", head({"personLatest": {"date": "2026-12-14", "text": "x", "eventDate": "2026-12-19"}}))
         self.assertIn("最後新聞<b>2026-06-26</b>", head({"lastNewsUpdate": "2026-06-26"}))
 
+    def test_list_tags_sentence_date_only_when_it_differs(self):
+        tag = lambda k: self.run_js(f"saidTag({json.dumps(k)})", _fn("listDate") + _fn("saidTag") + "const esc = s => s;")
+        k = {"latestHeadline": "退役日", "headlineDate": "2026-12-23", "lastNewsUpdate": "2026-09-28"}
+        self.assertIn(">12-23 的消息</span>", tag(k))
+        self.assertEqual(tag({**k, "lastNewsUpdate": "2026-12-23"}), "")
+        self.assertEqual(tag({**k, "headlineDate": None}), "")
+        label = re.search(r"key: 'lastNewsUpdated', label: '([^']+)'", JS).group(1)
+        self.assertIn(f'<div class="entity-colhead">{label}</div>', JS, "右欄欄名要與排序鈕同名")
+
+    def test_lead_callout_goes_before_check_note(self):
+        """john-jumper：第一個引用是「查無官方」註記，頁頂框的樣式套錯塊。"""
+        mk = ("const body = kids => { const b = {children: kids, querySelector: () => kids.find(k => k.tagName === 'BLOCKQUOTE') || null};"
+              "kids.forEach(k => { k.before = x => { kids.splice(kids.indexOf(x), 1); kids.splice(kids.indexOf(k), 0, x); }; }); return b; };"
+              "const run = kids => { leadCalloutFirst(body(kids)); return kids.map(k => k.textContent.slice(0, 6)); };") + _fn("leadCalloutFirst")
+        note = "el('BLOCKQUOTE','🔎 查無官方（標 2026-08-10）',[el('P','',[txt('🔎 '),el('STRONG','查無官方'),txt('（標 2026-08-10）')])])"
+        news = "el('BLOCKQUOTE','最新報導（2026-06-26）',[el('P','',[el('STRONG','最新報導'),txt('（2026-06-26）')])])"
+        other = "el('BLOCKQUOTE','這頁在回答什麼',[el('P','',[el('STRONG','這頁在回答什麼')])])"
+        self.assertEqual(self.run_js(f"run([{note},{news}])", mk)[0], "最新報導（2")
+        self.assertEqual(self.run_js(f"run([{other},{news}])", mk)[0], "這頁在回答什", "不是查證註記就不搬")
+        self.assertEqual(len(self.run_js(f"run([{note}])", mk)), 1)
+
+    def test_long_identifier_in_heading_can_wrap(self):
+        """功能雷達頁 h3 的 CLAUDE_CODE_DISABLE_FILE_MENTIONS 曾把 375px 撐寬 42px。"""
+        css = (ROOT / "web_reader" / "assets" / "design.css").read_text(encoding="utf-8")
+        self.assertRegex(css, r"\.detail__body :is\(h2, h3, h4, p, li\) \{ overflow-wrap: break-word; \}")
+
+    def test_flag_search_buttons_and_long_names_are_styled(self):
+        """真瀏覽器看到的：區名鈕是預設灰底、長旗標名蓋到「首見」欄。"""
+        css = (ROOT / "web_reader" / "assets" / "design.css").read_text(encoding="utf-8")
+        self.assertIn('class="textbtn"', _fn("flagSearch"))
+        self.assertRegex(css, r"\n\.textbtn \{[^}]*background: none;")
+        self.assertRegex(css, r"\n\.detail__body \.flagfold__table td:first-child, [^{]*code \{ white-space: normal;")
+
     def test_numbered_headings_skip_phone_counter(self):
         css = (ROOT / "web_reader" / "assets" / "design.css").read_text(encoding="utf-8")
         self.assertRegex(css, r"\.detail__body h2\.h2--num::before \{ content: none;")

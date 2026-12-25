@@ -1211,7 +1211,8 @@ code {
   overflow: hidden; text-overflow: ellipsis;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
 }
-.entity-row__said { margin-right: 8px; font-family: var(--font-mono); font-size: var(--fs-meta); color: var(--ink-3); }
+.entity-row__said { margin-right: 8px; font-family: var(--font-sans); font-style: normal; font-size: var(--fs-meta); color: var(--ink-3); white-space: nowrap; }
+.entity-colhead { padding: 0 8px 6px; font-family: var(--font-sans); font-size: var(--fs-meta); color: var(--ink-3); text-align: right; border-bottom: 1px solid var(--border-1); }
 .entity-row__updated {
   font-family: var(--font-mono); font-size: var(--fs-small);
   color: var(--ink-3); text-align: right;
@@ -1503,10 +1504,11 @@ code {
   .detail__body table.tbl-scroll th:first-child,
   .detail__body table.tbl-scroll td:first-child { padding-left: 4px; padding-right: 8px; }
 }
-/* 正文裡不可斷行的長網址與長指令不得把整頁撐出 viewport。
+/* 正文裡不可斷行的長網址、長指令、標題裡的環境變數名不得把整頁撐出 viewport。
    用 break-word 不用 anywhere：anywhere 會把表格欄的最小寬壓到一個字元，
    寬表會變成「硬塞進螢幕、每格直排」而不是橫捲。 */
-.detail__body a, .detail__body :not(pre) > code { overflow-wrap: break-word; }
+.detail__body a, .detail__body :not(pre) > code,
+.detail__body :is(h2, h3, h4, p, li) { overflow-wrap: break-word; }
 .detail__body code { font-size: var(--fs-small); }
 /* code fence 不得撐爆窄幅 viewport：在自身容器內橫捲（同表格處理，讀者 review） */
 .detail__body pre { overflow-x: auto; max-width: 100%; }
@@ -1987,7 +1989,7 @@ code {
     display: -webkit-box; grid-column: 1 / -1; grid-row: 3;
     font-size: var(--fs-small); margin-top: 4px;
   }
-  .entity-row .entity-row__updated { display: none; }
+  .entity-row .entity-row__updated, .entity-colhead { display: none; }
   .sourcetable__grid { gap: 12px; }
   .about__steps { flex-direction: column; align-items: flex-start; padding-left: 18px; }
   .about__steps::before { top: 0; bottom: 0; left: 17px; right: auto; width: 1px; height: auto; background: repeating-linear-gradient(to bottom, var(--ink-4) 0, var(--ink-4) 4px, transparent 4px, transparent 8px); }
@@ -3832,6 +3834,10 @@ details[open] > .mroad__head .mroad__brief { visibility: hidden; }
 .detail__body .flagfold__note { margin: 6px 0 10px; font-size: var(--fs-small); color: var(--ink-3); }
 .detail__body .flagfold__table { margin-top: 10px; }
 .detail__body .flagfold__table td { white-space: nowrap; }
+/* 第一欄被固定成四成寬：旗標名要能換行，不然會蓋到右邊的「首見」 */
+.detail__body .flagfold__table td:first-child, .detail__body .flagfold__table td:first-child code { white-space: normal; overflow-wrap: anywhere; }
+/* 句子裡的按鈕：沒重設就是瀏覽器預設的灰底鈕 */
+.textbtn { padding: 0; border: 0; border-bottom: 1px solid var(--ochre-7); background: none; font: inherit; color: var(--ochre-9); cursor: pointer; }
 .detail__body .flagfold__table .flagfold__skip { display: none; }
 .detail__body .flagfold__table tr.lf-off { display: none; }
 /* 有證據的列（主表）：旗標名可在底線處換行，證據欄才有寬度 */
@@ -3845,7 +3851,6 @@ details[open] > .mroad__head .mroad__brief { visibility: hidden; }
   .detail__body .flagfold__table tr { padding: 8px 0; border-bottom: 1px solid var(--border-1); }
   .detail__body .flagfold__table td { display: inline; padding: 0; border: 0; white-space: normal; font-size: var(--fs-small); color: var(--ink-3); }
   .detail__body .flagfold__table td:first-child { display: block; color: var(--ink-1); }
-  .detail__body .flagfold__table td:first-child code { overflow-wrap: anywhere; }
   .detail__body .flagfold__table td + td { margin-right: 12px; }
   .detail__body .flagfold__table tr.lf-off { display: none; }
 }

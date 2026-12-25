@@ -753,6 +753,12 @@
     return i.snapshotDate || i.lastNewsUpdate || i.lastUpdated || i.startDate || i.firstSeen || '';
   }
 
+  // 句子不是右欄那天的：前面標「12-23 的消息」；同一天就不印。只印日期會跟右欄混成兩個不明的日期
+  function saidTag(i) {
+    const d = i.latestHeadline && i.headlineDate;
+    return d && d !== listDate(i).slice(0, 10) ? `<span class="entity-row__said">${esc(d.slice(5))} 的消息</span>` : '';
+  }
+
   function buildKbList() {
     const data = window.WIKI_DATA || {};
     const entities = (data.entities || []).map(e => ({ ...e, _kbBaseType: 'entity' }));
@@ -804,7 +810,9 @@
       : activeDomain === '💻 開發實務'
       ? '<div class="kb-filter-note">程式開發實務——照開發流程的階段查：官方怎麼做、社群補了什麼、哪裡會踩雷。</div>'
       : '';
-    container.innerHTML = weeklyNote + filtered.map(item => {
+    // 右欄欄名與排序鈕同名（「最後更新」是另一個欄位：頁面整理日）
+    const colHead = filtered.length ? '<div class="entity-colhead">最新新聞</div>' : '';
+    container.innerHTML = weeklyNote + colHead + filtered.map(item => {
       const kbType = kbTypeOf(item);
       const weekly = isWeeklyCadence(item);
       const typeLabel = weekly ? KB_TYPE_LABEL.weekly : (KB_TYPE_LABEL[kbType] || '檔案');
@@ -815,7 +823,7 @@
   <div class="entity-row__name"><span class="entity-row__zh">${esc(item.name || item.id)}</span><span class="entity-row__slug">${esc(item.id)}</span></div>
   <div><span class="kb-type-pill kb-type-pill--${typePillCls}">${weekly ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px;margin-right:3px"><rect x="3" y="5" width="18" height="16" rx="1"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="8" y1="3" x2="8" y2="7"></line><line x1="16" y1="3" x2="16" y2="7"></line></svg>' : ''}${esc(typeLabel)}</span></div>
   <div>${statusPillHtml(item, false)}</div>
-  <div class="entity-row__summary">${item.latestHeadline && item.headlineDate && item.headlineDate !== listDate(item).slice(0, 10) ? `<span class="entity-row__said">${esc(item.headlineDate)}</span>` : ''}${esc(item.latestHeadline || item.summary || '')}</div>
+  <div class="entity-row__summary">${saidTag(item)}${esc(item.latestHeadline || item.summary || '')}</div>
   <div class="entity-row__updated"${item.snapshotDate ? ' title="榜單快照日"' : ''}>${item.lastNewsUpdate === today ? '<span class="badge-new">今日</span>' : ''}${esc(listDate(item))}</div>
 </div>`;
     }).join('');
@@ -3546,6 +3554,7 @@ ${isPerson ? '' : olderHtml}`;
     makeTablesSortable($('#detail-content'));
     // 投資家族：免責先搬到標題下，正文第一個 callout 才會是當天的判讀
     if (isMarketPage(id)) placeMarketDisclaimer($('#detail-content'));
+    leadCalloutFirst($('#detail-content .detail__body'));
     enhanceCallout($('#detail-content'));
     if (id === 'enterprise-tool-tracker' && item.enterpriseTracker) enhanceEnterprisePage($('#detail-content'), item.enterpriseTracker);
     if (item.vulnCheck) enhanceVulnCheck($('#detail-content'), item.vulnCheck);
@@ -4227,7 +4236,7 @@ ${open ? `<div class="rrow__panel"><div class="rfeat__meta">${radarMeta(f)}${rad
         box.innerHTML = `<summary>展開原始表格（${features.length} 列）</summary>`;
         const note = document.createElement('p');
         note.className = 'mboard__back';
-        note.innerHTML = '這張表已改成<button type="button" class="wikilink">上面可篩選的功能清單</button>。';
+        note.innerHTML = '這張表已改成<button type="button" class="textbtn">上面可篩選的功能清單</button>。';
         note.querySelector('button').addEventListener('click', () => board.querySelector('.rboard__allh').scrollIntoView({ behavior: 'smooth', block: 'start' }));
         tbl.before(note, box);
         box.appendChild(tbl);
@@ -4270,10 +4279,10 @@ ${open ? `<div class="rrow__panel"><div class="rfeat__meta">${radarMeta(f)}${rad
     const bare = [...table.querySelectorAll('tbody tr')].filter(tr => /^1(\D|$)/.test((tr.cells[tierCol]?.textContent || '').trim()));
     if (bare.length < FLAG_FOLD_MIN) return;
 
-    // 留在主表的是有證據的列：旗標名可在底線處換行，不讓一欄不可斷的代號把證據欄擠成直排
+    // 旗標名可在底線處換行：主表不讓一欄不可斷的代號把證據欄擠成直排，收合表不讓它蓋到「首見」欄
     table.classList.add('flagtable');
     const nameCol = heads.findIndex(th => th.textContent.trim() === FLAG_NAME_COL);
-    [...table.querySelectorAll('tbody tr')].filter(tr => !bare.includes(tr)).forEach(tr => {
+    table.querySelectorAll('tbody tr').forEach(tr => {
       tr.cells[nameCol]?.querySelectorAll('code').forEach(c => {
         if (!c.children.length) c.innerHTML = esc(c.textContent).replace(/_/g, '_<wbr>');
       });
@@ -4343,9 +4352,10 @@ ${open ? `<div class="rrow__panel"><div class="rfeat__meta">${radarMeta(f)}${rad
         return on;
       }).length);
       const n = hits.reduce((x, y) => x + y, 0);
+      areas.forEach((a, i) => { const t = a.rows[0] && a.rows[0].closest('table'); if (t) t.classList.toggle('lf-off', !hits[i]); });   // 沒中的表不留空表頭
       areas.forEach((a, i) => { if (a.open) a.open.open = !!w && hits[i] > 0; });
       out.innerHTML = !w ? `一次搜 ${areas.map(a => `${esc(a.name)} ${a.rows.length} 個`).join('、')}。`
-        : n ? `找到 ${n}／${total} 個：${areas.map((a, i) => (hits[i] ? `<button type="button" class="wikilink" data-area="${i}">${esc(a.name)} ${hits[i]}</button>` : '')).filter(Boolean).join('、')}。點區名跳過去。`
+        : n ? `找到 ${n}／${total} 個：${areas.map((a, i) => (hits[i] ? `<button type="button" class="textbtn" data-area="${i}">${esc(a.name)} ${hits[i]}</button>` : '')).filter(Boolean).join('、')}。點區名跳過去。`
           : `${areas.map(a => esc(a.name)).join('、')}都沒有，換個字試試。`;
     };
     q.addEventListener('input', draw);
@@ -4922,6 +4932,15 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
   // 後是單一 <p>，描述文字過長時讀起來是一堵文字牆。這裡把標題行之後的描述
   // 依「；」拆成條列；沒有「；」可拆但仍過長時，改成可摺疊（預設收合前 3 行）。
   const CALLOUT_DESC_THRESHOLD = 120;
+
+  // 頁頂框的樣式與摺疊都認「正文第一個引用」。帶日期的動態前面若排了「查無官方／待查證」的查證註記，
+  // 註記會被畫成頁頂動態、真正的動態反而沒樣式：把註記移到動態後面，內容不刪。
+  function leadCalloutFirst(body) {
+    const first = body.querySelector(':scope > blockquote');
+    if (!first || !/^\s*\S{0,3}\s*(?:查無官方|待查證)/.test(first.textContent)) return;
+    const lead = personCallout(body);
+    if (lead && lead !== first) first.before(lead);
+  }
 
   function enhanceCallout(container) {
     const bq = container.querySelector('.detail__body > blockquote:first-of-type');
