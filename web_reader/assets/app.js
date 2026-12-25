@@ -323,7 +323,8 @@
   window.addEventListener('pagehide', () => { saveScroll(); persistScroll(); });
 
   // 站內 <a href="#/…">：攔下來走 go（同步存捲動位置再換頁）；修飾鍵＝新分頁，交給瀏覽器。
-  // 非路由的頁內錨點（關於頁的 #how、#limits）只捲動、不動網址，免得把目前路由洗掉。
+  // 非路由的頁內錨點（關於頁的 #how、#limits）只捲動、不動網址，免得把目前路由洗掉；
+  // wiki 單頁正文的頁內連結在渲染時就由 routeInPageLinks 改寫成 #/wiki/…，走上一條。
   document.addEventListener('click', e => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const a = e.target.closest && e.target.closest('a[href^="#"]');
@@ -1335,7 +1336,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
 
   // ── 議題陣容 ──────────────────────────────────────────────────────────────────
   // 資料沿用 graph.json 邊 {s,d,body}：s 為人物（kb 人物根頁）、d 為議題且 body>0；
-  // -archive 以節點 parent 併回母頁；同人同議題累加；至少 2 人連到的議題才成欄。
+  // 子頁以節點 parent 併回母頁（parent 存成 topics/xxx、entities/xxx，節點 id 是短名，比對前去掉目錄段）；同人同議題累加；至少 2 人連到的議題才成欄。
   function pplBuildIssues(g) {
     const byId = {}; g.nodes.forEach(n => { byId[n.id] = n; });
     const ids = new Set(ppl.people.map(p => p.id));
@@ -1346,7 +1347,8 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
       if (!(e.body > 0)) return;
       const s = byId[e.s], d = byId[e.d];
       if (!s || !d || d.pageType !== 'topic') return;
-      const pid = s.parent || s.id, tid = d.parent || d.id;
+      const root = n => (n.parent ? n.parent.split('/').pop() : n.id);
+      const pid = root(s), tid = root(d);
       if (!ids.has(pid)) return;
       if (!m.has(tid)) m.set(tid, new Map());
       m.get(tid).set(pid, (m.get(tid).get(pid) || 0) + e.body);
@@ -1782,6 +1784,45 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     return digestIndexList().reduce((m, d) => (d.date > m ? d.date : m), '');
   }
 
+  // 交給 marked 之前的共同前處理（所有 marked.parse 都走這裡）。
+  // 程式碼先抽成佔位符，裡面的 [[…]] 與 ** 是作者要原樣顯示的字，不替換。
+  function prepMarkdown(md) {
+    const codes = [];
+    const hide = m => { codes.push(m); return `\uE000${codes.length - 1}\uE001`; };
+    let out = String(md || '')
+      .replace(/^([ \t]*)(`{3,}|~{3,})[^\n]*\n[\s\S]*?^[ \t]*\2[ \t]*$/gm, hide)
+      .replace(/(?<!`)(`+)(?!`)((?:(?!\n[ \t]*\n)[\s\S])*?[^`])\1(?!`)/g, hide);
+    out = fixCjkBold(out).replace(/\[\[([^\]]+)\]\]/g, (_, p) => `<WIKILINK>${p}</WIKILINK>`);
+    return out.replace(/\uE000(\d+)\uE001/g, (_, i) => codes[+i]);
+  }
+
+  // CommonMark 的粗體規則假設詞與詞之間有空格：「**狀態：**還在吵」收尾的 ** 前面是標點、
+  // 後面緊接文字，不算收尾，星號就直接印出來。這種配對改寫成 <strong>，其餘留給 marked。
+  // 逐段（硬換行的續行算同一段；表格逐格）配對；該段的 ** 不成雙就整段不動。
+  function fixCjkBold(md) {
+    const P = /[\p{P}\p{S}\uE000\uE001]/u, W = /^$|\s/;
+    const seg = t => {
+      const at = [];
+      for (const m of t.matchAll(/(?<![*\\])\*\*(?!\*)/g)) at.push(m.index);
+      if (!at.length || at.length % 2) return t;
+      let out = '', from = 0;
+      for (let i = 0; i < at.length; i += 2) {
+        const a = at[i], b = at[i + 1], inner = t.slice(a + 2, b);
+        const pre = t.slice(0, a).slice(-1), post = t.slice(b + 2, b + 3);
+        const first = inner.slice(0, 1), last = inner.slice(-1);
+        if (W.test(first) || W.test(last)) continue;
+        const openBad = P.test(first) && !W.test(pre) && !P.test(pre);
+        const closeBad = P.test(last) && !W.test(post) && !P.test(post);
+        if (!openBad && !closeBad) continue;
+        out += t.slice(from, a) + '<strong>' + inner + '</strong>';
+        from = b + 2;
+      }
+      return out + t.slice(from);
+    };
+    return md.split(/\n(?=\s*(?:\n|$|[-*+] |\d+[.)] |#|>|\|))/).map(b => (!b.includes('**') ? b
+      : /^\s*\|/.test(b) ? b.split(/(?<!\\)\|/).map(seg).join('|') : seg(b))).join('\n');
+  }
+
   function linkifyWikilinks(html) {
     return html.replace(/<WIKILINK>([^<]+)<\/WIKILINK>/g, (_, p) => wikilinkButtonHtml(p));
   }
@@ -1799,8 +1840,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     if (typeof marked === 'undefined') {
       return `<pre style="white-space:pre-wrap;font-size:var(--fs-small)">${esc(md)}</pre>`;
     }
-    const src = md.replace(/\[\[([^\]]+)\]\]/g, (_, p) => `<WIKILINK>${p}</WIKILINK>`);
-    return linkifyWikilinks(marked.parse(src));
+    return linkifyWikilinks(marked.parse(prepMarkdown(md)));
   }
 
   // 表格儲存格等單行文字（不包 <p>）：跳脫＋解析 wikilink，不跑完整 marked
@@ -1911,8 +1951,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
       return `<pre style="white-space:pre-wrap;font-size:var(--fs-small)">${esc(md)}</pre>`;
     }
     const detailMap = pendingDetailMap(md);
-    md = md.replace(/\[\[([^\]]+)\]\]/g, (_, p) => `<WIKILINK>${p}</WIKILINK>`);
-    let html = addHeadingIds(markRunInLeads(linkifyWikilinks(marked.parse(md))));
+    const html = addHeadingIds(markRunInLeads(linkifyWikilinks(marked.parse(prepMarkdown(md)))));
     return annotateQids(collapsePendingMeta(html), detailMap);
   }
 
@@ -1956,6 +1995,32 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     return true;
   };
 
+  // 標題元素 → 網址用的錨點：能還原成同一個 id 就用標題原文，重名標題（id 帶 -1）用 id
+  function headingAnchor(el) {
+    const text = el.textContent.replace(/\s+/g, ' ').trim();
+    return headingSlug(text) === el.id ? text : el.id;
+  }
+
+  // wiki 單頁正文裡 `[文字](#錨點)` 的 href → 和目錄同一種路由網址，
+  // 這樣才會進瀏覽歷史、扣掉黏頂列、能複製網址。不是頁內錨點回 null。
+  function inPageHash(href, id, anchorOf) {
+    if (!/^#[^/]/.test(href || '')) return null;
+    let raw = href.slice(1);
+    try { raw = decodeURIComponent(raw); } catch (e) { /* 壞的百分號編碼：照原字串 */ }
+    return routeHash({ view: 'page', id, anchor: anchorOf(raw) || raw });
+  }
+  function routeInPageLinks(id, body) {
+    if (!body) return;
+    const anchorOf = raw => {
+      const el = document.getElementById(raw);
+      return el && /^H[2-4]$/.test(el.tagName) ? headingAnchor(el) : raw;
+    };
+    body.querySelectorAll('a[href^="#"]').forEach(a => {
+      const h = inPageHash(a.getAttribute('href'), id, anchorOf);
+      if (h) a.setAttribute('href', h);
+    });
+  }
+
   // 視窗頂端被黏性元素蓋住的高度：詳頁工具列（它自己黏在導覽列下方）＋窄螢幕目錄列
   function stickyOffset() {
     const bar = document.querySelector('#view-detail.is-active .detail__topbar');
@@ -1967,10 +2032,75 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     return y;
   }
 
+  // ── 目錄短標籤 ──────────────────────────────────────────────────────────────
+  // 標題常寫成「來源名：發生了什麼（日期，補充）」，目錄只印中間那段；完整標題放 title。
+  // 冒號前不一定是來源，也可能是人名或產品（「Jack Clark：」「Claude Code v2.1.352：」），
+  // 所以只拿掉認得的來源名與網域；認不得就留著。
+  const TOC_LABEL_MAX = 18;   // 全形字數；半形字算半個
+  const TOC_SOURCES = new Set(['官方', 'anthropic 官方', 'anthropic 官方部落格', 'anthropic blog',
+    'abc news', 'ap news', 'axios', 'bankinfosecurity', "barron's", 'bbc', 'benzinga', 'biggo finance', 'billboard',
+    'bloomberg', 'bloomberg government', 'business insider', 'cbs', 'cbs news', 'citywire', 'cnbc', 'cnn', 'coindesk',
+    'coinpaper', 'cso online', 'decrypt', 'dev.to', 'devops.com', 'esecurity planet', 'euronews', 'fast company',
+    'fedscoop', 'ff news', 'financial times', 'forbes', 'fortune', 'fox business', 'fox news', 'ft', 'gizmodo',
+    'google news', 'hacker news', 'hollywood reporter', 'ibd', 'lesswrong', 'morningstar', 'nasdaq', 'nbc news',
+    'notebookcheck', 'novara media', 'npr', 'ny post', 'nyt', 'pitchbook', 'politico', 'reuters', 'riabiz',
+    'semianalysis', 'tbij', 'techcrunch', 'techrepublic', 'techspot', 'telegraph', 'the decoder', 'the defiant',
+    'the guardian', 'the hacker news', 'the i paper', 'the independent', 'the information', 'the new stack',
+    'the register', 'the times', 'times of india', 'triblive', 'washington post', 'wccftech', 'wsj',
+    'yahoo finance', 'zerohedge']);
+  // 尾端成對括號段：回 [前文, 括號內文]；沒有就回 null。括號可巢狀。
+  function splitTailParen(t) {
+    if (!/[）)]$/.test(t)) return null;
+    let depth = 0;
+    for (let i = t.length - 1; i >= 0; i--) {
+      if (/[）)]/.test(t[i])) depth++;
+      else if (/[（(]/.test(t[i]) && --depth === 0) {
+        const head = t.slice(0, i).trim();
+        return head ? [head, t.slice(i + 1, -1)] : null;
+      }
+    }
+    return null;
+  }
+  function isSourcePrefix(s) {
+    return s.replace(/（[^）]*）|\([^)]*\)|《[^》]*》/g, '').split(/[／/、＋]/).some(x => {
+      const n = x.trim().replace(/\s*獨家$/, '').toLowerCase();
+      return TOC_SOURCES.has(n) || /^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(n) && !/^v?\d/.test(n);
+    });
+  }
+  function clipLabel(t, max) {
+    let w = 0, out = '';
+    for (const ch of t) {
+      w += ch.codePointAt(0) < 0x2000 ? 0.5 : 1;
+      // 斷在英文字中間就退到前一個字，除非那個字佔了大半
+      const cut = /[A-Za-z]/.test(ch) ? out.replace(/[A-Za-z]+$/, '') : out;
+      if (w > max) return (cut.length > out.length / 2 ? cut : out).replace(/[\s，、。：；（(「／/·—-]+$/, '') + '…';
+      out += ch;
+    }
+    return out;
+  }
+  // withDate：條目標題（h3）的括號以日期開頭時，把「月-日」提到最前面。
+  // keepParen：留著尾端括號（同名標題只差在括號裡，如「最新功能（2026-12）」）。
+  function tocLabel(text, withDate, keepParen) {
+    const full = String(text || '').replace(/\s+/g, ' ').trim();
+    let t = full.replace(/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+/u, '') || full, date = '', p;
+    while (!keepParen && (p = splitTailParen(t))) {
+      const d = p[1].match(/^(?:\d{4}-)?(\d{2}-\d{2})(?!\d)/);
+      if (d) date = d[1];
+      t = p[0];
+    }
+    const m = t.match(/^([^：]{1,80})：\s*(.+)$/);
+    if (m && isSourcePrefix(m[1])) t = m[2];
+    t = clipLabel(t, TOC_LABEL_MAX);
+    return withDate && date ? `${date} ${t}` : t;
+  }
+
   // ── 頁內目錄（wiki 單頁）────────────────────────────────────────────────────
   // 桌機：正文右側黏性目錄；≤860px：黏在工具列下方的下拉，摺疊時顯示目前所在節。
   // h2 少於 3 個且標題總數少於 6 的短頁不顯示。目錄項是真的路由連結（#/wiki/<id>/<標題>），點擊走 go()。
-  // 內容一律不收合（全庫三百多個錨點指向月份標題，收合會打壞跳轉與頁內搜尋——已裁決）。
+  // h2 永遠列出；h3 只在目前讀到的那個 h2 底下展開，其餘 h2 只標則數。
+  // 一節的 h3 超過 TOC_SUB_MAX 就不列，改印一行「正在讀：〈短名〉」跟著捲動換。
+  // 收的是目錄，正文一律不收合（全庫三百多個錨點指向月份標題，收合會打壞跳轉與頁內搜尋——已裁決）。
+  const TOC_SUB_MAX = 12;
   let toc = null;
   function tocReset() {
     toc = null;
@@ -1983,6 +2113,30 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     const y = (parseFloat(getComputedStyle(bar).top) || 0) + bar.offsetHeight;
     document.documentElement.style.setProperty('--wtoc-top', Math.round(y) + 'px');
   }
+  // 標題清單 → 以 h2 分組。第一個 h2 之前的 h3 自成一組（head 為 null）。
+  function tocGroups(items) {
+    const groups = [];
+    items.forEach(it => {
+      if (!it.sub) groups.push({ head: it, subs: [] });
+      else {
+        if (!groups.length) groups.push({ head: null, subs: [] });
+        groups[groups.length - 1].subs.push(it);
+      }
+      it.grp = groups.length - 1;
+    });
+    return groups;
+  }
+  function tocListHtml(groups, hrefOf) {
+    const link = (it, cls, extra) => `<a class="wtoc__a${cls}" href="${esc(hrefOf(it))}" data-for="${esc(it.id)}" title="${esc(it.text)}"><span class="wtoc__t">${esc(it.label)}</span>${extra || ''}</a>`;
+    return groups.map((g, k) => {
+      const n = g.subs.length;
+      const count = n ? `<span class="wtoc__n" aria-label="${n} 則">${n}</span>` : '';
+      const subs = !n ? '' : n > TOC_SUB_MAX
+        ? '<a class="wtoc__a wtoc__a--sub wtoc__a--now" hidden></a>'
+        : `<div class="wtoc__subs"${g.head ? ' hidden' : ''}>${g.subs.map(it => link(it, ' wtoc__a--sub')).join('')}</div>`;
+      return `<div class="wtoc__grp" data-grp="${k}">${g.head ? link(g.head, '', count) : ''}${subs}</div>`;
+    }).join('');
+  }
   function buildToc(id) {
     const content = $('#detail-content');
     const detail = document.querySelector('#view-detail .detail');
@@ -1993,27 +2147,18 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     if (heads.filter(h => h.tagName === 'H2').length < 3 && heads.length < 6) return;
     const items = heads.map(h => {
       const text = h.textContent.replace(/\s+/g, ' ').trim();
-      return { el: h, id: h.id, text, anchor: headingSlug(text) === h.id ? text : h.id, sub: h.tagName === 'H3' };
+      const sub = h.tagName === 'H3';
+      return { el: h, id: h.id, text, anchor: headingAnchor(h), sub, label: tocLabel(text, sub) };
     });
-    // 一個 h2 底下的 h3 一多（判讀頁一節幾十則），目錄就長到沒辦法掃：
-    // 每組只先列前 TOC_SUB_MAX 個，其餘收在「還有 N 則」後面；判讀標題改成「日期 標題」。
-    const TOC_SUB_MAX = 5;
-    let grp = 0, nth = 0;
-    const counts = {};
-    items.forEach(it => {
-      if (!it.sub) { grp++; nth = 0; return; }
-      it.grp = grp; it.nth = nth++; counts[grp] = nth;
-      const m = it.text.match(/^💰\s*(.+?)（\d{4}-(\d{2}-\d{2})）$/);
-      if (m) it.label = `${m[2]} ${m[1]}`;
+    const groups = tocGroups(items);
+    // 同一層縮短後撞名的，把括號留回來
+    [groups.map(g => g.head).filter(Boolean), ...groups.map(g => g.subs)].forEach(level => {
+      const seen = {};
+      level.forEach(it => { seen[it.label] = (seen[it.label] || 0) + 1; });
+      level.forEach(it => { if (seen[it.label] > 1) it.label = tocLabel(it.text, it.sub, true); });
     });
-    const links = items.map((it, k) => {
-      const extra = it.sub && it.nth >= TOC_SUB_MAX;
-      const a = `<a class="wtoc__a${it.sub ? ' wtoc__a--sub' : ''}${extra ? ' wtoc__a--extra' : ''}"${extra ? ` data-grp="${it.grp}"` : ''} href="${esc(routeHash({ view: 'page', id, anchor: it.anchor }))}" data-for="${esc(it.id)}" title="${esc(it.text)}">${esc(it.label || it.text)}</a>`;
-      const lastOfGrp = it.sub && (!items[k + 1] || !items[k + 1].sub);
-      const more = lastOfGrp && counts[it.grp] > TOC_SUB_MAX
-        ? `<button type="button" class="wtoc__more" data-grp="${it.grp}">還有 ${counts[it.grp] - TOC_SUB_MAX} 則</button>` : '';
-      return a + more;
-    }).join('');
+    const hrefOf = it => routeHash({ view: 'page', id, anchor: it.anchor });
+    const links = tocListHtml(groups, hrefOf);
     const main = document.createElement('div');
     main.className = 'wtoc-main';
     while (content.firstChild) main.appendChild(content.firstChild);
@@ -2030,25 +2175,33 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     m.className = 'wtoc-m';
     m.innerHTML = `<summary><span class="wtoc-m__label">本頁目錄</span><span class="wtoc-m__cur"></span></summary><nav class="wtoc-m__list">${links}</nav>`;
     m.addEventListener('click', e => { if (e.target.closest('a')) m.open = false; });
-    const tocReveal = e => {
-      const btn = e.target.closest('.wtoc__more');
-      if (!btn) return;
-      e.preventDefault();
-      tocOpenGroup(btn.dataset.grp);
-    };
-    aside.addEventListener('click', tocReveal);
-    m.addEventListener('click', tocReveal);
     body.parentNode.insertBefore(m, body);
     detail.classList.add('detail--wtoc');
-    toc = { items, aside, m, cur: null };
+    toc = { items, groups, hrefOf, aside, m, cur: null };
     tocTopVar();
     tocSpy();
   }
-  function tocOpenGroup(g) {
-    if (!toc) return;
-    [toc.aside, toc.m].forEach(box => {
-      box.querySelectorAll(`.wtoc__a--extra[data-grp="${g}"]`).forEach(a => a.classList.remove('wtoc__a--extra'));
-      box.querySelectorAll(`.wtoc__more[data-grp="${g}"]`).forEach(b => b.remove());
+  // 只留目前這一組展開；則數與展開後的清單二選一
+  function tocShow(box, cur) {
+    box.querySelectorAll('.wtoc__grp').forEach(el => {
+      const g = toc.groups[+el.dataset.grp], on = +el.dataset.grp === cur.grp;
+      el.classList.toggle('is-open', on);
+      const subs = el.querySelector('.wtoc__subs'), n = el.querySelector('.wtoc__n'), now = el.querySelector('.wtoc__a--now');
+      if (subs) { subs.hidden = !on && !!g.head; if (n) n.hidden = on; }
+      if (now) {
+        now.hidden = !(on && cur.sub);
+        if (!now.hidden) {
+          now.dataset.for = cur.id;
+          now.setAttribute('href', toc.hrefOf(cur));
+          now.title = cur.text;
+          now.textContent = `正在讀：${cur.label}`;
+        }
+      }
+    });
+    box.querySelectorAll('.wtoc__a').forEach(a => {
+      const on = !a.hidden && a.dataset.for === cur.id;
+      a.classList.toggle('is-on', on);
+      if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
     });
   }
   function tocSpy() {
@@ -2058,15 +2211,10 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     for (const it of toc.items) { if (it.el.getBoundingClientRect().top <= line) cur = it; else break; }
     if (toc.cur === cur.id) return;
     toc.cur = cur.id;
-    // 讀到被收起來的那一則時，把它那一組攤開，目錄才標得出「你在這裡」
-    if (cur.sub && cur.nth >= 5) tocOpenGroup(cur.grp);
-    [toc.aside, toc.m].forEach(box => box.querySelectorAll('.wtoc__a').forEach(a => {
-      const on = a.dataset.for === cur.id;
-      a.classList.toggle('is-on', on);
-      if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
-    }));
+    [toc.aside, toc.m].forEach(box => tocShow(box, cur));
     const label = toc.m.querySelector('.wtoc-m__cur');
-    if (label) label.textContent = cur.text;
+    const head = toc.groups[cur.grp].head;
+    if (label) label.textContent = cur.sub && head ? `${clipLabel(head.label, 8)} › ${cur.label}` : cur.label;
     // 側欄自己會捲（長目錄）：讓目前節留在側欄可視範圍內，只捲側欄、不動視窗
     const a = toc.aside.querySelector('.wtoc__a.is-on'), box = toc.aside;
     if (a && box.scrollHeight > box.clientHeight + 2) {
@@ -2645,11 +2793,14 @@ ${isPerson ? personHeadHtml(item) : (metaRows.length ? `<div class="detail__meta
 ${trackerHtml}
 ${subHtml}
 <div class="detail__body">${bodyHtml}</div>
-${isPerson ? olderHtml : ''}
+${isPerson ? `${olderHtml}
+<div class="detail__minimap" id="detail-onward"></div>` : ''}
 <div class="detail__minimap" id="detail-minimap"></div>
 ${isPerson ? '' : olderHtml}`;
-    if (isPerson) renderPersonRel(id, $('#detail-minimap'));
-    else renderOnward(id, $('#detail-minimap'));
+    if (isPerson) {
+      renderOnward(id, $('#detail-onward'), { beforeRel: true });
+      renderPersonRel(id, $('#detail-minimap'));
+    } else renderOnward(id, $('#detail-minimap'));
     makeTablesSortable($('#detail-content'));
     enhanceCallout($('#detail-content'));
     if (id === 'community-tech-tools') injectToolsInsights($('#detail-content'));
@@ -2657,6 +2808,7 @@ ${isPerson ? '' : olderHtml}`;
     if (hasRadarBoard) enhanceRadarPage($('#detail-content'), item.radarFeatures);
     if (id === 'claude-code-experimental') foldNameOnlyFlags($('#detail-content'));
     familyBarScroll();
+    routeInPageLinks(id, $('#detail-content .detail__body'));
     buildToc(id);
     markScrollTables();   // 上面幾個專屬渲染會新增或搬動表格，全部排定後再量一次
     currentDetail = 'page:' + id;
@@ -3448,7 +3600,9 @@ ${open ? `<div class="rrow__panel"><div class="rfeat__meta">${radarMeta(f)}${rad
   }
 
   const ONWARD_SHOW = 5;
-  async function renderOnward(id, host) {
+  // beforeRel：人物頁，下面緊接 renderPersonRel 的關聯區。星圖鈕與「你可能也想看」
+  // （和第三組同一份 alsoSee）那裡已經有，這裡不重複印。
+  async function renderOnward(id, host, { beforeRel = false } = {}) {
     if (!host) return;
     let data;
     try { data = await loadGraph(); } catch (e) { host.remove(); return; }
@@ -3472,7 +3626,8 @@ ${rows.map((r, i) => row(r, whyOf(r), i)).join('')}
 ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data-more="${more}">再列 ${more} 頁</button>` : ''}
 </div>`;
     };
-    const inMap = data.nodes.some(n => n.id === id);
+    if (beforeRel) g.topical = [];
+    const inMap = !beforeRel && data.nodes.some(n => n.id === id);
     const body = group('mutual', '互相引用', g.mutual, r => (r.out === r.in ? `互相引用各 ${r.out} 處` : `本頁引用它 ${r.out} 處，它引用本頁 ${r.in} 處`))
       + group('inbound', '引用本頁', g.inbound, r => `引用本頁 ${r.in} 處`)
       + group('topical', '也談到同樣主題', g.topical, r => (r.shared.length ? `都談到 ${r.shared.map(nameOf).join('、')}` : `本頁引用它 ${r.out} 處`));
@@ -3874,6 +4029,14 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
   // ── Tools insights panel ─────────────────────────────────────────────────────
   let _toolsFilterActive = 'all';
 
+  // 工具總表＝首欄表頭是「工具」的那張。頁上不只一張表（最前面是症狀表），不能取第一張。
+  function findToolsTable(body) {
+    return Array.from(body.querySelectorAll('table')).find(t => {
+      const th = t.querySelector('thead th');
+      return th && th.textContent.trim() === '工具';
+    }) || null;
+  }
+
   window._setToolsFilter = function (key) {
     _toolsFilterActive = key;
     // Update filter button styles
@@ -3881,9 +4044,8 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
       btn.classList.toggle('is-active', btn.dataset.filter === key);
     });
     // Show/hide table rows
-    const detail = $('#detail-content');
-    if (!detail) return;
-    const table = detail.querySelector('.detail__body table');
+    const body = $('#detail-content .detail__body');
+    const table = body && findToolsTable(body);
     if (!table) return;
     const rows = Array.from(table.querySelectorAll('tbody tr'));
     rows.forEach(row => {
@@ -3904,14 +4066,7 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
   function injectToolsInsights(container) {
     const body = container.querySelector('.detail__body');
     if (!body) return;
-    // Find the tools table specifically (first-column header = '工具')
-    let table = null;
-    body.querySelectorAll('table').forEach(t => {
-      if (!table) {
-        const firstTh = t.querySelector('thead th');
-        if (firstTh && firstTh.textContent.trim() === '工具') table = t;
-      }
-    });
+    const table = findToolsTable(body);
     if (!table) return;
     const rows = Array.from(table.querySelectorAll('tbody tr'));
     if (!rows.length) return;
@@ -4066,6 +4221,9 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     const t = text.trim();
     const fires = (t.match(/🔥/g) || []).length;
     if (fires > 0) return fires;
+    // 程度詞（可帶圖示，如「⚠️ 高」）：圖示只是裝飾，同一個圖示底下仍有高低
+    const level = t.replace(/^[^\p{L}\p{N}]+/u, '');
+    if (/^[高中低]$/.test(level)) return { 高: 3, 中: 2, 低: 1 }[level];
     // Activity circles
     if (t.includes('🟢')) return 3;
     if (t.includes('🟡')) return 2;
@@ -4114,6 +4272,13 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
   // 寬表第一欄固定：只給真的橫向捲得動的表掛 .tbl-scroll（樣式在 design.css）。
   // ResizeObserver 讓轉向、改視窗寬、原本收著後來展開的表都會重量一次。
   // 同一個寬度下只量一次：掛上 class 會讓第一欄變窄，再量會在「溢出／不溢出」之間來回跳。
+  // 兩欄表的第一欄在手機上會被擠成兩個字一行，兩種情形要保寬度：
+  // 'ask'＝速答表（表頭「你會問」，問句長短不一，給最小寬、可折行）；'short'＝第一欄全是 8 字內短詞（不換行）。
+  function kvTableKind(rows) {
+    if (!rows.length || !rows.every(r => r.length === 2)) return '';
+    if (rows[0][0] === '你會問') return 'ask';
+    return rows.every(r => r[0].length <= 8) ? 'short' : '';
+  }
   let _tblRO = null;
   function markScrollTables() {
     const mark = t => {
@@ -4131,9 +4296,9 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     if (_tblRO) _tblRO.disconnect();
     else if (typeof ResizeObserver !== 'undefined') _tblRO = new ResizeObserver(es => es.forEach(e => mark(e.target)));
     document.querySelectorAll('.detail__body table').forEach(t => {
-      // 兩欄的問答表（如模型頁速答表）：第一欄都是短詞時不換行，否則手機上會被擠成兩個字一行
-      const rows = Array.from(t.rows);
-      if (rows.length && rows.every(r => r.cells.length === 2 && r.cells[0].textContent.trim().length <= 8)) t.classList.add('tbl-kv');
+      const kv = kvTableKind(Array.from(t.rows, r => Array.from(r.cells, c => c.textContent.trim())));
+      if (kv) t.classList.add('tbl-kv');
+      if (kv === 'ask') t.classList.add('tbl-kv--ask');
       mark(t);
       if (_tblRO) _tblRO.observe(t);
     });
@@ -5052,7 +5217,7 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     return s + '</svg>';
   }
 
-  // 頁底關聯（人物頁專用，非人物頁走 renderOnward「往哪去」）。
+  // 頁底關聯（人物頁專用，排在 renderOnward「往哪去」之後）。
   // 窗格寬 0 時載入（預覽窗格隱藏）：不畫圖、不除以 0；寬度回來靠四道保險補畫——
   //   ResizeObserver(host)＋IntersectionObserver(host)＋visibilitychange，再加 300ms 輪詢兜底
   //   （隱藏時瀏覽器暫停渲染，前三者可能遲遲不觸發）。輪詢只在「首次就是 0」時跑，host 離開 DOM 即停。

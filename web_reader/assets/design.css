@@ -3464,7 +3464,7 @@ p.ppl-muted { margin: 8px 0; padding-inline: 8px; }
   .wtoc-m__cur { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-3); }
   .wtoc-m__list { max-height: 60vh; overflow-y: auto; border-top: 1px solid var(--border-2); }
   .wtoc-m .wtoc__a { border-left: 0; padding: 10px 0; border-top: 1px solid var(--border-1); color: var(--ink-2); }
-  .wtoc-m .wtoc__a:first-child { border-top: 0; }
+  .wtoc-m .wtoc__grp:first-child > .wtoc__a:first-child { border-top: 0; }
   .wtoc-m .wtoc__a--sub { padding-left: 14px; }
   .wtoc-m .wtoc__a.is-on { color: var(--ochre-9); }
 }
@@ -3791,14 +3791,13 @@ button.mboard__who:hover { border-color: var(--ochre-7); color: var(--ochre-9); 
 }
 
 
-/* 目錄：長組只先列前幾則；子項最多兩行 */
-.wtoc__a--sub { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.wtoc__a--extra { display: none; }
-.wtoc__more {
-  display: block; margin: 2px 0 8px; padding: 2px 0 2px 24px; border: none; border-radius: 0; background: transparent;
-  font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ink-3); cursor: pointer; text-align: left;
-}
-.wtoc__more:hover { color: var(--ochre-9); }
+/* 目錄：h3 只在目前這節底下展開（單行，過長省略），其餘 h2 右側標則數 */
+.wtoc__a { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.wtoc__a[hidden], .wtoc__subs[hidden], .wtoc__n[hidden] { display: none; }
+.wtoc__t { min-width: 0; }
+.wtoc__n { flex: none; font-size: var(--fs-meta); color: var(--ink-3); }
+.wtoc__grp.is-open > .wtoc__a:first-child:not(.is-on) { color: var(--ink-1); }
+.wtoc__a--now { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 
 /* ── 投資訊號母頁：上市路線圖（app.js renderMarketRoadmap）──
@@ -3916,3 +3915,5 @@ details[open] > .mroad__head .mroad__brief { visibility: hidden; }
 
 /* 兩欄問答表：第一欄短詞不換行（app.js markScrollTables 標 .tbl-kv） */
 .detail__body table.tbl-kv tr > :first-child { white-space: nowrap; }
+/* 速答表：問句長短不一，保一個最小寬、允許折行（不換行的話長問句會吃掉手機半個螢幕） */
+.detail__body table.tbl-kv--ask tr > :first-child { white-space: normal; min-width: 8em; }
