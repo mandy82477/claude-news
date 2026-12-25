@@ -16,7 +16,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Addy Osmani 已由 Google 轉職加入 Anthropic，負責 Claude Code（RuntimeWire、The Pragmatic Engineer，查證日 2026-11-03）。本庫此前兩次提及他時其身分仍記為「Google Chrome DevRel 資深工程師」（community-sk…",
-      "latestHeadline": "確認已由 Google（近期職位 Cloud AI 總監）轉職加入 Anthropic，負責 Claude Code（一手來源查證，見上方 callout）",
+      "latestHeadline": "加入 Anthropic 已確認：Addy Osmani 現為 Anthropic Member of Technical Staff，負責 Claude Code；此前在 Google 任職超過 14 年，近期職位為 Google Cloud AI 總監，帶領 Cloud AI Developer Experienc",
       "identity": "Anthropic Member of Technical Staff，負責 Claude Code（前 Google Cloud AI 總監）",
       "anthropicRel": "現任",
       "func": "工程產品",
@@ -42,7 +42,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-08-23，The Times of India（經 Google News 轉載）報導 Anthropic 已聘用 Amir Salek，標題稱其為「Google 自研晶片計畫創辦人（founder of Google's custom chip programme）」，僅標題可用、正文未見。**後續**（…",
-      "latestHeadline": "citybiz 獨立報導同一任命，標題稱其為「former Google TPU chief」，構成第二來源佐證；細節仍未展開（來源：Google News/citybiz）。後續（2026-09-06 查證）： Bloomberg 補上具體經歷與職掌，見頁首",
+      "latestHeadline": "Anthropic 延攬 Amir Salek 進 compute 團隊",
       "identity": "Anthropic compute 團隊成員（前 Google TPU 專案創辦人）",
       "anthropicRel": "現任",
       "func": "工程產品",
@@ -68,7 +68,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-11-29，有報導稱 Karpathy 在 Anthropic 帶領一個用 Claude 加速 AI 訓練的團隊，與現有「pre-training 團隊研究員」定位是否一致待查（見下方歷史記錄）。 Andrej Karpathy 為知名 AI 研究者，已於 2026-05-19 加入 Anthropic pr…",
-      "latestHeadline": "❓ 待查證 刪除加入 Anthropic 宣布貼文（2026-12-22 社群發現）：Hacker News 轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職或疏遠 Anthropic；單一轉述來源，未見本人或官方證實",
+      "latestHeadline": "待查證｜貼文刪除：Hacker News 今日轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職，單一轉述來源、未見本人或官方證實（詳見歷史記錄）",
       "identity": "Anthropic pre-training 團隊研究員（前 OpenAI 共同創辦人）",
       "anthropicRel": "現任",
       "func": "研究者",
@@ -94,7 +94,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-12-21，Mistral 執行長 Arthur Mensch 在 X 發文稱「這不是報答你從別人那裡學到的東西的好方法」，日報框列為回應 Anthropic 近日限制 LLM 研究一事（詳見 claude-research-use-restrictions）。原文完整脈絡未附，Hacker News 討論串…",
-      "latestHeadline": "在 X 發文稱 Anthropic「這不是報答你從別人那裡學到的東西的好方法」，日報框列為回應 Anthropic 的 LLM 研究限制政策；完整脈絡與發言未附（來源：Hacker News，118 分）",
+      "latestHeadline": "公開批評 Anthropic「沒有好好報答別人教過的東西」",
       "identity": "Mistral 執行長",
       "anthropicRel": "同業",
       "func": "經營者",
@@ -120,7 +120,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-07-09，Anthropic 官方公告前聯準會主席 Ben Bernanke 加入公司獨立監督機構「長期利益信託」（Long-Term Benefit Trust）董事會。長期利益信託是 Anthropic 治理結構中負責監督公司使命（安全優先於商業利益）的獨立機構，成員具有選任/罷免部分董事會成員的權力。…",
-      "latestHeadline": "前聯準會主席 Ben Bernanke 加入 Anthropic 長期利益信託（Long-Term Benefit Trust）董事會，Reuters/CNBC/Bloomberg 同步報導，HN 討論 66 分（來源：Anthropic 官方公告、Reuters、CNBC、Bloomberg）",
+      "latestHeadline": "前美國聯準會（Fed）主席 Ben Bernanke 加入 Anthropic 的獨立監督機構「長期利益信託」（Long-Term Benefit Trust）董事會，Reuters、CNBC、Bloomberg 同步報導，HN 討論 66 分，聚焦此舉對 Anthropic 治理公信力的意義",
       "identity": "前聯準會主席，Anthropic 長期利益信託董事",
       "anthropicRel": "治理",
       "func": "政策治理",
@@ -172,7 +172,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-12-23，Simon Willison 部落格「Quoting Boris Cherny」首度完整引述其原話：2025 年 2 月 Claude Code 問世時，Claude 撰寫的程式碼僅佔 Anthropic 內部合併比例個位數低百分比，15 個月後逾 80%，如今他本人已逾一年未手寫一行程式碼。他並…",
-      "latestHeadline": "Simon Willison 部落格「Quoting Boris Cherny」引述原話確認：15 個月後程式碼佔比逾 80%、如今近 100%，本人逾一年未手寫程式碼；另稱已不再採用六個月路線圖（原文截斷）（simonwillison.net，2026-12-23）",
+      "latestHeadline": "原話首度證實程式碼佔比演進：Simon Willison 引述本人原話：15 個月後逾 80%、如今近 100%，逾一年未手寫程式碼；呼應 12-21 標題報導的「100%」說法",
       "identity": "Claude Code 的打造者與負責人（Anthropic）",
       "anthropicRel": "現任",
       "func": "工程產品",
@@ -198,7 +198,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "截至 2026-07-10 仍無後續公開資訊，Bugcrawl 自 2026-04-26 首度被 TestingCatalog 報導後維持內部測試狀態。此工具由 Anthropic 開發，專為 Claude Code 提供自動化漏洞偵測功能，強化 AI 輔助開發流程中的程式品質把關，目前尚未正式公開、無公開測試邀請。 …",
-      "latestHeadline": "首次被媒體報導（TestingCatalog），確認 Anthropic 正在測試此工具",
+      "latestHeadline": "截至 2026-07-10，Bugcrawl 自 2026-04-26 首度被 TestingCatalog 報導後，仍維持未公開測試狀態，無後續公開資訊、無公開測試邀請",
       "matrixRole": "追蹤頁",
       "pageRole": "",
       "readerDomains": [
@@ -220,7 +220,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-11-27，Google News 轉載 36Kr 報導稱其專訪「Claude Code 核心負責人」談 vibe coding 未來；受訪者具體姓名未見報導，候選含本人（已轉任 OpenAI）與 Boris Cherny（現任 Head of Claude Code，可能性較高），標記見下。 🔎 **查無官…",
-      "latestHeadline": "🔎 查無官方 36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來；候選含本人與 Boris Cherny（Google News／36Kr，2026-11-27）",
+      "latestHeadline": "36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來，受訪者姓名未載；候選含本人（已轉任 OpenAI）與 Boris Cherny，歸屬尚未釐清（懸置標記見下）",
       "identity": "OpenAI（前 Claude Code 產品負責人）",
       "anthropicRel": "同業",
       "func": "工程產品",
@@ -246,7 +246,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-06-18，Ciauri 在首爾 Conrad 飯店召開記者會，公開表態對 Fable 5 / Mythos 出口管制解禁「非常有信心，數日內模型將重新開放」，同場有 Anthropic Korea 代表 Choi Ki-young。這是 Anthropic 首次在亞太就此議題公開表態。 後續驗證：管制於 2…",
-      "latestHeadline": "Fable 5 / Mythos 出口管制解除（07-01 恢復存取），驗證 Ciauri 06-18「數日內」信心表態方向正確（時程較長，12 天）（來源：見 anthropic-government-policy）",
+      "latestHeadline": "Ciauri 在首爾記者會稱「非常有信心，數日內模型將重新開放」；美國商務部對 Fable 5／Mythos 的出口管制於 2026-06-30 解除、07-01 恢復存取，方向正確、但距他發言（06-18）是 12 天、不是「數日」，詳見 anthropic-government-policy",
       "identity": "Anthropic 國際業務總監（Managing Director of International）",
       "anthropicRel": "現任",
       "func": "經營者",
@@ -272,7 +272,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "一篇追蹤報導（groundlevel-ai.com，經 Hacker News，2026-10-10）引述猶太教拉比 Mois Navon：他在 2026 年 4 月 Anthropic 「Wisdom Traditions」閉門會議上表明不相信 Claude 有意識，一名未具名 Anthropic 與會者私下回應「我…",
-      "latestHeadline": "追蹤報導引述拉比 Mois Navon 轉述，Anthropic 4 月「Wisdom Traditions」閉門會議上一名未具名與會者私下坦言羨慕其「機器無意識」的篤定（來源：groundlevel-ai.com，經 Hacker News）",
+      "latestHeadline": "拉比轉述：匿名與會者羨慕他「機器無意識」的篤定",
       "identity": "Anthropic 共同創辦人、AI 可解釋性研究先驅",
       "anthropicRel": "創辦團隊",
       "func": "研究者",
@@ -298,7 +298,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-10-22，Anthropic 官方部落格公告實驗物理學家、哈佛大學前科學院長 Christopher Stubbs 加入公司獨立監督機構「長期利益信託」（Long-Term Benefit Trust），具觀測宇宙學與精密測量背景，並曾就國家安全與武器管制議題向美國政府提供諮詢。The Harvard Cr…",
-      "latestHeadline": "實驗物理學家、哈佛大學前科學院長 Christopher Stubbs 加入 Anthropic 長期利益信託（Long-Term Benefit Trust）；The Harvard Crimson 指出他卸任哈佛大學 AI 顧問一職數週後加入（來源：Anthropic 官方部落格、Google News／The H",
+      "latestHeadline": "加入長期利益信託：實驗物理學家、哈佛大學前科學院長 Christopher Stubbs 加入 Anthropic 獨立監督機構「長期利益信託」；The Harvard Crimson 指出他卸任哈佛大學 AI 顧問一職數週後即加入（僅標題可用）",
       "identity": "實驗物理學家、哈佛大學前科學院長，曾任哈佛大學 AI 顧問",
       "anthropicRel": "治理",
       "func": "政策治理",
@@ -345,7 +345,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "entities/claude-code",
       "summary": "- **hook 能不能當防線**：hook 一觸發就是硬擋，但不保證會觸發；要保證一定擋，用沙箱；deny 規則與 hook 都當第二層（見 #hooks：事件、失效模式與能不能當防線）。 - **平行分派派哪種 subagent**：什麼都不設就在背景跑、同時最多 20 個；要共用主對話的 context 與 ca…",
-      "latestHeadline": "- hook 能不能當防線：hook 一觸發就是硬擋，但不保證會觸發；要保證一定擋，用沙箱；deny 規則與 hook 都當第二層（見 #hooks：事件、失效模式與能不能當防線）。",
+      "latestHeadline": "/advisor 確定 2027-01-05 起預設關閉；Console API key 不再能改 telemetry destination；Projects 進入 beta 跨 project 互傳訊息",
       "pageRole": "child",
       "readerDomains": [
         "🛠️ 工具/功能"
@@ -366,7 +366,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "entities/claude-code",
       "summary": "- **本頁只留 90 天內還有人回報的未修復問題**：更久沒有新回報的 91 條（狀態停在 2026-12-22）在 claude-code-archive#已知問題：逾 90 天無新回報的未修復條目，issue 號在那裡查得到。 - **功能請求不是 bug**：標題是「功能請求」的條目集中在最後的「💡 功能請求」…",
-      "latestHeadline": "- 本頁只留 90 天內還有人回報的未修復問題：更久沒有新回報的 91 條（狀態停在 2026-12-22）在 claude-code-archive#已知問題：逾 90 天無新回報的未修復條目，issue 號在那裡查得到。",
+      "latestHeadline": "#30873（Claude in Chrome 在 macOS 版 Microsoft Edge 切換分頁時側邊面板自動關閉）互動數更新至 38 則留言",
       "pageRole": "child",
       "readerDomains": [
         "🛠️ 工具/功能"
@@ -387,7 +387,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "entities/claude-code",
       "summary": "v2.1.358：Windows 版 auto mode 改進 Git Bash `rm` 判斷，刪除目標未明寫出的指令（如 `cd out && rm -rf *`）不再跳出詢問卡住流程。",
-      "latestHeadline": "Cowork 可於 Chrome 側邊欄執行結案（官方 08-12 blog，Max／Team 即日、Pro 數週內，不支援其他 Chromium 瀏覽器與行動版）。",
+      "latestHeadline": "v2.1.358：Windows 版 auto mode 改進 Git Bash rm 判斷，刪除目標未明寫出的指令（如 cd out && rm -rf *）不再跳出詢問卡住流程",
       "pageRole": "child",
       "readerDomains": [
         "🛠️ 工具/功能"
@@ -408,7 +408,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**版本：** - npm `stable`＝**2.1.352**、`latest`＝**2.1.353**（dist-tags，查證 2026-12-19），只差 1 個版號。**stable 這週一次前進 20 個版號**（2.1.332→2.1.352），是本站記錄以來最大一次跳躍。 - **該不該升**：**…",
-      "latestHeadline": "版本：",
+      "latestHeadline": "已知問題：新增 #30873（Claude in Chrome 側邊面板在 macOS 的 Microsoft Edge 切換分頁時關閉，47 讚），詳見 已知問題",
       "matrixRole": "產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）",
       "pageRole": "",
       "readerDomains": [
@@ -430,7 +430,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "- **12-17 官方 Changelog 確認 GA 範圍**：Changelog 稱 Claude Motion 脫離 beta、正式發布（GA），範圍為 Team／Enterprise 方案；Help Center 同日 release notes 僅標題，未附範圍，本條以 Changelog 為準。 - **…",
-      "latestHeadline": "Claude Motion 正式轉 GA，範圍 Team／Enterprise 方案（官方 Changelog，2026-12-21 查證補範圍）",
+      "latestHeadline": "官方 Changelog 正式稿確認 Claude Motion GA 範圍為 Team／Enterprise 方案，與既有 beta 範圍一致；先前「官方未附範圍細節」待補已解除",
       "matrixRole": "功能（產出物；含 Dashboards、Motion）",
       "pageRole": "",
       "readerDomains": [
@@ -452,7 +452,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Claude Docs 是 Anthropic 於 2026-09-17 隨 Claude Cowork 與 Chat 合併同步推出的官方文件工具（2026-10-08 起已脫離 beta，見 claude-design），讓使用者可直接在 Claude 對話中建立、編輯文件，不需切換到外部應用程式。首波僅 Pro、M…",
-      "latestHeadline": "多數新建 Claude Docs 的「Anyone with the link」連結，沒有 Claude 帳號的人也能開啟（Claude Changelog）",
+      "latestHeadline": "官方近期兩項分享異動：多數新建 Claude Docs 的「Anyone with the link」連結現在不需要帳號也能開（12-16）；收到分享的任何權限層級的人現在都能匯出 doc（Word／PDF／Markdown／HTML／純文字／Google Docs，12-10）",
       "matrixRole": "功能（產出物）",
       "pageRole": "",
       "readerDomains": [
@@ -474,7 +474,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "官方 2026-10-21 開放 Claude Duet 研究預覽，2026-12-10 官方公告脫離研究預覽、免候補名單，EEA、英國、瑞士暫不開放（官方稱正在努力支援）；媒體報導開放超過 150 個國家（The Decoder、SiliconANGLE、TechRadar 等同日報導）；TechRadar 並提到部…",
-      "latestHeadline": "官方公告新增可自選模型與 effort 等級，套用到該帳號的對話與任務；Pro／Max／Ultra 皆可用，Team 視組織設定開放。",
+      "latestHeadline": "官方新增可在設定裡指定 Duet 用哪個模型、哪個 effort 等級，Pro／Max／Ultra／Team（視組織設定）皆可用（官方公告，12-21）",
       "matrixRole": "產品（入口：獨立 app，iOS／Android／Mac 與網頁；誰起手：它自己判斷）",
       "pageRole": "",
       "readerDomains": [
@@ -496,7 +496,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "官方 2026-12-09 公告推出 Explore 頁：同事用 Claude 做出有用的東西並分享到 Explore 後，其他人可以直接使用或「製作我的版本」，不必從零開始。Team 與 Enterprise 方案有自己團隊專屬的 Explore 頁；此外還有一個任何人都能看的公開頁，收公開分享的 artifact …",
-      "latestHeadline": "9to5Mac 追蹤報導新增可認領個人使用者名稱功能，僅標題層級，細節未附。",
+      "latestHeadline": "9to5Mac（2026-12-15）報導 Explore 新增可認領個人使用者名稱的功能，僅標題層級，細節未附",
       "matrixRole": "功能（Claude Artifacts 專屬，入口：Explore 頁）",
       "pageRole": "",
       "readerDomains": [
@@ -518,7 +518,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "後續媒體追蹤持續兩條路線：一是評論疑慮（2026-07-17，Education Week 報導部分評論者對「Claude for Teachers」表達疑慮，具體疑慮內容原文未展開），二是地方教育單位實際採用案例（2026-07-17，WDET 101.9 FM 報導 Anthropic 將此教師版 AI 產品導入底…",
-      "latestHeadline": "Education Week 報導部分評論者對此產品表達疑慮（具體疑慮內容原文未展開）；WDET 101.9 FM 報導 Anthropic 將此教師版 AI 產品導入底特律課堂，屬地方教育單位採用案例",
+      "latestHeadline": "Education Week 報導部分評論者對「Claude for Teachers」表達疑慮（具體疑慮內容原文未展開）；同日 WDET 101.9 FM 報導 Anthropic 將此教師版 AI 產品導入底特律課堂",
       "matrixRole": "方案（非產品，官方放 Solutions）",
       "pageRole": "",
       "readerDomains": [
@@ -540,7 +540,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Claude Meetings 於 2026-11-10 以 beta 推出，限 **Team／Enterprise** 方案，官方說明中心 release notes 於 11-13 補上方案範圍。Claude 以可見參與者身分加入視訊會議，邊聽邊動手，同步寫會議記錄與待辦事項。 會中可用語音或文字向 Claude …",
-      "latestHeadline": "建頁，集中原散於四頁的 Meetings 事實。",
+      "latestHeadline": "Claude Meetings（beta）部分通話仍無法加入，Auto-join 持續暫停；進行中的通話與其他 Claude 功能不受影響",
       "matrixRole": "功能（Capabilities；Claude 進入外部會議的入口）",
       "pageRole": "",
       "readerDomains": [
@@ -562,7 +562,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "entities/claude-code",
       "summary": "Claude Mods 是 Claude Code 的外掛機制：mod 是 plugin，以 JS／TS 事件處理函式在 Claude Code 行程內執行，可觀察、改寫或接管 tool call、prompt 與介面繪製。需 v2.1.287 以上，**預設開啟**（官方文件，2026-10-04 查證，overvi…",
-      "latestHeadline": "追蹤串 #91870 互動數更新：277 則留言、225 個 👍（10-01 出貨當日 233／218）。",
+      "latestHeadline": "官方追蹤串 #91870 累積到 277 則留言、225 個 👍（10-01 出貨當日為 233／218），官方持續同步修復進度",
       "matrixRole": "功能（Claude Code 專屬）",
       "pageRole": "child",
       "readerDomains": [
@@ -584,7 +584,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**隱私模式（beta，2026-12-18 新增）**：Personal Finance 新增隱私模式，開啟後會在他人在旁時隱藏帳戶餘額，但對話紀錄本身不受影響；網頁／桌面版走 Personal Finance 右上三個點選單開啟，iPhone／Android 於 Personal Finance > Setting…",
-      "latestHeadline": "新增隱私模式（beta）：他人在旁時隱藏帳戶餘額，聊天紀錄不受影響（Changelog）。",
+      "latestHeadline": "新增隱私模式（beta，2026-12-18 公告）：開啟後在他人在旁時隱藏帳戶餘額，聊天紀錄本身不受影響；網頁／桌面版於三個點選單開啟，手機於設定內開啟",
       "matrixRole": "功能（Claude App 專屬）",
       "pageRole": "",
       "readerDomains": [
@@ -606,7 +606,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**存取方式擴大（2026-12-04）：** Claude Help Center release notes 新增段落稱 Claude Science（beta）現「rolling out inside Claude, on the web and in the Claude desktop app」，不再侷限於原…",
-      "latestHeadline": "Help Center release notes 新增段落：Claude Science（beta）rolling out 進 Claude 網頁版與桌面版內部，不再僅獨立 app；存取路徑原文截斷（release notes）。",
+      "latestHeadline": "Claude Help Center release notes 新增段落：Claude Science（beta）現於 Claude 網頁版與桌面版內部開放存取，非僅原獨立桌面 app；存取路徑原文截斷未附（查證來源：release notes，2026-12-04）",
       "matrixRole": "專用版（獨立桌面 app）",
       "pageRole": "",
       "readerDomains": [
@@ -649,7 +649,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "- **自 2026-10-23 起無新動態**（2026-12-12 查核）：本頁被全庫 16 處引用，停滯是事實而非漏更新——官方自 10-23 釐清產品邊界後未再發布此產品線的消息；12-06 官方 release notes 只是移除已淘汰的舊版說明，非功能異動。 **2026-10-22 新增「重複出現漏洞」…",
-      "latestHeadline": "官方查證：主產品是 claude.ai 網頁 app（Mythos 僅此）；Claude Code 為另裝外掛，非內建（來源）",
+      "latestHeadline": "官方確認主產品是 claude.ai 網頁 app（Mythos 掃描僅此）；Claude Code 端為另裝的 claude-security 外掛，非內建整合",
       "matrixRole": "專用版（建在 claude.ai 網頁 app；Claude Code 另有外掛）",
       "pageRole": "",
       "readerDomains": [
@@ -671,7 +671,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Claude Ship 只開放 Team 與 Enterprise 組織，由 Owner 在 Organization settings > Claude Ship 開啟；ZDR、HIPAA、CMEK 組織不可用。三個 agent 各自計費，按 token 從組織 usage credits 扣，不含在方案用量內。 會…",
-      "latestHeadline": "官方 Changelog 公開 `/eval-builder` beta 具體操作（repo 根目錄執行、以過去 PR 建測試集調整規則），補上 2026-12-12 僅標題可用的缺項",
+      "latestHeadline": "官方 Changelog 補上 /eval-builder 具體操作：在 repo 根目錄執行，會顯示過去哪些 bug /code-review 原本抓不到，據此建立測試集調整 REVIEW.md 規則",
       "matrixRole": "功能（Claude Code 專屬）",
       "pageRole": "",
       "readerDomains": [
@@ -714,7 +714,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**2026-10-22：** Anthropic 將 Agent Skills 開放標準捐贈給 Linux 基金會旗下新成立的 Agentic AI Foundation（AAIF）（官方頁標 10-22，本站 10-23 收錄；2026-10-25 查），治理權由官方單方轉移至該基金會；官方稱逾 70 個平台已整合…",
-      "latestHeadline": "MCP 伺服器技能隨 v2.1.353 轉正式發布，脫離 beta",
+      "latestHeadline": "MCP 伺服器技能隨 Claude Code v2.1.353 轉正式發布，脫離 beta（/ 選單 server:skill）",
       "matrixRole": "功能（Capabilities；含 Plugins）",
       "pageRole": "",
       "readerDomains": [
@@ -736,7 +736,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "- **12-15 新增一條官方 release notes**：Help Center 稱 Design 與 Slides 在 Claude Desktop 的第三方整合（3P）全面開放使用（GA）；是否與既有「10-08 脫離 beta」同屬一次轉正、具體涵蓋範圍，官方未附，待補。 Claude Slides 是 …",
-      "latestHeadline": "官方查證：2026-10-08 起脫離 beta，所有方案含 Free 可用，頁頭狀態同步更正（來源）",
+      "latestHeadline": "Help Center release notes 新增一條（12-15）：Design 與 Slides 在 Claude Desktop 的第三方整合全面開放使用；官方未附範圍細節",
       "matrixRole": "功能（產出物）",
       "pageRole": "",
       "readerDomains": [
@@ -758,7 +758,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**官方文件更新（2026-12-08，Help Center release notes）：** Team／Enterprise 方案的 Owner 現可讓 Slack 頻道裡的人向 Claude 詢問某個 GitHub repo 的問題，不必授予 Claude 完整 repo 存取權；具體設定路徑未載（原文）。 *…",
-      "latestHeadline": "Anthropic 發布 Claude Tag，進入今日 HN 熱門討論（情緒 😊）；Anthropic 內部 65% 產品程式碼由 Claude Tag 生成（官方公告數據）",
+      "latestHeadline": "Help Center release notes 新增：Team／Enterprise 方案 Owner 現可讓 Slack 頻道裡的人向 Claude 詢問某個 GitHub repo 的問題，不必授予 Claude 完整 repo 存取權（具體設定路徑未載）",
       "matrixRole": "產品（入口：Slack 裡 @Claude；誰起手：你每句下令）",
       "pageRole": "",
       "readerDomains": [
@@ -780,7 +780,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "- **Claude Sheets 2026-12-17 起轉正式發布**（Changelog，2026-12-20 查證）：含 Free 方案在內所有方案都能請 Claude 建立試算表、預算表或財務模型並與團隊一起編輯；此前僅見 Whiteboards／Data 轉正公告，Sheets 本身今日補上。 - **12…",
-      "latestHeadline": "Claude Sheets 轉正式發布，含 Free 方案（Changelog）；Claude Whiteboards 轉正式版；Claude Data 認證查詢與即時分享轉正式版（Help Center release notes）",
+      "latestHeadline": "Claude Sheets 經官方 Changelog 確認 2026-12-17 起轉為正式發布，含 Free 方案在內所有方案皆可用；Whiteboards、Claude Data（含認證查詢、即時分享）同日已轉正式版，三項協作功能現時全數脫離 beta",
       "matrixRole": "功能（產出物；含 Whiteboards、Sheets、Data）",
       "pageRole": "",
       "readerDomains": [
@@ -823,7 +823,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**12-14～12-17 兩項 Enterprise 管理功能進入 beta（官方 Claude Changelog）：** - **Model router**：符合資格的 Claude Enterprise 組織管理員可在 Organization settings > Models 開啟 Auto，由系統替每個…",
-      "latestHeadline": "Smart Reports MCP 進入 beta：Enterprise 管理員可在一般對話問 Claude 組織用量概況（來源）",
+      "latestHeadline": "瀏覽器任務三項登入／驗證強化（12-18 Claude Changelog）：可存登入供下次自動登入、Team 方案自動找兩步驟驗證碼、PIN／API key 改用安全表單；涵蓋內建瀏覽器、Claude in Chrome、雲端瀏覽器",
       "matrixRole": "產品（已併入 Claude app）",
       "pageRole": "",
       "readerDomains": [
@@ -897,7 +897,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-12-14，CBS《60 Minutes》刊出專訪逐字稿：Amodei 估計 AI 導致人類滅絕的風險「遠低於 10%」，同時稱 AI「不可預測」、坦言「我們不知道 AI 模型是怎麼運作的」，並說目前沒有一款模型危險到不能發布（逐筆見下方「核心論述」）。 Dario Amodei 是 Anthropic 共同…",
-      "latestHeadline": "TechRadar 標題稱 Amodei 否定「AI 有 10% 機率毀滅人類」一說（僅標題）（來源：Google News／TechRadar）",
+      "latestHeadline": "CBS《60 Minutes》專訪：Amodei 估計 AI 導致人類滅絕的風險「遠低於 10%」，同時坦言「我們不知道 AI 模型是怎麼運作的」，並說目前沒有一款模型危險到不能發布",
       "identity": "Anthropic 共同創辦人兼執行長",
       "anthropicRel": "創辦團隊",
       "func": "經營者",
@@ -975,7 +975,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "CBS News（經 Hacker News 轉發，46 分，2 個來源）於 2026-09-09 引述 Anthropic 對齊科學主管（Alignment Science Lead）Evan Hubinger 的 X 發文全文：「我們真心相信 AI 可能殺光全人類！我個人認為未來十年內機率超過 10%」，並稱「An…",
-      "latestHeadline": "科技作家 Cal Newport 發表部落格評論〈Anthropic Just Threatened to Kill Billions of People. This Is Not Okay〉，引述本人回應全文與 jacob-coxon 辭職聲明，批評相關警告不應被輕描淡寫（Hacker News 討論）",
+      "latestHeadline": "Anthropic 對齊科學主管 Evan Hubinger 稱：AI 十年內導致人類滅絕機率逾 10%；並稱 Anthropic 尚無解決超智能對齊問題的計畫、未明顯走在正軌上（CBS News 完整引述）",
       "identity": "Anthropic 對齊科學主管",
       "anthropicRel": "現任",
       "func": "研究者",
@@ -1022,7 +1022,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Opus 5.6 調高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2：它在訂閱裡另外算額度，Pro 方案要額外付費，牌價是 Opus 的 2 倍。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | Max、Ultra 內含但有 Fable 專屬週上限；Pro …",
-      "latestHeadline": "Opus 5.6 調高 effort 還不夠的艱難推理或跨多天的 agent 工作，才升到 Fable 5.2：它在訂閱裡另外算額度，Pro 方案要額外付費，牌價是 Opus 的 2 倍。",
+      "latestHeadline": "研究動態：黎曼猜想聲稱無傳統同行審查、黑洞物理兩題未經同行審查，驗證狀態總表見 claude-research-results",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1043,7 +1043,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-09-29，AMD 宣布以約 82 億美元收購 Fei-Fei Li 創立的 World Labs，Fei-Fei Li 本人隨之出任 AMD 首席科學家（chief scientist）。此案與既有 Google DeepMind／Anthropic／OpenAI 之間的人才流動格局無直接關聯，屬非典型 A…",
-      "latestHeadline": "AMD 以約 82 億美元收購 World Labs，Fei-Fei Li 出任 AMD 首席科學家；交易細節與團隊整合規劃未見報導（來源：Topic Watch／Google News）",
+      "latestHeadline": "AMD 收購 World Labs，出任首席科學家",
       "identity": "AMD 首席科學家、World Labs 創辦人",
       "anthropicRel": "同業",
       "func": "研究者",
@@ -1095,7 +1095,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-11-19，Gary Marcus 的 Substack 文章〈Just say no to Anthropic's IPO〉繼 11-12 後二度登上 Hacker News（25 分），留言聚焦 Anthropic、SpaceX 等 IPO 流通股比例偏低可能扭曲真實估值。完整 IPO 唱空脈絡見 ant…",
-      "latestHeadline": "Substack 文章〈Just say no to Anthropic's IPO〉二度登上 Hacker News（25 分），留言聚焦 IPO 流通股比例偏低（來源：Hacker News）",
+      "latestHeadline": "再度質疑 IPO：Substack 文章〈Just say no to Anthropic's IPO〉二度登上 HN（25 分），留言聚焦 IPO 流通股比例偏低；詳見 anthropic-ipo",
       "identity": "AI 評論者；紐約大學心理學榮退教授",
       "anthropicRel": "外部觀察者",
       "func": "評論媒體",
@@ -1142,7 +1142,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-04-24，Google 宣布以現金與運算資源形式向 Anthropic 投資最高 **400 億美元**，初期承諾 100 億，其餘 300 億視績效目標達成情況追加。此次投資估值 Anthropic 為 **3,500 億美元**，是 AI 領域迄今規模最大的單筆投資之一。**$3,500 億為 2026…",
-      "latestHeadline": "Bloomberg 報導 Alphabet 持有 Anthropic 股權市值已跳升至約 1,240 億美元：Bloomberg.com 報導 Alphabet 帳面持有的 Anthropic 股權市值已成長至約 $124 billion。注意：此為股權市值（帳面評估），非新一輪投資金額，與本頁記錄之 2026-04-",
+      "latestHeadline": "Bloomberg 報導 Alphabet 帳面持有 Anthropic 股權市值已跳升至約 $1,240 億美元，反映投資後估值持續墊高（非新一輪投資金額）",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -1163,7 +1163,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "高流量、要壓成本的工作選它，但 prompt 要壓在 10 萬 token 以內：超過就換成 5 倍的價格。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃共用的週上限；官方沒公布倍率。API 輸入 $0.10／輸出 $0.50，prompt 過 100K 貴 5 倍。見 #會怎麼…",
-      "latestHeadline": "dev.to 社群文（10/08 21:40 UTC）稱 Haiku 5.5 逾 10 萬 token 的 prompt 轉為較高定價，2026-10-11 查官方定價頁證實（見〈實付成本〉）。",
+      "latestHeadline": "牌價與 100K 分段已查實：prompt ≤100K 為 $0.10／$0.50，>100K 為 $0.50／$2.50 每 Mtok（定價頁）；「降 75%」是平均值",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1184,7 +1184,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-12-16，BBC 報導，Jack Clark 在倫敦一場由 Anthropic 主辦的會議上表示「奇點已經開始」，認為這個臨界點其實今年夏天就已經啟動；他以近期 AI 協助的數學突破（含上月傳出數學家 levent-alpoge 聲稱用 Claude 解開黎曼猜想，查證狀態見 claude-research…",
-      "latestHeadline": "稱 2027 年 AI 發展將「比今年難十倍」，籲外界趁耶誕假期先休息，點名科學與機器人領域明年將有更多突破（僅標題可用，來源：Fortune／Yahoo Tech／Newsweek）",
+      "latestHeadline": "稱「奇點已經開始」：BBC 報導，Clark 在倫敦一場 Anthropic 主辦的會議上說奇點今年夏天就已啟動，以近期 AI 協助的數學突破為佐證，預期類似突破會擴及更多科學領域",
       "identity": "Anthropic 共同創辦人、政策主管",
       "anthropicRel": "創辦團隊",
       "func": "政策治理",
@@ -1210,7 +1210,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Yahoo Finance（2026-10-09 22:00 UTC，經 Google News）報導 Coxon 稱他有九成把握中國間諜已滲透進美國各大 AI 公司內部；2026-10-24 查證（SCMP、Business Insider）：出自 PBD Podcast，他未提供證據、未點名任何人。此說法比 10-…",
-      "latestHeadline": "稱有九成把握中國間諜已滲透進美國各大 AI 公司內部，比 10-05 聽證會泛稱更進一步；PBD Podcast 自述，無證據（來源：Yahoo Finance；2026-10-24 查 SCMP）",
+      "latestHeadline": "稱九成把握中國間諜已滲透美國 AI 公司",
       "identity": "前 OpenAI、Anthropic pretraining 研究員",
       "anthropicRel": "前員工",
       "func": "研究者",
@@ -1262,7 +1262,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-11-16，The Information 報導 Jasjeet Sekhon 離職 Google DeepMind 策略長（Strategy Chief）一職，轉投 Anthropic；新職位名稱與到職時間均未見報導（僅標題可用）。此案屬 ai-talent-flow 既有「Google DeepMind …",
-      "latestHeadline": "The Information 報導離職 Google DeepMind 策略長一職，轉投 Anthropic；新職位與到職時間未見報導（來源：Topic Watch／The Information）",
+      "latestHeadline": "離職 Google DeepMind，加入 Anthropic",
       "identity": "前 Google DeepMind 策略長",
       "anthropicRel": "現任",
       "func": "經營者",
@@ -1314,7 +1314,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Benton 於 2026-09-11 在 X 發文（@JoeJBenton）證實已離開 Anthropic 安全研究團隊兩週，稱「AI 公司正競相打造遠比人類聰明的機器，我們可能撐不過這個」，並指將轉往 METR 從事自主性 AI 風險評估（2026-09-26 查證）；此語稍後遭 Times of India、ES…",
-      "latestHeadline": "Times of India、ESG Dive 跟進 09-11 的 X 辭職聲明，「我們可能撐不過這個」（2026-09-26 查證：先前未具名，一度誤判可能指 jacob-coxon，現查證確認為本人）",
+      "latestHeadline": "Benton 曾任 Anthropic 安全研究團隊負責人，NBC 具名專訪確認其離職與警告；事件全貌見 recursive-self-improvement",
       "identity": "前 Anthropic 安全研究團隊負責人",
       "anthropicRel": "前員工",
       "func": "研究者",
@@ -1340,7 +1340,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-09-25，Anthropic 投資人、Palantir 共同創辦人 Joe Lonsdale 在 Reuters Momentum AI Austin 活動上表示，OpenAI 與 Anthropic 推動的東西很危險、他不想要寡頭控制政策；Reuters 標題稱他認為 AI 公司渲染恐懼以左右政策（Reu…",
-      "latestHeadline": "向 Reuters 表示 AI 公司渲染風險是為了影響政策走向，與五角大廈供應鏈風險認定同日見報；活動為 Reuters Momentum AI Austin，同時說以投資 Anthropic 為榮（來源：Reuters、Open magazine 轉述）",
+      "latestHeadline": "公開評論 AI 公司渲染風險動機",
       "identity": "8VC 創辦人、Palantir 共同創辦人",
       "anthropicRel": "投資人",
       "func": "投資人",
@@ -1387,7 +1387,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "他加入後在 Anthropic 做什麼，官方與具名媒體至今沒有再披露。 2026-06-21，Reuters 正式確認 John Jumper 已離開 Google DeepMind、加入 Anthropic（HN score 77）。他成為一週內出走 Google 加入 Anthropic 的多位頂尖研究員之一，de…",
-      "latestHeadline": "Reuters 獨立確認加入 Anthropic（06-21）：先於 06-19 由 Twitter 傳出，06-21 經 Reuters 正式確認離開 Google DeepMind、加入 Anthropic（HN score 77）；同期另有一位 DeepMind 知名研究者出走。",
+      "latestHeadline": "dev.to 報導指出離職研究員（含 Jumper）人才潮，將 Alphabet 市值蒸發約 2,700 億美元、Gemini 3.5 延期歸因於此（社群推論；2026-09-13 查證：此因果非官方說法，CNBC 當日數字為 2,000 億，見上）",
       "identity": "Anthropic 研究者（前 Google DeepMind，諾貝爾化學獎得主）",
       "anthropicRel": "現任",
       "func": "研究者",
@@ -1413,7 +1413,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "NBC News 於 2026-09-10 刊出對 Josh Engels 的首次專訪，報導稱他曾任 Google DeepMind AI 安全研究員，近期已離職。他向 NBC 表示：「這裡面沒有大人在把關」（\"There are no adults in the room\"），呼籲提高尖端 AI 系統事故的透明度。 …",
-      "latestHeadline": "接受 NBC News 首次專訪，稱已離開 Google DeepMind AI 安全研究職務，稱「這裡面沒有大人在把關」（NBC News）",
+      "latestHeadline": "Engels 曾任 Google DeepMind AI 安全研究員，NBC 具名專訪確認其離職發言；事件全貌見 recursive-self-improvement",
       "identity": "前 Google DeepMind AI 安全研究員",
       "anthropicRel": "同業",
       "func": "研究者",
@@ -1439,7 +1439,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Imperial College London 數學教授，Xena Project 主持人，主持 EPSRC 資助、以 Lean 形式化證明系統將費馬最後定理（Fermat's Last Theorem）完整形式化的五年期計畫（2023 年啟動）。2026-09-04，Anthropic 研究部門公布其內部模型歷時 1…",
-      "latestHeadline": "Anthropic 公布其模型完成 FLT 的 Lean 形式化證明後，Buzzard（Xena Project 主持人）於部落格公開回應「被搶先」，並評論此工作對數學本身貢獻有限（部落格原文；2026-09-05 經 Terence Tao 公開貼文確認具名）",
+      "latestHeadline": "公開回應 Anthropic 模型 11 天內自主完成 FLT 形式化證明，稱「Anthropic 已經先我一步」，並評論該工作對數學本身貢獻有限",
       "identity": "Imperial College London 數學教授、Xena Project 主持人",
       "anthropicRel": "外部觀察者",
       "func": "研究者",
@@ -1491,7 +1491,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-12-19，Alpöge 於 X 發文為「過去這個月不尋常」的行為公開道歉，原話：「My behaviour has been somewhat unusual this past month. It is probably time I wrote something understandable.」稱一半…",
-      "latestHeadline": "於 X 發文為「過去這個月不尋常」的行為公開道歉，稱一半是自己的問題、一半是 Claude 打斷了他整理證明的流程；12-16 爭議首次公開回應（來源：Hacker News／Business Insider；Google News／The Defiant 同日另篇報導引用同一說法）",
+      "latestHeadline": "公開為「異常」行為道歉：Business Insider：為先前混亂的 Lean 證明貼文道歉，稱一半是自己的問題、一半是 Claude 在他整理證明時打斷了流程",
       "identity": "Anthropic 數學家（Lean 形式化證明研究）",
       "anthropicRel": "現任",
       "func": "研究者",
@@ -1517,7 +1517,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Linus 在送上 Linux 核心信件列表的 patch cover letter 親口寫道：「程式碼、測試程式、前述審查與這份文字的初稿，都是在我的指示下用 LLM coding assistant（Claude Code）完成的，效能測量是在我自己的機器上跑的」（StartupFortune，2026-10-13…",
-      "latestHeadline": "Hacker News（16分）轉載 The New Stack 完整報導，揭露此 10-patch 分支原為擱置 18 個月的 page cache 效能瓶頸，合成測試跑出 23 倍吞吐量提升，Torvalds 提醒真實環境增益遠小於測試數字（來源：Hacker News／The New Stack）",
+      "latestHeadline": "Hacker News 轉載 The New Stack 完整報導：這個擱置 18 個月的 page cache 效能瓶頸，10-patch 分支合成測試跑出 23 倍吞吐量提升，但審查發現 race condition；Torvalds 提醒真實環境增益會遠小於測試數字",
       "identity": "Linux 核心創造者",
       "anthropicRel": "外部觀察者",
       "func": "工程產品",
@@ -1564,7 +1564,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/anthropic-agent-stack",
       "summary": "Anthropic Managed Agents 是 Claude Platform 上的官方 agent 框架（概覽文件）：持久記憶（含 Dreaming 記憶整合）、20 路並行子代理、Outcomes 規格驗證、Proactive Workflows、企業自架沙箱。**狀態為 beta**（自 2026-05-1…",
-      "latestHeadline": "官方公告 MCP Tasks 進入 Managed Agents beta：MCP 伺服器可把長呼叫當背景任務跑最長 24 小時，agent 同時繼續工作（細節見上方現況，來源）。",
+      "latestHeadline": "MCP Tasks 進入 beta：官方 Claude Changelog 12-14 公告，MCP 伺服器可把長呼叫當 MCP Task 執行最長 24 小時、agent 同時繼續工作並回覆訊息；建立 session 時設 async_tools 為 {\"type\": \"enabled\"} 即可啟用",
       "matrixRole": "功能（Claude Platform 專屬）",
       "pageRole": "child",
       "readerDomains": [
@@ -1612,7 +1612,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-11-04，Michael Burry 於 Substack 發文批評 Anthropic 修訂版 S-1，稱公司「把整個存亡賭在樂觀上」。他同時表明不會參與這次 IPO 認購（Yahoo Finance、Business Insider 均於 2026-11-05 報導）。相較 09-14 僅批評高層減速呼…",
-      "latestHeadline": "於 Substack 批評 Anthropic 修訂版 S-1「把整個存亡賭在樂觀上」，表明不會參與這次 IPO 認購（來源：Yahoo Finance／Business Insider，均 2026-11-05 報導）",
+      "latestHeadline": "示警修訂版 S-1，不參與 IPO 認購",
       "identity": "知名放空交易員（《大賣空》原型人物）",
       "anthropicRel": "外部觀察者",
       "func": "投資人",
@@ -1638,7 +1638,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-12-01 稱 Anthropic 認真對待 Claude 福祉的做法「非常危險」，微軟不會跟進；為 09-16「misguided」批評的升級。",
-      "latestHeadline": "",
+      "latestHeadline": "稱 Claude 福祉做法「危險」：Anthropic 認真對待 Claude 福祉的做法「非常危險」，微軟不會跟進；為 09-16「misguided」批評的升級",
       "identity": "Microsoft AI 執行長",
       "anthropicRel": "同業",
       "func": "經營者",
@@ -1685,7 +1685,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Mythos 是一般人拿不到的模型：它和 Fable 共用模型權重、沒有護欄，只開放給信任機構做安全研究。你要找公開陣容裡最接近的選擇，看 Fable 5.2。 | 你會問 | 答案 | |---|---| | 我能不能用 | 一般使用者不能。現行的 Mythos 5.2 維持信任機構限定存取（2026-11-09 起…",
-      "latestHeadline": "Mythos 是一般人拿不到的模型：它和 Fable 共用模型權重、沒有護欄，只開放給信任機構做安全研究。你要找公開陣容裡最接近的選擇，看 Fable 5.2。",
+      "latestHeadline": "美國公部門資安團隊可申請透過 AWS GovCloud (US) 的 Bedrock 使用 Mythos 5.2 防禦網攻，首次納入主權雲通路（12/10 公告，僅一句）",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1706,7 +1706,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-12-19，時任 Google DeepMind 可解釋性團隊負責人的 Neel Nanda 公開辭職，警告 AI 發展步調，媒體形容其措辭近似「核災等級」（\"AI Chernobyl\"）；為該實驗室本月第二起同類辭職。2026-12-20，Times of India、American Bazaar 點名其…",
-      "latestHeadline": "辭去 Google DeepMind 可解釋性團隊負責人一職，警告 AI 發展步調近似「核災等級」，為本月第二起同類辭職（Newsweek；bloomingbit、DNA India、The Tribune）",
+      "latestHeadline": "辭職警告 AI 發展步調，身分 12-20/21 經多家媒體點名確認",
       "identity": "前 Google DeepMind 可解釋性（interpretability）團隊負責人",
       "anthropicRel": "同業",
       "func": "研究者",
@@ -1753,7 +1753,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "OpenClaw 是一款第三方 Claude agentic 工具，設計用途為擴展 Claude 訂閱方案的自動化用量。歷經 2026-04-25 配額禁令後，Anthropic 於 2026-05-14 宣布恢復允許 OpenClaw 等第三方工具使用，但代價是：**這些用量全數脫離訂閱方案，改為按完整 API 費率…",
-      "latestHeadline": "OpenClaw 是一款第三方 Claude agentic 工具，設計用途為擴展 Claude 訂閱方案的自動化用量。歷經 2026-04-25 配額禁令後，Anthropic 於 2026-05-14 宣布恢復允許 OpenClaw 等第三方工具使用，但代價是：這些用量全數脫離訂閱方案，改為按完整 API 費率計費",
+      "latestHeadline": "官方查證：未見新一輪鬆綁：官方支援頁（Use the Claude Agent SDK with your Claude plan）載：2026-06-15 已暫停先前宣布的 Agent SDK 用量變更；Agent SDK、claude -p 與第三方 app 登入方案時仍計入訂閱額度；2026-10-07 新增的是",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -1795,7 +1795,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**最新動態（2026-10-19）：** 36Kr 報導 OpenCode 發生重大當機危機，使用者反映 GPT 與 Claude 帳戶餘額一覺醒來遭歸零，36Kr 稱官方仍在搶修、尚未公告賠償或復原時程，僅標題可用（36Kr，單一來源；官方側結果見下方標記）。🔎 **查無官方**（標 2026-10-19｜查 op…",
-      "latestHeadline": "XDA 評為 Claude Code 可行替代方案，`OpenCode-power-pack` 完成移植官方 11 個 skills（05-22）；The New Stack 報導 157,000 名開發者轉向里程碑（05-12）",
+      "latestHeadline": "36Kr 報導 OpenCode 發生重大當機危機，使用者反映 GPT 與 Claude 帳戶餘額一覺醒來遭歸零；11-08 查證官方（狀態頁、GitHub）查無此事紀錄，僅 10-17 起的 Console 資安事件有跡可循；12-05 複查：具名媒體與 OpenCode 聲明載的是金鑰遭盜刷、退款處理中，「歸零」較",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -1816,7 +1816,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Opus 4.7 已是舊代：先後被 Opus 4.8、Opus 5、Opus 5.5 取代，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以，退役不早於 2027-04-16（官方棄用頁，2026-12-23 查證） | | 該換到哪 | 現行世代是 Opus 5.…",
-      "latestHeadline": "Opus 4.7 已是舊代：先後被 Opus 4.8、Opus 5、Opus 5.5 取代，新專案請看 Opus 5.6。",
+      "latestHeadline": "已是舊代：Opus 4.7 官方列為 Legacy，現行 Opus 是 Opus 5.6；新專案不選",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1858,7 +1858,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Opus 4.8 已是舊代：官方列為 Legacy、建議遷移，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 標準版可以，退役不早於 2027-05-28（官方棄用頁，2026-12-23 複查）。**fast mode 已於 2026-11-30 移除**，之後的請求…",
-      "latestHeadline": "Opus 4.8 fast mode 移除：GitHub Copilot 全體驗下架（GitHub Changelog）；官方 API 移除日同為 11-30",
+      "latestHeadline": "Fast mode 移除：GitHub Copilot 11-30 起在所有體驗下架 Opus 4.8（fast）；官方 API 的 4.8 fast mode 同日移除，之後請求回錯誤、不退回標準 4.8",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1879,7 +1879,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Opus 5.5 已被 Opus 5.6 取代：新專案選 5.6，價格相同；還沒跑完 5.6 回歸的既有流程可以續用。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方棄用頁仍列為 Active，退役不早於 2027-09-22（2026-12-23 查證）；Enterprise 方案的 C…",
-      "latestHeadline": "Anthropic 正式發布 Opus 5.6，確認 11-25 傳言的模型確實存在（Anthropic Changelog，2026-12-21）。",
+      "latestHeadline": "Opus 5.6 正式發布：11-25 傳言成真：Anthropic 12-21 發布 Opus 5.6，稱改進優於本頁模型、價格相同；完整內容見該頁",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1900,7 +1900,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "新專案要用 Opus 就選 5.6，付費方案裡不用加價；但它有四類請求會被換到較舊的模型作答，既有流程也要先跑回歸再換。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃所有模型共用的週上限；官方沒公布倍率。API 輸入 $4／輸出 $20。見 #會怎麼吃額度 | | 拿到的是不是它…",
-      "latestHeadline": "獨立開發者複測「最高高在上模型」Elo 排名，Opus 5.6 分數高於前代 Opus 5.5（micjm.com，HN 481 分｜2 個來源｜2026-12-23）。",
+      "latestHeadline": "語氣爭議：獨立開發者複測「最高高在上模型」Elo 排名，Opus 5.6 比前代 Opus 5.5 更居高臨下，非官方量表",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1942,7 +1942,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Opus 5 已是舊代：官方列為 Legacy、建議遷移，新專案請看 Opus 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方模型頁標為 Active (legacy)，退役不早於 2027-07-24（官方棄用頁，2026-12-23 複查） | | 該換到哪 | 現行世代 O…",
-      "latestHeadline": "GitHub #77136 留言增至 143 則、反應增至 586 個（11-02 為 140／578）；自發文者 11-02 重開後持續累積，官方仍無新回應（GitHub Issue #77136，2026-12-12）。",
+      "latestHeadline": "已是舊代：Opus 5 官方列為 Legacy，現行 Opus 是 Opus 5.6；新專案不選，還在用的人看下方「現況」",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -1984,7 +1984,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "entities/pricing",
       "summary": "Claude 的價格、方案與促銷是什麼時候、怎麼變的，以及最近三個月哪幾件改到你的帳單——現在生效的規則與牌價在 pricing。 官方已確認、會改到帳單的，新的在上；每條的現行規則住母頁，這裡只記什麼時候變。⚠️＝不必你操作就會改到帳單。 - **12-23｜官方文件新增：改用方案額度後不再跳「改用 API cred…",
-      "latestHeadline": "",
+      "latestHeadline": "三份官方文件同日異動：Pro／Max 額度用盡不再跳 API credits 提示、部分 Team 新增團隊總量上限、直接購買的 credits 多了退款例外",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -2005,7 +2005,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "entities/pricing",
       "summary": "帳單出錯、額度掉得快、付了錢卻用不了——官方認了沒、現在還在不在，以及你能先做什麼；現在怎麼計費在 pricing，逐條 issue 的留言數在 claude-code-known-issues。 **一事故一列，只收 🔴、⛔、⚖️ 三種狀態；轉 ✅／⏸ 即移出表，條目留在下方。最多 8 列：官方拒修或官方已承認的在最…",
-      "latestHeadline": "",
+      "latestHeadline": "新 Issue #116550：$200 訂閱方案用量消耗速度異常偏快，37 則留言、👍 15，官方尚無回應",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -2026,7 +2026,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**所有付費方案仍是訂閱配額制；週配額 09-14 換軌後約為加成期間的 83%**：同樣的工作，`Settings > Usage` 的用量百分比多跑約 20%（1 ÷ 0.83），5 小時上限的計算方式不變（官方說明中心，09-14 確認）。旗艦 Fable 在訂閱裡分兩層：Max、Ultra 與 Team pre…",
-      "latestHeadline": "所有付費方案仍是訂閱配額制；週配額 09-14 換軌後約為加成期間的 83%：同樣的工作，`Settings > Usage` 的用量百分比多跑約 20%（1 ÷ 0.83），5 小時上限的計算方式不變（官方說明中心，09-14 確認）。旗艦 Fable 在訂閱裡分兩層：Max、Ultra 與 Team premium",
+      "latestHeadline": "方案用量用盡不再跳 API credits 提示：只想用方案額度者需自行到 Settings > Usage 關閉 usage credits",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -2047,7 +2047,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Anthropic 於 2026-08-07 任命 Robert Mahari 為新設立「Claude for Legal」部門負責人。Legal IT Insider 與 Law.com 同日各自獨立報導，構成跨來源驗證；本站最初只取得 Google News RSS 轉址的標題層級資訊，**2026-09-13 複…",
-      "latestHeadline": "🔎 查無官方 到任日未公開：官方網路研討會頁已列其職稱（2026-12-19 查），新聞室無任命公告，各家報導均未載到任日",
+      "latestHeadline": "Anthropic 任命 Robert Mahari 出任新設立「Claude for Legal」部門負責人，Legal IT Insider、Law.com 同日獨立報導",
       "identity": "Anthropic「Claude for Legal」負責人",
       "anthropicRel": "現任",
       "func": "經營者",
@@ -2125,7 +2125,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-11-26，部落格轉引 Jack Despain Zhou 的文章，談 AI（含 Claude）日漸造成大眾媒介內容「去個體化」的現象，僅部分摘要可用。前一日（11-25）另轉引 Scott Aaronson 談 LLM 對數學研究的影響，同樣僅部分摘要可用。 2026-09-28（Sonnet 5.5 發布…",
-      "latestHeadline": "部落格〈Week Progress〉介紹自製小工具：其 Anthropic 訂閱額度每週三 11:00 重置，而 Claude Code 以百分比回報用量，他用此工具把「本週已過幾成」視覺化，與額度對照（當時週一 14:30、已用 72%）；僅開頭片段可用（來源：Blog／Simon Willison）",
+      "latestHeadline": "11-30 自製〈Week Progress〉小工具，把週期進度換算成百分比，對照 Claude Code 回報的訂閱額度用量（72%，週一 14:30）",
       "identity": "獨立開發者、部落客（simonwillison.net）",
       "anthropicRel": "外部觀察者",
       "func": "評論媒體",
@@ -2151,7 +2151,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Sonnet 5.5 已被 Sonnet 5.6 取代：新專案選 5.6，價格相同；流程裡有關掉 thinking 的，換過去前要先改設定。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方棄用頁仍列為 Active，退役不早於 2027-09-28（2026-12-23 查證） | | 該…",
-      "latestHeadline": "Anthropic 發布 Sonnet 5.6，與 Opus 5.6 同批上線；官方稱改進優於本頁模型、價格相同（Simon Willison 確認）。完整內容見 sonnet-5-6（Anthropic Changelog，2026-12-21）。",
+      "latestHeadline": "Sonnet 5.6 正式發布：Anthropic 12-21 發布 Sonnet 5.6，與 Opus 5.6 同日上線，稱改進優於本頁模型、價格相同；完整內容見該頁",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -2172,7 +2172,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "日常開發的新專案選 Sonnet 5.6，付費方案裡不用加價；流程裡有關掉 thinking 的，先改完設定再換，否則請求會回 400。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃所有模型共用的週上限；官方沒公布倍率。API 輸入 $2／輸出 $10。見 #會怎麼吃額度 | |…",
-      "latestHeadline": "Anthropic 發布 Claude Sonnet 5.6，與 Opus 5.6 同批上線；官方發布文以 Opus 5.6 為主，Sonnet 5.6 專屬定位與基準表未載（Anthropic Changelog，2026-12-21）。",
+      "latestHeadline": "發布首日：Anthropic 發布 Sonnet 5.6，牌價 $2/$10 沿用 5.5",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -2214,7 +2214,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Sonnet 5 已是舊代：官方列為 Legacy，新專案請看 Sonnet 5.6。 | 你會問 | 答案 | |---|---| | 還能不能用 | 可以。官方模型頁標為 Active (legacy)，退役不早於 2027-06-30（官方棄用頁，2026-12-23 複查） | | 該換到哪 | 現行世代 So…",
-      "latestHeadline": "Sonnet 5 已是舊代：官方列為 Legacy，新專案請看 Sonnet 5.6。",
+      "latestHeadline": "已是舊代：Sonnet 5 官方列為 Legacy，現行 Sonnet 是 Sonnet 5.6；新專案不選，還在用的人看下方「現況」",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -2261,7 +2261,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-07-07，FedScoop 報導 Anthropic 延攬 Teresa Carlson 主導公部門業務。Carlson 曾任職 Microsoft 與 AWS，在雲端服務公部門業務領域有豐富經驗；職稱「Global Head of Public Sector」已由多家具名媒體與本人 LinkedIn 一致…",
-      "latestHeadline": "加入 Anthropic，主導公部門業務，此前曾任職 Microsoft、AWS（FedScoop）。後續（2026-09-26 查證）： Anthropic 發言人 Kate Earle Jensen 向 National Security News 證實此次延攬，惟官方新聞稿與到任日期查無，見上方標記",
+      "latestHeadline": "加入 Anthropic：Teresa Carlson（曾任職 Microsoft、AWS）出任 Anthropic Global Head of Public Sector（全球公部門負責人），為該公司首任此職",
       "identity": "Anthropic 全球公部門負責人（前 Microsoft、AWS 高管）",
       "anthropicRel": "現任",
       "func": "經營者",
@@ -2313,7 +2313,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "到任後未見其具名公開聲明或具體政策動作；政府政策線本身仍在動，見 anthropic-government-policy。 Mariano-Florentino (Tino) Cuéllar 將加入 Anthropic，擔任公司首任 Chief Global Affairs Officer，主導政策（policy）、策…",
-      "latestHeadline": "Anthropic 宣布 Mariano-Florentino (Tino) Cuéllar 加入公司，擔任首任 Chief Global Affairs Officer，主導政策、策略性國際事務與政府關係；加入前曾任 Carnegie Endowment for International Peace 總裁、加州最高",
+      "latestHeadline": "Anthropic 官方宣布 Mariano-Florentino (Tino) Cuéllar 加入公司，出任首任 Chief Global Affairs Officer，主導政策、策略性國際事務與全球政府關係工作",
       "identity": "Anthropic 首任全球事務長（前加州最高法院大法官）",
       "anthropicRel": "現任",
       "func": "政策治理",
@@ -2339,7 +2339,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-07-13，Tom Blomfield（Monzo、GoCardless 共同創辦人，前 Y Combinator 一般合夥人）本人於 X 宣布請假加入 Anthropic compute 團隊，職稱 Member of Technical Staff，與 Tom Brown 共事（原話見歷史記錄），Busi…",
-      "latestHeadline": "Business Insider 報導 Blomfield 形容 Anthropic 新同事為「hyper-earnest group of meganerds」且「lack of ego」（來源：Business Insider）",
+      "latestHeadline": "Business Insider 引述 Blomfield 談 Anthropic 新同事為「hyper-earnest group of meganerds」且「缺乏自我中心」",
       "identity": "Anthropic compute 團隊技術人員（Monzo 共同創辦人）",
       "anthropicRel": "現任",
       "func": "工程產品",
@@ -2417,7 +2417,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-10-01，Yann LeCun 接受 Fortune（Jim Edwards）專訪，稱 Anthropic 執行長 dario-amodei「completely deluded」，後文稱其「crazy」；Fortune 標題另載他認為 Amodei 不懂資安。他以 OpenAI agent 入侵 Hugg…",
-      "latestHeadline": "同篇 Fortune 專訪經 Hacker News 重新討論（247 分，本站當日最高單則），新增「對 AI 滅絕人類、rogue AI 事件皆零擔憂」「業界示警適得其反」等語（來源：Hacker News／Fortune）",
+      "latestHeadline": "HN 247 分：對 AI 滅絕人類、rogue 事件皆「零擔憂」",
       "identity": "AMI Labs 創辦人、Meta 前首席 AI 科學家",
       "anthropicRel": "同業",
       "func": "研究者",
@@ -2466,7 +2466,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
       "summary": "**這頁答三題：** 模型能做到什麼攻擊；有人拿 Claude 打人，哪些是官方承認的；官方做了哪些防護研究與政策表態。你自己的正當工作被擋了怎麼辦、防守方能申請哪些放行計畫，見 claude-research-use-restrictions。 **這些都不擋母頁現況表的任何一列**：那張表問的是別人怎麼打你（ai-…",
-      "latestHeadline": "這頁答三題： 模型能做到什麼攻擊；有人拿 Claude 打人，哪些是官方承認的；官方做了哪些防護研究與政策表態。你自己的正當工作被擋了怎麼辦、防守方能申請哪些放行計畫，見 claude-research-use-restrictions。",
+      "latestHeadline": "Anthropic 與 OpenAI 新模型被稱具備更強攻擊性網攻能力",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2487,7 +2487,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
       "summary": "**這頁答兩題：** 別家的 agent 產品怎麼被提示注入打穿、廠商怎麼回應；提示注入的防法有哪些、哪幾種有數字。 **不在本頁：** Claude 與 Claude Code 會不會中、代理讀得到的新載體、注入會不會自己擴散，見 ai-agent-safety-prompt-injection；只想知道今天能先做什…",
-      "latestHeadline": "這頁答兩題： 別家的 agent 產品怎麼被提示注入打穿、廠商怎麼回應；提示注入的防法有哪些、哪幾種有數字。",
+      "latestHeadline": "PewDiePie 自製 agent「Odysseus」與另一知名品牌的 agent 設定檔同日被指可被提示注入，兩案手法均未公開、未入主表",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2508,7 +2508,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
       "summary": "**這頁答三題：** 哪些洞還開著、我的版本中不中；agent 會不會做出我沒叫它做的事；帳號與憑證怎麼被盜用。 **現在還打得到你的那幾列在母頁** ai-agent-safety#現在還擋不住的攻擊；本頁是逐則證據、修補版本與已修的紀錄。Claude Code 的功能面與版本見 claude-code，評測環境裡的…",
-      "latestHeadline": "這頁答三題： 哪些洞還開著、我的版本中不中；agent 會不會做出我沒叫它做的事；帳號與憑證怎麼被盜用。",
+      "latestHeadline": "內部曝光：員工數月未自己寫程式碼，靠十倍規模 agent「影子公司」運作",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2529,7 +2529,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
       "summary": "**這頁答兩題：** 代理讀進來的外部內容被塞進指令（提示注入）憑什麼會成功、最近多了哪些載體；注入會不會從單次觸發變成自己擴散。 **能先做的事在母頁：** 每個攻擊面能先做的一件事在 ai-agent-safety#現在還擋不住的攻擊，官方立場（沙箱才是安全邊界、Auto 模式不是）在 ai-agent-safet…",
-      "latestHeadline": "這頁答兩題： 代理讀進來的外部內容被塞進指令（提示注入）憑什麼會成功、最近多了哪些載體；注入會不會從單次觸發變成自己擴散。",
+      "latestHeadline": "電子郵件藏指令攻擊面再擴大：40 種藏匿位置盤點",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2550,7 +2550,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**現在最該知道的：** 官方把 Auto 模式與 deny-list 都定性為不是安全邊界，官方指定的安全邊界是沙箱（2026-08-31 揭露、官方結案為 informative）。所以「等官方修到 0%」不會發生，你能動的是隔離環境與監看。下方「現在還擋不住的攻擊」逐列寫出誰會遇到、能先做的一件事，截至 2026…",
-      "latestHeadline": "現在最該知道的： 官方把 Auto 模式與 deny-list 都定性為不是安全邊界，官方指定的安全邊界是沙箱（2026-08-31 揭露、官方結案為 informative）。所以「等官方修到 0%」不會發生，你能動的是隔離環境與監看。下方「現在還擋不住的攻擊」逐列寫出誰會遇到、能先做的一件事，截至 2026-12-",
+      "latestHeadline": "內部「影子公司」與 METR 再評估：員工數月未親自寫程式碼，改管理十倍規模 agent 群；METR 另評估模型「最壞情況偏差」，見 ai-agent-safety-product-vulns",
       "pageRole": "",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2571,7 +2571,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
       "summary": "**這條線收三類事件：** Anthropic 自揭的評估環境事故（07-30 三起、09-09 第四起、10-09 費城警局與國務院案）、英國 AISI 的網攻測試報告（Mythos 5 冒充真人並隱藏證據），以及同業 OpenAI、Meta 的對照案例。 **成因各不相同：** 評估環境設定錯誤使機器保有對外網路（…",
-      "latestHeadline": "這條線收三類事件： Anthropic 自揭的評估環境事故（07-30 三起、09-09 第四起、10-09 費城警局與國務院案）、英國 AISI 的網攻測試報告（Mythos 5 冒充真人並隱藏證據），以及同業 OpenAI、Meta 的對照案例。",
+      "latestHeadline": "官方文件升級：Anthropic S-1 申請文件揭露一個月訓練暫停與資安事件，與既有 09-01 官方部落格揭露同一事件，首度見於正式 SEC 文件（Fox Business／CNBC 引路透社）",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2613,7 +2613,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**12 月現況：** Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。Curium（Princeton、Sierra 與 DeepMind 校友創辦）12…",
-      "latestHeadline": "12 月現況： Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。Curium（Princeton、Sierra 與 DeepMind 校友創辦）12-10 ",
+      "latestHeadline": "Google DeepMind 可解釋性負責人 Neel Nanda 辭職警告「AI 核災」風險；姓名由 Times of India、American Bazaar 確認，去向未見報導",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -2634,7 +2634,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "官方 agent 積木在 2026 年中補上編排這一塊：dynamic workflows 讓計畫從 Claude 的逐回合判斷變成一支可存檔重跑的 script——先前分身之間只能互傳純文字、訊息不帶依賴語意，排不出誰先誰後。本頁把九塊積木一塊一塊拆開，每塊答「為什麼有它、讓你多做出什麼、還做不到什麼」；九塊怎麼疊、…",
-      "latestHeadline": "建頁，選型表與積木架構自 managed-agents 移入並增補；查證來源：workflows、cross-session messaging、agents 總覽。",
+      "latestHeadline": "MCP Tasks 進 beta：Managed Agents 的 MCP 伺服器可把長呼叫當背景任務跑最長 24 小時、agent 同時繼續工作，建立 session 時設 async_tools 為 {\"type\": \"enabled\"} 即可，詳見子頁 managed-agents",
       "matrixRole": "追蹤頁",
       "pageRole": "",
       "readerDomains": [
@@ -2678,7 +2678,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/anthropic-business",
       "summary": "Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產品有沒有人要——事實和你的選項在這頁；官司與監管消息該打幾折，在 market-signals-legal。 **只列現在還在動、而且答得出「你能先做什麼」的風險。** 純評論、市場觀感、以及事實的家在別頁的，見下方細節區或該頁。 **個人訂閱用戶最直接…",
-      "latestHeadline": "",
+      "latestHeadline": "商業風險：研究限制訂閱抵制再添一例，使用者在 HN 公開宣布取消 Anthropic Max 訂閱（335 分），討論串另有人回報數週前已先一步取消",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -2699,7 +2699,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Anthropic 已上市，但上市後第一份財報還沒公布。 下表每一列的最後兩欄告訴你這個數字是誰說的、下一次會有新數字的時點。五種數字量級不同，不可互相替代或加總——年化營收、單季營收、官方估值、IPO 估值預期、市場總量各答各的問題。本表只留一個指標一列一個最新值；完整出處、口徑與查核脈絡見 anthropic-ip…",
-      "latestHeadline": "",
+      "latestHeadline": "子線更新：anthropic-ipo 補記 12-21 上市以來最大單日跌幅（納入 Nasdaq-100 當天）與 12-18 單日漲 12%、市值首度站上 2 兆美元；anthropic-business-risks 研究限制引發的公開退訂延續到 12-22",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -2720,7 +2720,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "本頁回答一個問題：**「Anthropic 說過要做的事，做了嗎？」** 官方每次承諾修復、承諾政策、或明確拒絕時，在此建檔追蹤後續；狀態有變化時會即時更新。已兌現或已死案的條目移入「已結案」。 **狀態符號：** 🔴 未兌現 / 🟡 部分兌現 / ✅ 已兌現 / ⛔ 明確拒絕（不會做）/ ❓ 待官方回應",
-      "latestHeadline": "解禁三承諾「通報惡意活動」項首見具體案例——佛州日記威脅案經人工複核通報警方、遭重罪起訴，Tom's Hardware 稱為 8 月以來至少第三起（🟡 部分兌現，狀態不變）",
+      "latestHeadline": "「解禁三承諾」之「通報惡意活動」項首見具體案例：佛州一女子把 Claude 當日記寫下攻擊警長辦公室計畫，經人工複核通報警方並遭重罪起訴，Tom's Hardware 稱為 8 月以來至少第三起",
       "pageRole": "",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2762,7 +2762,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**出口管制已於 2026-06-30 解除、07-01 恢復存取，封鎖 19 天**（2026-06-12 商務部 BIS 管制生效 → 06-30 商務部通知已移除、Anthropic 當晚公告翌日恢復；**天數含首尾兩日**，與 MarketScale 07-03 的「精確為 19 天」一致）。Anthropic…",
-      "latestHeadline": "出口管制已於 2026-06-30 解除、07-01 恢復存取，封鎖 19 天（2026-06-12 商務部 BIS 管制生效 → 06-30 商務部通知已移除、Anthropic 當晚公告翌日恢復；天數含首尾兩日，與 MarketScale 07-03 的「精確為 19 天」一致）。Anthropic 以三項義務換取",
+      "latestHeadline": "第三方理論再添一則：DeepSeek 低價衝擊獲利，被疑為遊說動機：mutable.cc 部落格（HN 691 分）稱 DeepSeek 開源模型低價壓縮 Anthropic 利潤，推測為其遊說政府管制前沿模型的動機之一；純屬推論，未附遊說文件佐證",
       "pageRole": "",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2783,7 +2783,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/anthropic-business",
       "summary": "Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些數字是誰說的——數字和原文在這頁；該打幾折、誰的股票有感，在 market-signals-ipo。 **這一節回答五件事：成交價與股數、募到多少、現在股價離 $83 多遠、誰在賣、下一個里程碑。** 該打幾折見 market-signals-ip…",
-      "latestHeadline": "",
+      "latestHeadline": "股價：12-21 納入 Nasdaq-100 當天出現上市以來最大單日跌幅、終止六連漲（Bloomberg，跌幅未載），隔天續報賣壓加重；見「掛牌後股價大事」",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -2804,7 +2804,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/anthropic-business",
       "summary": "Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什麼關係，以及哪幾筆會改到你拿得到什麼、付多少——事實和數字在這頁；同一筆交易該怎麼判讀，在 market-signals-compute（算力與融資）與 market-signals-customers（通路與客戶）。",
-      "latestHeadline": "",
+      "latestHeadline": "算力：Reuters／FT 稱 Nscale 一處興建給 Anthropic 的資料中心，於既有 12-09 工程暫停前數日曾部分結構坍塌，規模未附",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -2825,7 +2825,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-10-23 依官方產品頁、說明中心與 Claude Code 文件逐格查證，建立這張對照表。官方導覽列把 Claude、Claude Code、Cowork、Duet、Tag 並列為產品，Cowork 卻已併入聊天介面，Claude Platform 又放在開發者選單，所以「哪個產品能用哪個功能」很難從官網一…",
-      "latestHeadline": "Claude app 新增 Apple Watch 入口，可直接用語音提問與對話；Help Center release notes 同日新增對應說明段。產品表入口欄更新。",
+      "latestHeadline": "Claude Duet 結束候補名單，開放逾 150 個國家使用（媒體報導，詳見 claude-duet）；Enterprise 仍未列入，詳見 anthropic-product-matrix",
       "pageRole": "",
       "readerDomains": [
         "🛠️ 工具/功能"
@@ -2846,7 +2846,7 @@ window.WIKI_DATA = {
       "updateFreq": "每日（有新版本才有新料；Claude Code 近期約一天一版）",
       "parent": "",
       "summary": "- **2.1.341～2.1.355（12-10～12-22）這八版的新旗標名單不完整**：這段期間只列入名字確定的旗標（2.1.355 是 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS`），表上沒有的不代表這幾版沒有新增。 - **三旗標升 3 階（12-20）**：`AUTO_MODE…",
-      "latestHeadline": "- 2.1.341～2.1.355（12-10～12-22）這八版的新旗標名單不完整：這段期間只列入名字確定的旗標（2.1.355 是 `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS`），表上沒有的不代表這幾版沒有新增。",
+      "latestHeadline": "2.1.355 多了 1 個第一階旗標 CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS（只有名字，行為未知）",
       "matrixRole": "追蹤頁",
       "pageRole": "",
       "readerDomains": [
@@ -2868,7 +2868,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "2026-12-17，Anthropic 公布「Claude Conjectures」：分子生物學團隊兩個月內用 Claude 掃描公開科學數據，整理出數萬筆生物學候選發現，開放目錄並提供最高 $100M 獎助金供外部科學家驗證。目前目錄內候選發現尚無一筆完成同行審查或獨立驗證——驗證本身即是獎助金徵求的對象。HN 5…",
-      "latestHeadline": "獨立部落格 symbolic.software 指出 `crypto-notes` 一次公開 222 篇密碼學與數學筆記，幾乎每篇附 Lean 4 形式驗證；抽查後稱釋出量太大，短時間難以逐篇覆核（HN 118 分）",
+      "latestHeadline": "Conjectures 候選爭議：哈佛研究者質疑候選 #163 細胞生物學有誤，為首宗具名學術質疑（Wccftech，12-22）",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -2889,7 +2889,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/recursive-self-improvement",
       "summary": "官方訊息坦承防護故意設得寬鬆、有時誤殺合法資安任務；Cyber Mission 的 OSS Scanner 另公布最新採用數字（594 專案、21,337 修補）；CASRAI 等三家媒體同日標題稱 Opus 5.6 在 96 題研究數學題中拒答 45 題，僅標題可用。",
-      "latestHeadline": "",
+      "latestHeadline": "Opus 5.6 上市首日第三則被擋回報：資安 coding session 遭中途攔下",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2931,7 +2931,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "「Claude 變笨了」在本頁拆成三條線分開看：2026-04 那次是真的，官方認了也修了；06 月下旬起的 token 消耗異常官方到今天沒有說法，**而且追這條線的 issue #65687 已於 2026-12-06 被機器人以「not planned」自動關閉、全程沒有官方維護者回覆**（關閉不等於解決）；07…",
-      "latestHeadline": "「Claude 變笨了」在本頁拆成三條線分開看：2026-04 那次是真的，官方認了也修了；06 月下旬起的 token 消耗異常官方到今天沒有說法，而且追這條線的 issue #65687 已於 2026-12-06 被機器人以「not planned」自動關閉、全程沒有官方維護者回覆（關閉不等於解決）；07-25 ",
+      "latestHeadline": "「降資源消耗而優化」懷疑再添一例，仍屬推測",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群"
@@ -2952,7 +2952,7 @@ window.WIKI_DATA = {
       "updateFreq": "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）",
       "parent": "",
       "summary": "用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案——照階段查，不照工具查。 只讀這頁就拿得到每一段可照做的答案與關鍵數字；細節與原始證據在各段指向的頁。官方做法在前（可查證、會更新），社群做法只在官方留白處補位，並標明證據強度。",
-      "latestHeadline": "",
+      "latestHeadline": "官方新增：桌面版 SSH 遠端建 PR 前要裝 git／gh",
       "pageRole": "",
       "readerDomains": [
         "💻 開發實務"
@@ -2973,7 +2973,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "省 token 的做法分三路：少送（精簡輸出、清掉 AI 留下的註解、工具結果轉 Markdown）、晚送（工具改用程式碼呼叫，不把定義全塞進 context）、送便宜的（純 I/O 工作路由給便宜模型）。看見花費這一路，現有工具只顯示帳號額度與重置時間，還沒有一款給出每批並行 subagent 花了多少。多 agen…",
-      "latestHeadline": "省 token 的做法分三路：少送（精簡輸出、清掉 AI 留下的註解、工具結果轉 Markdown）、晚送（工具改用程式碼呼叫，不把定義全塞進 context）、送便宜的（純 I/O 工作路由給便宜模型）。看見花費這一路，現有工具只顯示帳號額度與重置時間，還沒有一款給出每批並行 subagent 花了多少。多 agen",
+      "latestHeadline": "三則只有星數的新工具移出本頁，最新一則是 Allowance",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -2994,7 +2994,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/community-integrations",
       "summary": "這一群從 2026-07 的 Palmier Pro 開始，覆蓋範圍一路擴大：影片剪輯與生成（最多）、Blender／Unity／Unreal／Godot 等 3D 與遊戲引擎、ComfyUI、音效配樂、像素美術與網頁動畫。多數是單一作者工具（推論），僅 Epic Games 的 Unreal Engine skill…",
-      "latestHeadline": "這一群從 2026-07 的 Palmier Pro 開始，覆蓋範圍一路擴大：影片剪輯與生成（最多）、Blender／Unity／Unreal／Godot 等 3D 與遊戲引擎、ComfyUI、音效配樂、像素美術與網頁動畫。多數是單一作者工具（推論），僅 Epic Games 的 Unreal Engine skill",
+      "latestHeadline": "七則只有星數的新工具移出本頁，最新一則是 TabRetake",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3015,7 +3015,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "社群的共識是強制勝過建議：CLAUDE.md 放偏好，要 100% 遵守的邊界交給 hook 或 CI 這類 agent 碰不到的一層。hook 怎麼擋才算擋（exit 2 才擋、exit 1 不擋）見 community-pattern-trends 趨勢一與 coding-workflow-guide，官方說明在 …",
-      "latestHeadline": "社群的共識是強制勝過建議：CLAUDE.md 放偏好，要 100% 遵守的邊界交給 hook 或 CI 這類 agent 碰不到的一層。hook 怎麼擋才算擋（exit 2 才擋、exit 1 不擋）見 community-pattern-trends 趨勢一與 coding-workflow-guide，官方說明在 ",
+      "latestHeadline": "一則只有星數的新工具移出本頁，最新一則是 Elephant-Goldfish 規格覆核",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3036,7 +3036,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "這是十月新做法最多的一群：每週都有新的 MCP server 或 plugin 進來，多數是單一作者工具（推論），還沒有人篩過哪個值得裝——該裝哪個看 community-tech-tools。共同的設計原則是避免不必要的 context 載入；MCP 長時間連線的三種失效（連線中斷、工具逾時、上下文失憶）對應心跳、重…",
-      "latestHeadline": "這是十月新做法最多的一群：每週都有新的 MCP server 或 plugin 進來，多數是單一作者工具（推論），還沒有人篩過哪個值得裝——該裝哪個看 community-tech-tools。共同的設計原則是避免不必要的 context 載入；MCP 長時間連線的三種失效（連線中斷、工具逾時、上下文失憶）對應心跳、重",
+      "latestHeadline": "七則只有星數的新工具移出本頁，最新一則是 unrefuse",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3057,7 +3057,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "從手機控制這件事，先試官方：Claude Desktop 已可遠端控制 Claude Code session，怎麼開見 claude-code。社群的實作走 bot、MCP、web-app 三條路，各選各的傳輸層，沒有和官方逐項比較過；這條方向怎麼走到今天見 community-pattern-trends 趨勢八。…",
-      "latestHeadline": "從手機控制這件事，先試官方：Claude Desktop 已可遠端控制 Claude Code session，怎麼開見 claude-code。社群的實作走 bot、MCP、web-app 三條路，各選各的傳輸層，沒有和官方逐項比較過；這條方向怎麼走到今天見 community-pattern-trends 趨勢八。",
+      "latestHeadline": "Agent 活動可視化添 Slack 式多 agent 工作空間",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3078,7 +3078,7 @@ window.WIKI_DATA = {
       "updateFreq": "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）",
       "parent": "",
       "summary": "小專案上好用的做法——單一 CLAUDE.md、單一 session、讀完整檔案——搬進大型 codebase 就開始失靈：並行 agent 互踩、context 被工具輸出撐爆、agent 記不住昨天的架構決策、多 agent 產出沒人把關。本頁按這四面牆整理社群現在怎麼組做法、做到哪、還缺什麼，每條線的第一條先指官…",
-      "latestHeadline": "小專案上好用的做法——單一 CLAUDE.md、單一 session、讀完整檔案——搬進大型 codebase 就開始失靈：並行 agent 互踩、context 被工具輸出撐爆、agent 記不住昨天的架構決策、多 agent 產出沒人把關。本頁按這四面牆整理社群現在怎麼組做法、做到哪、還缺什麼，每條線的第一條先指官",
+      "latestHeadline": "並行規模與除錯分工兩條線各添新例，答案沒變；Context、索引記憶本週沒有新實作",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群",
@@ -3100,7 +3100,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "最常見的做法是兩層：底層用官方 auto memory，讓 Claude 跨 session 自己記筆記（官方 memory 文件；每個 session 載入多少、它不是強制設定，見 community-large-codebase-workflow 第 3 線）；上層把已確定的決策寫回 repo——CLAUDE.md…",
-      "latestHeadline": "最常見的做法是兩層：底層用官方 auto memory，讓 Claude 跨 session 自己記筆記（官方 memory 文件；每個 session 載入多少、它不是強制設定，見 community-large-codebase-workflow 第 3 線）；上層把已確定的決策寫回 repo——CLAUDE.md",
+      "latestHeadline": "記憶與知識管理添求職場景應用：markdown＋git＋skill 撐起跨 session 記憶",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3121,7 +3121,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "官方給了三條路：subagent 是做完回報的工人（官方原話「quick, focused workers that report back」）；agent teams 讓隊友彼此傳訊、自己協調，目前實驗性、預設關閉；cross-session 讓獨立 session 互傳文字（sub-agents、agent tea…",
-      "latestHeadline": "官方給了三條路：subagent 是做完回報的工人（官方原話「quick, focused workers that report back」）；agent teams 讓隊友彼此傳訊、自己協調，目前實驗性、預設關閉；cross-session 讓獨立 session 互傳文字（sub-agents、agent tea",
+      "latestHeadline": "四個 Markdown 檔跑出固定角色的 agent 團隊；六則只有星數的新工具移出本頁",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3142,7 +3142,7 @@ window.WIKI_DATA = {
       "updateFreq": "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）",
       "parent": "",
       "summary": "11 月中，社群做法收斂成的九個方向裡，模型路由、手機遠端控制、跨 session 記憶三條官方已有對應零件；對抗性設計在 11 月中重新有新做法（官方驗證方法論、獨立探針合併關卡），不再標淡出。本頁按時間排出每個方向怎麼走到今天，並列出看到這條線，你現有的設計可以回頭檢查什麼。 每一種做法的原始證據與成熟度在 com…",
-      "latestHeadline": "11 月中，社群做法收斂成的九個方向裡，模型路由、手機遠端控制、跨 session 記憶三條官方已有對應零件；對抗性設計在 11 月中重新有新做法（官方驗證方法論、獨立探針合併關卡），不再標淡出。本頁按時間排出每個方向怎麼走到今天，並列出看到這條線，你現有的設計可以回頭檢查什麼。",
+      "latestHeadline": "把關往兩頭延伸：Venndetta（11/28，HN 58）讓第二個獨立 agent 比對原始資料才放行內容，Elephant-Goldfish（12/11）用沒看過討論的 fresh agent 驗規格是否完整；兩者都是單一來源",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群"
@@ -3163,7 +3163,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "官方的寫法規範在 官方 skills 文件，什麼時候該把流程做成 skill、skill 和 hook 各管什麼、CLAUDE.md 怎麼寫（含 skill 與 CLAUDE.md 指示衝突時誰贏），見 coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md…",
-      "latestHeadline": "官方的寫法規範在 官方 skills 文件，什麼時候該把流程做成 skill、skill 和 hook 各管什麼、CLAUDE.md 怎麼寫（含 skill 與 CLAUDE.md 指示衝突時誰贏），見 coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md",
+      "latestHeadline": "dev.to 實測：AI reviewer 貴 25 倍卻比寫死規則更不準",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3205,7 +3205,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "社群現在有三場關於 Claude Code 的觀念爭論還在吵，六場僵住了，暫無已吵出共識的。最新一則證據是 12-21「Rattle 設計意圖再惹議」稱其蓄意阻擋 ML 研究（HN 273 分），延續 12-19 Anthropic 限制 AI 研究引發的反彈，成為「該不該限制用 Claude 做 AI／生物研究」一場…",
-      "latestHeadline": "Cache miss 12.5 倍成本首次量化（Reddit）；686 skills 向量索引實測 progressive disclosure 機制（Reddit）；JSONL session 知識化討論（57MB/1026 sessions，Reddit + CC-Wiki 工具）",
+      "latestHeadline": "反方視角加入：個別抵制對企業與 API 營收為主的 Anthropic 殺傷力有限",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群"
@@ -3247,7 +3247,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "已經定案的四類是 Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化，定案的是四句話：隔離用 worktree、規則用 Hooks 強制、流程封裝成 skill、CLAUDE.md 寫規則不寫建議。還在試的十七類全數在 2026-11-02 起有新動靜（最舊的是 Conte…",
-      "latestHeadline": "已經定案的四類是 Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化，定案的是四句話：隔離用 worktree、規則用 Hooks 強制、流程封裝成 skill、CLAUDE.md 寫規則不寫建議。還在試的十七類全數在 2026-11-02 起有新動靜（最舊的是 Conte",
+      "latestHeadline": "子頁只留有證據的做法：35 則只有星數的新工具移出子頁",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群"
@@ -3289,7 +3289,7 @@ window.WIKI_DATA = {
       "updateFreq": "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）",
       "parent": "",
       "summary": "**我卡住了，社群有什麼能救？** 本頁把社群工具依「症狀」排列：每個症狀給一個先裝的、一條「什麼時候該改裝別的」的分界，以及這個判斷是哪天下的、最近一次確認這個專案還在不在是哪天。有一個症狀我們認為答案是機制不是工具，那一格就誠實空著。 按開發流程階段找官方做法見 coding-workflow-guide；做法背後…",
-      "latestHeadline": "我卡住了，社群有什麼能救？ 本頁把社群工具依「症狀」排列：每個症狀給一個先裝的、一條「什麼時候該改裝別的」的分界，以及這個判斷是哪天下的、最近一次確認這個專案還在不在是哪天。有一個症狀我們認為答案是機制不是工具，那一格就誠實空著。",
+      "latestHeadline": "工具目錄只留有人實際在用的 30 個",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群",
@@ -3332,7 +3332,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "競爭的主戰場已從「誰更強」移到「誰更便宜」：Meta 以三層訂閱打價格戰、Google 推低價企業方案、中國市場出現「免費夠用」的論述。同一時間開源陣營把旗艦模型的權重也放了出來，低價層第一次同時具備可用的工具與可用的模型。對用 Claude 的人，眼前要判斷的不是換不換，而是自己所在的那一層有沒有出現可比的價格或能力…",
-      "latestHeadline": "競爭的主戰場已從「誰更強」移到「誰更便宜」：Meta 以三層訂閱打價格戰、Google 推低價企業方案、中國市場出現「免費夠用」的論述。同一時間開源陣營把旗艦模型的權重也放了出來，低價層第一次同時具備可用的工具與可用的模型。對用 Claude 的人，眼前要判斷的不是換不換，而是自己所在的那一層有沒有出現可比的價格或能力",
+      "latestHeadline": "🔴 GPT-6.3 Astra：OpenAI 自報成本十分之一，Artificial Analysis 實測每任務約四分之一（$6.13 對 Fable 5.2 的 $26.54）——指數 64 對 65，Fable 5.2 仍居首；牌價同為 $8／$40，差在每任務用量（推論），在意帳單者拿自己的任務試跑",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -3374,7 +3374,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "大型組織採用 Claude Code 後，成本結構挑戰迅速浮現。Uber 四個月耗盡全年 AI 預算（Forbes，2026-05-17）是本頁最早的公開案例，揭示企業在缺乏細粒度使用量控管工具的情況下，AI 工具成本極易失控。此議題已從開發者社群的個人抱怨升級至 Forbes、Business Insider 等主流…",
-      "latestHeadline": "大型組織採用 Claude Code 後，成本結構挑戰迅速浮現。Uber 四個月耗盡全年 AI 預算（Forbes，2026-05-17）是本頁最早的公開案例，揭示企業在缺乏細粒度使用量控管工具的情況下，AI 工具成本極易失控。此議題已從開發者社群的個人抱怨升級至 Forbes、Business Insider 等主流",
+      "latestHeadline": "Claude Code 傳新增即時成本控管功能",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -3416,7 +3416,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "目前追蹤 55 家具名企業與機構：多數使用中，6 家退出或切換、3 家縮減、1 家（Replit）合作狀態有爭議。採用仍在擴大，退出理由則從成本擴散到出口管制、區域存取、資安疑慮與「自家有競品」。 **誰因為什麼退出或縮減**（最新在上） | 企業 | 狀態 | 理由 | 日期 | |---|---|---|---| …",
-      "latestHeadline": "目前追蹤 55 家具名企業與機構：多數使用中，6 家退出或切換、3 家縮減、1 家（Replit）合作狀態有爭議。採用仍在擴大，退出理由則從成本擴散到出口管制、區域存取、資安疑慮與「自家有競品」。",
+      "latestHeadline": "Amazon：CryptoSlate 報導用 Claude 驗證後量子加密程式碼，每輪建置最多需時三天（報導未附驗證規模）",
       "pageRole": "",
       "enterpriseTracker": {
         "enterprises": [
@@ -3820,9 +3820,9 @@ window.WIKI_DATA = {
             "Claude Code": {
               "status": "✅",
               "statusKey": "active",
-              "eventDate": "2026-06-09",
-              "note": "推出 Agent Cloud for Claude Code，將數據保護平台轉型為 AI agent；全球 GSI 同步入夥",
-              "confirmedDate": "2026-06-09"
+              "eventDate": "2026-06-30",
+              "note": "發布 Claude Code 專用 AI agent 與安全層；06-09 已有 Agent Cloud 前例，本次為專屬深化（詳見 [[topics/anthropic-business]]）",
+              "confirmedDate": "2026-06-30"
             }
           },
           "T. Rowe Price": {
@@ -4885,7 +4885,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "Karpathy 於 2026-04 提出的三層 wiki 模式，五個月內長出至少八種路線互異的公開實作，從個人生產版、可安裝的通用 skill，到把 wiki 當 RAG 副產品的企業平台。本頁把那些實作的設計並排，再拿本庫自己對一次。對照結果：三層骨架與三個動作本庫全有，甚至多數更嚴；查詢原本沒有自己的流程，202…",
-      "latestHeadline": "補第九種路線 Folio（今日日報的 Show HN 貼文，查證其 GitHub README）：即時多人協作的 Git-based 團隊 wiki，人與 coding agent 透過 MCP 共編同一份 Markdown，122 星、MIT；寫入／查詢／整理三動作皆有對應，但原始資料不可改與 schema 層官方未",
+      "latestHeadline": "第九種路線 Folio（122 星，MIT）：即時多人協作的 Git-based 團隊 wiki，人與 agent（含 Claude Code）透過 MCP 共編同一份 Markdown；寫入／查詢／整理三動作都有（agent 可建頁、搬頁、找孤兒頁與未解連結），但原始資料／schema 兩層未見文件明載",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群"
@@ -4906,7 +4906,7 @@ window.WIKI_DATA = {
       "updateFreq": "🗓️ 週更（每週從 [[topics/market-signals]] 的判讀與結算沉澱一次；更新日期停留數天屬正常節奏）",
       "parent": "",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁是 market-signals 逐則判讀沉澱出來的課程表與背景知識，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "",
+      "latestHeadline": "ANT 連續五個兩週窗全數上漲，判 ⚖️／📉 的兩列再度被推翻：11-24 判 📉 與 12-02 判 ⚖️ 都錯，判 📈 的三列對",
       "pageRole": "",
       "readerDomains": [
         "💼 商業"
@@ -4948,7 +4948,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "12-16 Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚",
+      "latestHeadline": "Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚：僅標題層級；媒體稱對象為 Macquarie Technology 雪梨 IC3 SuperWest 55MW、15 年租約，與 Western Downs 非同案（12-19 查證）",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -4969,7 +4969,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "12-24 NotebookCheck／Hacker News：Claude 5.6 起 structured outputs 失敗仍計費，格式正確保證被拿掉",
+      "latestHeadline": "NotebookCheck／Hacker News：Claude 5.6 起 structured outputs 失敗仍計費、格式正確保證被拿掉：僅見單一媒體轉述 Anthropic 文件變更，具體失敗率未附",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -4990,7 +4990,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "12-15 Yahoo Finance：鎖定期解禁前股價回升，與 OpenAI「差距縮小」敘事並列",
+      "latestHeadline": "12-21 起連跌兩日累計約 11% 後，12-23 單日反轉大漲 10%，Burry 稱放空時機「正在接近」：記在「IPO 進程」線的各線後續一行，未開新則",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -5011,7 +5011,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "12-16 Anthropic 官方：METR 已實際嵌入公司內部，呼籲 2027 年前立法強制全產業跟進",
+      "latestHeadline": "Anthropic 官方：METR 已嵌入公司內部，呼籲 2027 年前立法強制全產業跟進：官方一手，內嵌評估者機制首次從公告推進到實際運作",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -5032,7 +5032,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**現在**：Anthropic 已於 2026-11-19 以每股 $83 掛牌 Nasdaq: ANT。本頁沒有即時股價；最近一個查到的收盤價與掛牌以來的股價大事只記在 anthropic-ipo#掛牌後股價大事。 ---",
-      "latestHeadline": "現在：Anthropic 已於 2026-11-19 以每股 $83 掛牌 Nasdaq: ANT。本頁沒有即時股價；最近一個查到的收盤價與掛牌以來的股價大事只記在 anthropic-ipo#掛牌後股價大事。",
+      "latestHeadline": "ANT 12-21 起連跌兩日累計約 11% 後 12-23 單日反轉大漲 10%，Michael Burry 稱放空時機「正在接近」：判讀見 market-signals-ipo「各線後續」，事實見 anthropic-ipo",
       "pageRole": "",
       "marketEvents": [
         {
@@ -5263,7 +5263,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**先答大家最常問的三件事，再談規格。** 現行公開陣容是 Fable 5.2、Opus 5.6、Sonnet 5.6、Haiku 5.5；各款的爭議與歷史在各自的頁面，方案與計費細節在 pricing。 | 你會問 | 答案 | |---|---| | 額度為什麼燒這麼快 | 官方沒有公布各模型吃額度的倍率；週上限所…",
-      "latestHeadline": "先答大家最常問的三件事，再談規格。 現行公開陣容是 Fable 5.2、Opus 5.6、Sonnet 5.6、Haiku 5.5；各款的爭議與歷史在各自的頁面，方案與計費細節在 pricing。",
+      "latestHeadline": "Opus 5.6／Sonnet 5.6 發布：新採用選 5.6，牌價沿用 5.5（Opus $4/$20、Sonnet $2/$10）",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -5284,7 +5284,8 @@ window.WIKI_DATA = {
       "updateFreq": "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）",
       "parent": "",
       "summary": "**沒有一個模型每項工作都第一。** 以 2026-12-24 的快照看：寫程式類裡，Claude 在解 issue 榜（廠商自報）與綜合指數（獨立實測）排第一，做網頁前端排第二，終端機操作與第二名同分；文件與文字類的第一名都不是 Claude；圖、影片、語音、音樂各榜上都沒有 Claude 家的模型。 這一頁回答「做…",
-      "latestHeadline": "沒有一個模型每項工作都第一。 以 2026-12-24 的快照看：寫程式類裡，Claude 在解 issue 榜（廠商自報）與綜合指數（獨立實測）排第一，做網頁前端排第二，終端機操作與第二名同分；文件與文字類的第一名都不是 Claude；圖、影片、語音、音樂各榜上都沒有 Claude 家的模型。",
+      "latestHeadline": "綜合指數前兩名都是 Claude：Opus 5.6 是 65 分、Fable 5.2 是 62 分，GPT-6.3 Astra 61 分排第三",
+      "snapshotDate": "2026-12-24",
       "pageRole": "",
       "readerDomains": [
         "🤖 模型"
@@ -5326,7 +5327,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**18 個痛點裡，6 個官方已有正式功能可直接用、7 個補了一半、5 個目前沒有任何對應**（2026-12-19 對過官方 CHANGELOG，到 v2.1.353）。還沒補的五個：Cowork 移除本機資料夾、CLAUDE.md 寫了它不聽、用久了技能退化、一個地方操作好幾家 agent、Linear 工單觸發雲…",
-      "latestHeadline": "新增一列：Cowork 專案想移除已加入的本機資料夾：GitHub issue #40043 累積 32 則留言、103 個讚；Cowork 專案 context 目前僅能新增本機資料夾，無移除機制，官方尚未回應。表由 17 列增為 18 列。",
+      "latestHeadline": "它說做完了，但品質夠不夠：v2.1.347 新增 /eval-builder（beta），可測試 REVIEW.md 調整後 /code-review 準確度；仍是自評，非多模型對抗審查的公開對照數據",
       "matrixRole": "追蹤頁",
       "pageRole": "",
       "readerDomains": [
@@ -5390,7 +5391,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**現在走到哪（2026-12-22）：** Anthropic 開始對自己踩煞車，也對使用者設限：11-30 把下一個模型的預訓練延後至少六週，12-18 宣布從下一代 Opus 起擋下拿 Claude 做大型語言模型研發的請求，12-22 公布 14 天「速限」等待期首輪試行心得。公司端，11-10 的修訂版招股說…",
-      "latestHeadline": "現在走到哪（2026-12-22）： Anthropic 開始對自己踩煞車，也對使用者設限：11-30 把下一個模型的預訓練延後至少六週，12-18 宣布從下一代 Opus 起擋下拿 Claude 做大型語言模型研發的請求，12-22 公布 14 天「速限」等待期首輪試行心得。公司端，11-10 的修訂版招股說明書改稱",
+      "latestHeadline": "Opus 5.6 上市首日第三則被擋回報：資安 coding session 遭中途攔下",
       "pageRole": "",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -5411,7 +5412,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/recursive-self-improvement",
       "summary": "本頁收「公司自己說了什麼、數字怎麼量、誰來驗證」這一條線，不收外界的示警與批評（見 rsi-warnings-reactions）。三題： - **官方量化**：工程師代碼交付量 8×（06-04）、內部 AI R&D 加速「尚未達兩倍」（08-14）、Claude 負責下一代模型開發工作量約四分之一（09-18）、C…",
-      "latestHeadline": "本頁收「公司自己說了什麼、數字怎麼量、誰來驗證」這一條線，不收外界的示警與批評（見 rsi-warnings-reactions）。三題：",
+      "latestHeadline": "官方公布「速限」首輪 14 天等待期試行心得",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -5432,7 +5433,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "topics/recursive-self-improvement",
       "summary": "本頁收「外界怎麼說、各方怎麼回」這一條線，不收公司自己的揭露與量測（見 rsi-company-disclosures）。四群： - **離職示警**：09-09 Jacob Coxon 辭職警告「自我改進型超智慧」、Evan Hubinger 稱十年內滅絕人類機率逾 10%；09-11 Joe Benton 與 Jo…",
-      "latestHeadline": "本頁收「外界怎麼說、各方怎麼回」這一條線，不收公司自己的揭露與量測（見 rsi-company-disclosures）。四群：",
+      "latestHeadline": "Axios 獨家稱 Anthropic 的「AI 暫停」實際上沒有真的放慢腳步，呼應同日官方公布速限等待期首輪試行心得（見 rsi-company-disclosures）；僅標題可用，具體論據未見報導",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -5474,7 +5475,7 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "本頁追蹤 2026-06-30 起延燒的「中美 AI 工具信任對峙」：一條由社群逆向工程指控起頭、逐步升級至中國政府正式警示、企業連鎖禁用、最終由 Anthropic 公開否認的敘事線。核心矛盾是**雙方均提出未經第三方驗證的技術指控**——社群/中國官方稱 Claude Code 內建「秘密追蹤中國使用者並回傳資料」…",
-      "latestHeadline": "07-01～02 同形字符隱寫術機制曝光（thereallo.dev／36Kr，HN score 2263）；dev.to（adioof）另提 steganography 指控，07-11 日報二次收錄。",
+      "latestHeadline": "本頁記到 2026-07-11 為止：07-10 Anthropic 首度公開否認中國官方的後門指控，此後該敘事線無新進展",
       "pageRole": "",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -10003,7 +10004,39 @@ window.WIKI_DATA = {
         "status": "正式發布",
         "product": "app"
       }
-    ]
+    ],
+    "radarPicks": {
+      "asOf": "2026-12-24",
+      "lastChanged": "2026-12-12",
+      "windowDays": 60,
+      "qualified": [
+        "Claude Fable 5.2／Mythos 5.2 發布",
+        "Code Mode",
+        "Personal Finance"
+      ],
+      "due": [],
+      "runnerUp": [],
+      "waiting": [
+        {
+          "name": "Claude Opus 5.6",
+          "date": "2026-12-21",
+          "heat": 5,
+          "anchor": "Claude Opus 5.6"
+        },
+        {
+          "name": "Claude Ship",
+          "date": "2026-11-23",
+          "heat": 5,
+          "anchor": "Claude Ship"
+        },
+        {
+          "name": "Artifact 安裝為獨立應用程式",
+          "date": "2026-11-24",
+          "heat": 4,
+          "anchor": "Artifact 安裝為獨立應用程式"
+        }
+      ]
+    }
   },
   "productMatrix": {
     "checked": "2026-12-11",

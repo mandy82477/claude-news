@@ -3669,6 +3669,11 @@ button.mboard__who:hover { border-color: var(--ochre-7); color: var(--ochre-9); 
 
 /* ── 功能雷達：最新功能怎麼用＋可篩選清單（app.js renderRadarBoard / enhanceRadarPage）──
    試用價值標籤沿用 .mcard__dir；熱度用五格小方塊，不用火焰表情。 */
+/* 「現在值得跟的三件」標題下的狀態行與候補行 */
+.detail__body .rpicks { margin: 0 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--border-2); }
+.detail__body .rpicks p { margin: 0 0 4px; font-family: var(--font-sans); font-size: var(--fs-small); line-height: 1.7; color: var(--ink-3); }
+.detail__body .rpicks__name { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--border-strong); }
+.detail__body .rpicks__name:hover { color: var(--ochre-9); border-bottom-color: var(--ochre-9); }
 .rboard { margin: 6px 0 36px; }
 .rcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 14px 0 28px; }
 .rcard {

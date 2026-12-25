@@ -124,8 +124,8 @@
         av = a.lastUpdated || a.startDate || a.firstSeen || '';
         bv = b.lastUpdated || b.startDate || b.firstSeen || '';
       } else if (key === 'lastNewsUpdated') {
-        av = a.lastNewsUpdate || a.lastUpdated || a.startDate || a.firstSeen || '';
-        bv = b.lastNewsUpdate || b.lastUpdated || b.startDate || b.firstSeen || '';
+        av = listDate(a);
+        bv = listDate(b);
       } else {
         av = (a[key] || '').toLowerCase();
         bv = (b[key] || '').toLowerCase();
@@ -736,6 +736,12 @@
   // Merge entities + topics into a single "knowledge base" list. Each item keeps
   // its original type (_kbBaseType) so openWikiPage routing (entity/topic) is
   // unaffected — this is purely a presentation-layer merge.
+  // 列表、排序、預覽印的日期。snapshotDate 只有宣告「新鮮度豁免」的頁才有（build_web.py parse_wiki）：
+  // 這種頁吃外部榜單、不吃新聞，「最後新聞更新」依規則不動，拿它當日期會把剛更新的頁排到最後
+  function listDate(i) {
+    return i.snapshotDate || i.lastNewsUpdate || i.lastUpdated || i.startDate || i.firstSeen || '';
+  }
+
   function buildKbList() {
     const data = window.WIKI_DATA || {};
     const entities = (data.entities || []).map(e => ({ ...e, _kbBaseType: 'entity' }));
@@ -799,7 +805,7 @@
   <div><span class="kb-type-pill kb-type-pill--${typePillCls}">${weekly ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px;margin-right:3px"><rect x="3" y="5" width="18" height="16" rx="1"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="8" y1="3" x2="8" y2="7"></line><line x1="16" y1="3" x2="16" y2="7"></line></svg>' : ''}${esc(typeLabel)}</span></div>
   <div><span class="pill pill--${item.pill}">${esc(statusLabelShort(item.status))}</span></div>
   <div class="entity-row__summary">${esc(item.latestHeadline || item.summary || '')}</div>
-  <div class="entity-row__updated">${item.lastNewsUpdate === today ? '<span class="badge-new">今日</span>' : ''}${esc(item.lastNewsUpdate || item.lastUpdated || item.startDate || item.firstSeen || '')}</div>
+  <div class="entity-row__updated"${item.snapshotDate ? ' title="榜單快照日"' : ''}>${item.lastNewsUpdate === today ? '<span class="badge-new">今日</span>' : ''}${esc(listDate(item))}</div>
 </div>`;
     }).join('');
   }
@@ -2805,7 +2811,7 @@ ${isPerson ? '' : olderHtml}`;
     enhanceCallout($('#detail-content'));
     if (id === 'community-tech-tools') injectToolsInsights($('#detail-content'));
     if (id === 'market-signals') enhanceMarketPage($('#detail-content'), hasMarketBoard ? item.marketEvents : []);
-    if (hasRadarBoard) enhanceRadarPage($('#detail-content'), item.radarFeatures);
+    if (hasRadarBoard) enhanceRadarPage($('#detail-content'), item.radarFeatures, item.radarPicks);
     if (id === 'claude-code-experimental') foldNameOnlyFlags($('#detail-content'));
     familyBarScroll();
     routeInPageLinks(id, $('#detail-content .detail__body'));
@@ -2895,7 +2901,7 @@ ${isPerson ? '' : olderHtml}`;
       return {
         id, name: kb.name || id,
         gist: person ? (kb.identity || plainMd(kb.latestHeadline || kb.summary)) : plainMd(kb.latestHeadline || kb.summary),
-        date: kb.lastNewsUpdate || kb.lastUpdated || '',
+        date: kb.snapshotDate || kb.lastNewsUpdate || kb.lastUpdated || '',
         domain: kb.domain || '', role: kb.pageRole || '', known: true,
       };
     }
@@ -3377,7 +3383,25 @@ ${radarDetail(f, true)}
     return esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
   }
 
-  function enhanceRadarPage(root, features) {
+  // 「現在值得跟的三件」標題下的兩行：有沒有重新比對、為什麼沒換、誰卡在觀望。
+  // 資料由 build_web.py radar_pick_status 從全覽表照入選規則算；linkOf(anchor) 回詳細條目的網址，沒有就只印名字
+  function radarPicksHtml(p, linkOf) {
+    if (!p) return '';
+    const md = d => esc((d || '').slice(5));
+    const names = list => list.map(f => {
+      const href = f.anchor ? linkOf(f.anchor) : '';
+      return href ? `<a class="rpicks__name" href="${esc(href)}">${inlineMd(f.name)}</a>` : inlineMd(f.name);
+    }).join('、');
+    const verdict = (p.due || []).length ? `${names(p.due)} 已達標，還沒換上`
+      : (p.runnerUp || []).length ? `${names(p.runnerUp)} 也達標，排在這三件之後`
+      : '沒有新功能達標';
+    return `<div class="rpicks">
+<p>依 ${md(p.asOf)} 的評級重新比對，${verdict} · 上次更換 ${md(p.lastChanged)}</p>
+${(p.waiting || []).length ? `<p>熱度夠，還在觀望：${names(p.waiting)}</p>` : ''}
+</div>`;
+  }
+
+  function enhanceRadarPage(root, features, picks) {
     const board = root && root.querySelector('#rboard');
     if (!board) return;
     const body = root.querySelector('.detail__body');
@@ -3443,6 +3467,16 @@ ${open ? `<div class="rrow__panel"><div class="rfeat__meta">${radarMeta(f)}${rad
     });
     draw();
     if (!body) return;
+
+    const pickH2 = [...body.querySelectorAll('h2')].find(h => h.textContent.trim().startsWith(RADAR_LEAD[0]));
+    if (pickH2) {
+      const norm = t => t.replace(/[\s`]+/g, '');
+      const h3s = [...body.querySelectorAll('h3')];
+      pickH2.insertAdjacentHTML('afterend', radarPicksHtml(picks, a => {
+        const h = h3s.find(x => norm(x.textContent) === norm(a));
+        return h ? routeHash({ view: 'page', id: 'feature-radar', anchor: headingAnchor(h) }) : '';
+      }));
+    }
 
     // 頁首一疊「本日熱度更新」：留最新一則，其餘收進「更早的更新」
     const quotes = [];

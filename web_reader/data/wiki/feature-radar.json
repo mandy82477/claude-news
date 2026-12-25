@@ -2471,5 +2471,37 @@
       "status": "正式發布",
       "product": "app"
     }
-  ]
+  ],
+  "radarPicks": {
+    "asOf": "2026-12-24",
+    "lastChanged": "2026-12-12",
+    "windowDays": 60,
+    "qualified": [
+      "Claude Fable 5.2／Mythos 5.2 發布",
+      "Code Mode",
+      "Personal Finance"
+    ],
+    "due": [],
+    "runnerUp": [],
+    "waiting": [
+      {
+        "name": "Claude Opus 5.6",
+        "date": "2026-12-21",
+        "heat": 5,
+        "anchor": "Claude Opus 5.6"
+      },
+      {
+        "name": "Claude Ship",
+        "date": "2026-11-23",
+        "heat": 5,
+        "anchor": "Claude Ship"
+      },
+      {
+        "name": "Artifact 安裝為獨立應用程式",
+        "date": "2026-11-24",
+        "heat": 4,
+        "anchor": "Artifact 安裝為獨立應用程式"
+      }
+    ]
+  }
 }

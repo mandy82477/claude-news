@@ -150,6 +150,9 @@ META_RE = {
     "why":          re.compile(r"\*\*為何追蹤[：:]\*\*\s*(.+)"),
 }
 
+# 與 scripts/gen_wiki_frontmatter.py 的 STALENESS_EXEMPT_RE 同字（.claude/review-registry.json 有登記）
+STALENESS_EXEMPT_RE = re.compile(r"^\*\*新鮮度豁免[：:]\*\*\s*(\S.*?)\s*$", re.MULTILINE)
+
 PERSON_FIELDS = ("identity", "anthropicRel", "func", "why")
 
 # 人物頁列舉（字面值契約）。不在內 → null＋WARN，不 fail build
@@ -209,8 +212,73 @@ def index_descriptions() -> dict:
     return _INDEX_DESC_CACHE
 
 
+# 頁頂 callout 的標籤列：`> **標籤**（…日期…）後文`。日期寫法不只一種（「2026-06-30 報導」
+# 「事件 2026-09-29｜建頁 2026-10-01」「官方頁 2026-10-11 查證」），所以括號整段收進來再找日期。
+_CALLOUT_LABEL_RE = re.compile(r"^\*\*([^*\n]+?)\*\*\s*[（(]([^）)\n]*)[）)]\s*(.*)$")
+_ISO_DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+# 只說「這是動態」、本身沒有內容的標籤 → 略過標籤，取內文
+_CALLOUT_GENERIC_RE = re.compile(
+    r"^(?:最新|今日|近日|近期|最近|本日|本週)[^，：；。]{0,8}(?:動態|報導|表態|判讀|變動|異動|觀察|重點|衝擊|沉澱|更新)$|^官方補了沒更新$|^子線更新$")
+# 頁面自我介紹（快照日、封存日）不是動態 → 整個 callout 不採用
+_CALLOUT_INTRO_RE = re.compile(r"^(?:本頁|這頁)(?:是什麼|在回答什麼)|^原始條目封存")
+_CALLOUT_LABEL_ENOUGH = 28   # 標籤長到這個顯示寬度（中文算 2、英數算 1），本身就是一句話
+
+
+def _display_width(text: str) -> int:
+    return sum(1 if ord(ch) < 0x2E80 else 2 for ch in text)
+
+
+def top_callout(raw: str) -> dict | None:
+    """頁頂（第一個 `## ` 之前）日期最新的 callout → {"date","label","lines"}；沒有就 None。
+
+    同一個引用區塊裡可能疊好幾則（免責聲明＋最新判讀），所以以標籤列切段，不以空行切段。
+    """
+    found: list[dict] = []
+    cur: dict | None = None
+    for line in re.split(r"^## ", raw, maxsplit=1, flags=re.M)[0].splitlines():
+        s = line.strip()
+        if not s.startswith(">"):
+            cur = None
+            continue
+        body = s.lstrip("> ").strip()
+        m = _CALLOUT_LABEL_RE.match(body)
+        dates = _ISO_DATE_RE.findall(m.group(2)) if m else []
+        if dates:
+            cur = {"date": max(dates), "label": m.group(1).strip(), "lines": []}
+            found.append(cur)
+            body = m.group(3).lstrip("：:｜ ").strip()
+        elif re.match(r"^\*\*[^*]+\*\*$", body):   # 沒日期的標籤列：換段，內容不算前一則的
+            cur = None
+        if cur is not None and body:
+            cur["lines"].append(body)
+    found = [c for c in found if not _CALLOUT_INTRO_RE.match(c["label"])]
+    return max(found, key=lambda c: c["date"]) if found else None   # 同日取最上面那則
+
+
+def _first_sentence(text: str) -> str:
+    """第一個句號（不在括號或引號裡的）之前；沒有句號就整段。"""
+    depth = 0
+    for i, ch in enumerate(text):
+        if ch in "（(「『":
+            depth += 1
+        elif ch in "）)」』":
+            depth = max(0, depth - 1)
+        elif ch == "。" and depth == 0 and i:
+            return text[:i]
+    return text
+
+
+def _is_bare_label(text: str) -> bool:
+    """「版本：」這種只剩標籤的空殼。"""
+    return not text.strip("：:｜| ") or bool(re.fullmatch(r"[^：:。]{1,16}[：:]", text))
+
+
 def latest_headline(raw: str) -> str:
-    """Extract the most recent update headline from wiki markdown."""
+    """頁面的「最新一句」：頁頂有帶日期的 callout 就用它，沒有才往時序、現況找。
+
+    2026-12-25 根因：原本從不看 callout，直接取歷史記錄／時序／現況的第一條——時序是
+    子標題分組或表格時抓到的是舊條目，列表卻配上「最後新聞更新」的日期，變成舊聞配新日期。
+    """
     def clean_line(ls: str) -> str:
         text = re.sub(r'^-\s*', '', ls)           # strip leading "- "
         text = re.sub(r'^\*{0,2}\d{4}-\d{2}-\d{2}\*{0,2}\s*.?\s*', '', text)  # strip date (bold or plain) + any colon
@@ -220,8 +288,26 @@ def latest_headline(raw: str) -> str:
         # 卡片與列表只留「待查證」＋題目（正文另由 app.js collapsePendingMeta 摺疊）
         text = re.sub(r'⟨Q-\d+⟩\s*', '', text)
         text = re.sub(r'（標 [^）]*）[｜:：]?\s*', ' ', text)
-        text = readable_inline(text)
-        return re.sub(r'\s{2,}', ' ', text).strip()[:160]
+        text = re.sub(r'\s*\[\[#([^\]|]+)\]\]', r'「\1」', text)             # 本頁錨點 → 節名
+        text = re.sub(r'\[\[([^\]|#]+)#[^\]|]+\]\]', r'[[\1]]', text)     # 別頁錨點 → 只留頁
+        text = readable_inline(text).replace('`', '')
+        text = re.sub(r'\s{2,}', ' ', text).strip()
+        return '' if _is_bare_label(text) else text[:160]
+
+    callout = top_callout(raw)
+    if callout:
+        label = clean_line(callout["label"])
+        first = next((t for t in (clean_line(_first_sentence(l)) for l in callout["lines"]) if t), "")
+        if _CALLOUT_GENERIC_RE.match(callout["label"]):
+            result = first
+        elif _display_width(label) >= _CALLOUT_LABEL_ENOUGH or not first:
+            result = label
+        elif first.split("：", 1)[0] in label:   # 內文條列自己的標籤已含在大標籤裡，不疊兩層
+            result = first
+        else:
+            result = f"{label}：{first}"
+        if result:
+            return result[:160]
 
     # Pattern 1: ## 歷史記錄 — "- YYYY-MM-DD：text"
     hist_m = re.search(r'##\s*歷史記錄\s*\n([\s\S]*?)(?:\n##|\n---|\Z)', raw)
@@ -252,7 +338,7 @@ def latest_headline(raw: str) -> str:
             if len(cols) >= 2 and re.match(r'\d{4}-\d{2}-\d{2}', cols[0]):
                 text = re.sub(r'\*{1,3}([^*\n]+)\*{1,3}', r'\1', cols[1]).strip()
                 text = readable_inline(text).strip()
-                if text:
+                if not _is_bare_label(text):
                     return text[:160]
     # Pattern 4: ## 現況 — first non-empty content line (strip bold markers)
     summary_m = re.search(r'##\s*(?:現況|摘要)\s*\n([\s\S]*?)(?:\n##|\Z)', raw)
@@ -263,7 +349,7 @@ def latest_headline(raw: str) -> str:
                 continue
             text = re.sub(r'\*{1,3}([^*\n]+)\*{1,3}', r'\1', ls).strip()
             text = readable_inline(text).strip()
-            if text:
+            if not _is_bare_label(text):
                 return text[:160]
     return ''
 
@@ -481,8 +567,18 @@ def parse_enterprise_tracker(f: Path) -> dict | None:
             tools.append(r["tool"])
 
     # Matrix: enterprise → tool → cell
+    # 同一企業同一工具可能有多列（每次事件一列）：留日期最新的那筆，比日期不靠列順序；
+    # 同日或都沒日期時留先出現的（表是新的在上）。
+    def _row_date(r: dict) -> str:
+        return max(_ISO_DATE_RE.findall(r["confirmedDate"] + " " + r["eventDate"]), default="")
+
     matrix: dict[str, dict] = {}
+    newest: dict[tuple, str] = {}
     for r in rows:
+        key, d = (r["enterprise"], r["tool"]), _row_date(r)
+        if key in newest and d <= newest[key]:
+            continue
+        newest[key] = d
         matrix.setdefault(r["enterprise"], {})
         matrix[r["enterprise"]][r["tool"]] = {
             "status": r["status"],
@@ -854,6 +950,66 @@ def parse_radar_features(raw: str) -> list[dict]:
     return feats
 
 
+# ⭐ 三件的入選門檻。規則的家是 `.claude/reporter-rules/features/pages.md`「⭐ 現在值得跟的三件
+# 自動更新規則」；這裡只拿來顯示狀態與提醒，不自動換榜（test_build_web_radar_picks.py 釘住兩邊同值）。
+RADAR_PICK_HEAT = 4
+RADAR_PICK_VERDICTS = ("yes", "maybe")
+RADAR_PICK_MAX = 3
+RADAR_PICK_WINDOWS = (30, 60)
+RADAR_PICKS_RE = re.compile(r"^##\s*⭐[^\n]*最後輪替 (\d{4}-\d{2}-\d{2})[^\n]*\n([\s\S]*?)(?=^## |\Z)", re.M)
+
+
+def radar_pick_status(raw: str, feats: list[dict], as_of: str) -> dict | None:
+    """用全覽表把入選規則重算一次，給讀者看「有重新比對、為什麼沒換」。
+
+    as_of＝雷達頁的「最後更新」，不是建置當天：停更時不能假裝有人在看。
+    規則裡「本輪評級有變動也可入選」單看表格算不出來，仍由主編判斷。
+    算不出可信結果（沒有該節、日期壞掉、頁上某件在全覽表對不到）就回 None，不印狀態。
+    """
+    from datetime import date
+    m = RADAR_PICKS_RE.search(raw)
+    dm = _ISO_DATE_RE.match(as_of or "")
+    if not m or not dm:
+        return None
+    base = date.fromisoformat(dm.group(0))
+    norm = {i: _radar_norm(f["name"]) for i, f in enumerate(feats)}
+    listed: set[int] = set()
+    for name in re.findall(r"^- \*\*(.+?)\*\*", m.group(2), flags=re.M):
+        n = _radar_norm(name)
+        # 先找同名；頁上常多帶括號註記（「Code Mode（實驗性）」），再退到開頭相同、取最長的
+        hit = [i for i, x in norm.items() if x == n] or sorted(
+            (i for i, x in norm.items() if n.startswith(x) or x.startswith(n)), key=lambda i: -len(norm[i]))
+        if not hit:
+            print(f"WARN: feature-radar ⭐ 的「{name}」在功能全覽表找不到，狀態行不印")
+            return None
+        listed.add(hit[0])
+
+    def pool(days: int, verdicts: tuple) -> list[int]:
+        ids = [i for i, f in enumerate(feats) if f["heat"] >= RADAR_PICK_HEAT and f["verdict"] in verdicts
+               and 0 <= (base - date.fromisoformat(f["date"])).days <= days]
+        # 熱度降序 → ✅ 先於 ⚡ → 新的在前
+        ids.sort(key=lambda i: feats[i]["date"], reverse=True)
+        ids.sort(key=lambda i: (-feats[i]["heat"], feats[i]["verdict"] != "yes"))
+        return ids
+
+    window = RADAR_PICK_WINDOWS[0]
+    qualified = pool(window, RADAR_PICK_VERDICTS)
+    if len(qualified) < RADAR_PICK_MAX:
+        window = RADAR_PICK_WINDOWS[1]
+        qualified = pool(window, RADAR_PICK_VERDICTS)
+    due = [i for i in qualified[:RADAR_PICK_MAX] if i not in listed]
+    if due:
+        print("WARN: feature-radar ⭐ 有達標但還沒換上的功能：" + "、".join(feats[i]["name"] for i in due))
+    brief = lambda i: {k: feats[i].get(k, "") for k in ("name", "date", "heat", "anchor")}
+    return {
+        "asOf": dm.group(0), "lastChanged": m.group(1), "windowDays": window,
+        "qualified": [feats[i]["name"] for i in qualified],
+        "due": [brief(i) for i in due],                                       # 進前三、頁上沒有
+        "runnerUp": [brief(i) for i in qualified[RADAR_PICK_MAX:] if i not in listed],  # 達標、排第四以後
+        "waiting": [brief(i) for i in pool(window, ("wait",))],
+    }
+
+
 def parse_radar(f: Path) -> dict:
     raw = read_md(f)
     lines = raw.splitlines()
@@ -868,6 +1024,8 @@ def parse_radar(f: Path) -> dict:
             last_updated = re.sub(r'[（(][^）)]*[）)]', '', m.group(1)).strip()
             break
 
+    feats = parse_radar_features(raw)
+    picks = radar_pick_status(raw, feats, last_updated) if feats else None
     return {
         "id": "feature-radar",
         "pageType": "radar",
@@ -879,7 +1037,8 @@ def parse_radar(f: Path) -> dict:
         "markdown": strip_llm_sections(raw),
         "summary": "這禮拜官方動了什麼、值不值得現在跟，以及跟上去會遇到什麼。",
         # 只有主頁有全覽表；月度封存頁回空 list，網站就不畫頁頂的功能清單
-        "radarFeatures": parse_radar_features(raw),
+        "radarFeatures": feats,
+        **({"radarPicks": picks} if picks else {}),
     }
 
 
@@ -1539,6 +1698,13 @@ def parse_wiki(f: Path, page_type: str) -> dict:
     raw_summary = readable_inline(" ".join(summary_lines))
     meta["summary"] = raw_summary[:160] + ("…" if len(raw_summary) > 160 else "")
     meta["latestHeadline"] = latest_headline(raw)
+    # 宣告「新鮮度豁免」的頁不吃新聞（例：每週抓一次的外部榜單），「最後新聞更新」依規則永遠不動，
+    # 列表拿它當日期就會把昨天才更新的頁排到最後。這種頁改給頁頂 callout 的日期。
+    # 不用「最後更新」：純格式修改也會推進它。
+    if STALENESS_EXEMPT_RE.search(raw):
+        _co = top_callout(raw)
+        if _co and _co["date"] > meta["lastNewsUpdate"][:10]:
+            meta["snapshotDate"] = _co["date"]
     meta["pill"] = pill_class(meta["status"])
     # 階層角色給前端分流（判準同 scripts/gen_wiki_frontmatter.py 的 page_role）：
     # redirect＝已併回母頁的殼（詳頁不列、推薦不推）、archive＝封存頁、child＝真子題
