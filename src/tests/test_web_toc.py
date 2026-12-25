@@ -31,10 +31,10 @@ def _const(name: str) -> str:
 
 
 SRC = "".join(
-    [_const(c) for c in ("ROUTE_VIEWS", "TOC_LABEL_MAX", "TOC_SOURCES", "TOC_SUB_MAX")]
-    + [_fn(f) for f in ("esc", "parseRoute", "routeHash", "splitTailParen", "isSourcePrefix", "clipLabel",
-                        "tocLabel", "tocGroups", "tocListHtml", "inPageHash", "prepMarkdown", "fixCjkBold",
-                        "cellSortValue", "kvTableKind", "pplBuildIssues")]
+    [_const(c) for c in ("ROUTE_VIEWS", "TOC_LABEL_MAX", "TOC_SOURCES", "TOC_SUB_MAX", "NUM_UNIT")]
+    + [_fn(f) for f in ("esc", "parseRoute", "routeHash", "splitTailParen", "isSourcePrefix", "labelWidth", "clipLabel",
+                        "tocLabel", "tocGroups", "tocListHtml", "tocCurrent", "inPageHash", "prepMarkdown", "fixCjkBold",
+                        "cellNumber", "cellSortValue", "compareCells", "kvTableKind", "pplBuildIssues")]
 )
 
 
@@ -66,6 +66,26 @@ class TestWebToc(unittest.TestCase):
         self.assertEqual(got, "一" * 18 + "…")
         self.assertEqual(self.label("🆕 最新功能（2026-12）", False, True), "最新功能（2026-12）")
         self.assertEqual(self.label("（只有括號）"), "（只有括號）")
+
+    def test_label_keeps_short_paren_without_date(self):
+        """2026-12-25：尾端括號一律剝，競品頁目錄只剩公司名，找 Qwen、Kimi 的人看不到。"""
+        for t in ("Alibaba（Qwen）", "Moonshot（Kimi）", "Zhipu（GLM）", "Meta（Muse）"):
+            self.assertEqual(self.label(t, True), t)
+        self.assertEqual(self.label("🔐 認證與登入（6 條未修復）", True), "認證與登入", "條數不是名字的一部分")
+        self.assertEqual(self.label("標題（補充）（2026-12-01）", True), "12-01 標題（補充）")
+
+    def test_label_month_heading_stays_month(self):
+        self.assertEqual(self.label("2026-08（08-20 以前；總結，原始條目已移出）", True), "2026-08")
+        self.assertEqual(self.label("2026-06（總結；原始條目已移出）", True), "2026-06")
+
+    # ── 讀到哪一節 ──
+    def test_current_heading_skips_filtered_out_ones(self):
+        """篩選藏起來的標題 top 是 0，曾被算成讀過，目錄標到別組。"""
+        el = "const el = (top, on = true) => ({el: {getClientRects: () => on ? [1] : [], getBoundingClientRect: () => ({top: on ? top : 0})}});"
+        cur = lambda items: self.run_js(f"(i => i.indexOf(tocCurrent(i, 80)))([{items}])", el)
+        self.assertEqual(cur("el(-900), el(0,false), el(40), el(0,false), el(600)"), 2)
+        self.assertEqual(cur("el(0,false), el(300), el(0,false)"), 1, "還沒捲到任何標題：第一個看得到的")
+        self.assertEqual(cur("el(0,false), el(0,false)"), 0)
 
     # ── 清單 ──
     def test_list_expands_small_groups_only(self):
@@ -110,6 +130,22 @@ class TestWebToc(unittest.TestCase):
     def test_severity_sort(self):
         self.assertEqual(self.run_js("['⚠️ 高','⚠️ 中','低','✅ 廣泛採用','⚠️ 存疑','高度對應'].map(cellSortValue)"),
                          [3, 2, 1, 3, 0, "高度對應"])
+
+    def test_number_columns_sort_by_value(self):
+        order = lambda cells, d=1: self.run_js(f"{json.dumps(cells)}.sort((a, b) => compareCells(a, b, {d}))")
+        self.assertEqual(order(["$10", "$2", "$0.5"]), ["$0.5", "$2", "$10"])
+        self.assertEqual(order(["16×", "4×"]), ["4×", "16×"])
+        self.assertEqual(order(["242,947", "4,145"]), ["4,145", "242,947"])
+        self.assertEqual(order(["1M", "200K", "+3%", "−5%"]), ["−5%", "+3%", "200K", "1M"])
+        self.assertEqual(order(["—", "9", "10"]), ["9", "10", "—"])
+        self.assertEqual(order(["—", "9", "10"], -1), ["10", "9", "—"], "沒有值的列升冪降冪都在最後")
+
+    def test_dates_and_versions_are_not_numbers(self):
+        order = lambda cells: self.run_js(f"{json.dumps(cells)}.sort((a, b) => compareCells(a, b, 1))")
+        self.assertEqual(self.run_js("['2026-12-05，Issue #1','12-05','2.1.352','2026-10','2026 年','2.1.331（11-23）'].map(cellNumber)"),
+                         [None, None, None, None, 2026, None])
+        self.assertEqual(order(["2026-12-05，x", "2026-09-09，y"]), ["2026-09-09，y", "2026-12-05，x"])
+        self.assertEqual(order(["2.1.352", "2.1.9"]), ["2.1.9", "2.1.352"])
 
     def test_kv_table_kind(self):
         kind = lambda rows: self.run_js(f"kvTableKind({json.dumps(rows)})")

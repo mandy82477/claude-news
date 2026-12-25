@@ -73,7 +73,8 @@ class TestPageEnhance(unittest.TestCase):
                          "事件走向說錯（前提是 Anthropic 補貼，實為 Schwab 提供）")
         self.assertEqual(v("～ 仍懸", "未出現（2026-10-17 查證）"), "還沒有答案，等的事沒出現")
         self.assertEqual(v("～（判未定且 CSCO 確實橫盤）", "出現（2026-10-10）｜CSCO ～（+1%）"), "股價大致持平，不算對錯（判未定且 CSCO 確實橫盤）")
-        self.assertEqual(v("—（不可驗證）", "出現（2026-10-26）｜股價 —（見表下註）"), "無法驗證（不可驗證）")
+        self.assertEqual(v("—（不可驗證）", "出現（2026-10-26）｜股價 —（見表下註）"), "無法驗證")
+        self.assertEqual(v("—（不可驗證：查不到收盤價）", ""), "無法驗證（查不到收盤價）")
 
     # ── 已知問題、計費事故 ──
     def test_issue_state(self):

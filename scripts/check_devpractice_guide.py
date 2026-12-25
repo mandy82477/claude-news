@@ -13,6 +13,9 @@ docs/rules-changelog/reporter-devpractice.md 2026-12-22）。禁止它的條文�
 「我卡在這裡」決策表的每個症狀句都要逐字出現在主表第一欄——兩張表各寫各的，讀者同一個症狀
 會在兩頁看到兩種說法（2026-12-23 選材分頁會議裁決）。tools 頁新增或改症狀句時，手冊同批補列。
 
+第三道閘：每段開頭有「先做這幾步」。契約在 `.claude/reporter-rules/devpractice/pages.md`：第 1–9 段
+（第 2 段是 2a、2b 各一塊）標題下第一行就是 `**先做這幾步：**`，接一到三條編號列。
+
 Claude Code 升到 2.2 時，VERSION_RE 要跟著改，否則本閘會靜默失效——
 `check()` 在全頁一個版本號都數不到時會直接報錯提醒。
 """
@@ -51,6 +54,35 @@ def count_versions(text: str) -> dict[int, tuple[str, int]]:
             title, n = out[cur]
             out[cur] = (title, n + len(VERSION_RE.findall(line)))
     return out
+
+
+STEPS_MARK = "**先做這幾步：**"
+MAX_STEPS = 3
+STEP_HEAD_RE = re.compile(r"^(?:## ([13-9])\.|### (2[ab])\.) ")   # 第 2 段拆成 2a、2b
+STEP_BLOCKS = ("1", "2a", "2b", "3", "4", "5", "6", "7", "8", "9")
+
+
+def check_first_steps(text: str) -> list[str]:
+    """每段標題下第一個非空行要是 STEPS_MARK，接 1–MAX_STEPS 條編號列；不合的逐段列出。"""
+    lines = COMMENT_RE.sub("", text.replace("\r\n", "\n")).split("\n")
+    seen, fails = set(), []
+    for i, line in enumerate(lines):
+        m = STEP_HEAD_RE.match(line)
+        if not m:
+            continue
+        name = m.group(1) or m.group(2)
+        seen.add(name)
+        rest = [l.strip() for l in lines[i + 1:i + 40] if l.strip()]
+        if not rest or rest[0] != STEPS_MARK:
+            fails.append(f"  ❌ 第 {name} 段：標題下第一行不是 `{STEPS_MARK}`")
+            continue
+        n = 0
+        while n + 1 < len(rest) and re.match(r"\d+\. ", rest[n + 1]):
+            n += 1
+        if not 1 <= n <= MAX_STEPS:
+            fails.append(f"  ❌ 第 {name} 段：「先做這幾步」有 {n} 條編號列，要 1–{MAX_STEPS} 條")
+    fails += [f"  ❌ 第 {b} 段：找不到標題，查不到「先做這幾步」" for b in STEP_BLOCKS if b not in seen]
+    return fails
 
 
 TOOLS = "wiki/topics/community-tech-tools.md"
@@ -122,12 +154,13 @@ def check(root: Path = ROOT, limit: int = MAX_VERSIONS_PER_SECTION) -> tuple[boo
 def main() -> int:
     ok, lines = check()
     ok2, lines2 = check_symptoms()
-    ok, lines = ok and ok2, lines + lines2
+    steps = check_first_steps((ROOT / GUIDE).read_text(encoding="utf-8")) if (ROOT / GUIDE).exists() else []
+    ok, lines = ok and ok2 and not steps, lines + lines2 + steps
     if lines:
         print("\n".join(lines))
     counts = count_versions((ROOT / GUIDE).read_text(encoding="utf-8")) if (ROOT / GUIDE).exists() else {}
     summary = "／".join(str(counts[n][1]) for n in sorted(counts))
-    print(f"{'OK' if ok else 'FAIL'}: check_devpractice_guide — 第 1–9 段版本號次數 {summary}（每段上限 {MAX_VERSIONS_PER_SECTION}）；tools 頁症狀句{'皆在' if ok2 else '有不在'}手冊主表")
+    print(f"{'OK' if ok else 'FAIL'}: check_devpractice_guide — 第 1–9 段版本號次數 {summary}（每段上限 {MAX_VERSIONS_PER_SECTION}）；tools 頁症狀句{'皆在' if ok2 else '有不在'}手冊主表；段首步驟{'齊全' if not steps else f'缺 {len(steps)} 處'}")
     return 0 if ok else 1
 
 

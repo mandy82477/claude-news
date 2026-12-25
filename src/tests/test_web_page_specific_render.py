@@ -85,7 +85,12 @@ class TestPageSpecificRender(unittest.TestCase):
         fn = _func(self.js, "foldNameOnlyFlags")
         self.assertIn("只有名字的旗標（${bare.length}）", fn)
         self.assertIn("createElement('details')", fn)
-        self.assertRegex(self.css, r"\.flagfold__table tr\[hidden\] \{ display: none; \}")
+        self.assertRegex(self.css, r"\.flagfold__table tr\.lf-off \{ display: none; \}")
+        # 搜尋要涵蓋每一區：只搜「只有名字的」會讓有證據的旗標看起來查無資料
+        self.assertIn("flagOtherAreas(body, table, fold)", fn)
+        h2s = _h2s(WIKI / "topics" / "claude-code-experimental.md")
+        for name in re.findall(r"sec\('([^']+)'\)", _func(self.js, "flagOtherAreas")):
+            self.assertIn(name, h2s, "旗標搜尋接線的節名不在頁上")
 
     # ── 3. 投資母頁 ──────────────────────────────────────────────────────────
     def test_market_source_tables_are_folded_not_hidden(self):

@@ -137,6 +137,15 @@ class TestChecks(unittest.TestCase):
         self.assertEqual(cmp_.check_lessons({ma.LESSONS: page(15)}), [])
         self.assertEqual(len(cmp_.check_lessons({ma.LESSONS: page(16)})), 1)
 
+    def test_lessons_sections_must_exist_and_have_content(self):
+        full = "# 教材\n\n" + "\n---\n\n".join(f"{h}\n\n內容\n" for h in cmp_.LESSONS_SECTIONS)
+        self.assertEqual(cmp_.check_lessons_sections({ma.LESSONS: full}), [])
+        gone = full.replace("## 買不到的消息線（教材）", "## 別的")
+        self.assertEqual(len(cmp_.check_lessons_sections({ma.LESSONS: gone})), 1)
+        self.assertIn("買不到的消息線", cmp_.check_lessons_sections({ma.LESSONS: gone})[0])
+        self.assertEqual(len(cmp_.check_lessons_sections({ma.LESSONS: full.replace("內容", "", 1)})), 1, "只剩標題也算沒有")
+        self.assertEqual(len(cmp_.check_lessons_sections({})), 3)
+
     def test_real_repo_is_green(self):
         ok, fails = cmp_.check()
         self.assertTrue(ok, "\n".join(fails))

@@ -39,6 +39,12 @@ class TestHeadlineFromCallout(unittest.TestCase):
     def h(self, head: str, tail: str | None = None) -> str:
         return build_web.latest_headline("# 頁\n\n**狀態：** ongoing\n\n" + head + (self.TAIL if tail is None else tail))
 
+    def test_sentence_carries_its_own_date(self):
+        """「最新一句」旁印的是那一句的日期，不是「最後新聞更新」（2026-12-25：17 頁不符，如 sonnet-5）。"""
+        raw = "# 頁\n\n**最後新聞更新：** 2026-09-28\n\n> **最新動態**（2026-12-23）\n> 退役日公布\n\n## 現況\n\n舊\n"
+        self.assertEqual(build_web.headline_and_date(raw), ("退役日公布", "2026-12-23"))
+        self.assertEqual(build_web.headline_and_date("# 頁\n\n## 現況\n\n只有現況的頁\n"), ("只有現況的頁", ""))
+
     def test_generic_label_uses_first_sentence_of_body(self):
         self.assertEqual(
             self.h("> **最新動態**（2026-12-24）\n> `v2.1` 改進（見 [[entities/a|甲頁]]。補充）判斷。第二句。\n"),

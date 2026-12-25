@@ -12,7 +12,8 @@
   4. 各子頁 `## 現在怎麼判` 至多 4 條、不夾「YYYY-MM-DD 查：」這類查證流水帳
   5. 母頁與教材頁不寫收盤價（全站只記在 topics/anthropic-ipo「掛牌後股價大事」，這兩頁放連結）；
      母頁「買得到的標的」三張表合計至多 12 列
-  6. 教材頁 `## 一課一課學` 至多 15 列
+  6. 教材頁三個固定節都在、不是空的（2026-12-25 一輪改寫曾把「買不到的消息線」整節誤刪，沒有檢查轉紅）；
+     `## 一課一課學` 至多 15 列
 
 用法：python scripts/check_market_pages.py   （exit 0／1）
 """
@@ -32,6 +33,8 @@ WEEKLY_CAP = 5
 NOW_CAP = 4
 TARGETS_CAP = 12
 LESSONS_CAP = 15
+# 節名是契約：.claude/reporter-rules/market/pages.md「結論表的歸屬」與 weekly.md「教材頁週更」
+LESSONS_SECTIONS = ("## IPO 這條線，你要先懂的", "## 買不到的消息線（教材）", "## 一課一課學")
 
 COMMENT_RE = re.compile(r"%%.*?%%", re.S)
 LEDGER_RE = re.compile(r"^[ \t]*- \d{4}-\d{2}-\d{2} (?:再)?查[：:]", re.M)
@@ -144,11 +147,17 @@ def check_lessons(pages: dict[str, str]) -> list[str]:
     return []
 
 
+def check_lessons_sections(pages: dict[str, str]) -> list[str]:
+    text = pages.get(ma.LESSONS, "")
+    missing = [h for h in LESSONS_SECTIONS if not visible(section(text, h)).replace(h, "", 1).strip(" \n-")]
+    return [f"{ma.LESSONS}：少了「{h[3:]}」一節或整節是空的——每週 5h 要寫進這一節，改名要同步 LESSONS_SECTIONS" for h in missing]
+
+
 def check(topics: Path = ma.TOPICS) -> tuple[bool, list[str]]:
     pages = ma.load(topics)
     ok_arch, fails = ma.check(topics)
     fails = [f"{f}（跑 python scripts/market_archive.py --apply）" for f in fails] if not ok_arch else []
-    for fn in (check_weekly_cap, check_new_format, check_now_sections, check_mother, check_lessons):
+    for fn in (check_weekly_cap, check_new_format, check_now_sections, check_mother, check_lessons, check_lessons_sections):
         fails += fn(pages)
     return not fails, fails
 

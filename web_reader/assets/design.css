@@ -1211,6 +1211,7 @@ code {
   overflow: hidden; text-overflow: ellipsis;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
 }
+.entity-row__said { margin-right: 8px; font-family: var(--font-mono); font-size: var(--fs-meta); color: var(--ink-3); }
 .entity-row__updated {
   font-family: var(--font-mono); font-size: var(--fs-small);
   color: var(--ink-3); text-align: right;
@@ -2818,6 +2819,8 @@ code {
     letter-spacing: 0.22em; color: var(--ink-3);
     margin-right: 10px; vertical-align: 2px;
   }
+  /* 標題自己有段號（實戰手冊「3. 規劃改動」）：不加流水號，否則會印成「06 3. 規劃改動」 */
+  .detail__body h2.h2--num::before { content: none; counter-increment: none; }
   /* 頁頂狀態 callout 常帶整段版本清單，14px 在手機太小 */
   .detail__body > blockquote:first-of-type { font-size: var(--fs-body); line-height: 1.7; }
   .detail__body li { margin: 8px 0; }
@@ -3578,7 +3581,7 @@ button.mboard__who:hover { border-color: var(--ochre-7); color: var(--ochre-9); 
 .mcard__dir--down { border-color: var(--ink-1); color: var(--ink-1); }
 .mcard__dir--tbd { border-style: dashed; color: var(--ink-3); }
 .mcard__body { display: flex; flex-direction: column; gap: 6px; }
-.detail__body .mcard__row { display: grid; grid-template-columns: 3.6em minmax(0, 1fr); gap: 8px; margin: 0; font-size: var(--fs-small); line-height: 1.65; }
+.detail__body .mcard__row { display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 8px; margin: 0; font-size: var(--fs-small); line-height: 1.65; }
 .mcard__k { font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ink-3); white-space: nowrap; }
 .mcard__v { color: var(--ink-1); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .mcard--open .mcard__v { display: block; }
@@ -3827,13 +3830,10 @@ details[open] > .mroad__head .mroad__brief { visibility: hidden; }
 .flagfold[open] > summary::before { content: "−"; }
 .flagfold > summary::-webkit-details-marker { display: none; }
 .detail__body .flagfold__note { margin: 6px 0 10px; font-size: var(--fs-small); color: var(--ink-3); }
-.detail__body .flagfold__count { margin: 6px 0 0; font-family: var(--font-sans); font-size: var(--fs-small); color: var(--ink-3); }
-.flagfold__count:empty { display: none; }
-.flagfold__q { width: 100%; max-width: 320px; }
 .detail__body .flagfold__table { margin-top: 10px; }
 .detail__body .flagfold__table td { white-space: nowrap; }
 .detail__body .flagfold__table .flagfold__skip { display: none; }
-.flagfold__table tr[hidden] { display: none; }
+.detail__body .flagfold__table tr.lf-off { display: none; }
 /* 有證據的列（主表）：旗標名可在底線處換行，證據欄才有寬度 */
 .detail__body .flagtable td:first-child { min-width: 11em; max-width: 16em; }
 .detail__body .flagtable td:first-child code { white-space: normal; }
@@ -3847,7 +3847,7 @@ details[open] > .mroad__head .mroad__brief { visibility: hidden; }
   .detail__body .flagfold__table td:first-child { display: block; color: var(--ink-1); }
   .detail__body .flagfold__table td:first-child code { overflow-wrap: anywhere; }
   .detail__body .flagfold__table td + td { margin-right: 12px; }
-  .detail__body .flagfold__table tr[hidden] { display: none; }
+  .detail__body .flagfold__table tr.lf-off { display: none; }
 }
 /* 功能雷達：三張卡在兩欄版面時，第三張佔滿一列，不留半格空洞 */
 .rcards > .rcard:nth-child(3):last-child { grid-column: 1 / -1; }

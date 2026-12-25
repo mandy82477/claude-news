@@ -50,6 +50,13 @@ class TestVulnFixes(unittest.TestCase):
         self.assertTrue(any("開頭格式認不得" in w for w in warns))
         self.assertTrue(any("標題寫已修復 3 條，解析到 2 條" in w for w in warns))
 
+    def test_after_upgrade_action_is_kept_in_full(self):
+        raw = VULN.replace("影響一。後面不要。", "允許規則不寫檔" + "，前面很長的說明" * 12 + "，已外洩的金鑰仍要換。後面不要。")
+        by = {i["name"]: i for i in build_web.parse_vuln_fixes(raw)[0]["items"]}
+        self.assertTrue(by["舊洞"]["after"].endswith("已外洩的金鑰仍要換"), "升版後還要做的事不能被截斷掉")
+        self.assertTrue(by["舊洞"]["impact"].endswith("…"))
+        self.assertNotIn("after", by["rm 繞過"])
+
     def test_missing_section(self):
         data, warns = build_web.parse_vuln_fixes("# x\n\n## 別的\n")
         self.assertIsNone(data)

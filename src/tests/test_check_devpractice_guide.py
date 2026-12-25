@@ -113,5 +113,36 @@ class SymptomTest(unittest.TestCase):
     def test_no_tools_page_is_not_an_error(self):
         self.assertEqual(self._run(None), (True, []))
 
+
+class FirstStepsTest(unittest.TestCase):
+    STEPS = "\n**先做這幾步：**\n\n1. 甲\n2. 乙\n\n正文\n"
+
+    def page(self, **over):
+        out = []
+        for b in cdg.STEP_BLOCKS:
+            if b == "2a":
+                out.append("## 2. 探索\n\n拆成兩半。\n")
+            out.append(f"{'###' if b[0] == '2' else '##'} {b}. 標題\n" + over.get("s" + b, self.STEPS))
+        return "\n".join(out)
+
+    def test_ok_with_crlf(self):
+        self.assertEqual(cdg.check_first_steps(self.page()), [])
+        self.assertEqual(cdg.check_first_steps(self.page().replace("\n", "\r\n")), [])
+
+    def test_missing_late_or_too_many(self):
+        for bad in ("\n正文先來\n" + self.STEPS, "\n**先做這幾步：**\n\n沒有編號列\n",
+                    self.STEPS.replace("2. 乙", "2. 乙\n3. 丙\n4. 丁")):
+            for b in ("2b", "7"):
+                fails = cdg.check_first_steps(self.page(**{"s" + b: bad}))
+                self.assertEqual(len(fails), 1, fails)
+                self.assertIn(f"第 {b} 段", fails[0])
+
+    def test_missing_heading(self):
+        self.assertEqual(len(cdg.check_first_steps(self.page().replace("### 2b. ", "### 二b "))), 1)
+
+    def test_real_page(self):
+        self.assertEqual(cdg.check_first_steps((ROOT / cdg.GUIDE).read_text(encoding="utf-8")), [])
+
+
 if __name__ == "__main__":
     unittest.main()

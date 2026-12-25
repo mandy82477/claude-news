@@ -274,7 +274,13 @@ def _is_bare_label(text: str) -> bool:
 
 
 def latest_headline(raw: str) -> str:
-    """頁面的「最新一句」：頁頂有帶日期的 callout 就用它，沒有才往時序、現況找。
+    return headline_and_date(raw)[0]
+
+
+def headline_and_date(raw: str) -> tuple[str, str]:
+    """→（頁面的「最新一句」, 那一句的日期）。日期只在句子取自頁頂 callout 時有，其餘回空字串。
+
+    頁面的「最新一句」：頁頂有帶日期的 callout 就用它，沒有才往時序、現況找。
 
     2026-12-25 根因：原本從不看 callout，直接取歷史記錄／時序／現況的第一條——時序是
     子標題分組或表格時抓到的是舊條目，列表卻配上「最後新聞更新」的日期，變成舊聞配新日期。
@@ -307,7 +313,7 @@ def latest_headline(raw: str) -> str:
         else:
             result = f"{label}：{first}"
         if result:
-            return result[:160]
+            return result[:160], callout["date"]
 
     # Pattern 1: ## 歷史記錄 — "- YYYY-MM-DD：text"
     hist_m = re.search(r'##\s*歷史記錄\s*\n([\s\S]*?)(?:\n##|\n---|\Z)', raw)
@@ -317,7 +323,7 @@ def latest_headline(raw: str) -> str:
             if ls.startswith('- '):
                 result = clean_line(ls)
                 if result:
-                    return result
+                    return result, ""
     # Pattern 2: ## 時序 — "### YYYY-MM-DD\n- **[tag] description**"
     time_m = re.search(r'##\s*時序\s*\n([\s\S]*?)(?:\n##|\Z)', raw)
     if time_m:
@@ -326,7 +332,7 @@ def latest_headline(raw: str) -> str:
             if ls.startswith('- '):
                 result = clean_line(ls)
                 if result:
-                    return result
+                    return result, ""
     # Pattern 3: ## 歷史記錄 table — "| YYYY-MM-DD | description |"
     hist_table_m = re.search(r'##\s*歷史記錄\s*\n([\s\S]*?)(?:\n##|\Z)', raw)
     if hist_table_m:
@@ -339,7 +345,7 @@ def latest_headline(raw: str) -> str:
                 text = re.sub(r'\*{1,3}([^*\n]+)\*{1,3}', r'\1', cols[1]).strip()
                 text = readable_inline(text).strip()
                 if not _is_bare_label(text):
-                    return text[:160]
+                    return text[:160], ""
     # Pattern 4: ## 現況 — first non-empty content line (strip bold markers)
     summary_m = re.search(r'##\s*(?:現況|摘要)\s*\n([\s\S]*?)(?:\n##|\Z)', raw)
     if summary_m:
@@ -350,8 +356,8 @@ def latest_headline(raw: str) -> str:
             text = re.sub(r'\*{1,3}([^*\n]+)\*{1,3}', r'\1', ls).strip()
             text = readable_inline(text).strip()
             if not _is_bare_label(text):
-                return text[:160]
-    return ''
+                return text[:160], ""
+    return '', ""
 
 
 def _fallback_summary_lines(raw: str) -> list[str]:
@@ -690,21 +696,25 @@ def _version_key(v: str) -> tuple:
     return tuple(int(x) for x in v.split("."))
 
 
-def _vuln_impact(rest: str) -> str:
+# 升到修補版本之後仍要自己動手的事（換金鑰、重新驗證）：已涵蓋的條目也要照印那一句
+_VULN_AFTER_RE = re.compile(r"仍要|仍須|仍需|仍應|升[級版]後(?:還|仍|應|要|須|需|請)")
+
+
+def _vuln_impact(rest: str, limit: int | None = _VULN_IMPACT_MAX) -> str:
     """條目標題之後的第一句。只有出處、或只在講 issue 開關與編號關係的句子不是影響，回空字串。"""
     text = re.sub(r"[，；]?[^，；。：]{0,4}見 ?\[\[[^\]]*\]\]", "", re.sub(r"^\s*[（(][^）)]*[）)]", "", rest))
     text = re.sub(r"[（(]\[[^\]]*\]\([^)]*\)[^（）()]*[）)]", "", text)  # （[CHANGELOG](…)，11-14 查）
     text = _first_sentence(readable_inline(text).replace("**", "").replace("`", "").lstrip("：: ")).strip()
     if re.match(r"issue \d|與 #\d", text):
         return ""
-    if len(text) > _VULN_IMPACT_MAX:
-        cut = max(text.rfind(c, 0, _VULN_IMPACT_MAX) for c in "；，、")
-        text = text[:cut if cut > 30 else _VULN_IMPACT_MAX] + "…"
+    if limit and len(text) > limit:
+        cut = max(text.rfind(c, 0, limit) for c in "；，、")
+        text = text[:cut if cut > 30 else limit] + "…"
     return text
 
 
 def parse_vuln_fixes(raw: str) -> tuple[dict | None, list[str]]:
-    """安全節每條 → {title, name, kind, fix, fixText, impact}。回傳 (資料, 警告)。
+    """安全節每條 → {title, name, kind, fix, fixText, impact, after?}。回傳 (資料, 警告)。
 
     kind＝fixed／open／refused／unverified／unknown。寫了「已修復」卻沒有版本號、或整條開頭格式
     認不得的，一律進 unknown（畫面上的「版本不明」）——安全頁漏列等於告訴讀者沒事。
@@ -741,6 +751,9 @@ def parse_vuln_fixes(raw: str) -> tuple[dict | None, list[str]]:
             "fixText": re.sub(r"[（(]\d{4}-\d{2}-\d{2}[）)]", "", status[3:]).replace("v", "").strip() if versions else "",
             "impact": _vuln_impact(im["rest"]),
         })
+        full = _vuln_impact(im["rest"], None)
+        if kind == "fixed" and _VULN_AFTER_RE.search(full):
+            items[-1]["after"] = full
     if not items:
         return None, [f"{VULN_SOURCE_PAGE} 安全節沒有任何條目，版本對照框不顯示"]
     # 節標題自己寫了各狀態條數：對不上代表漏讀，或標題沒跟著改
@@ -1962,7 +1975,10 @@ def parse_wiki(f: Path, page_type: str) -> dict:
     # first 160 chars of summary（wikilink 先轉可讀文字，避免截斷後懸空斷句）
     raw_summary = readable_inline(" ".join(summary_lines))
     meta["summary"] = raw_summary[:160] + ("…" if len(raw_summary) > 160 else "")
-    meta["latestHeadline"] = latest_headline(raw)
+    # headlineDate 只給畫面印在那一句旁邊；排序與新鮮度照舊看 lastNewsUpdate
+    meta["latestHeadline"], _said = headline_and_date(raw)
+    if _said:
+        meta["headlineDate"] = _said
     # 宣告「新鮮度豁免」的頁不吃新聞（例：每週抓一次的外部榜單），「最後新聞更新」依規則永遠不動，
     # 列表拿它當日期就會把昨天才更新的頁排到最後。這種頁改給頁頂 callout 的日期。
     # 不用「最後更新」：純格式修改也會推進它。
@@ -2706,6 +2722,7 @@ def build():
             if _sig:
                 # 這幾頁沒有時序節，原本退回頁首第一段——五頁全是同一句免責聲明
                 t["latestHeadline"] = f"{_sig['date'][5:]} {_sig['title']}"
+                t["headlineDate"] = _sig["date"]
 
     # ── Write per-wiki JSON files (full content including markdown) ──────────
     OUT_WIKI_DIR.mkdir(parents=True, exist_ok=True)

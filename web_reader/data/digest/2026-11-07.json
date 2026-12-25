@@ -509,7 +509,13 @@
     }
   ],
   "preview": "多家資安媒體揭露 Claude Code「是，並不要再問」（Don't Ask Again）選項可能讓密碼與 API 金鑰外洩到公開 GitHub 倉庫：GBHackers 清查出 1,994 個倉庫中藏有 2,539 組外洩密鑰，The Hacker News 另指外洩檔案出現在 1,122 份公開複本裡；習慣用這個",
-  "sedimentedToday": [],
+  "sedimentedToday": [
+    {
+      "id": "addy-osmani",
+      "name": "Addy Osmani",
+      "pageType": "entity"
+    }
+  ],
   "reader": {
     "date": "2026-11-07",
     "summary": "",

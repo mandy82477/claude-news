@@ -412,13 +412,7 @@
     }
   ],
   "preview": "Anthropic 修訂版 S-1 新增揭露：公司認為自己可能「迫近」觸及內部定義的遞迴自我改進（RSI）門檻——即 AI 系統能自主改良自身訓練、觸發能力加速循環的臨界點，但同時強調目前所有在產模型都還沒跨過這條線。把 RSI 當作安全治理指標在追蹤的團隊，現在有了 Anthropic 自己書面承認「接近臨界」的依據",
-  "sedimentedToday": [
-    {
-      "id": "addy-osmani",
-      "name": "Addy Osmani",
-      "pageType": "entity"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-11-03",
     "summary": "",
