@@ -164,6 +164,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - **鬆綁一半（2026-11-05，Tom's Hardware）**：使用者提出重現他人遊戲的請求時，Claude Code 改為主動提議做同類型但原創的遊戲；無害逆向工程案例的存取仍未恢復。
 - 🔎 **查無官方**（標 2026-11-05｜查 1xop1wm、activated｜複 2027-01-22）｜**新 session 傳預設開在 cloud，簡單任務也跑不順（Reddit，單一貼文、0 留言）**：r/ClaudeCode 使用者抱怨新開的 session 現在一律預設在 cloud 執行
   - 2026-12-25 複查官方雲端文件與 CHANGELOG（至 v2.1.358），仍未載「新 session 預設開在 cloud」
+  - 使用者回報的方向不一：[#104005](https://github.com/anthropics/claude-code/issues/104005)（10-21，已關閉不處理）說桌面版總是預設本機；有留言者說開過一次雲端後，選單會一直預選雲端
   - 單一來源、0 讚 0 留言，無法判斷是否為普遍預設變更或個人環境設定問題。2026-11-21 查官方雲端文件：未載「新 session 預設跑在 cloud」的變更
   - 文件寫法是桌面／行動／網頁的 session 使用選擇器所示環境（組織可設預設環境），CLI 以 `/remote-env` 與 `--cloud` 明示選擇（[Claude Code in the cloud](https://code.claude.com/docs/en/claude-code-on-the-web)、[Cloud environments](https://code.claude.com/docs/en/cloud-environments)）
 - 🔴 **未修復**｜**`--scope project` 安裝的外掛被其他專案誤判為全域已安裝（GitHub issue #14202，累積 27 則留言、66 個讚，2026-10-30）**：Marketplaces 畫面誤判「已安裝」並拒絕真正安裝；多專案各裝不同外掛者，安裝狀態顯示可能不可信；官方尚未回應。
@@ -273,6 +274,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Desktop 與 Cowork 的 session 自 v2.1.248 起，仍在 app 內就不會因滿 30 天被刪（CHANGELOG）。
 - 🔎 **查無官方**（標 2026-08-09｜查 Claude Projects、對話消失｜複 2027-01-22）｜**Claude Projects 對話消失**（2026-04-30 指控）：重度使用者三度遭遇整天對話無故消失且搜尋不到
   - 2026-12-25 複查（搜尋）：仍未見 Anthropic 對此個案的回應
+  - 另查 GitHub：[#81658](https://github.com/anthropics/claude-code/issues/81658) 回報 Cowork 與對話自 07-26 起消失，仍未解決，與 04-30 個案是否同源未載
   - 查無 Anthropic 針對此個案的官方回應。2026-11-21 複查：支援中心僅載一般原因（登入信箱不同、搜尋範圍限於各 project 內、保留期限到期刪除，見 [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects)），未見對此消失個案的回應
   - 同類報告續見於 2026-06-30（The Register）與 07-14（Anthropic 稱該次為 HIPAA 設定調整、並未刪除對話）；媒體調查推論多為桌面版同步前靜默當機，屬第三方推論；09-20 複查另有獨立報導一致。
   - 2026-10-24 再複查：[說明中心「如何復原已刪除的對話」](https://support.claude.com/en/articles/9519177-how-can-i-recover-a-deleted-conversation)只談封存／共用專案與權限造成的「看似消失」，未提無故消失或同步前當機，04-30 個案仍無官方逐案說明。
@@ -416,6 +418,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - CHANGELOG v2.1.271 修正 VS Code 在對應磁碟機與 SUBST 磁碟機上的對話歷史；issue 仍 open，UNC 根路徑仍有使用者回報（2026-12-25 查證）
 - 🔎 **查無官方**（標 2026-08-09｜查 Linux 沙箱、隱性故障｜複 2027-01-22）｜**Claude Cowork Linux 沙箱啟動失敗**（2026-05-07 指控）：
   - 多台電腦重裝後沙箱仍無法啟動，狀態頁正常，疑帳號層級隱性故障，無官方回應
+  - 2026-12-25 複查 GitHub：相近的 [#87277](https://github.com/anthropics/claude-code/issues/87277)、[#78511](https://github.com/anthropics/claude-code/issues/78511) 都以不處理關閉，原因指向 vhost 與 virtiofsd，沒有提到帳號層級
   - 2026-11-21 複查：官方 [Claude Desktop on Linux (beta)](https://code.claude.com/docs/en/desktop-linux) 載有 Cowork 啟動需求（KVM、vhost 等），但未提此故障
   - 社群診斷同類失敗（`cowork-vm-service.js` 未啟動、`.sock` 不存在）根因為服務未自動喚起並有手動 workaround，非官方確認；07-07 擴展至行動/網頁版後是否延伸待觀察。
   - 2026-10-24 再複查：[說明中心沙箱文章](https://support.claude.com/en/articles/14479288)只述 macOS 與 Windows 本機虛擬機，未載 Linux 支援或本案診斷，查無官方。

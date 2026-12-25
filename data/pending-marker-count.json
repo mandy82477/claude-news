@@ -1,7 +1,7 @@
 {
-  "count": 323,
+  "count": 302,
   "updated": "2026-12-25",
-  "note": "2026-12-25 主編授權上網查證結案約 30 筆（官方公告、changelog、GitHub issue、狀態頁），另由記者依查證結果結案數筆；逐筆對過移除的行",
+  "note": "2026-12-25 獨立複核結案 Cowork 1 筆、延後項再查結案 19 筆、回掃結案 11-30 收盤價 1 筆；逐筆依據見 wiki/log.md 同日第三則 Query",
   "fingerprints": [
     {
       "key": "entities/andrej-karpathy::2026-11-29::pre-training 團隊、nacionale",
@@ -252,10 +252,6 @@
       "label": "entities/opencode（標 2026-10-19｜查 [[entities/opencode]]、帳戶餘額歸零）"
     },
     {
-      "key": "entities/opus-4-7::2026-08-26::2604.24827、incompressible knowledge probes",
-      "label": "entities/opus-4-7（標 2026-08-26｜查 2604.24827、Incompressible Knowledge Probes）"
-    },
-    {
       "key": "entities/opus-5::2026-09-15::opus 5.2、秘密試行",
       "label": "entities/opus-5（標 2026-09-15｜查 Opus 5.2、秘密試行）"
     },
@@ -318,14 +314,6 @@
     {
       "key": "entities/tom-brown::2026-10-09::woke、另一位共同創辦人",
       "label": "entities/tom-brown（標 2026-10-09｜查 woke、另一位共同創辦人）"
-    },
-    {
-      "key": "topics/ai-agent-safety-archive::2026-08-10::phoenix security、cwe-78、命令注入",
-      "label": "topics/ai-agent-safety-archive（標 2026-08-10｜查 Phoenix Security、CWE-78、命令注入）"
-    },
-    {
-      "key": "topics/ai-agent-safety-archive::2026-08-10::加密推理簽章、thinking signature",
-      "label": "topics/ai-agent-safety-archive（標 2026-08-10｜查 加密推理簽章、thinking signature）"
     },
     {
       "key": "topics/ai-agent-safety-cyber::2026-12-03::bloomberg.com、codebase",
@@ -456,10 +444,6 @@
       "label": "topics/ai-agent-safety-injection-defense（標 2026-10-11｜查 Hijack AWS、Cloud Credentials）"
     },
     {
-      "key": "topics/ai-agent-safety-injection-defense::2026-10-06::github copilot cli、encrypted prompt injection",
-      "label": "topics/ai-agent-safety-injection-defense（標 2026-10-06｜查 GitHub Copilot CLI、encrypted prompt injection）"
-    },
-    {
       "key": "topics/ai-agent-safety-product-vulns::2026-12-24::samuel marks、claudish、shadow company",
       "label": "topics/ai-agent-safety-product-vulns（標 2026-12-24｜查 Samuel Marks、Claudish、shadow company）"
     },
@@ -484,10 +468,6 @@
       "label": "topics/ai-agent-safety-product-vulns（標 2026-12-20｜查 BleepingComputer、PowerShell malware）"
     },
     {
-      "key": "topics/ai-agent-safety-product-vulns::2026-12-09::dark reading、cowork sandbox",
-      "label": "topics/ai-agent-safety-product-vulns（標 2026-12-09｜查 Dark Reading、Cowork sandbox）"
-    },
-    {
       "key": "topics/ai-agent-safety-product-vulns::2026-12-04::gtig、claude code backdoor",
       "label": "topics/ai-agent-safety-product-vulns（標 2026-12-04｜查 GTIG、Claude Code backdoor）"
     },
@@ -510,18 +490,6 @@
     {
       "key": "topics/ai-agent-safety-product-vulns::2026-11-09::dark reading、linux orgs",
       "label": "topics/ai-agent-safety-product-vulns（標 2026-11-09｜查 Dark Reading、Linux Orgs）"
-    },
-    {
-      "key": "topics/ai-agent-safety-product-vulns::2026-11-06::claude dispatch、the register",
-      "label": "topics/ai-agent-safety-product-vulns（標 2026-11-06｜查 Claude Dispatch、The Register）"
-    },
-    {
-      "key": "topics/ai-agent-safety-product-vulns::2026-11-05::dispatch、跨企業邊界",
-      "label": "topics/ai-agent-safety-product-vulns（標 2026-11-05｜查 Dispatch、跨企業邊界）"
-    },
-    {
-      "key": "topics/ai-agent-safety-product-vulns::2026-11-05::postman、codex",
-      "label": "topics/ai-agent-safety-product-vulns（標 2026-11-05｜查 Postman、Codex）"
     },
     {
       "key": "topics/ai-agent-safety-product-vulns::2026-10-30::2.1.313、ssh backdoor",
@@ -592,10 +560,6 @@
       "label": "topics/ai-agent-safety-prompt-injection（標 2026-11-17｜查 Hijack、Corporate）"
     },
     {
-      "key": "topics/ai-agent-safety-prompt-injection::2026-11-02::homeland411、malicious rules",
-      "label": "topics/ai-agent-safety-prompt-injection（標 2026-11-02｜查 Homeland411、malicious rules）"
-    },
-    {
       "key": "topics/ai-agent-safety-prompt-injection::2026-10-26::downloads、codex",
       "label": "topics/ai-agent-safety-prompt-injection（標 2026-10-26｜查 Downloads、Codex）"
     },
@@ -638,10 +602,6 @@
     {
       "key": "topics/anthropic-government-policy-archive::2026-07-26::india today、矽谷對中國 ai 模型",
       "label": "topics/anthropic-government-policy-archive（標 2026-07-26｜查 India Today、矽谷對中國 AI 模型）"
-    },
-    {
-      "key": "topics/anthropic-government-policy::2026-11-01::edgar、long-term benefit trust、dual-class",
-      "label": "topics/anthropic-government-policy（標 2026-11-01｜查 EDGAR、Long-Term Benefit Trust、dual-class）"
     },
     {
       "key": "topics/anthropic-government-policy::2026-09-25::aisi、withhold models",
@@ -710,10 +670,6 @@
     {
       "key": "topics/anthropic-government-policy::2026-08-10::mike rounds、五角大廈簡報",
       "label": "topics/anthropic-government-policy（標 2026-08-10｜查 Mike Rounds、五角大廈簡報）"
-    },
-    {
-      "key": "topics/anthropic-ipo::2026-12-25::nasdaq-100、marketwatch",
-      "label": "topics/anthropic-ipo（標 2026-12-25｜查 Nasdaq-100、MarketWatch）"
     },
     {
       "key": "topics/anthropic-ipo::2026-11-01::edgar、anthropic s-1",
@@ -814,10 +770,6 @@
     {
       "key": "topics/code-quality-decline::2026-11-22::default effort、--effort、effort level",
       "label": "topics/code-quality-decline（標 2026-11-22｜查 default effort、--effort、effort level）"
-    },
-    {
-      "key": "topics/coding-workflow-guide::2026-11-03::binance、偽裝面試",
-      "label": "topics/coding-workflow-guide（標 2026-11-03｜查 Binance、偽裝面試）"
     },
     {
       "key": "topics/community-integrations::2026-08-10::auto-undo、rollback",
@@ -1040,14 +992,6 @@
       "label": "topics/market-signals-ipo（標 2026-12-12｜查 CoreWeave、納入權重）"
     },
     {
-      "key": "topics/market-signals-ipo::2026-11-30::above $100、surges 16%",
-      "label": "topics/market-signals-ipo（標 2026-11-30｜查 above $100、Surges 16%）"
-    },
-    {
-      "key": "topics/market-signals-ipo::2026-12-04::nasdaq-100、納入權重",
-      "label": "topics/market-signals-ipo（標 2026-12-04｜查 Nasdaq-100、納入權重）"
-    },
-    {
       "key": "topics/market-signals-ipo::2026-11-25::垃圾等級、junk-rated",
       "label": "topics/market-signals-ipo（標 2026-11-25｜查 垃圾等級、junk-rated）"
     },
@@ -1120,16 +1064,8 @@
       "label": "topics/market-signals-legal（標 2026-12-16｜查 halt frontier AI development、other labs）"
     },
     {
-      "key": "topics/market-signals-legal::2026-12-10::cftc、carahsoft",
-      "label": "topics/market-signals-legal（標 2026-12-10｜查 CFTC、Carahsoft）"
-    },
-    {
       "key": "topics/market-signals-legal::2026-12-09::cryptanalysis、usage policy",
       "label": "topics/market-signals-legal（標 2026-12-09｜查 cryptanalysis、Usage Policy）"
-    },
-    {
-      "key": "topics/market-signals-legal::2026-12-07::bloomsbury、著作權和解",
-      "label": "topics/market-signals-legal（標 2026-12-07｜查 Bloomsbury、著作權和解）"
     },
     {
       "key": "topics/market-signals-legal::2026-12-04::agent 逃逸、歐盟調查",
@@ -1150,18 +1086,6 @@
     {
       "key": "topics/market-signals-legal::2026-10-28::加州州長、法院封鎖",
       "label": "topics/market-signals-legal（標 2026-10-28｜查 加州州長、法院封鎖）"
-    },
-    {
-      "key": "topics/market-signals-legal::2026-10-22::reservoir、suno",
-      "label": "topics/market-signals-legal（標 2026-10-22｜查 Reservoir、Suno）"
-    },
-    {
-      "key": "topics/market-signals-legal::2026-10-21::sole-source award、fedscoop",
-      "label": "topics/market-signals-legal（標 2026-10-21｜查 sole-source award、FedScoop）"
-    },
-    {
-      "key": "topics/market-signals-legal::2026-10-19::50 人以上死亡、10 億美元損害",
-      "label": "topics/market-signals-legal（標 2026-10-19｜查 50 人以上死亡、10 億美元損害）"
     },
     {
       "key": "topics/market-signals-legal::2026-10-16::美國參議院、參議院幕僚",
@@ -1240,10 +1164,6 @@
       "label": "topics/rsi-company-disclosures（標 2026-09-21｜查 stress-test、OpenAI Anthropic deal）"
     },
     {
-      "key": "topics/rsi-warnings-reactions::2026-10-05::jacob coxon、危言聳聽",
-      "label": "topics/rsi-warnings-reactions（標 2026-10-05｜查 Jacob Coxon、危言聳聽）"
-    },
-    {
       "key": "topics/rsi-warnings-reactions::2026-10-10::jacob coxon、間諜滲透",
       "label": "topics/rsi-warnings-reactions（標 2026-10-10｜查 Jacob Coxon、間諜滲透）"
     },
@@ -1282,10 +1202,6 @@
     {
       "key": "topics/rsi-warnings-reactions::2026-11-27::plato、tyranny",
       "label": "topics/rsi-warnings-reactions（標 2026-11-27｜查 Plato、tyranny）"
-    },
-    {
-      "key": "topics/rsi-warnings-reactions::2026-10-05::nyc ai safety hearing、jacob coxon testimony、gop senator alarmist",
-      "label": "topics/rsi-warnings-reactions（標 2026-10-05｜查 NYC AI safety hearing、Jacob Coxon testimony、GOP senator alarmist）"
     },
     {
       "key": "topics/rsi-warnings-reactions::2026-09-27::triblive、doomers freakout",

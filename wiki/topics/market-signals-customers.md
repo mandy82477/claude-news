@@ -156,8 +156,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-12-19 再查：創辦人已具名 Cody Tranbarger（見 [[topics/anthropic-partnerships-compute]]，WBUR、Techstrong 檢索摘要同）；交易金額與條款媒體亦未報，[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）亦未載。
   - 2026-11-14 讀 [官方文章](https://www.anthropic.com/research/early-progress-drug-development)：載明已收購 Mithril（一人公司，研發兩種罕見肌肉萎縮症療法），未載日期、價格、條款。
   - 創辦人已具名為 Cody Tranbarger（用 Claude 整理合約、後勤與 11 間外部實驗室實驗，現於 Anthropic 繼續研究），「匿名創辦人」前提不成立。
-- 🔎 **查無官方**（標 2026-10-24｜查 Schwab、小型顧問｜複 2027-01-22）｜**Anthropic 是否降低企業方案 20 席下限、Schwab 額度 11-30 到期後如何安排是否經官方說明**：RIABiz 報導僅標題可用；Anthropic 官方站無相關貼文（2026-11-22 查）。
-  - 2026-12-25 再查（搜尋摘要）：未見額度延長或降低席位的公告；媒體稱 Anthropic 資產與財富管理主管 Peter Nolan 表示無意取消 20 席下限。
+- **企業方案 20 席下限沒有降低**：官方[說明中心](https://support.claude.com/en/articles/13393991-purchase-and-manage-seats-on-enterprise-plans)仍載企業方案最少 20 席（2026-12-25 查證）。
+  - 媒體稱 Anthropic 資產與財富管理主管 Peter Nolan 表示無意取消 20 席下限。
+- 🔎 **查無官方**（標 2026-10-24｜查 Schwab、小型顧問｜複 2027-01-22）｜**Schwab 額度 11-30 到期後如何安排是否經官方說明**：未見 Schwab 公告延長或終止。
+  - 2026-12-25 查 Schwab 新聞室與顧問服務頁，均未提到延長；目前只有 InvestmentNews 的報導。
   - 2026-11-08 查證（[InvestmentNews](https://www.investmentnews.com/transformation/schwab-offers-4800-credit-to-cover-claude-enterprise-seat-cost-for-rias/268779)）：**更正前提——20 席是 Anthropic 企業方案的最低席位，不是 Schwab 追加的門檻**。
     - Schwab 的角色是提供 4,800 美元額度（等於 20 席一年 $20／席／月），僅限新簽企業方案者，11 月 30 日止（原文 available through Nov. 30）；token 用量費另計。
     - 約 1.1 萬家、佔近 1.7 萬家 RIA 的小型事務所常不足 20 位顧問。生效日期、降席位計畫、Orion 是否跟進：報導均未載。

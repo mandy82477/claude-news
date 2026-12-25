@@ -11,7 +11,7 @@ parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 42
+inbound_links: 43
 attribution_count: 21
 attribution_last: "2026-12-24"
 top_source: "google-news"
@@ -185,6 +185,7 @@ Fable 5、5.1、5.2 三代共用同一套前置安全分類器。請求被判為
 - **可信度評估**：官方一手來源＋The Guardian 具名引述，另有十餘家媒體獨立跟進，訊號強度高；NSA 考慮限制的具體內容僅 The Guardian 單一轉述，未見官方證實
 - ❓ **待查證**（標 2026-12-09｜查 National Security Agency、cyber safeguards｜複 2027-01-08｜訊 2026-12-14）｜**NSA 是否正式限制 AI 協助的密碼學研究**：未見正式規定
   - 媒體稱（Reuters 12-06，引兩名匿名人士）NSA 考慮安全許可、限制商用等作法，並已請 Google、OpenAI、Anthropic 暫停相關研究。
+  - NSA、ONCD、CISA 有一份[聯合聲明](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)談近期密碼學進展；原頁讀不到（403），搜尋摘要未見限制研究的內容（2026-12-25 查）。
   - NSA 發言人對 [Scripps News](https://www.scrippsnews.com/science-and-tech/artificial-intelligence/nsa-says-it-isnt-slowing-ai-after-reports-it-asked-labs-to-pause-code-breaking-research) 否認拖慢 AI，未答是否要求暫停（2026-12-25 查證）。
 - **審核與申訴**：官方 [changelog](https://claude.com/changelog/cyber-safeguards-cryptanalysis) 未載審核或申訴流程，誤擋在 Claude Code 用 `/feedback` 回報；適用 Opus 5.5、Fable 5.2、Mythos 5.2（2026-12-25 查證）
 - **外界反應**：Scientific American（12-11）稱科學家反駁，長期禁止用 AI 做破解加密研究風險反而更高；Business Insider（12-12）稱逾 200 名學界與業界人士連署抗議。論點與連署見下。

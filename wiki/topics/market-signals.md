@@ -37,10 +37,10 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
 > **最新判讀**（2026-12-24）
-> - **ANT 在納入 Nasdaq-100 後的賣壓之後單日大漲 10%（交易日未載），Michael Burry 稱放空時機「正在接近」**：判讀見 [[topics/market-signals-ipo]]「各線後續」，事實見 [[topics/anthropic-ipo#掛牌後股價大事]]。
+> - **ANT 在納入 Nasdaq-100 後的賣壓之後，12-23 單日漲 10.9%，Michael Burry 稱放空時機「正在接近」**：判讀見 [[topics/market-signals-ipo]]「各線後續」，事實見 [[topics/anthropic-ipo#掛牌後股價大事]]。
 >
 > 前一輪（2026-12-23）：
-> - **12-21 納入 Nasdaq-100 當天，ANT 出現上市以來最大單日跌幅、終止六連漲，隔天賣壓未歇**：Bloomberg 兩則都沒有跌幅數字（見 [[topics/market-signals-ipo]]）。
+> - **Bloomberg 稱 12-21 納入 Nasdaq-100 當天是 ANT 上市以來最大單日跌幅，隔天賣壓未歇**：依收盤價 12-21 跌 4.2%、12-22 跌 7.2%，與「最大」對不上（見 [[topics/market-signals-ipo]]）。
 
 ---
 
@@ -104,7 +104,7 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 
 ### Anthropic 本體（NASDAQ: ANT）
 
-- **現在方向**：⚖️ 兩面，12-21 創上市以來最大單日跌幅，12-24 日報載單日大漲 10%（交易日與收盤價未載），分析師轉談 2027 年續漲路徑、Michael Burry 稱放空時機「正在接近」；Claude 5.6 起 structured outputs 失敗仍計費、格式正確保證被拿掉；12-16 州政府提告叫停開發仍未有下一步
+- **現在方向**：⚖️ 兩面，12-21、12-22 兩日跌 11.1%，12-23 漲 10.9%（收盤價見 [[topics/anthropic-ipo]]），分析師轉談 2027 年續漲路徑、Michael Burry 稱放空時機「正在接近」；Claude 5.6 起 structured outputs 失敗仍計費、格式正確保證被拿掉；12-16 州政府提告叫停開發仍未有下一步
 - **下一個催化劑**：Anthropic 是否回應 structured outputs 失敗率與計費爭議；州政府提告的州別與法律依據是否揭露、三大信評是否正式評等
 - **掛牌以來**：定價與首日在 [[topics/anthropic-ipo#定價與首日結果]]，之後的股價大事與最新收盤價在 [[topics/anthropic-ipo#掛牌後股價大事]]，逐則判讀在 [[topics/market-signals-ipo]]。
 
@@ -158,7 +158,7 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 
 | 你想知道 | 去哪頁 | 最新一則 |
 |---|---|---|
-| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-24 各線後續：ANT 單日大漲 10%（交易日未載），Burry 稱放空時機「正在接近」 |
+| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-24 各線後續：ANT 12-23 單日漲 10.9%，Burry 稱放空時機「正在接近」 |
 | 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-16 Anthropic 官方：METR 已嵌入公司內部，呼籲 2027 年前立法強制全產業跟進 |
 | 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-16 Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚 |
 | 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-24 NotebookCheck／Hacker News：Claude 5.6 起 structured outputs 失敗仍計費 |

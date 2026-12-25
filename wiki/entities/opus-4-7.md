@@ -16,9 +16,9 @@ inbound_links: 11
 attribution_count: 5
 attribution_last: "2026-08-27"
 top_source: "google-news"
-pending_count: 1
+pending_count: 0
 pending_overdue: 0
-pending_next_review: "2027-01-22"
+pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
 signal: "休眠"
@@ -56,7 +56,7 @@ Opus 4.7 於 2026-04-24 發布，2026-05-28 由 [[entities/opus-4-8|Opus 4.8]] �
 
 ## 爭議
 
-> 🔎 **查無官方**（標 2026-08-26｜查 2604.24827、Incompressible Knowledge Probes｜複 2027-01-22）｜**Opus 4.7 參數規模：論文未給、官方不公布**：
+> **Opus 4.7 參數規模：論文未給、官方未載**（已查[發布頁](https://www.anthropic.com/news/claude-opus-4-7)、[模型總覽](https://platform.claude.com/docs/en/about-claude/models/overview)與論文 v2，2026-12-25 查證）：
 > 已取得 arxiv 2604.24827v2（2026-07-05，Bojie Li〈Incompressible Knowledge Probes: Estimating Black-Box LLM Parameter Counts via Factual Capacity〉，Pine AI）全文查證：（2026-11-28 複查：anthropic.com/news/claude-opus-4-7 發布頁仍未載參數規模；arxiv 本輪無法連線；2026-11-29 本機複查 arXiv 最新仍為 v2〔2026-07-05〕；2026-12-25 複查論文仍為 v2、官方模型總覽未列參數量，結論不變）
 > - 論文**確實涵蓋 Anthropic 模型**，但 Figure 1 的前沿模型估算列的是 **Claude Opus 4.6 約 1.6T、Sonnet 4.6 約 766B、Haiku 4.5 約 28B**，**未給 Opus 4.7 的參數估算**
 > - 本頁原記的「4T」與「Opus 4.6 = 5.3T」在 v2 全文中均查無出處，且 4T > 1.6T，「降規」推論的算式本身也不成立——原數字疑為早期轉述失真，已停止當作事實陳述

@@ -101,7 +101,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 2026-10-06 | 🏢 | OpenAI、Anthropic 向澳洲政府表態支持強制性 AI 資安漏洞揭露法規（Reuters／Quartz） | 延續既有澳洲監管互動（07-13 著作權遊說、10-01 opt-out），首見資安漏洞揭露法規立場，僅標題可用；同日另否認 agent 入侵澳洲政府網站，詳見 [[topics/ai-agent-safety]] |
 | 2026-10-05 | 🏛️ | BBC：五角大廈證實列入黑名單後已停用 Anthropic AI 工具 | 與 09-26 DefenseScoop 查證約 90% 已遷出同方向；具體時間點、是否達 100% 均未見報導，僅標題可用，詳見「## 現在有哪幾條線在動」第 4 列、「## 三個戰場」🪖 軍事合約段落 |
 | 2026-10-05 | 🌐 | AWS ML Blog：Opus 5.5、Sonnet 5.5 在 Bedrock GovCloud（US）持 FedRAMP Class D；Sonnet 5 另持 DoD IL4／IL5（已查證 2026-10-07） | 授權≠採購：IL4／IL5 資格仍有效，與同日 BBC 稱國防部已停用並存；詳見「## 三個戰場」🪖 軍事合約段落 |
-| 2026-10-05 | 🏛️ | 紐約市 AI 安全聽證會，Google、Meta、OpenAI、Anthropic 出席作證（NY Post／axios／Fox News／qz.com） | Coxon 重申警告「極度魯莽」；共和黨參議員批評說法見 [[topics/rsi-warnings-reactions]] 懸置標記；未入下表，詳見 [[topics/rsi-warnings-reactions]] |
+| 2026-10-05 | 🏛️ | 紐約市 AI 安全聽證會，Google、Meta、OpenAI、Anthropic 出席作證（NY Post／axios／Fox News／qz.com） | Coxon 重申警告「極度魯莽」；共和黨參議員的批評出自同日信件，見 [[topics/rsi-warnings-reactions]]；未入下表，詳見 [[topics/rsi-warnings-reactions]] |
 | 2026-10-04 | 🌐 | DW（經 Hacker News）：Anthropic 09 月威脅情報報告案例補充——俄羅斯特工疑似在中非共和國班基利用 Claude 散布親俄不實資訊 | 延續 09-11 威脅情報報告「影響行動」危害領域，首見具體國家案例；監控反對派政治人物等細節均未見完整報導，詳見「## 時序」09-11 |
 | 2026-10-04 | 🌐 | 조선일보（經 Google News）：中國境內存在規避封鎖使用 Claude 的黑市交易 | 延續 08-13 VPN 繞過、08-23 灰色市場轉售 API token 報導，第三則第三方媒體確認；具體交易形式、規模與是否為同一市場均未見報導，詳見「## 現在有哪幾條線在動」第 1 列、「三個戰場」出口管制段落 |
 | 2026-10-02 | 🏢 | 南華早報：Anthropic 近期收緊 VPN 存取限制，部分香港用戶原可用連線方式受影響（經 Google News） | 延續既有「香港與中國大陸不在許可存取區」線，首見 VPN 存取面的收緊動作；具體技術手段與收緊範圍均未見報導，僅標題可用，詳見「## 現在有哪幾條線在動」第 1 列、「## 政府動作對你的產品做了什麼」第 1 項 |

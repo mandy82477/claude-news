@@ -191,9 +191,9 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **核心主張（僅標題可用）**：報導稱 Anthropic 揭露一項先前未公開的衡量指標，呼應上月 Amodei 提出的「AI 自我改良速限」主張，指標內容見下
 - **與既有敘事的關係**：承 11-30 Amodei「速限」構想（見 [[topics/rsi-warnings-reactions#技術彙整]]）；暫不併入上方「自我改進量化指標」表，待指標內容公開後再評估
 - **可信度評估**：單一來源、互動 0、原料無可讀內文，僅標題可用，訊號強度低
-- **指標是預訓練 loss 曲線**：官方文由 Jared Kaplan 執筆，loss 約 0.22–0.32（[Measuring capabilities](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)，2026-12-04；2026-12-25 查證）
+- **指標應為預訓練 loss 曲線（依搜尋摘要判定）**：官方文由 Jared Kaplan 執筆，圖上 loss 由 Claude 1 的 0.313 降到 Fable 5.2 的 0.237，最新內部模型 0.225（[Measuring capabilities](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)，2026-12-04；2026-12-25 查證）
   - Claude 3.5／3.6／3.7 Sonnet 的 loss 幾乎相同，AECI 卻是 130／133／140；官方主張只看 loss 不足以判斷步調，也不能與 OpenAI 的數字互比。
-  - Fast Company 原文讀不到，「報導所指即此指標」依搜尋摘要判定。
+  - Fast Company 原文讀不到（403）；搜尋摘要稱該文談的就是預訓練 loss 曲線。
 
 ### Anthropic 延後下一個模型的預訓練至少六週（2026-11-30 新增，2026-12-13 更正）
 

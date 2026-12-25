@@ -11,13 +11,13 @@ parent: null
 children: "['topics/anthropic-government-policy-archive']"
 page_role: "hub"
 days_since_news_subtree: 3
-inbound_links: 177
+inbound_links: 178
 attribution_count: 238
 attribution_last: "2026-12-22"
 top_source: "google-news"
-pending_count: 18
+pending_count: 17
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2026-12-27"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -62,7 +62,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 文字輸出帶隱形浮水印（08-11 上線，法源為歐盟 AI Act 透明度規範；最後動態 10-31） | 進行中 | 會：所有新產生的文字在模型層加浮水印，隨複製貼上而走，輕度編輯多半移除不掉，逐字重寫才會 | 無時程（11-03 擴大至 Mythos 5、Opus 4.7／4.6、Sonnet 4.6 一事只見寄給客戶的信與單一來源，官方未公開頁面；11-07 官方說明中心新增標記機制說明頁） | 官方一手；擴大範圍另見 Pasquale Pillitteri（單一來源，官方未提） |
 | 三項承諾落實：高風險請求換模型（06-30 官方公告 Defense in Depth；最後動態 09-26 官方查證） | 進行中 | 會：Fable 5／5.1 的高風險 cybersecurity 請求改由 Opus 4.8 執行，被擋會收到通知；官方明認日常 coding 較常被誤攔（09-26 查證，詳見產品節第 3 項） | 無時程 | 官方一手 |
 | 四州訴請法院叫停「高風險」AI 模型（12-16 Axios 稱多州提告；12-18 CBS、12-19 Forbes 稱 4 州，州名待查；最後動態 12-19） | 觀察 | 不會（目前）：只見起訴報導，未見法院裁定或禁令 | 無時程（未見開庭或聽證排程報導） | 媒體，皆僅標題（[Axios](https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5)／[CBS](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5)／[Forbes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5)） |
-| CFTC 繞過公開競標、單一來源採購 Claude for Government（12-10 SAM.gov 意向書；最後動態 12-10） | 提案 | 不會：採購對象是 CFTC 內部使用，不改變一般用戶可用的 Claude | 無時程（意向書未載契約簽署日或異議期限） | Hacker News／Fedscoop |
+| CFTC 單一來源採購 Claude for Government（12-04 已簽；已撥 15 萬、上限 945 萬美元；最後動態 12-10） | 進行中 | 不會：採購對象是 CFTC 內部使用，不改變一般用戶可用的 Claude | 無時程（未見廠商異議；見 [[topics/market-signals-legal]]） | USAspending（12-25 查證）／Fedscoop |
 | 眾議院兩黨議員提出 TRACE Act（H.R. 11301，12-09；平台須向下載、上傳「受管制模型」者收登記資料；最後動態 12-09） | 提案 | 不會（目前）：只是提案、未表決，管制對象是受關注外國實體開發的模型，不含 Claude；通過後一年內才訂門檻與生效 | 無時程（已交委員會，未排表決） | 眾議員新聞稿與法案文字（12-12 讀原文） |
 | 中國線（08-31 設條件；09-11～09-22 蒸餾／追蹤爭議；10-13 官方蒸餾防禦研究；11-13 稱收緊存取規則；最後動態 11-13） | 觀察 | 不會：改變的是 Anthropic 與中國的關係，不改變你的存取條件；香港見「香港與中國大陸不在許可存取區」列 | 無時程 | 混合（見表下，阿里巴巴蒸餾指控已於 09-20 查證確認官方數字並結案） |
 | 美國 FTC 對 Anthropic、OpenAI 等 AI 公司的產品風險調查（09-30 開啟；10-15 媒體稱已發出傳票、進入取證程序；最後動態 10-15） | 觀察 | 不會（目前）：媒體稱傳票要求提交資料，尚未見具體產品限制或執法行動 | 無時程（傳票回覆期限與後續程序未見報導） | 跨媒體（CBS News／The Hill；09-30 開啟階段另見 Reuters／CNBC／New York Post） |
@@ -78,17 +78,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### S-1 揭露的安全風險：條文與治理
 
-S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表來源層級逐列標明；2026-11-15 已對 [S-1/A 第 2 次修訂](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)（11-10 提交）核對風險條文與 RSP 段落，治理與「規則變弱」兩列仍只有媒體轉述。
+S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表來源層級逐列標明；2026-11-15 已對 [S-1/A 第 2 次修訂](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)（11-10 提交）核對風險條文與 RSP 段落，治理一列依 11-25 的 SEC 8-K 附件核對；「規則變弱」一列仍只有媒體轉述。
 
 | 面向 | S-1 寫了什麼（來源層級） | 誰能叫停／治理機制 | 與既有承諾對照 |
 |---|---|---|---|
 | 風險條文（勒索、自我意識、終結人類） | 10-26 公開版 S-1 提交（官方一手）；Ars Technica 轉述用語為「勒索」「產生自我意識」「終結人類」；CNN／WaPo 稱近 100 頁風險清單；Fortune 稱 69,800 字（僅標題） | 條文本身不構成叫停機制 | 與 SB 53「災難性風險」定義是否同用語，未見報導；見 [[topics/anthropic-commitments]] |
 | 停止權（誰能封殺風險模型） | Anthropic 致信加州州長 Newsom（10-15），建議法院可聲請暫停高風險模型，屬建議而非法案（Politico 首報，11-14 查證） | 法院，而非政府單方；自提聯邦法案門檻為 50 人死亡或 10 億美元損害 | 門檻與 SB 53 一致，見本頁「Anthropic 自提 AI 安全法案」 |
-| 創辦人離開後的治理 | Reuters（10-27，僅摘要）稱已規劃創辦團隊卸任後監督強大 AI 使用的機制；08-18 另傳創辦人保留超級投票權，11-01 WSJ 稱雙重股權讓創辦人仍握控制權（僅標題） | 長期利益信託（LTBT）董事會，成員有選任部分董事的權力；10-22 Stubbs 加入 | 治理條文未核對；LTBT 成員見 [[entities/christopher-stubbs]] |
+| 創辦人離開後的治理 | Reuters（10-27，僅摘要）稱已規劃創辦團隊卸任後監督強大 AI 使用的機制；08-18 另傳創辦人保留超級投票權，11-01 WSJ 稱雙重股權讓創辦人仍握控制權（僅標題） | 長期利益信託（LTBT）可選出過半董事；創辦人的公司握一般表決權 50.1%（公司章程） | 條文見下方；LTBT 成員見 [[entities/christopher-stubbs]] |
 | 「安全規則變弱」質疑 | Quartz 提出質疑（僅標題，本站尚未查到原報導） | 無具名機構 | 具體指哪條規則未載，無從與承諾對照 |
 
-- ❓ **待查證**（標 2026-11-01｜查 EDGAR、Long-Term Benefit Trust、dual-class｜複 2027-01-08）｜**S-1 的長期利益信託治理條文**：條文尚未對 S-1/A 原文核對；Computerworld、Quartz 兩則原報導仍未找到。
-  - 2026-12-25 查本站日報至 12-24：Reuters 那則是 [10-27 的報導](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjdLMFpXUmh5WjlTQUxaOExSbmM0bTV2bGRRY05iSnNfT1BnZ3l6OWFON2hYMlh0MnNyeDV3c2NGN2dHUl9xbVo0SHJzdkFHUWFfNHdNU2g0RktoYnZPdXc4ZEcxNW5SRzU3Njg4VzhscE14ODk3T0tONHBSYnFMNk5IYXdvSDktY2FNZDR2Tnd0dG82NHBuQUV0d3lVWVBoYkpNM1dwcjJCVDRseTVwQkxZWEpFNkhHOUFTRA?oc=5)，只有摘要，機制細節未載；SEC 原文本次未重查。
+- **長期利益信託與創辦人控制權的條文**：讀的是生效的[公司章程](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/exhibit31-closing8xk.htm)與[股東協議](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/exhibit101-closing8xk.htm)，11-25 隨 8-K 提交，不是 S-1 內文（2026-12-25 查證）
+  - 信託持有唯一一股 T 類股，可選出剛好過半的董事；其中一席須經提名委員會同意或 E 類股表決。
+  - 創辦人的公司持有唯一一股 F 類股，占一般表決權 50.1%，但不含信託選的那些董事席次。A 類股每股一票。
+  - 創辦人控制權何時結束：該公司合格成員少於三人、連續 90 天後，再過 450 天；或 F 類股已不存在。
+  - 信託的權力可以被收回。一條路是全體董事八成同意，加上 T 類股持有人同意。
+  - 另一條路是 F 類、E 類股同意，加上 A 類過半投票；創辦人控制權結束後，改為 A 類流通股 85% 同意。
+  - 公司清算，或移轉高能力模型控制權之前，至少五天前要通知信託。
+  - Computerworld、Quartz 兩則原報導仍未找到。
   - 11-15 已核對 S-1/A 第 2 次修訂的風險條文（原文列出「resist shutdown」「behavior resembling blackmail」等行為風險）與 RSP 門檻段落。
 
 ### 誰在動這幾條線
@@ -151,6 +157,7 @@ S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表�
 - **白宮要求 AI 公司比照通報類似「非預期行為」事故**：Axios 獨家報導，起因為 Anthropic 測試用 agent 誤送費城警局假兇殺案線報（7/18，9/28 才查覺，10/7 才通報）與美國國務院 20 份假簽證申請；Axios 稱適用所有 AI 公司，生效時程與罰則未載。事件技術面見 [[topics/ai-eval-boundary-incidents#事件年表]]。
   - 🔎 **查無官方**（標 2026-10-10｜查 Axios、White House AI reporting、unintended model actions｜複 2027-01-22）：2026-10-24 查白宮官網與 Anthropic [官方貼文](https://www.anthropic.com/research/investigating-unintended-model-actions)，後者僅載已向白宮簡報、未提通報義務
     - 2026-12-25 再查，白宮聲明全文仍未見
+    - 媒體稱（[TNW](https://thenextweb.com/news/super-intelligence-force-charter-first-meeting-anthropic)）：10-15 通過的 Super Intelligence Force 章程只訂 120 天檢討，未定義何謂事故，也沒有通報期限與罰則
     - 2026-11-21 重查仍無白宮官方全文，Axios 10-09 獨家（〈Anthropic breaches spark White House AI reporting mandate〉）已確認存在，多家轉述一致稱未載強制手段或罰則
     - 簽證申請的數字媒體稱為 8 月 19 份、5 月 1 份且均未獲處理（與本條「20 份」合計吻合），費城假線報在本輪搜尋只見單一來源提及
     - 媒體稱（Axios 10-09 獨家，經 Digg、AI Weekly 轉述）：官員稱 AI 公司須通報並補救模型安全事故，期待立即通報、配合聯邦與州執法、補救損害，適用所有公司；未載強制手段或罰則
@@ -198,7 +205,8 @@ S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表�
 
 **與 SB 53 的重合（2026-10-19 查證）**
 - WebSearch 核對，「50 人死亡或 10 億美元損害」門檻與加州 SB 53（「災難性風險」法定定義，Anthropic 已公開背書）的門檻完全一致。
-- 未找到對應聯邦法案文本；Yahoo／Mashable 報導的「Anthropic 自提聯邦法案」是否援引 SB 53 定義、或為獨立新草案沿用同一數字，無法從現有報導確認。
+- 同一組門檻已寫進眾議院 H.R. 9925 FRONTIER Act（07-23 提出，2026-12-25 查證），但那不是 Anthropic 的草案，見 [[topics/market-signals-legal]]。
+- Anthropic 草案的文本仍未找到；Yahoo／Mashable 報導的「Anthropic 自提聯邦法案」是否援引 SB 53 定義、或為獨立新草案沿用同一數字，無法從現有報導確認。
 
 ### Anthropic 與立法／政治影響力
 
@@ -217,7 +225,7 @@ S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表�
 - 獻金比對只顯示金額分布，沒有任何報導指出影響了質詢立場。
 - **mutable.cc 部落格（12-22，經 HN，691 分）**：作者比較 AI 推理成本，主張 DeepSeek 等低價開源模型正壓縮 Anthropic 的獲利空間，推測這是 Anthropic 近來遊說政府管制「前沿」模型整體市場的動機之一；依據是成本對照與遊說時機的並陳，未附具體遊說文件或官方承認。
 
-🔎 **查無官方**（標 2026-12-12｜查 TRACE Act、Gottheimer、Moolenaar｜複 2026-12-26）｜**Anthropic 對 TRACE Act 的公開表態**：2026-12-12 查官網與公開貼文均未見 Anthropic 對該法案表態。
+🔎 **查無官方**（標 2026-12-12｜查 TRACE Act、Gottheimer、Moolenaar｜複 2027-01-22）｜**Anthropic 對 TRACE Act 的公開表態**：2026-12-25 查[官方新聞室](https://www.anthropic.com/news)至 12-21 貼文，未見表態。參議院[遊說申報](https://lda.gov/)到第三季也沒有提到此案，但法案 12-09 才提出，第四季申報 2027-01-20 才到期。
 
 ## 政府動作對你的產品做了什麼
 
@@ -420,15 +428,16 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 - **[🌐] The Guardian：澳洲綠黨議員批評此舉「拿我們的存續去賭」，籲政府立即加強 AI 管制**：具體管制訴求未見報導，僅標題可用，與上則同日並陳
 
 #### 2026-12-10
-- **[🏛️] Fedscoop（經 HN，12 分）：CFTC 於 SAM.gov 發意向書，擬經 Carahsoft 單一來源採購 Claude**：稱唯有 Claude 符合需求，天花板約 950 萬美元、基期一年＋四年選項，詳見「## 現在有哪幾條線在動」CFTC 採購線
+- **[🏛️] Fedscoop（經 HN，12 分）：CFTC 於 SAM.gov 發意向書，擬經 Carahsoft 單一來源採購 Claude**：稱唯有 Claude 符合需求，天花板約 950 萬美元、基期一年＋四年選項；**後續（12-25 查證）**：合約已於 12-04 簽訂，已撥 15 萬、上限 945 萬美元。詳見「## 現在有哪幾條線在動」CFTC 採購線
 
 #### 2026-12-09
 - **[🏛️] 眾議員 Josh Gottheimer（民）與 John Moolenaar（共和，中國問題特別委員會主席）提出 TRACE Act（媒體稱 H.R. 11301）**：平台須在使用者上傳、下載「受管制模型」前收登記資料，已交委員會未表決；[新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)、[法案文字](https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf)（2026-12-12 讀原文）。
 
 #### 2026-12-08
 - **[🏢🏛️] The San Francisco Standard：有人在 Claude 對話中發出威脅言論，Anthropic 將其個資提供給舊金山警方（SFPD）**：案例數與移交範圍見下；與 12-03 FBI／南韓警方通報案同屬安全通報案例系列
-  - **通報案例數**：媒體稱（[SF Standard](https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/)，僅讀到開頭）警方紀錄顯示今年至少九次（2026-12-25 查證）
-    - 移交範圍（二手轉述，原文付費牆）：姓名、email、電話、帳單地址；對話紀錄未交出，偵測方式 Anthropic 未說明。
+  - **通報案例數**：媒體稱（[SF Standard](https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/)）警方紀錄顯示今年至少九次，都是針對 Anthropic 或其員工的威脅；其中五次出自 Claude 對話或客服對話（2026-12-25 查證）
+    - 移交範圍：這五次都交出可識別身分的資料，各案不一，含姓名、email、電話或帳單地址。
+    - 員工在警方報告中稱，公司政策不允許交出對話紀錄，但可以描述內容；偵測方式 Anthropic 未說明。
   - 後續（12-13）：The Jerusalem Post 稱德州一名男子在 Claude 對話中威脅血洗猶太會堂，遭系統標記後被捕；本站只拿到標題，標記與通報流程未見。
   - ❓ **待查證**（標 2026-12-13｜查 Jerusalem Post、massacre threat｜複 2026-12-27）｜**標記機制與移交執法流程**：僅標題可用，Claude 如何標記此類威脅、是否自動通報執法或經人工審核後通報、後續起訴結果均未見報導
 - **[🏢🌐] IBTimes UK／Yahoo：獨立研究者比對 FEC 獻金紀錄，查出參院銀行委員會 12-03 質詢黃仁勳聽證會 19/23 名出席議員合計收過約 120 萬美元 Anthropic 相關政治獻金**：具體獻金分布與是否影響議員質詢立場均未見報導，兩獨立來源同日跟進
@@ -499,7 +508,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 - **[🌐] Politico：解析 Anthropic 遊說法案「10 億美元損害」門檻的設定理由**：與既有 10-19 門檻數字相同事實，未提供新數值或法案進度，詳見「線的細節」
 
 #### 2026-10-20
-- **[🏛️] FedScoop：HHS 將對 Anthropic 做出「唯一來源」聯邦採購決定，先於後續 AI 採購競標程序**：具體採購標的與金額均未見報導，僅標題可用
+- **[🏛️] FedScoop：HHS 將對 Anthropic 做出「唯一來源」聯邦採購決定，先於後續 AI 採購競標程序**：當時僅標題可用；**後續（12-25 查證）**：10-27 已簽三筆、共 900 萬美元，見 [[topics/market-signals-legal]]
 - **[🌐] Zvi Mowshowitz 評論 Anthropic 未能理解自提法案為何「不可接受」**：針對 10-16 自提法案爭議的批評性評論，未提供新論點或事實，HN 10 分，詳見「線的細節」
 - **[🌐] TechCrunch：Anthropic 遊說法案門檻為「可能造成 50 人以上死亡」才可封鎖模型**：與既有 10-19 門檻數字相同事實，未提供新數值，詳見「線的細節」
 - **[🌐] Semafor／《華盛頓郵報》同步報導 Anthropic 遊說法案反彈持續擴大**：未提供新的具體門檻數字，詳見「線的細節」
@@ -543,7 +552,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 #### 2026-10-05
 - **[🏛️] BBC：五角大廈證實列入黑名單後已停用 Anthropic AI 工具**：與 09-26 DefenseScoop 查證約 90% 已遷出同方向，具體時間點與是否達 100% 均未見報導，僅標題可用，詳見「## 現在有哪幾條線在動」五角大廈黑名單列
 - **[🌐] AWS ML Blog：Sonnet 5 在 GovCloud 持 FedRAMP Class D 加 DoD IL4／IL5**：授權是雲端合規資格，與同日 BBC 的國防部停用並存（已查證 2026-10-07），詳見「## 三個戰場」🪖 軍事合約段落
-- **[🏛️] 紐約市 AI 安全聽證會，Google、Meta、OpenAI、Anthropic 出席作證**：前研究員 Coxon 重申警告；共和黨參議員批評說法見 [[topics/rsi-warnings-reactions]] 懸置標記；詳見[[topics/rsi-warnings-reactions]]
+- **[🏛️] 紐約市 AI 安全聽證會，Google、Meta、OpenAI、Anthropic 出席作證**：前研究員 Coxon 重申警告；「危言聳聽」批評出自參議員 Moreno 同日的信，不在聽證會上（12-25 查證）；詳見 [[topics/rsi-warnings-reactions]]
 
 #### 2026-10-04
 - **[🌐] DW（經 Hacker News）：Anthropic 09 月威脅情報報告案例補充——俄羅斯特工疑似在中非共和國班基利用 Claude 散布親俄不實資訊**：延續 09-11 威脅情報報告「影響行動」危害領域，首見具體國家案例
@@ -790,7 +799,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 #### 2026-07-16
 - **[🏛️] Politico：參議員 Mike Rounds 就 Mythos 接受五角大廈簡報**：Google News 轉載 Politico 標題，稱美國參議員 Mike Rounds 就 Anthropic 的 Mythos 接受五角大廈（Pentagon）簡報（Google News/Politico，2026-07-16 20:12 UTC）
   - 🔎 **查無官方**（標 2026-08-10｜查 Mike Rounds、五角大廈簡報｜複 2027-01-22）：重新查證（2026-10-24），Politico 原標題確認簡報確實舉行，本文未能讀取，簡報內容與 Rounds 立場仍未公開；2026-11-21 再查仍無（搜尋只見 Rounds 9 月對國防戰略簡報的無關發言，未見 Mythos 簡報的任何文字）
-    - 2026-12-25 再查仍無新內容
+    - 2026-12-25 再查仍無新內容：Rounds 參議員官網沒有 Mythos 相關發布，Politico 本文也沒有存檔可讀
   - 同期尚有其他國會簡報：眾院國土安全委員會獲 Mythos 現場示範、參院情報委員會 Warner／Cotton 由網戰司令部／NSA 首長 Rudd 簡報；惟 Rounds 本人簡報內容或立場仍無進一步揭露
 - **[🌐] WIRED：Anthropic 積極遊說各州加快 AI 監管**：WIRED（經 Google News 轉載）分析報導指出 Anthropic 正積極推動美國各州加快 AI 監管腳步（州級而非僅聯邦層級的政策遊說），確認並補強 07-15 Politico 標題式報導（Google News/WIRED，2026-07-16 18:35 UTC）
 - **[🌐] 南華早報獨家：Pax Silica 政策架構推手論美國可維持 AI 領先地位**：南華早報（SCMP）獨家專訪「Pax Silica」政策架構的主要推手，探討 Anthropic 與中國之間的競合關係，並論述美國仍可維持 AI 領先地位；為 Bloomberg（06-26）「管制反效」論述後首見的正面反駁觀點（Google News/South China Morning Post，2026-07-16 15:00 UTC）。**2026-08-10 查證**：推手為白宮科技顧問 Jacob Helberg；Pax Silica 為 2025-12 由美、英、日、韓、新加坡、荷蘭、以色列、阿聯等 15 國成立的策略性倡議，對抗中國半導體/AI 優勢（[SCMP](https://www.scmp.com/news/china/diplomacy/article/3360833/anthropic-china-and-why-pax-silica-architect-thinks-us-can-keep-ai-lead)）

@@ -4,7 +4,7 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-23"
 status_main: "active"
 days_since_news: 2
@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-23
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
@@ -163,7 +163,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 10-05：HIPAA 組織「Desktop」「雲端 session」兩個管理開關，Desktop 預設關閉（見「開發者須知」）。
 
 **Dispatch 與 Claude 建議的任務**
-- **12-11：Dispatch 功能正式下線**（[Help Center release notes](https://support.claude.com/en/articles/12138966-release-notes) 確認退役，細節未載）：已知問題頁 #40283、#45937 兩則回報隨功能撤除不再適用。
+- **12-11：Dispatch 功能正式下線**（[Help Center release notes](https://support.claude.com/en/articles/12138966-release-notes) 確認退役；所有使用者都不能再用，[官方 changelog](https://claude.com/changelog/dispatch-is-now-retired)）：已知問題頁 #40283、#45937 兩則回報隨功能撤除不再適用。
 - Dispatch：10-22 桌面文件增 Dispatch 說明（細節未載，見 [[entities/claude-code-releases#歷史記錄]]）；相關未修問題見已知問題頁 #40283、#45937。
 - 11-21：Dispatch 不開放給新使用者；未出現於 Claude app 時另有替代做法（連結文字截斷，見上方時序）。
 - Claude 建議的任務：本頁尚無對應的時序條目。

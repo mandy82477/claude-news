@@ -15,7 +15,7 @@ inbound_links: 8
 attribution_count: 11
 attribution_last: "2026-12-25"
 top_source: "topic-watch"
-pending_count: 7
+pending_count: 6
 pending_overdue: 0
 pending_next_review: "2027-01-02"
 pending_signalled: 1
@@ -358,9 +358,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Google News／CyberSecurityNews（2026-10-06 15:52 UTC）；0 互動，單一來源，原文無可讀內文
 - **核心主張（僅標題層級可用）**：資安研究揭露 GitHub Copilot CLI 存在可被加密提示注入攻擊竊取開發者機密的漏洞，加密內容會繞過一般的提示注入偵測；具體攻擊鏈、受影響版本與是否已修補均未見報導
 - **收錄說明**：跨廠商提示注入案例，不套用一般的 Claude/Anthropic 關聯門檻；與 Claude 產品無直接關聯，不列入母頁「現在還擋不住的攻擊」表，亦非「## 提示注入已不是單點漏洞」訊號表既有收斂點的延伸（該表已滿 8 列，暫不更動）
-- 🔎 **查無官方**（標 2026-10-06｜查 GitHub Copilot CLI、encrypted prompt injection｜複 2027-01-22）：2026-10-24 搜尋未見 GitHub 公開聲明或修補公告（CSO Online 稱 GitHub 尚未公開回應）。
-  - 2026-12-25 再查仍無 GitHub 修補公告或官方頁。
-  - 2026-11-21 重查仍無 GitHub 官方頁，但具名媒體補上立場：媒體稱（InfoWorld、Expert Insights、NeuralTrust）GitHub 驗證了發現、但不視為產品漏洞。
+- **GitHub 官方未載修補**：Copilot CLI 的[安全公告清單](https://github.com/github/copilot-cli/security/advisories)只有 03-06 與 05-06 兩則，都不是本案（2026-12-25 查證）。
+  - [更新紀錄](https://github.com/github/copilot-cli/blob/main/changelog.md)到 12-18 的 1.0.129，以 injection、encrypted、decrypt 搜尋，未見對應修補（2026-12-25 查證）。
+  - 媒體稱（[InfoWorld](https://infoworld.com/article/4231775/encrypted-instructions-trick-copilot-cli-into-spilling-developer-secrets.html) 引 Adversa）：GitHub 說日後可能收緊這項功能，但目前沒有可宣布的事。
+  - GitHub 立場：媒體稱（InfoWorld、Expert Insights、NeuralTrust）GitHub 驗證了發現、但不視為產品漏洞。
   - 理由是使用者指示抓取頁面且授予自主權；示範需開啟 autopilot 模式，Microsoft mai-code-1.1-flash 約半數成功、兩個 GPT-5.6 模型拒絕；未見修補。
   - 媒體稱（CSO Online、InfoWorld、The Register；Adversa 研究）：Adversa 稱「Cryptographic Context Injection」把 AES-256-GCM 加密指令與金鑰模板嵌進網頁，Copilot 讀本機檔（如 .env）填入金鑰後解密執行，再經後續 URL 外洩，示範 28 秒
   - 條件：需 autopilot 模式與寬鬆模型，非單擊入侵；Adversa 稱 GitHub 驗證了發現但未列為漏洞（理由是使用者已授權自主權限並指示取回攻擊者內容），研究者不同意；受影響版本未載

@@ -1,6 +1,6 @@
 # Claude / Anthropic 生態系概覽
 
-**最後更新：** 2026-12-19
+**最後更新：** 2026-12-25
 **更新頻率：** 🗓️ 週更（每週檢視一次；更新日期停留數天屬正常節奏）
 
 ---
@@ -19,13 +19,13 @@
 
 **官方把自己上了鎖：11-30 說「我們找到破解抗量子加密的方法」，12-09 就禁止用 Claude 做這件事**：Usage Policy 更新明文禁止用 Claude 研發突破主流加密演算法、或解開其數學基礎的新方法，新防護已套到 Opus 5.5、Fable 5.2、Mythos 5.2；v2.1.345 另加上自動換模型——護欄判定你的訊息屬密碼分析時，Fable 5.2 自己退到 5.1、Opus 5.5 退到 Opus 5。**兩週內走完「找到破法 → 呼籲換標準 → 禁止別人做同一件事」三步**，見 [[topics/ai-agent-safety-cyber]]。
 
-**12-11 官方自評：模型不對齊的災難性風險「低」，而且比 8 月更低**：Risk Report 更新把評估下調，與 12-02「因 lattice cryptography 發現把下一代模型延後至少六週」併看——**同一家公司同一個月，在能力面按煞車、在風險面放寬自評**，兩份都是官方一手，見 [[topics/recursive-self-improvement]]、[[topics/rsi-company-disclosures]]。
+**12-11 官方自評：模型不對齊的災難性風險仍評「低」，但比 8 月上升**：Risk Report 更新稱上修不是因為具體事件，而是最新內部模型能力大增、評估更難有把握；同篇把 AI 研發自動化的風險由「低」改為「不確定」，並與下一代模型預訓練延到 1 月併看——**能力面按煞車、風險面也上修自評，方向一致**（2026-12-25 查證[官方公告](https://www.anthropic.com/news/risk-report-updates)），見 [[topics/recursive-self-improvement]]、[[topics/rsi-company-disclosures]]。
 
 **算力面出現第一個收縮訊號**：12-10 Yahoo Finance／Bloomberg／WSJ 同日報導 Nscale 開始縮減（Yahoo Finance 用詞為「managed ramp-down」）原本承諾投給 Anthropic 的 450 億美元算力。此前算力線清一色是加碼，見 [[topics/anthropic-partnerships-compute]]。
 
 **產品面本週出兩個，Enterprise 都不是預設可用**：[[entities/claude-duet|Claude Duet]] 12-11 結束候補、開放逾 150 國（Enterprise 為 private beta，要洽業務）；[[entities/claude-explore|Claude Explore]] 12-10 推出，同事做的 artifact 可直接瀏覽與複製（Enterprise 預設關閉，公開頁不含歐盟與英國）。
 
-**著作權那條線本週往上燒到人**：12-09 多家媒體確認 Bloomsbury 和解總額為 15 億美元（約 11 億英鎊）；12-10 音樂出版商訴訟文件被引述稱 [[entities/dario-amodei|Dario Amodei]] 本人批准從 LibGen 大量取用——**被告從公司變成具名個人**，見 [[topics/anthropic-business-risks]]、[[topics/market-signals-legal]]。
+**著作權那條線本週往上燒到人**：12-09 多家媒體確認 Bloomsbury 參與的集體訴訟和解總額為 15 億美元（約 11 億英鎊）；12-10 音樂出版商訴訟文件被引述稱 [[entities/dario-amodei|Dario Amodei]] 本人批准從 LibGen 大量取用——**被告從公司變成具名個人**，見 [[topics/anthropic-business-risks]]、[[topics/market-signals-legal]]。
 
 **前一週（12-12）：stable 停住，latest 跑遠**：npm `stable` 仍是 **2.1.332**、`latest` 已到 **2.1.346**（dist-tags，2026-12-12 查證），差 14 個版號——上輪是「連兩輪升版都無痛」，這輪是**沒有新 stable 可升**。latest 多出來的 2.1.333–346 含 v2.1.340 的 self-hosted runner 帳單破壞性變更，用 self-hosted runner 的團隊別跟 latest。
 
@@ -76,7 +76,7 @@
    - $83 定價、11.27 億股、毛額約 $935 億；掛牌次日跌逾 11%；市值口徑各家不一，下輪看首份季報與解禁時程
 2. **[[topics/competitor-landscape]] — Gemini 4 Neon 稱追平 Opus 5.5 且便宜 25%**
    - 對手這輪用降價回應降價；Astra 6.2 速度／成本佔優但任務勝率仍輸
-3. **[[topics/ai-agent-safety]] — Claude Dispatch 官方確認但不修補的狀態未變**
+3. **[[topics/ai-agent-safety]] — Claude Dispatch 已於 12-11 退役，媒體稱「不修補」的缺陷據稱仍可用於 Remote Control、Cowork**
    - 安全品牌質疑（聯名信、ESG 評級）**仍缺一手來源**，雲端網路白名單擋住查證，見「需使用者端設定」
 4. **[[entities/claude-code-releases]] — stable 一次跳 12 版，破壞性變更全進 stable**
    - 停在 2.1.318 以前版本的人升級前必須逐列看 feature-radar 的升級表
@@ -156,5 +156,5 @@
 - HN 討論熱度：🔥🔥🔥 中高（IPO 掛牌週、Gemini 4 Neon 對標、Code Mode 跟進）
 - Reddit 情緒：😤 成本與品質疑慮延續；掛牌次日股價話題壓過產品話題
 - 開發者工具活躍度：📈 持續升溫（新增 34 筆、目錄 280 列；「要它出示證據」這一類一週出三個新品）
-- 信任指標：↘ 走弱（**Claude Dispatch 官方確認卻不修補**未變；IPO 前夕安全品牌遭聯名信與 ESG 評級質疑，且本庫查不到一手來源）
+- 信任指標：↘ 走弱（媒體稱官方不修補的 **Claude Dispatch** 缺陷，功能已於 12-11 退役；IPO 前夕安全品牌遭聯名信與 ESG 評級質疑，且本庫查不到一手來源）
 - 競爭壓力：🔴 升高（Gemini 4 Neon 宣稱追平旗艦且便宜 25%，是本季最直接的一次對標）

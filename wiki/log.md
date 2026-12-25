@@ -11116,3 +11116,10 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 分類回退：無
 - 待主編查證（下次本機 session）：Notebookcheck 報導稱 Opus 5.6 的 30 天資料留存規定連 ZDR 客戶也不例外，與 2026-12-23 日報揭露的「企業可取得 ZDR 選項」說法有落差；該報導僅標題層級，安全政策記者已在 `topics/ai-agent-safety-injection-defense`（註：應為 `topics/ai-agent-safety` 系列 ZDR 相關敘述，實際待查證標記登記於 injection-defense 頁既有項目，非新建）附註待查證，需 WebFetch 官方文件核實後處置。
 - **主編判定（讀者版 build_reader_digest WARN）**：今日聚焦兩條（David Sacks 風險警示、ZDR 續追蹤）來源皆為「可讀內文：無（只有標題）」，依機械閘規則本不應寫入 wiki，故未被任何頁收錄；非記者漏收，是標題層級內容的正常結果，不補派。
+## [2026-12-25] Query：結案獨立複核、延後項再查、更正回掃
+
+- **獨立複核（另一位查證者逐筆重讀來源）**：稍早結案的 29 筆中重驗 27 筆——相符 18、超寫 6、不符 2、原文讀不到 1；範圍外另抓 2 筆不符。非相符者已改在頁上：Cowork 沙箱逃逸官方公告其實有載（GHSA-v234-4jrq-mgg6，主編以 gh api 親讀：1.11847.5 修核心 CVE-2026-43284、1.15962.0 修 macOS 開檔漏洞）；Binance 北韓歸因為其官方更新引述 FBI；Elvis 案 4,863.5 萬美元出自訴狀封面表；SFPD 九次通報中五次出自 Claude 或客服對話；Fast Company 指標改標「依搜尋摘要判定」。
+- **延後項再查**：37 筆中結案 19、仍延後 18。結案依據含 USAspending（CFTC 12-04 已簽、上限 945 萬美元；HHS 10-27 三筆共 900 萬美元）、CourtListener（Reservoir 訴狀）、govinfo（H.R. 9925）、SEC 8-K 附件、NVD（Phoenix 三個 CVE 已撤銷）、claude.com changelog（Dispatch 12-11 退役）、Yahoo Finance 歷史收盤價。仍延後者卡在 nsa.gov 403、官方無文件、SEC 全文檢索回 500、Axios／Moneywise 403；TRACE Act 待 2027-01-20 第四季遊說申報。
+- **更正回掃**：上列新事實在 13 頁的殘留舊說法已改齊（CFTC「意向書」、HHS「未簽」、Dispatch「未變」、Phoenix、推理簽章、IPO 交易日與跌幅等）。主編另更正 `overview`「12-11 風險自評比 8 月更低」——親讀官方公告，原文是仍評「低」但較 8 月上升，AI 研發風險由「低」改「不確定」。
+- **未驗**：Binance 更新靠工具摘句、未見原始網頁；Dark Reading、The Register、ThePrint 原文未讀到；延後項再查的 19 筆結案未經第二人複核。
+- **懸置標記**：323 → 302，基線已重建。

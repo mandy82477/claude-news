@@ -3,7 +3,7 @@ page: "topics/anthropic-partnerships-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-21"
 status_main: "ongoing"
 days_since_news: 4
@@ -31,7 +31,7 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-21
 
 > **最新動態**（2026-12-21）
@@ -355,6 +355,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 #### 2026-12-10
 - **[政府採購] Fedscoop：CFTC 於 SAM.gov 發布意向書，擬不經公開競標、經 Carahsoft 採購 Anthropic「Claude for Government」平台**：市場調查稱唯有 Claude 可滿足需求；合約基期一年、可展延四個一年期選項，天花板金額約 $950 萬、起始撥款 $15 萬（Google News/Fedscoop）
+  - **後續（12-25 查證）**：合約已於 12-04 簽訂，上限 945 萬美元，見 [[topics/market-signals-legal]]
 - **[算力] Nscale 傳因融資問題，在 Anthropic 承諾投入 $450 億美元的資料中心啟動「managed ramp-down」**：Bloomberg 稱「現金吃緊」、WSJ 稱「融資卡關」，均僅標題層級，見 [[#算力與資金從哪來]] Nscale 列（Google News/Yahoo Finance；Bloomberg；WSJ）
 
 #### 2026-12-09
@@ -449,7 +450,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作，僅標題可用] Google Cloud 官方部落格：宣布擴大 Claude 在該平台的可用性與部署選項**：具體新增區域或服務細節未見報導（Google News/Google Cloud）
 
 #### 2026-10-21
-- **[政府採購，僅標題可用] FedScoop：HHS 將對 Anthropic 做出「唯一來源」聯邦採購決定，提前於更廣泛 AI 採購競標程序**：具體金額、範疇與官方公告均未見報導（Google News/FedScoop）
+- **[政府採購，僅標題可用] FedScoop：HHS 將對 Anthropic 做出「唯一來源」聯邦採購決定，提前於更廣泛 AI 採購競標程序**：當時金額與範疇未載（Google News/FedScoop）；**後續（12-25 查證）**：10-27 已簽三筆、共 900 萬美元，見 [[topics/market-signals-legal]]
 
 #### 2026-10-20
 - **[戰略合作] AWS 官方部落格：Amazon Bedrock 上的 Claude 模型新增結構化輸出（structured outputs）支援**：開發者可望省去額外輸出格式校驗邏輯，細節以官方文件為準，詳見「哪個合作會改到你用的 Claude」表 Amazon Bedrock 列（Google News/Amazon Web Services (AWS)）

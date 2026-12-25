@@ -121,7 +121,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 3 份信用支持協議（11-04 簽）分別對應 CB-1／CB-2／CB-3，租約 20 年、約 401MW（肯塔基 Hawesville）；8-K 原文（2026-12-12 已核）未載擔保金額上限、終止費金額與租約總額，「約 190 億美元」僅為媒體口徑
 - ❓ **待查證**（標 2026-12-15｜查 interest-cost subsidy、Data Center Debt｜複 2026-12-29）｜**利息成本補貼的規模與涵蓋範圍是否經官方或更多媒體補充；是否專指 Nscale 的 managed ramp-down**：Bloomberg 僅標題層級，補貼規模、涵蓋哪些債務均未見報導。
 - **Nscale 縮減屬暫停，不是撤約**：媒體引 Nscale 12-09 聲明，西維吉尼亞 Monarch 園區「managed ramp-down」，預期 2027 Q1 融資到位後復工（[TNW](https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends)，2026-12-25 查證）。
-  - 媒體稱（Bloomberg）若交付延誤，Anthropic 可能有權退出；Anthropic 未回應。
+  - 媒體稱（Bloomberg）若交付延誤，Anthropic 可以退出（TNW 轉述）；Anthropic 是否回應，所引報導未載。
 - 🔎 **查無官方**（標 2026-11-25｜查 Messages API、Rust｜複 2026-12-26）｜**Messages API 改寫為 Rust 降低 CPU 消耗 70% 是否反映進下一份財報的毛利率數字**
 - Rust 遷移查證（2026-12-12 查官方 [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)，2026-11-25）：全文僅講 CPU、記憶體、延遲與流量成長，未提毛利率、成本節省或財務影響；財報佐證尚無。
 - Rust 遷移**量測口徑已公開**：70% 為「約 70% less CPU per request」，取七日均值、以遷移前為 100 的指數，圖說註明 CPU 僅涵蓋「one region」（未具名），非全區
@@ -132,6 +132,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 截至招股書日無人送出終止通知，公司稱目前無意終止——是「可終止」而非「已取消」；Microsoft、Google 合計新增承諾約 100 億美元（$10B）。各報對兩家承諾總額口徑不一，不採用、不互相加總。
 - 🔎 **查無官方**（標 2026-11-08｜查 gas-fired、天然氣發電｜複 2027-01-22）｜**燃氣發電採購合約的發電業者身分、合約期限與是否計入下一版 S-1/A 承諾總額是否經官方披露**：官方 S-1 僅概述部分資料中心採專屬天然氣發電，未載本案；anthropic.com/news 無相關貼文（2026-11-22 查）。
   - 2026-12-25 再查：兩家公司仍未公開條款，合約期限與是否計入 S-1/A 承諾額未見。
+  - 搜尋未見 OnePWR、Caterpillar 的公告；S-1/A 第 3 次修訂與最終招股書檔案過大、SEC 全文檢索當天故障，內文沒讀到。
   - 媒體稱（FT，[Fortune 11-10](https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/) 轉述，2026-11-22 查證）：賣方是德州設備商 OnePWR Solutions，不是發電業者；Anthropic 接手其向 Caterpillar 訂的燃氣發電機組，約 34 億美元、1.7GW，含工程與施工，預計兩年內到位。
   - 合約期限未載；是否計入 S-1 的總承諾額 Fortune 亦未說明。
 - ❓ **待查證**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2027-01-02｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件是否經官方（Google 或 TeraWulf）證實披露**

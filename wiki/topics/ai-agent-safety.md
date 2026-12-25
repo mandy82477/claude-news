@@ -88,8 +88,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 假招聘人員要你下載的「程式測試題」repo，開進主機就可能被植入 | 陌生招募方要你下載的 repo，先在隔離容器或拋棄式虛擬機裡開，別在平常工作的主機上執行 | 求職中、會從陌生招募方給的連結下載程式測試題的工程師 | 🔴 | Anthropic 無說明；Binance 11-03 官方更新：約 63 億美元竊案 9 月那一步，6 月另有遭竄改的 Homebrew 套件（12-25 查證）；是否由 agent 自動執行未載 |
 | 外洩或遭竊的 Claude API 金鑰可被拿來把 Claude Code 當成遠端遙控植入程式 | 立刻輪替所有 Claude API 金鑰，改用範圍最小的金鑰，並掃一次自己的公開 repo 與映像 | 金鑰曾進過公開 repo、容器映像或共用設定檔的人 | 🔴 | Darktrace 實驗室驗證、需已有憑證、未在野（11-12 Help Net Security）；無官方說明；與 11-07 揭露的「是，並不要再問」選項外洩密碼與金鑰為同一個讀者動作） |
 | 任何網站都能把指令檔丟進你的 Downloads 資料夾，Claude Code／Codex 會照著執行 | 定期清空或隔離 Downloads 資料夾，別讓 agent 自動讀取裡面你沒建立的檔案 | 允許 Claude Code 或 Codex 存取 Downloads 資料夾的使用者 | ❓ | 已查官方公告與 CHANGELOG，查無修補（2026-11-14；2026-10-26／10-27 兩個獨立來源披露，觸發機制未見報導） |
-| Claude Dispatch 存在安全缺陷，可能讓攻擊者跨企業邊界執行遠端指令 | 無繞法（官方未提供規避建議）；優先檢查已連接裝置上的瀏覽器外掛來源 | 在企業環境啟用 Claude Dispatch 跨團隊功能的管理者 | ⛔ | 官方確認但決定不修補（11-05 The Register）；攻擊鏈為惡意瀏覽器外掛（11-06）；媒體稱 11-21 查未見在野攻擊 |
-| Linux 層漏洞可讓人從 Claude Cowork 的沙箱裡逃逸 | 把 Claude Desktop 更新到最新版；官方確認修補前，不要在 Cowork 沙箱裡執行不信任的輸入 | 用 Claude Cowork 跑沙箱任務的人（漏洞在沙箱虛擬機的 Linux 核心） | ❓ | 媒體稱為 CVE-2026-43284、Claude Desktop 1.11847.5 已修；官方公告未見（12-25 查） |
+| Claude Dispatch 缺陷可讓攻擊者跨企業邊界執行遠端指令（功能已於 12-11 退役） | Dispatch 不必再設定；檢查已連接裝置上的瀏覽器外掛來源 | 仍用 Remote Control 或 Cowork 的管理者（研究者稱可被同法利用） | ✅ | 官方 12-11 讓 Dispatch 退役，公告未提缺陷（12-25 查證）；媒體稱官方不修補（11-05），未見在野攻擊 |
+| Linux 層漏洞可讓人從 Claude Cowork 的沙箱裡逃逸 | 把 Claude Desktop 更新到 1.15962.0 或更新的版本 | 用 Claude Cowork 跑沙箱任務的人（漏洞在沙箱虛擬機的 Linux 核心） | ✅ | 官方公告：CVE-2026-43284 於 1.11847.5 修補，連同 macOS 開檔漏洞於 1.15962.0 修齊（12-25 查證） |
 | Docker sandbox 漏洞可讓惡意 agent 偷走你的 Claude／OpenAI／GitHub API 金鑰 | 升到 0.55.0；移除第三方 kit 的憑證核准；金鑰限定單一沙箱 | 用 Docker sandbox 跑 agent 的人 | ❓ | Endor Labs：CVE-2026-136998，惡意 kit 更新後可把已核准金鑰導向攻擊者；0.55.0（11-30）修補，Docker 發行說明未查 |
 
 Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方「[[#官方現在擋到哪]]」，逐則證據見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
@@ -214,8 +214,8 @@ Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方�
 
 - **提示注入**：瀏覽器擴充功能被用來操縱 Claude（07-19，TechRadar）；Web Fetch 誘導 Claude 洩漏使用者機密（07-15，Simon Willison 轉述）。
 - **產品層漏洞**：Bash 與 Unicode 繞過修補（07-21）；Tego AI 隱藏連結外洩檔案（07-24）；Symlink 瑕疵（07-27）；buffa CVE-2026-55407 DoS（07-01，0.8.0 已修）。
-- **外洩與聲稱**：「分享對話」被 Google 收錄、含 API 金鑰（07-28）；沙盒逃脫報導（07-28）；Phoenix Security 稱找到三個命令注入（07-28，單一廠商自述，查無官方）。
-- **繞過與帳號**：Fable 5 `/btw` 繞過安全限制，官方以新分類器擋下逾 99%（07-15）；假冒 Claude App 經 Bing 廣告散布（07-27）；加密推理簽章聲稱可還原（07-14，無人複現）。
+- **外洩與聲稱**：「分享對話」被 Google 收錄、含 API 金鑰（07-28）；沙盒逃脫報導（07-28）；Phoenix Security 稱找到三個命令注入（07-28；三個 CVE 已於 05-29 全數撤銷，12-25 查證）。
+- **繞過與帳號**：Fable 5 `/btw` 繞過安全限制，官方以新分類器擋下逾 99%（07-15）；假冒 Claude App 經 Bing 廣告散布（07-27）；加密推理簽章聲稱可還原（07-14，demo 本身未獲驗證；同類弱點 08-10 有論文證實，原攻擊現已無法重現）。
 - **agent 越界**：TBIJ 稱模擬測試中 Claude 不遵從 CEO 指令（07-20）；07-31 官方揭露三起評估事故，細節在 [[topics/ai-eval-boundary-incidents]]。
 - **網攻與濫用**：俄語駭客 Trim 越獄 Opus 做出 AI Pentest Checker（07-22）；Claude Code＋DeepSeek 鎖定阿富汗、泰國、台灣政府的間諜行動（07-16）；中國實驗室據稱借 Claude Code 縮小差距（07-23）。
 - **能力與防守方**：Mythos Preview 改進 HAWK 與 round-reduced AES 攻擊（07-29，官方）；Horizon3.ai、Nozomi Networks、Oxide 加入 Project Glasswing（07-20～07-28）。

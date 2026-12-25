@@ -2458,6 +2458,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 里程碑：IPO 與財務揭露
 
+- **納入 Nasdaq-100 的權重與量能**（2026-12-25 查證）
+  - 權重：追蹤該指數的 QQQ，12-23 持有 ANT 佔淨資產 2.88%（[Invesco 持股檔](https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQ/holdings/fund?idType=ticker&interval=monthly&productType=ETF)）；這是基金權重，不是 Nasdaq 公布的指數權重。
+  - 量能：12-18 成交約 5.66 億股，此前幾天約 0.75 億至 1.73 億股；12-21 為 2.32 億股，之後逐日下降到 12-24 的 1.04 億股（[Yahoo Finance](https://finance.yahoo.com/quote/ANT/history/)）。
+  - 放量落在納入前最後一個交易日，不是納入當天。
+  - Nasdaq 公告原稿讀不到（403）；媒體稱公告未附權重。
+  - 2026-12-19 再查：Nasdaq 發布公告稱 Anthropic 於 12-21 開盤前依 Fast Entry 條款納入 Nasdaq-100（多家媒體同證；GlobeNewswire 原稿本環境連不上，僅見搜尋摘要）；納入權重未載，JPMorgan 估被動買盤逾 120 億美元為媒體稱（Bloomberg 引述）。
+  - 2026-12-23 訊：Bloomberg 報導 12-21 納入生效後首個交易日賣壓加重、被動買盤未能撐盤，方向性答案見本頁 [[#近期判讀]] 第 49 則。
 - 已查證（2026-12-20，[Yahoo Finance ANT 日線行情](https://finance.yahoo.com/quote/ANT/history/)）｜**12-03 漲勢與「歷史高點」的收盤價與定義**：12-03 收 $121.04（較 12-02 漲約 8.3%）、盤中高 $123.20；此前掛牌以來的盤中高是 11-19 的 $115.10、收盤高是 12-02 的 $111.78，故 12-03 同時創掛牌以來的盤中與收盤新高，「歷史高點」即上市以來高點。
   - Bloomberg 稱「漲勢規模約 5,000 億美元」未載口徑（單日或自低點），無法對帳；12-18 收 $155.07，續創高。
 - 已查證（2026-12-20，[Yahoo Finance ANT 日線行情](https://finance.yahoo.com/quote/ANT/history/)）｜**12-02「超越掛牌開盤價」的比較基準與收盤價**：基準是掛牌日首筆成交價 $111.50（不是發行價 $83）；12-02 收 $111.78，是掛牌以來首次收在該價之上（11-30 收 $106.45、12-01 收 $110.76）。

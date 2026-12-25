@@ -16,9 +16,9 @@ inbound_links: 64
 attribution_count: 11
 attribution_last: "2026-12-11"
 top_source: "official-docs"
-pending_count: 1
+pending_count: 0
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -502,7 +502,7 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 裝第三方 skill 或外掛前要核對來源與維護者，只看星數或描述不夠——GitHub 上出現過近 500 個偽造的 Claude Code 外掛，見 [[topics/ai-agent-safety-product-vulns]]；想在 skill 載入時攔下它內嵌的 shell 指令，用 `PreSkillShellCommand` hook，見 [[entities/claude-code-features]]。
 
-兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 約 63 億美元竊案的其中一步就是 9 月的假招聘 repo，更早的 6 月另有遭竄改的 Homebrew 套件；Binance 官方 2026-11-03 公布，2026-12-25 查證）。🔎 **查無官方**（標 2026-11-03｜查 Binance、偽裝面試｜複 2026-12-26）｜**與 agent 的關聯**：是否由 agent 自動執行未見報導，Anthropic 官方頁面未載（2026-12-12 查），攻擊鏈見 [[topics/ai-agent-safety-product-vulns]]；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史，見 [[entities/claude-code-releases]]。
+兩個跟憑證有關的做法：收到求職或外包方寄來的程式測試題 repo，先自己看過程式碼再執行，別直接丟給 agent 跑或裝依賴（Binance 約 63 億美元竊案的其中一步就是 9 月的假招聘 repo，更早的 6 月另有遭竄改的 Homebrew 套件；Binance 官方 2026-11-03 公布，2026-12-25 查證）。[Binance 官方說明](https://www.binance.com/en/blog/community/3229153443759566763)只寫惡意程式碼在工程師設定專案環境時執行，沒有提到由 agent 自動執行（2026-12-25 查證）；攻擊鏈見 [[topics/ai-agent-safety-product-vulns]]；設 MCP 伺服器時用 `claude mcp add-json <name> -` 從 stdin 讀 JSON，token 不留在 shell 歷史，見 [[entities/claude-code-releases]]。
 
 ### 權限規則的寫法坑
 

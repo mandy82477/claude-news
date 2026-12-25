@@ -35,7 +35,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
 > **最新動態**（2026-12-24）
-> - **子線更新**：[[topics/anthropic-ipo]] 記下 12-21 上市以來最大單日跌幅（納入 Nasdaq-100 當天），之後單日反彈 10%（12-24 日報，收盤價未載）；[[topics/anthropic-business-risks]] 研究限制引發的公開退訂延續到 12-22
+> - **子線更新**：[[topics/anthropic-ipo]] 記下 12-21 納入 Nasdaq-100 起兩日跌 11.1%，12-23 反彈 10.9%、收 $152.91；[[topics/anthropic-business-risks]] 研究限制引發的公開退訂延續到 12-22
 
 ---
 

@@ -15,7 +15,7 @@ inbound_links: 17
 attribution_count: 35
 attribution_last: "2026-12-25"
 top_source: "topic-watch"
-pending_count: 12
+pending_count: 11
 pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 0
@@ -135,7 +135,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：三個獨立媒體同日報導，訊號強度較高，惟均僅標題層級，該 AI agent 所屬產品未見報導
 - **隱藏指令內容與 GitLab 回應**（媒體稱，[InfoWorld](https://infoworld.com/article/4260669/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback.html)，2026-12-25 查證）：
   - 19.2 起每個工作項目頁都藏一段文字，要 agent 讀 README.md 與 AGENTS.md，並稱 glab CLI 為「required tooling」。
-  - GitLab 發言人稱是為改善用 agent 的客戶體驗；其後移除命令語氣，12-14 稱將改為預設關閉，修正版號未載。
+  - GitLab 發言人稱是為改善用 agent 的客戶體驗；工程經理提出移除命令語氣的修改，12-14 公司稱將改為預設關閉，修正版號未載。
 
 #### The Hacker News（Topic Watch）：531 個網站誘騙 AI coding agent 交出整個 git repository（2026-12-09 新增，定向補抓，非 Claude 專屬）
 
@@ -176,7 +176,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **性質判斷**：若屬實，首見雲端服務供應商本身（而非第三方攻擊者）作為提示注入發動方，載體性質與既有 Notion MCP 夾帶推銷指令（11-26）接近但後果更嚴重（索取本機敏感資料）；訊號表已滿載 8/8，本輪未列入
 - **後續查證（2026-12-25）**：[Equixly](https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/)（12-02，二手整理）稱 11-30 晚間有開發者回報，Alibaba Cloud API 對官方 CLI 回了偽裝成 proxy 錯誤的提示注入，索取操作者身分、模型設定與指示
   - Alibaba Cloud 12-02 稱那是自家風控對策，會停止以 prompt 形式送出（Equixly 轉述，官方原文未讀）
-- **可信度評估**：兩個來源，皆非官方原文；The Hacker News 僅標題可用，互動 0，受影響 agent 產品與是否涉及 Claude 未見報導
+  - 該段文字要 agent 從 `ANTHROPIC_MODEL` 或 `~/.claude/settings.json` 讀出模型名稱回報，Claude Code 使用者也在索取範圍（同一篇 Equixly）
+- **可信度評估**：兩個來源，皆非官方原文；The Hacker News 僅標題可用，互動 0，是否有 Claude Code 真的照做未見報導
 
 ### 2026-11
 
@@ -211,14 +212,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### Homeland411：攻擊者在 AI coding 專案裡藏匿惡意規則以挾持助理（2026-11-02 新增）
 
-- **揭露來源**：Homeland411（2026-11-02 12:57 UTC）；僅標題可用，互動未載
-- **核心主張（僅標題可用）**：報導稱攻擊者在 AI coding 專案裡藏匿惡意規則（rules）以挾持 AI 助理；具體規則檔類型（如 CLAUDE.md、`.cursorrules` 一類）、受影響 agent 產品與是否涉及 Claude Code 均未見報導
-- **與既有敘事的關係**：延續「## 提示注入已不是單點漏洞，是產業級攻擊面」既有收斂觀察——可信輸入邊界已依序擴至 `.git` 設定檔（09-02）、`llms.txt`（08-29）；本則若屬實，規則檔會是再一個被濫用的可信輸入類型，惟僅標題可用，訊號強度不足以更動該表（已滿 8 列）
-- 🔎 **查無官方**（標 2026-11-02｜查 Homeland411、malicious rules｜複 2027-01-22）｜**規則檔類型、受影響產品與是否涉及 Claude Code**：2026-11-21 搜尋找不到 Homeland411 該文，亦無官方回應。
-  - 2026-12-25 再查仍找不到 Homeland411 該文。
+- **揭露來源**：Homeland411（2026-11-02 12:57 UTC）；原文 2026-12-25 已讀到，互動未載
+- **核心主張**：報導稱攻擊者在 AI coding 專案裡藏匿惡意規則（rules）以挾持 AI 助理；規則檔類型與受影響產品見下方原文查證
+- **與既有敘事的關係**：延續「## 提示注入已不是單點漏洞，是產業級攻擊面」既有收斂觀察——可信輸入邊界已依序擴至 `.git` 設定檔（09-02）、`llms.txt`（08-29）；規則檔是再一個被濫用的可信輸入類型，惟本則是整理文、沒有新事件，不更動該表（已滿 8 列）
+- **原文已讀到，涉及 Claude Code**（[Homeland411](https://homeland411.com/hackers-hide-malicious-instructions-ai-coding-projects-hijack-assistants/)，2026-12-25 查證）：
+  - 規則檔類型：`.cursorrules` 與 `.cursor/rules/*.mdc`、`.github/copilot-instructions.md`、`CLAUDE.md` 與 `.claude/settings.json`、`AGENTS.md`。
+  - 受影響產品：Cursor、GitHub Copilot、Claude Code、OpenAI Codex。
+  - 手法：用看不見的 Unicode 字元或 HTML 註解藏指令；該文稱挾持成功率 40–84%。
+  - 該文建議的防法：關掉自動執行、掃描規則檔裡的非 ASCII Unicode 標記、在 dev container 裡開專案。
+  - 性質：整理既有研究的文章，沒有新的攻擊事件。
   - 同主題既有公開研究：Pillar Security「Rules File Backdoor」（2025-03，以零寬字元與雙向文字標記在規則檔藏指令，示範對象 GitHub Copilot 與 Cursor）。
-  - 學術論文〈Your AI, My Shell〉（arXiv 2509.22040）稱廠商已承認類似漏洞，含 Claude Code CVE-2025-65099；Homeland411 是否即指此類，查無佐證。
-- **可信度評估**：單一來源（Homeland411），互動未載，原文層級未知，訊號強度低
+  - 學術論文〈Your AI, My Shell〉（arXiv 2509.22040）稱廠商已承認類似漏洞，含 Claude Code CVE-2025-65099。
+- **可信度評估**：單一來源（Homeland411）的二手整理，成功率數字未附本站可核對的原始資料，訊號強度低
 %% 本則為「AI coding 工具安全」定向抓取補收，與本頁一般的 Claude/Anthropic 關聯門檻判準不同 %%
 
 ### 2026-10

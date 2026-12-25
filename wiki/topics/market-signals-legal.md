@@ -11,11 +11,11 @@ parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 5
-inbound_links: 14
+inbound_links: 19
 attribution_count: 19
 attribution_last: "2026-12-20"
 top_source: "google-news"
-pending_count: 25
+pending_count: 20
 pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 3
@@ -130,13 +130,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - ❓ **待查證**（標 2026-12-16｜查 METR、independent evaluators｜複 2026-12-30）｜**是否有具名國家或議員正式回應 2027 立法倡議；METR 內嵌評估者的實際運作細節是否進一步揭露**：Anthropic 官方部落格僅稱已嵌入並呼籲立法，具名回應與運作細節均未見報導。
 - ❓ **待查證**（標 2026-12-16｜查 halt frontier AI development、other labs｜複 2026-12-30）｜**多州政府對 Anthropic、OpenAI 提訴的具體州別與法律依據是否經官方或具名報導披露**：Axios 報導僅標題層級，州別、法律依據與訴求條款均未見報導。
-- **風險上修的觸發原因**：官方稱非因內部事件或觀察到的異常，主因是內部模型 Model 7 能力大幅超前（[官方更新](https://www.anthropic.com/news/risk-report-updates)，2026-12-25 查證）。搜尋未見其他機關正式回應。
-- ❓ **待查證**（標 2026-12-10｜查 CFTC、Carahsoft｜複 2027-01-08）｜**CFTC 經 Carahsoft 單一來源採購 Claude for Government 合約是否正式簽署並公告；是否有廠商提出異議**：Fedscoop 報導為意向書階段，官方新聞室與 SAM.gov 後續公告均未見。
-  - 2026-12-25 查證（[FedScoop](https://fedscoop.com/cftc-sole-source-anthropic-claude-carahsoft/)，12-10 更新）：仍為意向，未見授予或廠商異議；上限約 950 萬美元、起始 15 萬美元，一年加四個選擇年。SAM.gov 未直接查。
+- **風險上修的觸發原因**（[官方更新](https://www.anthropic.com/news/risk-report-updates)，2026-12-25 查證）：搜尋未見其他機關正式回應。
+  - 對齊風險：官方稱非因內部事件或觀察到的異常，而是內部模型 Model 7 能力大幅超前。
+  - AI 研發風險：官方稱核心原因之一是資安，現有防護擋不住最頂尖的攻擊者竊取模型權重。
+- **CFTC 已簽約採購 Claude for Government**：12-04 經 Carahsoft 簽訂，單一來源、只有一家報價（[USAspending](https://www.usaspending.gov/award/CONT_AWD_9523ZY27F0005_9507_47QSWA18D008F_4732)，2026-12-25 查證）。
+  - 金額：已撥 15 萬美元，含選擇權的上限 945 萬美元。
+  - 期間：2026-11-25 至 2027-11-24，選擇權用滿到 2031-11-24。
+  - 上限的組成：每年基本用量 15 萬美元，另有可選的加購用量 174 萬美元，各五年（[採購理由書](https://fedscoop.com/wp-content/uploads/sites/5/2026/12/7-SoleSourceAnthropicSigned.pdf)，12-03 簽）。
+  - 異議：理由書「有意承作的來源」一欄填「None identified」；搜尋未見廠商抗議。
 - ❓ **待查證**（標 2026-12-09｜查 cryptanalysis、Usage Policy｜複 2027-01-08）｜**NSA 或其他政府機關是否正式公布限制 AI 協助密碼學研究的政策**：仍僅媒體說法，未見正式政策。
+  - 2026-12-25 換查 NSA 新聞室（403）、NIST 與商務部，未見限制規定；細節見 [[topics/claude-research-use-restrictions]]。
   - **同業已跟進**：OpenAI 12-17 起在[使用政策](https://openai.com/policies/usage-policies/)禁止開發或改良對廣泛使用密碼的攻擊（2026-12-25 查證）。
-- ❓ **待查證**（標 2026-12-07｜查 Bloomsbury、著作權和解｜複 2027-01-08）｜**Bloomsbury 著作權和解後續賠付款項（下一波金額與對象）是否披露**：The Times／Euronews 確認首波撥款 £7.2m／€8.6m 後，後續賠付規模與時程均未見報導。
-  - 媒體稱（TNW，2026-12-25 查證）：Bloomsbury 預期總額約 1,400 萬英鎊，下一批款項預計 2027 年；公司公告原文未讀到。
+- **Bloomsbury 後續賠付：公司未披露金額與時程**（[公司公告](https://www.bloomsbury-ir.co.uk/media/press_releases/2026/071226.asp)，12-07 發布，2026-12-25 查證）
+  - 公告載首筆收到 720 萬英鎊（930 萬美元），後續款項仍在走行政程序。
+  - 賠付範圍：7 月[公告](https://bloomsbury-ir.co.uk/media/press_releases/2026/220726.asp)載 14,087 本列入和解，每本約 3,000 美元，扣除費用後與作者均分。
+  - 媒體稱（TNW）：Bloomsbury 預期總額約 1,400 萬英鎊，下一批款項預計 2027 年。
 - 🔎 **查無官方**（標 2026-12-04｜查 agent 逃逸、歐盟調查｜複 2027-01-18）｜**歐盟機關是否公布具體指控內容與調查依據**：執委會 11-25 午間簡報只確認對兩家各再發兩輪資料請求，未公布事件細節與調查依據；Bloomberg（12-04）稱正式程序最快 12 月、也可能延到 1 月。
   - 2026-12-20 讀官方簡報逐字稿（[Commission 視聽服務](https://audiovisual.ec.europa.eu/en/media/video/I-298550)）：發言人稱請求內容為事件數、波及歐盟的件數與風險評估變更；兩家均已回覆、AI Office 將評估，不公開波及歐盟的件數；未載立案或時程。
   - 媒體稱（[TNW 引 Bloomberg](https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg)）：依 AI Act 最高可罰全球年營收 3%；Anthropic、OpenAI 未即時回應置評；搜尋未見立案公告。
@@ -162,26 +170,33 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 原告為 ABG EPE IP LLC、Abilene Music、Raleigh Music Publishing 與數個家族信託及個人。
   - 求償實際損害與獲利，或每首最高 15 萬美元法定賠償（合計約 4,110 萬美元）；另求 DMCA 每次違反最高 2,500 與 25,000 美元。
   - 並求永久禁制令，以及銷毀訓練資料集與模型權重中的副本。
-  - 媒體稱的 4,860 萬美元，與「每首三項上限各計一次」的加總相符（推算，訴狀未寫此數）。
+  - 媒體稱的 4,860 萬美元出自訴狀所附民事案件封面表的求償欄（4,863.5 萬美元），等於內文三項最高額 4,110 萬、68.5 萬與 685 萬的加總。
   - 媒體稱 Anthropic 不同意指控、將應訴（Billboard 經 ThePrint 轉載）；官方新聞室無公告。
-- 🔎 **查無官方**（標 2026-10-22｜查 Reservoir、Suno｜複 2027-01-22）｜**Reservoir 控告 Suno 與 Anthropic 的訴狀全文或法院案號是否可查**：Billboard 報導僅標題可用，求償金額、Anthropic 角色與官方回應均未見。
-  - 2026-12-25 再查：訴狀檔案仍讀不到；媒體報導的 Anthropic 案求償額不一（1.28 億、1.51 億美元等），未見答辯或排程。
-  - 2026-11-08 查證：訴狀與案號本輪未取得（法院文件未直讀）。
+- **Reservoir 控告 Anthropic：訴狀已可查**（[訴狀全文](https://storage.courtlistener.com/recap/gov.uscourts.cand.481743/gov.uscourts.cand.481743.1.0.pdf)，2026-12-25 查證）：案號 5:26-cv-12308，加州北區聯邦法院，10-21 提告，涉 853 首作品。
+  - 原告為 Reservoir Media Management、Reservoir (UK) 與 Shapiro Bernstein & Co.。
+  - 指控三項：著作權侵害、規避技術保護措施、移除著作權管理資訊。
+  - 求償實際損害與獲利，或法定賠償每首最高 15 萬美元（合計 1.2795 億美元）；後兩項指控另計最高 213.25 萬與 2,132.5 萬美元。
+  - 媒體的 1.28 億與 1.51 億美元，差在有沒有加上後兩項（三項加總約 1.514 億，本頁計算）。
+  - 並求扣押、銷毀侵權副本，含訓練資料集與模型權重。
     - 媒體稱（Billboard、[Music Business Worldwide](https://www.musicbusinessworldwide.com/reservoir-sues-suno-for-infringment-over-1050-songs-including-tracks-by-joni-mitchell-johnny-cash-madonna-and-more/)，原文 403 僅讀搜尋摘要）：Reservoir 10-21 在加州北區聯邦法院分別提兩案。
     - 對 Suno 指 1,050 首作品、求償法定賠償約 1.864 億美元；對 Anthropic 以歌詞為主、涉 853 首作品訓練 Claude；Anthropic 向 Billboard 稱不同意指控、將積極應訴。Anthropic 官方 newsroom 無相關公告。
-  - 2026-11-22 查證：訴狀仍未直讀。媒體稱（Music Business Worldwide 搜尋摘要）案號：Suno 案 3:26-cv-12305、Anthropic 案 5:26-cv-12308；11-11 修正訴狀使兩案合計作品由 1,903 首增至 2,511 首，Anthropic 案列 1,143 首。
-- 🔎 **查無官方**（標 2026-10-21｜查 sole-source award、FedScoop｜複 2027-01-22）｜**HHS 唯一來源授予 Anthropic 聯邦合約的金額與範疇是否經官方公告**：FedScoop 報導 HHS 將做出唯一來源採購決定，先於後續更廣泛 AI 採購競標程序，合約金額、服務範疇、是否已簽署，以及是否有競爭對手提出異議均未見報導。
-  - 2026-12-25 再查：未見授予或金額公告；SAM.gov 未直接查。
+  - 修正訴狀本文未讀到。媒體稱（Music Business Worldwide 搜尋摘要）Suno 案號 3:26-cv-12305；11-11 修正訴狀使兩案合計作品由 1,903 首增至 2,511 首，Anthropic 案列 1,143 首。
+- **HHS 已與 Anthropic 簽約，三筆合計 900 萬美元**（加總為本頁計算；USAspending，2026-12-25 查證）
+  - 三筆都在 10-27 簽訂，期間 2026-10-26 至 2027-04-25；標示未經競標、只有單一來源。
+  - 金額：[484.2 萬](https://www.usaspending.gov/award/CONT_AWD_7571TE27C00002_7571_-NONE-_-NONE-)、[357.3 萬](https://www.usaspending.gov/award/CONT_AWD_7571TE27C00003_7571_-NONE-_-NONE-)、[58.5 萬](https://www.usaspending.gov/award/CONT_AWD_7571TE27C00004_7571_-NONE-_-NONE-)美元。
+  - 品項寫「ANTHROPIC SI ENTERPRISE WIDE CHAT BRIDGE」。搜尋未見競爭對手提出異議。
   - 2026-11-08 查證（[FedScoop 10-23](https://fedscoop.com/hhs-sole-source-award-to-anthropic-continues-to-raise-questions/)，引 HHS 於 SAM.gov 的公告與 HHS 發言人）：範疇已載——「有限度的服務延續」過渡合約，HHS 稱為「臨時六個月唯一來源橋接合約」。
     - 因 Anthropic 的 OneGov 折扣協議 10 月底到期，同時籌備競爭性多廠商 BPA；依簡化採購門檻程序。**到期不等於折扣消失**——官方 10-27 公告的擴大版 OneGov 協議（40% 折扣、延伸至 SLTT 政府）已接上，見本頁同節 10-27 條目（2026-11-28 核）。
-    - **金額公告未載**（FedScoop 稱若依該門檻應低於 35 萬美元，但無成本列示故不確定），是否已簽署未載，無競爭對手異議報導；採購法學者質疑唯一來源理由循環。
-  - 2026-11-22 重查 FedScoop 10-23 原文：仍稱計畫中的授予、未確認已簽署，金額與授予日未載；其後無新報導。
-- 🔎 **查無官方**（標 2026-10-19｜查 50 人以上死亡、10 億美元損害｜複 2027-01-22）｜**國會 AI 安全法案的門檻數字是否進入正式提案或遭議員公開質疑**：Yahoo／Mashable 報導遊說版法案僅逾 50 人死亡或 10 億美元損害政府才可封鎖模型，Reddit 社群質疑門檻過高，法案是否進入正式立法程序與具體提案人均未見報導。
-  - 2026-12-25 再查：Anthropic 草案仍無提案編號，未見國會議員具名提案或質疑。
+    - FedScoop 當時推估若依該門檻應低於 35 萬美元，與簽約金額不符；採購法學者質疑唯一來源理由循環。
+- **逾 50 人死傷或 10 億美元的門檻，已寫進正式提案**：眾議院 [H.R. 9925 FRONTIER Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/xhtml/BILLS-119hr9925ih.html)（2026-12-25 查證）
+  - 07-23 由 Obernolte（共和黨）與 Trahan（民主黨）等人提出，交付能源與商務委員會；搜尋未見後續審議。
+  - 「災難性風險」定義含逾 50 人死亡或重傷，或逾 10 億美元損害。
+  - 商務部長可對有迫近災難性風險的前沿模型發緊急命令，暫停或限制開發、部署與內部使用。
+  - 這不是 Anthropic 遞給國會的那份草案；該草案仍無提案編號。搜尋未見國會議員具名質疑門檻數字。
   - 2026-11-08 查證：官方未公布——[anthropic.com/news](https://www.anthropic.com/news) 10-15～11-08 無立法提案公告。
     - 媒體稱（Politico 10-16 率先披露，[Cybernews](https://cybernews.com/ai-news/anthropic-50-people/)、[TechSpot](https://techspot.com/news/114252-anthropic-wants-ai-models-blocked-only-if-they.html) 轉述）：這是 Anthropic 私下遞給國會的草案，觸發條件為可預見的迫近風險逾 50 人死亡或重傷、或逾 10 億美元損害，由商務部向法院聲請停止發布。
-    - 門檻與加州 SB 53 數字相近，批評集中在門檻過高、與 Amodei 過往說法不符。仍未見正式提案編號或具名提案議員，具名議員公開質疑亦未見。
-  - 2026-11-22 查證：同一組門檻也見於 06-05 公布的眾議院討論稿《Great American Artificial Intelligence Act of 2026》（Obernolte、Trahan 等，[BankInfoSecurity](https://www.bankinfosecurity.com/bipartisan-ai-bill-targets-frontier-labs-state-regulators-a-31903)），該稿未正式提出、無時程，「災難性風險」定義為逾 50 人死傷或 10 億美元財產損害；Anthropic 草案本身仍無提案編號。
+    - 門檻與加州 SB 53 數字相近，批評集中在門檻過高、與 Amodei 過往說法不符。
+  - 2026-11-22 查證：同一組門檻也見於 06-05 公布的眾議院討論稿《Great American Artificial Intelligence Act of 2026》（Obernolte、Trahan 等，[BankInfoSecurity](https://www.bankinfosecurity.com/bipartisan-ai-bill-targets-frontier-labs-state-regulators-a-31903)），「災難性風險」定義為逾 50 人死傷或 10 億美元財產損害；Anthropic 草案本身仍無提案編號。
   - 媒體稱（搜尋摘要）：加州州參議員 Scott Wiener 稱 Anthropic 草案保護不足；他是州議員，非國會議員。
 - 🔎 **查無官方**（標 2026-10-16｜查 美國參議院、參議院幕僚｜複 2027-01-18）｜**參議院開放 Claude 給幕僚：僅有轉述媒體，官方通知未見**：Politico（10-15）稱預期加入；
   - 2026-12-20 再查：[官方新聞室](https://www.anthropic.com/news)至 12-20 貼文無此事；軍械官通知屬參議院內部公告、未見公開頁，Bloomberg Government 10-19 報導（付費牆，僅讀到標題與摘要）仍是唯一來源。
