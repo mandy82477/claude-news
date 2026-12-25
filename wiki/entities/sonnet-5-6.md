@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "active"
 days_since_news: 3
@@ -12,13 +12,13 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 3
-inbound_links: 21
+inbound_links: 25
 attribution_count: 5
 attribution_last: "2026-12-22"
 top_source: "google-news"
-pending_count: 1
+pending_count: 0
 pending_overdue: 0
-pending_next_review: "2027-01-05"
+pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -33,7 +33,7 @@ Anthropic 主力模型最新世代，2026-12-21 發布，改進幅度優於 Sonn
 **領域：** 🤖 模型
 **別名：** claude-sonnet-5-6
 **首次出現：** 2026-12-22（本站收錄；官方發布日 2026-12-21）
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 > **發布首日**（2026-12-22）
@@ -53,7 +53,7 @@ Anthropic 主力模型最新世代，2026-12-21 發布，改進幅度優於 Sonn
 | 會擋什麼正當工作 | 比 5.5 多擋密碼學與數學研究、雙重用途生物研究。見 [[#會擋你什麼]] |
 | 有沒有變笨的回報 | 沒有：發布至今本站沒收到品質下降的回報（2026-12-23 查核）。見 [[#擅長與不擅長]] |
 | 該不該用、給誰用 | 新專案用；給界定清楚的日常工作，如修 bug、資料分析。試用判定：⏳ 剛發布、資料不足（2026-12-22 判定）|
-| 模型 ID 與升級會壞什麼 | `claude-sonnet-5-6`。三項：thinking 關不掉、結構化輸出不保證符合 schema、thinking 摘要不再串流 |
+| 模型 ID 與升級會壞什麼 | `claude-sonnet-5-6`。四項：thinking 關不掉、改先前回合回 400、結構化輸出不保證符合 schema、thinking 摘要不再串流 |
 
 Anthropic 於 2026-12-21 發布 Sonnet 5.6，與 [[entities/opus-5-6|Opus 5.6]] 同批上線，官方稱兩者改進幅度優於前代（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21 18:27 UTC）。官方模型頁的定位是「速度與智慧的最佳組合」，用於界定清楚的 coding、agent 與企業工作（2026-12-23 查證）。跨數十檔的 refactor 改用 [[entities/opus-5-6|Opus 5.6]]，延遲敏感的批量工作改用 [[entities/haiku-5-5|Haiku 5.5]]。
 
@@ -100,7 +100,7 @@ Anthropic 於 2026-12-21 發布 Sonnet 5.6，與 [[entities/opus-5-6|Opus 5.6]] 
 | 牌價（輸入／輸出，每百萬 token）| $2 ／ $10 | $2 ／ $10（沿用前代）|
 | 知識截止 | Jun 2026 | Oct 2026 |
 | 會不會停掉 | 退役不早於 2027-09-28 | 退役不早於 2027-12-21 |
-| 從舊代升上去會壞什麼 | —（基準世代）| **thinking 關不掉**，`between_tools` 回 400；結構化輸出不保證符合 schema；thinking 摘要不再串流 |
+| 從舊代升上去會壞什麼 | —（基準世代）| **thinking 關不掉**，`between_tools` 回 400；編輯先前回合回 400；結構化輸出不保證符合 schema；thinking 摘要不再串流 |
 | 官方推薦拿它做什麼 | 界定清楚的日常任務：修 bug、產出文件／簡報／試算表 | 修 bug、針對性的程式碼產生、資料分析、內容產出、看圖、agent 用工具 |
 | 我的方案能不能用 | 官方原文僅提及 Anthropic API | 付費方案內含；Free 本站未查到 |
 
@@ -110,11 +110,13 @@ Anthropic 於 2026-12-21 發布 Sonnet 5.6，與 [[entities/opus-5-6|Opus 5.6]] 
 
 - **thinking 無法關閉**（Sonnet 5.6 專屬）：把 `thinking.type` 設為 `between_tools` 的請求在 5.6 上會收到 400 錯誤，須改設為 `adaptive`，由 Claude 自行決定推理量。
   - thinking 以輸出 token 計費，想省費用可改用較低 effort 等級（[Claude Changelog](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on)，2026-12-21）。
+- **編輯先前的對話回合**：5.5 可用的這類請求，5.6 會回 400；對話中途改系統提示也一樣，要改用新訊息補指示（[官方提示指南](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)，2026-12-25 查證）。
 - **結構化輸出不保證符合 schema**（與 Opus 5.6 共用）：配不上時以 `schema_enforcement_failed` 結束，要補上這個分支處理（[Claude Changelog](https://claude.com/changelog/structured-outputs-v2)，2026-12-21）。
 - **thinking 摘要不再串流**（與 Opus 5.6 共用）：摘要改為整段一次送達（[Claude Changelog](https://claude.com/changelog/thinking-summaries-no-longer-stream)，2026-12-21）。後兩項的完整說明見 [[entities/opus-5-6#你現在拿到的是什麼]]。
 
 ### 不會壞、但行為變了
 
+- **預設 effort 由 `high` 降為 `medium`**：沒寫 effort 的請求換過來會跟著降，見 [[#跟它怎麼說話]]。
 - **時間估算變準**：與 Opus 5.6 共用，細節見 [[entities/opus-5-6#你現在拿到的是什麼]]。
 - **規格**：context 1M、最大輸出 128K、延遲標為 Fast（官方模型頁，2026-12-23 查證）。
 
@@ -148,7 +150,27 @@ Sonnet 5.6 比 5.5 多了三道防護（官方說明中心 Sonnet 模型切換�
 
 ## 跟它怎麼說話
 
-❓ **待查證**（標 2026-12-22｜查 Sonnet 5.6、prompting）｜**官方 prompting 指南**：官方已有 [Prompting Claude Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6) 一頁（2026-12-23 確認存在），內容本站尚未讀入；在那之前，前代的寫法見 [[entities/sonnet-5-5#跟它怎麼說話]]。
+官方建議先原樣跑 Sonnet 5.5 的 prompt，只在看到下列行為時才加對應的提示；提示原文在官方頁（[Prompting Claude Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)，2026-12-25 查證，本節皆出自此頁）。
+
+- **effort 預設降了一檔**：5.6 預設 `medium`，5.5 是 `high`，沒寫 effort 的請求換過來會跟著降。在意成本試 `low`，官方稱它通常仍優於 5.5；`max` 留到最後才試。
+- **同一件事可能花更多 token**：它做得更徹底，官方在 Claude Code 預設檔位測得約貴 10%。
+- **`max_tokens` 要留給 thinking**：`max` 可能把額度想完而回空答案，長程式任務在 `high`／`xhigh` 偶爾也會。
+- **要它少想**：用 `low` 加官方的「最少思考」提示，官方測得 thinking token 減半以上；長邏輯題與嚴格格式的準確度可能下降。
+  - 即使這樣，仍可能比關掉 thinking 的 5.5 慢；即時客服若嫌慢，官方說 5.5 或 Haiku 5.5 可能更合適。
+- **改系統提示只在新對話改**：對話中途改會回 400，要補指示就用新訊息。
+
+**看到這些行為，官方頁各有一段可加的提示**
+
+- **問太多，或做了沒人要的改動**：兩種情形各有對應提示。
+- **網路研究搜太久或太早停**：`max` 可能搜到 context 溢位，官方提示可減三成以上的呼叫。
+- **做了一長串工具呼叫才開口**：要求它回報進度，輸出 token 約多 8%。
+- **最終報告漏細節**：加提示後報告長 20–25%。
+- **網頁編輯驗太久**：改成先發布再短檢查，等待時間中位數減約 40–50%，約一成要再發布一次；不適用試算表與合約。
+- **computer use 在動作之間停頓**：官方有對應提示。
+- **被打斷後重複做過的事**：要求它每次變更後先寫進記憶。
+- **長任務壓縮後忘記檔案路徑**：用 compaction（beta）時，要求摘要逐字保留路徑；預設約記得八成，加了之後幾乎全記得。
+
+官方頁另有對策的還有：呼叫已移除的工具、應使用者要求丟掉格式或人設規則、引用遺失、格式比預期少、`stop_reason: "refusal"` 的處理。前代的寫法見 [[entities/sonnet-5-5#跟它怎麼說話]]。
 
 ---
 
@@ -182,6 +204,7 @@ Sonnet 4.6 沒有獨立頁，退役時程見 [[topics/model-comparison#升級與
 - [Google News/OrcaRouter：Claude Sonnet 5.6 vs 5.5: 7 Points at Max, 21 at Medium](https://news.google.com/rss/articles/CBMieEFVX3lxTE5kczl0QkxZcjFabFlkRkhYVUFSM0NmVV9PZjUxckJsQzRycWV4OFYwMENQRzVqR05UVkJMVE92cU9ldnVzQlV6MnBkVzY2RGQ5X09IcjBjZGJuYV8yYU5rMERzMjhmSk5FSGV0azVfZENPc1F3R3A2LQ?oc=5)（2026-12-21 21:04 UTC）
 - [Google News/OrcaRouter：Claude Sonnet 5.6: 59 on AA at Max, 49 at Medium Effort](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ic3kzaUhwYWYtbjNHdEpuVFVhQnpxZEtzN3AybGZ2MjFOdk1jd2RoZnpqVFZ2UlVxeExPWDZHN3ZnLW1Dc0VFVi0xTDlqeVhDM2QyMmR3VmVnZmdjSzVRSU85M0xfYVU?oc=5)（2026-12-21 20:37 UTC）
 - [官方文件：Claude Sonnet 5.6 模型頁](https://platform.claude.com/docs/en/models/sonnet-5-6/overview)、[Claude Code 模型設定](https://code.claude.com/docs/en/model-config)（2026-12-23 查證）
+- [官方文件：Prompting Claude Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)（2026-12-25 查證）
 - [[news/2026-12-22]]
 
 ## 歷史記錄

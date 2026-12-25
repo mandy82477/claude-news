@@ -5,13 +5,13 @@ type: "person"
 status: "active"
 domain: "👤 人物"
 last_updated: "2026-12-25"
-last_news_update: "2026-09-11"
+last_news_update: "2026-09-12"
 status_main: "active"
-days_since_news: 105
+days_since_news: 104
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 105
+days_since_news_subtree: 104
 inbound_links: 13
 attribution_count: 2
 attribution_last: "2026-09-11"
@@ -35,7 +35,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **為何追蹤：** 2026-09 離職後公開警告 AI 研究進展恐失控
 **首次出現：** 2026-09-11
 **最後更新：** 2026-12-25
-**最後新聞更新：** 2026-09-11
+**最後新聞更新：** 2026-09-12
 
 > **最新報導**（2026-09-11）
 > Benton 曾任 Anthropic 安全研究團隊負責人，NBC 具名專訪確認其離職與警告；事件全貌見 [[topics/recursive-self-improvement]]。他曾主管 Anthropic 安全研究，這是本波警告中唯一來自內部安全負責人層級的第一手評估。
@@ -72,6 +72,6 @@ NBC News 於 2026-09-10 刊出對 Benton 的首次專訪，報導稱他曾在 An
 
 ## 歷史記錄
 
-- 2026-09-12：Times of India、ESG Dive 跟進 09-11 的 X 辭職聲明，「我們可能撐不過這個」（2026-09-26 查證：先前未具名，一度誤判可能指 [[entities/jacob-coxon]]，現查證確認為本人）
+- 2026-09-12：Times of India、ESG Dive 跟進 09-11 的 X 辭職聲明，「我們可能撐不過這個」（2026-09-26 查證：先前未具名，一度誤判可能指 [[entities/jacob-coxon]]，現查證確認出自本人 09-11 貼文；後續報導，非本人新發言）
 - 2026-09-11：於 X 發文（@JoeJBenton）證實離開 Anthropic 安全研究團隊，稱「我們可能撐不過這個」，將轉往 METR 從事自主性 AI 風險評估
 - 2026-09-10：接受 NBC News 首次專訪，稱已離開 Anthropic 安全研究團隊領導職務，警告先進 AI 研究進展恐失控（NBC News）

@@ -359,15 +359,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 原始條目見 [[topics/community-tech-patterns-archive#2026-08]]
 
-#### Reddit：fork 子代理每次工具呼叫疑似重送整段對話歷史，四個平行子代理耗用約 200 萬 tokens（2026-08-27）
-
-- **主線：** 並行規模、Context 管理
-- **核心模式：** 使用者觀察到 Claude Code 用 "fork" 子代理分工重構程式碼時，四個平行子代理總共耗用約 200 萬 tokens，懷疑根因是每次工具呼叫都重送整段對話歷史，而非只送當次所需的增量內容
-- **與既有模式的關係：** 若機制屬實，將是本頁「並行 Agent 規模化」類別下一種此前未被量化的 token 放大源——與既有的 AgentWatch runtime budget enforcement（預算層攔截）、Context Window 診斷法（07-10，先測量再究責 MCP）互補：本則指向的是子代理 fork 機制本身的重送設計，而非上層工具或 MCP 的 context 消耗；歸入主線 [[topics/community-large-codebase-workflow]] 並行規模／Context 管理雙主線
-- **訊號強度：** 單一 Reddit 回報；機制方向已查證（詳見 [[topics/community-large-codebase-workflow#1. 並行規模：幾個 agent 同時跑會互踩？]] ⟨Q-01⟩，查證日 2026-09-20），「200 萬 tokens」數字仍為單一觀察，本頁僅記錄其對並行 agent token 經濟的影響
-- **來源：** 「"fork" subagents in Claude Code inherit your entire conversation, and resend it on every single tool call?」— Reddit r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1vzvixh/fork_subagents_in_claude_code_inherit_your_entire/)
-- **成熟度：** ⏳ 新興（單一使用者觀察，機制方向已獲官方文件間接證實，具體倍數仍待第三方覆核）
-
 ### 2026-07
 
 - **本地合併佇列（07-30，HN）：** 作者以 4–5 個平行 agent 在 8GB MacBook Air 上每天推近 90 次 commit；各分支同時建置會拖垮機器、每次推送都跑 CI 則帳單難負擔，改讓提交排隊、逐一完整建置測試後才合併。單一開發者，尚待採用回饋。

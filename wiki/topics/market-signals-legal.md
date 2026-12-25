@@ -3,7 +3,7 @@ page: "topics/market-signals-legal"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-22"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
 days_since_news: 5
@@ -15,8 +15,8 @@ inbound_links: 14
 attribution_count: 19
 attribution_last: "2026-12-20"
 top_source: "google-news"
-pending_count: 27
-pending_overdue: 8
+pending_count: 25
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 3
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-11
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-20
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：訴訟、機關調查、政府採用與流失 15 條線 24 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -109,35 +109,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 機制：Anthropic 稱上修理由是整體能力進展，非具體事件；缺乏事件佐證，難判下次上修時點。
 - 下次怎麼認：看到官方調整風險等級，先問是因為發生了什麼事，還是只是整體推進。
 
-### 💰 Fedscoop：CFTC 擬繞過公開競標、經 Carahsoft 單一來源採購 Claude for Government（2026-12-10）
-
-**一眼**：⚖️ 兩面（數字型，動到政府採購合約規模，線上首次揭露具體金額）｜誰有感：無（未上市）｜硬度：跨媒體與社群多來源（Fedscoop，經 Hacker News 12 分）｜線：聯邦行政機關採用 Claude ▸ 第 2 則
-
-**為什麼這樣判**：新資訊是 Fedscoop 報導 CFTC 於 SAM.gov 發布意向書，稱市場調查顯示唯有 Claude 符合需求，擬經 Carahsoft 以單一來源方式採購 Claude for Government，合約基期 1 年、可展延 4 個選項年，天花板約 950 萬美元、起始撥款 15 萬美元；此前本線 10-20 開線的 HHS 唯一來源採購僅標題可用，未附任何金額，本則首次替這條線補上具體合約規模數字。判兩面是因為繞過公開競標對 Anthropic 是直接的政府採購優勢，且是本線第二個採用同一模式的聯邦機關，顯示模式正在擴散；但 950 萬美元天花板規模對 Anthropic 整體營收不具重大性，唯一來源授予仍可能引來落選廠商異議或問責審查。事實見 [[topics/anthropic-government-policy#現在有哪幾條線在動]]。
-
-**下一個催化劑**：合約是否正式簽署並公告；是否有廠商對此唯一來源授予提出異議或申訴；是否有第三個聯邦機關跟進同一採購模式。
-
-**你的選項**：(a) 什麼都不做，950 萬美元天花板對 Anthropic 整體營收規模不具重大性；(b) 想追蹤政府採用線的讀者，把這則與既有 10-20 HHS 唯一來源並列看，留意同一採購模式是否持續在不同機關複製。
-
-**一課｜複習：唯一來源合約是雙面刃**
-- 這一則跟 10-20 不一樣在哪：HHS 無金額；CFTC 首次附具體天花板與起始撥款數字。
-- 下次怎麼認：看到「唯一來源」授予 Claude，先抓金額與機關數，判斷是否擴散。
-
-### 💰 Anthropic 官方更新 Usage Policy，禁止用 Claude 研發加密演算法突破（2026-12-09）
-
-**一眼**：⚖️ 兩面（敘事型，未動財務數字，官方自估僅影響 <0.006% Opus session）｜誰有感：Anthropic（NASDAQ: ANT）｜硬度：官方一手（Anthropic Usage Policy 更新）｜線：加密研究使用限制 ▸ 開線
-
-**為什麼這樣判**：新資訊是 Anthropic 今天更新 Usage Policy，禁止用 Claude 研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5、Fable 5.2、Mythos 5.2，官方估計影響 <0.006% Opus session；The Guardian 另引研究員 Sam McCandlish 發言，提及 NSA 據傳考慮限制 AI 協助密碼學研究。此前本頁未判讀過用途限制類的政策更新，12-02 那則是 Anthropic 自己發現加密突破後自願延後模型開發，這次方向相反——改限制使用者做同類研究。判兩面是因為自我設限強化安全領先敘事、對受管制產業客戶是信任加分，但若 NSA 正式跟進限制，可能是整個產業更嚴格監管的前兆；同日 Bloomberg 另報導比特幣選擇權市場出現買盤、歸因為對本次政策的反應，但 Bitcoin 與 Anthropic 無直接業務關聯，僅反映敘事外溢。事實見 [[topics/anthropic-government-policy]]；這次禁令背後的加密弱點發現與防護層級，技術面見 [[topics/ai-agent-safety-cyber#模型網攻能力與防護]]。
-
-**下一個催化劑**：NSA 或其他政府機關是否正式公布限制 AI 協助密碼學研究的政策；是否有競爭對手跟進類似使用限制；是否有具名受影響的研究用例揭露。
-
-**你的選項**：(a) 什麼都不做，官方自估影響 <0.006% Opus session，對既有營收衝擊可忽略；(b) 做密碼學或資安研究的讀者，留意正式政策條文是否列出申訴或例外流程。
-
-**一課｜自我設限也可能是監管先手棋**
-- 概念：公司主動限制自家產品某類用途，有時是為了在政府正式立法前先定義「可接受使用」邊界。
-- 機制：自己劃線禁止高風險用途，比等政府立法再被動遵守更能保留規則話語權，也降低被究責機率。
-- 下次怎麼認：看到公司「自願限制」某類高風險用途，先問是純安全考量，還是搶在監管出手前先定義規則。
-
 ---
 
 ## 回顧結算
@@ -159,10 +130,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - ❓ **待查證**（標 2026-12-16｜查 METR、independent evaluators｜複 2026-12-30）｜**是否有具名國家或議員正式回應 2027 立法倡議；METR 內嵌評估者的實際運作細節是否進一步揭露**：Anthropic 官方部落格僅稱已嵌入並呼籲立法，具名回應與運作細節均未見報導。
 - ❓ **待查證**（標 2026-12-16｜查 halt frontier AI development、other labs｜複 2026-12-30）｜**多州政府對 Anthropic、OpenAI 提訴的具體州別與法律依據是否經官方或具名報導披露**：Axios 報導僅標題層級，州別、法律依據與訴求條款均未見報導。
-- ❓ **待查證**（標 2026-12-11｜查 Risk Report、risk-report-updates｜複 2026-12-25）｜**風險上修是否有具體觸發事件；其他機關是否正式回應**：官方稱理由非具體事件、是整體能力進展，觸發因素與機關回應均未見報導。
-- ❓ **待查證**（標 2026-12-10｜查 CFTC、Carahsoft｜複 2026-12-24）｜**CFTC 經 Carahsoft 單一來源採購 Claude for Government 合約是否正式簽署並公告；是否有廠商提出異議**：Fedscoop 報導為意向書階段，官方新聞室與 SAM.gov 後續公告均未見。
-- ❓ **待查證**（標 2026-12-09｜查 cryptanalysis、Usage Policy｜複 2026-12-23）｜**NSA 或其他政府機關是否正式公布限制 AI 協助密碼學研究的政策；是否有競爭對手跟進類似使用限制**：The Guardian 稱 NSA 據傳考慮限制，官方正式政策與同業動向均未見報導。
-- ❓ **待查證**（標 2026-12-07｜查 Bloomsbury、著作權和解｜複 2026-12-21）｜**Bloomsbury 著作權和解後續賠付款項（下一波金額與對象）是否披露**：The Times／Euronews 確認首波撥款 £7.2m／€8.6m 後，後續賠付規模與時程均未見報導。
+- **風險上修的觸發原因**：官方稱非因內部事件或觀察到的異常，主因是內部模型 Model 7 能力大幅超前（[官方更新](https://www.anthropic.com/news/risk-report-updates)，2026-12-25 查證）。搜尋未見其他機關正式回應。
+- ❓ **待查證**（標 2026-12-10｜查 CFTC、Carahsoft｜複 2027-01-08）｜**CFTC 經 Carahsoft 單一來源採購 Claude for Government 合約是否正式簽署並公告；是否有廠商提出異議**：Fedscoop 報導為意向書階段，官方新聞室與 SAM.gov 後續公告均未見。
+  - 2026-12-25 查證（[FedScoop](https://fedscoop.com/cftc-sole-source-anthropic-claude-carahsoft/)，12-10 更新）：仍為意向，未見授予或廠商異議；上限約 950 萬美元、起始 15 萬美元，一年加四個選擇年。SAM.gov 未直接查。
+- ❓ **待查證**（標 2026-12-09｜查 cryptanalysis、Usage Policy｜複 2027-01-08）｜**NSA 或其他政府機關是否正式公布限制 AI 協助密碼學研究的政策**：仍僅媒體說法，未見正式政策。
+  - **同業已跟進**：OpenAI 12-17 起在[使用政策](https://openai.com/policies/usage-policies/)禁止開發或改良對廣泛使用密碼的攻擊（2026-12-25 查證）。
+- ❓ **待查證**（標 2026-12-07｜查 Bloomsbury、著作權和解｜複 2027-01-08）｜**Bloomsbury 著作權和解後續賠付款項（下一波金額與對象）是否披露**：The Times／Euronews 確認首波撥款 £7.2m／€8.6m 後，後續賠付規模與時程均未見報導。
+  - 媒體稱（TNW，2026-12-25 查證）：Bloomsbury 預期總額約 1,400 萬英鎊，下一批款項預計 2027 年；公司公告原文未讀到。
 - 🔎 **查無官方**（標 2026-12-04｜查 agent 逃逸、歐盟調查｜複 2027-01-18）｜**歐盟機關是否公布具體指控內容與調查依據**：執委會 11-25 午間簡報只確認對兩家各再發兩輪資料請求，未公布事件細節與調查依據；Bloomberg（12-04）稱正式程序最快 12 月、也可能延到 1 月。
   - 2026-12-20 讀官方簡報逐字稿（[Commission 視聽服務](https://audiovisual.ec.europa.eu/en/media/video/I-298550)）：發言人稱請求內容為事件數、波及歐盟的件數與風險評估變更；兩家均已回覆、AI Office 將評估，不公開波及歐盟的件數；未載立案或時程。
   - 媒體稱（[TNW 引 Bloomberg](https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg)）：依 AI Act 最高可罰全球年營收 3%；Anthropic、OpenAI 未即時回應置評；搜尋未見立案公告。
@@ -184,22 +158,26 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-10-28｜查 加州州長、法院封鎖｜複 2027-02-01）｜**Anthropic 向加州州長提出法院封鎖模型權力的主張是否進入正式法案**：2026-11-14 查官方 [anthropic.com/news](https://www.anthropic.com/news) 至 11-10 貼文未載。
   - 2026-12-20 再查：[官方新聞室](https://www.anthropic.com/news)至 12-20 貼文無此信；媒體稱（Reuters 10-28，經 [The Star](https://www.thestar.com.my/tech/tech-news/2026/10/29/anthropic-tells-california-governor-courts-should-be-able-to-block-risky-ai-models)）信件是 10-15 致 Newsom 的建議、不是法案，州長辦公室未回應，信件原文無公開連結。
   - 媒體稱（Politico 首報，Anthropic 發言人證實信件屬實）：10-15 致 Newsom 的信主張由獨立評估者向加州檢察長回報風險、檢察長可聲請法院暫停高風險模型；屬建議、不是法案，未見州府回應或加州採納。
-- 🔎 **查無官方**（標 2026-10-25｜查 Elvis Presley、音樂著作權｜複 2026-12-22）｜**Elvis Presley 版權方控告 Anthropic 一案的訴狀全文、原告身分與求償金額是否可查**：Billboard、Hollywood Reporter 報導僅標題可用，原告具體身分、求償金額與 Anthropic 官方回應均未見報導。
-  - 2026-11-08 查證：訴狀全文本輪未取得（法院文件未直讀）；Anthropic newsroom 無相關公告。
-    - 媒體稱（Billboard 經 [ThePrint](https://theprint.in/feature/all-shook-up-return-to-sender-elvis-presleys-songs-ai-suit/3081988/) 轉載，10-23 提告）：原告含 Presley 音樂與肖像權擁有者 Authentic Brands Group 旗下 ABG EPE IP LLC 及多名出版商、信託與個人；指控以 274 首歌曲歌詞訓練 Claude，且輸出會近似重現歌曲。
-    - 法定賠償最高約 4,110 萬美元（各報細節略有出入），並求銷毀訓練資料中的未授權副本；Anthropic 稱不同意指控、將應訴。
-  - 2026-11-22 查證：訴狀仍未直讀。媒體稱（Music Business Worldwide、MusicTech 搜尋摘要）案號 5:26-cv-12473，ABG EPE IP LLC v. Anthropic，加州北區聯邦法院；MusicTech 稱法定賠償最高 4,110 萬美元，MBW 標題稱逾 4,860 萬美元，兩者口徑未對上。
-- 🔎 **查無官方**（標 2026-10-22｜查 Reservoir、Suno｜複 2026-12-22）｜**Reservoir 控告 Suno 與 Anthropic 的訴狀全文或法院案號是否可查**：Billboard 報導僅標題可用，求償金額、Anthropic 角色與官方回應均未見。
+- **Elvis Presley 版權方控告 Anthropic：訴狀已可查**（[訴狀全文](https://wreg.com/wp-content/uploads/sites/18/2026/10/ELVIS-ANTHROPIC-LAWSUIT-1.pdf)，2026-12-25 查證）：案號 5:26-cv-12473，10-23 提告，涉 274 首作品。
+  - 原告為 ABG EPE IP LLC、Abilene Music、Raleigh Music Publishing 與數個家族信託及個人。
+  - 求償實際損害與獲利，或每首最高 15 萬美元法定賠償（合計約 4,110 萬美元）；另求 DMCA 每次違反最高 2,500 與 25,000 美元。
+  - 並求永久禁制令，以及銷毀訓練資料集與模型權重中的副本。
+  - 媒體稱的 4,860 萬美元，與「每首三項上限各計一次」的加總相符（推算，訴狀未寫此數）。
+  - 媒體稱 Anthropic 不同意指控、將應訴（Billboard 經 ThePrint 轉載）；官方新聞室無公告。
+- 🔎 **查無官方**（標 2026-10-22｜查 Reservoir、Suno｜複 2027-01-22）｜**Reservoir 控告 Suno 與 Anthropic 的訴狀全文或法院案號是否可查**：Billboard 報導僅標題可用，求償金額、Anthropic 角色與官方回應均未見。
+  - 2026-12-25 再查：訴狀檔案仍讀不到；媒體報導的 Anthropic 案求償額不一（1.28 億、1.51 億美元等），未見答辯或排程。
   - 2026-11-08 查證：訴狀與案號本輪未取得（法院文件未直讀）。
     - 媒體稱（Billboard、[Music Business Worldwide](https://www.musicbusinessworldwide.com/reservoir-sues-suno-for-infringment-over-1050-songs-including-tracks-by-joni-mitchell-johnny-cash-madonna-and-more/)，原文 403 僅讀搜尋摘要）：Reservoir 10-21 在加州北區聯邦法院分別提兩案。
     - 對 Suno 指 1,050 首作品、求償法定賠償約 1.864 億美元；對 Anthropic 以歌詞為主、涉 853 首作品訓練 Claude；Anthropic 向 Billboard 稱不同意指控、將積極應訴。Anthropic 官方 newsroom 無相關公告。
   - 2026-11-22 查證：訴狀仍未直讀。媒體稱（Music Business Worldwide 搜尋摘要）案號：Suno 案 3:26-cv-12305、Anthropic 案 5:26-cv-12308；11-11 修正訴狀使兩案合計作品由 1,903 首增至 2,511 首，Anthropic 案列 1,143 首。
-- 🔎 **查無官方**（標 2026-10-21｜查 sole-source award、FedScoop｜複 2026-12-22）｜**HHS 唯一來源授予 Anthropic 聯邦合約的金額與範疇是否經官方公告**：FedScoop 報導 HHS 將做出唯一來源採購決定，先於後續更廣泛 AI 採購競標程序，合約金額、服務範疇、是否已簽署，以及是否有競爭對手提出異議均未見報導。
+- 🔎 **查無官方**（標 2026-10-21｜查 sole-source award、FedScoop｜複 2027-01-22）｜**HHS 唯一來源授予 Anthropic 聯邦合約的金額與範疇是否經官方公告**：FedScoop 報導 HHS 將做出唯一來源採購決定，先於後續更廣泛 AI 採購競標程序，合約金額、服務範疇、是否已簽署，以及是否有競爭對手提出異議均未見報導。
+  - 2026-12-25 再查：未見授予或金額公告；SAM.gov 未直接查。
   - 2026-11-08 查證（[FedScoop 10-23](https://fedscoop.com/hhs-sole-source-award-to-anthropic-continues-to-raise-questions/)，引 HHS 於 SAM.gov 的公告與 HHS 發言人）：範疇已載——「有限度的服務延續」過渡合約，HHS 稱為「臨時六個月唯一來源橋接合約」。
     - 因 Anthropic 的 OneGov 折扣協議 10 月底到期，同時籌備競爭性多廠商 BPA；依簡化採購門檻程序。**到期不等於折扣消失**——官方 10-27 公告的擴大版 OneGov 協議（40% 折扣、延伸至 SLTT 政府）已接上，見本頁同節 10-27 條目（2026-11-28 核）。
     - **金額公告未載**（FedScoop 稱若依該門檻應低於 35 萬美元，但無成本列示故不確定），是否已簽署未載，無競爭對手異議報導；採購法學者質疑唯一來源理由循環。
   - 2026-11-22 重查 FedScoop 10-23 原文：仍稱計畫中的授予、未確認已簽署，金額與授予日未載；其後無新報導。
-- 🔎 **查無官方**（標 2026-10-19｜查 50 人以上死亡、10 億美元損害｜複 2026-12-22）｜**國會 AI 安全法案的門檻數字是否進入正式提案或遭議員公開質疑**：Yahoo／Mashable 報導遊說版法案僅逾 50 人死亡或 10 億美元損害政府才可封鎖模型，Reddit 社群質疑門檻過高，法案是否進入正式立法程序與具體提案人均未見報導。
+- 🔎 **查無官方**（標 2026-10-19｜查 50 人以上死亡、10 億美元損害｜複 2027-01-22）｜**國會 AI 安全法案的門檻數字是否進入正式提案或遭議員公開質疑**：Yahoo／Mashable 報導遊說版法案僅逾 50 人死亡或 10 億美元損害政府才可封鎖模型，Reddit 社群質疑門檻過高，法案是否進入正式立法程序與具體提案人均未見報導。
+  - 2026-12-25 再查：Anthropic 草案仍無提案編號，未見國會議員具名提案或質疑。
   - 2026-11-08 查證：官方未公布——[anthropic.com/news](https://www.anthropic.com/news) 10-15～11-08 無立法提案公告。
     - 媒體稱（Politico 10-16 率先披露，[Cybernews](https://cybernews.com/ai-news/anthropic-50-people/)、[TechSpot](https://techspot.com/news/114252-anthropic-wants-ai-models-blocked-only-if-they.html) 轉述）：這是 Anthropic 私下遞給國會的草案，觸發條件為可預見的迫近風險逾 50 人死亡或重傷、或逾 10 億美元損害，由商務部向法院聲請停止發布。
     - 門檻與加州 SB 53 數字相近，批評集中在門檻過高、與 Amodei 過往說法不符。仍未見正式提案編號或具名提案議員，具名議員公開質疑亦未見。

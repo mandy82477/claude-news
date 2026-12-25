@@ -4,7 +4,7 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "active"
 matrix_role: "產品"
@@ -13,14 +13,14 @@ parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
 days_since_news_subtree: 1
-inbound_links: 126
+inbound_links: 125
 attribution_count: 881
 attribution_last: "2026-12-18"
 top_source: "github-issues"
-pending_count: 12
-pending_overdue: 3
+pending_count: 9
+pending_overdue: 0
 pending_next_review: "2026-12-26"
-pending_signalled: 2
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 
 > **最新動態**（2026-12-24）
@@ -98,7 +98,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Messages API 推出 async tools（官方 release notes，2026-12-09）**：慢工具先回 `status: "running"`，Claude 繼續做事，結果好了再送；Managed Agents 另有 beta 版
   - 媒體稱 GA，官方該條未標 GA 或 beta 字樣（[來源](https://platform.claude.com/docs/en/release-notes/overview)，2026-12-12 查證）
 - **Claude Code 執行檔改預先編譯（v2.1.339 CHANGELOG，2026-12-12 查證）**：各平台二進位檔改 ahead-of-time 編譯，忽略 `BUN_INSPECT` 與多數 `BUN_OPTIONS`，Linux／macOS 堆疊上限須 ≥ 540 KB
-  - ❓ **待查證**（標 2026-12-10｜查 Rust rewrite、v2.1.339｜複 2026-12-24）｜**The New Stack 稱此即「不重寫 Rust 的加速法」**（2026-12-10，僅標題）：加速幅度官方未載；底層為 Bun 見 [[entities/claude-code-releases]]
+  - **加速幅度**：Bun 官方稱 Claude Code 記憶體與 CPU 各少約 40%、啟動快 20%、執行檔小 22%（與 v2.1.337 比，[Bun v1.5](https://bun.com/blog/bun-v1.5)，2026-12-25 查證）；底層見 [[entities/claude-code-releases]]
+- **Claude Enterprise「Auto」自動選模型（beta，2026-12-14）**：依新對話第一則訊息挑 Haiku 5.5／Sonnet 5.5／Opus 5.5 與推理強度（[官方公告](https://claude.com/changelog/auto-model-router-beta)，2026-12-25 查證）
+  - 僅符合資格的 Enterprise 組織，管理員在 Organization settings > Models 開啟；按選中模型的標準費率計費，成員可改選。見 [[entities/cowork]]。
+- **雲端環境與 API 金鑰的官方作法**（[官方雲端環境文件](https://code.claude.com/docs/en/cloud-environments)，2026-12-25 查證）：
+  - Pro／Max／Ultra 首次在網頁開通時自動取得 Default 環境，不必手動建立。
+  - Claude 需要金鑰時，在 claude.ai/code 顯示的表單輸入，存成 network secret；不要貼進訊息。
+  - 2026-11-07 兩篇轉述稱「自動配置 repo 與金鑰」，文件載的是環境自動建立與表單存金鑰，未載自動配置 repo。
+  - 現行機制為 Default 環境（無預設 setup script）、環境變數／setup script 與需手動加入的 network secrets
+  - Team／Enterprise 的 Quick setup 僅簡化 GitHub 連接與首個環境建立（[Cloud environments](https://code.claude.com/docs/en/cloud-environments)、[Claude Code in the cloud](https://code.claude.com/docs/en/claude-code-on-the-web)）
 
 **縮 context／省 token（官方動向，2026-12-12 查證）：**
 
@@ -118,7 +126,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - `support.claude.com`／`code.claude.com` 週更與 changelog 均未見此項，僅媒體轉述；查證 2026-09-26，2026-12-05 再查仍無
   - 官方僅見 Desktop 的「Your usage limits」卡與 Claude Code 設定頁，為不同介面（[Cowork changelog](https://claude.com/docs/cowork/changelog)）
   - 2026-10-31 複查 Help Center release notes（9 月條目 09-01／10／15／16／22／25／28，無此項）、`code.claude.com/docs/en/mobile.md` 與 changelog 仍無，結論不變。
-- ❓ **待查證**（標 2026-12-07｜查 Auto router、TestingCatalog｜複 2026-12-21｜訊 2026-12-18）｜**Claude Enterprise 內測「Auto」自動選模型路由器**（2026-12-07，僅標題）：12-14 官方已公告進入 beta，見 [[entities/cowork]]。
 - 🔎 **查無官方**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2027-01-02）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
   - 2026-12-19 查 claude.com/changelog，無對應條目
 - 🔎 **查無官方**（標 2026-12-04｜查 Vercel、extraction｜複 2027-01-02）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
@@ -128,11 +135,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-11-26｜查 Google Drive、file browser｜複 2026-12-26）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：官方說明中心現只有挑檔器，獨立的檔案瀏覽介面官方未載。
 - 挑檔器用法：聊天按「+」選「Add from Google Drive」、可選最近檔案或貼連結；專案 Files 區可加 Drive（僅私人專案）（[來源](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)，2026-12-12 查證）。
 - **財經媒體（The Motley Fool，2026-11-17）稱 Anthropic 推出「Claude Sheets」屬實**：官方說明中心已有 [Get started with Claude Sheets](https://support.claude.com/en/articles/18324300)（beta，2026-11-10 起，2026-12-05 查證）；非 Claude Code 功能，細節見 [[entities/claude-workspace-suite]]。
-- 🔎 **查無官方**（標 2026-11-07｜查 自動設定、API 金鑰｜複 2026-12-21）｜**Claude Code Cloud 據報新增自動設定 repo 與 API 金鑰**（Google News／FourWeekMBA＋Pasquale Pillitteri，2026-11-07，僅標題）
-  - 兩篇低流量轉述來源稱雲端開新任務可自動配置 repo 與 API 金鑰，省去手動初始化
-  - 官方文件與 changelog 未見對應條目；2026-11-21 再查官方雲端文件仍未見
-  - 現行機制為 Default 環境（無預設 setup script）、環境變數／setup script 與需手動加入的 network secrets
-  - Team／Enterprise 的 Quick setup 僅簡化 GitHub 連接與首個環境建立（[Cloud environments](https://code.claude.com/docs/en/cloud-environments)、[Claude Code in the cloud](https://code.claude.com/docs/en/claude-code-on-the-web)）
 - **Anthropic 使用政策更新：新增禁止對模型持續且無謂的辱虐行為**：官方公告（2026-10-08 發布、**2026-11-12 生效**）新增「sustained and needless abusive or cruel behavior toward our models」禁令，僅針對無明顯目的的極端情況
   - 一般挫折、反駁、黑暗創作題材與模型測試／研究不在範圍，主要執行手段仍是 Claude 結束對話。Forbes 2026-11-06 報導的「別對 Claude 太差」即此條（來源：[2026 usage policy update](https://anthropic.com/news/2026-usage-policy-update)，查證 2026-11-21）
 - **漏洞修補負向對照（訊號待驗）**：SiliconANGLE 報導 Cogent Security 的 VR-1.1 模型在漏洞修補測試分數超越 Claude Code 與 Codex（2026-11-03）

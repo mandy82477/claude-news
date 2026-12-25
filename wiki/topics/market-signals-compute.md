@@ -3,7 +3,7 @@ page: "topics/market-signals-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-22"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-16"
 status_main: "ongoing"
 days_since_news: 9
@@ -15,8 +15,8 @@ inbound_links: 8
 attribution_count: 8
 attribution_last: "2026-12-15"
 top_source: "google-news"
-pending_count: 17
-pending_overdue: 2
+pending_count: 16
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 3
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-16
-**最後更新：** 2026-12-22
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-16
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：晶片商循環融資、Nscale 等 9 條線 14 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -97,21 +97,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 機制：供應商融資卡關時，買方出手補貼利息能換取供應商繼續建置，但買方自己要多扛一筆原本不屬於自己的成本。
 - 下次怎麼認：看到「為……的債務提供補貼／擔保」字眼，先問這筆負擔會不會反映進出資方自己的財報風險因素。
 
-### 💰 Yahoo Finance／Bloomberg／WSJ：Nscale 傳因融資問題，在 Anthropic 450 億美元資料中心案啟動「managed ramp-down」（2026-12-10）
-
-**一眼**：📉 負面（敘事型，未見具體金額，動到既有 Nscale 第二筆 450 億美元合約的磋商進度與交付時程）｜誰有感：無（未上市；Nscale 本身亦未上市）｜硬度：跨媒體多來源（Yahoo Finance、Bloomberg、WSJ 同日報導，均僅標題層級）｜線：Nscale 算力合約規模 ▸ 第 4 則
-
-**為什麼這樣判**：新資訊是三家財經媒體同日報導 Nscale 因融資問題（Bloomberg 稱「現金吃緊」、WSJ 稱「融資卡關」）在 Anthropic 原本承諾投入約 450 億美元的資料中心擴建案啟動「managed ramp-down」（有管理地縮減建置）；此前本線第 2、3 則記錄的是雙方磋商第二筆合約規模與 Nvidia 洽談信用支持，均未出現供應商因自身財務壓力縮減建置進度的訊號，本則首次出現執行面的負面訊號。判負面是因為縮減建置直接拖延既有算力承諾的交付時程，雖依既有 09-29 行使權利後的磋商條款，破局時 Anthropic 可轉向其他供應商，但這會拉長取得這批容量的時間；三家媒體僅標題層級，具體縮減規模、是否已正式撤回合約與影響時程均未見報導。事實見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]] Nscale（第二筆）列。
-
-**下一個催化劑**：Nscale 或 Anthropic 官方是否證實縮減規模與時程；磋商最終走向簽約、撤回或恢復建置（下一個觸發點）。
-
-**你的選項**：(a) 什麼都不做，縮減規模與時程均未揭露，無法估算對整體算力供給的實際影響；(b) 想追蹤算力布局系列的讀者，把這則與既有 09-21 開線、10-19 第 2 則、10-30 Nvidia 信用支持第 3 則並列看，觀察這筆第二筆合約是走向簽署還是撤回。
-
-**一課｜供應商缺錢，你的時程先遲**
-- 概念：算力供應商自身財務壓力會直接反映在買方的建置時程上，即使合約未破局。
-- 機制：供應商缺資金就先緩建、晚交付；買方的風險從「要不要簽」變成「簽了會不會準時到」。
-- 下次怎麼認：看到供應商被報「現金吃緊」「融資卡關」「ramp-down」，先問交付時程受不受影響。
-
 ---
 
 ## 回顧結算
@@ -135,7 +120,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-11-22｜查 TeraWulf、擔保金額、信用擔保條件｜複 2026-12-26）｜**TeraWulf 肯塔基園區融資的擔保金額與條件**：2026-12-12 WebSearch：媒體稱（DCD、Unite.AI）擔保支撐約 190 億美元（$19 billion）、20 年的 Anthropic 租約承諾
   - 3 份信用支持協議（11-04 簽）分別對應 CB-1／CB-2／CB-3，租約 20 年、約 401MW（肯塔基 Hawesville）；8-K 原文（2026-12-12 已核）未載擔保金額上限、終止費金額與租約總額，「約 190 億美元」僅為媒體口徑
 - ❓ **待查證**（標 2026-12-15｜查 interest-cost subsidy、Data Center Debt｜複 2026-12-29）｜**利息成本補貼的規模與涵蓋範圍是否經官方或更多媒體補充；是否專指 Nscale 的 managed ramp-down**：Bloomberg 僅標題層級，補貼規模、涵蓋哪些債務均未見報導。
-- ❓ **待查證**（標 2026-12-10｜查 managed ramp-down、融資卡關｜複 2026-12-24）｜**Nscale 因融資問題縮減 Anthropic 資料中心案的規模、時程與是否正式撤回合約是否經官方證實**：Yahoo Finance、Bloomberg、WSJ 三家報導均僅標題層級，具體縮減規模、時程與合約狀態均未見官方說法。
+- **Nscale 縮減屬暫停，不是撤約**：媒體引 Nscale 12-09 聲明，西維吉尼亞 Monarch 園區「managed ramp-down」，預期 2027 Q1 融資到位後復工（[TNW](https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends)，2026-12-25 查證）。
+  - 媒體稱（Bloomberg）若交付延誤，Anthropic 可能有權退出；Anthropic 未回應。
 - 🔎 **查無官方**（標 2026-11-25｜查 Messages API、Rust｜複 2026-12-26）｜**Messages API 改寫為 Rust 降低 CPU 消耗 70% 是否反映進下一份財報的毛利率數字**
 - Rust 遷移查證（2026-12-12 查官方 [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)，2026-11-25）：全文僅講 CPU、記憶體、延遲與流量成長，未提毛利率、成本節省或財務影響；財報佐證尚無。
 - Rust 遷移**量測口徑已公開**：70% 為「約 70% less CPU per request」，取七日均值、以遷移前為 100 的指數，圖說註明 CPU 僅涵蓋「one region」（未具名），非全區
@@ -144,7 +130,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-11-28 查：anthropic.com 無相關官方稿；11-10 第二次修訂 S-1 原文（sec.gov）本環境連不上，未核對。
   - 媒體稱（[FourWeekMBA](https://fourweekmba.com/ai-anthropics-34-9b-lambda-compute-deal-is-now-terminable/)、[Crypto Briefing](https://cryptobriefing.com/anthropic-lambda-compute-deal-terminable-lease/)，引該 S-1/A）：Lambda 約 349 億美元（$34.9B）的 08 月協議因 Lambda 未在期限內取得資料中心租約，雙方皆可終止；
   - 截至招股書日無人送出終止通知，公司稱目前無意終止——是「可終止」而非「已取消」；Microsoft、Google 合計新增承諾約 100 億美元（$10B）。各報對兩家承諾總額口徑不一，不採用、不互相加總。
-- 🔎 **查無官方**（標 2026-11-08｜查 gas-fired、天然氣發電｜複 2026-12-22）｜**燃氣發電採購合約的發電業者身分、合約期限與是否計入下一版 S-1/A 承諾總額是否經官方披露**：官方 S-1 僅概述部分資料中心採專屬天然氣發電，未載本案；anthropic.com/news 無相關貼文（2026-11-22 查）。
+- 🔎 **查無官方**（標 2026-11-08｜查 gas-fired、天然氣發電｜複 2027-01-22）｜**燃氣發電採購合約的發電業者身分、合約期限與是否計入下一版 S-1/A 承諾總額是否經官方披露**：官方 S-1 僅概述部分資料中心採專屬天然氣發電，未載本案；anthropic.com/news 無相關貼文（2026-11-22 查）。
+  - 2026-12-25 再查：兩家公司仍未公開條款，合約期限與是否計入 S-1/A 承諾額未見。
   - 媒體稱（FT，[Fortune 11-10](https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/) 轉述，2026-11-22 查證）：賣方是德州設備商 OnePWR Solutions，不是發電業者；Anthropic 接手其向 Caterpillar 訂的燃氣發電機組，約 34 億美元、1.7GW，含工程與施工，預計兩年內到位。
   - 合約期限未載；是否計入 S-1 的總承諾額 Fortune 亦未說明。
 - ❓ **待查證**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2027-01-02｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件是否經官方（Google 或 TeraWulf）證實披露**

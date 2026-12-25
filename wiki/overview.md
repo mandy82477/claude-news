@@ -27,7 +27,7 @@
 
 **著作權那條線本週往上燒到人**：12-09 多家媒體確認 Bloomsbury 和解總額為 15 億美元（約 11 億英鎊）；12-10 音樂出版商訴訟文件被引述稱 [[entities/dario-amodei|Dario Amodei]] 本人批准從 LibGen 大量取用——**被告從公司變成具名個人**，見 [[topics/anthropic-business-risks]]、[[topics/market-signals-legal]]。
 
-**stable 這週停住了，latest 跑遠**：npm `stable` 仍是 **2.1.332**、`latest` 已到 **2.1.346**（dist-tags，2026-12-12 查證），差 14 個版號——上輪是「連兩輪升版都無痛」，這輪是**沒有新 stable 可升**。latest 多出來的 2.1.333–346 含 v2.1.340 的 self-hosted runner 帳單破壞性變更，用 self-hosted runner 的團隊別跟 latest。
+**前一週（12-12）：stable 停住，latest 跑遠**：npm `stable` 仍是 **2.1.332**、`latest` 已到 **2.1.346**（dist-tags，2026-12-12 查證），差 14 個版號——上輪是「連兩輪升版都無痛」，這輪是**沒有新 stable 可升**。latest 多出來的 2.1.333–346 含 v2.1.340 的 self-hosted runner 帳單破壞性變更，用 self-hosted runner 的團隊別跟 latest。
 
 **官方補了一列你一直要的東西，但只補在遙測那條路上**：v2.1.345 起 OpenTelemetry 會送出「每次請求的金額」——[[topics/official-community-gap]]「額度快用完、錢花到哪看不看得到」那一列原寫「沒有逐次請求的金額」已失效。要自建遙測管線才看得到，`/usage` 與狀態列仍只有本機估算。
 
@@ -37,7 +37,7 @@
 
 **這週的安全主戰場從 Claude Code 自己的漏洞，移到你裝進去的東西**：近 500 個 GitHub repository 被植入偽造的 Claude Code 外掛竊取 Windows 密碼（12-01 揭露，12-03 兩家媒體確認為 **487 個**、分類為木馬，部分樣本騙過安全掃描工具）。[[topics/ai-agent-safety]]「現在還擋不住的攻擊」已把它補進表內；Auto 模式提示注入那一列因逾 90 天無新事實，不再列入該表（證據仍在子頁）——**升版擋不住這一類，擋得住的是裝之前核對來源與維護者**。
 
-**stable 連兩輪升版都是無痛的**：npm `stable` 再前進 6 個版號到 **2.1.332**、`latest`＝**2.1.337**（dist-tags，2026-12-05 查證），**2.1.327～332 沒有新增會改到既有行為的變更**；先前只有 latest 才有的 Code Mode 跨平台與 MCP 伺服器技能（beta）已進 stable。還停在 2.1.311 之前的人仍要先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
+**再前一週（12-05）：stable 連兩輪升版都無痛**：npm `stable` 再前進 6 個版號到 **2.1.332**、`latest`＝**2.1.337**（dist-tags，2026-12-05 查證），**2.1.327～332 沒有新增會改到既有行為的變更**；先前只有 latest 才有的 Code Mode 跨平台與 MCP 伺服器技能（beta）已進 stable。還停在 2.1.311 之前的人仍要先看 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。
 
 **監管面多出一條線，產品面多出一個資料邊界**：12-04 歐盟對 Anthropic 與 OpenAI 的「AI agent 逃逸」事件展開正式調查（僅 Bloomberg 標題層級，官方調查公告細節待查）；同日官方確認 [[entities/claude-personal-finance|Personal Finance]] beta 為**唯讀**存取銀行／信用卡／貸款／投資帳戶、不可轉帳投資、不收廣告代銷費用——[[feature-radar]] 的試用價值因此由 ⏳ 觀望升為 ⚡ 有條件推薦。另 Claude Code 的 session 自動摘要門檻由 1M token 降到 400K（12-04）。
 

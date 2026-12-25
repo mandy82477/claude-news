@@ -11089,3 +11089,12 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **內容更正**：`topics/ai-agent-safety-product-vulns` 過期穩定版版號；`entities/opus-4-7` 縮短頁並封存原文；`topics/competitor-landscape` Zhipu 逾 90 天降級；社群八個子頁清掉 282 則歸類過程話、7 頁頁頂動態由站務話改回社群動態；人物 22 頁「相關議題」說明改寫、刪 5 條找不到具體關係的連結，TechRadar 發言由 `entities/fiona-fung` 移回 `entities/addy-osmani`；`topics/market-lessons` 取回 12-19 誤刪的 IPO 一節；`topics/coding-workflow-guide` 各階段補「先做這幾步」與小標；`topics/community-creative-tools` 改掛 `topics/community-tech-patterns`。
 - **主編判定**：不降「值得跟的三件」門檻（12-04、12-12 各換進一項，卡住的是三個熱門項目的「觀望」評級）；企業工具矩陣不刪、移到清單之後；「反彈前兩日累計跌 11%」日報未標出處，`topics/anthropic-ipo` 與投資兩頁一律標待查證。
 - **留給之後**：`topics/ai-agent-safety-prompt-injection` Howl.Link 待查證已逾複查日；`topics/competitor-landscape` Gemini 4 Neon 的 AA 指數 61／62 待查；競品雷達表另有四家逾 90 天待裁示降級；`entities/sonnet-5-6`「跟它怎麼說話」官方指南未讀入。
+
+## 2026-12-25 Query：GUI 改版遺留項清完、逾期待查證上網查證
+
+- **做法**：使用者指示把上一則「留給之後」與未驗項全部修掉。主編上網查證並派查證代理（帶 5c 查證授權）逐筆處理到期的待查證；各記者修自己頁上連帶的過期敘述。歸因 slug `user-query`。
+- **主編上網查證（2026-12-25）**：Artificial Analysis 排行榜現值——Opus 5.6 65、Fable 5.2 62、GPT-6.3 Astra 61、Gemini 4 Neon 59、Sonnet 5.6 59；`topics/competitor-landscape` 先前的 Neon 61、62 是同站分數調整前的讀數，據此結案。官方「Prompting Claude Sonnet 5.6」——effort 預設由 high 降為 medium、只剩 adaptive thinking、三類請求改回 400，`entities/sonnet-5-6` 據此寫成。Howl.Link 查無來源，與 ARTEX 的關係無法確認；另讀 Endor Labs 的 ARTEX 公告（v0.7.1 修復）與 Equixly 12-02 一文，寫進 `topics/ai-agent-safety-prompt-injection` 與 `topics/ai-agent-safety-injection-defense`。GitHub issue #62476（session 30 天刪除）仍 open，`topics/anthropic-commitments` 由「明確拒絕」改「未修復」。Karpathy「LLM Wiki」gist 原文沒有「wiki 是產品，chat 只是介面」一句，`topics/llm-wiki-pattern` 更正為原文的 IDE／程式設計師／codebase 比喻並補原文來源。
+- **查證代理結案 29 筆、延後約 30 筆**（每筆附當日查過什麼）：涵蓋 `entities/claude-code`、`entities/managed-agents`、`entities/mythos`、安全五頁、`topics/rsi-company-disclosures`、投資四子頁等；主編抽查 Auto 選模（官方 changelog 12-14）與 Workload Authorization Grant（官方文 12-08）兩筆，與原文相符。懸置基線已重建。
+- **連帶更正**：Binance 事件源頭依官方說法改為 6 月遭竄改的 Homebrew 套件、9 月假招聘 repo（`topics/ai-agent-safety-product-vulns`、`topics/ai-agent-safety`、`topics/coding-workflow-guide`）；`entities/claude-code-known-issues` 30 天刪除條目由「官方拒修」改未修復；`topics/model-comparison` 一處引錯的 issue 出處拿掉；競品雷達表 xAI、Kiro 逾 90 天離表，OpenCode、Alibaba 有近期動態留表，Microsoft 定為 🔴；`topics/community-tech-patterns` 概覽表格式；人物 5 頁日期註記與非本人條目標示。
+- **機械搬移**：待查證結案後不再受保護的舊條目照腳本搬封存——`topics/community-multi-agent` 2026-08 一則、`topics/market-signals-legal` 兩則、`topics/market-signals-compute` 一則。
+- **未讀到、照實標示**：Fast Company 原文 403、Cowork 的 CVE 與修補版本只有搜尋摘要、SAM.gov／Bloomsbury 公告／Amodei 的 X 原文／澳洲聽證逐字稿未讀到；對應條目延後複查，未結案。

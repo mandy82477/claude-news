@@ -44,7 +44,7 @@ Karpathy 於 2026-04 提出的三層 wiki 模式，五個月內長出至少八�
 
 ## 這個模式長什麼樣
 
-三層：**raw 不可改**（原始資料照原樣留著）／**wiki 由 LLM 生成**（摘要、實體頁、交叉引用、矛盾標記）／**schema 是一份規則檔**（告訴模型頁面該長什麼樣）。三個動作：**寫入**（把新資料吃進 wiki）／**查詢**（從 wiki 拿答案）／**整理**（修矛盾、孤兒、過期）。Karpathy 原文的一句話是「wiki 是產品，chat 只是介面」（2026-09-12 查證）。
+三層：**raw 不可改**（原始資料照原樣留著）／**wiki 由 LLM 生成**（摘要、實體頁、交叉引用、矛盾標記）／**schema 是一份規則檔**（告訴模型頁面該長什麼樣）。三個動作：**寫入**（把新資料吃進 wiki）／**查詢**（從 wiki 拿答案）／**整理**（修矛盾、孤兒、過期）。Karpathy 原文的比喻是：Obsidian 是 IDE、LLM 是程式設計師、wiki 是 codebase（[gist「LLM Wiki」](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)，2026-12-25 查證；本頁先前引的「wiki 是產品，chat 只是介面」原文沒有這句，已更正）。
 
 | 要素 | Karpathy 原始（2026-04） | 生產版常見延伸 |
 |---|---|---|
@@ -122,6 +122,7 @@ Karpathy 於 2026-04 提出的三層 wiki 模式，五個月內長出至少八�
 
 ## 參考來源
 
+- [Karpathy「LLM Wiki」gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)（2026-04-04）——本人原文，三層與三動作的出處（2026-12-25 查證）
 - [Karpathy's pattern for an LLM wiki in production](https://aaronfulkerson.com/2026/04/12/karpathys-pattern-for-an-llm-wiki-in-production/)——原始模式整理＋Fulkerson 生產版五處延伸（2026-09-12 查證）
 - [I rebuilt Karpathy's LLM wiki, here's what I learned](https://theaioperator.io/p/i-rebuilt-karpathys-llm-wiki-heres)——Ghelbur 重建版（2026-09-12 查證）
 - [Karpathy LLM wiki 六個月實錄](https://www.openaitoolshub.org/en/blog/karpathy-llm-wiki)——Jim Liu 的量測與四個失敗（2026-09-12 查證）

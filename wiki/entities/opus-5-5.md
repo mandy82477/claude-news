@@ -153,8 +153,8 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 | 項目 | 評分 |
 |------|------|
 | 社群熱度 | 🔥🔥（HN 1,674 分，發布日；2026-12-05 降溫，近 4 週日報零提及）|
-| 試用價值 | ⏳ 剛發布、資料不足（2026-09-23 判定）|
-| 最適合 | 待社群累積實測後補；官方定位同 Opus 5（數小時無人盯著的編碼任務、跨數十檔 refactor）|
+| 試用價值 | 已是前代：新專案選 [[entities/opus-5-6\|Opus 5.6]]，還沒跑完 5.6 回歸的既有流程可續用 |
+| 最適合 | 官方定位同 Opus 5（數小時無人盯著的編碼任務、跨數十檔 refactor）|
 | 不適合 | 見 [[topics/model-comparison#快速選型表]] 下的選型細節 |
 
 > 本表跟著 [[feature-radar]] 全覽表走；最新熱度以 [[feature-radar]] 為準。
@@ -175,7 +175,7 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 - [[entities/opus-5]] — 前代次旗艦，官方已改列 Legacy，仍可用
 - [[entities/fable-5]] — 現任旗艦；官方稱 Opus 5.5 多數工作表現與其追平
 - [[entities/mythos]] — 同權重無護欄版
-- [[entities/sonnet-5]] — Claude Code 的整體預設，日常規模開發首選
+- [[entities/sonnet-5-6]] — 現行 Sonnet，日常規模開發首選
 - [[entities/pricing]] — 牌價 $4／$20、快取讀取費率、Pro／Max 用量上限調高
 - [[topics/model-comparison]] — 這份工作該用哪個模型、換一個實付差多少
 - [[topics/model-task-leaderboard]] — 跨家排名，現在誰在前面

@@ -3,7 +3,7 @@ page: "topics/anthropic-agent-stack"
 kind: "topic"
 status: "ongoing"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-18"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
 matrix_role: "追蹤頁"
@@ -16,8 +16,8 @@ inbound_links: 16
 attribution_count: 6
 attribution_last: "2026-11-17"
 top_source: "user-query"
-pending_count: 1
-pending_overdue: 1
+pending_count: 0
+pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **對照角色：** 追蹤頁
 **別名：** agent stack, dynamic workflows, agent teams, cross-session messaging, agent view, self-hosted runner
 **開始日期：** 2026-09-10
-**最後更新：** 2026-12-18
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-18
 
 > **這頁在回答什麼**
@@ -39,7 +39,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > **最近變動**（2026-12-18）
 > - **MCP Tasks 進 beta**：Managed Agents 的 MCP 伺服器可把長呼叫當背景任務跑最長 24 小時、agent 同時繼續工作，建立 session 時設 `async_tools` 為 `{"type": "enabled"}` 即可，詳見子頁 [[entities/managed-agents]]。
-> - **身分憑證測試中**：❓ **待查證**（標 2026-12-09｜查 credentials、身分憑證｜複 2026-12-23）｜**三家媒體報導 beta 測試 agent 專屬憑證**（僅標題），見 [[entities/managed-agents]]。
+> - **agent 專屬短期憑證**（Workload Authorization Grant，12-08）：從 vault 核發短期憑證連 MCP 伺服器，不必存放 API 金鑰；Managed Agents 為 private beta、須申請（[官方文](https://claude.com/blog/workload-authorization-grant)），見 [[entities/managed-agents]]。
 > - **Bedrock 支援確認進 beta**：Amazon Bedrock 客戶（支援地區）現可在 beta 中執行 Managed Agents，呼應先前 SDK 新增支援，詳見子頁 [[entities/managed-agents]]。
 > - **Agent teams 可與 Code Mode 同開**（v2.1.326）：已開啟 teams 的 session 升級後直接以 Code Mode 啟動，Code Mode 為 Claude 改寫 JavaScript 呼叫自己工具的實驗性選項，見 [[feature-radar]]。
 > - **新增積木：Claude Code Projects 改版**——描述目標後自動拆解任務、指派執行、平行協調多工作線，beta，見 [[feature-radar]]。

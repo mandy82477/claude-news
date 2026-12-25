@@ -101,25 +101,25 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 類別 | 代表技巧 | 成熟度 | 最後動態 | 核心概念 |
 |---|---|---|---|---|
-| ****Multi-agent 架構**** | Anthropic Projects、Claude Squad、ccteams、OtoDock、omnigent、四檔案固定角色團隊 等（[[topics/community-multi-agent#2026-12]]） | ✅ 成熟 | 2026-12-23 | orchestrator 分派 ＋ 獨立 git worktree，防答案塌縮 |
-| ****Skills 設計**** | BeautifulRust、boraoztunc/skills、claudeblattman、rederive 等（[[topics/community-skills#2026-12]]） | ✅ 成熟 | 2026-12-07 | description 自動觸發，把書籍與流程封裝成可複用 skill |
-| ****Hooks 與自動化**** | PostToolUse 稽核、Git Hooks 品質門、精簡輸出外掛、排程自動化、super-board 等（[[topics/community-guardrails#2026-11]]） | ✅ 成熟 | 2026-11-28 | 強制執行勝過建議；CLAUDE.md 做偏好、Hooks 做邊界 |
-| ****CLAUDE.md 管理**** | 精簡規則策略、Self-improving Rules、Gauge CLI、規則優先序對照實測等（[[topics/community-skills#2026-11]]） | ✅ 成熟 | 2026-11-21 | 寫成「規則」而非「建議」，CI 攔截違反架構的 PR |
-| ****Plugin / MCP 整合**** | unrefuse、三個 MCP 伺服器互喊「先查我」實測、reverse-engineer-marketing 等（[[topics/community-integrations#2026-12]]） | ⚡ 活躍 | 2026-12-22 | 避免不必要的 context 載入；Claude Code 主導 MCP 工具鏈 |
-| ****記憶與知識管理**** | claude-mem、projectmem、memory-forge-rs、avenoxbeyin、icm-architect 等（[[topics/community-memory#2026-12]]） | ⚡ 活躍 | 2026-12-18 | 跨 session、跨工具、跨機器的持久記憶協定；也有直接把資料夾結構本身當 agent 架構的取向 |
-| ****Token / 成本優化**** | MCP Code Execution、穴居人模式、ghostmode、leanprompt、Week Progress、cache-tax 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-08 | HTML 轉 Markdown 降 80% token；快取不跨 session 是費用主因 |
-| ****模型使用策略**** | 分層模型、多模型路由、cheap-ag、antigravity-for-claude-code、jev-router、Atticus、HiRoute、GoModel 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-02 | 依任務複雜度路由；社群轉載數字 46% 成本／96% 效能（非官方基準，見 [[entities/fable-5]]） |
-| ****安全架構**** | Grepathy、OneCLI、agent-scan、safe-anything、外部沙盒等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-29 | 把 agent 與憑證、執行環境隔開，並追溯 agent 自己做的決策 |
-| ****多代理 PR Review**** | 4-agent Code Review、對抗性審查、Read-Only Reviewer、interns-review-plugin、Venndetta 等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-28 | 架構師代理協調 ＋ 跨廠商模型交叉審查 |
-| ****Context 管理**** | Just-in-Time @-file、Repo-as-Memory、nightshift、context-mode 等（[[topics/community-memory#2026-11]]） | ⚡ 活躍 | 2026-11-02 | 即時取回優於預先載入；避免 context 過早飽和 |
-| ****Agent 活動可視化**** | claude-office、agent-office、ccdeck、Kettu、Frostbyte、Vespin 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-21 | 把 agent 活動從純文字終端機輸出，改成遊戲化空間、並排視窗或人機共用任務板等不同視覺化呈現（推論） |
-| ****Agent 預算控制**** | Allowance、rbartoli/agent-usage-guard（[[topics/community-cost#2026-12]]） | ⏳ 新興 | 2026-12-21 | 以 hooks 在用量窗口超過門檻時防新 subagent，提前提示先壓縮再送出；或不碰登入憑證、另外設一道用量上限 |
-| ****可靠性測試**** | AI reviewer 對照寫死規則實測、agnix、skill-validator、canary 失敗證據鏈、Hurdle 等（[[topics/community-skills#2026-12]]） | ⏳ 新興 | 2026-12-20 | agent 測試失敗時先分清是需求沒做到、還是測試寫得太綁死實作細節；也有第三方開源基準測試跨廠商對照模型 |
-| ****創意工具 Agent 整合**** | TabRetake、cutaway、Orkas-VideoStudio 等（[[topics/community-creative-tools#2026-12]]） | ⏳ 新興 | 2026-12-14 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
-| ****規格驅動開發**** | spec-kit、ontology-driven-dev、Innei/ryugi、fast-anything、Elephant-Goldfish（[[topics/community-guardrails#2026-12]]） | ⏳ 新興 | 2026-12-11 | 先產出可審查的規格／計畫再讓 agent 依此實作（spec→plan→tasks→implement），取代直接下 vibe coding 提示 |
-| ****行動裝置遠端控制**** | nanoclaw、fardesk、t3code、antigem、Termux 手機開發機 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-08 | 手機當 agent 控制介面，各自選不同傳輸層；10 月起也出現反向（agent 操作手機）取向 |
-| ****Agent 規模化**** | 官方驗證方法論、20-instance 崩潰分析、agent-channels、Fleetlayer、localix-code 等（[[topics/community-multi-agent#2026-12]]） | ⏳ 新興 | 2026-12-07 | 逾 10 個並行 agent 需獨立 worktree ＋ orchestrator；官方指驗證迴圈才是前提 |
-| ****介面元件複用**** | prismantis、Brainless、statuslin.es 等（[[topics/community-interfaces#2026-11]]） | ⏳ 新興 | 2026-11-25 | 把 AI coding 工具的介面美學封裝成可一鍵安裝的前端元件 |
+| **Multi-agent 架構** | Anthropic Projects、Claude Squad、ccteams、OtoDock、omnigent、四檔案固定角色團隊 等（[[topics/community-multi-agent#2026-12]]） | ✅ 成熟 | 2026-12-23 | orchestrator 分派 ＋ 獨立 git worktree，防答案塌縮 |
+| **Skills 設計** | BeautifulRust、boraoztunc/skills、claudeblattman、rederive 等（[[topics/community-skills#2026-12]]） | ✅ 成熟 | 2026-12-07 | description 自動觸發，把書籍與流程封裝成可複用 skill |
+| **Hooks 與自動化** | PostToolUse 稽核、Git Hooks 品質門、精簡輸出外掛、排程自動化、super-board 等（[[topics/community-guardrails#2026-11]]） | ✅ 成熟 | 2026-11-28 | 強制執行勝過建議；CLAUDE.md 做偏好、Hooks 做邊界 |
+| **CLAUDE.md 管理** | 精簡規則策略、Self-improving Rules、Gauge CLI、規則優先序對照實測等（[[topics/community-skills#2026-11]]） | ✅ 成熟 | 2026-11-21 | 寫成「規則」而非「建議」，CI 攔截違反架構的 PR |
+| **Plugin / MCP 整合** | unrefuse、三個 MCP 伺服器互喊「先查我」實測、reverse-engineer-marketing 等（[[topics/community-integrations#2026-12]]） | ⚡ 活躍 | 2026-12-22 | 避免不必要的 context 載入；Claude Code 主導 MCP 工具鏈 |
+| **記憶與知識管理** | claude-mem、projectmem、memory-forge-rs、avenoxbeyin、icm-architect 等（[[topics/community-memory#2026-12]]） | ⚡ 活躍 | 2026-12-18 | 跨 session、跨工具、跨機器的持久記憶協定；也有直接把資料夾結構本身當 agent 架構的取向 |
+| **Token / 成本優化** | MCP Code Execution、穴居人模式、ghostmode、leanprompt、Week Progress、cache-tax 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-08 | HTML 轉 Markdown 降 80% token；快取不跨 session 是費用主因 |
+| **模型使用策略** | 分層模型、多模型路由、cheap-ag、antigravity-for-claude-code、jev-router、Atticus、HiRoute、GoModel 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-02 | 依任務複雜度路由；社群轉載數字 46% 成本／96% 效能（非官方基準，見 [[entities/fable-5]]） |
+| **安全架構** | Grepathy、OneCLI、agent-scan、safe-anything、外部沙盒等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-29 | 把 agent 與憑證、執行環境隔開，並追溯 agent 自己做的決策 |
+| **多代理 PR Review** | 4-agent Code Review、對抗性審查、Read-Only Reviewer、interns-review-plugin、Venndetta 等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-28 | 架構師代理協調 ＋ 跨廠商模型交叉審查 |
+| **Context 管理** | Just-in-Time @-file、Repo-as-Memory、nightshift、context-mode 等（[[topics/community-memory#2026-11]]） | ⚡ 活躍 | 2026-11-02 | 即時取回優於預先載入；避免 context 過早飽和 |
+| **Agent 活動可視化** | claude-office、agent-office、ccdeck、Kettu、Frostbyte、Vespin 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-21 | 把 agent 活動從純文字終端機輸出，改成遊戲化空間、並排視窗或人機共用任務板等不同視覺化呈現（推論） |
+| **Agent 預算控制** | Allowance、rbartoli/agent-usage-guard（[[topics/community-cost#2026-12]]） | ⏳ 新興 | 2026-12-21 | 以 hooks 在用量窗口超過門檻時防新 subagent，提前提示先壓縮再送出；或不碰登入憑證、另外設一道用量上限 |
+| **可靠性測試** | AI reviewer 對照寫死規則實測、agnix、skill-validator、canary 失敗證據鏈、Hurdle 等（[[topics/community-skills#2026-12]]） | ⏳ 新興 | 2026-12-20 | agent 測試失敗時先分清是需求沒做到、還是測試寫得太綁死實作細節；也有第三方開源基準測試跨廠商對照模型 |
+| **創意工具 Agent 整合** | TabRetake、cutaway、Orkas-VideoStudio 等（[[topics/community-creative-tools#2026-12]]） | ⏳ 新興 | 2026-12-14 | 把 agent 整合從程式碼場域擴到創作工具鏈 |
+| **規格驅動開發** | spec-kit、ontology-driven-dev、Innei/ryugi、fast-anything、Elephant-Goldfish（[[topics/community-guardrails#2026-12]]） | ⏳ 新興 | 2026-12-11 | 先產出可審查的規格／計畫再讓 agent 依此實作（spec→plan→tasks→implement），取代直接下 vibe coding 提示 |
+| **行動裝置遠端控制** | nanoclaw、fardesk、t3code、antigem、Termux 手機開發機 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-08 | 手機當 agent 控制介面，各自選不同傳輸層；10 月起也出現反向（agent 操作手機）取向 |
+| **Agent 規模化** | 官方驗證方法論、20-instance 崩潰分析、agent-channels、Fleetlayer、localix-code 等（[[topics/community-multi-agent#2026-12]]） | ⏳ 新興 | 2026-12-07 | 逾 10 個並行 agent 需獨立 worktree ＋ orchestrator；官方指驗證迴圈才是前提 |
+| **介面元件複用** | prismantis、Brainless、statuslin.es 等（[[topics/community-interfaces#2026-11]]） | ⏳ 新興 | 2026-11-25 | 把 AI coding 工具的介面美學封裝成可一鍵安裝的前端元件 |
 | **確定性 Agent 框架** | AFK-surf/Comma、Agentic Orchestrator 混合架構（[[topics/community-multi-agent#2026-11]]） | ⏳ 新興 | 2026-11-19 | 自架、常駐、不設 session 邊界的通用 agent 框架，與把執行迴圈交給託管平台的取向相反 |
 | **跨 Repo 依賴可視化** | Floorplan、Archify、Understand Anything、cross-repo blast radius 分析（[[topics/community-interfaces#2026-11]]） | ⏳ 新興 | 2026-11-06 | 多個 repo 的專案裡，用 Claude Code plugin 畫出跨 repo 的依賴與影響範圍圖 |
 

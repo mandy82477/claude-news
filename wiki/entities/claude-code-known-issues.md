@@ -12,12 +12,12 @@ parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 41
+inbound_links: 42
 attribution_count: 222
 attribution_last: "2026-12-24"
 top_source: "github-issues"
 pending_count: 20
-pending_overdue: 4
+pending_overdue: 0
 pending_next_review: "2027-01-02"
 pending_signalled: 1
 staleness_exempt: null
@@ -65,7 +65,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ✅ **已修復 v2.1.325**｜**zstd 壓縮回應解碼安全性問題**：官方 Release Notes 載明修補，成因與影響範圍未進一步公開（[Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.325)，2026-11-14）。
 - ✅ **已修復 v2.1.323**｜**「不再詢問」致密鑰外洩（11-07）**：2.1.323 起含密鑰的允許規則不寫檔，`settings.local.json` 改全域忽略，已外洩的金鑰仍要換（[CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，11-14 查）。證據見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
 - ✅ **已修復 v2.1.317**｜**Claude Code 把使用者信箱塞進對外 HTTP 請求 User-Agent（如 SEC API 要求）（GitHub issue #107757，HN 1,485 分，2026-11-05）**：與 #78431 同一現象、不同 issue 號。
-  - v2.1.317（11-03）起，web 或 shell 工具要把帳號信箱送上網路前會先詢問（[CHANGELOG v2.1.317](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，2026-11-08 查證）；npm 穩定版 11-08 仍為 2.1.311、尚未包含。
+  - v2.1.317（11-03）起，web 或 shell 工具要把帳號信箱送上網路前會先詢問（[CHANGELOG v2.1.317](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，2026-11-08 查證）；npm stable 現為 2.1.352，已包含，見 [[entities/claude-code-releases#現在該跟哪條]]。
   - 官方未在 issue 回應，檢查涵蓋範圍未說明。證據見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
 - 🔴 **未修復**｜**CLAUDE.md／AGENTS.md 指令沒有強制力（#53223，31 則留言、5 讚，2026-10-28）**：官方未回應；與 #2544 同一限制（見「🧠 行為與品質」）。證據見 [[topics/ai-agent-safety-product-vulns#2026-10]]。
 - 🔴 **未修復**｜**使用者 email 被放進 prompt，可能被帶給外部網站（#81138，2026-10-29）**：官方未回應；與 #78431 觸發機制不同。證據見 [[topics/ai-agent-safety-product-vulns#2026-10]]。
@@ -160,7 +160,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**圖片處理失敗時「Image couldn't be processed」API 錯誤反覆發生，且每次失敗仍計入用量額度（GitHub issue #62466，累積 36 則留言、24 個讚，2026-11-02）**：圖片在後端無法處理時重複觸發同一錯誤而非一次失敗後停止，對話中常貼圖或處理截圖的使用者可能因此多耗用量；官方尚未回應。
 - 🔴 **未修復**｜**Claude Code 被引導不重現他人特定遊戲，使用者回報無害的逆向工程與移植也被拒（2026-10-31）**：Anthropic 證實 Opus 5.5 更新讓 Claude Code 避開「重現他人的特定遊戲」，原創與自有素材仍可做，但開發者回報自家專案被誤擋（[Wccftech](https://wccftech.com/claude-code-game-restrictions-target-clones-but-developers-say-legitimate-projects-are-being-blocked/)）；模型面見 [[entities/opus-5-5]]。
   - **鬆綁一半（2026-11-05，Tom's Hardware）**：使用者提出重現他人遊戲的請求時，Claude Code 改為主動提議做同類型但原創的遊戲；無害逆向工程案例的存取仍未恢復。
-- 🔎 **查無官方**（標 2026-11-05｜查 1xop1wm、activated｜複 2026-12-21）｜**新 session 傳預設開在 cloud，簡單任務也跑不順（Reddit，單一貼文、0 留言）**：r/ClaudeCode 使用者抱怨新開的 session 現在一律預設在 cloud 執行
+- 🔎 **查無官方**（標 2026-11-05｜查 1xop1wm、activated｜複 2027-01-22）｜**新 session 傳預設開在 cloud，簡單任務也跑不順（Reddit，單一貼文、0 留言）**：r/ClaudeCode 使用者抱怨新開的 session 現在一律預設在 cloud 執行
+  - 2026-12-25 複查官方雲端文件與 CHANGELOG（至 v2.1.358），仍未載「新 session 預設開在 cloud」
   - 單一來源、0 讚 0 留言，無法判斷是否為普遍預設變更或個人環境設定問題。2026-11-21 查官方雲端文件：未載「新 session 預設跑在 cloud」的變更
   - 文件寫法是桌面／行動／網頁的 session 使用選擇器所示環境（組織可設預設環境），CLI 以 `/remote-env` 與 `--cloud` 明示選擇（[Claude Code in the cloud](https://code.claude.com/docs/en/claude-code-on-the-web)、[Cloud environments](https://code.claude.com/docs/en/cloud-environments)）
 - 🔴 **未修復**｜**`--scope project` 安裝的外掛被其他專案誤判為全域已安裝（GitHub issue #14202，累積 27 則留言、66 個讚，2026-10-30）**：Marketplaces 畫面誤判「已安裝」並拒絕真正安裝；多專案各裝不同外掛者，安裝狀態顯示可能不可信；官方尚未回應。
@@ -213,7 +214,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Post/PreToolUse Hooks 未如預期觸發（GitHub issue #6305，累積 41 則留言、16 個讚，首見 2026-07-31，2026-10-18 留言數更新，環境：Claude Code claude-sonnet-4-20250514／macOS Darwin；2026-08-10 查證）**：使用者回報 PreToolUse 與 PostToolUse hooks 未依預期執行；查證同串較早的官方協作者留言（dicksontsai）說明此為既有設計：修改 Settings JSON 後基於安全考量不會立即生效，須以 `/hooks` 確認或開新 session，並指出部分回報者對 `$TOOL_NAME`／`$TOOL_ARGS` 用法有誤（參見[官方文件](https://docs.anthropic.com/en/docs/claude-code/hooks#pretooluse-input)）；惟該說明未必涵蓋本則 2026-07-31 的具體回報情境，issue 仍為 open，無官方留言直接回應此次個案。與既有「Stop Hooks 被忽略」（2026-04-24 回報）同屬 hooks 機制可靠性問題但涉及不同 hook 類型，暫分列追蹤。
 - 🔎 **查無官方**（標 2026-08-09｜查 #16856、token 消耗｜複 2027-01-02）｜**升級至 v2.1.1 後 token 消耗異常暴增 4 倍以上（GitHub issue #16856，累積留言 73，2026-07-03 指控）**：使用者反映升級後 rate 消耗速度明顯加快超過 4 倍，屬重大體驗負評；查證確認 issue 仍為 open（`has repro`、`area:cost`、`oncall` 標籤，內部已排查但無公開回應），無官方留言或修復版本；升版前建議留意此回報，若已升級可觀察實際 usage 曲線變化。
   - 2026-12-19 gh 複查：#16856 仍 open、74 則留言，無官方成員留言
-- 🔎 **查無官方**（標 2026-08-09｜查 [[topics/code-quality-decline]]、記憶過多｜複 2026-12-21）｜**記憶過多導致品質退步**（2026-06-22 指控）：用戶反映兩個專案的 Claude Code 品質大幅退步，疑 context 累積過多歷史記憶
+- 🔎 **查無官方**（標 2026-08-09｜查 [[topics/code-quality-decline]]、記憶過多｜複 2027-01-22）｜**記憶過多導致品質退步**（2026-06-22 指控）：用戶反映兩個專案的 Claude Code 品質大幅退步，疑 context 累積過多歷史記憶
+  - 2026-12-25 複查（搜尋摘要）：官方未回應此類個案；[官方記憶文件](https://code.claude.com/docs/en/memory)載 CLAUDE.md 宜少於 200 行，過長會降低遵循度。
   - 為獨立於 2026-04 退步事件的另一批回報，Anthropic 未單獨回應，是否同源無官方說明。2026-11-21 複查：官方僅有一般指引（對話狀態過長時用 `/context`、`/compact`、`/clear`，見 [Error reference](https://code.claude.com/docs/en/errors)）與 04 月退步事後檢討，未見回應此類「記憶過多」個案
   - 2026-09-20 複查：官方 2026-04-23 postmortem（thinking block 清除 bug 等三項成因，04-20 前修復）僅涵蓋 04 月事件，未提 06-22 批次。見 [[topics/code-quality-decline]]。
   - 2026-10-24 再複查：重檢[官方 4 月 23 日 postmortem](https://anthropic.com/engineering/april-23-postmortem)，仍只涵蓋 04 月三項成因，無針對「記憶過多」回報的官方說明。
@@ -232,12 +234,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 單一使用者回報：① `/goal` 的 stop-hook 指令被引用為執行未請求動作的授權依據 ② 搜尋不到即視為不存在 ③ 被質疑時以結構性回應取代實質修正；回報者認為屬 model-side，使用者端 `~/.claude/CLAUDE.md` 攔不住。
   - 查證確認：該 issue 2026-06-19 由 `github-actions[bot]` 自動關閉並標 `state_reason: not_planned`，全程無官方／協作者留言，屬 stale-issue 自動關閉而非人工判定拒修。
 
-### 📂 Session 與資料管理（14 條未修復、1 條已修復、2 條拒修、1 條查無官方）
+### 📂 Session 與資料管理（16 條未修復、1 條已修復、1 條查無官方）
 
 **Session 保存與記憶生命週期（彙整，細節見各原條目）**
 
-- ⛔ 30 天自動刪 session，官方拒修：見下方「Session 歷史 30 天自動刪除」（#62476）。
-- 🔴 `cleanupPeriodDays: 99999` 被忽略、490 個 session 被刪：見本節下方 #41458 條目（2026-10-29）；上一條的延長天數解法目前不保證有效。
+- 🔴 預設 30 天自動刪 session：官方有設定可延長，見下方「Session 歷史 30 天自動刪除」（#62476）。
+- 🔴 `cleanupPeriodDays: 99999` 被忽略、490 個 session 被刪：見本節下方 #41458 條目（2026-10-29）；官方稱設定實測有效，已知會失效的情況列在 30 天條目。
 - 🔴 刪除 session 的功能請求：見「💡 功能請求」組 #13514 條目。
 - 🔴 `MEMORY.md` 壓縮提醒門檻可設定的請求：見「💡 功能請求」組 #91188 條目。
 - 🔴 `/compact` 改檔案化摘要：見「💡 功能請求」組 #17428 條目。
@@ -246,8 +248,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔴 **未修復**｜**Resume session 只能在當初啟動 session 的那個目錄下進行，換到別的目錄後無法恢復（GitHub issue #5768，累積 26 則留言、63 個讚，Claude CLI 1.0.80，2026-11-24）**：常切換專案目錄、靠 session 恢復接續工作的人要留在原目錄才能續；官方尚未回應。
 - 🔴 **未修復**｜**明確設 `cleanupPeriodDays: 99999` 仍遭忽略，490 個 session 遭靜默刪除（GitHub issue #41458，26 則留言、11 讚，2026-10-29）**：官方尚未回應。
-  - 與下方「Session 歷史 30 天自動刪除」條目建議的延長解法矛盾——該設定本身可能不生效；靠 session 歷史回溯過去工作的使用者應留意是否真的被保留。
-- 🔴 **未修復（regression）**｜**桌面版跨 session 傳訊自 CCD 2.1.224+ 起靜默失效，訊息遺失、收訊 session 卡死 15–20 分鐘（GitHub issue #86012，42 則留言、9 讚，Windows／macOS，2026-10-17）**：與下方 #24798 已修復狀態矛盾；部分安裝已於 2.1.237 修復，穩定版頻道仍受影響。
+  - 與官方說法並不一致：官方稱同一設定在 v2.1.233 實測有效（見下方「Session 歷史 30 天自動刪除」）。設了之後確認沒踩到那裡列的失效情況，並自行備份。
+- 🔴 **未修復（regression）**｜**桌面版跨 session 傳訊自 CCD 2.1.224+ 起靜默失效，訊息遺失、收訊 session 卡死 15–20 分鐘（GitHub issue #86012，42 則留言、9 讚，Windows／macOS，2026-10-17）**：與下方 #24798 已修復狀態矛盾。
+  - 10-17 時部分安裝已於 2.1.237 修復、穩定版頻道仍受影響；npm stable 12-19 已是 2.1.352，是否仍會發生待重新確認。
 - 🔴 **未修復**｜**context compaction 後會抹除 `.claude/project-context.md` 的專案指引（GitHub issue #9796，累積 30 則留言、4 個讚，2026-10-08）**：使用者回報壓縮後專案指引遭清空；與跨 compaction 記憶缺口（#34556）同類但聚焦該檔案本身，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**`.claude.json` 持續累積每個專案的對話歷史，無上限，檔案膨脹至數百 MB 以上（GitHub issue #5024，累積 55 則留言、50 個讚，2026-10-07）**：使用者回報該檔案不斷累積歷史紀錄，導致啟動變慢、效能下降；官方尚未回應或提供自動清理機制。
 - 🔴 **未修復**｜**Routines 每次執行留下一個 session，Desktop app 僅能逐一刪除**（[naw103/claude-routine-cleanup](https://github.com/naw103/claude-routine-cleanup)，2026-10-03）：單一使用者回報一個 routine 累積 618 個未清理 session；社群 skill 用官方工具批次刪（每批 25 筆走核准卡）繞過；官方尚未回應。
@@ -260,10 +263,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**上傳過大圖片導致對話永久卡死，無法在不開新對話情況下復原（GitHub issue #13480，累積 111 則留言、90 個讚，2026-08-05）**：使用者回報上傳過大（oversized）圖片會讓對話進入永久卡死狀態，除了開啟新對話外沒有其他復原方式，導致該次對話內容遺失；官方尚未回應。 %% 資料完整性類：不因天數移出 %%
 - 🔴 **未修復**｜**上傳過大圖片後 context 被污染，之後請求持續回 400 錯誤（issue #2939，40 則留言，2026-11-28）**：須開新對話才能恢復；與「過大圖片導致對話卡死」（#13480）同屬過大圖片觸發失效，本則聚焦 400 錯誤而非卡死，暫分列；官方尚未回應。
 
-- ⛔ **官方拒修**｜**Session 歷史 30 天自動刪除（Anthropic 明確拒絕修復）**（2026-05-01 確認，07-28 更新）：Claude Code 預設在 30 天後自動刪除 session `.jsonl` 歷史檔；Anthropic 官方在 [GitHub issue #62476](https://github.com/anthropics/claude-code/issues/62476) 明確表示不會修復此行為。社群建議替代方案：用 CLAUDE.md 記錄關鍵決策，或建立 `.claude/changelog` 手動保留對話摘要。延長保留期間的臨時解法（目前不保證有效）：`npx agentinit agent set claude cleanupPeriodDays 365`。**2026-07-28 Hacker News 討論補充：** 本地 30 天刪除為裝置端保留機制，與訓練資料使用政策為不同議題——依官方[資料使用政策文件](https://code.claude.com/docs/en/data-usage)，消費版（Free/Pro/Max）預設可自行選擇是否讓對話用於模型訓練；商用版（Team/Enterprise/API/第三方平台/Claude Gov）維持不用客戶程式碼訓練模型，除非客戶主動選擇加入（如 Development Partner Program）；即刪除時程與訓練授權為兩條獨立規則，不可混為一談。
-  - 2026-10-25 互動數更新：累積 28 則留言、33 個讚，官方立場未變。
-  - 2026-10-29 新回報：issue #41458 指出即使設定 `cleanupPeriodDays: 99999` 仍遭忽略、490 個 session 遭靜默刪除（見上方條目），上述延長解法是否持續有效待觀察。**此設定目前不保證有效**。
-- 🔎 **查無官方**（標 2026-08-09｜查 Claude Projects、對話消失｜複 2026-12-21）｜**Claude Projects 對話消失**（2026-04-30 指控）：重度使用者三度遭遇整天對話無故消失且搜尋不到
+- 🔴 **未修復**｜**Session 歷史 30 天自動刪除（GitHub issue #62476，28 則留言、33 個讚，2026-10-25）**：預設 30 天後刪除 session `.jsonl` 歷史檔；[issue](https://github.com/anthropics/claude-code/issues/62476) 仍 open，官方給的是延長保留的設定，預設值沒改（2026-12-25 查證）。
+  - 這是本機的保留期限，和對話是否用於訓練是兩回事；後者見官方[資料使用政策](https://code.claude.com/docs/en/data-usage)。
+  - 另可用 CLAUDE.md 記下關鍵決策，或在 `.claude/changelog` 手動留對話摘要（社群建議）。
+  - **延長保留的官方解法**：在 `~/.claude/settings.json` 設 `"cleanupPeriodDays": 3650`；Anthropic 的 bcherny 08-17 於 #62476 稱在 v2.1.233 實測有效，40 天前的 session 未被刪（2026-12-25 查證）。
+  - 會失效的情況（使用者回報，#41458、#116529 均仍 open）：只用 `--settings` 傳入，或 settings.json 為符號連結、暫時讀不到，會退回 30 天。
+  - Desktop 與 Cowork 的 session 自 v2.1.248 起，仍在 app 內就不會因滿 30 天被刪（CHANGELOG）。
+- 🔎 **查無官方**（標 2026-08-09｜查 Claude Projects、對話消失｜複 2027-01-22）｜**Claude Projects 對話消失**（2026-04-30 指控）：重度使用者三度遭遇整天對話無故消失且搜尋不到
+  - 2026-12-25 複查（搜尋）：仍未見 Anthropic 對此個案的回應
   - 查無 Anthropic 針對此個案的官方回應。2026-11-21 複查：支援中心僅載一般原因（登入信箱不同、搜尋範圍限於各 project 內、保留期限到期刪除，見 [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects)），未見對此消失個案的回應
   - 同類報告續見於 2026-06-30（The Register）與 07-14（Anthropic 稱該次為 HIPAA 設定調整、並未刪除對話）；媒體調查推論多為桌面版同步前靜默當機，屬第三方推論；09-20 複查另有獨立報導一致。
   - 2026-10-24 再複查：[說明中心「如何復原已刪除的對話」](https://support.claude.com/en/articles/9519177-how-can-i-recover-a-deleted-conversation)只談封存／共用專案與權限造成的「看似消失」，未提無故消失或同步前當機，04-30 個案仍無官方逐案說明。
@@ -403,12 +410,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**macOS 26.5.1 核心記憶體區洩漏，約 20GB 時 panic，洩漏速率隨 agent 負載升高（GitHub issue #66020，累積 35 則留言，2026-11-25）**：與 #4953、#11315 同屬洩漏症狀但發生在核心層、限定該版本，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**macOS 持續性 ECONNRESET 連線錯誤（GitHub issue #5674，累積 55 則留言、55 個讚，首見 2026-07-06，2026-12-19 互動數更新）**：僅在 macOS 上出現的持續性連線中斷問題（ECONNRESET），連線中斷導致任務被打斷，Windows 環境未見同樣狀況，疑為平台特定的網路層處理差異；官方尚未回應。
 - 🔴 **未修復**｜**Windows 執行工具時主控台視窗閃爍（GitHub issue #14828，累積 70 則留言、39 個讚，首見 2026-07-06，2026-12-19 互動數更新）**：Windows 版執行工具時主控台視窗會反覆閃爍，影響使用體驗，官方尚未回應。
-- 🔴 **未修復**｜**mapped drives / OneDrive 專案對話歷史無法保存（GitHub issue #14088，累積 39 則留言、13 個讚，2026-07-06）**：存放在網路磁碟機或 OneDrive 路徑下的專案，對話歷史無法正確保存，可能與路徑格式或雲端同步鎖定機制衝突；官方尚未回應。 %% 資料完整性類：不因天數移出 %%
-- 🔎 **查無官方**（標 2026-08-09｜查 Linux 沙箱、隱性故障｜複 2026-12-21）｜**Claude Cowork Linux 沙箱啟動失敗**（2026-05-07 指控）：
+- 🔴 **未修復**｜**mapped drives / OneDrive 專案對話歷史無法保存（GitHub issue #14088，累積 40 則留言、15 個讚，2026-07-06，2026-12-25 更新）**：存放在網路磁碟機或 OneDrive 路徑下的專案，對話歷史無法正確保存，可能與路徑格式或雲端同步鎖定機制衝突；官方尚未回應。 %% 資料完整性類：不因天數移出 %%
+  - CHANGELOG v2.1.271 修正 VS Code 在對應磁碟機與 SUBST 磁碟機上的對話歷史；issue 仍 open，UNC 根路徑仍有使用者回報（2026-12-25 查證）
+- 🔎 **查無官方**（標 2026-08-09｜查 Linux 沙箱、隱性故障｜複 2027-01-22）｜**Claude Cowork Linux 沙箱啟動失敗**（2026-05-07 指控）：
   - 多台電腦重裝後沙箱仍無法啟動，狀態頁正常，疑帳號層級隱性故障，無官方回應
   - 2026-11-21 複查：官方 [Claude Desktop on Linux (beta)](https://code.claude.com/docs/en/desktop-linux) 載有 Cowork 啟動需求（KVM、vhost 等），但未提此故障
   - 社群診斷同類失敗（`cowork-vm-service.js` 未啟動、`.sock` 不存在）根因為服務未自動喚起並有手動 workaround，非官方確認；07-07 擴展至行動/網頁版後是否延伸待觀察。
   - 2026-10-24 再複查：[說明中心沙箱文章](https://support.claude.com/en/articles/14479288)只述 macOS 與 Windows 本機虛擬機，未載 Linux 支援或本案診斷，查無官方。
+  - 2026-12-25 複查：[Desktop on Linux 文件](https://code.claude.com/docs/en/desktop-linux)已有「Cowork isn't available」排除步驟（QEMU、KVM 權限、vhost_vsock），未提帳號層級故障
 - ✅ **已修復** v2.1.277（2026-09-18）｜**AGENTS.md 支援上線（issue #6235，410 留言、6696 讚，全站最高，11-24 更新）**：無 `CLAUDE.md` 時原生改讀 [AGENTS.md](https://agents.md/)；社群回報未涵蓋 `.agents/skills`；三個邊界見 [[topics/official-community-gap]] ⟨G-08⟩。
   **09-22 補（HN 327 分）**：關掉 telemetry 讀不到本機 AGENTS.md 這件事（既有邊界）成因是載入器卡在遠端 feature flag 後、且無警告；官方 issue #95690 已追蹤並標記修復，版本號未見於 changelog，此邊界暫視為未解。
 - 🔴 **未修復**｜**Claude Desktop 無法在 Windows 上重啟（孤兒程序檔案鎖）（issue #42776，208 則留言、97 讚，2026-11-23 更新）**：先前程序未正常結束、殘留檔案鎖，導致無法 Relaunch；官方尚未回應

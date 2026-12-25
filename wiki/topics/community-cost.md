@@ -131,8 +131,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 技術彙整
 
-> ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
-
 ### 2026-12
 
 #### Show HN: Allowance——不碰既有憑證，直接幫 Claude Code 與 Codex 設用量上限（2026-12-21）

@@ -16,9 +16,9 @@ inbound_links: 23
 attribution_count: 0
 attribution_last: null
 top_source: null
-pending_count: 0
+pending_count: 2
 pending_overdue: 0
-pending_next_review: null
+pending_next_review: "2027-01-22"
 pending_signalled: 0
 staleness_exempt: "本頁是封存層，收的是母頁清掉的原始條目，**依設計不吃新聞**——「最後新聞更新」停在 2026-06-27 是正確狀態，不是漏更新；新事件一律進母頁 [[topics/ai-agent-safety]] 與各子頁。"
 signal: "🗓️ 非新聞驅動"
@@ -641,7 +641,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可用資訊**：僅能確認報導聲稱資安平台 Phoenix Security（Purple，一個 agentic code scan 工具）發現 Anthropic Claude Code 存在「關鍵漏洞」（critical vulnerability）；具體漏洞內容、攻擊鏈、CVE 編號、揭露時間、Anthropic 官方回應**完全無法從現有資料確認**
 - **2026-08-10 查證廠商原文結果**：
   - EIN News 那則截斷稿實為 Phoenix Security 的產品公告（Phoenix Purple 上市），其所指的「關鍵漏洞」有獨立說明頁——廠商稱在 **2026-03-31 Claude Code 原始碼因 npm 除錯產物外流**後數小時內以其知識圖譜引擎分析，於 CLI 的**指令解析、編輯器呼叫、認證輔助**三個子系統各確認一個命令注入漏洞（CWE-78），聲稱可導致憑證外洩
-- **仍未結案處**：🔎 **查無官方**（標 2026-08-10｜複 2026-09-09｜查 Phoenix Security、CWE-78、命令注入）：已查廠商公告與 Anthropic 公開安全資訊，未見 Anthropic 回應、CVE 編號、受影響版本範圍或修補版本；本條為**單一廠商自述**，未見第二方複現
+- **仍未結案處**：🔎 **查無官方**（標 2026-08-10｜查 Phoenix Security、CWE-78、命令注入｜複 2027-01-22）：已查廠商公告與 Anthropic 公開安全資訊，未見 Anthropic 回應、CVE 編號、受影響版本範圍或修補版本；本條為**單一廠商自述**，未見第二方複現
+  - 2026-12-25 查本站日報至 12-24，無後續；官方頁面本次未重查
 - **與 CVE-2026-54316 的區分**：兩者皆涉及 Claude Code CLI 的憑證外洩，但揭露方、機制與時間均不同，不可合併
 
 ### Claude「分享對話」功能外流至 Google 搜尋結果，含 API 金鑰與個人資料（2026-07-28 新增，跨最多獨立媒體來源，2026-07-29 更新）
@@ -807,7 +808,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Hacker News「Show HN: Unlock Claude Sonnet 5's original reasoning」（2026-07-14 17:18 UTC，score 2）
 - **內容摘要**：開發者展示聲稱可從 Claude Opus 4.8 與 Sonnet 5 加密的推理簽章（thinking signature）中還原出原始推理過程，提供「Prove It Yourself」範例與線上即時對話示範
 - **事件分類**：與本頁多數條目聚焦的 Claude Code 產品層漏洞不同，此案例涉及模型輸出層的加密機制（推理簽章）被聲稱破解，性質上更接近模型層安全/隱私機制的技術揭露
-- **可信度評估（低優先度）**：HN 互動量極低（score 2，遠低於一般社群關注案例），僅單一開發者自行展示的 demo，未見第三方驗證或 Anthropic 官方回應。🔎 **查無官方**（標 2026-08-10｜複 2026-09-09｜查 加密推理簽章、thinking signature）：已查 Claude Platform 官方文件與 Anthropic 公開安全資訊，未見對此還原聲稱的回應，亦未見任何第三方複現
+- **可信度評估（低優先度）**：HN 互動量極低（score 2，遠低於一般社群關注案例），僅單一開發者自行展示的 demo，未見第三方驗證或 Anthropic 官方回應。🔎 **查無官方**（標 2026-08-10｜查 加密推理簽章、thinking signature｜複 2027-01-22）：已查 Claude Platform 官方文件與 Anthropic 公開安全資訊，未見對此還原聲稱的回應，亦未見任何第三方複現
+  - 2026-12-25 查本站日報至 12-24，無後續；官方頁面本次未重查
 - **官方文件所載的機制定位（2026-08-10 查證）**：`signature` 欄位承載加密後的完整思考內容，用途是在 thinking block 被送回 API 時**驗證其確由 Claude 產生**；官方明文要求將其視為不透明值、不要嘗試解析，即其設計定位是**密碼學承諾**而非可還原的容器
 - **安全政策含義**：若該還原聲稱屬實，受影響的是「以 signature 驗證推理來源真偽」這項信任假設；但在無第三方複現、無官方回應的情況下，實際影響範圍無從判斷，本頁維持低優先度觀察
 

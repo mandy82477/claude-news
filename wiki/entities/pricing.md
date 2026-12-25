@@ -118,9 +118,9 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 | 模型 | 一小時 | 一個月（每天 4 小時 × 22 天） | 這個數字哪來的 |
 |------|--------|------|------|
-| Opus 5.5 | 約 $0.58 | 約 $51 | **官方算例逐字確認**（input $0.20＋output $0.30＋session-hour $0.08，2026-10-14 WebFetch 查證）|
+| Opus 5.5（5.6 同價） | 約 $0.58 | 約 $51 | **官方算例逐字確認**（input $0.20＋output $0.30＋session-hour $0.08，2026-10-14 WebFetch 查證）|
 | Fable 5.2（2026-11-09 取代 5.1 為旗艦） | 約 $1.08 | 約 $95 | 推算（$8/$40 牌價代入同一 token 量；5.1 同算式為 $1.33／$117，已被取代）|
-| Sonnet 5.5（09-28 起為預設，同 Sonnet 5 價）| 約 $0.33 | 約 $29 | 推算（$2/$10 牌價代入同一 token 量）|
+| Sonnet 5.6（5.5、5 同價）| 約 $0.33 | 約 $29 | 推算（$2/$10 牌價代入同一 token 量）|
 
 **已查證的官方新數字（2026-10-14，WebFetch 逐字核對官方定價頁）**：官方算例確認無快取情境總成本為 **$0.58**（input $0.20＋output $0.30＋session-hour $0.08），40k／50k 輸入走快取情境下總成本為 **$0.428**（uncached input $0.04＋cache read $0.008＋output $0.30＋session-hour $0.08），兩者皆較 Opus 5 時代同情境下降：Opus 5 無快取 $0.705、快取 $0.525（已被取代，供對照）。
 
@@ -142,7 +142,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | Claude Opus 5.6 | **$4 / $20**（與前代相同，Simon Willison 確認，2026-12-21） | 2026-12-21 發布，能力見 [[entities/opus-5-6]]；Fast mode 可用通路含 Google Cloud（Anthropic 代管），逐字牌價未附（官方定價文件 diff，2026-12-22） |
 | Claude Opus 5.5 | **$4 / $20** | 2026-09-22 發布，較 Opus 5 執行成本省 40%；快取讀取 5%（$0.20/Mtok），Batch 5 折。Opus 5、Fable 5 列為 legacy（[官方](https://www.anthropic.com/claude-opus-5-5)） |
 | Claude Sonnet 5.6 | **$2 / $10**（沿用 5.5） | 2026-12-21 發布；快取讀取 $0.10/Mtok，Batch 五折（官方模型頁，2026-12-23 查證，出處見 [[entities/sonnet-5-6]]） |
-| Claude Sonnet 5.5 | **$2 / $10** | 2026-09-28 上線，取代 Sonnet 5 為 Claude Code／API 預設；支援 1M context，快取讀取 $0.10/Mtok；Batch 半價 $1／$5，無方案分層（10-17 [官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)查證） |
+| Claude Sonnet 5.5 | **$2 / $10** | 2026-09-28 上線；`sonnet` 別名已改指 5.6；支援 1M context，快取讀取 $0.10/Mtok；Batch 半價 $1／$5，無方案分層（10-17 [官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)查證） |
 | Claude Sonnet 5 | $2 / $10 | **標準定價**：$2/$10 永久化（2026-08-10）；2026-09-28 起預設改為 Sonnet 5.5（同價），Sonnet 5 仍可用 |
 | Claude Fable 5.2 | **$8 / $40** | 2026-11-09 發布，較 5.1 降兩成；快取命中 ×0.025（$0.20/Mtok）；Fast mode 另計見下方細節區。Mythos 5.2 同價，僅限授權機構（[官方](https://www.anthropic.com/claude-fable-and-mythos-5-2)） |
 | Claude Fable 5.1 | $10 / $50 | 已被 5.2 取代為旗艦；快取命中 ×0.025，Batch $5/$25。Mythos 5.1 同價但僅限授權機構 |

@@ -3,7 +3,7 @@ page: "topics/claude-research-use-restrictions"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
 days_since_news: 1
@@ -15,8 +15,8 @@ inbound_links: 42
 attribution_count: 21
 attribution_last: "2026-12-24"
 top_source: "google-news"
-pending_count: 15
-pending_overdue: 2
+pending_count: 13
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 1
 staleness_exempt: null
@@ -32,7 +32,7 @@ Claude 的安全護欄會擋下哪幾類正當工作、每一類官方給了什�
 **上層：** [[topics/recursive-self-improvement]]
 **別名：** Claude 用於 AI 研究的限制, Expanding our safeguards on AI research, pretraining research block, 誤擋, 防守方放行
 **開始日期：** 2026-08-12
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 
 > **Opus 5.6 上市首日第三則被擋回報：資安 coding session 遭中途攔下**（2026-12-24）
@@ -180,13 +180,17 @@ Fable 5、5.1、5.2 三代共用同一套前置安全分類器。請求被判為
 - **其他媒體補充**：The Guardian 引述共同創辦人 Sam McCandlish：「AI 在數學與密碼學能力進展很快，我們的防護也要跟上」；同篇稱美國 NSA 據傳考慮限制 AI 協助的密碼學研究
 - **性質判斷**：承接 11-30 官方自揭 PQC 量子演算法弱點與 12-05 Anthropic／OpenAI 聯合聲明通報美國政府，本次是政策／使用條款層級的正式跟進——從「發現並通報弱點」升級為「明文禁止用途」；dev.to（12-01，vpodk）技術文章補充本次政策背後的數學脈絡，解釋密碼學家正在評估的理論量子攻擊目標為美國後量子安全標準的數學基礎
 - **投資判讀**：這項自我設限對 Anthropic 敘事與受管制產業客戶信任的影響，見 [[topics/market-signals-legal]] 12-09 條目
-- **你能先做什麼**：拿 Claude 做資安或密碼學研究者，今天起研發突破主流加密的新方法已被使用政策明文禁止；受影響範圍僅標題層級可用，具體審核流程與申訴管道未見報導
+- **你能先做什麼**：拿 Claude 做資安或密碼學研究者，今天起研發突破主流加密的新方法已被使用政策明文禁止；受影響範圍僅標題層級可用，官方未載申訴流程，見下
 - **12-10 補充**：BBC 原文獨立經 Hacker News 收錄（233 分），互動量高於原記錄的 HN Repo Bridge（219 分）；紐約時報同日另以「Anthropic 一項發現點燃一場保護網路安全的競賽」為題報導，僅標題層級，與本則是否同一份研究未見報導明示
 - **可信度評估**：官方一手來源＋The Guardian 具名引述，另有十餘家媒體獨立跟進，訊號強度高；NSA 考慮限制的具體內容僅 The Guardian 單一轉述，未見官方證實
-- ❓ **待查證**（標 2026-12-09｜查 National Security Agency、cyber safeguards｜複 2026-12-23｜訊 2026-12-14）｜**NSA 限制動向與審核流程細節**：具體內容未見官方證實；12-14 Axios 補上拖延公布最多七週，審核流程仍未載
-- **外界反應**：Scientific American（12-11）稱科學家反駁，長期禁止用 AI 做破解加密研究風險反而更高；Business Insider（12-12）稱逾 200 名學界與業界人士連署抗議。兩則本站都只拿到標題，論點與連署名單未見。
-  - ❓ **待查證**（標 2026-12-11｜查 Scientific American、codebreaking｜複 2026-12-25）｜**科學家具體論點與官方回應**：僅標題可用，反駁的具體論據、具名科學家身分與 Anthropic／OpenAI 官方回應均未見報導
-  - ❓ **待查證**（標 2026-12-13｜查 Business Insider、cryptography research｜複 2026-12-27）｜**連署學者名單與具體訴求**：僅標題可用，具名連署者、訴求內容與 Anthropic 官方回應均未見報導
+- ❓ **待查證**（標 2026-12-09｜查 National Security Agency、cyber safeguards｜複 2027-01-08｜訊 2026-12-14）｜**NSA 是否正式限制 AI 協助的密碼學研究**：未見正式規定
+  - 媒體稱（Reuters 12-06，引兩名匿名人士）NSA 考慮安全許可、限制商用等作法，並已請 Google、OpenAI、Anthropic 暫停相關研究。
+  - NSA 發言人對 [Scripps News](https://www.scrippsnews.com/science-and-tech/artificial-intelligence/nsa-says-it-isnt-slowing-ai-after-reports-it-asked-labs-to-pause-code-breaking-research) 否認拖慢 AI，未答是否要求暫停（2026-12-25 查證）。
+- **審核與申訴**：官方 [changelog](https://claude.com/changelog/cyber-safeguards-cryptanalysis) 未載審核或申訴流程，誤擋在 Claude Code 用 `/feedback` 回報；適用 Opus 5.5、Fable 5.2、Mythos 5.2（2026-12-25 查證）
+- **外界反應**：Scientific American（12-11）稱科學家反駁，長期禁止用 AI 做破解加密研究風險反而更高；Business Insider（12-12）稱逾 200 名學界與業界人士連署抗議。論點與連署見下。
+  - **論點**：12-11 [公開信](https://cryptography-letter.ai/)稱限制綁住防守方，攻擊者可改用其他模型；要求在防濫用的窄範圍措施下開放使用（2026-12-25 查證）
+    - 連署者含 Hellman、Schneier、Lindell，12-25 頁面約 347 人。
+    - [Scientific American](https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/)稱兩家公司未即時回應置評。
 - 這條禁令的起因（11-30 起的加密弱點揭露）見 [[topics/ai-agent-safety-cyber#加密弱點事件時間軸（11-30 至 12-18）]]。
 
 ### Opus 5.6 加密過濾器誤擋研究數學題，96 題拒答 45 題（2026-12-24，僅標題可用）

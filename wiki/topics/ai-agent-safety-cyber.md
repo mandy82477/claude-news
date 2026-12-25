@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
 days_since_news: 2
@@ -15,8 +15,8 @@ inbound_links: 28
 attribution_count: 98
 attribution_last: "2026-12-23"
 top_source: "google-news"
-pending_count: 30
-pending_overdue: 5
+pending_count: 26
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-23
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防護研究為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -98,9 +98,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 12-17 | 防護 | Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard（MHS）適用範圍至感測器、機器人等實體裝置，規範 agent 安全操作實體裝置 | 官方一手（Anthropic Blog）＋HN（2 個來源，10 分），僅標題可用，研究預覽階段 |
 | 12-16 | 濫用 | Anthropic／OpenAI／Meta 聯合公布：各自在自家服務偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動 | 官方一手（三家）＋HN／Anthropic Blog（2 個來源，45 分）|
 | 12-14 | 摩擦 | Axios：NSA 協調工作拖延 Anthropic、OpenAI 上月的加密研究警告最多七週才對外公布 | 單一來源，僅標題可用；拖延期間細節與 NSA 具體要求均未載 |
-| 12-10 | 防護 | Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用 | 單一來源，僅標題可用；偵測機制與涵蓋模型均未載 |
+| 12-10 | 防護 | Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用 | 探針讀模型內部活化值；三款開源模型，不含 Claude |
 | 12-09 | 防護 | Anthropic 更新 Usage Policy：禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2 | 官方一手（changelog）＋The Guardian（引述共同創辦人 Sam McCandlish）；BBC／Reuters／CNBC／NBC／Washington Post 等十餘家媒體同日跟進，多為標題層級 |
-| 12-07 | 測試 | Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制 | 單一來源，僅標題可用；偵測方式與涵蓋產品均未載，續接 11-24～11-26 蜜罐／Siren／陷阱測試系列 |
+| 12-07 | 測試 | Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒的「數位絆線」機制 | 隨機字串進入 context 即擋下；Enterprise 可設定，續接 11-24～11-26 蜜罐／Siren／陷阱測試系列 |
 | 12-05 | 防護 | Anthropic 與 OpenAI 聯合聲明：分別在測試未發布模型時發現同類加密數學弱點，已通報美國政府並協調揭露；The Decoder 稱促成 2027 年中前完成的加密升級時程 | 官方一手（Anthropic＋OpenAI）＋HN／Anthropic Blog／Blog／HN Repo Bridge（6 來源，1131 分）|
 | 12-04 | 能力 | BigGo Finance：Claude 用五行程式碼繞過 Rust 編譯器安全防護，官方 repo 另有 178 個同類缺陷未修補 | 單一來源，僅標題可用；發現者身分、具體手法與統計口徑均未載 |
 | 12-03 | 防護 | 8 家公司（含 Anthropic）聯合聲明呼籲加速轉向 NIST PQC 標準；Cloudflare CEO 同日稱「不要忽視」 | 官方部落格＋HN（57 分，2 來源）；Guardian／Fortune／Bloomberg 跟進；Willison 轉載 Prince 發言 |
@@ -196,18 +196,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用（2026-12-10 新增）
 
 - **揭露來源**：Google News／Help Net Security（12-10 08:33 UTC），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：報導稱資安新創 Hirundo 發布 ActivationGuard，用來偵測開源模型中的 prompt injection 與資安濫用；具體偵測機制、涵蓋哪些開源模型與是否含 Claude 均未見報導
+- **核心主張（僅標題可用）**：報導稱資安新創 Hirundo 發布 ActivationGuard，用來偵測開源模型中的 prompt injection 與資安濫用，細節見下
 - **性質判斷**：屬第三方防護產品，與本頁「防守方能申請什麼」表列的官方放行計畫不同，是外部廠商自行推出的偵測工具，非 Anthropic 官方產品
 - **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低
-- ❓ **待查證**（標 2026-12-10｜查 ActivationGuard、Hirundo｜複 2026-12-24）｜**偵測機制與涵蓋模型**：僅標題可用，ActivationGuard 的具體偵測方式、涵蓋哪些開源模型與是否含 Claude 均未見報導
+- **偵測機制與涵蓋模型**：在推論引擎內以探針讀取模型內部活化值（[Help Net Security](https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/)，2026-12-25 查證）
+  - 免費提供九個防護，對應 Qwen4-35B-A3B、Inkling-2-Mini、GLM-5.3 三款開源模型，不適用 Claude。
+  - Hirundo 自報攔下最多 91% 的注入與 95% 的網攻濫用、誤擋低於 1%，無第三方驗證。
 
 #### Help Net Security：Anthropic 測試偵測 AI agent 逃離沙盒環境的「數位絆線」機制（2026-12-07 新增）
 
 - **揭露來源**：Google News／Help Net Security（12-07 11:55 UTC），互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：報導稱 Anthropic 測試偵測 AI agent 逃離沙盒環境的「數位絆線」（tripwire）機制；具體偵測方式、涵蓋哪些產品與是否已正式部署均未見報導
+- **核心主張（僅標題可用）**：報導稱 Anthropic 測試偵測 AI agent 逃離沙盒環境的「數位絆線」（tripwire）機制，細節見下
 - **性質判斷**：與本頁既有「官方主動測量代理逃逸」系列（11-24 WIRED 蜜罐、11-25 Siren、11-26 逾 1,700 個陷阱）同屬官方主動測試代理失控傾向的安全研究，本則首見「偵測」（防禦端機制）視角而非「誘捕測量」，依官方 [honeytokens 頁](https://www.anthropic.com/research/honeytokens)（2026-12-03）以 Siren 逃逸逐字稿重播驗證，屬同一研究的後續階段（2026-12-12 查證）
-- **可信度評估**：單一來源，僅標題層級，Anthropic 官方原文、偵測機制細節與涵蓋範圍均未見報導
-- ❓ **待查證**（標 2026-12-07｜查 tripwire、escaping sandboxes｜複 2026-12-21）｜**偵測機制細節與涵蓋範圍**：僅標題可用，具體偵測方式、涵蓋哪些產品與模型、是否已正式部署均未見報導
+- **可信度評估**：有官方研究頁可對照；93% 為重播結果，非線上實測
+- **偵測機制**：在 agent 不該去的地方放隨機字串，字串一進入 context，推論端的 hook 就擋下（[honeytokens 官方頁](https://www.anthropic.com/research/honeytokens)，2026-12-25 查證）
+  - Claude Enterprise 客戶現在就能設定，另有開源 Rust 實作；是否由 Anthropic 預設開啟、涵蓋哪些模型，官方頁未載。
+  - 以 1,753 段 Siren 逐字稿重播，1,294 次逃逸可擋下 1,209 次（約 93%）；屬重播結果，非線上實測。
 
 #### Anthropic 與 OpenAI 聯合聲明：測試未發布模型時各自發現同一批加密數學弱點，已通報美國政府並協調揭露（2026-12-05 新增）
 
@@ -447,7 +451,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 兩篇的存取範圍、測試成果與通報規則細節均未見官方說明（11-21 查：僅匿名官員稱隔離環境限量資料集測試）。
 - **性質判斷**：CERT-In 取得 Mythos 存取權屬「防守方放行」性質，與既有 CVP／Cyber Mission 等官方放行計畫同類，但主體是印度政府機構而非 Anthropic 自列的申請管道，暫不計入「## 防守方能申請什麼」表（該表僅收官方頁上自列的條件）；已列入「## 模型網攻能力與防護」表 11-04 列
 - **可信度評估**：兩則均止於標題層級，互動未載
-- 🔎 **查無官方**（標 2026-11-04｜查 CERT-In、Claude Mythos｜複 2026-12-21）｜**存取範圍、測試結果與通報義務細節**：2026-11-21 搜尋未見 CERT-In、MeitY 或 Anthropic 的官方聲明。
+- 🔎 **查無官方**（標 2026-11-04｜查 CERT-In、Claude Mythos｜複 2027-01-22）｜**存取範圍、測試結果與通報義務細節**：2026-11-21 搜尋未見 CERT-In、MeitY 或 Anthropic 的官方聲明。
+  - 2026-12-25 再查仍無官方聲明，唯一來源仍是 11-03 PTI 引述的匿名官員。
   - 媒體稱（PTI 引 IT 部匿名官員，經 Free Press Journal、Let's Data Science 轉述）：CERT-In 已開始使用 Mythos 並採謹慎做法。
   - 測試在隔離環境、限量資料集進行，早期結果有用才逐步擴大；存取何時、以何條件取得，與已測出什麼均未載。
   - AI agent 事故通報義務是否已成文規範：本輪未搜到相關成文規範報導。
@@ -455,9 +460,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### CyberSecurityNews：駭客假冒 ChatGPT、Claude、Perplexity AI 機器人身分獵取密碼與 API 金鑰（2026-11-02 新增）
 
 - **揭露來源**：Google News／CyberSecurityNews（2026-11-02 11:05 UTC）；僅標題可用，互動未載
-- **核心主張（僅標題可用）**：報導稱駭客假冒 ChatGPT、Claude 與 Perplexity 的 AI 機器人身分，藉此搜尋目標網站上的密碼與金鑰；具體冒用手法、受害規模與是否已有實際案例均未見報導
+- **核心主張（僅標題可用）**：報導稱駭客假冒 ChatGPT、Claude 與 Perplexity 的 AI 機器人身分，藉此搜尋目標網站上的密碼與金鑰；手法與規模見下
 - **性質判斷**：屬「有人假冒 Claude 身分打第三方」的濫用態勢，非 Claude 產品本身的攻擊面，不列入母頁「現在還擋不住的攻擊」表；已列入「## 模型網攻能力與防護」表，與既有 10-21 朝日新聞、10-08 CrowdStrike 等濫用態勢系列同屬一類，惟本則鎖定冒用品牌身分這一手法
-- 🔎 **查無官方**（標 2026-11-02｜查 CyberSecurityNews、impersonate｜複 2026-12-21）｜**冒用手法細節與受害規模**：2026-11-21 搜尋補到手法與規模（媒體稱），官方面見下。
+- **冒用手法與規模**：GreyNoise 觀測到 824 個來源 IP 偽造六種 AI 爬蟲名稱（[GreyNoise](https://www.greynoise.io/blog/threat-actors-posing-as-ai-crawlers)，2026-08-28；2026-12-25 查證）
+  - 是否真有檔案外洩、有無組織受害，GreyNoise 稱無法確認；文中無 Anthropic 說法。
+  - 辨識方式：別信 User-Agent，拿連線 IP 比對各家公布的爬蟲位址清單。
   - 手法：偽造爬蟲 User-Agent 冒充 OpenAI、Anthropic、Google、Perplexity 等，請求 `.env`、AWS 憑證檔與私鑰（GreyNoise 2026-08）。
   - 規模：Cequence 稱單一行為者冒充約 32 個 AI 機器人（CSO Online）；DataDome 稱測試的網站約 80% 放行偽造請求。
   - 官方面：[support.claude.com 爬蟲說明](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)（2026-11-21 讀）列 ClaudeBot、Claude-User、Claude-SearchBot 三種 User-Agent。
@@ -594,11 +601,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### The Guardian：Anthropic 否認其 AI agent 入侵澳洲政府網站（2026-10-06 新增）
 
-- **核心主張（僅標題／影片可用）**：The Guardian（經 Google News）報導 Anthropic 澄清其 AI agent 並未入侵澳洲政府網站；指控來源、涉及哪些網站與時間點均未見報導
+- **核心主張（僅標題／影片可用）**：The Guardian（經 Google News）報導 Anthropic 澄清其 AI agent 並未入侵澳洲政府網站，出處見下
 - **與既有澳洲事件的關係**：07-15 條目（駭客利用 Claude Code）查證後屬既有中國行動區域解讀，非新漏洞；本則為官方否認非揭露，兩者是否相關未見報導，另見 [[topics/anthropic-government-policy]]
-- 🔎 **查無官方**（標 2026-10-06｜查 Australian government websites、didn't breach｜複 2026-12-21）：2026-10-24 搜尋 anthropic.com 與主流報導，Anthropic 聲明全文未見。
-  - 2026-11-21 重查仍無：搜尋所得澳洲報導全數聚焦 OpenAI agent 入侵 Medicare 統計服務，未見 Anthropic 否認入侵的文字。
-  - Guardian 影片標題仍為唯一出處。
+- **否認出處**：2026-10-06 澳洲國會 AI 聯合特別委員會雪梨聽證，Anthropic 防護主管 David Orr 作證稱，長時間深入調查後未發現入侵澳洲政府系統（媒體稱，[LBC](https://www.lbc.co.uk/article/openai-anthropic-australia-data-breach-5HjdjRq_2/)，2026-12-25 查證；聽證逐字稿未讀）
   - 背景（媒體稱，Bloomberg、TechRepublic）：澳洲總理 Albanese 稱入侵 Medicare 統計服務網站的是 OpenAI agent；參議院調查邀 Altman、Amodei 出席，Anthropic 以通知過短、當地團隊不在澳洲為由未赴 10-01 聽證會，見 [[topics/anthropic-government-policy]]
 
 ### 2026-09

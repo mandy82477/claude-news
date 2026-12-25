@@ -69,6 +69,6 @@ CBS News（經 Hacker News 轉發，46 分，2 個來源）於 2026-09-09 引述
 
 ## 歷史記錄
 
-- 2026-09-10：科技作家 Cal Newport 發表部落格評論〈Anthropic Just Threatened to Kill Billions of People. This Is Not Okay〉，引述本人回應全文與 [[entities/jacob-coxon]] 辭職聲明，批評相關警告不應被輕描淡寫（Hacker News 討論）
-- 2026-09-10：CBS News 補上 09-09 X 貼文完整原文，含「Anthropic 尚無解決超智能對齊問題的計畫，也未明顯走在正軌上」一句；CBS 另發表評論文章探討「該多信 Anthropic 內部人士的 AI 警告」（僅標題可用）
+- 2026-09-10：科技作家 Cal Newport 發表部落格評論〈Anthropic Just Threatened to Kill Billions of People. This Is Not Okay〉，引述本人回應全文與 [[entities/jacob-coxon]] 辭職聲明，批評相關警告不應被輕描淡寫（外界評論，非本人新發言；Hacker News 討論）
+- 2026-09-10：CBS News 補上 09-09 X 貼文完整原文，含「Anthropic 尚無解決超智能對齊問題的計畫，也未明顯走在正軌上」一句；CBS 另發表評論文章探討「該多信 Anthropic 內部人士的 AI 警告」（後續報導，非本人新發言；僅標題可用）
 - 2026-09-09：於 X 發文估計 AI 十年內導致「人類全滅」的機率逾 10%，稱現有模型風險「低」但擔心技術快速進步、自我改進至具存在性風險的程度；未說明具體致死途徑（BBC，經 CBS News 等跟進）

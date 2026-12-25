@@ -3,7 +3,7 @@ page: "topics/model-comparison"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 3
@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 > **Opus 5.6／Sonnet 5.6 發布**（2026-12-22）
-> 新採用選 5.6，牌價沿用 5.5（Opus $4/$20、Sonnet $2/$10）。5.6 有四項破壞性變更，升級前先看「升級與退役風險」。
+> 新採用選 5.6，牌價沿用 5.5（Opus $4/$20、Sonnet $2/$10）。5.6 有五項破壞性變更，升級前先看「升級與退役風險」。
 
 ---
 
@@ -60,7 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 跨多天的複雜 agent 任務 | **Fable 5.2** | 官方：Opus 5.6 調高 effort 仍不足時再升；牌價是 Opus 的 2 倍，Pro 要另外付費 |
 | 資安審查／漏洞分析 | **Fable 5.2**，次選 **Opus 5.6** | 兩者都有防護誤擋的回報，合法稽核也可能被拒，見細節 |
 | 需要壓成本的批量任務 | **Haiku 5.5**；要協調時由 **Sonnet 5.6** 分配任務 | prompt 壓在 100K 內才是 $0.10 / $0.50，超過貴 5 倍 |
-| 生產環境求穩 | 新部署選 **Sonnet 5.6**／**Opus 5.6** 並先跑回歸；已上線的流程暫留現用模型 | 5.6 於 2026-12-21 才上線，且有四項破壞性變更 |
+| 生產環境求穩 | 新部署選 **Sonnet 5.6**／**Opus 5.6** 並先跑回歸；已上線的流程暫留現用模型 | 5.6 於 2026-12-21 才上線，且有五項破壞性變更 |
 
 ### 情境推薦細節
 
@@ -70,7 +70,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **資安審查／漏洞分析**：兩款被判為攻擊性資安的請求都改由 Opus 4.8 作答並通知你，見 [[#被安全分類器標記時，由誰接手]]；Opus 5.6 上市首日也有合法稽核被拒的回報。
   - 兩者會擋什麼、怎麼解見 [[topics/claude-research-use-restrictions]]，各模型的差異見 [[entities/fable-5#會擋你什麼]]、[[entities/opus-5-6#會擋你什麼]]。
 - **需要壓成本的批量任務**：Haiku 5.5 官方定位為高流量成本敏感任務與編碼 subagent（[發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）；與 Sonnet 5.6 搭配尚無社群實測。
-- **生產環境求穩**：四項變更是零資料保留帳號回錯誤、thinking 關不掉、結構化輸出不保證符合 schema、thinking 摘要不再串流，逐項見下方「升級與退役風險」。
+- **生產環境求穩**：五項變更是零資料保留帳號回錯誤、thinking 關不掉、改先前回合回錯誤、結構化輸出不保證符合 schema、thinking 摘要不再串流，逐項見下方「升級與退役風險」。
 - **不想手動選模型（Enterprise）**：管理員可在 Organization settings > Models 開啟 Auto 模型路由（beta），依首則訊息挑模型與 effort，成員仍可改選（[changelog](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
   - 只作用於整合後的 Claude 體驗，原文未提 Claude Code；按所選模型標準價計費，是否納入 5.6 官方未載。分層路由見 [[topics/enterprise-cost-management]]。
 
@@ -215,7 +215,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 觀察 | 結論（含樣本與訊號強度） | 來源與日期 |
 |------|----------------------|-----------|
 | 儀器化實測：token 倍增（Sonnet 4.6 288 萬→Opus 4.8 606 萬）但每任務成本降 19.8%（$1.26→$1.01） | Terminal-Bench 10 任務、OpenTelemetry 儀器化，各任務跑一輪；多出的 token 多為便宜的 cache 讀取，非全新處理。HN score 5，中（有具體方法與數字，但單輪未重複） | [signoz.io](https://signoz.io/blog/claude-code-model-comparison/)，2026-08-10 查證 |
-| 用戶回報：$50 額度原可用兩天，現在一小時內燒完 | 懷疑新模型刻意提高 quota 消耗；另有 5x 費用暴增回報。個人主觀對照帳單、非儀器化，弱 | [Vincent Schmalbach](https://www.vincentschmalbach.com/claude-code-quietly-looks-5x-more-expensive/)，2026-07-01；[GitHub Issue #62476](https://github.com/anthropics/claude-code/issues/62476) |
+| 用戶回報：$50 額度原可用兩天，現在一小時內燒完 | 懷疑 Opus 4.8 刻意提高額度消耗；文章標題稱貴了 5 倍。單一貼文（HN 53 分），個人主觀對照帳單、非儀器化，弱 | [Vincent Schmalbach](https://www.vincentschmalbach.com/claude-code-quietly-looks-5x-more-expensive/)，2026-07-01 |
 
 **矛盾之處：** 前者是受控測量（同任務對比新舊模型），後者是用戶主觀感受同一模型近期帳單變化，測的不是同一件事——不直接互斥，但共同指向「新一代模型 token 消耗與實際成本的關係，社群尚無共識」。
 
@@ -227,6 +227,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |------|------------------|-------------|-----------|
 | 升 Opus 5.6：零資料保留帳號回錯誤 | 預設要求保留資料 30 天；不符資格的零資料保留帳號，API 請求回 400，直連與雲端供應商皆然 | [Claude Changelog](https://claude.com/changelog/claude-opus-5-6-data-retention)（2026-12-21） | 升級前先確認資格；見 [[entities/opus-5-6#你現在拿到的是什麼]] |
 | 升 Sonnet 5.6：thinking 關不掉 | `thinking.type` 設 `between_tools` 回 400，須改 `adaptive`；thinking 以輸出 token 計費 | [Claude Changelog](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on)（2026-12-21） | 想省費用改用較低 effort；見 [[entities/sonnet-5-6#你現在拿到的是什麼]] |
+| 升 Sonnet 5.6：編輯先前回合回錯誤 | 5.5 可用的這類請求回 400；對話中途改系統提示也一樣 | [官方提示指南](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)（2026-12-25 查證） | 改用新訊息補指示；見 [[entities/sonnet-5-6#跟它怎麼說話]] |
 | 升 5.6 兩款：結構化輸出不保證符合 schema | 配不上時以 `schema_enforcement_failed` 結束；Bedrock 暫時改回 400 | [Claude Changelog](https://claude.com/changelog/structured-outputs-v2)（2026-12-21） | 補上這個分支處理 |
 | 升 5.6 兩款：thinking 摘要不再串流 | 整段一次送達，正文照常串流；舊模型不受影響 | [Claude Changelog](https://claude.com/changelog/thinking-summaries-no-longer-stream)（2026-12-21） | 靠它顯示進度的介面改顯示串流 token 計數（beta） |
 | Fable 5.1 升 5.2 | 四項破壞性變更，首項是改過 `system`／`tools` 後送回 thinking block 回 400 | 官方遷移指南（2026-11-14 查證） | 逐項見 [[entities/fable-5#你現在拿到的是什麼]] |

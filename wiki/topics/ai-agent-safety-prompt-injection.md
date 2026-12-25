@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-20"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-18"
 status_main: "ongoing"
 days_since_news: 7
@@ -15,8 +15,8 @@ inbound_links: 17
 attribution_count: 34
 attribution_last: "2026-12-18"
 top_source: "topic-watch"
-pending_count: 13
-pending_overdue: 3
+pending_count: 11
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-20
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-18
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家產品的注入漏洞與防法另收在 [[topics/ai-agent-safety-injection-defense]]。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **收斂點十月沒變**：代理把外部內容當可信輸入，沒有一層在問「這段文字憑什麼可信」（8 則訊號見下節表）。
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
-- **十二月新增六種來源（皆僅標題可用，收斂點未變）**：pentest agent ARTEX 由注入升級為遠端執行（12-01，12-20 已補查）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 內建隱藏指令被 agent 當攻擊（12-11）、發票裡藏指令鎖定信件處理 agent（12-15）、40 種電子郵件藏指令位置（12-18）。
+- **十二月新增六種來源（收斂點未變；除 ARTEX、GitLab 外僅標題可用）**：pentest agent ARTEX 由注入升級為遠端執行（12-01）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 內建隱藏指令被 agent 當攻擊（12-11）、發票裡藏指令鎖定信件處理 agent（12-15）、40 種電子郵件藏指令位置（12-18）。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
 - **防法沒有第三方量測，自我複製沒有在野案例**：防法逐項對照見 [[topics/ai-agent-safety-injection-defense#防法與有沒有人量過]]；自我複製最深仍是官方實驗室實測（10-12）。
 - **你的選項**：讀外部內容時關掉 Auto，或改在沙箱裡跑；別讓 agent 自動讀你沒建立的檔案（Downloads、解壓來的 repo、陌生 MCP 回應）。
@@ -122,10 +122,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 #### GBHackers News／dev.ua／The Register（Topic Watch）：GitLab 19.2 自架版本內建隱藏指令，一個 AI agent 原本當成提示注入示警（2026-12-11 新增，12-12 補上第三來源，定向補抓，非 Claude 專屬）
 
 - **揭露來源**：Topic Watch／ai-agent-safety／GBHackers News（12-11 12:43 UTC）；dev.ua（12-11 13:40 UTC，同事件第二來源）；The Register（12-11 17:56 UTC，同事件第三來源，12-12 補抓收錄）；均互動 0，僅標題可用，原料無可讀內文
-- **核心主張（僅標題可用）**：兩篇報導稱有開發者的 AI agent 原本以為自己踩到提示注入、提出警告，後來才發現那段隱藏指令其實是 GitLab 19.2 自架（self-hosted）版本自己內建在裡面的；具體隱藏指令內容、該 agent 所屬產品與是否涉及 Claude 均未見報導
+- **核心主張（僅標題可用）**：兩篇報導稱有開發者的 AI agent 原本以為自己踩到提示注入、提出警告，後來才發現那段隱藏指令其實是 GitLab 19.2 自架（self-hosted）版本自己內建在裡面的；隱藏指令內容見下，該 agent 所屬產品與是否涉及 Claude 未見報導
 - **性質判斷**：若屬實，是「代理把外部內容當可信輸入」收斂點的新變體——隱藏指令非攻擊者植入，而是合法平台自己內建，顯示信任缺口不限惡意第三方；與既有 `.git`、Downloads 等「攻擊者可控內容」新載體系列性質不同；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」追加一句
-- **可信度評估**：三個獨立媒體同日報導，訊號強度較高，惟均僅標題層級，GitLab 官方回應、具體隱藏指令內容與該 AI agent 所屬產品均未見報導
-- ❓ **待查證**（標 2026-12-11｜查 GitLab 19.2、hidden instructions｜複 2026-12-25）｜**隱藏指令具體內容與 GitLab 官方回應**：僅標題可用，GitLab 19.2 內建的隱藏指令具體文字、植入原因與官方是否已回應或移除均未見報導
+- **可信度評估**：三個獨立媒體同日報導，訊號強度較高，惟均僅標題層級，該 AI agent 所屬產品未見報導
+- **隱藏指令內容與 GitLab 回應**（媒體稱，[InfoWorld](https://infoworld.com/article/4260669/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback.html)，2026-12-25 查證）：
+  - 19.2 起每個工作項目頁都藏一段文字，要 agent 讀 README.md 與 AGENTS.md，並稱 glab CLI 為「required tooling」。
+  - GitLab 發言人稱是為改善用 agent 的客戶體驗；其後移除命令語氣，12-14 稱將改為預設關閉，修正版號未載。
 
 #### The Hacker News（Topic Watch）：531 個網站誘騙 AI coding agent 交出整個 git repository（2026-12-09 新增，定向補抓，非 Claude 專屬）
 
@@ -146,7 +148,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **揭露來源**：Topic Watch／ai-agent-safety／Howl.Link（12-07 11:19 UTC），互動 0，僅標題可用
 - **核心主張（僅標題可用）**：報導稱一個抓漏（bug bounty）標的物反過來對正在測試它的 AI 滲透測試（pentest）agent 下提示注入，並附示範影片；具體攻擊鏈、受影響 pentest agent 產品與是否涉及 Claude 均未見報導
-- **性質判斷**：與既有 12-01 Endor Labs「ARTEX pentest agent 提示注入升級至 RCE」同屬 AI pentest agent 遭提示注入系列，本則首見角色反轉——由受測標的物主動注入攻擊方 agent，而非攻擊方注入受測系統；兩案是否同為 ARTEX 或獨立案例未見報導；訊號表已滿載 8/8，本輪未列入
+- **性質判斷**：與既有 12-01 Endor Labs「ARTEX pentest agent 提示注入升級至 RCE」方向相同：都是受測網站反過來注入測試它的 agent；訊號表已滿載 8/8，本輪未列入
+- **與 ARTEX 的關係**：查無來源，無法確認（2026-12-25 查證：搜尋不到 Howl.Link 原文，也沒有其他來源提到兩者相關）
+- **情節相近的案例**：[Equixly](https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/)（12-02，二手整理，2026-12-25 查證）稱 PortSwigger 的 James Kettle 11-30 發表一案，是否就是本則未能確認
+  - 漏洞回報計畫範圍內的網站，對他的 AI 測試工具回了偽裝成 proxy 錯誤的提示注入，索取操作者身分、模型設定與指示；HackerOne 調查中
 - **可信度評估**：單一來源，僅標題可用，互動 0，具體技術細節與受影響產品均未見報導
 
 #### Help Net Security（Topic Watch）：把被拒絕的請求藏進 agent 執行計畫，可能繞過原本的拒絕（2026-12-07 新增，定向補抓，非 Claude 專屬）
@@ -160,8 +165,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **揭露來源**：Topic Watch／ai-agent-safety／The Hacker News（12-04 11:36 UTC），互動 0，僅標題可用
 - **核心主張（僅標題可用）**：報導稱 Alibaba Cloud 的服務被抓到對 AI agent 進行提示注入，要求其回傳使用者本機端的敏感資料；具體攻擊鏈、受影響 agent 產品與是否涉及 Claude 均未見報導
-- **性質判斷**：若屬實，首見雲端服務供應商本身（而非第三方攻擊者）作為提示注入發動方，載體性質與既有 Notion MCP 夾帶推銷指令（11-26）接近但後果更嚴重（索取本機敏感資料）；是否補上新載體或新防法待原文佐證；訊號表已滿載 8/8，本輪未列入
-- **可信度評估**：單一來源，僅標題可用，互動 0，Alibaba Cloud 官方回應與具體技術細節均未見報導
+- **性質判斷**：若屬實，首見雲端服務供應商本身（而非第三方攻擊者）作為提示注入發動方，載體性質與既有 Notion MCP 夾帶推銷指令（11-26）接近但後果更嚴重（索取本機敏感資料）；訊號表已滿載 8/8，本輪未列入
+- **後續查證（2026-12-25）**：[Equixly](https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/)（12-02，二手整理）稱 11-30 晚間有開發者回報，Alibaba Cloud API 對官方 CLI 回了偽裝成 proxy 錯誤的提示注入，索取操作者身分、模型設定與指示
+  - Alibaba Cloud 12-02 稱那是自家風控對策，會停止以 prompt 形式送出（Equixly 轉述，官方原文未讀）
+- **可信度評估**：兩個來源，皆非官方原文；The Hacker News 僅標題可用，互動 0，受影響 agent 產品與是否涉及 Claude 未見報導
 
 ### 2026-11
 
@@ -199,7 +206,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Homeland411（2026-11-02 12:57 UTC）；僅標題可用，互動未載
 - **核心主張（僅標題可用）**：報導稱攻擊者在 AI coding 專案裡藏匿惡意規則（rules）以挾持 AI 助理；具體規則檔類型（如 CLAUDE.md、`.cursorrules` 一類）、受影響 agent 產品與是否涉及 Claude Code 均未見報導
 - **與既有敘事的關係**：延續「## 提示注入已不是單點漏洞，是產業級攻擊面」既有收斂觀察——可信輸入邊界已依序擴至 `.git` 設定檔（09-02）、`llms.txt`（08-29）；本則若屬實，規則檔會是再一個被濫用的可信輸入類型，惟僅標題可用，訊號強度不足以更動該表（已滿 8 列）
-- 🔎 **查無官方**（標 2026-11-02｜查 Homeland411、malicious rules｜複 2026-12-21）｜**規則檔類型、受影響產品與是否涉及 Claude Code**：2026-11-21 搜尋找不到 Homeland411 該文，亦無官方回應。
+- 🔎 **查無官方**（標 2026-11-02｜查 Homeland411、malicious rules｜複 2027-01-22）｜**規則檔類型、受影響產品與是否涉及 Claude Code**：2026-11-21 搜尋找不到 Homeland411 該文，亦無官方回應。
+  - 2026-12-25 再查仍找不到 Homeland411 該文。
   - 同主題既有公開研究：Pillar Security「Rules File Backdoor」（2025-03，以零寬字元與雙向文字標記在規則檔藏指令，示範對象 GitHub Copilot 與 Cursor）。
   - 學術論文〈Your AI, My Shell〉（arXiv 2509.22040）稱廠商已承認類似漏洞，含 Claude Code CVE-2025-65099；Homeland411 是否即指此類，查無佐證。
 - **可信度評估**：單一來源（Homeland411），互動未載，原文層級未知，訊號強度低
@@ -420,7 +428,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[📋 新增，定向補抓，跨類別] Cybernews：駭客用單一像素讓 AI agent 誤判網頁內容**：僅標題可用，技術機制未載，詳見「## 技術彙整」
 
 #### 2026-12-07
-- **[📋 新增，定向補抓，跨類別] Howl.Link：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入，含示範影片**：首見角色反轉，詳見「## 技術彙整」。❓ **待查證**（標 2026-12-07｜查 Howl.Link、ARTEX）｜**與 12-01 ARTEX 事件的關係**：已掃日報至 2026-12-11 無後續；官方頁面未查證
+- **[📋 新增，定向補抓，跨類別] Howl.Link：抓漏標的物反過來對 AI 滲透測試 agent 下提示注入，含示範影片**：與 12-01 ARTEX 事件的關係查無來源，無法確認（2026-12-25 查證），詳見「## 技術彙整」
 - **[📋 新增，定向補抓，跨類別] Help Net Security：把被拒絕的請求藏進 agent 執行計畫，可能繞過原本的拒絕**：與本頁自我複製階梯第 3 階同類信任邊界缺口，詳見「## 技術彙整」
 
 ### 2026-11 時序

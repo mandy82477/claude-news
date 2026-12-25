@@ -12,7 +12,7 @@ parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 34
+inbound_links: 35
 attribution_count: 73
 attribution_last: "2026-12-24"
 top_source: "github"
@@ -202,7 +202,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **v2.1.292** | 2026-10-06 | 新增 `claude plugin install --marketplace <source>`，裝外掛時一併加入所需市集來源，沿用 `claude plugin marketplace add` 政策檢查（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.292)）|
 | **v2.1.291** | 2026-10-06 | 修正兩項回歸：雲端 session 遺失權限提示答案（源自 v2.1.290）、對話尾端訊息遺失（源自 v2.1.288）；純 bug 修復（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.291)）|
 | **v2.1.289** | 2026-10-03 | 修正巢狀 shell 複合指令中 deny／ask 規則對使用者安裝的 mod 核准不生效；修正短指令造成終端機凍結；純 bug 修復（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.289)）|
-| **v2.1.288** | 2026-10-02 | 新增 `--max-findings`、`claude purge`；修正 `bash -c` 內危險 `rm` 繞過檢查（#96300）；stable 仍在 2.1.285（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.288)）|
+| **v2.1.288** | 2026-10-02 | 新增 `--max-findings`、`claude purge`；修正 `bash -c` 內危險 `rm` 繞過檢查（#96300）；發布當時 stable 為 2.1.285（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.288)）|
 | **v2.1.287** | 2026-10-01 | **新增「Claude Mods」**（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.287)），細節見 [[entities/claude-mods]] |
 | **v2.1.286** | 2026-09-30 | 權限提示堆疊多筆請求時新增「2 of 5」計數顯示；全螢幕模式清單「N more」列新增滑鼠點擊展開支援（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.286)）|
 | **anthropic-sdk-python v1.11.0** | 2026-09-30 | Features：新增 list spend limits endpoint，可透過 API 查詢支出限額設定（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.11.0)）|
@@ -378,7 +378,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 06-22（續）：Extended Thinking 透明度問題社群揭露（HN 312 分，thinking blocks 加密簽章影響企業審計，詳見已知問題頁）。
 - 06-24～06-25：v2.1.187 新增 `sandbox.credentials`（阻擋沙盒讀取憑證）與組織層級模型限制；v2.1.191 新增 `/rewind` 指令、修正 streaming 捲軸問題，SDK 同步支援 `client.system.message`。
 - 06-29～06-30：v2.1.196 新增 org default model（見 [[topics/official-community-gap]]）；v2.1.197 初報 Sonnet 5（`/model` 選單先行出現，07-01 正式切換）。
-- 06-29～06-30（續）：Explore subagent 固定用 Haiku 遭社群發現；Session 30 天自動刪除官方拒絕修復（issue #62476）；36Kr 報導背景任務升級傳聞，未經官方證實。
+- 06-29～06-30（續）：Explore subagent 固定用 Haiku 遭社群發現；Session 30 天自動刪除當時記為官方拒絕修復（issue #62476；後續 2026-12-25 查證：issue 仍 open，官方給了延長設定）；36Kr 報導背景任務升級傳聞，未經官方證實。
 - 原始條目見 [[entities/claude-code-archive#2026-06]]
 
 ### 2026-05 時段總結

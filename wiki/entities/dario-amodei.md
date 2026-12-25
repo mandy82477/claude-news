@@ -17,7 +17,7 @@ attribution_count: 95
 attribution_last: "2026-12-19"
 top_source: "google-news"
 pending_count: 6
-pending_overdue: 2
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
@@ -66,7 +66,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 | 2026-12-14 | 同篇專訪：估計 AI 導致人類滅絕的風險「遠低於 10%」 | Google News／Forbes |
 | 2026-12-14 | 同篇專訪：稱「我們不知道 AI 模型是怎麼運作的」 | Google News／BBC |
 | 2026-12-14 | 同篇專訪：稱目前沒有一款模型危險到不能發布 | Google News／Bloomberg.com |
-| 2026-12-11 | ❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**是否推動 TRACE Act**：僅部落格說法 | Hacker News、眾議員新聞稿 |
+| 2026-12-11 | 🔎 **查無官方**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2027-01-22）｜**是否推動 TRACE Act**：僅部落格說法 | Hacker News、眾議員新聞稿 |
 | 2026-12-01 | 要求新進員工向拒絕的競爭對手公司說明為何選擇 Anthropic | Google News／Fortune |
 | 2026-11-30 | 提出為 AI 自我改良（self-improvement）速度設「速限」（speed limit）的主張；CNBC 引官方說法稱現行系統無立即威脅 | Google News／Reuters |
 | 2026-11-28 | 🔎 查無官方 ⟨Q-04⟩｜The Times 投書稱說服 Anthropic 億萬富翁捐款，是否指本人未載 | Google News／The Times |
@@ -264,7 +264,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 - 2026-12-14：CBS《60 Minutes》刊出 Amodei 專訪全文，稱不知道 AI 模型如何運作、人類滅絕風險「遠低於 10%」、無模型危險到不能發布；BBC、Bloomberg、Forbes 同日轉述（僅標題）（來源：Google News／CBS News、BBC、Bloomberg.com、Forbes）
 - 2026-12-12：CBS News 報導 Amodei 受訪稱不認為該訓練 Claude 剝奪人類自主性或替人類做決定，延續 11-25／26 自主權論辯，完整脈絡見 [[topics/rsi-warnings-reactions]]；2 個來源同日報導，僅標題可用（來源：Google News／CBS News）
 - 2026-12-05：❓ **待查證**（標 2026-12-12｜查 investor warns、under human control）｜**BBC「Anthropic 投資人」警告**：僅標題，投資人未具名，**不得視為本人**（來源：Google News／BBC）
-- 2026-12-11：HN 部落格指控推動 TRACE Act；法案為 12-09 兩黨提出屬實，❓ **待查證**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2026-12-25）｜**背後推動**：無佐證；見 [[topics/anthropic-government-policy]]（來源：Hacker News）
+- 2026-12-11：HN 部落格指控推動 TRACE Act；法案為 12-09 兩黨提出屬實，🔎 **查無官方**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2027-01-22）｜**背後推動**：12-25 查官方新聞室無表態；見 [[topics/anthropic-government-policy]]（來源：Hacker News）
 - 2026-12-10：ABC7 Los Angeles（經 Google News）報導 Amodei 獲選 TIME「2026 年度風雲人物」，具體入選理由未見報導；僅標題可用，單一來源（來源：Google News／ABC7 Los Angeles）
 - 2026-12-07：Amodei 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提，Reuters、Fox Business、Bloomberg 同日報導（僅標題可用）（來源：Google News／Reuters、Google News／Fox Business、Google News／Bloomberg.com）
 - 2026-12-02：Mashable 報導 Amodei 公開呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導（僅標題可用）（來源：Google News／Mashable）

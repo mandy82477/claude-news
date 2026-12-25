@@ -49,8 +49,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 事故 | 狀態 | 最後動態 | 你該做的事 |
 |------|------|---------|-----------|
-| infostealer 竊 session cookie，免密碼抽乾訂閱額度 | 🔴 未解 | 2026-09-09，官方 08-30 通知已強制登出、撤銷 token、退誤扣款 | 額度莫名見底先查有無不明登入；攻擊面見 [[topics/ai-agent-safety]] |
-| 7 月帳務錯誤：南韓免費用戶收到 $16.6M 無效帳單；審計稱企業多收 $1.7M | 🔴 未解 | 2026-07-20 | 核對 7 月帳單有無異常扣款；補救方式見下方細節 |
+| infostealer 竊 session cookie，免密碼抽乾訂閱額度 | 🔴 未解 | 2026-09-09，官方 08-30 通知已強制登出、撤銷 token、退誤扣款 | 額度莫名見底先查有無不明登入；攻擊面見 [[topics/ai-agent-safety]]；[[#🔴 2026-09-09：TechCrunch 揭露駭客可在不竊取密碼情況下「抽乾」訂閱者用量額度\|看細節]] |
+| 7 月帳務錯誤：南韓免費用戶收到 $16.6M 無效帳單；審計稱企業多收 $1.7M | 🔴 未解 | 2026-07-20 | 核對 7 月帳單有無異常扣款；補救方式見下方懸置細節；[[#🔴 2026-07-12/13：Anthropic 證實 1660 萬美元帳務錯誤，稽核發現企業多收 170 萬美元\|看細節]] |
 | HERMES.md 字串觸發靜默切 API 計費 | ⛔ 官方拒修 | 2026-04-25，官方確認為 bug 但拒絕退款 | commit 訊息避開該大寫字串；已被扣費者官方不退 |
 | Max 20x 實際用量與廣告宣稱落差 | ⚖️ 司法中 | 2026-11-09，Reuters／shattered.io 跟進確認 11-07 裁定（須面對訴訟程序）；另見 Issue #79773（10-21） | 依現況估算用量，不要以「20 倍」為預算基準 |
 | $200 訂閱方案用量消耗速度異常偏快 | 🔴 未解 | 2026-12-21，Issue #116550（37 則留言、👍 15），官方尚無回應 | 比對升級前後的用量消耗速率，異常時連同 `Settings > Usage` 截圖提交 issue |
@@ -219,7 +219,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
     - 官方唯一實質回覆是 2026-01-26 置頂留言（稱限額未變、歸因 Opus 4.5 耗 token 更多，並調整 edge case 的 token 用量），之後僅有使用者留言，無新成因或修復時程。
   - 2026-12-05 複查（`gh api` REST）：仍 Open，1,505 則留言、最後更新 12-03；標籤現含 area:api、oncall，指派 3 人；Anthropic 留言僅見 01-05～01-08 調查中說明，無成因或修復時程（[#16157](https://github.com/anthropics/claude-code/issues/16157)）。
 
-#### 🔴 2026-09-04：GitHub Issue 累積 184 則留言——Max 5x 續訂扣款後帳號遭停用
+#### 🔴 2026-09-04：GitHub Issue #5088 累積 184 則留言——Max 5x 續訂扣款後帳號遭停用
 
 - **GitHub Issue #5088（184 留言，2026-09-04 查證）**：Max 5x 續訂扣款完成後帳號隨即遭停用，無法使用已付費的方案；184 則為本頁計費爭議類目前最高（前次高點 77／67 則）。
 - 出處：[GitHub #5088](https://github.com/anthropics/claude-code/issues/5088)
@@ -262,7 +262,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 已查證（2026-09-20，[Anthropic 官方公告](https://www.anthropic.com/news/higher-limits-spacex)）｜**「暗中調降以製造對比」指控大方向成立**：09-14 官方公告將「臨時 +50%」（延長至 08-31）收回、改為「永久 +25%」，換算對比 08-31 前水位**淨減少約 17%**。
 - 社群質疑「只講調升、淡化淨減少」誤導，Anthropic 員工承認溝通可更清楚；與原猜測（8/19 前後降量）時間點略有出入，惟「降量搭配正面話術」核心指控方向獲證實。
 
-#### 🔴 2026-08-12：升級方案付款流程新爆計費 bug——PaymentIntent 於確認完成前遭提前作廢
+#### 🔴 2026-08-12：升級方案付款流程新爆計費 bug（#55982）——PaymentIntent 於確認完成前遭提前作廢
 
 - **GitHub Issue #55982（77 留言、👍 26 反應，2026-08-12 查證）**：升級方案時付款流程失敗——PaymentIntent 在使用者確認付款前即被後端 `void_invoice` 作廢，導致升級無法完成；77 留言已達高互動標準，是本頁互動量最高的付款類 bug（GitHub https://github.com/anthropics/claude-code/issues/55982）
 - **後續（2026-12-04）**：留言數增至 82（＋5），👍 反應持平 26，延燒近 4 個月，官方仍無回應（[GitHub #55982](https://github.com/anthropics/claude-code/issues/55982)）

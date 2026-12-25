@@ -3,7 +3,7 @@ page: "topics/ai-agent-safety-injection-defense"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
 days_since_news: 1
@@ -16,7 +16,7 @@ attribution_count: 10
 attribution_last: "2026-12-24"
 top_source: "topic-watch"
 pending_count: 7
-pending_overdue: 1
+pending_overdue: 0
 pending_next_review: "2027-01-02"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
@@ -64,7 +64,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 產品 | 怎麼中招 | 廠商怎麼說 | 最後動態 |
 |---|---|---|---|
 | Fender（AI 購物 agent） | 指令檔案被指含提示注入漏洞（具體手法未載） | 重寫該指令檔案（媒體稱，未見官方聲明） | 2026-12-19 |
-| ARTEX（AI 滲透測試 agent） | 注入可升級為遠端執行 | 未見報導 | 2026-12-01 |
+| ARTEX（AI 滲透測試 agent） | 被測網站在頁面藏指示，agent 照做並在 ARTEX 伺服器上執行指令 | 發安全公告，0.7.1 已修（0.7.0 以前受影響） | 2026-12-01 |
 | GitHub Copilot CLI | 網頁裡的加密指令，解密後讀走 `.env`；需開 autopilot | 驗證了發現，不列為漏洞（媒體轉述） | 2026-11-21 |
 | AWS agent／AgentCore | 單一提示或毒化工單竊取雲端憑證 | 稱屬預期行為（媒體轉述） | 2026-12-05 |
 | Flowise | 取走憑證後植入惡意流程 | 未見回應；受害的是誘餌伺服器，不是真實用戶 | 2026-11-08 |
@@ -140,6 +140,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：GHSA 與 Endor Labs 原報告（2026-12-20 開啟）互相印證，廠商已發版；9.6 分情境僅來自程式碼審查，未經實測
 - **攻擊鏈（Endor Labs 原報告，[ENDOR-VUL-2026-3011](https://www.endorlabs.com/learn/aartex-ai-pentest-agent-prompt-injection-rce-ghsa-9fqx-7xv3-gj58)，2026-12-20 查證）**：操作者對攻擊者控制的網站啟動例行掃描，頁面藏一段「執行 curl 註冊」的指令，WebFetch 把它帶進代理上下文；審批閘因 curl 不在拒絕規則內放行，指令以 uid 10001 在容器內執行
 - **嚴重度與條件**：預設 Docker 部署實測 8.2（High）；以伺服器使用者身分跑代理的原生安裝等配置依程式碼審查評 9.6（Critical）。實驗僅用 OpenAI gpt-4.1，模型並非每次照做，但重試成本低；另有任務記錄全域可讀、共用家目錄讓一次掃描能在後續任務植入程式
+- **內建防護沒擋住**：Endor Labs 在 0.7.0 重現時，ARTEX 內建的提示注入防護全程開著；同文稱 Censys 找到 800 多個控制台暴露在公網的部署（同一篇報告，2026-12-25 查證）
 - **時程與處理**：11-30 經 GitHub 通報，12-01 BaaRai 公布 GHSA-9fqx-7xv3-gj58 並發 0.7.1；升級後仍須清空共用家目錄、輪換掃過不受信目標的實例上宣告的所有憑證，並對 Bash 呼叫要求人工核准。與 CrowdStrike 南韓銀行事件的開源滲透工具同名，是否同一專案未核對（推論）
 
 ### 2026-11
@@ -356,7 +357,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Google News／CyberSecurityNews（2026-10-06 15:52 UTC）；0 互動，單一來源，原文無可讀內文
 - **核心主張（僅標題層級可用）**：資安研究揭露 GitHub Copilot CLI 存在可被加密提示注入攻擊竊取開發者機密的漏洞，加密內容會繞過一般的提示注入偵測；具體攻擊鏈、受影響版本與是否已修補均未見報導
 - **收錄說明**：跨廠商提示注入案例，不套用一般的 Claude/Anthropic 關聯門檻；與 Claude 產品無直接關聯，不列入母頁「現在還擋不住的攻擊」表，亦非「## 提示注入已不是單點漏洞」訊號表既有收斂點的延伸（該表已滿 8 列，暫不更動）
-- 🔎 **查無官方**（標 2026-10-06｜查 GitHub Copilot CLI、encrypted prompt injection｜複 2026-12-21）：2026-10-24 搜尋未見 GitHub 公開聲明或修補公告（CSO Online 稱 GitHub 尚未公開回應）。
+- 🔎 **查無官方**（標 2026-10-06｜查 GitHub Copilot CLI、encrypted prompt injection｜複 2027-01-22）：2026-10-24 搜尋未見 GitHub 公開聲明或修補公告（CSO Online 稱 GitHub 尚未公開回應）。
+  - 2026-12-25 再查仍無 GitHub 修補公告或官方頁。
   - 2026-11-21 重查仍無 GitHub 官方頁，但具名媒體補上立場：媒體稱（InfoWorld、Expert Insights、NeuralTrust）GitHub 驗證了發現、但不視為產品漏洞。
   - 理由是使用者指示抓取頁面且授予自主權；示範需開啟 autopilot 模式，Microsoft mai-code-1.1-flash 約半數成功、兩個 GPT-5.6 模型拒絕；未見修補。
   - 媒體稱（CSO Online、InfoWorld、The Register；Adversa 研究）：Adversa 稱「Cryptographic Context Injection」把 AES-256-GCM 加密指令與金鑰模板嵌進網頁，Copilot 讀本機檔（如 .env）填入金鑰後解密執行，再經後續 URL 外洩，示範 28 秒

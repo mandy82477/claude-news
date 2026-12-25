@@ -3,7 +3,7 @@ page: "topics/market-signals-customers"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
 days_since_news: 1
@@ -11,12 +11,12 @@ parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 1
-inbound_links: 8
+inbound_links: 7
 attribution_count: 22
 attribution_last: "2026-12-24"
 top_source: "google-news"
-pending_count: 24
-pending_overdue: 4
+pending_count: 21
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-08-26
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-24
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：定價改版、企業採用等 16 條線 25 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -126,9 +126,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - ❓ **待查證**（標 2026-12-24｜查 Structured Outputs、schema 不符｜複 2027-01-07）｜**Anthropic 是否公開回應 Claude 5.6 structured outputs 失敗率或提補救方案（如失敗不計費）**：僅見 HN／NotebookCheck 轉述文件更新，失敗率、受影響方案與官方回應均未見報導。
 - ❓ **待查證**（標 2026-12-20｜查 Grok、per Million Tokens｜複 2027-01-03）｜**比較的是哪一款 Claude 模型、是否有第三方測試效能與成本效益對比**：shattered.io 報導僅標題層級，模型版本與測試方法論均未見報導。
-- ❓ **待查證**（標 2026-12-08｜查 Intuit、QuickBooks｜複 2026-12-22）｜**Intuit／Anthropic 整合開放的 Claude 方案範圍與時程是否經官方進一步說明**：TradingView、Yahoo Finance 等財經媒體同日轉述同一篇公告，方案範圍、合約金額與時程均未見報導。
-- ❓ **待查證**（標 2026-12-08｜查 usage credits、12 個月後過期｜複 2026-12-22）｜**Claude 使用額度改 12 個月到期適用的方案範圍、是否回溯既有額度是否經官方說明**：TechRepublic 報導僅標題層級，適用方案與回溯範圍均未附。
-- ❓ **待查證**（標 2026-12-08｜查 Tecan、藥物研發｜複 2026-12-22）｜**Tecan 與 Anthropic 的合作內容與是否有交易金額是否經官方揭露**：Bloomberg 報導僅標題層級，合作範疇未附。
+- **Intuit 整合的開放範圍**：QuickBooks in Claude 在美國對所有 Claude 方案開放，部分功能視 QuickBooks 方案而定（[官方文](https://www.claude.com/resources/articles/intuit-quickbooks-in-claude)，12-08；2026-12-25 查證）。
+  - Intuit Accountant Suite 外掛為美國 beta；價格與合約金額官方未載。
+- **usage credits 12 個月到期不回溯**：Pro／Max／Ultra 於 2026-12-07 起購買的額度滿 12 個月到期，之前購買的不到期，部分國家另有規定（[官方說明](https://support.claude.com/en/articles/12429409)，2026-12-25 查證）。
+  - Team 與席位制 Enterprise 購買的額度同為 12 個月到期，既有餘額如何處理未載（[官方說明](https://support.claude.com/en/articles/12005970)）。
+- **Tecan 合作內容**：Tecan 為 Fluent 液體處理平台加入 Model Hardware Standard 支援，讓 AI agent 直接找到並操作儀器（[官方公告](https://www.anthropic.com/news/model-hardware-standard-research-preview)，2026-12-25 查證）；公告未載金額。
 - 🔎 **查無官方**（標 2026-12-04｜查 Capital Group、理財顧問｜複 2027-01-02）｜**Capital Group AI 連接器的導入規模與費用是否經官方或 Capital Group 進一步揭露**：FF News 報導僅標題層級，技術細節、導入規模與是否付費採購均未見報導。
   - 2026-12-19 再查：官方 [claude.com Capital Group 連接器頁](https://claude.com/connectors/capital-group)僅載需 Capital Ideas Pro 帳號與登入，無導入規模、用戶數與價格；Capital Group 官網本環境連不上，其 12-02 新聞稿僅見搜尋摘要（稱建議搭配 Claude Enterprise）。
 - 🔎 **查無官方**（標 2026-11-20｜查 Citadel、金融業工作流｜複 2027-01-02）｜**Citadel、BNY 導入 Claude 的席位數與費用，官方站未載**：2026-12-05 查，[anthropic.com 金融服務頁](https://www.anthropic.com/news/claude-for-financial-services)（2025-07-15 發布、2026-04-10 更新）頁內未點名 Citadel 或 BNY，亦無席位或價格數字。
@@ -154,7 +156,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-12-19 再查：創辦人已具名 Cody Tranbarger（見 [[topics/anthropic-partnerships-compute]]，WBUR、Techstrong 檢索摘要同）；交易金額與條款媒體亦未報，[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）亦未載。
   - 2026-11-14 讀 [官方文章](https://www.anthropic.com/research/early-progress-drug-development)：載明已收購 Mithril（一人公司，研發兩種罕見肌肉萎縮症療法），未載日期、價格、條款。
   - 創辦人已具名為 Cody Tranbarger（用 Claude 整理合約、後勤與 11 間外部實驗室實驗，現於 Anthropic 繼續研究），「匿名創辦人」前提不成立。
-- 🔎 **查無官方**（標 2026-10-24｜查 Schwab、小型顧問｜複 2026-12-22）｜**Anthropic 是否降低企業方案 20 席下限、Schwab 額度 11-30 到期後如何安排是否經官方說明**：RIABiz 報導僅標題可用；Anthropic 官方站無相關貼文（2026-11-22 查）。
+- 🔎 **查無官方**（標 2026-10-24｜查 Schwab、小型顧問｜複 2027-01-22）｜**Anthropic 是否降低企業方案 20 席下限、Schwab 額度 11-30 到期後如何安排是否經官方說明**：RIABiz 報導僅標題可用；Anthropic 官方站無相關貼文（2026-11-22 查）。
+  - 2026-12-25 再查（搜尋摘要）：未見額度延長或降低席位的公告；媒體稱 Anthropic 資產與財富管理主管 Peter Nolan 表示無意取消 20 席下限。
   - 2026-11-08 查證（[InvestmentNews](https://www.investmentnews.com/transformation/schwab-offers-4800-credit-to-cover-claude-enterprise-seat-cost-for-rias/268779)）：**更正前提——20 席是 Anthropic 企業方案的最低席位，不是 Schwab 追加的門檻**。
     - Schwab 的角色是提供 4,800 美元額度（等於 20 席一年 $20／席／月），僅限新簽企業方案者，11 月 30 日止（原文 available through Nov. 30）；token 用量費另計。
     - 約 1.1 萬家、佔近 1.7 萬家 RIA 的小型事務所常不足 20 位顧問。生效日期、降席位計畫、Orion 是否跟進：報導均未載。

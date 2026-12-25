@@ -61,7 +61,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 承諾 / 表態 | 結果 | 結案日 | 說明 |
 |------------|------|--------|------|
-| **Session 歷史 30 天自動刪除** | ⛔ 明確拒絕 | 2026-06-30 | 官方在 GitHub issue #62476 明確表示不會修復；社群替代方案見 [[entities/claude-code]] 已知問題 |
+| **Session 歷史 30 天自動刪除** | 🔴 未修復 | 2026-06-30 | issue #62476 仍 open（2026-12-25 查證），預設值沒改；官方給了延長保留的設定，見 [[entities/claude-code-known-issues]] |
 | **Fable 5 / Mythos 5 解禁談判** | ✅ 已兌現 | 2026-07-01 | 出口管制全面解除，詳見 [[topics/anthropic-government-policy]] |
 | **Fable 5 恢復訂閱內含** | ⛔ 官方從未承諾 ⟨C-01⟩ | 2026-09-20 | Reddit 08-28 貼文誤讀，官方查證見表下 |
 

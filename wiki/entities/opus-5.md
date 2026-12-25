@@ -62,16 +62,16 @@ Opus 5 於 2026-07-24 發布、取代 [[entities/opus-4-8|Opus 4.8]]，2026-09-2
 
 ## 你現在拿到的是什麼
 
-> 本表比的是 Opus 這一代（4.8 vs 5）；Fable 這一代見 [[entities/fable-5]] 同名節。資料截至 2026-11-14（官方模型總覽頁與官方 Opus 5 模型頁重查；方案那一列仍為 2026-09-07 說明中心查證）。官方現把 Opus 5 標為 **Active (legacy)**，建議遷移到 Opus 5.5。一格一個換代時會問的問題，兩欄是兩代的答案。
+> 本表比的是 Opus 這一代（4.8 vs 5）；Fable 這一代見 [[entities/fable-5]] 同名節。資料截至 2026-11-14（官方模型總覽頁與官方 Opus 5 模型頁重查；方案那一列仍為 2026-09-07 說明中心查證）。官方把 Opus 5 標為 **Active (legacy)**；該次查證時指名的遷移目標是 Opus 5.5，5.6 於 2026-12-21 發布後，官方模型總覽頁改建議從 [[entities/opus-5-6|Opus 5.6]] 起手（2026-12-23 查證）。一格一個換代時會問的問題，兩欄是兩代的答案。
 
 | 這一格 | Opus 4.8（Legacy） | Opus 5（Legacy） | 官方出處（查證日） |
 |---|---|---|---|
-| 現在誰是預設 | 否，官方請你遷移到 Opus 5 | 曾是「預設的 Opus」，2026-09-23 起已由 [[entities/opus-5-5\|Opus 5.5]] 接手；Claude Code 的整體預設仍是 Sonnet | 官方 What's new W30、說明中心（2026-09-07）；預設異動查證（2026-09-23）|
+| 現在誰是預設 | 否；現行是 [[entities/opus-5-6\|Opus 5.6]]（2026-09-07 查證時，官方指名遷移到 Opus 5）| 否；2026-09-23 由 5.5 接手，現在 Claude Code 預設是 [[entities/opus-5-6\|Opus 5.6]]，Enterprise 仍是 [[entities/opus-5-5\|Opus 5.5]] | 官方說明中心（2026-09-07）；官方 Claude Code 模型設定文件（2026-12-23）|
 | 牌價（輸入／輸出，每百萬 token）| $5 ／ $25 | $5 ／ $25（同價；快取讀取 $0.50）| 官方模型總覽頁（2026-11-14 複查一致）|
 | 知識截止 | 2026-01 | 2026-05（晚四個月）| 官方 Opus 5 模型頁（2026-11-14 複查一致）|
 | 會不會停掉 | Legacy，退役**不早於 2027-05-28** | 退役**不早於 2027-07-24** | 官方 Opus 5 模型頁（2026-11-14 複查一致）|
 | 從舊代升上去會壞什麼 | —（基準世代） | 兩項：thinking 預設開啟；thinking 只有在 effort `high` 以下才關得掉 | 官方 Opus 5 模型頁（2026-09-07）|
-| 官方推薦拿它做什麼 | 已不建議新採用 | **不再是起手款**：官方建議大多數工作從 [[entities/opus-5-5\|Opus 5.5]] 起手，仍不夠才換 [[entities/fable-5\|Fable 5.2]] | 官方模型總覽頁與 Opus 5 模型頁（2026-11-14）|
+| 官方推薦拿它做什麼 | 已不建議新採用 | **不再是起手款**：官方建議不確定就從 [[entities/opus-5-6\|Opus 5.6]] 起手，調高 effort 仍不夠才換 [[entities/fable-5\|Fable 5.2]] | 官方模型總覽頁（2026-12-23）|
 | 我的方案能不能用 | 同右，兩代同一套方案規則 | 當現行時，Max・Team premium・Enterprise 隨用隨付預設就是它；Pro・Team standard：可用 | 官方公告與說明中心（2026-09-07）；Team standard 依 [[entities/pricing]]「同 Pro」推得 |
 
 **表下細節**
@@ -88,10 +88,10 @@ Opus 5 於 2026-07-24 發布、取代 [[entities/opus-4-8|Opus 4.8]]，2026-09-2
 - [[entities/opus-5-6]] — 現行 Opus（2026-12-21 發布）
 - [[entities/opus-5-5]] — 2026-09-23 起接手預設 Opus 的那一代
 - [[entities/opus-5-archive]] — 本頁縮短前的官方基準、社群觀感彙整與逐日原始條目
-- [[entities/fable-5]] — 現任旗艦；官方說法是「Opus 5 調高 effort 仍不夠時」才換過去
+- [[entities/fable-5]] — 現任旗艦；官方說法是 Opus 5.6 調高 effort 仍不夠時才換過去
 - [[entities/opus-4-8]] — 前代次旗艦，現為 Legacy；它現在還在當誰的 fallback
 - [[entities/mythos]] — 同權重的無護欄版，資安任務上仍領先 Opus 5
-- [[entities/sonnet-5]] — Claude Code 的整體預設，日常規模開發的首選
+- [[entities/sonnet-5-6]] — 現行 Sonnet，日常規模開發的首選
 - [[entities/pricing]] — 牌價 $5／$25、我的方案內含什麼、一小時大概多少
 - [[topics/model-comparison]] — 這份工作該用哪個模型、換一個實付差多少
 - [[topics/model-task-leaderboard]] — 跨家排名，現在誰在前面

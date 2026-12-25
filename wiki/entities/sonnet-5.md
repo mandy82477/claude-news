@@ -12,7 +12,7 @@ parent: null
 children: "['entities/sonnet-5-archive']"
 page_role: "hub"
 days_since_news_subtree: 88
-inbound_links: 13
+inbound_links: 11
 attribution_count: 3
 attribution_last: "2026-07-31"
 top_source: "google-news"

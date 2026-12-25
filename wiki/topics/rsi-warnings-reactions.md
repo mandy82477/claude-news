@@ -3,7 +3,7 @@ page: "topics/rsi-warnings-reactions"
 kind: "topic"
 status: "ongoing（11-24 起匿名員工爆料與 11-26 Amodei 投書接續前期爭論）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 3
@@ -15,8 +15,8 @@ inbound_links: 22
 attribution_count: 35
 attribution_last: "2026-12-22"
 top_source: "google-news"
-pending_count: 15
-pending_overdue: 2
+pending_count: 14
+pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 0
 staleness_exempt: null
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-25
 **最後新聞更新：** 2026-12-22
 
 > **最新動態**（2026-12-22）
@@ -200,10 +200,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### Reuters／Fox Business／Bloomberg：Amodei 將「暫停 AI 開發」訴求加上條件——美國僅在中國同步暫停才該暫停（2026-12-07 新增）
 
 - **揭露來源**：Google News／Reuters（12-07 11:29 UTC）、Google News／Fox Business（12-07 12:22 UTC）、Google News／Bloomberg.com（12-07 08:37 UTC），互動皆 0，原料均僅標題可用
-- **核心主張（僅標題可用）**：三家媒體同日報導，Dario Amodei 稱美國不應暫停 AI 開發，除非中國同步暫停；具體發言場合、論述全文與是否連動既有「速限」立法構想均未見報導
+- **核心主張（僅標題可用）**：三家媒體同日報導，Dario Amodei 稱美國不應暫停 AI 開發，除非中國同步暫停，發言場合見下
 - **與既有敘事的關係**：延續本頁 11-30～12-02「速限」構想與立法呼籲系列（見 12-03 Dwarkesh Patel 條），首次把「暫停」主張綁定中國同步前提，此前呼籲未見此條件
 - **可信度評估**：三家主流媒體（Reuters、Fox Business、Bloomberg）同日分別報導同一事實、標題用詞高度一致，三方確認層級高；惟互動數據皆 0（Google News RSS 轉載不反映真實熱度），原料均僅標題層級，Amodei 原話全文未見
-- ❓ **待查證**（標 2026-12-07｜查 Amodei、China｜複 2026-12-21）｜**發言全文與場合**：三家媒體標題一致但均僅標題可用，Amodei 原話全文、發表場合與是否連動既有速限立法構想均未見報導
+- **發言場合與內容**：媒體稱（[Fox Business](https://foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition)）Amodei 12-06 晚間在 X 回覆 Scott Alexander（2026-12-25 查證；X 原文未讀）
+  - 他反對 Anthropic 或美國業界單方面暫停，但支持包含中國在內、全球且可查證的暫停。
+  - 報導提到他談步調的文章，未指名任何法案。
 
 ### LessWrong（So8res）／Hacker News：長文質疑 Anthropic 近期作為是否偏離自身安全理念（2026-12-05 新增，369 分）
 
@@ -288,7 +290,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **同場作證**：前 Google DeepMind 研究員 Alex Turner、Daniel Kokotajlo 等；業界代表語氣較平和，多為政策職而非開發職（AP）。紐約州參議員 Andrew Gounardes 稱最大的 AI 公司不能信任自我監管
 - **與既有敘事的關係**：延續本頁既有「離職示警」系列（09-09 辭職警告、09-17 WSJ 人物側寫確認身分），Coxon 首次在正式聽證會場合公開重申警告，從個人聲明升級為聽證證詞
 - **反面聲音**：日報稱同場有共和黨參議員批評 Anthropic「危言聳聽」，出處未能證實（見下方 🔎 標記）；聽證會政府面詳見 [[topics/anthropic-government-policy#攻防紀錄]]
-- 🔎 **查無官方**（標 2026-10-05｜查 NYC AI safety hearing、Jacob Coxon testimony、GOP senator alarmist｜複 2026-12-21）：2026-10-24 查紐約市議會新聞稿、NY Post 與 AP 轉述，聽證會本身已查實（見上），但「共和黨參議員批評 Anthropic 危言聳聽」無法定位出處，僅見日報對標題的彙整
+- 🔎 **查無官方**（標 2026-10-05｜查 NYC AI safety hearing、Jacob Coxon testimony、GOP senator alarmist｜複 2027-01-22）：2026-10-24 查紐約市議會新聞稿、NY Post 與 AP 轉述，聽證會本身已查實（見上），但「共和黨參議員批評 Anthropic 危言聳聽」無法定位出處，僅見日報對標題的彙整
+  - 2026-12-25 再查 10-05 聽證會的多篇報導，仍無一提到共和黨參議員或「危言聳聽」
   - 2026-11-21 重查，聽證會為議長 Julie Menin 邀請 Coxon 出席、排定 10-05，但搜尋所得報導仍無任何共和黨參議員稱其危言聳聽（兩黨議員在 09-10 對 Coxon 警告的反應是呼籲設護欄，Ted Cruz 稱「We've got to put some guardrails on it」，屬另一場合）
 - **可信度評估**：聽證會事實有 NYC 議會、NY Post、AP 多來源；「共和黨參議員」說法為單一彙整、無出處，不當作既成事實
 

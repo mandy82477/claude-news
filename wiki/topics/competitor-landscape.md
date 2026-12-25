@@ -15,7 +15,7 @@ inbound_links: 95
 attribution_count: 438
 attribution_last: "2026-12-22"
 top_source: "blog"
-pending_count: 5
+pending_count: 4
 pending_overdue: 0
 pending_next_review: "2026-12-26"
 pending_signalled: 2
@@ -34,9 +34,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
 
 > **本週衝擊**（2026-12-22）
-> - 🔴 **GPT-6.3 Astra：OpenAI 自報成本十分之一，Artificial Analysis 實測每任務約四分之一（$6.13 對 Fable 5.2 的 $26.54）**——指數 64 對 65，Fable 5.2 仍居首；牌價同為 $8／$40，差在每任務用量（推論），在意帳單者拿自己的任務試跑。
+> - 🔴 **GPT-6.3 Astra：OpenAI 自報成本十分之一，Artificial Analysis 實測每任務約四分之一（$8.71 對 Fable 5.2 的 $32.67）**——指數 61 對 62，榜首是 Opus 5.6 的 65（2026-12-25 查）；牌價同為 $8／$40，差在每任務用量（推論），在意帳單者拿自己的任務試跑。
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
-> - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 61、GPT-6.2 Astra 62，近乎持平（2026-12-05 查；12-20 另見 Neon 62，差異待查證，見 [[topics/market-signals-customers]]）。
+> - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 為 59、GPT-6.3 Astra 61、Opus 5.6 為 65（2026-12-25 查）。
 
 ---
 
@@ -53,19 +53,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 對手 | 最新動態（日期） | 衝擊面 | 衝擊度 | 這個消息有多硬 |
 |---|---|---|---|---|
 | **Google（Gemini）** 🏢 | 12-18 **Gemini Helium** 發布，每百萬 token $1.50／$7.50，同日上 GitHub Copilot；Neon（11-19）官方稱寫程式追平 Opus 5.5 → 低價位該重新比價 | 定價 | 🔴 | Helium 牌價為 Google 官方一手（12-20 查證），官方只與自家模型比、未與 Claude 比；Neon 的追平為 DeepMind 自述，價格對比僅 OODA Loop 轉述 |
-| **OpenAI（Codex CLI／ChatGPT Work・GPT-6.3 Astra）** 🏢 | 12-11 發布 **GPT-6.3 Astra**；OpenAI 稱成本十分之一，AA 實測每任務約四分之一（$6.13 對 $26.54），指數 64 對 Fable 5.2 的 65 → 編碼帳單有感 | 定價 | 🔴 | AA 第三方評測（12-20 查證）；自報十分之一與 AA 四分之一測的是不同測試；幻覺率 64% 高於 Fable 5.2 的 59% |
+| **Microsoft／GitHub** 🏢 | 12-17 Copilot 上 Xcode GA；AA 測 **Copilot Fusion** 每任務成本約 Claude Code 一半；自稱 **MAI Code 2** 成本僅 Opus 5.5 的 5% → API 計費者該比價 | 定價 | 🔴 | Fusion 有 AA 第三方數字，但評測由 GitHub 出資；MAI Code 2 只有廠商說法，無牌價或第三方跑分 |
+| **OpenAI（Codex CLI／ChatGPT Work・GPT-6.3 Astra）** 🏢 | 12-11 發布 **GPT-6.3 Astra**；OpenAI 稱成本十分之一，AA 實測每任務約四分之一（$8.71 對 $32.67），指數 61 對 Fable 5.2 的 62 → 編碼帳單有感 | 定價 | 🔴 | AA 第三方評測（12-25 查證）；自報十分之一與 AA 四分之一測的是不同測試；12-20 時幻覺率 64% 高於 Fable 5.2 的 59% |
 | **DeepSeek** 🏢 | 11-01 發布自主程式開發「超級 agent」挑戰 Claude Code；11-02 Techzine Global 稱為開源版替代品 → 權重開放範圍與發布規模待觀察 | 能力 | 🔴 | 跨 5 媒體同報（Bloomberg／南華早報／Investing.com／Stocktwits／Techzine Global），功能細節與定價均未附；V4-Pro 費率已查證 ⟨Q-01⟩（見「競品定價對照」） |
 | **Moonshot AI（Kimi K3.1 Pro）** | 10-23 K3.1 Pro 上 Kimi API（權重未開源），The Decoder 稱逼近 Opus 5.5；K3 開源版成本約三分之一 → 逼近說法尚無數字可核 | 能力 | 🔴 | 弱訊號：媒體標題無量化數字，官方發布經 Simon Willison 轉述；K3 量化實測見雷達細節 |
-| **Microsoft／GitHub** 🏢 | 12-17 **GitHub Copilot 隨 Xcode 27.3 正式 GA**，不必再裝 beta 版 Xcode 即可用其 agentic coding → Claude Code 仍無官方 Xcode 原生整合 | 能力 | 🟡 | 官方 changelog 一手來源，由公開預覽轉 GA，惟無第三方對比數字 |
+| **Alibaba（Qwen4／Qwen3.8）** | 12-07 媒體稱 **Qwen4** 在會計任務打平 Sonnet 5.5、成本僅 1/167；開放權重的 Qwen3.8-Max 仍免費 → 低價層多一個選項，先拿自己的任務試 | 能力 | 🟡 | Qwen4 僅 TIKR 標題，測試方法未附；Qwen3.8-Max 官方 benchmark 已查證 ⟨Q-03⟩ |
 | **Cursor** 🏢 | 10-27 把自家 coding agent 包成 TypeScript SDK，開放任何人在自己程式裡呼叫建置 → 從「工具」升級為可嵌入他人產品的平台，評估自建 agent 的人多一個選項 | 生態 | 🟡 | Startup Fortune 單一來源，SDK 能力範圍與定價未載 |
+| **OpenCode** | 10-17 起 Console 資安事件，存放的 Anthropic 等 API 金鑰可能外洩、初估波及約 1.4% 使用者（10-19 報導）→ 金鑰放在上面的人先換金鑰；仍是開源免費的替代選項 | 生態 | 🟡 | The Hacker News、XenoSpectrum 報導；「餘額歸零」一說查無官方，見 [[entities/opencode]] |
 | **Meta（Muse Code／Muse Glimmer／Muse Wonder）** 🏢 | 官方發布新前沿模型 Muse Wonder／Full，主打法律、金融、健康等 agentic 任務並宣稱具 frontier coding 能力（10-12）→ 模型層再添一位對手，直接比拚 agentic coding | 能力 | 🟡 | Meta Newsroom 官方一手；benchmark、定價、與 Muse Code 整合關係均未見 |
-| **xAI（Grok 4.7）** | Grok 4.7（基於 4.6，主打 agentic coding／複雜工作流）於 GitHub Copilot 上線（09-21）→ 經 Copilot 生態擴大觸及，多一個推理模型選項 | 生態 | 🟡 | GitHub 官方 changelog 一手來源，惟無 benchmark 或定價資訊 |
 | **Zhipu Z.AI** | GLM-5.3 主打資安、稱抓 bug 優於 Anthropic 與 OpenAI（08-17）→ 靠 Claude 做安全審查的人值得找機會實測對照 | 能力 | 🟡 | 2 家媒體，無方法論；10-05 另傳獲 Anthropic 背書，Anthropic 側查無官方 🔎 查無官方 ⟨Q-08⟩ |
-| **Alibaba（Qwen3.8）** | 免費開放「最強」模型、稱幾乎追平 Claude（08-04）→ 低價層再多一個免費選項，能力宣稱待證 | 能力 | 🟡 | Decrypt 單一來源，無模型名稱、無 benchmark（🔎 見下方定價細節） |
-| **Kiro（AWS）** | spec-driven 編碼 agent，Free 至 Power $200 五級訂閱（08-03）→ 已在 AWS 生態的人可直接比價 | 定價 | 🟡 | 官網定價已查證（08-13）；標題並列的 80.8% SWE-bench 歸屬未獲證實 |
-| **OpenCode** | 開源免費替代，社群採用規模仍是主要訊號（08-01）→ 想離開訂閱制時的第一個候選 | 定價 | 🟡 | 下載量倍數的統計方法未揭露，完整脈絡見 [[entities/opencode]] |
 
 - **Gemini 4 Carbon**：10-28 發布，Google 稱 AA Index v5.0 第一。
+- **Microsoft／GitHub 為什麼是 🔴**：Copilot Fusion Max 每任務約 $5.59，Claude Code＋Opus 5.5 Max 約 $11.42（AA，2026-12-20 查證），是讀者已在用的編碼層出現可比的價差；MAI Code 2 若屬實，價差更大。
 - **Zhipu Z.AI**：另稱 GLM-5.3 在 Cursor 找到「嚴重漏洞」（08-15），未見 Cursor 官方回應。免費 ZCode（07-06）對標 Cursor 與 Claude Code。
 %% 維運備忘 2026-12-25：Zhipu 由 🔴 降 🟡，廠商自身動態停在 08-17、逾 90 天；雷達細節子節併回本表。 %%
 
@@ -79,14 +78,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ⟨Q-08⟩ 🔎 **查無官方**（標 2026-10-05｜查 GLM-5.3、雙重背書｜複 2026-12-26）：finance.biggo.com 稱 GLM-5.3 獲 Cursor、Anthropic 雙重背書；2026-10-24、11-28 兩度檢索未見 Anthropic 對 GLM-5.3 的任何背書；Cursor 官方文件僅列為可自行加入的模型，未載雙重背書。
   - Cursor 側有佐證（檢索摘要）：[Cursor 文件](https://cursor.com/docs/models/glm-5-3)列 GLM 5.3 為 Z.ai 最新開放權重編碼模型（需手動加入、計第三方額度池）；Cursor 10-01 的 X 貼文稱 GLM 5.3 Max 是其內部 CursorBench 4.0 得分最高的開放權重模型（SmartScope 轉述）。「雙重背書」只有 Cursor 一半有跡可循。
 
-%% 維運備忘：上表固定 12 列，⚪ 級一律不佔列，動態只記在下方清單。2026-09-07：騰訊 Hy4（唯一 ⚪ 列）讓位給新進 xAI（Grok 4.5，🟡），移入下方未列入清單。 %%
-**未列入上表**（⚪ 級）：Proton（Lumo Code，12-10 推出，開源「隱私優先」編碼代理，直接對標 Claude Code，功能與隱私設計細節未見報導，尚無對比對象）、Amazon（Ergo 1.0，12-01 推出主打比 Anthropic 與 OpenAI 更低價；12-07 第三方基準 Code Review Bench／Kodus 稱其每 token 成本低於 Opus 5.5／Sonnet 5，$/token 數字與審查準確度對照未附，HN 32 分）、Hob（FrigadeHQ，10-26，MIT 授權本地端桌面 app，比照 Claude／ChatGPT 桌面版但模型於本機執行，尚無對比對象）、Base44（Wix，09-28，Base Code 直接對標 Claude Code 與 Cursor，具體定價與能力未見）、騰訊 Hy4（08-29，開放權重 770B、不含視覺，尚無對比對象）、Slack Code（Salesforce，08-26 官方確認，整合 Claude 與 ChatGPT 而非取代）、Inherent（08-23，公司自宣）、Thinking Machines Inkling（07-20 首款開源權重模型）、Perplexity（12-18 推出自家 vibe coding 工具，SiliconANGLE 稱直接對打 Claude Code 與 Cursor，功能與定價未附；The New Stack 同日稱該工具於一項主流程式碼基準測試勝過 Claude Code 與 Antigravity，測試名稱與分數未附；9to5Mac 12-19 稱 Perplexity for Mac 新增一鍵匯入既有 Codex／Claude Code 設定，匯入範圍未附）、中國 360 Tulongfeng（06-28，網路安全 AI，對標 Mythos 5）、Sakana AI Fugu（06-28，宣稱對標 Fable 5）、Google 未命名競品（Sergey Brin 主導，04 月起無新動態）、Reflection（10-06，開源權重新創，NYT 稱崛起為 Anthropic 新挑戰者，模型與數字未見）；AgentConnect（新聞稿自宣）依准入不入表。
+%% 維運備忘：上表上限 12 列（2026-12-25 移出 xAI、Kiro 後為 10 列），⚪ 級一律不佔列，動態只記在下方清單。2026-09-07：騰訊 Hy4（唯一 ⚪ 列）讓位給新進 xAI（Grok 4.5，🟡），移入下方未列入清單。 %%
+**未列入上表**（⚪ 級）：xAI（Grok 4.7，09-21 於 GitHub Copilot 上線，主打 agentic coding，僅 GitHub changelog 一手、無 benchmark；逾 90 天無新動態）、Kiro（AWS，08-03，spec-driven 編碼 agent，Free 至 Power $200 五級訂閱，官網定價 08-13 查證，標題並列的 80.8% SWE-bench 歸屬未獲證實；逾 90 天無新動態）、Proton（Lumo Code，12-10 推出，開源「隱私優先」編碼代理，直接對標 Claude Code，功能與隱私設計細節未見報導，尚無對比對象）、Amazon（Ergo 1.0，12-01 推出主打比 Anthropic 與 OpenAI 更低價；12-07 第三方基準 Code Review Bench／Kodus 稱其每 token 成本低於 Opus 5.5／Sonnet 5，$/token 數字與審查準確度對照未附，HN 32 分）、Hob（FrigadeHQ，10-26，MIT 授權本地端桌面 app，比照 Claude／ChatGPT 桌面版但模型於本機執行，尚無對比對象）、Base44（Wix，09-28，Base Code 直接對標 Claude Code 與 Cursor，具體定價與能力未見）、騰訊 Hy4（08-29，開放權重 770B、不含視覺，尚無對比對象）、Slack Code（Salesforce，08-26 官方確認，整合 Claude 與 ChatGPT 而非取代）、Inherent（08-23，公司自宣）、Thinking Machines Inkling（07-20 首款開源權重模型）、Perplexity（12-18 推出自家 vibe coding 工具，SiliconANGLE 稱直接對打 Claude Code 與 Cursor，功能與定價未附；The New Stack 同日稱該工具於一項主流程式碼基準測試勝過 Claude Code 與 Antigravity，測試名稱與分數未附；9to5Mac 12-19 稱 Perplexity for Mac 新增一鍵匯入既有 Codex／Claude Code 設定，匯入範圍未附）、中國 360 Tulongfeng（06-28，網路安全 AI，對標 Mythos 5）、Sakana AI Fugu（06-28，宣稱對標 Fable 5）、Google 未命名競品（Sergey Brin 主導，04 月起無新動態）、Reflection（10-06，開源權重新創，NYT 稱崛起為 Anthropic 新挑戰者，模型與數字未見）；AgentConnect（新聞稿自宣）依准入不入表。
 
 ## 硬答案
 
 > 每條都要能回答「依據是什麼、哪天查的」；跨家跑分數字不寫在這裡，見 [[topics/model-task-leaderboard]]。
 
-- **GPT-6.3 Astra 真的只要十分之一成本嗎？** 第三方量到的是約四分之一——Artificial Analysis 實測每任務 $6.13 對 Fable 5.2 的 $26.54，指數 64 對 65；牌價同為 $8／$40，「十分之一」是 OpenAI 自報、測的是不同測試（2026-12-20 查證）。
+- **GPT-6.3 Astra 真的只要十分之一成本嗎？** 第三方量到的是約四分之一——Artificial Analysis 實測每任務 $8.71 對 Fable 5.2 的 $32.67，指數 61 對 62；牌價同為 $8／$40，「十分之一」是 OpenAI 自報、測的是不同測試（2026-12-25 查證）。
 - **跨模型路由（GitHub Copilot Fusion）會不會改變選 Claude Code 的成本論點？** 會動到 API 成本的比較，動不到訂閱比價——Artificial Analysis 評測：Fusion Max 60 分、每任務約 $5.59，對 Claude Code＋Opus 5.5 Max 62 分、約 $11.42（2026-12-20 查證）。
   - 「一半」是 API 每任務成本、不是訂閱價，不能拿來重算訂閱比價；評測由 GitHub 委託並出資，FrontierCode 單項 Fusion 51 對 56（[評測原文](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)）。見「對手雷達」Microsoft／GitHub 列。
 - **Claude Code 比 Codex 貴多少？** shattered.io 稱 Claude Code 每百萬 token 約 $8（輸入）／$40（輸出），Codex 約 $2／$10，價差達 4 倍；方法論、對應模型版本與是否與官方牌價同一口徑均未載，單一來源（2026-11-26 查證）。
@@ -116,7 +115,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Gemini CLI / Gemini 系列 | 已查證：Free $10 一次性／Pro $60/月／Max $200/月；2026-06-18 起免費層併入 Antigravity CLI | —（訂閱制，不可比） | 免費層緊縮後，個人開發者需轉 Antigravity CLI 或付費 API key | 2026-08-13 查證（多方比較站彙整）|
 | Grok 4.5（xAI） | $2／$6 per Mtok（input／output） | 輸入 1.0×、輸出 ≈0.6×（對 Sonnet 5 $2/$10 per Mtok） | 宣稱優於 GPT-5 與 Claude，對標哪個 Claude 模型未指明，無 benchmark 佐證 | 2026-12-19（shattered.io 重申，單一來源）|
 | MAI Code 2（Microsoft） | 未見官方掛牌價；廠商稱效能比得上 Opus 5.5、成本僅其 5% | ≈0.05×（對 Opus 5.5 $4/$20 per Mtok，比例為廠商概估，非官方 $ 數字） | 首次由 Microsoft 自研編碼模型直接對比 Claude 定價；具體牌價與第三方跑分未見 | 2026-11-17（Google News/ZDNET；GeekWire；Kingy AI）|
-| GPT-6.3 Astra（OpenAI API） | 272K 輸入 token 以下 $8／$40 per Mtok；以上 $16／$60 | 輸出 2.0×（對 Opus 5.5 $4/$20）；牌價與 Fable 5.2 同為 $8／$40 | AA 實測每任務成本約 Fable 5.2 的四分之一（$6.13 對 $26.54） | 2026-12-11（Artificial Analysis，12-20 查證）|
+| GPT-6.3 Astra（OpenAI API） | 272K 輸入 token 以下 $8／$40 per Mtok；以上 $16／$60 | 輸出 2.0×（對 Opus 5.5 $4/$20）；牌價與 Fable 5.2 同為 $8／$40 | AA 實測每任務成本約 Fable 5.2 的四分之一（$8.71 對 $32.67） | 2026-12-11（Artificial Analysis，12-25 查證）|
 
 **競品定價細節**
 - ⟨Q-01⟩ 已查證（2026-09-20，[DeepSeek 官方定價頁](https://api-docs.deepseek.com/quick_start/pricing/)）：V4-Pro 輸入 $0.66／輸出 $1.98（離峰，快取未命中）；V4 Flash 輸入 $0.15／輸出 $0.60（離峰）。
@@ -133,12 +132,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ⟨Q-04⟩ 已查證（2026-09-20）：5.4 倍統計基礎為 npm registry 公開下載數字——2026-07-31 止 30 天窗口 Claude Code 44,264,901 次 vs OpenCode 8,245,142 次，方法公開可驗證，非黑箱推算，脈絡見 [[entities/opencode]]。
 - ⟨Q-05⟩ 已查證（2026-09-20，[Cline 官方 FAQ](https://cline.bot/faq)）：Cline 工具免費、僅收所接模型 token 費；官方載明免費模型（如 Gemini）常遇 rate limit，惟未公布量化上限數字。
 - **已移出表**：GitHub Copilot Pro+（$39/月，Opus 採 27 倍加價換算）來源日期 2026-05-06 已逾 90 天，結論保留於「硬答案」；Kimi K3、HydraFusion 僅有相對成本的定性宣稱、無掛牌價，改記於「對手雷達」硬度欄與「雷達細節」。
-- **GPT-6.3 Astra（2026-12-11 發布，取代 GPT-6.2 Astra；[Artificial Analysis 評測](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)，2026-12-20 查證）**：牌價 272K 輸入 token 以下每百萬 $8／$40、以上 $16／$60；每個 Index 任務 $6.13，Fable 5.2 為 $26.54。
+- **GPT-6.3 Astra（2026-12-11 發布，取代 GPT-6.2 Astra；[Artificial Analysis 評測](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)，2026-12-20 查證）**：牌價 272K 輸入 token 以下每百萬 $8／$40、以上 $16／$60；每個 Index 任務當時為 $6.13，Fable 5.2 為 $26.54。
   - 約四分之一，不是 OpenAI 自報的十分之一；兩者比的是不同測試。
-  - 智慧指數 64（max），次於 Fable 5.2 的 65、高於 Gemini 4 Neon 的 62；幻覺率 64%，Fable 5.2 為 59%。
-  - ❓ **待查證**（標 2026-12-25｜查 Gemini 4 Neon、Artificial Analysis）：Neon 的指數有兩個數字，12-05 對照頁摘要為 61（Xhigh 設定），12-20 評測文為 62；是否為版本或設定不同未載。
+  - **現值（2026-12-25 查，[AA 排行榜](https://artificialanalysis.ai/leaderboards/models)）**：Opus 5.6 為 65、Fable 5.2 為 62、GPT-6.3 Astra 61、Gemini 4 Neon 與 Sonnet 5.6 同為 59。
+  - 每任務花費現值：GPT-6.3 Astra $8.71、Fable 5.2 $32.67、Opus 5.6 $11.54、Neon $7.54。
+  - 評測文當時（12-20 查）：Astra 64、Fable 5.2 為 65、Neon 62；幻覺率 Astra 64%、Fable 5.2 為 59%。
+  - **Neon 為何有過三個分數**：61 是 12-05、62 是 12-20 當時的讀數，現值 59；同站分數後來有調整，原因排行榜頁未載。
   - 牌價與 Fable 5.2 同為 $8／$40，每任務成本差來自用量而非單價（推論）。
-  - 該頁註明 12-18 有新版指數 v5.1、Fable 5.2 仍微幅領先，後續文章未開；OrcaRouter 對照原文僅標題可用。
+  - 該頁註明 12-18 有新版指數 v5.1、當時 Fable 5.2 仍微幅領先；OrcaRouter 對照原文僅標題可用。
 - **Gemini Helium（2026-12-18，[Google 官方](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)，2026-12-20 查證）**：每百萬 token 輸入 $1.50／輸出 $7.50，輸出約 Opus 5.5 $20 的 0.38×；context 1M。
   - 定位高用量、平行 subagent、日常複雜任務；可用於 Gemini API、AI Studio、Antigravity、Gemini app；官方只與自家 Hydrogen、Neon 比，未與 Claude 比。
 - **Gemini 4 Carbon（2026-11-10，Simon Willison，單一來源）**：上線價 $2／$10 per Mtok，12-01 起翻倍為 $4／$20；對 Claude 輸出約 1.0×（對 Sonnet 5 $10/Mtok）上線期間、2.0× 後（12-01 起）約同 Opus 5.5 $4／$20。官方牌價頁未查證；定價對照表已逾 12 列，未新增列。
@@ -161,7 +162,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### Google（Gemini）
 **現在的答案**
-- 11-19 **Gemini 4 Neon** 發布：DeepMind 稱帶來前沿級智慧、跨軟體工程／知識工作／科學工作流的快速端到端任務完成；AA 智慧指數 61 分列全球第 3，Agent Arena 可操控性排名第 2（DeepMind 官方）。
+- 11-19 **Gemini 4 Neon** 發布：DeepMind 稱帶來前沿級智慧、跨軟體工程／知識工作／科學工作流的快速端到端任務完成；AA 智慧指數當時 61 分、列全球第 3（12-25 查為 59、並列第 4），Agent Arena 可操控性排名第 2（DeepMind 官方）。
   - 程式撰寫能力追平 Claude Opus 5.5（DeepMind 官方稱）；OODA Loop 稱 API token 價比 Opus 5.5 低 25%；同日全面上線 GitHub Copilot（Blog/GitHub Copilot Changelog；OODA Loop）。
   - Simon Willison 指出 Gemini 4 系列定價更混亂：現售價由貴到便宜依序為 Carbon（現打五折）、Neon（$3／百萬 input、$15／百萬 output，目前實際最貴）、Hydrogen（$1 起），官方新圖未再提及既有 Argon 系列（Blog/Simon Willison）。
 - 11-12 **Gemini 4 Hydrogen** 發布：Google 稱主打日常 coding 與 agentic 工作流的速度與效率。
@@ -200,7 +201,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### OpenAI（Codex CLI／ChatGPT Work・GPT-6.3 Astra）
 **現在的答案**
 - 12-11：OpenAI 發布新旗艦 **GPT-6.3 Astra**，官方稱 Terminal-Bench 4.1 贏過 Claude Fable 5.2 與 Gemini 4 Neon、成本十分之一；同步 GA 上線 GitHub Copilot（Blog/OpenAI News；Blog/GitHub Copilot Changelog，官方一手來源）。
-  - 第三方 Artificial Analysis（12-20 查證）：智慧指數 64 對 Fable 5.2 的 65；每任務 $6.13 對 $26.54，約四分之一而非十分之一；幻覺率 64% 對 59%。牌價見競品定價細節。
+  - 第三方 Artificial Analysis（12-25 查）：智慧指數 61 對 Fable 5.2 的 62；每任務 $8.71 對 $32.67，約四分之一而非十分之一。牌價見競品定價細節。
   - Simon Willison 轉述官方跑分，未獨立覆核；OrcaRouter 對照原文僅標題可用（Blog/Simon Willison；Google News/OrcaRouter）。
 - 12-11：OpenAI 官方案例研究：Mozilla 用 GPT-6 Cyber 約三週測試在 Firefox 找到 146 個漏洞，瀏覽器工程師仍會複核與修復（Blog/OpenAI News，官方一手來源）。
 - 11-17：Simon Willison 確認 GPT-6.2 Astra input 價 $8/Mtok（前代八折），output 數字原文截斷未完整引用；同日 GPT-6.2 Astra／Sol 全面上線 GitHub Copilot，主打 agentic coding 與程式碼審查優於前代（Blog/Simon Willison；Blog/GitHub Copilot Changelog）。
@@ -214,7 +215,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **還沒解決**
 - 「零資料保留」的技術實作與涵蓋範圍、以及 OpenAI 企業用戶「追近」的量化數字均未見。
 - GPT-6 Astra／GPT-6.1 Sol 全面上線 Pro／Enterprise／API 的具體規格（絕對牌價已於 2026-10-17 查得，見競品雷達細節 ⟨Q-07⟩）、V7 的產品化時程與是否對外開放均未見報導，89% 準確率的測試方法論未載。
-- GPT-6.3 Astra 的 Terminal-Bench 4.1 完整任務清單與方法論未見報導；AA 12-18 新版指數 v5.1 的結果未開。
+- GPT-6.3 Astra 的 Terminal-Bench 4.1 完整任務清單與方法論未見報導。
 
 ### Microsoft／GitHub
 **現在的答案**
@@ -273,7 +274,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-12-12
 - **OpenAI（GPT-6.3 Astra 發布，官方一手）**：新旗艦官方稱 Terminal-Bench 4.1 贏過 Fable 5.2、Neon，成本僅十分之一，同步 GA 上線 Copilot，已更新「對手雷達」OpenAI 列，見 [[#對手雷達]]（Blog/OpenAI News；Blog/GitHub Copilot Changelog；Blog/Simon Willison）
-  - 後續（2026-12-20 查證）：Artificial Analysis 實測每任務成本約 Fable 5.2 的四分之一，非自報的十分之一；指數 64 對 65，見競品定價細節。
+  - 後續（2026-12-20 查證）：Artificial Analysis 實測每任務成本約 Fable 5.2 的四分之一，非自報的十分之一；指數當時 64 對 65，現值見競品定價細節。
 
 #### 2026-12-11
 - **OpenAI（官方案例研究，官方一手）**：Mozilla 用 GPT-6 Cyber 在約三週測試中找到 146 個 Firefox 漏洞，工程師仍需複核與修復；Claude 目前無對應公開資安挖漏案例展示，已更新「對手雷達」OpenAI 列，見 [[#對手雷達]]（Blog/OpenAI News）
@@ -288,6 +289,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Amazon（Ergo 1.0，定價／能力，單一來源）**：第三方開源基準 Code Review Bench（Kodus）把 Ergo 1.0 與 Claude Opus 5.5／Sonnet 5 跑同套程式碼審查任務對照，稱每 token 成本較低，完整準確度對照未附；更新「未列入上表」清單，HN 32 分（Hacker News）
 
 #### 2026-12-07
+- **Alibaba**：TIKR 標題稱 Qwen4 在會計任務打平 Claude Sonnet 5.5、成本僅 1/167，測試方法未附（Google News/TIKR.com）
 - **Google（分析文，非新增事實）**：The Information 稱 Google 新一代模型正帶動其重返 Anthropic／OpenAI 對手格局，未附新增能力或定價數字，既有事實已見「對手雷達」Google 列（Google News/The Information）
 
 #### 2026-12-01
@@ -373,6 +375,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **OpenAI**：官方推出 Decisions API 正式版（GPT-6 Luna 模型），宣稱比 Responses API 快 10 倍、聚焦低成本快速決策，並提供美歐資料落地選項；OpenAI 列見「對手雷達」（Blog/OpenAI News）
 
 #### 2026-10-19
+- **OpenCode**：Console 資料外洩，存放的 OpenAI、Anthropic、Google API 金鑰可能受波及，初估約 1.4% 使用者（The Hacker News；XenoSpectrum）
 - **Microsoft／GitHub**：09-19 預告之部分 Copilot 模型停用今日正式生效，涵蓋 Chat、inline edits、ask／agent 模式與程式碼補全，完整型號清單見官方 changelog；詳見「對手雷達」Microsoft／GitHub 列（Blog/GitHub Copilot Changelog）
 
 #### 2026-10-16

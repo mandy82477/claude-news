@@ -17,8 +17,8 @@ inbound_links: 42
 attribution_count: 18
 attribution_last: "2026-12-18"
 top_source: "github"
-pending_count: 1
-pending_overdue: 1
+pending_count: 0
+pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
@@ -50,7 +50,7 @@ Anthropic Managed Agents 是 Claude Platform 上的官方 agent 框架（[概覽
 
 2026-05-22 之後多筆為 SDK 版號擴充，多數官方 changelog 未列細節；到 12-14 才有下一個新零件 MCP Tasks（見上段）。2026-12-01 的 v2.16.0／sdk-v1.16.0 新增 Amazon Bedrock 支援；Claude Help Center release notes（2026-12-04 查）確認 Bedrock 客戶（支援地區）現可在 beta 中執行 Managed Agents，呼應上述 SDK 新增，具體操作介面仍未載。2026-09-11 的 anthropic-sdk-python v1.5.0 首度列出具體項目——新增 auto mode 工具權限設定；2026-09-15 的 v1.6.0 再擴充同一功能線，原文同樣截斷。2026-10-09 的 anthropic-sdk-python v1.13.0／anthropic-sdk-typescript sdk-v0.133.0 新增 workflows、多代理設定（multiagent configuration）與 thread 狀態過濾三項型別支援，官方 changelog 僅列項目名稱，具體可操作的 API 用法與對應產品介面（是否即「各零件現在到哪」表中的 Proactive Workflows）仍待官方文件補充。獨立第三方生產環境回饋至今為零——本頁引用到的兩則使用案例，一則用的是自組架構、一則來自 Claude Code 創始人。
 
-❓ **待查證**（標 2026-12-09｜查 credentials、身分憑證｜複 2026-12-23）｜**Anthropic 測試讓每個 agent 有專屬身分憑證，取代共用 API 金鑰（Help Net Security、Unite.AI、Superpower Daily，3 來源同日報導，2026-12-09，僅標題）**：beta 測試階段，具體開放範圍與條件未附；官方尚未發布說明。
+**agent 專屬短期憑證（Workload Authorization Grant，2026-12-08）**：從 vault 核發各 agent 專屬的短期憑證連 MCP 伺服器，不必存放 API 金鑰（[官方文](https://claude.com/blog/workload-authorization-grant)，2026-12-25 查證）。Managed Agents 為 private beta，須填表申請；Claude Tag 為 public beta，由管理員開啟（[changelog](https://claude.com/changelog/workload-authorization-grant-beta)）。
 
 ---
 
@@ -142,7 +142,7 @@ Anthropic Managed Agents 是 Claude Platform 上的官方 agent 框架（[概覽
 | 日期 | 事件 |
 |------|------|
 | 2026-12-14 | 官方公告 MCP Tasks 進入 Managed Agents beta：MCP 伺服器可把長呼叫當背景任務跑最長 24 小時，agent 同時繼續工作（細節見上方現況，[來源](https://claude.com/changelog/mcp-tasks-on-claude-managed-agents)）。 |
-| 2026-12-09 | Help Net Security、Unite.AI、Superpower Daily 等三家媒體報導 Anthropic beta 測試讓每個 agent 有專屬身分憑證，僅標題可用。 |
+| 2026-12-09 | Help Net Security、Unite.AI、Superpower Daily 等三家媒體報導 Anthropic beta 測試讓每個 agent 有專屬身分憑證，僅標題可用。**後續（12-25）**：官方已載，見「現況」。 |
 | 2026-12-04 | Help Center release notes 確認 Amazon Bedrock 客戶（支援地區）現可在 beta 中執行 Claude Managed Agents（[release notes](https://support.claude.com/en/articles/12138966-release-notes)）。 |
 | 2026-12-01 | **SDK v2.16.0／sdk-v1.16.0** 新增 Amazon Bedrock 支援；另增 `storage_not_ready` 錯誤碼與 `maxConcurrentCalls`（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0)）|
 | 2026-11-12 | 官方宣布完整自架 Managed Agents（private beta）：自架範圍從先前的自架沙箱擴及 harness、憑證與 session 歷史（[官方說明](https://claude.com/resources/articles/self-hosted-claude-managed-agents)（2026-11-12 發布，2026-11-28 查證））|
