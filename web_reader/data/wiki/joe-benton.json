@@ -24,7 +24,8 @@
   "identitySource": "page",
   "personLatest": {
     "date": "2026-09-11",
-    "text": "Benton 曾任 Anthropic 安全研究團隊負責人，NBC 具名專訪確認其離職與警告；事件全貌見 recursive-self-improvement"
+    "text": "Benton 曾任 Anthropic 安全研究團隊負責人，NBC 具名專訪確認其離職與警告；事件全貌見 recursive-self-improvement",
+    "eventDate": "2026-09-12"
   },
   "affects": [
     {

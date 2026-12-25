@@ -23,7 +23,8 @@
   "identitySource": "page",
   "personLatest": {
     "date": "2026-11-10",
-    "text": "Yahoo Finance 報導 Anthropic 規劃 IPO 直播，Dimon 與 Amodei 同列；僅標題可用，其角色未見報導"
+    "text": "Yahoo Finance 報導 Anthropic 規劃 IPO 直播，Dimon 與 Amodei 同列；僅標題可用，其角色未見報導",
+    "eventDate": "2026-11-10"
   },
   "affects": [
     {

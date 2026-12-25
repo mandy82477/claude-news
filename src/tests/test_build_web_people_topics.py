@@ -11,11 +11,20 @@ import build_web  # noqa: E402
 class TestPersonLatest(unittest.TestCase):
     def test_callout_date_wins(self):
         raw = "# A\n\n> **說了什麼**（2026-12-20）\n> 內文\n\n## 歷史記錄\n\n- 2026-12-24：別的\n"
-        self.assertEqual(build_web.person_latest(raw, "說了什麼：內文"), {"date": "2026-12-20", "text": "說了什麼：內文"})
+        self.assertEqual(build_web.person_latest(raw, "說了什麼：內文"), {"date": "2026-12-20", "text": "說了什麼：內文", "eventDate": "2026-12-24"})
 
     def test_history_uses_newest_even_if_ascending(self):
         raw = "# A\n\n## 歷史記錄\n\n- 2026-10-01：舊\n- 2026-12-01：**新**的一條（來源：Google News）\n"
-        self.assertEqual(build_web.person_latest(raw, ""), {"date": "2026-12-01", "text": "新的一條"})
+        self.assertEqual(build_web.person_latest(raw, ""), {"date": "2026-12-01", "text": "新的一條", "eventDate": "2026-12-01"})
+
+    def test_event_date_skips_entries_about_someone_else(self):
+        """dario-amodei：頁頂 12-14、本人最新 12-19；寫明不是本人的那條不能把日期往後推。"""
+        raw = ("# A\n\n> **頁頂**（2026-12-14）\n> 內文\n\n## 歷史記錄\n\n- 2026-12-22：未具名，不得視為本人\n"
+               "- 2026-12-19：本人的\n- 2026-12-05：舊\n")
+        got = build_web.person_latest(raw, "頁頂：內文")
+        self.assertEqual((got["date"], got["eventDate"]), ("2026-12-14", "2026-12-19"))
+        older = build_web.person_latest(raw.replace("2026-12-19", "2026-12-01"), "頁頂：內文")
+        self.assertEqual(older["eventDate"], "2026-12-14", "歷史較舊時用頁頂日期")
 
     def test_correction_entry_prints_nothing(self):
         raw = "# A\n\n## 歷史記錄\n\n- 2026-11-08：報導；經確認發言人為他人，與本頁人物無關\n- 2026-06-23：舊\n"

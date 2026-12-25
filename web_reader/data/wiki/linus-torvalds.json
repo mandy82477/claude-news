@@ -24,7 +24,8 @@
   "identitySource": "page",
   "personLatest": {
     "date": "2026-10-20",
-    "text": "Hacker News 轉載 The New Stack 完整報導：這個擱置 18 個月的 page cache 效能瓶頸，10-patch 分支合成測試跑出 23 倍吞吐量提升，但審查發現 race condition；Torvalds 提醒真實環境增益會遠小於測試數字"
+    "text": "Hacker News 轉載 The New Stack 完整報導：這個擱置 18 個月的 page cache 效能瓶頸，10-patch 分支合成測試跑出 23 倍吞吐量提升，但審查發現 race condition；Torvalds 提醒真實環境增益會遠小於測試數字",
+    "eventDate": "2026-10-20"
   },
   "affects": [
     {

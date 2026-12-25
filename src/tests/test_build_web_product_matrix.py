@@ -15,6 +15,7 @@
 """
 import contextlib
 import io
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -125,10 +126,20 @@ class TestParse(_Tmp):
 class TestHelpers(unittest.TestCase):
     def test_plan_abbr(self):
         cases = {"Free／Pro／Max／Team／Enterprise": "全", "Pro／Max／Team／Enterprise（Team／Enterprise 雲端 beta）": "付費",
-                 "Team／Enterprise": "T/E", "Pro／Max": "P/M", "API（按量計費）": "API", "美國 Pro／Max（候補名單）": "美 P/M",
+                 "Team／Enterprise": "T/E", "Pro／Max": "P/M", "Pro／Max／Ultra／Team": "P/M/U/T", "Pro／Max／Team": "", "美國認證 K-12 教師免費": "",
+                 "Pro／Max／Team／Enterprise 公開 beta": "付費", "API（按量計費）": "API", "美國 Pro／Max（候補名單）": "美 P/M",
                  "": "", "—": "", "奇怪的方案": ""}
         for k, v in cases.items():
             self.assertEqual(bw.plan_abbr(k), v, k)
+
+    def test_every_abbr_is_in_both_legends(self):
+        """格子印得出來的縮寫，兩處圖例都要解釋。"""
+        js = (bw.ROOT / "web_reader" / "assets" / "app.js").read_text(encoding="utf-8")
+        page = (bw.ROOT / "wiki" / "topics" / "anthropic-product-matrix.md").read_text(encoding="utf-8")
+        for plans, ab in bw._PLAN_ABBR.items():
+            item = f"{ab}＝Pro 起" if ab == "付費" else f"{ab}＝{plans}"
+            for where, text in (("app.js", js), ("對照頁", page)):
+                self.assertRegex(text, r"[、：]" + re.escape(item) + "[、。]", f"{where} 圖例缺 {item}")
 
     def test_matrix_role_main(self):
         self.assertEqual(bw.matrix_role_main("功能（產出物；含 Dashboards、Motion）"), "功能")

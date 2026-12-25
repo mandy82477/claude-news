@@ -866,24 +866,24 @@ def matrix_role_main(value: str) -> str:
     return main if main in MATRIX_ROLES else ""
 
 
+# 整串比對，不用開頭比對：「Pro／Max／Ultra／Team」曾被當成 Pro／Max，Team 用戶會以為用不到。
+# 新增縮寫要同步圖例：app.js 對照表圖例、wiki/topics/anthropic-product-matrix.md「標記意義」
+_PLAN_ABBR = {"Pro／Max／Team／Enterprise": "付費", "Pro／Max／Ultra／Team": "P/M/U/T",
+              "Pro／Max": "P/M", "Team／Enterprise": "T/E"}
+
+
 def plan_abbr(plans: str) -> str:
-    """方案全文 → 格內縮寫（全／付費／T/E／P/M／API／美 P/M）；對不上就不縮寫（回空字串）。"""
+    """方案全文 → 格內縮寫（見 _PLAN_ABBR、API、美 P/M）；開頭那串方案名要整串對上，對不上就不縮寫（回空字串）。"""
     p = (plans or "").strip()
     if not p or p == "—":
         return ""
-    if p.startswith("美國"):
+    if p.startswith("美國 Pro／Max"):
         return "美 P/M"
     if p.startswith("API"):
         return "API"
     if p.startswith("Free"):
         return "全"
-    if p.startswith("Pro／Max／Team／Enterprise"):
-        return "付費"
-    if p.startswith("Team／Enterprise"):
-        return "T/E"
-    if p.startswith("Pro／Max"):
-        return "P/M"
-    return ""
+    return _PLAN_ABBR.get(re.match(r"(?:(?:Pro|Max|Ultra|Team|Enterprise)／?)*", p).group(0), "")
 
 
 def _pm_page(cell: str) -> dict | None:
@@ -2035,16 +2035,20 @@ _SOURCE_NOTE_RE = re.compile(r"（(?:來源|僅標題)[^（）]*）")
 
 
 def person_latest(raw: str, headline: str) -> dict | None:
-    """人物的最新一句＋**那句話自己的日期** → {"date","text"}；抓不準就回 None（寧可不印）。
+    """人物的最新一句＋**那句話自己的日期** → {"date","text","eventDate"}；抓不準就回 None（寧可不印）。
+
+    eventDate 給標頭「最後動態」：頁頂動態不一定是最新一件事，取它與歷史記錄最新一條的較晚者，
+    寫明與本人無關的條目不算。
 
     有頁頂動態就用它（headline 即 latest_headline 的結果）；沒有才看歷史記錄裡日期最新的一條，
     而那條若寫明與本人無關，整個不印，不往更舊的找。
     """
     callout = top_callout(raw)
-    if callout:
-        return {"date": callout["date"], "text": headline} if headline else None
     m = re.search(r"^##\s*歷史記錄\s*$([\s\S]*?)(?=^##\s|\Z)", raw, flags=re.M)
     rows = re.findall(r"^-\s*\*{0,2}(\d{4}-\d{2}-\d{2})\*{0,2}\s*[：:]\s*(.+)$", m.group(1), flags=re.M) if m else []
+    if callout:
+        own = [d for d, t in rows if not _NOT_THIS_PERSON_RE.search(t)]
+        return {"date": callout["date"], "text": headline, "eventDate": max([callout["date"], *own])} if headline else None
     if not rows:
         return None
     date, text = max(rows, key=lambda r: r[0])   # 同日取最上面那條
@@ -2052,7 +2056,7 @@ def person_latest(raw: str, headline: str) -> dict | None:
         return None
     text = readable_inline(re.sub(r"\*{1,3}([^*\n]+)\*{1,3}", r"\1", text)).replace("`", "")
     text = _SOURCE_NOTE_RE.sub("", _first_sentence(text)).strip()
-    return {"date": date, "text": text[:160]} if text else None
+    return {"date": date, "text": text[:160], "eventDate": date} if text else None
 
 
 RELATED_TOPICS_HEADING = "相關議題"

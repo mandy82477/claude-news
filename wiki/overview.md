@@ -23,7 +23,7 @@
 
 **算力面出現第一個收縮訊號**：12-10 Yahoo Finance／Bloomberg／WSJ 同日報導 Nscale 開始縮減（Yahoo Finance 用詞為「managed ramp-down」）原本承諾投給 Anthropic 的 450 億美元算力。此前算力線清一色是加碼，見 [[topics/anthropic-partnerships-compute]]。
 
-**產品面本週出兩個，都不在 Enterprise**：[[entities/claude-duet|Claude Duet]] 12-11 結束候補、開放逾 150 國（Enterprise 未列入）；[[entities/claude-explore|Claude Explore]] 12-10 推出，同事做的 artifact 可直接瀏覽與複製（Enterprise 預設關閉，公開頁不含歐盟與英國）。
+**產品面本週出兩個，Enterprise 都不是預設可用**：[[entities/claude-duet|Claude Duet]] 12-11 結束候補、開放逾 150 國（Enterprise 為 private beta，要洽業務）；[[entities/claude-explore|Claude Explore]] 12-10 推出，同事做的 artifact 可直接瀏覽與複製（Enterprise 預設關閉，公開頁不含歐盟與英國）。
 
 **著作權那條線本週往上燒到人**：12-09 多家媒體確認 Bloomsbury 和解總額為 15 億美元（約 11 億英鎊）；12-10 音樂出版商訴訟文件被引述稱 [[entities/dario-amodei|Dario Amodei]] 本人批准從 LibGen 大量取用——**被告從公司變成具名個人**，見 [[topics/anthropic-business-risks]]、[[topics/market-signals-legal]]。
 

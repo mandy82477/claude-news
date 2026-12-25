@@ -276,7 +276,7 @@ claude.com 導覽列 Product 選單，2026-10-23 查證。
 
 - **出處欄只連專屬頁**：功能有自己的 wiki 頁（或頁面標頭明寫「含此功能」）才填；Artifacts、Connectors、Chrome、Memory、語音、電腦操作目前沒有專屬頁，出處為「—」，網站面板不放連結（2026-10-24 使用者裁決）。
 
-- **available（可用）**：官方寫明正式可用。網站上是實心方塊，後接方案縮寫：全＝Free 起、付費＝Pro 起、T/E＝Team／Enterprise、P/M＝Pro／Max、API＝按量計費。
+- **available（可用）**：官方寫明正式可用。網站上是實心方塊，後接方案縮寫：全＝Free 起、付費＝Pro 起、T/E＝Team／Enterprise、P/M＝Pro／Max、P/M/U/T＝Pro／Max／Ultra／Team、API＝按量計費。
 - **beta／preview（測試／研究預覽）**：官方標 beta 是實線框，研究預覽或候補名單是虛線框。
 - **Duet 欄怎麼讀**：方案依[官方方案頁](https://claude.com/pricing)（2026-12-25 查證）：Pro／Max／Ultra／Team 含 Duet，Free 沒有，Enterprise 是 private beta、要洽業務；能不能用看帳單國家。各格的功能說明仍是 2026-10-23 查的。
 - **no（官方明寫不支援）**：只用在官方文字明寫某產品不支援時，目前 75 格沒有任何一格。

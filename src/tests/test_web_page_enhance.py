@@ -139,6 +139,11 @@ class TestPageEnhance(unittest.TestCase):
         self.assertEqual(says(person), {"text": "工程副總裁", "date": ""}, "身分句不配新聞日期")
         self.assertEqual(says({**person, "personLatest": {"date": "2026-06-22", "text": "受訪"}}), {"text": "工程副總裁｜受訪", "date": "2026-06-22"})
 
+    def test_person_head_prints_event_date(self):
+        head = lambda k: self.run_js(f"personHeadHtml({json.dumps(k)})", _fn("personHeadHtml") + "const esc = s => s;")
+        self.assertIn("最後動態<b>2026-12-19</b>", head({"personLatest": {"date": "2026-12-14", "text": "x", "eventDate": "2026-12-19"}}))
+        self.assertIn("最後新聞<b>2026-06-26</b>", head({"lastNewsUpdate": "2026-06-26"}))
+
     def test_numbered_headings_skip_phone_counter(self):
         css = (ROOT / "web_reader" / "assets" / "design.css").read_text(encoding="utf-8")
         self.assertRegex(css, r"\.detail__body h2\.h2--num::before \{ content: none;")

@@ -132,7 +132,7 @@
 | **Self-hosted runner idle session 保留旗標**（v2.1.311，`--hold-idle-file`／`--max-hold-min`） | 2026-10-26 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Monitor tool**（v2.1.310，Bedrock／Vertex／Foundry plugin 監控；停用 telemetry 時攔阻長 foreground sleep） | 2026-10-23 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Message Threads API＋依維度用量費用報表**（anthropic-sdk-python v2.2.0／typescript vertex-sdk-v1.1.0；11-02 公開測試） | 2026-10-23 | 🔥 | ⚡有條件推薦 | Public Beta |
-| **Claude Duet**（Opus 5.5 驅動主動式 agent，現已開放逾 150 國，免候補名單） | 2026-10-21 | 🔥🔥🔥🔥 | ⏳ 觀望（技術細節未公開） | 正式發布（Enterprise 未列入） |
+| **Claude Duet**（Opus 5.5 驅動主動式 agent，現已開放逾 150 國，免候補名單） | 2026-10-21 | 🔥🔥🔥🔥 | ⏳ 觀望（技術細節未公開） | 正式發布（Enterprise 為 private beta，洽業務） |
 | **Vertex SDK 1.0.0**（TypeScript，⚠️ Breaking Change，新版 API 2026-10-21） | 2026-10-21 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Auto mode 設定**（v2.1.304 `/auto-mode-setup`；v2.1.302 `CLAUDE_CODE_AUTO_MODE_MODEL`；v2.1.328 擴及 Opus 4.6／Sonnet 4.6 跨平台） | 2026-10-19 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`/claude-api managed-agents-secure`**（v2.1.304，對照官方安全指南檢查 Managed Agents 設定，唯讀） | 2026-10-19 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -514,7 +514,7 @@ pip install anthropic==2.24.0
 Claude Duet App → 設定 → 選擇模型與 effort 等級
 ```
 
-**注意事項：** Enterprise 未列入（同既有 Duet 限制）；EEA／英國／瑞士仍不開放 Duet 本身。
+**注意事項：** Enterprise 為 private beta、要洽業務申請（同 Duet 本身；官方方案頁 2026-12-25 查證）；EEA／英國／瑞士仍不開放 Duet 本身。
 
 ---
 

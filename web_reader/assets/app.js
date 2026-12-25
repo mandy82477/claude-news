@@ -881,7 +881,7 @@
     // 「怎麼讀這張表」原本住在右側 300px 的 aside，整張表被擠窄、窄螢幕還會被切掉
     // （2026-10-23 使用者：位置有點爛）。改成圖例下方可收合的一段，表格拿回全寬。
     h += `<details class="pmx-guide"${st.guideOpen ? ' open' : ''}><summary>怎麼讀這張表</summary><ol class="pmx-steps">
-<li>實心方塊是可用，後面是方案縮寫：全＝Free 起、付費＝Pro 起、T/E＝Team／Enterprise、P/M＝Pro／Max、API＝按量計費。</li>
+<li>實心方塊是可用，後面是方案縮寫：全＝Free 起、付費＝Pro 起、T/E＝Team／Enterprise、P/M＝Pro／Max、P/M/U/T＝Pro／Max／Ultra／Team、API＝按量計費。</li>
 <li>半實心是「官方用詞籠統」：官方只寫「在 Claude 裡」沒列介面，面板照抄那句原文。</li>
 <li>淡淡的「·」是官方沒有說，不等於不支援。</li>
 <li>點任一格看說明、方案、來源與查證日；點欄頭或分組名可整欄、整段高亮。</li></ol>
@@ -5929,8 +5929,8 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
       : '';
     const meta = [];
     if (item.firstSeen)   meta.push(`<span>首次出現<b>${esc(item.firstSeen)}</b></span>`);
-    // 整理日會因為改錯字而前進，單獨印會讓舊聞看起來像近況：先印這個人最近一件事的日期
-    const act = item.personLatest ? ['最後動態', item.personLatest.date] : item.lastNewsUpdate ? ['最後新聞', item.lastNewsUpdate.slice(0, 10)] : null;
+    // 整理日會因為改錯字而前進，單獨印會讓舊聞看起來像近況：先印這個人最近一件事的日期（eventDate，不是頁頂那句的日期）
+    const act = item.personLatest ? ['最後動態', item.personLatest.eventDate || item.personLatest.date] : item.lastNewsUpdate ? ['最後新聞', item.lastNewsUpdate.slice(0, 10)] : null;
     if (act) meta.push(`<span>${act[0]}<b>${esc(act[1])}</b></span>`);
     if (item.lastUpdated) meta.push(`<span>整理於<b>${esc(item.lastUpdated.slice(0, 10))}</b></span>`);
     return fields + (meta.length ? `<div class="pp-meta">${meta.join('')}</div>` : '');
