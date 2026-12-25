@@ -5,13 +5,13 @@ type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
 last_updated: "2026-12-25"
-last_news_update: "2026-12-23"
+last_news_update: "2026-12-25"
 status_main: "active"
-days_since_news: 2
+days_since_news: 0
 parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 216
 attribution_count: 205
 attribution_last: "2026-12-23"

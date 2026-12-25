@@ -4,21 +4,21 @@ kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
 last_updated: "2026-12-25"
-last_news_update: "2026-12-24"
+last_news_update: "2026-12-25"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 8
-attribution_count: 10
-attribution_last: "2026-12-24"
+attribution_count: 11
+attribution_last: "2026-12-25"
 top_source: "topic-watch"
 pending_count: 7
 pending_overdue: 0
 pending_next_review: "2027-01-02"
-pending_signalled: 0
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
