@@ -20,5 +20,71 @@
   "func": "評論媒體",
   "why": "多位 Anthropic 人士發言原文經他部落格逐字轉引，並做模型首日實測",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-30",
+    "text": "11-30 自製〈Week Progress〉小工具，把週期進度換算成百分比，對照 Claude Code 回報的訂閱額度用量（72%，週一 14:30）"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "ai-agent-safety",
+          "pageType": "topic",
+          "name": "AI Agent 安全與可靠性"
+        }
+      ],
+      "why": "多起資安事件的轉載或查證來源"
+    },
+    {
+      "links": [
+        {
+          "id": "claude-code",
+          "pageType": "entity",
+          "name": "Claude Code"
+        }
+      ],
+      "why": "Rust Bun runtime 查證"
+    },
+    {
+      "links": [
+        {
+          "id": "fable-5",
+          "pageType": "entity",
+          "name": "Claude Fable 5、5.1 與 5.2"
+        }
+      ],
+      "why": "新模型首日實測"
+    },
+    {
+      "links": [
+        {
+          "id": "sonnet-5-5",
+          "pageType": "entity",
+          "name": "Claude Sonnet 5.5"
+        }
+      ],
+      "why": "2026-09-28 首日鵜鶘測試"
+    },
+    {
+      "links": [
+        {
+          "id": "opus-5-5",
+          "pageType": "entity",
+          "name": "Claude Opus 5.5"
+        }
+      ],
+      "why": "2026-10-06 配樂 artifact 實測"
+    },
+    {
+      "links": [
+        {
+          "id": "cowork",
+          "pageType": "entity",
+          "name": "Cowork"
+        }
+      ],
+      "why": "2026-10-06 轉引 Felix Rieseberg 說明架構轉雲端"
+    }
+  ]
 }

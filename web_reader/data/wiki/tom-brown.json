@@ -20,5 +20,51 @@
   "func": "經營者",
   "why": "06-24 起接手與白宮的出口管制談判，促成 Mythos 5 解封",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-11",
+    "text": "TechCrunch、CNBC、Forbes 同日報導，Tom Brown 透過「Trump Accounts」機制將所持 Anthropic 股份捐贈予近 2000 萬名兒童；具體金額與捐贈條件均未見報導"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "出口管制談判背景與 07-01 解除結局"
+    },
+    {
+      "links": [
+        {
+          "id": "fable-5",
+          "pageType": "entity",
+          "name": "Claude Fable 5、5.1 與 5.2"
+        }
+      ],
+      "why": "談判核心議題"
+    },
+    {
+      "links": [
+        {
+          "id": "mythos",
+          "pageType": "entity",
+          "name": "Claude Mythos"
+        }
+      ],
+      "why": "06-27 有限解封的模型"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "運算產能／資金來源彙整，含本次 SpaceX 交易後續"
+    }
+  ]
 }

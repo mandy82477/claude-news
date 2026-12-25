@@ -20,5 +20,41 @@
   "func": "經營者",
   "why": "Anthropic 共同創辦人之一，與兄長 Dario Amodei 共同執掌公司，IPO 期間個人財務動態受媒體關注",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-17",
+    "text": "CNBC 報導成為全美白手起家女性首富；報導僅標題層級，身家數字與計算依據未附"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-ipo",
+          "pageType": "topic",
+          "name": "Anthropic 上市與財報"
+        }
+      ],
+      "why": "IPO 進程與直播規劃"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "Nvidia 投資與企業策略動態"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "晶片出口管制政策面"
+    }
+  ]
 }

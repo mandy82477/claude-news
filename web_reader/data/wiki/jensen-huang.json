@@ -20,5 +20,31 @@
   "func": "經營者",
   "why": "Nvidia 投資 Anthropic；他多次公開評論 Anthropic 的 AI 安全主張",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-20",
+    "text": "Crypto Briefing 報導黃仁勳公開反對限制 AI 研究，時機正值 Anthropic 因限制 Claude 使用範圍面臨反彈，報導僅標題層級"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "Nvidia 與 Anthropic 的投資／合作動態與金額細節"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "反壟斷豁免提案本身的攻防紀錄；晶片出口管制政策面"
+    }
+  ]
 }

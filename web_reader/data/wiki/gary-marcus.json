@@ -20,5 +20,31 @@
   "func": "評論媒體",
   "why": "Substack「Marcus on AI」多次批評 Anthropic 官方回應與 IPO 估值敘事",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-19",
+    "text": "再度質疑 IPO：Substack 文章〈Just say no to Anthropic's IPO〉二度登上 HN（25 分），留言聚焦 IPO 流通股比例偏低；詳見 anthropic-ipo"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-ipo",
+          "pageType": "topic",
+          "name": "Anthropic 上市與財報"
+        }
+      ],
+      "why": "Anthropic 上市與財報主線，本頁記錄他兩次公開反對認購的言論"
+    },
+    {
+      "links": [
+        {
+          "id": "ai-eval-boundary-incidents",
+          "pageType": "topic",
+          "name": "AI 評測越界事件"
+        }
+      ],
+      "why": "2026-07-31 模型遭濫用攻擊第三方事件，本頁記錄他對官方回應的質疑"
+    }
+  ]
 }

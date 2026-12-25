@@ -20,5 +20,41 @@
   "func": "工程產品",
   "why": "具名說明 Claude Code 系統提示詞、偵測機制等官方細節",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-09-29",
+    "text": "Reddit 轉貼 Anthropic Claude Code 團隊成員 Thariq Shihipar 接受 Latent Space 專訪，主題涵蓋 Claude Code、plugins、Opus/Sonnet 5.5 發布；具體內容未見報導"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "claude-code",
+          "pageType": "entity",
+          "name": "Claude Code"
+        }
+      ],
+      "why": "Opus 5／Fable 5 系統提示詞說明"
+    },
+    {
+      "links": [
+        {
+          "id": "safety-china-trust-dispute",
+          "pageType": "topic",
+          "name": "中美 AI 工具信任對峙"
+        }
+      ],
+      "why": "中國偵測機制澄清"
+    },
+    {
+      "links": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic",
+          "name": "社群技術討論趨勢"
+        }
+      ],
+      "why": "AGENTS.md 上線細節說明"
+    }
+  ]
 }

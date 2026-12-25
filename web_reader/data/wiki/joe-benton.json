@@ -20,5 +20,21 @@
   "func": "研究者",
   "why": "2026-09 離職後公開警告 AI 研究進展恐失控",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-09-11",
+    "text": "Benton 曾任 Anthropic 安全研究團隊負責人，NBC 具名專訪確認其離職與警告；事件全貌見 recursive-self-improvement"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "recursive-self-improvement",
+          "pageType": "topic",
+          "name": "AI 遞歸自我改進與全球暫停呼籲"
+        }
+      ],
+      "why": "AI 遞歸自我改進與全球暫停呼籲，本事件的機制與政策面追蹤"
+    }
+  ]
 }

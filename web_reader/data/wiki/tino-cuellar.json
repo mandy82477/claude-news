@@ -20,5 +20,21 @@
   "func": "政策治理",
   "why": "2026-08 到任，主掌 Anthropic 政策與全球政府關係",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-08-05",
+    "text": "Anthropic 官方宣布 Mariano-Florentino (Tino) Cuéllar 加入公司，出任首任 Chief Global Affairs Officer，主導政策、策略性國際事務與全球政府關係工作"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "CNBC 將此任命置於 Anthropic 與美國政府關係緊張的脈絡下報導（僅標題，待後續報導補充細節）"
+    }
+  ]
 }

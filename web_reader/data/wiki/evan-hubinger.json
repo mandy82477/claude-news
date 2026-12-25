@@ -20,5 +20,31 @@
   "func": "研究者",
   "why": "以現任 Anthropic 員工身分公開估計 AI 存在性風險機率",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-09-09",
+    "text": "Anthropic 對齊科學主管 Evan Hubinger 稱：AI 十年內導致人類滅絕機率逾 10%；並稱 Anthropic 尚無解決超智能對齊問題的計畫、未明顯走在正軌上（CBS News 完整引述）"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "recursive-self-improvement",
+          "pageType": "topic",
+          "name": "AI 遞歸自我改進與全球暫停呼籲"
+        }
+      ],
+      "why": "AI 遞歸自我改進與全球暫停呼籲，本事件的機制與政策面追蹤"
+    },
+    {
+      "links": [
+        {
+          "id": "ai-agent-safety",
+          "pageType": "topic",
+          "name": "AI Agent 安全與可靠性"
+        }
+      ],
+      "why": "Claude Code／agent 安全事件總覽"
+    }
+  ]
 }

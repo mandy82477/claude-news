@@ -20,5 +20,21 @@
   "func": "政策治理",
   "why": "公開批評 Anthropic 在 AI 政策立場上「偽善」",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-16",
+    "text": "Fox News 報導 David Sacks 公開稱 Anthropic AI 政策立場「偽善需要被點名」，具體所指未見報導"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "Anthropic 政府關係與 AI 監管立場完整脈絡"
+    }
+  ]
 }

@@ -20,5 +20,31 @@
   "func": "經營者",
   "why": "2026-07 加入 Anthropic 主導公部門業務",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-07-07",
+    "text": "加入 Anthropic：Teresa Carlson（曾任職 Microsoft、AWS）出任 Anthropic Global Head of Public Sector（全球公部門負責人），為該公司首任此職"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "Anthropic 商業拓展與人才佈局"
+    },
+    {
+      "links": [
+        {
+          "id": "ai-talent-flow",
+          "pageType": "topic",
+          "name": "AI 實驗室人才流動"
+        }
+      ],
+      "why": "AI 實驗室間人才流動追蹤"
+    }
+  ]
 }

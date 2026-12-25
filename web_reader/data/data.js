@@ -23,6 +23,10 @@ window.WIKI_DATA = {
       "why": "近期由 Google 轉職加入 Anthropic 負責 Claude Code；此前在 Google 任職逾 14 年",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-03",
+        "text": "加入 Anthropic 已確認：Addy Osmani 現為 Anthropic Member of Technical Staff，負責 Claude Code；此前在 Google 任職超過 14 年，近期職位為 Google Cloud AI 總監，帶領 Cloud AI Developer Experienc"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -49,6 +53,10 @@ window.WIKI_DATA = {
       "why": "2026-08 自 Google 加入 Anthropic compute 團隊，涉及其晶片布局",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-08-21",
+        "text": "Anthropic 延攬 Amir Salek 進 compute 團隊"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -75,6 +83,10 @@ window.WIKI_DATA = {
       "why": "2026-05 加入 Anthropic；其 CLAUDE.md 規則被社群引為 context 費用控管依據",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-23",
+        "text": "待查證｜貼文刪除：Hacker News 今日轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職，單一轉述來源、未見本人或官方證實（詳見歷史記錄）"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -101,6 +113,10 @@ window.WIKI_DATA = {
       "why": "同業執行長身分公開評論 Anthropic 研究限制政策",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-21",
+        "text": "公開批評 Anthropic「沒有好好報答別人教過的東西」"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -127,6 +143,10 @@ window.WIKI_DATA = {
       "why": "2026-07 加入 Anthropic 長期利益信託董事會",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-07-09",
+        "text": "前美國聯準會（Fed）主席 Ben Bernanke 加入 Anthropic 的獨立監督機構「長期利益信託」（Long-Term Benefit Trust）董事會，Reuters、CNBC、Bloomberg 同步報導，HN 討論 66 分，聚焦此舉對 Anthropic 治理公信力的意義"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -179,6 +199,10 @@ window.WIKI_DATA = {
       "why": "Claude Code 設計理念與工程實務最主要的公開發言來源",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-24",
+        "text": "原話首度證實程式碼佔比演進：Simon Willison 引述本人原話：15 個月後逾 80%、如今近 100%，逾一年未手寫程式碼；呼應 12-21 標題報導的「100%」說法"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -227,6 +251,10 @@ window.WIKI_DATA = {
       "why": "任內 Claude Code 產品方向（AI 主動性）的公開論述；卸任後轉任 OpenAI，持續追蹤人才流向與對手布局",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-27",
+        "text": "36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來，受訪者姓名未載；候選含本人（已轉任 OpenAI）與 Boris Cherny，歸屬尚未釐清（懸置標記見下）"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -253,6 +281,10 @@ window.WIKI_DATA = {
       "why": "在首爾記者會公開表態出口管制解禁時程，為 Anthropic 亞太首次發聲",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-06-18",
+        "text": "Ciauri 在首爾記者會稱「非常有信心，數日內模型將重新開放」；美國商務部對 Fable 5／Mythos 的出口管制於 2026-06-30 解除、07-01 恢復存取，方向正確、但距他發言（06-18）是 12 天、不是「數日」，詳見 anthropic-government-policy"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -279,6 +311,10 @@ window.WIKI_DATA = {
       "why": "梵蒂岡封論現場代表 Anthropic 發言；可解釋性研究是其安全論述的根基",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-10-10",
+        "text": "拉比轉述：匿名與會者羨慕他「機器無意識」的篤定"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -305,6 +341,10 @@ window.WIKI_DATA = {
       "why": "2026-10-22 加入 Anthropic 長期利益信託（Long-Term Benefit Trust）",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-10-22",
+        "text": "加入長期利益信託：實驗物理學家、哈佛大學前科學院長 Christopher Stubbs 加入 Anthropic 獨立監督機構「長期利益信託」；The Harvard Crimson 指出他卸任哈佛大學 AI 顧問一職數週後即加入（僅標題可用）"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -852,6 +892,10 @@ window.WIKI_DATA = {
       "why": "Anthropic 共同創辦人之一，與兄長 Dario Amodei 共同執掌公司，IPO 期間個人財務動態受媒體關注",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-17",
+        "text": "CNBC 報導成為全美白手起家女性首富；報導僅標題層級，身家數字與計算依據未附"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -904,6 +948,10 @@ window.WIKI_DATA = {
       "why": "Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-14",
+        "text": "CBS《60 Minutes》專訪：Amodei 估計 AI 導致人類滅絕的風險「遠低於 10%」，同時坦言「我們不知道 AI 模型是怎麼運作的」，並說目前沒有一款模型危險到不能發布"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -930,6 +978,10 @@ window.WIKI_DATA = {
       "why": "公開批評 Anthropic 在 AI 政策立場上「偽善」",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-16",
+        "text": "Fox News 報導 David Sacks 公開稱 Anthropic AI 政策立場「偽善需要被點名」，具體所指未見報導"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -956,6 +1008,10 @@ window.WIKI_DATA = {
       "why": "持有 Anthropic 約 1% 股權，IPO 前曝光，潛在報酬規模可觀",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-10-22",
+        "text": "公開表示不認同「AI 泡沫」說法，稱 Anthropic 成長速度是當年 Google 的兩倍，未附具體數字佐證"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -982,6 +1038,10 @@ window.WIKI_DATA = {
       "why": "以現任 Anthropic 員工身分公開估計 AI 存在性風險機率",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-09-09",
+        "text": "Anthropic 對齊科學主管 Evan Hubinger 稱：AI 十年內導致人類滅絕機率逾 10%；並稱 Anthropic 尚無解決超智能對齊問題的計畫、未明顯走在正軌上（CBS News 完整引述）"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1052,6 +1112,10 @@ window.WIKI_DATA = {
       "why": "2026-09 隨 AMD 收購 World Labs 出任首席科學家，屬 AI 人才流動個案",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-10-01",
+        "text": "AMD 收購 World Labs，出任首席科學家"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1104,6 +1168,10 @@ window.WIKI_DATA = {
       "why": "Substack「Marcus on AI」多次批評 Anthropic 官方回應與 IPO 估值敘事",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-19",
+        "text": "再度質疑 IPO：Substack 文章〈Just say no to Anthropic's IPO〉二度登上 HN（25 分），留言聚焦 IPO 流通股比例偏低；詳見 anthropic-ipo"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1195,6 +1263,10 @@ window.WIKI_DATA = {
       "why": "Anthropic 對 AI 監管、緊急關閉開關與減速協調的政策說法",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-16",
+        "text": "稱「奇點已經開始」：BBC 報導，Clark 在倫敦一場 Anthropic 主辦的會議上說奇點今年夏天就已啟動，以近期 AI 協助的數學突破為佐證，預期類似突破會擴及更多科學領域"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1221,6 +1293,10 @@ window.WIKI_DATA = {
       "why": "2026-09 辭職並公開示警 AI 風險，成為主流媒體報導焦點",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-10-10",
+        "text": "稱九成把握中國間諜已滲透美國 AI 公司"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1247,6 +1323,10 @@ window.WIKI_DATA = {
       "why": "多次具名公開評論 Anthropic Mythos AI 的風險，所屬摩根大通亦為 Claude Code 企業客戶",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-10",
+        "text": "Yahoo Finance 報導 Anthropic 規劃 IPO 直播，Dimon 與 Amodei 同列；僅標題可用，其角色未見報導"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1273,6 +1353,10 @@ window.WIKI_DATA = {
       "why": "Google DeepMind 策略長離職加入 Anthropic，屬近期人才流動個案的新一筆具名異動",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-17",
+        "text": "離職 Google DeepMind，加入 Anthropic"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1299,6 +1383,10 @@ window.WIKI_DATA = {
       "why": "Nvidia 投資 Anthropic；他多次公開評論 Anthropic 的 AI 安全主張",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-20",
+        "text": "Crypto Briefing 報導黃仁勳公開反對限制 AI 研究，時機正值 Anthropic 因限制 Claude 使用範圍面臨反彈，報導僅標題層級"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1325,6 +1413,10 @@ window.WIKI_DATA = {
       "why": "2026-09 離職後公開警告 AI 研究進展恐失控",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-09-11",
+        "text": "Benton 曾任 Anthropic 安全研究團隊負責人，NBC 具名專訪確認其離職與警告；事件全貌見 recursive-self-improvement"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1351,6 +1443,10 @@ window.WIKI_DATA = {
       "why": "向 Reuters 評論 AI 公司談論風險的動機",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-09-26",
+        "text": "公開評論 AI 公司渲染風險動機"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1398,6 +1494,10 @@ window.WIKI_DATA = {
       "why": "從 Google DeepMind 轉投 Anthropic 的人才流動指標案例",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-06-26",
+        "text": "dev.to 報導指出離職研究員（含 Jumper）人才潮，將 Alphabet 市值蒸發約 2,700 億美元、Gemini 3.5 延期歸因於此（社群推論；2026-09-13 查證：此因果非官方說法，CNBC 當日數字為 2,000 億，見上）"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1424,6 +1524,10 @@ window.WIKI_DATA = {
       "why": "離職後與 Joe Benton 同場接受 NBC 專訪，談 AI 業界監督不足",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-09-11",
+        "text": "Engels 曾任 Google DeepMind AI 安全研究員，NBC 具名專訪確認其離職發言；事件全貌見 recursive-self-improvement"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1450,6 +1554,10 @@ window.WIKI_DATA = {
       "why": "回應 Anthropic 模型搶先完成費馬最後定理的 Lean 形式化",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-09-04",
+        "text": "公開回應 Anthropic 模型 11 天內自主完成 FLT 形式化證明，稱「Anthropic 已經先我一步」，並評論該工作對數學本身貢獻有限"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1476,6 +1584,10 @@ window.WIKI_DATA = {
       "why": "主導 Anthropic IPO 前投資人溝通與財務佈局",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-16",
+        "text": "CNBC 以「Anthropic's Wall Street whisperer」為題側寫，具體內容未見"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1502,6 +1614,10 @@ window.WIKI_DATA = {
       "why": "涉入多起數學證明可信度爭議；2026-12-16 遭部落格公開連署呼籲數學界「譴責」其行為",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-20",
+        "text": "公開為「異常」行為道歉：Business Insider：為先前混亂的 Lean 證明貼文道歉，稱一半是自己的問題、一半是 Claude 在他整理證明時打斷了流程"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1528,6 +1644,10 @@ window.WIKI_DATA = {
       "why": "Linux 核心維護者具名使用 Claude Code 開發 kernel 分支",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-10-20",
+        "text": "Hacker News 轉載 The New Stack 完整報導：這個擱置 18 個月的 page cache 效能瓶頸，10-patch 分支合成測試跑出 23 倍吞吐量提升，但審查發現 race condition；Torvalds 提醒真實環境增益會遠小於測試數字"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1597,6 +1717,10 @@ window.WIKI_DATA = {
       "why": "AI 安全倡議者，曾聯署質疑 Anthropic 安全品牌的公開信；也公開談論 Claude Code 對自身研究的生產力影響",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-19",
+        "text": "Crypto Briefing 報導稱用 Claude Code 工作一個週末的進展，超過他過去五年做物理研究的進度；具體研究內容未見報導"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1623,6 +1747,10 @@ window.WIKI_DATA = {
       "why": "公開評論 AI 公司高層呼籲減速的動機",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-06",
+        "text": "示警修訂版 S-1，不參與 IPO 認購"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1649,6 +1777,10 @@ window.WIKI_DATA = {
       "why": "公開評論 Anthropic 對 Claude 類人化與 AI 意識的說法",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-02",
+        "text": "稱 Claude 福祉做法「危險」：Anthropic 認真對待 Claude 福祉的做法「非常危險」，微軟不會跟進；為 09-16「misguided」批評的升級"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -1719,6 +1851,10 @@ window.WIKI_DATA = {
       "why": "2026-12-19 公開辭職並警告 AI 發展步調，措辭近似「核災等級」，為該實驗室本月第二起同類辭職",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-22",
+        "text": "辭職警告 AI 發展步調，身分 12-20/21 經多家媒體點名確認"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2091,6 +2227,10 @@ window.WIKI_DATA = {
       "why": "2026-08 獲任命，主導 Claude 在法律垂直市場的推廣",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-08-08",
+        "text": "Anthropic 任命 Robert Mahari 出任新設立「Claude for Legal」部門負責人，Legal IT Insider、Law.com 同日獨立報導"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2117,6 +2257,10 @@ window.WIKI_DATA = {
       "why": "公開承認 VS Code 稱霸編輯器十年後，六個月內因 Claude Code 而存在感驟降",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-24",
+        "text": "Adafruit（經 Google News）重申 Nadella 同一發言「the thing that hit us」與部分開發者不再打開 VS Code 的說法，與 11-22 Windows Latest 報導同一引述，未見新增細節"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2169,6 +2313,10 @@ window.WIKI_DATA = {
       "why": "多位 Anthropic 人士發言原文經他部落格逐字轉引，並做模型首日實測",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-30",
+        "text": "11-30 自製〈Week Progress〉小工具，把週期進度換算成百分比，對照 Claude Code 回報的訂閱額度用量（72%，週一 14:30）"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2285,6 +2433,10 @@ window.WIKI_DATA = {
       "why": "評論 OpenAI、Anthropic 為何不自己放慢 AI 腳步",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-07",
+        "text": "The Times of India 報導 Vembu 評論一則稱 Anthropic、OpenAI 主導 Jensen Huang「醜聞」的陰謀論，稱該議題為「核心衝突」，主張業界該走「舊 IBM、新 Apple」路線；具體論述未見報導"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2311,6 +2463,10 @@ window.WIKI_DATA = {
       "why": "2026-07 加入 Anthropic 主導公部門業務",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-07-07",
+        "text": "加入 Anthropic：Teresa Carlson（曾任職 Microsoft、AWS）出任 Anthropic Global Head of Public Sector（全球公部門負責人），為該公司首任此職"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2337,6 +2493,10 @@ window.WIKI_DATA = {
       "why": "具名說明 Claude Code 系統提示詞、偵測機制等官方細節",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-09-29",
+        "text": "Reddit 轉貼 Anthropic Claude Code 團隊成員 Thariq Shihipar 接受 Latent Space 專訪，主題涵蓋 Claude Code、plugins、Opus/Sonnet 5.5 發布；具體內容未見報導"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2363,6 +2523,10 @@ window.WIKI_DATA = {
       "why": "2026-08 到任，主掌 Anthropic 政策與全球政府關係",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-08-05",
+        "text": "Anthropic 官方宣布 Mariano-Florentino (Tino) Cuéllar 加入公司，出任首任 Chief Global Affairs Officer，主導政策、策略性國際事務與全球政府關係工作"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2389,6 +2553,10 @@ window.WIKI_DATA = {
       "why": "2026-07 自 YC 請假加入 Anthropic compute 團隊",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-09-02",
+        "text": "Business Insider 引述 Blomfield 談 Anthropic 新同事為「hyper-earnest group of meganerds」且「缺乏自我中心」"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2415,6 +2583,10 @@ window.WIKI_DATA = {
       "why": "06-24 起接手與白宮的出口管制談判，促成 Mythos 5 解封",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-12-11",
+        "text": "TechCrunch、CNBC、Forbes 同日報導，Tom Brown 透過「Trump Accounts」機制將所持 Anthropic 股份捐贈予近 2000 萬名兒童；具體金額與捐贈條件均未見報導"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2441,6 +2613,10 @@ window.WIKI_DATA = {
       "why": "Anthropic 董事會成員；公開看好 AI 解決藥物研發「生物學延遲」",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-11-19",
+        "text": "Fierce Biotech 報導公開表示看好用 AI 解決 Novartis 藥物研發的「生物學延遲」問題"
+      },
       "readerDomains": [
         "👤 人物"
       ]
@@ -2467,6 +2643,10 @@ window.WIKI_DATA = {
       "why": "公開批評 Dario Amodei 看待 AI 風險的方式",
       "pageRole": "",
       "identitySource": "page",
+      "personLatest": {
+        "date": "2026-10-04",
+        "text": "HN 247 分：對 AI 滅絕人類、rogue 事件皆「零擔憂」"
+      },
       "readerDomains": [
         "👤 人物"
       ]

@@ -20,5 +20,41 @@
   "func": "研究者",
   "why": "從 Google DeepMind 轉投 Anthropic 的人才流動指標案例",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-06-26",
+    "text": "dev.to 報導指出離職研究員（含 Jumper）人才潮，將 Alphabet 市值蒸發約 2,700 億美元、Gemini 3.5 延期歸因於此（社群推論；2026-09-13 查證：此因果非官方說法，CNBC 當日數字為 2,000 億，見上）"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "ai-talent-flow",
+          "pageType": "topic",
+          "name": "AI 實驗室人才流動"
+        }
+      ],
+      "why": "Google DeepMind 至 Anthropic 人才流動潮"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "人才招募、與 DeepMind 人才競爭"
+    },
+    {
+      "links": [
+        {
+          "id": "mythos",
+          "pageType": "entity",
+          "name": "Claude Mythos"
+        }
+      ],
+      "why": "加入時點重疊的 Anthropic 危機背景"
+    }
+  ]
 }

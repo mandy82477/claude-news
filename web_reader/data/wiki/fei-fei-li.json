@@ -20,5 +20,21 @@
   "func": "研究者",
   "why": "2026-09 隨 AMD 收購 World Labs 出任首席科學家，屬 AI 人才流動個案",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-10-01",
+    "text": "AMD 收購 World Labs，出任首席科學家"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "ai-talent-flow",
+          "pageType": "topic",
+          "name": "AI 實驗室人才流動"
+        }
+      ],
+      "why": "AI 實驗室人才流動主題頁，本案列於「對各公司的影響」表 AMD 列"
+    }
+  ]
 }

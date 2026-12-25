@@ -20,5 +20,21 @@
   "func": "投資人",
   "why": "持有 Anthropic 約 1% 股權，IPO 前曝光，潛在報酬規模可觀",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-10-22",
+    "text": "公開表示不認同「AI 泡沫」說法，稱 Anthropic 成長速度是當年 Google 的兩倍，未附具體數字佐證"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "Anthropic IPO 估值與股權結構商業面追蹤"
+    }
+  ]
 }

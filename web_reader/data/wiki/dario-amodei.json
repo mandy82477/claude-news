@@ -20,5 +20,82 @@
   "func": "經營者",
   "why": "Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-14",
+    "text": "CBS《60 Minutes》專訪：Amodei 估計 AI 導致人類滅絕的風險「遠低於 10%」，同時坦言「我們不知道 AI 模型是怎麼運作的」，並說目前沒有一款模型危險到不能發布"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-ipo",
+          "pageType": "topic",
+          "name": "Anthropic 上市與財報"
+        }
+      ],
+      "why": "IPO 進程與直播規劃"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "政府 AI 監管立場"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "企業策略與商業動態"
+    },
+    {
+      "links": [
+        {
+          "id": "recursive-self-improvement",
+          "pageType": "topic",
+          "name": "AI 遞歸自我改進與全球暫停呼籲"
+        }
+      ],
+      "why": "遞歸自我改進公開討論"
+    },
+    {
+      "links": [
+        {
+          "id": "rsi-warnings-reactions",
+          "pageType": "topic",
+          "name": "AI 自我改進的示警與各方反應"
+        }
+      ],
+      "why": "人類自主權／自由意志論辯完整脈絡（Plato 投書、X 長文否認「投降」說）"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策",
+          "anchor": "誰在動這幾條線"
+        }
+      ],
+      "why": "Chris Olah、Tom Brown 等共同創辦人在政府關係線上的角色"
+    },
+    {
+      "links": [
+        {
+          "id": "fable-5",
+          "pageType": "entity",
+          "name": "Claude Fable 5、5.1 與 5.2"
+        }
+      ],
+      "why": "2026 旗艦模型（個人出席大會宣布相關政策）"
+    }
+  ]
 }

@@ -20,5 +20,41 @@
   "func": "政策治理",
   "why": "2026-07 加入 Anthropic 長期利益信託董事會",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-07-09",
+    "text": "前美國聯準會（Fed）主席 Ben Bernanke 加入 Anthropic 的獨立監督機構「長期利益信託」（Long-Term Benefit Trust）董事會，Reuters、CNBC、Bloomberg 同步報導，HN 討論 66 分，聚焦此舉對 Anthropic 治理公信力的意義"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "Anthropic 與政府互動、治理與監管議題"
+    },
+    {
+      "links": [
+        {
+          "id": "ai-talent-flow",
+          "pageType": "topic",
+          "name": "AI 實驗室人才流動"
+        }
+      ],
+      "why": "Anthropic 延攬資深高管/治理外部化的人才佈局敘事"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "長期利益信託董事會成員與公司治理動態"
+    }
+  ]
 }

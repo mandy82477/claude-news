@@ -1554,6 +1554,33 @@ def parse_market_events(page: Path = MARKET_SIGNALS_PAGE) -> list[dict]:
     return events
 
 
+MARKET_ARCHIVE_PAGE = ROOT / "wiki" / "topics" / "market-signals-archive.md"
+MARKET_SETTLED_N = 3
+# 子頁 → 封存頁「### 結算：<線組>」的節名（子頁自己的「已結算 N 列」那句也指到同一節）
+_SETTLED_LINK_RE = re.compile(r"\[\[topics/market-signals-archive#(結算：[^\]|]+)\]\]")
+
+
+def parse_market_settled(child_raw: str, archive_raw: str, n: int = MARKET_SETTLED_N) -> list[list[str]]:
+    """這個子頁已對過答案的判讀，依判讀日取最新 n 列（六格原文）。
+
+    不挑說中的、不算命中率。節名從子頁自己的連結讀，讀不到或表的欄數不對就回空 list。
+    """
+    m = _SETTLED_LINK_RE.search(child_raw)
+    if not m:
+        return []
+    head = re.search(r"^###\s+" + re.escape(m.group(1).strip()) + r"\s*$", archive_raw, flags=re.M)
+    if not head:
+        return []
+    section = re.split(r"^#{1,3}\s", archive_raw[head.end():], maxsplit=1, flags=re.M)[0]
+    rows = []
+    for line in section.splitlines():
+        cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
+        if len(cells) == 6 and re.fullmatch(r"\d{4}-\d{2}-\d{2}", cells[0]):
+            rows.append(cells)
+    rows.sort(key=lambda r: r[0], reverse=True)   # 穩定排序：同日維持表內順序
+    return rows[:n]
+
+
 def attach_market_signal(digest_all: dict, signal: dict | None) -> None:
     """最新判讀的日期若等於某日日報，該日 digest JSON 掛上 marketSignal。
 
@@ -1983,6 +2010,66 @@ def parse_wiki(f: Path, page_type: str) -> dict:
         print(f"  WARN: {page_type}/{f.name} 領域值不在標準七選一內：{meta['domain']!r}")
 
     return meta
+
+
+# ── 人物頁：最新一句、他牽動哪些事 ─────────────────────────────────────────────
+# 歷史記錄寫明「這條其實不是他」的更正，不能當成他的動態
+_NOT_THIS_PERSON_RE = re.compile(r"與本頁人物無關|非本人|不得視為本人|身分未確認|未確認是否為本人")
+_SOURCE_NOTE_RE = re.compile(r"（(?:來源|僅標題)[^（）]*）")
+
+
+def person_latest(raw: str, headline: str) -> dict | None:
+    """人物的最新一句＋**那句話自己的日期** → {"date","text"}；抓不準就回 None（寧可不印）。
+
+    有頁頂動態就用它（headline 即 latest_headline 的結果）；沒有才看歷史記錄裡日期最新的一條，
+    而那條若寫明與本人無關，整個不印，不往更舊的找。
+    """
+    callout = top_callout(raw)
+    if callout:
+        return {"date": callout["date"], "text": headline} if headline else None
+    m = re.search(r"^##\s*歷史記錄\s*$([\s\S]*?)(?=^##\s|\Z)", raw, flags=re.M)
+    rows = re.findall(r"^-\s*\*{0,2}(\d{4}-\d{2}-\d{2})\*{0,2}\s*[：:]\s*(.+)$", m.group(1), flags=re.M) if m else []
+    if not rows:
+        return None
+    date, text = max(rows, key=lambda r: r[0])   # 同日取最上面那條
+    if _NOT_THIS_PERSON_RE.search(text):
+        return None
+    text = readable_inline(re.sub(r"\*{1,3}([^*\n]+)\*{1,3}", r"\1", text)).replace("`", "")
+    text = _SOURCE_NOTE_RE.sub("", _first_sentence(text)).strip()
+    return {"date": date, "text": text[:160]} if text else None
+
+
+RELATED_TOPICS_HEADING = "相關議題"
+_AFFECT_LINK_RE = re.compile(r"\[\[([^\]|#]+)(?:#([^\]|]+))?(?:\|([^\]]+))?\]\]")
+
+
+def parse_person_affects(raw: str, by_page: dict) -> list[dict]:
+    """人物頁「## 相關議題」→ [{"links":[{"id","pageType","name","anchor"?}], "why"}]。
+
+    只收議題、產品、模型；連到別的人物的條目留在頁底（那是人際關係，頁上另有關聯圖）。
+    """
+    m = re.search(r"^##\s*" + RELATED_TOPICS_HEADING + r"\s*$([\s\S]*?)(?=^##\s|\Z)", raw, flags=re.M)
+    out: list[dict] = []
+    for line in (m.group(1) if m else "").splitlines():
+        lm = re.match(r"^-\s+((?:\[\[[^\]]+\]\](?:\s*[、,，／/]\s*)?)+)\s*(.*)$", line)
+        if not lm:
+            continue
+        links = []
+        for page, anchor, label in _AFFECT_LINK_RE.findall(lm.group(1)):
+            it = by_page.get(page.strip().split("/")[-1])
+            if not it or "identity" in it:
+                continue
+            link = {"id": it["id"], "pageType": it["pageType"], "name": label.strip() or it["name"]}
+            if anchor:
+                link["anchor"] = anchor.strip()
+            links.append(link)
+        if not links:
+            continue
+        why = lm.group(2).strip()
+        wrapped = re.fullmatch(r"（(.*)）", why)
+        why = wrapped.group(1) if wrapped else re.sub(r"^[—–\-：:]+\s*", "", why)
+        out.append({"links": links, "why": readable_inline(why.replace("**", "")).replace("`", "").strip()})
+    return out
 
 
 # ── Digest parser ─────────────────────────────────────────────────────────────
@@ -2572,6 +2659,23 @@ def build():
         for _w in _vuln_warns:
             print(f"WARN: {safe_console(_w)}")
 
+    # ── 版本頁：通道現況一行（與漏洞對照框同一個來源）──────────────────────────
+    if "claude-code-releases" in _by_page:
+        _ch = parse_cc_channels((_by_page.get("claude-code") or {}).get("markdown", ""))
+        if _ch:
+            _by_page["claude-code-releases"]["ccChannels"] = _ch
+
+    # ── 人物頁：最新一句、他牽動哪些事 ──────────────────────────────────────
+    for _it in entities:
+        if "identity" not in _it or _it["pageRole"]:
+            continue
+        _pl = person_latest(_it["markdown"], _it["latestHeadline"])
+        if _pl:
+            _it["personLatest"] = _pl
+        _af = parse_person_affects(_it["markdown"], _by_page)
+        if _af:
+            _it["affects"] = _af
+
     # ── 模型頁：身分標籤與陣容條 ────────────────────────────────────────────
     model_lineup = None
     if MODEL_COMPARISON_PAGE in _by_page:
@@ -2582,7 +2686,12 @@ def build():
     # ── 投資訊號母頁：頁頂時間軸的事件；子頁列表的一句話改取最新一則判讀 ──────
     market_events = parse_market_events()
     _market_ids = {f.stem for f in market_signal_pages()}
+    _archive_raw = read_md(MARKET_ARCHIVE_PAGE) if MARKET_ARCHIVE_PAGE.exists() else ""
     for t in topics:
+        if t["id"] in _market_ids and t["id"] != "market-signals":
+            _settled = parse_market_settled(t["markdown"], _archive_raw)
+            if _settled:
+                t["marketSettled"] = _settled
         if t["id"] == "market-signals" and market_events:
             t["marketEvents"] = market_events
         if t["id"] == "market-signals":
@@ -2642,7 +2751,7 @@ def build():
 
     # ── Write slim data.js (no markdown, no DIGEST_ALL) ───────────────────────
     def slim(item):
-        return {k: v for k, v in item.items() if k not in ("markdown", "vulnCheck")}
+        return {k: v for k, v in item.items() if k not in ("markdown", "vulnCheck", "affects", "marketSettled", "ccChannels")}
 
     def reader_tags():
         """讀者標籤（只給網站 HTML）：`data/reader-tags.json` 是成員名單的唯一來源。
@@ -2722,6 +2831,10 @@ def build():
             _k = (_l.src.split("/")[-1], _l.dst.split("/")[-1])
             _e = _edges.setdefault(_k, {"s": _k[0], "d": _k[1], "body": 0, "tpl": 0, "part": 0})
             _e["part" if _l.zone == "階層" else "tpl" if _l.zone == "樣板" else "body"] += 1
+            # 人物頁「相關議題」段的連結：議題陣容要算（.claude/reporter-rules/people/daily.md），
+            # tpl 混了參考來源等別的段，所以另記一欄；只有人物頁帶
+            if _l.heading == RELATED_TOPICS_HEADING and "identity" in (_by_id.get(_k[0]) or {}):
+                _e["rel"] = _e.get("rel", 0) + 1
         _ids = {n["id"] for n in _nodes}
         for _n in _nodes:
             _n["inBody"] = sum(1 for e in _edges.values() if e["d"] == _n["id"] and e["body"])

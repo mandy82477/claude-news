@@ -20,5 +20,31 @@
   "func": "研究者",
   "why": "AI 安全倡議者，曾聯署質疑 Anthropic 安全品牌的公開信；也公開談論 Claude Code 對自身研究的生產力影響",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-19",
+    "text": "Crypto Briefing 報導稱用 Claude Code 工作一個週末的進展，超過他過去五年做物理研究的進度；具體研究內容未見報導"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "ai-agent-safety",
+          "pageType": "topic",
+          "name": "AI Agent 安全與可靠性"
+        }
+      ],
+      "why": "聯名信〈The MisAnthropic Statement〉具名簽署人之一，質疑 Anthropic 安全品牌與遞迴自我改進風險的既有討論見該頁"
+    },
+    {
+      "links": [
+        {
+          "id": "claude-code",
+          "pageType": "entity",
+          "name": "Claude Code"
+        }
+      ],
+      "why": "12-19 稱用其工作一個週末的進展超過五年物理研究進度"
+    }
+  ]
 }

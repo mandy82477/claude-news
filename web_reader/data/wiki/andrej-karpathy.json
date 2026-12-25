@@ -20,5 +20,51 @@
   "func": "研究者",
   "why": "2026-05 加入 Anthropic；其 CLAUDE.md 規則被社群引為 context 費用控管依據",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-23",
+    "text": "待查證｜貼文刪除：Hacker News 今日轉述稱其先前宣布加入 Anthropic 的貼文已遭刪除，社群臆測是否已離職，單一轉述來源、未見本人或官方證實（詳見歷史記錄）"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "enterprise-cost-management",
+          "pageType": "topic",
+          "name": "企業規模 Claude 成本管理"
+        }
+      ],
+      "why": "費用控管社群共識"
+    },
+    {
+      "links": [
+        {
+          "id": "claude-code",
+          "pageType": "entity",
+          "name": "Claude Code"
+        }
+      ],
+      "why": "CLAUDE.md 文化"
+    },
+    {
+      "links": [
+        {
+          "id": "ai-talent-flow",
+          "pageType": "topic",
+          "name": "AI 實驗室人才流動"
+        }
+      ],
+      "why": "2026-05 加入 Anthropic 的人才流動案例"
+    },
+    {
+      "links": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic",
+          "name": "社群技術討論趨勢"
+        }
+      ],
+      "why": "HN 討論 CLAUDE.md 維護時引用其設定"
+    }
+  ]
 }

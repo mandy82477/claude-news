@@ -20,5 +20,21 @@
   "func": "經營者",
   "why": "評論 OpenAI、Anthropic 為何不自己放慢 AI 腳步",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-07",
+    "text": "The Times of India 報導 Vembu 評論一則稱 Anthropic、OpenAI 主導 Jensen Huang「醜聞」的陰謀論，稱該議題為「核心衝突」，主張業界該走「舊 IBM、新 Apple」路線；具體論述未見報導"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "recursive-self-improvement",
+          "pageType": "topic",
+          "name": "AI 遞歸自我改進與全球暫停呼籲"
+        }
+      ],
+      "why": "AI 遞歸自我改進與全球暫停呼籲，本則評論所屬的減速爭論脈絡"
+    }
+  ]
 }

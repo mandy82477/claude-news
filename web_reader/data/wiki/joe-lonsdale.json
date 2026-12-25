@@ -20,5 +20,21 @@
   "func": "投資人",
   "why": "向 Reuters 評論 AI 公司談論風險的動機",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-09-26",
+    "text": "公開評論 AI 公司渲染風險動機"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "Anthropic 政府與軍事政策各線動態，本則評論所屬的政策辯論脈絡"
+    }
+  ]
 }

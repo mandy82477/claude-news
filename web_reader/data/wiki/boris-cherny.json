@@ -20,5 +20,101 @@
   "func": "工程產品",
   "why": "Claude Code 設計理念與工程實務最主要的公開發言來源",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-24",
+    "text": "原話首度證實程式碼佔比演進：Simon Willison 引述本人原話：15 個月後逾 80%、如今近 100%，逾一年未手寫程式碼；呼應 12-21 標題報導的「100%」說法"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "opus-5",
+          "pageType": "entity",
+          "name": "Claude Opus 5"
+        }
+      ],
+      "why": "其提示注入抵抗力公開評論之對象模型"
+    },
+    {
+      "links": [
+        {
+          "id": "claude-code",
+          "pageType": "entity",
+          "name": "Claude Code"
+        }
+      ],
+      "why": "Boris Cherny 主導的產品"
+    },
+    {
+      "links": [
+        {
+          "id": "pricing",
+          "pageType": "entity",
+          "name": "Anthropic 訂閱方案與計費政策"
+        }
+      ],
+      "why": "第三方工具邊界聲明"
+    },
+    {
+      "links": [
+        {
+          "id": "openclaw",
+          "pageType": "entity",
+          "name": "OpenClaw"
+        }
+      ],
+      "why": "第三方工具管控政策"
+    },
+    {
+      "links": [
+        {
+          "id": "code-quality-decline",
+          "pageType": "topic",
+          "name": "Claude Code 效能退步事件"
+        }
+      ],
+      "why": "4/23 事後報告與社群問責"
+    },
+    {
+      "links": [
+        {
+          "id": "community-tech-patterns",
+          "pageType": "topic",
+          "name": "Claude Code 社群工作流模式"
+        }
+      ],
+      "why": "設計哲學：Loops、vibe coding 反思"
+    },
+    {
+      "links": [
+        {
+          "id": "ai-agent-safety",
+          "pageType": "topic",
+          "name": "AI Agent 安全與可靠性"
+        }
+      ],
+      "why": "Opus 5 抗提示注入評論的安全面對照"
+    },
+    {
+      "links": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic",
+          "name": "社群技術討論趨勢"
+        }
+      ],
+      "why": "「AI slop」品質爭議與回信"
+    },
+    {
+      "links": [
+        {
+          "id": "coding-workflow-guide",
+          "pageType": "topic",
+          "name": "程式開發實戰手冊"
+        }
+      ],
+      "why": "反 vibe coding、spec-driven 與「沿途驗證」心法的實務落地"
+    }
+  ]
 }

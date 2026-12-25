@@ -20,5 +20,31 @@
   "func": "經營者",
   "why": "主導 Anthropic IPO 前投資人溝通與財務佈局",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-16",
+    "text": "CNBC 以「Anthropic's Wall Street whisperer」為題側寫，具體內容未見"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-ipo",
+          "pageType": "topic",
+          "name": "Anthropic 上市與財報"
+        }
+      ],
+      "why": "Anthropic 上市進程事實層，S-1 遞件與估值細節"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "Anthropic 商業健康度總覽"
+    }
+  ]
 }

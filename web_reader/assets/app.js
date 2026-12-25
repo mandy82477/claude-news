@@ -488,10 +488,10 @@
       const refs = '';
       parts.push(`<li class="focus-item"><span class="focus-tag focus-tag--${cls}">${esc(f.tag)}</span><span>${esc(f.text)}</span>${refs}</li>`);
     });
-    // 投資訊號（wiki/topics/market-signals.md 子樹最新判讀日期＝本日時才有；page＝判讀所在子頁）：
-    // 沿用 focus-item 版式接在聚焦列表末尾，點擊進判讀頁。教學型事件研究、非投資建議。
+    // 投資訊號：只有「判讀日＝本日、而且那天沒有讀者版日報」才有（build_web.py attach_market_signal）；
+    // 有讀者版的日子，判讀是商業節裡的一條，免責句由 readerDigestHtml 印
     if (d.marketSignal) {
-      parts.push(`<li class="focus-item focus-item--market"><span class="focus-tag focus-tag--market">投資訊號</span><button type="button" class="focus-item__link" onclick="openWikiPage('${esc(d.marketSignal.page || 'market-signals')}','topic')">${esc(d.marketSignal.title)} — 看判讀 →</button></li>`);
+      parts.push(`<li class="focus-item focus-item--market"><span class="focus-tag focus-tag--market">投資訊號</span><span><button type="button" class="focus-item__link" onclick="openWikiPage('${esc(d.marketSignal.page || 'market-signals')}','topic')">${esc(d.marketSignal.title)} — 看判讀 →</button> ${esc(MARKET_DISCLAIMER)}</span></li>`);
     }
     parts.push('</ul>');
     // 常駐導流：重度使用者的核心問題「有什麼新功能值得用」答案在熱度雷達頁，
@@ -557,7 +557,8 @@
         const meta = it.label ? esc(it.label) : '';  // 日期不印：整頁就是那一天（丙-3）
         parts.push(`<div class="reader-item">
   <div class="reader-item__page">${link}${meta ? `<span class="reader-item__meta">${meta}</span>` : ''}</div>
-  <div class="reader-item__body">${mdToHtml(it.body || '')}</div>
+  <div class="reader-item__body">${mdToHtml(it.body || '')}</div>${isMarketPage(it.page) ? `
+  <p class="reader-item__disc">${esc(MARKET_DISCLAIMER)}</p>` : ''}
 </div>`);
       });
       if (rest > 0) parts.push('</div>');
@@ -1147,6 +1148,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     'community-tech-patterns': '社群工作流', 'recursive-self-improvement': 'AI 自我改進',
     'safety-china-trust-dispute': '中美信任', 'market-signals': '投資訊號', 'code-quality-decline': '效能退步',
     'market-signals-ipo': '投資·IPO', 'market-signals-legal': '投資·官司監管', 'market-signals-compute': '投資·算力融資', 'market-signals-customers': '投資·定價客戶', 'anthropic-ipo': '商業·上市財報', 'anthropic-partnerships-compute': '商業·合作算力', 'anthropic-business-risks': '商業·風險',
+    'enterprise-tool-tracker': '企業導入', 'competitor-landscape': '競品動態', 'claude-research-results': '科研成果',
   };
   const PPL_ORBIT_KEY = 'claude-news-ppl-orbit';
   const ppl = { view: 'overview', group: 'rel', filter: null, sel: null, people: [], issueSel: null, issueData: null, host: null };
@@ -1186,13 +1188,33 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     if (sortBar) sortBar.style.display = ppl.view === 'overview' ? '' : 'none';
     const body = host.querySelector('.ppl-body');
     if (ppl.view === 'overview') {
-      body.innerHTML = '<section class="ppl-orbit" id="ppl-orbit"></section><div class="ppl-listbar" id="ppl-listbar"></div><div class="ppl-cards" id="ppl-cards"></div>';
+      body.innerHTML = pplRecentHtml(ppl.people, pplNewestDay()) + '<section class="ppl-orbit" id="ppl-orbit"></section><div class="ppl-listbar" id="ppl-listbar"></div><div class="ppl-cards" id="ppl-cards"></div>';
       pplRenderOrbit();
       pplRenderCards();
     } else {
       body.innerHTML = '<div class="ppl-issues" id="ppl-issues"><p class="ppl-muted">載入中…</p></div>';
       pplRenderIssues();
     }
+  }
+
+  // 最近兩週誰有動靜：日期用「最新一句」自己的日期，不用頁面的最後更新（那會變成舊聞配新日期）
+  const PPL_RECENT_DAYS = 14, PPL_RECENT_OPEN = 5;
+  function pplRecent(people, newest) {
+    const from = new Date(Date.parse(newest) - PPL_RECENT_DAYS * 864e5).toISOString().slice(0, 10);
+    return people.filter(p => p.personLatest && p.personLatest.date >= from)
+      .sort((a, b) => b.personLatest.date.localeCompare(a.personLatest.date) || a.id.localeCompare(b.id));
+  }
+  // 「今天」以最新一期日報為準，站台幾天沒更新時區塊才不會整個消失
+  function pplNewestDay() {
+    const days = ((window.WIKI_DATA || {}).digestIndex || []).map(d => d.date).sort();
+    return days[days.length - 1] || new Date().toLocaleDateString('sv-SE');
+  }
+  function pplRecentHtml(people, newest) {
+    const list = pplRecent(people, newest);
+    if (!list.length) return '';
+    const row = (p, i) => `<li${i >= PPL_RECENT_OPEN ? ' hidden' : ''}><button type="button" class="ppl-rec__row" data-open="${esc(p.id)}"><span class="ppl-rec__d">${esc(p.personLatest.date.slice(5))}</span><span class="ppl-rec__n">${esc(p.name || p.id)}</span><span class="ppl-rec__t">${esc(p.personLatest.text)}</span></button></li>`;
+    return `<section class="ppl-rec" aria-label="最近兩週有動靜的人"><div class="wkids__h">最近兩週誰有動靜<small>${list.length} 人</small></div>
+<ul>${list.map(row).join('')}</ul>${list.length > PPL_RECENT_OPEN ? `<button type="button" class="ppl-link" data-rec-more>再列 ${list.length - PPL_RECENT_OPEN} 人</button>` : ''}</section>`;
   }
 
   // 圈層圖座標：圈＝與 Anthropic 關係（合成四圈）、扇區＝職能（七扇）；同格多人依序平分角度並錯開半徑
@@ -1297,7 +1319,8 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     const tag = ppl.group === 'rel' ? (p.func || '職能未填') : (PPL_REL_LABEL[p.anthropicRel] || '關係未填');
     return `<button class="ppl-card" data-card="${esc(p.id)}">
   <span class="ppl-card__name">${esc(p.name || p.id)}</span>
-  <span class="ppl-card__id">${esc(p.identity || '')}</span>
+  <span class="ppl-card__id">${esc(p.identity || '')}</span>${p.personLatest ? `
+  <span class="ppl-card__new">${esc(p.personLatest.date.slice(5))} ${esc(p.personLatest.text)}</span>` : ''}
   <span class="ppl-card__foot"><span class="ppl-card__tag">${esc(tag)}</span><span class="ppl-card__date">${esc(pplDate(p))}</span></span>
 </button>`;
   }
@@ -1351,7 +1374,8 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
   }
 
   // ── 議題陣容 ──────────────────────────────────────────────────────────────────
-  // 資料沿用 graph.json 邊 {s,d,body}：s 為人物（kb 人物根頁）、d 為議題且 body>0；
+  // 資料沿用 graph.json 邊 {s,d,body,rel}：s 為人物（kb 人物根頁）、d 為議題；body＝正文談到幾處，
+  // rel＝列在「相關議題」段（people/daily.md 規定議題陣容要算它）。只有 rel 的人記 0，畫成最淡的格；
   // 子頁以節點 parent 併回母頁（parent 存成 topics/xxx、entities/xxx，節點 id 是短名，比對前去掉目錄段）；同人同議題累加；至少 2 人連到的議題才成欄。
   function pplBuildIssues(g) {
     const byId = {}; g.nodes.forEach(n => { byId[n.id] = n; });
@@ -1360,14 +1384,14 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     ((window.WIKI_DATA || {}).topics || []).forEach(t => { topicName[t.id] = t.name || t.id; });
     const m = new Map();
     g.edges.forEach(e => {
-      if (!(e.body > 0)) return;
+      if (!(e.body > 0 || e.rel > 0)) return;
       const s = byId[e.s], d = byId[e.d];
       if (!s || !d || d.pageType !== 'topic') return;
       const root = n => (n.parent ? n.parent.split('/').pop() : n.id);
       const pid = root(s), tid = root(d);
       if (!ids.has(pid)) return;
       if (!m.has(tid)) m.set(tid, new Map());
-      m.get(tid).set(pid, (m.get(tid).get(pid) || 0) + e.body);
+      m.get(tid).set(pid, (m.get(tid).get(pid) || 0) + (e.body || 0));
     });
     return [...m.entries()].filter(([, v]) => v.size >= 2)
       .map(([id, v]) => ({ id, name: topicName[id] || (byId[id] && byId[id].name) || id, links: v }))
@@ -1388,7 +1412,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
 
   function pplDrawIssues(el) {
     const cols = ppl.issueData || [];
-    if (!cols.length) { el.innerHTML = '<p class="ppl-muted">目前沒有被至少 2 位人物談到的議題。</p>'; return; }
+    if (!cols.length) { el.innerHTML = '<p class="ppl-muted">目前沒有至少 2 位人物相關的議題。</p>'; return; }
     const sel = cols.find(c => c.id === ppl.issueSel) || null;
     if (!sel) ppl.issueSel = null;
     const nT = p => cols.filter(c => c.links.has(p.id)).length;
@@ -1398,13 +1422,14 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
       : `color-mix(in srgb, var(--ink-2) ${100 - Math.max(0, PPL_REL_ORDER.indexOf(r) - 3) * 20}%, transparent)`;
     let summary;
     if (!sel) {
-      summary = `<h2 class="ppl-sum__h">還沒選議題</h2>點表頭任一欄，看這個議題由哪些人組成。目前 ${ppl.people.length} 人、${cols.length} 個議題（至少 2 人談到才列欄）。`;
+      summary = `<h2 class="ppl-sum__h">還沒選議題</h2>點表頭任一欄，看這個議題由哪些人組成。目前 ${ppl.people.length} 人、${cols.length} 個議題（至少 2 人相關才列欄）。`;
     } else {
       const ps = ppl.people.filter(p => sel.links.has(p.id));
       const cnt = PPL_REL_ORDER.map(r => [r, ps.filter(p => p.anthropicRel === r).length]).filter(x => x[1]);
       const other = ps.filter(p => !p.anthropicRel).length;
+      const relN = ps.filter(p => !sel.links.get(p.id)).length;
       const inN = ps.filter(p => INSIDE.has(p.anthropicRel)).length;
-      summary = `<h2 class="ppl-sum__h">${esc(sel.name)}</h2>${ps.length} 人參與：Anthropic 這邊 ${inN} 人、以外 ${ps.length - inN} 人。
+      summary = `<h2 class="ppl-sum__h">${esc(sel.name)}</h2>${ps.length} 人：正文談到的 ${ps.length - relN} 人${relN ? `、只列為相關的 ${relN} 人` : ''}。Anthropic 這邊 ${inN} 人、以外 ${ps.length - inN} 人。
         <div class="ppl-compo">${cnt.map(([r, k]) => `<span style="flex:${k};background:${col(r)}" title="${esc(PPL_REL_LABEL[r])} ${k}"></span>`).join('')}${other ? `<span style="flex:${other};background:var(--ink-4)"></span>` : ''}</div>
         <div class="ppl-compo-l">${cnt.map(([r, k]) => `<span><i style="background:${col(r)}"></i>${esc(PPL_REL_LABEL[r])} ${k}</span>`).join('')}${other ? `<span><i style="background:var(--ink-4)"></i>未分類 ${other}</span>` : ''}</div>`;
     }
@@ -1413,7 +1438,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
       ps: ppl.people.filter(p => (p.anthropicRel || '未分類') === r).sort((a, b) => nT(b) - nT(a) || (a.name || a.id).localeCompare(b.name || b.id)),
     })).filter(x => x.ps.length);
     let h = `<div class="ppl-sumbox">${summary}</div>
-      <div class="ppl-legend"><span><i class="ppl-lg ppl-lg--on"></i>正文談到 2 處以上</span><span><i class="ppl-lg ppl-lg--lo"></i>正文談到 1 處</span></div>
+      <div class="ppl-legend"><span><i class="ppl-lg ppl-lg--on"></i>正文談到 2 處以上</span><span><i class="ppl-lg ppl-lg--lo"></i>正文談到 1 處</span><span><i class="ppl-lg ppl-lg--rel"></i>只列為相關，正文沒談</span></div>
       <div class="ppl-mx" style="--nc:${cols.length}">
       <div class="ppl-mx__row ppl-mx__head"><span class="ppl-muted">人物 ＼ 議題</span>${cols.map(c => `<button class="ppl-colh${sel && sel.id === c.id ? ' is-sel' : ''}" aria-pressed="${!!(sel && sel.id === c.id)}" data-issue="${esc(c.id)}" title="${esc(c.name)}">${esc(pplShort(c))}</button>`).join('')}</div>`;
     groups.forEach(({ g, ps }) => {
@@ -1424,7 +1449,7 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
         h += `<div class="ppl-mx__row"><button class="ppl-nm" data-open="${esc(p.id)}">${esc(p.name || p.id)}</button>${cols.map(c => {
           const w = c.links.get(p.id);
           const on = sel && sel.id === c.id;
-          return `<span class="ppl-cell${on ? ' is-col' : ''}">${w ? `<i class="${w > 1 ? 'ppl-b2' : 'ppl-b1'}${on ? ' is-sel' : ''}"></i>` : '<i class="ppl-b0"></i>'}</span>`;
+          return `<span class="ppl-cell${on ? ' is-col' : ''}">${w !== undefined ? `<i class="${w > 1 ? 'ppl-b2' : w ? 'ppl-b1' : 'ppl-brel'}${on ? ' is-sel' : ''}"></i>` : '<i class="ppl-b0"></i>'}</span>`;
         }).join('')}</div>`;
       });
     });
@@ -1436,6 +1461,8 @@ ${pmxOpenBtn(s.page, `看「${s.name}」的 wiki 頁`)}`;
     const view = t.closest('[data-ppl-view]');
     if (view) { ppl.view = view.dataset.pplView; pplRenderBody(); return; }
     if (t.closest('[data-orbit-toggle]')) { pplOrbitSave(!pplOrbitOpen()); pplRenderOrbit(); return; }
+    const recMore = t.closest('[data-rec-more]');
+    if (recMore) { recMore.parentElement.querySelectorAll('li[hidden]').forEach(li => { li.hidden = false; }); recMore.remove(); return; }
     const dot = t.closest('[data-id]');
     if (dot) { pplSelect(dot.dataset.id); return; }
     const sec = t.closest('[data-sec]');
@@ -1834,6 +1861,394 @@ ${list('沒有修補版本可升', g.standing.map(i => row(VULN_KIND_LABEL[i.kin
     if (callout) callout.after(box); else body.prepend(box);
   }
 
+  // ── 自動連結：裸網址後面緊接的全形標點或中文不算網址 ───────────────────────────
+  // marked 只在空白與 < 停，「https://a.b/c）、另見」整串都變成連結，點了是壞的。
+  // 掛成 marked 的 url tokenizer（見 init 的 marked.use）；沒有黏到中文就回 false，走原本的規則。
+  const BARE_URL_STOP = /[\u2010-\u2027\u2E80-\u9FFF\uAC00-\uD7AF\uF900-\uFAFF\uFE30-\uFE4F\uFF00-\uFFEF]/;
+  function bareUrlToken(src) {
+    const m = /^https?:\/\/[^\s<]+/i.exec(src);
+    const cut = m ? m[0].search(BARE_URL_STOP) : -1;
+    if (cut < 0) return false;
+    let url = m[0].slice(0, cut).replace(/[?!.,:;*_'"~]+$/, '');
+    while (url.endsWith(')') && url.split(')').length > url.split('(').length) url = url.slice(0, -1);
+    if (!/^https?:\/\/[^/]*[a-z0-9]/i.test(url)) return false;
+    const text = url.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    return { type: 'link', raw: url, text, href: url, tokens: [{ type: 'text', raw: text, text }] };
+  }
+
+  // ── 投資判讀：免責句、六問卡、對帳列 ─────────────────────────────────────────
+  // 免責句寫死在前端：判讀離開投資家族（日報）或某頁 markdown 沒帶時照樣印得出來。
+  const MARKET_DISCLAIMER = '教學型事件研究，非投資建議';
+  const isMarketPage = id => /^market-(signals|lessons)(-|$)/.test(String(id || '').split('/').pop());
+
+  // 免責 callout 從正文搬到標題正下方；頁上沒有這段就補印固定句
+  function placeMarketDisclaimer(root) {
+    const h1 = root && root.querySelector('.detail__h1');
+    if (!h1) return;
+    const box = document.createElement('div');
+    box.className = 'mdisc';
+    const bq = [...root.querySelectorAll('.detail__body > blockquote')].find(b => b.textContent.includes('非投資建議'));
+    if (bq) { box.append(...bq.childNodes); bq.remove(); } else box.innerHTML = `<p>${esc(MARKET_DISCLAIMER)}</p>`;
+    h1.after(box);
+  }
+
+  // 依分隔字元切 HTML 字串：標籤裡、括號與引號裡的不切
+  function splitHtmlTop(html, sep) {
+    const out = [''];
+    let depth = 0, tag = false;
+    for (const ch of html) {
+      if (ch === '<') tag = true;
+      if (!tag && /[（(「『〈《]/.test(ch)) depth++;
+      else if (!tag && /[）)」』〉》]/.test(ch)) depth = Math.max(0, depth - 1);
+      if (ch === sep && !tag && !depth) out.push(''); else out[out.length - 1] += ch;
+      if (ch === '>') tag = false;
+    }
+    return out;
+  }
+
+  // 一則判讀的段落（各 <p> 的 innerHTML）→ 六問卡。一眼的欄位認不齊就回 null，照原樣渲染。
+  // 方向排在六問之後：先看推理，再看結論。
+  const JUDGE_KEY_RE = /^<strong[^>]*>(一眼|為什麼這樣判|下一個催化劑|你的選項)[：:]?<\/strong>[：:]?\s*/;
+  function judgeCard(paras) {
+    const seg = {}, extra = [];
+    for (const p of paras) {
+      const m = JUDGE_KEY_RE.exec(p.trim());
+      if (m && !(m[1] in seg)) seg[m[1]] = p.trim().slice(m[0].length); else extra.push(p);
+    }
+    if (!seg['一眼']) return null;
+    const f = {}, free = [];
+    for (const raw of splitHtmlTop(seg['一眼'], '｜').map(s => s.trim())) {
+      const kv = /^(誰有感|硬度|線)[：:]\s*([\s\S]*)$/.exec(raw);
+      const dir = !kv && !f.dir && /^(?:[^\p{L}<]*)(正面|負面|兩面|未定)(?=$|[^\p{L}])\s*([\s\S]*)$/u.exec(raw);
+      if (kv && !(kv[1] in f)) f[kv[1]] = kv[2];
+      else if (dir) { f.dir = dir[1]; f.num = dir[2].replace(/^[，,：:]\s*/, ''); }
+      else free.push(raw);
+    }
+    // 沒有標籤的欄只允許一個：新格式開頭的一句結論
+    if (!f.dir || !f['誰有感'] || !f['硬度'] || !f['線'] || free.length > 1) return null;
+    const num = /^（([\s\S]*)）$/.exec(f.num);
+    // 「為什麼這樣判」第一句答「是新資訊嗎」，其餘接在方向後面；標籤被切開就不拆
+    const why = seg['為什麼這樣判'] || '';
+    const parts = splitHtmlTop(why, '。');
+    let first = why, rest = '';
+    if (parts.length > 1 && parts.slice(1).join('').trim()) {
+      const a = parts[0] + '。';
+      if ((a.match(/<[a-z]/g) || []).length === (a.match(/<\/[a-z]/g) || []).length) { first = a; rest = parts.slice(1).join('。').trim(); }
+    }
+    const rows = [
+      ['是新資訊嗎', first], ['動到哪個數字', num ? num[1] : f.num], ['誰有感', f['誰有感']], ['多可信', f['硬度']],
+      ['等什麼來解答', seg['下一個催化劑']], ['你可以做什麼', seg['你的選項']],
+    ].filter(r => r[1]);
+    const row = (k, v, cls) => `<div class="sixq__row${cls || ''}"><dt>${k}</dt><dd>${v}</dd></div>`;
+    return {
+      line: f['線'].replace(/<[^>]*>/g, '').split('▸')[0].trim(),
+      html: `${free[0] ? `<p class="sixq__lead">${free[0]}</p>` : ''}<dl class="sixq">${rows.map(r => row(r[0], r[1])).join('')}${
+        row('往哪推', `<span class="mdir">${marketDirIcon(f.dir)}${f.dir}</span>${rest ? `<span class="sixq__rest">${rest}</span>` : ''}`, ' sixq__row--dir')}${
+        row('哪條線', f['線'])}</dl>${extra.map(p => `<p>${p}</p>`).join('')}`,
+    };
+  }
+
+  // els＝一則判讀標題之後、下一個標題之前的元素。「一課」起到結尾包成一塊，其餘段落排成六問卡
+  function enhanceJudgement(els) {
+    const at = els.findIndex(el => el.tagName === 'P' && /^一課/.test(el.textContent.trim()));
+    const head = at < 0 ? els : els.slice(0, at), lesson = at < 0 ? [] : els.slice(at);
+    let card = null;
+    // 事後更正是引用區塊：留在卡片上方先讀到。混了別的元素（條列、表格）就不拆
+    const ps = head.filter(el => el.tagName === 'P');
+    if (ps.length && head.every(el => /^(P|BLOCKQUOTE)$/.test(el.tagName))) {
+      card = judgeCard(ps.map(el => el.innerHTML));
+      if (card) {
+        head[head.length - 1].insertAdjacentHTML('afterend', card.html);
+        ps.forEach(el => el.remove());
+      }
+    }
+    if (lesson.length) {
+      const box = document.createElement('div');
+      box.className = 'mlatest__lesson';
+      lesson[0].before(box);
+      box.append(...lesson);
+    }
+    return card;
+  }
+  function enhanceJudgements(body) {
+    if (!body) return;
+    [...body.querySelectorAll('h3, h4')].filter(h => /^💰/u.test(h.textContent.trim())).forEach(h => {
+      const els = [];
+      for (let el = h.nextElementSibling; el && !/^(H[1-6]|HR)$/.test(el.tagName); el = el.nextElementSibling) els.push(el);
+      const card = enhanceJudgement(els);
+      // 目錄印「日期＋線名」；標題多半以媒體名開頭，截短後看不出是哪件事
+      if (card && card.line) h.dataset.tocLine = card.line;
+    });
+  }
+
+  // 結算表 → 對帳列。方向記號與 ⏳ 換成文字，押對押錯也只用文字。
+  const LEDGER_HEAD = ['判讀日', '線', '當時判斷', '催化劑（結算日）', '兩週後', '對錯'];
+  const LEDGER_DIR = { '📈': '正面', '📉': '負面', '⚖️': '兩面', '⚖': '兩面', '〰️': '未定', '〰': '未定' };
+  const ledgerWords = s => s.replace(/\s*(📈|📉|⚖️?|〰️?)/gu, (_, d) => `，判${LEDGER_DIR[d]}`).replace(/^，/, '');
+  function ledgerVerdict(s) {
+    const t = s.trim();
+    for (const [mark, word] of [['✅', '說中'], ['❌', '說錯'], ['～', '還沒有答案'], ['—', '無法驗證']]) {
+      if (t.startsWith(mark)) return word + t.slice(mark.length).replace(/^\s*(?:仍懸|不可驗證)/, '');
+    }
+    return t;
+  }
+  // r＝六格 HTML；today＝YYYY-MM-DD
+  function ledgerRowHtml(r, today) {
+    const pending = /^⏳/u.test(r[4].trim()) || /^⏳/u.test(r[5].trim());
+    let after, verdict = '';
+    if (pending) {
+      const m = /^([\s\S]*?)（((?:\d{4}-)?\d{2}-\d{2})）\s*$/.exec(r[3]);
+      const due = m ? (m[2].length > 5 ? m[2] : (m[2] < r[0].slice(5) ? Number(r[0].slice(0, 4)) + 1 : r[0].slice(0, 4)) + '-' + m[2]) : '';
+      const when = !due ? '' : due <= today ? `${due.slice(5)} 已到期，等每週結算` : `${due.slice(5)} 對答案`;
+      after = `<b>未結算</b>${when ? `，${when}` : ''}。看：${m ? m[1] : r[3]}`;
+    } else {
+      after = r[4];
+      verdict = `<div><dt>結果</dt><dd><b>${ledgerVerdict(r[5])}</b></dd></div>`;
+    }
+    return `<li class="ledger__row"><div class="ledger__h"><span class="ledger__d">${r[0]}</span><span>${r[1]}</span></div>
+<dl><div><dt>當時怎麼說</dt><dd>${ledgerWords(r[2])}</dd></div>${pending ? '' : `<div><dt>當時等什麼</dt><dd>${r[3]}</dd></div>`}<div><dt>後來怎樣</dt><dd>${after}</dd></div>${verdict}</dl></li>`;
+  }
+  function enhanceLedger(body, settled) {
+    if (!body) return;
+    const tbl = [...body.querySelectorAll('table')].find(t =>
+      [...t.querySelectorAll('thead th')].map(th => th.textContent.trim()).join('|') === LEDGER_HEAD.join('|'));
+    const rows = tbl ? [...tbl.querySelectorAll('tbody tr')].map(tr => [...tr.cells].map(c => c.innerHTML.trim())) : [];
+    if (!rows.length || rows.some(r => r.length !== LEDGER_HEAD.length)) return;
+    const today = new Date().toLocaleDateString('sv-SE');
+    const open = rows.filter(r => /^⏳/u.test(r[4]) || /^⏳/u.test(r[5])), done = rows.filter(r => !open.includes(r))
+      .concat((settled || []).map(r => r.map(c => mdToHtml(c).trim().replace(/^<p>([\s\S]*)<\/p>$/, '$1'))));
+    const part = (h, small, list) => (list.length
+      ? `<div class="wkids__h">${h}<small>${small}</small></div><ul class="ledger__list">${list.map(r => collapsePendingMeta(ledgerRowHtml(r, today))).join('')}</ul>` : '');
+    const box = document.createElement('div');
+    box.className = 'ledger';
+    box.innerHTML = part('還沒對答案', `${open.length} 則`, open)
+      + part('最近對過答案的', '依判讀日取最新幾則，不挑說中的', done);
+    tbl.replaceWith(box);
+  }
+
+  // ── 逐則條目：標題拆「來源／發生了什麼／日期」、欄位排成標籤列、月份下列標題 ─────────
+  // 只用在條目標題的來源名：研究單位與個人部落格。目錄不拿掉它們（可能是當事人），
+  // 這裡字都還在、只是改小字，認錯的代價小。
+  const ENTRY_SOURCES = new Set(['simon willison', 'metr', 'google gtig', 'gitguardian', 'cycode', 'endor labs', 'wiz',
+    'vulncheck', 'crowdstrike', 'telefónica', 'gnet', 'aisle', 'embracethered', 'orcarouter', 'anthropic frontier red team',
+    'anthropic alignment science 部落格', 'anthropic 官方研究', 'anthropic 研究團隊', 'anthropic research', 'anthropic changelog']);
+  // 事件標題多以媒體名開頭的四個安全子頁
+  const ENTRY_HEAD_PAGES = new Set(['ai-agent-safety-product-vulns', 'ai-agent-safety-prompt-injection',
+    'ai-agent-safety-injection-defense', 'ai-agent-safety-cyber']);
+  const isEntrySource = s => isSourcePrefix(s) || s.replace(/（[^）]*）/g, '').split(/[／、]/).some(x => {
+    const n = x.trim().replace(/\s*等$/, '').toLowerCase();
+    return ENTRY_SOURCES.has(n) || /^(github issue #\d+|(dev\.to|reddit) .+)$/.test(n);
+  });
+  // 標題 HTML → { src, title, date }（各段都帶原本的標點）；沒有帶日期的尾端括號就回 null。
+  // 三段接起來一字不差：標題的 id、錨點與網址都靠 textContent 還原，不能少字。
+  function splitEntryHead(html) {
+    const t = html.trim(), tail = splitTailParen(t);
+    if (!tail || !/\d{4}-\d{2}/.test(tail[1].replace(/<[^>]*>/g, ''))) return null;
+    const date = t.slice(tail[0].length), i = splitHtmlTop(tail[0], '：')[0].length;
+    const cut = i < tail[0].length && isEntrySource(tail[0].slice(0, i).replace(/<[^>]*>/g, '')) ? i + 1 : 0;
+    return { src: tail[0].slice(0, cut), title: tail[0].slice(cut), date };
+  }
+  function entryHeadHtml(p) {
+    const hide = s => `<span class="eh__p">${s}</span>`;
+    const lead = (/^\s*/.exec(p.date) || [''])[0], d = p.date.slice(lead.length);
+    return `${p.src ? `<span class="eh__src">${p.src.slice(0, -1)}${hide('：')}</span>` : ''}<span class="eh__t">${p.title}</span>`
+      + `<span class="eh__date">${lead}${hide(d[0])}${d.slice(1, -1)}${hide(d.slice(-1))}</span>`;
+  }
+  function splitEntryHeads(heads) {
+    heads.forEach(h => {
+      const p = splitEntryHead(h.innerHTML);
+      if (p) { h.innerHTML = entryHeadHtml(p); h.classList.add('eh'); }
+    });
+  }
+
+  // 條目欄位：畫面順序與短標籤；沒列到的欄排在來源之前
+  const ENTRY_FIELDS = [['核心模式', '做法'], ['可信度註記', '可信度'], ['與既有模式的關係', '關係'], ['成熟度', '成熟度'], ['主線', '主線'], ['來源', '來源']];
+  function entryFieldOrder(names) {
+    const at = n => { const i = ENTRY_FIELDS.findIndex(f => f[0] === n); return i < 0 ? ENTRY_FIELDS.length - 1.5 : i; };
+    return names.map((n, i) => [n, i]).sort((a, b) => at(a[0]) - at(b[0]) || a[1] - b[1]).map(x => x[1]);
+  }
+  const isBlankField = s => /^[—–\-－\s]*$/.test(s);
+  // 錨點預設排版：h4 條目＋下面那串「- **欄名：** 值」。回傳認得出來的條目標題
+  function enhanceEntries(body) {
+    if (!body) return [];
+    const heads = [];
+    body.querySelectorAll(':scope > h4').forEach(h => {
+      const ul = h.nextElementSibling;
+      if (!ul || ul.tagName !== 'UL') return;
+      const lis = [...ul.children], keys = lis.map(li => {
+        const b = (li.firstElementChild && li.firstElementChild.tagName === 'P' ? li.firstElementChild : li).firstChild;
+        if (!b || b.nodeName !== 'STRONG') return '';
+        // 冒號寫在粗體裡或粗體後面都有
+        const t = b.textContent.trim(), m = /^(.{1,20})[：:]$/.exec(t);
+        return m ? m[1] : t.length <= 20 && b.nextSibling && /^[：:]/.test(b.nextSibling.textContent) ? t : '';
+      });
+      if (!keys.includes('核心模式') || keys.includes('')) return;
+      entryFieldOrder(keys).forEach(i => {
+        const li = lis[i], host = li.firstElementChild.tagName === 'P' ? li.firstElementChild : li;
+        host.firstChild.remove();
+        if (host.firstChild && host.firstChild.nodeType === 3) host.firstChild.textContent = host.firstChild.textContent.replace(/^[：:]\s*/, '');
+        if (isBlankField(li.textContent)) { li.remove(); return; }
+        const v = document.createElement('div');
+        v.className = 'ent__v';
+        v.append(...li.childNodes);
+        const k = document.createElement('span');
+        k.className = 'ent__k';
+        k.textContent = (ENTRY_FIELDS.find(f => f[0] === keys[i]) || [0, keys[i]])[1];
+        li.append(k, v);
+        ul.appendChild(li);
+      });
+      ul.className = 'ent';
+      heads.push(h);
+    });
+    return heads;
+  }
+  // 月份標題（YYYY-MM）下面列出該月條目，一則一行，點了到那一則
+  function monthEntryLists(id, body, heads) {
+    const groups = new Map();
+    heads.forEach(h => {
+      let el = h.previousElementSibling;
+      while (el && !/^H[23]$/.test(el.tagName)) el = el.previousElementSibling;
+      if (el && el.id && /^\d{4}-\d{2}$/.test(el.textContent.trim())) groups.set(el, (groups.get(el) || []).concat(h));
+    });
+    groups.forEach((list, month) => {
+      const items = list.map(h => {
+        const t = h.querySelector('.eh__t'), d = /\d{4}-(\d{2}-\d{2})/.exec((h.querySelector('.eh__date') || h).textContent);
+        const name = (t || h).textContent.trim();
+        return `<li><a href="${esc(routeHash({ view: 'page', id, anchor: headingAnchor(h) }))}" title="${esc(name)}"><span class="mlist__d">${d ? d[1] : ''}</span><span class="mlist__t">${esc(name)}</span></a></li>`;
+      });
+      month.insertAdjacentHTML('afterend', `<nav class="mlist" aria-label="${esc(month.textContent.trim())} 的條目"><div class="mlist__h">這個月 ${list.length} 則</div><ul>${items.join('')}</ul></nav>`);
+    });
+  }
+
+  // ── 篩選列（已知問題、版本表、官方補了沒共用）──────────────────────────────────
+  // items：[{ el, text }]；groups：[{ key, label, all, opts: [{ v, label, test(item) }] }]。
+  // 預設全部顯示；筆數 0 的鈕不畫。跳錨點落在被藏的條目時由 scrollToAnchor 叫 body._clearFilter 還原。
+  function listFilter(body, items, groups, { search = '', unit = '條', note = '', after = null } = {}) {
+    const state = { q: '' };
+    const box = document.createElement('div');
+    box.className = 'lfilt';
+    const chip = (g, v, label, n) => `<button type="button" class="domain-chip${v ? '' : ' domain-chip--active'}" data-fk="${g.key}" data-fv="${esc(v)}" aria-pressed="${!v}">${esc(label)} ${n}</button>`;
+    box.innerHTML = `${search ? `<input type="search" class="rboard__search lfilt__q" placeholder="${esc(search)}" aria-label="${esc(search)}">` : ''}
+${groups.map(g => `<div class="entl__filter"><span class="entl__k">${esc(g.label)}</span><div class="domain-chips" role="group" aria-label="依${esc(g.label)}篩選">${chip(g, '', '全部', items.length)}${
+      g.opts.map(o => [o, items.filter(o.test).length]).filter(x => x[1]).map(([o, n]) => chip(g, o.v, o.label, n)).join('')}</div></div>`).join('')}
+<p class="lfilt__n" aria-live="polite"></p>`;
+    const draw = () => {
+      let n = 0;
+      const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+      items.forEach(it => {
+        const on = groups.every(g => !state[g.key] || g.opts.find(o => o.v === state[g.key]).test(it))
+          && words.every(w => it.text.toLowerCase().includes(w));
+        it.el.classList.toggle('lf-off', !on);
+        if (on) n++;
+      });
+      const active = n < items.length;
+      box.querySelector('.lfilt__n').textContent = !active ? note : `顯示 ${n}／${items.length} ${unit}${n ? '' : '，換個條件試試'}${note ? `。${note}` : ''}`;
+      if (after) after(active);
+    };
+    const press = b => {
+      state[b.dataset.fk] = b.dataset.fv;
+      box.querySelectorAll(`[data-fk="${b.dataset.fk}"]`).forEach(x => {
+        x.classList.toggle('domain-chip--active', x === b);
+        x.setAttribute('aria-pressed', String(x === b));
+      });
+    };
+    box.addEventListener('click', e => { const b = e.target.closest('[data-fk]'); if (b) { press(b); draw(); } });
+    const q = box.querySelector('.lfilt__q');
+    if (q) q.addEventListener('input', () => { state.q = q.value; draw(); });
+    body._clearFilter = () => {
+      if (q) q.value = '';
+      state.q = '';
+      box.querySelectorAll('[data-fv=""]').forEach(press);
+      draw();
+    };
+    draw();
+    return box;
+  }
+
+  // 已知問題頁：狀態看條目開頭的標記，平台只能照字面比對
+  const ISSUE_STATES = [['未修復', '未修復'], ['已修復', '已修復']];
+  const ISSUE_PLATFORMS = [['Windows', /windows|powershell|wsl/i], ['macOS', /macos|\bmac\b/i], ['Linux', /linux|ubuntu/i],
+    ['VS Code', /vs ?code/i], ['Desktop', /desktop|桌面版/i], ['Cowork', /cowork/i]];
+  const issueState = t => { const m = /^[^\p{L}]*(未修復|已修復)/u.exec(t); return m ? m[1] : '其他'; };
+  function enhanceIssuePage(body) {
+    const h2 = body && [...body.querySelectorAll(':scope > h2')].find(h => h.textContent.trim() === '已知問題');
+    if (!h2) return;
+    const items = [], groups = [];
+    let cur = null;
+    for (let el = h2.nextElementSibling; el && el.tagName !== 'H2'; el = el.nextElementSibling) {
+      if (el.tagName === 'H3') { cur = { els: [el], items: [] }; groups.push(cur); continue; }
+      if (!cur) continue;
+      cur.els.push(el);
+      if (el.tagName !== 'UL') continue;
+      [...el.children].filter(li => /^\S{1,3}\s*(未修復|已修復|已變更|官方|待查證|查無官方)/u.test(li.textContent.trim())).forEach(li => {
+        const it = { el: li, text: li.textContent, state: issueState(li.textContent.trim()) };
+        cur.items.push(it); items.push(it);
+      });
+    }
+    if (items.length < 20) return;
+    const box = listFilter(body, items, [
+      { key: 's', label: '狀態', opts: ISSUE_STATES.concat([['其他', '其他']]).map(([v, label]) => ({ v, label, test: it => it.state === v })) },
+      { key: 'p', label: '平台', opts: ISSUE_PLATFORMS.map(([v, re]) => ({ v, label: v, test: it => re.test(it.text) })) },
+    ], {
+      search: '找 issue 號或關鍵字', note: '平台依條目文字判斷，沒寫平台的不會列進去。',
+      // 一組全被藏起來時，標題與說明也一起藏
+      after: on => groups.forEach(g => {
+        const none = on && !g.items.some(it => !it.el.classList.contains('lf-off'));
+        g.els.forEach(el => el.classList.toggle('lf-off', none));
+      }),
+    });
+    h2.after(box);
+  }
+
+  // 版本頁：通道現況一行＋版本表篩選（只用 CLI 的人不必跳過 SDK 列）
+  function newerThanLatest(versions, ch) {
+    const top = ch && parseCcVersion(ch.latest || ch.stable);
+    return top ? versions.filter(v => cmpVersion(parseCcVersion(v), top) > 0) : [];
+  }
+  function enhanceReleasesPage(body, ch) {
+    const tbl = body && [...body.querySelectorAll('table')].find(t => /^版本\|發布日/.test([...t.querySelectorAll('thead th')].map(x => x.textContent.trim()).join('|')));
+    if (!tbl) return;
+    const items = [...tbl.querySelectorAll('tbody tr')].map(tr => ({ el: tr, text: tr.textContent, ver: tr.cells[0].textContent.trim() }));
+    const cli = it => !!parseCcVersion(it.ver);
+    tbl.before(listFilter(body, items, [{ key: 'k', label: '看哪種', opts: [
+      { v: 'cli', label: 'Claude Code CLI', test: cli }, { v: 'sdk', label: 'SDK 與其他', test: it => !cli(it) },
+      { v: 'warn', label: '有 ⚠️ 的', test: it => it.text.includes('⚠️') }] }], { unit: '列' }));
+    if (!ch) return;
+    const newer = newerThanLatest(items.filter(cli).map(it => it.ver.replace(/^v/, '')), ch);
+    const p = document.createElement('p');
+    p.className = 'rchan';
+    p.innerHTML = `<b>stable ${esc(ch.stable)}</b>${ch.latest ? `<b>latest ${esc(ch.latest)}</b>` : ''}${ch.checked ? `<span>${esc(ch.checked)} 查證</span>` : ''}${
+      newer.length ? `<span class="rchan__more">查證之後又記錄 ${newer.length} 版：${newer.map(esc).join('、')}，還沒核對在哪條通道</span>` : ''}`;
+    const callout = body.querySelector(':scope > blockquote');
+    if (callout) callout.after(p); else body.prepend(p);
+  }
+
+  // 官方補了沒：狀態篩選、⟨G-nn⟩ 換成跳到細節的連結、核對日整欄相同就抽成一句
+  function enhanceGapPage(id, body) {
+    const tbl = body && [...body.querySelectorAll('table')].find(t => (t.querySelector('thead th') || {}).textContent === '你痛的是什麼');
+    if (!tbl) return;
+    const slot = {};
+    body.querySelectorAll('li').forEach(li => {
+      const m = /^⟨G-(\d+[a-z]?)⟩/.exec(li.textContent.trim());
+      if (m && !slot[m[1]]) { slot[m[1]] = `gap-g-${m[1]}`; li.id = slot[m[1]]; }
+    });
+    tbl.querySelectorAll('td').forEach(td => {
+      td.innerHTML = td.innerHTML.replace(/⟨G-(\d+[a-z]?)⟩/g, (m, n) => (slot[n]
+        ? `<a class="gapgo" href="${esc(routeHash({ view: 'page', id, anchor: slot[n] }))}">看細節</a>` : m));
+    });
+    const trs = [...tbl.querySelectorAll('tbody tr')], heads = [...tbl.querySelectorAll('thead th')];
+    const col = heads.findIndex(th => th.textContent.trim() === '核對日');
+    const days = new Set(trs.map(tr => (tr.cells[col] ? tr.cells[col].textContent.trim() : '')));
+    let note = '';
+    if (col >= 0 && days.size === 1 && /^\d{4}-\d{2}-\d{2}$/.test([...days][0])) {
+      note = `全表核對到 ${[...days][0]}。`;
+      [heads[col], ...trs.map(tr => tr.cells[col])].forEach(c => c.classList.add('lf-off'));
+    }
+    const items = trs.map(tr => ({ el: tr, text: tr.textContent, st: tr.cells[1].textContent.trim() }));
+    tbl.before(listFilter(body, items, [{ key: 'g', label: '官方', opts: [['❌', '還沒補'], ['🧪', '補一半'], ['✅', '已補']]
+      .map(([v, label]) => ({ v, label, test: it => it.st.startsWith(v) })) }], { unit: '列', note }));
+  }
+
   // 沒有自己標題的條目（清單項）也要能被連到：拿條目開頭的粗體字當錨點。
   // 值＝第幾個粗體字是條目名（已知問題頁的第一個是狀態）。
   const LEAD_ITEM_PAGES = { 'claude-code-known-issues': 1, 'enterprise-tool-tracker': 0 };
@@ -2163,6 +2578,9 @@ ${line ? `<p class="mline__note">${line}</p>` : ''}
     const id = headingSlug(raw);
     const el = (id && document.getElementById(id)) || (raw && document.getElementById(raw));
     if (!el) return false;
+    // 落點被頁內篩選藏起來：先還原篩選
+    const host = el.closest('.detail__body');
+    if (host && host._clearFilter && el.closest('.lf-off')) host._clearFilter();
     // 刻意用瞬移不用 smooth：跨頁跳段常是數千 px，平滑動畫既慢又暈。
     // 扣掉所有黏在頂部的列（導覽列＋詳頁工具列＋窄螢幕目錄列），否則標題會被壓在底下。
     const top = el.getBoundingClientRect().top + window.scrollY - stickyOffset() - 12;
@@ -2222,7 +2640,15 @@ ${line ? `<p class="mline__note">${line}</p>` : ''}
     'semianalysis', 'tbij', 'techcrunch', 'techrepublic', 'techspot', 'telegraph', 'the decoder', 'the defiant',
     'the guardian', 'the hacker news', 'the i paper', 'the independent', 'the information', 'the new stack',
     'the register', 'the times', 'times of india', 'triblive', 'washington post', 'wccftech', 'wsj',
-    'yahoo finance', 'zerohedge']);
+    'yahoo finance', 'zerohedge',
+    // 安全頁常見的媒體（2026-12-25 掃四個安全子頁的標題前綴補上）
+    'ai weekly', 'bleepingcomputer', 'cio', 'cisco blogs', 'cloud computing news', 'computer weekly', 'cybernews',
+    'cybersecuritynews', 'dark reading', 'gbhackers', 'gbhackers news', 'gulf news', 'gurufocus', 'hackernoon', 'hackread',
+    'help net security', 'homeland411', 'how-to geek', 'ieee spectrum 投書', 'it brief asia', 'it brief uk',
+    'martin cid magazine', 'medianama', 'moneycontrol', 'nh business review', 'officechai', 'ooda loop', 'reddit',
+    'sc media', 'search engine journal', 'security boulevard', 'seeking alpha', 'show hn', 'siliconangle', 'sitepoint',
+    'sq magazine', 'startup fortune', 'tech times', 'techradar', 'teiss', 'the atlantic', 'the verge', "tom's hardware",
+    'venturebeat', 'zdnet', '朝日新聞', '조선일보']);
   // 尾端成對括號段：回 [前文, 括號內文]；沒有就回 null。括號可巢狀。
   function splitTailParen(t) {
     if (!/[）)]$/.test(t)) return null;
@@ -2267,6 +2693,12 @@ ${line ? `<p class="mline__note">${line}</p>` : ''}
     if (m && isSourcePrefix(m[1])) t = m[2];
     t = clipLabel(t, TOC_LABEL_MAX);
     return withDate && date ? `${date} ${t}` : t;
+  }
+
+  // 投資判讀的目錄項：日期＋線名（線名由 enhanceJudgements 寫在 data-toc-line）
+  function tocJudgeLabel(text, line) {
+    const d = /(\d{2}-\d{2})）$/.exec(text);
+    return `${d ? d[1] + ' ' : ''}${clipLabel(line, TOC_LABEL_MAX)}`;
   }
 
   // ── 頁內目錄（wiki 單頁）────────────────────────────────────────────────────
@@ -2323,7 +2755,7 @@ ${line ? `<p class="mline__note">${line}</p>` : ''}
     const items = heads.map(h => {
       const text = h.textContent.replace(/\s+/g, ' ').trim();
       const sub = h.tagName === 'H3';
-      return { el: h, id: h.id, text, anchor: headingAnchor(h), sub, label: tocLabel(text, sub) };
+      return { el: h, id: h.id, text, anchor: headingAnchor(h), sub, label: h.dataset.tocLine ? tocJudgeLabel(text, h.dataset.tocLine) : tocLabel(text, sub) };
     });
     const groups = tocGroups(items);
     // 同一層縮短後撞名的，把括號留回來
@@ -2973,10 +3405,23 @@ ${isPerson ? '' : olderHtml}`;
       renderPersonRel(id, $('#detail-minimap'));
     } else renderOnward(id, $('#detail-minimap'));
     makeTablesSortable($('#detail-content'));
+    // 投資家族：免責先搬到標題下，正文第一個 callout 才會是當天的判讀
+    if (isMarketPage(id)) placeMarketDisclaimer($('#detail-content'));
     enhanceCallout($('#detail-content'));
     if (id === 'enterprise-tool-tracker' && item.enterpriseTracker) enhanceEnterprisePage($('#detail-content'), item.enterpriseTracker);
     if (item.vulnCheck) enhanceVulnCheck($('#detail-content'), item.vulnCheck);
     tagLeadItems(id, $('#detail-content .detail__body'));
+    const bodyEl = $('#detail-content .detail__body');
+    const entries = enhanceEntries(bodyEl);
+    if (ENTRY_HEAD_PAGES.has(id)) splitEntryHeads([...bodyEl.querySelectorAll('h4')]);
+    else splitEntryHeads(entries);
+    monthEntryLists(id, bodyEl, entries);
+    if (isMarketPage(id)) enhanceJudgements(bodyEl);
+    if (item.marketSettled) enhanceLedger(bodyEl, item.marketSettled);
+    if (id === 'claude-code-known-issues') enhanceIssuePage(bodyEl);
+    if (id === 'claude-code-releases') enhanceReleasesPage(bodyEl, item.ccChannels);
+    if (id === 'official-community-gap') enhanceGapPage(id, bodyEl);
+    if (isPerson) enhancePersonAffects(bodyEl, item.affects);
     if (id === 'community-tech-tools') injectToolsInsights($('#detail-content'));
     if (id === 'market-signals') enhanceMarketPage($('#detail-content'), hasMarketBoard ? item.marketEvents : []);
     if (hasRadarBoard) enhanceRadarPage($('#detail-content'), item.radarFeatures, item.radarPicks);
@@ -3217,18 +3662,13 @@ ${isPerson ? '' : olderHtml}`;
 </section>`;
   }
 
-  // 最新判讀：第一則全文攤開，其餘收成標題＋方向，點了才展開
+  // 最新判讀：第一則全文攤開，其餘收成標題，點了才展開（方向不先講，排在六問之後）
   function renderMarketLatest(list) {
-    const dirOf = md => { const m = (md.split('\n')[0] || '').match(/(正面|負面|兩面|未定)/); return m ? m[1] : ''; };
-    const dirCls = d => d === '正面' ? 'up' : d === '負面' ? 'down' : d === '兩面' ? 'mix' : 'tbd';
     const items = list.map((e, i) => {
-      const dir = dirOf(e.markdown);
-      const tag = dir ? `<span class="mcard__dir mcard__dir--${dirCls(dir)}">${marketDirIcon(dir)}${dir}</span>` : '';
       return `<details class="mlatest__item"${i === 0 ? ' open' : ''}>
 <summary class="mlatest__sum">
   <span class="mlatest__date">${esc(e.date.slice(5))}</span>
   <span class="mlatest__title">${esc(e.title)}</span>
-  ${tag}
 </summary>
 <div class="mlatest__body">${renderMarkdownBody(e.markdown)}
 <p class="mlatest__from">這則住在 <a class="wikilink" href="${esc(routeHash({ view: 'page', id: e.page }))}">${esc(e.pageName)}</a>，同一頁還有更早的判讀。</p></div>
@@ -3268,7 +3708,7 @@ ${items}
 </section>`;
   }
 
-  // 渲染後接線：時間軸點選、正文事件表收起、「買得到的標的」三張表改成卡片＋方向篩選
+  // 渲染後接線：時間軸點選、正文事件表收起、「買得到的標的」三張表改成卡片（不給方向篩選：那是選股器的操作）
   function enhanceMarketPage(root, events) {
     if (!root) return;
     const body = root.querySelector('.detail__body');
@@ -3288,21 +3728,13 @@ ${items}
     function gotoCard(ticker) {
       const card = root.querySelector(`.mcard[data-ticker="${CSS.escape(ticker)}"]`) || root.querySelector('#mcard-ant');
       if (!card) return;
-      const bar = root.querySelector('.mcards__filter');
-      if (card.hidden && bar) bar.querySelector('[data-mdir=""]').click();
       card.scrollIntoView({ behavior: 'smooth', block: 'center' });
       card.classList.add('mcard--flash');
       setTimeout(() => card.classList.remove('mcard--flash'), 1800);
     }
-    // 最新判讀裡的「一課」：連同後面的條列包成一塊，讓「這則學什麼」一眼找得到
+    // 最新判讀：同一張六問卡（出處那行留在最後）
     root.querySelectorAll('.mlatest__body').forEach(b => {
-      const p = [...b.querySelectorAll(':scope > p')].find(x => /^一課/.test(x.textContent.trim()));
-      if (!p) return;
-      const box = document.createElement('div');
-      box.className = 'mlatest__lesson';
-      p.before(box);
-      let el = p;
-      while (el && !el.classList.contains('mlatest__from')) { const next = el.nextElementSibling; box.appendChild(el); el = next; }
+      enhanceJudgement([...b.children].filter(el => !el.classList.contains('mlatest__from')));
     });
     if (board) {
       board.addEventListener('click', e => {
@@ -3367,7 +3799,6 @@ ${items}
     events.forEach((ev, i) => (ev.tickers || []).forEach(tk => (byTicker[tk] = byTicker[tk] || []).push(i)));
     const evLinks = tk => (byTicker[tk] || []).map(i =>
       `<button type="button" class="mcard__ev" data-mev="${i}">${esc(events[i].when.replace(/^約\s*/, '約 '))}　${esc(events[i].title)}</button>`).join('');
-    const counts = {};
     const grids = [];
     els.filter(el => el.tagName === 'TABLE').forEach(tbl => {
       const rows = [...tbl.querySelectorAll('tbody tr')].filter(tr => tr.children.length === 4);
@@ -3382,21 +3813,19 @@ ${items}
         const ticker = m ? m[2] : '';
         const dm = c2.textContent.match(/(正面|負面|兩面|未定)/);
         const dir = dm ? dm[1] : '未定';
-        counts[dir] = (counts[dir] || 0) + 1;
         // 方向格：「⚖️ 兩面，說明…」→ 記號與方向詞改由標籤呈現，留下說明
         const note = c2.innerHTML.replace(/^[^正負兩未]*(正面|負面|兩面|未定)[，,、；;：:\s]*/, '');
         const card = document.createElement('article');
         card.className = 'mcard';
-        card.dataset.dir = dir;
         if (ticker) card.dataset.ticker = ticker;
         card.innerHTML = `<header class="mcard__head">
   <span class="mcard__ticker">${esc(ticker || name)}</span>
   ${ticker ? `<span class="mcard__name">${esc(name)}</span>` : ''}
-  <span class="mcard__dir mcard__dir--${dir === '正面' ? 'up' : dir === '負面' ? 'down' : dir === '兩面' ? 'mix' : 'tbd'}">${marketDirIcon(dir)}${dir}</span>
 </header>
 <div class="mcard__body">
   <p class="mcard__row"><span class="mcard__k">關係</span><span class="mcard__v">${c1.innerHTML}</span></p>
   ${note.trim() ? `<p class="mcard__row"><span class="mcard__k">現在</span><span class="mcard__v">${note}</span></p>` : ''}
+  <p class="mcard__row"><span class="mcard__k">方向</span><span class="mdir">${marketDirIcon(dir)}${dir}</span></p>
   <p class="mcard__row"><span class="mcard__k">接著看</span><span class="mcard__v">${c3.innerHTML}</span></p>
 </div>
 ${ticker && byTicker[ticker] ? `<div class="mcard__evs"><span class="mcard__k">相關事件</span>${evLinks(ticker)}</div>` : ''}
@@ -3411,32 +3840,6 @@ ${ticker && byTicker[ticker] ? `<div class="mcard__evs"><span class="mcard__k">�
     // ANT 本體區塊：給錨點，讓時間軸的「ANT」跳得到
     const antH3 = els.find(el => el.tagName === 'H3' && /ANT/.test(el.textContent));
     if (antH3) { antH3.id = antH3.id || 'mcard-ant'; if (antH3.id !== 'mcard-ant') antH3.insertAdjacentHTML('beforebegin', '<span id="mcard-ant"></span>'); }
-
-    // 方向篩選列（沿用 .domain-chips 的分頁樣式），放在第一組卡片所屬的 h3 之前
-    const total = grids.reduce((n, g) => n + g.children.length, 0);
-    const bar = document.createElement('div');
-    bar.className = 'domain-chips mcards__filter';
-    bar.setAttribute('role', 'group');
-    bar.setAttribute('aria-label', '依現在方向篩選標的');
-    bar.innerHTML = `<button type="button" class="domain-chip domain-chip--active" data-mdir="">全部 ${total}</button>` +
-      ['正面', '兩面', '負面', '未定'].filter(d => counts[d]).map(d =>
-        `<button type="button" class="domain-chip" data-mdir="${d}">${marketDirIcon(d)}${d} ${counts[d]}</button>`).join('');
-    let firstH3 = grids[0].previousElementSibling;
-    while (firstH3 && firstH3.tagName !== 'H3') firstH3 = firstH3.previousElementSibling;
-    (firstH3 || grids[0]).before(bar);
-    bar.addEventListener('click', e => {
-      const chip = e.target.closest('.domain-chip');
-      if (!chip) return;
-      const dir = chip.dataset.mdir;
-      bar.querySelectorAll('.domain-chip').forEach(c => c.classList.toggle('domain-chip--active', c === chip));
-      grids.forEach(g => {
-        let shown = 0;
-        [...g.querySelectorAll('.mcard')].forEach(c => { c.hidden = !!dir && c.dataset.dir !== dir; if (!c.hidden) shown++; });
-        let empty = g.querySelector('.mcards__empty');
-        if (!shown && !empty) { empty = document.createElement('p'); empty.className = 'mcards__empty'; empty.textContent = '這一組沒有符合的標的'; g.appendChild(empty); }
-        if (empty) empty.hidden = shown > 0;
-      });
-    });
 
     // 卡片：長文預設收三行，「展開」才全開；相關事件點了回頁頂時間軸
     grids.forEach(g => {
@@ -4274,7 +4677,7 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     const rows = Array.from(table.querySelectorAll('tbody tr'));
     if (!rows.length) return;
 
-    let active = 0, cooling = 0, inactive = 0;
+    let inactive = 0;
     let adopted = 0, niche = 0, watching = 0;
     const typeCount = {};
 
@@ -4295,40 +4698,21 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     const topTypes = Object.entries(typeCount).sort((a, b) => b[1] - a[1]).slice(0, 6);
     const filterBtns = [
       { key: 'all',      label: `全部 ${total}` },
-      { key: 'adopted',  label: `✅ 廣泛採用 ${adopted}` },
-      { key: 'niche',    label: `⚡ 小圈子 ${niche}` },
-      { key: 'watching', label: `⏳ 觀望 ${watching}` },
-      { key: 'skeptical',label: `⚠️ 存疑 ${inactive}` },
-    ];
-    topTypes.forEach(([t]) => filterBtns.push({ key: t, label: t }));
+      { key: 'adopted',  label: `廣泛採用 ${adopted}`, n: adopted },
+      { key: 'niche',    label: `小圈子 ${niche}`, n: niche },
+      { key: 'watching', label: `觀望 ${watching}`, n: watching },
+      { key: 'skeptical',label: `存疑 ${inactive}`, n: inactive },
+    ].filter(f => f.n !== 0);   // 筆數 0 的鈕點了只會得到空表
+    topTypes.forEach(([t]) => filterBtns.push({ key: t, label: `${t} ${typeCount[t]}` }));
 
     const panel = document.createElement('div');
     panel.className = 'tools-insights';
     panel.innerHTML = `
-<div class="tools-insights__title">工具概覽</div>
-<div class="tools-insights__stats">
-  <div class="tools-insights__stat">
-    <span class="tools-insights__num">${total}</span>
-    <span class="tools-insights__label">收錄工具</span>
-  </div>
-  <div class="tools-insights__divider"></div>
-  <div class="tools-insights__stat">
-    <span class="tools-insights__adopt">✅ 廣泛採用 <b>${adopted}</b></span>
-    <span class="tools-insights__adopt">⚡ 小圈子 <b>${niche}</b></span>
-    <span class="tools-insights__adopt">⏳ 觀望 <b>${watching}</b></span>
-    <span class="tools-insights__adopt">⚠️ 存疑 <b>${inactive}</b></span>
-  </div>
-</div>
 <div class="tools-insights__filter-bar">
   ${filterBtns.map(f => `<button class="tools-insights__filter-btn${f.key === 'all' ? ' is-active' : ''}" data-filter="${esc(f.key)}" onclick="_setToolsFilter('${f.key.replace(/'/g, "\\'")}')">${esc(f.label)}</button>`).join('')}
 </div>`;
-    // 手機：工具概覽放在頁頂 callout 之後，讓今日結論先上第一屏；桌機照舊放正文之前
-    const callout = body.querySelector(':scope > blockquote');
-    if (callout && window.matchMedia && window.matchMedia('(max-width: 640px)').matches) {
-      callout.insertAdjacentElement('afterend', panel);
-    } else {
-      body.insertAdjacentElement('beforebegin', panel);
-    }
+    // 緊貼它要篩的那張表（表格本身不包容器，見 markScrollTables）
+    table.before(panel);
     _toolsFilterActive = 'all';
 
     // Auto-sort by adoption (col 2) descending on load: ✅ → ⚡ → ⏳ → ⚠️
@@ -4543,6 +4927,7 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
     // marked.js config
     if (typeof marked !== 'undefined') {
       marked.setOptions({ breaks: true, gfm: true });
+      marked.use({ tokenizer: { url: bareUrlToken } });
     }
 
     // render today on load
@@ -5295,6 +5680,19 @@ ${more > 0 ? `<button type="button" class="wgo__more" aria-expanded="false" data
   const ppIsPerson = n => !!n && Object.prototype.hasOwnProperty.call(n, 'anthropicRel') && !n.parent;
 
   // 標頭：名字下方三欄（身分／與 Anthropic／職能）＋一句為何追蹤；任一欄 null 就不顯示該欄
+  // 頁頂動態之後的「他牽動哪些事」：資料＝本頁「相關議題」段（build_web.py parse_person_affects）
+  function personAffectsHtml(list) {
+    const row = a => `<li><span class="paff__n">${a.links.map(l =>
+      `<a href="${esc(routeHash(l.anchor ? { view: 'page', id: l.id, anchor: l.anchor } : { view: 'page', id: l.id }))}">${esc(l.name)}</a>`).join('、')}</span>${a.why ? `<span class="paff__w">${esc(a.why)}</span>` : ''}</li>`;
+    return `<section class="paff" aria-label="牽動哪些事"><div class="wkids__h">牽動哪些事<small>${list.length} 件，點進去看那件事</small></div><ul>${list.map(row).join('')}</ul></section>`;
+  }
+  function enhancePersonAffects(body, list) {
+    if (!body || !(list || []).length) return;
+    const callout = body.querySelector(':scope > blockquote');
+    if (callout) callout.insertAdjacentHTML('afterend', personAffectsHtml(list));
+    else body.insertAdjacentHTML('afterbegin', personAffectsHtml(list));
+  }
+
   function personHeadHtml(item) {
     const rows = [];
     if (item.identity) {

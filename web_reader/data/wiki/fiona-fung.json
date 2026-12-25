@@ -20,5 +20,27 @@
   "func": "工程產品",
   "why": "談 Claude Code 如何改變工程師工作型態的具名發言人",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "claude-code",
+          "pageType": "entity",
+          "name": "Claude Code"
+        }
+      ],
+      "why": "Claude Code 工程工具"
+    },
+    {
+      "links": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic",
+          "name": "社群技術討論趨勢"
+        }
+      ],
+      "why": "社群關於 AI 編碼工具協作影響的討論"
+    }
+  ]
 }

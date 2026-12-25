@@ -20,5 +20,21 @@
   "func": "經營者",
   "why": "Anthropic 董事會成員；公開看好 AI 解決藥物研發「生物學延遲」",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-19",
+    "text": "Fierce Biotech 報導公開表示看好用 AI 解決 Novartis 藥物研發的「生物學延遲」問題"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "Anthropic 宣布自行開發藥物的商業策略；本則為 Anthropic 董事會成員對 AI 於藥物研發應用的公開表態"
+    }
+  ]
 }

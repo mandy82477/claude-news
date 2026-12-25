@@ -20,5 +20,21 @@
   "func": "研究者",
   "why": "涉入多起數學證明可信度爭議；2026-12-16 遭部落格公開連署呼籲數學界「譴責」其行為",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-20",
+    "text": "公開為「異常」行為道歉：Business Insider：為先前混亂的 Lean 證明貼文道歉，稱一半是自己的問題、一半是 Claude 在他整理證明時打斷了流程"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "claude-research-results",
+          "pageType": "topic",
+          "name": "Claude 原創科研成果與驗證狀態"
+        }
+      ],
+      "why": "Claude 數學／科學研究成果彙整頁，本人所涉數學證明與紀錄聲稱的完整技術脈絡與懸置查證均在此頁"
+    }
+  ]
 }

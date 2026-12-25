@@ -20,5 +20,31 @@
   "func": "工程產品",
   "why": "近期由 Google 轉職加入 Anthropic 負責 Claude Code；此前在 Google 任職逾 14 年",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-03",
+    "text": "加入 Anthropic 已確認：Addy Osmani 現為 Anthropic Member of Technical Staff，負責 Claude Code；此前在 Google 任職超過 14 年，近期職位為 Google Cloud AI 總監，帶領 Cloud AI Developer Experienc"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "community-skills",
+          "pageType": "topic",
+          "name": "社群做法：Skills 怎麼寫"
+        }
+      ],
+      "why": "agent-skills：AI coding agent 生產級工程技能集合作者"
+    },
+    {
+      "links": [
+        {
+          "id": "community-guardrails",
+          "pageType": "topic",
+          "name": "社群做法：規則強制、審查與安全"
+        }
+      ],
+      "why": "Claude Code 團隊 code review 作法擴散討論中被引用"
+    }
+  ]
 }

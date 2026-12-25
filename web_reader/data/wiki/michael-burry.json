@@ -20,5 +20,31 @@
   "func": "投資人",
   "why": "公開評論 AI 公司高層呼籲減速的動機",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-06",
+    "text": "示警修訂版 S-1，不參與 IPO 認購"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-ipo",
+          "pageType": "topic",
+          "name": "Anthropic 上市與財報"
+        }
+      ],
+      "why": "Anthropic 上市與財報揭露主線，本次 S-1 批評與不認購表態的完整財務脈絡"
+    },
+    {
+      "links": [
+        {
+          "id": "recursive-self-improvement",
+          "pageType": "topic",
+          "name": "AI 遞歸自我改進與全球暫停呼籲"
+        }
+      ],
+      "why": "AI 遞歸自我改進與全球暫停呼籲，本則批評所加入的反彈聲浪脈絡"
+    }
+  ]
 }

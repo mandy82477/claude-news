@@ -20,5 +20,21 @@
   "func": "研究者",
   "why": "2026-12-19 公開辭職並警告 AI 發展步調，措辭近似「核災等級」，為該實驗室本月第二起同類辭職",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-22",
+    "text": "辭職警告 AI 發展步調，身分 12-20/21 經多家媒體點名確認"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "ai-talent-flow",
+          "pageType": "topic",
+          "name": "AI 實驗室人才流動"
+        }
+      ],
+      "why": "Google DeepMind 人才流動主線，本事件完整時序與其他離職案例對照"
+    }
+  ]
 }

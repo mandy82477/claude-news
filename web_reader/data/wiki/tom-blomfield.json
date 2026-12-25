@@ -20,5 +20,31 @@
   "func": "工程產品",
   "why": "2026-07 自 YC 請假加入 Anthropic compute 團隊",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-09-02",
+    "text": "Business Insider 引述 Blomfield 談 Anthropic 新同事為「hyper-earnest group of meganerds」且「缺乏自我中心」"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "ai-talent-flow",
+          "pageType": "topic",
+          "name": "AI 實驗室人才流動"
+        }
+      ],
+      "why": "Anthropic 延攬資深創業者/高管的人才佈局敘事"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "Anthropic 延攬人事與 compute 布局的商業面紀錄"
+    }
+  ]
 }

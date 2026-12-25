@@ -20,5 +20,21 @@
   "func": "經營者",
   "why": "同業執行長身分公開評論 Anthropic 研究限制政策",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-12-21",
+    "text": "公開批評 Anthropic「沒有好好報答別人教過的東西」"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "claude-research-use-restrictions",
+          "pageType": "topic",
+          "name": "Claude 會擋哪些正當工作、被擋了怎麼辦"
+        }
+      ],
+      "why": "他公開回應的 Anthropic LLM 研究限制政策"
+    }
+  ]
 }

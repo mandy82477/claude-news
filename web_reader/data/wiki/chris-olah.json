@@ -20,5 +20,41 @@
   "func": "研究者",
   "why": "梵蒂岡封論現場代表 Anthropic 發言；可解釋性研究是其安全論述的根基",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-10-10",
+    "text": "拉比轉述：匿名與會者羨慕他「機器無意識」的篤定"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "梵蒂岡路線改變 Anthropic 的倫理定位"
+    },
+    {
+      "links": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic",
+          "name": "社群技術討論趨勢"
+        }
+      ],
+      "why": "Claude 是否可能有意識的社群辯論"
+    },
+    {
+      "links": [
+        {
+          "id": "mythos",
+          "pageType": "entity",
+          "name": "Claude Mythos"
+        }
+      ],
+      "why": "Anthropic 安全研究的延伸"
+    }
+  ]
 }

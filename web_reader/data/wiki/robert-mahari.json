@@ -20,5 +20,21 @@
   "func": "經營者",
   "why": "2026-08 獲任命，主導 Claude 在法律垂直市場的推廣",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-08-08",
+    "text": "Anthropic 任命 Robert Mahari 出任新設立「Claude for Legal」部門負責人，Legal IT Insider、Law.com 同日獨立報導"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-business",
+          "pageType": "topic",
+          "name": "Anthropic 商業健康度"
+        }
+      ],
+      "why": "商業面：Anthropic 進軍法律 AI 垂直市場的策略意義"
+    }
+  ]
 }

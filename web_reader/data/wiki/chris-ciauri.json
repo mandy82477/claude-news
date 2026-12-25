@@ -20,5 +20,41 @@
   "func": "經營者",
   "why": "在首爾記者會公開表態出口管制解禁時程，為 Anthropic 亞太首次發聲",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-06-18",
+    "text": "Ciauri 在首爾記者會稱「非常有信心，數日內模型將重新開放」；美國商務部對 Fable 5／Mythos 的出口管制於 2026-06-30 解除、07-01 恢復存取，方向正確、但距他發言（06-18）是 12 天、不是「數日」，詳見 anthropic-government-policy"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "出口管制攻防紀錄，2026-06-30 解除、07-01 恢復存取"
+    },
+    {
+      "links": [
+        {
+          "id": "fable-5",
+          "pageType": "entity",
+          "name": "Claude Fable 5、5.1 與 5.2"
+        }
+      ],
+      "why": "Fable 5 出口管制與解禁進展"
+    },
+    {
+      "links": [
+        {
+          "id": "mythos",
+          "pageType": "entity",
+          "name": "Claude Mythos"
+        }
+      ],
+      "why": "Mythos 模型管制狀態"
+    }
+  ]
 }

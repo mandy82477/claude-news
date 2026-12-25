@@ -20,5 +20,21 @@
   "func": "經營者",
   "why": "Google DeepMind 策略長離職加入 Anthropic，屬近期人才流動個案的新一筆具名異動",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-17",
+    "text": "離職 Google DeepMind，加入 Anthropic"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "ai-talent-flow",
+          "pageType": "topic",
+          "name": "AI 實驗室人才流動"
+        }
+      ],
+      "why": "AI 實驗室人才流動主題頁，本案為 Google DeepMind → Anthropic 既有格局的新一筆具名異動"
+    }
+  ]
 }

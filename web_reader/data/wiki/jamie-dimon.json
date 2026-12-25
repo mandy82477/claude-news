@@ -20,5 +20,51 @@
   "func": "經營者",
   "why": "多次具名公開評論 Anthropic Mythos AI 的風險，所屬摩根大通亦為 Claude Code 企業客戶",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-10",
+    "text": "Yahoo Finance 報導 Anthropic 規劃 IPO 直播，Dimon 與 Amodei 同列；僅標題可用，其角色未見報導"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "anthropic-ipo",
+          "pageType": "topic",
+          "name": "Anthropic 上市與財報"
+        }
+      ],
+      "why": "Anthropic IPO 進程；11-10 報導 Dimon 與 Amodei 同列直播"
+    },
+    {
+      "links": [
+        {
+          "id": "mythos",
+          "pageType": "entity",
+          "name": "Claude Mythos"
+        }
+      ],
+      "why": "Anthropic 的 Mythos 模型，本人三度公開評論其風險的對象"
+    },
+    {
+      "links": [
+        {
+          "id": "anthropic-government-policy",
+          "pageType": "topic",
+          "name": "Anthropic 政府與軍事政策"
+        }
+      ],
+      "why": "Mythos 出口管制與金融監管機構風險警示的完整政策脈絡"
+    },
+    {
+      "links": [
+        {
+          "id": "enterprise-tool-tracker",
+          "pageType": "topic",
+          "name": "大型企業 AI 編碼工具使用追蹤"
+        }
+      ],
+      "why": "摩根大通同時是 Claude Code 企業客戶（每月 $2,000 支出上限）"
+    }
+  ]
 }

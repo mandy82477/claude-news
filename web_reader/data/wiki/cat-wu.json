@@ -20,5 +20,41 @@
   "func": "工程產品",
   "why": "任內 Claude Code 產品方向（AI 主動性）的公開論述；卸任後轉任 OpenAI，持續追蹤人才流向與對手布局",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-11-27",
+    "text": "36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來，受訪者姓名未載；候選含本人（已轉任 OpenAI）與 Boris Cherny，歸屬尚未釐清（懸置標記見下）"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "claude-code",
+          "pageType": "entity",
+          "name": "Claude Code"
+        }
+      ],
+      "why": "主導的產品"
+    },
+    {
+      "links": [
+        {
+          "id": "managed-agents",
+          "pageType": "entity",
+          "name": "Managed Agents"
+        }
+      ],
+      "why": "proactivity 願景的具體實現"
+    },
+    {
+      "links": [
+        {
+          "id": "community-tech-patterns",
+          "pageType": "topic",
+          "name": "Claude Code 社群工作流模式"
+        }
+      ],
+      "why": "主動性論述對應的社群工具設計哲學"
+    }
+  ]
 }

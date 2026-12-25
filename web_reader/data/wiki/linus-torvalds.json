@@ -20,5 +20,31 @@
   "func": "工程產品",
   "why": "Linux 核心維護者具名使用 Claude Code 開發 kernel 分支",
   "pageRole": "",
-  "identitySource": "page"
+  "identitySource": "page",
+  "personLatest": {
+    "date": "2026-10-20",
+    "text": "Hacker News 轉載 The New Stack 完整報導：這個擱置 18 個月的 page cache 效能瓶頸，10-patch 分支合成測試跑出 23 倍吞吐量提升，但審查發現 race condition；Torvalds 提醒真實環境增益會遠小於測試數字"
+  },
+  "affects": [
+    {
+      "links": [
+        {
+          "id": "claude-code",
+          "pageType": "entity",
+          "name": "Claude Code"
+        }
+      ],
+      "why": "本次具名使用的工具"
+    },
+    {
+      "links": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic",
+          "name": "社群技術討論趨勢"
+        }
+      ],
+      "why": "重量級開源維護者對 AI 貢獻的規範立場：Torvalds 要求貢獻者懂自己送的程式碼，不禁工具"
+    }
+  ]
 }
