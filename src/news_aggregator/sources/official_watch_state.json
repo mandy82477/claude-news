@@ -1998,8 +1998,8 @@
     ]
   },
   "https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans": {
-    "hash": "cb0e97457f7f8bdd1e290a048c5773808eb50d3c82df356bddb260b748d5c03c",
-    "length": 10883,
+    "hash": "5ebf5c9f2520385452fd654c078d610e7d743cf4a9168f46eb8312c8f507e0b4",
+    "length": 10865,
     "segments": [
       "All Collections Pro, Max, and Ultra plans General Manage usage credits for paid Claude plans Manage usage credits for paid Claude plans",
       "Amazon Bedrock",
@@ -2015,6 +2015,7 @@
       "Claude API and Console",
       "Claude Cowork",
       "Claude Desktop",
+      "Claude Fable models on your plan",
       "Claude Mobile apps",
       "Claude for Education",
       "Claude in Chrome",
@@ -2043,7 +2044,6 @@
       "Manage usage credits for paid Claude plans | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude",
       "Manage your usage credits",
       "Monitor usage and costs",
-      "Monthly API credits for Max, Ultra, and Team plans",
       "Monthly spending cap: Set a maximum amount you&#x27;re willing to spend on usage credits each month.",
       "Most paid plans include two usage limits: a session limit that resets every five hours, and a weekly limit that resets once a week. Verified Ultra accounts don&#x27;t have a five-hour limit ( learn more ). Max and Ultra plans also have a separate weekly limit for Fable that resets once a week. Usage credits don’t affect the reset timing of any of these limits.",
       "Navigate to Settings &gt; Usage in your Claude account.",
