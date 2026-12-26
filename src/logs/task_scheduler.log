@@ -2195,3 +2195,10 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-26T03:44:36Z] 2 A 段與 B 段 5a–5o 已完成，下一步 C 段 6a–6l
 [週六 2026/12/26 04:06:32.00] Weekly lint OK - 修 60+ 頁（A 段六記者 32 頁＋B/C 段主編掃描）；5c 逾期待查證 71 筆清零、舊語法盲區 21→0、6l 讀者語言基線 2 頁→0；10 項本機承接；測試綠（1842 案例）／gate 放行（修復迴圈 2 輪）／build 成功（171 wiki 頁）／push 1 次；⚠️ 步驟 8 的 wiki/log.md 完整 lint 紀錄遭 auto mode 攔下未寫入，檢查點 1、2 已含同等回報行
 [cloud daily-news-pipeline-cloud STARTED 2026-12-26T12:07:47Z]
+[週六 2026/12/26 12:07:00.00] === Agent pipeline start (2026-12-26) ===
+[週六 2026/12/26 12:19:45.00] Aggregator OK
+[週六 2026/12/26 12:41:00.00] Wiki ingest OK
+[週六 2026/12/26 12:42:55.00] Building web reader...
+測試全綠 - web build 放行
+[週六 2026/12/26 12:45:00.00] Single push done (news + wiki + web)
+[週六 2026/12/26 12:45:08.00] === Pipeline complete (agent) ===
