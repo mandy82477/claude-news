@@ -253,8 +253,8 @@
     }
   },
   "https://code.claude.com/docs/en/desktop.md": {
-    "hash": "113b57ef0ab79bb066376f8e50fa31dce39c220ac6b139a042780e76e73cc790",
-    "length": 157690,
+    "hash": "aa80cfebbad272afdda64926b4a5790170f64e6a561b24d670e3a28a572af432",
+    "length": 158561,
     "segments": [
       "![Talk to Claude icon: five vertical bars, tallest in the middle](https://mintcdn.com/claude-code/4KnY2PXVwLx7T7zv/images/voice-call-icon.svg?fit=max\\&auto=format\\&n=4KnY2PXVwLx7T7zv\\&q=85\\&s=43f4ee93a8165ece34f8b98e1d32860c)",
       "\"autoVerify\": false,",
@@ -393,6 +393,7 @@
       "#### Use the local environment editor",
       "#### Use, edit, or remove a saved environment",
       "#### View or edit instructions and memory",
+      "#### Where MCP servers start in a worktree session",
       "##### Check a computer for scripts that still run",
       "##### Open the preview at a specific URL",
       "##### When to use `program` vs `runtimeExecutable`",
@@ -787,6 +788,7 @@
       "Connectors are [MCP servers](https://code.claude.com/docs/en/mcp.md) with a graphical setup flow.",
       "Desktop can add servers later. To find their names, look for `mcp_server_name` in [`tool_decision` events](https://code.claude.com/docs/en/monitoring-usage#tool-decision-event). Add a deny rule for each new Desktop server, replacing any space or `.` in its name with `_`.",
       "Desktop can be distributed through enterprise deployment tools:",
+      "Desktop can run several copies of a server from `claude_desktop_config.json` at once, for example one for chat and another for Cowork and the Code tab. If your server uses a fixed port, a lock file, a data file, or background sync, make sure that several copies can run side by side.",
       "Desktop continues the same session rather than a copy, so `claude --resume` in the terminal still finds it afterwards.",
       "Desktop loads its application code and user content from Anthropic CDN hosts.",
       "Dev servers don't get the variables you add to a [saved environment](#create-a-saved-environment) or to `~/.claude/settings.json`.",
@@ -848,6 +850,7 @@
       "If you set `forceLoginMethod` to `\"console\"` in Claude Code's [managed settings](https://code.claude.com/docs/en/managed-settings.md), people can still run local Code tab sessions with a claude.ai account. If you set `forceLoginOrgUUID` there to Console organization IDs only, those sessions don't start, but people can still use Chat with that account. To stop both, move the whole app to a third-party (3P) deployment with Claude Console sign-in.",
       "If you set the `forceLoginMethod` and `forceLoginOrgUUID` keys only in Claude Code's [managed settings](https://code.claude.com/docs/en/managed-settings.md), a developer who already uses a Claude API key or [Claude Console account](https://claude.com/docs/third-party/claude-desktop/claude-api#which-devices-offer-the-claude-api-account-sign-in) in Claude Desktop can keep running Code tab sessions with it.",
       "If you turn a feature off with one of these four keys in a computer's [highest-ranked MDM policy or managed settings file](https://code.claude.com/docs/en/managed-settings.md#how-claude-code-combines-managed-sources), the feature stays off there:",
+      "If you turn on **Worktree**, stdio [MCP servers](https://code.claude.com/docs/en/mcp.md) from `.mcp.json`, `~/.claude.json`, and plugins start in the main checkout. Some of these sessions start them in the worktree instead, such as an SSH session opened on a subfolder of the repository. Each server's `CLAUDE_PROJECT_DIR` variable points at the folder it starts in.",
       "If your [organization default model](https://code.claude.com/docs/en/model-config.md#organization-default-model) overrides user selection, these sessions start on that default when the user can select it, even though your `model` takes precedence in the terminal. To let users choose, also turn off **Always start with the default model and effort level** in [**Organization settings > Models**](https://claude.ai/admin-settings/models) and in each custom role with its own default.",
       "If your organization has [IP allowlisting](https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting) enabled for Claude, route `bridge.claudeusercontent.com` through the same proxy egress as `claude.ai` and `api.anthropic.com`. If you can't route it that way, add the egress address your proxy uses for that host to your organization's IP allowlist, but only when that address is dedicated to your organization: a shared proxy egress range also admits the proxy vendor's other customers.",
       "If your organization sets [`allowManagedPermissionRulesOnly`](https://code.claude.com/docs/en/settings-reference#allowmanagedpermissionrulesonly), ask your administrator to add the rule to managed settings.",
@@ -1001,6 +1004,7 @@
       "To require developers to sign in to Claude Desktop with your claude.ai organization, also deploy `forceLoginOrgUUID` in the Claude Desktop policy (in `HKLM` on Windows), with your organization ID. Unless the policy itself [selects the Claude API](https://claude.com/docs/third-party/claude-desktop/claude-api#choose-an-authentication-approach), Claude Desktop stops using a developer's API key or Console account at the app's next launch.",
       "To restrict which claude.ai organizations can sign in to Claude Desktop, set `forceLoginOrgUUID` in the Claude Desktop policy.",
       "To run Code tab sessions on remote machines instead of on your virtual desktops, [turn off local sessions and distribute SSH connections](https://code.claude.com/docs/en/desktop-ssh-admin.md#turn-off-local-sessions-and-distribute-ssh-connections).",
+      "To run the servers in a worktree, start the session from your terminal with [`claude --worktree`](https://code.claude.com/docs/en/worktrees#start-claude-in-a-worktree).",
       "To see whether a session is connected, check the **Remote Control** switch in the **Environment** card of its [session details panel](#see-session-details).",
       "To see which version of Claude Code a session runs, type `/status` in a local session in the **Code** tab and read the **Claude Code** row, which shows a version such as `2.1.286`.",
       "To see which version of the desktop app you're running, do the following:",
