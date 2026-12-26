@@ -124,6 +124,7 @@
 | [[entities/satya-nadella]] | person | 👤 人物 | active（單一來源） | Microsoft 執行長；2026-11-22 公開承認 VS Code 稱霸十年後六個月內被 Claude Code 搶走存在感（Windows Latest，未附具名或數量佐證） |
 | [[entities/max-tegmark]] | person | 👤 人物 | active（單一來源） | MIT 物理學教授、Future of Life Institute 創辦人；2026-11-24 稱 Anthropic 員工私下談論「奪取世界」（Novara Media，未附具體對話紀錄或第二方證實） |
 | [[entities/neel-nanda]] | person | 👤 人物 | active | Google DeepMind 可解釋性團隊負責人；2026-12-19 辭職並警告 AI 風險堪比「核災」，多家媒體具名確認　↳ 詳見 [[topics/ai-talent-flow]] |
+| [[entities/sholto-douglas]] | person | 👤 人物 | active | Anthropic 員工；2026-12-26 首次證實 Opus 5.6 護欄過嚴，稱是內部生產力單一最大拖累　↳ 詳見 [[topics/claude-research-use-restrictions]] |
 ---
 
 ## Topics（進行中議題）

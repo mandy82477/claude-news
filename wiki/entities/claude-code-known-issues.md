@@ -34,12 +34,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
 **最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-25
+**最後新聞更新：** 2026-12-26
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-25）
-> - **新已知問題**：用 tab 縮排的檔案 Claude 無法正確編輯（issue #11447，65 留言、58 讚）。
-> - **功能請求衝高**：GitLab 整合請求（#12346）累積 176 讚，追平本頁讚數最高功能請求之一。
+> **最新動態**（2026-12-26）
+> - **新已知問題**：VS Code 擴充功能自 2.1.346 版起 Bash 工具結果暴增 3–7 倍，回退 2.1.339 可解（issue #116934）。
+> - **新功能請求**：工作狀態撐過 compaction 與 `/clear`，解長 session「變笨」問題（issue #70555）。
+> - **功能請求衝高**：RTL 排版支援（#38005）衝上 133 讚；Task queue（#33323）互動數同步更新。
 
 ---
 
@@ -158,7 +159,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**呼叫工具前 Claude 原本會輸出的說明文字被靜默吞掉、只留在 thinking 裡，不寫進 session 紀錄檔（GitHub issue #65620，累積 33 則留言、19 個讚，自 v2.1.162 起、與版本更新無關，2026-11-14）**：官方尚未回應。
 - 🔴 **未修復**｜**同一輪先輸出文字再呼叫 AskUserQuestion 時，前面的文字不會顯示（GitHub issue #65662，累積 25 則留言，2026-11-09）**：畫面直接跳到問題對話框，assistant 先前輸出的文字消失；官方尚未回應。
 - 🔴 **未修復**｜**複製貼上功能故障（GitHub issue #66192，累積 32 則留言、39 個讚，2026-11-06）**：官方尚未在 issue 裡說明修復進度或暫時繞過方式。
-- 🔴 **未修復**｜**Fable 5：回覆文字偶被誤顯示為摘要後的 thinking 區塊，該輪看起來無回應（GitHub issue #74558，累積 26 則留言、20 個讚，2026-11-04）**：環境為 Claude Code 2.1.201、`claude-fable-5` 模型；官方尚未說明是哪個機制造成。
+- 🔴 **未修復**｜**Fable 5：回覆文字偶被誤顯示為摘要後的 thinking 區塊，該輪看起來無回應（GitHub issue #74558，累積 34 則留言、31 個讚，首見 2026-11-04，2026-12-26 互動數更新）**：環境為 Claude Code 2.1.201、`claude-fable-5` 模型；官方尚未說明是哪個機制造成。
 - 🔴 **未修復**｜**圖片處理失敗時「Image couldn't be processed」API 錯誤反覆發生，且每次失敗仍計入用量額度（GitHub issue #62466，累積 36 則留言、24 個讚，2026-11-02）**：圖片在後端無法處理時重複觸發同一錯誤而非一次失敗後停止，對話中常貼圖或處理截圖的使用者可能因此多耗用量；官方尚未回應。
 - 🔴 **未修復**｜**Claude Code 被引導不重現他人特定遊戲，使用者回報無害的逆向工程與移植也被拒（2026-10-31）**：Anthropic 證實 Opus 5.5 更新讓 Claude Code 避開「重現他人的特定遊戲」，原創與自有素材仍可做，但開發者回報自家專案被誤擋（[Wccftech](https://wccftech.com/claude-code-game-restrictions-target-clones-but-developers-say-legitimate-projects-are-being-blocked/)）；模型面見 [[entities/opus-5-5]]。
   - **鬆綁一半（2026-11-05，Tom's Hardware）**：使用者提出重現他人遊戲的請求時，Claude Code 改為主動提議做同類型但原創的遊戲；無害逆向工程案例的存取仍未恢復。
@@ -336,8 +337,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔴 **未修復**｜**Cowork 顯示「Failed to start Claude's workspace」，VM service not running，重開機後依然（GitHub issue #27801，73 則留言、42 個讚，快照 2026-11-21）**：Windows 另有多起 Cowork VM 啟動失敗，見下方「平台相容性」組的 Windows 說明；官方尚未回應。
 
-### 🔌 平台相容性（71 條未修復、2 條已修復、2 條查無官方）
+### 🔌 平台相容性（72 條未修復、2 條已修復、2 條查無官方）
 
+- 🔴 **未修復**｜**VS Code 擴充功能自 2.1.346 版起 Bash 工具結果變大 3–7 倍、context 耗更快（GitHub issue #116934，累積 36 則留言、68 個讚，2026-12-26）**：回退 2.1.339 版即可恢復；用該擴充功能跑 Claude Code 的人會多吃 token 成本；官方未回應。
 - 🔴 **未修復**｜**Linux 上套用 apply-seccomp 沙盒機制失敗，無法寫入 `/proc/self/setgroups`（GitHub issue #43454，累積 35 則留言、68 個讚，2026-12-20）**：在 Linux 上開沙盒模式的人會直接撞到，無法啟動；官方尚未回應。
 - 🔴 **未修復**｜**Windows 上用 Git Bash 時，Bash 工具送出指令前會把連續反斜線減半，根因為 MSVCRT 與 MSYS2 命令列編碼不一致（GitHub issue #85856，累積 28 則留言、27 個讚，2026-12-18）**：在 Windows 上靠 Git Bash 跑含反斜線路徑的指令會被靜默改寫；官方尚未回應。
 - 🔴 **未修復**｜**Claude Desktop 在 Windows 上每次啟動皆生成一個 1.8GB Hyper-V 虛擬機，即使只是純聊天也一樣（GitHub issue #29045，累積 31 則留言、81 個讚，2026-12-14）**：只拿 Claude Desktop 聊天、在意開機資源被吃掉的人會直接撞到；官方尚未回應。
@@ -369,7 +371,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Claude Desktop（Windows）視窗永遠置頂（Always on Top）（GitHub issue #87895，累積 30 則留言、88 個讚，2026-09-30）**：使用者回報 Windows 版 Claude Desktop 視窗出現異常「永遠置頂」行為，無法如一般視窗般切換至背景；官方尚未回應。
 - 🔴 **未修復**｜**Windows：app 視窗永遠置頂，無設定可關閉（GitHub issue #89467，累積 40 則留言、77 個讚，2026-10-10）**：與既有 #87895、#85891 同屬置頂問題但為獨立 issue，暫分列；需視窗退到背景者目前無法自行解決；官方尚未回應。
 - 🔴 **未修復**｜**GitHub connector 顯示已連結，Cowork 中未暴露工具（Windows 11，GitHub issue #61682，累積 33 則留言、25 個讚，2026-09-26）**：與「Google Drive connector」同類（#30457，見 MCP 整合分組），亦與 #71542、#32479 現象不同，暫分列；官方尚未回應。
-- 🔴 **未修復**｜**Cowork：Windows 下資料夾功能不支援 UNC 路徑（GitHub issue #45297，累積 31 則留言、32 個讚，2026-09-25）**：與 #76694 同屬 Chat／Cowork 合併後的資料夾功能退化，此則另回報 Windows 上資料夾選擇不支援 UNC（`\\server\share`）路徑格式；官方尚未回應。
+- 🔴 **未修復**｜**Cowork：Windows 下資料夾功能不支援 UNC 路徑（GitHub issue #45297，累積 35 則留言、35 個讚，首見 2026-09-25，2026-12-26 互動數更新）**：與 #76694 同屬 Cowork 資料夾功能退化，此則聚焦 UNC（`\\server\share`）路徑；官方未回應。
 - 🔴 **未修復（官方已識別成因）**｜**Cowork（Windows）Plan9 共用資料夾因 KB5124008 全數掛載失敗（issue #92984，122 則留言、61 讚，2026-11-29 互動數更新）**：移除該 KB 可恢復；Anthropic Status 確認成因為 09-08 Windows 更新，尚未修復；[來源](https://status.claude.com/incidents/r1pqn1kb4hvk)。
 - 🔴 **未修復**｜**Cowork（Windows）09 月累積更新致 device_bash 失效，ARM64／x64 皆受影響（GitHub issue #92958，累積 60 則留言、11 個讚，2026-09-20 首見，2026-11-29 互動數更新）**：與上列 #92984 同源不同現象；五機 A/B 回滾確認，移除對應 KB 可恢復；官方尚未回應。
   - ARM64（KB5124012／28000.2954）、x64（KB5124008／26200.9445）皆受影響；回報者以五台機器 rollback A/B 測試確認。
@@ -400,7 +402,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**VSCode 擴充套件 `ide_selection` 缺失、`ide_opened_file` 回報錯誤（GitHub issue #8451，累積 51 則留言、34 個讚，2026-12-04 更新）**：未正確回報 `ide_selection`，`ide_opened_file` 也回傳錯誤檔案；影響依賴這些欄位的工作流；官方尚未回應。
 - 🔴 **未修復**｜**GitHub Connector 已在 Claude Desktop 連結卻未被識別（GitHub issue #32479，累積 114 則留言、153 個讚，2026-12-19 互動數更新）**：Desktop 完成連結授權後 Claude 仍無法辨識，依賴 GitHub 存取的工作流無法使用；官方尚未回應。
 - 🔴 **未修復**｜**VSCode 擴充套件確認變更時未顯示 Edit 預覽/diff（GitHub issue #8660，累積 57 則留言、95 個讚，首見 2026-07-08，2026-12-22 互動數更新，已持續數月未修復）**：確認變更時 diff 畫面未正確顯示，難以於套用前檢視異動；官方尚未回應。
-- 🔴 **未修復**｜**Claude Desktop/Cowork 缺 RTL（希伯來/阿拉伯文）排版支援（GitHub issue #38005，累積 47 則留言、126 個讚，首見 2026-07-07，2026-11-10 互動數更新，功能請求）**：使用者要求 Claude Desktop 與 Cowork 介面支援 RTL（right-to-left）排版，目前不支援希伯來文、阿拉伯文等 RTL 語言的正確顯示；官方尚未回應。
+- 🔴 **未修復**｜**Claude Desktop/Cowork 缺 RTL（希伯來/阿拉伯文）排版支援（GitHub issue #38005，累積 60 則留言、133 個讚，首見 2026-07-07，2026-12-26 互動數更新，功能請求）**：使用者要求 Claude Desktop 與 Cowork 介面支援 RTL（right-to-left）排版，目前不支援希伯來文、阿拉伯文等 RTL 語言的正確顯示；官方尚未回應。
 - 🔴 **未修復**｜**Windows 11 Pro：缺少 HCS 服務 vfpext 導致 Cowork 無法運作（GitHub issue #74649，累積 88 則留言、7 個讚，2026-12-12 互動數更新）**：與 #29941 同屬 Windows Cowork 啟動障礙但成因不同；官方尚未回應。
 - 🔴 **未修復**｜**Claude Desktop（Windows 11）主視窗持續蓋在其他應用程式最上層，無設定可關閉（issue #85891，124 則留言、292 讚，12-13 更新）**：類似強制「always on top」，影響多視窗工作流程；官方尚未回應。
 - 🔴 **未修復**｜**Cowork VM 在 Windows ARM64（Samsung Galaxy Book4 Edge、Snapdragon）無法啟動（GitHub issue #40198，累積 70 則留言、13 個讚，2026-07-28 首見，2026-12-11 互動數更新）**：使用者回報在搭載 Snapdragon 處理器的 Windows ARM64 裝置（Samsung Galaxy Book4 Edge）上，Cowork VM 無法啟動；顯示 Cowork 對 Windows ARM64 架構的支援尚不完整，留言數持續增加，官方尚未回應。
@@ -482,7 +484,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 證據：[issue #53085](https://github.com/anthropics/claude-code/issues/53085) 於 2026-05-17 標為 #53041 重複並註記「2.1.121 已修復」，[官方 Changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) 2.1.121 亦載修正。
   - 狀態頁通報（2026-04-25 約 50 分鐘，稱自動更新會移回 2.1.119）本輪無法直連，僅見第三方鏡像，不升格為官方原文；「鎖版至 2.1.117」gist 屬社群自建。
 
-### 💡 功能請求（53 條官方還沒做、3 條已做、1 條拒做、1 條查無官方、1 條尚未查官方）
+### 💡 功能請求（54 條官方還沒做、3 條已做、1 條拒做、1 條查無官方、1 條尚未查官方）
 
 這一組不是壞掉的東西，是使用者希望官方加上、官方還沒做的功能，依讚數由多到少排。開頭的 🔴 在這一組的意思是「官方還沒做」，✅ 是「官方已做或已關閉」。想知道社群有沒有替代做法，見 [[topics/official-community-gap]]。
 
@@ -531,7 +533,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**功能請求：開放 Claude 直接寫入／更新專案檔案的權限模式（GitHub issue #16550，累積 39 則留言、82 個讚，2026-10-11 互動數更新）**：使用者呼籲提供讓 Claude 可直接寫入或更新專案檔案的權限模式，而非只能建議內容讓使用者手動貼上；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**功能請求：無障礙——描述動作耗時的用詞（turn duration verbs）應可自訂（GitHub issue #24968，累積 25 則留言、72 個讚，2026-10-24）**：螢幕報讀使用者盼播報耗時用詞可自訂；與 `--screen-reader` 請求（#11002）同屬無障礙缺口，暫分列；官方未回應。
 - 🔴 **未修復**｜**功能請求：新增使用者中斷（interrupt）時可觸發的 hook（GitHub issue #9516，累積 30 則留言、69 個讚，首見 2026-10-01，2026-11-08 互動數更新）**：目前 hook 系統未提供使用者主動中斷執行時的觸發點；官方尚未回應或排入路線圖。
-- 🔴 **未修復**｜**功能請求：Task queue——排入多個提示依序或平行執行（issue #33323，34 留言、65 讚，2026-11-03）**：複雜專案常已知接下來 3–5 件待辦，卻無法排入佇列執行；與既有「訊息佇列模式」（#50246）訴求不同（批次排程而非不中斷），暫分列；官方未回應。
+- 🔴 **未修復**｜**功能請求：Task queue——排入多個提示依序或平行執行（issue #33323，36 留言、70 讚，首見 2026-11-03，2026-12-26 互動數更新）**：複雜專案常已知接下來 3–5 件待辦，卻無法排入佇列執行；與既有「訊息佇列模式」（#50246）訴求不同（批次排程而非不中斷），暫分列；官方未回應。
 - 🔴 **未修復**｜**功能請求：Claude Code 設定可跨裝置同步，而非只存在本機 `~/.claude/`（GitHub issue #22648，累積 29 則留言、62 個讚，2026-12-13 互動數更新）**：多機作業者須手動同步設定檔；與 #7075、#25739 同屬延續性缺口但聚焦設定檔，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：Ctrl+Enter 換行快捷鍵與一般應用程式慣例衝突，應可自訂（GitHub issue #5064，累積 33 則留言、58 個讚，2026-10-08）**：使用者反映 Ctrl+Enter 用於換行與多數應用程式慣例衝突，呼籲新增可自訂快捷鍵設定；官方尚未回應或提供設定選項。
 - 🔴 **未修復**｜**功能請求：原生支援可切換的 Claude Code「profile」，隔離記憶、指令、hook 與設定（GitHub issue #7075，累積 32 則留言、58 個讚，2026-10-08）**：生態系框架各帶自己的 context／subagent 庫，混用易衝突，呼籲官方原生支援；官方尚未回應或排入路線圖。
@@ -555,6 +557,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 備註：與既有跨 session 持久記憶（⛔ #14227）同屬記憶延續性缺口，但聚焦多人共享而非單人跨 session，暫分列。
 - ⛔ **官方拒修**（NOT_PLANNED，2026-05-25）｜**功能請求：跨 session 持久記憶（GitHub issue #14227，累積 34 則留言、11 個讚，2026-08-09）**：使用者反映 Claude Code 每次啟動皆從零開始，缺乏跨 session 記憶；與跨 compaction 記憶訴求（issue #34556）、彙整提案 #47023 同屬記憶延續性缺口；官方標記 NOT_PLANNED 不排入路線圖。
 - 🔴 **未修復**｜**功能請求：跨 compaction 持久記憶（已自建 59 次 compaction 替代方案）（GitHub issue #34556，累積 114 則留言、6 個讚，首見 2026-07-25，2026-10-12 更新）**：每次壓縮遺失未外部保存內容；同屬記憶延續性缺口，見 [[topics/official-community-gap]]；官方未回應。
+- 🔴 **未修復**｜**功能請求：工作狀態撐過 compaction 與 `/clear`（GitHub issue #70555，累積 30 則留言，2026-12-25）**：長 session 到後面會「變笨」、不斷重新推導；與跨 compaction 記憶（#34556）同屬延續性缺口，聚焦當下工作狀態，暫分列；官方未回應。
 - 🔴 **未修復**｜**功能請求：`MEMORY.md` 自動記憶壓縮提醒門檻應可設定（GitHub issue #91188，累積 60 則留言，2026-09-08 首見，2026-10-30 互動數更新）**：使用者呼籲將壓縮提醒門檻改為可設定（或至少可個別關閉），現行為寫死固定值；與既有 auto-memory 成熟度缺口（#63903、#82056）同屬不同面向，暫分列；官方尚未回應。
 - ❓ **待查證**（標 2026-12-19｜查 76727、共用工作樹｜複 2027-01-02）｜**功能請求：同一 repo 共用工作樹下，多個 session 缺乏跨 session 協調機制（issue #76727，28 留言，2026-12-14）**：同時開多個 session 的人只能自行避免互相覆蓋；官方是否已回應待查證。
   - 與跨機器多 agent 協作（#28300）、已修復的跨 session 傳訊（#24798）同屬多 session 協調缺口，但聚焦同機共享工作樹，暫分列。

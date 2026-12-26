@@ -11189,3 +11189,16 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - 5c 三筆保留 ❓ 待本機核對（`anthropic-ipo:169` S-1 原文、`market-signals-compute:129` Lambda 新增金額與期限、`market-signals-ipo:144` 三大評等機構等級）：雲端連不上 sec.gov 與評等機構官網
   - 招股書承諾總額口徑待核：搜尋摘要稱約 9,009 億美元，wiki 現用 8,950 億（11-02 修訂版 S-1），版本差異需本機對 S-1 原文
   - `entities/claude-code-known-issues` 有 6 條 🔴 逾 90 天待搬（`check_known_issues_stale.py`，皆仍在 7 天寬限內）；另 Office Party 缺陷是否在該頁「安全與隱私」補一行指回 `topics/ai-agent-safety-product-vulns#2026-11`，由功能記者下輪判定
+
+## 2026-12-26 Ingest
+
+- 來源日報：[[news/2026-12-26]]
+- 更新頁面：entities/claude-code-known-issues.md、entities/claude-code.md、entities/pricing-incidents.md、entities/pricing.md、topics/ai-talent-flow.md、entities/opus-5-6.md、topics/model-task-leaderboard.md、topics/community-tech-discussions.md
+- 新增頁面：entities/sholto-douglas.md
+- 摘要：Anthropic 員工 Sholto Douglas 首次具名證實 Opus 5.6 護欄過度觸發、點名蛋白質突變 SFT 資料遭靜默刪除一案；另有 Max 方案配額重置爭議與 VS Code 擴充功能 context 暴增 bug 兩則風險提醒進日報聚焦
+- 呈現品質：全部通過
+- 品質備註：（無）
+- 分類回退：1 筆（模型記者：#74558 Fable 5 bug → 應屬功能，已確認原輪功能記者同批已處理，未追加派工）
+- 轉知：1 筆 H-7b4ed8（商業 → 人物：吳永輝離開 ByteDance 是否達建頁門檻，待下輪人物記者判斷）
+- 安全政策記者本輪無頁面異動：4 則條目（Gizmodo／The Decoder／Wccftech／TIKR Musk）皆「可讀內文：無（只有標題）」，依機械閘（ENFORCE_FROM=2026-12-24）不寫入，與 12-24、12-25 既有先例一致
+- 分類複核：排除 1 則（Three.js 耶誕故事動畫，與 Claude/Anthropic 無關），複核記者確認維持排除

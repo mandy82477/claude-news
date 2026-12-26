@@ -31,10 +31,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **開始日期：** 2026-06-21
 **最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-21
+**最後新聞更新：** 2026-12-26
 
-> **最新動態**（2026-12-21）
-> Google DeepMind 可解釋性負責人 Neel Nanda 辭職警告「AI 核災」風險；姓名由 Times of India、American Bazaar 確認，去向未見報導。
+> **最新動態**（2026-12-26）
+> 前 Google／DeepMind AI 負責人吳永輝離開 ByteDance，恰逢該公司新任 CEO 接手種子部門數週後；去向未見報導。
 
 ## 摘要
 
@@ -62,6 +62,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **Vesoma**（慕尼黑人形機器人新創，非 Anthropic 生態） | 人才承接方 | 60 人團隊由前 DeepMind AI 主管領軍，走出隱身模式（09-24，Dealroom；只有標題，內文未取得，可信度低）| ℹ️ 人形機器人賽道人才強化；主管姓名、具體職稱與離職時間均未見報導 |
 | **AMD**（非 Google／Anthropic／OpenAI 生態） | 人才與技術承接方 | 以約 82 億美元收購 [[entities/fei-fei-li\|Fei-Fei Li]] 創立的 World Labs，Fei-Fei Li 出任 AMD 首席科學家（09-29）| ℹ️ 空間智慧／世界模型技術與頂尖學界人才同步併入 AMD；與既有 Google／Anthropic／OpenAI 人才戰無直接關聯，交易細節與整合規劃未見報導 |
 | **Discovery Loop**（Jeff Dean 等前 Google AI 研究員創辦，非 Google／Anthropic 生態） | 人才承接方 | 完成 12 億美元種子輪募資（Yahoo Finance，12-02），延續 08-05／08-06 創辦記錄 | ℹ️ 種子輪規模罕見龐大，驗證出走團隊的市場信心；具體投資人與估值未見報導 |
+| **ByteDance**（非 Google／Anthropic／OpenAI 生態） | 人才流失方 | 前 Google／DeepMind AI 負責人吳永輝（Wu Yonghui）離職，恰逢新任 CEO 接手種子部門數週後（12-25，The News International）| ℹ️ 與 Google／Anthropic 人才戰無直接關聯，去向與離職原因均未見報導 |
 | **Curium**（Princeton、Sierra 與 DeepMind 校友創辦，非 Google／Anthropic 生態） | 人才承接方 | 脫離隱身模式，募得 900 萬美元種子輪（Analytics India Magazine，12-10），報導僅標題層級 | ℹ️ 延續人才出走創業潮型態；DeepMind 校友占一席，具體人物與股權未見報導 |
 
 **對各公司的影響細節**
@@ -91,6 +92,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-25
+- **前 Google／DeepMind AI 負責人吳永輝（Wu Yonghui）離開 ByteDance**：The News International 報導，恰逢該公司新任 CEO 接手種子部門數週後；去向與離職原因均未見報導（僅標題）。
 
 #### 2026-12-21
 - **The SOFX Report 確認辭職警告「AI 核災」的 Google DeepMind 工程師職稱為可解釋性團隊負責人**：與 12-20 Times of India、American Bazaar 報導同一人即 Neel Nanda，僅標題可用，論點細節未見。

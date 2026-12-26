@@ -32,8 +32,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **新鮮度豁免：** 本頁吃外部榜單而非新聞，週更規則明文不動「最後新聞更新」，以天數判停滯對它恆為真
 **開始日期：** 2026-08-05
 **最後更新：** 2026-12-26
-**最後新聞更新：** 2026-08-05
+**最後新聞更新：** 2026-12-26
 **蒐集邊界：** 每週抓一次 12 個公開榜單與一個綜合指數的前三名，不是即時數字；抓不到的榜會在該工作的小節寫明。只排**模型**，Codex CLI、OpenCode 這類工具不在榜上。別人做的頭對頭評測只有日報收到、且查證過的才寫進「綜合指數與頭對頭」，所以那一節一定不完整。
+
+> **今日更新**（2026-12-26）
+> Opus 5.6 對 Fable 5.2 的成本比較文章（12-21 發表）今天在 Hacker News 重新引起 86 分討論：指數 65 對 62、每任務成本不到 Fable 5.2 的一半、Terminal-Bench 4.1 拿下 73% 新高分。「綜合指數與頭對頭」表已補上討論熱度與查證日。
 
 > **本週快照重點**（2026-12-24）
 > 綜合指數前兩名都是 Claude：Opus 5.6 是 65 分、Fable 5.2 是 62 分，GPT-6.3 Astra 61 分排第三。影片榜第一名換成 Kling 4.5 Preview。圖、影片、語音、音樂六榜與文件解析榜上都沒有 Claude 家的模型；做網頁、寫作聊天兩榜這次抓不到，仍是 12-18 的數字。
@@ -246,12 +249,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 比什麼 | 現在的數字 | 來源（查證日）|
 |---|---|---|
 | 綜合指數誰第一 | Claude Opus 5.6 上線即登上 Artificial Analysis Intelligence Index 第一名（65 分）| [Artificial Analysis](https://artificialanalysis.ai/models/claude-opus-5-6)（2026-12-21 報導，[[news/2026-12-22]]）|
+| Opus 5.6 對 Fable 5.2（成本）| 指數 65 對 62（+3 分，比自家前代 Opus 5.5 高 10 分）；每任務成本不到 Fable 5.2 的一半；Terminal-Bench 4.1 73%（新高）| [Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)（2026-12-21 發表，HN 2026-12-26 再起討論）|
 | GPT-6.3 Astra 對 Fable 5.2 | 指數 64 對 65；每任務 $6.13 對 $26.54；幻覺率 64% 對 59% | [Artificial Analysis](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)（2026-12-20 查證）|
 | Copilot Fusion Max 對 Claude Code＋Opus 5.5 Max | 編碼 agent 指數 60 對 62；每任務約 $5.59 對 $11.42 | [Artificial Analysis](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)（2026-12-20 查證）|
 
 **表下細節**
 
 - **綜合指數誰第一**：同一測試量到 Opus 5.6 每個任務平均輸出 19.9 萬 token，是該站中位數（5.95 萬）的 3 倍多，分數高、也比較耗 token。
+- **Opus 5.6 對 Fable 5.2（成本）**：同一篇文章稱 Opus 5.6 每任務成本不到 Fable 5.2 的一半，Terminal-Bench 4.1 拿下 73% 的新高分；該文 2026-12-21 發表，2026-12-26 在 Hacker News 重新引起 86 分討論（[Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)）。
 - **12-24 的榜頁（v5.1）**：Opus 5.6 是 65 分、Fable 5.2 是 62 分、GPT-6.3 Astra 是 61 分，和表中 12-20 查到的 65 對 64 不同；表中數字出自較早的文章，本站未查證是否為舊版指數。
 - **兩個 65 分**：Fable 5.2 在 2026-11-09 發布時也是 65 分、當時為該站最高；該站註明 2026-12-18 有新版指數（v5.1），兩個 65 分是否出自同一版，本站未查證。
 - **GPT-6.3 Astra 對 Fable 5.2**：兩者牌價同為 $8／$40，每任務花費的差距來自用量而非單價（推論）；OpenAI 自報「成本十分之一」測的是不同測試。同一評測中 Gemini 4 Neon 為 62 分。

@@ -34,10 +34,10 @@ Anthropic 次旗艦模型最新世代，2026-12-21 發布，改進幅度優於 O
 **別名：** claude-opus-5-6
 **首次出現：** 2026-12-22（本站收錄；官方發布日 2026-12-21）
 **最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-24
+**最後新聞更新：** 2026-12-26
 
-> **語氣爭議**（2026-12-24）
-> 獨立開發者複測「最高高在上模型」Elo 排名，Opus 5.6 比前代 Opus 5.5 更居高臨下，非官方量表。
+> **護欄過度觸發拖累生產力（官方員工證實）**（2026-12-26）
+> Anthropic 員工 Sholto Douglas 稱 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素，尚未修復；案例見 [[topics/claude-research-use-restrictions]]。
 
 ---
 
@@ -168,6 +168,7 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 
 ## 爭議
 
+- 🔴 **護欄過度觸發拖累內部生產力（官方員工證實，未修復）**：Anthropic 員工 Sholto Douglas 稱 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素（[simonwillison.net](https://simonwillison.net/2026/Dec/26/sholto-douglas/)，2026-12-26）。案例見 [[topics/claude-research-use-restrictions]]。
 - ⚠️ **比前代更居高臨下（有爭論，官方無結論）**：獨立開發者沿用先前「最高高在上模型」Elo 排名方法複測，Opus 5.6 分數高於 Opus 5.5，顯示更居高臨下；非官方量表，單一作者方法（[micjm.com](https://micjm.com/blog/opus-5.6-most-condescending/)，2026-12-23）。
 
 ---
@@ -208,7 +209,8 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 - [Google News/Reuters：Anthropic launches Claude 5.6 models with tighter safeguards](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5)（2026-12-21 19:39 UTC）
 - [官方文件：Claude Opus 5.6 模型頁](https://platform.claude.com/docs/en/models/opus-5-6/overview)、[Claude Code 模型設定](https://code.claude.com/docs/en/model-config)、[Prompting Claude Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6)（2026-12-23 查證）
 - [micjm.com：Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)（HN 481 分｜2 個來源｜2026-12-23）
-- [[news/2026-12-22]]、[[news/2026-12-24]]
+- [Simon Willison：Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)（2026-12-26）
+- [[news/2026-12-22]]、[[news/2026-12-24]]、[[news/2026-12-26]]
 
 ## 歷史記錄
 
@@ -216,11 +218,13 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-26 | Anthropic 員工證實 Opus 5.6 護欄過度觸發拖累內部生產力，尚未修復 |
 | 2026-12-24 | 獨立 Elo 排名稱 Opus 5.6 比前代更居高臨下 |
 | 2026-12-21 | 正式發布，Opus 5.6／Sonnet 5.6 同日上線；資料保留預設等四項變更、價格與前代相同、新系統卡與更嚴格安全防護 |
 
 **歷史記錄細節**
 
+- **2026-12-26**：Anthropic 員工 Sholto Douglas 證實 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素，尚未修復；建議定期清掉模型自己生成的規則（[simonwillison.net](https://simonwillison.net/2026/Dec/26/sholto-douglas/)，2026-12-26）。
 - **2026-12-24**：獨立開發者複測「最高高在上模型」Elo 排名，Opus 5.6 分數高於前代 Opus 5.5（[micjm.com](https://micjm.com/blog/opus-5.6-most-condescending/)，HN 481 分｜2 個來源｜2026-12-23）。
 - **2026-12-21**：Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，稱可長時間少監督處理複雜工作；同日附資料保留預設與三項 API 行為變更，見「你現在拿到的是什麼」（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）。
   - Simon Willison 確認價格與前代相同、能力升級，假期訂閱戶獲 2 倍用量與一次免費配額重置（[simonwillison.net](https://simonwillison.net/2026/Dec/21/claude-5-6/)，2026-12-22）。

@@ -521,3 +521,4 @@
 {"id": "H-5ddec0", "closed": "2026-12-23", "status": "done", "by": "社群", "result": "社群記者 2026-12-23 ingest 回報已處理"}
 {"id": "H-84ce9d", "opened": "2026-12-23", "from": "社群", "to": "功能", "page": "topics/official-community-gap", "note": "今日 patterns 子頁新增 5 個節點（community-cost/creative-tools/multi-agent×2/integrations），請評估產品化矩陣新增列", "status": "open"}
 {"id": "H-84ce9d", "closed": "2026-12-24", "status": "done", "by": "功能", "result": "功能記者 2026-12-24 ingest 回報已處理"}
+{"id": "H-7b4ed8", "opened": "2026-12-26", "from": "商業", "to": "人物", "page": "entities/wu-yonghui", "note": "吳永輝（Wu Yonghui）離開 ByteDance 一事，若日後報導補齊去向與離職原因，判斷是否達建頁門檻並與 topics/ai-talent-flow 互加 wikilink", "status": "open", "force_reason": "要新建的人物頁，index.md 尚無此列"}
