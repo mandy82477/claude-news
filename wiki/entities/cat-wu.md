@@ -35,7 +35,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **為何追蹤：** 任內 Claude Code 產品方向（AI 主動性）的公開論述；卸任後轉任 OpenAI，持續追蹤人才流向與對手布局
 **首次出現：** 2026-05-14
 **最後更新：** 2026-12-26
-**最後新聞更新：** 2026-11-05
+**最後新聞更新：** 2026-11-27
 
 > **最新動態**（2026-11-05）
 > The Decoder 與 Business Insider 報導本人卸任 Claude Code 產品負責人後轉往 OpenAI，具體職位未揭露。
@@ -46,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 2026-11-05，The Decoder 與 Business Insider 同步報導 Cat Wu 卸任 Claude Code 產品負責人後的下一站確認為 OpenAI，為卸任後首次具體去向浮現；兩篇均未提及她在 OpenAI 的具體職位或負責項目。
 
-- **自 2026-11-05 起無新動態**（2026-12-26 核）：本頁被全庫 15 處引用，停滯是事實而非漏更新——近 4 週日報與本輪 5c 查證（36Kr 那則受訪者為 Thariq Shihipar、非本人）都沒有她的新發言或 OpenAI 職位細節。
+- **自 2026-11-05 起沒有關於她本人的新消息**（2026-12-26 核）：本頁被全庫 15 處引用，停滯是事實而非漏更新。11-27 日報那則 36Kr 專訪經查證受訪者是 [[entities/thariq-shihipar|Thariq Shihipar]]、不是她（記在下方歷史記錄），所以頁面最後吃到的是一筆更正、不是她的新動態；她在 OpenAI 的職位細節至今未見。
 
 Cat Wu 原為 Anthropic Claude Code 產品負責人（Head of Claude Code Products），任內與創始人 [[entities/boris-cherny]] 共同主導 Claude Code 的產品方向；2026-05-14 提出 AI 下一個重大躍進是「主動性（proactivity）」，為其任內最後一次公開論述。
 

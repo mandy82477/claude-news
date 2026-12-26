@@ -342,6 +342,11 @@
       "id": "cat-wu",
       "name": "Cat Wu",
       "pageType": "entity"
+    },
+    {
+      "id": "thariq-shihipar",
+      "name": "Thariq Shihipar",
+      "pageType": "entity"
     }
   ],
   "reader": {

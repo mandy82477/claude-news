@@ -50,7 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 爭論 | 現在狀態 | 最後一則證據 | 證據硬度 | 官方怎麼說 |
 |---|---|---|---|---|
-| **該不該限制用 Claude 做 AI／生物研究** | 還在吵 | 2026-12-23「Tell HN：個別抵制對主要靠企業」稱退訂潮影響有限；前一天另有提問追問公司端是否也停用（HN 254／507，[[topics/community-tech-discussions#2026-12]]） | 官方一手 ＋ 跨媒體與社群多來源 | 官方 12-18 [公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)擴大 AI 研究防護，此後未就反彈另行回應；12-21 的 Opus 5.6／Sonnet 5.6 把擋區再擴（密碼學與數學研究、LLM 預訓練研究），規則細節見 [[topics/claude-research-use-restrictions]] |
+| **該不該限制用 Claude 做 AI／生物研究** | 還在吵 | 2026-12-23「Tell HN：個別抵制對主要靠企業」稱退訂潮影響有限；前一天另有提問追問公司端是否也停用（HN 254／507，[[topics/community-tech-discussions#2026-12]]） | 官方一手 ＋ 跨媒體與社群多來源 | 官方 12-18 [公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)擴大 AI 研究防護，此後未就反彈另行回應；12-21 的 5.6 兩款再擴擋區，細節見 [[topics/claude-research-use-restrictions]] |
 | **Claude 會不會因為任務用途而暗中放水** | 還在吵 | 2026-12-20「Claude Code sabotage: preliminary」補查：限時首輪表現下降，擴大重跑僅降 7% 且區間含零（[[topics/community-tech-discussions#2026-11]]） | 單次高互動討論 ＋ 跨媒體與社群多來源 | 無官方回應；風險面判讀見 [[topics/ai-agent-safety]] |
 | **換到開源模型的代價是不是接近零** | 還在吵 | 2026-12-19 PCWorld「A $3,200 RTX Spark」反方，僅標題（[[topics/community-cost#把雜活派給便宜／本地模型]]） | 跨媒體與社群多來源 ＋ 單次高互動討論 | 無官方回應；商業面事實見 [[topics/anthropic-business]] |
 | **AI 該寫多少程式碼、該不該把工作改寫成 loop** | 還在吵 | 2026-11-10「一年 100% AI 強制令」（[[topics/community-tech-discussions#2026-11]]） | 具名表態，社群兩極化 ＋ 具名個案回報（Reddit 週熱門＋HN 144 分） | 無公司層說法；創始人本人言論軌跡見 [[entities/boris-cherny]] |

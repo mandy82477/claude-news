@@ -511,13 +511,7 @@
     }
   ],
   "preview": "Anthropic 推出「Cyber Mission」長期資安計畫：一是關鍵基礎設施防禦計畫（CIDP），找來 CrowdStrike、Palo Alto Networks、Deloitte、Rockwell Automation 等 11 家創始夥伴，提供前沿模型、現場工程師協助電網、水務、交通等營運技術防禦；二是開",
-  "sedimentedToday": [
-    {
-      "id": "haiku-5-5",
-      "name": "Claude Haiku 5.5",
-      "pageType": "entity"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-10-09",
     "summary": "",

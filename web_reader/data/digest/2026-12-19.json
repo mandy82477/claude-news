@@ -622,11 +622,6 @@
       "id": "dario-amodei",
       "name": "Dario Amodei",
       "pageType": "entity"
-    },
-    {
-      "id": "market-lessons",
-      "name": "投資判讀教材（週更）",
-      "pageType": "topic"
     }
   ],
   "reader": {
