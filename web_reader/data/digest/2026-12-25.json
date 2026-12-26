@@ -336,26 +336,6 @@
   "preview": "Yahoo Finance 報導，David Sacks 示警：Anthropic 估值衝上 2.1 兆美元之際，正「以超過外界能評估的速度在製造風險」；報導僅標題層級，發言者身分與細節未附。持續觀察外界對 Anthropic 風險評價的人，這是今天最新一次公開示警。",
   "sedimentedToday": [
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
-      "id": "pricing-incidents",
-      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
-      "pageType": "entity"
-    },
-    {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
-      "pageType": "entity"
-    },
-    {
       "id": "ai-agent-safety-injection-defense",
       "name": "別家 agent 怎麼中招、提示注入怎麼防",
       "pageType": "topic"
@@ -363,11 +343,6 @@
     {
       "id": "ai-agent-safety-prompt-injection",
       "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

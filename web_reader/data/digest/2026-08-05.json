@@ -352,11 +352,6 @@
       "id": "tino-cuellar",
       "name": "Tino Cuéllar",
       "pageType": "entity"
-    },
-    {
-      "id": "model-task-leaderboard",
-      "name": "每個工作，現在哪個模型最強（跨家排行榜）",
-      "pageType": "topic"
     }
   ]
 }
