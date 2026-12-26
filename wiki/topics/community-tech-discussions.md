@@ -4,16 +4,16 @@ kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
 last_updated: "2026-12-26"
-last_news_update: "2026-12-24"
+last_news_update: "2026-12-26"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 0
 parent: null
 children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
-days_since_news_subtree: 2
-inbound_links: 58
-attribution_count: 252
-attribution_last: "2026-12-24"
+days_since_news_subtree: 0
+inbound_links: 60
+attribution_count: 253
+attribution_last: "2026-12-26"
 top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0

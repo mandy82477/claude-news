@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 0
-inbound_links: 68
+inbound_links: 69
 attribution_count: 21
 attribution_last: "2026-11-19"
 top_source: "github"

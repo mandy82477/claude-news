@@ -4,18 +4,18 @@ kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
 last_updated: "2026-12-26"
-last_news_update: "2026-08-05"
+last_news_update: "2026-12-26"
 update_freq: "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 143
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 143
+days_since_news_subtree: 0
 inbound_links: 30
-attribution_count: 0
-attribution_last: null
-top_source: null
+attribution_count: 1
+attribution_last: "2026-12-26"
+top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0
 pending_next_review: "2027-01-07"

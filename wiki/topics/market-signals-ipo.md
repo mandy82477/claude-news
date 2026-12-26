@@ -11,7 +11,7 @@ parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 2
-inbound_links: 11
+inbound_links: 13
 attribution_count: 53
 attribution_last: "2026-12-24"
 top_source: "google-news"

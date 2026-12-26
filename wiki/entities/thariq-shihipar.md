@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 29
-inbound_links: 3
+inbound_links: 4
 attribution_count: 1
 attribution_last: "2026-09-29"
 top_source: "reddit"

@@ -5,13 +5,13 @@ type: "person"
 status: "active"
 domain: "👤 人物"
 last_updated: "2026-12-26"
-last_news_update: "2026-11-05"
+last_news_update: "2026-11-27"
 status_main: "active"
-days_since_news: 51
+days_since_news: 29
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 51
+days_since_news_subtree: 29
 inbound_links: 15
 attribution_count: 7
 attribution_last: "2026-11-27"

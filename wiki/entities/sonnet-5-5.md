@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 4
-inbound_links: 30
+inbound_links: 31
 attribution_count: 19
 attribution_last: "2026-12-22"
 top_source: "google-news"
