@@ -46,14 +46,14 @@
 
 | 頁面 | 類型 | 領域 | 狀態 | 摘要 |
 |------|------|------|------|------|
-| [[entities/sonnet-5-6]] | model | 🤖 模型 | active | Claude Sonnet 5.6：2026-12-21 與 Opus 5.6 同日發布，價格與前代相同（Simon Willison 確認）；是否接手 API 預設 ❓ |
+| [[entities/sonnet-5-6]] | model | 🤖 模型 | active | Claude Sonnet 5.6：2026-12-21 與 Opus 5.6 同日發布，與前代同價；v2.1.354 起為多數方案與供應商的預設 Sonnet；**thinking 關不掉** |
 | [[entities/sonnet-5-5]] | model | 🤖 模型 | active（Legacy）| Claude Sonnet 5.5：2026-09-28 發布，牌價 $2/$10；官方已標 Legacy，預設已由 [[entities/sonnet-5-6]] 接手，該換到哪見頁首 |
 | [[entities/sonnet-5]] | model | 🤖 模型 | active（Legacy） | Claude Sonnet 5：曾為預設 Sonnet（v2.1.197 起），1M context，$2/$10；09-28 起由 [[entities/sonnet-5-5]] 接手預設地位　↳ 子故事：[[entities/sonnet-5-archive]] |
 | [[entities/haiku-5-5]] | model | 🤖 模型 | active | Claude Haiku 5.5：2026-10-07 發布，取代 Haiku 4.5，官方稱最便宜最快最具能力的小型模型，成本降約 75%；牌價 From $0.10/$0.50、1M context（已查實） |
 | [[entities/claude-science]] | product | 🛠️ 工具/功能 | beta | Claude Science：科學家專用桌面 app（公開 beta），可稽核 artifact、本機／HPC／雲端 VM 皆可跑；Anthropic 宣布自行開發藥物 |
 | [[entities/claude-explore]] | product | 🛠️ 工具/功能 | beta | Claude Explore：團隊與公開的 Claude artifacts 分享頁（beta，Web／Desktop），Enterprise 預設關閉、公開頁不含歐盟與英國 |
 | [[entities/claude-code]] | product | 🛠️ 工具/功能 | active | Claude Code 母頁：現在什麼沒修好、該跟哪版；已知問題、版本、功能用法各一子頁　↳ 子故事：[[entities/claude-code-archive]]、[[entities/claude-code-features]]、[[entities/claude-code-known-issues]]、[[entities/claude-code-releases]]、[[entities/claude-mods]] |
-| [[entities/opus-5-6]] | model | 🤖 模型 | active | Claude Opus 5.6：2026-12-21 發布，官方稱改進優於 Opus 5.5、價格相同；是否接手方案預設 ❓ |
+| [[entities/opus-5-6]] | model | 🤖 模型 | active | Claude Opus 5.6：2026-12-21 發布，與 5.5 同價；v2.1.354 起為多數方案的預設 Opus；**擋區更大、預設要求 30 天資料留存** |
 | [[entities/opus-5-5]] | model | 🤖 模型 | active（Legacy）| Claude Opus 5.5：2026-09-22 發布，$4/$20；官方已標 Legacy，預設已由 [[entities/opus-5-6]] 接手（Enterprise 除外），該換到哪見頁首 |
 | [[entities/opus-5]] | model | 🤖 模型 | active（Legacy） | Claude Opus 5：2026-09-22 起官方改列 Legacy 仍可用，$5/$25；預設 Opus 已由 [[entities/opus-5-5]] 接手　↳ 子故事：[[entities/opus-5-archive]] |
 | [[entities/opus-4-8]] | model | 🤖 模型 | active（Legacy） | Opus 4.8：SWE-bench Pro 69.2%、1M context；官方已列 Legacy、退役不早於 2027-05-28；現行遷移目標是 [[entities/opus-5-6]]　↳ 子故事：[[entities/opus-4-8-archive]] |

@@ -57,7 +57,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **用量上限出現第二條路**：12-21 Allowance 不碰既有登入憑證、另外替 Claude Code 與 Codex 設上限，與用 hook 攔截的 agent-usage-guard 做法不同；單一作者，無採用回饋。
 - **費用可觀測性從選配變必備**：2026-06 計費切割風波（該政策已於 2026-06-16 暫停）之後，帳單看得見成了工具的基本要求；工具清單見 [[topics/community-tech-tools]]。
 - **11 月中旬新冒出一批用量觀測品**：Model-share、Wake、Faros Desktop 等，見 [[topics/community-tech-tools]]「用量／token 觀測工具」。
-- **並行成本歸因是缺口**：額度監控工具都有，「這一批 subagent 花了多少、做出了什麼」沒有人答得出來（見下方機制細節）。
+- **並行成本歸因是缺口**：額度監控工具都有，「這一批 subagent 花了多少、做出了什麼」沒有人答得出來（見下方機制細節）。官方在花費可見度上補到哪，見 [[topics/official-community-gap#官方補了沒]]。
 - **省 token 的工具開始合體**：2026-11-12 Downshift 把指令輸出壓縮與 subagent 模型路由放進同一個工具（beta、單一作者，尚無量化節省）；11-02 的 Reddit「20 招」清單把零散做法收成對照表，11-04 一則公開帳單稱 17 個 bot 一個月只用一個 100 美元 Max 方案（單一案例、非第三方審計）。
   - 11-27 ghostmode 開源重現官方 Code Mode，自家 Rust agent 實測約省 60%，低於官方部分工作負載宣稱的 95%（作者自測）。
 

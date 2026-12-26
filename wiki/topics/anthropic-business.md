@@ -69,7 +69,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 
 ## IPO 走到哪一格
 
-**一句結論：** Anthropic 已於 2026-11-19 以每股 $83 在 Nasdaq 掛牌（代號 ANT），12-21 納入 Nasdaq-100。定價、結算、股價大事與最新收盤價只記在 [[topics/anthropic-ipo#上市走到哪一格]]；還沒發生的日期（首份財報、鎖定期到期）只列在 [[topics/market-signals#接下來要盯的事件]]。
+**一句結論：** Anthropic 已於 2026-11-19 以每股 $83 在 Nasdaq 掛牌（代號 ANT），12-21 納入 Nasdaq-100。定價、結算、股價大事與最新收盤價只記在 [[topics/anthropic-ipo#上市走到哪一格]]；股價站不站得穩發行價怎麼判見 [[topics/market-signals-ipo#現在怎麼判]]；還沒發生的日期（首份財報、鎖定期到期）只列在 [[topics/market-signals#接下來要盯的事件]]。
 
 ---
 

@@ -1200,6 +1200,54 @@
       ],
       "reviewed": "2026-12-19",
       "why": "共同落地的是 11-20『Claude 寫並審查自家 90% 程式碼』，事實的家是 topics/anthropic-business（官方指標層）；risks 取的是對外部採用者的風險面、fable-5 取的是模型能力宣稱，互連會讓同一個數字出現第三份副本"
+    },
+    {
+      "pages": [
+        "entities/fiona-fung",
+        "entities/thariq-shihipar"
+      ],
+      "reviewed": "2026-12-26",
+      "why": "兩頁只共享 boris-cherny／cat-wu 兩個鄰居，彼此沒有具體關係可寫；人物頁「相關議題」本輪已刪過 5 條找不到具體關係的連結，再補一條只會重蹈"
+    },
+    {
+      "pages": [
+        "entities/addy-osmani",
+        "entities/fiona-fung"
+      ],
+      "reviewed": "2026-12-26",
+      "why": "同上：共享鄰居不等於關係，兩人之間沒有可寫的具體事件"
+    },
+    {
+      "pages": [
+        "entities/addy-osmani",
+        "entities/thariq-shihipar"
+      ],
+      "reviewed": "2026-12-26",
+      "why": "同上：共享鄰居不等於關係"
+    },
+    {
+      "pages": [
+        "entities/chris-olah",
+        "entities/daniela-amodei"
+      ],
+      "reviewed": "2026-12-26",
+      "why": "共享 dario-amodei／jack-clark 兩個鄰居，彼此無具體事件；治理線的家在 topics/anthropic-government-policy，兩頁皆已可經該頁相通"
+    },
+    {
+      "pages": [
+        "topics/community-tech-tools",
+        "topics/other-models"
+      ],
+      "reviewed": "2026-12-26",
+      "why": "工具目錄答的是「我卡在這裡該用哪個工具」，other-models 答的是「別家模型用不用得到」；兩頁的共享鄰居是 feature-radar 與 overview 這類樞紐頁，互連會把兩個不同的問題黏在一起"
+    },
+    {
+      "pages": [
+        "entities/claude-code",
+        "entities/pricing-history"
+      ],
+      "reviewed": "2026-12-26",
+      "why": "共同落地的是 09-15 官方額度說明文件，事實的家是 entities/pricing；claude-code 已連 pricing 母頁，pricing-history 是它的子故事，直接互連會長出第三份副本"
     }
   ]
 }

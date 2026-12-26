@@ -276,7 +276,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
   - Economic Times（標題）：稱本次發行約 $64 billion，並整理印度投資人能否申購；與 8.25 億股×價格區間上緣 $78 的乘積量級相符，規則細節未見。
 - **2026-11-09 Yahoo Finance／Morningstar：時程傳瞄準 11 月掛牌，估值估算落差擴大**：
   - Yahoo Finance：IPO 時程傳出瞄準 **11 月**掛牌，但買方端估值看法持續探底；非官方確認，僅標題與導言可用。
-  - Morningstar：同日另篇分析估出 **$1.7 兆**，與市場探底中的預期（約 $1～1.3 兆，見上表「值多少」）形成明顯落差；方法論未見完整轉載，與既有 10-28 Damodaran 估值分析框架是否相關未見報導。
+  - Morningstar：同日另篇分析估出 **$1.7 兆**，與市場探底中的預期（約 $1～1.3 兆）形成明顯落差；方法論未見完整轉載，與既有 10-28 Damodaran 估值分析框架是否相關未見報導。
   - **CNBC：Fable 5.2／Mythos 5.2 發布被框進「Amodei 呼籲減速後首次發布旗艦模型、IPO 聲量升溫」敘事**：報導將模型發布時機與籌備中的 IPO 並置，未見新增估值或時程數字，屬敘事框架報導而非新資料點，呼應既有 10-07 Reuters 將 Haiku 5.5 發布框進「IPO 前擴充產品線」的同一手法（Google News/CNBC）。
 - **2026-11-08 BankInfoSecurity／Yahoo Finance／24/7 Wall St.：估值疑慮三路並發**：
   - Yahoo Finance：一位投資人主張延後 IPO，另一位稱估值恐探底至接近 $1 兆（原 $1.5 兆）；與既有 11-06/07 探底敘事方向一致，「延後」為本鏈條首次出現的具體說法。
@@ -318,11 +318,11 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 - **同日跟進**：CTech、Al Jazeera、Fortune（標題含「again」暗示非首次外流）引用同一數字；HN 兩則討論（166 分、39 分）質疑與先前「連續獲利」揭露的落差（Google News/CTech；Google News/Al Jazeera；Google News/Fortune；Hacker News）。
 - **2026-10-19 CNBC：稱 Anthropic 是今年美股 AI 概念股最後一個重大 IPO 希望**：呼應近期投資人對營收成長放緩、估值下修（見上表「值多少」列）的疑慮，具體論證與新時程未見報導，僅標題可用（Google News/CNBC）。
 - **2026-10-17 Hacker News（14 分）：主計官公開信全文曝光，點名白宮自願承諾不足**：信函主張 Anthropic 與其他五家公司與白宮簽署的協議不足以回應 AI 安全風險，重申暫緩 IPO 要求（Hacker News；[comptroller.nyc.gov](https://comptroller.nyc.gov/reports/letter-to-anthropic-re-planned-initial-public-offering/)）。
-- **2026-10-16 Bloomberg：Anthropic 與本週公開信要求暫緩 IPO 的紐約市主計官展開對話**：具體對話內容與結果未見報導，僅標題可用，詳見上表「誰說撐不住」列更新（Google News/Bloomberg.com）。
+- **2026-10-16 Bloomberg：Anthropic 與本週公開信要求暫緩 IPO 的紐約市主計官展開對話**：具體對話內容與結果未見報導，僅標題可用（Google News/Bloomberg.com）。
 - **2026-10-16 Telegraph／Reuters：部分投資人討論將 IPO 估值由 $2 兆下修至約 $1.5 兆**：出席本週投資人日的與會者稱，本季營收季增率已從上季 146% 放緩至約 45%（約 $170 億美元）；見 [[#數字細節]] 的「IPO 估值預期」列與上表「值多少」列更新（
   - Google News/Telegraph；Google News/Reuters）。
 - **2026-10-15 FT／Bloomberg：Q3 營收揭露 168 億美元，公司稱為 IPO 前最後一次財報揭露**：季增約 46%（上季 140%），消息傳出後 AI 概念股下跌；完整數字與社群反應見 [[#數字細節]] 與細節區（Hacker News；Google News/Bloomberg.com）。
-- **2026-10-15 Bloomberg：紐約市主計官公開要求 Anthropic 暫緩 IPO、優先處理 AI 安全問題**：具體要求內容與法律效力未見報導，僅標題可用，見上表「誰說撐不住」列（Google News/Bloomberg.com）。
+- **2026-10-15 Bloomberg：紐約市主計官公開要求 Anthropic 暫緩 IPO、優先處理 AI 安全問題**：具體要求內容與法律效力未見報導，僅標題可用（Google News/Bloomberg.com）。
 - **2026-10-15 BBC：Anthropic 於上市前向潛在投資人進行路演**：具體對象、進度與時程未見報導，僅標題可用（Google News/BBC）。
 - **2026-10-13 Q3 財務投資人說明會**：Quartz 報導 Anthropic 舉行第三季財務投資人說明會，為可能的 IPO 鋪路；延續 07-15／08-14 等既有投資人會議系列信號，本次首次點名「第三季財務」為會議主題；具體與會者、揭露數字均未見報導，僅標題可用（Google News/Quartz）。
 - **2026-10-13 CNBC：隨 AI 實驗室財務漸成科技業焦點，Anthropic 擬揭露新營收數字**：具體數字、揭露範疇與時程均未見報導，與既有營收認列「黑盒」（10-09 Bloomberg）同屬財務透明度系列，僅標題可用（Google News/CNBC）。
@@ -339,7 +339,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 - **2026-09-28 機密招股書內容外流，首度書面警示存在性風險**：Reuters 獨家取得 Anthropic 機密遞交的 IPO 招股書，報導財報虧損龐大、營收高速成長，首度在正式文件警示 AI 存在性風險；具體數字未見完整摘要（Reuters）。
 - **09-29 跟進（8 家媒體同日轉述）**：Guardian、euronews、Forbes、CNBC、TechCrunch、Fortune、Yahoo Finance、San Francisco Chronicle 均複述同一份外流文件，未見獨立新增數字（Google News 各家）。
 - **2026-09-27 IPO 是 Amazon 3,000 億美元的一次考驗**：Yahoo Finance 稱 IPO 估值將測試 Amazon 持股價值（$3,000 億美元），與 08-20 Motley Fool 估算 $4,000 億美元基準不同（估值假設不同），僅標題可用（Google News/Yahoo Finance）。
-- **2026-09-22 IPO 計畫生變，市場情緒受衝擊**：Bloomberg 報導 Anthropic 首次公開發行計畫生變，美國市場情緒受到波及；僅標題可用，具體變動內容、新時程未見報導，詳見上表「什麼時候上市」列（Google News/Bloomberg.com）。
+- **2026-09-22 IPO 計畫生變，市場情緒受衝擊**：Bloomberg 報導 Anthropic 首次公開發行計畫生變，美國市場情緒受到波及；僅標題可用，具體變動內容、新時程未見報導（Google News/Bloomberg.com）。
 - **2026-09-19 IPO 追求與安全警訊的對比敘事**：The New York Times 報導 Anthropic 積極籌備 IPO，儘管公司過去屢次就 AI 安全發出警訊，形成立場對比；未見新增估值數字、時程或承銷細節，屬敘事框架報導而非新資料點（Google News/The New York Times）。
 - **2026-09-11 Nvidia 洽談入股 IPO**：Reuters 獨家引述消息人士稱 Nvidia 正洽談投資 Anthropic 規劃中的 IPO，尚未定案；具體金額、股權比例、是否確定參與均未見報導，僅標題可用（Google News/Reuters）。
 - **掛牌日與價格區間（2026-11-14 查證結案）**：11-10 官方路演公告載明價格區間 $70～78；[官方 IPO 頁](https://ipo.anthropic.com/us/)載明預計 11-18 定價、11-19 開始交易，需主管機關核准。
@@ -436,7 +436,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 - **[公司治理，僅標題可用] SEC.gov：Anthropic, PBC 檔案頁收錄**（Google News/SEC.gov）
 
 #### 2026-11-05
-- **[IPO前瞻] Yahoo Finance：知名空頭投資人 Michael Burry 看完修訂版 S-1 後示警，不參與這次 IPO 認購**：詳見「誰說撐不住：唱空與質疑」新增列（Google News/Yahoo Finance）
+- **[IPO前瞻] Yahoo Finance：知名空頭投資人 Michael Burry 看完修訂版 S-1 後示警，不參與這次 IPO 認購**：唱空理由見 [[#誰說撐不住：唱空與質疑]]（Google News/Yahoo Finance）
 - **[IPO前瞻，僅標題可用] Bloomberg Law News／Institute for Law & AI：S-1 的 AI 風險揭露被視為安全盡職調查的一環**：兩家媒體同標題同日報導，具體標準內容未見報導（Google News/Bloomberg Law News；Google News/Institute for Law & AI）
 - **[IPO前瞻，僅標題可用] Investing.com：AI 股票拋售潮為 Anthropic 鉅額 IPO 添變數**：具體論證未見報導（Google News/Investing.com）
 - **[IPO前瞻，僅標題可用] MarketWatch：AI 交易動盪之際評論 Anthropic IPO 前景**：具體論點未見報導（Google News/MarketWatch）
@@ -458,7 +458,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 
 #### 2026-10-27
 - **[重大事件] Forbes／The Times of India：S-1 首度揭露 Claude 現在寫下 Anthropic 自家逾 90% 程式碼**：詳見「商業模式」段新增說明，衡量基準未見細節（Google News/The Times of India）
-- **[IPO 前瞻] Fortune：CFO Krishna Rao 隨 IPO 逼近面臨上任以來最關鍵考驗**：詳見「上面提到的人是誰」表新增列與 [[topics/anthropic-ipo]]（Google News/Fortune）
+- **[IPO 前瞻] Fortune：CFO Krishna Rao 隨 IPO 逼近面臨上任以來最關鍵考驗**（Google News/Fortune）
 - **[公司治理，僅標題可用] Reuters：Anthropic 規劃創辦團隊卸任後仍能監督強大 AI 系統使用的治理機制**：接續 10-22 哈佛前科學院長 Christopher Stubbs 加入長期利益信託的人事任命，具體治理架構細節未見報導（Google News/Reuters）
 
 #### 2026-10-26
@@ -471,10 +471,10 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 - **[IPO前瞻] Yahoo Finance：消息人士稱 Anthropic 最快本週五（10/23）正式公開提交 S-1**：承接 10-21 WSJ 揭露上半年淨損 807 億美元後的時程進展，見 [[topics/anthropic-ipo]]「遞件了沒」列更新，官方公開版本未見（Google News/Yahoo Finance）
 
 #### 2026-10-21
-- **[重大事件] WSJ：Anthropic S-1 首度揭露具體數字，2026 上半年淨損 807 億美元**：CTech、Al Jazeera、Fortune 同日跟進；詳見「現在的數字」表新增列與[[topics/anthropic-ipo]] 細節區（Google News/CTech；Hacker News）
+- **[重大事件] WSJ：Anthropic S-1 首度揭露具體數字，2026 上半年淨損 807 億美元**：CTech、Al Jazeera、Fortune 同日跟進；淨損口徑見 [[#數字細節]]（Google News/CTech；Hacker News）
 
 #### 2026-10-20
-- **[公司治理] Quartz／Reuters／Bloomberg：前 Google 執行長 Eric Schmidt 持有 Anthropic 約 1% 股權於 IPO 前曝光，潛在報酬可觀**：詳見「上面提到的人是誰」表新增列，具體持股取得時間與條件未見報導（Google News/Quartz；Google News/Reuters；Google News/Bloomberg.com）
+- **[公司治理] Quartz／Reuters／Bloomberg：前 Google 執行長 Eric Schmidt 持有 Anthropic 約 1% 股權於 IPO 前曝光，潛在報酬可觀**：具體持股取得時間與條件未見報導（Google News/Quartz；Google News/Reuters；Google News/Bloomberg.com）
 - **[IPO前瞻，僅標題可用] Yahoo Finance：稱 Anthropic 將是 2026 年最後一個 AI IPO，伴隨「產業正在崩潰」的更戲劇化框架**：與 10-19 CNBC「最後一個重大 IPO 希望」同源但論調更悲觀，具體論證未見報導（Google News/Yahoo Finance）
 - **[IPO前瞻，僅標題可用] The Motley Fool：稱 Dario Amodei 的 AI 安全警語正與 Anthropic IPO 時程產生衝突**：具體衝突內容未見報導，Dario 言論脈絡另見 [[entities/dario-amodei]]（Google News/The Motley Fool）
 
@@ -482,7 +482,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 - **[IPO前瞻，僅標題可用] CNBC：稱 Anthropic 是今年美股 AI 概念股最後一個重大 IPO 希望**：呼應近期投資人對估值下修的疑慮，見 [[topics/anthropic-ipo]]，具體論證未見報導（Google News/CNBC）
 
 #### 2026-10-18
-- **[重大事件，官方一手] Anthropic／Reuters：承諾捐 5% 股權成立 Public Benefit Fund，市值每漲 50% 加碼 2%，待股東會表決**：詳見「現在的數字」表新增列；同日馬斯克倡議企業直接捐股票予兒童（[Anthropic](https://www.anthropic.com/news/public-benefit-fund)；Reuters；Google News 各家）
+- **[重大事件，官方一手] Anthropic／Reuters：承諾捐 5% 股權成立 Public Benefit Fund，市值每漲 50% 加碼 2%，待股東會表決**：承諾內容見 [[#數字細節]]；同日馬斯克倡議企業直接捐股票予兒童（[Anthropic](https://www.anthropic.com/news/public-benefit-fund)；Reuters；Google News 各家）
 - **[IPO前瞻] Hacker News：紐約市主計官公開信全文曝光，點名白宮自願承諾不足**：見 [[topics/anthropic-ipo]]（Hacker News 14 分；comptroller.nyc.gov）
 
 #### 2026-10-16
@@ -549,10 +549,10 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 - **[IPO前瞻，僅標題可用] euronews／Barron's：私募市場為 Anthropic 開出逾 2 兆美元估值，市場緊盯 IPO 申請；Barron's 稱 IPO 將是 AI 產業下一個危機時刻**：均無新增估值數字，與既有[[topics/anthropic-ipo]] 表 08-13 記錄的 2 兆美元估值預期同一量級，非新增資訊
 
 #### 2026-09-15
-- **[財務狀況，非新增數字] Futurism：批評「連續第二季獲利」說法未計入模型開發成本**：與 09-14 已記錄之 HN 討論同一批評角度，詳見「這些數字是誰說的」表新增列（Google News/Futurism）
+- **[財務狀況，非新增數字] Futurism：批評「連續第二季獲利」說法未計入模型開發成本**：與 09-14 已記錄之 HN 討論同一批評角度，來源對照見 [[#這些數字是誰說的]]（Google News/Futurism）
 
 #### 2026-09-14
-- **[財務狀況] Reuters 引 FT：Anthropic 向投資人表示將連續第二季獲利**：未載具體金額，詳見「現在的數字」表「獲利」列更新；HN 討論質疑「不計訓練成本的獲利」意涵有限（Hacker News／Google News/Reuters）
+- **[財務狀況] Reuters 引 FT：Anthropic 向投資人表示將連續第二季獲利**：未載具體金額，獲利口徑見 [[#數字細節]]；HN 討論質疑「不計訓練成本的獲利」意涵有限（Hacker News／Google News/Reuters）
 
 #### 2026-09-12
 - **[IPO 前瞻] Reuters 獨家：Nvidia 洽談投資 Anthropic 鉅額 IPO**：消息人士稱尚未定案，具體金額與股權比例未見報導，見 [[topics/anthropic-ipo]]（Google News/Reuters）
@@ -567,7 +567,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 
 #### 2026-09-07
 - **[IPO 前瞻] Forbes：IPO 延至 10 月中，同步鎖定 150 億美元信用額度**：為「IPO 是否已延後」懸置題（見 [[topics/anthropic-ipo]]）提供較具體後續，仍為單一媒體來源，見 [[topics/anthropic-ipo]]（Google News/Forbes）
-- **[財務狀況] The Information：11 個月內累計談成算力交易合計 5,170 億美元**：詳見「現在的數字」表新增列與細節（Google News/The Information）
+- **[財務狀況] The Information：11 個月內累計談成算力交易合計 5,170 億美元**：合約組成見 [[#數字細節]]（Google News/The Information）
 - **[IPO 前瞻，僅標題可用] Morningstar：分析文章稱 Anthropic IPO 規模龐大同時提醒投資人留意風險**：具體風險項目原文未能擷取，與既有 Damodaran／Eisman／Chamath 等風險評論同屬市場觀感類訊號，不獨立展開（Google News/Morningstar）
 
 #### 2026-09-06

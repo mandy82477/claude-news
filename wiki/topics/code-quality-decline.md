@@ -40,7 +40,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 「Claude 變笨了」在本頁拆成三條線分開看：2026-04 那次是真的，官方認了也修了；06 月下旬起的 token 消耗異常官方到今天沒有說法，**而且追這條線的 issue #65687 已於 2026-12-06 被機器人以「not planned」自動關閉、全程沒有官方維護者回覆**（關閉不等於解決）；07-25 起的 Opus 5 品質觀感，官方只回過一句「這是模型行為、已轉給模型調校」，沒有修法。三條線沒有一條有版本前後的對照實驗，你能拿到最硬的證據是自己的 session log。
 
-**在你量任何東西之前，先確認跑的是哪個模型。** `opus` 這類別名會隨 Claude Code 版本改指新模型；要固定某一代就寫完整名稱（例如 `claude-opus-5-5`），或設 `ANTHROPIC_DEFAULT_OPUS_MODEL`（官方[模型設定文件](https://code.claude.com/docs/en/model-config)，2026-12-23 查證）。指定了也仍有會被換掉的情況，見 [[topics/model-comparison]]「現在到底是哪個模型在跑」。
+**在你量任何東西之前，先確認跑的是哪個模型。** `opus` 這類別名會隨 Claude Code 版本改指新模型（`sonnet` 換過目標的例子見 [[entities/sonnet-5-5#你現在拿到的是什麼]]）；要固定某一代就寫完整名稱（例如 `claude-opus-5-5`），或設 `ANTHROPIC_DEFAULT_OPUS_MODEL`（官方[模型設定文件](https://code.claude.com/docs/en/model-config)，2026-12-23 查證）。指定了也仍有會被換掉的情況，見 [[topics/model-comparison]]「現在到底是哪個模型在跑」。
 
 **你的選項**：先量一次自己的用量再下結論（見「怎麼自己量一次」）；帳單變多不一定等於模型變差，週配額換軌（09-14 生效）與幾件未解的計費爭議見 [[entities/pricing]]；想等官方對 06／07 兩批給說法，本頁會記。
 

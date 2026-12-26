@@ -53,7 +53,7 @@ Andrej Karpathy 是 OpenAI 共同創辦人、前研究總監與 Tesla AI/Autopil
 ## 與 Claude Code 生態的關聯
 
 - **CLAUDE.md 四條規則**（加入 Anthropic 後分享）：具體規則細節未完整記錄，但社群廣泛引用的核心原則為「最小必要 context」——不允許 agent 讀取超過完成任務所需的內容
-- **最小必要 context 原則**：被 engramx 作者、社群費用控管討論直接引用，成為 2026-05 費用意識高漲期的核心共識原則
+- **最小必要 context 原則**：被 engramx 作者、社群費用控管討論直接引用，成為 2026-05 費用意識高漲期的核心共識原則；社群在 CLAUDE.md 寫法上現在定案到哪，見 [[topics/community-tech-patterns#現在收斂到哪、哪些還在試]]
 
 ---
 

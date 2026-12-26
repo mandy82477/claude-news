@@ -54,7 +54,7 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 
 **嚴重度：** ⚠️ 高＝已經有人因此改了做法；⚠️ 中＝方向明確但還沒落到你身上；ℹ️ 低＝有人這樣說，還沒有可觀察的後果。
 
-**個人訂閱用戶最直接相關的是「多 agent 併發推高用量」一列，做 LLM 預訓練研究者另看「研究限制」一列**；其餘多落在企業採購或特定用途。
+**個人訂閱用戶最直接相關的是「研究限制引發訂閱抵制」與「帳號可能被無預警停權」兩列**（「多 agent 併發推高用量」一列已於 2026-12-26 因逾 90 天無新事實退場，結論見細節區）；其餘多落在企業採購或特定用途。
 
 UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行，進度見下方細節區。「AI 相關損失恐超出保險業承保能力」（2026-10-27）未列入上表，內容見下方細節區。
 
@@ -87,6 +87,7 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 **商業風險細節**：表外的評論、單一來源與已移出表的風險都在這裡；唱空與估值質疑在 [[topics/anthropic-ipo#誰說撐不住：唱空與質疑]]。
 
 - **研究限制引發訂閱抵制（2026-12-21）**：[dumpclaude.com](https://dumpclaude.com/) 彙整使用者自報的退訂金額（自報、未經查核）。政策範圍與官方原文見 [[topics/claude-research-use-restrictions]]。
+  - 退訂傷不傷營收，社群正反說法見 [[topics/community-tech-discussions#現在吵到哪]]；這波反彈在示警與批評線上的位置見 [[topics/rsi-warnings-reactions]]。
   - [TechCrunch](https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5)（12-19）以標題追問限制是為安全、還是為了削弱對手，僅標題可用。
   - [The Information](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5)、[Business Insider](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5)（皆 12-19）跟進研究者不滿與反彈，僅標題可用。
   - [verne.sh](https://verne.sh/goodbye-anthropic/)（12-21，HN 1410 分）：一名使用者稱自 2024-03 起花費 $5,945.90 美元，今天取消全部 Claude Ultra 訂閱、匯出資料並刪除 App，是本列目前最具體的單一退訂案例（自報、未經查核）。
@@ -328,17 +329,17 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 
 #### 2026-10-27
 - **[商業風險] Fox News／CNBC 引路透社：S-1 揭露一個月訓練暫停與資安事件**：暫停原因與事件細節未見報導，詳見「還沒過去的風險」細節區（Google News/Fox News）
-- **[商業風險] Business Insurance：Anthropic 警告 AI 相關損失恐超出保險業承保能力**：詳見「還沒過去的風險」表新增列（Google News/Business Insurance）
+- **[商業風險] Business Insurance：Anthropic 警告 AI 相關損失恐超出保險業承保能力**：說明見 [[#還沒過去的風險]]（Google News/Business Insurance）
 - **[商業風險] CNN／WaPo：S-1 近 100 頁風險清單含生物武器、勒索、「AI 甦醒」用語，使用「對人類的風險」字眼**：詳見「還沒過去的風險」細節區，安全面細節另見 [[topics/ai-agent-safety]]（Google News/CNN）
 - **[商業模式] WSJ：Anthropic 自陳企業 AI 採用仍處「早期階段」**：詳見「產品市場契合度」段新增說明（Google News/WSJ）
 - **[商業風險，非新事實] Stanford Daily：點名逾 10 位史丹佛教授著作遭用於訓練 Claude**：詳見「這些數字是誰說的」細節區，案件本身為既有已判決和解案（Hacker News）
 - **[商業模式] Anthropic 官方隱私文件：商業方案按 👍👎 回報意見或另行同意者，對話可能被用於訓練**：既有規則因 Hacker News 100 分重新聚焦，詳見「商業模式」段新增說明（Hacker News）
 
 #### 2026-10-26
-- **[商業風險] NYT／衛報／Mashable／Fox News 跟進 Elvis Presley 歌曲版權方告 Anthropic 案，確認求償標的 274 首歌曲**：詳見「還沒過去的風險」表更新（Google News 各家）
+- **[商業風險] NYT／衛報／Mashable／Fox News 跟進 Elvis Presley 歌曲版權方告 Anthropic 案，確認求償標的 274 首歌曲**：案件脈絡見 [[#訴訟案件對照]]（Google News 各家）
 
 #### 2026-10-25
-- **[商業風險] Billboard／Hollywood Reporter：音樂出版商另告 Anthropic，指控用 Elvis Presley 音樂訓練 AI**：與 10-22 Reservoir／Suno 案不同起，詳見「還沒過去的風險」表更新，原告與求償金額未見報導（Google News/Billboard；Google News/The Hollywood Reporter）
+- **[商業風險] Billboard／Hollywood Reporter：音樂出版商另告 Anthropic，指控用 Elvis Presley 音樂訓練 AI**：與 10-22 Reservoir／Suno 案不同起，原告與求償金額未見報導（Google News/Billboard；Google News/The Hollywood Reporter）
 - **[商業風險，僅標題可用] The Information：分析 Anthropic 毛利結構可能成為 OpenAI 可乘之機**：具體數字與論證未附（Google News/The Information）
 
 #### 2026-10-23
@@ -346,12 +347,12 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 - **[商業模式] The Guardian：外部學者質疑 Anthropic 10-18 內部雇用結構研究的方法論**：承接 10-18 內部研究，詳見「商業模式」段新增說明（Google News/The Guardian）
 
 #### 2026-10-22
-- **[商業風險] Billboard：音樂出版商 Reservoir 加入控告 Suno 與 Anthropic，指控「意圖取代創作者」**：詳見「還沒過去的風險」表音樂出版商訴訟列更新，求償金額與論點未見報導（Google News/Billboard）
+- **[商業風險] Billboard：音樂出版商 Reservoir 加入控告 Suno 與 Anthropic，指控「意圖取代創作者」**：案件脈絡見 [[#訴訟案件對照]]，求償金額與論點未見報導（Google News/Billboard）
 - **[公司觀察，僅標題可用] Yahoo Finance：前 Google 執行長 Eric Schmidt 稱不認同「AI 泡沫」說法，稱 Anthropic 成長速度是當年 Google 的兩倍**：未附具體數字佐證，與 10-20 已記錄 Schmidt 持股約 1% 曝光同屬其對 Anthropic 的公開表態（Google News/Yahoo Finance）
 
 #### 2026-10-21
 - **[商業模式] MIXED Reality News：Claude API 轉售商現可單獨封禁違規終端客戶，不再牽連整個帳號**：詳見「商業模式」段新增說明（Google News/MIXED Reality News）
-- **[商業風險] Reuters：Anthropic 與音樂出版商將在 AI 訓練資料訴訟案提出關鍵論點**：詳見「還沒過去的風險」表音樂出版商訴訟列更新，具體論點內容未見報導（Google News/Reuters）
+- **[商業風險] Reuters：Anthropic 與音樂出版商將在 AI 訓練資料訴訟案提出關鍵論點**：案件脈絡見 [[#訴訟案件對照]]，具體論點內容未見報導（Google News/Reuters）
 
 #### 2026-10-20
 - **[商業模式，僅標題可用] LA Times：報導稱 SpaceX 與 Anthropic 同步承諾捐股予公眾以回應 AI 恐引發失業的疑慮**：與 10-18 已記錄之 Anthropic 5% Public Benefit Fund 承諾同屬一事，SpaceX 自身承諾細節未見報導（Google News/Los Angeles Times）
@@ -366,7 +367,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 - **[商業模式，僅標題可用] Financial Times：Anthropic 引入律師團隊，建立讓 AI agent 代表使用者洽談並簽署交易的法律框架**：具體框架內容、適用範圍與時程均未見報導（Google News/Financial Times）
 
 #### 2026-10-16
-- **[商業模式，僅標題可用] Simon Willison：2026 Q1（1–3 月）營收約 $48 億，補齊年內四季營收走勢**：詳見「現在的數字」表「數字細節」新增列（Simon Willison）
+- **[商業模式，僅標題可用] Simon Willison：2026 Q1（1–3 月）營收約 $48 億，補齊年內四季營收走勢**：四季營收走勢見 [[topics/anthropic-ipo#數字細節]]（Simon Willison）
 
 #### 2026-10-09
 - **[商業風險] The Register：Microsoft 與 Anthropic 就新創 $17,600 Claude 帳單互踢責任**：新創經 Microsoft for Startups／Azure AI Foundry Marketplace 用 Claude，原以為受贊助額度涵蓋，詳見「還沒過去的風險」細節區（Google News/The Register）
@@ -400,7 +401,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 - 原始條目見 [[topics/anthropic-business-archive#2026-09]]
 
 #### 2026-09-17
-- **[商業風險] The New Stack：Claude Code Projects 多 agent 併行長時間運行，容易讓方案用量短時間衝上限**：詳見「還沒過去的風險」表新增列（Google News/The New Stack）
+- **[商業風險] The New Stack：Claude Code Projects 多 agent 併行長時間運行，容易讓方案用量短時間衝上限**（Google News/The New Stack）
 - **[產品策略] Claude Cowork 與 chat 合併為單一 Claude，同步推出 [[entities/claude-docs|Docs]]、[[entities/claude-slides|Slides]]（beta），[[entities/claude-design|Design]] 整合進對話**：官方部落格公告，先在 Pro、Max 開放；HN 226 分，多家媒體同步報導
 - **[產品策略] 媒體框架：Axios 稱衝擊 Microsoft、Fortune 稱意在打造「superapp」**：同日官方 Plans & Pricing 頁大改版，納入 Docs／Slides／Design／Claude Academy 說明，詳見 [[entities/pricing#方案細節]]
 

@@ -14,6 +14,7 @@
 
 | 繞路內容 | 真解 | owner | 複查日 | 狀態 |
 |---|---|---|---|---|
+| 發現窗 `inventory` 積壓持續上升（2026-12-26 量測：14 天由 70 升到 79，queued=82／emitted=3 每日；排空預估約 26 天，漲幅約 4.5 列／週，超過「單週一列以內」的不動門檻）| 提高該窗每日 emit 配額（`/wiki-lint` 6e 三擇一，主編 2026-12-26 判定）；雲端 lint 不改管線程式，待本機開發 session 依 `.claude/rules/dev-done.md` 執行 | 主編 | 2027-01-16 | ⏳ 進行中 |
 | GitHub API 走匿名（60 req/hr、搜尋 10 req/min），GitHub Search 常撞限流回 0。**2026-08-29 update：C 存量盤點窗上線後，每次 gather 的 search 呼叫由 6 次增為 10 次，正好等於匿名上限**——GH Actions 有內建 token（30/min）不受影響，本機手動跑則已無餘裕，再加任何 scope 必須先有 PAT。**2026-09-10 update：無 token 時已加 6.2 秒間隔節流（`_search_throttle()`），本機匿名跑不再撞限流、只是多花約 1 分鐘**——PAT 從「必要」降為「提速選配」 | 設 GitHub PAT（環境變數 `GITHUB_TOKEN`，classic token 免勾 scope）→ 60/hr 升 5000/hr，`github_releases.py` 已備 Authorization 路徑 | 使用者（github.com Settings→Developer settings→Tokens classic） | 2027-02-08 | 🟡 繞路中（選配，非資料殘缺；已順延 2 次；2026-12-12 複查：雲端 gather 用內建 token、本機有節流，資料無殘缺，仍為選配）：2026-11-08 查證——GH Actions 用內建 `GITHUB_TOKEN`（`daily-gather.yml` 已接）、近 56 次 run 不受匿名上限影響；本機匿名跑靠 `_search_throttle()`（`github_releases.py:117`）6.2 秒間隔節流，無需 PAT。維持選配 |
 | `data/external/domain_pc1.csv`（Lin et al. 2023 domain 信譽表）底層評級為 2022–2023 快照，新站查無資料落「未知」桶 | 每季複查：記分卡「未知」桶占比持續 > 30% 時重新下載上游（hauselin/domain-quality-ratings）或評估補充 idiap / Iffy Index 資料集 | Claude（隨 `/wiki-lint` 順檢） | 2027-01-16 | 🟡 繞路中（低風險，查無＝中性不懲罰；已順延 1 次）：2026-11-08 複查——`source_scorecard.py` 報「未知」81 筆／全部 1584 筆＝**5.1%**，遠低於 30% 重下載門檻；低信譽 0 筆。下次季度複查 2027-01-16 |
 

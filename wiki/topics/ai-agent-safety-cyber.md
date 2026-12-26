@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實；12-05 Anthropic 與 OpenAI 聯合聲明證實 OpenAI 也獨立發現同類弱點，已報美國政府；12-03 另發表無 bug oracle 方法論，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
   - 12-14 Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用。
   - The Hacker News（12-22）稱 Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力，僅標題可用，具體模型名稱與能力提升幅度未載。
-- **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。
+- **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。官方「通報惡意活動」的承諾兌現到哪，見 [[topics/anthropic-commitments#追蹤中]]。
   - 俄羅斯那起是 Anthropic 與 OpenAI、Meta 首度聯合公布細節：三家 2026 年內各自在自家服務上偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動（官方一手）。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 攔截生物武器意圖（[[topics/anthropic-government-policy#時序]]）、10-15 選舉封鎖、10-26 agent 繞付費牆（[[topics/ai-agent-safety-product-vulns#目前結論]]）、12-16 俄羅斯招募操作。
 - **企業端整合**：11-09 IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
@@ -123,7 +123,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **11-30**：Anthropic 稱找到可破解 NIST 後量子標準 ML-KEM／ML-DSA 的演算法，CIRG 同日初步確認；12-03 八家公司聯合呼籲加速轉向 PQC。
 - **12-05**：[Anthropic 與 OpenAI 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)，兩家各自在測試未發布模型時發現底層數學弱點，聲明稱不影響 NIST 後量子標準，自家系統遷移提前到 2027 上半年。
-- **12-08**：[官方 changelog 新增密碼學分析防護](https://claude.com/changelog/cyber-safeguards-cryptanalysis)，禁止研發突破主流加密的新方法；什麼不受限、被標記後交給哪個模型、學界的反彈，見 [[topics/claude-research-use-restrictions#破解加密研究]]。
+- **12-08**：[官方 changelog 新增密碼學分析防護](https://claude.com/changelog/cyber-safeguards-cryptanalysis)，禁止研發突破主流加密的新方法；什麼不受限、被標記後交給哪個模型、學界的反彈，見 [[topics/claude-research-use-restrictions#破解加密研究]]。這道禁令的消息面後續（政府是否跟進）追蹤在 [[topics/market-signals-legal#追蹤中的里程碑]]。
 - **12-14**：Axios 報導，NSA 的協調工作讓 Anthropic 與 OpenAI 上月的加密警告拖延最多七週才對外公布（僅標題可用）。
 - **12-18**：CryptoSlate 報導，Amazon 稱用 Claude 驗證 PQC 程式碼每輪建置最多三天（僅標題可用）。
 

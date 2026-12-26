@@ -88,7 +88,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 不預先 @ 一堆檔案、按需取回；長 session 退化的解法是裁剪輸入，不是加 context
 - 「變笨」先量 context 組成再怪工具——官方 `/context` 列出各類別即時佔用與優化建議（[官方文件](https://code.claude.com/docs/en/context-window)），還不確定誰在撐爆就先跑 PrismoDev（🧰 行那列第三欄）；越跑越笨見 [[topics/community-tech-discussions]]，換版變差見 [[topics/code-quality-decline]]
 - 長對話的整理手段官方都給了：`/clear` 清空、`/rewind` 回溯、拆 subagent；社群 10-06、10-13 兩篇同向，主張易腐的當下工作留主對話、其餘移出去，皆無數據
-- CLAUDE.md 每行都是對每個請求課的「context 稅」：依觸發頻率決定放 CLAUDE.md／skill／hook／docs 哪一層（官方建議同方向）
+- CLAUDE.md 每行都是對每個請求課的「context 稅」：依觸發頻率決定放 CLAUDE.md／skill／hook／docs 哪一層（官方建議同方向）；放進 skill 也有清單預算，見 [[topics/community-skills#慣例與地雷]]
 
 **🧰 現在就能下的解**：見 [[topics/community-tech-tools]]「我卡在這裡」——「context 一直被工具輸出撐爆」列（首選 pxpipe）與「帳單爆了，看不到錢花在哪」列（首選 tare）；錢實際花在哪、各做法省多少的逐則證據見 [[topics/community-cost]]
 

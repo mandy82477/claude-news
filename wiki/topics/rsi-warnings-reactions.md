@@ -137,7 +137,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### Claude 用於 AI 研究的限制：本頁迄今最大規模反彈（2026-12-19～12-20，HN 最高 2408 分）
 
 - **摘要**：官方 12-18 宣布下一代 Opus 起擋 LLM 研發工作後，HN 推文稱 Anthropic「正成為科學自由最大威脅之一」（2408 分），dumpclaude.com 上線統計自報取消訂閱，TechCrunch 等追問動機；生醫博士後另回報 Opus 5.5 拒寫生物相關程式碼（1454 分）。
-- **與本頁的關係**：屬「批評與反彈」系列，單則分數為本頁迄今最高；逐則來源、尚未確定的細節與官方範圍見 [[topics/claude-research-use-restrictions]]。
+- **與本頁的關係**：屬「批評與反彈」系列，單則分數為本頁迄今最高；逐則來源、尚未確定的細節與官方範圍見 [[topics/claude-research-use-restrictions]]。社群這一側吵到哪（含反方意見）見 [[topics/community-tech-discussions#現在吵到哪]]。
 - **公眾層面**：同期 Futurism 報導一名抗議者已在 Anthropic 總部外絕食近一個月（僅標題可用，12-19）；訴求與身分未見報導，與研究限制的直接關聯也未見報導。
 
 ### NPR／Axios／The i Paper：前員工稱安全居次於勝出，安全人才流失延續（2026-12-20 新增，334 分）

@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-並行多個 agent 怎麼隔離、能開到多大、隔離之後誰合併與驗收，該怎麼做寫在 [[topics/coding-workflow-guide#並行多個 agent]] 與 [[topics/coding-workflow-guide#6. 測試與上線 — 怎麼讓它自己驗完再交給你]]；本頁只留逐則證據。
+並行多個 agent 怎麼隔離、能開到多大、隔離之後誰合併與驗收，該怎麼做寫在 [[topics/coding-workflow-guide#並行多個 agent]] 與 [[topics/coding-workflow-guide#6. 測試與上線 — 怎麼讓它自己驗完再交給你]]；互相覆蓋或看不到誰卡住時先裝哪個工具見 [[topics/community-tech-tools#我卡在這裡]]；本頁只留逐則證據。
 
 **逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
 - **開到多大的社群案例**：最新的 20 支並行案例是 mobile-agent-testers（11-26），在免費 CI runner 的模擬器上跑，單一作者、無成本細節。
