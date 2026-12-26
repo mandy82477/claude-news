@@ -3,22 +3,22 @@ page: "topics/market-signals-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-16"
 status_main: "ongoing"
-days_since_news: 9
+days_since_news: 10
 parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 9
-inbound_links: 8
+days_since_news_subtree: 10
+inbound_links: 9
 attribution_count: 8
 attribution_last: "2026-12-15"
 top_source: "google-news"
-pending_count: 16
+pending_count: 13
 pending_overdue: 0
-pending_next_review: "2026-12-26"
-pending_signalled: 3
+pending_next_review: "2026-12-29"
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-16
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-16
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：晶片商循環融資、Nscale 等 9 條線 14 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -50,7 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **現在的答案**：錢從三條路來——晶片商與銀行安排的融資、算力夥伴合約、招股書揭露的雲端承諾；多數消息只有轉述，方向多判兩面或未定。
 - **這週變了什麼**：12-16 的 19 億美元澳洲交易查到是 Macquarie Technology 的雪梨租約（媒體稱），不是先前 Western Downs 那一案；12-10 起 Nscale 傳因融資問題放慢建置，12-15 再傳 Anthropic 自己補貼利息，規模都沒有數字。
-- **下一個會讓答案變清楚的事**：630 億美元融資定價發行、Nscale 案走向簽約或撤回、TeraWulf 擔保金額揭露。
+- **下一個會讓答案變清楚的事**：630 億美元融資定價發行、Nscale 案走向簽約或撤回、TeraWulf 擔保金額揭露（本輪已查實擔保無固定比例、按公式計算）。Nscale 那列整整兩週催化劑沒出現，結算 ～ 仍懸。
 - 一眼、結算與里程碑的記號怎麼讀見 [[topics/market-signals#近期判讀]]；你買得到的標的見 [[topics/market-signals#買得到的標的]]。
 
 %% 2026-12-22 收斂成四條以前的條目（備查，讀者版不顯示）：
@@ -101,41 +101,45 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 回顧結算
 
-已結算 20 列：✅ 3、❌ 3、～ 仍懸 7、— 不可驗證 7，逐列在 [[topics/market-signals-archive#結算：算力與融資]]。下表只留還沒到結算日的；怎麼讀、四頁合計見 [[topics/market-signals#回顧結算]]。
+已結算 21 列：✅ 3、❌ 3、～ 仍懸 8、— 不可驗證 7，逐列在 [[topics/market-signals-archive#結算：算力與融資]]。下表只留還沒到結算日的；怎麼讀、四頁合計見 [[topics/market-signals#回顧結算]]。
 
 | 判讀日 | 線 | 當時判斷 | 催化劑（結算日） | 兩週後 | 對錯 |
 |---|---|---|---|---|---|
 | 2026-12-16 | 澳洲算力布局 | 本體已可交易，19 億美元交易股價上揚 📈（第 2 則） | 交易對象與完工時程是否披露；是否與既有昆士蘭園區為同一筆（12-30） | ⏳ | ⏳ |
 | 2026-12-15 | Nscale 算力合約規模 | Anthropic（ANT）自身承擔補貼 〰（第 5 則） | 補貼規模與涵蓋範圍是否揭露；是否專指 Nscale 的 managed ramp-down（12-29） | ⏳ | ⏳ |
-| 2026-12-10 | Nscale 算力合約規模 | 本體不可買；間接曝險 📉（第 4 則） | 官方證實縮減規模與時程；磋商走向簽約、撤回或恢復建置（12-24） | ⏳ | ⏳ |
 
 ---
 
 ## 追蹤中的里程碑
 
-- ❓ **待查證**（標 2026-11-22｜查 TeraWulf、擔保啟動條件、股權比例｜複 2026-12-26）｜**TeraWulf 肯塔基園區融資的擔保啟動條件與股權比例**
+- **TeraWulf 肯塔基園區擔保的啟動條件與持股比例已載明**（[8-K](https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm)，2026-12-12 核原文）：沒有固定比例，按公式計算。
   - 查證（2026-12-12 原文已核）：[TeraWulf 11-04 的 8-K](https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm) Item 1.01 載，Anthropic 付款違約或無力償債時，Google 可代付到期租金並承接租約
   - 或在特定情形支付終止費，取得出租方 Raylan Data LLC（TeraWulf 子公司，非上市母公司）的股權；擔保於最後一個資料機房啟用日生效，Anthropic 或保證其租約的關係企業連續 3 個月以上維持指定投資等級評等時終止
   - [Exhibit 10.1](https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/exhibit101-googlexterawulf.htm) §4.e(c) 載持股為「終止費÷土地與建物開發總成本（含融資成本）」，無固定比例；8-K 未載終止費金額，故比例仍無數字
-- ❓ **待查證**（標 2026-11-22｜查 TeraWulf、擔保金額、信用擔保條件｜複 2026-12-26）｜**TeraWulf 肯塔基園區融資的擔保金額與條件**：2026-12-12 WebSearch：媒體稱（DCD、Unite.AI）擔保支撐約 190 億美元（$19 billion）、20 年的 Anthropic 租約承諾
+
+- ❓ **待查證**（標 2026-11-22｜查 TeraWulf、擔保金額、信用擔保條件｜複 2027-01-23）｜**TeraWulf 肯塔基園區融資的擔保金額與條件**：2026-12-12 WebSearch：媒體稱（DCD、Unite.AI）擔保支撐約 190 億美元（$19 billion）、20 年的 Anthropic 租約承諾
   - 3 份信用支持協議（11-04 簽）分別對應 CB-1／CB-2／CB-3，租約 20 年、約 401MW（肯塔基 Hawesville）；8-K 原文（2026-12-12 已核）未載擔保金額上限、終止費金額與租約總額，「約 190 億美元」僅為媒體口徑
+  - 2026-12-26 再查：搜尋未見 12 月新揭露；8-K 未載擔保金額與終止費金額，結論不變。
 - ❓ **待查證**（標 2026-12-15｜查 interest-cost subsidy、Data Center Debt｜複 2026-12-29）｜**利息成本補貼的規模與涵蓋範圍是否經官方或更多媒體補充；是否專指 Nscale 的 managed ramp-down**：Bloomberg 僅標題層級，補貼規模、涵蓋哪些債務均未見報導。
 - **Nscale 縮減屬暫停，不是撤約**：媒體引 Nscale 12-09 聲明，西維吉尼亞 Monarch 園區「managed ramp-down」，預期 2027 Q1 融資到位後復工（[TNW](https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends)，2026-12-25 查證）。
   - 媒體稱（Bloomberg）若交付延誤，Anthropic 可以退出（TNW 轉述）；Anthropic 是否回應，所引報導未載。
-- 🔎 **查無官方**（標 2026-11-25｜查 Messages API、Rust｜複 2026-12-26）｜**Messages API 改寫為 Rust 降低 CPU 消耗 70% 是否反映進下一份財報的毛利率數字**
+- 🔎 **查無官方**（標 2026-11-25｜查 Messages API、Rust｜複 2027-02-20）｜**Messages API 改寫為 Rust 降低 CPU 消耗 70% 是否反映進下一份財報的毛利率數字**
+  - 2026-12-26 再讀官方遷移文章：仍未提毛利率、成本節省或財務影響。
 - Rust 遷移查證（2026-12-12 查官方 [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)，2026-11-25）：全文僅講 CPU、記憶體、延遲與流量成長，未提毛利率、成本節省或財務影響；財報佐證尚無。
 - Rust 遷移**量測口徑已公開**：70% 為「約 70% less CPU per request」，取七日均值、以遷移前為 100 的指數，圖說註明 CPU 僅涵蓋「one region」（未具名），非全區
 - Rust 遷移其他指標口徑：記憶體為全 production 口徑，TTFT 約 20% 僅限 Claude Code 請求、期間較短。
-- 🔎 **查無官方**（標 2026-11-11｜查 Lambda、新增合約、承諾總額｜複 2026-12-26）｜**新增 Microsoft、Google 逾 100 億美元合約的金額與期限，以及 Lambda 交易是否取消**：The Information 報導僅標題可用，合約內容與對 8,950 億美元總額的淨影響均未見官方說法。
+- ❓ **待查證**（標 2026-11-11｜查 Lambda、新增合約、承諾總額｜複 2027-01-23）｜**Microsoft、Google「新增逾 100 億美元」部分的金額與期限**：The Information 報導僅標題可用，申報文件未見把新增額單列。
   - 2026-11-28 查：anthropic.com 無相關官方稿；11-10 第二次修訂 S-1 原文（sec.gov）本環境連不上，未核對。
   - 媒體稱（[FourWeekMBA](https://fourweekmba.com/ai-anthropics-34-9b-lambda-compute-deal-is-now-terminable/)、[Crypto Briefing](https://cryptobriefing.com/anthropic-lambda-compute-deal-terminable-lease/)，引該 S-1/A）：Lambda 約 349 億美元（$34.9B）的 08 月協議因 Lambda 未在期限內取得資料中心租約，雙方皆可終止；
   - 截至招股書日無人送出終止通知，公司稱目前無意終止——是「可終止」而非「已取消」；Microsoft、Google 合計新增承諾約 100 億美元（$10B）。各報對兩家承諾總額口徑不一，不採用、不互相加總。
+  - **Lambda 交易沒有取消**（[最終招股書](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)，搜尋摘要所見，2026-12-26）：Lambda 未如期取得機房租約，約 349 億美元協議雙方皆可終止；無人通知終止，公司目前無意終止。
+  - 同次搜尋的申報文件摘要：Microsoft 承諾至少 472 億、最高 492 億美元（2026-11～2033-06），Google 至少約 1,213 億美元（2026-04～2033-07）；各修訂版數字不同，原文未逐版核對。
 - 🔎 **查無官方**（標 2026-11-08｜查 gas-fired、天然氣發電｜複 2027-01-22）｜**燃氣發電採購合約的發電業者身分、合約期限與是否計入下一版 S-1/A 承諾總額是否經官方披露**：官方 S-1 僅概述部分資料中心採專屬天然氣發電，未載本案；anthropic.com/news 無相關貼文（2026-11-22 查）。
   - 2026-12-25 再查：兩家公司仍未公開條款，合約期限與是否計入 S-1/A 承諾額未見。
   - 搜尋未見 OnePWR、Caterpillar 的公告；S-1/A 第 3 次修訂與最終招股書檔案過大、SEC 全文檢索當天故障，內文沒讀到。
   - 媒體稱（FT，[Fortune 11-10](https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/) 轉述，2026-11-22 查證）：賣方是德州設備商 OnePWR Solutions，不是發電業者；Anthropic 接手其向 Caterpillar 訂的燃氣發電機組，約 34 億美元、1.7GW，含工程與施工，預計兩年內到位。
   - 合約期限未載；是否計入 S-1 的總承諾額 Fortune 亦未說明。
-- ❓ **待查證**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2027-01-02｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件是否經官方（Google 或 TeraWulf）證實披露**
+- 🔎 **查無官方**（標 2026-11-04｜查 TeraWulf、信用擔保｜複 2027-01-23｜訊 2026-11-05）｜**TeraWulf 信用擔保的金額上限與生效條件：生效條件已載於 8-K，金額上限未載**
   - 2026-12-19 依 11-05 日報（CoinDesk）核：條目確指此擔保，補述違約時 Google 可能取得 TeraWulf 專案股權，但金額上限與生效條件仍未載；TeraWulf、Google 一手揭露本輪未取得（sec.gov 連不上），標記保留。
   - 2026-11-21 WebSearch 補：媒體稱（DCD、Blockspace、Crowdfund Insider 引 TeraWulf 11-04 8-K）Google 為 TeraWulf 肯塔基園區 CB-1／CB-2／CB-3 三份 Anthropic 租約提供信用支持，三份租約 20 年期合約租金合計約 $190 億。
   - 媒體稱：各擔保於對應租約最後一個資料機房啟用日生效（預計 2027 年底至 2028 Q2 分期交付）；Anthropic 付款違約或無力償債時，Google 可代付到期租金並承接租約，或在特定情形支付終止費。
@@ -155,24 +159,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 已查證（2026-12-20，[Anthropic〈Migrating our Messages API to Rust〉](https://www.anthropic.com/research/migrating-api-to-rust)，11-25 發布）：每請求 CPU 約降 70%（8～10 月、單一區域）、記憶體降逾 80%（全生產環境），首字延遲中位數約降 20%（09-07 至 09-21）。
   - 該文全文無「Zero-Rust」與「40%」字樣，也未提成本或毛利率；舊稱「降 40%」源自公司人員 Podcast 訪談的估計（媒體稱 40～50%），已被官方 70% 取代，不再採用。
   - [最終招股書](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)（2026-11-19）全文檢索未見 Rust 改寫或 CPU 降本的說明；營運支出按運算、人事等功能列示，未把此項列為任何科目變動的原因。
-- 🔎 **查無官方**（標 2026-10-27｜查 630 億美元、Blackstone｜複 2026-12-26）｜**630 億美元融資是否完成定價發行，Blackstone 具體利率與規模拆分是否披露**：路透社報導僅標題可用，補查見下方。
+- 🔎 **查無官方**（標 2026-10-27｜查 630 億美元、Blackstone｜複 2027-01-23）｜**630 億美元融資是否完成定價發行，Blackstone 具體利率與規模拆分是否披露**：路透社報導僅標題可用，補查見下方。
   - 2026-11-14 WebSearch 補：媒體稱（Reuters 10-26）Bank of America、Citi、Morgan Stanley 安排第一順位債務（約 $435 億、約 69%，官方稿未拆分），Blackstone 為第二順位承諾部分唯一提供者，由新設 SPV 購晶片租給 Anthropic。
   - 定價發行、利率與承銷團名單仍未見報導。
   - 2026-11-28 再查：anthropic.com 無相關官方稿；媒體稱（Reuters 10-26，Khaleej Times、Finimize 等轉載）由新設 SPV 購買 Broadcom 晶片與網通設備租給 Anthropic，租金還款、晶片為擔保，預計 2027 年起部署；Broadcom 提供殘值支持（金額各報不同，約等於第一順位金額或最高約 430 億美元）；
   - 先前 Bloomberg 報的 600 億美元被 630 億取代（單一消息來源）。第一順位約 435 億美元（約 69%）拆分、租賃利率與發行完成均未見獨立佐證。
+  - 2026-12-26 查：搜尋摘要所見官方新聞稿只稱「承諾融資」，未載利率或交割完成；媒體稱（Bloomberg）銀行考慮最快 2027 Q1 發行最多 210 億美元投資級債券再融資。
+  - 10-02～10-06 報導的 600 億美元融資（FT 稱 10-06 已進辛迪加）即本案前身，Reuters 10-27 起改報 630 億美元。
 - 🔎 **查無官方**（標 2026-10-17｜查 Blackstone、殖利率｜複 2027-01-18）｜**Blackstone 晶片融資：官方新聞稿已證實 630 億美元結構與各方角色，殖利率逾 10% 與各層金額仍僅有媒體數字**：
   - 2026-12-20 讀原頁：[Broadcom 官方新聞稿](https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce)（2026-10-26）載 $630 億交易、新設 SPV、第一順位由 Bank of America／Citi／Morgan Stanley 安排、Blackstone 為第二順位承諾部分唯一提供者、Broadcom 對相當於第一順位金額的部分提供殘值支撐、2027 年起交付；全文未載殖利率、利率或各層金額。
   - 2026-12-05 查（搜尋摘要所見官方稿，原頁本環境連不上）：[Broadcom／Blackstone 官方新聞稿](https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce)（2026-10-26）載 Bank of America、Citi、Morgan Stanley 安排優先順位（first-lien）債，Blackstone 為次順位（second-lien）承諾部分的唯一提供者。
   - 以新設 SPV 購買 Broadcom 加速器與網通設備再租給 Anthropic，Broadcom 對相當於優先債金額的部分提供殘值支撐，預計 2027 年起交付。稿中未載殖利率與各層金額；Broadcom 投資人簡報（媒體所見）稱其峰值曝險約 430 億美元並遞減至零。
   - 媒體稱（FT，10-16；The Star、Devdiscourse 轉載）殖利率逾 10%、「Project North Star」總額約 600 億美元（Blackstone 旗下基金約 90 億美元次順位債、約 420 億美元由 Broadcom 擔保的優先債），支撐約 1.5GW Google TPU；
     - 皆引知情人士，雙方無官方確認（2026-10-31 查；anthropic.com/news 無相關公告）。
-- ❓ **待查證**（標 2026-10-02｜查 Broadcom、debt financing、600億｜複 2026-12-26｜訊 2026-10-27）｜**Broadcom 600 億美元融資是否完成定價發行**：依 2026-10-06 日報（FT）：銀行已正式 launch（辛迪加階段）；
-  - 依 2026-10-27 日報（Reuters）：規模改報 630 億美元（銀行與 Blackstone 安排），定價發行問題由上方「630 億美元融資」標記接續；10-07 至 10-25 與 10-28 後日報均無定價後續，承銷團與利率仍未見。本條依日報收斂，未查官方（官方查詢見 630 億標記）。
-  - 2026-11-14：10-26／27 日報（Reuters）續報銀行與 Blackstone 安排 630 億美元融資供 Anthropic 向 Broadcom 採購晶片，事實層記為較 600 億的更新（見 [[topics/anthropic-partnerships-compute]]），仍未見定價發行。
-- ❓ **待查證**（標 2026-10-01｜查 Broadcom、晶片租賃、循環投資｜複 2026-12-26｜訊 2026-10-27）｜**Broadcom 貸款 Anthropic 420 億美元是否正式簽署**：Reuters 獨家取得文件稱「考慮」貸款；依 2026-10-11 日報，Barchart 把該案框成「420 億美元貸款」，屬單一媒體解讀；
-  - 依 2026-10-27 日報（Reuters），後續改為銀行與 Blackstone 安排 630 億美元融資，Broadcom 直接貸款 420 億美元的結構是否保留日報未載，簽署仍未見報導。本條依日報收斂，未查官方。
-  - 2026-11-14 WebSearch 補：媒體稱（依文件的報導）Broadcom 同意提供最高 $420 億貸款；10-26 起銀行與 Blackstone 的 630 億美元融資改由新設 SPV 購買 Broadcom 晶片與網通設備再租給 Anthropic。
-  - 簽署、條款與利率仍未見報導，且口徑與 10-02 的 600 億融資不同；本輪未查官方。
+- **Broadcom 最高 420 億美元貸款已簽約**：[票據購買協議](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit44-sx1.htm)自 2026-03-31 生效，10-26 修訂（[申報文件](https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm)）；皆為搜尋摘要所見，原頁未開（2026-12-26 查）。
+  - 可轉換票據年息 9%、以實物付息，只用於支付租賃款；截至 2026-09-30 尚未動用（[申報文件](https://www.sec.gov/Archives/edgar/data/2130357/000162828026073045/anthropicpbc-fwpjapanamend.htm)）。
+  - 與銀行、Blackstone 的 630 億美元晶片融資是兩筆不同安排。
 - 🔎 **查無官方**（標 2026-09-21｜查 Nscale、Microsoft、資料中心｜複 2027-01-02）｜**Anthropic 與 Microsoft 在 Nscale 1,030 億美元合約中的個別拆分金額是否披露**：11-14 重查官方 [新聞室](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無 Nscale 合約拆分稿，Anthropic 與 Microsoft 個別金額仍未披露。
   - 2026-11-14：Nscale、Microsoft 官方揭露本輪環境無法連；媒體稱（Nscale IPO 文件，經 FT 等）Anthropic 對首棟建物的合約約 $446 億，與 Microsoft 的拆分仍未載。

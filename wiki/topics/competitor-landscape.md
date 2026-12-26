@@ -3,21 +3,21 @@ page: "topics/competitor-landscape"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
-days_since_news_subtree: 3
+days_since_news_subtree: 4
 inbound_links: 95
 attribution_count: 438
 attribution_last: "2026-12-22"
 top_source: "blog"
-pending_count: 4
+pending_count: 3
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-01-02"
 pending_signalled: 2
 staleness_exempt: null
 signal: "健康"
@@ -61,7 +61,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **Cursor** 🏢 | 10-27 把自家 coding agent 包成 TypeScript SDK，開放任何人在自己程式裡呼叫建置 → 從「工具」升級為可嵌入他人產品的平台，評估自建 agent 的人多一個選項 | 生態 | 🟡 | Startup Fortune 單一來源，SDK 能力範圍與定價未載 |
 | **OpenCode** | 10-17 起 Console 資安事件，存放的 Anthropic 等 API 金鑰可能外洩、初估波及約 1.4% 使用者（10-19 報導）→ 金鑰放在上面的人先換金鑰；仍是開源免費的替代選項 | 生態 | 🟡 | The Hacker News、XenoSpectrum 報導；「餘額歸零」一說查無官方，見 [[entities/opencode]] |
 | **Meta（Muse Code／Muse Glimmer／Muse Wonder）** 🏢 | 官方發布新前沿模型 Muse Wonder／Full，主打法律、金融、健康等 agentic 任務並宣稱具 frontier coding 能力（10-12）→ 模型層再添一位對手，直接比拚 agentic coding | 能力 | 🟡 | Meta Newsroom 官方一手；benchmark、定價、與 Muse Code 整合關係均未見 |
-| **Zhipu Z.AI** | GLM-5.3 主打資安、稱抓 bug 優於 Anthropic 與 OpenAI（08-17）→ 靠 Claude 做安全審查的人值得找機會實測對照 | 能力 | 🟡 | 2 家媒體，無方法論；10-05 另傳獲 Anthropic 背書，Anthropic 側查無官方 🔎 查無官方 ⟨Q-08⟩ |
+| **Zhipu Z.AI** | GLM-5.3 主打資安、稱抓 bug 優於 Anthropic 與 OpenAI（08-17）→ 靠 Claude 做安全審查的人值得找機會實測對照 | 能力 | 🟡 | 2 家媒體，無方法論；10-05 所傳 Anthropic 背書不實，官方是就其網攻能力示警 ⟨Q-08⟩ |
 
 - **Gemini 4 Carbon**：10-28 發布，Google 稱 AA Index v5.0 第一。
 - **Microsoft／GitHub 為什麼是 🔴**：Copilot Fusion Max 每任務約 $5.59，Claude Code＋Opus 5.5 Max 約 $11.42（AA，2026-12-20 查證），是讀者已在用的編碼層出現可比的價差；MAI Code 2 若屬實，價差更大。
@@ -75,7 +75,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 個人方案不變：Pro ~$20／Ultra ~$100／Ultra 20x $200。
 - ⟨Q-07⟩ 已查證（2026-10-17，[OpenAI 定價頁](https://developers.openai.com/api/docs/pricing)，以搜尋摘要讀取，直連失敗）：GPT-6.1 Sol 標準價 $2 input／$0.10 快取／$10 output 每百萬 token，GPT-6 Astra $10／$1／$50，Sol 約為 Astra 的五分之一。
   - 對照 Claude 官方定價：Sol 與 Sonnet 5.5（$2／$10）同價，約為 Opus 5.5（$4／$20）的一半。「改預設」是否見於官方 Codex 更新紀錄，2026-10-17 未查得。
-- ⟨Q-08⟩ 🔎 **查無官方**（標 2026-10-05｜查 GLM-5.3、雙重背書｜複 2026-12-26）：finance.biggo.com 稱 GLM-5.3 獲 Cursor、Anthropic 雙重背書；2026-10-24、11-28 兩度檢索未見 Anthropic 對 GLM-5.3 的任何背書；Cursor 官方文件僅列為可自行加入的模型，未載雙重背書。
+- ⟨Q-08⟩ 已查證（2026-12-26）：「Cursor、Anthropic 雙重背書」（finance.biggo.com）不成立。Anthropic [09-29 研究](https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities)是就 GLM-5.3 網攻能力示警，不是背書。
   - Cursor 側有佐證（檢索摘要）：[Cursor 文件](https://cursor.com/docs/models/glm-5-3)列 GLM 5.3 為 Z.ai 最新開放權重編碼模型（需手動加入、計第三方額度池）；Cursor 10-01 的 X 貼文稱 GLM 5.3 Max 是其內部 CursorBench 4.0 得分最高的開放權重模型（SmartScope 轉述）。「雙重背書」只有 Cursor 一半有跡可循。
 
 %% 維運備忘：上表上限 12 列（2026-12-25 移出 xAI、Kiro 後為 10 列），⚪ 級一律不佔列，動態只記在下方清單。2026-09-07：騰訊 Hy4（唯一 ⚪ 列）讓位給新進 xAI（Grok 4.5，🟡），移入下方未列入清單。 %%
@@ -415,7 +415,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Reflection**：紐約時報報導開源權重模型新創崛起為 Anthropic 新挑戰者，具體模型規格與數字未見報導（Google News/The New York Times）
 
 #### 2026-10-05
-- **Zhipu Z.AI**：finance.biggo.com 傳 GLM-5.3 獲 Cursor、Anthropic 雙重背書；2026-10-24 查證僅 Cursor 側有跡可循、Anthropic 側查無官方，見「對手雷達」⟨Q-08⟩
+- **Zhipu Z.AI**：finance.biggo.com 傳 GLM-5.3 獲 Cursor、Anthropic 雙重背書；僅 Cursor 側有跡可循，Anthropic 側是就網攻能力示警、非背書（12-26 查），見「對手雷達」⟨Q-08⟩
 - **OpenAI**：官方部落格說明因應歐盟文字來源標示規則的作法，聚焦浮水印適用範圍與偵測機制（Blog/OpenAI News）
 - **OpenAI**：官方部落格推出 ChatGPT 新視覺廣告格式，並擴充衡量工具與品牌歸因合作（Blog/OpenAI News）
 - **產業趨勢**：fortune.com 報導 OpenAI、Anthropic 因資料隱私爭議促使更多企業轉向開源模型與「主權 AI」，未點名具體企業或數字（Google News/fortune.com）
@@ -498,7 +498,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 2026-08-13（懸置：xAI／Grok）
 - ❓ **待查證**（標 2026-08-13｜查 Grok、SpaceX｜複 2027-01-02｜訊 2026-09-21）｜**xAI/Grok 新版發布，加壓 Anthropic 與 OpenAI**：Barron's 僅標題可用，能力提升內容仍未見（Google News/Barron's）
-  - 09-21 日報：Grok 4.7 已上線 GitHub Copilot（GitHub changelog），主打 agentic coding——新版確有發布（是否即 Barron's 所指版本未確認）；媒體稱（Decrypt 等，2026-11-14 查）定價 $2／$6 per Mtok、context 50 萬 token，能力數字為 xAI 自報，xAI 官方頁 2026-11-14 連不上，未查證
+  - 09-21 日報：Grok 4.7 已上線 GitHub Copilot（GitHub changelog），主打 agentic coding——新版確有發布（是否即 Barron's 所指版本未確認）。
+  - 媒體稱（Decrypt 等，2026-11-14 查）定價 $2／$6 per Mtok、context 50 萬 token，能力數字為 xAI 自報，xAI 官方頁 2026-11-14 連不上，未查證
 - 後續（依 09-07 日報）：版本號為 **Grok 4.5**，shattered.io 稱定價每百萬 token 輸入 2 美元／輸出 6 美元、優於 GPT-5 與 Claude；該說法僅見媒體標題，xAI 官方頁面未查
 - **訊 2026-09-07**：Grok 4.5 官方定價 $2/$6 per Mtok，宣稱優於 GPT-5 與 Claude（shattered.io，單一來源），為此前訊號補上版本號與定價，相關列見「競品定價對照」與「對手雷達」。
 - **訊 2026-09-21**：Grok 4.7（基於 4.6，主打 agentic coding／複雜工作流）於 GitHub Copilot 上線，官方一手來源（GitHub Copilot Changelog），惟未提供 benchmark 或定價，未直接證實 Barron's 稱「加壓 Anthropic 與 OpenAI」的具體效果，相關列見「對手雷達」。

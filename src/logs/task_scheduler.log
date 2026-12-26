@@ -2192,3 +2192,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-watchdog-push STARTED 2026-12-26T01:31:32Z]
 [cloud weekly-wiki-lint-cloud STARTED 2026-12-26T03:04:37Z]
 [cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-26T03:19:22Z] 1 A 段 1–5、5a、5b 已完成，下一步 5c
+[cloud weekly-wiki-lint-cloud CHECKPOINT 2026-12-26T03:44:36Z] 2 A 段與 B 段 5a–5o 已完成，下一步 C 段 6a–6l

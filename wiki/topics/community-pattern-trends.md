@@ -3,15 +3,15 @@ page: "topics/community-pattern-trends"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
-last_news_update: "2026-12-11"
+last_updated: "2026-12-26"
+last_news_update: "2026-12-23"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 14
+days_since_news: 3
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 14
+days_since_news_subtree: 3
 inbound_links: 25
 attribution_count: 0
 attribution_last: null
@@ -30,13 +30,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-06-29
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-26
+**最後新聞更新：** 2026-12-23
 
-> **最新趨勢觀察**（2026-12-12）
-> - **把關往兩頭延伸**：Venndetta（11/28，HN 58）讓第二個獨立 agent 比對原始資料才放行內容，Elephant-Goldfish（12/11）用沒看過討論的 fresh agent 驗規格是否完整；兩者都是單一來源。
-> - **協調與強制各添新做法**：Fleetlayer（11/28）把多訂閱帳號、多機器的 agent 串成彼此可見；一則 dev.to 事故（11/28）把筆記提醒升級成 PreToolUse hook。
-> - **成本控制多一招**：cache-tax（12/08）替 prompt cache 保溫並預估冷啟動成本。手機遠端、跨 session 記憶本週只有同類再多一個工具，不另列。
+> **最新趨勢觀察**（2026-12-26）
+> - **隔離與記憶各添一例**：四個角色檔靠工具清單劃界（12/23）；十週求職自述用 markdown＋git 撐跨 session 記憶（12/18），跨 session 記憶因此不再標淡出。
+> - **兩條標淡出**：模型路由（最後一個做法 11/17）與手機遠端控制（11/21）超過 30 天沒有推進方向的新做法；做法本身沒有失效。
 
 ---
 
@@ -87,13 +86,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢二：Multi-agent 隔離工程化　`方向已收斂`　最近一次動靜 2026-11-28
+### 趨勢二：Multi-agent 隔離工程化　`方向已收斂`　最近一次動靜 2026-12-23
 
 **演進：**
-- 2026-04～2026-06：從零星嘗試到 git worktree 成為隔離原語，再到並行工作流轉型指南（3 個節點，原文見 [[topics/community-tech-patterns-archive]]）
-- 🔥🔥（估） **20-instance 崩潰分析**（6/26）：實測從 4 個擴到 20 個並行時的崩潰原因（git lock 競爭、context 洩漏到鄰近 agent）與對策
-- 🔥（估） **套件化／伺服器化部署**（7/11、7/15）：ccteams（7/11）將驗證良好的 builder+reviewer subagent 組合打包為可跨專案安裝的 npm 套件；OtoDock（7/15，多家報導）將 Claude Code + Codex 團隊部署至自有伺服器；隔離原語確立後，趨勢重心轉向「配置可重用性」與「常駐化部署」
-- 🔥🔥🔥 **本地合併佇列**（7/30，HN 42，多家報導）：隔離原語（worktree）與並行派發問題已收斂後，新缺口浮現在下游——多個平行 agent 產出的 commit 若各自即時觸發建置測試，會拖垮低規格機器並推高 CI 帳單；Claude Code Merge Queue 讓提交排隊依序落地、逐一完整測試後才合併，補上「執行後如何序列化整合」這個先前未被觸及的環節
+- 2026-04～2026-07：git worktree 成為隔離原語，20-instance 分析找出 git lock 競爭與 context 洩漏，團隊組合套件化，下游再補本地合併佇列讓 commit 依序落地（6 個節點，原文見 [[topics/community-tech-patterns-archive]]）
 - 🔥🔥🔥 **常駐雲端運算基礎設施（machine0）**（8/18，Launch HN 83）：YC S26 新創把常駐部署從自架伺服器延伸到商用雲端 VM（含 GPU、CLI／MCP 可操作），鎖定 6–8 小時起跳的長時間 agent 工作；作者也點名常駐拉長 `--yolo` 曝露時間的安全代價，見 [[topics/ai-agent-safety]]
 - 🔥🔥（估） **跨代理統一容器第三波（opencodex／metaharness／claw-orchestrator）**（8/27）：繼 8/5 omnigent、8/9 loopx＋HarnessFlow 之後第三批同類專案，「可換底層 agent」成了持續方向；同日 Concord（Show HN，MCP）走互補路線——不統一容器，讓各自獨立的 agent 共享任務脈絡
 - 🔥🔥（估） **統一容器路線第四波（avibe／ccteam／agent-orchestrator／OtoDock）**（9/9–9/10）：avibe（本機常駐 Agent OS）、ccteam（跨廠商團隊整編）、agent-orchestrator（全流程平台，11,149★）三種取向湧現；OtoDock 同期定位為「公司作業系統」，統一容器路線分化出 OS／團隊／平台三層
@@ -105,6 +101,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔥🔥🔥 **Claude Code Projects 重新設計（官方 beta）**（11/14，HN 93，2 個來源）：官方把「描述目標→Claude 自行拆解分工、同時管理多條平行工作線→組裝成果」包進產品層，可從手機插話；隔離與協調從社群編排工具延伸到官方介面，尚無社群使用回饋
 - 🔥（估） **facadecode**（11/22，GitHub Search 515★）：VS Code 內的多 agent 協調器，跨視窗、跨機器啟動並讓 Claude Code、Codex 等 CLI 互相發訊息；協調範圍從單機拉到跨機器，僅星數佐證，11 月近乎每日有合併
 - 🔥🔥（HN 23） **Fleetlayer**（11/28，Show HN，4 個來源）：把多個訂閱帳號、分散在筆電、VM、家用伺服器的 Claude Code session 串成彼此可見、能傳訊；協調範圍從單機、單帳號拉到多帳號多機器；僅 Show HN 當日討論，無使用回饋
+- 🔥（估） **四個角色檔的固定團隊**（12/23，dev.to 8 讚）：tech-lead、developer、QA、documenter 四個 Markdown 檔，靠工具清單而非角色描述劃界，QA 不掛 Edit、developer 不能自己跑測試；單一作者，無覆現
 
 **代表模式：**
 - **Git Worktrees 隔離原語**：多 agent 各持獨立 worktree，根除共享目錄的覆蓋衝突
@@ -122,8 +119,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### 趨勢三：Context 主權爭奪　`方向已收斂`　最近一次動靜 2026-12-08
 
 **演進：**
-- 2026-05～2026-06：Context 是核心瓶頸與 Context Rot 修復五法兩個共識：天花板在 context 管理，越用越笨多半是 context 腐蝕（2 個節點，原文見 [[topics/community-tech-patterns-archive]]）
-- 🔥🔥🔥（估） **三連發：Just-in-Time / Repo-as-Memory / 避免預加載**（6/26）：同期三篇互補，把「context 精準性優於完整性」推成新原則
+- 2026-05～2026-06：天花板在 context 管理、越用越笨多半是 context 腐蝕；6/26 起「精準性優於完整性」成為原則（3 個節點，原文見 [[topics/community-tech-patterns-archive]]）
 - 🔥🔥（估） **Context 上限主動截斷**（6/29）：agent 讀取上限設計——56KB 問題揭示 agent 為「確保完整性」反而讀入噪音；明確設定讀取上限（行數/字元數）是 context 管理的防禦性基礎設施
 - 🔥（估） **使用者可視化分支/合併對話**（7/15，多家報導）：從工具層自動裁剪延伸出使用者互動層的手動控制——從任一歷史訊息分支出新對話、可合併多個對話串，讓使用者自行精準決定 Claude 後續看到的 context 範圍
 - 🔥（估） **pxpipe：圖片化 context**（8/5）：反其道而行的新技巧——把文字 context 渲染成圖片再傳遞，以此降低 token 用量，補上「context 精簡」家族中「改變媒介」而非「裁剪/摘要」的第三條路徑
@@ -151,7 +147,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢四：模型路由自動化　`方向已收斂`　最近一次動靜 2026-11-17
+### 趨勢四：模型路由自動化　`方向已收斂`　最近一次動靜 ↘ 淡出・2026-11-17
 
 **演進：**
 - 🔥（估） **Dragoman 多模型路由**（5/13）：早期單一分享，用顯式規則手動指定哪個任務走哪個模型
@@ -270,7 +266,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢八：行動裝置遠端控制　`方向已收斂`　最近一次動靜 2026-11-21
+### 趨勢八：行動裝置遠端控制　`方向已收斂`　最近一次動靜 ↘ 淡出・2026-11-21
 
 **演進：**
 - 🔥（估） **ccgram**（6/28）：Telegram bot 遠端控制本機 Claude Code session，早期單一嘗試
@@ -291,7 +287,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢九：跨 Session 記憶層／知識庫　`方向已收斂`　最近一次動靜 ↘ 淡出・2026-11-07
+### 趨勢九：跨 Session 記憶層／知識庫　`方向已收斂`　最近一次動靜 2026-12-18
 
 **演進：**
 - 2026-05～2026-08：早期四條路線——格式標準化、codebase 文件自動化、團隊共享、取代官方記憶——皆單例，無後續採用回饋（5 個節點，原文見 [[topics/community-tech-patterns-archive]]）
@@ -306,6 +302,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ⏳（估） **本機記憶工具群**（10/26–10/31）：loci（501★）、memory-forge-rs（500★）、scope-recall-hermes（500★，單一 SQLite、回憶附來源、可檢視／修正／刪除）、open-second-brain（500★，夜間把重複修正轉成帶信心分數的偏好）
   - 同群：Memsaga（Show HN 10/28，記憶與 skill 的 git 歷史）、dev.to〈work is lost in .md file〉；代表模式「可檢視、可修正、來源可追溯」，皆僅星數或單篇佐證
 - 🔥🔥🔥🔥 **Anthropic Research：agent 記憶三階段**（11/07，HN 102，2 個來源）：官方把記憶拆成編碼、整併、取回，並把「該留什麼、該忘什麼」列為獨立階段
+- 🔥（估） **十週求職的檔案式記憶**（12/18，dev.to 5 讚）：markdown＋git＋幾個 skill 撐起跨 session 連續性，累積 293 次 commit；少見的長期使用自述，且用在非程式任務，沒有量記憶本身的效果
 
 **代表模式：**
 - **格式標準化**（ltm、OKF）：定義可攜的記憶資料格式，目標是跨工具/跨模型可讀，但兩個協定互不相容，尚未收斂到單一標準
@@ -336,7 +333,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 目前結論
 
 - **你的選項**：拿自己的設計對各條「對現有設計的啟示」逐條檢查；撞到的是大 repo 的四面牆，照 [[topics/community-large-codebase-workflow]] 的現在答案做；模型路由、手機遠端、跨 session 記憶三條先開官方零件，再看社群工具。
-- **接下來看什麼**：託管式隔離（cloudroom、intent、useagent 接在 Omnara 之後）有沒有人回報實際跑過或給出量化數據，有了才升為已收斂；agent-usage-guard 的 hook 式用量煞車有沒有第二個來源；官方驗證方法論之後對抗性設計有沒有第二個獨立來源；跨廠商模型路由（antigravity-for-claude-code）有沒有人回報實際效果。
+- **接下來看什麼**：託管式隔離（cloudroom、intent、useagent 接在 Omnara 之後）有沒有人回報實際跑過或給出量化數據，有了才升為已收斂；「靠工具清單劃界」有沒有第二個人照做並回報；模型路由與手機遠端兩條淡出的方向有沒有新取向進來。
 
 ---
 
@@ -363,4 +360,4 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - [[entities/claude-code]]（多數趨勢圍繞的官方產品）
 - [[entities/boris-cherny]]（Loops 哲學影響多條趨勢的設計取向）
 
-%% 週更撈料水位：週更已收至 2026-12-11（規則：.claude/reporter-rules/community/weekly.md「community-pattern-trends 趨勢頁週更」）。2026-09-23 健檢：趨勢一曾於 07-02→08-15 44 天無新節點，08-25、09-06 又有新進展；agent-channels 在 patterns 無節點（只在概覽表列名，最早見 06-27 日報），不補進趨勢二；趨勢四 30 天檢查：patterns「模型使用策略」09-06 的 MaskShift（工具呼叫相容層）、magnitude（本地推論後端）不推進路由方向，故標淡出。 2026-10-17 淡出檢查：趨勢一對應的 Hooks 與自動化在 patterns 有 09-22（用未公開 function hooks 做輸出風格外掛）與 10-04（sloppy，PHP 債務掃描），皆是同類再多一個工具、不推進「強制取代建議」，不補節點；趨勢五、趨勢七對應類別 09-05、09-12 後無新節點。趨勢三 10-06〈Context Is Like a Fridge〉是任務分流判斷框架，不另列節點。趨勢二、趨勢九演進條列已逾 12 則，精簡屬使用者裁決。   2026-10-24 撈料：行動裝置遠端控制的 ios-mcp、iCTRL 是 agent 反向操作手機，不推進趨勢八；Claude Code 團隊官方 code review 部落格（10/16）談壓低人力審查時間，不推進趨勢五；memtrace-public、ai-data-extractor 只是記憶類再多一個工具，不寫進趨勢九。 2026-10-31 撈料（節點 10-20～10-30）：記憶三例 memory-forge-rs／scope-recall-hermes／open-second-brain（10/27～10/30）都以「記憶可檢視、可修正、來源可追溯」為賣點，屬趨勢九「同類再多一個工具」，不另立節點，下週若有第四個獨立實作再議；趨勢九演進現 13 節點已逾 12 上限，2026-11-01 主編裁示：最早 5 節點已壓成首條一行並搬 archive「趨勢九演進封存」；本機記憶工具群補為一個 ⏳（估）節點，不升等。 2026-11-14 撈料（節點 10-28～11-12；趨勢二演進 14 節點、趨勢三 13 節點，依上限精簡）：補進 claim-check（趨勢一）、context-mode（趨勢三）、Aq（趨勢六）、t3code／cc-desk-tunnel（趨勢八）、Anthropic 記憶三階段（趨勢九）；runner、downshift-ai、aido、rsc-harness 都是同類再多一個工具，不寫進趨勢；趨勢五對應的多代理 PR Review 11/09 是 PR 說明折疊呈現，不推進對抗性設計，維持淡出。 2026-12-12 撈料（節點 11-24～12-11）：補進 PreToolUse 筆記升 hook（趨勢一）、Fleetlayer（趨勢二）、cache-tax（趨勢三）、Venndetta（趨勢五）、Elephant-Goldfish（趨勢七）；intent、localix-code、ARTEX-CC、useagent 是同類再多一個工具；HiRoute、Ollama 本機模型是路由／成本同類再多一個；antigem、Termux 老手機、icm-architect、clipy、cloudroom、session-vault 不推進趨勢八、九；趨勢六對應的 Kettu（12/07，並排顯示 40 多款 agent）與 Corgi 同為跨 agent 並排介面、不推進，趨勢六、九補完仍逾 30 天，標淡出。 %%
+%% 週更撈料水位：週更已收至 2026-12-23（規則：.claude/reporter-rules/community/weekly.md「community-pattern-trends 趨勢頁週更」）。2026-09-23 健檢：趨勢一曾於 07-02→08-15 44 天無新節點，08-25、09-06 又有新進展；agent-channels 在 patterns 無節點（只在概覽表列名，最早見 06-27 日報），不補進趨勢二；趨勢四 30 天檢查：patterns「模型使用策略」09-06 的 MaskShift（工具呼叫相容層）、magnitude（本地推論後端）不推進路由方向，故標淡出。 2026-10-17 淡出檢查：趨勢一對應的 Hooks 與自動化在 patterns 有 09-22（用未公開 function hooks 做輸出風格外掛）與 10-04（sloppy，PHP 債務掃描），皆是同類再多一個工具、不推進「強制取代建議」，不補節點；趨勢五、趨勢七對應類別 09-05、09-12 後無新節點。趨勢三 10-06〈Context Is Like a Fridge〉是任務分流判斷框架，不另列節點。趨勢二、趨勢九演進條列已逾 12 則，精簡屬使用者裁決。   2026-10-24 撈料：行動裝置遠端控制的 ios-mcp、iCTRL 是 agent 反向操作手機，不推進趨勢八；Claude Code 團隊官方 code review 部落格（10/16）談壓低人力審查時間，不推進趨勢五；memtrace-public、ai-data-extractor 只是記憶類再多一個工具，不寫進趨勢九。 2026-10-31 撈料（節點 10-20～10-30）：記憶三例 memory-forge-rs／scope-recall-hermes／open-second-brain（10/27～10/30）都以「記憶可檢視、可修正、來源可追溯」為賣點，屬趨勢九「同類再多一個工具」，不另立節點，下週若有第四個獨立實作再議；趨勢九演進現 13 節點已逾 12 上限，2026-11-01 主編裁示：最早 5 節點已壓成首條一行並搬 archive「趨勢九演進封存」；本機記憶工具群補為一個 ⏳（估）節點，不升等。 2026-11-14 撈料（節點 10-28～11-12；趨勢二演進 14 節點、趨勢三 13 節點，依上限精簡）：補進 claim-check（趨勢一）、context-mode（趨勢三）、Aq（趨勢六）、t3code／cc-desk-tunnel（趨勢八）、Anthropic 記憶三階段（趨勢九）；runner、downshift-ai、aido、rsc-harness 都是同類再多一個工具，不寫進趨勢；趨勢五對應的多代理 PR Review 11/09 是 PR 說明折疊呈現，不推進對抗性設計，維持淡出。 2026-12-12 撈料（節點 11-24～12-11）：補進 PreToolUse 筆記升 hook（趨勢一）、Fleetlayer（趨勢二）、cache-tax（趨勢三）、Venndetta（趨勢五）、Elephant-Goldfish（趨勢七）；intent、localix-code、ARTEX-CC、useagent 是同類再多一個工具；HiRoute、Ollama 本機模型是路由／成本同類再多一個；antigem、Termux 老手機、icm-architect、clipy、cloudroom、session-vault 不推進趨勢八、九；趨勢六對應的 Kettu（12/07，並排顯示 40 多款 agent）與 Corgi 同為跨 agent 並排介面、不推進，趨勢六、九補完仍逾 30 天，標淡出。 2026-12-26 撈料（節點 12-08～12-23）：補進四角色檔（趨勢二）、十週求職 markdown 記憶（趨勢九，解除淡出）；Apple IIe 一寫一驗屬趨勢二類別但不推進隔離工程、Vespin 屬 Agent 活動可視化（不在趨勢六對應類別），不寫；趨勢四、八逾 30 天，對應類別 12-02／12-08 的節點是同類再多一個工具，標淡出；趨勢六維持淡出（滿 60 天為 2027-01-10）。趨勢二、三超過 12 節點，最早的壓進首條並搬 archive。 %%

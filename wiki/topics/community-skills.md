@@ -3,14 +3,14 @@ page: "topics/community-skills"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 6
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 5
+days_since_news_subtree: 6
 inbound_links: 25
 attribution_count: 51
 attribution_last: "2026-12-20"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-20
 
 > **dev.to 實測：AI reviewer 貴 25 倍卻比寫死規則更不準**（2026-12-20）
@@ -71,6 +71,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
   - 11-26 aiskillstore 市集與微軟 skills-for-copilot-studio 同時點衝上搜尋榜，疑似批次快照效應，不當採用證據。
 - **測試的對象從 skill 本身延伸到 agent 的行為**：11-21 對照實驗顯示沒被叫用的 Skill 仍蓋過 CLAUDE.md；11-22 fast-anything 啟用前先重放真實呼叫；11-27 Together AI 發布測試工具 Hurdle。
   - 皆單一來源；Hurdle 有 2 家媒體同日報導、測試方法未載，fast-anything 加速數字為作者自測。
+- **AI 當審查者不一定比寫死的規則好**：12-20 一位作者稱 AI reviewer 一次 $0.133、固定規則 $0.005，且 10 次該判失敗的測試有 7 次放行，換成數值範圍規則後全部判對（單一作者實測）。
 - **做法會隨模型版本靜默失效**：2026-11-03 一位作者靠強迫呼叫不存在工具取得結構化輸出，Opus 5.5 不再配合；10-26 另有一套把「需求沒做到」與「測試寫得太綁死」分開判讀的方法。兩者都是單一作者案例。
 
 ---

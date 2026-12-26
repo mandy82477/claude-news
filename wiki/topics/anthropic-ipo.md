@@ -3,21 +3,21 @@ page: "topics/anthropic-ipo"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 142
+days_since_news_subtree: 2
+inbound_links: 144
 attribution_count: 188
 attribution_last: "2026-12-21"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-01-09"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -91,7 +91,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 - **單日漲 12%，收盤市值首度站上 2 兆美元（2026-12-18）**：CNBC 報導；當天收 $155.07（Yahoo Finance 日線，12-20 查）。上漲原因報導未載；同日 Barron's 標題稱 ANT 再度帶動 AI 類股上漲，Sandisk、Marvell 同步上漲，漲幅未載（[CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5)）
 - **19 億美元澳洲資料中心交易帶動股價上揚（2026-12-15）**：Decrypt 報導，漲幅未載；交易內容見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]（[Decrypt](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWpBWHZXWWR2ZXROaUx4czYzenY2VzdRZDRhOHl2QXpwQ1lvNkVhWExTNlA3amZIbmdfREVCOTRQOXl4VGhZWkp1TmI4d1lzTXp5SllwSVdkU0ZpT3pzYVRsRnlyUXJ0VTZTT3IyY1pGUFVWdzZLZzRuaDM2Njlpa0psak1KZFZYVFJ6WWZtdkVQUQ?oc=5)）
 - **鎖定期與 OpenAI 新模型壓力下先跌後回升，並出現買入評級（2026-12-14～15）**：Barron's、Yahoo Finance、Bloomberg 12-14 稱股價因內部鎖定期到期與 OpenAI 新模型下跌，同時迎來一波「買入」評級（法人恢復發布報告）；12-15 Yahoo Finance 稱解禁前回升。跌漲幅、評級家數與目標價均未載（12-14、12-15 日報）
-  - **與申報文件對不上**：修訂版 S-1 載的鎖定期上限是 180／365 天（見下方「上市後追蹤」）；報導所稱的「內部鎖定期」指哪一批股東未載。
+  - **與申報文件對不上**：修訂版 S-1 載的鎖定期上限是 180／365 天（見下方「上市後追蹤」）；報導所稱的「內部鎖定期」指哪一批股東未載；申報文件另有分批提前解禁條款，完整日期表未讀到。
 - **收 $116.20（2026-12-10）**：自 11-25 低點 $74 回升後的收盤價（官方投資人關係頁）
 - **Bloomberg 估算站穩發行價之上的漲勢規模已達約 $5,000 億；Yahoo Finance 稱股價正逼近歷史高點（2026-12-02）**：延續 12-01 站穩發行價之上的反轉走勢（[Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbk1QaEo0VXBRZENZQnJNVWhxS0VfSVd5amhVWTl2Qmp3ZkRlRXFEWEZQQ3ZGc0s4eHNsWE83UUtoR3d4WFA5ZmlaNG80UWdubFAzQTZMU2N4dFJpOS1DRnFpb3VneWNoY1RUTTZyeXo2U0tyZ0pWSU5FQ19JMnZNc0NLS3ViZVpJNU9EU0xvbWxGT0FwR1FENjR6empFZ2xhbXdUWkgtemVQLXV4Tk1GZV9nYw?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5)）
 - **股價持續站穩發行價之上，交易員押注後續還會再漲（2026-12-01）**：Reuters 報導股價「shakes off post-IPO slump to surpass debut opening price」；CNBC 另稱交易員押注後續還有更大漲幅；延續 11-27 首度收復發行價的反轉走勢，是目前為止最明確的持續站穩訊號（[Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5)、[CNBC](https://news.google.com/rss/articles/CBMid0FVX3lxTE9zbFg1R2tWTmlUZ2tSZUM5YmtMQ3FESHY3ZkZWVGR2akhxa0ZXUUtxNHpVaV9XbjB6ZWdnZDBBZnVfSDJ3Y1Q0UFFfUjV3UU9sRmJvV1BJY0RtM1MwcHF1RXdFRGVDOC1xRHJTMXJTRFl0Wmlyclhr0gF8QVVfeXFMT2Z6MHpjVzVfYUl4dzVEVGJ6YzZJR09HRWNIb0ZyUlRsUlQzWV9vVE96VFVKcUJtVzVfX2JlOFdQMHdtS1FnNjlrS2RONnE2aVp2UGZrN2xPT2JmY1pHbUpOWVR4UFZCVDN6WlJmT2lQdjJESW1hcWNsVVNaTQ?oc=5)）。
@@ -108,6 +108,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 ### 上市後追蹤
 
 - **鎖定期**：一般既有股東最長 180 天；共同創辦人與發行前持股逾 0.5%（完全稀釋）者最長 365 天，自招股書日期起算（[S-1/A 第 2 次修訂](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)，2026-11-15 查 EDGAR）。到期月份的推算見 [[topics/market-signals#接下來要盯的事件]]。
+- **IPO 當次售股不受鎖定限制**：售股股東是七位共同創辦人，合計 23,648,646 股（[申報文件](https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm)，搜尋摘要所見，2026-12-26）。
 - **超額配售（greenshoe）行使**：已完成，全額行使，見上方「定價與首日結果」。
 - **同步私募**：七家公司買 313,253,007 股 N 類、約 $260 億，與公開發行同價 $83（[官方](https://www.anthropic.com/news/ipo-close)，11-20）。
 - **信評**：KBRA 已給非投資等級最高一級（FT，2026-10-17 報導）；三大信評機構尚未公布。上市前另有 FT 引 Blackstone 的 BB 級預期（見 [[#S-1 揭露了什麼]]）。WSJ（2026-11-23）稱華爾街分析師預期公司約 $9,000 億資本支出承諾將使舉債評等落在垂圾級而非投資級，與 BB 級預期方向一致，仍非正式評等。
@@ -166,7 +167,7 @@ S-1 原文：<https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168
 | BB 信評預期 | FT 引 Blackstone 告知 $630 億晶片融資案投資人，預期上市後獲 BB 級（TechCrunch 轉述，HN 99 分）；雙方拒評論、評等機構未公開評等 | 媒體轉述（單一來源） | 融資成本偏高，是資金壓力的訊號；與先前「2027 年前達投資級」說法矛盾，待評等公布 |
 | 政治獻金與風險 | 公司累計 $4,000 萬予 Public First Action；ZeroHedge（HN 99 分）稱遊說公司活動於 Rubio 辦公室，合計已付 163 萬美元（申報查實，未列其個人辦公室） | 聯邦遊說申報（2026-12-20 查）／加州申報（非 S-1 確認） | 與工程使用無直接關係；風險在政策立場可能影響與政府及特定客戶的關係，是否構成供應風險待查 |
 
-原文逐項核對尚未完成：🔎 **查無官方**（標 2026-11-01｜查 EDGAR、Anthropic S-1｜複 2026-12-26）｜**S-1 原文逐項核對**：上表各列來源皆為二手報導或官方公告，未直接核對 SEC 原文。11-21 查證：官方公告（[S-1 公告](https://www.anthropic.com/news/s1-sec)，10-26；[IPO 結算](https://www.anthropic.com/news/ipo-close)，11-20）確認公開版 S-1 已提交、11-18 SEC 宣告生效並同日有 Rule 462(b) 註冊生效，但兩頁都不附 EDGAR 連結、檔號或條文；最終公開說明書由 Goldman Sachs、Morgan Stanley 提供。本輪 egress 不含 sec.gov，原文仍未讀，逐項核對待能存取 EDGAR 時做。 2026-12-05 複查：sec.gov 仍不通；[S-1 公告頁](https://www.anthropic.com/news/s1-sec)再讀仍無 EDGAR 連結、CIK 或檔號。PPC Land 稱該 S-1 於 10-26 提交、CIK 0002130357、檔號 333-299633、附 34 份附件（媒體稱，二手，未對 EDGAR 驗證，請勿當官方檔號引用）。2026-12-19 複查：www.sec.gov 仍無法解析（egress 未開），EDGAR 原文逐項核對仍卡住。
+原文逐項核對尚未完成：❓ **待查證**（標 2026-11-01｜查 EDGAR、Anthropic S-1｜複 2027-01-09）｜**S-1 原文逐項核對**：上表各列來源皆為二手報導或官方公告，未直接核對 SEC 原文。11-21 查證：官方公告（[S-1 公告](https://www.anthropic.com/news/s1-sec)，10-26；[IPO 結算](https://www.anthropic.com/news/ipo-close)，11-20）確認公開版 S-1 已提交、11-18 SEC 宣告生效並同日有 Rule 462(b) 註冊生效，但兩頁都不附 EDGAR 連結、檔號或條文；最終公開說明書由 Goldman Sachs、Morgan Stanley 提供。本輪 egress 不含 sec.gov，原文仍未讀，逐項核對待能存取 EDGAR 時做。 2026-12-05 複查：sec.gov 仍不通；[S-1 公告頁](https://www.anthropic.com/news/s1-sec)再讀仍無 EDGAR 連結、CIK 或檔號。PPC Land 稱該 S-1 於 10-26 提交、CIK 0002130357、檔號 333-299633、附 34 份附件（媒體稱，二手，未對 EDGAR 驗證，請勿當官方檔號引用）。2026-12-19 複查：www.sec.gov 仍無法解析（egress 未開），EDGAR 原文逐項核對仍卡住。 2026-12-26 複查：S-1 原文雲端無法取得，待本機核對；搜尋摘要可讀到招股書部分段落，上表仍未逐列比對。
 
 ## 數字細節
 

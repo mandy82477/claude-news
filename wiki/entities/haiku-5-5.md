@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
-last_news_update: "2026-10-09"
+last_updated: "2026-12-26"
+last_news_update: "2026-12-16"
 status_main: "active"
-days_since_news: 77
+days_since_news: 10
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 77
+days_since_news_subtree: 10
 inbound_links: 16
 attribution_count: 14
 attribution_last: "2026-10-09"
@@ -21,7 +21,7 @@ pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "⚠️ 高引用但停滯"
+signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # Claude Haiku 5.5
@@ -31,8 +31,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **別名：** claude-haiku-5-5
 **首次出現：** 2026-10-08（本站收錄；官方發布日 2026-10-07）
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-10-09
+**最後更新：** 2026-12-26
+**最後新聞更新：** 2026-12-16
 
 > **牌價與 100K 分段已查實**（官方頁 2026-10-11 查證）
 > prompt ≤100K 為 $0.10／$0.50，**>100K 為 $0.50／$2.50** 每 Mtok（[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)）；「降 75%」是平均值。
@@ -55,7 +55,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 多步驟深度推理改用 [[entities/sonnet-5-6|Sonnet 5.6]]。
 
-Anthropic 於 2026-10-07 發布 Haiku 5.5，是 Claude 5.5 家族第三款模型，取代 Haiku 4.5；官方定位為「目前最便宜、最快、最具能力的小型模型」（[官方發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）。AWS、GitHub Copilot 同日上架（Reuters／VentureBeat，2026-10-07）。官方自 2026-10-09 後未再就它發布消息，它仍是現行 Haiku（2026-12-12 查核）。
+2026-12-14 起，Claude Enterprise 的 Auto（beta）會依新對話第一則訊息在 Haiku 5.5、Sonnet 5.5、Opus 5.5 間自動選型，見 [[entities/claude-code]]。12-07 的 Claude Code v2.1.339 起，Bedrock、Vertex、Foundry 的 `/model` 選單也列出 Haiku 5.5。
+
+官方定價頁的選型建議是多數工作先用 Opus 5.6，再試較低 effort 或較便宜的 Sonnet 5.6、Haiku 5.5，並比較每件完成任務的成本（[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，2026-12-26 查證）。
+
+Anthropic 於 2026-10-07 發布 Haiku 5.5，是 Claude 5.5 家族第三款模型，取代 Haiku 4.5；官方定位為「目前最便宜、最快、最具能力的小型模型」（[官方發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）。AWS、GitHub Copilot 同日上架（Reuters／VentureBeat，2026-10-07）。它仍是現行 Haiku（2026-12-26 查核）。
 
 規格：1M context、128K 最大輸出、預設 effort `medium`、可靠知識截止 Jun 2026、退役不早於 2027-10-07（官方 [models overview](https://platform.claude.com/docs/en/about-claude/models/overview)，2026-12-23 複查）。
 
@@ -84,7 +88,7 @@ Anthropic 於 2026-10-07 發布 Haiku 5.5，是 Claude 5.5 家族第三款模型
 
 ### 什麼時候作答的不是它
 
-- **走雲端通路時 `haiku` 不是 5.5**：在 Bedrock、Foundry、Google Cloud 等通路，Claude Code 的 `haiku` 別名指到 Haiku 4.5；要用 5.5 得寫完整名稱 `claude-haiku-5-5` 或設 `ANTHROPIC_DEFAULT_HAIKU_MODEL`。
+- **走雲端通路時 `haiku` 不是 5.5**：在 Bedrock、Foundry、Google Cloud 等通路，Claude Code 的 `haiku` 別名指到 Haiku 4.5；要用 5.5 得寫完整名稱 `claude-haiku-5-5` 或設 `ANTHROPIC_DEFAULT_HAIKU_MODEL`；v2.1.339 起也能在 `/model` 選單直接選。
 - **直連 Anthropic**：`haiku` 自 Claude Code v2.1.293 起指 Haiku 5.5。
 - **不會被安全分類器換成別款**：官方的接手模型表沒有 Haiku 5.5，被擋就是拒絕。
 
@@ -92,16 +96,16 @@ Anthropic 於 2026-10-07 發布 Haiku 5.5，是 Claude 5.5 家族第三款模型
 
 ### 跟前一代差在哪
 
-> 本表比的是 Haiku 這一代（4.5 對 5.5）。Haiku 4.5 沒有獨立頁，前代的數字就記在本表。資料截至 2026-10-11（官方定價頁與 models overview）。
+> 本表比的是 Haiku 這一代（4.5 對 5.5）。Haiku 4.5 沒有獨立頁，前代的數字就記在本表。資料截至 **2026-12-26**（官方 [Haiku 5.5 模型頁](https://platform.claude.com/docs/en/models/haiku-5-5/overview)與定價頁逐列重查：狀態 `Active (latest)`、牌價、知識截止 Jun 2026、退役不早於 2027-10-07、預設 effort `medium`、1M／128K 皆與本表一致）。
 
 | 這一格 | Haiku 4.5（前代） | Haiku 5.5（現行） |
 |---|---|---|
-| 現在誰是預設 | 輕量 worker，退役下限 2026-10-15 | 現行 Haiku；是否已成為各方案預設 worker，原文未提及 |
+| 現在誰是預設 | 輕量 worker，退役下限 2026-10-15 | 現行 Haiku，官方狀態 `Active (latest)`；`haiku` 別名自 v2.1.293 起指向它，是否為各方案預設 worker 官方沒有公布 |
 | 牌價（輸入／輸出，每百萬 token）| $1 ／ $5（官方確認，2026-08-20 查證） | **$0.10 ／ $0.50**（prompt ≤100K）；>100K 為 $0.50 ／ $2.50 |
 | 知識截止 | 原文未提及 | Jun 2026（官方 models overview，2026-10-10 查證）|
 | 會不會停掉 | 退役下限 2026-10-15（非確定停用日） | 退役不早於 2027-10-07（官方 models overview，2026-10-10 查證）|
 | 從舊代升上去會壞什麼 | —（基準世代）| 官方發布文未載破壞性變更（2026-10-07 查證）；設定面的差異見「跟它怎麼說話」|
-| 官方推薦拿它做什麼 | real-time applications／sub-agent tasks | 高流量成本敏感任務（摘要、壓縮、DB 查詢、分類）；Opus 5.5／Sonnet 5.5 的編碼 subagent；即時客服、瀏覽器操作 |
+| 官方推薦拿它做什麼 | real-time applications／sub-agent tasks | 高流量、延遲敏感的分類、路由、抽取與 subagent 工作（官方模型頁原文，2026-12-26 查證）；成本敏感的摘要、壓縮、DB 查詢 |
 | 我的方案能不能用 | 全方案可用 | 官方原文僅提及 Anthropic 一般發布；Pro／Max／Team／Enterprise 是否同步未載 |
 
 **出處**：牌價出自官方[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)（2026-10-11 查證）；定位與方案出自[官方發布文](https://www.anthropic.com/claude-haiku-5-5)（2026-10-07 查證）；Haiku 4.5 的退役下限出自官方 models overview（2026-10-03 查證）。
@@ -125,7 +129,8 @@ Haiku 5.5 被安全分類器擋下時會回 `stop_reason: "refusal"`，而且沒
 - **官方說它擅長**：高流量、成本敏感的工作（摘要、壓縮、資料庫查詢、分類），以及當 Opus／Sonnet 編碼任務的 subagent；官方也稱它是迄今最快的模型，適合即時客服、瀏覽器操作等延遲敏感場景（[官方發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）。
 - **抵抗隱藏指令注入比前代強很多**：官方 Transparency Hub 載 15 次內攻擊得手率由 Haiku 4.5 的 83.2% 降至 7.1%，GUI 電腦操作仍最弱（24.4%）（2026-10-24 查證）；安全框架見 [[topics/ai-agent-safety]]。
 - **不適合**：多步驟深度推理（改 Sonnet 5.6）；以長 prompt 為主的工作（過 100K 就換價）。判準見 [[topics/model-comparison#快速選型表]] 下的選型細節。
-- **品質下降的回報**：沒有。本站日報沒有收到點名 Haiku 5.5 變笨的回報（2026-12-23 查核）；前幾代 Opus 的同類爭議見 [[topics/code-quality-decline]]。
+- **成本讀數可能失真（弱訊號）**：一名使用者稱 Claude Code 2.1.289 以 Opus 費率計算 Haiku 5.5，讀數高達實際 17 倍；僅此一則使用者回報，官方沒有說明，也沒有後續報導（[Reddit](https://www.reddit.com/r/ClaudeAI/comments/1x3amrp/psa_claude_code_21289s_cost_readout_prices_haiku/)，2026-10-11）。
+- **品質下降的回報**：沒有。本站日報沒有收到點名 Haiku 5.5 變笨的回報（2026-12-26 查核）；前幾代 Opus 的同類爭議見 [[topics/code-quality-decline]]。
 - **關注度**：發布時 Hacker News 等 3 個來源合計 1,005 分（2026-10-08 查核）；之後沒有帶測試方法的社群實測。
 
 ---
@@ -177,6 +182,10 @@ Haiku 5.5 被安全分類器擋下時會回 `stop_reason: "refusal"`，而且沒
 - [dev.to／bobbyhalljr：Claude Haiku 5.5 Is Cheap Until 100k Tokens](https://dev.to/bobbyhalljr/claude-haiku-55-is-cheap-until-100k-tokens-build-a-tiny-price-gate-in-typescript-3k4)（2026-10-08）
 - [[news/2026-10-08]]
 - [[news/2026-10-09]]
+- [[news/2026-10-11]]
+- [[news/2026-12-08]]
+- [[news/2026-12-11]]
+- [[news/2026-12-16]]
 
 ## 歷史記錄
 
@@ -184,12 +193,28 @@ Haiku 5.5 被安全分類器擋下時會回 `stop_reason: "refusal"`，而且沒
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-16 | dev.to 拆解 Auto 路由器的成本算法；Auto 於 12-14 上線（Enterprise beta），候選含本模型 |
+| 2026-12-11 | 官方定價文件改寫選型建議，改為多數工作先用 Opus，再試較低 effort 或較便宜的模型 |
+| 2026-12-07 | Claude Code v2.1.339 把 Haiku 5.5 加進 Bedrock、Vertex、Foundry 的 `/model` 選單 |
+| 2026-11-25 | 多款模型錯誤率升高，含本模型，05:32 UTC 解決 |
+| 2026-11-24 | 本模型錯誤率升高 18 分鐘後修復 |
+| 2026-10-24 | 本模型等錯誤率短暫升高，00:11 UTC 前解決 |
+| 2026-10-15 | 官方選舉防護報告：Opus／Sonnet／Haiku 5.5 政治中立性評測得分 99% |
+| 2026-10-11 | 單一使用者稱 Claude Code 2.1.289 成本讀數以 Opus 費率計算本模型（弱訊號） |
 | 2026-10-09 | dev.to 稱逾 10 萬 token 轉為較高定價；2026-10-11 經官方定價頁證實（>100K 為 $0.50／$2.50） |
 | 2026-10-08 | Help Net Security 等 3 家媒體稱抵抗隱藏指令注入能力比前代提升（僅標題可讀）；精確牌價與 1M context 聲稱口徑不一，已於 2026-10-11 查實 |
 | 2026-10-07 | 正式發布，Claude 5.5 家族第三款模型；官方稱成本比 Haiku 4.5 降約 75%；AWS、GitHub Copilot 同日上架；Reuters 將發布放進 IPO 前產品線擴張敘事 |
 
 **歷史記錄細節**
 
+- **2026-12-16**：[dev.to 文](https://dev.to/paullovelace/claude-auto-picks-haiku-sonnet-or-opus-for-you-the-cost-math-and-the-limits-it-overrides-ef6)稱 Auto 只讀第一則訊息前 2,000 字元選型；是否省錢見 [[entities/pricing]]。
+- **2026-12-11**：定價文件的選型建議改為先用 Opus（當日版本寫 Opus 5.5）。現行版寫 Opus 5.6，並點名 Haiku 5.5 為較低成本選項（[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，2026-12-26 查證）。
+- **2026-12-07**：[v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) 把 Haiku 5.5 加入三個雲端通路的 `/model` 選單。
+- **2026-11-25**：Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 等錯誤率升高，05:32 UTC 標記解決（Anthropic Status）。
+- **2026-11-24**：17:09–17:27 UTC 錯誤率升高，已修復（[Anthropic Status](https://status.claude.com/incidents/fbvlx4wx4zx5)）。
+- **2026-10-24**：Fable 5.1／Sonnet 5.5／Haiku 5.5 錯誤率升高，00:11 UTC 前解決（[Anthropic Status](https://status.claude.com/incidents/h101vcmhnfky)）。
+- **2026-10-15**：政治中立性評測的完整背景見官方[期中選舉防護報告](https://www.anthropic.com/news/2026-us-midterms)。
+- **2026-10-11**：成本讀數回報的內容見〈擅長與不擅長〉。
 - **2026-10-09**：[dev.to 社群文](https://dev.to/bobbyhalljr/claude-haiku-55-is-cheap-until-100k-tokens-build-a-tiny-price-gate-in-typescript-3k4)（10/08 21:40 UTC）稱 Haiku 5.5 逾 10 萬 token 的 prompt 轉為較高定價，2026-10-11 查官方定價頁證實（見〈實付成本〉）。
 - **2026-10-08**：Help Net Security 等報導 Haiku 5.5 抵抗隱藏指令注入的防禦力比前代顯著提升；官方 Transparency Hub（10-24 查證）：15 次內攻擊得手率由 Haiku 4.5 的 83.2% 降至 7.1%，GUI 電腦操作仍最弱（24.4%）。完整安全框架分析見 [[topics/ai-agent-safety]]。
   - 牌價與分段已查實（官方頁 2026-10-11，[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)）：≤100K 為 $0.10／$0.50，>100K 為 $0.50／$2.50；1M context 屬 [models overview](https://platform.claude.com/docs/en/about-claude/models/overview)。

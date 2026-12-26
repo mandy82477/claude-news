@@ -4,22 +4,22 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-25"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
-days_since_news_subtree: 0
-inbound_links: 216
+days_since_news_subtree: 1
+inbound_links: 219
 attribution_count: 205
 attribution_last: "2026-12-23"
 top_source: "google-news"
 pending_count: 4
 pending_overdue: 0
 pending_next_review: "2026-12-30"
-pending_signalled: 0
+pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -154,7 +154,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | Claude Haiku 5.5 | **$0.10 / $0.50**（≤100K）；$0.50 / $2.50（>100K） | 陣容最低價；依 prompt 長度分兩檔，快取命中 $0.01／$0.05（2026-11-02 官方查證）；細節見 [[entities/haiku-5-5#實付成本]] |
 | Claude Haiku 4.5 | **$1 / $5** | 200K context / 64k 輸出（非 1M，與其餘四者不同）。適合高頻批量與延遲敏感的 sub-agent |
 
-**官方「如何選模型」建議改向先用 Opus、再降 effort level（2026-12-11）**：API 定價文件「Use appropriate models」段落新增「多數工作負載先用 Claude Opus 5.5，再嘗試較低 effort level 的 Claude Sonnet 5.5」，移除舊版「簡單任務用 Haiku、多數生產工作用 Sonnet、最複雜任務用 Opus」——選模型邏輯從依任務難度分級，轉為先用最強模型再靠 effort level 降成本。用 API 自建應用、在意成本與效能權衡的開發者宜重新檢視預設模型選擇（[官方定價文件](https://platform.claude.com/docs/en/about-claude/pricing)，diff 偵測，2026-12-11）。
+**官方「如何選模型」建議改向先用 Opus、再降 effort level（2026-12-11 首見，2026-12-26 複查已換代）**：API 定價文件「Use appropriate models」段落現寫「多數工作負載先用 Claude **Opus 5.6**，再試較低 effort level 或較低成本的 **Sonnet 5.6／Haiku 5.5**，並比較每件完成工作的成本」，12-11 首見時寫的是 5.5 世代，12-21 發布 5.6 後官方已同步換代（[官方定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，2026-12-26 查證）；舊版「簡單任務用 Haiku、多數生產工作用 Sonnet、最複雜用 Opus」已移除。
 
 **Opus 5.5「省 40%」與「省 60%」不是同一個比較（2026-09-23）**：官方「40%」比的是 Opus 5.5 對 Opus 5 的執行成本（$5/$25 → $4/$20）；VentureBeat 報導的「60%」比的是 Opus 5.5 對 Fable 5.1 的 API 定價（$10/$50 → $4/$20）。兩者基準模型不同，不可互換引用。
 
@@ -184,7 +184,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | 是否新增訂閱留存優惠應對競品追近 | 單一來源（Startup Fortune，2026-10-15）稱官方「現在付費留住訂閱者」，具體機制、金額與適用方案均未見，僅標題可用 | 官方公告或第二來源佐證 |
 | 拒答計費的類別清單 | 官方已載現行三類，但稱可能隨誤判率調整 | 下次官方文件改版 |
 | Claude Code Code Review GA 附帶 $50,000 美元點數方案 | 媒體稱 Code Review 2026-10-15 轉 GA 附帶 $50,000 點數方案；2026-10-16 查證官方 code-review／code-review-costs 頁僅載計費機制，均未提及此點數方案 | 官方點數方案細節公告 |
-| Claude Auto（模型路由器）讀前 2,000 字元自動選 Haiku／Sonnet／Opus 5.5 是否省錢 | ❓ **待查證**（標 2026-12-16｜查 Claude Auto、model router｜訊 2026-12-18）｜官方已公告 Enterprise beta（[[entities/claude-code]]），省錢幅度未見官方數字 | 官方公布節省幅度，或第二來源實測 |
+| Claude Auto（模型路由器）讀前 2,000 字元自動選 Haiku／Sonnet／Opus 5.5 是否省錢 | ❓ **待查證**（標 2026-12-16｜查 Claude Auto、model router｜訊 2026-12-18）｜官方已公告 Enterprise beta，省錢幅度未見官方數字 | 官方公布節省幅度，或第二來源實測 |
 | IPO 相關成本是否會以非調漲牌價的方式轉嫁到帳單 | ❓ **待查證**（標 2026-12-16｜查 TheStreet、Claude bill）｜單一來源（TheStreet，僅標題可用）稱 Anthropic 的 IPO 可能墊高 Claude 帳單但不透過調漲牌價，機制未載 | 完整報導或官方說明具體機制 |
 
 **Code Review 實際怎麼計費**：官方費用頁只給估算與封頂方法、沒有單次價格，整理見 [[topics/enterprise-cost-management#LLM code review 一次多少錢：官方給的是估法，不是單價]]。
@@ -291,7 +291,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 ## 通路與乘數
 
-上方三個區塊是**牌價**。實付金額還取決於兩件事：**走哪條通路**，以及**套了哪些乘數**——兩者都會讓帳單與牌價對不上。資料截至 **2026-11-21**（官方定價頁逐節查證）。本次改四項——① Google Cloud 兩種代管的乘數歸屬已由官方寫明（解掉 11-19 的懸置題）；② 新增 Claude Managed Agents 的兩軸計費（token ＋ session runtime）；③ fast mode 可用通路再擴；④ **更正本頁 11-19 的記載：官方定價頁並未移除「每千次搜尋 $10」的 web search 計價**，該行今日仍在「Web search tool」節。
+上方三個區塊是**牌價**。實付金額還取決於兩件事：**走哪條通路**，以及**套了哪些乘數**——兩者都會讓帳單與牌價對不上。資料截至 **2026-12-26**（官方定價頁逐節查證）。本次只改一項——**fast mode 清單換代**：官方現列 Fable 5.2／Mythos 5.2 $16／$80、Opus 5.6／Opus 5.5 $8／$40、Opus 5 $10／$50（research preview），**Opus 4.8 已不在清單上**；Opus 5.6 的這組價目前適用於 Google Cloud（Anthropic 代管）。其餘各節（通路、快取乘數、Batch 五折、資料落地 ×1.1、長脈絡不加價、web search 每千次 $10）逐節比對後與上輪一致。
 
 ### 通路：誰定價、怎麼開票
 
@@ -325,7 +325,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | 地區端點 | ×1.1 | 全部 token | Bedrock／Google Cloud 用 regional 或 multi-region 端點 |
 | 長脈絡（Claude 4.6 以後） | ×1.0（**Haiku 5.5 除外**） | — | **不加價**，900k 與 9k 同費率；Haiku 5.5 不含此待遇，逾 10 萬 token 改用高一檔費率（$0.50／$2.50） |
 | 長脈絡（Sonnet 4／4.5 世代） | ×2.0 輸入／×1.5 輸出 | 僅超過 200K 的請求 | 該世代 1M 為預覽功能 |
-| Fast mode | Opus 5.5 改為 $8／$40；Opus 5 與 4.8 改為 $10／$50；**Fable 5.2 改為 $16／$80（2x 標準價，2026-11-09 新增）** | 取代基準費率 | 原僅三款 Opus，2026-11-09 起擴大至 Fable 5.2，約 2.5 倍速度；不能與 Batch 併用；可用通路與淘汰時程見細節區 |
+| Fast mode | Fable 5.2／Mythos 5.2 $16／$80；**Opus 5.6／Opus 5.5 $8／$40**；Opus 5 $10／$50 | 取代基準費率 | 約 2.5 倍輸出速度，**Opus 4.8 已不在官方清單**；不能與 Batch 併用；快取與資料落地乘數疊在 fast 價上；可用通路見細節區 |
 
 **乘數細節**
 

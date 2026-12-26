@@ -47,16 +47,16 @@
 | 頁面 | 類型 | 領域 | 狀態 | 摘要 |
 |------|------|------|------|------|
 | [[entities/sonnet-5-6]] | model | 🤖 模型 | active | Claude Sonnet 5.6：2026-12-21 與 Opus 5.6 同日發布，價格與前代相同（Simon Willison 確認）；是否接手 API 預設 ❓ |
-| [[entities/sonnet-5-5]] | model | 🤖 模型 | active | Claude Sonnet 5.5：2026-09-28 發布，牌價 $2/$10；12-21 新一代 [[entities/sonnet-5-6]] 已發布，該換到哪見頁首 |
+| [[entities/sonnet-5-5]] | model | 🤖 模型 | active（Legacy）| Claude Sonnet 5.5：2026-09-28 發布，牌價 $2/$10；官方已標 Legacy，預設已由 [[entities/sonnet-5-6]] 接手，該換到哪見頁首 |
 | [[entities/sonnet-5]] | model | 🤖 模型 | active（Legacy） | Claude Sonnet 5：曾為預設 Sonnet（v2.1.197 起），1M context，$2/$10；09-28 起由 [[entities/sonnet-5-5]] 接手預設地位　↳ 子故事：[[entities/sonnet-5-archive]] |
 | [[entities/haiku-5-5]] | model | 🤖 模型 | active | Claude Haiku 5.5：2026-10-07 發布，取代 Haiku 4.5，官方稱最便宜最快最具能力的小型模型，成本降約 75%；牌價 From $0.10/$0.50、1M context（已查實） |
 | [[entities/claude-science]] | product | 🛠️ 工具/功能 | beta | Claude Science：科學家專用桌面 app（公開 beta），可稽核 artifact、本機／HPC／雲端 VM 皆可跑；Anthropic 宣布自行開發藥物 |
 | [[entities/claude-explore]] | product | 🛠️ 工具/功能 | beta | Claude Explore：團隊與公開的 Claude artifacts 分享頁（beta，Web／Desktop），Enterprise 預設關閉、公開頁不含歐盟與英國 |
 | [[entities/claude-code]] | product | 🛠️ 工具/功能 | active | Claude Code 母頁：現在什麼沒修好、該跟哪版；已知問題、版本、功能用法各一子頁　↳ 子故事：[[entities/claude-code-archive]]、[[entities/claude-code-features]]、[[entities/claude-code-known-issues]]、[[entities/claude-code-releases]]、[[entities/claude-mods]] |
 | [[entities/opus-5-6]] | model | 🤖 模型 | active | Claude Opus 5.6：2026-12-21 發布，官方稱改進優於 Opus 5.5、價格相同；是否接手方案預設 ❓ |
-| [[entities/opus-5-5]] | model | 🤖 模型 | active | Claude Opus 5.5：2026-09-22 發布，$4/$20；12-21 新一代 [[entities/opus-5-6]] 已發布（是否接手預設 ❓），該換到哪見頁首 |
+| [[entities/opus-5-5]] | model | 🤖 模型 | active（Legacy）| Claude Opus 5.5：2026-09-22 發布，$4/$20；官方已標 Legacy，預設已由 [[entities/opus-5-6]] 接手（Enterprise 除外），該換到哪見頁首 |
 | [[entities/opus-5]] | model | 🤖 模型 | active（Legacy） | Claude Opus 5：2026-09-22 起官方改列 Legacy 仍可用，$5/$25；預設 Opus 已由 [[entities/opus-5-5]] 接手　↳ 子故事：[[entities/opus-5-archive]] |
-| [[entities/opus-4-8]] | model | 🤖 模型 | active（Legacy） | Opus 4.8：SWE-bench Pro 69.2%、1M context、Fast Mode 1/3 費用；官方已列 Legacy、退役不早於 2027-05-28，建議遷移至 [[entities/opus-5]]　↳ 子故事：[[entities/opus-4-8-archive]] |
+| [[entities/opus-4-8]] | model | 🤖 模型 | active（Legacy） | Opus 4.8：SWE-bench Pro 69.2%、1M context；官方已列 Legacy、退役不早於 2027-05-28；現行遷移目標是 [[entities/opus-5-6]]　↳ 子故事：[[entities/opus-4-8-archive]] |
 | [[entities/opus-4-7]] | model | 🤖 模型 | active（Legacy）| Opus 4.7 發布細節、思考深度爭議、cache 問題　↳ 子故事：[[entities/opus-4-7-archive]] |
 | [[entities/pricing]] | policy | 💼 商業 | active | 訂閱方案（含月度 API 額度）、牌價與乘數、計費規則現況；額度掉得快先看分流　↳ 子故事：[[entities/pricing-archive]]、[[entities/pricing-history]]、[[entities/pricing-incidents]] |
 | [[entities/mythos]] | model | 🤖 模型 | active（已解禁） | 高能力安全模型；Anthropic 研究稱中國 GLM-5.3 網攻能力已逼近 Mythos Preview（4% vs 6% 控制流劫持），跨越先前模型做不到的門檻　↳ 子故事：[[entities/mythos-archive]] |
@@ -107,7 +107,7 @@
 | [[entities/michael-burry]] | person | 👤 人物 | active | 知名放空交易員（《大賣空》原型人物）；2026-09-17 在 X 批評 OpenAI、Anthropic 等公司高層呼籲放慢 AI 發展是「自利」之詞 |
 | [[entities/sridhar-vembu]] | person | 👤 人物 | active（單一來源） | Zoho 共同創辦人；2026-09-23 稱 Anthropic 等「可以自己放慢」，批的是要別人停、自己照投（Economic Times 轉載） |
 | [[entities/joe-lonsdale]] | person | 👤 人物 | active（單一來源） | Anthropic 投資人；2026-09-25 稱 OpenAI 與 Anthropic 渲染風險是為了影響政策，同時說以投資 Anthropic 為榮（Reuters） |
-| [[entities/thariq-shihipar]] | person | 👤 人物 | active（單一來源） | Anthropic Claude Code 團隊成員；此前具名證實 Opus 5／Fable 5 系統提示詞精簡、澄清中國偵測機制爭議；2026-09-29 接受 Latent Space 專訪（僅標題可用） |
+| [[entities/thariq-shihipar]] | person | 👤 人物 | active | 原 Anthropic Claude Code 團隊成員，媒體稱 2026-11-25 前後宣布加入 OpenAI；此前具名證實 Opus 5／Fable 5 系統提示詞精簡、澄清中國偵測機制爭議 |
 | [[entities/yann-lecun]] | person | 👤 人物 | active | AI「教父」、Meta 前首席 AI 科學家；2026-10-01 公開批評 [[entities/dario-amodei]] 看待 AI 風險的方式「deluded」「crazy」且不懂資安（Fortune 專訪） |
 | [[entities/fei-fei-li]] | person | 👤 人物 | active | World Labs 創辦人；2026-09-29 隨 AMD 以約 82 億美元收購 World Labs 出任 AMD 首席科學家　↳ 詳見 [[topics/ai-talent-flow#對各公司的影響]] |
 | [[entities/jamie-dimon]] | person | 👤 人物 | active | 摩根大通執行長；2026-10-06 警告 Anthropic 的 Mythos AI 讓網路風險提高 10 倍，彙整 07-16／08-10／10-06 三次公開表態 |
@@ -145,8 +145,8 @@
 | [[topics/community-tech-patterns]] | 🌐 社群 | ongoing | 社群做法總覽：21 類依讀者會問的問題分成 8 個子頁，每頁有目前結論與逐則證據；已收斂的方向看 [[topics/community-pattern-trends]]　↳ 子故事：[[topics/community-cost]]、[[topics/community-creative-tools]]、[[topics/community-guardrails]]、[[topics/community-integrations]]、[[topics/community-interfaces]]、[[topics/community-memory]]、[[topics/community-multi-agent]]、[[topics/community-skills]] |
 | [[topics/community-large-codebase-workflow]] | 🌐 社群 | ongoing | 🗓️ 週更 大型 codebase 規模化開發主線——每條線先給「現在的答案」，再列子問題表；每個做法的證據見 [[topics/community-tech-patterns]] |
 | [[topics/community-pattern-trends]] | 🌐 社群 | ongoing | 🗓️ 週更 社群做法收斂成的九個方向：各自怎麼走到今天、你現有設計可以回頭檢查什麼；每種做法的原始證據與成熟度見 [[topics/community-tech-patterns]] |
-| [[topics/community-tech-discussions]] | 🌐 社群 | ongoing | 社群觀念爭論盤點 9 場：3 場還在吵、6 場僵住、暫無已吵出共識，每場標最後一則證據的日期與官方說法　↳ 子故事：[[topics/community-tech-discussions-archive]] |
-| [[topics/llm-wiki-pattern]] | 🌐 社群 | ongoing | Karpathy 式 LLM wiki 模式：三層＋三動作怎麼設計、外面九種公開實作各自最有辨識度的一招，以及本庫對照下來有什麼、缺什麼 |
+| [[topics/community-tech-discussions]] | 🌐 社群 | ongoing | 社群觀念爭論盤點 9 場：4 場還在吵、5 場僵住、暫無已吵出共識；研究限制反彈是現在最熱的一場，每場標最後一則證據的日期與官方說法　↳ 子故事：[[topics/community-tech-discussions-archive]] |
+| [[topics/llm-wiki-pattern]] | 🌐 社群 | monitoring | Karpathy 式 LLM wiki 模式：三層＋三動作怎麼設計、外面九種公開實作各自最有辨識度的一招，以及本庫對照下來有什麼、缺什麼 |
 | [[topics/safety-china-trust-dispute]] | 🏛️ 政策/安全 | resolved | 中美 AI 工具信任對峙：代理偵測指控 → 企業禁用 → 官方後門警示 vs 07-10 否認。記到 07-11，之後見 [[topics/anthropic-government-policy]]　↳ 子故事：[[topics/safety-china-trust-dispute-archive]] |
 | [[topics/ai-agent-safety]] | 🏛️ 政策/安全 | ongoing | AI agent 安全入口：現在什麼打得到你、官方擋到哪（沙箱才是安全邊界，Auto 與 deny-list 都不是）；提示注入、注入防法與別家 agent 中招、產品漏洞與誤操作、網攻與防守方放行各一個子頁　↳ 子故事：[[topics/ai-agent-safety-archive]]、[[topics/ai-agent-safety-cyber]]、[[topics/ai-agent-safety-injection-defense]]、[[topics/ai-agent-safety-product-vulns]]、[[topics/ai-agent-safety-prompt-injection]]、[[topics/ai-eval-boundary-incidents]] |
 | [[topics/anthropic-government-policy]] | 🏛️ 政策/安全 | ongoing | 出口管制已解除；現有九條線在動——五角大廈供應鏈風險黑名單上訴法院維持（09-25）、FTC 產品風險調查已發傳票（10-15），另三條已改到你的 Claude　↳ 子故事：[[topics/anthropic-government-policy-archive]] |
@@ -154,10 +154,10 @@
 | [[topics/anthropic-agent-stack]] | 🛠️ 工具/功能 | ongoing | 官方 agent 積木總覽：九塊積木各自為什麼出、讓你多做出什麼、怎麼疊；選型表與六層架構收附錄　↳ 子故事：[[entities/managed-agents]]、[[entities/managed-agents-archive]] |
 | [[topics/anthropic-product-matrix]] | 🛠️ 工具/功能 | ongoing | 產品 × 功能對照表：Claude app、Claude Code、Tag、Platform、Duet 五欄 × 15 項功能，每格附官方來源；產品專屬功能與專用版另列 |
 | [[topics/coding-workflow-guide]] | 💻 開發實務 | ongoing | 🗓️ 週更（官方指南每日） 程式開發實戰手冊：用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案——照階段查，不照工具查 |
-| [[topics/enterprise-cost-management]] | 💼 商業 | ongoing | 企業規模採用 Claude 的成本結構挑戰：Uber/Microsoft 案例、缺失工具、因應策略；11-23 新增即時成本控管功能報導　↳ 子故事：[[topics/enterprise-cost-management-archive]] |
+| [[topics/enterprise-cost-management]] | 💼 商業 | monitoring | 企業規模採用 Claude 的成本結構挑戰：Uber/Microsoft 案例、缺失工具、因應策略；11-23 新增即時成本控管功能報導　↳ 子故事：[[topics/enterprise-cost-management-archive]] |
 | [[topics/enterprise-tool-tracker]] | 💼 商業 | ongoing | 大型企業現在用哪套 AI 編碼工具、換過什麼；Alibaba 已禁用 Claude Code　↳ 子故事：[[topics/enterprise-tool-tracker-archive]] |
 | [[topics/anthropic-business]] | 💼 商業 | ongoing | Anthropic 的錢現在怎樣：指標表與 IPO 一句；往下鑽合作與算力（含跟 Google／Amazon／Microsoft 的關係）、風險與商業模式、上市與財報（含掛牌後股價離發行價多遠）　↳ 子故事：[[topics/anthropic-business-archive]]、[[topics/anthropic-business-risks]]、[[topics/anthropic-ipo]]、[[topics/anthropic-partnerships-compute]] |
 | [[topics/market-signals]] | 💼 商業 | ongoing | 投資訊號判讀（每日，判讀分四條子線）：先列買得到的標的，再照分析師六問逐則判，兩週後結算（教學型事件研究，非投資建議；事實在商業各頁）　↳ 子故事：[[topics/market-signals-archive]]、[[topics/market-signals-compute]]、[[topics/market-signals-customers]]、[[topics/market-signals-ipo]]、[[topics/market-signals-legal]] |
 | [[topics/market-lessons]] | 💼 商業 | ongoing | 投資判讀教材（週更）：判讀沉澱出的課程表（一課一列、押對了嗎）、未上市消息線各走到哪、S-1 先看五處 |
 | [[topics/recursive-self-improvement]] | 🏛️ 政策/安全 | ongoing | AI 遞歸自我改進：**官方 11-30 把下一個模型的預訓練延後至少六週，先補強權重防護與對齊**；官方量化自評與 RSP 門檻判定在子頁　↳ 子故事：[[topics/claude-research-use-restrictions]]、[[topics/recursive-self-improvement-archive]]、[[topics/rsi-company-disclosures]]、[[topics/rsi-warnings-reactions]] |
-| [[topics/ai-talent-flow]] | 💼 商業 | ongoing | AI 實驗室人才流動與對各公司影響：AMD 以約 82 億美元收購 World Labs、Fei-Fei Li 出任首席科學家；此前 Google DeepMind 高層與核心研究員異動、Anthropic 主要承接　↳ 子故事：[[topics/ai-talent-flow-archive]] |
+| [[topics/ai-talent-flow]] | 💼 商業 | ongoing | AI 實驗室人才流動與對各公司影響：Neel Nanda 12-19 辭職示警、Discovery Loop 募得 12 億美元；DeepMind 淨流出、Anthropic 主要承接；AMD 以約 82 億美元收購 World Labs　↳ 子故事：[[topics/ai-talent-flow-archive]] |

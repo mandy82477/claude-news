@@ -3,21 +3,21 @@ page: "topics/claude-research-use-restrictions"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
-inbound_links: 43
+days_since_news_subtree: 2
+inbound_links: 46
 attribution_count: 21
 attribution_last: "2026-12-24"
 top_source: "google-news"
 pending_count: 13
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-01-02"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -236,9 +236,10 @@ Fable 5、5.1、5.2 三代共用同一套前置安全分類器。請求被判為
 - **揭露來源**：GitHub Issues／anthropics/claude-code #61889（11/12 14:11 UTC），44 則留言、4 個 👍；issue 正文未取得，內容取自標題與日報摘要
 - **核心主張**：回報者稱已通過 CVP 核准，但在 claude.ai（非 Claude Code）開新對話問完全無害、非資安的問題仍被擋
 - **與既有敘事的關係**：與 #84352（Claude Code 端，201 則留言，08-12 起未解）同屬「通過審核仍被擋」；本則是 claude.ai 端首見，兩者是否同一機制未載。CVP 層級見「防守方能申請什麼」
-- 🔎 **查無官方**（標 2026-11-12｜查 #61889、CVP approved｜複 2026-12-26）｜**claude.ai 端誤擋是否已被官方確認**：2026-11-28 實查 [#61889](https://github.com/anthropics/claude-code/issues/61889)，無維護者回覆
+- 🔎 **查無官方**（標 2026-11-12｜查 #61889、CVP approved｜複 2027-01-23）｜**claude.ai 端誤擋是否已被官方確認**：2026-12-26 再查 [#61889](https://github.com/anthropics/claude-code/issues/61889)，無維護者回覆
   - 05-23 開立，44 則留言全為使用者；09-12 由 github-actions 以 inactive 自動關閉（`not_planned`，標籤 invalid／stale），11-12 自動鎖定
   - 官方未確認 claude.ai 端誤擋，亦未見修復說明
+  - 官方說明頁只泛稱核准者仍可能遇到拒答與攔截，未點名 claude.ai 或非資安問題（[support.claude.com](https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude)，2026-12-26 查）
 
 ### 官方把 Cyber Verification Program 擴為三層（2026-10-06）
 

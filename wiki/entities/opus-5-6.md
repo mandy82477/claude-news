@@ -4,15 +4,15 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-24"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "active"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 1
-inbound_links: 40
+days_since_news_subtree: 2
+inbound_links: 43
 attribution_count: 11
 attribution_last: "2026-12-24"
 top_source: "claude-changelog"
@@ -33,7 +33,7 @@ Anthropic 次旗艦模型最新世代，2026-12-21 發布，改進幅度優於 O
 **領域：** 🤖 模型
 **別名：** claude-opus-5-6
 **首次出現：** 2026-12-22（本站收錄；官方發布日 2026-12-21）
-**最後更新：** 2026-12-24
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-24
 
 > **語氣爭議**（2026-12-24）
@@ -176,7 +176,7 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 
 | 世代 | 狀態 | 退役下限 |
 |---|---|---|
-| [[entities/opus-5-5\|Opus 5.5]] | 前代，仍可呼叫；官方棄用頁列為 Active（2026-12-23 查證）| 不早於 2027-09-22 |
+| [[entities/opus-5-5\|Opus 5.5]] | 前代，仍可呼叫；官方模型頁標為 Legacy（2026-12-26 查證）| 不早於 2027-09-22 |
 | [[entities/opus-5\|Opus 5]] | Legacy | 不早於 2027-07-24 |
 | [[entities/opus-4-8\|Opus 4.8]] | Legacy | 不早於 2027-05-28 |
 | [[entities/opus-4-7\|Opus 4.7]] | Legacy | 不早於 2027-04-16 |

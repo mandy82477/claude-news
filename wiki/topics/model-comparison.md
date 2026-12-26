@@ -3,21 +3,21 @@ page: "topics/model-comparison"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 3
-inbound_links: 102
+days_since_news_subtree: 4
+inbound_links: 105
 attribution_count: 33
 attribution_last: "2026-12-22"
 top_source: "reddit"
-pending_count: 0
+pending_count: 1
 pending_overdue: 0
-pending_next_review: null
+pending_next_review: "2026-12-28"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -176,7 +176,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 官方模型頁列的典型用途：跑數小時的自主 coding agent、大規模 refactor、複雜系統工程、大量看圖的流程與 computer use（2026-12-23 查證）。
 - **Sonnet 5.6**：官方模型總覽頁的定位是「速度與智慧的最佳組合」，延遲標為 Fast（2026-12-23 查證）。不適合跨數十檔 refactor（改 Opus 5.6）或延遲敏感批量（改 Haiku 5.5）；thinking 關不掉，見 [[entities/sonnet-5-6]]。
 - **Haiku 5.5**：官方定位最便宜、最快的小型模型，1M context、128K 輸出（官方 models overview，2026-10-10 查證）。不適合多步驟深度推理（改 Sonnet 5.6）；prompt 超過 100K 即換價，見 [[entities/haiku-5-5#實付成本]]。
-- **Opus 5.5／Sonnet 5.5（前代）**：$4 / $20 與 $2 / $10，退役分別不早於 2027-09-22、2027-09-28；官方棄用頁仍列為 Active（2026-12-23 查證）。見 [[entities/opus-5-5]]、[[entities/sonnet-5-5]]。
+- **Opus 5.5／Sonnet 5.5（前代）**：$4 / $20 與 $2 / $10，退役分別不早於 2027-09-22、2027-09-28；官方模型頁標為 Legacy（2026-12-26 查證）。見 [[entities/opus-5-5]]、[[entities/sonnet-5-5]]。
 - **Sonnet 4.6**：$3 / $15、1M context，牌價高於 Sonnet 5.6；2026-12-08 起移出 chat／Cowork 選單，API 最早 2027-02-17 退役（[棄用頁](https://platform.claude.com/docs/en/about-claude/model-deprecations.md)，2026-12-12 查證）。新專案不選。
 - **更早的世代**：[[entities/opus-5|Opus 5]]、[[entities/opus-4-8|Opus 4.8]]、[[entities/opus-4-7|Opus 4.7]]、[[entities/sonnet-5|Sonnet 5]]、Fable 5.0／5.1、Haiku 4.5 只適合尚未遷移的既有流程，退役時程見各頁。
   - Haiku 4.5 沒有獨立頁：官方棄用頁仍列為 Active、退役不早於 2026-10-15（2026-12-23 查證）；寫死 `claude-haiku-4-5` 的 agent 建議改用 Haiku 5.5，見 [[entities/haiku-5-5]]。
@@ -234,7 +234,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Fable 5.1 升 5.2 | 四項破壞性變更，首項是改過 `system`／`tools` 後送回 thinking block 回 400 | 官方遷移指南（2026-11-14 查證） | 逐項見 [[entities/fable-5#你現在拿到的是什麼]] |
 | 從 Sonnet 4.6 或更早遷移 | 新 tokenizer 約多 30% token，牌價相同花費不同 | 官方定價頁（2026-08-29 查證） | 見 [[#換代的實付成本：牌價相同不等於花費相同]]，遷移前用 `count_tokens` 量 |
 | Sonnet 4.6 退役 | API 最早 2027-02-17 退役；chat／Cowork 選單已於 2026-12-08 下架 | 官方棄用頁（2026-12-12 查證） | 舊對話與排程任務要手動改選模型 |
-| Opus 5.5／Sonnet 5.5 何時停 | 仍列為 Active；退役分別不早於 2027-09-22、2027-09-28 | 官方棄用頁（2026-12-23 查證） | 不必急著遷移，先跑完 5.6 回歸 |
+| Opus 5.5／Sonnet 5.5 何時停 | 模型頁標 Legacy；退役分別不早於 2027-09-22、2027-09-28 | 官方模型頁與棄用頁（2026-12-26 查證） | 不必急著遷移，先跑完 5.6 回歸 |
 
 **表下細節**
 

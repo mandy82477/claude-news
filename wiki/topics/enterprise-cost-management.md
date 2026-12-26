@@ -1,16 +1,16 @@
 ---
 page: "topics/enterprise-cost-management"
 kind: "topic"
-status: "ongoing"
+status: "monitoring"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-07"
-status_main: "ongoing"
-days_since_news: 18
+status_main: "monitoring"
+days_since_news: 19
 parent: null
 children: "['topics/enterprise-cost-management-archive']"
 page_role: "hub"
-days_since_news_subtree: 18
+days_since_news_subtree: 19
 inbound_links: 46
 attribution_count: 13
 attribution_last: "2026-11-23"

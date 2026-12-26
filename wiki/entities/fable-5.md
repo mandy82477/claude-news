@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-16"
 status_main: "active"
-days_since_news: 9
+days_since_news: 10
 parent: null
 children: "['entities/fable-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 9
+days_since_news_subtree: 10
 inbound_links: 86
 attribution_count: 83
 attribution_last: "2026-12-16"
@@ -33,7 +33,7 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 **領域：** 🤖 模型
 **別名：** Fable 5, Fable 5.1, Fable 5.2, Claude Fable 5.2
 **首次出現：** 2026-06-09
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-16
 
 > **研究動態與下一代傳聞**（2026-12-16）
@@ -150,7 +150,7 @@ Fable 前面有一層安全分類器：請求被判為高風險時不會安靜�
 - **社群實測很少**：只有創意 coding 的單次展示（水下世界 97 KB／180 FPS、vibecoded 射擊遊戲），沒有長任務實測。
 - **多模型協作的數字是轉載**：「Fable 5 orchestrates, cheap models execute」宣稱以 46% 成本達到 96% 效能，經 Reddit 整理轉載（2026-07-08），原始官方發布連結未見，本站列為社群轉載而非官方基準。
 - **品質下降的回報：有，但未經證實**：發布首週社群回報 5.2 壓縮過勤、額度燒得快，全是單一貼文、未經複現，彙整在 [[topics/code-quality-decline#Fable 5.2 額度與 context 體感（2026-11-09 起）]]；尚無「哪類任務做不好」的回報。
-- **研究成果不等於產品版能力**：黎曼猜想、黑洞物理等聲稱多數用內部研究模型，驗證狀態見 [[topics/claude-research-results]]。
+- **研究成果不等於產品版能力**：多項數學聲稱用的是內部研究模型（黑洞兩題的官方標題則點名 Fable 5.2），驗證狀態見 [[topics/claude-research-results]]。
 
 ---
 

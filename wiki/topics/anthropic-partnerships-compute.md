@@ -3,15 +3,15 @@ page: "topics/anthropic-partnerships-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-21"
 status_main: "ongoing"
-days_since_news: 4
+days_since_news: 5
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 4
-inbound_links: 38
+days_since_news_subtree: 5
+inbound_links: 37
 attribution_count: 68
 attribution_last: "2026-12-21"
 top_source: "google-news"
@@ -69,13 +69,13 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 | EverWind（加拿大新斯科舍省） | 資料中心供電給 Claude；規模、金額、時程未見（10-16） | 計畫報導，簽署未載 | 目前無可見後果。下一個觸發點：規模與上線時程 |
 | Samsung Foundry | 代工 Anthropic 設計 AI ASIC，2 奈米；金額、產能未見（10-07） | 較 07 月洽談階段具體化，簽約未載 | 目前無可見後果（未見 Claude 改在該晶片上服務的時程） |
 | SpaceX | 每月 $12.5 億運算容量（媒體稱）；S-1 揭露合約上限最高 $120.5 億美元（11-29，媒體引 S-1）；官方 [05-06 公告](https://www.anthropic.com/news/higher-limits-spacex) 載 Colossus 1 全部容量，逾 300MW、22 萬顆 GPU（10-31 查證） | 官方 S-1 揭露合約上限；月費與期限仍為媒體稱 | 已見後果：05-06 官方隨 Colossus 1 容量提高用量上限。下一個觸發點：月費與期限的官方說法 |
-| Broadcom | 貸款租賃晶片：最高 $420 億（10-01）；華爾街銀行＋Blackstone 安排 $630 億融資（10-26，較 10-02 的 $600 億更新） | 規模已確認，條款未見 | 目前無可見後果。下一個觸發點：條款或交付時程 |
+| Broadcom | 貸款租賃晶片：最高 $420 億（03-31 簽約）；華爾街銀行＋Blackstone 安排 $630 億融資（10-26，較 10-02 的 $600 億更新） | 規模已確認，條款未見 | 目前無可見後果。下一個觸發點：條款或交付時程 |
 | Akamai | $116 億 7 年 CPU 算力，另有報導稱 $120 億（09-25） | 已簽，含認股權證約 770 萬股 | 目前無可見後果 |
 | Fluidstack | $500 億算力建置案，結構與時程未見（09-07） | 報導稱主導建置，簽署未載（僅標題） | 目前無可見後果 |
-| Nvidia（經 Lambda） | Lambda 簽 $350 億雲端運算合約；Hut 8 同額案推論為同一筆（09-01） | 已簽；11-10 修訂 S-1 媒體稱「可終止、公司無意終止」（11-28，見 [[topics/market-signals-compute]]） | 目前無可見後果；循環融資質疑屬評論 |
+| Nvidia（經 Lambda） | Lambda 簽 $350 億雲端運算合約；Hut 8 同額案推論為同一筆（09-01） | 已簽；招股書載「可終止、公司無意終止」（見 [[topics/market-signals-compute]]） | 目前無可見後果；循環融資質疑屬評論 |
 | Volta | 六年 $100 億，算力在挪威 Tydal（08-04） | 已簽 | 目前無可見後果 |
 | Riot Platforms | $90 億 20 年雲端運算協議（08-11） | 已簽 | 目前無可見後果 |
-| TeraWulf | $190 億 20 年肯塔基州園區租約（07-06）；Google 信用擔保支應該計畫，Google 付終止費可取得出租方 Raylan Data LLC 的股權（非上市的 TeraWulf Inc.；TeraWulf 8-K，11-04） | 已簽；新增 Google 信用擔保（含違約股權條款） | 目前無可見後果。下一個觸發點：擔保啟動條件揭露 |
+| TeraWulf | $190 億 20 年肯塔基州園區租約（07-06）；Google 信用擔保支應該計畫，Google 付終止費可取得出租方 Raylan Data LLC 的股權（非上市的 TeraWulf Inc.；TeraWulf 8-K，11-04） | 已簽；新增 Google 信用擔保（含違約股權條款） | 目前無可見後果。下一個觸發點：擔保金額揭露 |
 | AMD | 投資最高 $50 億並簽晶片協議；供應規模、股權比例未見（07-22） | 已簽 | 已見後果：Claude Mythos 3 天內幾乎全自主完成 AMD MI355X 核心運算 kernel 移植（11-17，Anthropic 向 IPO 投資人揭露）；對外計費與可用性細節未見 |
 | AWS | S-1 揭露承諾 $1,100 億（多家引 S-1，10-26）；先前報導逾 $1,000 億（09-06） | 已承諾 | 通路有價格後果：Bedrock 無 50% Batch 折扣，見 [[entities/pricing#通路：誰定價、怎麼開票]] |
 | Google | 直接投資最高 $400 億（04-24）；近 $2,000 億融資機制，結構未見（推論，08-04） | 投資已宣布，融資機制結構未見 | 融資無可見後果；Vertex AI 費率由 Google 自訂，見 [[entities/google-investment]] |
@@ -105,7 +105,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 
 **這張表只列會改到你拿得到什麼、或付多少的合作。** 其餘合作是公司擴張的紀錄，在下方一行制清單裡。
 
-**通路差異資料截至 2026-11-21，以 [[entities/pricing#通路：誰定價、怎麼開票]] 為準**（與 pricing「通路與乘數」同批；該頁 2026-11-21 查證：通路五條未變，惟官方已寫明資料落地 ×1.1 乘數適用於第一方 API、Claude Platform on AWS 與 Google Cloud「Anthropic 代管」，而 Google Cloud「Google 代管」與 Bedrock 走合作方自訂地區定價）。
+**通路差異資料截至 2026-12-26，以 [[entities/pricing#通路：誰定價、怎麼開票]] 為準**（與 pricing「通路與乘數」同批；該頁 2026-12-26 查證：通路、快取乘數、Batch 五折、資料落地 ×1.1、長脈絡不加價皆與上輪一致，只有 fast mode 清單換代）。
 
 | 合作方 | 會改到什麼 | 不會改到什麼 | 最後動態 |
 |---|---|---|---|
@@ -155,7 +155,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **Tessera**（2026-11-17）：Business Wire 報導 Tessera 把 Linked Billing 接上 Claude Platform，為官方 beta 公開測試後首個具名落地的企業合作方；規模與條款未見報導（Google News/Business Wire）
 - **Infor**（2026-11-18）：Techzine Global 報導企業軟體商 Infor 把 Claude 整合進製造業 ERP 系統，整合細節未附（Google News/Techzine Global）
 - **TSMC**（2026-11-11）：WSJ 標題稱台積電核准最高 10 億美元投資計畫，對象為 Anthropic 與 OpenAI；分配與條件未見（Google News/WSJ）
-- **Microsoft、Google（新增合約）**（2026-11-10）：The Information 標題稱 Anthropic 揭露與兩家新增逾 100 億美元合約，並稱與 Lambda 的交易可能取消；合約內容未見官方，媒體稱引 S-1/A：Lambda 為「可終止、公司無意終止」，非已取消（2026-11-28；Google News/The Information）
+- **Microsoft、Google（新增合約）**（2026-11-10）：The Information 稱與兩家新增逾 100 億美元合約、Lambda 交易可能取消；招股書載 Lambda 可終止、公司無意終止（12-26 查，見 [[topics/market-signals-compute]]；Google News/The Information）
 - **Stifel**（2026-11-10）：ThinkAdvisor 標題稱 Stifel 與 Anthropic 合作，把 Claude 帶給旗下理財顧問；規模與上線時程未見（Google News/ThinkAdvisor）
 - **IBM／Cisco（Mythos 5.2 導入計畫）**（2026-11-09）：IBM 宣布計畫將 Mythos 5.2 導入 Concert 平台做資安推理，Cisco AI Defense 同日宣布計畫用於紅隊測試；兩者均停在「宣布計畫」階段，未附具體上線時程（Google News/IBM；Google News/Cisco Blogs）。
   - Mythos 在資安面的用途與管控見 [[topics/ai-agent-safety-cyber#目前結論]]。
@@ -402,7 +402,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作，僅標題可用] CRN／Cisco：Cisco AI Defense 將以 Claude Mythos 做 AI 紅隊測試**：承接 11-09 IBM／Cisco 導入計畫，上線時程未載（Google News/CRN；Google News/Cisco Systems）
 
 #### 2026-11-05
-- **[資本支出] CoinDesk：若 Anthropic 違約，Google 可能依信用擔保條款取得 TeraWulf 這筆 190 億美元資料中心計畫的股權**：承接 11-04 Google 信用擔保報導，擔保啟動條件未見報導，見「算力與資金從哪來」TeraWulf 列（Google News/CoinDesk）
+- **[資本支出] CoinDesk：若 Anthropic 違約，Google 可能依信用擔保條款取得 TeraWulf 這筆 190 億美元資料中心計畫的股權**：承接 11-04 Google 信用擔保報導，報導當時未附啟動條件（後續 8-K 已載），見「算力與資金從哪來」TeraWulf 列（Google News/CoinDesk）
 - **[企業合作] ADWEEK：Anthropic 與 AP 達成首個內容授權合作，供選舉報導使用**：僅標題可用，授權範圍與費用未見報導，詳見「其餘合作」清單（Google News/ADWEEK）
 - **[企業合作] Yahoo Finance：教育出版商 McGraw Hill 將 K-12 課程整合進 Claude for Teachers**：僅標題可用，開放對象與上線時間未見報導，詳見「其餘合作」清單（Google News/Yahoo Finance）
 - **[企業合作] The Business Journals：非營利生物材料存放機構 Addgene 與 Anthropic 合作，將質體目錄整合進 Claude**：僅標題可用，開放對象未見報導，詳見「其餘合作」清單（Google News/The Business Journals）

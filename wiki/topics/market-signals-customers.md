@@ -3,21 +3,21 @@ page: "topics/market-signals-customers"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 7
 attribution_count: 22
 attribution_last: "2026-12-24"
 top_source: "google-news"
-pending_count: 21
+pending_count: 22
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-01-02"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -49,7 +49,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 現在怎麼判
 
 - **現在的答案**：價格在降（Opus 5.5、Haiku 5.5 牌價下修），客戶有進有出，但沒有一則被財報拆出對毛利率的影響；這頁的線很散，單看一則看不出方向。
-- **這週變了什麼**：對手開始比價——12-12 OpenAI 自報 GPT-6.3 Astra 成本只有十分之一，12-20 有報導拿 Grok 的 $2/$6 對比 Claude 的 $8/$40（比的是哪個 Claude 模型未附）。
+- **這週變了什麼**：12-21 的 5.6 兩款維持前代牌價，對手比價的壓力沒有換成降價。本輪結算的四列裡，判 MSFT／GOOGL 走弱那列被推翻（兩檔兩週都漲），其餘三列催化劑兩週都沒出現。
 - **讀的時候注意**：具名擴大與具名縮減並存，金額多數未經官方證實；「獨家」「十分之一」這類字眼先回官方頁對一次再用。
 - 一眼、結算與里程碑的記號怎麼讀見 [[topics/market-signals#近期判讀]]；你買得到的標的見 [[topics/market-signals#買得到的標的]]。
 
@@ -109,16 +109,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 回顧結算
 
-已結算 33 列：✅ 7、❌ 2、～ 仍懸 19、— 不可驗證 5，逐列在 [[topics/market-signals-archive#結算：定價、通路與客戶]]。下表只留還沒到結算日的；怎麼讀、四頁合計見 [[topics/market-signals#回顧結算]]。
+已結算 37 列：✅ 7、❌ 4、～ 仍懸 20、— 不可驗證 6，逐列在 [[topics/market-signals-archive#結算：定價、通路與客戶]]。下表只留還沒到結算日的；怎麼讀、四頁合計見 [[topics/market-signals#回顧結算]]。
 
 | 判讀日 | 線 | 當時判斷 | 催化劑（結算日） | 兩週後 | 對錯 |
 |---|---|---|---|---|---|
 | 2026-12-24 | Structured Outputs 計費 | ANT ⚖️（開線） | Anthropic 是否回應失敗率數字或補救方案；是否有具名企業客戶公開轉單或反映損失金額（2027-01-07） | ⏳ | ⏳ |
 | 2026-12-20 | 競品定價對標 | ANT 📉（第 4 則） | 原文或其他媒體是否指明比較的 Claude 模型版本；第三方效能與成本效益對比是否出現（2027-01-03） | ⏳ | ⏳ |
-| 2026-12-12 | 競品定價對標 | MSFT／GOOGL 📉（第 3 則） | 社群或第三方評測站是否獨立複現 Terminal-Bench 4.1 分數與成本比較；Anthropic 是否調整定價（12-26） | ⏳ | ⏳ |
-| 2026-12-08 | Intuit QuickBooks 整合 | INTU 〰（開線） | 整合開放的 Claude 方案範圍是否經官方進一步說明（12-22） | ⏳ | ⏳ |
-| 2026-12-08 | 使用額度到期規則 | ANT ⚖️（開線） | 官方是否說明適用方案範圍與是否回溯既有額度（12-22） | ⏳ | ⏳ |
-| 2026-12-08 | Tecan AI 藥物研發題材 | 本體不可買；Tecan 非美股標的 〰（開線） | 合作內容細節是否經官方或 Tecan 揭露（12-22） | ⏳ | ⏳ |
 
 ---
 
@@ -136,19 +132,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-11-20｜查 Citadel、金融業工作流｜複 2027-01-02）｜**Citadel、BNY 導入 Claude 的席位數與費用，官方站未載**：2026-12-05 查，[anthropic.com 金融服務頁](https://www.anthropic.com/news/claude-for-financial-services)（2025-07-15 發布、2026-04-10 更新）頁內未點名 Citadel 或 BNY，亦無席位或價格數字。
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)與 [claude.com/blog](https://claude.com/blog) 標題清單（至 12-18）無 Citadel、BNY 席位或費用稿，仍未載。
 - 搜尋摘要稱 [claude.com 金融服務頁](https://claude.com/solutions/financial-services)載有客戶引言——Citadel（核心工程主管稱分析師用於建立與更新覆蓋模型）、BNY（CIO 稱與自家 Eliza 平台合作讓流程有「數位員工」），範疇僅止於引言層級，原頁本環境未開。導入深度、席位數與費用無官方公告。
-- 🔎 **查無官方**（標 2026-11-13｜查 自建 MCP、agentic AI｜複 2026-12-26）｜**Schwab 自建 MCP 伺服器後，獨家合作條款是否已變動、是否接入其他 LLM 供應商**：RIABiz 報導僅標題可用，具體時程、範圍與獨家條款現況均未見官方說法。
+- 🔎 **查無官方**（標 2026-11-13｜查 自建 MCP、agentic AI｜複 2027-01-23）｜**Schwab 自建 MCP 伺服器後，獨家合作條款是否已變動、是否接入其他 LLM 供應商**：RIABiz 報導僅標題可用，具體時程、範圍與獨家條款現況均未見官方說法。
   - 2026-11-28 讀官方 [Claude 市集 Schwab Advisor Services 連接器頁](https://claude.com/marketplace/connectors/schwab-advisor-services)（2026-10 上架）：唯讀存取 Schwab Advisor Center 的部位、交易與警示，需 Schwab 託管顧問、經事務所負責人核可；
   - 未列任何具名 AI 平台（僅稱 approved third-party tools and AI services）、自稱非 AI 模型，全頁無「獨家」措辭。此為顧問端連接器，與 Schwab 11-12 公告的客戶端 MCP 伺服器（媒體稱僅對選定 Claude 用戶試行、日後支援其他 AI 平台，見上方 2026-12-05 已查證條）是否同一產品，頁面未載；
   - Schwab 新聞稿原頁本環境仍未取得；2026-12-05 搜尋摘要所見 11-12 稿內容見上方「已查證（2026-12-05…）」條：試行僅限 Claude 用戶、日後增加平台，無具名平台或時程。
-- 🔎 **查無官方**（標 2026-11-09｜查 Fable 5.2、快取讀取｜複 2026-12-26）｜**Fable 系列營收與毛利率是否拆分揭露，快取讀取降價對重度快取客戶帳單的實際影響是否有數字佐證**：官方文件只載費率，未載帳單影響或系列拆分。
+  - 2026-12-26 查：搜尋摘要所見 [Schwab 新聞稿](https://pressroom.aboutschwab.com/news-details/2026/Schwab-Announces-Platform-Enhancements-Including-MCP-Server-to-Connect-Clients-AI-Platforms-With-Their-Schwab-Accounts/default.aspx) 稱 MCP 伺服器試行僅限 Claude、數月內擴至其他模型；獨家條款官方仍未載。
+  - 另有搜尋摘要稱 schwab.com 的 AI 整合頁已列 ChatGPT 與 Claude，原頁本環境連不上、其他搜尋未能佐證，暫不採。
+- 🔎 **查無官方**（標 2026-11-09｜查 Fable 5.2、快取讀取｜複 2027-01-23）｜**Fable 系列營收與毛利率是否拆分揭露，快取讀取降價對重度快取客戶帳單的實際影響是否有數字佐證**：官方文件只載費率，未載帳單影響或系列拆分。
   - 2026-11-28 讀官方 [定價文件](https://platform.claude.com/docs/en/about-claude/pricing)：快取讀取每百萬 token——Fable 5.2／Mythos 5.2 $0.20（基礎輸入 $8 的 0.025 倍）、Fable 5.1／Mythos 5.1 $0.25（基礎 $10 的 0.025 倍）、Fable 5／Mythos 5 $1（0.1 倍）。
   - 0.025 倍自 5.1 起，5.2 沿用；5.2 較 5.1 降 20%（只隨基礎價下降）、較 Fable 5 降 80%。原題「降至 0.025 倍」前提有誤，已在 11-09 事件段加註更正。S-1 原文本環境連不上，系列拆分未核對。
-- 🔎 **查無官方**（標 2026-11-09｜查 IBM Concert、Cisco AI Defense｜複 2026-12-26）｜**IBM Concert、Cisco AI Defense 導入 Mythos 5.2 是否正式上線並公布時程或合約金額**：IBM、Cisco Blogs 報導僅標題可用，上線時程、整合深度與是否為付費採購均未見官方說法。
+  - 2026-12-26 重讀官方定價文件：Fable 5.2 快取讀取仍為每百萬 token $0.20，仍無系列營收、毛利率或帳單影響數字。
+- 🔎 **查無官方**（標 2026-11-09｜查 IBM Concert、Cisco AI Defense｜複 2027-01-23）｜**IBM Concert、Cisco AI Defense 導入 Mythos 5.2 是否正式上線並公布時程或合約金額**：IBM、Cisco Blogs 報導僅標題可用，上線時程、整合深度與是否為付費採購均未見官方說法。
   - 2026-11-28 查：Anthropic 官方站無 IBM 或 Cisco 導入公告（[Project Glasswing 頁](https://www.anthropic.com/glasswing)只載 Cisco 為 2026-04-07 的啟動夥伴、使用 Mythos Preview，未載 IBM）；
   - 官方 [IBM 公告](https://www.ibm.com/new/announcements/ibm-plans-to-bring-anthropic-s-claude-mythos-cyber-reasoning-into-ibm-concert)與 Cisco 部落格只稱「計畫（plans to）」、未載上線日期（2026-11-28 於 [[topics/ai-agent-safety-cyber]] 同題查證；
   - 本環境連不上 ibm.com、blogs.cisco.com，未自行開啟）。
   - 媒體稱（Network World、Le Monde Informatique、Unite.AI 等）：兩家 11-09 各自宣布，是兩項獨立整合——Cisco 把 Mythos 加入 AI Defense 做自適應紅隊測試（僅限已註冊授權目標）；
   - IBM 計畫把 Mythos 資安推理加入 Concert Protect，媒體稱目標 2027 年初正式上市（GA），官方公告未載日期；均未見合約金額，各報未載「5.2」版本，僅稱 Mythos。
+  - 2026-12-26 再查：Anthropic 新聞室無相關稿；搜尋未見任一家宣布正式上市或合約金額，IBM 時程仍是媒體稱 2027 年初。
 - 🔎 **查無官方**（標 2026-10-29｜查 4,800、Financial Advisors｜複 2027-01-02）｜**Anthropic 向 Claude for Financial Advisors 用戶提供 4,800 美元額度抵用的適用範圍與期限是否經官方說明**：官方新聞室至 11-10 未載，前提需更正。
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無相關稿，仍未載。
   - 媒體稱（[InvestmentNews](https://www.investmentnews.com/transformation/schwab-offers-4800-credit-to-cover-claude-enterprise-seat-cost-for-rias/268779)）：4,800 美元額度由 Schwab 提供、非 Anthropic，等於 20 席企業方案一年最低消費，11 月 30 日前簽約者適用，token 用量費另計；是否延長未見報導。
@@ -174,15 +174,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無相關稿，仍未載。
   - 自 2026-10-01 起集中出資的 Claude Enterprise 每人每月 $29，超額須掛專案或團隊預算；此前部分員工月耗 $500–1,000；是否涵蓋 Claude Code 未載。Anthropic 於 09-18 官方公告的是[另案 Accenture 合作](https://www.anthropic.com/news)，與此上限無關（2026-10-31 查）。
   - 2026-12-05 再查：仍無 Accenture 或 Anthropic 官方說明；後續報導（TechRadar、Cybernews 等）皆引 404 Media，涵蓋 Claude Code 與否、受上限約束人數、Accenture 向 Anthropic 付費額均未載。
-- 🔎 **查無官方**（標 2026-10-09｜查 Azure Marketplace、17,600｜複 2026-12-26）｜**Microsoft／Anthropic 是否回應 Marketplace 轉售帳務爭議**：10-24 查 [定價文件](https://platform.claude.com/docs/en/about-claude/pricing)：Foundry 經 Azure Marketplace 以 CCU 計量、月出帳後付，未載贊助額度是否適用；兩家對此案無公開聲明。
+- 🔎 **查無官方**（標 2026-10-09｜查 Azure Marketplace、17,600｜複 2027-01-23）｜**Microsoft／Anthropic 是否回應 Marketplace 轉售帳務爭議**：10-24 查 [定價文件](https://platform.claude.com/docs/en/about-claude/pricing)：Foundry 經 Azure Marketplace 以 CCU 計量、月出帳後付，未載贊助額度是否適用；兩家對此案無公開聲明。
   - 媒體稱（The Register、Microsoft 社群討論串）：新創 Vegalabs 帳單約 $17,600（稅前），Microsoft 稱市集夥伴收費無法調整，Anthropic 立場據創辦人轉述為看不到 Foundry 用量、無法退款；Microsoft 贊助額度條款排除經市集購買的 Anthropic 模型。
   - 2026-11-28 再讀 [定價文件](https://platform.claude.com/docs/en/about-claude/pricing)：Foundry 經 Azure Marketplace 以 CCU（每 CCU $0.01）計量、每小時回報、月出帳、僅事後付款（無預付額度）；仍無贊助額度是否適用的說明，anthropic.com 檢索也未見兩家針對此案的聲明。
-- 🔎 **查無官方**（標 2026-10-07｜查 Grok、Midjourney、Suno、整合細節｜複 2026-12-26）｜**Grok Bot 整合 Claude／Midjourney／Suno 的範圍是否獲官方證實**：2026-10-24 檢索未見 Anthropic、Suno 的公開聲明。
+  - 2026-12-26 重讀定價文件：仍未載贊助額度是否適用；搜尋未見兩家公開聲明或退款結果。
+- 🔎 **查無官方**（標 2026-10-07｜查 Grok、Midjourney、Suno、整合細節｜複 2027-01-23）｜**Grok Bot 整合 Claude／Midjourney／Suno 的範圍是否獲官方證實**：2026-10-24 檢索未見 Anthropic、Suno 的公開聲明。
   - 媒體稱（AI Musicpreneur 轉述 Musk 在 X 的貼文）：Grok @Bot 將依任務選用最佳後端模型，含 Claude Opus 5.5、Midjourney、Suno；屬計畫陳述，不是已確認的產品整合，任務路由範圍、計費與時程均未載。
   - 2026-11-28 再查：Anthropic 官方站仍無相關稿；x.ai 官方頁本環境連不上。媒體稱（The Next Web、Music Business Worldwide 轉述 Musk 10-07 的 X 貼文）；數家媒體稱一週後 Grok Bot 產品頁未列 Claude、Midjourney、Suno，Suno 啟用時程未定，資料共享條款未公布。
-- 🔎 **查無官方**（標 2026-10-05｜查 Meta、Microsoft、減少內部使用｜複 2026-12-26）｜**Meta、Microsoft 內部使用限縮政策是否獲官方證實**：10-24 查證：兩家與 Anthropic 均無官方稿；金額與動機見上方判讀，多家二手轉述一致，兩家均未取消合約。日報 10-07 `訊` 為探針假命中，已移除。
+  - 2026-12-26 再查：Anthropic 新聞室無相關稿，搜尋未見整合上線或 Anthropic 回應。
+- 🔎 **查無官方**（標 2026-10-05｜查 Meta、Microsoft、減少內部使用｜複 2027-01-23）｜**Meta、Microsoft 內部使用限縮政策是否獲官方證實**：10-24 查證：兩家與 Anthropic 均無官方稿；金額與動機見上方判讀，多家二手轉述一致，兩家均未取消合約。日報 10-07 `訊` 為探針假命中，已移除。
   - 媒體稱（The Information 引知情人士，經 Dealroom、Let's Data Science 等轉述）：Microsoft 發言人確認內部預設編碼模型改用 OpenAI、工程師仍可選 Claude；Meta 與 Anthropic 均無公開說法。
-  - 2026-11-28 再查：anthropic.com 與 support.claude.com 無相關稿，Meta、Microsoft 亦無公開聲明；上方結論不變，與 [[topics/market-lessons]] 兩處同步為 複 2026-12-26。
+  - 2026-11-28 再查：anthropic.com 與 support.claude.com 無相關稿，Meta、Microsoft 亦無公開聲明；上方結論不變，與 [[topics/market-lessons]] 同一件事。
+  - 2026-12-26 再查：Anthropic 新聞室無相關稿；搜尋結果仍全部源自 The Information 10-05 一報。
 - 🔎 **查無官方**（標 2026-10-01｜查 Barclays、採用率｜複 2027-01-15）｜**Barclays 2026 年底開發者採用率 50% 目標是否達成**：2026-11-14 重查 [Anthropic 官方稿](https://anthropic.com/news/barclays-scales-claude)（10-01），50% 是預期目標，不是已達成數字。
   - 年底前不會有可查的達成數字，故複查日設在 2027-01-15；2026-11-14 重讀官方稿原文無變。
   - 官方原文：「expects Claude Code adoption to reach 50% of its developer population by the end of 2026」。合約金額與席位數官方稿無此項；達成與否要等年底後才有可查的數字。

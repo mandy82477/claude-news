@@ -4,22 +4,22 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-25"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
-days_since_news_subtree: 0
-inbound_links: 125
+days_since_news_subtree: 1
+inbound_links: 126
 attribution_count: 881
 attribution_last: "2026-12-18"
 top_source: "github-issues"
 pending_count: 9
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2026-12-27"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -130,8 +130,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-12-19 查 claude.com/changelog，僅 12-16 外掛登入條目的合作夥伴圖示牆見 Vercel，未載此功能；若屬 Vercel 平台功能，須 Vercel 官方佐證
 - 🔎 **查無官方**（標 2026-12-04｜查 security-review、deprecated｜複 2027-01-02）｜**Release notes 大改版移除 `/security-review`、1M context 等段落**：新增段落見 [[entities/claude-science]]、[[entities/managed-agents]]；移除原因未載。
   - 2026-12-19 查：CHANGELOG 近期仍有 `/security-review` 的修復條目，指令未見移除公告
-- 🔎 **查無官方**（標 2026-11-26｜查 Google Drive、file browser｜複 2026-12-26）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：官方說明中心現只有挑檔器，獨立的檔案瀏覽介面官方未載。
+- 🔎 **查無官方**（標 2026-11-26｜查 Google Drive、file browser｜複 2027-01-09）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：官方說明中心現只有挑檔器，獨立的檔案瀏覽介面官方未載。
 - 挑檔器用法：聊天按「+」選「Add from Google Drive」、可選最近檔案或貼連結；專案 Files 區可加 Drive（僅私人專案）（[來源](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)，2026-12-12 查證）。
+  - 2026-12-26 再查同頁仍只有挑檔器；[claude.com/changelog](https://claude.com/changelog) 首屏（12-18 至 12-22）無此項
 - **財經媒體（The Motley Fool，2026-11-17）稱 Anthropic 推出「Claude Sheets」屬實**：官方說明中心已有 [Get started with Claude Sheets](https://support.claude.com/en/articles/18324300)（beta，2026-11-10 起，2026-12-05 查證）；非 Claude Code 功能，細節見 [[entities/claude-workspace-suite]]。
 - **Anthropic 使用政策更新：新增禁止對模型持續且無謂的辱虐行為**：官方公告（2026-10-08 發布、**2026-11-12 生效**）新增「sustained and needless abusive or cruel behavior toward our models」禁令，僅針對無明顯目的的極端情況
   - 一般挫折、反駁、黑暗創作題材與模型測試／研究不在範圍，主要執行手段仍是 Claude 結束對話。Forbes 2026-11-06 報導的「別對 Claude 太差」即此條（來源：[2026 usage policy update](https://anthropic.com/news/2026-usage-policy-update)，查證 2026-11-21）

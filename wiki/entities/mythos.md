@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-18"
 status_main: "active"
-days_since_news: 7
+days_since_news: 8
 parent: null
 children: "['entities/mythos-archive']"
 page_role: "hub"
-days_since_news_subtree: 7
+days_since_news_subtree: 8
 inbound_links: 51
 attribution_count: 51
 attribution_last: "2026-12-18"

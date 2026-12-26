@@ -4,14 +4,14 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "active"
-days_since_news: 1
+days_since_news: 2
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 35
 attribution_count: 73
 attribution_last: "2026-12-24"
@@ -44,7 +44,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現在該跟哪條
 
-- **stable＝2.1.352、latest＝2.1.358**（npm dist-tags，查證 2026-12-26），差 6 個版號；**stable 本週沒有前進**（仍是 12-17 的 2.1.352），上一輪一次跳 20 個版號（2.1.332→2.1.352）是本站記錄以來最大一次跳躍。latest 多出的 2.1.353–358 中，**2.1.354–358 本站尚未逐版核對破壞性變更**，跟 latest 的人先看官方 changelog。
+- **stable＝2.1.352、latest＝2.1.358**（npm dist-tags，查證 2026-12-26），差 6 個版號；**stable 本週沒有前進**（仍是 12-17 那版）。
+- latest 多出的 2.1.353–358 中，**2.1.354–358 本站尚未逐版核對破壞性變更**，跟 latest 的人先看官方 changelog。
 - **⚠️ 從 2.1.332 以前升上來不是無痛的**：2.1.333～352 之間新增了四項會打到一般使用者的破壞性變更（已在現行 stable 裡，升上來一次吃下）
   - **`CLAUDE_CONFIG_DIR` 有設時 `~/.claude` 指令檔不再載入**（2.1.347）：要保留就在該目錄的 `CLAUDE.md` 加一行 `@~/.claude/CLAUDE.md`，否則你的全域指令會靜默消失
   - **`Bash(rm *)`／`Bash(sed *)` 這類允許規則不再涵蓋經 `xargs` 執行的同一指令**（2.1.347）：改問或在 `claude -p` 直接拒絕，無人值守腳本會卡住
@@ -59,7 +60,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2.1.347–352 另改了 `--nested-model-access`、無 workspace trust 下的 git 讀取條件、`EnterWorktree` 拒絕 submodule 與非起始 repo
   - 告警日誌字樣也換了：`may be severed`／`NOT reaching the child` 已移除，改找 `WARNING` 行
   - 升級前先更新告警規則與 `git` wrapper 允許的子指令
-- **latest 現在只多出 2.1.353**：MCP 伺服器技能轉正式發布、`claude -p --output-format json` 新增 `earlier_results`、`ctrl+x d` 拒絕被擋的站台或指令；另修了 2.1.352 的一個回歸（受管 `sandbox` 設為 `false` 這類無效值反而會開啟沙箱並擋掉全部站台）。
+- **latest 多出 2.1.353–358**（2026-12-26 查證）；**2.1.354–358 尚未逐版核對**，已知 2.1.354 起 `/big-bets`、`/desktop` 逐步開放。
+- 已核對的是 **2.1.353**：MCP 伺服器技能轉正式發布、`claude -p --output-format json` 新增 `earlier_results`、`ctrl+x d` 拒絕被擋的站台或指令；另修了 2.1.352 的一個回歸（受管 `sandbox` 設為 `false` 這類無效值反而會開啟沙箱並擋掉全部站台）。
 - **本輪新進 stable 的**（2.1.333～352）：
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。

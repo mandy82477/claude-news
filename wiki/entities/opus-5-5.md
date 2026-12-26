@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 3
+days_since_news_subtree: 4
 inbound_links: 39
 attribution_count: 48
 attribution_last: "2026-12-22"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **別名：** claude-opus-5-5
 **首次出現：** 2026-09-23（本站收錄；官方發布日 2026-09-22）
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-22
 
 > **Opus 5.6 正式發布**（2026-12-22）
@@ -45,7 +45,7 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 
 | 你會問 | 答案 |
 |---|---|
-| 還能不能用 | 可以。官方棄用頁仍列為 Active，退役不早於 2027-09-22（2026-12-23 查證）；Enterprise 方案的 Claude Code 預設仍是它 |
+| 還能不能用 | 可以。官方模型頁標為 Legacy，退役不早於 2027-09-22（2026-12-26 查證）；Enterprise 方案的 Claude Code 預設仍是它 |
 | 該換到哪 | [[entities/opus-5-6\|Opus 5.6]]（2026-12-21 發布）。達不到 5.6 資料保留要求的組織，官方建議留在 5.5 |
 | 換過去額度會怎樣 | 牌價相同，訂閱裡一樣吃共用的週上限；但 5.6 每個任務的輸出 token 較多，用量可能上升，官方沒給數字 |
 | 換過去行為會怎樣 | 三項會出錯的變更，另外擋得更多：密碼學與數學研究、LLM 預訓練研究。見 [[entities/opus-5-6#你現在拿到的是什麼]] |
@@ -53,7 +53,7 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 | 模型 ID 與牌價 | `claude-opus-5-5`；輸入 $4／輸出 $20（每百萬 token），快取讀取 $0.20 |
 | 這頁還值得看什麼 | 官方基準表與「降智觀感」爭議留在本頁；prompt 寫法 5.6 沿用本頁「跟它怎麼說話」，只改官方點名的幾處 |
 
-**2026-12-22 最新**：11-25 的 Opus 5.6 傳言於 12-21 證實——Anthropic 發布 [[entities/opus-5-6|Opus 5.6]]，官方稱改進優於 Opus 5.5、價格相同；完整發布細節見該頁。Opus 5.5 沒有改列 Legacy：官方棄用頁仍列為 Active（2026-12-23 查證）。
+**2026-12-22 最新**：11-25 的 Opus 5.6 傳言於 12-21 證實——Anthropic 發布 [[entities/opus-5-6|Opus 5.6]]，官方稱改進優於 Opus 5.5、價格相同；完整發布細節見該頁。[官方模型頁](https://platform.claude.com/docs/en/models/opus-5-5/overview)現標為 Legacy，棄用頁狀態欄仍寫 Active（2026-12-26 查證）。
 
 定價與方案內含見 [[entities/pricing]]，這份工作該用哪個模型見 [[topics/model-comparison]]，資安防護機制與安全爭論脈絡見 [[topics/ai-agent-safety]]。
 

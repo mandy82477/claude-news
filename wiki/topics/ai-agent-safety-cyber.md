@@ -3,21 +3,21 @@ page: "topics/ai-agent-safety-cyber"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 28
 attribution_count: 98
 attribution_last: "2026-12-23"
 top_source: "google-news"
 pending_count: 26
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2026-12-29"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-23
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防護研究為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -369,11 +369,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：單一來源（反極端主義研究機構），僅標題層級，Anthropic 官方未回應或證實，可信度待第二來源佐證
 - **AI／Claude Code 在擴散路徑中的角色**（查證 2026-12-05）：媒體稱（AP 經 [SecurityWeek](https://www.securityweek.com/users-in-houthi-held-yemen-tried-to-develop-advanced-weapons-with-ai-anthropic-says/)、CTV）Anthropic 2026-09-11 報告指胡塞控制的葉門北部有一組用戶用 Claude Code 取代人類軟體工程師開發導引、導航與控制軟體，涉及高超音速滑翔飛彈等三項武器計畫；
   - 未造出可運作裝置，僅一次導引火箭測試失敗（用戶回頭問 Claude 失敗原因而被發現），帳號已封鎖並與公私夥伴分享。分析師 Trevor Ball 質疑其實際製造能力。
-  - 🔎 **查無官方**（標 2026-11-16｜查 Trevor Ball、Houthis｜複 2026-12-26）｜**本條 11-16 GNET 標題與該 09-11 報告是否同一則**：官方報告未點名胡塞，GNET 原文取不到，無從核對
+  - 🔎 **查無官方**（標 2026-11-16｜查 Trevor Ball、Houthis｜複 2027-01-23）｜**本條 11-16 GNET 標題與該 09-11 報告是否同一則**：官方報告未點名胡塞，GNET 原文取不到，無從核對
     - 2026-12-12 直讀 [Anthropic〈Countering misuse of AI: September 2026〉](https://www.anthropic.com/threat-intelligence-report-september-2026)（2026-09-10）GTG-87001 案
     - 官方只稱「葉門北部的一組威脅行為者」；確認用 Claude Code 取代人類軟體工程師開發導引軟體
     - 導引火箭實地測試失敗後數小時內回頭問 Claude 原因；封鎖帳號並與公私部門夥伴分享情資
     - 報告全文未出現 Trevor Ball，其質疑屬媒體引述的第三方分析
+    - 2026-12-26 再讀官方 9 月報告：仍只稱葉門北部威脅行為者（GTG-87001）；GNET 該文搜尋未得
 
 %% 2026-11-14 /wiki-lint 5i：以下兩則由母頁 `### 未歸類` 分派進本頁——皆為官方安全研究表態，答不出母頁四問（非注入載體、非產品漏洞、非評測越界），依本頁「官方非資安的安全政策表態」收。主編判定與理由見 log %%
 
@@ -439,9 +440,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **性質判斷**：屬「防守方」陣營採用官方網攻能力做防禦／測試用途；模型層能力與 Mythos 5.2 發布本身見 [[entities/mythos]]，企業採用面見 [[topics/anthropic-business]]
 - **可信度評估**：兩則均為企業官方公告經 Google News 轉載，互動 0，僅標題層級可用，兩案均未附上線時程
 - **2026-11-11 更新（再報導）**：Network World（11/11 12:12 UTC）以〈Cisco boosts its AI Defense platform with Anthropic’s Claude Mythos〉再報導，無可讀內文，仍無上線時程
-- 🔎 **查無官方**（標 2026-11-09｜查 Concert、Cisco AI Defense｜複 2026-12-26）｜**上線時程**：2026-11-28 查官方，IBM、Cisco 均只稱計畫，均未載上線日期
+- 🔎 **查無官方**（標 2026-11-09｜查 Concert、Cisco AI Defense｜複 2027-01-09）｜**上線時程**：2026-11-28 查官方，IBM、Cisco 均只稱計畫，均未載上線日期
   - [IBM 公告](https://www.ibm.com/new/announcements/ibm-plans-to-bring-anthropic-s-claude-mythos-cyber-reasoning-into-ibm-concert)：把 Mythos 程式碼掃描導入 Concert Protect，走「掃描、證明可利用、修補」，修補搭配 Red Hat Lightwell
   - [Cisco 部落格](https://blogs.cisco.com/?p=499874)：AI Defense 紅隊測試框架將加入 Mythos 推理，只對已登記授權目標運作，客戶不直接接觸模型，「即將」限特定企業提供
+  - 2026-12-26：媒體稱 IBM 目標 2027 年初正式上市、Cisco 稱即將限特定企業提供（[FourWeekMBA](https://fourweekmba.com/ai-ibm-plans-claude-mythos-for-2027-cisco-at-no-extra-cost/)，搜尋摘要）
 
 #### Moneycontrol／MediaNama：CERT-In 取得 Claude Mythos 存取權測試資安漏洞，同日專訪談 AI agent 事故通報義務與提示注入歸責（2026-11-04 新增）
 
@@ -522,10 +524,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 21 年漏洞是兩個設定衝突：一個要求每個客戶端出示憑證，另一個本意只是延後檢查卻把檢查整個關掉，使「只收信任客戶端」的伺服器對任何人開放；官方文章未指名受影響專案。
   - 修補：OpenSSH 已由 Anthropic 回報並附修補，10.5 把 ML-DSA 相關檢查移到解析之前、10.6 補完 10.5 的缺口；其餘專案的修補狀態與 CVE 編號官方文章均未載（[The Next Web](https://thenextweb.com/news/claude-attack-surface-reduction-493-issues-openssh) 2026-10-21 同）
 - **性質判斷**：官方／第三方防護能力展示，非漏洞或攻擊事件，不列入「現在還擋不住的攻擊」表；是否源自 10-09 Cyber Mission 開源漏洞免費掃描計畫未見報導證實（推論：兩者議題高度重疊）；已列入「模型網攻能力與防護」
-- 🔎 **查無官方**（標 2026-11-08｜查 OpenSSH、ML-DSA、493 項清單｜複 2026-12-26）｜**完整 493 項清單與 OpenSSH 以外專案的修補時程、CVE 編號**：2026-12-12 再讀官方 [attack surface reduction](https://www.anthropic.com/research/attack-surface-reduction)（2026-10-20）仍未載
+- 🔎 **查無官方**（標 2026-11-08｜查 OpenSSH、ML-DSA、493 項清單｜複 2027-01-23）｜**完整 493 項清單與 OpenSSH 以外專案的修補時程、CVE 編號**：2026-12-12 再讀官方 [attack surface reduction](https://www.anthropic.com/research/attack-surface-reduction)（2026-10-20）仍未載
   - 只給類別層級數字（受控組 93 個不必要的預認證攻擊面；162 個安全敏感設定組合中 94 個靜默停用控制）
   - 無完整清單、無附錄或儲存庫連結、無 CVE；唯一時程是 OpenSSH（10.5 把檢查移到解析前，10.6 完成）
   - 官方文中只交代 OpenSSH 回報並附修補（10.5、10.6），其餘專案無揭露或修補狀態
+  - 2026-12-26 再讀該文與 12-22 [OSS Scanner 進度文](https://www.anthropic.com/research/oss-scanner-dec-2026)，均未載清單、CVE 或其他專案時程
 - **可信度評估**：單一來源，原文未可讀，互動 0，訊號強度低
 
 #### Anthropic 官方研究：用 Claude 分析並降低程式碼的攻擊面（2026-10-21 新增，官方防護研究）
@@ -540,9 +543,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Google News／朝日新聞（2026-10-21 04:04 UTC，互動 0；只有摘要，原文無可讀內文，以標題判讀）
 - **核心主張（僅標題可用）**：報導稱在與 AI 相關的網路攻擊案件所使用的伺服器上發現 Claude Code 的蹤跡；具體攻擊鏈、調查單位與受害範圍均未見報導
 - **性質判斷**：屬「別人拿 Claude Code 打別人」的濫用態勢，不是 Claude 產品本身的攻擊面，不列入母頁「現在還擋不住的攻擊」表；已列入「## 模型網攻能力與防護」，與既有 10-07 CyberXero、09-14 ShinyHunters 同屬濫用態勢系列
-- 🔎 **查無官方**（標 2026-10-21｜查 AI-linked cyberattacks｜複 2026-12-26）｜**朝日新聞該篇內容**：2026-12-12 再以日文搜尋（朝日新聞、Claude Code、GMO、ARTEX）仍未找到該篇朝日報導；GMO 官方[報告](https://gmo-cybersecurity.com/blog/20261019/)（2026-11-22 讀）只載 ARTEX，未提 Claude Code。
+- 🔎 **查無官方**（標 2026-10-21｜查 AI-linked cyberattacks｜複 2027-01-23）｜**朝日新聞該篇內容**：2026-12-12 再以日文搜尋（朝日新聞、Claude Code、GMO、ARTEX）仍未找到該篇朝日報導；GMO 官方[報告](https://gmo-cybersecurity.com/blog/20261019/)（2026-11-22 讀）只載 ARTEX，未提 Claude Code。
   - 搜到一則相近日本報導（GMO Cybersecurity by Ierae 稱在 6 台海外攻擊伺服器發現中國製 AI agent「ARTEX」痕跡，約 20 家日本企業為目標，2026-11-22 對照 GMO 官方報告修正），其中並未提及 Claude Code；攻擊鏈、調查單位仍未見。
-    - 🔎 **查無官方**（標 2026-10-21｜查 GMO Cybersecurity、ARTEX｜複 2026-12-26）｜**該日本報導與朝日新聞所指是否同案**：2026-11-22 查 GMO 官方報告與 ScanNetSecurity，兩者均未提 Claude Code 或朝日新聞；2026-12-12 日文搜尋亦無新證據，同案與否仍無證據
+    - 🔎 **查無官方**（標 2026-10-21｜查 GMO Cybersecurity、ARTEX｜複 2027-01-23）｜**該日本報導與朝日新聞所指是否同案**：2026-11-22 查 GMO 官方報告與 ScanNetSecurity，兩者均未提 Claude Code 或朝日新聞；2026-12-12 日文搜尋亦無新證據，同案與否仍無證據
+      - 2026-12-26 日文搜尋仍無同案證據
+  - 2026-12-26 再以日文搜尋仍未找到該篇；GMO 官網本次連不上
 - **可信度評估**：單一來源，經 Google News 轉載，原文未可讀，互動 0，訊號強度低
 
 #### Anthropic 發布 2026 美國期中選舉防護措施報告：抽樣 25 萬則對話，政治中立性評測 99% 為最中立版本（2026-10-15 新增，官方安全政策表態）

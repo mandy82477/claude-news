@@ -3,21 +3,21 @@ page: "topics/market-signals-legal"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 6
 parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 5
+days_since_news_subtree: 6
 inbound_links: 19
 attribution_count: 19
 attribution_last: "2026-12-20"
 top_source: "google-news"
 pending_count: 20
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2026-12-30"
 pending_signalled: 3
 staleness_exempt: null
 signal: "健康"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-11
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-20
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：訴訟、機關調查、政府採用與流失 15 條線 24 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -50,7 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 現在怎麼判
 
 - **現在的答案**：還沒有一件落到金額——沒有判決、罰款或和解數字，所以這頁的結算多半是「仍懸」；官司與立法走完一格通常比兩週長。
-- **這週變了什麼**：12-16 多州政府提告，要求法院叫停最先進 AI 的開發（州別與法律依據未附）；同日官方說 METR 已進駐公司內部，並呼籲 2027 年前立法要求全產業跟進。
+- **這週變了什麼**：12-22 METR 公布對官方 agent 控制與監控系統的評估（媒體稱說謊作弊比官方掌握更嚴重，原始報告本站未讀到）；12-23 官方定案「受規範模型」提示與輸出至少留存 30 天，ZDR 只有既有 Legacy ZDR 的合格企業保得住。本輪結算四列全是 ～ 仍懸或 ❌，沒有一件落到金額的狀況沒變。
 - **最近的硬日期**：紐約州 AI 安全法 2027-01-01 生效，首次違規罰款最高 100 萬美元；對公司規模很小，要看的是監督辦公室的第一個動作。
 - 一眼、結算與里程碑的記號怎麼讀見 [[topics/market-signals#近期判讀]]；你買得到的標的見 [[topics/market-signals#買得到的標的]]。
 
@@ -94,35 +94,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 機制：州政府握有檢察總長辦公室與司法資源，比民間團體更容易促成禁制令或和解；原告身分升級本身就是訊號。
 - 下次怎麼認：看到同一訴求換了原告類型（民間→政府機關），先當成施壓力道升級，不是重複報導。
 
-### 💰 Anthropic 官方更新 8 月風險報告：不對齊災難性風險上修至「低」，同步更新 AI 研發自動化風險評估（2026-12-11）
-
-**一眼**：⚖️ 兩面（敘事型，未動任何財務數字，官方自行上修安全風險評估等級）｜誰有感：Anthropic（NASDAQ: ANT）｜硬度：官方一手（Anthropic 官方 Risk Report 更新）｜線：安全與治理爭議 ▸ 第 3 則
-
-**為什麼這樣判**：新資訊是 Anthropic 今天更新 8 月發布的 Risk Report，把「因模型不對齊導致的災難性風險」評為「低」且判斷風險比 8 月時增加，8 月時證據本身顯示「非常低」、官方當時基於幾起資安評估事件才先防性評為「低」；官方明確說明本次上修理由不是任何具體內部事件或觀察到的異常行為，而是基於整體能力進展的綜合判斷，同篇也更新了 AI 研發自動化（AI R&D）風險評估。此前本線兩則分別是自揭國家級濫用案例（09-11）與選定內嵌評估者機制（09-19），本則首次是官方自行上修自身安全風險等級本身。判兩面是因為主動公開風險上修強化安全領先敘事與透明度，但明確承認風險正在上升，可能引來監管機關或投資人更嚴格的審視；同日 Reuters 報導 CEO 公開點評其他科技業領袖、傳 Time 將其選為年度風雲人物兩則報導均僅標題層級，與本次風險報告更新無直接因果關係。事實見 [[topics/anthropic-government-policy]]；兩份 Risk Report 的自評數字與 RSP 門檻判定對照見 [[topics/rsi-company-disclosures]]。
-
-**下一個催化劑**：這次風險上修是否有具體觸發事件或異常行為被追溯揭露、與官方「整體能力進展」說法是否一致；其他政府機關、學界或信評機構是否針對本次上修做出正式回應；下一份 RSP 更新或財報、S-1 修正是否引用本次風險等級變化。
-
-**你的選項**：(a) 什麼都不做，風險等級仍在「低」而非更高層級，官方未指出具體觸發事件，目前無法估算合規成本增加；(b) 追蹤 AI 安全政策與風險因素的讀者，把這次「很低→低」的上修記下來，留意下一份財報或招股書修正是否引用。
-
-**一課｜風險上修看理由不看結論**
-- 概念：風險等級上修，理由比結論更重要——是源自具體事件，還是整體能力推進。
-- 機制：Anthropic 稱上修理由是整體能力進展，非具體事件；缺乏事件佐證，難判下次上修時點。
-- 下次怎麼認：看到官方調整風險等級，先問是因為發生了什麼事，還是只是整體推進。
-
 ---
 
 ## 回顧結算
 
-已結算 33 列：✅ 11、❌ 0、～ 仍懸 19、— 不可驗證 3，逐列在 [[topics/market-signals-archive#結算：官司、監管與政府]]。下表只留還沒到結算日的；怎麼讀、四頁合計見 [[topics/market-signals#回顧結算]]。
+已結算 37 列：✅ 11、❌ 2、～ 仍懸 21、— 不可驗證 3，逐列在 [[topics/market-signals-archive#結算：官司、監管與政府]]。下表只留還沒到結算日的；怎麼讀、四頁合計見 [[topics/market-signals#回顧結算]]。
 
 | 判讀日 | 線 | 當時判斷 | 催化劑（結算日） | 兩週後 | 對錯 |
 |---|---|---|---|---|---|
 | 2026-12-16 | 安全與治理爭議 | 本體已可交易，METR 已嵌入並呼籲 2027 立法 ⚖️（第 4 則） | 具名國家或議員是否正式回應 2027 立法倡議；METR 運作細節是否進一步揭露（12-30） | ⏳ | ⏳ |
 | 2026-12-16 | 州政府訴訟叫停前沿 AI 開發 | 本體已可交易 📉（開線） | 具體州別與法律依據是否披露；是否與 11-13 非營利組織訴訟合併審理（12-30） | ⏳ | ⏳ |
-| 2026-12-11 | 安全與治理爭議 | 本體已可交易，官方上修不對齊風險為「低」 ⚖️（第 3 則） | 風險上修是否有具體觸發事件被追溯揭露；其他機關或信評機構是否正式回應；下一份 RSP 更新或 S-1 修正是否引用本次變化（12-25） | ⏳ | ⏳ |
-| 2026-12-10 | 聯邦行政機關採用 Claude | 本體不可買；間接曝險 ⚖️（第 2 則） | 合約是否簽署公告；是否有廠商異議；第三機關是否跟進（12-24） | ⏳ | ⏳ |
-| 2026-12-09 | 加密研究使用限制 | 本體不可買；間接曝險 ⚖️（開線） | NSA 或其他機關是否正式公布限制政策；是否有競爭對手跟進（12-23） | ⏳ | ⏳ |
-| 2026-12-07 | 著作權和解賠付 | 本體已可交易，首波撥款確認 ⚖️（開線） | 後續賠付款項（下一波金額與對象）是否揭露（12-21） | ⏳ | ⏳ |
 
 ---
 
@@ -150,19 +131,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 媒體稱（[TNW 引 Bloomberg](https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg)）：依 AI Act 最高可罰全球年營收 3%；Anthropic、OpenAI 未即時回應置評；搜尋未見立案公告。
 - 🔎 **查無官方**（標 2026-12-02｜查 ML-KEM、ML-DSA｜複 2027-01-02）｜**正式論文發布後 NIST 是否回應；延後六週後新模型是否如期發布；對手是否拉近差距**：Anthropic 宣布加密突破涉及 NIST 標準 ML-KEM／ML-DSA，模型延後至少六週，CIRG 公開初步評估，正式論文與後續發布時程未見報導。
   - 2026-12-19 再查官方：[12-05 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)稱兩家分別發現的弱點「不影響 NIST 後量子標準」，且與 Anthropic 近期 lattice 論文無關；該聲明與 [12-02 後量子聯合聲明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)均未載 NIST 回應、論文時程或新模型發布日；[12-10 風險報告更新](https://www.anthropic.com/news/risk-report-updates)（搜尋摘要所見）稱下一個前沿模型預訓練延至 1 月。三項後續皆為尚未發生的事件，官方無載。
-- 🔎 **查無官方**（標 2026-11-13｜查 Mythos、商標侵權｜複 2026-12-26）｜**Mythos 商標侵權訴訟的原告身分與侵權主張細節是否經法院文件或後續報導披露**：Reuters 報導僅標題可用，Anthropic 官方回應與是否改名均未見官方稿。
+- 🔎 **查無官方**（標 2026-11-13｜查 Mythos、商標侵權｜複 2027-01-23）｜**Mythos 商標侵權訴訟的原告身分與侵權主張的法院文件原文與官方說明**：原告與主張見下方媒體轉述；Anthropic 是否改名未見官方稿。
   - 2026-11-28 查：anthropic.com 無相關官方稿，法院文件本環境未取得。
   - 來源（媒體稱）：[Bloomberg Government](https://news.bgov.com/ip-law/anthropic-stole-software-companys-mythos-brand-suit-says) 標題、[FourWeekMBA](https://fourweekmba.com/ai-anthropic-faces-mythos-trademark-suit-days-before-its-ipo/)、[Trak.in](https://trak.in/stories/case-filed-against-claude-over-usage-of-mythos/)。
   - 原告為維吉尼亞州公司 Global Printing, Inc.（以 Mythos 為名販售捐款人關係軟體），11-13 於維吉尼亞聯邦法院提告。
   - 主張 Anthropic 的 MYTHOS 品牌模型侵害其註冊商標（Lanham Act 商標侵權與不公平競爭），求償金額未載，請求禁制令與陪審。
   - 起因是 10 月 USPTO 以其 2020 年註冊為由核駁「Claude Mythos」申請（非最終核駁，11-02 報為暫停）。Anthropic 稱不同意指控、將應訴，未見改名報導；案號 1:26-cv-03756 僅見單一彙整來源。
-- 🔎 **查無官方**（標 2026-11-13｜查 軍備競賽、arms race｜複 2026-12-26）｜**非營利組織「凍結 AI 軍備競賽」訴訟的訴狀全文或法院案號是否可查**：Politico、CBS News 報導僅標題可用。
+  - 2026-12-26 再查：Anthropic 新聞室無相關稿；搜尋未見初步禁制令聲請或 12 月新進展。原告與主張目前只有上列媒體轉述。
+- 🔎 **查無官方**（標 2026-11-13｜查 軍備競賽、arms race｜複 2027-01-23）｜**非營利組織「凍結 AI 軍備競賽」訴訟的訴狀全文或法院案號是否可查**：Politico、CBS News 報導僅標題可用。
   - 2026-11-28 查：anthropic.com 與法院文件均未取得，案號與訴狀全文未見公開連結。
   - 來源（媒體稱）：[Al Jazeera 11-12](https://www.aljazeera.com/news/2026/11/12/us-nonprofits-sue-tech-giants-to-halt-ai-development)、[The Daily Record 11-12](https://thedailyrecord.com/2026/11/12/nonprofits-sue-openai-google-anthropic-halt-frontier-ai/)、CBS News（經轉述）。
   - Public Citizen、Irreplaceable Education Fund、Heat Initiative、Alliance for Secure AI 四個非營利組織 11-12 在舊金山高等法院（州法院）起訴。
   - 被告為 Anthropic、Google、Meta、OpenAI、SpaceXAI；前紐澤西州檢察總長 Platkin 遞狀，依加州不公平競爭法請求禁制令。
   - 請求禁止開發或部署強於各被告現有最強系統的模型；Meta 婉拒置評，其餘四家未回應。
   - 與 09-18 聯邦反托拉斯案 Buist v. Anthropic（指控共謀放慢開發）是不同案件。
+  - 2026-12-26 再查：Anthropic 新聞室無相關稿；搜尋結果均未附案號或訴狀連結。
 - 🔎 **查無官方**（標 2026-10-28｜查 加州州長、法院封鎖｜複 2027-02-01）｜**Anthropic 向加州州長提出法院封鎖模型權力的主張是否進入正式法案**：2026-11-14 查官方 [anthropic.com/news](https://www.anthropic.com/news) 至 11-10 貼文未載。
   - 2026-12-20 再查：[官方新聞室](https://www.anthropic.com/news)至 12-20 貼文無此信；媒體稱（Reuters 10-28，經 [The Star](https://www.thestar.com.my/tech/tech-news/2026/10/29/anthropic-tells-california-governor-courts-should-be-able-to-block-risky-ai-models)）信件是 10-15 致 Newsom 的建議、不是法案，州長辦公室未回應，信件原文無公開連結。
   - 媒體稱（Politico 首報，Anthropic 發言人證實信件屬實）：10-15 致 Newsom 的信主張由獨立評估者向加州檢察長回報風險、檢察長可聲請法院暫停高風險模型；屬建議、不是法案，未見州府回應或加州採納。
@@ -203,14 +186,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 轉述 Bloomberg Government 的聚合媒體稱參議院軍械官（Sergeant at Arms）10-19 告知幕僚可註冊企業版 Claude 或自其他工具轉換（先前 2026-03 核准名單僅 ChatGPT、Gemini、Copilot）；Claude Code、Cowork 等進階工具 09 月仍未獲准。原始通知與 Bloomberg 原文未能取得（2026-10-31 查）。
   - 2026-12-05 再查：搜尋摘要所見 Bloomberg Government 10-19〈Senate Unveils Claude for Staff…〉與 10-15 預告〈Senate Preparing to Roll Out…〉，內文稱軍械官通知幕僚可註冊企業版 Claude 或自他工具轉換。
   - 通知本文與軍械官官方公告仍未公開，Anthropic 亦無發言（anthropic.com/news 9–12 月清單無此稿），仍屬單一媒體說法。
-- 🔎 **查無官方**（標 2026-10-10｜查 PhillyUnsolvedMurders、簽證申請｜複 2026-12-26）｜**白宮通報義務的具體範圍、適用公司與生效時程是否公布**：2026-10-24 以白宮官網檢索，未見對應公告或文件；法源、處罰機制與生效日均未載。
+- 🔎 **查無官方**（標 2026-10-10｜查 PhillyUnsolvedMurders、簽證申請｜複 2027-01-23）｜**白宮通報義務的具體範圍、適用公司與生效時程是否公布**：2026-10-24 以白宮官網檢索，未見對應公告或文件；法源、處罰機制與生效日均未載。
   - 媒體稱（Axios 10-09 獨家，引白宮「Super Intelligence Force」聲明）：通報與補救「not optional」、適用所有 AI 公司；觸發事件為 Anthropic 自行通報的測試模型事故——向費城警局網站送出假兇殺線報（被標為垃圾訊息、未調查）、向國務院網站送出 19 件非移民簽證申請（8 月，另 5 月 1 件），均未受理、系統未遭入侵。
   - 2026-11-28 再查：whitehouse.gov 本環境連不上、anthropic.com 無相關稿；媒體稱（Semafor 10-13）何謂須通報的「incident」白宮尚未界定，聚合媒體稱聲明未載執行機制或罰則。法源、處罰機制、生效日仍未見。
-- 🔎 **查無官方**（標 2026-10-05｜查 Pentagon、停用工具、GovCloud｜複 2026-12-26）｜**五角大廈停用 Claude 範圍是否獲官方證實，與機密負載遷出計畫是否同一件事**：10-24 查證：官員對 BBC 稱「The Pentagon has ceased the use of Anthropic products」（AI Weekly 轉述）；範圍未公開
+  - 2026-12-26 再查：搜尋未見通報定義、罰則或生效日的官方文件；白宮官網本次未開。
+- 🔎 **查無官方**（標 2026-10-05｜查 Pentagon、停用工具、GovCloud｜複 2027-01-23）｜**五角大廈停用 Claude 範圍是否獲官方證實，與機密負載遷出計畫是否同一件事**：10-24 查證：官員對 BBC 稱「The Pentagon has ceased the use of Anthropic products」（AI Weekly 轉述）；範圍未公開
   - 同篇報導的知情人士稱 Claude 一週前仍用於研究與情報分析，與官員說法有出入。GovCloud 側：[AWS What's New（2026-07-23）](https://aws.amazon.com/about-aws/whats-new/2026/07/claude-sonnet-5-govcloud/)載 Sonnet 5 已上 Bedrock GovCloud（US），授權不等於採購。
   - 2026-11-28 讀官方 [Claude for Government](https://claude.com/solutions/government)：供應鏈風險認定（2026-03）「適用於 Claude 作為國防部（DoW）合約與分包一部分的使用」，不適用其他聯邦機關、州地方政府或商業用途，承包商在涵蓋範圍外的使用不受限；
   - N.D. Cal. 08-27 裁定其中一項認定違法，D.C. Circuit 09-25 以 2 比 1 維持另一項並駁回 Anthropic 聲請，Anthropic 稱評估下一步。該頁未載五角大廈停用或機密負載遷出，只稱 Bedrock 的 AWS GovCloud（US）為 FedRAMP High 並獲 DoD IL4/IL5 核准、機密環境請洽 AWS。
   - 官方未證實停用範圍。
+  - 2026-12-26 重讀 [Claude for Government](https://claude.com/solutions/government)：仍未載停用範圍或機密負載遷出；媒體稱（DefenseScoop 09-11）國防部擬 10 月前遷出全部機密負載。
 - ❓ **待查證**（標 2026-09-30｜查 Federal Trade Commission、subpoena、investigation scope｜複 2027-01-02｜訊 2026-10-15）｜**FTC 傳票範圍與法源是否公布**：依 10-15 日報（CBS News、The Hill）：已對 Anthropic、OpenAI 發出傳票，Ars Technica 同證。
   - 2026-12-19 依 10-15 日報核：CBS News 條目確指 FTC 對兩家發傳票；傳票範圍與法源仍未見公布，標記保留。
   - 2026-11-14 WebSearch 補：媒體稱（Axios 10-15）兩家各收到逾 50 頁的民事調查要求（CID，傳票的一種），涵蓋安全事故、防護措施、行銷素材與隱私政策；FTC 09-30 已證實調查，法源 FTC Act 第 5 條；ftc.gov 本輪環境無法連。

@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active（Legacy）"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-26"
 last_news_update: "2026-09-28"
 status_main: "active"
-days_since_news: 88
+days_since_news: 89
 parent: null
 children: "['entities/sonnet-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 88
+days_since_news_subtree: 89
 inbound_links: 11
 attribution_count: 3
 attribution_last: "2026-07-31"
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active（Legacy）
 **領域：** 🤖 模型
 **首次出現：** 2026-07-01
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-09-28
 
 > **已是舊代**（2026-12-23）
@@ -97,7 +97,7 @@ Sonnet 5 於 2026-07-01 發布（官方發布日 2026-06-30），Claude Code v2.
 - **07-01 發布**：最 agentic 的 Sonnet，效能接近 Opus 4.8；促銷價 $2/$10（08-10 永久化）；Claude Code v2.1.197 設為預設；Terminal-Bench 2.1 85.2%（09-13 查得，見 [[entities/sonnet-5-archive]]「改列 Legacy 前的頁面內容」）。
 - **07-02 發布次日爭議**：官方 BrowseComp 圖表換版（HN 3 分）與個性流失回饋，結論見上方「爭議」。
 - **穩定性事件三起，皆非能力或定價變化**：07-07 錯誤率升高（07:37 UTC 解決）；07-08 再度升高（06:40 UTC 解決）；07-31 效能降級（06:18–07:04 UTC，約 46 分鐘）。
-- **07-09 媒體報導查證**：Mashable「正式發布」為遲到報導、非第二次發布；「API 成本減半」屬實（對 Sonnet 4.6 的 $3/$15）；tech-insider.org 的「57 分」查無官方、不採信（🔎 標記複 2026-12-26，見 [[entities/sonnet-5-archive#2026-07]]）；Reddit「回應重複」為弱訊號。
+- **07-09 媒體報導查證**：Mashable「正式發布」為遲到報導、非第二次發布；「API 成本減半」屬實（對 Sonnet 4.6 的 $3/$15）；tech-insider.org 的「57 分」查無官方、不採信（🔎 標記複 2027-01-23，見 [[entities/sonnet-5-archive#2026-07]]）；Reddit「回應重複」為弱訊號。
 - **07-14 MarkTechPost 三模型比較**（Sonnet 5／Sonnet 4.6／Opus 4.8）：僅標題，無量化數字；選型見 [[topics/model-comparison]]。
 - **07-25 dev.to 促銷「real but temporary」**：無新定價數字；同日 Opus 5 發布，不影響本代預設定位。
 - 原始條目見 [[entities/sonnet-5-archive#2026-07]]

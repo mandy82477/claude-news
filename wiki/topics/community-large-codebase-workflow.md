@@ -3,15 +3,15 @@ page: "topics/community-large-codebase-workflow"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-23"
-last_news_update: "2026-12-11"
+last_updated: "2026-12-26"
+last_news_update: "2026-12-23"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 14
+days_since_news: 3
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 14
+days_since_news_subtree: 3
 inbound_links: 55
 attribution_count: 2
 attribution_last: "2026-08-05"
@@ -30,11 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-05-02
-**最後更新：** 2026-12-23
-**最後新聞更新：** 2026-12-11
+**最後更新：** 2026-12-26
+**最後新聞更新：** 2026-12-23
 
-> **並行規模與除錯分工兩條線各添新例，答案沒變；Context、索引記憶本週沒有新實作**（2026-12-12）
-> 協調層又多三個實作：intent、localix-code 屬「統一容器」，Fleetlayer 把多訂閱帳號、多機器的 agent 串成互相可見，三者都只有星數或單日討論，沒有使用回饋。除錯分工添兩例同向做法：把規格交給沒看過討論的 fresh agent 覆核（Elephant-Goldfish），以及「回報完成但分支零 commit」的事故記錄，都是單一來源。
+> **「除錯分工」添兩個靠分工把關的實例，四條線的答案沒變**（2026-12-26）
+> 一則四個角色檔讓審查者沒有編輯工具、開發者不能自己跑測試（12-23），一則兩個 Claude 一寫一驗做完 Apple IIe ROM 複刻（12-17）；並行規模多一個聊天式介面 Vespin（12-21）。皆單一來源。
 
 ---
 
@@ -69,7 +69,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|---|
 | 隔離 | OS 帳號隔離 → git worktree 成共識，並工具化、動態化；官方也已內建 | Claudette、Superset、cc-fleet 等，見 [[topics/community-tech-patterns-archive]] | 多來源 |
 | 規模上限 | 4→20 崩潰主因：git lock／DB 競爭、context 洩漏、無協調層；147 個 subagent（09-04）；tmux 第四個觸頂（10-19）；20 支跑模擬器 QA（11-26，僅星數） | 《Why 20 Instances Break Down》、F-Zero X 移植、mobile-agent-testers 等 | 單一深度分析 |
-| 統一容器 | 08-05 起一批接一批，至 12-09 仍有新品（皆僅星數）；換底層 agent 不必重寫協作邏輯；官方 Projects beta（11-14）見 [[topics/anthropic-agent-stack]] | omnigent、intent、localix-code 等，見 [[topics/community-multi-agent]] | 已成趨勢 |
+| 統一容器 | 08-05 起一批接一批，至 12-21 仍有新品（多僅星數或單日討論）；換底層 agent 不必重寫協作邏輯；官方 Projects beta（11-14）見 [[topics/anthropic-agent-stack]] | omnigent、localix-code、Vespin 等，見 [[topics/community-multi-agent]]、[[topics/community-interfaces]] | 已成趨勢 |
 | 任務脈絡互通 | 讓獨立 agent 共享任務脈絡；09-16 有跨終端傳訊第二例，09-20 另有「planner 先產結構化規格合約」的交接做法；11-28 第三例把多訂閱帳號、多台機器上的 agent 串成互相可見、能傳訊（HN 23，無使用回饋） | Concord（MCP）、hcom、Fleetlayer | 單一實測 |
 | 隱藏重傳成本 | 官方 agents 面板約每 30 秒重送各背景 agent 逐字稿（10-29，HN 527 分），agent 越多越貴；作者用 Bun preload 腳本停用 | no-agent-summary.js | 單一實測 |
 | 可觀測性 | 多款儀表板分「讀官方 event stream」與「自解析 transcript」兩路；10-03～10-10 再添並排 worktree 管理與視訊通話介面；11-11 起另有依注意力排程的等待佇列 | HUD、episko（原名 Cockpit）、Aq 等，見 [[topics/community-pattern-trends]] 趨勢六 | 已成趨勢 |
@@ -142,7 +142,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **現在的答案**
 - **官方已給**：要 Claude 出示證據（測試輸出、跑過的指令）而不是宣稱完成；`/goal` 只看得到對話裡說過的話，要真的擋住得靠 Stop hook 跑檢查——見 [[topics/coding-workflow-guide]] 第 9 段
-- 審查者 agent 不掛編輯工具、只能輸出意見——工具範圍限制比「你是 QA」的角色描述可靠
+- 審查者 agent 不掛編輯工具、只能輸出意見——工具範圍限制比「你是 QA」的角色描述可靠（12-23 另有第一手設定：開發角色也不能自己跑測試）
 - 對抗式審查分計畫前、程式碼後兩階段，可串接；跨模型交叉審查（Claude 審 Codex）通過率 71.6%→89.7%、反向反而下降（[arXiv 2607.21656](https://arxiv.org/abs/2607.21656)，量的是解題草稿、審查者不能跑測試，不是 PR review）
 - 審查負荷撐不住時往上游移：把把關前移到任務拆解與驗收條件，而非降低審查標準
 
@@ -152,7 +152,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 子問題 | 社群走到哪 | 代表實作 | 證據強度 |
 |---|---|---|---|
-| 邊界規則 | 11 條多 agent CLAUDE.md 規則（工作區邊界、禁改共享狀態、merge 責任）；PostToolUse 稽核日誌 | Multi-agent 衝突防範、稽核日誌模式 | 多來源 |
+| 邊界規則 | 11 條多 agent CLAUDE.md 規則（工作區邊界、禁改共享狀態、merge 責任）；PostToolUse 稽核日誌；12-23 以四個角色檔的工具清單畫界 | Multi-agent 衝突防範、稽核日誌模式、四角色檔 | 多來源 |
 | 對抗式審查 | 計畫前／程式碼後兩做法；唯讀審查者；跨模型交叉審查（論文，解題測試）；另有把審查意見刻意「降階」以免過度採信的單一提案；11-15 起另有四道獨立探針＋JSON 合併關卡決定 PR 能否通過（星數佐證） | Read-Only Reviewer、Agent-plan-review-loop、code-review-gate-skill 等，見 [[topics/community-guardrails]] | 多來源 |
 | 規劃分層 | 規劃層「做什麼」／執行層「怎麼做」；把關前移；12-11 另有把規格交給無對話記憶的 fresh agent 覆核、寫不出來即規格不完整（單一作者轉述 Google 內部流程） | beads 兩層架構、Elephant-Goldfish | 單一實測 |
 | 長 session 穩健化 | 心跳／超時重試／狀態快照，從 MCP 層擴到 session（工具失敗、API 500、用量限制各有自動接續） | auto-undo、nightshift、resume-on-ratelimit | 多來源 |
@@ -160,6 +160,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 確定性把關 | 不呼叫 LLM 的靜態分析，專抓 AI agent 留下的技術債（26 條規則、可掛 hooks） | sloppy（PHP） | 單一實測 |
 | 相鄰案例 | 六秒 CI 測語意漂移；同形狀 bug 跨 repo 批修 28 PR；PR 協作健康度視覺化 | 語意漂移 CI、批量 OSS 修復、Devthropology | 推論 |
 
+- **一寫一驗**：一個 Claude 實例寫、另一個核對，一週做完 Apple IIe ROM 的 cleanroom 複刻（12-17，HN 58，單一作者；[原文](https://openii.gs/)）。
 - **回報驗證**：證據鏈白板（11-16）；12-06 有 orchestrator 回報完成、分支卻零 commit 的單一事故記錄。
 - **回報驗證（比對放行）**：11-28 以第二個獨立 agent 比對原始資料才放行的內容生產線。
 
@@ -199,7 +200,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - [[entities/claude-code]]、[[entities/managed-agents]]（各功能的版本紀錄與已知問題；Managed Agents 是平台代管的另一個產品）
 - [[entities/boris-cherny]]（千級子代理工作流、「沿途驗證」心法）
 
-%% 週更撈料：patterns 節點以 `**主線：**` 欄位標記所屬線（規則：.claude/reporter-rules/community/daily.md「主線 tag 規則」、weekly.md「週更整線重寫」）；週更已收至 2026-12-11 %%
+%% 週更撈料：patterns 節點以 `**主線：**` 欄位標記所屬線（規則：.claude/reporter-rules/community/daily.md「主線 tag 規則」、weekly.md「週更整線重寫」）；週更已收至 2026-12-23 %%
 
 ## 參考來源
 

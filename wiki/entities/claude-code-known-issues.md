@@ -4,14 +4,14 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-25"
 status_main: "active"
-days_since_news: 0
+days_since_news: 1
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 42
 attribution_count: 226
 attribution_last: "2026-12-25"
@@ -144,7 +144,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Bedrock 20 MB（故媒體稱「Bedrock 的 6.4 倍」與 128/20 吻合），Anthropic 營運的 AWS／Google Cloud／Foundry 為 32 MB。
     - 媒體（FourWeekMBA、Startup Fortune，2026-10-30）所稱「由 32 MB 升至 128 MB」的升級時點官方文件未載（來源：[API overview](https://platform.claude.com/docs/en/api/overview)，查證 2026-11-21）
 
-### 🧠 行為與品質（47 條未修復、3 條已修復、1 條拒修、9 條查無官方）
+### 🧠 行為與品質（47 條未修復、4 條已修復、9 條查無官方）
 
 - 🔴 **未修復**｜**用 tab 縮排的檔案 Claude 無法正確編輯（GitHub issue #11447，累積 65 則留言、58 個讚，2026-12-25）**：程式庫慣例用 tab 縮排（如 Go、Makefile）者編輯這類檔案時會受影響；官方尚未回應。
 - 🔴 **未修復**｜**CLAUDE.md 明寫不要加註解，Claude 預設仍寫出冗長程式碼註解（GitHub issue #65961，累積 42 則留言、263 個讚，2026-12-22）**：已在 CLAUDE.md 寫下規則仍被忽視，與 #90542（規則整套被忽視）同類但聚焦單一規則；官方尚未回應。
@@ -199,7 +199,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-12-19 gh 複查：仍 open、45 則留言，無官方成員留言
 - 🔴 **未修復**｜**應優先使用 Read／Grep 等內建工具的情境下仍頻繁改用 Bash 指令如 sed/grep（GitHub issue #19649，累積 47 則留言、124 個讚，2026-08-22，2026-11-01 互動數更新）**：非單一事件，為持續行為模式；官方尚未回應。
 
-- ⛔ **官方拒修**｜**無法釘選 model version：`--model` 只接受 family 名（GitHub issue #27892，2026-02-23）**：無法指定帶日期 pinned version，官方以 not planned 關閉。見 [[topics/code-quality-decline#模型釘選：你選的不一定算數（2026-02 起）]]。
+- ✅ **已可釘選（官方文件已載作法）**｜**當年回報無法釘選 model version（[GitHub issue #27892](https://github.com/anthropics/claude-code/issues/27892)，2026-02-23；issue 以 not planned 關閉）**：現在可寫完整模型名稱（如 `claude --model claude-opus-5-5`），或設 `ANTHROPIC_DEFAULT_OPUS_MODEL` 固定別名指向。
+  - `opus` 這類別名仍會隨版本改指新模型（[模型設定文件](https://code.claude.com/docs/en/model-config)，2026-12-26 查證）。
+  - 選定後仍可能被換掉的情況見 [[topics/model-comparison#現在到底是哪個模型在跑]]。
 - 🔎 **查無官方**（標 2026-08-09｜查 #46221、[[topics/code-quality-decline]]｜複 2027-01-02）｜**Opus 4.6 1M 從選單消失被 200k 取代，預設切 Sonnet（#46221，2026-04-10）**：選 1M 後 /model 該選項消失；關為 duplicate（#45978，無官方留言）。
   - 2026-12-19 gh 複查：仍為 closed／duplicate，無官方成員留言
 - 🔴 **未修復**｜**v2.1.150 起滑鼠滾輪失效，滾動動作誤判為方向鍵輸入（GitHub issue #65833，累積 53 則留言、134 個讚，2026-12-09 更新）**：升級至 v2.1.150 後，滑鼠滾輪在 TUI 中不再能捲動對話輸出內容，滾動動作反而被誤判為方向鍵輸入；與既有「CLI TUI 模式下無法捲動回看完整對話歷史」（issue #28077）同屬 TUI 捲動問題但成因不同，暫分列追蹤；官方尚未回應。

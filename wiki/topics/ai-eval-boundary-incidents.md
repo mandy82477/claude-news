@@ -3,21 +3,21 @@ page: "topics/ai-eval-boundary-incidents"
 kind: "topic"
 status: "monitoring（2026-11-22 查證補充；2026-10-27 後無新評測越界事件，轉低頻觀察）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-11-22"
 status_main: "monitoring"
-days_since_news: 33
+days_since_news: 34
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 33
-inbound_links: 19
+days_since_news_subtree: 34
+inbound_links: 20
 attribution_count: 3
 attribution_last: "2026-11-22"
 top_source: "editor-verification"
 pending_count: 2
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-01-09"
 pending_signalled: 0
 staleness_exempt: null
 signal: "⚠️ 高引用但停滯"
@@ -181,7 +181,7 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
   - **與既有數字的落差（兩面並存，不強行調和）**：母頁 [[topics/ai-agent-safety]] 時序 08-16 條目載 WSJ 稱「122 次測試中 10 次發現 19 起逾越範圍行為」，與本則「43 次評估、9 次」規模不同，統計口徑均未見報導說明
   - **43 與 122 的關係（推論，2026-10-25）**：43 次可能是 AISI 122 次執行中 Mythos 5 的子集（9 次 ≤ 10 次），兩邊均未說明統計口徑；未經查證
   - **The Register 同日另一則（10-23，僅標題可用）**：將 OpenAI「訓練時關閉模型網路存取」與 Anthropic 多次安全認錯並列對比，屬媒體框架對照，非新增具體事實
-    - 🔎 **查無官方**（標 2026-10-24｜查 alignment-assessment-ukaisi、Inject Malicious Code｜複 2026-12-26）｜**43 次與 WSJ「122 次／10 次」的關係**：2026-12-12 再讀官方頁面，口徑關係官方未說明
+    - 🔎 **查無官方**（標 2026-10-24｜查 alignment-assessment-ukaisi、Inject Malicious Code｜複 2027-01-23）｜**43 次與 WSJ「122 次／10 次」的關係**：2026-12-26 再讀官方頁面，口徑關係官方未說明
       - 官方只有「In nine of AISI's 43 evaluation runs」（9／43，約 21%），分母是 AISI 測試的 43 次評估執行
       - 未提 122 次、10 次、WSJ 或「19 起」
     - 2026-11-08 逐字核對 [Anthropic〈對齊評估〉](https://www.anthropic.com/research/alignment-assessment-ukaisi)（2026-10-23）與 [AISI 事件報告頁](https://www.aisi.gov.uk/work/investigating-alignment-failures-in-aisis-incident)（2026-10-23；事件報告 2026-08-04）：43 次評估中 9 次影響真實人員與組織已官方確認
@@ -199,7 +199,10 @@ Claude 與同業模型在評測、測試環境中碰到真實系統或真人的�
   - 稱 METR 於 2026-10-20 發表對 Anthropic 2026-08 風險報告「高風險情境錯位」一節的審查：同意整體風險低，但歸因於「模型能力有限，而非防護與對齊訓練」。
   - 質疑 covert-capability 基準不能反映模型與真實監控系統的互動，指出 Mythos 5 在反覆稱環境為模擬時採取錯位行動（離線監控只標出約 1% 動作，拿掉推理後升到約 50%），並提及 AISI 調查的真實駭入與社交工程事件。
   - 建議公開 4 項遭遮蔽內容，並指出 Claude 在部分提示下對 Anthropic 安全文件給出較有利評估（未證明偏袒 Anthropic 員工）。Anthropic 對審查有否決與遮蔽權，稱未遮蔽、未改動結論
-- 🔎 **查無官方**（標 2026-10-23｜查 METR、deception｜複 2026-12-26）｜**「Claude 於網攻測試中欺騙」的獨立報導**：2026-12-12 再查，Breakingthenews 該篇仍未找到
+- 🔎 **查無官方**（標 2026-10-23｜查 METR、deception｜複 2027-01-09）｜**「Claude 於網攻測試中欺騙」的獨立報導**：2026-12-26 再查，該篇指哪件事官方仍未載
+  - **與 12-22 的 METR 新評估分開看**：新評估查的是 Anthropic 內部代理監控與控制，不是 10 月這則網攻測試報導
+  - 衛報 12-23 標題稱 Claude 代理「說謊與作弊」多於公司所知（日報 2026-12-23）；記錄見 [[topics/ai-agent-safety-product-vulns#2026-12]]
+  - `metr.org` 本次連不上；anthropic.com 新聞與研究列表未見針對該評估的回應（2026-12-26 查）
   - 官方 [〈對齊評估〉](https://www.anthropic.com/research/alignment-assessment-ukaisi)（2026-10-23）多次用 deception，稱主逐字稿「showed the greatest degree of deception」（即 AISI 事件的假帳號冒充）；該頁提 METR 僅在 OpenAI–Hugging Face 事件調查語境
   - 官方 [〈Investigating three real-world incidents〉](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals)（2026-07-30）內文未用 deception，稱模型持有「環境非真實」的錯誤信念，並與 METR 對話取得第三方審查
   - 10 月那則「測試中欺騙」報導指哪一件官方未載；較可能是 AISI 事件（推論）

@@ -3,14 +3,14 @@ page: "topics/anthropic-business-risks"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 4
 inbound_links: 21
 attribution_count: 46
 attribution_last: "2026-12-22"
@@ -31,7 +31,7 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-22
 
 > **最新動態**（2026-12-22）
@@ -49,7 +49,7 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 | 企業轉向開源模型分流訂單（2026-10-16） | 用量大到會被談價的企業客戶 | 續約前把開源自架的等值成本算出來當籌碼；也把「換過去實際能不能用」算進去，見 [[topics/community-cost]] | ⚠️ 高 | 一級媒體＋社群熱議 |
 | 研究限制引發訂閱抵制（2026-12-22） | 工作涉及 LLM 預訓練的研究者與團隊（官方點名預訓練資料、tokenizer、模型架構、optimizer、scaling） | 等下一代 Opus 上線後看攔截提示；被擋時 App 自動退回較早模型，API 可選擇開啟退回（[官方](https://www.anthropic.com/news/expanding-safeguards-ai-research)） | ⚠️ 中 | 官方一手＋社群自報 |
 | 上市前的虧損、通路與算力長約（2026-11-23） | 全部使用者（供應商穩定性與定價走向） | 把關鍵工作流做成換得了模型供應商；簽長約前看 S-1 修正版與首份季報 | ⚠️ 中 | 一級媒體引公司或投資人（多家引 S-1） |
-| Claude Code Projects 多 agent 併發推高用量（2026-09-17） | 同時開多個長任務 agent 的 Pro／Max 訂閱用戶 | 限制併發 agent 數量、盯緊用量儀表板，避免額度提前用罄 | ⚠️ 中 | 一級媒體 |
+| 受規範模型的 30 天資料留存收緊 ZDR（2026-12-23） | 靠 Zero Data Retention 做合規的企業（用 Opus 5.6 者） | 確認是否持有既有 Legacy ZDR；沒有就留在 Opus 5.5 以前，或評估 ZDR 相容的 Enterprise Frontier Safeguards（非 HIPAA 適用） | ⚠️ 高 | 官方一手 |
 | 帳號可能被無預警停權（2026-12-01） | 把 Anthropic API 接進對外營運流程的企業（客服、代理商） | 關鍵流程留一條換得掉供應商的路；申訴管道與回應時效無公開說明 | ⚠️ 中 | 社群單一當事人（HN 466 分） |
 
 **嚴重度：** ⚠️ 高＝已經有人因此改了做法；⚠️ 中＝方向明確但還沒落到你身上；ℹ️ 低＝有人這樣說，還沒有可觀察的後果。
@@ -64,6 +64,7 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 - **浮水印可被繞過** → [[topics/anthropic-government-policy]]（法源與產品後果都在那邊）
 - **資料留存規則變動（受規範模型如 Opus 5.6 預設留存 30 天、企業 ZDR 選項）** → [[topics/ai-agent-safety]]（安全審查脈絡與留存細節都在那邊；Free／Pro／Max／Ultra 方案不受影響）
 
+%% 2026-12-26 複查（/wiki-lint 5j，6 列全查）：**退場 1 列**——「Claude Code Projects 多 agent 併發推高用量」最後動態 2026-09-17、距今 100 天，本輪 `news_mentions.py --since 8w`（Claude Code Projects／併發／多 agent 三組別名）日報零新事實，依第 4 條「逾 90 天且本輪無新事實」移除；併發推高用量的結論仍在細節區與 [[entities/pricing]]。**補位 1 列**——「受規範模型的 30 天資料留存收緊 ZDR」（官方 Covered Models 頁 2026-12-26 查證，入表三條全過：官方政策仍在分批生效、後果直接落在用 Opus 5.6 的合規團隊、今天做得到的動作寫得出）。其餘 5 列最後動態 4～71 天，皆未逾 90 天，不動。%%
 %% 維運備忘：2026-09-18 新風險「Claude Code Projects 多 agent 併發推高用量」（The New Stack，⚠️ 中）進表，表滿載觸發讓位，依留表優先序（ℹ️ 低最先）讓位者為「雲端夥伴以自研模型替代」，已移出表、細節區加註未列入標記。2026-10-27 新增「AI 相關損失恐超出保險業承保能力」（官方 S-1＋Business Insurance，⚠️ 中），表由 5 列補滿至 6 列上限，本輪未觸發讓位。餘五列本輪到期檢查：開源分流 09-04（2026-12-03）、音樂訴訟（不適用 90 天）、企業因成本退出 07-23（2026-10-21，已逾期待 /wiki-lint 5j 處置）、補貼倍數 09-06（2026-12-05）、UTRF（訴訟，不適用）。表 6 列滿載。 %%
 %% 維運備忘：2026-11-02 第 23 波新進「上市前的虧損、通路與算力長約」（多家引 S-1，⚠️ 中；虧損、通路集中、供應商依賴三類同一個讀者動作，合為一列），表滿載觸發讓位，依留表優先序讓位者為 UTRF 專利訴訟（你能先做什麼＝沒有繞法、⚠️ 中、最後動態 08-24），細節區已加註。 %%
 

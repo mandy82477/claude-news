@@ -4,21 +4,21 @@ kind: "entity"
 type: "model"
 status: "active（Legacy）"
 domain: "🤖 模型"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-08-27"
 status_main: "active"
-days_since_news: 120
+days_since_news: 121
 parent: null
 children: "['entities/opus-4-7-archive']"
 page_role: "hub"
-days_since_news_subtree: 120
+days_since_news_subtree: 121
 inbound_links: 11
 attribution_count: 5
 attribution_last: "2026-08-27"
 top_source: "google-news"
-pending_count: 0
+pending_count: 1
 pending_overdue: 0
-pending_next_review: null
+pending_next_review: "2027-03-25"
 pending_signalled: 0
 staleness_exempt: null
 signal: "休眠"

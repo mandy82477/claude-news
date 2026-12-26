@@ -3,15 +3,15 @@ page: "topics/coding-workflow-guide"
 kind: "topic"
 status: "ongoing"
 domain: "💻 開發實務"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 14
+days_since_news: 15
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 14
+days_since_news_subtree: 15
 inbound_links: 64
 attribution_count: 11
 attribution_last: "2026-12-11"
@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **開始日期：** 2026-08-08
 **領域：** 💻 開發實務
 **更新頻率：** 🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-11
 
 > **本頁在回答什麼**
@@ -44,11 +44,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 本週 coding 亮點
 
-- **兩個期限**：`/advisor` 2027-01-05 起關閉、auto mode 2027-02-16 起只接受伺服器端安全檢查（要先升版），日期與該做的決定見 [[feature-radar#⏰ 倒數中]]
-- **換到 Opus 5.6／Sonnet 5.6 前先對四項變更**：零資料保留帳號回錯誤、thinking 關不掉等，逐項見 [[topics/model-comparison#升級與退役風險]]
-- **能寫成固定規則的驗收別交給模型判**：AI reviewer 貴 25 倍、10 次誤判 7 次，見 [第 6 段](#6-測試與上線-怎麼讓它自己驗完再交給你)
+- **換到 Opus 5.6／Sonnet 5.6 前先對破壞性變更**：兩款合計五項，含 thinking 關不掉、零資料保留帳號回錯誤，逐項見 [[topics/model-comparison#升級與退役風險]]
+- **還停在 2.1.332 以前的人，升級會一次吃下四項破壞性變更**：例如個人指令檔可能靜默不載入，見 [[entities/claude-code-releases#現在該跟哪條]]
+- **兩個期限**：`/advisor` 2027-01-05 起關閉、auto mode 2027-02-16 起只接受伺服器端安全檢查（要先升版），見 [[feature-radar#⏰ 倒數中]]
 
-%% 亮點檢查日 2026-12-23（覆寫）。本次同時把候選帳本尾端 23 筆看完：寫進正文 5 筆（遙測重試金額、快取存活時間、AI reviewer 實測、兩個期限、5.6 四項變更），其餘 18 筆屬已知問題、功能條目、只有星數或單一來源的新工具，不寫。此後不再有每日候選，每週整併直接讀社群做法子頁、版本頁與倒數表。 %%
+%% 亮點檢查日 2026-12-26（覆寫）。社群做法子頁自 12-19 起的節點：四檔案角色團隊落地第 5 段；AI reviewer 實測前次已寫；Allowance、unrefuse、Vespin 不改任何流程階段做法。開發實務分流包 12-23～25 除官方 Opus 5.6 提示指南（改引官方原頁）外皆只有標題或人物觀點，不寫。竄升榜各項只有星數，不寫。技能清冊近 7 天無增減。AI reviewer 亮點讓位給版本升級。 %%
 
 ---
 
@@ -338,7 +338,11 @@ Anthropic 官方部落格〈[Maximizing the value of your Claude Code sessions](
 
 **切換模型有三種方式**：`/model` 互動選單立即切換；`--model` 旗標只影響單次 session；環境變數設永久預設值。切換後用 `/status` 確認目前跑哪個模型。組織設 `managed-settings.json` 時該設定優先於組織層級預設值，但**只套用到本機終端機／IDE session，不套用於 cloud session 或 Claude Desktop 裡的 Claude Code**（[官方說明中心 Claude Code model configuration](https://support.claude.com/en/articles/11940350-claude-code-model-configuration)，2026-11-17 查證）。
 
-**長 session 中途調 effort 不會打掉快取**：官方 prompt-caching 文件載明 Opus 5.5、Sonnet 5.5、Haiku 5.5、Fable 5.1 以 API key 或訂閱使用時，中途改 effort 不讓快取失效，例行工作可放心中途降檔，見 [[topics/code-quality-decline]]。
+**想固定在某一代模型**：寫完整模型名稱，或設 `ANTHROPIC_DEFAULT_OPUS_MODEL`；`opus` 這類別名會隨版本改指新模型，例如 v2.1.354 起指 Opus 5.6（[模型設定文件](https://code.claude.com/docs/en/model-config)，2026-12-26 查證）。實際跑哪個模型的其他例外見 [[topics/model-comparison#現在到底是哪個模型在跑]]。
+
+**換到 5.6 兩款先重測 effort**：官方稱 Opus 5.6 同一檔的思考量跟 5.5 不同，建議從 `medium` 起、連 `low` 一起重測（[Prompting Claude Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6)，2026-12-23 查證）。Sonnet 5.6 做得更徹底，官方在 Claude Code 預設檔位測得約貴 10%（[Prompting Claude Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)，2026-12-25 查證）。
+
+**長 session 中途調 effort 不一定打掉快取**：官方 prompt-caching 文件載明 Opus 5.5、Sonnet 5.5、Haiku 5.5、Fable 5.1 以 API key 或訂閱使用時，中途改 effort 不讓快取失效，例行工作可放心中途降檔；5.6 兩款是否相同本站尚未核對，見 [[topics/code-quality-decline]]。
 
 **subagent 的 effort 可以固定**：`CLAUDE_CODE_SUBAGENT_EFFORT` 與 `CLAUDE_CODE_SUBAGENT_MODEL` 並列，只能固定、不能動態路由，見 [[topics/official-community-gap]]；想讓 ultrathink 關鍵字不再觸發額外思考，設 `CLAUDE_CODE_DISABLE_ULTRATHINK`，見 [[entities/claude-code-releases]]。
 
@@ -569,7 +573,7 @@ Boris Cherny 反對「vibe coding」推動術語向 spec-driven 靠攏，2026-05
 
 ### 社群的做法，以及官方自己的煞車
 
-社群做法收斂度最高的是 **Read-Only Reviewer**（審查者不給寫入權限）；另有對抗性審查（計畫前＋程式碼後）、4-agent 分工、跨模型互審（Claude 審 Codex，通過率 71.6% → 89.7%；方法論已查得——[Cross-Model LLM Code Review（arXiv 2607.21656）](https://arxiv.org/abs/2607.21656)：116 則 LiveCodeBench 中／難題、六種條件對照，reviewer 僅見題目與 writer 草稿、不能執行測試。**方向不對稱**：反向（Codex 審 Claude）反而使通過率由 91.4% 降至 82.8%——**不是任一組合互審都有效**）、以及把品質把關前移到任務拆解與驗收條件設計。
+社群做法收斂度最高的是 **Read-Only Reviewer**（審查者不給寫入權限）。同一招可用到每個角色：靠工具清單約束，不靠角色描述，例如 QA 不給 Edit、developer 不能自己跑測試（dev.to，2026-12-23，單一作者，見 [[topics/community-multi-agent]]）。其他做法另有對抗性審查（計畫前＋程式碼後）、4-agent 分工、跨模型互審（Claude 審 Codex，通過率 71.6% → 89.7%；方法論已查得——[Cross-Model LLM Code Review（arXiv 2607.21656）](https://arxiv.org/abs/2607.21656)：116 則 LiveCodeBench 中／難題、六種條件對照，reviewer 僅見題目與 writer 草稿、不能執行測試。**方向不對稱**：反向（Codex 審 Claude）反而使通過率由 91.4% 降至 82.8%——**不是任一組合互審都有效**）、以及把品質把關前移到任務拆解與驗收條件設計。
 
 agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收進 `<details><summary>` 折疊區塊、PR 列表只留一行摘要（單一作者，2026-11-09），可寫進 PR 模板或指示檔，見 [[topics/community-guardrails]]。
 
@@ -612,7 +616,7 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 其餘：`/engineering:testing-strategy` 決定測什麼；`/engineering:deploy-checklist` 驗證 CI、依賴並要求**事先寫下 rollback 觸發條件**；官方 recipe 明說 Claude 會照著你既有測試檔的風格與框架寫。
 
-**用 Sonnet 5.5 跑 `low` effort 要自己補驗證指令**：官方 prompting 指南（2026-10-03 查證）指出它在 `low` 下可能沒跑真正的檢查就回報完成；在指示裡加「改到可執行的程式就要跑測試／型別檢查／build」，官方測得略增成本、品質無可測變化，見 [[entities/sonnet-5-5]]。
+**仍用 Sonnet 5.5（官方已標 Legacy）跑 `low` effort 的，要自己補驗證指令**：官方 prompting 指南（2026-10-03 查證）指出它在 `low` 下可能沒跑真正的檢查就回報完成；在指示裡加「改到可執行的程式就要跑測試／型別檢查／build」，官方測得略增成本、品質無可測變化，見 [[entities/sonnet-5-5]]。
 
 **官方自己怎麼讓 agent 自證**（Anthropic 部落格，2026-11-17，HN 194 分）：Claude Code 團隊稱約 90% 程式碼由 Claude 寫也由 Claude 審，靠端對端、property、差異三種測試迴圈讓 agent 拿證據證明做對，才敢同時平行跑幾十到上百個；結論是並行規模的前提是驗證迴圈，不是多開 agent。細節見 [[topics/community-multi-agent]]。
 
@@ -624,9 +628,9 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 **升版檢查：`claude -p` 的預設權限模式會變。** `claude -p`／Agent SDK 未指定權限模式時，在第三方供應商、關 telemetry 或全新安裝上從 `default` 起跑（先前是 auto）；CI 或無人值守腳本若依賴舊行為，要明寫 `--permission-mode auto`。同類會打到無人值守腳本的還有兩項：fork subagent 在 `-p`／SDK／桌面版／VS Code 預設開啟（不想要就設 `CLAUDE_CODE_FORK_SUBAGENT=0`）；停用 telemetry 或非必要流量時，長時間 foreground sleep 會被攔，用 sleep 輪詢的腳本改走官方 Monitor tool。各自從哪一版起見 [[entities/claude-code-releases]]。headless `claude -p` 另有「耗用額度比互動式高」與「一送 prompt 就回 API 400」兩則未修復的回報，批次排程與 CI 上線前先查 [[entities/claude-code-known-issues]]。
 
-**升 stable 前逐項對照**：`stable` 與 `latest` 現在各到哪一版、每一版會改到既有行為的地方（執行檔編譯方式、TLS 憑證、`xargs` 允許規則、self-hosted runner 帳單、`DISABLE_COMPACT`、`ultrareview` 的工作區信任等），逐列在 [[entities/claude-code-releases#現在該跟哪條]] 與 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。CI 與無人值守腳本升版前照那兩張表對一次。
+**升 stable 前逐項對照**：`stable` 與 `latest` 現在各到哪一版、每一版會改到既有行為的地方（執行檔編譯方式、TLS 憑證、`xargs` 允許規則、self-hosted runner 帳單、`DISABLE_COMPACT`、`ultrareview` 的工作區信任等），逐列在 [[entities/claude-code-releases#現在該跟哪條]] 與 [[feature-radar#⚠️ 升級前要知道的預設值與破壞性變更]]。CI 與無人值守腳本升版前照那兩張表對一次。`latest` 通道比 `stable` 新的版本，本站尚未逐版核對完（2026-12-26），跟 `latest` 的人另看[官方 changelog](https://code.claude.com/docs/en/changelog)。
 
-**有日期的變更只看一張表**：哪一天之前要改什麼（例如 `/advisor` 2027-01-05 起關閉、auto mode 2027-02-16 起只接受伺服器端安全檢查，要先升到門檻版本）逐列在 [[feature-radar#⏰ 倒數中]]；換到 Opus 5.6／Sonnet 5.6 時會讓既有呼叫回錯誤的四項變更沒有日期，改 `model` 參數那一刻生效，逐項見 [[topics/model-comparison#升級與退役風險]]。
+**有日期的變更只看一張表**：哪一天之前要改什麼（例如 `/advisor` 2027-01-05 起關閉、auto mode 2027-02-16 起只接受伺服器端安全檢查，要先升到門檻版本）逐列在 [[feature-radar#⏰ 倒數中]]；換到 Opus 5.6／Sonnet 5.6 的破壞性變更（兩款合計五項）沒有日期，改 `model` 參數那一刻生效，逐項見 [[topics/model-comparison#升級與退役風險]]。
 
 ### Fable 5.2 的成本與收手
 
@@ -820,6 +824,7 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 
 官方文件的完整索引在 [llms.txt](https://code.claude.com/docs/llms.txt)，跟 codebase 工作相關的是這些。每頁後面標的是「它在回答什麼」：
 
+- [prompting-claude-opus-5-6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6)（2026-12-23 查證）、[prompting-claude-sonnet-5-6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)（2026-12-25 查證）—— 5.6 相對 5.5 的行為差異與可加的提示；Opus 5.6 頁稱這些寫法給直接呼叫 API 的應用，Claude Code 不必加。重點見第 2a 段「模型與 effort」。
 - [prompting-claude-opus-5-5](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5)（2026-09-28 發布，HN 187 分）—— Opus 5.5 相對 Opus 5 的行為差異與因應寫法：effort calibration、無人值守／多代理任務的進度回報、安全拒答、frontend 設計、貼上文字處理等。
 - [prompting-claude-fable-5-2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2)（2026-11-21 查證）—— Fable 5.2 的 effort 重跑 sweep、長任務收手的 system prompt 段落、「這份程式碼是你的」的收斂與代價；重點見第 4、6 段。
 - [Getting the most out of Opus 5.5 in Claude and Claude Code](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)（2026-10-03，HN 224 分）—— 在 Claude 與 Claude Code 怎麼提示它、怎麼放手讓它跑長任務、完工後怎麼核對結果；重點見第 9 段「Opus 5.5 的提示建議」。
@@ -831,7 +836,7 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 - [features-overview](https://code.claude.com/docs/en/features-overview) —— CLAUDE.md／rule／skill／hook／subagent 的選用對照，以及「什麼徵狀出現時往哪一層搬」。
 - [code-review](https://code.claude.com/docs/en/code-review)、[code-review-costs](https://code.claude.com/docs/en/code-review-costs)、[ultrareview](https://code.claude.com/docs/en/ultrareview) —— 官方 review 的入口、方案限制與計費。
 - [security-guidance](https://code.claude.com/docs/en/security-guidance) —— 邊寫邊審的三層機制與上限。
-- [costs](https://code.claude.com/docs/en/costs)、[prompt-caching](https://code.claude.com/docs/en/prompt-caching) —— 成本基準，以及**哪些動作會讓快取失效**（切模型與改 effort 都會）。
+- [costs](https://code.claude.com/docs/en/costs)、[prompt-caching](https://code.claude.com/docs/en/prompt-caching) —— 成本基準，以及**哪些動作會讓快取失效**（切模型會；改 effort 要看模型，見第 2a 段）。
 - [claude-directory](https://code.claude.com/docs/en/claude-directory) —— `.claude/` 底下每個檔案的用途。
 - [skills](https://code.claude.com/docs/en/skills)、[hooks-guide](https://code.claude.com/docs/en/hooks-guide) —— skill 的載入與截短規則、hook 的生命週期事件表。
 - [goal](https://code.claude.com/docs/en/goal) —— `/goal` 的條件怎麼寫才有效。
@@ -876,7 +881,7 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 - [How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — 關 thinking 省 token 的建議，第 2a 段
 - [Claude Code model configuration](https://support.claude.com/en/articles/11940350-claude-code-model-configuration) — 模型切換三法、`/status`、managed-settings.json 的適用範圍，第 2a 段
 
-%% 官方文件查證日：導讀清單 2026-08-08 首查；context-window、memory、sub-agents、code-review 系列 2026-10-22 重查；headless 2026-09-23（同日 hooks-guide 補 `exit 1`／`exit 2` 語意，含 `Stop` hook 特例）；usage-limits 2026-11-05；model configuration 2026-11-17；prompting-claude-fable-5-2 2026-11-21。技能清冊 2026-11-28 查證，2026-12-19 複查近 7 天無增減。 %%
+%% 官方文件查證日：導讀清單 2026-08-08 首查；context-window、memory、sub-agents、code-review 系列 2026-10-22 重查；headless 2026-09-23（同日 hooks-guide 補 `exit 1`／`exit 2` 語意，含 `Stop` hook 特例）；usage-limits 2026-11-05；model configuration 2026-11-17；prompting-claude-fable-5-2 2026-11-21。技能清冊 2026-11-28 查證，2026-12-19、2026-12-26 複查近 7 天無增減。 %%
 
 社群與一手觀察：
 
@@ -886,3 +891,5 @@ agent 開的 PR 說明太長時，Simon Willison 的做法是把完整描述收�
 - 熱門專案設定調查 — 14 個 repo，2026-08-08 一手觀察，樣本限制見該節
 
 %% 拆頁評估 2026-10-22：不拆，每群太薄（三群中只有「CLAUDE.md 與規則層」約 222 行過 150；切走它母頁仍約 427 行，逾母頁 300 行上限；使用者同日定本頁要讓讀者只讀這份就夠） %%
+
+%% 拆頁評估 2026-12-26：正文 863 行，不拆，理由＝分不出群。按讀者問題可分三群：CLAUDE.md 與規則層（第 1、7、8 段＋熱門專案）、探索與成本（第 2 段）、把關與除錯（第 4～6、9 段），行數都過 150，「每群太薄」已不成立；但子故事三題第 2 題三群全答不齊（本頁沒有事件流，每段是現在的答案，子頁寫不出自己的時序）。另使用者 2026-10-22 定本頁要讀者只讀這份就夠。 %%

@@ -3,14 +3,14 @@ page: "topics/anthropic-government-policy"
 kind: "topic"
 status: "ongoing（出口管制已結案；九條政府線在動，其中三條已經改到讀者手上的 Claude）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "['topics/anthropic-government-policy-archive']"
 page_role: "hub"
-days_since_news_subtree: 3
+days_since_news_subtree: 4
 inbound_links: 178
 attribution_count: 238
 attribution_last: "2026-12-22"
@@ -28,9 +28,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（出口管制已結案；九條政府線在動，其中三條已經改到讀者手上的 Claude）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-22
-%% 拆頁評估 2026-10-25：不拆，理由＝分得出群但每群太薄（<150 行）。全列各節所答：摘要／現在有哪幾條線在動／誰在動／政府動作對你的產品做了什麼／根本矛盾／三個戰場＝「政府對 Claude 做了什麼」的結論層（約 262 行，一個故事，不可再分）；攻防紀錄 172＋時序 366 為事件流，依主題粗估可分三群（含結論層相關列）：軍事／五角大廈／聯邦採購約 106 行、出口管制／中國／蒸餾／地區約 127 行、立法／遊說／監管調查約 158 行，只有立法群過 150，其餘兩群併鄰群後仍與其交錯（中國線同時跨出口管制、蒸餾、香港），且 134＋43 行無法歸群；下次蒸餾 2026-07～08 時段後再量。 %%
+%% 拆頁評估 2026-12-26：該拆，本輪未動手（待下一次頁面健檢波執行）；正文 806 行。10-25「每群太薄」已不成立：分兩群，各把時序條目按主題人工歸群、連同日期標題攤算，再加結論層相關節——①「Anthropic 推什麼監管、誰在查它」（立法／遊說／監管調查／治理）時序約 166＋法案、政治影響力、S-1 三節 63＝約 229 行；②「政府動作怎麼改我手上的 Claude」（軍事採購／出口管制／中國與地區／浮水印）時序約 141＋三戰場、產品影響兩節約 108＝約 249 行，兩群都過 150。另有約 99 行時序（IPO、使用者通報、agent 事故等）與 14 行無條目內容待分派。落選：三群以上（軍事約 76、中國出口約 105、浮水印約 68，各自太薄）。執行時注意：母頁上限 300 行，事件流全下沉後仍約 385 行，「誰在動這幾條線」與「參考來源」需一併壓縮；攻防紀錄／時序／法案節有外部錨點入邊，需回掃。 %%
 
 > **最新動態**（2026-12-22）
 > **第三方理論再添一則：DeepSeek 低價衝擊獲利，被疑為遊說動機**：mutable.cc 部落格（HN 691 分）稱 DeepSeek 開源模型低價壓縮 Anthropic 利潤，推測為其遊說政府管制前沿模型的動機之一；純屬推論，未附遊說文件佐證。
@@ -60,7 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|---|---|
 | 香港與中國大陸不在許可存取區（高盛、OKX、VPN 存取；10-04 조선일보稱黑市規避封鎖；最後動態 10-04） | 定案 | 會：兩地帳號不在許可區，10-02 SCMP 另稱收緊 VPN 存取、用戶稱未經預告。高盛查出合約不涵蓋香港後自行切斷；OKX 企業帳號停權後恢復，港籍員工請求改導向其他模型 | 無時程 | Bloomberg 08-19＋SCMP 10-02＋Anthropic 區域政策 |
 | 文字輸出帶隱形浮水印（08-11 上線，法源為歐盟 AI Act 透明度規範；最後動態 10-31） | 進行中 | 會：所有新產生的文字在模型層加浮水印，隨複製貼上而走，輕度編輯多半移除不掉，逐字重寫才會 | 無時程（11-03 擴大至 Mythos 5、Opus 4.7／4.6、Sonnet 4.6 一事只見寄給客戶的信與單一來源，官方未公開頁面；11-07 官方說明中心新增標記機制說明頁） | 官方一手；擴大範圍另見 Pasquale Pillitteri（單一來源，官方未提） |
-| 三項承諾落實：高風險請求換模型（06-30 官方公告 Defense in Depth；最後動態 09-26 官方查證） | 進行中 | 會：Fable 5／5.1 的高風險 cybersecurity 請求改由 Opus 4.8 執行，被擋會收到通知；官方明認日常 coding 較常被誤攔（09-26 查證，詳見產品節第 3 項） | 無時程 | 官方一手 |
+| 三項承諾落實：高風險請求換模型（06-30 官方公告 Defense in Depth；最後動態 12-24） | 進行中 | 會：換模型機制已擴到 5.6 世代——Opus 5.6 的密碼分析與 LLM 研發類請求改由 Opus 4.8／5／5.5 作答、Sonnet 5.6 的生物與密碼分析類改由 Sonnet 5／5.5；誤攔同週被量化（詳見產品節第 3 項）| 無時程 | 官方一手 |
 | 四州訴請法院叫停「高風險」AI 模型（12-16 Axios 稱多州提告；12-18 CBS、12-19 Forbes 稱 4 州，州名待查；最後動態 12-19） | 觀察 | 不會（目前）：只見起訴報導，未見法院裁定或禁令 | 無時程（未見開庭或聽證排程報導） | 媒體，皆僅標題（[Axios](https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5)／[CBS](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5)／[Forbes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5)） |
 | CFTC 單一來源採購 Claude for Government（12-04 已簽；已撥 15 萬、上限 945 萬美元；最後動態 12-10） | 進行中 | 不會：採購對象是 CFTC 內部使用，不改變一般用戶可用的 Claude | 無時程（未見廠商異議；見 [[topics/market-signals-legal]]） | USAspending（12-25 查證）／Fedscoop |
 | 眾議院兩黨議員提出 TRACE Act（H.R. 11301，12-09；平台須向下載、上傳「受管制模型」者收登記資料；最後動態 12-09） | 提案 | 不會（目前）：只是提案、未表決，管制對象是受關注外國實體開發的模型，不含 Claude；通過後一年內才訂門檻與生效 | 無時程（已交委員會，未排表決） | 眾議員新聞稿與法案文字（12-12 讀原文） |
@@ -236,6 +236,8 @@ S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表�
 **2. 你的文字輸出帶隱形浮水印。** 自 2026-08-11 起，所有新產生的 Claude 文字輸出在模型層加上隱形浮水印，不分產品介面，隨複製貼上而走。原理是只在兩個用詞一樣好的低風險選擇點上，把隨機性改由一把金鑰與前文決定；輸出被限定為唯一正確答案時不加，寫得越長可嵌入空間越大。官方明載浮水印不含任何可回推使用者、組織或對話的資訊；輕度編輯多半移除不掉，逐字重寫則會（官方用語為 probably，未給殘留率數字）。法源是歐盟 AI Act 的透明度規範。**你的選項**：把「輸出可能被驗出是 AI 生成」寫進自己的交付規範、對外交付前逐字重寫、或什麼都不做。細節見下方「浮水印：法源、爭點與未解」。
 
 **3. 送給 Fable 5 的高風險 cybersecurity 請求會改由 Opus 4.8 執行。** Anthropic 在 2026-06-30 的「Redeploying Claude Fable 5」公告中說明 Defense in Depth 機制：安全分類器判定為潛在有害的 cybersecurity 請求，「the request will instead be sent to Opus 4.8」；「Users will be notified if a request to Fable 5 is blocked」——**被擋時你會收到通知，不是靜默降級**。Amazon 通報的那項特定技術官方稱「blocked in over 99% of cases」，代價則由官方自己寫明：日常 coding 與 debugging 任務會較常被誤標為可疑（原文 flagging benign requests more often during routine coding and debugging tasks）。07-02 已有使用者的合法安全審查請求被誤攔的公開案例。這是 07-01 解封時三項承諾中「主動偵測安全風險」的第一個具體實作。
+
+**2026-12-26 複查：機制已隨 5.6 世代再擴一層。** 官方模型頁載明 Opus 5.6 的請求被安全分類器標記時改由 Opus 4.8、Opus 5 或 Opus 5.5 作答，Sonnet 5.6 則改由 Sonnet 5 或 Sonnet 5.5；兩者都會通知你。同週出現這套機制上線以來最具體的誤攔量化：12-24 CASRAI 報導 Opus 5.6 在 96 題研究數學題中拒答 45 題（加密相關內容被攔），《The Verge》與《科學人》同日跟進；12-22 另有使用者公開 gist 顯示家族樹研究連續 5 小時被擋 5 次、未開 Defense Access 時自家網站的 XSS 稽核遭拒。擋區本身的完整範圍與申請管道見 [[topics/claude-research-use-restrictions]]。
 
 **適用範圍已涵蓋 Fable 5、5.1 與 5.2，觸發類別由四類收斂為三類（2026-11-21 複查）。** 官方說明中心該文標題已改為〈Why Claude switched models in your conversation with Fable models〉，內文明載 "Claude Fable 5.2, Fable 5.1, and Fable 5 are Mythos-class models"。現在會觸發切換的是三類：**攻擊性資安**（接手 Opus 4.8）、**雙重用途生物**與**窄範圍前沿 LLM 開發**（兩者皆接手 Opus 5）。本頁此前記的「四個觸發類別」含獨立的「模型萃取（distillation）」已失效——distillation 分類器仍在，但官方只在計費段提到它；前沿 LLM 開發此前被記為「沒有繞法」，現在官方寫明它也會換模型。上一段只寫 Opus 4.8，指的是資安那一路。模型面的分類器細節見 [[entities/fable-5]]，本節只寫「政府談判換來的承諾，落到你手上長什麼樣」。**你的選項**：把安全審查類工作拆成不觸發分類器的小步驟、看到通知後接受接手模型的結果、或改用不經此分類器的通路。承諾追蹤見 [[topics/anthropic-commitments]]。
 

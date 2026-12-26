@@ -4,21 +4,21 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-19"
 status_main: "active"
-days_since_news: 6
+days_since_news: 7
 parent: null
 children: "['entities/dario-amodei-archive']"
 page_role: "hub"
-days_since_news_subtree: 6
+days_since_news_subtree: 7
 inbound_links: 40
 attribution_count: 95
 attribution_last: "2026-12-19"
 top_source: "google-news"
-pending_count: 6
+pending_count: 5
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2026-12-29"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -107,7 +107,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 **懸置細節**
 - ⟨Q-01⟩ **已查實（2026-09-06）**：沒有公開場合與逐字稿——此為 Amodei 對同事的內部談話，由 Axios 引述知情人士轉述，並非公開發言（[The Next Web](https://thenextweb.com/news/ai-talent-wars-loyalty-money-mission-anthropic)、[Fortune](https://fortune.com/2026/08/25/anthropic-ipo-could-create-millionaires-but-company-worried-about-money-over-mission-ai-firm-ceo-dario-amodei/)）
 - ⟨Q-02⟩ **已查實（2026-09-20）**：場合為 2026-08-26 CNBC 專訪，Marc Benioff 在場，原話「We're not interested in destroying anyone...We think of this as a very positive sum thing, right?」
-- ⟨Q-04⟩ 🔎 **查無官方**（標 2026-11-29｜查 億萬富翁、捐出財富｜複 2027-01-02）｜**身分未確認**：投書是否指本人未載；12-19 搜尋無對應投書（另見 [[entities/daniela-amodei]]）
+- ⟨Q-04⟩ 🔎 **查無官方**（標 2026-11-29｜查 億萬富翁、捐出財富｜複 2027-01-09）｜**身分未確認**：投書是否指本人未載；官方僅載共同創辦人承諾捐 80% 股權（[Anthropic](https://www.anthropic.com/news/public-benefit-fund)，2026-12-26 查證；另見 [[entities/daniela-amodei]]）
 
 ## 公開批評者對照
 
@@ -262,7 +262,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 - 2026-12-14：CBS《60 Minutes》刊出 Amodei 專訪全文，稱不知道 AI 模型如何運作、人類滅絕風險「遠低於 10%」、無模型危險到不能發布；BBC、Bloomberg、Forbes 同日轉述（僅標題）（來源：Google News／CBS News、BBC、Bloomberg.com、Forbes）
 - 2026-12-12：CBS News 報導 Amodei 受訪稱不認為該訓練 Claude 剝奪人類自主性或替人類做決定，延續 11-25／26 自主權論辯，完整脈絡見 [[topics/rsi-warnings-reactions]]；2 個來源同日報導，僅標題可用（來源：Google News／CBS News）
 - 2026-12-11：HN 部落格指控推動 TRACE Act；法案為 12-09 兩黨提出屬實，🔎 **查無官方**（標 2026-12-11｜查 TRACE Act、Gottheimer｜複 2027-01-22）｜**背後推動**：12-25 查官方新聞室無表態；見 [[topics/anthropic-government-policy]]（來源：Hacker News）
-- 2026-12-05：❓ **待查證**（標 2026-12-12｜查 investor warns、under human control）｜**BBC「Anthropic 投資人」警告**：僅標題，投資人未具名，**不得視為本人**（來源：Google News／BBC）
+- 2026-12-05：BBC 專訪中示警「AI 須受人類控制」的 Anthropic 投資人是 Skype 共同創辦人 Jaan Tallinn，**非本人**（媒體稱：[The Next Web](https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100)；2026-12-26 以 WebSearch 檢索摘要查得，原頁雲端無法開啟）（來源：Google News／BBC）
 - 2026-12-10：ABC7 Los Angeles（經 Google News）報導 Amodei 獲選 TIME「2026 年度風雲人物」，具體入選理由未見報導；僅標題可用，單一來源（來源：Google News／ABC7 Los Angeles）
 - 2026-12-07：Amodei 主張美國應只在中國同步暫停時才該跟進暫停 AI 開發，為 11-30「速限」倡議追加具體前提，Reuters、Fox Business、Bloomberg 同日報導（僅標題可用）（來源：Google News／Reuters、Google News／Fox Business、Google News／Bloomberg.com）
 - 2026-12-02：Mashable 報導 Amodei 公開呼籲訂立含 5 項關鍵特徵的 AI 安全立法，具體特徵未見報導（僅標題可用）（來源：Google News／Mashable）

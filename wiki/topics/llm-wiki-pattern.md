@@ -1,17 +1,17 @@
 ---
 page: "topics/llm-wiki-pattern"
 kind: "topic"
-status: "ongoing（2026-12-10 日報出現第九種公開實作，回升 ongoing）"
+status: "monitoring（最後一種公開實作出現於 2026-12-10）"
 domain: "🌐 社群"
-last_updated: "2026-12-10"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-10"
-status_main: "ongoing"
-days_since_news: 15
+status_main: "monitoring"
+days_since_news: 16
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 15
-inbound_links: 6
+days_since_news_subtree: 16
+inbound_links: 7
 attribution_count: 9
 attribution_last: "2026-12-10"
 top_source: "user-query"

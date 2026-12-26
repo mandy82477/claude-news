@@ -3,21 +3,21 @@ page: "topics/community-integrations"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 6
 attribution_count: 49
 attribution_last: "2026-12-23"
 top_source: "github"
 pending_count: 1
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-02-20"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-23
 
 > **unrefuse：模型拒絕回應時，自動換到別的模型或工具續跑**（2026-12-23）
@@ -49,10 +49,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-- **整合面一直往外擴**：從程式碼工具鏈擴到手機與實體機器人（十月起；創作工具見 [[topics/community-creative-tools]]）；十一月出現大廠自己發 plugin（Notion 2026-11-05、Microsoft Windows 開發外掛集 11-08）與跨平台爬蟲 API 訂閱服務（EveryInfra，11-13，106 個平台 573 個 API）。
-- **大廠官方 plugin 與單一作者 MCP server 並存**：前者出處明確，後者仍沒有人篩過；兩者都未見使用回報。
+- **整合面一直往外擴**：從程式碼工具鏈擴到手機與實體機器人（創作工具見 [[topics/community-creative-tools]]），大廠官方 plugin 與單一作者 MCP server 並存；後者仍沒有人篩過、少見使用回報。
+- **工具說明會互相搶優先權**：12-17 實測 120 次，三個 MCP 伺服器都寫「先查我」時兩款 agent 全部照查，沒寫的那個一次都沒被查（單一作者）。
+- **拒答後自動換手**：12-22 unrefuse 在遇到拒絕回應時自動切到別的模型或 harness；單一專案，沒有使用回報，起因見 [[topics/community-tech-discussions#現在吵到哪]]。
 - **MCP 長 session 穩健化**：心跳、重試、快照三種防護的最後一則做法是 2026-08-14，之後 2026-11-17 出現一份診斷面的排查清單（schema token 膨脹、8MB 回應砍掉 stdio 伺服器、工具順序變動洗掉 prompt cache），仍是單篇 dev.to 整理，防護本身還沒有新的實測。
-- **你的選項：** 先查 tools 頁有沒有對應症狀的首選；裝單一作者的 MCP server 前，先確認它會載入多少工具定義進 context。
+- **你的選項：** 先查 tools 頁有沒有對應症狀的首選；裝單一作者的 MCP server 前，先確認它會載入多少工具定義進 context、工具說明有沒有要求搶先呼叫。
 
 ---
 
@@ -399,8 +400,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **成熟度：** ⏳ 新興（單一開發者工具）；🔎 查無官方 ⟨Q-02⟩
 
 **懸置細節**
-- ⟨Q-02⟩ 🔎 **查無官方**（標 2026-08-10｜查 auto-undo、rollback｜複 2026-12-26）：複查（2026-10-24、2026-11-28）原始 Reddit 貼文仍未能取得（reddit.com 網域對本工具封鎖擷取）；官方文件無對應說明。
-  - 補充查得官方確有自動快照機制：[Checkpointing 文件](https://code.claude.com/docs/en/checkpointing)載明每次送出提示前自動快照檔案、`/rewind` 可還原至任一檢查點。
-  - 但無法比對原貼文所指是否即為此機制。
+- ⟨Q-02⟩ 🔎 **查無官方**（標 2026-08-10｜查 auto-undo、rollback｜複 2027-02-20）：官方文件無該工具的說明，原始 Reddit 貼文未能取得（2026-12-26 查證）。
+  - 官方另有內建快照：[Checkpointing 文件](https://code.claude.com/docs/en/checkpointing)載明每則開啟新回合的提示都建立檢查點，`/rewind` 可還原。
+  - 限制：只由 Bash 指令改動的檔案不受追蹤，子代理的編輯通常也不在檢查點內。
+  - 無法判定原貼文的工具與此內建機制差在哪。
 
 %% 拆頁評估 2026-11-22：已拆。2026-11-21 lint 判該拆，主編裁決後切出 topics/community-creative-tools（31 則創意工具 Agent 整合節點，約 330 行）；母頁留 Plugin / MCP 整合與 MCP 長 Session 穩健化。 %%

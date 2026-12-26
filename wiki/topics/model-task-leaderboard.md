@@ -3,22 +3,22 @@ page: "topics/model-task-leaderboard"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-24"
+last_updated: "2026-12-26"
 last_news_update: "2026-08-05"
 update_freq: "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 142
+days_since_news: 143
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 142
+days_since_news_subtree: 143
 inbound_links: 30
 attribution_count: 0
 attribution_last: null
 top_source: null
-pending_count: 0
+pending_count: 1
 pending_overdue: 0
-pending_next_review: null
+pending_next_review: "2027-01-07"
 pending_signalled: 0
 staleness_exempt: "本頁吃外部榜單而非新聞，週更規則明文不動「最後新聞更新」，以天數判停滯對它恆為真"
 signal: "🗓️ 非新聞驅動"

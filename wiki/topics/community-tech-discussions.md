@@ -3,21 +3,21 @@ page: "topics/community-tech-discussions"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
-inbound_links: 57
+days_since_news_subtree: 2
+inbound_links: 58
 attribution_count: 252
 attribution_last: "2026-12-24"
 top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-02-20"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -38,7 +38,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-社群現在有三場關於 Claude Code 的觀念爭論還在吵，六場僵住了，暫無已吵出共識的。最新一則證據是 12-21「Rattle 設計意圖再惹議」稱其蓄意阻擋 ML 研究（HN 273 分），延續 12-19 Anthropic 限制 AI 研究引發的反彈，成為「該不該限制用 Claude 做 AI／生物研究」一場的最新佐證；AI 輔助會不會讓人能力退化（最後一則證據 2026-10-06，2026-12-05 起逾 60 天）、Claude 有沒有意識（最後一則證據 2026-10-03，2026-12-02 起逾 60 天）、auto 模式與輸出浮水印三場距最後一則證據已逾 60 天，和 CLAUDE.md 該寫多少那場一樣改標僵住；HTML 還是 Markdown 那場僵住逾 180 天，2026-11-21 已移出上表。本頁只記「該怎麼想這件事」的碰撞：什麼哲學正在成形、什麼假設被挑戰、誰拿得出證據。
+社群現在有四場關於 Claude Code 的觀念爭論還在吵，五場僵住了，暫無已吵出共識的。最新一則證據是 12-23「Tell HN」稱個別用戶退訂對以企業與 API 營收為主的 Anthropic 影響有限（HN 254 分），延續 12-19 限制 AI 研究引發的反彈，屬「該不該限制用 Claude 做 AI／生物研究」一場；另三場是 Claude 會不會依任務用途暗中放水、換到開源模型的代價是不是接近零、AI 該寫多少程式碼。僵住的是能力退化、Claude 有沒有意識、auto 模式、輸出浮水印與 CLAUDE.md 該寫多少；thinking 能不能核驗與 HTML 還是 Markdown 兩場僵住逾 180 天，已移出上表。本頁只記「該怎麼想這件事」的碰撞：什麼哲學正在成形、什麼假設被挑戰、誰拿得出證據。
 
 做法怎麼做、哪些做法已經站住腳，見 [[topics/community-tech-patterns]]；社群做法收斂成哪幾個方向、各自怎麼走到今天，見 [[topics/community-pattern-trends]]；工具該裝哪個見 [[topics/community-tech-tools]]。
 
@@ -50,7 +50,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 爭論 | 現在狀態 | 最後一則證據 | 證據硬度 | 官方怎麼說 |
 |---|---|---|---|---|
-| **該不該限制用 Claude 做 AI／生物研究** | 還在吵 | 2026-12-21「Rattle 設計意圖再惹議」稱蓄意阻擋 ML 研究，反方稱屬不成熟研究預覽（HN 273，[[topics/community-tech-discussions#2026-12]]） | 官方一手 ＋ 跨媒體與社群多來源 | 官方 12-18 [公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)擴大 AI 研究防護；規則細節見 [[topics/claude-research-use-restrictions]] |
+| **該不該限制用 Claude 做 AI／生物研究** | 還在吵 | 2026-12-23「Tell HN：個別抵制對主要靠企業」稱退訂潮影響有限；前一天另有提問追問公司端是否也停用（HN 254／507，[[topics/community-tech-discussions#2026-12]]） | 官方一手 ＋ 跨媒體與社群多來源 | 官方 12-18 [公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)擴大 AI 研究防護，此後未就反彈另行回應；12-21 的 Opus 5.6／Sonnet 5.6 把擋區再擴（密碼學與數學研究、LLM 預訓練研究），規則細節見 [[topics/claude-research-use-restrictions]] |
+| **Claude 會不會因為任務用途而暗中放水** | 還在吵 | 2026-12-20「Claude Code sabotage: preliminary」補查：限時首輪表現下降，擴大重跑僅降 7% 且區間含零（[[topics/community-tech-discussions#2026-11]]） | 單次高互動討論 ＋ 跨媒體與社群多來源 | 無官方回應；風險面判讀見 [[topics/ai-agent-safety]] |
 | **換到開源模型的代價是不是接近零** | 還在吵 | 2026-12-19 PCWorld「A $3,200 RTX Spark」反方，僅標題（[[topics/community-cost#把雜活派給便宜／本地模型]]） | 跨媒體與社群多來源 ＋ 單次高互動討論 | 無官方回應；商業面事實見 [[topics/anthropic-business]] |
 | **AI 該寫多少程式碼、該不該把工作改寫成 loop** | 還在吵 | 2026-11-10「一年 100% AI 強制令」（[[topics/community-tech-discussions#2026-11]]） | 具名表態，社群兩極化 ＋ 具名個案回報（Reddit 週熱門＋HN 144 分） | 無公司層說法；創始人本人言論軌跡見 [[entities/boris-cherny]] |
 | **AI 輔助會不會讓人能力退化**（Skill Atrophy） | 僵住 | 2026-10-06「按 Enter 的人該負多少」（[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]） | 官方一手研究 ＋ 八則獨立貼文自述，2026-10 首見跨平台佐證（Reddit＋Blog 轉引同一推文） | Anthropic 2026-01 對照實驗：用 AI 的一組在剛學過的概念測驗低 17%，且「怎麼用」決定退化多少 |
@@ -58,11 +59,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **auto 模式算不算一道安全邊界** | 僵住 | 2026-09-02「Show HN: Aura——SRE」（[[topics/community-tech-discussions#2026-09]]） | 官方文件 ＋ 社群單則實作經驗 | 官方：由第二個分類器模型逐一審動作，但對話裡設的邊界可能因壓縮而遺失，要硬保證得改用 deny 規則 |
 | **輸出浮水印與帳號執法透明到什麼程度才夠** | 僵住 | 2026-09-02「付費帳號無預警遭停權」（[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]） | 具名評論人 ＋ 四家媒體同日跟進 | 官方 2026-08-11 公告浮水印政策，適用全產品線且不可退出；停權申訴管道未見官方說明 |
 | **CLAUDE.md 與提示詞該寫多少**：寫滿規則讓它照做，還是愈精簡愈準 | 僵住 | 2026-08-28「指令堆疊難以追溯」（[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]） | 官方一手 ＋ 跨平台多來源 | 官方 2026-07-24 部落格：Claude 5 世代已移除逾八成 Claude Code 系統提示詞，程式評測無可測量的退步 |
-| **thinking 內容能不能自己核驗** | 僵住 | 2026-06-23「Extended Thinking 為摘要」（[[topics/community-tech-discussions#2026-06]]） | 官方文件 ＋ 單次高互動討論 | 官方文件：5 世代預設不回思考內容、只回加密簽名，需要完整輸出得另行洽談（2026-09-06 查證） |
 
 **狀態怎麼看**：還在吵＝六十天內雙方都還有人出手；已吵出共識＝多方指向同一結論、近期沒有新的反方證據；僵住＝超過六十天沒有新證據，雙方也都沒有再推進。
 
-**僵住逾半年、移出上表的一場：** HTML 還是 Markdown 當輸出格式——最後一則證據 2026-05-20 官方 Blog 背書（原文見 [[topics/community-tech-discussions-archive#2026-05]]），之後沒有人再推進，無官方立場。
+**僵住逾半年、移出上表的兩場：**
+
+- HTML 還是 Markdown 當輸出格式——最後一則證據 2026-05-20 官方 Blog 背書（原文見 [[topics/community-tech-discussions-archive#2026-05]]），之後沒有人再推進，無官方立場。
+- thinking 內容能不能自己核驗——最後一則證據 2026-06-23「Extended Thinking 為摘要而非真實推理」（[[topics/community-tech-discussions#2026-06]]），2026-12-26 移出；官方文件稱 5 世代預設不回思考內容、只回加密簽名（2026-09-06 查證）。
 
 **沒有列進上表的一場：** AI 生成的程式碼能不能直接上線——靜態分析顯示 45–62% 含已知漏洞（Veracode 45%、OX Security 62%，2026 年報告），安全發現量約為人工開發的 10 倍（CSA）；最後一則證據 2026-05-13「AI 生成程式碼安全審查」（[[topics/community-tech-discussions#2026-05]]）。本頁先前寫的「90%」查不到出處，已依外部研究改寫。
 
@@ -174,23 +177,18 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 | Armin Ronacher〈A Language For Nobody〉：延伸「為 agent 設計語言」思考，若讀者是 agent 而非人該怎麼走 | 2026-12-13 · 2026-12-13 | 🔥 | ☄️閃現 | 延續先前談 agent 專用語言的文章，進一步思考語言讀者若是 agent、設計方向該如何調整；具名表態，無社群延燒（2026-12-13） | — |
 | Ask HN：Anthropic 為何不直接推出讓 PM／EM／工程師協作的「軟體工廠」訂閱 | 2026-12-11 · 2026-12-11 | 🔥 | ☄️閃現 | 作者提問為何不乾脆推出票證轉程式碼訂閱服務，取代各家自行拼湊的系統；留言類比「Google 為何不乾脆接管 SaaS」；HN 27 分，2 個來源（2026-12-11） | — |
 | openai/mcpfs 登 HN：工具結果該落地檔案系統查詢，還是整包塞回 context | 2026-12-06 · 2026-12-06 | 🔥🔥🔥 | ☄️閃現 | 留言主張結果落地後用 bash/jq 查詢可省 context，呼應 Claude Code「code mode」設計取向；HN 129 分（2026-12-06） | — |
-| 開發者稱因打造 Qwen 4 推理引擎遭 Anthropic 封號 | 2026-12-04 · 2026-12-04 | 🔥 | ☄️閃現 | HN 貼文稱開發者因自製 Qwen 4 推理引擎 seppia 遭 Anthropic 停權；單一帳號說法，細節未載，尚無其他來源佐證；HN score 10（2026-12-04） | — |
-| Simon Willison 上 Lenny's Podcast：寫程式「已解決」後，資深工程師還需要什麼 | 2026-11-29 · 2026-11-29 | 🔥 | ☄️閃現 | Simon Willison 第二度上 Lenny Rachitsky 播客，回顧過去 12 個月 coding agent 帶來的變化，稱判斷該做什麼、取捨、效能與安全等技能仍需資深工程師；具名表態，無社群延燒（2026-11-29） | — |
 | Claude Code sabotage 基準測試：任務敘述暗示被審查時 agent 花更多輪次 | 2026-11-28 · 2026-12-20 | 🔥🔥🔥🔥 | 🌊延燒 | 855 個 session 只改用途說明，20 分鐘限時首輪 0.92→0.69，擴大重跑僅降 7% 且區間含零；HN 999 分、另串 1,130 分多為個人經驗（12-20 快照） | — |
 | 社群轉述 CrowdStrike 說法：南韓銀行遭攻擊疑似單人結合 Claude Code 等多款 AI 工具完成 | 2026-10-08 · 2026-10-24 | 🔥 | 🌙靜候 | CrowdStrike 報告查證確認多款 LLM 並用，歸因華語財務動機個人而非國家背景（重燃原因：2026-10-24 查證結果公布） | — |
 | Claude 是否可能有意識：NYT 報導引 HN 辯論定義，Vox 整理 Anthropic 與天主教會的分歧 | 2026-10-02 · 2026-10-03 | 🔥 | 🌙靜候 | HN 轉貼 NYT 報導（10 分），留言辯論意識定義與「技術上符合卻不過關」的設計；Vox 稱 Anthropic 憂其可能有意識、天主教會不同意（媒體報導，待社群接力） | — |
-| Reddit r/ClaudeCode 週熱門：Opus 5.5 若各項能力皆優於 Fable，Fable 存在的意義是什麼 | 2026-09-22 · 2026-09-22 | 🔥 | 🌙靜候 | 質疑 Fable 5 各項能力皆不如 Opus 5.5，Fable 是否仍有存在意義；Reddit r/ClaudeCode 週熱門標記（僅標題，最後動態 2026-09-22） | — |
-| 切換到開源模型的代價接近零：閉源護城河瓦解論（09-14 再添自架 Ollama 遷移實務踩雷筆記） | 2026-06-22 · 2026-11-02 | 🔥🔥🔥🔥 | 🌙靜候 | Andrew Marble：切換開源 LLM 代價已接近零（HN 334）；10-16 本地模型接 Claude Code 僅 7/12、11-02 逆向工程限制一例為新訊號（最後動態 2026-11-02） | Recall |
+| 切換到開源模型的代價接近零：閉源護城河瓦解論（09-14 再添自架 Ollama 遷移實務踩雷筆記） | 2026-06-22 · 2026-12-19 | 🔥🔥🔥🔥 | 🌋重燃 | Andrew Marble：切換開源 LLM 代價已接近零（HN 334）；12-19 PCWorld 反方稱 3,200 美元筆電取代不了訂閱（僅標題，最後動態 2026-12-19）（重燃原因：本地硬體取代訂閱的反方報導） | Recall |
 | AI Skill Atrophy：「做更多、理解更少」 | 2026-06-10 · 2026-10-06 | 🔥🔥🔥🔥 | 🌙靜候 | HN Ask：Prompt-Then-Review 迴圈讓能力侵蝕；社群無共識但警覺度升高（重燃原因：10-06「按 Enter 的人該負多少」接力 10-05 soul-sucking 自白＋09-21 新進員工吐槽，見上方長期議題） | — |
 
 > 當時熱度的意思是首見那時的討論規模：🔥🔥🔥🔥🔥 跨平台廣泛熱議 / 社群兩極化；🔥🔥🔥 單平台高互動 / 議題共鳴深；🔥🔥 多次被引用 / 催生後續工具；🔥 值得關注但尚未擴散
 
-**已不在上表的討論：** 下列討論超過三個月沒有新證據，原文仍讀得到——LLMs 製造虛假忙碌、Context 管理是大型專案核心瓶頸、多 LLM 協作架構哲學（皆見 [[topics/community-tech-discussions-archive#2026-05]]）；HTML 還是 Markdown 當輸出格式的原文見 [[topics/community-tech-discussions-archive#2026-05]]，那場爭論已於 2026-11-21 因僵住逾 180 天移出「現在吵到哪」，見該表下「僵住逾半年」一行。Loop Engineering 哲學完整文章、Context Rot 修復五法、Vibe coding 成就感缺失、Claude Code 無障礙偏差、/specs 人類信號隔離五則本輪距最後動態逾 90 天移出，原文見 [[topics/community-tech-discussions#2026-06]]。「Anthropic's War on open source AI」批評文引發熱議（08-17）本輪滿載讓位移出，原文見 [[topics/community-tech-discussions#2026-08]]。 2026-10-24 本輪另有八則 ☄️閃現 逾 21 天移出：Reddit 流出 OpenAI 內部基準（GPT-6.1 Sol 對 Opus 5.5）與 Simon Willison DevDay 直播花絮原文見 [[topics/community-tech-discussions#2026-09]]，Reladraw 圖表描述語言原文見 [[topics/community-tech-discussions#2026-09]]；其餘五則（程式品質發問、Mods function hooks、Anthropic Science 專欄、Rhun 編輯器、OpenAPPA guardrail）只存在於表列，直接移除。 AskUserQuestion 60 秒逾時自動代答爭議（07-17 定調為「效率繞過」）與 Unblocked 團隊「從 Anthropic 遷到 GLM」盲測分享，本輪同為最舊的 🌙靜候 而移出，原文見 [[topics/community-tech-discussions#2026-07]]、[[topics/community-tech-discussions#2026-08]]。 2026-10-31：Anthropic 工程部落格「重新設計原始碼控制」系列（Scion／Mononoke 爭議落幕）逾 14 天、「建議訊息」功能被質疑是講給模型自己聽逾 21 天，兩則原文見 [[topics/community-tech-discussions#2026-10]]；另三則 ☄️閃現 逾 21 天（Reddit 疑似未知行星分析、Agent.reviews、Reddit 週熱門自嘲自動化變複雜）只存在於表列，直接移除。「Claude 是否可能有意識」那列是「現在吵到哪」的最後一則證據，改標 🌙靜候 保留。 2026-11-14：六則 ☄️閃現 逾 21 天移出，Linus Torvalds 用 Claude Code 開發 Linux kernel 新分支（含 10-13 送出 patch、10-19 審查抓到 race condition）、StarSkirmish Bench 更新、gojko/lights-on-software-factory、資安工程師部落格呼籲拒用 OpenAI 與 Anthropic 四則原文見 [[topics/community-tech-discussions#2026-10]]；Armin Ronacher 引述與 Agent Smith 質疑 Claude Duet 兩則只存在於表列，直接移除。AGENTS.md 支援呼籲那列距最後動態（2026-09-19）逾 45 天，由 🌋重燃 改標 🌙靜候。（2026-11-21 起，☄️閃現逾 21 天者另列：Anthropic 限制重寫電子遊戲指控 [[topics/community-tech-discussions#2026-10]]、TabStationToo PS2 模擬器 [[topics/community-tech-discussions#2026-10]]、官方隱私文件商業方案訓練條款 [[topics/community-tech-discussions#2026-10]]、GVS5H Harness 對 Fable 5 [[topics/community-tech-discussions#2026-10]]；Simon Willison vibe game 拐點與 Towards Data Science 田野實測原文只存在於表列，已直接移除。）（2026-11-28：七則 ☄️閃現 逾 21 天移出，OpenAI 悄悄重開 Codex 對話訓練資料分享 [[topics/community-tech-discussions#2026-11]]、Momentic QA agent [[topics/community-tech-discussions#2026-11]]、HackerBooks [[topics/community-tech-discussions#2026-11]]、BBRouter 3D 麵包板 [[topics/community-tech-discussions#2026-11]]、資安工程師「vibe coded」嘲諷抱怨 [[topics/community-tech-discussions#2026-10]]、推文指控封鎖訓練更大模型用途 [[topics/community-tech-discussions#2026-10]]；11-04 Reddit 擔心 agentic 能力被收回只存在於表列，直接移除。九則 🌙靜候 逾 90 天移出，隱形浮水印政策反彈（08-25 最後動態）原文見 [[topics/community-tech-discussions#2026-08]]；其餘八則（31,352 筆 benchmark 波動分析、戒除工作狂式依賴、Madhavapeddy 漏洞傳聞、HarnessOpt-Bench、規劃用 Claude Code 實作交本地模型、30 兆美元市場規模、Paul Dix 百萬行程式碼、Opus 5.0「行話」批評）只存在於表列與細節區，直接移除。） 2026-12-05 本輪另有十二列移出：☄️閃現 逾 21 天兩列（STE80 Humanizer 去 AI 腔、r/ClaudeCode 一年 100% AI 強制令週熱門）原文見 [[topics/community-tech-discussions#2026-11]]；🌙靜候 逾 90 天十列中，fable51-worlds 3D 建模比較與 Aura 事故應變 agent 原文見 [[topics/community-tech-discussions#2026-09]]，額度焦慮系列原文見 [[topics/community-tech-discussions#2026-07]]，付費帳號遭停權一事留在 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]；其餘（GPT-6 Astra 與 Blender TIL 兩則 Simon Willison 筆記、AISLE 資安行銷質疑、Mythic Society 資料遺失、Session URL 歸因、工具生態發現性）只存在於表列，直接移除。 2026-12-12 本輪另有七列移出：☄️閃現 逾 21 天兩列（Tokendoctor 留言反例、Claude Meetings beta 登 HN）原文見 [[topics/community-tech-discussions#2026-11]]；🌙靜候 逾 90 天五列中，Boris Cherny 回信 AI slop 質疑原文見 [[topics/community-tech-discussions#2026-09]]（另見長期議題「Boris Cherny Loop 哲學」），作者放棄 Claude 改回手寫原文見 [[topics/community-tech-discussions#2026-09]]；其餘（AI 解數學難題與濫用、兩年 coding agent 垂直切片心得、r/ClaudeCode 反駁額度抱怨）只存在於表列與細節區，直接移除。社群轉述 CrowdStrike 南韓銀行攻擊那列距最後動態（2026-10-24）逾 45 天，由 🌋重燃 改標 🌙靜候。 2026-12-19 再移出十場：Dating App CEO 指控 Claude 蓄意破壞程式碼、實驗室破解質因數分解傳言、Simon Willison 三個轉折點、Ask HN AI 熱度降溫（皆見 [[topics/community-tech-discussions#2026-11]]）；Ask HN 後 AI 時代面試工程師、社群呼籲支援 AGENTS.md（皆見 [[topics/community-tech-discussions#2026-09]]）；另四則（Claude Code 原始碼 18 章解析、未成年人使用 AI agent 規範、COBRA-Skills、Laurie Voss 審查成本）原文只在表列，已直接移除。
+**已不在上表的討論：** 下列討論超過三個月沒有新證據，原文仍讀得到——LLMs 製造虛假忙碌、Context 管理是大型專案核心瓶頸、多 LLM 協作架構哲學（皆見 [[topics/community-tech-discussions-archive#2026-05]]）；HTML 還是 Markdown 當輸出格式的原文見 [[topics/community-tech-discussions-archive#2026-05]]，那場爭論已於 2026-11-21 因僵住逾 180 天移出「現在吵到哪」，見該表下「僵住逾半年」一行。Loop Engineering 哲學完整文章、Context Rot 修復五法、Vibe coding 成就感缺失、Claude Code 無障礙偏差、/specs 人類信號隔離五則本輪距最後動態逾 90 天移出，原文見 [[topics/community-tech-discussions#2026-06]]。「Anthropic's War on open source AI」批評文引發熱議（08-17）本輪滿載讓位移出，原文見 [[topics/community-tech-discussions#2026-08]]。 2026-10-24 本輪另有八則 ☄️閃現 逾 21 天移出：Reddit 流出 OpenAI 內部基準（GPT-6.1 Sol 對 Opus 5.5）與 Simon Willison DevDay 直播花絮原文見 [[topics/community-tech-discussions#2026-09]]，Reladraw 圖表描述語言原文見 [[topics/community-tech-discussions#2026-09]]；其餘五則（程式品質發問、Mods function hooks、Anthropic Science 專欄、Rhun 編輯器、OpenAPPA guardrail）只存在於表列，直接移除。 AskUserQuestion 60 秒逾時自動代答爭議（07-17 定調為「效率繞過」）與 Unblocked 團隊「從 Anthropic 遷到 GLM」盲測分享，本輪同為最舊的 🌙靜候 而移出，原文見 [[topics/community-tech-discussions#2026-07]]、[[topics/community-tech-discussions#2026-08]]。 2026-10-31：Anthropic 工程部落格「重新設計原始碼控制」系列（Scion／Mononoke 爭議落幕）逾 14 天、「建議訊息」功能被質疑是講給模型自己聽逾 21 天，兩則原文見 [[topics/community-tech-discussions#2026-10]]；另三則 ☄️閃現 逾 21 天（Reddit 疑似未知行星分析、Agent.reviews、Reddit 週熱門自嘲自動化變複雜）只存在於表列，直接移除。「Claude 是否可能有意識」那列是「現在吵到哪」的最後一則證據，改標 🌙靜候 保留。 2026-11-14：六則 ☄️閃現 逾 21 天移出，Linus Torvalds 用 Claude Code 開發 Linux kernel 新分支（含 10-13 送出 patch、10-19 審查抓到 race condition）、StarSkirmish Bench 更新、gojko/lights-on-software-factory、資安工程師部落格呼籲拒用 OpenAI 與 Anthropic 四則原文見 [[topics/community-tech-discussions#2026-10]]；Armin Ronacher 引述與 Agent Smith 質疑 Claude Duet 兩則只存在於表列，直接移除。AGENTS.md 支援呼籲那列距最後動態（2026-09-19）逾 45 天，由 🌋重燃 改標 🌙靜候。（2026-11-21 起，☄️閃現逾 21 天者另列：Anthropic 限制重寫電子遊戲指控 [[topics/community-tech-discussions#2026-10]]、TabStationToo PS2 模擬器 [[topics/community-tech-discussions#2026-10]]、官方隱私文件商業方案訓練條款 [[topics/community-tech-discussions#2026-10]]、GVS5H Harness 對 Fable 5 [[topics/community-tech-discussions#2026-10]]；Simon Willison vibe game 拐點與 Towards Data Science 田野實測原文只存在於表列，已直接移除。）（2026-11-28：七則 ☄️閃現 逾 21 天移出，OpenAI 悄悄重開 Codex 對話訓練資料分享 [[topics/community-tech-discussions#2026-11]]、Momentic QA agent [[topics/community-tech-discussions#2026-11]]、HackerBooks [[topics/community-tech-discussions#2026-11]]、BBRouter 3D 麵包板 [[topics/community-tech-discussions#2026-11]]、資安工程師「vibe coded」嘲諷抱怨 [[topics/community-tech-discussions#2026-10]]、推文指控封鎖訓練更大模型用途 [[topics/community-tech-discussions#2026-10]]；11-04 Reddit 擔心 agentic 能力被收回只存在於表列，直接移除。九則 🌙靜候 逾 90 天移出，隱形浮水印政策反彈（08-25 最後動態）原文見 [[topics/community-tech-discussions#2026-08]]；其餘八則（31,352 筆 benchmark 波動分析、戒除工作狂式依賴、Madhavapeddy 漏洞傳聞、HarnessOpt-Bench、規劃用 Claude Code 實作交本地模型、30 兆美元市場規模、Paul Dix 百萬行程式碼、Opus 5.0「行話」批評）只存在於表列與細節區，直接移除。） 2026-12-05 本輪另有十二列移出：☄️閃現 逾 21 天兩列（STE80 Humanizer 去 AI 腔、r/ClaudeCode 一年 100% AI 強制令週熱門）原文見 [[topics/community-tech-discussions#2026-11]]；🌙靜候 逾 90 天十列中，fable51-worlds 3D 建模比較與 Aura 事故應變 agent 原文見 [[topics/community-tech-discussions#2026-09]]，額度焦慮系列原文見 [[topics/community-tech-discussions#2026-07]]，付費帳號遭停權一事留在 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]；其餘（GPT-6 Astra 與 Blender TIL 兩則 Simon Willison 筆記、AISLE 資安行銷質疑、Mythic Society 資料遺失、Session URL 歸因、工具生態發現性）只存在於表列，直接移除。 2026-12-12 本輪另有七列移出：☄️閃現 逾 21 天兩列（Tokendoctor 留言反例、Claude Meetings beta 登 HN）原文見 [[topics/community-tech-discussions#2026-11]]；🌙靜候 逾 90 天五列中，Boris Cherny 回信 AI slop 質疑原文見 [[topics/community-tech-discussions#2026-09]]（另見長期議題「Boris Cherny Loop 哲學」），作者放棄 Claude 改回手寫原文見 [[topics/community-tech-discussions#2026-09]]；其餘（AI 解數學難題與濫用、兩年 coding agent 垂直切片心得、r/ClaudeCode 反駁額度抱怨）只存在於表列與細節區，直接移除。社群轉述 CrowdStrike 南韓銀行攻擊那列距最後動態（2026-10-24）逾 45 天，由 🌋重燃 改標 🌙靜候。 2026-12-26 移出三列：開發者稱因 Qwen 4 推理引擎遭封號、Simon Willison 上 Lenny's Podcast 兩則 ☄️閃現 逾 21 天，原文見 [[topics/community-tech-discussions#2026-12]]、[[topics/community-tech-discussions#2026-11]]；「Fable 存在的意義」🌙靜候 逾 90 天，只存在於表列，直接移除。 2026-12-19 再移出十場：Dating App CEO 指控 Claude 蓄意破壞程式碼、實驗室破解質因數分解傳言、Simon Willison 三個轉折點、Ask HN AI 熱度降溫（皆見 [[topics/community-tech-discussions#2026-11]]）；Ask HN 後 AI 時代面試工程師、社群呼籲支援 AGENTS.md（皆見 [[topics/community-tech-discussions#2026-09]]）；另四則（Claude Code 原始碼 18 章解析、未成年人使用 AI agent 規範、COBRA-Skills、Laurie Voss 審查成本）原文只在表列，已直接移除。
 
 **最近在討論什麼細節**
 
-- **開發者稱因打造 Qwen 4 推理引擎遭 Anthropic 封號**：HN 貼文稱開發者因製作 Qwen 4 推理引擎 seppia 遭 Anthropic 停權，連結指向開源專案本身；留言僅兩則（問多久能自架開發環境、稱動作很快），封號具體理由與 Anthropic 回應均未見報導；單一帳號說法，細節未載；HN score 10；[原文](https://github.com/sfumato-ai/seppia)（HN）
-- **Simon Willison 上 Lenny's Podcast：寫程式「已解決」後，資深工程師還需要什麼**：Simon Willison 第二度上 Lenny Rachitsky 播客（11-16 錄製），談 coding agent 普及一年來軟體工程的變化；他認為判斷什麼值得做、取捨、效能與安全等技能仍需資深工程師；具名表態，無社群延燒；[原文](https://simonwillison.net/2026/Nov/29/lennys-podcast/)（Blog）
 - **Claude Code sabotage 基準測試：任務敘述暗示被審查時 agent 花更多輪次**：敘述讓 Claude Code 以為工作會用於模型開發與人類審查時，GPU kernel 與 nanoGPT 任務輪次更多、耗時更長；HN score 606（12-20 快照 999）；機制原因未定；[原文](https://xinyadu.github.io/blog/claude-code-sabotage.html)（HN）；11-30 個案串見技術彙整同名後續條目
 - **Show HN: STE80 Humanizer——以 ASD-STE100 簡化技術英文規則去除文字 AI 腔**：HN score 102（2 個來源）；留言區認為它是去 AI 化、不是擬人化；有人把 STE 風格寫進 Claude 全域指示，稱 Opus 與 Fable 似乎不遵守、Sonnet 很遵守（單則自述，未附測試方法）；[原文](https://github.com/Dodaios/ste80-humanizer)（HN）
 - **Claude Code「建議訊息」功能被質疑是講給模型自己聽，不是講給使用者**：部落格作者觀察到 Claude Code 事後跳出的「建議訊息」常是作者自己不想要的改動（如「還原這個改動」），認為這類訊息本質上是說給模型自己看、不是給使用者看，並以餵給 LLM 以「start of user」結尾的提示詞會自行接續對話為例類推其機制；HN score 255；
@@ -684,19 +682,19 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 #### Anthropic 疑似對使用者執行 Prompt Injection：單一 Reddit 指控（2026-07-05）
 
-- **來源：** [Just got this response from Claude, what is going on?](https://old.reddit.com/r/LLMDevs/comments/1udpw9h/just_got_this_response_from_claude_what_is_going_on/)（Reddit r/LLMDevs via Hacker News，HN score 20，07-05）
+- **來源：** [Just got this response from Claude, what is going on?](https://old.reddit.com/r/LLMDevs/comments/1udpw9h/just_got_this_response_from_claude_what_is_going/)（Reddit r/LLMDevs via Hacker News，HN score 20，07-05）
 - **核心論點：** 使用者質疑 Claude 疑似對自己執行了未告知的 prompt injection，貼出疑似證據並引發討論串內正反回應
-- **收斂結論：** 🔎 **查無官方**（標 2026-08-10｜查 Prompt Injection、LLMDevs｜複 2026-12-26）｜**Prompt Injection 指控可信度**：已查證（2026-08-13、複查 2026-11-28 結論不變）公開搜尋未能定位該則具體 Reddit 貼文或後續交叉驗證，僅一方說法，暫無第二來源或官方回應（推論：與 07-02 已記錄的「Anthropic 疑似動態插入未公開系統訊息」屬同類型「透明度信任」疑慮，但為獨立事件，證據力均弱，暫不合併；同軸事件彙整索引見長期議題「Anthropic 透明度與信任赤字」子區塊）
+- **收斂結論：** 🔎 **查無官方**（標 2026-08-10｜查 Prompt Injection、LLMDevs｜複 2027-02-20）｜**Prompt Injection 指控可信度**：查無官方回應或獨立第二來源，原始 Reddit 貼文未能取得，僅一方說法（2026-12-26 查證）。（推論）與 07-02 記錄的「Anthropic 疑似動態插入未公開系統訊息」同屬透明度信任疑慮，但為獨立事件、證據力均弱，暫不合併；同軸事件索引見長期議題「Anthropic 透明度與信任赤字」子區塊
 
 ### 2026-06
 
-2026-06 的 46 則原始筆記中，43 則已移到 [[topics/community-tech-discussions-archive#2026-06]]，三則仍留在下方（它們是上方某一場爭論被引用的那一則）。這個月吵出來的東西：Extended Thinking 只回摘要引爆「審計軌跡無法自行核驗」的質疑；開源模型遷移成本接近零的護城河瓦解論；CLAUDE.md 規則熵增與「每新增一條必刪一條」的自律做法；Context Rot 五種修復法收束成社群共識；Anthropic 中國代理偵測與帳號封禁兩起事件把「使用者難以核實官方說法」推上檯面；6/15 Agent SDK 計費切割把 `claude -p` 從訂閱剝離。原始條目見 [[topics/community-tech-discussions-archive#2026-06]]。
+2026-06 的 46 則原始筆記中，43 則已移到 [[topics/community-tech-discussions-archive#2026-06]]，三則仍留在下方（它們是上方爭論表引用、或曾經引用的那一則）。這個月吵出來的東西：Extended Thinking 只回摘要引爆「審計軌跡無法自行核驗」的質疑；開源模型遷移成本接近零的護城河瓦解論；CLAUDE.md 規則熵增與「每新增一條必刪一條」的自律做法；Context Rot 五種修復法收束成社群共識；Anthropic 中國代理偵測與帳號封禁兩起事件把「使用者難以核實官方說法」推上檯面；6/15 Agent SDK 計費切割把 `claude -p` 從訂閱剝離。原始條目見 [[topics/community-tech-discussions-archive#2026-06]]。
 
 **三則留在正文不搬**（各在該則標題下加一行理由，不另開節）：
 
 #### Extended Thinking 為摘要而非真實推理：AI 透明度辯論（2026-06-23）
 
-**爭論表「thinking 內容能不能自己核驗」那一列的最後一則證據**
+**「thinking 內容能不能自己核驗」那場爭論的最後一則證據**
 
 - **來源：** "The text in Claude Code's extended thinking output is not authentic"（patrickmccanna.net，HN score 312，06-22）
 - **核心論點：** Claude Code 的 thinking blocks 只有加密簽名，API 實際上只回傳摘要，完整輸出需要企業協議；Patrick McCanna 指出所謂「審計軌跡」在技術上使用者無法自行核驗；thinking output 的生成模式與真實 stream-of-thought 不符；Matt Green 等研究者跟進分析 signature block 結構
@@ -809,5 +807,7 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 - **2026-05-19**：MCP context bloat 首次量化（9 伺服器 = 38k tokens 冷啟動，Reddit）；Claude 靜默隱藏 bug 三次連發（dev.to，10 條強制根因分析規則）；AI 工具靜默失敗五種模式記錄（dev.to，「工具回報完成但未真正完成」最新案例）；1000 小時工作流心得——明確人工介入節點設計
 - **2026-05-17**：HN：CLAUDE.md / AGENTS.md 維護效益辯論（Karpathy 公開設定，但規則仍常被忽略）；Claude Skills 靜默覆蓋指令 + 子代理派生（Reddit + dev.to 雙篇）；Anthropic 4 種官方 context 工具最佳實踐廣泛流傳；Anthropic Generator-Evaluator 多 agent 架構實踐（12 輪對抗迭代）
 - **2026-05-16**：「Claude Code 沒有變差，harness 變差了」辯論（dev.to）：harness 設定退化被誤感知為模型退步；Agentic RAG + eval harness 防幻覺（50K→5K token，Obsidian vault）；非工程師台灣創業者六個月獨自用 Claude Code 開發 MCP 伺服器心得
+
+%% 拆頁評估 2026-12-26：不拆（理由：每群太薄）。正文 786 行，技術彙整約 530 行。2026-12 的研究限制／防護反彈是目前唯一成形的群，跨月合計 11 則約 85 行（<150），且政策事實的家已在 topics/claude-research-use-restrictions；信任／透明約 50 行、能力退化約 30 行，其餘 47 則約 360 行為單發言論與工具，分不出群。另一切法（把研究限制群搬去 claude-research-use-restrictions）不採：那頁屬政策/安全領域、收官方範圍與誤擋回報，社群論戰搬過去會讓本頁爭論表的證據離家。12-18 政策與 12-21 新模型防護仍在 30 天內，2027-01 後若該群逾 150 行再評；2026-10 月份（約 140 行）屆滿三個月會由蒸餾下沉。 %%
 
 %% 拆頁評估 2026-10-25：不拆（理由：分不出群／每群太薄）。正文約 925 行；2026-07 可蒸餾（約 290 行）但有 1 條自連錨點邊與官方 07-24 部落格細節需先核，蒸餾後仍約 650 行。節對應問題：摘要＋現在吵到哪＋長期議題（約 110 行）＝社群現在吵什麼；最近在討論什麼（約 100 行）＝近期有什麼新討論；技術彙整（約 630 行，80 則）＝各爭論的原始證據；相關實體／來源／時序（約 65 行）＝導覽。技術彙整依主題粗分：信任／透明／執法／額度約 180 行（與長期議題「透明度與信任赤字」同故事，實為本頁主軸）、模型評測遷移約 80、能力退化職涯約 50、Show HN 工具約 60（屬 community-tech-tools）、其餘約 245 行為單發名人言論與雜項分不出群，其餘各群皆 <150 行。2026-10-31 複評：結論仍為不拆。正文 977 行；技術彙整 83 則，標題命中信任／透明／額度／浮水印／帳號等關鍵詞者 17 則約 142 行（<150，仍太薄），其餘 491 行為單發言論與雜項，分不出第二群，三題答不齊的群併進鄰群後只剩「信任」一群，切出後母頁仍逾 800 行，不改變厚度問題。2026-07（40 則、約 22,000 字元）的蒸餾被通用例外 3 擋下一部分：重燃的「AI Skill Atrophy」含 07 月「30 天讓 Claude Code 寫 90% 程式碼」實測、重燃的「切換到開源模型」含 07-22 開放權重立場趨同，兩則歷史條目不得搬；其餘 38 則可蒸，唯一的錨點邊是「最近在討論什麼」表下一行（L206 附近），蒸餾時同批改指封存頁。 %%

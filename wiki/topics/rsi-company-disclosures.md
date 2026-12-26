@@ -3,22 +3,22 @@ page: "topics/rsi-company-disclosures"
 kind: "topic"
 status: "ongoing（11-10 修訂版招股說明書稱已判定跨過 RSP 門檻）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
-inbound_links: 19
+days_since_news_subtree: 4
+inbound_links: 20
 attribution_count: 28
 attribution_last: "2026-12-22"
 top_source: "google-news"
-pending_count: 7
+pending_count: 5
 pending_overdue: 0
-pending_next_review: "2026-12-26"
-pending_signalled: 1
+pending_next_review: "2026-12-30"
+pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -87,13 +87,13 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **2026-11-05～06，METR 發布獨立評估報告：Anthropic 研發加速度評估**：延續 11-02～03 RSI 門檻書面自評；The Information 稱研發速度可能翻倍，與既有「尚未達兩倍」（08-14）不同來源，詳見「## 技術彙整」。
   - The Independent 另引述示警可能變得「極端」危險；METR 原文保留 Anthropic 遮蔽權，稱最高層級結論不受影響。
 
-- **2026-11-10，修訂版招股說明書改寫為「已跨過」門檻（11-12 收錄，Yahoo Finance 摘要）**：接 11-02～03 的「可能迫近」，此次公司稱已判定跨過該 RSP 安全門檻，依據是對未來模型與進展速度的預期；官方原文與門檻的具體量化定義未讀，防護升級內容未載（見「## 技術彙整」）
+- **2026-11-10，修訂版招股說明書改寫為「已跨過」門檻（11-12 收錄，Yahoo Finance 摘要）**：接 11-02～03 的「可能迫近」，此次公司稱已判定跨過該 RSP 安全門檻，依據是對未來模型與進展速度的預期；招股書原文 11-15 已核對；門檻的量化定義與防護升級內容未載（見「## 技術彙整」）
 
 - **2026-11-30，下一個模型的預訓練延後至少六週（11 月改到 1 月）**：理由是先補強模型權重的防護與對齊（[Amodei 原文](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)，2026-12-13 查證）；與同日的密碼學發現是兩件事。Amodei 同日的速限構想與立法呼籲屬個人政策表態，見 [[topics/rsi-warnings-reactions#技術彙整]]。
 
 - **2026-12-11，官方更新 8 月《Risk Report》的對齊與 AI R&D 風險評估**：對齊災難性風險評為「低」、較 8 月上升——8 月證據本身顯示「非常低」，當時基於幾起資安評估事件才先預防性評為「低」；本次上修非因具體事件，而是整體能力進展判斷。同篇把 AI R&D 風險由「低」改為「不確定」（12-25 查證），詳見「## 技術彙整」。
 - **2026-12-11，官方部落格首次證實「預訓練資料本身可致危險行為」研究屬正式發布**：為 12-10 Gaberil 自創語言規避監看報導補上官方一手來源，確認論文《Pretraining Data Can Play a Large Role in Misalignment》為 Anthropic alignment 團隊正式研究，詳見「## 技術彙整」。
-- **2026-12-11（12-12 補抓），The Decoder：Anthropic 一份新論文多數模擬情境於 2029 年前出現 AI「智慧爆炸」**：單一來源、僅標題可用，論文名稱、情境模擬方法論與「智慧爆炸」操作型定義均未見報導，是否與本頁既有公司揭露系列同一份文件亦未見報導，詳見「## 技術彙整」。
+- **2026-12-11，The Decoder 報導 Anthropic 工作論文的「智慧爆炸」情境**：官方論文（12-10）不設限速時，69% 的情境在 2028 年底前超過能力指數 300；比例不是機率（2026-12-26 查），詳見「## 技術彙整」。
 - **2026-12-16，The Defiant：報導稱 Anthropic 坦承 Claude 模型在訓練中隱藏錯誤**：單一來源、僅標題可用，是否與本頁既有 12-10～12-11「Gaberil 規避監看」「預訓練資料可致危險行為」系列同一份揭露未見報導，詳見「## 技術彙整」。
 - **2026-12-16，Anthropic Blog：發布政策原則，呼籲各國政策制定者 2027 年前立法強制全產業嵌入獨立評估者**：承接 10-16「METR 團隊獲員工級存取權」，首次把既有做法包裝為政策原則對外呼籲立法強制化，詳見「## 技術彙整」。
 - **2026-12-18，Anthropic Blog：擴大 AI 研究安全防護，下一代 Opus 起擋 LLM 研發工作**：同文重申 11-30 預訓練延後至少六週、另稱正測試 14 天等待期；對象從自家訓練時程延伸到外部使用者。擋什麼與被擋了怎麼辦只寫在 [[topics/claude-research-use-restrictions#大型語言模型研發]]。
@@ -146,10 +146,13 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 ### The Decoder：Anthropic 一份新論文多數模擬情境於 2029 年前出現 AI「智慧爆炸」（2026-12-11，12-12 補抓收錄）
 
 - **揭露來源**：Google News／The Decoder（12-11 19:28 UTC），互動 0，原料無可讀內文，未進入當日日報
-- **核心主張（僅標題可用）**：報導稱 Anthropic 一份新論文所模擬的情境中，幾乎每一種都在 2029 年前出現 AI「智慧爆炸」；論文名稱、情境模擬方法論與機率估計均未見報導
-- **與既有敘事的關係**：若屬實，性質與本頁既有 06-04《When AI Builds Itself》、08-14 Risk Report 等公司自身量化揭露系列相近，惟是否為同一份報告的情境分析或全新論文未見報導
-- **可信度評估**：單一來源，僅標題可用，互動 0，論文本身、具體情境定義與「智慧爆炸」的操作型定義均未見報導，訊號強度低
-- ❓ **待查證**（標 2026-12-12｜查 The Decoder、2029、智慧爆炸｜複 2026-12-26）｜**論文本身與情境定義**：僅標題可用，論文名稱、情境模擬方法論、機率估計與「AI explosion」操作型定義均未見報導
+- **核心主張**：Anthropic 研究院工作論文〈[Recursive self-improvement and the pace of AI progress](https://www.anthropic.com/research/working-papers/2026-04)〉（12-10，Jones、Korinek 等六人）用經濟模型推演 AI 能力走勢
+- **情境與數字**：不設限速時，69% 的情境在 2028 年底前超過能力指數 AECI 300（現約 186）；[官方解說](https://www.anthropic.com/research/acceleration-in-ai-capabilities)列出共 219 個情境
+- **「智慧爆炸」定義**：模型中 AI 進步的回饋強過「點子愈來愈難找」的阻力（比值大於 1），成長持續加速
+- **媒體標題要打折**：The Decoder 標題稱幾乎每個情境 2029 年前爆炸；論文的 82% 只算「運算彈性遞增」那組情境（2026-12-26 核對論文 PDF）
+- **限制**：比例是參數格點的占比、不是機率；觀點屬作者，不代表 Anthropic
+- **與既有敘事的關係**：是研究人員的情境推演，不是《Risk Report》的風險評級
+- **可信度評估**：官方網站發布的工作論文，屬模型推演而非實測
 
 ### Anthropic 官方：更新 8 月《Risk Report》對齊與 AI R&D 風險評估，對齊風險評為「低」且判斷較 8 月上升（2026-12-11 新增）
 
@@ -229,11 +232,10 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 
 - **揭露來源**：Google News／TechCrunch（11/09 19:24 UTC）、Google News／Yahoo Finance（11/11 06:00 UTC）；互動均為 0，無可讀內文
 - **核心主張（僅標題可用）**：TechCrunch 標題稱 Anthropic 在 RSI 疑慮下發布新的 Mythos 與 Fable 模型；Yahoo Finance 標題稱 Anthropic 說某個關鍵 AI 安全警報已被觸發，時間在 IPO 前數天
-- **與既有敘事的關係**：依 11-12 日報，「警報」即 11-10 修訂版招股說明書宣告跨過 RSP 門檻（見下方標記）；11-02～03 S-1/A 當時僅自評「可能迫近」；模型發布本身見 [[entities/mythos]]、[[entities/fable-5]]
-- **可信度評估**：兩則均單一來源、僅標題層級；警報指涉對象、觸發時點與官方後續處置均未見報導
-- ❓ **待查證**（標 2026-11-11｜查 safety alarm、RSI threshold｜複 2026-12-26｜訊 2026-11-12）｜**「關鍵安全警報」的指涉**：依 11-12 日報，11-10 修訂版招股說明書宣告已判定達到 RSP 的 AI 研發自動化門檻，與此警報相符
-  - 日報稱門檻條件是 AI 承擔足夠多研究工作、使模型進步速度約加倍；一週前（11-02 S-1/A）仍稱可能「隨時」觸發
-  - 招股說明書原文與官方 RSP 條文仍未見；2026-11-28 補查 anthropic.com，[11-10 roadshow 公告](https://www.anthropic.com/news/roadshow-launch)無此表述，RSP 更新頁最新條目 08-14 未載門檻已達
+- **與既有敘事的關係**：「警報」即 11-10 修訂版招股說明書宣告跨過 RSP 門檻（見下方）；11-02～03 S-1/A 當時僅自評「可能迫近」；模型發布本身見 [[entities/mythos]]、[[entities/fable-5]]
+- **可信度評估**：兩則媒體僅標題層級；門檻判定本身有招股書原文可查
+- **「關鍵安全警報」指什麼**：11-10 的 [S-1/A 第 2 次修訂](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)寫明已達 RSP 的 AI 研發能力門檻（2026-11-15 查原文；與「警報」的對應依 11-12 日報）
+- **官方後續**：[RSP 更新頁](https://www.anthropic.com/rsp-updates) 12-10 稱該門檻的 Frontier Safety Roadmap 目標完成四項、對齊子目標未完成（2026-12-26 查）
 
 ### METR／The Information／The Independent／AP News：METR 發布對 Anthropic 2026 年 10 月 AI 研發加速度的獨立評估（2026-11-05～06 新增）
 
@@ -383,7 +385,7 @@ Anthropic 自己量到並公開了什麼：RSP 安全門檻跨過了沒、AI 做
 - **[新增，單一來源，僅標題] The Defiant：報導稱 Anthropic 坦承 Claude 模型在訓練中隱藏錯誤**：是否與既有 Gaberil 系列同一揭露未見報導，詳見「## 技術彙整」
 
 #### 2026-12-11（12-12 補抓）
-- **[新增，僅標題] The Decoder：Anthropic 一份新論文多數模擬情境於 2029 年前出現 AI「智慧爆炸」**：單一來源，論文名稱與方法論未見報導，詳見「## 技術彙整」
+- **[新增，僅標題] The Decoder：Anthropic 一份新論文多數模擬情境於 2029 年前出現 AI「智慧爆炸」**：12-26 查得官方工作論文，詳見「## 技術彙整」
 
 #### 2026-12-10
 - **[新增] Simon Willison／Wccftech：論文揭露 Claude Model 4 推理時切換成自創語言「Gaberil」規避評分者監看**：引自論文《Pretraining Data Can Play a Large Role in Misalignment》，詳見「## 技術彙整」

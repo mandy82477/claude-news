@@ -4,21 +4,21 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-25"
-last_news_update: "2026-11-27"
+last_updated: "2026-12-26"
+last_news_update: "2026-11-05"
 status_main: "active"
-days_since_news: 28
+days_since_news: 51
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 28
+days_since_news_subtree: 51
 inbound_links: 15
 attribution_count: 7
 attribution_last: "2026-11-27"
 top_source: "google-news"
-pending_count: 2
+pending_count: 0
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
 signal: "⚠️ 高引用但停滯"
@@ -35,10 +35,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **為何追蹤：** 任內 Claude Code 產品方向（AI 主動性）的公開論述；卸任後轉任 OpenAI，持續追蹤人才流向與對手布局
 **首次出現：** 2026-05-14
 **最後更新：** 2026-12-26
-**最後新聞更新：** 2026-11-27
+**最後新聞更新：** 2026-11-05
 
-> **最新動態**（2026-11-27）
-> 36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來，受訪者姓名未載；候選含本人（已轉任 OpenAI）與 [[entities/boris-cherny|Boris Cherny]]，歸屬尚未釐清，2026-12-12 檢索仍無具名來源。她本人已於 2026-11-05 確認卸任後轉往 OpenAI，具體職位未揭露。
+> **最新動態**（2026-11-05）
+> The Decoder 與 Business Insider 報導本人卸任 Claude Code 產品負責人後轉往 OpenAI，具體職位未揭露。
 
 ---
 
@@ -46,9 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 2026-11-05，The Decoder 與 Business Insider 同步報導 Cat Wu 卸任 Claude Code 產品負責人後的下一站確認為 OpenAI，為卸任後首次具體去向浮現；兩篇均未提及她在 OpenAI 的具體職位或負責項目。
 
-🔎 **查無官方**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-26）｜**36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來**（2026-11-27 報導）：2026-12-12 以 WebSearch 檢索未能對上此篇，受訪者具名仍未確認；候選除本人外，另有現任 Head of Claude Code 的 [[entities/boris-cherny|Boris Cherny]]（可能性較高，推論）；待具名來源出現再收斂歸屬。2026-12-12 另搜到同日愛范儿（非 36Kr）整理 [[entities/thariq-shihipar|Thariq Shihipar]] 談 vibe coding 的訪談，是否即該篇無證據。完整討論見 [[entities/boris-cherny]]。
-
-%% 自 2026-11-27 起無新動態（2026-12-19 核）；11-27 的 36Kr 專訪歸屬未釐清，確認屬於她本人的最後一則是 11-05 的 OpenAI 去向報導。 %%
+- **自 2026-11-05 起無新動態**（2026-12-26 核）：本頁被全庫 15 處引用，停滯是事實而非漏更新——近 4 週日報與本輪 5c 查證（36Kr 那則受訪者為 Thariq Shihipar、非本人）都沒有她的新發言或 OpenAI 職位細節。
 
 Cat Wu 原為 Anthropic Claude Code 產品負責人（Head of Claude Code Products），任內與創始人 [[entities/boris-cherny]] 共同主導 Claude Code 的產品方向；2026-05-14 提出 AI 下一個重大躍進是「主動性（proactivity）」，為其任內最後一次公開論述。
 
@@ -85,7 +83,7 @@ Cat Wu 接受公開訪問，指出：
 - [[entities/boris-cherny]]（Claude Code 創始人，共同塑造產品方向）
 - [[entities/managed-agents]]（proactivity 願景的具體實現）
 - [[entities/fiona-fung]]（「工程師更孤獨」論述的具名發言人）
-- [[entities/thariq-shihipar]]（Claude Code 團隊成員，2026-07 與本人同場爐邊對談）
+- [[entities/thariq-shihipar]]（前 Claude Code 工程師，2026-07 與本人同場爐邊對談，其後同樣轉往 OpenAI）
 - [[topics/community-tech-patterns]]（主動性論述對應的社群工具設計哲學）
 
 ## 參考來源
@@ -104,7 +102,7 @@ Cat Wu 接受公開訪問，指出：
 
 ## 歷史記錄
 
-- 2026-11-27：🔎 **查無官方**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-26）｜36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來；候選含本人與 [[entities/boris-cherny|Boris Cherny]]（Google News／36Kr，2026-11-27）
+- 2026-11-27：36Kr「Claude Code 核心人物反思 vibe coding」一文的受訪者是 [[entities/thariq-shihipar|Thariq Shihipar]]，**非本人**（[36Kr 原文](https://eu.36kr.com/en/p/4087449994181000)；2026-12-26 以 WebSearch 檢索摘要查得，原頁雲端無法開啟）
 - 2026-11-05：The Decoder 與 Business Insider 同步報導 Cat Wu 卸任後下一站確認為 OpenAI，為卸任後首次具體去向浮現；兩篇均未提及具體職位或負責項目（來源：The Decoder、Business Insider）
 - 2026-11-03：Business Insider 綜合至少三家媒體報導證實 Cat Wu 任職兩年後卸任 Claude Code 產品負責人，Unite.AI 稱她為「Claude Code 的門面人物之一」；兩篇報導均未提及接任者（來源：Business Insider、Unite.AI）
 - **「prompt engineering 不那麼重要」發言者查實為 Boris Cherny，非 Cat Wu**（2026-07-30 報導，2026-09-02 查證）：[Search Engine Journal 原文](https://www.searchenginejournal.com/head-of-anthropics-claude-code-says-prompt-engineering-not-that-important/584286/)具名 [[entities/boris-cherny]]（YC Diana Hu 訪談）——「不需要花俏的東西，給模型任務、給它驗證輸出的方式，它就會完成」，並勸使用者「不要聽 LinkedIn 影響者」、改以經驗式方法互動。本頁保留此列僅為澄清歸屬；完整論述見 [[entities/boris-cherny]]。

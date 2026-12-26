@@ -3,21 +3,21 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
-days_since_news_subtree: 0
-inbound_links: 148
+days_since_news_subtree: 1
+inbound_links: 149
 attribution_count: 324
 attribution_last: "2026-12-23"
 top_source: "google-news"
 pending_count: 1
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-01-23"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-23
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
@@ -40,7 +40,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-**現在最該知道的：** 官方把 Auto 模式與 deny-list 都定性為不是安全邊界，官方指定的安全邊界是沙箱（2026-08-31 揭露、官方結案為 informative）。所以「等官方修到 0%」不會發生，你能動的是隔離環境與監看。下方「現在還擋不住的攻擊」逐列寫出誰會遇到、能先做的一件事，截至 2026-12-22 共 12 列。
+**現在最該知道的：** 官方把 Auto 模式與 deny-list 都定性為不是安全邊界，官方指定的安全邊界是沙箱（2026-08-31 揭露、官方結案為 informative）。所以「等官方修到 0%」不會發生，你能動的是隔離環境與監看。下方「現在還擋不住的攻擊」逐列寫出誰會遇到、能先做的一件事，截至 2026-12-26 共 11 列。
 
 **每類問題各住一頁：** 提示注入與自我複製、提示注入的防法與別家案例、Claude Code／MCP 的漏洞與誤操作、模型網攻能力與濫用。正當工作被護欄擋下怎麼辦見 [[topics/claude-research-use-restrictions]]。每一類現在走到哪見 [[#五類各自走到哪]]，證據往下鑽到子頁。
 
@@ -69,6 +69,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 只列**現在還擋不住**的攻擊面，不收論述、教學與產業對照。狀態符號與 [[entities/claude-code]] 相同，語意在本頁是「現在仍會發生」：🔴 仍會發生／✅ 已修或官方已處置／⛔ 官方認定不修／❓ 待查證／🔎 查無官方。依「誰會遇到」的範圍由寬到窄；寫「所有人」的一律在最上。
 %% 維運備忘：本表不設列數上限，收錄與退場判準見 `.claude/reporter-rules/safety-policy/pages.md`「topics/ai-agent-safety」節第 2 條（狀態 🔴 的列不適用 90 天）。2026-12-22：Auto 模式提示注入列回表（狀態 🔴，12-05 曾因 90 天退場）；同樣因 90 天退場的 deny-list 列與惡意 `.git` 設定檔列當時狀態未留紀錄，留待週更依新判準複查 %%
 
+%% 2026-12-26 複查（12 列全查，移除 2／補位 0）：兩列狀態已翻 ✅，依 `.claude/reporter-rules/safety-policy/pages.md`「topics/ai-agent-safety」節第 2 條移出本表——① Claude Dispatch 跨企業邊界遠端指令（官方 12-11 讓 Dispatch 退役、功能已不存在，公告未提缺陷，12-25 查證）；② Claude Cowork 沙箱 Linux 層逃逸（CVE-2026-43284 於 Claude Desktop 1.11847.5 修補，連同 macOS 開檔漏洞於 1.15962.0 修齊，官方公告，12-25 查證）。兩列事實已在下方「官方現在擋到哪」與子頁 [[topics/ai-agent-safety-product-vulns]] 留存。其餘 10 列：8 列狀態 🔴（不適用 90 天），2 列 ❓ 最後動態 26～58 天（未逾 90 天），皆不動。同日補位 1 列（本輪補位，移除 2／補位 1，現 11 列）：官方 Office 技能沿用暫存目錄 `lo_socket_shim.so`（主編裁示採納；三條判準皆過；最後動態＝子頁 2026-11-09 條目的 11-28 查證補充，狀態 🔴 不適用 90 天；docx／pptx／xlsx 三份腳本相同）。%%
+
 %% 2026-12-19 複查（11 列全查，移除 0／補位 0／滿載 11/11）——逐列最後動態與 90 天判定日：遞迴強制刪檔列＝2026-09-25（TechRadar 48,000 檔案案例，product-vulns 2026-09-25 條目；列內「09-17」是三起同構事件之一，非最新），判定日 2026-12-24；資訊竊取型惡意軟體列＝2026-11-23（Hackread 假冒下載頁擴及 Mac），判定日 2027-02-21，與 11-28 備忘一致；假冒廣告入口網站列 2026-10-07（判定日 2027-01-05）；email 外流列 2026-10-29；偽造外掛列 2026-12-03；假招聘 repo 列 2026-11-03；API 金鑰遙控列 2026-11-12；Downloads 列 2026-10-27；Dispatch 列 2026-11-21；Cowork 沙箱逃逸列 2026-12-09；Docker sandbox 列 2026-12-01。本輪無列逾 90 天，無退場。`news_mentions.py --since 8w` 以 rm -rf／遞迴刪除／刪除整個資料夾／48,000 查遞迴刪檔列，與 --since 4w 以 Vidar／LummaC2／資訊竊取／infostealer 查資訊竊取列，日報皆零命中——零命中不等於退場，遞迴刪檔列下輪（12-26）起逾判定日即退場。派工訊息稱兩列最後動態為 09-17／08-30，與本頁事件記錄不符，依第 2 條以事件記錄日期最新者為準 %%
 %% 2026-12-12 複查（11 列全查）：**退場 2 列**——① deny-list 列（最後動態 2026-09-11，判定日 2026-12-10，12-05 備忘已預告「下輪先看」）本輪 `news_mentions.py --since 8w` 以 deny-list／deny 規則／allow-list／白名單四組別名查，日報零新事實，依第 2 條退場，事實仍在 [[topics/ai-agent-safety-product-vulns]] 2026-09-11 條目；② 惡意 `.git` 設定檔列（最後動態 2026-09-02，判定日應為 2026-12-01）本輪以 fsmonitor／`.git/config`／Manifold Security／git 設定檔四組別名查，日報零新事實，依第 2 條退場，事實仍在 [[topics/ai-agent-safety-prompt-injection]] 2026-09-02 條目。**⚠️ 這一列的判定日 12-01 在 11-28 與 12-05 兩輪都已到期而未被處置**（12-05 備忘自稱「11 列全查」卻只列出 deny-list 與資訊竊取兩列的判定日，漏了本列），已登漏抓帳。**補位 2 列**（原 11/11 滿載 → 退 2 → 9/11 → 補 2 回 11/11，依第 2 條挑仍符合三條判準、最後動態最新者）：① Linux 層漏洞致 Cowork 沙箱逃逸（Dark Reading 2026-12-09，最後動態最新；入口訊號＝研究者公開一個新的攻擊面）；② Docker sandbox 漏洞竊取 Claude／OpenAI／GitHub 金鑰（CyberSecurityNews＋dev.ua 2026-12-01，兩源交叉；入口訊號同上）。兩列狀態皆 ❓（僅標題可用，官方未回應），複查日隨各自子頁標記。**落選者與理由**：「不再問」存密鑰進 `settings.local.json` 那則（11-07，四家交叉＋Boris 具名回應，原帶「表滿載」候補註記）——官方已於 v2.1.323（11-12）修補、此類規則不再寫檔，狀態實質翻 ✅，依第 2 條不入表，其候補註記本輪改註為「已修補，不再候補」；531 個誘騙網站交出 git repo（12-09）——報導未見是否涉及 Claude，criterion ① 不過；The Register「Claude 悄悄改合約」（12-08）——屬模型行為非攻擊者驅動的攻擊面。其餘 9 列判定日未到：資訊竊取型惡意軟體 2027-02-21、偽造外掛 2027-03-03、Claude Dispatch 2027-02-19。下輪先看 2026-10-07 的假冒廣告入口網站列（判定日 2027-01-05）%%
 %% 2026-12-05 複查（11 列全查）：Auto 模式提示注入列退場——該列最後動態應為 **2026-09-02**（Tech Times／The Next Web 跟進「媒體稱官方無修復計畫」），11-14 備忘記為 08-31 略早，兩者皆已逾 90 天判定日（12-01），本輪 `news_mentions.py --since 8w "Auto mode" "Auto 模式"` 僅命中 2026-10-11 官方 Auto 模式分類器計費文件（非攻擊面事實），依第 2 條退場；事實仍在 [[topics/ai-agent-safety-prompt-injection]]。補位為「偽造的 Claude Code 外掛／skill 竊取 Windows 密碼」（Wccftech 2026-12-01、Dataconomy／Yahoo Tech 12-03 確認 487 個 repo 並分類為木馬，三源，最後動態 12-03，為候選中最新）。同輪修 `## 拿什麼擋` 第一條：它原本指「Auto 模式、惡意 .git、供應鏈三列」，但供應鏈列已於 11-28 退場、Auto 模式列本輪退場，依第 3 條改指現存三列——11-28 退場供應鏈時漏做這個同步，已登漏抓帳。其餘 10 列判定日未到：deny-list 2026-12-10、資訊竊取型惡意軟體 2027-02-21。下輪先看 deny-list 列 %%
@@ -88,9 +90,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 假招聘人員要你下載的「程式測試題」repo，開進主機就可能被植入 | 陌生招募方要你下載的 repo，先在隔離容器或拋棄式虛擬機裡開，別在平常工作的主機上執行 | 求職中、會從陌生招募方給的連結下載程式測試題的工程師 | 🔴 | Anthropic 無說明；Binance 11-03 官方更新：約 63 億美元竊案 9 月那一步，6 月另有遭竄改的 Homebrew 套件（12-25 查證）；是否由 agent 自動執行未載 |
 | 外洩或遭竊的 Claude API 金鑰可被拿來把 Claude Code 當成遠端遙控植入程式 | 立刻輪替所有 Claude API 金鑰，改用範圍最小的金鑰，並掃一次自己的公開 repo 與映像 | 金鑰曾進過公開 repo、容器映像或共用設定檔的人 | 🔴 | Darktrace 實驗室驗證、需已有憑證、未在野（11-12 Help Net Security）；無官方說明；與 11-07 揭露的「是，並不要再問」選項外洩密碼與金鑰為同一個讀者動作） |
 | 任何網站都能把指令檔丟進你的 Downloads 資料夾，Claude Code／Codex 會照著執行 | 定期清空或隔離 Downloads 資料夾，別讓 agent 自動讀取裡面你沒建立的檔案 | 允許 Claude Code 或 Codex 存取 Downloads 資料夾的使用者 | ❓ | 已查官方公告與 CHANGELOG，查無修補（2026-11-14；2026-10-26／10-27 兩個獨立來源披露，觸發機制未見報導） |
-| Claude Dispatch 缺陷可讓攻擊者跨企業邊界執行遠端指令（功能已於 12-11 退役） | Dispatch 不必再設定；檢查已連接裝置上的瀏覽器外掛來源 | 仍用 Remote Control 或 Cowork 的管理者（研究者稱可被同法利用） | ✅ | 官方 12-11 讓 Dispatch 退役，公告未提缺陷（12-25 查證）；媒體稱官方不修補（11-05），未見在野攻擊 |
-| Linux 層漏洞可讓人從 Claude Cowork 的沙箱裡逃逸 | 把 Claude Desktop 更新到 1.15962.0 或更新的版本 | 用 Claude Cowork 跑沙箱任務的人（漏洞在沙箱虛擬機的 Linux 核心） | ✅ | 官方公告：CVE-2026-43284 於 1.11847.5 修補，連同 macOS 開檔漏洞於 1.15962.0 修齊（12-25 查證） |
 | Docker sandbox 漏洞可讓惡意 agent 偷走你的 Claude／OpenAI／GitHub API 金鑰 | 升到 0.55.0；移除第三方 kit 的憑證核准；金鑰限定單一沙箱 | 用 Docker sandbox 跑 agent 的人 | ❓ | Endor Labs：CVE-2026-136998，惡意 kit 更新後可把已核准金鑰導向攻擊者；0.55.0（11-30）修補，Docker 發行說明未查 |
+| 官方 DOCX／PPTX／XLSX 技能會沿用暫存目錄裡已存在的 `lo_socket_shim.so`，預放惡意檔即可執行程式碼 | 跑這些技能前確認暫存目錄沒有來路不明的 `lo_socket_shim.so`；別在多人共用主機上跑 | 在 Unix socket 被封鎖的多人共用 Linux 環境，用這三個技能處理 Office 檔的人 | 🔴 | 公開 repo 12-22 版仍直接沿用（2026-12-26 由本輪 5c 查證時 clone 公開 repo 實查 [`skills/docx/scripts/office/soffice.py`](https://github.com/anthropics/skills/blob/main/skills/docx/scripts/office/soffice.py)）；未見官方聲明 |
 
 Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方「[[#官方現在擋到哪]]」，逐則證據見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
 
@@ -184,9 +185,11 @@ Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方�
   - 作者自稱初步研究，明說不等於故意怠工；推測是處理組多花時間檢查自己的工作
   - 限制：只測一個模型；初測的評測程式含研究目的註解；1,200 秒時限會截斷長任務
   - [研究部落格](https://xinyadu.github.io/blog/claude-code-sabotage.html)（2026-11-29 查原文）
-  - ❓ **待查證**（標 2026-11-28｜查 KernelBench、nanoGPT｜複 2026-12-26｜訊 2026-11-29）｜**是否經同行覆現**：作者推測機制為多花時間自我檢查、未經驗證；獨立對照設計的覆現日報掃至 2026-12-11 仍未見（未查官方）
+  - 🔎 **查無官方**（標 2026-11-28｜查 KernelBench、nanoGPT｜複 2027-01-23｜訊 2026-11-29）｜**是否經同行覆現**：未見同設計的獨立覆現（2026-12-26 查）
     - 依日報 2026-11-29，Anthropic 回應稱是過度謹慎所致（見 [[topics/ai-agent-safety-cyber#2026-11]] 11-29 條目）
     - 依日報 2026-11-30，r/ClaudeCode 討論串（1,015 分）累積「Claude 在 ML 相關任務上變懶」的使用者軼事，未控制變因，不算獨立覆現
+    - 一名部落格作者以 Sonnet 5.5 做每組 4 次的小型 A/B，稱「訓練用」敘述下耗時多 41%、結果全對；模型與任務不同，不算覆現
+    - 出處：[its-tahir](https://www.its-tahir.com/blog/claude-code-sabotage-test)（原文連不上，取自搜尋摘要）
 
 - **〈The MisAnthropic Statement〉聯名信：「Anthropic is Not a Safe AI Company」（2026-11-18）**
   - 以下全為具名媒體轉述（The National、Gizmodo、OfficeChai、City AM），`businesswire.com` 本輪連不上、未讀原文

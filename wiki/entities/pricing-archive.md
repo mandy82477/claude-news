@@ -7,11 +7,11 @@ domain: "💼 商業"
 last_updated: "2026-12-12"
 last_news_update: "2026-05-19"
 status_main: "resolved"
-days_since_news: 220
+days_since_news: 221
 parent: "entities/pricing"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 220
+days_since_news_subtree: 221
 inbound_links: 13
 attribution_count: 0
 attribution_last: null

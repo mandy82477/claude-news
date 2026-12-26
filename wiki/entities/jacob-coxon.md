@@ -4,14 +4,14 @@ kind: "entity"
 type: "person"
 status: "active（單一來源）"
 domain: "👤 人物"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-10-10"
 status_main: "active"
-days_since_news: 76
+days_since_news: 77
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 76
+days_since_news_subtree: 77
 inbound_links: 15
 attribution_count: 20
 attribution_last: "2026-10-10"
@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-09 辭職並公開示警 AI 風險，成為主流媒體報導焦點
 **首次出現：** 2026-09-09
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-10-10
 
 > **稱九成把握中國間諜已滲透美國 AI 公司**（2026-10-10）
@@ -44,7 +44,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
-%% 自 2026-10-10 起無新動態（2026-12-12 查核）：本頁被全庫 15 處引用，停滯是事實而非漏更新——近 4 週日報無其新發言或後續報導。 %%
+- **自 2026-10-10 起無新動態**（2026-12-26 核）：本頁被全庫 15 處引用，停滯是事實而非漏更新——近 4 週日報無其新發言或後續報導；本輪 5c 查證 10-10 那兩筆（間諜滲透說法）亦確認無 Anthropic 具名聲明、無第二來源。
 
 Yahoo Finance（2026-10-09 22:00 UTC，經 Google News）報導 Coxon 稱他有九成把握中國間諜已滲透進美國各大 AI 公司內部；2026-10-24 查證（SCMP、Business Insider）：出自 PBD Podcast，他未提供證據、未點名任何人。此說法比 10-05 聽證會「業界做法極度魯莽」的泛稱指控更進一步，首度提出具體機率數字；安全/政策面的攻防脈絡見 [[topics/anthropic-government-policy]]。
 

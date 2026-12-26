@@ -4,21 +4,21 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "active"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "['entities/boris-cherny-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
-inbound_links: 37
+days_since_news_subtree: 2
+inbound_links: 32
 attribution_count: 20
 attribution_last: "2026-12-24"
 top_source: "google-news"
-pending_count: 4
+pending_count: 3
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2027-01-02"
 pending_signalled: 1
 staleness_exempt: null
 signal: "健康"
@@ -203,7 +203,7 @@ Boris Cherny 的公開言論呈現兩種截然不同的社群反應：
 - 2026-12-22：Times of India／The Decoder 稱受訪表示「軟體奇點已來臨」，並坦承起初不信任 Claude；Business Insider 另以同日標題呼應「奇點」說法；ToI 標題誤稱其為「Anthropic 共同創辦人」，與實際職稱不符（僅標題可用）
 - 2026-12-21：❓ **待查證**（標 2026-12-21｜查 writing 100%、written all of its code｜複 2027-01-04）｜India Today／Crypto Briefing 稱「創造者」證實程式碼 100% 由 Claude 撰寫；具名未載（候選本人）
 - 2026-12-04：❓ **待查證**（標 2026-12-04｜查 Ceiling on AI Agents、Ambition of the Delegator｜複 2027-01-02）｜BigGo Finance 稱「Claude Code 開發負責人」投書；具名未載，有媒體指為 [[entities/addy-osmani|Addy Osmani]]，尚無佐證
-- 2026-11-27：🔎 **查無官方**（標 2026-11-27｜查 36Kr、vibe coding｜複 2026-12-26）｜36Kr 專訪「Claude Code 核心負責人」談 vibe coding 未來；候選含本人與 [[entities/cat-wu|Cat Wu]]（Google News／36Kr，2026-11-27）
+- 2026-11-27：36Kr「Claude Code 核心人物反思 vibe coding」一文的受訪者是 [[entities/thariq-shihipar|Thariq Shihipar]]，**非本人**、亦非 [[entities/cat-wu|Cat Wu]]（[36Kr 原文](https://eu.36kr.com/en/p/4087449994181000)；2026-12-26 以 WebSearch 檢索摘要查得，原頁雲端無法開啟）
 - 2026-11-08：TechRadar 報導的「AI 寫程式仍須人類負責」說法並非本人所說，見 [[entities/addy-osmani]]
 - 2026-10-26：eu.36kr.com 標題稱創作者辭職；2026-12-19 [官方文章](https://claude.com/resources/articles/claude-duet)仍稱其領導 Claude Code 團隊，傳聞未獲證實
 - 2026-10-09：CTech 報導其提示工程心法「清楚說出想要什麼、交給 AI 自行判斷」，延續 10-07 BI／ToI「視 Claude 為同事」主張；原文僅標題可用（Google News / CTech，2026-10-09）

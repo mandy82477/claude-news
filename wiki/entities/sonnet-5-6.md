@@ -4,15 +4,15 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-22"
 status_main: "active"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 3
-inbound_links: 25
+days_since_news_subtree: 4
+inbound_links: 27
 attribution_count: 5
 attribution_last: "2026-12-22"
 top_source: "google-news"
@@ -33,7 +33,7 @@ Anthropic 主力模型最新世代，2026-12-21 發布，改進幅度優於 Sonn
 **領域：** 🤖 模型
 **別名：** claude-sonnet-5-6
 **首次出現：** 2026-12-22（本站收錄；官方發布日 2026-12-21）
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-22
 
 > **發布首日**（2026-12-22）
@@ -178,7 +178,7 @@ Sonnet 5.6 比 5.5 多了三道防護（官方說明中心 Sonnet 模型切換�
 
 | 世代 | 狀態 | 退役下限 |
 |---|---|---|
-| [[entities/sonnet-5-5\|Sonnet 5.5]] | 前代，仍可呼叫；官方棄用頁列為 Active（2026-12-23 查證）| 不早於 2027-09-28 |
+| [[entities/sonnet-5-5\|Sonnet 5.5]] | 前代，仍可呼叫；官方模型頁標為 Legacy（2026-12-26 查證）| 不早於 2027-09-28 |
 | [[entities/sonnet-5\|Sonnet 5]] | Legacy | 不早於 2027-06-30 |
 
 Sonnet 4.6 沒有獨立頁，退役時程見 [[topics/model-comparison#升級與退役風險]]。

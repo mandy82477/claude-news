@@ -3,14 +3,14 @@ page: "topics/community-cost"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 21
 attribution_count: 36
 attribution_last: "2026-12-23"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-23
 
 > **Allowance：不碰登入憑證，另外替 Claude Code 與 Codex 設用量上限**（2026-12-21）
@@ -54,6 +54,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 想省 token、看見花費、把雜活派給便宜模型，該怎麼做寫在 [[topics/coding-workflow-guide#額度與花費]]；code review 一次多少錢在 [[topics/coding-workflow-guide#5. Code review — 該用哪個入口，怎麼審得起]]。本頁只留逐則證據。
 
 **逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
+- **用量上限出現第二條路**：12-21 Allowance 不碰既有登入憑證、另外替 Claude Code 與 Codex 設上限，與用 hook 攔截的 agent-usage-guard 做法不同；單一作者，無採用回饋。
 - **費用可觀測性從選配變必備**：2026-06 計費切割風波（該政策已於 2026-06-16 暫停）之後，帳單看得見成了工具的基本要求；工具清單見 [[topics/community-tech-tools]]。
 - **11 月中旬新冒出一批用量觀測品**：Model-share、Wake、Faros Desktop 等，見 [[topics/community-tech-tools]]「用量／token 觀測工具」。
 - **並行成本歸因是缺口**：額度監控工具都有，「這一批 subagent 花了多少、做出了什麼」沒有人答得出來（見下方機制細節）。
@@ -110,7 +111,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **暫停與恢復**
   - [[topics/community-tech-patterns-archive#resume-on-ratelimit.sh：以 PROGRESS.md + 20 行 shell script 自動恢復被限速中斷的 Claude Code Session（2026-08-04）|resume-on-ratelimit.sh]] 用 PROGRESS.md 加 20 行 shell 重試
   - [[topics/community-tech-patterns-archive#額度監控與自動恢復工具生態（2026-07-03）|07-03 自動恢復與監控兩類工具]]，是最早的同類
-- **預算圍欄**：社群端只有上列 agent-usage-guard 的 80% 門檻；官方 Spend Controls 屬 Enterprise 方案，有 75%／90% 警示、無自動暫停，見 [[topics/enterprise-cost-management]]。
+- **預算圍欄**：社群端有上列 agent-usage-guard 的 80% 門檻，12-21 另有 [[topics/community-cost#2026-12|Allowance]] 在憑證層之外設上限；官方 Spend Controls 屬 Enterprise 方案，有 75%／90% 警示、無自動暫停，見 [[topics/enterprise-cost-management]]。
 - **中轉與 gateway 比價**
   - [[topics/community-cost#Folkbench/folkbench：評測各家 AI API 中轉站可用率、延遲與價格並支援一鍵切換（2026-10-18）|Folkbench]] 量中轉站可用率與價格
   - [[topics/community-cost#cheaper-inference/OmniRoute：單一端點整合 375 家供應商、1,400+ 模型的免費 AI gateway，配額感知備援＋壓縮省 token（2026-10-22）|OmniRoute]] 的 79,703 星異常高，不當採用證據。

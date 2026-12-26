@@ -157,7 +157,7 @@
 | **Claude Mods**（外掛可修改 Claude Code 更深層行為；v2.1.287 GA，內建示範 mod「You should know」） | 2026-10-01 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code v2.1.285**（關閉 WebFetch 的 `CLAUDE_CODE_DISABLE_WEB_FETCH`；`claude --desktop` 指令；企業 API 供應商限制） | 2026-09-29 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Sonnet 5.5 成為 API 預設 Sonnet 模型**（v2.1.284，取代 Sonnet 5；模型本身見 [[entities/sonnet-5-5]]） | 2026-09-28 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **x-claude-code-prompt-id 閘道提示標頭**（v2.1.283，LLM gateway 依使用者提示分組請求；`CLAUDE_CODE_GATEWAY_HINT_HEADERS=1` 選擇加入）（2026-09-25 公告，此後未見後續報導，掃至 2026-12-26） | 2026-09-25 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **x-claude-code-prompt-id 閘道提示標頭**（v2.1.283，gateway 依提示分組請求，需 `CLAUDE_CODE_GATEWAY_HINT_HEADERS=1`；未見後續，掃至 12-26）| 2026-09-25 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **maxProseWidth 設定**（v2.1.282，限制寬終端機散文寬度）（2026-09-24 公告，此後未見後續報導，掃至 2026-12-26） | 2026-09-24 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude apps gateway desktop policy 支援**（v2.1.281，新版 Desktop 金鑰可設讀取範圍與繞過權限模式）（2026-09-23 公告，此後未見後續報導，掃至 2026-12-26） | 2026-09-23 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Opus 5.5 成為新預設模型**（v2.1.280，除 Foundry 外全通道；模型本身見 [[entities/opus-5-5]]） | 2026-09-22 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
@@ -297,7 +297,7 @@
 | **2027-02-28** | 已取得 Defense Access（資安防守方放行資格）的組織須符合新要求，包含抗釣魚的多因素驗證（官方說明中心，2026-12-19 查證） | 未符合者可能失去放行資格，資安工作又會被護欄擋下 | 有這項資格的團隊現在就確認登入方式；申請管道與各資格差別見 [[topics/claude-research-use-restrictions#防守方能申請什麼]] |
 | 官方未給日期 | Claude API 日後將要求 TLS 1.3；Claude API、Console、claude.ai 的 TLS 憑證現正改用 P-384 金鑰（[官方發行說明](https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates)，2026-12-18） | 只會 TLS 1.2 又不支援 P-384 的用戶端或 proxy，連線交握會失敗 | 多數用戶端不用改；用舊 TLS 設定的程式或公司 proxy 現在就啟用 TLS 1.3（官方建議）或 P-384，有釘選憑證的檢查釘選值 |
 | 官方未給日期（已開始分批生效） | Claude API 開始拒絕更多從 Managed Agents「限制網路存取」雲端沙箱發出的呼叫，例如帶別的組織 API key 或 token 的呼叫（[官方發行說明](https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls)，2026-12-15） | 這類呼叫回錯誤，逐批擴及各沙箱 | 在受限沙箱裡呼叫 Claude API 的人，照官方 [受限沙箱的 API 限制](https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls) 列的清單把呼叫搬走 |
-| 你換模型的那一刻 | 模型世代的破壞性變更沒有日期，改 `model` 參數時才生效：升 Opus 5.6／Sonnet 5.6 有四項，Fable 5.1 升 5.2 也有四項 | 舊程式可能回錯誤或行為改變 | 換之前逐項看 [[topics/model-comparison#升級與退役風險]] |
+| 你換模型的那一刻 | 模型世代的破壞性變更沒有日期，改 `model` 參數時才生效：升 Opus 5.6／Sonnet 5.6 **兩款合計五項**（Opus 5.6 三項、Sonnet 5.6 四項，有重疊），Fable 5.1 升 5.2 有四項 | 舊程式可能回錯誤或行為改變 | 換之前逐項看 [[topics/model-comparison#升級與退役風險]] |
 
 > Sonnet 4.5（`claude-sonnet-4-5-20250929`）API 退役已生效並移出本表（2026-12-02 複查官方[模型棄役頁](https://platform.claude.com/docs/en/about-claude/model-deprecations)：Claude API／AWS 上 Claude Platform／Microsoft Foundry 均已於 2026-11-30 如期退役，請求該模型現已回 404；Bedrock 仍可用但列為 deprecated、自訂時程）；仍在用的人遷移至 `claude-sonnet-5-5`，詳見 [[entities/pricing]]。
 > 11-20 的 Claude Data Enterprise 預設開啟已生效並移出本表：官方文章（[來源](https://claude.com/resources/articles/sheets-whiteboards-data)，2026-11-21 複查）確認「turns on by default on November 20, 2026」如期發生，未延期；Whiteboards、Sheets 仍預設關，細節見 [[entities/claude-workspace-suite]]。

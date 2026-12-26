@@ -3,14 +3,14 @@ page: "topics/community-tech-patterns"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 6
 parent: null
 children: "['topics/community-cost', 'topics/community-creative-tools', 'topics/community-guardrails', 'topics/community-integrations', 'topics/community-interfaces', 'topics/community-memory', 'topics/community-multi-agent', 'topics/community-skills', 'topics/community-tech-patterns-archive']"
 page_role: "hub"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 53
 attribution_count: 282
 attribution_last: "2026-12-20"
@@ -29,7 +29,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-20
 
 > **多 agent 團隊只用四個 Markdown 檔：靠工具範圍，不靠角色描述**（2026-12-23）
@@ -61,7 +61,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **規則、把關與安全**：強制勝過建議，該怎麼做見 [[topics/coding-workflow-guide#4. 實際動手寫 — 錯誤何時被攔]]，各種把關的破口見 [[topics/community-guardrails]]；agent 因一句模糊指令誤刪整個資料夾這類事故本身，與備份、確認閘門的建議見 [[topics/ai-agent-safety]]。
 - **外部整合**：十月新做法最多的一群，但還沒有人篩過「哪個值得裝」；該裝哪個看 [[topics/community-tech-tools]]，逐則證據見 [[topics/community-integrations]]；接進影片、3D、遊戲引擎等創作工具的見 [[topics/community-creative-tools]]。
 - **手機、介面與可視化**：先試官方的遠端控制；社群走 bot、MCP、web-app 三條路，沒有逐項比較。見 [[topics/community-interfaces]]「目前結論」。
-- **還在試的十七類全數在 2026-11-02 起有新動靜**：最後動態最舊的是 Context 管理（2026-11-02，12 月那一則只有星數、已移出子頁），其次跨 Repo 依賴可視化（2026-11-06）；Agent Loop 終止條件逾 60 天已移出概覽表，架構邊界合約暫時讓位到表外。
+- **還在試的十七類全數在 2026-11-02 起有新動靜**：最後動態最舊的是 Context 管理（2026-11-02，12 月那一則只有星數、已移出子頁），其次跨 Repo 依賴可視化（2026-11-06）；Agent Loop 終止條件與架構邊界合約逾 60 天沒有新做法，不在概覽表上。
 
 **懸置細節**
 - ⟨Q-06⟩ **「多 agent 約耗 15 倍 token」官方原文**：已查證（[Anthropic 官方部落格](https://www.anthropic.com/engineering/built-multi-agent-research-system)，2025-06-13 發布，查證日 2026-09-20）。
@@ -86,7 +86,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/community-memory]] | 社群怎麼讓 agent 跨 session 記得專案、context 怎麼不被撐爆（結論與 CLAUDE.md 怎麼寫在手冊第 1、2a、8 段） | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-20 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型（結論在手冊第 2a、5 段） | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-23 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量（結論在手冊第 1、8 段） | Skills 設計、可靠性測試 | 2026-12-20 |
-| [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰（結論在手冊第 4、5、6、9 段） | Hooks 與自動化、多代理 PR Review、規格驅動開發、架構邊界合約 | 2026-12-17 |
+| [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰（結論在手冊第 4、5、6、9 段） | Hooks 與自動化、多代理 PR Review、規格驅動開發 | 2026-12-17 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦（結論在本子頁） | Plugin / MCP 整合 | 2026-12-23 |
 | [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體（結論在本子頁） | 創意工具 Agent 整合 | 2026-12-23 |
 | [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼（結論在本子頁） | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-21 |
@@ -125,9 +125,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > 成熟度：✅ 成熟（社群廣泛實踐）／⚡ 活躍（持續演進中）／⏳ 新興（近期出現，尚在探索）
 
-**四類已超過 60 天或算不出最近的動靜，原始條目仍在**：Agent 記憶保護（AGENTS.md 輸出持久化片段，最後動態 2026-10-08，已逾 60 天移出，原始條目見 [[topics/community-memory#2026-10]]）、Agent Loop 終止條件（Loop exit condition 設計模式，最後動態 2026-08-19，已逾 60 天移出，原始條目見 [[topics/community-multi-agent#2026-08]]）、Agent 版本控制（ADR 注入、架構決策文件先於實作，最後動態 2026-07-31，已逾 60 天移出，原始條目見 [[topics/community-tech-patterns-archive#2026-07]]）、跨環境 Agent 記憶（Core Memory Packet，代表技巧與「記憶與知識管理」重疊，已併入該列）。
+**五類已超過 60 天或算不出最近的動靜，原始條目仍在**：架構邊界合約（HERO-Anti-OverDefense、ANMA YAML contracts、ISO 29148 規格驅動等，最後動態 2026-10-18，2026-12-26 併入本段，原始條目見 [[topics/community-guardrails#2026-10]]）、Agent 記憶保護（AGENTS.md 輸出持久化片段，最後動態 2026-10-08，已逾 60 天移出，原始條目見 [[topics/community-memory#2026-10]]）、Agent Loop 終止條件（Loop exit condition 設計模式，最後動態 2026-08-19，已逾 60 天移出，原始條目見 [[topics/community-multi-agent#2026-08]]）、Agent 版本控制（ADR 注入、架構決策文件先於實作，最後動態 2026-07-31，已逾 60 天移出，原始條目見 [[topics/community-tech-patterns-archive#2026-07]]）、跨環境 Agent 記憶（Core Memory Packet，代表技巧與「記憶與知識管理」重疊，已併入該列）。
 
-**兩類仍在 60 天內、暫未列入概覽表**：架構邊界合約（HERO-Anti-OverDefense、ANMA YAML contracts、ISO 29148 規格驅動等，最後動態 2026-10-18，原始條目見 [[topics/community-guardrails#2026-10]]）、MCP 長 Session 穩健化（dev.to 三種隱性失效模式排查清單重新出現代表技巧，最後動態 2026-11-17，原始條目見 [[topics/community-integrations#2026-11]]）。
+**一類仍在 60 天內、暫未列入概覽表**：MCP 長 Session 穩健化（dev.to 三種隱性失效模式排查清單重新出現代表技巧，最後動態 2026-11-17，原始條目見 [[topics/community-integrations#2026-11]]）。
 
 %% MCP 長 Session 穩健化出現新代表技巧，是否補回「模式概覽」表需比對現有 21 列留表優先序，留待 /wiki-lint 判定，2026-11-17 %%
 
@@ -142,6 +142,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 %% 未列入概覽表：表滿載，2026-11-22。架構邊界合約讓位給安全架構（主編採納 11-21 lint 5k 第一組；⏳→⚡ 成熟度較高、最後動態 11-17 較新，依留表優先序）。 %%
 
 %% 未列入概覽表：表滿載，2026-11-14。Agent 記憶保護與安全架構讓位給重新出現代表技巧的跨 Repo 依賴可視化、架構邊界合約（同為 ⏳，最後動態較新），依 pages.md 第 1 條留表優先序。確定性 Agent 框架補位 1 列。 %%
+
+%% 2026-12-26 lint 5k 複查：21 列重算最後動態與表上一致、無逾 60 天（最舊 Context 管理 11-02，2027-01-01 跨線）、無合併、無補位。架構邊界合約 10-18（69 天）併入表下「逾 60 天」段，路由表「收哪幾類」同步拿掉。MCP 長 Session 穩健化仍無代表實作；無讓位。主線 tag：本輪重判 20 則填「—」者，0 改；非「—」46／260。 %%
 
 ---
 

@@ -3,21 +3,21 @@ page: "topics/rsi-warnings-reactions"
 kind: "topic"
 status: "ongoing（11-24 起匿名員工爆料與 11-26 Amodei 投書接續前期爭論）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-25"
+last_updated: "2026-12-26"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 4
 inbound_links: 21
 attribution_count: 35
 attribution_last: "2026-12-22"
 top_source: "google-news"
 pending_count: 12
 pending_overdue: 0
-pending_next_review: "2026-12-26"
+pending_next_review: "2026-12-28"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -84,9 +84,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **2026-10-05，NY Post／axios：Jacob Coxon 於紐約市議會 AI 風險聽證會重申「極度魯莽」警告**：首次在聽證會公開重申 09-09 辭職警告；「危言聳聽」的批評不是出自這場聽證會，而是聯邦參議員 Bernie Moreno 同日寫給 Amodei 的信（媒體稱，[TNW](https://thenextweb.com/news/bernie-moreno-letter-dario-amodei-anthropic-alarmist)，2026-12-25 查證）
 
 - **2026-10-10，Yahoo Finance：Jacob Coxon 稱有九成把握中國間諜已滲透美國各大 AI 公司**：首次從泛稱業界風險轉為具體「間諜滲透」指控；
-  - 🔎 **查無官方**（標 2026-10-10｜查 Jacob Coxon、間諜滲透｜複 2026-12-26）｜**九成把握稱**：僅 Coxon 單一來源（podcast 發言），未提證據、未點名個人（[SCMP](https://www.scmp.com/news/china/diplomacy/article/3370108/china-already-has-spies-us-ai-labs-claims-ex-anthropic-researcher)，2026-10-31 查）；媒體稱 Business Insider 引匿名知情人士說無證據支持，Anthropic 官方未回應，此指控無第二來源佐證，亦未被官方否認。
-    - 🔎 **查無官方**（標 2026-10-10｜查 Jacob Coxon、Business Insider｜複 2026-12-26）｜**間諜滲透指控真偽**：2026-11-28 再查，未見 Anthropic 官方聲明與第二來源證據
+  - 🔎 **查無官方**（標 2026-10-10｜查 Jacob Coxon、間諜滲透｜複 2027-01-23）｜**九成把握稱**：僅 Coxon 單一來源（podcast 發言），未提證據、未點名個人（[SCMP](https://www.scmp.com/news/china/diplomacy/article/3370108/china-already-has-spies-us-ai-labs-claims-ex-anthropic-researcher)，2026-10-31 查）；媒體稱 Business Insider 引匿名知情人士說無證據支持，Anthropic 官方未回應，此指控無第二來源佐證，亦未被官方否認。
+    - 🔎 **查無官方**（標 2026-10-10｜查 Jacob Coxon、Business Insider｜複 2027-01-23）｜**間諜滲透指控真偽**：2026-12-26 再查，未見 Anthropic 官方聲明與第二來源證據
       - Coxon 未點名、未提證據，九成把握為其個人信心；媒體稱（Business Insider，[日文站版](https://www.businessinsider.jp/article/2610-jacob-coxon-pacing-frontier-might-not-work-openai-anthropic-china-spies/)，取自搜尋摘要）引知情人士說無證據支持
+      - 2026-12-26 結論（同上一層指控）：Anthropic 無具名聲明、無第二來源；媒體所引知情人士的否認不是公司正式聲明
 
 - **2026-11-12，非營利組織對 Anthropic、Google 等公司提告，要求凍結「AI 軍備競賽」**：Politico／CBS News 報導，CBS 稱 AI 開發商「無法控制自己的技術」；本頁「全球暫停呼籲」系列首見訴訟層級行動，詳見「## 技術彙整」
 
@@ -194,7 +195,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：報導稱部分曾任職 OpenAI 與 Anthropic 安全團隊的離職員工，正向國會議員遊說以約束前東家；具體訴求、對象議員與遊說管道均未見報導
 - **與既有敘事的關係**：延續本頁「離職示警」系列（09-09 Coxon、09-11 Benton／Engels），首次從公開示警或受訪升級為直接遊說國會議員的具體行動
 - **可信度評估**：單一來源，僅標題可用，互動 0，具體訴求與遊說對象均未見報導，訊號強度低
-- ❓ **待查證**（標 2026-12-12｜查 lawmakers、former employers｜複 2026-12-26）｜**具體訴求與遊說對象**：僅標題可用，離職員工向哪些國會議員提出什麼具體訴求、是否已有國會回應均未見報導
+- 🔎 **查無官方**（標 2026-12-12｜查 lawmakers、former employers｜複 2027-01-09）｜**具體訴求與遊說對象**：anthropic.com 未見相關回應，受遊說議員仍未見具名（2026-12-26 查）
+  - 媒體稱（[Digital Trends](https://www.digitaltrends.com/computing/ex-openai-and-anthropic-researchers-join-forces-to-push-for-stricter-ai-regulation/) 等，搜尋摘要）：前 Anthropic 的 Gavin Weinberg 與前 OpenAI 的 Jasmine Wang 加入非營利組織 Encode
+  - 媒體稱兩人主張在專家確信安全前不應追求遞迴自我改進，並就 AI 立法向議員提供建議；TechCrunch 原文連不上
 
 ### Reuters／Fox Business／Bloomberg：Amodei 將「暫停 AI 開發」訴求加上條件——美國僅在中國同步暫停才該暫停（2026-12-07 新增）
 
@@ -246,10 +249,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：The Times 刊出 Dario Amodei 投書，標題稱其引柏拉圖並表示不能向「AI 暴政」式治理路線妥協；具體治理主張、是否回應既有「煞車踏板」暫停呼籲均未見報導
 - **與既有敘事的關係（推論）**：延續本頁 Amodei 本人公開治理表態系列（09-12～13《We Must Pace the Frontier》減速呼籲、09-15 Jack Clark「緊急關閉開關」立法化提案）；本則標題聚焦反對集中式治理，與既有暫停呼籲方向是否一致，僅標題可用無法判斷
 - **可信度評估**：單一來源，僅標題可用，互動 0；原文論點、篇幅與是否回應既有監管俘獲質疑（09-24 Axios）均未見報導
-- 🔎 **查無官方**（標 2026-11-27｜查 Plato、tyranny｜複 2026-12-26）｜**投書具體論點與治理提案內容**：The Times 原文被擋、Anthropic 官方網站也未轉載該投書
+- 🔎 **查無官方**（標 2026-11-27｜查 Plato、tyranny｜複 2027-01-23）｜**投書具體論點與治理提案內容**：The Times 原文被擋、Anthropic 官方網站也未轉載該投書
   - 2026-12-12 查：二手說法（Substack〈The Philosopher-King Will Arrive by Instalments〉；Digit 報導 Amodei 於 X 長文稱向 AI 交出自由意志之說荒謬）
   - Amodei 反駁柏拉圖式論點（不受民主拖延的統治者決策更好），稱即使成立也沒有理由把自治權交給 AI，主張人類保留決定權，並援引〈The Adolescence of Technology〉對抗 AI 暴政的段落
   - 未見具體治理條文或替代方案，亦無逐字原文（標題與論點歸屬待原文）
+  - 2026-12-26 查：二手摘要（[LSBR](https://www.lsbr.uk/news/anthropic-boss-plato-was-wrong-we-mustn-t-succumb-to-ai-tyranny)）僅重述標題與反對論點，原文與治理條文仍未讀到
 
 ### Axios／Yahoo Finance：逾 24 位匿名消息來源稱 Anthropic、OpenAI 員工不信任未發布模型能安全釋出（2026-11-24 新增）
 
