@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-25
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
@@ -480,7 +480,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 證據：[issue #53085](https://github.com/anthropics/claude-code/issues/53085) 於 2026-05-17 標為 #53041 重複並註記「2.1.121 已修復」，[官方 Changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) 2.1.121 亦載修正。
   - 狀態頁通報（2026-04-25 約 50 分鐘，稱自動更新會移回 2.1.119）本輪無法直連，僅見第三方鏡像，不升格為官方原文；「鎖版至 2.1.117」gist 屬社群自建。
 
-### 💡 功能請求（53 條官方還沒做、3 條已做、1 條拒做、1 條查無官方、1 條待查證）
+### 💡 功能請求（53 條官方還沒做、3 條已做、1 條拒做、1 條查無官方、1 條尚未查官方）
 
 這一組不是壞掉的東西，是使用者希望官方加上、官方還沒做的功能，依讚數由多到少排。開頭的 🔴 在這一組的意思是「官方還沒做」，✅ 是「官方已做或已關閉」。想知道社群有沒有替代做法，見 [[topics/official-community-gap]]。
 

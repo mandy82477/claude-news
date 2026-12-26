@@ -25,12 +25,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # AI 實驗室人才流動
 
-這頁追蹤 AI 前沿實驗室之間誰往哪走。最新一筆是前 Google 研究員創辦的 Discovery Loop 完成 12 億美元種子輪；其餘多為 Google DeepMind 人才流向 Anthropic。要判斷各家實驗室的組織穩定度，先看下方「對各公司的影響」表。
+這頁追蹤 AI 前沿實驗室之間誰往哪走。最新一筆是 Google DeepMind 可解釋性負責人 Neel Nanda 辭職示警（2026-12-19）；主線是 Google DeepMind 人才流向 Anthropic。要判斷各家實驗室的組織穩定度，先看下方「對各公司的影響」表。
 
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-06-21
-**最後更新：** 2026-12-21
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-21
 
 > **最新動態**（2026-12-21）
@@ -38,7 +38,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-**12 月現況：** Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。Curium（Princeton、Sierra 與 DeepMind 校友創辦）12-10 脫離隱身模式、募得 900 萬美元種子輪，延續人才出走創業潮型態（Analytics India Magazine）。Google DeepMind 可解釋性負責人 Neel Nanda 12-19 公開辭職並警告 AI 發展步調，為本月第二起同類辭職；姓名於 12-20/21 經多家媒體確認（bloomingbit；DNA India；The Tribune；Times of India；American Bazaar；The SOFX Report）。
+**12 月現況：** Google DeepMind 可解釋性負責人 Neel Nanda 12-19 公開辭職並警告 AI 發展步調，為本月第二起同類辭職；姓名於 12-20/21 經多家媒體確認（bloomingbit；DNA India；The Tribune；Times of India；American Bazaar；The SOFX Report）。
+
+同月出走創業潮延續：Discovery Loop（Jeff Dean 等人 08-05／08-06 出走創辦）完成 12 億美元種子輪募資（Yahoo Finance，12-02），驗證出走團隊的市場信心；具體投資人與估值未見報導。Curium（Princeton、Sierra 與 DeepMind 校友創辦）12-10 脫離隱身模式、募得 900 萬美元種子輪，延續人才出走創業潮型態（Analytics India Magazine）。
 
 **11 月現況：** Google DeepMind 策略長 Jasjeet Sekhon 離職並加入 Anthropic，新職位未載（The Information）。本月早些時候 Claude Code 產品負責人 Cat Wu 11-04 卸任並轉往 OpenAI，接任者尚無報導；同期 Addy Osmani 加入 Anthropic 但非接任者，細節見「時序」。
 

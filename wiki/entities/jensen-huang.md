@@ -34,20 +34,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Nvidia 投資 Anthropic；他多次公開評論 Anthropic 的 AI 安全主張
 **首次出現：** 2026-08-27
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-20
 
 ---
 
 ## 現況
 
-目前沒有讀得到內文的新報導；過去的事件見下方「歷史記錄」。
+黃仁勳是 Nvidia 執行長；Nvidia 投資 Anthropic，他也多次公開質疑 Anthropic 的 AI 安全主張。2026-09-28 的原話是：Anthropic、OpenAI 要求減速卻大量建算力，「strikes me as odd」（[Yahoo Finance](https://finance.yahoo.com/technology/article/nvidia-launches-ai-safety-platform-after-jensen-huang-calls-anthropic-openai-warnings-odd-103135599.html)，出自 09-23 錄製的 The Ezra Klein Show）。12-12、12-20 兩則後續僅有標題，見下方「歷史記錄」。
 
 ## 相關議題
 
 - [[entities/dario-amodei]] — Anthropic 執行長，2026-09-15 於 Dreamforce 同場交鋒對象
 - [[entities/daniela-amodei]] — Anthropic 總裁兼共同創辦人，12-12 報導稱雙方在晶片賣中國議題上持續角力
 - [[entities/mustafa-suleyman]] — Microsoft AI 執行長，同期另一則批評 Anthropic 的具名聲量
+- [[entities/arthur-mensch]] — Mistral 執行長，與黃仁勳同樣在 2026-12 對 Anthropic 的 LLM 研究限制政策公開表態
 - [[topics/anthropic-business]] — Nvidia 與 Anthropic 的投資／合作動態與金額細節
 - [[topics/anthropic-government-policy]] — 反壟斷豁免提案本身的攻防紀錄；晶片出口管制政策面
 
@@ -70,5 +71,5 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 2026-09-29：白宮午宴；Bloomberg 當日預告將偕同 Amodei 赴會、聚焦 AI 風險，與上列 10-03 報導為同一場（來源：Google News／Bloomberg）
 - 2026-09-28：稱 Anthropic、OpenAI 要求減速卻是最大量建算力者，「strikes me as odd」，出自 The Ezra Klein Show（09-23 錄製）；同篇標題稱 Nvidia 同時發布 AI 安全平台（來源：Yahoo Finance）
 - 2026-09-15：於 Dreamforce 公開場合與 Anthropic、OpenAI 執行長在 AI 安全立場上出現分歧，並批評 Anthropic 所提「AI 安全反壟斷豁免」提案「完全沒必要」；同場 Amodei 重申 AI 減速呼籲（來源：Google News／CNBC）
-- 2026-08-26：Nvidia 2026 會計年度 Q2 財報電話會議，黃仁勳原話「I think the only regret that I have is that I didn't invest more and sooner.」，指後悔投得太少太晚（已查實，2026-09-20 查證，[CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html)）
 - 2026-08-27：Yahoo Finance（經 Google News）報導 Nvidia 傳出將投資 Hugging Face 129 億美元，同篇再引述前一日財報電話會議的「後悔」發言
+- 2026-08-26：Nvidia 2026 會計年度 Q2 財報電話會議，黃仁勳原話「I think the only regret that I have is that I didn't invest more and sooner.」，指後悔投得太少太晚（已查實，2026-09-20 查證，[CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html)）

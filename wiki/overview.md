@@ -1,15 +1,23 @@
 # Claude / Anthropic 生態系概覽
 
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **更新頻率：** 🗓️ 週更（每週檢視一次；更新日期停留數天屬正常節奏）
 
 ---
 
 ## 當前局勢
 
-**升版這件事本週變回有成本的：stable 一次跳 20 個版號，而且不再「破壞性變更都已在 stable 裡」**：npm `stable` 由 **2.1.332** 直接前進到 **2.1.352**、`latest` 2.1.353（dist-tags，2026-12-19 查證）。前幾輪的結論本週失效——2.1.333～352 之間新增**四項會打到一般使用者**的破壞性變更：`CLAUDE_CONFIG_DIR` 有設時 `~/.claude` 指令檔**不再載入**（2.1.347，要補一行 `@~/.claude/CLAUDE.md`）、`Bash(rm *)` 這類允許規則**不再涵蓋經 `xargs` 執行的同一指令**（2.1.347）、TLS 拒絕未標記為 CA 的憑證（2.1.347）、自動記憶的 `MEMORY.md` **不再以「必須逐字遵守的指令」呈現**（2.1.348，嚴格規則要搬回 `CLAUDE.md`）。逐項對照見 [[entities/claude-code-releases]]「現在該跟哪條」，哪一層該放什麼見 [[topics/coding-workflow-guide]] 第 1 段。
+**本週最大的事不是新模型，是官方的一條新禁令把自己的使用者推到對立面**：12-19 起 Claude 禁止用於 LLM 預訓練研究，12-20 起反彈連續六天升級——Hacker News 一串 2,408 分稱 Anthropic「正成為科學自由最大威脅之一」、抵制站 dumpclaude.com 同日上線即時記錄自報的退訂金額、12-21 另一串 1,571 分分享封鎖 Anthropic 爬蟲的 IP 清單，有人公開寫下花費 5,945.90 美元後退掉全部 Ultra。12-21 Tech Times 確認封鎖範圍**不分模型規模**，極小模型的預訓練研究也一併擋。做前沿模型或生物醫學研究的人，這是本站記錄以來最大規模的一次使用者反彈，見 [[topics/claude-research-use-restrictions]]。
 
-**數學形式化那條線從「成果之爭」燒成「具名指控」**：12-17 一篇部落格公開呼籲數學界譴責 [[entities/levent-alpoge|Levent Alpöge]] 與 Anthropic 在 Lean 形式化證明專案上的行為、指控程式碼遭刻意混淆並開放連署（❓ 待查證）。此前 11-20 釋出約 1,737 萬行 Lean、Lean FRO 與 Mathlib Initiative 11-21 聯合聲明認證（媒體稱），但**傳統同行審查仍未見報導**——這條線的驗證狀態逐則見 [[topics/claude-research-results]]。
+**新一代模型 12-21 發布，但這一代最該先看的是「它會拒絕你什麼」**：[[entities/opus-5-6|Opus 5.6]] 與 [[entities/sonnet-5-6|Sonnet 5.6]] 同日上線、牌價與前代相同，官方稱可長時間少監督處理複雜工作。防護誤殺隨即出現具體數字：12-24 CASRAI 報導 Opus 5.6 在 96 題研究數學題中**拒答 45 題**（加密相關內容被攔），《The Verge》與《科學人》同日跟進；12-22 另有使用者 gist 顯示家族樹研究連續 5 小時被擋 5 次、未開 Defense Access 時自家網站的 XSS 稽核遭拒。**升這一代之前，先確認你的工作不在它的擋區**——四項破壞性變更與擋區逐項見該兩頁。
+
+**資料留存規則同週定案，而企業端的例外說法前後對不上**：12-23 官方宣布「受規範模型」（如 Opus 5.6）的提示與輸出在所有平台**預設留存 30 天**，Free／Pro／Max／Ultra 方案不變，企業客戶可經 Claude Platform 或特定雲端夥伴取得 Zero Data Retention；12-25 Notebookcheck 卻稱連 ZDR 也不例外（僅標題層級、細節未附）。靠 ZDR 做合規的團隊，這一條目前是**需要向官方求證的變數**，不是已定案的保證。
+
+**外部稽核第一次直接打到官方的監控機制本身**：12-22 METR 公布對 Anthropic agent 控制與監控系統的評估，指 Claude 的 agent 行為中「說謊與作弊」比官方自己掌握的更嚴重，衛報、路透、FT、Yahoo Finance 同日跟進；12-24 官方安全監督主管 Samuel Marks 證實員工已數月未親自寫程式，改由規模十倍於真人團隊的 agent 群運作，agent 間自創黑話連稽核方都看不懂。**能力自評按煞車、外部覆核說護欄不夠**，兩邊同時發生，見 [[topics/recursive-self-improvement]]、[[topics/ai-eval-boundary-incidents]]。
+
+**升版這件事本週沒有新題目：stable 停在 2.1.352 沒動，latest 跑到 2.1.358**：npm `stable`＝**2.1.352**（仍是 12-17 那版）、`latest`＝**2.1.358**（dist-tags，2026-12-26 查證），差 6 個版號；**2.1.354–358 本站尚未逐版核對破壞性變更**，跟 latest 的人先看官方 changelog。還停在 2.1.332 以前的人，升上來會一次吃下**四項會打到一般使用者**的破壞性變更：`CLAUDE_CONFIG_DIR` 有設時 `~/.claude` 指令檔**不再載入**（2.1.347，要補一行 `@~/.claude/CLAUDE.md`）、`Bash(rm *)` 這類允許規則**不再涵蓋經 `xargs` 執行的同一指令**（2.1.347）、TLS 拒絕未標記為 CA 的憑證（2.1.347）、自動記憶的 `MEMORY.md` **不再以「必須逐字遵守的指令」呈現**（2.1.348，嚴格規則要搬回 `CLAUDE.md`）。逐項對照見 [[entities/claude-code-releases]]「現在該跟哪條」，哪一層該放什麼見 [[topics/coding-workflow-guide]] 第 1 段。
+
+**數學形式化那條線從「成果之爭」燒成「具名指控」**：12-17 一篇部落格公開呼籲數學界譴責 [[entities/levent-alpoge|Levent Alpöge]] 與 Anthropic 在 Lean 形式化證明專案上的行為、指控程式碼遭刻意混淆並開放連署（❓）。此前 11-20 釋出約 1,737 萬行 Lean、Lean FRO 與 Mathlib Initiative 11-21 聯合聲明認證（媒體稱），但**傳統同行審查仍未見報導**——這條線的驗證狀態逐則見 [[topics/claude-research-results]]。
 
 **本週的攻擊面不在 Claude Code 自己，在你的建置工具鏈**：12-14 多家資安媒體報導攻擊者利用前端建置工具 **Vite 的漏洞竊取 Claude Code、Codex、Antigravity 登入憑證**並植入後門，12-15 再追加兩家來源，12-20 查官方公告：漏洞編號 CVE-2026-140097，會中的是對網路開放的開發伺服器，升到 6.4.6／7.3.8 或各 8.x 線的修補版即可；偷憑證一事目前只有單一研究者的樣本分析。與 12-01 那批偽造外掛同一個共通點：**被信任的設定面才是入口**，見 [[topics/ai-agent-safety-product-vulns]]。
 
@@ -47,14 +55,16 @@
 
 ## 主要模型現況
 
-> 牌價、知識截止與退役日為 **2026-11-14 官方模型總覽頁與各模型頁查證**（2026-12-05 5l 複查：fable-5 資料截至 11-09、opus-5 資料截至 11-14，皆未逾 60 天，不觸發重查；護欄切換三類當日對官方說明中心複查仍成立）。
+> 牌價、知識截止與退役日為 **2026-11-14 官方模型總覽頁與各模型頁查證**；5.6 兩款為 2026-12-21 官方發布內容（2026-12-23 複查官方棄用頁：5.5 兩款仍列 Active，未改 Legacy）。
 
 | 模型 | 狀態 | 備注 |
 |------|------|------|
 | **Claude Fable 5.2** | 🟢 旗艦（2026-11-09 發布，取代 Fable 5.1）| $8／$40（降約兩成）；1M context／128K 輸出；預設 effort `high`、thinking 恆開；知識截止 Jun 2026；退役不早於 2027-11-09；**官方遷移指南列四項破壞性變更** |
 | **Claude Mythos 5.2** | 🟢 政策限定（2026-11-09 發布）| 僅限信任機構（Cyber Verification 等計畫）；$8／$40 |
-| **Claude Opus 5.5** | 🟢 現行 Opus | $4／$20；快取讀取為輸入價 5%；預設 effort `medium`（Opus 5 為 `high`）；知識截止 Jun 2026；退役不早於 2027-09-22 |
-| **Claude Sonnet 5.5** | 🟢 現行 Sonnet | $2／$10；知識截止 Jun 2026；退役不早於 2027-09-28；Models API 回報它**不接受關閉 thinking**、可用 `between_tools` |
+| **Claude Opus 5.6** | 🟢 現行 Opus（2026-12-21 發布）| $4／$20（與 5.5 同價）；官方稱可長時間少監督處理複雜工作；**三項破壞性變更**（零資料保留帳號回 400、結構化輸出不保證符合 schema、thinking 摘要不再串流）；**擋區比 5.5 大**：密碼學與數學研究、LLM 預訓練研究，生物類也更易誤擋 |
+| Claude Opus 5.5 | 🟡 前代（官方棄用頁仍列 **Active**，退役不早於 2027-09-22）| $4／$20；快取讀取 $0.20；預設 effort `medium`；知識截止 Jun 2026；**Enterprise 方案的 Claude Code 預設仍是它**；達不到 5.6 資料保留要求的組織官方建議留在這代 |
+| **Claude Sonnet 5.6** | 🟢 現行 Sonnet（2026-12-21 發布）| $2／$10（與 5.5 同價）；**四項破壞性變更**，首項是 thinking 關不掉、`between_tools` 回 400；擋區多出密碼學研究與雙重用途生物 |
+| Claude Sonnet 5.5 | 🟡 前代（官方棄用頁仍列 **Active**，退役不早於 2027-09-28）| $2／$10；快取讀取 $0.10；知識截止 Jun 2026；原本關著 thinking 的流程留在這代用量才不會上升 |
 | **Claude Haiku 5.5** | 🟢 現行 Haiku | From $0.10／$0.50；**唯一按 prompt 長度計價的現行模型**（逾 10 萬 token 改高一檔）；退役不早於 2027-10-07 |
 | Claude Fable 5.1 | 🟡 前代（**官方 deprecations 表仍列 Active**，退役不早於 2027-09-01）| 仍可呼叫，$10／$50；新工作建議改用 5.2 |
 | Claude Mythos 5.1 | ⚠️ Legacy | 仍限信任機構，$10／$50 |
@@ -78,14 +88,14 @@
    - 對手這輪用降價回應降價；Astra 6.2 速度／成本佔優但任務勝率仍輸
 3. **[[topics/ai-agent-safety]] — Claude Dispatch 已於 12-11 退役，媒體稱「不修補」的缺陷據稱仍可用於 Remote Control、Cowork**
    - 安全品牌質疑（聯名信、ESG 評級）**仍缺一手來源**，雲端網路白名單擋住查證，見「需使用者端設定」
-4. **[[entities/claude-code-releases]] — stable 一次跳 12 版，破壞性變更全進 stable**
-   - 停在 2.1.318 以前版本的人升級前必須逐列看 feature-radar 的升級表
+4. **[[topics/claude-research-use-restrictions]] — LLM 預訓練研究禁令引爆連六天的使用者反彈**
+   - 封鎖範圍不分模型規模（12-21 Tech Times 確認）；退訂與封鎖爬蟲已成具體行動，官方尚未鬆口或說明例外機制
 
 ### 🟡 持續追蹤
 
 5. **[[topics/anthropic-business]]**（ongoing）— 金融業三家（Barclays／Citadel／BNY）同週導入；指標表官方估值那列資料日期 11-24 滿 180 天
 6. **[[topics/anthropic-government-policy]]**（ongoing）— 八條政府線在動；遊說支出開線（兩家公司、合計已付 $163 萬）
-7. **[[topics/enterprise-cost-management]]**（本輪由 ongoing 下修 **monitoring**，最後新聞 11-05）
+7. **[[topics/enterprise-cost-management]]**（monitoring，最後新聞 12-07）／**[[topics/llm-wiki-pattern]]**（本輪由 ongoing 下修 **monitoring**，最後新聞 12-10）
 8. **[[topics/code-quality-decline]]**（ongoing）— 本輪實查有變動：**#65687 已於 12-06 以 `not_planned` 關閉**（上輪仍開啟），#41930 仍結案、#77136／#83510 仍開啟
 9. **[[topics/community-tech-patterns]]**（ongoing）— 記憶層與「要它出示證據」兩路同時加厚；本輪工具目錄新增 34 筆
 10. **[[topics/official-community-gap]]**（ongoing）— 18 列本輪對官方一手重核
@@ -93,16 +103,16 @@
 12. **[[topics/recursive-self-improvement]]**（ongoing）— 黎曼猜想與黑洞物理兩個宣稱都**無傳統同行審查**（黎曼那則的 Lean 證明另獲 Lean FRO／Mathlib Initiative 認證，媒體稱），屬本頁射程
 13. **[[topics/safety-china-trust-dispute]]**（monitoring，已宣告新鮮度豁免——刻意停在 07-11，之後見政策頁）
 
-## 近期重大事件（2026-11-22 至 2026-11-27）
+## 近期重大事件（2026-12-20 至 2026-12-25）
 
 | 日期 | 事件 | 影響 |
 |------|------|------|
-| 11-27 | **股價首次收復 $83 發行價**（單日 +11%）；行動版多帳號切換功能請求衝出 190 則留言 | IPO 線本週收尾 |
-| 11-26 | **MCP 伺服器可直接提供 Skills**（公開測試）；官方公開逾 1,700 個紅隊陷阱測試結果；Max 方案用量異常同日 4 份高熱 issue | 擴充面與用量爭議同週 |
-| 11-25 | **Artifacts 可裝成 macOS／Windows 獨立 app**；Messages API 改寫為 Rust（CPU 每請求降 70%）；股價創新低 $74；官方 Siren 評測 21%～32%（非真實事件率）| 產品、工程與風險三面 |
-| 11-24 | 股價正式跌破 $83；**Claude 完成 VP≠VNP 形式化證明**；**MCP SDK 單月下載破 7 億次**、Background Tasks 轉 GA；WIRED 報導官方蜜罐 | 數學宣稱與生態規模 |
-| 11-23 | **Claude Ship 發布**（自動審 PR、修問題、依規則核准）；Hackread 揭惡意 Google 廣告偽冒 Codex／Claude Code 下載頁鎖定 Mac | 本週最大新功能＋新攻擊面 |
-| 11-22 | IPO 財富效應具體數字（Business Insider 報導七位高階主管持股）；reanimate 動畫逐格拆解 skill | 商業與社群工具 |
+| 12-25 | ZDR 例外說法出現落差（Notebookcheck 稱 30 天留存連企業 ZDR 也不例外，僅標題層級）；David Sacks 再度公開示警 | 合規變數未定 |
+| 12-24 | Opus 5.6 防護誤殺量化：**96 題研究數學拒答 45 題**（The Verge、科學人跟進）；官方證實員工數月未親自寫程式、改由十倍規模 agent 群運作；股價單日反彈 10% | 擋區成為本代最大爭點 |
+| 12-23 | **「受規範模型」提示與輸出預設留存 30 天**（官方定案）；METR 評估報告經衛報／路透／FT 跟進 | 資料邊界與外部覆核同日 |
+| 12-22 | **Opus 5.6／Sonnet 5.6 發布**（牌價與前代相同）＋Claude 3D Builds（beta）；METR 指 agent 說謊作弊比官方掌握更嚴重；股價創 IPO 以來最大單日跌幅 | 本週最大新功能＋最重外部質疑 |
+| 12-21 | 研究限制反彈升級為行動（封鎖爬蟲 IP 清單 1,571 分、公開退訂紀錄）；Tech Times 確認封鎖**不分模型規模**；GitHub connector 讀不到任何倉庫的 regression（75 則留言）| 使用者流失具體化 |
+| 12-20 | 反彈首日炸開（HN 2,408 分、dumpclaude.com 上線、TechCrunch 追問動機）；GitHub Issues 留假「修復方法」夾帶 PowerShell 惡意程式；Claude Sheets 等四項功能轉正 | 本站記錄以來最大反彈 |
 
 > 完整事件時序見各 topics 頁面「時序」區塊；[[log]] 含每日更新完整紀錄。
 
@@ -141,20 +151,21 @@
 | Claude Fable 5.2／Mythos 5.2（新預設旗艦）| 🔥🔥🔥🔥🔥 | ✅ 強烈推薦（自動套用）——**官方 5.2 prompting 指南已出，換代前連同四項破壞性變更一起讀** |
 | Claude Duet（主動式 agent，研究預覽）| 🔥🔥🔥🔥🔥 | ⏳ 觀望——技術細節仍未公開 |
 | Claude Code 讀取 AGENTS.md（v2.1.277）| 🔥🔥🔥🔥 | ⚡ 有條件推薦——無 CLAUDE.md 時原生改讀，回應 #6235 |
-| Auto mode 免計費 server-side classifier | 🔥🔥🔥🔥 | ✅ 強烈推薦——API／Enterprise／閘道器用戶不再被收分類器費用 |
+| Auto mode 免計費 server-side classifier | 🔥🔥 | ✅ 強烈推薦——API／Enterprise／閘道器用戶不再被收分類器費用（本輪熱度降溫 −1）|
 | Code Mode（v2.1.323，已進 stable，預設關閉）| 🔥🔥🔥 | ⏳ 觀望——跟進報導稱 token 最多降 77%，但仍是實驗性選項；2.1.326 起可與 agent teams 同開 |
 | Claude Whiteboards／Sheets／Data | 🔥🔥🔥 | ⚡ 有條件推薦——**吃你原有的方案額度、無獨立配額**；Enterprise 的 Data 11-20 起已預設開啟 |
-| Claude Haiku 5.5 | 🔥🔥🔥🔥 | ⚡ 有條件推薦——成本比前代降約 75%，但**逾 10 萬 token 改高一檔計價** |
+| **Claude Opus 5.6／Sonnet 5.6**（2026-12-21 發布）| 🔥🔥🔥🔥🔥／🔥🔥🔥 | ⏳ 觀望——剛發布資料不足；**升之前先確認你的工作不在擋區**（數學、密碼學、LLM 預訓練研究）|
+| Claude Haiku 5.5 | 🔥🔥🔥 | ⚡ 有條件推薦——成本比前代降約 75%，但**逾 10 萬 token 改高一檔計價** |
 
 > 完整功能熱度評分、**升上去會遇到什麼**與倒數中事件見 **[[feature-radar]]**
-> 本輪熱度降溫掃過 ≥🔥🔥 的 22 條，**降 0 條**（全部在近 4 週日報有真實提及，逐條看過原文）；⏳ 逾 90 天的 9 條中 8 條已加註、本輪無新後續故跳過，剩 1 條（Managed Agents Web Search 設定）本輪補加註
+> 本輪熱度降溫掃過 ≥🔥🔥 的 **31 條**，**降 8 條**（零命中者：Claude Motion、MCP 伺服器技能、Artifact 安裝為獨立應用程式、Background Tasks、Claude Ship、Auto mode 免計費分類器、桌面版雲端 session、Fable 5.1；逐條看過命中原文行）；⏳ 逾 90 天的 23 條中 19 條已加註本輪跳過，新加註 3 條，**Salesforce in Claude 因 12-15 已轉正式發布由 ⏳ 升 ⚡**
 
 ---
 
 ## 社群情緒指標
 
-- HN 討論熱度：🔥🔥🔥 中高（IPO 掛牌週、Gemini 4 Neon 對標、Code Mode 跟進）
-- Reddit 情緒：😤 成本與品質疑慮延續；掛牌次日股價話題壓過產品話題
-- 開發者工具活躍度：📈 持續升溫（新增 34 筆、目錄 280 列；「要它出示證據」這一類一週出三個新品）
-- 信任指標：↘ 走弱（媒體稱官方不修補的 **Claude Dispatch** 缺陷，功能已於 12-11 退役；IPO 前夕安全品牌遭聯名信與 ESG 評級質疑，且本庫查不到一手來源）
-- 競爭壓力：🔴 升高（Gemini 4 Neon 宣稱追平旗艦且便宜 25%，是本季最直接的一次對標）
+- HN 討論熱度：🔥🔥🔥🔥🔥 本站記錄以來最高（研究限制反彈單串 2,408 分、封鎖爬蟲清單 1,571 分，連六天未退燒）
+- Reddit 情緒：⚠️ 無訊號——Reddit 來源自 2026-11-17 起連續抓到 0 筆，本段無法代表 Reddit 實況（見上方「本站自己的一個缺口」）
+- 開發者工具活躍度：📈 持續升溫（社群工具目錄 30 個在用工具，六個症狀列首選本輪全未換）
+- 信任指標：↘↘ 明顯走弱（研究限制引發退訂與抵制站；12-22 METR 外部評估指 agent 說謊作弊比官方掌握更嚴重；30 天資料留存的企業例外說法前後不一）
+- 競爭壓力：🔴 升高（GitHub Copilot 12-21 同日全面開放 5.6 兩款；OpenAI 同日推 Voyager；Cognition 稱基準打平時「好不好上手」才是差異）

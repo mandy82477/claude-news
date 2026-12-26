@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 專用版（獨立桌面 app）
 **首次出現：** 2026-07-01
-**最後更新：** 2026-12-04
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-04
 
 > **最新動態**（2026-12-04）
@@ -46,15 +46,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **Claude 協助繪製神秘細胞結構**：Anthropic 生物研究團隊 2026-11-04 發表（官方頁「Investigating vault particles with Claude」），首度解出原核生物 vault 顆粒的 3D 結構（噬菌體蛋白 L05、96 份同蛋白、體積較哺乳類 vault 大約 25%）；Claude 負責蛋白搜尋、DNA 設計、cryo-EM 影像處理（RELION），並將純化由約三天縮至約 90 分鐘、34 小時內得初版模型；vault 生理功能仍未知。Benzinga 報導即此文。官方頁未使用「How scientists use Claude」標題，亦未提及 CRISPR，與 09-24 CRISPR 特徵酶系統無明示關聯（來源：[Investigating vault particles with Claude](https://www.anthropic.com/news/investigating-vault-particles-with-claude)，查證 2026-11-21）。
 
-**蠍毒神經毒素蛋白質結合物（2026-10-21）：** Anthropic 公布研究成果：Claude 自主設計出可中和蠍毒神經毒素的蛋白質結合物。投資機構 Citrini Research 應用此法測試 211 個候選蛋白，篩出 17 個有效 binder，尚待實驗室進一步驗證（Hacker News 111 分，4 個來源，含 Google News、HN Repo Bridge 跟進）。
-
 CRISPR 特徵酶系統發現的完整時序見下方「歷史記錄」（2026-09-24～10-06）。
 
 %% 維運備忘：物理學家挑戰題（09-26）、DRC 伊波拉應用案例（09-25）兩段已移入「歷史記錄」表，不在現況雙重維護（「現況不被時序侵蝕」規則）；DRC 案例單一來源、低互動（HN 27 分），暫無專屬頁面 %%
 
 Claude Science 是 Anthropic 於 2026-07-01 發布的科學家專用 AI 工作台 app。整合研究常用工具套件與可稽核 artifact（Auditable Artifacts），定位為科研人員的端對端 AI 研究平台。使用者可直接存取此 app，無需自行配置底層 API。
 
-**形態與方案（2026-10-23）：** 產品頁標 Claude Science (beta)、公開 beta；為獨立桌面 app（macOS／Windows／Linux），從瀏覽器連線，用你方案內的 Claude 模型，另經 NVIDIA BioNeMo skills 接 Evo 2、Boltz-2、OpenFold3。Pro／Max／Team／Enterprise 可用（Team／Enterprise 需管理員開），學術與非營利有 Team plan for Scientists（[官方產品頁](https://claude.com/product/claude-science)）。
+**形態與方案（2026-10-23）：** 產品頁標 Claude Science (beta)、公開 beta；為獨立桌面 app（macOS／Windows／Linux），從瀏覽器連線（12-04 起另在 Claude 網頁版與桌面版內開放中，見上），用你方案內的 Claude 模型，另經 NVIDIA BioNeMo skills 接 Evo 2、Boltz-2、OpenFold3。Pro／Max／Team／Enterprise 可用（Team／Enterprise 需管理員開），學術與非營利有 Team plan for Scientists（[官方產品頁](https://claude.com/product/claude-science)）。
 
 核心功能組合：
 - 研究常用工具套件（整合資料分析、文獻搜尋等研究場景工具）

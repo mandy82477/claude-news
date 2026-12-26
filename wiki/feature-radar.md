@@ -90,7 +90,7 @@
 | **Thinking titles**（Messages API beta，Claude 4 以後模型；thinking.display 設 "titles"＋beta header，串流時顯示 Claude 正在想什麼的短狀態列） | 2026-12-21 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude 3D Builds**（beta，文字／照片／草圖／CAD 生成 3D 模型，可模擬測試並匯出 STL／3MF／STEP） | 2026-12-21 | 🔥🔥🔥 | ⏳ 觀望 | Beta |
 | **Claude Duet：選擇模型與 effort 等級**（Pro／Max／Ultra／Team，設定裡指定） | 2026-12-21 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Motion**（Team／Enterprise，`/motion` 把圖表/文字/圖形/圖片轉動畫） | 2026-12-17 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Claude Motion**（Team／Enterprise，`/motion` 把圖表/文字/圖形/圖片轉動畫） | 2026-12-17 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code `/advisor` 宣布棄用時程**（官方指令總表新增一行，2027 年 1 月起逐步棄用並預設關閉） | 2026-12-20 | 🔥 | ⏳ 觀望 | 官方公告（尚未生效） |
 | **MCP 工具結果支援圖片**（Messages API beta，帶 beta header mcp-client-2026-11-21，Claude 直接讀取 MCP 連接器回傳的圖片） | 2026-12-18 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude API TLS 憑證改用 P-384**（只會 TLS 1.2 又不支援 P-384 的用戶端或 proxy 要改；API 日後將要求 TLS 1.3，官方未給日期） | 2026-12-18 | 🔥 | ⚡ 有條件推薦 | 官方公告（憑證更換中） |
@@ -118,11 +118,11 @@
 | **Security Center**（Enterprise Owner 檢視 chat／Cowork／Claude Code 安全設定） | 2026-12-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.340**（self-hosted runner 帳單變更＋lockedEffortLevel＋Code Mode 逾時延長，headless/排程跑 mv 需補允許規則） | 2026-12-08 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude mcp add --web`**（終端機新增遠端 MCP 連接器，僅付費方案；v2.1.335） | 2026-12-03 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Code v2.1.332→v2.1.353：MCP 伺服器技能**（`/` 選單顯示 `server:skill`；同版新增 PreSkillShellCommand hook；12-18 轉正式發布脫離 beta） | 2026-11-25（12-18 轉正式發布） | 🔥🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude Code v2.1.332→v2.1.353：MCP 伺服器技能**（`/` 選單顯示 `server:skill`；同版新增 PreSkillShellCommand hook；12-18 轉正式發布脫離 beta） | 2026-11-25（12-18 轉正式發布） | 🔥 | ⏳ 觀望 | 正式發布 |
 | **檔案傳送／儲存＋已連接應用程式**（雙向交換檔案，12-18 轉正式發布） | 2026-11-25（12-18 轉正式發布） | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Artifact 安裝為獨立應用程式**（beta，可裝到 Mac／Windows 成獨立視窗 app；11-26 起免費方案亦可安裝） | 2026-11-24 | 🔥🔥🔥🔥 | ⏳ 觀望 | Beta（Mac／Windows，含免費方案） |
-| **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
+| **Artifact 安裝為獨立應用程式**（beta，可裝到 Mac／Windows 成獨立視窗 app；11-26 起免費方案亦可安裝） | 2026-11-24 | 🔥🔥🔥 | ⏳ 觀望 | Beta（Mac／Windows，含免費方案） |
+| **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
 | **Enterprise Admin Console 組織登入**（`claude auth login` 自動套用受管組織設定與雲端供應商，v2.1.330；v2.1.336 擴及套用組織端 hooks 與一個 status line） | 2026-11-20 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥 | ⏳ 觀望 | Beta（11-30 起含 Team／Enterprise） |
 | **Claude Desktop Release Channel**（選擇 Desktop 更新走哪個版本頻道，Stable 維持現狀） | 2026-11-17 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -157,23 +157,23 @@
 | **Claude Mods**（外掛可修改 Claude Code 更深層行為；v2.1.287 GA，內建示範 mod「You should know」） | 2026-10-01 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code v2.1.285**（關閉 WebFetch 的 `CLAUDE_CODE_DISABLE_WEB_FETCH`；`claude --desktop` 指令；企業 API 供應商限制） | 2026-09-29 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Sonnet 5.5 成為 API 預設 Sonnet 模型**（v2.1.284，取代 Sonnet 5；模型本身見 [[entities/sonnet-5-5]]） | 2026-09-28 | 🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **x-claude-code-prompt-id 閘道提示標頭**（v2.1.283，LLM gateway 依使用者提示分組請求；`CLAUDE_CODE_GATEWAY_HINT_HEADERS=1` 選擇加入） | 2026-09-25 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **maxProseWidth 設定**（v2.1.282，限制寬終端機散文寬度） | 2026-09-24 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude apps gateway desktop policy 支援**（v2.1.281，新版 Desktop 金鑰可設讀取範圍與繞過權限模式） | 2026-09-23 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **x-claude-code-prompt-id 閘道提示標頭**（v2.1.283，LLM gateway 依使用者提示分組請求；`CLAUDE_CODE_GATEWAY_HINT_HEADERS=1` 選擇加入）（2026-09-25 公告，此後未見後續報導，掃至 2026-12-26） | 2026-09-25 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **maxProseWidth 設定**（v2.1.282，限制寬終端機散文寬度）（2026-09-24 公告，此後未見後續報導，掃至 2026-12-26） | 2026-09-24 | 🔥 | ⏳ 觀望 | 正式發布 |
+| **Claude apps gateway desktop policy 支援**（v2.1.281，新版 Desktop 金鑰可設讀取範圍與繞過權限模式）（2026-09-23 公告，此後未見後續報導，掃至 2026-12-26） | 2026-09-23 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Opus 5.5 成為新預設模型**（v2.1.280，除 Foundry 外全通道；模型本身見 [[entities/opus-5-5]]） | 2026-09-22 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Auto mode 免計費 server-side classifier**（v2.1.278，`/status` 新增顯示列） | 2026-09-19 | 🔥🔥🔥 | ✅ 強烈推薦 | 正式發布 |
+| **Auto mode 免計費 server-side classifier**（v2.1.278，`/status` 新增顯示列） | 2026-09-19 | 🔥🔥 | ✅ 強烈推薦 | 正式發布 |
 | **Claude Code 讀取 AGENTS.md**（v2.1.277，無 CLAUDE.md 時原生改讀，回應 #6235） | 2026-09-18 | 🔥🔥🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Claude Code Projects**（雲端並行 agent session，協調多執行緒，Beta）（2026-09-17 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Cowork 與 Chat 合併＋Claude Docs／Slides 上線**（Design 整合進對話，可輸出 PPT／PDF）（2026-09-17 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-17 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code v2.1.274**（記憶體用量警示；`CLAUDE_CODE_MCP_STARTUP_WAIT_MS` 旗標） | 2026-09-17 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Salesforce in Claude**（beta，整合銷售機會、客戶帳號與 pipeline 資料進 Claude 對話） | 2026-09-15 | 🔥 | ⏳ 觀望 | Beta（12-15 轉正式發布，見上） |
+| **Salesforce in Claude**（beta，整合銷售機會、客戶帳號與 pipeline 資料進 Claude 對話）（2026-09-15 公告 beta，2026-12-15 已轉正式發布，見同表 12-15 列） | 2026-09-15 | 🔥 | ⚡ 有條件推薦 | Beta（12-15 轉正式發布，見上） |
 | **Claude Code 桌面版 `/resume`＋面板獨立視窗**（09-15 公告，此後未見後續報導，掃至 2026-12-19） | 2026-09-15 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Code 桌面版雲端 session**（多 repo 掛載；10-12 再補組織層 SSH 設定；11-23 官方桌面版文件再補：本機安裝的 plugin 不會帶進 cloud session，細節見上方） | 2026-09-14 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Claude Code 桌面版雲端 session**（多 repo 掛載；10-12 再補組織層 SSH 設定；11-23 官方桌面版文件再補：本機安裝的 plugin 不會帶進 cloud session，細節見上方） | 2026-09-14 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`claude plugin eval`**（外掛評測 CLI，v2.1.269，6 種 grader＋no-plugin baseline，含 CI gate；2026-09-11 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-11 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Smart Reports**（Beta，團隊用量分析報表：使用狀況、完成工作與成本；2026-09-10 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-10 | 🔥 | ⏳ 觀望 | Beta |
 | **maxEffortLevel 推理努力上限設定**（v2.1.267，跨供應商統一設定 effort 上限，含 Bedrock/Vertex/Foundry；2026-09-09 公告，此後未見後續報導，掃至 2026-12-12） | 2026-09-09 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **managedMcpServers 管理設定**（v2.1.259，組織可統一佈署 HTTP/SSE MCP 伺服器）（2026-09-02 公告，此後未見後續報導，掃至 2026-12-05） | 2026-09-02 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Claude Fable 5.1**（新一代旗艦，取代 5.0；同步發布信任機構限定 Mythos 5.1） | 2026-09-01 | 🔥🔥 | ⚡ 有條件推薦 | 正式發布 |
+| **Claude Fable 5.1**（新一代旗艦，取代 5.0；同步發布信任機構限定 Mythos 5.1） | 2026-09-01 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **使用者個人資料 API**（Beta，TS v0.123.0／Py v1.3.0，含 `external_user_onboarding`）（2026-09-01 公告，此後未見後續報導，掃至 12-05） | 2026-09-01 | 🔥 | ⏳ 觀望 | Beta |
 | **PreModelSwitch／PostModelSwitch Hook 事件**（v2.1.251，可攔截/確認/標註模型切換，SessionStart resume 回傳新鮮度） | 2026-08-28 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **SDK files／skills 命名空間轉正**（TypeScript sdk-v0.122.0／Python v1.2.0，beta 介面形狀改為 GA） | 2026-08-27 | 🔥 | ⚡ 有條件推薦 | 正式發布 |

@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-18
 
 > **今日動態**（2026-12-18）
@@ -246,7 +246,7 @@ Anthropic 的官方 AI 資安能力研究計畫，Mythos Preview 為核心工具
 🔎 **查無官方**（標 2026-10-29｜查 SentinelOne、Wayfinder｜複 2027-01-16）｜**VMblog：SentinelOne 稱將把 Claude Mythos 5.1 導入 Wayfinder Frontier AI 資安服務**（Anthropic 官網無公告；僅標題可讀，弱訊號）：
 - Google News 轉載 VMblog 標題「SentinelOne to Add Anthropic's Claude Mythos 5.1 to Wayfinder Frontier AI Services」（[Google News/VMblog](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXRSNXVUa3JVMUtTRVgxX1N2TDVBSjdsOEdrS0dnUl9obk9jV0Q1a2x0bHNUWVdXeVhyRlhSSkJMcmNZdHNNYXRlRG1VR1czU05LZlNrQUk5WWw1Qmpmd2pobkdmQXZqQXVvOV91WXBhLUtBcjkwRU9HeXlNTTlWbHJzWHlNVzRhdm8xU0l3SUU1YTFmaWJDMkVTYWQ2VlZacU03UHVWaEdWVU16ZWc?oc=5)，2026-10-29）；RSS 僅提供標題，無正文，互動數 0、單一來源、未進當日日報正文
 - 2026-11-14 查 [anthropic.com/news](https://www.anthropic.com/news) 與 [Models overview](https://platform.claude.com/docs/en/models/overview)，均無 SentinelOne／Wayfinder 相關公告
-- 2026-12-19 重查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18）無相關公告；搜尋可見 SentinelOne 官網新聞稿標題同為將加入 Mythos 5.1，但該網域不在本環境可達範圍、未讀內文，屬廠商自述，Anthropic 未證實
+- 2026-12-19 重查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18）無相關公告；搜尋可見 SentinelOne 官網新聞稿標題同為將加入 Mythos 5.1，但該網域不在本環境可達範圍、未讀內文，屬廠商自述，Anthropic 官網無對應公告
   - 搜尋結果另見 SentinelOne 自家新聞稿（BusinessWire，2026-10-29，本輪未能開啟原文）。Mythos 官方仍列限驗證組織存取，整合方式與上線時程無從確認；企業採用面細節見 [[topics/enterprise-tool-tracker]]
 
 #### 2026-10-27

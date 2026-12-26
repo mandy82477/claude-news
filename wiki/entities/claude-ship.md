@@ -91,7 +91,7 @@ Claude Ship 只開放 Team 與 Enterprise 組織，由 Owner 在 Organization se
 
 | 項目 | 評分 |
 |------|------|
-| 社群熱度 | 🔥🔥🔥🔥🔥 |
+| 社群熱度 | 🔥🔥🔥🔥 |
 | 試用價值 | ⏳ |
 | 最適合 | 常手動審 PR、想讓 Claude 代勞初審與修補的 Team／Enterprise 團隊 |
 | 不適合 | 啟用 ZDR／HIPAA／CMEK 的組織；分支規則只要求 1 個核准的 repo（先補防線） |

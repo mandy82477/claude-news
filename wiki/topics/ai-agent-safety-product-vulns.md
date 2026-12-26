@@ -31,7 +31,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-24
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
@@ -387,7 +387,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **你能先做什麼**：Dispatch 已退役，不必再為它設定；仍在用 Remote Control 或 Cowork 的管理者，檢查已連接裝置上的瀏覽器外掛來源
 - **Dispatch 已於 2026-12-11 退役**：所有使用者都不能再用，既有的 Dispatch 排程任務也不再於電腦上執行（[官方 changelog](https://claude.com/changelog/dispatch-is-now-retired)，2026-12-25 查證）。
   - 官方說明的背景是 Cowork 已能在雲端執行，未提安全缺陷；[說明文章](https://support.claude.com/en/articles/13947068)也未提。
-  - 攻擊鏈與受影響版本官方未載：退役公告、說明文章與 claude-code 安全公告清單都沒有。
+  - 🔎 **查無官方**（標 2026-11-06｜查 Claude Dispatch、ThisBash｜複 2027-01-08）｜**攻擊鏈與受影響版本**：退役公告、說明文章與 claude-code 安全公告清單都沒有（2026-12-25 查證）。
   - 媒體稱（同上 11-05 條目）未見在野攻擊；受影響範圍為「啟用 Dispatch 的 Claude Desktop＋裝有 claude.ai 權限外掛的瀏覽器」，未載具體版本號。
 - **可信度評估**：僅標題層級可用，兩家媒體同日各自報導同一事實
 - Dataconomy（11/06 10:00 UTC）同日另以「官方放任缺陷不修」角度報導同一事件，與 The Register 11-05 說法一致，未補充新事實
@@ -410,7 +410,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **核心主張（僅標題可用）**：The Register 報導稱 Anthropic 確認 Claude Dispatch 存在一個安全缺陷，可能讓攻擊者跨企業邊界執行遠端指令；官方決定不修補；缺陷具體觸發條件、是否已有在野攻擊案例均未見報導
 - **你能先做什麼**：Dispatch 已於 12-11 退役，不需再等規避建議
 - **可信度評估**：僅標題層級可用，官方「確認但不修補」的原始聲明出處未見報導，單一可辨識媒體來源
-- **缺陷觸發條件與在野攻擊案例**：官方未載，已查 [Dispatch 退役公告](https://claude.com/changelog/dispatch-is-now-retired)與 claude-code 安全公告清單（2026-12-25 查證）；以下都是媒體與研究者說法。
+- 🔎 **查無官方**（標 2026-11-05｜查 Claude Dispatch、Gal Weizman｜複 2027-01-08）｜**缺陷觸發條件與在野攻擊案例**：已查 [Dispatch 退役公告](https://claude.com/changelog/dispatch-is-now-retired)與 claude-code 安全公告清單（2026-12-25 查證）；以下都是媒體與研究者說法。
   - 媒體稱 Anthropic 5 月已確認收到通報，後以重複案結案，無 CVE、未修補。
   - 媒體稱（The Register、Daily Security Review、Let's Data Science 轉述；研究者 Gal Weizman／Forever Security，代號 ThisBash）：攻擊鏈共六步。
   - 觸發條件：瀏覽器裝有對 claude.ai 具權限的外掛（惡意，或遭入侵的合法外掛）、Claude Desktop 啟用 Dispatch 且已登入，不需瀏覽器漏洞；截至報導未見在野攻擊。

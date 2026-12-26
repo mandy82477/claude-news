@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-22
 
 > **最新動態**（2026-12-22）
@@ -51,10 +51,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 目前結論
 
-- **現在的位置（截至 2026-11-28）**：示警從具名離職研究員（09 月）延伸到匿名員工爆料（11 月），聲量大、可驗證的官方確認少；Anthropic 官方只在 09-12～13（Amodei）與 09-15（Clark）有具名減速表態，其餘多為媒體轉述或單一來源；反方則集中在動機質疑與「圖靈獎同儕分裂」框架。
-- 2026-07-13，首見公眾社會運動面回應（抗議者要求 OpenAI/Anthropic/Google DeepMind 暫停 AI 開發），惟報導資訊量少（僅標題式轉載），暫不改變 monitoring 判斷。
+- **現在的位置（截至 2026-12-22）**：示警從具名離職研究員（09 月）延伸到非營利組織提告（11-12）、匿名員工爆料（11-24）與離職者遊說國會（12-12）；可驗證的官方確認少、單一來源多。
+- **領導人表態與反彈**：Amodei 12-07 把暫停主張綁上「中國同步」前提；研究限制公布後出現取消訂閱反彈（12-20 起）；12-22 Axios 質疑「暫停」並未真正放慢腳步。
+- 2026-07-13，首見公眾社會運動面回應（抗議者要求 OpenAI/Anthropic/Google DeepMind 暫停 AI 開發），惟報導資訊量少（僅標題式轉載）。
 
-- 2026-08-10，首見具名國會議員層級公開暫停呼籲（參議員 Bernie Sanders，呼應其 AI Data Center Moratorium Act），惟僅單一媒體來源（cryptobriefing.com），無其他媒體或國會同僚跟進，暫不改變 monitoring 判斷。
+- 2026-08-10，首見具名國會議員層級公開暫停呼籲（參議員 Bernie Sanders，呼應其 AI Data Center Moratorium Act），惟僅單一媒體來源（cryptobriefing.com），無其他媒體或國會同僚跟進。
 
 - **2026-09-09，Jacob Coxon 辭職警告「自我改進型超智慧」，同僚 Evan Hubinger 稱十年內滅絕人類機率逾 10%**：WSJ、BBC、Politico 等十餘家媒體同日報導（HN 623 分，本日互動最高）；HN 讀者對 Coxon 資歷提出質疑，兩造並陳，詳見「## 技術彙整」。
 
@@ -135,7 +136,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### Claude 用於 AI 研究的限制：本頁迄今最大規模反彈（2026-12-19～12-20，HN 最高 2408 分）
 
 - **摘要**：官方 12-18 宣布下一代 Opus 起擋 LLM 研發工作後，HN 推文稱 Anthropic「正成為科學自由最大威脅之一」（2408 分），dumpclaude.com 上線統計自報取消訂閱，TechCrunch 等追問動機；生醫博士後另回報 Opus 5.5 拒寫生物相關程式碼（1454 分）。
-- **與本頁的關係**：屬「批評與反彈」系列，單則分數為本頁迄今最高；逐則來源、待查證項目與官方範圍見 [[topics/claude-research-use-restrictions]]。
+- **與本頁的關係**：屬「批評與反彈」系列，單則分數為本頁迄今最高；逐則來源、尚未確定的細節與官方範圍見 [[topics/claude-research-use-restrictions]]。
 - **公眾層面**：同期 Futurism 報導一名抗議者已在 Anthropic 總部外絕食近一個月（僅標題可用，12-19）；訴求與身分未見報導，與研究限制的直接關聯也未見報導。
 
 ### NPR／Axios／The i Paper：前員工稱安全居次於勝出，安全人才流失延續（2026-12-20 新增，334 分）

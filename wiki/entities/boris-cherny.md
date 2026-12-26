@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** Claude Code 設計理念與工程實務最主要的公開發言來源
 **首次出現：** 2026-04-23（事後報告發布）
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-24
 
 > **原話首度證實程式碼佔比演進**（2026-12-24）
@@ -45,8 +45,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 現況
 
 2026-12-23，Simon Willison 部落格「Quoting Boris Cherny」首度完整引述其原話：2025 年 2 月 Claude Code 問世時，Claude 撰寫的程式碼僅佔 Anthropic 內部合併比例個位數低百分比，15 個月後逾 80%，如今他本人已逾一年未手寫一行程式碼。他並提及團隊已不再編寫六個月路線圖（原文於此處截斷），詳見下方核心論述與引述段落。
-
-2026-12-21，India Today、Crypto Briefing 同步報導「Claude Code 創造者」受訪證實，過去約一年 Claude Code 自身的程式碼已 100% 由 Claude 自己撰寫，人類只負責審核與下指令；受訪者具名未見報導全文，候選為本人（頁首「打造者」身分相符），標記見下。
 
 ❓ **待查證**（標 2026-12-21｜查 writing 100%、written all of its code｜複 2027-01-04｜訊 2026-12-24）｜**「創造者」證實 Claude Code 程式碼 100% 由 Claude 撰寫**（2026-12-21 報導）：India Today、Crypto Briefing 同日報導稱「Claude Code 創造者」受訪表示過去約一年自身程式碼已 100% 由 Claude 撰寫，人類只負責審核與下指令；報導僅標題層級，受訪者具名未見報導，候選為本人。12-23 Simon Willison 引述本人原話「15 個月後逾 80%、如今近 100%，逾一年未手寫程式碼」，說法相近，是否同一受訪內容未載。
 

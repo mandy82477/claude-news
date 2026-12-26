@@ -30,11 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-25
-**最後新聞更新：** 2026-12-18
+**最後更新：** 2026-12-26
+**最後新聞更新：** 2026-12-26
 
-> **帳單爆了多一個預防式做法 Flamerix，各症狀的首選都沒變**（2026-12-18）
-> 約 70 行的 Bun preload，關掉每 30 秒重送對話來產生狀態列的計時器；作者自估這筆占花費 16.4%，他人測得約 8–26%。
+> **拒答時自動換模型的外掛 unrefuse 登場，各症狀首選不變**（2026-12-26）
+> 它遇拒絕就改用別的模型或工具續跑；目前沒有使用回報。同週的額度與記憶類新品也一樣，裝前自己看一眼。
 
 %% 維運備忘 2026-12-22：目錄只留有人實際在用的 30 個。還在觀望、沒有使用回報的不列進目錄；它們與哪個症狀有關、為什麼還不推薦，寫在各症狀的推薦細節並附連結。各症狀列首選都沒動。 %%
 
@@ -122,6 +122,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[hoprig](https://github.com/allswebtech/hoprig) 解的是撞限後換供應商，不是提醒**（12-12，503★）：把各 session 併進同一儀表板，用量上限一到就把工作移到另一家；額度告警首選不變。
 - **「CLAUDE.md 不聽」多了檢查工具 [agnix](https://github.com/agent-sh/agnix)**（12-15，521★）：只驗 CLAUDE.md、SKILL.md、hooks 與 MCP 設定的寫法，不保證規則被遵守；答案仍是機制（見 [[topics/community-pattern-trends]] 趨勢一）。
 - **Understand-Anything 的網址改列 KnowifyLab**（12-15，96,471★）：推論與原專案是同一個（同名、2026-03 出生），決策表連結已換；首選 graphify 不變。
+- **12-19～12-25 的新品都只有單一討論或星數**：各列首選不變。帳單與額度多了 [Allowance](https://github.com/simoneamico-ux-dev/allowance)（12-21，不碰登入憑證即可管用量上限）與 [claude-lean](https://github.com/JacobTheJacobs/claude-lean)（12-23，506★，減少背景請求）。
+- **[unrefuse](https://github.com/day50-dev/unrefuse) 解的是拒答，不是供應商綁定**（12-22，3 個來源）：遇拒絕就切到別的模型或工具；沒有使用回報，「不想被單一供應商綁死」首選不換。
+- **記憶與多 agent 的新品沒有使用回報**：[MemoSync](https://github.com/SLEEPYBQ/MemoSync)（12-25，504★）跨 session 共管記憶；[Relais](https://github.com/DimitriBouriez/relais)（12-24，僅 Linux）與 [Vespin](https://vespin.dev/)（12-21，HN 12 分）集中管理多個 agent。首選 brain.md、Omar 不變。
+- **帳單首選 tare 的來歷**（08-27）：作者自己的 Claude 額度 10 分鐘就用完，做了它來查原因（Show HN）；證據僅作者自測。
+- **額度首選 Claude-Code-Usage-Monitor 的理由只有規模**：三個候選裡星數最多（11-22 查得 8,814★），沒有實測；它 07-05 後未更新，在意維護就改裝分界欄的另外兩個。
 
 ### AI 寫久了人會不會退化（只有現象，還沒有能推薦的工具）
 
@@ -235,7 +240,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **一則細節**
 - **Geosql 的「4 倍」只在連 Dekart 時成立**（2026-08-13 查證）：GeoSQL 讓 agent 把查詢結果經 Dekart 渲染成地圖、回看修正幾何錯誤；沒連 Dekart 時表現與一般 SQL agent 相當，先前細部數據加總不一致就是這個原因（[dekart.xyz 部落格](https://dekart.xyz/blog/claude-code-vs-aino-geospatial-agent/)、[Show HN](https://news.ycombinator.com/item?id=48829242)）。
 
-%% 2026-12-22 主編裁決：目錄門檻改為 ⚡ 以上，268 列 ⏳ 與「用量／token 觀測工具」子表一次移出（無 archive 頁，原列在 git 歷史）；推薦細節點名過的 45 個補上連結。gflow-cli 那一則待查證隨列移除。 %%
+%% 2026-12-22 主編裁決：目錄門檻改為 ⚡ 以上，268 列 ⏳ 與「用量／token 觀測工具」子表一次移出（無 archive 頁，原列在 git 歷史）；推薦細節點名過的 45 個補上連結。gflow-cli 那一則的附註隨列移除。 %%
 
 ---
 

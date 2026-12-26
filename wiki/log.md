@@ -11123,3 +11123,31 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - **更正回掃**：上列新事實在 13 頁的殘留舊說法已改齊（CFTC「意向書」、HHS「未簽」、Dispatch「未變」、Phoenix、推理簽章、IPO 交易日與跌幅等）。主編另更正 `overview`「12-11 風險自評比 8 月更低」——親讀官方公告，原文是仍評「低」但較 8 月上升，AI 研發風險由「低」改「不確定」。
 - **未驗**：Binance 更新靠工具摘句、未見原始網頁；Dark Reading、The Register、ThePrint 原文未讀到；延後項再查的 19 筆結案未經第二人複核。
 - **懸置標記**：323 → 302，基線已重建。
+
+### 2026-12-26 Lint 檢查點 1（進行中）
+
+- 已完成：A 段 1–5、5a、5b
+- 下一步：5c
+- 回報行（暫存）：
+  - 修正矛盾：模型（sonnet-5-5 兩代對照表與 migration guide 五項破壞性變更對不上，開 ⟨Q-01⟩ 交 5c）、功能（claude-science／anthropic-product-matrix 形態欄漏「網頁版與桌面版」）、商業（ai-talent-flow 頁首、pricing Claude Auto 通路、opencode 06-16 暫停、anthropic-business 獲利下一時點、anthropic-ipo 鎖定期口徑）、安全政策（rsi-warnings-reactions 現在的位置停在 11-28、rsi-company-disclosures 12-11 上修對象指代不清）、社群（code-quality-decline「你釘不住你選的模型」與 model-comparison 官方文件相反，已改並互連）、人物（karpathy callout 疊層、四頁歷史記錄順序錯置）
+  - 補連結：entities/arthur-mensch（原僅 index 入邊）→ 於 entities/jensen-huang 相關議題補 wikilink；其餘皆有入邊
+  - 狀態更新：topics/enterprise-cost-management ongoing→monitoring；topics/llm-wiki-pattern ongoing→monitoring
+  - resolved 收尾：月度，本週跳過（本月首次 lint 為 2026-12-05）
+  - 新增 entities：無（候選掃描命中皆為來源名／媒體名／已由 topics/competitor-landscape 涵蓋的競品）
+  - 呈現品質：六類共修 41 頁；逾 200 行警示多頁（本輪不拆）；ai-agent-safety 四子頁摘要首句仍為「這頁答三題」而非最新事件，記者指出改寫會讓同一事實出現在 callout／摘要／目前結論三處、牴觸「至多兩處」，交主編裁定
+  - 入口層健檢：月度，本週跳過；未發現語意分岔或死案候選
+  - 待查證回訪：無新增 `訊`（商業記者於 entities/pricing Claude Auto 加 `訊 2026-12-18`）；舊語法回填 **21 筆**（配額 15；盲區 21→**0**）——記者 18 筆、主編自理 index 2＋overview 1
+  - 蒸餾候選（3h）：提案 21 個時段（模型 3、功能 2、商業 5、安全政策 6、社群 1、人物 4），本輪均未執行，待主編核三條例外
+  - 熱度降溫（5a）：檢查 **31** 條（≥🔥🔥），降 **8** 條——Claude Motion 🔥🔥→🔥、MCP 伺服器技能 🔥🔥→🔥、Artifact 安裝為獨立應用程式 🔥🔥🔥🔥→🔥🔥🔥、Background Tasks 🔥🔥→🔥、Claude Ship 🔥🔥🔥🔥🔥→🔥🔥🔥🔥、Auto mode 免計費 server-side classifier 🔥🔥🔥→🔥🔥、Claude Code 桌面版雲端 session 🔥🔥→🔥、Claude Fable 5.1 🔥🔥→🔥；同步 entities 頁 1 處（claude-ship）；⏳ 逾期：23 條逾 90 天，19 條已加註本輪跳過、新加註 3 條（x-claude-code-prompt-id、maxProseWidth、Claude apps gateway desktop policy）、升 1 條（Salesforce in Claude beta ⏳→⚡，12-15 已轉正式發布）；Claude Code 通道現值 stable=2.1.352、latest=2.1.358（2026-12-26 查證）已寫入 entities/claude-code 與 entities/claude-code-releases
+  - 跨家榜單週更（5b）：雲端 egress 未開，跳過（探測 `EGRESS: leaderboard PARTIAL (1/12)`）
+  - lint 自我遵守率：6/6 位記者一次過，無退回
+  - 行為層抽驗：抽中第 30 項（擲骰 seed 2026-W52）——人物記者「entities/jensen-huang 相關議題補 entities/arthur-mensch wikilink」，主編開檔核對 `jensen-huang.md:51` 確有該行，**如實**
+  - overview.md：已更新（新增本週四段頭條：研究限制反彈、5.6 世代與擋區誤殺、30 天資料留存、METR 外部評估；模型表補 Opus 5.6／Sonnet 5.6 為現行、5.5 兩款改前代且註明官方仍列 Active；近期重大事件表換為 12-20～12-25；社群情緒指標重寫）
+- 主編判定（至今）：
+  - 步驟 3 語意分岔／死案：六記者皆無候選，此步跳過
+  - 步驟 4 新實體頁：判定不建——近 21 天日報提及 ≥3 次者皆為來源名（Google News、GitHub Issues）、媒體名或已由 topics/competitor-landscape 涵蓋的競品（Codex、Cursor、Gemini CLI、Antigravity），無一符合建頁門檻
+  - 5a /buddy 不降：狀態欄為「限時開放」而非 ⏰ 倒數中，但 12-16「Bring Back Buddy」連署（267 留言）屬近 4 週真實後續，依證據不降
+  - 5a Salesforce in Claude beta 列：同表 12-15 已有正式發布列，判為「查到後續（狀態變更）」依證據升 ⚡，並加註指向該列
+  - index／overview 的 3 筆舊語法改為狀態符號 `❓` 而非「待核實」：`wiki/CLAUDE.md` 要求鉤子只寫狀態詞並舉「待核實」為例，但「待核實」在 `scripts/pending_markers.py` 的 `LEGACY_RE` 內，兩者相衝；取 `❓`（同為該檔允許的狀態詞）兩邊都過
+- 本機承接（至今）：
+  - 跨家任務榜單週更（5b）因雲端 egress 未開（leaderboard 組 1/12，僅 github.com 通）跳過，留待本機 `/weekly` 步驟 0

@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[entities/pricing]]
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-25
 
 > **最新動態**（2026-12-25）
@@ -80,7 +80,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 🔴 2026-12-24：Hacker News 公開「證據包」指控扣款 $265.62 後 48 小時遭鎖帳號、拒絕退款
 
-- **Hacker News（108 分，2026-12-24）**：公開一份「證據包」PDF，指控 Anthropic 收款 $265.62 後 48 小時鎖了帳號且拒絕退款；留言追問帳號所在地區，鎖定原因未見官方說明，單一來源待查證（[來源 PDF](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf)）。
+- **Hacker News（108 分，2026-12-24）**：公開一份「證據包」PDF，指控 Anthropic 收款 $265.62 後 48 小時鎖了帳號且拒絕退款；留言追問帳號所在地區，鎖定原因未見官方說明（[來源 PDF](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf)）。
+- ❓ **待查證**（標 2026-12-24｜查 rockdesk.io、265.62）｜**扣款後鎖帳號指控**：僅單一來源，官方未回應。
 - **你能先做什麼**：保留扣款與帳號鎖定的相關紀錄，向客服與發卡行申訴；官方尚未就本案表態。
 
 #### 🔴 2026-12-21：新 GitHub Issue #116550——$200 訂閱方案用量消耗速度異常偏快
@@ -232,7 +233,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-09-04｜查 Max 5x、帳號停用｜複 2027-01-16｜訊 2026-12-12）：[GitHub #5088](https://github.com/anthropics/claude-code/issues/5088) 現況（2026-12-19 讀原頁）——仍為 open，留言最新 12-14（12-12 日報稱累計 192 則、70 個反應），無 Anthropic 人員留言、無成因說明
   - 支援信件與退款申請均未見回覆；日報 11-02 再報累積 190 則留言、69 個 👍，仍為續訂付款後帳號停用個案
   - 2026-11-14 查官方說明中心 [付費方案帳務 FAQ](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) 與 [Safeguards 警告與申訴](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)：前者只載扣款失敗降級、後者只載違規停權申訴流程，均未提「付款後帳號停用」；日報掃至 11-13 亦無後續
-  - 2026-10-10 另查官方 [說明中心](https://support.claude.com/)，**未見任何關於 Max 5x 訂戶帳號停用成因或申訴流程的條目**；issue 本身本輪無法複驗（本 session 未取得 `anthropics/claude-code` 讀取授權，依規不擴權）。
+  - 2026-10-10 另查官方 [說明中心](https://support.claude.com/)，**未見任何關於 Max 5x 訂戶帳號停用成因或申訴流程的條目**；issue 本身當日未能複驗。
 - 已確認屬「付款成功後帳號隨即遭停用」的重複模式（另見 #80872、#64480、#90531），惟仍無官方就根因或修復時程表態。
 - **後續（2026-11-02）**：留言數增至 190（+6），新增 69 個 👍 reactions 數據；官方仍無回應（[GitHub #5088](https://github.com/anthropics/claude-code/issues/5088)）。
 - **後續（2026-12-12）**：留言數增至 192（+2），👍 reactions 增至 70（+1）；官方仍無回應（[GitHub #5088](https://github.com/anthropics/claude-code/issues/5088)）。

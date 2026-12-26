@@ -54,7 +54,7 @@
 | [[entities/claude-explore]] | product | 🛠️ 工具/功能 | beta | Claude Explore：團隊與公開的 Claude artifacts 分享頁（beta，Web／Desktop），Enterprise 預設關閉、公開頁不含歐盟與英國 |
 | [[entities/claude-code]] | product | 🛠️ 工具/功能 | active | Claude Code 母頁：現在什麼沒修好、該跟哪版；已知問題、版本、功能用法各一子頁　↳ 子故事：[[entities/claude-code-archive]]、[[entities/claude-code-features]]、[[entities/claude-code-known-issues]]、[[entities/claude-code-releases]]、[[entities/claude-mods]] |
 | [[entities/opus-5-6]] | model | 🤖 模型 | active | Claude Opus 5.6：2026-12-21 發布，官方稱改進優於 Opus 5.5、價格相同；是否接手方案預設 ❓ |
-| [[entities/opus-5-5]] | model | 🤖 模型 | active | Claude Opus 5.5：2026-09-22 發布，$4/$20；12-21 新一代 [[entities/opus-5-6]] 已發布（是否接手預設官方未載），該換到哪見頁首 |
+| [[entities/opus-5-5]] | model | 🤖 模型 | active | Claude Opus 5.5：2026-09-22 發布，$4/$20；12-21 新一代 [[entities/opus-5-6]] 已發布（是否接手預設 ❓），該換到哪見頁首 |
 | [[entities/opus-5]] | model | 🤖 模型 | active（Legacy） | Claude Opus 5：2026-09-22 起官方改列 Legacy 仍可用，$5/$25；預設 Opus 已由 [[entities/opus-5-5]] 接手　↳ 子故事：[[entities/opus-5-archive]] |
 | [[entities/opus-4-8]] | model | 🤖 模型 | active（Legacy） | Opus 4.8：SWE-bench Pro 69.2%、1M context、Fast Mode 1/3 費用；官方已列 Legacy、退役不早於 2027-05-28，建議遷移至 [[entities/opus-5]]　↳ 子故事：[[entities/opus-4-8-archive]] |
 | [[entities/opus-4-7]] | model | 🤖 模型 | active（Legacy）| Opus 4.7 發布細節、思考深度爭議、cache 問題　↳ 子故事：[[entities/opus-4-7-archive]] |
@@ -80,7 +80,7 @@
 | [[entities/daniela-amodei]] | person | 👤 人物 | active | Anthropic 共同創辦人兼總裁；與兄長 Dario 共同經營公司，2026-11-25 IPO 期間合計出售 5.61 億美元股票 |
 | [[entities/teresa-carlson]] | person | 👤 人物 | active（單一來源）| 前 Microsoft、AWS 高管；2026-07-07 加入 Anthropic 主導公部門（public sector）業務；職稱已查證，到任日期官方仍未公開（FedScoop）|
 | [[entities/kevin-buzzard]] | person | 👤 人物 | active | Imperial College London 數學教授、Xena Project 主持人，主持 EPSRC 資助的 FLT Lean 形式化計畫；2026-09-04 公開回應 Anthropic 搶先完成形式化（「Anthropic has beaten me to it」）|
-| [[entities/levent-alpoge]] | person | 👤 人物 | active（單一來源）| Anthropic 數學家；2026-12-16 部落格連署呼籲譴責其 Lean 證明專案的做法（指控刻意混淆程式碼，待查證）；12-19 公開道歉，稱一半是自己、一半是 Claude 打斷整理流程|
+| [[entities/levent-alpoge]] | person | 👤 人物 | active（單一來源）| Anthropic 數學家；2026-12-16 部落格連署呼籲譴責其 Lean 證明專案的做法（指控刻意混淆程式碼 ❓）；12-19 公開道歉，稱一半是自己、一半是 Claude 打斷整理流程|
 | [[entities/opencode]] | product | 💼 商業 | active（快速成長）| Claude Code 主要開源替代品，157K 開發者分流，OpenCode-power-pack 移植官方 11 個 skills　↳ 子故事：[[entities/opencode-archive]] |
 | [[entities/claude-tag]] | feature | 🛠️ 工具/功能 | beta | Claude Tag：Slack-native AI 協作工具，可讀取頻道上下文、跨 session 記憶、主動完成任務；Anthropic 內部 65% 程式碼由其生成 |
 | [[entities/claude-skills]] | feature | 🛠️ 工具/功能 | active | Claude Skills：官方 Skills 產品線與生態單一入口——六大控制層之一，官方小企業/教師技能包、平台支援、第三方移植動態；怎麼寫、慣例與地雷歸 [[topics/community-skills]]　↳ 子故事：[[entities/claude-skills-archive]] |

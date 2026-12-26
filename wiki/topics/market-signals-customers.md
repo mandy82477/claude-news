@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-08-26
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-24
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：定價改版、企業採用等 16 條線 25 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -127,7 +127,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-12-24｜查 Structured Outputs、schema 不符｜複 2027-01-07）｜**Anthropic 是否公開回應 Claude 5.6 structured outputs 失敗率或提補救方案（如失敗不計費）**：僅見 HN／NotebookCheck 轉述文件更新，失敗率、受影響方案與官方回應均未見報導。
 - ❓ **待查證**（標 2026-12-20｜查 Grok、per Million Tokens｜複 2027-01-03）｜**比較的是哪一款 Claude 模型、是否有第三方測試效能與成本效益對比**：shattered.io 報導僅標題層級，模型版本與測試方法論均未見報導。
 - **Intuit 整合的開放範圍**：QuickBooks in Claude 在美國對所有 Claude 方案開放，部分功能視 QuickBooks 方案而定（[官方文](https://www.claude.com/resources/articles/intuit-quickbooks-in-claude)，12-08；2026-12-25 查證）。
-  - Intuit Accountant Suite 外掛為美國 beta；價格與合約金額官方未載。
+  - Intuit Accountant Suite 外掛為美國 beta。🔎 **查無官方**（標 2026-12-08｜查 Intuit、Accountant Suite｜複 2027-01-08）｜**價格與合約金額**：官方文章未載（2026-12-25 查證）；已掃日報至 2026-12-25 無後續。
 - **usage credits 12 個月到期不回溯**：Pro／Max／Ultra 於 2026-12-07 起購買的額度滿 12 個月到期，之前購買的不到期，部分國家另有規定（[官方說明](https://support.claude.com/en/articles/12429409)，2026-12-25 查證）。
   - Team 與席位制 Enterprise 購買的額度同為 12 個月到期，既有餘額如何處理未載（[官方說明](https://support.claude.com/en/articles/12005970)）。
 - **Tecan 合作內容**：Tecan 為 Fluent 液體處理平台加入 Model Hardware Standard 支援，讓 AI agent 直接找到並操作儀器（[官方公告](https://www.anthropic.com/news/model-hardware-standard-research-preview)，2026-12-25 查證）；公告未載金額。

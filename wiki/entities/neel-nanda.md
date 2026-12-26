@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 2026-12-19 公開辭職並警告 AI 發展步調，措辭近似「核災等級」，為該實驗室本月第二起同類辭職
 **首次出現：** 2026-12-19
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-22
 
 > **辭職警告 AI 發展步調，身分 12-20/21 經多家媒體點名確認**（2026-12-22）
@@ -65,6 +65,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 歷史記錄
 
-- 2026-12-19：辭去 Google DeepMind 可解釋性團隊負責人一職，警告 AI 發展步調近似「核災等級」，為本月第二起同類辭職（Newsweek；bloomingbit、DNA India、The Tribune）
-- 2026-12-20：Times of India、American Bazaar 點名其身分，確認離職原因為 AI 安全疑慮；去向未見報導
 - 2026-12-21：The SOFX Report 跟進確認職稱為可解釋性團隊負責人
+- 2026-12-20：Times of India、American Bazaar 點名其身分，確認離職原因為 AI 安全疑慮；去向未見報導
+- 2026-12-19：辭去 Google DeepMind 可解釋性團隊負責人一職，警告 AI 發展步調近似「核災等級」，為本月第二起同類辭職（Newsweek；bloomingbit、DNA India、The Tribune）

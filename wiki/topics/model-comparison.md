@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-22
 
 > **Opus 5.6／Sonnet 5.6 發布**（2026-12-22）
@@ -72,7 +72,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **需要壓成本的批量任務**：Haiku 5.5 官方定位為高流量成本敏感任務與編碼 subagent（[發布文](https://www.anthropic.com/claude-haiku-5-5)，2026-10-07）；與 Sonnet 5.6 搭配尚無社群實測。
 - **生產環境求穩**：五項變更是零資料保留帳號回錯誤、thinking 關不掉、改先前回合回錯誤、結構化輸出不保證符合 schema、thinking 摘要不再串流，逐項見下方「升級與退役風險」。
 - **不想手動選模型（Enterprise）**：管理員可在 Organization settings > Models 開啟 Auto 模型路由（beta），依首則訊息挑模型與 effort，成員仍可改選（[changelog](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
-  - 只作用於整合後的 Claude 體驗，原文未提 Claude Code；按所選模型標準價計費，是否納入 5.6 官方未載。分層路由見 [[topics/enterprise-cost-management]]。
+  - 只作用於整合後的 Claude 體驗，原文未提 Claude Code；按所選模型標準價計費。分層路由見 [[topics/enterprise-cost-management]]。
+  - ❓ **待查證**（標 2026-12-14｜查 模型路由、Auto）｜**Auto 是否納入 5.6**：公告早於 5.6 發布，未提新模型；已掃日報至 2026-12-26 無後續
 
 > **換模型不是唯一旋鈕。** 官方明載「調 effort 通常比換模型更有效」（[choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)）。`max` 並非越高越好（官方稱報酬遞減、簡單任務易 overthinking），換模型前先針對自己的 evals 跑一次 effort sweep。
 

@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-25
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
@@ -358,7 +358,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：Google News／CyberSecurityNews（2026-10-06 15:52 UTC）；0 互動，單一來源，原文無可讀內文
 - **核心主張（僅標題層級可用）**：資安研究揭露 GitHub Copilot CLI 存在可被加密提示注入攻擊竊取開發者機密的漏洞，加密內容會繞過一般的提示注入偵測；具體攻擊鏈、受影響版本與是否已修補均未見報導
 - **收錄說明**：跨廠商提示注入案例，不套用一般的 Claude/Anthropic 關聯門檻；與 Claude 產品無直接關聯，不列入母頁「現在還擋不住的攻擊」表，亦非「## 提示注入已不是單點漏洞」訊號表既有收斂點的延伸（該表已滿 8 列，暫不更動）
-- **GitHub 官方未載修補**：Copilot CLI 的[安全公告清單](https://github.com/github/copilot-cli/security/advisories)只有 03-06 與 05-06 兩則，都不是本案（2026-12-25 查證）。
+- 🔎 **查無官方**（標 2026-10-06｜查 Copilot CLI、Adversa｜複 2027-01-08）｜**GitHub 是否修補**：Copilot CLI 的[安全公告清單](https://github.com/github/copilot-cli/security/advisories)只有 03-06 與 05-06 兩則，都不是本案（2026-12-25 查證）。
   - [更新紀錄](https://github.com/github/copilot-cli/blob/main/changelog.md)到 12-18 的 1.0.129，以 injection、encrypted、decrypt 搜尋，未見對應修補（2026-12-25 查證）。
   - 媒體稱（[InfoWorld](https://infoworld.com/article/4231775/encrypted-instructions-trick-copilot-cli-into-spilling-developer-secrets.html) 引 Adversa）：GitHub 說日後可能收緊這項功能，但目前沒有可宣布的事。
   - GitHub 立場：媒體稱（InfoWorld、Expert Insights、NeuralTrust）GitHub 驗證了發現、但不視為產品漏洞。

@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **別名：** product matrix, 產品對照, product × feature
 **開始日期：** 2026-10-23
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-11
 
 > **最新動態**（2026-12-11）
@@ -261,7 +261,7 @@ claude.com 導覽列 Product 選單，2026-10-23 查證。
 | 專用版 | 官方分組 | 建在哪 | 模型 | 用到的功能 | 誰能用 | 出處 |
 |---|---|---|---|---|---|---|
 | Claude Security | Specialized | claude.ai 上的網頁 app；Claude Code 另有外掛 | 網頁 app 掃描用 Mythos（只在此）；外掛用 session 的模型 | Claude Code、Plugins、/goal 與 dynamic workflows | 網頁 app：Enterprise 公開 beta；外掛：Claude Code 使用者 beta | [[entities/claude-security]] |
-| Claude Science | Specialized | 獨立桌面 app（macOS／Windows／Linux） | 用方案內的 Claude 模型，另接 NVIDIA BioNeMo 模型 | Skills、Connectors、Artifacts | Pro／Max／Team／Enterprise 公開 beta | [[entities/claude-science]] |
+| Claude Science | Specialized | 獨立桌面 app（macOS／Windows／Linux）；另在 Claude 網頁版與桌面版內開放中 | 用方案內的 Claude 模型，另接 NVIDIA BioNeMo 模型 | Skills、Connectors、Artifacts | Pro／Max／Team／Enterprise 公開 beta | [[entities/claude-science]] |
 | Claude for Teachers | 官方不列為產品（Solutions 頁） | Claude app 上的免費方案 | 官方未說 | Skills、Connectors | 美國認證 K-12 教師免費 | [[entities/claude-for-teachers]] |
 | Claude for Legal | 官方不列為產品（Solutions 頁） | 解決方案頁：Claude app、Claude for Microsoft 365、Claude Platform | 官方未說 | Plugins、Skills、Connectors、Claude for Microsoft 365 | 官方未說 | — |
 
@@ -269,6 +269,7 @@ claude.com 導覽列 Product 選單，2026-10-23 查證。
 
 - **Claude Security**：外掛靠 dynamic workflows 編排多個 agent；網頁 app 另提供 API、webhook、MCP connector；訂價頁 Team 不含｜[來源](https://claude.com/product/claude-security) [外掛文件](https://code.claude.com/docs/en/claude-security)｜2026-10-23｜official
 - **Claude Science**：運算跑本機、Slurm 叢集或 Modal；Team／Enterprise 需管理員開；「Artifacts」是官方的可溯源產出，未明說即 Claude Artifacts｜[來源](https://claude.com/product/claude-science)｜2026-10-23｜official
+- **Claude Science 入口**：官方 release notes 稱正陸續進入 Claude 網頁版與桌面版｜[來源](https://support.claude.com/en/articles/12138966-release-notes)｜2026-12-04｜official
 - **Claude for Teachers**：內建備課 skills，connector 有 Learning Commons、Coteach；2027-06-30 前註冊送一年｜[來源](https://claude.com/solutions/teachers)｜2026-10-23｜official
 - **Claude for Legal**：名稱只出現在 GitHub 外掛連結與研討會標題；外掛涵蓋合約審閱、NDA 分流、合規｜[來源](https://claude.com/solutions/legal)｜2026-10-23｜official
 

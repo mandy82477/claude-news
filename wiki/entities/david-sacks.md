@@ -34,14 +34,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 政策治理
 **為何追蹤：** 公開批評 Anthropic 在 AI 政策立場上「偽善」
 **首次出現：** 2026-12-16
-**最後更新：** 2026-12-25
+**最後更新：** 2026-12-26
 **最後新聞更新：** 2026-12-16
 
 ---
 
 ## 現況
 
-目前只有標題層級的報導，沒有讀得到內文的發言；事件見下方「歷史記錄」，所屬的政策論辯見 [[topics/anthropic-government-policy]]。
+David Sacks 是白宮 AI 與加密貨幣事務顧問。本頁追蹤他對 Anthropic AI 政策立場的公開批評；目前僅有標題層級報導（2026-12-16），見下方「歷史記錄」，政策論辯見 [[topics/anthropic-government-policy]]。
 
 ## 核心論述
 
