@@ -401,11 +401,6 @@
       "pageType": "entity"
     },
     {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
-      "pageType": "entity"
-    },
-    {
       "id": "sholto-douglas",
       "name": "Sholto Douglas",
       "pageType": "entity"

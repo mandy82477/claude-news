@@ -1,0 +1,19 @@
+{
+  "id": "sonnet-5-5-archive",
+  "pageType": "entity",
+  "name": "Claude Sonnet 5.5 — 改列 Legacy 前內容封存",
+  "entityType": "model",
+  "status": "resolved（封存頁）",
+  "domain": "🤖 模型",
+  "pill": "gray",
+  "firstSeen": "2026-09-28",
+  "startDate": "",
+  "lastUpdated": "2026-12-27",
+  "lastNewsUpdate": "2026-09-29",
+  "updateFreq": "",
+  "parent": "entities/sonnet-5-5",
+  "summary": "本頁是 sonnet-5-5 的封存；還能不能用、該換到哪、價格與停用日看主頁。",
+  "latestHeadline": "",
+  "markdown": "# Claude Sonnet 5.5 — 改列 Legacy 前內容封存\n\n**類型：** model\n**狀態：** resolved（封存頁）\n**領域：** 🤖 模型\n**上層：** [[entities/sonnet-5-5]]\n**首次出現：** 2026-09-28\n**最後更新：** 2026-12-27\n**最後新聞更新：** 2026-09-29\n\n> 本頁是 [[entities/sonnet-5-5]] 的封存；還能不能用、該換到哪、價格與停用日看主頁。\n\n---\n\n## 改列 Legacy 前的頁面內容\n\n> 下面是 [[entities/sonnet-5-5]] 縮成短頁（2026-12-27）前的原文；裡面的「現行」「目前」指的是當時。\n\n### 這些數字是誰量的\n\n> 分數為 2026-09-28 官方發布文公布值（2026-12-26 查證）。\n\n| 官方拿來說的基準 | Sonnet 5.5 | Sonnet 5 |\n|---|---|---|\n| Terminal-Bench 4.0（agentic coding）| 70.6% | 10.3% |\n| CursorBench 4.0（agentic coding）| 55.5% | 34.1% |\n| GDPval-AA v2.1（知識工作）| 1844 | 1449 |\n\n**表下細節**\n\n- **「落後 Opus 5.5 兩分」指 GDPval-AA v2.1**：Sonnet 5.5 為 1844、Opus 5.5 為 1846（[官方發布文](https://www.anthropic.com/claude-sonnet-5-5)，2026-12-26 查證）。\n- **GDPval-AA 的量測瑕疵**：Artificial Analysis 跑的是發布前部署，結構化輸出有 bug；Anthropic 預期影響小、且只會低估分數（同上，註 3）。\n- **互動量已回升**：Hacker News 累計 853 分（HN＋HN Repo Bridge 2 個來源，2026-09-29 查核），較發布當日 46 分明顯回升，惟仍低於 Opus 5.5 發布當日的 1,674 分；同日另有路透、TechCrunch、VentureBeat、The Decoder、SiliconANGLE 等至少 7 個來源報導，媒體覆蓋廣。\n- 路透報導將此次上線與 Anthropic 上市（IPO）籌備進度並列，屬商業脈絡，見 [[topics/anthropic-business]]。\n- **社群實測稱與 Opus 5.5 難以分辨**：同一組 skills 各跑 3 次，發文者稱看不出差異（[Reddit r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/comments/1wtend0/tested_sonnet_55_vs_opus_55_with_the_same_skills/)，2026-09-29；0 留言，訊號極弱，未附具體分數）。\n- **跨家分數不進本頁**：見 [[topics/model-task-leaderboard]]。\n\n**所以呢**：對前代三項都明顯進步，對 Opus 5.5 在 GDPval-AA 幾乎打平；以上是官方發布文的數字，社群獨立複測尚未出現。\n\n\n### 熱度與試用價值\n\n| 項目 | 評分 |\n|------|------|\n| 社群熱度 | 🔥🔥🔥（同步 [[feature-radar]]，2026-09-29 查核；HN 互動回升至 853 分，媒體覆蓋廣）|\n| 試用價值 | 已是前代：新專案選 [[entities/sonnet-5-6\\|Sonnet 5.6]]，必須關閉 thinking 的流程可續用 |\n| 最適合 | 官方稱：界定清楚的日常任務、修 bug、文件／簡報／試算表產出 |\n| 不適合 | 見 [[topics/model-comparison#快速選型表]] 下的選型細節 |\n\n> 本表跟著 [[feature-radar]] 全覽表走；最新熱度以 [[feature-radar]] 為準。\n\n\n### 核心功能\n\n- 1M context（沿用 Sonnet 5 規格，官方發布文未特別提及變動）\n- Claude Code v2.1.284 新增支援，API ID `claude-sonnet-5-5`\n- 官方稱對設計細節（design）敏銳，適合產出文件、簡報、試算表\n",
+  "pageRole": "archive"
+}

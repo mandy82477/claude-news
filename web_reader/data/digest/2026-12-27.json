@@ -271,6 +271,11 @@
       "pageType": "entity"
     },
     {
+      "id": "pricing",
+      "name": "Anthropic 訂閱方案與計費政策",
+      "pageType": "entity"
+    },
+    {
       "id": "claude-research-use-restrictions",
       "name": "Claude 會擋哪些正當工作、被擋了怎麼辦",
       "pageType": "topic"
@@ -293,6 +298,11 @@
     {
       "id": "community-tech-discussions",
       "name": "社群技術討論趨勢",
+      "pageType": "topic"
+    },
+    {
+      "id": "recursive-self-improvement",
+      "name": "AI 遞歸自我改進與全球暫停呼籲",
       "pageType": "topic"
     },
     {
