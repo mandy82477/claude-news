@@ -3,7 +3,7 @@ page: "topics/other-models"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-23"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 5
@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-12-23
-**最後更新：** 2026-12-23
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-22
 **蒐集邊界：** 本站以 Claude 為主，別家模型只收得到「與 Claude 一起被提到」的發布、定價與上架消息，另針對競品發布與定價補抓（每日至多 2 則）。各家的容量吃緊、地區限制與雲端平台上架情形多半收不到，查不到的地方一律寫「本站未查到」，不代表沒有。
 
@@ -197,7 +197,8 @@ Ollama 自 v0.14 起相容 Anthropic 的格式，是目前接本機模型最直�
 
 - **內建備援只在 Claude 家內。** 模型過載或無法使用時，Claude Code 可依你設的備援清單（最多三款）改用另一款 Claude，只管當下這一回合（[官方文件](https://code.claude.com/docs/en/model-config)，2026-12-23 讀）。
 - **被安全檢查擋下時也一樣。** 官方的做法是改用較舊的 Claude 重跑，例如 Opus 5.6 被判為資安內容時退到 Opus 4.8；不想自動換可在 `/config` 改成每次先問。細節見 [[topics/model-comparison]]。
-- **要自動換到別家，目前只有社群工具。** 2026-12-22 出現的外掛 unrefuse 會在 Claude Code 被拒絕時自動改用別的模型或工具續跑；單一作者、換過去後前文接不接得上未見說明（見 [[topics/community-integrations#2026-12]]）。
+- **要自動換到別家，目前只有社群工具。** 2026-12-22 出現的外掛 unrefuse 偵測到拒絕後讓你選別的模型重跑，也可設成自動；單一作者（見 [[topics/community-integrations#2026-12]]）。
+  - 在 Claude Code 要等官方備援也被拒才跳提示，只能用 `/elsewhere` 把請求送給外部供應商，對方不帶工具回答（[README](https://github.com/day50-dev/unrefuse)，2026-12-27 查證）。
 - **最穩的備援是事先裝好第二個工具。** 上表前兩種接法不碰 Claude Code 的連線設定，Claude 整個掛掉時仍然能用。
 - **別家現在容量滿不滿，本站查不到。** 切過去前請直接看對方的狀態頁。
 

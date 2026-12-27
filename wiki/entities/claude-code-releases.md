@@ -4,7 +4,7 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-24"
 status_main: "active"
 days_since_news: 3
@@ -12,7 +12,7 @@ parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 3
-inbound_links: 35
+inbound_links: 36
 attribution_count: 73
 attribution_last: "2026-12-24"
 top_source: "github"
@@ -33,7 +33,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-24
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：發布通道、版本表、歷史記錄原文照搬；發布超過 90 天的 82 列與 2026-08 歷史 24 列移到 [[entities/claude-code-archive]]；母頁現況的逐版副本刪除，只在那裡的 v2.1.289、v2.1.269 補成表列 %%
 
@@ -45,7 +45,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 現在該跟哪條
 
 - **stable＝2.1.352、latest＝2.1.358**（npm dist-tags，查證 2026-12-26），差 6 個版號；**stable 本週沒有前進**（仍是 12-17 那版）。
-- latest 多出的 2.1.353–358 中，**2.1.354–358 本站尚未逐版核對破壞性變更**，跟 latest 的人先看官方 changelog。
+- latest 多出的 2.1.353–358 已逐版對過官方 changelog（2026-12-27）：**2.1.353、2.1.354 有會改到行為的項目**，見下方；2.1.355–357 只寫 bug 修復與穩定性改進。
 - **⚠️ 從 2.1.332 以前升上來不是無痛的**：2.1.333～352 之間新增了四項會打到一般使用者的破壞性變更（已在現行 stable 裡，升上來一次吃下）
   - **`CLAUDE_CONFIG_DIR` 有設時 `~/.claude` 指令檔不再載入**（2.1.347）：要保留就在該目錄的 `CLAUDE.md` 加一行 `@~/.claude/CLAUDE.md`，否則你的全域指令會靜默消失
   - **`Bash(rm *)`／`Bash(sed *)` 這類允許規則不再涵蓋經 `xargs` 執行的同一指令**（2.1.347）：改問或在 `claude -p` 直接拒絕，無人值守腳本會卡住
@@ -60,8 +60,23 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2.1.347–352 另改了 `--nested-model-access`、無 workspace trust 下的 git 讀取條件、`EnterWorktree` 拒絕 submodule 與非起始 repo
   - 告警日誌字樣也換了：`may be severed`／`NOT reaching the child` 已移除，改找 `WARNING` 行
   - 升級前先更新告警規則與 `git` wrapper 允許的子指令
-- **latest 多出 2.1.353–358**（2026-12-26 查證）；**2.1.354–358 尚未逐版核對**，已知 2.1.354 起 `/big-bets`、`/desktop` 逐步開放。
-- 已核對的是 **2.1.353**：MCP 伺服器技能轉正式發布、`claude -p --output-format json` 新增 `earlier_results`、`ctrl+x d` 拒絕被擋的站台或指令；另修了 2.1.352 的一個回歸（受管 `sandbox` 設為 `false` 這類無效值反而會開啟沙箱並擋掉全部站台）。
+- **⚠️ 跟 latest 升過 2.1.354 會改到的行為**（[CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，2026-12-27 查）：
+  - 預設 Opus／Sonnet 改為 5.6（多數方案與供應商）；帳號存過的 5.5 選擇會搬到 5.6，settings 裡寫的模型 ID 不動；要回去用 `/model claude-opus-5-5`
+  - 5.6 的 effort 從 medium 起跳，為 5.5 存的推理強度與 auto-compact 窗口不沿用：用 `/effort`、`/autocompact` 重設
+  - 預設 Opus 改成需要資料留存的版本（已確認零資料留存的組織除外）；要留在 5.5 設 `ANTHROPIC_DEFAULT_OPUS_MODEL`
+  - Vertex、多數 Bedrock 區域改指 5.6，沒配額時請求失敗或卡住：設 `ANTHROPIC_DEFAULT_OPUS_MODEL` 與 `ANTHROPIC_DEFAULT_SONNET_MODEL`
+  - Foundry 預設改 Sonnet 5.6：先部署 `claude-sonnet-5-6`，或把 `ANTHROPIC_DEFAULT_SONNET_MODEL` 指到已部署的模型
+  - Bedrock 上移到 Sonnet 5.6 的終端機／VS Code session，沒設權限模式者改從 auto 起跑；不要就把 `disableAutoMode` 設 `"disable"`
+  - `CLAUDE_CODE_EXTRA_BODY` 把 thinking 設為 `disabled` 或 `between_tools` 時 Sonnet 5.6 會報錯：拿掉設定，或釘在 Sonnet 5.5（收 `between_tools`）
+  - `mcp_tool` hook 在伺服器重啟或斷線時改為重試，可能執行兩次；要改回擋下就設 `"onFailure": "block"`
+  - 管理端：npm 來源外掛需 npm 7 以上；`forceLoginOrgUUID` 搭 `forceRemoteSettingsRefresh` 時，別組織的登入可能無法啟動，需登出再登入
+  - self-hosted runner 預設 Opus／Sonnet 也換了，沒權限或配額會失敗、卡住或切模型；另需顧到點名 `claude-opus-5-6` 的 session
+- **⚠️ 升過 2.1.353 會改到的行為**（[CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，2026-12-27 查）：
+  - 用 `ANTHROPIC_AUTH_TOKEN` 加自訂 `ANTHROPIC_BASE_URL` 時不再帶 `x-api-key`；proxy 回 401 就設 `ANTHROPIC_API_KEY`、`apiKeyHelper` 或自訂 header
+  - `mcp_tool` hook 在伺服器連線或 session 遺失時，部分情況改為擋下該動作；要放行設 `"onFailure": "continue"`
+  - self-hosted runner（破壞性）：無 workspace trust 下，split index 的 git 讀取失敗（`git update-index --no-split-index` 可解），且拒絕搜尋 submodule
+  - 雲端 session 連到只支援 DSA 或原版 Diffie-Hellman 的伺服器，2027-01-04 起可能中斷，期限前更新伺服器
+- **2.1.353 其他**：MCP 伺服器技能轉正式發布、`claude -p --output-format json` 新增 `earlier_results`、`ctrl+x d` 拒絕被擋的站台或指令。
 - **本輪新進 stable 的**（2.1.333～352）：
   - 2.1.333 起 `/code-review` 可讀 repo 內的 `REVIEW.md`。
   - 2.1.335 新增 `claude mcp add --web`（終端機新增遠端 MCP 連接器，僅付費方案）。
@@ -96,11 +111,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |------|------|------|
 | **v2.1.358** | 2026-12-24 | Windows 版 auto mode 改進 Git Bash `rm` 指令判斷：刪除目標未明寫出的指令（如 `cd out && rm -rf *`）不再跳出詢問（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)）|
 | **v2.1.357** | 2026-12-23 | Bug fixes and reliability improvements；官方 release notes 未附具體細節（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.357)）|
+| **v2.1.356** | 2026-12-22 | Bug fixes and reliability improvements；官方 release notes 未附具體細節（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.356)）|
 | **anthropic-sdk-python v2.25.0** | 2026-12-22 | 共 16 項：stop_details 新增 `schema_enforcement_failed`；新增 Resumable Messages beta（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0)）|
 | **anthropic-sdk-typescript vertex-sdk-v1.2.3** | 2026-12-22 | 共 3 項：避免 raw request URL 重複版本號（vertex／internal）；文件範例改用 Claude Sonnet 5.6（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3)）|
 | **v2.1.355** | 2026-12-22 | Bug fixes and reliability improvements；官方 release notes 未附具體細節（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)）|
 | **anthropic-sdk-typescript sdk-v1.24.0** | 2026-12-21 | 共 9 項：新增模型常數與 `schema_enforcement_failed` stop reason；⚠️ 棄用項見 [[feature-radar]]（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0)）|
 | **anthropic-sdk-python v2.24.0** | 2026-12-21 | 共 10 項，同步 TypeScript SDK（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0)）|
+| **v2.1.354** | 2026-12-21 | ⚠️ 預設 Opus／Sonnet 改 5.6；新增連接器收送本機檔案、`sandbox.filesystem.ask`、Shift+↑↓ 調 effort；升級注意見上方「現在該跟哪條」（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)）|
 | **v2.1.353** | 2026-12-18 | 共 137 項：Skills from MCP servers 轉正式發布、`-p --output-format json` 新增 `earlier_results`（見 [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)）|
 | **anthropic-sdk-typescript sdk-v1.23.0** | 2026-12-18 | 共 24 項：用量費用報表新增 Claude Science 篩選；connector 檔案上傳／下載次數納入分析；MCP 工具結果支援圖片（見 [Release](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0)）|
 | **anthropic-sdk-python v2.23.0** | 2026-12-18 | 共 29 項，同步 TypeScript SDK（見 [Release](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0)）|
@@ -302,6 +319,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 日期 | 事件 |
 |------|------|
 | 2026-12-24 | **v2.1.358**：Windows auto mode 改進 Git Bash `rm` 判斷，未明寫刪除目標的指令不再跳出詢問。 |
+| 2026-12-21 | **v2.1.354**：⚠️ 預設 Opus／Sonnet 改 5.6；12-22 的 2.1.355、2.1.356 只有 bug 修復（12-27 回顧補列）。 |
 | 2026-12-18 | **v2.1.353**：137 項，MCP skills 轉 GA；SDK 同步升版。旗標增 2（這版名單不完整），見 [[topics/claude-code-experimental]]。issues 互動更新 4 筆、新增 2 筆。 |
 | 2026-12-17 | **v2.1.352**：112 項，近期最大一版，細節見上方版本表。旗標增 1，見 [[topics/claude-code-experimental]]。 |
 | 2026-12-16 | **v2.1.348**：`UserPromptSubmit` hook 新增 `attachments` 欄位。互動更新 #34255／#45596。 |

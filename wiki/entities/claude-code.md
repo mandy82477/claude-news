@@ -17,10 +17,10 @@ inbound_links: 126
 attribution_count: 881
 attribution_last: "2026-12-18"
 top_source: "github-issues"
-pending_count: 9
-pending_overdue: 2
+pending_count: 7
+pending_overdue: 0
 pending_next_review: "2027-01-02"
-pending_signalled: 1
+pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -36,7 +36,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後新聞更新：** 2026-12-27
 
 > **最新動態**（2026-12-27）
-> - **已知問題**：新增額度重置時間點欄位消失 bug（#120099）；訊息佇列模式功能請求（#50246）互動衝上 85 留言、257 讚，詳見 [[entities/claude-code-known-issues|已知問題]]。
+> - **已知問題**：已存的額度重置券到期前消失（#120099）；訊息佇列（#50246）基本功能官方已有（忙碌時按 Enter 即排入），只剩「等整個回合結束才送」未做，見 [[entities/claude-code-known-issues|已知問題]]。
+> - **升版注意**：跟 latest 升過 2.1.354，預設 Opus／Sonnet 改 5.6 且 effort 回到 medium，逐項見 [[entities/claude-code-releases#現在該跟哪條]]。
 
 ---
 
@@ -83,7 +84,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - TLS 改拒絕未標記為憑證頒發機構、或限定他用的根／中繼憑證（2.1.347），自簽內網憑證要重簽
   - 自動記憶的 `MEMORY.md` **不再以「必須逐字遵守的指令」呈現給 Claude**（2.1.348），嚴格規則要搬回 `CLAUDE.md`
   - 用 self-hosted runner 的團隊另有一串破壞性變更（2.1.340 雲端帳單、2.1.347–352 的 `EnterWorktree`、git 讀取與告警日誌字樣），逐版見 [[entities/claude-code-releases]]
-  - latest 現在多出 2.1.353–358（2.1.353 含 MCP 伺服器技能轉正式發布；2.1.354 起 `/big-bets`、`/desktop` 逐步開放），**2.1.354–358 本站尚未逐版核對破壞性變更**，逐版與通道見 [[entities/claude-code-releases]]
+  - latest 多出 2.1.353–358（2026-12-27 逐版核對）：**2.1.354 把預設 Opus／Sonnet 換成 5.6**、2.1.353 改了自訂 gateway 的 `x-api-key` 行為；2.1.355–357 只有 bug 修復。升級注意見 [[entities/claude-code-releases#現在該跟哪條]]
 
 **近期平台與文件異動：**
 
@@ -105,6 +106,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-11-07 兩篇轉述稱「自動配置 repo 與金鑰」，文件載的是環境自動建立與表單存金鑰，未載自動配置 repo。
   - 現行機制為 Default 環境（無預設 setup script）、環境變數／setup script 與需手動加入的 network secrets
   - Team／Enterprise 的 Quick setup 僅簡化 GitHub 連接與首個環境建立（[Cloud environments](https://code.claude.com/docs/en/cloud-environments)、[Claude Code in the cloud](https://code.claude.com/docs/en/claude-code-on-the-web)）
+- **Opus 5.6／Sonnet 5.6 的 Structured Outputs 不再保證符合 schema（破壞性，[官方公告](https://claude.com/changelog/structured-outputs-v2)，2026-12-27 查證）**：JSON 輸出與 strict tool use 都適用。
+  - 對不上時回 `stop_reason: "schema_enforcement_failed"`（內容可能截斷或缺漏），**照樣計費**，SDK 不自動重試；Bedrock 暫時回 400（[疑難排解](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting#schema-enforcement-failed)）。
+  - 換模型前先改程式：解析前檢查 `stop_reason`，失敗就丟棄該回應（不執行它的工具呼叫）再重送。
+- **內建「學習模式」（Learning 輸出樣式）**：Claude 做例行實作，遇到有設計取捨的幾行留 `TODO(human)` 給你寫，寫完給一段講評（[官方文件](https://code.claude.com/docs/en/output-styles)，2026-12-27 查證）
+  - 開法：`/output-style learning`（需 v2.1.269 以上），或在設定檔寫 `"outputStyle": "Learning"`。
 
 **縮 context／省 token（官方動向，2026-12-12 查證）：**
 
@@ -116,9 +122,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **近期報導（尚待官方佐證）：**
 
-- ❓ **待查證**（標 2026-12-23｜查 schema_enforcement_failed、Structured Outputs｜複 2027-01-06｜訊 2026-12-24）｜**Claude 5.6 起 Structured Outputs 不保證合法 JSON、失敗仍計費**：見 [[entities/claude-code-releases]]。
-- ❓ **待查證**（標 2026-12-13｜查 統一介面、TestingCatalog｜複 2026-12-27）｜**TestingCatalog 報導 Anthropic 準備把 Claude Chat 與 Claude Code 合併進同一介面**（2026-12-13，2 個來源同日報導，僅標題）：合併時程與是否保留獨立功能未附。
-- ❓ **待查證**（標 2026-12-13｜查 學習模式、Howl.Link｜複 2026-12-27）｜**Howl.Link 報導 Claude Code 示範「學習模式」：關鍵程式碼留給使用者自己寫，寫完後再給評註**（2026-12-13，僅標題）：是否為官方功能與開放範圍未附。
+- 🔎 **查無官方**（標 2026-12-13｜查 統一介面、TestingCatalog｜複 2027-01-10）｜**TestingCatalog 報導 Anthropic 準備把 Claude Chat 與 Claude Code 合併進同一介面**（2026-12-13，僅標題）：官方未公告此合併。
+  - 2026-12-27 查：桌面版仍把 Claude Code 放在獨立的 Code 分頁（[桌面版文件](https://code.claude.com/docs/en/desktop)）；[claude.com/changelog](https://claude.com/changelog) 近期條目未見合併公告。
 - 🔎 **查無官方**（標 2026-09-08｜查 iOS App、設定區塊｜複 2027-01-02）｜**iOS App 新增用量按鈕、Claude Code 設定區塊**（Pasquale Pillitteri，09-08，僅標題）
   - 2026-12-19 再查 claude.com/changelog，仍無此項
   - `support.claude.com`／`code.claude.com` 週更與 changelog 均未見此項，僅媒體轉述；查證 2026-09-26，2026-12-05 再查仍無

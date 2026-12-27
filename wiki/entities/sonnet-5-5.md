@@ -2,15 +2,15 @@
 page: "entities/sonnet-5-5"
 kind: "entity"
 type: "model"
-status: "active"
+status: "active（Legacy）"
 domain: "🤖 模型"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-22"
 status_main: "active"
 days_since_news: 5
 parent: null
-children: "[]"
-page_role: "root"
+children: "['entities/sonnet-5-5-archive']"
+page_role: "hub"
 days_since_news_subtree: 5
 inbound_links: 31
 attribution_count: 19
@@ -27,11 +27,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 # Claude Sonnet 5.5
 
 **類型：** model
-**狀態：** active
+**狀態：** active（Legacy）
 **領域：** 🤖 模型
 **別名：** claude-sonnet-5-5
 **首次出現：** 2026-09-28
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-22
 
 > **Sonnet 5.6 正式發布**（2026-12-22）
@@ -51,7 +51,8 @@ Sonnet 5.5 已被 [[entities/sonnet-5-6|Sonnet 5.6]] 取代：新專案選 5.6�
 | 換過去行為會怎樣 | 四項會出錯的變更，首項是 `between_tools` 回 400；另外多擋密碼學研究與雙重用途生物。見 [[entities/sonnet-5-6#你現在拿到的是什麼]] |
 | 沒選它也會遇到它 | 用 Sonnet 5.6 時，生物與密碼分析類請求被標記會改由它作答。見 [[topics/model-comparison#現在到底是哪個模型在跑]] |
 | 模型 ID 與牌價 | `claude-sonnet-5-5`；輸入 $2／輸出 $10（每百萬 token），快取讀取 $0.10 |
-| 這頁還值得看什麼 | 官方基準表，以及 5.5 自己的 prompt 寫法；5.6 的寫法見 [[entities/sonnet-5-6#跟它怎麼說話]] |
+
+官方基準表與社群實測已搬到 [[entities/sonnet-5-5-archive]]；prompt 寫法留在本頁「跟它怎麼說話」。
 
 **2026-12-22 最新**：Anthropic 於 12-21 發布 [[entities/sonnet-5-6|Sonnet 5.6]]，與 [[entities/opus-5-6|Opus 5.6]] 同批上線，官方稱改進優於本頁模型、價格相同；完整發布內容見該頁。
 
@@ -108,52 +109,9 @@ Sonnet 5.5 原為 2026-09-28 發布的 Claude 5.5 家族第二款模型（首款
 
 ---
 
-## 這些數字是誰量的
-
-> 分數為 2026-09-28 官方發布文公布值（2026-12-26 查證）。
-
-| 官方拿來說的基準 | Sonnet 5.5 | Sonnet 5 |
-|---|---|---|
-| Terminal-Bench 4.0（agentic coding）| 70.6% | 10.3% |
-| CursorBench 4.0（agentic coding）| 55.5% | 34.1% |
-| GDPval-AA v2.1（知識工作）| 1844 | 1449 |
-
-**表下細節**
-
-- **「落後 Opus 5.5 兩分」指 GDPval-AA v2.1**：Sonnet 5.5 為 1844、Opus 5.5 為 1846（[官方發布文](https://www.anthropic.com/claude-sonnet-5-5)，2026-12-26 查證）。
-- **GDPval-AA 的量測瑕疵**：Artificial Analysis 跑的是發布前部署，結構化輸出有 bug；Anthropic 預期影響小、且只會低估分數（同上，註 3）。
-- **互動量已回升**：Hacker News 累計 853 分（HN＋HN Repo Bridge 2 個來源，2026-09-29 查核），較發布當日 46 分明顯回升，惟仍低於 Opus 5.5 發布當日的 1,674 分；同日另有路透、TechCrunch、VentureBeat、The Decoder、SiliconANGLE 等至少 7 個來源報導，媒體覆蓋廣。
-- 路透報導將此次上線與 Anthropic 上市（IPO）籌備進度並列，屬商業脈絡，見 [[topics/anthropic-business]]。
-- **社群實測稱與 Opus 5.5 難以分辨**：同一組 skills 各跑 3 次，發文者稱看不出差異（[Reddit r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/comments/1wtend0/tested_sonnet_55_vs_opus_55_with_the_same_skills/)，2026-09-29；0 留言，訊號極弱，未附具體分數）。
-- **跨家分數不進本頁**：見 [[topics/model-task-leaderboard]]。
-
-**所以呢**：對前代三項都明顯進步，對 Opus 5.5 在 GDPval-AA 幾乎打平；以上是官方發布文的數字，社群獨立複測尚未出現。
-
----
-
-## 熱度與試用價值
-
-| 項目 | 評分 |
-|------|------|
-| 社群熱度 | 🔥🔥🔥（同步 [[feature-radar]]，2026-09-29 查核；HN 互動回升至 853 分，媒體覆蓋廣）|
-| 試用價值 | 已是前代：新專案選 [[entities/sonnet-5-6\|Sonnet 5.6]]，必須關閉 thinking 的流程可續用 |
-| 最適合 | 官方稱：界定清楚的日常任務、修 bug、文件／簡報／試算表產出 |
-| 不適合 | 見 [[topics/model-comparison#快速選型表]] 下的選型細節 |
-
-> 本表跟著 [[feature-radar]] 全覽表走；最新熱度以 [[feature-radar]] 為準。
-
----
-
-## 核心功能
-
-- 1M context（沿用 Sonnet 5 規格，官方發布文未特別提及變動）
-- Claude Code v2.1.284 新增支援，API ID `claude-sonnet-5-5`
-- 官方稱對設計細節（design）敏銳，適合產出文件、簡報、試算表
-
----
-
 ## 相關議題
 
+- [[entities/sonnet-5-5-archive]] — 本頁縮短前的官方基準、社群觀感與熱度評分
 - [[entities/sonnet-5-6]] — 新代，2026-12-21 發布；Claude Code v2.1.354 起 `sonnet` 別名改指它
 - [[entities/sonnet-5]] — 前代，官方已列 Legacy，現況追蹤於此頁
 - [[entities/opus-5-5]] — 同 5.5 家族首款模型，發布於 09-22

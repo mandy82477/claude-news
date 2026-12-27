@@ -47,14 +47,14 @@
 | 頁面 | 類型 | 領域 | 狀態 | 摘要 |
 |------|------|------|------|------|
 | [[entities/sonnet-5-6]] | model | 🤖 模型 | active | Claude Sonnet 5.6：2026-12-21 與 Opus 5.6 同日發布，與前代同價；v2.1.354 起為多數方案與供應商的預設 Sonnet；**thinking 關不掉** |
-| [[entities/sonnet-5-5]] | model | 🤖 模型 | active（Legacy）| Claude Sonnet 5.5：2026-09-28 發布，牌價 $2/$10；官方已標 Legacy，預設已由 [[entities/sonnet-5-6]] 接手，該換到哪見頁首 |
+| [[entities/sonnet-5-5]] | model | 🤖 模型 | active（Legacy）| Claude Sonnet 5.5：2026-09-28 發布，牌價 $2/$10；官方已標 Legacy，預設已由 [[entities/sonnet-5-6]] 接手，該換到哪見頁首　↳ 子故事：[[entities/sonnet-5-5-archive]] |
 | [[entities/sonnet-5]] | model | 🤖 模型 | active（Legacy） | Claude Sonnet 5：曾為預設 Sonnet（v2.1.197 起），1M context，$2/$10；09-28 起由 [[entities/sonnet-5-5]] 接手預設地位　↳ 子故事：[[entities/sonnet-5-archive]] |
 | [[entities/haiku-5-5]] | model | 🤖 模型 | active | Claude Haiku 5.5：2026-10-07 發布，取代 Haiku 4.5，官方稱最便宜最快最具能力的小型模型，成本降約 75%；牌價 From $0.10/$0.50、1M context（已查實） |
 | [[entities/claude-science]] | product | 🛠️ 工具/功能 | beta | Claude Science：科學家專用桌面 app（公開 beta），可稽核 artifact、本機／HPC／雲端 VM 皆可跑；Anthropic 宣布自行開發藥物 |
 | [[entities/claude-explore]] | product | 🛠️ 工具/功能 | beta | Claude Explore：團隊與公開的 Claude artifacts 分享頁（beta，Web／Desktop），Enterprise 預設關閉、公開頁不含歐盟與英國 |
 | [[entities/claude-code]] | product | 🛠️ 工具/功能 | active | Claude Code 母頁：現在什麼沒修好、該跟哪版；已知問題、版本、功能用法各一子頁　↳ 子故事：[[entities/claude-code-archive]]、[[entities/claude-code-features]]、[[entities/claude-code-known-issues]]、[[entities/claude-code-releases]]、[[entities/claude-mods]] |
 | [[entities/opus-5-6]] | model | 🤖 模型 | active | Claude Opus 5.6：2026-12-21 發布，與 5.5 同價；v2.1.354 起為多數方案的預設 Opus；**擋區更大、預設要求 30 天資料留存** |
-| [[entities/opus-5-5]] | model | 🤖 模型 | active（Legacy）| Claude Opus 5.5：2026-09-22 發布，$4/$20；官方已標 Legacy，預設已由 [[entities/opus-5-6]] 接手（Enterprise 除外），該換到哪見頁首 |
+| [[entities/opus-5-5]] | model | 🤖 模型 | active（Legacy）| Claude Opus 5.5：2026-09-22 發布，$4/$20；官方已標 Legacy，預設已由 [[entities/opus-5-6]] 接手（Enterprise 除外），該換到哪見頁首　↳ 子故事：[[entities/opus-5-5-archive]] |
 | [[entities/opus-5]] | model | 🤖 模型 | active（Legacy） | Claude Opus 5：2026-09-22 起官方改列 Legacy 仍可用，$5/$25；預設 Opus 已由 [[entities/opus-5-5]] 接手　↳ 子故事：[[entities/opus-5-archive]] |
 | [[entities/opus-4-8]] | model | 🤖 模型 | active（Legacy） | Opus 4.8：SWE-bench Pro 69.2%、1M context；官方已列 Legacy、退役不早於 2027-05-28；現行遷移目標是 [[entities/opus-5-6]]　↳ 子故事：[[entities/opus-4-8-archive]] |
 | [[entities/opus-4-7]] | model | 🤖 模型 | active（Legacy）| Opus 4.7 發布細節、思考深度爭議、cache 問題　↳ 子故事：[[entities/opus-4-7-archive]] |
@@ -146,7 +146,7 @@
 | [[topics/community-tech-patterns]] | 🌐 社群 | ongoing | 社群做法總覽：21 類依讀者會問的問題分成 8 個子頁，每頁有目前結論與逐則證據；已收斂的方向看 [[topics/community-pattern-trends]]　↳ 子故事：[[topics/community-cost]]、[[topics/community-creative-tools]]、[[topics/community-guardrails]]、[[topics/community-integrations]]、[[topics/community-interfaces]]、[[topics/community-memory]]、[[topics/community-multi-agent]]、[[topics/community-skills]] |
 | [[topics/community-large-codebase-workflow]] | 🌐 社群 | ongoing | 🗓️ 週更 大型 codebase 規模化開發主線——每條線先給「現在的答案」，再列子問題表；每個做法的證據見 [[topics/community-tech-patterns]] |
 | [[topics/community-pattern-trends]] | 🌐 社群 | ongoing | 🗓️ 週更 社群做法收斂成的九個方向：各自怎麼走到今天、你現有設計可以回頭檢查什麼；每種做法的原始證據與成熟度見 [[topics/community-tech-patterns]] |
-| [[topics/community-tech-discussions]] | 🌐 社群 | ongoing | 社群觀念爭論盤點 9 場：4 場還在吵、5 場僵住、暫無已吵出共識；研究限制反彈是現在最熱的一場，每場標最後一則證據的日期與官方說法　↳ 子故事：[[topics/community-tech-discussions-archive]] |
+| [[topics/community-tech-discussions]] | 🌐 社群 | ongoing | 社群觀念爭論盤點 9 場：4 場還在吵、5 場僵住、暫無已吵出共識；最新一則落在「會不會依任務用途暗中放水」，每場標最後一則證據的日期與官方說法　↳ 子故事：[[topics/community-tech-discussions-archive]] |
 | [[topics/llm-wiki-pattern]] | 🌐 社群 | monitoring | Karpathy 式 LLM wiki 模式：三層＋三動作怎麼設計、外面九種公開實作各自最有辨識度的一招，以及本庫對照下來有什麼、缺什麼 |
 | [[topics/safety-china-trust-dispute]] | 🏛️ 政策/安全 | resolved | 中美 AI 工具信任對峙：代理偵測指控 → 企業禁用 → 官方後門警示 vs 07-10 否認。記到 07-11，之後見 [[topics/anthropic-government-policy]]　↳ 子故事：[[topics/safety-china-trust-dispute-archive]] |
 | [[topics/ai-agent-safety]] | 🏛️ 政策/安全 | ongoing | AI agent 安全入口：現在什麼打得到你、官方擋到哪（沙箱才是安全邊界，Auto 與 deny-list 都不是）；提示注入、注入防法與別家 agent 中招、產品漏洞與誤操作、網攻與防守方放行各一個子頁　↳ 子故事：[[topics/ai-agent-safety-archive]]、[[topics/ai-agent-safety-cyber]]、[[topics/ai-agent-safety-injection-defense]]、[[topics/ai-agent-safety-product-vulns]]、[[topics/ai-agent-safety-prompt-injection]]、[[topics/ai-eval-boundary-incidents]] |

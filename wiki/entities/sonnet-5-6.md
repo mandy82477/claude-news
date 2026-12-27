@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-22"
 status_main: "active"
 days_since_news: 5
@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 5
-inbound_links: 27
+inbound_links: 26
 attribution_count: 5
 attribution_last: "2026-12-22"
 top_source: "google-news"
@@ -33,7 +33,7 @@ Anthropic 主力模型最新世代，2026-12-21 發布，改進幅度優於 Sonn
 **領域：** 🤖 模型
 **別名：** claude-sonnet-5-6
 **首次出現：** 2026-12-22（本站收錄；官方發布日 2026-12-21）
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-22
 
 > **發布首日**（2026-12-22）
@@ -112,6 +112,7 @@ Anthropic 於 2026-12-21 發布 Sonnet 5.6，與 [[entities/opus-5-6|Opus 5.6]] 
   - thinking 以輸出 token 計費，想省費用可改用較低 effort 等級（[Claude Changelog](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on)，2026-12-21）。
 - **編輯先前的對話回合**：5.5 可用的這類請求，5.6 會回 400；對話中途改系統提示也一樣，要改用新訊息補指示（[官方提示指南](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)，2026-12-25 查證）。
 - **結構化輸出不保證符合 schema**（與 Opus 5.6 共用）：配不上時以 `schema_enforcement_failed` 結束，要補上這個分支處理（[Claude Changelog](https://claude.com/changelog/structured-outputs-v2)，2026-12-21）。
+  - 失敗的回應照樣計費；丟掉整個回應再重送（[官方排錯文件](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting#schema-enforcement-failed)，2026-12-27 查證）。
 - **thinking 摘要不再串流**（與 Opus 5.6 共用）：摘要改為整段一次送達（[Claude Changelog](https://claude.com/changelog/thinking-summaries-no-longer-stream)，2026-12-21）。後兩項的完整說明見 [[entities/opus-5-6#你現在拿到的是什麼]]。
 
 ### 不會壞、但行為變了

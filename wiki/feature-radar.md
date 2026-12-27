@@ -296,6 +296,7 @@
 
 | 日期 | 事件 | 到期後 | 你該做的決定 |
 |------|------|--------|------|
+| **2027-01-04** | 雲端 session 停止支援只用 DSA 或原版 Diffie-Hellman 的伺服器（官方 CHANGELOG v2.1.353，2026-12-27 查證） | 連到這類伺服器會中斷（官方寫「01-04 當天或之後」） | 期限前更新伺服器的演算法 |
 | **2027-01-05** | `/advisor` 棄用並開始關閉（[官方 Changelog](https://claude.com/changelog/claude-code-advisor-turns-off-by-default)，2026-12-23 查證確切日期；經 Anthropic 自家 API／App 使用時 CLI、Desktop 同步切換） | advisor 關閉，不再由第二模型給建議 | 改用 `/model` 選單一強模型；確需續用者設 `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1`（需 v2.1.353+） |
 | 2027-01（官方未給確切日） | 舊版 QuickBooks connector 停用（[官方公告](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)，2026-12-11） | 舊 connector 無法再用 | 用 QuickBooks 記帳的人改切新版 Intuit QuickBooks 外掛，細節見 [[topics/anthropic-partnerships-compute]] |
 | **2027-02-16** | auto mode 改僅接受伺服器端安全檢查，用戶端檢查停止運作（[官方公告](https://claude.com/changelog/auto-mode-changes-february-16)，2026-12-18） | 未更新者 auto mode 功能可能受影響 | 升級 Claude Code ≥2.1.345、Claude Desktop ≥19.9903.1；自架 LLM gateway／proxy 的人需先向官方確認相容 |
@@ -314,9 +315,9 @@
 
 ## ⚠️ 升級前要知道的預設值與破壞性變更
 
-找到你現在裝的版本，**它上面的每一列都會落在你身上**。**本表的依據是官方 changelog，不是本庫的報導覆蓋率（核對到 v2.1.352，2026-12-19）**：v2.1.330 以前是逐版核對（2026-11-22）；v2.1.331–v2.1.352 是 stable 由 2.1.332 升到 2.1.352 那次的核對結果，不是逐版掃描；**v2.1.353 之後尚未核對**；v2.1.289–v2.1.294、v2.1.296–v2.1.299、v2.1.301、v2.1.303 也尚未逐版核對。2.1.213／230／242／249／250／315／320 是官方未發行的跳號，不是缺漏。v2.1.262–v2.1.269 期間官方 changelog 無新增破壞性變更或預設值改變（v2.1.267 進一步限縮任務追蹤工具 Task/TodoWrite 的可用模型範圍，屬既有 v2.1.233 列限制的延伸，不另立新列）。
+找到你現在裝的版本，**它上面的每一列都會落在你身上**。**本表的依據是官方 changelog，不是本庫的報導覆蓋率（核對到 v2.1.358，2026-12-27）**：v2.1.330 以前是逐版核對（2026-11-22）；v2.1.331–v2.1.352 是 stable 由 2.1.332 升到 2.1.352 那次的核對結果，不是逐版掃描；v2.1.353–v2.1.358 為 2026-12-27 逐版核對（2.1.355–357 只有 bug 修復）；v2.1.289–v2.1.294、v2.1.296–v2.1.299、v2.1.301、v2.1.303 也尚未逐版核對。2.1.213／230／242／249／250／315／320 是官方未發行的跳號，不是缺漏。v2.1.262–v2.1.269 期間官方 changelog 無新增破壞性變更或預設值改變（v2.1.267 進一步限縮任務追蹤工具 Task/TodoWrite 的可用模型範圍，屬既有 v2.1.233 列限制的延伸，不另立新列）。
 
-%% 2026-12-22 補核 v2.1.331–v2.1.352：只用 [[entities/claude-code-releases]]「現在該跟哪條」（2026-12-19 查證）與本頁既有條目的事實，未重抓官方 changelog；新增 348／347／340 三列，守 12 列上限移出 316／314／311（事實已在 releases 版本表與表格細節）。v2.1.353 起待下次逐版核對，核對後把上句「核對到」版號與日期一起改（`scripts/check_feature_radar.py` 看守：未核對的版本發布逾 14 天即紅）。 %%
+%% 2026-12-22 補核 v2.1.331–v2.1.352：只用 [[entities/claude-code-releases]]「現在該跟哪條」（2026-12-19 查證）與本頁既有條目的事實，未重抓官方 changelog；新增 348／347／340 三列，守 12 列上限移出 316／314／311（事實已在 releases 版本表與表格細節）。2026-12-27 補核 v2.1.353–358（官方 CHANGELOG），新增 354／353 兩列，守 12 列上限移出 319／318（事實已在 releases 版本表）；下次核對後把上句「核對到」版號與日期一起改（`scripts/check_feature_radar.py` 看守：未核對的版本發布逾 14 天即紅）。 %%
 
 %% 2026-11-21 週度整理：本表由 22 列裁到 12 列（破壞性變更 8 列全留，預設值改變留 321／302／283／280 四列）；移出 317／312／307／304／300／295／285／284／261／260，事實已搬進 [[entities/claude-code-releases]]（307、260 補新列，其餘列於表格細節）。 %%
 
@@ -324,6 +325,8 @@
 
 | 你若停在這一版之前 | 升上去會遇到 | 型態 | 你要做的事 |
 |---|---|---|---|
+| v2.1.354 | 預設 Opus／Sonnet 改 5.6，effort 回到 medium；Vertex／Bedrock 沒配額會失敗；thinking 設 `disabled`／`between_tools` 時 Sonnet 5.6 報錯 | 破壞性變更 | 要留 5.5 設 `ANTHROPIC_DEFAULT_OPUS_MODEL`／`ANTHROPIC_DEFAULT_SONNET_MODEL`；用 `/effort`、`/autocompact` 重設；拿掉 thinking 設定 |
+| v2.1.353 | 自訂 gateway 用 `ANTHROPIC_AUTH_TOKEN` 時不再帶 `x-api-key`；`mcp_tool` hook 斷線時改擋下；self-hosted runner 的 git 讀取限制加嚴 | 破壞性變更 | proxy 回 401 就設 `ANTHROPIC_API_KEY` 或 `apiKeyHelper`；要放行設 `"onFailure": "continue"`；`git update-index --no-split-index` |
 | v2.1.348 | 自動記憶的 `MEMORY.md` 不再以「必須逐字遵守的指令」呈現給 Claude | 破壞性變更 | 一定要遵守的規則搬回 `CLAUDE.md` |
 | v2.1.347 | 設了 `CLAUDE_CONFIG_DIR` 就不再載入 `~/.claude` 指令檔；`Bash(rm *)` 類允許規則不再涵蓋經 `xargs` 執行的同一指令；TLS 拒絕未標記為憑證頒發機構的根／中繼憑證 | 破壞性變更 | 該目錄 `CLAUDE.md` 加一行 `@~/.claude/CLAUDE.md`；無人值守腳本補 `xargs` 的允許規則；自簽內網憑證重簽 |
 | v2.1.340 | self-hosted runner 的 session 改依 `managed-settings.json` 走自己的雲端帳單；accept edits 模式下每次 `mv` 都先問 | 破壞性變更 | 升級前清掉不想沿用的雲端供應商與登入設定；headless／排程跑 `mv` 補 `Bash(mv *)` |
@@ -334,8 +337,6 @@
 | v2.1.325 | 沙箱內 Bash 改走一般權限流程、不再自動放行；排程與 `/loop` 遇宣告 `allowed-tools` 的 skill 改先問；`pluginDigests` 失效 | 破壞性變更 | 要免詢問設 `sandbox.autoAllowBashIfSandboxed: true`；排程用的 skill 在 allow 加 `Skill(名稱)` |
 | v2.1.323 | 移除 `subagentStatusLine`（使用者回報 2.1.326 起恢復並提示棄用）；移除 v1 MCP client；只設 `ALL_PROXY` 時抓不到組織設定 | 破壞性變更 | 補設 `HTTPS_PROXY`；未知模型 ID 的 context 假設改 1M，要 200K 設 `CLAUDE_CODE_DISABLE_1M_CONTEXT=1` |
 | v2.1.321 | Fable 5.2 成為預設 Fable 模型（1M context、$8／$40）；2.1.322 起存過的 Fable 5.1 選擇也自動改指 5.2 | 預設值改變 | `/model` 確認實際套用的模型；額度敏感或依賴 Fable 5.1 既有行為的排程任務先確認 |
-| v2.1.319 | auto mode 在遙測或功能旗標關閉時（含透過 LLM gateway 使用）：伺服器無法檢查的呼叫一律詢問或拒絕，不再退回內建傳統分類方式，無遷移期 | 破壞性變更 | 用 LLM gateway 或關閉遙測跑 Claude Code 的團隊，升級後遇到被詢問或拒絕的呼叫是預期行為，不是故障 |
-| v2.1.318 | 復原 2.1.288 的修正，恢復對話不再保留先前 thinking；新建 managed agent 預設給 auto 權限政策 | 破壞性變更 | 依賴恢復對話仍保留 thinking 行為的人會發現已失效；新建代理人要自行確認權限模式 |
 
 **與版本無關、已經生效的一件**：8/14 起 auto 已是 Pro／Max／Team 的預設權限模式，不論你裝哪一版都已套用。靠手動確認做安全把關的人，到 `/permissions` 的 Auto 分頁看一次。
 

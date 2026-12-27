@@ -1,7 +1,7 @@
 {
-  "count": 298,
-  "updated": "2026-12-26",
-  "note": "5c 清零制查證結案：71 筆逾期全數處置（查實 14／確認官方未載 49／失效移除 3／保留 ❓ 待本機核對 3／誤判改措辭 2），查實與失效移除的筆依四選一移除整個懸置標記",
+  "count": 296,
+  "updated": "2026-12-27",
+  "note": "5c 2026-12-27 本機 /weekly：學習模式、Alpöge 兩筆、Jerusalem Post 查實結案；週度回顧功能記者以官方 changelog＋排錯文件結案 Structured Outputs；同輪記者新增待查證抵銷後淨 -2",
   "fingerprints": [
     {
       "key": "entities/andrej-karpathy::2026-12-23::deleted、parted ways",
@@ -124,16 +124,8 @@
       "label": "entities/claude-code-known-issues（標 2026-12-19｜查 76727、共用工作樹）"
     },
     {
-      "key": "entities/claude-code::2026-12-23::schema_enforcement_failed、structured outputs",
-      "label": "entities/claude-code（標 2026-12-23｜查 schema_enforcement_failed、Structured Outputs）"
-    },
-    {
       "key": "entities/claude-code::2026-12-13::統一介面、testingcatalog",
       "label": "entities/claude-code（標 2026-12-13｜查 統一介面、TestingCatalog）"
-    },
-    {
-      "key": "entities/claude-code::2026-12-13::學習模式、howl.link",
-      "label": "entities/claude-code（標 2026-12-13｜查 學習模式、Howl.Link）"
     },
     {
       "key": "entities/claude-code::2026-09-08::ios app、設定區塊",
@@ -644,8 +636,8 @@
       "label": "topics/anthropic-government-policy（標 2026-10-13｜查 en banc、MLex、Law360）"
     },
     {
-      "key": "topics/anthropic-government-policy::2026-12-13::jerusalem post、massacre threat",
-      "label": "topics/anthropic-government-policy（標 2026-12-13｜查 Jerusalem Post、massacre threat）"
+      "key": "topics/anthropic-government-policy::2026-12-13::salinas、massacre threat",
+      "label": "topics/anthropic-government-policy（標 2026-12-13｜查 Salinas、massacre threat）"
     },
     {
       "key": "topics/anthropic-government-policy::2026-12-03::the decoder、tactical unit",
@@ -696,16 +688,8 @@
       "label": "topics/claude-research-results（標 2026-12-22｜查 Claude Conjectures、cell biology）"
     },
     {
-      "key": "topics/claude-research-results::2026-12-15::sutherland、alpoge-anon-claude",
-      "label": "topics/claude-research-results（標 2026-12-15｜查 Sutherland、alpoge-anon-claude）"
-    },
-    {
       "key": "topics/claude-research-results::2026-12-20::[[entities/levent-alpoge]]、proofsandprompts、apologizes",
       "label": "topics/claude-research-results（標 2026-12-20｜查 [[entities/levent-alpoge]]、proofsandprompts、apologizes）"
-    },
-    {
-      "key": "topics/claude-research-results::2026-12-13::alpöge、proof claims",
-      "label": "topics/claude-research-results（標 2026-12-13｜查 Alpöge、proof claims）"
     },
     {
       "key": "topics/claude-research-results::2026-11-26::grh-lean、lsernau",
@@ -728,6 +712,10 @@
       "label": "topics/claude-research-results（標 2026-09-16｜查 complicated curve、Scientific American）"
     },
     {
+      "key": "topics/claude-research-use-restrictions::2026-12-27::fang wu、protein sequences",
+      "label": "topics/claude-research-use-restrictions（標 2026-12-27｜查 Fang Wu、protein sequences）"
+    },
+    {
       "key": "topics/claude-research-use-restrictions::2026-12-19::expanding our safeguards、pretraining research",
       "label": "topics/claude-research-use-restrictions（標 2026-12-19｜查 Expanding our safeguards、pretraining research）"
     },
@@ -746,6 +734,10 @@
     {
       "key": "topics/claude-research-use-restrictions::2026-12-24::casrai、96 題",
       "label": "topics/claude-research-use-restrictions（標 2026-12-24｜查 CASRAI、96 題）"
+    },
+    {
+      "key": "topics/claude-research-use-restrictions::2026-12-27::deepseek、self-pentest",
+      "label": "topics/claude-research-use-restrictions（標 2026-12-27｜查 DeepSeek、self-pentest）"
     },
     {
       "key": "topics/claude-research-use-restrictions::2026-12-24::tell hn、cybersecurity safeguards",

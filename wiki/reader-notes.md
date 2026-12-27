@@ -15,7 +15,7 @@
 
 ---
 
-- [⏳] 2026-12-20｜🔍 興趣主題｜**W52 週報選題線索：W51 出刊後才補到的討論**——主編 12-20 補掃時發現，日報抓料一直漏掉標題只寫「Claude」的 Hacker News 討論（當天已修）。三條線索，內容都已進 wiki：(a) **被 Claude 寫的長文淹沒**：〈I don't want your Claude output〉1,905 分，見 [[topics/community-tech-discussions]]；(b) **Claude 的單價沒輸，輸在用量**：〈Don't pay Claude API rates〉、Artificial Analysis 量到 GPT-6.3 Astra 每任務成本約為 Fable 5.2 的四分之一、停頓重建快取的帳單，見 [[topics/competitor-landscape]]、[[entities/pricing]]；(c) **Vite 漏洞偷 Claude Code 憑證**：W51 只寫「查安全公告」，修補版本與處置見 [[topics/ai-agent-safety-product-vulns]]。
+- [✅] 2026-12-20｜🔍 興趣主題｜**W52 週報選題線索：W51 出刊後才補到的討論**——主編 12-20 補掃時發現，日報抓料一直漏掉標題只寫「Claude」的 Hacker News 討論（當天已修）。三條線索，內容都已進 wiki：(a) **被 Claude 寫的長文淹沒**：〈I don't want your Claude output〉1,905 分，見 [[topics/community-tech-discussions]]；(b) **Claude 的單價沒輸，輸在用量**：〈Don't pay Claude API rates〉、Artificial Analysis 量到 GPT-6.3 Astra 每任務成本約為 Fable 5.2 的四分之一、停頓重建快取的帳單，見 [[topics/competitor-landscape]]、[[entities/pricing]]；(c) **Vite 漏洞偷 Claude Code 憑證**：W51 只寫「查安全公告」，修補版本與處置見 [[topics/ai-agent-safety-product-vulns]]。 → 2026-12-27 W52 週報已消費：(c) Vite 進「本週要動的事」第一條；(a)(b) 本週沒有新進展、選題權在記者，未入週報，內容留在所指頁面。
 
 - [✅] 2026-12-13｜🔍 興趣主題｜**W51 週報選題候選：背景個人 agent（Claude Duet vs Meta Muse）與 GPT-6.3 Astra**——使用者原話「本周感覺MUSE DUET GROK討論熱度很高」。12-13 當場查：Hacker News 上 Muse Ember 1.1（12-08）57 分、Duet 5 分、Grok 4.8 截至 12-10 未見發布；同週 GPT-6.3 Astra（12-11）1,731 分，另一篇 513 分稱它只差 Fable 5.2 一分、每任務成本約四分之一（未核對原文）。W50 出刊早於 12-12 日報，沒寫到 Astra，W51 的 7 日窗可能也漏掉它，所以記在這裡。查證起點：Duet 用量與 Claude Code 共用額度，見 [[entities/claude-duet]]。 **處置（2026-12-20，W51）**：已列入 W51 頭條候選並排，落選——Duet 已是 W50 頭條，本週社群線只有兩則 1～3 分的弱訊號，Astra 沒有新的查核；頭條改選本週最熱的預訓練研究封鎖。`entities/claude-duet` 已依官方 12-10 公告更正平台（含 Mac）與不開放地區、補上 Team 12-17 預設開啟。Duet 對 Muse 的比較庫內仍缺，之後有可核對的實測再開。
 

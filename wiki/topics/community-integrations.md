@@ -3,7 +3,7 @@ page: "topics/community-integrations"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-23"
 status_main: "ongoing"
 days_since_news: 4
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-15
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-23
 
-> **unrefuse：模型拒絕回應時，自動換到別的模型或工具續跑**（2026-12-23）
-> 12 月 22 日的外掛，支援 Pi、Claude Code 與 OpenCode；Hacker News 79 分（3 個來源）；切換後任務與 context 能不能接得上，還沒有報導。
+> **unrefuse：模型拒絕回應時，讓你挑別的模型重跑**（2026-12-23）
+> 12 月 22 日的外掛，支援 Pi、Claude Code 與 OpenCode；Claude Code 版只能把請求送給外部供應商。Hacker News 79 分（3 個來源）。
 
 %% 維運備忘 2026-12-23：收錄門檻：只留有量過的數字、有別人的使用回饋，或寫得出不裝工具也能照做的機制的做法；只有 GitHub 星數的不留。auto-ontology-mcp、mcp-server-solidworks 等七則原文移到 [[topics/community-tech-patterns-archive#2026-12]]。callout 日期寫 12-23 而非事件日 12-22：本頁是創作工具頁的母頁，日期不得早於子頁最後新聞更新。 %%
 
@@ -51,7 +51,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **整合面一直往外擴**：從程式碼工具鏈擴到手機與實體機器人（創作工具見 [[topics/community-creative-tools]]），大廠官方 plugin 與單一作者 MCP server 並存；後者仍沒有人篩過、少見使用回報。
 - **工具說明會互相搶優先權**：12-17 實測 120 次，三個 MCP 伺服器都寫「先查我」時兩款 agent 全部照查，沒寫的那個一次都沒被查（單一作者）。
-- **拒答後自動換手**：12-22 unrefuse 在遇到拒絕回應時自動切到別的模型或 harness；單一專案，沒有使用回報，起因見 [[topics/community-tech-discussions#現在吵到哪]]。
+- **拒答後換模型重跑**：12-22 unrefuse 偵測到拒絕後讓你選別的模型重跑（`UNREFUSE_AUTO=1` 可自動，[README](https://github.com/day50-dev/unrefuse#readme)，2026-12-27 查證）；單一專案，沒有使用回報，起因見 [[topics/community-tech-discussions#現在吵到哪]]。
 - **MCP 長 session 穩健化**：心跳、重試、快照三種防護的最後一則做法是 2026-08-14，之後 2026-11-17 出現一份診斷面的排查清單（schema token 膨脹、8MB 回應砍掉 stdio 伺服器、工具順序變動洗掉 prompt cache），仍是單篇 dev.to 整理，防護本身還沒有新的實測。
 - **你的選項：** 先查 tools 頁有沒有對應症狀的首選；裝單一作者的 MCP server 前，先確認它會載入多少工具定義進 context、工具說明有沒有要求搶先呼叫。
 
@@ -63,12 +63,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-12
 
-#### day50-dev/unrefuse：Pi、Claude Code 與 OpenCode 外掛，遇到拒絕回應時自動切換至其他模型或 harness（2026-12-22）
+#### day50-dev/unrefuse：Pi、Claude Code 與 OpenCode 外掛，偵測到拒絕回應時讓你選別的模型重跑（2026-12-22）
 
 - **主線：** —
-- **核心模式：** 外掛讓 Pi、Claude Code 與 OpenCode 在遇到模型拒絕回應（guardrail 誤殺、refusal）時，自動切換到其他模型或 harness 續跑，不中斷任務；Hacker News 79 分（3 個來源）。
-- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「依拒絕事件觸發跨工具切換」的取向——既有做法多接外部服務或資料來源，本則是在三個 coding agent harness 之間依「被拒絕」這個事件自動轉移任務。
-- **可信度註記：** Hacker News 79 分、3 個來源，具名作者第一手發布；討論串有留言稱「拒絕本身才是最好的結果，最壞的是默默把程式碼寫爛」，呼應安全防護誤殺引發的不滿（[[topics/community-tech-discussions]]）；切換後任務與 context 連續性如何維持未見報導（細節未載）。
+- **核心模式：** 偵測到拒絕回應後讓你選別的模型重跑（設 `UNREFUSE_AUTO=1` 可自動）；pi、opencode 換成你已有的其他模型。Hacker News 79 分（3 個來源）。
+- **Claude Code 版限制：** 官方 Opus 5.6→5.5 備援也被拒（或你不接受）才跳提示，之後只能用 `/elsewhere` 送給外部供應商（需另設 API key），對方不帶工具回答（[README](https://github.com/day50-dev/unrefuse#readme)，2026-12-27 查證）。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「依拒絕事件觸發換模型」的取向——既有做法多接外部服務或資料來源，本則是在三個 coding agent harness 裡依「被拒絕」這個事件換一個模型重跑。
+- **可信度註記：** Hacker News 79 分、3 個來源，具名作者第一手發布；討論串有留言稱「拒絕本身才是最好的結果，最壞的是默默把程式碼寫爛」，呼應安全防護誤殺引發的不滿（[[topics/community-tech-discussions]]）；README 稱 pi、opencode 換模型時會移除該次拒絕、重送 context（一次未快取費用）；尚無使用者回報接續效果。
 - **來源：** Hacker News（3 個來源）；[GitHub](https://github.com/day50-dev/unrefuse)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
 

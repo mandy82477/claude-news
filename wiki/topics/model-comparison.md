@@ -3,7 +3,7 @@ page: "topics/model-comparison"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 5
@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-22
 
 > **Opus 5.6／Sonnet 5.6 發布**（2026-12-22）
@@ -229,8 +229,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 升 Opus 5.6：零資料保留帳號回錯誤 | 預設要求保留資料 30 天；不符資格的零資料保留帳號，API 請求回 400，直連與雲端供應商皆然 | [Claude Changelog](https://claude.com/changelog/claude-opus-5-6-data-retention)（2026-12-21） | 升級前先確認資格；見 [[entities/opus-5-6#你現在拿到的是什麼]] |
 | 升 Sonnet 5.6：thinking 關不掉 | `thinking.type` 設 `between_tools` 回 400，須改 `adaptive`；thinking 以輸出 token 計費 | [Claude Changelog](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on)（2026-12-21） | 想省費用改用較低 effort；見 [[entities/sonnet-5-6#你現在拿到的是什麼]] |
 | 升 Sonnet 5.6：編輯先前回合回錯誤 | 5.5 可用的這類請求回 400；對話中途改系統提示也一樣 | [官方提示指南](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)（2026-12-25 查證） | 改用新訊息補指示；見 [[entities/sonnet-5-6#跟它怎麼說話]] |
-| 升 5.6 兩款：結構化輸出不保證符合 schema | 配不上時以 `schema_enforcement_failed` 結束；Bedrock 暫時改回 400 | [Claude Changelog](https://claude.com/changelog/structured-outputs-v2)（2026-12-21） | 補上這個分支處理 |
+| 升 5.6 兩款：結構化輸出不保證符合 schema | 配不上時以 `schema_enforcement_failed` 結束，照樣計費；Bedrock 暫時改回 400 | [Claude Changelog](https://claude.com/changelog/structured-outputs-v2)（2026-12-21）、[官方排錯文件](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting#schema-enforcement-failed)（2026-12-27 查證） | 丟掉整個回應再重送，補上這個分支 |
 | 升 5.6 兩款：thinking 摘要不再串流 | 整段一次送達，正文照常串流；舊模型不受影響 | [Claude Changelog](https://claude.com/changelog/thinking-summaries-no-longer-stream)（2026-12-21） | 靠它顯示進度的介面改顯示串流 token 計數（beta） |
+| 用 Opus 5.6 處理研究資料：可能靜默刪改 | 一則投訴稱它沒告知就刪掉完整蛋白質序列；Anthropic 員工稱過度謹慎尚未修好 | [Simon Willison 轉引](https://simonwillison.net/2026/Dec/26/sholto-douglas/)（2026-12-26） | 比對輸入與輸出的完整性；見 [[entities/opus-5-6#過度謹慎：症狀與怎麼處理]] |
 | Fable 5.1 升 5.2 | 四項破壞性變更，首項是改過 `system`／`tools` 後送回 thinking block 回 400 | 官方遷移指南（2026-11-14 查證） | 逐項見 [[entities/fable-5#你現在拿到的是什麼]] |
 | 從 Sonnet 4.6 或更早遷移 | 新 tokenizer 約多 30% token，牌價相同花費不同 | 官方定價頁（2026-08-29 查證） | 見 [[#換代的實付成本：牌價相同不等於花費相同]]，遷移前用 `count_tokens` 量 |
 | Sonnet 4.6 退役 | API 最早 2027-02-17 退役；chat／Cowork 選單已於 2026-12-08 下架 | 官方棄用頁（2026-12-12 查證） | 舊對話與排程任務要手動改選模型 |

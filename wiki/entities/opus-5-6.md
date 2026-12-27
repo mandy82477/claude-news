@@ -4,7 +4,7 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-26"
 status_main: "active"
 days_since_news: 1
@@ -12,7 +12,7 @@ parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 1
-inbound_links: 43
+inbound_links: 46
 attribution_count: 12
 attribution_last: "2026-12-26"
 top_source: "claude-changelog"
@@ -33,11 +33,11 @@ Anthropic 次旗艦模型最新世代，2026-12-21 發布，改進幅度優於 O
 **領域：** 🤖 模型
 **別名：** claude-opus-5-6
 **首次出現：** 2026-12-22（本站收錄；官方發布日 2026-12-21）
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-26
 
 > **護欄過度觸發拖累生產力（官方員工證實）**（2026-12-26）
-> Anthropic 員工 Sholto Douglas 稱 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素，尚未修復；案例見 [[topics/claude-research-use-restrictions]]。
+> Anthropic 員工 Sholto Douglas 稱 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素，尚未修復；症狀與處理法見 [[entities/opus-5-6#過度謹慎：症狀與怎麼處理]]。
 
 ---
 
@@ -116,6 +116,7 @@ Anthropic 於 2026-12-21 發布 Opus 5.6 與 [[entities/sonnet-5-6|Sonnet 5.6]]�
   - 有 ZDR 合規需求的人，升級前必須先確認資格（[Claude Changelog](https://claude.com/changelog/claude-opus-5-6-data-retention)，2026-12-21；官方模型頁，2026-12-23 查證）。
 - **結構化輸出（Structured Outputs v2）**：API 不再保證回應符合你的 schema，JSON 輸出與嚴格工具呼叫都受影響；配不上時以新的 stop reason `schema_enforcement_failed` 結束。
   - Amazon Bedrock 上暫時改回 400 錯誤；用結構化輸出的應用升級前要補上這個分支處理（[Claude Changelog](https://claude.com/changelog/structured-outputs-v2)，2026-12-21）。
+  - **失敗的回應照樣計費**：丟掉整個回應、不要執行裡面的工具呼叫，再重送（[官方排錯文件](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting#schema-enforcement-failed)，2026-12-27 查證）。
 - **thinking 摘要不再串流**：摘要改為整段一次送達，正文仍照常串流；原本靠串流 thinking 顯示進度的應用，可改顯示串流中的 token 計數（beta）。
   - 舊模型不受影響（[Claude Changelog](https://claude.com/changelog/thinking-summaries-no-longer-stream)，2026-12-21）。
 
@@ -137,6 +138,17 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 上市首日有使用者回報，未開 Defense Access 前被拒絕稽核自己網站的 XSS（HN 619 分｜使用者回報｜2026-12-22）。另有一篇技術文整理它拒絕「寫一個 tokenizer」的案例（[dev.to](https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe)｜單一作者｜2026-12-23）。
 
 哪些正當工作會被擋、被擋了怎麼辦、怎麼申請放寬，全站只寫在 [[topics/claude-research-use-restrictions]]；防護機制本身見 [[topics/ai-agent-safety]]。
+
+### 過度謹慎：症狀與怎麼處理
+
+症狀有兩種，偵測方法不同。哪些工作會被擋、怎麼申請放寬見 [[topics/claude-research-use-restrictions]]。
+
+- **明著拒答或換模型**：看得出來。Claude Code 與 claude.ai 會通知換了模型，API 回 `stop_reason: "refusal"`，見 [[#什麼時候作答的不是它]]。
+- **不拒答、但靜默刪改**：研究者 Fang Wu 投訴 Opus 5.6 從蛋白質突變 SFT 訓練資料中「silently removed full protein sequences」（[Simon Willison 轉引](https://simonwillison.net/2026/Dec/26/sholto-douglas/)，2026-12-26）。
+  - 投訴沒有提到任何拒答或通知。（推論）只檢查 `stop_reason` 抓不到，要自己比對輸入與輸出：筆數、每筆長度、完整序列是否還在。
+- **定期清掉它自己生成的規則**：Anthropic 員工 Sholto Douglas 的建議；並要它檢查有沒有過度遵守你隨口提過的某個限制（[同上](https://simonwillison.net/2026/Dec/26/sholto-douglas/)）。
+- **常為小事停下來問**：在系統提示寫明何時繼續、何時才問，見 [[#跟它怎麼說話]]。
+- **修好了沒**：沒有。Douglas 稱有進展、尚未解決（[同上](https://simonwillison.net/2026/Dec/26/sholto-douglas/)）。
 
 ---
 
@@ -168,7 +180,7 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 
 ## 爭議
 
-- 🔴 **護欄過度觸發拖累內部生產力（官方員工證實，未修復）**：Anthropic 員工 Sholto Douglas 稱 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素（[simonwillison.net](https://simonwillison.net/2026/Dec/26/sholto-douglas/)，2026-12-26）。案例見 [[topics/claude-research-use-restrictions]]。
+- 🔴 **護欄過度觸發拖累內部生產力（官方員工證實，未修復）**：Anthropic 員工 Sholto Douglas 稱 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素（[simonwillison.net](https://simonwillison.net/2026/Dec/26/sholto-douglas/)，2026-12-26）。案例與處理法見 [[#過度謹慎：症狀與怎麼處理]]。
 - ⚠️ **比前代更居高臨下（有爭論，官方無結論）**：獨立開發者沿用先前「最高高在上模型」Elo 排名方法複測，Opus 5.6 分數高於 Opus 5.5，顯示更居高臨下；非官方量表，單一作者方法（[micjm.com](https://micjm.com/blog/opus-5.6-most-condescending/)，2026-12-23）。
 
 ---
@@ -219,13 +231,13 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 | 日期 | 事件 |
 |------|------|
 | 2026-12-26 | Anthropic 員工證實 Opus 5.6 護欄過度觸發拖累內部生產力，尚未修復 |
-| 2026-12-24 | 獨立 Elo 排名稱 Opus 5.6 比前代更居高臨下 |
+| 2026-12-23 | 獨立 Elo 排名稱 Opus 5.6 比前代更居高臨下 |
 | 2026-12-21 | 正式發布，Opus 5.6／Sonnet 5.6 同日上線；資料保留預設等四項變更、價格與前代相同、新系統卡與更嚴格安全防護 |
 
 **歷史記錄細節**
 
 - **2026-12-26**：Anthropic 員工 Sholto Douglas 證實 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素，尚未修復；建議定期清掉模型自己生成的規則（[simonwillison.net](https://simonwillison.net/2026/Dec/26/sholto-douglas/)，2026-12-26）。
-- **2026-12-24**：獨立開發者複測「最高高在上模型」Elo 排名，Opus 5.6 分數高於前代 Opus 5.5（[micjm.com](https://micjm.com/blog/opus-5.6-most-condescending/)，HN 481 分｜2 個來源｜2026-12-23）。
+- **2026-12-23**：獨立開發者複測「最高高在上模型」Elo 排名，Opus 5.6 分數高於前代 Opus 5.5（[micjm.com](https://micjm.com/blog/opus-5.6-most-condescending/)，HN 481 分｜2 個來源｜2026-12-23）。
 - **2026-12-21**：Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，稱可長時間少監督處理複雜工作；同日附資料保留預設與三項 API 行為變更，見「你現在拿到的是什麼」（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）。
   - Simon Willison 確認價格與前代相同、能力升級，假期訂閱戶獲 2 倍用量與一次免費配額重置（[simonwillison.net](https://simonwillison.net/2026/Dec/21/claude-5-6/)，2026-12-22）。
   - Artificial Analysis 稱 Opus 5.6 登上 Intelligence Index 第一名（第三方測試），跨家數字見 [[topics/model-task-leaderboard]]；Reuters 稱同步收緊安全防護，見 [[topics/ai-agent-safety]]。HN 本體討論 1,184 分（[Hacker News](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）。

@@ -11223,3 +11223,62 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 安全政策記者判定：「If using Opus 5.6, check your projects and skills with a different provider」（HN/Reddit 589 分）屬社群論述與預防性警告，無具名事件、PoC 或官方確認，不符安全政策各頁「可查證具體事件」入口判準，未寫入安全政策頁面，改由社群記者從熱度角度收錄
 - 分類複核：排除 11 則（1 則行銷／代付服務推廣頁、1 則通用職涯討論串、2 則與 Claude/Anthropic 無關的通用技術文章、6 則 Show HN 周邊工具因互動分數 1–3 分同時低於「中」「低」兩檔門檻，1 則摘要僅存殼層但依標題與 URL 判類後仍不足），複核記者確認全數維持排除；其中 4 則（Rex-agent／Jig Screen／Hench／Video Skills）今日在日報 ⭐ 以「同日 4 款 Claude Code 周邊工具亮相」聚合訊號方式收錄，但個別分數未達 wiki 收錄門檻
 - market 判讀：本日無訊號（檢視 11 則不重複條目，最接近門檻者為「Resets disappeared」計費顯示問題，但官方未定性成因、缺具體數字，未達營收品質訊號門檻，不開新則；四子頁里程碑探針今日無命中）
+
+## 2026-12-26 Lint
+
+> 本機 2026-12-27 `/weekly` 據 `### 2026-12-26 Lint 檢查點 1`、`檢查點 2` 與 `src/logs/task_scheduler.log` 12-26 04:06 的完成行補寫；雲端這輪 lint 已跑完並推上（commit `fcb7047f8`），只有步驟 8 這筆紀錄被雲端 auto mode 擋下沒寫入。各欄詳情見兩個檢查點，這裡不重抄。
+
+- 修正矛盾、補連結、狀態更新、resolved 收尾、新增 entities、呈現品質、入口層健檢、待查證回訪、蒸餾候選（3h）：見檢查點 1
+- 規則檔健檢（C 段 6a–6l）：檢查點 2 之後才跑，逐項明細沒有留下紀錄；完成行只記下「6l 讀者語言基線 2 頁→0」
+- 月度蒸餾：非本月首次 lint（本月首次為 2026-12-05），跳過
+- 品質指標（6g）：沒有留下紀錄
+- 跨家榜單週更（5b）：雲端 egress 未開，跳過 → 本機 12-27 已補（見 `## 2026-12-27 本機 /weekly（W52）`）
+- 逾期待查證清算（5c）、5d–5o：見檢查點 2
+- 讀者模擬、質疑代打（7b）、渲染層驗收：沒有留下紀錄
+- lint 自我遵守率：6/6（檢查點 1）
+- 行為層抽驗：第 30 項，如實（檢查點 1）
+- overview.md：已更新（檢查點 1）
+- 收尾：測試綠（1842 案例）／gate 放行（修復迴圈 2 輪）／build 成功（171 wiki 頁）／push 1 次（`afa4111b5`）
+- 漏抓帳：沒有留下紀錄
+- 主編判定：見兩個檢查點
+- 本機承接：10 項，見檢查點 1、2 的「本機承接」；本機 12-27 的處置記在 `## 2026-12-27 本機 /weekly（W52）`
+
+## 2026-12-27 週度延伸回顧
+
+- 延伸：
+  - 人物｜`entities/levent-alpoge`：日期 12-08／13 更正為 12-07／12，補 12-07 起點、MIT 覆核 41 條全過與兩個來源（模型記者 5c 查證轉知）
+  - 社群｜`topics/community-integrations`、`community-tech-tools`：unrefuse 誤寫為「自動切換模型或 harness 續跑」，依 README 更正為「讓你挑模型重跑；在 Claude Code 只能 `/elsewhere` 送外部供應商、不帶工具」；`community-tech-discussions`「暗中放水」列併入 12-26 複查警告（標明是警告非量測），index 鉤子同步
+  - 模型｜`topics/other-models` unrefuse 同上更正；`entities/opus-5-6` 新增「過度謹慎：症狀與怎麼處理」；結構化輸出失敗照樣計費（官方排錯文件）寫入 opus-5-6、sonnet-5-6、model-comparison；`opus-5-5`、`sonnet-5-5` 狀態改 `active（Legacy）` 並縮短，舊內容搬至新建 `opus-5-5-archive`、`sonnet-5-5-archive`（index 補子故事投影）；居高臨下排名日期 12-24→12-23
+  - 商業｜`entities/pricing-incidents`、`pricing`：#120099 原寫「重置時間欄位消失」有誤，更正為「已存重置券到期前消失」，與 #111743（11-22 起、標 invalid）併為一個事故；降級使重置券失效依官方文章移出「還沒確定」；`topics/anthropic-business` 招股書總額維持 8,950 億並標 11-02 修訂版、SEC 原文未核
+  - 功能｜`entities/claude-code-releases` 補 2.1.354／2.1.356，`claude-code.md` 去掉「尚未逐版核對」；`claude-code-known-issues` #50246 原寫「官方未回應」有誤（官方 08-17 已回覆並關閉），收窄為「等整個回合結束才送」，#33323 一併收窄；安全組補 Office 技能 `lo_socket_shim.so` 一行；Structured Outputs 待查證結案；主編依商業記者轉知同步更正 known-issues 與 claude-code 的 #120099 描述
+  - 主編｜`feature-radar` 升級表補 v2.1.354／353 兩列（移出 319／318，核對到改 v2.1.358），倒數表補 2027-01-04 DSA／DH 停止支援；`overview` 第 18 行改寫 2.1.354 升級注意
+  - 安全政策｜`topics/claude-research-use-restrictions` 補 Sholto Douglas 公開承認、重寫目前結論（「官方未回應」不再成立），新增「沒有明說的擋法」；`anthropic-government-policy` callout 由部落格推測換成 12-16 四州訴請；母頁 `recursive-self-improvement` 同步
+  - reader-notes L18（12-20 W52 選題線索）標 ✅：Vite 進週報「本週要動的事」第一條
+- 判定不做：
+  - 社群「跨供應商、跨工具接力」趨勢：做法訊號多為星數或個位數分數，缺使用回饋，下週再看
+  - 安全政策「獨立評估者量到什麼」表移到 `rsi-company-disclosures`：要先改 `pages.md` 路由條文，交下次頁面健檢波一起做
+  - ai-agent-safety 四子頁摘要首句：維持範圍說明不改寫（改了同一事實會出現三處）；與 lint「摘要 delta-first」的衝突交下次 lint 規則健檢
+  - `anthropic-government-policy` 拆頁：本週無急迫理由，維持等頁面健檢波
+  - 人物 Karpathy X 貼文：本站不對 X 做瀏覽器自動化，等日報或其他來源轉述
+  - 人物 Boris Cherny「工作方式演變」子區塊：目前只有標題層級來源，找到訪談原文再做
+  - 人物「Anthropic 內部 agent 化工作實況」新主題：下週追蹤，Samuel Marks 不建頁
+  - 轉知 H-7b4ed8（吳永輝離開 ByteDance）：不建頁，結案（與 Claude／Anthropic 無關聯）
+  - 功能 known-issues 5 條 🔴 逾 90 天：仍在 7 天寬限內，交下輪週更搬移
+  - `data/source_attribution.jsonl` 第 5384 行 page 欄記成 `topics/ai-agent-safety`：帳本只能 append，不改舊行；實際內容在 `topics/anthropic-government-policy`
+  - 待轉知（下輪）：`entities/sholto-douglas` 寫他「證實」蛋白質刪除案，原引文只說 5.6 太偏執，請人物記者收斂
+- 聚焦校準：非本月首次週度回顧，跳過（本月已於 2026-12-12 執行，65.2%）
+
+## 2026-12-27 本機 /weekly（W52）
+
+- 週報：`weekly/2026-W52.md`，頭條 Opus 5.6 上線（CI 換模型＋護欄誤擋）；讀者盲選與主編同選；出刊前冷讀 2 輪未過（開頭 3、值不值 4），未解項記於 `weekly/cold-read.jsonl`
+- 5b 榜單：已更新 `topics/model-task-leaderboard`（語音轉文字第一名換手 Seed ASR 2.5）
+- 5c：逾期 4 筆全數處置（學習模式查實、Chat 合併改 🔎、Alpöge 查實、Salinas 案查實），佇列清零；`--rebuild-count` 已記理由
+- 12-26 lint 本機承接處置：
+  - 5b 榜單：本機已補
+  - 3 筆 ❓（anthropic-ipo S-1、market-signals-compute Lambda、market-signals-ipo 評等）與招股書 9,009／8,950 億：本機抓 sec.gov 同樣回 403（兩種 User-Agent），不繞過；維持 ❓，商業頁已標版本日期
+  - `anthropic-government-policy` 拆頁：交頁面健檢波（見週度延伸回顧）
+  - known-issues 逾 90 天：仍在寬限內；Office 缺陷已補行
+  - 3h 蒸餾 21 個提案：本輪未執行，交下輪 lint（主編核三條例外需逐頁讀，週報與回顧已占滿本輪）
+  - ai-agent-safety 四子頁摘要：主編裁定維持（見週度延伸回顧）
+- 12-26 lint 完整紀錄被雲端 auto mode 擋下：本機已據檢查點補寫 `## 2026-12-26 Lint`；被擋原因未查
+- pipeline-change-check compare（HN 補查修正 f89c6fa7）：Hacker News 每日條數修前 11–19、修後 12-21～24 為 34–40，12-25 起回落到 12–21（年假）；12-27 文章數 22 是 Google News 當日失敗（ok=false），與 HN 修正無關；241 份 digest 全數可解析

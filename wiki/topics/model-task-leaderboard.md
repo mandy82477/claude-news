@@ -3,7 +3,7 @@ page: "topics/model-task-leaderboard"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-26"
 update_freq: "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
@@ -31,15 +31,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **更新頻率：** 🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）
 **新鮮度豁免：** 本頁吃外部榜單而非新聞，週更規則明文不動「最後新聞更新」，以天數判停滯對它恆為真
 **開始日期：** 2026-08-05
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-26
 **蒐集邊界：** 每週抓一次 12 個公開榜單與一個綜合指數的前三名，不是即時數字；抓不到的榜會在該工作的小節寫明。只排**模型**，Codex CLI、OpenCode 這類工具不在榜上。別人做的頭對頭評測只有日報收到、且查證過的才寫進「綜合指數與頭對頭」，所以那一節一定不完整。
 
 > **今日更新**（2026-12-26）
 > Opus 5.6 對 Fable 5.2 的成本比較文章（12-21 發表）今天在 Hacker News 重新引起 86 分討論：指數 65 對 62、每任務成本不到 Fable 5.2 的一半、Terminal-Bench 4.1 拿下 73% 新高分。「綜合指數與頭對頭」表已補上討論熱度與查證日。
 
-> **本週快照重點**（2026-12-24）
-> 綜合指數前兩名都是 Claude：Opus 5.6 是 65 分、Fable 5.2 是 62 分，GPT-6.3 Astra 61 分排第三。影片榜第一名換成 Kling 4.5 Preview。圖、影片、語音、音樂六榜與文件解析榜上都沒有 Claude 家的模型；做網頁、寫作聊天兩榜這次抓不到，仍是 12-18 的數字。
+> **本週快照重點**（2026-12-27）
+> Opus 5.6 上了做網頁榜就排第二（1853），與第一名 GPT-6.3 Astra 的差距縮到 85 分；寫作聊天榜 Claude 最好排第 6。語音轉文字第一名換成 Seed ASR 2.5。綜合指數仍是 Opus 5.6 第一、Fable 5.2 第二。
 
 ## 本週快照
 
@@ -53,12 +53,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [綜合指數](#rank-index) | Claude Opus 5.6 · 實測 | 第 1 |
 | [文件解析](#rank-docparse) | MiniMax M3 · 自報 | 榜上沒有 Claude |
 | [讀文件不胡說](#rank-vectara) | finix_s1_32b · 實測 | 約第 63 |
-| [寫作、聊天、翻譯](#rank-lmarena) | GPT-6.3 Astra Max · 投票 | 不在前三，名次未查到 |
+| [寫作、聊天、翻譯](#rank-lmarena) | GPT-6.3 Astra Max · 投票 | 第 6 |
 | [畫圖](#rank-image) | GPT Image 2.6 Sunburst max · 投票 | 榜上沒有 Claude |
 | [改圖](#rank-imageedit) | MAI-Image-2.7 · 投票 | 榜上沒有 Claude |
 | [生成影片](#rank-video) | Kling 4.5 Preview · 投票 | 榜上沒有 Claude |
 | [語音合成](#rank-tts) | Qwen-Audio-3.1-TTS-Plus · 投票 | 榜上沒有 Claude |
-| [語音轉文字](#rank-stt) | Fun-Realtime-ASR-preview · 實測 | 榜上沒有 Claude |
+| [語音轉文字](#rank-stt) | Seed ASR 2.5 · 實測 | 榜上沒有 Claude |
 | [音樂生成](#rank-music) | Mureka V9.6 · 投票 | 榜上沒有 Claude |
 
 **第一名後面的標記是「這個名次誰量的」，三種的可信程度不一樣：**
@@ -73,6 +73,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 只記本頁每週快照比對得出來的換手，以及日報查證過的綜合指數變動；日期是本站抓到的那一週，不是榜單實際變動的那一天。
 
+- **2026-12-27｜語音轉文字**：Fun-Realtime-ASR-preview 換成 Seed ASR 2.5（字錯率 1.59% 對 1.67%）。
 - **2026-12-24｜生成影片**：Muse Video 2 720p 換成 Kling 4.5 Preview；兩者只差 7 分、信賴區間重疊。
 - **2026-12-21｜綜合指數**：Claude Opus 5.6 上線當天登上第一名（65 分）；在它之前同站最高分是 Claude Fable 5.2。
 - **2026-12-20｜寫作、聊天、翻譯**：Gemini 4 Carbon 換成 GPT-6.3 Astra Max。
@@ -86,7 +87,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-**沒有一個模型每項工作都第一。** 以 2026-12-24 的快照看：寫程式類裡，Claude 在解 issue 榜（廠商自報）與綜合指數（獨立實測）排第一，做網頁前端排第二，終端機操作與第二名同分；文件與文字類的第一名都不是 Claude；圖、影片、語音、音樂各榜上都沒有 Claude 家的模型。
+**沒有一個模型每項工作都第一。** 以 2026-12-27 的快照看：寫程式類裡，Claude 在解 issue 榜（廠商自報）與綜合指數（獨立實測）排第一，做網頁前端排第二，終端機操作與第二名同分；文件與文字類的第一名都不是 Claude；圖、影片、語音、音樂各榜上都沒有 Claude 家的模型。
 
 這一頁回答「做某件工作，現在哪家的模型最強」，是本站跨家模型比較的入口。它每週更新一次、不是即時數字，要最新名次請點各小節的榜單連結。已經決定用 Claude、要在 Claude 家裡選一款，看 [[topics/model-comparison]]；這些名次對帳單與競爭代表什麼，看 [[topics/competitor-landscape#硬答案]]。
 
@@ -103,7 +104,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **前三名**：Claude Fable 5（95.0%）、Claude Mythos Preview（93.9%）、Ember-1（92.2%）。這是 Verified 子集，和 12-20 同序同分。
 - **Claude 排第幾**：第 1（Fable 5），第二名也是 Claude 家；第四到第六名是 Opus 4.8（88.6%）、Opus 4.7（87.6%）、Sonnet 5（85.2%）。
 - **榜上沒有的 Claude**：2026-12-24 讀全榜 127 款，沒有 Fable 5.2、Opus 5.5、Opus 5.6 這幾款較新的模型。
-- **誰量的、哪天的資料**：廠商自報，由 [llm-stats](https://llm-stats.com/benchmarks/swe-bench-verified) 彙整；榜頁寫 2026 年 12 月更新，本站 12-24 抓取。
+- **誰量的、哪天的資料**：廠商自報，由 [llm-stats](https://llm-stats.com/benchmarks/swe-bench-verified) 彙整；榜頁寫 2026 年 12 月更新，本站 12-27 抓取，同序同分。
 - **可不可信**：只能當參考。全榜 127 筆分數都是廠商自己交的，頁面全標為未驗證；前幾名都在九成上下、題目接近做完，差距已經很難分高下。
 - **為什麼不看官方榜**：SWE-bench 官方頁連續 4 週讀不到，2026-10-25 起改看 llm-stats。
 - **另一個子集 Pro**：10-25 前三名是 Claude Opus 5.5（89.9%）、Sonnet 5.5（81.3%）、Fable 5（80.0%），遠高於這個子集已知的兩三成水準，只能看排序。
@@ -113,9 +114,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 做網頁前端
 
-- **前三名**：GPT-6.3 Astra Max（1942）、Claude Opus 5.5 Max（1819）、Claude Fable 5.2 xHigh（1818）。和 12-12 同序，第一名的領先拉大。
-- **Claude 排第幾**：第 2（Opus 5.5 Max），第三名也是 Claude 家，兩者只差 1 分。
-- **誰量的、哪天的資料**：真人投票，[WebDev Arena](https://arena.ai/leaderboard/code/webdev)；榜頁自標 12-18。12-24 重抓被站方擋下，數字沒更新。
+- **前三名**：GPT-6.3 Astra Max（1938）、Claude Opus 5.6 High（1853）、Claude Opus 5.5 Max（1820）。第一名沒換；Opus 5.6 上榜就排第二，把差距從一百多分縮到 85 分。
+- **Claude 排第幾**：第 2（Opus 5.6 High），第三、四名也是 Claude 家（Opus 5.5 Max、Fable 5.2 xHigh 1815）。
+- **誰量的、哪天的資料**：真人投票，[WebDev Arena](https://arena.ai/leaderboard/code/webdev)；榜頁自標 12-23，本站 12-27 抓取。
 - **可不可信**：名次可參考，分數先別當準。
 - ❓ **待查證**（標 2026-12-24｜查 WebDev Arena、1942）｜**第一名分數跳升**：一週由 1829 升到 1942，後兩名幾乎沒動；榜頁有人機驗證，只取得頁面摘要，未逐字核對原表
 - **在 Claude 家選一款**：見 [[topics/model-comparison]]。題目與算分方式見[評比方式](#eval-webdev)。
@@ -139,7 +140,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **前三名**：Claude Opus 5.6（65 分）、Claude Fable 5.2（62 分）、GPT-6.3 Astra（61 分），都是各自最高設定的分數；Gemini 4 Neon 59 分排第四。
 - **Claude 排第幾**：第 1（Opus 5.6），第二名也是 Claude 家；Sonnet 5.6 最高設定 59 分，Haiku 5.5 最高設定 34 分。
-- **誰量的、哪天的資料**：獨立實測，[Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models) v5.1；榜頁沒標日期，本站 12-24 抓取，共 98 個模型設定。
+- **誰量的、哪天的資料**：獨立實測，[Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models) v5.1；榜頁沒標日期，本站 12-27 抓取（前五名與 12-24 相同），共 98 個模型設定。
 - **可不可信**：是獨立站自己跑的。但同一款模型換一個設定就差好幾分（Opus 5.6 從最高到最低設定是 65 到 59），分數相近的模型每任務花費又可以差到四倍。
 - **在 Claude 家選一款**：見 [[topics/model-comparison]]。數字、出處與每任務花費見下方「綜合指數與頭對頭」。
 
@@ -151,7 +152,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **前三名**：MiniMax M3（0.916）、Qwen3.7-Plus（0.914）、Qwen3.6 Plus（0.912）。和 12-20 同值。
 - **Claude 排第幾**：榜上沒有 Claude。2026-12-24 讀全榜 20 款，沒有任何一款 Claude 家的模型。
-- **誰量的、哪天的資料**：廠商自報，由 [llm-stats 的 OmniDocBench 頁](https://llm-stats.com/benchmarks/omnidocbench-1.5)彙整；榜頁寫 2026 年 12 月更新，本站 12-24 抓取。
+- **誰量的、哪天的資料**：廠商自報，由 [llm-stats 的 OmniDocBench 頁](https://llm-stats.com/benchmarks/omnidocbench-1.5)彙整；榜頁寫 2026 年 12 月更新，本站 12-27 抓取，同值。
 - **可不可信**：只能當參考。頁面把全部分數標為未驗證；說明寫「越低越好」，排序卻是高分在前，本頁照頁面的排序呈現。
 - **日期也對不上**：11-01 那次，頁尾自標的日期與常見問題裡寫的 10 月不一致。
 - **在 Claude 家選一款**：見 [[topics/model-comparison]]。題目與算分方式見[評比方式](#eval-docparse)。
@@ -171,9 +172,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 寫作、聊天、翻譯
 
-- **前三名**：GPT-6.3 Astra Max（1550）、Gemini 4 Carbon（1527）、Gemini 4 Argon（1523）。第一名在 12-20 那週換人。
-- **Claude 排第幾**：前三名沒有 Claude，實際排第幾本站未查到。
-- **誰量的、哪天的資料**：真人投票，[Text Arena](https://arena.ai/leaderboard/text)；榜頁自標 12-18。12-24 重抓被站方擋下，數字沒更新。
+- **前三名**：GPT-6.3 Astra Max（1552）、Gemini 4 Carbon（1529）、Gemini 4 Argon（1523）。和 12-20 同序。
+- **Claude 排第幾**：第 6（Fable 5.2 Max，1505），落後第一名 47 分；第四、五名是 Gemini 4 Neon（1518）與 Muse Wonder（1515）。
+- **誰量的、哪天的資料**：真人投票，[Text Arena](https://arena.ai/leaderboard/text)；榜頁自標 12-24，本站 12-27 抓取。
 - **可不可信**：票數是所有榜裡最多的，名次穩；但它量的是「讀起來比較討喜」，長而排版漂亮的回答容易贏，不等於內容正確。
 - **在 Claude 家選一款**：見 [[topics/model-comparison]]。題目與算分方式見[評比方式](#eval-lmarena)。
 
@@ -185,9 +186,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 畫圖（文字生成圖片）
 
-- **前三名**：GPT Image 2.6 Sunburst max（1265）、GPT Image 2.6 Flare max（1228）、GPT Image 2.5 Sunburst max（1227）。和 12-20 同序。
+- **前三名**：GPT Image 2.6 Sunburst max（1265）、GPT Image 2.6 Flare max（1229）、GPT Image 2.5 Sunburst max（1229）。和 12-24 同序；第二、三名同分。
 - **Claude 排第幾**：榜上沒有 Claude。2026-12-24 讀全榜 87 款，沒有任何一款 Claude 家的模型。
-- **誰量的、哪天的資料**：真人投票，[Artificial Analysis 圖像榜](https://artificialanalysis.ai/image/leaderboard/text-to-image)；榜頁沒標日期，本站 12-24 抓取。
+- **誰量的、哪天的資料**：真人投票，[Artificial Analysis 圖像榜](https://artificialanalysis.ai/image/leaderboard/text-to-image)；榜頁沒標日期，本站 12-27 抓取。
 - **可不可信**：第一名領先近 40 分，算穩；第二、三名只差 1 分，等於並列。量的是大眾審美，不一定合你要的風格。
 - **在 Claude 家選一款**：[[topics/model-comparison]] 只談文字模型。題目與算分方式見[評比方式](#eval-image)。
 
@@ -195,9 +196,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 改圖（照指令修改既有圖片）
 
-- **前三名**：MAI-Image-2.7（1220）、GPT Image 2.6 Sunburst max（1213）、GPT Image 2.6 Flare max（1207）。和 12-20 同序。
+- **前三名**：MAI-Image-2.7（1220）、GPT Image 2.6 Sunburst max（1213）、GPT Image 2.6 Flare max（1207）。和 12-24 同序同分（12-27 抓取）。
 - **Claude 排第幾**：榜上沒有 Claude。2026-12-24 讀全榜 62 款，沒有任何一款 Claude 家的模型。
-- **誰量的、哪天的資料**：真人投票，[Artificial Analysis 編輯榜](https://artificialanalysis.ai/image/leaderboard/editing)；榜頁沒標日期，本站 12-24 抓取。
+- **誰量的、哪天的資料**：真人投票，[Artificial Analysis 編輯榜](https://artificialanalysis.ai/image/leaderboard/editing)；榜頁沒標日期，本站 12-27 抓取。
 - **可不可信**：第一名不穩。12-24 第一名的 95% 信賴區間是 1207–1233，和第二名的 1213 重疊；11-22 起的「登頂」統計上一直未定。
 - **在 Claude 家選一款**：[[topics/model-comparison]] 只談文字模型。題目與算分方式見[評比方式](#eval-imageedit)。
 
@@ -205,9 +206,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 生成影片
 
-- **前三名**：Kling 4.5 Preview（1269）、Muse Video 2 720p（1262）、PixVerse V7（1208）。第一名和 12-20 相比換人。
+- **前三名**：Kling 4.5 Preview（1269）、Muse Video 2 720p（1262）、Dreamina Seedance 2.6（1238）。第一名和 12-24 相同；第三名換成新上榜的 Seedance 2.6（12-27 抓取）。
 - **Claude 排第幾**：榜上沒有 Claude。2026-12-24 讀全榜 45 款，沒有任何一款 Claude 家的模型。
-- **誰量的、哪天的資料**：真人投票，[Artificial Analysis 影片榜](https://artificialanalysis.ai/video/leaderboard/text-to-video)；榜頁沒標日期，本站 12-24 抓取。
+- **誰量的、哪天的資料**：真人投票，[Artificial Analysis 影片榜](https://artificialanalysis.ai/video/leaderboard/text-to-video)；榜頁沒標日期，本站 12-27 抓取。
 - **可不可信**：這個榜換得很快，四週內第一名換了三次。這次前兩名只差 7 分、信賴區間重疊（1254–1284 對 1249–1275），等於並列。
 - **抓的是哪一榜**：本站每週抓的都是「文字生成影片」頁面預設顯示的那一榜，前後可比。
 - **在 Claude 家選一款**：[[topics/model-comparison]] 只談文字模型。題目與算分方式見[評比方式](#eval-video)。
@@ -216,9 +217,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 語音合成（文字轉語音）
 
-- **前三名**：Qwen-Audio-3.1-TTS-Plus（1365）、Eleven v4 Turbo（1347）、Eleven v4（1345）。和 12-20 同序；第四名 Mistral Voxtral 3.1 TTS 是 1344。
+- **前三名**：Qwen-Audio-3.1-TTS-Plus（1360）、Mistral Voxtral 3.1 TTS（1348）、Fish Audio S3 Pro（1344）。第一名沒換；Eleven v4 Turbo 同為 1344 退到第四，第二到第五名只差 6 分（12-27 抓取）。
 - **Claude 排第幾**：榜上沒有 Claude。2026-12-24 讀全榜 113 款，沒有任何一款 Claude 家的模型。
-- **誰量的、哪天的資料**：真人盲聽投票，[Artificial Analysis 語音合成榜](https://artificialanalysis.ai/text-to-speech/leaderboard)；榜頁沒標日期，本站 12-24 抓取。
+- **誰量的、哪天的資料**：真人盲聽投票，[Artificial Analysis 語音合成榜](https://artificialanalysis.ai/text-to-speech/leaderboard)；榜頁沒標日期，本站 12-27 抓取。
 - **可不可信**：11-29 以來名次沒變。但那一週榜頁改名為 Provider Voice Arena、前三名大換，計分方式和之前的描述不一致，疑似換了版本，11-29 前後不宜直接比。
 - **在 Claude 家選一款**：[[topics/model-comparison]] 只談文字模型。題目與算分方式見[評比方式](#eval-tts)。
 
@@ -226,9 +227,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 #### 語音轉文字（逐字稿）
 
-- **前三名**：Fun-Realtime-ASR-preview（1.67%）、Scribe v3（1.87%）、MAI-Transcribe-2.5（1.88%）。數字是字錯率，越低越好；和 12-20 同值。
+- **前三名**：Seed ASR 2.5（1.59%）、Fun-Realtime-ASR-preview（1.67%）、Scribe v3（1.87%）。數字是字錯率，越低越好；第一名換人（12-27 抓取）。
 - **Claude 排第幾**：榜上沒有 Claude。2026-12-24 讀全榜 68 款，沒有任何一款 Claude 家的模型。
-- **誰量的、哪天的資料**：獨立實測，[Artificial Analysis 語音轉文字榜](https://artificialanalysis.ai/speech-to-text)；榜頁沒標日期，本站 12-24 抓取。
+- **誰量的、哪天的資料**：獨立實測，[Artificial Analysis 語音轉文字榜](https://artificialanalysis.ai/speech-to-text)；榜頁沒標日期，本站 12-27 抓取。
 - **可不可信**：有客觀對錯，算硬。第二、三名只差 0.01 個百分點，等於並列；題目只有三類英語錄音，中文會議這類場景不在裡面。
 - **在 Claude 家選一款**：[[topics/model-comparison]] 只談文字模型。題目與算分方式見[評比方式](#eval-stt)。
 
@@ -238,7 +239,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **前三名**：Mureka V9.6（1166）、ACE Music v1（1155）、Suno v6（1148）。和 12-20 同序同分。
 - **Claude 排第幾**：榜上沒有 Claude。2026-12-24 讀全榜 16 款，沒有任何一款 Claude 家的模型。
-- **誰量的、哪天的資料**：真人盲聽投票，[Artificial Analysis 音樂榜](https://artificialanalysis.ai/music/leaderboard/vocals)（含人聲那一榜）；榜頁沒標日期，本站 12-24 抓取。
+- **誰量的、哪天的資料**：真人盲聽投票，[Artificial Analysis 音樂榜](https://artificialanalysis.ai/music/leaderboard/vocals)（含人聲那一榜）；榜頁沒標日期，本站 12-27 抓取。
 - **可不可信**：前三名只差 18 分，第一、二名的信賴區間重疊（1148–1184 對 1139–1171），還不穩。投票會受聽的人偏好哪種曲風影響。
 - **在 Claude 家選一款**：[[topics/model-comparison]] 只談文字模型。題目與算分方式見[評比方式](#eval-music)。
 

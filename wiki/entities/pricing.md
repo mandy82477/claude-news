@@ -4,10 +4,10 @@ kind: "entity"
 type: "policy"
 status: "active（持續調整中）"
 domain: "💼 商業"
-last_updated: "2026-12-26"
-last_news_update: "2026-12-26"
+last_updated: "2026-12-27"
+last_news_update: "2026-12-27"
 status_main: "active"
-days_since_news: 1
+days_since_news: 0
 parent: null
 children: "['entities/pricing-archive', 'entities/pricing-history', 'entities/pricing-incidents']"
 page_role: "hub"
@@ -32,13 +32,13 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-26
+**最後更新：** 2026-12-27
+**最後新聞更新：** 2026-12-27
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
 > **最新計費政策異動**（2026-12-27）
-> - **帳務可見度新增一筆**：介面上顯示方案額度重置時間點（reset）的欄位整個消失，看不出下一次配額何時重置，官方尚未定性是顯示問題還是額度計算本身出包，詳見 [[entities/pricing-incidents]]
-> - **帳務爭議新增一筆**：Max 方案未到期的額度重置遭取消、無法兌換，已知至少 3 個帳號受影響，官方無支援管道可申訴（Issue #111743），詳見 [[entities/pricing-incidents]]
+> - **已存的額度重置券有人未用就消失或兌換失敗**（使用者回報，#120099、#111743），詳見 [[entities/pricing-incidents]]
+> - **降級或取消會讓未用的重置券失效**：降到較低方案或 Free 後不能用（官方說明中心）
 > - **方案用量用盡不再跳 API credits 提示**：只想用方案額度者需自行到 Settings > Usage 關閉 usage credits
 > - **部分 Team 方案新增團隊總量上限**：團隊額度用完，未開 usage credits 要等重置
 > - **直接購買的 usage credits 多了退款例外**：升級 Team／併入組織／Start fresh 時可退，一般取消或刪除帳戶仍不退
@@ -181,7 +181,6 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | 項目 | 現況 | 下一個時點 |
 |------|------|-----------|
 | Claude Code Code Mode（原稱「隱藏實驗模式」）延長用量上限 | 官方文件只載開法與開關，未寫節省幅度；實測數字僅 XDA 單一作者，見 [[feature-radar]] | 官方節省幅度，或第二來源實測 |
-| Ultra→Max 降級是否取消已存的 Claude Duet 額度重置 | 單一來源（Reddit，2026-11-02）稱降級後已存的重置機會被收回，官方未確認 | 官方說明或第二來源佐證 |
 | 是否新增訂閱留存優惠應對競品追近 | 單一來源（Startup Fortune，2026-10-15）稱官方「現在付費留住訂閱者」，具體機制、金額與適用方案均未見，僅標題可用 | 官方公告或第二來源佐證 |
 | 拒答計費的類別清單 | 官方已載現行三類，但稱可能隨誤判率調整 | 下次官方文件改版 |
 | Claude Code Code Review GA 附帶 $50,000 美元點數方案 | 媒體稱 Code Review 2026-10-15 轉 GA 附帶 $50,000 點數方案；2026-10-16 查證官方 code-review／code-review-costs 頁僅載計費機制，均未提及此點數方案 | 官方點數方案細節公告 |
@@ -216,6 +215,9 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 - **✅ 五小時 session 額度用盡時的「收尾」寬限（官方文件逐字查證，2026-10-22）**：回應進行中碰到上限會短暫繼續做完這一步、不停在半途，介面顯示「wrapping up」；寬限**小且有上限**，只蓋進行中的回應，上限後才送的新訊息不適用，功能仍逐步推出中（來源：[Pro/Max 方案用 Claude Code](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)，2026-10-22 查證）
 - **✅ 用量上限重置（官方，2026-11-14 查證）**：[Opus 5.5 發布稿](https://www.anthropic.com/news/claude-opus-5-5)（2026-09-22）稱提高 Pro／Max／Team／seat-based Enterprise 的五小時上限，並給訂閱用戶一次可存著用的限額重置。
   - 用法見 [What is a limit reset?](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset)：`Settings > Usage` 按 Reset for free；到期日列在該筆優惠上；Claude Code 終端機／IDE 內無此按鈕。
+  - **降級或取消**（12-27 查證）：生效後未用的重置在 Free 或較低方案不能用；到期前回到原方案或更高方案，也不保證拿回。用掉後不能復原。
+  - **假期券期限**（12-27 查證）：12-24 23:59 PT 前要用掉，改用較小方案即不能用，進出 Team 或方案中斷後重買可能失去（[假期促銷說明](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)）。
+  - **未用就消失的回報**：見 [[entities/pricing-incidents#還在發生的事故]]。
 - **訂閱配額制維持**：原定 2026-06-15 生效的 Agent SDK／`claude -p` 計費切割已於 2026-06-16 暫停，重新推行時間未定；Agent SDK、`claude -p`、第三方 Agent SDK app 用量持續計入訂閱配額，無需額外信用池（來源：2026-06-16、2026-06-18 DevOps.com）
 - **Max 用量上限爭議進入司法程序**：2026-06-16 集體訴訟指控 Max 5x／Max 20x 實際限制遠低於廣告宣稱（Max 20x 實測僅 Pro 的 6–8 倍），訴訟結果將影響方案信任度與可能的退款／調整義務（來源：2026-06-16 CNET、Decrypt）
 

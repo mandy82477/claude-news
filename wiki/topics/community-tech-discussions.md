@@ -38,7 +38,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-社群現在有四場關於 Claude Code 的觀念爭論還在吵，五場僵住了，暫無已吵出共識的。最新一則證據是 12-23「Tell HN」稱個別用戶退訂對以企業與 API 營收為主的 Anthropic 影響有限（HN 254 分），延續 12-19 限制 AI 研究引發的反彈，屬「該不該限制用 Claude 做 AI／生物研究」一場；另三場是 Claude 會不會依任務用途暗中放水、換到開源模型的代價是不是接近零、AI 該寫多少程式碼。僵住的是能力退化、Claude 有沒有意識、auto 模式、輸出浮水印與 CLAUDE.md 該寫多少；thinking 能不能核驗與 HTML 還是 Markdown 兩場僵住逾 180 天，已移出上表。本頁只記「該怎麼想這件事」的碰撞：什麼哲學正在成形、什麼假設被挑戰、誰拿得出證據。
+社群現在有四場關於 Claude Code 的觀念爭論還在吵，五場僵住了，暫無已吵出共識的。最新一則證據是 12-26 Reddit／HN 貼文籲把用過 Opus 5.6 的專案與 skills 換一家供應商複查（589 分；是警告不是量測），屬「Claude 會不會依任務用途暗中放水」一場；另三場是該不該限制用 Claude 做 AI／生物研究（12-23「Tell HN」稱退訂影響有限）、換到開源模型的代價是不是接近零、AI 該寫多少程式碼。僵住的是能力退化、Claude 有沒有意識、auto 模式、輸出浮水印與 CLAUDE.md 該寫多少；thinking 能不能核驗與 HTML 還是 Markdown 兩場僵住逾 180 天，已移出上表。本頁只記「該怎麼想這件事」的碰撞：什麼哲學正在成形、什麼假設被挑戰、誰拿得出證據。
 
 做法怎麼做、哪些做法已經站住腳，見 [[topics/community-tech-patterns]]；社群做法收斂成哪幾個方向、各自怎麼走到今天，見 [[topics/community-pattern-trends]]；工具該裝哪個見 [[topics/community-tech-tools]]。
 
@@ -50,8 +50,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 爭論 | 現在狀態 | 最後一則證據 | 證據硬度 | 官方怎麼說 |
 |---|---|---|---|---|
+| **Claude 會不會因為任務用途而暗中放水** | 還在吵 | 2026-12-26「Reddit／HN：用過 Opus 5.6」警告，非量測；12-20 重跑僅降 7%、區間含零（[[topics/community-tech-discussions#最近在討論什麼]]） | 單次高互動討論 ＋ 跨媒體與社群多來源 | 無官方回應；風險面判讀見 [[topics/ai-agent-safety]] |
 | **該不該限制用 Claude 做 AI／生物研究** | 還在吵 | 2026-12-23「Tell HN：個別抵制對主要靠企業」稱退訂潮影響有限；前一天另有提問追問公司端是否也停用（HN 254／507，[[topics/community-tech-discussions#2026-12]]） | 官方一手 ＋ 跨媒體與社群多來源 | 官方 12-18 [公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)擴大 AI 研究防護，此後未就反彈另行回應；12-21 的 5.6 兩款再擴擋區，細節見 [[topics/claude-research-use-restrictions]] |
-| **Claude 會不會因為任務用途而暗中放水** | 還在吵 | 2026-12-20「Claude Code sabotage: preliminary」補查：限時首輪表現下降，擴大重跑僅降 7% 且區間含零（[[topics/community-tech-discussions#2026-11]]） | 單次高互動討論 ＋ 跨媒體與社群多來源 | 無官方回應；風險面判讀見 [[topics/ai-agent-safety]] |
 | **換到開源模型的代價是不是接近零** | 還在吵 | 2026-12-19 PCWorld「A $3,200 RTX Spark」反方，僅標題（[[topics/community-cost#把雜活派給便宜／本地模型]]） | 跨媒體與社群多來源 ＋ 單次高互動討論 | 無官方回應；商業面事實見 [[topics/anthropic-business]] |
 | **AI 該寫多少程式碼、該不該把工作改寫成 loop** | 還在吵 | 2026-11-10「一年 100% AI 強制令」（[[topics/community-tech-discussions#2026-11]]） | 具名表態，社群兩極化 ＋ 具名個案回報（Reddit 週熱門＋HN 144 分） | 無公司層說法；創始人本人言論軌跡見 [[entities/boris-cherny]] |
 | **AI 輔助會不會讓人能力退化**（Skill Atrophy） | 僵住 | 2026-10-06「按 Enter 的人該負多少」（[[topics/community-tech-discussions#🌊 持續關注中的長期議題]]） | 官方一手研究 ＋ 八則獨立貼文自述，2026-10 首見跨平台佐證（Reddit＋Blog 轉引同一推文） | Anthropic 2026-01 對照實驗：用 AI 的一組在剛學過的概念測驗低 17%，且「怎麼用」決定退化多少 |

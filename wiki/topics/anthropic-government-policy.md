@@ -3,7 +3,7 @@ page: "topics/anthropic-government-policy"
 kind: "topic"
 status: "ongoing（出口管制已結案；九條政府線在動，其中三條已經改到讀者手上的 Claude）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
 days_since_news: 5
@@ -16,7 +16,7 @@ attribution_count: 238
 attribution_last: "2026-12-22"
 top_source: "google-news"
 pending_count: 17
-pending_overdue: 1
+pending_overdue: 0
 pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null
@@ -28,14 +28,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（出口管制已結案；九條政府線在動，其中三條已經改到讀者手上的 Claude）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-22
 %% 拆頁評估 2026-12-26：該拆，本輪未動手（待下一次頁面健檢波執行）；正文 806 行。10-25「每群太薄」已不成立：分兩群，各把時序條目按主題人工歸群、連同日期標題攤算，再加結論層相關節——①「Anthropic 推什麼監管、誰在查它」（立法／遊說／監管調查／治理）時序約 166＋法案、政治影響力、S-1 三節 63＝約 229 行；②「政府動作怎麼改我手上的 Claude」（軍事採購／出口管制／中國與地區／浮水印）時序約 141＋三戰場、產品影響兩節約 108＝約 249 行，兩群都過 150。另有約 99 行時序（IPO、使用者通報、agent 事故等）與 14 行無條目內容待分派。落選：三群以上（軍事約 76、中國出口約 105、浮水印約 68，各自太薄）。執行時注意：母頁上限 300 行，事件流全下沉後仍約 385 行，「誰在動這幾條線」與「參考來源」需一併壓縮；攻防紀錄／時序／法案節有外部錨點入邊，需回掃。 %%
 
-> **最新動態**（2026-12-22）
-> **第三方理論再添一則：DeepSeek 低價衝擊獲利，被疑為遊說動機**：mutable.cc 部落格（HN 691 分）稱 DeepSeek 開源模型低價壓縮 Anthropic 利潤，推測為其遊說政府管制前沿模型的動機之一；純屬推論，未附遊說文件佐證。
+> **最新動態**（2026-12-16）
+> **四州訴請法院叫停「高風險」AI 模型**：媒體稱 4 州對 Anthropic、OpenAI 等業者提告；本站只拿到標題，州名與法律依據未見報導，未見法院裁定。
 >
-> 詳見 [[topics/anthropic-government-policy#Anthropic 與立法／政治影響力]]。
+> 詳見 [[topics/anthropic-government-policy#現在有哪幾條線在動]]。
 ---
 
 ## 摘要
@@ -440,8 +440,13 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
   - **通報案例數**：媒體稱（[SF Standard](https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/)）警方紀錄顯示今年至少九次，都是針對 Anthropic 或其員工的威脅；其中五次出自 Claude 對話或客服對話（2026-12-25 查證）
     - 移交範圍：這五次都交出可識別身分的資料，各案不一，含姓名、email、電話或帳單地址。
     - 員工在警方報告中稱，公司政策不允許交出對話紀錄，但可以描述內容；偵測方式 Anthropic 未說明。
-  - 後續（12-13）：The Jerusalem Post 稱德州一名男子在 Claude 對話中威脅血洗猶太會堂，遭系統標記後被捕；本站只拿到標題，標記與通報流程未見。
-  - ❓ **待查證**（標 2026-12-13｜查 Jerusalem Post、massacre threat｜複 2026-12-27）｜**標記機制與移交執法流程**：僅標題可用，Claude 如何標記此類威脅、是否自動通報執法或經人工審核後通報、後續起訴結果均未見報導
+  - **聖安東尼奧猶太會堂威脅案**：媒體稱（[Texas Public Radio](https://www.tpr.org/criminal-justice/2026-12-11/ai-company-reports-san-antonio-synagogue-shooting-threat-made-via-chatbot-leading-to-arrest)）25 歲男子 12-09 在 Claude 對話中威脅槍擊猶太會堂，12-10 被捕，涉三級重罪恐怖威脅（2026-12-27 查證）
+    - 偵測與處置：Anthropic 聲明稱自動安全系統用於偵測並阻擋暴力策劃或煽動，本案已封鎖帳號並移交執法。
+    - 通報路徑：逮捕宣誓書載 Anthropic 主動向 FBI 國家威脅行動中心揭露訊息，再經德州情資融合中心轉給聖安東尼奧警局，用帳號資料鎖定嫌犯。
+    - 後續：交保 6 萬美元，附居家監禁、GPS 監控與禁持槍；起訴前庭期 2027-05-17，查證時未見起訴報導。
+  - 🔎 **查無官方**（標 2026-12-13｜查 Salinas、massacre threat｜複 2027-01-24）｜**本案通報前是否經人工審核**：案件報導與聲明均未交代
+    - 2026-12-27 查：Anthropic [安全防護說明](https://www.anthropic.com/news/building-safeguards-for-claude)只稱偵測違規併用自動系統與人工審核，未寫通報執法前的審核步驟。
+    - [隱私政策](https://www.anthropic.com/legal/privacy)允許在善意認定為防止嚴重傷害所必要時，向執法單位分享個資。
 - **[🏢🌐] IBTimes UK／Yahoo：獨立研究者比對 FEC 獻金紀錄，查出參院銀行委員會 12-03 質詢黃仁勳聽證會 19/23 名出席議員合計收過約 120 萬美元 Anthropic 相關政治獻金**：具體獻金分布與是否影響議員質詢立場均未見報導，兩獨立來源同日跟進
 
 #### 2026-12-04
