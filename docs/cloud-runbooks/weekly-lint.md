@@ -40,7 +40,7 @@ python3 scripts/ensure_linkcheck.py
 | `wiki-lint-sweeps` `5a. feature-radar 熱度降溫（主編親做）` | 自主執行（`scripts/news_mentions.py` 純本地比對日報；⏳ 逾期處置照該節三選一） |
 | `wiki-lint-sweeps` `5b. 跨家任務榜單週更（主編派工）` | **先探測再決定**：`python scripts/cloud_egress_check.py --group leaderboard` → 印 `EGRESS: leaderboard OK` 就照該節執行；`PARTIAL`／`BLOCKED` 才跳過並記「本機承接」（本機 `/weekly` 步驟 0 承接）。不得未探測就跳過 |
 | `wiki-lint-sweeps` `5c. 逾期待查證清算（清零制，按頁面所有權派六記者並行）` | **先探測再決定**：`python scripts/cloud_egress_check.py --group official` → `EGRESS: official OK` 就照該節執行（**清零制：目標把逾期清到 0，無每輪額度；Lane A／B 只標成本不設上限**）；`PARTIAL`／`BLOCKED` 才整步跳過並記「本機承接」（本機 `/weekly` 步驟 0 承接）|
-| `wiki-lint-sweeps` `5d. 歸因忠實度抽查（主編親做）` | 自主執行（帳本與日報皆為本地檔） |
+| `wiki-lint-sweeps` `5d. 歸因忠實度抽查（主編親做）` | 自主執行：隨機組對日報，純本地；多頁組要讀原始網址，讀不到的逐筆記「原文未讀到」並列「本機承接」 |
 | `wiki-lint-sweeps` `5e. pricing「通路與乘數」複查（主編親查）` | **先探測再決定**：`python scripts/cloud_egress_check.py --group official` → `EGRESS: official OK` 就 WebFetch 官方計價頁照該節執行；`PARTIAL`／`BLOCKED` 才跳過並記「本機承接」（本機 `/weekly` 步驟 0 承接）|
 | `wiki-lint-sweeps` `5f. devpractice 週彙整（主編派工）` | 自主執行，派工帶 明寫 `model`；回報的「⚠️ 需主編轉知」登 `data/pending-handoffs.jsonl` |
 | `wiki-lint-sweeps` `5g. 高引用但停滯（signal 消費端，主編親做）` | 自主執行（`gen_wiki_frontmatter.py --list-signal` 純本地；每頁二選一派對應記者確認） |

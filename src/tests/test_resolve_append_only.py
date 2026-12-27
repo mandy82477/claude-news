@@ -23,6 +23,7 @@ class TestWhitelist(unittest.TestCase):
             self.assertNotIn("topics/", p)
             self.assertNotIn("entities/", p)
         self.assertIn("wiki/log.md", rao.APPEND_ONLY)
+        self.assertIn("data/corrections.jsonl", rao.APPEND_ONLY)
         self.assertNotIn("src/news_aggregator/emitted_items.json", rao.APPEND_ONLY)
 
 

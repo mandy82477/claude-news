@@ -42,6 +42,7 @@ APPEND_ONLY = {
     "data/classification-log.jsonl",
     "data/ingest-metrics.jsonl",
     "data/pending-handoffs.jsonl",
+    "data/corrections.jsonl",
 }
 
 

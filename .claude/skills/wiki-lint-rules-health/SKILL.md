@@ -28,7 +28,7 @@ disable-model-invocation: true
   建議：保留 [A/B]，理由：…
 ```
 
-主編判定保留哪條、改掉另一條。修完依 `.claude/reporter-rules/shared-when.md`「事實更正必回掃」，拿該事實的關鍵字 grep 全庫，把仍在講舊說法的引用方一併改掉。
+主編判定保留哪條、改掉另一條。修完照 `.claude/reporter-rules/shared-when.md`「事實更正必回掃」回掃引用方。
 
 ## 6b. 規則引用驗證
 
