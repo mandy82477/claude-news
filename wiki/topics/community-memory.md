@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-12-25
-**最後新聞更新：** 2026-12-20
+**最後更新：** 2026-12-27
+**最後新聞更新：** 2026-12-27
 
-> **記憶與知識管理添求職場景應用：markdown＋git＋skill 撐起跨 session 記憶**（2026-12-20）
-> dev.to 作者分享十週求職期間靠一份 markdown 檔＋git＋幾個 skill 撐起跨 session 記憶，拿到 offer（293 次 commit）。
+> **跨環境 Agent 記憶添 Mote：本地 Markdown＋Git 讓三款工具共用專案記憶**（2026-12-27）
+> Mote 把決策、偏好與進度存成本地 Markdown，Claude Code、Codex、Antigravity 換工具接著用，GitHub 502 星。
 
 ---
 
@@ -55,6 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **記憶**：官方 auto memory＋把決策寫回 repo 是現在的底；2026-11-07 Anthropic 研究部落格首次公開「編碼—整併—取回」三階段設計框架，是官方對記憶該留什麼、該忘什麼的第一份一手說明，但機制細節未全載，還沒有社群實作拿來對照；
   - 社群工具（claude-mem、projectmem、memory-forge-rs、scope-recall-hermes、open-second-brain 等）各走一路，賣點多是記憶可檢視、可修正、來源可追溯，皆只有星數佐證。**接下來看什麼：** 有沒有人拿官方框架的三階段去評比這些工具，或在同一個專案上並排比較。
   - 2026-11-26 session-vault.dev 補的是另一層：用自有金鑰加密備份 session 逐字稿，避開官方預設 30 天自動清除、換機後可還原接續（HN 10 分、加密細節僅作者自述）；與 claude-tandem（搬移帳號身分）不同層次，皆單一作者。
+  - 2026-12-27 Mote 走「跨環境 Agent 記憶」：本地 Markdown＋Git 當共用後端，讓 Claude Code、Codex、Antigravity 三款工具換著用仍接得上脈絡（GitHub 502 星，單一作者）。
 - **Agent 寫出的文件**：2026-10-08 有人提出把規劃文件發布到可持久引用的連結，避免檔案被取代後脈絡消失；單一作者做法，還在試。
 - **CLAUDE.md 怎麼寫**：見 [[topics/coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md]]，本頁不另寫一份；社群在這一類的新證據是 2026-11-04 的 Gauge，用 agent 任務成功率回頭修文件（HN 40 分，單一來源）。
 - **Context**：即時取回優於預先載入；2026-11-02 context-mode 把工具輸出攔在本機 SQLite、只回傳搜尋結果，是同一方向的新做法；官方 2026-07-26 移除逾 80% Claude Code 系統提示詞，是這條路唯一的廠商一手依據（見下方 2026-07）。
@@ -68,6 +69,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### mcncarl/Mote：讓 Claude Code、Codex、Antigravity 共用同一份本地 Markdown 專案記憶（2026-12-27）
+
+- **主線：** 索引記憶
+- **核心模式：** 把專案決策、偏好與進度存成本地 Markdown 檔，作為 Claude Code、Codex、Antigravity 三款工具共用的專案記憶；換工具接著用、靠 Git 歷史追蹤變更，不綁定單一 agent 工具的私有格式。
+- **與既有模式的關係：** 補上「跨環境 Agent 記憶」既有代表技巧一個以純 Markdown＋Git 為底、不依賴特定工具專屬格式的最小化實作；處理的是換 agent 工具時要重新交代脈絡的痛點。
+- **可信度註記：** 可照做的機制：決策與進度落地為本地 Markdown，三款工具共讀共寫、以 Git 歷史取代額外資料庫層；GitHub Search 收錄時已有 502 星，forks／issues／近期 commit 佐證未見報導（細節未載）。
+- **來源：** GitHub Search；[原文](https://github.com/mcncarl/Mote)
+- **成熟度：** ⏳ 新興（本庫首次收錄，剛發布專案，尚無第三方使用回饋）
 
 #### Job hunting with Claude Code：十週求職、293 次 commit、一份 offer——靠 markdown 檔＋git＋幾個 skill 撐起跨 session 記憶（2026-12-18）
 

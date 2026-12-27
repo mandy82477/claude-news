@@ -1,0 +1,182 @@
+{
+ "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/": {
+  "title": "If using Opus 5.6, check your projects and skills with a different provider",
+  "source": "Hacker News",
+  "categories": [
+   "社群",
+   "安全政策"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/eliautobot/my-virtual-office": {
+  "title": "eliautobot/my-virtual-office",
+  "source": "GitHub Search",
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/Carm1ne6/quant-strategies": {
+  "title": "Carm1ne6/quant-strategies",
+  "source": "GitHub Search",
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/mcncarl/Mote": {
+  "title": "mcncarl/Mote",
+  "source": "GitHub Search",
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/DevCrabs-Inc/yandex-metrika-mcp": {
+  "title": "DevCrabs-Inc/yandex-metrika-mcp",
+  "source": "GitHub Search",
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/imagine-art/CreativeWorkshop-for-Agents": {
+  "title": "imagine-art/CreativeWorkshop-for-Agents",
+  "source": "GitHub Search",
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/lashbrookauda-design/anthropic-claude-3-7-code-vcc-guide": {
+  "title": "lashbrookauda-design/anthropic-claude-3-7-code-vcc-guide",
+  "source": "GitHub Search",
+  "categories": [],
+  "reason": "行銷／代付服務推廣頁（Commercial VCC 繞過帳單卡片被拒），非新聞事件，與 Claude/Anthropic 生態系無實質技術內容",
+  "note": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/50246": {
+  "title": "Feature Request: Message queue mode — queue messages instead of interrupting active tasks",
+  "source": "GitHub Issues / claude-code",
+  "categories": [
+   "功能"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://news.ycombinator.com/item?id=51067587": {
+  "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "通用職涯技能規劃討論串，僅泛提 AI agent 無具體 Claude/Anthropic 關聯，非新聞事件",
+  "note": ""
+ },
+ "https://github.com/anthropics/claude-code/issues/120099": {
+  "title": "[BUG] Resets disappeared",
+  "source": "GitHub Issues / claude-code",
+  "categories": [
+   "功能",
+   "商業"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://news.ycombinator.com/item?id=51062079": {
+  "title": "Attack yourself using DeepSeek API",
+  "source": "Hacker News",
+  "categories": [
+   "社群",
+   "安全政策"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og": {
+  "title": "I run four agents from four files. Here is every line of the setup.",
+  "source": "dev.to / #claudecode",
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4": {
+  "title": "I planted 7 bugs for my QA agent. Did it say INVALID?",
+  "source": "dev.to / #claudecode",
+  "categories": [
+   "社群"
+  ],
+  "reason": "",
+  "note": ""
+ },
+ "https://github.com/boristsr/buncha.ai": {
+  "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "Show HN 工具分數 3 分，低於社群工具收錄門檻（≥30），非技術討論或工作流模式文章",
+  "note": ""
+ },
+ "https://github.com/devgyurak/asyncopation": {
+  "title": "Show HN: Asyncopation – Django ORM on native async drivers without sync_to_async",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "與 Claude/Anthropic 無關，純 Django async ORM 技術文章，僅附帶提及開發情境",
+  "note": ""
+ },
+ "https://github.com/grlbrwrg/moshammer": {
+  "title": "Show HN: Moshammer – FOSS Mosh and SSH Client for iOS",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "通用 SSH/Mosh 用戶端，Claude Code 僅為作者使用情境之一提及非核心功能，分數 2 遠低於收錄門檻",
+  "note": ""
+ },
+ "https://github.com/iliyavalchanov/rex-agent": {
+  "title": "Show HN: Rex-agent – 1 orchestrator for Claude Code and Codex on Rex terminal",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "Show HN 分數 2 分，低於社群工具收錄門檻（≥30），未見其他來源跟進",
+  "note": "今天與另 3 款 Claude Code 周邊工具（jig-ui-macos／hench／awesome-video-skills）同批出現在 Show HN，已於今日日報 ⭐ 以聚合訊號方式收錄，但個別分數未達 wiki 收錄門檻"
+ },
+ "https://github.com/HammaRidgeVentures/jig-ui-macos": {
+  "title": "Show HN: Jig Screen – macOS screensaver to monitor Claude Code sessions",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "Show HN 分數 2 分，低於社群工具收錄門檻（≥30），未見其他來源跟進",
+  "note": "今天與另 3 款 Claude Code 周邊工具（rex-agent／hench／awesome-video-skills）同批出現在 Show HN，已於今日日報 ⭐ 以聚合訊號方式收錄，但個別分數未達 wiki 收錄門檻"
+ },
+ "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview": {
+  "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "展示型個人作品，Claude Code 僅為開發過程中使用的工具之一，非工具發布或工作流模式文章，分數 1 遠低於收錄門檻",
+  "note": ""
+ },
+ "https://github.com/awesome-video-skills/awesome-video-skills": {
+  "title": "Show HN: Video Skills – Claude makes finished videos in code",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "Show HN 分數 1 分，低於社群工具收錄門檻（≥30），未見其他來源跟進",
+  "note": "今天與另 3 款 Claude Code 周邊工具（rex-agent／jig-ui-macos／hench）同批出現在 Show HN，已於今日日報 ⭐ 以聚合訊號方式收錄，但個別分數未達 wiki 收錄門檻"
+ },
+ "http://github.com/carbongotfound/hench": {
+  "title": "Show HN: Hench, a crew of AI bots working with you",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "Show HN 分數 1 分，低於社群工具收錄門檻（≥30），未見其他來源跟進",
+  "note": "今天與另 3 款 Claude Code 周邊工具（rex-agent／jig-ui-macos／awesome-video-skills）同批出現在 Show HN，已於今日日報 ⭐ 以聚合訊號方式收錄，但個別分數未達 wiki 收錄門檻"
+ },
+ "https://github.com/Rynia/vibebrake": {
+  "title": "Show HN: Vibebrake – Claude Code hooks that catch A→B→A→B file-edit loops",
+  "source": "Hacker News",
+  "categories": [],
+  "reason": "Show HN 分數 1 分，低於社群工具收錄門檻（≥30），原始摘要僅存殼層標記，依標題與 URL 判類後仍未見其他來源跟進",
+  "note": "",
+  "summary_override": "開發者發布 Claude Code hooks 工具 vibebrake，用來偵測並攔截 agent 在 A→B→A→B 之間反覆編輯同一處的迴圈行為。"
+ }
+}

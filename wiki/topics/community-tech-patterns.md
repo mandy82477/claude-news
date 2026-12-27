@@ -29,11 +29,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-26
+**最後更新：** 2026-12-27
 **最後新聞更新：** 2026-12-20
 
-> **多 agent 團隊只用四個 Markdown 檔：靠工具範圍，不靠角色描述**（2026-12-23）
-> - [[topics/community-multi-agent]]：QA 不掛編輯工具、developer 不能自己跑測試，四個固定角色就此分開（dev.to 第一手實作）。
+> **三子頁同步添新做法：跨工具記憶、多 agent 可視化、QA 假陽性**（2026-12-27）
+> - [[topics/community-memory]]：Mote 用本地 Markdown＋Git 讓 Claude Code、Codex、Antigravity 共用專案記憶。
+> - [[topics/community-interfaces]]：my-virtual-office 把多 agent 活動畫成可即時旁觀的 2D／3D 虛擬辦公室。
+> - [[topics/community-skills]]：Haiku QA agent 埋 7 bug 全中，但乾淨案例 3 次有 2 次誤判失敗。
 
 %% 維運備忘 2026-12-23：新做法進子頁的門檻改為除了星數，還要有一個量過的數字、一個別人的使用回饋，或一句不裝這個工具也能照做的機制。12 月 9 日以來不符合的 35 則原文移到 [[topics/community-tech-patterns-archive#2026-12]]，子頁留下 13 則。「子頁是證據、結論以手冊為準」正文摘要已寫，callout 不重複。 %%
 
@@ -83,13 +85,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 子頁 | 答什麼 | 收哪幾類 | 最後動態 |
 |---|---|---|---|
 | [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口（結論在手冊第 2a、6 段） | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-23 |
-| [[topics/community-memory]] | 社群怎麼讓 agent 跨 session 記得專案、context 怎麼不被撐爆（結論與 CLAUDE.md 怎麼寫在手冊第 1、2a、8 段） | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-20 |
+| [[topics/community-memory]] | 社群怎麼讓 agent 跨 session 記得專案、context 怎麼不被撐爆（結論與 CLAUDE.md 怎麼寫在手冊第 1、2a、8 段） | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-27 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型（結論在手冊第 2a、5 段） | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-23 |
-| [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量（結論在手冊第 1、8 段） | Skills 設計、可靠性測試 | 2026-12-20 |
+| [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量（結論在手冊第 1、8 段） | Skills 設計、可靠性測試 | 2026-12-27 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰（結論在手冊第 4、5、6、9 段） | Hooks 與自動化、多代理 PR Review、規格驅動開發 | 2026-12-17 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦（結論在本子頁） | Plugin / MCP 整合 | 2026-12-23 |
 | [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體（結論在本子頁） | 創意工具 Agent 整合 | 2026-12-23 |
-| [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼（結論在本子頁） | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-21 |
+| [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼（結論在本子頁） | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-27 |
 
 一則做法若同時屬於兩類，住它第一個寫到的那一類的子頁；還分不出類的新做法，先放在本頁下方「技術彙整」的「未歸類」。
 

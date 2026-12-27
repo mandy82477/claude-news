@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-21
+**最後更新：** 2026-12-27
+**最後新聞更新：** 2026-12-27
 
-> **Agent 活動可視化添 Slack 式多 agent 工作空間**（2026-12-21）
-> Vespin 以開源、類 Slack 介面統一操作多個 coding agent 對話，HN 12 分（2 個來源）。
+> **Agent 活動可視化添 2D／3D 虛擬辦公室**（2026-12-27）
+> my-virtual-office 讓多隻 AI agent 在自架虛擬辦公室裡運作、可即時旁觀與對話，GitHub 519 星。
 
 ---
 
@@ -50,7 +50,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **手機遠端**：官方已可遠端控制；社群五個以上實作各走一路，還沒有收斂，傳輸層有 bot、web-app、P2P 加密（ds-harness-remote，11-05）、反向隧道（cc-desk-tunnel，11-13）、自架 Tailscale 網路（fardesk，11-17）；星數最高的是 t3code（58,093 星）。
   - **接下來看什麼：** 有沒有人比較官方與社群做法在離線、通知、多 session 上的差別。
 - **介面與可視化**：各自單一實作居多，還在試；十一月新增兩個方向：並行 session 用等待佇列管理（Aq，11-12）與跨 repo 架構圖外掛的單人實測（Floorplan、Archify、Understand Anything，11-06，單一專案、單一實測者）；2026-10-09 起有人讓 agent 直接在桌面螢幕疊加箭頭與文字，社群同時示警繪圖層可能遮蔽權限彈窗，尚無開發者回應。
-  - 12-21 Vespin 用類 Slack 介面把多個 coding agent 收進同一個工作空間（HN 12，無使用回饋）。
+  - 12-21 Vespin 用類 Slack 介面把多個 coding agent 收進同一個工作空間（HN 12，無使用回饋）；12-27 my-virtual-office 改走 2D／3D 虛擬辦公室空間，519 星、無使用回饋。
 - **介面元件複用**：2026-11-25 prismantis 把回覆的表格、程式碼、圖表與工具列逐一換成 15 種主題色並加複製按鈕（502 星、與同日四款倉庫同時點衝榜，疑似批次快照效應，不當採用證據）。
 - **你的選項：** 要從手機看進度先開官方遠端控制；要多 agent 總覽看 tools 頁「一堆 agent 在跑，看不到誰卡住」那一列。
 
@@ -77,6 +77,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### eliautobot/my-virtual-office：讓多隻 AI agent 以 2D／3D 虛擬辦公室呈現、即時旁觀與對話（2026-12-27）
+
+- **主線：** 並行規模
+- **核心模式：** 自架虛擬辦公室，以 2D／3D 空間呈現多隻 AI agent（含 OpenClaw、Hermes、Claude Code、Codex）同時運作的狀態，可即時觀看每隻 agent 在做什麼並與之對話，當作一個團隊運行。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有做法（Vespin 類 Slack 工作空間、Frostbyte 任務看板，[[topics/community-interfaces#2026-12]]）一個把多 agent 活動具象化成可走動空間的取向；處理的是同時盯多個 agent 在做什麼、不想只看純文字 log 的需求。
+- **可信度註記：** 可照做的機制：以 2D／3D 空間呈現多 agent 即時狀態並支援即時對話，取代純文字 log 監看；GitHub Search 收錄時已有 519 星，forks／issues／近期 commit 佐證未見報導（細節未載）。
+- **來源：** GitHub Search；[原文](https://github.com/eliautobot/my-virtual-office)
+- **成熟度：** ⏳ 新興（本庫首次收錄，剛發布專案，尚無第三方使用回饋）
 
 #### Show HN: Vespin——開源 Slack 風格工作空間，統一操作多個 coding agent（2026-12-21）
 

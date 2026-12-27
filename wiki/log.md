@@ -11202,3 +11202,24 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知：1 筆 H-7b4ed8（商業 → 人物：吳永輝離開 ByteDance 是否達建頁門檻，待下輪人物記者判斷）
 - 安全政策記者本輪無頁面異動：4 則條目（Gizmodo／The Decoder／Wccftech／TIKR Musk）皆「可讀內文：無（只有標題）」，依機械閘（ENFORCE_FROM=2026-12-24）不寫入，與 12-24、12-25 既有先例一致
 - 分類複核：排除 1 則（Three.js 耶誕故事動畫，與 Claude/Anthropic 無關），複核記者確認維持排除
+
+## 2026-12-27 Ingest
+
+- 來源日報：[[news/2026-12-27]]
+- 更新頁面：
+  - **功能**：entities/claude-code-known-issues、entities/claude-code
+  - **商業**：entities/pricing-incidents
+  - **安全政策**：topics/claude-research-use-restrictions
+  - **社群**：topics/community-tech-discussions、topics/community-memory、topics/community-interfaces、topics/community-skills、topics/community-tech-patterns（母頁 callout＋路由表「最後動態」欄）
+- 新增頁面：無
+- feature-radar：本日無新功能
+- index：無狀態變更
+- 摘要：官方面無新發布，當日全為社群訊號——HN／Reddit 一則 589 分討論警告 Opus 5.6 使用者自行排查專案與技能是否遭不良修改，另一則 28 分貼文記錄 Claude／Codex 拒絕自我滲透測試而改用 DeepSeek 完成；功能面兩則 GitHub Issues（訊息佇列功能請求、方案重置時間顯示消失）分別落地已知問題頁與計費事故頁；社群面新增 Mote（跨工具記憶）、my-virtual-office（多 agent 可視化）、QA agent 假陽性發現三個新節點
+- 呈現品質：全部通過
+- 品質備註：（無）
+- 分類回退：無
+- 轉知：1 筆 H-b23ae5（社群 → 功能：待評估 Claude／Codex 安全防護拒絕滲透測試的負向對照是否入 `topics/official-community-gap`，以及本輪三則社群新節點是否對應官方功能缺口）
+- 功能記者標出一則結構性問題（本機承接）：issue #50246（訊息佇列模式）08-25 已因 90 天無新回報封存進 `entities/claude-code-archive.md`（line 491），今日互動回溫（85 留言／257 讚）又寫回 `claude-code-known-issues.md`，同一事實暫時兩處並存；規則檔未載封存條目重新活躍時的處理程序，留待下次 `/wiki-lint` 判斷是否在 archive 該列加「後續互動見 known-issues」指路或移除重複
+- 安全政策記者判定：「If using Opus 5.6, check your projects and skills with a different provider」（HN/Reddit 589 分）屬社群論述與預防性警告，無具名事件、PoC 或官方確認，不符安全政策各頁「可查證具體事件」入口判準，未寫入安全政策頁面，改由社群記者從熱度角度收錄
+- 分類複核：排除 11 則（1 則行銷／代付服務推廣頁、1 則通用職涯討論串、2 則與 Claude/Anthropic 無關的通用技術文章、6 則 Show HN 周邊工具因互動分數 1–3 分同時低於「中」「低」兩檔門檻，1 則摘要僅存殼層但依標題與 URL 判類後仍不足），複核記者確認全數維持排除；其中 4 則（Rex-agent／Jig Screen／Hench／Video Skills）今日在日報 ⭐ 以「同日 4 款 Claude Code 周邊工具亮相」聚合訊號方式收錄，但個別分數未達 wiki 收錄門檻
+- market 判讀：本日無訊號（檢視 11 則不重複條目，最接近門檻者為「Resets disappeared」計費顯示問題，但官方未定性成因、缺具體數字，未達營收品質訊號門檻，不開新則；四子頁里程碑探針今日無命中）

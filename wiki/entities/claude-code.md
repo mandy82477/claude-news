@@ -32,11 +32,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-26
+**最後更新：** 2026-12-27
+**最後新聞更新：** 2026-12-27
 
-> **最新動態**（2026-12-26）
-> - **已知問題**：新增 VS Code 擴充功能 Bash 工具結果暴增 bug（#116934）與工作狀態撐過 compaction 功能請求（#70555），詳見 [[entities/claude-code-known-issues|已知問題]]。
+> **最新動態**（2026-12-27）
+> - **已知問題**：新增額度重置時間點欄位消失 bug（#120099）；訊息佇列模式功能請求（#50246）互動衝上 85 留言、257 讚，詳見 [[entities/claude-code-known-issues|已知問題]]。
 
 ---
 
@@ -67,7 +67,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-26 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-27 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-23 |
 | hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-23 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
