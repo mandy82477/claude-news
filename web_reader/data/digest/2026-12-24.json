@@ -400,11 +400,6 @@
       "pageType": "topic"
     },
     {
-      "id": "claude-research-use-restrictions",
-      "name": "Claude 會擋哪些正當工作、被擋了怎麼辦",
-      "pageType": "topic"
-    },
-    {
       "id": "market-signals-customers",
       "name": "定價、通路與客戶這則怎麼判",
       "pageType": "topic"

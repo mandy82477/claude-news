@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-10-25"
 last_news_update: "2026-05-27"
 status_main: "resolved"
-days_since_news: 213
+days_since_news: 214
 parent: "entities/boris-cherny"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 213
+days_since_news_subtree: 214
 inbound_links: 0
 attribution_count: 0
 attribution_last: null

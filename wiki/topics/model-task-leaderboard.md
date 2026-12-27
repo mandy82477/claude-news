@@ -7,11 +7,11 @@ last_updated: "2026-12-26"
 last_news_update: "2026-12-26"
 update_freq: "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 30
 attribution_count: 1
 attribution_last: "2026-12-26"

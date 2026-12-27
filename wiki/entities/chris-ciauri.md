@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-12-25"
 last_news_update: "2026-06-19"
 status_main: "active"
-days_since_news: 190
+days_since_news: 191
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 190
+days_since_news_subtree: 191
 inbound_links: 0
 attribution_count: 0
 attribution_last: null

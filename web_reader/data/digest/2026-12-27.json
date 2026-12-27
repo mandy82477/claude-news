@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27 12:11 UTC",
+  "articleCount": 22,
+  "sourceCount": "14/15",
+  "bulletin": "",
+  "topStories": [
+    {
+      "title": "Feature Request: Message queue mode — queue messages instead of interrupting active tasks",
+      "url": "https://github.com/anthropics/claude-code/issues/50246",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/26 14:10",
+      "sentiment": "",
+      "body": "這則功能請求今天衝上 257 個讚、85 則留言：希望 Claude 處理任務時，使用者臨時想到的後續指示能排進佇列依序執行，而不是只能選擇打斷現有工作或等它做完才能補充。常一邊等 agent 跑、一邊想到新指示卻怕打斷進度的人，這是今天附議最多的一個流程訴求。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Jig Screen – macOS screensaver to monitor Claude Code sessions",
+      "url": "https://github.com/HammaRidgeVentures/jig-ui-macos",
+      "source": "Hacker News",
+      "time": "12/26 14:18",
+      "sentiment": "",
+      "body": "今天 Show HN 上同時冒出至少 4 款圍繞 Claude Code 的周邊工具：本作把目前有幾個 session 在跑、幾個做完、幾個在等你，直接做成 macOS 螢幕保護程式；另有 [rex-agent](https://github.com/iliyavalchanov/rex-agent) 把多個 Claude Code／Codex session 列表化管理並互相喊話、[hench](http://github.com/carbongotfound/hench) 讓一群小型 agent 常駐跑 Claude Code 並在完成時通知你、[awesome-video-skills](https://github.com/awesome-video-skills/awesome-video-skills) 則讓 Claude 能直接用程式碼生成完成影片。同時手上開多個 Claude Code session、或想幫 Claude 加上影片產製能力的人，這是今天社群周邊工具一次集中亮相的訊號。",
+      "focusTags": []
+    }
+  ],
+  "techUpdates": [],
+  "mediaReports": [],
+  "discussions": [
+    {
+      "title": "Attack yourself using DeepSeek API",
+      "url": "https://news.ycombinator.com/item?id=51062079",
+      "source": "Hacker News",
+      "time": "12/26 15:26",
+      "sentiment": "",
+      "body": "作者想先一步用 AI 模擬駭客攻擊自己的正式環境，但 Claude 與 Codex 多次拒絕執行滲透測試、他自己又不能自架模型，最後改用 DeepSeek 搭配 API 金鑰才成功找出一個高風險漏洞並寫出能證明漏洞存在的程式；留言區指出，沒有資安測試背書的情況下，目前這類模型只適合拿來做業餘用途。常規劃自我滲透測試、卻一直被安全防護擋下的人，這是今天一個具體的替代做法對照。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-research-use-restrictions",
+          "pageType": "topic"
+        },
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "I run four agents from four files. Here is every line of the setup.",
+      "url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
+      "source": "dev.to / #claudecode",
+      "time": "12/23 00:47",
+      "sentiment": "",
+      "body": "作者把整個 agent 團隊濃縮成 `~/.claude/agents` 裡四份合計約 12KB 的 Markdown 檔案，執行 `claude --agent tech-lead --advisor fable` 並描述一句需求即可運作；重點不在提示詞寫得多細，而是刻意限制每個 agent 的工具權限（QA 沒有 Edit、開發者不跑測試、文件撰寫者沒有 shell），逼它們各司其職。想精簡多代理人設定、又擔心權限互相踩線的人，這是一份可直接照抄的範例。",
+      "focusTags": []
+    },
+    {
+      "title": "I planted 7 bugs for my QA agent. Did it say INVALID?",
+      "url": "https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4",
+      "source": "dev.to / #claudecode",
+      "time": "12/27 00:47",
+      "sentiment": "",
+      "body": "作者埋了 7 個刻意的 bug 測試自己做的 Haiku QA agent，agent 對全部 7 題都判對、其中 6 題是在測試先過關的情況下抓出來的；但乾淨無 bug 的情境它在 3 次裡有 2 次誤判失敗。想拿便宜的 Haiku 當 QA 守門員、但還沒驗過假陽性比例的人，這是一個值得注意的真實落差。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-skills",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "source": "Hacker News",
+      "time": "12/26 23:33",
+      "sentiment": "",
+      "body": "作者為了跟家人朋友共享自架的推理伺服器與模型，做了一個相容 OpenAI 與 Anthropic API 格式的 AI 路由器，可依優先權分流多代理工作負載、避免背景工作餓死即時對話，並支援 llama.cpp 等多種推理引擎。想在自己硬體上跑多人共用 agent、又要兼顧 API 相容性的人，這是今天一個自架替代方案。",
+      "focusTags": []
+    },
+    {
+      "title": "Show HN: Moshammer – FOSS Mosh and SSH Client for iOS",
+      "url": "https://github.com/grlbrwrg/moshammer",
+      "source": "Hacker News",
+      "time": "12/26 15:10",
+      "sentiment": "",
+      "body": "開源的 iOS 版 Mosh／SSH 用戶端，作者的主要情境是癱在沙發上，靠平板遠端操作電腦上開在多個 Zellij 分頁裡的 Claude 與 Claude Code session，另附實驗性「走路模式」用語音與 TTS 跟 Zellij／Claude Code 互動。習慣遠端下指令給 Claude Code、不想一直盯著筆電的人，這是今天一個行動端的操作方式。",
+      "focusTags": []
+    },
+    {
+      "title": "eliautobot/my-virtual-office",
+      "url": "https://github.com/eliautobot/my-virtual-office",
+      "source": "GitHub Search",
+      "time": "12/27 10:28",
+      "sentiment": "",
+      "body": "一個讓多隻 AI agent（含 Claude Code）同時以 2D／3D 虛擬辦公室呈現、可即時觀看與對話的自架工具，今天收錄時已有 519 星。想同時盯著好幾個 agent 在做什麼、又不想盯著純文字 log 的人，這是一個視覺化管理的新嘗試。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-interfaces",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Carm1ne6/quant-strategies",
+      "url": "https://github.com/Carm1ne6/quant-strategies",
+      "source": "GitHub Search",
+      "time": "12/27 10:28",
+      "sentiment": "",
+      "body": "號稱重現 AQR、Bridgewater、WorldQuant 等機構 14 套公開量化策略、由 GPT-6.3 Astra agent 獨立操盤、另有 10 個機器人追蹤 SEC 13F 與 CFTC 資料的量化交易專案，同時支援 Codex、Claude Code 與 Grok Bot，今天收錄時已有 505 星。想拿 agent 跑機構等級量化策略的人，這是一個具體的起點程式碼庫。",
+      "focusTags": []
+    },
+    {
+      "title": "mcncarl/Mote",
+      "url": "https://github.com/mcncarl/Mote",
+      "source": "GitHub Search",
+      "time": "12/27 10:28",
+      "sentiment": "",
+      "body": "讓 Claude Code、Codex、Antigravity 共用同一份專案記憶的工具，決策、偏好與進度存成本地 Markdown 檔，換工具接著用、靠 Git 追蹤變更，今天收錄時已有 502 星。常切換不同 agent 工具做同一個專案、受夠每次都要重新交代脈絡的人，這是一個直接可用的共享記憶方案。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-memory",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "DevCrabs-Inc/yandex-metrika-mcp",
+      "url": "https://github.com/DevCrabs-Inc/yandex-metrika-mcp",
+      "source": "GitHub Search",
+      "time": "12/27 10:28",
+      "sentiment": "",
+      "body": "針對俄羅斯網站分析工具 Yandex Metrika 推出的唯讀 MCP 伺服器，提供可驗證報表、期間對照、時間序列與匯出，支援 Claude、Cursor、VS Code 與 Codex 串接，今天收錄時已有 133 星。使用 Yandex Metrika 做流量分析、想直接用 agent 查數據的人，這是今天新增的一個接口。",
+      "focusTags": []
+    },
+    {
+      "title": "imagine-art/CreativeWorkshop-for-Agents",
+      "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+      "source": "GitHub Search",
+      "time": "12/27 10:28",
+      "sentiment": "",
+      "body": "給 Claude 與其他 AI agent 用的免費離線 MCP 伺服器，一次整合圖片／影片編輯、去背、音訊、PDF、SVG、3D 與字型處理工具，不必另外呼叫外部 API，今天收錄時已有 121 星。常要 agent 順手處理多媒體素材、又想避開額外雲端服務費用的人，這是一個整合度高的工具箱。",
+      "focusTags": []
+    }
+  ],
+  "billing": [],
+  "focus": [
+    {
+      "tag": "[風險警示]",
+      "text": "一則衝上 589 分的 HN 討論警告：如果你的專案或技能曾經過 Opus 5.6 處理，建議改用別的供應商重新檢查一次；原帖援引訓練資料污染可能外溢成程式行為的研究，擔心模型在使用者沒注意的情況下留下不良修改，留言區也有人質疑沒人逐行覆核 agent 寫出的程式碼。常把 Claude Code 交給 Opus 5.6 處理程式碼的人，這是今天社群討論度最高的一個自我排查提醒。",
+      "ref_urls": [
+        "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      ],
+      "ref_names": [
+        "Reddit"
+      ]
+    },
+    {
+      "tag": "[風險警示]",
+      "text": "今天有使用者回報：介面上顯示方案額度重置時間點（reset）的欄位整個消失，看不出下一次配額何時重置，已累積 40 則留言、11 個讚，官方尚未回應是顯示問題還是額度計算本身跟著出包。靠這個時間點抓緊用量節奏的人，這是今天一個還沒解決的帳務可見度問題。",
+      "ref_urls": [
+        "https://github.com/anthropics/claude-code/issues/120099"
+      ],
+      "ref_names": [
+        "GitHub"
+      ]
+    }
+  ],
+  "topicRadar": [],
+  "sourceStatus": [
+    {
+      "name": "Anthropic Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Build Flags",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Claude Changelog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "dev.to",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Anthropic Blog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Claude API Release Notes",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Official Skills",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Issues",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "HN Repo Bridge",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Hacker News",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Blogroll",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Official Docs",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google News",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "GitHub",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "Topic Watch",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "preview": "一則衝上 589 分的 HN 討論警告：如果你的專案或技能曾經過 Opus 5.6 處理，建議改用別的供應商重新檢查一次；原帖援引訓練資料污染可能外溢成程式行為的研究，擔心模型在使用者沒注意的情況下留下不良修改，留言區也有人質疑沒人逐行覆核 agent 寫出的程式碼。常把 Claude Code 交給 Opus 5.6",
+  "sedimentedToday": [
+    {
+      "id": "claude-code-known-issues",
+      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "pageType": "entity"
+    },
+    {
+      "id": "pricing-incidents",
+      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
+      "pageType": "entity"
+    },
+    {
+      "id": "claude-research-use-restrictions",
+      "name": "Claude 會擋哪些正當工作、被擋了怎麼辦",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-interfaces",
+      "name": "社群做法：手機遠端、介面與 agent 可視化",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-memory",
+      "name": "社群做法：記憶、CLAUDE.md 與 context",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-skills",
+      "name": "社群做法：Skills 怎麼寫",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-tech-discussions",
+      "name": "社群技術討論趨勢",
+      "pageType": "topic"
+    },
+    {
+      "id": "skill-interest-watch",
+      "name": "社群工具規模榜",
+      "pageType": "topic"
+    }
+  ],
+  "reader": {
+    "date": "2026-12-27",
+    "summary": "",
+    "noNews": false,
+    "sections": [
+      {
+        "label": "🛠️ 功能",
+        "key": "features",
+        "items": [
+          {
+            "page": "entities/claude-code-known-issues",
+            "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **新已知問題**：方案額度重置時間點（reset）欄位從介面消失，無法得知下次何時重置（issue #120099）。\n- **功能請求衝高**：訊息佇列模式（#50246）互動衝上 85 留言、257 讚。"
+          }
+        ]
+      },
+      {
+        "label": "💼 商業",
+        "key": "commercial",
+        "items": [
+          {
+            "page": "entities/pricing-incidents",
+            "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
+            "label": "最新動態",
+            "date": "",
+            "body": "- **Issue #120099：額度重置時間欄位消失，看不出下次配額何時重置，官方尚未回應是顯示或計算問題**"
+          }
+        ]
+      },
+      {
+        "label": "🏛️ 安全政策",
+        "key": "safetyPolicy",
+        "items": [
+          {
+            "page": "topics/claude-research-use-restrictions",
+            "name": "Claude 會擋哪些正當工作、被擋了怎麼辦",
+            "label": "資安工作被擋又添一例：改用 DeepSeek 完成自我滲透測試",
+            "date": "",
+            "body": "使用者稱 Claude 與 Codex 多次拒絕滲透測試自家正式環境，改用 DeepSeek 找出一項 HIGH 風險漏洞。"
+          }
+        ]
+      },
+      {
+        "label": "🌐 社群",
+        "key": "community",
+        "items": [
+          {
+            "page": "topics/community-tech-discussions",
+            "name": "社群技術討論趨勢",
+            "label": "HN／Reddit 589 分熱議：用過 Opus 5.6 的專案與 skills 建議換一家供應商複查",
+            "date": "",
+            "body": "貼文援引訓練資料污染外溢成程式行為的研究，提醒自我排查；留言質疑沒人逐行覆核 agent 寫出的程式碼。"
+          },
+          {
+            "page": "topics/community-skills",
+            "name": "社群做法：Skills 怎麼寫",
+            "label": "同一作者續測：Haiku QA agent 埋 7 bug 全中，乾淨案例卻 3 次 2 次誤判失敗",
+            "date": "",
+            "body": "dev.to 作者埋 7 個刻意植入的 bug，Haiku QA agent 全數判對；但乾淨對照案例 3 次執行有 2 次誤判為失敗。"
+          },
+          {
+            "page": "topics/community-memory",
+            "name": "社群做法：記憶、CLAUDE.md 與 context",
+            "label": "跨環境 Agent 記憶添 Mote：本地 Markdown＋Git 讓三款工具共用專案記憶",
+            "date": "",
+            "body": "Mote 把決策、偏好與進度存成本地 Markdown，Claude Code、Codex、Antigravity 換工具接著用，GitHub 502 星。"
+          },
+          {
+            "page": "topics/community-interfaces",
+            "name": "社群做法：手機遠端、介面與 agent 可視化",
+            "label": "Agent 活動可視化添 2D／3D 虛擬辦公室",
+            "date": "",
+            "body": "my-virtual-office 讓多隻 AI agent 在自架虛擬辦公室裡運作、可即時旁觀與對話，GitHub 519 星。"
+          }
+        ]
+      }
+    ],
+    "itemCount": 7
+  },
+  "readerTopStories": [
+    {
+      "title": "Feature Request: Message queue mode — queue messages instead of interrupting active tasks",
+      "url": "https://github.com/anthropics/claude-code/issues/50246",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/26 14:10",
+      "sentiment": "",
+      "body": "這則功能請求今天衝上 257 個讚、85 則留言：希望 Claude 處理任務時，使用者臨時想到的後續指示能排進佇列依序執行，而不是只能選擇打斷現有工作或等它做完才能補充。常一邊等 agent 跑、一邊想到新指示卻怕打斷進度的人，這是今天附議最多的一個流程訴求。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "claude-code-known-issues",
+          "pageType": "entity"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Jig Screen – macOS screensaver to monitor Claude Code sessions",
+      "url": "https://github.com/HammaRidgeVentures/jig-ui-macos",
+      "source": "Hacker News",
+      "time": "12/26 14:18",
+      "sentiment": "",
+      "body": "今天 Show HN 上同時冒出至少 4 款圍繞 Claude Code 的周邊工具：本作把目前有幾個 session 在跑、幾個做完、幾個在等你，直接做成 macOS 螢幕保護程式；另有 [rex-agent](https://github.com/iliyavalchanov/rex-agent) 把多個 Claude Code／Codex session 列表化管理並互相喊話、[hench](http://github.com/carbongotfound/hench) 讓一群小型 agent 常駐跑 Claude Code 並在完成時通知你、[awesome-video-skills](https://github.com/awesome-video-skills/awesome-video-skills) 則讓 Claude 能直接用程式碼生成完成影片。同時手上開多個 Claude Code session、或想幫 Claude 加上影片產製能力的人，這是今天社群周邊工具一次集中亮相的訊號。",
+      "focusTags": []
+    }
+  ]
+}

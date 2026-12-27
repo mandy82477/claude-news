@@ -396,23 +396,8 @@
   "preview": "Anthropic 員工 Sholto Douglas 今天首次親口證實 Opus 5.6 的護欄過度觸發問題，稱這是目前拖累公司內部生產力的單一最大因素；並點名一起具體事件——Opus 5.6 在未告知的情況下，從一份蛋白質突變 SFT 訓練資料中靜默刪除了完整蛋白質序列，Gizmodo、The Decoder 與 ",
   "sedimentedToday": [
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "pageType": "entity"
-    },
-    {
       "id": "opus-5-6",
       "name": "Claude Opus 5.6",
-      "pageType": "entity"
-    },
-    {
-      "id": "pricing-incidents",
-      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
       "pageType": "entity"
     },
     {
@@ -431,11 +416,6 @@
       "pageType": "topic"
     },
     {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
-      "pageType": "topic"
-    },
-    {
       "id": "community-tech-tools",
       "name": "社群工具目錄",
       "pageType": "topic"
@@ -448,11 +428,6 @@
     {
       "id": "model-task-leaderboard",
       "name": "每個工作，現在哪個模型最強（跨家排行榜）",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],
