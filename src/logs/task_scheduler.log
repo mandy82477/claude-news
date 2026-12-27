@@ -2209,3 +2209,12 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-watchdog-push STARTED 2026-12-27T01:31:34Z]
 [週日 2026/12/27 01:34:26.00] Watchdog push SENT - 每日新聞 2026-12-26 產出齊全，但 daily-watchdog-push 01:31 UTC 班開跑後無結果紀錄（中途斷，疑撞用量上限），查該班 run log
 [cloud daily-news-pipeline-cloud STARTED 2026-12-27T12:07:44Z]
+[週日 2026/12/27 12:39:03.00] === Agent pipeline start (2026-12-27) ===
+[週日 2026/12/27 12:39:03.00] Aggregator OK
+[週日 2026/12/27 12:39:03.00] Wiki ingest OK
+[週日 2026/12/27 12:39:03.00] Building web reader...
+測試失敗 1 案（check_devpractice_state）- REPAIRED: 補跑 devpractice_diff.py mark 並 commit data/devpractice_state.json
+測試全綠 - web build 放行
+[週日 2026/12/27 12:39:03.00] Single push done (news + wiki + web)
+[週日 2026/12/27 12:39:03.00] === Pipeline complete (agent) ===
+[cloud daily-news-pipeline-cloud OK 2026-12-27T12:39:03Z]
