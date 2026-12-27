@@ -5742,7 +5742,7 @@
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 18,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://bento.threedots.tech": {
     "first_emitted": "2026-12-23",
@@ -7562,146 +7562,146 @@
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 589,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/eliautobot/my-virtual-office": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 519,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/Carm1ne6/quant-strategies": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 505,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/mcncarl/Mote": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 502,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/DevCrabs-Inc/yandex-metrika-mcp": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 133,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/imagine-art/CreativeWorkshop-for-Agents": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 121,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/lashbrookauda-design/anthropic-claude-3-7-code-vcc-guide": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 105,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/anthropics/claude-code/issues/50246#b1bc75f76bfed893": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 85,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.ycombinator.com/item?id=51067587": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 43,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/anthropics/claude-code/issues/120099#8c6b1937537c67f6": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 40,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://news.ycombinator.com/item?id=51062079": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 28,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 10,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/boristsr/buncha.ai": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 3,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/devgyurak/asyncopation": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 3,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/grlbrwrg/moshammer": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 2,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/iliyavalchanov/rex-agent": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 2,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/HammaRidgeVentures/jig-ui-macos": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 2,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 1,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/awesome-video-skills/awesome-video-skills": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 1,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "http://github.com/carbongotfound/hench": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 1,
-    "digest_confirmed": false
+    "digest_confirmed": true
   },
   "https://github.com/Rynia/vibebrake": {
     "first_emitted": "2026-12-27",
     "last_emitted": "2026-12-27",
     "last_seen": "2026-12-27",
     "score_at_emit": 1,
-    "digest_confirmed": false
+    "digest_confirmed": true
   }
 }
