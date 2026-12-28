@@ -2234,3 +2234,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-news-pipeline-cloud STARTED 2026-12-28T17:07:33Z]
 [週一 2026/12/28 17:08:10.71] === Agent pipeline start (2026-12-28) ===
 [週一 2026/12/28 17:08:10.72] ABORTED - digest already exists (2026-12-28)
+[cloud daily-news-pipeline-cloud STARTED 2026-12-28T22:07:34Z]
