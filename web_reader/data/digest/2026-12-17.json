@@ -425,11 +425,6 @@
       "id": "claude-slides",
       "name": "Claude Slides",
       "pageType": "entity"
-    },
-    {
-      "id": "community-guardrails",
-      "name": "社群做法：規則強制、審查與安全",
-      "pageType": "topic"
     }
   ],
   "reader": {

@@ -385,11 +385,6 @@
       "pageType": "entity"
     },
     {
-      "id": "ai-agent-safety-product-vulns",
-      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
-      "pageType": "topic"
-    },
-    {
       "id": "anthropic-ipo",
       "name": "Anthropic 上市與財報",
       "pageType": "topic"
@@ -407,11 +402,6 @@
     {
       "id": "market-signals-ipo",
       "name": "IPO 與財務揭露這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals",
-      "name": "投資訊號判讀",
       "pageType": "topic"
     }
   ],
