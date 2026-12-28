@@ -32,12 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-27
+**最後更新：** 2026-12-28
 **最後新聞更新：** 2026-12-27
 
-> **最新動態**（2026-12-27）
-> - **已知問題**：已存的額度重置券到期前消失（#120099）；訊息佇列（#50246）基本功能官方已有（忙碌時按 Enter 即排入），只剩「等整個回合結束才送」未做，見 [[entities/claude-code-known-issues|已知問題]]。
-> - **升版注意**：跟 latest 升過 2.1.354，預設 Opus／Sonnet 改 5.6 且 effort 回到 medium，逐項見 [[entities/claude-code-releases#現在該跟哪條]]。
+> **最新動態**（2026-12-28）
+> - **已知問題**：Claude Code on the web／Cowork 部分 session 一度無回應已解決，請自行確認檔案完整，見 [[entities/claude-code-known-issues|已知問題]]。
+> - **功能**：指令總表新增 `/fast [on|off]` 切換 fast mode，見 [[entities/claude-code-features|功能用法]]。
 
 ---
 
@@ -68,9 +68,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-27 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2026-12-28 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-23 |
-| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-23 |
+| hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-28 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
 
 ## 現況

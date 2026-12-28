@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-28
+**最後新聞更新：** 2026-12-28
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防護研究為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **Anthropic 與 OpenAI 新模型被稱具備更強攻擊性網攻能力**（2026-12-23）
-> The Hacker News 報導兩家近期新模型攻擊性資安能力增強，僅標題可用；具體模型與提升幅度未載。
+> **工程師稱「Claude 該被允許致命」掀議，官方憲法明文禁止**（2026-12-28）
+> Anthropic 工程師 Michael Graczyk 稱特定情境下應允許 Claude 致命、貼文後遭刪除；憲法已明文「不得殺害或剝奪大部分人類的權力」。
 ---
 
 ## 摘要
@@ -59,6 +59,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **企業端整合**：11-09 IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
   - 12-18 Anthropic 為 Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶；Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多三天；均僅標題層級。
 - **官方政策表態**：12-21 發布更新版 Claude Constitution，Business Insider 稱列「七誡」、Al Jazeera 稱目的為遏制 AI 濫用；憲法全文未讀，詳見技術彙整。
+  - 12-27 Anthropic 工程師 Michael Graczyk 公開主張特定情境下應允許 Claude 致命，貼文隨後遭本人刪除；憲法原文已含「不得殺害或剝奪大部分人類的權力」一條，與 12-21 條目同屬一份憲法，詳見技術彙整。
   - 12-17 Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽階段。
 - **Glasswing**：啟動與擴張時間表見 [[entities/mythos#Project Glasswing]]；第三方計數（VulnCheck，11-10）為可歸因 Anthropic 的 CVE 442 筆、僅 2 筆在野利用，Anthropic 回報的 37,966 筆發現中 19.4% 已公開、217 筆標已修復。
 - **禁用途、防守方放行與誤擋**：12-09 起使用政策禁止研發突破主流加密的新方法；資安、生命科學工作可申請放行計畫，申請過了仍被擋的回報自 08-12 起未解。逐類寫法與申請表見 [[topics/claude-research-use-restrictions]]。
@@ -91,6 +92,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-27 | 摩擦 | Michael Graczyk（Anthropic 工程師）公開主張特定情境下應允許 Claude 致命，貼文遭本人刪除；憲法明文禁止殺害或剝奪大部分人類權力 | HN（兩串共 665 分，4 個來源）＋Kotaku／ZeroHedge；個人言論非官方立場，憲法條文為官方一手 |
 | 12-22 | 能力 | The Hacker News：Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力 | 單一來源，僅標題層級；具體模型名稱與能力提升幅度未載 |
 | 12-21 | 防護 | Anthropic Blog／Business Insider／Al Jazeera：發布更新版 Claude Constitution，Business Insider 稱列「七誡」 | 官方一手＋3 來源（HN 35 分）；憲法全文與「七誡」對應條文均未見報導 |
 | 12-18 | 防護 | Anthropic：Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 官方一手（changelog），僅標題層級；beta 條件、涵蓋範圍均未載 |
@@ -136,6 +138,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### 2026-12
 
 本月的加密研究禁令（12-09）、學界反彈與 XSS 稽核被拒（12-22）已搬到 [[topics/claude-research-use-restrictions]]。
+
+#### Kotaku／ZeroHedge／Hacker News：Anthropic 工程師公開主張「Claude 該被允許致命」，貼文遭刪除；官方憲法明文禁止殺害或剝奪大部分人類（2026-12-27 新增）
+
+- **揭露來源**：Google News／Kotaku（12-28 01:04 UTC，HN＋Google News，155 分，3 來源）；Hacker News（ZeroHedge，152 分）；Hacker News（nicodalporto 討論串，460 分，2 來源）；Hacker News（mgrczyk 原始貼文串，53 分）
+- **核心主張**：具名 Michael Graczyk 的 Anthropic 工程師（媒體稱其訓練 Claude）回應一名數學教授的提問時，主張特定情境下應允許 Claude 致命，並稱「掌權的菁英不需要是人類」；貼文隨後遭本人刪除
+- ZeroHedge 轉述 Graczyk 另有發言：「『控制』本身是一種幻覺」「文明在功能上已是一種交接，不亞於交給已對齊超級智能」「多數人在狹窄範圍外對人生沒有自主權」
+- **與官方憲法的關係**：ZeroHedge 與 Kotaku 均指出，Graczyk 發文前幾天 Anthropic 已更新 Claude 憲法（見上方 12-21 條目），明文指示 Claude 絕不殺害或剝奪「大部分人類」的權力；事件呈現個人工程師言論與公司成文政策方向相反的落差
+- **性質判斷**：答不出母頁四問（非評測越界、非外部內容注入或自我擴散、非既有產品漏洞）——屬「非資安的官方政策表態」範疇下的個人言論與官方立場落差，列入本頁「官方政策表態」系列；Graczyk 其人與 Anthropic 是否處置屬人物線角度，本頁不重複
+- **可信度評估**：Graczyk 的 Anthropic 工程師身分由 Kotaku／ZeroHedge 兩家媒體查證；原始貼文已刪除，內容僅存於媒體轉述與截圖，未見 Anthropic 官方就此事表態；HN 兩串合計逾 600 分、4 個來源，訊號強度高，但內容多為個人意見辯論而非新事實
+- ❓ **待查證**（標 2026-12-28｜查 Michael Graczyk、elite do not need to be human｜複 2027-01-11）｜**Anthropic 官方是否回應**：僅見 Graczyk 本人刪文，未見 Anthropic 公司對該名工程師言論的官方回應或處置
 
 #### The Hacker News：Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力（2026-12-22 新增）
 
@@ -701,6 +713,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-27
+- **[📋 新增，4 來源，HN 逾 600 分] Kotaku／ZeroHedge：Anthropic 工程師 Michael Graczyk 公開主張特定情境下應允許 Claude 致命，貼文遭本人刪除**：事件與 12-21 憲法更新的「不得殺害或剝奪大部分人類」條文方向相反，詳見「## 技術彙整」
 
 #### 2026-12-22
 - **[📋 新增，單一來源，僅標題] The Hacker News：Anthropic 與 OpenAI 新一代模型都具備更強攻擊性資安能力**：未指名具體模型與提升幅度，詳見「## 技術彙整」

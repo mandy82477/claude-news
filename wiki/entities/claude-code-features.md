@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-25
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2026-12-28
+**最後新聞更新：** 2026-12-28
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：核心功能、桌面版功能地圖、hooks、subagent 原文照搬；母頁現況的 23 條桌面版文件異動與「開發者須知」中屬用法的 8 條一併搬來；hooks 結論句依官方權限文件改寫、subagent 補平行分派一句（查證 2026-11-01） %%
 
-> **最新動態**（2026-12-23）
-> `/advisor` 確定 2027-01-05 起預設關閉；Console API key 不再能改 telemetry destination；Projects 進入 beta 跨 project 互傳訊息。
+> **最新動態**（2026-12-28）
+> 指令總表新增 `/fast [on|off]` 切換 fast mode；桌面版文件新增 `API_TIMEOUT_MS`，本機 session 預設逾時 15 分鐘。
 
 ---
 
@@ -53,6 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **`/big-bets [area or idea]`**（官方指令總表新增，2026-12-22 查證，[指令總表](https://code.claude.com/docs/en/commands.md)）：開一個雲端 session 找「最能賺錢或省錢的工作」；逐步開放中，`/` 選單是否列出視帳號而定，需 Claude Code v2.1.354 以上。
 - **`/desktop`**（官方指令總表新增，2026-12-22 查證，[指令總表](https://code.claude.com/docs/en/commands.md)）：把目前 session 接續到 Claude Desktop（原文截斷，細節未載）。
+- **`/fast [on|off]`**（官方指令總表新增，2026-12-28 查證，[指令總表](https://code.claude.com/docs/en/commands.md)）：可在 Claude 工作時即時切換 fast mode；非互動模式（`-p`）下的可用性受限，fast mode 本身的效果未載，細節見 [fast-mode 文件](https://code.claude.com/docs/en/fast-mode.md)。
 - **CLAUDE.md** — 專案級別的 AI 指令設定
 - **Hooks** — 在特定事件前後注入自定義邏輯（如：修改代碼後強制跑測試）
 - **Skills** — 可複用的任務封裝單元，Claude 透過描述自動觸發；官方產品線與生態詳見 [[entities/claude-skills]]
@@ -67,6 +68,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
     - 2026-10-25 Forkast News 的「限量發布」措辭官方未用。
 - **Memories** — 跨 session 的持久記憶（Managed Agents Beta）
 - **Claude Artifacts 負向對照（訊號待驗）**：Show HN「r3, A local alternative to Claude Artifacts」（2026-09-26）主張本地替代方案優於官方 Artifacts；僅單一 HN 貼文、2 分，未附測試方法或具體指標，證據不足
+- **Claude／Codex 安全防護負向對照（訊號待驗）**：HN「Attack yourself using DeepSeek API」（2026-12-26）作者自述 Claude／Codex 拒絕執行自我滲透測試任務，改用 DeepSeek＋API 金鑰找出一個高風險漏洞；僅單一 HN 貼文、28 分，未附第三方驗證方法，證據不足
 - **1Password 整合已確認**（查證日 2026-09-20，[Claude Help Center](https://support.claude.com/en/articles/15936181-get-started-with-1password-for-claude)）：「1Password for Claude」為 beta 功能，適用 Pro／Max／Team／Enterprise 付費方案，僅支援 macOS 版 Claude Desktop；於 Desktop「設定 > Connectors」連結 1Password 後，Claude 遇到登入頁面時向 1Password 請求憑證，1Password 顯示欲使用的項目並經生物辨識確認，憑證由 1Password 直接填入頁面，密碼與一次性驗證碼皆不進入模型的 context、記憶體或 Anthropic 系統；Team／Enterprise 組織預設關閉，須由 Owner 於組織設定手動開啟。
 - **Claude Platform 基礎設施同週多項轉正式發布（12-15～12-16，Claude Changelog）**：Rust SDK 公開測試（`cargo add anthropic`）；OpenTelemetry 追蹤全面 GA（含 AWS／Google Cloud 代管版）。
   - 同批：MCP tunnels GA（Claude Enterprise，免開防火牆連接埠）；SSH sessions GA（桌面版 Code 分頁，跑遠端機器上的 Claude Code）。
@@ -186,6 +188,7 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 - 本頁沒有桌面版文件對應條目；機制見「Subagent 型別差異對照」軸線 4。
 
 **其他**
+- 12-28：新增 `API_TIMEOUT_MS` 環境變數說明——本機 session 預設逾時 15 分鐘，需更長逾時須改裝 CLI 並自行在 shell 設定，細節見時序。
 - 12-18：新增「Move a chat to Claude Code」——把一般聊天搬進 Claude Code session，Add the chat（保留原聊天）或 Move the chat（移走）兩種方式；本機存一份聊天副本，資料保留與刪除方式另有說明；整合終端機說明改寫。
 - 12-17：新增多個 MCP 工具類別說明（瀏覽器操作、電腦操作、Chrome 外掛、iOS 模擬器、MCP registry 等）；新增「從置中的提示框開始一個 session」操作說明。
 - 12-10：Session 列表新增文件說明——hover 標題列顯示「Group and sort」icon 可點擊；新增登入所需的 captcha 網域白名單（`challenges.cloudflare.com`、`hcaptcha.com` 等，封鎖會擋到登入流程）；面板切換（Terminal／Changes／Browser／Files）點按鈕即可，細節見時序。
@@ -206,6 +209,8 @@ Reuters（含 Investing.com 等 3 個來源同日報導）、The Verge 等至少
 
 ### 桌面版文件時序
 
+- **官方文件更新**（2026-12-28）：桌面版文件字數由 158,561 增至 158,606，新增 6 段。
+  - **新增內容（原文列出的部分）**：新增 `API_TIMEOUT_MS` 環境變數說明——本機 session 預設逾時為 `900000`（15 分鐘），需要更長逾時須改裝 Claude Code CLI、自行在 shell 設定該變數後於終端機執行 `claude`；另提及 `OTEL_RESOURCE_ATTRIBUTES`（原文截斷，另有未列，[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-22）：桌面版文件字數由 154,120 增至 157,690，新增 58 段。
   - **新增內容（原文列出的部分）**：新增「Add or remove folders in a session」「Move a CLI session into Desktop」「View or edit instructions and memory」三個章節標題；新增環境設定說明——加新環境時若對話框詢問執行位置，選 Cloud（另有約 55 段未列，[原文](https://code.claude.com/docs/en/desktop.md)）。
 - **官方文件更新**（2026-12-19）：桌面版文件字數由 154,043 增至 154,120，新增 2 段。

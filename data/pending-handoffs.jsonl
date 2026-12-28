@@ -523,3 +523,6 @@
 {"id": "H-84ce9d", "closed": "2026-12-24", "status": "done", "by": "功能", "result": "功能記者 2026-12-24 ingest 回報已處理"}
 {"id": "H-7b4ed8", "opened": "2026-12-26", "from": "商業", "to": "人物", "page": "entities/wu-yonghui", "note": "吳永輝（Wu Yonghui）離開 ByteDance 一事，若日後報導補齊去向與離職原因，判斷是否達建頁門檻並與 topics/ai-talent-flow 互加 wikilink", "status": "open", "force_reason": "要新建的人物頁，index.md 尚無此列"}
 {"id": "H-b23ae5", "opened": "2026-12-27", "from": "社群", "to": "功能", "page": "topics/official-community-gap", "note": "Claude／Codex 安全防護（拒絕執行滲透測試任務）出現負向對照（來源：HN《Attack yourself using DeepSeek API》，2026-12-26；證據等級：單一 HN 貼文 28 分，作者自述用 DeepSeek＋API 金鑰找出一個高風險漏洞，未附第三方驗證方法）；另請評估產品化矩陣新增列：本輪 community 子頁三則新節點（Mote 跨環境記憶、my-virtual-office 多 agent 可視化、QA agent 假陽性發現）是否對應官方功能缺口", "status": "open"}
+{"id": "H-4d1b13", "opened": "2026-12-28", "from": "安全政策", "to": "功能", "page": "entities/claude-code", "note": "Claude Desktop「裝置檢查」機制（Umber Finch）爭議：Anthropic 已證實關閉該機制，若 Desktop 版本/設定相關頁面需同步反映此狀態變化，請評估並更新", "status": "open"}
+{"id": "H-b23ae5", "closed": "2026-12-28", "status": "done", "by": "功能", "result": "功能記者 2026-12-28 ingest 回報已處理"}
+{"id": "H-7b4ed8", "closed": "2026-12-28", "status": "void", "by": "主編", "result": "2026-12-28 ingest：今日條目均與吳永輝離開 ByteDance 後去向無關，證據不足；本票結案，日後若有新報導由當時記者視情況重開新轉知"}

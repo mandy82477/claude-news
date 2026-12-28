@@ -33,14 +33,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-27
-**最後新聞更新：** 2026-12-27
+**最後更新：** 2026-12-28
+**最後新聞更新：** 2026-12-28
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-27）
-> - **新已知問題**：已存的額度重置券在到期前消失、假期券兌換失敗（issue #120099，使用者回報）。
-> - **更正**：訊息佇列（#50246）並非「官方未回應」，官方 08-17 答覆終端機已支援並關閉 issue；條目收窄為尚未做到的部分，#33323 同步收窄。
-> - **安全**：補列 Office 技能沿用暫存 `lo_socket_shim.so` 的缺陷。
+> **最新動態**（2026-12-28）
+> - **服務事故**：Claude Code on the web 與 Claude Cowork 部分 session 一度無回應，已解決；官方提醒自行確認受影響期間檔案是否遺失或損毀。
+> - **功能請求**：組織 Skills 清單串接版控 repo 衝上 165 讚、40 留言（issue #28729）。
 
 ---
 
@@ -360,7 +359,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 用 `claude -p` 跑自動化腳本的人會直接撞到。
   - 標籤 bug、has repro、macOS，仍 open（[#11678](https://github.com/anthropics/claude-code/issues/11678)，2026-11-14 查）。
 - 🔴 **未修復**｜**tmux 內終端機渲染錯亂，文字疊字覆蓋先前輸出（Claude CLI 2.1.63，Ubuntu／alacritty 等終端機內跑 tmux，GitHub issue #29937，累積 30 則留言、72 個讚，2026-11-07）**：習慣在 tmux 裡跑 Claude Code 的使用者受影響；官方尚未回應或釐清觸發條件。
-- 🔴 **未修復**｜**Claude Code Desktop 內建瀏覽器忽略「Allow all websites」站台權限設定（GitHub issue #91495，累積 40 則留言、35 個讚，2026-11-30 互動數更新）**：已設全站允許的使用者仍會被逐站詢問；官方尚未回應。
+- 🔴 **未修復**｜**Claude Code Desktop 內建瀏覽器忽略「Allow all websites」站台權限設定（GitHub issue #91495，累積 41 則留言、36 個讚，2026-12-27 互動數更新）**：已設全站允許的使用者仍會被逐站詢問；官方尚未回應。
 - 🔴 **未修復**｜**滑鼠滾輪捲動的是輸入歷史而非對話歷史（GitHub issue #12953，累積 28 則留言、23 個讚，2026-10-31）**：與 v2.1.150 起滾輪誤判為方向鍵的 #65833（見「行為與品質」）症狀相近；官方尚未回應。
 - 🔴 **未修復**｜**claude.ai/code 深色模式改版觀感不如舊版（GitHub issue #48158，累積 34 則留言、71 個讚，2026-10-27）**：常用深色模式瀏覽 claude.ai/code 的使用者反映新版觀感是倒退；官方尚未回應或提供恢復舊版選項。
 - 🔴 **未修復**｜**Windows：VS Code 擴充功能編輯檔案時觸發當機，`_claude_fs_right:<file>` 相對路徑無法解析（GitHub issue #3381，累積 56 則留言、46 個讚，2026-10-24，今日互動量最高）**：PowerShell 安裝下讀檔正常，編輯檔案時擲出相對路徑解析錯誤並當機；官方尚未回應。
@@ -453,8 +452,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**Claude in Chrome 擴充套件在 macOS 上的 Microsoft Edge 切換或開新分頁時側邊面板會自動關閉（GitHub issue #30873，累積 38 則留言、47 個讚，2026-11-22 首見，2026-12-24 互動數更新）**：在 macOS 用 Edge 搭配此擴充套件的使用者，操作分頁會中斷側邊面板顯示；官方尚未回應。
 - 🔴 **未修復**｜**Claude in Chrome 擴充功能無法連接本機 Claude Code CLI（issue #20298，52 留言、41 讚，v2.1.17，2026-08-12，12-19 互動更新）**：擴充功能連不上本機 CLI；官方尚未回應。
 
-### 🌐 服務穩定性（10 條未修復、15 條已修復）
+### 🌐 服務穩定性（10 條未修復、16 條已修復）
 
+- ✅ **已修復（服務已恢復）**｜**Anthropic Status：Claude Code on the web 與 Claude Cowork 部分 session 一度無回應（2026-12-27 13:14 UTC 已解決）**：官方提醒使用雲端 session 存放檔案的人自行檢查事發期間的檔案是否遺失或損毀。[來源](https://status.claude.com/incidents/vvbkfxvwkx5m)
 - 🔴 **未修復（調查中）**｜**Apple 帳號登入 Claude iOS App 間歇性失敗，重試常成功（2026-12-20 04:11 UTC 更新）**：與既有兩起 Apple 登入事故（11-14、11-17）為不同批次，暫分列；官方仍在調查。[來源](https://status.claude.com/incidents/km1ylh66ddcx)
 - ✅ **已修復（服務已恢復）**｜**Anthropic Status：Claude iOS App 部分使用者無法完成購買（2026-12-08 16:18–17:57 PT，即 2026-12-09 00:18–01:57 UTC，已於 02:12 UTC 排除）**：這段時間用 iOS App 訂閱或加購失敗即屬此次事故，現已恢復。[來源](https://status.claude.com/incidents/9hy5kp9hjyd2)
 - ✅ **已修復（服務已恢復）**｜**Anthropic Status：多個模型錯誤率升高，影響 claude.ai／API／Code／Cowork（2026-12-07 07:16–08:21 UTC，約 65 分鐘）**：該時段任務失敗或重試增多即屬此次事故；Crypto Briefing、TradingView 等財經媒體同日跟進轉載。[來源](https://status.claude.com/incidents/ghh37vs48662)
@@ -487,7 +487,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 證據：[issue #53085](https://github.com/anthropics/claude-code/issues/53085) 於 2026-05-17 標為 #53041 重複並註記「2.1.121 已修復」，[官方 Changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) 2.1.121 亦載修正。
   - 狀態頁通報（2026-04-25 約 50 分鐘，稱自動更新會移回 2.1.119）本輪無法直連，僅見第三方鏡像，不升格為官方原文；「鎖版至 2.1.117」gist 屬社群自建。
 
-### 💡 功能請求（55 條官方還沒做、3 條已做、1 條拒做、1 條查無官方、1 條尚未查官方）
+### 💡 功能請求（56 條官方還沒做、3 條已做、1 條拒做、1 條查無官方、1 條尚未查官方）
 
 這一組不是壞掉的東西，是使用者希望官方加上、官方還沒做的功能，依讚數由多到少排。開頭的 🔴 在這一組的意思是「官方還沒做」，✅ 是「官方已做或已關閉」。想知道社群有沒有替代做法，見 [[topics/official-community-gap]]。
 
@@ -511,6 +511,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**功能請求：READ 工具未標示目前正在讀取哪一個檔案（GitHub issue #21151，累積 134 則留言、185 個讚，2026-07-17 首次記錄，2026-11-01 互動數更新）**：使用者反映執行 READ 工具讀取檔案時，介面未顯示目前正在讀取的具體檔案名稱，多檔案讀取情境下難以追蹤進度；官方尚未回應或提供設定選項。
 - 🔴 **未修復**｜**功能請求：複合 Bash 指令（`&&`、`|`、`;`、`||`）權限比對應拆解逐段核對，而非整串當單位判斷（GitHub issue #16561，累積 48 則留言、176 個讚，2026-10-06）**：目前權限比對機制把整串複合指令當成單一單位判斷，常導致需要重複核准；使用者呼籲拆解每個組成分別比對權限規則；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：GitLab 整合（儲存庫連接、Merge Request、行動裝置存取）（GitHub issue #12346，累積 64 則留言、176 個讚，首見 2026-07-15，2026-12-25 互動數更新）**：使用者呼籲 Claude Code 支援 GitLab 整合，比照現有 GitHub 整合提供儲存庫連接、Merge Request 操作與行動裝置存取；官方尚未回應或排入路線圖。
+- 🔴 **未修復**｜**功能請求：把組織 Skills 清單接到自己的版控 repo 作為來源（GitHub issue #28729，累積 40 則留言、165 個讚，2026-12-28 互動數更新）**：使用者呼籲讓組織 Skills 清單能直接連結自己的版控 repo 當來源，省去手動同步；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**功能請求：把 claude.ai 網頁版對話的上下文帶進 Claude Code 繼續工作（GitHub issue #13843，累積 30 則留言、174 個讚，2026-11-07）**：目前只能手動複製貼上；與跨 session 交接（#11455）、CLI／Desktop 對話同步（#28791）同屬延續性缺口，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**功能請求聚集：跨平台支援需求未滿足**：多項高反應數 feature request 顯示使用者對跨平台支援的強烈需求——官方 Linux（Ubuntu LTS / Debian）Desktop build（[issue #65697](https://github.com/anthropics/claude-code/issues/65697)，累積反應 655，2026-08-13 互動數更新）、Desktop 於 Windows 上改用 WSL 執行指令的選項（[issue #12506](https://github.com/anthropics/claude-code/issues/12506)，累積反應 134）、Desktop 與 CLI 之間同步 Skills（[issue #20697](https://github.com/anthropics/claude-code/issues/20697)，累積 50 則留言、174 個讚，2026-11-26 互動數更新）；均為社群高投票 feature request，官方尚未排入路線圖。多帳號管理相關訴求已獨立整併至「👤 帳號管理」分組
 - 🔴 **未修復**｜**功能請求：skills 目錄支援子資料夾分層管理（GitHub issue #10238，累積 56 則留言、167 個讚，2026-12-22 互動數更新）**：目前所有 skill 檔案只能平鋪在單一層，無法用子資料夾分類；管理大量自訂 skills 的團隊受影響最明顯；官方尚未回應或排入路線圖。

@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-25
-**最後新聞更新：** 2026-12-17
+**最後更新：** 2026-12-28
+**最後新聞更新：** 2026-12-28
 
-> **Elephant-Goldfish：讓沒看過討論的 agent 只靠規格覆核，寫不出來就是規格不完整**（2026-12-11）
-> dev.to 作者分享的 Google 內部流程：掌握完整脈絡的 agent 先寫規格，再交給多個全新 agent 分五階段覆核；還沒有外部採用回報。
+> **rm Hook 常見誤判：該查執行的程式，不是指令字串含不含 rm**（2026-12-28）
+> dev.to 作者給出約 90 行可用 hook 與驗證測試，修正「字串含 rm 就擋」會誤擋 `git commit` 的常見寫法。
 
 %% 維運備忘 2026-12-23：ProjectArchitect 只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。 %%
 
@@ -60,6 +60,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **機制細節**
 - **Hooks 與自動化**：Stop Hook 要求可驗證完成證明；Pre-completion Hook 防模糊結束；hooks 可感知 agent 活躍狀態驅動環境副作用（螢幕喚醒、實體燈光顏色，見 Adrafinil、氛圍狀態燈）；backtick 跳出雙引號觸發腳本自我呼叫事故，促成把已知錯誤從筆記改寫為 PreToolUse hook（11-28）
+  - PreToolUse hook 誤判常見成因是比對指令字串含不含 `rm`，應改查實際執行的程式名稱（12-25，[[topics/community-guardrails#2026-12]]）
 - **安全架構**：Grepathy 偵測、追蹤 agent 自主做出但未經人工核准的決策行為；Spare Mac 隔離環境以備用實體裝置作為 agent 全權控制沙箱，降低主力工作機風險（`--dangerously-skip-permissions` 風險隔離）；OneCLI 在網路層攔截請求並代換真實憑證，agent 本身全程不接觸密鑰
   - **Skills 品質／合規稽核**：agent-scan 掃工具本身安全性；skillcrossroads 稽核 216 個公開 skill 的觸發條件，69% 寫法有問題，87 個 subagent 中 57% 未宣告 tools 清單，加計裸 Bash／萬用字元後 85% 不符最小權限（[[topics/community-guardrails#2026-09]]）
 
@@ -106,6 +107,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### rm Hook 常見誤判：判斷依據該看「執行的是誰」，不是指令字串含不含 rm（2026-12-25）
+
+- **主線：** —
+- **核心模式：** 常見 PreToolUse hook 誤判來源是檢查指令字串含不含子字串 `rm`，導致 `git commit` 這類字串恰好含「rm」的指令被誤擋；正確做法是解析實際執行的程式名稱，只在真正呼叫 `rm` 時才攔截。文章附約 90 行可用 hook 原始碼與一則驗證測試（細節未載）。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧一個「字串比對改成解析實際執行程式」修正取向——既有做法多止於「要不要擋」的規則設計，本則指出常見實作本身的判斷依據容易寫錯。
+- **可信度註記：** 可照做的機制：文章完整給出約 90 行 hook 程式碼與驗證步驟，讀者可直接安裝測試；dev.to 第一手分享（15 讚，依本頁 dev.to 收錄規則以內容判斷不看讚數）；是否已有其他使用者回報採用未見報導（細節未載）。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/sora_uzu/your-rm-hook-for-claude-code-is-probably-blocking-git-commit-too-3l5h)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者分享，尚無第三方採用回饋）
 
 #### Elephant-Goldfish Model：Google 內部規格驗證法——全脈絡 agent 寫規格，多個無對話記憶的 fresh agent 單靠規格分五階段覆核（2026-12-11）
 

@@ -2,7 +2,10 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-27
+**最後更新：** 2026-12-28
+
+> **本日熱度更新**（2026-12-28）
+> 新增 1 條：Claude Code `/fast [on|off]` 新指令（官方指令總表今日首次收錄，可在 Claude 工作時即時切換 fast mode，`-p` 非互動模式下可用性受限，🔥、⏳ 觀望）。「⭐ 現在值得跟的三件」維持不動。
 
 > **本日熱度更新**（2026-12-27）
 > 本日無新功能，無既有條目熱度變動。「⭐ 現在值得跟的三件」維持不動。
@@ -86,6 +89,7 @@
 
 | 功能 | 發布日期 | 熱度 | 試用價值 | 狀態 |
 |------|----------|------|----------|------|
+| **Claude Code `/fast [on\|off]`**（官方指令總表新增，可在 Claude 工作時切換 fast mode，`-p` 模式受限） | 2026-12-28 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Resumable Messages**（Messages API beta，SDK `BetaAutoResumeMiddleware`，長回應中斷後可接續） | 2026-12-22 | 🔥 | ⏳ 觀望 | Beta |
 | **Claude Code /big-bets、/desktop**（官方指令總表新增，逐步開放，需 v2.1.354+） | 2026-12-22 生效 | 🔥 | ⏳ 觀望 | 官方公告（逐步開放） |
 | **Claude Opus 5.6**（次旗艦最新世代，改進優於 Opus 5.5，長時間少監督處理複雜工作） | 2026-12-21 | 🔥🔥🔥🔥🔥 | ⏳ 觀望 | 正式發布 |
@@ -362,6 +366,25 @@
 ---
 
 ## 🆕 最新功能（2026-12）
+
+### Claude Code `/fast [on|off]` 新指令
+**發布：** 2026-12-28（官方指令總表新增） | **狀態：** 正式發布
+
+**是什麼：** 新增 `/fast [on|off]` 指令，可在 Claude 工作時即時切換 fast mode。
+
+**為何熱：** 官方指令總表今日首次收錄，今日唯一來源，尚無社群實測或討論跟進。
+
+**現在要試嗎：** 想知道 fast mode 實際效果的人可以先試切換；寫 `-p` 非互動腳本的人要先查官方文件，可用性受限。
+
+**快速上手：**
+```
+/fast on
+/fast off
+```
+
+**注意事項：** fast mode 本身的效果與限制未載於本次摘要，需查 [fast-mode 文件](https://code.claude.com/docs/en/fast-mode.md)；`-p` 非互動模式下可用性受限，細節見同份文件「Toggle fast mode」段。
+
+---
 
 ### Resumable Messages（Messages API beta）
 **發布：** 2026-12-22（anthropic-sdk-python v2.25.0，同步 anthropic-sdk-typescript） | **狀態：** Beta

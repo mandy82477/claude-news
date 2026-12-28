@@ -74,6 +74,7 @@
 | [[entities/cat-wu]] | person | 👤 人物 | active | 2026-11-04 卸任 Claude Code 產品負責人；「AI 下一步是主動性（proactivity）」論述 |
 | [[entities/andrej-karpathy]] | person | 👤 人物 | active | 近期加入 Anthropic，CLAUDE.md 四條規則、「最小必要 context」費用控管原則 |
 | [[entities/fiona-fung]] | person | 👤 人物 | active | Anthropic 工程副總裁；「Claude Code 讓工程師更孤獨；coding 不再是瓶頸」論述（2026-06-22） |
+| [[entities/michael-graczyk]] | person | 👤 人物 | active | Anthropic 工程師；2026-12-28 公開主張「特定情境下應允許 Claude 致命」，貼文隨後遭本人刪除　↳ 詳見 [[topics/ai-agent-safety-cyber]] |
 | [[entities/chris-olah]] | person | 👤 人物 | active（單一來源）| Anthropic 共同創辦人、AI 可解釋性研究先驅；2026-05-26 梵蒂岡封論揭幕演講；10-09 WSJ 稱「另一位共同創辦人」修補形象，未具名、不指向本人（詳見頁內標記） |
 | [[entities/chris-ciauri]] | person | 👤 人物 | active | Anthropic 國際業務總監；首爾記者會稱出口管制「數日內」解禁（2026-06-18，07-01 解除） |
 | [[entities/dario-amodei]] | person | 👤 人物 | active | Anthropic CEO：AI 風險論述與政府監管立場；九、十月六位公開批評者（黃仁勳、LeCun、Lonsdale 等）對照見頁內　↳ 子故事：[[entities/dario-amodei-archive]] |

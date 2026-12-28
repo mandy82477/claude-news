@@ -11282,3 +11282,22 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   - ai-agent-safety 四子頁摘要：主編裁定維持（見週度延伸回顧）
 - 12-26 lint 完整紀錄被雲端 auto mode 擋下：本機已據檢查點補寫 `## 2026-12-26 Lint`；被擋原因未查
 - pipeline-change-check compare（HN 補查修正 f89c6fa7）：Hacker News 每日條數修前 11–19、修後 12-21～24 為 34–40，12-25 起回落到 12–21（年假）；12-27 文章數 22 是 Google News 當日失敗（ok=false），與 HN 修正無關；241 份 digest 全數可解析
+
+## 2026-12-28 Ingest
+
+- 來源日報：[[news/2026-12-28]]
+- 更新頁面：
+  - **人物**：wiki/entities/michael-graczyk.md（新建）
+  - **功能**：entities/claude-code-features、entities/claude-code-known-issues、entities/claude-code
+  - **商業**：topics/competitor-landscape
+  - **安全政策**：topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-cyber、topics/ai-agent-safety
+  - **社群**：topics/community-guardrails、topics/community-tech-discussions、topics/community-tech-patterns
+  - **投資分析**：topics/market-signals-legal（＋母頁 topics/market-signals）
+  - **模型**：無
+- 新增頁面：wiki/entities/michael-graczyk.md
+- 摘要：Claude Desktop 背後的「裝置檢查」機制（Umber Finch）曝光並經官方證實關閉，加上 Anthropic 工程師 Michael Graczyk 公開主張「Claude 應可被允許致命」引發的憲法修訂爭議，是今天兩條並行的信任衝擊主線；另有近 2 小時的 Claude Code on the web／Cowork 停機事故。
+- 呈現品質：全部通過
+- 品質備註：[功能] 原始回報把 PC Guide（可讀內文：無，只有標題）的停機時長數字併入 Anthropic Status 事故一行並報了歸因，被 `check_title_only_writes.py` 擋下；主編已改寫該行移除時長數字與該筆歸因，只留有可讀內文的 Status 事故本身。
+- 分類回退：追加派工 2 筆（分類複核記者指出主編以「重複／媒體覆述」為排除理由違反分類表，People Matters Global → 安全政策、SCMP 5 weekend reads → 商業），兩則記者複核後皆判定仍不收錄（結論不變，僅糾正分類層理由）；駁回 0 筆
+- market 判讀：判讀 1 則（Claude Desktop 裝置檢查機制曝光，第 5 類官方一手安全揭露，寫入 topics/market-signals-legal；里程碑登記：監管機關是否就此表態或調查）
+- 轉知帳本：結案 H-b23ae5（功能）；新開 H-4d1b13（安全政策→功能：Claude Desktop 裝置檢查機制已關閉，請評估 Desktop 版本/設定頁是否需同步）；void H-7b4ed8（人物：今日條目與吳永輝/ByteDance 去向無關，證據不足，結案留待日後新報導重開）

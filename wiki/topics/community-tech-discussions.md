@@ -28,11 +28,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-27
-**最後新聞更新：** 2026-12-27
+**最後更新：** 2026-12-28
+**最後新聞更新：** 2026-12-28
 
-> **HN／Reddit 589 分熱議：用過 Opus 5.6 的專案與 skills 建議換一家供應商複查**（2026-12-27）
-> 貼文援引訓練資料污染外溢成程式行為的研究，提醒自我排查；留言質疑沒人逐行覆核 agent 寫出的程式碼。
+> **HN 投稿標記爭議＋Windows 裝置檢查機制逆向分析，延續信任赤字長期議題**（2026-12-28）
+> 302 分 meta 討論質疑多篇 Claude「kill authority」投稿遭標記，但串內本身質疑標題未附證據；另有人逆向分析 Windows 版裝置檢查機制「Umber Finch」。
 
 ---
 
@@ -150,6 +150,8 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 - **2026-11-13 Claude Code 功能無預警被拿掉，留言稱業界已成常態**（HN score 26，2 個來源）：開發者在既有功能上建的自動化流程被無預警拿掉；與 2026-04 `/buddy` 移除事件同屬一類（見技術彙整 2026-11）
 - **2026-12-04 開發者稱因打造 Qwen 4 推理引擎遭封號**（HN score 10）：單一帳號說法，細節未載，尚無其他來源佐證；與既有帳號執法透明度事件同屬一類（見技術彙整 2026-12）
 - **2026-12-25 使用者質疑退出訓練的對話紀錄是否仍用於建構 RL 訓練環境**（HN score 310，3 個來源）：依隱私政策條文追問「模型訓練」用語是否涵蓋 RL 訓練環境；無官方回應釐清（見技術彙整 2026-12）
+- **2026-12-28 多篇 Claude「kill authority」投稿疑遭標記，串內留言質疑標題未附證據**（HN score 302，2 個來源）：只記錄「投稿被標記」的可查事實，「Anthropic 刻意隱藏」的指控本身在串內受質疑（見技術彙整 2026-12）
+- **2026-12-28 LiteLoaderCC 逆向分析 Windows 版裝置檢查機制「Umber Finch」**（HN score 38）：留言質疑既然要裝置檢查，不如直接用網頁版或 API（見技術彙整 2026-12）
 
 （推論）各事件證據力落差極大（可複現的技術發現 vs 單一未驗證貼文），目前無證據顯示彼此有共同成因；但 07-13 起「社群端溝通抱怨 + 具名意見領袖公開批評」首次同時出現，若後續再有同軸事件，此線索可能收斂為獨立議題。
 
@@ -223,6 +225,20 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 逐則原始筆記，最新的月份在最上面。回響符號：📝 是支持或反駁的後續說法，🧪 是有人真的去測了。❓ 表示這一則有事實還沒查實，🔎 表示查過官方但官方沒寫。
 
 ### 2026-12
+
+#### LiteLoaderCC 逆向分析 Claude Desktop for Windows 的裝置檢查機制「Umber Finch」（2026-12-28）
+
+- **來源：** 「Claude Desktop for Windows device checks: An analysis of Umber Finch」（Hacker News，38 分）；[原文](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
+- **核心論點：** LiteLoaderCC 專案記錄 Windows 版 Claude Desktop 內部代號「Umber Finch」的裝置檢查機制如何運作；討論串有人質疑既然要裝這類檢查，不如直接改用網頁版或 API。
+- **關鍵回響：**
+  - 📝 反駁：有留言認為裝置檢查機制讓改用網頁版／API 反而更划算（Hacker News）。
+- **收斂結論：**（無）單串技術拆解＋社群質疑，尚無官方回應說明裝置檢查機制的用途；與本頁「Anthropic 透明度與信任赤字」長期議題同軸，見 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]。
+
+#### Meta 討論：多篇以 Claude「kill authority」為題的 HN 投稿疑遭下架，串內留言質疑標題未附證據（2026-12-28）
+
+- **來源：** 「Anthropic trying to hide submissions on HN wrt kill authority for Claude」（Hacker News，302 分，2 個來源）；[原文](https://news.ycombinator.com/item?id=51080871)
+- **核心論點：** 作者列出同主題另兩則投稿已被標記 flagged、一則曾短暫上首頁 15 分鐘後進入審核；但同串熱門留言質疑標題「Anthropic 試圖隱藏投稿」的主張未附證據。
+- **收斂結論：**（無）單串 meta 討論，標題主張本身在串內受質疑，本頁只採計「投稿被標記」這個可查事實，不採信「Anthropic 刻意隱藏」的指控；與本頁「Anthropic 透明度與信任赤字」長期議題同軸，見 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]。
 
 #### Ask HN：使用者質疑選擇退出訓練的對話紀錄是否仍被用來建構 RL 訓練環境（2026-12-25）
 

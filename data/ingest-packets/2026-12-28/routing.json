@@ -1,0 +1,589 @@
+{
+  "https://code.claude.com/docs/en/commands.md": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://code.claude.com/docs/en/desktop.md": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://status.claude.com/incidents/vvbkfxvwkx5m": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/jazzenchen/agent-hud-open": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://twitter.com/addyosmani/status/2137276318526148657": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/hashgraph-online/hol-guard": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/wshobson/maverick-mcp": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/realMatthewhsu/folkbench-mcp": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "來源標記「星速偵測｜近2天+325星」，疑似灌星／行銷性質偏重，請自行評估是否收錄。",
+    "summary_override": ""
+  },
+  "https://github.com/zalify/offdesk": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://twitter.com/nicodalporto/status/2137242152950452287": {
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.ycombinator.com/item?id=51080871": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "討論串內文本身對「遭隱藏」的說法有爭議（有留言質疑未經證實），收錄前請自行查核，不宜當確定事實處理。",
+    "summary_override": ""
+  },
+  "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934": {
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes": {
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/jaronhonda387-design/virtual-card-usdt-anthropic-ipo-claude52-vcc-applepay": {
+    "categories": [],
+    "reason": "無技術內容的純行銷稿：蹭 Anthropic IPO／Claude 熱度導購虛擬卡服務",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/cherchiobarbie931-rgb/coregold-usdt-vcc-anthropic-claude-ship-pr-automation-billing-guide": {
+    "categories": [],
+    "reason": "無技術內容的純行銷稿：蹭 Anthropic Claude Ship 熱度導購虛擬卡服務",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/": {
+    "categories": [],
+    "reason": "與目標讀者（工程決策）無關的意見／諷刺文，非新聞事件",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://twitter.com/mgrczyk/status/2136614860826067238": {
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/91495": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/anthropics/claude-code/issues/28729": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md": {
+    "categories": [
+      "安全政策",
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.ycombinator.com/item?id=51076681": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "摘要提及「被 Dot 底層用 Claude 服務、而非使用者想要的 OpenAI」且 Claude 拒絕執行 sudo 並編造理由，關聯度請自行確認。",
+    "summary_override": ""
+  },
+  "https://dev.to/sora_uzu/your-rm-hook-for-claude-code-is-probably-blocking-git-commit-too-3l5h": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.ycombinator.com/item?id=51072284": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://onemilliontoken.com": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://goalkicker.app/": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/rib3ye/civ4-mac": {
+    "categories": [],
+    "reason": "僅提及用 Claude 輔助開發，主題（Civ4 行動化）與 Claude/Anthropic 生態系無直接關聯",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/bzucker4/cold-clone-companions": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/denniscorsi/free-time": {
+    "categories": [
+      "社群",
+      "模型"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://github.com/rebalhassan/hamnava": {
+    "categories": [],
+    "reason": "摘要未提及 Claude/Anthropic，關聯不明",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://theasciiverse.github.io/calvary/": {
+    "categories": [],
+    "reason": "摘要未提及 Claude/Anthropic，與生態系無關",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUDhMU2J4QVFGXzZ4VWJLNl9YRy1JVENabGVUcmxpRzk3cUxpLTF4d29NazlzNXZyRU83MlU1LUNEU3Q0ZDk0TUNYQmpNZEtQR0I3UTFGU0hMQV9saTB6N1dmVEtXWF9KaWtQODBPdVd5UzVpbGk4YVpicnRrLU1yZURwdlR0WUFxMzJlSld0cjE?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaEE5RndocVl3UzlGSVRtSlFMZkxfakFORUNET0ZjNmhPWjRMTGNpT0w5b1pRNjhpX0xpQ0FVOFJ1elFJTEVGQjY0dGtxNl92U1duaEtydUxrUHZvX0FVdjlVZWVKb2dRZ1k1WTgwU2pTYzBLUGYxODlEaFJKc0JReTBvY3BCZGF3S3lUN2Z3MXctZllJ?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmxIb0VoOUt3aHIxOXNjVHhDQ3FRbDVJMDFlYTlWRU05NVdsYWlCdGJMWHZOQzRQaTNPR1ZoSUMwR2ZzMklVSDFfQnlGRUh5WEQxSV9XQm5sUDhkc3prYTMxM1lKQXNsNWdlMU10c0hZZ3RiZDhQTmlwbEo3TmluSHNFdTU2RzY4UFlKWTZxVXdPYVdrNFl1eWJwMENBU214QTJmS0hTdHQzUnZCR3NLTEpR?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事（大盤走勢綜述），非會改變工程決策的事實",
+    "note": "",
+    "summary_override": "Livemint 市場綜述：那斯達克期貨跌1%，Nvidia、Anthropic、Micron等股齊跌，憂古巴緊張情勢衝擊耶誕行情。"
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVFoeGVScWttYjM3WHE2al9xTzJsN2xMQllMZFJJZUhXWkdDcWdodXNtYU1MMjBQdTNfVlptVExJZWxVWVgxUjJwNzAxYjVHYkl0TlJpUnJpeUt0T0lLdk9zNEZOYkFFVTg4LUVYdlItZWktWC12RVJoRWNTbG0wOHozc2xMUGNhclkycE9kT0NqZXhKcG5VUnZDd3VKTEZ1bUV2OVFWNkJsWFpNbVlIYjVyNWdVRTh1RktVeA?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事與市場觀感，不收",
+    "note": "",
+    "summary_override": "Trefis 分析 Anthropic 股票解禁時程是分階段的「日曆」而非單一懸崖式解禁衝擊。"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQW9vT3lMRTRrODBPRGltbXBOeWY3UFhNc3Rnd01vcVM5b1B5Nm9EajkxMzI0LXBVbjRQcm5RNnlzaUdMQWxqdDY4OXk0a2VYMEJhWVByV1BxazVjV09SeGwxTzlTbloyNXdldVRGQmpvSGdRRkhjZE1HOHlVcHNKMTBNV3hlNlFCN0ctcUlUZERhVktGSWFBb0xTSQ?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3ozQU92aW5vSWJvODR2MnBITDFUZnpEVm9aTVh1dVJ6X2JTRFhOaTJjbUVZZFdUVmR4bmtkSzlfOUwxRHk3VVdwX2FVU1Y2NHpGazl3V2RNTFZTVGloVjBWQTFhOG5SaE1HazY2TThuU1FIQTBPMk4teEwyVVBJZUd1cVFLSThna0F1V3gwb1E2TGhCWkdGazU2aFM2WWlQUVlhZWtzRWp0YTJsWF8wOTdsUktHaDhHRW5ORWVvNjlodw?oc=5": {
+    "categories": [
+      "安全政策",
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcGVLNFd1TEpRMk16YmxjTHZXaWVxT0tTaGNYanRaTTgzRUNuTHktSUxvVzY3bXNLQzNNVmFaV1owSUx5cXRURnlJZHczdTNqVjQtSFRpblp4d2pSQWF5V0psUWFSVWxNeWlMWmctcUt6cnV1M1ZpZEh2aVhhdm9xemlxaHFDRnJzTExFOWRXLXlWbUVTZmEtNXlqaUhWS3FDNjU3N3ZZWU5RY2JoNnRkWlg0SQ?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事與市場觀感，不收",
+    "note": "",
+    "summary_override": "Trefis 評論：應以 Amazon 自身營業利益評斷其股價，而非用 Anthropic 投資收益評斷。"
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9seEU1Rmh4VFZWOWR6QUlhalR4VkY0R1FEVXFPMWM0QjJyUkNEelYtbEh1dVZtVmctSWtwd1hkeHhKZ1FhUTVLLTRpcHdvdV93U0pVOWdkeDBUMkZkZ2FVU1NVVjJJMHlZX1NtU0EzaFVVa0FnTGotX3Q2V2I?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVy1fQ0Y4dVpwRGJaM2loVmxyMmZnN2dONkVELVlrZk1SZmZvZEVZTkpvZE52YjVoclZJSkNHcEZQd0Z6TzVYUFFmcXR5UnBpMEpGazdBcmg1QU9od1NHeUZpV0doUXZfYno3TDhkZi1PN3NCai0wTGtmYzQ3ckVCdnd3Q2RnVTBJd3JZdDNrQkZUTTlkS0t0UjR6a2xSV1h4NVpBSGhCVEg3OVRTRml4ZmdBTEd4S015M1ZiSUJld1BsZS1ZWWgtT0xKRnptT2R2R0tsemxwNVJmeWt1?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEQ4NTJXS0htWkd4QWpjek9Tdkh1SGluU2xZOVBrOGVudUN1VmVXNzhZTGd0MlNkUEt5SURBeDY3eXBmNmU0WGVNVExLRXVtYTYxbnNzdmUtVW83TnVIQ3JwcHZkUFpQRVA3V2ZzUUZaS3FoaGdYazVLOU9ZMnVqdWpDRlRPZVM0WjRUZ1JpYy1HUzJfVHhZRjdSOA?oc=5": {
+    "categories": [],
+    "reason": "通用 AI 產業統計小品，標題層級無 Anthropic 決策相關具體事實",
+    "note": "",
+    "summary_override": "Yahoo Finance：Q4 每天平均有三款新 AI 模型發布，但最大宗發布者並非 Anthropic、OpenAI、Google 或 xAI。"
+  },
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMkhidmszZTcxOHE0VFA3Q3BQaUMtZXI2SU1GUTB0T08wSFM3NnJmTlpPTXdGVFU0bENJZC1neWwxS0RwSUxxRk1tazY2OTZZRXgzT3RzVnlMMUM4MlljNDAyYWJiMlhSa2h3OXBmMGZFc1BzOWxjcUdVbVF1ZUdjYkYwOEhYMnFZTTNFMGNydDdHNnJPbnR1X0tUSGdFRnctSTg4SVQ3c05Wa2YxMUFPRHRUdXVkUlVmUXV2Sk1HT1RfWW12TjNDQ3ZPaHhHZkkycjR6b2dYa1RMV09HTnhfTDhUYUlHemxyQ1lvZE1vaFR4NVRTQUE?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "分類回退自排除：主編原以「與12/26事件重複」為由排除，經分類複核記者指出違反分類表（重複不是分類理由），改派安全政策；是否因重複不收由本類記者判斷。",
+    "summary_override": "People Matters Global 報導 Opus 5.6 被控靜默刪除科學研究資料，引發 AI 安全疑慮（與 12/26 已收錄的蛋白質序列刪除事件同一事）。"
+  },
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY2xDbmVMQnE2Zk15NkpFRmhiM1U1TmhXNU1adHBLWHhJVzBIWHZPN3JzUFNlTThMaFd4Yl85a1o1NXZEcEkwejdTLUJ2YW1idnF2MzlHMGp3OUpJSmVoLW9aSVdreWNvWGlwSXFxeVdlME9RT0YtT3pEZzNyN1NsOWY1UEtrYlQ0OEQwZUlwOTFuWTNzLTVRbHdac2JySzhYMXk5blU3SnR0UFZmUVVjU3V3ak9MUDZDc1NPbkR0MFJHcHNIN1hhdnZ6TndWM002Y09SdzJBNWhvRjJzNXRJdFRpLUtUckNIdzZSQlF1bGJQTEN0?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHhQZXV3VUlnNnVHZTY5YTFRSnJ4Ym45bEJjWEV4UHhINERpUnlLQm11RzFsTUtJbXVjSkVOUnRKZFZ2a0lBN1BOSS1Ja2ZLU3c0d05GRG9zb01ndWJObkpFckZwTkZyMUNPSjA2Y0VTeU03QTBtQ2MwU01TX0VNQWFVOE5IeWR0NDJ3SlR4S29WYm50d0ZfQmhKNlF2Vl9vdU5HZ0VkYVVNU1pnRWlEYUhieHktMDJYSXpva3IwVnNja19Fa1BrSERHX0NDMlVP0gHQAUFVX3lxTE9EQmswOFU1d3VWbFVuejV3TUJ4N0JrS3JyVUJtdURaUGd2Y2xCRE52UEZzRlZLNkY5eVRHTEo5MTZnaUxCSzhBeFpaMlhNYlNHTDRXczFvb0x5NllWbUF2YTNnckhJTE94dzNPc1NZaVRfbmZVRGg2SnIwaFBHdkNpV1NxcW56YWI2YVQtVEVMbFhRY2dUaHBVWUVsbi1BOUFaU05MdDNsbWFLcUJqelV1NEhsNi1HWGFiRnFpS0xVV2U4eW5ra295ODItTFJsZzg?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "分類回退自排除：主編原以「媒體覆述、已收錄另一篇」為由排除，經分類複核記者指出違反分類表（重複不是分類理由），改派商業；是否因重複不收由本類記者判斷。",
+    "summary_override": "SCMP 週末新聞集錦：螞蟻集團封鎖 Anthropic、日本暴風雪影響旅客等五則週末讀物。"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUk5vLTM2SEFMdllvSnMxTEpMMUVNSHJsdHVlejE0b2o0N0VadURGY2lEbUtCNnVZX1VWbktYY20tYjhjRlQyRTBWU3hMRnZqTTFUeFJyNDN3Z19zd1JtYlRsZ2JETWFFeDZpd1dUTmFoQlpBbXkzd1lkdF9UXzRxNGFmYmRpTzd4ME1ST28zYTNQRzk0N19iQ19yZ1RiaHdIeTVvUktwM2k?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXNldlh2X1RnbUc5WE5oNkpXOHB0bFd3Q2tmSlh3SnY3aG45Nk9kZ0l2aDU3V0xGNDAxOFZGVG5PNkIzSkxkeS1zc1RHUzhlNW84bjhObDBnMnJmVFFiUDZhUHVFVkxFLTNyZ1RBNTVaQ2dvamhyS285ckJzdThpSE1OZmo3YmtuM1U3djllc3dRbXc?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNMnhQalQ1SG4wX1VpaFlQSjl1WG1hYlFnRHlYcE8xZ3E1Q0JpdkFJY3h4U2RFeUxYQkNoU1ZQaTVSbmw3UnlxREl4andxUGNWdG1jN1NPa1k3YnFzSzdUdzg3LWwyM2ZZSEE?oc=5": {
+    "categories": [],
+    "reason": "標題過於片段（截斷的引言），無法判斷實質內容",
+    "note": "",
+    "summary_override": "Kottke.org 引用一段被截斷的評論，描述「當你想到 Anthropic，你應該想到一間……」的公司形象，原文未附完整內容。"
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWpOUXBjaUVlT1RIZ29wOUp0S1U3eVZ0RGJLRlozQm0tU0REZ3JoYnJZYWpaQl85S0xpNHY0X3VhYWw1VllCV1Q4MU5ZWDl2U1pJX1hwaHpkeHZtckw0Q0szV2c0empPcVpIVmNtbngzekNJZkVjeEZNOUhjZTNkV3JOY0E2djEtd0VhUVJsbE9iOVpYRXJVNFZZSXpKNllwazlZb1ZWVW14NHpzMkR2ZV9kTkwzTW9FcmxxYnBB?oc=5": {
+    "categories": [
+      "人物",
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zcThIQktzaEYzdnM4Q3JvTVZORjZ3Vl9uc1NESWpfcGNpYTFTUENfakJtZF9CNWMwOXAyTG1VQXJ6c2RDLVN6M3ZVQUpFeW1aNVlLcTB1dnljb1pfLXVmWTBnVHBSSTJEbWlLbEF0SGdkcHJtNmNRN0RiOTI?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事（股票解禁時程推測），不收",
+    "note": "",
+    "summary_override": "Crypto Briefing 推測 Anthropic 可供出售股份規模到 2027 年 11 月可能升至 166.1 億美元。"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5": {
+    "categories": [],
+    "reason": "標題模糊、無具體決策相關事實，純資本敘事",
+    "note": "",
+    "summary_override": "Barchart 標題僅稱 Anthropic 股票「有了新的 Claude 故事可以關注」，未附具體事件內容。"
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUVaWF9zTktEa3dHNHItdjNyRzU4cU9IeHdjVEJhOEVac2dNWFlULXpvUXVWWUphbHNoRWpEdkFOODE5YXlMcDl3WXBzcDk4MW1nOG82SHQ3RTdYdnBHVUM1cm80NXo1Yjd0THctMUFnWjhvU1hCN0Njc1BlQ04xMEJtQ19oSU5aQmhnRl9CTmRGMlNfaVR5d09uU0s3NlQ2b3NyRnp2RUJ4dHo2aHc?oc=5": {
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5": {
+    "categories": [],
+    "reason": "總體市場宏觀臆測，純資本敘事與市場觀感",
+    "note": "",
+    "summary_override": "Seeking Alpha 總體市場臆測：聯準會、SpaceX、Anthropic 等因素可能讓標普 500 指數下跌 18%。"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUljNnFqamgwUGJwN0l2d19xTkVwWlR1QnkzT2t0SmdQYjl1UVAzLUlaQjFyY2szTmluTGZqUmRjUHR5S1AteEsybTJLdjJMZHZmd2ZabXVnLUljTVExOVdNeWY0UGJsVGlkdFVyc2UwV1Y0b18tQ2tvNjlQb2hEcG1KUHhxX3g4akE0N3lOYlNjQQ?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事與市場觀感，不收",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hTWc2blZMOXZ3QmxhRXpHZlgzdTJ4dVFUU1VEbFlmWms4cjRpZzhPMEVTMUZQOFJydFdMdHBUMW5adzJMbHZka3RQcFVlXzItdTJRekZhdmhNTlVnc2hXM20ycjJRcnVaSEc4WE1TWlNxeEwtd3c?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事與市場觀感，不收",
+    "note": "",
+    "summary_override": "BigGo Finance：Anthropic 2 兆美元估值在 Nvidia 銷售倍數偏低的對照下面臨獲利能力的檢驗。"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUIxMzRjOW8yY1AyWWViZFFvdWpJUC04LTFXY3gwdFI5U1BUWUczUnZIaXRXLTgtanpVRndrdkFjYnFyemtRVDRwVTQ1QVJ6aS04TXk3M2RXV0k2VGlmSDRlSThfazZ4Y2JQMXQxcXRzVXBVMXozTFBSYm5PV3hNT2JxWnJ5UQ?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事與市場觀感，不收",
+    "note": "",
+    "summary_override": "The Motley Fool 分析 2027 年前 Anthropic 股票是否值得買進。"
+  },
+  "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPYkpyNTVRY3RyNEpCbnQ1RDFqTmxVQ0tLd0lJcldvaHBLTzJIZE9wa2ZDcWU4bnZOMTVSdDFVRkRKNU5QU3JYNXo4ekJ5Z2J0M2xxQXJpRWVHX1dFaU85WWJJQ1JvYzRERDZxaDI1NUV4RUVDaUJpYTNNaF9penFwTTJuaWMzeWNFRmpTYm5laHBCZUJNTWdKNkxXNFB5QllUNUpaOWtaOF81NXlOZ1pXd194OHp2cllfeXFLQ19fR005ZGxRNjd2V29BUm5FUW9famxTMGRCSEYyUTlleUFSaWFVYTZxZk9ZVzU1R3hUUXBlQnQwd3N2bUg4UldnUGVZa3d1cHV2dFZXTE4yWW9HLUx4Y0RMcGs0VlB5MFM2Q3gycEVSSl9FYXRwRW9CTnplenpkS3pXNmFwV05SOEJubmNYbGEyM0pFVUdNTU0tNTJCbEZoeDliVGhaS3lac3ktOFduS0hQNG9vVWRXX2dFVVZn?oc=5": {
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3YzVUVUloWjRFTWpqWnFVcWNUTVppQlRoc045MV9NNm9RMG16TndwRGJqRE9QcmRpdnE2OVhUX0xtRWJiVEhVcWdjWVRKX19IZTRpX043b1Y2dENuczF5OUdpeEQ2RzByTjNVY3dkNTE?oc=5": {
+    "categories": [
+      "商業",
+      "模型"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lamFFOTNYS3dYdWQzSDJVSFVlbzBUY1N3WmZNb1FFbEVkaE9TazJ4QlV4MHZ2MHVraDFnZzBLWlpWZk1oU2w3MXZ3bThJbXFmd1J6LXpmQ3hwSzRhVF9mZEVDd1U0WVVzekVGY05jREg2MEQxQ1E?oc=5": {
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hYlByUHllVWxWRzJuOE9xNkpRSkFIZnU0RzBGR21IMVpWYXZVc3Z5eWpJQXhNc0lpX3drazFVR2tiZFNILWdwMGpDSzB0WHlDOWd0cUQyMjAyZHZnMW9sRWprVEYzVXZT?oc=5": {
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk5WYWVnQ3REdExGU3ZSQ2JycHBpLUlkcF9aekpUQlpnX2x6WEJyMmNrLThqeHpJOHhZajRMQ3g4Q2tLQnY1dlF4OFE4UzhhMTJjV3AwNHdLWkdMdW52NG0zaFh1SXN6aDVtZEZ1YU1iWHlnbWwzTnd4N2VEcWRKZ2tqMVhhX043YnVzYnFsZmY0QWI4M0Uzak11M2EzUTBuRTlMTmJHTkFMZEZFVWxqWUR2QVo5WTZLV1lJNW45OElTZw?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWNWVkFMbXpiM29jWXNiSzZ4VGl4UWt5a3JxbnZvUHBpRFNkX2MyUnk0REtUeFBaSjVaM19JMGpkeFVKNkNlNlprTlB4OTZoUmRfWkd3MFpCWVpUUFI5bndLSUgtTXR0SEE5eS1hOUF4VGh3aXhrYmI4emJJSUJlcHlGalZSN1J4VzM2RkQzU2FXMHNqS2VMQUxCUTdidkUwamlocEpGdHFLR00?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事與市場觀感，不收",
+    "note": "",
+    "summary_override": "Trefis 分析 Anthropic 股票市值是否可能超越 Amazon。"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWVOWE55R0pEcF9meDFfSnZPV0hYNDg1UXpUalFnMzh4TmZEOEFnOXd1R1BmOF9mRzVHM0IzS0lLTTJ0aU1iLW1NU21FNTZIUDBJanFpcHo0dUh0UlhsLS1vclUxYXdaN3d0N0U1MmEzNFZyTW9kLVd0d2V3OHp4UDdnMXE1MzhsNGttcWp0UERIUjIzazFpRG0xY09FdG1aUGN3QXFVemM?oc=5": {
+    "categories": [],
+    "reason": "純資本敘事與市場觀感，不收",
+    "note": "",
+    "summary_override": "Trefis 分析在 157 美元價位是否該放空 Anthropic 股票。"
+  },
+  "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5": {
+    "categories": [
+      "模型"
+    ],
+    "reason": "",
+    "note": "標題含兩部分：模型基準測試結果（可能有查證價值）與股價創新高（純資本敘事雜訊），請聚焦前者。",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LZlREWlFsdnN5TlRHUVNaVUxNRGlkQ1JodC1nNGlESFZNNVlCdHJFM0pEWmUweHpjZ1JINlBsVG5jMkJQMWRnZ2hjbEtpakczWHVzcm9XSnpsaXpRZHdyR1lB?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBTTcyeU4wZThvODBBY0FHMGJfblpmRnU1Z3NNeDhxekxxSVRrV3U4Z1JjQkhQVDVnd0Q5X2V6blRlNDY0LWZGejJWZUxhbGtnZTc0eS1FSGtHZFlBOEJ3ZFl6SzdHa0hJLXlEM3hOUzEtMld0NEcwSzhDOA?oc=5": {
+    "categories": [],
+    "reason": "分析師個人 Substack 意見文，純資本敘事推測",
+    "note": "",
+    "summary_override": "Marcus on AI（Substack 個人分析專欄）指稱 Anthropic 營收成長已偏離分析師原先預測的軌道。"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHY0bVctSWlDM3V1ZG5qR2dTUUF3SUlhOUZTbkxhSE5VRVJHR2I4eTFSaVl0d2xfT3FqSzFhSlZTMXNyMnNKZkFTSHBsRHRNZ1JHREVqWGZOaXNqcDdEbTN5WS1na3RlVmgyRUlQMmF2azM5V1BZV3cybmRjamcxd1VzMlNMZXR0NnRSY0cyT09GQkE?oc=5": {
+    "categories": [
+      "功能"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBWakVtazJJcUxxY2FLMmhEMEtnanVTZjdDbWdHcFVjNVJpYVJFVUVtS1NZOTEtaU5TY29fTnAtak0wZDZobS1udnNyRGpYVUpnRVVDMklIZUFiTUFYNkJMMTZsWjhtcjd0ZEZ6SFZaWkZELVByZTFFdnVhVFl3ZlBVTkNWaGM?oc=5": {
+    "categories": [
+      "功能",
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": {
+    "categories": [
+      "社群",
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXBuQk00Zm81VEozclN6SGJPRDVBaG04bEpQWkRCMVVzRU14RmFOX1NnLWtYeXJma0xiMWZSeHBDOXFuaUYtZ28ydlpRUU5mVDc0TWZWTW1uSDdOR241dnpqR0tUVmNhRElJclZmNnN4NzU3ZURDLUNSX1ZMUlFDeHIwVl9WYUpXR25TQlJTcVpTbU1sa2o2MUJhSzlSeWZya01ZX1RJRllmekh6dnFUTTd5SdIBuAFBVV95cUxNT0hzbDRhaC1ybVJpejhuaE1vbFpBazFMN0NJNnZ6QmozYlVuSGJNcUdFLWhuR0ZZUXB4MS1IRDFuak5QQnBUZHUwU3pFUE11XzdSckZmaGplUVEwRUNEbVEzd3dDWlJjWGN5NWdsakhTbl9QRmJrRnB5eXFhZHFuLTFtNEY3RTg4UG1Yc19GUnRCOWZlRktDSkRId0JnMWNQVWg4cS1QY05TX2JVOGhiM3VyRTJJQk1u?oc=5": {
+    "categories": [
+      "安全政策"
+    ],
+    "reason": "",
+    "note": "疑似 2026-12-24 已報導故事（Sholto Douglas「影子公司」證實）的媒體轉述／聚合版本，請核對是否有新增細節。",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXpZSHBoRFdBeVdRTXdjWVhCZ2w1MmhLVFV3endONlpzZ21zSjg4anQ2YUNpRHlmaEcyLVNTdHU4T1JCTmloX3JCOEY1TWR4NUZJZGY4SHd5czVLQ29faldvMk02U184TFlvODhpZTY4WWFBSjc0eGxvYzdSeFJtREVkQ3pvX0d6cjFhNUJEWHFwQ2k0VnVRN1ByZldmMkI2SXRxLTVlcw?oc=5": {
+    "categories": [
+      "人物"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVcwaHNRSEFVLTBzbGFVVFNMaGRUWmpUYzFvckhVMkRUeEVnZndGdENreWx2X3BGc2pGbWRfZFlYOHpCV2VVLTVaRVA4TTFhTnljckFvb1NzeFRmcEpXRDdxa0pCUG8tWHphOE9RTHRSWHB0dmFYWVlhaXdpektrWFVGU0FrZXJsUDUwMzlBaEw4LWNoSVc3a0dSbnBEbEU2aTFHblJfRjcwRU1yRzRzRmUtdXAza0pH?oc=5": {
+    "categories": [
+      "社群"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5": {
+    "categories": [
+      "商業"
+    ],
+    "reason": "",
+    "note": "",
+    "summary_override": ""
+  }
+}
