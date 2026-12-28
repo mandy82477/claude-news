@@ -3,19 +3,19 @@ page: "topics/market-signals-legal"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-26"
-last_news_update: "2026-12-20"
+last_updated: "2026-12-28"
+last_news_update: "2026-12-28"
 status_main: "ongoing"
-days_since_news: 7
+days_since_news: 0
 parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 7
+days_since_news_subtree: 0
 inbound_links: 20
-attribution_count: 19
-attribution_last: "2026-12-20"
+attribution_count: 21
+attribution_last: "2026-12-28"
 top_source: "google-news"
-pending_count: 20
+pending_count: 21
 pending_overdue: 0
 pending_next_review: "2026-12-30"
 pending_signalled: 3

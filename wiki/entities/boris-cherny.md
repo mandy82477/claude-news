@@ -7,11 +7,11 @@ domain: "👤 人物"
 last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "active"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "['entities/boris-cherny-archive']"
 page_role: "hub"
-days_since_news_subtree: 3
+days_since_news_subtree: 4
 inbound_links: 32
 attribution_count: 20
 attribution_last: "2026-12-24"

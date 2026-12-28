@@ -4,17 +4,17 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-25"
-last_news_update: "2026-12-23"
+last_updated: "2026-12-28"
+last_news_update: "2026-12-28"
 status_main: "active"
-days_since_news: 4
+days_since_news: 0
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 4
+days_since_news_subtree: 0
 inbound_links: 16
-attribution_count: 77
-attribution_last: "2026-12-23"
+attribution_count: 79
+attribution_last: "2026-12-28"
 top_source: "official-docs"
 pending_count: 0
 pending_overdue: 0
