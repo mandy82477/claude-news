@@ -339,11 +339,6 @@
       "id": "ai-agent-safety-injection-defense",
       "name": "別家 agent 怎麼中招、提示注入怎麼防",
       "pageType": "topic"
-    },
-    {
-      "id": "ai-agent-safety-prompt-injection",
-      "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
-      "pageType": "topic"
     }
   ],
   "reader": {

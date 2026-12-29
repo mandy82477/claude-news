@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29 12:13 UTC",
+  "articleCount": 95,
+  "sourceCount": "15/15",
+  "bulletin": "",
+  "topStories": [
+    {
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "GitHub Search",
+      "time": "12/29 11:17",
+      "sentiment": "",
+      "body": "GitHub Search 顯示這款 Claude Code skills 套件近 8 天暴增 2,581 星（約每日 323 星），目前累積 9,286 星，是今日成長最快的 Claude Code 相關 repo；同日另一款日文知識探索技能包 `imozuru` 也衝上 2,132 星。想找現成 skills 套件起步的人，這兩款是今天熱度最高的候選。",
+      "focusTags": []
+    },
+    {
+      "title": "OpenAI made an official plugin for Claude Code, it's very weirdly useful",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0JFMHFLV2hFd1A1S3pQZWtCTm9kb3hob29vT2lWOHpMRFBLQ281ZkJZbWt0SjFHRXhGWXlvZ1JUT2dNRmYzNFpmNEtaZ25UTktreklXYnFNMGFueGZSNTA4LUZpMF92aXVyVkctUFI1YU5xR0lEeXNpQ3ZGT0ltYnJiWXBVMWczV25nV2lWSlFkXzlhekN4RE1QWHc?oc=5",
+      "source": "Google News / MakeUseOf",
+      "time": "12/28 15:00",
+      "sentiment": "",
+      "body": "MakeUseOf 報導 OpenAI 官方釋出一款讓自家工具能在 Claude Code 裡使用的外掛，並形容體驗「意外地好用」。想同時用 OpenAI 工具與 Claude Code 的人，現在多一條官方支援的整合路徑。",
+      "focusTags": []
+    },
+    {
+      "title": "Claude Code's creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtN1VJUFNvcXFUMG1IX01wa0xQRTkxSDdqOUEycmE0dDJnZGNWUEhFNjdqYkZKQWR1YXhaOWdfMlJzXzZFc1pxRE9WUG40Ny14M1cxLU1mYXlaYmpWd3g4?oc=5",
+      "source": "Google News / The New Stack",
+      "time": "12/28 22:21",
+      "sentiment": "",
+      "body": "The New Stack 報導 Claude Code 創辦人讓 AI 自動分析歷史 bug、嘗試攔下 90% 的已知問題，第一夜的成果是攔下 40%。想用 AI 做回歸性 bug 防護的人，這是官方團隊自己給出的第一手成效數字。",
+      "focusTags": []
+    },
+    {
+      "title": "I stopped letting Claude Code think hard about easy jobs, and I got 20% more usage for free",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSTBObzR2V2hsNlAwUGI4WUxmZnpHNE9WVW5KRFN5czRvRno2QTZLTWdfWGc5b3Y0dWluRXI1YjdlZGFTdkJWMVA0dHIwY1ZpeGV3Y1RNcWFEMjlPUEhIYzM3cnpycWhpUUtGT3JzRURRLVBBb0hHSHBKeXV4ejhSbDV2dDlRUlFJOHhMYmpiampCekFCZE92TEd2OVh5ZWlFU1pUbVhpS1ZPQnNndXV4MjI5ckpzcXgtM2dwRHpQSkFYbTBuaEhj?oc=5",
+      "source": "Google News / XDA",
+      "time": "12/28 15:30",
+      "sentiment": "",
+      "body": "XDA 報導作者關掉 Claude Code 對簡單工作的「仔細想」（extended thinking）模式後，整體用量省下 20%。常為週用量見底煩惱的人，這是一個不花錢就能馬上試的省量作法。",
+      "focusTags": []
+    },
+    {
+      "title": "Claude Opus 5.6 Builds Browser Rally Game in 6 Hours 35 Minutes; Tuning Takes 14 More",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFV5NnVtV3RGWll1YXVFaEl0NTZqYm5rbWdLeVRQVUt2b1FMdEZBZHBaS2F2bDZGaGYwdjdyTGRVY2lnaFN0OEVYaGRFQW5SdHQ5cGdKQ3dMUnYzRmdCN0pmM05yNk5zX1o2RUVHSWhLallkRF9PS0dzWFlEZFZSeWxVSmdGUjV3N3VmMmtsX21iQ1hqb2FkZER1REV0S1ZpOEtYU1VJNDQ0STRjcUtvQmVOc3dNUHNxVkFLUFdVbw?oc=5",
+      "source": "Google News / Windows Forum",
+      "time": "12/29 07:42",
+      "sentiment": "",
+      "body": "Windows Forum 報導一名 YouTuber 讓 Opus 5.6 整夜獨立建置一款瀏覽器拉力賽遊戲，花費 6 小時 35 分鐘完成主體、再花 14 分鐘微調，總成本約 15 美元；XDA 與 BigGo Finance 同日跟進報導同一則實測。想評估 Opus 5.6 獨立完成專案的實際工時與花費的人，這組數字可以直接拿來參考。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "opus-5-6",
+          "pageType": "entity"
+        }
+      ]
+    }
+  ],
+  "techUpdates": [],
+  "mediaReports": [
+    {
+      "title": "Anthropic Adds Built-In Harness Audit to Claude Code to Flag Stale AI Instructions",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JaHl0bUctZ2htMXNTeVk2MHViVFRGQVNNY0w1VGN5WGt3WnFOWnk4WUprR1VaUnhMZkFyS180aHNoNWh6T3VvTW9uRHNWSUI2bjVmYnh2aUpkekNrZ1puVTRxa1BoRGpGZlZ5b3pFTnRORDR5MWc?oc=5",
+      "source": "Google News / BigGo Finance",
+      "time": "12/29 08:38",
+      "sentiment": "",
+      "body": "BigGo Finance 報導 Anthropic 為 Claude Code 新增內建的 harness 稽核功能，用來標記已經過時的 AI 指令設定。堆了多年 CLAUDE.md 或自訂指令的人，這類功能能多一層自動抓舊設定的機制。",
+      "focusTags": []
+    },
+    {
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+      "source": "Google News / Reuters",
+      "time": "12/28 20:49",
+      "sentiment": "",
+      "body": "Reuters 報導法院文件顯示，前 OpenAI 與 Anthropic 研究員嘗試在內部主張放寬安全標準的具體過程浮上檯面。關心大廠 AI 安全文化走向的人，這是今天唯一附帶法院文件佐證的揭露。",
+      "focusTags": []
+    },
+    {
+      "title": "I tried a free Claude Code rival with unlimited tokens and no usage limits, and it's clear why it costs nothing",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMW9zOU9mOHFSc18wdGk5Mkgzc1g5WWhEMklpQVd1OFNMSl9ERmNfUlFZaEpqOTM0dmp3NUdfc1lPVVljQjIxeXRRYnkzRF9DVVRocVNVbDNPZVdXRjBnaUxiekx4SWNXeHoxREd6SllOX3VUcGZ4TjFuS1htbXkzR1lDcUpTMzBYeVVnUzZERmJpR3NILVdsaW9oY1VvSzhSeHA4ei1zUjNqTmFNUWxwaG92c09rTzdvTnY4SGtqWXdPU1dMVkE?oc=5",
+      "source": "Google News / XDA",
+      "time": "12/28 19:00",
+      "sentiment": "",
+      "body": "XDA 實測一款標榜無限 token、無用量上限的免費 Claude Code 替代工具，並說明它靠犧牲什麼換來免費。正在找備援或免費方案的人，這是一則第一手比較心得。",
+      "focusTags": []
+    },
+    {
+      "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWFlUSlVWbm96OU5lZHZNcjJkbWx2d3oxTHB6VHZpX1Q5M3dWcGs4SEdYY3RMMGt6QUQ1MWNRU3huQ2M3azk0SUlvajgwd2t0dmlIWFhOYmpEWEtpYUo0M1A4VXJ5Y1haMW9DRDF2elRMUHpBOWk4QlhnZ0NRMDhsdWtQWS1pdElqcE1FajFIQi1Vd055YVFIMWl0dGprdw?oc=5",
+      "source": "Google News / Yahoo Tech",
+      "time": "12/28 15:05",
+      "sentiment": "",
+      "body": "承上，Yahoo Tech 點出裝置檢查元件的內部名稱「Umber Finch」，並指其具備計算按鍵次數、檢查開放連接埠、掃描硬體等具體能力。在意 Claude Desktop 背景行為細節的人，這是目前最具體的一次技術拆解。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "ai-agent-safety-product-vulns",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Claude Duet is my new note-taking app that I talk to",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWhqM0dfYTk0SUU2c2NPcUZEZDlHVjZfYmh4NnNORjBuVlNxdXFkQm84WlEzd1Y4ckJnYVZ3ZXVCNFV6VUZCbkhBOWFuTU5lTFZ2TmtqaURqQTdvRmo4TnZoQ1hLamxOeHVSX29TdDVKd2N1QmYtbVpHVXJlZ09WdDR6allwY2FTZ2FJ?oc=5",
+      "source": "Google News / Android Police",
+      "time": "12/28 22:00",
+      "sentiment": "",
+      "body": "Android Police 作者分享把 Claude Duet 當成口述筆記本使用的心得。想找語音輸入筆記工具的人，這是一則真實使用心得而非官方宣傳。",
+      "focusTags": []
+    }
+  ],
+  "discussions": [
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "Hacker News",
+      "time": "12/28 12:36",
+      "sentiment": "",
+      "body": "HN 討論串指控 Anthropic 竊取研究者的工作成果並封鎖帳號，並有留言建議趁機嘗試 Mistral、OpenRouter、ollama cloud 等開放模型供應商，單一討論串已衝上 1,989 分。對 Anthropic 近期信任爭議保持觀望的人，這是今天社群情緒最激烈的一則。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "time": "12/28 20:36",
+      "sentiment": "",
+      "body": "社群做出一款自檢工具，可查自己的電腦是否曾被裝置檢查機制掃描過；留言區對此機制合法性與一般call-home telemetry的界線有分歧意見，已有兩個來源跟進、衝上981分。用過 Claude Desktop 的人，可以直接拿這工具查一次自己的電腦。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "ai-agent-safety-product-vulns",
+          "pageType": "topic"
+        },
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News",
+      "time": "12/28 20:39",
+      "sentiment": "",
+      "body": "社群架設了一個專門彙整 Anthropic 爭議事件的「恥辱榜」網站，討論中也有人質疑這類網站本身的意義何在，衝上 496 分。持續觀察社群對 Anthropic 信任度變化的人，這是今天新出現的一個彙整管道。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "Hacker News",
+      "time": "12/29 05:03",
+      "sentiment": "",
+      "body": "The Register 的報導在 HN 被轉貼討論，已有 4 個來源跟進、衝上 40 分，聚焦在 Claude 用戶 metadata 蒐集範圍的疑慮。在意自己 metadata 被蒐集範圍的人，這是今天跨來源信號最強的一則隱私爭議討論。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "ai-agent-safety-product-vulns",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+      "url": "https://news.ycombinator.com/item?id=51088098",
+      "source": "Hacker News",
+      "time": "12/28 14:30",
+      "sentiment": "",
+      "body": "討論串邀請大家分享對軟體工程職業前景的樂觀看法，回應軟體業因 AI 進展而被看衰自動化取代的普遍悲觀情緒，衝上 75 分。對 AI 自動化焦慮感到疲乏的人，這是一則情緒面的反向聲音。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "I planted 7 bugs for my QA agent. Did it say INVALID?",
+      "url": "https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4",
+      "source": "dev.to / #claudecode",
+      "time": "12/27 00:47",
+      "sentiment": "",
+      "body": "作者刻意埋入 7 個 bug 測試自己的 Haiku QA agent，agent 對全部 7 個案例都給出正確判定，但在 3 次乾淨案例測試中有 2 次誤判失敗。在用 LLM 做 QA 判定的人，這是一則具體的誤判率實測記錄。",
+      "focusTags": []
+    },
+    {
+      "title": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
+      "url": "https://news.ycombinator.com/item?id=51098158",
+      "source": "Hacker News",
+      "time": "12/29 02:44",
+      "sentiment": "",
+      "body": "作者觀察到 HN 近期對 Anthropic 的負面情緒明顯比平時平衡、理性的討論風氣更激烈，提出是否有人為操作的疑問，衝上 10 分。想替這波反 Anthropic 聲浪找個平衡觀點的人，這是一則自我反思的討論串。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-tech-discussions",
+          "pageType": "topic"
+        }
+      ]
+    },
+    {
+      "title": "How to Test Whether Your CLAUDE.md Is Too Long",
+      "url": "https://dev.to/burakboduroglu/how-to-test-whether-your-claudemd-is-too-long-4knh",
+      "source": "dev.to / #claudecode",
+      "time": "12/26 12:24",
+      "sentiment": "",
+      "body": "作者用「不帶 CLAUDE.md／精簡版／完整版」三組對照跑同樣任務，發現自己的 CLAUDE.md 從 326 bytes 長到 16,152 bytes、清理後降到 13,842 bytes 仍有優化空間。懷疑自己 CLAUDE.md 太肥的人，這是一套現成的測試方法。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "community-memory",
+          "pageType": "topic"
+        }
+      ]
+    }
+  ],
+  "billing": [
+    {
+      "title": "[BUG] Max 20x upgrade not reflected in weekly limits — depleting at Max 5x rate or worse (upgraded July 16, 2026)",
+      "url": "https://github.com/anthropics/claude-code/issues/79773",
+      "source": "GitHub Issues / claude-code",
+      "time": "12/29 04:26",
+      "sentiment": "",
+      "body": "今天有使用者回報：帳號已升級到 Max 20x 方案，但週配額消耗速度仍停留在 Max 5x、甚至更差，升級並未反映在實際額度上；已累積 34 則留言、7 個 👍。已升級到 Max 20x 的人，建議現在就對一次自己的實際配額消耗速度。",
+      "focusTags": []
+    }
+  ],
+  "focus": [
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 12-28）官方支援文章證實已移除社群稱為「詐欺防範測試」的裝置檢查機制，說明該測試僅涵蓋不到 10% 的 Free／Pro／Max／Ultra 帳號、Team／Enterprise 帳號未受影響，且相關蒐集到的資訊將會刪除；Business Insider 進一步拆解官方公布的實際資料項目清單。常用 Claude Desktop 的人，這是裝置檢查爭議目前官方給出最完整的一次說法。",
+      "ref_urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTENIOVVCTWc0Qmg5ZUV1eURFMGhJc09MX0o5aW95bU1NdVJmZ3FYbFhpaGlpSWFVR0VVNVF5OWFiLUhWcHhVVkNheTlILW9saGY2YnRzV3JTeDJkX3RNRkx1amlBWk5TbW8wTlg4dE9ETW5FNlhfdFI4S1lKVEV2MTN1Y3BiRDRZRnBhNlBkbFg1UmhQZmQ2cnUyMVdlWXY3Y3piS1dOdlNpb2JH?oc=5"
+      ],
+      "ref_names": [
+        "官方",
+        "Business Insider"
+      ]
+    },
+    {
+      "tag": "[風險警示]",
+      "text": "CASRAI 與 CoinDesk 同日報導：一支源自中國的木馬鎖定 Claude Code 與 Cursor 的登入憑證，得手後進一步在受害者 GPU 上執行加密貨幣挖礦，手法與先前得逞於 ChatGPT 用戶的詐騙同源。常在本機跑 Claude Code 的人，這是今天最新一起具體攻擊鏈揭露。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3BjNDJFY01kS2loajZKX2lYRjllMVl1TTVIaHNFUzA4NmttSk5OeXZHUURvY3MtM2lLTHplSTlJZWE4ck1BWGI2c1h6REVLNndXZG0ySWdDcWVSOHE5SUphS3EtVVdkckpDcFVyd3poamFDUnlib1hVQmNwOVBNMWlqRUdjS1FxcmQ2dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTVZLXpYbUd2R3VNc0poYzFzd2FVYmdYSXM1Yk9KSGhITjFoOFdpMWpYVjU4ZVJYMnhnNWZkdGg0MXIzUUxJNXJRWGVzeDZRR2hyZWQwZW9UbnZEbWlNWXVudTkzWm9rZ2R3UV83NlR3VjBlUl92X0pQdXRVNjhzV2RDVUY2TnFvTFoxempQaFl0blVKRXRwT29XWWRaYkM5eGNibnVhcmxlXzJLcXd2TjBhdllrSzhPV2ZHZHpYYi1WaUU?oc=5"
+      ],
+      "ref_names": [
+        "CASRAI",
+        "CoinDesk"
+      ]
+    },
+    {
+      "tag": "[重大事件]",
+      "text": "The Hacker News 報導 Google 正式跟進 Anthropic 與 OpenAI 的做法，禁止 Gemini 被用於破解「廣泛使用中的密碼學」。常拿 Claude 或其他大廠模型做密碼學研究的人，這代表這項限制正成為主要廠商的共同底線，而非 Anthropic 單一政策。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdkIzOTZtZVNKNDNGZHlUN0tUVUFtRHRwaWRrOWU2eHEzeGY4NmNYSUkxMHZocHVsMWxJZEsyWS1ZNEVHN0JaMklwSFg5WUVYYXNYV3gzSVdxcHBZSkVfVTNtVEVudEs1MS02UmpUb3djdUlRdE9iX2pDcE01QQ?oc=5"
+      ],
+      "ref_names": [
+        "The Hacker News"
+      ]
+    },
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 12-28）Tech Times 報導 Anthropic 已將雲端 session 檔案遺失的警示涵蓋窗口擴大到 50 分鐘。靠雲端 session 存放工作檔案的人，建議依新窗口再次確認自己的檔案是否受影響。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2FpRklPUDFFZjNaaHRQdTA4bGVZWU9wbUtUeWhEZllvaTlKWlB5WUxHX0lhN0VTbjRVNkMyOHd0UDRQQnllSlhDOEZNeFZxckI5a20yZEdpaWF1WS1pQjh0dUZuaGdhTzZjTmpNU3NuYU9SQzU2UnAzMFMxYjlPUG81UnZ2N1pMaEFKdW9ramxDZEx1U0htb05UU3MyVTRUbzZLbEZZM0JaSlBhd1B4TWQyYjhPYnZzS3V0Zk5TampONV80eFhNc1Y5aEpIams2VVJMM3NKYVk?oc=5"
+      ],
+      "ref_names": [
+        "Tech Times"
+      ]
+    },
+    {
+      "tag": "[持續追蹤]",
+      "text": "（續 12-24）TradingView 彙整的「key facts」顯示，先前表態放空時機「正在接近」的 Michael Burry，部位轉為買進 Anthropic 買權（call），同一則彙整另提到 Broadcom（AVGO）同步將對 Anthropic 的放款額度擴大至最高 420 億美元。持續觀察 Anthropic 市場信心變化的人，這是放空論者目前最新的部位動向。",
+      "ref_urls": [
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbm9idUxIRGpRbzlpcThDakVaNzRRekYyWkltQ1luLU9PdU9DRXZFZjNURFFEelRsS2U5bXN0cnQ0LU11Nlp4cW4tYjdQamEzVTVYcjY2c2dKaXUwVDh5bmJuY0t3Ti1oNjJpS2VQd0tGTTRoZmVrVUMtTHdBSHpzLXYyTzJ1cVFwdm1JeTRlN0JQdVpKaWRWSGhEVmNGOW9VNmVpM2pkM2liaGdUd2s5Q1RSN2NtQS1ITnFPRy0zMEJSR3dtSHBxdDgyWmNxYmRfanVTUXJVWlF1SnkwV0h0eFVJNnlfUlpzT1VF?oc=5"
+      ],
+      "ref_names": [
+        "TradingView"
+      ]
+    }
+  ],
+  "topicRadar": [
+    {
+      "title": "Odysseus check-in prompt injection: no stable patch yet",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWF9ua21zcnhJT3lmbktPZGVpLUxCbGdQeVZJakdpUnpJN3lhaFpraTBQNk1aSWRsdkdMS3pNa015YVNuR2h1cEowUHJ5dzMwbHF4STJvMVpWUmt0Q0xncjRXZFRzZmZsVzc1amxaZDBCMDJ0X0VaSWpCVXBtVXFNeg?oc=5",
+      "body": "Odysseus 的簽到／check-in 機制被指出存在 prompt injection 風險，目前尚無穩定修補版本",
+      "topic": "ai-agent-safety",
+      "topicPage": {
+        "id": "ai-agent-safety",
+        "name": "AI Agent 安全與可靠性",
+        "pageType": "topic"
+      }
+    }
+  ],
+  "sourceStatus": [
+    {
+      "name": "Claude Changelog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Anthropic Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Build Flags",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Claude API Release Notes",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Anthropic Blog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "dev.to",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "Official Skills",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Issues",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "Google News",
+      "ok": true,
+      "count": 88
+    },
+    {
+      "name": "HN Repo Bridge",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "Hacker News",
+      "ok": true,
+      "count": 24
+    },
+    {
+      "name": "Topic Watch",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Blogroll",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Official Docs",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub",
+      "ok": true,
+      "count": 9
+    }
+  ],
+  "preview": "官方支援文章證實已移除社群稱為「詐欺防範測試」的裝置檢查機制，說明該測試僅涵蓋不到 10% 的 Free／Pro／Max／Ultra 帳號、Team／Enterprise 帳號未受影響，且相關蒐集到的資訊將會刪除；Business Insider 進一步拆解官方公布的實際資料項目清單。常用 Claude Desktop",
+  "sedimentedToday": [
+    {
+      "id": "david-sacks",
+      "name": "David Sacks",
+      "pageType": "entity"
+    },
+    {
+      "id": "opus-5-6",
+      "name": "Claude Opus 5.6",
+      "pageType": "entity"
+    },
+    {
+      "id": "ai-agent-safety-product-vulns",
+      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
+      "pageType": "topic"
+    },
+    {
+      "id": "ai-agent-safety-prompt-injection",
+      "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-memory",
+      "name": "社群做法：記憶、CLAUDE.md 與 context",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-tech-discussions",
+      "name": "社群技術討論趨勢",
+      "pageType": "topic"
+    },
+    {
+      "id": "community-tech-patterns",
+      "name": "Claude Code 社群工作流模式",
+      "pageType": "topic"
+    },
+    {
+      "id": "skill-interest-watch",
+      "name": "社群工具規模榜",
+      "pageType": "topic"
+    }
+  ],
+  "reader": {
+    "date": "2026-12-29",
+    "summary": "",
+    "noNews": false,
+    "sections": [
+      {
+        "label": "🤖 模型",
+        "key": "models",
+        "items": [
+          {
+            "page": "entities/opus-5-6",
+            "name": "Claude Opus 5.6",
+            "label": "社群 demo：整夜自主建置成本約 $15",
+            "date": "",
+            "body": "一名 YouTuber 讓 Opus 5.6 整夜獨立建置瀏覽器拉力賽遊戲，主體花 6h35m、再花 14 分鐘微調，總成本約 $15；單一社群 demo，非官方評測。護欄過度觸發仍未修復，見 [[entities/opus-5-6#過度謹慎：症狀與怎麼處理]]。"
+          }
+        ]
+      },
+      {
+        "label": "🏛️ 安全政策",
+        "key": "safetyPolicy",
+        "items": [
+          {
+            "page": "topics/ai-agent-safety-product-vulns",
+            "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
+            "label": "官方證實為「詐欺防範測試」，涵蓋不到 10% 帳號、Team／Enterprise 未受影響",
+            "date": "",
+            "body": "官方支援文章首次具名定性並公布覆蓋範圍，承諾刪除蒐集資料；原始啟用判準與回傳報告內容仍未逐項說明。"
+          },
+          {
+            "page": "topics/ai-agent-safety-prompt-injection",
+            "name": "提示注入與自我複製：代理讀進來的東西憑什麼可信",
+            "label": "Odysseus 簽到機制傳出 prompt injection 風險，尚無修補",
+            "date": "",
+            "body": "OrcaRouter 報導 Odysseus 的 check-in 機制存在提示注入風險，僅標題可用，手法與是否涉及 Claude 均未見報導，詳見技術彙整。"
+          }
+        ]
+      },
+      {
+        "label": "🌐 社群",
+        "key": "community",
+        "items": [
+          {
+            "page": "topics/community-tech-discussions",
+            "name": "社群技術討論趨勢",
+            "label": "信任赤字再添三事：自檢工具查裝置檢查、竊取指控衝 1,989 分、社群恥辱榜上線",
+            "date": "",
+            "body": "- **裝置檢查自檢**：社群工具可查自己電腦是否被 Umber Finch 掃描過，981 分、2 個來源，留言對機制合法性看法分歧。\n- **竊取指控**：HN 討論串指控 Anthropic 竊取研究者工作成果並封鎖帳號，1,989 分，本輪信任赤字系列最高分。\n- **恥辱榜**：社群架設彙整 Anthropic 爭議事件的網站，496 分。"
+          },
+          {
+            "page": "topics/community-memory",
+            "name": "社群做法：記憶、CLAUDE.md 與 context",
+            "label": "CLAUDE.md 多長算太長？一人用三組對照量出答案",
+            "date": "",
+            "body": "dev.to 作者以「無／精簡／完整」CLAUDE.md 三組對照同一任務，自己的檔案從 326 bytes 長到 16,152 bytes，清理後仍有 13,842 bytes。"
+          }
+        ]
+      },
+      {
+        "label": "👤 人物",
+        "key": "people",
+        "items": [
+          {
+            "page": "entities/david-sacks",
+            "name": "David Sacks",
+            "label": "稱 Anthropic 是「風險最高的超智慧公司」",
+            "date": "",
+            "body": "Sacks 稱 Anthropic 風險評等恐影響其估值；延續他先前「偽善」批評的立場（TIKR.com，12-28）。"
+          }
+        ]
+      }
+    ],
+    "itemCount": 6
+  },
+  "readerTopStories": [
+    {
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "GitHub Search",
+      "time": "12/29 11:17",
+      "sentiment": "",
+      "body": "GitHub Search 顯示這款 Claude Code skills 套件近 8 天暴增 2,581 星（約每日 323 星），目前累積 9,286 星，是今日成長最快的 Claude Code 相關 repo；同日另一款日文知識探索技能包 `imozuru` 也衝上 2,132 星。想找現成 skills 套件起步的人，這兩款是今天熱度最高的候選。",
+      "focusTags": []
+    },
+    {
+      "title": "OpenAI made an official plugin for Claude Code, it's very weirdly useful",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0JFMHFLV2hFd1A1S3pQZWtCTm9kb3hob29vT2lWOHpMRFBLQ281ZkJZbWt0SjFHRXhGWXlvZ1JUT2dNRmYzNFpmNEtaZ25UTktreklXYnFNMGFueGZSNTA4LUZpMF92aXVyVkctUFI1YU5xR0lEeXNpQ3ZGT0ltYnJiWXBVMWczV25nV2lWSlFkXzlhekN4RE1QWHc?oc=5",
+      "source": "Google News / MakeUseOf",
+      "time": "12/28 15:00",
+      "sentiment": "",
+      "body": "MakeUseOf 報導 OpenAI 官方釋出一款讓自家工具能在 Claude Code 裡使用的外掛，並形容體驗「意外地好用」。想同時用 OpenAI 工具與 Claude Code 的人，現在多一條官方支援的整合路徑。",
+      "focusTags": []
+    },
+    {
+      "title": "Claude Code's creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtN1VJUFNvcXFUMG1IX01wa0xQRTkxSDdqOUEycmE0dDJnZGNWUEhFNjdqYkZKQWR1YXhaOWdfMlJzXzZFc1pxRE9WUG40Ny14M1cxLU1mYXlaYmpWd3g4?oc=5",
+      "source": "Google News / The New Stack",
+      "time": "12/28 22:21",
+      "sentiment": "",
+      "body": "The New Stack 報導 Claude Code 創辦人讓 AI 自動分析歷史 bug、嘗試攔下 90% 的已知問題，第一夜的成果是攔下 40%。想用 AI 做回歸性 bug 防護的人，這是官方團隊自己給出的第一手成效數字。",
+      "focusTags": []
+    },
+    {
+      "title": "I stopped letting Claude Code think hard about easy jobs, and I got 20% more usage for free",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSTBObzR2V2hsNlAwUGI4WUxmZnpHNE9WVW5KRFN5czRvRno2QTZLTWdfWGc5b3Y0dWluRXI1YjdlZGFTdkJWMVA0dHIwY1ZpeGV3Y1RNcWFEMjlPUEhIYzM3cnpycWhpUUtGT3JzRURRLVBBb0hHSHBKeXV4ejhSbDV2dDlRUlFJOHhMYmpiampCekFCZE92TEd2OVh5ZWlFU1pUbVhpS1ZPQnNndXV4MjI5ckpzcXgtM2dwRHpQSkFYbTBuaEhj?oc=5",
+      "source": "Google News / XDA",
+      "time": "12/28 15:30",
+      "sentiment": "",
+      "body": "XDA 報導作者關掉 Claude Code 對簡單工作的「仔細想」（extended thinking）模式後，整體用量省下 20%。常為週用量見底煩惱的人，這是一個不花錢就能馬上試的省量作法。",
+      "focusTags": []
+    },
+    {
+      "title": "Claude Opus 5.6 Builds Browser Rally Game in 6 Hours 35 Minutes; Tuning Takes 14 More",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFV5NnVtV3RGWll1YXVFaEl0NTZqYm5rbWdLeVRQVUt2b1FMdEZBZHBaS2F2bDZGaGYwdjdyTGRVY2lnaFN0OEVYaGRFQW5SdHQ5cGdKQ3dMUnYzRmdCN0pmM05yNk5zX1o2RUVHSWhLallkRF9PS0dzWFlEZFZSeWxVSmdGUjV3N3VmMmtsX21iQ1hqb2FkZER1REV0S1ZpOEtYU1VJNDQ0STRjcUtvQmVOc3dNUHNxVkFLUFdVbw?oc=5",
+      "source": "Google News / Windows Forum",
+      "time": "12/29 07:42",
+      "sentiment": "",
+      "body": "Windows Forum 報導一名 YouTuber 讓 Opus 5.6 整夜獨立建置一款瀏覽器拉力賽遊戲，花費 6 小時 35 分鐘完成主體、再花 14 分鐘微調，總成本約 15 美元；XDA 與 BigGo Finance 同日跟進報導同一則實測。想評估 Opus 5.6 獨立完成專案的實際工時與花費的人，這組數字可以直接拿來參考。",
+      "focusTags": [],
+      "sedimented": [
+        {
+          "id": "opus-5-6",
+          "pageType": "entity"
+        }
+      ]
+    }
+  ]
+}
