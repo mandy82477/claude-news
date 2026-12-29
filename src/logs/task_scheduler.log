@@ -2242,3 +2242,4 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [週二 2026/12/29 01:32:39.00] Watchdog push SENT - 每日新聞 2026-12-28 產出齊全，但 daily-watchdog-push 01:31 UTC 班開跑後無結果紀錄（中途斷，疑撞用量上限），查該班 run log
 [cloud daily-news-pipeline-cloud STARTED 2026-12-29T12:07:27Z]
 [cloud daily-news-pipeline-cloud OK 2026-12-29T13:10:58Z] TARGET_DATE=2026-12-29 新鮮度=fresh(95則) digest=OK wiki_ingest=OK(6記者+1複核+1投資分析) web_build=OK test=1872通過 push=pending
+[cloud daily-news-pipeline-cloud STARTED 2026-12-29T17:07:35Z]
