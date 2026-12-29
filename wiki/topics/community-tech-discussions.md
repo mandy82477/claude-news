@@ -3,8 +3,8 @@ page: "topics/community-tech-discussions"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-28"
-last_news_update: "2026-12-28"
+last_updated: "2026-12-29"
+last_news_update: "2026-12-29"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
@@ -12,8 +12,8 @@ children: "['topics/community-tech-discussions-archive']"
 page_role: "hub"
 days_since_news_subtree: 0
 inbound_links: 60
-attribution_count: 257
-attribution_last: "2026-12-28"
+attribution_count: 263
+attribution_last: "2026-12-29"
 top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0
@@ -28,11 +28,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-28
-**最後新聞更新：** 2026-12-28
+**最後更新：** 2026-12-29
+**最後新聞更新：** 2026-12-29
 
-> **HN 投稿標記爭議＋Windows 裝置檢查機制逆向分析，延續信任赤字長期議題**（2026-12-28）
-> 302 分 meta 討論質疑多篇 Claude「kill authority」投稿遭標記，但串內本身質疑標題未附證據；另有人逆向分析 Windows 版裝置檢查機制「Umber Finch」。
+> **信任赤字再添三事：自檢工具查裝置檢查、竊取指控衝 1,989 分、社群恥辱榜上線**（2026-12-29）
+> - **裝置檢查自檢**：社群工具可查自己電腦是否被 Umber Finch 掃描過，981 分、2 個來源，留言對機制合法性看法分歧。
+> - **竊取指控**：HN 討論串指控 Anthropic 竊取研究者工作成果並封鎖帳號，1,989 分，本輪信任赤字系列最高分。
+> - **恥辱榜**：社群架設彙整 Anthropic 爭議事件的網站，496 分。
 
 ---
 
@@ -151,7 +153,10 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 - **2026-12-04 開發者稱因打造 Qwen 4 推理引擎遭封號**（HN score 10）：單一帳號說法，細節未載，尚無其他來源佐證；與既有帳號執法透明度事件同屬一類（見技術彙整 2026-12）
 - **2026-12-25 使用者質疑退出訓練的對話紀錄是否仍用於建構 RL 訓練環境**（HN score 310，3 個來源）：依隱私政策條文追問「模型訓練」用語是否涵蓋 RL 訓練環境；無官方回應釐清（見技術彙整 2026-12）
 - **2026-12-28 多篇 Claude「kill authority」投稿疑遭標記，串內留言質疑標題未附證據**（HN score 302，2 個來源）：只記錄「投稿被標記」的可查事實，「Anthropic 刻意隱藏」的指控本身在串內受質疑（見技術彙整 2026-12）
-- **2026-12-28 LiteLoaderCC 逆向分析 Windows 版裝置檢查機制「Umber Finch」**（HN score 38）：留言質疑既然要裝置檢查，不如直接用網頁版或 API（見技術彙整 2026-12）
+- **2026-12-28 Windows 版裝置檢查機制「Umber Finch」逆向分析＋社群自檢工具衝上 981 分**：LiteLoaderCC 先逆向分析機制運作（HN 38 分），社群接著推出自檢工具查「我的電腦被掃過嗎」（HN 981 分、2 個來源）；留言對合法性與一般 call-home telemetry 界線看法分歧（見技術彙整 2026-12）
+- **2026-12-28 HN 討論串指控 Anthropic 竊取研究者工作成果並封鎖帳號**（HN score 1,989）：具體遭竊內容、封鎖對象與官方回應均未見報導，單串高互動指控（見技術彙整 2026-12）
+- **2026-12-28 社群架設 Anthropic 爭議事件彙整站「Fraude」**（HN score 496）：留言另質疑這類「恥辱榜」網站本身的意義何在（見技術彙整 2026-12）
+- **2026-12-29 Ask HN 接連自問反 Anthropic 情緒是否被操縱、公司是否已成最恨企業**（HN score 10、57）：兩串皆屬社群自我檢視情緒本身，未提出新事證（見技術彙整 2026-12）
 
 （推論）各事件證據力落差極大（可複現的技術發現 vs 單一未驗證貼文），目前無證據顯示彼此有共同成因；但 07-13 起「社群端溝通抱怨 + 具名意見領袖公開批評」首次同時出現，若後續再有同軸事件，此線索可能收斂為獨立議題。
 
@@ -163,6 +168,10 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 | 討論主題 | 首見 · 最後動態 | 當時熱度 | 模式 | 核心論點 | 衍生 |
 |---------|------|------|------|---------|------|
+| HN 討論串指控 Anthropic 竊取研究者工作成果並封鎖帳號 | 2026-12-28 · 2026-12-28 | 🔥🔥🔥 | ☄️閃現 | 指控 Anthropic 竊取研究者工作成果並封鎖質疑者帳號；留言建議改用 Mistral、OpenRouter、ollama cloud 等開放模型；HN 1,989 分（2026-12-28） | — |
+| Fraude：社群架設 Anthropic 爭議事件「恥辱榜」網站 | 2026-12-28 · 2026-12-28 | 🔥🔥🔥 | ☄️閃現 | 彙整 Anthropic 爭議事件的網站上線；討論中亦有人質疑這類網站本身的意義；HN 496 分（2026-12-28） | — |
+| Ask HN：軟體工程師分享對產業前景的樂觀看法，回應自動化悲觀情緒 | 2026-12-28 · 2026-12-28 | 🔥🔥🔥 | ☄️閃現 | 邀請大家分享對軟體工程職業前景的樂觀看法，回應 AI 進展引發的自動化悲觀情緒；HN 75 分（2026-12-28） | — |
+| Ask HN 接連自問：反 Anthropic 情緒是否被操縱、是否已成最恨企業 | 2026-12-29 · 2026-12-29 | 🔥🔥 | ☄️閃現 | 兩串皆屬社群自我檢視本輪信任赤字情緒本身，質疑是否人為操作、是否已成眾矢之的；HN 10 分、57 分（2026-12-29） | — |
 | Reddit／HN：用過 Opus 5.6 的專案與 skills 建議換一家供應商複查 | 2026-12-26 · 2026-12-26 | 🔥🔥🔥 | ☄️閃現 | 訓練資料污染可能外溢成程式行為，籲自我排查 Opus 5.6 處理過的專案與 skills；Reddit／HN 589 分（2026-12-26） | — |
 | Attack yourself using DeepSeek API：Claude／Codex 拒絕自我滲透測試，改用 DeepSeek 找出漏洞 | 2026-12-26 · 2026-12-26 | 🔥 | ☄️閃現 | Claude／Codex 拒絕自我滲透測試任務，改用 DeepSeek 找出高風險漏洞；HN 28 分（2026-12-26） | — |
 | Ask HN：使用者質疑選擇退出訓練的對話紀錄是否仍被用來建構 RL 訓練環境 | 2026-12-25 · 2026-12-25 | 🔥🔥🔥 | ☄️閃現 | 依隱私政策條文質疑退出訓練的對話紀錄是否仍用於建構 RL 訓練環境；留言延伸討論訂閱定價是否靠此類資料補貼；HN 310 分、3 個來源（2026-12-25） | — |
@@ -226,13 +235,38 @@ MCP 的實際成本遠超多數使用者預期，已有多個量化案例：
 
 ### 2026-12
 
-#### LiteLoaderCC 逆向分析 Claude Desktop for Windows 的裝置檢查機制「Umber Finch」（2026-12-28）
+#### Ask HN 接連自問：反 Anthropic 情緒是否被操縱、公司是否已成「最恨企業」（2026-12-29）
 
-- **來源：** 「Claude Desktop for Windows device checks: An analysis of Umber Finch」（Hacker News，38 分）；[原文](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
-- **核心論點：** LiteLoaderCC 專案記錄 Windows 版 Claude Desktop 內部代號「Umber Finch」的裝置檢查機制如何運作；討論串有人質疑既然要裝這類檢查，不如直接改用網頁版或 API。
+- **來源：** 「Ask HN: Is the anti-Anthropic sentiment manufactured?」（Hacker News，10 分）；[原文](https://news.ycombinator.com/item?id=51098158)；「Ask HN: Did Anthropic succeed in their quest to become the most hated company?」（Hacker News，57 分）；[原文](https://news.ycombinator.com/item?id=51100230)
+- **核心論點：** 前者觀察近期 HN 對 Anthropic 的負面情緒明顯比平時理性討論風氣更激烈，提問是否有人為操作；後者直接問這波反彈是否已讓 Anthropic 成為眾矢之的；兩串皆為自我反思、非新事證。
+- **收斂結論：**（無）兩串皆屬社群自我檢視本輪信任赤字情緒本身，未提出新事件；與本頁「Anthropic 透明度與信任赤字」長期議題同軸，見 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]。
+
+#### HN 討論串指控 Anthropic 竊取研究者的工作成果並封鎖帳號，衝上 1,989 分（2026-12-28）
+
+- **來源：** Hacker News（1,989 分）；[原文](https://twitter.com/centendwiz/status/2137249654743941211)
+- **核心論點：** 討論串指控 Anthropic 竊取研究者的工作成果、並封鎖提出質疑者的帳號；留言建議趁機改用 Mistral、OpenRouter、ollama cloud 等開放模型供應商。
+- **收斂結論：**（無）單串高互動指控，具體遭竊內容、封鎖對象與官方回應均未見報導；與本頁「Anthropic 透明度與信任赤字」長期議題同軸，見 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]。
+
+#### Fraude：社群架設 Anthropic 爭議事件「恥辱榜」網站，衝上 496 分（2026-12-28）
+
+- **來源：** 「Fraude – Anthropic Wall of Shame」（Hacker News，496 分）；[原文](https://edison-land.github.io/fraude/?lang=en)
+- **核心論點：** 社群架設網站彙整 Anthropic 爭議事件；討論中亦有留言質疑這類「恥辱榜」網站本身的意義何在。
+- **收斂結論：**（無）單一彙整站＋meta 質疑，與本頁「Anthropic 透明度與信任赤字」長期議題同軸，見 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]。
+
+#### Umber Finch 裝置檢查機制延燒：社群推出自檢工具查「我的電腦被掃過嗎」，衝上 981 分（2026-12-28）
+
+- **來源：** 「Check if Claude Desktop's hidden device check ran on your computer」（Hacker News，981 分，2 個來源）；[原文](https://github.com/LayoutXML/Umber-Finch-check)
+- **核心論點：** 社群推出自檢工具，讓使用者查詢自己的電腦是否曾被 Umber Finch 裝置檢查機制掃描過；同日稍早 LiteLoaderCC 已逆向分析該機制的運作方式（HN 38 分，[原文](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)）。
 - **關鍵回響：**
-  - 📝 反駁：有留言認為裝置檢查機制讓改用網頁版／API 反而更划算（Hacker News）。
-- **收斂結論：**（無）單串技術拆解＋社群質疑，尚無官方回應說明裝置檢查機制的用途；與本頁「Anthropic 透明度與信任赤字」長期議題同軸，見 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]。
+  - 📝 分歧：留言對這類裝置檢查機制的合法性、與一般 call-home telemetry 的界線看法分歧（Hacker News）。
+  - 📝 反駁：另有留言認為裝置檢查機制讓改用網頁版／API 反而更划算（Hacker News）。
+- **收斂結論：**（無）兩則技術拆解＋自檢工具＋社群質疑，尚無官方回應說明裝置檢查機制的用途；與本頁「Anthropic 透明度與信任赤字」長期議題同軸，見 [[topics/community-tech-discussions#🌊 持續關注中的長期議題]]。
+
+#### Ask HN：軟體工程師請分享對產業前景的樂觀看法，回應自動化悲觀情緒（2026-12-28）
+
+- **來源：** Hacker News（75 分）；[原文](https://news.ycombinator.com/item?id=51088098)
+- **核心論點：** 討論串邀請大家分享對軟體工程職業前景的樂觀看法，回應軟體業因 AI 進展而被看衰自動化取代的普遍悲觀情緒。
+- **收斂結論：**（無）單串徵集，正方論點具體內容未見詳述摘要，暫無反方交鋒可考。
 
 #### Meta 討論：多篇以 Claude「kill authority」為題的 HN 投稿疑遭下架，串內留言質疑標題未附證據（2026-12-28）
 

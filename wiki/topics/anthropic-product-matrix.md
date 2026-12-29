@@ -6,11 +6,11 @@ domain: "🛠️ 工具/功能"
 last_updated: "2026-12-26"
 last_news_update: "2026-12-11"
 status_main: "ongoing"
-days_since_news: 17
+days_since_news: 18
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 17
+days_since_news_subtree: 18
 inbound_links: 3
 attribution_count: 46
 attribution_last: "2026-12-02"

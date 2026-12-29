@@ -11301,3 +11301,23 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 分類回退：追加派工 2 筆（分類複核記者指出主編以「重複／媒體覆述」為排除理由違反分類表，People Matters Global → 安全政策、SCMP 5 weekend reads → 商業），兩則記者複核後皆判定仍不收錄（結論不變，僅糾正分類層理由）；駁回 0 筆
 - market 判讀：判讀 1 則（Claude Desktop 裝置檢查機制曝光，第 5 類官方一手安全揭露，寫入 topics/market-signals-legal；里程碑登記：監管機關是否就此表態或調查）
 - 轉知帳本：結案 H-b23ae5（功能）；新開 H-4d1b13（安全政策→功能：Claude Desktop 裝置檢查機制已關閉，請評估 Desktop 版本/設定頁是否需同步）；void H-7b4ed8（人物：今日條目與吳永輝/ByteDance 去向無關，證據不足，結案留待日後新報導重開）
+
+## 2026-12-29 Ingest
+
+- 來源日報：[[news/2026-12-29]]
+- 更新頁面：
+  - **人物**：wiki/entities/david-sacks.md
+  - **功能**：無
+  - **商業**：無
+  - **安全政策**：topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-prompt-injection、topics/ai-agent-safety
+  - **模型**：wiki/entities/opus-5-6.md
+  - **社群**：topics/community-tech-discussions、topics/community-memory
+  - **投資分析**：topics/market-signals-legal（里程碑內文補充，無新判讀）
+- 新增頁面：無
+- 摘要：Claude Desktop「裝置檢查」風波延燒出官方完整說明與 iOS/Android 也受影響的新事實，加上一支鎖定 Claude Code／Cursor 登入憑證的挖礦木馬與 Google 跟進 Anthropic／OpenAI 禁止 AI 破解主流密碼學，是今天三條並行的安全與信任主線；社群面則出現一波針對 Anthropic 的反感情緒（竊取研究成果指控、「恥辱榜」網站）。
+- 呈現品質：全部通過
+- 品質備註：[模型] opus-5-6.md 頂部 callout 由「護欄過度觸發未修復」改寫為「社群 demo：整夜自主建置成本約 $15」並回指原爭議小節——記者主動標記此為 callout 單則限制與新聞重要性判斷的取捨結果，主編已核可，視為可接受的編輯折衷，未要求重做。[讀者版] `build_reader_digest.py` 對 4 則📌聚焦項目發出 WARN「記者可能漏收」（風險警示木馬挖礦、重大事件 Google 跟進密碼學禁令、持續追蹤 50 分鐘警示窗口、持續追蹤 Burry 轉買call）——四則原料皆標「可讀內文：無（只有標題）」，各類別記者依規則未寫入 wiki（不可僅憑標題字面臆測細節），日報本身因標題已含足夠事實仍收錄；此為日報與 wiki 收錄門檻的已知落差，非記者疏漏，不要求回頭補寫。
+- 分類回退：追加派工 3 筆（分類複核記者指出「Show HN MCP job search」→ 社群、「David Sacks/TIKR」→ 人物，兩則記者複核後：MCP 一則訊號過弱不收錄，David Sacks 一則已寫入 entities/david-sacks.md）；安全政策記者另提「Google 跟進密碼學禁令 3 則」→ 商業，商業記者指出實際歸屬投資分析（market-signals-legal），經主編確認此線本就在 4c 由投資分析記者讀取全量六包時處理，不需另開分類通道，已由投資分析記者於里程碑內文補充完畢；駁回 0 筆
+- market 判讀：里程碑更新 1 筆（Google 同業跟進密碼學禁令），本日無新增判讀；查證待辦見下
+- 轉知帳本：結案 H-4d1b13（功能：裝置檢查機制關閉，查核 Claude Code 四頁後確認功能面無需同步）
+- 本機承接：下次本機 session 查證 4 項（投資分析記者同步自查，皆因無 web 工具且原料僅標題層級）：① TradingView「Anthropic 營收逾 $33.24B」是否為新口徑揭露，需同步 anthropic-business／anthropic-ipo 指標表；② TradingView「states sue」是否與既有 2026-12-16 Axios 多州政府訴訟線為同一事件；③ Reuters／PYMNTS「前 OpenAI、Anthropic 研究員試圖放寬安全標準」法院文件是否屬既有 Buist v. Anthropic PBC 訴訟線新進展；④ FourWeekMBA「Amazon Stock: $28 in Anthropic Shares, $22 in Notes」持股拆分估值來源與算法是否可查證，可補 market-signals-legal「買得到的標的」Amazon 列

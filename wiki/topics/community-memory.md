@@ -3,17 +3,17 @@ page: "topics/community-memory"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-27"
-last_news_update: "2026-12-27"
+last_updated: "2026-12-29"
+last_news_update: "2026-12-29"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 1
+days_since_news_subtree: 0
 inbound_links: 10
-attribution_count: 23
-attribution_last: "2026-12-27"
+attribution_count: 24
+attribution_last: "2026-12-29"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0
@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-12-27
-**最後新聞更新：** 2026-12-27
+**最後更新：** 2026-12-29
+**最後新聞更新：** 2026-12-29
 
-> **跨環境 Agent 記憶添 Mote：本地 Markdown＋Git 讓三款工具共用專案記憶**（2026-12-27）
-> Mote 把決策、偏好與進度存成本地 Markdown，Claude Code、Codex、Antigravity 換工具接著用，GitHub 502 星。
+> **CLAUDE.md 多長算太長？一人用三組對照量出答案**（2026-12-29）
+> dev.to 作者以「無／精簡／完整」CLAUDE.md 三組對照同一任務，自己的檔案從 326 bytes 長到 16,152 bytes，清理後仍有 13,842 bytes。
 
 ---
 
@@ -57,7 +57,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-11-26 session-vault.dev 補的是另一層：用自有金鑰加密備份 session 逐字稿，避開官方預設 30 天自動清除、換機後可還原接續（HN 10 分、加密細節僅作者自述）；與 claude-tandem（搬移帳號身分）不同層次，皆單一作者。
   - 2026-12-27 Mote 走「跨環境 Agent 記憶」：本地 Markdown＋Git 當共用後端，讓 Claude Code、Codex、Antigravity 三款工具換著用仍接得上脈絡（GitHub 502 星，單一作者）。
 - **Agent 寫出的文件**：2026-10-08 有人提出把規劃文件發布到可持久引用的連結，避免檔案被取代後脈絡消失；單一作者做法，還在試。
-- **CLAUDE.md 怎麼寫**：見 [[topics/coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md]]，本頁不另寫一份；社群在這一類的新證據是 2026-11-04 的 Gauge，用 agent 任務成功率回頭修文件（HN 40 分，單一來源）。
+- **CLAUDE.md 怎麼寫**：見 [[topics/coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md]]，本頁不另寫一份；新證據見下方技術彙整 2026-11、2026-12 兩則（Gauge 用成功率回頭修文件；三組對照量測長度本身）。
 - **Context**：即時取回優於預先載入；2026-11-02 context-mode 把工具輸出攔在本機 SQLite、只回傳搜尋結果，是同一方向的新做法；官方 2026-07-26 移除逾 80% Claude Code 系統提示詞，是這條路唯一的廠商一手依據（見下方 2026-07）。
 
 **機制細節**
@@ -69,6 +69,15 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### How to Test Whether Your CLAUDE.md Is Too Long：三組對照測同一任務，量出自己的檔案從 326 bytes 長到 16,152 bytes（2026-12-26）
+
+- **主線：** —
+- **核心模式：** 用「不帶 CLAUDE.md／精簡版／完整版」三組對照跑同一個任務，量化比較 CLAUDE.md 長度對結果的影響，而非憑感覺砍規則。
+- **與既有模式的關係：** 補上「CLAUDE.md 怎麼寫」既有代表技巧一個「用對照實驗量測，不是主觀判斷」的檢測方法；既有做法（Gauge 用成功率回頭修文件）量的是任務成功率，本則量的是檔案本身該不該砍。
+- **可信度註記：** 量過的數字：作者自己的 CLAUDE.md 從 326 bytes 長到 16,152 bytes，用此法清理後降到 13,842 bytes，仍判斷有優化空間。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/burakboduroglu/how-to-test-whether-your-claudemd-is-too-long-4knh)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者第一手方法分享，尚無其他使用者複現回饋）
 
 #### mcncarl/Mote：讓 Claude Code、Codex、Antigravity 共用同一份本地 Markdown 專案記憶（2026-12-27）
 

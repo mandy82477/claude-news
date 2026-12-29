@@ -4,17 +4,17 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-27"
-last_news_update: "2026-12-26"
+last_updated: "2026-12-29"
+last_news_update: "2026-12-29"
 status_main: "active"
-days_since_news: 2
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 2
+days_since_news_subtree: 0
 inbound_links: 46
-attribution_count: 12
-attribution_last: "2026-12-26"
+attribution_count: 13
+attribution_last: "2026-12-29"
 top_source: "claude-changelog"
 pending_count: 0
 pending_overdue: 0
@@ -33,11 +33,11 @@ Anthropic 次旗艦模型最新世代，2026-12-21 發布，改進幅度優於 O
 **領域：** 🤖 模型
 **別名：** claude-opus-5-6
 **首次出現：** 2026-12-22（本站收錄；官方發布日 2026-12-21）
-**最後更新：** 2026-12-27
-**最後新聞更新：** 2026-12-26
+**最後更新：** 2026-12-29
+**最後新聞更新：** 2026-12-29
 
-> **護欄過度觸發拖累生產力（官方員工證實）**（2026-12-26）
-> Anthropic 員工 Sholto Douglas 稱 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素，尚未修復；症狀與處理法見 [[entities/opus-5-6#過度謹慎：症狀與怎麼處理]]。
+> **社群 demo：整夜自主建置成本約 $15**（2026-12-29）
+> 一名 YouTuber 讓 Opus 5.6 整夜獨立建置瀏覽器拉力賽遊戲，主體花 6h35m、再花 14 分鐘微調，總成本約 $15；單一社群 demo，非官方評測。護欄過度觸發仍未修復，見 [[entities/opus-5-6#過度謹慎：症狀與怎麼處理]]。
 
 ---
 
@@ -222,7 +222,8 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 - [官方文件：Claude Opus 5.6 模型頁](https://platform.claude.com/docs/en/models/opus-5-6/overview)、[Claude Code 模型設定](https://code.claude.com/docs/en/model-config)、[Prompting Claude Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6)（2026-12-23 查證）
 - [micjm.com：Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)（HN 481 分｜2 個來源｜2026-12-23）
 - [Simon Willison：Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)（2026-12-26）
-- [[news/2026-12-22]]、[[news/2026-12-24]]、[[news/2026-12-26]]
+- [Windows Forum：Claude Opus 5.6 Builds Browser Rally Game in 6 Hours 35 Minutes; Tuning Takes 14 More](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFV5NnVtV3RGWll1YXVFaEl0NTZqYm5rbWdLeVRQVUt2b1FMdEZBZHBaS2F2bDZGaGYwdjdyTGRVY2lnaFN0OEVYaGRFQW5SdHQ5cGdKQ3dMUnYzRmdCN0pmM05yNk5zX1o2RUVHSWhLallkRF9PS0dzWFlEZFZSeWxVSmdGUjV3N3VmMmtsX21iQ1hqb2FkZER1REV0S1ZpOEtYU1VJNDQ0STRjcUtvQmVOc3dNUHNxVkFLUFdVbw?oc=5)（互動 0，2026-12-29）
+- [[news/2026-12-22]]、[[news/2026-12-24]]、[[news/2026-12-26]]、[[news/2026-12-29]]
 
 ## 歷史記錄
 
@@ -230,12 +231,14 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-29 | YouTuber 整夜用 Opus 5.6 獨立建置瀏覽器拉力賽遊戲，成本約 $15（社群 demo）|
 | 2026-12-26 | Anthropic 員工證實 Opus 5.6 護欄過度觸發拖累內部生產力，尚未修復 |
 | 2026-12-23 | 獨立 Elo 排名稱 Opus 5.6 比前代更居高臨下 |
 | 2026-12-21 | 正式發布，Opus 5.6／Sonnet 5.6 同日上線；資料保留預設等四項變更、價格與前代相同、新系統卡與更嚴格安全防護 |
 
 **歷史記錄細節**
 
+- **2026-12-29**：一名 YouTuber 讓 Opus 5.6 整夜獨立建置瀏覽器拉力賽遊戲，主體花 6 小時 35 分完成、再花 14 分鐘微調，總成本約 $15；單一社群 demo，非官方評測，互動數 0（[Windows Forum via Google News](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFV5NnVtV3RGWll1YXVFaEl0NTZqYm5rbWdLeVRQVUt2b1FMdEZBZHBaS2F2bDZGaGYwdjdyTGRVY2lnaFN0OEVYaGRFQW5SdHQ5cGdKQ3dMUnYzRmdCN0pmM05yNk5zX1o2RUVHSWhLallkRF9PS0dzWFlEZFZSeWxVSmdGUjV3N3VmMmtsX21iQ1hqb2FkZER1REV0S1ZpOEtYU1VJNDQ0STRjcUtvQmVOc3dNUHNxVkFLUFdVbw?oc=5)，2026-12-29）。
 - **2026-12-26**：Anthropic 員工 Sholto Douglas 證實 Opus 5.6 對規則與護欄過度偏執，是目前拖累公司內部生產力的單一最大因素，尚未修復；建議定期清掉模型自己生成的規則（[simonwillison.net](https://simonwillison.net/2026/Dec/26/sholto-douglas/)，2026-12-26）。
 - **2026-12-23**：獨立開發者複測「最高高在上模型」Elo 排名，Opus 5.6 分數高於前代 Opus 5.5（[micjm.com](https://micjm.com/blog/opus-5.6-most-condescending/)，HN 481 分｜2 個來源｜2026-12-23）。
 - **2026-12-21**：Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，稱可長時間少監督處理複雜工作；同日附資料保留預設與三項 API 行為變更，見「你現在拿到的是什麼」（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）。

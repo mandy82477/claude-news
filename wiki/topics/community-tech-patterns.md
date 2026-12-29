@@ -3,8 +3,8 @@ page: "topics/community-tech-patterns"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-28"
-last_news_update: "2026-12-28"
+last_updated: "2026-12-29"
+last_news_update: "2026-12-29"
 status_main: "ongoing"
 days_since_news: 0
 parent: null
@@ -29,11 +29,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-28
-**最後新聞更新：** 2026-12-28
+**最後更新：** 2026-12-29
+**最後新聞更新：** 2026-12-29
 
-> **[[topics/community-guardrails]] 添新做法：rm Hook 常見誤判**（2026-12-28）
-> 常見 PreToolUse hook 誤判來源是檢查指令字串含不含 `rm`，該改查實際執行的程式名稱；作者附約 90 行可用 hook 與驗證測試。
+> **[[topics/community-memory]] 添新做法：CLAUDE.md 多長算太長**（2026-12-29）
+> 一人用「不帶 CLAUDE.md／精簡版／完整版」三組對照跑同樣任務量出答案：精簡版至少同樣守規矩、平均省三分之一成本。
 
 %% 維運備忘 2026-12-23：新做法進子頁的門檻改為除了星數，還要有一個量過的數字、一個別人的使用回饋，或一句不裝這個工具也能照做的機制。12 月 9 日以來不符合的 35 則原文移到 [[topics/community-tech-patterns-archive#2026-12]]，子頁留下 13 則。「子頁是證據、結論以手冊為準」正文摘要已寫，callout 不重複。 %%
 

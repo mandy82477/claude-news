@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-12-26"
 last_news_update: "2026-12-07"
 status_main: "monitoring"
-days_since_news: 21
+days_since_news: 22
 parent: null
 children: "['topics/enterprise-cost-management-archive']"
 page_role: "hub"
-days_since_news_subtree: 21
+days_since_news_subtree: 22
 inbound_links: 46
 attribution_count: 13
 attribution_last: "2026-11-23"
@@ -20,7 +20,7 @@ pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
 staleness_exempt: null
-signal: "健康"
+signal: "⚠️ 高引用但停滯"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 企業規模 Claude 成本管理

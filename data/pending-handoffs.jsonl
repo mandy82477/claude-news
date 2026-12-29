@@ -526,3 +526,4 @@
 {"id": "H-4d1b13", "opened": "2026-12-28", "from": "安全政策", "to": "功能", "page": "entities/claude-code", "note": "Claude Desktop「裝置檢查」機制（Umber Finch）爭議：Anthropic 已證實關閉該機制，若 Desktop 版本/設定相關頁面需同步反映此狀態變化，請評估並更新", "status": "open"}
 {"id": "H-b23ae5", "closed": "2026-12-28", "status": "done", "by": "功能", "result": "功能記者 2026-12-28 ingest 回報已處理"}
 {"id": "H-7b4ed8", "closed": "2026-12-28", "status": "void", "by": "主編", "result": "2026-12-28 ingest：今日條目均與吳永輝離開 ByteDance 後去向無關，證據不足；本票結案，日後若有新報導由當時記者視情況重開新轉知"}
+{"id": "H-4d1b13", "closed": "2026-12-29", "status": "done", "by": "功能", "result": "查核 entities/claude-code、-features、-known-issues、-releases 全文，均無「裝置檢查」機制舊敘述需同步；官方文章建議更新至最新版本但未附版號，不符 releases 表收錄門檻；事件完整敘事已住在 topics/ai-agent-safety-product-vulns，功能面無需更新"}

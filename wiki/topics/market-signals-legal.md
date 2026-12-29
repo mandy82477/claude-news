@@ -3,14 +3,14 @@ page: "topics/market-signals-legal"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-28"
+last_updated: "2026-12-29"
 last_news_update: "2026-12-28"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 1
 parent: "topics/market-signals"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
+days_since_news_subtree: 1
 inbound_links: 20
 attribution_count: 21
 attribution_last: "2026-12-28"
@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-11
-**最後更新：** 2026-12-28
+**最後更新：** 2026-12-29
 **最後新聞更新：** 2026-12-28
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：訴訟、機關調查、政府採用與流失 15 條線 24 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -138,7 +138,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 異議：理由書「有意承作的來源」一欄填「None identified」；搜尋未見廠商抗議。
 - ❓ **待查證**（標 2026-12-09｜查 cryptanalysis、Usage Policy｜複 2027-01-08）｜**NSA 或其他政府機關是否正式公布限制 AI 協助密碼學研究的政策**：仍僅媒體說法，未見正式政策。
   - 2026-12-25 換查 NSA 新聞室（403）、NIST 與商務部，未見限制規定；細節見 [[topics/claude-research-use-restrictions]]。
-  - **同業已跟進**：OpenAI 12-17 起在[使用政策](https://openai.com/policies/usage-policies/)禁止開發或改良對廣泛使用密碼的攻擊（2026-12-25 查證）。
+  - **同業已跟進**：OpenAI 12-17 起在[使用政策](https://openai.com/policies/usage-policies/)禁止開發或改良對廣泛使用密碼的攻擊（2026-12-25 查證）；Google 12-28 同步禁止 Gemini 被用於破解「廣泛使用中的密碼學」（The Hacker News／Yahoo Finance／24/7 Wall St. 同日報導，僅標題層級）。
 - **Bloomsbury 後續賠付：公司未披露金額與時程**（[公司公告](https://www.bloomsbury-ir.co.uk/media/press_releases/2026/071226.asp)，12-07 發布，2026-12-25 查證）
   - 公告載首筆收到 720 萬英鎊（930 萬美元），後續款項仍在走行政程序。
   - 賠付範圍：7 月[公告](https://bloomsbury-ir.co.uk/media/press_releases/2026/220726.asp)載 14,087 本列入和解，每本約 3,000 美元，扣除費用後與作者均分。

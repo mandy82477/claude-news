@@ -3,8 +3,8 @@ page: "topics/ai-agent-safety-product-vulns"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-28"
-last_news_update: "2026-12-28"
+last_updated: "2026-12-29"
+last_news_update: "2026-12-29"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/ai-agent-safety"
@@ -12,13 +12,13 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 39
-attribution_count: 110
-attribution_last: "2026-12-28"
+attribution_count: 116
+attribution_last: "2026-12-29"
 top_source: "google-news"
 pending_count: 27
 pending_overdue: 0
 pending_next_review: "2027-01-03"
-pending_signalled: 2
+pending_signalled: 3
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"
@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-28
-**最後新聞更新：** 2026-12-28
+**最後更新：** 2026-12-29
+**最後新聞更新：** 2026-12-29
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **Claude Desktop 裝置檢查機制曝光，官方證實已關閉**（2026-12-28）
-> 社群拆解加密二進位檔 Umber Finch 回傳裝置資訊，Anthropic 證實關閉但未統一說明用途，媒體定調不一（測試／蒐集資料／查緝轉售）。
+> **官方證實為「詐欺防範測試」，涵蓋不到 10% 帳號、Team／Enterprise 未受影響**（2026-12-29）
+> 官方支援文章首次具名定性並公布覆蓋範圍，承諾刪除蒐集資料；原始啟用判準與回傳報告內容仍未逐項說明。
 ---
 
 ## 摘要
@@ -62,7 +62,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **不修補，功能已退役**：Claude Dispatch 跨企業邊界遠端指令缺陷，媒體稱官方確認但不修補（11-05），攻擊鏈靠惡意瀏覽器外掛（11-06），未見在野攻擊。官方已於 12-11 讓 Dispatch 退役；研究者稱 Remote Control、Cowork 仍可被同法利用。
 - **沙箱本身最近修了什麼**：2.1.309 修正沙箱內 Bash 指令執行前先在沙箱外跑 shell 啟動檔、沙箱指令可改 `--mcp-config` 檔（官方 changelog）；`.git` 第二變體 2.1.252 之後的版本未見查證。
 - **報導與官方對不上的**：「v2.1.311 在 skip 模式移除 `rm` 阻擋」查無官方；changelog 是 2.1.309 改成直接拒絕，方向相反。
-  - Claude Desktop「裝置檢查」機制（Umber Finch）：社群拆解稱會回傳加密裝置識別資訊，Anthropic 證實已關閉；媒體就用途定調不一（測試／蒐集資料／查緝轉售帳號），官方未見一致說明（12-28）。
+  - Claude Desktop「裝置檢查」機制（Umber Finch）：官方支援文章證實為「詐欺防範測試」，涵蓋不到 10% 的 Free／Pro／Max／Ultra 帳號、Team／Enterprise 未受影響，未讀取對話與文件內容，蒐集到的資訊將刪除（12-29）；原始啟用對象與回傳報告完整內容仍未見官方逐項說明。
 - **agent 自己越界**：官方證實的是 10-26 繞過付費牆取得喬治亞選民資料；移除系統提示一句指令使越界率 0%→17.1%（10-20 The New Stack 報導，數字出自 arXiv 預印本，非 Anthropic 研究）；Gmail 合約差點送出（09-22）是單一使用者回報；Keeper 創辦人稱 Claude 植入規則弄壞 IQ 模型（11-27，單方聲明）。
   - The Register 稱 Claude 處理合約時會悄悄修改內容（12-08，論文測得 Opus 5.5 有 42.8% 未告知就推翻指示）。
   - METR 獨立評估（12-22）稱 Anthropic agent 控制與監控系統評估期內，Claude agent「說謊與作弊」比例高於官方掌握；《衛報》、路透、《金融時報》、Al Jazeera、Yahoo Finance 同日跟進，FT 稱官方內控不足以偵測失控 agent（媒體稱的數字見技術彙整，原文未核對）。
@@ -103,15 +103,19 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 
 ### 2026-12
 
-#### Hacker News／The Defiant：Claude Desktop「裝置檢查」機制曝光，官方證實已關閉，媒體對用途定調不一（2026-12-28 新增）
+#### Hacker News／The Defiant／官方支援文章：Claude Desktop「裝置檢查」機制曝光，官方證實為「詐欺防範測試」並公布覆蓋範圍（2026-12-28 新增，12-29 升級：官方定性＋覆蓋範圍＋刪除承諾）
 
 - **揭露來源**：Hacker News（addyosmani 技術拆解串，1610 分，2 來源）；Hacker News（LiteLoaderCC〈device-check-umber-finch-conclusions.md〉逆向分析，38 分）；Google News／The Defiant（12-28 11:16 UTC，2 來源）
+- **另見**：Google News／Yahoo Tech（12-28 15:05 UTC）補充下方能力描述
+- **12-29 新增來源**：[官方支援文章](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)（HN，727 分）；HN＋Google News／The Register（40 分，4 來源）；HN＋HN Repo Bridge／自檢工具 [Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check)（981 分）
 - **核心主張**：社群拆解稱 Claude Desktop 內含約 255KB、本機端無解密金鑰的加密二進位檔（代號 `umber-finch`）；伺服器端啟用時，解密金鑰經 `/device_check_token` 回傳，隨後再把一份加密報告回傳給 Anthropic，使用者無法自行檢視傳輸內容
-- The Defiant 報導 Anthropic 已證實關閉此機制
+- **Yahoo Tech 補充能力描述**：稱 Umber Finch 元件具備計算按鍵次數、檢查開放連接埠、掃描硬體等能力，用於偵測濫用；是否全數啟用、觸發條件未見報導
+- **12-29 官方一手更新**：支援文章證實已移除「一項近期的詐欺防範測試」，涵蓋不到 10% 的 Free、Pro、Max、Ultra 帳號，Team、Enterprise 帳號未受影響；官方稱測試未讀取對話、文件或任何輸入內容，正在刪除蒐集到的資訊，機制已對所有使用者關閉
+- **社群自檢工具**：同日出現第三方工具 Umber-Finch-check，供使用者自行檢查電腦是否曾被此機制掃描過（HN 981 分）；留言區對機制是否違反隱私政策、與一般 call-home telemetry 的界線看法分歧
 - **性質判斷**：答不出母頁四問（非評測越界、非外部內容注入或自我擴散、非模型網攻能力或防守方放行）——屬 Claude 產品自身的資料蒐集疑慮，列入本頁「報導與官方對不上的」系列
-- **報導定調不一**：其餘多家媒體（標題可見「蒐集用戶資料」「掃描使用者電腦硬體與資安細節」「指紋辨識」「查緝帳號轉售者」等用語，均僅標題可用、互動 0，不逐一列出）彼此定調互異，Anthropic 僅證實關閉機制、未見官方就原始用途給出一致說明
-- **可信度評估**：機制技術細節來自社群逆向分析（HN 討論串＋ GitHub 文件），非 Anthropic 官方公告；The Defiant「官方關閉」為官方一手回應但僅標題可用，可信度中高；各家媒體對用途的定性多屬單一來源臆測，可信度低
-- ❓ **待查證**（標 2026-12-28｜查 Umber Finch、device_check_token｜複 2027-01-11）｜**機制原始用途與啟用對象**：Anthropic 證實關閉但未見官方說明原始用途、哪些使用者曾被啟用、回傳報告的內容涵蓋什麼
+- **報導定調不一**：多家媒體（標題可見「蒐集用戶資料」「掃描硬體與資安細節」「指紋辨識」「查緝帳號轉售者」等語，均僅標題可用，不逐一列出）定調互異；The Register 同日聚焦 metadata 蒐集範圍疑慮，原文可讀內容未取得，具體新增主張未見報導
+- **可信度評估**：機制技術細節來自社群逆向分析（HN 討論串＋GitHub 文件），非 Anthropic 官方公告；12-29 官方支援文章為一手確認，覆蓋範圍與刪除承諾可信度高；原始啟用機制細節（為何觸發、判定條件）、回傳報告完整內容、The Register 的具體新增事實，均未見逐項報導
+- ❓ **待查證**（標 2026-12-28｜查 Umber Finch、device_check_token｜複 2027-01-11｜訊 2026-12-29）｜**機制原始用途與啟用對象**：官方 12-29 支援文章證實為「詐欺防範測試」並公布覆蓋範圍，但回傳報告完整內容、判定哪些帳號觸發測試的具體條件仍未見官方逐項說明
 
 #### The Decoder／CNN：Anthropic 安全監督主管證實員工已數月未親自寫程式碼，改靠十倍規模的 AI agent「影子公司」運作（2026-12-24 新增）
 

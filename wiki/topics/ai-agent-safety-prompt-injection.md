@@ -3,21 +3,21 @@ page: "topics/ai-agent-safety-prompt-injection"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-26"
-last_news_update: "2026-12-25"
+last_updated: "2026-12-29"
+last_news_update: "2026-12-29"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 0
 inbound_links: 17
-attribution_count: 35
-attribution_last: "2026-12-25"
+attribution_count: 36
+attribution_last: "2026-12-29"
 top_source: "topic-watch"
-pending_count: 11
-pending_overdue: 0
-pending_next_review: "2026-12-29"
+pending_count: 12
+pending_overdue: 1
+pending_next_review: "2027-01-01"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"
@@ -31,14 +31,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-25
+**最後更新：** 2026-12-29
+**最後新聞更新：** 2026-12-29
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家產品的注入漏洞與防法另收在 [[topics/ai-agent-safety-injection-defense]]。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-12-12：已拆，切出 [[topics/ai-agent-safety-injection-defense]]（他家產品事件＋防法、教學、評測），掛 [[topics/ai-agent-safety]] 下當姊妹頁。判準：主角是某一款非 Claude 產品、或內容在講怎麼防與怎麼評測 → 那頁；代理讀得到的新載體、點名 Claude 會中、自我擴散 → 本頁。落選：① 當本頁的子頁（本頁會變母頁，事件流要全部下沉且限 300 行，剩下的 Claude 系事件又得另開一頁）；② 只切防法教學（他家產品約 100 行留在本頁，拆完仍近 600 行）；③ 另切自我複製（約 90 行，太薄）。 %%
 
-> **新載體：email 誘使 agent 透過 PBX 撥打電話**（2026-12-25）
-> Pasquale Pillitteri 探討能否靠一封 email 誘使 AI agent 透過 PBX 撥打電話，延續 12-18 電子郵件藏指令盤點，僅標題可用，詳見技術彙整。
+> **Odysseus 簽到機制傳出 prompt injection 風險，尚無修補**（2026-12-29）
+> OrcaRouter 報導 Odysseus 的 check-in 機制存在提示注入風險，僅標題可用，手法與是否涉及 Claude 均未見報導，詳見技術彙整。
 ---
 
 ## 摘要
@@ -100,6 +100,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]，他家產品的漏洞與防法、教學見 [[topics/ai-agent-safety-injection-defense]]。
 
 ### 2026-12
+
+#### OrcaRouter（Topic Watch）：Odysseus 簽到／check-in 機制傳出 prompt injection 風險，尚無穩定修補版本（2026-12-29 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／OrcaRouter（12-29 08:49 UTC），互動 0，僅標題可用，原料無可讀內文
+- **核心主張（僅標題可用）**：報導稱 AI agent「Odysseus」的簽到／check-in 機制存在 prompt injection 風險，目前尚無穩定修補版本；具體攻擊手法、載體與是否涉及 Claude 均未見報導
+- **性質判斷**：若屬實，屬代理讀進外部內容被塞指令的事件；是否構成新載體、是否點名 Claude 會中均未見報導，暫不逕自併入既有訊號表（表已滿載 8/8）
+- **可信度評估**：單一來源，僅標題可用，互動 0，具體技術手法與受影響範圍均未見報導，訊號強度低
+- ❓ **待查證**（標 2026-12-29｜查 Odysseus、check-in｜複 2027-01-12）｜**攻擊手法與是否涉及 Claude**：僅標題可用，Odysseus 簽到機制的具體攻擊鏈、是否已有修補時程與是否涉及 Claude 均未見報導
 
 #### Pasquale Pillitteri（Topic Watch）：能不能靠一封 email 誘使 AI agent 透過 PBX 撥打電話，提示注入初探（2026-12-25 新增，定向補抓，非 Claude 專屬）
 
