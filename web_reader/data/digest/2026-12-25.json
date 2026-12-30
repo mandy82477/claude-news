@@ -334,13 +334,7 @@
     }
   ],
   "preview": "Yahoo Finance 報導，David Sacks 示警：Anthropic 估值衝上 2.1 兆美元之際，正「以超過外界能評估的速度在製造風險」；報導僅標題層級，發言者身分與細節未附。持續觀察外界對 Anthropic 風險評價的人，這是今天最新一次公開示警。",
-  "sedimentedToday": [
-    {
-      "id": "ai-agent-safety-injection-defense",
-      "name": "別家 agent 怎麼中招、提示注入怎麼防",
-      "pageType": "topic"
-    }
-  ],
+  "sedimentedToday": [],
   "reader": {
     "date": "2026-12-25",
     "summary": "",

@@ -436,11 +436,6 @@
       "pageType": "entity"
     },
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
       "id": "michael-graczyk",
       "name": "Michael Graczyk",
       "pageType": "entity"
@@ -458,16 +453,6 @@
     {
       "id": "competitor-landscape",
       "name": "AI 編碼工具競品動態",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals-legal",
-      "name": "官司、監管與政府這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals",
-      "name": "投資訊號判讀",
       "pageType": "topic"
     }
   ],

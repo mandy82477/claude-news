@@ -479,11 +479,6 @@
       "id": "haiku-5-5",
       "name": "Claude Haiku 5.5",
       "pageType": "entity"
-    },
-    {
-      "id": "market-signals-compute",
-      "name": "算力與融資這則怎麼判",
-      "pageType": "topic"
     }
   ],
   "reader": {
