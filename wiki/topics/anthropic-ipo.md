@@ -6,12 +6,12 @@ domain: "💼 商業"
 last_updated: "2026-12-26"
 last_news_update: "2026-12-24"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 6
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 5
-inbound_links: 148
+days_since_news_subtree: 6
+inbound_links: 147
 attribution_count: 188
 attribution_last: "2026-12-21"
 top_source: "google-news"

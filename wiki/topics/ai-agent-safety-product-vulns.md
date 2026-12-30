@@ -3,19 +3,19 @@ page: "topics/ai-agent-safety-product-vulns"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-29"
-last_news_update: "2026-12-29"
+last_updated: "2026-12-30"
+last_news_update: "2026-12-30"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
-inbound_links: 39
-attribution_count: 116
-attribution_last: "2026-12-29"
+inbound_links: 45
+attribution_count: 122
+attribution_last: "2026-12-30"
 top_source: "google-news"
-pending_count: 27
+pending_count: 29
 pending_overdue: 0
 pending_next_review: "2027-01-03"
 pending_signalled: 3

@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-12-28"
 last_news_update: "2026-12-28"
 status_main: "ongoing"
-days_since_news: 1
+days_since_news: 2
 parent: null
 children: "['topics/competitor-landscape-archive']"
 page_role: "hub"
-days_since_news_subtree: 1
+days_since_news_subtree: 2
 inbound_links: 95
 attribution_count: 439
 attribution_last: "2026-12-28"

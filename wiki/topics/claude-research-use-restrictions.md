@@ -6,11 +6,11 @@ domain: "🏛️ 政策/安全"
 last_updated: "2026-12-27"
 last_news_update: "2026-12-27"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 3
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
+days_since_news_subtree: 3
 inbound_links: 48
 attribution_count: 22
 attribution_last: "2026-12-27"
