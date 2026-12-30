@@ -29,11 +29,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🌐 社群
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-29
-**最後新聞更新：** 2026-12-29
+**最後更新：** 2026-12-30
+**最後新聞更新：** 2026-12-30
 
-> **[[topics/community-memory]] 添新做法：CLAUDE.md 多長算太長**（2026-12-29）
-> 一人用「不帶 CLAUDE.md／精簡版／完整版」三組對照跑同樣任務量出答案：精簡版至少同樣守規矩、平均省三分之一成本。
+> **[[topics/community-cost]] 添新證據：多 agent 團隊比單一對話貴 3.3 倍、慢 5 倍**（2026-12-30）
+> dev.to 作者同工單跑 3 次量出的成本與耗時差，補上「多 agent 到底比較省還是比較貴」這題的第三筆數字。
 
 %% 維運備忘 2026-12-23：新做法進子頁的門檻改為除了星數，還要有一個量過的數字、一個別人的使用回饋，或一句不裝這個工具也能照做的機制。12 月 9 日以來不符合的 35 則原文移到 [[topics/community-tech-patterns-archive#2026-12]]，子頁留下 13 則。「子頁是證據、結論以手冊為準」正文摘要已寫，callout 不重複。 %%
 
@@ -84,7 +84,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 |---|---|---|---|
 | [[topics/community-multi-agent]] | 多個 agent 怎麼分工、隔離、協調；開到 10 個以上會怎樣、怎麼停下來；官方機制對照與缺口（結論在手冊第 2a、6 段） | Multi-agent 架構、Agent 規模化、確定性 Agent 框架 | 2026-12-23 |
 | [[topics/community-memory]] | 社群怎麼讓 agent 跨 session 記得專案、context 怎麼不被撐爆（結論與 CLAUDE.md 怎麼寫在手冊第 1、2a、8 段） | 記憶與知識管理、CLAUDE.md 管理、Context 管理 | 2026-12-27 |
-| [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型（結論在手冊第 2a、5 段） | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-23 |
+| [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型（結論在手冊第 2a、5 段） | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-30 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量（結論在手冊第 1、8 段） | Skills 設計、可靠性測試 | 2026-12-27 |
 | [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰（結論在手冊第 4、5、6、9 段） | Hooks 與自動化、多代理 PR Review、規格驅動開發 | 2026-12-17 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦（結論在本子頁） | Plugin / MCP 整合 | 2026-12-23 |

@@ -33,13 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-28
-**最後新聞更新：** 2026-12-28
+**最後更新：** 2026-12-30
+**最後新聞更新：** 2026-12-30
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-28）
-> - **服務事故**：Claude Code on the web 與 Claude Cowork 部分 session 一度無回應，已解決；官方提醒自行確認受影響期間檔案是否遺失或損毀。
-> - **功能請求**：組織 Skills 清單串接版控 repo 衝上 165 讚、40 留言（issue #28729）。
+> **最新動態**（2026-12-30）
+> Fable 5 安全護欄 `[reasoning_extraction]` 把單字問候「Hi」判為違規，直接擋下對話（issue #87640，38 留言、23 讚）。
 
 ---
 
@@ -147,8 +146,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Bedrock 20 MB（故媒體稱「Bedrock 的 6.4 倍」與 128/20 吻合），Anthropic 營運的 AWS／Google Cloud／Foundry 為 32 MB。
     - 媒體（FourWeekMBA、Startup Fortune，2026-10-30）所稱「由 32 MB 升至 128 MB」的升級時點官方文件未載（來源：[API overview](https://platform.claude.com/docs/en/api/overview)，查證 2026-11-21）
 
-### 🧠 行為與品質（47 條未修復、4 條已修復、9 條查無官方）
+### 🧠 行為與品質（48 條未修復、4 條已修復、9 條查無官方）
 
+- 🔴 **未修復**｜**Fable 5 安全護欄 `[reasoning_extraction]` 誤判單字問候「Hi」為違規（GitHub issue #87640，累積 38 則留言、23 個讚，2026-12-29）**：使用者傳送內容僅為「Hi」的訊息即遭安全護欄攔下、回傳 API Error 直接擋下對話；官方尚未回應。
 - 🔴 **未修復**｜**用 tab 縮排的檔案 Claude 無法正確編輯（GitHub issue #11447，累積 65 則留言、58 個讚，2026-12-25）**：程式庫慣例用 tab 縮排（如 Go、Makefile）者編輯這類檔案時會受影響；官方尚未回應。
 - 🔴 **未修復**｜**CLAUDE.md 明寫不要加註解，Claude 預設仍寫出冗長程式碼註解（GitHub issue #65961，累積 42 則留言、263 個讚，2026-12-22）**：已在 CLAUDE.md 寫下規則仍被忽視，與 #90542（規則整套被忽視）同類但聚焦單一規則；官方尚未回應。
 - 🔴 **未修復**｜**adaptive thinking 下，文字區塊緊接更多 thinking 會被靜默丟棄、不進 transcript JSONL（issue #74260，36 留言、31 讚，2.1.201／fable-5，2026-12-18）**：終端機 TUI 與雲端橋接子 session 皆可重現；靠 transcript 追蹤行為的人會受影響；官方尚未回應。

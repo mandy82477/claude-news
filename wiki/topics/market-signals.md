@@ -30,17 +30,17 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-09-05
-**最後更新：** 2026-12-28
-**最後新聞更新：** 2026-12-28
+**最後更新：** 2026-12-30
+**最後新聞更新：** 2026-12-30
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-28）
-> - **Claude Desktop 裝置檢查機制曝光，Anthropic 官方證實已關閉**：判讀見 [[topics/market-signals-legal]]，事實見 [[topics/ai-agent-safety-product-vulns]]。
+> **最新判讀**（2026-12-30）
+> - **Anthropic 證實裝置檢查用於辨識轉售帳號、延伸至手機版；另爆具名企業帳戶遭凍結爭議**：判讀分見 [[topics/market-signals-legal]]、[[topics/market-signals-customers]]。
 >
-> 前一輪（2026-12-24）：
-> - **ANT 在納入 Nasdaq-100 後的賣壓之後，12-23 單日漲 10.9%，Michael Burry 稱放空時機「正在接近」**：判讀見 [[topics/market-signals-ipo]]「各線後續」，事實見 [[topics/anthropic-ipo#掛牌後股價大事]]。
+> 前一輪（2026-12-28）：
+> - **Claude Desktop 裝置檢查機制曝光，Anthropic 官方證實已關閉**：判讀見 [[topics/market-signals-legal]]，事實見 [[topics/ai-agent-safety-product-vulns]]。
 
 ---
 
@@ -106,8 +106,8 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 
 ### Anthropic 本體（NASDAQ: ANT）
 
-- **現在方向**：⚖️ 兩面，12-21、12-22 兩日跌 11.1%、12-23 漲 10.9%（收盤價見 [[topics/anthropic-ipo]]）；12-28 Claude Desktop 裝置檢查機制曝光，官方證實已關閉但未解釋用途
-- **下一個催化劑**：裝置檢查機制的原始用途與啟用對象是否進一步說明、是否有監管機關表態；三大信評是否正式評等
+- **現在方向**：⚖️ 兩面，12-21、12-22 兩日跌 11.1%、12-23 漲 10.9%（收盤價見 [[topics/anthropic-ipo]]）；12-30 官方證實裝置檢查機制用於辨識帳號轉售者、延伸至手機版，Team/Enterprise 不受影響；同日另一具名企業客戶帳戶遭無預警凍結的爭議衝上 HN 725 分
+- **下一個催化劑**：Reddit 新發現的第二個指紋辨識模組 Glistening Summit 是否經官方證實；Anthropic 是否公開回應帳戶凍結爭議；三大信評是否正式評等
 - **掛牌以來**：定價與首日在 [[topics/anthropic-ipo#定價與首日結果]]，之後的股價大事與最新收盤價在 [[topics/anthropic-ipo#掛牌後股價大事]]，逐則判讀在 [[topics/market-signals-ipo]]。
 
 ### 持有 Anthropic 股份的公司
@@ -148,7 +148,7 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 
 **細節（Microsoft 列）**：10-09 Azure Marketplace 轉售帳務爭議案例，見 [[topics/anthropic-business-risks#還沒過去的風險]] 細節區。
 
-**細節（MSFT／GOOGL 列）**：12-12 OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 分數贏過 Gemini 4 Neon 與 Claude Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot；12-11 Artificial Analysis 評測指數 64 對 65、每任務 $6.13 對 $26.54（約四分之一，與自報十分之一是不同測試），見 [[topics/market-signals-customers#💰 GPT-6.3 Astra 發布：OpenAI 自報 Terminal-Bench 4.1 贏過 Fable 5.2 與 Gemini 4 Neon，成本僅十分之一，同步 GA 上線 GitHub Copilot（2026-12-12）]]。
+**細節（MSFT／GOOGL 列）**：12-12 OpenAI 發布 GPT-6.3 Astra，自報 Terminal-Bench 4.1 分數贏過 Gemini 4 Neon 與 Claude Fable 5.2、成本僅十分之一，同步 GA 上線 GitHub Copilot；12-11 Artificial Analysis 評測指數 64 對 65、每任務 $6.13 對 $26.54（約四分之一，與自報十分之一是不同測試），見 [[topics/market-signals-archive#💰 GPT-6.3 Astra 發布：OpenAI 自報 Terminal-Bench 4.1 贏過 Fable 5.2 與 Gemini 4 Neon，成本僅十分之一，同步 GA 上線 GitHub Copilot（2026-12-12）]]。
 
 %% ANT 區塊只寫現在方向與下一個催化劑兩行，每日覆寫、不累積流水帳；掛牌以來的逐日事件住事實頁與 IPO 子頁（2026-12-16 冷讀者試讀：原「細節（ANT 列）」是一整段逐日紀錄，兩位都直接略過）。 %%
 
@@ -161,9 +161,9 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 | 你想知道 | 去哪頁 | 最新一則 |
 |---|---|---|
 | IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-24 各線後續：ANT 12-23 單日漲 10.9%，Burry 稱放空時機「正在接近」 |
-| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-28 Claude Desktop 裝置檢查機制曝光，Anthropic 官方證實已關閉 |
-| 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-16 Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚 |
-| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-24 NotebookCheck／Hacker News：Claude 5.6 起 structured outputs 失敗仍計費 |
+| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-30 官方證實裝置檢查用於辨識帳號轉售者、延伸至手機版 |
+| 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-30 The Information：SEC 在 IPO 遞件前就運算合約提出大量詢問 |
+| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-30 osano.ai：具名新創 Claude Team 帳戶遭無預警凍結，帶動 #declaude |
 | 學過哪些課、未上市的消息線各走到哪 | [[topics/market-lessons]] | 每週更新 |
 | 兩週以前的判讀、已結算的逐列 | [[topics/market-signals-archive]] | 只收搬出來的原文 |
 
@@ -187,10 +187,10 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 | 子頁 | 已結算 | ✅ 對 | ❌ 錯 | ～ 仍懸 | — 不可驗證 | ⏳ 待結算 |
 |---|---|---|---|---|---|---|
 | [[topics/market-signals-ipo]] | 57 | 18 | 12 | 26 | 1 | 2 |
-| [[topics/market-signals-legal]] | 37 | 11 | 2 | 21 | 3 | 3 |
-| [[topics/market-signals-compute]] | 21 | 3 | 3 | 8 | 7 | 2 |
-| [[topics/market-signals-customers]] | 37 | 7 | 4 | 20 | 6 | 2 |
-| **合計** | **152** | **39** | **21** | **75** | **17** | **9** |
+| [[topics/market-signals-legal]] | 37 | 11 | 2 | 21 | 3 | 4 |
+| [[topics/market-signals-compute]] | 21 | 3 | 3 | 8 | 7 | 4 |
+| [[topics/market-signals-customers]] | 37 | 7 | 4 | 20 | 6 | 3 |
+| **合計** | **152** | **39** | **21** | **75** | **17** | **13** |
 
 表上的列數是逐列數出來的；待結算的列在各子頁，已結算的逐列在 [[topics/market-signals-archive#回顧結算（已結案）]]。已結算 152 列裡 92 列是仍懸或不可驗證——兩週對官司、融資條款與財報拆分來說太短，這個比例本身就是這套判讀的最大限制。最近一輪（2026-12-26）結算 10 列（✅ 1／❌ 3／～ 4／— 2，其中 1 列為上輪移入）：**三列 ❌ 全是判 ⚖️ 中性、ANT 卻走出明顯漲勢**（兩週約 +29%，期間 12-21 納入 Nasdaq-100 首日曾跌逾 11%；收盤價見 [[topics/anthropic-ipo#掛牌後股價大事]]），判 📈 的 IPO 進程那列對；四列 ～ 仍懸全是未上市或間接曝險、催化劑整整兩週沒出現——**這輪的課是：在單向行情裡下「中性」等於下錯**。
 

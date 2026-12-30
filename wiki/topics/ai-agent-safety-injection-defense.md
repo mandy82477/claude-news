@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-25
+**最後更新：** 2026-12-30
+**最後新聞更新：** 2026-12-30
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
 
-> **最新動態**（2026-12-25）
-> Fender 案提示注入指控獲 OrcaRouter 追蹤報導，稱整理「目前已確認的事實」，本站僅標題可用，具體內容未見。
+> **最新動態**（2026-12-30）
+> Amazon 修補健康照護 AI 的記憶內容影響工具權限漏洞；資安研究者 Niels Provos 開源 agent 防護工具 Iron Curtain，皆僅標題可用。
 
 ---
 
@@ -70,8 +70,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Flowise | 取走憑證後植入惡意流程 | 未見回應；受害的是誘餌伺服器，不是真實用戶 | 2026-11-08 |
 | Jev（決策模型） | 27 次攻擊 25 次翻轉決策 | 未見報導 | 2026-10-15 |
 | MaxKB | 可取得 root 權限（對應 CVE 屬推論） | 2.10.5-lts 起已修 | 2026-10-17 |
-| Salesforce Agentforce | 零點擊竊取 CRM 資料 | 未見報導 | 2026-09-25 |
-未列入上表：Manus（09-24，只有標題、無手法）、Amazon Kiro（08-27）、Grok（08-22）、LM Studio Bionic（08-31，滿載移出，詳見「## 技術彙整」2026-08）、PewDiePie 自製 agent「Odysseus」（12-23，只有標題、無手法）、另一品牌的 agent 設定檔（12-23，廠商未指名、只有標題、無手法）。
+| Amazon 健康照護 AI 系統（名稱未載） | 使用者記憶內容可影響工具權限（具體手法未載） | 已修補（媒體稱） | 2026-12-29 |
+未列入上表：Manus（09-24，只有標題、無手法）、Amazon Kiro（08-27）、Grok（08-22）、LM Studio Bionic（08-31，滿載移出，詳見「## 技術彙整」2026-08）、PewDiePie 自製 agent「Odysseus」（12-23，只有標題、無手法）、另一品牌的 agent 設定檔（12-23，廠商未指名、只有標題、無手法）、Salesforce Agentforce（09-25，滿載移出，詳見「## 技術彙整」2026-09）。
 
 %% 本表上限 8 列、一個產品一列；判準見 `.claude/reporter-rules/safety-policy/pages.md`「topics/ai-agent-safety-injection-defense」 %%
 
@@ -82,11 +82,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 限制輸出只能選預定選項 | TypeSafe AI 的 Jev | 量過，擋不住：第三方 HiddenLayer 測 27 次，25 次成功（10-15） |
 | 用另一個模型審查指令 | LM Studio Bionic | 量過，審查模型本身可被騙（08-31，僅標題） |
 | 來源驗證：標明每段文字從哪來 | HackerNoon 文章 | 標題稱有測試，結果拿不到（10-11） |
-| 隔離執行環境 | Red Hat 與 Nvidia 的 OpenShell；Microsoft 建議沙箱 | 沒有（11-11、10-19） |
+| 隔離環境＋零權限、獨立身分、先擋寫入 | Red Hat 與 Nvidia 的 OpenShell；Microsoft（沙箱＋零權限原則） | 沒有，皆為原則建議（11-11、10-19） |
 | 執行前即時攔截 | Cato AgentSense | 只有廠商宣稱與示範影片（11-26） |
 | coding agent 內建注入偵測器 | Arcjet 倡議 | 沒有（11-06） |
-| 預設零權限、獨立身分、先擋寫入 | Microsoft 官方部落格 | 沒有，是原則建議（10-19） |
 | agent 行動前安全檢查機制 | Google DeepMind | 官方稱「顯著降低」提示注入攻擊，未附量化數字（12-22，僅標題可用） |
+| 開源 AI agent 防護工具 Iron Curtain | bcrypt 作者 Niels Provos | 沒有（12-29，僅標題可用，適用範圍未載） |
 
 **讀這張表要注意：** 「沒有」指本站收到的報導裡找不到量測，不代表防法無效。Claude 這一側唯一的官方數字（Haiku 5.5 得手率 83.2% 降到 7.1%）見 [[topics/ai-agent-safety-prompt-injection#目前結論]]。社群做出來、現在就能裝的工具見 [[topics/ai-agent-safety#拿什麼擋]]。
 
@@ -97,6 +97,22 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 逐則事件，新的在上。2026-12-12 以前的條目寫在 [[topics/ai-agent-safety-prompt-injection]]，條目內說的「本頁結論」「訊號表」「既有攻擊面」都指那一頁。
 
 ### 2026-12
+
+#### Windows Forum（Topic Watch）：Amazon 修補健康照護 AI 系統的提示注入漏洞，原本讓使用者記憶內容影響工具權限（2026-12-29 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／Windows Forum（12-29 17:21 UTC），僅標題可用，原料無可讀內文
+- **核心主張**：Amazon 一個健康照護 AI 系統存在提示注入漏洞，使用者記憶（memory）內容可藉此影響該系統的工具權限判定；Amazon 已修補；具體系統名稱、攻擊手法與是否已有在野案例均未見報導
+- **性質判斷**：非 Claude 產品，但「怎麼中招」寫得出手法（記憶內容影響工具權限），列入「誰中招、廠商怎麼說」表
+- **可信度評估**：單一來源，互動 0，僅標題可用，具體技術細節未見報導
+- ❓ **待查證**（標 2026-12-29｜查 Amazon、health AI、tool permissions｜複 2027-01-12）｜**系統名稱與攻擊手法**：僅標題可用，涉及的具體系統名稱、記憶內容如何影響工具權限的攻擊鏈均未見報導
+
+#### AI Weekly（Topic Watch）：bcrypt 作者 Niels Provos 開源 AI agent 防護工具 Iron Curtain（2026-12-29 新增，定向補抓，非 Claude 專屬）
+
+- **揭露來源**：Topic Watch／ai-agent-safety／AI Weekly（12-29 19:59 UTC），僅標題可用，原料無可讀內文
+- **核心主張**：資安研究者 Niels Provos（bcrypt 演算法作者）開源一款名為 Iron Curtain 的 AI agent 防護工具；適用範圍、技術原理與是否涵蓋提示注入均未見報導
+- **性質判斷**：新做法，表上沒有，列入「防法與有沒有人量過」表；是否為提示注入專屬防護未確認
+- **可信度評估**：單一來源，互動 0，僅標題可用，具體技術細節未見報導
+- ❓ **待查證**（標 2026-12-29｜查 Iron Curtain、Niels Provos｜複 2027-01-12）｜**技術原理與適用範圍**：僅標題可用，Iron Curtain 如何運作、是否專門針對提示注入、有無量測數字均未見報導
 
 #### MLQ.ai／BigGo Finance（Topic Watch）：PewDiePie 自製 AI agent「Odysseus」被曝重大提示注入漏洞，穩定版未修補（2026-12-24 新增，定向補抓，非 Claude 專屬）
 

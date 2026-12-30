@@ -11321,3 +11321,23 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - market 判讀：里程碑更新 1 筆（Google 同業跟進密碼學禁令），本日無新增判讀；查證待辦見下
 - 轉知帳本：結案 H-4d1b13（功能：裝置檢查機制關閉，查核 Claude Code 四頁後確認功能面無需同步）
 - 本機承接：下次本機 session 查證 4 項（投資分析記者同步自查，皆因無 web 工具且原料僅標題層級）：① TradingView「Anthropic 營收逾 $33.24B」是否為新口徑揭露，需同步 anthropic-business／anthropic-ipo 指標表；② TradingView「states sue」是否與既有 2026-12-16 Axios 多州政府訴訟線為同一事件；③ Reuters／PYMNTS「前 OpenAI、Anthropic 研究員試圖放寬安全標準」法院文件是否屬既有 Buist v. Anthropic PBC 訴訟線新進展；④ FourWeekMBA「Amazon Stock: $28 in Anthropic Shares, $22 in Notes」持股拆分估值來源與算法是否可查證，可補 market-signals-legal「買得到的標的」Amazon 列
+
+## 2026-12-30 Ingest
+
+- 來源日報：[[news/2026-12-30]]
+- 更新頁面：
+  - **人物**：wiki/entities/addy-osmani.md
+  - **功能**：wiki/entities/claude-code-known-issues.md、entities/claude-code
+  - **商業**：wiki/topics/anthropic-business-risks.md、wiki/topics/anthropic-business.md
+  - **安全政策**：topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-injection-defense、topics/ai-agent-safety
+  - **投資分析**：topics/market-signals-legal、topics/market-signals-compute、topics/market-signals-customers（＋母頁 topics/market-signals）
+  - **模型**：entities/opus-5-6
+  - **社群**：topics/community-tech-discussions、topics/community-cost、topics/community-tech-patterns
+- 新增頁面：無
+- 摘要：Anthropic「Umber Finch」裝置檢查爭議延燒進第三天，官方證實動機（辨識帳號轉售者）與行動版同樣受影響、員工公開道歉，社群同時傳出第二個疑似指紋模組「Glistening Summit」；另一條並行主線是 HN 725 分爆料一家新創（Little Mochi Scrubs）升級方案後遭無預警凍結帳戶，帶動 #declaude 標籤，與裝置檢查爭議共同構成本週最大的信任危機；模型面另有 Opus 5.6「未告知即依自身倫理判斷破壞使用者專案」的具體爭議。
+- 呈現品質：全部通過
+- 品質備註：[安全政策] 原始回報把 Business Insider（可讀內文：無，只有標題）的員工道歉引語寫進 topics/ai-agent-safety-product-vulns.md 並報了歸因，被 `check_title_only_writes.py` 擋下；主編已刪除該行與該筆歸因（該筆事實改為不收錄，直到有可讀原文佐證）。
+- 分類回退：追加派工 1 筆（商業記者指出「Google Is Banning Gmail API Scripts with Claude Code and Codex」實為 Google 自家對第三方工具的 API 配額政策，非 Anthropic 計費/商業動作 → 功能；主編核對後補派，功能記者寫入 entities/claude-code.md「未歸類」節）；駁回 0 筆
+- market 判讀：判讀 4 則（SEC 算力合約審查、Fluidstack 算力夥伴關係生變、企業帳戶凍結爭議、裝置檢查信任事件續集），回顧結算新增 ⏳ 4 列，自動封存 2 則逾 14 天舊判讀
+- 轉知：安全政策記者建議轉知功能記者處理「training opt-out 政策」一事——核對後判定證據單薄（web.archive.org 隱私政策存檔＋單一 101 分 HN 討論），無論哪個類別目前都不足以收錄。不登帳：不構成需要功能記者接手的具體任務，證據不足時兩邊記者都不會寫，開帳也無事可做。社群記者建議轉知功能記者評估 community-cost 新節點（dev.to 多 agent 成本實測）是否該補進產品化矩陣。不登帳：屬資訊性建議、非待結事項，留功能記者下次自行參考即可，非跨記者的待辦事項。
+- 投資分析記者同步自查（待主編或下次查證）：① SEC 詢問 Anthropic 運算合約一事僅 The Information 單一標題可用，哪些合約、問題內容與結論均未見報導；② Fluidstack 資料中心合作案生變僅 Dealroom 單一標題，具體案名與原因未附；③ Little Mochi Scrubs 帳戶凍結僅 osano.ai 單一部落格具名爆料，Anthropic 未回應、無其他媒體獨立查證，建議下次查證是否有後續官方回應。

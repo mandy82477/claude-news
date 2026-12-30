@@ -30,12 +30,12 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-27
+**最後更新：** 2026-12-30
 **最後新聞更新：** 2026-12-20
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
-> **最新動態**（2026-12-24）
-> - **子線更新**：[[topics/anthropic-ipo]] 記下 12-21 納入 Nasdaq-100 起兩日跌 11.1%，12-23 反彈 10.9%、收 $152.91；[[topics/anthropic-business-risks]] 研究限制引發的公開退訂延續到 12-22
+> **最新動態**（2026-12-30）
+> - **子線更新**：[[topics/anthropic-business-risks]] 新增第二起具名無預警停權案例（Little Mochi Scrubs，HN 725 分）
 
 ---
 
@@ -83,7 +83,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 |---|---|---|
 | [[topics/anthropic-ipo]] | 上市走到哪、掛牌後股價大事、S-1 寫了多少營收和虧損、這些數字是誰說的 | 2026-12-24 |
 | [[topics/anthropic-partnerships-compute]] | 跟誰合作、算力和資金從哪來、跟 Google／Amazon／Microsoft 各是什麼關係、哪個合作會改到你用的 Claude | 2026-12-21 |
-| [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-22 |
+| [[topics/anthropic-business-risks]] | 哪裡會出事、你能先做什麼，以及它怎麼賺錢 | 2026-12-30 |
 
 #### 算力與資金從哪來
 這一節現在在 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]。
