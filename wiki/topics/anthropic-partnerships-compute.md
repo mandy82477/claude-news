@@ -31,11 +31,11 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-21
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 
-> **最新動態**（2026-12-21）
-> - **算力**：Reuters／FT 稱 Nscale 一處興建給 Anthropic 的資料中心，於既有 12-09 工程暫停前數日曾部分結構坍塌，規模未附
+> **最新動態**（2026-12-31）
+> - **戰略合作**：NYT 獨家報導後 SpaceX／Tesla 一度遭中止 Claude 存取，Musk 稱已主動切斷並表示爭議落幕；爭議始末見 [[topics/anthropic-business-risks]]
 
 ---
 
@@ -328,6 +328,9 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-31
+- **[戰略合作] NYT 獨家：SpaceX 疑似用 Claude 蒸餾訓練 Grok，SpaceX／Tesla 一度遭中止存取**：Musk 稱是他主動切斷、爭議已落幕；詳見 [[topics/anthropic-business-risks]]（NYT；多家跟進）
 
 #### 2026-12-21
 - **[算力] Reuters／FT：Nscale 一處興建給 Anthropic 的資料中心工地，在既有 12-09 工程暫停前數日曾部分結構坍塌**：Yahoo Finance、Investing.com 同日跟進，均僅標題可用，坍塌規模與受影響合約（第一筆已簽或第二筆磋商中）均未見報導，見 [[#算力與資金從哪來]] Nscale 列

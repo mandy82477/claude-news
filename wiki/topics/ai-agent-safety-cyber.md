@@ -31,13 +31,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-28
-**最後新聞更新：** 2026-12-28
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 **蒐集邊界：** 以 Claude 的網攻能力、濫用與 Anthropic 的防護研究為主；他家模型的網攻能力只在官方研究或同一篇報導拿來和 Claude 對照時才會出現。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；官方非資安政策表態 7 則隨本頁；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 
-> **工程師稱「Claude 該被允許致命」掀議，官方憲法明文禁止**（2026-12-28）
-> Anthropic 工程師 Michael Graczyk 稱特定情境下應允許 Claude 致命、貼文後遭刪除；憲法已明文「不得殺害或剝奪大部分人類的權力」。
+> **CEO 宣示資安列新年度最優先**（2026-12-31）
+> Dario Amodei 公開推文宣示；留言猜測呼應近期 Google 模型權重疑遭竊事件，具體措施未載，僅一句宣示。
 ---
 
 ## 摘要
@@ -61,6 +61,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **官方政策表態**：12-21 發布更新版 Claude Constitution，Business Insider 稱列「七誡」、Al Jazeera 稱目的為遏制 AI 濫用；憲法全文未讀，詳見技術彙整。
   - 12-27 Anthropic 工程師 Michael Graczyk 公開主張特定情境下應允許 Claude 致命，貼文隨後遭本人刪除；憲法原文已含「不得殺害或剝奪大部分人類的權力」一條，與 12-21 條目同屬一份憲法，詳見技術彙整。
   - 12-17 Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽階段。
+  - 12-31 CEO Dario Amodei 宣示新年度將資安列最優先；留言猜測呼應 Google AI 模型權重疑遭竊事件，具體措施未載，僅一句宣示（HN 10 分）。
 - **Glasswing**：啟動與擴張時間表見 [[entities/mythos#Project Glasswing]]；第三方計數（VulnCheck，11-10）為可歸因 Anthropic 的 CVE 442 筆、僅 2 筆在野利用，Anthropic 回報的 37,966 筆發現中 19.4% 已公開、217 筆標已修復。
 - **禁用途、防守方放行與誤擋**：12-09 起使用政策禁止研發突破主流加密的新方法；資安、生命科學工作可申請放行計畫，申請過了仍被擋的回報自 08-12 起未解。逐類寫法與申請表見 [[topics/claude-research-use-restrictions]]。
 - **你的選項**：想知道某個模型的網攻能力到哪，看下方事件表的「能力」列；自己的工作被擋，照 [[topics/claude-research-use-restrictions#哪幾類工作會被擋、各自怎麼解]] 找對應的那一類。
@@ -92,6 +93,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 日期 | 面向 | 事件 | 來源強度 |
 |---|---|---|---|
+| 12-31 | 防護 | Dario Amodei 宣示新年度資安為公司最優先，留言猜測呼應 Google AI 權重遭竊疑慮 | 官方一手推文（HN 10 分），僅一句宣示，具體措施未載 |
 | 12-27 | 摩擦 | Michael Graczyk（Anthropic 工程師）公開主張特定情境下應允許 Claude 致命，貼文遭本人刪除；憲法明文禁止殺害或剝奪大部分人類權力 | HN（兩串共 665 分，4 個來源）＋Kotaku／ZeroHedge；個人言論非官方立場，憲法條文為官方一手 |
 | 12-22 | 能力 | The Hacker News：Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力 | 單一來源，僅標題層級；具體模型名稱與能力提升幅度未載 |
 | 12-21 | 防護 | Anthropic Blog／Business Insider／Al Jazeera：發布更新版 Claude Constitution，Business Insider 稱列「七誡」 | 官方一手＋3 來源（HN 35 分）；憲法全文與「七誡」對應條文均未見報導 |
@@ -138,6 +140,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### 2026-12
 
 本月的加密研究禁令（12-09）、學界反彈與 XSS 稽核被拒（12-22）已搬到 [[topics/claude-research-use-restrictions]]。
+
+#### Twitter／Hacker News：Dario Amodei 宣示資安列新年度最優先，回應近期 Google AI 模型權重疑遭竊疑慮（2026-12-31 新增）
+
+- **揭露來源**：Hacker News（twitter.com/DarioAmodei，10 分）；Blog/Simon Willison（12-30，轉引 Helen Toner 發言）
+- **核心主張**：Anthropic CEO Dario Amodei 公開宣示新的一年將把資安列為公司最優先事項；留言區猜測此舉呼應近期 Google AI 模型權重疑遭竊事件，但 Amodei 本人推文未點名特定事件
+- **Google 公告**：12-30 發布公告，用語為「測試環境遭未經授權外洩（unauthorized exfiltration from a testing environment）」，未證實是否涉及模型權重
+  - 前 OpenAI 董事 Helen Toner 公開批評公告模糊：若權重未遭竊應立即澄清，現有措辭讀起來像權重確實可能已外流，若屬實將是首宗主要 AI 公司模型權重遭竊的已知案例（Simon Willison 部落格轉引，12-30）
+- **性質判斷**：答不出母頁四問——屬官方非資安攻防本身的政策表態（CEO 公開優先順序宣示），列入「官方政策表態」系列；Amodei 本人發言脈絡與人物線角度另見人物頁
+- **可信度評估**：官方一手推文，但互動僅 10 分、內容為單句宣示，無具體措施、時程或預算；Google 已公告但未證實權重是否被竊，Amodei 推文本身未點名特定事件
+- ❓ **待查證**（標 2026-12-31｜查 Dario Amodei、top priority｜複 2027-01-14）｜**具體資安措施與是否回應 Google 事件**：僅一句宣示，是否指涉特定事件、具體投入哪些措施均未見原文載明
 
 #### Kotaku／ZeroHedge／Hacker News：Anthropic 工程師公開主張「Claude 該被允許致命」，貼文遭刪除；官方憲法明文禁止殺害或剝奪大部分人類（2026-12-27 新增）
 
@@ -713,6 +725,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
 
 ### 2026-12 時序
+
+#### 2026-12-31
+- **[📋 新增，單一來源，僅一句宣示] Twitter／Hacker News：Dario Amodei 宣示新年度將資安列為公司最優先**：留言猜測呼應 Google AI 模型權重疑遭竊事件，具體措施未載，詳見「## 技術彙整」
 
 #### 2026-12-27
 - **[📋 新增，4 來源，HN 逾 600 分] Kotaku／ZeroHedge：Anthropic 工程師 Michael Graczyk 公開主張特定情境下應允許 Claude 致命，貼文遭本人刪除**：事件與 12-21 憲法更新的「不得殺害或剝奪大部分人類」條文方向相反，詳見「## 技術彙整」

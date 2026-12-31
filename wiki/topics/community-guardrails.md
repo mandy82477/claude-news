@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-28
-**最後新聞更新：** 2026-12-28
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 
-> **rm Hook 常見誤判：該查執行的程式，不是指令字串含不含 rm**（2026-12-28）
-> dev.to 作者給出約 90 行可用 hook 與驗證測試，修正「字串含 rm 就擋」會誤擋 `git commit` 的常見寫法。
+> **規格驅動遷移與動作前驗證閘道兩則新做法**（2026-12-31）
+> rust-anything 把逐段改寫時「對照原始行為」當隱性規格；Realdetector MCP 在 agent 送出動作前插入獨立驗證服務查現實與注入。
 
 %% 維運備忘 2026-12-23：ProjectArchitect 只有 GitHub 星數，原文移到 [[topics/community-tech-patterns-archive#2026-12]]。 %%
 
@@ -107,6 +107,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ⟨Q-nn⟩ 標的是這一則還沒查實的地方，完整說明在該月份分組最後的「懸置細節」。
 
 ### 2026-12
+
+#### erkamyaman/rust-anything：逐段把應用程式改寫成 Rust、每步對照原始行為驗證，支援 12 種語言（2026-12-31）
+
+- **主線：** —
+- **核心模式：** Claude Code plugin 與 skill（同時支援 Codex、Cursor），把既有應用程式逐段改寫成 Rust，每完成一段就對照原始行為驗證正確性；支援 TypeScript、Python、Go、Java、C、PHP、Swift 等 12 種語言；GitHub Search 18,950 星。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit、aido 等，[[topics/community-guardrails#2026-11]]）一個「拿原始行為當隱性規格、逐段遷移時每步驗證」取向——既有做法多先寫規格文件再實作，本則把「舊版本行為一致」當驗收標準，用在語言遷移情境。
+- **可信度註記：** 可照做的機制：逐段改寫、每步對照原始行為驗證，不依賴此工具也能照做；GitHub Search 18,950 星，forks／issues／近期 commit 等難造假佐證未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/erkamyaman/rust-anything)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Realdetector MCP：agent 動作前的獨立驗證閘道，查「現實」與 prompt injection 防火牆（2026-12-31）
+
+- **主線：** —
+- **核心模式：** 託管的 Streamable HTTP MCP 伺服器＋確定性 REST API，作為 agent 自主核准退款、核准費用、推進面試候選人或支付 creator 等動作前的獨立驗證閘道：先做一層「現實查核」，再過濾 prompt injection；官方 MCP Registry 另提供開源橋接與藍圖。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（Grepathy、Spare Mac 隔離環境等，[[topics/community-guardrails#2026-10]]）一個「動作執行前外部驗證閘道」取向——既有做法多稽核 agent 本身的決策軌跡，本則攔在「送出動作」這一步，由獨立服務判斷再放行。
+- **可信度註記：** 可照做的機制：在 agent 執行動作前插入一道獨立驗證服務做現實查核與注入偵測，不依賴此特定服務也能照做；Show HN 當日僅 1 分，是否已有實際採用回報未見報導（細節未載）。
+- **來源：** Hacker News；[原文](https://realdetector.ai/agents)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊服務，尚無第三方採用回饋數據）
 
 #### rm Hook 常見誤判：判斷依據該看「執行的是誰」，不是指令字串含不含 rm（2026-12-25）
 

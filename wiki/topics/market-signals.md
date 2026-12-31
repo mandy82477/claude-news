@@ -30,17 +30,17 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-09-05
-**最後更新：** 2026-12-30
-**最後新聞更新：** 2026-12-30
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-30）
-> - **Anthropic 證實裝置檢查用於辨識轉售帳號、延伸至手機版；另爆具名企業帳戶遭凍結爭議**：判讀分見 [[topics/market-signals-legal]]、[[topics/market-signals-customers]]。
+> **最新判讀**（2026-12-31）
+> - **裝置檢查信任事件升級為正式集體訴訟（Boswell v. Anthropic）；另爆 SpaceX 疑似蒸餾訓練 Grok、Anthropic 中止其與 Tesla 存取後雙方稱已解決**：判讀分見 [[topics/market-signals-legal]]、[[topics/market-signals-customers]]。
 >
-> 前一輪（2026-12-28）：
-> - **Claude Desktop 裝置檢查機制曝光，Anthropic 官方證實已關閉**：判讀見 [[topics/market-signals-legal]]，事實見 [[topics/ai-agent-safety-product-vulns]]。
+> 前一輪（2026-12-30）：
+> - **Anthropic 證實裝置檢查用於辨識轉售帳號、延伸至手機版；另爆具名企業帳戶遭凍結爭議**：判讀分見 [[topics/market-signals-legal]]、[[topics/market-signals-customers]]。
 
 ---
 
@@ -106,8 +106,8 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 
 ### Anthropic 本體（NASDAQ: ANT）
 
-- **現在方向**：⚖️ 兩面，12-21、12-22 兩日跌 11.1%、12-23 漲 10.9%（收盤價見 [[topics/anthropic-ipo]]）；12-30 官方證實裝置檢查機制用於辨識帳號轉售者、延伸至手機版，Team/Enterprise 不受影響；同日另一具名企業客戶帳戶遭無預警凍結的爭議衝上 HN 725 分
-- **下一個催化劑**：Reddit 新發現的第二個指紋辨識模組 Glistening Summit 是否經官方證實；Anthropic 是否公開回應帳戶凍結爭議；三大信評是否正式評等
+- **現在方向**：⚖️ 兩面，裝置檢查信任事件 12-31 升級為正式集體訴訟（Boswell v. Anthropic），同週再添 Sift Science 外洩與 Glistening Summit 取代 Umber Finch 的指控；另一條線 NYT 獨家揭露 SpaceX 疑似蒸餾訓練 Grok，Anthropic 一度中止 SpaceX／Tesla 存取，Musk 稱爭端已解決
+- **下一個催化劑**：Boswell 訴訟是否獲官方回應或答辯；Glistening Summit／Sift Science 指控是否經官方證實；Tesla／Anthropic 長期合作細節是否進一步揭露；三大信評是否正式評等
 - **掛牌以來**：定價與首日在 [[topics/anthropic-ipo#定價與首日結果]]，之後的股價大事與最新收盤價在 [[topics/anthropic-ipo#掛牌後股價大事]]，逐則判讀在 [[topics/market-signals-ipo]]。
 
 ### 持有 Anthropic 股份的公司
@@ -142,7 +142,7 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 | Meta（NASDAQ: META） | 具名企業，Claude Code 使用者約 6 萬降至約 3 萬，轉用自家 MetaCode，近 28 天仍花逾 1.05 億美元（已查證 2026-10-07） | 📉 負面，10-05 報導內部用量約減半 | Meta 或 Anthropic 官方是否回應並證實金額口徑 |
 | Accenture（NYSE: ACN） | 09-19 獲選為 Anthropic 首位「內嵌評估者」，協助落實安全放緩提案，雙方各預期投入至少 10 億美元／五年、Anthropic 出資支應 Accenture 工作（官方稿，查證 2026-10-03） | ⚖️ 兩面，09-19 簽下評估合作，10-16 員工端支出轉嚴控 | 合約條款與付款時程披露；支出上限適用範圍與生效時間是否證實 |
 
-沒列在表上的：具名採用但沒有金額的上市公司（JPMorgan、Barclays、BNY、IBM、Cisco、Intuit、Novo Nordisk、Salesforce、Schwab 等）採用事實在 [[topics/enterprise-tool-tracker]]；Reddit（訴訟原告）、Sandisk（同概念股連動）、CoreWeave（指數調整時同批被剔除）與 Anthropic 沒有業務往來。這些列先前的方向與催化劑收在 [[topics/market-signals-archive#買得到的標的（已移出母頁）]]。
+沒列在表上的：具名採用但沒有金額的上市公司（JPMorgan、Barclays、BNY、IBM、Cisco、Intuit、Novo Nordisk、Salesforce、Schwab 等）採用事實在 [[topics/enterprise-tool-tracker]]；Tesla（NASDAQ: TSLA，12-31 經 Musk 證實與 Anthropic 有長期合作，無金額，細節未揭露）；Reddit（訴訟原告）、Sandisk（同概念股連動）、CoreWeave（指數調整時同批被剔除）與 Anthropic 沒有業務往來。這些列先前的方向與催化劑收在 [[topics/market-signals-archive#買得到的標的（已移出母頁）]]。
 
 **細節（Amazon／Google 列）**：11-18 TechCrunch 披露申報文件細節，稱 IPO 後 Amazon 約持股 14.7%、Google 約 13.7%、合計 28.4%，部分來自換股價僅 $2.09～5.05 的可轉換票面（12-05 查：Amazon 持股超過 12% 即不轉換），票面金額未見報導；11-19 GeekWire 另算出 Amazon 原 180 億美元投資掛牌後帳面市值衝上逾 2,000 億美元，見 [[topics/market-signals-archive#💰 掛牌首日：開盤約 $110，市值版本在 1.2～2 兆美元間分歧，社群稱已跌至約 $97（2026-11-19）]]。
 
@@ -161,9 +161,9 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 | 你想知道 | 去哪頁 | 最新一則 |
 |---|---|---|
 | IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 12-24 各線後續：ANT 12-23 單日漲 10.9%，Burry 稱放空時機「正在接近」 |
-| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-30 官方證實裝置檢查用於辨識帳號轉售者、延伸至手機版 |
+| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 12-31 Boswell v. Anthropic：裝置檢查信任事件升級為正式集體訴訟 |
 | 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-30 The Information：SEC 在 IPO 遞件前就運算合約提出大量詢問 |
-| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-30 osano.ai：具名新創 Claude Team 帳戶遭無預警凍結，帶動 #declaude |
+| 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 12-31 NYT 獨家：SpaceX 疑似蒸餾訓練 Grok，Anthropic 中止存取後雙方稱已解決 |
 | 學過哪些課、未上市的消息線各走到哪 | [[topics/market-lessons]] | 每週更新 |
 | 兩週以前的判讀、已結算的逐列 | [[topics/market-signals-archive]] | 只收搬出來的原文 |
 
@@ -187,10 +187,10 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 | 子頁 | 已結算 | ✅ 對 | ❌ 錯 | ～ 仍懸 | — 不可驗證 | ⏳ 待結算 |
 |---|---|---|---|---|---|---|
 | [[topics/market-signals-ipo]] | 57 | 18 | 12 | 26 | 1 | 2 |
-| [[topics/market-signals-legal]] | 37 | 11 | 2 | 21 | 3 | 4 |
+| [[topics/market-signals-legal]] | 37 | 11 | 2 | 21 | 3 | 5 |
 | [[topics/market-signals-compute]] | 21 | 3 | 3 | 8 | 7 | 2 |
-| [[topics/market-signals-customers]] | 37 | 7 | 4 | 20 | 6 | 3 |
-| **合計** | **152** | **39** | **21** | **75** | **17** | **11** |
+| [[topics/market-signals-customers]] | 37 | 7 | 4 | 20 | 6 | 4 |
+| **合計** | **152** | **39** | **21** | **75** | **17** | **13** |
 
 表上的列數是逐列數出來的；待結算的列在各子頁，已結算的逐列在 [[topics/market-signals-archive#回顧結算（已結案）]]。已結算 152 列裡 92 列是仍懸或不可驗證——兩週對官司、融資條款與財報拆分來說太短，這個比例本身就是這套判讀的最大限制。最近一輪（2026-12-26）結算 10 列（✅ 1／❌ 3／～ 4／— 2，其中 1 列為上輪移入）：**三列 ❌ 全是判 ⚖️ 中性、ANT 卻走出明顯漲勢**（兩週約 +29%，期間 12-21 納入 Nasdaq-100 首日曾跌逾 11%；收盤價見 [[topics/anthropic-ipo#掛牌後股價大事]]），判 📈 的 IPO 進程那列對；四列 ～ 仍懸全是未上市或間接曝險、催化劑整整兩週沒出現——**這輪的課是：在單向行情裡下「中性」等於下錯**。
 

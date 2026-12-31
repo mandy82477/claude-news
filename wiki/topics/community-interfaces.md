@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-08
-**最後更新：** 2026-12-27
-**最後新聞更新：** 2026-12-27
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 
-> **Agent 活動可視化添 2D／3D 虛擬辦公室**（2026-12-27）
-> my-virtual-office 讓多隻 AI agent 在自架虛擬辦公室裡運作、可即時旁觀與對話，GitHub 519 星。
+> **手機遠端控制添反向操控、介面元件複用添查索引取向**（2026-12-31）
+> esp32-iphone-agent 讓電腦端 agent 反過來操控手機螢幕與輸入；OpenDesign-MCP 讓 agent 下指令前先查 20 萬元件索引。
 
 ---
 
@@ -77,6 +77,24 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 ### 2026-12
+
+#### onehumanbeing/esp32-iphone-agent：讓 agent 操控實體 iPhone／Android，AirPlay 當眼睛、USB／藍牙 HID 當手（2026-12-31）
+
+- **主線：** —
+- **核心模式：** 讓 Claude Code、Codex 或任何 AI agent 操控一支真實 iPhone 或 Android 手機：免 Mac、免越獄；Windows／Mac 用 Manina CLI 免額外硬體，或改用約 7 美元 ESP32 板，以 AirPlay 螢幕鏡像充當「眼睛」、USB／藍牙 HID 模擬充當「手」。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（antigem、t3code 等「手機本機跑 IDE」取向，[[topics/community-interfaces#2026-12]]）一個反向取向——既有做法讓手機裝 IDE 連回電腦，本則讓電腦端的 agent 反過來操控手機螢幕與輸入。
+- **可信度註記：** 可照做的機制：以 AirPlay 鏡像取得畫面、USB／藍牙 HID 模擬輸入兩個通用機制操控手機，不依賴此特定硬體板也能照做；GitHub Search 6,639 星，forks／issues／近期 commit 佐證未見報導（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/onehumanbeing/esp32-iphone-agent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用回饋數據）
+
+#### mishafyi/OpenDesign-MCP：索引 20.6 萬個 UI 元件與 1.2 萬個 Swift 套件，讓 Claude 先查再寫（2026-12-31）
+
+- **主線：** —
+- **核心模式：** MCP 伺服器索引約 20.6 萬個網頁元件與 1.2 萬個 Swift 套件，讓 agent 下指令前先查這個索引、看幾個候選並排比較，每個候選附安裝方式；可離線運作，也支援 Codex、Cursor 等其他 coding agent。
+- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es 等，[[topics/community-interfaces#2026-10]]）一個「先查元件索引、不是從零生成 UI」取向——既有做法聚焦既有介面本身換皮，本則處理的是 agent 寫 UI 元件前該不該先查有沒有現成的。
+- **可信度註記：** 使用回饋：作者自 5 月起已對 Claude Code 說過 187 次不要從零打造，促成建這個索引；具體採用後重複率下降多少未見報導（細節未載）。
+- **來源：** Hacker News（2 個來源）；[原文](https://github.com/mishafyi/OpenDesign-MCP)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無第三方採用回饋數據）
 
 #### eliautobot/my-virtual-office：讓多隻 AI agent 以 2D／3D 虛擬辦公室呈現、即時旁觀與對話（2026-12-27）
 

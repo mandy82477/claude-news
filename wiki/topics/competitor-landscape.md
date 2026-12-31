@@ -28,12 +28,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-04
-**最後更新：** 2026-12-28
-**最後新聞更新：** 2026-12-28
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 %% 拆頁評估 2026-10-31：不拆（理由：分不出群／每群太薄）。正文約 585 行，未過 600；各節所答＝摘要／對手雷達／硬答案／競品定價對照／雷達細節＝「各家競品現在站哪、誰衝擊最大」（約 200 行）；時序＝同一題的逐日證據（約 320 行，條目按對手分散在 10 餘家，每家不到 60 行，按對手切出來是 log 不是故事）。現況群與事件流答同一題，且雷達列的衝擊度靠時序支撐；30 天內無官方事件改變分法。時序已加月份分組層（日期錨點全庫無人連入）；2026-08 時段 11 月滿 3 個月後走蒸餾。 %%
 **蒐集邊界：** 以 Claude 為參照系的競品動態為主，另針對競品發布與定價定向補抓（每日至多 2 則）；競品自身未與 Claude 對比的發布可能延遲或缺漏。**帶跑分數字的第三方對照評測收不到**——這類內容多發表於對照型部落格，不在本站蒐集範圍，因此本頁的競品能力比較以官方數字與社群並排實測為主，缺口處改指向外部活榜單（見 [[topics/model-comparison]] 的外部評測榜單節），不自行推算。
 
-> **本週衝擊**（2026-12-28）
+> **本週衝擊**（2026-12-31）
 > - 🔴 **GPT-6.3 Astra：OpenAI 自報成本十分之一，Artificial Analysis 實測每任務約四分之一（$8.71 對 Fable 5.2 的 $32.67）**——指數 61 對 62，榜首是 Opus 5.6 的 65（2026-12-25 查）；牌價同為 $8／$40，差在每任務用量（推論），在意帳單者拿自己的任務試跑。
 > - 🔴 **Microsoft 稱自研編碼模型 MAI Code 2 效能比得上 Claude Opus 5.5、成本僅其 5%**（ZDNET／GeekWire／Kingy AI 轉述）——目前只有廠商數字與媒體轉述，沒有官方牌價或第三方跑分，先別照這個比例重算預算。
 > - 🔴 **Gemini 4 Neon 發布，DeepMind 稱程式撰寫能力追平 Opus 5.5，OODA Loop 稱 API 價比 Opus 5.5 低 25%**——成本與能力宣稱同時出現，在意兩者的人都該重新比價，但編碼追平屬官方自述；第三方 Artificial Analysis 智慧指數 Neon 為 59、GPT-6.3 Astra 61、Opus 5.6 為 65（2026-12-25 查）。
@@ -57,6 +57,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **OpenAI（Codex CLI／ChatGPT Work・GPT-6.3 Astra）** 🏢 | 12-11 發布 **GPT-6.3 Astra**；OpenAI 稱成本十分之一，AA 實測每任務約四分之一（$8.71 對 $32.67），指數 61 對 Fable 5.2 的 62 → 編碼帳單有感 | 定價 | 🔴 | AA 第三方評測（12-25 查證）；自報十分之一與 AA 四分之一測的是不同測試；12-20 時幻覺率 64% 高於 Fable 5.2 的 59% |
 | **DeepSeek** 🏢 | 11-01 發布自主程式開發「超級 agent」挑戰 Claude Code；11-02 Techzine Global 稱為開源版替代品 → 權重開放範圍與發布規模待觀察 | 能力 | 🔴 | 跨 5 媒體同報（Bloomberg／南華早報／Investing.com／Stocktwits／Techzine Global），功能細節與定價均未附；V4-Pro 費率已查證 ⟨Q-01⟩（見「競品定價對照」） |
 | **Moonshot AI（Kimi K3.1 Pro）** | 10-23 K3.1 Pro 上 Kimi API（權重未開源），The Decoder 稱逼近 Opus 5.5；K3 開源版成本約三分之一 → 逼近說法尚無數字可核 | 能力 | 🔴 | 弱訊號：媒體標題無量化數字，官方發布經 Simon Willison 轉述；K3 量化實測見雷達細節 |
+| **xAI（Grok）** | 12-30 NYT 獨家：SpaceX 疑似蒸餾 Claude 訓練 Grok、一度遭中止存取；Musk 稱爭議已解決 → 顯示 Anthropic 嚴管蒸餾，API 訓練用途者注意 | 政策 | 🟡 | 12-30 NYT 獨家＋Gizmodo／Decrypt／The Information 等跟進；存取中止規模與期間未載，細節見 [[topics/anthropic-business-risks]] |
 | **Alibaba（Qwen4／Qwen3.8）** | 12-07 媒體稱 **Qwen4** 在會計任務打平 Sonnet 5.5、成本僅 1/167；開放權重的 Qwen3.8-Max 仍免費 → 低價層多一個選項，先拿自己的任務試 | 能力 | 🟡 | Qwen4 僅 TIKR 標題，測試方法未附；Qwen3.8-Max 官方 benchmark 已查證 ⟨Q-03⟩ |
 | **Cursor** 🏢 | 10-27 把自家 coding agent 包成 TypeScript SDK，開放任何人在自己程式裡呼叫建置 → 從「工具」升級為可嵌入他人產品的平台，評估自建 agent 的人多一個選項 | 生態 | 🟡 | Startup Fortune 單一來源，SDK 能力範圍與定價未載 |
 | **OpenCode** | 10-17 起 Console 資安事件，存放的 Anthropic 等 API 金鑰可能外洩、初估波及約 1.4% 使用者（10-19 報導）→ 金鑰放在上面的人先換金鑰；仍是開源免費的替代選項 | 生態 | 🟡 | The Hacker News、XenoSpectrum 報導；「餘額歸零」一說查無官方，見 [[entities/opencode]] |
@@ -78,8 +79,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ⟨Q-08⟩ 已查證（2026-12-26）：「Cursor、Anthropic 雙重背書」（finance.biggo.com）不成立。Anthropic [09-29 研究](https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities)是就 GLM-5.3 網攻能力示警，不是背書。
   - Cursor 側有佐證（檢索摘要）：[Cursor 文件](https://cursor.com/docs/models/glm-5-3)列 GLM 5.3 為 Z.ai 最新開放權重編碼模型（需手動加入、計第三方額度池）；Cursor 10-01 的 X 貼文稱 GLM 5.3 Max 是其內部 CursorBench 4.0 得分最高的開放權重模型（SmartScope 轉述）。「雙重背書」只有 Cursor 一半有跡可循。
 
-%% 維運備忘：上表上限 12 列（2026-12-25 移出 xAI、Kiro 後為 10 列），⚪ 級一律不佔列，動態只記在下方清單。2026-09-07：騰訊 Hy4（唯一 ⚪ 列）讓位給新進 xAI（Grok 4.5，🟡），移入下方未列入清單。 %%
-**未列入上表**（⚪ 級）：xAI（Grok 4.7，09-21 於 GitHub Copilot 上線，主打 agentic coding，僅 GitHub changelog 一手、無 benchmark；逾 90 天無新動態）、Kiro（AWS，08-03，spec-driven 編碼 agent，Free 至 Power $200 五級訂閱，官網定價 08-13 查證，標題並列的 80.8% SWE-bench 歸屬未獲證實；逾 90 天無新動態）、Proton（Lumo Code，12-10 推出，開源「隱私優先」編碼代理，直接對標 Claude Code，功能與隱私設計細節未見報導，尚無對比對象）、Amazon（Ergo 1.0，12-01 推出主打比 Anthropic 與 OpenAI 更低價；12-07 第三方基準 Code Review Bench／Kodus 稱其每 token 成本低於 Opus 5.5／Sonnet 5，$/token 數字與審查準確度對照未附，HN 32 分）、Hob（FrigadeHQ，10-26，MIT 授權本地端桌面 app，比照 Claude／ChatGPT 桌面版但模型於本機執行，尚無對比對象）、Base44（Wix，09-28，Base Code 直接對標 Claude Code 與 Cursor，具體定價與能力未見）、騰訊 Hy4（08-29，開放權重 770B、不含視覺，尚無對比對象）、Slack Code（Salesforce，08-26 官方確認，整合 Claude 與 ChatGPT 而非取代）、Inherent（08-23，公司自宣）、Thinking Machines Inkling（07-20 首款開源權重模型）、Perplexity（12-18 推出自家 vibe coding 工具，SiliconANGLE 稱直接對打 Claude Code 與 Cursor，功能與定價未附；The New Stack 同日稱該工具於一項主流程式碼基準測試勝過 Claude Code 與 Antigravity，測試名稱與分數未附；9to5Mac 12-19 稱 Perplexity for Mac 新增一鍵匯入既有 Codex／Claude Code 設定，匯入範圍未附）、中國 360 Tulongfeng（06-28，網路安全 AI，對標 Mythos 5）、Sakana AI Fugu（06-28，宣稱對標 Fable 5）、Google 未命名競品（Sergey Brin 主導，04 月起無新動態）、Reflection（10-06，開源權重新創，NYT 稱崛起為 Anthropic 新挑戰者，模型與數字未見）；AgentConnect（新聞稿自宣）依准入不入表。
+%% 維運備忘：上表上限 12 列，⚪ 級一律不佔列，動態只記在下方清單。2026-12-31：xAI 因 SpaceX／Grok 蒸餾爭議重新升表（🟡，政策面），表由 10 列增至 11 列，未觸發讓位。 %%
+**未列入上表**（⚪ 級）：Kiro（AWS，08-03，spec-driven 編碼 agent，Free 至 Power $200 五級訂閱，官網定價 08-13 查證，標題並列的 80.8% SWE-bench 歸屬未獲證實；逾 90 天無新動態）、Proton（Lumo Code，12-10 推出，開源「隱私優先」編碼代理，直接對標 Claude Code，功能與隱私設計細節未見報導，尚無對比對象）、Amazon（Ergo 1.0，12-01 推出主打比 Anthropic 與 OpenAI 更低價；12-07 第三方基準 Code Review Bench／Kodus 稱其每 token 成本低於 Opus 5.5／Sonnet 5，$/token 數字與審查準確度對照未附，HN 32 分）、Hob（FrigadeHQ，10-26，MIT 授權本地端桌面 app，比照 Claude／ChatGPT 桌面版但模型於本機執行，尚無對比對象）、Base44（Wix，09-28，Base Code 直接對標 Claude Code 與 Cursor，具體定價與能力未見）、騰訊 Hy4（08-29，開放權重 770B、不含視覺，尚無對比對象）、Slack Code（Salesforce，08-26 官方確認，整合 Claude 與 ChatGPT 而非取代）、Inherent（08-23，公司自宣）、Thinking Machines Inkling（07-20 首款開源權重模型）、Perplexity（12-18 推出自家 vibe coding 工具，SiliconANGLE 稱直接對打 Claude Code 與 Cursor，功能與定價未附；The New Stack 同日稱該工具於一項主流程式碼基準測試勝過 Claude Code 與 Antigravity，測試名稱與分數未附；9to5Mac 12-19 稱 Perplexity for Mac 新增一鍵匯入既有 Codex／Claude Code 設定，匯入範圍未附）、中國 360 Tulongfeng（06-28，網路安全 AI，對標 Mythos 5）、Sakana AI Fugu（06-28，宣稱對標 Fable 5）、Google 未命名競品（Sergey Brin 主導，04 月起無新動態）、Reflection（10-06，開源權重新創，NYT 稱崛起為 Anthropic 新挑戰者，模型與數字未見）；AgentConnect（新聞稿自宣）依准入不入表。
 
 ## 硬答案
 
@@ -257,6 +258,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-30
+- **xAI**：NYT 獨家報導 SpaceX 疑似蒸餾 Claude 訓練 Grok、一度遭中止存取，Musk 稱爭議已解決；已更新「對手雷達」xAI 列，商業面細節見 [[topics/anthropic-business-risks]]（NYT；多家跟進）
 
 #### 2026-12-27
 - **Google（DeepMind）**：發布密碼學分析（cryptanalysis）專屬安全防護，限制 Gemini 被用於破解加密機制；呼應近期 Claude 同類限制引發的爭議，顯示此類限制非 Claude 獨有（推論）（Blog/Google DeepMind Blog）

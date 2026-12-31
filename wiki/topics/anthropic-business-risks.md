@@ -31,11 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-30
-**最後新聞更新：** 2026-12-30
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 
-> **最新動態**（2026-12-30）
-> - **商業風險**：HN 725 分指控 Anthropic 無預警凍結新創 Little Mochi Scrubs 帳戶，為第二起具名無預警停權案例
+> **最新動態**（2026-12-31）
+> - **商業風險**：NYT 獨家報導 SpaceX 疑似用員工帳號蒸餾 Claude 訓練 Grok，一度遭中止存取；Musk 稱爭議已解決，見 [[topics/anthropic-partnerships-compute]]
 
 ---
 
@@ -263,6 +263,9 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 ## 時序
 
 ### 2026-12
+
+#### 2026-12-31
+- **[商業風險] NYT 獨家：SpaceX 疑似用員工帳號蒐集 Claude 回應蒸餾訓練 xAI 的 Grok，SpaceX／Tesla 一度遭中止存取**：Musk 稱「是我切斷他們」、爭端已解決；[[topics/competitor-landscape]] 另記 xAI 角度（NYT；多家跟進）
 
 #### 2026-12-30
 - **[商業風險] Osano／Arlo Gilbert（Hacker News 725 分）：澳洲新創 Little Mochi Scrubs 升級 Claude Team 方案後遭無預警凍結整個帳戶，申訴當天即被以「最終決定」駁回且未附理由，帶動 #declaude 標籤擴散**：詳見「商業風險細節」新增說明，現況見「還沒過去的風險」帳號停權列（Hacker News）

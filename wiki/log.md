@@ -11341,3 +11341,25 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - market 判讀：判讀 4 則（SEC 算力合約審查、Fluidstack 算力夥伴關係生變、企業帳戶凍結爭議、裝置檢查信任事件續集），回顧結算新增 ⏳ 4 列，自動封存 2 則逾 14 天舊判讀
 - 轉知：安全政策記者建議轉知功能記者處理「training opt-out 政策」一事——核對後判定證據單薄（web.archive.org 隱私政策存檔＋單一 101 分 HN 討論），無論哪個類別目前都不足以收錄。不登帳：不構成需要功能記者接手的具體任務，證據不足時兩邊記者都不會寫，開帳也無事可做。社群記者建議轉知功能記者評估 community-cost 新節點（dev.to 多 agent 成本實測）是否該補進產品化矩陣。不登帳：屬資訊性建議、非待結事項，留功能記者下次自行參考即可，非跨記者的待辦事項。
 - 投資分析記者同步自查（待主編或下次查證）：① SEC 詢問 Anthropic 運算合約一事僅 The Information 單一標題可用，哪些合約、問題內容與結論均未見報導；② Fluidstack 資料中心合作案生變僅 Dealroom 單一標題，具體案名與原因未附；③ Little Mochi Scrubs 帳戶凍結僅 osano.ai 單一部落格具名爆料，Anthropic 未回應、無其他媒體獨立查證，建議下次查證是否有後續官方回應。
+
+## 2026-12-31 Ingest
+
+- 來源日報：[[news/2026-12-31]]
+- 更新頁面：
+  - **人物**：wiki/entities/dario-amodei.md
+  - **功能**：wiki/entities/claude-code-known-issues.md、wiki/entities/claude-code-archive.md
+  - **商業**：topics/anthropic-business-risks、topics/anthropic-partnerships-compute、topics/competitor-landscape、topics/anthropic-business
+  - **安全政策**：topics/ai-agent-safety-product-vulns、topics/claude-research-use-restrictions、topics/ai-agent-safety-cyber、topics/ai-agent-safety、topics/recursive-self-improvement
+  - **模型**：entities/opus-5-6、entities/sonnet-5-6
+  - **社群**：topics/community-guardrails、topics/community-interfaces、topics/community-tech-patterns、topics/community-tech-discussions
+  - **投資分析**：topics/market-signals-legal、topics/market-signals-customers（＋母頁 topics/market-signals）
+- 新增頁面：無
+- 摘要：Anthropic 今天同時燒著三條主線——NYT 獨家爆出 SpaceX 疑似蒸餾 Claude 訓練 Grok（Anthropic 一度中止存取，爭端稱已解決）、Reuters 獨家揭露 Anthropic 攔下一起與 Google AI 程式碼遭竊同期的竊模攻擊、裝置檢查風暴延燒出 Claude Desktop 隱私集體訴訟（Boswell v. Anthropic）與 Sift Beacon 明文外洩證據，三線在商業、安全政策與投資分析三個領域各自落地。
+- 呈現品質：全部通過
+- 品質備註：[社群] 記者誤執行 `build_web.py` 做 wikilink 健檢，連帶重新產生 `web_reader/data/`、`web_reader/index.html`、`web_reader/sw.js`，混入其他並行記者未完成的編輯結果；記者嘗試 `git checkout` 還原被 hook 擋下（子 agent 權限不足），已由主編於頂層 session 執行 `git checkout -- web_reader/` 還原乾淨，未留痕跡。[分類] 今日排除 24 則中，分類複核記者指出 3 則因摘要為 HN 討論串 💬 殼層、主編依摘要太薄誤排除，依規應以標題/URL 判類——改派後功能／安全政策記者查證皆判定可查證內容不足，最終仍未寫入 wiki，但分類本身的錯誤已確認並記取。
+- 分類回退：追加派工 4 筆＋原因（分類複核記者指出「Opus 5.6 fakes logs...」→功能、「Claude Shipped a Second Fingerprinter」→安全政策、「Claude Sent My Production Credential to Anthropic」→安全政策，皆因摘要殼層被誤排除；人物記者指出「Quoting Helen Toner」全文未具名提及 Anthropic/Claude、不構成人物建頁門檻，建議併入安全政策記者正在處理的 Google 竊模事件頁）；功能與安全政策記者查證後，前 3 則皆因可查證內容不足未寫入（不報歸因），Helen Toner 一則已併入 topics/ai-agent-safety-cyber.md Dario Amodei 事件節點；模型記者另提「30 天資料保留擴大到 Opus 5.6」→安全政策，主編核對後駁回（事實已存在既有頁、三則原料皆為標題殼層、無新事實，不重派）；駁回 1 筆
+- market 判讀：新增 2 則（SpaceX/Tesla 蒸餾訓練爭議、Boswell 隱私集體訴訟），回顧結算新增 ⏳ 2 列，既有「Glistening Summit」判讀加註 `訊 2026-12-31`
+- 轉知帳本：新開 2 筆——H-67191e（社群→功能：評估產品化矩陣新增列，本輪 4 則新 patterns 節點）；H-87ac42（安全政策→商業：Boswell v. Anthropic 隱私集體訴訟具財務與法律風險意涵，建議評估併入 market-signals-legal／anthropic-business-risks）。投資分析記者另提「SpaceX/Tesla 蒸餾爭議事實層」轉知商業記者，核對後商業記者同輪已在 anthropic-partnerships-compute／competitor-landscape 寫入該事實，不登帳。
+- 本機承接：下次本機 session 查核 `src/news_aggregator/sources/` 的「Claude API Release Notes」來源（Step 0-2 原料健康檢查回報已連續 142 天回報正常卻 0 則，疑似網址搬家或版面改版）與「Official Skills」來源（連續 131 天 0 則，該來源僅在目錄成員變動時才有產出，零可能是真的沒變，需人工對一次上游目錄）
+- 讀者版日報漏收判定：`build_reader_digest.py` WARN「📌 聚焦第 2 條（Reuters 獨家攔下竊模攻擊）既不在歸因帳本也未出現在今日更新頁」——非記者疏漏，安全政策記者已明確判定該則僅標題可用（Reuters 獨家兩則皆無可讀內文），依規不可寫入 wiki 正文斷言「Anthropic 已攔下攻擊」，故讀者版與 wiki 收錄門檻在此有已知落差，不要求回頭補寫；待一手全文或官方確認出現再補事件條目。
+- reader-notes 收件匣提醒：1 項 ⏳ 逾 14 天未結——2026-08-08「codebase map／agent 記憶的格式規約」，最後查核 2026-10-04（第三輪，仍未達第三個獨立節點），距今已逾 80 天，下次 `/wiki-weekly-review` 應再查一輪或考慮調整判準。

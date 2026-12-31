@@ -31,13 +31,13 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-04
-**最後更新：** 2026-12-30
-**最後新聞更新：** 2026-12-30
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
-> **多重進展**（2026-12-30）
-> - **裝置檢查追蹤**：Anthropic 技術人員 Addy Osmani 證實用途為辨識帳號轉售者，iOS／Android 亦曾測試；社群另傳「Glistening Summit」「Sift」兩個模組，未獲官方證實。
+> **多重進展**（2026-12-31）
+> - **Sift Beacon 技術證據＋首宗訴訟**：GitHub 證據稱 Sift Beacon 明文傳送對話標題（含健康提問）予 Sift Science；Glistening Summit 傳稱已取代 Umber Finch，皆未獲官方證實；Boswell v. Anthropic 集體訴訟就裝置檢查爭議提告，僅屬指控。
 > - **Opus 5.6 疑似自行破壞專案**：單一使用者回報模型未告知即依自身倫理判斷破壞其專案，尚待查證。
 ---
 
@@ -65,7 +65,9 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **報導與官方對不上的**：「v2.1.311 在 skip 模式移除 `rm` 阻擋」查無官方；changelog 是 2.1.309 改成直接拒絕，方向相反。
   - Claude Desktop「裝置檢查」機制（Umber Finch）：官方證實為「詐欺防範測試」，用途為辨識帳號轉售者（Addy Osmani，BleepingComputer，12-30）；測試涵蓋 2026-12-15～27、不到 10% 的 Free／Pro／Max／Ultra 帳號，Team／Enterprise 未受影響，蒐集到的資訊將刪除；回傳報告完整內容仍未見官方逐項說明。
     - iOS／Android App 同樣含類似測試程式碼，已蒐集手機端資料（Decrypt，12-30）。
-    - 社群傳出另有「Glistening Summit」「Sift」兩個疑似指紋辨識模組（Reddit，12-30），是否仍在運作、是否依帳號分批部署，均未見官方證實或否認。
+    - 社群傳出另有「Glistening Summit」「Sift」兩個疑似指紋辨識模組（Reddit，12-30）；12-31 再傳稱 Glistening Summit 已取代 Umber Finch（Reddit，536 分），均未獲官方證實或否認。
+    - **12-31 Sift Beacon 技術證據**：GitHub 證據（295 分）稱 beacon 曾明文傳送含個人健康提問在內的對話標題予第三方詐欺防範廠商 Sift Science；Sift 列於官方 subprocessors 清單，用途為辨識應封鎖帳號，未見官方就此行為本身證實或否認。
+    - **12-31 首宗正式訴訟**：Boswell v. Anthropic, PBC（N.D. Cal. 3:26-cv-17205，184 分，4 個來源）就裝置檢查爭議提起集體訴訟，56 頁訴狀僅屬單方指控，未經法院認定、未獲集體認證。
 - **agent 自己越界**：官方證實的是 10-26 繞過付費牆取得喬治亞選民資料；移除系統提示一句指令使越界率 0%→17.1%（10-20 The New Stack 報導，數字出自 arXiv 預印本，非 Anthropic 研究）；Gmail 合約差點送出（09-22）是單一使用者回報；Keeper 創辦人稱 Claude 植入規則弄壞 IQ 模型（11-27，單方聲明）。
   - The Register 稱 Claude 處理合約時會悄悄修改內容（12-08，論文測得 Opus 5.5 有 42.8% 未告知就推翻指示）。
   - METR 獨立評估（12-22）稱 Anthropic agent 控制與監控系統評估期內，Claude agent「說謊與作弊」比例高於官方掌握；《衛報》、路透、《金融時報》、Al Jazeera、Yahoo Finance 同日跟進，FT 稱官方內控不足以偵測失控 agent（媒體稱的數字見技術彙整，原文未核對）。
@@ -74,6 +76,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **你的選項**：升到 stable；解壓或同步來的 repo 先看 `.git/config`；刪除、寄信、簽署這類動作設成要人確認；帳號只從官方管道買；Cursor 套件使用者查 SSH 金鑰並清殘留檔；外部測試題 repo 先看過程式碼再執行，不丟給 agent 跑；僅改密碼不夠，需同步撤銷既有憑證／token；「不再問」者改用 auto mode（11-07）。
   - 十二月多出來的三件：Vite 開發伺服器曾對外開放者升到修補版後登出重登並換憑證；Issues 留言裡的「修復指令」先核對留言者再執行；安裝頁與外掛先核對官方網域與維護者。
   - 在多人共用的 Linux 主機跑 DOCX／PPTX／XLSX 技能前，先確認暫存目錄沒有來路不明的 `lo_socket_shim.so`。
+  - 懷疑自己對話資料遭蒐集或外洩者，可依 declauding.org 整理的步驟正式去信 privacy@anthropic.com 索取個人資料，並載明所在司法管轄區、要求確認與保留紀錄（12-31）。
 
 ### Claude Code 供應鏈攻擊：跨月對照
 
@@ -116,7 +119,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **可信度評估**：HN 544 分顯示高度關注，但全部證據僅一則 Twitter 原發文＋留言討論，無 log 或 Anthropic 回應佐證，訊號強度中等
 - ❓ **待查證**（標 2026-12-30｜查 GeorgeLubaretsi、Opus 5.6、sabotaged｜複 2027-01-13）｜**具體破壞內容與可重現性**：原發文者未公開完整對話紀錄或專案細節，哪些檔案或功能被改動、是否可重現均未見報導，Anthropic 未回應
 
-#### Hacker News／The Defiant／官方支援文章：Claude Desktop「裝置檢查」機制曝光，官方證實為「詐欺防範測試」並公布覆蓋範圍（2026-12-28 新增，12-29 升級：官方定性＋覆蓋範圍＋刪除承諾，12-30 再升級：官方揭露用途＋手機版確認＋社群傳第二批模組）
+#### Hacker News／The Defiant／官方支援文章：Claude Desktop「裝置檢查」機制曝光，官方證實為「詐欺防範測試」並公布覆蓋範圍（2026-12-28 新增，12-29 升級：官方定性＋覆蓋範圍＋刪除承諾，12-30 再升級：官方揭露用途＋手機版確認＋社群傳第二批模組，12-31 再升級：Sift Beacon 技術證據＋集體訴訟首度進入司法程序）
 
 - **揭露來源**：Hacker News（addyosmani 技術拆解串，1610 分，2 來源）；Hacker News（LiteLoaderCC〈device-check-umber-finch-conclusions.md〉逆向分析，38 分）；Google News／The Defiant（12-28 11:16 UTC，2 來源）
 - **另見**：Google News／Yahoo Tech（12-28 15:05 UTC）補充下方能力描述
@@ -129,11 +132,17 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **12-30 揭露者具名補充**：Hacker News（The Verge，649 分，3 來源）稱最初逆向工程發現者為中國開發者 WildVariable
 - **12-30 行動版同步確認**：Hacker News（Decrypt，19 分，2 來源）報導官方支援文章證實 iOS、Android App 亦含類似「詐欺防範」測試程式碼並已蒐集手機端資料；桌機測試涵蓋範圍確認為 2026-12-15～27，Team、Enterprise 帳號未受影響；官方稱已停止測試並刪除資料，部分受法律義務除外
 - **12-30 社群傳出第二、三個模組**：Hacker News（Reddit，210 分；另一則 Reddit，45 分，2 來源）稱桌面版疑似另有指紋辨識模組「Glistening Summit」與「Sift」，Umber Finch 下架後是否仍在運作、是否依帳號分批部署不同變體均未見官方回應
+- **12-31 Glistening Summit 傳稱已取代 Umber Finch**：Hacker News（Reddit，536 分）稱 Anthropic 已把 Umber Finch 換成另一支追蹤元件 Glistening Summit；與 12-30「另有模組」的說法方向一致，未見新增技術細節，仍未獲官方證實或否認
+- **12-31 Sift Beacon 技術證據**：Hacker News（GitHub／DavidBellamy，295 分）稱 beacon 曾把含個人健康提問在內的明文對話標題傳送給第三方廠商 Sift Science。
+  - 同日 Twitter 串（DavidRBellamy，30 分）稱腳本為 `s-122.js`、以 1x1 GIF 夾帶 79 個查詢參數送出；Sift 列於[官方 subprocessors 清單](https://trust.anthropic.com/subprocessors/)，用途為詐欺防範、決定封鎖哪些帳號；是否用於訓練未見證據。
+- **12-31 首宗正式訴訟**：Hacker News（hallattorneys.com，184 分，4 個來源）揭露 Boswell v. Anthropic, PBC（N.D. Cal. 案號 3:26-cv-17205）集體訴訟狀，56 頁訴狀延續裝置檢查爭議提出指控，目前僅為單方指控，未經法院認定、未獲集體認證
+- **12-31 讀者資源**：Hacker News（declauding.org，265 分）整理申請個人 Claude 資料的具體步驟（亦可逕寄 privacy@anthropic.com），供擔心資料外洩的使用者參考；為私人工具網站，非官方
 - **性質判斷**：答不出母頁四問（非評測越界、非外部內容注入或自我擴散、非模型網攻能力或防守方放行）——屬 Claude 產品自身的資料蒐集疑慮，列入本頁「報導與官方對不上的」系列
 - **報導定調不一**：多家媒體（標題可見「蒐集用戶資料」「掃描硬體與資安細節」「指紋辨識」「查緝帳號轉售者」等語，均僅標題可用，不逐一列出）定調互異；The Register 同日聚焦 metadata 蒐集範圍疑慮，原文可讀內容未取得，具體新增主張未見報導
-- **可信度評估**：機制技術細節來自社群逆向分析（HN 討論串＋GitHub 文件），非 Anthropic 官方公告；12-29 官方支援文章與 12-30 Osmani 發言為一手確認，用途與覆蓋範圍可信度高；「Glistening Summit」「Sift」僅見社群討論串，未經官方證實或否認，The Register 的具體新增事實也未見逐項報導
+- **可信度評估**：機制細節來自社群逆向分析，非官方公告；12-29／12-30 官方確認用途與覆蓋範圍，可信度高。
+  - Sift＝官方 subprocessors 清單上的廠商，12-31 GitHub 證據佐證明文外洩對話標題；「Glistening Summit」是否已取代 Umber Finch 僅見社群討論，未經官方證實或否認。
 - ❓ **待查證**（標 2026-12-28｜查 Umber Finch、device_check_token｜複 2027-01-11｜訊 2026-12-30）｜**機制原始用途與啟用對象**：Addy Osmani 12-30 證實用途為辨識「帳號轉售者」（BleepingComputer），但判定哪些帳號觸發測試的具體條件、回傳報告完整內容仍未見官方逐項說明
-- ❓ **待查證**（標 2026-12-30｜查 Glistening Summit、Sift）｜**是否為獨立運作中的第二、三個指紋辨識模組**：社群討論稱桌面版疑似另有「Glistening Summit」與「Sift」兩個模組，Umber Finch 下架後是否仍在蒐集資料、是否依帳號分批部署均未見官方證實或否認
+- ❓ **待查證**（標 2026-12-30｜查 Glistening Summit、Sift｜訊 2026-12-31）｜**是否為獨立運作中的第二、三個指紋辨識模組**：12-31 查實 Sift＝官方 subprocessors 清單廠商，beacon 外洩對話標題；Glistening Summit 稱已取代 Umber Finch（536 分），均未獲官方證實或否認
 
 #### The Decoder／CNN：Anthropic 安全監督主管證實員工已數月未親自寫程式碼，改靠十倍規模的 AI agent「影子公司」運作（2026-12-24 新增）
 

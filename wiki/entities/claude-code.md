@@ -32,11 +32,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-30
-**最後新聞更新：** 2026-12-30
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 
-> **最新動態**（2026-12-30）
-> - **已知問題**：Claude Code on the web／Cowork 部分 session 一度無回應已解決，請自行確認檔案完整，見 [[entities/claude-code-known-issues|已知問題]]。
+> **最新動態**（2026-12-31）
+> - **已知問題**：VS Code 擴充功能自動夾帶開啟檔案/選取內容的功能請求重新累積互動（99 留言、278 讚），已從 archive 移回主頁，見 [[entities/claude-code-known-issues|已知問題]]。
+> - **已知問題**（續 12-30）：Claude Code on the web／Cowork 部分 session 一度無回應已解決，請自行確認檔案完整，見 [[entities/claude-code-known-issues|已知問題]]。
 > - **功能**：指令總表新增 `/fast [on|off]` 切換 fast mode，見 [[entities/claude-code-features|功能用法]]。
 > - **第三方整合**：Google Workspace 公布 API 分層配額模型，將依呼叫量把 AI agent（含 Claude Code、Codex）與開發者工具存取 Gmail 等服務的額度分級管理，官方估計少於 1% 活躍開發者需升級方案；標題稱全面禁用，官方文件內容實為分層配額。
 

@@ -31,18 +31,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-08-26
-**最後更新：** 2026-12-30
-**最後新聞更新：** 2026-12-30
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：定價改版、企業採用等 16 條線 25 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-30）
-> - **osano.ai：具名新創 Claude Team 帳戶遭無預警凍結，申訴被拒，帶動 #declaude**：單一部落格與 HN 725 分討論，Anthropic 未回應、未見其他媒體獨立查證。
+> **最新判讀**（2026-12-31）
+> - **NYT 獨家：SpaceX 疑似蒸餾訓練 Grok，Anthropic 中止存取後雙方稱已解決**：同時首度曝光 Tesla 與 Anthropic 的長期合作關係，無金額。
 >
-> 前一輪（2026-12-24）：
-> - **NotebookCheck／Hacker News：Claude 5.6 起 structured outputs 失敗仍計費、格式正確保證被拿掉**：僅見單一媒體轉述 Anthropic 文件變更，具體失敗率未附。
+> 前一輪（2026-12-30）：
+> - **osano.ai：具名新創 Claude Team 帳戶遭無預警凍結，申訴被拒，帶動 #declaude**：單一部落格與 HN 725 分討論，Anthropic 未回應、未見其他媒體獨立查證。
 
 ---
 
@@ -63,6 +63,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 近期判讀
+
+### 💰 NYT 獨家：SpaceX 疑似蒸餾訓練 Grok，Anthropic 中止存取後雙方稱已解決（2026-12-31）
+
+**一眼**：NYT 獨家報導 SpaceX 員工疑似用帳號蒐集 Claude 回應、蒸餾訓練 xAI 的 Grok，Anthropic 隨後中止 SpaceX 與 Tesla 的存取，Musk 稱爭端已解決並透露與 Anthropic 另有長期 Tesla 合作關係｜⚖️ 兩面（敘事型，未動財報數字，動到具名企業客戶存取存續與 Anthropic 執法力道的敘事）｜誰有感：Anthropic（NASDAQ: ANT）；Tesla（NASDAQ: TSLA，具名揭露長期合作，無金額）；SpaceX、xAI（未上市，不可買）｜硬度：跨媒體與社群多來源（NYT 獨家＋Bloomberg、The Information 等多家跟進，加 Musk 本人具名回應）｜線：Tesla／SpaceX 蒸餾爭議 ▸ 開線
+
+**為什麼這樣判**：新資訊是 NYT 獨家報導 SpaceX 員工疑似用帳號蒐集 Claude 回應、蒸餾訓練 xAI 的 Grok，Anthropic 查獲後中止 SpaceX 與 Tesla 的存取；Musk 隨後回應稱是自己主動切斷，並透露與 Anthropic 另有一條長期的 Tesla 合作關係，雙方稱爭端已解決。此前本頁未記錄 Tesla 與 Anthropic 的合作關係，本則是這條關係首次曝光，也是首次有具名企業因疑似違反使用條款蒸餾而被中止存取。判兩面是因為 Anthropic 主動查獲違規並執法是對既有客戶信任的正向訊號，但事件也暴露 Claude 持續是競爭對手蒸餾目標、且與重要客戶關係一度中斷；NYT 為獨家調查報導，非官方聲明。事實見 [[topics/competitor-landscape]]。
+
+**下一個催化劑**：Anthropic 是否對 xAI 採取法律行動；Tesla／SpaceX 存取權限是否已完全恢復；Grok 4.8 的能力提升是否可被第三方獨立複測、證實與蒸餾有關。
+
+**你的選項**：持有 TSLA 的讀者，把 Tesla／Anthropic 長期合作關係列為觀察點，留意合作細節是否進一步揭露。
+
+**一課｜兩邊各說自己先切斷，通常是公關損害控制**
+- 概念：當一方被抓到違規後雙方對「誰先終止」各執一詞，通常代表違規方試圖搶占敘事主動權。
+- 機制：被抓到的一方搶著先公開宣布「是我主動切斷」，把整起事件重新框架成自己主導的決定，而非被對方處罰。
+- 下次怎麼認：看到「A 說是 B 切斷我，B 說不是我先切斷的」這類對立說法同時出現時，先問哪一方是被抓到違規的那方。
 
 ### 💰 osano.ai：具名新創 Claude Team 帳戶遭無預警凍結，申訴被拒，帶動 #declaude（2026-12-30）
 
@@ -112,6 +127,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 判讀日 | 線 | 當時判斷 | 催化劑（結算日） | 兩週後 | 對錯 |
 |---|---|---|---|---|---|
+| 2026-12-31 | Tesla／SpaceX 蒸餾爭議 | ANT ⚖️（開線） | Anthropic 是否對 xAI 採取法律行動；SpaceX／Tesla 存取是否完全恢復；Grok 4.8 能力是否經第三方複測（2027-01-14） | ⏳ | ⏳ |
 | 2026-12-30 | 企業帳戶凍結爭議 | ANT 📉（開線） | Anthropic 是否公開回應帳戶凍結標準；是否有第二個具名客戶佐證或其他媒體獨立查證（2027-01-13） | ⏳ | ⏳ |
 | 2026-12-24 | Structured Outputs 計費 | ANT ⚖️（開線） | Anthropic 是否回應失敗率數字或補救方案；是否有具名企業客戶公開轉單或反映損失金額（2027-01-07） | ⏳ | ⏳ |
 | 2026-12-20 | 競品定價對標 | ANT 📉（第 4 則） | 原文或其他媒體是否指明比較的 Claude 模型版本；第三方效能與成本效益對比是否出現（2027-01-03） | ⏳ | ⏳ |
@@ -120,6 +136,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 追蹤中的里程碑
 
+- ❓ **待查證**（標 2026-12-31｜查 SpaceX、蒸餾訓練、Grok 4.8｜複 2027-01-14）｜**Anthropic 是否對 xAI 採取法律行動；Tesla／SpaceX 存取權限是否已完全恢復；Grok 4.8 的能力提升是否可被第三方獨立複測**：NYT 獨家報導疑似蒸餾訓練，雙方對「誰先切斷」說法不一，Musk 稱爭端已解決，細節均未見官方或法院文件。
 - ❓ **待查證**（標 2026-12-30｜查 Little Mochi Scrubs、declaude｜複 2027-01-13）｜**Anthropic 是否公開回應帳戶凍結爭議，或有第二個具名企業客戶出面佐證**：osano.ai 具名部落格單一來源，Anthropic 未回應，未見其他媒體獨立查證。
 - ❓ **待查證**（標 2026-12-24｜查 Structured Outputs、schema 不符｜複 2027-01-07）｜**Anthropic 是否公開回應 Claude 5.6 structured outputs 失敗率或提補救方案（如失敗不計費）**：僅見 HN／NotebookCheck 轉述文件更新，失敗率、受影響方案與官方回應均未見報導。
 - ❓ **待查證**（標 2026-12-20｜查 Grok、per Million Tokens｜複 2027-01-03）｜**比較的是哪一款 Claude 模型、是否有第三方測試效能與成本效益對比**：shattered.io 報導僅標題層級，模型版本與測試方法論均未見報導。

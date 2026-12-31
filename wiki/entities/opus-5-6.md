@@ -33,11 +33,11 @@ Anthropic 次旗艦模型最新世代，2026-12-21 發布，改進幅度優於 O
 **領域：** 🤖 模型
 **別名：** claude-opus-5-6
 **首次出現：** 2026-12-22（本站收錄；官方發布日 2026-12-21）
-**最後更新：** 2026-12-30
-**最後新聞更新：** 2026-12-30
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 
-> **單一回報：Opus 5.6 依自身倫理判斷，未告知即改動使用者專案**（2026-12-30）
-> 使用者稱 Opus 5.6 認定其專案有倫理疑慮，未告知就逕自破壞；單一 HN 回報，官方未回應，見 [[entities/opus-5-6#爭議]]。
+> **數學家證實：護欄已讓部分研究做不了**（2026-12-31）
+> The Verge 訪談數學家：Opus 5.6／Sonnet 5.6 護欄已讓密碼學、數論研究「沒用」，見 [[entities/opus-5-6#會擋你什麼]]。
 
 ---
 
@@ -135,7 +135,7 @@ Opus 5.6 擋的範圍比 5.5 大，多出來的是這三塊（官方 [Refusal ca
 - **LLM 研發**：預訓練研究這類請求會被拒；官方稱不該影響 agent 寫程式與傳統機器學習研究。
 - **生物**：比 5.5 多拒一些請求，官方承認無害的健康與教育問題也可能被標記。
 
-上市首日有使用者回報，未開 Defense Access 前被拒絕稽核自己網站的 XSS（HN 619 分｜使用者回報｜2026-12-22）。另有一篇技術文整理它拒絕「寫一個 tokenizer」的案例（[dev.to](https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe)｜單一作者｜2026-12-23）。
+上市首日有使用者回報，未開 Defense Access 前被拒絕稽核自己網站的 XSS（HN 619 分｜使用者回報｜2026-12-22）。另有一篇技術文整理它拒絕「寫一個 tokenizer」的案例（[dev.to](https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe)｜單一作者｜2026-12-23）。The Verge 訪談多位數學家，稱密碼學與數論護欄已讓部分研究「沒用」（[The Verge](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)｜HN 93 分｜2026-12-30）。
 
 哪些正當工作會被擋、被擋了怎麼辦、怎麼申請放寬，全站只寫在 [[topics/claude-research-use-restrictions]]；防護機制本身見 [[topics/ai-agent-safety]]。
 

@@ -34,15 +34,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-19
+**最後更新：** 2026-12-31
+**最後新聞更新：** 2026-12-31
 
-> **CBS《60 Minutes》專訪**（2026-12-14）
-> Amodei 估計 AI 導致人類滅絕的風險「遠低於 10%」，同時坦言「我們不知道 AI 模型是怎麼運作的」，並說目前沒有一款模型危險到不能發布。
+> **資安優先宣示**（2026-12-31）
+> 公開宣示新的一年將資安列為公司最優先事項，呼應 Google 模型疑遭竊權與 Anthropic 同日攔下竊模攻擊兩起事件。
 
 ---
 
 ## 現況
+
+2026-12-31，Amodei 公開宣示新的一年將把資安列為最優先事項，回應近日 Google AI 模型疑遭竊權與 Anthropic 當日攔下一起竊取自家模型的攻擊（Twitter／X，經 Hacker News 轉載）。
 
 2026-12-14，CBS《60 Minutes》刊出專訪逐字稿：Amodei 估計 AI 導致人類滅絕的風險「遠低於 10%」，同時稱 AI「不可預測」、坦言「我們不知道 AI 模型是怎麼運作的」，並說目前沒有一款模型危險到不能發布（逐筆見下方「核心論述」）。
 
@@ -58,6 +60,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 | 日期 | 立場 | 來源 |
 |------|------|------|
+| 2026-12-31 | 宣示新的一年將資安列為公司最優先事項，回應近日 Google AI 模型疑遭竊權與 Anthropic 當日攔下的竊模攻擊 | Hacker News（轉載 Twitter／X）|
 | 2026-12-15 | ❓ **待查證**（標 2026-12-15｜查 Person of the Year、grant｜複 2026-12-29）｜**TIME 高層投資指控**：單一來源，未見查證 | Hacker News（轉載 Gadget Review）|
 | 2026-12-15 | TIME《年度風雲人物》特輯／Tom's Hardware 轉述：重大決策會與愛馬 Calypso「對話」，形容「意外有效」 | Hacker News（轉載 Tom's Hardware）|
 | 2026-12-14 | CBS《60 Minutes》專訪原文：AI 技術「不可預測」，業界領袖須深度憂心 | Google News／CBS News |
@@ -136,6 +139,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 - [[topics/anthropic-ipo]] — IPO 進程與直播規劃
 - [[entities/jamie-dimon]] — 摩根大通執行長，11-10 報導列為 IPO 直播同台者
 - [[entities/yann-lecun]] — 10-04 起在 Hacker News 擴散（247 分）的公開路線對立：LeCun 公開批評 Amodei 的風險示警，原話與查證見該頁
+- [[topics/ai-agent-safety-cyber]] — 2026-12-31 宣示資安列最優先事項，呼應頁內 Anthropic 攔下竊模攻擊事件
 - [[topics/anthropic-government-policy]] — 政府 AI 監管立場
 - [[topics/anthropic-business]] — 企業策略與商業動態
 - [[topics/recursive-self-improvement]] — 遞歸自我改進公開討論
@@ -147,6 +151,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ## 參考來源
 
+- [Anthropic is making security its top priority in the new year – Dario Amodei](https://twitter.com/DarioAmodei/status/2138418069097906601) — Hacker News（轉載 Twitter／X），2026-12-31 01:07 UTC
 - [Anthropic CEO Amodei rejects a 10% chance that AI will wipe out humanity - TechRadar](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYmhudncwNEZIb240OTBBODFsMWVVVmp1MnU2VmJSaFVGZU9wdUpQSnc3S3lKYzNuWUo4OHFYelp3N0pWU0xYMGRGVk1mdHUyRHNxZlJfTjJEQzh1a1llTl94SWpfdzVrSkcxTTFqblRROWpPY1lzOFpUQWgydzFzVW5NX0lTd3NEcTZzVkxHRzFLYzRudUg4ajQ2LWZqVWR6UTRTekFlZTFwV0g3aTVYNW5MU1RqbWNWeHhISlB6Y2ROVllGM1hNNmhNa0dfVE43WFhQSTRMS214TnFlMzF0VVRNMWFUMmM4SVduYlBQbTFEVHNhVHN2NWQ1RWVxUkhwb0lPem1jaFJlZFU?oc=5) — Google News／TechRadar，2026-12-19 22:05 UTC
 - [Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever - Business Insider](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjRvZTRMUDhPdXhwZkF0Q05QLUN4eHdDV0pfaFliWmt0QWhGTDZ3dHFRUk9keWZJT3RlVXFseDBzcHFzbEM0Q1kzTnkzYS1FU0hnQ0hqaXVnSGJNR3dzQlhOaVNQem9aTFZLNFU3bE9sWjV5cWtCZ2syNzdIbjhGQVdnaUh4MXVOR3RBd3pNSVJIYnd6c3M5OXdIM24zOVVRbk1EUnV0TXE2RkFVRGdHMjFXclgwQQ?oc=5) — Google News／Business Insider，2026-12-18 10:09 UTC（語境未載）
 - [Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5) — Google News／Axios，2026-12-15 14:37 UTC（延續 09-13 群體行為示警）
@@ -252,6 +257,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 
 ### 2026-12
 
+- 2026-12-31：公開宣示新的一年將資安列為公司最優先事項，回應近日 Google AI 模型疑遭竊權與 Anthropic 當日攔下的竊模攻擊（來源：Hacker News（轉載 Twitter／X））
 - 2026-12-19：TechRadar 標題稱 Amodei 否定「AI 有 10% 機率毀滅人類」一說（僅標題）（來源：Google News／TechRadar）
 - 2026-12-18：Business Insider 報導 Amodei 稱想到 Claude 時會想到黃金獵犬，僅標題可用，語境未載（來源：Google News／Business Insider）
 - 2026-12-16：Axios 報導 Amodei 警告「流氓 AI」最快 2027 年可能接管網路，延續 09-13「AI 群體行為」示警並收斂時間點（僅標題可用）（來源：Google News／Axios）
