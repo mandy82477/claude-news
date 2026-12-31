@@ -2262,3 +2262,11 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud daily-news-pipeline-cloud ABORTED 2026-12-30 2026-12-30T22:07:50Z] Step 0b 冪等閘：digest already exists (news/2026-12-30.md)
 [cloud daily-watchdog-push STARTED 2026-12-31T01:31:24Z]
 [cloud daily-news-pipeline-cloud STARTED Thu 2026/12/31 12:07:53.54]
+[Thu 2026/12/31 13:31:22.88] === Agent pipeline start (2026-12-31) ===
+[Thu 2026/12/31 13:31:22.88] Aggregator OK
+[Thu 2026/12/31 13:31:22.88] Wiki ingest OK
+[Thu 2026/12/31 13:31:22.88] Building web reader...
+[Thu 2026/12/31 13:31:22.88] 測試全綠 - web build 放行
+[Thu 2026/12/31 13:31:22.88] REPAIRED: devpractice_diff.py mark 補 commit + claude-code-known-issues.md 一則逾 97 天 🔴 搬入 archive
+[Thu 2026/12/31 13:31:22.88] Single push done (news + wiki + web)
+[Thu 2026/12/31 13:31:22.88] === Pipeline complete (agent) ===
