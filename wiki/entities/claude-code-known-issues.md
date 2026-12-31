@@ -146,7 +146,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Bedrock 20 MB（故媒體稱「Bedrock 的 6.4 倍」與 128/20 吻合），Anthropic 營運的 AWS／Google Cloud／Foundry 為 32 MB。
     - 媒體（FourWeekMBA、Startup Fortune，2026-10-30）所稱「由 32 MB 升至 128 MB」的升級時點官方文件未載（來源：[API overview](https://platform.claude.com/docs/en/api/overview)，查證 2026-11-21）
 
-### 🧠 行為與品質（48 條未修復、4 條已修復、9 條查無官方）
+### 🧠 行為與品質（47 條未修復、4 條已修復、9 條查無官方）
 
 - 🔴 **未修復**｜**Fable 5 安全護欄 `[reasoning_extraction]` 誤判單字問候「Hi」為違規（GitHub issue #87640，累積 38 則留言、23 個讚，2026-12-29）**：使用者傳送內容僅為「Hi」的訊息即遭安全護欄攔下、回傳 API Error 直接擋下對話；官方尚未回應。
 - 🔴 **未修復**｜**用 tab 縮排的檔案 Claude 無法正確編輯（GitHub issue #11447，累積 65 則留言、58 個讚，2026-12-25）**：程式庫慣例用 tab 縮排（如 Go、Makefile）者編輯這類檔案時會受影響；官方尚未回應。
@@ -228,8 +228,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-09-20 複查：官方 2026-04-23 postmortem（thinking block 清除 bug 等三項成因，04-20 前修復）僅涵蓋 04 月事件，未提 06-22 批次。見 [[topics/code-quality-decline]]。
   - 2026-10-24 再複查：重檢[官方 4 月 23 日 postmortem](https://anthropic.com/engineering/april-23-postmortem)，仍只涵蓋 04 月三項成因，無針對「記憶過多」回報的官方說明。
 - ✅ **已修復（三項各自獨立的修法）**｜**2026 年 4 月效能退步事件**：官方 04-23 說明三件工程變更各自修復——effort（v2.1.116）、thinking 清除（v2.1.101）、prompt 長度（04-20 服務端回復）；另兩批訊號見 [[topics/code-quality-decline]]
-- 🔴 **未修復**｜**Usage Policy 隨機拒絕**（Opus 4.7 以來）：Claude Code 頻繁出現無明確觸發條件的 Usage Policy 拒絕；官方建議切換至 `/model claude-sonnet-4-20250514` 作為緩解手段；見 [[entities/opus-4-7]]
-  - 09-24 新增具體重現案例：僅輸入「hi」等問候即觸發此拒絕（GitHub issue #60366，91 則留言、28 個讚，本日互動最高）；官方尚未回應。
 - 🔴 **未修復**｜**內容過濾政策誤擋標準 AGPLv3 授權條款全文，無法用 Claude Code 產生合法授權檔案（GitHub issue #12705，累積 26 則留言、10 個讚，2026-10-25）**：要求產生標準開源授權文字即遭內容過濾政策攔阻拒答；與既有 Usage Policy 隨機拒絕同屬過濾機制誤判範圍，惟本則聚焦合法開源授權文字遭誤擋；官方尚未回應。
 - **Opus 5 預設 effort 官方為 `high`，未調高（2026-10-10 查證）**：官方 [effort 文件](https://platform.claude.com/docs/en/build-with-claude/effort)「Recommended effort levels for Claude Opus 5」明寫 *The API default is `high`*，[Opus 5 模型頁](https://platform.claude.com/docs/en/models/opus-5/overview) 規格表的 Default effort 同為 `high`；
   - 官方另說明**換代才會降級**——Opus 5.5 與 Haiku 5.5 預設改為 `medium`，所以「省略 effort 的請求在 Opus 5.5 上比 Opus 5 低一級」。原 Reddit（2026-09-24）疑似「悄悄調高」未獲官方佐證，其建議仍成立：測試時用 `--effort` 釘住等級，避免跨模型預設差異污染比較。
