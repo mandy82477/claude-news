@@ -505,6 +505,11 @@ class TestOrphanStarts(unittest.TestCase):
         log = "[cloud watchdog-push STARTED 2026-09-27T01:35:49Z]\n"
         self.assertEqual(self._orphans(log), [])
 
+    def test_daily_watchdog_push_silent_path_is_exempt(self):
+        # 2026-12-19 前後改名為 daily-watchdog-push，新名同樣要被排除
+        log = "[cloud daily-watchdog-push STARTED 2026-09-27T01:35:49Z]\n"
+        self.assertEqual(self._orphans(log), [])
+
     def test_other_dates_are_ignored(self):
         log = "[cloud daily-news-pipeline-cloud STARTED 2026-09-26T17:08:29Z]\n"
         self.assertEqual(self._orphans(log), [])

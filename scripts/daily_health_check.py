@@ -75,7 +75,10 @@ CLOUD_LOG_RE = re.compile(
 ORPHAN_GRACE = timedelta(hours=4)
 # 刻意只寫 STARTED 不寫結果的 routine：watchdog-push 的 runbook 規定「產出齊全時不寫 log」
 # （每天一筆平安紀錄會洗掉 log 可讀性），STARTED 無後續是它的正常靜默路徑，不是死掉。
-ORPHAN_EXEMPT = {"watchdog-push"}
+# 2026-12-19 前後 trigger 從 `watchdog-push` 改名為 `daily-watchdog-push`（見
+# docs/cloud-runbooks/README.md 登記的 trigger 名）；本集合未同步改名，導致
+# 2026-12-19 起每個安靜（健康）的日子都被誤判成「中途斷掉」而誤推播——兩名都留著。
+ORPHAN_EXEMPT = {"watchdog-push", "daily-watchdog-push"}
 # 長 routine 的段落邊界進度標記（週更 lint 的檢查點）：已完成段已進 repo，但 routine 還沒結束。
 # 它不是結果——STARTED → CHECKPOINT 無後續照樣算斷掉，只是推播多說一句停在哪。
 PROGRESS_STATES = {"CHECKPOINT"}
