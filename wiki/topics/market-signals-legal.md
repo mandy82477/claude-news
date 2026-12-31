@@ -3,8 +3,8 @@ page: "topics/market-signals-legal"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-30"
-last_news_update: "2026-12-30"
+last_updated: "2026-12-31"
+last_news_update: "2026-12-31"
 status_main: "ongoing"
 days_since_news: 0
 parent: "topics/market-signals"
@@ -12,13 +12,13 @@ children: "[]"
 page_role: "child"
 days_since_news_subtree: 0
 inbound_links: 21
-attribution_count: 24
-attribution_last: "2026-12-30"
+attribution_count: 27
+attribution_last: "2026-12-31"
 top_source: "hacker-news"
-pending_count: 22
+pending_count: 23
 pending_overdue: 2
 pending_next_review: "2027-01-02"
-pending_signalled: 4
+pending_signalled: 5
 staleness_exempt: null
 signal: "健康"
 generated_by: "scripts/gen_wiki_frontmatter.py"

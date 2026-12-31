@@ -584,11 +584,6 @@
       "pageType": "entity"
     },
     {
-      "id": "sonnet-5-6",
-      "name": "Claude Sonnet 5.6",
-      "pageType": "entity"
-    },
-    {
       "id": "anthropic-government-policy",
       "name": "Anthropic 政府與軍事政策",
       "pageType": "topic"

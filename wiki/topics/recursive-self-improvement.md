@@ -3,14 +3,14 @@ page: "topics/recursive-self-improvement"
 kind: "topic"
 status: "ongoing（11-30 下一個模型的預訓練延後至少六週；12-18 宣布下一代 Opus 起擋 LLM 研發用途；12-22 公布速限等待期首輪心得；12-25 員工承認 5.6 護欄過度偏執）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-27"
+last_updated: "2026-12-31"
 last_news_update: "2026-12-27"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 4
 parent: null
 children: "['topics/claude-research-use-restrictions', 'topics/recursive-self-improvement-archive', 'topics/rsi-company-disclosures', 'topics/rsi-warnings-reactions']"
 page_role: "hub"
-days_since_news_subtree: 3
+days_since_news_subtree: 0
 inbound_links: 43
 attribution_count: 82
 attribution_last: "2026-11-27"

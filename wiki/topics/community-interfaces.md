@@ -3,17 +3,17 @@ page: "topics/community-interfaces"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-27"
-last_news_update: "2026-12-27"
+last_updated: "2026-12-31"
+last_news_update: "2026-12-31"
 status_main: "ongoing"
-days_since_news: 3
+days_since_news: 0
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 0
 inbound_links: 7
-attribution_count: 38
-attribution_last: "2026-12-27"
+attribution_count: 40
+attribution_last: "2026-12-31"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0

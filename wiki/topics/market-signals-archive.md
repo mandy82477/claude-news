@@ -4,15 +4,15 @@ kind: "topic"
 type: "event"
 status: "resolved（封存頁）"
 domain: "💼 商業"
-last_updated: "2026-12-30"
+last_updated: "2026-12-31"
 last_news_update: "2026-12-07"
 status_main: "resolved"
-days_since_news: 23
+days_since_news: 24
 parent: "topics/market-signals"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 23
-inbound_links: 7
+days_since_news_subtree: 24
+inbound_links: 6
 attribution_count: 0
 attribution_last: null
 top_source: null

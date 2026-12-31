@@ -437,11 +437,6 @@
       "id": "claude-design",
       "name": "Claude Design",
       "pageType": "entity"
-    },
-    {
-      "id": "anthropic-partnerships-compute",
-      "name": "Anthropic 合作與算力：跟誰簽、算力從哪來",
-      "pageType": "topic"
     }
   ],
   "reader": {

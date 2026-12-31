@@ -3,10 +3,10 @@ page: "topics/anthropic-business"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-30"
+last_updated: "2026-12-31"
 last_news_update: "2026-12-20"
 status_main: "ongoing"
-days_since_news: 10
+days_since_news: 11
 parent: null
 children: "['topics/anthropic-business-archive', 'topics/anthropic-business-risks', 'topics/anthropic-ipo', 'topics/anthropic-partnerships-compute']"
 page_role: "hub"
