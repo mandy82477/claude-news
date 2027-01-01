@@ -2285,3 +2285,5 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [Fri 2027/01/01 13:16:23.00] === Pipeline complete (agent) ===
 [cloud daily-news-pipeline-cloud STARTED 2027-01-01T17:08:19Z]
 [cloud daily-news-pipeline-cloud ABORTED 2027-01-01T17:08:19Z] TARGET_DATE=2027-01-01 reason=digest_already_exists: news/2027-01-01.md 已由本日第一班（12:07 UTC）完成完整 pipeline（digest+wiki ingest+reader digest+web build全數OK，單一push成功，commit 5510053），線上網站為 2027-01-01 最新版；本班（17:08 UTC，本日第二班，排程12/17/22 UTC）Step 0b 冪等閘中止，不重跑 digest/wiki/web。Step 0 昨日缺跑檢查：news/2026-12-31.md 存在，通過，無需本機承接。
+[cloud daily-news-pipeline-cloud STARTED 2027-01-01T22:07:30Z]
+[cloud daily-news-pipeline-cloud ABORTED 2027-01-01T22:07:30Z] TARGET_DATE=2027-01-01 reason=digest_already_exists: news/2027-01-01.md 已由本日第一班（12:07 UTC）完成完整 pipeline（digest+wiki ingest+reader digest+web build全數OK，單一push成功，commit 5510053），第二班（17:08 UTC）Step 0b 冪等閘已中止一次；本班（22:07 UTC，本日第三班，排程12/17/22 UTC，最後一班）Step 0b 冪等閘同樣中止，不重跑 digest/wiki/web。Step 0 昨日缺跑檢查：news/2026-12-31.md 存在，通過，無需本機承接。
