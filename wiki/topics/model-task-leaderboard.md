@@ -31,12 +31,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **更新頻率：** 🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）
 **新鮮度豁免：** 本頁吃外部榜單而非新聞，週更規則明文不動「最後新聞更新」，以天數判停滯對它恆為真
 **開始日期：** 2026-08-05
-**最後更新：** 2026-12-27
-**最後新聞更新：** 2026-12-26
+**最後更新：** 2027-01-01
+**最後新聞更新：** 2027-01-01
 **蒐集邊界：** 每週抓一次 12 個公開榜單與一個綜合指數的前三名，不是即時數字；抓不到的榜會在該工作的小節寫明。只排**模型**，Codex CLI、OpenCode 這類工具不在榜上。別人做的頭對頭評測只有日報收到、且查證過的才寫進「綜合指數與頭對頭」，所以那一節一定不完整。
 
-> **今日更新**（2026-12-26）
-> Opus 5.6 對 Fable 5.2 的成本比較文章（12-21 發表）今天在 Hacker News 重新引起 86 分討論：指數 65 對 62、每任務成本不到 Fable 5.2 的一半、Terminal-Bench 4.1 拿下 73% 新高分。「綜合指數與頭對頭」表已補上討論熱度與查證日。
+> **今日更新**（2027-01-01）
+> pathguided.com 報告稱三款低成本模型外掛輕量 runtime 邏輯後，在 28 項編程任務通過率超越 Opus 5.5 約 20 個百分點、單次 <$1；未具名指出哪三款模型，見 [[#綜合指數與頭對頭]]。
 
 > **本週快照重點**（2026-12-27）
 > Opus 5.6 上了做網頁榜就排第二（1853），與第一名 GPT-6.3 Astra 的差距縮到 85 分；寫作聊天榜 Claude 最好排第 6。語音轉文字第一名換成 Seed ASR 2.5。綜合指數仍是 Opus 5.6 第一、Fable 5.2 第二。
@@ -253,6 +253,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | Opus 5.6 對 Fable 5.2（成本）| 指數 65 對 62（+3 分，比自家前代 Opus 5.5 高 10 分）；每任務成本不到 Fable 5.2 的一半；Terminal-Bench 4.1 73%（新高）| [Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)（2026-12-21 發表，HN 2026-12-26 再起討論）|
 | GPT-6.3 Astra 對 Fable 5.2 | 指數 64 對 65；每任務 $6.13 對 $26.54；幻覺率 64% 對 59% | [Artificial Analysis](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)（2026-12-20 查證）|
 | Copilot Fusion Max 對 Claude Code＋Opus 5.5 Max | 編碼 agent 指數 60 對 62；每任務約 $5.59 對 $11.42 | [Artificial Analysis](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)（2026-12-20 查證）|
+| 低成本模型＋runtime 層 對 Opus 5.5（28 項編程任務）| 三款低成本模型加裝輕量 runtime 邏輯後通過率超越 Opus 5.5，約 +20 個百分點，單次執行 <$1 | [pathguided.com](https://pathguided.com/reports/workhorses)（2027-01-01 查證，HN 63 分｜2 個來源）|
 
 **表下細節**
 
@@ -262,6 +263,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **兩個 65 分**：Fable 5.2 在 2026-11-09 發布時也是 65 分、當時為該站最高；該站註明 2026-12-18 有新版指數（v5.1），兩個 65 分是否出自同一版，本站未查證。
 - **GPT-6.3 Astra 對 Fable 5.2**：兩者牌價同為 $8／$40，每任務花費的差距來自用量而非單價（推論）；OpenAI 自報「成本十分之一」測的是不同測試。同一評測中 Gemini 4 Neon 為 62 分。
 - **Copilot Fusion Max 對 Claude Code＋Opus 5.5 Max**：這是工具加模型的組合，不是單一模型；評測由 GitHub 委託並出資，「一半」是 API 每任務成本、不是訂閱價。
+- **低成本模型＋runtime 層 對 Opus 5.5**：報告未具名指出是哪三款模型，方法是在開源 coding agent「Pi」外加一層輕量 runtime 邏輯，不是裸模型對照，也未訓練權重或呼叫更大模型；單一來源首發，尚無第三方複測（[pathguided.com](https://pathguided.com/reports/workhorses)，2027-01-01 查證）。
 - **這些數字對成本與競爭的意義**不在本頁，見 [[topics/competitor-landscape]]；本節只記量到什麼。
 
 ## 這一頁答不了的：工具對工具

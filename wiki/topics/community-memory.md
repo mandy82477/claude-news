@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-10
-**最後更新：** 2026-12-29
-**最後新聞更新：** 2026-12-29
+**最後更新：** 2027-01-01
+**最後新聞更新：** 2027-01-01
 
-> **CLAUDE.md 多長算太長？一人用三組對照量出答案**（2026-12-29）
-> dev.to 作者以「無／精簡／完整」CLAUDE.md 三組對照同一任務，自己的檔案從 326 bytes 長到 16,152 bytes，清理後仍有 13,842 bytes。
+> **新增一款跨 Claude Code／Codex／Cursor／任意 MCP client 共用的記憶系統**（2027-01-01）
+> mirabase：檔案版本化保存＋可檢索長期記憶，編譯成單一、附引用、token 預算受限的情境包，供多個 client 共用同一 Space；GitHub Search 收錄時已 2,251 星。
 
 ---
 
@@ -56,6 +56,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 社群工具（claude-mem、projectmem、memory-forge-rs、scope-recall-hermes、open-second-brain 等）各走一路，賣點多是記憶可檢視、可修正、來源可追溯，皆只有星數佐證。**接下來看什麼：** 有沒有人拿官方框架的三階段去評比這些工具，或在同一個專案上並排比較。
   - 2026-11-26 session-vault.dev 補的是另一層：用自有金鑰加密備份 session 逐字稿，避開官方預設 30 天自動清除、換機後可還原接續（HN 10 分、加密細節僅作者自述）；與 claude-tandem（搬移帳號身分）不同層次，皆單一作者。
   - 2026-12-27 Mote 走「跨環境 Agent 記憶」：本地 Markdown＋Git 當共用後端，讓 Claude Code、Codex、Antigravity 三款工具換著用仍接得上脈絡（GitHub 502 星，單一作者）。
+  - 2027-01-01 mirabase 再加一層：版本化檔案＋可檢索記憶編譯成附引用、token 預算受限的情境包，供 Claude Code、Codex、Cursor 與任意 MCP client 共用同一 Space（GitHub 2,251 星，單一作者）。
 - **Agent 寫出的文件**：2026-10-08 有人提出把規劃文件發布到可持久引用的連結，避免檔案被取代後脈絡消失；單一作者做法，還在試。
 - **CLAUDE.md 怎麼寫**：見 [[topics/coding-workflow-guide#1. 一個沒被 Claude Code 碰過的 repo，要放哪些 md]]，本頁不另寫一份；新證據見下方技術彙整 2026-11、2026-12 兩則（Gauge 用成功率回頭修文件；三組對照量測長度本身）。
 - **Context**：即時取回優於預先載入；2026-11-02 context-mode 把工具輸出攔在本機 SQLite、只回傳搜尋結果，是同一方向的新做法；官方 2026-07-26 移除逾 80% Claude Code 系統提示詞，是這條路唯一的廠商一手依據（見下方 2026-07）。
@@ -67,6 +68,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 技術彙整
+
+### 2027-01
+
+#### mirabase/mirabase：把檔案匯入、版本化保存，編譯成單一、附引用且限制 token 預算的情境包，供 Claude Code、Codex、Cursor 與任意 MCP client 共用（2027-01-01）
+
+- **主線：** 索引記憶
+- **核心模式：** 開源的 AI agent 記憶與情境系統：檔案匯入後版本化保存、做成可檢索的長期記憶，任務開始時編譯成單一、附引用、限制 token 預算的情境包；一個 Space 由 Claude Code、Codex、Cursor 與任意 MCP client 共用。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧一個「版本化檔案＋可檢索記憶＋編譯成附引用 token 預算包」的實作取向；與 12-27 收錄的 Mote（純 Markdown＋Git 共用記憶）同屬跨工具共用記憶，差異在多一層「編譯成帶引用、限 token 預算的情境包」。
+- **可信度註記：** 可照做的機制：檔案版本化保存＋可檢索長期記憶，編譯成單一、附引用、token 預算受限的情境包，供多個 client 共用同一 Space；GitHub Search 收錄時已有 2,251 星，forks／issues／近期 commit 佐證未見報導（細節未載）。
+- **來源：** GitHub Search；[原文](https://github.com/mirabase/mirabase)
+- **成熟度：** ⏳ 新興（本庫首次收錄，剛發布專案，尚無第三方使用回饋）
 
 ### 2026-12
 

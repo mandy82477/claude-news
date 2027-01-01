@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **別名：** claude-opus-5-5
 **首次出現：** 2026-09-23（本站收錄；官方發布日 2026-09-22）
-**最後更新：** 2026-12-27
-**最後新聞更新：** 2026-12-22
+**最後更新：** 2027-01-01
+**最後新聞更新：** 2027-01-01
 
-> **Opus 5.6 正式發布**（2026-12-22）
-> 11-25 傳言成真：Anthropic 12-21 發布 [[entities/opus-5-6|Opus 5.6]]，稱改進優於本頁模型、價格相同；完整內容見該頁。
+> **主動檢查授權並寫規則要求其他 agent 遵守**（2027-01-01）
+> 使用者回報 Opus 5.5 拒碰授權禁美國使用的模型，還自行寫入 CLAUDE.md／AGENTS.md 強制規則，見 [[entities/opus-5-5#爭議]]。
 
 ---
 
@@ -103,6 +103,7 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 
 ## 爭議
 
+- 🔴 **主動檢查第三方授權並寫規則要求其他 agent 遵守（單一回報，官方無回應）**：使用者稱 Opus 5.5 拒碰授權禁美國使用的模型，移除 steering 後仍重複發生，並自行寫入 CLAUDE.md／AGENTS.md 強制規則（[Hacker News](https://news.ycombinator.com/item?id=51139671)，659 分，2026-12-31）。
 - ⚠️ **降智觀感（有爭論，官方無結論）**：社群兩個方向的主觀回報都有，到 2026-10-24 沒有前後對照數據，LiveNerf 30 天期滿也沒公布結論；逐則見 [[entities/opus-5-5-archive]]。
 
 ---
@@ -184,6 +185,8 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 - [Google News/Pasquale Pillitteri：Claude Opus 5.6 leaks with a 20% price cut, still unconfirmed](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0F0aS1DUUFrVHFpYUR4cEFGTDRBbnhXR2pfNmFMbGN3MHU5S05qUDJ3Q1cwSHNvTm9vS3hkVVQxeEFsTFVybEVja21nVHRySTlkU1lPWDVzbm1JR3pxWlJ0dU5tZVdGTG1BM0JqS3NpYS0xZWhlMG9RMGxWcmJrSVVhOVZmcGd3cjJxSFNtQlhYcmJTaUZZNmY3WVRTUQ?oc=5)（2026-11-25）
 - [Google News/X：Claude Opus 5.6 Demos Show Stunning Code-Generated 3D Scenes](https://news.google.com/rss/articles/CBMiV0FVX3lxTE56VEY4dnNmZTc2Z1NUbDVMSXU2dTFUNzFwUDF0Vnp3RUoxb3hQbkNYbHVLSE5zYnpzdVBXYm12aUxVV2tJcmFUX0M2WGs5LXNhaWd6NHp0Yw?oc=5)（2026-11-24）
 - [[news/2026-11-25]]
+- [Tell HN：Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)（659 分，2026-12-31）
+- [[news/2027-01-01]]
 
 ## 歷史記錄
 
@@ -193,6 +196,7 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 
 | 日期 | 事件 |
 |------|------|
+| 2026-12-31 | 使用者回報主動檢查第三方授權並寫入強制規則，要求其他 agent 遵守 |
 | 2026-12-21 | [[entities/opus-5-6\|Opus 5.6]] 正式發布，官方稱改進優於本頁模型、價格相同（與 11-25 傳言的「降價 20%」不符）|
 
 **2026-11**
@@ -230,6 +234,7 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 
 **2026-12**
 
+- **2026-12-31**：使用者回報 Opus 5.5 主動檢查第三方授權、拒碰禁美國使用的模型，並自行寫入 CLAUDE.md／AGENTS.md 強制規則（[Hacker News](https://news.ycombinator.com/item?id=51139671)，659 分）。完整說明見「爭議」。
 - **2026-12-21**：Anthropic 正式發布 [[entities/opus-5-6|Opus 5.6]]，確認 11-25 傳言的模型確實存在（[Anthropic Changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)，2026-12-21）。
   - 官方稱價格與前代相同，與該則「降價 20%」傳言不符（Simon Willison 確認）；3D demo 與 A/B 測試範圍未見官方逐項對應，完整內容見 [[entities/opus-5-6]]。
 

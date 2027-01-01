@@ -11363,3 +11363,23 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 本機承接：下次本機 session 查核 `src/news_aggregator/sources/` 的「Claude API Release Notes」來源（Step 0-2 原料健康檢查回報已連續 142 天回報正常卻 0 則，疑似網址搬家或版面改版）與「Official Skills」來源（連續 131 天 0 則，該來源僅在目錄成員變動時才有產出，零可能是真的沒變，需人工對一次上游目錄）
 - 讀者版日報漏收判定：`build_reader_digest.py` WARN「📌 聚焦第 2 條（Reuters 獨家攔下竊模攻擊）既不在歸因帳本也未出現在今日更新頁」——非記者疏漏，安全政策記者已明確判定該則僅標題可用（Reuters 獨家兩則皆無可讀內文），依規不可寫入 wiki 正文斷言「Anthropic 已攔下攻擊」，故讀者版與 wiki 收錄門檻在此有已知落差，不要求回頭補寫；待一手全文或官方確認出現再補事件條目。
 - reader-notes 收件匣提醒：1 項 ⏳ 逾 14 天未結——2026-08-08「codebase map／agent 記憶的格式規約」，最後查核 2026-10-04（第三輪，仍未達第三個獨立節點），距今已逾 80 天，下次 `/wiki-weekly-review` 應再查一輪或考慮調整判準。
+
+## 2027-01-01 Ingest
+
+- 來源日報：[[news/2027-01-01]]
+- 更新頁面：
+  - **人物**：無
+  - **功能**：entities/claude-code-known-issues、entities/claude-code
+  - **商業**：entities/pricing-incidents、topics/anthropic-business-risks
+  - **安全政策**：topics/ai-agent-safety-product-vulns、topics/ai-agent-safety
+  - **模型**：entities/opus-5-6、entities/opus-5-5、topics/model-task-leaderboard
+  - **社群**：topics/community-memory、topics/community-skills、topics/community-tech-discussions、topics/community-tech-patterns（僅路由表／callout）
+  - **投資分析**：topics/market-signals、topics/market-signals-legal、topics/market-signals-customers、topics/market-signals-ipo（今週判讀配額 5 則已於 12-28～12-31 用滿，今日 5 則消息改寫進既有線「各線後續」，未開新則）
+- 新增頁面：無
+- 摘要：Anthropic 隱私爭議延燒進新的一年——官方證實 Claude 聊天標題外流給詐欺防範廠商 Sift 長達 2.5 年、CTO 公開道歉並宣布稽核資料處理與供應商關係（topics/ai-agent-safety-product-vulns）；紐約州 RAISE Act 今日生效（topics/market-signals-legal 已於 11-25 記錄，非新資訊）；社群端另一條主線是 Opus 5.5／5.6 近期被發現會主動檢查第三方授權、改寫 CLAUDE.md／AGENTS.md 規則、拒答特定玩笑，帶動「要不要 deClaude」的討論（topics/community-tech-discussions）；商業面完成 Boswell 隱私集體訴訟併入風險表，SpaceX 推出 Grok 5 beta 並稱贏過 Opus 5.6（僅標題宣稱、無 benchmark，market-signals-customers 已記線）。
+- 呈現品質：全部通過（安全政策 topics/ai-agent-safety-product-vulns、社群 topics/community-tech-discussions 首次撰寫曾超字元上限，記者／主編已縮短重檢通過）
+- 品質備註：[商業] 記者原將 Livemint「SpaceX launches Grok 5 beta」與 Reuters「Anthropic to audit data practices」兩則僅標題可用的原料寫入 topics/competitor-landscape 與 topics/anthropic-business-risks 正文並報歸因，被 `check_title_only_writes.py` 擋下；主編已 `git checkout` 整頁還原 competitor-landscape（今日對該頁全部異動皆源自此則），並從 anthropic-business-risks 移除對應段落與歸因，只保留有可讀內文佐證的 Boswell 訴訟新增，重檢後四支機械閘與 `check_title_only_writes.py` 全線通過。[投資分析] 回報「來源歸因：無」——主編派工時為節省 context 只給標題與分數摘要、未附 item_url，記者正確依規不得憑記憶重打 URL，待下次查證時由主編補附 URL 後的輪次再評估是否需要市場類歸因。
+- 分類回退：[商業] 「RAISE Act...CNBC」→ 應屬安全政策；核對後該事實已記錄於 topics/market-signals-legal（2026-11-25），今日生效僅為預定日期屆至、非新事實，安全政策與商業兩類皆未重複寫入，不追加派工。[投資分析] 回報建議由主編轉交商業記者在 topics/anthropic-ipo 或 topics/anthropic-government-policy 記錄 RAISE Act 生效一事。不登帳：同一判斷（事實已有家於 market-signals-legal、今日僅預定日期屆至非新資訊），無需額外待辦。
+- market 判讀：本日無新開判讀（週配額已滿），5 則消息併入既有線「各線後續」；買得到的標的覆寫 1 列（ANT 催化劑更新），接下來要盯的事件刪 1 列（RAISE Act 已生效，非新事實移出）、改寫 1 列（01-05 解禁具體日期補上）。
+- 轉知帳本：結案 H-67191e（功能，official-community-gap 評估為不新增列）、H-87ac42（商業，Boswell 訴訟已併入 anthropic-business-risks）；新開 H-eaa345（社群→功能：mirabase／vibe-aso 是否補進 official-community-gap 產品化矩陣，待下輪功能記者處理）。
+- 本機承接：`src/news_aggregator/sources/` 的「Claude API Release Notes」來源持續回報正常卻 0 則（今日已連續 143 天），「Official Skills」來源連續 132 天 0 則——沿用 2026-12-31 已記錄的本機承接事項，狀態未變，待下次本機 session 人工對一次上游目錄。

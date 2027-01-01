@@ -33,12 +33,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **上層：** [[entities/claude-code]]
 **首次出現：** 2025（正式推出）
-**最後更新：** 2026-12-31
-**最後新聞更新：** 2026-12-31
+**最後更新：** 2027-01-01
+**最後新聞更新：** 2027-01-01
 %% 2026-11-01 第 21 波自 [[entities/claude-code]] 拆出：九組原文照搬（2026-11-22 另立第十組 Cowork 與雲端排程可靠性；2026-11-22 另立認證與登入組）；🛡️ 組與安全子頁重疊的 17 條只留修補狀態一行（事件證據住安全子頁）；已解決的 Anthropic Status 事故 40 條原文移到 [[entities/claude-code-archive]]。拆頁評估 2026-11-01：不拆——九組共用「我這版會不會出事」一題；平台相容性一組最大，日後逾 600 行時先依 Windows／Desktop／Cowork 再切 %%
 
-> **最新動態**（2026-12-31）
-> VS Code 擴充功能被要求加設定，可關閉自動夾帶目前開啟檔案／選取內容進對話（issue #24726，99 留言、278 讚）。
+> **最新動態**（2027-01-01）
+> 新功能請求：密碼輸入硬性封鎖連自己的開發測試環境都擋下，社群要求比照其他風險操作改為可選擇開啟的權限閘門（issue #78160，34 留言、47 讚）。
 
 ---
 
@@ -61,7 +61,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ### 🛡️ 安全與隱私（10 條未修復、13 條已修復、1 條拒修、2 條查無官方）
 
 - 🔴 **未修復**｜**近 500 個 GitHub repo 植入偽造 Claude Code 外掛竊取 Windows 密碼，12-03 確認 487 個、分類為木馬程式（Trojan）**：安裝外掛前先核對來源與維護者；官方未見回應。證據見 [[topics/ai-agent-safety-product-vulns#2026-12]]。
-- 🔴 **未修復**｜**Gmail MCP 會把信件連結改寫成帶 Google 追蹤參數的網址（issue #66010，29 則留言、15 個讚，2026-11-27）**：轉寄或引用連結前手動核對；與 06-28 Gmail MCP 黑暗設計批評現象不同；官方尚未回應（最早回報 2026-06-07，見 [[topics/ai-agent-safety-product-vulns]]）。
+- 🔴 **未修復**｜**Gmail MCP 會把信件連結改寫成帶 Google 追蹤參數的網址（issue #66010，33 則留言、23 個讚，2027-01-01）**：轉寄或引用連結前手動核對；與 06-28 Gmail MCP 黑暗設計批評現象不同；官方尚未回應（最早回報 2026-06-07，見 [[topics/ai-agent-safety-product-vulns]]）。
 - 🔴 **未修復**｜**官方 DOCX／PPTX／XLSX 技能沿用暫存目錄裡已存在的 `lo_socket_shim.so`、不驗來源（公開 repo 實查，2026-12-26）**：多人共用的 Linux 主機上可能載入他人預放的惡意檔；官方未公告，claude.ai 內建技能是否受影響未查。
   - 防護：跑這三種技能前，確認暫存目錄沒有來路不明的 `lo_socket_shim.so`。證據見 [[topics/ai-agent-safety-product-vulns#2026-11]]。
 - ✅ **已修復 v2.1.325**｜**zstd 壓縮回應解碼安全性問題**：官方 Release Notes 載明修補，成因與影響範圍未進一步公開（[Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.325)，2026-11-14）。
@@ -440,13 +440,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 站點 | 起日 | 症狀 | 狀態 |
 |---|---|---|---|
 | amazon.com（含 Ads、KDP、賣家後台） | 2026-12-05 | 一律回「safety restrictions」，12-04 前正常（#114233） | 🔴 未修復 |
-| reddit.com、redd.it | 2026-09-18 | 所有工具被同一訊息擋下，9/17 前正常（#95326） | 🔴 未修復 |
+| reddit.com、redd.it | 2026-09-18 | 所有工具被同一訊息擋下，9/17 前正常，已逾三個月未解（#95326） | 🔴 未修復 |
 
 同一種「safety restrictions」整站封鎖已發生兩次，官方皆未回應；要靠 Claude in Chrome 處理這些站的流程，先備好其他瀏覽器。另三條是同一擴充功能的非封鎖問題。
 
 - 🔴 **未修復**｜**Claude in Chrome 自 2026-12-05 起封鎖 amazon.com，一律回「safety restrictions」，12-04 前正常（GitHub issue #114233，累積 227 則留言、335 個反應，2026-12-05 首見，2026-12-12 查證仍 open）**：暫改用其他瀏覽器處理 Amazon；官方未回應。
   - Tamebay（2026-12-09）稱經 API 存取賣家後台不受影響（僅標題）。
-- 🔴 **未修復**｜**Claude in Chrome 自 2026-09-18 起在 reddit.com 與 redd.it 上所有工具都被「safety restrictions」擋下，9/17 前正常（GitHub issue #95326，累積 28 則留言、39 個讚，2026-10-31）**：用 Claude in Chrome 讀 Reddit 的人拿不到頁面；官方未回應。
+- 🔴 **未修復**｜**Claude in Chrome 自 2026-09-18 起在 reddit.com 與 redd.it 上所有工具都被「safety restrictions」擋下，9/17 前正常（GitHub issue #95326，累積 36 則留言、63 個讚，2027-01-01）**：用 Claude in Chrome 讀 Reddit 的人拿不到頁面；官方未回應。
 - 🔴 **未修復**｜**Claude in Chrome 擴充套件在 macOS 上的 Microsoft Edge 切換或開新分頁時側邊面板會自動關閉（GitHub issue #30873，累積 38 則留言、47 個讚，2026-11-22 首見，2026-12-24 互動數更新）**：在 macOS 用 Edge 搭配此擴充套件的使用者，操作分頁會中斷側邊面板顯示；官方尚未回應。
 - 🔴 **未修復**｜**Claude in Chrome 擴充功能無法連接本機 Claude Code CLI（issue #20298，52 留言、41 讚，v2.1.17，2026-08-12，12-19 互動更新）**：擴充功能連不上本機 CLI；官方尚未回應。
 
@@ -485,7 +485,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 證據：[issue #53085](https://github.com/anthropics/claude-code/issues/53085) 於 2026-05-17 標為 #53041 重複並註記「2.1.121 已修復」，[官方 Changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) 2.1.121 亦載修正。
   - 狀態頁通報（2026-04-25 約 50 分鐘，稱自動更新會移回 2.1.119）本輪無法直連，僅見第三方鏡像，不升格為官方原文；「鎖版至 2.1.117」gist 屬社群自建。
 
-### 💡 功能請求（57 條官方還沒做、3 條已做、1 條拒做、1 條查無官方、1 條尚未查官方）
+### 💡 功能請求（58 條官方還沒做、3 條已做、1 條拒做、1 條查無官方、1 條尚未查官方）
 
 這一組不是壞掉的東西，是使用者希望官方加上、官方還沒做的功能，依讚數由多到少排。開頭的 🔴 在這一組的意思是「官方還沒做」，✅ 是「官方已做或已關閉」。想知道社群有沒有替代做法，見 [[topics/official-community-gap]]。
 
@@ -548,6 +548,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔴 **未修復**｜**功能請求：專案記憶可攜式跨機器同步，而非每台裝置各自累積一份（GitHub issue #25739，累積 44 則留言、55 個讚，2026-11-06 首見，2026-12-21 互動數更新）**：與既有「CLI／Desktop 同步對話歷史」（#28791）、「原生 profile」（#7075）同屬延續性缺口但聚焦點不同，暫分列；官方尚未回應。
 - 🔴 **未修復**｜**功能請求：VS Code 擴充套件支援刪除與重新命名對話（GitHub issue #10747，累積 42 則留言、52 個讚，2026-10-07）**：VS Code 擴充套件目前無法刪除或重新命名既有對話，長期管理多個對話的使用者只能任由清單累積；官方尚未回應或排入路線圖。
 - 🔴 **未修復**｜**功能請求：新增終端機視窗標題的設定（GitHub issue #7229，累積 37 則留言、49 個讚，2026-11-30 首次記錄）**：使用者要求可設定 Claude Code 顯示的終端機視窗標題；官方回應未載（細節未載）。
+- 🔴 **未修復**｜**功能請求：密碼硬性封鎖加上權限閘門，讓自己開發測試環境可選擇開啟（GitHub issue #78160，累積 34 則留言、47 個讚，2027-01-01）**：目前 Claude Code 對輸入密碼一律硬性拒絕，連自己本機測試帳密也一併擋下；使用者呼籲比照其他風險操作改為可由使用者自行開啟的權限閘門；官方尚未回應或排入路線圖。
 - ✅ **已修復**（2026-08-17 官方關閉）｜**功能請求：允許自訂 `.claude/agents/` 定義加入 agent team 作為隊友（GitHub issue #24316，累積 41 則留言、43 個讚，2026-08-23）**：使用者呼籲開放將 `.claude/agents/` 目錄下的自訂 agent 定義納入 agent team、以隊友（teammate）身分參與任務分派；官方答：spawning teammate 時可指名 `.claude/agents/` 的定義，隊友照該定義的 `tools` 白名單與 `model`，但 `skills`／`mcpServers` frontmatter 不套用到隊友。
 - 🔴 **未修復**｜**功能請求：跨機器多 agent 協作（A2A 協定）（GitHub issue #28300，累積 62 則留言、41 個讚，首見 2026-07-14，2026-12-11 更新）**：盼跨機器多 agent 用 A2A 協作；與 [[entities/managed-agents]]、#24798（多 session 直接通訊）同屬通訊缺口；官方未回應。
 - 🔴 **未修復**｜**功能請求：Claude in Chrome 支援以分頁群組隔離多個獨立 session（Multi-Session Support，GitHub issue #15193，累積 31 則留言、41 個讚，2026-12-13）**：目前整個瀏覽器共用同一個 session 狀態；習慣開多個分頁群組同時跑不同任務的人會受限；官方尚未回應或排入路線圖。

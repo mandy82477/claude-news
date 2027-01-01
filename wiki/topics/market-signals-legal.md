@@ -31,18 +31,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-11
-**最後更新：** 2026-12-31
-**最後新聞更新：** 2026-12-31
+**最後更新：** 2027-01-01
+**最後新聞更新：** 2027-01-01
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：訴訟、機關調查、政府採用與流失 15 條線 24 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-31）
-> - **Boswell v. Anthropic：Claude Desktop 裝置檢查引發集體訴訟，同週再添 Sift Science 外洩與第二支追蹤器指控**：訴狀僅為指控、尚未獲法院認定或集體認證；Glistening Summit 與 Sift Science 均未經官方證實。
+> **最新動態**（2027-01-01）
+> - **CTO 公開道歉：Sift Science 外洩回溯逾 2 年**：官方首度承認外洩屬實，外洩時長媒體說法不一（2～2.5 年）。
+> - **聖誕節駭客攻擊疑外洩 Google 程式碼**：同日官方宣示 2027 資安列最優先；均僅標題可用，攻擊規模未附。
 >
-> 前一輪（2026-12-30）：
-> - **官方證實裝置檢查機制用於辨識帳號轉售者、延伸至手機版，Team/Enterprise 不受影響**：官方一手補上動機與涵蓋範圍，但同日社群另發現疑似第二個指紋辨識模組。
+> 前一輪（2026-12-31）：
+> - **Boswell v. Anthropic：Claude Desktop 裝置檢查引發集體訴訟，同週再添 Sift Science 外洩與第二支追蹤器指控**：訴狀僅為指控、尚未獲法院認定或集體認證；Glistening Summit 與 Sift Science 均未經官方證實。
 
 ---
 
@@ -62,6 +63,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 近期判讀
+
+- 2027-01-01｜線：裝置檢查信任事件｜Anthropic CTO Rahul Patil 公開道歉，證實明文聊天標題外洩給反詐欺廠商 Sift Science 屬實、回溯至少到 2024 年；媒體估算外洩時長 2～2.5 年不等，說法不一。把 12-31 仍屬社群未證實的指控升級為官方承認。事實見 [[topics/ai-agent-safety-product-vulns]]。
+- 2027-01-01｜線：聖誕節資安攻擊｜Mashable：聖誕節期間駭客攻擊 Anthropic，疑外洩 Google 程式碼；同日 SiliconANGLE 稱官方宣示 2027 資安列最優先。均僅標題層級，攻擊規模與 Google 受波及範圍未附。
 
 ### 💰 Boswell v. Anthropic：Claude Desktop 裝置檢查引發集體訴訟，同週再添 Sift Science 外洩與第二支追蹤器指控（2026-12-31）
 

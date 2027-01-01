@@ -31,11 +31,11 @@ Anthropic 哪裡會出事、你能先做什麼，以及它靠什麼賺錢、產�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-31
-**最後新聞更新：** 2026-12-31
+**最後更新：** 2027-01-01
+**最後新聞更新：** 2027-01-01
 
-> **最新動態**（2026-12-31）
-> - **商業風險**：NYT 獨家報導 SpaceX 疑似用員工帳號蒸餾 Claude 訓練 Grok，一度遭中止存取；Musk 稱爭議已解決，見 [[topics/anthropic-partnerships-compute]]
+> **最新動態**（2027-01-01）
+> - **商業風險**：Boswell v. Anthropic, PBC（Claude Desktop 裝置檢查隱私集體訴訟）併入「訴訟案件對照」表
 
 ---
 
@@ -71,10 +71,11 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 
 ### 訴訟案件對照
 
-一列一案，更新至 2026-11-22；除標明者外皆為媒體報導，訴狀全文未讀。
+一列一案，更新至 2027-01-01；除標明者外皆為媒體報導，訴狀全文未讀。
 
 | 原告 | 主張 | 求償或禁制令 | 目前階段 | 對 Claude 使用者的影響 |
 |---|---|---|---|---|
+| Boswell（集體訴訟） | Claude Desktop 裝置檢查機制侵犯隱私 | 金額未見報導 | 12-31 加州北區聯邦法院提起，尚未獲法院認定或集體認證 | 無直接影響；機制細節見 [[topics/ai-agent-safety-product-vulns]]（推論） |
 | Universal Music Publishing Group、Concord、ABKCO | 控 Anthropic 共同創辦人 Dario Amodei、Benjamin Mann 個人協助侵權；訴狀稱 Amodei 批准從 LibGen 大量下載 500 萬本書籍 | 金額未見報導 | 1 月提告；11 月法官駁回對 Amodei 的直接侵權指控，「協助侵權」指控未見反駁（12-09 TorrentFreak 引訴訟文件） | 無直接影響；首度觸及 CEO 個人決策責任（推論） |
 | Postmedia、Torstar、環球郵報、加拿大通訊社（CP） | 用其新聞內容訓練 Claude 侵權；另控違反網站條款、規避技術保護措施、不當得利 | 媒體稱：法定賠償每件最高 $2 萬（替代主張，未標幣別）、懲罰性賠償、永久禁制令 | 10-06 於安大略高等法院提告；Anthropic 未回應，尚未提答辯狀 | 目前無直接影響；禁制令若成立，Claude 取用加拿大新聞內容可能受限（推論） |
 | 訂閱用戶（具名未見；與 06-16 集體訴訟是否同案屬推論） | Claude Max「5 倍、20 倍」用量廣告是否誤導消費者 | 金額未見報導 | 11-09 Reuters：法院裁定須繼續面對訴訟，進入審理，非駁回 | Max 訂閱戶日後可能涉退款；現階段不改用量規則 |
@@ -87,6 +88,7 @@ UTRF 專利訴訟（求償含禁制令）目前不在表上，訴訟仍在進行
 
 **商業風險細節**：表外的評論、單一來源與已移出表的風險都在這裡；唱空與估值質疑在 [[topics/anthropic-ipo#誰說撐不住：唱空與質疑]]。
 
+- **Boswell v. Anthropic, PBC（N.D. Cal. 3:26-cv-17205，2026-12-31）**：控 Claude Desktop 裝置檢查機制侵犯隱私，提起集體訴訟，尚未獲法院認定或集體認證；機制細節見 [[topics/ai-agent-safety-product-vulns]]。
 - **研究限制引發訂閱抵制（2026-12-21）**：[dumpclaude.com](https://dumpclaude.com/) 彙整使用者自報的退訂金額（自報、未經查核）。政策範圍與官方原文見 [[topics/claude-research-use-restrictions]]。
   - 退訂傷不傷營收，社群正反說法見 [[topics/community-tech-discussions#現在吵到哪]]；這波反彈在示警與批評線上的位置見 [[topics/rsi-warnings-reactions]]。
   - [TechCrunch](https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5)（12-19）以標題追問限制是為安全、還是為了削弱對手，僅標題可用。
@@ -266,6 +268,7 @@ Financial Times 報導 Anthropic 旗艦模型在吸引一般使用者（general 
 
 #### 2026-12-31
 - **[商業風險] NYT 獨家：SpaceX 疑似用員工帳號蒐集 Claude 回應蒸餾訓練 xAI 的 Grok，SpaceX／Tesla 一度遭中止存取**：Musk 稱「是我切斷他們」、爭端已解決；[[topics/competitor-landscape]] 另記 xAI 角度（NYT；多家跟進）
+- **[商業風險] Boswell v. Anthropic, PBC（N.D. Cal. 3:26-cv-17205）：Claude Desktop 裝置檢查機制隱私集體訴訟提起，尚未獲法院認定或集體認證**：已併入「訴訟案件對照」，機制細節見 [[topics/ai-agent-safety-product-vulns]]
 
 #### 2026-12-30
 - **[商業風險] Osano／Arlo Gilbert（Hacker News 725 分）：澳洲新創 Little Mochi Scrubs 升級 Claude Team 方案後遭無預警凍結整個帳戶，申訴當天即被以「最終決定」駁回且未附理由，帶動 #declaude 標籤擴散**：詳見「商業風險細節」新增說明，現況見「還沒過去的風險」帳號停權列（Hacker News）

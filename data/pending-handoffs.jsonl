@@ -529,3 +529,6 @@
 {"id": "H-4d1b13", "closed": "2026-12-29", "status": "done", "by": "功能", "result": "查核 entities/claude-code、-features、-known-issues、-releases 全文，均無「裝置檢查」機制舊敘述需同步；官方文章建議更新至最新版本但未附版號，不符 releases 表收錄門檻；事件完整敘事已住在 topics/ai-agent-safety-product-vulns，功能面無需更新"}
 {"id": "H-87ac42", "opened": "2026-12-31", "from": "安全政策", "to": "商業", "page": "topics/anthropic-business-risks", "note": "Boswell v. Anthropic 隱私集體訴訟（N.D. Cal. 3:26-cv-17205）具財務與法律風險意涵，建議評估併入 market-signals-legal／anthropic-business-risks", "status": "open"}
 {"id": "H-67191e", "opened": "2026-12-31", "from": "社群", "to": "功能", "page": "topics/official-community-gap", "note": "評估產品化矩陣新增列（本輪 4 則新 patterns 節點：erkamyaman/rust-anything、Realdetector MCP、onehumanbeing/esp32-iphone-agent、mishafyi/OpenDesign-MCP）", "status": "open"}
+{"id": "H-67191e", "closed": "2027-01-01", "status": "done", "by": "功能", "result": "功能記者 2027-01-01 ingest 回報已處理"}
+{"id": "H-87ac42", "closed": "2027-01-01", "status": "done", "by": "商業", "result": "Boswell v. Anthropic 隱私集體訴訟"}
+{"id": "H-eaa345", "opened": "2027-01-01", "from": "社群", "to": "功能", "page": "topics/official-community-gap", "note": "patterns 子頁新增 2 節點（mirabase、vibe-aso），請評估 official-community-gap.md 產品化矩陣是否新增列", "status": "open"}

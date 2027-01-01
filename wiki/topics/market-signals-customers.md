@@ -31,18 +31,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-08-26
-**最後更新：** 2026-12-31
-**最後新聞更新：** 2026-12-31
+**最後更新：** 2027-01-01
+**最後新聞更新：** 2027-01-01
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：定價改版、企業採用等 16 條線 25 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新判讀**（2026-12-31）
-> - **NYT 獨家：SpaceX 疑似蒸餾訓練 Grok，Anthropic 中止存取後雙方稱已解決**：同時首度曝光 Tesla 與 Anthropic 的長期合作關係，無金額。
+> **最新動態**（2027-01-01）
+> - **SpaceX 推出 Grok 5 beta，Musk 稱贏過 Opus 5.6**：無 benchmark 佐證；獨立測試稱未全面領先但更快更便宜。
+> - **三款低成本模型疊加執行時層，28 項任務通過率贏 Opus 5.5 20 個百分點**：模型與工具名稱未附，成本壓至一美元以下。
 >
-> 前一輪（2026-12-30）：
-> - **osano.ai：具名新創 Claude Team 帳戶遭無預警凍結，申訴被拒，帶動 #declaude**：單一部落格與 HN 725 分討論，Anthropic 未回應、未見其他媒體獨立查證。
+> 前一輪（2026-12-31）：
+> - **NYT 獨家：SpaceX 疑似蒸餾訓練 Grok，Anthropic 中止存取後雙方稱已解決**：同時首度曝光 Tesla 與 Anthropic 的長期合作關係，無金額。
 
 ---
 
@@ -63,6 +64,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 
 ## 近期判讀
+
+- 2027-01-01｜線：Tesla／SpaceX 蒸餾爭議｜SpaceX 推出 Grok 5 beta，Musk 稱其工程測試贏過 Opus 5.6，未附 benchmark 佐證；同日 Nacionale 獨立測試稱 Grok 5 未全面領先 Claude 與 GPT，但更快更便宜。事實見 [[topics/competitor-landscape]]。
+- 2027-01-01｜線：競品定價對標｜Hacker News：三款低成本模型疊加輕量執行時層後，28 項程式任務通過率贏 Opus 5.5 20 個百分點，成本壓至一美元以下；模型與執行時層名稱未附。事實見 [[topics/competitor-landscape]]。
 
 ### 💰 NYT 獨家：SpaceX 疑似蒸餾訓練 Grok，Anthropic 中止存取後雙方稱已解決（2026-12-31）
 
