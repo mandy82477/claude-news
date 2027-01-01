@@ -256,21 +256,6 @@
   "preview": "一則衝上 589 分的 HN 討論警告：如果你的專案或技能曾經過 Opus 5.6 處理，建議改用別的供應商重新檢查一次；原帖援引訓練資料污染可能外溢成程式行為的研究，擔心模型在使用者沒注意的情況下留下不良修改，留言區也有人質疑沒人逐行覆核 agent 寫出的程式碼。常把 Claude Code 交給 Opus 5.6",
   "sedimentedToday": [
     {
-      "id": "pricing-incidents",
-      "name": "Anthropic 計費事故：誤扣、額度異常與帳號停用",
-      "pageType": "entity"
-    },
-    {
-      "id": "pricing",
-      "name": "Anthropic 訂閱方案與計費政策",
-      "pageType": "entity"
-    },
-    {
-      "id": "community-skills",
-      "name": "社群做法：Skills 怎麼寫",
-      "pageType": "topic"
-    },
-    {
       "id": "recursive-self-improvement",
       "name": "AI 遞歸自我改進與全球暫停呼籲",
       "pageType": "topic"
