@@ -11383,3 +11383,4 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - market 判讀：本日無新開判讀（週配額已滿），5 則消息併入既有線「各線後續」；買得到的標的覆寫 1 列（ANT 催化劑更新），接下來要盯的事件刪 1 列（RAISE Act 已生效，非新事實移出）、改寫 1 列（01-05 解禁具體日期補上）。
 - 轉知帳本：結案 H-67191e（功能，official-community-gap 評估為不新增列）、H-87ac42（商業，Boswell 訴訟已併入 anthropic-business-risks）；新開 H-eaa345（社群→功能：mirabase／vibe-aso 是否補進 official-community-gap 產品化矩陣，待下輪功能記者處理）。
 - 本機承接：`src/news_aggregator/sources/` 的「Claude API Release Notes」來源持續回報正常卻 0 則（今日已連續 143 天），「Official Skills」來源連續 132 天 0 則——沿用 2026-12-31 已記錄的本機承接事項，狀態未變，待下次本機 session 人工對一次上游目錄。
+- 讀者版日報漏收判定：`build_reader_digest.py` WARN「📌 聚焦第 2 條（RAISE Act）既不在歸因帳本也未出現在今日更新頁」——非記者疏漏，安全政策與商業兩記者已分別判定該事實已記錄於 topics/market-signals-legal（2026-11-25），今日生效僅預定日期屆至、非新資訊，依「每個事實只有一個家」不重複寫入，故本輪無任何頁面需要承接此則歸因；讀者版與 wiki 收錄門檻在此有已知落差，不要求回頭補寫。
