@@ -2303,3 +2303,5 @@ REPAIRED: 補跑 devpractice_diff.py mark 並 commit data/devpractice_state.json
 [週六 2027/01/02 13:16:51.00] === Pipeline complete (agent) ===
 [週六 2027/01/02 13:16:51.00] NOTE: push 了兩次（98594f8 web 建置、df3326c frontmatter／publisher 衍生重算）——後者是主編遺漏：gen_wiki_frontmatter.py／enrich_attribution_publisher.py 在 build_web.py 之前跑完，但 Step 5 commit 時只 git add 了 web_reader/，漏帶這兩支腳本改到的 wiki/ 與 data/source_attribution.jsonl，push 後才發現工作樹未乾淨並補 commit＋補推。兩次 push 間隔約 1 分鐘、web_reader/ 內容未變，未造成部署搶佔；下次收尾 commit 清單應明確納入這兩支衍生重算腳本的輸出。
 [cloud daily-news-pipeline-cloud STARTED 2027-01-02T17:07:55Z]
+[週六 2027/01/02 17:08:09.00] === Agent pipeline start (2027-01-02) ===
+[週六 2027/01/02 17:08:09.00] ABORTED - Step 0b 冪等閘: digest already exists (news/2027-01-02.md)
