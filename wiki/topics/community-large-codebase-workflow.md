@@ -3,15 +3,15 @@ page: "topics/community-large-codebase-workflow"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-26"
-last_news_update: "2026-12-23"
+last_updated: "2027-01-02"
+last_news_update: "2027-01-02"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 8
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 8
+days_since_news_subtree: 0
 inbound_links: 55
 attribution_count: 2
 attribution_last: "2026-08-05"

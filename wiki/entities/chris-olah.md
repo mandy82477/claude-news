@@ -4,21 +4,21 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-19"
+last_updated: "2027-01-02"
 last_news_update: "2026-10-10"
 status_main: "active"
-days_since_news: 82
+days_since_news: 84
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 82
+days_since_news_subtree: 84
 inbound_links: 7
 attribution_count: 3
 attribution_last: "2026-10-10"
 top_source: "hacker-news"
 pending_count: 2
 pending_overdue: 0
-pending_next_review: "2027-01-02"
+pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null
 signal: "休眠"

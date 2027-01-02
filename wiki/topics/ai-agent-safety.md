@@ -3,15 +3,15 @@ page: "topics/ai-agent-safety"
 kind: "topic"
 status: "ongoing"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-31"
-last_news_update: "2026-12-23"
+last_updated: "2027-01-02"
+last_news_update: "2027-01-02"
 status_main: "ongoing"
-days_since_news: 8
+days_since_news: 0
 parent: null
 children: "['topics/ai-agent-safety-archive', 'topics/ai-agent-safety-cyber', 'topics/ai-agent-safety-injection-defense', 'topics/ai-agent-safety-product-vulns', 'topics/ai-agent-safety-prompt-injection', 'topics/ai-eval-boundary-incidents']"
 page_role: "hub"
 days_since_news_subtree: 0
-inbound_links: 150
+inbound_links: 149
 attribution_count: 324
 attribution_last: "2026-12-23"
 top_source: "google-news"

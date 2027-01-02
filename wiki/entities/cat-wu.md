@@ -4,14 +4,14 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-11-27"
 status_main: "active"
-days_since_news: 34
+days_since_news: 36
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 34
+days_since_news_subtree: 36
 inbound_links: 15
 attribution_count: 7
 attribution_last: "2026-11-27"

@@ -4,21 +4,21 @@ kind: "topic"
 type: "event"
 status: "resolved（封存頁）"
 domain: "💼 商業"
-last_updated: "2026-12-31"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-07"
 status_main: "resolved"
-days_since_news: 24
+days_since_news: 26
 parent: "topics/market-signals"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 24
+days_since_news_subtree: 26
 inbound_links: 6
 attribution_count: 0
 attribution_last: null
 top_source: null
 pending_count: 3
 pending_overdue: 0
-pending_next_review: "2027-01-02"
+pending_next_review: "2027-01-23"
 pending_signalled: 0
 staleness_exempt: null
 signal: "休眠"

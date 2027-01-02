@@ -8,12 +8,12 @@ last_updated: "2026-12-20"
 last_news_update: "2026-12-20"
 status_main: "正式發布"
 matrix_role: "功能"
-days_since_news: 11
+days_since_news: 13
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 11
-inbound_links: 14
+days_since_news_subtree: 13
+inbound_links: 16
 attribution_count: 4
 attribution_last: "2026-12-20"
 top_source: "anthropic-official"

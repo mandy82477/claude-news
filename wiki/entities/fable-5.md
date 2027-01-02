@@ -4,20 +4,20 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-16"
 status_main: "active"
-days_since_news: 15
+days_since_news: 17
 parent: null
 children: "['entities/fable-5-archive']"
 page_role: "hub"
-days_since_news_subtree: 15
+days_since_news_subtree: 17
 inbound_links: 86
 attribution_count: 83
 attribution_last: "2026-12-16"
 top_source: "google-news"
 pending_count: 3
-pending_overdue: 1
+pending_overdue: 0
 pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null

@@ -8,11 +8,11 @@ last_updated: "2026-12-26"
 last_news_update: "2026-11-16"
 status_main: "beta"
 matrix_role: "功能"
-days_since_news: 45
+days_since_news: 47
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 45
+days_since_news_subtree: 47
 inbound_links: 6
 attribution_count: 1
 attribution_last: "2026-11-16"

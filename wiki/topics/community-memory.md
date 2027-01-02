@@ -3,17 +3,17 @@ page: "topics/community-memory"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-29"
-last_news_update: "2026-12-29"
+last_updated: "2027-01-02"
+last_news_update: "2027-01-01"
 status_main: "ongoing"
-days_since_news: 2
+days_since_news: 1
 parent: "topics/community-tech-patterns"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 2
-inbound_links: 10
-attribution_count: 24
-attribution_last: "2026-12-29"
+days_since_news_subtree: 1
+inbound_links: 11
+attribution_count: 25
+attribution_last: "2027-01-01"
 top_source: "github"
 pending_count: 0
 pending_overdue: 0

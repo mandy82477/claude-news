@@ -3,14 +3,14 @@ page: "topics/safety-china-trust-dispute"
 kind: "topic"
 status: "resolved（已結案停更：後門敘事自 07-10 雙方正面否認後無新進展；之後的中國事件記在政府政策頁）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-12"
+last_updated: "2027-01-02"
 last_news_update: "2026-07-11"
 status_main: "resolved"
-days_since_news: 173
+days_since_news: 175
 parent: null
 children: "['topics/safety-china-trust-dispute-archive']"
 page_role: "hub"
-days_since_news_subtree: 173
+days_since_news_subtree: 175
 inbound_links: 17
 attribution_count: 0
 attribution_last: null

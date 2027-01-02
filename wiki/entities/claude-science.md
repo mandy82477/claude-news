@@ -8,12 +8,12 @@ last_updated: "2026-12-26"
 last_news_update: "2026-12-04"
 status_main: "beta"
 matrix_role: "專用版"
-days_since_news: 27
+days_since_news: 29
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 27
-inbound_links: 10
+days_since_news_subtree: 29
+inbound_links: 9
 attribution_count: 24
 attribution_last: "2026-12-04"
 top_source: "google-news"

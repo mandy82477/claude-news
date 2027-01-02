@@ -3,16 +3,16 @@ page: "topics/community-tech-tools"
 kind: "topic"
 status: "ongoing"
 domain: "🌐 社群"
-last_updated: "2026-12-27"
-last_news_update: "2026-12-26"
+last_updated: "2027-01-02"
+last_news_update: "2027-01-02"
 update_freq: "🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 5
-inbound_links: 69
+days_since_news_subtree: 0
+inbound_links: 70
 attribution_count: 21
 attribution_last: "2026-11-19"
 top_source: "github"

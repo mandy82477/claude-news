@@ -1,17 +1,17 @@
 ---
 page: "topics/enterprise-tool-tracker"
 kind: "topic"
-status: "ongoing"
+status: "monitoring"
 domain: "💼 商業"
-last_updated: "2026-12-25"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-18"
-status_main: "ongoing"
-days_since_news: 13
+status_main: "monitoring"
+days_since_news: 15
 parent: null
 children: "['topics/enterprise-tool-tracker-archive']"
 page_role: "hub"
-days_since_news_subtree: 13
-inbound_links: 58
+days_since_news_subtree: 15
+inbound_links: 59
 attribution_count: 58
 attribution_last: "2026-12-18"
 top_source: "google-news"

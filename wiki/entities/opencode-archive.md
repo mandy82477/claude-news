@@ -6,11 +6,11 @@ domain: "💼 商業"
 last_updated: "2026-09-20"
 last_news_update: "2026-05-22"
 status_main: "resolved"
-days_since_news: 223
+days_since_news: 225
 parent: "entities/opencode"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 223
+days_since_news_subtree: 225
 inbound_links: 0
 attribution_count: 0
 attribution_last: null

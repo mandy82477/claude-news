@@ -4,14 +4,14 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-16"
 status_main: "active"
-days_since_news: 15
+days_since_news: 17
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 15
+days_since_news_subtree: 17
 inbound_links: 16
 attribution_count: 14
 attribution_last: "2026-10-09"

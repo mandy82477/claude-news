@@ -3,20 +3,20 @@ page: "topics/rsi-company-disclosures"
 kind: "topic"
 status: "ongoing（11-10 修訂版招股說明書稱已判定跨過 RSP 門檻）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 9
+days_since_news: 11
 parent: "topics/recursive-self-improvement"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 9
+days_since_news_subtree: 11
 inbound_links: 21
 attribution_count: 28
 attribution_last: "2026-12-22"
 top_source: "google-news"
-pending_count: 5
-pending_overdue: 2
+pending_count: 3
+pending_overdue: 0
 pending_next_review: "2027-01-05"
 pending_signalled: 0
 staleness_exempt: null

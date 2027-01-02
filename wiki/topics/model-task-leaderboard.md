@@ -3,18 +3,18 @@ page: "topics/model-task-leaderboard"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-27"
-last_news_update: "2026-12-26"
+last_updated: "2027-01-02"
+last_news_update: "2027-01-01"
 update_freq: "🗓️ 週更（每週抓取一次外部榜單快照；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 1
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 5
+days_since_news_subtree: 1
 inbound_links: 30
-attribution_count: 1
-attribution_last: "2026-12-26"
+attribution_count: 2
+attribution_last: "2027-01-01"
 top_source: "hacker-news"
 pending_count: 1
 pending_overdue: 0

@@ -7,11 +7,11 @@ domain: "🛠️ 工具/功能"
 last_updated: "2026-12-28"
 last_news_update: "2026-12-28"
 status_main: "active"
-days_since_news: 3
+days_since_news: 5
 parent: "entities/claude-code"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 3
+days_since_news_subtree: 5
 inbound_links: 16
 attribution_count: 79
 attribution_last: "2026-12-28"

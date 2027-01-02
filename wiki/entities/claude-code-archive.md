@@ -3,21 +3,21 @@ page: "entities/claude-code-archive"
 kind: "entity"
 status: "resolved（封存頁）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-31"
+last_updated: "2027-01-02"
 last_news_update: "2026-04-30"
 status_main: "resolved"
-days_since_news: 245
+days_since_news: 247
 parent: "entities/claude-code"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 245
+days_since_news_subtree: 247
 inbound_links: 12
 attribution_count: 0
 attribution_last: null
 top_source: null
-pending_count: 1
+pending_count: 2
 pending_overdue: 0
-pending_next_review: "2027-01-22"
+pending_next_review: "2027-01-16"
 pending_signalled: 0
 staleness_exempt: null
 signal: "休眠"

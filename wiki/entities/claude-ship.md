@@ -4,15 +4,15 @@ kind: "entity"
 type: "feature"
 status: "beta（Code Review 正式版；PR Steward 與 Claude Approvals 公開測試版）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-23"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-23"
 status_main: "beta"
 matrix_role: "功能"
-days_since_news: 8
+days_since_news: 10
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 8
+days_since_news_subtree: 10
 inbound_links: 4
 attribution_count: 2
 attribution_last: "2026-12-23"

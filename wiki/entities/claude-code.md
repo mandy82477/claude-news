@@ -4,11 +4,11 @@ kind: "entity"
 type: "product"
 status: "active"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-31"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-31"
 status_main: "active"
 matrix_role: "產品"
-days_since_news: 0
+days_since_news: 2
 parent: null
 children: "['entities/claude-code-archive', 'entities/claude-code-features', 'entities/claude-code-known-issues', 'entities/claude-code-releases', 'entities/claude-mods']"
 page_role: "hub"
@@ -17,9 +17,9 @@ inbound_links: 126
 attribution_count: 882
 attribution_last: "2026-12-30"
 top_source: "github-issues"
-pending_count: 7
+pending_count: 5
 pending_overdue: 0
-pending_next_review: "2027-01-02"
+pending_next_review: "2027-01-09"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"

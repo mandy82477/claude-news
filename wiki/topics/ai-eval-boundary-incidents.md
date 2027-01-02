@@ -3,14 +3,14 @@ page: "topics/ai-eval-boundary-incidents"
 kind: "topic"
 status: "monitoring（2026-11-22 查證補充；2026-10-27 後無新評測越界事件，轉低頻觀察）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-11-22"
 status_main: "monitoring"
-days_since_news: 39
+days_since_news: 41
 parent: "topics/ai-agent-safety"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 39
+days_since_news_subtree: 41
 inbound_links: 20
 attribution_count: 3
 attribution_last: "2026-11-22"

@@ -3,8 +3,8 @@ page: "topics/market-signals"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-31"
-last_news_update: "2026-12-31"
+last_updated: "2027-01-02"
+last_news_update: "2027-01-02"
 status_main: "ongoing"
 days_since_news: 0
 parent: null

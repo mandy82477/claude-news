@@ -3,15 +3,15 @@ page: "topics/anthropic-partnerships-compute"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-31"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-31"
 status_main: "ongoing"
-days_since_news: 0
+days_since_news: 2
 parent: "topics/anthropic-business"
 children: "[]"
 page_role: "child"
-days_since_news_subtree: 0
-inbound_links: 38
+days_since_news_subtree: 2
+inbound_links: 37
 attribution_count: 71
 attribution_last: "2026-12-31"
 top_source: "google-news"

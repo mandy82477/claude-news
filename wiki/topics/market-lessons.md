@@ -3,15 +3,15 @@ page: "topics/market-lessons"
 kind: "topic"
 status: "ongoing"
 domain: "💼 商業"
-last_updated: "2026-12-26"
-last_news_update: "2026-12-26"
+last_updated: "2027-01-02"
+last_news_update: "2027-01-02"
 update_freq: "🗓️ 週更（每週從 [[topics/market-signals]] 的判讀與結算沉澱一次；更新日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 5
+days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 5
+days_since_news_subtree: 0
 inbound_links: 12
 attribution_count: 0
 attribution_last: null

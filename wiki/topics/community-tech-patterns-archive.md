@@ -3,15 +3,15 @@ page: "topics/community-tech-patterns-archive"
 kind: "topic"
 status: "resolved（封存頁）"
 domain: "🌐 社群"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-06-30"
 status_main: "resolved"
-days_since_news: 184
+days_since_news: 186
 parent: "topics/community-tech-patterns"
 children: "['topics/community-tech-timeline']"
 page_role: "archive"
-days_since_news_subtree: 184
-inbound_links: 48
+days_since_news_subtree: 186
+inbound_links: 56
 attribution_count: 0
 attribution_last: null
 top_source: null

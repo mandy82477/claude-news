@@ -3,14 +3,14 @@ page: "topics/anthropic-commitments"
 kind: "topic"
 status: "monitoring（最後新聞更新 2026-10-05，之後無新承諾事件；仍有 🔴／🟡 未兌現項，轉低頻觀察）"
 domain: "🏛️ 政策/安全"
-last_updated: "2026-10-31"
+last_updated: "2027-01-02"
 last_news_update: "2026-10-05"
 status_main: "monitoring"
-days_since_news: 87
+days_since_news: 89
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 87
+days_since_news_subtree: 89
 inbound_links: 13
 attribution_count: 2
 attribution_last: "2026-10-05"

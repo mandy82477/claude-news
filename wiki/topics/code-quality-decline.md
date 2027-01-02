@@ -3,14 +3,14 @@ page: "topics/code-quality-decline"
 kind: "topic"
 status: "ongoing（2026-04 那次官方已結案；06 月起的兩條線官方未回應；2026-12-07 新增 token 消耗異常訊號，回 ongoing）"
 domain: "🌐 社群"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 9
+days_since_news: 11
 parent: null
 children: "['topics/code-quality-decline-archive']"
 page_role: "hub"
-days_since_news_subtree: 9
+days_since_news_subtree: 11
 inbound_links: 52
 attribution_count: 60
 attribution_last: "2026-12-22"

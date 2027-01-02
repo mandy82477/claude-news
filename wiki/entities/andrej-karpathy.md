@@ -4,21 +4,21 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-23"
 status_main: "active"
-days_since_news: 8
+days_since_news: 10
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 8
+days_since_news_subtree: 10
 inbound_links: 4
 attribution_count: 4
 attribution_last: "2026-12-23"
 top_source: "google-news"
-pending_count: 4
+pending_count: 2
 pending_overdue: 0
-pending_next_review: "2027-01-02"
+pending_next_review: "2027-01-06"
 pending_signalled: 0
 staleness_exempt: null
 signal: "健康"

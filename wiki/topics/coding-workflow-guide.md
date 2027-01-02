@@ -3,16 +3,16 @@ page: "topics/coding-workflow-guide"
 kind: "topic"
 status: "ongoing"
 domain: "💻 開發實務"
-last_updated: "2026-12-26"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-11"
 update_freq: "🗓️ 週更（隨官方文件與社群策展更新；日期停留數天屬正常節奏）"
 status_main: "ongoing"
-days_since_news: 20
+days_since_news: 22
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 20
-inbound_links: 64
+days_since_news_subtree: 22
+inbound_links: 63
 attribution_count: 11
 attribution_last: "2026-12-11"
 top_source: "official-docs"
@@ -20,8 +20,8 @@ pending_count: 0
 pending_overdue: 0
 pending_next_review: null
 pending_signalled: 0
-staleness_exempt: null
-signal: "健康"
+staleness_exempt: "本頁是手冊，不是議題追蹤頁——流程段落每週依社群做法與官方使用指南改寫，這類改寫不動「最後新聞更新」（該欄只記事件流新聞）。所以「很久沒更新」的訊號是量測口徑造成，不是該寫沒寫。"
+signal: "🗓️ 非新聞驅動"
 generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 程式開發實戰手冊

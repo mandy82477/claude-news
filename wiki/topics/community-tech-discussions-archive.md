@@ -3,14 +3,14 @@ page: "topics/community-tech-discussions-archive"
 kind: "topic"
 status: "resolved（封存頁）"
 domain: "🌐 社群"
-last_updated: "2026-12-22"
+last_updated: "2027-01-02"
 last_news_update: "2026-06-30"
 status_main: "resolved"
-days_since_news: 184
+days_since_news: 186
 parent: "topics/community-tech-discussions"
 children: "[]"
 page_role: "archive"
-days_since_news_subtree: 184
+days_since_news_subtree: 186
 inbound_links: 1
 attribution_count: 0
 attribution_last: null

@@ -4,20 +4,20 @@ kind: "entity"
 type: "person"
 status: "active"
 domain: "👤 人物"
-last_updated: "2026-12-31"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-31"
 status_main: "active"
-days_since_news: 0
+days_since_news: 2
 parent: null
 children: "['entities/dario-amodei-archive']"
 page_role: "hub"
-days_since_news_subtree: 0
+days_since_news_subtree: 2
 inbound_links: 40
 attribution_count: 96
 attribution_last: "2026-12-31"
 top_source: "google-news"
 pending_count: 5
-pending_overdue: 2
+pending_overdue: 0
 pending_next_review: "2027-01-09"
 pending_signalled: 0
 staleness_exempt: null

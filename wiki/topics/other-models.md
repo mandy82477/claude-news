@@ -3,14 +3,14 @@ page: "topics/other-models"
 kind: "topic"
 status: "ongoing"
 domain: "🤖 模型"
-last_updated: "2026-12-27"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-22"
 status_main: "ongoing"
-days_since_news: 9
+days_since_news: 11
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 9
+days_since_news_subtree: 11
 inbound_links: 4
 attribution_count: 0
 attribution_last: null

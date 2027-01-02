@@ -4,15 +4,15 @@ kind: "entity"
 type: "feature"
 status: "active（2026-10-08 起脫離 beta，所有方案含 Free 可用；2026-10-23 官方查證）"
 domain: "🛠️ 工具/功能"
-last_updated: "2026-12-18"
+last_updated: "2027-01-02"
 last_news_update: "2026-12-18"
 status_main: "active"
 matrix_role: "功能"
-days_since_news: 13
+days_since_news: 15
 parent: null
 children: "[]"
 page_role: "root"
-days_since_news_subtree: 13
+days_since_news_subtree: 15
 inbound_links: 6
 attribution_count: 5
 attribution_last: "2026-12-18"

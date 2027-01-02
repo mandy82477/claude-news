@@ -4,17 +4,17 @@ kind: "entity"
 type: "model"
 status: "active"
 domain: "🤖 模型"
-last_updated: "2026-12-31"
-last_news_update: "2026-12-31"
+last_updated: "2027-01-02"
+last_news_update: "2027-01-02"
 status_main: "active"
 days_since_news: 0
 parent: null
 children: "[]"
 page_role: "root"
 days_since_news_subtree: 0
-inbound_links: 47
-attribution_count: 15
-attribution_last: "2026-12-31"
+inbound_links: 48
+attribution_count: 16
+attribution_last: "2027-01-01"
 top_source: "hacker-news"
 pending_count: 0
 pending_overdue: 0
