@@ -393,18 +393,8 @@
   "preview": "The Hacker News、Reuters 等同日報導 Anthropic 證實，用戶對話標題外流給詐欺防範廠商 Sift 的時間長達 2.5 年；Anthropic 官方帳號公開表示「我們沒達到那個標準」，Reuters 並報導官方宣布將稽核資料處理與供應商關係。持續關注裝置檢查與資料外洩爭議範圍的人，這是 Si",
   "sedimentedToday": [
     {
-      "id": "claude-code-known-issues",
-      "name": "Claude Code 已知問題：哪裡壞、修了沒、怎麼繞",
-      "pageType": "entity"
-    },
-    {
       "id": "opus-5-5",
       "name": "Claude Opus 5.5",
-      "pageType": "entity"
-    },
-    {
-      "id": "opus-5-6",
-      "name": "Claude Opus 5.6",
       "pageType": "entity"
     },
     {
@@ -416,11 +406,6 @@
       "id": "pricing",
       "name": "Anthropic 訂閱方案與計費政策",
       "pageType": "entity"
-    },
-    {
-      "id": "ai-agent-safety-product-vulns",
-      "name": "Claude Code／MCP 的漏洞、誤操作與帳號安全",
-      "pageType": "topic"
     },
     {
       "id": "anthropic-business-risks",
@@ -438,38 +423,13 @@
       "pageType": "topic"
     },
     {
-      "id": "community-tech-discussions",
-      "name": "社群技術討論趨勢",
-      "pageType": "topic"
-    },
-    {
       "id": "market-signals-customers",
       "name": "定價、通路與客戶這則怎麼判",
       "pageType": "topic"
     },
     {
-      "id": "market-signals-ipo",
-      "name": "IPO 與財務揭露這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals-legal",
-      "name": "官司、監管與政府這則怎麼判",
-      "pageType": "topic"
-    },
-    {
-      "id": "market-signals",
-      "name": "投資訊號判讀",
-      "pageType": "topic"
-    },
-    {
       "id": "model-task-leaderboard",
       "name": "每個工作，現在哪個模型最強（跨家排行榜）",
-      "pageType": "topic"
-    },
-    {
-      "id": "skill-interest-watch",
-      "name": "社群工具規模榜",
       "pageType": "topic"
     }
   ],

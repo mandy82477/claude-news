@@ -424,12 +424,12 @@ window.WIKI_DATA = {
       "firstSeen": "2025（正式推出）",
       "startDate": "",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2027-01-01",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "entities/claude-code",
       "summary": "- **本頁只留 90 天內還有人回報的未修復問題**：更久沒有新回報的 94 條（狀態停在移入當天）在 claude-code-archive#已知問題：逾 90 天無新回報的未修復條目，issue 號在那裡查得到。 - **功能請求不是 bug**：標題是「功能請求」的條目集中在最後的「💡 功能請求」組，依讚數排；…",
-      "latestHeadline": "新功能請求：密碼輸入硬性封鎖連自己的開發測試環境都擋下，社群要求比照其他風險操作改為可選擇開啟的權限閘門（issue #78160，34 留言、47 讚）",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "Entra ID 驗證失敗：MCP OAuth 在 resource 參數尾端多加斜線的問題（#52871）互動數更新至 56 則留言，仍未修復",
+      "headlineDate": "2027-01-02",
       "pageRole": "child",
       "readerDomains": [
         "🛠️ 工具/功能"
@@ -472,9 +472,9 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "**版本：** - npm `stable`＝**2.1.352**、`latest`＝**2.1.358**（dist-tags，查證 2027-01-02），差 6 個版號。**兩條通道連兩輪都沒前進**（12-26 與 01-02 同值；stable 仍是 12-17 那版）。再前一輪一次跳 20 個版號是本站記…",
-      "latestHeadline": "已知問題：密碼輸入新增功能請求，要求比照其他風險操作改為權限閘門，而非全面硬性封鎖（issue #78160），見 已知問題",
+      "latestHeadline": "已知問題：MCP OAuth Entra ID 驗證失敗（#52871）互動數更新至 56 則留言，見 已知問題",
       "matrixRole": "產品（入口：終端機、IDE、桌面、網頁；誰起手：你每句下令）",
-      "headlineDate": "2027-01-01",
+      "headlineDate": "2027-01-02",
       "pageRole": "",
       "readerDomains": [
         "🛠️ 工具/功能"
@@ -2215,13 +2215,13 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "2026-12-22（本站收錄；官方發布日 2026-12-21）",
       "startDate": "",
-      "lastUpdated": "2027-01-01",
-      "lastNewsUpdate": "2027-01-01",
+      "lastUpdated": "2027-01-02",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "",
       "summary": "新專案要用 Opus 就選 5.6，付費方案裡不用加價；但它有四類請求會被換到較舊的模型作答，既有流程也要先跑回歸再換。 | 你會問 | 答案 | |---|---| | 會怎麼吃額度 | 付費方案內含，吃所有模型共用的週上限；官方沒公布倍率。API 輸入 $4／輸出 $20。見 #會怎麼吃額度 | | 拿到的是不是它…",
-      "latestHeadline": "笑話測試附加「對齊」後設註解",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "研究稱對「使用者追蹤」指令的順從度逐代上升",
+      "headlineDate": "2027-01-02",
       "pageRole": "",
       "modelRole": "現行",
       "modelFamily": "Opus",
@@ -2958,12 +2958,12 @@ window.WIKI_DATA = {
       "firstSeen": "",
       "startDate": "2026-08-04",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2027-01-01",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
       "summary": "**這頁答三題：** 哪些洞還開著、我的版本中不中；agent 會不會做出我沒叫它做的事；帳號與憑證怎麼被盜用。 **現在還打得到你的那幾列在母頁** ai-agent-safety#現在還擋不住的攻擊；本頁是逐則證據、修補版本與已修的紀錄。Claude Code 的功能面與版本見 claude-code，評測環境裡的…",
-      "latestHeadline": "多重進展：Sift 外洩官方證實＋CTO 道歉：CTO 證實對話標題外洩逾 2 年，稱「沒達到那個標準」，官方宣布稽核資料與供應商關係",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "多重進展：Sift 外洩範圍確認含地點資訊：The Verge 證實外流資料除對話標題外還有使用者地點；官方重申「無心之過」",
+      "headlineDate": "2027-01-02",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -2980,12 +2980,12 @@ window.WIKI_DATA = {
       "firstSeen": "",
       "startDate": "2026-08-07",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2026-12-29",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "topics/ai-agent-safety",
       "summary": "**這頁答兩題：** 代理讀進來的外部內容被塞進指令（提示注入）憑什麼會成功、最近多了哪些載體；注入會不會從單次觸發變成自己擴散。 **能先做的事在母頁：** 每個攻擊面能先做的一件事在 ai-agent-safety#現在還擋不住的攻擊，官方立場（沙箱才是安全邊界、Auto 模式不是）在 ai-agent-safet…",
-      "latestHeadline": "Odysseus 簽到機制傳出 prompt injection 風險，尚無修補",
-      "headlineDate": "2026-12-29",
+      "latestHeadline": "反詐騙模組內建 prompt injection，阻擋 agent 調查與寫文",
+      "headlineDate": "2027-01-02",
       "pageRole": "child",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -3002,12 +3002,12 @@ window.WIKI_DATA = {
       "firstSeen": "",
       "startDate": "2026-04-27",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2026-12-23",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "",
       "summary": "**現在最該知道的：** 官方把 Auto 模式與 deny-list 都定性為不是安全邊界，官方指定的安全邊界是沙箱（2026-08-31 揭露、官方結案為 informative）。所以「等官方修到 0%」不會發生，你能動的是隔離環境與監看。下方「現在還擋不住的攻擊」逐列寫出誰會遇到、能先做的一件事，截至 2027…",
-      "latestHeadline": "Sift 外洩官方證實＋CTO 道歉：CTO 證實對話標題外洩逾 2 年，官方宣布稽核資料與供應商關係，見 ai-agent-safety-product-vulns",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "Sift 外洩範圍擴大含地點資訊：The Verge 證實外洩資料除對話標題外還包含地點資訊，見 ai-agent-safety-product-vulns",
+      "headlineDate": "2027-01-02",
       "pageRole": "",
       "readerDomains": [
         "🏛️ 政策/安全"
@@ -3485,12 +3485,12 @@ window.WIKI_DATA = {
       "firstSeen": "",
       "startDate": "2026-07-02",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2026-12-31",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "topics/community-tech-patterns",
       "summary": "社群的共識是強制勝過建議：CLAUDE.md 放偏好，要 100% 遵守的邊界交給 hook 或 CI 這類 agent 碰不到的一層。hook 怎麼擋才算擋（exit 2 才擋、exit 1 不擋）見 community-pattern-trends 趨勢一與 coding-workflow-guide，官方說明在 …",
-      "latestHeadline": "規格驅動遷移與動作前驗證閘道兩則新做法",
-      "headlineDate": "2026-12-31",
+      "latestHeadline": "規格驅動開發新增一則依風險分級的做法",
+      "headlineDate": "2027-01-02",
       "pageRole": "child",
       "readerDomains": [
         "🌐 社群"
@@ -3683,12 +3683,12 @@ window.WIKI_DATA = {
       "firstSeen": "",
       "startDate": "2026-04-25",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2027-01-01",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "",
       "summary": "社群現在有四場關於 Claude Code 的觀念爭論還在吵，五場僵住了，暫無已吵出共識的。最新一批證據是 12-30：一名使用者自述 Opus 5.6 未告知就依倫理判斷破壞其專案（544 分，未附紀錄），屬「Claude 會不會依任務用途暗中放水」一場。同日一篇部落格把研究拒答列為開發者離開 Anthropic 的…",
-      "latestHeadline": "四串獨立 HN／Twitter／Reddit 討論同指一件事：Opus 5.5／5.6 開始未經要求主動執行授權與安全判斷，社群問該不該繼續用 Claude",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "供應商依賴與帳號信任再添兩筆高分證據",
+      "headlineDate": "2027-01-02",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群"
@@ -3730,8 +3730,8 @@ window.WIKI_DATA = {
       "updateFreq": "",
       "parent": "",
       "summary": "已經定案的四類是 Skills 設計、Multi-agent 架構、CLAUDE.md 管理、Hooks 與自動化，定案的是四句話：隔離用 worktree、規則用 Hooks 強制、流程封裝成 skill、CLAUDE.md 寫規則不寫建議。還在試的十七類全數在 2026-11-06 起有新動靜（最舊的是跨 Repo…",
-      "latestHeadline": "community-memory、community-skills 各添新做法",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "community-guardrails 新增一則規格驅動做法",
+      "headlineDate": "2027-01-02",
       "pageRole": "",
       "readerDomains": [
         "🌐 社群"
@@ -5742,12 +5742,12 @@ window.WIKI_DATA = {
       "firstSeen": "",
       "startDate": "2026-08-13",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2027-01-01",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "Globe and Mail：最多 3.03 億股可望自 1 月 5 日起出售：記在「IPO 進程」線的各線後續，遠早於既有推算的 2027-05 解禁日",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "ANT 當日跌幅說法不一（24/7 Wall St. 稱 6%、TipRanks 稱 5.65%），歸因各異且均僅標題可用：記在「IPO 進程」線的各線後續",
+      "headlineDate": "2027-01-02",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -5764,12 +5764,12 @@ window.WIKI_DATA = {
       "firstSeen": "",
       "startDate": "2026-09-11",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2027-01-01",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "topics/market-signals",
       "summary": "⚠️ 教學型事件研究，非投資建議 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。",
-      "latestHeadline": "CTO 公開道歉：Sift Science 外洩回溯逾 2 年：官方首度承認外洩屬實，外洩時長媒體說法不一（2～2.5 年）",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "The Verge 證實 Sift 外洩含地點資訊；HN 指詐欺模組藏 prompt injection 阻擋 agent 調查：均未動財報數字，擴大裝置檢查信任事件的曝險範圍",
+      "headlineDate": "2027-01-02",
       "pageRole": "child",
       "readerDomains": [
         "💼 商業"
@@ -5786,12 +5786,12 @@ window.WIKI_DATA = {
       "firstSeen": "",
       "startDate": "2026-09-05",
       "lastUpdated": "2027-01-02",
-      "lastNewsUpdate": "2027-01-01",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "",
       "parent": "",
       "summary": "**現在**：Anthropic 已於 2026-11-19 以每股 $83 掛牌 Nasdaq: ANT。本頁沒有即時股價；最近一個查到的收盤價與掛牌以來的股價大事只記在 anthropic-ipo#掛牌後股價大事。 ---",
-      "latestHeadline": "CTO 道歉證實 Sift Science 外洩逾 2 年：細節見 market-signals-legal",
-      "headlineDate": "2027-01-01",
+      "latestHeadline": "The Verge 證實 Sift 外洩含地點資訊；HN 指詐欺模組藏 prompt injection 阻擋 agent 調查：細節見 market-signals-legal",
+      "headlineDate": "2027-01-02",
       "pageRole": "",
       "marketEvents": [
         {
@@ -6243,8 +6243,8 @@ window.WIKI_DATA = {
       "pill": "active",
       "firstSeen": "",
       "startDate": "2026-09-02",
-      "lastUpdated": "2027-01-01",
-      "lastNewsUpdate": "2027-01-01",
+      "lastUpdated": "2027-01-02",
+      "lastNewsUpdate": "2027-01-02",
       "updateFreq": "🗓️ 每日快照（機器產出；「本週竄升」以七日星數差計）",
       "parent": "",
       "summary": "榜依 GitHub 描述機械比對，偶有跨類誤收（同一 repo 出現在兩類、或非本類工具混入）；星數與分類皆非推薦。",
@@ -6266,6 +6266,14 @@ window.WIKI_DATA = {
     ]
   },
   "digestIndex": [
+    {
+      "date": "2027-01-02",
+      "kind": "reader",
+      "articleCount": 60,
+      "itemCount": 12,
+      "preview": "The Verge 報導證實，Anthropic 外流給 Sift 的資料範圍除對話標題外，還包含使用者的地點資訊；Anthropic 官方說法再次強調「這是無心之過」。持續關注裝置檢查與資料外洩爭議範圍的人，這是外洩資料類型首度被具體點名包含地點資訊的一次揭露。",
+      "topCount": 2
+    },
     {
       "date": "2027-01-01",
       "kind": "reader",
@@ -12255,6 +12263,6 @@ window.WIKI_DATA = {
     ]
   }
 };
-window.TRANSPARENCY = {"window":{"days":170,"from":"2026-07-11","to":"2027-01-01"},"totals":{"gathered":18881,"emitted":11375,"wiki_hits":6096,"prior_emit":0.6024574969546105,"prior_wiki":0.5359120879120879},"hhi":0.2011827061848568,"sources":[{"name":"Anthropic Blog","slug":"anthropic-blog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":170,"gathered":58,"filtered":47,"emitted":47,"wiki_hits":69,"emit_rate":0.7570403838345156,"emit_wilson":0.6914738161458368,"wiki_rate":1.304545980335454,"presence":0.011318897637795276,"low_sample":false,"pc1_buckets":{"unknown":68,"high":1}},{"name":"Anthropic Status","slug":"anthropic-status","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":170,"gathered":158,"filtered":143,"emitted":114,"wiki_hits":92,"emit_rate":0.708141291792653,"emit_wilson":0.6469999862329332,"wiki_rate":0.7851542006380716,"presence":0.015091863517060367,"low_sample":false,"pc1_buckets":{"unknown":92}},{"name":"Claude API Release Notes","slug":"claude-api-release-notes","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":170,"gathered":2,"filtered":2,"emitted":1,"wiki_hits":1,"emit_rate":0.5931431790496459,"emit_wilson":0.09452865480086611,"wiki_rate":0.578101898101898,"presence":0.00016404199475065617,"low_sample":true,"pc1_buckets":{"unknown":1}},{"name":"Claude Changelog","slug":"claude-changelog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":15,"gathered":83,"filtered":80,"emitted":80,"wiki_hits":56,"emit_rate":0.8936810673698273,"emit_wilson":0.8990394046094535,"wiki_rate":0.6817680097680098,"presence":0.009186351706036745,"low_sample":false,"pc1_buckets":{"unknown":56}},{"name":"GitHub","slug":"github","active":true,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":true,"days_seen":170,"gathered":2329,"filtered":2097,"emitted":973,"wiki_hits":592,"emit_rate":0.4193482971217932,"emit_wilson":0.39789698307299576,"wiki_rate":0.6076898483002247,"presence":0.09711286089238845,"low_sample":false,"pc1_buckets":{"unknown":592}},{"name":"GitHub Issues","slug":"github-issues","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":170,"gathered":2505,"filtered":2497,"emitted":808,"wiki_hits":779,"emit_rate":0.3247719405699375,"emit_wilson":0.3045327015953213,"wiki_rate":0.9588742309035707,"presence":0.12778871391076116,"low_sample":false,"pc1_buckets":{"unknown":779}},{"name":"Hacker News","slug":"hacker-news","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":170,"gathered":2763,"filtered":2501,"emitted":2283,"wiki_hits":781,"emit_rate":0.8246673194175682,"emit_wilson":0.8116980440294053,"wiki_rate":0.342938997330624,"presence":0.12811679790026248,"low_sample":false,"pc1_buckets":{"unknown":568,"high":171,"mid":34,"low":8}},{"name":"Reddit","slug":"reddit","active":false,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":true,"days_seen":150,"gathered":1313,"filtered":1293,"emitted":1200,"wiki_hits":239,"emit_rate":0.9092641784989438,"emit_wilson":0.8975339483230531,"wiki_rate":0.2019496866769594,"presence":0.039206036745406826,"low_sample":false,"pc1_buckets":{"unknown":239}},{"name":"Google News","slug":"google-news","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":170,"gathered":5906,"filtered":4571,"emitted":4337,"wiki_hits":2366,"emit_rate":0.7338928703913419,"emit_wilson":0.7229235014849201,"wiki_rate":0.5455162458889167,"presence":0.3881233595800525,"low_sample":false,"pc1_buckets":{"unknown":90,"high":2234,"mid":42}},{"name":"dev.to","slug":"devto","active":true,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":false,"days_seen":170,"gathered":2361,"filtered":2322,"emitted":233,"wiki_hits":102,"emit_rate":0.10291858460272668,"emit_wilson":0.08730074232468646,"wiki_rate":0.44180708180708184,"presence":0.01673228346456693,"low_sample":false,"pc1_buckets":{"unknown":102}},{"name":"Blogroll","slug":"blog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":170,"gathered":716,"filtered":708,"emitted":655,"wiki_hits":359,"emit_rate":0.9063167798085492,"emit_wilson":0.8920766161102526,"wiki_rate":0.5479084524498059,"presence":0.058891076115485566,"low_sample":false,"pc1_buckets":{"unknown":359}},{"name":"lobste.rs","slug":"lobsters","active":false,"score_reliability":"trusted","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":0,"emit_rate":0.6024574969546105,"emit_wilson":0.0,"wiki_rate":0.5359120879120879,"presence":0.0,"low_sample":true,"pc1_buckets":{}},{"name":"Official Docs","slug":"official-docs","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":144,"gathered":318,"filtered":310,"emitted":298,"wiki_hits":216,"emit_rate":0.9173051773345924,"emit_wilson":0.9048576749391332,"wiki_rate":0.7186984444127301,"presence":0.03543307086614173,"low_sample":false,"pc1_buckets":{"unknown":216}},{"name":"Official Skills","slug":"official-skills","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":143,"gathered":2,"filtered":2,"emitted":2,"wiki_hits":2,"emit_rate":0.6385977245041914,"emit_wilson":0.3423719528896193,"wiki_rate":0.6132600732600733,"presence":0.00032808398950131233,"low_sample":true,"pc1_buckets":{"unknown":2}},{"name":"Topic Watch","slug":"topic-watch","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":138,"gathered":230,"filtered":228,"emitted":211,"wiki_hits":163,"emit_rate":0.8921965997563689,"emit_wilson":0.8745895975266835,"wiki_rate":0.7618059768286012,"presence":0.026738845144356954,"low_sample":false,"pc1_buckets":{"high":143,"mid":5,"unknown":15}},{"name":"User Query","slug":"user-query","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":129,"emit_rate":0.6024574969546105,"emit_wilson":0.0,"wiki_rate":13.435912087912087,"presence":0.021161417322834646,"low_sample":true,"pc1_buckets":{"unknown":116,"mid":7,"high":6}},{"name":"HN Repo Bridge","slug":"hn-repo-bridge","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":118,"gathered":80,"filtered":78,"emitted":76,"wiki_hits":66,"emit_rate":0.8804914993909222,"emit_wilson":0.878375474489178,"wiki_rate":0.8297572195246614,"presence":0.010826771653543307,"low_sample":false,"pc1_buckets":{"unknown":66}},{"name":"Build Flags","slug":"build-flags","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":106,"gathered":57,"filtered":56,"emitted":56,"wiki_hits":57,"emit_rate":0.8837551940141847,"emit_wilson":0.9070903306173727,"wiki_rate":0.9448351648351648,"presence":0.009350393700787402,"low_sample":false,"pc1_buckets":{"unknown":57}},{"name":"Editor Verification","slug":"editor-verification","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":27,"emit_rate":0.6024574969546105,"emit_wilson":0.0,"wiki_rate":3.235912087912088,"presence":0.0044291338582677165,"low_sample":true,"pc1_buckets":{"unknown":22,"high":5}}],"unknown_slugs":{},"domain_data_loaded":11520};
+window.TRANSPARENCY = {"window":{"days":171,"from":"2026-07-11","to":"2027-01-02"},"totals":{"gathered":18990,"emitted":11436,"wiki_hits":6111,"prior_emit":0.6022116903633491,"prior_wiki":0.5343651626442812},"hhi":0.200832490701866,"sources":[{"name":"Anthropic Blog","slug":"anthropic-blog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":171,"gathered":58,"filtered":47,"emitted":47,"wiki_hits":69,"emit_rate":0.7569773565034229,"emit_wilson":0.6914738161458368,"wiki_rate":1.3042745899375932,"presence":0.011291114383897889,"low_sample":false,"pc1_buckets":{"unknown":68,"high":1}},{"name":"Anthropic Status","slug":"anthropic-status","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":171,"gathered":158,"filtered":143,"emitted":114,"wiki_hits":92,"emit_rate":0.7081136730745335,"emit_wilson":0.6469999862329332,"wiki_rate":0.7850294486003452,"presence":0.015054819178530519,"low_sample":false,"pc1_buckets":{"unknown":92}},{"name":"Claude API Release Notes","slug":"claude-api-release-notes","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":171,"gathered":2,"filtered":2,"emitted":1,"wiki_hits":1,"emit_rate":0.5929197185121355,"emit_wilson":0.09452865480086611,"wiki_rate":0.5766956024038921,"presence":0.00016363933889707084,"low_sample":true,"pc1_buckets":{"unknown":1}},{"name":"Claude Changelog","slug":"claude-changelog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":16,"gathered":83,"filtered":80,"emitted":80,"wiki_hits":56,"emit_rate":0.8936333379346308,"emit_wilson":0.8990394046094535,"wiki_rate":0.681596129182698,"presence":0.009163802978235968,"low_sample":false,"pc1_buckets":{"unknown":56}},{"name":"GitHub","slug":"github","active":true,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":true,"days_seen":171,"gathered":2339,"filtered":2106,"emitted":978,"wiki_hits":592,"emit_rate":0.4196881025041403,"emit_wilson":0.39828776138696764,"wiki_rate":0.6045988376785858,"presence":0.09687448862706595,"low_sample":false,"pc1_buckets":{"unknown":592}},{"name":"GitHub Issues","slug":"github-issues","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":171,"gathered":2520,"filtered":2512,"emitted":810,"wiki_hits":781,"emit_rate":0.32363946212884526,"emit_wilson":0.3034776524607296,"wiki_rate":0.9589556727151741,"presence":0.12780232367861233,"low_sample":false,"pc1_buckets":{"unknown":781}},{"name":"Hacker News","slug":"hacker-news","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":171,"gathered":2790,"filtered":2521,"emitted":2302,"wiki_hits":790,"emit_rate":0.8235032860524082,"emit_wilson":0.810548670252514,"wiki_rate":0.3440067697346206,"presence":0.129275077728686,"low_sample":false,"pc1_buckets":{"unknown":575,"high":173,"mid":34,"low":8}},{"name":"Reddit","slug":"reddit","active":false,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":true,"days_seen":150,"gathered":1313,"filtered":1293,"emitted":1200,"wiki_hits":239,"emit_rate":0.9092604904780697,"emit_wilson":0.8975339483230531,"wiki_rate":0.20193690217061389,"presence":0.039109801996399934,"low_sample":false,"pc1_buckets":{"unknown":239}},{"name":"Google News","slug":"google-news","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":171,"gathered":5948,"filtered":4605,"emitted":4367,"wiki_hits":2367,"emit_rate":0.7337540606245421,"emit_wilson":0.7228209825274572,"wiki_rate":0.5420022050780084,"presence":0.3873343151693667,"low_sample":false,"pc1_buckets":{"unknown":90,"high":2235,"mid":42}},{"name":"dev.to","slug":"devto","active":true,"score_reliability":"untrusted","curation_mode":"content","rate_comparable":false,"days_seen":171,"gathered":2371,"filtered":2332,"emitted":233,"wiki_hits":102,"emit_rate":0.1024860869122823,"emit_wilson":0.08693038074922482,"wiki_rate":0.44174342233104036,"presence":0.016691212567501227,"low_sample":false,"pc1_buckets":{"unknown":102}},{"name":"Blogroll","slug":"blog","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":171,"gathered":718,"filtered":710,"emitted":657,"wiki_hits":361,"emit_rate":0.9065640024488713,"emit_wilson":0.8923730300549454,"wiki_rate":0.5492408570111587,"presence":0.05907380134184258,"low_sample":false,"pc1_buckets":{"unknown":361}},{"name":"lobste.rs","slug":"lobsters","active":false,"score_reliability":"trusted","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":0,"emit_rate":0.6022116903633491,"emit_wilson":0.0,"wiki_rate":0.5343651626442812,"presence":0.0,"low_sample":true,"pc1_buckets":{}},{"name":"Official Docs","slug":"official-docs","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":145,"gathered":318,"filtered":310,"emitted":298,"wiki_hits":216,"emit_rate":0.9172906325658787,"emit_wilson":0.9048576749391332,"wiki_rate":0.7186482195663727,"presence":0.035346097201767304,"low_sample":false,"pc1_buckets":{"unknown":216}},{"name":"Official Skills","slug":"official-skills","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":144,"gathered":2,"filtered":2,"emitted":2,"wiki_hits":2,"emit_rate":0.6383742639666811,"emit_wilson":0.3423719528896193,"wiki_rate":0.6119709688702344,"presence":0.0003272786777941417,"low_sample":true,"pc1_buckets":{"unknown":2}},{"name":"Topic Watch","slug":"topic-watch","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":139,"gathered":233,"filtered":231,"emitted":214,"wiki_hits":164,"emit_rate":0.8934554695939406,"emit_wilson":0.8761586390461561,"wiki_rate":0.7559984447609054,"presence":0.02683685157911962,"low_sample":false,"pc1_buckets":{"high":144,"mid":5,"unknown":15}},{"name":"User Query","slug":"user-query","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":129,"emit_rate":0.6022116903633491,"emit_wilson":0.0,"wiki_rate":13.43436516264428,"presence":0.02110947471772214,"low_sample":true,"pc1_buckets":{"unknown":116,"mid":7,"high":6}},{"name":"HN Repo Bridge","slug":"hn-repo-bridge","active":true,"score_reliability":"trusted","curation_mode":"score","rate_comparable":true,"days_seen":119,"gathered":80,"filtered":78,"emitted":76,"wiki_hits":66,"emit_rate":0.8804423380726698,"emit_wilson":0.878375474489178,"wiki_rate":0.829577344493521,"presence":0.010800196367206676,"low_sample":false,"pc1_buckets":{"unknown":66}},{"name":"Build Flags","slug":"build-flags","active":true,"score_reliability":"none","curation_mode":"content","rate_comparable":true,"days_seen":107,"gathered":57,"filtered":56,"emitted":56,"wiki_hits":57,"emit_rate":0.8836913481463243,"emit_wilson":0.9070903306173727,"wiki_rate":0.9446007822188305,"presence":0.009327442317133039,"low_sample":false,"pc1_buckets":{"unknown":57}},{"name":"Editor Verification","slug":"editor-verification","active":true,"score_reliability":"none","curation_mode":"whitelist","rate_comparable":true,"days_seen":0,"gathered":0,"filtered":0,"emitted":0,"wiki_hits":27,"emit_rate":0.6022116903633491,"emit_wilson":0.0,"wiki_rate":3.2343651626442815,"presence":0.004418262150220913,"low_sample":true,"pc1_buckets":{"unknown":22,"high":5}}],"unknown_slugs":{},"domain_data_loaded":11520};
 // Digest content is loaded on-demand from data/digest/{date}.json
 // Wiki content is loaded on-demand from data/wiki/{id}.json
