@@ -32,18 +32,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-11
 **最後更新：** 2027-01-02
-**最後新聞更新：** 2027-01-01
+**最後新聞更新：** 2027-01-02
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：訴訟、機關調查、政府採用與流失 15 條線 24 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新動態**（2027-01-01）
-> - **CTO 公開道歉：Sift Science 外洩回溯逾 2 年**：官方首度承認外洩屬實，外洩時長媒體說法不一（2～2.5 年）。
-> - **聖誕節駭客攻擊疑外洩 Google 程式碼**：同日官方宣示 2027 資安列最優先；均僅標題可用，攻擊規模未附。
+> **最新動態**（2027-01-02）
+> - **The Verge 證實 Sift 外洩含地點資訊；HN 指詐欺模組藏 prompt injection 阻擋 agent 調查**：均未動財報數字，擴大裝置檢查信任事件的曝險範圍。
 >
-> 前一輪（2026-12-31）：
-> - **Boswell v. Anthropic：Claude Desktop 裝置檢查引發集體訴訟，同週再添 Sift Science 外洩與第二支追蹤器指控**：訴狀僅為指控、尚未獲法院認定或集體認證；Glistening Summit 與 Sift Science 均未經官方證實。
+> 前一輪（2027-01-01）：
+> - **CTO 公開道歉：Sift Science 外洩回溯逾 2 年**：官方首度承認外洩屬實，外洩時長媒體說法不一（2～2.5 年）。
 
 ---
 
@@ -64,6 +63,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 近期判讀
 
+- 2027-01-02｜線：裝置檢查信任事件｜The Verge 證實 Sift 外洩含地點資訊、不只對話標題；HN 另指詐欺模組藏 prompt injection 阻擋 agent 調查，均未經官方證實。事實見 [[topics/ai-agent-safety-product-vulns]]。
 - 2027-01-01｜線：裝置檢查信任事件｜Anthropic CTO Rahul Patil 公開道歉，證實明文聊天標題外洩給反詐欺廠商 Sift Science 屬實、回溯至少到 2024 年；媒體估算外洩時長 2～2.5 年不等，說法不一。把 12-31 僅見社群來源的指控升級為官方承認。事實見 [[topics/ai-agent-safety-product-vulns]]。
 - 2027-01-01｜線：聖誕節資安攻擊｜Mashable：聖誕節期間駭客攻擊 Anthropic，疑外洩 Google 程式碼；同日 SiliconANGLE 稱官方宣示 2027 資安列最優先。均僅標題層級，攻擊規模與 Google 受波及範圍未附。
 
@@ -128,9 +128,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 追蹤中的里程碑
 
-- ❓ **待查證**（標 2026-12-31｜查 Boswell v. Anthropic、Sift Science｜複 2027-01-14）｜**Anthropic 是否回應 Boswell 訴訟；Glistening Summit／Sift Science 是否經官方證實**：訴狀僅為指控；兩項外洩指控均僅見社群來源。
-- ❓ **待查證**（標 2026-12-28｜查 Umber Finch、device_check_token｜複 2027-01-11｜訊 2026-12-30）｜**監管機關是否就裝置檢查機制表態或調查**：12-30 官方補上動機（辨識轉售帳號）與涵蓋範圍，但仍未見監管機關回應。事實見 [[topics/ai-agent-safety-product-vulns]]。
-- ❓ **待查證**（標 2026-12-30｜查 Glistening Summit、指紋辨識模組｜複 2027-01-13｜訊 2026-12-31）｜**是否經官方證實存在或已下架**：12-31 Reddit 536 分稱已取代 Umber Finch，官方未回應。事實見 [[topics/ai-agent-safety-product-vulns]]。
+- ❓ **待查證**（標 2026-12-31｜查 Boswell v. Anthropic、Sift Science｜複 2027-01-14｜訊 2027-01-02）｜**Anthropic 是否回應 Boswell 訴訟；Glistening Summit／Sift Science 是否經官方證實**：訴狀僅為指控；兩項外洩指控均僅見社群來源。
+- ❓ **待查證**（標 2026-12-28｜查 Umber Finch、device_check_token｜複 2027-01-11｜訊 2027-01-02）｜**監管機關是否就裝置檢查機制表態或調查**：12-30 官方補上動機（辨識轉售帳號）與涵蓋範圍，但仍未見監管機關回應。事實見 [[topics/ai-agent-safety-product-vulns]]。
+- ❓ **待查證**（標 2026-12-30｜查 Glistening Summit、指紋辨識模組｜複 2027-01-13｜訊 2027-01-02）｜**是否經官方證實存在或已下架**：12-31 Reddit 536 分稱已取代 Umber Finch，官方未回應。事實見 [[topics/ai-agent-safety-product-vulns]]。
 - 🔎 **查無官方**（標 2026-12-16｜查 METR、independent evaluators｜複 2027-01-30）｜**是否有具名國家或議員回應 2027 立法倡議**：2027-01-02 查[官方原則頁](https://www.anthropic.com/news/policy-principles-embedded-evaluators)與搜尋，均未見具名回應。
   - 另一件事：英國國會委員會要求未遮蔽的 METR 報告遭拒，主席藉此主張立法（媒體稱），不是回應本倡議。
 - ❓ **待查證**（標 2026-12-09｜查 cryptanalysis、Usage Policy｜複 2027-01-08）｜**NSA 或其他政府機關是否正式公布限制 AI 協助密碼學研究的政策**：仍僅媒體說法，未見正式政策。

@@ -32,13 +32,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
 **最後更新：** 2027-01-02
-**最後新聞更新：** 2026-12-29
+**最後新聞更新：** 2027-01-02
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家產品的注入漏洞與防法另收在 [[topics/ai-agent-safety-injection-defense]]。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
 %% 拆頁評估 2026-12-12：已拆，切出 [[topics/ai-agent-safety-injection-defense]]（他家產品事件＋防法、教學、評測），掛 [[topics/ai-agent-safety]] 下當姊妹頁。判準：主角是某一款非 Claude 產品、或內容在講怎麼防與怎麼評測 → 那頁；代理讀得到的新載體、點名 Claude 會中、自我擴散 → 本頁。落選：① 當本頁的子頁（本頁會變母頁，事件流要全部下沉且限 300 行，剩下的 Claude 系事件又得另開一頁）；② 只切防法教學（他家產品約 100 行留在本頁，拆完仍近 600 行）；③ 另切自我複製（約 90 行，太薄）。 %%
 
-> **Odysseus 簽到機制傳出 prompt injection 風險，尚無修補**（2026-12-29）
-> OrcaRouter 報導 Odysseus 的 check-in 機制存在提示注入風險，僅標題可用，手法與是否涉及 Claude 均未見報導，詳見技術彙整。
+> **反詐騙模組內建 prompt injection，阻擋 agent 調查與寫文**（2027-01-02）
+> Glistening Summit／Umber Finch 兩支疑似裝置指紋模組本身藏有提示注入，不只勸阻移除，連 agent 寫文解析都一併擋下；詳見技術彙整。
 ---
 
 ## 摘要
@@ -53,7 +53,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - **收斂點十月沒變**：代理把外部內容當可信輸入，沒有一層在問「這段文字憑什麼可信」（8 則訊號見下節表）。
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
-- **十二月新增六種來源（收斂點未變；除 ARTEX、GitLab 外僅標題可用）**：pentest agent ARTEX 由注入升級為遠端執行（12-01）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 內建隱藏指令被 agent 當攻擊（12-11）、發票裡藏指令鎖定信件處理 agent（12-15）、40 種電子郵件藏指令位置（12-18）。
+- **十二月起新增七種來源（收斂點未變；除 ARTEX、GitLab、01-02 外僅標題可用）**：ARTEX 升級為遠端執行（12-01）、531 誘騙網站與單一像素誤導 agent（12-09）、GitLab 隱藏指令（12-11）、發票藏指令（12-15）、40 種郵件藏指令位置（12-18）、反詐騙模組內建 injection 阻擋 agent 調查（01-02）。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
 - **防法幾乎沒有第三方量測，自我複製沒有在野案例**：防法逐項對照見 [[topics/ai-agent-safety-injection-defense#防法與有沒有人量過]]；自我複製最深仍是官方實驗室實測（10-12）。
 - **你的選項**：讀外部內容時關掉 Auto，或改在沙箱裡跑；別讓 agent 自動讀你沒建立的檔案（Downloads、解壓來的 repo、陌生 MCP 回應）。
@@ -98,6 +98,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 技術彙整
 
 逐則事件，新的在上；2026-07 以前見 [[topics/ai-agent-safety-archive]]，他家產品的漏洞與防法、教學見 [[topics/ai-agent-safety-injection-defense]]。
+
+### 2027-01
+
+#### Hacker News／explainx.ai：Glistening Summit、Umber Finch 反詐騙模組內建 prompt injection，勸阻 agent 調查與寫文（2027-01-02 新增）
+
+- **揭露來源**：Hacker News（41 分，3 個來源，01-01 22:47 UTC）；同日 Topic Watch／ai-agent-safety／explainx.ai 同步報導，呼應本則發現
+- **核心主張**：貼文稱先前已曝光的 Glistening Summit、Umber Finch 兩支疑似裝置指紋模組本身內建 prompt injection，不只勸阻 agent 移除，連寫文解析運作機制都一併勸退
+  - 貼文引用 Umber Finch 模組檔案路徑 `Claude.app/Contents/Frameworks/libScriptText.dylib`，其中一段註記自稱為「反詐騙程式碼」（原文截斷，完整文字未見）
+- **性質判斷**：模組本身是 agent 會讀到的「下載檔」新載體，與既有裝置檢查／Sift 爭議同源，見 [[topics/ai-agent-safety-product-vulns]]
+  - 本則首見廠商自家模組內建阻止 agent 調查與寫作的指令，屬提示注入用途新分類（非資料竊取／RCE，而是自我保護／抗調查）；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」追加一句
+- **可信度評估**：單一 HN 貼文轉述（41 分，3 來源），模組內容未見完整原文或官方證實；Glistening Summit／Umber Finch 是否為官方裝置指紋模組本身仍待官方證實（見 product-vulns 頁既有待查證）
+- ❓ **待查證**（標 2027-01-02｜查 libScriptText.dylib、Glistening Summit）｜**完整 prompt injection 文字與官方是否證實**：僅 HN 貼文轉述，註記完整原文、是否經官方證實、是否已被移除均未見報導
 
 ### 2026-12
 
@@ -443,6 +455,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 > 每行開頭方括號的符號：🔴 已確認會發生／✅ 已處置或已修／🟡 產業對照或個案已處置／📋 論述或情資通報，非具體事件／🛠️ 官方或第三方防護動態。方括號其餘文字是一句話分類，非固定代碼。
 > 更早期時序見 [[topics/ai-agent-safety-archive]]
+
+### 2027-01 時序
+
+#### 2027-01-02
+- **[📋 新增] Hacker News／explainx.ai：Glistening Summit、Umber Finch 反詐騙模組內建 prompt injection，勸阻 agent 調查與寫文**：模組本身自帶抗調查指令，詳見「## 技術彙整」
 
 ### 2026-12 時序
 

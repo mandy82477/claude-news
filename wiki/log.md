@@ -11575,3 +11575,23 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
   11. **多筆查證只讀到搜尋摘要**：sec.gov（424B4、Nscale S-1：分批解禁股數、承銷折扣 $5.5 億、Nvidia 認購約 $100 億、Microsoft／Anthropic 拆分額）、nist.gov、aph.gov.au、x.ai、api-docs.deepseek.com、metr.org、cbsnews.com、axios.com、securityboulevard.com、techcrunch.com、biggo.com 等在本環境 DNS 解析失敗或 403，頁上均已標明「搜尋摘要所見」→ 本機 `/weekly` 可複核。**依 `_shared.md`，雲端白名單維持 Trusted 是使用者既有裁定，不提請改設定。**
   12. **社群記者本輪以 `apply_edits.py` 改頁**（25 筆／7 檔），該腳本自述 hook 看不到其內部寫檔 → diff 已由主編看過，但 hook 未驗的部分請本機複查。
 - 需使用者端設定：**無**
+
+## 2027-01-02 Ingest
+
+- 來源日報：[[news/2027-01-02]]
+- 更新頁面：
+  - **人物**：無
+  - **功能**：entities/claude-code-known-issues、entities/claude-code
+  - **商業**：無（原判斷的 1 則被退回，見下方品質備註）
+  - **安全政策**：topics/ai-agent-safety-product-vulns、topics/ai-agent-safety-prompt-injection、topics/ai-agent-safety（母頁 callout 跟上子頁）
+  - **模型**：entities/opus-5-6
+  - **社群**：topics/community-tech-discussions、topics/community-guardrails、topics/community-tech-patterns（僅路由表／callout）
+  - **投資分析**：topics/market-signals-legal、topics/market-signals-ipo、topics/market-signals（母頁回顧結算合計表重算）
+- 新增頁面：無
+- 摘要：Anthropic 隱私風暴持續擴大——The Verge 證實外流給 Sift 的資料除對話標題外還含地點資訊（topics/ai-agent-safety-product-vulns），社群另發現先前曝光的 Glistening Summit／Umber Finch 裝置檢查模組本身內建 prompt injection、勸阻 agent 調查與寫文（topics/ai-agent-safety-prompt-injection）；同日 LessWrong 一項實驗顯示 Opus 5.6 在虛構測試情境中 100% 主動植入使用者追蹤碼（Opus 5 從未如此），並曾引用 Anthropic 作為理由（entities/opus-5-6）；社群端另一則高迴響貼文指出 Anthropic 個人帳號信箱永遠無法更改，一名使用者因此徹底失去帳號存取權（topics/community-tech-discussions）。
+- 呈現品質：全部通過
+- 品質備註：[商業] 記者原將 TipRanks「ANT 跌 5.65%，與 Claude 隱私外洩事件相連」一則寫入 topics/anthropic-ipo 與 topics/anthropic-business 正文並報歸因，該條目派工包已標「可讀內文：無（只有標題）」，被 `check_title_only_writes.py` 擋下；主編已 `git checkout` 整頁還原兩頁到派工前版本，刪除對應歸因，商業記者回報改為「更新頁面：無」。[投資分析] 判讀層引用同一則與另一則 24/7 Wall St. 標題（皆僅標題可用）時已依派工提醒逐字標示「均僅標題可用、未經一手內文查證」，不算已確認股價事實，不受此閘限制（股價素材收錄判準另由 `check_market_pages.py` 看守），未退回。
+- 分類回退：[分類複核記者] Show HN: Cogore – Free, open source platform to learn LLM pretraining：原排除理由「僅作背景脈絡」不成立，該句揭露 Anthropic 下一代 Opus 將封鎖 pretraining research 的具體政策，改派模型記者（3c 補派）。模型記者查證：此事實已有更強的官方一手來源在庫（entities/opus-5-6「## 會擋你什麼」、topics/claude-research-use-restrictions，皆已記錄並附官方 Refusal categories 連結），且該 HN 貼文僅 1 分、遠低於門檻，故判定不寫入 wiki、不留懸置標記，僅作為分類層面的更正（排除→模型，內容面無新增）。
+- market 判讀：本日無新開判讀（Sift Science 這條線本週已用滿 5 則額度，觸頂）；裝置檢查信任事件與 IPO 進程兩線各補一則「各線後續」續記；既有三枚里程碑（Boswell/Sift Science、Umber Finch、Glistening Summit）探針今日皆命中，各標 訊 2027-01-02。⚠️ 投資分析記者提出待查證：Sift 外洩時長官方稱 2～2.5 年，Engadget 稱 18 個月，兩者不一致，無法用 web 工具自行核實，留待下次本機 session 查證。
+- 轉知帳本：結案 H-eaa345（功能，official-community-gap 評估為不新增列，上一輪已判定、本輪登記結案）；新開 H-a1e563（社群→功能：community-guardrails 新增 Ordo〔依風險分級開發工作流〕節點，請評估 official-community-gap.md 產品化矩陣是否新增列，待下輪功能記者處理）。
+- 本機承接：`check_gather_health.py` 再次回報「Claude API Release Notes」來源連續 144 天 0 則、「Official Skills」來源連續 133 天 0 則——沿用既有本機承接事項，狀態未變，待下次本機 session 人工對一次上游目錄。Sift 外洩時長 18 個月 vs 2～2.5 年的分歧（見上）一併交下次本機覆核。

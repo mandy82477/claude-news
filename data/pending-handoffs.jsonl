@@ -532,3 +532,5 @@
 {"id": "H-67191e", "closed": "2027-01-01", "status": "done", "by": "功能", "result": "功能記者 2027-01-01 ingest 回報已處理"}
 {"id": "H-87ac42", "closed": "2027-01-01", "status": "done", "by": "商業", "result": "Boswell v. Anthropic 隱私集體訴訟"}
 {"id": "H-eaa345", "opened": "2027-01-01", "from": "社群", "to": "功能", "page": "topics/official-community-gap", "note": "patterns 子頁新增 2 節點（mirabase、vibe-aso），請評估 official-community-gap.md 產品化矩陣是否新增列", "status": "open"}
+{"id": "H-eaa345", "closed": "2027-01-02", "status": "done", "by": "功能", "result": "mirabase 併入 official-community-gap ⟨G-05b⟩、vibe-aso 不對應該頁痛點，兩者皆不新增矩陣列"}
+{"id": "H-a1e563", "opened": "2027-01-02", "from": "社群", "to": "功能", "page": "topics/official-community-gap", "note": "community-guardrails 新增 Ordo（依風險分級套用不同開發嚴謹度的 Claude Code 外掛）節點，請評估 official-community-gap.md 產品化矩陣是否新增列", "status": "open"}

@@ -31,18 +31,17 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 **領域：** 💼 商業
 **開始日期：** 2026-09-05
 **最後更新：** 2027-01-02
-**最後新聞更新：** 2027-01-01
+**最後新聞更新：** 2027-01-02
 
 > ⚠️ **教學型事件研究，非投資建議**
 > 本頁把消息面事件拆成分析師的六個問題練習判讀，不推薦任何標的、不下買賣指令。作者非持牌投資顧問，讀者自負決策責任。
 
-> **最新動態**（2027-01-01）
-> - **CTO 道歉證實 Sift Science 外洩逾 2 年**：細節見 [[topics/market-signals-legal]]。
-> - **SpaceX 推出 Grok 5 beta 稱贏過 Opus 5.6；三款低成本模型通過率贏 Opus 5.5**：細節分見 [[topics/market-signals-customers]]。
-> - **最多 3.03 億股可望 1 月 5 日起解禁，遠早於既有推算**：細節見 [[topics/market-signals-ipo]]。
+> **最新動態**（2027-01-02）
+> - **The Verge 證實 Sift 外洩含地點資訊；HN 指詐欺模組藏 prompt injection 阻擋 agent 調查**：細節見 [[topics/market-signals-legal]]。
+> - **ANT 當日跌幅說法不一（5.65%～6%，僅標題可用）**：細節見 [[topics/market-signals-ipo]]。
 >
-> 前一輪（2026-12-31）：
-> - **裝置檢查信任事件升級為正式集體訴訟（Boswell v. Anthropic）；另爆 SpaceX 疑似蒸餾訓練 Grok、Anthropic 中止其與 Tesla 存取後雙方稱已解決**：判讀分見 [[topics/market-signals-legal]]、[[topics/market-signals-customers]]。
+> 前一輪（2027-01-01）：
+> - **CTO 道歉證實 Sift Science 外洩逾 2 年**：細節見 [[topics/market-signals-legal]]。
 
 ---
 
@@ -111,8 +110,8 @@ Anthropic（Nasdaq: ANT）上市之後，哪一天有什麼事、會動到哪個
 
 ### Anthropic 本體（NASDAQ: ANT）
 
-- **現在方向**：⚖️ 兩面，01-01 CTO 公開道歉證實 Sift Science 外洩回溯逾 2 年（媒體數字不一）；另有媒體稱最多 3.03 億股可望自 01-05 起解禁，遠早於既有 05 月推算
-- **下一個催化劑**：監管機關是否因官方承認而介入；01-05 是否見實際申報出售；三大信評是否正式評等
+- **現在方向**：⚖️ 兩面，01-02 The Verge 證實 Sift 外洩範圍含使用者地點資訊、不只對話標題；HN 另指詐欺模組藏 prompt injection 阻擋 agent 調查；同日 ANT 跌幅說法不一（5.65%～6%，僅標題可用）
+- **下一個催化劑**：監管機關是否因外洩範圍擴大而表態；prompt injection 指控是否經官方證實；01-05 是否見實際申報出售解禁股
 - **掛牌以來**：定價與首日在 [[topics/anthropic-ipo#定價與首日結果]]，之後的股價大事與最新收盤價在 [[topics/anthropic-ipo#掛牌後股價大事]]，逐則判讀在 [[topics/market-signals-ipo]]。
 
 ### 持有 Anthropic 股份的公司
@@ -165,8 +164,8 @@ ANT 漲跌會讓它們帳上的持股價值跟著變，但各家股價主要仍�
 
 | 你想知道 | 去哪頁 | 最新一則 |
 |---|---|---|
-| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 01-01 Globe and Mail：最多 3.03 億股可望 1 月 5 日起解禁 |
-| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 01-01 CTO 公開道歉：Sift Science 外洩回溯逾 2 年 |
+| IPO 走到哪一格、外流與 S-1 的數字該打幾折、評等怎麼看 | [[topics/market-signals-ipo]] | 01-02 ANT 當日跌幅說法不一（5.65%～6%，僅標題可用） |
+| 官司、機關調查、政府採購會不會寫進風險因素 | [[topics/market-signals-legal]] | 01-02 The Verge：外洩範圍含地點資訊；HN 指詐欺模組藏 prompt injection |
 | 誰借錢給 Anthropic 買算力、條件多貴 | [[topics/market-signals-compute]] | 12-30 The Information：SEC 在 IPO 遞件前就運算合約提出大量詢問 |
 | 價格怎麼改、客戶誰進誰出、對手怎麼比價 | [[topics/market-signals-customers]] | 01-01 SpaceX 推出 Grok 5 beta，Musk 稱贏過 Opus 5.6 |
 | 學過哪些課、未上市的消息線各走到哪 | [[topics/market-lessons]] | 每週更新 |

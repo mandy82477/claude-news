@@ -32,8 +32,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-30
 
-> **[[topics/community-memory]]、[[topics/community-skills]] 各添新做法**（2027-01-01）
-> 跨工具共用記憶新增「編譯成附引用、token 預算包」取向（mirabase）；skill 應用範圍從程式碼延伸到 App 上架雜務（vibe-aso）。
+> **[[topics/community-guardrails]] 新增一則規格驅動做法**（2027-01-02）
+> Ordo 依改動風險分三級套用不同嚴謹度：小改動直接編輯，高風險先寫規格與計畫審查，取代固定流程的單一嚴謹度。
 
 %% 維運備忘 2026-12-23：新做法進子頁的門檻改為除了星數，還要有一個量過的數字、一個別人的使用回饋，或一句不裝這個工具也能照做的機制。12 月 9 日以來不符合的 35 則原文移到 [[topics/community-tech-patterns-archive#2026-12]]，子頁留下 13 則。「子頁是證據、結論以手冊為準」正文摘要已寫，callout 不重複。 %%
 
@@ -86,7 +86,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [[topics/community-memory]] | 社群怎麼讓 agent 跨 session 記得專案、context 怎麼不被撐爆（結論與 CLAUDE.md 怎麼寫在手冊第 1、2a、8 段） | 記憶與知識管理、CLAUDE.md 管理 | 2027-01-01 |
 | [[topics/community-cost]] | 怎麼省 token、怎麼看見花了多少、哪種任務派哪個模型（結論在手冊第 2a、5 段） | Token / 成本優化、模型使用策略、Agent 預算控制 | 2026-12-30 |
 | [[topics/community-skills]] | skill 怎麼寫才會觸發、有哪些慣例與地雷、品質怎麼量（結論在手冊第 1、8 段） | Skills 設計、可靠性測試 | 2027-01-01 |
-| [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰（結論在手冊第 4、5、6、9 段） | Hooks 與自動化、多代理 PR Review、規格驅動開發 | 2026-12-31 |
+| [[topics/community-guardrails]] | 怎麼讓規則被強制而不只是建議、多 agent 的產出誰來審、怎麼防 agent 亂來或洩漏密鑰（結論在手冊第 4、5、6、9 段） | Hooks 與自動化、多代理 PR Review、規格驅動開發 | 2027-01-02 |
 | [[topics/community-integrations]] | 社群接了哪些 MCP 與 plugin、MCP 斷線或逾時怎麼辦（結論在本子頁） | Plugin / MCP 整合 | 2026-12-23 |
 | [[topics/community-creative-tools]] | agent 能不能接進影片剪輯、Blender 3D、遊戲引擎、音效與設計軟體（結論在本子頁） | 創意工具 Agent 整合 | 2026-12-23 |
 | [[topics/community-interfaces]] | 能不能從手機控制、有沒有更好的終端機、怎麼看到 agent 正在做什麼（結論在本子頁） | 介面元件複用、行動裝置遠端控制、Agent 活動可視化、跨 Repo 依賴可視化 | 2026-12-31 |
@@ -111,7 +111,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | **Plugin / MCP 整合** | unrefuse、三個 MCP 伺服器互喊「先查我」實測、reverse-engineer-marketing 等（[[topics/community-integrations#2026-12]]） | ⚡ 活躍 | 2026-12-22 | 避免不必要的 context 載入；Claude Code 主導 MCP 工具鏈 |
 | **模型使用策略** | 分層模型、多模型路由、cheap-ag、antigravity-for-claude-code、jev-router、Atticus、HiRoute、GoModel 等（[[topics/community-cost#2026-12]]） | ⚡ 活躍 | 2026-12-02 | 依任務複雜度路由；社群轉載數字 46% 成本／96% 效能（非官方基準，見 [[entities/fable-5]]） |
 | **多代理 PR Review** | 4-agent Code Review、對抗性審查、Read-Only Reviewer、interns-review-plugin、Venndetta 等（[[topics/community-guardrails#2026-11]]） | ⚡ 活躍 | 2026-11-28 | 架構師代理協調 ＋ 跨廠商模型交叉審查 |
-| **規格驅動開發** | spec-kit、Innei/ryugi、fast-anything、Elephant-Goldfish、rust-anything 等（[[topics/community-guardrails#2026-12]]） | ⏳ 新興 | 2026-12-31 | 先產出可審查的規格／計畫再讓 agent 依此實作（spec→plan→tasks→implement），取代直接下 vibe coding 提示 |
+| **規格驅動開發** | spec-kit、Innei/ryugi、fast-anything、Elephant-Goldfish、rust-anything、Ordo 等（[[topics/community-guardrails#2027-01]]） | ⏳ 新興 | 2027-01-01 | 先產出可審查的規格／計畫再讓 agent 依此實作（spec→plan→tasks→implement），取代直接下 vibe coding 提示 |
 | **行動裝置遠端控制** | nanoclaw、fardesk、t3code、antigem、Termux 手機開發機、esp32-iphone-agent 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-31 | 手機當 agent 控制介面，各自選不同傳輸層；10 月起也出現反向（agent 操作手機）取向 |
 | **介面元件複用** | prismantis、Brainless、statuslin.es、OpenDesign-MCP 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-31 | 把 AI coding 工具的介面美學封裝成可一鍵安裝的前端元件 |
 | **Agent 活動可視化** | claude-office、agent-office、ccdeck、Kettu、Vespin、my-virtual-office 等（[[topics/community-interfaces#2026-12]]） | ⏳ 新興 | 2026-12-27 | 把 agent 活動從純文字終端機輸出，改成遊戲化空間、並排視窗或人機共用任務板等不同視覺化呈現（推論） |

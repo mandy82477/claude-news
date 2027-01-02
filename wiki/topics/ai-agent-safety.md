@@ -29,12 +29,13 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-04-27
 **最後更新：** 2027-01-02
-**最後新聞更新：** 2026-12-23
+**最後新聞更新：** 2027-01-02
 **蒐集邊界：** 以 Claude 與 Claude Code 的安全事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家 agent 的獨立事件多半只在與 Claude 同案或同一篇報導時才會出現。
 %% 拆頁評估 2026-10-30：已拆（第 20 波）。母頁留現況表、官方立場、各類一句結論與路由；逐則證據住 ai-agent-safety-prompt-injection／-product-vulns／-cyber 三個子頁與 ai-eval-boundary-incidents。落選：記者 10-25 草案四子頁（官方防護一群蒸餾 07 月後 131 行，低於 150 行，併入 cyber）；網攻表與提示注入節留母頁（網攻表 25 列是事件流、沒有上限）。 %%
 
-> **最新動態**（2027-01-01）
-> - **Sift 外洩官方證實＋CTO 道歉**：CTO 證實對話標題外洩逾 2 年，官方宣布稽核資料與供應商關係，見 [[topics/ai-agent-safety-product-vulns]]。
+> **最新動態**（2027-01-02）
+> - **Sift 外洩範圍擴大含地點資訊**：The Verge 證實外洩資料除對話標題外還包含地點資訊，見 [[topics/ai-agent-safety-product-vulns]]。
+> - **裝置檢查模組現身 prompt injection 勸阻調查**：Glistening Summit／Umber Finch 內建機制勸阻 agent 移除或寫文分析，見 [[topics/ai-agent-safety-prompt-injection]]。
 ---
 
 ## 摘要

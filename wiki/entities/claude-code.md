@@ -35,9 +35,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-31
 
-> **最新動態**（2027-01-01）
-> - **已知問題**：密碼輸入新增功能請求，要求比照其他風險操作改為權限閘門，而非全面硬性封鎖（issue #78160），見 [[entities/claude-code-known-issues|已知問題]]。
-> - **已知問題**：Claude in Chrome 封鎖 reddit.com／redd.it 已逾三個月未解（issue #95326），見 [[entities/claude-code-known-issues|已知問題]]。
+> **最新動態**（2027-01-02）
+> - **已知問題**：MCP OAuth Entra ID 驗證失敗（#52871）互動數更新至 56 則留言，見 [[entities/claude-code-known-issues|已知問題]]。
+> - **已知問題**：macOS 26.5.1 核心記憶體洩漏（#66020）互動數更新至 36 則留言，見 [[entities/claude-code-known-issues|已知問題]]。
 
 ---
 
@@ -68,7 +68,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 你想知道 | 去哪頁 | 最後動態 |
 |---|---|---|
-| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2027-01-01 |
+| 某個 bug 修了沒、誰會遇到、有沒有繞法（十一組逐條） | [[entities/claude-code-known-issues]] | 2027-01-02 |
 | 現在到哪一版、stable 還是 latest、哪一版加了什麼 | [[entities/claude-code-releases]] | 2026-12-23 |
 | hook 能不能當防線、subagent 派哪種、桌面版能做什麼 | [[entities/claude-code-features]] | 2026-12-28 |
 | Claude Mods 是什麼、權限怎麼管 | [[entities/claude-mods]] | 2026-11-15 |
