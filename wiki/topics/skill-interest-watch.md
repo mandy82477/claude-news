@@ -4,12 +4,12 @@
 **開始日期：** 2026-09-02
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 每日快照（機器產出；「本週竄升」以七日星數差計）
-**最後更新：** 2027-01-01
-**最後新聞更新：** 2027-01-01
+**最後更新：** 2027-01-02
+**最後新聞更新：** 2027-01-02
 
-> **本頁是什麼**（快照 2027-01-01）
+> **本頁是什麼**（快照 2027-01-02）
 > - **這頁是什麼**：各類社群工具在 GitHub 上現在誰最大、本週誰在漲（6 類可用 GitHub 辨識，每日快照）。
-> - **該裝哪個**：看 [[topics/community-tech-tools]]「我卡在這裡」決策表——有人判斷過，帶證據等級與判定日；那頁另有 30 列工具目錄。
+> - **該裝哪個**：看 [[topics/community-tech-tools]]「我卡在這裡」決策表——有人判斷過，帶證據等級與判定日；那頁另有 27 列工具目錄。
 > - **星數是規模不是品質**：本頁不做推薦；每類底下的「本庫判斷 →」直接連到那頁對應的症狀列。
 > - **🧭**：該 repo 在社群工具目錄已有判斷，點過去看結論。
 
@@ -35,15 +35,15 @@
 
 | 目前前 5 | ★ | 一句話 |
 |---|---|---|
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) 🧭 📰 | 244,384 | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's o… |
-| [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) | 6,407 | One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on heavy workf… |
-| [gadievron/raptor](https://github.com/gadievron/raptor) | 4,160 | Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By… |
-| [centminmod/my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) | 2,800 | Shared starter template configuration and CLAUDE.md memory bank system for Claude Code |
-| [BayramAnnakov/claude-reflect](https://github.com/BayramAnnakov/claude-reflect) | 2,056 | A self-learning system for Claude Code that captures corrections, positive feedback, and… |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) 🧭 📰 | 244,644 | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's o… |
+| [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) | 6,414 | One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on heavy workf… |
+| [gadievron/raptor](https://github.com/gadievron/raptor) | 4,162 | Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By… |
+| [centminmod/my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) | 2,803 | Shared starter template configuration and CLAUDE.md memory bank system for Claude Code |
+| [BayramAnnakov/claude-reflect](https://github.com/BayramAnnakov/claude-reflect) | 2,057 | A self-learning system for Claude Code that captures corrections, positive feedback, and… |
 
 | 本週竄升 | 七日增量 | ★ 現值 |
 |---|---|---|
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | +1,291 | 244,384 |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | +1,394 | 244,644 |
 
 ### codebase 探索與理解（對應 [[topics/coding-workflow-guide]] 第 2a 段）
 
@@ -51,19 +51,19 @@
 
 | 目前前 5 | ★ | 一句話 |
 |---|---|---|
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) 🧭 📰 | 167,757 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowle… |
-| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) 🧭 📰 | 98,607 | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge grap… |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) 🧭 📰 | 81,584 | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gem… |
-| [getzep/graphiti](https://github.com/getzep/graphiti) | 34,093 | Build Real-Time Knowledge Graphs for AI Agents |
-| [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) 📰 | 17,432 | Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude re… |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) 🧭 📰 | 168,342 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowle… |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) 🧭 📰 | 98,735 | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge grap… |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) 🧭 📰 | 81,669 | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gem… |
+| [getzep/graphiti](https://github.com/getzep/graphiti) | 34,112 | Build Real-Time Knowledge Graphs for AI Agents |
+| [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) 📰 | 17,448 | Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude re… |
 
 | 本週竄升 | 七日增量 | ★ 現值 |
 |---|---|---|
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +2,962 | 167,757 |
-| [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) | +1,089 | 3,357 |
-| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +998 | 98,607 |
-| [billion-token-one-task/Deepgraph](https://github.com/billion-token-one-task/Deepgraph) | +523 | 3,101 |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | +465 | 81,584 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +3,272 | 168,342 |
+| [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) | +1,215 | 3,586 |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | +1,020 | 98,735 |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | +471 | 81,669 |
+| [billion-token-one-task/Deepgraph](https://github.com/billion-token-one-task/Deepgraph) | +368 | 3,101 |
 
 ### 規劃與拆解（對應 [[topics/coding-workflow-guide]] 第 3 段）
 
@@ -71,15 +71,15 @@
 
 | 目前前 5 | ★ | 一句話 |
 |---|---|---|
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 78,155 | Spec-driven development (SDD) for AI coding assistants. |
-| [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) 📰 | 63,981 | A light-weight and powerful meta-prompting, context engineering and spec-driven developme… |
-| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | 12,776 | Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code… |
-| [gsd-build/gsd-2](https://github.com/gsd-build/gsd-2) | 7,698 | A powerful meta-prompting, context engineering and spec-driven development system that en… |
-| [buildermethods/agent-os](https://github.com/buildermethods/agent-os) | 5,714 | Agent OS is a system for injecting your codebase standards and writing better specs for s… |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 78,193 | Spec-driven development (SDD) for AI coding assistants. |
+| [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) 📰 | 63,974 | A light-weight and powerful meta-prompting, context engineering and spec-driven developme… |
+| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | 12,801 | Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code… |
+| [gsd-build/gsd-2](https://github.com/gsd-build/gsd-2) | 7,696 | A powerful meta-prompting, context engineering and spec-driven development system that en… |
+| [buildermethods/agent-os](https://github.com/buildermethods/agent-os) | 5,716 | Agent OS is a system for injecting your codebase standards and writing better specs for s… |
 
 | 本週竄升 | 七日增量 | ★ 現值 |
 |---|---|---|
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | +343 | 78,155 |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | +339 | 78,193 |
 
 ### 實作期攔錯（hook／lint／型別）（對應 [[topics/coding-workflow-guide]] 第 4 段）
 
@@ -111,19 +111,18 @@
 
 | 目前前 5 | ★ | 一句話 |
 |---|---|---|
-| [tw93/Kami](https://github.com/tw93/Kami) | 13,381 | 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents expor… |
-| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 12,173 | Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and cod… |
-| [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | 8,039 | Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assist… |
-| [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) 🧭 📰 | 7,790 | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewr… |
-| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | 7,682 | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents |
+| [tw93/Kami](https://github.com/tw93/Kami) | 13,391 | 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents expor… |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 12,234 | Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and cod… |
+| [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | 8,058 | Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assist… |
+| [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) 🧭 📰 | 7,800 | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewr… |
+| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | 7,695 | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents |
 
 | 本週竄升 | 七日增量 | ★ 現值 |
 |---|---|---|
-| [notinferred/keypaste](https://github.com/notinferred/keypaste) | +1,163 | 3,217 |
-| [tw93/Kami](https://github.com/tw93/Kami) | +487 | 13,381 |
-| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | +326 | 7,682 |
-| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | +310 | 12,173 |
-| [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | +245 | 8,039 |
+| [notinferred/keypaste](https://github.com/notinferred/keypaste) | +1,120 | 3,285 |
+| [tw93/Kami](https://github.com/tw93/Kami) | +497 | 13,391 |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | +337 | 12,234 |
+| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | +220 | 7,695 |
 
 ## B. 治理（管 agent 的需求）
 
@@ -135,15 +134,15 @@
 
 | 目前前 5 | ★ | 一句話 |
 |---|---|---|
-| [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | 34,021 | OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much mor… |
-| [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) | 18,418 | Your agent team, in one group chat. |
-| [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) 📰 | 15,967 | 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer U… |
-| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 10,671 | Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or… |
-| [revfactory/harness](https://github.com/revfactory/harness) | 9,497 | A meta-skill that designs domain-specific agent teams, defines specialized agents, and ge… |
+| [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | 34,022 | OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much mor… |
+| [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) | 18,417 | Your agent team, in one group chat. |
+| [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) 📰 | 15,973 | 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer U… |
+| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 10,685 | Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or… |
+| [revfactory/harness](https://github.com/revfactory/harness) | 9,500 | A meta-skill that designs domain-specific agent teams, defines specialized agents, and ge… |
 
 | 本週竄升 | 七日增量 | ★ 現值 |
 |---|---|---|
-| [future-agi/omega](https://github.com/future-agi/omega) | +3,386 | 8,508 |
+| [future-agi/omega](https://github.com/future-agi/omega) | +2,649 | 8,745 |
 
 ### git／commit 衛生自動化
 
@@ -157,16 +156,16 @@
 
 | 目前前 5 | ★ | 一句話 |
 |---|---|---|
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 40,623 | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomou… |
-| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,779 | TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations,… |
-| [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) | 22,571 | LLM Wiki is a cross-platform desktop application that turns your documents into an organi… |
-| [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) 📰 | 17,432 | Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude re… |
-| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15,591 | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with… |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 40,759 | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomou… |
+| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,788 | TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations,… |
+| [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) | 22,581 | LLM Wiki is a cross-platform desktop application that turns your documents into an organi… |
+| [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) 📰 | 17,448 | Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude re… |
+| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15,592 | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with… |
 
 | 本週竄升 | 七日增量 | ★ 現值 |
 |---|---|---|
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | +602 | 40,623 |
-| [axoviq-ai/synthadoc](https://github.com/axoviq-ai/synthadoc) | +266 | 2,365 |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | +704 | 40,759 |
+| [axoviq-ai/synthadoc](https://github.com/axoviq-ai/synthadoc) | +260 | 2,380 |
 
 ---
 
