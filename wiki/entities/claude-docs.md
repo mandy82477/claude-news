@@ -32,7 +32,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（產出物）
 **首次出現：** 2026-09-17
-**最後更新：** 2026-12-18
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-18
 
 > **最新動態**（2026-12-18）
@@ -57,7 +57,7 @@ Claude Docs 是 Anthropic 於 2026-09-17 隨 [[entities/cowork|Claude Cowork 與
 | 最適合 | 待社群實測後補齊 |
 | 不適合 | 待社群實測後補齊 |
 
-> 首日僅官方公告與媒體轉述，尚無社群操作心得；詳細最新熱度見 [[feature-radar]]
+> 自 2026-09-17 發布至今未見社群操作心得，熱度與試用價值仍待實測（2027-01-02 核）；期間官方仍在改分享與匯出行為，最近一次見下方 12-16 條。詳細熱度見 [[feature-radar]]
 
 ## 使用指南
 
@@ -68,12 +68,16 @@ Claude Docs 是 Anthropic 於 2026-09-17 隨 [[entities/cowork|Claude Cowork 與
 - **對話內建立與編輯文件**：不需離開 Claude 對話介面。
 - **連結無帳號也能開（2026-12-16）**：多數新建的 Claude Docs 以「Anyone with the link」分享時，沒有 Claude 帳號的人也能開啟閱讀，組織外的人不必先建帳號。
 - **任何權限層級皆可匯出（2026-12-10）**：被分享 doc 的人（viewer、commenter、editor，含組織外受邀者）現在都能點 Export，存成 Word、PDF、Markdown、HTML、純文字或 Google Docs。
+  - **與 Claude Sheets 不同，不是矛盾**：`[[entities/claude-workspace-suite]]` 記 Sheets 的「Anyone with the link」**僅已登入者可檢視**。兩者是各自的官方設定，不是其中一條過期——**Docs 放寬到免帳號、Sheets 沒有**。
+  - ⚠️ **治理缺口**：官方未說明「多數」的例外是哪些、舊 doc 是否同步放寬、Team／Enterprise 管理員能否關閉（2027-01-02 查，說明中心與 Changelog 皆未載）。
 - 其餘功能細節（版本歷史、協作）官方摘要未載明，待補。
 
 ## 相關議題
 
 - 同批推出：[[entities/cowork]]（Cowork／Chat 合併）、[[entities/claude-slides]]、[[entities/claude-design]]（整合進對話，可輸出 PowerPoint／PDF）
-- [[entities/claude-code]]（同日桌面版終端機 session 帳號設定同步異動，屬同一「帳號統一」方向）
+- 哪些產品裡用得到 Claude Docs（Claude app／Code／Tag／Duet 逐格對照）：[[topics/anthropic-product-matrix]]
+- 分享與協作權限的對照組（Sheets 的「Anyone with the link」僅已登入者可檢視）：[[entities/claude-workspace-suite]]
+- [[entities/claude-code]]（2026-09-17 同日，桌面版終端機 session 也改讀帳號層的 skills／plugins 設定，與本頁同屬「設定收攏到帳號」那一波）
 
 ## 參考來源
 

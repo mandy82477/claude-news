@@ -38,7 +38,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-**自 2026-12-07 起無新動態**（2027-01-02 核）：狀態已為 `monitoring`，本輪商業記者複查近 14 天日報亦無新證據。
+**自 2026-12-07 起無新動態**（2027-01-02 核）：狀態為 `monitoring`；近 14 天日報亦無新證據。
 
 最近一筆是官方隨機對照研究（2026-12-07）：研究者獲贈 Claude Max 後多啟動 14% 計畫，投稿數未顯著增加。企業端的老問題仍是成本失控：Uber 四個月耗盡全年 AI 預算（Forbes，2026-05-17），是本頁最早的公開案例。
 
@@ -181,7 +181,7 @@ Anthropic 企業採用率（43.5%，Ramp AI Index 8 月指數，2026-08-12 發�
 - 出處：[modelplane.ai](https://modelplane.ai/blog/ai-coding-subsidy-multiple)；可持續性風險見 [[topics/anthropic-business]]「這些數字是誰說的」表。
 
 ### 個人開發者 — AWS Bedrock 首日成本實測 $8.43（2026-09-06 新增，原 2026-06-16）
-- **來源**：dev.to（[原文](https://dev.to/aws-builders/how-my-first-claude-code-on-aws-bedrock-experiment-cost-me-843-in-just-one-day-1835)）
+- **來源**：dev.to（[原文](https://dev.to/aws-builders/how-my-first-claude-code-on-aws-bedrock-experiment-cost-me-843-in-just-one-day-1835)（原文已失效））
 - **情況**：開發者記錄改用 AWS Bedrock 執行 Claude Code 第一天即產生 **$8.43** 費用，動機是規避原生訂閱方案的 5 小時 session 與週用量上限
 - **注意**：屬個人單日數據，未見長期追蹤或企業規模驗證；Bedrock 走 API 費率計費，脫離訂閱配額限制的同時亦脫離訂閱補貼，長期成本需視實際用量規模評估
 

@@ -31,11 +31,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **別名：** product matrix, 產品對照, product × feature
 **開始日期：** 2026-10-23
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-11
 
 > **最新動態**（2026-12-11）
-> Claude Duet 結束候補名單，開放逾 150 個國家使用（媒體報導，詳見 [[entities/claude-duet]]）；Enterprise 為 private beta、要洽業務，詳見 [[topics/anthropic-product-matrix#產品]]。
+> Claude Duet 結束候補名單，開放逾 150 個國家使用，**但 EEA、英國、瑞士暫不開放**（媒體報導，詳見 [[entities/claude-duet]]）；Enterprise 為 private beta、要洽業務，詳見 [[topics/anthropic-product-matrix#產品]]。
 
 ---
 

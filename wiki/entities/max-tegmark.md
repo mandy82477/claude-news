@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** AI 安全倡議者，曾聯署質疑 Anthropic 安全品牌的公開信；也公開談論 Claude Code 對自身研究的生產力影響
 **首次出現：** 2026-11-24
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-20
 
 ---
@@ -51,7 +51,7 @@ Max Tegmark 是 MIT 物理學教授、Future of Life Institute 創辦人。2026-
 ## 相關議題
 
 - [[topics/ai-agent-safety]] — 聯名信〈The MisAnthropic Statement〉具名簽署人之一，質疑 Anthropic 安全品牌與遞迴自我改進風險的既有討論見該頁
-- [[entities/claude-code]] — 12-19 稱用其工作一個週末的進展超過五年物理研究進度
+- [[entities/claude-code]] — 12-19 稱用其工作一個週末的進展超過五年物理研究進度；這類「Claude 做出研究成果」的宣稱本站逐則記兌現狀態於 [[topics/claude-research-results]]
 
 ## 參考來源
 
@@ -61,4 +61,4 @@ Max Tegmark 是 MIT 物理學教授、Future of Life Institute 創辦人。2026-
 ## 歷史記錄
 
 - 2026-12-19：Crypto Briefing 報導稱用 Claude Code 工作一個週末的進展，超過他過去五年做物理研究的進度；具體研究內容未見報導（僅標題可用）（來源：Google News／Crypto Briefing）
-- 2026-11-24：Novara Media 專訪引述 Tegmark 說法，稱 Anthropic 員工私下討論過推翻美國政府、「奪取世界」之類的話題；報導未附具體對話紀錄或第二方證實（來源：Hacker News／Novara Media）
+- 2026-11-24：Novara Media 專訪引述 Tegmark 說法，稱 Anthropic 員工私下討論過推翻美國政府、「奪取世界」之類的話題（完整判斷見 [[topics/rsi-warnings-reactions]]：單一聲稱、無具名員工、未見官方回應）；報導未附具體對話紀錄或第二方證實（來源：Hacker News／Novara Media）

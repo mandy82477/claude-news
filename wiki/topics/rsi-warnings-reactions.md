@@ -235,7 +235,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### Bloomberg.com：前 Anthropic 員工公開批評公司加速 AI 競賽（2026-12-01 新增）
 
-- **揭露來源**：Google News／Bloomberg.com（12-01 23:23 UTC，互動 0）；[Bloomberg Línea](https://www.bloomberglinea.com/negocios/exempleado-de-anthropic-critica-a-la-empresa-por-acelerar-la-carrera-por-la-ia/)（12-02，2026-12-20 開啟）；[Digital Today](https://www.digitaltoday.co.kr/en/view/134605/anthropic-safety-strategy-former-researcher-says-it-fuels-ai-race)（12-03）
+- **揭露來源**：Google News／Bloomberg.com（12-01 23:23 UTC，互動 0）；[Bloomberg Línea](https://www.bloomberglinea.com/negocios/exempleado-de-anthropic-critica-a-la-empresa-por-acelerar-la-carrera-por-la-ia/)（12-02，2026-12-20 開啟）；[Digital Today](https://www.digitaltoday.co.kr/en/view/134605/anthropic-safety-strategy-former-researcher-says-it-fuels-ai-race)（原文已失效）（12-03）
 - **核心主張**：媒體稱（Bloomberg Línea）前員工 Shaya Zarkesh（Digital Today 拼作 Zarkeshi）於 X 公開信稱，Anthropic 認為必須站在前沿才能安全開發的信念，加速了 AI 競賽並使減速更難；他同時稱 Amodei 與多數員工是利他的，並肯定外部評估者與延後預訓練等做法
 - **與既有敘事的關係**：與本頁既有「離職示警」系列（Coxon、Benton、Engels 等具名個案）性質相近；Digital Today 稱他 2024-10 入職、領導運算資源上的 AI 研究，9 月離職，公開信題為〈A Letter to My Former Colleagues〉
 - **可信度評估**：具名當事人公開信，兩家媒體互證；發信日各報不一（Digital Today 稱 11-26，Bloomberg Línea 稱「週二」）；公開信全文本輪未開啟（X 回 402），Anthropic 拒絕評論

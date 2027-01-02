@@ -214,7 +214,7 @@ S-1 寫了哪些風險、誰能叫停、與既有承諾對得上多少。下表�
 **先分清楚：法案與申報是事實，「Anthropic 在推動」是第三方推論。** 本週三件事被連成同一條敘事，但各自的證據強度不同。
 
 **法案與申報事實**
-- **TRACE Act（12-09 提案，已交委員會、未表決）**：眾議員 Gottheimer（民）與 Moolenaar（共和，中國問題特別委員會主席）提出，媒體稱 H.R. 11301。來源：[新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)與[法案文字](https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf)（2026-12-12 讀原文）。
+- **TRACE Act（12-09 提案，已交委員會、未表決）**：眾議員 Gottheimer（民）與 Moolenaar（共和，中國問題特別委員會主席）提出，媒體稱 H.R. 11301。來源：[新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)（原文已失效）與[法案文字](https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf)（2026-12-12 讀原文）。
 - **TRACE 的登記義務**：平台在使用者下載「受管制模型」前收姓名、國家、所屬單位、已驗證 email 與電話、付款資訊（如適用）；個人上傳者要政府證件。
 - **TRACE 的適用範圍**：受管制模型＝受關注外國實體（含中國）開發的基礎模型、agent 或工具，或其微調、蒸餾、合併、量化衍生品；基礎模型另須達商務部訂的參數規模下限、被指定，或上傳者宣告用於攻擊性網路行動與生化核武。**不是所有開放權重模型。**
 - **TRACE 的時程與罰則**：門檻與登記義務都在通過後一年內才訂或生效；平台每次違規最高 5 萬美元，使用者故意填假資料最高 1 萬美元。
@@ -435,7 +435,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 - **[🏛️] Fedscoop（經 HN，12 分）：CFTC 於 SAM.gov 發意向書，擬經 Carahsoft 單一來源採購 Claude**：稱唯有 Claude 符合需求，天花板約 950 萬美元、基期一年＋四年選項；**後續（12-25 查證）**：合約已於 12-04 簽訂，已撥 15 萬、上限 945 萬美元。詳見「## 現在有哪幾條線在動」CFTC 採購線
 
 #### 2026-12-09
-- **[🏛️] 眾議員 Josh Gottheimer（民）與 John Moolenaar（共和，中國問題特別委員會主席）提出 TRACE Act（媒體稱 H.R. 11301）**：平台須在使用者上傳、下載「受管制模型」前收登記資料，已交委員會未表決；[新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)、[法案文字](https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf)（2026-12-12 讀原文）。
+- **[🏛️] 眾議員 Josh Gottheimer（民）與 John Moolenaar（共和，中國問題特別委員會主席）提出 TRACE Act（媒體稱 H.R. 11301）**：平台須在使用者上傳、下載「受管制模型」前收登記資料，已交委員會未表決；[新聞稿](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)（原文已失效）、[法案文字](https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf)（2026-12-12 讀原文）。
 
 #### 2026-12-08
 - **[🏢🏛️] The San Francisco Standard：有人在 Claude 對話中發出威脅言論，Anthropic 將其個資提供給舊金山警方（SFPD）**：案例數與移交範圍見下；與 12-03 FBI／南韓警方通報案同屬安全通報案例系列

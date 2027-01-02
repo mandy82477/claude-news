@@ -45,7 +45,7 @@ Anthropic 在 Claude 內建的三項團隊協作功能：共用白板、試算�
 
 ## 現況
 
-- **Claude Sheets 2026-12-17 起轉正式發布**（[Changelog](https://claude.com/changelog/claude-sheets-is-generally-available)，2026-12-20 查證）：含 Free 方案在內所有方案都能請 Claude 建立試算表、預算表或財務模型並與團隊一起編輯；此前僅見 Whiteboards／Data 轉正公告，Sheets 本身今日補上。
+- **Claude Sheets 2026-12-17 起轉正式發布**（[Changelog](https://claude.com/changelog/claude-sheets-is-generally-available)，2026-12-20 查證；三件組吃的是原有方案額度、無獨立配額，規則見 [[entities/pricing]]）：含 Free 方案在內所有方案都能請 Claude 建立試算表、預算表或財務模型並與團隊一起編輯；此前僅見 Whiteboards／Data 轉正公告，Sheets 本身今日補上。
 - **12-17 另有兩條官方 release notes**：Claude Whiteboards 轉正式版（GA）；Claude Data 的認證查詢與即時分享亦轉正式版——此前這兩項是 Claude Data 本體轉正式版（11-11）後仍留在 beta 的部分，現已補齊；官方未附範圍細節，待補。
 
 官方文章（[Claude Whiteboards, Claude Sheets, and Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data)）把三項功能一起介紹：Whiteboards 與 Sheets 以 beta 推出，原 Claude Dashboards 轉正式版並更名 Claude Data。三項所有付費方案都能用，網頁、桌面、手機都有（2026-11-14 查證）。

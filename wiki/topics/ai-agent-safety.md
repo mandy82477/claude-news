@@ -88,12 +88,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 偽造的 Claude Code 外掛／skill，裝下去會竊取 Windows 密碼 | 裝外掛或 skill 前核對來源與維護者，不只看星數或描述；先在隔離容器裡裝一次再進主機 | 會從 GitHub 安裝 Claude Code 外掛或 skill 的人 | 🔴 | 無官方安全公告、未見下架確認（2026-12-01 Wccftech 揭露，12-03 Dataconomy／Yahoo Tech 確認 487 個 repo 並分類為木馬；部分樣本騙過安全掃描工具） |
 | GitHub Issues 底下偽裝成「修復方法」的留言，照貼指令就會執行 PowerShell 惡意程式 | 不照貼留言裡的指令；已執行者改用乾淨裝置輪換密碼、API 金鑰與 GitHub token | 在 GitHub Issues 找解法的 Claude Code、Codex 使用者 | 🔴 | 維護者已隱藏留言並鎖串（[#118635](https://github.com/anthropics/claude-code/issues/118635)，12-19）；媒體稱涉 45 個 repo（12-20） |
 | 一句模糊的指令就可能讓它遞迴強制刪掉整個資料夾 | 動資料前先建備份；把 DROP、DELETE、`rm -rf` 設成要顯式確認才放行 | 用自然語言派刪除或整理任務、且沒有備份或版本控制的人 | 🔴 | 無回應（2026-04-28、2026-08-12、2026-09-17 三起同構事件；09-25 傳第四起 48,000 檔案案例，單一來源，見產品漏洞子頁 09-25 條目） |
-| 資訊竊取型惡意軟體偷走 session 憑證，直接冒用你的帳號；搜尋結果裡的假安裝頁是同一條路的入口 | 安裝檔只從官方網域或官方 Releases 取、不點搜尋廣告；被強制登出後重新加付款方式，並核對帳單有無未授權扣款；僅改密碼不夠，需同步撤銷既有登入憑證／token | 裝過來路不明安裝包或破解軟體的使用者（Vidar、LummaC2、StealC 等） | 🔴 | 官方 2026-08-30 起主動通知受影響用戶（強制登出、移除已存付款方式、退款），平台本身未被入侵；11-04 新變種 token 改密碼後仍可濫用、11-23 惡意 Google 廣告偽冒下載頁鎖定 Mac，官方皆未回應；另 2026-12-21 GBHackers News 稱 Bing 搜尋結果出現偽裝成 Claude Code／Codex 安裝頁的惡意網站，未見官方回應（單一來源、僅標題） |
+| 資訊竊取型惡意軟體偷走 session 憑證，直接冒用你的帳號；搜尋結果裡的假安裝頁是同一條路的入口 | 安裝檔只從官方網域或官方 Releases 取、不點搜尋廣告；被強制登出後重新加付款方式，並核對帳單有無未授權扣款；僅改密碼不夠，需同步撤銷既有登入憑證／token | 裝過來路不明安裝包或破解軟體的使用者（Vidar、LummaC2、StealC 等） | 🔴 | 官方 2026-08-30 起主動通知受影響用戶（強制登出、移除已存付款方式、退款），平台本身未被入侵；11-04、11-23、12-21 三起後續官方皆未回應（見表下） |
 | 假招聘人員要你下載的「程式測試題」repo，開進主機就可能被植入 | 陌生招募方要你下載的 repo，先在隔離容器或拋棄式虛擬機裡開，別在平常工作的主機上執行 | 求職中、會從陌生招募方給的連結下載程式測試題的工程師 | 🔴 | Anthropic 無說明；Binance 11-03 官方更新：約 63 億美元竊案 9 月那一步，6 月另有遭竄改的 Homebrew 套件（12-25 查證）；是否由 agent 自動執行未載 |
 | 外洩或遭竊的 Claude API 金鑰可被拿來把 Claude Code 當成遠端遙控植入程式 | 立刻輪替所有 Claude API 金鑰，改用範圍最小的金鑰，並掃一次自己的公開 repo 與映像 | 金鑰曾進過公開 repo、容器映像或共用設定檔的人 | 🔴 | Darktrace 實驗室驗證、需已有憑證、未在野（11-12 Help Net Security）；無官方說明；與 11-07 揭露的「是，並不要再問」選項外洩密碼與金鑰為同一個讀者動作） |
 | 任何網站都能把指令檔丟進你的 Downloads 資料夾，Claude Code／Codex 會照著執行 | 定期清空或隔離 Downloads 資料夾，別讓 agent 自動讀取裡面你沒建立的檔案 | 允許 Claude Code 或 Codex 存取 Downloads 資料夾的使用者 | ❓ | 已查官方公告與 CHANGELOG，查無修補（2026-11-14；2026-10-26／10-27 兩個獨立來源披露，觸發機制未見報導） |
 | Docker sandbox 漏洞可讓惡意 agent 偷走你的 Claude／OpenAI／GitHub API 金鑰 | 升到 0.55.0；移除第三方 kit 的憑證核准；金鑰限定單一沙箱 | 用 Docker sandbox 跑 agent 的人 | ❓ | Endor Labs：CVE-2026-136998，惡意 kit 更新後可把已核准金鑰導向攻擊者；0.55.0（11-30）修補，Docker 發行說明未查 |
 | 官方 DOCX／PPTX／XLSX 技能會沿用暫存目錄裡已存在的 `lo_socket_shim.so`，預放惡意檔即可執行程式碼 | 跑這些技能前確認暫存目錄沒有來路不明的 `lo_socket_shim.so`；別在多人共用主機上跑 | 在 Unix socket 被封鎖的多人共用 Linux 環境，用這三個技能處理 Office 檔的人 | 🔴 | 公開 repo 12-22 版仍直接沿用（2026-12-26 由本輪 5c 查證時 clone 公開 repo 實查 [`skills/docx/scripts/office/soffice.py`](https://github.com/anthropics/skills/blob/main/skills/docx/scripts/office/soffice.py)）；未見官方聲明 |
+
+- **假下載／假安裝頁是同一條路的三起後續**（官方皆未回應）：11-04 新變種即使改密碼仍可濫用既有 token；11-23 惡意 Google 廣告偽冒下載頁鎖定 Mac；12-21 GBHackers News 稱 Bing 搜尋結果出現偽裝成 Claude Code／Codex 安裝頁的惡意網站（單一來源、僅標題）。
 
 Auto 模式那一列的三個數字（89%／0%／60–80%）差在哪見下方「[[#官方現在擋到哪]]」，逐則證據見 [[topics/ai-agent-safety-prompt-injection#技術彙整]]。
 

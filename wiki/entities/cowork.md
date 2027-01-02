@@ -44,7 +44,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 現況
 
 **12-14～12-17 兩項 Enterprise 管理功能進入 beta（官方 Claude Changelog）：**
-- **Model router**：符合資格的 Claude Enterprise 組織管理員可在 Organization settings > Models 開啟 Auto，由系統替每個新對話挑模型與推理強度，目前僅限整合後的 Claude 體驗介面（[來源](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
+- **Model router**：符合資格的 Claude Enterprise 組織管理員可在 Organization settings > Models 開啟 Auto（Auto 實際會挑哪幾款、各款差在哪見 [[topics/model-comparison]]），由系統替每個新對話挑模型與推理強度，目前僅限整合後的 Claude 體驗介面（[來源](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
 - **Smart Reports MCP**：Claude Enterprise 管理員可在一般對話問 Claude「組織怎麼用 Claude」，並對照 CRM 等既有連接器資料核對；須 Owner 在組織設定開啟、個別使用者再各自開啟才看得到數據，啟用後數據約需幾天才到齊（[來源](https://claude.com/changelog/smart-reports-mcp)，2026-12-17）。
 
 **10-06 官方工程師說明架構轉雲端原因：** Simon Willison 部落格轉引 Anthropic 工程師 Felix Rieseberg：舊版 Cowork 推論雖在雲端，工具呼叫卻在使用者電腦上的 Anthropic VM 執行（考量能力與安全隔離），但犧牲硬碟、電池與效能，闔上筆電即中斷；新版推論與 VM 皆移至雲端，每個 session 各自獨立沙箱。r/ClaudeAI 使用者追問本機殘留 VM 是否會被自動移除以拿回硬碟空間，官方文件尚未表態。

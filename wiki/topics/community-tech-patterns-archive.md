@@ -1468,7 +1468,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有模式的關係：** 補上「Multi-agent 架構」既有 orchestrator 分派技巧四個具名實作，共通取向是跨 harness 的控制/編排層；claude-ops 額外擴及業務流程自動化，暫觀察是否構成獨立分支；並行 agent 調度屬大型 codebase 特有痛點，主線填並行規模。
 - **可信度註記：** zeron／claude-ops／VibeAround forks 占星數 8%–12%（正常範圍），皆有 open issues 實質往來。
   - coco forks 僅占星數約 2.4%（偏低），但 open issues 71 筆有實質往來且近期持續 commit，非「異常高星數無佐證」情況，收錄但保留觀察；四者皆僅 GitHub Search 單一來源，無獨立第三方採用回饋。
-- **來源：** GitHub Search；[zeron](https://github.com/zeronsh/zeron)（2,235★）、[claude-ops](https://github.com/Lifecycle-Innovations-Limited/claude-ops)（524★）、[VibeAround](https://github.com/jazzenchen/VibeAround)（523★）、[coco](https://github.com/coco-research/coco)（502★）
+- **來源：** GitHub Search；[zeron](https://github.com/zeronsh/zeron)（2,235★）、[claude-ops](https://github.com/Lifecycle-Innovations-Limited/claude-ops)（原文已失效）（524★）、[VibeAround](https://github.com/jazzenchen/VibeAround)（523★）、[coco](https://github.com/coco-research/coco)（502★）
 - **成熟度：** ⏳ 新興（本庫首次收錄，皆為單一團隊工具，尚無社群採用回饋數據）
 
 #### mixpeek/amux：開源 AI coding agent 控制平面，共享看板調度 Claude Code／Codex／Gemini 平行 worker（2026-09-25）

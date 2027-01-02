@@ -1248,6 +1248,118 @@
       ],
       "reviewed": "2026-12-26",
       "why": "共同落地的是 09-15 官方額度說明文件，事實的家是 entities/pricing；claude-code 已連 pricing 母頁，pricing-history 是它的子故事，直接互連會長出第三份副本"
+    },
+    {
+      "pages": [
+        "entities/opus-5-5",
+        "topics/community-tech-discussions"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "兩則共同落地新聞講的是「Opus 5.5 查授權查過頭」，事實的家是 topics/code-quality-decline 與 product-vulns，兩頁皆已連向；直接互連會在模型頁與爭論頁之間長出第三份副本（同 2026-09-12 已登記的 opus-5 那對）"
+    },
+    {
+      "pages": [
+        "topics/market-signals-legal",
+        "topics/recursive-self-improvement"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "market-signals 四子頁是判讀層（教學型事件研究），事實的家在安全政策各頁；母頁 market-signals 的路由表已指向事實頁，判讀層與事實層互連會讓同一事實出現第三份敘述"
+    },
+    {
+      "pages": [
+        "topics/market-signals-legal",
+        "topics/rsi-company-disclosures"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "同上：判讀層對事實層，Risk Report 的事實住 rsi-company-disclosures，判讀住 market-signals-legal，母頁路由已連"
+    },
+    {
+      "pages": [
+        "entities/addy-osmani",
+        "topics/market-signals-legal"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "同上：人物頁記他說了什麼，market-signals-legal 記這則消息怎麼判讀，兩者不是同一個事實；裝置掃描事件的事實家在 ai-agent-safety-product-vulns，兩頁皆已連向"
+    },
+    {
+      "pages": [
+        "entities/fable-5",
+        "topics/market-signals-customers"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "同上：Fable 5.2 發布的事實住模型頁，market-signals-customers 只放該消息的投資判讀，母頁路由已連"
+    },
+    {
+      "pages": [
+        "entities/haiku-5-5",
+        "entities/sonnet-5"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：兩者同屬模型頁、被同一批模型頁引用，但 Haiku 5.5 與 Sonnet 5（Legacy）沒有共同議題；跨代比較的家是 topics/model-comparison，兩頁皆已連向"
+    },
+    {
+      "pages": [
+        "topics/anthropic-agent-stack",
+        "topics/community-cost"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：官方 agent 堆疊與社群成本觀測沒有共同結論；成本面的路由在 coding-workflow-guide 與 community-tech-tools，兩頁皆已連向"
+    },
+    {
+      "pages": [
+        "entities/claude-duet",
+        "entities/claude-ship"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：兩個產品只因同為 feature-radar 與 pricing-history 所引用而相鄰，彼此無共同議題"
+    },
+    {
+      "pages": [
+        "topics/ai-agent-safety-injection-defense",
+        "topics/ai-eval-boundary-incidents"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：注入防法與評測越界分屬 ai-agent-safety 母頁的兩類，母頁「五類各自走到哪」已是它們的共同入口，子頁互連會繞過母頁路由"
+    },
+    {
+      "pages": [
+        "topics/enterprise-tool-tracker",
+        "topics/market-signals-legal"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：企業採用追蹤是事實層、market-signals-legal 是判讀層，理由同前述判讀層各對"
+    },
+    {
+      "pages": [
+        "topics/community-cost",
+        "topics/llm-wiki-pattern"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：成本觀測與 LLM wiki 模式無共同結論，只因同被社群各頁引用而相鄰"
+    },
+    {
+      "pages": [
+        "entities/claude-mods",
+        "entities/managed-agents"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：兩個產品頁只因同被 feature-radar 與 anthropic-product-matrix 引用而相鄰，彼此無共同議題"
+    },
+    {
+      "pages": [
+        "topics/community-pattern-trends",
+        "topics/other-models"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：社群趨勢與別家模型無共同結論；跨家比較的家是 model-comparison 與 model-task-leaderboard"
+    },
+    {
+      "pages": [
+        "entities/haiku-5-5",
+        "entities/pricing-incidents"
+      ],
+      "reviewed": "2027-01-02",
+      "why": "結構推論：Haiku 5.5 的分段計價事實住模型頁與 pricing，計費事故住 pricing-incidents，三者已透過 pricing 相連，模型頁直連事故頁會多出一條無結論的邊"
     }
   ]
 }

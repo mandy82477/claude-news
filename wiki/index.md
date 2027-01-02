@@ -66,7 +66,7 @@
 | [[entities/claude-meetings]] | feature | 🛠️ 工具/功能 | beta | Claude 以可見參與者身分加入 Google Meet、邊開會邊整理紀錄與待辦的 beta（Team／Enterprise，Auto-join 暫停中） |
 | [[entities/claude-ship]] | product | 🛠️ 工具/功能 | beta | Claude Ship：Code Review、PR Steward、Claude Approvals 三個 GitHub PR agent；限 Team／Enterprise，按 token 另計費 |
 | [[entities/claude-security]] | product | 🛠️ 工具/功能 | beta | Claude Security 資安產品，情境化安全評估，整合於 Claude Code 開發環境　↳ 子故事：[[entities/claude-security-archive]] |
-| [[entities/openclaw]] | product | 💼 商業 | active | 第三方 agentic 工具，歷經禁令後 6/15 起恢復允許但改走信用池 API 費率計費　↳ 子故事：[[entities/openclaw-archive]] |
+| [[entities/openclaw]] | product | 💼 商業 | active | 第三方 agentic 工具，歷經禁令後恢復允許；信用池計費方案已於 06-16 暫停，用量仍計入訂閱額度　↳ 子故事：[[entities/openclaw-archive]] |
 | [[entities/google-investment]] | event | 💼 商業 | resolved | Google 投資 400 億美元歷史記錄，含循環算力交易結構　↳ 子故事：[[entities/google-investment-archive]] |
 | [[entities/bernanke]] | person | 👤 人物 | active | 前聯準會主席，2026-07-09 加入 Anthropic 長期利益信託（Long-Term Benefit Trust）董事會 |
 | [[entities/boris-cherny]] | person | 👤 人物 | active | Claude Code 打造者與負責人，「Loops 是未來」設計哲學；07-17 稱同時執行數千個 Claude Code agent（出處已查實）　↳ 子故事：[[entities/boris-cherny-archive]] |
@@ -125,7 +125,7 @@
 | [[entities/satya-nadella]] | person | 👤 人物 | active（單一來源） | Microsoft 執行長；2026-11-22 公開承認 VS Code 稱霸十年後六個月內被 Claude Code 搶走存在感（Windows Latest，未附具名或數量佐證） |
 | [[entities/max-tegmark]] | person | 👤 人物 | active（單一來源） | MIT 物理學教授、Future of Life Institute 創辦人；2026-11-24 稱 Anthropic 員工私下談論「奪取世界」（Novara Media，未附具體對話紀錄或第二方證實） |
 | [[entities/neel-nanda]] | person | 👤 人物 | active | Google DeepMind 可解釋性團隊負責人；2026-12-19 辭職並警告 AI 風險堪比「核災」，多家媒體具名確認　↳ 詳見 [[topics/ai-talent-flow]] |
-| [[entities/sholto-douglas]] | person | 👤 人物 | active | Anthropic 員工；2026-12-26 首次證實 Opus 5.6 護欄過嚴，稱是內部生產力單一最大拖累　↳ 詳見 [[topics/claude-research-use-restrictions]] |
+| [[entities/sholto-douglas]] | person | 👤 人物 | active | Anthropic 員工；2026-12-26 公開承認 Opus 5.6 對規則與護欄過於偏執，稱是內部生產力單一最大拖累　↳ 詳見 [[topics/claude-research-use-restrictions]] |
 ---
 
 ## Topics（進行中議題）
@@ -153,11 +153,11 @@
 | [[topics/ai-agent-safety]] | 🏛️ 政策/安全 | ongoing | AI agent 安全入口：現在什麼打得到你、官方擋到哪（沙箱才是安全邊界，Auto 與 deny-list 都不是）；提示注入、注入防法與別家 agent 中招、產品漏洞與誤操作、網攻與防守方放行各一個子頁　↳ 子故事：[[topics/ai-agent-safety-archive]]、[[topics/ai-agent-safety-cyber]]、[[topics/ai-agent-safety-injection-defense]]、[[topics/ai-agent-safety-product-vulns]]、[[topics/ai-agent-safety-prompt-injection]]、[[topics/ai-eval-boundary-incidents]] |
 | [[topics/anthropic-government-policy]] | 🏛️ 政策/安全 | ongoing | 出口管制已解除；現有九條線在動——五角大廈供應鏈風險黑名單上訴法院維持（09-25）、FTC 產品風險調查已發傳票（10-15），另三條已改到你的 Claude　↳ 子故事：[[topics/anthropic-government-policy-archive]] |
 | [[topics/official-community-gap]] | 🛠️ 工具/功能 | ongoing | 社群喊的痛，官方補了哪幾個、哪幾個還沒補、為什麼沒補　↳ 子故事：[[topics/official-community-gap-archive]] |
-| [[topics/anthropic-agent-stack]] | 🛠️ 工具/功能 | ongoing | 官方 agent 積木總覽：九塊積木各自為什麼出、讓你多做出什麼、怎麼疊；選型表與六層架構收附錄　↳ 子故事：[[entities/managed-agents]]、[[entities/managed-agents-archive]] |
+| [[topics/anthropic-agent-stack]] | 🛠️ 工具/功能 | monitoring | 官方 agent 積木總覽：九塊積木各自為什麼出、讓你多做出什麼、怎麼疊；選型表與六層架構收附錄　↳ 子故事：[[entities/managed-agents]]、[[entities/managed-agents-archive]] |
 | [[topics/anthropic-product-matrix]] | 🛠️ 工具/功能 | ongoing | 產品 × 功能對照表：Claude app、Claude Code、Tag、Platform、Duet 五欄 × 15 項功能，每格附官方來源；產品專屬功能與專用版另列 |
 | [[topics/coding-workflow-guide]] | 💻 開發實務 | ongoing | 🗓️ 週更（官方指南每日） 程式開發實戰手冊：用 Claude Code 寫程式時，每個流程階段官方怎麼做、社群補了什麼、哪裡還沒有答案——照階段查，不照工具查 |
 | [[topics/enterprise-cost-management]] | 💼 商業 | monitoring | 企業規模採用 Claude 的成本結構挑戰：Uber/Microsoft 案例、缺失工具、因應策略；11-23 新增即時成本控管功能報導　↳ 子故事：[[topics/enterprise-cost-management-archive]] |
-| [[topics/enterprise-tool-tracker]] | 💼 商業 | ongoing | 大型企業現在用哪套 AI 編碼工具、換過什麼；Alibaba 已禁用 Claude Code　↳ 子故事：[[topics/enterprise-tool-tracker-archive]] |
+| [[topics/enterprise-tool-tracker]] | 💼 商業 | monitoring | 大型企業現在用哪套 AI 編碼工具、換過什麼；Alibaba 已禁用 Claude Code　↳ 子故事：[[topics/enterprise-tool-tracker-archive]] |
 | [[topics/anthropic-business]] | 💼 商業 | ongoing | Anthropic 的錢現在怎樣：指標表與 IPO 一句；往下鑽合作與算力（含跟 Google／Amazon／Microsoft 的關係）、風險與商業模式、上市與財報（含掛牌後股價離發行價多遠）　↳ 子故事：[[topics/anthropic-business-archive]]、[[topics/anthropic-business-risks]]、[[topics/anthropic-ipo]]、[[topics/anthropic-partnerships-compute]] |
 | [[topics/market-signals]] | 💼 商業 | ongoing | 投資訊號判讀（每日，判讀分四條子線）：先列買得到的標的，再照分析師六問逐則判，兩週後結算（教學型事件研究，非投資建議；事實在商業各頁）　↳ 子故事：[[topics/market-signals-archive]]、[[topics/market-signals-compute]]、[[topics/market-signals-customers]]、[[topics/market-signals-ipo]]、[[topics/market-signals-legal]] |
 | [[topics/market-lessons]] | 💼 商業 | ongoing | 投資判讀教材（週更）：判讀沉澱出的課程表（一課一列、押對了嗎）、未上市消息線各走到哪、S-1 先看五處 |
