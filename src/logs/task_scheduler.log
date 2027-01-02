@@ -2292,3 +2292,13 @@ ABORTED: src/gathered_archive/2026-12-04.json 不存在（cp 失敗），src/gat
 [cloud weekly-wiki-lint-cloud CHECKPOINT 2027-01-02T03:42:12Z] 2 A 段與 B 段（5a–5o）全部完成；下一步 C 段 6a–6l
 [週六 2027/01/02 04:08:23.00] Weekly lint OK (cloud) - 修 20 頁（另補連結 7 處、死鏈補註 7 筆），5c 清零 94→0，12 項本機承接（含 6j 對抗輪 🔴4／🟡12），測試綠（1873 案例）／gate 放行（0 輪修復迴圈）／build 成功（175 wiki 頁）／push 1 次
 [cloud daily-news-pipeline-cloud STARTED 2027-01-02T12:07:46Z]
+[週六 2027/01/02 12:07:46.00] === Agent pipeline start (2027-01-02) ===
+[週六 2027/01/02 12:07:46.00] Aggregator OK（當日抓料已就緒，GitHub Actions daily-gather 先行完成；60 則）
+[週六 2027/01/02 13:13:13.00] Wiki ingest OK（六記者＋分類複核＋投資分析全數回報；品質修正：商業記者原寫入 1 則僅標題來源的股價事實被 check_title_only_writes.py 擋下，已 git checkout 還原並重報；分類回退 1 則 Cogore 排除→模型，查證後判定已有更強官方來源不需寫入）
+[週六 2027/01/02 13:14:20.00] Reader digest OK（12 頁當日最新動態，WARN 0）
+[週六 2027/01/02 13:15:08.00] Building web reader...
+測試全綠 - web build 放行
+REPAIRED: 補跑 devpractice_diff.py mark 並 commit data/devpractice_state.json（gate 原擋下因收尾 commit 漏帶開發實務基準線推進）
+[週六 2027/01/02 13:16:20.00] Single push done (news + wiki + web)
+[週六 2027/01/02 13:16:51.00] === Pipeline complete (agent) ===
+[週六 2027/01/02 13:16:51.00] NOTE: push 了兩次（98594f8 web 建置、df3326c frontmatter／publisher 衍生重算）——後者是主編遺漏：gen_wiki_frontmatter.py／enrich_attribution_publisher.py 在 build_web.py 之前跑完，但 Step 5 commit 時只 git add 了 web_reader/，漏帶這兩支腳本改到的 wiki/ 與 data/source_attribution.jsonl，push 後才發現工作樹未乾淨並補 commit＋補推。兩次 push 間隔約 1 分鐘、web_reader/ 內容未變，未造成部署搶佔；下次收尾 commit 清單應明確納入這兩支衍生重算腳本的輸出。
