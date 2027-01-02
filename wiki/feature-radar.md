@@ -2,7 +2,7 @@
 
 追蹤 Anthropic 官方發布的 Claude / Claude Code 功能熱度與試用價值；僅收官方 changelog、release note 或官方公告，社群工具見 [[topics/community-tech-tools]]。
 
-**最後更新：** 2026-12-31
+**最後更新：** 2027-01-02
 
 > **本日熱度更新**（2026-12-31）
 > 今日無官方發布（category=official 零條目），無新功能、無既有條目熱度變動。「⭐ 現在值得跟的三件」維持不動。
@@ -90,7 +90,8 @@
 12-04 重算：Personal Finance 今日試用價值 ⏳ 觀望→⚡ 有條件推薦（官方確認唯讀存取與資金／廣告邊界）、熱度升至 🔥🔥🔥🔥，進候選池並達標，換入第 2 格；Enterprise Admin Console 熱度今日亦升（🔥→🔥🔥）但未達 🔥🔥🔥🔥 門檻，不進候選池。候選池內達標者僅 2 項（Fable 5.2／Mythos 5.2、Personal Finance），時間閘放寬至 60 天後仍無第三項達 🔥🔥🔥🔥＋✅／⚡，依規則不補舊條目湊數，本節僅列 2 件。
 
 12-12 重算：Code Mode（🔥🔥🔥🔥🔥，發布距今 30 天）試用價值 ⏳→⚡（XDA 作者用 2.1.337 官方版實測，官方文件已載開法），達標進榜，補上原本空著的第 3 格；Fable 5.2／Mythos 5.2 與 Personal Finance 無更新且達標的替補，維持。
-12-19 重算（/wiki-lint 5a）：本輪掃 ≥🔥🔥 共 24 條，三條零命中降一格——Claude Code Projects 改版 🔥🔥→🔥、Auto mode 免計費 server-side classifier 🔥🔥🔥🔥→🔥🔥🔥、Claude Fable 5.1 🔥🔥🔥→🔥🔥（皆非 ⏰ 倒數中、本輪無其他變動，不適用例外）。⭐ 三件候選池內無新達標者（Artifact 安裝為 app 🔥🔥🔥🔥 仍 ⏳ 觀望、Claude Ship 🔥🔥🔥🔥🔥 仍 ⏳ 觀望，皆未達 ✅／⚡ 門檻），維持 Fable 5.2／Mythos 5.2、Personal Finance、Code Mode 三格不動。 %%
+12-19 重算（/wiki-lint 5a）：本輪掃 ≥🔥🔥 共 24 條，三條零命中降一格——Claude Code Projects 改版 🔥🔥→🔥、Auto mode 免計費 server-side classifier 🔥🔥🔥🔥→🔥🔥🔥、Claude Fable 5.1 🔥🔥🔥→🔥🔥（皆非 ⏰ 倒數中、本輪無其他變動，不適用例外）。⭐ 三件候選池內無新達標者（Artifact 安裝為 app 🔥🔥🔥🔥 仍 ⏳ 觀望、Claude Ship 🔥🔥🔥🔥🔥 仍 ⏳ 觀望，皆未達 ✅／⚡ 門檻），維持 Fable 5.2／Mythos 5.2、Personal Finance、Code Mode 三格不動。
+01-02 重算（/wiki-lint 5a）：本輪掃 ≥🔥🔥 共 26 條，**降 3 條**——Artifact 安裝為獨立應用程式 🔥🔥🔥→🔥🔥、Claude Ship 🔥🔥🔥🔥→🔥🔥🔥、Claude Sonnet 5 🔥🔥🔥→🔥🔥（三者近 4 週日報零命中，逐條看過命中原文行；Sonnet 5 另以不接小數點的字面比對排除 5.5／5.6 的假命中）。**升 1 條**：Model Hardware Standard 🔥→🔥🔥（12-17 官方宣布與 Arm 合作擴大適用裝置，已移除「此後未見後續報導」註記）。其餘 22 條皆有真命中不降；⏳ 逾 90 天共 22 條，全部已帶註記，逐條複查近 4 週後續後**僅 MHS 一條有後續**，其餘維持註記不重複處置。⭐ 三件候選池內無新達標者（Claude Ship 降為 🔥🔥🔥 後已不符 🔥🔥🔥🔥 門檻；Opus 5.6 🔥🔥🔥🔥🔥 仍 ⏳ 觀望），三格維持不動。 %%
 
 ---
 
@@ -139,9 +140,9 @@
 | **`claude mcp add --web`**（終端機新增遠端 MCP 連接器，僅付費方案；v2.1.335） | 2026-12-03 | 🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code v2.1.332→v2.1.353：MCP 伺服器技能**（`/` 選單顯示 `server:skill`；同版新增 PreSkillShellCommand hook；12-18 轉正式發布脫離 beta） | 2026-11-25（12-18 轉正式發布） | 🔥 | ⏳ 觀望 | 正式發布 |
 | **檔案傳送／儲存＋已連接應用程式**（雙向交換檔案，12-18 轉正式發布） | 2026-11-25（12-18 轉正式發布） | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Artifact 安裝為獨立應用程式**（beta，可裝到 Mac／Windows 成獨立視窗 app；11-26 起免費方案亦可安裝） | 2026-11-24 | 🔥🔥🔥 | ⏳ 觀望 | Beta（Mac／Windows，含免費方案） |
+| **Artifact 安裝為獨立應用程式**（beta，可裝到 Mac／Windows 成獨立視窗 app；11-26 起免費方案亦可安裝） | 2026-11-24 | 🔥🔥 | ⏳ 觀望 | Beta（Mac／Windows，含免費方案） |
 | **Background Tasks**（背景任務功能，正式轉為 GA，不再是 beta） | 2026-11-24 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
+| **Claude Ship**（Code Review＋PR Steward＋Claude Approvals 三個 PR agent；限 Team／Enterprise，按 token 從 usage credits 扣） | 2026-11-23 | 🔥🔥🔥 | ⏳ 觀望 | Code Review 正式；Steward／Approvals Beta |
 | **Enterprise Admin Console 組織登入**（`claude auth login` 自動套用受管組織設定與雲端供應商，v2.1.330；v2.1.336 擴及套用組織端 hooks 與一個 status line） | 2026-11-20 | 🔥🔥 | ⏳ 觀望 | 正式發布 |
 | **Claude Code Projects 改版**（對話式協調，自動拆解任務／平行協調多工作線，beta） | 2026-11-14 | 🔥 | ⏳ 觀望 | Beta（11-30 起含 Team／Enterprise） |
 | **Claude Desktop Release Channel**（選擇 Desktop 更新走哪個版本頻道，Stable 維持現狀） | 2026-11-17 | 🔥 | ⏳ 觀望 | 正式發布 |
@@ -197,7 +198,7 @@
 | **PreModelSwitch／PostModelSwitch Hook 事件**（v2.1.251，可攔截/確認/標註模型切換，SessionStart resume 回傳新鮮度） | 2026-08-28 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **SDK files／skills 命名空間轉正**（TypeScript sdk-v0.122.0／Python v1.2.0，beta 介面形狀改為 GA） | 2026-08-27 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **SendFeedback 工具**（v2.1.247，出錯時草擬回報、經 `/feedback` 送出）（2026-08-27 公告，此後未見後續報導） | 2026-08-27 | 🔥 | ⏳ 觀望 | 正式發布 |
-| **Model Hardware Standard**（統一介面供 Claude 操作機器人與實驗室儀器）（2026-08-27 公告，此後未見後續報導） | 2026-08-27 | 🔥 | ⏳ 觀望 | Research Preview |
+| **Model Hardware Standard**（統一介面供 Claude 操作機器人與實驗室儀器；2026-12-17 官方宣布與 Arm 合作擴大適用裝置範圍） | 2026-08-27 | 🔥🔥 | ⏳ 觀望 | Research Preview |
 | **Cowork 記憶功能整合**（設定 > Memory > Topics，跨 web/App/Cowork 共用記憶，敏感主題預設關閉） | 2026-08-25 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **anthropic-sdk-python 1.0.0**（httpx2 Breaking Change，⚠️ 無過渡期） | 2026-08-20 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **keybindingFlavor readline 模式**（v2.1.238，可選提示列刪除鍵行為；v2.1.261 起失效） | 2026-08-20 | 🔥 | ❌ 暫不推薦 | 正式發布 |
@@ -233,7 +234,7 @@
 | **Reflect with Claude**（即 Monthly Recap，Settings 內使用模式儀表板） | 2026-07-09 | 🔥 | ⚡ 有條件推薦 | 正式發布（Free／Pro／Max／Ultra，web／desktop） |
 | **Claude Cowork 行動版 / 網頁版**（雲端持續執行，闔上裝置任務不中斷，首波 Max 訂閱戶，涵蓋政府客戶） | 2026-07-07 | 🔥 | ⚡ 有條件推薦 | Preview（限 Max） |
 | **`/config` Dynamic workflow size**（v2.1.202，調整動態工作流 agent 規模 小/中/大，建議性引導值） | 2026-07-07 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
-| **Claude Sonnet 5**（Claude Code v2.1.197 新預設，1M context，$2/$10 per Mtok 標準價，原 8/31 到期已於 08-10 永久化） | 2026-07-01 | 🔥🔥🔥 | ✅ 強烈推薦 | 正式發布 |
+| **Claude Sonnet 5**（Claude Code v2.1.197 新預設，1M context，$2/$10 per Mtok 標準價，原 8/31 到期已於 08-10 永久化） | 2026-07-01 | 🔥🔥 | ✅ 強烈推薦 | 正式發布 |
 | **Claude Science**（科學家專用 AI 工作台，整合研究工具套件、可稽核 artifact、彈性雲端運算） | 2026-07-01 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **Org Default Model**（Claude Code v2.1.196，管理員設定組織預設模型，使用者 `/model` 顯示「Org default」） | 2026-06-29 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
 | **`CLAUDE_CODE_DISABLE_MOUSE_CLICKS` 環境變數**（Claude Code v2.1.195，全螢幕模式停用滑鼠點擊/拖拉/懸停） | 2026-06-26 | 🔥 | ⚡ 有條件推薦 | 正式發布 |
@@ -2114,6 +2115,8 @@ npm install @anthropic-ai/sdk@latest     # TypeScript，需 sdk-v0.122.0+
 **為何熱：** 同日 Bloomberg、Ars Technica、Financial Times 三家重量級媒體跟進報導，Ars Technica 並解析其技術框架。
 
 **現在要試嗎：** 研究預覽階段，一般開發者暫無可用管道，建議觀望。
+
+**2026-12-17 後續：** 官方宣布與 Arm、HHMI Janelia Research Campus 合作滿一年，把 MHS 擴大適用到更廣泛的設備，Arm 協助打造其中的連網功能；[官方公告](https://www.anthropic.com/news/model-hardware-standard-arm)，2 個來源同日報導。**仍在研究預覽階段**，一般開發者仍無可用管道。
 
 **注意事項：** 官方尚未公布開發者可用的 API／SDK 呼叫方式，可用範圍待補。（不列入 [[topics/official-community-gap]] 產品化矩陣——這是全新硬體操作能力領域，非既有社群痛點的官方回應）
 

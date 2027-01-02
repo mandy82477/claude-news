@@ -29,12 +29,140 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-discussions]]
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-22
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-06-30
 
 > 本頁保存 [[topics/community-tech-discussions]] 被搬離主頁的原始討論筆記，一字不刪。想知道現在吵到哪，回主頁的「現在吵到哪」。
 
 ---
+
+## 2026-10
+
+#### 推文指控 Anthropic 封鎖涉及「訓練更大模型」用途的使用者，HN 留言主張專業使用者自備替代模型（2026-10-31）
+
+- **來源：** 「Anthropic blocks users for anything touching training larger models」（Hacker News，232 分，原推文 @jiahaoshao1）；[原文](https://twitter.com/jiahaoshao1/status/2116475922190922088)
+- **核心論點：** 一則推文指稱 Anthropic 會封鎖任何涉及訓練更大模型的使用者；HN 熱門留言的重點不在封鎖本身，而是專業使用者應主動培養替代模型與備援，並盡量讓整體生態開放、標準化、可移植。
+- **關鍵回響：**
+  - 📝 留言形容 Anthropic 立場鮮明且偏理想主義，已做出務實取捨、放棄一整塊使用情境（細節未載）。
+- **收斂結論：** 無——僅推文單方說法，封鎖的實際範圍與判定條件未載，官方未回應。與 2026-10-30 的遊戲重寫限制指控同屬「Anthropic 用途限制」類，各為獨立單一推文，彼此不互證。
+
+#### Anthropic 疑似限制用 Claude 重寫／移植既有電子遊戲，引發「AI 公司該不該決定你能編譯什麼」爭論（2026-10-30）
+
+- **來源：** 「Anthropic Cracking Down on Video Game Rewrites」（Hacker News，原推文 @chasmmmmmmmmmmm）
+- **核心論點：** 一則推文指控 Anthropic 開始限制使用者用 Claude 重寫或移植既有電子遊戲；留言區爭論 devtools 公司是否該決定使用者能編譯出什麼程式，另一派指控 Anthropic（及其他廠商）訓練時大量收割網路程式碼卻不顧授權。
+- **關鍵回響：**
+  - 📝 反對限制：主張 AI 公司不該扮演「決定你能不能編譯」的角色，否則 AI 會從技術淪為意識形態審查。
+  - 📝 質疑 Anthropic 立場一致性：指出 Anthropic 本身訓練資料的授權合法性也有爭議，兩者對照顯得矛盾。
+- **收斂結論：** 無——單一推文引發的爭論，尚無官方說明限制範圍或理由，亦無第二個獨立來源佐證「限制」確實發生。
+
+#### 團隊用 Claude 打造出可在瀏覽器分頁內執行的完整 PS2 模擬器 TabStationToo（2026-10-29）
+
+- **來源：** We used Claude to get a full PS2 emulator running in a browser tab: TabStationToo — Reddit / r/ClaudeAI（週熱門，0 留言）；[原文](https://www.reddit.com/r/ClaudeAI/comments/1xigpgr/we_used_claude_to_get_a_full_ps2_emulator_running/)
+- **核心論點：** 團隊用 Claude 協助打造出能在瀏覽器分頁內直接執行的完整 PS2 模擬器 TabStationToo。
+- **關鍵回響：**（0 留言，本次摘要未提供技術細節或留言區佐證）
+- **收斂結論：**（無）單篇展示性貼文，技術實作細節未見於本次摘要；本頁僅記錄其作為「Claude 能完成硬核技術挑戰」案例的熱度訊號。
+
+#### 官方隱私文件：按意見回饋鍵或自行同意，商業方案對話也可能被用於訓練（2026-10-27）
+
+- **來源：** Giving chat feedback gives Anthropic your data — Hacker News ＋ HN Repo Bridge（100 分，2 個來源）；[原文](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)
+- **核心論點：** 官方隱私文件載明 Claude for Work、Anthropic API 等商業方案預設不用輸入輸出訓練模型，但使用者透過 👍👎 意見回饋鍵主動回報、或另行選擇同意後，當次對話與 coding session 即可能被收進訓練。
+- **收斂結論：**（無）單篇官方文件引發 HN 熱議，商業方案的計費與條款面見 [[topics/anthropic-business]]，本頁只記這則「按個讚等於同意訓練」認知落差的社群反應規模。
+
+#### GVS5H Harness 宣稱 5 個 Qwen3.8-27B 模型打平 Fable 5，HN 質疑題庫遭污染、缺現行模型對照（2026-10-25）
+
+- **來源：** Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness — Hacker News ＋ HN Repo Bridge（171 分，2 個來源）；[原文](https://github.com/slee-persis/GVS5H)
+- **核心論點：** 一款開源評測 harness（GVS5H）測出 5 個 Qwen3.8-27B 模型，在一份飽和 coding benchmark 上大致追平 Fable 5；HN 熱門留言質疑該題庫（題目橫跨 2023-05～2025-04）幾乎必然已遭污染，且未比對 Astra／Sol／Fable 5.1／Opus 5.5 等現行主力模型。
+- **關鍵回響：**
+  - 📝 反駁：留言指出該基準非 agentic 工作實測，而現行模型優化方向正是 agentic 行為，可能讓 Qwen 看起來比實際更強（推論）。
+- **收斂結論：**（無）單篇 HN 討論，尚無第三方重跑驗證或官方回應；本頁僅記錄評測方法學本身受到的質疑，Fable 5 實際表現與模型對照見 [[entities/fable-5]]。
+
+#### Show HN: gojko/lights-on-software-factory——無人值守軟體工廠骨架自稱省 80% token 成本（2026-10-20）
+
+- **來源：** Show HN: Lights-on software factory boilerplate for Claude Code — Hacker News（15 分，2 個來源）；[原文](https://github.com/gojko/lights-on-software-factory)
+- **核心論點：** 作者釋出以 Votito 專案實戰經驗為基礎的「無人值守軟體工廠」骨架，供 Claude Code 使用；聲稱其編排器相較純 Claude 工作流執行，token 成本降低約 80%。
+- **關鍵回響：**
+  - 📝 追問：留言詢問多個 agent 需要不同存取權限時，憑證與外部 API 存取如何分配（暫無作者回覆紀錄）。
+- **收斂結論：**（無）單一作者釋出之骨架專案，80% 成本降低為作者自述，未見第三方量測方法或程式碼層級驗證，暫記為個案觀察。
+
+#### The New Stack 追蹤報導：Torvalds 10-patch 系列合成測試 23 倍吞吐量提升，但審查發現 race condition（2026-10-19）
+
+- **來源：** Torvalds use Claude for bottleneck fix, but race discovered — Hacker News（16 分）；[原文](https://thenewstack.io/torvalds-claude-code-kernel/)
+- **核心論點：** The New Stack 報導 Torvalds 提交的 10 個 patch 在合成測試中達成 23 倍吞吐量提升，處理擱置逾 18 個月的 page cache 效能瓶頸；送審後審查者發現其中存在一個 race condition，Torvalds 本人也提醒真實環境增益會遠小於測試數字。
+- **關鍵回響：**
+  - 📝 補充：延續 2026-10-13 節點提及的 regression／記憶體計數權衡，本篇進一步指出審查抓到具體的 race condition。
+- **收斂結論：**（無）具名使用案例的後續追蹤——高調效能成果與審查流程抓到正確性問題並存；人物背景見 [[entities/linus-torvalds]]，本頁僅記錄這則訊號在社群本身的延燒。
+
+#### dev.to 實測：同一本地模型接三款 coding agent，pi、Codex 全過，Claude Code 僅 7/12（2026-10-16）
+
+- **來源：** Same Local Model, 3 Coding Agents: pi 12/12, Codex 12/12, Claude Code 7/12 on a 6GB GPU — dev.to / #claudecode（2 讚）；[原文](https://dev.to/kunfieldnotes/same-local-model-3-coding-agents-pi-1212-codex-1212-claude-code-712-on-a-6gb-gpu-2f9m)
+- **核心論點：** 作者在同一台 6GB 筆電 GPU 上以 llama.cpp 跑 LFM2.5-24B 與 Qwen3.6-35B 兩顆本地模型，分別接 pi、Codex、Claude Code 三款 agent harness 做相同任務；pi 與 Codex 全數通過（12/12），Claude Code 僅通過 7/12，作者歸因為各 agent 自帶的系統提示詞差異決定了結果。
+- **關鍵回響：**（本次摘要未提供留言區細節，dev.to 讚數本身不具品質指標意義）
+- **收斂結論：**（無）單篇第一手實測，讚數不高，尚無跨平台或後續呼應佐證，暫記為個案觀察；本地模型場景下 harness 系統提示詞差異是否為通用結論，仍待更多樣本覆現
+
+#### Show HN: StarSkirmish Bench 更新——LLM 寫程式對戰星海爭霸基準測試，納入 Anthropic 旗艦模型（2026-10-16）
+
+- **來源：** Show HN: Gemini 4 Argon plays StarCraft — Hacker News（228 分，2 個來源）；[原文](https://starskirmish.com/bench/v0-2/)
+- **核心論點：** 開發者更新「StarSkirmish Bench」——讓 LLM 以 C++ 寫 Protoss bot、限時一小時，對戰其他 LLM 與既有人類寫的 bot，評比《星海爭霸：母巢之戰》戰力的基準測試；本次更新納入 OpenAI、Anthropic、Google、Meta 旗艦模型的對戰結果。
+- **關鍵回響：**（本次摘要未提供留言區正反意見細節，僅見標題、摘要與互動分數）
+- **收斂結論：**（無）屬非程式解題類的新基準展示，Claude／Anthropic 模型具體名次或分數未見於本次摘要（僅標題可考），需讀者自行查閱原文
+
+#### Sunshowers 部落格更新：Anthropic 已回應並補上歸因，原作者確認足夠（2026-10-16）
+
+- **來源：** More on Anthropic's Scion ripping off Mononoke — Hacker News（248 分）；[原文](https://sunshowers.io/posts/anthropic-mononoke-2/)
+- **核心論點：** 延續 10-15 的設計溯源觀察，作者發文更新：Anthropic 員工 Nick G. 已在 Hacker News 上回應，且官方部落格文章已補上足夠歸因；作者在更新中表示自己仍堅持原始技術觀察（設計與 Mononoke 高度相似），但歸因問題視為已解決。
+- **關鍵回響：**（本次摘要未提供留言區細節，僅見標題、摘要與互動分數）
+- **收斂結論：** 歸因爭議本身已落幕——雙方皆無新的反方證據，原作者公開確認補救足夠；設計是否借鏡 Mononoke 這一技術觀察未被官方否認，亦非指控抄襲，商業面意涵仍見 [[topics/anthropic-business]]。
+
+#### Sunshowers 部落格：Scion 的「derived data」設計高度相似於作者 2022 年描述的 Mononoke 系統，延燒進第三天（2026-10-15）
+
+- **來源：** Anthropic's Scion is heavily inspired by Mononoke — Hacker News（395 分）；[原文](https://sunshowers.io/posts/anthropic-mononoke/)
+- **核心論點：** 作者指出 Anthropic 10-13 工程部落格描述 Scion 用「derived data」加速 blame 等操作的設計，與作者本人 2022 年為 Oxide 應徵材料中描述 Meta/Oxide 原始碼控制系統 Mononoke 時的用語幾乎雷同；本文 10-15 衝上 HN 395 分，是「重新設計原始碼控制」話題延燒進第三天，也是當日互動最高的條目。
+- **關鍵回響：**（本次摘要未提供留言區正反意見細節，僅見標題與互動分數）
+- **收斂結論：**（無）屬技術設計溯源觀察，非指控抄襲；是否借鏡 Mononoke 或純屬巧合未見官方回應，商業面意涵仍見 [[topics/anthropic-business]]，本頁僅記錄技術社群對原始碼控制系列話題的持續討論
+
+#### Anthropic 工程部落格「重新設計原始碼控制」登上 HN 熱門，熱度延燒進第二天（2026-10-14）
+
+- **來源：** Redesigning source control at Anthropic — Hacker News ＋ Blog / Simon Willison、Google News / Anthropic、HN Repo Bridge（835 分，6 個來源）；[原文](https://www.anthropic.com/engineering/redesigning-source-control)
+- **核心論點：** Anthropic 工程部落格文章談為因應 Claude 自主產出程式碼規模暴增而重新設計原始碼控制系統；文章 10-13 發布，10-14（第二天）登上 HN 熱門榜，累計拿下 835 分、被 6 個不同來源轉載討論。商業面意涵見 [[topics/anthropic-business]]，本頁僅記錄其在社群本身的討論熱度。
+- **關鍵回響：**（本次摘要未提供留言區正反意見細節，僅見跨平台轉載規模）
+- **收斂結論：**（無）文章內容本身已於 [[news/2026-10-13]] 完整報導；本則只記錄熱度延燒到第二天，非新事實
+
+#### Linus Torvalds 把 Claude Code 協作的 kernel 分支正式送出 patch，親自聲明程式碼由 LLM 完成（2026-10-13）
+
+- **來源：** Linus Torvalds used Claude Code to rewrite how Linux reads cached files — Hacker News（16 分）；[原文](https://startupfortune.com/linus-torvalds-used-claude-code-to-rewrite-how-linux-reads-cached-files/)；Claude Code and Linus Torvalds: the Linux patch tradeoffs — dev.to / #claudecode（2 讚）；[原文](https://dev.to/axrisi/claude-code-and-linus-torvalds-the-linux-patch-tradeoffs-299j)
+- **核心論點：** Torvalds 將 `noref-filemap-read-with-llm` 分支整理成 patch series 貼上 Linux 核心信件列表，cover letter 親自寫下「程式碼、測試、審查與本文初稿皆由 Claude Code 在我指示下完成，效能測量在我自己機器上跑的」。
+- **技術細節：** 修的是多執行緒同時讀同一檔案小區塊時，頁快取需為 folio 做原子參照計數造成的效能瓶頸。
+- **關鍵回響：**
+  - 📝 補充：dev.to 分析指出這組實驗性 patch 降低一項成本的同時，帶來需要權衡的 regression 與記憶體計數方面的副作用
+- **收斂結論：**（無）具名使用從「意外發現分支」升級為「正式提交並親自聲明」；人物背景見 [[entities/linus-torvalds]]，本頁僅記錄這則訊號在社群本身的延燒與技術權衡補充
+
+#### 資安工程師部落格呼籲「拒用 OpenAI 與 Anthropic」（2026-10-12）
+
+- **來源：** Just say no to OpenAI and Anthropic — Hacker News（141 分）；[原文](https://micahflee.com/just-say-no-to-openai-and-anthropic/)
+- **核心論點：** 作者 Micah Lee 自述為資安工程師，讀完 Naomi Klein 與 Astra Taylor 合著《End Times Fascism》後主張，美國前沿實驗室由「不惜燒掉世界也要打造機器神」的創辦團隊主導，呼籲工程師拒絕使用 OpenAI 與 Anthropic 的產品
+- **關鍵回響：**（本次摘要未提供留言區細節，HN 141 分為今日互動量第二高）
+- **收斂結論：**（無）具名資安工程師個人立場文，無社群正反交鋒細節可查，亦無 Anthropic 官方回應；本頁僅記錄這則倫理批判在社群本身的熱度，不代表本庫對其論點背書
+
+#### Linus Torvalds 被發現用 Claude Code 開發 Linux kernel 新分支（2026-10-12）
+
+- **來源：** Linus Torvalds Working on a Hefty Linux Kernel Improvement with Claude Code — Hacker News（25 分）；[原文](https://www.phoronix.com/news/Linus-Torvalds-Claude-Code)
+- **核心論點：** Phoronix 報導 Linus Torvalds 整理 `torvalds/linux.git` 時意外發現自己 repo 多了新分支 `noref-filemap-read-with-llm`，打破他只在主線推 master 的慣例，判讀為正用 Claude Code 開發這項 kernel 新功能
+- **關鍵回響：**（本次摘要未提供留言區細節，HN 25 分）
+- **收斂結論：**（無）具名表態／使用案例，無社群延燒細節可查；Linus Torvalds 本人背景與完整發言見 [[entities/linus-torvalds]]，本頁僅記錄這則「重要人士具名使用」訊號
+
+#### 社群轉述 CrowdStrike 說法：南韓銀行遭攻擊疑似單人結合 Claude Code 等多款 AI 工具完成（2026-10-08）
+
+- **來源：** Last week some of South Korea's biggest banks were hit by a cyberattack... — Reddit / r/LocalLLaMA（週熱門，0 留言）；[原文](https://www.reddit.com/r/LocalLLaMA/comments/1x0n4pt/last_week_some_of_south_koreas_biggest_banks_were/)
+- **核心論點：** 貼文轉述 CrowdStrike 的說法，稱南韓多家大型銀行上週遭遇網路攻擊，整套攻擊鏈可能由單一人士結合開源滲透測試工具 ARTEX，搭配 DeepSeek v4.1-Flash、GLM-5.3、Grok 4.6 與 Claude Code 等多款 AI 工具完成
+- **關鍵回響：**（0 留言，本次摘要未見跟進佐證或社群延燒）
+- **收斂結論：** 後續（2026-10-24）：CrowdStrike 報告（經媒體轉述）證實多款 LLM 並用，以中等信心歸因華語財務動機個人，未歸因國家背景，與本貼文「單人結合多工具」主張大致吻合；攻擊鏈細節與安全意涵見 [[topics/ai-agent-safety]]
+
+#### Claude Code 的「建議訊息」功能，實際上是說給模型自己聽（2026-10-06）
+
+- **來源：** Claude Code's suggested message feature: I think the real customer is the model — Hacker News（255 分）；[原文](https://www.zohaib.cc/blog/smartest-claude-code-feature)（原文已失效，2026-10-09 連結健檢回 404；URL 保留供追溯）
+- **核心論點：** 部落格認為 Claude Code 事後跳出的「建議訊息」實際上是講給模型自己看、不是講給使用者看，並以餵給 LLM 以「start of user」結尾的提示詞會自行接續對話的現象類推這個機制
+- **關鍵回響：**（本次摘要未提供留言區細節，HN 255 分為近期單篇互動量最高的技術評論之一）
+- **收斂結論：**（無）作者對功能設計意圖的個人解讀，無官方回應或第三方驗證；僅標題與摘要可用，留言區正反意見未見細節
 
 ## 2026-09
 

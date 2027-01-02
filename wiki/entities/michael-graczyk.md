@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** 公開主張特定情境下應允許 Claude 致命，隨後刪文
 **首次出現：** 2026-12-28
-**最後更新：** 2026-12-28
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-28
 
 > **具名主張 Claude 可致命，隨後刪文**（2026-12-28）
@@ -46,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 2026-12-28，Hacker News／Kotaku／ZeroHedge 報導，Anthropic 工程師 Michael Graczyk 公開稱「特定情境下應允許 Claude 致命」。事件起於 Anthropic 本週稍早修訂 Claude 憲法，新增條款禁止 Claude 殺害或剝奪「大部分人類」的權力；多倫多大學數學教授 Daniel Litt 追問條款裡「大部分」的邊界，Graczyk 以此回應，貼文隨後遭本人刪除。
 
-他本人稍後（12-28 03:56 UTC）於另一則推文補充論點，稱「掌權精英不需要是人類」。此事與 Claude 憲法修訂的安全政策面見 [[topics/rsi-warnings-reactions]]，本頁僅記錄此人此言。
+他本人稍後（12-28 03:56 UTC）於另一則推文補充論點，稱「掌權精英不需要是人類」。此事與 Claude 憲法修訂的安全政策面見 [[topics/ai-agent-safety-cyber]]，本頁僅記錄此人此言。
 
 ## 核心論述
 
@@ -57,7 +57,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 相關議題
 
-- [[topics/rsi-warnings-reactions]] — 12-28 公開主張特定情境下應允許 Claude 致命，為 Anthropic 憲法修訂爭議的具名案例之一
+- [[topics/ai-agent-safety-cyber]] — 公開主張特定情境下應允許 Claude 致命後刪文，與憲法「不得殺害或剝奪大部分人類權力」條文方向相反
 
 ## 參考來源
 

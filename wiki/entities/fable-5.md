@@ -33,7 +33,7 @@ Anthropic 的旗艦模型系列，2026-06-09 發布 Fable 5，09-01 換代為 Fa
 **領域：** 🤖 模型
 **別名：** Fable 5, Fable 5.1, Fable 5.2, Claude Fable 5.2
 **首次出現：** 2026-06-09
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-16
 
 > **研究動態與下一代傳聞**（2026-12-16）
@@ -195,7 +195,7 @@ Fable 前面有一層安全分類器：請求被判為高風險時不會安靜�
 
 🔎 **查無官方**（標 2026-10-25｜查 Readies Model、Intentions Better｜複 2027-01-16）｜**The Information：Anthropic 準備更懂使用者意圖的模型**（2026-10-19 報導）：2026-11-08 查證，Anthropic 新聞室最新模型公告為 Haiku 5.5（[10-07](https://www.anthropic.com/news/claude-haiku-5-5)），無此款模型任何官方頁面；原文在付費牆內，媒體稱僅單一測試者說法、無型號、時程或規格，亦無第二來源獨立證實。2026-12-05 複查：官方 11-09 已發布 [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)，發布文有客戶稱其「理解每個提示背後的意圖」，但未提此傳聞，亦無法證明 5.2 即傳聞所指，故仍屬查無官方。 2026-12-19 再複查：[anthropic.com/news](https://www.anthropic.com/news)（10-08 至 12-18 的貼文）與[模型總覽](https://platform.claude.com/docs/en/models/overview)仍無此款模型；維持查無官方。
 
-❓ **待查證**（標 2026-12-16｜查 Fable Next｜複 2026-12-30）｜**部分使用者請求被導向未發布模型「Fable Next」**（2026-12-16 報導）：Crypto Briefing 與 TestingCatalog AI News 同日各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型，觸發條件、規模與官方說法均未見報導，僅標題層級、互動數 0。
+❓ **待查證**（標 2026-12-16｜查 Fable Next｜複 2026-12-30）｜**部分使用者請求被導向未發布模型「Fable Next」**（2026-12-16 報導）：Crypto Briefing 與 TestingCatalog AI News 同日各自報導，部分 Claude Code 使用者發現請求被導向此未發布模型，觸發條件、規模與官方說法均未見報導，僅標題層級、互動數 0；已掃日報至 2027-01-01 無後續，官方頁面未查證。
 
 三則是否指同一款模型，目前無證據可判斷。
 

@@ -34,13 +34,17 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 公開評論 Anthropic 對 Claude 類人化與 AI 意識的說法
 **首次出現：** 2026-09-16
-**最後更新：** 2026-12-25
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-02
 
 > **稱 Claude 福祉做法「危險」**（2026-12-02）
 > 2026-12-01 稱 Anthropic 認真對待 Claude 福祉的做法「非常危險」，微軟不會跟進；為 09-16「misguided」批評的升級。
 
 ---
+
+## 現況
+
+2026-12-01，Microsoft AI 執行長 Mustafa Suleyman 稱 Anthropic 認真對待 Claude 福祉的做法「非常危險」，微軟不會跟進。這是 09-16 批評其 Claude 類人化與 AI 意識論述「misguided」之後的升級。
 
 ## 他的四條線各自散在哪
 

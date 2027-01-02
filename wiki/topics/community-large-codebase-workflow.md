@@ -30,11 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-05-02
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2027-01-02
+**最後新聞更新：** 2027-01-02
 
-> **「除錯分工」添兩個靠分工把關的實例，四條線的答案沒變**（2026-12-26）
-> 一則四個角色檔讓審查者沒有編輯工具、開發者不能自己跑測試（12-23），一則兩個 Claude 一寫一驗做完 Apple IIe ROM 複刻（12-17）；並行規模多一個聊天式介面 Vespin（12-21）。皆單一來源。
+> **把關的 AI 自己也會判錯；四條線的答案沒變**（2027-01-02）
+> 兩則單一作者實測一則漏放、一則誤殺（12-20、12-27）；跨工具共用記憶多兩款新工具，多 agent 監看多一款虛擬辦公室介面，都還沒有使用回報。
 
 ---
 
@@ -75,6 +75,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 可觀測性 | 多款儀表板分「讀官方 event stream」與「自解析 transcript」兩路；10-03～10-10 再添並排 worktree 管理與視訊通話介面；11-11 起另有依注意力排程的等待佇列 | HUD、episko（原名 Cockpit）、Aq 等，見 [[topics/community-pattern-trends]] 趨勢六 | 已成趨勢 |
 | 落地整合 | 兩個時點：寫完後本地合併佇列讓 commit 依序落地（4–5 agent／日 90 commit）；寫碼前先廣播意圖偵測衝突（09-22，HN 44） | Merge Queue、Foremerge | 單一實測 |
 
+- **可觀測性**：12-27 另有一款把多隻 agent 畫成 2D／3D 虛擬辦公室、可旁觀與對話（[[topics/community-interfaces#2026-12]]）；沒有使用回報。
 - **統一容器**：12-09 新品的做法——intent 把規劃者與多廠商建置者分開、localix-code 一任務一 session，皆僅星數（intent 原文在 [[topics/community-tech-patterns-archive#2026-12]]）。
 
 **為什麼會這樣**：規模一大，共享資源（git、DB）與 context 邊界最先破，所以隔離原語最早收斂；協調層分岔成「統一容器」與「脈絡互通」兩條互補的路線；git 只在改到同一行才發現衝突，才有人把偵測前移到寫碼前；人工盯進度撐不住，才催生一批儀表板。
@@ -120,7 +121,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **🧰 現在就能下的解**：見 [[topics/community-tech-tools]]「我卡在這裡」——接手大 repo 讓 agent 讀懂走「接手沒碰過的大 repo，agent 讀不懂」列（首選 graphify）；跨 session 記憶走「每開新 session 都要重講一遍」列（首選 brain.md，零依賴檔案式；團隊共享與 Obsidian 路線的分界在同列第三欄）
 
-**還沒解決**：跨工具可攜、codebase 文件自動維護、「內建記憶到底解決了什麼」都只有一兩個案例，三條近期實作路線（零依賴檔案式、手動策展取代官方、團隊共享）各走各的，沒有交叉比較。「已否決方案要不要記」已有兩個本機工具實作（見下表），但都沒有第三方使用回報，也沒人比較過警告的誤報率。10-27 起三個本機工具把記憶做成可檢視、可修正，但沒人比較過修正後的記憶是否真的改變 agent 行為。
+**還沒解決**：跨工具可攜的工具不少但缺使用回報，codebase 文件自動維護與「內建記憶到底解決了什麼」只有一兩個案例；三條近期實作路線（零依賴檔案式、手動策展取代官方、團隊共享）各走各的，沒有交叉比較。「已否決方案要不要記」已有兩個本機工具實作（見下表），但都沒有第三方使用回報，也沒人比較過警告的誤報率。10-27 起三個本機工具把記憶做成可檢視、可修正，但沒人比較過修正後的記憶是否真的改變 agent 行為。
 
 | 子問題 | 社群走到哪 | 代表實作 | 證據強度 |
 |---|---|---|---|
@@ -132,6 +133,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 可攜性 | Markdown 規則檔不跨工具 → JSON 協定或格式規約；claude-mem／gentle-ai 規模大但沒有實測 | ltm、OKF、claude-mem 等，見 [[topics/community-memory]] | 單一實測 |
 | 文件自動維護 | codebase wiki 隨對話自動更新，取代手維護 MANUAL.md | CodeAlmanac | 單一實測 |
 | 可稽核記憶 | 10-27～10-30 三個獨立本機工具各自主打記憶可檢視、可修正、來源可追溯；皆只有星數佐證 | memory-forge-rs、scope-recall-hermes、open-second-brain | 推論 |
+| 跨工具共用 | 12-27 起兩款讓多個 agent 工具共用一份記憶：純 Markdown＋Git，或版本化後編成附引用的情境包 | Mote、mirabase，見 [[topics/community-memory]] | 推論 |
 | 否決方案索引 | 8/7、8/31 兩則概念觀察後，10-01、10-03 出現兩個本機工具：記下失敗嘗試，agent 重走同一條路時先警告 | hippo-memory、projectmem | 單一實測 |
 
 **為什麼會這樣**：跑了數月、數百 session 的 repo，agent 每次重「猜」已知答案既費 token 又重蹈覆轍；社群的共同答案是把記憶從模型搬到 repo 與本地索引，差別只在用什麼形式存、跨不跨工具、以及要不要索性繞過官方記憶機制。
@@ -157,6 +159,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 規劃分層 | 規劃層「做什麼」／執行層「怎麼做」；把關前移；12-11 另有把規格交給無對話記憶的 fresh agent 覆核、寫不出來即規格不完整（單一作者轉述 Google 內部流程） | beads 兩層架構、Elephant-Goldfish | 單一實測 |
 | 長 session 穩健化 | 心跳／超時重試／狀態快照，從 MCP 層擴到 session（工具失敗、API 500、用量限制各有自動接續） | auto-undo、nightshift、resume-on-ratelimit | 多來源 |
 | 回報驗證 | 靜默失敗 → 證據紀錄＋可驗證交接；Stop hook 缺證據時退回（11-12，自測）；官方 11-17 稱驗證迴圈是大規模委派前提；另有單一事故與比對放行案例，見下 | Groundtruth、claim-check、Agent-Cockpit 等 | 單一實測 |
+| 把關者準確度 | AI 審查者兩個方向都會錯：10 次該判失敗放過 7 次（12-20）；乾淨案例 3 次誤殺 2 次（12-27） | 兩篇 dev.to 實測，見 [[topics/community-skills#2026-12]] | 單一實測 |
 | 確定性把關 | 不呼叫 LLM 的靜態分析，專抓 AI agent 留下的技術債（26 條規則、可掛 hooks） | sloppy（PHP） | 單一實測 |
 | 相鄰案例 | 六秒 CI 測語意漂移；同形狀 bug 跨 repo 批修 28 PR；PR 協作健康度視覺化 | 語意漂移 CI、批量 OSS 修復、Devthropology | 推論 |
 
@@ -200,7 +203,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - [[entities/claude-code]]、[[entities/managed-agents]]（各功能的版本紀錄與已知問題；Managed Agents 是平台代管的另一個產品）
 - [[entities/boris-cherny]]（千級子代理工作流、「沿途驗證」心法）
 
-%% 週更撈料：patterns 節點以 `**主線：**` 欄位標記所屬線（規則：.claude/reporter-rules/community/daily.md「主線 tag 規則」、weekly.md「週更整線重寫」）；週更已收至 2026-12-23 %%
+%% 週更撈料：patterns 節點以 `**主線：**` 欄位標記所屬線（規則：.claude/reporter-rules/community/daily.md「主線 tag 規則」、weekly.md「週更整線重寫」）；週更已收至 2027-01-01 %%
 
 ## 參考來源
 

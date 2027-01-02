@@ -30,11 +30,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-27
-**最後新聞更新：** 2026-12-26
+**最後更新：** 2027-01-02
+**最後新聞更新：** 2027-01-02
 
-> **拒答後可換模型重跑的外掛 unrefuse 登場，各症狀首選不變**（2026-12-26）
-> 它偵測到拒絕後讓你選別的模型重跑；目前沒有使用回報。同週的額度與記憶類新品也一樣，裝前自己看一眼。
+> **12/26～1/01 的記憶、監看與 hook 新品都還沒有使用回報，各症狀首選不變**（2027-01-02）
+> 多數只有星數或單一貼文；裝之前先自己看一眼。自己寫 rm 防護 hook 的人注意：只比對字串會連 git commit 一起擋。
 
 %% 維運備忘 2026-12-22：目錄只留有人實際在用的 30 個。還在觀望、沒有使用回報的不列進目錄；它們與哪個症狀有關、為什麼還不推薦，寫在各症狀的推薦細節並附連結。各症狀列首選都沒動。 %%
 
@@ -127,6 +127,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **記憶與多 agent 的新品沒有使用回報**：[MemoSync](https://github.com/SLEEPYBQ/MemoSync)（12-25，504★）跨 session 共管記憶；[Relais](https://github.com/DimitriBouriez/relais)（12-24，僅 Linux）與 [Vespin](https://vespin.dev/)（12-21，HN 12 分）集中管理多個 agent。首選 brain.md、Omar 不變。
 - **帳單首選 tare 的來歷**（08-27）：作者自己的 Claude 額度 10 分鐘就用完，做了它來查原因（Show HN）；證據僅作者自測。
 - **額度首選 Claude-Code-Usage-Monitor 的理由只有規模**：三個候選裡星數最多（11-22 查得 8,814★），沒有實測；它 07-05 後未更新，在意維護就改裝分界欄的另外兩個。
+- **12-26～01-01 的記憶類新品只有星數**：[Mote](https://github.com/mcncarl/Mote)（12-27，502★）與 [mirabase](https://github.com/mirabase/mirabase)（01-01，2,251★）讓多個 agent 工具共用記憶，首選 brain.md 不變。
+- **監看類新品也沒有使用回報**：[my-virtual-office](https://github.com/eliautobot/my-virtual-office)（12-27，519★）與 [agent-hud-open](https://github.com/jazzenchen/agent-hud-open)（12-28，看配額與 session）；首選不變。
+- **rm 防護 hook 容易寫錯**（dev.to，12-25）：只比對指令含不含 `rm`，會連 `git commit` 一起擋；要解析實際執行的程式。
+- **驗證者也會誤判**（dev.to，12-27）：Haiku QA agent 抓到全部 7 個埋入的 bug，乾淨案例 3 次卻有 2 次誤判失敗；首選 Groundtruth 不變。
 
 ### AI 寫久了人會不會退化（只有現象，還沒有能推薦的工具）
 
@@ -179,7 +183,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**Claude-Code-CyberSecurity-Skill**](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill) | ⚪（10-23，503★） | 22 個資安專用 skills：攻防、逆向、威脅情報、CSOC 自動化、AI/LLM 安全、GRC |
 | [**unreal-engine-skills**](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | ⚪（10-12，527★，Epic Games 官方帳號） | Unreal Engine 開發用 skills，供 Claude Code 外掛使用 |
 
-> awesome-llm-apps（百餘款應用的清單）不對應上面任何一個用途，在下方工具目錄裡；只想看哪一類現在最大，見 [[topics/skill-interest-watch]]。
+> 只想看哪一類現在最大，見 [[topics/skill-interest-watch]]。
 
 ---
 
@@ -212,9 +216,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | [**anteloc/ldraw-nova**](https://github.com/anteloc/ldraw-nova) | 其他 | ⚡ | 2026-10-02 | Show HN：讓 ChatGPT 與 Claude 以 LDraw 產生樂高積木組裝程式碼的開源產生器；HN 123 分、2 個來源同日出現 |
 | [**reladraw/reladraw**](https://github.com/reladraw/reladraw) | 其他 | ⚡ | 2026-09-26 | Show HN：可自訂版面配置的圖表描述語言，附 npm 套件與 agent skill；HN 351 分 |
 | [**OtoDock**](https://github.com/OtoDock/oto-dock) | 多 Agent | ⚡ | 2026-09-09 | 自架版正式定位為「公司作業系統」，Claude Code＋Codex agent 部署於各部門、多租戶協作與遠端 WebSocket 配置；HN 46 分，另有 3 家獨立來源同日報導 |
-| [**thedotmack/claude-mem**](https://github.com/thedotmack/claude-mem) | 記憶工具 | ⚡ | 2026-09-02 | 跨 harness（Claude Code、Codex、Gemini 等 7 種以上）持久記憶，擷取 session 並用 AI 壓縮後注入；9.3 萬星，2025-08-31 出生（10-31 由 ✅ 降 ⚡：簡介只有星數） |
-| [**Shubhamsaboo/awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps) | Skills | ⚡ | 2026-08-30 | 彙整百餘款 AI Agent、Agent Skills 與 RAG 開源應用清單；13.5 萬星，2024-04 出生，長期累積型參考資源（10-31 由 ✅ 降 ⚡：簡介只有星數） |
-| [**x1xhlol/system-prompts-and-models-of-ai-tools**](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 其他 | ⚡ | 2026-08-29 | 彙整 Claude Code、Cursor、Devin AI、Replit 等數十款 AI 編碼工具完整系統提示詞與模型設定；14.3 萬星，2025-03 出生，長期累積型參考資源（10-31 由 ✅ 降 ⚡：簡介只有星數） |
 | [**Graft**](https://github.com/trailhq/Graft) | 費用監測 | ⚠️ | 2026-08-15 | Claude Code hooks 削減 grep 輸出 token，宣稱降幅 42%（HN 39，跨 2 來源）；HN 討論串質疑 README 的 benchmark 段落疑似 AI 代寫，數字未經第三方覆核 |
 | [**claude-workflow-v2**](https://github.com/CloudAI-X/claude-workflow-v2) | 工作流 | ✅ | 2026-08-04 | 通用 Claude Code 工作流插件（7 agents+26 commands+14 skills+14 hooks），1.4k 星／188 forks，有多個獨立的實際使用回饋 |
 | [**Geosql**](https://github.com/dekart-xyz/geosql) | Skills | ✅ | 2026-07-08 | Claude/Codex/Copilot 地理空間資料 skill（PostGIS／BigQuery／Snowflake）；「4 倍效能提升」機制已查證，見下方 Geosql 那則細節（HN score 55） |
@@ -239,6 +240,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **一則細節**
 - **Geosql 的「4 倍」只在連 Dekart 時成立**（2026-08-13 查證）：GeoSQL 讓 agent 把查詢結果經 Dekart 渲染成地圖、回看修正幾何錯誤；沒連 Dekart 時表現與一般 SQL agent 相當，先前細部數據加總不一致就是這個原因（[dekart.xyz 部落格](https://dekart.xyz/blog/claude-code-vs-aino-geospatial-agent/)、[Show HN](https://news.ycombinator.com/item?id=48829242)）。
+
+%% 2027-01-02 移出 claude-mem、awesome-llm-apps、system-prompts-and-models-of-ai-tools 三列：首見超過 120 天且近 8 週日報零提及（community/weekly.md 4c）；原列在 git 歷史，claude-mem 另見 community-memory。 %%
 
 %% 2026-12-22 主編裁決：目錄門檻改為 ⚡ 以上，268 列 ⏳ 與「用量／token 觀測工具」子表一次移出（無 archive 頁，原列在 git 歷史）；推薦細節點名過的 45 個補上連結。gflow-cli 那一則的附註隨列移除。 %%
 

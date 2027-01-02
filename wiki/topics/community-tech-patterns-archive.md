@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-04-25
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-06-30
 
 > 本頁保存 [[topics/community-tech-patterns]] 被搬離主頁的原始條目，以及 2026-04-25～05-22 的社群時序流水帳（舊時序頁 [[topics/community-tech-timeline]] 已併回此處）。條目一字不刪，只是搬離主頁讓主頁讀得動。
@@ -373,6 +373,1038 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** GitHub Search 506★；forks／issues／近期 commit 未查；具體傳輸協定與延遲實測未見報導（細節未載）。
 - **來源：** GitHub Search；[GitHub](https://github.com/AkaraChen/cc-remote)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者專案，尚無第三方採用或複現數據）
+
+## 2026-10
+
+### community-multi-agent（Multi-agent）
+
+#### Show HN: Omnara——開源版 Claude Managed Agents 替代方案（2026-10-21）
+
+- **主線：** —
+- **核心模式：** 開源 agent 託管平台：一次 API 呼叫建立 agent，由平台代管執行迴圈、沙盒、密鑰與權限（RBAC），agent 狀態存 Postgres，閒置零成本、可存活重啟；今日 Hacker News 98 分，4 個獨立來源同步報導。
+- **與既有模式的關係：** 補上「Agent 規模化」一個「託管式」取向——既有代表技巧（20-instance 崩潰分析、agent-channels、arena-skill 等）多半是自己在本機開並行 agent，本則把執行迴圈、沙盒、密鑰與權限（RBAC）交給託管平台，並明文定位為官方 Claude Managed Agents 的開源替代。
+- **來源：** Hacker News；[原文](https://github.com/omnara-ai/omnara)
+- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
+
+#### Tmux and Claude Code：具名、可重連 session 跑多個 agent 的實務設定，及四個 agent 的天花板（2026-10-19）
+
+- **主線：** 並行規模
+- **核心模式：** tmux session 跑多個 AI agent：依專案命名、規劃 pane、send-keys 餵指令、capture-pane 讀回、status-line 監控；實測第四個 agent 即觸頂；新版 Claude Code 已內建 `claude --worktree --tmux` 建好 worktree 與 tmux session；HN 123 分。
+- **與既有模式的關係：** 補上「Agent 規模化」既有代表技巧（20-instance 崩潰分析、arena-skill 等）一個「tmux 層並行、四個 agent 天花板」取向——既有做法多談數量上限與資源競爭，本則給終端機層操作手法與實測上限。
+- **可信度註記：** HN 123 分；內容為作者第一手工作流紀錄，無第三方重現數字。
+- **來源：** Hacker News；[原文](https://crystl.dev/guides/tmux-for-ai-agents/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者第一手紀錄，尚無第二方重現）
+
+#### Jakeschincariol/arena-skill：100 個策略變體淘汰賽選答案的可靠性做法（2026-10-13）
+
+- **主線：** —
+- **核心模式：** Claude Code skill，針對同一任務生成 100 個不同策略的回答版本，以賽制淘汰（bracket）兩兩對決篩選，最終留下一個答案；免費 skill，GitHub Search 534 星。
+- **與既有模式的關係：** 補上「Agent 規模化」既有代表技巧（20-instance 崩潰分析、Personas vs Tool-scoping、agent-channels）一個「單任務大量平行策略變體＋淘汰賽選答案」取向，既有做法多聚焦多 agent 規模化時的資源競爭與通訊，本則把規模化用在同一題的答案品質上。
+- **可信度註記：** 僅有 GitHub Search 星數（534★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[arena-skill](https://github.com/Jakeschincariol/arena-skill)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### zhikunqingtao/zhikuncode：開源 CLI／Web 雙入口多代理框架，原生接千問／DeepSeek，含 8 層沙箱（2026-10-09）
+
+- **主線：** 並行規模
+- **核心模式：** 開源 Codex／Claude Code／Cursor 增強版，主打一句話完成長程任務，CLI 與 Web UI 雙入口供團隊瀏覽器（含手機）協作；原生直連千問／DeepSeek 等國產模型，Docker 一鍵自架、8 層安全沙箱、跨會話記憶；GitHub Search 513 星。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有跨廠商整合取向（OtoDock、omnigent、cezar 等）一個自架開源版本，額外疊加模型路由與沙箱；多人瀏覽器協作共用長程任務是並行規模下的直接痛點。
+- **可信度註記：** 僅有 GitHub Search 星數（513★），無 forks／issues／近期 commit 佐證可查，未另行查證；條目行銷語氣明顯（「零鎖定」「MIT 開源」），原始情緒標記為中性（😐）。
+- **來源：** GitHub Search；[GitHub](https://github.com/zhikunqingtao/zhikuncode)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### open-mercato/cezar：開源協調器，平行執行 Claude Code、Codex、OpenCode、Pi 等多款 agent（2026-10-06）
+
+- **主線：** 並行規模
+- **核心模式：** 開源 orchestrator 與 ADE，可平行執行 Claude Code、Codex、OpenCode、Pi 等多個 AI 編碼 agent，支援本機或自架伺服器 24/7 運行；GitHub Search 508 星。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有 orchestrator 分派技巧（OtoDock、omnigent 等）一個新具名實作，同屬跨 harness 協調層取向；24/7 自架伺服器運行多個並行 agent 正是大型 codebase 下的直接痛點。
+- **可信度註記：** 僅有 GitHub Search 星數（508★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/open-mercato/cezar)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### Show HN: Offrun——在同一個工作區並排管理 Claude Code、Codex、AGY、Grok Build（2026-10-03）
+
+- **主線：** 並行規模
+- **核心模式：** Mac（Apple Silicon）桌面應用，並排執行多款 coding agent，顯示誰在工作、誰在等你、各帳號剩餘額度；每個 agent 在專案內各用獨立 git worktree，兩個 agent 改同一個 repo 也不碰同一批檔案；HN 22 分，2 個來源同日出現。
+- **與既有模式的關係：** 補上「Multi-agent 架構」既有代表技巧（Claude Squad、amux 等「獨立 git worktree」做法）一個「跨廠商 agent 統一面板」取向，並把帳號額度顯示併入；多 agent 互踩檔案是並行規模下的直接痛點。
+- **可信度註記：** HN 22 分、2 個來源；worktree 隔離與額度顯示為產品頁自述，未經第三方驗證。
+- **來源：** Hacker News；[原文](https://offrun.dev/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+### community-memory（記憶與 Context）
+
+#### itechmeat/open-second-brain：本機優先記憶常駐 Obsidian vault，夜間「dream pass」把重複修正沉澱成帶信心分數的偏好（2026-10-30）
+
+- **主線：** 索引記憶
+- **核心模式：** 給 Hermes Agent 用的本機優先記憶系統，常駐使用者的 Obsidian vault 記住專案脈絡；每晚跑「dream pass」，把重複出現的修正自動沉澱成帶信心分數的偏好設定；提供 Claude Code、Codex、OpenClaw 轉接器，其餘透過通用 MCP server 接入；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」一個「夜間 dream pass 把重複修正轉信心分數偏好」取向——與 10-29 scope-recall-hermes 同支援 Hermes Agent，差異在本則用 Obsidian vault、修正為自動沉澱而非人工逐筆；跨 session 記住脈絡屬大型 codebase 痛點。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/itechmeat/open-second-brain)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### 410979729/scope-recall-hermes：跨 agent 本機長期記憶，單一 SQLite 儲存＋來源可追溯回憶（2026-10-29）
+
+- **主線：** 索引記憶
+- **核心模式：** 給 Hermes、Codex、Claude Code、WorkBuddy、dsh 等 agent 用的本機長期記憶工具：單一 SQLite 儲存、回憶內容附來源，並提供檢視、修正或刪除記憶內容的工具；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（claude-mem、projectmem、memory-forge-rs 等）一個「回憶來源可追溯、可人工修正」取向——既有做法多聚焦擷取、搜尋或可視化編輯記憶，本則強調每筆回憶可查來源、記錯可刪，涵蓋多款 agent 工具。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/410979729/scope-recall-hermes)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### voidcraft-dev/memory-forge-rs：本機 session 管理器，可視化編輯 AI 對話記憶，涵蓋 Claude Code 等多款工具（2026-10-27）
+
+- **主線：** 索引記憶
+- **核心模式：** 用 Tauri + Rust 打造的 100% 離線本機工具，讓使用者直接可視化編輯／改寫 AI 對話的記憶內容，而非放棄已進行到一半的對話重開；支援 Claude Code、Codex、OpenCode、Gemini CLI、Kiro CLI、pi、Cursor；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（claude-mem、projectmem、jatechan/ai-data-extractor 等）一個「記憶可視化直接改寫」取向——既有做法多聚焦擷取、搜尋或持久化記憶，本則讓使用者手動編修記憶內容本身，涵蓋多款 agent 工具。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/voidcraft-dev/memory-forge-rs)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### jatechan/ai-data-extractor：跨 5 款 AI coding agent 的對話歷史擷取工具，含 Claude Code（2026-10-21）
+
+- **主線：** 索引記憶
+- **核心模式：** 開源免費擷取工具，解析本機已存的 AI coding assistant 對話歷史並匯出，支援 Claude Code、Cursor、Windsurf、Aider、Cline／Roo Code 等多款工具；GitHub Search 526 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（raine/claude-history 等）一個「單一工具覆蓋多款 agent」取向——既有做法多鎖定 Claude Code 單一 agent，本則廣度優先支援 5 款工具的對話歷史擷取。
+- **可信度註記：** 僅有 GitHub Search 星數（526★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體擷取格式與匯出機制未見細節。
+- **來源：** GitHub Search；[GitHub](https://github.com/jatechan/ai-data-extractor)**（原文已失效）**
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### syncable-dev/memtrace-public：雙時態圖儲存 AI coding agent 結構化記憶，MCP-native 且不呼叫任何 LLM（2026-10-18）
+
+- **主線：** —
+- **核心模式：** 用雙時態圖（bi-temporal graph）儲存 AI coding agent 的結構化記憶，MCP-native，查詢與寫入過程不呼叫任何 LLM；支援 Cursor、Claude Code、Codex、DeepSeek Harness、Hermes、VS Code、Windsurf；GitHub Search 累積 500 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」一個「零 LLM 呼叫的結構化圖儲存」取向——既有做法多靠 LLM 摘要記憶內容，本則改用純圖資料結構，同時涵蓋「跨環境 Agent 記憶」跨工具持久的特性。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/syncable-dev/memtrace-public)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### 《Your Game Is A Harness》：讓遊戲對 AI agent 更「可讀」、加快 agentic 迭代的實戰做法（2026-10-14）
+
+- **主線：** —
+- **核心模式：** 部落格文章整理作者在 Indie Rodeo 研討會的演講，分享讓遊戲專案對 coding agent 更易讀（legible）、加快 agentic 迭代速度的具體做法；Hacker News 160 分。
+- **與既有模式的關係：** 呼應「Context 管理」——把目標系統（遊戲專案）整理成對 agent 更易讀，與即時取回優於預先載入同方向，另涉及架構邊界合約的設計約束；聚焦遊戲開發垂直領域。
+- **來源：** Hacker News；[原文](https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code)
+- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
+
+#### Avoid These 4 Claude Code Context Antipatterns：四種會污染 context 的壞習慣與對應解法（2026-10-13）
+
+- **主線：** Context 管理
+- **核心模式：** 文章整理四種會悄悄污染 Claude Code context 的壞習慣，並給出對應解法：用 `/clear` 清空、用 `/rewind` 回溯、拆成 subagent 隔離、寫精簡的 CLAUDE.md。
+- **與既有模式的關係：** 補上「Context 管理」既有代表技巧（Just-in-Time @-file、Repo-as-Memory 等）一個「反面診斷清單」取向——既有做法多講「該怎麼做」，本則從常見壞習慣倒過來列出四個具體 antipattern 與各自解法；context 被工具輸出撐爆是大型 codebase 的典型痛點。
+- **可信度註記：** 作者第一手實戰整理（dev.to，3 讚），無量化數據佐證，屬方法論彙整；同作者前作見下方 2026-10-06「冰箱」比喻一則。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/iggredible/avoid-these-4-claude-code-context-antipatterns-27e2)
+- **成熟度：** ⚡ 活躍（沿用「Context 管理」既有分類，本則補充四種反面診斷清單）
+
+#### codesstar/loci：Memory Palace，持久記憶延伸到身分與多專案協調（2026-10-11）
+
+- **主線：** 索引記憶
+- **核心模式：** 開源 Memory Palace 工具，為 Claude Code 提供跨 session 持久記憶、身分（identity）與多專案（multi-project）協調；GitHub Search 508 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（claude-mem、projectmem 等）一個「身分＋多專案協調」取向——既有做法多止於單一專案記住決策，本則額外處理跨多個專案的身分一致性；僅標題與簡短摘要可用，細節未載。
+- **可信度註記：** 僅 GitHub Search 508 星，無 forks／issues／近期 commit 佐證可查；星數未見異常增長，暫依現有數字收錄。
+- **來源：** GitHub Search；[GitHub](https://github.com/codesstar/loci)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Your coding agent's work is lost in .md file：三個 AGENTS.md 片段防規劃文件隨檔案遺失（2026-10-08）
+
+- **主線：** —
+- **核心模式：** 作者指出 coding agent 產出的規劃文件（rollout plan、函式庫比較、遷移檢查清單）常只存在單一 `.md` 檔案裡，檔案被取代或遺失後脈絡一併消失、隔日 session 從零開始；提出三個 AGENTS.md 修補片段，本則僅確認其一：強制把產出發布到可持久引用的連結（gist、靜態站台或 agent 內建分享），其餘未載。
+- **與既有模式的關係：** 補上「Agent 記憶保護」既有做法一個「輸出持久化」取向——既有做法多討論模型怎麼記得決策，本則處理 agent 寫出的文件本身怎麼不因檔案被取代而遺失。
+- **可信度註記：** 作者第一手實作心得（dev.to，3 讚），原文截斷，僅查得三個修補片段中的第一個。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/anupa/your-coding-agents-work-is-lost-in-md-file-4emd)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者方法論，尚無社群採用回饋數據）
+
+#### Mibayy/token-savior：結構化程式碼導覽＋持久記憶引擎，自稱將 Claude 編碼基準成績推到 97.9%（2026-10-07）
+
+- **主線：** 索引記憶
+- **核心模式：** MCP server 以結構化程式碼導覽加持久記憶引擎，作者自測在實測編碼基準讓 Claude 達 97.9%（188/192），相較原生 78.3%；同時宣稱有效 token 用量降 80%、耗時降 83%；相容所有 MCP client；GitHub Search 1,165 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（OKF、projectmem 等）一個「結構化導覽＋記憶、附量化基準數字」取向——既有做法多描述機制本身，本則額外給出具體基準成績；跨 session 記憶降低重複探索成本。
+- **可信度註記：** 97.9%／-80%／-83% 均為作者自測數字，無第三方覆核；基準名稱、測試環境與對照方法均未見細節；僅有 GitHub Search 星數（1,165★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/Mibayy/token-savior)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### 〈Claude Code Context Is Like a Fridge〉：主對話容量有限，判斷何時該把工作移到 subagent、第二個 session 或 headless 迴圈（2026-10-06）
+
+- **主線：** Context 管理
+- **核心模式：** 文章把主對話比喻成容量有限的冰箱，只放「易腐」的當下工作；提出判斷依據：何時該把工作留在主對話，何時該移到 subagent、第二個 session 或 headless 迴圈執行。
+- **與既有模式的關係：** 補上「Context 管理」既有代表技巧（Just-in-Time @-file、Repo-as-Memory 等）一個「任務分流判斷框架」取向——既有做法多解決「怎麼少佔 context」，本則解決「哪些工作根本不該留在主對話」；context 被工具輸出撐爆是大型 codebase 直接痛點。
+- **可信度註記：** 作者第一手實作心得，無量化數據佐證，屬方法論而非工具。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/iggredible/claude-code-context-is-like-a-fridge-put-only-perishable-items-in-it-f1p)
+- **成熟度：** ⚡ 活躍（沿用「Context 管理」既有分類，本則補充任務分流判斷框架）
+
+#### raine/claude-history：模糊搜尋 Claude Code 對話歷史的 CLI 工具（2026-10-06）
+
+- **主線：** 索引記憶
+- **核心模式：** CLI 工具，對本機已存的 Claude Code 對話歷史做模糊搜尋（fuzzy search）；GitHub Search 500 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧一個「窄化到 Claude Code 單一 agent、模糊搜尋介面」取向——deja-vu（2026-10-01）已覆蓋跨 30 餘款 agent 的免 LLM 純搜尋，本則鎖定 Claude Code 自身並強調 fuzzy search 查詢體驗；避免人／agent 記不住跨 session 內容。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；僅標題與簡短描述可用，具體搜尋機制未見細節。
+- **來源：** GitHub Search；[GitHub](https://github.com/raine/claude-history)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### riponcm/projectmem：記錄失敗嘗試、在 agent 重蹈覆轍前先警告的本機記憶 MCP server（2026-10-03）
+
+- **主線：** 索引記憶
+- **核心模式：** 開源 coding agent 記憶工具，記下問題、嘗試、修法與決策，agent 要重走一條已失敗的路時先出聲警告；原生 MCP server，支援 Claude Code、Cursor、Antigravity、Codex；全本機、無雲端、無遙測，MIT 授權；GitHub Search 849 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（OKF、deja-vu、Breadcrumb 等）一個「記失敗路徑」取向——既有做法多存對話歷史或知識，本則專記已否決方案，對應該列「已否決方案未結構化記錄會讓 agent 重做被殺掉的方案」的痛點；跨 session 決策記憶。
+- **可信度註記：** GitHub API 查得 849★、46 forks、0 open issues、最近 commit 2026-10-03（2026-10-03 查）；forks 約星數 5%，低於 1/10 的常態，issues 無往來，採信度中等。
+- **來源：** GitHub Search；[GitHub](https://github.com/riponcm/projectmem)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Show HN: Breadcrumb——記錄 Mac 螢幕／會議／AI 對話並轉成可搜尋記憶庫（2026-10-01）
+
+- **主線：** 索引記憶
+- **核心模式：** 本機加密工具，記錄 Mac 螢幕、會議與 AI 對話紀錄，轉換成可搜尋記憶庫；相容 Claude Code／Codex／Cursor／opencode；可用對話方式教它規則，讓規則依情境自動浮現；HN 20 分，2 個來源同日報導。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧（claude-mem、deja-vu、hippo-memory 等）一個「全螢幕活動錄製＋語音對話建規則」取向——既有做法多鎖定 session 文字歷史或結構化筆記，本則額外涵蓋螢幕畫面與會議語音。
+- **可信度註記：** HN 討論串，20 分、2 個來源同日報導；本機加密為專案自述設計，未經第三方驗證。
+- **來源：** Hacker News；[原文](https://innerloop.works/breadcrumb)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### vshulcz/deja-vu：免 LLM 的跨 agent session 歷史搜尋記憶工具（2026-10-01）
+
+- **主線：** 索引記憶
+- **核心模式：** 直接搜尋 Claude Code、Codex、Cursor 等 30 餘款 agent 已存在本機硬碟上的 session 歷史，不呼叫 LLM、單一 Go binary 運作，號稱最準確、最便宜、最快；GitHub Search 1,113 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」一個「免 LLM、純搜尋既有 session 歷史」取向——既有做法多需額外寫入或結構化記憶，本則直接索引硬碟上已有的原始記錄；避免 agent 記不住跨 session 決策。
+- **可信度註記：** 僅有 GitHub Search 星數（1,113★），無 forks／issues／近期 commit 佐證可查，未另行查證；「最準確、最便宜、最快」為自述宣稱，未見第三方獨立複現。
+- **來源：** GitHub Search；[GitHub](https://github.com/vshulcz/deja-vu)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### kitfunso/hippo-memory：會學習「這是錯的」並停止重複犯錯的 agent 記憶系統（2026-10-01）
+
+- **主線：** 索引記憶
+- **核心模式：** 本機 SQLite 儲存＋MCP server，標記某則記憶為錯誤後不再出現、新事實覆蓋舊事實，可跨 session 持久保存；`hippo init` 可接進 Claude Code、Codex、Cursor、OpenClaw、OpenCode、Pi；GitHub Search 769 星。
+- **與既有模式的關係：** 補上「記憶與知識管理」既有代表技巧一個「主動糾錯型記憶」取向——既有做法多是單向累積記憶，本則額外補上「標記錯誤即停止重複」的淘汰機制；大型 codebase 下避免 agent 重犯已知錯誤是直接痛點。
+- **可信度註記：** 僅有 GitHub Search 星數（769★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/kitfunso/hippo-memory)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### infragate/capa：單一 capabilities.yaml 把能力宣告接進 30 餘款 AI coding agent（2026-10-01）
+
+- **主線：** —
+- **核心模式：** 用單一 `capabilities.yaml` 一次定義 skills、tools、rules、sub-agents、MCP servers 與 plugins，同步接進 Cursor、Claude Code、Codex、Windsurf、GitHub Copilot 等 30 餘款 AI coding agent，換工具不必重寫設定；GitHub Search 726 星。
+- **與既有模式的關係：** 與「CLAUDE.md 管理」既有代表技巧同屬「設定集中管理」取向，但既有做法鎖定單一工具（Claude Code）的規則品質與防腐爛，本則是跨 30 餘款工具的能力宣告標準化，服務對象不同。 %% 歸類：暫不併入既有列 %%
+- **可信度註記：** 僅有 GitHub Search 星數（726★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/infragate/capa)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+### community-cost（成本與用量）
+
+#### MCP tool cost 實測：Apify 20 個求職 Actor 的 tools/list 耗 2.1K–32.7K token（2026-10-30）
+
+- **主線：** —
+- **核心模式：** 作者對 mcp.apify.com 上 20 個求職相關 Actor 呼叫 `tools/list`，實測每個工具定義耗用的 token：中位數 3.8K，最高一個達 32.7K，其中 98% 是伺服器自動推論出來的輸出 schema。
+- **與既有模式的關係：** 補充既有「Token / 成本優化」MCP context bloat 量化系列（MCP Code Execution、MCP Server 信任邊界審查、MCP Server 設計隱藏成本比較）一筆新數據點，聚焦單一 MCP 服務內工具數量 × schema 大小的加總效應。
+- **來源：** dev.to（12 讚；依規則以第一手量化實測內容判斷，非讚數）；[原文](https://dev.to/kevinhall/mcp-tool-cost-20-job-actors-on-apify-21k-to-327k-tokens-each-1hm4)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實測，無第三方覆核）
+
+#### Claude Code 用量優化工具推出 VS Code 延伸套件：30 天內 890 萬 token 浪費在已過期快取上（2026-10-30）
+
+- **主線：** —
+- **核心模式：** 作者將自製的 Claude Code 用量優化工具做成 VS Code 延伸套件，統計過去 30 天內有 890 萬個 token 浪費在已過期的 prompt cache 上。
+- **與既有模式的關係：** 補上「用量去向歸因」一筆快取過期浪費的量化數字；方向與同日另一則「session token cache 更快失效」回報一致，詳見 [[topics/code-quality-decline#2026-10]]。
+- **可信度註記：** 單一作者工具與自報數字，0 留言、無第三方覆核，未另行查證。
+- **來源：** Reddit r/ClaudeCode（0 留言）；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xjiyk0/my_claude_code_optimizer_is_now_a_vscode/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，作者自報數字、無第三方覆核）
+
+#### Research：自製 harness 搭配 DeepSeek／GLM Flash 等便宜模型，宣稱追平 Claude Code + Sonnet 5.5 的設計品質（2026-10-30）
+
+- **主線：** —
+- **核心模式：** 作者發布研究，自製 agent harness 搭配 DeepSeek、GLM Flash 等較便宜的模型，宣稱可在設計品質上追平 Claude Code 搭配 Sonnet 5.5 的輸出；本則只記 harness 設計本身，模型能力對比面見 [[entities/sonnet-5-5]]。
+- **與既有模式的關係：** 補上「模型使用策略」一個「自製 harness 換用便宜模型」取向——既有做法多在同一 agent 內依任務路由模型，本則整套自建 harness 搭配非 Claude 模型重現設計產出。
+- **可信度註記：** 僅有 Reddit 單一貼文、0 留言，無第三方覆核；測試方法與樣本量未見於摘要，未另行查證。
+- **來源：** Reddit r/LocalLLaMA（0 留言）；[原文](https://www.reddit.com/r/LocalLLaMA/comments/1xit9g8/research_matching_claude_code_sonnet_55_design/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者研究，無第三方覆核）
+
+#### Claude Code 背景 agent 面板每 30 秒重傳完整逐字稿給模型：no-agent-summary.js 停用此行為（2026-10-29）
+
+- **主線：** 並行規模
+- **核心模式：** 社群發現 [[entities/claude-code]] 每約 30 秒把每個背景 agent 的完整逐字稿重送給模型，只為更新 agents 面板狀態列；作者發布 `no-agent-summary.js`（Bun `--preload`）可停用此計時器、不改本體二進位檔；2.1.257–2.1.312（Linux）實測，macOS 據稱可行。
+- **與既有模式的關係：** Token / 成本優化——既有做法多在「送得少」（穴居人）或「送得晚」（MCP Code Execution），本則揭露的是官方 agents 面板本身的隱藏重傳成本；同時跑的背景 agent 數越多，影響越大。
+- **可信度註記：** 單一作者分析＋腳本，於 2.1.257–2.1.312（Linux）實測，macOS 可行性為他人回報、未附對照數字，無第三方獨立覆核；HN 累積 527 分，為今日討論度最高條目。
+- **後續（2026-12-15）**：同一作者以「Flamerix」為名發表完整版（[dev.to](https://dev.to/alexr/flamerix-a-bun-preload-that-stops-claude-code-burning-tokens-on-status-lines-1j0d)），量到自己 session 裡該計時器吃掉 16.4% 花費與 19.7% API 請求數（96% 落在 Opus，作者自估、非帳單數字），其他人測出的範圍約 8–26%；工具本身約 70 行 Bun preload，官方更新可能讓它失效，升級後須重新確認；dev.to 7 讚。
+- **來源：** Hacker News；[Gist](https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者腳本，無第三方覆核）
+
+#### SaarthurR/atticus-mac：按住說話的 macOS 語音助理，簡單操作本機處理、複雜任務靠 `claude -p` 吃既有訂閱（2026-10-12）
+
+- **主線：** —
+- **核心模式：** macOS 語音助理，按住快捷鍵說話；簡單操作（開啟 App、播放音樂）本機 0.08 秒內處理完畢不碰 AI，複雜任務才透過 `claude -p` 轉給 Claude，吃既有 Claude Pro／Max 訂閱額度、不需另外申請 API key；作者自述為國中生（9th grade）。
+- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（分層模型、多模型路由等）一個「本機啟發式優先、只在必要時才吃訂閱額度」取向——既有做法多在多個雲端模型間路由，本則先用本機規則擋掉大多數請求，只有真正複雜的任務才送一次 `claude -p`。
+- **可信度註記：** Hacker News 36 分（2 個討論串同日出現），作者第一手專案發布，無第三方量測覆核本機 0.08 秒處理的數字。
+- **來源：** Hacker News；[GitHub](https://github.com/SaarthurR/atticus-mac)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Headless Claude Code asks, exits, then resumes on the answer：用 `claude -p --resume` 讓 agent 等人決定時結束當前回合，不佔用程序輪詢（2026-10-05）
+
+- **主線：** —
+- **核心模式：** 當 headless Claude Code 需要人類決定時，把問題寫進 ticket 並直接結束當前回合（不留 process 輪詢等待），待人類回覆後用 `claude -p --resume` 接續執行，取代「開一個進程空等答案」的做法。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有做法在「長任務中斷後怎麼接續」面向的另一種實作——既有 resume-on-ratelimit.sh（2026-08-04）解決限速中斷自動重試，本篇解決「需要人類決策」的非故障性中斷，兩者皆「不留程序空等、靠外部事件觸發 resume」。
+- **來源：** dev.to（4 讚；依 dev.to 內容判斷原則收錄：第一手 headless 自動化流程設計，非讚數）；[原文](https://dev.to/panthpatel/headless-claude-code-asks-exits-then-resumes-on-the-answer-54j3)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作心得，尚無第三方複現）
+
+#### Claude Haiku 5.5 Is Cheap Until 100k Tokens：送出前用 TypeScript 價格閘門先算計價級距（2026-10-08）
+
+- **主線：** —
+- **核心模式：** 針對 Haiku 5.5 官方已確認「逾 10 萬 token 請求適用更高價格」的分級計價機制（見 [[entities/haiku-5-5]]），作者寫一段小型 TypeScript 函式，在送出前依 prompt 長度先判斷會落在哪個計價級距，不需 API key 即可試算。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有做法一個「送出前價格試算」取向——既有做法多在輸出內容本身省 token，本則針對 Haiku 5.5 特有的 token 級距定價規則做前置判斷。
+- **可信度註記：** dev.to 讚數低（1 讚）但屬第一手可執行程式碼範例，非行銷稿；僅單一作者樣本，未見第三方採用。
+- **來源：** dev.to / #anthropic；[原文](https://dev.to/bobbyhalljr/claude-haiku-55-is-cheap-until-100k-tokens-build-a-tiny-price-gate-in-typescript-3k4)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Armin Ronacher〈What is Codemode〉：重申別把工具塞進 context，改用程式碼呼叫工具（2026-10-06）
+
+- **主線：** —
+- **核心模式：** 部落格文章，重申作者一年多前「別把自訂工具或 MCP server 定義直接塞進模型 context」的主張，並說明「Codemode」——讓模型寫程式碼去呼叫工具，取代逐次把工具定義塞進提示詞——這個替代做法的設計理由。
+- **與既有模式的關係：** 與「Token / 成本優化」既有代表技巧「MCP Code Execution」同屬同一機制，本則是具名部落客對該機制一年多來立場的重申與補充說明，未提出新機制。
+- **可信度註記：** 具名部落客個人論述，無第三方實測數據，屬立場闢述而非量化結果。
+- **來源：** Blog / Armin Ronacher；[原文](https://lucumr.pocoo.org/2026/10/6/codemode/)
+- **成熟度：** ⚡ 活躍（沿用「Token / 成本優化」既有活躍分類，本則為既有機制的立場重申，非新工具）
+
+#### activeing123/mcptoon：零依賴 CLI 把 MCP 工具發現與 schema 成本壓到最低（2026-10-04）
+
+- **主線：** —
+- **核心模式：** 零依賴 CLI，整合管理所有 MCP 伺服器與 agent skill，宣稱可把工具發現成本從 71,929 token 壓到 581 token（降 99.2%，作者自測），schema 不進 context；單一設定檔適用 Claude Code、Codex、Cursor 等各家 agent；341KB、純 Python；GitHub Search 207 星。
+- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、Pulse 等）一個「MCP 工具發現壓縮」取向——既有做法多壓縮對話或輸出內容，本則鎖定 MCP schema 本身的 context 佔用。
+- **可信度註記：** 99.2% 降幅為作者自測數字，無第三方覆核；僅有 GitHub Search 星數（207★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/activeing123/mcptoon)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### elidickinson/pi-claude-bridge：讓 pi.dev 用 Claude Code Pro／Max 訂閱當推論來源（2026-10-01）
+
+- **主線：** —
+- **核心模式：** Pi 平台的 inference provider，讓 Claude Code 的 Pro／Max 訂閱額度可供 pi.dev 平台取用；GitHub Search 509 星。
+- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是訂閱額度跨平台接入的帳號層級橋接，不是工作流機制。 %% 歸類：不進模式概覽表 %%
+- **可信度註記：** 僅有 GitHub Search 星數（509★），無 forks／issues／近期 commit 佐證可查，未另行查證；原始社群情緒標記為中性（😐），非一致正面評價。
+- **來源：** GitHub Search；[GitHub](https://github.com/elidickinson/pi-claude-bridge)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+### community-skills（Skills）
+
+#### Oldcircle/geo-sleuth：多來源證據交叉比對判斷照片拍攝地點並展示推理過程的 agent skill（2026-10-28）
+
+- **主線：** —
+- **核心模式：** Claude Code skill：綜合 OpenStreetMap 地理幾何、海拔天際線比對、衛星影像與街景等多種證據來源判斷一張照片的拍攝地點，並展示完整推理過程；相容 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、GitHub Copilot 六款工具。
+- **與既有模式的關係：** 「Skills 設計」類別首次出現「多來源證據交叉比對＋展示推理過程」取向的代表技巧，與既有視覺品味校正類（tastemaker、taste-skill）用途與方法皆不同。 %% 歸類：方法不同，暫不合併為一列 %%
+- **可信度註記：** 持續追蹤一個月的星數軌跡（502★→4408★，2026-09-28～2026-10-28），非單日暴增；仍無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/Oldcircle/geo-sleuth)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### codeswithroh/tastemaker：用參考圖與開發者個人品味校正 AI 生成介面（2026-10-26）
+
+- **主線：** —
+- **核心模式：** Claude Code skill，讓 AI 產出的 UI 設計依據真實參考圖片與一份持久保存的「每位開發者個人品味檔案」校正，取代泛用的 AI 風格預設樣板。
+- **與既有模式的關係：** 與 10-14 的 Leonxlnx/taste-skill、oil-oil/oil-ui 同屬「Skills 設計」的「視覺品味／防 AI 樣板感」取向，差異在依據「參考圖＋per-developer 持久品味檔案」校正。 %% 歸類：方法不同，暫不合併為一列 %%
+- **可信度註記：** GitHub Search 500 星，無 forks／issues／近期 commit 佐證可查；星數未見異常增長，暫依現有數字收錄。
+- **來源：** GitHub Search；[GitHub](https://github.com/codeswithroh/tastemaker)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Reddit：把「需求沒做到」與「測試寫得太綁死」兩種失敗原因分開判讀的方法（2026-10-26）
+
+- **主線：** —
+- **核心模式：** 作者用 Claude Code（Opus 5.5）依 FastAPI 官方 OpenTelemetry 功能文件、範例與公開介面規格重建該功能，提出一套判讀方法：agent 測試失敗時，先區分是「需求本身沒做到」（requirement failure）還是「測試寫得太綁死實作細節」（test coupling），避免被測試失敗訊息誤導排查方向。
+- **與既有模式的關係：** 本頁「可靠性測試」類別自 07-12（Caliper pass@k 指標測試、Skill Linter）之後首次出現新代表技巧，聚焦先前未覆蓋的子問題——「測試失敗時怎麼判斷真失敗」。
+- **可信度註記：** Reddit r/ClaudeCode（0 留言，無「週熱門」標記，score 不可信；單一貼文，惟屬具體第一手測試方法論與可複用的判讀框架，依內容判斷收錄）。
+- **來源：** 「How I separated requirement failures from test coupling in a Claude Code run」— Reddit r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xg24ji/how_i_separated_requirement_failures_from_test/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者方法論，尚無第二方重現）
+
+#### Masriyan/Claude-Code-CyberSecurity-Skill：22 個資安專用 Claude Code Skills 合集，涵蓋攻防、情報與合規（2026-10-23）
+
+- **主線：** —
+- **核心模式：** 22 個生產等級 Claude Code Skills 合集，供資安專業人員使用，涵蓋攻擊性安全、防禦操作、逆向工程、威脅狩獵與情報、紫隊演練、CSOC 自動化、AI/LLM 安全、行動裝置、OT/ICS、GRC 與軟體供應鏈安全；GitHub Search 503 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（drawio-skill、geo-score 等多為單一用途 skill）一個「單一垂直領域（資安）22 個 skill 整批合集」的規模取向。
+- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### wataru-maeda/react-native-boilerplate：React Native 樣板內建 AGENTS.md 規則與 skills，一次相容 3 款 AI coding agent（2026-10-21）
+
+- **主線：** —
+- **核心模式：** Production-ready React Native 樣板（Expo SDK 58、React 19.3、Expo Router、Redux Toolkit、TypeScript、Maestro E2E），內建 AGENTS.md 規則與 skills，同時相容 Claude Code、Codex、Cursor；GitHub Search 520 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（mxyhi/ok-skills、kharmanskyi/open-steps 等多工具相容範本集）一個「專案樣板內建 agent 規則」取向——既有做法多是獨立發布的 skill／範本合輯，本則改把 AGENTS.md 規則與 skills 直接內嵌進可直接起案的 app 樣板。
+- **可信度註記：** 僅有 GitHub Search 星數（520★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體規則內容未見細節，僅標題與簡短描述可用。
+- **來源：** GitHub Search；[GitHub](https://github.com/wataru-maeda/react-native-boilerplate)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### oil-oil/draw-ui：UI 設計 skill 反向走「截圖重建回頁面」，與同作者 oil-ui 互補（2026-10-20）
+
+- **主線：** —
+- **核心模式：** Claude Code／Codex 用的 UI 設計與重建 skill：輸入截圖，由 skill 出設計稿並還原成可用頁面程式碼（screenshot to code）；GitHub Search 506 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有 UI／前端視覺取向（oil-oil/oil-ui、taste-skill）第三個方向，從截圖直接重建頁面；同作者稍早已有 oil-ui（2026-10-14），機制不同。 %% 歸類：方法不同，暫不合併為一列 %%
+- **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/oil-oil/draw-ui)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### mxyhi/ok-skills：給 Codex、Claude Code、Cursor、OpenClaw 等相容工具共用的技能與 AGENTS.md 範本集（2026-10-19）
+
+- **主線：** —
+- **核心模式：** 整理給 Codex、Claude Code、Cursor、OpenClaw 等相容 SKILL.md 格式工具共用的編碼代理技能與 AGENTS.md 範本集；GitHub Search 累積 500 星。
+- **與既有模式的關係：** 補上「Skills 設計」一個「跨工具共用技能與 AGENTS.md 範本」取向——既有代表技巧多鎖定單一垂直領域（SEO、圖表、學術審稿等），本則走通用範本集、強調跨 Codex／Cursor／OpenClaw 相容。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/mxyhi/ok-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Illyism/seo-skills：給 Claude Code、Cursor、Codex 的 SEO 全流程 skill 組（2026-10-16）
+
+- **主線：** —
+- **核心模式：** 一組 SEO 相關 agent skills，涵蓋 SEO 自動巡檢、標題標籤優化、部落格內容更新、backlink、顧客旅程分析、影片逐字稿與文案撰寫；GitHub Search 506 星。
+- **與既有模式的關係：** 補上「Skills 設計」一個「SEO 垂直領域全流程」取向——與既有 open-steps（平實語言報告）、headcount（組織化 skill 目錄）不同領域，本則把 SEO 工作流拆成多個可組合 skill；SEO 工作與 codebase 規模無關，暫填 —。
+- **可信度註記：** 僅取得 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/Illyism/seo-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Aryanutkarsh/SeeCode：給 Claude 與其他 coding agent 的動態可互動圖表，由簡短 JSON 規格產生（2026-10-16）
+
+- **主線：** —
+- **核心模式：** 從一份簡短 JSON 規格產生動畫、可互動探索的圖表，供 Claude 與其他 coding agent 使用；GitHub Search 515 星。
+- **與既有模式的關係：** 補上「Skills 設計」的「圖表規格語言」取向，與 reladraw、drawio-skill 同屬圖表類，但走「JSON 規格＋動畫可互動探索」而非靜態 draw.io；原始描述簡略。 %% 歸類：暫依最接近者歸入，週更時可再判 %%
+- **可信度註記：** 原始描述僅一句話可用，依日報段落判讀；僅取得 GitHub Search 星數（515★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/Aryanutkarsh/SeeCode)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Leonxlnx/taste-skill：給 coding agent 加上「品味」的 agent skill——藝術指導、參考圖片比對與瀏覽器自檢，取代泛用 AI 風格頁面（2026-10-14）
+
+- **主線：** —
+- **核心模式：** Agent skill 讓 coding agent 產出網頁前先建立藝術指導（art direction）、比對參考圖片，再用瀏覽器實際檢視渲染結果，取代直接生成「一看就是 AI 做的」泛用頁面樣式；GitHub Search 96,073 星（存量盤點，2026-02-19 建倉，本庫首次收錄）。
+- **與既有模式的關係：** 為「Skills 設計」補上「視覺品味／防 AI 樣板感」取向，與同日 oil-oil/oil-ui（見下）同鎖定 UI／前端視覺，差異在本則走「藝術指導＋參考圖比對＋瀏覽器自檢」，oil-ui 走「多方案並排比較＋截圖細修」。 %% 歸類：方法不同，暫不合併為一列 %%
+- **可信度註記：** 經查 forks 6,535（約星數 6.8%，接近 1/10 健康區間），倉庫今日仍有 push 活動，非純刷星空殼；open issues 為 0，無法排除低活躍度。
+- **來源：** GitHub Search；[GitHub](https://github.com/Leonxlnx/taste-skill)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### oil-oil/oil-ui：給 AI Agent 用的 UI 設計 skill——探索多個設計方向、並排比較、依真實截圖細修（2026-10-14）
+
+- **主線：** —
+- **核心模式：** UI 設計 skill，給 Claude Code、Codex 等 coding agent 用：先產生多個風格迥異的設計方向，再並排比較，最後依實際截圖反覆細修；GitHub Search 1,466 星。
+- **與既有模式的關係：** 與上則 Leonxlnx/taste-skill 同屬「Skills 設計」補上的 UI／前端視覺取向，差異見上；兩套機制不同；此垂直細分可能持續出現多個競品（推論）。 %% 歸類：方法不同，暫不合併為一列 %%
+- **可信度註記：** forks 僅 79（約星數 5.4%，低於 1/10 健康區間），但 2026-09-30 建倉、10-14 已破千星成長快速，倉庫今日仍有 push 活動；單一訊號不足判定造假，列為需留意的星數成長速度。
+- **來源：** GitHub Search；[GitHub](https://github.com/oil-oil/oil-ui)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### claesbackman/AI-research-feedback：給學術研究審查用的 Claude Code Skills 合集（2026-10-14）
+
+- **主線：** —
+- **核心模式：** 一組 Claude Code skills，供學術研究論文審查流程使用，由作者 Claes Bäckman 開發；GitHub Search 500 星。
+- **與既有模式的關係：** 為「Skills 設計」再補一個垂直領域——學術研究審查，與既有創業商業（emotixco/claude-skills-founder）、金融分析（RKiding/Awesome-finance-skills）等領域垂直合集同類，服務對象換成學術審稿。
+- **可信度註記：** 經查 forks 93（約星數 18.6%，高於 1/10 健康區間），倉庫今日仍有 push 活動。
+- **來源：** GitHub Search；[GitHub](https://github.com/claesbackman/AI-research-feedback)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### proffesor-for-testing/agentic-qe：Agentic QE Fleet，給 Coding Agent 用的開源 AI QA／QE 測試平台（2026-10-14）
+
+- **主線：** —
+- **核心模式：** 開源 AI 驅動 QA／QE 平台，設計給 coding agent 使用（與 Claude Code 搭配最佳），內建一組專職 agent 與 skill，支援產品 SDLC 各階段的測試活動；基於作者先前的 Agentic QE Framework；GitHub Search 500 星、100 forks、74 個開放 issue。
+- **與既有模式的關係：** 為「可靠性測試」補上「多 agent 測試艦隊」取向——既有該類別做法多是單一 linter／pass@k 量測工具（Caliper、Skill Linter），本則把測試活動拆給多個專職 agent 執行。
+- **可信度註記：** forks/星數比約 20%（100/500），74 個開放 issue 顯示有真實使用者互動，非純刷星空殼。
+- **來源：** GitHub Search；[GitHub](https://github.com/proffesor-for-testing/agentic-qe)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，有真實 issue 互動但尚無社群採用回饋數據）
+
+#### nateherkai/scroll-craft：打造高質感 scroll-driven 網站的 agent skill，相容 Claude Code、Codex，另有 plugin 版（2026-10-10）
+
+- **主線：** —
+- **核心模式：** Agent skill，用來產生高質感、滾動視差（scroll-driven）的沉浸式網站，相容 Claude Code、Codex 等 coding agent，同時提供 Claude Code plugin 版本；GitHub Search 3,027 星，24 小時內衝上榜，為本輪社群條目星數成長最快者。
+- **與既有模式的關係：** 為「Skills 設計」補上「網站視覺設計」這個垂直領域——既有做法多鎖定知識框架化、創業商業產出或程式碼品質，本則把 skill 的服務對象換成前端視覺／動效設計。
+- **可信度註記：** 僅有 GitHub Search 星數（3,027★），24 小時內暴衝，無 forks／issues／近期 commit 佐證可查，未另行查證，列為需留意的星數異常訊號。
+- **來源：** GitHub Search；[GitHub](https://github.com/nateherkai/scroll-craft)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### GTKottman/mortiflix-oss：本機跑的動態設計工作室，Claude 逐階段產出影片、每階段待人核准（2026-10-10）
+
+- **主線：** —
+- **核心模式：** 在使用者自己機器上跑的 motion design studio，由 Claude 逐步驟產出影片，每個階段都需使用者核准才進入下一步；需自備 Claude Code 或 API key；GitHub Search 516 星。
+- **與既有模式的關係：** 為「Skills 設計」補上「影片／動態設計」垂直領域，並帶一個新機制——逐階段人工核准（而非一次性生成）；既有做法（知識框架化、商業產出、程式碼品質等）多是一次性或連續執行，本則把人類核准點嵌進多階段生成流程。
+- **可信度註記：** 僅有 GitHub Search 星數（516★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/GTKottman/mortiflix-oss)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### zhuyansen/awesome-claude-video-skills：180 個「讓 coding agent 做影片」skill／工具倉庫的分類清單，各附安全評級（2026-10-10）
+
+- **主線：** —
+- **核心模式：** 彙整讓 Claude Code、Codex 等 coding agent 製作影片的開源 skills／工具包，依類型分類收錄 180 個 repo，每個附安全評級，提供中英雙語；GitHub Search 525 星。
+- **與既有模式的關係：** 屬策展型資源清單，與既有「課程／教材類資源盤點」同類，但聚焦「影片生成」skill 生態而非教學課程；本則為清單彙整、非單一工具。 %% 歸類：不進模式概覽表 %%
+- **可信度註記：** 僅有 GitHub Search 星數（525★），無 forks／issues／近期 commit 佐證可查，未另行查證；清單安全評級由該 repo 作者自評，未經本庫查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/zhuyansen/awesome-claude-video-skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，策展型資源清單，尚無社群採用回饋數據）
+
+#### emotixco/claude-skills-founder：給創業者的 Claude Code Skills，從終端機產出產品簡報、競品分析、定價策略、募資 deck 與 GTM 計畫（2026-10-07）
+
+- **主線：** —
+- **核心模式：** 一套 Claude Code skills，鎖定創業者族群，從終端機直接產出產品簡報、競品分析、定價策略、募資 pitch deck 與 go-to-market 計畫；GitHub Search 507 星。
+- **與既有模式的關係：** 為「Skills 設計」補上「創業商業面」這個垂直領域——既有 rsmdt/the-startup 訴求工程面「生產級」技能集合，本則改鎖定非工程的商業產出（簡報、定價、GTM），兩者取向不同。 %% 歸類：方法不同，暫不合併為一列 %%
+- **可信度註記：** 僅有 GitHub Search 星數（507★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/emotixco/claude-skills-founder)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### kharmanskyi/open-steps：給 Claude Code、Codex、Cursor、Gemini CLI 的平實語言 agent skills（2026-10-02）
+
+- **主線：** —
+- **核心模式：** 跨 Claude Code、Codex、Cursor、Gemini CLI 的平實語言 agent skills，產出誠實的 session 報告與直白結論、可依循的步驟；MIT 授權；GitHub Search 1,078 星。
+- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（知識框架化、drawio-skill、personal-os-skills、reladraw、geo-sleuth、geo-score 等）一個「誠實回報」取向——既有做法多聚焦知識封裝或流程自動化，本則鎖定「不浮誇、說真話」的 session 報告風格。
+- **可信度註記：** 僅有 GitHub Search 星數（1,078★），無 forks／issues／近期 commit 佐證可查，未另行查證；近 3 天星數穩定成長（1,071→1,077→1,078），非短時間異常暴衝。
+- **來源：** GitHub Search；[GitHub](https://github.com/kharmanskyi/open-steps)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+### community-guardrails（規則強制、審查與安全）
+
+#### sharptoolbox/ontology-driven-dev：需求探索→本體建模→應用構建三步法的本體驅動開發 Skill（2026-10-28）
+
+- **主線：** —
+- **核心模式：** 以「需求探索→本體建模→應用構建」三步法取代直接下 vibe coding 提示，依七模型本體 YAML 定義業務領域再據此生成應用，底層搭配 code-paas 技術基礎；相容 WorkBuddy、Claude Code、Codex。
+- **與既有模式的關係：** 與 10-23 的 nick-vels/skills 同屬「規格驅動開發」，差異在用本體模型（七模型本體 YAML）取代一般規格文件作為中介層。
+- **可信度註記：** 僅有 GitHub Search 星數（506★，今日首次收錄），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/sharptoolbox/ontology-driven-dev)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### EricTechPro/super-board：綁定 GitHub Project 看板的建置→QA→審查全自動迴圈，一行安裝（2026-10-27）
+
+- **主線：** —
+- **核心模式：** 針對 Claude Code 的全自動迴圈：綁定 GitHub Project 看板，自動跑完建置、QA 測試與審查三階段，宣稱一行指令即可安裝；GitHub Search 521 星。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等，[[topics/community-guardrails#2026-10]]）一個「GitHub Project 看板建置→QA→審查全自動迴圈」取向。
+- **可信度註記：** 僅有 GitHub Search 星數（521★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體 QA／審查判定機制未見細節。
+- **來源：** GitHub Search；[GitHub](https://github.com/EricTechPro/super-board)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### nick-vels/skills：描述想法即自動寫規格、拆任務、實作並對照需求檢查，附即時進度儀表板（2026-10-23）
+
+- **主線：** —
+- **核心模式：** Claude Code、Cursor、Codex 共用的 agent skill：只詢問使用者的想法要從既有產品的哪裡延伸，接著自動寫規格、拆成任務、動手實作，並對照原始需求檢查結果，附會自動開啟的即時進度儀表板；GitHub Search 523 星。
+- **與既有模式的關係：** 補上「規格驅動開發」既有代表技巧（spec-kit）一個「規格→拆任務→實作→自動對照原始需求檢查」全流程自動化、附即時進度儀表板的實作。
+- **可信度註記：** 僅有 GitHub Search 星數（523★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/nick-vels/skills)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### wanshuiyin/HERO-Anti-OverDefense：針對 coding agent 過度防禦四種樣態的貼入式提示詞契約（2026-10-18）
+
+- **主線：** —
+- **核心模式：** HERO（Hashing、Edge cases、Rubrics、Overbuild）指出 coding agent 常見的四種「過度防禦」樣態，提供一份可直接貼進提示詞的契約加以對治；支援 Claude Code、Codex、Antigravity、Cursor、Copilot、Windsurf、Gemini CLI；GitHub Search 累積 500 星。
+- **與既有模式的關係：** 補上「架構邊界合約」既有代表技巧（ANMA YAML contracts、ISO 29148 規格驅動）一個「貼入式提示詞契約」取向——既有做法多走獨立規格文件或 YAML 設定檔，本則直接以一段提示詞文字充當契約、約束 agent 不過度搭建。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/wanshuiyin/HERO-Anti-OverDefense)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Anthropic 官方部落格：Claude Code 團隊自曝審查機制——目標是把人力審查時間壓到不增加 revert／事故的最低限度（2026-10-16）
+
+- **主線：** 除錯分工
+- **核心模式：** Claude Code 團隊發文稱 Claude 已寫出 Claude Code 自身約 90% 的程式碼；達到高覆蓋率與深度審查後，審查策略改為持續壓低人力審查時間，底線是不讓 revert 或事故增加，而非追求「有沒有人讀過」。
+- **與既有模式的關係：** 補上「多代理 PR Review」既有代表技巧（4-agent Code Review、對抗性審查、Read-Only Reviewer 等，[[topics/community-guardrails#2026-09]]）一個官方一手實踐案例，對象是 Anthropic 自己審查九成由 Claude 寫出的程式碼。
+- **可信度註記：** 官方一手來源（Claude Code 團隊部落格），同日由 Simon Willison 部落格轉引 Addy Osmani、Morgan Westlee Lunt、Qing Wang 的說法擴散；Hacker News 396 分。
+- **成本軸：** 目標函數是「revert 與事故不增加」前提下的最少人工審查時間，是本頁第一個以成本（人時）而非效果為軸的 review 一手來源。它算的是人時，不是 token 單價。
+- **該問什麼：** Simon Willison 10-16 引述三人原話：「有沒有人讀過」只是不精確的代理指標，真正要問的是這個變更可能出什麼錯、哪個檢查能擋（[原文](https://simonwillison.net/2026/Oct/16/code-review/)）。
+- **官方產品怎麼計費：** Code Review 沒有固定單價、按 token 從 usage credits 扣、可設月上限，見 [[topics/enterprise-cost-management#LLM code review 一次多少錢：官方給的是估法，不是單價]]。
+- **來源：** How the Claude Code team does code review — Hacker News（396 分，2 個來源）；[原文](https://claude.dev/blog/solving-code-review-at-anthropic/)；Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang — Blog / Simon Willison；[原文](https://simonwillison.net/2026/Oct/16/code-review/)
+- **成熟度：** ⚡ 活躍（官方一手實踐，社群跨平台關注，惟具體量化審查節省比例未見公開數字）
+
+#### dev.to 第一手實作：用 Claude Code 的「routines」排程功能打造睡覺時也在跑的 AI 自動化同事（2026-10-16）
+
+- **主線：** —
+- **核心模式：** 作者用 Claude Code 的 routines 功能——cron 排程啟動、clone repo、呼叫 MCP 連接器（Slack、Gmail）後自行退出——打造每天自動讀官方文件、做前後 diff、貼 Slack 摘要的無人值守「AI 同事」。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等，[[topics/community-guardrails#2026-10]]）一個「排程式無人值守自動化」取向——既有做法多是事件觸發或強制攔截，本則改用 cron 排程＋MCP 連接器做完全無人值守的週期性任務。
+- **可信度註記：** dev.to 第一手實作文，依本頁 dev.to 收錄規則以內容判斷不看讚數（0 讚）；機制（cron 排程、clone repo、MCP 連接器、diff 比對）寫得清楚，屬可複現做法。
+- **來源：** dev.to / #anthropic；[原文](https://dev.to/persimmoq/i-built-an-ai-coworker-that-works-while-i-sleep-using-nothing-but-claude-code-6k8)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作，尚無社群採用回饋數據）
+
+#### karanb192/awesome-claude-code-mods：社群掃描公開 Claude Code mods 的讀寫執行網路權限並建目錄（2026-10-12）
+
+- **主線：** —
+- **核心模式：** 掃描 GitHub 上公開的 Claude Code mods（function hooks），逐一列出每個 mod 能讀、寫、執行或對外傳送哪些內容，建成可瀏覽目錄（mods.aidojo.si）；GitHub Search 526 星。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（ThinkWatch-Lite、OneCLI 等）一個「第三方 mod 安裝前權限審計」取向——既有做法聚焦金鑰留在閘道或攔截惡意呼叫，本則在安裝前先攤開每個 mod 的讀寫執行網路權限範圍。
+- **可信度註記：** 僅有 GitHub Search 星數（526★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/karanb192/awesome-claude-code-mods)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者目錄工具，尚無社群採用回饋數據）
+
+#### fuzhengwei/WaLiAPI：本機運行的 LLM API 閘道桌面軟體，統一三協議轉換（2026-10-05）
+
+- **主線：** —
+- **核心模式：** 本機運行的 LLM API 閘道桌面軟體（Tauri 2＋React＋Rust），統一 Chat Completions／Responses／Anthropic Messages 三協議轉換，內建安全審計引擎、RAG 知識庫與 29 工具 MCP Server；GitHub Search 138 星。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（ThinkWatch-Lite 等，[[topics/community-guardrails#2026-10]]）一個「桌面閘道＋協議轉換」取向——ThinkWatch-Lite 聚焦金鑰留在閘道與惡意呼叫攔截，本則額外做三協議互轉與內建知識庫。
+- **可信度註記：** 僅有 GitHub Search 星數（138★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/fuzhengwei/WaLiAPI)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### ThinkWatchProject/ThinkWatch-Lite：本機閘道統一管理 Claude Code、Codex 等多款 AI 客戶端的上游供應商與金鑰（2026-10-04）
+
+- **主線：** —
+- **核心模式：** 本機閘道工具，讓 Claude Code、Codex 等 AI 客戶端在不改用戶端設定下切換上游供應商，將 API 金鑰留在閘道、不經中繼站外流，並攔截惡意工具呼叫、記錄每次請求的追蹤軌跡；GitHub Search 1,050 星。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（OneCLI 等）一個「多客戶端統一閘道」取向——OneCLI 聚焦單一憑證替換機制，本則額外整合上游切換與惡意工具呼叫攔截，服務對象從單一 agent 擴到多款 AI 客戶端。
+- **可信度註記：** 僅有 GitHub Search 星數（1,050★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/ThinkWatchProject/ThinkWatch-Lite)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### Heyosseus/sloppy：針對 AI agent 在 PHP 留下技術債的靜態分析工具，全程本機不碰 LLM（2026-10-04）
+
+- **主線：** 除錯分工
+- **核心模式：** PHP 靜態分析工具，專找 AI coding agent 留下的技術債，含 26 條規則、Claude Code hooks、git-diff 審查、Rector／Pint 自動修復、Pest expectations、CI 標註與 MCP server；全程本機確定性執行，不呼叫 LLM；GitHub Search 146 星。
+- **與既有模式的關係：** 補上「Hooks 與自動化」既有代表技巧（PostToolUse 稽核、Git Hooks 品質門等）一個「PHP 專用債務掃描」取向——既有做法多泛用於任意語言的強制規則，本則鎖定 PHP 生態並針對「AI agent 特有」的技術債模式；處理的是多 agent 產出誰把關。
+- **可信度註記：** 僅有 GitHub Search 星數（146★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/Heyosseus/sloppy)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### 自主 coding agent 的部署閘：預檢契約、帶硬門檻的 canary、agent 無法推翻的自動回滾（2026-10-01）
+
+- **主線：** 除錯分工
+- **核心模式：** 作者讓以 Claude Code 為基礎的自主 agent 自行合併並部署 PR，第一次就讓結帳端點掛了 11 分鐘，因此加上三段式部署閘：預檢契約、帶硬指標門檻的 canary、agent 無法推翻的自動回滾；作者自述六個月、340 餘次正式部署、零次人工呼叫。
+- **與既有模式的關係：** 補上「安全架構」既有代表技巧（OneCLI、Spare Mac 隔離環境等）一個「出貨前閘門」取向——既有做法多限制 agent 能做什麼，本則放行 agent 出貨，但把回滾權留在 agent 碰不到的地方；處理的是多 agent 產出誰把關。
+- **可信度註記：** dev.to 第一手實作文，2 讚；事故時長與部署次數為作者自述，無 repo 或指標可複核。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/yureki_lab/how-i-built-a-deploy-gate-so-my-autonomous-coding-agent-can-ship-to-prod-safely-1egb)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者自述，尚無社群採用回饋數據）
+
+### community-integrations（外掛與 MCP 整合）
+
+#### kajisho5/ffmpeg-skill：本機影片編輯工具，42 個 FFmpeg 操作包成機器可讀合約＋MCP server（2026-10-30）
+
+- **主線：** —
+- **核心模式：** 本機影片編輯工具，把 42 個 FFmpeg 操作封裝成機器可讀合約與 MCP server，支援剪輯、字幕、重新裁切畫面比例、音量正規化與各平台匯出格式；可接 Claude Code、Cursor、Codex，全程不連雲端、不需 API key；GitHub Search 4,078 星（2 個來源）。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「本機影片編輯」取向——既有做法多接生產力服務、創作軟體或遊戲引擎，本則把 FFmpeg 操作包成 MCP server 讓 agent 直接剪輯影片。
+- **可信度註記：** 僅有 GitHub Search 星數（4,078★，2 個來源），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search（2 個來源）；[GitHub](https://github.com/kajisho5/ffmpeg-skill)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### AeternaLabsHQ/pullmd：自架 URL／檔案轉 Markdown 服務，支援 MCP 與 Claude Code skill（2026-10-29）
+
+- **主線：** —
+- **核心模式：** 自架的 URL／檔案轉 Markdown 服務，支援網頁、文件、圖片、音訊與 YouTube，提供 PWA、REST、MCP 與 Claude Code skill 四種介面，另支援 Reddit 解析與可刷新的分享連結；GitHub Search 511 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「內容轉 Markdown 自架服務」取向——既有做法多接既有服務或創作軟體，本則把「轉成 Markdown 餵給 agent」這一步包成可自架的服務，透過 MCP 或 skill 讓任何 agent 直接取用。
+- **可信度註記：** 僅有 GitHub Search 星數（511★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/AeternaLabsHQ/pullmd)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### kanaworksai-hue/audio-studio-mcp：本機 AI 配樂與音效 MCP server，免雲端免 API key（2026-10-26）
+
+- **主線：** —
+- **核心模式：** MCP server 讓 Claude Code 與其他 MCP client 用 Stable Audio 3 在本機生成背景音樂與音效，支援 Apple Silicon（MLX）與 Windows NVIDIA GPU（PyTorch），全程不連雲端、不需 API key。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「本機生成式音訊」取向——既有代表技巧多接既有服務（WhatsApp、CVE 情報庫）或既有創作軟體，本則把生成模型本身（Stable Audio 3）包成 MCP server 讓 agent 直接產出素材。
+- **可信度註記：** GitHub Search 501 星，無 forks／issues／近期 commit 佐證可查；星數未見異常增長，暫依現有數字收錄。
+- **來源：** GitHub Search；[GitHub](https://github.com/kanaworksai-hue/audio-studio-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### alchaincyf/huashu-chrome：MCP＋Chrome 擴充套件，讓 agent 帶著使用者登入態操控瀏覽器（2026-10-22）
+
+- **主線：** —
+- **核心模式：** MCP server ＋ Chrome 瀏覽器擴充套件，讓 Claude Code、Codex、Cursor、Gemini CLI 等任何 AI agent 操控使用者自己的 Chrome，並帶著既有全部登入態（cookies／session），不需另外登入；GitHub Search 503 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「瀏覽器自動化、保留使用者登入態」取向——既有做法多接生產力服務或創作工具，本則讓 agent 直接沿用使用者自己已登入的瀏覽器狀態操作網頁。
+- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/alchaincyf/huashu-chrome)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### marvkr/better-design：開源設計 MCP server＋shadcn/ui registry，一行指令裝 31 套品牌級佈景主題（2026-10-20）
+
+- **主線：** —
+- **核心模式：** 開源設計 MCP server＋shadcn/ui registry，供 Claude Code、Cursor、Codex 等 MCP client 用；31 套品牌級佈景主題＋設計 tokens／UI 原則／WCAG 規則，一行指令裝元件；GitHub Search 504 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「設計系統／UI 元件庫 MCP 化」取向——既有做法多接生產力服務或程式碼本身，本則把品牌設計系統與 shadcn/ui 元件庫包成 MCP server 供任何相容 client 直接安裝。
+- **可信度註記：** 僅有 GitHub Search 星數（504★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/marvkr/better-design)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### soumatheusgomes/vibe-coding-toolkit：結合外掛、子代理協同作業與品質關卡的「vibe coding」工具箱（2026-10-19）
+
+- **主線：** —
+- **核心模式：** 工具箱整合 Claude Code 外掛、子代理協同作業與品質關卡（quality gates），並附可直接複製使用的提示詞，取材自真實正式環境專案；GitHub Search 累積 1,701 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「外掛＋子代理協同＋品質關卡」綜合工具箱取向；子代理協同一面與「Multi-agent 架構」、品質關卡一面與「Hooks 與自動化」兩類既有做法重疊。 %% 歸類：暫依外掛為主歸入本類，週更再判是否該拆列或多類並列 %%
+- **可信度註記：** 僅有 GitHub Search 星數（1,701★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/soumatheusgomes/vibe-coding-toolkit)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### finereli/whatsapp-mcp：免費在 Cloudflare 上運行的 WhatsApp MCP server，讓 Claude 讀取個人訊息（2026-10-18）
+
+- **主線：** —
+- **核心模式：** 開發者打造完全免費、在 Cloudflare 上運行的 WhatsApp MCP server，讓行動版 Claude 存取個人 WhatsApp 訊息，並串接 Google 帳號補齊聯絡人姓名；HN 143 分（2 個來源：Hacker News＋HN Repo Bridge）。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「個人即時通訊 MCP、免費雲端部署」取向——既有代表技巧多接生產力或創作服務，本則把私人聊天記錄接進 MCP 供 Claude 讀取；留言區對把對話上傳第三方 AI 公司訓練模型表達隱私疑慮，尚無開發者正式回應。
+- **可信度註記：** HN 143 分，2 個來源同日報導（Hacker News＋HN Repo Bridge）；公開 repo 可查證，但無 forks／issues／commit 數字佐證，未另行查證。
+- **來源：** Hacker News＋HN Repo Bridge；[GitHub](https://github.com/finereli/whatsapp-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### ericlitman/open-pstack：把 Cursor 的 pstack 工具移植給 Claude Code 與 Codex 使用（2026-10-19）
+
+- **主線：** —
+- **核心模式：** 將原本僅支援 Cursor 的 pstack 工具移植到同時支援 Claude Code 與 Codex，並持續追蹤 Cursor 上游版本更新；GitHub Search 累積 500 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「跨工具移植既有生態工具」取向；pstack 實際功能細節未載（僅標題與一句描述可用），方向是把其他 agent 生態的工具搬進 Claude Code。 %% 歸類：暫依此方向歸入，週更時視功能細節再判是否該歸入其他類 %%
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證；原始描述僅一句話可用（細節未載）。
+- **來源：** GitHub Search；[GitHub](https://github.com/ericlitman/open-pstack)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### DayuanJiang/next-ai-draw-io：透過對話畫與編輯 draw.io 流程圖，含網頁版、桌面版與多工具 MCP 伺服器（2026-10-16）
+
+- **主線：** —
+- **核心模式：** 透過與 AI 對話畫與編輯 draw.io 流程圖；提供網頁版、桌面版，並附一個可供 Claude Code、Cursor、Codex、VS Code 使用的 MCP 伺服器；GitHub Search 累積 36,275 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「對話式繪圖應用＋MCP」取向——與「Skills 設計」類別既有的 drawio-skill（程式碼/規格轉 draw.io 架構圖、走 CI 同步）、reladraw（圖表描述語言）不同形態，本則是完整網頁／桌面應用，MCP 伺服器只是其中一個介面。
+- **可信度註記：** 存量盤點條目，2025-03 出生、本庫今日首次收錄，累積時間跨度逾一年半；僅取得 GitHub Search 星數，無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search（存量盤點）；[GitHub](https://github.com/DayuanJiang/next-ai-draw-io)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### mukul975/cve-mcp-server：MCP 伺服器讓 Claude 透過 21 個 API 使用 27 項資安情報工具（2026-10-16）
+
+- **主線：** —
+- **核心模式：** 生產級 MCP 伺服器，讓 Claude 透過 21 個外部 API 使用 27 項資安情報工具，涵蓋 CVE 查詢、EPSS 評分、CISA KEV、MITRE ATT&CK、Shodan、VirusTotal 等；GitHub Search 1,624 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」一個「資安情報垂直整合」取向——既有代表技巧多接生產力或創作服務，本則把多個外部資安資料源整進單一 MCP 供 Claude 直接查詢，而非防護 Claude Code 自身（那是「安全架構」類別，Grepathy、agent-scan 等）。
+- **可信度註記：** 僅取得 GitHub Search 星數（1,624★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/mukul975/cve-mcp-server)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Muvon/octocode：單一 Rust 執行檔的結構化程式碼智能，語意搜尋＋知識圖譜＋內建 MCP server（2026-10-11）
+
+- **主線：** 索引記憶
+- **核心模式：** 單一 Rust 執行檔提供語意搜尋、知識圖譜與內建 MCP server，讓 Claude、Cursor 等任何 MCP client 對程式碼庫有結構化理解；GitHub Search 505 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「程式碼結構智能」取向——既有 MCP 整合多接外部服務或創作工具，本則把 MCP 用在程式碼庫本身的語意搜尋與知識圖譜；大型 codebase 建立跨檔案理解是直接痛點。
+- **可信度註記：** 僅有 GitHub Search 星數（505★），無 forks／issues／近期 commit 佐證可查；星數未見異常增長，暫依現有數字收錄。
+- **來源：** GitHub Search；[GitHub](https://github.com/Muvon/octocode)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### robotmcp/ros-mcp-server：MCP server 串接 Claude、GPT 與 ROS 機器人（2026-10-07）
+
+- **主線：** —
+- **核心模式：** MCP server 讓 Claude、GPT 等模型透過 MCP 協定與 ROS（Robot Operating System）串接，操控實體機器人；GitHub Search 1,488 星。
+- **與既有模式的關係：** 本表既有類別皆聚焦軟體開發或創作工具鏈，本則首次把 agent 整合延伸到實體機器人控制；目前僅此一個實作。 %% 歸類：與現有類別重疊不足半數，暫不併入既有列；等第二個同形式實作出現再判斷是否另立類別 %%
+- **可信度註記：** 僅有 GitHub Search 星數（1,488★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/robotmcp/ros-mcp-server)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### alchaincyf/huashu-doubao-search：用豆包搜索補上國產模型版 Claude Code 缺少的連網能力（2026-10-07）
+
+- **主線：** —
+- **核心模式：** MCP server 以豆包搜索（字節系信源）替國產模型版 Claude Code 補上連網搜尋能力，每月 500 次免費額度；GitHub Search 105 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「特定供應商連網能力補位」取向——針對換成國產模型後遺失的官方連網功能，用第三方搜尋 MCP 補回。
+- **可信度註記：** 僅有 GitHub Search 星數（105★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/alchaincyf/huashu-doubao-search)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Stupidoodle/swissdevjobs-cli：零依賴 Python CLI＋MCP server＋Claude Code 外掛，供 agent 搜尋並應徵跨 7 國的透明薪資職缺（2026-10-07）
+
+- **主線：** —
+- **核心模式：** 零依賴 Python CLI，搭配 MCP server 與 Claude Code 外掛，讓終端機或 AI agent 搜尋並應徵約 4,700 個跨 7 國（瑞士、德國、英國、美國、加拿大、荷蘭、法國）的薪資透明技術職缺；GitHub Search 102 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「垂直應用三件套（CLI＋MCP＋plugin）」取向——把特定領域（求職）包成可讓 agent 直接操作的完整工具鏈，而非開發流程本身的輔助。
+- **可信度註記：** 僅有 GitHub Search 星數（102★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/Stupidoodle/swissdevjobs-cli)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### 〈How I Made My Autonomous Coding Agent Survive API Rate Limits and Outages〉：錯誤分類器＋抖動重試預算＋跨 agent 斷路器＋存檔暫停，取代直接崩潰（2026-10-06）
+
+- **主線：** —
+- **核心模式：** 作者記錄讓 24/7 執行的自動化編碼 agent 系統挺過 API 429 與過載錯誤的做法：錯誤分類器區分可重試與不可重試錯誤、帶隨機抖動的重試預算、跨平行 agent 共用的斷路器，以及「存檔後暫停」取代直接崩潰。
+- **與既有模式的關係：** 本表既有類別中雖有處理長時間執行穩健性的做法，但鎖定協定層的連線與工具呼叫；本則處理的是模型 API 本身的限流與過載，機制（斷路器、重試預算、跨 agent 共享狀態）不同；目前僅此一個實作。 %% 歸類：與現有類別重疊不足半數，暫不併入既有列；等第二個同形式實作出現再判斷是否另立類別 %%
+- **可信度註記：** 作者第一手實作心得，無量化數據或第三方驗證，屬方法論而非工具。
+- **來源：** dev.to / #claudecode；[原文](https://dev.to/yureki_lab/how-i-made-my-autonomous-coding-agent-survive-api-rate-limits-and-outages-3912)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者方法論，尚無社群採用回饋數據）
+
+#### pipeboard-co/meta-ads-mcp：Meta 廣告 MCP server，Pipeboard 五平台家族的 Meta 節點（2026-10-06）
+
+- **主線：** —
+- **核心模式：** Meta 廣告 MCP server，支援 Claude、ChatGPT、Perplexity、Cursor；屬 Pipeboard 五平台 MCP 家族（另含 Google、TikTok、Snap、Reddit）的 Meta 節點，託管免自架、免費方案；GitHub Search 1,293 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧（atlassian-mcp-server 等官方自建 remote MCP）之外一個「第三方託管、多平台家族、免自架」取向——既有做法是供應商自建或本機工具橋接，本則是獨立公司把同一套託管模式複製到五個廣告平台。
+- **可信度註記：** 僅有 GitHub Search 星數（1,293★），無 forks／issues／近期 commit 佐證可查，未另行查證；Meta Business Partner 標章為自述。
+- **來源：** GitHub Search；[GitHub](https://github.com/pipeboard-co/meta-ads-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一公司產品家族，尚無社群採用回饋數據）
+
+#### nykooi1/vibe-wise：陪使用者一起學系統設計的 Claude Code 外掛（2026-10-05）
+
+- **主線：** —
+- **核心模式：** Claude Code 外掛，在 AI 寫程式的同時向使用者解釋設計決策，目標是讓委託 AI 寫程式的人同步學會怎麼建構系統；GitHub Search 1,599 星。
+- **與既有模式的關係：** 本表既有類別多聚焦「讓 agent 做得更好」，本則是少見的「讓人在旁邊跟著學」取向；目前僅此一個實作。 %% 歸類：與現有類別重疊不足半數，暫不併入既有列；等第二個同形式實作出現再判斷是否另立類別 %%
+- **可信度註記：** 僅有 GitHub Search 星數（1,599★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/nykooi1/vibe-wise)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### zhitongblog/solomd：本地優先 markdown 編輯器，內建 MCP 橋接 Claude Code／Codex／Cursor（2026-10-05）
+
+- **主線：** —
+- **核心模式：** 本地優先、MIT 授權 markdown 編輯器（約 15MB），內建 MCP server 讓 Claude Code、Codex、Cursor 直接操作筆記庫，支援 14 家 LLM 供應商自帶金鑰；GitHub Search 1,167 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧（docsagent 等）一個「筆記應用本身即 MCP 橋接」取向——把既有編輯器變成 agent 可直接操作的資料層，而非另建獨立記憶服務；筆記應用的 MCP 橋接。
+- **可信度註記：** 僅有 GitHub Search 星數（1,167★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/zhitongblog/solomd)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### atlassian/atlassian-mcp-server：Atlassian 官方 remote MCP server，串 Jira／Confluence／Bitbucket（2026-10-05）
+
+- **主線：** —
+- **核心模式：** Atlassian 官方推出的 remote MCP server，讓 Claude、ChatGPT、Cursor、VS Code 等工具以 OAuth 2.1 或 API token 直接存取 Jira、Confluence、Jira Service Management、Bitbucket、Compass；GitHub Search 1,084 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧一個「供應商官方自建 remote MCP」取向——不是社群拼裝，是廠商自己發布的正式整合層。
+- **可信度註記：** 僅有 GitHub Search 星數（1,084★），無 forks／issues／近期 commit 佐證可查，未另行查證；官方供應商發布，造假誘因低於個人開發者項目（推論）。
+- **來源：** GitHub Search；[GitHub](https://github.com/atlassian/atlassian-mcp-server)
+- **成熟度：** ⏳ 新興（本庫首次收錄，官方供應商發布，尚無社群採用回饋數據）
+
+#### sadjow/claude-code-nix：隨 Anthropic 原生發布每小時自動更新的 Claude Code Nix 套件（2026-10-05）
+
+- **主線：** —
+- **核心模式：** Nix 套件，每小時輪詢 Anthropic 原生發布並自動同步最新版本，免去手動包裝 Claude Code 版本落後的問題；GitHub Search 500 星。
+- **與既有模式的關係：** 本表既有類別未涵蓋「套件分發自動化」這個切面；目前僅此一個實作。 %% 歸類：與現有類別重疊不足半數，暫不併入既有列；等第二個同形式實作出現再判斷是否另立類別 %%
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/sadjow/claude-code-nix)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### desktop-commander/remote-desktop-commander：Desktop Commander 官方 remote MCP server，OAuth 連回自己的電腦（2026-10-05）
+
+- **主線：** —
+- **核心模式：** Desktop Commander 官方 remote MCP server，讓 claude.ai、ChatGPT、Cursor 等用戶端透過 OAuth 連回使用者自己的電腦執行操作；GitHub Search 137 星。
+- **與既有模式的關係：** 與本則同批的 atlassian-mcp-server 同屬「供應商官方自建 remote MCP」取向，併入「Plugin / MCP 整合」既有代表技巧。
+- **可信度註記：** 僅有 GitHub Search 星數（137★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/desktop-commander/remote-desktop-commander)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### Coolver/home-assistant-vibecode-agent：Home Assistant 的 MCP server agent，讓 IDE 用自然語言管理智慧家庭（2026-10-02）
+
+- **主線：** —
+- **核心模式：** Home Assistant 專用 MCP server agent，讓 Claude Code、Cursor、VS Code 等支援 MCP 的 IDE 用自然語言建立與除錯自動化、設計儀表板、調整主題與設定並部署變更；GitHub Search 630 星。
+- **與既有模式的關係：** 補上「Plugin / MCP 整合」既有代表技巧（docsagent、google-ads-meta-ads-mcp 等）一個「智慧家庭控制」取向的垂直 MCP 整合。
+- **可信度註記：** 僅有 GitHub Search 星數（630★），無 forks／issues／近期 commit 佐證可查，未另行查證；星數自 09-17 起已近兩週持平（629→630），非短時間暴衝。
+- **來源：** GitHub Search；[GitHub](https://github.com/Coolver/home-assistant-vibecode-agent)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+### community-creative-tools（創意工具）
+
+#### Simon Willison：Quick Study，Opus 5.5 以 Sobel 邊緣偵測即時模擬畫筆作畫（2026-10-24）
+
+- **主線：** —
+- **核心模式：** Simon Willison 提示 Claude Opus 5.5 High 打造 artifact：開啟一張照片後，用 canvas 元素與模擬畫筆於數秒內「畫」出該照片的畫作版本，核心技術為 Sobel 邊緣偵測，除 Google Fonts 外無外部函式庫；延續其先前用 Fable 模擬水彩插畫（P5.js）的實驗系列。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」一個「單一提示生成獨立繪圖 artifact」取向——既有代表技巧多是把 agent 接上既有創作軟體（Aseprite、Unity、Blender），本則是模型直接生成繪圖程式本身，不依賴外部創作工具。
+- **來源：** Blog／Simon Willison（具名開發者第一手實作記錄）；[原文](https://simonwillison.net/2026/Oct/23/quick-study-painter/)
+- **成熟度：** ⏳ 新興（單次示範，非工具發布，無法複用為套件）
+
+#### with-pebbly/aseprite-ai-artist：coding agent 直接在開著的 Aseprite 視窗畫像素風美術（2026-10-21）
+
+- **主線：** —
+- **核心模式：** MCP server ＋ skills，讓 coding agent 在使用者已開啟的 Aseprite 視窗內作畫、檢視成果、animate 與匯出；同時相容 Claude Code、omp、Codex、Gemini CLI、Cursor；附公開畫廊與基準站 pixeli.pebbly.space；GitHub Search 438 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（Unity MCP Server、blender-ai-mcp-addon 等遊戲／3D 創作整合）一個「2D 像素美術」方向——既有做法多鎖定遊戲引擎與 3D 建模，本則把 agent 整合延伸到像素美術編輯器。
+- **可信度註記：** 僅有 GitHub Search 星數（438★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體繪製與動畫機制未見細節。
+- **來源：** GitHub Search；[GitHub](https://github.com/with-pebbly/aseprite-ai-artist)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### LiCinCan/blender-ai-mcp-addon：Blender 的 AI 助理與 MCP 伺服器外掛，支援多 agent 工作流程（2026-10-18）
+
+- **主線：** —
+- **核心模式：** Blender 外掛提供 AI 助理與 MCP 伺服器，支援視覺化對話、場景工具操作與多 agent 工作流程，可接 Claude、ChatGPT、Gemini、Ollama、OpenCode 等模型；GitHub Search 累積 736 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」一個「3D 建模工具（Blender）」取向——既有做法多接影片、遊戲引擎，本則延伸到 3D 建模與 bpy Python 腳本層。
+- **可信度註記：** 僅有 GitHub Search 星數（736★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon)（原文已失效，2026-10-23 連結檢查回 404；URL 保留供追溯）
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### AnkleBreaker-Studio/unity-mcp-server：Unity MCP Server，268 個工具支援 AI 輔助遊戲開發（2026-10-14）
+
+- **主線：** —
+- **核心模式：** MCP server 讓 Claude、Cursor 等任何 MCP client 連上 Unity Editor／Unity Hub，提供 268 個工具涵蓋場景管理、GameObject／元件、建置、效能分析、Shader Graph、Amplify、地形、物理、NavMesh、動畫與 MPPM 多人連線；免費開源；GitHub Search 504 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（GodotMaker、EpicGames Unreal Engine skills）第三款引擎整合，補齊 Unity；三者工具形態不同，暫各自列。
+- **可信度註記：** 經查 forks 65（約星數 12.9%，高於 1/10 健康區間）；開發方為具名遊戲工作室組織帳號（非個人），倉庫 10-06 仍有實質 push。
+- **來源：** GitHub Search；[GitHub](https://github.com/AnkleBreaker-Studio/unity-mcp-server)
+- **成熟度：** ⏳ 新興（本庫首次收錄，具名工作室開發，尚無社群採用回饋數據）
+
+#### oil-oil/oil-motion：網頁動畫 skill，做出跟著捲動與滑鼠移動的網頁動態效果（2026-10-12）
+
+- **主線：** —
+- **核心模式：** Claude Code 與 Codex 共用的網頁動畫 skill，協助產生跟隨捲動（scroll-driven）與跟隨滑鼠移動的網頁動態效果；GitHub Search 2,575 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（Palmier Pro、reelmimic、GodotMaker 等）一個「網頁互動動畫」取向——既有做法多聚焦影片或遊戲產出，本則鎖定網頁捲動／滑鼠互動效果這個前端細分場景。
+- **可信度註記：** 僅有 GitHub Search 星數（2,575★），無 forks／issues／近期 commit 佐證可查，未另行查證；原始描述僅標題可用（殼層摘要）。
+- **來源：** GitHub Search；[GitHub](https://github.com/oil-oil/oil-motion)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### EpicGames/unreal-engine-skills-for-claude-code-plugin：Epic Games 官方釋出 Unreal Engine skills，供 Claude Code 外掛使用（2026-10-12）
+
+- **主線：** —
+- **核心模式：** Epic Games 官方帳號釋出一組 Unreal Engine skills，供 Claude Code 外掛在 Unreal Engine 專案中使用；GitHub Search 527 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（GodotMaker 等）一個「官方遊戲引擎廠商自建」取向——GodotMaker 是社群把 Claude Code 接上 Godot，本則是遊戲引擎廠商自己發布 Unreal Engine 的官方整合。
+- **可信度註記：** 原始描述僅標題可用（殼層摘要），依日報段落判讀；僅有 GitHub Search 星數（527★），無 forks／issues 佐證可查；官方遊戲引擎廠商帳號發布，造假誘因低於個人開發者項目（推論）。
+- **來源：** GitHub Search；[GitHub](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin)；企業採用面見 [[topics/enterprise-tool-tracker]]
+- **成熟度：** ⏳ 新興（本庫首次收錄，官方遊戲引擎廠商發布，尚無社群採用回饋數據）
+
+#### RandallLiuXin/GodotMaker：由 Claude Code、Codex、Opencode 驅動的 Godot 自動文字轉遊戲產線（2026-10-04）
+
+- **主線：** —
+- **核心模式：** 自主文字轉遊戲產線，由 Claude Code、Codex、Opencode 共同驅動，依文字描述自動產出 Godot 遊戲雛型；GitHub Search 549 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（universal-modder 等）一個「從零產生新遊戲」取向——universal-modder 改裝既有遊戲，本則從文字描述直接產出新 Godot 專案。
+- **可信度註記：** 僅有 GitHub Search 星數（549★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/RandallLiuXin/GodotMaker)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### edenfunf/reelmimic：給一支喜歡的影片、由 Claude Code 或 Codex 團隊規劃並產出同風格新影片（2026-10-03）
+
+- **主線：** —
+- **核心模式：** 輸入一支喜歡的影片，AI 團隊（Claude Code 或 Codex）與使用者一起規劃、製作並審查出風格相同的新影片；GitHub Search 1,023 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（Palmier Pro、video-talkcraft 等）一個「以參考影片定風格」取向，並含規劃、製作、審查三段分工。
+- **可信度註記：** GitHub API 查得 1,026★、132 forks、26 open issues、最近 commit 2026-10-02，建立於 2026-09-28——五天內衝到千星但 forks 與 issues 都有真實往來（2026-10-03 查）。
+- **來源：** GitHub Search；[GitHub](https://github.com/edenfunf/reelmimic)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### artokun/comfyui-mcp：ComfyUI 的本機優先 MCP server＋側欄 agent，以自然語言產圖影音並編輯 workflow（2026-10-03）
+
+- **主線：** —
+- **核心模式：** 本機優先的 ComfyUI 控制層，MCP server 加側欄 agent，以自然語言生成圖像、影片、音訊，撰寫並執行 workflow、編輯即時節點圖；不綁模型（Claude、ChatGPT、Gemini、離線 Ollama 皆可）；專案自述 178 個工具、36 個 AI skills；GitHub Search 780 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（Palmier Pro、universal-modder 等）一個「節點式生成工具」取向，與 Plugin / MCP 整合同屬「以 MCP 接外部專業軟體」。
+- **可信度註記：** GitHub API 查得 780★、134 forks、76 open issues、最近 commit 2026-10-02，2026-02 建立（2026-10-03 查）；forks 與 issues 往來充足，採信度高。
+- **來源：** GitHub Search；[GitHub](https://github.com/artokun/comfyui-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具；工具與 skills 數量為專案自述）
+
+#### rehan-remade/universal-modder：讓 Claude Code 改裝任意 PC 遊戲的 skills／工具組合（2026-10-01）
+
+- **主線：** —
+- **核心模式：** 整合 skills、工具與 fal MCP，讓 Claude Code 對任意 PC 遊戲進行偵查、反組譯分析、fal 生成美術／3D／音效、遊戲內測試與成果影片產出；GitHub Search 1,388 星。
+- **與既有模式的關係：** 補上「創意工具 Agent 整合」既有代表技巧（Palmier Pro、anything2explainer、chess-postmortem-skills、video-talkcraft）一個「遊戲改裝」取向，既有做法多聚焦單一風格影片或棋局分析，本則把反組譯分析與素材生成整進同一改裝流程。
+- **可信度註記：** 僅有 GitHub Search 星數（1,388★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/rehan-remade/universal-modder)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+### community-interfaces（介面與行動裝置）
+
+#### YizhengWw/HachimoDock：桌面寵物即時反映 Claude Code session 狀態（2026-10-30）
+
+- **主線：** —
+- **核心模式：** 桌面寵物小工具，依 Claude Code session 即時狀態切換動畫——思考中、打字中、耍雜技、睡著等；GitHub Search 517 星。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、agent-office、MioIsland、ccdeck、claude-share、Corgi 等）一個「桌面寵物」取向——既有做法多走遊戲化空間或多 session 儀表板，本則用擬人化寵物動畫取代文字終端輸出。
+- **可信度註記：** 僅有 GitHub Search 星數（517★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/YizhengWw/HachimoDock)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Show HN: Corgi——agent／終端機多工器，統一管理多組 Claude Code／Codex／Pi session 並附活動 feed（2026-10-24）
+
+- **主線：** 並行規模
+- **核心模式：** 桌面 agent／terminal 多工器，日常使用數週；顯示每個 agent 目前在做什麼與逐 agent 活動動態 feed，F1 快捷鍵跳至下一個未讀 agent，支援多帳號同時開；HN score 104（2 個來源）。
+- **與既有模式的關係：** 補上「Agent 活動可視化」一個「多工器內建活動 feed＋未讀捷徑」做法；與 10-23 ccdeck 同屬總覽多 agent 進度，差異在聚焦跨工具（Claude Code／Codex／Pi）活動 feed 而非樹狀結構。
+- **來源：** Hacker News（104 分，2 個來源）；[原文](https://corgi.computer/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，作者自述已作為日常工具使用數週，尚無第三方量化數據）
+
+#### witchan/ios-mcp：iOS 自動化工具與 MCP Server，讓 AI agent 看懂 iPhone 畫面並直接操作手機（2026-10-23）
+
+- **主線：** —
+- **核心模式：** iOS 自動化工具＋MCP Server，讓 Claude、Codex、Cursor 等 AI agent 取得 UI 樹、定位元素、截圖並做 OCR 辨識，進而點擊滑動、輸入文字、管理應用與讀取日誌，直接操作 iPhone 畫面；適用自動化測試與 iOS 逆向調試；GitHub Search 691 星。
+- **與既有模式的關係：** 與「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、OpenMinis/iCTRL 等）方向相反——既有做法多是把手機當控制 Claude Code 的介面，本則是 agent 反過來操作手機。
+- **可信度註記：** 僅有 GitHub Search 星數（691★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/witchan/ios-mcp)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### bargan/ccdeck：本機儀表板統一顯示多個 Claude Code／Codex session 與子 agent 樹狀結構（2026-10-23）
+
+- **主線：** —
+- **核心模式：** 本機儀表板，統一顯示所有同時執行中的 Claude Code／Codex session 與各自的子 agent 樹狀結構，解決同時開多個 agent 時漏看某個 session 已完成或正在等待權限確認的問題；dev.to 11 讚。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office、agent-office、MioIsland 等遊戲化空間視覺化）一個「多 session／子 agent 樹狀結構總覽」取向——既有做法聚焦單一 agent 活動的視覺化隱喻，本則解決多 session 同時進行時的漏看問題。
+- **來源：** dev.to（11 讚）；[原文](https://dev.to/bargan/the-scarce-resource-is-not-tokens-it-is-my-attention-why-i-built-ccdeck-4pik)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Paradigm-Study/claude-share：Claude Code 多人協作 session，一條連結即時共看回覆、工具與預覽（2026-10-22）
+
+- **主線：** —
+- **核心模式：** GitHub repo：分享一條連結即可多人即時共同查看同一個 Claude Code session 的回覆、工具呼叫與預覽；GitHub Search 536 星。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧（claude-office、MioIsland、ccdeck 等單人視角總覽）不同——本則是「多人共看同一個 session」的共享取向。
+- **可信度註記：** 僅有 GitHub Search 星數（536★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[原文](https://github.com/Paradigm-Study/claude-share)
+- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
+
+#### OpenMinis/iCTRL：讓 Claude Code、Codex 等 agent 透過加密 JSON-RPC API 遠端操作 iPhone／iPad（2026-10-18）
+
+- **主線：** —
+- **核心模式：** 基於 XCUITest 打造的 iOS／iPadOS 自動化測試工具，讓 Claude Code、Codex、Hermes、OpenClaw、Minis 等 agent 透過加密 JSON-RPC 2.0 API 無線操作手機或平板：點擊、輸入、讀畫面、啟動 App；GitHub Search 累積 504 星。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、CLI-WeChat-Bridge、Mobile-Harness）一個方向相反的取向——既有做法是把手機當控制 Claude Code 的介面，本則反過來讓 agent 操作手機本身。
+- **可信度註記：** 僅有 GitHub Search 星數（504★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/OpenMinis/iCTRL)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### Klaster1/vscode-bridge-for-claude-code：VS Code 擴充套件橋接 Claude CLI，解決四個編輯器內使用痛點（2026-10-14）
+
+- **主線：** —
+- **核心模式：** 作者打造 VS Code 擴充套件＋Claude CLI 整合，解決四個痛點：①無法傳送 Markdown 編輯器選取內容或預覽中的檔案給 Claude；②CLI 本身拿不到編輯器 context；③Claude 無法呼叫 VS Code 指令，因此無法依使用情境調整編輯器；④聊天視窗的檔案連結不依使用者設定的編輯器開啟，一律當純文字開啟。
+- **與既有模式的關係：** 補上「介面元件複用」既有代表技巧（Brainless、statuslin.es 等多止於外觀／狀態列封裝）一個「雙向橋接 CLI 與編輯器 context／指令」取向——既有做法多止於視覺介面複用，本則讓 Claude 讀寫編輯器狀態、呼叫編輯器指令。
+- **可信度註記：** Hacker News 2 分，單一互動量不足，但有 2 個來源同日報導、且公開 repo 可查證四項具體痛點與對應修復。
+- **來源：** Hacker News（2 分，2 個來源）；[GitHub](https://github.com/Klaster1/vscode-bridge-for-claude-code)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### MioMioOS/MioIsland：macOS Dynamic Island 介面監控並核准 Claude Code session（2026-10-13）
+
+- **主線：** —
+- **核心模式：** 利用 macOS Dynamic Island（瀏海）介面即時監看、核准並跳轉到對應的 Claude Code session，不必切到終端機視窗；GitHub Search 539 星。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 coucou（瀏海狀態小工具，2026-10-01）同屬「瀏海／選單列常駐」取向，本則多了核准與跳轉的雙向互動；與 coucou 是否併為同一代表技巧，或與 claude-office 等空間視覺化算不同取向，留待週更判斷（推論）。
+- **可信度註記：** 僅有 GitHub Search 星數（539★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[MioIsland](https://github.com/MioMioOS/MioIsland)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### BytePioneer-AI/codex-host：在 Codex Desktop 裡直接跑 Pi 與 Claude Code（2026-10-10）
+
+- **主線：** —
+- **核心模式：** 讓 Pi 與 Claude Code 直接在 Codex Desktop（OpenAI Codex 的桌面應用）裡執行，免另開終端機；GitHub Search 2,797 星。
+- **與既有模式的關係：** 補上「介面元件複用」一個「跨 agent 生態桌面宿主」取向——既有做法多是終端機美學或狀態列外掛，本則把 Claude Code 嵌進另一個 coding agent（Codex）的桌面殼層執行；與同日 pi-agent-desktop 同屬「免終端機跑 Claude Code」趨勢，宿主殼層不同。
+- **可信度註記：** 僅有 GitHub Search 星數（2,797★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/BytePioneer-AI/codex-host)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### abcwyc/pi-agent-desktop：免終端機、免環境設定的跨平台 Claude Code 桌面殼層（2026-10-10）
+
+- **主線：** —
+- **核心模式：** Pi——跨平台 AI coding agent 桌面應用，把 Claude Code 體驗搬進桌面：不必設定環境、不必下終端機指令，下載即可開始寫程式；GitHub Search 500 星。
+- **與既有模式的關係：** 與同日 BytePioneer-AI/codex-host 同屬「免終端機跑 Claude Code」取向，本則自成獨立桌面 app（非寄居其他 agent 的殼層），與既有「介面元件複用」做法（Brainless、statuslin.es 等終端機美學外掛）不同之處在於整個換掉終端機，改用圖形化桌面應用。
+- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/abcwyc/pi-agent-desktop)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### Reddit：把多個 Claude Code subagent 輸出做成「視訊通話」介面，追蹤並行進度（2026-10-10）
+
+- **主線：** 並行規模
+- **核心模式：** 使用者把多個 Claude Code subagent 的輸出做成「視訊通話」風格介面，意外發現這是他找到最容易同時掌握多個並行 agent 進度的方式。
+- **與既有模式的關係：** 補上「Agent 活動可視化」既有代表技巧（claude-office 像素風辦公室、agent-office 3D 辦公室、MioIsland 瀏海核准）一個「視訊通話介面」取向——既有做法多走空間模擬或核准互動，本則借「多視窗同時顯示」的視訊通話直覺，解決多 agent 並行時「誰在做什麼」的追蹤痛點，與 agent-office 同屬並行規模下的進度可視化需求。
+- **可信度註記：** Reddit r/ClaudeAI 週熱門貼文，0 留言，僅標題與日報摘要可用，具體實作細節未載。
+- **來源：** Reddit / r/ClaudeAI · 週熱門；[原文](https://www.reddit.com/r/ClaudeAI/comments/1x2f59x/i_made_my_claude_code_subagents_a_video_call/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一使用者心得，尚無社群採用回饋數據）
+
+#### franzenzenhofer/big-arrow-on-the-screen：讓 agent 在使用者桌面螢幕疊加箭頭、方框與文字（2026-10-09）
+
+- **主線：** —
+- **核心模式：** 讓 AI agent 在使用者實際桌面螢幕（非僅終端機內）疊加畫出箭頭、方框與文字，作即時視覺指引；HN 278 分＋HN Repo Bridge 同日轉載，2 個來源，本輪社群條目最高互動量。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧（claude-office 等「把 agent 活動搬出終端機」取向）同屬一類，本則把可視化管道換成直接疊加桌面螢幕的繪圖層。
+- **可信度註記：** 社群同時提出安全疑慮——若 agent 能疊加繪圖，是否也能疊加方框遮住「拒絕」按鈕、竄改「核准」文字以誘導誤按權限彈窗；HN 留言未見開發者回應或修補說明。
+- **來源：** Hacker News；[GitHub](https://github.com/franzenzenhofer/big-arrow-on-the-screen)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，安全疑慮尚無解方）
+
+#### GuangminJu/mellos-mapping：由下而上開發用的即時分層依賴地圖，先畫藍圖再隨建置點亮節點（2026-10-07）
+
+- **主線：** —
+- **核心模式：** MCP server＋終端機面板，為 Claude Code、Codex CLI 與任何 MCP client 提供即時分層依賴地圖；設計先以「鬼影」畫出完整架構，節點隨實際建置與驗證通過才點亮；GitHub Search 100 星。
+- **與既有模式的關係：** 本表既有類別未涵蓋「開發進度對照架構圖」這個切面；目前僅此一個實作。 %% 歸類：與現有類別重疊不足半數，暫不併入既有列；等第二個同形式實作出現再判斷是否另立類別 %%
+- **可信度註記：** 僅有 GitHub Search 星數（100★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/GuangminJu/mellos-mapping)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### ClaudeTerm：圍繞 Claude Code hooks 與 statusLine 打造的 Windows 終端機（2026-10-06）
+
+- **主線：** —
+- **核心模式：** Windows 終端機，圍繞 Claude Code 的 hooks 與 statusLine 打造圖片面板、context／額度／subagent 狀態列，並支援分頁 session 續接。
+- **與既有模式的關係：** 補上「介面元件複用」一個「Windows 原生終端機整合」取向——既有做法多是跨平台前端元件或 TUI，本則專注 Windows、直接消化 hooks／statusLine 輸出。
+- **可信度註記：** Reddit r/ClaudeCode 貼文，互動數未見報導，僅憑作者自述功能清單，未經第三方驗證。
+- **來源：** Reddit / r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1wz6fvl/claudeterm_a_windows_terminal_built_around_claude/)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
+
+#### techjarves/Mobile-Harness：免 root 的 Android 版 Claude Code 行動端 IDE（2026-10-04）
+
+- **主線：** —
+- **核心模式：** 在 Android 上跑 Claude Code 的行動端 IDE，免 root 即可聊天下指令、執行 Linux 指令、改檔、看 diff 並預覽 web app；GitHub Search 506 星。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、Orchestrator、CLI-WeChat-Bridge）一個「原生 Android IDE」取向——既有做法多把手機當遠端控制介面橋接回主機，本則讓 Claude Code 直接在手機上執行。
+- **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/techjarves/Mobile-Harness)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### spaceamoeba-t/tapq：用語音與 Claude Code、Codex 等 agent 互動的多模態語音代理（2026-10-04）
+
+- **主線：** —
+- **核心模式：** 多模態語音代理，讓使用者以語音與 Claude Code、Codex 等 coding agent 互動——用語音回答 agent 的提示、下達指令、詢問 agent 剛才做了什麼，或只需點頭確認；GitHub Search 503 星。
+- **與既有模式的關係：** 本表既有類別多在文字或視覺介面上做文章（「介面元件複用」封裝終端機美學、「行動裝置遠端控制」橋接手機傳輸層），本則把互動模態換成語音；目前僅此一個實作。 %% 歸類：與現有類別重疊不足半數，暫不併入既有列；等第二個同形式實作出現再判斷是否另立類別 %%
+- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/spaceamoeba-t/tapq)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### UNLINEARITY/CLI-WeChat-Bridge：把 Codex、Claude Code 等 CLI agent 原生接進微信／企業微信機器人（2026-10-02）
+
+- **主線：** —
+- **核心模式：** 將 Codex、Claude Code、OpenCode、Pi Agent 等 CLI 工具原生整合進微信／企業微信機器人，支援本機終端與微信雙向對話、檔案互傳、多 CLI 切換、表情綁定指令與雙向 `/resume` 對話恢復；GitHub Search 522 星。
+- **與既有模式的關係：** 補上「行動裝置遠端控制」既有代表技巧（ccgram、Android Remote Control MCP、Shellular、Orchestrator）一個「微信傳輸層」取向——既有做法各自選了不同傳輸層，本則把既有 session 橋接到微信生態。
+- **可信度註記：** 僅有 GitHub Search 星數（522★），無 forks／issues／近期 commit 佐證可查，未另行查證；星數自 09-17 起緩步成長（500→522，約 16 天 +22 星），非短時間暴衝。
+- **來源：** GitHub Search；[GitHub](https://github.com/UNLINEARITY/CLI-WeChat-Bridge)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### AgentSystemLabs/agent-office：卡通風 3D 虛擬辦公室，團隊可雇用 Claude Code 員工並追蹤 GitHub issue／PR（2026-10-02）
+
+- **主線：** 並行規模
+- **核心模式：** 卡通風格 3D 虛擬辦公室，團隊在其中「雇用」Claude Code 擔任座位上的員工、共享即時終端機、語音對話，並追蹤 GitHub issues 與 PR；GitHub Search 506 星。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 claude-office（像素風辦公室模擬）同屬「把 agent 活動搬出終端機」取向，本則走 3D 卡通風格並加入多人共享終端與語音，對應真實團隊多 worker 協作場景；多 agent 共事時的進度可視化是並行規模下的直接痛點。
+- **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證；本庫星數追蹤今日（2026-10-02）首次收錄此 repo。
+- **來源：** GitHub Search；[GitHub](https://github.com/AgentSystemLabs/agent-office)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+
+#### Louis-CFM/coucou：macOS 瀏海／Windows 螢幕頂端常駐的 Claude Code session 狀態小工具（2026-10-01）
+
+- **主線：** —
+- **核心模式：** 常駐 macOS 瀏海或 Windows 螢幕頂端的輕量小工具，持續顯示 Claude Code session 執行狀態，不必切回終端機確認進度；GitHub Search 2,268 星。
+- **與既有模式的關係：** 與「Agent 活動可視化」既有代表技巧 claude-office（像素風辦公室模擬）同屬「把 session 狀態搬出終端機」取向，但 coucou 走極簡狀態列而非空間模擬，機制差異較大（推論）。 %% 歸類：暫不併入既有列，等第二個同形式實作出現再判斷 %%
+- **可信度註記：** 僅有 GitHub Search 星數（2,268★），無 forks／issues／近期 commit 佐證可查，未另行查證。
+- **來源：** GitHub Search；[GitHub](https://github.com/Louis-CFM/coucou)
+- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 ## 2026-09
 

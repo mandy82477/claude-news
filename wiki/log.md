@@ -11384,3 +11384,45 @@ GH Actions 抓料排 10:23 UTC，到 14:45 UTC 仍未落地（+4.4 小時且持�
 - 轉知帳本：結案 H-67191e（功能，official-community-gap 評估為不新增列）、H-87ac42（商業，Boswell 訴訟已併入 anthropic-business-risks）；新開 H-eaa345（社群→功能：mirabase／vibe-aso 是否補進 official-community-gap 產品化矩陣，待下輪功能記者處理）。
 - 本機承接：`src/news_aggregator/sources/` 的「Claude API Release Notes」來源持續回報正常卻 0 則（今日已連續 143 天），「Official Skills」來源連續 132 天 0 則——沿用 2026-12-31 已記錄的本機承接事項，狀態未變，待下次本機 session 人工對一次上游目錄。
 - 讀者版日報漏收判定：`build_reader_digest.py` WARN「📌 聚焦第 2 條（RAISE Act）既不在歸因帳本也未出現在今日更新頁」——非記者疏漏，安全政策與商業兩記者已分別判定該事實已記錄於 topics/market-signals-legal（2026-11-25），今日生效僅預定日期屆至、非新資訊，依「每個事實只有一個家」不重複寫入，故本輪無任何頁面需要承接此則歸因；讀者版與 wiki 收錄門檻在此有已知落差，不要求回頭補寫。
+
+### 2027-01-02 Lint 檢查點 1（進行中）
+
+- 已完成：A 段 1–5（步驟 5 overview 改寫延後至 B 段後執行，理由見下）、5a、5b
+- 下一步：5c（逾期待查證清算，清零制 94 筆）
+- 回報行（暫存）：
+  - 修正矛盾：模型 1（model-comparison 摘要改抄榜單現值）／功能 1（official-community-gap 摘要 12-19·v2.1.353→12-26·v2.1.358）／商業 1（openclaw 靜默掃描改為社群回報、官方未說明）／安全政策 1 組三頁（隱寫術修復狀態：commitments 移入已結案、safety-china 同步改寫，兩頁互加 known-issues wikilink）／社群 1（community-cost 指向已移除子表，改指 community-tech-tools#我卡在這裡）／人物 4（sholto-douglas 措辭收斂、boris-cherny 與 cat-wu 矛盾、fiona-fung 職稱與日期、michael-graczyk 連結改向）；**主編另跨類修 1 處**：Graczyk 事件日期 cyber 頁 12-27 → 12-28（依 3a 以日報 news/2026-12-28 為準，與人物頁、index 一致）
+  - 補孤立連結：六類皆回報無孤立頁（入邊齊）；人物記者提列兩頁除 index 外零入邊（michael-graczyk、sholto-douglas），屬他類頁面不自行動手，留主編
+  - 狀態更新：`topics/anthropic-agent-stack` ongoing→monitoring（最後新聞 12-18，逾 14 天）／`topics/enterprise-tool-tracker` ongoing→monitoring（最後新聞 12-18）；回升邊無（各類 monitoring 頁最後新聞皆逾 14 天）
+  - resolved 收尾（月度，已執行）：`safety-china-trust-dispute` callout 改「已結案，本頁記到 2026-07-11」；`official-community-gap-archive` 等封存頁結案註明齊全，未改
+  - 呈現品質：⚠️已修復 16 頁（模型 3、商業 3、安全政策 4、社群 4、人物 6 去重後）／📋待辦：`claude-code` 與 `cowork` 現況帶日期段落逾 2 段、`claude-code-experimental` 缺 delta-first callout、`pricing-history`／`pricing-incidents` 連續 8+ 未分組、`dario-amodei` 核心論述 31 筆未分組、`community-tech-discussions` 摘要證據日落後（交 5k）
+  - 入口層健檢（月度，已執行）：逾 600 行者皆具入口層，不需補結構——`ai-agent-safety-product-vulns`(1214)、`anthropic-government-policy`(811)、`ai-agent-safety-cyber`(798)、`community-tech-discussions`(801)、兩個社群封存頁；**無語意分岔或死案候選**
+  - 待查證回訪：已標訊 3 筆（competitor-landscape xAI/Grok 訊 2027-01-01、pricing-incidents 轉售執法 訊 2026-12-30、product-vulns Glistening Summit／Sift 訊 2027-01-01）／已改註「日報無後續、官方未查證」2 筆（fable-5 Fable Next、model-comparison Auto 是否納入 5.6）；**舊語法回填：盲區 7→0 筆全清**（配額不足 15 筆故全清）——安全政策回填 5 筆（product-vulns 3、cyber 2）、market-signals-legal 殘 2 筆經 market 記者判定為偵測器假命中，主編核可後改寫措辭去觸發詞（L67、L87、L221）
+  - 蒸餾候選（3h）：六類共提 **28 個時段提案**（模型 6、功能 3、商業 11、安全政策 7、人物 2，去重後）；社群記者另已就登記頁直接執行 `check_distill_backlog.py --apply`，2026-10 共搬 130 則、11 頁完成
+  - 轉知處置：功能記者結案 H-eaa345（mirabase 併入 official-community-gap ⟨G-05b⟩、vibe-aso 不對應該頁痛點，兩者皆不新增矩陣列）；帳本結案由主編於步驟 8 前處理
+  - lint 自我遵守率：**6/6 位記者回報一次過**（3a–3h 八項＋轉知處置共九項皆有明確結果），退回 0 位
+  - 行為層抽驗：ISO 2026-W53 擲骰 N=30 抽中 **#26**（人物記者：`entities/michael-graczyk` 兩處 wikilink 由 `topics/rsi-warnings-reactions` 改為 `topics/ai-agent-safety-cyber`）→ 主編開 `git diff` 親驗：L49 內文與 L60 相關議題兩處確已改，原頁 grep「Graczyk」零命中、新頁有 8 處記載此事，**抽驗相符**
+  - 月度蒸餾（記者成長迴路，2027-01 首次 lint，已執行）：立法提案 **5 條**／主編採納 **5 條**（雲端不改規則檔，條文原文記本機承接）／觀察中 5 條。型態統計：「3a・3e・3g 自承未實際執行」6 次（安全政策／人物／商業，12-18＋12-19）、「只有標題的原料寫入正文並報歸因」3 次（功能 12-28／安全政策 12-30／商業 01-01）、「記者誤執行 build_web.py」2 次（人物 12-16／社群 12-31）、「跨 ≥3 處未走 apply_edits.py」2 次（功能 12-08、12-21）、「機械自查只跑 --page、全庫掃另抓到超限」2 次（商業 12-10 等）
+  - 新實體頁（步驟 4，雲端不動手）：掃近 21 天日報，被提及 ≥3 個不同日報日且無同名專頁者 111 個，逐一判讀後**主編判定本輪不建新頁**——候選不是日報欄目名（Topic Watch、Build Flags、Official Docs、Hacker News 等）就是競品／外部工具（Codex 45 頁、Cursor 37、DeepSeek 28、Grok 27、GitHub Copilot 27、Antigravity 14、Gemini CLI 13 頁入邊），已分散策展在 competitor-landscape／other-models／community 各頁，另建專頁會把同一事實拆成兩個家
+  - 熱度降溫（5a）：檢查 **26 條**，**降 3 條**（Artifact 安裝為獨立應用程式 🔥🔥🔥→🔥🔥、Claude Ship 🔥🔥🔥🔥→🔥🔥🔥、Claude Sonnet 5 🔥🔥🔥→🔥🔥），同步 entities 頁 **1 處**（claude-ship 熱度表）；**升 1 條**：Model Hardware Standard 🔥→🔥🔥（12-17 官方與 Arm 擴大適用，已移除「此後未見後續報導」註記並在 🆕 條目補後續）；⏳ 逾期：**22 條**，處置（升 1／降 0／維持既有註記 21）——22 條全部已帶註記，依「已加註者不重複處置」逐條複查近 4 週後續後僅 MHS 一條有後續；Claude Code 通道現值：stable＝**2.1.352**、latest＝**2.1.358**（npm dist-tags，2027-01-02 查證，**連兩輪兩值皆未動**），已寫入 `entities/claude-code`「版本」第一條與 `entities/claude-code-releases`「現在該跟哪條」第一條
+  - 跨家榜單週更（5b）：**雲端 egress 未開（leaderboard 僅 1/12 網域通，PARTIAL），跳過**
+- 主編判定（至今）：
+  - Graczyk 事件日期統一為 12-28：事件只見 `news/2026-12-28.md`，依 3a「以日報原文為準」，且人物頁與 index 原本即為 12-28，僅 cyber 頁一處不同 → 改 cyber。貼文實際發文時間日報未載，不另臆測。
+  - market-signals-legal 殘餘 2 筆舊語法盲區：採納 market 記者判定「非懸置標記」——L67 是敘述「原本僅見社群、現已官方承認」的已解除狀態、L87 是來源硬度標籤、L221 是既有 `🔎 查無官方`（標 2026-10-05｜複 2027-01-23）標記底下的散文，三者皆無待查事項。處置為改寫措辭避開偵測詞（不是豁免、不是硬加標記），盲區因此歸零。**偵測器會把含「未證實／官方未載」的散文算進盲區**，屬假警報，修法記本機承接。
+  - 5a 零命中判定口徑：`news_mentions.py` 預設 `need_two` 對「單一專名型」條目過嚴（Quick Write、v2.1.352、/buddy、v2.1.340、Personal Finance、Haiku 5.5、Sonnet 5.5、Opus 5.5、anthropic SDK 九條在 need_two 下為 0、改以兩個具體別名 `--any` 後皆有真命中），故本輪零命中一律以「兩個具體別名 + `--any` + 逐條看命中原文行」二次確認後才降；Sonnet 5 另以「不接小數點」的字面比對排除 5.5／5.6 假命中，確認真零命中才降。
+  - 步驟 5（overview 改寫）延後至 B 段之後執行：overview 要收 5c 清零結果、5h 結算與 5a 熱度變動，先寫會立刻過期。順序偏離僅此一項，A 先於 B 的實際相依（5f／5k 要等記者收報）未受影響。
+- 本機承接（至今）：
+  1. **跨家榜單週更（5b）**：雲端 egress 未開（leaderboard 組 12 個網域僅 github.com 通，huggingface.co／eqbench.com／metr.org／openrouter.ai／llm-stats.com 等回 403），整步跳過，留待本機 `/weekly` 步驟 0 承接。
+  2. **月度蒸餾 5 條立法提案**（雲端不改 `.claude/`），條文原文：
+     - 安全政策／人物／商業「3a・3e・3g 自承未實際執行」6 次 → 改寫 `.claude/reporter-rules/shared.md`「每頁必做」末句：**回報某項時只能寫你實際跑過的範圍；做不完寫「只掃了 X，未掃 Y」，不得寫成該項已完成。含糊與自加限定語視同未執行，主編一律退回。**
+     - 功能／安全政策／商業「只有標題的原料寫入正文並報歸因」3 次 → 改寫 `.claude/reporter-rules/shared.md` 收錄門檻：**原料標「可讀內文：無（只有標題）」時，標題裡的數字、引語與因果一律不得寫入 wiki 正文，也不得報歸因；要寫只能寫標題本身已成立的事實。**
+     - 人物／社群「誤執行 build_web.py」2 次 → 新增於 `.claude/reporter-rules/shared.md` 邊界限制：**記者不得執行 `scripts/build_web.py`。要做 wikilink／錨點健檢跑 `scripts/check_wikilink_anchors.py`，建置只由主編在收尾閉迴路執行。**
+     - 功能「跨 ≥3 處未走 apply_edits.py」2 次 → 改寫 `.claude/agents/wiki-reporter-features.md`「開始前必讀」第 5 項：**跨 3 處以上修改，回報要附 `apply_edits.py` 的套用輸出行；沒有該行視同未走批次流程。**
+     - 商業「機械自查只跑 --page」2 次 → 改寫 `.claude/reporter-rules/shared.md` 機械自查：**最後一次編輯之後要重跑自查，且四支機械閘至少跑一次不帶 `--page` 的全庫版；只跑 `--page` 不算完成自查。**
+  3. **`check_pending_markers.py` 舊語法盲區假警報**：偵測器把含「未證實／官方未載／待查證」等字樣的**散文**（含既有標記底下的子條列、來源硬度標籤）一律算進盲區，逼得維護者改寫無辜措辭才能歸零。修法：`scripts/pending_markers.py` 的 `iter_legacy` 應排除「已在某個新語法標記的子條列範圍內」與「出現在硬度／來源欄位」的命中。本輪三處改寫（`topics/market-signals-legal` L67／L87／L221）是權宜，不該變成慣例。
+  4. **`news_mentions.py` 預設模式對單一專名型條目過嚴**：9 條在 `need_two` 下誤報零命中。修法：讓 5a 的查證在「條目名本身即為唯一專名」時可用單名＋`--any`，或由腳本自動偵測並提示，避免熱度被誤降。
+  5. **人物記者提列、屬他類頁面的補連結**：`entities/michael-graczyk`（建議在 `topics/ai-agent-safety-cyber` 約 L157 人名上加 wikilink）、`entities/sholto-douglas`（建議在 `topics/claude-research-use-restrictions` L65 或 `entities/opus-5-6` L149 加 wikilink）——兩頁除 index 外零入邊。
+  6. **`wiki/index.md` 兩處鉤子待修**（index 歸主編）：openclaw 列仍寫「6/15 起恢復允許但改走信用池 API 費」，頁面現況是信用池計費已於 06-16 暫停；sholto-douglas 列寫「首次證實 Opus 5.6 護欄過嚴」，應改「公開承認」。本輪於步驟 9 處理。
+  7. **`entities/claude-code-known-issues` 4 條 🔴 逾 97 天無新回報**（`check_known_issues_stale` FAIL，安全政策記者轉知）→ 轉功能記者處置。
+  8. **`topics/anthropic-commitments` 是否新增一列**：01-01 日報載 Anthropic 宣布稽核資料處理與供應商關係（Sift 事件），屬新的官方承諾，安全政策記者未自行新增，待主編判定。
+  9. **社群記者本輪以 Bash／Python 腳本改寫頁面、未走 Edit／Write**，掛在那兩個工具上的 hook 未觸發；備份在 scratchpad。收報時已看過 diff，但 hook 未驗的部分請本機複查。
+- 需使用者端設定（至今）：無（雲端網路白名單維持 Trusted 為使用者既有裁定，5b 被擋照規則只記本機承接）

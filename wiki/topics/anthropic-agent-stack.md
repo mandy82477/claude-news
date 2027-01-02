@@ -26,12 +26,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ---
 # 官方 agent 積木：為什麼有它、讓你多做出什麼
 
-**狀態：** ongoing
+**狀態：** monitoring
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **別名：** agent stack, dynamic workflows, agent teams, cross-session messaging, agent view, self-hosted runner
 **開始日期：** 2026-09-10
-**最後更新：** 2026-12-25
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-18
 
 > **這頁在回答什麼**

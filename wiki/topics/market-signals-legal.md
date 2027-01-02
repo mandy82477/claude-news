@@ -64,7 +64,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 近期判讀
 
-- 2027-01-01｜線：裝置檢查信任事件｜Anthropic CTO Rahul Patil 公開道歉，證實明文聊天標題外洩給反詐欺廠商 Sift Science 屬實、回溯至少到 2024 年；媒體估算外洩時長 2～2.5 年不等，說法不一。把 12-31 仍屬社群未證實的指控升級為官方承認。事實見 [[topics/ai-agent-safety-product-vulns]]。
+- 2027-01-01｜線：裝置檢查信任事件｜Anthropic CTO Rahul Patil 公開道歉，證實明文聊天標題外洩給反詐欺廠商 Sift Science 屬實、回溯至少到 2024 年；媒體估算外洩時長 2～2.5 年不等，說法不一。把 12-31 僅見社群來源的指控升級為官方承認。事實見 [[topics/ai-agent-safety-product-vulns]]。
 - 2027-01-01｜線：聖誕節資安攻擊｜Mashable：聖誕節期間駭客攻擊 Anthropic，疑外洩 Google 程式碼；同日 SiliconANGLE 稱官方宣示 2027 資安列最優先。均僅標題層級，攻擊規模與 Google 受波及範圍未附。
 
 ### 💰 Boswell v. Anthropic：Claude Desktop 裝置檢查引發集體訴訟，同週再添 Sift Science 外洩與第二支追蹤器指控（2026-12-31）
@@ -84,7 +84,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 💰 官方證實裝置檢查用於辨識帳號轉售者，手機版亦曾收集資料，Team/Enterprise 不受影響（2026-12-30）
 
-**一眼**：Anthropic 技術人員 Addy Osmani 具名證實裝置檢查機制用於辨識帳號轉售者，官方並坦承 iOS/Android App 曾含類似測試代碼｜⚖️ 兩面（敘事型，未動財報數字，動到裝置檢查信任事件的風險敘事方向）｜誰有感：Anthropic（NASDAQ: ANT）｜硬度：官方一手（動機與涵蓋範圍說明）＋社群未證實（Glistening Summit 第二模組，Reddit）｜線：裝置檢查信任事件 ▸ 第 2 則
+**一眼**：Anthropic 技術人員 Addy Osmani 具名證實裝置檢查機制用於辨識帳號轉售者，官方並坦承 iOS/Android App 曾含類似測試代碼｜⚖️ 兩面（敘事型，未動財報數字，動到裝置檢查信任事件的風險敘事方向）｜誰有感：Anthropic（NASDAQ: ANT）｜硬度：官方一手（動機與涵蓋範圍說明）＋僅見 Reddit 單一社群來源，官方頁面未提及（Glistening Summit 第二模組）｜線：裝置檢查信任事件 ▸ 第 2 則
 
 **為什麼這樣判**：新資訊是 BleepingComputer 報導 Anthropic 技術人員 Addy Osmani 具名證實，12-28 曝光的裝置檢查機制（代號 Umber Finch）原始用途是辨識「Claude 帳號轉售者」；Decrypt 同步報導官方支援文章承認 iOS、Android App 也含有類似測試程式碼並已收集手機端資料，桌機測試範圍為 2026-12-15 至 27、涵蓋不到 10% 個人帳號，Team／Enterprise 帳號未受影響。此前 12-28（第 1 則）官方只證實關閉機制、未解釋用途與啟用對象，本則首次補上動機說明與涵蓋範圍數字。判兩面是因為「防詐欺用途＋企業帳號不受影響」降低了監管與企業客戶流失的風險敘事，但「手機版也有、已收集資料」擴大了曝險範圍；同日 Reddit 社群另發現桌面版疑似存在第二個指紋辨識模組「Glistening Summit」（未經官方證實），顯示機制可能不只一支。事實見 [[topics/ai-agent-safety-product-vulns]]。
 
@@ -218,7 +218,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 同篇報導的知情人士稱 Claude 一週前仍用於研究與情報分析，與官員說法有出入。GovCloud 側：[AWS What's New（2026-07-23）](https://aws.amazon.com/about-aws/whats-new/2026/07/claude-sonnet-5-govcloud/)載 Sonnet 5 已上 Bedrock GovCloud（US），授權不等於採購。
   - 2026-11-28 讀官方 [Claude for Government](https://claude.com/solutions/government)：供應鏈風險認定（2026-03）「適用於 Claude 作為國防部（DoW）合約與分包一部分的使用」，不適用其他聯邦機關、州地方政府或商業用途，承包商在涵蓋範圍外的使用不受限；
   - N.D. Cal. 08-27 裁定其中一項認定違法，D.C. Circuit 09-25 以 2 比 1 維持另一項並駁回 Anthropic 聲請，Anthropic 稱評估下一步。該頁未載五角大廈停用或機密負載遷出，只稱 Bedrock 的 AWS GovCloud（US）為 FedRAMP High 並獲 DoD IL4/IL5 核准、機密環境請洽 AWS。
-  - 官方未證實停用範圍。
+  - 官方頁面未提及停用範圍。
   - 2026-12-26 重讀 [Claude for Government](https://claude.com/solutions/government)：仍未載停用範圍或機密負載遷出；媒體稱（DefenseScoop 09-11）國防部擬 10 月前遷出全部機密負載。
 - ❓ **待查證**（標 2026-09-30｜查 Federal Trade Commission、subpoena、investigation scope｜複 2027-01-02｜訊 2026-10-15）｜**FTC 傳票範圍與法源是否公布**：依 10-15 日報（CBS News、The Hill）：已對 Anthropic、OpenAI 發出傳票，Ars Technica 同證。
   - 2026-12-19 依 10-15 日報核：CBS News 條目確指 FTC 對兩家發傳票；傳票範圍與法源仍未見公布，標記保留。

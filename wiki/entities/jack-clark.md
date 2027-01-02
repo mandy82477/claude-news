@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 政策治理
 **為何追蹤：** Anthropic 對 AI 監管、緊急關閉開關與減速協調的政策說法
 **首次出現：** 2026-09-15
-**最後更新：** 2026-12-20
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-18
 
 > **稱「奇點已經開始」**（2026-12-16）
@@ -83,13 +83,21 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 歷史記錄
 
+### 2026-12
+
 - 2026-12-17：稱 2027 年 AI 發展將「比今年難十倍」，籲外界趁耶誕假期先休息，點名科學與機器人領域明年將有更多突破（僅標題可用，來源：Fortune／Yahoo Tech／Newsweek）
 - 2026-12-16：於倫敦一場公司主辦會議上稱 AI 奇點已啟動、起點溯及今年夏天，以近期數學突破佐證，預期效應將擴及更多科學領域（來源：BBC）
 - 2026-12-16：Business Insider 報導未具名「Anthropic 共同創辦人」籲耶誕假期多休息、示警 2027 將很狂野，Elon Musk 表態同意；12-17 Yahoo Tech 以同一組字句具名為本人（僅標題可用，來源：[Google News／Business Insider](https://news.google.com/rss/articles/CBMikgFBVV95cUxPem14bnVHSnNSTTZFdU1xLVFyLWxjT1BXcU5EcmJLYUd1cGRGQXRmNGxVcmxQV19Ld2hEMjhkR3RwdGZNcHZ4SUEtODZWY1FFVExQT3pxbGlTS3lZOWhKOFZVSlRuX1I2SjRZYVQ1aTJZdWVvOUFNcnQzckpBTzNHa1RHcUNBdk5KSWI2YzhGd01sUQ?oc=5)）
 - 2026-12-15：Fortune 報導 Jack Clark 公開回擊外界指控 Anthropic 從事「監管俘虜」的批評，具體論點未見報導（僅標題可用，政策論辯脈絡見 [[topics/anthropic-government-policy]]）（來源：Google News／Fortune）
 - 2026-12-15：Sky News 最早報導「Anthropic 共同創辦人」稱 2027 年 AI「感覺像今年的 10 倍」，當時未具名；12-17 Yahoo Tech 具名為本人（僅標題可用，來源：[Google News／Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDB6d25uZUllYmdzNlVxelNBTHZ5MGFxY25mR3hqZDJTaDBjV21keUt6ZFlrdi1Dalcya1REWDRZT01vdGN0b2g5NzIwMmtLenphekY3QTF1N0tud0FhblpKRVhVWTJrbGhXSGVMdUc3YVhhbm5SU09CNDBNcU1XQ3R3UlpCYVRodUdVNkZObWc2NUFPU1ZyUGV6bTdodXYtMEpj?oc=5)）
+
+### 2026-10
+
 - 2026-10-25：將「AI 自我改進」出現時間點預測提前至 2027 年（僅標題可用，來源：The Decoder／Google News）
 - 2026-10-17：向政策制定者表示 AI 正快速進步，可能大幅提升美國 GDP（僅標題可用，來源：Google News／Reuters）
 - 2026-10-09：🔎 **查無官方**（標 2026-10-09｜查 woke、另一位共同創辦人｜複 2027-01-02）｜**WSJ：匿名共同創辦人修補「覺醒」形象**：官方 2026-12-19 複查仍無載明；**未具名者不得視為三人中任何一位**
   - WSJ 付費牆內未能查證所指何人，未具名，不得視為本人；查證脈絡見 [[entities/chris-olah]]（WSJ，2026-10-09）
+
+### 2026-09
+
 - 2026-09-15：同日接受 BBC、NPR 專訪，稱 AI「緊急關閉開關」未來或需強制立法並由第三方查核，並稱放緩 AI 開發是「集體行動難題」（BBC、NPR）

@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🛠️ 工具/功能
 **對照角色：** 追蹤頁
 **開始日期：** 2026-05-17
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-15
 
 > **官方補了沒更新**（2026-12-15）
@@ -38,7 +38,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-**18 個痛點裡，6 個官方已有正式功能可直接用、7 個補了一半、5 個目前沒有任何對應**（2026-12-19 對過官方 CHANGELOG，到 v2.1.353）。還沒補的五個：Cowork 移除本機資料夾、CLAUDE.md 寫了它不聽、用久了技能退化、一個地方操作好幾家 agent、Linear 工單觸發雲端 agent。
+**18 個痛點裡，6 個官方已有正式功能可直接用、7 個補了一半、5 個目前沒有任何對應**（2026-12-26 對過官方 CHANGELOG，到 v2.1.358）。還沒補的五個：Cowork 移除本機資料夾、CLAUDE.md 寫了它不聽、用久了技能退化、一個地方操作好幾家 agent、Linear 工單觸發雲端 agent。
 
 本頁只答一件事：社群喊的痛，官方補了哪幾個、哪幾個還沒補、為什麼沒補，沒補的你現在有什麼選項。**要裝哪個社群工具，答案不在本頁**——看 [[topics/community-tech-tools]]「我卡在這裡」；官方積木各自怎麼用、怎麼疊看 [[topics/anthropic-agent-stack]]；學術文獻主張與 Claude Code 現況的落差是另一個視角，見 [[topics/community-multi-agent#缺口追蹤：文獻主張 × Claude Code 現況]]。
 
@@ -130,7 +130,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - Dreaming 是 Managed Agents（API 產品）那邊的功能，在 beta 之內還是更受限的研究預覽、須另外申請。
   - 要自己接外部記憶層：`PreCompact`／`PostCompact`（v2.1.76 起）／`SessionStart`／`SessionEnd` 四個 hook 官方確認都有，`SessionStart` 可回傳 `additionalContext` 把記憶注回來。
   - issue #14227（session 間持久記憶）官方 2026-05-25 以 not planned 關閉，見 [[entities/claude-code]]。
-- ⟨G-05b⟩ 社群那邊沒有變少：ltm、VIR、CoreMem、OKF、OzBrain、ambient-context、mindmuxai/brain.md、deja-vu、hippo-memory 各走不同路——OKF 跨工具跨模型，OzBrain 鎖團隊共享，ambient-context 走被動螢幕記錄，brain.md 走顯式寫入（後兩者 10-01 新收錄）。
+- ⟨G-05b⟩ 社群那邊沒有變少：ltm、VIR、CoreMem、OKF、OzBrain、ambient-context、mindmuxai/brain.md、deja-vu、hippo-memory、mirabase 各走不同路——OKF 跨工具跨模型，OzBrain 鎖團隊共享，ambient-context 走被動螢幕記錄，brain.md 走顯式寫入（後兩者 10-01 新收錄）。
   - 它們解的不是 auto memory 解的那一題，所以 auto memory 上線後數量沒有下降。
 - ⟨G-06⟩ 它說做完了，但品質夠不夠：官方的 Outcomes 規格驗證現在標 Beta，跟 Managed Agents 共用同一個 beta header；`/goal` 文件沒有預覽或 beta 標示，但它的 check-ins 要 v2.1.234 以上。`/code-review` 自 v2.1.218 起改在背景以子代理執行。
   - 這幾個答的是「任務條件成不成立」，不是「這段程式碼寫得好不好」。社群的 adamsreview、Mira、Read-Only Reviewer Agent 補的是後者，但「多模型對抗審查抓到更多真 bug」的說法雙方都沒有公開對照數據。
@@ -219,6 +219,8 @@ v2.1.196（2026-06-29）新增 org default model 功能，企業管理員可在 
 - [[entities/claude-code]] — Claude Code 現在有哪些毛病、哪些修了，以及每個 issue 的留言與讚數
 
 ## 時序
+
+%% 2027-01-02：H-eaa345 轉知評估——mirabase（跨 client 版本化記憶＋情境包）併入 ⟨G-05b⟩；vibe-aso（App 上架素材與定價 skill）是應用範圍擴充，不對應本頁痛點。兩者皆不新增矩陣列 %%
 
 %% 2026-11-29：H-6c2a6e 轉知評估——Fleetlayer（多帳號跨機器 agent 可見與傳訊，詳見 [[topics/community-multi-agent]]）已併入 ⟨G-10⟩ 細節（跨機器已涵蓋但跨帳號未涵蓋的證據）；dev.to PreToolUse hook 事故案例（單一作者第一手筆記改寫紀錄）無 ≥2 獨立案例佐證、亦非對應官方缺口痛點，且表已滿 18/18 列，不開新列、不併入既有列，維持現狀 %%
 

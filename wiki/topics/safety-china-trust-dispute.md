@@ -28,10 +28,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** resolved（已結案停更：後門敘事自 07-10 雙方正面否認後無新進展；之後的中國事件記在政府政策頁）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-06-30
-**最後更新：** 2026-12-12
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-07-11
 
-> **本頁記到 2026-07-11 為止**（2026-07-11）
+> **已結案，本頁記到 2026-07-11**（2026-07-11）
 > 07-10 Anthropic 首度公開否認中國官方的後門指控，此後該敘事線無新進展。
 > 之後的中國事件見 [[topics/anthropic-government-policy]]。
 
@@ -79,7 +79,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **揭露來源**：thereallo.dev（https://thereallo.dev/blog/claude-code-prompt-steganography）；36Kr 報導（https://eu.36kr.com/en/p/3876461674917892）；The Decoder、Tech Times、Times of India 跟進
 - **核心主張**：Claude Code 2.1.196 binary 含函式，可將日期字串中的撇號與分隔符替換為外觀相同的 Unicode 同形字符；意味 AI 輸出文字可能含人眼不可見的隱寫標記
 - **36Kr 確認的延伸機制**：針對時區資訊及中國 AI Lab 連線者（偵測到中國時區或 Proxy 時）向系統提示注入額外資訊；與 v2.1.91 中國代理偵測為同一偵測基礎架構的延伸
-- **Anthropic 回應**：承諾修復（具體版本與時程未公開），見 [[topics/anthropic-commitments]]
+- **Anthropic 回應**：承諾修復，v2.1.197（07-01）移除該機制（2026-09-20 查證，官方 changelog 未列），見 [[entities/claude-code-known-issues]] 與 [[topics/anthropic-commitments]]
 - **HN score 2263**，本議題單一事件中熱度最高
 
 ### 第二則獨立作者指控：「隱藏追蹤標記」Steganography 主張（發布 2026-07-01，日報 2026-07-10/07-11 二次收錄）
@@ -153,7 +153,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 中國工業主管機關正式發布「後門」資安警示，8+ 媒體同步報導 | 🔴 政府層級指控（與 Anthropic「實驗」說法正面矛盾） | 2026-07-08 |
 | 「embedded spyware」指控：Anthropic 定調為內部「實驗」 | 🟡 官方回應（隔日遭中國官方升級推翻） | 2026-07-07 |
 | Alibaba 禁用 Claude Code（改用 Qoder）+ Meta 限制工程師使用 Claude | 🟡 觸發原因已確認為下列「隱寫術」機制被揭露，技術面 Anthropic 已說明⟨Q-02⟩ | 2026-07-06／07-07 |
-| Claude Code 同形字符隱寫術機制，36Kr 確認針對中國 AI Lab 連線注入系統提示 | 🔴 Anthropic 承諾修復（版本未定） | 2026-07-01 |
+| Claude Code 同形字符隱寫術機制，36Kr 確認針對中國 AI Lab 連線注入系統提示 | ✅ v2.1.197 移除（2026-09-20 查證） | 2026-07-01 |
 | 中國代理偵測程式碼：v2.1.91 起偵測中國使用者／代理／AI 實驗室 | 🟡 官方已回應（07-07 定調「實驗」性質，07-10 進一步否認中國官方「後門」框架；均未經第三方驗證） | 2026-06-30 |
 
 **未解問題（跨技術與外交兩線）：**

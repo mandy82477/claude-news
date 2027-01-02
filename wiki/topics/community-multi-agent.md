@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-01
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-23
 
 > **四個 Markdown 檔跑出固定角色的 agent 團隊，靠工具範圍而不是角色描述約束**（2026-12-23）
@@ -294,59 +294,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-10
 
-#### Show HN: Omnara——開源版 Claude Managed Agents 替代方案（2026-10-21）
+2026-10 的 6 則逐則筆記已移出本頁，原文一字未改。
 
-- **主線：** —
-- **核心模式：** 開源 agent 託管平台：一次 API 呼叫建立 agent，由平台代管執行迴圈、沙盒、密鑰與權限（RBAC），agent 狀態存 Postgres，閒置零成本、可存活重啟；今日 Hacker News 98 分，4 個獨立來源同步報導。
-- **與既有模式的關係：** 補上「Agent 規模化」一個「託管式」取向——既有代表技巧（20-instance 崩潰分析、agent-channels、arena-skill 等）多半是自己在本機開並行 agent，本則把執行迴圈、沙盒、密鑰與權限（RBAC）交給託管平台，並明文定位為官方 Claude Managed Agents 的開源替代。
-- **來源：** Hacker News；[原文](https://github.com/omnara-ai/omnara)
-- **成熟度：** ⏳ 新興（本庫首次收錄，尚無社群採用回饋數據）
+原始條目見 [[topics/community-tech-patterns-archive#2026-10]]
+
 %% 本則明文定位為「Claude Managed Agents 的開源替代方案」，屬對官方功能的負向對照，已在 2026-10-22 回報標記轉知。%%
-
-#### Tmux and Claude Code：具名、可重連 session 跑多個 agent 的實務設定，及四個 agent 的天花板（2026-10-19）
-
-- **主線：** 並行規模
-- **核心模式：** tmux session 跑多個 AI agent：依專案命名、規劃 pane、send-keys 餵指令、capture-pane 讀回、status-line 監控；實測第四個 agent 即觸頂；新版 Claude Code 已內建 `claude --worktree --tmux` 建好 worktree 與 tmux session；HN 123 分。
-- **與既有模式的關係：** 補上「Agent 規模化」既有代表技巧（20-instance 崩潰分析、arena-skill 等）一個「tmux 層並行、四個 agent 天花板」取向——既有做法多談數量上限與資源競爭，本則給終端機層操作手法與實測上限。
-- **可信度註記：** HN 123 分；內容為作者第一手工作流紀錄，無第三方重現數字。
-- **來源：** Hacker News；[原文](https://crystl.dev/guides/tmux-for-ai-agents/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者第一手紀錄，尚無第二方重現）
-
-#### Jakeschincariol/arena-skill：100 個策略變體淘汰賽選答案的可靠性做法（2026-10-13）
-
-- **主線：** —
-- **核心模式：** Claude Code skill，針對同一任務生成 100 個不同策略的回答版本，以賽制淘汰（bracket）兩兩對決篩選，最終留下一個答案；免費 skill，GitHub Search 534 星。
-- **與既有模式的關係：** 補上「Agent 規模化」既有代表技巧（20-instance 崩潰分析、Personas vs Tool-scoping、agent-channels）一個「單任務大量平行策略變體＋淘汰賽選答案」取向，既有做法多聚焦多 agent 規模化時的資源競爭與通訊，本則把規模化用在同一題的答案品質上。
-- **可信度註記：** 僅有 GitHub Search 星數（534★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[arena-skill](https://github.com/Jakeschincariol/arena-skill)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### zhikunqingtao/zhikuncode：開源 CLI／Web 雙入口多代理框架，原生接千問／DeepSeek，含 8 層沙箱（2026-10-09）
-
-- **主線：** 並行規模
-- **核心模式：** 開源 Codex／Claude Code／Cursor 增強版，主打一句話完成長程任務，CLI 與 Web UI 雙入口供團隊瀏覽器（含手機）協作；原生直連千問／DeepSeek 等國產模型，Docker 一鍵自架、8 層安全沙箱、跨會話記憶；GitHub Search 513 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有跨廠商整合取向（OtoDock、omnigent、cezar 等）一個自架開源版本，額外疊加模型路由與沙箱；多人瀏覽器協作共用長程任務是並行規模下的直接痛點。
-- **可信度註記：** 僅有 GitHub Search 星數（513★），無 forks／issues／近期 commit 佐證可查，未另行查證；條目行銷語氣明顯（「零鎖定」「MIT 開源」），原始情緒標記為中性（😐）。
-- **來源：** GitHub Search；[GitHub](https://github.com/zhikunqingtao/zhikuncode)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### open-mercato/cezar：開源協調器，平行執行 Claude Code、Codex、OpenCode、Pi 等多款 agent（2026-10-06）
-
-- **主線：** 並行規模
-- **核心模式：** 開源 orchestrator 與 ADE，可平行執行 Claude Code、Codex、OpenCode、Pi 等多個 AI 編碼 agent，支援本機或自架伺服器 24/7 運行；GitHub Search 508 星。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有 orchestrator 分派技巧（OtoDock、omnigent 等）一個新具名實作，同屬跨 harness 協調層取向；24/7 自架伺服器運行多個並行 agent 正是大型 codebase 下的直接痛點。
-- **可信度註記：** 僅有 GitHub Search 星數（508★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/open-mercato/cezar)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### Show HN: Offrun——在同一個工作區並排管理 Claude Code、Codex、AGY、Grok Build（2026-10-03）
-
-- **主線：** 並行規模
-- **核心模式：** Mac（Apple Silicon）桌面應用，並排執行多款 coding agent，顯示誰在工作、誰在等你、各帳號剩餘額度；每個 agent 在專案內各用獨立 git worktree，兩個 agent 改同一個 repo 也不碰同一批檔案；HN 22 分，2 個來源同日出現。
-- **與既有模式的關係：** 補上「Multi-agent 架構」既有代表技巧（Claude Squad、amux 等「獨立 git worktree」做法）一個「跨廠商 agent 統一面板」取向，並把帳號額度顯示併入；多 agent 互踩檔案是並行規模下的直接痛點。
-- **可信度註記：** HN 22 分、2 個來源；worktree 隔離與額度顯示為產品頁自述，未經第三方驗證。
-- **來源：** Hacker News；[原文](https://offrun.dev/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 ### 2026-09
 

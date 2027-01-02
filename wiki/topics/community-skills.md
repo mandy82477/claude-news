@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-12
-**最後更新：** 2027-01-01
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2027-01-01
 
 > **新增一款接在「vibe coding」後面跑的 App Store 上架 skill**（2027-01-01）
@@ -119,7 +119,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 #### dev.to：Haiku QA agent 埋 7 個 bug 全中，但乾淨案例 3 次裡 2 次誤判失敗（2026-12-27）
 
-- **主線：** —
+- **主線：** 除錯分工
 - **核心模式：** 作者用 Haiku 當 QA agent，刻意埋 7 個 bug 測試，agent 對全部 7 題皆判對（其中 6 題是在測試本身先通過的情況下抓出來的）；但對照的乾淨無 bug 案例，3 次執行中有 2 次誤判為失敗（假陽性）。
 - **與既有模式的關係：** 補上「可靠性測試」既有 AI reviewer 準確度對照（25 倍成本、7/10 誤判 PASS，[[topics/community-skills#2026-12]]）另一個假陽性角度的量化案例——這次問題不是漏抓真 bug，而是在沒 bug 時誤判失敗。
 - **可信度註記：** 量過的數字：7 題埋藏 bug 全數判對，乾淨案例 3 次裡 2 次誤判失敗；dev.to 第一手實測（依內容判斷，非讚數，10 讚）；具體誤判的錯誤訊息與判斷依據未見完整報導（細節未載）。
@@ -128,7 +128,7 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 #### dev.to：QA agent 的 AI reviewer 跑一次貴 25 倍，卻比一條寫死的數值範圍規則判得更不準（2026-12-20）
 
-- **主線：** —
+- **主線：** 除錯分工
 - **核心模式：** 作者的 QA agent 原本用 AI reviewer 驗收測試結果，一次成本 $0.133（對比固定規則 $0.005，貴 25 倍），且在 10 次本該判失敗的測試中有 7 次誤判 PASS；換成一條寫死的數值範圍規則後，10 次全部正確判定失敗。
 - **與既有模式的關係：** 補上「可靠性測試」一個「AI reviewer 當品質把關不如寫死規則」的量化對照案例——與既有「測試通過不等於功能完成」已吵出共識的方向一致，補上成本與準確度的具體數字。
 - **可信度註記：** dev.to 第一手實測（依規則以內容判斷，非讚數，14 讚），附具體成本與誤判次數；測試任務的實際內容與範圍規則的寫法細節未見完整報導（細節未載）。
@@ -380,167 +380,9 @@ skill 該怎麼寫才會觸發、什麼該做成 skill、什麼要改用 hook，
 
 ### 2026-10
 
-#### Oldcircle/geo-sleuth：多來源證據交叉比對判斷照片拍攝地點並展示推理過程的 agent skill（2026-10-28）
+2026-10 的 18 則逐則筆記已移出本頁，原文一字未改。
 
-- **主線：** —
-- **核心模式：** Claude Code skill：綜合 OpenStreetMap 地理幾何、海拔天際線比對、衛星影像與街景等多種證據來源判斷一張照片的拍攝地點，並展示完整推理過程；相容 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、GitHub Copilot 六款工具。
-- **與既有模式的關係：** 「Skills 設計」類別首次出現「多來源證據交叉比對＋展示推理過程」取向的代表技巧，與既有視覺品味校正類（tastemaker、taste-skill）用途與方法皆不同。 %% 歸類：方法不同，暫不合併為一列 %%
-- **可信度註記：** 持續追蹤一個月的星數軌跡（502★→4408★，2026-09-28～2026-10-28），非單日暴增；仍無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/Oldcircle/geo-sleuth)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### codeswithroh/tastemaker：用參考圖與開發者個人品味校正 AI 生成介面（2026-10-26）
-
-- **主線：** —
-- **核心模式：** Claude Code skill，讓 AI 產出的 UI 設計依據真實參考圖片與一份持久保存的「每位開發者個人品味檔案」校正，取代泛用的 AI 風格預設樣板。
-- **與既有模式的關係：** 與 10-14 的 Leonxlnx/taste-skill、oil-oil/oil-ui 同屬「Skills 設計」的「視覺品味／防 AI 樣板感」取向，差異在依據「參考圖＋per-developer 持久品味檔案」校正。 %% 歸類：方法不同，暫不合併為一列 %%
-- **可信度註記：** GitHub Search 500 星，無 forks／issues／近期 commit 佐證可查；星數未見異常增長，暫依現有數字收錄。
-- **來源：** GitHub Search；[GitHub](https://github.com/codeswithroh/tastemaker)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### Reddit：把「需求沒做到」與「測試寫得太綁死」兩種失敗原因分開判讀的方法（2026-10-26）
-
-- **主線：** —
-- **核心模式：** 作者用 Claude Code（Opus 5.5）依 FastAPI 官方 OpenTelemetry 功能文件、範例與公開介面規格重建該功能，提出一套判讀方法：agent 測試失敗時，先區分是「需求本身沒做到」（requirement failure）還是「測試寫得太綁死實作細節」（test coupling），避免被測試失敗訊息誤導排查方向。
-- **與既有模式的關係：** 本頁「可靠性測試」類別自 07-12（Caliper pass@k 指標測試、Skill Linter）之後首次出現新代表技巧，聚焦先前未覆蓋的子問題——「測試失敗時怎麼判斷真失敗」。
-- **可信度註記：** Reddit r/ClaudeCode（0 留言，無「週熱門」標記，score 不可信；單一貼文，惟屬具體第一手測試方法論與可複用的判讀框架，依內容判斷收錄）。
-- **來源：** 「How I separated requirement failures from test coupling in a Claude Code run」— Reddit r/ClaudeCode；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xg24ji/how_i_separated_requirement_failures_from_test/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者方法論，尚無第二方重現）
-
-#### Masriyan/Claude-Code-CyberSecurity-Skill：22 個資安專用 Claude Code Skills 合集，涵蓋攻防、情報與合規（2026-10-23）
-
-- **主線：** —
-- **核心模式：** 22 個生產等級 Claude Code Skills 合集，供資安專業人員使用，涵蓋攻擊性安全、防禦操作、逆向工程、威脅狩獵與情報、紫隊演練、CSOC 自動化、AI/LLM 安全、行動裝置、OT/ICS、GRC 與軟體供應鏈安全；GitHub Search 503 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（drawio-skill、geo-score 等多為單一用途 skill）一個「單一垂直領域（資安）22 個 skill 整批合集」的規模取向。
-- **可信度註記：** 僅有 GitHub Search 星數（503★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### wataru-maeda/react-native-boilerplate：React Native 樣板內建 AGENTS.md 規則與 skills，一次相容 3 款 AI coding agent（2026-10-21）
-
-- **主線：** —
-- **核心模式：** Production-ready React Native 樣板（Expo SDK 58、React 19.3、Expo Router、Redux Toolkit、TypeScript、Maestro E2E），內建 AGENTS.md 規則與 skills，同時相容 Claude Code、Codex、Cursor；GitHub Search 520 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（mxyhi/ok-skills、kharmanskyi/open-steps 等多工具相容範本集）一個「專案樣板內建 agent 規則」取向——既有做法多是獨立發布的 skill／範本合輯，本則改把 AGENTS.md 規則與 skills 直接內嵌進可直接起案的 app 樣板。
-- **可信度註記：** 僅有 GitHub Search 星數（520★），無 forks／issues／近期 commit 佐證可查，未另行查證；具體規則內容未見細節，僅標題與簡短描述可用。
-- **來源：** GitHub Search；[GitHub](https://github.com/wataru-maeda/react-native-boilerplate)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### oil-oil/draw-ui：UI 設計 skill 反向走「截圖重建回頁面」，與同作者 oil-ui 互補（2026-10-20）
-
-- **主線：** —
-- **核心模式：** Claude Code／Codex 用的 UI 設計與重建 skill：輸入截圖，由 skill 出設計稿並還原成可用頁面程式碼（screenshot to code）；GitHub Search 506 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有 UI／前端視覺取向（oil-oil/oil-ui、taste-skill）第三個方向，從截圖直接重建頁面；同作者稍早已有 oil-ui（2026-10-14），機制不同。 %% 歸類：方法不同，暫不合併為一列 %%
-- **可信度註記：** 僅有 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/oil-oil/draw-ui)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### mxyhi/ok-skills：給 Codex、Claude Code、Cursor、OpenClaw 等相容工具共用的技能與 AGENTS.md 範本集（2026-10-19）
-
-- **主線：** —
-- **核心模式：** 整理給 Codex、Claude Code、Cursor、OpenClaw 等相容 SKILL.md 格式工具共用的編碼代理技能與 AGENTS.md 範本集；GitHub Search 累積 500 星。
-- **與既有模式的關係：** 補上「Skills 設計」一個「跨工具共用技能與 AGENTS.md 範本」取向——既有代表技巧多鎖定單一垂直領域（SEO、圖表、學術審稿等），本則走通用範本集、強調跨 Codex／Cursor／OpenClaw 相容。
-- **可信度註記：** 僅有 GitHub Search 星數（500★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/mxyhi/ok-skills)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### Illyism/seo-skills：給 Claude Code、Cursor、Codex 的 SEO 全流程 skill 組（2026-10-16）
-
-- **主線：** —
-- **核心模式：** 一組 SEO 相關 agent skills，涵蓋 SEO 自動巡檢、標題標籤優化、部落格內容更新、backlink、顧客旅程分析、影片逐字稿與文案撰寫；GitHub Search 506 星。
-- **與既有模式的關係：** 補上「Skills 設計」一個「SEO 垂直領域全流程」取向——與既有 open-steps（平實語言報告）、headcount（組織化 skill 目錄）不同領域，本則把 SEO 工作流拆成多個可組合 skill；SEO 工作與 codebase 規模無關，暫填 —。
-- **可信度註記：** 僅取得 GitHub Search 星數（506★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/Illyism/seo-skills)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### Aryanutkarsh/SeeCode：給 Claude 與其他 coding agent 的動態可互動圖表，由簡短 JSON 規格產生（2026-10-16）
-
-- **主線：** —
-- **核心模式：** 從一份簡短 JSON 規格產生動畫、可互動探索的圖表，供 Claude 與其他 coding agent 使用；GitHub Search 515 星。
-- **與既有模式的關係：** 補上「Skills 設計」的「圖表規格語言」取向，與 reladraw、drawio-skill 同屬圖表類，但走「JSON 規格＋動畫可互動探索」而非靜態 draw.io；原始描述簡略。 %% 歸類：暫依最接近者歸入，週更時可再判 %%
-- **可信度註記：** 原始描述僅一句話可用，依日報段落判讀；僅取得 GitHub Search 星數（515★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/Aryanutkarsh/SeeCode)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### Leonxlnx/taste-skill：給 coding agent 加上「品味」的 agent skill——藝術指導、參考圖片比對與瀏覽器自檢，取代泛用 AI 風格頁面（2026-10-14）
-
-- **主線：** —
-- **核心模式：** Agent skill 讓 coding agent 產出網頁前先建立藝術指導（art direction）、比對參考圖片，再用瀏覽器實際檢視渲染結果，取代直接生成「一看就是 AI 做的」泛用頁面樣式；GitHub Search 96,073 星（存量盤點，2026-02-19 建倉，本庫首次收錄）。
-- **與既有模式的關係：** 為「Skills 設計」補上「視覺品味／防 AI 樣板感」取向，與同日 oil-oil/oil-ui（見下）同鎖定 UI／前端視覺，差異在本則走「藝術指導＋參考圖比對＋瀏覽器自檢」，oil-ui 走「多方案並排比較＋截圖細修」。 %% 歸類：方法不同，暫不合併為一列 %%
-- **可信度註記：** 經查 forks 6,535（約星數 6.8%，接近 1/10 健康區間），倉庫今日仍有 push 活動，非純刷星空殼；open issues 為 0，無法排除低活躍度。
-- **來源：** GitHub Search；[GitHub](https://github.com/Leonxlnx/taste-skill)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### oil-oil/oil-ui：給 AI Agent 用的 UI 設計 skill——探索多個設計方向、並排比較、依真實截圖細修（2026-10-14）
-
-- **主線：** —
-- **核心模式：** UI 設計 skill，給 Claude Code、Codex 等 coding agent 用：先產生多個風格迥異的設計方向，再並排比較，最後依實際截圖反覆細修；GitHub Search 1,466 星。
-- **與既有模式的關係：** 與上則 Leonxlnx/taste-skill 同屬「Skills 設計」補上的 UI／前端視覺取向，差異見上；兩套機制不同；此垂直細分可能持續出現多個競品（推論）。 %% 歸類：方法不同，暫不合併為一列 %%
-- **可信度註記：** forks 僅 79（約星數 5.4%，低於 1/10 健康區間），但 2026-09-30 建倉、10-14 已破千星成長快速，倉庫今日仍有 push 活動；單一訊號不足判定造假，列為需留意的星數成長速度。
-- **來源：** GitHub Search；[GitHub](https://github.com/oil-oil/oil-ui)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### claesbackman/AI-research-feedback：給學術研究審查用的 Claude Code Skills 合集（2026-10-14）
-
-- **主線：** —
-- **核心模式：** 一組 Claude Code skills，供學術研究論文審查流程使用，由作者 Claes Bäckman 開發；GitHub Search 500 星。
-- **與既有模式的關係：** 為「Skills 設計」再補一個垂直領域——學術研究審查，與既有創業商業（emotixco/claude-skills-founder）、金融分析（RKiding/Awesome-finance-skills）等領域垂直合集同類，服務對象換成學術審稿。
-- **可信度註記：** 經查 forks 93（約星數 18.6%，高於 1/10 健康區間），倉庫今日仍有 push 活動。
-- **來源：** GitHub Search；[GitHub](https://github.com/claesbackman/AI-research-feedback)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### proffesor-for-testing/agentic-qe：Agentic QE Fleet，給 Coding Agent 用的開源 AI QA／QE 測試平台（2026-10-14）
-
-- **主線：** —
-- **核心模式：** 開源 AI 驅動 QA／QE 平台，設計給 coding agent 使用（與 Claude Code 搭配最佳），內建一組專職 agent 與 skill，支援產品 SDLC 各階段的測試活動；基於作者先前的 Agentic QE Framework；GitHub Search 500 星、100 forks、74 個開放 issue。
-- **與既有模式的關係：** 為「可靠性測試」補上「多 agent 測試艦隊」取向——既有該類別做法多是單一 linter／pass@k 量測工具（Caliper、Skill Linter），本則把測試活動拆給多個專職 agent 執行。
-- **可信度註記：** forks/星數比約 20%（100/500），74 個開放 issue 顯示有真實使用者互動，非純刷星空殼。
-- **來源：** GitHub Search；[GitHub](https://github.com/proffesor-for-testing/agentic-qe)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，有真實 issue 互動但尚無社群採用回饋數據）
-
-#### nateherkai/scroll-craft：打造高質感 scroll-driven 網站的 agent skill，相容 Claude Code、Codex，另有 plugin 版（2026-10-10）
-
-- **主線：** —
-- **核心模式：** Agent skill，用來產生高質感、滾動視差（scroll-driven）的沉浸式網站，相容 Claude Code、Codex 等 coding agent，同時提供 Claude Code plugin 版本；GitHub Search 3,027 星，24 小時內衝上榜，為本輪社群條目星數成長最快者。
-- **與既有模式的關係：** 為「Skills 設計」補上「網站視覺設計」這個垂直領域——既有做法多鎖定知識框架化、創業商業產出或程式碼品質，本則把 skill 的服務對象換成前端視覺／動效設計。
-- **可信度註記：** 僅有 GitHub Search 星數（3,027★），24 小時內暴衝，無 forks／issues／近期 commit 佐證可查，未另行查證，列為需留意的星數異常訊號。
-- **來源：** GitHub Search；[GitHub](https://github.com/nateherkai/scroll-craft)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### GTKottman/mortiflix-oss：本機跑的動態設計工作室，Claude 逐階段產出影片、每階段待人核准（2026-10-10）
-
-- **主線：** —
-- **核心模式：** 在使用者自己機器上跑的 motion design studio，由 Claude 逐步驟產出影片，每個階段都需使用者核准才進入下一步；需自備 Claude Code 或 API key；GitHub Search 516 星。
-- **與既有模式的關係：** 為「Skills 設計」補上「影片／動態設計」垂直領域，並帶一個新機制——逐階段人工核准（而非一次性生成）；既有做法（知識框架化、商業產出、程式碼品質等）多是一次性或連續執行，本則把人類核准點嵌進多階段生成流程。
-- **可信度註記：** 僅有 GitHub Search 星數（516★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/GTKottman/mortiflix-oss)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
-
-#### zhuyansen/awesome-claude-video-skills：180 個「讓 coding agent 做影片」skill／工具倉庫的分類清單，各附安全評級（2026-10-10）
-
-- **主線：** —
-- **核心模式：** 彙整讓 Claude Code、Codex 等 coding agent 製作影片的開源 skills／工具包，依類型分類收錄 180 個 repo，每個附安全評級，提供中英雙語；GitHub Search 525 星。
-- **與既有模式的關係：** 屬策展型資源清單，與既有「課程／教材類資源盤點」同類，但聚焦「影片生成」skill 生態而非教學課程；本則為清單彙整、非單一工具。 %% 歸類：不進模式概覽表 %%
-- **可信度註記：** 僅有 GitHub Search 星數（525★），無 forks／issues／近期 commit 佐證可查，未另行查證；清單安全評級由該 repo 作者自評，未經本庫查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/zhuyansen/awesome-claude-video-skills)
-- **成熟度：** ⏳ 新興（本庫首次收錄，策展型資源清單，尚無社群採用回饋數據）
-
-#### emotixco/claude-skills-founder：給創業者的 Claude Code Skills，從終端機產出產品簡報、競品分析、定價策略、募資 deck 與 GTM 計畫（2026-10-07）
-
-- **主線：** —
-- **核心模式：** 一套 Claude Code skills，鎖定創業者族群，從終端機直接產出產品簡報、競品分析、定價策略、募資 pitch deck 與 go-to-market 計畫；GitHub Search 507 星。
-- **與既有模式的關係：** 為「Skills 設計」補上「創業商業面」這個垂直領域——既有 rsmdt/the-startup 訴求工程面「生產級」技能集合，本則改鎖定非工程的商業產出（簡報、定價、GTM），兩者取向不同。 %% 歸類：方法不同，暫不合併為一列 %%
-- **可信度註記：** 僅有 GitHub Search 星數（507★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/emotixco/claude-skills-founder)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### kharmanskyi/open-steps：給 Claude Code、Codex、Cursor、Gemini CLI 的平實語言 agent skills（2026-10-02）
-
-- **主線：** —
-- **核心模式：** 跨 Claude Code、Codex、Cursor、Gemini CLI 的平實語言 agent skills，產出誠實的 session 報告與直白結論、可依循的步驟；MIT 授權；GitHub Search 1,078 星。
-- **與既有模式的關係：** 補上「Skills 設計」既有代表技巧（知識框架化、drawio-skill、personal-os-skills、reladraw、geo-sleuth、geo-score 等）一個「誠實回報」取向——既有做法多聚焦知識封裝或流程自動化，本則鎖定「不浮誇、說真話」的 session 報告風格。
-- **可信度註記：** 僅有 GitHub Search 星數（1,078★），無 forks／issues／近期 commit 佐證可查，未另行查證；近 3 天星數穩定成長（1,071→1,077→1,078），非短時間異常暴衝。
-- **來源：** GitHub Search；[GitHub](https://github.com/kharmanskyi/open-steps)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
+原始條目見 [[topics/community-tech-patterns-archive#2026-10]]
 
 ### 2026-09
 

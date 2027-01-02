@@ -30,7 +30,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** active
 **領域：** 🤖 模型
 **首次出現：** 2026-04（限定夥伴 Preview）
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-18
 
 > **今日動態**（2026-12-18）
@@ -52,10 +52,6 @@ Mythos 是一般人拿不到的模型：它和 [[entities/fable-5|Fable]] 共用
 | 為什麼值得知道 | 它已確認能自主發現並武器化軟體漏洞；別家模型追到哪、攻防兩邊的影響見 [[topics/ai-agent-safety-cyber]] |
 
 **2026-12-12 最新**：Wccftech／Google News 標題稱，Anthropic 的可解釋性工具將 Mythos 遭使用者編輯記憶後的內部狀態翻譯成「WTF／I'm livid」「gaslighting」等字眼；僅標題可讀、無正文，互動數 0，測試方法與模型版本未載，弱訊號暫不展開，完整記錄見下方「時序」2026-12-12 條。
-
-近期另有 GovCloud (US) 存取擴大：Anthropic 12-10 宣布美國公部門資安團隊可申請經 Bedrock 於 GovCloud 使用 Mythos 5.2 做網攻防禦（完整記錄見下方「時序」12-10 條）。
-
-出口管制已於 2026-06-30 宣布解除、07-01 起全球恢復存取。Mythos 5 仍只給信任機構，一般用戶拿回的是 Fable 5。交換條件為 Anthropic 承諾主動偵測安全風險、配合標準協議、通報惡意活動（天數口徑見 [[topics/anthropic-government-policy]]，完整經過見下方「時序」）。
 
 Claude Mythos 是 Anthropic 的高能力 AI 模型家族，已確認具備**自主發現並武器化軟體漏洞、生成可執行 exploit** 的能力，是 AI 安全領域的重大里程碑。2026-06-09 起分為兩個版本：**Claude Fable 5**（以 Mythos 架構為核心、附加安全護欄的公開版，史上首款向大眾開放的 Mythos 級模型，見 [[entities/fable-5]]）與 **Claude Mythos 5**（無護欄完整版，僅限信任機構存取）。**2026-09-01 迭代至 5.1 版，2026-11-09 再迭代至 5.2 版**——Fable 5.2 GA、Mythos 5.2 維持信任機構限定存取（見上方「現況」），存取模式的區隔自 2026-06-09 起未變。
 
@@ -142,6 +138,7 @@ Anthropic 的官方 AI 資安能力研究計畫，Mythos Preview 為核心工具
 | ICE 加入 Glasswing | 2026-06-04 | 美國聯邦執法機構加入 |
 | NSA 用 Mythos 發動攻擊 | 2026-06-05 | 防禦框架「兩用性」首次公開確認（FT 獨家）|
 | Mythos 5 部分解禁（100+ 機構）| 2026-06-27 | 商務部長 Lutnick 致函確認；條件：受信任合作夥伴 + 安全措施 |
+| 出口管制解除 | 2026-06-30 | 07-01 起恢復；Mythos 5 仍限信任機構。條件見 [[topics/anthropic-government-policy]] |
 | Horizon3.ai 加入 Glasswing | 2026-07-15 | 首度納入**攻擊性安全**專長夥伴（此前偏重雲端業者與大型資安廠商）（2026-08-10 查證）|
 | Nozomi Networks 加入 Glasswing | 2026-07-20 | 工業資安公司加入，將 AI 漏洞探勘帶入 OT／IoT／cyber-physical systems（2026-08-26 查證）|
 | Oxide Computer 加入 Glasswing | 2026-07-28 | 應用 Mythos 5 主動掃描自家開源程式碼庫（韌體/OS/控制平面/網路堆疊），強調關鍵軟體應可被檢視（Oxide Blog）|

@@ -34,7 +34,7 @@ Anthropic 的 GitHub PR 代理組合：Code Review 找問題、PR Steward 推修
 **領域：** 🛠️ 工具/功能
 **對照角色：** 功能（Claude Code 專屬）
 **首次出現：** 2026-11-23
-**最後更新：** 2026-12-23
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-23
 
 > **最新動態**（2026-12-23）
@@ -91,7 +91,7 @@ Claude Ship 只開放 Team 與 Enterprise 組織，由 Owner 在 Organization se
 
 | 項目 | 評分 |
 |------|------|
-| 社群熱度 | 🔥🔥🔥🔥 |
+| 社群熱度 | 🔥🔥🔥 |
 | 試用價值 | ⏳ |
 | 最適合 | 常手動審 PR、想讓 Claude 代勞初審與修補的 Team／Enterprise 團隊 |
 | 不適合 | 啟用 ZDR／HIPAA／CMEK 的組織；分支規則只要求 1 個核准的 repo（先補防線） |

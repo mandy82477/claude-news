@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **上層：** [[topics/community-tech-patterns]]
 **開始日期：** 2026-07-03
-**最後更新：** 2026-12-30
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-30
 
 > **多 agent 團隊成本再添一筆：同工單測 3 次，比單一對話貴 3.3 倍、慢 5 倍**（2026-12-30）
@@ -56,7 +56,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
 - **用量上限出現第二條路**：12-21 Allowance 不碰既有登入憑證、另外替 Claude Code 與 Codex 設上限，與用 hook 攔截的 agent-usage-guard 做法不同；單一作者，無採用回饋。
 - **費用可觀測性從選配變必備**：2026-06 計費切割風波（該政策已於 2026-06-16 暫停）之後，帳單看得見成了工具的基本要求；工具清單見 [[topics/community-tech-tools]]。
-- **11 月中旬新冒出一批用量觀測品**：Model-share、Wake、Faros Desktop 等，見 [[topics/community-tech-tools]]「用量／token 觀測工具」。
+- **11 月中旬新冒出一批用量觀測品**：Model-share、Wake、Faros Desktop 等，見 [[topics/community-tech-tools#我卡在這裡]] 下的推薦細節。
 - **並行成本歸因是缺口**：額度監控工具都有，「這一批 subagent 花了多少、做出了什麼」沒有人答得出來（見下方機制細節）。官方在花費可見度上補到哪，見 [[topics/official-community-gap#官方補了沒]]。
 - **省 token 的工具開始合體**：2026-11-12 Downshift 把指令輸出壓縮與 subagent 模型路由放進同一個工具（beta、單一作者，尚無量化節省）；11-02 的 Reddit「20 招」清單把零散做法收成對照表，11-04 一則公開帳單稱 17 個 bot 一個月只用一個 100 美元 Max 方案（單一案例、非第三方審計）。
   - 11-27 ghostmode 開源重現官方 Code Mode，自家 Rust agent 實測約省 60%，低於官方部分工作負載宣稱的 95%（作者自測）。
@@ -282,41 +282,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ### 2026-10
 
-#### MCP tool cost 實測：Apify 20 個求職 Actor 的 tools/list 耗 2.1K–32.7K token（2026-10-30）
+2026-10 的 10 則逐則筆記已移出本頁，原文一字未改，本頁留下 7 則：別處還直接連到它，或它還有事沒查實。
 
-- **主線：** —
-- **核心模式：** 作者對 mcp.apify.com 上 20 個求職相關 Actor 呼叫 `tools/list`，實測每個工具定義耗用的 token：中位數 3.8K，最高一個達 32.7K，其中 98% 是伺服器自動推論出來的輸出 schema。
-- **與既有模式的關係：** 補充既有「Token / 成本優化」MCP context bloat 量化系列（MCP Code Execution、MCP Server 信任邊界審查、MCP Server 設計隱藏成本比較）一筆新數據點，聚焦單一 MCP 服務內工具數量 × schema 大小的加總效應。
-- **來源：** dev.to（12 讚；依規則以第一手量化實測內容判斷，非讚數）；[原文](https://dev.to/kevinhall/mcp-tool-cost-20-job-actors-on-apify-21k-to-327k-tokens-each-1hm4)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實測，無第三方覆核）
-
-#### Claude Code 用量優化工具推出 VS Code 延伸套件：30 天內 890 萬 token 浪費在已過期快取上（2026-10-30）
-
-- **主線：** —
-- **核心模式：** 作者將自製的 Claude Code 用量優化工具做成 VS Code 延伸套件，統計過去 30 天內有 890 萬個 token 浪費在已過期的 prompt cache 上。
-- **與既有模式的關係：** 補上「用量去向歸因」一筆快取過期浪費的量化數字；方向與同日另一則「session token cache 更快失效」回報一致，詳見 [[topics/code-quality-decline#2026-10]]。
-- **可信度註記：** 單一作者工具與自報數字，0 留言、無第三方覆核，未另行查證。
-- **來源：** Reddit r/ClaudeCode（0 留言）；[原文](https://www.reddit.com/r/ClaudeCode/comments/1xjiyk0/my_claude_code_optimizer_is_now_a_vscode/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，作者自報數字、無第三方覆核）
-
-#### Research：自製 harness 搭配 DeepSeek／GLM Flash 等便宜模型，宣稱追平 Claude Code + Sonnet 5.5 的設計品質（2026-10-30）
-
-- **主線：** —
-- **核心模式：** 作者發布研究，自製 agent harness 搭配 DeepSeek、GLM Flash 等較便宜的模型，宣稱可在設計品質上追平 Claude Code 搭配 Sonnet 5.5 的輸出；本則只記 harness 設計本身，模型能力對比面見 [[entities/sonnet-5-5]]。
-- **與既有模式的關係：** 補上「模型使用策略」一個「自製 harness 換用便宜模型」取向——既有做法多在同一 agent 內依任務路由模型，本則整套自建 harness 搭配非 Claude 模型重現設計產出。
-- **可信度註記：** 僅有 Reddit 單一貼文、0 留言，無第三方覆核；測試方法與樣本量未見於摘要，未另行查證。
-- **來源：** Reddit r/LocalLLaMA（0 留言）；[原文](https://www.reddit.com/r/LocalLLaMA/comments/1xit9g8/research_matching_claude_code_sonnet_55_design/)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者研究，無第三方覆核）
-
-#### Claude Code 背景 agent 面板每 30 秒重傳完整逐字稿給模型：no-agent-summary.js 停用此行為（2026-10-29）
-
-- **主線：** 並行規模
-- **核心模式：** 社群發現 [[entities/claude-code]] 每約 30 秒把每個背景 agent 的完整逐字稿重送給模型，只為更新 agents 面板狀態列；作者發布 `no-agent-summary.js`（Bun `--preload`）可停用此計時器、不改本體二進位檔；2.1.257–2.1.312（Linux）實測，macOS 據稱可行。
-- **與既有模式的關係：** Token / 成本優化——既有做法多在「送得少」（穴居人）或「送得晚」（MCP Code Execution），本則揭露的是官方 agents 面板本身的隱藏重傳成本；同時跑的背景 agent 數越多，影響越大。
-- **可信度註記：** 單一作者分析＋腳本，於 2.1.257–2.1.312（Linux）實測，macOS 可行性為他人回報、未附對照數字，無第三方獨立覆核；HN 累積 527 分，為今日討論度最高條目。
-- **後續（2026-12-15）**：同一作者以「Flamerix」為名發表完整版（[dev.to](https://dev.to/alexr/flamerix-a-bun-preload-that-stops-claude-code-burning-tokens-on-status-lines-1j0d)），量到自己 session 裡該計時器吃掉 16.4% 花費與 19.7% API 請求數（96% 落在 Opus，作者自估、非帳單數字），其他人測出的範圍約 8–26%；工具本身約 70 行 Bun preload，官方更新可能讓它失效，升級後須重新確認；dev.to 7 讚。
-- **來源：** Hacker News；[Gist](https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者腳本，無第三方覆核）
+原始條目見 [[topics/community-tech-patterns-archive#2026-10]]
 
 #### Nanako0129/syrtis：macOS 選單列原生 Swift 用量監控，本地追蹤 25 種以上 agent（2026-10-24）
 
@@ -362,23 +330,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** GitHub Search；[tokentab](https://github.com/yakuikai/tokentab)（原文已失效，2026-10-16 連結檢查）
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
-#### SaarthurR/atticus-mac：按住說話的 macOS 語音助理，簡單操作本機處理、複雜任務靠 `claude -p` 吃既有訂閱（2026-10-12）
-
-- **主線：** —
-- **核心模式：** macOS 語音助理，按住快捷鍵說話；簡單操作（開啟 App、播放音樂）本機 0.08 秒內處理完畢不碰 AI，複雜任務才透過 `claude -p` 轉給 Claude，吃既有 Claude Pro／Max 訂閱額度、不需另外申請 API key；作者自述為國中生（9th grade）。
-- **與既有模式的關係：** 補上「模型使用策略」既有代表技巧（分層模型、多模型路由等）一個「本機啟發式優先、只在必要時才吃訂閱額度」取向——既有做法多在多個雲端模型間路由，本則先用本機規則擋掉大多數請求，只有真正複雜的任務才送一次 `claude -p`。
-- **可信度註記：** Hacker News 36 分（2 個討論串同日出現），作者第一手專案發布，無第三方量測覆核本機 0.08 秒處理的數字。
-- **來源：** Hacker News；[GitHub](https://github.com/SaarthurR/atticus-mac)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### Headless Claude Code asks, exits, then resumes on the answer：用 `claude -p --resume` 讓 agent 等人決定時結束當前回合，不佔用程序輪詢（2026-10-05）
-
-- **主線：** —
-- **核心模式：** 當 headless Claude Code 需要人類決定時，把問題寫進 ticket 並直接結束當前回合（不留 process 輪詢等待），待人類回覆後用 `claude -p --resume` 接續執行，取代「開一個進程空等答案」的做法。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有做法在「長任務中斷後怎麼接續」面向的另一種實作——既有 resume-on-ratelimit.sh（2026-08-04）解決限速中斷自動重試，本篇解決「需要人類決策」的非故障性中斷，兩者皆「不留程序空等、靠外部事件觸發 resume」。
-- **來源：** dev.to（4 讚；依 dev.to 內容判斷原則收錄：第一手 headless 自動化流程設計，非讚數）；[原文](https://dev.to/panthpatel/headless-claude-code-asks-exits-then-resumes-on-the-answer-54j3)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者實作心得，尚無第三方複現）
-
 #### aidiveyt：逐 session 拆帳一個月用量，量出 subagent 佔全部 token 48.1%、寫了 64% 的輸出（2026-10-08）
 
 - **主線：** —
@@ -388,33 +339,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **來源：** dev.to / #claudecode；[原文](https://dev.to/aidiveyt/the-september-cut-took-17-of-my-claude-code-week-subagents-were-taking-48-98n)
 - **成熟度：** ⏳ 新興（本庫首次收錄這類量測方法論，單一樣本，尚無覆核）
 
-#### Claude Haiku 5.5 Is Cheap Until 100k Tokens：送出前用 TypeScript 價格閘門先算計價級距（2026-10-08）
-
-- **主線：** —
-- **核心模式：** 針對 Haiku 5.5 官方已確認「逾 10 萬 token 請求適用更高價格」的分級計價機制（見 [[entities/haiku-5-5]]），作者寫一段小型 TypeScript 函式，在送出前依 prompt 長度先判斷會落在哪個計價級距，不需 API key 即可試算。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有做法一個「送出前價格試算」取向——既有做法多在輸出內容本身省 token，本則針對 Haiku 5.5 特有的 token 級距定價規則做前置判斷。
-- **可信度註記：** dev.to 讚數低（1 讚）但屬第一手可執行程式碼範例，非行銷稿；僅單一作者樣本，未見第三方採用。
-- **來源：** dev.to / #anthropic；[原文](https://dev.to/bobbyhalljr/claude-haiku-55-is-cheap-until-100k-tokens-build-a-tiny-price-gate-in-typescript-3k4)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### Armin Ronacher〈What is Codemode〉：重申別把工具塞進 context，改用程式碼呼叫工具（2026-10-06）
-
-- **主線：** —
-- **核心模式：** 部落格文章，重申作者一年多前「別把自訂工具或 MCP server 定義直接塞進模型 context」的主張，並說明「Codemode」——讓模型寫程式碼去呼叫工具，取代逐次把工具定義塞進提示詞——這個替代做法的設計理由。
-- **與既有模式的關係：** 與「Token / 成本優化」既有代表技巧「MCP Code Execution」同屬同一機制，本則是具名部落客對該機制一年多來立場的重申與補充說明，未提出新機制。
-- **可信度註記：** 具名部落客個人論述，無第三方實測數據，屬立場闢述而非量化結果。
-- **來源：** Blog / Armin Ronacher；[原文](https://lucumr.pocoo.org/2026/10/6/codemode/)
-- **成熟度：** ⚡ 活躍（沿用「Token / 成本優化」既有活躍分類，本則為既有機制的立場重申，非新工具）
-
-#### activeing123/mcptoon：零依賴 CLI 把 MCP 工具發現與 schema 成本壓到最低（2026-10-04）
-
-- **主線：** —
-- **核心模式：** 零依賴 CLI，整合管理所有 MCP 伺服器與 agent skill，宣稱可把工具發現成本從 71,929 token 壓到 581 token（降 99.2%，作者自測），schema 不進 context；單一設定檔適用 Claude Code、Codex、Cursor 等各家 agent；341KB、純 Python；GitHub Search 207 星。
-- **與既有模式的關係：** 補上「Token / 成本優化」既有代表技巧（MCP Code Execution、Pulse 等）一個「MCP 工具發現壓縮」取向——既有做法多壓縮對話或輸出內容，本則鎖定 MCP schema 本身的 context 佔用。
-- **可信度註記：** 99.2% 降幅為作者自測數字，無第三方覆核；僅有 GitHub Search 星數（207★），無 forks／issues／近期 commit 佐證可查，未另行查證。
-- **來源：** GitHub Search；[GitHub](https://github.com/activeing123/mcptoon)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
 #### qunqin24/Pulse：macOS 邊緣常駐監視器，顯示 Claude Code、Codex、Cursor、Copilot 等 70 餘款 AI 工具剩餘額度（2026-10-03）
 
 - **主線：** —
@@ -423,15 +347,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度註記：** GitHub API 查得 501★、54 forks、2 open issues、最近 commit 2026-10-03，建立於 2026-08-30（2026-10-03 查）；forks 約星數 11%，屬正常。
 - **來源：** GitHub Search；[GitHub](https://github.com/qunqin24/Pulse)
 - **成熟度：** ⏳ 新興（本庫首次收錄，單一作者工具，尚無社群採用回饋數據）
-
-#### elidickinson/pi-claude-bridge：讓 pi.dev 用 Claude Code Pro／Max 訂閱當推論來源（2026-10-01）
-
-- **主線：** —
-- **核心模式：** Pi 平台的 inference provider，讓 Claude Code 的 Pro／Max 訂閱額度可供 pi.dev 平台取用；GitHub Search 509 星。
-- **與既有模式的關係：** 本表既有類別聚焦 agent 工作流本身（Skills、Hooks、MCP、記憶、模型路由等），本則是訂閱額度跨平台接入的帳號層級橋接，不是工作流機制。 %% 歸類：不進模式概覽表 %%
-- **可信度註記：** 僅有 GitHub Search 星數（509★），無 forks／issues／近期 commit 佐證可查，未另行查證；原始社群情緒標記為中性（😐），非一致正面評價。
-- **來源：** GitHub Search；[GitHub](https://github.com/elidickinson/pi-claude-bridge)
-- **成熟度：** ⏳ 新興（本庫首次收錄，單一團隊工具，尚無社群採用回饋數據）
 
 ### 2026-09
 

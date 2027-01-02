@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 工程產品
 **為何追蹤：** Claude Code 設計理念與工程實務最主要的公開發言來源
 **首次出現：** 2026-04-23（事後報告發布）
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-24
 
 > **原話首度證實程式碼佔比演進**（2026-12-24）
@@ -166,7 +166,7 @@ Boris Cherny 的公開言論呈現兩種截然不同的社群反應：
 - [[topics/code-quality-decline]]（4/23 事後報告與社群問責）
 - [[topics/community-tech-patterns]]（設計哲學：Loops、vibe coding 反思）
 - [[entities/fiona-fung]]（「工程師更孤獨」論述具名發言人，曾誤列為候選）
-- [[entities/cat-wu]]（「Head of Claude Code」5 種員工原型論述另一候選人；查證狀態見該頁標記）
+- [[entities/cat-wu]]（「Head of Claude Code」5 種員工原型論述曾列為另一候選發言人，後查證為本人所說）
 - [[topics/ai-agent-safety]]（Opus 5 抗提示注入評論的安全面對照）
 - [[topics/community-tech-discussions]]（「AI slop」品質爭議與回信）
 - [[topics/coding-workflow-guide]]（反 vibe coding、spec-driven 與「沿途驗證」心法的實務落地）

@@ -28,7 +28,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing
 **領域：** 🤖 模型
 **開始日期：** 2026-07-02
-**最後更新：** 2026-12-27
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-22
 
 > **Opus 5.6／Sonnet 5.6 發布**（2026-12-22）
@@ -47,7 +47,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 現在是哪個在跑、怎麼換回來 | Claude Code 打 `/status` 看、`/model` 換回。見 [[#現在到底是哪個模型在跑]] |
 | 這個工作該用哪款 | 多數工作從 Opus 5.6 起手，日常小任務用 Sonnet 5.6。見 [[#情境推薦]] |
 
-跨家「誰強」不在本頁作答——最近一次帶數字的跨家對照查證於 2026-12-20，結論是**沒有單一答案**（GPT-6.3 Astra 的綜合指數比 Fable 5.2 低 1 分，每任務花費約四分之一）；數字見 [[topics/model-task-leaderboard#綜合指數與頭對頭]]，別家模型怎麼接進來用見 [[topics/other-models]]，對帳單的意義見 [[topics/competitor-landscape#硬答案]]。
+跨家「誰強」不在本頁作答——最近一次帶數字的跨家對照查證於 2026-12-27，結論是**沒有單一答案**（綜合指數第一是 Opus 5.6 的 65 分、GPT-6.3 Astra 61 分，做網頁榜則是 Astra 第一）；數字見 [[topics/model-task-leaderboard#綜合指數與頭對頭]]，別家模型怎麼接進來用見 [[topics/other-models]]，對帳單的意義見 [[topics/competitor-landscape#硬答案]]。
 
 ## 情境推薦
 
@@ -73,7 +73,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **生產環境求穩**：五項變更是零資料保留帳號回錯誤、thinking 關不掉、改先前回合回錯誤、結構化輸出不保證符合 schema、thinking 摘要不再串流，逐項見下方「升級與退役風險」。
 - **不想手動選模型（Enterprise）**：管理員可在 Organization settings > Models 開啟 Auto 模型路由（beta），依首則訊息挑模型與 effort，成員仍可改選（[changelog](https://claude.com/changelog/auto-model-router-beta)，2026-12-14）。
   - 只作用於整合後的 Claude 體驗，原文未提 Claude Code；按所選模型標準價計費。分層路由見 [[topics/enterprise-cost-management]]。
-  - ❓ **待查證**（標 2026-12-14｜查 模型路由、Auto）｜**Auto 是否納入 5.6**：公告早於 5.6 發布，未提新模型；已掃日報至 2026-12-26 無後續
+  - ❓ **待查證**（標 2026-12-14｜查 模型路由、Auto）｜**Auto 是否納入 5.6**：公告早於 5.6 發布，未提新模型；已掃日報至 2027-01-01 無後續；官方頁面未查證
 
 > **換模型不是唯一旋鈕。** 官方明載「調 effort 通常比換模型更有效」（[choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)）。`max` 並非越高越好（官方稱報酬遞減、簡單任務易 overthinking），換模型前先針對自己的 evals 跑一次 effort sweep。
 

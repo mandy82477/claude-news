@@ -30,18 +30,18 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🌐 社群
 **更新頻率：** 🗓️ 週更（每週策展一次；更新日期停留數天屬正常節奏）
 **開始日期：** 2026-06-29
-**最後更新：** 2026-12-26
-**最後新聞更新：** 2026-12-23
+**最後更新：** 2027-01-02
+**最後新聞更新：** 2027-01-02
 
-> **最新趨勢觀察**（2026-12-26）
-> - **隔離與記憶各添一例**：四個角色檔靠工具清單劃界（12/23）；十週求職自述用 markdown＋git 撐跨 session 記憶（12/18），跨 session 記憶因此不再標淡出。
-> - **兩條標淡出**：模型路由（最後一個做法 11/17）與手機遠端控制（11/21）超過 30 天沒有推進方向的新做法；做法本身沒有失效。
+> **最新趨勢觀察**（2027-01-02）
+> - **三條添新做法**：防刪檔 hook 改查實際執行的程式（12/25）；語言遷移拿舊行為當規格（12/31）；跨工具記憶編成附引用的情境包（1/01）。
+> - **對抗性設計標淡出**：最後一個做法 11/28，超過 30 天沒有推進方向的新做法；做法本身沒有失效。
 
 ---
 
 ## 摘要
 
-11 月中，社群做法收斂成的九個方向裡，模型路由、手機遠端控制、跨 session 記憶三條官方已有對應零件；對抗性設計在 11 月中重新有新做法（官方驗證方法論、獨立探針合併關卡），不再標淡出。本頁按時間排出每個方向怎麼走到今天，並列出看到這條線，你現有的設計可以回頭檢查什麼。
+11 月中，社群做法收斂成的九個方向裡，模型路由、手機遠端控制、跨 session 記憶三條官方已有對應零件；對抗性設計、模型路由、可觀測性、手機遠端四條超過 30 天沒有推進的新做法，標「淡出」。本頁按時間排出每個方向怎麼走到今天，並列出看到這條線，你現有的設計可以回頭檢查什麼。
 
 每一種做法的原始證據與成熟度在 [[topics/community-tech-patterns]]，大 repo 現在該怎麼做在 [[topics/community-large-codebase-workflow]]；標題上的「方向已收斂」「最近一次動靜」「↘ 淡出」與 🔥 怎麼讀，見頁尾「怎樣算方向已收斂」。
 
@@ -49,7 +49,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 已收斂的方向
 
-### 趨勢一：強制層取代建議層　`方向已收斂`　最近一次動靜 2026-11-28
+### 趨勢一：強制層取代建議層　`方向已收斂`　最近一次動靜 2026-12-25
 
 **演進：**
 - 🔥🔥（估） **Hooks 強制執行機制**（5/06）：用 Hooks 在工具呼叫前後攔截行為，而非只在 CLAUDE.md 寫「請不要…」
@@ -63,6 +63,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔥（估） **agent-usage-guard**（10/22，Show HN）：把「別燒爆用量窗口」從提醒變成 hook 強制——快取過期、內容過大先擋，用量超過 80% 不准再生子 agent；作者自稱單次爆量 agent 數 365 降到 27（單一自測）
 - 🔥（估） **claude-code-claim-check**（11/12，dev.to 6 讚）：Stop hook 在「fixed」「tests pass」缺證據時退回一次；作者自測 0.2.0 擋 86 則、手查 24 則中 18 則屬實，僅單一作者
 - 🔥（估） **筆記提醒升級成 PreToolUse hook**（11/28，dev.to 2 讚）：作者因雙引號內一個 backtick 讓 Markdown 筆記被當腳本執行、遞迴到當機，把「已知會出錯的指令形態」從給 agent 看的筆記改寫成 hook 規則直接擋下；單一事故記錄，未見第三方覆現
+- 🔥（估） **防刪檔 hook 的誤擋修法**（12/25，dev.to）：比對字串含 `rm` 會誤擋 `git commit`，改查實際執行的程式；單一作者
 
 **代表模式：**
 - **Hooks 強制執行取代 CLAUDE.md 規則**：把 deploy 保護、formatter、migration 防寫等「必做」遷到 PreToolUse / PostToolUse hook，以 exit 2 攔截（見下方「Hook 怎麼擋」）
@@ -186,7 +187,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢五：對抗性設計　`方向已收斂`　最近一次動靜 2026-11-28
+### 趨勢五：對抗性設計　`方向已收斂`　最近一次動靜 ↘ 淡出・2026-11-28
 
 **演進：**
 - 🔥（估） **零星出現**（4/26）：對抗性審查概念初現，尚未系統化
@@ -244,7 +245,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢七：規格驅動開發（Spec-Driven Development）　`方向已收斂`　最近一次動靜 2026-12-11
+### 趨勢七：規格驅動開發（Spec-Driven Development）　`方向已收斂`　最近一次動靜 2026-12-31
 
 **演進：**
 - 🔥（估） **opsx spec-driven-development-toolkit**（6/19）：CLI 工具強制要求先寫規格文件才能執行 AI 代碼生成，早期單一嘗試，已被 HN flagged，社群接受度尚待觀察
@@ -255,6 +256,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔥（估） **nick-vels/skills**（10/23，GitHub Search 523★）：描述想法後自動寫規格、拆任務、實作並對照原始需求檢查，附進度儀表板；規格驅動時隔 6 週再現新實作，僅星數佐證
 - 🔥（估） **ryugi**（11/15，GitHub Search 501★）：mockup、設計文件、白板與驗證報告可直接留言，留言送回給產出它的 agent；規格之前的中間產出變成可回饋介面，僅星數佐證
 - 🔥（估） **Elephant-Goldfish**（12/11，dev.to 8 讚）：全脈絡 agent 與人寫規格，再由多個沒看過討論的 fresh agent 只靠規格分五階段覆核，寫不出來就代表規格不完整；規格完整性驗證變成固定流程；單一作者轉述 Google 內部做法，無外部覆現
+- 🔥（估） **rust-anything**（12/31，GitHub Search 18,950★）：逐段改寫成 Rust、每步對照原行為，拿舊版當驗收規格；僅星數佐證
 
 **代表模式：**
 - **ANMA YAML 合約**：架構邊界寫成合約 + Hook 強制驗證，讓便宜模型也能守規（0/20 vs 13/19 實測）
@@ -287,7 +289,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ---
 
-### 趨勢九：跨 Session 記憶層／知識庫　`方向已收斂`　最近一次動靜 2026-12-18
+### 趨勢九：跨 Session 記憶層／知識庫　`方向已收斂`　最近一次動靜 2027-01-01
 
 **演進：**
 - 2026-05～2026-08：早期四條路線——格式標準化、codebase 文件自動化、團隊共享、取代官方記憶——皆單例，無後續採用回饋（5 個節點，原文見 [[topics/community-tech-patterns-archive]]）
@@ -303,6 +305,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 同群：Memsaga（Show HN 10/28，記憶與 skill 的 git 歷史）、dev.to〈work is lost in .md file〉；代表模式「可檢視、可修正、來源可追溯」，皆僅星數或單篇佐證
 - 🔥🔥🔥🔥 **Anthropic Research：agent 記憶三階段**（11/07，HN 102，2 個來源）：官方把記憶拆成編碼、整併、取回，並把「該留什麼、該忘什麼」列為獨立階段
 - 🔥（估） **十週求職的檔案式記憶**（12/18，dev.to 5 讚）：markdown＋git＋幾個 skill 撐起跨 session 連續性，累積 293 次 commit；少見的長期使用自述，且用在非程式任務，沒有量記憶本身的效果
+- 🔥（估） **Mote／mirabase**（12/27、1/01，GitHub Search 502★、2,251★）：跨工具共用記憶；mirabase 再編成附引用、限 token 預算的情境包，僅星數
 
 **代表模式：**
 - **格式標準化**（ltm、OKF）：定義可攜的記憶資料格式，目標是跨工具/跨模型可讀，但兩個協定互不相容，尚未收斂到單一標準
@@ -333,7 +336,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 ## 目前結論
 
 - **你的選項**：拿自己的設計對各條「對現有設計的啟示」逐條檢查；撞到的是大 repo 的四面牆，照 [[topics/community-large-codebase-workflow]] 的現在答案做；模型路由、手機遠端、跨 session 記憶三條先開官方零件，再看社群工具。
-- **接下來看什麼**：託管式隔離（cloudroom、intent、useagent 接在 Omnara 之後）有沒有人回報實際跑過或給出量化數據，有了才升為已收斂；「靠工具清單劃界」有沒有第二個人照做並回報；模型路由與手機遠端兩條淡出的方向有沒有新取向進來。
+- **接下來看什麼**：託管式隔離（cloudroom、intent、useagent 接在 Omnara 之後）有沒有人回報實際跑過或給出量化數據，有了才升為已收斂；「靠工具清單劃界」有沒有第二個人照做並回報；對抗性設計、模型路由、可觀測性、手機遠端四條淡出的方向有沒有新取向進來。
 
 ---
 
@@ -360,4 +363,4 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - [[entities/claude-code]]（多數趨勢圍繞的官方產品）
 - [[entities/boris-cherny]]（Loops 哲學影響多條趨勢的設計取向）
 
-%% 週更撈料水位：週更已收至 2026-12-23（規則：.claude/reporter-rules/community/weekly.md「community-pattern-trends 趨勢頁週更」）。2026-09-23 健檢：趨勢一曾於 07-02→08-15 44 天無新節點，08-25、09-06 又有新進展；agent-channels 在 patterns 無節點（只在概覽表列名，最早見 06-27 日報），不補進趨勢二；趨勢四 30 天檢查：patterns「模型使用策略」09-06 的 MaskShift（工具呼叫相容層）、magnitude（本地推論後端）不推進路由方向，故標淡出。 2026-10-17 淡出檢查：趨勢一對應的 Hooks 與自動化在 patterns 有 09-22（用未公開 function hooks 做輸出風格外掛）與 10-04（sloppy，PHP 債務掃描），皆是同類再多一個工具、不推進「強制取代建議」，不補節點；趨勢五、趨勢七對應類別 09-05、09-12 後無新節點。趨勢三 10-06〈Context Is Like a Fridge〉是任務分流判斷框架，不另列節點。趨勢二、趨勢九演進條列已逾 12 則，精簡屬使用者裁決。   2026-10-24 撈料：行動裝置遠端控制的 ios-mcp、iCTRL 是 agent 反向操作手機，不推進趨勢八；Claude Code 團隊官方 code review 部落格（10/16）談壓低人力審查時間，不推進趨勢五；memtrace-public、ai-data-extractor 只是記憶類再多一個工具，不寫進趨勢九。 2026-10-31 撈料（節點 10-20～10-30）：記憶三例 memory-forge-rs／scope-recall-hermes／open-second-brain（10/27～10/30）都以「記憶可檢視、可修正、來源可追溯」為賣點，屬趨勢九「同類再多一個工具」，不另立節點，下週若有第四個獨立實作再議；趨勢九演進現 13 節點已逾 12 上限，2026-11-01 主編裁示：最早 5 節點已壓成首條一行並搬 archive「趨勢九演進封存」；本機記憶工具群補為一個 ⏳（估）節點，不升等。 2026-11-14 撈料（節點 10-28～11-12；趨勢二演進 14 節點、趨勢三 13 節點，依上限精簡）：補進 claim-check（趨勢一）、context-mode（趨勢三）、Aq（趨勢六）、t3code／cc-desk-tunnel（趨勢八）、Anthropic 記憶三階段（趨勢九）；runner、downshift-ai、aido、rsc-harness 都是同類再多一個工具，不寫進趨勢；趨勢五對應的多代理 PR Review 11/09 是 PR 說明折疊呈現，不推進對抗性設計，維持淡出。 2026-12-12 撈料（節點 11-24～12-11）：補進 PreToolUse 筆記升 hook（趨勢一）、Fleetlayer（趨勢二）、cache-tax（趨勢三）、Venndetta（趨勢五）、Elephant-Goldfish（趨勢七）；intent、localix-code、ARTEX-CC、useagent 是同類再多一個工具；HiRoute、Ollama 本機模型是路由／成本同類再多一個；antigem、Termux 老手機、icm-architect、clipy、cloudroom、session-vault 不推進趨勢八、九；趨勢六對應的 Kettu（12/07，並排顯示 40 多款 agent）與 Corgi 同為跨 agent 並排介面、不推進，趨勢六、九補完仍逾 30 天，標淡出。 2026-12-26 撈料（節點 12-08～12-23）：補進四角色檔（趨勢二）、十週求職 markdown 記憶（趨勢九，解除淡出）；Apple IIe 一寫一驗屬趨勢二類別但不推進隔離工程、Vespin 屬 Agent 活動可視化（不在趨勢六對應類別），不寫；趨勢四、八逾 30 天，對應類別 12-02／12-08 的節點是同類再多一個工具，標淡出；趨勢六維持淡出（滿 60 天為 2027-01-10）。趨勢二、三超過 12 節點，最早的壓進首條並搬 archive。 %%
+%% 週更撈料水位：週更已收至 2027-01-01（規則：.claude/reporter-rules/community/weekly.md「community-pattern-trends 趨勢頁週更」）。2026-09-23 健檢：趨勢一曾於 07-02→08-15 44 天無新節點，08-25、09-06 又有新進展；agent-channels 在 patterns 無節點（只在概覽表列名，最早見 06-27 日報），不補進趨勢二；趨勢四 30 天檢查：patterns「模型使用策略」09-06 的 MaskShift（工具呼叫相容層）、magnitude（本地推論後端）不推進路由方向，故標淡出。 2026-10-17 淡出檢查：趨勢一對應的 Hooks 與自動化在 patterns 有 09-22（用未公開 function hooks 做輸出風格外掛）與 10-04（sloppy，PHP 債務掃描），皆是同類再多一個工具、不推進「強制取代建議」，不補節點；趨勢五、趨勢七對應類別 09-05、09-12 後無新節點。趨勢三 10-06〈Context Is Like a Fridge〉是任務分流判斷框架，不另列節點。趨勢二、趨勢九演進條列已逾 12 則，精簡屬使用者裁決。   2026-10-24 撈料：行動裝置遠端控制的 ios-mcp、iCTRL 是 agent 反向操作手機，不推進趨勢八；Claude Code 團隊官方 code review 部落格（10/16）談壓低人力審查時間，不推進趨勢五；memtrace-public、ai-data-extractor 只是記憶類再多一個工具，不寫進趨勢九。 2026-10-31 撈料（節點 10-20～10-30）：記憶三例 memory-forge-rs／scope-recall-hermes／open-second-brain（10/27～10/30）都以「記憶可檢視、可修正、來源可追溯」為賣點，屬趨勢九「同類再多一個工具」，不另立節點，下週若有第四個獨立實作再議；趨勢九演進現 13 節點已逾 12 上限，2026-11-01 主編裁示：最早 5 節點已壓成首條一行並搬 archive「趨勢九演進封存」；本機記憶工具群補為一個 ⏳（估）節點，不升等。 2026-11-14 撈料（節點 10-28～11-12；趨勢二演進 14 節點、趨勢三 13 節點，依上限精簡）：補進 claim-check（趨勢一）、context-mode（趨勢三）、Aq（趨勢六）、t3code／cc-desk-tunnel（趨勢八）、Anthropic 記憶三階段（趨勢九）；runner、downshift-ai、aido、rsc-harness 都是同類再多一個工具，不寫進趨勢；趨勢五對應的多代理 PR Review 11/09 是 PR 說明折疊呈現，不推進對抗性設計，維持淡出。 2026-12-12 撈料（節點 11-24～12-11）：補進 PreToolUse 筆記升 hook（趨勢一）、Fleetlayer（趨勢二）、cache-tax（趨勢三）、Venndetta（趨勢五）、Elephant-Goldfish（趨勢七）；intent、localix-code、ARTEX-CC、useagent 是同類再多一個工具；HiRoute、Ollama 本機模型是路由／成本同類再多一個；antigem、Termux 老手機、icm-architect、clipy、cloudroom、session-vault 不推進趨勢八、九；趨勢六對應的 Kettu（12/07，並排顯示 40 多款 agent）與 Corgi 同為跨 agent 並排介面、不推進，趨勢六、九補完仍逾 30 天，標淡出。 2026-12-26 撈料（節點 12-08～12-23）：補進四角色檔（趨勢二）、十週求職 markdown 記憶（趨勢九，解除淡出）；Apple IIe 一寫一驗屬趨勢二類別但不推進隔離工程、Vespin 屬 Agent 活動可視化（不在趨勢六對應類別），不寫；趨勢四、八逾 30 天，對應類別 12-02／12-08 的節點是同類再多一個工具，標淡出；趨勢六維持淡出（滿 60 天為 2027-01-10）。趨勢二、三超過 12 節點，最早的壓進首條並搬 archive。 2027-01-02 撈料（節點 12-20～01-01）：補進 rm hook（趨勢一）、rust-anything（趨勢七）、Mote／mirabase（趨勢九）；esp32-iphone-agent 是 agent 反向操控手機、不推進趨勢八；多 agent 成本 3.3 倍與 Allowance 不推進趨勢二、三；my-virtual-office 屬 Agent 活動可視化（不在趨勢六對應類別），趨勢六維持淡出（滿 60 天為 2027-01-10）；趨勢四滿 60 天為 2027-01-16。 %%
