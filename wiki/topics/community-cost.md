@@ -54,6 +54,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 想省 token、看見花費、把雜活派給便宜模型，該怎麼做寫在 [[topics/coding-workflow-guide#額度與花費]]；code review 一次多少錢在 [[topics/coding-workflow-guide#5. Code review — 該用哪個入口，怎麼審得起]]。本頁只留逐則證據。
 
 **逐類證據摘要**（哪一類現在看到什麼、還缺什麼）
+- **多 agent 不一定省**：12-30 一位作者同一張工單各跑 3 次，團隊平均 0.81 美元、2.5 分鐘，單一對話 0.25 美元、30 秒，都通過隱藏測試（n=3）。
 - **用量上限出現第二條路**：12-21 Allowance 不碰既有登入憑證、另外替 Claude Code 與 Codex 設上限，與用 hook 攔截的 agent-usage-guard 做法不同；單一作者，無採用回饋。
 - **費用可觀測性從選配變必備**：2026-06 計費切割風波（該政策已於 2026-06-16 暫停）之後，帳單看得見成了工具的基本要求；工具清單見 [[topics/community-tech-tools]]。
 - **11 月中旬新冒出一批用量觀測品**：Model-share、Wake、Faros Desktop 等，見 [[topics/community-tech-tools#我卡在這裡]] 下的推薦細節。

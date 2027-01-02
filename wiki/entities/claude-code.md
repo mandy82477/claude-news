@@ -77,7 +77,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **版本：**
 
-- npm `stable`＝**2.1.352**、`latest`＝**2.1.358**（dist-tags，查證 2027-01-02），差 6 個版號。**stable 連兩輪沒有前進**（仍是 12-17 的 2.1.352，12-26 與 01-02 兩次查證同值）；latest 也停在 2.1.358 未動。再前一輪一次跳 20 個版號（2.1.332→2.1.352）是本站記錄以來最大一次跳躍。
+- npm `stable`＝**2.1.352**、`latest`＝**2.1.358**（dist-tags，查證 2027-01-02），差 6 個版號。**兩條通道連兩輪都沒前進**（12-26 與 01-02 同值；stable 仍是 12-17 那版）。再前一輪一次跳 20 個版號是本站記錄以來最大一次。
 - **該不該升**：**這一輪升 stable 不再是無痛的**——2.1.333～352 之間有多項破壞性變更，升之前逐條確認下列四項會不會打到你
   - `CLAUDE_CONFIG_DIR` 有設時，`~/.claude` 的指令檔**不再載入**（2.1.347）；要保留就在該目錄的 `CLAUDE.md` 加一行 `@~/.claude/CLAUDE.md`
   - `Bash(rm *)`、`Bash(sed *)` 這類允許規則**不再涵蓋經 `xargs` 執行的同一指令**（2.1.347），會改問或直接拒絕
@@ -98,7 +98,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 媒體稱 GA，官方該條未標 GA 或 beta 字樣（[來源](https://platform.claude.com/docs/en/release-notes/overview)，2026-12-12 查證）
 - **Claude Code 執行檔改預先編譯（v2.1.339 CHANGELOG，2026-12-12 查證）**：各平台二進位檔改 ahead-of-time 編譯，忽略 `BUN_INSPECT` 與多數 `BUN_OPTIONS`，Linux／macOS 堆疊上限須 ≥ 540 KB
   - **加速幅度**：Bun 官方稱 Claude Code 記憶體與 CPU 各少約 40%、啟動快 20%、執行檔小 22%（與 v2.1.337 比，[Bun v1.5](https://bun.com/blog/bun-v1.5)，2026-12-25 查證）；底層見 [[entities/claude-code-releases]]
-- **Claude Enterprise「Auto」自動選模型（beta，2026-12-14）**：依新對話第一則訊息挑 Haiku 5.5／Sonnet 5.5／Opus 5.5 與推理強度（[官方公告](https://claude.com/changelog/auto-model-router-beta)，2026-12-25 查證）
+- **Claude Enterprise「Auto」自動選模型（beta，2026-12-14）**：依新對話第一則訊息在 Opus、Sonnet、Haiku 間挑模型與推理強度（[官方公告](https://claude.com/changelog/auto-model-router-beta)，2026-12-25 查證）
+  - 一律用各自最新版，清單不可設定；不含 Claude Code，零資料保留、HIPAA、自管金鑰組織不提供（[說明中心](https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta)，2027-01-02 查證）。
   - 僅符合資格的 Enterprise 組織，管理員在 Organization settings > Models 開啟；按選中模型的標準費率計費，成員可改選。見 [[entities/cowork]]。
 - **雲端環境與 API 金鑰的官方作法**（[官方雲端環境文件](https://code.claude.com/docs/en/cloud-environments)，2026-12-25 查證）：
   - Pro／Max／Ultra 首次在網頁開通時自動取得 Default 環境，不必手動建立。
@@ -124,17 +125,19 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 - 🔎 **查無官方**（標 2026-12-13｜查 統一介面、TestingCatalog｜複 2027-01-10）｜**TestingCatalog 報導 Anthropic 準備把 Claude Chat 與 Claude Code 合併進同一介面**（2026-12-13，僅標題）：官方未公告此合併。
   - 2026-12-27 查：桌面版仍把 Claude Code 放在獨立的 Code 分頁（[桌面版文件](https://code.claude.com/docs/en/desktop)）；[claude.com/changelog](https://claude.com/changelog) 近期條目未見合併公告。
-- 🔎 **查無官方**（標 2026-09-08｜查 iOS App、設定區塊｜複 2027-01-02）｜**iOS App 新增用量按鈕、Claude Code 設定區塊**（Pasquale Pillitteri，09-08，僅標題）
+- 🔎 **查無官方**（標 2026-09-08｜查 iOS App、設定區塊｜複 2027-01-16）｜**iOS App 新增用量按鈕、Claude Code 設定區塊**（Pasquale Pillitteri，09-08，僅標題）
   - 2026-12-19 再查 claude.com/changelog，仍無此項
   - `support.claude.com`／`code.claude.com` 週更與 changelog 均未見此項，僅媒體轉述；查證 2026-09-26，2026-12-05 再查仍無
   - 官方僅見 Desktop 的「Your usage limits」卡與 Claude Code 設定頁，為不同介面（[Cowork changelog](https://claude.com/docs/cowork/changelog)）
   - 2026-10-31 複查 Help Center release notes（9 月條目 09-01／10／15／16／22／25／28，無此項）、`code.claude.com/docs/en/mobile.md` 與 changelog 仍無，結論不變。
-- 🔎 **查無官方**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2027-01-02）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
+  - 2027-01-02 查 [claude.com/changelog](https://claude.com/changelog) 首屏（12-18～12-22）與 mobile 文件，仍無此項。
+- 🔎 **查無官方**（標 2026-12-04｜查 sidebar、TestingCatalog｜複 2027-01-16）｜**TestingCatalog、Crypto Briefing 同日報導 Anthropic 對 Claude 網頁版推出新側邊欄／介面設計**（2026-12-04，皆僅標題）：具體改動內容未附；官方文件與 changelog 尚未見對應項目。
   - 2026-12-19 查 claude.com/changelog，無對應條目
-- 🔎 **查無官方**（標 2026-12-04｜查 Vercel、extraction｜複 2027-01-02）｜**The New Stack 報導 Vercel 讓 Claude Code 與 Codex 可呼叫圖片、擷取與評分模型，不需自備金鑰**（2026-12-04，僅標題）：細節未附；是否為 Vercel 平台自身功能或與官方合作未載。
-  - 2026-12-19 查 claude.com/changelog，僅 12-16 外掛登入條目的合作夥伴圖示牆見 Vercel，未載此功能；若屬 Vercel 平台功能，須 Vercel 官方佐證
-- 🔎 **查無官方**（標 2026-12-04｜查 security-review、deprecated｜複 2027-01-02）｜**Release notes 大改版移除 `/security-review`、1M context 等段落**：新增段落見 [[entities/claude-science]]、[[entities/managed-agents]]；移除原因未載。
-  - 2026-12-19 查：CHANGELOG 近期仍有 `/security-review` 的修復條目，指令未見移除公告
+  - 2027-01-02 查 claude.com/changelog 首屏（12-18～12-22），仍無對應條目。
+- **Vercel MCP 可讓 Claude Code、Codex 呼叫 AI Gateway 模型，不需 API key**：這是 Vercel 的功能，費用扣團隊的 AI Gateway 額度（[Vercel changelog](https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models)，2027-01-02 查，僅搜尋摘要）。
+  - 涵蓋生成文字與圖片、型別化判斷、欄位擷取；The New Stack 2026-12-04 報導即此事。
+- **`/security-review` 沒有下架**：[指令文件](https://code.claude.com/docs/en/commands)仍列出，CHANGELOG v2.1.323、v2.1.325 仍在改它（2027-01-02 查證）。
+  - 12-04 的 Help Center release notes 改版只是頁面內容變動；該網址現已轉往 [claude.com/changelog](https://claude.com/changelog)。
 - 🔎 **查無官方**（標 2026-11-26｜查 Google Drive、file browser｜複 2027-01-09）｜**TestingCatalog 報導 Claude 將推出 Google Drive 檔案瀏覽功能**（2026-11-26，僅標題）：官方說明中心現只有挑檔器，獨立的檔案瀏覽介面官方未載。
 - 挑檔器用法：聊天按「+」選「Add from Google Drive」、可選最近檔案或貼連結；專案 Files 區可加 Drive（僅私人專案）（[來源](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)，2026-12-12 查證）。
   - 2026-12-26 再查同頁仍只有挑檔器；[claude.com/changelog](https://claude.com/changelog) 首屏（12-18 至 12-22）無此項
@@ -149,11 +152,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Pro／Max 方案接續閒置對話前，若會吃掉相當比例的 5 小時用量額度會先警告**（v2.1.304 起，可選擇仍要接續，或開新對話讓 Claude 在你提到時查前一段；[CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，查證日 2026-11-08）。2026-10-21 媒體報導（MIXED Reality News）所指即此功能。
 - **Amazon Bedrock 支援結構化輸出（schema-enforced outputs），涵蓋 Converse 與 InvokeModel 兩種 API 介面**（官方 structured outputs 文件的支援平台表列 Amazon Bedrock 與 Amazon Bedrock (InvokeModel) 皆為 stable）。
   - 來源：[官方文件](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)，查證日 2026-11-08；OpenTools 2026-10-20 報導。
-- 🔎 **查無官方**（標 2026-10-15｜查 nested sessions｜複 2027-01-02）｜**Claude Code 桌面版推出「巢狀對話」**（Pasquale Pillitteri＋36Kr，2026-10-15，僅標題）
+- 🔎 **查無官方**（標 2026-10-15｜查 nested sessions｜複 2027-01-16）｜**Claude Code 桌面版推出「巢狀對話」**（Pasquale Pillitteri＋36Kr，2026-10-15，僅標題）
   - 2026-12-19 再查桌面版文件前 10 萬字：無「nested」一詞，僅載從某 session 啟動的新 session 會顯示在該 session 底下的側欄
   - 2 家媒體稱可讓單人同時指揮多個並行 agent；2026-12-05 查 [Desktop 文件](https://code.claude.com/docs/en/desktop)與 CHANGELOG 無此功能名稱
   - 官方僅載並行 session 與可巢狀的 subagent（`CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH`，見 [sub-agents](https://code.claude.com/docs/en/sub-agents)）
   - 2026-10-31 查 [桌面版文件](https://code.claude.com/docs/en/desktop.md)、`llms.txt` 索引與 changelog（2.1.316）均無「nested sessions」一詞，官方只有並行 session、side chat（`/btw`，不寫回主對話）與 session 互傳訊息，未見等同功能。
+  - 2027-01-02 查 desktop 文件與 CHANGELOG（至 v2.1.358），仍無「巢狀對話」這個功能名稱。
     - 同報導的「已儲存環境設定」**已查實**：桌面版文件載有 saved environment（環境選擇器記錄 Claude 執行位置與資料夾，可建立、編輯、移除；查證日 2026-10-31，來源：[Desktop 文件](https://code.claude.com/docs/en/desktop.md#create-a-saved-environment)）。
 - ✅ **SneakPeek（桌面版預覽窗格漏洞，CVSS 8.7）已於 2026-08-17 修補**（[Noma Labs 原文](https://noma.security/noma-labs/sneakpeek-how-the-preview-pane-in-claude-code-desktop-can-exfiltrate-your-data)，查證 2026-10-18）：於 Claude Desktop 1.30096.1 修完並經自動更新推送；CSO Online 的「256KB 預覽窗格洩密」是同一個漏洞。
   - **你該做的**：確認桌面版不低於 1.30096.1；CVE 與 GitHub 安全公告待發，時間線見 [[topics/ai-agent-safety]]。

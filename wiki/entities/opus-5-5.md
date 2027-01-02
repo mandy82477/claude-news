@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **別名：** claude-opus-5-5
 **首次出現：** 2026-09-23（本站收錄；官方發布日 2026-09-22）
-**最後更新：** 2027-01-01
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2027-01-01
 
 > **主動檢查授權並寫規則要求其他 agent 遵守**（2027-01-01）
@@ -190,7 +190,7 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 
 ## 歷史記錄
 
-> 表格是索引，每一則的完整說明與來源在下方。🔎 ⟨Q-01⟩ 這類記號代表「已查官方一手來源，確認未載」，完整說明同樣在下方。
+> 表格是索引，每一則的完整說明與來源在下方。
 
 **2026-12**
 
@@ -203,7 +203,7 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 
 | 日期 | 事件 |
 |------|------|
-| 2026-11-25 | Opus 5.6 傳言齊發 🔎 **查無官方**（標 2026-11-25｜查 Opus 5.6、TestingCatalog｜複 2026-12-26｜訊 2026-11-26、2026-12-22）|
+| 2026-11-25 | Opus 5.6 傳言齊發；12-21 上線證實模型存在，降價 20% 的說法不符 |
 | 2026-11-15 | Anthropic 向媒體表示，不少人仍用舊版提示習慣對話，拖慢 Opus 5.5 本可有的效能；The Decoder 等 2 來源同日報導，僅標題可用 |
 | 2026-11-08 | HN《Tell HN: A flood of reports》彙整四則 Reddit 貼文稱近兩週「降規」回報增多（23 分，2 個來源），彙整者未附測試方法或官方說明，弱訊號 |
 | 2026-11-07 | PCMag UK 實測一週末記錄 Claude 面對遊戲複刻請求的具體回應，承接 11-05 官方鬆綁一半措施；報導僅標題可用 |
@@ -240,8 +240,8 @@ Opus 5.5 已被 [[entities/opus-5-6|Opus 5.6]] 取代：新專案選 5.6，價�
 
 **2026-11**
 
-- **2026-11-25**：四個來源同日傳下一代 Opus（代號 Opus 5.6）在 Claude Code 內 A/B 測試，另傳降價 20%、社群流傳 3D demo；互動量均為 0，是否屬實見下方標記（[[news/2026-11-25]]，連結見下方「參考來源」）。
-  - 🔎 **查無官方**（標 2026-11-25｜查 Opus 5.6、TestingCatalog｜複 2026-12-26｜訊 2026-11-26、2026-12-22）｜**下一代 Opus 是否確實存在、測試範圍、降價幅度計算基準與 demo 技術細節**：四則均為未經官方證實的線報，無法複述具體內容；12-21 已證實模型存在但價格傳言不符，見上方 2026-12-21 條目。
+- **2026-11-25**：四個來源同日傳下一代 Opus（代號 Opus 5.6）在 Claude Code 內 A/B 測試，另傳降價 20%、社群流傳 3D demo；互動量均為 0，查證結果見下（[[news/2026-11-25]]，連結見下方「參考來源」）。
+  - **查證結果（2027-01-02）**：下一代 Opus 就是 2026-12-21 上線的 Opus 5.6（[changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)）。牌價 $4／$20 與 Opus 5.5 相同，未再降 20%（[模型總覽](https://platform.claude.com/docs/en/models/overview)）。傳言中的 A/B 測試範圍與 3D demo 未獲官方說明。
   - 12-12 查官方模型總覽與新聞室均未載 Opus 5.6，降價 20% 亦無官方牌價（模型總覽 Opus 5.5 仍 $4／$20 per MTok）。
 - **2026-11-15**：Anthropic 表示不少人仍用舊版提示習慣對話，拖慢 Opus 5.5 本可有的效能；The Decoder 同日報導，另一來源跟進。僅標題可用，官方 prompting 要點見「跟它怎麼說話」；與「LiveNerf」既有回報是否相關未明說（[Google News/The Decoder](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFM5cnNsaGNIMzZfVDNWZ19qWUg3c0UtNVZLdUdMbzc4ZS1uTGJ0VnN2dFItbVV5Q0VCMno4RGxNV05nQWd3ZDhlaVFIT3JZS0JMVFpMaUR0VlR5TGFROXpZMGwxUXBYdE9YUmtpZlZ5RVVSX0VYN1EzR2RTWW1UX0FGWHFxZVB0OUNvcEpPdDdvRUJMazNjdVRkM1RIdzA?oc=5)，2026-11-14）。
 - **2026-11-08**：HN《A flood of reports of Opus 5.5 being nerfed》彙整四則 Reddit 貼文稱降規回報增多（23 分，2 個來源）；未附測試方法或官方說明，非獨立複測，完整連結與並陳見 [[entities/opus-5-5-archive]]（[Hacker News](https://news.ycombinator.com/item?id=50419019)，2026-11-08）。

@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 研究者
 **為何追蹤：** 梵蒂岡封論現場代表 Anthropic 發言；可解釋性研究是其安全論述的根基
 **首次出現：** 2026-05-26
-**最後更新：** 2026-12-19
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-10-10
 
 > **拉比轉述：匿名與會者羨慕他「機器無意識」的篤定**（2026-10-10）
@@ -46,7 +46,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 一篇追蹤報導（groundlevel-ai.com，經 Hacker News，2026-10-10）引述猶太教拉比 Mois Navon：他在 2026 年 4 月 Anthropic 「Wisdom Traditions」閉門會議上表明不相信 Claude 有意識，一名未具名 Anthropic 與會者私下回應「我真希望自己也有你的信念（I wish I had your faith）」——意指羨慕他確信機器沒有意識的篤定。該與會者身分未公開，報導未指認是否為本人或其他共同創辦人。詳見「爭議」。
 
-🔎 **查無官方**（標 2026-10-10｜查 Mois Navon、Wisdom Traditions｜複 2027-01-02）｜**匿名與會者回應是否出自 Olah**（2026-10-31 查證、2026-12-05、12-19 複查仍無官方載明（12-19 WebSearch 限 anthropic.com／claude.com 無 Navon 或該回應））：Anthropic 官方確認有與「wisdom traditions」的對話（[Widening the conversation on frontier AI](https://www.anthropic.com/news/widening-conversation-ai)，2026-05-19），但該文未提 4 月會議、與會者發言或 Olah；anthropic.com 未載此回應。僅見匿名與會者經 Navon 轉述（groundlevel-ai.com 及轉載該事的多家媒體），措辭為「I wish I had your faith」（信念，非「信心」），與會者身分未公開，**不得視為 Olah 本人說法**。
+🔎 **查無官方**（標 2026-10-10｜查 Mois Navon、Wisdom Traditions｜複 2027-01-16）｜**匿名與會者回應是否出自 Olah**（2026-10-31 查證、2026-12-05、12-19、2027-01-02 複查仍無官方載明（12-19 WebSearch 限 anthropic.com／claude.com 無 Navon 或該回應））：Anthropic 官方確認有與「wisdom traditions」的對話（[Widening the conversation on frontier AI](https://www.anthropic.com/news/widening-conversation-ai)，2026-05-19），但該文未提 4 月會議、與會者發言或 Olah；anthropic.com 未載此回應。僅見匿名與會者經 Navon 轉述（groundlevel-ai.com 及轉載該事的多家媒體），措辭為「I wish I had your faith」（信念，非「信心」），與會者身分未公開，**不得視為 Olah 本人說法**。
 
 2026-10-09，WSJ 側寫一位「較少露面」的 Anthropic 共同創辦人，稱其近期試圖修補外界對公司「覺醒（woke）」形象的觀感；標題稱「另一位」共同創辦人，所指何人未能確認，Chris Olah 僅列為候選對象之一，另見 [[entities/jack-clark]]、[[entities/tom-brown]]。懸置標記見歷史記錄 2026-10-09 條（🔎 查無官方，已掃日報至 2026-11-13 無後續）。
 
@@ -99,7 +99,7 @@ Olah 是 Anthropic 共同創辦人之一，也是 AI 可解釋性（interpretabi
 ## 歷史記錄
 
 - 2026-10-10：追蹤報導引述拉比 Mois Navon 轉述，Anthropic 4 月「Wisdom Traditions」閉門會議上一名未具名與會者私下坦言羨慕其「機器無意識」的篤定（來源：groundlevel-ai.com，經 Hacker News）
-- 2026-10-09：🔎 **查無官方**（標 2026-10-09｜查 woke、另一位共同創辦人｜複 2027-01-02）｜**WSJ：匿名共同創辦人修補「覺醒」形象**：官方 2026-12-19 複查仍無載明；**未具名者不得視為三人中任何一位**
+- 2026-10-09：🔎 **查無官方**（標 2026-10-09｜查 woke、另一位共同創辦人｜複 2027-01-16）｜**WSJ：匿名共同創辦人修補「覺醒」形象**：官方 2027-01-02 複查仍無載明；**未具名者不得視為三人中任何一位**
   - WSJ 付費牆內未能查證所指何人，未具名，不得視為本人；另見 [[entities/jack-clark]]、[[entities/tom-brown]]（WSJ，10-09）
 - 2026-10-09 補註：WSJ 原文標題〈The Other Anthropic Founder Trying to Fix the Company's 'Woke' Reputation〉，jack-clark、tom-brown 兩頁的同則條目指回本條
 - 2026-10-02：Telegraph 報導點名 Olah 為遊說教廷主張 AI 可能有意識的 Anthropic 共同創辦人，教宗封論最終駁斥該主張；NYT 轉述稱 Olah 曾表示 AI 模型可能有意識、會受苦（來源：Telegraph、NYT 轉述）

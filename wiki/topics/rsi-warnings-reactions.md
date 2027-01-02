@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/recursive-self-improvement]]
 **開始日期：** 2026-07-13
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-22
 
 > **最新動態**（2026-12-22）
@@ -114,7 +114,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **2026-12-14，CBS《60 Minutes》：Amodei 專訪全文稱「不知道模型怎麼運作」、滅絕風險「遠低於 10%」、現役模型皆可安全發布**：BBC／Bloomberg／Forbes 同日跟進，均僅標題層級轉述；風險估計的具體依據未見報導，詳見「## 技術彙整」
 - **2026-12-16，Axios：Amodei 稱失控 AI 最快 2027 年可能接管網際網路**：延續 09-12～13「AI swarm」6–12 個月時間窗警告，首見具體到 2027 年的時間點；單一來源，僅標題可用，詳見「## 技術彙整」
 
-- **2026-12-17，mrinank.substack.com（經 HN）：自稱曾任職 Anthropic 的部落客稱因訴訟被要求具結作證，公開稱公司不值得信任**：本頁「法律與匿名爆料」系列首見具名部落格（非匿名轉述）、自稱因具體訴訟具結作證的第一人稱說法，詳見「## 技術彙整」
+- **2026-12-17，mrinank.substack.com（經 HN）：自稱曾任職 Anthropic 的部落客稱因訴訟被要求具結作證，公開稱公司不值得信任**：本頁「法律與匿名爆料」系列首見具名部落格（非匿名轉述）、自稱因具體訴訟具結作證的第一人稱說法，詳見「## 技術彙整」；後續：媒體稱作者是 Mrinank Sharma。
 
 - **同日，BBC：Jack Clark 稱奇點已自今年夏天啟動**：延續「領導人與政府」系列，首見 Clark 本人宣告奇點臨界點「已啟動」而非呼籲性警語，詳見「## 技術彙整」
 
@@ -153,7 +153,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：標題稱 Anthropic 希望放慢 AI 發展步調，但華爾街押注的是加速；具體市場數據、哪些投資人表態與對 Anthropic 估值的影響均未見報導
 - **與既有敘事的關係**：若屬實，性質上與本頁既有「批評與反彈」系列（Burry 稱減速呼籲「自利」、Vembu「監管俘獲」框架）同屬質疑 Anthropic 減速表態與其商業／市場行為是否一致，惟本則僅標題可用，是否真有具體投資人表態未見報導，暫不逕自合併入既有動機質疑系列；市場與估值面屬 [[topics/anthropic-business]] 範圍，本頁僅記反應本身的示警／批評性質
 - **可信度評估**：單一來源、僅標題可用、互動 0，訊號強度低
-- ❓ **待查證**（標 2026-12-19｜查 TechCrunch、pace AI development、Wall Street｜複 2027-01-02）｜**具體市場數據與投資人表態**：僅標題可用，報導所稱「華爾街押注加速」的具體依據（估值、資金流向、具名投資人發言）均未見報導
+- 🔎 **查無官方**（標 2026-12-19｜查 TechCrunch、pace AI development、Wall Street｜複 2027-01-16）｜**具體市場數據與投資人表態**：2027-01-02 查證：這是媒體的市場觀察，Anthropic 官方無對應說法；TechCrunch 原文本次未讀到。
+  - 媒體稱（[Crypto Briefing](https://cryptobriefing.com/analysts-anthropic-trillion-revenue-pacing-pledge/)，讀搜尋摘要）JPMorgan、Wells Fargo 分析師看多並預估兆美元營收；是否即 TechCrunch 的依據未確認。
 
 ### mrinank.substack.com（經 Hacker News）：自稱曾任職 Anthropic 的部落客稱因訴訟具結作證，公開稱公司不值得信任（2026-12-17 新增，134 分）
 
@@ -161,7 +162,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：作者自稱曾任職 Anthropic、現已離職，稱 11 月因一起對 Anthropic 提起的訴訟被要求具結作證；文中表示不認為 Anthropic 足夠值得信任、不應持有現在這麼大的力量，稱公司在誠信與行為上均有問題，並稱其正在打造的技術正危及地球上的生命
 - **與既有敘事的關係**：與本頁既有「離職示警」「法律與匿名爆料」兩系列性質相近（09-09 Coxon、11-24 Axios 匿名員工爆料、11-12 非營利組織提告），本則首見作者自稱因具體訴訟被要求具結作證、以第一人稱具名部落格發表（非匿名轉述），是否與 11-12 非營利組織提告或其他既有訴訟線為同一案，原文未附案號，未見報導
 - **可信度評估**：單篇部落格文章，作者身分、曾任職部門與確切離職時間均未見第三方驗證；HN 134 分顯示社群討論熱度不低，惟原料僅節錄，具結作證的訴訟全貌未見報導
-- ❓ **待查證**（標 2026-12-17｜查 mrinank.substack.com、sworn statement｜複 2026-12-31）｜**訴訟案號與作者身分**：原文未附具體訴訟案號，作者在 Anthropic 的曾任職務、確切離職時間與具結作證的訴訟全名均未見報導
+- 🔎 **查無官方**（標 2026-12-17｜查 mrinank.substack.com、sworn statement｜複 2027-01-16）｜**訴訟案號與作者身分**：2027-01-02 查證：Anthropic 官方未見回應該文的專頁；以下為媒體說法。
+  - 媒體稱（[NPR](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)，讀搜尋摘要）作者是機器學習研究員 Mrinank Sharma，2026 年離職。
+  - 同篇稱其聲明屬 RI、KY、NM、NH 四州檢察總長 12-16 提起的聯邦訴訟；Anthropic 否認訴狀主張。政府線見 [[topics/anthropic-government-policy#現在有哪幾條線在動]]。
+  - 另有媒體稱其曾主管 Anthropic 防護研究團隊（[OfficeChai](https://officechai.com/ai/anthropic-is-not-sufficiently-trustworthy-to-be-holding-the-power-it-does-former-anthropic-safeguards-research-lead-mrinank-sharma/)）；訴訟案號未確認。
 
 ### BBC（經 Hacker News）：Anthropic 共同創辦人 Jack Clark 稱奇點已自今年夏天啟動（2026-12-17 新增，10 分）
 
@@ -170,7 +174,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **佐證**：Clark 以近期 AI 協助的數學突破為佐證，包含上月傳出有數學家聲稱用 Claude 解開黎曼猜想（該聲稱本身未見官方或獨立證實）；他預期類似突破接下來會席捲更多科學領域
 - **與既有敘事的關係**：延續本頁既有「領導人與政府」系列（09-12～13 Amodei「AI swarm」6–12 個月時間窗呼籲、09-15 Jack Clark「緊急關閉開關」立法化提案、12-16 Axios 稱 Amodei 的 2027 年說法），本則首見 Clark 本人宣告「奇點已啟動」而非呼籲性警語；與 12-16 Amodei 的說法是否同一輪對外發言，報導未載
 - **可信度評估**：BBC 一手報導 Clark 公開發言，惟 HN 互動僅 10 分、原料僅摘要層級；黎曼猜想聲稱本身的真實性與具體數學突破細節均未見報導
-- ❓ **待查證**（標 2026-12-17｜查 [[entities/jack-clark]]、singularity｜複 2026-12-31）｜**黎曼猜想聲稱與「今夏啟動」的具體依據**：僅摘要層級，數學突破的具體內容、黎曼猜想聲稱是否經查證，以及與 Amodei 12-16 說法是否同場發言均未見報導
+- 🔎 **查無官方**（標 2026-12-17｜查 [[entities/jack-clark]]、singularity｜複 2027-01-16）｜**黎曼猜想聲稱與「今夏啟動」的具體依據**：2027-01-02 查 Anthropic 官方網站，未見 Clark 這番發言的官方稿或「今夏啟動」的依據。
+  - 媒體稱（[The Next Web](https://thenextweb.com/news/jack-clark-singularity-anthropic-regulatory-capture-amodei-biology)，讀搜尋摘要）發言在 12-15 倫敦活動，稱奇點「基本上今年夏天開始」。
+  - 黎曼猜想聲稱的驗證狀態見 [[topics/claude-research-results]]。
 
 ### Axios：Amodei 稱失控 AI 最快 2027 年可能接管網際網路（2026-12-16 新增，單一來源）
 
@@ -178,7 +184,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：標題稱 Anthropic CEO Dario Amodei 警告失控 AI 最快可能在 2027 年接管網際網路；具體依據、時間點推算方式與是否出自特定文章或訪談均未見報導
 - **與既有敘事的關係**：延續 09-12～13「AI swarm」6–12 個月內恐接管網路的警告，本次若屬實首見具體到「2027 年」；與 12-14 CBS 專訪是否同輪受訪的不同切角，報導未載；BBC 12-15 那則是 Jack Clark 的奇點發言（見上方）
 - **可信度評估**：單一來源、互動 0、原料無可讀內文，訊號強度低；具體論證與場合均未見報導
-- ❓ **待查證**（標 2026-12-16｜查 Axios、2027｜複 2026-12-30）｜**具體依據與發言場合**：僅標題可用，Amodei「2027 年」說法的推算依據、發言場合，以及與 09-12～13「6–12 個月」時間窗的關係均未見報導
+- 🔎 **查無官方**（標 2026-12-16｜查 Axios、2027｜複 2027-01-16）｜**具體依據與發言場合**：2027-01-02 查 Anthropic 官方與 Amodei 個人網站，未見「2027 年接管網際網路」的官方說法或推算依據。
+  - 媒體稱（Axios，[12-15](https://www.axios.com/2026/12/15/dario-amodei-anthropic-2027-ai-warning)，讀搜尋摘要）Amodei 在《60 Minutes》與 Time 年度人物報導中重申此警告。
+  - （推論）09 月文章的「6–12 個月」從當時起算即落在 2027 年。
 
 ### CBS《60 Minutes》：Amodei 專訪全文稱「不知道模型怎麼運作」、滅絕風險「遠低於 10%」、現役模型皆可安全發布（2026-12-14 新增）
 
@@ -187,7 +195,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **與既有敘事的關係**：延續本頁「領導人與政府」系列（09-12～13 Amodei 親自呼籲減速、11-30～12-02「速限」構想），首次同時給出滅絕風險量化估計與「現役模型皆可安全發布」的自我評估，基調較 06-04「煞車踏板」呼籲更偏安撫；與 [[topics/rsi-company-disclosures#目前結論]] 12-11 官方 Risk Report 口徑不同，不可互比
 - **可信度評估**：CBS 為一手專訪全文，BBC／Bloomberg／Forbes 為同日轉述，訊號強度高；惟轉述媒體均僅標題層級，「遠低於 10%」的具體估計方法與依據未見報導
 - **12-20 補充**：TechRadar 以「Amodei 否認一成 AI 滅絕人類機率」為題再提此說法（12-19 22:05 UTC，僅標題可用），未見新增內容，與既有 [[entities/evan-hubinger]] 09-09「十年內逾 10%」估計的對照關係未見報導
-- ❓ **待查證**（標 2026-12-14｜查 60 Minutes、extinction｜複 2026-12-28）｜**風險估計的具體依據**：Amodei 稱滅絕風險「遠低於 10%」，具體估計方法、依據與是否有對應書面報告均未見報導，BBC／Bloomberg／Forbes 均僅標題層級轉述
+- 🔎 **查無官方**（標 2026-12-14｜查 60 Minutes、extinction｜複 2027-01-16）｜**風險估計的具體依據**：2027-01-02 查 Anthropic 官方與 Amodei 個人網站，未見「遠低於 10%」的估計方法或書面依據；CBS 逐字稿原頁本次打不開。
 
 ### TechCrunch：多名 OpenAI、Anthropic 離職安全員工轉向國會議員遊說約束前東家（2026-12-12 新增）
 
@@ -490,7 +498,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[新增，僅標題] TechCrunch：報導稱 Anthropic 想放慢 AI 發展步調，華爾街押注加速**：具體市場數據與投資人表態未見報導，詳見「## 技術彙整」
 
 #### 2026-12-17
-- **[新增，134 分] mrinank.substack.com（經 HN）：自稱曾任職 Anthropic 的部落客稱因訴訟具結作證，公開稱公司不值得信任**：本頁「法律與匿名爆料」系列首見具名部落格第一人稱說法，詳見「## 技術彙整」
+- **[新增，134 分] mrinank.substack.com（經 HN）：自稱曾任職 Anthropic 的部落客稱因訴訟具結作證，公開稱公司不值得信任**：本頁「法律與匿名爆料」系列首見具名部落格第一人稱說法，詳見「## 技術彙整」；後續：媒體稱作者是 Mrinank Sharma。
 - **[新增，10 分] BBC：Jack Clark 稱奇點已自今年夏天啟動**：延續「領導人與政府」系列，詳見「## 技術彙整」
 
 #### 2026-12-16

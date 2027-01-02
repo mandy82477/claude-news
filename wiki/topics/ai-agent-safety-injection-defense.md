@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-13
-**最後更新：** 2026-12-30
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-30
 **蒐集邊界：** 針對提示注入定向補抓（每天最多 3 則），多數只拿得到標題；非英文來源與廠商自家公告多半會漏。
 %% 2026-12-12 自 [[topics/ai-agent-safety-prompt-injection]] 拆出：節點原文照搬，原檔技術彙整的 41 則移入本頁、另 4 則（2026-08 他家產品與教學，結論層未引用）直接進 [[topics/ai-agent-safety-archive#2026-08]]；2026-12 節那則 Startup Fortune 事件日為 11-30，歸回 2026-11。冷讀者考題：①「GitHub Copilot CLI 的提示注入，GitHub 認不認是漏洞？」②「防提示注入的做法裡，哪一種有實測數字？」 %%
@@ -63,7 +63,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 | 產品 | 怎麼中招 | 廠商怎麼說 | 最後動態 |
 |---|---|---|---|
-| Fender（AI 購物 agent） | 指令檔案被指含提示注入漏洞（具體手法未載） | 重寫該指令檔案（媒體稱，未見官方聲明） | 2026-12-19 |
+| Fender（AI 購物 agent） | agents.md 被指要求購物 agent 向官網買、跳過經銷商（媒體稱） | 改回預設文字（媒體稱，未見官方聲明） | 2026-12-19 |
 | ARTEX（AI 滲透測試 agent） | 被測網站在頁面藏指示，agent 照做並在 ARTEX 伺服器上執行指令 | 發安全公告，0.7.1 已修（0.7.0 以前受影響） | 2026-12-01 |
 | GitHub Copilot CLI | 網頁裡的加密指令，解密後讀走 `.env`；需開 autopilot | 驗證了發現，不列為漏洞（媒體轉述） | 2026-11-21 |
 | AWS agent／AgentCore | 單一提示或毒化工單竊取雲端憑證 | 稱屬預期行為（媒體轉述） | 2026-12-05 |
@@ -146,8 +146,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **可信度評估**：兩家媒體同日報導同一事件，互動 0，原料皆無可讀內文，具體技術細節全未見報導
 - **後續（12-21）**：OrcaRouter 稱此案 12 月 17 日有新進展，本站只拿到標題，變化內容未見。
 - **後續（12-25）**：OrcaRouter 發布〈Fender agents.md prompt injection: what is established〉，稱整理本案目前已確認的事實；本站僅標題可用，確認內容未見。
-  - ❓ **待查證**（標 2026-12-21｜查 OrcaRouter、agents.md｜複 2027-01-04｜訊 2026-12-25）｜**指控內容與 12-17 變化**：原料無可讀內文，Fender 案提示注入指控的具體內容、agents.md 角色與 12 月 17 日變化均未見報導；12-25 OrcaRouter 新文稱整理「已確認的事實」，本站僅標題可用，內容仍未見
-- ❓ **待查證**（標 2026-12-19｜查 Fender、shopper instructions｜複 2027-01-02）｜**具體注入手法與是否已被利用**：僅標題可用，指控的提示注入具體發生方式、是否已造成實際損害、重寫後的指令檔案內容均未見報導
+  - 🔎 **查無官方**（標 2026-12-21｜查 OrcaRouter、agents.md｜複 2027-01-16｜訊 2026-12-25）｜**指控內容與 12-17 變化**：2027-01-02 查無 Fender 就指控的聲明；OrcaRouter 原文打不開。媒體稱的指控內容與檔案改回見下一條。
+- 🔎 **查無官方**（標 2026-12-19｜查 Fender、shopper instructions｜複 2027-01-16）｜**具體注入手法與是否已被利用**：2027-01-02 查證：未見 Fender 就指控發表聲明；[現行 agents.md](https://www.fender.com/agents.md) 的搜尋摘錄列 agent 表明身分、下單須買家同意等規則，未見導購條款。
+  - 媒體稱（[Engadget](https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/) 等，讀搜尋摘要）12-17 Rhett Shull 指控檔內以購物者口吻要 agent 向官網買、跳過經銷商。
+  - 同批報導稱檔案其後改回 Shopify 預設文字；沒有證據顯示任何 agent 照做。
 
 #### Endor Labs（Topic Watch）：ARTEX AI pentest agent 的提示注入漏洞可升級至遠端程式碼執行（GHSA-9fqx-7xv3-gj58，2026-12-01 新增，跨類別，非 Claude 專屬）
 

@@ -53,14 +53,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **能力**：11-30 官方稱破解 PQC 標準 ML-KEM／ML-DSA 的量子演算法，CIRG 確認屬實；12-05 Anthropic 與 OpenAI 聯合聲明證實 OpenAI 也獨立發現同類弱點，已報美國政府；12-03 另發表無 bug oracle 方法論，見 [[topics/ai-agent-safety-cyber#2026-12|技術彙整]]。
   - 12-14 Axios 報導 NSA 的協調工作拖延 Anthropic 與 OpenAI 上月的加密警告最多七週才對外公布，僅標題可用。
   - The Hacker News（12-22）稱 Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力，僅標題可用，具體模型名稱與能力提升幅度未載。
-- **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。官方「通報惡意活動」的承諾兌現到哪，見 [[topics/anthropic-commitments#追蹤中]]。
+- **濫用，誰承認的**：官方封號／阻斷的是 09-14 ShinyHunters、12-16 俄羅斯招募操作（三家聯合公布，Claude 被用於後勤開發）；CrowdStrike 南韓銀行案等其餘第三方說法未經官方證實。官方「通報惡意活動」的承諾兌現到哪，見 [[topics/anthropic-commitments#追蹤中]]。
   - 俄羅斯那起是 Anthropic 與 OpenAI、Meta 首度聯合公布細節：三家 2026 年內各自在自家服務上偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動（官方一手）。
 - **官方承認過的在野濫用（清單）**：09-14 ShinyHunters 封號、09-11 攔截生物武器意圖（[[topics/anthropic-government-policy#時序]]）、10-15 選舉封鎖、10-26 agent 繞付費牆（[[topics/ai-agent-safety-product-vulns#目前結論]]）、12-16 俄羅斯招募操作。
 - **企業端整合**：11-09 IBM Concert、Cisco AI Defense 宣布計畫導入 Mythos 做資安推理與紅隊測試，僅宣布階段；合作面見 [[topics/anthropic-partnerships-compute#哪個合作會改到你用的 Claude]]。
-  - 12-18 Anthropic 為 Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶；Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多三天；均僅標題層級。
+  - 12-18 Anthropic 為 Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的公司經核准後提供給自己的客戶；Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多三天；兩事細節見技術彙整。
 - **官方政策表態**：12-21 發布更新版 Claude Constitution，Business Insider 稱列「七誡」、Al Jazeera 稱目的為遏制 AI 濫用；憲法全文未讀，詳見技術彙整。
   - 12-28 Anthropic 工程師 Michael Graczyk 公開主張特定情境下應允許 Claude 致命，貼文隨後遭本人刪除；憲法原文已含「不得殺害或剝奪大部分人類的權力」一條，與 12-21 條目同屬一份憲法，詳見技術彙整。
-  - 12-17 Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽階段。
+  - 12-17 Anthropic 與 Arm、HHMI Janelia 合作一年後，宣布擴大 Model Hardware Standard 適用範圍至感測器、機器人等實體裝置，規範 AI agent 安全操作；官方一手＋HN 10 分、2 個來源，仍屬研究預覽、官方預告開源。
   - 12-31 CEO Dario Amodei 宣示新年度將資安列最優先；留言猜測呼應 Google AI 模型權重疑遭竊事件，具體措施未載，僅一句宣示（HN 10 分）。
 - **Glasswing**：啟動與擴張時間表見 [[entities/mythos#Project Glasswing]]；第三方計數（VulnCheck，11-10）為可歸因 Anthropic 的 CVE 442 筆、僅 2 筆在野利用，Anthropic 回報的 37,966 筆發現中 19.4% 已公開、217 筆標已修復。
 - **禁用途、防守方放行與誤擋**：12-09 起使用政策禁止研發突破主流加密的新方法；資安、生命科學工作可申請放行計畫，申請過了仍被擋的回報自 08-12 起未解。逐類寫法與申請表見 [[topics/claude-research-use-restrictions]]。
@@ -97,10 +97,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 12-28 | 摩擦 | Michael Graczyk（Anthropic 工程師）公開主張特定情境下應允許 Claude 致命，貼文遭本人刪除；憲法明文禁止殺害或剝奪大部分人類權力 | HN（兩串共 665 分，4 個來源）＋Kotaku／ZeroHedge；個人言論非官方立場，憲法條文為官方一手 |
 | 12-22 | 能力 | The Hacker News：Anthropic 與 OpenAI 近期推出的新一代模型都具備更強攻擊性資安能力 | 單一來源，僅標題層級；具體模型名稱與能力提升幅度未載 |
 | 12-21 | 防護 | Anthropic Blog／Business Insider／Al Jazeera：發布更新版 Claude Constitution，Business Insider 稱列「七誡」 | 官方一手＋3 來源（HN 35 分）；憲法全文與「七誡」對應條文均未見報導 |
-| 12-18 | 防護 | Anthropic：Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 官方一手（changelog），僅標題層級；beta 條件、涵蓋範圍均未載 |
-| 12-18 | 防護 | CryptoSlate：Amazon 稱用 Claude 驗證後量子加密（PQC）程式碼，每輪建置最多僅需三天 | 單一來源，僅標題可用；驗證範圍、方法與「三天」計算基準均未載 |
-| 12-17 | 防護 | Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard（MHS）適用範圍至感測器、機器人等實體裝置，規範 agent 安全操作實體裝置 | 官方一手（Anthropic Blog）＋HN（2 個來源，10 分），僅標題可用，研究預覽階段 |
-| 12-16 | 濫用 | Anthropic／OpenAI／Meta 聯合公布：各自在自家服務偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動 | 官方一手（三家）＋HN／Anthropic Blog（2 個來源，45 分）|
+| 12-18 | 防護 | Anthropic：Enterprise Frontier Safeguards（EFS）新增零資料保留（ZDR）beta，供建在 Claude 上的產品轉給其客戶 | 官方一手（changelog＋文件）；提供方須經核准，客戶須符合資格 |
+| 12-18 | 防護 | CryptoSlate：Amazon 稱用 Claude 驗證後量子加密（PQC）程式碼，每輪建置最多僅需三天 | Amazon Science 稱 11 個二進位檔各最多三天（讀搜尋摘錄） |
+| 12-17 | 防護 | Anthropic／Arm／HHMI Janelia：擴大 Model Hardware Standard（MHS）適用範圍至感測器、機器人等實體裝置，規範 agent 安全操作實體裝置 | 官方一手（Anthropic Blog）＋HN（2 個來源，10 分），研究預覽階段 |
+| 12-16 | 濫用 | Anthropic／OpenAI／Meta 聯合公布：各自在自家服務偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動；Claude 被用於後勤開發 | 官方一手（三家）＋HN／Anthropic Blog（2 個來源，45 分）|
 | 12-14 | 摩擦 | Axios：NSA 協調工作拖延 Anthropic、OpenAI 上月的加密研究警告最多七週才對外公布 | 單一來源，僅標題可用；拖延期間細節與 NSA 具體要求均未載 |
 | 12-10 | 防護 | Help Net Security：第三方新創 Hirundo 發布 ActivationGuard，偵測開源模型的 prompt injection 與資安濫用 | 探針讀模型內部活化值；三款開源模型，不含 Claude |
 | 12-09 | 防護 | Anthropic 更新 Usage Policy：禁止研發突破主流加密演算法或解其數學基礎的新方法，防護已上線 Opus 5.5／Fable 5.2／Mythos 5.2 | 官方一手（changelog）＋The Guardian（引述共同創辦人 Sam McCandlish）；BBC／Reuters／CNBC／NBC／Washington Post 等十餘家媒體同日跟進，多為標題層級 |
@@ -183,7 +183,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：建在 Claude 上的公司，現在可以透過 Enterprise Frontier Safeguards（EFS）讓符合資格的客戶取用零資料保留（ZDR），今天起開放 beta；官方稱客戶可在你的產品裡用上最強模型並享 ZDR
 - **與既有敘事的關係**：EFS 本身（09-01 發布）已結合零資料保留與濫用偵測、11-23 開放企業內部 beta（見「## 防守方能申請什麼」表與 12-12 官方查證）；本則新增的是把 ZDR 這項保障**下放一層**，讓用 Claude 建產品的公司可以轉給自己的終端客戶，是否為全新機制或既有 beta 的功能擴充未見報導說明
 - **可信度評估**：官方一手 changelog，可信度高；原料止於標題與導言，ZDR beta 的資格條件、計價與是否需另外申請均未見報導
-- ❓ **待查證**（標 2026-12-18｜查 enterprise-frontier-safeguards-for-platforms-beta、zero data retention｜複 2027-01-01）｜**ZDR beta 的資格條件與是否為 EFS 既有功能的擴充**：僅標題與導言層級，具體資格門檻、計價與和 11-23 既有 EFS beta 的關係均未見報導
+- **後續（2027-01-02 查證）｜性質**：這是 EFS 的延伸：11-23 開放企業自用 beta，12-17 起經核准的公司可把 EFS 提供給自己的客戶（[release notes](https://platform.claude.com/docs/en/release-notes/overview)、[changelog](https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta)）。
+- **後續｜資格**：公司須先獲 Anthropic 核准；客戶須與該公司有直接合約，並在官方資格名單上或符合書面核准的條件（[官方文件](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard)，2027-01-02 查證）。
+- **後續｜計價**：EFS 本身不收費，資料存客戶自管雲端時儲存費另付雲端商（[09-01 公告](https://www.anthropic.com/news/enterprise-frontier-safeguards)）；轉供方案頁面未另列價格。
 
 #### Google News／CryptoSlate：Amazon 稱用 Claude 驗證後量子加密程式碼，每輪建置最多僅需三天（2026-12-18 新增）
 
@@ -191,7 +193,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張（僅標題可用）**：報導稱 Amazon 表示用 Claude 驗證後量子加密（PQC）程式碼，每輪建置最多只需三天；具體驗證範圍、涵蓋哪些 PQC 演算法與「三天」的計算基準均未見報導
 - **性質判斷**：屬第三方將 Claude 用於 PQC 遷移驗證工作的實務案例，延續 12-03 八家公司聯合呼籲加速轉向 NIST PQC 標準、12-05 Anthropic／OpenAI 聯合聲明遷移時程系列（見「### 加密弱點事件時間軸」），本則首見具體企業應用案例；已列入「## 模型網攻能力與防護」表 12-18 列（面向：防護）
 - **可信度評估**：單一來源，僅標題層級，Amazon 官方原文、驗證規模與方法均未見報導
-- ❓ **待查證**（標 2026-12-18｜查 CryptoSlate、post-quantum｜複 2027-01-01）｜**驗證規模與方法**：僅標題可用，Amazon 具體用 Claude 做什麼驗證工作、涵蓋哪些建置流程與「三天」的計算基準均未見報導
+- **後續（2027-01-02 查證）**：Amazon Science 稱用 Claude Opus 5.5 為 mlkem-native、mldsa-native 兩套後量子函式庫的 11 個完整二進位檔寫機器碼證明，每個最多三天；過去人工要一年以上（[Amazon Science](https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level)、[另一篇](https://www.amazon.science/blog/verifying-and-optimizing-post-quantum-cryptography-at-amazon)；本站讀到的是搜尋摘錄，非全文）。
 
 #### Anthropic Blog／Hacker News：Anthropic 與 Arm、HHMI Janelia 擴大 Model Hardware Standard，規範 AI agent 安全操作實體裝置（2026-12-17 新增）
 
@@ -199,7 +201,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：Anthropic 與 HHMI Janelia Research Campus、Arm 合作一年後，宣布把 Model Hardware Standard（MHS）——一套讓 AI agent 安全操作實體裝置的規格——擴大適用到更廣泛的設備，從感測器到機器人；Arm 身為共同開發者，協助打造標準中的連網功能，目前仍在研究預覽階段
 - **性質判斷**：答不出母頁四問（非評測越界、非外部內容注入或自我擴散、非 Claude 產品本身漏洞或帳密被盜用、非模型網攻能力或防守方放行）——是官方針對 AI agent 操作實體裝置安全性的政策表態，非資安攻防，歸「官方非資安的安全政策表態」；已列入上方「## 模型網攻能力與防護」表 12-17 列（面向：防護）
 - **可信度評估**：官方一手（Anthropic Blog）＋Hacker News 同日轉載，2 個來源；互動僅 10 分，原料僅標題與摘要層級，具體規格條文與研究預覽涵蓋範圍均未見報導
-- ❓ **待查證**（標 2026-12-17｜查 Model Hardware Standard、Janelia｜複 2026-12-31）｜**規格條文與研究預覽範圍**：僅標題與摘要層級，MHS 的具體技術規格、研究預覽涵蓋哪些設備類型與是否有時程表均未見報導
+- **後續（2027-01-02 查證）**：官方〈[Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)〉（12-16）稱 MHS 以單一介面控制不同裝置、逐裝置設安全上限，Arm 協助擴到整批裝置聯網與低功耗晶片。
+- **範圍與時程**：仍是研究預覽；點名 Infineon、NXP、Universal Robots、AWS、Oracle 在整合或探索；預告與 Arm、Janelia 開源，未給日期；文中無完整裝置清單與規格條文。
 
 #### Anthropic Blog／Hacker News／Google News：三家聯合公布阻斷誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動（2026-12-16 新增）
 
@@ -207,7 +210,10 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **核心主張**：Anthropic、OpenAI、Meta 2026 年內各自在自家服務上偵測並阻斷一起企圖欺騙外國人、要他們協助俄羅斯對烏克蘭戰事的招募行動；三家首次聯合公布細節，目的是幫助其他平台辨識類似手法、讓政府與公民社會更清楚這類行動如何運作
 - **與既有敘事的關係**：延續本頁既有官方威脅情報報告揭露系列（09-11 伊朗／俄羅斯／葉門案例），本次首見三家 AI 公司就同一起招募行動聯合發聲，而非 Anthropic 單方揭露；已列入上方「## 模型網攻能力與防護」表 12-16 列（面向：濫用）
 - **可信度評估**：官方一手（三家聯合）＋Hacker News 45 分同日跟進，訊號強度中等；惟具體招募手法、受影響規模與各公司各自偵測到的案例細節僅讀日報摘要層級，未見原文全文
-- ❓ **待查證**（標 2026-12-16｜查 disrupting-deceptive-recruitment-russia、Russia recruitment｜複 2026-12-30）｜**具體招募手法與規模**：僅讀日報摘要層級，三家公司各自偵測到的案例數、招募手法細節與是否已有政府或平台後續因應均未見報導全文
+- **後續（2027-01-02 查證，[官方全文](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)）｜規模**：行動代號 GTG-23003，Anthropic 找到至少 12 個相關帳號；2026-09 約 190 人進入招募流程，至少 61 人辦簽證、至少 15 人抵俄、1 人記錄入伍。
+- **手法**：在至少 9 國投放臉書與 IG 廣告，謊稱非戰鬥職缺；聊天機器人收護照資料後轉真人；誘導安裝可追蹤定位、讀訊息、錄音的 app。
+- **Claude 的角色與處置**：操作者用 Claude 做 CRM、app、薪資表等後勤，偽造銀行對帳單等請求遭拒；Anthropic 封號並與平台、當局分享指標，Meta 移除相關網路。
+- **政府關聯**：紀錄顯示該公司與俄軍事委員會、FSB 邊防單位往來頻繁；報告未發現俄政府指揮或資助的證據。
 
 #### Axios：NSA 協調工作拖延 Anthropic 與 OpenAI 的加密研究警告最多七週（2026-12-14 新增）
 
@@ -302,6 +308,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 🔎 **查無官方**（標 2026-11-30｜查 lattice cryptography、ML-KEM｜複 2027-01-16）｜**正式論文與 CIRG 完整技術評估**：12-19 查官方兩份聯合聲明，均未載 CIRG 評估與 NIST 修訂時程
   - [12-02 後量子聯合聲明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)未點名 ML-KEM／ML-DSA，未引用論文
   - [12-05 Anthropic／OpenAI 聯合聲明](https://www.anthropic.com/news/joint-statement-cryptography)稱發現不影響 NIST 後量子標準，與 Anthropic 近期格密碼論文（連到 GitHub）無關，不公布方法
+  - **後續（2027-01-02）**：NIST 12-03 [聲明](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)稱對後量子標準仍有信心（搜尋摘要所見）；論文與 CIRG 完整評估不在該聲明內。
 
 #### Anthropic 官方部落格：協助找出存在 18 年的伺服器 UEFI 韌體漏洞（CVE-2026-97631，發生在 Secure Boot 檢查之前）（2026-11-30 新增）
 
@@ -736,11 +743,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **[📋 新增，單一來源，僅標題] The Hacker News：Anthropic 與 OpenAI 新一代模型都具備更強攻擊性資安能力**：未指名具體模型與提升幅度，詳見「## 技術彙整」
 
 #### 2026-12-16
-- **[🟡 新增，官方一手（三家）＋HN] Anthropic／OpenAI／Meta 聯合公布：各自偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動**：首度三家聯合公布細節，具體手法與規模僅摘要層級可用，詳見「## 技術彙整」
+- **[🟡 新增，官方一手（三家）＋HN] Anthropic／OpenAI／Meta 聯合公布：各自偵測並阻斷同一起誘騙外國人協助俄羅斯對烏克蘭戰事的招募行動**：首度三家聯合公布細節，具體手法與規模僅摘要層級可用，詳見「## 技術彙整」；**後續（2027-01-02）**：全文已讀，Claude 被用於後勤開發，規模見技術彙整。
 
 #### 2026-12-15
-- **[📋 單一來源，僅標題] Cloud Wars：稱 Anthropic 在 MCP 之上建立治理標準，規範 agent 怎麼存取企業資料**：條文、發布狀態與適用範圍均未見報導
-  - ❓ **待查證**（標 2026-12-15｜查 Cloud Wars、Governing Agent Access｜複 2026-12-29）｜**標準具體條文與適用範圍**：僅標題可用，治理標準的具體規範內容、發布狀態與是否已有企業採用均未見報導
+- **[📋 單一來源，僅標題] Cloud Wars：稱 Anthropic 在 MCP 之上建立治理標準，規範 agent 怎麼存取企業資料**：條文、發布狀態與適用範圍均未見報導；**後續（2027-01-02）**：即 12-08 公布的 Workload Authorization Grant。
+  - **後續（2027-01-02 查證）**：該標準是 Workload Authorization Grant（[官方文章](https://claude.com/resources/articles/workload-authorization-grant)，12-08），建在 OAuth 上、以 IETF 草案提出，給每個 agent 專屬身分與權限。
+  - Claude Tag 公測、Managed Agents 私測；Datadog、PostHog 的 MCP 伺服器已支援，Okta 建置中。用法見 [[entities/managed-agents]]。
 
 #### 2026-12-14
 - **[📋 新增，單一來源，第三方說法] Axios：NSA 協調工作拖延 Anthropic 與 OpenAI 的加密研究警告最多七週**：為 12-09 政策公布補上揭露時程的幕後細節，拖延期間具體內容未載，詳見「## 技術彙整」

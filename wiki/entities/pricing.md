@@ -32,7 +32,7 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 **狀態：** active（持續調整中）
 **領域：** 💼 商業
 **首次出現：** 2026-04-25
-**最後更新：** 2027-01-01
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2027-01-01
 %% 拆頁評估 2026-11-02：已拆（第 24 波，`docs/page-audits/ledger.md` 裁決紀錄）。事故＋配額與速率＋灰色市場 → entities/pricing-incidents；定價與促銷＋成本案例 → entities/pricing-history；計費切割風波死案歸檔 entities/pricing-archive。母頁留方案、牌價、還沒確定、生效規則、通路與乘數、三路分流；正文上限 300 行，逾線時下一刀是 API 塊（一小時、模型 API 定價、通路與乘數連續三節，整塊切出）。 %%
 
@@ -185,8 +185,9 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 | 是否新增訂閱留存優惠應對競品追近 | 單一來源（Startup Fortune，2026-10-15）稱官方「現在付費留住訂閱者」，具體機制、金額與適用方案均未見，僅標題可用 | 官方公告或第二來源佐證 |
 | 拒答計費的類別清單 | 官方已載現行三類，但稱可能隨誤判率調整 | 下次官方文件改版 |
 | Claude Code Code Review GA 附帶 $50,000 美元點數方案 | 媒體稱 Code Review 2026-10-15 轉 GA 附帶 $50,000 點數方案；2026-10-16 查證官方 code-review／code-review-costs 頁僅載計費機制，均未提及此點數方案 | 官方點數方案細節公告 |
-| Claude Auto（模型路由器）讀前 2,000 字元自動選 Haiku／Sonnet／Opus 5.5 是否省錢 | ❓ **待查證**（標 2026-12-16｜查 Claude Auto、model router｜訊 2026-12-18）｜官方已公告 Enterprise beta，省錢幅度未見官方數字 | 官方公布節省幅度，或第二來源實測 |
-| IPO 相關成本是否會以非調漲牌價的方式轉嫁到帳單 | ❓ **待查證**（標 2026-12-16｜查 TheStreet、Claude bill）｜單一來源（TheStreet，僅標題可用）稱 Anthropic 的 IPO 可能墊高 Claude 帳單但不透過調漲牌價，機制未載 | 完整報導或官方說明具體機制 |
+| IPO 相關成本是否會以非調漲牌價的方式轉嫁到帳單 | 🔎 **查無官方**（標 2026-12-16｜查 TheStreet、Claude bill｜複 2027-02-02）｜官方未提此事 | 官方公告牌價以外的計費變動 |
+
+**IPO 與帳單**：[TheStreet](https://www.thestreet.com/investing/anthropics-ipo-could-raise-your-claude-bill-without-a-price-hike) 稱每 token 單價下降時總帳單未必同步下降，長任務與 token 計法是來源（媒體評論，僅見搜尋摘要）；2027-01-02 搜尋官方域未見相關說法。
 
 **Code Review 實際怎麼計費**：官方費用頁只給估算與封頂方法、沒有單次價格，整理見 [[topics/enterprise-cost-management#LLM code review 一次多少錢：官方給的是估法，不是單價]]。
 
@@ -200,6 +201,9 @@ Claude 現在怎麼收你的錢，以及最近哪幾件事改變了這個答案�
 
 ### 訂閱額度與上限
 
+- **Enterprise 的 Auto 模型路由（beta）官方不主打省錢**：官方稱整體費用約打平、因組織而異；原本預設小模型的組織略增（[發布文](https://claude.com/resources/articles/auto-model-router)，2027-01-02 查證）
+  - **選型與範圍**：在 Opus、Sonnet、Haiku 間挑、一律用各家族最新版、清單不可設定；不含 Claude Code；零資料保留、HIPAA 設定、自管金鑰組織不提供（同下方說明中心，2027-01-02 查證）
+  - **計費與讀取範圍**：按所選模型標準價、路由不另收費；最多讀首則訊息 2,000 字元加附件類型（[說明中心](https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta)，2027-01-02 查證）
 - **✅ 2026-12-23 官方文件 diff｜部分 Team 方案新增團隊共用的每日／每週總量上限**：團隊總量用完，開著 usage credits 的團隊改扣額度，否則要等額度重置——即使成員個人額度還有剩；哪些 Team 方案適用未載（[How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)，diff，2026-12-23）
 - **✅ 2026-12-22 官方文件 diff｜「Holiday 2026 usage promotion」正式寫入說明中心**：兩份官方文件同日新增同名段落，確認 2x 用量＋一次免費配額重置促銷已生效、非謠傳；完整規則見 [[entities/pricing-history#定價與促銷（模型定價、方案設計）]]（diff，2026-12-22）
   - ❓ **待查證**（標 2026-12-22｜查 Holiday 2026 usage promotion、促銷但書）｜**促銷但書內容**：僅見段落標題，Notebookcheck 標題稱「有但書」，具體條件未見

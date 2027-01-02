@@ -31,7 +31,7 @@ Anthropic 跟誰簽了合作、算力和資金從哪來、跟三大雲各是什�
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-31
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-31
 
 > **最新動態**（2026-12-31）
@@ -64,7 +64,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 | 雪梨 IC3 SuperWest（Macquarie Technology，媒體稱） | 約 $19 億美元、15 年（12-15） | 已簽（ASX 申報，媒體稱） | 2026-12-19 查證；非 Western Downs 同案。觸發點：官方是否確認 |
 | 發電業者（未具名，燃氣機組） | 約 $34 億，供應 AI 資料中心燃氣發電，期限未見（11-08） | 已簽（FT 報導，Reuters／Bloomberg 同日轉述） | 目前無可見後果。下一個觸發點：機組上線時程、供電方身分 |
 | Nscale（第二筆） | 約 $450 億（媒體稱，10-20），條款與年期未見 | 磋商中轉縮減：Nscale 傳因融資卡關於 12-09 啟動「managed ramp-down」（Yahoo Finance／Bloomberg／WSJ，12-10）；FT稱同案工地曾部分結構坍塌，規模未附（Reuters，12-21） | 目前無可見後果。下一個觸發點：是否簽約、撤回或恢復建置 |
-| Nscale（第一筆） | 合計最多約 $446 億（S-1/A，08-25 簽）；460 MW（媒體稱）；Nscale 全部客戶合約共 1,030 億，含 Microsoft | 已簽 | 目前無可見後果；第二筆金額同為 $450 億，與此筆獨立 |
+| Nscale（第一筆） | 合計最多約 $446 億（S-1/A，08-25 簽）；460 MW（媒體稱）；全部合約 1,030 億，其中 Microsoft 最多約 $438 億（S-1） | 已簽 | 目前無可見後果；第二筆金額同為 $450 億，與此筆獨立 |
 | Blackstone | 晶片融資，兩位數殖利率；併入銀行團 $630 億 Broadcom 晶片融資方案（10-26 更新），殖利率仍未見 | 規模與結構已獲官方新聞稿證實（10-26），殖利率條款仍僅媒體稱（12-05 查） | 目前無可見後果。下一個觸發點：利率與條款公開 |
 | EverWind（加拿大新斯科舍省） | 資料中心供電給 Claude；規模、金額、時程未見（10-16） | 計畫報導，簽署未載 | 目前無可見後果。下一個觸發點：規模與上線時程 |
 | Samsung Foundry | 代工 Anthropic 設計 AI ASIC，2 奈米；金額、產能未見（10-07） | 較 07 月洽談階段具體化，簽約未載 | 目前無可見後果（未見 Claude 改在該晶片上服務的時程） |
@@ -75,7 +75,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 | Nvidia（經 Lambda） | Lambda 簽 $350 億雲端運算合約；Hut 8 同額案推論為同一筆（09-01） | 已簽；招股書載「可終止、公司無意終止」（見 [[topics/market-signals-compute]]） | 目前無可見後果；循環融資質疑屬評論 |
 | Volta | 六年 $100 億，算力在挪威 Tydal（08-04） | 已簽 | 目前無可見後果 |
 | Riot Platforms | $90 億 20 年雲端運算協議（08-11） | 已簽 | 目前無可見後果 |
-| TeraWulf | $190 億 20 年肯塔基州園區租約（07-06）；Google 信用擔保支應該計畫，Google 付終止費可取得出租方 Raylan Data LLC 的股權（非上市的 TeraWulf Inc.；TeraWulf 8-K，11-04） | 已簽；新增 Google 信用擔保（含違約股權條款） | 目前無可見後果。下一個觸發點：擔保金額揭露 |
+| TeraWulf | $190 億 20 年肯塔基州園區租約（07-06）；Google 信用擔保支應該計畫，Google 付終止費可取得出租方 Raylan Data LLC 的股權（非上市的 TeraWulf Inc.；TeraWulf 8-K，11-04） | 已簽；新增 Google 信用擔保（含違約股權條款）；12-14 傳出的利息補貼對象是本案債券、不是 Nscale（2027-01-02 查實） | 目前無可見後果。下一個觸發點：擔保金額與補貼規模揭露 |
 | AMD | 投資最高 $50 億並簽晶片協議；供應規模、股權比例未見（07-22） | 已簽 | 已見後果：Claude Mythos 3 天內幾乎全自主完成 AMD MI355X 核心運算 kernel 移植（11-17，Anthropic 向 IPO 投資人揭露）；對外計費與可用性細節未見 |
 | AWS | S-1 揭露承諾 $1,100 億（多家引 S-1，10-26）；先前報導逾 $1,000 億（09-06） | 已承諾 | 通路有價格後果：Bedrock 無 50% Batch 折扣，見 [[entities/pricing#通路：誰定價、怎麼開票]] |
 | Google | 直接投資最高 $400 億（04-24）；近 $2,000 億融資機制，結構未見（推論，08-04） | 投資已宣布，融資機制結構未見 | 融資無可見後果；Vertex AI 費率由 Google 自訂，見 [[entities/google-investment]] |
@@ -112,7 +112,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 | HubSpot | CRM 工作流裡用 Claude 或 ChatGPT 執行任務不另外加收費用（PPC Land，細節未附） | 其他 HubSpot 功能計費規則不變 | 2026-11-19 |
 | GSA（美國聯邦總務署，OneGov） | Claude Enterprise／Claude for Government／API 折扣提升至 40%，首度涵蓋全部採購管道（含日後透過雲端供應商採購），並延伸至州、地方、部落與屬地政府 | 非政府機構採購不適用 | 2026-10-27 |
 | Amazon Bedrock | 走 Bedrock 拿不到 50% Batch 折扣；compaction／context editing／task budgets 都不可用；首爾／新加坡新增境內推論；新增 structured outputs 支援 | 第一方 API 與訂閱席次不受影響 | 2026-10-20 |
-| Intuit（QuickBooks） | 在 Claude 內用 QuickBooks 記帳外掛（TradingView、Investing.com、Unite.AI、Yahoo Finance 多家報導，無官方原文；開放對象與上線時程未載） | 方案門檻與是否加價未載 | 2026-12-08 |
+| Intuit（QuickBooks） | 在 Claude 內用 QuickBooks 記帳：新 plugin 取代舊版 connector，舊版 2027-01 停用（[官方](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)） | 方案門檻與是否加價未載 | 2026-12-11 |
 | Rivian | Rivian 車載 AI 助理將內建 Claude 與 Starbucks 點餐（Electric Vehicles，單一來源；整合方式與時程未載） | Claude 訂閱與 API 計費報導未提 | 2026-12-09 |
 | Microsoft（Foundry／Copilot） | 走 CCU 後付，折扣以「同一筆用量換算出較少 CCU」呈現；Copilot 內的 Claude 模型資料處理新增納入歐盟資料邊界（EU Data Boundary） | 費率仍是 Anthropic 標準價 | 2026-11-05 |
 
@@ -145,7 +145,8 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **Intuit（QuickBooks plugin）**（2026-12-08）：QuickBooks 記帳功能以外掛形式整合進 Claude，開放對象未見報導（Google News/TradingView）**訊 2026-12-11**：官方稱新 plugin 取代舊版 connector，舊版 2027-01 停用（[Claude Changelog](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)）
 - **Tecan**（2026-12-08）：Bloomberg 報導 Tecan 與 Anthropic 的合作案助其成為 AI 藥物研發題材熱門選股，合作細節未見報導；股價面判讀見 [[topics/market-signals]]
 - **AWS（Claude 地端部署）**（2026-12-01）：AWS 宣布 Anthropic Claude 首次支援地端（on-premises）部署，不再限定雲端；受資料落地或合規要求綁住、過去碰不到 Claude 的企業，這是新打開的選項，具體機型範圍與上線時程未見報導（Google News/Yahoo Tech）
-%% 候選升表：影響資料落地，「哪個合作會改到你用的 Claude」表已滿 6 列，留待主編於 /wiki-lint 5j 評估換列 %%
+%% 未列入〈哪個合作會改到你用的 Claude〉：表滿載，2027-01-02 %%
+%% 5j 評估：AWS 地端部署僅單一標題、範圍與時程未載，不換列也不併入 Amazon Bedrock 列；官方文件證實後併入該列 %%
 - **Cisco（Claude Cowork 安全防護）**（2026-12-01）：Cisco 宣布與 Anthropic 合作，用 Cisco AI Defense 替企業版 Claude Cowork 加一層防護；延續 11-09／11-11 IBM／Cisco 的 Mythos 5.2 導入與紅隊測試計畫，具體防護範疇與上線時程未見報導（Google News/Cisco Blogs）
 - **AWS（模型上線）**（2026-09-02）：Claude Fable 5.1 已在 AWS 平台可用，不改價（本輪自上表讓位）%% 未列入合作表：表滿載，2026-11-28；留表優先序＝影響價格 ＞ 功能可用性 ＞ 資料落地，本列僅影響可用性且最後動態最舊 %%
 - **Google Cloud／Vertex AI（Anthropic 代管 API 路線）**（2026-10-26）：新增走 GCP 帳單／帳戶權限的 Anthropic 代管 API 路線，處理器與功能選擇不同於標準 Vertex，費率仍由 Google 自訂（MIXED News／OpenTools，單一來源各一；自上表讓位，僅影響功能可用性）
@@ -354,7 +355,7 @@ Nscale、Akamai、SpaceX 等其餘算力來源見下表；2025 年雲端市集 4
 - **[戰略合作] The Des Moines Register：Pipe17 成為首家「Anthropic 已驗證」訂單管理系統（OMS），使 Claude 取得完整訂單脈絡**：詳見「其餘合作」清單，具體整合細節未見報導（Google News/The Des Moines Register）
 
 #### 2026-12-14
-- **[算力] Bloomberg：Anthropic 為資料中心相關債務提供罕見的利息成本補貼**：延續 12-10 Nscale 融資卡關報導，首度出現具體應對機制，補貼規模與涵蓋範圍未見報導，見 [[#算力與資金從哪來]] Nscale 列（Google News/Bloomberg.com）
+- **[算力] Bloomberg：Anthropic 為資料中心相關債務提供罕見的利息成本補貼**：當日僅標題；**後續（2027-01-02）**：對象是 TeraWulf 肯塔基 $52.5 億債券、非 Nscale（[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project)），見 [[#算力與資金從哪來]]（Google News/Bloomberg.com）
 - **[戰略合作] The Des Moines Register：工程軟體顧問公司 PROLIM 取得 Anthropic Select 夥伴資格**：詳見「其餘合作」清單，官方稱展現企業規模 Claude 導入，具體權益未見報導（Google News/The Des Moines Register）
 
 #### 2026-12-10

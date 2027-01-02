@@ -31,7 +31,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 **領域：** 💼 商業
 **上層：** [[topics/anthropic-business]]
 **開始日期：** 2026-05-28
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-24
 
 > **最新動態**（2026-12-24）
@@ -70,7 +70,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 | 最終發行價 | $83／股 | [Anthropic 官方公告](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)（11-18） |
 | 實發股數 | 980,000,000 股（公司自售 956,351,354、既有股東售 23,648,646） | Anthropic 官方公告（11-18） |
 | 超額配售行使 | 全額行使，追加 147,000,000 股 | [Anthropic 官方公告](https://www.anthropic.com/news/ipo-close)（11-20） |
-| 結算毛額 | 約 $935 億美元（扣承銷折扣與費用前），約 $916 億歸 Anthropic；淨額頁面未載 | Anthropic 官方公告（11-20） |
+| 結算毛額 | 約 $935 億美元（扣承銷折扣與費用前），約 $916 億歸 Anthropic；承銷折扣 $5.5 億（424B4，2027-01-02 查） | Anthropic 官方公告（11-20）、424B4 |
 | 同步私募 | AMD、Broadcom、Google、Micron、Microsoft、NVIDIA、TSMC Partners 以每股 $83 買 313,253,007 股 N 類，約 $260 億 | Anthropic 官方公告（11-20） |
 | 首日開盤／收盤 | 開盤 $111.50（漲約 34%）、盤中高 $114.99；收盤 $97.17（媒體一致稱，官方未發布；12-05 查） | Reuters／CBS News／Forbes（11-19 日報） |
 | 11-20 走勢 | ANT 當天跌 9%，只比發行價高幾美元；NBC 未載收盤價 | [NBC](https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394)（11-20） |
@@ -91,6 +91,7 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 - **單日漲 12%，收盤市值首度站上 2 兆美元（2026-12-18）**：CNBC 報導；當天收 $155.07（Yahoo Finance 日線，12-20 查）。上漲原因報導未載；同日 Barron's 標題稱 ANT 再度帶動 AI 類股上漲，Sandisk、Marvell 同步上漲，漲幅未載（[CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5)）
 - **19 億美元澳洲資料中心交易帶動股價上揚（2026-12-15）**：Decrypt 報導，漲幅未載；交易內容見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]（[Decrypt](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWpBWHZXWWR2ZXROaUx4czYzenY2VzdRZDRhOHl2QXpwQ1lvNkVhWExTNlA3amZIbmdfREVCOTRQOXl4VGhZWkp1TmI4d1lzTXp5SllwSVdkU0ZpT3pzYVRsRnlyUXJ0VTZTT3IyY1pGUFVWdzZLZzRuaDM2Njlpa0psak1KZFZYVFJ6WWZtdkVQUQ?oc=5)）
 - **鎖定期與 OpenAI 新模型壓力下先跌後回升，並出現買入評級（2026-12-14～15）**：Barron's、Yahoo Finance、Bloomberg 12-14 稱股價因內部鎖定期到期與 OpenAI 新模型下跌，同時迎來一波「買入」評級（法人恢復發布報告）；12-15 Yahoo Finance 稱解禁前回升。跌漲幅、評級家數與目標價均未載（12-14、12-15 日報）
+  - **後續（2027-01-02）**：媒體稱 12-14 盤中約跌 4%、12-15 收 $129.22 漲 4.9%；Wells Fargo、Jefferies、Citi 首評買入，目標價 $150／$165／$185；12-15 解禁上限 3.03 億股。
   - **與申報文件對不上**：修訂版 S-1 載的鎖定期上限是 180／365 天（見下方「上市後追蹤」）；報導所稱的「內部鎖定期」指哪一批股東未載；申報文件另有分批提前解禁條款，完整日期表未讀到。
 - **收 $116.20（2026-12-10）**：自 11-25 低點 $74 回升後的收盤價（官方投資人關係頁）
 - **Bloomberg 估算站穩發行價之上的漲勢規模已達約 $5,000 億；Yahoo Finance 稱股價正逼近歷史高點（2026-12-02）**：延續 12-01 站穩發行價之上的反轉走勢（[Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbk1QaEo0VXBRZENZQnJNVWhxS0VfSVd5amhVWTl2Qmp3ZkRlRXFEWEZQQ3ZGc0s4eHNsWE83UUtoR3d4WFA5ZmlaNG80UWdubFAzQTZMU2N4dFJpOS1DRnFpb3VneWNoY1RUTTZyeXo2U0tyZ0pWSU5FQ19JMnZNc0NLS3ViZVpJNU9EU0xvbWxGT0FwR1FENjR6empFZ2xhbXdUWkgtemVQLXV4Tk1GZV9nYw?oc=5)、[Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5)）
@@ -108,6 +109,8 @@ Anthropic 的上市走到哪、S-1 和財報寫了多少營收和虧損、這些
 ### 上市後追蹤
 
 - **鎖定期**：一般既有股東最長 180 天；共同創辦人與發行前持股逾 0.5%（完全稀釋）者最長 365 天，自招股書日期起算（[S-1/A 第 2 次修訂](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)，2026-11-15 查 EDGAR）。到期月份的推算見 [[topics/market-signals#接下來要盯的事件]]。
+- **分批解禁（媒體轉述招股書，2027-01-02 查）**：上限 11-19 3.15 億、12-15 與 01-05 各 3.03 億、01-19 與 02-02 各 3.53 億股（[FourWeekMBA](https://fourweekmba.com/ai-up-to-1-6b-anthropic-shares-can-unlock-by-feb-2-the-dates/)）。
+- **承銷折扣與 Nvidia 認購**：承銷折扣共 $5.5 億；Nvidia 認購同步私募約 $100 億（[424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)，搜尋摘要所見，2027-01-02）。
 - **IPO 當次售股不受鎖定限制**：售股股東是七位共同創辦人，合計 23,648,646 股（[申報文件](https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm)，搜尋摘要所見，2026-12-26）。
 - **超額配售（greenshoe）行使**：已完成，全額行使，見上方「定價與首日結果」。
 - **同步私募**：七家公司買 313,253,007 股 N 類、約 $260 億，與公開發行同價 $83（[官方](https://www.anthropic.com/news/ipo-close)，11-20）。

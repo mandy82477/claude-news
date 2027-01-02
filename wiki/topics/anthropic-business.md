@@ -30,7 +30,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 **狀態：** ongoing
 **領域：** 💼 商業
 **開始日期：** 2026-05-28
-**最後更新：** 2027-01-01
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-20
 %% 拆頁評估 2026-11-02：已拆（第 23 波，`docs/page-audits/ledger.md` 裁決紀錄）。合作與算力 → topics/anthropic-partnerships-compute；風險與商業模式 → topics/anthropic-business-risks；營收估值與數字出處併入 topics/anthropic-ipo（標題改「上市與財報」）。母頁留指標表、IPO 一句、子線路由、人物、公司動態時序與時段總結；子頁時序照搬未去重（G1 約 65% 是指路句），去重列 /wiki-lint 候選。 %%
 
@@ -110,7 +110,7 @@ Anthropic 的錢現在是什麼狀況、外面拿哪些數字在賭它，以及�
 | [[entities/jensen-huang\|Jensen Huang]] | Nvidia 執行長 | 2026-08-26 財報電話會議原話「唯一的後悔是投得不夠多、不夠早」——後悔的是**投資規模太小**，不是後悔投了（2026-09-20 查實，見 [[entities/jensen-huang]]） |
 | [[entities/robert-mahari\|Robert Mahari]] | 法律科技學者，Claude for Legal 負責人 | 2026-08-07 出任新設 Claude for Legal 部門負責人 |
 | [[entities/amir-salek\|Amir Salek]] | Google TPU 專案創辦人（2013–2022，前七代） | 2026-08-21 經 Bloomberg 報導加入 compute 團隊，向 James Bradbury 匯報；實際到任日官方未公開 |
-| [[entities/tom-brown\|Tom Brown]] | Anthropic 共同創辦人 | 2026-10-10 WSJ 稱其牽線促成 SpaceX 運算容量交易；交易已獲官方證實，牽線說法僅 WSJ 一家（見下方合作細節）|
+| [[entities/tom-brown\|Tom Brown]] | Anthropic 共同創辦人 | 2026-10-10 WSJ 稱其牽線促成 SpaceX 運算容量交易；交易已獲官方證實，牽線說法僅 WSJ 一家（見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]） |
 | [[entities/eric-schmidt\|Eric Schmidt]] | 前 Google 執行長 | 2026-10-19/20 於 Anthropic IPO 前曝光持有約 1% 股權，Bloomberg 估算潛在報酬可觀（Bloomberg；Quartz；Reuters） |
 | [[entities/krishna-rao\|Krishna Rao]] | Anthropic CFO | 2026-10-27 Fortune 稱隨 IPO 逼近，面臨上任以來最關鍵一次考驗；具體檢視項目未見報導（Fortune） |
 | Brad Gerstner | Altimeter Capital 創辦人 | 2026-11-16 宣布投入 $50 億美元認購 Anthropic IPO，持股比例與認購方式未見報導（CNBC） |

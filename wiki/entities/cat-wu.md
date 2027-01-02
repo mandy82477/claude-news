@@ -44,6 +44,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現況
 
+- **自 2026-11-27 起無新動態**（2027-01-02 核）：近 5 週未見其新發言或後續報導。
+
 2026-11-05，The Decoder 與 Business Insider 同步報導 Cat Wu 卸任 Claude Code 產品負責人後的下一站確認為 OpenAI，為卸任後首次具體去向浮現；兩篇均未提及她在 OpenAI 的具體職位或負責項目。
 
 - **自 2026-11-05 起沒有關於本人的新消息**（2026-12-26 核）：11-27 一則 36Kr 專訪經查證受訪者是 [[entities/thariq-shihipar|Thariq Shihipar]]（見下方歷史記錄）。在 OpenAI 的職位細節未見報導。

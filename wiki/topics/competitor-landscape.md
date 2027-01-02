@@ -114,7 +114,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | OpenAI Codex CLI | Free（試用）／Go $8／Plus $20／Pro 5x $100／Pro 20x $200／Business $30/user／Enterprise 客製 | —（訂閱制，不可比） | 已查證：2026-04-02 起改按 token 用量計費，非固定訊息數 | 2026-08-13 查證（多方比較站彙整）|
 | GitHub Copilot（加購 AI credits） | $10 ＝ 1,500 credits（加購制，非月費） | —（credit 制非按 token 計費，不可比；單個 credit 對應的底層模型與 token 量未載） | 2026 年方案彙整頁換算，與既有 Pro+ $39 月費訂閱層屬不同計費面，關係未載 | 2026-10-23（shattered.io，單一來源，僅標題可用）|
 | Gemini CLI / Gemini 系列 | 已查證：Free $10 一次性／Pro $60/月／Max $200/月；2026-06-18 起免費層併入 Antigravity CLI | —（訂閱制，不可比） | 免費層緊縮後，個人開發者需轉 Antigravity CLI 或付費 API key | 2026-08-13 查證（多方比較站彙整）|
-| Grok 4.5（xAI） | $2／$6 per Mtok（input／output） | 輸入 1.0×、輸出 ≈0.6×（對 Sonnet 5 $2/$10 per Mtok） | 宣稱優於 GPT-5 與 Claude，對標哪個 Claude 模型未指明，無 benchmark 佐證 | 2026-12-19（shattered.io 重申，單一來源）|
+| Grok 4.5（xAI） | $2／$6 per Mtok（input／output） | 輸入 1.0×、輸出 ≈0.6×（對 Sonnet 5 $2/$10 per Mtok） | 官方自報 SWE-Bench Pro 64.7%，低於 Opus 4.8 的 69.2% | 2027-01-02 查證（[xAI 公告](https://x.ai/news/grok-4-5)，搜尋摘要） |
 | MAI Code 2（Microsoft） | 未見官方掛牌價；廠商稱效能比得上 Opus 5.5、成本僅其 5% | ≈0.05×（對 Opus 5.5 $4/$20 per Mtok，比例為廠商概估，非官方 $ 數字） | 首次由 Microsoft 自研編碼模型直接對比 Claude 定價；具體牌價與第三方跑分未見 | 2026-11-17（Google News/ZDNET；GeekWire；Kingy AI）|
 | GPT-6.3 Astra（OpenAI API） | 272K 輸入 token 以下 $8／$40 per Mtok；以上 $16／$60 | 輸出 2.0×（對 Opus 5.5 $4/$20）；牌價與 Fable 5.2 同為 $8／$40 | AA 實測每任務成本約 Fable 5.2 的四分之一（$8.71 對 $32.67） | 2026-12-11（Artificial Analysis，12-25 查證）|
 
@@ -122,9 +122,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ⟨Q-01⟩ 已查證（2026-09-20，[DeepSeek 官方定價頁](https://api-docs.deepseek.com/quick_start/pricing/)）：V4-Pro 輸入 $0.66／輸出 $1.98（離峰，快取未命中）；V4 Flash 輸入 $0.15／輸出 $0.60（離峰）。
 - V4-Pro 輸出約為 V4 Flash 的 3.3 倍，確認雙軌定價策略屬實；尖峰時段（UTC 01:00–04:00、06:00–10:00 週一至五）雙倍。
 - **DeepSeek 雙軌與對比對象**：V4-Pro 隨開源工具 Harness 同步上線，API 定價較 V4 Flash 高，可能為「低價 Flash／高價 Pro」雙軌策略（推論）；KuCoin「逼近 Claude 3 Opus」是 DeepSeek 對 Claude 的比較，與內部兩模型互比不可混用。
-- ❓ **待查證**（標 2026-08-13｜查 DeepSeek V4 Pro、Claude 3 Opus｜複 2027-01-02｜訊 2026-09-06）：09-06 日報（tech-insider.org，09-05）標題稱 V4-Pro 對 Opus 5、Gemini 3.1 有「15 分差距」，僅標題可用，方法論與分數未見（日報條目確認指此事）；官方一手仍未查到。
-  - 2026-12-19 搜尋 DeepSeek／Anthropic 官方域未見並列比較；第三方評測數字互不一致、模型版本標示不一。
-  - 此前對標對象為非最新旗艦 Claude 3 Opus（KuCoin）；DeepSeek 官方頁 2026-11-14 連不上。
+- 🔎 **查無官方**（標 2026-08-13｜查 DeepSeek V4 Pro、Claude 3 Opus｜複 2027-02-02｜訊 2026-09-06）：09-06 日報（tech-insider.org）標題稱 V4-Pro 對 Opus 5、Gemini 3.1 有「15 分差距」；官方未載。
+  - 2027-01-02 查：[官方模型卡](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813)（僅見搜尋摘要）對照的是 Opus 4.8：Terminal-Bench 2.1 87.9 對 85.0，HLE 無工具 42.7 對 49.8（廠商自報）。
+  - 此前對標為 Claude 3 Opus（KuCoin）；DeepSeek API 文件站 2027-01-02 仍連不上。
 - **Lindy 案例（06-29，CNBC）**：AI 新創 Lindy 100% 流量自 Claude 切至 DeepSeek，每月省下數百萬美元，屬企業級大規模用量的相對節省，非單一訂閱價格對比。
 - **Muse Code 定價來源**：定價數字為媒體整理（Wavect、The New Stack），Meta 官方獨立掛牌頁未見（2026-08-13 查證）；09-01 三訂閱層與「20x」折扣層的實際費率均未公布。
 - ⟨Q-03⟩ 已查證（2026-09-20）：08-04 Decrypt 所稱「免費最強模型」即 08-03 正式發布的 **Qwen3.8-Max**——2.4 兆參數（95B 啟用）MoE、1M context，權重開源。
@@ -499,16 +499,16 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **GitHub／Cursor／Slack**：Copilot 終結「無限量」方案（08-17）；Cursor 推出 Origin 託管平台（08-17）；Slack Code 讓 Claude 與 ChatGPT 進同一頻道（08-20、08-21）。
 - **定價與成本**：FT／The Information 稱中美定價戰成形（08-14，後續數字見「雷達細節」）；the-decoder 稱 Claude Code 最快但成本近最便宜對手三倍（08-06，已查證數字見「硬答案」）；Kiro、OpenCode 比較文（08-02、08-03）。
 - **評測與估算**：Supabase Evals、quasa.io 彙整（08-01，數字見 [[topics/competitor-landscape-archive#查證快照（2026-08-13）]]）；SemiAnalysis 稱 Microsoft 每 GW 推理商機達千億美元（08-10，機構自家估算）。
-- xAI／Grok 新版的懸置標記仍在下方。
+- xAI／Grok 新版的查證結果見下方。
 
 原始條目見 [[topics/competitor-landscape-archive#2026-08]]
 
-#### 2026-08-13（懸置：xAI／Grok）
-- ❓ **待查證**（標 2026-08-13｜查 Grok、SpaceX｜複 2027-01-02｜訊 2027-01-01）｜**xAI/Grok 新版發布，加壓 Anthropic 與 OpenAI**：Barron's 僅標題可用，能力提升內容仍未見（Google News/Barron's）
+#### 2026-08-13（xAI／Grok）
+- **xAI 08-12 發布 Grok 4.6**：官方稱聚焦長時間運行 agent，Artificial Analysis 綜合指數與 GPT-5.6 Sol 持平（廠商自報；[公告](https://x.ai/news/grok-4-6)，2027-01-02 查證，僅見搜尋摘要）。
+  - $2／$6 per Mtok、context 50 萬 token（同上）。Barron's 08-13「加壓 Anthropic 與 OpenAI」所指應即此版（推論）。
   - 01-01 日報（Livemint）：xAI 推出 Grok 5 beta，Musk 稱工程測試勝過 Claude Opus 5.6；屬廠商說法，非 Barron's 原指版本。
-  - 09-21 日報：Grok 4.7 已上線 GitHub Copilot（GitHub changelog），主打 agentic coding——新版確有發布（是否即 Barron's 所指版本未確認）。
-  - 媒體稱（Decrypt 等，2026-11-14 查）定價 $2／$6 per Mtok、context 50 萬 token，能力數字為 xAI 自報，xAI 官方頁 2026-11-14 連不上，未查證
-- 後續（依 09-07 日報）：版本號為 **Grok 4.5**，shattered.io 稱定價每百萬 token 輸入 2 美元／輸出 6 美元、優於 GPT-5 與 Claude；該說法僅見媒體標題，xAI 官方頁面未查
+  - 09-21 日報：Grok 4.7 已上線 GitHub Copilot（GitHub changelog），主打 agentic coding。
+- 後續（依 09-07 日報）：shattered.io 稱 **Grok 4.5** 定價 $2／$6、優於 GPT-5 與 Claude。**後續（2027-01-02）**：[官方公告](https://x.ai/news/grok-4-5)價格相同；SWE-Bench Pro 64.7%，低於 Opus 4.8 的 69.2%（廠商自報，搜尋摘要）。
 - **訊 2026-09-07**：Grok 4.5 官方定價 $2/$6 per Mtok，宣稱優於 GPT-5 與 Claude（shattered.io，單一來源），為此前訊號補上版本號與定價，相關列見「競品定價對照」與「對手雷達」。
 - **訊 2026-09-21**：Grok 4.7（基於 4.6，主打 agentic coding／複雜工作流）於 GitHub Copilot 上線，官方一手來源（GitHub Copilot Changelog），惟未提供 benchmark 或定價，未直接證實 Barron's 稱「加壓 Anthropic 與 OpenAI」的具體效果，相關列見「對手雷達」。
 

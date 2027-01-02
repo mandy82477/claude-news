@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** 2026-08 獲任命，主導 Claude 在法律垂直市場的推廣
 **首次出現：** 2026-08-08
-**最後更新：** 2026-12-19
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-08-08
 
 > **最新報導**（2026-08-08）
@@ -61,5 +61,5 @@ Anthropic 於 2026-08-07 任命 Robert Mahari 為新設立「Claude for Legal」
 
 ## 歷史記錄
 
-- 🔎 **查無官方**（標 2026-09-13｜查 Robert Mahari、Claude for Legal｜複 2027-01-02）｜**到任日未公開**：官方[網路研討會頁](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)已列其職稱（2026-12-19 查），新聞室無任命公告，各家報導均未載到任日
+- 🔎 **查無官方**（標 2026-09-13｜查 Robert Mahari、Claude for Legal｜複 2027-01-16）｜**到任日未公開**：官方[網路研討會頁](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)已列其職稱（2027-01-02 複查），新聞室無任命公告，各家報導均未載到任日
 - 2026-08-07：Anthropic 任命 Robert Mahari 出任新設立「Claude for Legal」部門負責人；Legal IT Insider、Law.com 同日獨立報導（2026-09-13 已讀正文，經歷與職掌均確認，僅到任日未見）

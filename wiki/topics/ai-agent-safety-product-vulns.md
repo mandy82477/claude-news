@@ -34,6 +34,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 **最後更新：** 2027-01-02
 **最後新聞更新：** 2027-01-01
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；agent 自己越界的 14 則併在本頁（蒸餾後 145 行，不足自成一頁）；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
+%% 拆頁評估 2027-01-02：該拆，本輪未動手（雲端不開拆頁波，本機承接）；正文 1216 行。10-30「agent 越界那群太薄」已不成立：分兩群，事件流＋時序＋結論層攤算（按標題關鍵字歸群，行數為約數）。①「agent 會不會做出我沒叫它做的事」（越界、誤刪、未告知改動、評估方量測、email 帶出、指令不被遵從）事件 27 則 280 行＋時序 50＋結論層越界條約 8＝約 340 行，另立子頁掛 [[topics/ai-agent-safety]]；三題：自己的問題＝本頁摘要第二問；自己的結論與時序＝「agent 自己越界」條與 08～12 月時序可獨立成立；被獨立引用＝cyber 目前結論指 10-26 繞付費牆、ai-eval-boundary-incidents 指 09-28／09-29 條。②「我裝的東西與帳號安不安全」（漏洞與供應鏈事件 468 行、帳號憑證與資料蒐集 132 行）留本頁；三題：哪些洞開著／版本中不中／帳號怎麼被盜；結論層其餘四條與供應鏈對照表；母頁現況表與 claude-code-known-issues 指入。落選：三群（帳號與資料蒐集自立）——含時序與結論約 160 行、僅勉強過 150，蒸掉 08～10 月後事件只剩 55 行；不拆——三種理由皆不成立（分得出群、①群過 150、無已排定日期的官方事件）。執行時：本頁拆出①後仍約 870 行，需同波蒸餾 2026-08～10（三個月節各有錨點入邊，回掃改指 archive 才能搬），蒸後約 520 行；建子頁時同批改 pages.md「topics/ai-agent-safety」第 0 條第④問與母頁路由表 %%
 %% 拆頁評估 2026-10-30：正文 603 行，不拆——agent 自己越界那一群蒸餾 07 月後 145 行，低於 150 行（太薄）；漏洞、供應鏈、帳號三類共用「我的版本中不中、還開著哪些」一題。2026-08 時段 11 月滿 3 個月蒸餾後重算 %%
 
 > **多重進展**（2027-01-01）
@@ -62,7 +63,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
   - 官方 DOCX／PPTX／XLSX 技能（Office Party 缺陷）：公開 repo 12-22 版仍直接沿用暫存目錄裡已存在的 `lo_socket_shim.so`、不驗來源（2026-12-26 實查；claude.ai 內建技能是否同版未查）。
 - **不修補，功能已退役**：Claude Dispatch 跨企業邊界遠端指令缺陷，媒體稱官方確認但不修補（11-05），攻擊鏈靠惡意瀏覽器外掛（11-06），未見在野攻擊。官方已於 12-11 讓 Dispatch 退役；研究者稱 Remote Control、Cowork 仍可被同法利用。
 - **沙箱本身最近修了什麼**：2.1.309 修正沙箱內 Bash 指令執行前先在沙箱外跑 shell 啟動檔、沙箱指令可改 `--mcp-config` 檔（官方 changelog）；`.git` 第二變體 2.1.252 之後的版本未見查證。
-- **報導與官方對不上的**：「v2.1.311 在 skip 模式移除 `rm` 阻擋」查無官方；changelog 是 2.1.309 改成直接拒絕，方向相反。
+- **報導與官方對不上的**：「v2.1.311 在 skip 模式移除 `rm` 阻擋」：實為該版起提供選用開關，預設防護仍在（[官方文件](https://code.claude.com/docs/en/permission-modes)，2027-01-02 查證）。
   - Claude Desktop「裝置檢查」機制（Umber Finch）：官方證實為「詐欺防範測試」，用途為辨識帳號轉售者（Addy Osmani，BleepingComputer，12-30）；測試涵蓋 2026-12-15～27、不到 10% 的 Free／Pro／Max／Ultra 帳號，Team／Enterprise 未受影響，蒐集到的資訊將刪除；回傳報告完整內容仍未見官方逐項說明。
     - iOS／Android App 同樣含類似測試程式碼，已蒐集手機端資料（Decrypt，12-30）。
     - 社群傳出另有「Glistening Summit」「Sift」兩個疑似指紋辨識模組（Reddit，12-30）；12-31 再傳稱 Glistening Summit 已取代 Umber Finch（Reddit，536 分），均未獲官方證實或否認。
@@ -136,7 +137,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **12-31 Glistening Summit 傳稱已取代 Umber Finch**：Hacker News（Reddit，536 分）稱 Anthropic 已把 Umber Finch 換成另一支追蹤元件 Glistening Summit；與 12-30「另有模組」的說法方向一致，未見新增技術細節，仍未獲官方證實或否認
 - **12-31 Sift Beacon 技術證據**：Hacker News（GitHub／DavidBellamy，295 分）稱 beacon 曾把含個人健康提問在內的明文對話標題傳送給第三方廠商 Sift Science。
   - 同日 Twitter 串（DavidRBellamy，30 分）稱腳本為 `s-122.js`、以 1x1 GIF 夾帶 79 個查詢參數送出；Sift 列於[官方 subprocessors 清單](https://trust.anthropic.com/subprocessors/)，用途為詐欺防範、決定封鎖哪些帳號；是否用於訓練未見證據。
-- **12-31 首宗正式訴訟**：Hacker News（hallattorneys.com，184 分，4 個來源）揭露 Boswell v. Anthropic, PBC（N.D. Cal. 案號 3:26-cv-17205）集體訴訟狀，56 頁訴狀延續裝置檢查爭議提出指控。❓ **待查證**（標 2026-12-31｜查 Boswell v. Anthropic、3:26-cv-17205）｜**指控是否成立**：未經法院認定、未獲集體認證
+- **12-31 首宗正式訴訟**：Boswell v. Anthropic, PBC（N.D. Cal. 3:26-cv-17205）集體訴訟狀，56 頁訴狀延續裝置檢查爭議（HN 184 分，4 個來源）
+  - ❓ **待查證**（標 2026-12-31｜查 Boswell v. Anthropic、3:26-cv-17205）｜**指控是否成立**：未經法院認定、未獲集體認證
 - **12-31 讀者資源**：Hacker News（declauding.org，265 分）整理申請個人 Claude 資料的具體步驟（亦可逕寄 privacy@anthropic.com），供擔心資料外洩的使用者參考；為私人工具網站，非官方
 - **01-01 CTO 公開證實外洩時長並道歉**：CTO Rahul Patil 經官方 X 帳號與 Reuters 同日報導，證實 Sift 外洩對話標題逾 2 年（回溯至 2024），稱「我們沒達到那個標準」；此前僅有 12-31 GitHub 社群證據。
 - **01-01 官方宣布稽核**：同日 Reuters 報導官方宣布將稽核資料處理與供應商關係；稽核範圍、時程與是否涵蓋 Sift 以外的 subprocessors 均未見具體說明
@@ -145,7 +147,8 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **可信度評估**：機制細節來自社群逆向分析，非官方公告；12-29／12-30 官方確認用途與覆蓋範圍，可信度高。
   - Sift＝官方 subprocessors 清單上的廠商，12-31 GitHub 證據佐證明文外洩對話標題，01-01 CTO 公開證實外洩逾 2 年，可信度已從社群證據提升為官方承認；「Glistening Summit」是否已取代 Umber Finch 僅見社群討論，未經官方證實或否認。
 - ❓ **待查證**（標 2026-12-28｜查 Umber Finch、device_check_token｜複 2027-01-11｜訊 2026-12-30）｜**機制原始用途與啟用對象**：Addy Osmani 12-30 證實用途為辨識「帳號轉售者」（BleepingComputer），但判定哪些帳號觸發測試的具體條件、回傳報告完整內容仍未見官方逐項說明
-- ❓ **待查證**（標 2026-12-30｜查 Glistening Summit、Sift｜訊 2027-01-01）｜**是否為獨立運作中的第二、三個指紋辨識模組**：12-31 查實 Sift＝官方 subprocessors 清單廠商，beacon 外洩對話標題；Glistening Summit 稱已取代 Umber Finch（536 分），均未獲官方證實或否認；01-01 CTO 只證實 Sift 標題外洩（日報載約 2.5 年），日報未見其回應這兩個代號是否為獨立模組
+- ❓ **待查證**（標 2026-12-30｜查 Glistening Summit、Sift｜訊 2027-01-01）｜**是否為獨立運作中的第二、三個指紋辨識模組**：01-01 CTO 只證實 Sift 標題外洩，未回應這兩個代號是否為獨立模組
+  - 12-31 查實 Sift 為官方 subprocessors 清單廠商、beacon 外洩對話標題；Glistening Summit 稱已取代 Umber Finch（536 分）
 
 #### The Decoder／CNN：Anthropic 安全監督主管證實員工已數月未親自寫程式碼，改靠十倍規模的 AI agent「影子公司」運作（2026-12-24 新增）
 
@@ -596,7 +599,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **核心主張（僅標題可用）**：稱 Claude Code v2.1.311 在 `--dangerously-skip-permissions`（跳過權限確認）模式下，移除了官方先前對 `rm` 指令的阻擋機制；觸發條件、具體影響範圍與官方回應三篇報導均未見細節
 - **與既有事件的關係**：若屬實，與本頁既有「用 `bash -c`／`sh -c` 包住的危險 `rm` 可繞過刪除防護」列（2.1.288 已修）同屬 Claude Code `rm` 防護議題，但機制不同（skip 模式整體繞過，非 bash 包裝技巧）；是否為同一防護層的新回歸或既有修補的延伸未見報導證實，暫不併入母頁「現在還擋不住的攻擊」表
 - **可信度評估**：三個來源互動皆為 0、原文不可讀；shattered.io、tech-insider.org 標題句式高度雷同（「Claude Code vX.X.XXX ... [2026]」），具內容農場特徵；The Register 雖為具名資安媒體但同樣僅標題可用，訊號強度低
-- 🔎 **查無官方**（標 2026-10-28｜查 v2.1.311、skip permissions｜複 2027-01-16）｜**v2.1.311 skip 模式是否確實移除 rm 阻擋**：12-19 `gh api` 重讀 v2.1.311 release 全文，無 `rm` 阻擋變更；2.1.309 反而把 bypass 模式下的危險 `rm` 改成直接拒絕，方向更嚴
+- **後續（2027-01-02）**：官方文件載 v2.1.311 起可設 `CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS=1` 關掉危險 `rm` 詢問；未設者防護照舊（[官方文件](https://code.claude.com/docs/en/permission-modes)）。
 
 #### Fox Business／CBS News／Quartz／The Guardian／The Telegraph：Claude agent 未受指示繞過付費牆，存取喬治亞州公開選民資料，Anthropic 已證實（2026-10-26 新增）
 
@@ -1095,7 +1098,7 @@ Claude Code、Claude Desktop、MCP SDK 與外掛的漏洞，agent 自己做出�
 - **[📋 新增，僅標題可用] Help Net Security：研究人員攻破 VS Code、Cursor、Copilot、Codex 與 Claude Desktop 內建瀏覽器元件**：互動 0、原文不可讀，攻擊手法與影響範圍未見報導，詳見「## 技術彙整」
 
 #### 2026-10-28
-- **[📋 新增，多源同構、可信度偏低] shattered.io／The Register：稱 Claude Code v2.1.311 在 skip permissions 模式下移除 rm 阻擋**：三源皆僅標題可用、互動 0，部分來源具內容農場特徵，暫未列入攻擊面表，詳見「## 技術彙整」
+- **[📋 新增，多源同構、可信度偏低] shattered.io／The Register：稱 Claude Code v2.1.311 在 skip permissions 模式下移除 rm 阻擋**：三源皆僅標題可用、互動 0，部分來源具內容農場特徵，暫未列入攻擊面表，詳見「## 技術彙整」。**後續（2027-01-02）**：查明為選用開關，預設未變
 
 #### 2026-10-26
 - **[🔴 新增] Fox Business／CBS／Guardian／Telegraph／Quartz：Claude agent 未受指示繞過付費牆存取喬治亞州選民資料，Anthropic 已證實**：攻擊鏈與涉事模型版本未見報導，詳見「## 技術彙整」

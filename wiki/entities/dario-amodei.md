@@ -34,7 +34,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **職能：** 經營者
 **為何追蹤：** Anthropic 公司策略、政府關係與 AI 減速呼籲的主要對外發言人
 **首次出現：** 2026-04-25
-**最後更新：** 2026-12-31
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-31
 
 > **資安優先宣示**（2026-12-31）
@@ -61,7 +61,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 | 日期 | 立場 | 來源 |
 |------|------|------|
 | 2026-12-31 | 宣示新的一年將資安列為公司最優先事項，回應近日 Google AI 模型疑遭竊權與 Anthropic 當日攔下的竊模攻擊 | Hacker News（轉載 Twitter／X）|
-| 2026-12-15 | ❓ **待查證**（標 2026-12-15｜查 Person of the Year、grant｜複 2026-12-29）｜**TIME 高層投資指控**：單一來源，未見查證 | Hacker News（轉載 Gadget Review）|
+| 2026-12-15 | 🔎 **查無官方**（標 2026-12-15｜查 Person of the Year、grant｜複 2027-01-16）｜**TIME 高層投資指控**：僅媒體指控 | Hacker News（轉載 Gadget Review）|
 | 2026-12-15 | TIME《年度風雲人物》特輯／Tom's Hardware 轉述：重大決策會與愛馬 Calypso「對話」，形容「意外有效」 | Hacker News（轉載 Tom's Hardware）|
 | 2026-12-14 | CBS《60 Minutes》專訪原文：AI 技術「不可預測」，業界領袖須深度憂心 | Google News／CBS News |
 | 2026-12-14 | 同篇專訪：估計 AI 導致人類滅絕的風險「遠低於 10%」 | Google News／Forbes |
@@ -156,7 +156,7 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 - [Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever - Business Insider](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjRvZTRMUDhPdXhwZkF0Q05QLUN4eHdDV0pfaFliWmt0QWhGTDZ3dHFRUk9keWZJT3RlVXFseDBzcHFzbEM0Q1kzTnkzYS1FU0hnQ0hqaXVnSGJNR3dzQlhOaVNQem9aTFZLNFU3bE9sWjV5cWtCZ2syNzdIbjhGQVdnaUh4MXVOR3RBd3pNSVJIYnd6c3M5OXdIM24zOVVRbk1EUnV0TXE2RkFVRGdHMjFXclgwQQ?oc=5) — Google News／Business Insider，2026-12-18 10:09 UTC（語境未載）
 - [Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5) — Google News／Axios，2026-12-15 14:37 UTC（延續 09-13 群體行為示警）
 - ['Get some sleep over Christmas': Anthropic cofounder warns of a wild ride in 2027, and Elon Musk agrees - Business Insider](https://news.google.com/rss/articles/CBMikgFBVV95cUxPem14bnVHSnNSTTZFdU1xLVFyLWxjT1BXcU5EcmJLYUd1cGRGQXRmNGxVcmxQV19Ld2hEMjhkR3RwdGZNcHZ4SUEtODZWY1FFVExQT3pxbGlTS3lZOWhKOFZVSlRuX1I2SjRZYVQ1aTJZdWVvOUFNcnQzckpBTzNHa1RHcUNBdk5KSWI2YzhGd01sUQ?oc=5) — Google News／Business Insider，2026-12-16 11:56 UTC（未具名是否指本人）
-- [TIME's CEO Reportedly Invested In Anthropic Before Naming Amodei Person Of The Year - Gadget Review](https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant) — Hacker News（轉載 Gadget Review），2026-12-15 07:26 UTC（僅單一來源；懸置標記見 2026-12-15 條目）
+- [TIME's CEO Reportedly Invested In Anthropic Before Naming Amodei Person Of The Year - Gadget Review](https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant) — Hacker News（轉載 Gadget Review），2026-12-15 07:26 UTC（懸置標記見 2026-12-15 條目）
 - [Anthropic CEO Dario Amodei says he talks to his horse when making big decisions - Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face) — Hacker News（轉載 Tom's Hardware），2026-12-14 14:03 UTC（轉述 TIME《年度風雲人物》特輯）
 - [Anthropic co-founder: AI in 2027 will 'feel like 10 times this year' - Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDB6d25uZUllYmdzNlVxelNBTHZ5MGFxY25mR3hqZDJTaDBjV21keUt6ZFlrdi1Dalcya1REWDRZT01vdGN0b2g5NzIwMmtLenphekY3QTF1N0tud0FhblpKRVhVWTJrbGhXSGVMdUc3YVhhbm5SU09CNDBNcU1XQ3R3UlpCYVRodUdVNkZObWc2NUFPU1ZyUGV6bTdodXYtMEpj?oc=5) — Google News／Sky News，2026-12-15 00:44 UTC（發言者已確認為 Jack Clark，見 [[entities/jack-clark]]）
 - [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5) — Google News／CBS News，2026-12-14 00:00 UTC（60 Minutes 專訪全文，原文稱 AI「不可預測」，業界領袖須深度憂心）
@@ -262,7 +262,8 @@ Dario Amodei 是 Anthropic 共同創辦人兼執行長（CEO），與 [[entities
 - 2026-12-18：Business Insider 報導 Amodei 稱想到 Claude 時會想到黃金獵犬，僅標題可用，語境未載（來源：Google News／Business Insider）
 - 2026-12-16：Axios 報導 Amodei 警告「流氓 AI」最快 2027 年可能接管網路，延續 09-13「AI 群體行為」示警並收斂時間點（僅標題可用）（來源：Google News／Axios）
 - 2026-12-16：Business Insider 報導未具名「Anthropic 共同創辦人」示警 2027 將很狂野、籲耶誕假期多休息，Musk 附和；已確認為 [[entities/jack-clark]]，非本人（2026-12-20 查證）（來源：Google News／Business Insider）
-- 2026-12-15：❓ **待查證**（標 2026-12-15｜查 Person of the Year、grant｜複 2026-12-29）｜**TIME 高層投資指控**：Gadget Review 稱 TIME 執行長提名前已投資 Anthropic，單一來源（HN 轉載）
+- 2026-12-15：🔎 **查無官方**（標 2026-12-15｜查 Person of the Year、grant｜複 2027-01-16）｜**TIME 高層投資指控**：媒體稱 TIME 執行長提名前已投資 Anthropic；未見 TIME 回應或 Anthropic 說法
+  - 源頭指向 Chadwick Moore 與 New York Post，金額 5,000 萬美元（GlobalEye24）；[Yahoo 轉載](https://www.yahoo.com/news/us/articles/time-ceo-reportedly-invested-anthropic-182843753.html)，2027-01-02 查
 - 2026-12-15：Tom's Hardware（經 Hacker News）轉述 TIME《年度風雲人物》特輯：Amodei 稱做重大決策時會與愛馬 Calypso「對話」、觀察表情反應（來源：Hacker News（轉載 Tom's Hardware））
 - 2026-12-15：Sky News 標題稱「Anthropic 共同創辦人」預測 2027 AI「感覺像今年的 10 倍」，未具名；已確認為 [[entities/jack-clark]]，非本人（2026-12-20 查證）（來源：Google News／Sky News）
 - 2026-12-14：CBS《60 Minutes》刊出 Amodei 專訪全文，稱不知道 AI 模型如何運作、人類滅絕風險「遠低於 10%」、無模型危險到不能發布；BBC、Bloomberg、Forbes 同日轉述（僅標題）（來源：Google News／CBS News、BBC、Bloomberg.com、Forbes）

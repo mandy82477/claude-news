@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🤖 模型
 **別名：** claude-haiku-5-5
 **首次出現：** 2026-10-08（本站收錄；官方發布日 2026-10-07）
-**最後更新：** 2026-12-26
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-16
 
 > **牌價與 100K 分段已查實**（官方頁 2026-10-11 查證）
@@ -55,7 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 多步驟深度推理改用 [[entities/sonnet-5-6|Sonnet 5.6]]。
 
-2026-12-14 起，Claude Enterprise 的 Auto（beta）會依新對話第一則訊息在 Haiku 5.5、Sonnet 5.5、Opus 5.5 間自動選型，見 [[entities/claude-code]]。12-07 的 Claude Code v2.1.339 起，Bedrock、Vertex、Foundry 的 `/model` 選單也列出 Haiku 5.5。
+2026-12-14 起，Claude Enterprise 的 Auto（beta）會依新對話第一則訊息在 Haiku、Sonnet、Opus 間自動選型，一律用各自最新版（[說明中心](https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta)，2027-01-02 查證），見 [[entities/claude-code]]。12-07 的 Claude Code v2.1.339 起，Bedrock、Vertex、Foundry 的 `/model` 選單也列出 Haiku 5.5。
 
 官方定價頁的選型建議是多數工作先用 Opus 5.6，再試較低 effort 或較便宜的 Sonnet 5.6、Haiku 5.5，並比較每件完成任務的成本（[定價頁](https://platform.claude.com/docs/en/about-claude/pricing)，2026-12-26 查證）。
 

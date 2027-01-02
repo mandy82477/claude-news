@@ -51,9 +51,11 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 > ✅ 官方有正式功能、能直接用｜🧪 官方有東西但受限（測試中、須申請、只給企業端）｜❌ 官方目前無對應
 > 「核對日」＝這一列最後一次對過官方文件或 CHANGELOG 的日期；`—` 代表還沒對過，要拿它做決定時建議自己再查一次官方文件。
 > 每個 issue 現在多少人在吵、官方回了什麼，見 [[entities/claude-code]]。
-> 本表最近一次對官方 CHANGELOG 是 2026-12-26（到 v2.1.358）：2.1.354～358 沒有讓任何一列換狀態。
+> 本表最近一次對官方 CHANGELOG 是 2027-01-02（仍到 v2.1.358，期間官方未發新版）：2.1.354～358 沒有讓任何一列換狀態。
 
 %% 每週掃描紀錄（維運備忘，不上讀者正文；最新在上）
+
+**2027-01-02 掃描**：官方 CHANGELOG 仍停在 **v2.1.358**（`cat ../claude-code/CHANGELOG.md`；npm dist-tags 同日查證 latest＝2.1.358，期間未發新版），故無新版本可讓任何一列換狀態。表上四個 issue 號以 REST 實查，狀態與上輪一致：#12925 open、#24316 closed/completed（2026-08-17，早已知）、#28300 open、#40043 open。**18 列核對日皆為 2026-12-26（距今 7 天），無一逾 30 天**，故本輪未逐列重對官方文件站，逐列核對日維持 12-26；本輪實際重查的是 CHANGELOG 與四個 issue 狀態。另：功能記者本輪 5c 查實 #28300 可經 Remote Control 跨機器傳訊（官方 cross-session-messaging 文件），已在該列補「後續」。
 
 **2026-12-26 掃描**：官方 CHANGELOG 已掃到 **v2.1.358**（`cat ../claude-code/CHANGELOG.md`，第二個 source 的 sparse clone），新版本（2.1.354～358）**沒有補上任何一列的缺口**：2.1.354 是 Opus 5.6／Sonnet 5.6 上線並接手多數方案與供應商的預設（Enterprise 初始關閉、由管理員開啟，預設暫留 Opus 5.5；effort 於 5.6 改由 medium 起算，5.5 存的設定不沿用），2.1.355～357 是修錯與穩定性，2.1.358 是 Windows auto mode 改為檢查 Git Bash 中未寫明目標的 `rm`（如 `cd out && rm -rf *`）而非直接詢問或拒絕——四項都落在本表各列的痛點之外。**本輪只對 CHANGELOG 增量與 `gh api` 的 issue 狀態，18 列的官方文件頁未逐頁重讀**（上輪 12-19 才逐列對過，核對日未逾 30 天）。
 
@@ -261,7 +263,7 @@ v2.1.196（2026-06-29）新增 org default model 功能，企業管理員可在 
 - **「Slack 裡要一個 AI 隊友」這一列開始計時**：這一列的社群前驅一直只有 Ano 一個，開列日在本頁時序上查不到；自 2026-09-20 起算，若往後 90 天社群這邊仍無新東西、官方也沒動，就把它移出表。
 
 ### 2026-08 時段總結
-- 「Agent 間直接通訊協定」列從媒體報導（08-08，❌ 升 🧪）到官方文件確認（08-09，v2.1.224 以上、macOS／Linux、`ListAgents`＋`SendMessage`），#24798 修復；跨機器 A2A（#28300）涵蓋範圍未載
+- 「Agent 間直接通訊協定」列從媒體報導（08-08，❌ 升 🧪）到官方文件確認（08-09，v2.1.224 以上、macOS／Linux、`ListAgents`＋`SendMessage`），#24798 修復；跨機器 A2A（#28300）涵蓋範圍未載。**後續（2027-01-02）**：跨機器傳訊已有官方文件，開放 A2A 協定仍未載
 - 官方補強：v2.1.232 subagent forking 預設開啟（08-13）、v2.1.222 worktree session 隔離漏洞修復（08-04）；「跨 session 記憶」新增 OzBrain、ambient-context、brain.md 等社群工具，#14227 與 #34556 合計 96 則留言，狀態維持 ⏳／🧪
 - 原始條目見 [[topics/official-community-gap-archive#2026-08]]
 

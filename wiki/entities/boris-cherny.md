@@ -202,7 +202,7 @@ Boris Cherny 的公開言論呈現兩種截然不同的社群反應：
 - 2026-12-23：Simon Willison 部落格「Quoting Boris Cherny」引述原話確認：15 個月後程式碼佔比逾 80%、如今近 100%，本人逾一年未手寫程式碼；另稱已不再採用六個月路線圖（原文截斷）（simonwillison.net，2026-12-23）
 - 2026-12-22：Times of India／The Decoder 稱受訪表示「軟體奇點已來臨」，並坦承起初不信任 Claude；Business Insider 另以同日標題呼應「奇點」說法；ToI 標題誤稱其為「Anthropic 共同創辦人」，與實際職稱不符（僅標題可用）
 - 2026-12-21：❓ **待查證**（標 2026-12-21｜查 writing 100%、written all of its code｜複 2027-01-04）｜India Today／Crypto Briefing 稱「創造者」證實程式碼 100% 由 Claude 撰寫；具名未載（候選本人）
-- 2026-12-04：❓ **待查證**（標 2026-12-04｜查 Ceiling on AI Agents、Ambition of the Delegator｜複 2027-01-02）｜BigGo Finance 稱「Claude Code 開發負責人」投書；具名未載，有媒體指為 [[entities/addy-osmani|Addy Osmani]]，尚無佐證
+- 2026-12-04：BigGo Finance 稱「Claude Code 開發負責人」的投書**非本人所作**，而是 [[entities/addy-osmani|Addy Osmani]] 的 X 長文〈Your Ambition is your Agent's Bottleneck〉（依印刷術比喻與 2x／10x 階梯比對；[全文副本](https://threadnavigator.com/thread/2128026328871952420/)，2027-01-02 僅讀到搜尋摘要）
 - 2026-11-27：36Kr「Claude Code 核心人物反思 vibe coding」一文的受訪者是 [[entities/thariq-shihipar|Thariq Shihipar]]，**非本人**、亦非 [[entities/cat-wu|Cat Wu]]（[36Kr 原文](https://eu.36kr.com/en/p/4087449994181000)；2026-12-26 以 WebSearch 檢索摘要查得，原頁雲端無法開啟）
 - 2026-11-08：TechRadar 報導的「AI 寫程式仍須人類負責」說法並非本人所說，見 [[entities/addy-osmani]]
 - 2026-10-26：eu.36kr.com 標題稱創作者辭職；2026-12-19 [官方文章](https://claude.com/resources/articles/claude-duet)仍稱其領導 Claude Code 團隊，傳聞未獲證實

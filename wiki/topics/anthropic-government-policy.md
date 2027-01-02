@@ -28,12 +28,12 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **狀態：** ongoing（出口管制已結案；九條政府線在動，其中三條已經改到讀者手上的 Claude）
 **領域：** 🏛️ 政策/安全
 **開始日期：** 2026-05-01
-**最後更新：** 2026-12-27
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-22
 %% 拆頁評估 2026-12-26：該拆，本輪未動手（待下一次頁面健檢波執行）；正文 806 行。10-25「每群太薄」已不成立：分兩群，各把時序條目按主題人工歸群、連同日期標題攤算，再加結論層相關節——①「Anthropic 推什麼監管、誰在查它」（立法／遊說／監管調查／治理）時序約 166＋法案、政治影響力、S-1 三節 63＝約 229 行；②「政府動作怎麼改我手上的 Claude」（軍事採購／出口管制／中國與地區／浮水印）時序約 141＋三戰場、產品影響兩節約 108＝約 249 行，兩群都過 150。另有約 99 行時序（IPO、使用者通報、agent 事故等）與 14 行無條目內容待分派。落選：三群以上（軍事約 76、中國出口約 105、浮水印約 68，各自太薄）。執行時注意：母頁上限 300 行，事件流全下沉後仍約 385 行，「誰在動這幾條線」與「參考來源」需一併壓縮；攻防紀錄／時序／法案節有外部錨點入邊，需回掃。 %%
 
 > **最新動態**（2026-12-16）
-> **四州訴請法院叫停「高風險」AI 模型**：媒體稱 4 州對 Anthropic、OpenAI 等業者提告；本站只拿到標題，州名與法律依據未見報導，未見法院裁定。
+> **四州訴請法院叫停「高風險」AI 模型**：媒體稱（Source NM）RI、KY、NM、NH 於 12-16 向羅德島聯邦法院起訴 Anthropic、OpenAI 等業者，未見法院裁定。
 >
 > 詳見 [[topics/anthropic-government-policy#現在有哪幾條線在動]]。
 ---
@@ -61,7 +61,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 | 香港與中國大陸不在許可存取區（高盛、OKX、VPN 存取；10-04 조선일보稱黑市規避封鎖；最後動態 10-04） | 定案 | 會：兩地帳號不在許可區，10-02 SCMP 另稱收緊 VPN 存取、用戶稱未經預告。高盛查出合約不涵蓋香港後自行切斷；OKX 企業帳號停權後恢復，港籍員工請求改導向其他模型 | 無時程 | Bloomberg 08-19＋SCMP 10-02＋Anthropic 區域政策 |
 | 文字輸出帶隱形浮水印（08-11 上線，法源為歐盟 AI Act 透明度規範；最後動態 10-31） | 進行中 | 會：所有新產生的文字在模型層加浮水印，隨複製貼上而走，輕度編輯多半移除不掉，逐字重寫才會 | 無時程（11-03 擴大至 Mythos 5、Opus 4.7／4.6、Sonnet 4.6 一事只見寄給客戶的信與單一來源，官方未公開頁面；11-07 官方說明中心新增標記機制說明頁） | 官方一手；擴大範圍另見 Pasquale Pillitteri（單一來源，官方未提） |
 | 三項承諾落實：高風險請求換模型（06-30 官方公告 Defense in Depth；最後動態 12-24） | 進行中 | 會：換模型機制已擴到 5.6 世代——Opus 5.6 的密碼分析與 LLM 研發類請求改由 Opus 4.8／5／5.5 作答、Sonnet 5.6 的生物與密碼分析類改由 Sonnet 5／5.5；誤攔同週被量化（詳見產品節第 3 項）| 無時程 | 官方一手 |
-| 四州訴請法院叫停「高風險」AI 模型（12-16 Axios 稱多州提告；12-18 CBS、12-19 Forbes 稱 4 州，州名待查；最後動態 12-19） | 觀察 | 不會（目前）：只見起訴報導，未見法院裁定或禁令 | 無時程（未見開庭或聽證排程報導） | 媒體，皆僅標題（[Axios](https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5)／[CBS](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5)／[Forbes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5)） |
+| 四州訴請法院叫停「高風險」AI 模型（媒體稱（Source NM）RI、KY、NM、NH 於 12-16 向羅德島聯邦法院起訴；最後動態 12-19） | 觀察 | 不會（目前）：未見法院裁定或禁令 | 無時程（未見開庭或聽證排程報導） | 媒體（[Source NM](https://sourcenm.com/2026/12/16/new-mexico-leads-lawsuit-against-major-ai-companies-for-developing-high-risk-models/)；[NPR](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) 讀搜尋摘要；其餘僅標題：[Axios](https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5)／[CBS](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5)／[Forbes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5)） |
 | CFTC 單一來源採購 Claude for Government（12-04 已簽；已撥 15 萬、上限 945 萬美元；最後動態 12-10） | 進行中 | 不會：採購對象是 CFTC 內部使用，不改變一般用戶可用的 Claude | 無時程（未見廠商異議；見 [[topics/market-signals-legal]]） | USAspending（12-25 查證）／Fedscoop |
 | 眾議院兩黨議員提出 TRACE Act（H.R. 11301，12-09；平台須向下載、上傳「受管制模型」者收登記資料；最後動態 12-09） | 提案 | 不會（目前）：只是提案、未表決，管制對象是受關注外國實體開發的模型，不含 Claude；通過後一年內才訂門檻與生效 | 無時程（已交委員會，未排表決） | 眾議員新聞稿與法案文字（12-12 讀原文） |
 | 中國線（08-31 設條件；09-11～09-22 蒸餾／追蹤爭議；10-13 官方蒸餾防禦研究；11-13 稱收緊存取規則；最後動態 11-13） | 觀察 | 不會：改變的是 Anthropic 與中國的關係，不改變你的存取條件；香港見「香港與中國大陸不在許可存取區」列 | 無時程 | 混合（見表下，阿里巴巴蒸餾指控已於 09-20 查證確認官方數字並結案） |
@@ -70,6 +70,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **九條線都沒有公開的下一個日期**：官方與法院都沒有排出時程，這是逐條查證後的結果。排在「不會」最上面的是最近才有動作的線。
 
+%% 2027-01-02 複查（9 列全查，移除 0／補位 0／不動 9）：3 列「會」不適用 90 天；6 列「不會」最後動態皆未逾 90 天、無一定案。下輪先看五角大廈黑名單（判定日 2027-01-05）與 FTC 調查（2027-01-13）。白宮通報義務線不回表：退出後沒有政府新動作（第 2 條入口），且 2027-01-08 即滿 90 天。產品節 3 項對「會」3 列 %%
 %% 2026-12-22：現況表取消列數上限，FTC 產品風險調查列回表（最後動態 10-15，90 天判定日 2027-01-13）。先前因上限退出的各線見 git 歷史；白宮通報義務線（最後動態 10-10，判定日 2027-01-08）是否回表留待週更依判準複查。 %%
 
 **中國線的來源等級是混合**：Bloomberg 外交線報導（08-31）為跨媒體；中國官媒評論（TechRepublic 09-02）、阿里巴巴與 Moonshot 蒸餾指控為單一來源或僅標題。逐筆見下方「線的細節」。
@@ -420,6 +421,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 
 #### 2026-12-16
 - **[🏛️] 四個州對 Anthropic、OpenAI 等業者提告，要求法院叫停「高風險」AI 模型**：Axios 12-16 首報多州提告，CBS News 12-18 稱是 4 個州，Forbes 12-19 標題稱附「法律案由」；三則本站都只拿到標題，州名、法律依據與訴求細節未見報導
+  - **後續（2027-01-02）**：媒體稱（NPR）為 RI、KY、NM、NH，12-16 向羅德島聯邦法院起訴（[Source NM](https://sourcenm.com/2026/12/16/new-mexico-leads-lawsuit-against-major-ai-companies-for-developing-high-risk-models/)）。
 
 #### 2026-12-15
 - **[🏢] Fortune：Anthropic 共同創辦人 Jack Clark 公開反駁外界指控公司構成「監管俘獲」**：具體反駁內容未見報導，延續 11-17 HN（kevinnbass）監管俘獲質疑同一條敘事
@@ -627,7 +629,7 @@ Anthropic 的整個品牌建立在一個論述上：「我們建造了史上最�
 
 #### 2026-09-19
 - **[🏛️] Mashable：聯邦法官裁定 Reddit 對 Anthropic 資料爬取訴訟大部分可繼續進行**：與下方反壟斷合謀提告屬不同案件，具體裁定理由僅標題可用
-- **[🏢] The Independent：反壟斷合謀提告報導提及 Anthropic 執行長曾承認跨實驗室協調步調可能觸及反壟斷問題**：稱若美國政府居中協調或至少促成對話願提供協助，發言出處未見報導
+- **[🏢] The Independent：反壟斷合謀提告報導提及 Anthropic 執行長曾承認跨實驗室協調步調可能觸及反壟斷問題**：稱若美國政府居中協調或至少促成對話願提供協助，發言出處未見報導。**後續（2027-01-02）**：出處是 Amodei 09-12 [本人文章](https://darioamodei.com/post/we-must-pace-the-frontier)
 - **[🌐] NY Post：業界人士稱 OpenAI、Anthropic 誇大資安事件以促使聯邦監管、排擠競爭者**：單一匿名說法，未經證實，技術面見 [[topics/ai-eval-boundary-incidents#技術彙整]]
 - **[🌐] The Hill／Politico／Bloomberg Law News：新提告指控 Anthropic、OpenAI、SpaceXAI、Google 就「為前沿踩煞車」呼籲構成反壟斷合謀**：三媒體同日報導；原告身分與訴狀內容見下方查證；與 09-15 Anthropic／OpenAI「AI 安全反壟斷豁免提案」是否互為因果，報導未載，本頁不代為推論
   - **查證（2026-10-17，媒體稱，[Bloomberg Law](https://news.bloomberglaw.com/litigation/openai-anthropic-google-spacexai-hit-with-antitrust-lawsuit)、[ProPakistani](https://propakistani.pk/2026/09/21/subscribers-sue-openai-anthropic-google-and-xai-over-ai-slowdown/)；法院文件未讀）**：四名付費訂閱戶（Claude、ChatGPT、Grok、Gemini）於 2026-09-18 在加州北區聯邦地方法院舊金山分院提起擬議全國性集體訴訟，主張違反 Sherman Act 第 1 條

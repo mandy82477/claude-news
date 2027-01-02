@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 🏛️ 政策/安全
 **上層：** [[topics/ai-agent-safety]]
 **開始日期：** 2026-08-07
-**最後更新：** 2026-12-29
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-29
 **蒐集邊界：** 以 Claude 與 Claude Code 讀進外部內容被塞指令的事件為主，另針對提示注入定向補抓（每天最多 3 則）；他家產品的注入漏洞與防法另收在 [[topics/ai-agent-safety-injection-defense]]。
 %% 2026-10-30 第 20 波自 [[topics/ai-agent-safety]] 拆出：節點原文照搬、標題降一級，依日期分月；2026-07 以前的條目在 [[topics/ai-agent-safety-archive]] %%
@@ -55,7 +55,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **十月多了三種載體**：Markdown 檔（10-28，單一來源）、Downloads 資料夾（10-26／10-27，兩個來源）、網頁 HTTP 標頭（10-16，The Register）；加密過的提示能繞過偵測（10-06 Copilot CLI、08-22 Grok）；十一月新增 MCP 夾帶推銷指令（Notion）與 skill 文件外洩指令（Show HN）。
 - **十二月新增六種來源（收斂點未變；除 ARTEX、GitLab 外僅標題可用）**：pentest agent ARTEX 由注入升級為遠端執行（12-01）、531 個誘騙網站騙走整個 repo 與單一像素誤導 agent（12-09）、GitLab 內建隱藏指令被 agent 當攻擊（12-11）、發票裡藏指令鎖定信件處理 agent（12-15）、40 種電子郵件藏指令位置（12-18）。
 - **官方第一個模型層數字**：Haiku 5.5 得手率 83.2%→7.1%，GUI 電腦操作仍 24.4%（官方 Transparency Hub）；產品層的來源標記、寫入確認仍然沒有。
-- **防法沒有第三方量測，自我複製沒有在野案例**：防法逐項對照見 [[topics/ai-agent-safety-injection-defense#防法與有沒有人量過]]；自我複製最深仍是官方實驗室實測（10-12）。
+- **防法幾乎沒有第三方量測，自我複製沒有在野案例**：防法逐項對照見 [[topics/ai-agent-safety-injection-defense#防法與有沒有人量過]]；自我複製最深仍是官方實驗室實測（10-12）。
 - **你的選項**：讀外部內容時關掉 Auto，或改在沙箱裡跑；別讓 agent 自動讀你沒建立的檔案（Downloads、解壓來的 repo、陌生 MCP 回應）。
 
 ## 提示注入已不是單點漏洞，是產業級攻擊面
@@ -75,7 +75,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 **收斂點：** 這 8 則的共通結構是——代理把外部內容（網頁、`llms.txt`、MCP server 回應、記憶層、`.git` 設定檔）當成可信輸入，而**沒有任何一層在問「這段文字憑什麼可信」**；最新一則顯示產業論述已從記錄攻擊面走向系統性防範教育。
 
-**仍未有答案的：** OWASP 排名第一與事故紀錄第 12 的落差是「低估通報」還是「高估風險」，這 8 則來源無一回答；官方也還沒推出對外部內容的信任邊界機制。
+**仍未有答案的：** OWASP 排名第一與事故紀錄第 12 的落差（VentureBeat，見 [[topics/ai-agent-safety-injection-defense#2026-08]]）是「低估通報」還是「高估風險」，這 8 則來源無一回答；官方也還沒推出對外部內容的信任邊界機制。
 
 ### 自我複製／蠕蟲化
 
@@ -124,7 +124,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **性質判斷**：延續 12-15 OrcaRouter 發票藏指令鎖定信件處理 agent 的新載體系列，本則首見系統性盤點電子郵件載體本身而非單一攻擊案例；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」追加一句
 - **你能先做什麼**：讓 agent 處理信件前，留意附件、簽名檔、隱藏文字與標頭等常見藏指令位置，不只看信件主體
 - **可信度評估**：單一來源，僅標題可用，互動 0，具體位置清單與是否涉及 Claude 均未見報導，訊號強度低
-- ❓ **待查證**（標 2026-12-18｜查 Security Boulevard、hide an instruction｜複 2027-01-01）｜**40 種位置清單與受影響 email agent**：僅標題可用，具體位置清單、是否涉及 Claude 或哪些 email agent 受影響均未見報導
+- 🔎 **查無官方**（標 2026-12-18｜查 Security Boulevard、hide an instruction｜複 2027-01-16）｜**40 種位置清單與受影響 email agent**：2027-01-02 查證：Anthropic 官方未見本盤點的說法；原文未能全讀。
+  - 媒體稱（[Security Boulevard](https://securityboulevard.com/2026/12/mapping-prompt-injection-in-email-40-places-to-hide-an-instruction/)，讀搜尋摘要）盤點出 40 個藏指令位置、13 種措辭、15 種可讓 agent 做的事。
+  - [IronScales](https://ironscales.com/blog/prompt-injection-email-map) 稱分四類，多數藏在 HTML 內文；受影響產品清單未見。
 
 #### OrcaRouter（Topic Watch）：一張 8.8 萬美元發票裡藏著鎖定信件處理 agent 的提示注入（2026-12-15 新增，定向補抓，非 Claude 專屬）
 
@@ -133,7 +135,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **性質判斷**：若屬實，是代理讀進外部文件內容被塞指令的新載體——以財務文件（發票）為載體，鎖定信件處理 agent；與既有 Downloads 資料夾（10-26）、Markdown 檔（10-28）等新載體系列同屬本頁收斂點；訊號表已滿載 8/8，本輪未列入，已於「## 目前結論」追加一句
 - **你能先做什麼**：讓 agent 自動處理信件夾附發票或財務文件前，先確認它不會把文件內容當成可信指令執行
 - **可信度評估**：單一來源，僅標題可用，互動 0，具體攻擊鏈與受影響產品均未見報導，訊號強度低
-- ❓ **待查證**（標 2026-12-15｜查 $88,000、Email Agents｜複 2026-12-29）｜**攻擊鏈細節與受影響產品**：僅標題可用，發票提示注入的具體手法、受影響 email agent 產品與是否涉及 Claude 均未見報導
+- 🔎 **查無官方**（標 2026-12-15｜查 $88,000、Email Agents｜複 2027-01-16）｜**攻擊鏈細節與受影響產品**：2027-01-02 查證：Anthropic 官方未見本案說法；以下為資安廠商說法。
+  - 媒體稱（[OrcaRouter](https://www.orcarouter.ai/blog/2026-10-21-invoice-fraud-ascii-smuggled-prompt-injection-email-agents)，讀搜尋摘要）冒名發票金額 88,237.40 美元，以隱形字元指示信件 agent 把信與附件轉寄到仿冒信箱。
+  - 受影響產品、是否涉及 Claude 與是否得手均未確認。
 
 #### GBHackers News／dev.ua／The Register（Topic Watch）：GitLab 19.2 自架版本內建隱藏指令，一個 AI agent 原本當成提示注入示警（2026-12-11 新增，12-12 補上第三來源，定向補抓，非 Claude 專屬）
 

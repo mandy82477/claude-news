@@ -31,7 +31,7 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 **領域：** 💼 商業
 **上層：** [[topics/market-signals]]
 **開始日期：** 2026-09-16
-**最後更新：** 2026-12-30
+**最後更新：** 2027-01-02
 **最後新聞更新：** 2026-12-30
 %% 2026-11-02 第 22 波自 [[topics/market-signals]] 拆出：晶片商循環融資、Nscale 等 9 條線 14 則，連同各自的回顧結算列與追蹤中的里程碑原文照搬，歸群照線別（同一條線的後續判讀寫進同一頁）。 %%
 
@@ -49,9 +49,9 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 現在怎麼判
 
-- **現在的答案**：錢從三條路來——晶片商與銀行安排的融資、算力夥伴合約、招股書揭露的雲端承諾；多數消息只有轉述，方向多判兩面或未定。
-- **這週變了什麼**：12-16 的 19 億美元澳洲交易查到是 Macquarie Technology 的雪梨租約（媒體稱），不是先前 Western Downs 那一案；12-10 起 Nscale 傳因融資問題放慢建置，12-15 再傳 Anthropic 自己補貼利息，規模都沒有數字。
-- **下一個會讓答案變清楚的事**：630 億美元融資定價發行、Nscale 案走向簽約或撤回、TeraWulf 擔保金額揭露（本輪已查實擔保無固定比例、按公式計算）。Nscale 那列整整兩週催化劑沒出現，結算 ～ 仍懸。
+- **現在的答案**：錢從三條路來：晶片商與銀行安排的融資、算力夥伴合約、招股書揭露的雲端承諾；多數消息只有轉述。
+- **這週變了什麼**：先前掛在 Nscale 線的利息補貼，查到對象其實是 TeraWulf 肯塔基債券（媒體稱），那則結算 ❌、錯在前提；19 億美元澳洲租約那則 ✅，完工時程仍未披露。
+- **下一個會讓答案變清楚的事**：630 億美元融資定價發行、Nscale 建置是否在融資到位後復工（媒體稱預期 2027 Q1）、TeraWulf 擔保金額揭露。
 - 一眼、結算與里程碑的記號怎麼讀見 [[topics/market-signals#近期判讀]]；你買得到的標的見 [[topics/market-signals#買得到的標的]]。
 
 %% 2026-12-22 收斂成四條以前的條目（備查，讀者版不顯示）：
@@ -69,33 +69,14 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - 2026-12-30｜線：SEC 算力合約審查｜The Information：SEC 在 Anthropic 遞交 IPO 文件前就其運算合約提出大量詢問；僅標題層級，哪些合約、問題內容與結論均未附，IPO 已完成掛牌。
 - 2026-12-30｜線：Fluidstack 算力夥伴關係｜Dealroom：Anthropic 算力夥伴 Fluidstack 傳數個資料中心合作案生變，夥伴關係瓦解；僅標題層級，具體案名與原因未附。
 
-### 💰 Decrypt：Anthropic 敲定 19 億美元澳洲資料中心交易，股價上揚（2026-12-16）
-
-**一眼**：📈 正面（數字型，動到澳洲資料中心承諾的具體美元金額，此前僅有澳幣園區總額）｜誰有感：Anthropic（NASDAQ: ANT）｜硬度：單一標題（Decrypt）｜線：澳洲算力布局 ▸ 第 2 則
-
-> **前提已更正（2026-12-19）**：下列「是否與 Western Downs 同案」已有答案——非同案，為 Macquarie Technology 的雪梨 IC3 SuperWest 55MW、15 年租約（媒體稱，12-19 查證）。本則判讀原文不改。
-
-**為什麼這樣判**：新資訊是 Decrypt 報導 Anthropic 敲定一筆 19 億美元的澳洲資料中心交易，消息帶動股價上揚；此前本線僅 09-16 一則確認「簽署」首份澳洲資料中心協議，當時合作夥伴、規模與金額均未見報導（後續查證見本頁「追蹤中的里程碑」，媒體稱昆士蘭 Western Downs 園區總額約 320 億澳幣、規劃峰值 2.16GW，為開發端口徑非 Anthropic 承諾金額），本則首次出現 Anthropic 自身承諾的具體美元金額，也是本線第一次有可驗證的市場反應。判正面是因為具體金額揭露＋股價正向反應同時成立；但報導僅標題層級，交易對象、是否與既有昆士蘭園區為同一筆、完工時程均未附，19 億美元與既有約 320 億澳幣園區總額口徑不同、不可互換引用。事實見 [[topics/anthropic-partnerships-compute#算力與資金從哪來]]。
-
-**下一個催化劑**：交易對象身分與完工時程是否經官方或更多媒體披露；這筆 19 億美元是否與既有昆士蘭 Western Downs 園區為同一筆、或屬第二筆新協議。
-
-**你的選項**：(a) 什麼都不做，交易對象與時程均未揭露，無法判斷與既有澳洲園區的關係；(b) 持有 ANT 的讀者，把這筆 19 億美元與既有澳洲算力布局線並列看，留意是否為同一筆協議補上金額、還是全新第二筆交易。
-
-**一課｜同一地區第二則先問是不是同一筆**
-- 概念：同一國家／地區再出現一則算力交易新聞時，先確認是舊協議補上數字，還是全新第二筆，兩者對總承諾規模的意義不同。
-- 機制：媒體報導常不交代與既有協議的關係，直接當作新增金額容易重複計算承諾規模。
-- 下次怎麼認：看到同一地區／同一供應商的算力新聞再出現，先查有沒有說明是否與既有協議重疊，再決定要不要疊加判讀。
-
 ---
 
 ## 回顧結算
 
-已結算 21 列：✅ 3、❌ 3、～ 仍懸 8、— 不可驗證 7，逐列在 [[topics/market-signals-archive#結算：算力與融資]]。下表只留還沒到結算日的；怎麼讀、四頁合計見 [[topics/market-signals#回顧結算]]。
+已結算 23 列：✅ 4、❌ 4、～ 仍懸 8、— 不可驗證 7，逐列在 [[topics/market-signals-archive#結算：算力與融資]]。下表只留還沒到結算日的；怎麼讀、四頁合計見 [[topics/market-signals#回顧結算]]。
 
 | 判讀日 | 線 | 當時判斷 | 催化劑（結算日） | 兩週後 | 對錯 |
 |---|---|---|---|---|---|
-| 2026-12-16 | 澳洲算力布局 | 本體已可交易，19 億美元交易股價上揚 📈（第 2 則） | 交易對象與完工時程是否披露；是否與既有昆士蘭園區為同一筆（12-30） | ⏳ | ⏳ |
-| 2026-12-15 | Nscale 算力合約規模 | Anthropic（ANT）自身承擔補貼 〰（第 5 則） | 補貼規模與涵蓋範圍是否揭露；是否專指 Nscale 的 managed ramp-down（12-29） | ⏳ | ⏳ |
 
 ---
 
@@ -109,9 +90,6 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - ❓ **待查證**（標 2026-11-22｜查 TeraWulf、擔保金額、信用擔保條件｜複 2027-01-23）｜**TeraWulf 肯塔基園區融資的擔保金額與條件**：2026-12-12 WebSearch：媒體稱（DCD、Unite.AI）擔保支撐約 190 億美元（$19 billion）、20 年的 Anthropic 租約承諾
   - 3 份信用支持協議（11-04 簽）分別對應 CB-1／CB-2／CB-3，租約 20 年、約 401MW（肯塔基 Hawesville）；8-K 原文（2026-12-12 已核）未載擔保金額上限、終止費金額與租約總額，「約 190 億美元」僅為媒體口徑
   - 2026-12-26 再查：搜尋未見 12 月新揭露；8-K 未載擔保金額與終止費金額，結論不變。
-- ❓ **待查證**（標 2026-12-15｜查 interest-cost subsidy、Data Center Debt｜複 2026-12-29）｜**利息成本補貼的規模與涵蓋範圍是否經官方或更多媒體補充；是否專指 Nscale 的 managed ramp-down**：Bloomberg 僅標題層級，補貼規模、涵蓋哪些債務均未見報導。
-- **Nscale 縮減屬暫停，不是撤約**：媒體引 Nscale 12-09 聲明，西維吉尼亞 Monarch 園區「managed ramp-down」，預期 2027 Q1 融資到位後復工（[TNW](https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends)，2026-12-25 查證）。
-  - 媒體稱（Bloomberg）若交付延誤，Anthropic 可以退出（TNW 轉述）；Anthropic 是否回應，所引報導未載。
 - 🔎 **查無官方**（標 2026-11-25｜查 Messages API、Rust｜複 2027-02-20）｜**Messages API 改寫為 Rust 降低 CPU 消耗 70% 是否反映進下一份財報的毛利率數字**
   - 2026-12-26 再讀官方遷移文章：仍未提毛利率、成本節省或財務影響。
 - Rust 遷移查證（2026-12-12 查官方 [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)，2026-11-25）：全文僅講 CPU、記憶體、延遲與流量成長，未提毛利率、成本節省或財務影響；財報佐證尚無。
@@ -141,7 +119,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
   - 2026-12-20 再查：[官方新聞室](https://www.anthropic.com/news)至 12-20 貼文無此事；媒體稱（Bloomberg 經 [Finimize](https://finimize.com/content/banks-put-off-selling-anthropic-data-center-debt) 轉述）銀行團把約 $50～70 億債券的出售拉長到未來一年分批，暫持更多貸款；債券發行人未具名，12-20 未見重啟或定價報導。
   - 具名報導已有細節（媒體稱：Bloomberg 10-28、CNBC）：摩根士丹利領頭的銀行團**延後**出售一筆約 $150 億、Anthropic 承租的德州 Hubbard 資料中心貸款的部分債券，歸因德州州長 Abbott 09-21 指令暫停資料中心相關許可。
   - 報導為延後、非取消，本頁舊稱「撤回」應讀作延後；Nexus Data Centers 為開發商，Google 為租約與電力義務提供擔保並取得約 20% 專案股權；各報發行規模不一，不採二手轉述數字。
-- 🔎 **查無官方**（標 2026-10-30｜查 Nvidia、信用支持｜複 2027-01-02）｜**Nvidia 信用支持 Nscale-Anthropic 協議的對象、金額與條件是否經官方證實**：官方新聞室至 11-10 無貼文，Nvidia、Nscale 官網本輪環境無法連。
+- 🔎 **查無官方**（標 2026-10-30｜查 Nvidia、信用支持｜複 2027-01-16）｜**Nvidia 信用支持 Nscale-Anthropic 協議的對象、金額與條件是否經官方證實**：官方新聞室至 11-10 無貼文，Nvidia、Nscale 官網本輪環境無法連。
+  - 2027-01-02 再查：媒體稱保證仍未簽署，Nscale 預期融資 2027 年第一季到位（[DCD](https://www.datacenterdynamics.com/en/news/nvidia-in-talks-to-backstop-nscales-monarch-compute-campus-project-for-anthropic-report/)）；官方新聞室與 Nscale、Nvidia 站內搜尋未見公告。
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無 Nvidia 信用支持相關稿；Nvidia、Nscale 官網本輪環境連不上。
   - 媒體稱（《The Information》10-29，Reuters、Bloomberg 跟進）：Nvidia 洽談為 Nscale 西維吉尼亞 460MW 園區（Anthropic 擬使用）的債務提供數十億美元信用保證，尚未簽署；金額與條款未載。
 - 🔎 **查無官方**（標 2026-10-29｜查 Zero-Rust、CPU 消耗｜複 2027-01-18）｜**Anthropic 核心 API 改寫為 Rust 的降本效果是否反映進財報毛利率數字**：官方文章只載 CPU、記憶體與延遲降幅，未載財務影響。
@@ -164,12 +143,8 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 - **Broadcom 最高 420 億美元貸款已簽約**：[票據購買協議](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit44-sx1.htm)自 2026-03-31 生效，10-26 修訂（[申報文件](https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm)）；皆為搜尋摘要所見，原頁未開（2026-12-26 查）。
   - 可轉換票據年息 9%、以實物付息，只用於支付租賃款；截至 2026-09-30 尚未動用（[申報文件](https://www.sec.gov/Archives/edgar/data/2130357/000162828026073045/anthropicpbc-fwpjapanamend.htm)）。
   - 與銀行、Blackstone 的 630 億美元晶片融資是兩筆不同安排。
-- 🔎 **查無官方**（標 2026-09-21｜查 Nscale、Microsoft、資料中心｜複 2027-01-02）｜**Anthropic 與 Microsoft 在 Nscale 1,030 億美元合約中的個別拆分金額是否披露**：11-14 重查官方 [新聞室](https://www.anthropic.com/news) 至 11-10 貼文，官方未就此發言。
-  - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無 Nscale 合約拆分稿，Anthropic 與 Microsoft 個別金額仍未披露。
-  - 2026-11-14：Nscale、Microsoft 官方揭露本輪環境無法連；媒體稱（Nscale IPO 文件，經 FT 等）Anthropic 對首棟建物的合約約 $446 億，與 Microsoft 的拆分仍未載。
-  - 拆分金額與 450 億美元承諾是否變動均無官方數字。
-  - Bloomberg 首度揭露合約總值與客戶排名，具體拆分與承諾變動均未見報導。
-- 🔎 **查無官方**（標 2026-09-16｜查 澳洲資料中心、Macquarie｜複 2027-01-02）｜**澳洲資料中心協議：Anthropic 官方站未載，媒體與州政府已有細節**：
+- 🔎 **查無官方**（標 2026-09-16｜查 澳洲資料中心、Macquarie｜複 2027-01-16）｜**澳洲資料中心協議：Anthropic 官方站未載，媒體與州政府已有細節**：
+  - 2027-01-02 再查：[官方新聞室](https://www.anthropic.com/news)至 12-21 貼文仍無澳洲租約稿；媒體稱聯邦環境主管機關 11-24 認定不需 EPBC 審批，FIRB 核准未見。
   - 2026-12-19 再查：[官方新聞室](https://www.anthropic.com/news)（至 12-18 貼文）無澳洲資料中心稿，官方站仍未載。
   - 查證 2026-10-31，anthropic.com 僅有 2026-03-10 [雪梨辦公室公告](https://www.anthropic.com/news/sydney-fourth-office-asia-pacific)稱「探索」擴充澳洲算力；
     - 媒體（iTnews、The Star 轉載 Reuters）稱 Anthropic 簽下昆士蘭 Western Downs 園區（Zerra DC，Dexus 與 Macquarie Capital 為開發夥伴，約 320 億澳幣）首期租約，用於推論、預計 2027 上線，部分報導稱待 FIRB 核准；Macquarie 是開發夥伴而非運算對手方。

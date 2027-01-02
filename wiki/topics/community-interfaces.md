@@ -41,18 +41,20 @@ generated_by: "scripts/gen_wiki_frontmatter.py"
 
 ## 摘要
 
-從手機控制這件事，先試官方：Claude Desktop 已可遠端控制 Claude Code session，怎麼開見 [[entities/claude-code]]。社群的實作走 bot、MCP、web-app 三條路，各選各的傳輸層，沒有和官方逐項比較過；這條方向怎麼走到今天見 [[topics/community-pattern-trends]] 趨勢八。介面元件多是把終端機或狀態列包裝得更好用；可視化目前只有把工具呼叫畫成遊戲化辦公室的兩個實作，多 agent 看板與儀表板見 [[topics/community-pattern-trends]] 趨勢六。
+從手機控制這件事，先試官方：Claude Desktop 已可遠端控制 Claude Code session，怎麼開見 [[entities/claude-code]]。社群的實作走 bot、MCP、web-app 三條路，各選各的傳輸層，沒有和官方逐項比較過；這條方向怎麼走到今天見 [[topics/community-pattern-trends]] 趨勢八。介面元件多是把終端機或狀態列包裝得更好用；可視化有遊戲化辦公室、並排視窗與任務看板幾種做法，還沒有使用回饋可比，多 agent 看板與儀表板見 [[topics/community-pattern-trends]] 趨勢六。
 
 ---
 
 ## 目前結論
 
-- **手機遠端**：官方已可遠端控制；社群五個以上實作各走一路，還沒有收斂，傳輸層有 bot、web-app、P2P 加密（ds-harness-remote，11-05）、反向隧道（cc-desk-tunnel，11-13）、自架 Tailscale 網路（fardesk，11-17）；星數最高的是 t3code（58,093 星）。
+- **手機遠端**：官方已可遠端控制；社群各走 bot、web-app、P2P 加密、反向隧道、自架 Tailscale 等路，還沒有收斂，星數最高的是 t3code（58,093 星）。
+  - 12-31 esp32-iphone-agent 走反向，讓電腦端 agent 操控實體手機（6,639 星，無使用回饋）。
   - **接下來看什麼：** 有沒有人比較官方與社群做法在離線、通知、多 session 上的差別。
-- **介面與可視化**：各自單一實作居多，還在試；十一月新增兩個方向：並行 session 用等待佇列管理（Aq，11-12）與跨 repo 架構圖外掛的單人實測（Floorplan、Archify、Understand Anything，11-06，單一專案、單一實測者）；2026-10-09 起有人讓 agent 直接在桌面螢幕疊加箭頭與文字，社群同時示警繪圖層可能遮蔽權限彈窗，尚無開發者回應。
-  - 12-21 Vespin 用類 Slack 介面把多個 coding agent 收進同一個工作空間（HN 12，無使用回饋）；12-27 my-virtual-office 改走 2D／3D 虛擬辦公室空間，519 星、無使用回饋。
-- **介面元件複用**：2026-11-25 prismantis 把回覆的表格、程式碼、圖表與工具列逐一換成 15 種主題色並加複製按鈕（502 星、與同日四款倉庫同時點衝榜，疑似批次快照效應，不當採用證據）。
-- **你的選項：** 要從手機看進度先開官方遠端控制；要多 agent 總覽看 tools 頁「一堆 agent 在跑，看不到誰卡住」那一列。
+- **介面與可視化**：多是單一實作，還在試：等待佇列（Aq，11-12）、跨 repo 架構圖（11-06）、類 Slack 工作空間（Vespin，12-21）、2D／3D 虛擬辦公室（my-virtual-office，12-27）。
+  - 2026-10-09 起有人讓 agent 直接在桌面螢幕疊加箭頭與文字；社群示警繪圖層可能遮蔽權限彈窗，尚無開發者回應。
+- **介面元件複用**：換皮之外多了「先查再寫」：12-31 OpenDesign-MCP 讓 agent 先查約 20.6 萬個元件的索引；採用後的效果沒有數字。
+  - 11-25 prismantis 的 502 星與同日四款倉庫同時衝榜，疑似批次快照效應，不當採用證據。
+- **你的選項：** 要從手機看進度先開官方遠端控制；要多 agent 總覽看 [[topics/community-tech-tools]]「一堆 agent 在跑，看不到誰卡住」那一列。
 
 ---
 
